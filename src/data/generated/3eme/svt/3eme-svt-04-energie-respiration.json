@@ -1,250 +1,464 @@
 {
   "id": "3eme-svt-04-energie-respiration",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
   "numero_chapitre": 4,
   "titre_chapitre": "Phénomènes énergétiques accompagnant la respiration",
+  "resume_court": "Respiration cellulaire au sein des mitochondries, équation bilan de l’oxydation complète du glucose en présence de dioxygène, utilisation de l’énergie libérée (travail musculaire, fonctionnement cellulaire et chaleur corporelle à 37 °C) et adaptations cardio-respiratoires à l’effort.",
+  "accroche": "Lors d’un match de football sur la Corniche de Dakar ou d’une séance de lutte sénégalaise, ton cœur bat plus vite, ta respiration s’accélère et ton corps transpire pour évacuer la chaleur. D’où provient exactement cette énergie musculaire et cette chaleur corporelle ?",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Écrire le bilan de la respiration cellulaire (Glucose + O2 -> CO2 + H2O + Énergie).",
-    "Relier la consommation de dioxygène et de glucose à l'intensité de l'effort musculaire.",
-    "Comprendre le rôle des mitochondries dans la production d'énergie utile.",
-    "Analyser les adaptations physiologiques de l'organisme lors d'un effort physique à Dakar ou ailleurs."
+    "Mettre en évidence la consommation de dioxygène et de glucose ainsi que le rejet de dioxyde de carbone par un organe vivant (le muscle).",
+    "Écrire et interpréter l’équation bilan de la respiration cellulaire et préciser le rôle des mitochondries.",
+    "Expliquer le devenir de l’énergie libérée par la respiration cellulaire (activité cellulaire/musculaire et maintien de la température à 37 °C).",
+    "Relier l’intensité de l’effort physique aux variations des fréquences cardiaque et respiratoire et aux besoins nutritionnels."
   ],
   "prerequis": [
-    "Circulation sanguine et échanges gazeux au niveau des alvéoles pulmonaires.",
-    "Digestion et absorption intestinale des nutriments (glucose).",
-    "Notion de cellule animale et végétale."
+    "Échanges gazeux pulmonaires et transport de $\\text{O}_2$ et $\\text{CO}_2$ par le sang (Chapitre 3).",
+    "Notion de nutriments issus de la digestion (notamment le glucose)."
+  ],
+  "introduction": [
+    "Les échanges gazeux observés au niveau des poumons ne constituent que la partie visible de la respiration. La véritable finalité de cette fonction se joue à l’échelle microscopique, à l’intérieur de chacune de nos cellules : c’est la **respiration cellulaire**.",
+    "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,^{\\circ}\\text{C}$."
+  ],
+  "problematique": "Comment nos cellules utilisent-elles le dioxygène et le glucose pour produire l’énergie indispensable à leur fonctionnement, et comment l’organisme adapte-t-il cet approvisionnement lors d’un effort physique ?",
+  "schemas": [
+    {
+      "id": "3e-svt-04-bilan-energetique",
+      "titre": "Bilan matière et énergie de la respiration cellulaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bilan énergétique de la respiration cellulaire\">\n  <defs>\n    <marker id=\"arrEn4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n    <marker id=\"arrOut4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n    <marker id=\"arrHeat4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Bilan matière et énergie de la respiration cellulaire (exemple du muscle)</text>\n\n  <!-- Apports sanguins à gauche -->\n  <rect x=\"20\" y=\"64\" width=\"166\" height=\"92\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"40\" cy=\"84\" r=\"10.5\" fill=\"#1d4ed8\"/><text x=\"40\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"112\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Glucose</text>\n  <text x=\"103\" y=\"108\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">(nutriment énergétique</text>\n  <text x=\"103\" y=\"122\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">apporté par le sang)</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">C6H12O6</text>\n\n  <rect x=\"20\" y=\"176\" width=\"166\" height=\"92\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"40\" cy=\"196\" r=\"10.5\" fill=\"#dc2626\"/><text x=\"40\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"112\" y=\"200\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Dioxygène</text>\n  <text x=\"103\" y=\"220\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">(prélevé dans les poumons</text>\n  <text x=\"103\" y=\"234\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">puis transporté)</text>\n  <text x=\"103\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">6 O2</text>\n\n  <!-- Flèches entrantes -->\n  <path d=\"M188 110 L246 146\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n  <path d=\"M188 222 L246 186\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n\n  <!-- Cellule musculaire & Mitochondrie au centre -->\n  <rect x=\"252\" y=\"64\" width=\"242\" height=\"204\" rx=\"22\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"373\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Cellule musculaire</text>\n  <!-- Mitochondrie stylisée -->\n  <ellipse cx=\"373\" cy=\"172\" rx=\"88\" ry=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2.2\"/>\n  <path d=\"M302 172 Q316 142 330 172 Q344 202 358 172 Q372 142 386 172 Q400 202 414 172 Q428 142 442 172\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"373\" cy=\"110\" r=\"10.5\" fill=\"#b45309\"/><text x=\"373\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"373\" y=\"242\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">Mitochondrie</text>\n  <text x=\"373\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(oxydation complète du glucose)</text>\n\n  <!-- Flèches sortantes -->\n  <path d=\"M496 122 L548 96\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.2\" marker-end=\"url(#arrOut4)\"/>\n  <path d=\"M496 168 L548 168\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\" marker-end=\"url(#arrHeat4)\"/>\n  <path d=\"M496 214 L548 240\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n\n  <!-- Sorties à droite -->\n  <rect x=\"554\" y=\"58\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"89\" r=\"10.5\" fill=\"#0f766e\"/><text x=\"574\" y=\"93\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"656\" y=\"82\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Énergie utilisable</text>\n  <text x=\"656\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">(contraction musculaire,</text>\n  <text x=\"656\" y=\"110\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">activité cellulaire)</text>\n\n  <rect x=\"554\" y=\"136\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"167\" r=\"10.5\" fill=\"#d97706\"/><text x=\"574\" y=\"171\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"656\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\">Énergie thermique</text>\n  <text x=\"656\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">(chaleur : maintien du</text>\n  <text x=\"656\" y=\"188\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">corps à 37 °C)</text>\n\n  <rect x=\"554\" y=\"214\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"245\" r=\"10.5\" fill=\"#475569\"/><text x=\"574\" y=\"249\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"656\" y=\"238\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Déchets minéraux</text>\n  <text x=\"656\" y=\"254\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">6 CO2 + 6 H2O</text>\n  <text x=\"656\" y=\"267\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(rejetés dans le sang)</text>\n\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a5f\">Équation bilan : C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + Grande quantité d’énergie (≈ 2 860 kJ/mol)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Glucose (C6H12O6) : nutriment énergétique apporté à la cellule par le sang"
+        },
+        {
+          "num": 2,
+          "label": "Dioxygène (O2) : gaz respiratoire prélevé dans les poumons et livré par les hématies"
+        },
+        {
+          "num": 3,
+          "label": "Mitochondrie : organite cellulaire réalisant l’oxydation complète du glucose"
+        },
+        {
+          "num": 4,
+          "label": "Énergie utilisable : alimente la contraction musculaire et toutes les activités cellulaires"
+        },
+        {
+          "num": 5,
+          "label": "Énergie thermique (chaleur) : maintient la température corporelle à 37 °C"
+        },
+        {
+          "num": 6,
+          "label": "Déchets minéraux (CO2 et H2O) : rejetés dans le sang puis éliminés (poumons, reins, sueur)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels sont les deux éléments indispensables consommés par une cellule musculaire lors de la respiration cellulaire ?",
+      "options": [
+        "Le dioxyde de carbone et l’eau",
+        "Le glucose (nutriments) et le dioxygène",
+        "Le diazote et les sels minéraux",
+        "L’alcool et le dioxyde de carbone"
+      ],
+      "correctIndex": 1,
+      "explanation": "La respiration cellulaire oxyde le glucose grâce au dioxygène pour libérer de l’énergie."
+    },
+    {
+      "question": "Dans quel organite cellulaire se déroule l’essentiel de la respiration cellulaire ?",
+      "options": [
+        "Le noyau",
+        "La mitochondrie",
+        "La membrane plasmique",
+        "La vacuole"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les mitochondries sont les « centrales énergétiques » de la cellule où s’effectue l’oxydation complète du glucose."
+    },
+    {
+      "question": "Comment évolue la consommation de dioxygène et de glucose d’un muscle lorsqu’il passe du repos à l’activité ?",
+      "options": [
+        "Elle diminue fortement",
+        "Elle reste strictement identique",
+        "Elle augmente nettement",
+        "Elle devient nulle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un muscle en contraction consomme davantage de glucose et de dioxygène pour produire plus d’énergie."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Où va le dioxygène transporté par le sang ?",
-      "explication_complete": [
-        "Le sang qui quitte les poumons est riche en dioxygène ($O_2$) et en nutriments issus de la digestion, comme le glucose ($C_6H_{12}O_6$). Ce sang oxygéné est pompé par le cœur et distribué à l'ensemble des organes du corps humain à travers un vaste réseau de vaisseaux sanguins.",
-        "Au niveau des capillaires sanguins qui irriguent les tissus et les organes (comme les muscles squelettiques), les échanges gazeux et nutritifs s'effectuent par simple diffusion à travers la paroi très fine des capillaires et la membrane plasmique des cellules. Le dioxygène quitte le sang, traverse le milieu interstitiel et pénètre à l'intérieur des cellules.",
-        "Une fois dans le cytoplasme cellulaire, le dioxygène est rapidement orienté vers des organites cytoplasmiques hautement spécialisés : les mitochondries. C'est au cœur de ces structures cellulaires que se déroulent les réactions chimiques fondamentales de la respiration cellulaire."
+      "chiffre": "I",
+      "titre": "Mise en évidence des échanges cellulaires et bilan de la respiration",
+      "chapeau": "L’analyse du sang qui entre et qui sort d’un muscle démontre que nos organes prélèvent en permanence du dioxygène et du glucose tout en rejetant du dioxyde de carbone.",
+      "schema_ids": [
+        "3e-svt-04-bilan-energetique"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi des échanges gazeux tissulaires",
-          "contenu": "La pression partielle en dioxygène ($P_{O_2}$) étant plus élevée dans le sang capillaire que dans les cellules en activité, le dioxygène diffuse spontanément du sang vers le milieu intracellulaire selon son gradient de concentration."
+          "lettre": "A",
+          "titre": "Échanges entre le sang et un muscle au repos et en activité",
+          "paragraphes": [
+            "En comparant la composition de $100\\text{ mL}$ de sang entrant et de sang sortant d’un muscle au repos, on constate que le sang s’appauvrit en **dioxygène** (de $20\\text{ mL}$ à $15\\text{ mL}$) et en **glucose** (de $90\\text{ mg}$ à $80\\text{ mg}$), tandis qu’il s’enrichit en **dioxyde de carbone** (de $49\\text{ mL}$ à $53\\text{ mL}$).",
+            "Lorsque le même muscle est en **activité intense**, ces prélèvements augmentent fortement : le muscle consomme jusqu’à 3 à 5 fois plus de $\\text{O}_2$ et de glucose, et rejette beaucoup plus de $\\text{CO}_2$. De plus, sa température s’élève."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente entre ventilation et respiration",
-          "contenu": "La ventilation pulmonaire (ou respiration pulmonaire) correspond aux mouvements d'inspiration et d'expiration permettant de renouveler l'air dans les poumons. La respiration cellulaire, quant à elle, est un phénomène purement biochimique qui se déroule au niveau cellulaire."
+          "lettre": "B",
+          "titre": "L’équation bilan de la respiration cellulaire",
+          "paragraphes": [
+            "À l’intérieur des cellules, dans les **mitochondries**, le glucose subit une **oxydation complète** en présence de dioxygène. Cette réaction biochimique libère une grande quantité d’énergie (environ $2\\,860\\text{ kJ}$ par mole de glucose dégradée) et produit uniquement des déchets minéraux sans valeur énergétique ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) :",
+            "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie (utilisable + chaleur)}$$"
+          ]
         }
       ],
-      "formules": [
-        "$P_{O_2 \\text{ sang}} > P_{O_2 \\text{ cellule}}$"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "RESPIRATION CELLULAIRE",
+          "contenu": "Ensemble des réactions chimiques aérobies (en présence de $\\text{O}_2$) se déroulant dans les **mitochondries** des cellules, qui dégradent totalement le glucose en $\\text{CO}_2$ et $\\text{H}_2\\text{O}$ en libérant une grande quantité d’énergie."
+        }
       ]
     },
     {
-      "titre": "2. La respiration cellulaire",
-      "explication_complete": [
-        "La respiration cellulaire est une réaction biochimique exergonique qui permet aux cellules vivantes de dégrader complètement les nutriments organiques, en particulier le glucose, en présence de dioxygène.",
-        "Cette oxydation biologique se déroule à l'intérieur des mitochondries. Elle conduit à la production de molécules minérales de rejet, à savoir le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$), tout en libérant de l'énergie indispensable au fonctionnement cellulaire.",
-        "Une partie de cette énergie est immédiatement stockée sous une forme utilisable par la cellule (comme l'ATP, adénosine triphosphate), tandis qu'une autre partie est dissipée sous forme de chaleur, contribuant au maintien de la température corporelle constante chez l'être humain."
-      ],
-      "encadres": [
+      "chiffre": "II",
+      "titre": "Devenir de l’énergie libérée par la respiration",
+      "chapeau": "L’énergie chimique contenue dans les molécules de glucose est convertie par la cellule en deux formes complémentaires : une énergie utilisable pour le travail biologique et de la chaleur.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Équation bilan de la respiration cellulaire",
-          "contenu": "Le bilan global de la respiration cellulaire s'écrit de la manière suivante : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$"
+          "lettre": "A",
+          "titre": "L’énergie utilisable : travail mécanique et activités cellulaires",
+          "paragraphes": [
+            "Environ $40\\,\\%$ de l’énergie libérée par l’oxydation du glucose est convertie en **énergie directement utilisable** par les cellules (stockée temporairement sous forme de molécules énergétiques comme l’ATP).",
+            "Cette énergie assure la **contraction musculaire** (travail mécanique permettant de marcher, courir, respirer, faire battre le cœur), la **synthèse de nouvelles molécules** (croissance de l’adolescent, renouvellement des tissus) et le fonctionnement des neurones."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de la masse de dioxygène consommée",
-          "contenu": "Déterminer la masse de dioxygène nécessaire pour oxyder complètement $180 \\text{ g}$ de glucose. Masse molaire du glucose : $180 \\text{ g/mol}$, masse molaire du $O_2$ : $32 \\text{ g/mol}$.",
-          "conclusion": "D'après l'équation bilan, $1 \\text{ mol}$ de glucose ($180 \\text{ g}$) réagit avec $6 \\text{ mol}$ de $O_2$ ($6 \\times 32 = 192 \\text{ g}$). Il faut donc $192 \\text{ g}$ de dioxygène."
+          "lettre": "B",
+          "titre": "L’énergie thermique : maintien de la température corporelle",
+          "paragraphes": [
+            "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
+            "Lors d’un effort physique intense, notamment sous le climat chaud du Sénégal, l’excès de chaleur produit par les muscles doit être évacué vers l’extérieur : les vaisseaux de la peau se dilatent et les glandes sudoripares sécrètent de la **sueur**, dont l’évaporation rafraîchit l’organisme (d’où la nécessité de bien s’hydrater)."
+          ]
         }
       ],
-      "formules": [
-        "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "POURQUOI A-T-ON CHAUD ET SOIF PENDANT LE SPORT ?",
+          "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
+        }
       ]
     },
     {
-      "titre": "3. Adaptation à l'effort physique",
-      "explication_complete": [
-        "Lors d'un effort musculaire intense, comme lors d'un match de navétanes à Thiès ou d'une course sur la corniche à Dakar, les cellules musculaires ont un besoin accru en énergie pour assurer la contraction des fibres musculaires.",
-        "Pour répondre à cette forte demande énergétique, les cellules musculaires accélèrent leur métabolisme respiratoire. Par conséquent, elles augmentent considérablement leur consommation de dioxygène et de glucose, tout en rejetant davantage de dioxyde de carbone.",
-        "Pour subvenir à ces besoins accrus, l'organisme met en place des mécanismes d'adaptation cardiorespiratoire : l'amplitude et la fréquence respiratoire augmentent (pour capter plus de $O_2$), et le rythme cardiaque s'accélère (tachycardie) pour acheminer plus rapidement le sang oxygéné vers les muscles en activité."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Adaptations de l’organisme à l’effort physique et besoins nutritionnels",
+      "chapeau": "Pour répondre à la hausse brutale de la demande énergétique des muscles actifs, les appareils respiratoire, circulatoire et digestif coopèrent étroitement.",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Interprétation d'un graphique de consommation d'O2",
-          "contenu": "Pour analyser l'évolution du débit respiratoire ou de la consommation d'oxygène en fonction de l'effort : 1. Repérer les phases de repos et d'effort. 2. Calculer la variation entre la valeur maximale en effort et la valeur au repos. 3. Conclure sur la corrélation directe entre intensité de l'effort et besoins métaboliques."
+          "lettre": "A",
+          "titre": "Adaptations cardio-respiratoires à l’effort",
+          "paragraphes": [
+            "Dès le début d’une course ou d’un match, la **fréquence respiratoire** (nombre d’inspirations par minute) et le **volume d’air inspiré** augmentent afin d’apporter plus de $\\text{O}_2$ aux poumons et d’éliminer l’excès de $\\text{CO}_2$.",
+            "Simultanément, la **fréquence cardiaque** (pouls) et le **débit sanguin** vers les muscles en activité s’élèvent considérablement (vasodilatation des artérioles musculaires), accélérant la livraison de $\\text{O}_2$ et de glucose jusqu’aux mitochondries. L’entraînement sportif régulier augmente la capacité maximale de consommation d’oxygène ($\\text{VO}_2\\text{ max}$)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Limites de l'adaptation aérobie",
-          "contenu": "Au-delà d'un certain seuil d'effort (intensité maximale), le système cardiorespiratoire ne peut plus fournir assez de dioxygène. La cellule recourt alors à la fermentation lactique, produisant de l'acide lactique responsable des courbatures."
+          "lettre": "B",
+          "titre": "Alimentation énergétique et gestion des réserves",
+          "paragraphes": [
+            "Les dépenses énergétiques quotidiennes dépendent de l’âge, du sexe, de l’état physiologique et de l’activité physique (dépense minimale au repos = **métabolisme de base**). Pour fournir du glucose en continu aux muscles, une alimentation équilibrée doit apporter des **glucides lents** (mil, riz, pain, niébé, patate douce) stockés sous forme de **glycogène** dans le foie et les muscles.",
+            "Un manque d’apports énergétiques entraîne fatigue et baisse des performances scolaires ou sportives ; à l’inverse, un excès prolongé de sucres et de graisses sans activité physique favorise le surpoids et les maladies cardiovasculaires."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Débit cardiaque} = \\text{Fréquence cardiaque} \\times \\text{Volume d'éjection systolique}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "HYDRATATION ET EFFORT SOUS CLIMAT CHAUD",
+          "contenu": "Lors des cours d’EPS ou des matchs de navétanes au Sénégal, buvez de l’eau potable avant, pendant et après l’effort, et évitez les efforts violents aux heures les plus chaudes (12 h–15 h) pour prévenir le coup de chaleur et la déshydratation."
+        }
       ]
+    }
+  ],
+  "conclusion": "La respiration cellulaire dans les mitochondries réalise l’oxydation complète du glucose en présence de dioxygène, libérant une grande quantité d’énergie utilisée pour le travail cellulaire et la chaleur corporelle. Mais certains organismes — ou nos propres muscles lors d’un effort extrême — peuvent-ils produire de l’énergie en l’absence de dioxygène ? C’est ce que nous découvrons dans le Chapitre 5 sur la fermentation.",
+  "vocabulaire": [
+    {
+      "mot": "Respiration cellulaire",
+      "sens": "Oxydation complète du glucose par le dioxygène dans les cellules pour produire de l’énergie."
+    },
+    {
+      "mot": "Mitochondrie",
+      "sens": "Organite cytoplasmique où se déroule la respiration cellulaire."
+    },
+    {
+      "mot": "Glucose",
+      "sens": "Sucre simple (C6H12O6) constituant la principale source d’énergie des cellules."
+    },
+    {
+      "mot": "Glycogène",
+      "sens": "Forme de stockage du glucose dans le foie et les muscles."
+    },
+    {
+      "mot": "Homéotherme",
+      "sens": "Organisme capable de maintenir sa température interne constante (≈ 37 °C chez l’Homme)."
+    },
+    {
+      "mot": "Métabolisme de base",
+      "sens": "Dépense énergétique minimale indispensable au maintien des fonctions vitales au repos."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Bilan molaire de la respiration",
-      "enonce": "Écrire l'équation chimique balancée de la respiration cellulaire en précisant les réactifs et les produits. Quel est le rôle de la mitochondrie dans ce processus ?",
-      "corrige_etapes": [
-        "Étape 1 : Identifier les réactifs (glucose et dioxygène) et les produits (dioxyde de carbone, eau et énergie).",
-        "Étape 2 : Écrire l'équation équilibrée : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
-        "Étape 3 : Préciser que la mitochondrie est l'organite cellulaire siège de ces réactions d'oxydation productrices d'énergie."
-      ],
+      "niveau": "Application",
+      "titre": "Écrire et équilibrer le bilan de la respiration cellulaire",
+      "enonce": "1. Écrivez l’équation bilan équilibrée de la respiration cellulaire à partir du glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) et du dioxygène ($\\text{O}_2$).\n2. Précisez dans quel organite cellulaire elle se déroule et quelles sont les deux formes d’énergie libérées.",
+      "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,^{\\circ}\\text{C}$).",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Consommation de nutriments à Saint-Louis",
-      "enonce": "Un athlète de Saint-Louis court un 1000 mètres. Ses cellules musculaires consomment $30 \\text{ mmol}$ de glucose en quelques minutes. Calculez la quantité de dioxygène nécessaire en moles pour oxyder totalement cette quantité de glucose.",
-      "corrige_etapes": [
-        "Étape 1 : Rapporter le stœchiométrie de l'équation bilan : $1 \\text{ mol}$ de glucose nécessite $6 \\text{ mol}$ de $O_2$.",
-        "Étape 2 : Poser la règle de proportionnalité pour $30 \\text{ mmol}$ de glucose.",
-        "Étape 3 : Calculer : $30 \\text{ mmol} \\times 6 = 180 \\text{ mmol}$ de dioxygène."
-      ],
+      "niveau": "Application",
+      "titre": "Devenir des déchets de la respiration cellulaire",
+      "enonce": "La respiration cellulaire produit du dioxyde de carbone ($\\text{CO}_2$) et de l’eau ($\\text{H}_2\\text{O}$).\n1. Par quelle voie le $\\text{CO}_2$ quitte-t-il les muscles puis l’organisme ?\n2. Pourquoi qualifie-t-on le $\\text{CO}_2$ et l’eau de « déchets minéraux » ?",
+      "corrige": "1. Le $\\text{CO}_2$ diffuse de la cellule musculaire vers le sang, qui le transporte jusqu’aux poumons où il passe dans l’air alvéolaire pour être rejeté lors de l’expiration.\n2. Ce sont des molécules minérales simples issues de la dégradation totale du glucose ; elles ne contiennent plus d’énergie chimique exploitable par la cellule.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Analyse d'un effort physique",
-      "enonce": "Au cours d'un test d'effort sur ergocycle, on mesure la consommation d'oxygène d'un élève de troisième. Au repos, elle est de $0.25 \\text{ L/min}$. Lors d'un effort modéré, elle monte à $1.5 \\text{ L/min}$. Lors d'un effort intense, elle atteint $3.0 \\text{ L/min}$. Analysez ces variations.",
-      "corrige_etapes": [
-        "Étape 1 : Comparer les valeurs de consommation d' $O_2$ entre le repos et les différents paliers d'effort.",
-        "Étape 2 : Expliquer que l'augmentation de la consommation d' $O_2$ traduit l'augmentation de l'activité métabolique et respiratoire des cellules musculaires.",
-        "Étape 3 : Conclure que l'organisme s'adapte en intensifiant les échanges pour produire l'énergie nécessaire à la contraction musculaire."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Courbe montrant l'évolution de la consommation d'O2 en fonction du temps et de l'intensité de l'exercice physique."
+      "niveau": "Approfondissement",
+      "titre": "Comparaison d’un muscle au repos et en activité",
+      "enonce": "Le tableau ci-dessous donne les quantités de $\\text{O}_2$, de $\\text{CO}_2$ et de glucose mesurées dans $100\\text{ mL}$ de sang entrant et sortant d’un muscle de la cuisse :\n- Sang entrant : $\\text{O}_2 = 20\\text{ mL}$ ; $\\text{CO}_2 = 49\\text{ mL}$ ; glucose $= 90\\text{ mg}$.\n- Sang sortant (repos) : $\\text{O}_2 = 15\\text{ mL}$ ; $\\text{CO}_2 = 53\\text{ mL}$ ; glucose $= 80\\text{ mg}$.\n- Sang sortant (effort) : $\\text{O}_2 = 8\\text{ mL}$ ; $\\text{CO}_2 = 60\\text{ mL}$ ; glucose $= 55\\text{ mg}$.\n1. Calculez les quantités de $\\text{O}_2$ et de glucose prélevées, et de $\\text{CO}_2$ rejetées, au repos puis à l’effort.\n2. Quelle conclusion en tirez-vous sur le métabolisme du muscle ?",
+      "corrige": "1. **Au repos** (pour $100\\text{ mL}$ de sang) : $\\text{O}_2$ prélevé $= 5\\text{ mL}$ ; glucose prélevé $= 10\\text{ mg}$ ; $\\text{CO}_2$ rejeté $= 4\\text{ mL}$.\n**À l’effort** : $\\text{O}_2$ prélevé $= 12\\text{ mL}$ ; glucose prélevé $= 35\\text{ mg}$ ; $\\text{CO}_2$ rejeté $= 11\\text{ mL}$.\n2. Plus l’activité musculaire est intense, plus le muscle consomme de dioxygène et de glucose et plus il rejette de dioxyde de carbone, car ses besoins en énergie augmentent fortement.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Situation problème inspirée du BFEM",
-      "enonce": "Fatou, élève en classe de troisième à Ziguinchor, participe à une épreuve d'EPS. Après la course, elle ressent un essoufflement important et des battements cardiaques très rapides. Expliquez les causes physiologiques de cet état en faisant le lien avec la respiration cellulaire.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier le problème : essoufflement et accélération cardiaque post-effort.",
-        "Étape 2 : Relier l'effort physique à la consommation accrue de glucose et d' $O_2$ par les cellules musculaires via la respiration cellulaire mitochondriale.",
-        "Étape 3 : Expliquer que pour combler le manque d' $O_2$ et éliminer le $CO_2$ produit, les centres respiratoires et cardiaques stimulent les poumons et le cœur, d'où l'essoufflement et la tachycardie."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Thermorégulation pendant un match de football",
+      "enonce": "Après 45 minutes de football sous une température de $32\\,^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
+      "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,^{\\circ}\\text{C}$.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Suivi cardio-respiratoire à l’effort",
+      "enonce": "Lors d’une séance d’EPS à Dakar, on mesure chez une élève de 3ème la fréquence cardiaque (FC), la fréquence respiratoire (FR) et la consommation de dioxygène :\n- Repos : FC $= 70\\text{ batt/min}$, FR $= 15\\text{ mvt/min}$, $\\text{O}_2 = 0{,}25\\text{ L/min}$.\n- Course modérée : FC $= 125\\text{ batt/min}$, FR $= 28\\text{ mvt/min}$, $\\text{O}_2 = 1{,}4\\text{ L/min}$.\n- Sprint intense : FC $= 175\\text{ batt/min}$, FR $= 42\\text{ mvt/min}$, $\\text{O}_2 = 2{,}6\\text{ L/min}$.\n1. Décrivez l’évolution des trois paramètres en fonction de l’intensité de l’effort.\n2. Expliquez l’intérêt physiologique de l’augmentation simultanée de la FC et de la FR.\n3. Réalisez un schéma fonctionnel simple montrant les entrées et les sorties d’une cellule musculaire en activité.",
+      "corrige": "1. La fréquence cardiaque, la fréquence respiratoire et la consommation de dioxygène augmentent toutes trois proportionnellement à l’intensité de l’effort (la consommation de $\\text{O}_2$ est multipliée par plus de $10$ entre le repos et le sprint).\n2. L’augmentation de la FR enrichit plus rapidement le sang en $\\text{O}_2$ et évacue l’excès de $\\text{CO}_2$ au niveau des poumons ; l’augmentation de la FC accélère la circulation sanguine pour livrer plus vite $\\text{O}_2$ et glucose aux muscles actifs.\n3. Le schéma montre la cellule musculaire (avec mitochondrie) recevant Glucose + $\\text{O}_2$ du sang, et produisant Énergie utilisable (contraction) + Chaleur + Déchets ($\\text{CO}_2 + \\text{H}_2\\text{O}$).",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Réserves de glycogène et alimentation du sportif",
+      "enonce": "Deux athlètes préparent une course d’endurance de $10\\text{ km}$. Le premier a pris un repas riche en glucides lents (mil et riz) quelques heures avant l’épreuve ; le second est parti à jeun. Au bout de $6\\text{ km}$, le second ressent une faiblesse brutale (« coup de pompe ») liée à une hypoglycémie.\n1. Quel nutriment manque aux muscles du second athlète ? Sous quelle forme est-il normalement stocké dans le foie et les muscles ?\n2. Expliquez pourquoi le manque de ce nutriment empêche les muscles de maintenir leur effort, même si l’athlète respire normalement.\n3. Proposez deux conseils alimentaires et d’hydratation adaptés à un élève qui pratique du sport.",
+      "corrige": "1. Il manque du **glucose**. Il est normalement stocké sous forme de **glycogène** dans le foie et les muscles.\n2. La respiration cellulaire exige à la fois du **dioxygène** et du **glucose**. Même si les poumons fournissent suffisamment de $\\text{O}_2$, l’épuisement du glucose sanguin et des réserves de glycogène bloque la production d’énergie dans les mitochondries.\n3. Conseils : consommer des glucides complexes (mil, riz, pain) avant l’effort pour constituer des réserves de glycogène, et boire régulièrement de l’eau potable pour compenser les pertes sudorales.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'organite cellulaire responsable de la respiration cellulaire ?",
+      "question": "Quel est le but principal de la respiration cellulaire ?",
       "options": [
-        "Le noyau",
-        "La vacuole",
+        "Fabriquer du glucose",
+        "Libérer l’énergie contenue dans les nutriments (glucose) grâce au dioxygène",
+        "Produire du diazote",
+        "Refroidir le corps humain"
+      ],
+      "correctIndex": 1,
+      "explanation": "La respiration cellulaire oxyde le glucose pour fournir l’énergie nécessaire à la vie cellulaire."
+    },
+    {
+      "question": "Dans quel organite de la cellule a lieu l’oxydation complète du glucose ?",
+      "options": [
         "La mitochondrie",
+        "Le noyau",
+        "La paroi",
         "Le ribosome"
       ],
-      "correctIndex": 2,
-      "explanation": "La mitochondrie est l'organite clé où se produisent les réactions d'oxydation du glucose libérant l'énergie."
+      "correctIndex": 0,
+      "explanation": "La mitochondrie est le siège de la respiration cellulaire."
     },
     {
-      "question": "Quels sont les réactifs de la respiration cellulaire ?",
+      "question": "Quelle est la formule chimique du glucose ?",
+      "options": [
+        "CO2",
+        "H2O",
+        "C6H12O6",
+        "C2H5OH"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une molécule de glucose contient 6 atomes de carbone, 12 d’hydrogène et 6 d’oxygène."
+    },
+    {
+      "question": "Quels sont les déchets matériels produits par la respiration cellulaire ?",
       "options": [
         "Glucose et dioxygène",
-        "Dioxyde de carbone et eau",
-        "Acide lactique et eau",
-        "Glucose et azote"
-      ],
-      "correctIndex": 0,
-      "explanation": "La respiration cellulaire consomme du glucose et du dioxygène ($O_2$)."
-    },
-    {
-      "question": "Quels sont les déchets rejetés lors de la respiration cellulaire ?",
-      "options": [
-        "Glucose et oxygène",
-        "Dioxyde de carbone et eau",
-        "Acide aminé et urée",
-        "Ammoniaque uniquement"
+        "Dioxyde de carbone (CO2) et eau (H2O)",
+        "Alcool et acide lactique",
+        "Diazote et amidon"
       ],
       "correctIndex": 1,
-      "explanation": "Les sous-produits (déchets) de la respiration cellulaire sont le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$)."
+      "explanation": "La dégradation aérobie est complète et ne laisse que du CO2 et de l’eau."
     },
     {
-      "question": "Comment évolue la consommation de dioxygène par les muscles lors d'un effort physique ?",
+      "question": "Lors de la respiration cellulaire, quelle part approximative de l’énergie est libérée sous forme de chaleur ?",
       "options": [
-        "Elle diminue",
-        "Elle reste constante",
-        "Elle augmente",
-        "Elle s'annule"
+        "0 %",
+        "10 %",
+        "Environ 60 %",
+        "100 %"
       ],
       "correctIndex": 2,
-      "explanation": "L'effort physique nécessite plus d'énergie, ce qui entraîne une augmentation de la consommation de dioxygène par les cellules musculaires."
+      "explanation": "Environ 40 % deviennent de l’énergie utilisable et 60 % de la chaleur maintenant le corps à 37 °C."
     },
     {
-      "question": "Quelle est l'une des formes d'énergie libérée lors de la respiration cellulaire outre l'énergie chimique utile ?",
+      "question": "Comment appelle-t-on la forme de réserve du glucose dans le foie et les muscles ?",
       "options": [
-        "L'énergie lumineuse",
-        "L'énergie thermique (chaleur)",
-        "L'énergie nucléaire",
-        "L'énergie magnétique"
+        "L’hémoglobine",
+        "Le glycogène",
+        "La kératine",
+        "La cellulose"
       ],
       "correctIndex": 1,
-      "explanation": "Une partie de l'énergie libérée est dissipée sous forme de chaleur pour maintenir la température corporelle."
+      "explanation": "Le glycogène est un polymère de glucose stocké dans les cellules hépatiques et musculaires."
     },
     {
-      "question": "Quel phénomène cardiaque accompagne l'augmentation de l'effort physique ?",
+      "question": "Que signifie le terme « homéotherme » ?",
       "options": [
-        "Une bradycardie (ralentissement du cœur)",
-        "Un arrêt cardiaque temporaire",
-        "Une tachycardie (accélération du rythme cardiaque)",
-        "Aucune modification"
+        "Qui vit sans dioxygène",
+        "Qui maintient sa température interne constante quelle que soit la température extérieure",
+        "Qui ne transpire jamais",
+        "Qui ne consomme pas de glucose"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’espèce humaine est homéotherme : sa température interne reste proche de 37 °C."
+    },
+    {
+      "question": "Lors d’un effort musculaire intense, que font la fréquence cardiaque et la fréquence respiratoire ?",
+      "options": [
+        "Elles diminuent toutes les deux",
+        "Elles augmentent toutes les deux",
+        "Seule la fréquence cardiaque augmente",
+        "Elles restent constantes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elles augmentent ensemble pour accélérer l’apport de O2 et de glucose aux muscles."
+    },
+    {
+      "question": "Comment le sang sortant d’un muscle en activité se distingue-t-il du sang entrant ?",
+      "options": [
+        "Il est plus riche en O2 et en glucose",
+        "Il est plus pauvre en O2 et en glucose, et plus riche en CO2",
+        "Il a la même composition",
+        "Il ne contient plus de globules rouges"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le muscle consomme O2 et glucose et rejette du CO2 dans le sang veineux."
+    },
+    {
+      "question": "Quel est le rôle principal de la transpiration pendant le sport ?",
+      "options": [
+        "Produire du dioxygène",
+        "Évacuer l’excès de chaleur corporelle par évaporation",
+        "Augmenter la température du muscle",
+        "Apporter du glucose à la peau"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’évaporation de la sueur refroidit la surface du corps et évite l’hyperthermie."
+    },
+    {
+      "question": "Qu’est-ce que le métabolisme de base ?",
+      "options": [
+        "L’énergie dépensée lors d’un sprint",
+        "La dépense énergétique minimale de l’organisme au repos complet",
+        "La quantité de sueur perdue par heure",
+        "Le volume d’air dans les poumons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Même au repos absolu, l’organisme dépense de l’énergie pour le cœur, le cerveau, la respiration et la température."
+    },
+    {
+      "question": "Quelle quantité approximative d’énergie libère l’oxydation complète d’une mole de glucose ?",
+      "options": [
+        "≈ 120 kJ",
+        "≈ 500 kJ",
+        "≈ 2 860 kJ",
+        "0 kJ"
       ],
       "correctIndex": 2,
-      "explanation": "Le cœur bat plus vite pour acheminer rapidement le sang oxygéné vers les muscles en activité."
+      "explanation": "La respiration aérobie a un rendement élevé : environ 2 860 kJ libérés par mole de glucose."
     }
   ],
   "fiche_memo": [
-    "La respiration cellulaire est une oxydation du glucose par le dioxygène au sein des mitochondries.",
-    "Équation bilan : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
-    "Les mitochondries produisent l'énergie utile à la cellule et de la chaleur.",
-    "L'effort physique intensifie la consommation de glucose et de dioxygène par les muscles.",
-    "L'adaptation à l'effort se traduit par une augmentation du rythme respiratoire et de la fréquence cardiaque.",
-    "Le dioxyde de carbone et l'eau sont les déchets rejetés par la cellule lors de ce processus."
+    "La respiration cellulaire a lieu dans les **mitochondries** en présence de dioxygène (milieu aérobie).",
+    "Équation bilan : $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$ ($\\approx 2\\,860\\text{ kJ/mol}$).",
+    "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,^{\\circ}\\text{C}$).",
+    "Plus l’effort est intense, plus le muscle consomme de $\\text{O}_2$ et de glucose et rejette de $\\text{CO}_2$.",
+    "Adaptations à l’effort : hausse de la fréquence respiratoire, de la fréquence cardiaque et de la transpiration.",
+    "Réserves énergétiques : glucides lents stockés en glycogène (foie et muscles) + hydratation indispensable."
   ],
   "lexique": [
     {
-      "terme": "Respiration cellulaire",
-      "definition": "Ensemble des réactions biochimiques intracellulaires assurant la production d'énergie par oxydation des nutriments."
+      "terme": "Oxydation complète",
+      "definition": "Dégradation totale d’une molécule organique (glucose) en déchets minéraux (CO2 et H2O)."
     },
     {
-      "terme": "Mitochondrie",
-      "definition": "Organite cytoplasmique cellulaire spécialisé dans la production d'énergie par voie respiratoire."
+      "terme": "Débit sanguin",
+      "definition": "Volume de sang propulsé par le cœur ou traversant un organe en une minute."
     },
     {
-      "terme": "Oxydation",
-      "definition": "Réaction chimique impliquant la combinaison d'un corps avec le dioxygène."
+      "terme": "Thermorégulation",
+      "definition": "Ensemble des mécanismes maintenant la température du corps autour de 37 °C."
     },
     {
-      "terme": "Métabolisme",
-      "definition": "Ensemble des réactions chimiques qui se déroulent au sein d'un organisme vivant."
+      "terme": "Hypoglycémie",
+      "definition": "Baisse anormale du taux de glucose dans le sang, provoquant fatigue ou malaise."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Équation",
+      "front": "Écrivez le bilan complet de la respiration cellulaire.",
+      "back": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + Énergie utilisable + Chaleur (≈ 2 860 kJ/mol)."
     },
     {
-      "terme": "Fréquence cardiaque",
-      "definition": "Nombre de battements du cœur par minute."
+      "tag": "Organite",
+      "front": "Où se déroule la respiration cellulaire ?",
+      "back": "Dans les mitochondries, situées dans le cytoplasme des cellules."
     },
     {
-      "terme": "Capillaire sanguin",
-      "definition": "Vaisseau sanguin microscopique où s'effectuent les échanges entre le sang et les cellules."
+      "tag": "Énergie",
+      "front": "Quelles sont les deux destinations de l’énergie libérée par la respiration ?",
+      "back": "Environ 40 % en énergie utilisable (contraction musculaire, activités cellulaires) et 60 % en chaleur (maintien à 37 °C)."
+    },
+    {
+      "tag": "Muscle",
+      "front": "Que prélève et que rejette un muscle dans le sang ?",
+      "back": "Il prélève du dioxygène (O2) et du glucose, et rejette du dioxyde de carbone (CO2)."
+    },
+    {
+      "tag": "Effort",
+      "front": "Quelles adaptations cardio-respiratoires accompagnent un effort physique ?",
+      "back": "Augmentation de la fréquence respiratoire, du volume inspiré, de la fréquence cardiaque et du débit sanguin musculaire."
+    },
+    {
+      "tag": "Réserves",
+      "front": "Sous quelle forme le glucose est-il stocké dans le foie et les muscles ?",
+      "back": "Sous forme de glycogène."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-  "resume_court": "Étude de la respiration cellulaire au niveau des mitochondries, oxydation du glucose par le dioxygène, production d'énergie et adaptation de l'organisme lors de l'effort physique."
+  }
 }

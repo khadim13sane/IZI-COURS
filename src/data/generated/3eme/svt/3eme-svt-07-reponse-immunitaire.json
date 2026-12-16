@@ -1,245 +1,472 @@
 {
   "id": "3eme-svt-07-reponse-immunitaire",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
   "numero_chapitre": 7,
   "titre_chapitre": "L’immunité et la réponse immunitaire",
+  "resume_court": "Barrières naturelles, notions de soi et de non-soi (antigène), réaction inflammatoire et les 4 étapes de la phagocytose (immunité non spécifique), puis distinction avec la réponse immunitaire spécifique (anticorps, lymphocytes T, mémoire immunitaire).",
+  "accroche": "Une simple égratignure sur un terrain de sport laisse entrer des milliers de bactéries sous la peau : la plaie rougit, gonfle et chauffe, puis guérit souvent en quelques jours. Quelle armée invisible défend notre organisme à chaque instant ?",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Décrire les barrières naturelles de l'organisme et la réaction inflammatoire.",
-    "Expliquer les différentes étapes de la phagocytose.",
-    "Distinguer la réponse immunitaire humorale et la réponse immunitaire cellulaire.",
-    "Comprendre le rôle de la spécificité antigène-anticorps et de la mémoire immunitaire."
+    "Identifier les barrières naturelles de l’organisme et distinguer les notions de « soi » et de « non-soi » (antigène).",
+    "Décrire la réaction inflammatoire locale et les quatre étapes chronologiques de la phagocytose.",
+    "Distinguer l’immunité non spécifique (rapide, générale) de l’immunité spécifique (lente au premier contact, ciblée, avec mémoire).",
+    "Expliquer le rôle des anticorps (immunité humorale) et des lymphocytes T destructeurs (immunité cellulaire) dans l’élimination des microbes."
   ],
   "prerequis": [
-    "Notions de cellules et de tissus biologiques",
-    "Système circulatoire et circulation sanguine",
-    "Agents pathogènes (bactéries et virus)"
+    "Existence des micro-organismes (bactéries, virus, champignons, protozoaires) dans notre environnement.",
+    "Composition cellulaire du sang : globules rouges (hématies) et globules blancs (leucocytes)."
+  ],
+  "introduction": [
+    "Notre environnement fourmille de **micro-organismes** (bactéries, virus, parasites comme *Plasmodium* responsable du paludisme). Si certains sont utiles (flore intestinale), d’autres sont **pathogènes** : leur entrée dans l’organisme constitue la **contamination**, suivie de leur multiplication appelée **infection**.",
+    "Pour préserver son intégrité, le corps humain dispose d’un ensemble de défenses appelé **immunité**. Celle-ci repose sur la capacité à reconnaître ce qui lui appartient (le **soi**) et à éliminer tout élément étranger (le **non-soi** ou **antigène**) grâce à deux lignes de défense complémentaires : la réponse **non spécifique** et la réponse **spécifique**."
+  ],
+  "problematique": "Comment l’organisme reconnaît-il un agent étranger et par quels mécanismes successifs (non spécifiques puis spécifiques) parvient-il à le neutraliser et à l’éliminer ?",
+  "schemas": [
+    {
+      "id": "svt-3e-07-phagocytose-immunite",
+      "titre": "Les 4 étapes de la phagocytose et les deux types de réponses immunitaires",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 étapes de la phagocytose et distinction immunité non spécifique et spécifique\">\n  <defs>\n    <marker id=\"arrPhag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">La phagocytose (4 étapes) et les deux volets de la réponse immunitaire</text>\n\n  <!-- Étape 1 : Adhésion -->\n  <rect x=\"16\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"38\" cy=\"56\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"38\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"108\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a5f\">Adhésion</text>\n  <!-- Phagocyte -->\n  <path d=\"M44 136 C36 106 66 88 94 94 C118 98 128 118 122 142 C116 164 84 172 60 162 C48 156 46 146 44 136 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"76\" cy=\"132\" rx=\"16\" ry=\"12\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Bactérie -->\n  <rect x=\"128\" y=\"122\" width=\"28\" height=\"14\" rx=\"7\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.2\"/>\n  <text x=\"100\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Le phagocyte se colle</text>\n  <text x=\"100\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">au microbe (bactérie)</text>\n\n  <path d=\"M187 122 L201 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 2 : Ingestion -->\n  <rect x=\"204\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"226\" cy=\"56\" r=\"11\" fill=\"#0f766e\"/><text x=\"226\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"296\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Ingestion</text>\n  <!-- Phagocyte avec pseudopodes -->\n  <path d=\"M232 134 C228 104 260 88 292 94 C312 98 334 100 344 112 C332 118 312 114 306 128 C312 142 332 140 344 146 C332 162 296 168 264 162 C242 158 234 148 232 134 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"268\" cy=\"130\" rx=\"15\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <rect x=\"314\" y=\"121\" width=\"26\" height=\"14\" rx=\"7\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.2\"/>\n  <text x=\"288\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Des pseudopodes englobent</text>\n  <text x=\"288\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">le microbe dans une vésicule</text>\n\n  <path d=\"M375 122 L389 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 3 : Digestion -->\n  <rect x=\"392\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"414\" cy=\"56\" r=\"11\" fill=\"#d97706\"/><text x=\"414\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"484\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Digestion</text>\n  <path d=\"M420 132 C416 102 454 88 486 94 C518 100 532 122 524 146 C514 166 474 170 444 160 C426 154 422 144 420 132 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"452\" cy=\"128\" rx=\"14\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Phagosome + débris + enzymes -->\n  <circle cx=\"496\" cy=\"132\" r=\"18\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"490\" cy=\"128\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"500\" cy=\"136\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"502\" cy=\"126\" r=\"2.5\" fill=\"#dc2626\"/>\n  <circle cx=\"489\" cy=\"138\" r=\"2.5\" fill=\"#d97706\"/>\n  <text x=\"476\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Les enzymes digestives</text>\n  <text x=\"476\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">détruisent le microbe</text>\n\n  <path d=\"M563 122 L577 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 4 : Rejet des déchets -->\n  <rect x=\"580\" y=\"36\" width=\"164\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"602\" cy=\"56\" r=\"11\" fill=\"#7c3aed\"/><text x=\"602\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"670\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#6d28d9\">Rejet (exocytose)</text>\n  <path d=\"M604 132 C600 104 634 88 666 94 C692 98 704 114 700 124 L688 128 L700 136 C702 152 678 168 646 162 C618 158 606 146 604 132 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"638\" cy=\"128\" rx=\"14\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Débris rejetés -->\n  <circle cx=\"712\" cy=\"122\" r=\"3\" fill=\"#64748b\"/>\n  <circle cx=\"722\" cy=\"130\" r=\"2.5\" fill=\"#64748b\"/>\n  <circle cx=\"716\" cy=\"140\" r=\"3\" fill=\"#64748b\"/>\n  <text x=\"662\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Expulsion des débris</text>\n  <text x=\"662\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">microbiens hors de la cellule</text>\n\n  <!-- Comparatif bas : Non spécifique vs Spécifique -->\n  <rect x=\"16\" y=\"222\" width=\"356\" height=\"104\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n  <circle cx=\"38\" cy=\"244\" r=\"11\" fill=\"#0f766e\"/><text x=\"38\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"58\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">Immunité non spécifique (innée)</text>\n  <text x=\"30\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Barrières naturelles + inflammation + phagocytose</text>\n  <text x=\"30\" y=\"288\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Action immédiate contre TOUS les microbes</text>\n  <text x=\"30\" y=\"306\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Sans mémoire immunitaire</text>\n\n  <rect x=\"388\" y=\"222\" width=\"356\" height=\"104\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.5\"/>\n  <circle cx=\"410\" cy=\"244\" r=\"11\" fill=\"#4338ca\"/><text x=\"410\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"430\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3730a3\">Immunité spécifique (acquise)</text>\n  <text x=\"402\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Lymphocytes B (anticorps) et Lymphocytes T (lyse)</text>\n  <text x=\"402\" y=\"288\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Ciblée contre UN antigène précis (plus lente au 1er contact)</text>\n  <text x=\"402\" y=\"306\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Douée de mémoire immunitaire durable</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Adhésion : le phagocyte se fixe à la surface du micro-organisme étranger"
+        },
+        {
+          "num": 2,
+          "label": "Ingestion (endocytose) : des pseudopodes englobent le microbe dans une vésicule"
+        },
+        {
+          "num": 3,
+          "label": "Digestion : les enzymes digestives détruisent le microbe à l’intérieur de la vésicule"
+        },
+        {
+          "num": 4,
+          "label": "Rejet (exocytose) : les débris microbiens digérés sont expulsés hors du phagocyte"
+        },
+        {
+          "num": 5,
+          "label": "Immunité non spécifique : défense immédiate, identique quel que soit le microbe"
+        },
+        {
+          "num": 6,
+          "label": "Immunité spécifique : défense ciblée par les lymphocytes B et T avec mémoire"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment appelle-t-on toute molécule étrangère capable de déclencher une réponse immunitaire ?",
+      "options": [
+        "Un anticorps",
+        "Un antigène",
+        "Une enzyme",
+        "Une hormone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un antigène est une molécule appartenant au non-soi qui est reconnue comme étrangère et déclenche une défense."
+    },
+    {
+      "question": "Quels sont les quatre signes classiques d’une réaction inflammatoire locale autour d’une plaie ?",
+      "options": [
+        "Froid, pâleur, sécheresse, sommeil",
+        "Rougeur, chaleur, gonflement (œdème), douleur",
+        "Fièvre, toux, éternuement, frissons",
+        "Bleu, démangeaison, perte de sang, cicatrice"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dilatation des capillaires et la sortie de plasma et de phagocytes provoquent rougeur, chaleur, gonflement et douleur."
+    },
+    {
+      "question": "Quelle cellule immunitaire réalise la phagocytose d’une bactérie ?",
+      "options": [
+        "Le globule rouge",
+        "Le phagocyte (macrophage ou polynucléaire)",
+        "La plaquette sanguine",
+        "Le neurone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les phagocytes sont des globules blancs capables d’ingérer et de digérer les microbes."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Défense immédiate non spécifique : barrières naturelles, inflammation et phagocytose",
-      "explication_complete": [
-        "L'organisme humain est constamment exposé à un environnement riche en micro-organismes pathogènes (bactéries, virus, champignons, parasites). Pour préserver son intégrité, il dispose de lignes de défense successives. La première ligne est constituée par les barrières naturelles qui s'opposent à l'entrée des agents étrangers. Ces barrières sont de deux types : physiques et chimiques.",
-        "Les barrières physiques comprennent la peau, constituée de cellules jointives kératinisées, et les muqueuses qui tapissent les voies respiratoires, digestives et urogénitales. Les barrières chimiques regroupent les sécrétions corporelles telles que les larmes, la sueur, la salive et le suc gastrique, qui possèdent des propriétés antiseptiques ou un pH défavorable au développement des microbes.",
-        "Si ces barrières naturelles sont franchies, par exemple lors d'une blessure ou d'une piqûre d'insecte survenue dans la région de Dakar, l'organisme déclenche immédiatement une réaction immunitaire innée, non spécifique, appelée réaction inflammatoire. Cette réaction se manifeste par quatre signes cardinaux : la rougeur, la chaleur, le gonflement (œdème) et la douleur. La rougeur et la chaleur sont dues à une vasodilatation locale des capillaires sanguins, augmentant l'afflux de sang. Le gonflement résulte de la sortie de plasma et de leucocytes (globules blancs) hors des vaisseaux. La douleur est provoquée par la compression des terminaisons nerveuses par l'œdème.",
-        "Au site de l'inflammation, les leucocytes, en particulier les phagocytes (macrophages et polynucléaires neutrophiles), interviennent pour neutraliser l'intrus par un processus biologique fondamental appelé la phagocytose. Ce mécanisme se déroule en quatre étapes chronologiques rigoureuses : l'adhésion, l'ingestion, la digestion et le rejet des débris."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Barrières naturelles, soi et non-soi",
+      "chapeau": "Avant même l’intervention des globules blancs, l’organisme oppose une première ligne de protection physique et chimique aux microbes.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Les signes cardinaux de l'inflammation",
-          "contenu": "Toute agression tissulaire locale provoque une réaction inflammatoire stéréotypée caractérisée par la tétrade classique : rougeur, chaleur, tuméfaction (œdème) et douleur.",
-          "conclusion": "Ces signes traduisent l'augmentation du débit sanguin local et le recrutement des cellules immunitaires."
+          "lettre": "A",
+          "titre": "Les barrières naturelles contre la contamination",
+          "paragraphes": [
+            "La **peau** intacte forme une barrière mécanique imperméable aux microbes. Les **muqueuses** (voies respiratoires, digestives et génitales) tapissent les cavités internes et sécrètent du **mucus** qui piège les poussières et bactéries.",
+            "À ces barrières mécaniques s’ajoutent des **barrières chimiques** : l’acidité de la sueur et du suc gastrique, les enzymes antiseptiques (lysozyme) des larmes et de la salive, ainsi que la flore microbienne bénéfique qui empêche l’installation de microbes pathogènes. Une blessure ou une brûlure rompt cette barrière et permet la **contamination**."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Décrire les étapes de la phagocytose",
-          "contenu": "Pour restituer correctement le mécanisme de la phagocytose, il faut impérativement suivre l'ordre séquentiel suivant :\n1. Adhésion : contact entre le phagocyte et l'élément étranger.\n2. Ingestion : émission de prolongements cytoplasmiques (pseudopodes) qui englobent l'élément dans une vésicule.\n3. Digestion : fusion de la vésicule avec des lysosomes riches en enzymes hydrolytiques.\n4. Rejet : expulsion des déchets cellulaires hors de la cellule phagocytaire.",
-          "conclusion": "La phagocytose permet d'éliminer la grande majorité des agents infectieux sans intervention préalable d'anticorps."
+          "lettre": "B",
+          "titre": "Reconnaissance du soi et du non-soi (antigène)",
+          "paragraphes": [
+            "Chaque cellule de notre corps porte à sa surface des marqueurs moléculaires propres à l’individu : c’est le **soi**, toléré par notre système immunitaire. Toute structure qui ne porte pas ces marqueurs (bactérie, virus, toxine microbienne, cellule greffée d’un donneur incompatible ou cellule devenue cancéreuse) appartient au **non-soi**.",
+            "Une molécule étrangère capable de déclencher une réaction immunitaire est appelée **antigène**. La capacité de l’organisme à éliminer le non-soi tout en respectant le soi définit l’**immunité**."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "ANTIGÈNE ET ANTICORPS",
+          "contenu": "Un antigène est une molécule étrangère (non-soi) qui déclenche une réaction immunitaire. Un anticorps est une protéine en forme de Y fabriquée par l’organisme (lymphocytes B) pour neutraliser spécifiquement un antigène donné."
+        }
+      ]
     },
     {
-      "titre": "2. Réponse spécifique lente : lymphocytes B et T",
-      "explication_complete": [
-        "Lorsque la réaction non spécifique ne suffit pas à éliminer l'agent pathogène, l'organisme met en place une réponse immunitaire adaptative, dite spécifique. Cette réponse est dirigée contre un antigène particulier, c'est-à-dire toute substance étrangère capable de déclencher une réaction immunitaire.",
-        "La réponse spécifique fait intervenir des lymphocytes, qui sont des globules blancs produits dans la moelle osseuse. On distingue deux grandes familles de lymphocytes : les lymphocytes B (LB) et les lymphocytes T (LT). Les lymphocytes B maturent dans la moelle osseuse et sont responsables de la réponse immunitaire humorale. Les lymphocytes T maturent dans le thymus et assurent la réponse immunitaire à médiation cellulaire.",
-        "La réponse humorale repose sur la production de molécules protéiques solubles appelées anticorps, sécrétés par des lymphocytes B transformés en plasmocytes. Chaque anticorps est spécifique d'un antigène donné. Lorsqu'il rencontre l'antigène correspondant, l'anticorps se fixe sur lui pour former un complexe antigène-anticorps, neutralisant ainsi l'agent pathogène et facilitant sa destruction par phagocytose.",
-        "La réponse cellulaire, quant à elle, ne nécessite pas d'anticorps libres. Elle met en jeu les lymphocytes T cytotoxiques (ou lymphocytes T tueurs). Ces cellules reconnaissent les cellules infectées par un virus ou les cellules tumorales, s'y fixent et libèrent des substances chimiques perforantes qui provoquent la lyse (la destruction) de la cellule cible."
+      "chiffre": "II",
+      "titre": "La réponse immunitaire non spécifique : inflammation et phagocytose",
+      "chapeau": "Dès qu’un microbe franchit la peau ou une muqueuse, une défense immédiate et identique quel que soit l’agresseur se met en place.",
+      "schema_ids": [
+        "svt-3e-07-phagocytose-immunite"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Dualité de la réponse immunitaire adaptative",
-          "contenu": "La réponse spécifique se divise en deux voies complémentaires :\n- La voie humorale (médiée par les anticorps et les lymphocytes B).\n- La voie cellulaire (médiée par les lymphocytes T cytotoxiques).",
-          "conclusion": "L'organisme adapte la nature de sa riposte selon la localisation de l'agent infectieux (extracellulaire ou intracellulaire)."
+          "lettre": "A",
+          "titre": "La réaction inflammatoire locale",
+          "paragraphes": [
+            "Lors d’une piqûre ou d’une coupure (par exemple une écharde ou un clou rouillé), les capillaires sanguins de la zone blessée se dilatent et laissent passer du plasma ainsi que des globules blancs appelés **phagocytes** (phénomène de **diapédèse**).",
+            "Cette mobilisation rapide se manifeste par quatre signes caractéristiques : **rougeur** et **chaleur** (afflux de sang), **gonflement** ou œdème (sortie de plasma) et **douleur** (stimulation des terminaisons nerveuses). Son but est d’amener rapidement les phagocytes au contact des microbes."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente entre antigène et anticorps",
-          "contenu": "Ne pas confondre l'antigène, qui est l'élément déclencheur étranger (toxine, bactérie, virus), avec l'anticorps, qui est la molécule de défense fabriquée par l'organisme.",
-          "conclusion": "La liaison entre les deux obéit à un principe strict de complémentarité spatiale (clé-serrure)."
+          "lettre": "B",
+          "titre": "Les quatre étapes de la phagocytose",
+          "paragraphes": [
+            "Sur le lieu de l’infection, les phagocytes (polynucléaires et macrophages) détruisent les microbes en quatre étapes successives : (1) **Adhésion** du phagocyte à la surface du microbe ; (2) **Ingestion** (ou endocytose) grâce à des prolongements cytoplasmiques appelés **pseudopodes** qui enferment le microbe dans une vésicule ; (3) **Digestion** du microbe par des enzymes ; (4) **Rejet des déchets** (exocytose) à l’extérieur de la cellule.",
+            "Cette défense est dite **non spécifique** car elle s’attaque de la même manière à n’importe quel micro-organisme. Lorsque le combat est intense, l’accumulation de phagocytes morts et de débris bactériens forme le **pus**. Désinfecter immédiatement une plaie (eau propre, savon, antiseptique) aide les phagocytes à éviter une surinfection."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "POURQUOI LA PHAGOCYTOSE EST-ELLE NON SPÉCIFIQUE ?",
+          "contenu": "La phagocytose est immédiate (elle agit en quelques minutes), naturelle (présente dès la naissance) et non spécifique (elle s’exerce contre tout microbe sans distinction), mais elle ne laisse aucune mémoire immunitaire."
+        }
+      ]
     },
     {
-      "titre": "3. Mémoire immunitaire et principe de la vaccination",
-      "explication_complete": [
-        "L'une des caractéristiques fondamentales du système immunitaire adaptatif est sa capacité à garder en mémoire les contacts antérieurs avec les agents pathogènes. C'est la mémoire immunitaire.",
-        "Lors d'un premier contact avec un antigène (primoinfection), la réponse immunitaire spécifique est lente à s'établir et d'intensité modérée, car il faut du temps pour sélectionner et multiplier les lymphocytes spécifiques. Au cours de cette phase, des lymphocytes B et T mémoires sont générés et persistent de longs mois, voire des années dans l'organisme.",
-        "Lors d'un contact ultérieur avec le même antigène, la réponse secondaire est beaucoup plus rapide, plus intense et de plus longue durée. L'élimination du pathogène se fait avant l'apparition des moindres symptômes de la maladie. C'est sur ce principe biologique précis que repose la vaccination, stratégie de prévention essentielle promue par le Programme Élargi de Vaccination (PEV) au Sénégal.",
-        "La vaccination consiste à introduire dans l'organisme un antigène atténué ou inactivé (inoffensif mais conservant son pouvoir immunogène). L'organisme développe une réponse primaire et constitue un stock de lymphocytes mémoires, garantissant une protection durable contre des infections graves telles que la rougeole, le tétanos ou la poliomyélite."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "La réponse immunitaire spécifique : anticorps, lymphocytes T et mémoire",
+      "chapeau": "Si la phagocytose ne suffit pas à stopper l’infection, les ganglions lymphatiques gonflent : une réponse spécifique, plus lente au premier contact mais redoutablement efficace, prend le relais.",
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Interprétation d'une courbe de production d'anticorps",
-          "contenu": "Enoncé : On mesure la concentration d'anticorps dans le sang d'un patient suite à deux injections d'un même vaccin à un mois d'intervalle. \nRésolution :\n- Première injection : Apparition lente des anticorps après un temps de latence de 10 jours, pic faible.\n- Deuxième injection (rappel) : Augmentation immédiate, massive et prolongée de la concentration d'anticorps.\nConclusion : La seconde injection met en évidence l'efficacité de la mémoire immunitaire.",
-          "conclusion": "Les rappels vaccinaux sont indispensables pour entretenir le taux d'anticorps protecteurs."
+          "lettre": "A",
+          "titre": "Réponse à médiation humorale (lymphocytes B et anticorps)",
+          "paragraphes": [
+            "Face à des microbes extracellulaires (bactéries, toxines comme la toxine tétanique), certains globules blancs appelés **lymphocytes B** reconnaissent l’antigène précis, se multiplient et se transforment en cellules sécrétrices d’**anticorps**.",
+            "Les anticorps libérés dans le plasma se fixent de manière **spécifique** sur l’antigène qui a provoqué leur fabrication (comme une clé dans sa serrure), formant un **complexe antigène-anticorps** (neutralisation ou agglutination). Ce complexe neutralise le microbe et facilite son élimination par les phagocytes."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Réponse à médiation cellulaire (lymphocytes T) et mémoire immunitaire",
+          "paragraphes": [
+            "Lorsque les microbes pénètrent à l’intérieur des cellules de l’organisme (cas des **virus** comme la rougeole, la grippe ou l’hépatite B), les anticorps ne peuvent plus les atteindre directement. Les **lymphocytes T tueurs** (cytotoxiques) reconnaissent alors les cellules infectées et les détruisent par contact direct (lyse cellulaire), stoppant ainsi la multiplication virale.",
+            "Enfin, après une première infection (ou une vaccination), une partie des lymphocytes B et T est conservée sous forme de **cellules mémoires**. Lors d’un second contact avec le même antigène, la réponse immunitaire sera beaucoup plus **rapide**, plus **intense** et plus **durable** : c’est le principe de la **mémoire immunitaire**."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "SÉROPOSITIVITÉ : BIEN COMPRENDRE LE TERME",
+          "contenu": "Être séropositif pour un microbe donné signifie simplement que l’on possède dans son sérum (plasma) des anticorps spécifiques dirigés contre cet antigène. On peut être séropositif contre la rougeole après un vaccin (signe de protection) ou séropositif au VIH après une contamination."
+        }
+      ]
+    }
+  ],
+  "conclusion": "L’organisme se défend contre les agressions microbiennes grâce à une stratégie graduée : barrières naturelles, réaction inflammatoire et phagocytose non spécifique en première ligne, puis réponse spécifique assurée par les lymphocytes B (anticorps) et les lymphocytes T (destruction des cellules infectées) avec constitution d’une mémoire immunitaire durable.",
+  "vocabulaire": [
+    {
+      "mot": "Contamination",
+      "sens": "Pénétration d’un micro-organisme pathogène dans l’organisme."
+    },
+    {
+      "mot": "Infection",
+      "sens": "Multiplication d’un micro-organisme pathogène à l’intérieur de l’organisme."
+    },
+    {
+      "mot": "Antigène",
+      "sens": "Molécule étrangère (non-soi) capable de déclencher une réponse immunitaire."
+    },
+    {
+      "mot": "Anticorps",
+      "sens": "Protéine produite par les lymphocytes B capable de se fixer spécifiquement sur un antigène."
+    },
+    {
+      "mot": "Phagocytose",
+      "sens": "Ingestion et digestion d’un microbe par un globule blanc phagocyte."
+    },
+    {
+      "mot": "Diapédèse",
+      "sens": "Passage des globules blancs à travers la paroi des capillaires sanguins vers les tissus infectés."
+    },
+    {
+      "mot": "Mémoire immunitaire",
+      "sens": "Capacité du système immunitaire à réagir plus vite et plus fort lors d’un second contact avec le même antigène."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Analyse d'une blessure cutanée",
-      "enonce": "Fatou, élève en classe de troisième à Thiès, se blesse au genou en jouant au football. Quelques heures plus tard, elle constate que la zone autour de la plaie est rouge, chaude, gonflée et douloureuse. 1. Nommez cette réaction de l'organisme. 2. Expliquez l'origine de la rougeur et du gonflement observés.",
-      "corrige_etapes": [
-        "1. Il s'agit de la réaction inflammatoire locale, qui constitue la réponse immunitaire non spécifique de l'organisme.",
-        "2. La rougeur est provoquée par la vasodilatation des capillaires sanguins qui amènent un afflux important de sang au niveau de la lésion. Le gonflement (œdème) est dû à la sortie du plasma sanguin et des globules blancs hors des vaisseaux sanguins vers les tissus lésés."
-      ],
-      "necessite_schema": false
+      "niveau": "Application",
+      "titre": "Ordonner les étapes de la phagocytose",
+      "enonce": "Remettez dans l’ordre chronologique les quatre étapes suivantes de la phagocytose et rédigez une phrase courte pour décrire chacune : (a) Digestion du microbe ; (b) Rejet des débris ; (c) Adhésion du phagocyte au microbe ; (d) Ingestion grâce aux pseudopodes.",
+      "corrige": "Ordre chronologique : **(c) Adhésion** (le phagocyte entre en contact avec le microbe) → **(d) Ingestion** (les pseudopodes englobent le microbe dans une vésicule) → **(a) Digestion** (des enzymes détruisent le microbe) → **(b) Rejet des débris** (exocytose des restes microbiens).",
+      "necessite_schema": true
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Les étapes de la phagocytose",
-      "enonce": "Au cours de la réaction inflammatoire, des globules blancs particuliers interviennent pour détruire les bactéries entrées dans l'organisme. 1. Quel est le nom de ces cellules ? 2. Décrivez les quatre étapes successives de la destruction d'une bactérie par ces cellules.",
-      "corrige_etapes": [
-        "1. Ces cellules sont les phagocytes (polynucléaires neutrophiles et macrophages).",
-        "2. Les quatre étapes sont : a) L'adhésion du phagocyte à la bactérie ; b) L'ingestion de la bactérie grâce à l'émission de pseudopodes ; c) La digestion de la bactérie à l'aide d'enzymes contenues dans les lysosomes ; d) Le rejet des débris cellulaires hors du phagocyte."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma séquentiel en 4 vignettes montrant un macrophage capturant, englobant, digérant et rejetant une bactérie."
+      "niveau": "Application",
+      "titre": "Distinguer immunité non spécifique et immunité spécifique",
+      "enonce": "Classez chacune des affirmations suivantes dans « Immunité non spécifique » ou « Immunité spécifique » :\n1. Elle agit immédiatement après une coupure.\n2. Elle fait intervenir des anticorps dirigés contre un seul antigène.\n3. Elle détruit indifféremment toute bactérie par phagocytose.\n4. Elle laisse une mémoire immunitaire durable.",
+      "corrige": "- **Immunité non spécifique** : affirmations **1** (action immédiate) et **3** (phagocytose contre toute bactérie).\n- **Immunité spécifique** : affirmations **2** (anticorps ciblés) et **4** (mémoire immunitaire).",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Diffrenciation des réponses immunitaires spécifiques",
-      "enonce": "On injecte deux souches différentes de pathogènes à des lots de souris. Le lot A reçoit des bactéries extracellulaires, tandis que le lot B reçoit des virus intracellulaires. 1. Quel type de réponse immunitaire spécifique sera principalement mobilisé pour le lot A ? Justifiez. 2. Quel type de réponse immunitaire spécifique sera mobilisé pour le lot B ? Justifiez.",
-      "corrige_etapes": [
-        "1. Pour le lot A (bactéries extracellulaires), c'est la réponse immunitaire humorale qui est mobilisée. Les lymphocytes B produisent des anticorps spécifiques qui neutralisent les bactéries présentes dans les liquides circulants.",
-        "2. Pour le lot B (virus intracellulaires), c'est la réponse immunitaire cellulaire qui est mobilisée. Les lymphocytes T cytotoxiques interviennent pour détruire directement les cellules infectées par le virus."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Spécificité des anticorps (expérience sur des souris)",
+      "enonce": "On injecte à une souris A guérie du tétanos une dose mortelle de toxine tétanique : elle survit. On injecte à une souris B, également guérie du tétanos, une dose mortelle de toxine diphtérique : elle meurt.\n1. Pourquoi la souris A survit-elle à la toxine tétanique ?\n2. Que prouve la mort de la souris B quant à la propriété des anticorps antitétaniques ?",
+      "corrige": "1. La souris A possède dans son sang des **anticorps antitétaniques** (et des lymphocytes mémoires) qui neutralisent immédiatement la toxine tétanique.\n2. La mort de la souris B montre que les anticorps antitétaniques ne protègent pas contre la toxine diphtérique : la réponse immunitaire par anticorps est strictement **spécifique** d’un antigène donné.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Interprétation d'un graphique de vaccination (Contexte BFEM)",
-      "enonce": "Le tableau ci-dessous indique la concentration d'anticorps antitétaniques dans le sang d'un individu en fonction du temps suite à une première injection de vaccin (jour 0) et à un rappel (jour 30). \n- Jour 0 : 0 Unité/mL\n- Jour 10 : 2 Unités/mL\n- Jour 30 (Rappel) : 1 Unité/mL\n- Jour 33 : 50 Unités/mL\n- Jour 40 : 120 Unités/mL\n1. Tracez l'allure de la courbe de la concentration d'anticorps en fonction du temps. 2. Comparez la vitesse et l'intensité de la production d'anticorps après la première injection et après le rappel. 3. Déduisez la propriété du système immunitaire mise en évidence par cette expérience.",
-      "corrige_etapes": [
-        "1. Tracé de la courbe : axe des abscisses pour le temps en jours, axe des ordonnées pour la concentration d'anticorps. On observe un premier pic faible vers le jour 10, puis une chute, suivie d'une explosion de la concentration après le jour 30.",
-        "2. Comparaison : Après la première injection, la production est lente (latence de 10 jours) et faible (pic à quelques unités). Après le rappel, la production est immédiate, très rapide et atteint un pic considérablement plus élevé (120 Unités/mL).",
-        "3. Propriété mise en évidence : Il s'agit de la mémoire immunitaire, qui permet à l'organisme de réagir beaucoup plus efficacement lors d'un contact ultérieur avec le même antigène."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Graphique cartésien représentant la concentration d'anticorps (en U/mL) en ordonnée en fonction du temps en jours en abscisse, avec deux pics distincts."
+      "niveau": "Approfondissement",
+      "titre": "Expliquer une plaie infectée et le gonflement des ganglions",
+      "enonce": "En jouant pieds nus dans la cour, un élève de 3ème à Ziguinchor se blesse au talon avec une épine. Deux jours plus tard, la plaie est rouge, chaude, gonflée et douloureuse, et un ganglion de l’aine devient palpable.\n1. Nommez la réaction locale observée au talon et expliquez l’origine de la rougeur et du gonflement.\n2. Que signifie le gonflement du ganglion de l’aine ?",
+      "corrige": "1. Il s’agit de la **réaction inflammatoire locale**. La **rougeur** est due à la dilatation des capillaires sanguins (afflux de sang) et le **gonflement** (œdème) à la sortie de plasma et de phagocytes dans les tissus.\n2. Le gonflement du ganglion de l’aine indique que les microbes ont dépassé la défense locale et que les **lymphocytes se multiplient activement** dans le ganglion pour lancer la **réponse immunitaire spécifique**.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Mise en évidence des deux voies de l’immunité spécifique",
+      "enonce": "On réalise deux expériences de transfert d’immunité à partir d’une souris immunisée contre la bactérie X (qui libère une toxine dans le sang) et d’une souris immunisée contre le virus Y (qui infecte les cellules du foie) :\n- Expérience 1 : on injecte du sérum (liquide sans cellules) de la souris immunisée contre X à une souris neuve, puis on lui injecte la toxine X → la souris survit.\n- Expérience 2 : on injecte du sérum de la souris immunisée contre Y à une souris neuve, puis on lui inocule le virus Y → la souris meurt ; mais si on lui transfère les lymphocytes T de la souris immunisée contre Y, elle survit.\n\n1. Analysez l’expérience 1 et nommez le type de réponse immunitaire mis en jeu contre la toxine X.\n2. Analysez l’expérience 2 et expliquez pourquoi le sérum ne suffit pas contre le virus Y.\n3. Déduisez le nom et le rôle des cellules responsables de la guérison dans l’expérience 2.",
+      "corrige": "1. Dans l’expérience 1, le **sérum** (qui contient les **anticorps** sans cellules) suffit à protéger la souris contre la toxine X. Il s’agit d’une **réponse immunitaire spécifique à médiation humorale**.\n2. Dans l’expérience 2, le sérum ne protège pas car le virus Y se multiplie **à l’intérieur des cellules** du foie, hors de portée des anticorps.\n3. Ce sont les **lymphocytes T cytotoxiques (tueurs)** qui assurent la guérison en détruisant directement les cellules infectées par le virus Y : c’est la **réponse immunitaire spécifique à médiation cellulaire**.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Réponse primaire et réponse secondaire",
+      "enonce": "Lors d’une étude immunologique, on mesure le taux d’anticorps anti-antigène A dans le sang d’un animal après un 1er contact (jour 0) puis après un 2e contact avec le même antigène A (jour 30) :\n- Après le 1er contact : les anticorps apparaissent au jour 7 et atteignent un pic de $20$ unités au jour 14.\n- Après le 2e contact : les anticorps augmentent dès le jour 32 et atteignent un pic de $200$ unités au jour 36, puis restent élevés plusieurs mois.\n\n1. Comparez le délai d’apparition et l’intensité de la production d’anticorps entre le 1er et le 2e contact.\n2. Quelle propriété fondamentale du système immunitaire est ainsi démontrée ?\n3. Expliquez brièvement quelles cellules permettent cette réaction améliorée lors du 2e contact.",
+      "corrige": "1. Lors du 2e contact (**réponse secondaire**), le délai est beaucoup plus **court** (2 jours au lieu de 7 jours) et la production d’anticorps est **10 fois plus intense** ($200$ unités contre $20$) et plus durable.\n2. Cette expérience démontre l’existence de la **mémoire immunitaire**.\n3. Lors du 1er contact, l’organisme a conservé des **lymphocytes B mémoires** spécifiques de l’antigène A, capables de se multiplier et de produire massivement des anticorps dès la réapparition de cet antigène.",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la première ligne de défense de l'organisme contre les agents pathogènes ?",
+      "question": "Laquelle de ces structures constitue une barrière naturelle mécanique contre les microbes ?",
       "options": [
-        "Les lymphocytes T",
-        "La peau et les muqueuses",
-        "Les anticorps circulants",
-        "La rate et les ganglions"
+        "Les globules rouges",
+        "La peau intacte",
+        "Les anticorps",
+        "L’urée"
       ],
       "correctIndex": 1,
-      "explanation": "La peau et les muqueuses constituent les barrières physiques et chimiques naturelles qui empêchent l'entrée des microbes."
+      "explanation": "La peau intacte et les muqueuses forment la première barrière mécanique contre la contamination."
     },
     {
-      "question": "Quels sont les quatre signes cardinaux de la réaction inflammatoire ?",
+      "question": "Que désigne la pénétration d’un microbe pathogène dans l’organisme ?",
       "options": [
-        "Fèvre, toux, fatigue, céphalées",
-        "Rougeur, chaleur, gonflement, douleur",
-        "Pâleur, froid, engourdissement, vertige",
-        "Démangeaison, sueur, nausée, frisson"
+        "La cicatrisation",
+        "La contamination",
+        "La phagocytose",
+        "La vaccination"
       ],
       "correctIndex": 1,
-      "explanation": "La réaction inflammatoire locale se manifeste par une rougeur, de la chaleur, un gonflement (œdème) et une douleur."
+      "explanation": "La contamination est l’entrée du microbe ; sa multiplication ensuite est l’infection."
     },
     {
-      "question": "Quelle est la dernière étape de la phagocytose ?",
+      "question": "Comment appelle-t-on une molécule étrangère déclenchant une réponse immunitaire ?",
       "options": [
-        "L'adhésion",
-        "L'ingestion",
+        "Un anticorps",
+        "Un antigène",
+        "Un phagocyte",
+        "Un neurone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tout élément du non-soi reconnu par le système immunitaire est un antigène."
+    },
+    {
+      "question": "Quelle est la première étape de la phagocytose ?",
+      "options": [
+        "Le rejet des déchets",
         "La digestion",
-        "Le rejet des débris"
+        "L’adhésion du phagocyte au microbe",
+        "La fabrication d’anticorps"
       ],
-      "correctIndex": 3,
-      "explanation": "Le cycle de la phagocytose se termine par l'expulsion (rejet) des débris microbiens hors de la cellule phagocytaire."
+      "correctIndex": 2,
+      "explanation": "La phagocytose suit l’ordre : adhésion → ingestion → digestion → rejet des déchets."
     },
     {
-      "question": "Où maturent les lymphocytes B chez l'humain ?",
+      "question": "Par quels prolongements le phagocyte entoure-t-il le microbe lors de l’ingestion ?",
       "options": [
-        "Dans le thymus",
-        "Dans la moelle osseuse",
-        "Dans la rate",
-        "Dans les ganglions lymphatiques"
+        "Des axones",
+        "Des pseudopodes",
+        "Des flagelles",
+        "Des villosités"
       ],
       "correctIndex": 1,
-      "explanation": "Les lymphocytes B naissent et maturent dans la moelle osseuse (Bone marrow en anglais, d'où la lettre B)."
+      "explanation": "Le phagocyte déforme sa membrane en pseudopodes pour englober le microbe."
     },
     {
-      "question": "Quel type de cellule assure la réponse immunitaire à médiation cellulaire ?",
+      "question": "La phagocytose appartient à :",
       "options": [
+        "L’immunité non spécifique (innée)",
+        "L’immunité spécifique humorale",
+        "La sérothérapie",
+        "La transfusion sanguine"
+      ],
+      "correctIndex": 0,
+      "explanation": "La phagocytose agit immédiatement contre n’importe quel microbe : elle est non spécifique."
+    },
+    {
+      "question": "Quelles cellules produisent les anticorps circulant dans le plasma ?",
+      "options": [
+        "Les globules rouges",
         "Les lymphocytes B",
-        "Les plasmocytes",
-        "Les lymphocytes T cytotoxiques",
-        "Les globules rouges"
+        "Les plaquettes",
+        "Les cellules musculaires"
       ],
-      "correctIndex": 2,
-      "explanation": "Ce sont les lymphocytes T cytotoxiques (tueurs) qui détruisent directement les cellules cibles infectées."
+      "correctIndex": 1,
+      "explanation": "Les lymphocytes B reconnaissent un antigène précis et sécrètent les anticorps correspondants."
     },
     {
-      "question": "Sur quel phénomène biologique repose l'efficacité de la vaccination ?",
+      "question": "Quel est le rôle principal des anticorps ?",
       "options": [
-        "La phagocytose non spécifique",
-        "La vasodilatation capillaire",
-        "La mémoire immunitaire",
-        "La multiplication des globules rouges"
+        "Transporter le dioxygène",
+        "Neutraliser spécifiquement un antigène et faciliter sa phagocytose",
+        "Fabriquer de l’urine",
+        "Digérer l’amidon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les anticorps se fixent sur leur antigène spécifique (complexe antigène-anticorps) pour le neutraliser."
+    },
+    {
+      "question": "Quelles cellules détruisent directement les cellules de l’organisme infectées par un virus ?",
+      "options": [
+        "Les lymphocytes T tueurs (cytotoxiques)",
+        "Les hématies",
+        "Les néphrons",
+        "Les plaquettes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les lymphocytes T cytotoxiques assurent la réponse spécifique à médiation cellulaire contre les cellules infectées."
+    },
+    {
+      "question": "Pourquoi les ganglions lymphatiques gonflent-ils lors d’une infection ?",
+      "options": [
+        "Parce qu’ils se remplissent d’eau",
+        "Parce que les lymphocytes s’y multiplient activement",
+        "Parce que les globules rouges s’y accumulent",
+        "Parce qu’ils filtrent l’urine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le gonflement des ganglions traduit l’activation et la multiplication des lymphocytes."
+    },
+    {
+      "question": "Par rapport au premier contact, comment est la réponse immunitaire lors d’un second contact avec le même antigène ?",
+      "options": [
+        "Plus lente et plus faible",
+        "Identique",
+        "Plus rapide, plus intense et plus durable",
+        "Totalement absente"
       ],
       "correctIndex": 2,
-      "explanation": "La vaccination stimule la production de lymphocytes mémoires, assurant une réponse secondaire rapide et protectrice."
+      "explanation": "Grâce aux lymphocytes mémoires, la réponse secondaire est beaucoup plus rapide et efficace."
+    },
+    {
+      "question": "Qu’est-ce que le pus observé parfois au niveau d’une plaie infectée ?",
+      "options": [
+        "Un liquide produit par les reins",
+        "Un mélange de phagocytes morts et de débris microbiens",
+        "Uniquement des globules rouges",
+        "De l’antiseptique naturel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pus témoigne de la lutte intense des phagocytes contre les bactéries."
     }
   ],
   "fiche_memo": [
-    "Les barrières naturelles (peau et muqueuses) bloquent l'entrée des agents pathogènes.",
-    "La réaction inflammatoire se manifeste par la rougeur, la chaleur, le gonflement et la douleur.",
-    "La phagocytose se déroule en quatre étapes : adhésion, ingestion, digestion et rejet.",
-    "La réponse immunitaire spécifique est assurée par les lymphocytes B (immunité humorale) et les lymphocytes T (immunité cellulaire).",
-    "Les anticorps sont des protéines spécifiques produites par les plasmocytes pour neutraliser les antigènes.",
-    "La mémoire immunitaire permet une réponse secondaire plus rapide et plus intense lors d'un second contact avec l'antigène.",
-    "La vaccination confère une immunité active et durable grâce à l'induction de cellules mémoires."
+    "Barrières naturelles : peau + muqueuses (mécaniques) et sueur, larmes, suc gastrique (chimiques).",
+    "Soi = marqueurs propres à l’individu ; Non-soi (antigène) = élément étranger déclenchant une défense.",
+    "Réaction inflammatoire locale : rougeur, chaleur, gonflement, douleur → afflux de phagocytes par diapédèse.",
+    "Phagocytose (immunité non spécifique, immédiate) : 1) Adhésion, 2) Ingestion (pseudopodes), 3) Digestion (enzymes), 4) Rejet des déchets.",
+    "Immunité spécifique : Lymphocytes B → anticorps (humorale) ; Lymphocytes T → destruction des cellules infectées (cellulaire).",
+    "Mémoire immunitaire : lymphocytes mémoires assurant une réponse secondaire plus rapide et plus forte."
   ],
   "lexique": [
     {
-      "terme": "Antigène",
-      "definition": "Substance étrangère à l'organisme capable de déclencher une réponse immunitaire spécifique."
+      "terme": "Pseudopodes",
+      "definition": "Prolongements cytoplasmiques émis par un phagocyte pour capturer un microbe."
     },
     {
-      "terme": "Anticorps",
-      "definition": "Protéine spécifique sécrétée par les plasmocytes capable de se lier à un antigène pour le neutraliser."
+      "terme": "Lymphocyte B",
+      "definition": "Globule blanc responsable de la production d’anticorps spécifiques."
     },
     {
-      "terme": "Phagocytose",
-      "definition": "Processus par lequel une cellule ingère et détruit des particules étrangères ou des microbes."
+      "terme": "Lymphocyte T",
+      "definition": "Globule blanc détruisant par contact direct les cellules infectées par un virus."
     },
     {
-      "terme": "Lymphocyte",
-      "definition": "Globule blanc jouant un rôle central dans la réponse immunitaire adaptative (types B et T)."
+      "terme": "Séropositivité",
+      "definition": "Présence d’anticorps spécifiques contre un antigène donné dans le sérum d’un individu."
     },
     {
-      "terme": "Inflammation",
-      "definition": "Réaction de défense innée et locale des tissus face à une agression."
+      "terme": "Complexe antigène-anticorps",
+      "definition": "Association spécifique d’un anticorps et de son antigène, neutralisant ce dernier."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définitions",
+      "front": "Quelle est la différence entre contamination et infection ?",
+      "back": "Contamination = entrée du microbe dans l’organisme ; Infection = multiplication du microbe dans l’organisme."
     },
     {
-      "terme": "Mémoire immunitaire",
-      "definition": "Capacité du système immunitaire à conserver le souvenir d'un contact avec un antigène pour réagir plus vite."
+      "tag": "Inflammation",
+      "front": "Quels sont les 4 signes de la réaction inflammatoire ?",
+      "back": "Rougeur, chaleur, gonflement (œdème) et douleur."
+    },
+    {
+      "tag": "Phagocytose",
+      "front": "Citez dans l’ordre les 4 étapes de la phagocytose.",
+      "back": "1) Adhésion, 2) Ingestion, 3) Digestion, 4) Rejet des déchets (exocytose)."
+    },
+    {
+      "tag": "Voie humorale",
+      "front": "Quel est le rôle des lymphocytes B ?",
+      "back": "Ils reconnaissent un antigène précis et produisent des anticorps spécifiques qui le neutralisent."
+    },
+    {
+      "tag": "Voie cellulaire",
+      "front": "Comment l’organisme élimine-t-il une cellule infectée par un virus ?",
+      "back": "Les lymphocytes T tueurs (cytotoxiques) la reconnaissent et la détruisent par contact direct."
+    },
+    {
+      "tag": "Mémoire",
+      "front": "Pourquoi ne contracte-t-on généralement pas deux fois la rougeole ?",
+      "back": "Grâce aux lymphocytes mémoires qui déclenchent une réponse secondaire très rapide et intense."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-  "resume_court": "Étude détaillée des mécanismes de défense de l'organisme, de la réaction inflammatoire non spécifique à la réponse immunitaire adaptative spécifique humorale et cellulaire, en passant par le principe fondamental de la mémoire immunitaire."
+  }
 }

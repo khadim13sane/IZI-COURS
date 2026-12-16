@@ -1,251 +1,472 @@
 {
   "id": "3eme-svt-03-respiration-humaine",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
   "numero_chapitre": 3,
   "titre_chapitre": "La respiration chez l’espèce humaine",
+  "resume_court": "Anatomie de l’appareil respiratoire (voies aériennes et poumons), mécanique de la ventilation pulmonaire (inspiration active et expiration passive), échanges gazeux au niveau de la barrière alvéolo-capillaire, transport des gaz par le sang (hémoglobine et plasma) et hygiène respiratoire.",
+  "accroche": "À chaque minute, au repos, tu inspires et expires environ 15 fois, renouvelant près de 7 à 8 litres d’air dans tes poumons sans même y penser. Mais comment le dioxygène de l’air passe-t-il dans ton sang et comment le tabac ou les poussières d’harmattan menacent-ils cette surface d’échange vitale ?",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Annoter avec précision l’appareil respiratoire humain et ses structures de conduction et d'échange.",
-    "Expliquer les mécanismes physiologiques de la ventilation pulmonaire (inspiration et expiration) en mettant en évidence le rôle du diaphragme et des muscles intercostaux.",
-    "Décrire les échanges gazeux respiratoires entre l’air alvéolaire et le sang au niveau de la barrière alvéolo-capillaire.",
-    "Comprendre le transport des gaz respiratoires par le sang et relier les structures anatomiques à leur fonction biologique."
+    "Décrire l’organisation de l’appareil respiratoire humain (voies aériennes, poumons et alvéoles pulmonaires).",
+    "Expliquer le mécanisme de la ventilation pulmonaire (inspiration et expiration) en précisant le rôle du diaphragme et des muscles intercostaux.",
+    "Expliquer les échanges gazeux respiratoires entre l’air alvéolaire et le sang ainsi que les modalités de transport de $\\text{O}_2$ et $\\text{CO}_2$ par le sang.",
+    "Identifier les principales affections respiratoires (tabagisme, asthme, tuberculose) et les règles d’hygiène de l’appareil respiratoire."
   ],
   "prerequis": [
-    "Notions de base sur la circulation sanguine et le rôle des globules rouges.",
-    "Notions de métabolisme cellulaire et de production d'énergie.",
-    "Structure générale du corps humain et organisation des tissus."
+    "Composition de l’air atmosphérique ($\\approx 21\\,\\%$ de $\\text{O}_2$, $78\\,\\%$ de $\\text{N}_2$, $0{,}04\\,\\%$ de $\\text{CO}_2$).",
+    "Notions de base sur la circulation sanguine et les globules rouges (hématies)."
+  ],
+  "introduction": [
+    "Chez l’espèce humaine, la **respiration** assure un approvisionnement continu de l’organisme en **dioxygène** ($\\text{O}_2$) prélevé dans l’air ambiant et l’élimination permanente d’un déchet gazeux toxique : le **dioxyde de carbone** ($\\text{CO}_2$). Elle commence par la **ventilation pulmonaire**, alternance rythmique d’inspirations et d’expirations qui renouvellent l’air au fond des poumons.",
+    "Au cœur des poumons, des centaines de millions de sacs microscopiques appelés **alvéoles pulmonaires** offrent une immense surface d’échange au contact du sang. Comprendre le passage des gaz à travers la **barrière alvéolo-capillaire** et leur transport par le sang permet de saisir l’importance vitale de la protection de nos poumons."
+  ],
+  "problematique": "Comment l’appareil respiratoire assure-t-il le renouvellement de l’air, les échanges gazeux avec le sang et le transport du dioxygène et du dioxyde de carbone jusqu’aux organes ?",
+  "schemas": [
+    {
+      "id": "3e-svt-03-echanges-alveole",
+      "titre": "Échanges gazeux respiratoires entre alvéole pulmonaire et capillaire sanguin",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échanges gazeux respiratoires entre alvéole pulmonaire et capillaire sanguin\">\n  <defs>\n    <marker id=\"arrO2_3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arrCO2_3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrAir3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Échanges gazeux respiratoires au niveau de la barrière alvéolo-capillaire</text>\n\n  <!-- Alvéole pulmonaire (sac aérien en haut/centre) -->\n  <path d=\"M334 44 L334 86 C264 98 228 148 250 198 C272 246 332 252 380 252 C428 252 488 246 510 198 C532 148 496 98 426 86 L426 44\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"2.5\"/>\n  <!-- Bronchiole air entrant / sortant -->\n  <line x1=\"364\" y1=\"46\" x2=\"364\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrO2_3)\"/>\n  <line x1=\"396\" y1=\"88\" x2=\"396\" y2=\"46\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arrCO2_3)\"/>\n  <text x=\"320\" y=\"64\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Air inspiré (riche en O2)</text>\n  <text x=\"440\" y=\"64\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">Air expiré (riche en CO2)</text>\n\n  <!-- Texte intérieur alvéole -->\n  <text x=\"380\" y=\"142\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f766e\">Cavité de l’alvéole</text>\n  <text x=\"380\" y=\"159\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">Air alvéolaire (P O2 élevée)</text>\n\n  <!-- Capillaire sanguin enveloppant le bas de l'alvéole -->\n  <path d=\"M40 264 L260 264 C320 264 440 264 500 264 L720 264\" fill=\"none\" stroke=\"#991b1b\" stroke-width=\"34\" stroke-linecap=\"round\"/>\n  <!-- Intérieur du capillaire (dégradé visuel gauche rouge sombre -> droite rouge vif) -->\n  <path d=\"M40 264 L375 264\" fill=\"none\" stroke=\"#3b82f6\" stroke-opacity=\"0.35\" stroke-width=\"28\"/>\n  <path d=\"M375 264 L720 264\" fill=\"none\" stroke=\"#ef4444\" stroke-opacity=\"0.45\" stroke-width=\"28\"/>\n  <!-- Hématies (globules rouges) dans le capillaire -->\n  <ellipse cx=\"140\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#7f1d1d\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"230\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#991b1b\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"345\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#b91c1c\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"455\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#dc2626\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n  <ellipse cx=\"565\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#ef4444\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n  <ellipse cx=\"645\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#ef4444\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n\n  <!-- Flèches de diffusion des gaz à travers la paroi alvéolo-capillaire -->\n  <!-- O2 : Alvéole -> Sang -->\n  <path d=\"M430 198 L430 246\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#arrO2_3)\"/>\n  <text x=\"444\" y=\"220\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">O2</text>\n\n  <!-- CO2 : Sang -> Alvéole -->\n  <path d=\"M330 246 L330 198\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\" marker-end=\"url(#arrCO2_3)\"/>\n  <text x=\"316\" y=\"220\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">CO2</text>\n\n  <!-- Sens circulation sang -->\n  <path d=\"M62 296 L156 296\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCO2_3)\"/>\n  <path d=\"M604 296 L698 296\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrO2_3)\"/>\n\n  <!-- Pastilles 1 à 6 -->\n  <circle cx=\"292\" cy=\"138\" r=\"11\" fill=\"#0f766e\"/><text x=\"292\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n\n  <circle cx=\"578\" cy=\"176\" r=\"11\" fill=\"#334155\"/><text x=\"578\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"567\" y1=\"179\" x2=\"508\" y2=\"198\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"594\" y=\"174\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Paroi alvéolaire</text>\n  <text x=\"594\" y=\"187\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">très fine et perméable</text>\n\n  <circle cx=\"484\" cy=\"222\" r=\"11\" fill=\"#dc2626\"/><text x=\"484\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n\n  <circle cx=\"276\" cy=\"222\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"276\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n\n  <circle cx=\"106\" cy=\"222\" r=\"11\" fill=\"#1e3a8a\"/><text x=\"106\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"106\" y1=\"233\" x2=\"106\" y2=\"248\" stroke=\"#1e3a8a\" stroke-width=\"1.2\"/>\n  <text x=\"106\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">Sang entrant</text>\n  <text x=\"106\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(pauvre en O2, riche en CO2)</text>\n\n  <circle cx=\"654\" cy=\"222\" r=\"11\" fill=\"#dc2626\"/><text x=\"654\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"654\" y1=\"233\" x2=\"654\" y2=\"248\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"654\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">Sang sortant</text>\n  <text x=\"654\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(riche en O2, rouge vif)</text>\n\n  <text x=\"380\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Les gaz diffusent passivement du milieu où ils sont les plus concentrés vers le milieu où ils sont les moins concentrés.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Cavité de l’alvéole pulmonaire remplie d’air renouvelé par la ventilation"
+        },
+        {
+          "num": 2,
+          "label": "Paroi alvéolaire et paroi capillaire très fines et humides (barrière alvéolo-capillaire)"
+        },
+        {
+          "num": 3,
+          "label": "Diffusion du dioxygène (O2) de l’air alvéolaire vers le sang (fixation sur l’hémoglobine)"
+        },
+        {
+          "num": 4,
+          "label": "Diffusion du dioxyde de carbone (CO2) du sang vers l’air alvéolaire pour être expiré"
+        },
+        {
+          "num": 5,
+          "label": "Sang entrant dans le capillaire : rouge sombre, pauvre en O2 et riche en CO2"
+        },
+        {
+          "num": 6,
+          "label": "Sang sortant du capillaire : rouge vif, enrichi en O2 (oxyhémoglobine) et appauvri en CO2"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Par rapport à l’air inspiré, comment est la composition de l’air expiré ?",
+      "options": [
+        "Plus riche en O2 et plus pauvre en CO2",
+        "Plus pauvre en O2 et plus riche en CO2 (et en vapeur d’eau)",
+        "Strictement identique",
+        "Uniquement composé de diazote"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lors de son passage dans les poumons, l’air cède une partie de son O2 au sang (21 % → 16 %) et se charge en CO2 (0,04 % → 4 à 5 %)."
+    },
+    {
+      "question": "Quel muscle en forme de coupole joue un rôle majeur dans l’inspiration en s’abaissant ?",
+      "options": [
+        "Le biceps",
+        "Le diaphragme",
+        "Le muscle cardiaque",
+        "L’iris"
+      ],
+      "correctIndex": 1,
+      "explanation": "En se contractant, le diaphragme s’abaisse, augmente le volume de la cage thoracique et fait entrer l’air dans les poumons."
+    },
+    {
+      "question": "Quelle protéine des globules rouges transporte l’essentiel du dioxygène dans le sang ?",
+      "options": [
+        "L’insuline",
+        "L’hémoglobine",
+        "L’amidon",
+        "La mélanine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’hémoglobine (Hb) se combine de façon réversible au dioxygène pour former l’oxyhémoglobine (HbO2), de couleur rouge vif."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Voies respiratoires et structure des poumons",
-      "explication_complete": [
-        "L'appareil respiratoire de l'espèce humaine est constitué d'un ensemble de conduits appelés voies respiratoires, qui acheminent l'air depuis l'extérieur jusqu'aux surfaces d'échanges gazeux situées dans les poumons. L'air pénètre généralement par les fosses nasales, où il est filtré par les vibrisses (poils nasaux), réchauffé par le réseau capillaire abondant de la muqueuse nasale, et humidifié.",
-        "Il passe ensuite par le pharynx, puis le larynx (carrefour aéro-digestif protégé par l'épiglotte lors de la déglutition), avant de s'engager dans la trachée. La trachée est un tube rigide et flexible, maintenu ouvert en permanence par des anneaux cartilagineux en forme de fer à cheval. Elle est tapissée d'un épithélium cilié sécréteur de mucus qui piège les poussières et les micro-organismes, éliminés vers le pharynx par le mouvement incessant des cils vibratiles.",
-        "À sa partie inférieure, la trachée se divise en deux bronches principales (droite et gauche), qui pénètrent chacune dans un poumon. À l'intérieur des poumons, les bronches se ramifient de manière dichotomique en bronches secondaires, puis en bronchioles, et enfin en bronchioles terminales. Cette arborescence bronchique forme l'arbre respiratoire.",
-        "À l'extrémité des bronchioles terminales se trouvent les sacs alvéolaires, constitués de multiples alvéoles pulmonaires. Les alvéoles sont de petits sacs microscopiques à parois extrêmement minces, entourés d'un réseau dense de capillaires sanguins. On estime à plusieurs centaines de millions le nombre d'alvéoles dans les deux poumons, ce qui confère à la surface d'échange respiratoire une aire considérable, évaluée entre $70\\text{ m}^2$ et $100\\text{ m}^2$."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Anatomie de l’appareil respiratoire et ventilation pulmonaire",
+      "chapeau": "L’appareil respiratoire associe des conduits aériens qui filtrent et conduisent l’air, et deux poumons spongieux logés dans la cage thoracique.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Continuité des voies conductrices",
-          "contenu": "Les voies aériennes supérieures et l'arbre bronchique (de la trachée aux bronchioles) constituent la zone de conduction. Ils ne participent pas aux échanges gazeux, mais conditionnent l'air (filtration, réchauffement, humidification)."
+          "lettre": "A",
+          "titre": "Les voies respiratoires et les poumons",
+          "paragraphes": [
+            "L’air pénètre par les **fosses nasales** (où il est filtré par les poils, réchauffé et humidifié), traverse le **pharynx**, le **larynx** (siège des cordes vocales), puis descend dans la **trachée artère**, maintenue ouverte par des anneaux cartilagineux. La trachée se divise en deux **bronches souches** qui se ramifient dans chaque poumon en **bronchioles** de plus en plus fines, débouchant sur des grappes d’**alvéoles pulmonaires**.",
+            "Les deux **poumons** (droit à 3 lobes, gauche à 2 lobes) sont recouverts d’une double membrane appelée **plèvre** qui les rend solidaires de la cage thoracique et du **diaphragme**."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre ventilation et respiration",
-          "contenu": "En biologie, la ventilation pulmonaire désigne uniquement le renouvellement mécanique de l'air dans les poumons, tandis que la respiration englobe l'ensemble des processus, de la ventilation aux échanges gazeux et à l'utilisation cellulaire de l'oxygène."
+          "lettre": "B",
+          "titre": "Mécanisme de la ventilation pulmonaire",
+          "paragraphes": [
+            "La **ventilation pulmonaire** est la succession de mouvements respiratoires (inspiration + expiration). L’**inspiration** est un phénomène **actif** : les **muscles intercostaux** et le **diaphragme** se contractent ; les côtes se soulèvent, le diaphragme s’abaisse, le volume de la cage thoracique augmente, les poumons se dilatent et l’air entre par dépression.",
+            "L’**expiration** normale est un phénomène **passif** : les muscles se relâchent, le diaphragme remonte, les côtes s’abaissent, le volume thoracique diminue et l’air est chassé vers l’extérieur. Au repos, le **volume courant** mobilisé à chaque cycle est d’environ $0{,}5\\text{ L}$, pour une **fréquence respiratoire** de 14 à 18 mouvements par minute (qui augmente fortement à l’effort)."
+          ]
         }
       ],
-      "formules": []
-    },
-    {
-      "titre": "2. La ventilation pulmonaire : mécanique respiratoire",
-      "explication_complete": [
-        "La ventilation pulmonaire assure le renouvellement permanent de l'air alvéolaire grâce à l'alternance de deux mouvements respiratoires : l'inspiration (entrée de l'air) et l'expiration (sortie de l'air). Ce mécanisme repose sur des variations de volume de la cage thoracique, entraînées par l'action de muscles spécialisés : le diaphragme et les muscles intercostaux.",
-        "Pendant l'inspiration, qui est un processus actif, le diaphragme (muscle plat séparant la cavité thoracique de la cavité abdominale) se contracte et s'abaisse, tandis que les muscles intercostaux externes se contractent et soulèvent les côtes et le sternum. Ces deux actions conjuguées augmentent le volume de la cage thoracique dans ses dimensions verticale et transversale. Par conséquent, la pression de l'air à l'intérieur des poumons (pression intrapulmonaire) devient inférieure à la pression atmosphérique externe : l'air est aspiré passivement dans les poumons.",
-        "Pendant l'expiration au repos, qui est un processus majoritairement passif, le diaphragme se relaxe et remonte, et les muscles intercostaux se relâchant permettent aux côtes de s'abaisser sous l'effet de la pesanteur et de l'élasticité pulmonaire. Le volume de la cage thoracique diminue, ce qui comprime l'air contenu dans les alvéoles. La pression intrapulmonaire dépasse alors la pression atmosphérique, provoquant l'expulsion de l'air hors des poumons.",
-        "Au cours d'un effort physique intense, l'expiration devient active grâce à la contraction des muscles abdominaux et des muscles intercostaux internes, ce qui permet d'accélérer et d'amplifier le rejet du dioxyde de carbone."
-      ],
-      "encadres": [
+      "encadres_svt": [
         {
-          "type": "METHODE",
-          "titre": "Analyser un cycle respiratoire",
-          "contenu": "Pour expliquer un mouvement respiratoire, suivez toujours la chaîne causale : Contraction musculaire $\\rightarrow$ Variation du volume thoracique $\\rightarrow$ Variation de la pression intrapulmonaire $\\rightarrow$ Déplacement de l'air selon le gradient de pression."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Variation de volume et pression",
-          "contenu": "Si le volume thoracique passe de $V_1 = 2,5\\text{ L}$ à $V_2 = 3,5\\text{ L}$ lors de l'inspiration, la loi de Boyle-Mariotte ($P \\times V = \\text{constante}$) explique que la pression alvéolaire chute, créant le flux d'air inspiratoire."
+          "type": "definition",
+          "titre": "COMPARAISON AIR INSPIRÉ / AIR EXPIRÉ",
+          "contenu": "**Air inspiré** : $\\text{O}_2 \\approx 21\\,\\%$, $\\text{CO}_2 \\approx 0{,}04\\,\\%$, $\\text{N}_2 \\approx 78\\,\\%$. **Air expiré** : $\\text{O}_2 \\approx 16\\,\\%$, $\\text{CO}_2 \\approx 4{,}5\\,\\%$, $\\text{N}_2 \\approx 78\\,\\%$ (inchangé), enrichi en vapeur d’eau."
         }
-      ],
-      "formules": [
-        "P \\times V = \\text{constante} \\quad (\\text{à température constante})"
       ]
     },
     {
-      "titre": "3. Les échanges gazeux au niveau alvéolaire",
-      "explication_complete": [
-        "Les échanges gazeux respiratoires se déroulent au niveau de la membrane alvéolo-capillaire, une structure extrêmement fine constituée de la paroi de l'alvéole et de la paroi du capillaire sanguin. C'est à travers cette barrière que l'oxygène ($\\text{O}_2$) et le dioxyde de carbone ($\\text{CO}_2$) diffusent selon leurs gradients de pression partielle.",
-        "Dans l'air alvéolaire, la pression partielle en oxygène ($P_{\\text{O}_2}$) est élevée (environ $100\\text{ mmHg}$ ou $13,3\\text{ kPa}$), tandis que dans le sang veineux arrivant des capillaires pulmonaires (sang pauvre en $\\text{O}_2$ et riche en $\\text{CO}_2$), le $P_{\\text{O}_2}$ est faible (environ $40\\text{ mmHg}$). Par conséquent, l'oxygène diffuse de l'alvéole vers le sang. Dans le même temps, la pression partielle en dioxyde de carbone ($P_{\\text{CO}_2}$) est plus élevée dans le sang veineux ($46\\text{ mmHg}$) que dans l'air alvéolaire ($40\\text{ mmHg}$), ce qui entraîne la diffusion du $\\text{CO}_2$ du sang vers l'alvéole pour être éliminé lors de l'expiration.",
-        "Une fois dans le sang, l'oxygène se fixe en grande partie (environ $98\\%$) sur l'hémoglobine contenue dans les globules rouges pour former l'oxyhémoglobine ($\text{HbO}_2$), tandis qu'une faible fraction reste dissoute dans le plasma. Le sang devient ainsi du sang artériolaire, riche en oxygène, prêt à être distribué à l'ensemble des cellules de l'organisme."
+      "chiffre": "II",
+      "titre": "Les échanges gazeux pulmonaires et le transport des gaz par le sang",
+      "chapeau": "Au niveau des alvéoles pulmonaires, l’air et le sang ne se mélangent jamais mais échangent leurs gaz par diffusion simple à travers une paroi extrêmement fine.",
+      "schema_ids": [
+        "3e-svt-03-echanges-alveole"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Sens de diffusion des gaz",
-          "contenu": "Les gaz respiratoires se déplacent toujours par simple diffusion passive d'un milieu où leur pression partielle est forte vers un milieu où leur pression partielle est faible."
+          "lettre": "A",
+          "titre": "Une surface d’échange optimisée : les alvéoles pulmonaires",
+          "paragraphes": [
+            "Les poumons humains contiennent environ **300 à 400 millions d’alvéoles**, représentant une surface totale de **70 à 100 $\\text{m}^2$** (l’équivalent d’un terrain de volley). Trois caractéristiques font de l’alvéole une surface d’échange idéale : son **immense surface**, la **grande finesse** de la paroi alvéolo-capillaire ($< 1\\,\\mu\\text{m}$) et sa **très riche vascularisation** par un réseau dense de capillaires sanguins.",
+            "Les échanges obéissent à une loi physique simple (la **diffusion**) : chaque gaz passe spontanément du milieu où sa pression partielle est la plus forte vers le milieu où elle est la plus faible. Ainsi, le **dioxygène** passe de l’air alvéolaire vers le sang, tandis que le **dioxyde de carbone** passe du sang vers l’air alvéolaire."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Le monoxyde de carbone ($\\text{CO}$)",
-          "contenu": "Le monoxyde de carbone présent dans les fumées de combustion se fixe irréversibles sur l'hémoglobine avec une affinité 200 fois supérieure à celle de l'oxygène, provoquant une asphyxie cellulaire grave."
+          "lettre": "B",
+          "titre": "Transport du dioxygène et du dioxyde de carbone par le sang",
+          "paragraphes": [
+            "**Transport du dioxygène ($\\text{O}_2$)** : une très faible part ($\\approx 2\\,\\%$) est dissoute dans le plasma ; l’essentiel ($\\approx 98\\,\\%$) se fixe de façon réversible sur l’**hémoglobine** ($\\text{Hb}$) contenue dans les globules rouges (hématies) selon la réaction : $\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$ (**oxyhémoglobine**, couleur rouge vif). Arrivé dans les organes pauvres en $\\text{O}_2$, l’oxyhémoglobine se dissocie et libère le dioxygène aux cellules.",
+            "**Transport du dioxyde de carbone ($\\text{CO}_2$)** : produit par les cellules, il est transporté vers les poumons sous trois formes : majoritairement dissous/transformé en ions **bicarbonates** ($\\text{HCO}_3^-$) dans le plasma ($\\approx 70\\,\\%$), en partie fixé sur l’hémoglobine sous forme de **carbhémoglobine** ($\\approx 20\\,\\%$) et une petite fraction simplement dissoute dans le plasma ($\\approx 10\\,\\%$)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "TRANSFORMATIONS DU SANG DANS LES POUMONS (HÉMATOSE)",
+          "contenu": "Dans les poumons, le sang **rouge sombre** (pauvre en $\\text{O}_2$, riche en $\\text{CO}_2$) se débarrasse de son $\\text{CO}_2$, se charge en $\\text{O}_2$ et ressort **rouge vif** en direction du cœur gauche qui le propulse vers tous les organes."
+        }
       ]
+    },
+    {
+      "chiffre": "III",
+      "titre": "Hygiène de l’appareil respiratoire et prévention des maladies",
+      "chapeau": "En contact permanent avec l’air extérieur, les voies respiratoires et les alvéoles sont exposées aux poussières, aux microbes et aux fumées toxiques.",
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Méfaits du tabagisme et de la pollution atmosphérique",
+          "paragraphes": [
+            "La fumée de cigarette (et de chicha) contient plus de 4 000 substances chimiques nocives : les **goudrons** (cancérigènes, détruisant les cils vibratiles des bronches et encrassant les alvéoles), le **monoxyde de carbone** ($\\text{CO}$, qui se fixe de façon quasi irréversible sur l’hémoglobine à la place du $\\text{O}_2$, provoquant une asphyxie cellulaire) et la **nicotine** (responsable de la dépendance). Le tabagisme favorise la bronchite chronique, l’emphysème et le cancer du poumon ; même le **tabagisme passif** est dangereux.",
+            "Dans les grandes villes comme Dakar, les gaz d’échappement et les **poussières fines d’harmattan** irritent les bronches et déclenchent des crises d’**asthme** (rétrécissement réversible des bronchioles rendant l’expiration sifflante et difficile)."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Prévention des infections respiratoires et bonnes pratiques",
+          "paragraphes": [
+            "La **tuberculose pulmonaire**, causée par une bactérie (le **bacille de Koch**), se transmet par les gouttelettes émises lors de la toux. Elle se prévient par la vaccination (**BCG**) à la naissance, l’aération des logements et un dépistage précoce en cas de toux persistant plus de deux semaines (traitement antibiotique gratuit au Sénégal dans les structures de santé).",
+            "Une bonne hygiène respiratoire repose sur la **respiration nasale** (le nez filtre mieux que la bouche), l’aération quotidienne des chambres et salles de classe, la pratique régulière du sport (qui développe la capacité vitale pulmonaire) et le refus total du tabac."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "DANGER DU MONOXYDE DE CARBONE (CO) ET DES BRASEROS",
+          "contenu": "Le monoxyde de carbone ($\\text{CO}$) dégagé par la cigarette ou par un fourneau à charbon allumé dans une pièce fermée est un gaz inodore mortel : il bloque l’hémoglobine 200 fois plus fortement que le $\\text{O}_2$. Ne jamais dormir avec un fourneau à charbon allumé dans une chambre close."
+        }
+      ]
+    }
+  ],
+  "conclusion": "La ventilation pulmonaire et la structure alvéolaire permettent un approvisionnement continu du sang en dioxygène et l’élimination du dioxyde de carbone. Mais à quoi sert précisément ce dioxygène une fois distribué par le sang jusqu’à nos cellules ? C’est l’objet du Chapitre 4 consacré aux phénomènes énergétiques de la respiration.",
+  "vocabulaire": [
+    {
+      "mot": "Ventilation pulmonaire",
+      "sens": "Renouvellement de l’air dans les poumons par alternance d’inspirations et d’expirations."
+    },
+    {
+      "mot": "Diaphragme",
+      "sens": "Muscle respiratoire en forme de coupole séparant le thorax de l’abdomen."
+    },
+    {
+      "mot": "Alvéole pulmonaire",
+      "sens": "Sac microscopique terminal des bronchioles où s’effectuent les échanges gazeux avec le sang."
+    },
+    {
+      "mot": "Hémoglobine",
+      "sens": "Pigment protéique rouge des hématies assurant le transport du dioxygène."
+    },
+    {
+      "mot": "Oxyhémoglobine",
+      "sens": "Association réversible entre l’hémoglobine et le dioxygène (HbO2), de couleur rouge vif."
+    },
+    {
+      "mot": "Asthme",
+      "sens": "Affection chronique caractérisée par un rétrécissement inflammatoire des bronchioles."
+    },
+    {
+      "mot": "Tuberculose",
+      "sens": "Maladie infectieuse respiratoire due au bacille de Koch, évitable par le BCG et curable par antibiotiques."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Rôle des structures anatomiques",
-      "enonce": "Associez chaque élément de l'appareil respiratoire à sa fonction principale : trachée, alvéoles pulmonaires, diaphragme, fosses nasales.",
-      "corrige_etapes": [
-        "Fosses nasales : filtration, réchauffement et humidification de l'air inspiré.",
-        "Trachée : conduit rigide et flexible acheminant l'air vers les bronches.",
-        "Alvéoles pulmonaires : surfaces d'échanges gazeux entre l'air et le sang.",
-        "Diaphragme : muscle principal de la ventilation intervenant dans les variations de volume de la cage thoracique."
-      ],
+      "niveau": "Application",
+      "titre": "Trajet de l’air inspiré",
+      "enonce": "Remettez dans l’ordre anatomique exact le trajet suivi par l’air inspiré jusqu’au lieu des échanges gazeux :\n(a) Bronchioles ; (b) Fosses nasales ; (c) Trachée artère ; (d) Alvéoles pulmonaires ; (e) Pharynx et larynx ; (f) Bronches souches.",
+      "corrige": "Ordre exact : **(b) Fosses nasales** → **(e) Pharynx et larynx** → **(c) Trachée artère** → **(f) Bronches souches** → **(a) Bronchioles** → **(d) Alvéoles pulmonaires**.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Analyse d'un mouvement respiratoire",
-      "enonce": "Au cours d'une séance d'éducation physique et sportive au lycée de Saint-Louis, un élève mesure sa fréquence respiratoire. Expliquez par une suite logique ce qui se passe dans sa cage thoracique lors de l'inspiration.",
-      "corrige_etapes": [
-        "Étape 1 : Contraction du diaphragme qui s'abaisse et contraction des muscles intercostaux externes.",
-        "Étape 2 : Augmentation du volume de la cage thoracique dans toutes ses dimensions.",
-        "Étape 3 : Baisse de la pression intrapulmonaire en dessous de la pression atmosphérique.",
-        "Étape 4 : Entrée de l'air de l'extérieur vers les alvéoles pulmonaires pour équilibrer les pressions."
-      ],
+      "niveau": "Application",
+      "titre": "Inspiration et expiration",
+      "enonce": "Complétez la comparaison entre une inspiration calme et une expiration calme en précisant pour chacune : l’état du diaphragme (contracté/relâché et abaissé/remonté), le volume de la cage thoracique et le sens de déplacement de l’air.",
+      "corrige": "- **Inspiration (active)** : le diaphragme et les muscles intercostaux se **contractent** ; le diaphragme **s’abaisse** ; le volume de la cage thoracique **augmente** ; l’air **entre** dans les poumons.\n- **Expiration calme (passive)** : le diaphragme et les muscles intercostaux se **relâchent** ; le diaphragme **remonte** ; le volume de la cage thoracique **diminue** ; l’air **sort** des poumons.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Les pressions partielles et la diffusion alvéolaire",
-      "enonce": "Dans un laboratoire de Dakar, on analyse les gaz du sang chez un patient. La pression partielle en dioxyde de carbone ($P_{\\text{CO}_2}$) est de $46\\text{ mmHg}$ dans le sang arrivant aux alvéoles et de $40\\text{ mmHg}$ dans l'air alvéolaire. Quel est le sens du mouvement du $\\text{CO}_2$ ? Justifiez la réponse en expliquant le mécanisme physique.",
-      "corrige_etapes": [
-        "Étape 1 : Comparaison des pressions partielles : $P_{\\text{CO}_2 \\text{ (sang)}} > P_{\\text{CO}_2 \\text{ (alvéole)}} \\quad (46\\text{ mmHg} > 40\\text{ mmHg}).$",
-        "Étape 2 : Identification du sens du flux : le $\\text{CO}_2$ diffuse du sang vers l'alvéole pulmonaire.",
-        "Étape 3 : Mécanisme physique : il s'agit d'une diffusion passive selon le gradient de concentration ou de pression partielle, traversant la membrane alvéolo-capillaire."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Analyse de la composition des gaz du sang",
+      "enonce": "On dose les volumes de gaz contenus dans $100\\text{ mL}$ de sang entrant et sortant des poumons :\n- Sang entrant dans les poumons : $\\text{O}_2 = 15\\text{ mL}$ ; $\\text{CO}_2 = 53\\text{ mL}$.\n- Sang sortant des poumons : $\\text{O}_2 = 20\\text{ mL}$ ; $\\text{CO}_2 = 49\\text{ mL}$.\n1. Calculez la variation de $\\text{O}_2$ et de $\\text{CO}_2$ pour $100\\text{ mL}$ de sang.\n2. Indiquez la couleur du sang à l’entrée et à la sortie des poumons, puis expliquez le sens des échanges au niveau des alvéoles.",
+      "corrige": "1. En traversant les poumons, $100\\text{ mL}$ de sang **gagnent $5\\text{ mL}$ de $\\text{O}_2$** ($20 - 15$) et **perdent $4\\text{ mL}$ de $\\text{CO}_2$** ($53 - 49$).\n2. Le sang entrant est **rouge sombre** (pauvre en oxyhémoglobine) ; le sang sortant est **rouge vif** (riche en oxyhémoglobine $\\text{HbO}_2$). Au niveau des alvéoles, le $\\text{O}_2$ diffuse de l’air alvéolaire vers le sang, et le $\\text{CO}_2$ diffuse du sang vers l’air alvéolaire.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude d'une coupe histologique pulmonaire (BFEM)",
-      "enonce": "Un sujet d'examen propose l'observation microscopique d'une alvéole pulmonaire entourée de capillaires sanguins. 1. Précisez les caractéristiques structurales de l'alvéole qui facilitent les échanges gazeux. 2. Écrivez l'équation chimique simplifiée de la fixation de l'oxygène sur l'hémoglobine.",
-      "corrige_etapes": [
-        "Étape 1 : Caractéristiques structurales : grande surface développée par le nombre élevé d'alvéoles, paroi alvéolaire extrêmement mince (monocouche cellulaire), et riche vascularisation par les capillaires sanguins.",
-        "Étape 2 : Équation chimique de la fixation de l'oxygène : $\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$ (formation d'oxyhémoglobine)."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'une alvéole pulmonaire sphérique entourée par un réseau capillaire sanguin dense, avec des flèches indiquant le passage de l'O2 vers le sang et du CO2 vers l'alvéole."
+      "niveau": "Approfondissement",
+      "titre": "Caractéristiques d’une surface d’échange efficace",
+      "enonce": "Chez un fumeur atteint d’emphysème pulmonaire, de nombreuses parois d’alvéoles sont détruites, réduisant la surface d’échange de $80\\text{ m}^2$ à $30\\text{ m}^2$.\n1. Rappelez les trois caractéristiques qui rendent les alvéoles saines efficaces pour les échanges gazeux.\n2. Expliquez pourquoi le patient atteint d’emphysème s’essouffle au moindre effort.",
+      "corrige": "1. Les trois caractéristiques sont : une **très grande surface** ($70\\text{ à }100\\text{ m}^2$), une **paroi très fine** ($< 1\\,\\mu\\text{m}$) et une **riche vascularisation** capillaire.\n2. La destruction des parois alvéolaires réduit fortement la surface de contact entre l’air et le sang : le sang s’oxygène beaucoup moins bien. Lors d’un effort, l’apport en $\\text{O}_2$ aux muscles devient insuffisant, ce qui provoque un essoufflement rapide.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Échanges alvéolo-capillaires et transport sanguin",
+      "enonce": "Un élève court un $800\\text{ m}$ au stade de Kaolack. Sa fréquence respiratoire passe de $16$ à $36\\text{ mouvements/min}$ et le volume d’air inspiré par mouvement passe de $0{,}5\\text{ L}$ à $2\\text{ L}$.\n1. Calculez le débit ventilatoire (volume d’air renouvelé par minute) au repos, puis pendant la course.\n2. Schématisez et annotez une alvéole pulmonaire accolée à un capillaire sanguin en représentant par des flèches les échanges de $\\text{O}_2$ et de $\\text{CO}_2$.\n3. Précisez sous quelle forme principale le $\\text{O}_2$ est transporté dans le sang jusqu’aux muscles de la jambe.",
+      "corrige": "1. Débit ventilatoire au repos : $16 \\times 0{,}5 = 8\\text{ L/min}$. Débit ventilatoire pendant la course : $36 \\times 2 = 72\\text{ L/min}$ (multiplié par $9$ pour répondre aux besoins accrus des muscles en $\\text{O}_2$).\n2. Le schéma doit montrer la cavité alvéolaire, la paroi fine, le capillaire sanguin avec sens de circulation (sang entrant rouge sombre → sang sortant rouge vif), une flèche de $\\text{O}_2$ allant de l’alvéole vers le sang et une flèche de $\\text{CO}_2$ allant du sang vers l’alvéole.\n3. Le $\\text{O}_2$ est transporté à $\\approx 98\\,\\%$ fixé sur l’**hémoglobine** des globules rouges sous forme d’**oxyhémoglobine** ($\\text{HbO}_2$).",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Intoxication au monoxyde de carbone et tabagisme",
+      "enonce": "Une famille laisse un fourneau à charbon (*fourneau malgache*) allumé toute la nuit dans une chambre fermée pendant la saison fraîche. Au matin, plusieurs membres souffrent de violents maux de tête et de vertiges. L’analyse sanguine révèle que $30\\,\\%$ de leur hémoglobine est bloquée par du monoxyde de carbone ($\\text{CO}$) sous forme de carboxyhémoglobine ($\\text{HbCO}$).\n1. Expliquez pourquoi le $\\text{CO}$ empêche le transport normal du dioxygène par le sang.\n2. Quel comportement dangereux à l’origine de cet accident faut-il absolument éviter ?\n3. Citez deux autres substances toxiques présentes dans la fumée de cigarette et leurs effets sur l’appareil respiratoire.",
+      "corrige": "1. Le monoxyde de carbone ($\\text{CO}$) se fixe sur l’**hémoglobine** au même endroit que le dioxygène, mais de façon beaucoup plus stable (environ 200 fois plus forte). Les $30\\,\\%$ d’hémoglobine bloquée ne peuvent plus transporter de $\\text{O}_2$, entraînant une asphyxie des organes (notamment le cerveau, d’où vertiges et maux de tête).\n2. Il ne faut jamais laisser un fourneau à charbon allumé dans une pièce fermée et non ventilée.\n3. Les **goudrons** (détruisent les cils bronchiques, encrassent les poumons et causent des cancers) et la **nicotine** (provoque une forte dépendance et accélère le rythme cardiaque).",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le rôle principal du diaphragme lors de l'inspiration ?",
+      "question": "Quel est le pourcentage approximatif de dioxygène dans l’air inspiré ?",
+      "options": [
+        "4 %",
+        "16 %",
+        "21 %",
+        "78 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’air atmosphérique inspiré contient environ 21 % de dioxygène et 78 % de diazote."
+    },
+    {
+      "question": "Quel gaz reste en proportion quasi constante (≈ 78 %) entre l’air inspiré et l’air expiré ?",
+      "options": [
+        "Le dioxygène",
+        "Le dioxyde de carbone",
+        "Le diazote",
+        "La vapeur d’eau"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le diazote (N2) n’est pas utilisé par l’organisme lors de la respiration."
+    },
+    {
+      "question": "Quelle structure maintient la trachée artère constamment ouverte ?",
+      "options": [
+        "Des anneaux cartilagineux",
+        "Des os plats",
+        "Des muscles lisses seuls",
+        "La plèvre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les anneaux de cartilage en fer à cheval empêchent l’affaissement de la trachée."
+    },
+    {
+      "question": "Comment appelle-t-on la double membrane qui enveloppe chaque poumon ?",
+      "options": [
+        "La rétine",
+        "La plèvre",
+        "La sclérotique",
+        "Le diaphragme"
+      ],
+      "correctIndex": 1,
+      "explanation": "La plèvre relie les poumons à la paroi de la cage thoracique et facilite leur glissement."
+    },
+    {
+      "question": "Lors de l’inspiration, que fait le diaphragme ?",
       "options": [
         "Il se relâche et remonte",
-        "Il se contracte et s'abaisse",
-        "Il comprime directement les alvéoles",
-        "Il produit du dioxyde de carbone"
+        "Il se contracte et s’abaisse",
+        "Il reste immobile",
+        "Il comprime les poumons"
       ],
       "correctIndex": 1,
-      "explanation": "Lors de l'inspiration, le diaphragme se contracte et s'abaisse, ce qui augmente le volume vertical de la cage thoracique."
+      "explanation": "La contraction du diaphragme l’abaisse, augmentant le volume thoracique et faisant entrer l’air."
     },
     {
-      "question": "Où se produisent exactement les échanges gazeux respiratoires chez l'humain ?",
+      "question": "Où se déroulent précisément les échanges gazeux entre l’air et le sang ?",
       "options": [
-        "Dans la trachée",
-        "Dans les bronches principales",
-        "Dans les alvéoles pulmonaires",
-        "Dans le larynx"
+        "Dans les fosses nasales",
+        "Dans la trachée artère",
+        "Au niveau des alvéoles pulmonaires",
+        "Dans le pharynx"
       ],
       "correctIndex": 2,
-      "explanation": "Les alvéoles pulmonaires possèdent une paroi très mince et sont richesses en capillaires, constituant le site exclusif des échanges gazeux."
+      "explanation": "Les alvéoles pulmonaires constituent la surface d’échange entre l’air et les capillaires sanguins."
     },
     {
-      "question": "Quel gaz diffuse du sang vers l'air alvéolaire pour être rejeté ?",
+      "question": "Quelle est la couleur du sang riche en oxyhémoglobine sortant des poumons ?",
       "options": [
-        "L'oxygène ($\\text{O}_2$)",
-        "L'azote ($\\text{N}_2$)",
-        "Le dioxyde de carbone ($\\text{CO}_2$)",
-        "L'hydrogène ($\\text{H}_2$)"
+        "Bleu foncé",
+        "Rouge sombre",
+        "Rouge vif",
+        "Incolore"
       ],
       "correctIndex": 2,
-      "explanation": "Le dioxyde de carbone, produit par le métabolisme cellulaire, est transporté par le sang et diffuse vers l'alvéole en raison d'un gradient de pression favorable."
+      "explanation": "L’oxyhémoglobine (HbO2) donne au sang oxygéné sa couleur rouge vif."
     },
     {
-      "question": "Comment appelle-t-on le pigment protéique des globules rouges qui transporte l'oxygène ?",
+      "question": "Sous quelle forme principale le CO2 est-il transporté par le sang ?",
       "options": [
-        "La chlorophylle",
-        "L'hémoglobine",
-        "L'albumine",
-        "La myosine"
+        "Sous forme de bicarbonates dissous dans le plasma",
+        "Uniquement sous forme de bulles de gaz",
+        "Fixé sur le glucose",
+        "Uniquement dans les plaquettes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 70 % du CO2 circule sous forme d’ions bicarbonates (HCO3-) dans le plasma."
+    },
+    {
+      "question": "Quel est le rôle des fosses nasales lors de l’inspiration ?",
+      "options": [
+        "Filtrer, réchauffer et humidifier l’air",
+        "Fabriquer l’hémoglobine",
+        "Réaliser les échanges gazeux",
+        "Stocker le CO2"
+      ],
+      "correctIndex": 0,
+      "explanation": "La muqueuse nasale et ses poils préparent l’air avant son arrivée dans les bronches."
+    },
+    {
+      "question": "Quelle maladie respiratoire est causée par le bacille de Koch ?",
+      "options": [
+        "L’asthme",
+        "La tuberculose pulmonaire",
+        "La myopie",
+        "Le paludisme"
       ],
       "correctIndex": 1,
-      "explanation": "L'hémoglobine est la protéine contenue dans les globules rouges qui fixe réversiblement l'oxygène sous forme d'oxyhémoglobine."
+      "explanation": "La tuberculose est une infection bactérienne due au bacille de Koch, prévenue par le vaccin BCG."
     },
     {
-      "question": "Quel phénomène physique permet le passage de l'oxygène de l'alvéole au sang ?",
+      "question": "Quelle substance de la fumée de tabac bloque le transport de l’O2 par l’hémoglobine ?",
       "options": [
-        "L'osmose",
-        "La filtration active",
-        "La simple diffusion passive",
-        "La phagocytose"
+        "Le monoxyde de carbone (CO)",
+        "La vapeur d’eau",
+        "Le diazote",
+        "La vitamine C"
       ],
-      "correctIndex": 2,
-      "explanation": "Les gaz traversent la membrane alvéolo-capillaire par simple diffusion passive, du milieu le plus concentré (en pression partielle) vers le moins concentré."
+      "correctIndex": 0,
+      "explanation": "Le CO forme de la carboxyhémoglobine stable, empêchant la fixation normale du dioxygène."
     },
     {
-      "question": "Parmi les propositions suivantes, laquelle caractérise l'expiration au repos ?",
+      "question": "Quelle caractéristique favorise la rapidité des échanges gazeux dans les poumons ?",
       "options": [
-        "Un processus actif nécessitant une forte contraction musculaire",
-        "Un processus passif lié au relâchement du diaphragme et à l'élasticité des poumons",
-        "Une augmentation du volume thoracique",
-        "Une diminution de la pression atmosphérique"
+        "Une paroi alvéolaire très épaisse",
+        "Une grande surface (70–100 m2), une paroi très fine et une riche vascularisation",
+        "L’absence de capillaires sanguins",
+        "Un air stagnant jamais renouvelé"
       ],
       "correctIndex": 1,
-      "explanation": "Au repos, l'expiration est essentiellement passive grâce au retour élastique du thorax et des poumons après le relâchement musculaire."
+      "explanation": "Grande surface, extrême finesse et vascularisation dense optimisent la diffusion des gaz."
     }
   ],
   "fiche_memo": [
-    "L'appareil respiratoire comprend les voies aériennes conductrices (fosses nasales, pharynx, larynx, trachée, bronches, bronchioles) et les poumons (alvéoles).",
-    "La ventilation pulmonaire alterne inspiration (active) et expiration (passive au repos), régies par les mouvements du diaphragme et des muscles intercostaux.",
-    "L'inspiration provoque l'augmentation du volume thoracique, la baisse de la pression intrapulmonaire et l'entrée de l'air.",
-    "L'expiration provoque la diminution du volume thoracique, la hausse de la pression intrapulmonaire et la sortie de l'air.",
-    "Les échanges gazeux se font par diffusion au niveau de la membrane alvéolo-capillaire grâce aux gradients de pressions partielles.",
-    "L'oxygène diffuse de l'alvéole vers le sang et se fixe sur l'hémoglobine ($\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$).",
-    "Le dioxyde de carbone diffuse du sang vers l'alvéole pour être éliminé lors de l'expiration."
+    "Trajet de l’air : fosses nasales → pharynx → larynx → trachée → bronches → bronchioles → alvéoles pulmonaires.",
+    "Inspiration = active (contraction du diaphragme qui s’abaisse et des intercostaux) ; Expiration calme = passive (relâchement).",
+    "Alvéoles pulmonaires : grande surface ($70\\text{–}100\\text{ m}^2$), paroi très fine, très vascularisées.",
+    "Diffusion : $\\text{O}_2$ passe de l’alvéole vers le sang ; $\\text{CO}_2$ passe du sang vers l’alvéole.",
+    "Transport sanguin : $\\text{O}_2$ fixé sur l’hémoglobine ($\\text{HbO}_2$, rouge vif) ; $\\text{CO}_2$ surtout en bicarbonates dans le plasma.",
+    "Hygiène : respiration nasale, aération, sport, vaccin BCG (tuberculose), zéro tabac et vigilance face au $\\text{CO}$."
   ],
   "lexique": [
     {
-      "terme": "Alvéole pulmonaire",
-      "definition": "Petit sac microscopique à paroi très mince, richement vascularisé, constituant la surface d'échange des gaz respiratoires dans les poumons."
+      "terme": "Plèvre",
+      "definition": "Double membrane enveloppant chaque poumon et le rendant solidaire de la cage thoracique."
     },
     {
-      "terme": "Diaphragme",
-      "definition": "Muscle plat et principal séparant la cavité thoracique de la cavité abdominale, dont la contraction permet l'inspiration."
+      "terme": "Volume courant",
+      "definition": "Volume d’air inspiré puis expiré lors d’un mouvement respiratoire normal au repos (≈ 0,5 L)."
     },
     {
-      "terme": "Ventilation pulmonaire",
-      "definition": "Ensemble des mouvements mécaniques (inspiration et expiration) assurant le renouvellement de l'air dans les poumons."
+      "terme": "Hématose",
+      "definition": "Enrichissement du sang en dioxygène et appauvrissement en dioxyde de carbone dans les poumons."
     },
     {
-      "terme": "Hémoglobine",
-      "definition": "Protéine contenue dans les globules rouges, responsable du transport majoritaire de l'oxygène sous forme d'oxyhémoglobine."
+      "terme": "Monoxyde de carbone (CO)",
+      "definition": "Gaz toxique issu d’une combustion incomplète qui bloque l’hémoglobine."
     },
     {
-      "terme": "Diffusion",
-      "definition": "Mouvement passif des molécules d'une zone de forte concentration ou pression vers une zone de faible concentration ou pression."
+      "terme": "BCG",
+      "definition": "Vaccin administré dès la naissance pour protéger contre les formes graves de la tuberculose."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Anatomie",
+      "front": "Quel est le trajet exact de l’air inspiré ?",
+      "back": "Fosses nasales → pharynx → larynx → trachée → bronches → bronchioles → alvéoles pulmonaires."
     },
     {
-      "terme": "Trachée",
-      "definition": "Conduit fibro-cartilagineux reliant le larynx aux bronches principales, assurant le passage de l'air."
+      "tag": "Ventilation",
+      "front": "Pourquoi dit-on que l’inspiration est active et l’expiration calme passive ?",
+      "back": "L’inspiration nécessite la contraction du diaphragme et des intercostaux ; l’expiration calme résulte de leur simple relâchement."
+    },
+    {
+      "tag": "Échanges",
+      "front": "Citez les 3 qualités des alvéoles qui facilitent les échanges gazeux.",
+      "back": "Grande surface totale (70–100 m2), paroi extrêmement fine et très riche vascularisation sanguine."
+    },
+    {
+      "tag": "Transport",
+      "front": "Comment le dioxygène est-il majoritairement transporté dans le sang ?",
+      "back": "Fixé de manière réversible sur l’hémoglobine des globules rouges sous forme d’oxyhémoglobine (HbO2)."
+    },
+    {
+      "tag": "Gaz",
+      "front": "Comparez la teneur en O2 et CO2 de l’air inspiré et de l’air expiré.",
+      "back": "Air inspiré : 21 % O2 et 0,04 % CO2. Air expiré : ~16 % O2 et ~4,5 % CO2."
+    },
+    {
+      "tag": "Santé",
+      "front": "Pourquoi le monoxyde de carbone (CO) est-il mortel ?",
+      "back": "Il se fixe sur l’hémoglobine 200 fois plus fortement que le O2, bloquant l’oxygénation des organes."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-  "resume_court": "Ce chapitre détaille l'anatomie fonctionnelle de l'appareil respiratoire humain, les mécanismes physiques et musculaires de la ventilation pulmonaire (inspiration et expiration), ainsi que les principes physiologiques des échanges gazeux alvéolaires."
+  }
 }

@@ -1,252 +1,509 @@
 {
   "id": "3eme-svt-02-vision",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 1 : Thème I — Fonction de relation",
   "numero_chapitre": 2,
   "titre_chapitre": "Étude de la vision",
+  "resume_court": "Anatomie du globe oculaire (tuniques et milieux transparents), formation de l’image inversée sur la rétine, adaptation à la lumière (pupille), accommodation du cristallin, rôle du nerf optique et du cerveau, défauts de la vision (myopie, hypermétropie, presbytie, daltonisme) et hygiène oculaire.",
+  "accroche": "Comment un même œil parvient-il à lire nettement les lignes d’un cahier à 25 cm, puis, une seconde plus tard, à distinguer un tableau noir au fond de la classe ou un horizon lumineux sur la plage de Ngor ? Et pourquoi certains élèves ont-ils besoin de lunettes pour voir de loin ou de près ?",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Annoter avec précision les milieux transparents et les tuniques de l’œil humain.",
-    "Expliquer les mécanismes physiologiques de l’accommodation et de l’adaptation lumineuse.",
-    "Comprendre la formation d'une image inversée sur la rétine et la transmission de l'influx nerveux.",
-    "Identifier les causes et les principes de correction des principales anomalies visuelles (myopie, hypermétropie, presbytie, daltonisme)."
+    "Annoter la coupe antéro-postérieure de l’œil humain en distinguant les trois tuniques et les quatre milieux transparents.",
+    "Expliquer la formation de l’image sur la rétine ainsi que les mécanismes de l’adaptation lumineuse (iris/pupille) et de l’accommodation (cristallin).",
+    "Préciser le rôle de la rétine, du nerf optique et de l’aire visuelle du cerveau dans la perception d’une image droite et colorée.",
+    "Identifier les causes et les verres correcteurs des principaux défauts de la vision (myopie, hypermétropie, presbytie) et appliquer les règles d’hygiène oculaire."
   ],
   "prerequis": [
-    "Notions de base sur le système nerveux central et périphérique.",
-    "Notions élémentaires d'optique géométrique (lentilles convergentes, foyer, distance focale)."
+    "Notions d’organe récepteur sensoriel, de nerf sensitif et d’aire cérébrale (Chapitre 1).",
+    "Propagation rectiligne de la lumière et notion de lentille convergente/divergente (Sciences Physiques)."
   ],
-  "sections": [
+  "introduction": [
+    "L’**œil** est l’organe récepteur spécialisé de la **vision** : il capte les rayons lumineux issus des objets qui nous entourent et les transforme en **influx nerveux** interprétés par le cerveau. Logé dans la cavité orbitaire et protégé par les paupières, les cils et les larmes, le globe oculaire fonctionne à la manière d’un appareil photographique vivant capable de s’adapter automatiquement à la luminosité et à la distance.",
+    "Toutefois, l’œil ne suffit pas à lui seul pour voir : l’image formée sur la **rétine** est réelle et **renversée**. C’est le **nerf optique** qui achemine le message nerveux vers l’**aire visuelle du cerveau**, où l’image est redressée et interprétée. Comprendre cette optique biologique permet aussi d’expliquer et de corriger les anomalies visuelles fréquentes chez les jeunes et les adultes."
+  ],
+  "problematique": "Comment l’organisation anatomique de l’œil permet-elle de former une image nette sur la rétine quelle que soit la distance, comment le cerveau construit-il la vision, et comment corrige-t-on les principaux défauts visuels ?",
+  "schemas": [
     {
-      "titre": "1. Structure anatomique et fonctionnelle de l'œil",
-      "explication_complete": [
-        "L'œil humain est l'organe photorécepteur de la vision. Il se loge dans l'orbite osseuse et possède une forme quasi sphérique. Il est protégé par les paupières, les sourcils et les larmes sécrétées par les glandes lacrymales. D'un point de vue structural, le globe oculaire est constitué de trois tuniques concentriformes qui enveloppent des milieux transparents.",
-        "La tunique externe est la sclérotique, membrane blanche, rigide et protectrice qui donne sa forme à l'œil. À l'avant, elle se modifie pour devenir la cornée, calotte sphérique transparente jouant un rôle majeur dans la réfraction lumineuse. La tunique moyenne, ou choroïde, est richement vascularisée et nourrit les tissus oculaires ; elle se prolonge à l'avant par l'iris, diaphragme coloré doté d'une ouverture centrale appelée la pupille. La tunique interne est la rétine, membrane nerveuse sensible à la lumière, tapissant le fond de l'œil.",
-        "Les milieux transparents, traversés par les rayons lumineux avant d'atteindre la rétine, constituent le système dioptrique oculaire. Ce sont : la cornée, l'humeur aqueuse (liquide clair situé entre la cornée et le cristallin), le cristallin (lentille biconvexe souple et élastique) et le corps vitré (gel transparent occupant la plus grande partie du volume de l'œil)."
-      ],
-      "encadres": [
+      "id": "3e-svt-02-oeil-coupe",
+      "titre": "Coupe antéro-postérieure de l’œil humain",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe antéro-postérieure de l'œil humain\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Coupe antéro-postérieure du globe oculaire humain</text>\n\n  <!-- Rayon lumineux indicatif -->\n  <line x1=\"115\" y1=\"168\" x2=\"215\" y2=\"168\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"155\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Lumière</text>\n\n  <!-- Nerf optique sortant à droite -->\n  <path d=\"M475 186 L556 206 L550 232 L468 210 Z\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <line x1=\"478\" y1=\"198\" x2=\"550\" y2=\"216\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n\n  <!-- Sclérotique (tunique externe) -->\n  <circle cx=\"372\" cy=\"168\" r=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"4.5\"/>\n  <!-- Choroïde (tunique moyenne sombre) -->\n  <circle cx=\"372\" cy=\"168\" r=\"105\" fill=\"#e2e8f0\" stroke=\"#7c2d12\" stroke-width=\"3\"/>\n  <!-- Rétine (tunique interne jaune/or) -->\n  <circle cx=\"372\" cy=\"168\" r=\"99\" fill=\"#eff6ff\" stroke=\"#d97706\" stroke-width=\"3\"/>\n\n  <!-- Ouverture antérieure et cornée bombée -->\n  <path d=\"M276 112 C240 132 240 204 276 224\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3.2\"/>\n  <path d=\"M276 112 L286 118 L286 218 L276 224 Z\" fill=\"#dbeafe\"/>\n\n  <!-- Iris supérieur et inférieur + pupille -->\n  <path d=\"M284 116 L296 150 L288 152 L278 119 Z\" fill=\"#0f766e\" stroke=\"#115e59\" stroke-width=\"1.2\"/>\n  <path d=\"M284 220 L296 186 L288 184 L278 217 Z\" fill=\"#0f766e\" stroke=\"#115e59\" stroke-width=\"1.2\"/>\n\n  <!-- Cristallin biconvexe -->\n  <ellipse cx=\"312\" cy=\"168\" rx=\"14\" ry=\"34\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n  <!-- Ligaments suspenseurs -->\n  <line x1=\"312\" y1=\"134\" x2=\"300\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.2\"/>\n  <line x1=\"312\" y1=\"202\" x2=\"300\" y2=\"224\" stroke=\"#64748b\" stroke-width=\"1.2\"/>\n\n  <!-- Fovéa (tache jaune) dans l'axe optique -->\n  <circle cx=\"471\" cy=\"168\" r=\"4.5\" fill=\"#dc2626\"/>\n  <!-- Point aveugle (départ nerf optique) -->\n  <circle cx=\"468\" cy=\"196\" r=\"5\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n\n  <!-- Pastilles 1 à 8 -->\n  <!-- 1: Cornée -->\n  <circle cx=\"195\" cy=\"96\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"195\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"205\" y1=\"101\" x2=\"256\" y2=\"136\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"100\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Cornée transparente</text>\n\n  <!-- 2: Humeur aqueuse -->\n  <circle cx=\"195\" cy=\"134\" r=\"11\" fill=\"#0284c7\"/><text x=\"195\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"206\" y1=\"137\" x2=\"274\" y2=\"156\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"138\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Humeur aqueuse</text>\n\n  <!-- 3: Iris et pupille -->\n  <circle cx=\"195\" cy=\"212\" r=\"11\" fill=\"#0f766e\"/><text x=\"195\" y=\"216\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"206\" y1=\"210\" x2=\"288\" y2=\"196\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"216\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Iris et pupille</text>\n\n  <!-- 4: Cristallin -->\n  <circle cx=\"222\" cy=\"268\" r=\"11\" fill=\"#1e40af\"/><text x=\"222\" y=\"272\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"231\" y1=\"260\" x2=\"308\" y2=\"192\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <text x=\"206\" y=\"272\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Cristallin (lentille)</text>\n\n  <!-- 5: Humeur vitrée -->\n  <circle cx=\"388\" cy=\"168\" r=\"11\" fill=\"#2563eb\"/><text x=\"388\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"388\" y=\"194\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">Humeur vitrée</text>\n\n  <!-- 6: Sclérotique et choroïde -->\n  <circle cx=\"536\" cy=\"84\" r=\"11\" fill=\"#334155\"/><text x=\"536\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"525\" y1=\"88\" x2=\"454\" y2=\"100\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"552\" y=\"88\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Sclérotique &amp; choroïde</text>\n\n  <!-- 7: Rétine et fovéa -->\n  <circle cx=\"548\" cy=\"152\" r=\"11\" fill=\"#d97706\"/><text x=\"548\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"537\" y1=\"154\" x2=\"473\" y2=\"167\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <text x=\"564\" y=\"150\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rétine (membrane sensible)</text>\n  <text x=\"564\" y=\"163\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#b45309\">point rouge : fovéa</text>\n\n  <!-- 8: Nerf optique -->\n  <circle cx=\"548\" cy=\"252\" r=\"11\" fill=\"#b45309\"/><text x=\"548\" y=\"256\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">8</text>\n  <line x1=\"542\" y1=\"242\" x2=\"526\" y2=\"220\" stroke=\"#b45309\" stroke-width=\"1.2\"/>\n  <text x=\"564\" y=\"250\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Nerf optique</text>\n  <text x=\"564\" y=\"263\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">conduit l’influx au cerveau</text>\n\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Milieux transparents traversés par la lumière : Cornée (1) → Humeur aqueuse (2) → Cristallin (4) → Humeur vitrée (5) → Rétine (7).</text>\n</svg>",
+      "legende": [
         {
-          "type": "REGLE",
-          "titre": "Les milieux transparents de l'œil",
-          "contenu": "Les rayons lumineux traversent successivement la cornée, l'humeur aqueuse, le cristallin et le corps vitré pour converger vers la rétine. Le moindre opacification de ces milieux (comme dans le cas de la cataracte) entraîne une baisse significative de l'acuité visuelle."
+          "num": 1,
+          "label": "Cornée transparente (prolongement transparent de la sclérotique à l’avant de l’œil)"
         },
         {
-          "type": "ATTENTION",
-          "titre": "Rôle de la pupille et de l'iris",
-          "contenu": "L'iris n'est pas seulement un élément esthétique (déterminant la couleur des yeux) : c'est un muscle involontaire qui ajuste le diamètre de la pupille (phénomène de myosis en forte lumière et de mydriase en faible luminosité) pour réguler le flux lumineux entrant."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Formation de l'image rétinienne et mécanisme de l'accommodation",
-      "explication_complete": [
-        "Les rayons lumineux issus d'un objet éclairé traversent les milieux dioptriques de l'œil qui jouent le rôle d'une lentille convergente globale. En raison des lois de l'optique géométrique, l'image qui se forme sur la rétine est réelle, plus petite que l'objet et inversée (haut/bas et gauche/droite). Le cerveau effectue ensuite un traitement cognitif et interprétatif pour redresser cette image et nous restituer une vision à l'endroit.",
-        "Pour qu'un objet situé à distance variable soit perçu nettement, l'image doit impérativement se former exactement sur la rétine. C'est le rôle de l'accommodation. Lorsque l'objet se rapproche, le cristallin doit augmenter sa vergence pour courber davantage les rayons lumineux. Cette mise au point est assurée par la contraction des muscles ciliaires, qui relâchent les zonules de Zinn, permettant au cristallin élastique de s'arrondir. Au repos (vision lointaine), les muscles ciliaires sont relâchés et le cristallin est aplati.",
-        "Le point le plus proche que l'œil peut voir nettement en accommodant au maximum est le punctum proximum (situé en moyenne à $25\\text{ cm}$ chez l'adulte jeune). Le point le plus éloigné perçu sans accommodation est le punctum remotum (situé à l'infini pour un œil normal ou emmétrope)."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Étapes de l'accommodation en vision de près",
-          "contenu": "1. Rapprochement de l'objet observé. 2. Contraction des muscles ciliaires. 3. Relâchement des fibres suspenseurs (zonule). 4. Bombement du cristallin (augmentation de sa vergence $V$). 5. Focalisation nette de l'image sur la rétine."
+          "num": 2,
+          "label": "Humeur aqueuse (liquide transparent situé entre la cornée et le cristallin)"
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul de vergence du cristallin",
-          "contenu": "Soit un cristallin dont la distance focale $f'$ varie de $0,020\\text{ m}$ (vision à l'infini) à $0,017\\text{ m}$ (vision de près). Calculer la variation de vergence $\\Delta V$ sachant que $V = \\frac{1}{f'}$. \\n Solution : \\n $V_{1} = \\frac{1}{0,020} = +50\\text{ $\\delta$}$ (dioptries). \\n $V_{2} = \\frac{1}{0,017} \\approx +58,8\\text{ $\\delta$}$. \\n $\\Delta V = 58,8 - 50 = +8,8\\text{ $\\delta$}$."
+          "num": 3,
+          "label": "Iris (diaphragme coloré) et pupille (orifice central réglant la quantité de lumière)"
+        },
+        {
+          "num": 4,
+          "label": "Cristallin (lentille biconvexe souple et élastique assurant l’accommodation)"
+        },
+        {
+          "num": 5,
+          "label": "Humeur vitrée (gel transparent remplissant la chambre postérieure du globe)"
+        },
+        {
+          "num": 6,
+          "label": "Sclérotique (enveloppe blanche protectrice) et choroïde (membrane nourricière sombre)"
+        },
+        {
+          "num": 7,
+          "label": "Rétine (membrane interne tapissée de photorécepteurs ; fovéa = zone de vision la plus nette)"
+        },
+        {
+          "num": 8,
+          "label": "Nerf optique (nerf sensitif conduisant l’influx visuel de la rétine au cerveau)"
         }
-      ],
-      "formules": [
-        "V = \\frac{1}{f'}"
       ]
     },
     {
-      "titre": "3. Défauts de la vision et principes de correction",
-      "explication_complete": [
-        "Un œil dont la vision est normale est qualifié d'emmétrope. Cependant, de nombreuses personnes présentent des anomalies de réfraction ou de perception appelées amétropies ou défauts visuels.",
-        "La myopie est un défaut où l'œil est trop long ou le cristallin trop convergent. L'image d'un objet distant se forme en avant de la rétine. Le myope voit flou de loin mais net de près. Ce défaut se corrige à l'aide de verres divergents (concaves) qui reculent l'image sur la rétine.",
-        "L'hypermétropie se caractérise par un œil trop court ou un cristallin insuffisamment convergent. L'image se forme en arrière de la rétine. L'hypermétrope doit accommoder en permanence, ce qui provoque une fatigue oculaire (asthénopie). La correction se fait par des verres convergents (convexes).",
-        "La presbytie n'est pas une maladie mais un vieillissement naturel du cristallin qui perd son élasticité avec l'âge (diminution du pouvoir d'accommodation). Le punctum proximum s'éloigne. Elle se corrige également par des verres convergents pour la vision de près.",
-        "Enfin, le daltonisme est une anomalie génétique héréditaire de la vision des couleurs, liée à un dysfonctionnement des cônes de la rétine (cellules photoréceptrices des couleurs rouge, verte ou bleue)."
-      ],
-      "encadres": [
+      "id": "3e-svt-02-defauts-vision",
+      "titre": "Myopie, hypermétropie et correction par lentilles",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Myopie, hypermétropie et verres correcteurs\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Anomalies de la vision (myopie et hypermétropie) et correction optique</text>\n\n  <!-- Colonne gauche : MYOPIE -->\n  <rect x=\"18\" y=\"38\" width=\"354\" height=\"258\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"195\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">A. Œil myope (trop long / trop convergent)</text>\n\n  <!-- A1 : Sans correction -->\n  <text x=\"32\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Sans verre : image floue (avant la rétine)</text>\n  <ellipse cx=\"268\" cy=\"118\" rx=\"68\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"212\" cy=\"118\" rx=\"6\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Rayons parallèles convergeant avant la rétine -->\n  <line x1=\"120\" y1=\"104\" x2=\"212\" y2=\"104\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"120\" y1=\"132\" x2=\"212\" y2=\"132\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"104\" x2=\"296\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"132\" x2=\"296\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <circle cx=\"296\" cy=\"118\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"308\" cy=\"96\" r=\"10\" fill=\"#dc2626\"/><text x=\"308\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"115\" y=\"121\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Objet éloigné</text>\n\n  <!-- A2 : Avec verre divergent -->\n  <text x=\"32\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Corrigé par verre divergent (biconcave)</text>\n  <ellipse cx=\"268\" cy=\"232\" rx=\"68\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"212\" cy=\"232\" rx=\"6\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Lentille biconcave -->\n  <path d=\"M168 206 L182 206 Q175 232 182 258 L168 258 Q175 232 168 206 Z\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <!-- Rayons corrigés sur la rétine -->\n  <line x1=\"110\" y1=\"218\" x2=\"174\" y2=\"218\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"110\" y1=\"246\" x2=\"174\" y2=\"246\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"174\" y1=\"218\" x2=\"212\" y2=\"212\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"174\" y1=\"246\" x2=\"212\" y2=\"252\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"212\" x2=\"335\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"252\" x2=\"335\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"335\" cy=\"232\" r=\"4\" fill=\"#0f766e\"/>\n  <circle cx=\"175\" cy=\"276\" r=\"10\" fill=\"#0f766e\"/><text x=\"175\" y=\"280\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"190\" y=\"280\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Lentille divergente</text>\n\n  <!-- Colonne droite : HYPERMÉTROPIE -->\n  <rect x=\"388\" y=\"38\" width=\"354\" height=\"258\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"565\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">B. Œil hypermétrope (trop court / peu convergent)</text>\n\n  <!-- B1 : Sans correction -->\n  <text x=\"402\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Sans verre : image floue (derrière la rétine)</text>\n  <ellipse cx=\"622\" cy=\"118\" rx=\"50\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"582\" cy=\"118\" rx=\"5.5\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Rayons convergeant derrière la rétine -->\n  <line x1=\"485\" y1=\"104\" x2=\"582\" y2=\"104\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"485\" y1=\"132\" x2=\"582\" y2=\"132\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"104\" x2=\"672\" y2=\"114\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"132\" x2=\"672\" y2=\"122\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"672\" y1=\"114\" x2=\"704\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"672\" y1=\"122\" x2=\"704\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <circle cx=\"704\" cy=\"118\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"712\" cy=\"96\" r=\"10\" fill=\"#dc2626\"/><text x=\"712\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"480\" y=\"121\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Rayons incidents</text>\n\n  <!-- B2 : Avec verre convergent -->\n  <text x=\"402\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Corrigé par verre convergent (biconvexe)</text>\n  <ellipse cx=\"622\" cy=\"232\" rx=\"50\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"582\" cy=\"232\" rx=\"5.5\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Lentille biconvexe -->\n  <ellipse cx=\"542\" cy=\"232\" rx=\"7\" ry=\"26\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <!-- Rayons corrigés sur la rétine -->\n  <line x1=\"478\" y1=\"218\" x2=\"542\" y2=\"218\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"478\" y1=\"246\" x2=\"542\" y2=\"246\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"542\" y1=\"218\" x2=\"582\" y2=\"222\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"542\" y1=\"246\" x2=\"582\" y2=\"242\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"222\" x2=\"672\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"242\" x2=\"672\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"672\" cy=\"232\" r=\"4\" fill=\"#0f766e\"/>\n  <circle cx=\"542\" cy=\"276\" r=\"10\" fill=\"#b45309\"/><text x=\"542\" y=\"280\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"557\" y=\"280\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Lentille convergente</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Dans les deux cas, le verre correcteur ramène l’image nette exactement sur la rétine.</text>\n</svg>",
+      "legende": [
         {
-          "type": "REGLE",
-          "titre": "Résumé des corrections optiques",
-          "contenu": "- Myopie : image en avant $\\rightarrow$ Verre divergent (concave).\\n- Hypermétropie : image en arrière $\\rightarrow$ Verre convergent (convexe).\\n- Presbytie : perte d'élasticité $\\rightarrow$ Verre convergent pour la lecture."
+          "num": 1,
+          "label": "Œil myope non corrigé : globe trop long ou cristallin trop convergent → image formée avant la rétine"
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente au BFEM",
-          "contenu": "Ne pas confondre hypermétropie (œil trop court, image en arrière) et presbytie (vieillissement du cristallin lié à l'âge). Bien que toutes deux corrigées par des verres convergents, leurs causes anatomiques et physiologiques diffèrent profondément."
+          "num": 2,
+          "label": "Correction de la myopie : verre divergent (lentille biconcave) qui repousse l’image sur la rétine"
+        },
+        {
+          "num": 3,
+          "label": "Œil hypermétrope non corrigé : globe trop court ou peu convergent → image formée derrière la rétine"
+        },
+        {
+          "num": 4,
+          "label": "Correction de l’hypermétropie : verre convergent (lentille biconvexe) qui rapproche l’image sur la rétine"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Sur quelle membrane de l’œil se forme l’image nette des objets chez un œil normal ?",
+      "options": [
+        "La cornée",
+        "La sclérotique",
+        "La rétine",
+        "L’iris"
+      ],
+      "correctIndex": 2,
+      "explanation": "La rétine tapisse le fond de l’œil et joue le rôle d’écran sensible grâce à ses cellules photoréceptrices."
+    },
+    {
+      "question": "Comment se comporte le cristallin lorsque l’œil observe un objet très proche (accommodation) ?",
+      "options": [
+        "Il s’aplatit et devient moins convergent",
+        "Il se bombe davantage et devient plus convergent",
+        "Il devient opaque",
+        "Il ne change jamais de forme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sous l’action des muscles ciliaires, le cristallin se bombe pour augmenter sa convergence et ramener l’image sur la rétine."
+    },
+    {
+      "question": "Quel type de verre correcteur porte une personne myope ?",
+      "options": [
+        "Un verre convergent (biconvexe)",
+        "Un verre divergent (biconcave)",
+        "Un verre plat sans correction",
+        "Un prisme opaque"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’œil myope étant trop convergent, il faut un verre divergent pour repousser l’image jusqu’à la rétine."
+    }
+  ],
+  "sections": [
+    {
+      "chiffre": "I",
+      "titre": "Anatomie de l’œil humain",
+      "chapeau": "Le globe oculaire est une sphère d’environ $2{,}4\\text{ cm}$ de diamètre formée de trois enveloppes (tuniques) qui entourent quatre milieux transparents.",
+      "schema_ids": [
+        "3e-svt-02-oeil-coupe"
+      ],
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Les trois tuniques du globe oculaire",
+          "paragraphes": [
+            "De l’extérieur vers l’intérieur, la paroi de l’œil comprend trois membranes concentriques : la **sclérotique** (blanche, fibreuse et résistante) qui protège l’œil et devient transparente à l’avant pour former la **cornée** ; la **choroïde** (riche en vaisseaux sanguins et en pigments sombres) qui nourrit l’œil et le transforme en chambre noire ; et la **rétine**, membrane nerveuse interne qui reçoit la lumière.",
+            "À l’avant de la choroïde se trouve l’**iris**, un anneau musculaire coloré percé en son centre d’un orifice : la **pupille**. Sur la rétine, la **fovéa** (ou tache jaune) est la zone de vision la plus nette, tandis que le **point aveugle** (départ du nerf optique) est totalement dépourvu de photorécepteurs."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Les quatre milieux transparents traversés par la lumière",
+          "paragraphes": [
+            "Pour atteindre la rétine, un rayon lumineux traverse successivement quatre milieux transparents : (1) la **cornée transparente**, (2) l’**humeur aqueuse** (liquide limpide), (3) le **cristallin** (lentille biconvexe souple et élastique) et (4) l’**humeur vitrée** (gel transparent qui maintient la forme sphérique du globe).",
+            "L’ensemble de ces milieux transparents agit comme un système optique convergent (comparable à une lentille convergente) qui concentre les rayons lumineux sur la rétine."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "PHOTORÉCEPTEURS DE LA RÉTINE",
+          "contenu": "La rétine contient deux types de cellules sensibles à la lumière : les **cônes** (concentrés dans la fovéa, responsables de la vision des couleurs et des détails en pleine lumière) et les **bâtonnets** (périphériques, très sensibles à la faible luminosité mais ne distinguant pas les couleurs)."
+        }
+      ]
+    },
+    {
+      "chiffre": "II",
+      "titre": "Fonctionnement de l’œil et rôle du cerveau dans la vision",
+      "chapeau": "Voir nettement en plein soleil comme dans la pénombre, de loin comme de près, exige des réglages réflexes permanents suivis d’une interprétation cérébrale.",
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Adaptation à la lumière et accommodation à la distance",
+          "paragraphes": [
+            "**Adaptation à l’intensité lumineuse (réflexe pupillaire)** : l’iris joue le rôle de diaphragme. En forte lumière (ex. midi au soleil à Dakar), la pupille se **rétrécit** (*myosis*) pour éviter l’éblouissement et protéger la rétine. Dans l’obscurité, elle se **dilate** (*mydriase*) afin de laisser entrer le maximum de lumière.",
+            "**Accommodation (mise au point selon la distance)** : pour un objet éloigné (à plus de 6 m), l’œil normal (*emmétrope*) est au repos et l’image se forme naturellement sur la rétine. Lorsque l’objet se rapproche, l’image tend à se former derrière la rétine : les **muscles ciliaires** se contractent alors involontairement et **bombent le cristallin**, augmentant sa convergence pour ramener l’image nette exactement sur la rétine. La distance minimale de vision distincte est d’environ $15\\text{ à }25\\text{ cm}$ chez un jeune."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "De l’image rétinienne inversée à la perception visuelle",
+          "paragraphes": [
+            "L’image qui se forme sur la rétine est **réelle, plus petite et renversée** par rapport à l’objet observé. Excitée par cette lumière, la rétine transforme le signal lumineux en **influx nerveux sensitif**.",
+            "Cet influx est conduit par les fibres du **nerf optique** jusqu’à l’**aire visuelle** située à l’arrière du cerveau (lobe occipital). C’est le cerveau qui **redresse l’image**, fusionne les images des deux yeux (vision en relief) et reconnaît les formes et les couleurs. Une lésion de la rétine, du nerf optique ou de l’aire visuelle entraîne la **cécité** même si le reste de l’œil est intact."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "LES 3 ORGANES INDISPENSABLES À LA VISION",
+          "contenu": "1) **L’œil** (récepteur) capte la lumière et forme l’image inversée sur la rétine ; 2) **Le nerf optique** (conducteur sensitif) transmet l’influx nerveux ; 3) **Le cerveau** (aire visuelle) interprète et redresse l’image."
+        }
+      ]
+    },
+    {
+      "chiffre": "III",
+      "titre": "Anomalies de la vision et hygiène oculaire",
+      "chapeau": "Un défaut de longueur du globe oculaire, une perte d’élasticité du cristallin ou une anomalie des cônes altèrent la vision. La plupart se corrigent facilement grâce à des verres adaptés.",
+      "schema_ids": [
+        "3e-svt-02-defauts-vision"
+      ],
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Myopie, hypermétropie, presbytie et daltonisme",
+          "paragraphes": [
+            "- **La myopie** : l’œil est **trop long** ou le cristallin trop convergent. L’image d’un objet éloigné se forme **en avant de la rétine** : le myope voit flou de loin (ex. le tableau en classe) mais bien de près. Elle se corrige par des **verres divergents** (lentilles biconcaves).",
+            "- **L’hypermétropie** : l’œil est **trop court** ou insuffisamment convergent. L’image se forme **en arrière de la rétine** : l’hypermétrope voit flou de près et fatigue vite en lisant. Elle se corrige par des **verres convergents** (lentilles biconvexes).",
+            "- **La presbytie** : liée au vieillissement (vers 45 ans), le cristallin perd son élasticité et ne se bombe plus assez pour accommoder de près. Elle se corrige aussi par des **verres convergents** pour la lecture.",
+            "- **Le daltonisme** : anomalie héréditaire due à l’absence ou au dysfonctionnement de certains **cônes** de la rétine, empêchant de distinguer certaines couleurs (souvent le rouge et le vert). Il ne se corrige pas par des lunettes ordinaires."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Règles d’hygiène et protection des yeux au quotidien",
+          "paragraphes": [
+            "Pour préserver sa vue, il faut lire et réviser dans un endroit **bien éclairé** (sans lumière directe dans les yeux), maintenir une distance d’environ $30\\text{ cm}$ avec le cahier et faire des pauses visuelles régulières face aux écrans.",
+            "Au Sénégal, la poussière sèche de l’**harmattan** et les rayons ultraviolets intenses favorisent les irritations et les **conjonctivites** infectieuses (localement appelées *apollo*). Il est essentiel de ne jamais se frotter les yeux avec des mains sales, de porter des lunettes anti-UV en plein soleil, de ne jamais regarder directement une éclipse solaire et de consulter un ophtalmologiste dès l’apparition de maux de tête ou d’une vision floue au tableau."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "HYGIÈNE OCULAIRE : DANGER DES PRODUITS NON MÉDICAUX",
+          "contenu": "En cas de rougeur ou de conjonctivite, n’instillez jamais de liquides traditionnels non stériles ou de collyres périmés dans les yeux : cela peut provoquer une infection grave de la cornée pouvant mener à la cécité. Consultez un poste de santé ou un ophtalmologiste."
+        }
+      ]
+    }
+  ],
+  "conclusion": "Grâce à ses milieux transparents, à son diaphragme (iris) et à sa lentille souple (cristallin), l’œil projette une image nette et renversée sur la rétine, que le cerveau transforme en vision consciente. Les principaux défauts optiques (myopie, hypermétropie, presbytie) se corrigent efficacement par des lentilles adaptées. Nous quittons maintenant les fonctions de relation pour aborder les fonctions de nutrition avec la respiration humaine (Chapitre 3).",
+  "vocabulaire": [
+    {
+      "mot": "Cristallin",
+      "sens": "Lentille biconvexe souple de l’œil capable de modifier sa courbure pour accommoder."
+    },
+    {
+      "mot": "Rétine",
+      "sens": "Membrane interne photosensible de l’œil où se forme l’image renversée des objets."
+    },
+    {
+      "mot": "Accommodation",
+      "sens": "Bombement réflexe du cristallin permettant de voir nettement un objet rapproché."
+    },
+    {
+      "mot": "Fovéa",
+      "sens": "Zone centrale de la rétine riche en cônes, assurant l’acuité visuelle maximale."
+    },
+    {
+      "mot": "Point aveugle",
+      "sens": "Zone de départ du nerf optique sur la rétine, dépourvue de photorécepteurs."
+    },
+    {
+      "mot": "Myopie",
+      "sens": "Défaut d’un œil trop long ou trop convergent, corrigé par un verre divergent."
+    },
+    {
+      "mot": "Hypermétropie",
+      "sens": "Défaut d’un œil trop court ou peu convergent, corrigé par un verre convergent."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Anatomie et trajet de la lumière",
-      "enonce": "À l'hôpital régional de Saint-Louis, un médecin explique à un élève de troisième le trajet de la lumière dans l'œil humain. Citez dans l'ordre chronologique les quatre milieux transparents traversés par les rayons lumineux avant d'impressionner la rétine.",
-      "corrige_etapes": [
-        "1. Identifier la source et l'entrée de la lumière dans l'œil.",
-        "2. Premier milieu traversé : la cornée.",
-        "3. Deuxième milieu traversé : l'humeur aqueuse.",
-        "4. Troisième milieu traversé : le cristallin.",
-        "5. Quatrième et dernier milieu traversé : le corps vitré avant d'atteindre la rétine."
-      ],
+      "niveau": "Application",
+      "titre": "Trajet de la lumière dans l’œil",
+      "enonce": "Un rayon lumineux pénètre dans un œil humain sain.\n1. Citez dans l’ordre les quatre milieux transparents qu’il traverse avant d’atteindre la rétine.\n2. Quel élément de l’œil joue le rôle de diaphragme et quel élément joue le rôle d’écran sensible ?",
+      "corrige": "1. Ordre traversé par la lumière : **cornée transparente** → **humeur aqueuse** → **cristallin** → **humeur vitrée**.\n2. L’**iris** (percé de la pupille) joue le rôle de diaphragme ; la **rétine** joue le rôle d’écran sensible.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Mécanisme de l'accommodation",
-      "enonce": "Fatou, élève en classe de troisième à Dakar, lit son manuel de SVT à une distance de $30\\text{ cm}$, puis lève les yeux pour observer un tableau noir situé à $6\\text{ m}$. Décrivez l'état de son cristallin et de ses muscles ciliaires dans les deux situations.",
-      "corrige_etapes": [
-        "1. Situation 1 (lecture à $30\\text{ cm}$, vision de près) : Les muscles ciliaires se contractent, la zone suspenseur se relâche, et le cristallin devient très bombé (forte vergence).",
-        "2. Situation 2 (observation à $6\\text{ m}$, vision éloignée) : Les muscles ciliaires se relâchent, les fibres de la zonule sont tendues, et le cristallin s'aplatit (vergence minimale)."
-      ],
+      "niveau": "Application",
+      "titre": "Identifier un défaut visuel et sa correction",
+      "enonce": "Associez chaque situation au défaut de la vision correspondant et indiquez le type de verre correcteur adapté (s’il existe) :\n- Cas A : Fatou, 14 ans, plisse les yeux pour lire le tableau depuis le fond de la classe mais lit son cahier sans effort.\n- Cas B : Monsieur Diop, 50 ans, tend les bras loin de lui pour réussir à lire son journal.\n- Cas C : Ibrahima confond le feu rouge et le feu vert au carrefour.",
+      "corrige": "- **Cas A** : **Myopie** (vision floue de loin, nette de près) → correction par **verres divergents** (biconcaves).\n- **Cas B** : **Presbytie** (perte d’élasticité du cristallin liée à l’âge, gêne de près) → correction par **verres convergents** (biconvexes).\n- **Cas C** : **Daltonisme** (anomalie héréditaire des cônes rétiniens) → pas de correction par verres optiques classiques.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Diagnostic et correction d'un défaut visuel",
-      "enonce": "Un candidat au BFEM résidant à Thiès constate qu'il ne parvient pas à lire correctement les inscriptions écrites au tableau noir par son professeur, bien qu'il lise sans difficulté son livre posé sur sa table. 1. Quel est le nom de ce défaut visuel ? 2. Où se forme l'image des objets lointains par rapport à la rétine ? 3. Quel type de verres correcteurs doit-on lui prescrire ?",
-      "corrige_etapes": [
-        "1. L'élève voit net de près mais flou de loin : il souffre de myopie.",
-        "2. Chez le myope, l'image des objets lointains se forme en avant de la rétine.",
-        "3. La correction nécessite des verres divergents (concaves) qui déplacent l'image vers l'arrière pour qu'elle se forme exactement sur la rétine."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma comparatif d'un œil myope montrant la formation de l'image en avant de la rétine, et sa correction par une lentille divergente."
+      "niveau": "Approfondissement",
+      "titre": "Réflexe pupillaire et accommodation",
+      "enonce": "Samba sort d’une salle de cinéma sombre à Dakar et se retrouve brusquement sous le soleil de midi, puis lit un SMS sur son téléphone tenu à $25\\text{ cm}$.\n1. Comment évolue le diamètre de sa pupille en sortant au soleil ? Quel est l’intérêt de ce mécanisme ?\n2. Quelle modification subit son cristallin lorsqu’il lit son téléphone ? Comment appelle-t-on ce phénomène ?",
+      "corrige": "1. En passant de l’obscurité à la forte lumière, la pupille **se rétrécit** rapidement (contraction de l’iris). Ce réflexe pupillaire limite la quantité de lumière entrant dans l’œil pour protéger la rétine contre l’éblouissement.\n2. Pour lire un objet proche ($25\\text{ cm}$), les muscles ciliaires se contractent et le **cristallin se bombe** (devient plus convergent) afin de ramener l’image nette sur la rétine : c’est l’**accommodation**.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude comparative des amétropies au BFEM",
-      "enonce": "Au cours d'une séance de travaux pratiques de SVT, on étudie deux patients : Monsieur Ba, âgé de 60 ans, qui éprouve des difficultés croissantes pour lire le journal à bout de bras, et Mademoiselle Diop, âgée de 15 ans, dont l'œil présente un globe oculaire trop long. 1. Identifiez le défaut visuel de chacun des deux patients. 2. Expliquez l'origine anatomique ou physiologique de chaque anomalie. 3. Précisez la nature de la vergence des verres correcteurs adaptés à chacun.",
-      "corrige_etapes": [
-        "1. Monsieur Ba est atteint de presbytie ; Mademoiselle Diop est myope.",
-        "2. Pour M. Ba, la presbytie est due au vieillissement et à la perte d'élasticité du cristallin. Pour Mlle Diop, la myopie est due à un allongement excessif du globe oculaire (ou une sur-convergence du cristallin).",
-        "3. M. Ba nécessite des verres convergents pour la vision de près. Mlle Diop nécessite des verres divergents pour corriger sa vision de loin."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Cécité malgré un œil intact",
+      "enonce": "À la suite d’un choc violent à l’arrière du crâne (lobe occipital), un patient devient totalement aveugle alors que l’examen ophtalmologique montre que ses deux yeux (cornée, cristallin, rétine) et ses nerfs optiques sont parfaitement sains.\nExpliquez scientifiquement cette situation.",
+      "corrige": "L’œil forme correctement l’image sur la rétine et le nerf optique transmet bien l’influx nerveux, mais le choc a lésé l’**aire visuelle du cortex cérébral** située dans le lobe occipital. Or la vision consciente n’existe que lorsque le cerveau reçoit, redresse et interprète les messages venus de la rétine. D’où la cécité dite « corticale » malgré des yeux intacts.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Étude optique de la myopie et de l’hypermétropie",
+      "enonce": "Deux élèves de 3ème consultent un ophtalmologiste à Saint-Louis.\n- Chez l’élève X, les rayons parallèles issus d’un objet éloigné convergent $2\\text{ mm}$ en avant de la rétine.\n- Chez l’élève Y, les rayons convergent $2\\text{ mm}$ en arrière de la rétine.\n1. Nommez l’anomalie de la vision de chacun des deux élèves et indiquez une cause anatomique possible.\n2. Pour chaque élève, précisez le type de lentille correctrice à prescrire et expliquez son action sur les rayons lumineux.\n3. Réalisez le schéma optique annoté de l’œil de l’élève X avant puis après correction.",
+      "corrige": "1. L’élève X est **myope** (globe oculaire trop long ou cristallin trop convergent). L’élève Y est **hypermétrope** (globe oculaire trop court ou cristallin insuffisamment convergent).\n2. Pour X (myope), on prescrit un **verre divergent (biconcave)** qui écarte légèrement les rayons lumineux avant leur entrée dans l’œil afin de repousser le point de convergence exactement sur la rétine. Pour Y (hypermétrope), on prescrit un **verre convergent (biconvexe)** qui rapproche le point de convergence pour le ramener sur la rétine.\n3. Le schéma montre l’œil allongé avec l’image formée avant la rétine, puis l’ajout devant l’œil d’une lentille biconcave ramenant le foyer image sur la rétine.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Expérience de la chambre noire et vision",
+      "enonce": "Un professeur de SVT réalise en classe l’expérience de la bougie placée devant une lentille convergente et un écran blanc : on observe sur l’écran une image nette, plus petite et renversée de la flamme.\n1. À quels éléments de l’œil correspondent respectivement la lentille convergente et l’écran blanc ?\n2. Lorsqu’on rapproche la bougie de la lentille, l’image sur l’écran devient floue. Comment l’œil humain résout-il ce problème sans déplacer la rétine ?\n3. Pourquoi voyons-nous pourtant les objets à l’endroit dans la vie courante ?",
+      "corrige": "1. La lentille convergente correspond aux **milieux transparents de l’œil** (notamment le **cristallin** et la cornée) ; l’écran blanc correspond à la **rétine**.\n2. Contrairement à une lentille en verre rigide, le **cristallin est souple** : il se bombe grâce aux muscles ciliaires (**accommodation**) pour augmenter sa convergence et reformer une image nette sur la rétine immobile.\n3. Bien que l’image soit renversée sur la rétine, l’influx nerveux transmis par le nerf optique est traité et **redressé par l’aire visuelle du cerveau**.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la structure de l'œil qui joue le rôle d'un diaphragme réglant la quantité de lumière ?",
+      "question": "Combien de tuniques (enveloppes) forment la paroi du globe oculaire ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les trois tuniques sont la sclérotique (externe), la choroïde (moyenne) et la rétine (interne)."
+    },
+    {
+      "question": "Lequel de ces éléments ne fait PAS partie des milieux transparents de l’œil ?",
       "options": [
         "La cornée",
-        "L'iris",
         "Le cristallin",
-        "La rétine"
+        "L’humeur vitrée",
+        "La sclérotique"
       ],
-      "correctIndex": 1,
-      "explanation": "L'iris est un muscle coloré qui perfore en son centre la pupille, agissant comme un diaphragme pour contrôler la lumière entrante."
+      "correctIndex": 3,
+      "explanation": "La sclérotique est blanche et opaque ; seule sa partie antérieure transparente forme la cornée."
     },
     {
-      "question": "Comment se forme l'image d'un objet sur la rétine d'un œil normal ?",
+      "question": "Quel est le rôle de la choroïde ?",
       "options": [
-        "Virtuelle, droite et plus grande",
-        "Réelle, inversée et plus petite",
-        "Réelle, droite et de même taille",
-        "Virtuelle, inversée et plus grande"
+        "Nourrir l’œil et former une chambre noire",
+        "Réaliser l’accommodation",
+        "Transmettre l’influx au cerveau",
+        "Sécréter les larmes"
       ],
-      "correctIndex": 1,
-      "explanation": "Les lois optiques du dioptrie oculaire font que l'image rétinienne est toujours réelle, renversée (inversée) et réduite par rapport à l'objet."
+      "correctIndex": 0,
+      "explanation": "La choroïde est richement vascularisée (nutrition) et pigmentée en sombre (chambre noire)."
     },
     {
-      "question": "Quel est l'état du cristallin lors de la vision d'un objet rapproché ?",
+      "question": "Quel orifice règle la quantité de lumière entrant dans l’œil ?",
       "options": [
-        "Il s'aplatit au maximum",
-        "Il reste rigide",
-        "Il se bombe (devient plus convergent)",
-        "Il s'atrophie"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour voir de près, l'accommodation entraîne la contraction des muscles ciliaires et le bombement du cristallin pour augmenter sa vergence."
-    },
-    {
-      "question": "Quels types de verres corrige la myopie ?",
-      "options": [
-        "Des verres convergents",
-        "Des verres divergents",
-        "Des verres cylindriques",
-        "Des verres prismatiques"
-      ],
-      "correctIndex": 1,
-      "explanation": "La myopie provoque la formation de l'image en avant de la rétine ; un verre divergent (concave) est nécessaire pour repousser l'image sur la rétine."
-    },
-    {
-      "question": "Quelle est la cause principale de la presbytie ?",
-      "options": [
-        "Un allongement anormal du globe oculaire",
-        "Une opacification totale de la cornée",
-        "La perte progressive d'élasticité du cristallin liée à l'âge",
-        "Une inflammation du nerf optique"
-      ],
-      "correctIndex": 2,
-      "explanation": "La presbytie est un phénomène physiologique naturel de vieillissement oculaire caractérisé par la perte d'élasticité du cristallin."
-    },
-    {
-      "question": "Quel nom donne-t-on à la membrane nerveuse tapissant le fond de l'œil et contenant les photorécepteurs ?",
-      "options": [
-        "La choroïde",
-        "La sclérotique",
-        "La rétine",
+        "La fovéa",
+        "La pupille",
+        "Le point aveugle",
         "La cornée"
       ],
-      "correctIndex": 2,
-      "explanation": "La rétine est la tunique interne photoréceptrice riche en cônes et en bâtonnets."
+      "correctIndex": 1,
+      "explanation": "La pupille est l’ouverture centrale de l’iris qui se rétrécit en forte lumière et se dilate dans l’obscurité."
+    },
+    {
+      "question": "Comment est l’image formée sur la rétine ?",
+      "options": [
+        "Droite et agrandie",
+        "Réelle, plus petite et renversée",
+        "Virtuelle et droite",
+        "Absente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le système optique de l’œil forme sur la rétine une image réelle, réduite et inversée."
+    },
+    {
+      "question": "Quelles cellules de la rétine permettent la vision des couleurs ?",
+      "options": [
+        "Les bâtonnets",
+        "Les cônes",
+        "Les neurones moteurs",
+        "Les globules rouges"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cônes assurent la vision des couleurs et des détails fins ; les bâtonnets servent en faible lumière."
+    },
+    {
+      "question": "Qu’est-ce que le point aveugle de la rétine ?",
+      "options": [
+        "La zone où la vision est la plus nette",
+        "Le point de départ du nerf optique, dépourvu de photorécepteurs",
+        "Le centre du cristallin",
+        "La pupille dilatée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au point aveugle (papille optique), les fibres du nerf optique quittent l’œil : il n’y a ni cônes ni bâtonnets."
+    },
+    {
+      "question": "Qu’est-ce que l’accommodation ?",
+      "options": [
+        "La dilatation de la pupille",
+        "La déformation du cristallin pour voir nettement de près",
+        "Le clignement des paupières",
+        "La correction par des lunettes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’accommodation correspond au bombement réflexe du cristallin lors de l’observation d’un objet proche."
+    },
+    {
+      "question": "Dans un œil myope non corrigé, où se forme l’image d’un objet éloigné ?",
+      "options": [
+        "Exactement sur la rétine",
+        "En avant de la rétine",
+        "En arrière de la rétine",
+        "Dans le nerf optique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’œil myope est trop long ou trop convergent : l’image se forme devant la rétine."
+    },
+    {
+      "question": "Quel verre corrige l’hypermétropie et la presbytie ?",
+      "options": [
+        "Un verre divergent (biconcave)",
+        "Un verre convergent (biconvexe)",
+        "Un verre teinté sans puissance",
+        "Aucun verre n’existe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans l’hypermétropie comme dans la presbytie, l’image se forme derrière la rétine : un verre convergent la ramène sur la rétine."
+    },
+    {
+      "question": "À quoi est due la presbytie ?",
+      "options": [
+        "À une infection bactérienne",
+        "À la perte d’élasticité du cristallin avec l’âge",
+        "À l’absence de cônes rouges",
+        "À un œil trop long"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec l’âge (dès 45 ans), le cristallin durcit et accommode difficilement pour la lecture de près."
+    },
+    {
+      "question": "Où est située l’aire cérébrale qui analyse les messages visuels ?",
+      "options": [
+        "Dans la moelle épinière",
+        "À l’arrière du cerveau (lobe occipital)",
+        "Dans le cristallin",
+        "Dans la choroïde"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’aire visuelle du cortex cérébral, située dans le lobe occipital, redresse et interprète l’image."
     }
   ],
   "fiche_memo": [
-    "L'œil possède trois tuniques : sclérotique (externe), choroïde (moyenne) et rétine (interne).",
-    "Les milieux transparents sont : cornée, humeur aqueuse, cristallin et corps vitré.",
-    "L'image formée sur la rétine est réelle, plus petite et inversée.",
-    "L'accommodation est la modification de la courbure du cristallin permettant de voir nettement à des distances variables.",
-    "La myopie se corrige par des verres divergents (image en avant de la rétine).",
-    "L'hypermétropie et la presbytie se corrigent par des verres convergents.",
-    "Le daltonisme est une anomalie de perception des couleurs due à un dysfonctionnement des cônes rétiniens."
+    "3 tuniques : sclérotique (protectrice) → choroïde (nourricière, chambre noire) → rétine (photorécepteurs : cônes et bâtonnets).",
+    "4 milieux transparents : cornée → humeur aqueuse → cristallin (lentille souple) → humeur vitrée.",
+    "Adaptation lumineuse : pupille rétrécie en forte lumière, dilatée dans l’obscurité (rôle de l’iris).",
+    "Accommodation : le cristallin se bombe pour voir nettement de près ; il s’aplatit au repos (vision de loin).",
+    "Image réelle et inversée sur la rétine → influx par le nerf optique → redressement par l’aire visuelle du cerveau.",
+    "Corrections : Myopie (image avant rétine) → verre divergent ; Hypermétropie & Presbytie (image après rétine) → verre convergent."
   ],
   "lexique": [
     {
-      "terme": "Accommodation",
-      "definition": "Capacité du cristallin à modifier sa vergence pour assurer la netteté d'une image sur la rétine quelle que soit la distance de l'objet."
+      "terme": "Sclérotique",
+      "definition": "Tunique externe blanche et fibreuse protégeant le globe oculaire."
     },
     {
-      "terme": "Emmétropie",
-      "definition": "État d'un œil normal ne présentant aucun défaut de réfraction visuelle."
-    },
-    {
-      "terme": "Myopie",
-      "definition": "Défaut visuel caractérisé par une vision floue de loin due à une focalisation de l'image en avant de la rétine."
-    },
-    {
-      "terme": "Hypermétropie",
-      "definition": "Défaut visuel caractérisé par une focalisation de l'image en arrière de la rétine, entraînant une fatigue lors de la lecture."
+      "terme": "Choroïde",
+      "definition": "Tunique moyenne vasculaire et pigmentée assurant la nutrition et l’obscurité de l’œil."
     },
     {
       "terme": "Presbytie",
-      "definition": "Diminution naturelle de la capacité d'accommodation due au vieillissement et à la perte d'élasticité du cristallin."
+      "definition": "Difficulté à voir de près liée à la diminution d’élasticité du cristallin avec l’âge."
     },
     {
-      "terme": "Rétine",
-      "definition": "Membrane sensorielle interne de l'œil tapissant le fond et contenant les cellules photoréceptrices (cônes et bâtonnets)."
+      "terme": "Daltonisme",
+      "definition": "Trouble héréditaire de la perception des couleurs dû à une anomalie des cônes rétiniens."
     },
     {
-      "terme": "Vergence",
-      "definition": "Aptitude d'un système optique à faire converger ou diverger les rayons lumineux, mesurée en dioptries."
+      "terme": "Cécité",
+      "definition": "Perte totale de la vue pouvant résulter d’une lésion de l’œil, du nerf optique ou de l’aire visuelle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Anatomie",
+      "front": "Quels sont les 4 milieux transparents traversés par la lumière dans l’œil ?",
+      "back": "Cornée transparente, humeur aqueuse, cristallin et humeur vitrée."
+    },
+    {
+      "tag": "Rétine",
+      "front": "Quelle différence entre cônes et bâtonnets ?",
+      "back": "Les cônes permettent la vision des couleurs et des détails en pleine lumière ; les bâtonnets assurent la vision en faible luminosité."
+    },
+    {
+      "tag": "Physiologie",
+      "front": "Comment l’œil s’adapte-t-il à une forte luminosité ?",
+      "back": "Par le réflexe pupillaire : l’iris rétrécit la pupille pour limiter l’entrée de lumière et protéger la rétine."
+    },
+    {
+      "tag": "Optique",
+      "front": "Que fait le cristallin lors de l’accommodation ?",
+      "back": "Sous l’action des muscles ciliaires, il se bombe (devient plus convergent) pour maintenir l’image nette sur la rétine."
+    },
+    {
+      "tag": "Défauts",
+      "front": "Myopie vs Hypermétropie : position de l’image et verre correcteur ?",
+      "back": "Myopie : image avant la rétine → verre divergent. Hypermétropie : image derrière la rétine → verre convergent."
+    },
+    {
+      "tag": "Cerveau",
+      "front": "Pourquoi voyons-nous les objets à l’endroit alors que l’image est inversée sur la rétine ?",
+      "back": "Parce que l’aire visuelle du cerveau (lobe occipital) interprète et redresse l’image transmise par le nerf optique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Thème I — Fonction de relation",
-  "resume_court": "Étude approfondie de l'anatomie de l'œil humain, des mécanismes physiologiques de formation de l'image et de l'accommodation, ainsi que des principales amétropies (myopie, hypermétropie, presbytie) et de leurs corrections optiques."
+  }
 }

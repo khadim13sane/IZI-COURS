@@ -1,251 +1,467 @@
 {
   "id": "3eme-svt-05-fermentation",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
   "numero_chapitre": 5,
   "titre_chapitre": "La fermentation, un autre moyen de se procurer de l’énergie",
+  "resume_court": "Production d’énergie en milieu anaérobie (sans dioxygène), étude de la fermentation alcoolique (levures, panification) et de la fermentation lactique (lait caillé sow, yaourt, muscle en effort intense), comparaison du rendement énergétique entre respiration et fermentation, et applications agroalimentaires au Sénégal.",
+  "accroche": "Comment le boulanger fait-il gonfler la pâte du pain *tapalapa* sans aucun moteur, et comment le lait frais se transforme-t-il en délicieux lait caillé (*sow*) pour le *thiakry* ? Derrière ces transformations quotidiennes au Sénégal se cachent des micro-organismes capables de produire de l’énergie sans dioxygène : c’est la fermentation.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Définir la fermentation comme un processus de production d'énergie en milieu anaérobie",
-    "Distinguer la fermentation alcoolique et la fermentation lactique",
-    "Comparer le rendement énergétique de la respiration et de la fermentation",
-    "Identifier les applications pratiques des fermentations dans l'industrie agroalimentaire sénégalaise"
+    "Définir la fermentation comme un mode de dégradation incomplète du glucose en milieu anaérobie (sans dioxygène).",
+    "Écrire le bilan et distinguer la fermentation alcoolique (levures) de la fermentation lactique (bactéries lactiques et cellules musculaires).",
+    "Comparer la respiration aérobie et la fermentation sur les plans des conditions, des produits formés et du rendement énergétique.",
+    "Expliquer les applications pratiques de la fermentation dans l’artisanat et l’industrie agroalimentaire au Sénégal ainsi que les règles de conservation des aliments."
   ],
   "prerequis": [
-    "Notion de métabolisme énergétique cellulaire",
-    "La respiration cellulaire et la dégradation totale du glucose",
-    "Rôle des microorganismes (levures et bactéries)"
+    "Bilan énergétique et équation de la respiration cellulaire aérobie (Chapitre 4).",
+    "Notion de micro-organismes (levures, bactéries) et de glucides (glucose, lactose)."
+  ],
+  "introduction": [
+    "Si la plupart des êtres vivants dépendent de la respiration aérobie pour produire leur énergie, certains micro-organismes (comme les **levures** et de nombreuses **bactéries**) — et même nos propres cellules musculaires lors d’un effort bref et extrême — peuvent obtenir de l’énergie en l’**absence de dioxygène** (milieu **anaérobie**) : ce processus est appelé **fermentation**.",
+    "Contrairement à la respiration, la fermentation réalise une **dégradation incomplète** de la matière organique : elle libère beaucoup moins d’énergie et laisse un résidu organique encore riche en énergie chimique (comme l’**alcool éthylique** ou l’**acide lactique**). Maîtrisée depuis des millénaires, la fermentation joue un rôle économique et alimentaire majeur au Sénégal."
+  ],
+  "problematique": "Comment certains organismes parviennent-ils à produire de l’énergie sans dioxygène, pourquoi le rendement de la fermentation est-il très inférieur à celui de la respiration, et comment l’Homme exploite-t-il ces réactions ?",
+  "schemas": [
+    {
+      "id": "3e-svt-05-respiration-vs-fermentation",
+      "titre": "Comparaison entre respiration aérobie et fermentation anaérobie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison entre respiration aérobie et fermentation anaérobie\">\n  <defs>\n    <marker id=\"arrCmp5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Comparaison : Respiration aérobie vs Fermentation anaérobie</text>\n\n  <!-- Panneau gauche : RESPIRATION -->\n  <rect x=\"20\" y=\"42\" width=\"350\" height=\"252\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"195\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f766e\">A. Respiration (milieu aérobie : avec O2)</text>\n\n  <rect x=\"40\" y=\"78\" width=\"310\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"97\" r=\"10\" fill=\"#0f766e\"/><text x=\"58\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"204\" y=\"101\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Glucose (C6H12O6) + 6 O2</text>\n\n  <path d=\"M195 118 L195 138\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <rect x=\"40\" y=\"142\" width=\"310\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"164\" r=\"10\" fill=\"#15803d\"/><text x=\"58\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"204\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">Dégradation COMPLÈTE</text>\n  <text x=\"204\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#166534\">Déchets minéraux seuls : 6 CO2 + 6 H2O</text>\n\n  <path d=\"M195 188 L195 208\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <!-- Barre rendement élevé -->\n  <rect x=\"40\" y=\"212\" width=\"310\" height=\"68\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"232\" r=\"10\" fill=\"#0f766e\"/><text x=\"58\" y=\"236\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"204\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Rendement énergétique ÉLEVÉ</text>\n  <rect x=\"64\" y=\"246\" width=\"262\" height=\"18\" rx=\"6\" fill=\"#0f766e\"/>\n  <text x=\"195\" y=\"259\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#ffffff\">≈ 2 860 kJ / mol (100 % libéré)</text>\n\n  <!-- Panneau droit : FERMENTATION -->\n  <rect x=\"390\" y=\"42\" width=\"350\" height=\"252\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">B. Fermentation (milieu anaérobie : sans O2)</text>\n\n  <rect x=\"410\" y=\"78\" width=\"310\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"97\" r=\"10\" fill=\"#d97706\"/><text x=\"428\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"574\" y=\"101\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Glucose seul (absence de O2)</text>\n\n  <path d=\"M565 118 L565 138\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <rect x=\"410\" y=\"142\" width=\"310\" height=\"44\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"164\" r=\"10\" fill=\"#b45309\"/><text x=\"428\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"574\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#78350f\">Dégradation INCOMPLÈTE</text>\n  <text x=\"574\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.2\" fill=\"#92400e\">Résidu organique riche (éthanol ou acide lactique)</text>\n\n  <path d=\"M565 188 L565 208\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <!-- Barre rendement faible -->\n  <rect x=\"410\" y=\"212\" width=\"310\" height=\"68\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"232\" r=\"10\" fill=\"#d97706\"/><text x=\"428\" y=\"236\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"574\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">Rendement énergétique FAIBLE</text>\n  <rect x=\"434\" y=\"246\" width=\"262\" height=\"18\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1\"/>\n  <rect x=\"434\" y=\"246\" width=\"26\" height=\"18\" rx=\"5\" fill=\"#d97706\"/>\n  <text x=\"576\" y=\"259\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">≈ 120 à 150 kJ / mol (~5 % seulement)</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">En fermentation, l’essentiel de l’énergie chimique reste piégé dans le produit organique (alcool ou acide lactique).</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Respiration aérobie : nécessite du glucose et du dioxygène (O2)"
+        },
+        {
+          "num": 2,
+          "label": "Dégradation complète du glucose en déchets minéraux seuls (6 CO2 + 6 H2O)"
+        },
+        {
+          "num": 3,
+          "label": "Rendement énergétique élevé : environ 2 860 kJ libérés par mole de glucose"
+        },
+        {
+          "num": 4,
+          "label": "Fermentation anaérobie : utilise le glucose seul en absence de dioxygène"
+        },
+        {
+          "num": 5,
+          "label": "Dégradation incomplète : produit un résidu organique énergétique (éthanol ou acide lactique)"
+        },
+        {
+          "num": 6,
+          "label": "Rendement énergétique faible : seulement ~120 à 150 kJ par mole (~20 fois moins)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle condition gazeuse se déroule une fermentation ?",
+      "options": [
+        "En présence obligatoire de dioxygène (milieu aérobie)",
+        "En absence de dioxygène (milieu anaérobie)",
+        "Uniquement en présence de diazote liquide",
+        "Uniquement à la lumière du soleil"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fermentation est un processus anaérobie qui permet de produire de l’énergie sans dioxygène."
+    },
+    {
+      "question": "Quel gaz produit par les levures fait gonfler la pâte à pain ?",
+      "options": [
+        "Le dioxygène (O2)",
+        "Le dioxyde de carbone (CO2)",
+        "Le diazote (N2)",
+        "Le monoxyde de carbone (CO)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fermentation alcoolique des levures dégage des bulles de CO2 qui soulèvent la pâte (l’alcool s’évapore à la cuisson)."
+    },
+    {
+      "question": "Comment est le rendement énergétique de la fermentation comparé à celui de la respiration ?",
+      "options": [
+        "Environ 20 fois plus élevé",
+        "Strictement identique",
+        "Environ 20 fois plus faible",
+        "Nul (aucune énergie produite)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La dégradation étant incomplète, l’essentiel de l’énergie reste piégé dans l’alcool ou l’acide lactique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Produire de l'énergie sans dioxygène",
-      "explication_complete": [
-        "Toutes les cellules vivantes ont un besoin permanent en énergie pour assurer leurs fonctions vitales : synthèse de molécules, contractions musculaires, transports actifs et croissance. Cette énergie chimique est immédiatement disponible sous forme d'adénosine triphosphate (ATP). Chez de nombreux organismes aérobies, cette production d'ATP s'effectue par la respiration cellulaire, un processus qui oxyde totalement le glucose en présence de dioxygène.",
-        "Cependant, de nombreuses cellules peuvent survivre, croître et produire de l'énergie en l'absence totale de dioxygène, c'est-à-dire en milieu anaérobie. Ce mode de catabolisme énergétique est la fermentation. Contrairement à la respiration, la fermentation n'oxyde pas totalement la matière organique. Le glucose ($C_6H_{12}O_6$) subit une dégradation partielle, ce qui conduit à des molécules organiques résiduelles qui contiennent encore une quantité importante d'énergie chimique non exploitable par la cellule.",
-        "Le bilan énergétique global de la fermentation est donc nettement inférieur à celui de la respiration. Alors qu'une mole de glucose oxydée par voie respiratoire libère l'équivalent de 38 moles d'ATP, la fermentation d'une mole de glucose ne permet la synthèse que de 2 moles d'ATP. Malgré ce faible rendement, la fermentation est indispensable pour de nombreux microorganismes (levures, bactéries lactiques) et constitue une voie de secours métabolique pour les cellules musculaires animales soumises à un effort intense et privé d'un apport suffisant en oxygène."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Les deux grands types de fermentation",
+      "chapeau": "Selon le micro-organisme (ou la cellule) impliqué, la dégradation anaérobie du glucose aboutit à des produits organiques différents : on étudie principalement la fermentation alcoolique et la fermentation lactique.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de la fermentation",
-          "contenu": "La fermentation est un processus biochimique de dégradation incomplète du glucose en milieu anaérobie (absence de dioxygène), permettant aux cellules de produire de l'énergie (ATP) tout en rejetant des sous-produits organiques.",
-          "conclusion": "Bilan molaire général : $C_6H_{12}O_6 + Enzy\text{m}es \\rightarrow Sous-produits + 2 \\text{ ATP}$"
+          "lettre": "A",
+          "titre": "La fermentation alcoolique (exemple des levures)",
+          "paragraphes": [
+            "Les **levures** (champignons unicellulaires comme *Saccharomyces cerevisiae*, la levure de boulanger) sont des organismes **aéro-anaérobies facultatifs** : en présence de $\\text{O}_2$, elles respirent et se multiplient vite ; privées de $\\text{O}_2$ dans un milieu sucré, elles fermentent.",
+            "La **fermentation alcoolique** transforme le glucose en **éthanol** (alcool éthylique) et en **dioxyde de carbone** ($\\text{CO}_2$, mis en évidence par le trouble de l’eau de chaux), en libérant une faible quantité d’énergie ($\\approx 140\\text{ kJ/mol}$) :",
+            "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2 + \\text{Faible énergie}$$"
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Absence de $O_2$",
-          "contenu": "Il ne faut jamais confondre la fermentation avec la respiration. Le dioxygène est strictement absent du milieu réactionnel de la fermentation ; s'il venait à être introduit, de nombreux microorganismes basculeraient du métabolisme fermentaire au métabolisme respiratoire (effet Pasteur)."
+          "lettre": "B",
+          "titre": "La fermentation lactique (bactéries lactiques et muscle)",
+          "paragraphes": [
+            "Les **bactéries lactiques** (comme *Lactobacillus* et *Streptococcus*) transforment les sucres du lait (lactose puis glucose) en **acide lactique** sans dégagement de gaz, avec libération d’une faible énergie ($\\approx 120\\text{ kJ/mol}$). L’acidification du milieu fait coaguler les protéines du lait (caséine), donnant le **lait caillé** ou le **yaourt** :",
+            "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{CH}_3\\text{CHOHCOOH (acide lactique)} + \\text{Faible énergie}$$",
+            "Chez l’être humain, lors d’un effort musculaire très intense et bref (sprint), l’apport en $\\text{O}_2$ devient insuffisant : les cellules musculaires réalisent temporairement une **fermentation lactique** d’appoint. L’accumulation d’acide lactique contribue à la fatigue musculaire et aux **crampes**."
+          ]
         }
       ],
-      "formules": [
-        "C_6H_{12}O_6 + 2 \\text{ ADP} + 2 \\text{ Pi} \\rightarrow 2 \\text{ Sous-produits} + 2 \\text{ ATP}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "FERMENTATION",
+          "contenu": "Processus biochimique **anaérobie** (sans $\\text{O}_2$) de **dégradation incomplète** du glucose libérant une **faible quantité d’énergie** et laissant un déchet organique encore énergétique (alcool éthylique ou acide lactique)."
+        }
       ]
     },
     {
-      "titre": "2. Deux fermentations courantes : alcoolique et lactique",
-      "explication_complete": [
-        "Selon le type de microorganisme impliqué et les enzymes qu'il possède, la fermentation prend des formes variées. Les deux types les plus importants sur le plan biologique, industriel et culinaire sont la fermentation alcoolique et la fermentation lactique.",
-        "La fermentation alcoolique est principalement réalisée par des champignons microscopiques unicellulaires appelés levures, notamment *Saccharomyces cerevisiae*. En absence de dioxygène, ces levures consomment le glucose pour produire de l'éthanol (alcool) et du dioxyde de carbone ($CO_2$). L'équation bilan globale de cette réaction s'écrit de la manière suivante : $C_6H_{12}O_6 \\rightarrow 2 C_2H_5OH + 2 CO_2 + Énergie$. Ce phénomène est largement exploité au Sénégal et dans le monde pour la panification (le $CO_2$ fait lever la pâte à pain en créant des alvéoles) et pour la brasserie.",
-        "La fermentation lactique est quant à elle assurée par des bactéries spécifiques, les bactéries lactiques (telles que *Lactobacillus* ou *Streptococcus*). Ces bactéries dégradent le lactose du lait ou le glucose en acide lactique ($C_3H_6O_3$). L'équation bilan s'établit ainsi : $C_6H_{12}O_6 \\rightarrow 2 C_3H_6O_3 + Énergie$. Au Sénégal, ce processus biochimique est à la base de la fabrication traditionnelle et industrielle du lait caillé local, communément appelé *laitclaire* ou *sow*, ainsi que du yaourt. L'acidification du milieu par l'acide lactique provoque la coagulation des protéines du lait (caséine), ce qui confère au produit sa texture onctueuse et sa conservation prolongée."
+      "chiffre": "II",
+      "titre": "Comparaison entre respiration aérobie et fermentation",
+      "chapeau": "Respiration et fermentation poursuivent le même objectif — procurer de l’énergie à la cellule — mais diffèrent profondément par leurs conditions, leurs produits et leur efficacité.",
+      "schema_ids": [
+        "3e-svt-05-respiration-vs-fermentation"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Fabrication du pain au Sénégal",
-          "contenu": "Dans une boulangerie dakaroise, le boulanger incorpore de la levure boulangère dans sa pâte composée de farine de blé, d'eau et de sel. Pendant le repos de la pâte à l'abri de l'air, les levures réalisent la fermentation alcoolique. Le sucre issu de l'amidon est transformé.",
-          "conclusion": "Le dégagement de $CO_2$ piège des bulles de gaz dans la pâte glutineuse, ce qui la fait gonfler ('lever'). La cuisson ultérieure éliminera l'éthanol et figeera la structure alvéolaire du pain."
+          "lettre": "A",
+          "titre": "Dégradation complète vs dégradation incomplète",
+          "paragraphes": [
+            "Lors de la **respiration aérobie**, le glucose est totalement oxydé en molécules minérales simples ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) qui ne renferment plus d’énergie chimique utilisable. Toute l’énergie potentielle du glucose ($\\approx 2\\,860\\text{ kJ/mol}$) est libérée.",
+            "Lors de la **fermentation anaérobie**, la dégradation s’arrête en chemin : les résidus produits (éthanol $\\text{C}_2\\text{H}_5\\text{OH}$ ou acide lactique) sont encore des **molécules organiques** contenant près de $95\\,\\%$ de l’énergie initiale du glucose (la preuve : l’alcool brûle facilement en dégageant de la chaleur !)."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Reconnaître une fermentation d'après ses produits",
-          "contenu": "Pour identifier la nature d'une fermentation dans un exercice, observez les produits formés : si du dioxyde de carbone et de l'alcool (éthanol) sont détectés, il s'agit d'une fermentation alcoolique. Si le pH du milieu chute suite à la formation d'un acide organique sans dégagement de gaz, il s'agit d'une fermentation lactique."
+          "lettre": "B",
+          "titre": "Conséquences sur le rendement énergétique et la croissance",
+          "paragraphes": [
+            "Le **rendement énergétique** de la fermentation ($\\approx 120\\text{ à }150\\text{ kJ/mol}$) est environ **20 fois plus faible** que celui de la respiration ($\\approx 2\\,860\\text{ kJ/mol}$).",
+            "En conséquence, pour produire la même quantité d’énergie, une cellule qui fermente doit consommer **beaucoup plus de glucose** qu’une cellule qui respire. C’est pourquoi, à quantité égale de sucre, les levures se multiplient beaucoup moins vite en milieu anaérobie qu’en milieu bien aéré (effet Pasteur)."
+          ]
         }
       ],
-      "formules": [
-        "C_6H_{12}O_6 \\rightarrow 2 \\text{ C}_2\\text{H}_5\\text{OH} + 2 \\text{ CO}_2 + 2 \\text{ ATP}",
-        "C_6H_{12}O_6 \\rightarrow 2 \\text{ C}_3\\text{H}_6\\text{O}_3 + 2 \\text{ ATP}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "TABLEAU RÉCAPITULATIF : RESPIRATION vs FERMENTATION",
+          "contenu": "**Milieu** : Aérobie ($+\\,\\text{O}_2$) vs Anaérobie (sans $\\text{O}_2$). **Dégradation** : Complète vs Incomplète. **Produits** : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (minéraux) vs Éthanol $+\\,\\text{CO}_2$ ou Acide lactique (organiques). **Énergie libérée** : Grande ($\\approx 2\\,860\\text{ kJ/mol}$) vs Faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$)."
+        }
       ]
     },
     {
-      "titre": "3. Respiration vs Fermentation",
-      "explication_complete": [
-        "Il est fondamental d'établir un comparatif rigoureux entre la respiration cellulaire et la fermentation pour bien saisir les stratégies énergétiques du vivant. Bien que ces deux voies métaboliques débutent par la même étape initiale de glycolyse dans le cytoplasme (dégradation du glucose en acide pyruvique), leurs devenirs et leurs bilans diffèrent radicalement.",
-        "Sur le plan des substrats et des conditions, la respiration exige impérativement la présence de dioxygène ($O_2$) et conduit à une oxydation complète du glucose en minéraux simples : dioxyde de carbone ($CO_2$) et eau ($H_2O$). À l'inverse, la fermentation se déroule en stricte anaérobiose et conduit à une oxydation incomplète, générant des déchets organiques riches en énergie potentielle (alcool, acide lactique, etc.).",
-        "Sur le plan quantitatif, le rendement énergétique est sans comparaison. Une molécule de glucose traitée par respiration fournit 38 moles d'ATP, tandis qu'une molécule de glucose fermentée ne fournit que 2 moles d'ATP. Par conséquent, pour obtenir la même quantité d'énergie qu'avec la respiration, un organisme fermentaire doit consommer une quantité de glucose près de 19 fois supérieure. C'est ce qu'on nomme l'effet Pasteur."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Applications agroalimentaires au Sénégal et hygiène alimentaire",
+      "chapeau": "Loin d’être une simple curiosité de laboratoire, la fermentation est au cœur du patrimoine culinaire et de l’économie agroalimentaire sénégalaise.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Tableau comparatif synthétique",
-          "contenu": "Respiration : Milieu aérobie ($O_2$ présent) | Oxydation complète ($CO_2 + H_2O$) | Rendement élevé ($38 \\text{ ATP}$). \n Fermentation : Milieu anaérobie ($O_2$ absent) | Oxydation incomplète (Composés organiques) | Rendement faible ($2 \\text{ ATP}$)."
+          "lettre": "A",
+          "titre": "Fermentations utiles dans l’alimentation quotidienne",
+          "paragraphes": [
+            "- **Panification (pain baguette et *tapalapa*)** : les boulangers ajoutent de la levure de boulanger à la pâte de farine. Le $\\text{CO}_2$ issu de la fermentation alcoolique forme des alvéoles qui font lever la pâte ; lors de la cuisson au four, les levures meurent et les traces d’alcool s’évaporent totalement.",
+            "- **Transformation laitière (*sow*, *thiakry*, yaourts et fromages)** : au Sénégal, la **fermentation lactique** du lait par les bactéries lactiques produit le lait caillé (*sow*), base du *thiakry* et du *lakh*. L’acidité produite améliore la digestibilité et limite le développement de microbes pathogènes.",
+            "- **Autres fermentations** : fabrication du vinaigre (fermentation acétique), du *nététou* (fermentation des graines de néré) ou des jus fermentés traditionnels."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Conservation des aliments et prévention des fermentations indésirables",
+          "paragraphes": [
+            "Sous le climat chaud du Sénégal, les levures et bactéries présentes dans l’air se multiplient rapidement dans les aliments sucrés (jus de *bissap*, de *bouye*, de gingembre, plats cuisinés), provoquant des **fermentations spontanées indésirables** : goût acide ou piquant, dégagement de gaz (bouteilles gonflées) et risque de troubles digestifs.",
+            "Pour empêcher ces altérations, on utilise des méthodes de conservation : le **froid** (réfrigération qui ralentit les micro-organismes), la **chaleur** (pasteurisation, ébullition qui les détruit), le **séchage** ou la **salaison** (poisson séché *guedj*, *tambadiang*) et une hygiène stricte des récipients."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Rendement Respiration} = \\frac{38 \\text{ ATP}}{1 \\text{ Glucose}}",
-        "\\text{Rendement Fermentation} = \\frac{2 \\text{ ATP}}{1 \\text{ Glucose}}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "SÉCURITÉ ALIMENTAIRE : RECONNAÎTRE UN ALIMENT ALTÉRÉ",
+          "contenu": "Ne consommez jamais un jus local en bouteille plastique bombée/gonflée par le gaz, ni une boîte de conserve déformée : cela signale une fermentation microbienne active pouvant s’accompagner de toxines dangereuses."
+        }
       ]
+    }
+  ],
+  "conclusion": "La fermentation offre aux levures, aux bactéries et temporairement à nos muscles un moyen de produire de l’énergie sans dioxygène, mais au prix d’une dégradation incomplète et d’un rendement énergétique faible. Maîtrisée par l’Homme, elle permet de fabriquer des aliments essentiels comme le pain et le lait caillé (*sow*), tout en exigeant des règles strictes de conservation contre les altérations.",
+  "vocabulaire": [
+    {
+      "mot": "Anaérobie",
+      "sens": "Milieu dépourvu de dioxygène, ou organisme vivant sans dioxygène."
+    },
+    {
+      "mot": "Fermentation alcoolique",
+      "sens": "Dégradation anaérobie du glucose par les levures en éthanol et CO2."
+    },
+    {
+      "mot": "Fermentation lactique",
+      "sens": "Dégradation anaérobie du glucose (ou lactose) en acide lactique sans dégagement gazeux."
+    },
+    {
+      "mot": "Levure",
+      "sens": "Champignon microscopique unicellulaire capable de respirer ou de fermenter."
+    },
+    {
+      "mot": "Rendement énergétique",
+      "sens": "Proportion d’énergie chimique du nutriment effectivement libérée par la réaction."
+    },
+    {
+      "mot": "Pasteurisation",
+      "sens": "Chauffage modéré suivi d’un refroidissement rapide détruisant les micro-organismes indésirables."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Bilan énergétique comparé",
-      "enonce": "Une culture de levures est placée dans un milieu riche en glucose. Dans un premier temps (Expérience A), le milieu est parfaitement aéré. Dans un second temps (Expérience B), l'air est totalement exclu du réacteur. Calculer le rapport du nombre de molécules d'ATP produites par mole de glucose entre l'expérience A et l'expérience B. Que peut-on conclure sur la quantité de glucose consommée dans les deux cas pour produire la même quantité d'énergie ?",
-      "corrige_etapes": [
-        "Étape 1 : Identifier le métabolisme de l'expérience A (présence d'oxygène : respiration cellulaire). Le rendement est de 38 ATP par mole de glucose.",
-        "Étape 2 : Identifier le métabolisme de l'expérience B (absence d'oxygène : fermentation alcoolique). Le rendement est de 2 ATP par mole de glucose.",
-        "Étape 3 : Calculer le rapport demandé : $Rapport = \\frac{38}{2} = 19$.",
-        "Étape 4 : Conclure sur la consommation de glucose : L'expérience B (fermentation) produit 19 fois moins d'énergie par mole de glucose. Pour obtenir une quantité d'énergie équivalente, les levures en milieu anaérobie devront consommer 19 fois plus de glucose."
-      ],
+      "niveau": "Application",
+      "titre": "Identifier le type de fermentation",
+      "enonce": "Pour chacun des produits suivants, précisez le type de fermentation mis en jeu (alcoolique ou lactique), le micro-organisme responsable et le produit organique formé :\n1. Levée de la pâte à pain dans une boulangerie de Dakar.\n2. Fabrication du lait caillé (*sow*) à partir de lait frais à Louga.",
+      "corrige": "1. **Fermentation alcoolique** réalisée par des **levures** (levure de boulanger) : produit de l’**éthanol** (évaporé à la cuisson) et du **$\\text{CO}_2$** (qui fait gonfler la pâte).\n2. **Fermentation lactique** réalisée par des **bactéries lactiques** : produit de l’**acide lactique** qui acidifie et fait cailler le lait (sans dégagement de gaz).",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La fabrication du lait caillé au Sénégal (Sow)",
-      "enonce": "À Thiès, une productrice locale prépare du 'sow' traditionnel en ensemençant du lait pasteurisé avec une portion de lait caillé de la veille. Au bout de quelques heures, le lait se fige et présente un goût acidulé. Expliquez les phénomènes microbiologiques et biochimiques responsables de cette transformation. Précisez la nature de la réaction chimique impliquée et écrivez son équation.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier les agents biologiques : l'ensemencement introduit des bactéries lactiques contenues dans l'ancien lait caillé.",
-        "Étape 2 : Analyser le substrat et le produit : les bactéries consomment le sucre du lait (le lactose ou le glucose issu de sa décomposition) en milieu anaérobie.",
-        "Étape 3 : Caractériser la voie métabolique : il s'agit d'une fermentation lactique qui produit de l'acide lactique responsable de la baisse du pH et de la coagulation des protéines du lait.",
-        "Étape 4 : Écrire l'équation bilan : $C_6H_{12}O_6 \\rightarrow 2 C_3H_6O_3 + 2 \\text{ ATP}$."
-      ],
+      "niveau": "Application",
+      "titre": "Pourquoi le pain ne contient-il pas d’alcool ?",
+      "enonce": "Un élève s’étonne d’apprendre que la levée du pain utilise la fermentation alcoolique et se demande si manger du pain fait consommer de l’alcool.\nExpliquez-lui clairement pourquoi le pain cuit ne contient pas d’alcool et quel produit de la fermentation est réellement utile au boulanger.",
+      "corrige": "Lors de la levée de la pâte, les levures produisent du **$\\text{CO}_2$** (qui forme les bulles aérant la mie) et de faibles quantités d’éthanol. Mais lors de la **cuisson au four** (à plus de $200\\,^{\\circ}\\text{C}$), l’éthanol (qui bout dès $78\\,^{\\circ}\\text{C}$) **s’évapore totalement** et les levures sont détruites. Le pain cuit ne contient donc pas d’alcool.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Analyse d'une expérience de fermentation en milieu fermé",
-      "enonce": "On dispose d'un tube à essai contenant une solution sucrée et une suspension de levures fraîches. Le tube est fermé hermétiquement par un bouchon relié à un tube à dégagement plongeant dans de l'eau de chaux. Après 24 heures à $30^{\\circ}C$, on observe un trouble de l'eau de chaux et une diminution de la quantité de sucre dans le tube initial. Analysez cette expérience pas à pas pour déterminer le type de métabolisme mis en jeu.",
-      "corrige_etapes": [
-        "Étape 1 : Analyser l'indice du trouble de l'eau de chaux. L'eau de chaux se troublant au contact d'un gaz, cela prouve qu'il y a un dégagement de dioxyde de carbone ($CO_2$).",
-        "Étape 2 : Noter les conditions expérimentales. Le tube est fermé hermétiquement, ce qui exclut l'apport de dioxygène neuf (milieu anaérobie).",
-        "Étape 3 : Conclure sur le métabolisme. La consommation de sucre en absence de dioxygène avec production de $CO_2$ caractérise la fermentation alcoolique.",
-        "Étape 4 : Valider la présence de l'autre sous-produit non visible directement, l'éthanol (alcool)."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'un tube à essai étanche contenant de la suspension de levure et du glucose, relié par un tuyau à un second tube contenant de l'eau de chaux devenue trouble."
+      "niveau": "Approfondissement",
+      "titre": "Expérience sur des levures en milieu aérobie et anaérobie",
+      "enonce": "On cultive la même quantité de levures dans deux flacons contenant chacun $10\\text{ g}$ de glucose dissous dans de l’eau à $28\\,^{\\circ}\\text{C}$ :\n- Flacon A (ouvert et aéré en permanence) : tout le glucose est consommé ; masse de levures formées $= 2{,}0\\text{ g}$ ; pas d’alcool.\n- Flacon B (hermétiquement fermé, privé de $\\text{O}_2$) : tout le glucose est consommé ; masse de levures formées $= 0{,}1\\text{ g}$ ; présence d’alcool et dégagement de $\\text{CO}_2$.\n1. Identifiez le phénomène biologique réalisé dans chaque flacon.\n2. Expliquez pourquoi la masse de levures produites est $20$ fois plus élevée dans le flacon A que dans le flacon B.",
+      "corrige": "1. **Flacon A** (présence de $\\text{O}_2$, pas d’alcool) : **respiration aérobie**. **Flacon B** (absence de $\\text{O}_2$, alcool + $\\text{CO}_2$) : **fermentation alcoolique**.\n2. Pour une même masse de glucose ($10\\text{ g}$), la respiration libère environ **20 fois plus d’énergie** ($\\approx 2\\,860\\text{ kJ/mol}$) que la fermentation ($\\approx 140\\text{ kJ/mol}$) car la dégradation y est complète. Disposant de 20 fois plus d’énergie, les levures du flacon A se multiplient 20 fois plus.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Effort musculaire intense et fermentation",
-      "enonce": "Lors d'un sprint de 100 mètres lors d'un championnat scolaire à Dakar, les muscles des athlètes consomment énormément d'énergie alors que l'apport en dioxygène par le sang devient insuffisant. Les cellules musculaires recourent alors temporairement à la fermentation lactique. Quels sont les inconvénients de ce processus pour le muscle au bout d'un effort prolongé ?",
-      "corrige_etapes": [
-        "Étape 1 : Rappeler que la fermentation lactique produit de l'acide lactique dans les fibres musculaires en l'absence de dioxygène suffisant.",
-        "Étape 2 : Expliquer l'accumulation de l'acide lactique qui entraîne une baisse du pH cellulaire.",
-        "Étape 3 : Conclure sur la conséquence physiologique : cette acidification provoque la fatigue musculaire intense, les crampes et limite la durée de l'effort."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Effort musculaire intense et acide lactique",
+      "enonce": "À la fin d’un sprint de $400\\text{ m}$, le dosage sanguin d’un coureur montre une forte augmentation du taux d’acide lactique et l’athlète ressent des brûlures musculaires.\n1. Quelle voie énergétique ses muscles ont-ils utilisée en complément de la respiration ?\n2. Expliquez pourquoi les muscles ont eu recours à cette voie pendant le sprint.",
+      "corrige": "1. Les muscles ont réalisé une **fermentation lactique**.\n2. Lors d’un sprint maximal, la demande énergétique des muscles augmente si vite que l’apport sanguin en **dioxygène** devient insuffisant par rapport aux besoins. Les fibres musculaires produisent alors un complément d’énergie en anaérobie par fermentation lactique, ce qui libère de l’acide lactique.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Comparaison énergétique respiration / fermentation",
+      "enonce": "On rappelle que l’oxydation complète d’une mole de glucose par respiration libère $2\\,860\\text{ kJ}$, alors que la fermentation alcoolique d’une mole de glucose libère $140\\text{ kJ}$.\n1. Calculez le rapport entre l’énergie libérée par la respiration et celle libérée par la fermentation.\n2. Expliquez où se trouve l’énergie manquante ($2\\,720\\text{ kJ}$) à la fin de la fermentation alcoolique.\n3. Construisez un tableau comparatif complet entre respiration et fermentation alcoolique selon 4 critères : présence de $\\text{O}_2$, type de dégradation, produits formés, rendement énergétique.",
+      "corrige": "1. Rapport $= 2\\,860 / 140 \\approx 20{,}4$ : la respiration libère environ **20 fois plus d’énergie** que la fermentation.\n2. Les $2\\,720\\text{ kJ}$ restants ne sont pas perdus : ils demeurent **piégés dans les liaisons chimiques de l’éthanol** ($2\\,\\text{C}_2\\text{H}_5\\text{OH}$), qui est encore une molécule organique riche en énergie.\n3. **Tableau comparatif** :\n- Présence de $\\text{O}_2$ : Oui (aérobie) / Non (anaérobie).\n- Type de dégradation : Complète / Incomplète.\n- Produits formés : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (déchets minéraux) / Éthanol $+\\,\\text{CO}_2$ (résidu organique + gaz).\n- Rendement énergétique : Élevé ($2\\,860\\text{ kJ/mol}$) / Faible ($140\\text{ kJ/mol}$).",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Fermentation d’un jus de bissap oublié au soleil",
+      "enonce": "Une bouteille de jus de *bissap* sucré, préparée le matin à Thiès, est oubliée toute la journée hors du réfrigérateur à $34\\,^{\\circ}\\text{C}$. Le soir, la bouteille plastique est très gonflée et, à l’ouverture, le jus mousse, dégage une odeur piquante d’alcool et trouble l’eau de chaux.\n1. Quel phénomène biologique s’est produit dans la bouteille ? Nommez les micro-organismes probablement responsables.\n2. Expliquez pourquoi la bouteille a gonflé et pourquoi le gaz dégagé trouble l’eau de chaux.\n3. Proposez deux mesures simples d’hygiène et de conservation pour éviter cette altération.",
+      "corrige": "1. Il s’est produit une **fermentation alcoolique** spontanée, réalisée par des **levures** naturellement présentes dans l’air ou sur les ustensiles, qui se sont multipliées à la chaleur en consommant le sucre du jus.\n2. En fermentant le sucre en milieu fermé (sans $\\text{O}_2$), les levures ont libéré du **dioxyde de carbone ($\\text{CO}_2$)** : l’accumulation de ce gaz a mis la bouteille sous pression (gonflement), et le $\\text{CO}_2$ trouble caractéristique l’eau de chaux.\n3. Mesures : conserver le jus au **froid** (réfrigérateur/glacière), bien **nettoyer/stériliser** les bouteilles avant remplissage, ou faire bouillir/pasteuriser le jus avant refroidissement rapide.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce que la fermentation ? ",
+      "question": "Que signifie le terme « anaérobie » ?",
       "options": [
-        "Une oxydation complète du glucose en présence de dioxygène",
-        "Une dégradation incomplète du glucose en l'absence de dioxygène",
-        "Une synthèse de glucose à partir de lumière",
-        "Une destruction totale des cellules par un acide"
+        "En présence de beaucoup de dioxygène",
+        "En absence de dioxygène",
+        "À très basse température",
+        "En présence de lumière"
       ],
       "correctIndex": 1,
-      "explanation": "La fermentation est une voie catabolique anaérobie (sans dioxygène) qui dégrade partiellement le glucose pour fournir de l'énergie."
+      "explanation": "Un milieu anaérobie est dépourvu de dioxygène (O2)."
     },
     {
-      "question": "Quel est le rendement énergétique de la fermentation d'une mole de glucose en termes d'ATP ?",
+      "question": "Quels sont les produits matériels de la fermentation alcoolique du glucose ?",
       "options": [
-        "38 moles d'ATP",
-        "2 moles d'ATP",
-        "10 moles d'ATP",
-        "0 mole d'ATP"
+        "Eau et dioxygène",
+        "Éthanol (alcool éthylique) et dioxyde de carbone (CO2)",
+        "Acide lactique uniquement",
+        "Amidon et diazote"
       ],
       "correctIndex": 1,
-      "explanation": "La fermentation produit seulement 2 moles d'ATP par mole de glucose, contre 38 pour la respiration."
+      "explanation": "C6H12O6 → 2 C2H5OH + 2 CO2 + faible énergie."
     },
     {
-      "question": "Quel organisme est responsable de la fermentation alcoolique utilisée en boulangerie ?",
+      "question": "Quel réactif permet de mettre en évidence le CO2 dégagé par la fermentation alcoolique ?",
       "options": [
-        "Les bactéries lactiques",
-        "Les levures (Saccharomyces cerevisiae)",
-        "Les virus",
-        "Les cyanobactéries"
+        "L’eau iodée",
+        "L’eau de chaux (qui se trouble)",
+        "La liqueur de Fehling",
+        "L’huile"
       ],
       "correctIndex": 1,
-      "explanation": "Ce sont les levures qui réalisent la fermentation alcoolique en transformant les sucres en éthanol et en dioxyde de carbone."
+      "explanation": "Le dioxyde de carbone forme un précipité blanc dans l’eau de chaux."
     },
     {
-      "question": "Quels sont les produits de la fermentation lactique ?",
+      "question": "La fermentation lactique dégage-t-elle du dioxyde de carbone ?",
       "options": [
-        "Acide lactique et ATP",
-        "Éthanol et dioxyde de carbone",
-        "Eau et dioxyde de carbone",
-        "Glucose et oxygène"
-      ],
-      "correctIndex": 0,
-      "explanation": "La fermentation lactique convertit le glucose en acide lactique tout en libérant un peu d'énergie (ATP)."
-    },
-    {
-      "question": "Comment met-on en évidence le dégagement de dioxyde de carbone lors d'une fermentation ?",
-      "options": [
-        "Par de l'eau iodée qui devient bleue",
-        "Par de l'eau de chaux qui se trouble",
-        "Par une flamme qui s'allume vivement",
-        "Par un papier pH qui rougit"
+        "Oui, en grande quantité",
+        "Non, elle produit uniquement de l’acide lactique et une faible énergie",
+        "Elle dégage du dioxygène",
+        "Elle dégage du monoxyde de carbone"
       ],
       "correctIndex": 1,
-      "explanation": "L'eau de chaux est le réactif caractéristique du dioxyde de carbone qu'elle trouble en formant un précipité blanc."
+      "explanation": "La fermentation lactique transforme le glucose en 2 molécules d’acide lactique sans dégagement gazeux."
     },
     {
-      "question": "Pourquoi un organisme fermentaire doit-il consommer plus de glucose qu'un organisme respiratoire pour la même énergie ?",
+      "question": "Quel type de fermentation intervient dans la fabrication du lait caillé (sow) et du yaourt ?",
       "options": [
-        "Parce que le glucose est plus cher",
-        "Parce que le rendement énergétique de la fermentation est très faible",
-        "Parce que l'oxygène détruit le glucose",
-        "Parce que la cellule a besoin de stocker l'alcool"
+        "La fermentation alcoolique",
+        "La fermentation lactique",
+        "La photosynthèse",
+        "La respiration aérobie"
       ],
       "correctIndex": 1,
-      "explanation": "Le rendement étant de 2 ATP contre 38, il faut 19 fois plus de glucose pour obtenir la même quantité d'énergie."
+      "explanation": "Les bactéries lactiques transforment le sucre du lait en acide lactique, ce qui fait cailler le lait."
+    },
+    {
+      "question": "Quels micro-organismes font lever la pâte à pain ?",
+      "options": [
+        "Des virus",
+        "Des levures (champignons unicellulaires)",
+        "Des globules rouges",
+        "Des algues"
+      ],
+      "correctIndex": 1,
+      "explanation": "La levure de boulanger (Saccharomyces cerevisiae) réalise une fermentation alcoolique dégageant du CO2."
+    },
+    {
+      "question": "Pourquoi le rendement énergétique de la fermentation est-il faible ?",
+      "options": [
+        "Parce que le glucose ne contient pas d’énergie",
+        "Parce que la dégradation du glucose est incomplète (résidu organique encore énergétique)",
+        "Parce que la température est trop basse",
+        "Parce que tout est transformé en eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Près de 95 % de l’énergie chimique initiale reste piégée dans l’éthanol ou l’acide lactique."
+    },
+    {
+      "question": "Que se passe-t-il pour une levure placée en présence de dioxygène et de glucose ?",
+      "options": [
+        "Elle meurt immédiatement",
+        "Elle respire et se multiplie beaucoup plus vite qu’en anaérobie",
+        "Elle fabrique de l’acide lactique",
+        "Elle ne consomme plus de glucose"
+      ],
+      "correctIndex": 1,
+      "explanation": "La levure est aéro-anaérobie facultative : en présence de O2, elle privilégie la respiration, bien plus rentable."
+    },
+    {
+      "question": "Dans quelle situation les muscles humains réalisent-ils une fermentation lactique ?",
+      "options": [
+        "Pendant le sommeil profond",
+        "Lors d’un effort musculaire intense et bref où l’apport en O2 est insuffisant",
+        "Lors de la digestion uniquement",
+        "Jamais chez l’être humain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lors d’un sprint intense, la fermentation lactique fournit un complément rapide d’énergie."
+    },
+    {
+      "question": "Environ combien de fois plus d’énergie la respiration libère-t-elle par rapport à la fermentation ?",
+      "options": [
+        "2 fois plus",
+        "5 fois plus",
+        "20 fois plus",
+        "100 fois plus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Environ 2 860 kJ/mol contre 120 à 150 kJ/mol, soit un rapport d’environ 20."
+    },
+    {
+      "question": "Pourquoi le froid (réfrigérateur) empêche-t-il un jus de bissap de fermenter ?",
+      "options": [
+        "Il détruit le sucre",
+        "Il ralentit fortement la multiplication et l’activité des micro-organismes",
+        "Il ajoute du dioxygène",
+        "Il transforme le sucre en sel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les basses températures bloquent ou ralentissent l’activité métabolique des levures et bactéries."
+    },
+    {
+      "question": "Lequel de ces déchets est un déchet ORGANIQUE riche en énergie ?",
+      "options": [
+        "L’eau (H2O)",
+        "Le dioxyde de carbone (CO2)",
+        "L’éthanol (C2H5OH)",
+        "Le diazote (N2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’éthanol (comme l’acide lactique) est un composé organique combustible contenant encore beaucoup d’énergie."
     }
   ],
   "fiche_memo": [
-    "La fermentation est un métabolisme énergétique qui se déroule en milieu anaérobie (sans dioxygène).",
-    "Le glucose est incomplètement dégradé, ce qui libère une quantité d'énergie faible : seulement 2 ATP par mole de glucose.",
-    "La fermentation alcoolique (réalisée par les levures) produit de l'éthanol et du dioxyde de carbone ($CO_2$).",
-    "La fermentation lactique (réalisée par les bactéries lactiques) produit de l'acide lactique, utile pour le lait caillé et les yaourts.",
-    "Comparée à la respiration (38 ATP), la fermentation est beaucoup moins efficace sur le plan énergétique.",
-    "L'eau de chaux trouble permet de caractériser le dégagement de dioxyde de carbone lors de la fermentation alcoolique."
+    "La fermentation est une dégradation **incomplète** du glucose en milieu **anaérobie** (sans $\\text{O}_2$).",
+    "Fermentation alcoolique (levures) : $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2 + \\text{Faible énergie}$ (panification).",
+    "Fermentation lactique (bactéries lactiques, muscle en sprint) : $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{Acide lactique} + \\text{Faible énergie}$ (lait caillé *sow*, yaourt).",
+    "Rendement faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$, soit ~20 fois moins que la respiration) car l’essentiel de l’énergie reste dans le résidu organique.",
+    "Pour produire la même énergie, la fermentation consomme beaucoup plus de glucose que la respiration.",
+    "Conservation alimentaire : froid, pasteurisation/cuisson et hygiène préviennent les fermentations indésirables."
   ],
   "lexique": [
     {
-      "terme": "Anaérobiose",
-      "definition": "État d'un milieu ou d'un organisme vivant caractérisé par l'absence totale de dioxygène ($O_2$)."
+      "terme": "Aéro-anaérobie facultatif",
+      "definition": "Organisme (comme la levure) capable de respirer en présence de O2 et de fermenter en son absence."
     },
     {
-      "terme": "Fermentation alcoolique",
-      "definition": "Processus biologique de dégradation du glucose en éthanol et en dioxyde de carbone par les levures en absence d'oxygène."
+      "terme": "Éthanol",
+      "definition": "Alcool éthylique (C2H5OH) produit lors de la fermentation alcoolique."
     },
     {
-      "terme": "Fermentation lactique",
-      "definition": "Processus de transformation du glucose ou du lactose en acide lactique sous l'action de bactéries spécifiques."
+      "terme": "Acide lactique",
+      "definition": "Molécule organique acide produite lors de la fermentation lactique (lait caillé, muscle en sprint)."
     },
     {
-      "terme": "Glycolyse",
-      "definition": "Première étape commune à la respiration et à la fermentation, consistant à scinder une molécule de glucose dans le cytoplasme."
+      "terme": "Caséine",
+      "definition": "Protéine du lait qui coagule sous l’effet de l’acide lactique pour former le lait caillé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la fermentation ?",
+      "back": "Une dégradation incomplète du glucose en absence de dioxygène (anaérobie), libérant une faible quantité d’énergie."
     },
     {
-      "terme": "Rendement énergétique",
-      "definition": "Rapport entre l'énergie récupérée sous forme d'ATP et l'énergie totale contenue dans la mole de nutriment consommé."
+      "tag": "Alcoolique",
+      "front": "Écrivez le bilan de la fermentation alcoolique.",
+      "back": "Glucose (C6H12O6) → 2 Éthanol (C2H5OH) + 2 CO2 + Faible énergie (~140 kJ/mol)."
     },
     {
-      "terme": "Levure",
-      "definition": "Champignon unicellulaire eucaryote capable de vivre en anaérobiose et d'assurer la fermentation alcoolique."
+      "tag": "Lactique",
+      "front": "Quels sont les produits de la fermentation lactique ?",
+      "back": "2 molécules d’acide lactique + faible énergie (~120 kJ/mol), sans dégagement gazeux."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Pourquoi la respiration libère-t-elle 20 fois plus d’énergie que la fermentation ?",
+      "back": "La respiration dégrade totalement le glucose en CO2 et H2O, alors que la fermentation laisse un produit organique encore riche en énergie."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Citez deux applications courantes de la fermentation au Sénégal.",
+      "back": "La levée du pain (tapalapa, baguette) par fermentation alcoolique et la fabrication du lait caillé (sow / thiakry) par fermentation lactique."
+    },
+    {
+      "tag": "Muscle",
+      "front": "Quand le muscle humain utilise-t-il la fermentation lactique ?",
+      "back": "Lors d’un effort très intense et bref (sprint) quand l’apport en dioxygène devient insuffisant."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-  "resume_court": "Étude détaillée de la fermentation comme voie alternative de production d'énergie sans dioxygène, incluant les fermentations alcoolique et lactique ainsi qu'une comparaison rigoureuse avec la respiration cellulaire."
+  }
 }

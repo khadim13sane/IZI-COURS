@@ -1,249 +1,467 @@
 {
   "id": "3eme-svt-09-groupes-sanguins",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
   "numero_chapitre": 9,
   "titre_chapitre": "Un autre exemple de spécificité immunologique : les groupes sanguins",
+  "resume_court": "Système ABO (antigènes membranaires A et B, anticorps plasmatiques anti-A et anti-B), agglutination, détermination d’un groupe sanguin, règles de compatibilité transfusionnelle (O → A, B → AB), facteur Rhésus (Rh+/Rh−) et don de sang au CNTS de Dakar.",
+  "accroche": "Après un accident grave ou lors d’un accouchement difficile, une transfusion sanguine peut sauver une vie en quelques minutes. Pourtant, transfuser un sang incompatible peut être mortel. Pourquoi tous les sangs humains ne peuvent-ils pas être mélangés ?",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer le mécanisme d'agglutination (antigène + anticorps correspondant).",
-    "Déterminer le groupe sanguin ABO et Rhésus à partir d'un test sur lame.",
-    "Appliquer les règles de compatibilité lors d'une transfusion sanguine."
+    "Expliquer les bases immunologiques du système ABO : antigènes (agglutinogènes) sur les hématies et anticorps (agglutinines) dans le plasma.",
+    "Déterminer le groupe sanguin d’un individu à partir d’un test d’agglutination utilisant des sérums-tests (anti-A, anti-B, anti-AB, anti-D).",
+    "Appliquer les règles de compatibilité transfusionnelle dans les systèmes ABO et Rhésus (donneur universel O−, receveur universel AB+).",
+    "Comprendre l’importance médicale et citoyenne du don de sang volontaire au Sénégal (CNTS de Dakar)."
   ],
   "prerequis": [
-    "Notion d'antigène et d'anticorps",
-    "Structure générale du sang (plasma, hématies, leucocytes)"
+    "Notions de soi, de non-soi, d’antigène et de spécificité des anticorps (Chapitre 7).",
+    "Rôle des globules rouges (hématies) dans le transport du dioxygène."
+  ],
+  "introduction": [
+    "En 1900, le médecin autrichien **Karl Landsteiner** a découvert que le mélange du sang de deux personnes différentes provoquait parfois l’**agglutination** (formation d’amas) des globules rouges. Cette découverte a permis de comprendre l’existence des **groupes sanguins** et de rendre les transfusions sanguines sûres.",
+    "Les groupes sanguins (systèmes **ABO** et **Rhésus**) constituent une illustration directe de la **spécificité immunologique** : la membrane des hématies porte des marqueurs (antigènes) et le plasma renferme des anticorps dirigés contre les antigènes absents des hématies de l’individu."
+  ],
+  "problematique": "Quelles caractéristiques immunologiques définissent les groupes sanguins ABO et Rhésus, et quelles règles strictes faut-il respecter pour réussir une transfusion sanguine sans accident d’agglutination ?",
+  "schemas": [
+    {
+      "id": "svt-3e-09-compatibilite-abo",
+      "titre": "Antigènes, anticorps et schéma de compatibilité transfusionnelle ABO",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Système ABO : antigènes, anticorps et compatibilité transfusionnelle\">\n  <defs>\n    <marker id=\"arrAbo\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Le système ABO : marqueurs des hématies et compatibilité des transfusions</text>\n\n  <!-- Panneau gauche : Les 4 groupes -->\n  <rect x=\"16\" y=\"38\" width=\"388\" height=\"252\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"210\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a5f\">A. Les 4 groupes du système ABO</text>\n\n  <!-- Groupe A -->\n  <rect x=\"28\" y=\"68\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.2\"/>\n  <circle cx=\"46\" cy=\"84\" r=\"10\" fill=\"#dc2626\"/><text x=\"46\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"116\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">Groupe A</text>\n  <circle cx=\"72\" cy=\"126\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"72,102 67,110 77,110\" fill=\"#1d4ed8\"/>\n  <polygon points=\"96,126 88,121 88,131\" fill=\"#1d4ed8\"/>\n  <polygon points=\"72,150 67,142 77,142\" fill=\"#1d4ed8\"/>\n  <text x=\"148\" y=\"118\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#1d4ed8\">Antigène A</text>\n  <text x=\"148\" y=\"134\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"148\" y=\"146\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#b45309\">anti-B</text>\n\n  <!-- Groupe B -->\n  <rect x=\"216\" y=\"68\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.2\"/>\n  <circle cx=\"234\" cy=\"84\" r=\"10\" fill=\"#d97706\"/><text x=\"234\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"304\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Groupe B</text>\n  <circle cx=\"260\" cy=\"126\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <rect x=\"256\" y=\"102\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <rect x=\"276\" y=\"122\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <rect x=\"256\" y=\"142\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <text x=\"336\" y=\"118\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#0f766e\">Antigène B</text>\n  <text x=\"336\" y=\"134\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"336\" y=\"146\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#1d4ed8\">anti-A</text>\n\n  <!-- Groupe AB -->\n  <rect x=\"28\" y=\"178\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <circle cx=\"46\" cy=\"194\" r=\"10\" fill=\"#4338ca\"/><text x=\"46\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"116\" y=\"198\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3730a3\">Groupe AB</text>\n  <circle cx=\"72\" cy=\"236\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"72,212 67,220 77,220\" fill=\"#1d4ed8\"/>\n  <rect x=\"88\" y=\"232\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <polygon points=\"72,260 67,252 77,252\" fill=\"#1d4ed8\"/>\n  <text x=\"148\" y=\"226\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#3730a3\">Antigènes A et B</text>\n  <text x=\"148\" y=\"244\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Aucun anticorps</text>\n  <text x=\"148\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">anti-A ni anti-B</text>\n\n  <!-- Groupe O -->\n  <rect x=\"216\" y=\"178\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"234\" cy=\"194\" r=\"10\" fill=\"#0f766e\"/><text x=\"234\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"304\" y=\"198\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Groupe O</text>\n  <circle cx=\"260\" cy=\"236\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"336\" y=\"226\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#0f766e\">Aucun antigène</text>\n  <text x=\"336\" y=\"244\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"336\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#dc2626\">anti-A et anti-B</text>\n\n  <!-- Panneau droit : Schéma de compatibilité -->\n  <rect x=\"418\" y=\"38\" width=\"326\" height=\"252\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"581\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">B. Compatibilité transfusionnelle ABO</text>\n\n  <!-- Noeud O en haut -->\n  <circle cx=\"581\" cy=\"96\" r=\"22\" fill=\"#0f766e\" stroke=\"#065f46\" stroke-width=\"2\"/>\n  <text x=\"581\" y=\"101\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">O</text>\n  <circle cx=\"654\" cy=\"88\" r=\"10\" fill=\"#0f766e\"/><text x=\"654\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"670\" y=\"92\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#065f46\">Donneur</text>\n  <text x=\"670\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#065f46\">universel</text>\n\n  <!-- Noeuds A et B au milieu -->\n  <circle cx=\"496\" cy=\"168\" r=\"22\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"2\"/>\n  <text x=\"496\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">A</text>\n\n  <circle cx=\"666\" cy=\"168\" r=\"22\" fill=\"#d97706\" stroke=\"#92400e\" stroke-width=\"2\"/>\n  <text x=\"666\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">B</text>\n\n  <!-- Noeud AB en bas -->\n  <circle cx=\"581\" cy=\"240\" r=\"24\" fill=\"#4338ca\" stroke=\"#312e81\" stroke-width=\"2\"/>\n  <text x=\"581\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">AB</text>\n  <circle cx=\"654\" cy=\"242\" r=\"10\" fill=\"#4338ca\"/><text x=\"654\" y=\"246\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"670\" y=\"244\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#312e81\">Receveur</text>\n  <text x=\"670\" y=\"255\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#312e81\">universel</text>\n\n  <!-- Flèches de don -->\n  <path d=\"M562 112 L515 150\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M600 112 L647 150\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M581 120 L581 212\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M515 186 L560 222\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M647 186 L602 222\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n\n  <!-- Note isogroupe -->\n  <text x=\"496\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">A → A</text>\n  <text x=\"666\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">B → B</text>\n  <text x=\"510\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">O → O</text>\n  <text x=\"506\" y=\"252\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">AB → AB</text>\n\n  <!-- Bandeau Rhésus bas -->\n  <rect x=\"16\" y=\"300\" width=\"728\" height=\"30\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#c7d2fe\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e3a5f\">Règle Rhésus : Rh− peut donner à Rh− et Rh+ ; Rh+ ne peut donner qu’à Rh+ (donneur universel absolu = O− ; receveur universel absolu = AB+).</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Groupe A : hématies portant l’antigène A ; plasma contenant des anticorps anti-B"
+        },
+        {
+          "num": 2,
+          "label": "Groupe B : hématies portant l’antigène B ; plasma contenant des anticorps anti-A"
+        },
+        {
+          "num": 3,
+          "label": "Groupe AB : hématies portant les antigènes A et B ; aucun anticorps anti-A ni anti-B"
+        },
+        {
+          "num": 4,
+          "label": "Groupe O : hématies sans antigène A ni B ; plasma contenant les anticorps anti-A et anti-B"
+        },
+        {
+          "num": 5,
+          "label": "Groupe O : donneur universel (dans le système ABO), car ses hématies ne portent aucun antigène A ou B"
+        },
+        {
+          "num": 6,
+          "label": "Groupe AB : receveur universel (dans le système ABO), car son plasma ne possède aucun anticorps anti-A ou anti-B"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels antigènes se trouvent sur la membrane des globules rouges d’une personne de groupe O ?",
+      "options": [
+        "L’antigène A",
+        "L’antigène B",
+        "Les antigènes A et B",
+        "Aucun antigène A ni B"
+      ],
+      "correctIndex": 3,
+      "explanation": "Les hématies du groupe O ne portent ni l’antigène A ni l’antigène B."
+    },
+    {
+      "question": "Quels anticorps sont présents dans le plasma d’une personne de groupe A ?",
+      "options": [
+        "Anticorps anti-A",
+        "Anticorps anti-B",
+        "Anticorps anti-A et anti-B",
+        "Aucun anticorps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une personne de groupe A ne peut pas posséder d’anticorps anti-A (sinon elle détruirait ses propres hématies) : son plasma contient des anticorps anti-B."
+    },
+    {
+      "question": "Comment appelle-t-on l’accolement des globules rouges lors d’une transfusion incompatible ?",
+      "options": [
+        "La phagocytose",
+        "L’agglutination",
+        "La filtration",
+        "La coagulation normale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les anticorps du receveur se fixent sur les antigènes des hématies du donneur et forment des amas : c’est l’agglutination."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le système ABO et le facteur Rhésus",
-      "explication_complete": [
-        "Le sang humain est un tissu circulant composé de cellules, dont les globules rouges ou hématies, baignant dans un liquide appelé plasma. À la surface de la membrane des hématies, on trouve des molécules spécifiques appelées agglutinogènes ou antigènes. Dans le plasma, on peut trouver des anticorps naturels appelés agglutinines.",
-        "Le système ABO, découvert par Karl Landsteiner, repose sur la présence ou l'absence de deux antigènes principaux sur les hématies, notés A et B, et de deux anticorps correspondants dans le plasma, notés anti-A et anti-B.",
-        "Un individu possède dans son plasma les anticorps dirigés contre les antigènes qu'il ne possède pas sur ses propres globules rouges. C'est la loi de Landsteiner. Ainsi, un individu du groupe A possède l'antigène A sur ses hématies et les anticorps anti-B dans son plasma.",
-        "Le facteur Rhésus (Rh) constitue un autre système de marquage des hématies. La présence de l'antigène D (ou facteur Rhésus) à la surface des hématies qualifie un individu de Rhésus positif ($Rh^+$). Son absence caractérise un individu de Rhésus négatif ($Rh^-$)."
+      "chiffre": "I",
+      "titre": "Le système ABO et la détermination d’un groupe sanguin",
+      "chapeau": "Les quatre groupes sanguins A, B, AB et O se distinguent par la présence ou l’absence de deux antigènes sur les hématies et de deux anticorps dans le plasma.",
+      "schema_ids": [
+        "svt-3e-09-compatibilite-abo"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi de Landsteiner",
-          "contenu": "Dans le système ABO, le plasma d'un individu contient toujours les anticorps (agglutinines) naturels dirigés contre les antigènes (agglutinogènes) absents de la surface de ses propres hématies."
+          "lettre": "A",
+          "titre": "Antigènes membranaires (agglutinogènes) et anticorps plasmatiques (agglutinines)",
+          "paragraphes": [
+            "À la surface de la membrane des globules rouges (hématies), on peut trouver deux types de marqueurs antigéniques appelés **agglutinogènes** : l’**antigène A** et l’**antigène B**. Dans le plasma sanguin, on trouve naturellement des anticorps spécifiques appelés **agglutinines** (**anti-A** et **anti-B**), toujours dirigés contre les antigènes absents des hématies du sujet :",
+            "- **Groupe A** : antigène A sur les hématies ; anticorps **anti-B** dans le plasma.\n- **Groupe B** : antigène B sur les hématies ; anticorps **anti-A** dans le plasma.\n- **Groupe AB** : antigènes **A et B** sur les hématies ; **aucun anticorps** anti-A ni anti-B dans le plasma.\n- **Groupe O** : **aucun antigène** A ni B sur les hématies ; anticorps **anti-A et anti-B** dans le plasma."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Combinaisons phénotypiques du système ABO",
-          "contenu": "Groupe A : Antigène A sur les hématies, Anticorps anti-B dans le plasma. Groupe B : Antigène B sur les hématies, Anticorps anti-A dans le plasma. Groupe AB : Antigènes A et B sur les hématies, Aucun anticorps dans le plasma. Groupe O : Aucun antigène sur les hématies, Anticorps anti-A et anti-B dans le plasma."
+          "lettre": "B",
+          "titre": "Détermination du groupe sanguin par sérums-tests",
+          "paragraphes": [
+            "Pour déterminer le groupe sanguin d’un individu au laboratoire, on mélange une goutte de son sang avec trois **sérums-tests** connus : sérum **anti-A**, sérum **anti-B** et sérum **anti-AB**. Si les hématies portent l’antigène correspondant au sérum-test, il se forme des petits grumeaux visibles à l’œil nu : c’est l’**agglutination**.",
+            "Ainsi : agglutination uniquement avec anti-A (et anti-AB) → **groupe A** ; uniquement avec anti-B (et anti-AB) → **groupe B** ; avec tous les sérums → **groupe AB** ; aucune agglutination avec aucun sérum → **groupe O**."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Groupe A} \\rightarrow \\text{Antigène A} + \\text{Anti-B}",
-        "\\text{Groupe B} \\rightarrow \\text{Antigène B} + \\text{Anti-A}",
-        "\\text{Groupe AB} \\rightarrow \\text{Antigènes A et B} + \\text{Aucun anticorps}",
-        "\\text{Groupe O} \\rightarrow \\text{Aucun antigène} + \\text{Anti-A et Anti-B}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "AGGLUTINATION",
+          "contenu": "Réaction immunologique spécifique au cours de laquelle des anticorps (agglutinines) se fixent sur les antigènes (agglutinogènes) des hématies et les regroupent en amas, provoquant ensuite leur destruction (hémolyse)."
+        }
       ]
     },
     {
-      "titre": "2. Test d’agglutination au laboratoire",
-      "explication_complete": [
-        "La détermination du groupe sanguin d'un patient se fait par une technique immunologique simple appelée test d'agglutination sur lame. Cette méthode repose sur la réaction spécifique entre un antigène et son anticorps correspondant.",
-        "Le test consiste à mélanger un échantillon de sang total du patient avec des sérums tests de référence contenant des anticorps connus : du sérum anti-A, du sérum anti-B et du sérum anti-D (pour le facteur Rhésus).",
-        "Si l'anticorps du sérum test rencontre l'antigène correspondant présent sur les hématies, il se produit une réaction immunitaire de précipitation visible à l'œil nu ou à la loupe : les hématies s'agglomèrent en amas. C'est l'agglutination.",
-        "L'absence d'agglutination signifie que l'antigène recherché n'est pas présent sur les globules rouges du patient. L'analyse combinée des trois résultats permet d'établir sans équivoque le groupe ABO et le Rhésus."
-      ],
-      "encadres": [
+      "chiffre": "II",
+      "titre": "Règles de compatibilité transfusionnelle et facteur Rhésus",
+      "chapeau": "Lors d’une transfusion, la règle d’or est absolue : les hématies apportées par le donneur ne doivent jamais être agglutinées par les anticorps du receveur.",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Interprétation d'un test d'agglutination",
-          "contenu": "On observe la présence ou l'absence de grains rouges (agglutination) dans chaque goutte. Si agglutination avec Anti-A et non Anti-B, le groupe est A. Si agglutination avec les deux, le groupe est AB. Si aucune agglutination avec Anti-A et Anti-B, le groupe est O."
+          "lettre": "A",
+          "titre": "Compatibilité dans le système ABO",
+          "paragraphes": [
+            "Une transfusion est **compatible** si les hématies du donneur ne portent aucun antigène reconnu par les anticorps présents dans le plasma du receveur. Dans la pratique médicale, on privilégie toujours une transfusion **isogroupe** ($A \\rightarrow A$, $B \\rightarrow B$, $AB \\rightarrow AB$, $O \\rightarrow O$).",
+            "En cas d’urgence, le schéma de compatibilité ABO autorise : **O** donne à tous les groupes (**donneur universel** ABO, car ses hématies n’ont ni antigène A ni antigène B) ; **A** donne à A et AB ; **B** donne à B et AB ; **AB** peut recevoir de tous les groupes (**receveur universel** ABO, car son plasma n’a ni anti-A ni anti-B)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre sérum test et globule rouge",
-          "contenu": "Ne pas confondre les sérums tests utilisés en laboratoire (qui contiennent des anticorps) et les globules rouges du patient (qui portent les antigènes). Une erreur d'interprétation des gouttes sur la lame fausse tout le diagnostic."
+          "lettre": "B",
+          "titre": "Le système Rhésus (Rh+ et Rh−)",
+          "paragraphes": [
+            "Indépendamment du système ABO, la membrane des hématies peut porter un autre antigène appelé **facteur Rhésus** (ou antigène D). Les personnes qui le possèdent sont **Rhésus positif ($\\text{Rh}^+$)** (environ $85\\text{ à }95\\,\\%$ de la population) ; celles qui ne le possèdent pas sont **Rhésus négatif ($\\text{Rh}^-$)**.",
+            "Contrairement au système ABO, une personne $\\text{Rh}^-$ ne possède pas naturellement d’anticorps anti-Rhésus à la naissance, mais elle en fabrique dès qu’elle reçoit du sang $\\text{Rh}^+$ (ou lors d’une grossesse d’un enfant $\\text{Rh}^+$ chez une mère $\\text{Rh}^-$). Par conséquent : un sujet $\\text{Rh}^-$ peut donner à $\\text{Rh}^-$ et $\\text{Rh}^+$, mais **un sujet $\\text{Rh}^+$ ne doit jamais donner à un sujet $\\text{Rh}^-$**. En combinant ABO et Rhésus, le donneur universel absolu est **$O^-$** et le receveur universel absolu est **$AB^+$**."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Antigène A} + \\text{Anti-A} \\rightarrow \\text{Agglutination}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "PRÉVENTION CHEZ LA FEMME ENCEINTE Rh−",
+          "contenu": "Si une femme $\\text{Rh}^-$ porte un fœtus $\\text{Rh}^+$, le passage d’hématies fœtales lors de l’accouchement peut provoquer la fabrication d’anticorps anti-Rhésus dangereux pour une grossesse suivante. Un suivi prénatal et une injection préventive d’anticorps anti-D protègent totalement les futurs bébés."
+        }
       ]
     },
     {
-      "titre": "3. Règle d’or de la transfusion sanguine",
-      "explication_complete": [
-        "La transfusion sanguine consiste à injecter du sang ou des dérivés sanguins à un patient (receveur) à partir d'un donneur. Pour éviter un accident transfusionnel mortel, il faut impérativement respecter la règle fondamentale de compatibilité.",
-        "La règle d'or de la transfusion stipule que les anticorps (agglutinines) du plasma du receveur ne doivent jamais rencontrer les antigènes (agglutinogènes) correspondants portés par les hématies du donneur. Si cette règle est violée, les hématies du sang transfusé sont détruites par agglutination puis hémolyse dans le système circulatoire du receveur.",
-        "Par conséquent, le groupe O est considéré comme le donneur universel pour le système ABO, car ses hématies ne portent aucun antigène susceptible d'être attaqué par les anticorps du receveur. Inversement, le groupe AB est le receveur universel dans le système ABO car son plasma ne contient aucun anticorps.",
-        "Le même principe s'applique au facteur Rhésus : un donneur $Rh^-$ peut donner à un receveur $Rh^+$ ou $Rh^-$, mais un donneur $Rh^+$ ne peut en principe pas donner à un receveur $Rh^-$ pour éviter l'immunisation."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Le don de sang au Sénégal : un geste citoyen qui sauve des vies",
+      "chapeau": "Le sang humain ne peut pas être fabriqué en usine : seule la solidarité des donneurs volontaires permet de répondre aux urgences médicales.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe de sécurité transfusionnelle",
-          "contenu": "Le donneur fournit des antigènes (sur ses hématies) et le receveur fournit des anticorps (dans son plasma). Le danger survient si Anticorps du receveur = Antigène du donneur."
+          "lettre": "A",
+          "titre": "Rôle du CNTS de Dakar et sécurité transfusionnelle",
+          "paragraphes": [
+            "Au Sénégal, le **Centre National de Transfusion Sanguine (CNTS)** basé à Dakar (avenue Cheikh Anta Diop) et les banques de sang régionales (Saint-Louis, Thiès, Kaolack, Ziguinchor, Touba) collectent, analysent et distribuent les poches de sang aux hôpitaux. Ces poches sont vitales pour les victimes d’accidents de la route, les femmes victimes d’hémorragies lors de l’accouchement, les enfants atteints de paludisme grave ou de drépanocytose.",
+            "Chaque poche collectée subit systématiquement un **groupage ABO-Rhésus** rigoureux et un **dépistage biologique** de quatre infections transmissibles par le sang : le **VIH**, les **hépatites B et C** et la **syphilis**."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas d'incompatibilité transfusionnelle",
-          "contenu": "Un donneur de groupe A possède des antigènes A. Si on le transfuse à un receveur de groupe B (qui possède des anticorps anti-A), les anticorps anti-A du receveur vont agglutiner les hématies du donneur, provoquant un choc transfusionnel."
+          "lettre": "B",
+          "titre": "Conditions pour devenir donneur volontaire",
+          "paragraphes": [
+            "Tout citoyen en bonne santé âgé de **18 à 60 ans** et pesant au moins **$50\\text{ kg}$** peut donner son sang volontairement et gratuitement (après un entretien médical confidentiel). Le prélèvement dure une dizaine de minutes, utilise du matériel stérile à usage unique et l’organisme régénère rapidement le volume prélevé."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Donneur O} \\rightarrow \\text{Compatible avec tous les groupes ABO}",
-        "\\text{Receveur AB} \\rightarrow \\text{Peut recevoir de tous les groupes ABO}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "RÉSUMÉ DES RÈGLES TRANSFUSIONNELLES",
+          "contenu": "1) Vérifier la compatibilité ABO (les antigènes du donneur ne doivent pas rencontrer les anticorps du receveur). 2) Vérifier la compatibilité Rhésus ($\\text{Rh}^- \\rightarrow \\text{Rh}^+$ autorisé ; $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$ interdit). 3) Contrôler la sécurité infectieuse au CNTS."
+        }
       ]
+    }
+  ],
+  "conclusion": "Les groupes sanguins ABO et Rhésus illustrent parfaitement la spécificité de la réaction antigène-anticorps. La connaissance des règles de compatibilité transfusionnelle et la sécurité assurée par le CNTS permettent aujourd’hui de sauver des milliers de vies chaque année au Sénégal.",
+  "vocabulaire": [
+    {
+      "mot": "Agglutinogène",
+      "sens": "Antigène porté par la membrane des globules rouges (A, B ou Rhésus)."
+    },
+    {
+      "mot": "Agglutinine",
+      "sens": "Anticorps présent dans le plasma sanguin (anti-A, anti-B)."
+    },
+    {
+      "mot": "Agglutination",
+      "sens": "Formation d’amas de globules rouges lors de la rencontre antigène-anticorps correspondants."
+    },
+    {
+      "mot": "Donneur universel",
+      "sens": "Individu de groupe $O^-$ dont les hématies ne portent aucun antigène A, B ou Rhésus."
+    },
+    {
+      "mot": "Receveur universel",
+      "sens": "Individu de groupe $AB^+$ dont le plasma ne contient aucun anticorps anti-A, anti-B ni anti-Rhésus."
+    },
+    {
+      "mot": "Facteur Rhésus",
+      "sens": "Antigène membranaire (D) présent chez les individus $\\text{Rh}^+$ et absent chez les individus $\\text{Rh}^-$."
+    },
+    {
+      "mot": "CNTS",
+      "sens": "Centre National de Transfusion Sanguine, établissement chargé de la collecte et de la sécurité du sang au Sénégal."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Analyse d'une plaque d'agglutination à l'hôpital de Pikine",
-      "enonce": "Au laboratoire de l'hôpital de Pikine, un technicien réalise un test d'agglutination pour un patient accidenté. Les résultats sur la lame sont les suivants : présence d'agglutination avec le sérum anti-A, absence d'agglutination avec le sérum anti-B, et présence d'agglutination avec le sérum anti-D. Déterminez le groupe sanguin complet de ce patient.",
-      "corrige_etapes": [
-        "Étape 1 : Analyser la réaction avec le sérum anti-A. La présence d'agglutination indique la présence de l'antigène A sur les hématies.",
-        "Étape 2 : Analyser la réaction avec le sérum anti-B. L'absence d'agglutination indique l'absence de l'antigène B.",
-        "Étape 3 : Conclure pour le système ABO. Le patient appartient au groupe A.",
-        "Étape 4 : Analyser la réaction avec le sérum anti-D. La présence d'agglutination indique la présence du facteur Rhésus (antigène D).",
-        "Étape 5 : Conclusion finale. Le groupe sanguin complet du patient est A positif ($A^+$)."
-      ],
-      "necessite_schema": false
+      "niveau": "Application",
+      "titre": "Compléter les caractéristiques des groupes ABO",
+      "enonce": "Pour chacun des quatre groupes sanguins (A, B, AB, O), indiquez : (1) le ou les antigènes présents sur les hématies ; (2) le ou les anticorps présents dans le plasma.",
+      "corrige": "- **Groupe A** : antigène A ; anticorps anti-B.\n- **Groupe B** : antigène B ; anticorps anti-A.\n- **Groupe AB** : antigènes A et B ; aucun anticorps anti-A ni anti-B.\n- **Groupe O** : aucun antigène A ni B ; anticorps anti-A et anti-B.",
+      "necessite_schema": true
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Choix du donneur pour une urgence médicale à Thiès",
-      "enonce": "Un patient hospitalisé d'urgence à Thiès est de groupe sanguin B négatif ($B^-$). La banque de sang dispose de quatre poches de sang provenant de donneurs différents : Poche 1 (groupe $O^-$), Poche 2 (groupe $B^+$), Poche 3 (groupe $AB^-$) et Poche 4 (groupe $A^-$). Indiquez quelle(s) poche(s) de sang peut ou peuvent être utilisées en toute sécurité pour ce patient en justifiant chaque cas.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier le profil immunologique du receveur. Le patient est de groupe $B^-$. Ses hématies portent l'antigène B et son plasma contient les anticorps anti-A et anti-D (en cas d'immunisation).",
-        "Étape 2 : Analyser la Poche 1 ($O^-$). Les hématies n'ont ni antigène A, ni B, ni Rhésus. Aucun risque d'agglutination par le plasma du receveur. Compatible.",
-        "Étape 3 : Analyser la Poche 2 ($B^+$). Les hématies portent l'antigène B (acceptable pour un receveur B) mais portent aussi l'antigène Rhésus ($+$). Or le receveur est négatif et pourrait fabriquer des anticorps anti-D. Incompatible pour une transfusion standard en urgence.",
-        "Étape 4 : Analyser la Poche 3 ($AB^-$). Les hématies portent l'antigène A qui sera attaqué par les anti-A du receveur B. Incompatible.",
-        "Étape 5 : Analyser la Poche 4 ($A^-$). Les hématies portent l'antigène A, attaqué par les anti-A du receveur. Incompatible.",
-        "Étape 6 : Conclusion. Seule la poche 1 ($O^-$) est parfaitement sécurisée et utilisable."
-      ],
+      "niveau": "Application",
+      "titre": "Vérifier des compatibilités transfusionnelles",
+      "enonce": "Indiquez si chacune des transfusions suivantes est **possible** ou **impossible**, en justifiant en une phrase :\n1. Donneur $O^-$ → Receveur $A^+$\n2. Donneur $B^+$ → Receveur $A^+$\n3. Donneur $A^+$ → Receveur $A^-$\n4. Donneur $A^-$ → Receveur $AB^+$",
+      "corrige": "1. **Possible** : $O^-$ est donneur universel (aucun antigène A, B ni Rhésus).\n2. **Impossible** : les anticorps anti-B du receveur $A^+$ agglutineraient les hématies portant l’antigène B du donneur.\n3. **Impossible** : incompatibilité Rhésus ($\\text{Rh}^+ \\rightarrow \\text{Rh}^-$ interdit, risque d’immunisation anti-Rhésus).\n4. **Possible** : $AB^+$ est receveur universel (aucun anticorps anti-A, anti-B ni anti-Rhésus).",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dilemme transfusionnel et explication scientifique au BFEM",
-      "enonce": "Lors d'une séance de don de sang bénévole organisée dans un lycée de Saint-Louis, un élève de 3ème affirme : 'Puisque je suis de groupe O, je peux recevoir du sang de n'importe quel donneur sans aucun problème'. Critiquez cette affirmation en expliquant les risques encourus par cet élève s'il recevait du sang d'un donneur de groupe A.",
-      "corrige_etapes": [
-        "Étape 1 : Poser le diagnostic de l'affirmation de l'élève. L'affirmation est fausse et inverse les rôles de donneur et de receveur.",
-        "Étape 2 : Définir le profil du groupe O. Un individu de groupe O possède des hématies sans antigène ABO, mais son plasma contient à la fois des anticorps anti-A et des anticorps anti-B.",
-        "Étape 3 : Analyser l'apport de sang de groupe A. Les globules rouges du donneur de groupe A portent l'antigène A à leur surface.",
-        "Étape 4 : Expliquer le mécanisme du conflit immunologique. Lors de la transfusion, les anticorps anti-A présents dans le plasma du receveur de groupe O vont rencontrer et attaquer les antigènes A portés par les hématies du donneur de groupe A.",
-        "Étape 5 : Conclure sur les conséquences. Il se produit une agglutination massive suivie d'une destruction des globules rouges, entraînant un accident transfusionnel grave. L'élève de groupe O est donneur universel, mais il ne peut recevoir que du groupe O."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Lecture d’un test de groupage sanguin",
+      "enonce": "Au laboratoire du CNTS de Dakar, on teste le sang de trois donneurs avec les sérums-tests anti-A, anti-B, anti-AB et anti-D (Rhésus) :\n- Donneur 1 : Anti-A (+), Anti-B (−), Anti-AB (+), Anti-D (+)\n- Donneur 2 : Anti-A (−), Anti-B (−), Anti-AB (−), Anti-D (−)\n- Donneur 3 : Anti-A (+), Anti-B (+), Anti-AB (+), Anti-D (−)\n*(+ = agglutination ; − = pas d’agglutination)*\n1. Déterminez le groupe sanguin complet (ABO et Rhésus) de chaque donneur.\n2. Lequel de ces trois donneurs peut donner son sang à une patiente de groupe $B^+$ en urgence ? Justifiez.",
+      "corrige": "1. Donneur 1 : **$A^+$** ; Donneur 2 : **$O^-$** ; Donneur 3 : **$AB^-$**.\n2. Seul le **Donneur 2 ($O^-$)** peut donner à une patiente $B^+$, car ses hématies ne portent aucun antigène A, B ou Rhésus et ne seront donc pas agglutinées par les anticorps anti-A de la patiente.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "niveau": "Approfondissement",
+      "titre": "Accident transfusionnel et hémolyse",
+      "enonce": "Un patient de groupe $O^+$ reçoit par erreur une poche de sang de groupe $A^+$.\n1. Quels anticorps présents dans le plasma du patient vont réagir avec les hématies transfusées ?\n2. Nommez la réaction qui se produit dans les vaisseaux sanguins du patient et expliquez pourquoi elle met sa vie en danger.",
+      "corrige": "1. Le plasma du patient $O^+$ contient des anticorps **anti-A** (et anti-B). Ce sont les anticorps **anti-A** qui vont se fixer sur l’antigène A des hématies transfusées.\n2. Il se produit une **agglutination** suivie d’une destruction des globules rouges (**hémolyse**). Les amas peuvent obstruer les capillaires sanguins (choc transfusionnel, insuffisance rénale aiguë), mettant la vie du patient en danger.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Urgence transfusionnelle à l’hôpital de Saint-Louis",
+      "enonce": "À la suite d’un accident de la route près de Saint-Louis, un blessé de groupe sanguin **$B^-$** a besoin d’une transfusion urgente. La banque de sang dispose de quatre poches étiquetées : Poche 1 ($O^+$), Poche 2 ($B^+$), Poche 3 ($O^-$), Poche 4 ($AB^-$).\n1. Précisez les antigènes présents sur les hématies du blessé et les anticorps présents dans son plasma.\n2. Pour chacune des quatre poches, indiquez si elle peut être transfusée au blessé en justifiant scientifiquement.\n3. Citez deux analyses obligatoires effectuées sur toute poche de sang avant transfusion.",
+      "corrige": "1. Le blessé ($B^-$) possède l’**antigène B** (sans antigène Rhésus) sur ses hématies et des **anticorps anti-A** dans son plasma.\n2. Analyse des poches :\n   - Poche 1 ($O^+$) : **Impossible** (incompatibilité Rhésus : $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$).\n   - Poche 2 ($B^+$) : **Impossible** (incompatibilité Rhésus : $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$).\n   - Poche 3 ($O^-$) : **Possible** (aucun antigène A, B ni Rhésus : donneur universel).\n   - Poche 4 ($AB^-$) : **Impossible** (l’antigène A de la poche serait agglutiné par les anticorps anti-A du blessé).\n3. Analyses obligatoires : **groupage sanguin ABO-Rhésus** et **dépistage des maladies transmissibles** (VIH, hépatites B et C, syphilis).",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Incompatibilité Rhésus mère-fœtus",
+      "enonce": "Madame N., de groupe $A^-$, attend son premier enfant dont le groupe sanguin est $A^+$. La première grossesse se déroule normalement, mais lors de l’accouchement, quelques globules rouges du bébé passent dans la circulation sanguine de la mère.\n1. Quelle réaction immunitaire se déclenche chez Madame N. après cet accouchement ?\n2. Expliquez le risque encouru si Madame N. attend un deuxième enfant également de groupe $\\text{Rh}^+$ sans suivi médical.\n3. Quelle mesure médicale simple permet d’éviter cet accident ?",
+      "corrige": "1. Les hématies $\\text{Rh}^+$ du bébé sont reconnues comme du non-soi par le système immunitaire de la mère $\\text{Rh}^-$, qui fabrique alors des **anticorps anti-Rhésus** (et des lymphocytes mémoires).\n2. Lors d’une deuxième grossesse $\\text{Rh}^+$, ces anticorps anti-Rhésus maternels peuvent traverser le placenta et détruire les globules rouges du fœtus (maladie hémolytique du nouveau-né).\n3. L’injection préventive d’**anticorps anti-D** à la mère juste après le premier accouchement détruit les hématies fœtales avant que la mère ne s’immunise.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel antigène trouve-t-on à la surface des hématies d'un individu de groupe A ?",
+      "question": "Quel scientifique a découvert le système des groupes sanguins ABO en 1900 ?",
       "options": [
-        "L'antigène B",
-        "L'antigène A",
-        "Les antigènes A et B",
-        "Aucun antigène"
+        "Louis Pasteur",
+        "Karl Landsteiner",
+        "Gregor Mendel",
+        "Charles Darwin"
       ],
       "correctIndex": 1,
-      "explanation": "Les individus de groupe A possèdent l'antigène A sur leurs hématies et des anticorps anti-B dans leur plasma."
+      "explanation": "Karl Landsteiner a identifié les groupes ABO en observant les réactions d’agglutination."
     },
     {
-      "question": "Quels anticorps sont présents dans le plasma d'un individu de groupe O ?",
+      "question": "Sur quelle partie du sang se trouvent les antigènes A et B ?",
       "options": [
-        "Anti-A seulement",
-        "Anti-B seulement",
+        "Dans le plasma",
+        "À la surface de la membrane des globules rouges (hématies)",
+        "Dans les plaquettes",
+        "Dans l’urine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les agglutinogènes (antigènes A, B et Rhésus) sont portés par la membrane des hématies."
+    },
+    {
+      "question": "Quels anticorps possède une personne de groupe B dans son plasma ?",
+      "options": [
+        "Anti-B",
+        "Anti-A",
         "Anti-A et anti-B",
-        "Aucun anticorps"
+        "Aucun"
       ],
-      "correctIndex": 2,
-      "explanation": "Le groupe O ne possède aucun antigène sur ses globules rouges et présente donc les deux anticorps naturels anti-A et anti-B dans son plasma."
+      "correctIndex": 1,
+      "explanation": "Une personne de groupe B porte l’antigène B et possède des anticorps anti-A."
     },
     {
-      "question": "Qu'appelle-t-on le phénomène d'agglutination lors d'un test sanguin ?",
+      "question": "Quel groupe sanguin ne possède aucun anticorps anti-A ni anti-B dans son plasma ?",
       "options": [
-        "La destruction des globules blancs par phagocytose",
-        "La coagulation normale du plasma en l'absence de caillot",
-        "La formation d'amas suite à la liaison entre antigènes et anticorps correspondants",
-        "La multiplication rapide des plaquettes sanguines"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'agglutination est l'agglomération des hématies due à la réaction spécifique entre un antigène membranaire et son anticorps homologue."
-    },
-    {
-      "question": "Quel groupe sanguin est considéré comme le donneur universel dans le système ABO ?",
-      "options": [
-        "Le groupe AB",
-        "Le groupe A",
-        "Le groupe B",
-        "Le groupe O"
+        "Groupe O",
+        "Groupe A",
+        "Groupe B",
+        "Groupe AB"
       ],
       "correctIndex": 3,
-      "explanation": "Le groupe O est donneur universel car ses hématies ne portent ni antigène A ni antigène B, évitant ainsi toute attaque par le plasma du receveur."
+      "explanation": "Le groupe AB possède les antigènes A et B et aucun anticorps anti-A ni anti-B."
     },
     {
-      "question": "Que signifie un test positif avec le sérum anti-D sur une lame ?",
+      "question": "Quel groupe sanguin est le donneur universel absolu (ABO + Rhésus) ?",
       "options": [
-        "Le patient est de groupe Rhésus négatif",
-        "Le patient est de groupe Rhésus positif",
-        "Le patient est de groupe O",
-        "Le test n'est pas valide"
+        "AB+",
+        "O+",
+        "O−",
+        "A−"
       ],
-      "correctIndex": 1,
-      "explanation": "Le sérum anti-D révèle la présence de l'antigène D. S'il y a agglutination, le patient possède cet antigène et est Rhésus positif."
+      "correctIndex": 2,
+      "explanation": "Les hématies O− ne portent aucun antigène A, B ni Rhésus."
     },
     {
-      "question": "Quel est le risque principal d'une erreur de compatibilité transfusionnelle ?",
+      "question": "Quel groupe sanguin est le receveur universel absolu (ABO + Rhésus) ?",
       "options": [
-        "Une simple fatigue passagère",
-        "Une agglutination et une destruction des globules rouges transfusés",
-        "Une augmentation du taux de plaquettes",
-        "Une immunité définitive contre le paludisme"
+        "O−",
+        "AB+",
+        "AB−",
+        "B+"
       ],
       "correctIndex": 1,
-      "explanation": "L'incompatibilité entraîne une réaction d'agglutination et d'hémolyse (destruction des hématies) potentiellement fatale."
+      "explanation": "Le plasma d’un sujet AB+ ne contient aucun anticorps anti-A, anti-B ni anti-Rhésus."
+    },
+    {
+      "question": "Lors d’un test, le sang s’agglutine uniquement avec le sérum anti-B (et anti-AB). Quel est le groupe ?",
+      "options": [
+        "Groupe A",
+        "Groupe B",
+        "Groupe AB",
+        "Groupe O"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’agglutination avec le sérum anti-B prouve la présence de l’antigène B uniquement."
+    },
+    {
+      "question": "Lors d’un test, aucune agglutination n’est observée avec anti-A, anti-B et anti-AB. Quel est le groupe ?",
+      "options": [
+        "Groupe A",
+        "Groupe B",
+        "Groupe AB",
+        "Groupe O"
+      ],
+      "correctIndex": 3,
+      "explanation": "L’absence d’agglutination indique l’absence d’antigènes A et B : c’est le groupe O."
+    },
+    {
+      "question": "Quelle transfusion Rhésus est strictement interdite ?",
+      "options": [
+        "Rh− vers Rh−",
+        "Rh− vers Rh+",
+        "Rh+ vers Rh+",
+        "Rh+ vers Rh−"
+      ],
+      "correctIndex": 3,
+      "explanation": "Transfuser du sang Rh+ à un receveur Rh− provoque la fabrication d’anticorps anti-Rhésus."
+    },
+    {
+      "question": "Un receveur de groupe A− peut recevoir du sang de quels groupes ?",
+      "options": [
+        "A− et O− uniquement",
+        "A+, A−, O+ et O−",
+        "A− et AB−",
+        "Tous les groupes"
+      ],
+      "correctIndex": 0,
+      "explanation": "En ABO il peut recevoir A ou O ; étant Rh−, il ne peut recevoir que du Rh−, donc A− ou O−."
+    },
+    {
+      "question": "Quel organisme coordonne la collecte et la sécurité du sang au Sénégal ?",
+      "options": [
+        "La DEXCO",
+        "Le CNTS (Centre National de Transfusion Sanguine)",
+        "La SENELEC",
+        "L’Office du Bac"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le CNTS de Dakar et les banques régionales assurent la collecte, le dépistage et la distribution."
+    },
+    {
+      "question": "Parmi ces infections, laquelle est systématiquement dépistée sur chaque poche de sang au CNTS ?",
+      "options": [
+        "Le rhume banal",
+        "Le VIH et les hépatites B et C",
+        "La myopie",
+        "Le diabète"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque don est testé pour le VIH, les hépatites B et C et la syphilis."
     }
   ],
   "fiche_memo": [
-    "Les groupes sanguins du système ABO reposent sur la présence ou l'absence des antigènes A et B sur les hématies.",
-    "La loi de Landsteiner stipule qu'on a dans son plasma les anticorps dirigés contre les antigènes qu'on ne possède pas sur ses globules rouges.",
-    "Groupe A = antigène A + anti-B ; Groupe B = antigène B + anti-A ; Groupe AB = antigènes A et B + aucun anticorps ; Groupe O = aucun antigène + anti-A et anti-B.",
-    "Le facteur Rhésus est défini par l'antigène D : présent chez les $Rh^+$, absent chez les $Rh^-$.",
-    "Le test d'agglutination sur lame utilise des sérums tests contenant des anticorps connus pour identifier les antigènes du sang testé.",
-    "Le donneur universel en ABO est le groupe O ; le receveur universel en ABO est le groupe AB.",
-    "La règle d'or transfusionnelle : les anticorps du receveur ne doivent pas rencontrer les antigènes du donneur."
+    "Système ABO : A (Ag A, Ac anti-B) ; B (Ag B, Ac anti-A) ; AB (Ag A+B, aucun Ac) ; O (aucun Ag, Ac anti-A + anti-B).",
+    "Règle transfusionnelle : les antigènes des hématies du donneur ne doivent jamais être agglutinés par les anticorps du receveur.",
+    "Compatibilité ABO : $O \\rightarrow A, B, AB$ ; $A \\rightarrow A, AB$ ; $B \\rightarrow B, AB$ ; $AB \\rightarrow AB$.",
+    "Facteur Rhésus : $\\text{Rh}^- \\rightarrow \\text{Rh}^-$ et $\\text{Rh}^+$ ; $\\text{Rh}^+ \\rightarrow \\text{Rh}^+$ uniquement (jamais vers $\\text{Rh}^-$).",
+    "Donneur universel absolu = $O^-$ ; Receveur universel absolu = $AB^+$.",
+    "Sénégal : donner son sang volontairement au CNTS (18–60 ans, $\\ge 50\\text{ kg}$) sauve des vies en toute sécurité."
   ],
   "lexique": [
     {
-      "terme": "Agglutinogène",
-      "definition": "Synonyme d'antigène situé à la surface de la membrane des globules rouges."
+      "terme": "Sérum-test",
+      "definition": "Solution contenant des anticorps connus (anti-A, anti-B ou anti-D) servant à identifier un groupe sanguin."
     },
     {
-      "terme": "Agglutinine",
-      "definition": "Anticorps naturel présent dans le plasma capable de se lier à un agglutinogène spécifique."
+      "terme": "Hémolyse",
+      "definition": "Éclatement des globules rouges provoqué par une réaction immunitaire incompatible."
     },
     {
-      "terme": "Agglutination",
-      "definition": "Réaction immunologique se traduisant par la formation d'amas cellulaires lorsque l'antigène rencontre son anticorps."
+      "terme": "Transfusion isogroupe",
+      "definition": "Transfusion réalisée entre un donneur et un receveur du même groupe sanguin."
     },
     {
-      "terme": "Sérum test",
-      "definition": "Liquide biologique de référence contenant des anticorps connus, utilisé en laboratoire pour déterminer les groupes sanguins."
+      "terme": "Antigène D",
+      "definition": "Autre nom de l’antigène Rhésus présent à la surface des hématies $\\text{Rh}^+$."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Groupe O",
+      "front": "Pourquoi le groupe O est-il donneur universel dans le système ABO ?",
+      "back": "Parce que ses globules rouges ne portent aucun antigène A ni B et ne peuvent pas être agglutinés par les anticorps du receveur."
     },
     {
-      "terme": "Facteur Rhésus",
-      "definition": "Système antigénique additionnel (noté Rh) basé sur la présence ou l'absence de l'antigène D sur les hématies."
+      "tag": "Groupe AB",
+      "front": "Pourquoi le groupe AB est-il receveur universel dans le système ABO ?",
+      "back": "Parce que son plasma ne contient aucun anticorps anti-A ni anti-B."
     },
     {
-      "terme": "Donneur universel",
-      "definition": "Individu de groupe $O^-$ dont les globules rouges peuvent être transfusés à n'importe quel autre groupe sans risque d'agglutination majeure."
+      "tag": "Rhésus",
+      "front": "Un individu Rh+ peut-il donner son sang à un individu Rh− ?",
+      "back": "Non, jamais : le receveur Rh− fabriquerait des anticorps anti-Rhésus dangereux."
+    },
+    {
+      "tag": "Absolu",
+      "front": "Quels sont le donneur universel absolu et le receveur universel absolu ?",
+      "back": "Donneur universel absolu = O− ; Receveur universel absolu = AB+."
+    },
+    {
+      "tag": "Groupage",
+      "front": "Un sang s’agglutine avec anti-A et anti-D, mais pas avec anti-B. Quel est ce groupe ?",
+      "back": "Groupe A+ (présence des antigènes A et Rhésus)."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Quelles maladies sont dépistées sur chaque poche de sang au CNTS ?",
+      "back": "Le VIH, l’hépatite B, l’hépatite C et la syphilis."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-  "resume_court": "Étude approfondie des groupes sanguins (système ABO et facteur Rhésus), du mécanisme immunologique d'agglutination sur lame et des règles fondamentales de sécurité en matière de transfusion sanguine."
+  }
 }

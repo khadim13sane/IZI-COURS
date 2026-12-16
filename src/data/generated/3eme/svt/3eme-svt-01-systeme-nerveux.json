@@ -1,237 +1,472 @@
 {
   "id": "3eme-svt-01-systeme-nerveux",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 1 : Thème I — Fonction de relation",
   "numero_chapitre": 1,
   "titre_chapitre": "Le fonctionnement du système nerveux",
+  "resume_court": "Organisation du système nerveux central et périphérique, structure du neurone, distinction entre mouvement volontaire (cerveau) et acte réflexe médullaire (arc réflexe à 5 maillons), expérience de Bell-Magendie et règles d’hygiène du système nerveux.",
+  "accroche": "Lorsque tu retires brusquement ta main d’une marmite brûlante de thiéboudienne avant même d’avoir ressenti la douleur, ton corps a réagi en une fraction de seconde sans attendre la décision du cerveau. Comment le système nerveux pilote-t-il à la fois nos gestes réfléchis et nos réflexes de protection ?",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Distinguer le mouvement volontaire lié au cerveau du réflexe médullaire lié à la moelle épinière.",
-    "Tracer le trajet de l'influx nerveux dans un arc réflexe.",
-    "Décrire l'organisation anatomique et fonctionnelle du système nerveux.",
-    "Expliquer les règles d'hygiène et de protection du système nerveux."
+    "Décrire l’organisation anatomique du système nerveux (centres nerveux, nerfs) et la structure microscopique du neurone.",
+    "Distinguer un mouvement volontaire élaboré par le cerveau d’un acte réflexe médullaire involontaire.",
+    "Schématiser et annoter le trajet de l’influx nerveux dans un arc réflexe médullaire en précisant le rôle des racines dorsale et ventrale.",
+    "Expliquer les règles d’hygiène indispensables à la préservation du système nerveux et les dangers des substances psychoactives."
   ],
   "prerequis": [
-    "Notions de base sur les organes des sens et les muscles.",
-    "Observation macroscopique d'organes lors d'activités pratiques antérieures."
+    "Rôle général des organes des sens (peau, œil, oreille) et des muscles squelettiques dans le mouvement.",
+    "Notion de cellule comme unité de structure et de fonctionnement des êtres vivants."
+  ],
+  "introduction": [
+    "La **fonction de relation** permet à l’être humain de percevoir son environnement, de traiter les informations reçues et d’y répondre par des comportements adaptés. Au cœur de cette coordination se trouve le **système nerveux**, un réseau de communication rapide qui relie les **organes récepteurs** (organes des sens) aux **organes effecteurs** (muscles et glandes) grâce à des signaux électriques appelés **influx nerveux**.",
+    "Selon la situation, nos mouvements sont soit **volontaires** et conscients (comme écrire une rédaction au BFEM), soit **réflexes** et automatiques (comme retirer sa main d’un objet brûlant). L’étude de l’organisation nerveuse et de l’**arc réflexe médullaire** révèle la précision de ce système fragile qu’il convient de protéger par une hygiène de vie rigoureuse."
+  ],
+  "problematique": "Comment le système nerveux est-il organisé pour élaborer et transmettre l’influx nerveux lors d’un acte volontaire ou d’un réflexe médullaire, et comment préserver son bon fonctionnement ?",
+  "schemas": [
+    {
+      "id": "3e-svt-01-arc-reflexe",
+      "titre": "Schéma fonctionnel de l’arc réflexe médullaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l'arc réflexe médullaire\">\n  <defs>\n    <marker id=\"arrSens1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrMot1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Trajet de l’influx nerveux dans un arc réflexe médullaire</text>\n\n  <!-- Stimulus & Peau (Récepteur) -->\n  <rect x=\"24\" y=\"64\" width=\"112\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M24 84 L136 84\" stroke=\"#d97706\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"80\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Stimulus (chaleur)</text>\n  <text x=\"80\" y=\"104\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Peau (Récepteur)</text>\n  <text x=\"80\" y=\"119\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">terminaisons sensitives</text>\n\n  <!-- Muscle (Effecteur) -->\n  <path d=\"M36 226 Q80 198 124 226 Q138 236 124 246 Q80 274 36 246 Q22 236 36 226 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <path d=\"M46 236 L114 236\" stroke=\"#ef4444\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n  <text x=\"80\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Muscle</text>\n  <text x=\"80\" y=\"246\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(Effecteur)</text>\n\n  <!-- Moelle épinière (coupe transversale) -->\n  <ellipse cx=\"565\" cy=\"172\" rx=\"122\" ry=\"96\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"2.2\"/>\n  <!-- Sillons médullaires -->\n  <line x1=\"565\" y1=\"76\" x2=\"565\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\"/>\n  <path d=\"M560 268 L565 236 L570 268\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <!-- Substance grise en forme de papillon / H -->\n  <path d=\"M530 112 C518 112 510 132 516 154 C520 166 520 178 512 192 C504 208 514 232 532 232 C544 232 548 206 554 192 L576 192 C582 206 586 232 598 232 C616 232 626 208 618 192 C610 178 610 166 614 154 C620 132 612 112 600 112 C588 112 582 142 576 154 L554 154 C548 142 542 112 530 112 Z\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.6\"/>\n  <!-- Canal de l'épendyme -->\n  <circle cx=\"565\" cy=\"173\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n  <text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">Face dorsale (arrière)</text>\n  <text x=\"565\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">Face ventrale (avant)</text>\n  <text x=\"646\" y=\"175\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Substance</text>\n  <text x=\"646\" y=\"187\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">blanche</text>\n  <text x=\"598\" y=\"175\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">Subst.</text>\n  <text x=\"598\" y=\"186\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">grise</text>\n\n  <!-- Gaine du nerf rachidien mixte -->\n  <rect x=\"216\" y=\"148\" width=\"114\" height=\"44\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"273\" y=\"142\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Nerf rachidien (mixte)</text>\n\n  <!-- Voie sensitive (bleu) : Peau -> Ganglion spinal -> Corne dorsale -->\n  <path d=\"M136 98 C190 98 195 162 235 162 L320 162 C365 162 380 116 420 116 L516 124\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" marker-end=\"url(#arrSens1)\"/>\n  <!-- Ganglion spinal sur la racine dorsale -->\n  <ellipse cx=\"424\" cy=\"116\" rx=\"22\" ry=\"12\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"424\" cy=\"116\" r=\"5\" fill=\"#1d4ed8\"/>\n  <!-- Flèche intermédiaire sensitive -->\n  <path d=\"M250 162 L292 162\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" marker-end=\"url(#arrSens1)\"/>\n\n  <!-- Interneurone (vert) dans la substance grise -->\n  <path d=\"M524 130 C534 152 534 184 526 206\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.4\"/>\n  <circle cx=\"531\" cy=\"168\" r=\"5\" fill=\"#0f766e\"/>\n\n  <!-- Voie motrice (rouge) : Corne ventrale -> Racine ventrale -> Muscle -->\n  <circle cx=\"524\" cy=\"212\" r=\"5.5\" fill=\"#dc2626\"/>\n  <path d=\"M518 214 L418 224 C378 224 365 178 320 178 L235 178 C195 178 190 236 132 236\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" marker-end=\"url(#arrMot1)\"/>\n  <!-- Flèche intermédiaire motrice -->\n  <path d=\"M294 178 L252 178\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" marker-end=\"url(#arrMot1)\"/>\n\n  <!-- Pastilles numérotées 1 à 6 -->\n  <!-- 1: Récepteur -->\n  <circle cx=\"40\" cy=\"54\" r=\"11\" fill=\"#d97706\"/><text x=\"40\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">1</text>\n\n  <!-- 2: Fibre sensitive & racine dorsale -->\n  <circle cx=\"424\" cy=\"84\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"424\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">2</text>\n  <line x1=\"424\" y1=\"95\" x2=\"424\" y2=\"104\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"366\" y=\"74\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">Racine dorsale (sensitive)</text>\n  <text x=\"366\" y=\"87\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">+ ganglion spinal</text>\n\n  <!-- 3: Moelle épinière -->\n  <circle cx=\"678\" cy=\"94\" r=\"11\" fill=\"#334155\"/><text x=\"678\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">3</text>\n  <line x1=\"668\" y1=\"100\" x2=\"646\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"694\" y=\"91\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Moelle</text>\n  <text x=\"694\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">épinière</text>\n\n  <!-- 4: Interneurone -->\n  <circle cx=\"468\" cy=\"170\" r=\"11\" fill=\"#0f766e\"/><text x=\"468\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">4</text>\n  <line x1=\"479\" y1=\"170\" x2=\"524\" y2=\"168\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"454\" y=\"167\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Interneurone</text>\n  <text x=\"454\" y=\"179\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">(relais synaptique)</text>\n\n  <!-- 5: Racine ventrale / nerf moteur -->\n  <circle cx=\"424\" cy=\"256\" r=\"11\" fill=\"#dc2626\"/><text x=\"424\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">5</text>\n  <line x1=\"424\" y1=\"245\" x2=\"424\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"366\" y=\"256\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Racine ventrale (motrice)</text>\n  <text x=\"366\" y=\"269\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">influx moteur centrifuge</text>\n\n  <!-- 6: Effecteur -->\n  <circle cx=\"40\" cy=\"276\" r=\"11\" fill=\"#991b1b\"/><text x=\"40\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">6</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Sens de l’influx : Récepteur (1) → Voie sensitive (2) → Moelle épinière (3–4) → Voie motrice (5) → Effecteur (6).</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Récepteur sensoriel (peau : terminaisons nerveuses qui captent le stimulus)"
+        },
+        {
+          "num": 2,
+          "label": "Voie sensitive : nerf sensitif et racine dorsale portant le ganglion spinal (influx centripète)"
+        },
+        {
+          "num": 3,
+          "label": "Centre nerveux : moelle épinière (substance blanche périphérique et substance grise centrale en papillon)"
+        },
+        {
+          "num": 4,
+          "label": "Interneurone (neurone d’association assurant le relais synaptique dans la substance grise)"
+        },
+        {
+          "num": 5,
+          "label": "Voie motrice : racine ventrale et nerf moteur (influx centrifuge)"
+        },
+        {
+          "num": 6,
+          "label": "Effecteur (muscle qui se contracte pour exécuter le mouvement réflexe)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel organe constitue le centre nerveux d’un réflexe médullaire (comme le retrait de la main devant une brûlure) ?",
+      "options": [
+        "Le cerveau",
+        "La moelle épinière",
+        "Le cervelet",
+        "Le nerf sciatique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un réflexe médullaire, c’est la moelle épinière qui reçoit le message sensitif et élabore directement la réponse motrice."
+    },
+    {
+      "question": "Comment appelle-t-on la cellule spécialisée qui constitue l’unité de base du système nerveux ?",
+      "options": [
+        "L’hématie",
+        "Le neurone",
+        "Le nerf",
+        "La fibre musculaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le neurone est la cellule nerveuse ; un nerf est un faisceau regroupant de nombreuses fibres nerveuses."
+    },
+    {
+      "question": "Dans la moelle épinière, quel est le rôle de la racine dorsale (portant le ganglion spinal) ?",
+      "options": [
+        "Elle conduit uniquement les influx moteurs vers les muscles",
+        "Elle conduit uniquement les influx sensitifs vers la moelle épinière",
+        "Elle ne conduit aucun influx nerveux",
+        "Elle fabrique le sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’expérience de Bell et Magendie montre que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Centres nerveux, nerfs et neurone",
-      "explication_complete": [
-        "Le système nerveux humain est un ensemble complexe hautement organisé qui permet à l'organisme de percevoir son environnement, d'analyser les informations et de répondre de manière adaptée. Sur le plan anatomique, on distingue le Système Nerveux Central (SNC) et le Système Nerveux Périphérique (SNP).",
-        "Le Système Nerveux Central comprend l'encéphale et la moelle épinière. L'encéphale, abrité dans la boite crânienne, se compose du cerveau, du cervelet et du tronc cérébral. Il est le siège des sensations conscientes, de la volonté, du raisonnement et de la coordination des mouvements. La moelle épinière, quant à elle, est un cordon blanc logé dans le canal vertébral ; elle sert de voie de conduction entre l'encéphale et le reste du corps, et constitue également un centre nerveux autonome pour les réflexes.",
-        "Le Système Nerveux Périphérique est constitué par les nerfs. Les nerfs sensitifs (ou afférents) conduisent les messages des organes récepteurs vers les centres nerveux, tandis que les nerfs moteurs (ou efférents) acheminent les ordres des centres nerveux vers les effecteurs (muscles ou glandes). Les nerfs mixtes contiennent à la fois des fibres sensitives et des fibres motrices.",
-        "À l'échelle microscopique, le tissu nerveux est formé de cellules spécialisées appelées neurones. Un neurone type est composé d'un corps cellulaire (contenant le noyau et le cytoplasme), de dendrites (prolongements courts et ramifiés) et d'un axone (prolongement long, parfois entouré d'une gaine de myéline) se terminant par des arborescences terminales. Le neurone est l'unité anatomique et fonctionnelle du système nerveux, spécialisé dans la génération et la conduction de signaux électriques nommés influx nerveux."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Organisation du système nerveux et structure du neurone",
+      "chapeau": "Le système nerveux se subdivise en centres de commande protégés par le squelette et en voies de communication qui parcourent tout l’organisme.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Polarité fonctionnelle du neurone",
-          "contenu": "L'information nerveuse circule toujours dans le même sens au sein du neurone : elle est captée par les dendrites, transmise au corps cellulaire, puis acheminée le long de l'axone vers l'élément suivant."
+          "lettre": "A",
+          "titre": "Système nerveux central (SNC) et système nerveux périphérique (SNP)",
+          "paragraphes": [
+            "Le **système nerveux central (SNC)** regroupe deux ensembles de centres nerveux : l’**encéphale** (cerveau, cervelet et tronc cérébral), logé dans la boîte crânienne, et la **moelle épinière**, cordon blanc cylindrique protégé par la colonne vertébrale. Sur une coupe transversale de la moelle épinière, la **substance blanche** est située à la périphérie et la **substance grise** au centre en forme de papillon (ou de H) ; dans le cerveau, la disposition est inversée (substance grise en surface formant le cortex cérébral).",
+            "Le **système nerveux périphérique (SNP)** est formé par l’ensemble des **nerfs** (12 paires de nerfs crâniens et 31 paires de nerfs rachidiens) qui relient les centres nerveux aux organes. On distingue les **nerfs sensitifs** (conduisant l’influx des récepteurs vers les centres), les **nerfs moteurs** (conduisant l’influx des centres vers les effecteurs) et les **nerfs mixtes** (comme le nerf sciatique) qui contiennent les deux types de fibres."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente entre nerf et neurone",
-          "contenu": "Un neurone est une cellule nerveuse individuelle. Un nerf est un faisceau de fibres nerveuses (axones et/ou dendrites) entourées d'une enveloppe conjonctive. Un nerf n'est donc pas une cellule unique, mais un câble biologique."
+          "lettre": "B",
+          "titre": "Le neurone et la transmission de l’influx nerveux",
+          "paragraphes": [
+            "Le tissu nerveux est constitué de milliards de cellules spécialisées appelées **neurones**. Un neurone comprend un **corps cellulaire** (contenant le noyau, situé dans la substance grise ou un ganglion), des prolongements courts et ramifiés nommés **dendrites**, et un prolongement unique souvent très long appelé **axone** (parfois entouré d’une gaine de myéline), terminé par une **arborisation terminale**.",
+            "L’**influx nerveux** est un message de nature électrique qui circule toujours dans un sens unique le long d’un neurone : des dendrites vers le corps cellulaire, puis le long de l’axone. Entre deux neurones (ou entre un neurone et un muscle), la zone de jonction est appelée **synapse** : l’influx y est transmis par des messagers chimiques nommés **neurotransmetteurs**."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "NEURONE vs NERF",
+          "contenu": "Un **neurone** est une cellule nerveuse unique. Un **nerf** est un organe en forme de câble regroupant des centaines ou milliers de fibres nerveuses (axones) entourées d’une gaine protectrice."
+        }
+      ]
     },
     {
-      "titre": "2. Acte volontaire et acte réflexe (arc réflexe)",
-      "explication_complete": [
-        "Les mouvements de l'organisme se divisent en deux grandes catégories : les actes volontaires et les actes involontaires ou réflexes.",
-        "Un acte volontaire est initié de manière consciente par le cerveau. Par exemple, lorsqu'un élève à Dakar décide de lever la main pour répondre à une question en classe, l'information naît dans le cortex moteur du cerveau, descend par la moelle épinière et les nerfs moteurs jusqu'aux muscles du bras, provoquant la contraction. Ce type d'acte est soumis à la volonté et peut être modulé ou inhibé.",
-        "En revanche, un acte réflexe inné est une réponse rapide, involontaire et stéréotypée à un stimulus. Le trajet emprunté par l'influx nerveux lors de ce réflexe est appelé arc réflexe médullaire. Il comporte cinq éléments indispensables : le récepteur sensoriel (qui perçoit le stimulus), le nerf sensitif (qui conduit l'influx vers le centre nerveux), le centre nerveux (qui est la moelle épinière pour le réflexe médullaire), le nerf moteur (qui conduit la réponse) et l'effecteur (le muscle qui exécute le mouvement).",
-        "L'étude expérimentale de l'arc réflexe, notamment par la section des racines nerveuses rachidiennes (expérience de Bell et Magendie), démontre que la racine dorsale (arrière) est sensitive et que la racine ventrale (avant) est motrice."
+      "chiffre": "II",
+      "titre": "Mouvement volontaire et acte réflexe médullaire",
+      "chapeau": "Nos gestes quotidiens reposent sur deux circuits nerveux distincts : le mouvement volontaire qui mobilise le cerveau, et le réflexe inné qui privilégie la rapidité via la moelle épinière.",
+      "schema_ids": [
+        "3e-svt-01-arc-reflexe"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Tracer un arc réflexe médullaire",
-          "contenu": "Pour tracer correctement un arc réflexe, respectez l'ordre chronologique et anatomique strict : 1. Récepteur (ex. peau) → 2. Nerf sensitif → 3. Centre nerveux (moelle épinière) → 4. Nerf moteur → 5. Effecteur (muscle). Utilisez des flèches orientées pour indiquer le sens de propagation de l'influx."
+          "lettre": "A",
+          "titre": "Le mouvement volontaire : rôle du cerveau",
+          "paragraphes": [
+            "Un **acte volontaire** est un mouvement conscient, réfléchi et contrôlable. Par exemple, lorsqu’un élève de 3ème à Dakar décide de lever la main en classe ou de taper dans un ballon, l’influx nerveux moteur naît dans l’**aire motrice du cortex cérébral** (l’hémisphère gauche commande la moitié droite du corps et inversement).",
+            "L’influx descend ensuite par la **moelle épinière** (qui joue ici un simple rôle de conducteur), emprunte un **nerf moteur** puis atteint les **muscles effecteurs** qui se contractent. Une lésion du cerveau ou une section complète de la moelle épinière interrompt ce trajet et provoque une **paralysie**."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple du réflexe rotulien",
-          "contenu": "Lors d'une frappe légère sur le tendon rotulien sous la rotule, la jambe se soulève brusquement. Le récepteur est le fuseau neuromusculaire du muscle extenseur, le nerf sensitif conduit le message à la moelle épinière, une synapse relie directement (ou via un interneurone) au nerf moteur qui commande le muscle de la cuisse."
+          "lettre": "B",
+          "titre": "L’acte réflexe inné et l’arc réflexe médullaire",
+          "paragraphes": [
+            "Un **réflexe médullaire** (ou réflexe inné) est une réaction **involontaire, rapide, automatique et stéréotypée** à une excitation précise (ex. : retrait de la main devant une flamme, réflexe rotulien). Il assure la protection immédiate de l’organisme. Chez une grenouille décérébrée (cerveau détruit mais moelle épinière intacte), le réflexe de flexion de la patte persiste, prouvant que le cerveau n’est pas indispensable.",
+            "Le trajet parcouru par l’influx nerveux constitue l’**arc réflexe médullaire**, qui nécessite 5 éléments indispensables : (1) un **récepteur** sensoriel (ex. la peau) ; (2) un **conducteur sensitif** (fibre sensitive passant par la **racine dorsale** avec son ganglion spinal) ; (3) un **centre nerveux** (la substance grise de la **moelle épinière**, souvent avec un interneurone) ; (4) un **conducteur moteur** (fibre motrice passant par la **racine ventrale**) ; (5) un **effecteur** (le muscle qui se contracte). Les expériences historiques de section de **Bell et Magendie** confirment que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "COMPARAISON ACTE VOLONTAIRE / RÉFLEXE MÉDULLAIRE",
+          "contenu": "**Acte volontaire** : conscient, variable, centre nerveux = cerveau (cortex moteur), moelle épinière = conducteur. **Réflexe médullaire** : involontaire, rapide et prévisible, centre nerveux = moelle épinière, ne nécessite pas le cerveau."
+        }
+      ]
     },
     {
-      "titre": "3. Hygiène du système nerveux",
-      "explication_complete": [
-        "Le système nerveux, bien que robuste, est fragile et irremplaçable en grande partie, car les neurones adultes ne se divisent pas (pas de régénération cellulaire facile en cas de destruction massive). Il est donc impératif de préserver sa santé par des règles d'hygiène rigoureuses.",
-        "Le sommeil joue un rôle primordial. Un sommeil suffisant et régulier permet la récupération des capacités cérébrales, la consolidation de la mémoire et l'élimination des toxines accumulées pendant l'éveil. Le manque chronique de sommeil perturbe les fonctions cognitives, l'attention et l'humeur.",
-        "La lutte contre la fatigue mentale, le stress excessif et la surconnexion numérique est également cruciale. Des pauses régulières lors des révisions pour le BFEM sont indispensables.",
-        "Enfin, la consommation de substances toxiques (alcool, tabac, drogues illicites comme le chanvre indien ou les amphétamines) altère gravement le fonctionnement synaptique, perturbe la transmission de l'influx nerveux, détruit les neurones et provoque une dépendance physique et psychologique aux conséquences sociales dramatiques au Sénégal."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Hygiène et protection du système nerveux",
+      "chapeau": "Les neurones adultes ne se renouvellent pratiquement pas : toute atteinte grave peut laisser des séquelles définitives. Préserver son système nerveux est une priorité quotidienne, en particulier pendant l’année du BFEM.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Facteurs protecteurs du système nerveux",
-          "contenu": "Sommeil réparateur (8 heures par nuit pour un adolescent), alimentation équilibrée riche en vitamines du groupe B, hydratation correcte et absence de consommation de substances psychoactives."
+          "lettre": "A",
+          "titre": "Sommeil, rythme de vie et lutte contre le surmenage",
+          "paragraphes": [
+            "Le **sommeil** (8 à 9 heures par nuit pour un collégien) est indispensable à la récupération nerveuse et à la **consolidation de la mémoire**. Les veillées tardives répétées sur téléphone portable (lumière bleue des écrans) retardent l’endormissement, diminuent la concentration en classe et favorisent l’irritabilité.",
+            "Une alimentation équilibrée (riche en glucides lents, vitamines du groupe B, fer et eau), la pratique régulière d’une activité physique et l’alternance entre temps de révision et temps de repos préviennent la **fatigue nerveuse** et le stress excessif."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Dangers des psychotropes",
-          "contenu": "Les drogues modifient la transmission chimique au niveau des synapses, provoquant des hallucinations, des pertes de mémoire, une baisse des performances scolaires et des troubles psychiatriques irréversibles."
+          "lettre": "B",
+          "titre": "Dangers des substances psychoactives (tabac, alcool, drogues)",
+          "paragraphes": [
+            "Les **substances psychoactives** (alcool, nicotine du tabac, chanvre indien ou *yamba*, amphétamines, solvants inhalés) agissent directement sur les **synapses** du cerveau en perturbant l’action des neurotransmetteurs. À court terme, elles altèrent les réflexes, la vigilance, le jugement et la coordination motrice (cause majeure d’accidents de la route).",
+            "À moyen et long terme, elles entraînent une **dépendance** physique et psychique, une destruction progressive de neurones, une chute des résultats scolaires et parfois des troubles psychiatriques graves. Les bruits excessifs (écouteurs à volume maximal) fatiguent également les récepteurs auditifs et le système nerveux."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "PRÉVENTION AU SÉNÉGAL : COLLÈGE ET SANTÉ MENTALE",
+          "contenu": "Attention aux faux stimulants (boissons énergisantes excessives, comprimés non prescrits) parfois utilisés à l’approche des examens du BFEM : ils masquent la fatigue sans la supprimer, perturbent le sommeil et provoquent des palpitations ou des pertes de mémoire le jour de l’épreuve."
+        }
+      ]
+    }
+  ],
+  "conclusion": "Le système nerveux coordonne nos relations avec le milieu grâce au réseau de neurones reliant récepteurs, centres nerveux et effecteurs. Qu’il s’agisse d’un acte volontaire commandé par le cerveau ou d’un réflexe médullaire protecteur, la qualité de nos réponses dépend d’une hygiène nerveuse rigoureuse. Nous allons maintenant étudier un organe récepteur sensoriel majeur : l’œil et le mécanisme de la vision (Chapitre 2).",
+  "vocabulaire": [
+    {
+      "mot": "Influx nerveux",
+      "sens": "Signal de nature électrique conduit le long des fibres nerveuses."
+    },
+    {
+      "mot": "Neurone",
+      "sens": "Cellule nerveuse composée d’un corps cellulaire, de dendrites et d’un axone."
+    },
+    {
+      "mot": "Synapse",
+      "sens": "Zone de jonction entre deux neurones (ou neurone et muscle) où l’influx passe par voie chimique."
+    },
+    {
+      "mot": "Arc réflexe",
+      "sens": "Trajet anatomique suivi par l’influx nerveux lors d’un acte réflexe."
+    },
+    {
+      "mot": "Nerf mixte",
+      "sens": "Nerf contenant à la fois des fibres sensitives et des fibres motrices (ex. nerf rachidien)."
+    },
+    {
+      "mot": "Ganglion spinal",
+      "sens": "Renflement situé sur la racine dorsale d’un nerf rachidien contenant les corps cellulaires des neurones sensitifs."
+    },
+    {
+      "mot": "Substance psychoactive",
+      "sens": "Substance chimique modifiant l’activité du cerveau et pouvant créer une dépendance."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Analyse d'un mouvement",
-      "enonce": "Fatou, élève en classe de troisième à Thiès, attrape un stylo posé sur sa table pour écrire son cours de SVT. Précisez la nature de cet acte (volontaire ou réflexe) et identifiez le centre nerveux impliqué.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier la nature de l'action. Attraper un stylo est un acte conscient, réfléchi et commandé par la volonté.",
-        "Étape 2 : Conclure sur le type d'acte. Il s'agit d'un acte volontaire.",
-        "Étape 3 : Identifier le centre nerveux. Le centre nerveux qui élabore la commande volontaire est le cerveau (plus précisément le cortex moteur)."
-      ],
+      "niveau": "Application",
+      "titre": "Identifier la nature d’un mouvement",
+      "enonce": "Classez chacune des actions suivantes en « Acte volontaire » ou « Acte réflexe » et précisez le centre nerveux principal impliqué :\n1. Moussa retire vivement son pied après avoir marché sur une épine.\n2. Awa écrit la date au tableau en cours de SVT.\n3. Un élève cligne brusquement des paupières lorsqu’un coup de vent soulève de la poussière.",
+      "corrige": "1. **Acte réflexe** (involontaire, rapide et protecteur) — centre nerveux : **moelle épinière**.\n2. **Acte volontaire** (conscient et décidé) — centre nerveux : **cerveau** (aire motrice du cortex cérébral).\n3. **Acte réflexe** (involontaire de protection de l’œil) — centre nerveux : **tronc cérébral** (réflexe céphalique).",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Trajet de l'influx dans un réflexe",
-      "enonce": "Un habitant de Saint-Louis retire brusquement sa main après avoir touché par mégarde une plaque chauffante de cuisine. Donnez les cinq maillons de l'arc réflexe mis en jeu dans cette situation.",
-      "corrige_etapes": [
-        "Étape 1 : Le récepteur est la terminaison nerveuse sensitive de la peau (thermorécepteurs et nocicepteurs).",
-        "Étape 2 : Le conducteur sensitif est le nerf sensitif qui conduit le message vers la moelle épinière.",
-        "Étape 3 : Le centre nerveux est la moelle épinière qui élabore la réponse motrice réflexe.",
-        "Étape 4 : Le conducteur moteur est le nerf moteur qui transporte l'ordre de retrait.",
-        "Étape 5 : L'effecteur est le muscle fléchisseur du bras qui se contracte pour éloigner la main."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel linéaire reliant le récepteur cutané au muscle effecteur via la moelle épinière par l'intermédiaire d'un nerf sensitif et d'un nerf moteur."
+      "niveau": "Application",
+      "titre": "Les 5 maillons de l’arc réflexe",
+      "enonce": "En préparant le thé (*ataya*) à Thiès, Ousmane effleure par mégarde le bord brûlant de la théière et retire instantanément sa main.\n1. Nommez dans l’ordre les 5 éléments anatomiques indispensables à ce réflexe.\n2. Indiquez le sens de propagation de l’influx nerveux dans les nerfs sensitif et moteur.",
+      "corrige": "1. Les 5 maillons dans l’ordre : **(1) Récepteur** : la peau de la main (thermorécepteurs) → **(2) Conducteur sensitif** : fibres sensitives du nerf rachidien (via la racine dorsale) → **(3) Centre nerveux** : la moelle épinière → **(4) Conducteur moteur** : fibres motrices (via la racine ventrale) → **(5) Effecteur** : les muscles fléchisseurs du bras.\n2. L’influx sensitif est **centripète** (du récepteur vers la moelle épinière) et l’influx moteur est **centrifuge** (de la moelle épinière vers le muscle).",
+      "necessite_schema": true
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Expérience de section nerveuse",
-      "enonce": "Dans un laboratoire de biologie, on réalise des expériences de section sur les nerfs d'un animal. La section d'un nerf rachidien mixte entraîne une perte de la sensibilité et de la motricité dans le membre correspondant. Expliquez pourquoi.",
-      "corrige_etapes": [
-        "Étape 1 : Rappeler la définition d'un nerf mixte. Un nerf mixte contient à la fois des fibres sensitives (apportant les messages des organes vers le centre) et des fibres motrices (apportant les ordres du centre vers les muscles).",
-        "Étape 2 : Analyser l'effet de la section. Couper ce nerf interrompt simultanément les deux voies de communication.",
-        "Étape 3 : Conclure. L'absence de passage de l'influx sensitif bloque la sensation, et l'absence de passage de l'influx moteur bloque la contraction musculaire."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Expériences sur la grenouille spinale",
+      "enonce": "On réalise des expériences sur une grenouille dont le cerveau a été détruit mais dont la moelle épinière est intacte (grenouille spinale) :\n- Expérience A : on pince l’extrémité de la patte arrière droite → la patte se fléchit immédiatement.\n- Expérience B : on anesthésie la peau de cette patte à l’éther puis on la pince → aucune réaction.\n- Expérience C : on détruit la moelle épinière à l’aide d’une aiguille puis on pince la patte → aucune réaction.\nExpliquez les résultats de chaque expérience et tirez une conclusion pour chacune.",
+      "corrige": "- **Expérience A** : malgré l’absence de cerveau, la patte se fléchit. Conclusion : le cerveau n’est pas nécessaire au réflexe de retrait ; c’est un réflexe médullaire.\n- **Expérience B** : l’éther insensibilise les terminaisons nerveuses cutanées. Aucun influx sensitif ne naît. Conclusion : un **récepteur sensoriel fonctionnel** est indispensable.\n- **Expérience C** : la destruction de la moelle épinière abolit définitivement le réflexe. Conclusion : la **moelle épinière** est le centre nerveux indispensable à ce réflexe.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse sur le système nerveux et hygiène de vie",
-      "enonce": "À l'approche des épreuves du BFEM, certains candidats à Dakar ont tendance à consommer des excitants chimiques ou à passer des nuits blanches à réviser, au mépris des règles d'hygiène du système nerveux. Rédigez un paragraphe argumenté expliquant pourquoi ces pratiques sont contre-productives pour la réussite à l'examen.",
-      "corrige_etapes": [
-        "Étape 1 : Mettre en évidence l'importance du sommeil dans le fonctionnement cérébral (mémorisation, repos des neurones).",
-        "Étape 2 : Expliquer l'impact négatif des nuits blanches sur l'attention, la concentration et la vitesse de traitement de l'information le jour de l'examen.",
-        "Étape 3 : Démontrer l'effet néfaste des excitants ou drogues sur les synapses et l'équilibre nerveux global (fatigue nerveuse accrue, stress chronique).",
-        "Étape 4 : Conclure sur la nécessité d'un mode de vie sain pour optimiser les performances intellectuelles."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Section d’un nerf mixte",
+      "enonce": "À la suite d’un accident de travail, un ouvrier subit une section complète du nerf sciatique de la jambe gauche.\n1. Quelles conséquences observe-t-on sur la sensibilité et la motricité de cette jambe ?\n2. Justifiez votre réponse à partir de la composition du nerf sciatique.",
+      "corrige": "1. On observe à la fois une **perte totale de la sensibilité** (anesthésie) et une **perte totale de la motricité** (paralysie) dans la zone innervée de la jambe gauche.\n2. Le nerf sciatique est un **nerf mixte** : il renferme à la fois des fibres sensitives (qui conduisent les messages cutanés vers la moelle épinière) et des fibres motrices (qui conduisent les ordres moteurs vers les muscles). Sa section interrompt donc les deux voies.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Expériences de Bell et Magendie",
+      "enonce": "Pour préciser le rôle des racines d’un nerf rachidien relié à la moelle épinière, on réalise trois expériences de section chez un mammifère :\n- Expérience 1 : section du nerf rachidien → perte de sensibilité et de motricité de la région correspondante.\n- Expérience 2 : section de la racine dorsale (portant le ganglion spinal) → perte de sensibilité uniquement ; la motricité est conservée.\n- Expérience 3 : section de la racine ventrale → perte de motricité uniquement (paralysie) ; la sensibilité est conservée.\n1. Que montre l’expérience 1 sur la nature du nerf rachidien ?\n2. Quel est le rôle précis de la racine dorsale et celui de la racine ventrale ?\n3. Réalisez un schéma annoté de la coupe transversale de la moelle épinière en y faisant figurer le trajet de l’influx réflexe.",
+      "corrige": "1. L’expérience 1 montre que le nerf rachidien est un **nerf mixte** (il assure à la fois la conduction sensitive et la conduction motrice).\n2. L’expérience 2 montre que la **racine dorsale** est exclusivement **sensitive** (elle conduit l’influx sensitif vers la moelle épinière). L’expérience 3 montre que la **racine ventrale** est exclusivement **motrice** (elle conduit l’influx moteur de la moelle épinière vers les muscles).\n3. Le schéma doit présenter la substance blanche périphérique, la substance grise centrale en papillon, la racine dorsale avec son ganglion spinal (flèche entrante bleue), l’interneurone, la racine ventrale (flèche sortante rouge) et le nerf rachidien mixte.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Temps de réaction et hygiène nerveuse",
+      "enonce": "Dans le cadre d’une campagne de sécurité routière à Dakar, on mesure le temps de réaction d’un conducteur au freinage dans trois conditions :\n- Conducteur reposé et sobre : $0{,}7\\text{ s}$ (distance parcourue à $72\\text{ km/h}$ avant freinage : $14\\text{ m}$).\n- Conducteur privé de sommeil depuis 24 h : $1{,}3\\text{ s}$.\n- Conducteur ayant consommé de l’alcool : $1{,}8\\text{ s}$.\n1. Comparez les temps de réaction dans ces trois situations.\n2. Calculez la distance parcourue avant même d’appuyer sur la pédale de frein à $72\\text{ km/h}$ ($20\\text{ m/s}$) pour le conducteur alcoolisé.\n3. Expliquez biologiquement comment l’alcool et le manque de sommeil perturbent le système nerveux, puis proposez trois règles d’hygiène nerveuse.",
+      "corrige": "1. Le temps de réaction est minimal chez le conducteur reposé et sobre ($0{,}7\\text{ s}$). Il presque double avec le manque de sommeil ($1{,}3\\text{ s}$) et est multiplié par plus de $2{,}5$ sous l’effet de l’alcool ($1{,}8\\text{ s}$).\n2. À $20\\text{ m/s}$, en $1{,}8\\text{ s}$, le véhicule parcourt $d = 20 \\times 1{,}8 = 36\\text{ m}$ avant le début du freinage (soit $22\\text{ m}$ de plus que le conducteur sobre, augmentant fortement le risque de collision).\n3. L’alcool ralentit la transmission chimique de l’influx nerveux au niveau des **synapses** cérébrales ; le manque de sommeil diminue la vigilance du cortex. Règles d’hygiène : dormir suffisamment (8 h/nuit), proscrire alcool/tabac/drogues, respecter des pauses régulières lors des trajets et des études.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel organe constitue le centre nerveux d'un réflexe médullaire inné ?",
+      "question": "Quels organes composent le Système Nerveux Central (SNC) ?",
       "options": [
-        "Le cervelet",
-        "La moelle épinière",
-        "Le nerf optique",
-        "Le muscle effecteur"
+        "Les nerfs crâniens et rachidiens",
+        "L’encéphale et la moelle épinière",
+        "Les muscles et les organes des sens",
+        "Uniquement le cerveau"
       ],
       "correctIndex": 1,
-      "explanation": "Le centre nerveux responsable des réflexes médullaires automatiques est la moelle épinière."
+      "explanation": "Le SNC comprend l’encéphale (dans le crâne) et la moelle épinière (dans la colonne vertébrale)."
     },
     {
-      "question": "Quel est le rôle d'un nerf sensitif ?",
+      "question": "Dans la moelle épinière, où est située la substance grise ?",
       "options": [
-        "Conduire l'influx nerveux du récepteur vers le centre nerveux",
-        "Conduire l'influx nerveux du centre nerveux vers l'effecteur",
-        "Elaborer la commande volontaire",
-        "Contracter les fibres musculaires"
+        "À la périphérie",
+        "Au centre, en forme de papillon (ou de H)",
+        "Uniquement dans le ganglion spinal",
+        "Dans les muscles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans la moelle épinière, la substance grise est centrale et la substance blanche est périphérique."
+    },
+    {
+      "question": "Quel est le sens de circulation de l’influx nerveux dans un neurone ?",
+      "options": [
+        "Axone → corps cellulaire → dendrites",
+        "Dendrites → corps cellulaire → axone",
+        "Dans les deux sens indifféremment",
+        "Du muscle vers la peau"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conduction dans un neurone est polarisée : dendrites → corps cellulaire → axone."
+    },
+    {
+      "question": "Qu’est-ce qu’une synapse ?",
+      "options": [
+        "Un os protégeant le cerveau",
+        "La zone de jonction entre deux neurones ou entre un neurone et un muscle",
+        "Une enveloppe du nerf",
+        "Une partie de la peau"
+      ],
+      "correctIndex": 1,
+      "explanation": "La synapse assure la transmission chimique de l’influx nerveux grâce aux neurotransmetteurs."
+    },
+    {
+      "question": "Un nerf rachidien est un nerf :",
+      "options": [
+        "Uniquement sensitif",
+        "Uniquement moteur",
+        "Mixte (sensitif et moteur)",
+        "Sans fibres nerveuses"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le nerf rachidien réunit les fibres sensitives de la racine dorsale et les fibres motrices de la racine ventrale."
+    },
+    {
+      "question": "Sur quelle racine d’un nerf rachidien se trouve le ganglion spinal ?",
+      "options": [
+        "La racine ventrale",
+        "La racine dorsale",
+        "Le cerveau",
+        "Le cervelet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le ganglion spinal est le renflement caractéristique de la racine dorsale (sensitive)."
+    },
+    {
+      "question": "Que provoque la section de la racine ventrale d’un nerf rachidien ?",
+      "options": [
+        "Une perte de sensibilité seule",
+        "Une paralysie (perte de motricité seule)",
+        "Aucun effet",
+        "Une perte de la vue"
+      ],
+      "correctIndex": 1,
+      "explanation": "La racine ventrale conduit uniquement les influx moteurs vers les muscles."
+    },
+    {
+      "question": "Quel est le rôle du cerveau dans un réflexe médullaire ?",
+      "options": [
+        "Il est le centre nerveux indispensable",
+        "Il n’est pas indispensable à la réalisation du réflexe",
+        "Il sert de récepteur sensoriel",
+        "Il remplace le muscle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une grenouille décérébrée (spinale) conserve ses réflexes médullaires grâce à sa moelle épinière."
+    },
+    {
+      "question": "Lequel de ces éléments est un organe effecteur ?",
+      "options": [
+        "La rétine",
+        "La peau",
+        "Un muscle squelettique",
+        "La moelle épinière"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les muscles (et les glandes) sont des effecteurs : ils exécutent la réponse commandée par le centre nerveux."
+    },
+    {
+      "question": "Lors d’un mouvement volontaire du bras droit, quelle zone du cerveau initie l’ordre ?",
+      "options": [
+        "Le cortex moteur de l’hémisphère gauche",
+        "Le cortex moteur de l’hémisphère droit",
+        "La moelle épinière seule",
+        "Le ganglion spinal"
       ],
       "correctIndex": 0,
-      "explanation": "Le nerf sensitif (ou afférent) transporte les messages sensoriels depuis les récepteurs vers le système nerveux central."
+      "explanation": "Les voies motrices volontaires se croisent : l’hémisphère gauche commande la moitié droite du corps."
     },
     {
-      "question": "Quelle est l'unité anatomique et fonctionnelle du tissu nerveux ?",
+      "question": "Pourquoi les atteintes graves du système nerveux sont-elles souvent irréversibles ?",
       "options": [
-        "Le néphron",
-        "La fibre musculaire",
-        "Le neurone",
-        "L'alvéole pulmonaire"
+        "Parce que les neurones adultes ne se divisent pratiquement pas",
+        "Parce que le sang n’irrigue pas le cerveau",
+        "Parce que les nerfs sont faits d’os",
+        "Parce que les neurones se renouvellent chaque jour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les neurones détruits ne sont pas remplacés par mitose, d’où l’importance de la prévention."
+    },
+    {
+      "question": "Quel est l’effet de l’alcool et des drogues sur le système nerveux ?",
+      "options": [
+        "Ils améliorent durablement la mémoire",
+        "Ils accélèrent les réflexes au volant",
+        "Ils perturbent la transmission synaptique, ralentissent les réflexes et créent une dépendance",
+        "Ils protègent les neurones"
       ],
       "correctIndex": 2,
-      "explanation": "Le neurone est la cellule spécialisée qui constitue l'unité de base du système nerveux."
-    },
-    {
-      "question": "Parmi les éléments suivants, lequel n'appartient pas à un arc réflexe ?",
-      "options": [
-        "Le récepteur",
-        "Le nerf moteur",
-        "Le cortex cérébral volontaire",
-        "L'effecteur"
-      ],
-      "correctIndex": 2,
-      "explanation": "Un réflexe médullaire stéréotypé n'implique pas le cortex cérébral conscient."
-    },
-    {
-      "question": "Quel est l'effet principal du manque chronique de sommeil sur le système nerveux ?",
-      "options": [
-        "Une augmentation de la mémoire à long terme",
-        "Une altération de la concentration et de la récupération cérébrale",
-        "Un développement accru des neurones",
-        "Une accélération de la division cellulaire nerveuse"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le manque de sommeil fatigue le cerveau et diminue les capacités cognitives et attentionnelles."
+      "explanation": "Les substances psychoactives dérèglent les synapses et altèrent gravement la vigilance et la santé."
     }
   ],
   "fiche_memo": [
-    "Le système nerveux se divise en Système Nerveux Central (SNC : encéphale et moelle épinière) et Système Nerveux Périphérique (SNP : nerfs).",
-    "Le neurone est l'unité cellulaire du système nerveux ; il transmet l'influx nerveux des dendrites vers l'axone.",
-    "Un acte volontaire est initié de manière consciente par le cerveau.",
-    "Un acte réflexe inné est une réponse involontaire, rapide et stéréotypée gérée par la moelle épinière.",
-    "L'arc réflexe comprend 5 éléments : Récepteur → Nerf sensitif → Centre nerveux → Nerf moteur → Effecteur.",
-    "L'hygiène du système nerveux repose sur un sommeil suffisant, une alimentation équilibrée et le rejet total des substances toxiques."
+    "Système nerveux = SNC (encéphale + moelle épinière) + SNP (nerfs sensitifs, moteurs et mixtes).",
+    "Neurone = corps cellulaire + dendrites + axone ; influx polarisé et transmis aux synapses par voie chimique.",
+    "Acte volontaire : né dans le cerveau (cortex moteur) → moelle épinière (conducteur) → nerf moteur → muscle.",
+    "Arc réflexe médullaire : Récepteur (peau) → Nerf sensitif (racine dorsale + ganglion spinal) → Moelle épinière → Nerf moteur (racine ventrale) → Effecteur (muscle).",
+    "Bell et Magendie : racine dorsale = sensitive ; racine ventrale = motrice ; nerf rachidien = mixte.",
+    "Hygiène nerveuse : sommeil suffisant (8–9 h), pauses régulières, zéro drogue/alcool/tabac."
   ],
   "lexique": [
     {
-      "terme": "Neurone",
-      "definition": "Cellule nerveuse spécialisée dans la génération et la transmission des messages sous forme d'influx nerveux."
+      "terme": "Encéphale",
+      "definition": "Ensemble des centres nerveux situés dans la boîte crânienne (cerveau, cervelet, tronc cérébral)."
     },
     {
-      "terme": "Synapse",
-      "definition": "Zone de contact fonctionnelle entre deux neurones ou entre un neurone et une cellule effectrice, où l'information est transmise par voie chimique."
+      "terme": "Moelle épinière",
+      "definition": "Cordon nerveux logé dans la colonne vertébrale, centre des réflexes médullaires et voie de conduction."
     },
     {
-      "terme": "Influx nerveux",
-      "definition": "Signal électrique et chimique qui se propage le long des fibres nerveuses."
+      "terme": "Réflexe inné",
+      "definition": "Réponse involontaire, rapide et stéréotypée présente dès la naissance face à un stimulus."
     },
     {
-      "terme": "Réflexe",
-      "definition": "Réponse involontaire, immédiate et stéréotypée de l'organisme à un stimulus."
+      "terme": "Neurotransmetteur",
+      "definition": "Substance chimique libérée au niveau d’une synapse pour transmettre l’influx nerveux."
     },
     {
-      "terme": "Nerf mixte",
-      "definition": "Nerf contenant à la fois des fibres nerveuses sensitives et des fibres motrices."
+      "terme": "Paralysie",
+      "definition": "Perte totale ou partielle de la motricité d’une partie du corps suite à une lésion nerveuse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Anatomie",
+      "front": "Différence entre substance grise dans le cerveau et dans la moelle épinière ?",
+      "back": "Dans le cerveau, la substance grise est en surface (cortex) ; dans la moelle épinière, elle est au centre (en forme de papillon)."
     },
     {
-      "terme": "Effecteur",
-      "definition": "Organe (muscle ou glande) qui réalise la réponse commandée par le système nerveux."
+      "tag": "Cellule",
+      "front": "Quelles sont les trois parties principales d’un neurone ?",
+      "back": "Le corps cellulaire (avec le noyau), les dendrites (courtes) et l’axone (prolongement long)."
+    },
+    {
+      "tag": "Réflexe",
+      "front": "Citez dans l’ordre les 5 maillons de l’arc réflexe médullaire.",
+      "back": "1. Récepteur → 2. Nerf sensitif → 3. Moelle épinière → 4. Nerf moteur → 5. Effecteur (muscle)."
+    },
+    {
+      "tag": "Expérience",
+      "front": "Que démontrent les expériences de Bell et Magendie ?",
+      "back": "La racine dorsale (avec ganglion spinal) est sensitive ; la racine ventrale est motrice ; le nerf rachidien est mixte."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Quel est le centre nerveux d’un mouvement volontaire vs d’un réflexe médullaire ?",
+      "back": "Mouvement volontaire : cerveau (cortex moteur). Réflexe médullaire : moelle épinière."
+    },
+    {
+      "tag": "Hygiène",
+      "front": "Comment l’alcool et les drogues perturbent-ils le cerveau ?",
+      "back": "Ils dérèglent la transmission chimique aux synapses, ralentissent les réflexes, détruisent des neurones et provoquent une dépendance."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Thème I — Fonction de relation",
-  "resume_court": "Étude détaillée de l'organisation du système nerveux humain, distinction rigoureuse entre actes volontaires et réflexes médullaires via l'arc réflexe, et application des règles d'hygiène de vie pour préserver la santé cérébrale."
+  }
 }

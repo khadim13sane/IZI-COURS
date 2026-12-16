@@ -1,265 +1,469 @@
 {
   "id": "3eme-svt-15-chronologie-geologie",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 6 : Thème VI — La chronologie",
   "numero_chapitre": 15,
   "titre_chapitre": "La chronologie en géologie",
+  "resume_court": "Méthodes de reconstitution de l’histoire de la Terre : principes de la chronologie relative (superposition, continuité, recoupement par faille ou filon, inclusion, identité paléontologique), distinction entre fossile stratigraphique et fossile de faciès, grandes ères géologiques et principe de la datation absolue par radioactivité.",
+  "accroche": "Comment les géologues savent-ils que les falaises calcaires de Popenguine ou les phosphates de Thiès sont beaucoup plus jeunes que le socle métamorphique de Kédougou, et que les dinosaures ont disparu il y a 66 millions d’années ? En lisant les roches comme les pages d’un livre d’histoire !",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Appliquer les principes de chronologie relative sur une coupe géologique simple.",
-    "Distinguer fossile stratigraphique et fossile de faciès.",
-    "Distinguer datation relative et datation absolue."
+    "Appliquer les principes de chronologie relative (superposition, recoupement, continuité, inclusion, identité paléontologique) pour reconstituer l’ordre des événements sur une coupe géologique.",
+    "Distinguer un bon fossile stratigraphique (datation relative) d’un fossile de faciès (milieu de dépôt).",
+    "Connaître les grandes ères géologiques de l’histoire de la Terre et les crises biologiques qui les délimitent.",
+    "Distinguer la datation relative (ordre chronologique) de la datation absolue (âge chiffré en années grâce à la radioactivité)."
   ],
   "prerequis": [
-    "Notions de base sur les roches sédimentaires et magmatiques",
-    "Observation des affleurements rocheux",
-    "Notions de fossilisation"
+    "Notion de couches (strates) sédimentaires, de failles et de filons magmatiques.",
+    "Cycle des roches (Ch. 14) et tectonique des plaques (Ch. 12).",
+    "Notions de fossile et de fossilisation."
+  ],
+  "introduction": [
+    "La Terre s’est formée il y a environ **4,55 milliards d’années**. Pour reconstituer cette immense histoire, les géologues disposent de deux approches complémentaires : la **chronologie relative**, qui permet de classer des couches rocheuses et des événements (plissement, faille, intrusion magmatique, érosion) du **plus ancien au plus récent** sans donner d’âge chiffré, et la **chronologie absolue**, qui attribue un âge précis en années.",
+    "La chronologie relative repose sur des principes géométriques simples et sur les **fossiles stratigraphiques** contenus dans les roches sédimentaires. Au Sénégal, c’est grâce à ces méthodes que l’on a pu dater les séries sédimentaires du **bassin sénégalo-mauritanien** (falaises de Popenguine, gisements de phosphates de Taïba) et les distinguer du très ancien socle de Kédougou."
+  ],
+  "problematique": "Quels principes permettent d’ordonner les événements géologiques sur une coupe (datation relative), quel est le rôle des fossiles et comment obtient-on un âge chiffré (datation absolue) ?",
+  "schemas": [
+    {
+      "id": "svt-3e-15-coupe-chrono",
+      "titre": "Coupe géologique illustrant les principes de chronologie relative",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 325\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe géologique illustrant superposition, recoupement par faille et filon, et identité paléontologique\">\n  <defs>\n    <marker id=\"arr15\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"325\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"21\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Lecture d’une coupe géologique : principes de chronologie relative</text>\n\n  <!-- Bloc gauche (avant faille) : strates A (bas), B (milieu), C (haut) -->\n  <!-- Couche A gauche (la plus ancienne) -->\n  <polygon points=\"48,224 316,224 294,274 48,274\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <!-- Couche B gauche (avec ammonites) -->\n  <polygon points=\"48,170 340,170 316,224 48,224\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"/>\n  <!-- Couche C gauche -->\n  <polygon points=\"48,124 360,124 340,170 48,170\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1.3\"/>\n\n  <!-- Bloc droit (décalé vers le bas par la faille F) -->\n  <!-- Couche A droite -->\n  <polygon points=\"294,274 316,246 616,246 616,274\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <!-- Couche B droite (même couche avec ammonites !) -->\n  <polygon points=\"316,246 338,196 616,196 616,246\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"/>\n  <!-- Couche C droite -->\n  <polygon points=\"338,196 360,148 616,148 616,196\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1.3\"/>\n\n  <!-- Surface d'érosion (discordance horizontale) + Couche D (la plus récente au-dessus) -->\n  <path d=\"M 48 124 Q 120 118 200 124 Q 280 128 360 124 Q 470 118 616 124 L 616 74 L 48 74 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.4\"/>\n  <!-- Remplissage érodé côté droit sous D -->\n  <polygon points=\"360,124 616,124 616,148 349,148\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1\"/>\n\n  <!-- Faille F (recoupe A, B, C mais s'arrête sous D) -->\n  <line x1=\"360\" y1=\"124\" x2=\"292\" y2=\"278\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n  <!-- Flèches de rejet sur la faille -->\n  <line x1=\"312\" y1=\"196\" x2=\"322\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr15)\"/>\n  <line x1=\"342\" y1=\"196\" x2=\"332\" y2=\"218\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr15)\"/>\n\n  <!-- Filon magmatique M (recoupe TOUT : A, B, C, la faille et D !) -->\n  <polygon points=\"484,274 510,274 548,74 524,74\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"/>\n\n  <!-- Petits fossiles stratigraphiques (spirales stylisées) dans B gauche et B droite -->\n  <circle cx=\"145\" cy=\"197\" r=\"9\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.8\"/>\n  <circle cx=\"145\" cy=\"197\" r=\"4.5\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.4\"/>\n  <circle cx=\"425\" cy=\"222\" r=\"9\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.8\"/>\n  <circle cx=\"425\" cy=\"222\" r=\"4.5\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.4\"/>\n\n  <!-- Étiquettes de couches -->\n  <text x=\"82\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">Couche A</text>\n  <text x=\"82\" y=\"201\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Couche B</text>\n  <text x=\"82\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Couche C</text>\n  <text x=\"82\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Couche D</text>\n\n  <!-- Flèche âge croissant à droite -->\n  <line x1=\"654\" y1=\"264\" x2=\"654\" y2=\"82\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr15)\"/>\n  <text x=\"698\" y=\"92\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a5f\">Plus récent</text>\n  <text x=\"698\" y=\"264\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Plus ancien</text>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"210\" cy=\"248\" r=\"10\" fill=\"#475569\"/><text x=\"210\" y=\"252\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"176\" cy=\"197\" r=\"10\" fill=\"#b45309\"/><text x=\"176\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"326\" cy=\"150\" r=\"10\" fill=\"#1e293b\"/><text x=\"326\" y=\"154\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"258\" cy=\"100\" r=\"10\" fill=\"#0284c7\"/><text x=\"258\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"536\" cy=\"116\" r=\"10\" fill=\"#dc2626\"/><text x=\"536\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n\n  <!-- Textes masquables -->\n  <text x=\"210\" y=\"268\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#334155\">Superposition (A &lt; B &lt; C)</text>\n  <text x=\"242\" y=\"201\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#92400e\">Fossile stratigraphique</text>\n  <text x=\"268\" y=\"154\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#1e293b\">Faille F</text>\n  <text x=\"276\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0369a1\">Érosion + dépôt D</text>\n  <text x=\"554\" y=\"120\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#991b1b\">Filon M</text>\n\n  <text x=\"380\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Ordre chronologique : Couche A → Couche B → Couche C → Faille F → Érosion &amp; Couche D → Filon magmatique M</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Principe de superposition : la couche A (en bas) est plus ancienne que B, elle-même plus ancienne que C"
+        },
+        {
+          "num": 2,
+          "label": "Principe d’identité paléontologique : le même fossile stratigraphique prouve que B à gauche et B à droite ont le même âge"
+        },
+        {
+          "num": 3,
+          "label": "Principe de recoupement (faille F) : la faille décale A, B et C donc elle est plus récente que C, mais antérieure à D"
+        },
+        {
+          "num": 4,
+          "label": "Surface d’érosion puis dépôt de la couche D (plus récente que la faille F qu’elle recouvre)"
+        },
+        {
+          "num": 5,
+          "label": "Principe de recoupement (filon magmatique M) : le filon traverse A, B, C et D ; c’est l’événement le plus récent"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon le principe de superposition, dans une série sédimentaire non renversée, où se trouve la couche la plus ancienne ?",
+      "options": [
+        "Tout en haut",
+        "Au milieu",
+        "Tout en bas",
+        "On ne peut pas le savoir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une couche déposée au-dessus d’une autre est toujours plus récente ; la plus ancienne est donc en bas."
+    },
+    {
+      "question": "Si un filon magmatique traverse trois couches sédimentaires A, B et C, quel est l’âge relatif du filon ?",
+      "options": [
+        "Il est plus ancien que A",
+        "Il a exactement le même âge que B",
+        "Il est plus récent que A, B et C",
+        "Il est plus ancien que C mais plus récent que A"
+      ],
+      "correctIndex": 2,
+      "explanation": "D’après le principe de recoupement, toute structure qui en recoupe une autre est plus récente que celle qu’elle affecte."
+    },
+    {
+      "question": "Quelle est la différence entre datation relative et datation absolue ?",
+      "options": [
+        "La datation relative donne un ordre (plus ancien / plus récent) ; la datation absolue donne un âge chiffré en années",
+        "La datation relative utilise toujours la radioactivité",
+        "La datation absolue ne s’applique qu’aux fossiles",
+        "Il n’y a aucune différence"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chronologie relative ordonne les événements ; la chronologie absolue fournit un âge numérique (en milliers ou millions d’années)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les quatre principes de la chronologie relative",
-      "explication_complete": [
-        "La chronologie relative permet d'établir l'ordre chronologique des événements géologiques sans pour autant donner un âge en années. Elle repose sur l'observation des relations géométriques entre les différentes formations rocheuses constituant la croûte terrestre.",
-        "Le premier principe fondamental est le principe de superposition : toute couche sédimentaire ou coulée volcanique placée au-dessus d'une autre est plus récente que celle qu'elle recouvre, à condition que la série n'ait pas été totalement renversée par des mouvements tectoniques majeurs.",
-        "Le deuxième principe est le principe de continuité : une même couche sédimentaire est définie par le même âge sur toute son étendue, même si son faciès lithologique varie modérément d'un point géographique à un autre.",
-        "Le troisième principe est le principe de recoupement : toute structure géologique qui en recoupe une autre est plus récente que la structure qu'elle affecte. Cela concerne les failles, les filons magmatiques et les discordances d'érosion.",
-        "Le quatrième principe est le principe d'inclusion : tout fragment de roche inclus dans une autre formation est plus ancien que la formation qui l'encadre et qui le contient."
+      "chiffre": "I",
+      "titre": "Les principes géométriques de la chronologie relative",
+      "chapeau": "Sans appareil sophistiqué, la simple observation de la disposition des couches et des fractures sur une coupe géologique permet déjà de reconstituer l’ordre des événements.",
+      "schema_ids": [
+        "svt-3e-15-coupe-chrono"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe de superposition",
-          "contenu": "Dans une série sédimentaire non renversée, la couche inférieure est la plus ancienne et la couche supérieure est la plus récente.",
-          "conclusion": "Permet un classement vertical immédiat des strates."
+          "lettre": "A",
+          "titre": "Superposition et continuité latérale",
+          "paragraphes": [
+            "1. **Principe de superposition** : dans une série sédimentaire non bouleversée par la tectonique, toute couche (strate) située **au-dessus** d’une autre est **plus récente** que celle qu’elle recouvre. La strate inférieure est donc la plus ancienne.",
+            "2. **Principe de continuité** : une même couche sédimentaire limitée par un même mur (base) et un même toit (sommet) a le **même âge sur toute son étendue**, même si sa composition varie légèrement d’un point à un autre."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Analyse d'une coupe géologique simple",
-          "contenu": "1. Identifier les strates sédimentaires et appliquer la superposition. 2. Repérer les failles ou les intrusions magmatiques et appliquer le recoupement. 3. Conclure sur la chronologie relative des événements."
+          "lettre": "B",
+          "titre": "Recoupement et inclusion",
+          "paragraphes": [
+            "3. **Principe de recoupement** : tout événement géologique (une **faille**, un **filon magmatique**, un plissement ou une **surface d’érosion**) qui recoupe ou déforme une roche est **plus récent** que les roches qu’il affecte. En revanche, une couche qui recouvre une faille sans être coupée est plus récente que cette faille.",
+            "4. **Principe d’inclusion** : tout morceau de roche (galet, fragment) **inclus** à l’intérieur d’une autre roche est **plus ancien** que la roche qui le contient."
+          ]
         }
       ],
-      "formules": []
-    },
-    {
-      "titre": "2. Fossiles stratigraphiques et grandes ères",
-      "explication_complete": [
-        "L'utilisation des fossiles complète la chronologie relative grâce au principe d'identité paléontologique : deux couches géologiques contenant les mêmes fossiles stratigraphiques ont le même âge, quel que soit leur éloignement géographique ou leur faciès lithologique.",
-        "Un bon fossile stratigraphique doit répondre à des critères précis : il doit avoir évolué rapidement (courte durée d'existence de l'espèce), avoir connu une large répartition géographique et être abondant dans les roches pour être facilement retrouvé.",
-        "À l'inverse, le fossile de faciès renseigne sur les conditions paléoenvironnementales de dépôt (température, salinité, profondeur) mais ne permet pas une datation fine. Par exemple, les huîtres actuelles ou fossiles indiquent un milieu marin peu profond.",
-        "L'histoire de la Terre est découpée en grandes ères géologiques délimitées par des crises biologiques majeures : le Précambrien, le Paléozoïque (ère primaire), le Mésozoïque (ère secondaire) et le Cénozoïque (ères tertiaire et quaternaire)."
-      ],
-      "encadres": [
+      "encadres_svt": [
         {
-          "type": "REGLE",
-          "titre": "Critères du fossile stratigraphique",
-          "contenu": "Évolution rapide + Extension géographique maximale + Abondance = Datation relative précise.",
-          "conclusion": "Indispensable pour la corrélation à grande échelle."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Fossile de faciès versus Fossile stratigraphique",
-          "contenu": "Ne pas confondre un fossile qui indique LE MILIEU de vie (faciès) et un fossile qui indique L'ÂGE de la couche (stratigraphique)."
+          "type": "definition",
+          "titre": "CHRONOLOGIE RELATIVE",
+          "contenu": "Méthode consistant à ordonner des roches et des événements géologiques les uns par rapport aux autres (antérieur, contemporain ou postérieur) sans préciser leur âge en années."
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. La datation absolue (radiochronologie)",
-      "explication_complete": [
-        "La datation relative ne donne qu'un ordre de succession. La datation absolue permet d'attribuer un âge chiffré en années aux roches, généralement fondé sur le phénomène de la radioactivité naturelle.",
-        "Certains éléments chimiques présents à l'état de traces dans les minéraux sont instables : ce sont les radioisotopes (ou isotopes pères). Ils se désintègrent spontanément et à vitesse constante au cours du temps pour donner des isotopes stables (isotopes fils).",
-        "La vitesse de désintégration est caractérisée par la période radioactive (ou demi-vie), notée $T$, qui correspond au temps nécessaire pour que la moitié des noyaux radioactifs d'un échantillon se désintègre.",
-        "Mathématiquement, si $N_0$ est le nombre de noyaux pères à l'origine ($t=0$) et $N(t)$ le nombre de noyaux pères restants à l'instant $t$, la loi de décroissance radioactive s'exprime par la relation : $$N(t) = N_0 e^{-\\lambda t}$$ où $\\lambda$ est la constante radioactive liée à la période par $\\lambda = \\frac{\\ln(2)}{T}$."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Loi de décroissance radioactive",
-          "contenu": "La quantité d'élément radioactif diminue de moitié à chaque période $T$ écoulée.",
-          "conclusion": "Permet de remonter à l'âge $t$ de cristallisation de la roche."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul d'âge par le carbone 14",
-          "contenu": "Un échantillon de bois fossile provenant d'un site archéologique sénégalais contient le quart de sa quantité initiale de carbone 14 (dont la demi-vie est $T = 5730$ ans). Déterminer son âge.",
-          "conclusion": "Le quart correspond à $2$ demi-vies ($1 \\to 1/2 \\to 1/4$). L'âge est donc $t = 2 \\times 5730 = 11460$ ans."
-        }
-      ],
-      "formules": [
-        "N(t) = N_0 e^{-\\lambda t}",
-        "\\lambda = \\frac{\\ln(2)}{T}"
       ]
+    },
+    {
+      "chiffre": "II",
+      "titre": "Fossiles stratigraphiques, fossiles de faciès et grandes ères",
+      "chapeau": "Lorsque deux affleurements sont séparés par des centaines de kilomètres, les fossiles deviennent de précieux repères pour corréler l’âge des couches.",
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Principe d’identité paléontologique : stratigraphique vs faciès",
+          "paragraphes": [
+            "Selon le **principe d’identité paléontologique**, deux couches sédimentaires (même très éloignées) qui renferment les **mêmes fossiles stratigraphiques** ont le **même âge**.",
+            "Un **bon fossile stratigraphique** (ex. : **trilobites** de l’ère primaire, **ammonites** de l’ère secondaire, **nummulites** de l’ère tertiaire) doit réunir trois qualités : une **courte durée d’existence** (évolution rapide), une **grande répartition géographique** et une **forte abondance**.",
+            "À ne pas confondre avec un **fossile de faciès** (ex. : huîtres, coraux), qui a existé pendant très longtemps sans guère changer : il ne permet pas de dater finement une couche, mais il renseigne sur le **milieu de vie ancien** (mer chaude peu profonde, lac, forêt)."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Les grandes ères géologiques et le Sénégal",
+          "paragraphes": [
+            "Les grandes crises biologiques (disparitions massives d’espèces) découpent l’histoire de la Terre en quatre grandes divisions : le **Précambrien** (de $-4{,}55\\text{ Ga}$ à $-541\\text{ Ma}$, apparition de la vie ; c’est l’âge du vieux socle de **Kédougou**), le **Paléozoïque / Ère primaire** ($-541$ à $-252\\text{ Ma}$, trilobites, premiers vertébrés terrestres), le **Mésozoïque / Ère secondaire** ($-252$ à $-66\\text{ Ma}$, ammonites et dinosaures ; dépôt des calcaires profonds du bassin sénégalais et des falaises de **Popenguine** à la fin du Crétacé) et le **Cénozoïque / Ères tertiaire et quaternaire** (de $-66\\text{ Ma}$ à aujourd’hui : mammifères, **phosphates de Taïba/Thiès** à l’Éocène, apparition de l’Homme et **volcanisme des Mamelles** au Quaternaire)."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "FOSSILE STRATIGRAPHIQUE VS FOSSILE DE FACIÈS",
+          "contenu": "**Stratigraphique** = indique l’**ÂGE** (courte durée de vie, grande répartition : ammonites, trilobites, nummulites). **Faciès** = indique le **MILIEU** de dépôt (longue durée de vie : coraux, huîtres)."
+        }
+      ]
+    },
+    {
+      "chiffre": "III",
+      "titre": "La datation absolue : mesurer le temps grâce à la radioactivité",
+      "chapeau": "Pour connaître l’âge exact en années d’une roche ou d’un fossile, les géologues utilisent des « horloges atomiques » naturelles contenues dans les minéraux.",
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Principe de la radiochronologie (période ou demi-vie)",
+          "paragraphes": [
+            "Certains minéraux renferment des éléments chimiques instables appelés **éléments radioactifs (isotopes pères)** qui se désintègrent spontanément, à vitesse constante et indépendante de la température ou de la pression, pour se transformer en **éléments stables (isotopes fils)**.",
+            "On appelle **période radioactive** (ou **demi-vie**, notée **$T$**) le temps nécessaire pour que la **moitié** des atomes radioactifs initialement présents se désintègre : après $1\\,T$, il reste $\\frac{1}{2}$ des atomes pères ; après $2\\,T$, il en reste $\\frac{1}{4}$ ; après $3\\,T$, il en reste $\\frac{1}{8}$. En mesurant aujourd’hui la proportion d’isotopes pères et fils dans un minéral, on calcule son **âge absolu**."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Choisir le bon chronomètre radioactif",
+          "paragraphes": [
+            "Le choix de l’élément radioactif dépend de l’âge estimé de l’échantillon :",
+            "- Le **Carbone 14 ($^{14}\\text{C}$)** a une période courte ($T \\approx 5\\,730\\text{ ans}$) : il sert en archéologie et préhistoire pour dater des restes organiques (os, charbon de bois, coquillages d’amas coquilliers du Saloum) âgés de moins de **50 000 ans**.",
+            "- Le couple **Potassium–Argon ($^{40}\\text{K}/^{40}\\text{Ar}$)** ou **Uranium–Plomb ($^{238}\\text{U}/^{206}\\text{Pb}$)** possède une période très longue (milliards d’années) : il permet de dater les roches volcaniques (comme les basaltes des Mamelles) et les roches très anciennes (socle de Kédougou, âge de la Terre)."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "MÉTHODE BFEM : RÉUSSIR UNE COUPE GÉOLOGIQUE",
+          "contenu": "1) Repérez les couches sédimentaires du bas vers le haut (**superposition**). 2) Vérifiez si un fossile permet de relier deux blocs (**identité paléontologique**). 3) Placez chaque faille, plissement, surface d’érosion ou filon juste **après** la dernière couche qu’il recoupe et **avant** la couche qui le recouvre (**recoupement**)."
+        }
+      ]
+    }
+  ],
+  "conclusion": "En combinant les principes géométriques et paléontologiques de la chronologie relative avec les horloges radioactives de la datation absolue, les géologues reconstituent avec précision les 4,55 milliards d’années de l’histoire de la Terre, des plus vieux socles précambriens jusqu’aux paysages actuels du Sénégal.",
+  "vocabulaire": [
+    {
+      "mot": "Strate",
+      "sens": "Couche de roche sédimentaire déposée à une époque donnée."
+    },
+    {
+      "mot": "Principe de superposition",
+      "sens": "Une strate déposée au-dessus d’une autre est plus récente (en série non renversée)."
+    },
+    {
+      "mot": "Principe de recoupement",
+      "sens": "Toute faille, intrusion ou surface d’érosion est plus récente que les roches qu’elle recoupe."
+    },
+    {
+      "mot": "Fossile stratigraphique",
+      "sens": "Fossile à courte durée d’existence et vaste répartition permettant de dater une couche."
+    },
+    {
+      "mot": "Fossile de faciès",
+      "sens": "Fossile renseignant sur le milieu de dépôt ancien mais peu utile pour une datation précise."
+    },
+    {
+      "mot": "Datation absolue",
+      "sens": "Détermination de l’âge chiffré (en années) d’une roche grâce à la désintégration radioactive."
+    },
+    {
+      "mot": "Période (demi-vie)",
+      "sens": "Durée nécessaire pour que la moitié d’une quantité initiale d’atomes radioactifs se désintègre."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Application des principes de base",
-      "enonce": "Dans une coupe géologique de la région de Thiès, on observe de bas en haut : une strate de grès argileux (Couche A), une strate de calcaire à lumachelles (Couche B), et une coulée basaltique (Couche C). Une faille F verticale décale les couches A et B mais s'arrête sous la couche C. Établissez la chronologie relative de ces formations.",
-      "corrige_etapes": [
-        "Étape 1 : Appliquer le principe de superposition pour ordonner les couches sédimentaires. La couche A est la plus ancienne, suivie de la couche B.",
-        "Étape 2 : Analyser la coulée basaltique (Couche C). Elle recouvre la couche B, elle est donc plus récente que A et B.",
-        "Étape 3 : Analyser la faille F. Elle affecte A et B mais pas C. D'après le principe de recoupement, la faille est postérieure à A et B, mais antérieure à C.",
-        "Étape 4 : Conclure sur l'ordre chronologique complet : Couche A (plus ancienne) $\\to$ Couche B $\\to$ Faille F $\\to$ Coulée C (plus récente)."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma en coupe verticale montrant deux strates horizontales A et B traversées par une faille F, le tout recouvert par une coulée volcanique non faillée C."
+      "niveau": "Application",
+      "titre": "Appliquer superposition et recoupement",
+      "enonce": "Une coupe montre trois couches horizontales superposées de bas en haut : calcaire (1), argile (2) et grès (3). Une faille F décale les couches (1) et (2), mais ne coupe pas la couche (3). Un filon basaltique M traverse les couches (1), (2) et (3).\nClassez les 5 événements (1, 2, 3, F, M) du plus ancien au plus récent en citant les principes utilisés.",
+      "corrige": "Ordre du plus ancien au plus récent : **Couche 1 → Couche 2 → Faille F → Couche 3 → Filon M**.\n- Par **superposition**, 1 est antérieure à 2, et 3 est postérieure à 2.\n- Par **recoupement**, la faille F coupe 1 et 2 (donc plus récente que 2) mais est recouverte par 3 (donc antérieure à 3). Le filon M traverse 1, 2 et 3 : c’est l’événement le plus récent.",
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Reconnaissance de fossiles",
-      "enonce": "Un géologue explore deux affleurements sédimentaires distants de 50 kilomètres au Sénégal. L'affleurement 1 contient des ammonites bien conservées. L'affleurement 2 contient des restes d'huîtres fossiles. Quel est le fossile stratigraphique et quel est le fossile de faciès ? Justifiez.",
-      "corrige_etapes": [
-        "Étape 1 : Définir le rôle de chaque fossile en se basant sur leur taux d'évolution et leur répartition.",
-        "Étape 2 : L'ammonite est un mollusque céphalopode marin ayant connu une évolution rapide et une grande extension géographique au Mésozoïque. C'est un excellent fossile stratigraphique.",
-        "Étape 3 : L'huître est un bivalve inféodé aux milieux marins côtiers peu profonds. Elle témoigne avant tout d'un paléoenvironnement précis. C'est un fossile de faciès.",
-        "Étape 4 : Conclusion : L'ammonite sert à dater la strate, tandis que l'huître renseigne sur la profondeur et la nature du milieu de dépôt."
-      ],
+      "niveau": "Application",
+      "titre": "Reconnaître un bon fossile stratigraphique",
+      "enonce": "On compare deux fossiles :\n- Fossile X : présent uniquement dans une petite vallée, mais existant depuis 200 millions d’années.\n- Fossile Y : retrouvé sur tous les continents, très abondant, ayant existé pendant seulement 3 millions d’années.\nLequel est un bon fossile stratigraphique ? Justifiez.",
+      "corrige": "Le **fossile Y** est un bon fossile stratigraphique car il réunit les trois critères indispensables : **courte durée d’existence** (3 Ma), **vaste répartition géographique** (tous les continents) et **abondance**. Le fossile X est plutôt un fossile de faciès.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Datation absolue par le potassium-argon",
-      "enonce": "Une roche magmatique prélevée dans le socle protérozoïque contient initialement une quantité de potassium 40. Après analyse en laboratoire, le rapport entre le nombre d'atomes d'argon 40 fils et le nombre d'atomes de potassium 40 pères est égal à $1$. Sachant que la période radioactive du potassium 40 est $T = 1,25 \\times 10^9$ ans, calculez l'âge de cette roche.",
-      "corrige_etapes": [
-        "Étape 1 : Exprimer le nombre de noyaux pères $N(t)$ et de noyaux fils $N^*(t)$ formés. La somme $N(t) + N^*(t) = N_0$.",
-        "Étape 2 : Utiliser le rapport donné : $\\frac{N^*(t)}{N(t)} = 1$, ce qui implique que $N^*(t) = N(t)$.",
-        "Étape 3 : En déduire que la quantité restante de pères est $N(t) = \\frac{N_0}{2}$.",
-        "Étape 4 : Conclure que l'échantillon a perdu exactement la moitié de ses noyaux initiaux, ce qui correspond à une durée égale à une demi-vie $T$. L'âge de la roche est donc de $1,25 \\times 10^9$ ans."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Corrélation entre deux affleurements au Sénégal",
+      "enonce": "Un géologue étudie deux falaises distantes de 40 km : la falaise 1 contient une couche d’argile renfermant des nummulites (fossiles stratigraphiques de l’Éocène) ; la falaise 2 contient une couche de calcaire renfermant exactement les mêmes nummulites.\n1. Quel principe permet de comparer l’âge de ces deux couches ?\n2. Ces deux couches ont-elles le même âge malgré leur nature rocheuse différente ? Justifiez.",
+      "corrige": "1. C’est le **principe d’identité paléontologique**.\n2. **Oui**, elles ont le **même âge** (Éocène, ère tertiaire) car elles contiennent le même fossile stratigraphique, même si l’une est argileuse et l’autre calcaire (conditions locales de dépôt légèrement différentes).",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse de chronologie géologique (Sujet type BFEM)",
-      "enonce": "Dans un secteur de la vallée du fleuve Sénégal, une mission géologique relève la succession suivante : un socle granitique ancien recoupé par un dyke de dolérite (D), surmonté en discordance par des sables fluviatiles (S) contenant des dents de mammifères fossiles caractéristiques du Quaternaire ancien. Un palé sol s'est développé au sommet des sables. Ordonnez l'ensemble des événements géologiques du plus ancien au plus récent.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier la formation la plus ancienne. Le socle granitique sert de base à toute la série.",
-        "Étape 2 : Le dyke de dolérite (D) recoupe le socle granitique. Par le principe de recoupement, D est postérieur au socle.",
-        "Étape 3 : Une phase d'érosion crée une surface de discordance qui rabote le socle et le dyke D.",
-        "Étape 4 : Les sables fluviatiles (S) se déposent au-dessus de la discordance. Ils contiennent des fossiles du Quaternaire.",
-        "Étape 5 : Enfin, la pédogenèse forme le palésol au sommet des sables, constituant l'événement le plus récent.",
-        "Étape 6 : Chronologie finale : Socle granitique $\\to$ Dyke de dolérite (D) $\\to$ Érosion et discordance $\n Dépôt des sables (S) $\\to$ Formation du palésol."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Coupe géologique simplifiée montrant un socle granitique traversé par un filon magmatique sombre, surmonté par une couche de sables sédimentaires horizontaux."
+      "niveau": "Approfondissement",
+      "titre": "Calcul simple de datation absolue au Carbone 14",
+      "enonce": "Dans un amas coquillier archéologique du delta du Saloum, on mesure la quantité de Carbone 14 ($^{14}\\text{C}$, période $T = 5\\,730\\text{ ans}$) d’un fragment de charbon de bois : il ne reste plus que $\\frac{1}{4}$ ($25\\,\\%$) de la quantité initiale de $^{14}\\text{C}$.\n1. Combien de périodes radioactives $T$ se sont écoulées ?\n2. Calculez l’âge absolu approximatif de ce charbon de bois.",
+      "corrige": "1. Après $1\\,T$, il reste $\\frac{1}{2}$ ; après $2\\,T$, il reste $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. Il s’est donc écoulé **2 périodes**.\n2. Âge $= 2 \\times 5\\,730 = 11\\,460\\text{ ans}$.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Reconstitution complète d’une coupe géologique",
+      "enonce": "Sur une coupe géologique simplifiée :\n- Trois strates A (bas), B (milieu, contenant des ammonites) et C (haut) ont été plissées ensemble.\n- Une surface d’érosion horizontale E tranche le sommet des plis de A, B et C.\n- Au-dessus de la surface E repose une couche horizontale D contenant des nummulites.\n- Un filon volcanique V recoupe A, B, C, la surface E et la couche D.\n1. Reconstituez l’histoire géologique complète du plus ancien au plus récent en justifiant chaque étape.\n2. À quelle ère géologique correspond le dépôt de la couche B, puis celui de la couche D ?",
+      "corrige": "1. Chronologie relative : (1) Dépôt successif de **A, puis B, puis C** (superposition) ; (2) **Plissement** de A, B et C (recoupement/déformation) ; (3) **Érosion E** qui aplanit les plis (recoupement) ; (4) Dépôt horizontal de **D** au-dessus de E (superposition) ; (5) Mise en place du **filon volcanique V** qui traverse tout (recoupement).\n2. La couche B (ammonites) date de l’**ère secondaire (Mésozoïque)** ; la couche D (nummulites) date de l’**ère tertiaire (Cénozoïque)**.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Choisir la méthode de datation",
+      "enonce": "Un laboratoire reçoit trois échantillons prélevés au Sénégal :\n- Échantillon 1 : un os humain préhistorique estimé à 12 000 ans ;\n- Échantillon 2 : un granite du socle de Kédougou estimé à 2,1 milliards d’années ;\n- Échantillon 3 : une coupe de trois strates sédimentaires sans aucun minéral radioactif datable.\nIndiquez pour chaque échantillon la méthode de datation la plus adaptée (relative ou absolue, et quel élément radioactif si absolue) en justifiant.",
+      "corrige": "- **Échantillon 1 (os, 12 000 ans)** : **datation absolue au Carbone 14** ($T = 5\\,730\\text{ ans}$), adaptée aux restes organiques de moins de 50 000 ans.\n- **Échantillon 2 (granite, 2,1 Ga)** : **datation absolue par Uranium–Plomb ou Potassium–Argon** (période de plusieurs milliards d’années) ; le $^{14}\\text{C}$ est totalement inutilisable car il n’y a plus aucun atome de $^{14}\\text{C}$ après 50 000 ans.\n- **Échantillon 3 (strates sans radio-isotopes)** : **datation relative** (principes de superposition et identité paléontologique grâce aux fossiles stratigraphiques).",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Que stipule le principe de superposition en géologie ?",
+      "question": "Quel est l’âge approximatif de la Terre ?",
       "options": [
-        "La strate supérieure est toujours plus ancienne que la strate inférieure.",
-        "La strate inférieure est toujours plus ancienne que la strate supérieure dans une série non renversée.",
-        "Toutes les couches sédimentaires ont le même âge.",
-        "Les couches plus récentes se trouvent toujours au cœur des plis."
+        "4,55 millions d’années",
+        "4,55 milliards d’années",
+        "100 000 ans",
+        "66 millions d’années"
       ],
       "correctIndex": 1,
-      "explanation": "Le principe de superposition énonce que dans une série sédimentaire non perturbée, les couches du bas sont les plus anciennes et celles du haut les plus récentes."
+      "explanation": "La Terre s’est formée il y a environ 4,55 milliards d’années."
     },
     {
-      "question": "Quel est le critère principal d'un bon fossile stratigraphique ?",
+      "question": "Que stipule le principe de superposition ?",
       "options": [
-        "Une espèce ayant vécu très longtemps sans changer.",
-        "Une espèce rare localisée dans un seul bassin.",
-        "Une espèce ayant connu une évolution rapide et une large répartition géographique.",
-        "Une espèce vivant exclusivement en milieu continental."
+        "La couche la plus haute est la plus ancienne",
+        "Une couche déposée au-dessus d’une autre est plus récente (série non renversée)",
+        "Toutes les couches ont le même âge",
+        "Une faille est toujours plus ancienne que les couches"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sédiments se déposent successivement du bas vers le haut."
+    },
+    {
+      "question": "Quel principe utilise-t-on pour dater une faille qui coupe une strate ?",
+      "options": [
+        "Le principe de recoupement",
+        "Le principe de continuité",
+        "Le principe d’inclusion",
+        "La radiochronologie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toute structure (faille, filon) qui en recoupe une autre lui est postérieure."
+    },
+    {
+      "question": "Selon le principe d’inclusion, un galet de granite pris dans un grès est :",
+      "options": [
+        "Plus jeune que le grès",
+        "Plus ancien que le grès",
+        "De même âge que le grès",
+        "Impossible à dater"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le fragment inclus existait déjà avant la formation de la roche qui l’englobe."
+    },
+    {
+      "question": "Quelles sont les trois qualités d’un bon fossile stratigraphique ?",
+      "options": [
+        "Longue durée de vie, rareté, zone réduite",
+        "Courte durée d’existence, vaste répartition géographique, abondance",
+        "Grande taille, couleur sombre, poids élevé",
+        "Existence actuelle uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une courte durée de vie assure la précision ; une large répartition et l’abondance permettent de corréler des couches éloignées."
+    },
+    {
+      "question": "À quoi sert principalement un fossile de faciès (comme une huître ou un corail) ?",
+      "options": [
+        "À donner un âge absolu en années",
+        "À reconstituer le milieu de vie ancien (paléoenvironnement)",
+        "À mesurer la radioactivité",
+        "À repérer une faille"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les fossiles de faciès renseignent sur les conditions du milieu (profondeur, température, salinité)."
+    },
+    {
+      "question": "De quelle ère géologique les ammonites sont-elles des fossiles stratigraphiques caractéristiques ?",
+      "options": [
+        "Le Précambrien",
+        "Le Paléozoïque (ère primaire)",
+        "Le Mésozoïque (ère secondaire)",
+        "Le Quaternaire"
       ],
       "correctIndex": 2,
-      "explanation": "Un bon fossile stratigraphique caractérise une courte période géologique et se retrouve sur de vastes zones géographiques."
+      "explanation": "Les ammonites sont typiques de l’ère secondaire (Mésozoïque) et disparaissent à $-66\\text{ Ma}$."
     },
     {
-      "question": "Que permet d'obtenir la datation absolue ?",
+      "question": "De quelle ère géologique les trilobites sont-ils caractéristiques ?",
       "options": [
-        "Un ordre chronologique relatif entre deux couches.",
-        "Un âge chiffré en années fondé sur la radioactivité.",
-        "La température exacte de l'eau de mer ancienne.",
-        "La profondeur de dépôt des sédiments."
+        "Le Paléozoïque (ère primaire)",
+        "Le Mésozoïque",
+        "Le Cénozoïque",
+        "L’époque actuelle"
       ],
-      "correctIndex": 1,
-      "explanation": "La datation absolue utilise la désintégration radioactive pour attribuer un âge numérique aux roches."
+      "correctIndex": 0,
+      "explanation": "Les trilobites ont vécu durant tout le Paléozoïque (ère primaire)."
     },
     {
-      "question": "Qu'est-ce qu'une demi-vie radioactive (ou période) ?",
+      "question": "Sur quel phénomène physique repose la datation absolue ?",
       "options": [
-        "Le temps nécessaire pour que la totalité d'un isotope disparaisse.",
-        "Le temps nécessaire pour que la moitié des noyaux radioactifs se désintègre.",
-        "L'âge total de la Terre.",
-        "La durée de formation d'une strate sédimentaire."
+        "L’érosion éolienne",
+        "La désintégration radioactive naturelle",
+        "La dilatation thermique",
+        "Les marées"
       ],
       "correctIndex": 1,
-      "explanation": "La demi-vie est la durée au bout de laquelle le nombre de noyaux radioactifs pères est réduit de moitié."
+      "explanation": "La radioactivité se déroule à un rythme constant indépendant des conditions extérieures."
     },
     {
-      "question": "Si une faille recoupe trois couches sédimentaires empilées, quel est son âge relatif par rapport à ces couches ?",
+      "question": "Qu’est-ce que la période radioactive (demi-vie) d’un isotope ?",
       "options": [
-        "Elle est plus ancienne que toutes les couches.",
-        "Elle est plus récente que toutes les couches qu'elle recoupe.",
-        "Elle a exactement le même âge que la couche du milieu.",
-        "Elle est indépendante des couches."
+        "Le temps nécessaire pour que tous les atomes disparaissent",
+        "Le temps nécessaire pour que la moitié des atomes radioactifs initiaux se désintègre",
+        "La durée d’une ère géologique",
+        "Le temps de refroidissement d’un volcan"
       ],
       "correctIndex": 1,
-      "explanation": "D'après le principe de recoupement, une structure géologique (faille, intrusion) est toujours plus récente que les formations qu'elle affecte."
+      "explanation": "Au bout d’une période T, 50 % des isotopes pères se sont transformés en isotopes fils."
     },
     {
-      "question": "Que renseigne un fossile de faciès ?",
+      "question": "Après 3 périodes radioactives, quelle fraction d’atomes pères reste-t-il ?",
       "options": [
-        "L'âge précis de la roche en millions d'années.",
-        "Les conditions du milieu de dépôt (température, profondeur, salinité).",
-        "La vitesse de sédimentation.",
-        "L'intensité du champ magnétique terrestre."
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/8"
       ],
-      "correctIndex": 1,
-      "explanation": "Le fossile de faciès est un indicateur paléoécologique du milieu de vie et de dépôt."
+      "correctIndex": 3,
+      "explanation": "Après 1 T : 1/2 ; après 2 T : 1/4 ; après 3 T : 1/8."
+    },
+    {
+      "question": "Pourquoi ne peut-on pas utiliser le Carbone 14 pour dater le socle de Kédougou (2 milliards d’années) ?",
+      "options": [
+        "Parce que la période du Carbone 14 (5 730 ans) est beaucoup trop courte (limite ~50 000 ans)",
+        "Parce que le Carbone 14 ne fonctionne qu’en Europe",
+        "Parce que le socle de Kédougou est trop jeune",
+        "Parce que le Carbone 14 ne se désintègre pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au-delà de 50 000 ans, il ne reste pratiquement plus de Carbone 14 mesurable ; on utilise Uranium–Plomb ou Potassium–Argon."
     }
   ],
   "fiche_memo": [
-    "La chronologie relative classe les événements géologiques les uns par rapport aux autres sans donner d'âge chiffré.",
-    "Le principe de superposition : la strate supérieure est la plus récente (série non renversée).",
-    "Le principe de recoupement : une structure qui en recoupe une autre est plus récente.",
-    "Le fossile stratigraphique permet la datation relative et la corrélation des strates à grande échelle.",
-    "Le fossile de faciès renseigne sur les caractéristiques du milieu de sédimentation ancien.",
-    "La datation absolue utilise la désintégration radioactive des isotopes pères en isotopes fils pour dater les roches en années.",
-    "La demi-vie (T) est le temps au bout duquel la moitié des noyaux radioactifs d'un échantillon s'est désintégrée."
+    "Datation **relative** = classe les événements du plus ancien au plus récent ; datation **absolue** = donne un âge chiffré en années.",
+    "4 principes géométriques : **superposition** (bas = ancien), **continuité**, **recoupement** (faille/filon = plus récent que ce qu’il coupe) et **inclusion** (fragment inclus = plus ancien).",
+    "Identité paléontologique : même **fossile stratigraphique** (courte durée, vaste répartition, abondance) = même âge. Le **fossile de faciès** indique le milieu.",
+    "Grandes ères : **Précambrien** (socle de Kédougou) → **Paléozoïque** (trilobites) → **Mésozoïque** (ammonites, dinosaures) → **Cénozoïque** (mammifères, phosphates de Thiès, Mamelles).",
+    "Datation absolue : désintégration radioactive caractérisée par la **période $T$** ($^{14}\\text{C}$ pour $< 50\\,000\\text{ ans}$ ; $\\text{U/Pb}$ ou $\\text{K/Ar}$ pour les roches de millions/milliards d’années)."
   ],
   "lexique": [
     {
-      "terme": "Chronologie relative",
-      "definition": "Méthode permettant d'établir l'ordre chronologique des événements géologiques les uns par rapport aux autres."
+      "terme": "Discordance",
+      "definition": "Surface d’érosion séparant des couches anciennes déformées de couches plus récentes horizontales."
     },
     {
-      "terme": "Strate",
-      "definition": "Couche de roche sédimentaire caractérisée par une lithologie homogène et limitée par des surfaces de stratification."
+      "terme": "Radiochronologie",
+      "definition": "Ensemble des techniques de datation absolue fondées sur la radioactivité naturelle."
     },
     {
-      "terme": "Fossile stratigraphique",
-      "definition": "Fossile d'une espèce à évolution rapide et large extension géographique, utilisé pour dater une couche géologique."
+      "terme": "Isotope père / fils",
+      "definition": "Élément radioactif instable (père) qui se désintègre en élément stable (fils)."
     },
     {
-      "terme": "Fossile de faciès",
-      "definition": "Fossile caractéristique d'un milieu écologique particulier, permettant de reconstituer les paysages anciens."
+      "terme": "Crise biologique",
+      "definition": "Disparition massive et rapide de nombreuses espèces délimitant deux ères géologiques."
     },
     {
-      "terme": "Datation absolue",
-      "definition": "Méthode géochronologique permettant d'attribuer un âge chiffré en années à une roche ou à un événement."
+      "terme": "Paléoenvironnement",
+      "definition": "Milieu de vie ancien (climat, profondeur marine...) reconstitué grâce aux roches et fossiles de faciès."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Superposition",
+      "front": "Que dit le principe de superposition ?",
+      "back": "Dans une série sédimentaire non renversée, toute couche située au-dessus d’une autre est plus récente."
     },
     {
-      "terme": "Radioactivité",
-      "definition": "Désintégration spontanée de noyaux atomiques instables en d'autres noyaux stables avec émission de rayonnements."
+      "tag": "Recoupement",
+      "front": "Comment dater une faille ou un filon par rapport aux couches traversées ?",
+      "back": "La faille ou le filon est toujours plus récent que toutes les couches qu’il recoupe, et plus ancien que la couche qui le recouvre."
     },
     {
-      "terme": "Demi-vie",
-      "definition": "Temps nécessaire pour que la moitié des noyaux d'un isotope radioactif initial se désintègre."
+      "tag": "Fossiles",
+      "front": "Différence entre fossile stratigraphique et fossile de faciès ?",
+      "back": "Le fossile stratigraphique date la couche (courte durée, vaste répartition) ; le fossile de faciès indique le milieu de dépôt."
+    },
+    {
+      "tag": "Ères",
+      "front": "Citez les 4 grandes divisions de l’histoire de la Terre dans l’ordre.",
+      "back": "Précambrien → Paléozoïque (Primaire) → Mésozoïque (Secondaire) → Cénozoïque (Tertiaire et Quaternaire)."
+    },
+    {
+      "tag": "Absolue",
+      "front": "Qu’est-ce que la période (demi-vie) d’un élément radioactif ?",
+      "back": "Le temps nécessaire pour que la moitié des noyaux radioactifs initialement présents se désintègre."
+    },
+    {
+      "tag": "Carbone 14",
+      "front": "Pour quel type d’échantillons utilise-t-on le Carbone 14 ?",
+      "back": "Pour les restes organiques (os, bois, coquillages) âgés de moins de 50 000 ans (période T = 5 730 ans)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 6 : Thème VI — La chronologie",
-  "resume_court": "Ce chapitre aborde les méthodes de datation en géologie, distinguant la chronologie relative (principes de superposition, continuité, recoupement et fossiles stratigraphiques) de la datation absolue basée sur la radiochronologie."
+  }
 }

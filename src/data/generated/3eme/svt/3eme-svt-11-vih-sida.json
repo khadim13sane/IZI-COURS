@@ -1,259 +1,472 @@
 {
   "id": "3eme-svt-11-vih-sida",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
   "numero_chapitre": 11,
   "titre_chapitre": "Dysfonctionnement du système immunitaire : cas de l’infection au VIH/sida",
+  "resume_court": "Mode d’action du VIH sur les lymphocytes T4 (chefs d’orchestre de l’immunité), évolution en trois phases (primo-infection, phase asymptomatique de séropositivité, stade sida déclaré et maladies opportunistes), voies de transmission, prévention, dépistage volontaire au Sénégal (CNLS) et traitements antirétroviraux (ARV).",
+  "accroche": "Habituellement, notre système immunitaire élimine les microbes qui pénètrent dans l’organisme. Pourtant, un virus particulier — le VIH — réussit à paralyser nos défenses en attaquant directement leurs propres « chefs d’orchestre » : les lymphocytes T4.",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Expliquer pourquoi le VIH affaiblit tout le système immunitaire en ciblant la destruction des lymphocytes T4.",
-    "Distinguer la séropositivité asymptomatique et le stade sida déclaré marqué par l'apparition de maladies opportunistes.",
-    "Connaître les voies de transmission, les gestes sans risque et les moyens de prévention efficaces.",
-    "Comprendre l'importance du dépistage précoce et de l'accès universel aux traitements antirétroviraux (ARV)."
+    "Expliquer pourquoi la destruction des lymphocytes T4 par le VIH entraîne un effondrement de l’ensemble du système immunitaire.",
+    "Décrire et interpréter les courbes d’évolution de la charge virale et du taux de lymphocytes T4 au cours des trois phases de l’infection.",
+    "Distinguer clairement la séropositivité (phase asymptomatique) du stade sida déclaré caractérisé par les maladies opportunistes.",
+    "Identifier les trois voies de transmission du VIH, les gestes sans risque, les moyens de prévention ainsi que le rôle du dépistage et des traitements antirétroviraux (ARV)."
   ],
   "prerequis": [
-    "Notions de base sur le système immunitaire (reconnaissance du soi et du non-soi, acteurs de l'immunité).",
-    "Rôle des globules blancs, en particulier des lymphocytes et de la phagocytose.",
-    "Notion d'agent pathogène (bactéries, virus)."
+    "Organisation générale du système immunitaire : reconnaissance du soi et du non-soi, globules blancs (phagocytes et lymphocytes B et T).",
+    "Notion d’antigène, d’anticorps et de réponse immunitaire spécifique (Ch. 9 et 10).",
+    "Différence entre une bactérie et un virus (parasite intracellulaire obligatoire)."
+  ],
+  "introduction": [
+    "Le **système immunitaire** protège normalement notre organisme contre les bactéries, les champignons et les virus grâce à une coopération étroite entre les phagocytes, les **lymphocytes B** (producteurs d’anticorps) et les **lymphocytes T**. Cependant, ce système peut lui-même subir un grave dysfonctionnement : c’est le cas lors d’une infection par le **VIH** (*Virus de l’Immunodéficience Humaine*), responsable du **sida** (*Syndrome d’ImmunoDéficience Acquise*).",
+    "Contrairement à d’autres virus qui ciblent les voies respiratoires ou le foie, le VIH s’attaque spécifiquement aux **lymphocytes T4 (LT4)**, véritables pivots de la réponse immunitaire. Au Sénégal, grâce à la mobilisation du **CNLS** (*Conseil National de Lutte contre le Sida*), au dépistage gratuit et à l’accès aux **antirétroviraux (ARV)**, la prévalence est maintenue parmi les plus faibles d’Afrique subsaharienne, mais la vigilance et l’information des jeunes restent essentielles."
+  ],
+  "problematique": "Comment le VIH parvient-il à paralyser l’ensemble des défenses immunitaires de l’organisme, quelles sont les étapes de l’évolution de l’infection et comment s’en protéger efficacement ?",
+  "schemas": [
+    {
+      "id": "svt-3e-11-courbes-vih",
+      "titre": "Évolution de la charge virale VIH et du taux de lymphocytes T4 au cours des trois phases",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes d'évolution de la charge virale VIH et des lymphocytes T4 au cours des 3 phases\">\n  <defs>\n    <marker id=\"arr11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"320\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Évolution naturelle de l’infection au VIH (sans traitement ARV)</text>\n\n  <!-- Zones des 3 phases -->\n  <rect x=\"76\" y=\"38\" width=\"112\" height=\"222\" fill=\"#eff6ff\"/>\n  <rect x=\"188\" y=\"38\" width=\"320\" height=\"222\" fill=\"#f0fdf4\"/>\n  <rect x=\"508\" y=\"38\" width=\"186\" height=\"222\" fill=\"#fef2f2\"/>\n\n  <!-- Separateurs de phases -->\n  <line x1=\"188\" y1=\"38\" x2=\"188\" y2=\"260\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"508\" y1=\"38\" x2=\"508\" y2=\"260\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Titres des 3 phases -->\n  <text x=\"132\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">Primo-infection</text>\n  <text x=\"132\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(quelques semaines)</text>\n\n  <text x=\"348\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Phase asymptomatique (séropositivité)</text>\n  <text x=\"348\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(plusieurs années : 5 à 10 ans)</text>\n\n  <text x=\"601\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b91c1c\">Stade sida déclaré</text>\n  <text x=\"601\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(maladies opportunistes)</text>\n\n  <!-- Seuil critique 200 LT4 -->\n  <line x1=\"76\" y1=\"216\" x2=\"694\" y2=\"216\" stroke=\"#b91c1c\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"82\" y=\"211\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">Seuil critique : 200 LT4 / mm³</text>\n\n  <!-- Axes -->\n  <line x1=\"76\" y1=\"260\" x2=\"704\" y2=\"260\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n  <line x1=\"76\" y1=\"260\" x2=\"76\" y2=\"38\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n  <line x1=\"694\" y1=\"260\" x2=\"694\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n\n  <!-- Graduations gauche LT4 -->\n  <text x=\"68\" y=\"96\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1d4ed8\">1000</text>\n  <text x=\"68\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1d4ed8\">500</text>\n  <text x=\"68\" y=\"219\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#b91c1c\">200</text>\n  <text x=\"68\" y=\"262\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1e3a5f\">0</text>\n  <text x=\"20\" y=\"152\" text-anchor=\"middle\" transform=\"rotate(-90 20 152)\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Lymphocytes T4 (/mm³)</text>\n\n  <!-- Etiquette droite Charge virale -->\n  <text x=\"738\" y=\"152\" text-anchor=\"middle\" transform=\"rotate(90 738 152)\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Charge virale (VIH)</text>\n  <text x=\"385\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a5f\">Temps écoulé après la contamination</text>\n\n  <!-- Courbe LT4 (bleue) -->\n  <path d=\"M 78 96 Q 112 102 132 152 Q 158 170 188 128 C 275 138 415 170 508 216 C 560 236 625 250 682 256\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/>\n\n  <!-- Courbe Charge virale (rouge) -->\n  <path d=\"M 78 256 Q 112 240 134 92 Q 156 175 188 228 C 280 232 410 226 508 192 C 565 162 622 108 682 82\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n\n  <!-- Courbe Anticorps anti-VIH (verte en pointilles) -->\n  <path d=\"M 105 258 Q 145 235 188 168 C 290 154 420 154 508 166 C 575 176 635 208 682 232\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/>\n\n  <!-- Pastilles numerotees -->\n  <circle cx=\"134\" cy=\"92\" r=\"10\" fill=\"#dc2626\"/><text x=\"134\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"176\" cy=\"176\" r=\"10\" fill=\"#0f766e\"/><text x=\"176\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"320\" cy=\"148\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"320\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"355\" cy=\"228\" r=\"10\" fill=\"#dc2626\"/><text x=\"355\" y=\"232\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"508\" cy=\"216\" r=\"10\" fill=\"#b91c1c\"/><text x=\"508\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <circle cx=\"630\" cy=\"106\" r=\"10\" fill=\"#dc2626\"/><text x=\"630\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n\n  <!-- Annotations masquables -->\n  <text x=\"150\" y=\"92\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">Pic viral</text>\n  <text x=\"200\" y=\"180\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0f766e\">Anticorps anti-VIH</text>\n  <text x=\"336\" y=\"144\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1d4ed8\">Baisse lente des LT4</text>\n  <text x=\"615\" y=\"138\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">Effondrement des LT4</text>\n  <text x=\"615\" y=\"150\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">&amp; explosion virale</text>\n\n  <text x=\"380\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">En l’absence d’ARV, la chute des LT4 sous 200/mm³ ouvre la porte aux maladies opportunistes.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pic initial de charge virale lors de la primo-infection (multiplication intense du VIH)"
+        },
+        {
+          "num": 2,
+          "label": "Apparition des anticorps anti-VIH (séroconversion) qui freinent temporairement le virus"
+        },
+        {
+          "num": 3,
+          "label": "Diminution lente mais continue du taux de lymphocytes T4 durant la phase asymptomatique"
+        },
+        {
+          "num": 4,
+          "label": "Charge virale maintenue à un niveau bas mais persistant (personne séropositive contagieuse)"
+        },
+        {
+          "num": 5,
+          "label": "Passage sous le seuil critique de 200 LT4/mm³ marquant l’entrée dans le stade sida déclaré"
+        },
+        {
+          "num": 6,
+          "label": "Explosion de la charge virale accompagnée de l’effondrement immunitaire et des maladies opportunistes"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle catégorie de cellules immunitaires est la cible privilégiée du VIH ?",
+      "options": [
+        "Les globules rouges (hématies)",
+        "Les lymphocytes T4 (LT4)",
+        "Les plaquettes sanguines",
+        "Les cellules musculaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH infecte et détruit spécifiquement les lymphocytes T4, qui portent le récepteur membranaire CD4."
+    },
+    {
+      "question": "Que signifie être « séropositif au VIH » ?",
+      "options": [
+        "Être automatiquement au stade terminal du sida",
+        "Être définitivement guéri de l’infection",
+        "Posséder des anticorps anti-VIH dans son sang, signe de la présence du virus",
+        "Avoir un groupe sanguin Rhésus positif"
+      ],
+      "correctIndex": 2,
+      "explanation": "La séropositivité signifie que le test a détecté des anticorps dirigés contre le VIH : la personne est infectée par le virus mais peut ne présenter aucun symptôme pendant des années."
+    },
+    {
+      "question": "Lequel de ces gestes ne présente AUCUN risque de transmission du VIH ?",
+      "options": [
+        "Un rapport sexuel non protégé",
+        "Le partage d’une seringue souillée de sang",
+        "Partager un repas, serrer la main ou se faire piquer par un moustique",
+        "Une transfusion de sang non contrôlé"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le VIH ne se transmet ni par la vie quotidienne (repas, poignée de main, toilettes) ni par les piqûres de moustiques."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le mode d'action du VIH et sa cible privilégiée : les lymphocytes T4",
-      "explication_complete": [
-        "Le Virus de l'Immunodéficience Humaine (VIH) est un rétrovirus particulièrement redoutable qui infecte l'organisme humain. Contrairement à de nombreux autres agents pathogènes qui ciblent divers organes, le VIH présente un tropisme exclusif et destructeur pour les cellules porteuses de la molécule de surface appelée CD4. Parmi ces cellules, les lymphocytes T4 (LT4) constituent la cible principale et indispensable du système immunitaire adaptatif.",
-        "Le cycle viral débute par la fixation de la glycoprotéine de l'enveloppe du VIH (la gp120) aux récepteurs CD4 situés à la surface du lymphocyte T4, ainsi qu'à des corécepteurs membranaires. Une fois la fixation réalisée, la membrane du virus fusionne avec celle de la cellule hôte, permettant ainsi l'injection du matériel génétique viral (l'ARN viral) et des enzymes nécessaires à sa réplication, notamment la transcriptase inverse.",
-        "La transcriptase inverse est une enzyme clé qui permet de transcrire l'ARN viral en ADN proviral. Cet ADN viral nouvellement synthétisé pénètre ensuite dans le noyau de la cellule infectée et s'intègre à l'ADN chromosomique du lymphocyte T4 grâce à une autre enzyme virale, l'intégrase. À partir de ce moment, le lymphocyte T4 détourne sa propre machinerie cellulaire pour produire de nouvelles copies du virus.",
-        "La production massive de nouveaux virions conduit inévitablement à la destruction progressive des lymphocytes T4. Cette destruction s'effectue selon plusieurs mécanismes : la lyse cellulaire directe liée au bourgeonnement viral intense, l'apoptose (mort cellulaire programmée) induite par la présence de protéines virales, et l'action cytotoxique des lymphocytes T huit (LT8) qui détruisent leurs propres cellules infectées. La chute du taux de lymphocytes T4 dans le sang marque le début d'un effondrement généralisé des défenses immunitaires, puisque les LT4 jouent le rôle de chefs d'orchestre coordonnant l'ensemble de la réponse immunitaire à médiation humorale et cellulaire."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Le VIH et sa cible privilégiée : les lymphocytes T4",
+      "chapeau": "Pour comprendre la gravité de l’infection au VIH, il faut observer comment ce virus détourne et détruit les cellules qui coordonnent toute la défense de l’organisme.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Spécificité de la cible immunitaire",
-          "contenu": "Le VIH détruit spécifiquement les lymphocytes T4 (LT4). Or, les LT4 coordonnent la production d'anticorps par les lymphocytes B et l'activation des lymphocytes T cytotoxiques. Leur destruction paralyse donc l'ensemble du système immunitaire adaptatif."
+          "lettre": "A",
+          "titre": "Un virus qui paralyse le chef d’orchestre de l’immunité",
+          "paragraphes": [
+            "Le **VIH** (*Virus de l’Immunodéficience Humaine*) est un **rétrovirus** microscopique qui ne peut pas se multiplier seul : il doit obligatoirement pénétrer à l’intérieur d’une cellule vivante hôte. Il reconnaît spécifiquement une protéine appelée **CD4**, présente à la surface des **lymphocytes T4 (LT4)**.",
+            "Une fois entré dans le lymphocyte T4, le VIH détourne la machinerie de la cellule pour fabriquer des milliers de nouveaux virus. En sortant par bourgeonnement, ces nouveaux virions provoquent la **destruction progressive des LT4**."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Une confusion fréquente",
-          "contenu": "Il ne faut pas confondre le VIH et le sida. Le VIH désigne le virus responsable de l'infection, tandis que le sida (Syndrome d'ImmunoDéficience Acquise) correspond au stade terminal et critique de la maladie, caractérisé par l'effondrement des défenses immunitaires."
+          "lettre": "B",
+          "titre": "Pourquoi la perte des LT4 effondre-t-elle toute l’immunité ?",
+          "paragraphes": [
+            "Les **lymphocytes T4** sont les véritables **chefs d’orchestre** de la réponse immunitaire spécifique : ce sont eux qui, en sécrétant des messagers chimiques (interleukines), activent les **lymphocytes B** (pour produire des anticorps) et les **lymphocytes T tueurs / cytotoxiques** (pour détruire les cellules infectées).",
+            "Lorsque le nombre de LT4 s’effondre, ni la réponse humorale (anticorps) ni la réponse cellulaire ne peuvent fonctionner efficacement. L’organisme se retrouve alors sans défense face à des microbes habituellement inoffensifs."
+          ]
         }
       ],
-      "formules": [
-        "\\text{ARN viral} \\xrightarrow{\\text{Transcriptase inverse}} \\text{ADN proviral}",
-        "\\text{Chute des LT4} \\implies \\text{Effondrement immunitaire}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "IMMUNODÉFICIENCE ACQUISE",
+          "contenu": "Affaiblissement profond du système immunitaire qui n’est pas présent à la naissance (il est « acquis » après contamination par le VIH), rendant l’organisme incapable de lutter contre les infections courantes."
+        }
       ]
     },
     {
-      "titre": "2. Évolution de l'infection : de la primo-infection au stade sida",
-      "explication_complete": [
-        "L'évolution naturelle de l'infection par le VIH chez une personne non traitée se déroule en trois grandes phases chronologiques bien distinctes : la primo-infection, la phase asymptomatique (ou de séropositivité) et le stade sida déclaré.",
-        "La primo-infection survient quelques semaines après la contamination. Elle correspond à la multiplication rapide du virus dans l'organisme. Sur le plan biologique, on observe une charge virale extrêmement élevée associée à une baisse transitoire du taux de lymphocytes T4. Cliniquement, cette phase peut passer inaperçue ou se manifester par des symptômes grippaux bénins (fièvre, fatigue, adénopathies, éruptions cutanées). C'est durant cette période que l'organisme produit des anticorps spécifiques dirigés contre les antigènes du VIH : c'est la séroconversion.",
-        "La phase asymptomatique, ou phase de séropositivité, succède à la primo-infection. Elle peut durer de nombreuses années (souvent entre 5 et 10 ans, voire plus). Durant cette longue période, la personne contaminée ne présente aucun symptôme apparent, ce qui favorise la transmission involontaire du virus. Biologiquement, le système immunitaire maintient une lutte acharnée : la charge virale diminue pour se stabiliser à un niveau bas, tandis que le taux de lymphocytes T4 décroît lentement mais régulièrement.",
-        "Le stade sida (Syndrome d'ImmunoDéficience Acquise) constitue l'étape finale de l'infection non traitée. Le taux de lymphocytes T4 s'effondre en dessous du seuil critique de $200\\text{ cellules/}\\mu\\text{L}$ de sang. Le système immunitaire ne peut plus assurer son rôle de protection. L'organisme devient alors la proie de maladies opportunistes, c'est-à-dire des infections bénignes chez un individu sain (candidose buccale, pneumocystis, tuberculose, toxoplasmose cérébrale) ou des cancers rares (sarcome de Kaposi) qui deviennent mortels en l'absence de soins adaptés."
+      "chiffre": "II",
+      "titre": "Les trois phases de l’évolution de l’infection au VIH",
+      "chapeau": "En l’absence de traitement antirétroviral, l’infection par le VIH évolue silencieusement pendant plusieurs années selon trois étapes bien caractérisées par la charge virale et le taux de LT4.",
+      "schema_ids": [
+        "svt-3e-11-courbes-vih"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Interprétation d'un profil sérologique et immunologique",
-          "contenu": "Pour suivre l'évolution de la maladie, les médecins mesurent deux paramètres fondamentaux :\n1. La charge virale : quantité de copies d'ARN viral par millilitre de sang.\n2. Le taux de lymphocytes T4 : nombre de cellules immunitaires par microlitre de sang.\nUne augmentation de la charge virale associée à une chute des LT4 indique une aggravation de l'infection."
+          "lettre": "A",
+          "titre": "Primo-infection et longue phase asymptomatique (séropositivité)",
+          "paragraphes": [
+            "1. **La primo-infection (quelques semaines)** : juste après la contamination, le VIH se multiplie très vite (**pic de charge virale**) et détruit une première vague de LT4. La personne peut ressentir une fièvre passagère ressemblant à un paludisme ou une grippe, ou aucun symptôme. Au bout de 3 à 6 semaines, l’organisme fabrique des **anticorps anti-VIH** : c’est la **séroconversion** (le test de dépistage devient positif).",
+            "2. **La phase asymptomatique (5 à 10 ans en moyenne)** : grâce aux anticorps et aux défenses restantes, la charge virale redescend à un niveau bas mais le virus continue de se multiplier lentement dans les ganglions. La personne est **séropositive** : elle paraît en parfaite santé, mais **elle peut transmettre le virus** si elle ne suit pas de traitement."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse de cas clinique à l'hôpital de Dakar",
-          "contenu": "Un patient présente une charge virale très faible, un taux de LT4 à $700\\text{/}\\mu\\text{L}$ et aucun symptôme clinique depuis 4 ans. \nAnalyse : Ce patient se trouve en phase asymptomatique de séropositivité. Il est porteur du virus mais ne manifeste aucun signe de la maladie, bien qu'il puisse transmettre le VIH.",
-          "conclusion": "La séropositivité n'est pas le sida."
+          "lettre": "B",
+          "titre": "Le stade sida déclaré et les maladies opportunistes",
+          "paragraphes": [
+            "3. **Le stade sida déclaré** : au bout de plusieurs années sans traitement, le taux de lymphocytes T4 chute sous le seuil critique de **$200\\text{ LT4/mm}^3$** de sang (contre $800$ à $1200/\\text{mm}^3$ chez une personne saine). Parallèlement, la charge virale explose.",
+            "Le système immunitaire étant effondré, des **maladies opportunistes** profitent de cette faiblesse pour se développer : tuberculose pulmonaire, pneumocystose, candidoses buccales, diarrhées chroniques, zona étendu ou sarcome de Kaposi. Ce sont ces maladies opportunistes qui menacent la vie du malade en l’absence de soins."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Stade Sida} \\iff [\\text{LT4}] < 200\\text{/}\\mu\\text{L}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "NE PAS CONFONDRE VIH, SÉROPOSITIVITÉ ET SIDA",
+          "contenu": "Le **VIH** est le virus. Une personne **séropositive** porte le virus dans son organisme mais n’est pas forcément malade. Le **sida** est uniquement le stade avancé et grave de l’infection non traitée, marqué par les maladies opportunistes."
+        }
       ]
     },
     {
-      "titre": "3. Modes de transmission, prévention et prise en charge médicale",
-      "explication_complete": [
-        "La transmission du VIH s'effectue exclusivement par le biais de certains fluides corporels contaminés : le sang, le sperme, les sécrétions vaginales et le lait maternel. Au Sénégal, comme dans le reste du monde, les trois principales voies de transmission sont la voie sexuelle (rapports sexuels non protégés avec un partenaire séropositif), la voie sanguine (transfusion de produits sanguins non contrôlés, partage de seringues ou d'objets tranchants souillés) et la voie de la transmission Mère-Enfant (durant la grossesse, l'accouchement ou l'allaitement maternel).",
-        "Il est scientifiquement capital de rappeler les gestes sans aucun risque de transmission : le contact cutané, les poignées de main, les embrassades, le partage de repas, de vaisselle, de vêtements, ainsi que les piqûres d'insectes (comme les moustiques). Le virus ne survit pas longtemps hors du corps humain et ne se transmet pas par l'eau ou l'air.",
-        "La prévention repose sur une stratégie combinée et rigoureuse : l'utilisation systématique et correcte du préservatif masculin ou féminin lors de tout rapport sexuel, le dépistage volontaire et régulier pour connaître son statut sérologique, le respect des règles d'asepsie dans les structures de santé (stérilisation du matériel, tests systématiques des dons de sang), et l'accès aux traitements antirétroviraux (ARV) pour les femmes enceintes séropositives afin d'interrompre la transmission mère-enfant.",
-        "Les traitements antirétroviraux (ARV) constituent une révolution médicale majeure. Bien qu'ils ne permettent pas d'éliminer totalement le virus niché dans les réservoirs profonds de l'organisme, les ARV bloquent la réplication virale à différentes étapes du cycle du VIH (inhibition de la transcriptase inverse, de la protéase ou de l'intégrase). Grâce à une trithérapie bien suivie, la charge virale sanguine peut devenir indétectable. Une charge virale indétectable signifie qu'elle est si basse qu'elle ne peut plus être transmise sexuellement (concept TasP : Treatment as Prevention). Cela permet aux personnes vivant avec le VIH (PVVIH) de mener une vie longue, stable et productive."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Transmission, prévention, dépistage et traitements au Sénégal",
+      "chapeau": "Connaître exactement comment le VIH se transmet — et comment il ne se transmet pas — permet à la fois de se protéger efficacement et de lutter contre la stigmatisation.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Voies de transmission exclusives",
-          "contenu": "Le VIH ne se transmet que par le sang, le sperme, les sécrétions vaginales et le lait maternel. Les autres fluides (salive, sueur, larmes) ne transmettent pas le virus."
+          "lettre": "A",
+          "titre": "Les trois voies de transmission et les gestes sans risque",
+          "paragraphes": [
+            "Le VIH est présent en quantité suffisante pour contaminer uniquement dans quatre liquides biologiques : le **sang**, le **sperme**, les **sécrétions vaginales** et le **lait maternel**. Il existe donc **trois voies de transmission** : (1) la **voie sexuelle** (rapports sexuels non protégés), (2) la **voie sanguine** (transfusion de sang non testé, partage de seringues, lames de rasoir ou objets tranchants souillés), (3) la **transmission mère-enfant** (grossesse, accouchement ou allaitement sans suivi médical).",
+            "En revanche, le VIH **ne se transmet jamais** par les gestes de la vie courante : poignée de main, embrassade, partage d’un plat de thiéboudienne ou d’un verre, toux, sueur, toilettes communes ou piqûres de moustiques."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Stigmatisation et discrimination",
-          "contenu": "La lutte contre le VIH/sida ne se limite pas à la médecine. Elle exige également un combat acharné contre la stigmatisation et la discrimination envers les personnes séropositives, afin de garantir leur intégration sociale, professionnelle et leur accès aux soins sans crainte."
+          "lettre": "B",
+          "titre": "Prévention, dépistage volontaire (CNLS) et antirétroviraux (ARV)",
+          "paragraphes": [
+            "La prévention repose sur l’**abstinence**, la **fidélité mutuelle** après dépistage, l’utilisation systématique et correcte du **préservatif** (masculin ou féminin), l’usage de matériel médical ou tranchant à usage unique/stérilisé et le contrôle systématique des dons de sang (CNTS à Dakar).",
+            "Au Sénégal, le **dépistage** est **anonyme, volontaire et gratuit** dans les structures de santé publiques et les centres soutenus par le **CNLS**. En cas de résultat positif, la mise sous **traitement antirétroviral (ARV)** — également gratuit au Sénégal — bloque la multiplication du VIH : la charge virale devient **indétectable**, les LT4 remontent, la personne vit normalement et ne transmet plus le virus par voie sexuelle (principe **Indétectable = Intransmissible**), y compris pour une mère séropositive suivie en PTME (Prévention de la Transmission Mère-Enfant)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Charge virale indétectable} \\implies \\text{Non-transmission sexuelle (TasP)}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : DÉPISTAGE, ARV ET SOLIDARITÉ",
+          "contenu": "Grâce à la politique nationale de gratuité des ARV et au travail du CNLS, vivre avec le VIH au Sénégal permet aujourd’hui une espérance de vie normale à condition de se faire dépister tôt et de prendre son traitement chaque jour. Rejeter ou discriminer une personne séropositive est injustifié scientifiquement et freine le dépistage."
+        }
       ]
+    }
+  ],
+  "conclusion": "En détruisant les lymphocytes T4, le VIH désorganise l’ensemble du système immunitaire et conduit, sans traitement, au stade sida déclaré et aux maladies opportunistes. Cependant, la connaissance précise des trois voies de transmission, le dépistage volontaire et l’accès gratuit aux antirétroviraux au Sénégal permettent aujourd’hui de prévenir l’infection et de bloquer l’évolution de la maladie.",
+  "vocabulaire": [
+    {
+      "mot": "VIH",
+      "sens": "Virus de l’Immunodéficience Humaine, rétrovirus qui infecte et détruit les lymphocytes T4."
+    },
+    {
+      "mot": "Sida",
+      "sens": "Syndrome d’ImmunoDéficience Acquise : stade avancé de l’infection au VIH caractérisé par des maladies opportunistes."
+    },
+    {
+      "mot": "Lymphocyte T4 (LT4)",
+      "sens": "Globule blanc coordonnant la réponse immunitaire spécifique (activation des lymphocytes B et T tueurs)."
+    },
+    {
+      "mot": "Séropositivité",
+      "sens": "Présence d’anticorps anti-VIH dans le sérum sanguin, prouvant que la personne a été infectée par le virus."
+    },
+    {
+      "mot": "Charge virale",
+      "sens": "Quantité de particules de VIH présentes dans un millilitre de sang."
+    },
+    {
+      "mot": "Maladie opportuniste",
+      "sens": "Infection (tuberculose, candidose, pneumocystose...) qui profite de l’effondrement immunitaire pour se développer."
+    },
+    {
+      "mot": "Antirétroviraux (ARV)",
+      "sens": "Médicaments qui bloquent la multiplication du VIH, permettent la remontée des LT4 et empêchent l’évolution vers le sida."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Identification des voies de transmission",
-      "enonce": "Au cours d'une séance de sensibilisation dans un collège à Thiès, un élève affirme que l'on peut attraper le VIH en partageant un bol de riz ou en se faisant piquer par un moustique. Expliquez scientifiquement pourquoi cette affirmation est fausse en citant les modes réels de transmission.",
-      "corrige_etapes": [
-        "Étape 1 : Réfuter l'affirmation en rappelant que le partage de repas et les piqûres d'insectes ne permettent pas la transmission du VIH.",
-        "Étape 2 : Justifier l'absence de transmission par moustique en expliquant que le virus ne se multiplie pas chez l'insecte et que le moustique n'injecte pas le sang du précédent piqué.",
-        "Étape 3 : Énumérer les trois voies réelles de transmission du VIH : la voie sexuelle, la voie sanguine et la voie de la transmission mère-enfant."
-      ],
+      "niveau": "Application",
+      "titre": "Distinguer les situations à risque et sans risque",
+      "enonce": "Classez les situations suivantes en deux catégories (« Transmission possible du VIH » et « Aucun risque de transmission ») : (a) partager une lame de rasoir chez le coiffeur ; (b) manger dans le même bol qu’un ami séropositif ; (c) avoir un rapport sexuel non protégé ; (d) se faire piquer par un moustique ; (e) accoucher sans suivi médical lorsqu’on est séropositive.",
+      "corrige": "- **Transmission possible du VIH** : (a) voie sanguine (lame souillée de sang) ; (c) voie sexuelle ; (e) transmission mère-enfant.\n- **Aucun risque de transmission** : (b) le VIH ne se transmet pas par la salive ni les aliments ; (d) les moustiques ne transmettent pas le VIH.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Analyse de l'évolution cellulaire au cours de l'infection",
-      "enonce": "Le tableau ci-dessous indique l'évolution du taux de lymphocytes T4 et de la charge virale chez un patient non traité au fil des ans.\nAnnée 0 (Primo-infection) : LT4 = 800/uL, Charge virale = Très élevée.\nAnnée 3 (Phase asymptomatique) : LT4 = 500/uL, Charge virale = Faible.\nAnnée 8 (Stade Sida) : LT4 = 150/uL, Charge virale = Très élevée.\nAnalysez ces données et expliquez la corrélation entre la baisse des LT4 et l'apparition des maladies opportunistes à l'année 8.",
-      "corrige_etapes": [
-        "Étape 1 : Observer l'évolution inverse entre la charge virale et le taux de lymphocytes T4 au cours du temps.",
-        "Étape 2 : Noter qu'à l'année 8, le taux de lymphocytes T4 chute en dessous du seuil critique de 200 cellules/uL.",
-        "Étape 3 : Conclure que la disparition quasi-totale des LT4 paralyse le système immunitaire, laissant le champ libre aux maladies opportunistes."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Courbe montrant l'évolution croisée de la charge virale (pic initial puis plateau bas puis explosion au stade sida) et du taux de lymphocytes T4 (chute initiale, décroissance lente, puis effondrement sous 200/uL)."
+      "niveau": "Application",
+      "titre": "Vocabulaire : VIH, séropositivité et sida",
+      "enonce": "Recopiez et complétez le texte avec les termes suivants : *lymphocytes T4*, *séropositive*, *sida*, *maladies opportunistes*, *antirétroviraux*.\n« Le VIH s’attaque aux _______. Durant plusieurs années, la personne infectée ne présente aucun symptôme : elle est _______. Sans traitement par _______, ses défenses s’effondrent : elle atteint le stade _______ et développe des _______. »",
+      "corrige": "« Le VIH s’attaque aux **lymphocytes T4**. Durant plusieurs années, la personne infectée ne présente aucun symptôme : elle est **séropositive**. Sans traitement par **antirétroviraux**, ses défenses s’effondrent : elle atteint le stade **sida** et développe des **maladies opportunistes**. »",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Mode d'action des antirétroviraux (ARV)",
-      "enonce": "Les traitements antirétroviraux modernes associent plusieurs molécules (trithérapie). L'une de ces classes de médicaments, les inhibiteurs de la transcriptase inverse, empêche la conversion de l'ARN viral en ADN proviral. Expliquez en quoi cette étape est fondamentale pour empêcher la prolifération du VIH dans l'organisme.",
-      "corrige_etapes": [
-        "Étape 1 : Rappeler que le VIH est un rétrovirus dont le matériel génétique est sous forme d'ARN.",
-        "Étape 2 : Expliquer que pour infecter durablement la cellule et se multiplier, l'ARN viral doit obligatoirement être transformé en ADN proviral grâce à la transcriptase inverse.",
-        "Étape 3 : Déduire que bloquer cette enzyme par les ARV empêche l'intégration de l'ADN viral dans le noyau des lymphocytes T4, stoppant ainsi la production de nouveaux virus."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Analyser un bilan sanguin immunologique",
+      "enonce": "Dans un centre de santé de Kaolack, on réalise le bilan de deux patients porteurs du VIH non encore traités :\n- Patient A : taux de LT4 = $680/\\text{mm}^3$, charge virale faible, aucun symptôme.\n- Patient B : taux de LT4 = $120/\\text{mm}^3$, charge virale très élevée, tuberculose pulmonaire et candidose buccale.\n1. Identifiez la phase de l’infection pour chaque patient en justifiant par les données.\n2. Quel traitement urgent doit être proposé aux deux patients et quel en sera l’effet ?",
+      "corrige": "1. **Patient A** : il est en **phase asymptomatique (séropositivité)** car son taux de LT4 reste supérieur à $200/\\text{mm}^3$, sa charge virale est faible et il n’a aucun symptôme.\n**Patient B** : il est au **stade sida déclaré** car son taux de LT4 est effondré sous le seuil critique de $200/\\text{mm}^3$, sa charge virale est très élevée et il présente des maladies opportunistes (tuberculose, candidose).\n2. Les deux patients doivent recevoir un traitement **antirétroviral (ARV)** gratuit (et des médicaments contre la tuberculose et la candidose pour le patient B). Les ARV bloqueront la réplication du VIH, rendront la charge virale indétectable et permettront la remontée des LT4.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Campagne de santé publique et gestion d'une situation à risque",
-      "enonce": "À Saint-Louis, une jeune femme enceinte apprend lors de son premier bilan prénatal qu'elle est séropositive pour le VIH. Paniquée, elle craint pour la santé de son futur bébé et envisage de ne pas se rendre aux consultations suivantes. En tant que conseiller en santé, rédigez une note argumentée lui expliquant comment les mesures médicales actuelles (traitements ARV et suivi) permettent de protéger son enfant et de préserver sa propre santé.",
-      "corrige_etapes": [
-        "Étape 1 : Rassurer la patiente en soulignant que la séropositivité n'est pas une fatalité et qu'un suivi médical rigoureux garantit une vie normale.",
-        "Étape 2 : Expliquer le mécanisme de la prévention de la transmission mère-enfant (PTME) grâce à la prise d'antirétroviraux pendant la grossesse et l'accouchement.",
-        "Étape 3 : Mentionner les précautions post-natales (choix de l'allaitement ou du lait artificiel selon les recommandations médicales) pour éliminer tout risque de contamination du nouveau-né."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Expliquer l’effondrement global de l’immunité",
+      "enonce": "Le VIH n’infecte pas directement les lymphocytes B. Pourtant, chez un patient au stade sida, la production d’anticorps contre de nouvelles bactéries devient très insuffisante. Expliquez ce paradoxe en précisant le rôle des lymphocytes T4.",
+      "corrige": "Les **lymphocytes T4** sont les chefs d’orchestre du système immunitaire : pour se multiplier et se transformer en plasmocytes sécréteurs d’anticorps, les lymphocytes B ont besoin d’être activés par les messagers chimiques (interleukines) produits par les LT4. Comme le VIH détruit les LT4, les lymphocytes B ne reçoivent plus ce signal d’activation, ce qui entraîne une chute de la production d’anticorps.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Exploitation de courbes VIH / LT4",
+      "enonce": "On suit pendant 10 ans un individu contaminé par le VIH ne prenant aucun traitement. À la 4e semaine, sa charge virale atteint un pic puis baisse dès l’apparition d’anticorps anti-VIH à la 6e semaine. De la 1re à la 8e année, ses LT4 passent lentement de $850/\\text{mm}^3$ à $210/\\text{mm}^3$ sans signe clinique. À la 9e année, ses LT4 chutent à $90/\\text{mm}^3$ tandis que la charge virale remonte fortement.\n1. Nommez l’événement qui se produit à la 6e semaine et expliquez son intérêt pour le dépistage.\n2. Délimitez les trois phases de l’infection sur la période de 10 ans.\n3. Expliquez pourquoi cet individu présentait un risque important de transmettre le virus entre la 1re et la 8e année.",
+      "corrige": "1. À la 6e semaine se produit la **séroconversion** (apparition des anticorps anti-VIH dans le sang). C’est ce qui permet au test de dépistage sérologique de détecter l’infection.\n2. **Primo-infection** : premières semaines (jusqu’à ~2-3 mois, pic viral et séroconversion) ; **Phase asymptomatique** : de la 1re à la 8e année (LT4 > 200/mm³, aucun symptôme) ; **Stade sida déclaré** : à partir de la 9e année (LT4 = 90/mm³ < 200/mm³, explosion virale).\n3. Entre la 1re et la 8e année, la personne ne présente aucun symptôme et peut ignorer sa séropositivité ; pourtant, le virus est bien présent dans son sang et ses sécrétions génitales et reste transmissible.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM Sénégal — Prévention de la transmission mère-enfant (PTME)",
+      "enonce": "Lors d’une consultation prénatale au poste de santé de Ziguinchor, le test de dépistage volontaire révèle que Madame N. est séropositive au VIH. Très inquiète, elle craint que son futur bébé soit obligatoirement contaminé et que sa famille doive éviter de manger avec elle.\n1. Citez les trois moments où le VIH peut être transmis de la mère à l’enfant.\n2. Expliquez quelles mesures médicales permettent aujourd’hui à Madame N. de donner naissance à un enfant séronégatif.\n3. Rédigez deux arguments scientifiques pour rassurer sa famille sur la vie quotidienne.",
+      "corrige": "1. La transmission mère-enfant peut survenir pendant la **grossesse** (à travers le placenta), lors de l’**accouchement** (contact avec le sang maternel) ou pendant l’**allaitement maternel**.\n2. Grâce au programme **PTME** (suivi médical et prise régulière d’**antirétroviraux** par la mère durant la grossesse et l’allaitement, plus traitement préventif court pour le nouveau-né), la charge virale devient indétectable et le risque de transmission est réduit à moins de 1-2 %, permettant la naissance d’un bébé séronégatif.\n3. Scientifiquement, le VIH ne survit pas à l’air libre et n’est pas transmis par la salive, les aliments, la vaisselle ou les contacts cutanés : la famille peut donc partager les repas et vivre normalement avec Madame N. sans aucun danger.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la principale cellule cible du VIH dans l'organisme humain ?",
+      "question": "Que signifie le sigle VIH ?",
       "options": [
-        "Les globules rouges",
-        "Les lymphocytes T4",
-        "Les plaquettes sanguines",
-        "Les cellules musculaires"
+        "Virus de l’Infection Hépatique",
+        "Virus de l’Immunodéficience Humaine",
+        "Vaccin Immunitaire Humain",
+        "Virus Inflammatoire Héréditaire"
       ],
       "correctIndex": 1,
-      "explanation": "Le VIH possède une glycoprotéine de surface (gp120) qui se fixe spécifiquement aux récepteurs CD4 présents à la surface des lymphocytes T4."
+      "explanation": "VIH signifie Virus de l’Immunodéficience Humaine."
     },
     {
-      "question": "Que signifie l'acronyme SIDA ?",
+      "question": "Quelle cellule immunitaire est principalement détruite par le VIH ?",
       "options": [
-        "Syndrome d'ImmunoDéficience Acquise",
-        "Système Infectieux Destructeur Anticorps",
-        "Symptôme Inflammatoire de l'Appareil",
-        "Sérologie Infectieuse Dangereuse et Active"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le SIDA correspond au Syndrome d'ImmunoDéficience Acquise, marquant le stade terminal de l'infection par le VIH."
-    },
-    {
-      "question": "Quel est le rôle de l'enzyme appelée transcriptase inverse ?",
-      "options": [
-        "Détruire les globules blancs",
-        "Transcrire l'ARN viral en ADN proviral",
-        "Fabriquer des anticorps protecteurs",
-        "Stimuler la production de lymphocytes T8"
-      ],
-      "correctIndex": 1,
-      "explanation": "La transcriptase inverse permet au virus de convertir son information génétique (ARN) en ADN afin qu'il puisse s'intégrer dans le génome de la cellule hôte."
-    },
-    {
-      "question": "Quelle affirmation concernant la phase de séropositivité asymptomatique est exacte ?",
-      "options": [
-        "Le patient présente immédiatement de graves maladies opportunistes.",
-        "Le patient ne ressent aucun symptôme mais peut transmettre le virus.",
-        "Le patient est totalement guéri de l'infection.",
-        "Le virus a totalement disparu du sang du patient."
-      ],
-      "correctIndex": 1,
-      "explanation": "Durant la phase asymptomatique, la personne ne montre aucun signe extérieur de maladie mais reste contagieuse."
-    },
-    {
-      "question": "En dessous de quel seuil de lymphocytes T4 (en cellules par microlitre de sang) parle-t-on généralement de sida déclaré ?",
-      "options": [
-        "2000 cellules/uL",
-        "1000 cellules/uL",
-        "500 cellules/uL",
-        "200 cellules/uL"
-      ],
-      "correctIndex": 3,
-      "explanation": "Un taux de lymphocytes T4 inférieur à 200 cellules par microlitre de sang caractérise le passage au stade sida et l'apparition de maladies opportunistes."
-    },
-    {
-      "question": "Lequel de ces fluides corporels ne transmet pas le VIH ?",
-      "options": [
-        "Le sperme",
-        "Le sang",
-        "La sueur",
-        "Le lait maternel"
+        "Le lymphocyte B",
+        "Le macrophage uniquement",
+        "Le lymphocyte T4 (LT4)",
+        "Le globule rouge"
       ],
       "correctIndex": 2,
-      "explanation": "Le VIH se transmet exclusivement par le sang, le sperme, les sécrétions vaginales et le lait maternel. La sueur, la salive et les larmes ne transmettent pas le virus."
+      "explanation": "Le VIH cible prioritairement les lymphocytes T4 porteurs du récepteur CD4."
+    },
+    {
+      "question": "Pourquoi qualifie-t-on les lymphocytes T4 de « chefs d’orchestre » de l’immunité ?",
+      "options": [
+        "Parce qu’ils fabriquent l’hémoglobine",
+        "Parce qu’ils activent les lymphocytes B et les lymphocytes T tueurs",
+        "Parce qu’ils coagulent le sang",
+        "Parce qu’ils produisent directement les globules rouges"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les LT4 stimulent les autres acteurs de l’immunité spécifique (LB et LT cytotoxiques)."
+    },
+    {
+      "question": "En dessous de quel seuil de LT4 considère-t-on qu’une personne non traitée entre au stade sida ?",
+      "options": [
+        "1 000 LT4 / mm³",
+        "500 LT4 / mm³",
+        "200 LT4 / mm³",
+        "2 000 LT4 / mm³"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le passage sous 200 lymphocytes T4 par mm³ de sang marque le stade sida déclaré."
+    },
+    {
+      "question": "Qu’est-ce que la séroconversion ?",
+      "options": [
+        "La disparition définitive du VIH",
+        "L’apparition des anticorps anti-VIH dans le sang après la contamination",
+        "La transformation du virus en bactérie",
+        "La guérison d’une maladie opportuniste"
+      ],
+      "correctIndex": 1,
+      "explanation": "La séroconversion correspond à l’apparition d’anticorps anti-VIH détectables par un test de dépistage."
+    },
+    {
+      "question": "Combien de temps dure généralement la phase asymptomatique sans traitement ?",
+      "options": [
+        "24 heures",
+        "2 semaines",
+        "Plusieurs années (souvent 5 à 10 ans)",
+        "2 mois exactement"
+      ],
+      "correctIndex": 2,
+      "explanation": "La phase asymptomatique dure plusieurs années, durant lesquelles le porteur reste contagieux."
+    },
+    {
+      "question": "Qu’est-ce qu’une maladie opportuniste ?",
+      "options": [
+        "Une maladie héréditaire présente dès la naissance",
+        "Une infection qui profite de l’effondrement du système immunitaire pour se développer",
+        "Un médicament contre le VIH",
+        "Une allergie saisonnière bénigne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tuberculose, pneumocystose ou candidoses profitent de la chute des défenses immunitaires."
+    },
+    {
+      "question": "Quels sont les trois modes de transmission du VIH ?",
+      "options": [
+        "Voie aérienne, voie digestive et moustiques",
+        "Voie sexuelle, voie sanguine et transmission mère-enfant",
+        "Salive, sueur et larmes",
+        "Contact cutané, vêtements et eau potable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH se transmet exclusivement par voie sexuelle, sanguine ou de la mère à l’enfant."
+    },
+    {
+      "question": "Le moustique peut-il transmettre le VIH en piquant successivement deux personnes ?",
+      "options": [
+        "Oui, comme le paludisme",
+        "Non, jamais",
+        "Oui, uniquement pendant l’hivernage",
+        "Oui, si la personne a de la fièvre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH ne survit ni ne se multiplie dans le moustique ; il n’est jamais transmis par les insectes."
+    },
+    {
+      "question": "Quel est le rôle des médicaments antirétroviraux (ARV) ?",
+      "options": [
+        "Vacciner définitivement contre le VIH en une seule injection",
+        "Bloquer la multiplication du VIH et empêcher l’évolution vers le sida",
+        "Remplacer les globules rouges",
+        "Augmenter la charge virale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ARV bloquent la réplication virale, rendent la charge virale indétectable et restaurent les LT4."
+    },
+    {
+      "question": "Au Sénégal, comment est organisé l’accès au dépistage et aux ARV dans les structures publiques ?",
+      "options": [
+        "Il est réservé uniquement aux hôpitaux privés payants",
+        "Le dépistage est volontaire, anonyme et gratuit, et les ARV sont gratuits",
+        "Le dépistage est interdit aux moins de 25 ans",
+        "Il n’existe aucun traitement disponible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sous la coordination du CNLS, le dépistage et les traitements ARV sont gratuits au Sénégal."
+    },
+    {
+      "question": "Que signifie le principe « Indétectable = Intransmissible » pour une personne sous ARV ?",
+      "options": [
+        "La personne n’a plus besoin de prendre ses médicaments",
+        "Lorsque la charge virale est durablement indétectable grâce aux ARV, le VIH ne se transmet plus par voie sexuelle",
+        "Le test de dépistage ne fonctionne pas",
+        "Le virus a totalement disparu de la planète"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un traitement ARV bien suivi rend la charge virale indétectable et supprime le risque de transmission sexuelle."
     }
   ],
   "fiche_memo": [
-    "Le VIH (Virus de l'Immunodéficience Humaine) cible et détruit spécifiquement les lymphocytes T4 (LT4).",
-    "La séropositivité désigne la présence d'anticorps anti-VIH dans le sang : elle est asymptomatique pendant de nombreuses années.",
-    "Le SIDA (Syndrome d'ImmunoDéficience Acquise) est le stade ultime de l'infection, marqué par un taux de LT4 inférieur à 200/uL et l'apparition de maladies opportunistes.",
-    "Les voies de transmission exclusives sont la voie sexuelle, la voie sanguine et la transmission mère-enfant.",
-    "Le partage de repas, les poignées de main et les piqûres de moustiques ne transmettent pas le VIH.",
-    "Les traitements antirétroviraux (ARV) bloquent la multiplication virale et permettent une charge virale indétectable (concept TasP).",
-    "Le dépistage volontaire régulier et l'utilisation du préservatif restent les piliers fondamentaux de la prévention."
+    "Cible du VIH : les lymphocytes T4 (LT4), chefs d’orchestre qui activent les lymphocytes B et les lymphocytes T tueurs.",
+    "3 phases sans traitement : Primo-infection (pic viral + séroconversion) → Phase asymptomatique (séropositivité, 5–10 ans) → Stade sida déclaré ($< 200\\text{ LT4/mm}^3$, maladies opportunistes).",
+    "Séropositif ≠ malade du sida : on peut porter le VIH des années sans symptôme tout en pouvant le transmettre.",
+    "3 voies de transmission : sexuelle, sanguine et mère-enfant. Zéro transmission par les repas, la poignée de main ou les moustiques.",
+    "Prévention & soins au Sénégal : préservatif, matériel stérile, dépistage volontaire gratuit (CNLS) et traitement ARV gratuit (charge virale indétectable = vie normale et non-transmission sexuelle)."
   ],
   "lexique": [
     {
-      "terme": "VIH",
-      "definition": "Virus de l'Immunodéficience Humaine, rétrovirus responsable de l'infection conduisant au sida."
+      "terme": "Rétrovirus",
+      "definition": "Virus dont le matériel génétique est de l’ARN, comme le VIH."
     },
     {
-      "terme": "Sida",
-      "definition": "Syndrome d'ImmunoDéficience Acquise, stade avancé de l'infection caractérisé par l'effondrement des défenses immunitaires."
+      "terme": "Séroconversion",
+      "definition": "Moment où les anticorps anti-VIH apparaissent dans le sang après la contamination."
     },
     {
-      "terme": "Lymphocyte T4",
-      "definition": "Globule blanc coordonnant la réponse immunitaire adaptative, cible principale et privilégiée du VIH."
+      "terme": "PTME",
+      "definition": "Prévention de la Transmission Mère-Enfant du VIH grâce au suivi médical et aux ARV."
     },
     {
-      "terme": "Séropositivité",
-      "definition": "État d'une personne dont le sang contient des anticorps spécifiques dirigés contre le VIH."
+      "terme": "CNLS",
+      "definition": "Conseil National de Lutte contre le Sida au Sénégal."
     },
     {
-      "terme": "Maladie opportuniste",
-      "definition": "Infection ou cancer qui se développe et devient grave uniquement en raison de l'affaiblissement du système immunitaire."
+      "terme": "Charge virale indétectable",
+      "definition": "Quantité de VIH si faible sous ARV qu’elle n’est plus détectée par les analyses usuelles et n’est plus transmissible sexuellement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Cible",
+      "front": "Quelle cellule du système immunitaire est la cible principale du VIH ?",
+      "back": "Le lymphocyte T4 (LT4), chef d’orchestre de la réponse immunitaire spécifique."
     },
     {
-      "terme": "Antirétroviral (ARV)",
-      "definition": "Médicament inhibant la réplication du VIH et permettant de contrôler l'évolution de l'infection."
+      "tag": "Phases",
+      "front": "Quelles sont les 3 phases de l’infection au VIH sans traitement ?",
+      "back": "1) Primo-infection ; 2) Phase asymptomatique (séropositivité) ; 3) Stade sida déclaré."
     },
     {
-      "terme": "Transcriptase inverse",
-      "definition": "Enzyme virale permettant de synthétiser de l'ADN à partir de l'ARN viral lors du cycle d'infection."
+      "tag": "Seuil",
+      "front": "Quel taux de lymphocytes T4 marque l’entrée dans le stade sida déclaré ?",
+      "back": "Moins de 200 lymphocytes T4 par mm³ de sang (apparition des maladies opportunistes)."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Quelle est la différence entre être séropositif et avoir le sida ?",
+      "back": "Être séropositif signifie porter le VIH (souvent sans symptôme) ; le sida est le stade avancé marqué par l’effondrement immunitaire et les maladies opportunistes."
+    },
+    {
+      "tag": "Transmission",
+      "front": "Citez les 3 seules voies de transmission du VIH.",
+      "back": "Voie sexuelle, voie sanguine et transmission mère-enfant (grossesse, accouchement, allaitement)."
+    },
+    {
+      "tag": "Traitement",
+      "front": "Quel est l’effet des traitements antirétroviraux (ARV) ?",
+      "back": "Ils bloquent la multiplication du VIH, rendent la charge virale indétectable, font remonter les LT4 et empêchent l’évolution vers le sida."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-  "resume_court": "Ce chapitre détaille le mode d'action du VIH sur les lymphocytes T4, l'évolution clinique de l'infection de la séropositivité au stade sida, ainsi que les stratégies de prévention, de dépistage et de traitement par antirétroviraux."
+  }
 }

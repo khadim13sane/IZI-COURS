@@ -1,259 +1,475 @@
 {
   "id": "3eme-svt-08-systeme-immunitaire",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
   "numero_chapitre": 8,
   "titre_chapitre": "Le système immunitaire",
+  "resume_court": "Organisation du système immunitaire humain : organes lymphoïdes centraux (moelle osseuse rouge, thymus), organes lymphoïdes périphériques (ganglions lymphatiques, rate, amygdales), circulation sanguine et lymphatique, et diversité des cellules immunitaires (leucocytes).",
+  "accroche": "Lorsque nous avons une angine, les ganglions de notre cou gonflent et deviennent sensibles au toucher. D’où viennent les milliards de globules blancs qui patrouillent dans notre corps et où apprennent-ils à reconnaître les ennemis sans attaquer nos propres cellules ?",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Distinguer les organes lymphoïdes primaires (production et maturation des cellules immunitaires)",
-    "Identifier les organes lymphoïdes secondaires et leur rôle dans la mise en place de la réponse adaptative",
-    "Expliquer le mécanisme physiologique du gonflement des ganglions lymphatiques lors d'une infection",
-    "Comprendre la coopération cellulaire entre les lymphocytes et les autres acteurs du système immunitaire"
+    "Distinguer les organes lymphoïdes centraux (moelle osseuse, thymus) des organes lymphoïdes périphériques (ganglions, rate, amygdales).",
+    "Expliquer l’origine (moelle osseuse) et le lieu de maturation des lymphocytes B et des lymphocytes T.",
+    "Identifier les principales catégories de cellules immunitaires (phagocytes, lymphocytes B, lymphocytes T) et leurs rôles respectifs.",
+    "Décrire la coopération cellulaire entre macrophages, lymphocytes T et lymphocytes B au cours d’une réponse immunitaire."
   ],
   "prerequis": [
-    "Notion de milieu intérieur (sang et lymphe)",
-    "Existence de cellules sanguines (globules blancs ou leucocytes)",
-    "Notion d'agent pathogène et d'infection"
+    "Notions d’antigène, d’anticorps, de phagocytose et de réponses immunitaires non spécifique et spécifique (Chapitre 7).",
+    "Observation d’un frottis sanguin distinguant hématies et leucocytes."
+  ],
+  "introduction": [
+    "Pour défendre l’ensemble du corps contre les infections, les cellules immunitaires ne sont pas isolées : elles forment un véritable réseau structuré appelé **système immunitaire**. Ce système associe des **organes lymphoïdes**, des **cellules spécialisées** (les leucocytes ou globules blancs) et deux réseaux de transport : la circulation **sanguine** et la circulation **lymphatique**.",
+    "Comprendre où naissent, où mûrissent et où se rencontrent les cellules immunitaires permet de saisir comment notre corps coordonne ses défenses et pourquoi certaines maladies (comme le VIH/sida étudié au chapitre suivant) affaiblissent gravement l’ensemble du système."
+  ],
+  "problematique": "Comment sont organisés les organes et les cellules du système immunitaire, et comment coopèrent-ils pour assurer une surveillance permanente de tout l’organisme ?",
+  "schemas": [
+    {
+      "id": "svt-3e-08-organes-cellules",
+      "titre": "Organes lymphoïdes centraux, périphériques et cellules du système immunitaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organes lymphoïdes centraux, périphériques et cellules immunitaires\">\n  <defs>\n    <marker id=\"arrSysImm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Architecture du système immunitaire : organes lymphoïdes et cellules de défense</text>\n\n  <!-- Panneau 1 : Organes centraux -->\n  <rect x=\"16\" y=\"38\" width=\"222\" height=\"252\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"127\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">A. Organes centraux (primaires)</text>\n  <text x=\"127\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Naissance &amp; maturation des cellules</text>\n\n  <!-- Os / Moelle osseuse -->\n  <rect x=\"36\" y=\"92\" width=\"182\" height=\"74\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <path d=\"M52 122 C46 112 58 106 66 114 L106 114 C114 106 126 112 120 122 C126 132 114 138 106 130 L66 130 C58 138 46 132 52 122 Z\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <line x1=\"66\" y1=\"122\" x2=\"106\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"142\" cy=\"108\" r=\"10\" fill=\"#dc2626\"/><text x=\"142\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"158\" y=\"112\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Moelle</text>\n  <text x=\"158\" y=\"124\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">osseuse</text>\n  <text x=\"127\" y=\"154\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Produit toutes les cellules + mûrit LB</text>\n\n  <!-- Thymus -->\n  <rect x=\"36\" y=\"182\" width=\"182\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <path d=\"M74 202 C60 202 54 222 62 238 C70 248 80 242 84 228 C88 242 98 248 106 238 C114 222 108 202 94 202 C88 202 84 210 84 210 C84 210 80 202 74 202 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"142\" cy=\"212\" r=\"10\" fill=\"#d97706\"/><text x=\"142\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"158\" y=\"216\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Thymus</text>\n  <text x=\"127\" y=\"258\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Maturation des lymphocytes T (LT)</text>\n\n  <!-- Flèche A -> B -->\n  <path d=\"M242 164 L262 164\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrSysImm)\"/>\n\n  <!-- Panneau 2 : Organes périphériques -->\n  <rect x=\"266\" y=\"38\" width=\"228\" height=\"252\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"380\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">B. Organes périphériques</text>\n  <text x=\"380\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Stockage &amp; rencontre avec l’antigène</text>\n\n  <!-- Ganglions -->\n  <rect x=\"284\" y=\"88\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"308\" cy=\"116\" r=\"11\" fill=\"#a7f3d0\" stroke=\"#047857\" stroke-width=\"1.6\"/>\n  <circle cx=\"326\" cy=\"108\" r=\"7\" fill=\"#6ee7b7\" stroke=\"#047857\" stroke-width=\"1.2\"/>\n  <circle cx=\"354\" cy=\"108\" r=\"10\" fill=\"#0f766e\"/><text x=\"354\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"370\" y=\"112\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Ganglions</text>\n  <text x=\"380\" y=\"135\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Cou, aisselles, aine (filtrent la lymphe)</text>\n\n  <!-- Rate -->\n  <rect x=\"284\" y=\"154\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <ellipse cx=\"314\" cy=\"182\" rx=\"18\" ry=\"12\" fill=\"#fca5a5\" stroke=\"#991b1b\" stroke-width=\"1.6\"/>\n  <circle cx=\"354\" cy=\"174\" r=\"10\" fill=\"#047857\"/><text x=\"354\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"370\" y=\"178\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Rate</text>\n  <text x=\"380\" y=\"200\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Abdomen gauche (filtre le sang)</text>\n\n  <!-- Amygdales / Muqueuses -->\n  <rect x=\"284\" y=\"220\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"308\" cy=\"248\" r=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <circle cx=\"326\" cy=\"248\" r=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <circle cx=\"354\" cy=\"240\" r=\"10\" fill=\"#0d9488\"/><text x=\"354\" y=\"244\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"370\" y=\"244\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Amygdales</text>\n  <text x=\"380\" y=\"266\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">&amp; plaques de Peyer (gorge, intestin)</text>\n\n  <!-- Flèche B -> C -->\n  <path d=\"M498 164 L518 164\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrSysImm)\"/>\n\n  <!-- Panneau 3 : Cellules immunitaires -->\n  <rect x=\"522\" y=\"38\" width=\"222\" height=\"252\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.4\"/>\n  <text x=\"633\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3730a3\">C. Cellules (Leucocytes)</text>\n  <text x=\"633\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Effecteurs circulant dans sang &amp; lymphe</text>\n\n  <!-- Phagocytes -->\n  <rect x=\"538\" y=\"88\" width=\"190\" height=\"84\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <path d=\"M554 128 C550 112 568 104 580 110 C590 116 592 134 582 142 C570 148 556 142 554 128 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"566\" cy=\"124\" r=\"5\" fill=\"#1d4ed8\"/><circle cx=\"576\" cy=\"130\" r=\"5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"610\" cy=\"112\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"610\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"626\" y=\"116\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Phagocytes</text>\n  <text x=\"633\" y=\"140\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Polynucléaires &amp; Macrophages</text>\n  <text x=\"633\" y=\"156\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#1d4ed8\">→ Phagocytose (non spécifique)</text>\n\n  <!-- Lymphocytes B et T -->\n  <rect x=\"538\" y=\"184\" width=\"190\" height=\"92\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <circle cx=\"568\" cy=\"218\" r=\"15\" fill=\"#e0e7ff\" stroke=\"#4338ca\" stroke-width=\"1.8\"/>\n  <circle cx=\"568\" cy=\"218\" r=\"10\" fill=\"#6366f1\"/>\n  <circle cx=\"610\" cy=\"206\" r=\"10\" fill=\"#4338ca\"/><text x=\"610\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <text x=\"626\" y=\"210\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Lymphocytes</text>\n  <text x=\"633\" y=\"242\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">LB → Anticorps (humorale)</text>\n  <text x=\"633\" y=\"258\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">LT → Lyse cellulaire &amp; coordination</text>\n\n  <!-- Bandeau bas -->\n  <rect x=\"16\" y=\"300\" width=\"728\" height=\"30\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e3a5f\">Le sang et la lymphe relient en permanence les organes centraux, les organes périphériques et tous les tissus de l’organisme.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Moelle osseuse rouge : lieu de naissance de tous les leucocytes et de maturation des lymphocytes B"
+        },
+        {
+          "num": 2,
+          "label": "Thymus : organe central où les lymphocytes T achèvent leur maturation"
+        },
+        {
+          "num": 3,
+          "label": "Ganglions lymphatiques : organes périphériques filtrant la lymphe (cou, aisselles, aine)"
+        },
+        {
+          "num": 4,
+          "label": "Rate : organe périphérique filtrant le sang et éliminant microbes et vieux globules rouges"
+        },
+        {
+          "num": 5,
+          "label": "Amygdales et plaques de Peyer : défenses périphériques des voies respiratoires et digestives"
+        },
+        {
+          "num": 6,
+          "label": "Phagocytes (polynucléaires et macrophages) : acteurs de la phagocytose"
+        },
+        {
+          "num": 7,
+          "label": "Lymphocytes B et T : acteurs de l’immunité spécifique et de la mémoire immunitaire"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel organe naissent toutes les cellules immunitaires (globules blancs) ?",
+      "options": [
+        "Le cœur",
+        "La moelle osseuse rouge",
+        "Les poumons",
+        "Les reins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toutes les cellules sanguines (hématies, plaquettes et leucocytes) sont produites dans la moelle osseuse rouge."
+    },
+    {
+      "question": "Dans quel organe les lymphocytes T deviennent-ils matures et fonctionnels ?",
+      "options": [
+        "La rate",
+        "Le thymus",
+        "Le foie",
+        "Les amygdales"
+      ],
+      "correctIndex": 1,
+      "explanation": "La lettre T de « lymphocyte T » vient précisément du Thymus, organe où ils achèvent leur maturation."
+    },
+    {
+      "question": "Comment reconnaît-on un lymphocyte au microscope sur un frottis sanguin ?",
+      "options": [
+        "Il n’a pas de noyau",
+        "Il possède un très gros noyau arrondi qui occupe presque toute la cellule",
+        "Il est rouge vif",
+        "Il possède un long flagelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement aux hématies (sans noyau) et aux polynucléaires (noyau lobé), le lymphocyte a un gros noyau rond."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Organes lymphoïdes centraux (primaires)",
-      "explication_complete": [
-        "Les organes lymphoïdes centraux, également appelés organes lymphoïdes primaires, constituent les usines de fabrication et les sites de maturation des cellules immunitaires, les lymphocytes. Chez l'être humain, ces structures comprennent la moelle osseuse rouge et le thymus.",
-        "La moelle osseuse rouge, située dans l'épiphyse des os longs et à l'intérieur des os plats (sternum, os iliaques), est le siège de l'hématopoïèse. C'est là que naissent toutes les cellules sanguines à partir d'une cellule souche hématopoïétique pluripotente. Les lymphocytes B (LB) y achèvent également leur maturation complète avant d'être libérés dans la circulation sanguine et lymphatique.",
-        "Le thymus, glande située dans le médiastin derrière le sternum, est le site privilégié de la maturation des lymphocytes T (LT). Issus de la moelle osseuse sous forme de progéniteurs immatures, ils migrent vers le thymus où ils subissent une sélection rigoureuse. Seuls les lymphocytes capables de reconnaître le soi et d'éliminer le non-soi survivent, tandis que les autres sont éliminés par apoptose."
+      "chiffre": "I",
+      "titre": "Les organes du système immunitaire (organes lymphoïdes)",
+      "chapeau": "Les organes lymphoïdes se répartissent en deux grands groupes selon qu’ils produisent et forment les cellules de défense ou qu’ils accueillent la lutte contre les microbes.",
+      "schema_ids": [
+        "svt-3e-08-organes-cellules"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Rôle des organes primaires",
-          "contenu": "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et/ou la maturation des lymphocytes. Ils ne sont pas des lieux de contact direct avec les antigènes microbiens.",
-          "conclusion": "Sans ces organes, le corps humain ne possède aucun lymphocyte fonctionnel pour se défendre."
+          "lettre": "A",
+          "titre": "Les organes lymphoïdes centraux (primaires)",
+          "paragraphes": [
+            "Les organes centraux sont les « écoles » où naissent et mûrissent les cellules immunitaires. Ils sont au nombre de deux :",
+            "- La **moelle osseuse rouge** (située à l’intérieur des os plats comme le sternum, le bassin, les côtes et aux extrémités des os longs) : elle produit **toutes les cellules sanguines**, dont l’ensemble des globules blancs (phagocytes, lymphocytes B et futurs lymphocytes T). C’est aussi dans la moelle osseuse que les **lymphocytes B** acquièrent leur maturité.",
+            "- Le **thymus** (petit organe situé dans le thorax, derrière le sternum, très développé chez l’enfant et l’adolescent) : il reçoit des précurseurs venus de la moelle osseuse et assure la maturation des **lymphocytes T**."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente à éviter",
-          "contenu": "Ne pas confondre la moelle osseuse rouge (tissu hématopoïétique) avec la moelle épinière (qui appartient au système nerveux central et gère les réflexes médullaires).",
-          "conclusion": "La moelle osseuse rouge est contenue dans les os."
+          "lettre": "B",
+          "titre": "Les organes lymphoïdes périphériques (secondaires)",
+          "paragraphes": [
+            "Une fois matures, les lymphocytes quittent les organes centraux et rejoignent les organes lymphoïdes périphériques où ils sont stockés et rencontrent les antigènes :",
+            "- Les **ganglions lymphatiques** (répartis le long des vaisseaux lymphatiques, notamment au cou, aux aisselles et à l’aine) : ils filtrent la lymphe et gonflent lors d’une infection locale.",
+            "- La **rate** (située dans l’abdomen, à gauche sous les côtes) : elle filtre le sang et déclenche des réponses immunitaires contre les microbes véhiculés par le sang.",
+            "- Les **amygdales** (au fond de la gorge) et les **plaques de Peyer** (dans la paroi de l’intestin) : elles protègent les portes d’entrée respiratoires et digestives."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Cellule souche hématopoïétique} \\rightarrow \\text{Lymphocyte B (Maturation dans la moelle)}",
-        "\\text{Progéniteur lymphoïde} \\xrightarrow{\\text{Migration}} \\text{Thymus} \\rightarrow \\text{Lymphocyte T (Maturation)}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "LYMPHE ET VAISSEAUX LYMPHATIQUES",
+          "contenu": "La lymphe est un liquide clair issu du plasma sanguin qui baigne les cellules puis circule dans un réseau de vaisseaux lymphatiques jalonnés de ganglions, avant de rejoindre la circulation sanguine."
+        }
       ]
     },
     {
-      "titre": "2. Organes lymphoïdes périphériques (secondaires)",
-      "explication_complete": [
-        "Une fois matures, les lymphocytes quittent les organes centraux et colonisent les organes lymphoïdes périphériques, ou secondaires. Ce groupe comprend les ganglions lymphatiques, la rate, les amygdales ainsi que le tissu lymphoïde associé aux muqueuses (MALT).",
-        "Les ganglions lymphatiques sont de petits organes ovoïdes disséminés le long des vaisseaux lymphatiques. Ils agissent comme de véritables filtres biologiques de la lymphe. Lorsqu'un antigène pénètre dans l'organisme (par exemple à travers une écorchure au pied à Dakar), il est drainé par la lymphe jusqu'au ganglion le plus proche. C'est dans ces structures que les lymphocytes rencontrent l'antigène et déclenchent la réponse immunitaire adaptative.",
-        "La rate, située dans la cavité abdominale supérieure gauche, filtre quant à elle le sang. Elle élimine les globules rouges sénescents et joue un rôle immunitaire majeur contre les agents pathogènes circulant dans le sang. Les amygdales, situées au niveau du pharynx, constituent une première barrière immunitaire contre les infections aériennes et digestives."
-      ],
-      "encadres": [
+      "chiffre": "II",
+      "titre": "Les cellules immunitaires (leucocytes) et leurs rôles",
+      "chapeau": "Sur un frottis sanguin coloré, on observe à côté des globules rouges (hématies) plusieurs familles de globules blancs (leucocytes) spécialisés.",
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Pourquoi les ganglions gonflent-ils ?",
-          "contenu": "Lors d'une infection locale (par exemple une angine à Dakar ou une plaie infectée à Thiès), les antigènes microbiens affluent dans le ganglion lymphatique régional. Les lymphocytes spécifiques s'y multiplient intensément (phénomène de prolifération clonale). Cette intense activité cellulaire provoque l'augmentation du volume du ganglion, ce qui se traduit par une adénopathie douloureuse.",
-          "conclusion": "Le gonflement des ganglions est le signe visible d'une réaction immunitaire active en cours."
+          "lettre": "A",
+          "titre": "Les phagocytes : première ligne mobile",
+          "paragraphes": [
+            "Les **polynucléaires** (ou granulocytes) possèdent un noyau divisé en plusieurs lobes. Ils sont les plus nombreux parmi les leucocytes circulants et interviennent très vite sur les lieux d’une infection pour phagocyter les bactéries.",
+            "Les **monocytes** circulent dans le sang puis passent dans les tissus où ils grossissent pour devenir des **macrophages**. Ces grands phagocytes nettoient les tissus des microbes et des débris cellulaires, et jouent un rôle clé d’alerte en présentant des fragments d’antigènes aux lymphocytes."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Identifier un organe secondaire",
-          "contenu": "Pour reconnaître un organe lymphoïde secondaire, vérifiez s'il est traversé par la lymphe ou le sang et s'il est le siège de la rencontre entre le lymphocyte et l'antigène étranger.",
-          "conclusion": "Ganglions et rate sont les exemples types."
+          "lettre": "B",
+          "titre": "Les lymphocytes : spécialistes de l’immunité spécifique",
+          "paragraphes": [
+            "Reconnaissables à leur gros noyau arrondi, les lymphocytes se divisent en deux grandes familles complémentaires :",
+            "- Les **lymphocytes B (LB)** : lorsqu’ils reconnaissent un antigène précis, ils se multiplient et se différencient en plasmocytes qui sécrètent de grandes quantités d’**anticorps** spécifiques dans le plasma.",
+            "- Les **lymphocytes T (LT)** : ils comprennent les **lymphocytes T4 (auxiliaires)**, véritables « chefs d’orchestre » qui stimulent les autres cellules immunitaires, et les **lymphocytes T8 (tueurs ou cytotoxiques)** qui détruisent par contact direct les cellules infectées par un virus."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Antigène} + \\text{Lymphe} \\xrightarrow{\\text{Drainage}} \\text{Ganglion lymphatique} \\longrightarrow \\text{Activation immunitaire}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "REPÈRE SUR UN FROTTIS SANGUIN",
+          "contenu": "Hématies : nombreuses, sans noyau (transport du dioxygène). Polynucléaires : noyau plurilobé (phagocytose rapide). Monocytes/Macrophages : gros noyau en haricot (phagocytose + alerte). Lymphocytes : gros noyau rond (immunité spécifique)."
+        }
       ]
     },
     {
-      "titre": "3. Circulation lymphatique et coopération cellulaire",
-      "explication_complete": [
-        "Le système immunitaire repose sur un réseau de transport sophistiqué : la circulation lymphatique. Le liquide interstitiel baignant les tissus est drainé dans les capillaires lymphatiques pour former la lymphe. Cette dernière circule à sens unique vers les ganglions lymphatiques, puis est épurée avant de rejoindre le système veineux par le canal thoracique.",
-        "La coopération cellulaire est indispensable pour éliminer efficacement les agents infectieux. Elle met en jeu la collaboration étroite entre les macrophages (phagocytes), les lymphocytes T auxiliaires (LT4 ou CD4+) et les lymphocytes B ou T effecteurs. Les macrophages présentent les fragments de l'antigène aux lymphocytes T4.",
-        "Une fois activés par les LT4, les lymphocytes B se différencient en plasmocytes sécréteurs d'anticorps spécifiques, tandis que les lymphocytes T cytotoxiques (LT8) détruisent directement les cellules infectées par un virus ou les cellules cancéreuses."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Coopération cellulaire et équilibre du système immunitaire",
+      "chapeau": "L’efficacité de la défense repose sur un travail d’équipe permanent entre les différentes cellules immunitaires.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "La centralité du lymphocyte T4",
-          "contenu": "Le lymphocyte T4 est le chef d'orchestre de la réponse immunitaire adaptative. Il sécrète des molécules chimiques (interleukines) qui stimulent la multiplication des lymphocytes B et T cytotoxiques.",
-          "conclusion": "La destruction des LT4 par le virus du VIH paralyse l'ensemble du système immunitaire."
+          "lettre": "A",
+          "titre": "Comment les cellules immunitaires coopèrent",
+          "paragraphes": [
+            "Lorsqu’un microbe pénètre dans l’organisme, le **macrophage** le phagocyte et présente des fragments de ses antigènes aux **lymphocytes T4 (auxiliaires)** dans les ganglions lymphatiques.",
+            "Activés, les lymphocytes T4 libèrent des messagers chimiques (interleukines) qui stimulent à la fois la multiplication des **lymphocytes B** (production d’anticorps) et celle des **lymphocytes T8** (destruction des cellules infectées). Sans les lymphocytes T4, la réponse immunitaire spécifique s’effondre : c’est précisément la cible du VIH."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Sens de circulation",
-          "contenu": "La lymphe circule toujours des tissus vers le cœur, en passant obligatoirement par au moins un relais ganglionnaire.",
-          "conclusion": "Il n'y a pas de pompe cardiaque pour la lymphe ; sa circulation est assurée par la contraction des muscles squelettiques et les valvules."
+          "lettre": "B",
+          "titre": "Numération Formule Sanguine (NFS) et suivi médical au Sénégal",
+          "paragraphes": [
+            "Dans les laboratoires d’analyses médicales (hôpitaux de Dakar, Saint-Louis, Kaolack, Thiès…), la **Numération Formule Sanguine (NFS)** compte les cellules du sang. Chez un adulte sain, on compte environ $4\\,000\\text{ à }10\\,000$ leucocytes par $\\text{mm}^3$ de sang.",
+            "Une augmentation importante des leucocytes (**hyperleucocytose**) oriente le médecin vers une infection en cours. À l’inverse, une chute des lymphocytes (notamment des lymphocytes T4) signale une **immunodéficience** qui expose l’organisme aux infections opportunistes."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Macrophage (Phagocytose)} \\xrightarrow{\\text{Présentation de l'antigène}} \\text{Lymphocyte T4} \\xrightarrow{\\text{Interleukines}} \\text{Activation LB et LT8}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "LIEN AVEC LE CHAPITRE SUR LE VIH/SIDA",
+          "contenu": "Les lymphocytes T4 jouent un rôle central de coordination : en les infectant et en les détruisant progressivement, le VIH paralyse toute la coopération immunitaire (anticorps et lymphocytes T tueurs)."
+        }
       ]
+    }
+  ],
+  "conclusion": "Le système immunitaire forme un réseau cohérent couvrant tout le corps : les organes centraux (moelle osseuse et thymus) fabriquent et forment les cellules immunitaires, les organes périphériques (ganglions, rate, amygdales) hébergent leur rencontre avec les antigènes, et la coopération entre macrophages, lymphocytes T4, lymphocytes B et lymphocytes T8 garantit une défense efficace.",
+  "vocabulaire": [
+    {
+      "mot": "Système immunitaire",
+      "sens": "Ensemble des organes, vaisseaux et cellules assurant la défense de l’organisme."
+    },
+    {
+      "mot": "Organes lymphoïdes centraux",
+      "sens": "Moelle osseuse rouge et thymus, lieux de production et de maturation des cellules immunitaires."
+    },
+    {
+      "mot": "Organes lymphoïdes périphériques",
+      "sens": "Ganglions lymphatiques, rate et amygdales, lieux de rencontre entre antigènes et lymphocytes."
+    },
+    {
+      "mot": "Leucocytes",
+      "sens": "Globules blancs du sang comprenant les phagocytes (polynucléaires, monocytes) et les lymphocytes."
+    },
+    {
+      "mot": "Macrophage",
+      "sens": "Grand phagocyte des tissus issu de la transformation d’un monocyte sanguin."
+    },
+    {
+      "mot": "Lymphocyte T4",
+      "sens": "Lymphocyte auxiliaire qui coordonne et stimule les lymphocytes B et T8."
+    },
+    {
+      "mot": "Coopération cellulaire",
+      "sens": "Collaboration indispensable entre macrophages, lymphocytes T4, B et T8 pour éliminer un antigène."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Rôle de la moelle osseuse",
-      "enonce": "Un patient subit une radiothérapie thérapeutique détruisant l'ensemble de sa moelle osseuse rouge. Expliquez les conséquences immédiates de cette destruction sur la composition de son sang et sur ses capacités immunitaires.",
-      "corrige_etapes": [
-        "Étape 1 : Identifier la fonction de la moelle osseuse rouge (siège de l'hématopoïèse, production des globules rouges, des plaquettes et des globules blancs dont les lymphocytes B).",
-        "Étape 2 : Déduire la conséquence sur le sang : apparition d'une anémie (baisse des globules rouges), de troubles de la coagulation (baisse des plaquettes) et d'une leucopénie.",
-        "Étape 3 : Conclure sur le plan immunitaire : incapacité à renouveler les lymphocytes B et les progéniteurs des lymphocytes T, entraînant une immunodéficience sévère."
-      ],
-      "necessite_schema": false
+      "niveau": "Application",
+      "titre": "Classer les organes du système immunitaire",
+      "enonce": "Classez les organes suivants en « Organes lymphoïdes centraux » et « Organes lymphoïdes périphériques », puis donnez le rôle principal de chaque catégorie : Thymus, Rate, Moelle osseuse rouge, Ganglions lymphatiques, Amygdales.",
+      "corrige": "- **Organes lymphoïdes centraux** : **Moelle osseuse rouge** et **Thymus** → assurent la production et la maturation des cellules immunitaires.\n- **Organes lymphoïdes périphériques** : **Rate**, **Ganglions lymphatiques** et **Amygdales** → stockent les lymphocytes matures et sont les lieux de rencontre avec les antigènes.",
+      "necessite_schema": true
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Le ganglion sentinelle de l'aine",
-      "enonce": "Fatou, élève à Saint-Louis, se blesse au gros orteil avec un clou rouillé. Quelques jours plus tard, elle remarque une tuméfaction douloureuse au pli de l'aine (ganglion inguinal). Proposez une explication scientifique rigoureuse de ce phénomène.",
-      "corrige_etapes": [
-        "Étape 1 : Analyser la situation : la plaie au pied constitue une porte d'entrée pour les bactéries présentes sur le clou rouillé.",
-        "Étape 2 : Expliquer le transport : les bactéries et leurs antigènes sont entraînés par la circulation lymphatique ascendante du membre inférieur.",
-        "Étape 3 : Relier au ganglion : la lymphe chargée d'antigènes arrive au premier relais ganglionnaire rencontré, qui est le ganglion inguinal (dans l'aine).",
-        "Étape 4 : Justifier le gonflement : la multiplication locale des lymphocytes spécifiques de cet antigène provoque l'augmentation de taille (adénopathie) et la douleur."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté montrant le trajet de la lymphe depuis le pied (plaie) jusqu'au ganglion inguinal, avec mise en évidence de la prolifération cellulaire."
+      "niveau": "Application",
+      "titre": "Associer chaque cellule immunitaire à sa fonction",
+      "enonce": "Reliez chaque cellule à son rôle principal :\n1. Polynucléaire — 2. Lymphocyte B — 3. Lymphocyte T4 — 4. Lymphocyte T8\n(a) Coordonne et stimule les autres lymphocytes.\n(b) Produit les anticorps spécifiques.\n(c) Détruit par contact les cellules infectées par un virus.\n(d) Réalise une phagocytose rapide des bactéries.",
+      "corrige": "1 → **(d)** (Polynucléaire : phagocytose rapide) ; 2 → **(b)** (Lymphocyte B : production d’anticorps) ; 3 → **(a)** (Lymphocyte T4 : coordination) ; 4 → **(c)** (Lymphocyte T8 : destruction des cellules infectées).",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Maturation et différenciation",
-      "enonce": "On prélève des lymphocytes dans le thymus et dans la moelle osseuse d'un animal de laboratoire. On étudie leur capacité à reconnaître un antigène injecté directement. Discutez des différences attendues dans le comportement de ces deux populations cellulaires.",
-      "corrige_etapes": [
-        "Étape 1 : Les cellules issues de la moelle osseuse comprennent des lymphocytes B immatures et matures. Les cellules immatures ne réagissent pas encore efficacement sans maturation complète.",
-        "Étape 2 : Les cellules issues du thymus sont des lymphocytes T. Ceux prélevés dans la zone médullaire du thymus ont subi la sélection positive et négative : ils sont immunocompétents.",
-        "Étape 3 : Comparaison : les lymphocytes thymiques réagissent spécifiquement aux cellules présentant le soi altéré, tandis que les lymphocytes médullaires immatures nécessitent un contact avec les structures stromales de la moelle pour achever leur différenciation."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Expérience sur le rôle du thymus (souris « nude »)",
+      "enonce": "Certaines souris naissent sans thymus (souris athymiques ou « nude »). On constate qu’elles possèdent des phagocytes et des lymphocytes B, mais aucun lymphocyte T mature. Elles ne peuvent pas rejeter une greffe de peau étrangère et résistent très mal aux infections virales.\n1. Quel rôle du thymus cette observation confirme-t-elle ?\n2. Expliquez pourquoi ces souris ne rejettent pas les greffes étrangères.",
+      "corrige": "1. L’absence de lymphocytes T chez une souris sans thymus confirme que le **thymus est indispensable à la maturation des lymphocytes T**.\n2. Le rejet de greffe (et la lutte contre les virus) dépend de la réponse spécifique à médiation cellulaire assurée par les **lymphocytes T** : en leur absence, la souris ne peut détruire les cellules étrangères de la greffe.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Coopération cellulaire et système immunitaire",
-      "enonce": "Au cours d'une infection virale à Dakar, l'analyse sanguine d'un patient montre une augmentation du taux de lymphocytes T4, puis une prolifération de lymphocytes T8 et de plasmocytes. Rédigez un texte scientifique expliquant l'enchaînement de ces événements physiologiques.",
-      "corrige_etapes": [
-        "Étape 1 : Entrée du virus et phagocytose par les macrophages qui présentent l'antigène viral.",
-        "Étape 2 : Reconnaissance de l'antigène par les lymphocytes T4 (auxiliaires), qui s'activent et se multiplient.",
-        "Étape 3 : Sécrétion d'interleukines par les T4 activés.",
-        "Étape 4 : Stimulation par ces messagers chimiques des lymphocytes B (qui se différencient en plasmocytes producteurs d'anticorps) et des lymphocytes T8 (qui deviennent des lymphocytes T cytotoxiques tueurs de cellules infectées)."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel de la coopération cellulaire : Macrophage -> LT4 -> (Interleukines) -> LB/Plasmocytes et LT8."
+      "niveau": "Approfondissement",
+      "titre": "Interprétation d’une Numération Formule Sanguine (NFS)",
+      "enonce": "Un collégien de Kaolack consulte pour une forte angine avec fièvre et ganglions gonflés au cou. Sa NFS donne : Hématies = $4{,}8 \\times 10^6 /\\text{mm}^3$ (normale : $4{,}5\\text{ à }5{,}5 \\times 10^6$) ; Leucocytes = $16\\,500 /\\text{mm}^3$ (normale : $4\\,000\\text{ à }10\\,000$).\n1. Comparez les résultats du patient aux valeurs normales.\n2. Comment expliquez-vous simultanément le taux élevé de leucocytes et le gonflement des ganglions du cou ?",
+      "corrige": "1. Le taux d’hématies est **normal**, mais le taux de leucocytes est **fortement élevé** ($16\\,500$ contre $10\\,000$ maximum : hyperleucocytose).\n2. L’organisme combat une **infection de la gorge** : la moelle osseuse et les ganglions du cou (organes périphériques proches de l’infection) produisent et multiplient activement les globules blancs pour éliminer les microbes.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Expériences sur l’origine des lymphocytes (irradiation et greffe)",
+      "enonce": "On irradie des souris adultes pour détruire toutes leurs cellules immunitaires (souris sans défenses), puis on constitue trois lots :\n- Lot 1 : souris irradiées + greffe de moelle osseuse uniquement → production de phagocytes, de LB et de LT (défense restaurée).\n- Lot 2 : souris irradiées auxquelles on a retiré le thymus + greffe de moelle osseuse → production de phagocytes et de LB, mais absence de LT.\n- Lot 3 : souris irradiées sans aucune greffe → mort rapide par infection.\n\n1. Que montre la comparaison entre le lot 1 et le lot 3 ?\n2. Que montre la comparaison entre le lot 1 et le lot 2 ?\n3. Déduisez-en le rôle exact de la moelle osseuse et celui du thymus.",
+      "corrige": "1. La comparaison Lot 1 / Lot 3 montre que la **moelle osseuse** suffit à reconstituer l’ensemble des cellules immunitaires chez une souris possédant un thymus.\n2. La comparaison Lot 1 / Lot 2 montre qu’en l’absence de thymus, la moelle osseuse produit toujours les phagocytes et les lymphocytes B, mais **ne peut plus fournir de lymphocytes T matures**.\n3. **Conclusion** : la moelle osseuse est le lieu d’origine de toutes les cellules immunitaires et de maturation des **LB**, tandis que le **thymus** est indispensable à la maturation des **LT**.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Mise en évidence de la coopération cellulaire",
+      "enonce": "On met en culture des cellules immunitaires en présence d’un antigène X (globules rouges de mouton) dans quatre milieux différents et on mesure la production d’anticorps anti-X :\n- Milieu 1 : Macrophages seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 2 : Lymphocytes B seuls + Antigène X → Production très faible.\n- Milieu 3 : Lymphocytes T4 seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 4 : Macrophages + Lymphocytes T4 + Lymphocytes B + Antigène X → Production massive d’anticorps.\n\n1. Quelles cellules sont réellement capables de fabriquer les anticorps ? Justifiez à l’aide des milieux 1, 2 et 3.\n2. Pourquoi la production est-elle massive dans le milieu 4 ?\n3. Quel phénomène immunologique fondamental cette expérience illustre-t-elle ?",
+      "corrige": "1. Seuls les **lymphocytes B** fabriquent les anticorps : ni les macrophages seuls (milieu 1) ni les LT4 seuls (milieu 3) n’en produisent, alors que les LB seuls en produisent faiblement (milieu 2).\n2. Dans le milieu 4, les macrophages présentent l’antigène aux **LT4**, qui stimulent fortement la multiplication et la transformation des **LB** en producteurs massifs d’anticorps.\n3. Cette expérience illustre la **coopération cellulaire**, indispensable à une réponse immunitaire spécifique efficace.",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel organe est un organe lymphoïde primaire (central) ?",
+      "question": "Quels sont les deux organes lymphoïdes centraux chez l’Homme ?",
       "options": [
-        "La rate",
-        "Le thymus",
-        "Le ganglion lymphatique",
-        "L'amygdale"
+        "La rate et les amygdales",
+        "La moelle osseuse rouge et le thymus",
+        "Le foie et les reins",
+        "Les ganglions et les poumons"
       ],
       "correctIndex": 1,
-      "explanation": "Le thymus et la moelle osseuse rouge sont les deux organes lymphoïdes primaires où se déroulent la production et la maturation des lymphocytes."
+      "explanation": "La moelle osseuse rouge et le thymus sont les deux organes lymphoïdes centraux (primaires)."
     },
     {
-      "question": "Où se déroule la maturation complète des lymphocytes B chez l'être humain ?",
+      "question": "Où naissent les lymphocytes B et T ?",
       "options": [
+        "Dans les ganglions",
+        "Dans la moelle osseuse rouge",
         "Dans la rate",
+        "Dans le cœur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toutes les cellules sanguines, y compris les LB et LT, naissent dans la moelle osseuse rouge."
+    },
+    {
+      "question": "Où les lymphocytes B achèvent-ils leur maturation ?",
+      "options": [
         "Dans le thymus",
         "Dans la moelle osseuse rouge",
-        "Dans les ganglions lymphatiques"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les lymphocytes B naissent et achèvent leur maturation au sein de la moelle osseuse rouge."
-    },
-    {
-      "question": "Quelle est la cause principale du gonflement des ganglions lymphatiques lors d'une infection ?",
-      "options": [
-        "Une accumulation de liquide sanguin stagnant",
-        "La multiplication intense des lymphocytes stimulés par l'antigène",
-        "L'obstruction des vaisseaux sanguins par le pathogène",
-        "La destruction des globules rouges"
+        "Dans la vessie",
+        "Dans l’estomac"
       ],
       "correctIndex": 1,
-      "explanation": "Le gonflement (adénopathie) est dû à la prolifération clonale des lymphocytes dans le ganglion au contact de l'antigène."
+      "explanation": "Les lymphocytes B naissent et mûrissent dans la moelle osseuse rouge (B = Bone marrow)."
     },
     {
-      "question": "Quel rôle joue le lymphocyte T4 (ou CD4+) dans le système immunitaire ?",
+      "question": "Où les lymphocytes T achèvent-ils leur maturation ?",
       "options": [
-        "Il détruit directement les cellules infectées par contact direct",
-        "Il filtre la lymphe et capture les bactéries",
-        "Il coordonne la réponse immunitaire en activant les autres lymphocytes",
-        "Il produit des anticorps circulants"
+        "Dans le thymus",
+        "Dans la rate",
+        "Dans les amygdales",
+        "Dans les reins"
       ],
-      "correctIndex": 2,
-      "explanation": "Le lymphocyte T4 est la cellule pivot (auxiliaire) qui active les lymphocytes B et T8 par l'intermédiaire de substances chimiques."
+      "correctIndex": 0,
+      "explanation": "Les lymphocytes T migrent de la moelle osseuse vers le thymus pour devenir matures."
     },
     {
-      "question": "Quel organe lymphoïde secondaire filtre principalement le sang et non la lymphe ?",
+      "question": "Quel organe lymphoïde périphérique filtre principalement le sang ?",
       "options": [
-        "Les ganglions lymphatiques",
+        "Le thymus",
         "La rate",
         "Les amygdales",
-        "Le canal thoracique"
+        "La moelle osseuse"
       ],
       "correctIndex": 1,
-      "explanation": "La rate est intercalée dans la circulation sanguine pour filtrer le sang et détruire les éléments figurés usés ainsi que les pathogènes."
+      "explanation": "La rate filtre le sang ; les ganglions lymphatiques filtrent la lymphe."
     },
     {
-      "question": "Quel est le devenir des lymphocytes T au sein du thymus ?",
+      "question": "Où rencontre-t-on principalement les ganglions lymphatiques ?",
       "options": [
-        "Ils y sont détruits sans exception",
-        "Ils y subissent une sélection rigoureuse (élimination des cellules inadaptées)",
-        "Ils y sécrètent des anticorps",
-        "Ils s'y transforment en globules rouges"
+        "Uniquement dans le cerveau",
+        "Au cou, aux aisselles et à l’aine",
+        "Dans les os des doigts",
+        "À l’intérieur des globules rouges"
       ],
       "correctIndex": 1,
-      "explanation": "Le thymus assure la sélection positive et négative des lymphocytes T pour s'assurer qu'ils reconnaissent le soi et éliminent le non-soi."
+      "explanation": "Les ganglions jalonnent les vaisseaux lymphatiques, notamment au cou, aux aisselles et à l’aine."
+    },
+    {
+      "question": "De quelle cellule sanguine proviennent les macrophages des tissus ?",
+      "options": [
+        "Des hématies",
+        "Des monocytes",
+        "Des plaquettes",
+        "Des lymphocytes B"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les monocytes passent du sang dans les tissus où ils se transforment en macrophages."
+    },
+    {
+      "question": "Quel leucocyte joue le rôle de « chef d’orchestre » en stimulant les LB et les LT8 ?",
+      "options": [
+        "Le polynucléaire",
+        "Le lymphocyte T4 (auxiliaire)",
+        "L’hématie",
+        "La plaquette"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les lymphocytes T4 activent et coordonnent les lymphocytes B et T8."
+    },
+    {
+      "question": "Quelle anomalie sur une NFS signale souvent une infection bactérienne en cours ?",
+      "options": [
+        "Une forte augmentation du nombre de leucocytes",
+        "Une disparition totale des hématies",
+        "Une absence de plasma",
+        "Une baisse de la température"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’hyperleucocytose traduit la mobilisation des globules blancs face à une infection."
+    },
+    {
+      "question": "Que permet la lymphe dans le système immunitaire ?",
+      "options": [
+        "De digérer les lipides dans l’estomac",
+        "De faire circuler les lymphocytes et de drainer les antigènes vers les ganglions",
+        "De fabriquer l’urine",
+        "De coaguler le sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les vaisseaux lymphatiques transportent la lymphe et les cellules immunitaires vers les ganglions."
+    },
+    {
+      "question": "Les plaques de Peyer protègent particulièrement :",
+      "options": [
+        "La paroi de l’intestin",
+        "La rétine de l’œil",
+        "Les os du crâne",
+        "Les reins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les plaques de Peyer sont des amas lymphoïdes situés dans la paroi de l’intestin grêle."
+    },
+    {
+      "question": "Sans coopération avec les lymphocytes T4, la production d’anticorps par les LB est :",
+      "options": [
+        "Inchangée",
+        "Très fortement diminuée",
+        "Multipliée par dix",
+        "Transformée en phagocytose"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les LT4 sont indispensables pour stimuler efficacement les LB et les LT8."
     }
   ],
   "fiche_memo": [
-    "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et la maturation des lymphocytes.",
-    "Les organes lymphoïdes secondaires (ganglions, rate, amygdales) sont les lieux de rencontre entre les lymphocytes et les antigènes.",
-    "La lymphe est un liquide circulant qui draine les espaces tissulaires vers les ganglions lymphatiques.",
-    "Le gonflement des ganglions (adénopathie) traduit la multiplication active des lymphocytes en réponse à une infection.",
-    "Le lymphocyte T4 (CD4+) est le chef d'orchestre indispensable de la réponse immunitaire adaptative.",
-    "La rate filtre le sang, tandis que les ganglions filtrent la lymphe."
+    "Organes centraux (primaires) : Moelle osseuse rouge (naissance de tous les leucocytes + maturation LB) et Thymus (maturation LT).",
+    "Organes périphériques (secondaires) : Ganglions lymphatiques (filtrent la lymphe), Rate (filtre le sang), Amygdales et plaques de Peyer.",
+    "Deux grandes familles de leucocytes : Phagocytes (polynucléaires, monocytes/macrophages) et Lymphocytes (LB, LT4, LT8).",
+    "Coopération cellulaire : Macrophage présente l’antigène → LT4 active LB (anticorps) et LT8 (lyse des cellules infectées).",
+    "NFS normale : $4\\,000\\text{ à }10\\,000$ leucocytes/$\\text{mm}^3$ ; une hausse évoque une infection."
   ],
   "lexique": [
     {
-      "terme": "Organe lymphoïde primaire",
-      "definition": "Organe (moelle osseuse rouge ou thymus) où naissent et/ou mûrissent les cellules immunitaires."
-    },
-    {
-      "terme": "Organe lymphoïde secondaire",
-      "definition": "Structure (ganglion, rate) où les lymphocytes matures rencontrent les antigènes et initient la réponse immunitaire."
-    },
-    {
-      "terme": "Lymphe",
-      "definition": "Liquide biologique circulant dans les vaisseaux lymphatiques, dérivé du liquide interstitiel."
-    },
-    {
-      "terme": "Adénopathie",
-      "definition": "Augmentation anormale du volume d'un ou plusieurs ganglions lymphatiques, témoignant d'une infection."
-    },
-    {
-      "terme": "Coopération cellulaire",
-      "definition": "Ensemble des interactions de signalisation entre macrophages, lymphocytes T4, lymphocytes B et T8 pour éliminer un agent pathogène."
-    },
-    {
       "terme": "Thymus",
-      "definition": "Organe lymphoïde primaire situé dans le thorax, indispensable à la maturation des lymphocytes T."
+      "definition": "Organe lymphoïde central situé derrière le sternum où mûrissent les lymphocytes T."
+    },
+    {
+      "terme": "Rate",
+      "definition": "Organe lymphoïde périphérique abdominal qui filtre le sang et stocke des lymphocytes."
+    },
+    {
+      "terme": "Ganglion lymphatique",
+      "definition": "Petit organe en forme de haricot situé sur les vaisseaux lymphatiques où s’activent les lymphocytes."
+    },
+    {
+      "terme": "NFS",
+      "definition": "Numération Formule Sanguine : analyse biologique mesurant le nombre de chaque type de cellules du sang."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Organes centraux",
+      "front": "Citez les deux organes lymphoïdes centraux et leurs rôles.",
+      "back": "Moelle osseuse rouge (naissance de tous les leucocytes + maturation des LB) et Thymus (maturation des LT)."
+    },
+    {
+      "tag": "Organes périphériques",
+      "front": "Quel est le rôle des ganglions lymphatiques et de la rate ?",
+      "back": "Stocker les lymphocytes matures et servir de lieu de rencontre avec les antigènes (lymphe pour les ganglions, sang pour la rate)."
+    },
+    {
+      "tag": "Cellules",
+      "front": "Comment distinguer un polynucléaire d’un lymphocyte au microscope ?",
+      "back": "Le polynucléaire a un noyau plurilobé ; le lymphocyte a un gros noyau rond occupant presque toute la cellule."
+    },
+    {
+      "tag": "Macrophages",
+      "front": "D’où viennent les macrophages présents dans nos tissus ?",
+      "back": "Ils proviennent des monocytes du sang qui passent dans les tissus et se différencient."
+    },
+    {
+      "tag": "Coopération",
+      "front": "Pourquoi qualifie-t-on le lymphocyte T4 de « chef d’orchestre » ?",
+      "back": "Parce qu’il stimule et coordonne la multiplication des lymphocytes B (anticorps) et des lymphocytes T8 (tueurs)."
+    },
+    {
+      "tag": "Analyse",
+      "front": "Que traduit généralement un taux de leucocytes supérieur à 10 000/mm³ ?",
+      "back": "Une hyperleucocytose, signe fréquent d’une infection en cours."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-  "resume_court": "Ce chapitre étudie l'organisation anatomique et fonctionnelle du système immunitaire, en distinguant les organes lymphoïdes primaires (moelle osseuse et thymus) responsables de la production et de la maturation des lymphocytes, et les organes secondaires (ganglions et rate) où se déroule la réponse immunitaire grâce à la coopération cellulaire."
+  }
 }

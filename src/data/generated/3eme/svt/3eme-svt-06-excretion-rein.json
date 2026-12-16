@@ -1,240 +1,486 @@
 {
   "id": "3eme-svt-06-excretion-rein",
+  "template": "svt_manuel",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "svt",
+  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
   "numero_chapitre": 6,
   "titre_chapitre": "Le rôle du rein dans l’excrétion urinaire et la régulation du milieu intérieur",
+  "resume_court": "Anatomie de l’appareil urinaire et du néphron, comparaison plasma/urine, trois étapes de formation de l’urine (filtration glomérulaire, réabsorption tubulaire, sécrétion tubulaire), régulation hydrominérale (homéostasie) et prévention de l’insuffisance rénale au Sénégal.",
+  "accroche": "Chaque jour, nos deux reins filtrent environ 180 litres de plasma sanguin pour ne rejeter que 1,5 litre d’urine définitive. Comment ces organes de la taille d’un poing éliminent-ils les déchets toxiques sans gaspiller l’eau et les nutriments vitaux ?",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Annoter l'appareil urinaire et décrire le rôle du néphron dans la formation de l'urine.",
-    "Comparer la composition du plasma sanguin et de l'urine normale.",
-    "Expliquer comment le rein maintient constant le milieu intérieur par l'homéostasie."
+    "Annoter l’appareil urinaire et décrire l’organisation microscopique du néphron, unité fonctionnelle du rein.",
+    "Comparer la composition chimique du plasma sanguin et de l’urine normale pour en déduire le rôle épurateur du rein.",
+    "Expliquer les trois étapes de la formation de l’urine : filtration glomérulaire, réabsorption tubulaire et sécrétion tubulaire.",
+    "Montrer comment le rein assure la régulation du milieu intérieur (homéostasie) et identifier les comportements de prévention de l’insuffisance rénale."
   ],
   "prerequis": [
-    "Notions de base sur la circulation sanguine et la composition du sang.",
-    "Connaissance des déchets métaboliques issus de la nutrition cellulaire."
+    "Composition du sang (plasma, globules rouges, globules blancs, plaquettes) et circulation sanguine.",
+    "Production de déchets cellulaires (urée, acide urique, dioxyde de carbone) lors du fonctionnement des organes."
+  ],
+  "introduction": [
+    "En consommant des nutriments et du dioxygène pour produire de l’énergie, toutes les cellules de notre corps fabriquent des **déchets métaboliques**, notamment des déchets azotés toxiques comme l’**urée**, l’**acide urique** et la **créatinine**. Si ces substances s’accumulaient dans le sang, elles provoqueraient une intoxication mortelle.",
+    "Les **reins**, organes principaux de l’appareil urinaire, assurent à la fois l’**excrétion urinaire** (épuration permanente du sang) et la **régulation du milieu intérieur** (maintien constant du volume d’eau et de la concentration en sels minéraux). Comprendre leur fonctionnement permet aussi de mieux prévenir l’insuffisance rénale, en forte progression au Sénégal."
+  ],
+  "problematique": "Comment la structure microscopique du rein (le néphron) permet-elle de fabriquer l’urine à partir du plasma sanguin tout en maintenant constante la composition du milieu intérieur ?",
+  "schemas": [
+    {
+      "id": "svt-3e-06-nephron",
+      "titre": "Structure du néphron et les 3 étapes de formation de l’urine",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure du néphron et formation de l'urine\">\n  <defs>\n    <marker id=\"arrNephBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrNephGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n    <marker id=\"arrNephRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arrNephDark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Le néphron : unité fonctionnelle du rein et 3 étapes de formation de l’urine</text>\n\n  <!-- Fond schématique -->\n  <rect x=\"16\" y=\"38\" width=\"728\" height=\"242\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n\n  <!-- Artériole afférente -->\n  <path d=\"M36 112 L106 112\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M46 112 L88 112\" stroke=\"#ffffff\" stroke-width=\"1.8\" marker-end=\"url(#arrNephDark)\"/>\n\n  <!-- Capsule de Bowman -->\n  <path d=\"M126 78 C88 78 88 178 126 178 L194 178 C210 178 216 164 216 150 L216 146 L252 146\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2.5\"/>\n  <path d=\"M126 94 C104 94 104 162 126 162 L188 162\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Glomérule de Malpighi (peloton capillaire) -->\n  <path d=\"M106 112 C122 96 148 98 152 114 C156 130 124 134 128 148 C132 160 164 154 168 136 C172 118 144 108 164 104 C180 100 186 118 176 128 L176 218\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4.2\" stroke-linecap=\"round\"/>\n\n  <!-- Capillaire péritubulaire en bas -->\n  <path d=\"M176 218 L572 218 C590 218 600 206 600 190 L600 154\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M600 154 L600 250 L108 250\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <text x=\"72\" y=\"254\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1d4ed8\">Veine rénale</text>\n\n  <!-- Tube contourné proximal -->\n  <path d=\"M216 146 C236 146 244 102 268 102 C292 102 296 152 320 152 C340 152 346 114 366 114\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n  <path d=\"M216 146 C236 146 244 102 268 102 C292 102 296 152 320 152 C340 152 346 114 366 114\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n\n  <!-- Anse de Henle -->\n  <path d=\"M366 114 L388 114 L388 228 C388 242 424 242 424 228 L424 114 L446 114\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M366 114 L388 114 L388 228 C388 242 424 242 424 228 L424 114 L446 114\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n\n  <!-- Tube contourné distal -->\n  <path d=\"M446 114 C466 114 472 150 496 150 C520 150 526 106 550 106 C572 106 582 134 618 134\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n  <path d=\"M446 114 C466 114 472 150 496 150 C520 150 526 106 550 106 C572 106 582 134 618 134\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n\n  <!-- Tube collecteur -->\n  <path d=\"M626 74 L626 264\" stroke=\"#b45309\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <path d=\"M626 74 L626 264\" stroke=\"#fde68a\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path d=\"M626 228 L626 258\" stroke=\"#92400e\" stroke-width=\"2\" marker-end=\"url(#arrNephDark)\"/>\n  <text x=\"684\" y=\"252\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">Urine définitive</text>\n  <text x=\"684\" y=\"266\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">(~1,5 L / 24 h)</text>\n\n  <!-- Flèches des 3 étapes -->\n  <!-- Étape A : Filtration -->\n  <path d=\"M148 138 L168 156\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" marker-end=\"url(#arrNephBlue)\"/>\n  <rect x=\"44\" y=\"188\" width=\"114\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"101\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A. Filtration</text>\n  <text x=\"101\" y=\"216\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">eau, glucose, urée</text>\n\n  <!-- Étape B : Réabsorption -->\n  <path d=\"M294 156 L294 206\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrNephGreen)\"/>\n  <path d=\"M326 156 L326 206\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrNephGreen)\"/>\n  <rect x=\"228\" y=\"168\" width=\"140\" height=\"36\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"298\" y=\"183\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">B. Réabsorption</text>\n  <text x=\"298\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">100 % glucose + 99 % eau</text>\n\n  <!-- Étape C : Sécrétion -->\n  <path d=\"M510 208 L510 162\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrNephRed)\"/>\n  <rect x=\"454\" y=\"168\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"519\" y=\"183\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">C. Sécrétion</text>\n  <text x=\"519\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">ions H+, déchets, ac. urique</text>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"54\" cy=\"86\" r=\"10\" fill=\"#dc2626\"/><text x=\"54\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"54\" y1=\"96\" x2=\"62\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"1\"/>\n  <text x=\"72\" y=\"70\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Artériole afférente</text>\n\n  <circle cx=\"148\" cy=\"60\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"148\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"148\" y1=\"70\" x2=\"148\" y2=\"100\" stroke=\"#1e3a5f\" stroke-width=\"1\"/>\n  <text x=\"164\" y=\"63\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Glomérule</text>\n\n  <circle cx=\"222\" cy=\"70\" r=\"10\" fill=\"#b45309\"/><text x=\"222\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"214\" y1=\"78\" x2=\"188\" y2=\"96\" stroke=\"#b45309\" stroke-width=\"1\"/>\n  <text x=\"238\" y=\"74\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Capsule de Bowman</text>\n\n  <circle cx=\"322\" cy=\"74\" r=\"10\" fill=\"#0f766e\"/><text x=\"322\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"322\" y1=\"84\" x2=\"302\" y2=\"106\" stroke=\"#0f766e\" stroke-width=\"1\"/>\n  <text x=\"338\" y=\"78\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Tube contourné proximal</text>\n\n  <circle cx=\"406\" cy=\"264\" r=\"10\" fill=\"#d97706\"/><text x=\"406\" y=\"268\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"406\" y1=\"254\" x2=\"406\" y2=\"240\" stroke=\"#d97706\" stroke-width=\"1\"/>\n  <text x=\"424\" y=\"268\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Anse de Henle</text>\n\n  <circle cx=\"678\" cy=\"96\" r=\"10\" fill=\"#92400e\"/><text x=\"678\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"668\" y1=\"96\" x2=\"636\" y2=\"96\" stroke=\"#92400e\" stroke-width=\"1\"/>\n  <text x=\"692\" y=\"99\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Tube</text>\n  <text x=\"692\" y=\"111\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">collecteur</text>\n\n  <circle cx=\"566\" cy=\"266\" r=\"10\" fill=\"#2563eb\"/><text x=\"566\" y=\"270\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"566\" y1=\"256\" x2=\"566\" y2=\"226\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"582\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Capillaires</text>\n\n  <!-- Bandeau bilan bas -->\n  <rect x=\"16\" y=\"292\" width=\"728\" height=\"36\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#c7d2fe\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e3a5f\">Bilan journalier : 180 L d’urine primitive filtrée − 178,5 L réabsorbés + sécrétion tubulaire = 1,5 L d’urine définitive</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Artériole afférente (apporte le sang riche en déchets au glomérule)"
+        },
+        {
+          "num": 2,
+          "label": "Glomérule de Malpighi (peloton de capillaires où a lieu la filtration)"
+        },
+        {
+          "num": 3,
+          "label": "Capsule de Bowman (recueille l’urine primitive)"
+        },
+        {
+          "num": 4,
+          "label": "Tube contourné proximal (siège majeur de la réabsorption du glucose et de l’eau)"
+        },
+        {
+          "num": 5,
+          "label": "Anse de Henle (participe à la concentration de l’urine)"
+        },
+        {
+          "num": 6,
+          "label": "Tube collecteur (achemine l’urine définitive vers le bassinet puis l’uretère)"
+        },
+        {
+          "num": 7,
+          "label": "Réseau de capillaires péritubulaires (récupère les substances réabsorbées)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel organe relie directement chaque rein à la vessie ?",
+      "options": [
+        "L’urètre",
+        "L’uretère",
+        "L’artère rénale",
+        "Le tube digestif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les deux uretères acheminent l’urine des reins vers la vessie ; l’urètre évacue ensuite l’urine de la vessie vers l’extérieur."
+    },
+    {
+      "question": "Parmi ces constituants, lequel est absent de l’urine normale d’une personne en bonne santé ?",
+      "options": [
+        "L’eau",
+        "L’urée",
+        "Le glucose",
+        "Les sels minéraux"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le glucose est filtré au glomérule puis intégralement réabsorbé par le tube rénal : sa présence dans l’urine (glycosurie) est anormale."
+    },
+    {
+      "question": "Comment appelle-t-on l’unité microscopique fonctionnelle du rein qui fabrique l’urine ?",
+      "options": [
+        "Le neurone",
+        "L’alvéole",
+        "Le néphron",
+        "La villosité"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chaque rein contient environ un million de néphrons (ou tubes urinifères) qui assurent la filtration du sang et la formation de l’urine."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Appareil urinaire et structure du néphron",
-      "explication_complete": [
-        "L'appareil urinaire humain est l'ensemble des organes chargés d'éliminer les déchets azotés issus du métabolisme cellulaire tout en maintenant l'équilibre hydrominéral de l'organisme. Il est constitué de deux reins, organes épurateurs par excellence, de deux uretères qui acheminent l'urine vers la vessie, d'un réservoir musculaire qu'est la vessie, et d'un canal excréteur, l'urètre.",
-        "Le rein, organe brun-rouge en forme de haricot, présente à l'échelle microscopique une unité fonctionnelle et structurale fondamentale appelée le néphron. On dénombre environ un million de néphrons par rein. Chaque néphron est constitué d'une partie vasculaire et d'une partie tubulaire. La partie vasculaire commence par l'artériole afférente qui se ramifie en un peloton capillaire nommé le glomérule de Malpighi, lequel se prolonge par l'artériole efférente. La partie tubulaire débute par la capsule de Bowman, qui entoure le glomérule, et se poursuit par le tube contourné proximal, l'anse de Henle, le tube contourné distal, pour enfin aboutir à un tube collecteur ou canal de Bellini."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Organisation de l’appareil urinaire et du rein",
+      "chapeau": "L’appareil urinaire assure la formation, le stockage temporaire et l’évacuation de l’urine grâce à une architecture très richement vascularisée.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition du néphron",
-          "contenu": "Le néphron est l'unité anatomique et fonctionnelle du rein. C'est le lieu où s'effectue l'élaboration de l'urine à partir du sang."
+          "lettre": "A",
+          "titre": "Les organes de l’appareil urinaire",
+          "paragraphes": [
+            "L’appareil urinaire humain comprend quatre ensembles d’organes : les **deux reins** (organes en forme de haricot situés dans la région lombaire, de part et d’autre de la colonne vertébrale), les **deux uretères** (fins conduits transportant l’urine en continu des reins vers la vessie), la **vessie** (poche musculaire élastique servant de réservoir) et l’**urètre** (canal évacuant l’urine vers l’extérieur lors de la miction).",
+            "Chaque rein reçoit du sang chargé de déchets par l’**artère rénale** (issue de l’aorte) et renvoie du sang épuré par la **veine rénale** (vers la veine cave inférieure). Environ un quart du sang pompé par le cœur à chaque minute traverse les reins."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente",
-          "contenu": "Ne pas confondre l'uretère (canal reliant le rein à la vessie) et l'urètre (canal reliant la vessie vers l'extérieur du corps)."
+          "lettre": "B",
+          "titre": "Structure interne du rein et du néphron",
+          "paragraphes": [
+            "En coupe longitudinale, un rein montre trois zones principales : une zone externe granuleuse appelée **cortex rénal**, une zone interne striée formant des pyramides appelée **médulla** (ou zone médullaire), et une cavité en entonnoir, le **bassinet**, qui collecte l’urine vers l’uretère.",
+            "À l’échelle microscopique, chaque rein renferme environ **1 million de néphrons** (ou tubes urinifères). Chaque néphron associe une partie vasculaire (l’artériole afférente ramifiée en un peloton capillaire nommé **glomérule de Malpighi**) et une partie tubulaire débutant par la **capsule de Bowman**, suivie du **tube contourné proximal**, de l’**anse de Henle**, du **tube contourné distal** et du **tube collecteur**."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Débit de filtration glomérulaire (DFG)} \\approx 125\\text{ mL/min}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "NÉPHRON (TUBE URINIFÈRE)",
+          "contenu": "Unité anatomique et fonctionnelle microscopique du rein constituée d’un glomérule, d’une capsule de Bowman et d’un tube rénal entouré de capillaires, qui élabore l’urine à partir du plasma sanguin."
+        },
+        {
+          "type": "attention",
+          "titre": "NE PAS CONFONDRE URETÈRE ET URÈTRE",
+          "contenu": "Au BFEM, la confusion entre uretère et urètre coûte souvent des points : il y a deux uretères (du rein vers la vessie) et un seul urètre (de la vessie vers l’extérieur)."
+        }
       ]
     },
     {
-      "titre": "2. Formation de l'urine et comparaison avec le plasma",
-      "explication_complete": [
-        "La formation de l'urine à partir du sang s'effectue en trois grandes étapes successives au sein du néphron : la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
-        "La filtration glomérulaire est un processus passif et non sélectif qui se déroule au niveau du glomérule de Malpighi. Sous l'effet de la pression artérielle sanguine, l'eau et les petites molécules dissoutes (glucose, acides aminés, sels minéraux, urée, créatinine) traversent la paroi des capillaires et de la capsule de Bowman pour former l'urine primitive. Les grosses molécules, telles que les protéines plasmatiques (albumine) et les cellules sanguines, sont retenues dans le sang.",
-        "La réabsorption tubulaire est un processus majoritairement actif et sélectif qui se déroule tout au long du tube rénal (tube contourné proximal et anse de Henle). L'organisme récupère la totalité du glucose et des acides aminés, ainsi qu'une grande partie de l'eau et des ions minéraux (\\text{Na}^+, \\text{Cl}^-) indispensables au fonctionnement cellulaire. Ces substances retournent dans les capillaires sanguins péritubulaires.",
-        "La sécrétion tubulaire complète le processus en éliminant directement du sang vers la lumière du tube rénal certains déchets en excès ou des substances toxiques (ions \\text{H}^+, \\text{K}^+, médicaments). Le liquide résiduel ainsi obtenu constitue l'urine définitive, stockée dans la vessie."
+      "chiffre": "II",
+      "titre": "Comparaison plasma/urine et mécanismes de formation de l’urine",
+      "chapeau": "L’analyse comparée du plasma sanguin et de l’urine révèle que le rein agit à la fois comme un filtre sélectif, un organe de récupération et un éliminateur actif de déchets.",
+      "schema_ids": [
+        "svt-3e-06-nephron"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Comparaison du plasma et de l'urine",
-          "contenu": "Pour comparer le plasma et l'urine, on analyse la présence ou l'absence de certains solutés. Le plasma contient des protéines et du glucose. L'urine normale contient de l'urée et des sels minéraux, mais est totalement dépourvue de protéines et de glucose."
+          "lettre": "A",
+          "titre": "Ce que révèle la comparaison du plasma et de l’urine normale",
+          "paragraphes": [
+            "Chez un individu sain, le **plasma sanguin** contient environ $900\\text{ g/L}$ d’eau, $70\\text{ g/L}$ de **protéines**, $1\\text{ g/L}$ de **glucose**, $7\\text{ g/L}$ de sels minéraux et seulement $0{,}3\\text{ g/L}$ d’**urée**. L’**urine normale**, en revanche, ne contient **ni protéines ni glucose**, mais renferme beaucoup d’eau ($950\\text{ g/L}$), des sels minéraux ($10\\text{ à }15\\text{ g/L}$), de l’urée très concentrée ($20\\text{ à }25\\text{ g/L}$), de l’acide urique et de la créatinine.",
+            "Cette comparaison prouve que le rein joue un **rôle de barrière** vis-à-vis des grosses molécules (protéines), un **rôle de récupération** vis-à-vis des nutriments utiles (glucose) et un **rôle de concentration et d’élimination** des déchets azotés (urée, acide urique), ainsi qu’un rôle de synthèse locale pour l’ammoniaque."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Interprétation d'une analyse biologique",
-          "contenu": "Un patient présente une glycosurie (présence de glucose dans l'urine). Cela traduit une défaillance de la réabsorption tubulaire, souvent liée à un diabète sucré où la glycémie dépasse le seuil de réabsorption rénale ($1,6\\text{ g/L}$)."
+          "lettre": "B",
+          "titre": "Les trois étapes de la formation de l’urine dans le néphron",
+          "paragraphes": [
+            "1. **La filtration glomérulaire** : sous l’effet de la pression sanguine dans le glomérule de Malpighi, l’eau et les petites molécules dissoutes (glucose, sels minéraux, urée, acide urique) traversent la paroi capillaire vers la capsule de Bowman. Les grosses molécules (protéines) et les cellules sanguines sont retenues. On obtient environ **$180\\text{ L}$ par jour d’urine primitive** (filtrat glomérulaire).",
+            "2. **La réabsorption tubulaire** : le long du tube rénal, la quasi-totalité de l’eau (environ $99\\,\\%$), **$100\\,\\%$ du glucose** et une partie variable des sels minéraux retournent dans les capillaires péritubulaires. Ce mécanisme empêche la déshydratation et la perte de nutriments.",
+            "3. **La sécrétion tubulaire** : les cellules du tube rénal prélèvent directement dans le sang certains déchets en excès (ions $\\text{H}^+$, acide urique, résidus de médicaments) et synthétisent de l’ammoniaque pour les rejeter dans la lumière du tube. Le liquide final constitue l’**urine définitive** (environ **$1{,}5\\text{ L}$ par jour**)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Urine définitive} = (\\text{Urine primitive}) - (\\text{Réabsorption}) + (\\text{Sécrétion})"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "BILAN DES 3 ÉTAPES DE FORMATION DE L’URINE",
+          "contenu": "Urine définitive = Urine primitive (filtration glomérulaire) − Substances récupérées (réabsorption tubulaire) + Déchets ajoutés (sécrétion tubulaire). La présence de glucose (glycosurie) signale souvent un diabète ; la présence de protéines (protéinurie) traduit une lésion des glomérules."
+        }
       ]
     },
     {
-      "titre": "3. Régulation du milieu intérieur et homéostasie",
-      "explication_complete": [
-        "Le milieu intérieur regroupe le plasma sanguin et le liquide interstitiel qui baignent les cellules. Pour que les cellules de l'organisme fonctionnent de manière optimale, la composition physique et chimique de ce milieu doit demeurer remarquablement constante : c'est l'homéostasie.",
-        "Le rein joue un rôle prépondérant dans cette régulation en ajustant les volumes d'eau et les concentrations en ions éliminés en fonction des besoins de l'organisme. En cas de déshydratation (par forte chaleur à Dakar ou après un effort intense), le volume d'urine excrétée diminue et sa concentration augmente grâce à l'action de l'hormone antidiurétique (ADH) sécrétée par l'hypophyse. À l'inverse, en cas d'excès d'eau, l'urine devient abondante et diluée.",
-        "De même, le rein régule le pH sanguin en éliminant ou en réabsorbant sélectivement les ions hydromONIUM (\\text{H}^+) et les ions bicarbonate (\\text{HCO}_3^-)."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Régulation du milieu intérieur et santé rénale au Sénégal",
+      "chapeau": "Au-delà de l’élimination des déchets, le rein ajuste en permanence la composition du sang pour garantir la survie des cellules.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe de l'homéostasie",
-          "contenu": "L'homéostasie est la capacité de l'organisme à maintenir l'équilibre constant de son milieu intérieur malgré les variations du milieu extérieur."
+          "lettre": "A",
+          "titre": "Maintien de la constance du milieu intérieur (homéostasie)",
+          "paragraphes": [
+            "Le **milieu intérieur** désigne l’ensemble des liquides qui baignent nos cellules (plasma sanguin et lymphe). Sa teneur en eau, en sels minéraux (sodium, potassium) et son acidité ($\\text{pH} \\approx 7{,}4$) doivent rester stables : c’est l’**homéostasie**.",
+            "Le rein adapte la concentration et le volume de l’urine aux apports et aux pertes de l’organisme. En saison chaude à Matam, Kaolack ou Dakar, lorsqu’on transpire abondamment sans boire suffisamment, le cerveau libère l’**hormone antidiurétique (ADH)** : les reins réabsorbent davantage d’eau et produisent une urine peu abondante et jaune foncé. À l’inverse, après une forte consommation d’eau, l’urine devient abondante et très claire."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Insuffisance rénale et gestes de prévention",
+          "paragraphes": [
+            "Lorsque les néphrons sont progressivement détruits, le rein ne parvient plus à épurer le sang : c’est l’**insuffisance rénale chronique**. Les déchets (urée, créatinine) s’accumulent dans le sang et nécessitent un traitement lourd et coûteux : l’**hémodialyse** (rein artificiel) ou une greffe rénale.",
+            "Au Sénégal, les deux premières causes d’insuffisance rénale sont l’**hypertension artérielle** et le **diabète** mal contrôlés, aggravés par une consommation excessive de sel (bouillons culinaires en excès), l’**automédication** (anti-inflammatoires pris sans ordonnance, décoctions de plantes non contrôlées néphrotoxiques) et les produits dépigmentants contenant du mercure. Boire suffisamment d’eau potable ($1{,}5\\text{ à }2\\text{ L/jour}$), limiter le sel et faire contrôler sa tension et sa glycémie protègent efficacement les reins."
+          ]
         }
       ],
-      "formules": [
-        "\\text{pH sanguin normal} \\approx 7{,}4"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "PRÉVENTION DE L’INSUFFISANCE RÉNALE AU SÉNÉGAL",
+          "contenu": "L’insuffisance rénale évolue longtemps sans douleur. Quatre réflexes protègent les néphrons : boire de l’eau potable régulièrement (surtout par forte chaleur), réduire le sel et les bouillons industriels, éviter l’automédication et les produits éclaircissants toxiques, et dépister précocement le diabète et l’hypertension."
+        }
       ]
+    }
+  ],
+  "conclusion": "Grâce à ses deux millions de néphrons, le rein assure deux missions vitales indissociables : l’excrétion urinaire des déchets toxiques issus du métabolisme cellulaire et la régulation précise de l’eau et des sels minéraux du milieu intérieur. Protéger ses reins par une bonne hydratation et une hygiène de vie saine est essentiel pour éviter l’insuffisance rénale.",
+  "vocabulaire": [
+    {
+      "mot": "Excrétion urinaire",
+      "sens": "Élimination hors de l’organisme des déchets métaboliques dissous dans l’urine."
+    },
+    {
+      "mot": "Néphron",
+      "sens": "Unité structurale et fonctionnelle microscopique du rein qui fabrique l’urine."
+    },
+    {
+      "mot": "Filtration glomérulaire",
+      "sens": "Passage passif de l’eau et des petites molécules du sang vers la capsule de Bowman."
+    },
+    {
+      "mot": "Réabsorption tubulaire",
+      "sens": "Retour dans le sang de l’eau, du glucose et des sels minéraux utiles depuis le tube rénal."
+    },
+    {
+      "mot": "Sécrétion tubulaire",
+      "sens": "Rejet actif de certains déchets et ions en excès du sang vers la lumière du tube rénal."
+    },
+    {
+      "mot": "Homéostasie",
+      "sens": "Maintien constant des caractéristiques physiques et chimiques du milieu intérieur."
+    },
+    {
+      "mot": "Glycosurie",
+      "sens": "Présence anormale de glucose dans l’urine, souvent révélatrice d’un diabète sucré."
+    },
+    {
+      "mot": "Protéinurie",
+      "sens": "Présence anormale de protéines dans l’urine, signe d’une altération de la filtration glomérulaire."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Anatomie de l'appareil urinaire et du néphron",
-      "enonce": "1. Citer les quatre principaux organes qui constituent l'appareil urinaire humain.\n2. Définir le néphron et préciser ses deux composantes principales.\n3. Pourquoi qualifie-t-on le glomérule de filtre naturel ?",
-      "corrige_etapes": [
-        "1. L'appareil urinaire comprend : les deux reins, les deux uretères, la vessie et l'urètre.",
-        "2. Le néphron est l'unité fonctionnelle du rein. Il est composé d'une partie vasculaire (glomérule) et d'une partie tubulaire (capsule de Bowman et tube rénal).",
-        "3. Le glomérule est un filtre naturel car sa paroi perméable laisse passer l'eau et les petites molécules tout en retenant les cellules sanguines et les grosses protéines."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'un rein en coupe frontale mettant en évidence le cortex, la médulla, le pelvis rénal, l'artère rénale, la veine rénale et l'uretère."
+      "niveau": "Application",
+      "titre": "Anatomie de l’appareil urinaire et du néphron",
+      "enonce": "1. Citez dans l’ordre les organes traversés par l’urine depuis sa formation jusqu’à son rejet à l’extérieur.\n2. Nommez les deux grandes parties qui constituent un néphron.\n3. Quelle différence de rôle existe-t-il entre l’artère rénale et la veine rénale ?",
+      "corrige": "1. Ordre du trajet de l’urine : **Reins** (néphrons puis bassinet) → **Uretères** → **Vessie** → **Urètre**.\n2. Un néphron comprend une **partie vasculaire** (artériole afférente, glomérule de Malpighi, capillaires péritubulaires) et une **partie tubulaire** (capsule de Bowman, tube contourné proximal, anse de Henle, tube contourné distal, tube collecteur).\n3. L’**artère rénale** apporte au rein du sang riche en déchets (urée, créatinine), tandis que la **veine rénale** ramène dans la circulation générale du sang épuré.",
+      "necessite_schema": true
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Analyse comparative du plasma et de l'urine",
-      "enonce": "Le tableau ci-dessous indique la concentration de certains constituants dans le plasma sanguin et dans l'urine d'un individu sain (exprimée en g/L) :\n- Eau : Plasma = 900 g/L, Urine = 950 g/L\n- Protéines : Plasma = 70 g/L, Urine = 0 g/L\n- Glucose : Plasma = 1 g/L, Urine = 0 g/L\n- Urée : Plasma = 0,3 g/L, Urine = 20 g/L\n\n1. Comparer la concentration de l'urée dans le plasma et dans l'urine. Quelle conclusion en tirez-vous ?\n2. Expliquer l'absence de protéines et de glucose dans l'urine chez un individu sain.",
-      "corrige_etapes": [
-        "1. L'urée est beaucoup plus concentrée dans l'urine ($20\\text{ g/L}$) que dans le plasma ($0{,}3\\text{ g/L}$). Cela montre que le rein concentre les déchets azotés pour les éliminer.",
-        "2. Les protéines sont absentes de l'urine car elles sont trop grosses pour traverser la barrière de filtration glomérulaire. Le glucose est filtré mais totalement réabsorbé au niveau du tube contourné proximal chez un individu sain."
-      ],
+      "niveau": "Application",
+      "titre": "Identifier les 3 étapes de formation de l’urine",
+      "enonce": "Associez chaque phénomène ci-dessous à l’étape correspondante de la formation de l’urine (filtration glomérulaire, réabsorption tubulaire, sécrétion tubulaire) et précisez sa localisation dans le néphron :\n(a) Retour de $100\\,\\%$ du glucose vers les capillaires sanguins.\n(b) Passage de l’eau et de l’urée du sang vers la capsule de Bowman tout en retenant les protéines.\n(c) Rejet direct d’ions $\\text{H}^+$ et de résidus médicamenteux dans le tube rénal.",
+      "corrige": "- **(a) Réabsorption tubulaire**, localisée le long du **tube contourné proximal** (et de l’anse de Henle pour l’eau).\n- **(b) Filtration glomérulaire**, localisée au niveau du **glomérule de Malpighi** et de la **capsule de Bowman**.\n- **(c) Sécrétion tubulaire**, localisée au niveau du **tube contourné** (surtout distal).",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Mécanisme de formation de l'urine",
-      "enonce": "Au cours d'une expérience de physiologie rénale, on mesure le volume de liquide filtré par les glomérules chez un adulte au repos : il est d'environ $180\\text{ L}$ par 24 heures. Pourtant, le volume d'urine définitive excrétée par jour ne dépasse pas $1,5\\text{ L}$.\n1. Calculer le volume de liquide réabsorbé par les tubules rénaux en 24 heures.\n2. Nommer et décrire brièvement le phénomène biologique responsable de cette différence.",
-      "corrige_etapes": [
-        "1. Volume réabsorbé = Volume filtré - Volume éliminé = $180\\text{ L} - 1{,}5\\text{ L} = 178{,}5\\text{ L}$ par jour.",
-        "2. Ce phénomène est la réabsorption tubulaire. Elle permet à l'organisme de récupérer l'eau et les substances nutritives utiles pour éviter la déshydratation et la perte de nutriments essentiels."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Calcul du volume réabsorbé par les reins",
+      "enonce": "Chez un adulte en bonne santé, les glomérules filtrent environ $180\\text{ L}$ de plasma en 24 heures. Le volume d’urine définitive éliminé sur la même durée est de $1{,}5\\text{ L}$.\n1. Calculez le volume d’eau réabsorbé par les tubules rénaux en 24 heures.\n2. Calculez le pourcentage d’eau réabsorbée par rapport au volume filtré.\n3. Expliquez ce qui arriverait à un individu si la réabsorption tubulaire s’arrêtait brutalement.",
+      "corrige": "1. Volume réabsorbé : $180\\text{ L} - 1{,}5\\text{ L} = \\mathbf{178{,}5\\text{ L}}$ en 24 heures.\n2. Pourcentage réabsorbé : $\\frac{178{,}5}{180} \\times 100 \\approx \\mathbf{99{,}17\\,\\%}$.\n3. Sans réabsorption tubulaire, l’organisme perdrait en quelques minutes plusieurs litres d’eau, de glucose et de sels minéraux, entraînant une **déshydratation mortelle** rapide.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Pathologie rénale et homéostasie au Sénégal",
-      "enonce": "Un habitant de Touba âgé de 55 ans se rend à l'hôpital pour des examens médicaux de routine. Les résultats biologiques révèlent la présence anormale de protéines (protéinurie) et de glucose (glycosurie) dans son urine, ainsi qu'une élévation de la créatinine sanguine.\n1. Indiquez la structure rénale dont le dysfonctionnement est probablement à l'origine de la protéinurie.\n2. Sachant que la glycémie à jeun de ce patient est de $2,2\\text{ g/L}$ (valeur normale entre $0,8$ et $1,1\\text{ g/L}$), expliquez l'apparition du glucose dans son urine.\n3. Quel est l'impact de ce dysfonctionnement sur l'homéostasie du milieu intérieur ?",
-      "corrige_etapes": [
-        "1. La protéinurie traduit une altération de la barrière de filtration glomérulaire au niveau de la capsule de Bowman et du glomérule.",
-        "2. La glycémie dépasse largement le seuil rénal de réabsorption ($1,6\\text{ g/L}$). Le tube contourné ne peut plus réabsorber tout le glucose filtré, le surplus se retrouve donc dans l'urine (glycosurie).",
-        "3. Ce dysfonctionnement perturbe l'homéostasie en entraînant la perte de nutriments essentiels, une altération de la composition ionique et un déséquilibre de la pression osmotique du milieu intérieur."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Adaptation du rein à la chaleur et à l’hydratation",
+      "enonce": "Deux élèves de 3ème de Saint-Louis réalisent un match de football en plein après-midi. Moussa boit régulièrement de l’eau avant et après le match ; Fatou oublie sa gourde et ne boit rien pendant 4 heures.\n1. Comparez l’aspect et le volume probables des urines de Moussa et de Fatou le soir.\n2. Expliquez le mécanisme physiologique qui permet au rein de Fatou de limiter sa perte d’eau.",
+      "corrige": "1. Les urines de **Moussa** (bien hydraté) seront **abondantes et claires** (diluées). Celles de **Fatou** (déshydratée par la transpiration) seront **peu abondantes et jaune foncé** (concentrées).\n2. Chez Fatou, la baisse de la teneur en eau du sang stimule la sécrétion d’**hormone antidiurétique (ADH)**, qui augmente la **réabsorption d’eau** au niveau des tubes rénaux pour économiser l’eau et maintenir l’homéostasie.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Comparaison plasma, urine primitive et urine définitive",
+      "enonce": "Le tableau suivant donne la concentration (en $\\text{g/L}$) de quatre substances chez un sujet sain :\n- Protéines : Plasma = $70$ ; Urine primitive = $0$ ; Urine définitive = $0$\n- Glucose : Plasma = $1{,}0$ ; Urine primitive = $1{,}0$ ; Urine définitive = $0$\n- Urée : Plasma = $0{,}3$ ; Urine primitive = $0{,}3$ ; Urine définitive = $20$\n- Acide urique : Plasma = $0{,}03$ ; Urine primitive = $0{,}03$ ; Urine définitive = $0{,}6$\n\n1. Comparez la composition du plasma et de l’urine primitive. Quel rôle du glomérule cela met-il en évidence ?\n2. Comparez la concentration en glucose dans l’urine primitive et dans l’urine définitive. Quel phénomène explique cette différence ?\n3. Comment évolue la concentration en urée entre l’urine primitive et l’urine définitive ? Expliquez pourquoi.",
+      "corrige": "1. L’urine primitive a la même composition que le plasma pour le glucose, l’urée et l’acide urique, mais ne contient **aucune protéine**. Cela prouve que le glomérule joue un rôle de **filtre sélectif** qui retient les grosses molécules (protéines).\n2. Le glucose passe de $1{,}0\\text{ g/L}$ dans l’urine primitive à **$0\\text{ g/L}$** dans l’urine définitive : il subit une **réabsorption tubulaire totale** ($100\\,\\%$) le long du tube contourné proximal.\n3. La concentration en urée passe de $0{,}3\\text{ g/L}$ à **$20\\text{ g/L}$** (elle est multipliée par environ 66). Cela s’explique par la réabsorption massive de l’eau ($99\\,\\%$) alors que l’urée reste dans le tube, ce qui la concentre fortement.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BFEM — Interprétation d’analyses urinaires et prévention",
+      "enonce": "Lors d’une campagne de dépistage gratuit à l’hôpital régional de Thiès, on réalise des analyses urinaires chez deux patients :\n- Patient A : glycémie à jeun = $2{,}4\\text{ g/L}$ (normale $\\le 1{,}1\\text{ g/L}$), présence de glucose dans l’urine, absence de protéines.\n- Patient B : glycémie normale ($0{,}95\\text{ g/L}$), absence de glucose dans l’urine, présence importante de protéines dans l’urine et hypertension artérielle ancienne.\n\n1. Nommez l’anomalie urinaire présentée par le patient A et expliquez son origine.\n2. Nommez l’anomalie présentée par le patient B et indiquez quelle structure du néphron est probablement altérée.\n3. Proposez trois mesures concrètes de prévention contre l’insuffisance rénale.",
+      "corrige": "1. Le patient A présente une **glycosurie** (présence de glucose dans l’urine). Sa glycémie ($2{,}4\\text{ g/L}$) dépasse le seuil maximal de réabsorption rénale ($\\approx 1{,}6\\text{ à }1{,}8\\text{ g/L}$) : le tube rénal ne peut plus réabsorber tout le glucose filtré, signe probable d’un **diabète sucré**.\n2. Le patient B présente une **protéinurie** (albumine dans l’urine). Elle traduit une lésion de la **barrière de filtration glomérulaire** (glomérule de Malpighi / capsule de Bowman), souvent fragilisée par une hypertension artérielle non traitée.\n3. Trois mesures de prévention : (a) boire $1{,}5\\text{ à }2\\text{ L}$ d’eau potable par jour ; (b) réduire sa consommation de sel et surveiller régulièrement sa tension artérielle et sa glycémie ; (c) éviter l’automédication (anti-inflammatoires, plantes toxiques) et les produits dépigmentants.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le nom de l'unité fonctionnelle du rein ?",
+      "question": "Quelle est l’unité anatomique et fonctionnelle du rein ?",
       "options": [
         "Le neurone",
         "Le néphron",
-        "L'alvéole",
-        "L'hématie"
+        "L’alvéole",
+        "L’axone"
       ],
       "correctIndex": 1,
-      "explanation": "Le néphron est l'unité structurale et fonctionnelle du rein qui produit l'urine."
+      "explanation": "Chaque rein contient environ un million de néphrons qui élaborent l’urine."
     },
     {
-      "question": "Où se produit principalement la filtration glomérulaire ?",
+      "question": "Quel vaisseau apporte au rein le sang chargé de déchets azotés ?",
       "options": [
-        "Dans l'anse de Henle",
+        "La veine rénale",
+        "L’artère rénale",
+        "L’uretère",
+        "La veine cave"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’artère rénale amène le sang à épurer vers les reins."
+    },
+    {
+      "question": "Où se déroule la filtration glomérulaire ?",
+      "options": [
         "Dans la vessie",
-        "Dans le glomérule de Malpighi",
+        "Dans l’urètre",
+        "Entre le glomérule de Malpighi et la capsule de Bowman",
         "Dans le tube collecteur"
       ],
       "correctIndex": 2,
-      "explanation": "La filtration glomérulaire s'effectue au niveau du glomérule de Malpighi grâce à la pression artérielle."
+      "explanation": "La pression sanguine filtre le plasma à travers la paroi du glomérule vers la capsule de Bowman."
     },
     {
-      "question": "Parmi ces substances, laquelle ne se trouve pas dans l'urine normale d'un individu sain ?",
+      "question": "Pourquoi les protéines plasmatiques sont-elles absentes de l’urine normale ?",
       "options": [
-        "L'urée",
-        "L'eau",
+        "Elles sont détruites dans la vessie",
+        "Elles sont trop grosses pour traverser le filtre glomérulaire",
+        "Elles sont transformées en urée dans l’uretère",
+        "Le sang ne contient pas de protéines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le filtre glomérulaire retient les grosses molécules comme les protéines et les cellules sanguines."
+    },
+    {
+      "question": "Quel est le devenir du glucose filtré dans l’urine primitive chez un sujet sain ?",
+      "options": [
+        "Il est entièrement éliminé dans l’urine définitive",
+        "Il est totalement réabsorbé (100 %) par le tube rénal",
+        "Il est transformé en protéines",
+        "Il reste bloqué dans le glomérule"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tube contourné proximal réabsorbe 100 % du glucose vers le sang tant que la glycémie reste normale."
+    },
+    {
+      "question": "Quel volume approximatif d’urine primitive est filtré chaque jour par nos deux reins ?",
+      "options": [
+        "1,5 litre",
+        "15 litres",
+        "180 litres",
+        "500 litres"
+      ],
+      "correctIndex": 2,
+      "explanation": "Environ 180 L d’urine primitive sont filtrés par 24 h, mais 99 % sont réabsorbés."
+    },
+    {
+      "question": "Quel est le principal déchet azoté éliminé dans l’urine humaine ?",
+      "options": [
         "Le glucose",
-        "Les sels minéraux"
+        "L’urée",
+        "L’albumine",
+        "L’amidon"
       ],
-      "correctIndex": 2,
-      "explanation": "Le glucose est totalement réabsorbé par le tube rénal chez un individu sain et ne doit pas figurer dans l'urine normale."
+      "correctIndex": 1,
+      "explanation": "L’urée, issue de la dégradation des protéines, est fortement concentrée dans l’urine (~20 g/L)."
     },
     {
-      "question": "Qu'appelle-t-on l'homéostasie ?",
+      "question": "Que désigne le terme « glycosurie » ?",
       "options": [
-        "La destruction des globules rouges",
+        "La présence de sang dans l’urine",
+        "La présence anormale de glucose dans l’urine",
+        "L’absence totale d’urine",
+        "La présence d’urée dans le plasma"
+      ],
+      "correctIndex": 1,
+      "explanation": "La glycosurie correspond à la présence de glucose dans l’urine, souvent associée au diabète."
+    },
+    {
+      "question": "Que révèle une protéinurie persistante lors d’une analyse médicale ?",
+      "options": [
+        "Une excellente hydratation",
+        "Une atteinte probable de la barrière de filtration glomérulaire",
+        "Un manque de sucre",
+        "Une simple fatigue musculaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les protéines ne doivent pas passer le glomérule : leur présence dans l’urine signale une lésion glomérulaire."
+    },
+    {
+      "question": "Que signifie le terme « homéostasie » ?",
+      "options": [
+        "La coagulation du sang",
         "Le maintien de la constance du milieu intérieur",
-        "L'élimination de la sueur par la peau",
-        "La fabrication des hormones pancréatiques"
+        "La digestion des glucides",
+        "La production de globules rouges"
       ],
       "correctIndex": 1,
-      "explanation": "L'homéostasie désigne la stabilité du milieu intérieur indispensable au bon fonctionnement cellulaire."
+      "explanation": "L’homéostasie est la capacité de l’organisme à garder stable la composition de son milieu intérieur."
     },
     {
-      "question": "Quel canal achemine l'urine du rein vers la vessie ?",
+      "question": "En cas de forte chaleur et de déshydratation, comment évolue l’urine ?",
       "options": [
-        "L'urètre",
-        "L'uretère",
-        "Le canal déférent",
-        "Le tube collecteur"
+        "Elle devient abondante et incolore",
+        "Elle devient peu abondante et concentrée (jaune foncé)",
+        "Elle contient soudain du glucose",
+        "Elle ne contient plus d’urée"
       ],
       "correctIndex": 1,
-      "explanation": "L'uretère est le conduit musculaire reliant chaque rein à la vessie."
+      "explanation": "Sous l’action de l’ADH, le rein réabsorbe davantage d’eau pour économiser les réserves hydriques."
     },
     {
-      "question": "Quelle hormone régule la réabsorption de l'eau par le rein en cas de déshydratation ?",
+      "question": "Parmi ces facteurs, lequel protège les reins contre l’insuffisance rénale ?",
       "options": [
-        "L'insuline",
-        "L'adrénaline",
-        "L'hormone antidiurétique (ADH)",
-        "La thyroxine"
+        "L’automédication par anti-inflammatoires",
+        "Une consommation très élevée de sel",
+        "Une hydratation régulière à l’eau potable et le contrôle de la tension artérielle",
+        "L’utilisation de produits dépigmentants"
       ],
       "correctIndex": 2,
-      "explanation": "L'hormone antidiurétique favorise la réabsorption de l'eau au niveau des tubules rénaux pour concentrer l'urine."
+      "explanation": "Bien s’hydrater, limiter le sel et contrôler la tension et la glycémie préservent les néphrons."
     }
   ],
   "fiche_memo": [
-    "Le rein assure deux fonctions majeures : l'excrétion des déchets azotés et la régulation de l'homéostasie.",
-    "L'unité fonctionnelle du rein est le néphron, constitué du glomérule et du tubule rénal.",
-    "La formation de l'urine comporte trois étapes : la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
-    "L'urine normale contient de l'eau, de l'urée, de l'acide urique et des sels minéraux, mais pas de protéines ni de glucose.",
-    "L'homéostasie correspond au maintien de l'équilibre hydrominéral et acido-basique du milieu intérieur.",
-    "Une anomalie de la filtration se manifeste par une protéinurie, tandis qu'un dépassement du seuil de réabsorption provoque une glycosurie."
+    "Appareil urinaire : 2 reins (fabrication) → 2 uretères (transport) → vessie (stockage) → urètre (évacuation).",
+    "Le néphron (~1 million/rein) = glomérule de Malpighi + capsule de Bowman + tube rénal + capillaires.",
+    "Plasma vs Urine normale : pas de protéines ni de glucose dans l’urine ; urée très concentrée ($20\\text{ g/L}$ vs $0{,}3\\text{ g/L}$).",
+    "3 étapes : (1) Filtration glomérulaire ($180\\text{ L/j}$ d’urine primitive), (2) Réabsorption tubulaire ($100\\,\\%$ glucose, $99\\,\\%$ eau), (3) Sécrétion tubulaire → $1{,}5\\text{ L/j}$ d’urine définitive.",
+    "Homéostasie : le rein régule le volume d’eau (grâce à l’ADH), les sels minéraux et le pH sanguin ($\\approx 7{,}4$).",
+    "Prévention au Sénégal : boire assez d’eau, limiter le sel, surveiller tension et diabète, éviter l’automédication."
   ],
   "lexique": [
     {
-      "terme": "Néphron",
-      "definition": "Unité anatomique et fonctionnelle du rein composée d'un glomérule vasculaire et d'un tubule rénal."
+      "terme": "Uretère",
+      "definition": "Canal musculaire reliant un rein à la vessie pour acheminer l’urine."
     },
     {
       "terme": "Glomérule",
-      "definition": "Peloton de capillaires sanguins situé au début du néphron où se réalise la filtration du plasma."
+      "definition": "Peloton de capillaires sanguins logé dans la capsule de Bowman où s’opère la filtration."
     },
     {
-      "terme": "Homéostasie",
-      "definition": "Capacité de l'organisme à maintenir la constance des paramètres physico-chimiques du milieu intérieur."
+      "terme": "Urine primitive",
+      "definition": "Filtrat glomérulaire contenant eau, glucose, sels minéraux et déchets, mais sans protéines."
     },
     {
-      "terme": "Glycosurie",
-      "definition": "Présence anormale de glucose dans l'urine, traduisant souvent un diabète."
+      "terme": "ADH",
+      "definition": "Hormone antidiurétique qui stimule la réabsorption d’eau par les reins en cas de déshydratation."
     },
     {
-      "terme": "Protéinurie",
-      "definition": "Présence anormale de protéines dans l'urine, révélant une altération de la barrière de filtration rénale."
+      "terme": "Hémodialyse",
+      "definition": "Technique médicale d’épuration artificielle du sang chez les patients en insuffisance rénale sévère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Anatomie",
+      "front": "Quelle est la différence entre l’uretère et l’urètre ?",
+      "back": "Les deux uretères relient les reins à la vessie ; l’urètre (unique) évacue l’urine de la vessie vers l’extérieur."
     },
     {
-      "terme": "Urée",
-      "definition": "Principal déchet azoté issu du métabolisme des protéines, éliminé par l'urine."
+      "tag": "Néphron",
+      "front": "Quelles sont les 3 étapes de formation de l’urine ?",
+      "back": "1) Filtration glomérulaire, 2) Réabsorption tubulaire, 3) Sécrétion tubulaire."
+    },
+    {
+      "tag": "Analyse",
+      "front": "Pourquoi n’y a-t-il ni protéines ni glucose dans l’urine normale ?",
+      "back": "Les protéines sont trop grosses pour être filtrées ; le glucose est filtré mais réabsorbé à 100 % par le tube rénal."
+    },
+    {
+      "tag": "Chiffres clés",
+      "front": "Volume d’urine primitive filtrée vs volume d’urine définitive par jour ?",
+      "back": "Environ 180 L d’urine primitive filtrée pour seulement 1,5 L d’urine définitive (99 % d’eau réabsorbée)."
+    },
+    {
+      "tag": "Homéostasie",
+      "front": "Comment le rein réagit-il lors d’une déshydratation ?",
+      "back": "Sous l’effet de l’ADH, il réabsorbe davantage d’eau et produit une urine peu abondante et concentrée."
+    },
+    {
+      "tag": "Pathologie",
+      "front": "Que signifient glycosurie et protéinurie ?",
+      "back": "Glycosurie = glucose dans l’urine (souvent diabète) ; Protéinurie = protéines dans l’urine (lésion glomérulaire)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-  "resume_court": "Ce chapitre détaille l'anatomie de l'appareil urinaire et le rôle fondamental du néphron dans l'élaboration de l'urine par filtration, réabsorption et sécrétion, tout en expliquant la régulation homéostatique du milieu intérieur."
+  }
 }

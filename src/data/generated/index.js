@@ -19901,3676 +19901,7116 @@ export const GENERATED_CHAPTERS_RAW = [
   },
   {
     "id": "3eme-svt-01-systeme-nerveux",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 1 : Thème I — Fonction de relation",
     "numero_chapitre": 1,
     "titre_chapitre": "Le fonctionnement du système nerveux",
+    "resume_court": "Organisation du système nerveux central et périphérique, structure du neurone, distinction entre mouvement volontaire (cerveau) et acte réflexe médullaire (arc réflexe à 5 maillons), expérience de Bell-Magendie et règles d’hygiène du système nerveux.",
+    "accroche": "Lorsque tu retires brusquement ta main d’une marmite brûlante de thiéboudienne avant même d’avoir ressenti la douleur, ton corps a réagi en une fraction de seconde sans attendre la décision du cerveau. Comment le système nerveux pilote-t-il à la fois nos gestes réfléchis et nos réflexes de protection ?",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Distinguer le mouvement volontaire lié au cerveau du réflexe médullaire lié à la moelle épinière.",
-      "Tracer le trajet de l'influx nerveux dans un arc réflexe.",
-      "Décrire l'organisation anatomique et fonctionnelle du système nerveux.",
-      "Expliquer les règles d'hygiène et de protection du système nerveux."
+      "Décrire l’organisation anatomique du système nerveux (centres nerveux, nerfs) et la structure microscopique du neurone.",
+      "Distinguer un mouvement volontaire élaboré par le cerveau d’un acte réflexe médullaire involontaire.",
+      "Schématiser et annoter le trajet de l’influx nerveux dans un arc réflexe médullaire en précisant le rôle des racines dorsale et ventrale.",
+      "Expliquer les règles d’hygiène indispensables à la préservation du système nerveux et les dangers des substances psychoactives."
     ],
     "prerequis": [
-      "Notions de base sur les organes des sens et les muscles.",
-      "Observation macroscopique d'organes lors d'activités pratiques antérieures."
+      "Rôle général des organes des sens (peau, œil, oreille) et des muscles squelettiques dans le mouvement.",
+      "Notion de cellule comme unité de structure et de fonctionnement des êtres vivants."
+    ],
+    "introduction": [
+      "La **fonction de relation** permet à l’être humain de percevoir son environnement, de traiter les informations reçues et d’y répondre par des comportements adaptés. Au cœur de cette coordination se trouve le **système nerveux**, un réseau de communication rapide qui relie les **organes récepteurs** (organes des sens) aux **organes effecteurs** (muscles et glandes) grâce à des signaux électriques appelés **influx nerveux**.",
+      "Selon la situation, nos mouvements sont soit **volontaires** et conscients (comme écrire une rédaction au BFEM), soit **réflexes** et automatiques (comme retirer sa main d’un objet brûlant). L’étude de l’organisation nerveuse et de l’**arc réflexe médullaire** révèle la précision de ce système fragile qu’il convient de protéger par une hygiène de vie rigoureuse."
+    ],
+    "problematique": "Comment le système nerveux est-il organisé pour élaborer et transmettre l’influx nerveux lors d’un acte volontaire ou d’un réflexe médullaire, et comment préserver son bon fonctionnement ?",
+    "schemas": [
+      {
+        "id": "3e-svt-01-arc-reflexe",
+        "titre": "Schéma fonctionnel de l’arc réflexe médullaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l'arc réflexe médullaire\">\n  <defs>\n    <marker id=\"arrSens1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrMot1\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Trajet de l’influx nerveux dans un arc réflexe médullaire</text>\n\n  <!-- Stimulus & Peau (Récepteur) -->\n  <rect x=\"24\" y=\"64\" width=\"112\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <path d=\"M24 84 L136 84\" stroke=\"#d97706\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/>\n  <text x=\"80\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Stimulus (chaleur)</text>\n  <text x=\"80\" y=\"104\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Peau (Récepteur)</text>\n  <text x=\"80\" y=\"119\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">terminaisons sensitives</text>\n\n  <!-- Muscle (Effecteur) -->\n  <path d=\"M36 226 Q80 198 124 226 Q138 236 124 246 Q80 274 36 246 Q22 236 36 226 Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <path d=\"M46 236 L114 236\" stroke=\"#ef4444\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/>\n  <text x=\"80\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Muscle</text>\n  <text x=\"80\" y=\"246\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(Effecteur)</text>\n\n  <!-- Moelle épinière (coupe transversale) -->\n  <ellipse cx=\"565\" cy=\"172\" rx=\"122\" ry=\"96\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"2.2\"/>\n  <!-- Sillons médullaires -->\n  <line x1=\"565\" y1=\"76\" x2=\"565\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.4\"/>\n  <path d=\"M560 268 L565 236 L570 268\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n  <!-- Substance grise en forme de papillon / H -->\n  <path d=\"M530 112 C518 112 510 132 516 154 C520 166 520 178 512 192 C504 208 514 232 532 232 C544 232 548 206 554 192 L576 192 C582 206 586 232 598 232 C616 232 626 208 618 192 C610 178 610 166 614 154 C620 132 612 112 600 112 C588 112 582 142 576 154 L554 154 C548 142 542 112 530 112 Z\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.6\"/>\n  <!-- Canal de l'épendyme -->\n  <circle cx=\"565\" cy=\"173\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n  <text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">Face dorsale (arrière)</text>\n  <text x=\"565\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">Face ventrale (avant)</text>\n  <text x=\"646\" y=\"175\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Substance</text>\n  <text x=\"646\" y=\"187\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">blanche</text>\n  <text x=\"598\" y=\"175\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">Subst.</text>\n  <text x=\"598\" y=\"186\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#1e293b\">grise</text>\n\n  <!-- Gaine du nerf rachidien mixte -->\n  <rect x=\"216\" y=\"148\" width=\"114\" height=\"44\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"273\" y=\"142\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Nerf rachidien (mixte)</text>\n\n  <!-- Voie sensitive (bleu) : Peau -> Ganglion spinal -> Corne dorsale -->\n  <path d=\"M136 98 C190 98 195 162 235 162 L320 162 C365 162 380 116 420 116 L516 124\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" marker-end=\"url(#arrSens1)\"/>\n  <!-- Ganglion spinal sur la racine dorsale -->\n  <ellipse cx=\"424\" cy=\"116\" rx=\"22\" ry=\"12\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"424\" cy=\"116\" r=\"5\" fill=\"#1d4ed8\"/>\n  <!-- Flèche intermédiaire sensitive -->\n  <path d=\"M250 162 L292 162\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\" marker-end=\"url(#arrSens1)\"/>\n\n  <!-- Interneurone (vert) dans la substance grise -->\n  <path d=\"M524 130 C534 152 534 184 526 206\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.4\"/>\n  <circle cx=\"531\" cy=\"168\" r=\"5\" fill=\"#0f766e\"/>\n\n  <!-- Voie motrice (rouge) : Corne ventrale -> Racine ventrale -> Muscle -->\n  <circle cx=\"524\" cy=\"212\" r=\"5.5\" fill=\"#dc2626\"/>\n  <path d=\"M518 214 L418 224 C378 224 365 178 320 178 L235 178 C195 178 190 236 132 236\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" marker-end=\"url(#arrMot1)\"/>\n  <!-- Flèche intermédiaire motrice -->\n  <path d=\"M294 178 L252 178\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" marker-end=\"url(#arrMot1)\"/>\n\n  <!-- Pastilles numérotées 1 à 6 -->\n  <!-- 1: Récepteur -->\n  <circle cx=\"40\" cy=\"54\" r=\"11\" fill=\"#d97706\"/><text x=\"40\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">1</text>\n\n  <!-- 2: Fibre sensitive & racine dorsale -->\n  <circle cx=\"424\" cy=\"84\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"424\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">2</text>\n  <line x1=\"424\" y1=\"95\" x2=\"424\" y2=\"104\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"366\" y=\"74\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">Racine dorsale (sensitive)</text>\n  <text x=\"366\" y=\"87\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">+ ganglion spinal</text>\n\n  <!-- 3: Moelle épinière -->\n  <circle cx=\"678\" cy=\"94\" r=\"11\" fill=\"#334155\"/><text x=\"678\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">3</text>\n  <line x1=\"668\" y1=\"100\" x2=\"646\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"694\" y=\"91\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Moelle</text>\n  <text x=\"694\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">épinière</text>\n\n  <!-- 4: Interneurone -->\n  <circle cx=\"468\" cy=\"170\" r=\"11\" fill=\"#0f766e\"/><text x=\"468\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">4</text>\n  <line x1=\"479\" y1=\"170\" x2=\"524\" y2=\"168\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"454\" y=\"167\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Interneurone</text>\n  <text x=\"454\" y=\"179\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">(relais synaptique)</text>\n\n  <!-- 5: Racine ventrale / nerf moteur -->\n  <circle cx=\"424\" cy=\"256\" r=\"11\" fill=\"#dc2626\"/><text x=\"424\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">5</text>\n  <line x1=\"424\" y1=\"245\" x2=\"424\" y2=\"225\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"366\" y=\"256\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Racine ventrale (motrice)</text>\n  <text x=\"366\" y=\"269\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">influx moteur centrifuge</text>\n\n  <!-- 6: Effecteur -->\n  <circle cx=\"40\" cy=\"276\" r=\"11\" fill=\"#991b1b\"/><text x=\"40\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#ffffff\">6</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Sens de l’influx : Récepteur (1) → Voie sensitive (2) → Moelle épinière (3–4) → Voie motrice (5) → Effecteur (6).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Récepteur sensoriel (peau : terminaisons nerveuses qui captent le stimulus)"
+          },
+          {
+            "num": 2,
+            "label": "Voie sensitive : nerf sensitif et racine dorsale portant le ganglion spinal (influx centripète)"
+          },
+          {
+            "num": 3,
+            "label": "Centre nerveux : moelle épinière (substance blanche périphérique et substance grise centrale en papillon)"
+          },
+          {
+            "num": 4,
+            "label": "Interneurone (neurone d’association assurant le relais synaptique dans la substance grise)"
+          },
+          {
+            "num": 5,
+            "label": "Voie motrice : racine ventrale et nerf moteur (influx centrifuge)"
+          },
+          {
+            "num": 6,
+            "label": "Effecteur (muscle qui se contracte pour exécuter le mouvement réflexe)"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel organe constitue le centre nerveux d’un réflexe médullaire (comme le retrait de la main devant une brûlure) ?",
+        "options": [
+          "Le cerveau",
+          "La moelle épinière",
+          "Le cervelet",
+          "Le nerf sciatique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans un réflexe médullaire, c’est la moelle épinière qui reçoit le message sensitif et élabore directement la réponse motrice."
+      },
+      {
+        "question": "Comment appelle-t-on la cellule spécialisée qui constitue l’unité de base du système nerveux ?",
+        "options": [
+          "L’hématie",
+          "Le neurone",
+          "Le nerf",
+          "La fibre musculaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le neurone est la cellule nerveuse ; un nerf est un faisceau regroupant de nombreuses fibres nerveuses."
+      },
+      {
+        "question": "Dans la moelle épinière, quel est le rôle de la racine dorsale (portant le ganglion spinal) ?",
+        "options": [
+          "Elle conduit uniquement les influx moteurs vers les muscles",
+          "Elle conduit uniquement les influx sensitifs vers la moelle épinière",
+          "Elle ne conduit aucun influx nerveux",
+          "Elle fabrique le sang"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’expérience de Bell et Magendie montre que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Centres nerveux, nerfs et neurone",
-        "explication_complete": [
-          "Le système nerveux humain est un ensemble complexe hautement organisé qui permet à l'organisme de percevoir son environnement, d'analyser les informations et de répondre de manière adaptée. Sur le plan anatomique, on distingue le Système Nerveux Central (SNC) et le Système Nerveux Périphérique (SNP).",
-          "Le Système Nerveux Central comprend l'encéphale et la moelle épinière. L'encéphale, abrité dans la boite crânienne, se compose du cerveau, du cervelet et du tronc cérébral. Il est le siège des sensations conscientes, de la volonté, du raisonnement et de la coordination des mouvements. La moelle épinière, quant à elle, est un cordon blanc logé dans le canal vertébral ; elle sert de voie de conduction entre l'encéphale et le reste du corps, et constitue également un centre nerveux autonome pour les réflexes.",
-          "Le Système Nerveux Périphérique est constitué par les nerfs. Les nerfs sensitifs (ou afférents) conduisent les messages des organes récepteurs vers les centres nerveux, tandis que les nerfs moteurs (ou efférents) acheminent les ordres des centres nerveux vers les effecteurs (muscles ou glandes). Les nerfs mixtes contiennent à la fois des fibres sensitives et des fibres motrices.",
-          "À l'échelle microscopique, le tissu nerveux est formé de cellules spécialisées appelées neurones. Un neurone type est composé d'un corps cellulaire (contenant le noyau et le cytoplasme), de dendrites (prolongements courts et ramifiés) et d'un axone (prolongement long, parfois entouré d'une gaine de myéline) se terminant par des arborescences terminales. Le neurone est l'unité anatomique et fonctionnelle du système nerveux, spécialisé dans la génération et la conduction de signaux électriques nommés influx nerveux."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Organisation du système nerveux et structure du neurone",
+        "chapeau": "Le système nerveux se subdivise en centres de commande protégés par le squelette et en voies de communication qui parcourent tout l’organisme.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Polarité fonctionnelle du neurone",
-            "contenu": "L'information nerveuse circule toujours dans le même sens au sein du neurone : elle est captée par les dendrites, transmise au corps cellulaire, puis acheminée le long de l'axone vers l'élément suivant."
+            "lettre": "A",
+            "titre": "Système nerveux central (SNC) et système nerveux périphérique (SNP)",
+            "paragraphes": [
+              "Le **système nerveux central (SNC)** regroupe deux ensembles de centres nerveux : l’**encéphale** (cerveau, cervelet et tronc cérébral), logé dans la boîte crânienne, et la **moelle épinière**, cordon blanc cylindrique protégé par la colonne vertébrale. Sur une coupe transversale de la moelle épinière, la **substance blanche** est située à la périphérie et la **substance grise** au centre en forme de papillon (ou de H) ; dans le cerveau, la disposition est inversée (substance grise en surface formant le cortex cérébral).",
+              "Le **système nerveux périphérique (SNP)** est formé par l’ensemble des **nerfs** (12 paires de nerfs crâniens et 31 paires de nerfs rachidiens) qui relient les centres nerveux aux organes. On distingue les **nerfs sensitifs** (conduisant l’influx des récepteurs vers les centres), les **nerfs moteurs** (conduisant l’influx des centres vers les effecteurs) et les **nerfs mixtes** (comme le nerf sciatique) qui contiennent les deux types de fibres."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente entre nerf et neurone",
-            "contenu": "Un neurone est une cellule nerveuse individuelle. Un nerf est un faisceau de fibres nerveuses (axones et/ou dendrites) entourées d'une enveloppe conjonctive. Un nerf n'est donc pas une cellule unique, mais un câble biologique."
+            "lettre": "B",
+            "titre": "Le neurone et la transmission de l’influx nerveux",
+            "paragraphes": [
+              "Le tissu nerveux est constitué de milliards de cellules spécialisées appelées **neurones**. Un neurone comprend un **corps cellulaire** (contenant le noyau, situé dans la substance grise ou un ganglion), des prolongements courts et ramifiés nommés **dendrites**, et un prolongement unique souvent très long appelé **axone** (parfois entouré d’une gaine de myéline), terminé par une **arborisation terminale**.",
+              "L’**influx nerveux** est un message de nature électrique qui circule toujours dans un sens unique le long d’un neurone : des dendrites vers le corps cellulaire, puis le long de l’axone. Entre deux neurones (ou entre un neurone et un muscle), la zone de jonction est appelée **synapse** : l’influx y est transmis par des messagers chimiques nommés **neurotransmetteurs**."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "NEURONE vs NERF",
+            "contenu": "Un **neurone** est une cellule nerveuse unique. Un **nerf** est un organe en forme de câble regroupant des centaines ou milliers de fibres nerveuses (axones) entourées d’une gaine protectrice."
+          }
+        ]
       },
       {
-        "titre": "2. Acte volontaire et acte réflexe (arc réflexe)",
-        "explication_complete": [
-          "Les mouvements de l'organisme se divisent en deux grandes catégories : les actes volontaires et les actes involontaires ou réflexes.",
-          "Un acte volontaire est initié de manière consciente par le cerveau. Par exemple, lorsqu'un élève à Dakar décide de lever la main pour répondre à une question en classe, l'information naît dans le cortex moteur du cerveau, descend par la moelle épinière et les nerfs moteurs jusqu'aux muscles du bras, provoquant la contraction. Ce type d'acte est soumis à la volonté et peut être modulé ou inhibé.",
-          "En revanche, un acte réflexe inné est une réponse rapide, involontaire et stéréotypée à un stimulus. Le trajet emprunté par l'influx nerveux lors de ce réflexe est appelé arc réflexe médullaire. Il comporte cinq éléments indispensables : le récepteur sensoriel (qui perçoit le stimulus), le nerf sensitif (qui conduit l'influx vers le centre nerveux), le centre nerveux (qui est la moelle épinière pour le réflexe médullaire), le nerf moteur (qui conduit la réponse) et l'effecteur (le muscle qui exécute le mouvement).",
-          "L'étude expérimentale de l'arc réflexe, notamment par la section des racines nerveuses rachidiennes (expérience de Bell et Magendie), démontre que la racine dorsale (arrière) est sensitive et que la racine ventrale (avant) est motrice."
+        "chiffre": "II",
+        "titre": "Mouvement volontaire et acte réflexe médullaire",
+        "chapeau": "Nos gestes quotidiens reposent sur deux circuits nerveux distincts : le mouvement volontaire qui mobilise le cerveau, et le réflexe inné qui privilégie la rapidité via la moelle épinière.",
+        "schema_ids": [
+          "3e-svt-01-arc-reflexe"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Tracer un arc réflexe médullaire",
-            "contenu": "Pour tracer correctement un arc réflexe, respectez l'ordre chronologique et anatomique strict : 1. Récepteur (ex. peau) → 2. Nerf sensitif → 3. Centre nerveux (moelle épinière) → 4. Nerf moteur → 5. Effecteur (muscle). Utilisez des flèches orientées pour indiquer le sens de propagation de l'influx."
+            "lettre": "A",
+            "titre": "Le mouvement volontaire : rôle du cerveau",
+            "paragraphes": [
+              "Un **acte volontaire** est un mouvement conscient, réfléchi et contrôlable. Par exemple, lorsqu’un élève de 3ème à Dakar décide de lever la main en classe ou de taper dans un ballon, l’influx nerveux moteur naît dans l’**aire motrice du cortex cérébral** (l’hémisphère gauche commande la moitié droite du corps et inversement).",
+              "L’influx descend ensuite par la **moelle épinière** (qui joue ici un simple rôle de conducteur), emprunte un **nerf moteur** puis atteint les **muscles effecteurs** qui se contractent. Une lésion du cerveau ou une section complète de la moelle épinière interrompt ce trajet et provoque une **paralysie**."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Exemple du réflexe rotulien",
-            "contenu": "Lors d'une frappe légère sur le tendon rotulien sous la rotule, la jambe se soulève brusquement. Le récepteur est le fuseau neuromusculaire du muscle extenseur, le nerf sensitif conduit le message à la moelle épinière, une synapse relie directement (ou via un interneurone) au nerf moteur qui commande le muscle de la cuisse."
+            "lettre": "B",
+            "titre": "L’acte réflexe inné et l’arc réflexe médullaire",
+            "paragraphes": [
+              "Un **réflexe médullaire** (ou réflexe inné) est une réaction **involontaire, rapide, automatique et stéréotypée** à une excitation précise (ex. : retrait de la main devant une flamme, réflexe rotulien). Il assure la protection immédiate de l’organisme. Chez une grenouille décérébrée (cerveau détruit mais moelle épinière intacte), le réflexe de flexion de la patte persiste, prouvant que le cerveau n’est pas indispensable.",
+              "Le trajet parcouru par l’influx nerveux constitue l’**arc réflexe médullaire**, qui nécessite 5 éléments indispensables : (1) un **récepteur** sensoriel (ex. la peau) ; (2) un **conducteur sensitif** (fibre sensitive passant par la **racine dorsale** avec son ganglion spinal) ; (3) un **centre nerveux** (la substance grise de la **moelle épinière**, souvent avec un interneurone) ; (4) un **conducteur moteur** (fibre motrice passant par la **racine ventrale**) ; (5) un **effecteur** (le muscle qui se contracte). Les expériences historiques de section de **Bell et Magendie** confirment que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "COMPARAISON ACTE VOLONTAIRE / RÉFLEXE MÉDULLAIRE",
+            "contenu": "**Acte volontaire** : conscient, variable, centre nerveux = cerveau (cortex moteur), moelle épinière = conducteur. **Réflexe médullaire** : involontaire, rapide et prévisible, centre nerveux = moelle épinière, ne nécessite pas le cerveau."
+          }
+        ]
       },
       {
-        "titre": "3. Hygiène du système nerveux",
-        "explication_complete": [
-          "Le système nerveux, bien que robuste, est fragile et irremplaçable en grande partie, car les neurones adultes ne se divisent pas (pas de régénération cellulaire facile en cas de destruction massive). Il est donc impératif de préserver sa santé par des règles d'hygiène rigoureuses.",
-          "Le sommeil joue un rôle primordial. Un sommeil suffisant et régulier permet la récupération des capacités cérébrales, la consolidation de la mémoire et l'élimination des toxines accumulées pendant l'éveil. Le manque chronique de sommeil perturbe les fonctions cognitives, l'attention et l'humeur.",
-          "La lutte contre la fatigue mentale, le stress excessif et la surconnexion numérique est également cruciale. Des pauses régulières lors des révisions pour le BFEM sont indispensables.",
-          "Enfin, la consommation de substances toxiques (alcool, tabac, drogues illicites comme le chanvre indien ou les amphétamines) altère gravement le fonctionnement synaptique, perturbe la transmission de l'influx nerveux, détruit les neurones et provoque une dépendance physique et psychologique aux conséquences sociales dramatiques au Sénégal."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "Hygiène et protection du système nerveux",
+        "chapeau": "Les neurones adultes ne se renouvellent pratiquement pas : toute atteinte grave peut laisser des séquelles définitives. Préserver son système nerveux est une priorité quotidienne, en particulier pendant l’année du BFEM.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Facteurs protecteurs du système nerveux",
-            "contenu": "Sommeil réparateur (8 heures par nuit pour un adolescent), alimentation équilibrée riche en vitamines du groupe B, hydratation correcte et absence de consommation de substances psychoactives."
+            "lettre": "A",
+            "titre": "Sommeil, rythme de vie et lutte contre le surmenage",
+            "paragraphes": [
+              "Le **sommeil** (8 à 9 heures par nuit pour un collégien) est indispensable à la récupération nerveuse et à la **consolidation de la mémoire**. Les veillées tardives répétées sur téléphone portable (lumière bleue des écrans) retardent l’endormissement, diminuent la concentration en classe et favorisent l’irritabilité.",
+              "Une alimentation équilibrée (riche en glucides lents, vitamines du groupe B, fer et eau), la pratique régulière d’une activité physique et l’alternance entre temps de révision et temps de repos préviennent la **fatigue nerveuse** et le stress excessif."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Dangers des psychotropes",
-            "contenu": "Les drogues modifient la transmission chimique au niveau des synapses, provoquant des hallucinations, des pertes de mémoire, une baisse des performances scolaires et des troubles psychiatriques irréversibles."
+            "lettre": "B",
+            "titre": "Dangers des substances psychoactives (tabac, alcool, drogues)",
+            "paragraphes": [
+              "Les **substances psychoactives** (alcool, nicotine du tabac, chanvre indien ou *yamba*, amphétamines, solvants inhalés) agissent directement sur les **synapses** du cerveau en perturbant l’action des neurotransmetteurs. À court terme, elles altèrent les réflexes, la vigilance, le jugement et la coordination motrice (cause majeure d’accidents de la route).",
+              "À moyen et long terme, elles entraînent une **dépendance** physique et psychique, une destruction progressive de neurones, une chute des résultats scolaires et parfois des troubles psychiatriques graves. Les bruits excessifs (écouteurs à volume maximal) fatiguent également les récepteurs auditifs et le système nerveux."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "PRÉVENTION AU SÉNÉGAL : COLLÈGE ET SANTÉ MENTALE",
+            "contenu": "Attention aux faux stimulants (boissons énergisantes excessives, comprimés non prescrits) parfois utilisés à l’approche des examens du BFEM : ils masquent la fatigue sans la supprimer, perturbent le sommeil et provoquent des palpitations ou des pertes de mémoire le jour de l’épreuve."
+          }
+        ]
+      }
+    ],
+    "conclusion": "Le système nerveux coordonne nos relations avec le milieu grâce au réseau de neurones reliant récepteurs, centres nerveux et effecteurs. Qu’il s’agisse d’un acte volontaire commandé par le cerveau ou d’un réflexe médullaire protecteur, la qualité de nos réponses dépend d’une hygiène nerveuse rigoureuse. Nous allons maintenant étudier un organe récepteur sensoriel majeur : l’œil et le mécanisme de la vision (Chapitre 2).",
+    "vocabulaire": [
+      {
+        "mot": "Influx nerveux",
+        "sens": "Signal de nature électrique conduit le long des fibres nerveuses."
+      },
+      {
+        "mot": "Neurone",
+        "sens": "Cellule nerveuse composée d’un corps cellulaire, de dendrites et d’un axone."
+      },
+      {
+        "mot": "Synapse",
+        "sens": "Zone de jonction entre deux neurones (ou neurone et muscle) où l’influx passe par voie chimique."
+      },
+      {
+        "mot": "Arc réflexe",
+        "sens": "Trajet anatomique suivi par l’influx nerveux lors d’un acte réflexe."
+      },
+      {
+        "mot": "Nerf mixte",
+        "sens": "Nerf contenant à la fois des fibres sensitives et des fibres motrices (ex. nerf rachidien)."
+      },
+      {
+        "mot": "Ganglion spinal",
+        "sens": "Renflement situé sur la racine dorsale d’un nerf rachidien contenant les corps cellulaires des neurones sensitifs."
+      },
+      {
+        "mot": "Substance psychoactive",
+        "sens": "Substance chimique modifiant l’activité du cerveau et pouvant créer une dépendance."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Analyse d'un mouvement",
-        "enonce": "Fatou, élève en classe de troisième à Thiès, attrape un stylo posé sur sa table pour écrire son cours de SVT. Précisez la nature de cet acte (volontaire ou réflexe) et identifiez le centre nerveux impliqué.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier la nature de l'action. Attraper un stylo est un acte conscient, réfléchi et commandé par la volonté.",
-          "Étape 2 : Conclure sur le type d'acte. Il s'agit d'un acte volontaire.",
-          "Étape 3 : Identifier le centre nerveux. Le centre nerveux qui élabore la commande volontaire est le cerveau (plus précisément le cortex moteur)."
-        ],
+        "niveau": "Application",
+        "titre": "Identifier la nature d’un mouvement",
+        "enonce": "Classez chacune des actions suivantes en « Acte volontaire » ou « Acte réflexe » et précisez le centre nerveux principal impliqué :\n1. Moussa retire vivement son pied après avoir marché sur une épine.\n2. Awa écrit la date au tableau en cours de SVT.\n3. Un élève cligne brusquement des paupières lorsqu’un coup de vent soulève de la poussière.",
+        "corrige": "1. **Acte réflexe** (involontaire, rapide et protecteur) — centre nerveux : **moelle épinière**.\n2. **Acte volontaire** (conscient et décidé) — centre nerveux : **cerveau** (aire motrice du cortex cérébral).\n3. **Acte réflexe** (involontaire de protection de l’œil) — centre nerveux : **tronc cérébral** (réflexe céphalique).",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Trajet de l'influx dans un réflexe",
-        "enonce": "Un habitant de Saint-Louis retire brusquement sa main après avoir touché par mégarde une plaque chauffante de cuisine. Donnez les cinq maillons de l'arc réflexe mis en jeu dans cette situation.",
-        "corrige_etapes": [
-          "Étape 1 : Le récepteur est la terminaison nerveuse sensitive de la peau (thermorécepteurs et nocicepteurs).",
-          "Étape 2 : Le conducteur sensitif est le nerf sensitif qui conduit le message vers la moelle épinière.",
-          "Étape 3 : Le centre nerveux est la moelle épinière qui élabore la réponse motrice réflexe.",
-          "Étape 4 : Le conducteur moteur est le nerf moteur qui transporte l'ordre de retrait.",
-          "Étape 5 : L'effecteur est le muscle fléchisseur du bras qui se contracte pour éloigner la main."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel linéaire reliant le récepteur cutané au muscle effecteur via la moelle épinière par l'intermédiaire d'un nerf sensitif et d'un nerf moteur."
+        "niveau": "Application",
+        "titre": "Les 5 maillons de l’arc réflexe",
+        "enonce": "En préparant le thé (*ataya*) à Thiès, Ousmane effleure par mégarde le bord brûlant de la théière et retire instantanément sa main.\n1. Nommez dans l’ordre les 5 éléments anatomiques indispensables à ce réflexe.\n2. Indiquez le sens de propagation de l’influx nerveux dans les nerfs sensitif et moteur.",
+        "corrige": "1. Les 5 maillons dans l’ordre : **(1) Récepteur** : la peau de la main (thermorécepteurs) → **(2) Conducteur sensitif** : fibres sensitives du nerf rachidien (via la racine dorsale) → **(3) Centre nerveux** : la moelle épinière → **(4) Conducteur moteur** : fibres motrices (via la racine ventrale) → **(5) Effecteur** : les muscles fléchisseurs du bras.\n2. L’influx sensitif est **centripète** (du récepteur vers la moelle épinière) et l’influx moteur est **centrifuge** (de la moelle épinière vers le muscle).",
+        "necessite_schema": true
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Expérience de section nerveuse",
-        "enonce": "Dans un laboratoire de biologie, on réalise des expériences de section sur les nerfs d'un animal. La section d'un nerf rachidien mixte entraîne une perte de la sensibilité et de la motricité dans le membre correspondant. Expliquez pourquoi.",
-        "corrige_etapes": [
-          "Étape 1 : Rappeler la définition d'un nerf mixte. Un nerf mixte contient à la fois des fibres sensitives (apportant les messages des organes vers le centre) et des fibres motrices (apportant les ordres du centre vers les muscles).",
-          "Étape 2 : Analyser l'effet de la section. Couper ce nerf interrompt simultanément les deux voies de communication.",
-          "Étape 3 : Conclure. L'absence de passage de l'influx sensitif bloque la sensation, et l'absence de passage de l'influx moteur bloque la contraction musculaire."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Expériences sur la grenouille spinale",
+        "enonce": "On réalise des expériences sur une grenouille dont le cerveau a été détruit mais dont la moelle épinière est intacte (grenouille spinale) :\n- Expérience A : on pince l’extrémité de la patte arrière droite → la patte se fléchit immédiatement.\n- Expérience B : on anesthésie la peau de cette patte à l’éther puis on la pince → aucune réaction.\n- Expérience C : on détruit la moelle épinière à l’aide d’une aiguille puis on pince la patte → aucune réaction.\nExpliquez les résultats de chaque expérience et tirez une conclusion pour chacune.",
+        "corrige": "- **Expérience A** : malgré l’absence de cerveau, la patte se fléchit. Conclusion : le cerveau n’est pas nécessaire au réflexe de retrait ; c’est un réflexe médullaire.\n- **Expérience B** : l’éther insensibilise les terminaisons nerveuses cutanées. Aucun influx sensitif ne naît. Conclusion : un **récepteur sensoriel fonctionnel** est indispensable.\n- **Expérience C** : la destruction de la moelle épinière abolit définitivement le réflexe. Conclusion : la **moelle épinière** est le centre nerveux indispensable à ce réflexe.",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse sur le système nerveux et hygiène de vie",
-        "enonce": "À l'approche des épreuves du BFEM, certains candidats à Dakar ont tendance à consommer des excitants chimiques ou à passer des nuits blanches à réviser, au mépris des règles d'hygiène du système nerveux. Rédigez un paragraphe argumenté expliquant pourquoi ces pratiques sont contre-productives pour la réussite à l'examen.",
-        "corrige_etapes": [
-          "Étape 1 : Mettre en évidence l'importance du sommeil dans le fonctionnement cérébral (mémorisation, repos des neurones).",
-          "Étape 2 : Expliquer l'impact négatif des nuits blanches sur l'attention, la concentration et la vitesse de traitement de l'information le jour de l'examen.",
-          "Étape 3 : Démontrer l'effet néfaste des excitants ou drogues sur les synapses et l'équilibre nerveux global (fatigue nerveuse accrue, stress chronique).",
-          "Étape 4 : Conclure sur la nécessité d'un mode de vie sain pour optimiser les performances intellectuelles."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Section d’un nerf mixte",
+        "enonce": "À la suite d’un accident de travail, un ouvrier subit une section complète du nerf sciatique de la jambe gauche.\n1. Quelles conséquences observe-t-on sur la sensibilité et la motricité de cette jambe ?\n2. Justifiez votre réponse à partir de la composition du nerf sciatique.",
+        "corrige": "1. On observe à la fois une **perte totale de la sensibilité** (anesthésie) et une **perte totale de la motricité** (paralysie) dans la zone innervée de la jambe gauche.\n2. Le nerf sciatique est un **nerf mixte** : il renferme à la fois des fibres sensitives (qui conduisent les messages cutanés vers la moelle épinière) et des fibres motrices (qui conduisent les ordres moteurs vers les muscles). Sa section interrompt donc les deux voies.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Expériences de Bell et Magendie",
+        "enonce": "Pour préciser le rôle des racines d’un nerf rachidien relié à la moelle épinière, on réalise trois expériences de section chez un mammifère :\n- Expérience 1 : section du nerf rachidien → perte de sensibilité et de motricité de la région correspondante.\n- Expérience 2 : section de la racine dorsale (portant le ganglion spinal) → perte de sensibilité uniquement ; la motricité est conservée.\n- Expérience 3 : section de la racine ventrale → perte de motricité uniquement (paralysie) ; la sensibilité est conservée.\n1. Que montre l’expérience 1 sur la nature du nerf rachidien ?\n2. Quel est le rôle précis de la racine dorsale et celui de la racine ventrale ?\n3. Réalisez un schéma annoté de la coupe transversale de la moelle épinière en y faisant figurer le trajet de l’influx réflexe.",
+        "corrige": "1. L’expérience 1 montre que le nerf rachidien est un **nerf mixte** (il assure à la fois la conduction sensitive et la conduction motrice).\n2. L’expérience 2 montre que la **racine dorsale** est exclusivement **sensitive** (elle conduit l’influx sensitif vers la moelle épinière). L’expérience 3 montre que la **racine ventrale** est exclusivement **motrice** (elle conduit l’influx moteur de la moelle épinière vers les muscles).\n3. Le schéma doit présenter la substance blanche périphérique, la substance grise centrale en papillon, la racine dorsale avec son ganglion spinal (flèche entrante bleue), l’interneurone, la racine ventrale (flèche sortante rouge) et le nerf rachidien mixte.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Temps de réaction et hygiène nerveuse",
+        "enonce": "Dans le cadre d’une campagne de sécurité routière à Dakar, on mesure le temps de réaction d’un conducteur au freinage dans trois conditions :\n- Conducteur reposé et sobre : $0{,}7\\text{ s}$ (distance parcourue à $72\\text{ km/h}$ avant freinage : $14\\text{ m}$).\n- Conducteur privé de sommeil depuis 24 h : $1{,}3\\text{ s}$.\n- Conducteur ayant consommé de l’alcool : $1{,}8\\text{ s}$.\n1. Comparez les temps de réaction dans ces trois situations.\n2. Calculez la distance parcourue avant même d’appuyer sur la pédale de frein à $72\\text{ km/h}$ ($20\\text{ m/s}$) pour le conducteur alcoolisé.\n3. Expliquez biologiquement comment l’alcool et le manque de sommeil perturbent le système nerveux, puis proposez trois règles d’hygiène nerveuse.",
+        "corrige": "1. Le temps de réaction est minimal chez le conducteur reposé et sobre ($0{,}7\\text{ s}$). Il presque double avec le manque de sommeil ($1{,}3\\text{ s}$) et est multiplié par plus de $2{,}5$ sous l’effet de l’alcool ($1{,}8\\text{ s}$).\n2. À $20\\text{ m/s}$, en $1{,}8\\text{ s}$, le véhicule parcourt $d = 20 \\times 1{,}8 = 36\\text{ m}$ avant le début du freinage (soit $22\\text{ m}$ de plus que le conducteur sobre, augmentant fortement le risque de collision).\n3. L’alcool ralentit la transmission chimique de l’influx nerveux au niveau des **synapses** cérébrales ; le manque de sommeil diminue la vigilance du cortex. Règles d’hygiène : dormir suffisamment (8 h/nuit), proscrire alcool/tabac/drogues, respecter des pauses régulières lors des trajets et des études.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel organe constitue le centre nerveux d'un réflexe médullaire inné ?",
+        "question": "Quels organes composent le Système Nerveux Central (SNC) ?",
         "options": [
-          "Le cervelet",
-          "La moelle épinière",
-          "Le nerf optique",
-          "Le muscle effecteur"
+          "Les nerfs crâniens et rachidiens",
+          "L’encéphale et la moelle épinière",
+          "Les muscles et les organes des sens",
+          "Uniquement le cerveau"
         ],
         "correctIndex": 1,
-        "explanation": "Le centre nerveux responsable des réflexes médullaires automatiques est la moelle épinière."
+        "explanation": "Le SNC comprend l’encéphale (dans le crâne) et la moelle épinière (dans la colonne vertébrale)."
       },
       {
-        "question": "Quel est le rôle d'un nerf sensitif ?",
+        "question": "Dans la moelle épinière, où est située la substance grise ?",
         "options": [
-          "Conduire l'influx nerveux du récepteur vers le centre nerveux",
-          "Conduire l'influx nerveux du centre nerveux vers l'effecteur",
-          "Elaborer la commande volontaire",
-          "Contracter les fibres musculaires"
+          "À la périphérie",
+          "Au centre, en forme de papillon (ou de H)",
+          "Uniquement dans le ganglion spinal",
+          "Dans les muscles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans la moelle épinière, la substance grise est centrale et la substance blanche est périphérique."
+      },
+      {
+        "question": "Quel est le sens de circulation de l’influx nerveux dans un neurone ?",
+        "options": [
+          "Axone → corps cellulaire → dendrites",
+          "Dendrites → corps cellulaire → axone",
+          "Dans les deux sens indifféremment",
+          "Du muscle vers la peau"
+        ],
+        "correctIndex": 1,
+        "explanation": "La conduction dans un neurone est polarisée : dendrites → corps cellulaire → axone."
+      },
+      {
+        "question": "Qu’est-ce qu’une synapse ?",
+        "options": [
+          "Un os protégeant le cerveau",
+          "La zone de jonction entre deux neurones ou entre un neurone et un muscle",
+          "Une enveloppe du nerf",
+          "Une partie de la peau"
+        ],
+        "correctIndex": 1,
+        "explanation": "La synapse assure la transmission chimique de l’influx nerveux grâce aux neurotransmetteurs."
+      },
+      {
+        "question": "Un nerf rachidien est un nerf :",
+        "options": [
+          "Uniquement sensitif",
+          "Uniquement moteur",
+          "Mixte (sensitif et moteur)",
+          "Sans fibres nerveuses"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le nerf rachidien réunit les fibres sensitives de la racine dorsale et les fibres motrices de la racine ventrale."
+      },
+      {
+        "question": "Sur quelle racine d’un nerf rachidien se trouve le ganglion spinal ?",
+        "options": [
+          "La racine ventrale",
+          "La racine dorsale",
+          "Le cerveau",
+          "Le cervelet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le ganglion spinal est le renflement caractéristique de la racine dorsale (sensitive)."
+      },
+      {
+        "question": "Que provoque la section de la racine ventrale d’un nerf rachidien ?",
+        "options": [
+          "Une perte de sensibilité seule",
+          "Une paralysie (perte de motricité seule)",
+          "Aucun effet",
+          "Une perte de la vue"
+        ],
+        "correctIndex": 1,
+        "explanation": "La racine ventrale conduit uniquement les influx moteurs vers les muscles."
+      },
+      {
+        "question": "Quel est le rôle du cerveau dans un réflexe médullaire ?",
+        "options": [
+          "Il est le centre nerveux indispensable",
+          "Il n’est pas indispensable à la réalisation du réflexe",
+          "Il sert de récepteur sensoriel",
+          "Il remplace le muscle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une grenouille décérébrée (spinale) conserve ses réflexes médullaires grâce à sa moelle épinière."
+      },
+      {
+        "question": "Lequel de ces éléments est un organe effecteur ?",
+        "options": [
+          "La rétine",
+          "La peau",
+          "Un muscle squelettique",
+          "La moelle épinière"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les muscles (et les glandes) sont des effecteurs : ils exécutent la réponse commandée par le centre nerveux."
+      },
+      {
+        "question": "Lors d’un mouvement volontaire du bras droit, quelle zone du cerveau initie l’ordre ?",
+        "options": [
+          "Le cortex moteur de l’hémisphère gauche",
+          "Le cortex moteur de l’hémisphère droit",
+          "La moelle épinière seule",
+          "Le ganglion spinal"
         ],
         "correctIndex": 0,
-        "explanation": "Le nerf sensitif (ou afférent) transporte les messages sensoriels depuis les récepteurs vers le système nerveux central."
+        "explanation": "Les voies motrices volontaires se croisent : l’hémisphère gauche commande la moitié droite du corps."
       },
       {
-        "question": "Quelle est l'unité anatomique et fonctionnelle du tissu nerveux ?",
+        "question": "Pourquoi les atteintes graves du système nerveux sont-elles souvent irréversibles ?",
         "options": [
-          "Le néphron",
-          "La fibre musculaire",
-          "Le neurone",
-          "L'alvéole pulmonaire"
+          "Parce que les neurones adultes ne se divisent pratiquement pas",
+          "Parce que le sang n’irrigue pas le cerveau",
+          "Parce que les nerfs sont faits d’os",
+          "Parce que les neurones se renouvellent chaque jour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les neurones détruits ne sont pas remplacés par mitose, d’où l’importance de la prévention."
+      },
+      {
+        "question": "Quel est l’effet de l’alcool et des drogues sur le système nerveux ?",
+        "options": [
+          "Ils améliorent durablement la mémoire",
+          "Ils accélèrent les réflexes au volant",
+          "Ils perturbent la transmission synaptique, ralentissent les réflexes et créent une dépendance",
+          "Ils protègent les neurones"
         ],
         "correctIndex": 2,
-        "explanation": "Le neurone est la cellule spécialisée qui constitue l'unité de base du système nerveux."
-      },
-      {
-        "question": "Parmi les éléments suivants, lequel n'appartient pas à un arc réflexe ?",
-        "options": [
-          "Le récepteur",
-          "Le nerf moteur",
-          "Le cortex cérébral volontaire",
-          "L'effecteur"
-        ],
-        "correctIndex": 2,
-        "explanation": "Un réflexe médullaire stéréotypé n'implique pas le cortex cérébral conscient."
-      },
-      {
-        "question": "Quel est l'effet principal du manque chronique de sommeil sur le système nerveux ?",
-        "options": [
-          "Une augmentation de la mémoire à long terme",
-          "Une altération de la concentration et de la récupération cérébrale",
-          "Un développement accru des neurones",
-          "Une accélération de la division cellulaire nerveuse"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le manque de sommeil fatigue le cerveau et diminue les capacités cognitives et attentionnelles."
+        "explanation": "Les substances psychoactives dérèglent les synapses et altèrent gravement la vigilance et la santé."
       }
     ],
     "fiche_memo": [
-      "Le système nerveux se divise en Système Nerveux Central (SNC : encéphale et moelle épinière) et Système Nerveux Périphérique (SNP : nerfs).",
-      "Le neurone est l'unité cellulaire du système nerveux ; il transmet l'influx nerveux des dendrites vers l'axone.",
-      "Un acte volontaire est initié de manière consciente par le cerveau.",
-      "Un acte réflexe inné est une réponse involontaire, rapide et stéréotypée gérée par la moelle épinière.",
-      "L'arc réflexe comprend 5 éléments : Récepteur → Nerf sensitif → Centre nerveux → Nerf moteur → Effecteur.",
-      "L'hygiène du système nerveux repose sur un sommeil suffisant, une alimentation équilibrée et le rejet total des substances toxiques."
+      "Système nerveux = SNC (encéphale + moelle épinière) + SNP (nerfs sensitifs, moteurs et mixtes).",
+      "Neurone = corps cellulaire + dendrites + axone ; influx polarisé et transmis aux synapses par voie chimique.",
+      "Acte volontaire : né dans le cerveau (cortex moteur) → moelle épinière (conducteur) → nerf moteur → muscle.",
+      "Arc réflexe médullaire : Récepteur (peau) → Nerf sensitif (racine dorsale + ganglion spinal) → Moelle épinière → Nerf moteur (racine ventrale) → Effecteur (muscle).",
+      "Bell et Magendie : racine dorsale = sensitive ; racine ventrale = motrice ; nerf rachidien = mixte.",
+      "Hygiène nerveuse : sommeil suffisant (8–9 h), pauses régulières, zéro drogue/alcool/tabac."
     ],
     "lexique": [
       {
-        "terme": "Neurone",
-        "definition": "Cellule nerveuse spécialisée dans la génération et la transmission des messages sous forme d'influx nerveux."
+        "terme": "Encéphale",
+        "definition": "Ensemble des centres nerveux situés dans la boîte crânienne (cerveau, cervelet, tronc cérébral)."
       },
       {
-        "terme": "Synapse",
-        "definition": "Zone de contact fonctionnelle entre deux neurones ou entre un neurone et une cellule effectrice, où l'information est transmise par voie chimique."
+        "terme": "Moelle épinière",
+        "definition": "Cordon nerveux logé dans la colonne vertébrale, centre des réflexes médullaires et voie de conduction."
       },
       {
-        "terme": "Influx nerveux",
-        "definition": "Signal électrique et chimique qui se propage le long des fibres nerveuses."
+        "terme": "Réflexe inné",
+        "definition": "Réponse involontaire, rapide et stéréotypée présente dès la naissance face à un stimulus."
       },
       {
-        "terme": "Réflexe",
-        "definition": "Réponse involontaire, immédiate et stéréotypée de l'organisme à un stimulus."
+        "terme": "Neurotransmetteur",
+        "definition": "Substance chimique libérée au niveau d’une synapse pour transmettre l’influx nerveux."
       },
       {
-        "terme": "Nerf mixte",
-        "definition": "Nerf contenant à la fois des fibres nerveuses sensitives et des fibres motrices."
+        "terme": "Paralysie",
+        "definition": "Perte totale ou partielle de la motricité d’une partie du corps suite à une lésion nerveuse."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Anatomie",
+        "front": "Différence entre substance grise dans le cerveau et dans la moelle épinière ?",
+        "back": "Dans le cerveau, la substance grise est en surface (cortex) ; dans la moelle épinière, elle est au centre (en forme de papillon)."
       },
       {
-        "terme": "Effecteur",
-        "definition": "Organe (muscle ou glande) qui réalise la réponse commandée par le système nerveux."
+        "tag": "Cellule",
+        "front": "Quelles sont les trois parties principales d’un neurone ?",
+        "back": "Le corps cellulaire (avec le noyau), les dendrites (courtes) et l’axone (prolongement long)."
+      },
+      {
+        "tag": "Réflexe",
+        "front": "Citez dans l’ordre les 5 maillons de l’arc réflexe médullaire.",
+        "back": "1. Récepteur → 2. Nerf sensitif → 3. Moelle épinière → 4. Nerf moteur → 5. Effecteur (muscle)."
+      },
+      {
+        "tag": "Expérience",
+        "front": "Que démontrent les expériences de Bell et Magendie ?",
+        "back": "La racine dorsale (avec ganglion spinal) est sensitive ; la racine ventrale est motrice ; le nerf rachidien est mixte."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Quel est le centre nerveux d’un mouvement volontaire vs d’un réflexe médullaire ?",
+        "back": "Mouvement volontaire : cerveau (cortex moteur). Réflexe médullaire : moelle épinière."
+      },
+      {
+        "tag": "Hygiène",
+        "front": "Comment l’alcool et les drogues perturbent-ils le cerveau ?",
+        "back": "Ils dérèglent la transmission chimique aux synapses, ralentissent les réflexes, détruisent des neurones et provoquent une dépendance."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Thème I — Fonction de relation",
-    "resume_court": "Étude détaillée de l'organisation du système nerveux humain, distinction rigoureuse entre actes volontaires et réflexes médullaires via l'arc réflexe, et application des règles d'hygiène de vie pour préserver la santé cérébrale."
+    }
   },
   {
     "id": "3eme-svt-02-vision",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 1 : Thème I — Fonction de relation",
     "numero_chapitre": 2,
     "titre_chapitre": "Étude de la vision",
+    "resume_court": "Anatomie du globe oculaire (tuniques et milieux transparents), formation de l’image inversée sur la rétine, adaptation à la lumière (pupille), accommodation du cristallin, rôle du nerf optique et du cerveau, défauts de la vision (myopie, hypermétropie, presbytie, daltonisme) et hygiène oculaire.",
+    "accroche": "Comment un même œil parvient-il à lire nettement les lignes d’un cahier à 25 cm, puis, une seconde plus tard, à distinguer un tableau noir au fond de la classe ou un horizon lumineux sur la plage de Ngor ? Et pourquoi certains élèves ont-ils besoin de lunettes pour voir de loin ou de près ?",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Annoter avec précision les milieux transparents et les tuniques de l’œil humain.",
-      "Expliquer les mécanismes physiologiques de l’accommodation et de l’adaptation lumineuse.",
-      "Comprendre la formation d'une image inversée sur la rétine et la transmission de l'influx nerveux.",
-      "Identifier les causes et les principes de correction des principales anomalies visuelles (myopie, hypermétropie, presbytie, daltonisme)."
+      "Annoter la coupe antéro-postérieure de l’œil humain en distinguant les trois tuniques et les quatre milieux transparents.",
+      "Expliquer la formation de l’image sur la rétine ainsi que les mécanismes de l’adaptation lumineuse (iris/pupille) et de l’accommodation (cristallin).",
+      "Préciser le rôle de la rétine, du nerf optique et de l’aire visuelle du cerveau dans la perception d’une image droite et colorée.",
+      "Identifier les causes et les verres correcteurs des principaux défauts de la vision (myopie, hypermétropie, presbytie) et appliquer les règles d’hygiène oculaire."
     ],
     "prerequis": [
-      "Notions de base sur le système nerveux central et périphérique.",
-      "Notions élémentaires d'optique géométrique (lentilles convergentes, foyer, distance focale)."
+      "Notions d’organe récepteur sensoriel, de nerf sensitif et d’aire cérébrale (Chapitre 1).",
+      "Propagation rectiligne de la lumière et notion de lentille convergente/divergente (Sciences Physiques)."
     ],
-    "sections": [
+    "introduction": [
+      "L’**œil** est l’organe récepteur spécialisé de la **vision** : il capte les rayons lumineux issus des objets qui nous entourent et les transforme en **influx nerveux** interprétés par le cerveau. Logé dans la cavité orbitaire et protégé par les paupières, les cils et les larmes, le globe oculaire fonctionne à la manière d’un appareil photographique vivant capable de s’adapter automatiquement à la luminosité et à la distance.",
+      "Toutefois, l’œil ne suffit pas à lui seul pour voir : l’image formée sur la **rétine** est réelle et **renversée**. C’est le **nerf optique** qui achemine le message nerveux vers l’**aire visuelle du cerveau**, où l’image est redressée et interprétée. Comprendre cette optique biologique permet aussi d’expliquer et de corriger les anomalies visuelles fréquentes chez les jeunes et les adultes."
+    ],
+    "problematique": "Comment l’organisation anatomique de l’œil permet-elle de former une image nette sur la rétine quelle que soit la distance, comment le cerveau construit-il la vision, et comment corrige-t-on les principaux défauts visuels ?",
+    "schemas": [
       {
-        "titre": "1. Structure anatomique et fonctionnelle de l'œil",
-        "explication_complete": [
-          "L'œil humain est l'organe photorécepteur de la vision. Il se loge dans l'orbite osseuse et possède une forme quasi sphérique. Il est protégé par les paupières, les sourcils et les larmes sécrétées par les glandes lacrymales. D'un point de vue structural, le globe oculaire est constitué de trois tuniques concentriformes qui enveloppent des milieux transparents.",
-          "La tunique externe est la sclérotique, membrane blanche, rigide et protectrice qui donne sa forme à l'œil. À l'avant, elle se modifie pour devenir la cornée, calotte sphérique transparente jouant un rôle majeur dans la réfraction lumineuse. La tunique moyenne, ou choroïde, est richement vascularisée et nourrit les tissus oculaires ; elle se prolonge à l'avant par l'iris, diaphragme coloré doté d'une ouverture centrale appelée la pupille. La tunique interne est la rétine, membrane nerveuse sensible à la lumière, tapissant le fond de l'œil.",
-          "Les milieux transparents, traversés par les rayons lumineux avant d'atteindre la rétine, constituent le système dioptrique oculaire. Ce sont : la cornée, l'humeur aqueuse (liquide clair situé entre la cornée et le cristallin), le cristallin (lentille biconvexe souple et élastique) et le corps vitré (gel transparent occupant la plus grande partie du volume de l'œil)."
-        ],
-        "encadres": [
+        "id": "3e-svt-02-oeil-coupe",
+        "titre": "Coupe antéro-postérieure de l’œil humain",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe antéro-postérieure de l'œil humain\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Coupe antéro-postérieure du globe oculaire humain</text>\n\n  <!-- Rayon lumineux indicatif -->\n  <line x1=\"115\" y1=\"168\" x2=\"215\" y2=\"168\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"155\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Lumière</text>\n\n  <!-- Nerf optique sortant à droite -->\n  <path d=\"M475 186 L556 206 L550 232 L468 210 Z\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <line x1=\"478\" y1=\"198\" x2=\"550\" y2=\"216\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n\n  <!-- Sclérotique (tunique externe) -->\n  <circle cx=\"372\" cy=\"168\" r=\"112\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"4.5\"/>\n  <!-- Choroïde (tunique moyenne sombre) -->\n  <circle cx=\"372\" cy=\"168\" r=\"105\" fill=\"#e2e8f0\" stroke=\"#7c2d12\" stroke-width=\"3\"/>\n  <!-- Rétine (tunique interne jaune/or) -->\n  <circle cx=\"372\" cy=\"168\" r=\"99\" fill=\"#eff6ff\" stroke=\"#d97706\" stroke-width=\"3\"/>\n\n  <!-- Ouverture antérieure et cornée bombée -->\n  <path d=\"M276 112 C240 132 240 204 276 224\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"3.2\"/>\n  <path d=\"M276 112 L286 118 L286 218 L276 224 Z\" fill=\"#dbeafe\"/>\n\n  <!-- Iris supérieur et inférieur + pupille -->\n  <path d=\"M284 116 L296 150 L288 152 L278 119 Z\" fill=\"#0f766e\" stroke=\"#115e59\" stroke-width=\"1.2\"/>\n  <path d=\"M284 220 L296 186 L288 184 L278 217 Z\" fill=\"#0f766e\" stroke=\"#115e59\" stroke-width=\"1.2\"/>\n\n  <!-- Cristallin biconvexe -->\n  <ellipse cx=\"312\" cy=\"168\" rx=\"14\" ry=\"34\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"2\"/>\n  <!-- Ligaments suspenseurs -->\n  <line x1=\"312\" y1=\"134\" x2=\"300\" y2=\"112\" stroke=\"#64748b\" stroke-width=\"1.2\"/>\n  <line x1=\"312\" y1=\"202\" x2=\"300\" y2=\"224\" stroke=\"#64748b\" stroke-width=\"1.2\"/>\n\n  <!-- Fovéa (tache jaune) dans l'axe optique -->\n  <circle cx=\"471\" cy=\"168\" r=\"4.5\" fill=\"#dc2626\"/>\n  <!-- Point aveugle (départ nerf optique) -->\n  <circle cx=\"468\" cy=\"196\" r=\"5\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n\n  <!-- Pastilles 1 à 8 -->\n  <!-- 1: Cornée -->\n  <circle cx=\"195\" cy=\"96\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"195\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"205\" y1=\"101\" x2=\"256\" y2=\"136\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"100\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Cornée transparente</text>\n\n  <!-- 2: Humeur aqueuse -->\n  <circle cx=\"195\" cy=\"134\" r=\"11\" fill=\"#0284c7\"/><text x=\"195\" y=\"138\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"206\" y1=\"137\" x2=\"274\" y2=\"156\" stroke=\"#0284c7\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"138\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Humeur aqueuse</text>\n\n  <!-- 3: Iris et pupille -->\n  <circle cx=\"195\" cy=\"212\" r=\"11\" fill=\"#0f766e\"/><text x=\"195\" y=\"216\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"206\" y1=\"210\" x2=\"288\" y2=\"196\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"178\" y=\"216\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Iris et pupille</text>\n\n  <!-- 4: Cristallin -->\n  <circle cx=\"222\" cy=\"268\" r=\"11\" fill=\"#1e40af\"/><text x=\"222\" y=\"272\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"231\" y1=\"260\" x2=\"308\" y2=\"192\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <text x=\"206\" y=\"272\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Cristallin (lentille)</text>\n\n  <!-- 5: Humeur vitrée -->\n  <circle cx=\"388\" cy=\"168\" r=\"11\" fill=\"#2563eb\"/><text x=\"388\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"388\" y=\"194\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">Humeur vitrée</text>\n\n  <!-- 6: Sclérotique et choroïde -->\n  <circle cx=\"536\" cy=\"84\" r=\"11\" fill=\"#334155\"/><text x=\"536\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"525\" y1=\"88\" x2=\"454\" y2=\"100\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"552\" y=\"88\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Sclérotique &amp; choroïde</text>\n\n  <!-- 7: Rétine et fovéa -->\n  <circle cx=\"548\" cy=\"152\" r=\"11\" fill=\"#d97706\"/><text x=\"548\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"537\" y1=\"154\" x2=\"473\" y2=\"167\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <text x=\"564\" y=\"150\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Rétine (membrane sensible)</text>\n  <text x=\"564\" y=\"163\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#b45309\">point rouge : fovéa</text>\n\n  <!-- 8: Nerf optique -->\n  <circle cx=\"548\" cy=\"252\" r=\"11\" fill=\"#b45309\"/><text x=\"548\" y=\"256\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">8</text>\n  <line x1=\"542\" y1=\"242\" x2=\"526\" y2=\"220\" stroke=\"#b45309\" stroke-width=\"1.2\"/>\n  <text x=\"564\" y=\"250\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Nerf optique</text>\n  <text x=\"564\" y=\"263\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">conduit l’influx au cerveau</text>\n\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Milieux transparents traversés par la lumière : Cornée (1) → Humeur aqueuse (2) → Cristallin (4) → Humeur vitrée (5) → Rétine (7).</text>\n</svg>",
+        "legende": [
           {
-            "type": "REGLE",
-            "titre": "Les milieux transparents de l'œil",
-            "contenu": "Les rayons lumineux traversent successivement la cornée, l'humeur aqueuse, le cristallin et le corps vitré pour converger vers la rétine. Le moindre opacification de ces milieux (comme dans le cas de la cataracte) entraîne une baisse significative de l'acuité visuelle."
+            "num": 1,
+            "label": "Cornée transparente (prolongement transparent de la sclérotique à l’avant de l’œil)"
           },
           {
-            "type": "ATTENTION",
-            "titre": "Rôle de la pupille et de l'iris",
-            "contenu": "L'iris n'est pas seulement un élément esthétique (déterminant la couleur des yeux) : c'est un muscle involontaire qui ajuste le diamètre de la pupille (phénomène de myosis en forte lumière et de mydriase en faible luminosité) pour réguler le flux lumineux entrant."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. Formation de l'image rétinienne et mécanisme de l'accommodation",
-        "explication_complete": [
-          "Les rayons lumineux issus d'un objet éclairé traversent les milieux dioptriques de l'œil qui jouent le rôle d'une lentille convergente globale. En raison des lois de l'optique géométrique, l'image qui se forme sur la rétine est réelle, plus petite que l'objet et inversée (haut/bas et gauche/droite). Le cerveau effectue ensuite un traitement cognitif et interprétatif pour redresser cette image et nous restituer une vision à l'endroit.",
-          "Pour qu'un objet situé à distance variable soit perçu nettement, l'image doit impérativement se former exactement sur la rétine. C'est le rôle de l'accommodation. Lorsque l'objet se rapproche, le cristallin doit augmenter sa vergence pour courber davantage les rayons lumineux. Cette mise au point est assurée par la contraction des muscles ciliaires, qui relâchent les zonules de Zinn, permettant au cristallin élastique de s'arrondir. Au repos (vision lointaine), les muscles ciliaires sont relâchés et le cristallin est aplati.",
-          "Le point le plus proche que l'œil peut voir nettement en accommodant au maximum est le punctum proximum (situé en moyenne à $25\\text{ cm}$ chez l'adulte jeune). Le point le plus éloigné perçu sans accommodation est le punctum remotum (situé à l'infini pour un œil normal ou emmétrope)."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Étapes de l'accommodation en vision de près",
-            "contenu": "1. Rapprochement de l'objet observé. 2. Contraction des muscles ciliaires. 3. Relâchement des fibres suspenseurs (zonule). 4. Bombement du cristallin (augmentation de sa vergence $V$). 5. Focalisation nette de l'image sur la rétine."
+            "num": 2,
+            "label": "Humeur aqueuse (liquide transparent situé entre la cornée et le cristallin)"
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de vergence du cristallin",
-            "contenu": "Soit un cristallin dont la distance focale $f'$ varie de $0,020\\text{ m}$ (vision à l'infini) à $0,017\\text{ m}$ (vision de près). Calculer la variation de vergence $\\Delta V$ sachant que $V = \\frac{1}{f'}$. \\n Solution : \\n $V_{1} = \\frac{1}{0,020} = +50\\text{ $\\delta$}$ (dioptries). \\n $V_{2} = \\frac{1}{0,017} \\approx +58,8\\text{ $\\delta$}$. \\n $\\Delta V = 58,8 - 50 = +8,8\\text{ $\\delta$}$."
+            "num": 3,
+            "label": "Iris (diaphragme coloré) et pupille (orifice central réglant la quantité de lumière)"
+          },
+          {
+            "num": 4,
+            "label": "Cristallin (lentille biconvexe souple et élastique assurant l’accommodation)"
+          },
+          {
+            "num": 5,
+            "label": "Humeur vitrée (gel transparent remplissant la chambre postérieure du globe)"
+          },
+          {
+            "num": 6,
+            "label": "Sclérotique (enveloppe blanche protectrice) et choroïde (membrane nourricière sombre)"
+          },
+          {
+            "num": 7,
+            "label": "Rétine (membrane interne tapissée de photorécepteurs ; fovéa = zone de vision la plus nette)"
+          },
+          {
+            "num": 8,
+            "label": "Nerf optique (nerf sensitif conduisant l’influx visuel de la rétine au cerveau)"
           }
-        ],
-        "formules": [
-          "V = \\frac{1}{f'}"
         ]
       },
       {
-        "titre": "3. Défauts de la vision et principes de correction",
-        "explication_complete": [
-          "Un œil dont la vision est normale est qualifié d'emmétrope. Cependant, de nombreuses personnes présentent des anomalies de réfraction ou de perception appelées amétropies ou défauts visuels.",
-          "La myopie est un défaut où l'œil est trop long ou le cristallin trop convergent. L'image d'un objet distant se forme en avant de la rétine. Le myope voit flou de loin mais net de près. Ce défaut se corrige à l'aide de verres divergents (concaves) qui reculent l'image sur la rétine.",
-          "L'hypermétropie se caractérise par un œil trop court ou un cristallin insuffisamment convergent. L'image se forme en arrière de la rétine. L'hypermétrope doit accommoder en permanence, ce qui provoque une fatigue oculaire (asthénopie). La correction se fait par des verres convergents (convexes).",
-          "La presbytie n'est pas une maladie mais un vieillissement naturel du cristallin qui perd son élasticité avec l'âge (diminution du pouvoir d'accommodation). Le punctum proximum s'éloigne. Elle se corrige également par des verres convergents pour la vision de près.",
-          "Enfin, le daltonisme est une anomalie génétique héréditaire de la vision des couleurs, liée à un dysfonctionnement des cônes de la rétine (cellules photoréceptrices des couleurs rouge, verte ou bleue)."
-        ],
-        "encadres": [
+        "id": "3e-svt-02-defauts-vision",
+        "titre": "Myopie, hypermétropie et correction par lentilles",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Myopie, hypermétropie et verres correcteurs\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Anomalies de la vision (myopie et hypermétropie) et correction optique</text>\n\n  <!-- Colonne gauche : MYOPIE -->\n  <rect x=\"18\" y=\"38\" width=\"354\" height=\"258\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"195\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">A. Œil myope (trop long / trop convergent)</text>\n\n  <!-- A1 : Sans correction -->\n  <text x=\"32\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Sans verre : image floue (avant la rétine)</text>\n  <ellipse cx=\"268\" cy=\"118\" rx=\"68\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"212\" cy=\"118\" rx=\"6\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Rayons parallèles convergeant avant la rétine -->\n  <line x1=\"120\" y1=\"104\" x2=\"212\" y2=\"104\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"120\" y1=\"132\" x2=\"212\" y2=\"132\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"104\" x2=\"296\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"132\" x2=\"296\" y2=\"118\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <circle cx=\"296\" cy=\"118\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"308\" cy=\"96\" r=\"10\" fill=\"#dc2626\"/><text x=\"308\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"115\" y=\"121\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Objet éloigné</text>\n\n  <!-- A2 : Avec verre divergent -->\n  <text x=\"32\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Corrigé par verre divergent (biconcave)</text>\n  <ellipse cx=\"268\" cy=\"232\" rx=\"68\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"212\" cy=\"232\" rx=\"6\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Lentille biconcave -->\n  <path d=\"M168 206 L182 206 Q175 232 182 258 L168 258 Q175 232 168 206 Z\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <!-- Rayons corrigés sur la rétine -->\n  <line x1=\"110\" y1=\"218\" x2=\"174\" y2=\"218\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"110\" y1=\"246\" x2=\"174\" y2=\"246\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"174\" y1=\"218\" x2=\"212\" y2=\"212\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"174\" y1=\"246\" x2=\"212\" y2=\"252\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"212\" x2=\"335\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"212\" y1=\"252\" x2=\"335\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"335\" cy=\"232\" r=\"4\" fill=\"#0f766e\"/>\n  <circle cx=\"175\" cy=\"276\" r=\"10\" fill=\"#0f766e\"/><text x=\"175\" y=\"280\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"190\" y=\"280\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Lentille divergente</text>\n\n  <!-- Colonne droite : HYPERMÉTROPIE -->\n  <rect x=\"388\" y=\"38\" width=\"354\" height=\"258\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.3\"/>\n  <text x=\"565\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">B. Œil hypermétrope (trop court / peu convergent)</text>\n\n  <!-- B1 : Sans correction -->\n  <text x=\"402\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Sans verre : image floue (derrière la rétine)</text>\n  <ellipse cx=\"622\" cy=\"118\" rx=\"50\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"582\" cy=\"118\" rx=\"5.5\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Rayons convergeant derrière la rétine -->\n  <line x1=\"485\" y1=\"104\" x2=\"582\" y2=\"104\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"485\" y1=\"132\" x2=\"582\" y2=\"132\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"104\" x2=\"672\" y2=\"114\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"132\" x2=\"672\" y2=\"122\" stroke=\"#f59e0b\" stroke-width=\"1.8\"/>\n  <line x1=\"672\" y1=\"114\" x2=\"704\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <line x1=\"672\" y1=\"122\" x2=\"704\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n  <circle cx=\"704\" cy=\"118\" r=\"4\" fill=\"#dc2626\"/>\n  <circle cx=\"712\" cy=\"96\" r=\"10\" fill=\"#dc2626\"/><text x=\"712\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"480\" y=\"121\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">Rayons incidents</text>\n\n  <!-- B2 : Avec verre convergent -->\n  <text x=\"402\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Corrigé par verre convergent (biconvexe)</text>\n  <ellipse cx=\"622\" cy=\"232\" rx=\"50\" ry=\"38\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <ellipse cx=\"582\" cy=\"232\" rx=\"5.5\" ry=\"20\" fill=\"#bfdbfe\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n  <!-- Lentille biconvexe -->\n  <ellipse cx=\"542\" cy=\"232\" rx=\"7\" ry=\"26\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <!-- Rayons corrigés sur la rétine -->\n  <line x1=\"478\" y1=\"218\" x2=\"542\" y2=\"218\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"478\" y1=\"246\" x2=\"542\" y2=\"246\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"542\" y1=\"218\" x2=\"582\" y2=\"222\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"542\" y1=\"246\" x2=\"582\" y2=\"242\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"222\" x2=\"672\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <line x1=\"582\" y1=\"242\" x2=\"672\" y2=\"232\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"672\" cy=\"232\" r=\"4\" fill=\"#0f766e\"/>\n  <circle cx=\"542\" cy=\"276\" r=\"10\" fill=\"#b45309\"/><text x=\"542\" y=\"280\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"557\" y=\"280\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Lentille convergente</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Dans les deux cas, le verre correcteur ramène l’image nette exactement sur la rétine.</text>\n</svg>",
+        "legende": [
           {
-            "type": "REGLE",
-            "titre": "Résumé des corrections optiques",
-            "contenu": "- Myopie : image en avant $\\rightarrow$ Verre divergent (concave).\\n- Hypermétropie : image en arrière $\\rightarrow$ Verre convergent (convexe).\\n- Presbytie : perte d'élasticité $\\rightarrow$ Verre convergent pour la lecture."
+            "num": 1,
+            "label": "Œil myope non corrigé : globe trop long ou cristallin trop convergent → image formée avant la rétine"
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente au BFEM",
-            "contenu": "Ne pas confondre hypermétropie (œil trop court, image en arrière) et presbytie (vieillissement du cristallin lié à l'âge). Bien que toutes deux corrigées par des verres convergents, leurs causes anatomiques et physiologiques diffèrent profondément."
+            "num": 2,
+            "label": "Correction de la myopie : verre divergent (lentille biconcave) qui repousse l’image sur la rétine"
+          },
+          {
+            "num": 3,
+            "label": "Œil hypermétrope non corrigé : globe trop court ou peu convergent → image formée derrière la rétine"
+          },
+          {
+            "num": 4,
+            "label": "Correction de l’hypermétropie : verre convergent (lentille biconvexe) qui rapproche l’image sur la rétine"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Sur quelle membrane de l’œil se forme l’image nette des objets chez un œil normal ?",
+        "options": [
+          "La cornée",
+          "La sclérotique",
+          "La rétine",
+          "L’iris"
+        ],
+        "correctIndex": 2,
+        "explanation": "La rétine tapisse le fond de l’œil et joue le rôle d’écran sensible grâce à ses cellules photoréceptrices."
+      },
+      {
+        "question": "Comment se comporte le cristallin lorsque l’œil observe un objet très proche (accommodation) ?",
+        "options": [
+          "Il s’aplatit et devient moins convergent",
+          "Il se bombe davantage et devient plus convergent",
+          "Il devient opaque",
+          "Il ne change jamais de forme"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sous l’action des muscles ciliaires, le cristallin se bombe pour augmenter sa convergence et ramener l’image sur la rétine."
+      },
+      {
+        "question": "Quel type de verre correcteur porte une personne myope ?",
+        "options": [
+          "Un verre convergent (biconvexe)",
+          "Un verre divergent (biconcave)",
+          "Un verre plat sans correction",
+          "Un prisme opaque"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’œil myope étant trop convergent, il faut un verre divergent pour repousser l’image jusqu’à la rétine."
+      }
+    ],
+    "sections": [
+      {
+        "chiffre": "I",
+        "titre": "Anatomie de l’œil humain",
+        "chapeau": "Le globe oculaire est une sphère d’environ $2{,}4\\text{ cm}$ de diamètre formée de trois enveloppes (tuniques) qui entourent quatre milieux transparents.",
+        "schema_ids": [
+          "3e-svt-02-oeil-coupe"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Les trois tuniques du globe oculaire",
+            "paragraphes": [
+              "De l’extérieur vers l’intérieur, la paroi de l’œil comprend trois membranes concentriques : la **sclérotique** (blanche, fibreuse et résistante) qui protège l’œil et devient transparente à l’avant pour former la **cornée** ; la **choroïde** (riche en vaisseaux sanguins et en pigments sombres) qui nourrit l’œil et le transforme en chambre noire ; et la **rétine**, membrane nerveuse interne qui reçoit la lumière.",
+              "À l’avant de la choroïde se trouve l’**iris**, un anneau musculaire coloré percé en son centre d’un orifice : la **pupille**. Sur la rétine, la **fovéa** (ou tache jaune) est la zone de vision la plus nette, tandis que le **point aveugle** (départ du nerf optique) est totalement dépourvu de photorécepteurs."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Les quatre milieux transparents traversés par la lumière",
+            "paragraphes": [
+              "Pour atteindre la rétine, un rayon lumineux traverse successivement quatre milieux transparents : (1) la **cornée transparente**, (2) l’**humeur aqueuse** (liquide limpide), (3) le **cristallin** (lentille biconvexe souple et élastique) et (4) l’**humeur vitrée** (gel transparent qui maintient la forme sphérique du globe).",
+              "L’ensemble de ces milieux transparents agit comme un système optique convergent (comparable à une lentille convergente) qui concentre les rayons lumineux sur la rétine."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "PHOTORÉCEPTEURS DE LA RÉTINE",
+            "contenu": "La rétine contient deux types de cellules sensibles à la lumière : les **cônes** (concentrés dans la fovéa, responsables de la vision des couleurs et des détails en pleine lumière) et les **bâtonnets** (périphériques, très sensibles à la faible luminosité mais ne distinguant pas les couleurs)."
+          }
+        ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Fonctionnement de l’œil et rôle du cerveau dans la vision",
+        "chapeau": "Voir nettement en plein soleil comme dans la pénombre, de loin comme de près, exige des réglages réflexes permanents suivis d’une interprétation cérébrale.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Adaptation à la lumière et accommodation à la distance",
+            "paragraphes": [
+              "**Adaptation à l’intensité lumineuse (réflexe pupillaire)** : l’iris joue le rôle de diaphragme. En forte lumière (ex. midi au soleil à Dakar), la pupille se **rétrécit** (*myosis*) pour éviter l’éblouissement et protéger la rétine. Dans l’obscurité, elle se **dilate** (*mydriase*) afin de laisser entrer le maximum de lumière.",
+              "**Accommodation (mise au point selon la distance)** : pour un objet éloigné (à plus de 6 m), l’œil normal (*emmétrope*) est au repos et l’image se forme naturellement sur la rétine. Lorsque l’objet se rapproche, l’image tend à se former derrière la rétine : les **muscles ciliaires** se contractent alors involontairement et **bombent le cristallin**, augmentant sa convergence pour ramener l’image nette exactement sur la rétine. La distance minimale de vision distincte est d’environ $15\\text{ à }25\\text{ cm}$ chez un jeune."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "De l’image rétinienne inversée à la perception visuelle",
+            "paragraphes": [
+              "L’image qui se forme sur la rétine est **réelle, plus petite et renversée** par rapport à l’objet observé. Excitée par cette lumière, la rétine transforme le signal lumineux en **influx nerveux sensitif**.",
+              "Cet influx est conduit par les fibres du **nerf optique** jusqu’à l’**aire visuelle** située à l’arrière du cerveau (lobe occipital). C’est le cerveau qui **redresse l’image**, fusionne les images des deux yeux (vision en relief) et reconnaît les formes et les couleurs. Une lésion de la rétine, du nerf optique ou de l’aire visuelle entraîne la **cécité** même si le reste de l’œil est intact."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "LES 3 ORGANES INDISPENSABLES À LA VISION",
+            "contenu": "1) **L’œil** (récepteur) capte la lumière et forme l’image inversée sur la rétine ; 2) **Le nerf optique** (conducteur sensitif) transmet l’influx nerveux ; 3) **Le cerveau** (aire visuelle) interprète et redresse l’image."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Anomalies de la vision et hygiène oculaire",
+        "chapeau": "Un défaut de longueur du globe oculaire, une perte d’élasticité du cristallin ou une anomalie des cônes altèrent la vision. La plupart se corrigent facilement grâce à des verres adaptés.",
+        "schema_ids": [
+          "3e-svt-02-defauts-vision"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Myopie, hypermétropie, presbytie et daltonisme",
+            "paragraphes": [
+              "- **La myopie** : l’œil est **trop long** ou le cristallin trop convergent. L’image d’un objet éloigné se forme **en avant de la rétine** : le myope voit flou de loin (ex. le tableau en classe) mais bien de près. Elle se corrige par des **verres divergents** (lentilles biconcaves).",
+              "- **L’hypermétropie** : l’œil est **trop court** ou insuffisamment convergent. L’image se forme **en arrière de la rétine** : l’hypermétrope voit flou de près et fatigue vite en lisant. Elle se corrige par des **verres convergents** (lentilles biconvexes).",
+              "- **La presbytie** : liée au vieillissement (vers 45 ans), le cristallin perd son élasticité et ne se bombe plus assez pour accommoder de près. Elle se corrige aussi par des **verres convergents** pour la lecture.",
+              "- **Le daltonisme** : anomalie héréditaire due à l’absence ou au dysfonctionnement de certains **cônes** de la rétine, empêchant de distinguer certaines couleurs (souvent le rouge et le vert). Il ne se corrige pas par des lunettes ordinaires."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Règles d’hygiène et protection des yeux au quotidien",
+            "paragraphes": [
+              "Pour préserver sa vue, il faut lire et réviser dans un endroit **bien éclairé** (sans lumière directe dans les yeux), maintenir une distance d’environ $30\\text{ cm}$ avec le cahier et faire des pauses visuelles régulières face aux écrans.",
+              "Au Sénégal, la poussière sèche de l’**harmattan** et les rayons ultraviolets intenses favorisent les irritations et les **conjonctivites** infectieuses (localement appelées *apollo*). Il est essentiel de ne jamais se frotter les yeux avec des mains sales, de porter des lunettes anti-UV en plein soleil, de ne jamais regarder directement une éclipse solaire et de consulter un ophtalmologiste dès l’apparition de maux de tête ou d’une vision floue au tableau."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "HYGIÈNE OCULAIRE : DANGER DES PRODUITS NON MÉDICAUX",
+            "contenu": "En cas de rougeur ou de conjonctivite, n’instillez jamais de liquides traditionnels non stériles ou de collyres périmés dans les yeux : cela peut provoquer une infection grave de la cornée pouvant mener à la cécité. Consultez un poste de santé ou un ophtalmologiste."
+          }
+        ]
+      }
+    ],
+    "conclusion": "Grâce à ses milieux transparents, à son diaphragme (iris) et à sa lentille souple (cristallin), l’œil projette une image nette et renversée sur la rétine, que le cerveau transforme en vision consciente. Les principaux défauts optiques (myopie, hypermétropie, presbytie) se corrigent efficacement par des lentilles adaptées. Nous quittons maintenant les fonctions de relation pour aborder les fonctions de nutrition avec la respiration humaine (Chapitre 3).",
+    "vocabulaire": [
+      {
+        "mot": "Cristallin",
+        "sens": "Lentille biconvexe souple de l’œil capable de modifier sa courbure pour accommoder."
+      },
+      {
+        "mot": "Rétine",
+        "sens": "Membrane interne photosensible de l’œil où se forme l’image renversée des objets."
+      },
+      {
+        "mot": "Accommodation",
+        "sens": "Bombement réflexe du cristallin permettant de voir nettement un objet rapproché."
+      },
+      {
+        "mot": "Fovéa",
+        "sens": "Zone centrale de la rétine riche en cônes, assurant l’acuité visuelle maximale."
+      },
+      {
+        "mot": "Point aveugle",
+        "sens": "Zone de départ du nerf optique sur la rétine, dépourvue de photorécepteurs."
+      },
+      {
+        "mot": "Myopie",
+        "sens": "Défaut d’un œil trop long ou trop convergent, corrigé par un verre divergent."
+      },
+      {
+        "mot": "Hypermétropie",
+        "sens": "Défaut d’un œil trop court ou peu convergent, corrigé par un verre convergent."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Anatomie et trajet de la lumière",
-        "enonce": "À l'hôpital régional de Saint-Louis, un médecin explique à un élève de troisième le trajet de la lumière dans l'œil humain. Citez dans l'ordre chronologique les quatre milieux transparents traversés par les rayons lumineux avant d'impressionner la rétine.",
-        "corrige_etapes": [
-          "1. Identifier la source et l'entrée de la lumière dans l'œil.",
-          "2. Premier milieu traversé : la cornée.",
-          "3. Deuxième milieu traversé : l'humeur aqueuse.",
-          "4. Troisième milieu traversé : le cristallin.",
-          "5. Quatrième et dernier milieu traversé : le corps vitré avant d'atteindre la rétine."
-        ],
+        "niveau": "Application",
+        "titre": "Trajet de la lumière dans l’œil",
+        "enonce": "Un rayon lumineux pénètre dans un œil humain sain.\n1. Citez dans l’ordre les quatre milieux transparents qu’il traverse avant d’atteindre la rétine.\n2. Quel élément de l’œil joue le rôle de diaphragme et quel élément joue le rôle d’écran sensible ?",
+        "corrige": "1. Ordre traversé par la lumière : **cornée transparente** → **humeur aqueuse** → **cristallin** → **humeur vitrée**.\n2. L’**iris** (percé de la pupille) joue le rôle de diaphragme ; la **rétine** joue le rôle d’écran sensible.",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Mécanisme de l'accommodation",
-        "enonce": "Fatou, élève en classe de troisième à Dakar, lit son manuel de SVT à une distance de $30\\text{ cm}$, puis lève les yeux pour observer un tableau noir situé à $6\\text{ m}$. Décrivez l'état de son cristallin et de ses muscles ciliaires dans les deux situations.",
-        "corrige_etapes": [
-          "1. Situation 1 (lecture à $30\\text{ cm}$, vision de près) : Les muscles ciliaires se contractent, la zone suspenseur se relâche, et le cristallin devient très bombé (forte vergence).",
-          "2. Situation 2 (observation à $6\\text{ m}$, vision éloignée) : Les muscles ciliaires se relâchent, les fibres de la zonule sont tendues, et le cristallin s'aplatit (vergence minimale)."
-        ],
+        "niveau": "Application",
+        "titre": "Identifier un défaut visuel et sa correction",
+        "enonce": "Associez chaque situation au défaut de la vision correspondant et indiquez le type de verre correcteur adapté (s’il existe) :\n- Cas A : Fatou, 14 ans, plisse les yeux pour lire le tableau depuis le fond de la classe mais lit son cahier sans effort.\n- Cas B : Monsieur Diop, 50 ans, tend les bras loin de lui pour réussir à lire son journal.\n- Cas C : Ibrahima confond le feu rouge et le feu vert au carrefour.",
+        "corrige": "- **Cas A** : **Myopie** (vision floue de loin, nette de près) → correction par **verres divergents** (biconcaves).\n- **Cas B** : **Presbytie** (perte d’élasticité du cristallin liée à l’âge, gêne de près) → correction par **verres convergents** (biconvexes).\n- **Cas C** : **Daltonisme** (anomalie héréditaire des cônes rétiniens) → pas de correction par verres optiques classiques.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Diagnostic et correction d'un défaut visuel",
-        "enonce": "Un candidat au BFEM résidant à Thiès constate qu'il ne parvient pas à lire correctement les inscriptions écrites au tableau noir par son professeur, bien qu'il lise sans difficulté son livre posé sur sa table. 1. Quel est le nom de ce défaut visuel ? 2. Où se forme l'image des objets lointains par rapport à la rétine ? 3. Quel type de verres correcteurs doit-on lui prescrire ?",
-        "corrige_etapes": [
-          "1. L'élève voit net de près mais flou de loin : il souffre de myopie.",
-          "2. Chez le myope, l'image des objets lointains se forme en avant de la rétine.",
-          "3. La correction nécessite des verres divergents (concaves) qui déplacent l'image vers l'arrière pour qu'elle se forme exactement sur la rétine."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma comparatif d'un œil myope montrant la formation de l'image en avant de la rétine, et sa correction par une lentille divergente."
+        "niveau": "Approfondissement",
+        "titre": "Réflexe pupillaire et accommodation",
+        "enonce": "Samba sort d’une salle de cinéma sombre à Dakar et se retrouve brusquement sous le soleil de midi, puis lit un SMS sur son téléphone tenu à $25\\text{ cm}$.\n1. Comment évolue le diamètre de sa pupille en sortant au soleil ? Quel est l’intérêt de ce mécanisme ?\n2. Quelle modification subit son cristallin lorsqu’il lit son téléphone ? Comment appelle-t-on ce phénomène ?",
+        "corrige": "1. En passant de l’obscurité à la forte lumière, la pupille **se rétrécit** rapidement (contraction de l’iris). Ce réflexe pupillaire limite la quantité de lumière entrant dans l’œil pour protéger la rétine contre l’éblouissement.\n2. Pour lire un objet proche ($25\\text{ cm}$), les muscles ciliaires se contractent et le **cristallin se bombe** (devient plus convergent) afin de ramener l’image nette sur la rétine : c’est l’**accommodation**.",
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude comparative des amétropies au BFEM",
-        "enonce": "Au cours d'une séance de travaux pratiques de SVT, on étudie deux patients : Monsieur Ba, âgé de 60 ans, qui éprouve des difficultés croissantes pour lire le journal à bout de bras, et Mademoiselle Diop, âgée de 15 ans, dont l'œil présente un globe oculaire trop long. 1. Identifiez le défaut visuel de chacun des deux patients. 2. Expliquez l'origine anatomique ou physiologique de chaque anomalie. 3. Précisez la nature de la vergence des verres correcteurs adaptés à chacun.",
-        "corrige_etapes": [
-          "1. Monsieur Ba est atteint de presbytie ; Mademoiselle Diop est myope.",
-          "2. Pour M. Ba, la presbytie est due au vieillissement et à la perte d'élasticité du cristallin. Pour Mlle Diop, la myopie est due à un allongement excessif du globe oculaire (ou une sur-convergence du cristallin).",
-          "3. M. Ba nécessite des verres convergents pour la vision de près. Mlle Diop nécessite des verres divergents pour corriger sa vision de loin."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Cécité malgré un œil intact",
+        "enonce": "À la suite d’un choc violent à l’arrière du crâne (lobe occipital), un patient devient totalement aveugle alors que l’examen ophtalmologique montre que ses deux yeux (cornée, cristallin, rétine) et ses nerfs optiques sont parfaitement sains.\nExpliquez scientifiquement cette situation.",
+        "corrige": "L’œil forme correctement l’image sur la rétine et le nerf optique transmet bien l’influx nerveux, mais le choc a lésé l’**aire visuelle du cortex cérébral** située dans le lobe occipital. Or la vision consciente n’existe que lorsque le cerveau reçoit, redresse et interprète les messages venus de la rétine. D’où la cécité dite « corticale » malgré des yeux intacts.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Étude optique de la myopie et de l’hypermétropie",
+        "enonce": "Deux élèves de 3ème consultent un ophtalmologiste à Saint-Louis.\n- Chez l’élève X, les rayons parallèles issus d’un objet éloigné convergent $2\\text{ mm}$ en avant de la rétine.\n- Chez l’élève Y, les rayons convergent $2\\text{ mm}$ en arrière de la rétine.\n1. Nommez l’anomalie de la vision de chacun des deux élèves et indiquez une cause anatomique possible.\n2. Pour chaque élève, précisez le type de lentille correctrice à prescrire et expliquez son action sur les rayons lumineux.\n3. Réalisez le schéma optique annoté de l’œil de l’élève X avant puis après correction.",
+        "corrige": "1. L’élève X est **myope** (globe oculaire trop long ou cristallin trop convergent). L’élève Y est **hypermétrope** (globe oculaire trop court ou cristallin insuffisamment convergent).\n2. Pour X (myope), on prescrit un **verre divergent (biconcave)** qui écarte légèrement les rayons lumineux avant leur entrée dans l’œil afin de repousser le point de convergence exactement sur la rétine. Pour Y (hypermétrope), on prescrit un **verre convergent (biconvexe)** qui rapproche le point de convergence pour le ramener sur la rétine.\n3. Le schéma montre l’œil allongé avec l’image formée avant la rétine, puis l’ajout devant l’œil d’une lentille biconcave ramenant le foyer image sur la rétine.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Expérience de la chambre noire et vision",
+        "enonce": "Un professeur de SVT réalise en classe l’expérience de la bougie placée devant une lentille convergente et un écran blanc : on observe sur l’écran une image nette, plus petite et renversée de la flamme.\n1. À quels éléments de l’œil correspondent respectivement la lentille convergente et l’écran blanc ?\n2. Lorsqu’on rapproche la bougie de la lentille, l’image sur l’écran devient floue. Comment l’œil humain résout-il ce problème sans déplacer la rétine ?\n3. Pourquoi voyons-nous pourtant les objets à l’endroit dans la vie courante ?",
+        "corrige": "1. La lentille convergente correspond aux **milieux transparents de l’œil** (notamment le **cristallin** et la cornée) ; l’écran blanc correspond à la **rétine**.\n2. Contrairement à une lentille en verre rigide, le **cristallin est souple** : il se bombe grâce aux muscles ciliaires (**accommodation**) pour augmenter sa convergence et reformer une image nette sur la rétine immobile.\n3. Bien que l’image soit renversée sur la rétine, l’influx nerveux transmis par le nerf optique est traité et **redressé par l’aire visuelle du cerveau**.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la structure de l'œil qui joue le rôle d'un diaphragme réglant la quantité de lumière ?",
+        "question": "Combien de tuniques (enveloppes) forment la paroi du globe oculaire ?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les trois tuniques sont la sclérotique (externe), la choroïde (moyenne) et la rétine (interne)."
+      },
+      {
+        "question": "Lequel de ces éléments ne fait PAS partie des milieux transparents de l’œil ?",
         "options": [
           "La cornée",
-          "L'iris",
           "Le cristallin",
-          "La rétine"
+          "L’humeur vitrée",
+          "La sclérotique"
         ],
-        "correctIndex": 1,
-        "explanation": "L'iris est un muscle coloré qui perfore en son centre la pupille, agissant comme un diaphragme pour contrôler la lumière entrante."
+        "correctIndex": 3,
+        "explanation": "La sclérotique est blanche et opaque ; seule sa partie antérieure transparente forme la cornée."
       },
       {
-        "question": "Comment se forme l'image d'un objet sur la rétine d'un œil normal ?",
+        "question": "Quel est le rôle de la choroïde ?",
         "options": [
-          "Virtuelle, droite et plus grande",
-          "Réelle, inversée et plus petite",
-          "Réelle, droite et de même taille",
-          "Virtuelle, inversée et plus grande"
+          "Nourrir l’œil et former une chambre noire",
+          "Réaliser l’accommodation",
+          "Transmettre l’influx au cerveau",
+          "Sécréter les larmes"
         ],
-        "correctIndex": 1,
-        "explanation": "Les lois optiques du dioptrie oculaire font que l'image rétinienne est toujours réelle, renversée (inversée) et réduite par rapport à l'objet."
+        "correctIndex": 0,
+        "explanation": "La choroïde est richement vascularisée (nutrition) et pigmentée en sombre (chambre noire)."
       },
       {
-        "question": "Quel est l'état du cristallin lors de la vision d'un objet rapproché ?",
+        "question": "Quel orifice règle la quantité de lumière entrant dans l’œil ?",
         "options": [
-          "Il s'aplatit au maximum",
-          "Il reste rigide",
-          "Il se bombe (devient plus convergent)",
-          "Il s'atrophie"
-        ],
-        "correctIndex": 2,
-        "explanation": "Pour voir de près, l'accommodation entraîne la contraction des muscles ciliaires et le bombement du cristallin pour augmenter sa vergence."
-      },
-      {
-        "question": "Quels types de verres corrige la myopie ?",
-        "options": [
-          "Des verres convergents",
-          "Des verres divergents",
-          "Des verres cylindriques",
-          "Des verres prismatiques"
-        ],
-        "correctIndex": 1,
-        "explanation": "La myopie provoque la formation de l'image en avant de la rétine ; un verre divergent (concave) est nécessaire pour repousser l'image sur la rétine."
-      },
-      {
-        "question": "Quelle est la cause principale de la presbytie ?",
-        "options": [
-          "Un allongement anormal du globe oculaire",
-          "Une opacification totale de la cornée",
-          "La perte progressive d'élasticité du cristallin liée à l'âge",
-          "Une inflammation du nerf optique"
-        ],
-        "correctIndex": 2,
-        "explanation": "La presbytie est un phénomène physiologique naturel de vieillissement oculaire caractérisé par la perte d'élasticité du cristallin."
-      },
-      {
-        "question": "Quel nom donne-t-on à la membrane nerveuse tapissant le fond de l'œil et contenant les photorécepteurs ?",
-        "options": [
-          "La choroïde",
-          "La sclérotique",
-          "La rétine",
+          "La fovéa",
+          "La pupille",
+          "Le point aveugle",
           "La cornée"
         ],
-        "correctIndex": 2,
-        "explanation": "La rétine est la tunique interne photoréceptrice riche en cônes et en bâtonnets."
+        "correctIndex": 1,
+        "explanation": "La pupille est l’ouverture centrale de l’iris qui se rétrécit en forte lumière et se dilate dans l’obscurité."
+      },
+      {
+        "question": "Comment est l’image formée sur la rétine ?",
+        "options": [
+          "Droite et agrandie",
+          "Réelle, plus petite et renversée",
+          "Virtuelle et droite",
+          "Absente"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le système optique de l’œil forme sur la rétine une image réelle, réduite et inversée."
+      },
+      {
+        "question": "Quelles cellules de la rétine permettent la vision des couleurs ?",
+        "options": [
+          "Les bâtonnets",
+          "Les cônes",
+          "Les neurones moteurs",
+          "Les globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les cônes assurent la vision des couleurs et des détails fins ; les bâtonnets servent en faible lumière."
+      },
+      {
+        "question": "Qu’est-ce que le point aveugle de la rétine ?",
+        "options": [
+          "La zone où la vision est la plus nette",
+          "Le point de départ du nerf optique, dépourvu de photorécepteurs",
+          "Le centre du cristallin",
+          "La pupille dilatée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Au point aveugle (papille optique), les fibres du nerf optique quittent l’œil : il n’y a ni cônes ni bâtonnets."
+      },
+      {
+        "question": "Qu’est-ce que l’accommodation ?",
+        "options": [
+          "La dilatation de la pupille",
+          "La déformation du cristallin pour voir nettement de près",
+          "Le clignement des paupières",
+          "La correction par des lunettes"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’accommodation correspond au bombement réflexe du cristallin lors de l’observation d’un objet proche."
+      },
+      {
+        "question": "Dans un œil myope non corrigé, où se forme l’image d’un objet éloigné ?",
+        "options": [
+          "Exactement sur la rétine",
+          "En avant de la rétine",
+          "En arrière de la rétine",
+          "Dans le nerf optique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’œil myope est trop long ou trop convergent : l’image se forme devant la rétine."
+      },
+      {
+        "question": "Quel verre corrige l’hypermétropie et la presbytie ?",
+        "options": [
+          "Un verre divergent (biconcave)",
+          "Un verre convergent (biconvexe)",
+          "Un verre teinté sans puissance",
+          "Aucun verre n’existe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans l’hypermétropie comme dans la presbytie, l’image se forme derrière la rétine : un verre convergent la ramène sur la rétine."
+      },
+      {
+        "question": "À quoi est due la presbytie ?",
+        "options": [
+          "À une infection bactérienne",
+          "À la perte d’élasticité du cristallin avec l’âge",
+          "À l’absence de cônes rouges",
+          "À un œil trop long"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avec l’âge (dès 45 ans), le cristallin durcit et accommode difficilement pour la lecture de près."
+      },
+      {
+        "question": "Où est située l’aire cérébrale qui analyse les messages visuels ?",
+        "options": [
+          "Dans la moelle épinière",
+          "À l’arrière du cerveau (lobe occipital)",
+          "Dans le cristallin",
+          "Dans la choroïde"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’aire visuelle du cortex cérébral, située dans le lobe occipital, redresse et interprète l’image."
       }
     ],
     "fiche_memo": [
-      "L'œil possède trois tuniques : sclérotique (externe), choroïde (moyenne) et rétine (interne).",
-      "Les milieux transparents sont : cornée, humeur aqueuse, cristallin et corps vitré.",
-      "L'image formée sur la rétine est réelle, plus petite et inversée.",
-      "L'accommodation est la modification de la courbure du cristallin permettant de voir nettement à des distances variables.",
-      "La myopie se corrige par des verres divergents (image en avant de la rétine).",
-      "L'hypermétropie et la presbytie se corrigent par des verres convergents.",
-      "Le daltonisme est une anomalie de perception des couleurs due à un dysfonctionnement des cônes rétiniens."
+      "3 tuniques : sclérotique (protectrice) → choroïde (nourricière, chambre noire) → rétine (photorécepteurs : cônes et bâtonnets).",
+      "4 milieux transparents : cornée → humeur aqueuse → cristallin (lentille souple) → humeur vitrée.",
+      "Adaptation lumineuse : pupille rétrécie en forte lumière, dilatée dans l’obscurité (rôle de l’iris).",
+      "Accommodation : le cristallin se bombe pour voir nettement de près ; il s’aplatit au repos (vision de loin).",
+      "Image réelle et inversée sur la rétine → influx par le nerf optique → redressement par l’aire visuelle du cerveau.",
+      "Corrections : Myopie (image avant rétine) → verre divergent ; Hypermétropie & Presbytie (image après rétine) → verre convergent."
     ],
     "lexique": [
       {
-        "terme": "Accommodation",
-        "definition": "Capacité du cristallin à modifier sa vergence pour assurer la netteté d'une image sur la rétine quelle que soit la distance de l'objet."
+        "terme": "Sclérotique",
+        "definition": "Tunique externe blanche et fibreuse protégeant le globe oculaire."
       },
       {
-        "terme": "Emmétropie",
-        "definition": "État d'un œil normal ne présentant aucun défaut de réfraction visuelle."
-      },
-      {
-        "terme": "Myopie",
-        "definition": "Défaut visuel caractérisé par une vision floue de loin due à une focalisation de l'image en avant de la rétine."
-      },
-      {
-        "terme": "Hypermétropie",
-        "definition": "Défaut visuel caractérisé par une focalisation de l'image en arrière de la rétine, entraînant une fatigue lors de la lecture."
+        "terme": "Choroïde",
+        "definition": "Tunique moyenne vasculaire et pigmentée assurant la nutrition et l’obscurité de l’œil."
       },
       {
         "terme": "Presbytie",
-        "definition": "Diminution naturelle de la capacité d'accommodation due au vieillissement et à la perte d'élasticité du cristallin."
+        "definition": "Difficulté à voir de près liée à la diminution d’élasticité du cristallin avec l’âge."
       },
       {
-        "terme": "Rétine",
-        "definition": "Membrane sensorielle interne de l'œil tapissant le fond et contenant les cellules photoréceptrices (cônes et bâtonnets)."
+        "terme": "Daltonisme",
+        "definition": "Trouble héréditaire de la perception des couleurs dû à une anomalie des cônes rétiniens."
       },
       {
-        "terme": "Vergence",
-        "definition": "Aptitude d'un système optique à faire converger ou diverger les rayons lumineux, mesurée en dioptries."
+        "terme": "Cécité",
+        "definition": "Perte totale de la vue pouvant résulter d’une lésion de l’œil, du nerf optique ou de l’aire visuelle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Anatomie",
+        "front": "Quels sont les 4 milieux transparents traversés par la lumière dans l’œil ?",
+        "back": "Cornée transparente, humeur aqueuse, cristallin et humeur vitrée."
+      },
+      {
+        "tag": "Rétine",
+        "front": "Quelle différence entre cônes et bâtonnets ?",
+        "back": "Les cônes permettent la vision des couleurs et des détails en pleine lumière ; les bâtonnets assurent la vision en faible luminosité."
+      },
+      {
+        "tag": "Physiologie",
+        "front": "Comment l’œil s’adapte-t-il à une forte luminosité ?",
+        "back": "Par le réflexe pupillaire : l’iris rétrécit la pupille pour limiter l’entrée de lumière et protéger la rétine."
+      },
+      {
+        "tag": "Optique",
+        "front": "Que fait le cristallin lors de l’accommodation ?",
+        "back": "Sous l’action des muscles ciliaires, il se bombe (devient plus convergent) pour maintenir l’image nette sur la rétine."
+      },
+      {
+        "tag": "Défauts",
+        "front": "Myopie vs Hypermétropie : position de l’image et verre correcteur ?",
+        "back": "Myopie : image avant la rétine → verre divergent. Hypermétropie : image derrière la rétine → verre convergent."
+      },
+      {
+        "tag": "Cerveau",
+        "front": "Pourquoi voyons-nous les objets à l’endroit alors que l’image est inversée sur la rétine ?",
+        "back": "Parce que l’aire visuelle du cerveau (lobe occipital) interprète et redresse l’image transmise par le nerf optique."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Thème I — Fonction de relation",
-    "resume_court": "Étude approfondie de l'anatomie de l'œil humain, des mécanismes physiologiques de formation de l'image et de l'accommodation, ainsi que des principales amétropies (myopie, hypermétropie, presbytie) et de leurs corrections optiques."
+    }
   },
   {
     "id": "3eme-svt-03-respiration-humaine",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
     "numero_chapitre": 3,
     "titre_chapitre": "La respiration chez l’espèce humaine",
+    "resume_court": "Anatomie de l’appareil respiratoire (voies aériennes et poumons), mécanique de la ventilation pulmonaire (inspiration active et expiration passive), échanges gazeux au niveau de la barrière alvéolo-capillaire, transport des gaz par le sang (hémoglobine et plasma) et hygiène respiratoire.",
+    "accroche": "À chaque minute, au repos, tu inspires et expires environ 15 fois, renouvelant près de 7 à 8 litres d’air dans tes poumons sans même y penser. Mais comment le dioxygène de l’air passe-t-il dans ton sang et comment le tabac ou les poussières d’harmattan menacent-ils cette surface d’échange vitale ?",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Annoter avec précision l’appareil respiratoire humain et ses structures de conduction et d'échange.",
-      "Expliquer les mécanismes physiologiques de la ventilation pulmonaire (inspiration et expiration) en mettant en évidence le rôle du diaphragme et des muscles intercostaux.",
-      "Décrire les échanges gazeux respiratoires entre l’air alvéolaire et le sang au niveau de la barrière alvéolo-capillaire.",
-      "Comprendre le transport des gaz respiratoires par le sang et relier les structures anatomiques à leur fonction biologique."
+      "Décrire l’organisation de l’appareil respiratoire humain (voies aériennes, poumons et alvéoles pulmonaires).",
+      "Expliquer le mécanisme de la ventilation pulmonaire (inspiration et expiration) en précisant le rôle du diaphragme et des muscles intercostaux.",
+      "Expliquer les échanges gazeux respiratoires entre l’air alvéolaire et le sang ainsi que les modalités de transport de $\\text{O}_2$ et $\\text{CO}_2$ par le sang.",
+      "Identifier les principales affections respiratoires (tabagisme, asthme, tuberculose) et les règles d’hygiène de l’appareil respiratoire."
     ],
     "prerequis": [
-      "Notions de base sur la circulation sanguine et le rôle des globules rouges.",
-      "Notions de métabolisme cellulaire et de production d'énergie.",
-      "Structure générale du corps humain et organisation des tissus."
+      "Composition de l’air atmosphérique ($\\approx 21\\,\\%$ de $\\text{O}_2$, $78\\,\\%$ de $\\text{N}_2$, $0{,}04\\,\\%$ de $\\text{CO}_2$).",
+      "Notions de base sur la circulation sanguine et les globules rouges (hématies)."
+    ],
+    "introduction": [
+      "Chez l’espèce humaine, la **respiration** assure un approvisionnement continu de l’organisme en **dioxygène** ($\\text{O}_2$) prélevé dans l’air ambiant et l’élimination permanente d’un déchet gazeux toxique : le **dioxyde de carbone** ($\\text{CO}_2$). Elle commence par la **ventilation pulmonaire**, alternance rythmique d’inspirations et d’expirations qui renouvellent l’air au fond des poumons.",
+      "Au cœur des poumons, des centaines de millions de sacs microscopiques appelés **alvéoles pulmonaires** offrent une immense surface d’échange au contact du sang. Comprendre le passage des gaz à travers la **barrière alvéolo-capillaire** et leur transport par le sang permet de saisir l’importance vitale de la protection de nos poumons."
+    ],
+    "problematique": "Comment l’appareil respiratoire assure-t-il le renouvellement de l’air, les échanges gazeux avec le sang et le transport du dioxygène et du dioxyde de carbone jusqu’aux organes ?",
+    "schemas": [
+      {
+        "id": "3e-svt-03-echanges-alveole",
+        "titre": "Échanges gazeux respiratoires entre alvéole pulmonaire et capillaire sanguin",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échanges gazeux respiratoires entre alvéole pulmonaire et capillaire sanguin\">\n  <defs>\n    <marker id=\"arrO2_3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arrCO2_3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrAir3\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Échanges gazeux respiratoires au niveau de la barrière alvéolo-capillaire</text>\n\n  <!-- Alvéole pulmonaire (sac aérien en haut/centre) -->\n  <path d=\"M334 44 L334 86 C264 98 228 148 250 198 C272 246 332 252 380 252 C428 252 488 246 510 198 C532 148 496 98 426 86 L426 44\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"2.5\"/>\n  <!-- Bronchiole air entrant / sortant -->\n  <line x1=\"364\" y1=\"46\" x2=\"364\" y2=\"88\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrO2_3)\"/>\n  <line x1=\"396\" y1=\"88\" x2=\"396\" y2=\"46\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arrCO2_3)\"/>\n  <text x=\"320\" y=\"64\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Air inspiré (riche en O2)</text>\n  <text x=\"440\" y=\"64\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">Air expiré (riche en CO2)</text>\n\n  <!-- Texte intérieur alvéole -->\n  <text x=\"380\" y=\"142\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f766e\">Cavité de l’alvéole</text>\n  <text x=\"380\" y=\"159\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">Air alvéolaire (P O2 élevée)</text>\n\n  <!-- Capillaire sanguin enveloppant le bas de l'alvéole -->\n  <path d=\"M40 264 L260 264 C320 264 440 264 500 264 L720 264\" fill=\"none\" stroke=\"#991b1b\" stroke-width=\"34\" stroke-linecap=\"round\"/>\n  <!-- Intérieur du capillaire (dégradé visuel gauche rouge sombre -> droite rouge vif) -->\n  <path d=\"M40 264 L375 264\" fill=\"none\" stroke=\"#3b82f6\" stroke-opacity=\"0.35\" stroke-width=\"28\"/>\n  <path d=\"M375 264 L720 264\" fill=\"none\" stroke=\"#ef4444\" stroke-opacity=\"0.45\" stroke-width=\"28\"/>\n  <!-- Hématies (globules rouges) dans le capillaire -->\n  <ellipse cx=\"140\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#7f1d1d\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"230\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#991b1b\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"345\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#b91c1c\" stroke=\"#fecaca\" stroke-width=\"1\"/>\n  <ellipse cx=\"455\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#dc2626\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n  <ellipse cx=\"565\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#ef4444\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n  <ellipse cx=\"645\" cy=\"264\" rx=\"12\" ry=\"6.5\" fill=\"#ef4444\" stroke=\"#fee2e2\" stroke-width=\"1\"/>\n\n  <!-- Flèches de diffusion des gaz à travers la paroi alvéolo-capillaire -->\n  <!-- O2 : Alvéole -> Sang -->\n  <path d=\"M430 198 L430 246\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#arrO2_3)\"/>\n  <text x=\"444\" y=\"220\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">O2</text>\n\n  <!-- CO2 : Sang -> Alvéole -->\n  <path d=\"M330 246 L330 198\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\" marker-end=\"url(#arrCO2_3)\"/>\n  <text x=\"316\" y=\"220\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">CO2</text>\n\n  <!-- Sens circulation sang -->\n  <path d=\"M62 296 L156 296\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCO2_3)\"/>\n  <path d=\"M604 296 L698 296\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arrO2_3)\"/>\n\n  <!-- Pastilles 1 à 6 -->\n  <circle cx=\"292\" cy=\"138\" r=\"11\" fill=\"#0f766e\"/><text x=\"292\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n\n  <circle cx=\"578\" cy=\"176\" r=\"11\" fill=\"#334155\"/><text x=\"578\" y=\"180\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"567\" y1=\"179\" x2=\"508\" y2=\"198\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <text x=\"594\" y=\"174\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Paroi alvéolaire</text>\n  <text x=\"594\" y=\"187\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">très fine et perméable</text>\n\n  <circle cx=\"484\" cy=\"222\" r=\"11\" fill=\"#dc2626\"/><text x=\"484\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n\n  <circle cx=\"276\" cy=\"222\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"276\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n\n  <circle cx=\"106\" cy=\"222\" r=\"11\" fill=\"#1e3a8a\"/><text x=\"106\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"106\" y1=\"233\" x2=\"106\" y2=\"248\" stroke=\"#1e3a8a\" stroke-width=\"1.2\"/>\n  <text x=\"106\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a8a\">Sang entrant</text>\n  <text x=\"106\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(pauvre en O2, riche en CO2)</text>\n\n  <circle cx=\"654\" cy=\"222\" r=\"11\" fill=\"#dc2626\"/><text x=\"654\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"654\" y1=\"233\" x2=\"654\" y2=\"248\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"654\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">Sang sortant</text>\n  <text x=\"654\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(riche en O2, rouge vif)</text>\n\n  <text x=\"380\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Les gaz diffusent passivement du milieu où ils sont les plus concentrés vers le milieu où ils sont les moins concentrés.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Cavité de l’alvéole pulmonaire remplie d’air renouvelé par la ventilation"
+          },
+          {
+            "num": 2,
+            "label": "Paroi alvéolaire et paroi capillaire très fines et humides (barrière alvéolo-capillaire)"
+          },
+          {
+            "num": 3,
+            "label": "Diffusion du dioxygène (O2) de l’air alvéolaire vers le sang (fixation sur l’hémoglobine)"
+          },
+          {
+            "num": 4,
+            "label": "Diffusion du dioxyde de carbone (CO2) du sang vers l’air alvéolaire pour être expiré"
+          },
+          {
+            "num": 5,
+            "label": "Sang entrant dans le capillaire : rouge sombre, pauvre en O2 et riche en CO2"
+          },
+          {
+            "num": 6,
+            "label": "Sang sortant du capillaire : rouge vif, enrichi en O2 (oxyhémoglobine) et appauvri en CO2"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Par rapport à l’air inspiré, comment est la composition de l’air expiré ?",
+        "options": [
+          "Plus riche en O2 et plus pauvre en CO2",
+          "Plus pauvre en O2 et plus riche en CO2 (et en vapeur d’eau)",
+          "Strictement identique",
+          "Uniquement composé de diazote"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lors de son passage dans les poumons, l’air cède une partie de son O2 au sang (21 % → 16 %) et se charge en CO2 (0,04 % → 4 à 5 %)."
+      },
+      {
+        "question": "Quel muscle en forme de coupole joue un rôle majeur dans l’inspiration en s’abaissant ?",
+        "options": [
+          "Le biceps",
+          "Le diaphragme",
+          "Le muscle cardiaque",
+          "L’iris"
+        ],
+        "correctIndex": 1,
+        "explanation": "En se contractant, le diaphragme s’abaisse, augmente le volume de la cage thoracique et fait entrer l’air dans les poumons."
+      },
+      {
+        "question": "Quelle protéine des globules rouges transporte l’essentiel du dioxygène dans le sang ?",
+        "options": [
+          "L’insuline",
+          "L’hémoglobine",
+          "L’amidon",
+          "La mélanine"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hémoglobine (Hb) se combine de façon réversible au dioxygène pour former l’oxyhémoglobine (HbO2), de couleur rouge vif."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Voies respiratoires et structure des poumons",
-        "explication_complete": [
-          "L'appareil respiratoire de l'espèce humaine est constitué d'un ensemble de conduits appelés voies respiratoires, qui acheminent l'air depuis l'extérieur jusqu'aux surfaces d'échanges gazeux situées dans les poumons. L'air pénètre généralement par les fosses nasales, où il est filtré par les vibrisses (poils nasaux), réchauffé par le réseau capillaire abondant de la muqueuse nasale, et humidifié.",
-          "Il passe ensuite par le pharynx, puis le larynx (carrefour aéro-digestif protégé par l'épiglotte lors de la déglutition), avant de s'engager dans la trachée. La trachée est un tube rigide et flexible, maintenu ouvert en permanence par des anneaux cartilagineux en forme de fer à cheval. Elle est tapissée d'un épithélium cilié sécréteur de mucus qui piège les poussières et les micro-organismes, éliminés vers le pharynx par le mouvement incessant des cils vibratiles.",
-          "À sa partie inférieure, la trachée se divise en deux bronches principales (droite et gauche), qui pénètrent chacune dans un poumon. À l'intérieur des poumons, les bronches se ramifient de manière dichotomique en bronches secondaires, puis en bronchioles, et enfin en bronchioles terminales. Cette arborescence bronchique forme l'arbre respiratoire.",
-          "À l'extrémité des bronchioles terminales se trouvent les sacs alvéolaires, constitués de multiples alvéoles pulmonaires. Les alvéoles sont de petits sacs microscopiques à parois extrêmement minces, entourés d'un réseau dense de capillaires sanguins. On estime à plusieurs centaines de millions le nombre d'alvéoles dans les deux poumons, ce qui confère à la surface d'échange respiratoire une aire considérable, évaluée entre $70\\text{ m}^2$ et $100\\text{ m}^2$."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Anatomie de l’appareil respiratoire et ventilation pulmonaire",
+        "chapeau": "L’appareil respiratoire associe des conduits aériens qui filtrent et conduisent l’air, et deux poumons spongieux logés dans la cage thoracique.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Continuité des voies conductrices",
-            "contenu": "Les voies aériennes supérieures et l'arbre bronchique (de la trachée aux bronchioles) constituent la zone de conduction. Ils ne participent pas aux échanges gazeux, mais conditionnent l'air (filtration, réchauffement, humidification)."
+            "lettre": "A",
+            "titre": "Les voies respiratoires et les poumons",
+            "paragraphes": [
+              "L’air pénètre par les **fosses nasales** (où il est filtré par les poils, réchauffé et humidifié), traverse le **pharynx**, le **larynx** (siège des cordes vocales), puis descend dans la **trachée artère**, maintenue ouverte par des anneaux cartilagineux. La trachée se divise en deux **bronches souches** qui se ramifient dans chaque poumon en **bronchioles** de plus en plus fines, débouchant sur des grappes d’**alvéoles pulmonaires**.",
+              "Les deux **poumons** (droit à 3 lobes, gauche à 2 lobes) sont recouverts d’une double membrane appelée **plèvre** qui les rend solidaires de la cage thoracique et du **diaphragme**."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre ventilation et respiration",
-            "contenu": "En biologie, la ventilation pulmonaire désigne uniquement le renouvellement mécanique de l'air dans les poumons, tandis que la respiration englobe l'ensemble des processus, de la ventilation aux échanges gazeux et à l'utilisation cellulaire de l'oxygène."
+            "lettre": "B",
+            "titre": "Mécanisme de la ventilation pulmonaire",
+            "paragraphes": [
+              "La **ventilation pulmonaire** est la succession de mouvements respiratoires (inspiration + expiration). L’**inspiration** est un phénomène **actif** : les **muscles intercostaux** et le **diaphragme** se contractent ; les côtes se soulèvent, le diaphragme s’abaisse, le volume de la cage thoracique augmente, les poumons se dilatent et l’air entre par dépression.",
+              "L’**expiration** normale est un phénomène **passif** : les muscles se relâchent, le diaphragme remonte, les côtes s’abaissent, le volume thoracique diminue et l’air est chassé vers l’extérieur. Au repos, le **volume courant** mobilisé à chaque cycle est d’environ $0{,}5\\text{ L}$, pour une **fréquence respiratoire** de 14 à 18 mouvements par minute (qui augmente fortement à l’effort)."
+            ]
           }
         ],
-        "formules": []
-      },
-      {
-        "titre": "2. La ventilation pulmonaire : mécanique respiratoire",
-        "explication_complete": [
-          "La ventilation pulmonaire assure le renouvellement permanent de l'air alvéolaire grâce à l'alternance de deux mouvements respiratoires : l'inspiration (entrée de l'air) et l'expiration (sortie de l'air). Ce mécanisme repose sur des variations de volume de la cage thoracique, entraînées par l'action de muscles spécialisés : le diaphragme et les muscles intercostaux.",
-          "Pendant l'inspiration, qui est un processus actif, le diaphragme (muscle plat séparant la cavité thoracique de la cavité abdominale) se contracte et s'abaisse, tandis que les muscles intercostaux externes se contractent et soulèvent les côtes et le sternum. Ces deux actions conjuguées augmentent le volume de la cage thoracique dans ses dimensions verticale et transversale. Par conséquent, la pression de l'air à l'intérieur des poumons (pression intrapulmonaire) devient inférieure à la pression atmosphérique externe : l'air est aspiré passivement dans les poumons.",
-          "Pendant l'expiration au repos, qui est un processus majoritairement passif, le diaphragme se relaxe et remonte, et les muscles intercostaux se relâchant permettent aux côtes de s'abaisser sous l'effet de la pesanteur et de l'élasticité pulmonaire. Le volume de la cage thoracique diminue, ce qui comprime l'air contenu dans les alvéoles. La pression intrapulmonaire dépasse alors la pression atmosphérique, provoquant l'expulsion de l'air hors des poumons.",
-          "Au cours d'un effort physique intense, l'expiration devient active grâce à la contraction des muscles abdominaux et des muscles intercostaux internes, ce qui permet d'accélérer et d'amplifier le rejet du dioxyde de carbone."
-        ],
-        "encadres": [
+        "encadres_svt": [
           {
-            "type": "METHODE",
-            "titre": "Analyser un cycle respiratoire",
-            "contenu": "Pour expliquer un mouvement respiratoire, suivez toujours la chaîne causale : Contraction musculaire $\\rightarrow$ Variation du volume thoracique $\\rightarrow$ Variation de la pression intrapulmonaire $\\rightarrow$ Déplacement de l'air selon le gradient de pression."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Variation de volume et pression",
-            "contenu": "Si le volume thoracique passe de $V_1 = 2,5\\text{ L}$ à $V_2 = 3,5\\text{ L}$ lors de l'inspiration, la loi de Boyle-Mariotte ($P \\times V = \\text{constante}$) explique que la pression alvéolaire chute, créant le flux d'air inspiratoire."
+            "type": "definition",
+            "titre": "COMPARAISON AIR INSPIRÉ / AIR EXPIRÉ",
+            "contenu": "**Air inspiré** : $\\text{O}_2 \\approx 21\\,\\%$, $\\text{CO}_2 \\approx 0{,}04\\,\\%$, $\\text{N}_2 \\approx 78\\,\\%$. **Air expiré** : $\\text{O}_2 \\approx 16\\,\\%$, $\\text{CO}_2 \\approx 4{,}5\\,\\%$, $\\text{N}_2 \\approx 78\\,\\%$ (inchangé), enrichi en vapeur d’eau."
           }
-        ],
-        "formules": [
-          "P \\times V = \\text{constante} \\quad (\\text{à température constante})"
         ]
       },
       {
-        "titre": "3. Les échanges gazeux au niveau alvéolaire",
-        "explication_complete": [
-          "Les échanges gazeux respiratoires se déroulent au niveau de la membrane alvéolo-capillaire, une structure extrêmement fine constituée de la paroi de l'alvéole et de la paroi du capillaire sanguin. C'est à travers cette barrière que l'oxygène ($\\text{O}_2$) et le dioxyde de carbone ($\\text{CO}_2$) diffusent selon leurs gradients de pression partielle.",
-          "Dans l'air alvéolaire, la pression partielle en oxygène ($P_{\\text{O}_2}$) est élevée (environ $100\\text{ mmHg}$ ou $13,3\\text{ kPa}$), tandis que dans le sang veineux arrivant des capillaires pulmonaires (sang pauvre en $\\text{O}_2$ et riche en $\\text{CO}_2$), le $P_{\\text{O}_2}$ est faible (environ $40\\text{ mmHg}$). Par conséquent, l'oxygène diffuse de l'alvéole vers le sang. Dans le même temps, la pression partielle en dioxyde de carbone ($P_{\\text{CO}_2}$) est plus élevée dans le sang veineux ($46\\text{ mmHg}$) que dans l'air alvéolaire ($40\\text{ mmHg}$), ce qui entraîne la diffusion du $\\text{CO}_2$ du sang vers l'alvéole pour être éliminé lors de l'expiration.",
-          "Une fois dans le sang, l'oxygène se fixe en grande partie (environ $98\\%$) sur l'hémoglobine contenue dans les globules rouges pour former l'oxyhémoglobine ($\text{HbO}_2$), tandis qu'une faible fraction reste dissoute dans le plasma. Le sang devient ainsi du sang artériolaire, riche en oxygène, prêt à être distribué à l'ensemble des cellules de l'organisme."
+        "chiffre": "II",
+        "titre": "Les échanges gazeux pulmonaires et le transport des gaz par le sang",
+        "chapeau": "Au niveau des alvéoles pulmonaires, l’air et le sang ne se mélangent jamais mais échangent leurs gaz par diffusion simple à travers une paroi extrêmement fine.",
+        "schema_ids": [
+          "3e-svt-03-echanges-alveole"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Sens de diffusion des gaz",
-            "contenu": "Les gaz respiratoires se déplacent toujours par simple diffusion passive d'un milieu où leur pression partielle est forte vers un milieu où leur pression partielle est faible."
+            "lettre": "A",
+            "titre": "Une surface d’échange optimisée : les alvéoles pulmonaires",
+            "paragraphes": [
+              "Les poumons humains contiennent environ **300 à 400 millions d’alvéoles**, représentant une surface totale de **70 à 100 $\\text{m}^2$** (l’équivalent d’un terrain de volley). Trois caractéristiques font de l’alvéole une surface d’échange idéale : son **immense surface**, la **grande finesse** de la paroi alvéolo-capillaire ($< 1\\,\\mu\\text{m}$) et sa **très riche vascularisation** par un réseau dense de capillaires sanguins.",
+              "Les échanges obéissent à une loi physique simple (la **diffusion**) : chaque gaz passe spontanément du milieu où sa pression partielle est la plus forte vers le milieu où elle est la plus faible. Ainsi, le **dioxygène** passe de l’air alvéolaire vers le sang, tandis que le **dioxyde de carbone** passe du sang vers l’air alvéolaire."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Le monoxyde de carbone ($\\text{CO}$)",
-            "contenu": "Le monoxyde de carbone présent dans les fumées de combustion se fixe irréversibles sur l'hémoglobine avec une affinité 200 fois supérieure à celle de l'oxygène, provoquant une asphyxie cellulaire grave."
+            "lettre": "B",
+            "titre": "Transport du dioxygène et du dioxyde de carbone par le sang",
+            "paragraphes": [
+              "**Transport du dioxygène ($\\text{O}_2$)** : une très faible part ($\\approx 2\\,\\%$) est dissoute dans le plasma ; l’essentiel ($\\approx 98\\,\\%$) se fixe de façon réversible sur l’**hémoglobine** ($\\text{Hb}$) contenue dans les globules rouges (hématies) selon la réaction : $\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$ (**oxyhémoglobine**, couleur rouge vif). Arrivé dans les organes pauvres en $\\text{O}_2$, l’oxyhémoglobine se dissocie et libère le dioxygène aux cellules.",
+              "**Transport du dioxyde de carbone ($\\text{CO}_2$)** : produit par les cellules, il est transporté vers les poumons sous trois formes : majoritairement dissous/transformé en ions **bicarbonates** ($\\text{HCO}_3^-$) dans le plasma ($\\approx 70\\,\\%$), en partie fixé sur l’hémoglobine sous forme de **carbhémoglobine** ($\\approx 20\\,\\%$) et une petite fraction simplement dissoute dans le plasma ($\\approx 10\\,\\%$)."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2"
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "TRANSFORMATIONS DU SANG DANS LES POUMONS (HÉMATOSE)",
+            "contenu": "Dans les poumons, le sang **rouge sombre** (pauvre en $\\text{O}_2$, riche en $\\text{CO}_2$) se débarrasse de son $\\text{CO}_2$, se charge en $\\text{O}_2$ et ressort **rouge vif** en direction du cœur gauche qui le propulse vers tous les organes."
+          }
         ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Hygiène de l’appareil respiratoire et prévention des maladies",
+        "chapeau": "En contact permanent avec l’air extérieur, les voies respiratoires et les alvéoles sont exposées aux poussières, aux microbes et aux fumées toxiques.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Méfaits du tabagisme et de la pollution atmosphérique",
+            "paragraphes": [
+              "La fumée de cigarette (et de chicha) contient plus de 4 000 substances chimiques nocives : les **goudrons** (cancérigènes, détruisant les cils vibratiles des bronches et encrassant les alvéoles), le **monoxyde de carbone** ($\\text{CO}$, qui se fixe de façon quasi irréversible sur l’hémoglobine à la place du $\\text{O}_2$, provoquant une asphyxie cellulaire) et la **nicotine** (responsable de la dépendance). Le tabagisme favorise la bronchite chronique, l’emphysème et le cancer du poumon ; même le **tabagisme passif** est dangereux.",
+              "Dans les grandes villes comme Dakar, les gaz d’échappement et les **poussières fines d’harmattan** irritent les bronches et déclenchent des crises d’**asthme** (rétrécissement réversible des bronchioles rendant l’expiration sifflante et difficile)."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Prévention des infections respiratoires et bonnes pratiques",
+            "paragraphes": [
+              "La **tuberculose pulmonaire**, causée par une bactérie (le **bacille de Koch**), se transmet par les gouttelettes émises lors de la toux. Elle se prévient par la vaccination (**BCG**) à la naissance, l’aération des logements et un dépistage précoce en cas de toux persistant plus de deux semaines (traitement antibiotique gratuit au Sénégal dans les structures de santé).",
+              "Une bonne hygiène respiratoire repose sur la **respiration nasale** (le nez filtre mieux que la bouche), l’aération quotidienne des chambres et salles de classe, la pratique régulière du sport (qui développe la capacité vitale pulmonaire) et le refus total du tabac."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "DANGER DU MONOXYDE DE CARBONE (CO) ET DES BRASEROS",
+            "contenu": "Le monoxyde de carbone ($\\text{CO}$) dégagé par la cigarette ou par un fourneau à charbon allumé dans une pièce fermée est un gaz inodore mortel : il bloque l’hémoglobine 200 fois plus fortement que le $\\text{O}_2$. Ne jamais dormir avec un fourneau à charbon allumé dans une chambre close."
+          }
+        ]
+      }
+    ],
+    "conclusion": "La ventilation pulmonaire et la structure alvéolaire permettent un approvisionnement continu du sang en dioxygène et l’élimination du dioxyde de carbone. Mais à quoi sert précisément ce dioxygène une fois distribué par le sang jusqu’à nos cellules ? C’est l’objet du Chapitre 4 consacré aux phénomènes énergétiques de la respiration.",
+    "vocabulaire": [
+      {
+        "mot": "Ventilation pulmonaire",
+        "sens": "Renouvellement de l’air dans les poumons par alternance d’inspirations et d’expirations."
+      },
+      {
+        "mot": "Diaphragme",
+        "sens": "Muscle respiratoire en forme de coupole séparant le thorax de l’abdomen."
+      },
+      {
+        "mot": "Alvéole pulmonaire",
+        "sens": "Sac microscopique terminal des bronchioles où s’effectuent les échanges gazeux avec le sang."
+      },
+      {
+        "mot": "Hémoglobine",
+        "sens": "Pigment protéique rouge des hématies assurant le transport du dioxygène."
+      },
+      {
+        "mot": "Oxyhémoglobine",
+        "sens": "Association réversible entre l’hémoglobine et le dioxygène (HbO2), de couleur rouge vif."
+      },
+      {
+        "mot": "Asthme",
+        "sens": "Affection chronique caractérisée par un rétrécissement inflammatoire des bronchioles."
+      },
+      {
+        "mot": "Tuberculose",
+        "sens": "Maladie infectieuse respiratoire due au bacille de Koch, évitable par le BCG et curable par antibiotiques."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Rôle des structures anatomiques",
-        "enonce": "Associez chaque élément de l'appareil respiratoire à sa fonction principale : trachée, alvéoles pulmonaires, diaphragme, fosses nasales.",
-        "corrige_etapes": [
-          "Fosses nasales : filtration, réchauffement et humidification de l'air inspiré.",
-          "Trachée : conduit rigide et flexible acheminant l'air vers les bronches.",
-          "Alvéoles pulmonaires : surfaces d'échanges gazeux entre l'air et le sang.",
-          "Diaphragme : muscle principal de la ventilation intervenant dans les variations de volume de la cage thoracique."
-        ],
+        "niveau": "Application",
+        "titre": "Trajet de l’air inspiré",
+        "enonce": "Remettez dans l’ordre anatomique exact le trajet suivi par l’air inspiré jusqu’au lieu des échanges gazeux :\n(a) Bronchioles ; (b) Fosses nasales ; (c) Trachée artère ; (d) Alvéoles pulmonaires ; (e) Pharynx et larynx ; (f) Bronches souches.",
+        "corrige": "Ordre exact : **(b) Fosses nasales** → **(e) Pharynx et larynx** → **(c) Trachée artère** → **(f) Bronches souches** → **(a) Bronchioles** → **(d) Alvéoles pulmonaires**.",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Analyse d'un mouvement respiratoire",
-        "enonce": "Au cours d'une séance d'éducation physique et sportive au lycée de Saint-Louis, un élève mesure sa fréquence respiratoire. Expliquez par une suite logique ce qui se passe dans sa cage thoracique lors de l'inspiration.",
-        "corrige_etapes": [
-          "Étape 1 : Contraction du diaphragme qui s'abaisse et contraction des muscles intercostaux externes.",
-          "Étape 2 : Augmentation du volume de la cage thoracique dans toutes ses dimensions.",
-          "Étape 3 : Baisse de la pression intrapulmonaire en dessous de la pression atmosphérique.",
-          "Étape 4 : Entrée de l'air de l'extérieur vers les alvéoles pulmonaires pour équilibrer les pressions."
-        ],
+        "niveau": "Application",
+        "titre": "Inspiration et expiration",
+        "enonce": "Complétez la comparaison entre une inspiration calme et une expiration calme en précisant pour chacune : l’état du diaphragme (contracté/relâché et abaissé/remonté), le volume de la cage thoracique et le sens de déplacement de l’air.",
+        "corrige": "- **Inspiration (active)** : le diaphragme et les muscles intercostaux se **contractent** ; le diaphragme **s’abaisse** ; le volume de la cage thoracique **augmente** ; l’air **entre** dans les poumons.\n- **Expiration calme (passive)** : le diaphragme et les muscles intercostaux se **relâchent** ; le diaphragme **remonte** ; le volume de la cage thoracique **diminue** ; l’air **sort** des poumons.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Les pressions partielles et la diffusion alvéolaire",
-        "enonce": "Dans un laboratoire de Dakar, on analyse les gaz du sang chez un patient. La pression partielle en dioxyde de carbone ($P_{\\text{CO}_2}$) est de $46\\text{ mmHg}$ dans le sang arrivant aux alvéoles et de $40\\text{ mmHg}$ dans l'air alvéolaire. Quel est le sens du mouvement du $\\text{CO}_2$ ? Justifiez la réponse en expliquant le mécanisme physique.",
-        "corrige_etapes": [
-          "Étape 1 : Comparaison des pressions partielles : $P_{\\text{CO}_2 \\text{ (sang)}} > P_{\\text{CO}_2 \\text{ (alvéole)}} \\quad (46\\text{ mmHg} > 40\\text{ mmHg}).$",
-          "Étape 2 : Identification du sens du flux : le $\\text{CO}_2$ diffuse du sang vers l'alvéole pulmonaire.",
-          "Étape 3 : Mécanisme physique : il s'agit d'une diffusion passive selon le gradient de concentration ou de pression partielle, traversant la membrane alvéolo-capillaire."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Analyse de la composition des gaz du sang",
+        "enonce": "On dose les volumes de gaz contenus dans $100\\text{ mL}$ de sang entrant et sortant des poumons :\n- Sang entrant dans les poumons : $\\text{O}_2 = 15\\text{ mL}$ ; $\\text{CO}_2 = 53\\text{ mL}$.\n- Sang sortant des poumons : $\\text{O}_2 = 20\\text{ mL}$ ; $\\text{CO}_2 = 49\\text{ mL}$.\n1. Calculez la variation de $\\text{O}_2$ et de $\\text{CO}_2$ pour $100\\text{ mL}$ de sang.\n2. Indiquez la couleur du sang à l’entrée et à la sortie des poumons, puis expliquez le sens des échanges au niveau des alvéoles.",
+        "corrige": "1. En traversant les poumons, $100\\text{ mL}$ de sang **gagnent $5\\text{ mL}$ de $\\text{O}_2$** ($20 - 15$) et **perdent $4\\text{ mL}$ de $\\text{CO}_2$** ($53 - 49$).\n2. Le sang entrant est **rouge sombre** (pauvre en oxyhémoglobine) ; le sang sortant est **rouge vif** (riche en oxyhémoglobine $\\text{HbO}_2$). Au niveau des alvéoles, le $\\text{O}_2$ diffuse de l’air alvéolaire vers le sang, et le $\\text{CO}_2$ diffuse du sang vers l’air alvéolaire.",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude d'une coupe histologique pulmonaire (BFEM)",
-        "enonce": "Un sujet d'examen propose l'observation microscopique d'une alvéole pulmonaire entourée de capillaires sanguins. 1. Précisez les caractéristiques structurales de l'alvéole qui facilitent les échanges gazeux. 2. Écrivez l'équation chimique simplifiée de la fixation de l'oxygène sur l'hémoglobine.",
-        "corrige_etapes": [
-          "Étape 1 : Caractéristiques structurales : grande surface développée par le nombre élevé d'alvéoles, paroi alvéolaire extrêmement mince (monocouche cellulaire), et riche vascularisation par les capillaires sanguins.",
-          "Étape 2 : Équation chimique de la fixation de l'oxygène : $\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$ (formation d'oxyhémoglobine)."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté d'une alvéole pulmonaire sphérique entourée par un réseau capillaire sanguin dense, avec des flèches indiquant le passage de l'O2 vers le sang et du CO2 vers l'alvéole."
+        "niveau": "Approfondissement",
+        "titre": "Caractéristiques d’une surface d’échange efficace",
+        "enonce": "Chez un fumeur atteint d’emphysème pulmonaire, de nombreuses parois d’alvéoles sont détruites, réduisant la surface d’échange de $80\\text{ m}^2$ à $30\\text{ m}^2$.\n1. Rappelez les trois caractéristiques qui rendent les alvéoles saines efficaces pour les échanges gazeux.\n2. Expliquez pourquoi le patient atteint d’emphysème s’essouffle au moindre effort.",
+        "corrige": "1. Les trois caractéristiques sont : une **très grande surface** ($70\\text{ à }100\\text{ m}^2$), une **paroi très fine** ($< 1\\,\\mu\\text{m}$) et une **riche vascularisation** capillaire.\n2. La destruction des parois alvéolaires réduit fortement la surface de contact entre l’air et le sang : le sang s’oxygène beaucoup moins bien. Lors d’un effort, l’apport en $\\text{O}_2$ aux muscles devient insuffisant, ce qui provoque un essoufflement rapide.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Échanges alvéolo-capillaires et transport sanguin",
+        "enonce": "Un élève court un $800\\text{ m}$ au stade de Kaolack. Sa fréquence respiratoire passe de $16$ à $36\\text{ mouvements/min}$ et le volume d’air inspiré par mouvement passe de $0{,}5\\text{ L}$ à $2\\text{ L}$.\n1. Calculez le débit ventilatoire (volume d’air renouvelé par minute) au repos, puis pendant la course.\n2. Schématisez et annotez une alvéole pulmonaire accolée à un capillaire sanguin en représentant par des flèches les échanges de $\\text{O}_2$ et de $\\text{CO}_2$.\n3. Précisez sous quelle forme principale le $\\text{O}_2$ est transporté dans le sang jusqu’aux muscles de la jambe.",
+        "corrige": "1. Débit ventilatoire au repos : $16 \\times 0{,}5 = 8\\text{ L/min}$. Débit ventilatoire pendant la course : $36 \\times 2 = 72\\text{ L/min}$ (multiplié par $9$ pour répondre aux besoins accrus des muscles en $\\text{O}_2$).\n2. Le schéma doit montrer la cavité alvéolaire, la paroi fine, le capillaire sanguin avec sens de circulation (sang entrant rouge sombre → sang sortant rouge vif), une flèche de $\\text{O}_2$ allant de l’alvéole vers le sang et une flèche de $\\text{CO}_2$ allant du sang vers l’alvéole.\n3. Le $\\text{O}_2$ est transporté à $\\approx 98\\,\\%$ fixé sur l’**hémoglobine** des globules rouges sous forme d’**oxyhémoglobine** ($\\text{HbO}_2$).",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Intoxication au monoxyde de carbone et tabagisme",
+        "enonce": "Une famille laisse un fourneau à charbon (*fourneau malgache*) allumé toute la nuit dans une chambre fermée pendant la saison fraîche. Au matin, plusieurs membres souffrent de violents maux de tête et de vertiges. L’analyse sanguine révèle que $30\\,\\%$ de leur hémoglobine est bloquée par du monoxyde de carbone ($\\text{CO}$) sous forme de carboxyhémoglobine ($\\text{HbCO}$).\n1. Expliquez pourquoi le $\\text{CO}$ empêche le transport normal du dioxygène par le sang.\n2. Quel comportement dangereux à l’origine de cet accident faut-il absolument éviter ?\n3. Citez deux autres substances toxiques présentes dans la fumée de cigarette et leurs effets sur l’appareil respiratoire.",
+        "corrige": "1. Le monoxyde de carbone ($\\text{CO}$) se fixe sur l’**hémoglobine** au même endroit que le dioxygène, mais de façon beaucoup plus stable (environ 200 fois plus forte). Les $30\\,\\%$ d’hémoglobine bloquée ne peuvent plus transporter de $\\text{O}_2$, entraînant une asphyxie des organes (notamment le cerveau, d’où vertiges et maux de tête).\n2. Il ne faut jamais laisser un fourneau à charbon allumé dans une pièce fermée et non ventilée.\n3. Les **goudrons** (détruisent les cils bronchiques, encrassent les poumons et causent des cancers) et la **nicotine** (provoque une forte dépendance et accélère le rythme cardiaque).",
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le rôle principal du diaphragme lors de l'inspiration ?",
+        "question": "Quel est le pourcentage approximatif de dioxygène dans l’air inspiré ?",
+        "options": [
+          "4 %",
+          "16 %",
+          "21 %",
+          "78 %"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’air atmosphérique inspiré contient environ 21 % de dioxygène et 78 % de diazote."
+      },
+      {
+        "question": "Quel gaz reste en proportion quasi constante (≈ 78 %) entre l’air inspiré et l’air expiré ?",
+        "options": [
+          "Le dioxygène",
+          "Le dioxyde de carbone",
+          "Le diazote",
+          "La vapeur d’eau"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le diazote (N2) n’est pas utilisé par l’organisme lors de la respiration."
+      },
+      {
+        "question": "Quelle structure maintient la trachée artère constamment ouverte ?",
+        "options": [
+          "Des anneaux cartilagineux",
+          "Des os plats",
+          "Des muscles lisses seuls",
+          "La plèvre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les anneaux de cartilage en fer à cheval empêchent l’affaissement de la trachée."
+      },
+      {
+        "question": "Comment appelle-t-on la double membrane qui enveloppe chaque poumon ?",
+        "options": [
+          "La rétine",
+          "La plèvre",
+          "La sclérotique",
+          "Le diaphragme"
+        ],
+        "correctIndex": 1,
+        "explanation": "La plèvre relie les poumons à la paroi de la cage thoracique et facilite leur glissement."
+      },
+      {
+        "question": "Lors de l’inspiration, que fait le diaphragme ?",
         "options": [
           "Il se relâche et remonte",
-          "Il se contracte et s'abaisse",
-          "Il comprime directement les alvéoles",
-          "Il produit du dioxyde de carbone"
+          "Il se contracte et s’abaisse",
+          "Il reste immobile",
+          "Il comprime les poumons"
         ],
         "correctIndex": 1,
-        "explanation": "Lors de l'inspiration, le diaphragme se contracte et s'abaisse, ce qui augmente le volume vertical de la cage thoracique."
+        "explanation": "La contraction du diaphragme l’abaisse, augmentant le volume thoracique et faisant entrer l’air."
       },
       {
-        "question": "Où se produisent exactement les échanges gazeux respiratoires chez l'humain ?",
+        "question": "Où se déroulent précisément les échanges gazeux entre l’air et le sang ?",
         "options": [
-          "Dans la trachée",
-          "Dans les bronches principales",
-          "Dans les alvéoles pulmonaires",
-          "Dans le larynx"
+          "Dans les fosses nasales",
+          "Dans la trachée artère",
+          "Au niveau des alvéoles pulmonaires",
+          "Dans le pharynx"
         ],
         "correctIndex": 2,
-        "explanation": "Les alvéoles pulmonaires possèdent une paroi très mince et sont richesses en capillaires, constituant le site exclusif des échanges gazeux."
+        "explanation": "Les alvéoles pulmonaires constituent la surface d’échange entre l’air et les capillaires sanguins."
       },
       {
-        "question": "Quel gaz diffuse du sang vers l'air alvéolaire pour être rejeté ?",
+        "question": "Quelle est la couleur du sang riche en oxyhémoglobine sortant des poumons ?",
         "options": [
-          "L'oxygène ($\\text{O}_2$)",
-          "L'azote ($\\text{N}_2$)",
-          "Le dioxyde de carbone ($\\text{CO}_2$)",
-          "L'hydrogène ($\\text{H}_2$)"
+          "Bleu foncé",
+          "Rouge sombre",
+          "Rouge vif",
+          "Incolore"
         ],
         "correctIndex": 2,
-        "explanation": "Le dioxyde de carbone, produit par le métabolisme cellulaire, est transporté par le sang et diffuse vers l'alvéole en raison d'un gradient de pression favorable."
+        "explanation": "L’oxyhémoglobine (HbO2) donne au sang oxygéné sa couleur rouge vif."
       },
       {
-        "question": "Comment appelle-t-on le pigment protéique des globules rouges qui transporte l'oxygène ?",
+        "question": "Sous quelle forme principale le CO2 est-il transporté par le sang ?",
         "options": [
-          "La chlorophylle",
-          "L'hémoglobine",
-          "L'albumine",
-          "La myosine"
+          "Sous forme de bicarbonates dissous dans le plasma",
+          "Uniquement sous forme de bulles de gaz",
+          "Fixé sur le glucose",
+          "Uniquement dans les plaquettes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 70 % du CO2 circule sous forme d’ions bicarbonates (HCO3-) dans le plasma."
+      },
+      {
+        "question": "Quel est le rôle des fosses nasales lors de l’inspiration ?",
+        "options": [
+          "Filtrer, réchauffer et humidifier l’air",
+          "Fabriquer l’hémoglobine",
+          "Réaliser les échanges gazeux",
+          "Stocker le CO2"
+        ],
+        "correctIndex": 0,
+        "explanation": "La muqueuse nasale et ses poils préparent l’air avant son arrivée dans les bronches."
+      },
+      {
+        "question": "Quelle maladie respiratoire est causée par le bacille de Koch ?",
+        "options": [
+          "L’asthme",
+          "La tuberculose pulmonaire",
+          "La myopie",
+          "Le paludisme"
         ],
         "correctIndex": 1,
-        "explanation": "L'hémoglobine est la protéine contenue dans les globules rouges qui fixe réversiblement l'oxygène sous forme d'oxyhémoglobine."
+        "explanation": "La tuberculose est une infection bactérienne due au bacille de Koch, prévenue par le vaccin BCG."
       },
       {
-        "question": "Quel phénomène physique permet le passage de l'oxygène de l'alvéole au sang ?",
+        "question": "Quelle substance de la fumée de tabac bloque le transport de l’O2 par l’hémoglobine ?",
         "options": [
-          "L'osmose",
-          "La filtration active",
-          "La simple diffusion passive",
-          "La phagocytose"
+          "Le monoxyde de carbone (CO)",
+          "La vapeur d’eau",
+          "Le diazote",
+          "La vitamine C"
         ],
-        "correctIndex": 2,
-        "explanation": "Les gaz traversent la membrane alvéolo-capillaire par simple diffusion passive, du milieu le plus concentré (en pression partielle) vers le moins concentré."
+        "correctIndex": 0,
+        "explanation": "Le CO forme de la carboxyhémoglobine stable, empêchant la fixation normale du dioxygène."
       },
       {
-        "question": "Parmi les propositions suivantes, laquelle caractérise l'expiration au repos ?",
+        "question": "Quelle caractéristique favorise la rapidité des échanges gazeux dans les poumons ?",
         "options": [
-          "Un processus actif nécessitant une forte contraction musculaire",
-          "Un processus passif lié au relâchement du diaphragme et à l'élasticité des poumons",
-          "Une augmentation du volume thoracique",
-          "Une diminution de la pression atmosphérique"
+          "Une paroi alvéolaire très épaisse",
+          "Une grande surface (70–100 m2), une paroi très fine et une riche vascularisation",
+          "L’absence de capillaires sanguins",
+          "Un air stagnant jamais renouvelé"
         ],
         "correctIndex": 1,
-        "explanation": "Au repos, l'expiration est essentiellement passive grâce au retour élastique du thorax et des poumons après le relâchement musculaire."
+        "explanation": "Grande surface, extrême finesse et vascularisation dense optimisent la diffusion des gaz."
       }
     ],
     "fiche_memo": [
-      "L'appareil respiratoire comprend les voies aériennes conductrices (fosses nasales, pharynx, larynx, trachée, bronches, bronchioles) et les poumons (alvéoles).",
-      "La ventilation pulmonaire alterne inspiration (active) et expiration (passive au repos), régies par les mouvements du diaphragme et des muscles intercostaux.",
-      "L'inspiration provoque l'augmentation du volume thoracique, la baisse de la pression intrapulmonaire et l'entrée de l'air.",
-      "L'expiration provoque la diminution du volume thoracique, la hausse de la pression intrapulmonaire et la sortie de l'air.",
-      "Les échanges gazeux se font par diffusion au niveau de la membrane alvéolo-capillaire grâce aux gradients de pressions partielles.",
-      "L'oxygène diffuse de l'alvéole vers le sang et se fixe sur l'hémoglobine ($\\text{Hb} + \\text{O}_2 \\rightleftharpoons \\text{HbO}_2$).",
-      "Le dioxyde de carbone diffuse du sang vers l'alvéole pour être éliminé lors de l'expiration."
+      "Trajet de l’air : fosses nasales → pharynx → larynx → trachée → bronches → bronchioles → alvéoles pulmonaires.",
+      "Inspiration = active (contraction du diaphragme qui s’abaisse et des intercostaux) ; Expiration calme = passive (relâchement).",
+      "Alvéoles pulmonaires : grande surface ($70\\text{–}100\\text{ m}^2$), paroi très fine, très vascularisées.",
+      "Diffusion : $\\text{O}_2$ passe de l’alvéole vers le sang ; $\\text{CO}_2$ passe du sang vers l’alvéole.",
+      "Transport sanguin : $\\text{O}_2$ fixé sur l’hémoglobine ($\\text{HbO}_2$, rouge vif) ; $\\text{CO}_2$ surtout en bicarbonates dans le plasma.",
+      "Hygiène : respiration nasale, aération, sport, vaccin BCG (tuberculose), zéro tabac et vigilance face au $\\text{CO}$."
     ],
     "lexique": [
       {
-        "terme": "Alvéole pulmonaire",
-        "definition": "Petit sac microscopique à paroi très mince, richement vascularisé, constituant la surface d'échange des gaz respiratoires dans les poumons."
+        "terme": "Plèvre",
+        "definition": "Double membrane enveloppant chaque poumon et le rendant solidaire de la cage thoracique."
       },
       {
-        "terme": "Diaphragme",
-        "definition": "Muscle plat et principal séparant la cavité thoracique de la cavité abdominale, dont la contraction permet l'inspiration."
+        "terme": "Volume courant",
+        "definition": "Volume d’air inspiré puis expiré lors d’un mouvement respiratoire normal au repos (≈ 0,5 L)."
       },
       {
-        "terme": "Ventilation pulmonaire",
-        "definition": "Ensemble des mouvements mécaniques (inspiration et expiration) assurant le renouvellement de l'air dans les poumons."
+        "terme": "Hématose",
+        "definition": "Enrichissement du sang en dioxygène et appauvrissement en dioxyde de carbone dans les poumons."
       },
       {
-        "terme": "Hémoglobine",
-        "definition": "Protéine contenue dans les globules rouges, responsable du transport majoritaire de l'oxygène sous forme d'oxyhémoglobine."
+        "terme": "Monoxyde de carbone (CO)",
+        "definition": "Gaz toxique issu d’une combustion incomplète qui bloque l’hémoglobine."
       },
       {
-        "terme": "Diffusion",
-        "definition": "Mouvement passif des molécules d'une zone de forte concentration ou pression vers une zone de faible concentration ou pression."
+        "terme": "BCG",
+        "definition": "Vaccin administré dès la naissance pour protéger contre les formes graves de la tuberculose."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Anatomie",
+        "front": "Quel est le trajet exact de l’air inspiré ?",
+        "back": "Fosses nasales → pharynx → larynx → trachée → bronches → bronchioles → alvéoles pulmonaires."
       },
       {
-        "terme": "Trachée",
-        "definition": "Conduit fibro-cartilagineux reliant le larynx aux bronches principales, assurant le passage de l'air."
+        "tag": "Ventilation",
+        "front": "Pourquoi dit-on que l’inspiration est active et l’expiration calme passive ?",
+        "back": "L’inspiration nécessite la contraction du diaphragme et des intercostaux ; l’expiration calme résulte de leur simple relâchement."
+      },
+      {
+        "tag": "Échanges",
+        "front": "Citez les 3 qualités des alvéoles qui facilitent les échanges gazeux.",
+        "back": "Grande surface totale (70–100 m2), paroi extrêmement fine et très riche vascularisation sanguine."
+      },
+      {
+        "tag": "Transport",
+        "front": "Comment le dioxygène est-il majoritairement transporté dans le sang ?",
+        "back": "Fixé de manière réversible sur l’hémoglobine des globules rouges sous forme d’oxyhémoglobine (HbO2)."
+      },
+      {
+        "tag": "Gaz",
+        "front": "Comparez la teneur en O2 et CO2 de l’air inspiré et de l’air expiré.",
+        "back": "Air inspiré : 21 % O2 et 0,04 % CO2. Air expiré : ~16 % O2 et ~4,5 % CO2."
+      },
+      {
+        "tag": "Santé",
+        "front": "Pourquoi le monoxyde de carbone (CO) est-il mortel ?",
+        "back": "Il se fixe sur l’hémoglobine 200 fois plus fortement que le O2, bloquant l’oxygénation des organes."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-    "resume_court": "Ce chapitre détaille l'anatomie fonctionnelle de l'appareil respiratoire humain, les mécanismes physiques et musculaires de la ventilation pulmonaire (inspiration et expiration), ainsi que les principes physiologiques des échanges gazeux alvéolaires."
+    }
   },
   {
     "id": "3eme-svt-04-energie-respiration",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
     "numero_chapitre": 4,
     "titre_chapitre": "Phénomènes énergétiques accompagnant la respiration",
+    "resume_court": "Respiration cellulaire au sein des mitochondries, équation bilan de l’oxydation complète du glucose en présence de dioxygène, utilisation de l’énergie libérée (travail musculaire, fonctionnement cellulaire et chaleur corporelle à 37 °C) et adaptations cardio-respiratoires à l’effort.",
+    "accroche": "Lors d’un match de football sur la Corniche de Dakar ou d’une séance de lutte sénégalaise, ton cœur bat plus vite, ta respiration s’accélère et ton corps transpire pour évacuer la chaleur. D’où provient exactement cette énergie musculaire et cette chaleur corporelle ?",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Écrire le bilan de la respiration cellulaire (Glucose + O2 -> CO2 + H2O + Énergie).",
-      "Relier la consommation de dioxygène et de glucose à l'intensité de l'effort musculaire.",
-      "Comprendre le rôle des mitochondries dans la production d'énergie utile.",
-      "Analyser les adaptations physiologiques de l'organisme lors d'un effort physique à Dakar ou ailleurs."
+      "Mettre en évidence la consommation de dioxygène et de glucose ainsi que le rejet de dioxyde de carbone par un organe vivant (le muscle).",
+      "Écrire et interpréter l’équation bilan de la respiration cellulaire et préciser le rôle des mitochondries.",
+      "Expliquer le devenir de l’énergie libérée par la respiration cellulaire (activité cellulaire/musculaire et maintien de la température à 37 °C).",
+      "Relier l’intensité de l’effort physique aux variations des fréquences cardiaque et respiratoire et aux besoins nutritionnels."
     ],
     "prerequis": [
-      "Circulation sanguine et échanges gazeux au niveau des alvéoles pulmonaires.",
-      "Digestion et absorption intestinale des nutriments (glucose).",
-      "Notion de cellule animale et végétale."
+      "Échanges gazeux pulmonaires et transport de $\\text{O}_2$ et $\\text{CO}_2$ par le sang (Chapitre 3).",
+      "Notion de nutriments issus de la digestion (notamment le glucose)."
+    ],
+    "introduction": [
+      "Les échanges gazeux observés au niveau des poumons ne constituent que la partie visible de la respiration. La véritable finalité de cette fonction se joue à l’échelle microscopique, à l’intérieur de chacune de nos cellules : c’est la **respiration cellulaire**.",
+      "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,^{\\circ}\\text{C}$."
+    ],
+    "problematique": "Comment nos cellules utilisent-elles le dioxygène et le glucose pour produire l’énergie indispensable à leur fonctionnement, et comment l’organisme adapte-t-il cet approvisionnement lors d’un effort physique ?",
+    "schemas": [
+      {
+        "id": "3e-svt-04-bilan-energetique",
+        "titre": "Bilan matière et énergie de la respiration cellulaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bilan énergétique de la respiration cellulaire\">\n  <defs>\n    <marker id=\"arrEn4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n    <marker id=\"arrOut4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n    <marker id=\"arrHeat4\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#d97706\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Bilan matière et énergie de la respiration cellulaire (exemple du muscle)</text>\n\n  <!-- Apports sanguins à gauche -->\n  <rect x=\"20\" y=\"64\" width=\"166\" height=\"92\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"40\" cy=\"84\" r=\"10.5\" fill=\"#1d4ed8\"/><text x=\"40\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"112\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a8a\">Glucose</text>\n  <text x=\"103\" y=\"108\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">(nutriment énergétique</text>\n  <text x=\"103\" y=\"122\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">apporté par le sang)</text>\n  <text x=\"103\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">C6H12O6</text>\n\n  <rect x=\"20\" y=\"176\" width=\"166\" height=\"92\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.6\"/>\n  <circle cx=\"40\" cy=\"196\" r=\"10.5\" fill=\"#dc2626\"/><text x=\"40\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"112\" y=\"200\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Dioxygène</text>\n  <text x=\"103\" y=\"220\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">(prélevé dans les poumons</text>\n  <text x=\"103\" y=\"234\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">puis transporté)</text>\n  <text x=\"103\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">6 O2</text>\n\n  <!-- Flèches entrantes -->\n  <path d=\"M188 110 L246 146\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n  <path d=\"M188 222 L246 186\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n\n  <!-- Cellule musculaire & Mitochondrie au centre -->\n  <rect x=\"252\" y=\"64\" width=\"242\" height=\"204\" rx=\"22\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"373\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Cellule musculaire</text>\n  <!-- Mitochondrie stylisée -->\n  <ellipse cx=\"373\" cy=\"172\" rx=\"88\" ry=\"50\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2.2\"/>\n  <path d=\"M302 172 Q316 142 330 172 Q344 202 358 172 Q372 142 386 172 Q400 202 414 172 Q428 142 442 172\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <circle cx=\"373\" cy=\"110\" r=\"10.5\" fill=\"#b45309\"/><text x=\"373\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"373\" y=\"242\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">Mitochondrie</text>\n  <text x=\"373\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(oxydation complète du glucose)</text>\n\n  <!-- Flèches sortantes -->\n  <path d=\"M496 122 L548 96\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.2\" marker-end=\"url(#arrOut4)\"/>\n  <path d=\"M496 168 L548 168\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\" marker-end=\"url(#arrHeat4)\"/>\n  <path d=\"M496 214 L548 240\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrEn4)\"/>\n\n  <!-- Sorties à droite -->\n  <rect x=\"554\" y=\"58\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"89\" r=\"10.5\" fill=\"#0f766e\"/><text x=\"574\" y=\"93\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"656\" y=\"82\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Énergie utilisable</text>\n  <text x=\"656\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">(contraction musculaire,</text>\n  <text x=\"656\" y=\"110\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">activité cellulaire)</text>\n\n  <rect x=\"554\" y=\"136\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"167\" r=\"10.5\" fill=\"#d97706\"/><text x=\"574\" y=\"171\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"656\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b45309\">Énergie thermique</text>\n  <text x=\"656\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">(chaleur : maintien du</text>\n  <text x=\"656\" y=\"188\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#334155\">corps à 37 °C)</text>\n\n  <rect x=\"554\" y=\"214\" width=\"186\" height=\"62\" rx=\"10\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.6\"/>\n  <circle cx=\"574\" cy=\"245\" r=\"10.5\" fill=\"#475569\"/><text x=\"574\" y=\"249\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"656\" y=\"238\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Déchets minéraux</text>\n  <text x=\"656\" y=\"254\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">6 CO2 + 6 H2O</text>\n  <text x=\"656\" y=\"267\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(rejetés dans le sang)</text>\n\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a5f\">Équation bilan : C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + Grande quantité d’énergie (≈ 2 860 kJ/mol)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Glucose (C6H12O6) : nutriment énergétique apporté à la cellule par le sang"
+          },
+          {
+            "num": 2,
+            "label": "Dioxygène (O2) : gaz respiratoire prélevé dans les poumons et livré par les hématies"
+          },
+          {
+            "num": 3,
+            "label": "Mitochondrie : organite cellulaire réalisant l’oxydation complète du glucose"
+          },
+          {
+            "num": 4,
+            "label": "Énergie utilisable : alimente la contraction musculaire et toutes les activités cellulaires"
+          },
+          {
+            "num": 5,
+            "label": "Énergie thermique (chaleur) : maintient la température corporelle à 37 °C"
+          },
+          {
+            "num": 6,
+            "label": "Déchets minéraux (CO2 et H2O) : rejetés dans le sang puis éliminés (poumons, reins, sueur)"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quels sont les deux éléments indispensables consommés par une cellule musculaire lors de la respiration cellulaire ?",
+        "options": [
+          "Le dioxyde de carbone et l’eau",
+          "Le glucose (nutriments) et le dioxygène",
+          "Le diazote et les sels minéraux",
+          "L’alcool et le dioxyde de carbone"
+        ],
+        "correctIndex": 1,
+        "explanation": "La respiration cellulaire oxyde le glucose grâce au dioxygène pour libérer de l’énergie."
+      },
+      {
+        "question": "Dans quel organite cellulaire se déroule l’essentiel de la respiration cellulaire ?",
+        "options": [
+          "Le noyau",
+          "La mitochondrie",
+          "La membrane plasmique",
+          "La vacuole"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les mitochondries sont les « centrales énergétiques » de la cellule où s’effectue l’oxydation complète du glucose."
+      },
+      {
+        "question": "Comment évolue la consommation de dioxygène et de glucose d’un muscle lorsqu’il passe du repos à l’activité ?",
+        "options": [
+          "Elle diminue fortement",
+          "Elle reste strictement identique",
+          "Elle augmente nettement",
+          "Elle devient nulle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un muscle en contraction consomme davantage de glucose et de dioxygène pour produire plus d’énergie."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Où va le dioxygène transporté par le sang ?",
-        "explication_complete": [
-          "Le sang qui quitte les poumons est riche en dioxygène ($O_2$) et en nutriments issus de la digestion, comme le glucose ($C_6H_{12}O_6$). Ce sang oxygéné est pompé par le cœur et distribué à l'ensemble des organes du corps humain à travers un vaste réseau de vaisseaux sanguins.",
-          "Au niveau des capillaires sanguins qui irriguent les tissus et les organes (comme les muscles squelettiques), les échanges gazeux et nutritifs s'effectuent par simple diffusion à travers la paroi très fine des capillaires et la membrane plasmique des cellules. Le dioxygène quitte le sang, traverse le milieu interstitiel et pénètre à l'intérieur des cellules.",
-          "Une fois dans le cytoplasme cellulaire, le dioxygène est rapidement orienté vers des organites cytoplasmiques hautement spécialisés : les mitochondries. C'est au cœur de ces structures cellulaires que se déroulent les réactions chimiques fondamentales de la respiration cellulaire."
+        "chiffre": "I",
+        "titre": "Mise en évidence des échanges cellulaires et bilan de la respiration",
+        "chapeau": "L’analyse du sang qui entre et qui sort d’un muscle démontre que nos organes prélèvent en permanence du dioxygène et du glucose tout en rejetant du dioxyde de carbone.",
+        "schema_ids": [
+          "3e-svt-04-bilan-energetique"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi des échanges gazeux tissulaires",
-            "contenu": "La pression partielle en dioxygène ($P_{O_2}$) étant plus élevée dans le sang capillaire que dans les cellules en activité, le dioxygène diffuse spontanément du sang vers le milieu intracellulaire selon son gradient de concentration."
+            "lettre": "A",
+            "titre": "Échanges entre le sang et un muscle au repos et en activité",
+            "paragraphes": [
+              "En comparant la composition de $100\\text{ mL}$ de sang entrant et de sang sortant d’un muscle au repos, on constate que le sang s’appauvrit en **dioxygène** (de $20\\text{ mL}$ à $15\\text{ mL}$) et en **glucose** (de $90\\text{ mg}$ à $80\\text{ mg}$), tandis qu’il s’enrichit en **dioxyde de carbone** (de $49\\text{ mL}$ à $53\\text{ mL}$).",
+              "Lorsque le même muscle est en **activité intense**, ces prélèvements augmentent fortement : le muscle consomme jusqu’à 3 à 5 fois plus de $\\text{O}_2$ et de glucose, et rejette beaucoup plus de $\\text{CO}_2$. De plus, sa température s’élève."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente entre ventilation et respiration",
-            "contenu": "La ventilation pulmonaire (ou respiration pulmonaire) correspond aux mouvements d'inspiration et d'expiration permettant de renouveler l'air dans les poumons. La respiration cellulaire, quant à elle, est un phénomène purement biochimique qui se déroule au niveau cellulaire."
+            "lettre": "B",
+            "titre": "L’équation bilan de la respiration cellulaire",
+            "paragraphes": [
+              "À l’intérieur des cellules, dans les **mitochondries**, le glucose subit une **oxydation complète** en présence de dioxygène. Cette réaction biochimique libère une grande quantité d’énergie (environ $2\\,860\\text{ kJ}$ par mole de glucose dégradée) et produit uniquement des déchets minéraux sans valeur énergétique ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) :",
+              "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie (utilisable + chaleur)}$$"
+            ]
           }
         ],
-        "formules": [
-          "$P_{O_2 \\text{ sang}} > P_{O_2 \\text{ cellule}}$"
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "RESPIRATION CELLULAIRE",
+            "contenu": "Ensemble des réactions chimiques aérobies (en présence de $\\text{O}_2$) se déroulant dans les **mitochondries** des cellules, qui dégradent totalement le glucose en $\\text{CO}_2$ et $\\text{H}_2\\text{O}$ en libérant une grande quantité d’énergie."
+          }
         ]
       },
       {
-        "titre": "2. La respiration cellulaire",
-        "explication_complete": [
-          "La respiration cellulaire est une réaction biochimique exergonique qui permet aux cellules vivantes de dégrader complètement les nutriments organiques, en particulier le glucose, en présence de dioxygène.",
-          "Cette oxydation biologique se déroule à l'intérieur des mitochondries. Elle conduit à la production de molécules minérales de rejet, à savoir le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$), tout en libérant de l'énergie indispensable au fonctionnement cellulaire.",
-          "Une partie de cette énergie est immédiatement stockée sous une forme utilisable par la cellule (comme l'ATP, adénosine triphosphate), tandis qu'une autre partie est dissipée sous forme de chaleur, contribuant au maintien de la température corporelle constante chez l'être humain."
-        ],
-        "encadres": [
+        "chiffre": "II",
+        "titre": "Devenir de l’énergie libérée par la respiration",
+        "chapeau": "L’énergie chimique contenue dans les molécules de glucose est convertie par la cellule en deux formes complémentaires : une énergie utilisable pour le travail biologique et de la chaleur.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Équation bilan de la respiration cellulaire",
-            "contenu": "Le bilan global de la respiration cellulaire s'écrit de la manière suivante : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$"
+            "lettre": "A",
+            "titre": "L’énergie utilisable : travail mécanique et activités cellulaires",
+            "paragraphes": [
+              "Environ $40\\,\\%$ de l’énergie libérée par l’oxydation du glucose est convertie en **énergie directement utilisable** par les cellules (stockée temporairement sous forme de molécules énergétiques comme l’ATP).",
+              "Cette énergie assure la **contraction musculaire** (travail mécanique permettant de marcher, courir, respirer, faire battre le cœur), la **synthèse de nouvelles molécules** (croissance de l’adolescent, renouvellement des tissus) et le fonctionnement des neurones."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de la masse de dioxygène consommée",
-            "contenu": "Déterminer la masse de dioxygène nécessaire pour oxyder complètement $180 \\text{ g}$ de glucose. Masse molaire du glucose : $180 \\text{ g/mol}$, masse molaire du $O_2$ : $32 \\text{ g/mol}$.",
-            "conclusion": "D'après l'équation bilan, $1 \\text{ mol}$ de glucose ($180 \\text{ g}$) réagit avec $6 \\text{ mol}$ de $O_2$ ($6 \\times 32 = 192 \\text{ g}$). Il faut donc $192 \\text{ g}$ de dioxygène."
+            "lettre": "B",
+            "titre": "L’énergie thermique : maintien de la température corporelle",
+            "paragraphes": [
+              "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
+              "Lors d’un effort physique intense, notamment sous le climat chaud du Sénégal, l’excès de chaleur produit par les muscles doit être évacué vers l’extérieur : les vaisseaux de la peau se dilatent et les glandes sudoripares sécrètent de la **sueur**, dont l’évaporation rafraîchit l’organisme (d’où la nécessité de bien s’hydrater)."
+            ]
           }
         ],
-        "formules": [
-          "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}"
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "POURQUOI A-T-ON CHAUD ET SOIF PENDANT LE SPORT ?",
+            "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
+          }
         ]
       },
       {
-        "titre": "3. Adaptation à l'effort physique",
-        "explication_complete": [
-          "Lors d'un effort musculaire intense, comme lors d'un match de navétanes à Thiès ou d'une course sur la corniche à Dakar, les cellules musculaires ont un besoin accru en énergie pour assurer la contraction des fibres musculaires.",
-          "Pour répondre à cette forte demande énergétique, les cellules musculaires accélèrent leur métabolisme respiratoire. Par conséquent, elles augmentent considérablement leur consommation de dioxygène et de glucose, tout en rejetant davantage de dioxyde de carbone.",
-          "Pour subvenir à ces besoins accrus, l'organisme met en place des mécanismes d'adaptation cardiorespiratoire : l'amplitude et la fréquence respiratoire augmentent (pour capter plus de $O_2$), et le rythme cardiaque s'accélère (tachycardie) pour acheminer plus rapidement le sang oxygéné vers les muscles en activité."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "Adaptations de l’organisme à l’effort physique et besoins nutritionnels",
+        "chapeau": "Pour répondre à la hausse brutale de la demande énergétique des muscles actifs, les appareils respiratoire, circulatoire et digestif coopèrent étroitement.",
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Interprétation d'un graphique de consommation d'O2",
-            "contenu": "Pour analyser l'évolution du débit respiratoire ou de la consommation d'oxygène en fonction de l'effort : 1. Repérer les phases de repos et d'effort. 2. Calculer la variation entre la valeur maximale en effort et la valeur au repos. 3. Conclure sur la corrélation directe entre intensité de l'effort et besoins métaboliques."
+            "lettre": "A",
+            "titre": "Adaptations cardio-respiratoires à l’effort",
+            "paragraphes": [
+              "Dès le début d’une course ou d’un match, la **fréquence respiratoire** (nombre d’inspirations par minute) et le **volume d’air inspiré** augmentent afin d’apporter plus de $\\text{O}_2$ aux poumons et d’éliminer l’excès de $\\text{CO}_2$.",
+              "Simultanément, la **fréquence cardiaque** (pouls) et le **débit sanguin** vers les muscles en activité s’élèvent considérablement (vasodilatation des artérioles musculaires), accélérant la livraison de $\\text{O}_2$ et de glucose jusqu’aux mitochondries. L’entraînement sportif régulier augmente la capacité maximale de consommation d’oxygène ($\\text{VO}_2\\text{ max}$)."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Limites de l'adaptation aérobie",
-            "contenu": "Au-delà d'un certain seuil d'effort (intensité maximale), le système cardiorespiratoire ne peut plus fournir assez de dioxygène. La cellule recourt alors à la fermentation lactique, produisant de l'acide lactique responsable des courbatures."
+            "lettre": "B",
+            "titre": "Alimentation énergétique et gestion des réserves",
+            "paragraphes": [
+              "Les dépenses énergétiques quotidiennes dépendent de l’âge, du sexe, de l’état physiologique et de l’activité physique (dépense minimale au repos = **métabolisme de base**). Pour fournir du glucose en continu aux muscles, une alimentation équilibrée doit apporter des **glucides lents** (mil, riz, pain, niébé, patate douce) stockés sous forme de **glycogène** dans le foie et les muscles.",
+              "Un manque d’apports énergétiques entraîne fatigue et baisse des performances scolaires ou sportives ; à l’inverse, un excès prolongé de sucres et de graisses sans activité physique favorise le surpoids et les maladies cardiovasculaires."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Débit cardiaque} = \\text{Fréquence cardiaque} \\times \\text{Volume d'éjection systolique}"
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "HYDRATATION ET EFFORT SOUS CLIMAT CHAUD",
+            "contenu": "Lors des cours d’EPS ou des matchs de navétanes au Sénégal, buvez de l’eau potable avant, pendant et après l’effort, et évitez les efforts violents aux heures les plus chaudes (12 h–15 h) pour prévenir le coup de chaleur et la déshydratation."
+          }
         ]
+      }
+    ],
+    "conclusion": "La respiration cellulaire dans les mitochondries réalise l’oxydation complète du glucose en présence de dioxygène, libérant une grande quantité d’énergie utilisée pour le travail cellulaire et la chaleur corporelle. Mais certains organismes — ou nos propres muscles lors d’un effort extrême — peuvent-ils produire de l’énergie en l’absence de dioxygène ? C’est ce que nous découvrons dans le Chapitre 5 sur la fermentation.",
+    "vocabulaire": [
+      {
+        "mot": "Respiration cellulaire",
+        "sens": "Oxydation complète du glucose par le dioxygène dans les cellules pour produire de l’énergie."
+      },
+      {
+        "mot": "Mitochondrie",
+        "sens": "Organite cytoplasmique où se déroule la respiration cellulaire."
+      },
+      {
+        "mot": "Glucose",
+        "sens": "Sucre simple (C6H12O6) constituant la principale source d’énergie des cellules."
+      },
+      {
+        "mot": "Glycogène",
+        "sens": "Forme de stockage du glucose dans le foie et les muscles."
+      },
+      {
+        "mot": "Homéotherme",
+        "sens": "Organisme capable de maintenir sa température interne constante (≈ 37 °C chez l’Homme)."
+      },
+      {
+        "mot": "Métabolisme de base",
+        "sens": "Dépense énergétique minimale indispensable au maintien des fonctions vitales au repos."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Bilan molaire de la respiration",
-        "enonce": "Écrire l'équation chimique balancée de la respiration cellulaire en précisant les réactifs et les produits. Quel est le rôle de la mitochondrie dans ce processus ?",
-        "corrige_etapes": [
-          "Étape 1 : Identifier les réactifs (glucose et dioxygène) et les produits (dioxyde de carbone, eau et énergie).",
-          "Étape 2 : Écrire l'équation équilibrée : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
-          "Étape 3 : Préciser que la mitochondrie est l'organite cellulaire siège de ces réactions d'oxydation productrices d'énergie."
-        ],
+        "niveau": "Application",
+        "titre": "Écrire et équilibrer le bilan de la respiration cellulaire",
+        "enonce": "1. Écrivez l’équation bilan équilibrée de la respiration cellulaire à partir du glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) et du dioxygène ($\\text{O}_2$).\n2. Précisez dans quel organite cellulaire elle se déroule et quelles sont les deux formes d’énergie libérées.",
+        "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,^{\\circ}\\text{C}$).",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Consommation de nutriments à Saint-Louis",
-        "enonce": "Un athlète de Saint-Louis court un 1000 mètres. Ses cellules musculaires consomment $30 \\text{ mmol}$ de glucose en quelques minutes. Calculez la quantité de dioxygène nécessaire en moles pour oxyder totalement cette quantité de glucose.",
-        "corrige_etapes": [
-          "Étape 1 : Rapporter le stœchiométrie de l'équation bilan : $1 \\text{ mol}$ de glucose nécessite $6 \\text{ mol}$ de $O_2$.",
-          "Étape 2 : Poser la règle de proportionnalité pour $30 \\text{ mmol}$ de glucose.",
-          "Étape 3 : Calculer : $30 \\text{ mmol} \\times 6 = 180 \\text{ mmol}$ de dioxygène."
-        ],
+        "niveau": "Application",
+        "titre": "Devenir des déchets de la respiration cellulaire",
+        "enonce": "La respiration cellulaire produit du dioxyde de carbone ($\\text{CO}_2$) et de l’eau ($\\text{H}_2\\text{O}$).\n1. Par quelle voie le $\\text{CO}_2$ quitte-t-il les muscles puis l’organisme ?\n2. Pourquoi qualifie-t-on le $\\text{CO}_2$ et l’eau de « déchets minéraux » ?",
+        "corrige": "1. Le $\\text{CO}_2$ diffuse de la cellule musculaire vers le sang, qui le transporte jusqu’aux poumons où il passe dans l’air alvéolaire pour être rejeté lors de l’expiration.\n2. Ce sont des molécules minérales simples issues de la dégradation totale du glucose ; elles ne contiennent plus d’énergie chimique exploitable par la cellule.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Analyse d'un effort physique",
-        "enonce": "Au cours d'un test d'effort sur ergocycle, on mesure la consommation d'oxygène d'un élève de troisième. Au repos, elle est de $0.25 \\text{ L/min}$. Lors d'un effort modéré, elle monte à $1.5 \\text{ L/min}$. Lors d'un effort intense, elle atteint $3.0 \\text{ L/min}$. Analysez ces variations.",
-        "corrige_etapes": [
-          "Étape 1 : Comparer les valeurs de consommation d' $O_2$ entre le repos et les différents paliers d'effort.",
-          "Étape 2 : Expliquer que l'augmentation de la consommation d' $O_2$ traduit l'augmentation de l'activité métabolique et respiratoire des cellules musculaires.",
-          "Étape 3 : Conclure que l'organisme s'adapte en intensifiant les échanges pour produire l'énergie nécessaire à la contraction musculaire."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Courbe montrant l'évolution de la consommation d'O2 en fonction du temps et de l'intensité de l'exercice physique."
+        "niveau": "Approfondissement",
+        "titre": "Comparaison d’un muscle au repos et en activité",
+        "enonce": "Le tableau ci-dessous donne les quantités de $\\text{O}_2$, de $\\text{CO}_2$ et de glucose mesurées dans $100\\text{ mL}$ de sang entrant et sortant d’un muscle de la cuisse :\n- Sang entrant : $\\text{O}_2 = 20\\text{ mL}$ ; $\\text{CO}_2 = 49\\text{ mL}$ ; glucose $= 90\\text{ mg}$.\n- Sang sortant (repos) : $\\text{O}_2 = 15\\text{ mL}$ ; $\\text{CO}_2 = 53\\text{ mL}$ ; glucose $= 80\\text{ mg}$.\n- Sang sortant (effort) : $\\text{O}_2 = 8\\text{ mL}$ ; $\\text{CO}_2 = 60\\text{ mL}$ ; glucose $= 55\\text{ mg}$.\n1. Calculez les quantités de $\\text{O}_2$ et de glucose prélevées, et de $\\text{CO}_2$ rejetées, au repos puis à l’effort.\n2. Quelle conclusion en tirez-vous sur le métabolisme du muscle ?",
+        "corrige": "1. **Au repos** (pour $100\\text{ mL}$ de sang) : $\\text{O}_2$ prélevé $= 5\\text{ mL}$ ; glucose prélevé $= 10\\text{ mg}$ ; $\\text{CO}_2$ rejeté $= 4\\text{ mL}$.\n**À l’effort** : $\\text{O}_2$ prélevé $= 12\\text{ mL}$ ; glucose prélevé $= 35\\text{ mg}$ ; $\\text{CO}_2$ rejeté $= 11\\text{ mL}$.\n2. Plus l’activité musculaire est intense, plus le muscle consomme de dioxygène et de glucose et plus il rejette de dioxyde de carbone, car ses besoins en énergie augmentent fortement.",
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Situation problème inspirée du BFEM",
-        "enonce": "Fatou, élève en classe de troisième à Ziguinchor, participe à une épreuve d'EPS. Après la course, elle ressent un essoufflement important et des battements cardiaques très rapides. Expliquez les causes physiologiques de cet état en faisant le lien avec la respiration cellulaire.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier le problème : essoufflement et accélération cardiaque post-effort.",
-          "Étape 2 : Relier l'effort physique à la consommation accrue de glucose et d' $O_2$ par les cellules musculaires via la respiration cellulaire mitochondriale.",
-          "Étape 3 : Expliquer que pour combler le manque d' $O_2$ et éliminer le $CO_2$ produit, les centres respiratoires et cardiaques stimulent les poumons et le cœur, d'où l'essoufflement et la tachycardie."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Thermorégulation pendant un match de football",
+        "enonce": "Après 45 minutes de football sous une température de $32\\,^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
+        "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,^{\\circ}\\text{C}$.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Suivi cardio-respiratoire à l’effort",
+        "enonce": "Lors d’une séance d’EPS à Dakar, on mesure chez une élève de 3ème la fréquence cardiaque (FC), la fréquence respiratoire (FR) et la consommation de dioxygène :\n- Repos : FC $= 70\\text{ batt/min}$, FR $= 15\\text{ mvt/min}$, $\\text{O}_2 = 0{,}25\\text{ L/min}$.\n- Course modérée : FC $= 125\\text{ batt/min}$, FR $= 28\\text{ mvt/min}$, $\\text{O}_2 = 1{,}4\\text{ L/min}$.\n- Sprint intense : FC $= 175\\text{ batt/min}$, FR $= 42\\text{ mvt/min}$, $\\text{O}_2 = 2{,}6\\text{ L/min}$.\n1. Décrivez l’évolution des trois paramètres en fonction de l’intensité de l’effort.\n2. Expliquez l’intérêt physiologique de l’augmentation simultanée de la FC et de la FR.\n3. Réalisez un schéma fonctionnel simple montrant les entrées et les sorties d’une cellule musculaire en activité.",
+        "corrige": "1. La fréquence cardiaque, la fréquence respiratoire et la consommation de dioxygène augmentent toutes trois proportionnellement à l’intensité de l’effort (la consommation de $\\text{O}_2$ est multipliée par plus de $10$ entre le repos et le sprint).\n2. L’augmentation de la FR enrichit plus rapidement le sang en $\\text{O}_2$ et évacue l’excès de $\\text{CO}_2$ au niveau des poumons ; l’augmentation de la FC accélère la circulation sanguine pour livrer plus vite $\\text{O}_2$ et glucose aux muscles actifs.\n3. Le schéma montre la cellule musculaire (avec mitochondrie) recevant Glucose + $\\text{O}_2$ du sang, et produisant Énergie utilisable (contraction) + Chaleur + Déchets ($\\text{CO}_2 + \\text{H}_2\\text{O}$).",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Réserves de glycogène et alimentation du sportif",
+        "enonce": "Deux athlètes préparent une course d’endurance de $10\\text{ km}$. Le premier a pris un repas riche en glucides lents (mil et riz) quelques heures avant l’épreuve ; le second est parti à jeun. Au bout de $6\\text{ km}$, le second ressent une faiblesse brutale (« coup de pompe ») liée à une hypoglycémie.\n1. Quel nutriment manque aux muscles du second athlète ? Sous quelle forme est-il normalement stocké dans le foie et les muscles ?\n2. Expliquez pourquoi le manque de ce nutriment empêche les muscles de maintenir leur effort, même si l’athlète respire normalement.\n3. Proposez deux conseils alimentaires et d’hydratation adaptés à un élève qui pratique du sport.",
+        "corrige": "1. Il manque du **glucose**. Il est normalement stocké sous forme de **glycogène** dans le foie et les muscles.\n2. La respiration cellulaire exige à la fois du **dioxygène** et du **glucose**. Même si les poumons fournissent suffisamment de $\\text{O}_2$, l’épuisement du glucose sanguin et des réserves de glycogène bloque la production d’énergie dans les mitochondries.\n3. Conseils : consommer des glucides complexes (mil, riz, pain) avant l’effort pour constituer des réserves de glycogène, et boire régulièrement de l’eau potable pour compenser les pertes sudorales.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'organite cellulaire responsable de la respiration cellulaire ?",
+        "question": "Quel est le but principal de la respiration cellulaire ?",
         "options": [
-          "Le noyau",
-          "La vacuole",
+          "Fabriquer du glucose",
+          "Libérer l’énergie contenue dans les nutriments (glucose) grâce au dioxygène",
+          "Produire du diazote",
+          "Refroidir le corps humain"
+        ],
+        "correctIndex": 1,
+        "explanation": "La respiration cellulaire oxyde le glucose pour fournir l’énergie nécessaire à la vie cellulaire."
+      },
+      {
+        "question": "Dans quel organite de la cellule a lieu l’oxydation complète du glucose ?",
+        "options": [
           "La mitochondrie",
+          "Le noyau",
+          "La paroi",
           "Le ribosome"
         ],
-        "correctIndex": 2,
-        "explanation": "La mitochondrie est l'organite clé où se produisent les réactions d'oxydation du glucose libérant l'énergie."
+        "correctIndex": 0,
+        "explanation": "La mitochondrie est le siège de la respiration cellulaire."
       },
       {
-        "question": "Quels sont les réactifs de la respiration cellulaire ?",
+        "question": "Quelle est la formule chimique du glucose ?",
+        "options": [
+          "CO2",
+          "H2O",
+          "C6H12O6",
+          "C2H5OH"
+        ],
+        "correctIndex": 2,
+        "explanation": "Une molécule de glucose contient 6 atomes de carbone, 12 d’hydrogène et 6 d’oxygène."
+      },
+      {
+        "question": "Quels sont les déchets matériels produits par la respiration cellulaire ?",
         "options": [
           "Glucose et dioxygène",
-          "Dioxyde de carbone et eau",
-          "Acide lactique et eau",
-          "Glucose et azote"
-        ],
-        "correctIndex": 0,
-        "explanation": "La respiration cellulaire consomme du glucose et du dioxygène ($O_2$)."
-      },
-      {
-        "question": "Quels sont les déchets rejetés lors de la respiration cellulaire ?",
-        "options": [
-          "Glucose et oxygène",
-          "Dioxyde de carbone et eau",
-          "Acide aminé et urée",
-          "Ammoniaque uniquement"
+          "Dioxyde de carbone (CO2) et eau (H2O)",
+          "Alcool et acide lactique",
+          "Diazote et amidon"
         ],
         "correctIndex": 1,
-        "explanation": "Les sous-produits (déchets) de la respiration cellulaire sont le dioxyde de carbone ($CO_2$) et l'eau ($H_2O$)."
+        "explanation": "La dégradation aérobie est complète et ne laisse que du CO2 et de l’eau."
       },
       {
-        "question": "Comment évolue la consommation de dioxygène par les muscles lors d'un effort physique ?",
+        "question": "Lors de la respiration cellulaire, quelle part approximative de l’énergie est libérée sous forme de chaleur ?",
         "options": [
-          "Elle diminue",
-          "Elle reste constante",
-          "Elle augmente",
-          "Elle s'annule"
+          "0 %",
+          "10 %",
+          "Environ 60 %",
+          "100 %"
         ],
         "correctIndex": 2,
-        "explanation": "L'effort physique nécessite plus d'énergie, ce qui entraîne une augmentation de la consommation de dioxygène par les cellules musculaires."
+        "explanation": "Environ 40 % deviennent de l’énergie utilisable et 60 % de la chaleur maintenant le corps à 37 °C."
       },
       {
-        "question": "Quelle est l'une des formes d'énergie libérée lors de la respiration cellulaire outre l'énergie chimique utile ?",
+        "question": "Comment appelle-t-on la forme de réserve du glucose dans le foie et les muscles ?",
         "options": [
-          "L'énergie lumineuse",
-          "L'énergie thermique (chaleur)",
-          "L'énergie nucléaire",
-          "L'énergie magnétique"
+          "L’hémoglobine",
+          "Le glycogène",
+          "La kératine",
+          "La cellulose"
         ],
         "correctIndex": 1,
-        "explanation": "Une partie de l'énergie libérée est dissipée sous forme de chaleur pour maintenir la température corporelle."
+        "explanation": "Le glycogène est un polymère de glucose stocké dans les cellules hépatiques et musculaires."
       },
       {
-        "question": "Quel phénomène cardiaque accompagne l'augmentation de l'effort physique ?",
+        "question": "Que signifie le terme « homéotherme » ?",
         "options": [
-          "Une bradycardie (ralentissement du cœur)",
-          "Un arrêt cardiaque temporaire",
-          "Une tachycardie (accélération du rythme cardiaque)",
-          "Aucune modification"
+          "Qui vit sans dioxygène",
+          "Qui maintient sa température interne constante quelle que soit la température extérieure",
+          "Qui ne transpire jamais",
+          "Qui ne consomme pas de glucose"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’espèce humaine est homéotherme : sa température interne reste proche de 37 °C."
+      },
+      {
+        "question": "Lors d’un effort musculaire intense, que font la fréquence cardiaque et la fréquence respiratoire ?",
+        "options": [
+          "Elles diminuent toutes les deux",
+          "Elles augmentent toutes les deux",
+          "Seule la fréquence cardiaque augmente",
+          "Elles restent constantes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elles augmentent ensemble pour accélérer l’apport de O2 et de glucose aux muscles."
+      },
+      {
+        "question": "Comment le sang sortant d’un muscle en activité se distingue-t-il du sang entrant ?",
+        "options": [
+          "Il est plus riche en O2 et en glucose",
+          "Il est plus pauvre en O2 et en glucose, et plus riche en CO2",
+          "Il a la même composition",
+          "Il ne contient plus de globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le muscle consomme O2 et glucose et rejette du CO2 dans le sang veineux."
+      },
+      {
+        "question": "Quel est le rôle principal de la transpiration pendant le sport ?",
+        "options": [
+          "Produire du dioxygène",
+          "Évacuer l’excès de chaleur corporelle par évaporation",
+          "Augmenter la température du muscle",
+          "Apporter du glucose à la peau"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’évaporation de la sueur refroidit la surface du corps et évite l’hyperthermie."
+      },
+      {
+        "question": "Qu’est-ce que le métabolisme de base ?",
+        "options": [
+          "L’énergie dépensée lors d’un sprint",
+          "La dépense énergétique minimale de l’organisme au repos complet",
+          "La quantité de sueur perdue par heure",
+          "Le volume d’air dans les poumons"
+        ],
+        "correctIndex": 1,
+        "explanation": "Même au repos absolu, l’organisme dépense de l’énergie pour le cœur, le cerveau, la respiration et la température."
+      },
+      {
+        "question": "Quelle quantité approximative d’énergie libère l’oxydation complète d’une mole de glucose ?",
+        "options": [
+          "≈ 120 kJ",
+          "≈ 500 kJ",
+          "≈ 2 860 kJ",
+          "0 kJ"
         ],
         "correctIndex": 2,
-        "explanation": "Le cœur bat plus vite pour acheminer rapidement le sang oxygéné vers les muscles en activité."
+        "explanation": "La respiration aérobie a un rendement élevé : environ 2 860 kJ libérés par mole de glucose."
       }
     ],
     "fiche_memo": [
-      "La respiration cellulaire est une oxydation du glucose par le dioxygène au sein des mitochondries.",
-      "Équation bilan : $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Énergie}$.",
-      "Les mitochondries produisent l'énergie utile à la cellule et de la chaleur.",
-      "L'effort physique intensifie la consommation de glucose et de dioxygène par les muscles.",
-      "L'adaptation à l'effort se traduit par une augmentation du rythme respiratoire et de la fréquence cardiaque.",
-      "Le dioxyde de carbone et l'eau sont les déchets rejetés par la cellule lors de ce processus."
+      "La respiration cellulaire a lieu dans les **mitochondries** en présence de dioxygène (milieu aérobie).",
+      "Équation bilan : $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$ ($\\approx 2\\,860\\text{ kJ/mol}$).",
+      "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,^{\\circ}\\text{C}$).",
+      "Plus l’effort est intense, plus le muscle consomme de $\\text{O}_2$ et de glucose et rejette de $\\text{CO}_2$.",
+      "Adaptations à l’effort : hausse de la fréquence respiratoire, de la fréquence cardiaque et de la transpiration.",
+      "Réserves énergétiques : glucides lents stockés en glycogène (foie et muscles) + hydratation indispensable."
     ],
     "lexique": [
       {
-        "terme": "Respiration cellulaire",
-        "definition": "Ensemble des réactions biochimiques intracellulaires assurant la production d'énergie par oxydation des nutriments."
+        "terme": "Oxydation complète",
+        "definition": "Dégradation totale d’une molécule organique (glucose) en déchets minéraux (CO2 et H2O)."
       },
       {
-        "terme": "Mitochondrie",
-        "definition": "Organite cytoplasmique cellulaire spécialisé dans la production d'énergie par voie respiratoire."
+        "terme": "Débit sanguin",
+        "definition": "Volume de sang propulsé par le cœur ou traversant un organe en une minute."
       },
       {
-        "terme": "Oxydation",
-        "definition": "Réaction chimique impliquant la combinaison d'un corps avec le dioxygène."
+        "terme": "Thermorégulation",
+        "definition": "Ensemble des mécanismes maintenant la température du corps autour de 37 °C."
       },
       {
-        "terme": "Métabolisme",
-        "definition": "Ensemble des réactions chimiques qui se déroulent au sein d'un organisme vivant."
+        "terme": "Hypoglycémie",
+        "definition": "Baisse anormale du taux de glucose dans le sang, provoquant fatigue ou malaise."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Équation",
+        "front": "Écrivez le bilan complet de la respiration cellulaire.",
+        "back": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + Énergie utilisable + Chaleur (≈ 2 860 kJ/mol)."
       },
       {
-        "terme": "Fréquence cardiaque",
-        "definition": "Nombre de battements du cœur par minute."
+        "tag": "Organite",
+        "front": "Où se déroule la respiration cellulaire ?",
+        "back": "Dans les mitochondries, situées dans le cytoplasme des cellules."
       },
       {
-        "terme": "Capillaire sanguin",
-        "definition": "Vaisseau sanguin microscopique où s'effectuent les échanges entre le sang et les cellules."
+        "tag": "Énergie",
+        "front": "Quelles sont les deux destinations de l’énergie libérée par la respiration ?",
+        "back": "Environ 40 % en énergie utilisable (contraction musculaire, activités cellulaires) et 60 % en chaleur (maintien à 37 °C)."
+      },
+      {
+        "tag": "Muscle",
+        "front": "Que prélève et que rejette un muscle dans le sang ?",
+        "back": "Il prélève du dioxygène (O2) et du glucose, et rejette du dioxyde de carbone (CO2)."
+      },
+      {
+        "tag": "Effort",
+        "front": "Quelles adaptations cardio-respiratoires accompagnent un effort physique ?",
+        "back": "Augmentation de la fréquence respiratoire, du volume inspiré, de la fréquence cardiaque et du débit sanguin musculaire."
+      },
+      {
+        "tag": "Réserves",
+        "front": "Sous quelle forme le glucose est-il stocké dans le foie et les muscles ?",
+        "back": "Sous forme de glycogène."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-    "resume_court": "Étude de la respiration cellulaire au niveau des mitochondries, oxydation du glucose par le dioxygène, production d'énergie et adaptation de l'organisme lors de l'effort physique."
+    }
   },
   {
     "id": "3eme-svt-05-fermentation",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
     "numero_chapitre": 5,
     "titre_chapitre": "La fermentation, un autre moyen de se procurer de l’énergie",
+    "resume_court": "Production d’énergie en milieu anaérobie (sans dioxygène), étude de la fermentation alcoolique (levures, panification) et de la fermentation lactique (lait caillé sow, yaourt, muscle en effort intense), comparaison du rendement énergétique entre respiration et fermentation, et applications agroalimentaires au Sénégal.",
+    "accroche": "Comment le boulanger fait-il gonfler la pâte du pain *tapalapa* sans aucun moteur, et comment le lait frais se transforme-t-il en délicieux lait caillé (*sow*) pour le *thiakry* ? Derrière ces transformations quotidiennes au Sénégal se cachent des micro-organismes capables de produire de l’énergie sans dioxygène : c’est la fermentation.",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Définir la fermentation comme un processus de production d'énergie en milieu anaérobie",
-      "Distinguer la fermentation alcoolique et la fermentation lactique",
-      "Comparer le rendement énergétique de la respiration et de la fermentation",
-      "Identifier les applications pratiques des fermentations dans l'industrie agroalimentaire sénégalaise"
+      "Définir la fermentation comme un mode de dégradation incomplète du glucose en milieu anaérobie (sans dioxygène).",
+      "Écrire le bilan et distinguer la fermentation alcoolique (levures) de la fermentation lactique (bactéries lactiques et cellules musculaires).",
+      "Comparer la respiration aérobie et la fermentation sur les plans des conditions, des produits formés et du rendement énergétique.",
+      "Expliquer les applications pratiques de la fermentation dans l’artisanat et l’industrie agroalimentaire au Sénégal ainsi que les règles de conservation des aliments."
     ],
     "prerequis": [
-      "Notion de métabolisme énergétique cellulaire",
-      "La respiration cellulaire et la dégradation totale du glucose",
-      "Rôle des microorganismes (levures et bactéries)"
+      "Bilan énergétique et équation de la respiration cellulaire aérobie (Chapitre 4).",
+      "Notion de micro-organismes (levures, bactéries) et de glucides (glucose, lactose)."
+    ],
+    "introduction": [
+      "Si la plupart des êtres vivants dépendent de la respiration aérobie pour produire leur énergie, certains micro-organismes (comme les **levures** et de nombreuses **bactéries**) — et même nos propres cellules musculaires lors d’un effort bref et extrême — peuvent obtenir de l’énergie en l’**absence de dioxygène** (milieu **anaérobie**) : ce processus est appelé **fermentation**.",
+      "Contrairement à la respiration, la fermentation réalise une **dégradation incomplète** de la matière organique : elle libère beaucoup moins d’énergie et laisse un résidu organique encore riche en énergie chimique (comme l’**alcool éthylique** ou l’**acide lactique**). Maîtrisée depuis des millénaires, la fermentation joue un rôle économique et alimentaire majeur au Sénégal."
+    ],
+    "problematique": "Comment certains organismes parviennent-ils à produire de l’énergie sans dioxygène, pourquoi le rendement de la fermentation est-il très inférieur à celui de la respiration, et comment l’Homme exploite-t-il ces réactions ?",
+    "schemas": [
+      {
+        "id": "3e-svt-05-respiration-vs-fermentation",
+        "titre": "Comparaison entre respiration aérobie et fermentation anaérobie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison entre respiration aérobie et fermentation anaérobie\">\n  <defs>\n    <marker id=\"arrCmp5\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Comparaison : Respiration aérobie vs Fermentation anaérobie</text>\n\n  <!-- Panneau gauche : RESPIRATION -->\n  <rect x=\"20\" y=\"42\" width=\"350\" height=\"252\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"195\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f766e\">A. Respiration (milieu aérobie : avec O2)</text>\n\n  <rect x=\"40\" y=\"78\" width=\"310\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"97\" r=\"10\" fill=\"#0f766e\"/><text x=\"58\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"204\" y=\"101\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Glucose (C6H12O6) + 6 O2</text>\n\n  <path d=\"M195 118 L195 138\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <rect x=\"40\" y=\"142\" width=\"310\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"164\" r=\"10\" fill=\"#15803d\"/><text x=\"58\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"204\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532d\">Dégradation COMPLÈTE</text>\n  <text x=\"204\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#166534\">Déchets minéraux seuls : 6 CO2 + 6 H2O</text>\n\n  <path d=\"M195 188 L195 208\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <!-- Barre rendement élevé -->\n  <rect x=\"40\" y=\"212\" width=\"310\" height=\"68\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <circle cx=\"58\" cy=\"232\" r=\"10\" fill=\"#0f766e\"/><text x=\"58\" y=\"236\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"204\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Rendement énergétique ÉLEVÉ</text>\n  <rect x=\"64\" y=\"246\" width=\"262\" height=\"18\" rx=\"6\" fill=\"#0f766e\"/>\n  <text x=\"195\" y=\"259\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#ffffff\">≈ 2 860 kJ / mol (100 % libéré)</text>\n\n  <!-- Panneau droit : FERMENTATION -->\n  <rect x=\"390\" y=\"42\" width=\"350\" height=\"252\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">B. Fermentation (milieu anaérobie : sans O2)</text>\n\n  <rect x=\"410\" y=\"78\" width=\"310\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"97\" r=\"10\" fill=\"#d97706\"/><text x=\"428\" y=\"101\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"574\" y=\"101\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e293b\">Glucose seul (absence de O2)</text>\n\n  <path d=\"M565 118 L565 138\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <rect x=\"410\" y=\"142\" width=\"310\" height=\"44\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"164\" r=\"10\" fill=\"#b45309\"/><text x=\"428\" y=\"168\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"574\" y=\"160\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#78350f\">Dégradation INCOMPLÈTE</text>\n  <text x=\"574\" y=\"176\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.2\" fill=\"#92400e\">Résidu organique riche (éthanol ou acide lactique)</text>\n\n  <path d=\"M565 188 L565 208\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrCmp5)\"/>\n\n  <!-- Barre rendement faible -->\n  <rect x=\"410\" y=\"212\" width=\"310\" height=\"68\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"1.2\"/>\n  <circle cx=\"428\" cy=\"232\" r=\"10\" fill=\"#d97706\"/><text x=\"428\" y=\"236\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"574\" y=\"232\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b45309\">Rendement énergétique FAIBLE</text>\n  <rect x=\"434\" y=\"246\" width=\"262\" height=\"18\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1\"/>\n  <rect x=\"434\" y=\"246\" width=\"26\" height=\"18\" rx=\"5\" fill=\"#d97706\"/>\n  <text x=\"576\" y=\"259\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">≈ 120 à 150 kJ / mol (~5 % seulement)</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">En fermentation, l’essentiel de l’énergie chimique reste piégé dans le produit organique (alcool ou acide lactique).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Respiration aérobie : nécessite du glucose et du dioxygène (O2)"
+          },
+          {
+            "num": 2,
+            "label": "Dégradation complète du glucose en déchets minéraux seuls (6 CO2 + 6 H2O)"
+          },
+          {
+            "num": 3,
+            "label": "Rendement énergétique élevé : environ 2 860 kJ libérés par mole de glucose"
+          },
+          {
+            "num": 4,
+            "label": "Fermentation anaérobie : utilise le glucose seul en absence de dioxygène"
+          },
+          {
+            "num": 5,
+            "label": "Dégradation incomplète : produit un résidu organique énergétique (éthanol ou acide lactique)"
+          },
+          {
+            "num": 6,
+            "label": "Rendement énergétique faible : seulement ~120 à 150 kJ par mole (~20 fois moins)"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle condition gazeuse se déroule une fermentation ?",
+        "options": [
+          "En présence obligatoire de dioxygène (milieu aérobie)",
+          "En absence de dioxygène (milieu anaérobie)",
+          "Uniquement en présence de diazote liquide",
+          "Uniquement à la lumière du soleil"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fermentation est un processus anaérobie qui permet de produire de l’énergie sans dioxygène."
+      },
+      {
+        "question": "Quel gaz produit par les levures fait gonfler la pâte à pain ?",
+        "options": [
+          "Le dioxygène (O2)",
+          "Le dioxyde de carbone (CO2)",
+          "Le diazote (N2)",
+          "Le monoxyde de carbone (CO)"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fermentation alcoolique des levures dégage des bulles de CO2 qui soulèvent la pâte (l’alcool s’évapore à la cuisson)."
+      },
+      {
+        "question": "Comment est le rendement énergétique de la fermentation comparé à celui de la respiration ?",
+        "options": [
+          "Environ 20 fois plus élevé",
+          "Strictement identique",
+          "Environ 20 fois plus faible",
+          "Nul (aucune énergie produite)"
+        ],
+        "correctIndex": 2,
+        "explanation": "La dégradation étant incomplète, l’essentiel de l’énergie reste piégé dans l’alcool ou l’acide lactique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Produire de l'énergie sans dioxygène",
-        "explication_complete": [
-          "Toutes les cellules vivantes ont un besoin permanent en énergie pour assurer leurs fonctions vitales : synthèse de molécules, contractions musculaires, transports actifs et croissance. Cette énergie chimique est immédiatement disponible sous forme d'adénosine triphosphate (ATP). Chez de nombreux organismes aérobies, cette production d'ATP s'effectue par la respiration cellulaire, un processus qui oxyde totalement le glucose en présence de dioxygène.",
-          "Cependant, de nombreuses cellules peuvent survivre, croître et produire de l'énergie en l'absence totale de dioxygène, c'est-à-dire en milieu anaérobie. Ce mode de catabolisme énergétique est la fermentation. Contrairement à la respiration, la fermentation n'oxyde pas totalement la matière organique. Le glucose ($C_6H_{12}O_6$) subit une dégradation partielle, ce qui conduit à des molécules organiques résiduelles qui contiennent encore une quantité importante d'énergie chimique non exploitable par la cellule.",
-          "Le bilan énergétique global de la fermentation est donc nettement inférieur à celui de la respiration. Alors qu'une mole de glucose oxydée par voie respiratoire libère l'équivalent de 38 moles d'ATP, la fermentation d'une mole de glucose ne permet la synthèse que de 2 moles d'ATP. Malgré ce faible rendement, la fermentation est indispensable pour de nombreux microorganismes (levures, bactéries lactiques) et constitue une voie de secours métabolique pour les cellules musculaires animales soumises à un effort intense et privé d'un apport suffisant en oxygène."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Les deux grands types de fermentation",
+        "chapeau": "Selon le micro-organisme (ou la cellule) impliqué, la dégradation anaérobie du glucose aboutit à des produits organiques différents : on étudie principalement la fermentation alcoolique et la fermentation lactique.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de la fermentation",
-            "contenu": "La fermentation est un processus biochimique de dégradation incomplète du glucose en milieu anaérobie (absence de dioxygène), permettant aux cellules de produire de l'énergie (ATP) tout en rejetant des sous-produits organiques.",
-            "conclusion": "Bilan molaire général : $C_6H_{12}O_6 + Enzy\text{m}es \\rightarrow Sous-produits + 2 \\text{ ATP}$"
+            "lettre": "A",
+            "titre": "La fermentation alcoolique (exemple des levures)",
+            "paragraphes": [
+              "Les **levures** (champignons unicellulaires comme *Saccharomyces cerevisiae*, la levure de boulanger) sont des organismes **aéro-anaérobies facultatifs** : en présence de $\\text{O}_2$, elles respirent et se multiplient vite ; privées de $\\text{O}_2$ dans un milieu sucré, elles fermentent.",
+              "La **fermentation alcoolique** transforme le glucose en **éthanol** (alcool éthylique) et en **dioxyde de carbone** ($\\text{CO}_2$, mis en évidence par le trouble de l’eau de chaux), en libérant une faible quantité d’énergie ($\\approx 140\\text{ kJ/mol}$) :",
+              "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2 + \\text{Faible énergie}$$"
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Absence de $O_2$",
-            "contenu": "Il ne faut jamais confondre la fermentation avec la respiration. Le dioxygène est strictement absent du milieu réactionnel de la fermentation ; s'il venait à être introduit, de nombreux microorganismes basculeraient du métabolisme fermentaire au métabolisme respiratoire (effet Pasteur)."
+            "lettre": "B",
+            "titre": "La fermentation lactique (bactéries lactiques et muscle)",
+            "paragraphes": [
+              "Les **bactéries lactiques** (comme *Lactobacillus* et *Streptococcus*) transforment les sucres du lait (lactose puis glucose) en **acide lactique** sans dégagement de gaz, avec libération d’une faible énergie ($\\approx 120\\text{ kJ/mol}$). L’acidification du milieu fait coaguler les protéines du lait (caséine), donnant le **lait caillé** ou le **yaourt** :",
+              "$$\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{CH}_3\\text{CHOHCOOH (acide lactique)} + \\text{Faible énergie}$$",
+              "Chez l’être humain, lors d’un effort musculaire très intense et bref (sprint), l’apport en $\\text{O}_2$ devient insuffisant : les cellules musculaires réalisent temporairement une **fermentation lactique** d’appoint. L’accumulation d’acide lactique contribue à la fatigue musculaire et aux **crampes**."
+            ]
           }
         ],
-        "formules": [
-          "C_6H_{12}O_6 + 2 \\text{ ADP} + 2 \\text{ Pi} \\rightarrow 2 \\text{ Sous-produits} + 2 \\text{ ATP}"
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "FERMENTATION",
+            "contenu": "Processus biochimique **anaérobie** (sans $\\text{O}_2$) de **dégradation incomplète** du glucose libérant une **faible quantité d’énergie** et laissant un déchet organique encore énergétique (alcool éthylique ou acide lactique)."
+          }
         ]
       },
       {
-        "titre": "2. Deux fermentations courantes : alcoolique et lactique",
-        "explication_complete": [
-          "Selon le type de microorganisme impliqué et les enzymes qu'il possède, la fermentation prend des formes variées. Les deux types les plus importants sur le plan biologique, industriel et culinaire sont la fermentation alcoolique et la fermentation lactique.",
-          "La fermentation alcoolique est principalement réalisée par des champignons microscopiques unicellulaires appelés levures, notamment *Saccharomyces cerevisiae*. En absence de dioxygène, ces levures consomment le glucose pour produire de l'éthanol (alcool) et du dioxyde de carbone ($CO_2$). L'équation bilan globale de cette réaction s'écrit de la manière suivante : $C_6H_{12}O_6 \\rightarrow 2 C_2H_5OH + 2 CO_2 + Énergie$. Ce phénomène est largement exploité au Sénégal et dans le monde pour la panification (le $CO_2$ fait lever la pâte à pain en créant des alvéoles) et pour la brasserie.",
-          "La fermentation lactique est quant à elle assurée par des bactéries spécifiques, les bactéries lactiques (telles que *Lactobacillus* ou *Streptococcus*). Ces bactéries dégradent le lactose du lait ou le glucose en acide lactique ($C_3H_6O_3$). L'équation bilan s'établit ainsi : $C_6H_{12}O_6 \\rightarrow 2 C_3H_6O_3 + Énergie$. Au Sénégal, ce processus biochimique est à la base de la fabrication traditionnelle et industrielle du lait caillé local, communément appelé *laitclaire* ou *sow*, ainsi que du yaourt. L'acidification du milieu par l'acide lactique provoque la coagulation des protéines du lait (caséine), ce qui confère au produit sa texture onctueuse et sa conservation prolongée."
+        "chiffre": "II",
+        "titre": "Comparaison entre respiration aérobie et fermentation",
+        "chapeau": "Respiration et fermentation poursuivent le même objectif — procurer de l’énergie à la cellule — mais diffèrent profondément par leurs conditions, leurs produits et leur efficacité.",
+        "schema_ids": [
+          "3e-svt-05-respiration-vs-fermentation"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Fabrication du pain au Sénégal",
-            "contenu": "Dans une boulangerie dakaroise, le boulanger incorpore de la levure boulangère dans sa pâte composée de farine de blé, d'eau et de sel. Pendant le repos de la pâte à l'abri de l'air, les levures réalisent la fermentation alcoolique. Le sucre issu de l'amidon est transformé.",
-            "conclusion": "Le dégagement de $CO_2$ piège des bulles de gaz dans la pâte glutineuse, ce qui la fait gonfler ('lever'). La cuisson ultérieure éliminera l'éthanol et figeera la structure alvéolaire du pain."
+            "lettre": "A",
+            "titre": "Dégradation complète vs dégradation incomplète",
+            "paragraphes": [
+              "Lors de la **respiration aérobie**, le glucose est totalement oxydé en molécules minérales simples ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) qui ne renferment plus d’énergie chimique utilisable. Toute l’énergie potentielle du glucose ($\\approx 2\\,860\\text{ kJ/mol}$) est libérée.",
+              "Lors de la **fermentation anaérobie**, la dégradation s’arrête en chemin : les résidus produits (éthanol $\\text{C}_2\\text{H}_5\\text{OH}$ ou acide lactique) sont encore des **molécules organiques** contenant près de $95\\,\\%$ de l’énergie initiale du glucose (la preuve : l’alcool brûle facilement en dégageant de la chaleur !)."
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Reconnaître une fermentation d'après ses produits",
-            "contenu": "Pour identifier la nature d'une fermentation dans un exercice, observez les produits formés : si du dioxyde de carbone et de l'alcool (éthanol) sont détectés, il s'agit d'une fermentation alcoolique. Si le pH du milieu chute suite à la formation d'un acide organique sans dégagement de gaz, il s'agit d'une fermentation lactique."
+            "lettre": "B",
+            "titre": "Conséquences sur le rendement énergétique et la croissance",
+            "paragraphes": [
+              "Le **rendement énergétique** de la fermentation ($\\approx 120\\text{ à }150\\text{ kJ/mol}$) est environ **20 fois plus faible** que celui de la respiration ($\\approx 2\\,860\\text{ kJ/mol}$).",
+              "En conséquence, pour produire la même quantité d’énergie, une cellule qui fermente doit consommer **beaucoup plus de glucose** qu’une cellule qui respire. C’est pourquoi, à quantité égale de sucre, les levures se multiplient beaucoup moins vite en milieu anaérobie qu’en milieu bien aéré (effet Pasteur)."
+            ]
           }
         ],
-        "formules": [
-          "C_6H_{12}O_6 \\rightarrow 2 \\text{ C}_2\\text{H}_5\\text{OH} + 2 \\text{ CO}_2 + 2 \\text{ ATP}",
-          "C_6H_{12}O_6 \\rightarrow 2 \\text{ C}_3\\text{H}_6\\text{O}_3 + 2 \\text{ ATP}"
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "TABLEAU RÉCAPITULATIF : RESPIRATION vs FERMENTATION",
+            "contenu": "**Milieu** : Aérobie ($+\\,\\text{O}_2$) vs Anaérobie (sans $\\text{O}_2$). **Dégradation** : Complète vs Incomplète. **Produits** : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (minéraux) vs Éthanol $+\\,\\text{CO}_2$ ou Acide lactique (organiques). **Énergie libérée** : Grande ($\\approx 2\\,860\\text{ kJ/mol}$) vs Faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$)."
+          }
         ]
       },
       {
-        "titre": "3. Respiration vs Fermentation",
-        "explication_complete": [
-          "Il est fondamental d'établir un comparatif rigoureux entre la respiration cellulaire et la fermentation pour bien saisir les stratégies énergétiques du vivant. Bien que ces deux voies métaboliques débutent par la même étape initiale de glycolyse dans le cytoplasme (dégradation du glucose en acide pyruvique), leurs devenirs et leurs bilans diffèrent radicalement.",
-          "Sur le plan des substrats et des conditions, la respiration exige impérativement la présence de dioxygène ($O_2$) et conduit à une oxydation complète du glucose en minéraux simples : dioxyde de carbone ($CO_2$) et eau ($H_2O$). À l'inverse, la fermentation se déroule en stricte anaérobiose et conduit à une oxydation incomplète, générant des déchets organiques riches en énergie potentielle (alcool, acide lactique, etc.).",
-          "Sur le plan quantitatif, le rendement énergétique est sans comparaison. Une molécule de glucose traitée par respiration fournit 38 moles d'ATP, tandis qu'une molécule de glucose fermentée ne fournit que 2 moles d'ATP. Par conséquent, pour obtenir la même quantité d'énergie qu'avec la respiration, un organisme fermentaire doit consommer une quantité de glucose près de 19 fois supérieure. C'est ce qu'on nomme l'effet Pasteur."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "Applications agroalimentaires au Sénégal et hygiène alimentaire",
+        "chapeau": "Loin d’être une simple curiosité de laboratoire, la fermentation est au cœur du patrimoine culinaire et de l’économie agroalimentaire sénégalaise.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Tableau comparatif synthétique",
-            "contenu": "Respiration : Milieu aérobie ($O_2$ présent) | Oxydation complète ($CO_2 + H_2O$) | Rendement élevé ($38 \\text{ ATP}$). \n Fermentation : Milieu anaérobie ($O_2$ absent) | Oxydation incomplète (Composés organiques) | Rendement faible ($2 \\text{ ATP}$)."
+            "lettre": "A",
+            "titre": "Fermentations utiles dans l’alimentation quotidienne",
+            "paragraphes": [
+              "- **Panification (pain baguette et *tapalapa*)** : les boulangers ajoutent de la levure de boulanger à la pâte de farine. Le $\\text{CO}_2$ issu de la fermentation alcoolique forme des alvéoles qui font lever la pâte ; lors de la cuisson au four, les levures meurent et les traces d’alcool s’évaporent totalement.",
+              "- **Transformation laitière (*sow*, *thiakry*, yaourts et fromages)** : au Sénégal, la **fermentation lactique** du lait par les bactéries lactiques produit le lait caillé (*sow*), base du *thiakry* et du *lakh*. L’acidité produite améliore la digestibilité et limite le développement de microbes pathogènes.",
+              "- **Autres fermentations** : fabrication du vinaigre (fermentation acétique), du *nététou* (fermentation des graines de néré) ou des jus fermentés traditionnels."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Conservation des aliments et prévention des fermentations indésirables",
+            "paragraphes": [
+              "Sous le climat chaud du Sénégal, les levures et bactéries présentes dans l’air se multiplient rapidement dans les aliments sucrés (jus de *bissap*, de *bouye*, de gingembre, plats cuisinés), provoquant des **fermentations spontanées indésirables** : goût acide ou piquant, dégagement de gaz (bouteilles gonflées) et risque de troubles digestifs.",
+              "Pour empêcher ces altérations, on utilise des méthodes de conservation : le **froid** (réfrigération qui ralentit les micro-organismes), la **chaleur** (pasteurisation, ébullition qui les détruit), le **séchage** ou la **salaison** (poisson séché *guedj*, *tambadiang*) et une hygiène stricte des récipients."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Rendement Respiration} = \\frac{38 \\text{ ATP}}{1 \\text{ Glucose}}",
-          "\\text{Rendement Fermentation} = \\frac{2 \\text{ ATP}}{1 \\text{ Glucose}}"
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "SÉCURITÉ ALIMENTAIRE : RECONNAÎTRE UN ALIMENT ALTÉRÉ",
+            "contenu": "Ne consommez jamais un jus local en bouteille plastique bombée/gonflée par le gaz, ni une boîte de conserve déformée : cela signale une fermentation microbienne active pouvant s’accompagner de toxines dangereuses."
+          }
         ]
+      }
+    ],
+    "conclusion": "La fermentation offre aux levures, aux bactéries et temporairement à nos muscles un moyen de produire de l’énergie sans dioxygène, mais au prix d’une dégradation incomplète et d’un rendement énergétique faible. Maîtrisée par l’Homme, elle permet de fabriquer des aliments essentiels comme le pain et le lait caillé (*sow*), tout en exigeant des règles strictes de conservation contre les altérations.",
+    "vocabulaire": [
+      {
+        "mot": "Anaérobie",
+        "sens": "Milieu dépourvu de dioxygène, ou organisme vivant sans dioxygène."
+      },
+      {
+        "mot": "Fermentation alcoolique",
+        "sens": "Dégradation anaérobie du glucose par les levures en éthanol et CO2."
+      },
+      {
+        "mot": "Fermentation lactique",
+        "sens": "Dégradation anaérobie du glucose (ou lactose) en acide lactique sans dégagement gazeux."
+      },
+      {
+        "mot": "Levure",
+        "sens": "Champignon microscopique unicellulaire capable de respirer ou de fermenter."
+      },
+      {
+        "mot": "Rendement énergétique",
+        "sens": "Proportion d’énergie chimique du nutriment effectivement libérée par la réaction."
+      },
+      {
+        "mot": "Pasteurisation",
+        "sens": "Chauffage modéré suivi d’un refroidissement rapide détruisant les micro-organismes indésirables."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Bilan énergétique comparé",
-        "enonce": "Une culture de levures est placée dans un milieu riche en glucose. Dans un premier temps (Expérience A), le milieu est parfaitement aéré. Dans un second temps (Expérience B), l'air est totalement exclu du réacteur. Calculer le rapport du nombre de molécules d'ATP produites par mole de glucose entre l'expérience A et l'expérience B. Que peut-on conclure sur la quantité de glucose consommée dans les deux cas pour produire la même quantité d'énergie ?",
-        "corrige_etapes": [
-          "Étape 1 : Identifier le métabolisme de l'expérience A (présence d'oxygène : respiration cellulaire). Le rendement est de 38 ATP par mole de glucose.",
-          "Étape 2 : Identifier le métabolisme de l'expérience B (absence d'oxygène : fermentation alcoolique). Le rendement est de 2 ATP par mole de glucose.",
-          "Étape 3 : Calculer le rapport demandé : $Rapport = \\frac{38}{2} = 19$.",
-          "Étape 4 : Conclure sur la consommation de glucose : L'expérience B (fermentation) produit 19 fois moins d'énergie par mole de glucose. Pour obtenir une quantité d'énergie équivalente, les levures en milieu anaérobie devront consommer 19 fois plus de glucose."
-        ],
+        "niveau": "Application",
+        "titre": "Identifier le type de fermentation",
+        "enonce": "Pour chacun des produits suivants, précisez le type de fermentation mis en jeu (alcoolique ou lactique), le micro-organisme responsable et le produit organique formé :\n1. Levée de la pâte à pain dans une boulangerie de Dakar.\n2. Fabrication du lait caillé (*sow*) à partir de lait frais à Louga.",
+        "corrige": "1. **Fermentation alcoolique** réalisée par des **levures** (levure de boulanger) : produit de l’**éthanol** (évaporé à la cuisson) et du **$\\text{CO}_2$** (qui fait gonfler la pâte).\n2. **Fermentation lactique** réalisée par des **bactéries lactiques** : produit de l’**acide lactique** qui acidifie et fait cailler le lait (sans dégagement de gaz).",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "La fabrication du lait caillé au Sénégal (Sow)",
-        "enonce": "À Thiès, une productrice locale prépare du 'sow' traditionnel en ensemençant du lait pasteurisé avec une portion de lait caillé de la veille. Au bout de quelques heures, le lait se fige et présente un goût acidulé. Expliquez les phénomènes microbiologiques et biochimiques responsables de cette transformation. Précisez la nature de la réaction chimique impliquée et écrivez son équation.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier les agents biologiques : l'ensemencement introduit des bactéries lactiques contenues dans l'ancien lait caillé.",
-          "Étape 2 : Analyser le substrat et le produit : les bactéries consomment le sucre du lait (le lactose ou le glucose issu de sa décomposition) en milieu anaérobie.",
-          "Étape 3 : Caractériser la voie métabolique : il s'agit d'une fermentation lactique qui produit de l'acide lactique responsable de la baisse du pH et de la coagulation des protéines du lait.",
-          "Étape 4 : Écrire l'équation bilan : $C_6H_{12}O_6 \\rightarrow 2 C_3H_6O_3 + 2 \\text{ ATP}$."
-        ],
+        "niveau": "Application",
+        "titre": "Pourquoi le pain ne contient-il pas d’alcool ?",
+        "enonce": "Un élève s’étonne d’apprendre que la levée du pain utilise la fermentation alcoolique et se demande si manger du pain fait consommer de l’alcool.\nExpliquez-lui clairement pourquoi le pain cuit ne contient pas d’alcool et quel produit de la fermentation est réellement utile au boulanger.",
+        "corrige": "Lors de la levée de la pâte, les levures produisent du **$\\text{CO}_2$** (qui forme les bulles aérant la mie) et de faibles quantités d’éthanol. Mais lors de la **cuisson au four** (à plus de $200\\,^{\\circ}\\text{C}$), l’éthanol (qui bout dès $78\\,^{\\circ}\\text{C}$) **s’évapore totalement** et les levures sont détruites. Le pain cuit ne contient donc pas d’alcool.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Analyse d'une expérience de fermentation en milieu fermé",
-        "enonce": "On dispose d'un tube à essai contenant une solution sucrée et une suspension de levures fraîches. Le tube est fermé hermétiquement par un bouchon relié à un tube à dégagement plongeant dans de l'eau de chaux. Après 24 heures à $30^{\\circ}C$, on observe un trouble de l'eau de chaux et une diminution de la quantité de sucre dans le tube initial. Analysez cette expérience pas à pas pour déterminer le type de métabolisme mis en jeu.",
-        "corrige_etapes": [
-          "Étape 1 : Analyser l'indice du trouble de l'eau de chaux. L'eau de chaux se troublant au contact d'un gaz, cela prouve qu'il y a un dégagement de dioxyde de carbone ($CO_2$).",
-          "Étape 2 : Noter les conditions expérimentales. Le tube est fermé hermétiquement, ce qui exclut l'apport de dioxygène neuf (milieu anaérobie).",
-          "Étape 3 : Conclure sur le métabolisme. La consommation de sucre en absence de dioxygène avec production de $CO_2$ caractérise la fermentation alcoolique.",
-          "Étape 4 : Valider la présence de l'autre sous-produit non visible directement, l'éthanol (alcool)."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté d'un tube à essai étanche contenant de la suspension de levure et du glucose, relié par un tuyau à un second tube contenant de l'eau de chaux devenue trouble."
+        "niveau": "Approfondissement",
+        "titre": "Expérience sur des levures en milieu aérobie et anaérobie",
+        "enonce": "On cultive la même quantité de levures dans deux flacons contenant chacun $10\\text{ g}$ de glucose dissous dans de l’eau à $28\\,^{\\circ}\\text{C}$ :\n- Flacon A (ouvert et aéré en permanence) : tout le glucose est consommé ; masse de levures formées $= 2{,}0\\text{ g}$ ; pas d’alcool.\n- Flacon B (hermétiquement fermé, privé de $\\text{O}_2$) : tout le glucose est consommé ; masse de levures formées $= 0{,}1\\text{ g}$ ; présence d’alcool et dégagement de $\\text{CO}_2$.\n1. Identifiez le phénomène biologique réalisé dans chaque flacon.\n2. Expliquez pourquoi la masse de levures produites est $20$ fois plus élevée dans le flacon A que dans le flacon B.",
+        "corrige": "1. **Flacon A** (présence de $\\text{O}_2$, pas d’alcool) : **respiration aérobie**. **Flacon B** (absence de $\\text{O}_2$, alcool + $\\text{CO}_2$) : **fermentation alcoolique**.\n2. Pour une même masse de glucose ($10\\text{ g}$), la respiration libère environ **20 fois plus d’énergie** ($\\approx 2\\,860\\text{ kJ/mol}$) que la fermentation ($\\approx 140\\text{ kJ/mol}$) car la dégradation y est complète. Disposant de 20 fois plus d’énergie, les levures du flacon A se multiplient 20 fois plus.",
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Effort musculaire intense et fermentation",
-        "enonce": "Lors d'un sprint de 100 mètres lors d'un championnat scolaire à Dakar, les muscles des athlètes consomment énormément d'énergie alors que l'apport en dioxygène par le sang devient insuffisant. Les cellules musculaires recourent alors temporairement à la fermentation lactique. Quels sont les inconvénients de ce processus pour le muscle au bout d'un effort prolongé ?",
-        "corrige_etapes": [
-          "Étape 1 : Rappeler que la fermentation lactique produit de l'acide lactique dans les fibres musculaires en l'absence de dioxygène suffisant.",
-          "Étape 2 : Expliquer l'accumulation de l'acide lactique qui entraîne une baisse du pH cellulaire.",
-          "Étape 3 : Conclure sur la conséquence physiologique : cette acidification provoque la fatigue musculaire intense, les crampes et limite la durée de l'effort."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Effort musculaire intense et acide lactique",
+        "enonce": "À la fin d’un sprint de $400\\text{ m}$, le dosage sanguin d’un coureur montre une forte augmentation du taux d’acide lactique et l’athlète ressent des brûlures musculaires.\n1. Quelle voie énergétique ses muscles ont-ils utilisée en complément de la respiration ?\n2. Expliquez pourquoi les muscles ont eu recours à cette voie pendant le sprint.",
+        "corrige": "1. Les muscles ont réalisé une **fermentation lactique**.\n2. Lors d’un sprint maximal, la demande énergétique des muscles augmente si vite que l’apport sanguin en **dioxygène** devient insuffisant par rapport aux besoins. Les fibres musculaires produisent alors un complément d’énergie en anaérobie par fermentation lactique, ce qui libère de l’acide lactique.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Comparaison énergétique respiration / fermentation",
+        "enonce": "On rappelle que l’oxydation complète d’une mole de glucose par respiration libère $2\\,860\\text{ kJ}$, alors que la fermentation alcoolique d’une mole de glucose libère $140\\text{ kJ}$.\n1. Calculez le rapport entre l’énergie libérée par la respiration et celle libérée par la fermentation.\n2. Expliquez où se trouve l’énergie manquante ($2\\,720\\text{ kJ}$) à la fin de la fermentation alcoolique.\n3. Construisez un tableau comparatif complet entre respiration et fermentation alcoolique selon 4 critères : présence de $\\text{O}_2$, type de dégradation, produits formés, rendement énergétique.",
+        "corrige": "1. Rapport $= 2\\,860 / 140 \\approx 20{,}4$ : la respiration libère environ **20 fois plus d’énergie** que la fermentation.\n2. Les $2\\,720\\text{ kJ}$ restants ne sont pas perdus : ils demeurent **piégés dans les liaisons chimiques de l’éthanol** ($2\\,\\text{C}_2\\text{H}_5\\text{OH}$), qui est encore une molécule organique riche en énergie.\n3. **Tableau comparatif** :\n- Présence de $\\text{O}_2$ : Oui (aérobie) / Non (anaérobie).\n- Type de dégradation : Complète / Incomplète.\n- Produits formés : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (déchets minéraux) / Éthanol $+\\,\\text{CO}_2$ (résidu organique + gaz).\n- Rendement énergétique : Élevé ($2\\,860\\text{ kJ/mol}$) / Faible ($140\\text{ kJ/mol}$).",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Fermentation d’un jus de bissap oublié au soleil",
+        "enonce": "Une bouteille de jus de *bissap* sucré, préparée le matin à Thiès, est oubliée toute la journée hors du réfrigérateur à $34\\,^{\\circ}\\text{C}$. Le soir, la bouteille plastique est très gonflée et, à l’ouverture, le jus mousse, dégage une odeur piquante d’alcool et trouble l’eau de chaux.\n1. Quel phénomène biologique s’est produit dans la bouteille ? Nommez les micro-organismes probablement responsables.\n2. Expliquez pourquoi la bouteille a gonflé et pourquoi le gaz dégagé trouble l’eau de chaux.\n3. Proposez deux mesures simples d’hygiène et de conservation pour éviter cette altération.",
+        "corrige": "1. Il s’est produit une **fermentation alcoolique** spontanée, réalisée par des **levures** naturellement présentes dans l’air ou sur les ustensiles, qui se sont multipliées à la chaleur en consommant le sucre du jus.\n2. En fermentant le sucre en milieu fermé (sans $\\text{O}_2$), les levures ont libéré du **dioxyde de carbone ($\\text{CO}_2$)** : l’accumulation de ce gaz a mis la bouteille sous pression (gonflement), et le $\\text{CO}_2$ trouble caractéristique l’eau de chaux.\n3. Mesures : conserver le jus au **froid** (réfrigérateur/glacière), bien **nettoyer/stériliser** les bouteilles avant remplissage, ou faire bouillir/pasteuriser le jus avant refroidissement rapide.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce que la fermentation ? ",
+        "question": "Que signifie le terme « anaérobie » ?",
         "options": [
-          "Une oxydation complète du glucose en présence de dioxygène",
-          "Une dégradation incomplète du glucose en l'absence de dioxygène",
-          "Une synthèse de glucose à partir de lumière",
-          "Une destruction totale des cellules par un acide"
+          "En présence de beaucoup de dioxygène",
+          "En absence de dioxygène",
+          "À très basse température",
+          "En présence de lumière"
         ],
         "correctIndex": 1,
-        "explanation": "La fermentation est une voie catabolique anaérobie (sans dioxygène) qui dégrade partiellement le glucose pour fournir de l'énergie."
+        "explanation": "Un milieu anaérobie est dépourvu de dioxygène (O2)."
       },
       {
-        "question": "Quel est le rendement énergétique de la fermentation d'une mole de glucose en termes d'ATP ?",
+        "question": "Quels sont les produits matériels de la fermentation alcoolique du glucose ?",
         "options": [
-          "38 moles d'ATP",
-          "2 moles d'ATP",
-          "10 moles d'ATP",
-          "0 mole d'ATP"
+          "Eau et dioxygène",
+          "Éthanol (alcool éthylique) et dioxyde de carbone (CO2)",
+          "Acide lactique uniquement",
+          "Amidon et diazote"
         ],
         "correctIndex": 1,
-        "explanation": "La fermentation produit seulement 2 moles d'ATP par mole de glucose, contre 38 pour la respiration."
+        "explanation": "C6H12O6 → 2 C2H5OH + 2 CO2 + faible énergie."
       },
       {
-        "question": "Quel organisme est responsable de la fermentation alcoolique utilisée en boulangerie ?",
+        "question": "Quel réactif permet de mettre en évidence le CO2 dégagé par la fermentation alcoolique ?",
         "options": [
-          "Les bactéries lactiques",
-          "Les levures (Saccharomyces cerevisiae)",
-          "Les virus",
-          "Les cyanobactéries"
+          "L’eau iodée",
+          "L’eau de chaux (qui se trouble)",
+          "La liqueur de Fehling",
+          "L’huile"
         ],
         "correctIndex": 1,
-        "explanation": "Ce sont les levures qui réalisent la fermentation alcoolique en transformant les sucres en éthanol et en dioxyde de carbone."
+        "explanation": "Le dioxyde de carbone forme un précipité blanc dans l’eau de chaux."
       },
       {
-        "question": "Quels sont les produits de la fermentation lactique ?",
+        "question": "La fermentation lactique dégage-t-elle du dioxyde de carbone ?",
         "options": [
-          "Acide lactique et ATP",
-          "Éthanol et dioxyde de carbone",
-          "Eau et dioxyde de carbone",
-          "Glucose et oxygène"
-        ],
-        "correctIndex": 0,
-        "explanation": "La fermentation lactique convertit le glucose en acide lactique tout en libérant un peu d'énergie (ATP)."
-      },
-      {
-        "question": "Comment met-on en évidence le dégagement de dioxyde de carbone lors d'une fermentation ?",
-        "options": [
-          "Par de l'eau iodée qui devient bleue",
-          "Par de l'eau de chaux qui se trouble",
-          "Par une flamme qui s'allume vivement",
-          "Par un papier pH qui rougit"
+          "Oui, en grande quantité",
+          "Non, elle produit uniquement de l’acide lactique et une faible énergie",
+          "Elle dégage du dioxygène",
+          "Elle dégage du monoxyde de carbone"
         ],
         "correctIndex": 1,
-        "explanation": "L'eau de chaux est le réactif caractéristique du dioxyde de carbone qu'elle trouble en formant un précipité blanc."
+        "explanation": "La fermentation lactique transforme le glucose en 2 molécules d’acide lactique sans dégagement gazeux."
       },
       {
-        "question": "Pourquoi un organisme fermentaire doit-il consommer plus de glucose qu'un organisme respiratoire pour la même énergie ?",
+        "question": "Quel type de fermentation intervient dans la fabrication du lait caillé (sow) et du yaourt ?",
         "options": [
-          "Parce que le glucose est plus cher",
-          "Parce que le rendement énergétique de la fermentation est très faible",
-          "Parce que l'oxygène détruit le glucose",
-          "Parce que la cellule a besoin de stocker l'alcool"
+          "La fermentation alcoolique",
+          "La fermentation lactique",
+          "La photosynthèse",
+          "La respiration aérobie"
         ],
         "correctIndex": 1,
-        "explanation": "Le rendement étant de 2 ATP contre 38, il faut 19 fois plus de glucose pour obtenir la même quantité d'énergie."
+        "explanation": "Les bactéries lactiques transforment le sucre du lait en acide lactique, ce qui fait cailler le lait."
+      },
+      {
+        "question": "Quels micro-organismes font lever la pâte à pain ?",
+        "options": [
+          "Des virus",
+          "Des levures (champignons unicellulaires)",
+          "Des globules rouges",
+          "Des algues"
+        ],
+        "correctIndex": 1,
+        "explanation": "La levure de boulanger (Saccharomyces cerevisiae) réalise une fermentation alcoolique dégageant du CO2."
+      },
+      {
+        "question": "Pourquoi le rendement énergétique de la fermentation est-il faible ?",
+        "options": [
+          "Parce que le glucose ne contient pas d’énergie",
+          "Parce que la dégradation du glucose est incomplète (résidu organique encore énergétique)",
+          "Parce que la température est trop basse",
+          "Parce que tout est transformé en eau"
+        ],
+        "correctIndex": 1,
+        "explanation": "Près de 95 % de l’énergie chimique initiale reste piégée dans l’éthanol ou l’acide lactique."
+      },
+      {
+        "question": "Que se passe-t-il pour une levure placée en présence de dioxygène et de glucose ?",
+        "options": [
+          "Elle meurt immédiatement",
+          "Elle respire et se multiplie beaucoup plus vite qu’en anaérobie",
+          "Elle fabrique de l’acide lactique",
+          "Elle ne consomme plus de glucose"
+        ],
+        "correctIndex": 1,
+        "explanation": "La levure est aéro-anaérobie facultative : en présence de O2, elle privilégie la respiration, bien plus rentable."
+      },
+      {
+        "question": "Dans quelle situation les muscles humains réalisent-ils une fermentation lactique ?",
+        "options": [
+          "Pendant le sommeil profond",
+          "Lors d’un effort musculaire intense et bref où l’apport en O2 est insuffisant",
+          "Lors de la digestion uniquement",
+          "Jamais chez l’être humain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lors d’un sprint intense, la fermentation lactique fournit un complément rapide d’énergie."
+      },
+      {
+        "question": "Environ combien de fois plus d’énergie la respiration libère-t-elle par rapport à la fermentation ?",
+        "options": [
+          "2 fois plus",
+          "5 fois plus",
+          "20 fois plus",
+          "100 fois plus"
+        ],
+        "correctIndex": 2,
+        "explanation": "Environ 2 860 kJ/mol contre 120 à 150 kJ/mol, soit un rapport d’environ 20."
+      },
+      {
+        "question": "Pourquoi le froid (réfrigérateur) empêche-t-il un jus de bissap de fermenter ?",
+        "options": [
+          "Il détruit le sucre",
+          "Il ralentit fortement la multiplication et l’activité des micro-organismes",
+          "Il ajoute du dioxygène",
+          "Il transforme le sucre en sel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les basses températures bloquent ou ralentissent l’activité métabolique des levures et bactéries."
+      },
+      {
+        "question": "Lequel de ces déchets est un déchet ORGANIQUE riche en énergie ?",
+        "options": [
+          "L’eau (H2O)",
+          "Le dioxyde de carbone (CO2)",
+          "L’éthanol (C2H5OH)",
+          "Le diazote (N2)"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’éthanol (comme l’acide lactique) est un composé organique combustible contenant encore beaucoup d’énergie."
       }
     ],
     "fiche_memo": [
-      "La fermentation est un métabolisme énergétique qui se déroule en milieu anaérobie (sans dioxygène).",
-      "Le glucose est incomplètement dégradé, ce qui libère une quantité d'énergie faible : seulement 2 ATP par mole de glucose.",
-      "La fermentation alcoolique (réalisée par les levures) produit de l'éthanol et du dioxyde de carbone ($CO_2$).",
-      "La fermentation lactique (réalisée par les bactéries lactiques) produit de l'acide lactique, utile pour le lait caillé et les yaourts.",
-      "Comparée à la respiration (38 ATP), la fermentation est beaucoup moins efficace sur le plan énergétique.",
-      "L'eau de chaux trouble permet de caractériser le dégagement de dioxyde de carbone lors de la fermentation alcoolique."
+      "La fermentation est une dégradation **incomplète** du glucose en milieu **anaérobie** (sans $\\text{O}_2$).",
+      "Fermentation alcoolique (levures) : $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2 + \\text{Faible énergie}$ (panification).",
+      "Fermentation lactique (bactéries lactiques, muscle en sprint) : $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{Acide lactique} + \\text{Faible énergie}$ (lait caillé *sow*, yaourt).",
+      "Rendement faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$, soit ~20 fois moins que la respiration) car l’essentiel de l’énergie reste dans le résidu organique.",
+      "Pour produire la même énergie, la fermentation consomme beaucoup plus de glucose que la respiration.",
+      "Conservation alimentaire : froid, pasteurisation/cuisson et hygiène préviennent les fermentations indésirables."
     ],
     "lexique": [
       {
-        "terme": "Anaérobiose",
-        "definition": "État d'un milieu ou d'un organisme vivant caractérisé par l'absence totale de dioxygène ($O_2$)."
+        "terme": "Aéro-anaérobie facultatif",
+        "definition": "Organisme (comme la levure) capable de respirer en présence de O2 et de fermenter en son absence."
       },
       {
-        "terme": "Fermentation alcoolique",
-        "definition": "Processus biologique de dégradation du glucose en éthanol et en dioxyde de carbone par les levures en absence d'oxygène."
+        "terme": "Éthanol",
+        "definition": "Alcool éthylique (C2H5OH) produit lors de la fermentation alcoolique."
       },
       {
-        "terme": "Fermentation lactique",
-        "definition": "Processus de transformation du glucose ou du lactose en acide lactique sous l'action de bactéries spécifiques."
+        "terme": "Acide lactique",
+        "definition": "Molécule organique acide produite lors de la fermentation lactique (lait caillé, muscle en sprint)."
       },
       {
-        "terme": "Glycolyse",
-        "definition": "Première étape commune à la respiration et à la fermentation, consistant à scinder une molécule de glucose dans le cytoplasme."
+        "terme": "Caséine",
+        "definition": "Protéine du lait qui coagule sous l’effet de l’acide lactique pour former le lait caillé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la fermentation ?",
+        "back": "Une dégradation incomplète du glucose en absence de dioxygène (anaérobie), libérant une faible quantité d’énergie."
       },
       {
-        "terme": "Rendement énergétique",
-        "definition": "Rapport entre l'énergie récupérée sous forme d'ATP et l'énergie totale contenue dans la mole de nutriment consommé."
+        "tag": "Alcoolique",
+        "front": "Écrivez le bilan de la fermentation alcoolique.",
+        "back": "Glucose (C6H12O6) → 2 Éthanol (C2H5OH) + 2 CO2 + Faible énergie (~140 kJ/mol)."
       },
       {
-        "terme": "Levure",
-        "definition": "Champignon unicellulaire eucaryote capable de vivre en anaérobiose et d'assurer la fermentation alcoolique."
+        "tag": "Lactique",
+        "front": "Quels sont les produits de la fermentation lactique ?",
+        "back": "2 molécules d’acide lactique + faible énergie (~120 kJ/mol), sans dégagement gazeux."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Pourquoi la respiration libère-t-elle 20 fois plus d’énergie que la fermentation ?",
+        "back": "La respiration dégrade totalement le glucose en CO2 et H2O, alors que la fermentation laisse un produit organique encore riche en énergie."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Citez deux applications courantes de la fermentation au Sénégal.",
+        "back": "La levée du pain (tapalapa, baguette) par fermentation alcoolique et la fabrication du lait caillé (sow / thiakry) par fermentation lactique."
+      },
+      {
+        "tag": "Muscle",
+        "front": "Quand le muscle humain utilise-t-il la fermentation lactique ?",
+        "back": "Lors d’un effort très intense et bref (sprint) quand l’apport en dioxygène devient insuffisant."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-    "resume_court": "Étude détaillée de la fermentation comme voie alternative de production d'énergie sans dioxygène, incluant les fermentations alcoolique et lactique ainsi qu'une comparaison rigoureuse avec la respiration cellulaire."
+    }
   },
   {
     "id": "3eme-svt-06-excretion-rein",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
     "numero_chapitre": 6,
     "titre_chapitre": "Le rôle du rein dans l’excrétion urinaire et la régulation du milieu intérieur",
+    "resume_court": "Anatomie de l’appareil urinaire et du néphron, comparaison plasma/urine, trois étapes de formation de l’urine (filtration glomérulaire, réabsorption tubulaire, sécrétion tubulaire), régulation hydrominérale (homéostasie) et prévention de l’insuffisance rénale au Sénégal.",
+    "accroche": "Chaque jour, nos deux reins filtrent environ 180 litres de plasma sanguin pour ne rejeter que 1,5 litre d’urine définitive. Comment ces organes de la taille d’un poing éliminent-ils les déchets toxiques sans gaspiller l’eau et les nutriments vitaux ?",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Annoter l'appareil urinaire et décrire le rôle du néphron dans la formation de l'urine.",
-      "Comparer la composition du plasma sanguin et de l'urine normale.",
-      "Expliquer comment le rein maintient constant le milieu intérieur par l'homéostasie."
+      "Annoter l’appareil urinaire et décrire l’organisation microscopique du néphron, unité fonctionnelle du rein.",
+      "Comparer la composition chimique du plasma sanguin et de l’urine normale pour en déduire le rôle épurateur du rein.",
+      "Expliquer les trois étapes de la formation de l’urine : filtration glomérulaire, réabsorption tubulaire et sécrétion tubulaire.",
+      "Montrer comment le rein assure la régulation du milieu intérieur (homéostasie) et identifier les comportements de prévention de l’insuffisance rénale."
     ],
     "prerequis": [
-      "Notions de base sur la circulation sanguine et la composition du sang.",
-      "Connaissance des déchets métaboliques issus de la nutrition cellulaire."
+      "Composition du sang (plasma, globules rouges, globules blancs, plaquettes) et circulation sanguine.",
+      "Production de déchets cellulaires (urée, acide urique, dioxyde de carbone) lors du fonctionnement des organes."
     ],
-    "sections": [
+    "introduction": [
+      "En consommant des nutriments et du dioxygène pour produire de l’énergie, toutes les cellules de notre corps fabriquent des **déchets métaboliques**, notamment des déchets azotés toxiques comme l’**urée**, l’**acide urique** et la **créatinine**. Si ces substances s’accumulaient dans le sang, elles provoqueraient une intoxication mortelle.",
+      "Les **reins**, organes principaux de l’appareil urinaire, assurent à la fois l’**excrétion urinaire** (épuration permanente du sang) et la **régulation du milieu intérieur** (maintien constant du volume d’eau et de la concentration en sels minéraux). Comprendre leur fonctionnement permet aussi de mieux prévenir l’insuffisance rénale, en forte progression au Sénégal."
+    ],
+    "problematique": "Comment la structure microscopique du rein (le néphron) permet-elle de fabriquer l’urine à partir du plasma sanguin tout en maintenant constante la composition du milieu intérieur ?",
+    "schemas": [
       {
-        "titre": "1. Appareil urinaire et structure du néphron",
-        "explication_complete": [
-          "L'appareil urinaire humain est l'ensemble des organes chargés d'éliminer les déchets azotés issus du métabolisme cellulaire tout en maintenant l'équilibre hydrominéral de l'organisme. Il est constitué de deux reins, organes épurateurs par excellence, de deux uretères qui acheminent l'urine vers la vessie, d'un réservoir musculaire qu'est la vessie, et d'un canal excréteur, l'urètre.",
-          "Le rein, organe brun-rouge en forme de haricot, présente à l'échelle microscopique une unité fonctionnelle et structurale fondamentale appelée le néphron. On dénombre environ un million de néphrons par rein. Chaque néphron est constitué d'une partie vasculaire et d'une partie tubulaire. La partie vasculaire commence par l'artériole afférente qui se ramifie en un peloton capillaire nommé le glomérule de Malpighi, lequel se prolonge par l'artériole efférente. La partie tubulaire débute par la capsule de Bowman, qui entoure le glomérule, et se poursuit par le tube contourné proximal, l'anse de Henle, le tube contourné distal, pour enfin aboutir à un tube collecteur ou canal de Bellini."
-        ],
-        "encadres": [
+        "id": "svt-3e-06-nephron",
+        "titre": "Structure du néphron et les 3 étapes de formation de l’urine",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure du néphron et formation de l'urine\">\n  <defs>\n    <marker id=\"arrNephBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1d4ed8\"/>\n    </marker>\n    <marker id=\"arrNephGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n    <marker id=\"arrNephRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n    <marker id=\"arrNephDark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Le néphron : unité fonctionnelle du rein et 3 étapes de formation de l’urine</text>\n\n  <!-- Fond schématique -->\n  <rect x=\"16\" y=\"38\" width=\"728\" height=\"242\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n\n  <!-- Artériole afférente -->\n  <path d=\"M36 112 L106 112\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linecap=\"round\"/>\n  <path d=\"M46 112 L88 112\" stroke=\"#ffffff\" stroke-width=\"1.8\" marker-end=\"url(#arrNephDark)\"/>\n\n  <!-- Capsule de Bowman -->\n  <path d=\"M126 78 C88 78 88 178 126 178 L194 178 C210 178 216 164 216 150 L216 146 L252 146\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2.5\"/>\n  <path d=\"M126 94 C104 94 104 162 126 162 L188 162\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Glomérule de Malpighi (peloton capillaire) -->\n  <path d=\"M106 112 C122 96 148 98 152 114 C156 130 124 134 128 148 C132 160 164 154 168 136 C172 118 144 108 164 104 C180 100 186 118 176 128 L176 218\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4.2\" stroke-linecap=\"round\"/>\n\n  <!-- Capillaire péritubulaire en bas -->\n  <path d=\"M176 218 L572 218 C590 218 600 206 600 190 L600 154\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <path d=\"M600 154 L600 250 L108 250\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <text x=\"72\" y=\"254\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"600\" fill=\"#1d4ed8\">Veine rénale</text>\n\n  <!-- Tube contourné proximal -->\n  <path d=\"M216 146 C236 146 244 102 268 102 C292 102 296 152 320 152 C340 152 346 114 366 114\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n  <path d=\"M216 146 C236 146 244 102 268 102 C292 102 296 152 320 152 C340 152 346 114 366 114\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n\n  <!-- Anse de Henle -->\n  <path d=\"M366 114 L388 114 L388 228 C388 242 424 242 424 228 L424 114 L446 114\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M366 114 L388 114 L388 228 C388 242 424 242 424 228 L424 114 L446 114\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"6.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n\n  <!-- Tube contourné distal -->\n  <path d=\"M446 114 C466 114 472 150 496 150 C520 150 526 106 550 106 C572 106 582 134 618 134\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"13\" stroke-linecap=\"round\"/>\n  <path d=\"M446 114 C466 114 472 150 496 150 C520 150 526 106 550 106 C572 106 582 134 618 134\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n\n  <!-- Tube collecteur -->\n  <path d=\"M626 74 L626 264\" stroke=\"#b45309\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <path d=\"M626 74 L626 264\" stroke=\"#fde68a\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <path d=\"M626 228 L626 258\" stroke=\"#92400e\" stroke-width=\"2\" marker-end=\"url(#arrNephDark)\"/>\n  <text x=\"684\" y=\"252\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">Urine définitive</text>\n  <text x=\"684\" y=\"266\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">(~1,5 L / 24 h)</text>\n\n  <!-- Flèches des 3 étapes -->\n  <!-- Étape A : Filtration -->\n  <path d=\"M148 138 L168 156\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" marker-end=\"url(#arrNephBlue)\"/>\n  <rect x=\"44\" y=\"188\" width=\"114\" height=\"36\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/>\n  <text x=\"101\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A. Filtration</text>\n  <text x=\"101\" y=\"216\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">eau, glucose, urée</text>\n\n  <!-- Étape B : Réabsorption -->\n  <path d=\"M294 156 L294 206\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrNephGreen)\"/>\n  <path d=\"M326 156 L326 206\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrNephGreen)\"/>\n  <rect x=\"228\" y=\"168\" width=\"140\" height=\"36\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n  <text x=\"298\" y=\"183\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">B. Réabsorption</text>\n  <text x=\"298\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">100 % glucose + 99 % eau</text>\n\n  <!-- Étape C : Sécrétion -->\n  <path d=\"M510 208 L510 162\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrNephRed)\"/>\n  <rect x=\"454\" y=\"168\" width=\"130\" height=\"36\" rx=\"6\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.2\"/>\n  <text x=\"519\" y=\"183\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">C. Sécrétion</text>\n  <text x=\"519\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">ions H+, déchets, ac. urique</text>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"54\" cy=\"86\" r=\"10\" fill=\"#dc2626\"/><text x=\"54\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"54\" y1=\"96\" x2=\"62\" y2=\"108\" stroke=\"#dc2626\" stroke-width=\"1\"/>\n  <text x=\"72\" y=\"70\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Artériole afférente</text>\n\n  <circle cx=\"148\" cy=\"60\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"148\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"148\" y1=\"70\" x2=\"148\" y2=\"100\" stroke=\"#1e3a5f\" stroke-width=\"1\"/>\n  <text x=\"164\" y=\"63\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Glomérule</text>\n\n  <circle cx=\"222\" cy=\"70\" r=\"10\" fill=\"#b45309\"/><text x=\"222\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"214\" y1=\"78\" x2=\"188\" y2=\"96\" stroke=\"#b45309\" stroke-width=\"1\"/>\n  <text x=\"238\" y=\"74\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Capsule de Bowman</text>\n\n  <circle cx=\"322\" cy=\"74\" r=\"10\" fill=\"#0f766e\"/><text x=\"322\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"322\" y1=\"84\" x2=\"302\" y2=\"106\" stroke=\"#0f766e\" stroke-width=\"1\"/>\n  <text x=\"338\" y=\"78\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Tube contourné proximal</text>\n\n  <circle cx=\"406\" cy=\"264\" r=\"10\" fill=\"#d97706\"/><text x=\"406\" y=\"268\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"406\" y1=\"254\" x2=\"406\" y2=\"240\" stroke=\"#d97706\" stroke-width=\"1\"/>\n  <text x=\"424\" y=\"268\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Anse de Henle</text>\n\n  <circle cx=\"678\" cy=\"96\" r=\"10\" fill=\"#92400e\"/><text x=\"678\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"668\" y1=\"96\" x2=\"636\" y2=\"96\" stroke=\"#92400e\" stroke-width=\"1\"/>\n  <text x=\"692\" y=\"99\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Tube</text>\n  <text x=\"692\" y=\"111\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">collecteur</text>\n\n  <circle cx=\"566\" cy=\"266\" r=\"10\" fill=\"#2563eb\"/><text x=\"566\" y=\"270\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"566\" y1=\"256\" x2=\"566\" y2=\"226\" stroke=\"#2563eb\" stroke-width=\"1\"/>\n  <text x=\"582\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Capillaires</text>\n\n  <!-- Bandeau bilan bas -->\n  <rect x=\"16\" y=\"292\" width=\"728\" height=\"36\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#c7d2fe\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#1e3a5f\">Bilan journalier : 180 L d’urine primitive filtrée − 178,5 L réabsorbés + sécrétion tubulaire = 1,5 L d’urine définitive</text>\n</svg>",
+        "legende": [
           {
-            "type": "REGLE",
-            "titre": "Définition du néphron",
-            "contenu": "Le néphron est l'unité anatomique et fonctionnelle du rein. C'est le lieu où s'effectue l'élaboration de l'urine à partir du sang."
+            "num": 1,
+            "label": "Artériole afférente (apporte le sang riche en déchets au glomérule)"
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente",
-            "contenu": "Ne pas confondre l'uretère (canal reliant le rein à la vessie) et l'urètre (canal reliant la vessie vers l'extérieur du corps)."
-          }
-        ],
-        "formules": [
-          "\\text{Débit de filtration glomérulaire (DFG)} \\approx 125\\text{ mL/min}"
-        ]
-      },
-      {
-        "titre": "2. Formation de l'urine et comparaison avec le plasma",
-        "explication_complete": [
-          "La formation de l'urine à partir du sang s'effectue en trois grandes étapes successives au sein du néphron : la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
-          "La filtration glomérulaire est un processus passif et non sélectif qui se déroule au niveau du glomérule de Malpighi. Sous l'effet de la pression artérielle sanguine, l'eau et les petites molécules dissoutes (glucose, acides aminés, sels minéraux, urée, créatinine) traversent la paroi des capillaires et de la capsule de Bowman pour former l'urine primitive. Les grosses molécules, telles que les protéines plasmatiques (albumine) et les cellules sanguines, sont retenues dans le sang.",
-          "La réabsorption tubulaire est un processus majoritairement actif et sélectif qui se déroule tout au long du tube rénal (tube contourné proximal et anse de Henle). L'organisme récupère la totalité du glucose et des acides aminés, ainsi qu'une grande partie de l'eau et des ions minéraux (\\text{Na}^+, \\text{Cl}^-) indispensables au fonctionnement cellulaire. Ces substances retournent dans les capillaires sanguins péritubulaires.",
-          "La sécrétion tubulaire complète le processus en éliminant directement du sang vers la lumière du tube rénal certains déchets en excès ou des substances toxiques (ions \\text{H}^+, \\text{K}^+, médicaments). Le liquide résiduel ainsi obtenu constitue l'urine définitive, stockée dans la vessie."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Comparaison du plasma et de l'urine",
-            "contenu": "Pour comparer le plasma et l'urine, on analyse la présence ou l'absence de certains solutés. Le plasma contient des protéines et du glucose. L'urine normale contient de l'urée et des sels minéraux, mais est totalement dépourvue de protéines et de glucose."
+            "num": 2,
+            "label": "Glomérule de Malpighi (peloton de capillaires où a lieu la filtration)"
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Interprétation d'une analyse biologique",
-            "contenu": "Un patient présente une glycosurie (présence de glucose dans l'urine). Cela traduit une défaillance de la réabsorption tubulaire, souvent liée à un diabète sucré où la glycémie dépasse le seuil de réabsorption rénale ($1,6\\text{ g/L}$)."
-          }
-        ],
-        "formules": [
-          "\\text{Urine définitive} = (\\text{Urine primitive}) - (\\text{Réabsorption}) + (\\text{Sécrétion})"
-        ]
-      },
-      {
-        "titre": "3. Régulation du milieu intérieur et homéostasie",
-        "explication_complete": [
-          "Le milieu intérieur regroupe le plasma sanguin et le liquide interstitiel qui baignent les cellules. Pour que les cellules de l'organisme fonctionnent de manière optimale, la composition physique et chimique de ce milieu doit demeurer remarquablement constante : c'est l'homéostasie.",
-          "Le rein joue un rôle prépondérant dans cette régulation en ajustant les volumes d'eau et les concentrations en ions éliminés en fonction des besoins de l'organisme. En cas de déshydratation (par forte chaleur à Dakar ou après un effort intense), le volume d'urine excrétée diminue et sa concentration augmente grâce à l'action de l'hormone antidiurétique (ADH) sécrétée par l'hypophyse. À l'inverse, en cas d'excès d'eau, l'urine devient abondante et diluée.",
-          "De même, le rein régule le pH sanguin en éliminant ou en réabsorbant sélectivement les ions hydromONIUM (\\text{H}^+) et les ions bicarbonate (\\text{HCO}_3^-)."
-        ],
-        "encadres": [
+            "num": 3,
+            "label": "Capsule de Bowman (recueille l’urine primitive)"
+          },
           {
-            "type": "REGLE",
-            "titre": "Principe de l'homéostasie",
-            "contenu": "L'homéostasie est la capacité de l'organisme à maintenir l'équilibre constant de son milieu intérieur malgré les variations du milieu extérieur."
+            "num": 4,
+            "label": "Tube contourné proximal (siège majeur de la réabsorption du glucose et de l’eau)"
+          },
+          {
+            "num": 5,
+            "label": "Anse de Henle (participe à la concentration de l’urine)"
+          },
+          {
+            "num": 6,
+            "label": "Tube collecteur (achemine l’urine définitive vers le bassinet puis l’uretère)"
+          },
+          {
+            "num": 7,
+            "label": "Réseau de capillaires péritubulaires (récupère les substances réabsorbées)"
           }
-        ],
-        "formules": [
-          "\\text{pH sanguin normal} \\approx 7{,}4"
         ]
       }
     ],
-    "exercices": [
+    "diagnostic_quiz": [
       {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Anatomie de l'appareil urinaire et du néphron",
-        "enonce": "1. Citer les quatre principaux organes qui constituent l'appareil urinaire humain.\n2. Définir le néphron et préciser ses deux composantes principales.\n3. Pourquoi qualifie-t-on le glomérule de filtre naturel ?",
-        "corrige_etapes": [
-          "1. L'appareil urinaire comprend : les deux reins, les deux uretères, la vessie et l'urètre.",
-          "2. Le néphron est l'unité fonctionnelle du rein. Il est composé d'une partie vasculaire (glomérule) et d'une partie tubulaire (capsule de Bowman et tube rénal).",
-          "3. Le glomérule est un filtre naturel car sa paroi perméable laisse passer l'eau et les petites molécules tout en retenant les cellules sanguines et les grosses protéines."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté d'un rein en coupe frontale mettant en évidence le cortex, la médulla, le pelvis rénal, l'artère rénale, la veine rénale et l'uretère."
-      },
-      {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Analyse comparative du plasma et de l'urine",
-        "enonce": "Le tableau ci-dessous indique la concentration de certains constituants dans le plasma sanguin et dans l'urine d'un individu sain (exprimée en g/L) :\n- Eau : Plasma = 900 g/L, Urine = 950 g/L\n- Protéines : Plasma = 70 g/L, Urine = 0 g/L\n- Glucose : Plasma = 1 g/L, Urine = 0 g/L\n- Urée : Plasma = 0,3 g/L, Urine = 20 g/L\n\n1. Comparer la concentration de l'urée dans le plasma et dans l'urine. Quelle conclusion en tirez-vous ?\n2. Expliquer l'absence de protéines et de glucose dans l'urine chez un individu sain.",
-        "corrige_etapes": [
-          "1. L'urée est beaucoup plus concentrée dans l'urine ($20\\text{ g/L}$) que dans le plasma ($0{,}3\\text{ g/L}$). Cela montre que le rein concentre les déchets azotés pour les éliminer.",
-          "2. Les protéines sont absentes de l'urine car elles sont trop grosses pour traverser la barrière de filtration glomérulaire. Le glucose est filtré mais totalement réabsorbé au niveau du tube contourné proximal chez un individu sain."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Mécanisme de formation de l'urine",
-        "enonce": "Au cours d'une expérience de physiologie rénale, on mesure le volume de liquide filtré par les glomérules chez un adulte au repos : il est d'environ $180\\text{ L}$ par 24 heures. Pourtant, le volume d'urine définitive excrétée par jour ne dépasse pas $1,5\\text{ L}$.\n1. Calculer le volume de liquide réabsorbé par les tubules rénaux en 24 heures.\n2. Nommer et décrire brièvement le phénomène biologique responsable de cette différence.",
-        "corrige_etapes": [
-          "1. Volume réabsorbé = Volume filtré - Volume éliminé = $180\\text{ L} - 1{,}5\\text{ L} = 178{,}5\\text{ L}$ par jour.",
-          "2. Ce phénomène est la réabsorption tubulaire. Elle permet à l'organisme de récupérer l'eau et les substances nutritives utiles pour éviter la déshydratation et la perte de nutriments essentiels."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Pathologie rénale et homéostasie au Sénégal",
-        "enonce": "Un habitant de Touba âgé de 55 ans se rend à l'hôpital pour des examens médicaux de routine. Les résultats biologiques révèlent la présence anormale de protéines (protéinurie) et de glucose (glycosurie) dans son urine, ainsi qu'une élévation de la créatinine sanguine.\n1. Indiquez la structure rénale dont le dysfonctionnement est probablement à l'origine de la protéinurie.\n2. Sachant que la glycémie à jeun de ce patient est de $2,2\\text{ g/L}$ (valeur normale entre $0,8$ et $1,1\\text{ g/L}$), expliquez l'apparition du glucose dans son urine.\n3. Quel est l'impact de ce dysfonctionnement sur l'homéostasie du milieu intérieur ?",
-        "corrige_etapes": [
-          "1. La protéinurie traduit une altération de la barrière de filtration glomérulaire au niveau de la capsule de Bowman et du glomérule.",
-          "2. La glycémie dépasse largement le seuil rénal de réabsorption ($1,6\\text{ g/L}$). Le tube contourné ne peut plus réabsorber tout le glucose filtré, le surplus se retrouve donc dans l'urine (glycosurie).",
-          "3. Ce dysfonctionnement perturbe l'homéostasie en entraînant la perte de nutriments essentiels, une altération de la composition ionique et un déséquilibre de la pression osmotique du milieu intérieur."
-        ],
-        "necessite_schema": false
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quel est le nom de l'unité fonctionnelle du rein ?",
+        "question": "Quel organe relie directement chaque rein à la vessie ?",
         "options": [
-          "Le neurone",
-          "Le néphron",
-          "L'alvéole",
-          "L'hématie"
+          "L’urètre",
+          "L’uretère",
+          "L’artère rénale",
+          "Le tube digestif"
         ],
         "correctIndex": 1,
-        "explanation": "Le néphron est l'unité structurale et fonctionnelle du rein qui produit l'urine."
+        "explanation": "Les deux uretères acheminent l’urine des reins vers la vessie ; l’urètre évacue ensuite l’urine de la vessie vers l’extérieur."
       },
       {
-        "question": "Où se produit principalement la filtration glomérulaire ?",
+        "question": "Parmi ces constituants, lequel est absent de l’urine normale d’une personne en bonne santé ?",
         "options": [
-          "Dans l'anse de Henle",
-          "Dans la vessie",
-          "Dans le glomérule de Malpighi",
-          "Dans le tube collecteur"
-        ],
-        "correctIndex": 2,
-        "explanation": "La filtration glomérulaire s'effectue au niveau du glomérule de Malpighi grâce à la pression artérielle."
-      },
-      {
-        "question": "Parmi ces substances, laquelle ne se trouve pas dans l'urine normale d'un individu sain ?",
-        "options": [
-          "L'urée",
-          "L'eau",
+          "L’eau",
+          "L’urée",
           "Le glucose",
           "Les sels minéraux"
         ],
         "correctIndex": 2,
-        "explanation": "Le glucose est totalement réabsorbé par le tube rénal chez un individu sain et ne doit pas figurer dans l'urine normale."
+        "explanation": "Le glucose est filtré au glomérule puis intégralement réabsorbé par le tube rénal : sa présence dans l’urine (glycosurie) est anormale."
       },
       {
-        "question": "Qu'appelle-t-on l'homéostasie ?",
+        "question": "Comment appelle-t-on l’unité microscopique fonctionnelle du rein qui fabrique l’urine ?",
         "options": [
-          "La destruction des globules rouges",
-          "Le maintien de la constance du milieu intérieur",
-          "L'élimination de la sueur par la peau",
-          "La fabrication des hormones pancréatiques"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'homéostasie désigne la stabilité du milieu intérieur indispensable au bon fonctionnement cellulaire."
-      },
-      {
-        "question": "Quel canal achemine l'urine du rein vers la vessie ?",
-        "options": [
-          "L'urètre",
-          "L'uretère",
-          "Le canal déférent",
-          "Le tube collecteur"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'uretère est le conduit musculaire reliant chaque rein à la vessie."
-      },
-      {
-        "question": "Quelle hormone régule la réabsorption de l'eau par le rein en cas de déshydratation ?",
-        "options": [
-          "L'insuline",
-          "L'adrénaline",
-          "L'hormone antidiurétique (ADH)",
-          "La thyroxine"
+          "Le neurone",
+          "L’alvéole",
+          "Le néphron",
+          "La villosité"
         ],
         "correctIndex": 2,
-        "explanation": "L'hormone antidiurétique favorise la réabsorption de l'eau au niveau des tubules rénaux pour concentrer l'urine."
+        "explanation": "Chaque rein contient environ un million de néphrons (ou tubes urinifères) qui assurent la filtration du sang et la formation de l’urine."
+      }
+    ],
+    "sections": [
+      {
+        "chiffre": "I",
+        "titre": "Organisation de l’appareil urinaire et du rein",
+        "chapeau": "L’appareil urinaire assure la formation, le stockage temporaire et l’évacuation de l’urine grâce à une architecture très richement vascularisée.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Les organes de l’appareil urinaire",
+            "paragraphes": [
+              "L’appareil urinaire humain comprend quatre ensembles d’organes : les **deux reins** (organes en forme de haricot situés dans la région lombaire, de part et d’autre de la colonne vertébrale), les **deux uretères** (fins conduits transportant l’urine en continu des reins vers la vessie), la **vessie** (poche musculaire élastique servant de réservoir) et l’**urètre** (canal évacuant l’urine vers l’extérieur lors de la miction).",
+              "Chaque rein reçoit du sang chargé de déchets par l’**artère rénale** (issue de l’aorte) et renvoie du sang épuré par la **veine rénale** (vers la veine cave inférieure). Environ un quart du sang pompé par le cœur à chaque minute traverse les reins."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Structure interne du rein et du néphron",
+            "paragraphes": [
+              "En coupe longitudinale, un rein montre trois zones principales : une zone externe granuleuse appelée **cortex rénal**, une zone interne striée formant des pyramides appelée **médulla** (ou zone médullaire), et une cavité en entonnoir, le **bassinet**, qui collecte l’urine vers l’uretère.",
+              "À l’échelle microscopique, chaque rein renferme environ **1 million de néphrons** (ou tubes urinifères). Chaque néphron associe une partie vasculaire (l’artériole afférente ramifiée en un peloton capillaire nommé **glomérule de Malpighi**) et une partie tubulaire débutant par la **capsule de Bowman**, suivie du **tube contourné proximal**, de l’**anse de Henle**, du **tube contourné distal** et du **tube collecteur**."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "NÉPHRON (TUBE URINIFÈRE)",
+            "contenu": "Unité anatomique et fonctionnelle microscopique du rein constituée d’un glomérule, d’une capsule de Bowman et d’un tube rénal entouré de capillaires, qui élabore l’urine à partir du plasma sanguin."
+          },
+          {
+            "type": "attention",
+            "titre": "NE PAS CONFONDRE URETÈRE ET URÈTRE",
+            "contenu": "Au BFEM, la confusion entre uretère et urètre coûte souvent des points : il y a deux uretères (du rein vers la vessie) et un seul urètre (de la vessie vers l’extérieur)."
+          }
+        ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Comparaison plasma/urine et mécanismes de formation de l’urine",
+        "chapeau": "L’analyse comparée du plasma sanguin et de l’urine révèle que le rein agit à la fois comme un filtre sélectif, un organe de récupération et un éliminateur actif de déchets.",
+        "schema_ids": [
+          "svt-3e-06-nephron"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Ce que révèle la comparaison du plasma et de l’urine normale",
+            "paragraphes": [
+              "Chez un individu sain, le **plasma sanguin** contient environ $900\\text{ g/L}$ d’eau, $70\\text{ g/L}$ de **protéines**, $1\\text{ g/L}$ de **glucose**, $7\\text{ g/L}$ de sels minéraux et seulement $0{,}3\\text{ g/L}$ d’**urée**. L’**urine normale**, en revanche, ne contient **ni protéines ni glucose**, mais renferme beaucoup d’eau ($950\\text{ g/L}$), des sels minéraux ($10\\text{ à }15\\text{ g/L}$), de l’urée très concentrée ($20\\text{ à }25\\text{ g/L}$), de l’acide urique et de la créatinine.",
+              "Cette comparaison prouve que le rein joue un **rôle de barrière** vis-à-vis des grosses molécules (protéines), un **rôle de récupération** vis-à-vis des nutriments utiles (glucose) et un **rôle de concentration et d’élimination** des déchets azotés (urée, acide urique), ainsi qu’un rôle de synthèse locale pour l’ammoniaque."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Les trois étapes de la formation de l’urine dans le néphron",
+            "paragraphes": [
+              "1. **La filtration glomérulaire** : sous l’effet de la pression sanguine dans le glomérule de Malpighi, l’eau et les petites molécules dissoutes (glucose, sels minéraux, urée, acide urique) traversent la paroi capillaire vers la capsule de Bowman. Les grosses molécules (protéines) et les cellules sanguines sont retenues. On obtient environ **$180\\text{ L}$ par jour d’urine primitive** (filtrat glomérulaire).",
+              "2. **La réabsorption tubulaire** : le long du tube rénal, la quasi-totalité de l’eau (environ $99\\,\\%$), **$100\\,\\%$ du glucose** et une partie variable des sels minéraux retournent dans les capillaires péritubulaires. Ce mécanisme empêche la déshydratation et la perte de nutriments.",
+              "3. **La sécrétion tubulaire** : les cellules du tube rénal prélèvent directement dans le sang certains déchets en excès (ions $\\text{H}^+$, acide urique, résidus de médicaments) et synthétisent de l’ammoniaque pour les rejeter dans la lumière du tube. Le liquide final constitue l’**urine définitive** (environ **$1{,}5\\text{ L}$ par jour**)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "BILAN DES 3 ÉTAPES DE FORMATION DE L’URINE",
+            "contenu": "Urine définitive = Urine primitive (filtration glomérulaire) − Substances récupérées (réabsorption tubulaire) + Déchets ajoutés (sécrétion tubulaire). La présence de glucose (glycosurie) signale souvent un diabète ; la présence de protéines (protéinurie) traduit une lésion des glomérules."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Régulation du milieu intérieur et santé rénale au Sénégal",
+        "chapeau": "Au-delà de l’élimination des déchets, le rein ajuste en permanence la composition du sang pour garantir la survie des cellules.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Maintien de la constance du milieu intérieur (homéostasie)",
+            "paragraphes": [
+              "Le **milieu intérieur** désigne l’ensemble des liquides qui baignent nos cellules (plasma sanguin et lymphe). Sa teneur en eau, en sels minéraux (sodium, potassium) et son acidité ($\\text{pH} \\approx 7{,}4$) doivent rester stables : c’est l’**homéostasie**.",
+              "Le rein adapte la concentration et le volume de l’urine aux apports et aux pertes de l’organisme. En saison chaude à Matam, Kaolack ou Dakar, lorsqu’on transpire abondamment sans boire suffisamment, le cerveau libère l’**hormone antidiurétique (ADH)** : les reins réabsorbent davantage d’eau et produisent une urine peu abondante et jaune foncé. À l’inverse, après une forte consommation d’eau, l’urine devient abondante et très claire."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Insuffisance rénale et gestes de prévention",
+            "paragraphes": [
+              "Lorsque les néphrons sont progressivement détruits, le rein ne parvient plus à épurer le sang : c’est l’**insuffisance rénale chronique**. Les déchets (urée, créatinine) s’accumulent dans le sang et nécessitent un traitement lourd et coûteux : l’**hémodialyse** (rein artificiel) ou une greffe rénale.",
+              "Au Sénégal, les deux premières causes d’insuffisance rénale sont l’**hypertension artérielle** et le **diabète** mal contrôlés, aggravés par une consommation excessive de sel (bouillons culinaires en excès), l’**automédication** (anti-inflammatoires pris sans ordonnance, décoctions de plantes non contrôlées néphrotoxiques) et les produits dépigmentants contenant du mercure. Boire suffisamment d’eau potable ($1{,}5\\text{ à }2\\text{ L/jour}$), limiter le sel et faire contrôler sa tension et sa glycémie protègent efficacement les reins."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "PRÉVENTION DE L’INSUFFISANCE RÉNALE AU SÉNÉGAL",
+            "contenu": "L’insuffisance rénale évolue longtemps sans douleur. Quatre réflexes protègent les néphrons : boire de l’eau potable régulièrement (surtout par forte chaleur), réduire le sel et les bouillons industriels, éviter l’automédication et les produits éclaircissants toxiques, et dépister précocement le diabète et l’hypertension."
+          }
+        ]
+      }
+    ],
+    "conclusion": "Grâce à ses deux millions de néphrons, le rein assure deux missions vitales indissociables : l’excrétion urinaire des déchets toxiques issus du métabolisme cellulaire et la régulation précise de l’eau et des sels minéraux du milieu intérieur. Protéger ses reins par une bonne hydratation et une hygiène de vie saine est essentiel pour éviter l’insuffisance rénale.",
+    "vocabulaire": [
+      {
+        "mot": "Excrétion urinaire",
+        "sens": "Élimination hors de l’organisme des déchets métaboliques dissous dans l’urine."
+      },
+      {
+        "mot": "Néphron",
+        "sens": "Unité structurale et fonctionnelle microscopique du rein qui fabrique l’urine."
+      },
+      {
+        "mot": "Filtration glomérulaire",
+        "sens": "Passage passif de l’eau et des petites molécules du sang vers la capsule de Bowman."
+      },
+      {
+        "mot": "Réabsorption tubulaire",
+        "sens": "Retour dans le sang de l’eau, du glucose et des sels minéraux utiles depuis le tube rénal."
+      },
+      {
+        "mot": "Sécrétion tubulaire",
+        "sens": "Rejet actif de certains déchets et ions en excès du sang vers la lumière du tube rénal."
+      },
+      {
+        "mot": "Homéostasie",
+        "sens": "Maintien constant des caractéristiques physiques et chimiques du milieu intérieur."
+      },
+      {
+        "mot": "Glycosurie",
+        "sens": "Présence anormale de glucose dans l’urine, souvent révélatrice d’un diabète sucré."
+      },
+      {
+        "mot": "Protéinurie",
+        "sens": "Présence anormale de protéines dans l’urine, signe d’une altération de la filtration glomérulaire."
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "niveau": "Application",
+        "titre": "Anatomie de l’appareil urinaire et du néphron",
+        "enonce": "1. Citez dans l’ordre les organes traversés par l’urine depuis sa formation jusqu’à son rejet à l’extérieur.\n2. Nommez les deux grandes parties qui constituent un néphron.\n3. Quelle différence de rôle existe-t-il entre l’artère rénale et la veine rénale ?",
+        "corrige": "1. Ordre du trajet de l’urine : **Reins** (néphrons puis bassinet) → **Uretères** → **Vessie** → **Urètre**.\n2. Un néphron comprend une **partie vasculaire** (artériole afférente, glomérule de Malpighi, capillaires péritubulaires) et une **partie tubulaire** (capsule de Bowman, tube contourné proximal, anse de Henle, tube contourné distal, tube collecteur).\n3. L’**artère rénale** apporte au rein du sang riche en déchets (urée, créatinine), tandis que la **veine rénale** ramène dans la circulation générale du sang épuré.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 2,
+        "niveau": "Application",
+        "titre": "Identifier les 3 étapes de formation de l’urine",
+        "enonce": "Associez chaque phénomène ci-dessous à l’étape correspondante de la formation de l’urine (filtration glomérulaire, réabsorption tubulaire, sécrétion tubulaire) et précisez sa localisation dans le néphron :\n(a) Retour de $100\\,\\%$ du glucose vers les capillaires sanguins.\n(b) Passage de l’eau et de l’urée du sang vers la capsule de Bowman tout en retenant les protéines.\n(c) Rejet direct d’ions $\\text{H}^+$ et de résidus médicamenteux dans le tube rénal.",
+        "corrige": "- **(a) Réabsorption tubulaire**, localisée le long du **tube contourné proximal** (et de l’anse de Henle pour l’eau).\n- **(b) Filtration glomérulaire**, localisée au niveau du **glomérule de Malpighi** et de la **capsule de Bowman**.\n- **(c) Sécrétion tubulaire**, localisée au niveau du **tube contourné** (surtout distal).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "niveau": "Approfondissement",
+        "titre": "Calcul du volume réabsorbé par les reins",
+        "enonce": "Chez un adulte en bonne santé, les glomérules filtrent environ $180\\text{ L}$ de plasma en 24 heures. Le volume d’urine définitive éliminé sur la même durée est de $1{,}5\\text{ L}$.\n1. Calculez le volume d’eau réabsorbé par les tubules rénaux en 24 heures.\n2. Calculez le pourcentage d’eau réabsorbée par rapport au volume filtré.\n3. Expliquez ce qui arriverait à un individu si la réabsorption tubulaire s’arrêtait brutalement.",
+        "corrige": "1. Volume réabsorbé : $180\\text{ L} - 1{,}5\\text{ L} = \\mathbf{178{,}5\\text{ L}}$ en 24 heures.\n2. Pourcentage réabsorbé : $\\frac{178{,}5}{180} \\times 100 \\approx \\mathbf{99{,}17\\,\\%}$.\n3. Sans réabsorption tubulaire, l’organisme perdrait en quelques minutes plusieurs litres d’eau, de glucose et de sels minéraux, entraînant une **déshydratation mortelle** rapide.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "niveau": "Approfondissement",
+        "titre": "Adaptation du rein à la chaleur et à l’hydratation",
+        "enonce": "Deux élèves de 3ème de Saint-Louis réalisent un match de football en plein après-midi. Moussa boit régulièrement de l’eau avant et après le match ; Fatou oublie sa gourde et ne boit rien pendant 4 heures.\n1. Comparez l’aspect et le volume probables des urines de Moussa et de Fatou le soir.\n2. Expliquez le mécanisme physiologique qui permet au rein de Fatou de limiter sa perte d’eau.",
+        "corrige": "1. Les urines de **Moussa** (bien hydraté) seront **abondantes et claires** (diluées). Celles de **Fatou** (déshydratée par la transpiration) seront **peu abondantes et jaune foncé** (concentrées).\n2. Chez Fatou, la baisse de la teneur en eau du sang stimule la sécrétion d’**hormone antidiurétique (ADH)**, qui augmente la **réabsorption d’eau** au niveau des tubes rénaux pour économiser l’eau et maintenir l’homéostasie.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Comparaison plasma, urine primitive et urine définitive",
+        "enonce": "Le tableau suivant donne la concentration (en $\\text{g/L}$) de quatre substances chez un sujet sain :\n- Protéines : Plasma = $70$ ; Urine primitive = $0$ ; Urine définitive = $0$\n- Glucose : Plasma = $1{,}0$ ; Urine primitive = $1{,}0$ ; Urine définitive = $0$\n- Urée : Plasma = $0{,}3$ ; Urine primitive = $0{,}3$ ; Urine définitive = $20$\n- Acide urique : Plasma = $0{,}03$ ; Urine primitive = $0{,}03$ ; Urine définitive = $0{,}6$\n\n1. Comparez la composition du plasma et de l’urine primitive. Quel rôle du glomérule cela met-il en évidence ?\n2. Comparez la concentration en glucose dans l’urine primitive et dans l’urine définitive. Quel phénomène explique cette différence ?\n3. Comment évolue la concentration en urée entre l’urine primitive et l’urine définitive ? Expliquez pourquoi.",
+        "corrige": "1. L’urine primitive a la même composition que le plasma pour le glucose, l’urée et l’acide urique, mais ne contient **aucune protéine**. Cela prouve que le glomérule joue un rôle de **filtre sélectif** qui retient les grosses molécules (protéines).\n2. Le glucose passe de $1{,}0\\text{ g/L}$ dans l’urine primitive à **$0\\text{ g/L}$** dans l’urine définitive : il subit une **réabsorption tubulaire totale** ($100\\,\\%$) le long du tube contourné proximal.\n3. La concentration en urée passe de $0{,}3\\text{ g/L}$ à **$20\\text{ g/L}$** (elle est multipliée par environ 66). Cela s’explique par la réabsorption massive de l’eau ($99\\,\\%$) alors que l’urée reste dans le tube, ce qui la concentre fortement.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Interprétation d’analyses urinaires et prévention",
+        "enonce": "Lors d’une campagne de dépistage gratuit à l’hôpital régional de Thiès, on réalise des analyses urinaires chez deux patients :\n- Patient A : glycémie à jeun = $2{,}4\\text{ g/L}$ (normale $\\le 1{,}1\\text{ g/L}$), présence de glucose dans l’urine, absence de protéines.\n- Patient B : glycémie normale ($0{,}95\\text{ g/L}$), absence de glucose dans l’urine, présence importante de protéines dans l’urine et hypertension artérielle ancienne.\n\n1. Nommez l’anomalie urinaire présentée par le patient A et expliquez son origine.\n2. Nommez l’anomalie présentée par le patient B et indiquez quelle structure du néphron est probablement altérée.\n3. Proposez trois mesures concrètes de prévention contre l’insuffisance rénale.",
+        "corrige": "1. Le patient A présente une **glycosurie** (présence de glucose dans l’urine). Sa glycémie ($2{,}4\\text{ g/L}$) dépasse le seuil maximal de réabsorption rénale ($\\approx 1{,}6\\text{ à }1{,}8\\text{ g/L}$) : le tube rénal ne peut plus réabsorber tout le glucose filtré, signe probable d’un **diabète sucré**.\n2. Le patient B présente une **protéinurie** (albumine dans l’urine). Elle traduit une lésion de la **barrière de filtration glomérulaire** (glomérule de Malpighi / capsule de Bowman), souvent fragilisée par une hypertension artérielle non traitée.\n3. Trois mesures de prévention : (a) boire $1{,}5\\text{ à }2\\text{ L}$ d’eau potable par jour ; (b) réduire sa consommation de sel et surveiller régulièrement sa tension artérielle et sa glycémie ; (c) éviter l’automédication (anti-inflammatoires, plantes toxiques) et les produits dépigmentants.",
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est l’unité anatomique et fonctionnelle du rein ?",
+        "options": [
+          "Le neurone",
+          "Le néphron",
+          "L’alvéole",
+          "L’axone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque rein contient environ un million de néphrons qui élaborent l’urine."
+      },
+      {
+        "question": "Quel vaisseau apporte au rein le sang chargé de déchets azotés ?",
+        "options": [
+          "La veine rénale",
+          "L’artère rénale",
+          "L’uretère",
+          "La veine cave"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’artère rénale amène le sang à épurer vers les reins."
+      },
+      {
+        "question": "Où se déroule la filtration glomérulaire ?",
+        "options": [
+          "Dans la vessie",
+          "Dans l’urètre",
+          "Entre le glomérule de Malpighi et la capsule de Bowman",
+          "Dans le tube collecteur"
+        ],
+        "correctIndex": 2,
+        "explanation": "La pression sanguine filtre le plasma à travers la paroi du glomérule vers la capsule de Bowman."
+      },
+      {
+        "question": "Pourquoi les protéines plasmatiques sont-elles absentes de l’urine normale ?",
+        "options": [
+          "Elles sont détruites dans la vessie",
+          "Elles sont trop grosses pour traverser le filtre glomérulaire",
+          "Elles sont transformées en urée dans l’uretère",
+          "Le sang ne contient pas de protéines"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le filtre glomérulaire retient les grosses molécules comme les protéines et les cellules sanguines."
+      },
+      {
+        "question": "Quel est le devenir du glucose filtré dans l’urine primitive chez un sujet sain ?",
+        "options": [
+          "Il est entièrement éliminé dans l’urine définitive",
+          "Il est totalement réabsorbé (100 %) par le tube rénal",
+          "Il est transformé en protéines",
+          "Il reste bloqué dans le glomérule"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le tube contourné proximal réabsorbe 100 % du glucose vers le sang tant que la glycémie reste normale."
+      },
+      {
+        "question": "Quel volume approximatif d’urine primitive est filtré chaque jour par nos deux reins ?",
+        "options": [
+          "1,5 litre",
+          "15 litres",
+          "180 litres",
+          "500 litres"
+        ],
+        "correctIndex": 2,
+        "explanation": "Environ 180 L d’urine primitive sont filtrés par 24 h, mais 99 % sont réabsorbés."
+      },
+      {
+        "question": "Quel est le principal déchet azoté éliminé dans l’urine humaine ?",
+        "options": [
+          "Le glucose",
+          "L’urée",
+          "L’albumine",
+          "L’amidon"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’urée, issue de la dégradation des protéines, est fortement concentrée dans l’urine (~20 g/L)."
+      },
+      {
+        "question": "Que désigne le terme « glycosurie » ?",
+        "options": [
+          "La présence de sang dans l’urine",
+          "La présence anormale de glucose dans l’urine",
+          "L’absence totale d’urine",
+          "La présence d’urée dans le plasma"
+        ],
+        "correctIndex": 1,
+        "explanation": "La glycosurie correspond à la présence de glucose dans l’urine, souvent associée au diabète."
+      },
+      {
+        "question": "Que révèle une protéinurie persistante lors d’une analyse médicale ?",
+        "options": [
+          "Une excellente hydratation",
+          "Une atteinte probable de la barrière de filtration glomérulaire",
+          "Un manque de sucre",
+          "Une simple fatigue musculaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les protéines ne doivent pas passer le glomérule : leur présence dans l’urine signale une lésion glomérulaire."
+      },
+      {
+        "question": "Que signifie le terme « homéostasie » ?",
+        "options": [
+          "La coagulation du sang",
+          "Le maintien de la constance du milieu intérieur",
+          "La digestion des glucides",
+          "La production de globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’homéostasie est la capacité de l’organisme à garder stable la composition de son milieu intérieur."
+      },
+      {
+        "question": "En cas de forte chaleur et de déshydratation, comment évolue l’urine ?",
+        "options": [
+          "Elle devient abondante et incolore",
+          "Elle devient peu abondante et concentrée (jaune foncé)",
+          "Elle contient soudain du glucose",
+          "Elle ne contient plus d’urée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sous l’action de l’ADH, le rein réabsorbe davantage d’eau pour économiser les réserves hydriques."
+      },
+      {
+        "question": "Parmi ces facteurs, lequel protège les reins contre l’insuffisance rénale ?",
+        "options": [
+          "L’automédication par anti-inflammatoires",
+          "Une consommation très élevée de sel",
+          "Une hydratation régulière à l’eau potable et le contrôle de la tension artérielle",
+          "L’utilisation de produits dépigmentants"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bien s’hydrater, limiter le sel et contrôler la tension et la glycémie préservent les néphrons."
       }
     ],
     "fiche_memo": [
-      "Le rein assure deux fonctions majeures : l'excrétion des déchets azotés et la régulation de l'homéostasie.",
-      "L'unité fonctionnelle du rein est le néphron, constitué du glomérule et du tubule rénal.",
-      "La formation de l'urine comporte trois étapes : la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
-      "L'urine normale contient de l'eau, de l'urée, de l'acide urique et des sels minéraux, mais pas de protéines ni de glucose.",
-      "L'homéostasie correspond au maintien de l'équilibre hydrominéral et acido-basique du milieu intérieur.",
-      "Une anomalie de la filtration se manifeste par une protéinurie, tandis qu'un dépassement du seuil de réabsorption provoque une glycosurie."
+      "Appareil urinaire : 2 reins (fabrication) → 2 uretères (transport) → vessie (stockage) → urètre (évacuation).",
+      "Le néphron (~1 million/rein) = glomérule de Malpighi + capsule de Bowman + tube rénal + capillaires.",
+      "Plasma vs Urine normale : pas de protéines ni de glucose dans l’urine ; urée très concentrée ($20\\text{ g/L}$ vs $0{,}3\\text{ g/L}$).",
+      "3 étapes : (1) Filtration glomérulaire ($180\\text{ L/j}$ d’urine primitive), (2) Réabsorption tubulaire ($100\\,\\%$ glucose, $99\\,\\%$ eau), (3) Sécrétion tubulaire → $1{,}5\\text{ L/j}$ d’urine définitive.",
+      "Homéostasie : le rein régule le volume d’eau (grâce à l’ADH), les sels minéraux et le pH sanguin ($\\approx 7{,}4$).",
+      "Prévention au Sénégal : boire assez d’eau, limiter le sel, surveiller tension et diabète, éviter l’automédication."
     ],
     "lexique": [
       {
-        "terme": "Néphron",
-        "definition": "Unité anatomique et fonctionnelle du rein composée d'un glomérule vasculaire et d'un tubule rénal."
+        "terme": "Uretère",
+        "definition": "Canal musculaire reliant un rein à la vessie pour acheminer l’urine."
       },
       {
         "terme": "Glomérule",
-        "definition": "Peloton de capillaires sanguins situé au début du néphron où se réalise la filtration du plasma."
+        "definition": "Peloton de capillaires sanguins logé dans la capsule de Bowman où s’opère la filtration."
       },
       {
-        "terme": "Homéostasie",
-        "definition": "Capacité de l'organisme à maintenir la constance des paramètres physico-chimiques du milieu intérieur."
+        "terme": "Urine primitive",
+        "definition": "Filtrat glomérulaire contenant eau, glucose, sels minéraux et déchets, mais sans protéines."
       },
       {
-        "terme": "Glycosurie",
-        "definition": "Présence anormale de glucose dans l'urine, traduisant souvent un diabète."
+        "terme": "ADH",
+        "definition": "Hormone antidiurétique qui stimule la réabsorption d’eau par les reins en cas de déshydratation."
       },
       {
-        "terme": "Protéinurie",
-        "definition": "Présence anormale de protéines dans l'urine, révélant une altération de la barrière de filtration rénale."
+        "terme": "Hémodialyse",
+        "definition": "Technique médicale d’épuration artificielle du sang chez les patients en insuffisance rénale sévère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Anatomie",
+        "front": "Quelle est la différence entre l’uretère et l’urètre ?",
+        "back": "Les deux uretères relient les reins à la vessie ; l’urètre (unique) évacue l’urine de la vessie vers l’extérieur."
       },
       {
-        "terme": "Urée",
-        "definition": "Principal déchet azoté issu du métabolisme des protéines, éliminé par l'urine."
+        "tag": "Néphron",
+        "front": "Quelles sont les 3 étapes de formation de l’urine ?",
+        "back": "1) Filtration glomérulaire, 2) Réabsorption tubulaire, 3) Sécrétion tubulaire."
+      },
+      {
+        "tag": "Analyse",
+        "front": "Pourquoi n’y a-t-il ni protéines ni glucose dans l’urine normale ?",
+        "back": "Les protéines sont trop grosses pour être filtrées ; le glucose est filtré mais réabsorbé à 100 % par le tube rénal."
+      },
+      {
+        "tag": "Chiffres clés",
+        "front": "Volume d’urine primitive filtrée vs volume d’urine définitive par jour ?",
+        "back": "Environ 180 L d’urine primitive filtrée pour seulement 1,5 L d’urine définitive (99 % d’eau réabsorbée)."
+      },
+      {
+        "tag": "Homéostasie",
+        "front": "Comment le rein réagit-il lors d’une déshydratation ?",
+        "back": "Sous l’effet de l’ADH, il réabsorbe davantage d’eau et produit une urine peu abondante et concentrée."
+      },
+      {
+        "tag": "Pathologie",
+        "front": "Que signifient glycosurie et protéinurie ?",
+        "back": "Glycosurie = glucose dans l’urine (souvent diabète) ; Protéinurie = protéines dans l’urine (lésion glomérulaire)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 2 : Thème II — Fonctions de nutrition",
-    "resume_court": "Ce chapitre détaille l'anatomie de l'appareil urinaire et le rôle fondamental du néphron dans l'élaboration de l'urine par filtration, réabsorption et sécrétion, tout en expliquant la régulation homéostatique du milieu intérieur."
+    }
   },
   {
     "id": "3eme-svt-07-reponse-immunitaire",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
     "numero_chapitre": 7,
     "titre_chapitre": "L’immunité et la réponse immunitaire",
+    "resume_court": "Barrières naturelles, notions de soi et de non-soi (antigène), réaction inflammatoire et les 4 étapes de la phagocytose (immunité non spécifique), puis distinction avec la réponse immunitaire spécifique (anticorps, lymphocytes T, mémoire immunitaire).",
+    "accroche": "Une simple égratignure sur un terrain de sport laisse entrer des milliers de bactéries sous la peau : la plaie rougit, gonfle et chauffe, puis guérit souvent en quelques jours. Quelle armée invisible défend notre organisme à chaque instant ?",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Décrire les barrières naturelles de l'organisme et la réaction inflammatoire.",
-      "Expliquer les différentes étapes de la phagocytose.",
-      "Distinguer la réponse immunitaire humorale et la réponse immunitaire cellulaire.",
-      "Comprendre le rôle de la spécificité antigène-anticorps et de la mémoire immunitaire."
+      "Identifier les barrières naturelles de l’organisme et distinguer les notions de « soi » et de « non-soi » (antigène).",
+      "Décrire la réaction inflammatoire locale et les quatre étapes chronologiques de la phagocytose.",
+      "Distinguer l’immunité non spécifique (rapide, générale) de l’immunité spécifique (lente au premier contact, ciblée, avec mémoire).",
+      "Expliquer le rôle des anticorps (immunité humorale) et des lymphocytes T destructeurs (immunité cellulaire) dans l’élimination des microbes."
     ],
     "prerequis": [
-      "Notions de cellules et de tissus biologiques",
-      "Système circulatoire et circulation sanguine",
-      "Agents pathogènes (bactéries et virus)"
+      "Existence des micro-organismes (bactéries, virus, champignons, protozoaires) dans notre environnement.",
+      "Composition cellulaire du sang : globules rouges (hématies) et globules blancs (leucocytes)."
+    ],
+    "introduction": [
+      "Notre environnement fourmille de **micro-organismes** (bactéries, virus, parasites comme *Plasmodium* responsable du paludisme). Si certains sont utiles (flore intestinale), d’autres sont **pathogènes** : leur entrée dans l’organisme constitue la **contamination**, suivie de leur multiplication appelée **infection**.",
+      "Pour préserver son intégrité, le corps humain dispose d’un ensemble de défenses appelé **immunité**. Celle-ci repose sur la capacité à reconnaître ce qui lui appartient (le **soi**) et à éliminer tout élément étranger (le **non-soi** ou **antigène**) grâce à deux lignes de défense complémentaires : la réponse **non spécifique** et la réponse **spécifique**."
+    ],
+    "problematique": "Comment l’organisme reconnaît-il un agent étranger et par quels mécanismes successifs (non spécifiques puis spécifiques) parvient-il à le neutraliser et à l’éliminer ?",
+    "schemas": [
+      {
+        "id": "svt-3e-07-phagocytose-immunite",
+        "titre": "Les 4 étapes de la phagocytose et les deux types de réponses immunitaires",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 étapes de la phagocytose et distinction immunité non spécifique et spécifique\">\n  <defs>\n    <marker id=\"arrPhag\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">La phagocytose (4 étapes) et les deux volets de la réponse immunitaire</text>\n\n  <!-- Étape 1 : Adhésion -->\n  <rect x=\"16\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"38\" cy=\"56\" r=\"11\" fill=\"#1d4ed8\"/><text x=\"38\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"108\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a5f\">Adhésion</text>\n  <!-- Phagocyte -->\n  <path d=\"M44 136 C36 106 66 88 94 94 C118 98 128 118 122 142 C116 164 84 172 60 162 C48 156 46 146 44 136 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"76\" cy=\"132\" rx=\"16\" ry=\"12\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Bactérie -->\n  <rect x=\"128\" y=\"122\" width=\"28\" height=\"14\" rx=\"7\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.2\"/>\n  <text x=\"100\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Le phagocyte se colle</text>\n  <text x=\"100\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">au microbe (bactérie)</text>\n\n  <path d=\"M187 122 L201 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 2 : Ingestion -->\n  <rect x=\"204\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"226\" cy=\"56\" r=\"11\" fill=\"#0f766e\"/><text x=\"226\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"296\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Ingestion</text>\n  <!-- Phagocyte avec pseudopodes -->\n  <path d=\"M232 134 C228 104 260 88 292 94 C312 98 334 100 344 112 C332 118 312 114 306 128 C312 142 332 140 344 146 C332 162 296 168 264 162 C242 158 234 148 232 134 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"268\" cy=\"130\" rx=\"15\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <rect x=\"314\" y=\"121\" width=\"26\" height=\"14\" rx=\"7\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"1.2\"/>\n  <text x=\"288\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Des pseudopodes englobent</text>\n  <text x=\"288\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">le microbe dans une vésicule</text>\n\n  <path d=\"M375 122 L389 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 3 : Digestion -->\n  <rect x=\"392\" y=\"36\" width=\"168\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"414\" cy=\"56\" r=\"11\" fill=\"#d97706\"/><text x=\"414\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"484\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Digestion</text>\n  <path d=\"M420 132 C416 102 454 88 486 94 C518 100 532 122 524 146 C514 166 474 170 444 160 C426 154 422 144 420 132 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"452\" cy=\"128\" rx=\"14\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Phagosome + débris + enzymes -->\n  <circle cx=\"496\" cy=\"132\" r=\"18\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"490\" cy=\"128\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"500\" cy=\"136\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"502\" cy=\"126\" r=\"2.5\" fill=\"#dc2626\"/>\n  <circle cx=\"489\" cy=\"138\" r=\"2.5\" fill=\"#d97706\"/>\n  <text x=\"476\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Les enzymes digestives</text>\n  <text x=\"476\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">détruisent le microbe</text>\n\n  <path d=\"M563 122 L577 122\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrPhag)\"/>\n\n  <!-- Étape 4 : Rejet des déchets -->\n  <rect x=\"580\" y=\"36\" width=\"164\" height=\"172\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <circle cx=\"602\" cy=\"56\" r=\"11\" fill=\"#7c3aed\"/><text x=\"602\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"670\" y=\"60\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#6d28d9\">Rejet (exocytose)</text>\n  <path d=\"M604 132 C600 104 634 88 666 94 C692 98 704 114 700 124 L688 128 L700 136 C702 152 678 168 646 162 C618 158 606 146 604 132 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <ellipse cx=\"638\" cy=\"128\" rx=\"14\" ry=\"11\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.2\"/>\n  <!-- Débris rejetés -->\n  <circle cx=\"712\" cy=\"122\" r=\"3\" fill=\"#64748b\"/>\n  <circle cx=\"722\" cy=\"130\" r=\"2.5\" fill=\"#64748b\"/>\n  <circle cx=\"716\" cy=\"140\" r=\"3\" fill=\"#64748b\"/>\n  <text x=\"662\" y=\"192\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Expulsion des débris</text>\n  <text x=\"662\" y=\"203\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">microbiens hors de la cellule</text>\n\n  <!-- Comparatif bas : Non spécifique vs Spécifique -->\n  <rect x=\"16\" y=\"222\" width=\"356\" height=\"104\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n  <circle cx=\"38\" cy=\"244\" r=\"11\" fill=\"#0f766e\"/><text x=\"38\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"58\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">Immunité non spécifique (innée)</text>\n  <text x=\"30\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Barrières naturelles + inflammation + phagocytose</text>\n  <text x=\"30\" y=\"288\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Action immédiate contre TOUS les microbes</text>\n  <text x=\"30\" y=\"306\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Sans mémoire immunitaire</text>\n\n  <rect x=\"388\" y=\"222\" width=\"356\" height=\"104\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.5\"/>\n  <circle cx=\"410\" cy=\"244\" r=\"11\" fill=\"#4338ca\"/><text x=\"410\" y=\"248\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"430\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3730a3\">Immunité spécifique (acquise)</text>\n  <text x=\"402\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Lymphocytes B (anticorps) et Lymphocytes T (lyse)</text>\n  <text x=\"402\" y=\"288\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Ciblée contre UN antigène précis (plus lente au 1er contact)</text>\n  <text x=\"402\" y=\"306\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">• Douée de mémoire immunitaire durable</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Adhésion : le phagocyte se fixe à la surface du micro-organisme étranger"
+          },
+          {
+            "num": 2,
+            "label": "Ingestion (endocytose) : des pseudopodes englobent le microbe dans une vésicule"
+          },
+          {
+            "num": 3,
+            "label": "Digestion : les enzymes digestives détruisent le microbe à l’intérieur de la vésicule"
+          },
+          {
+            "num": 4,
+            "label": "Rejet (exocytose) : les débris microbiens digérés sont expulsés hors du phagocyte"
+          },
+          {
+            "num": 5,
+            "label": "Immunité non spécifique : défense immédiate, identique quel que soit le microbe"
+          },
+          {
+            "num": 6,
+            "label": "Immunité spécifique : défense ciblée par les lymphocytes B et T avec mémoire"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment appelle-t-on toute molécule étrangère capable de déclencher une réponse immunitaire ?",
+        "options": [
+          "Un anticorps",
+          "Un antigène",
+          "Une enzyme",
+          "Une hormone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un antigène est une molécule appartenant au non-soi qui est reconnue comme étrangère et déclenche une défense."
+      },
+      {
+        "question": "Quels sont les quatre signes classiques d’une réaction inflammatoire locale autour d’une plaie ?",
+        "options": [
+          "Froid, pâleur, sécheresse, sommeil",
+          "Rougeur, chaleur, gonflement (œdème), douleur",
+          "Fièvre, toux, éternuement, frissons",
+          "Bleu, démangeaison, perte de sang, cicatrice"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dilatation des capillaires et la sortie de plasma et de phagocytes provoquent rougeur, chaleur, gonflement et douleur."
+      },
+      {
+        "question": "Quelle cellule immunitaire réalise la phagocytose d’une bactérie ?",
+        "options": [
+          "Le globule rouge",
+          "Le phagocyte (macrophage ou polynucléaire)",
+          "La plaquette sanguine",
+          "Le neurone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les phagocytes sont des globules blancs capables d’ingérer et de digérer les microbes."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Défense immédiate non spécifique : barrières naturelles, inflammation et phagocytose",
-        "explication_complete": [
-          "L'organisme humain est constamment exposé à un environnement riche en micro-organismes pathogènes (bactéries, virus, champignons, parasites). Pour préserver son intégrité, il dispose de lignes de défense successives. La première ligne est constituée par les barrières naturelles qui s'opposent à l'entrée des agents étrangers. Ces barrières sont de deux types : physiques et chimiques.",
-          "Les barrières physiques comprennent la peau, constituée de cellules jointives kératinisées, et les muqueuses qui tapissent les voies respiratoires, digestives et urogénitales. Les barrières chimiques regroupent les sécrétions corporelles telles que les larmes, la sueur, la salive et le suc gastrique, qui possèdent des propriétés antiseptiques ou un pH défavorable au développement des microbes.",
-          "Si ces barrières naturelles sont franchies, par exemple lors d'une blessure ou d'une piqûre d'insecte survenue dans la région de Dakar, l'organisme déclenche immédiatement une réaction immunitaire innée, non spécifique, appelée réaction inflammatoire. Cette réaction se manifeste par quatre signes cardinaux : la rougeur, la chaleur, le gonflement (œdème) et la douleur. La rougeur et la chaleur sont dues à une vasodilatation locale des capillaires sanguins, augmentant l'afflux de sang. Le gonflement résulte de la sortie de plasma et de leucocytes (globules blancs) hors des vaisseaux. La douleur est provoquée par la compression des terminaisons nerveuses par l'œdème.",
-          "Au site de l'inflammation, les leucocytes, en particulier les phagocytes (macrophages et polynucléaires neutrophiles), interviennent pour neutraliser l'intrus par un processus biologique fondamental appelé la phagocytose. Ce mécanisme se déroule en quatre étapes chronologiques rigoureuses : l'adhésion, l'ingestion, la digestion et le rejet des débris."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Barrières naturelles, soi et non-soi",
+        "chapeau": "Avant même l’intervention des globules blancs, l’organisme oppose une première ligne de protection physique et chimique aux microbes.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Les signes cardinaux de l'inflammation",
-            "contenu": "Toute agression tissulaire locale provoque une réaction inflammatoire stéréotypée caractérisée par la tétrade classique : rougeur, chaleur, tuméfaction (œdème) et douleur.",
-            "conclusion": "Ces signes traduisent l'augmentation du débit sanguin local et le recrutement des cellules immunitaires."
+            "lettre": "A",
+            "titre": "Les barrières naturelles contre la contamination",
+            "paragraphes": [
+              "La **peau** intacte forme une barrière mécanique imperméable aux microbes. Les **muqueuses** (voies respiratoires, digestives et génitales) tapissent les cavités internes et sécrètent du **mucus** qui piège les poussières et bactéries.",
+              "À ces barrières mécaniques s’ajoutent des **barrières chimiques** : l’acidité de la sueur et du suc gastrique, les enzymes antiseptiques (lysozyme) des larmes et de la salive, ainsi que la flore microbienne bénéfique qui empêche l’installation de microbes pathogènes. Une blessure ou une brûlure rompt cette barrière et permet la **contamination**."
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Décrire les étapes de la phagocytose",
-            "contenu": "Pour restituer correctement le mécanisme de la phagocytose, il faut impérativement suivre l'ordre séquentiel suivant :\n1. Adhésion : contact entre le phagocyte et l'élément étranger.\n2. Ingestion : émission de prolongements cytoplasmiques (pseudopodes) qui englobent l'élément dans une vésicule.\n3. Digestion : fusion de la vésicule avec des lysosomes riches en enzymes hydrolytiques.\n4. Rejet : expulsion des déchets cellulaires hors de la cellule phagocytaire.",
-            "conclusion": "La phagocytose permet d'éliminer la grande majorité des agents infectieux sans intervention préalable d'anticorps."
+            "lettre": "B",
+            "titre": "Reconnaissance du soi et du non-soi (antigène)",
+            "paragraphes": [
+              "Chaque cellule de notre corps porte à sa surface des marqueurs moléculaires propres à l’individu : c’est le **soi**, toléré par notre système immunitaire. Toute structure qui ne porte pas ces marqueurs (bactérie, virus, toxine microbienne, cellule greffée d’un donneur incompatible ou cellule devenue cancéreuse) appartient au **non-soi**.",
+              "Une molécule étrangère capable de déclencher une réaction immunitaire est appelée **antigène**. La capacité de l’organisme à éliminer le non-soi tout en respectant le soi définit l’**immunité**."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "ANTIGÈNE ET ANTICORPS",
+            "contenu": "Un antigène est une molécule étrangère (non-soi) qui déclenche une réaction immunitaire. Un anticorps est une protéine en forme de Y fabriquée par l’organisme (lymphocytes B) pour neutraliser spécifiquement un antigène donné."
+          }
+        ]
       },
       {
-        "titre": "2. Réponse spécifique lente : lymphocytes B et T",
-        "explication_complete": [
-          "Lorsque la réaction non spécifique ne suffit pas à éliminer l'agent pathogène, l'organisme met en place une réponse immunitaire adaptative, dite spécifique. Cette réponse est dirigée contre un antigène particulier, c'est-à-dire toute substance étrangère capable de déclencher une réaction immunitaire.",
-          "La réponse spécifique fait intervenir des lymphocytes, qui sont des globules blancs produits dans la moelle osseuse. On distingue deux grandes familles de lymphocytes : les lymphocytes B (LB) et les lymphocytes T (LT). Les lymphocytes B maturent dans la moelle osseuse et sont responsables de la réponse immunitaire humorale. Les lymphocytes T maturent dans le thymus et assurent la réponse immunitaire à médiation cellulaire.",
-          "La réponse humorale repose sur la production de molécules protéiques solubles appelées anticorps, sécrétés par des lymphocytes B transformés en plasmocytes. Chaque anticorps est spécifique d'un antigène donné. Lorsqu'il rencontre l'antigène correspondant, l'anticorps se fixe sur lui pour former un complexe antigène-anticorps, neutralisant ainsi l'agent pathogène et facilitant sa destruction par phagocytose.",
-          "La réponse cellulaire, quant à elle, ne nécessite pas d'anticorps libres. Elle met en jeu les lymphocytes T cytotoxiques (ou lymphocytes T tueurs). Ces cellules reconnaissent les cellules infectées par un virus ou les cellules tumorales, s'y fixent et libèrent des substances chimiques perforantes qui provoquent la lyse (la destruction) de la cellule cible."
+        "chiffre": "II",
+        "titre": "La réponse immunitaire non spécifique : inflammation et phagocytose",
+        "chapeau": "Dès qu’un microbe franchit la peau ou une muqueuse, une défense immédiate et identique quel que soit l’agresseur se met en place.",
+        "schema_ids": [
+          "svt-3e-07-phagocytose-immunite"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Dualité de la réponse immunitaire adaptative",
-            "contenu": "La réponse spécifique se divise en deux voies complémentaires :\n- La voie humorale (médiée par les anticorps et les lymphocytes B).\n- La voie cellulaire (médiée par les lymphocytes T cytotoxiques).",
-            "conclusion": "L'organisme adapte la nature de sa riposte selon la localisation de l'agent infectieux (extracellulaire ou intracellulaire)."
+            "lettre": "A",
+            "titre": "La réaction inflammatoire locale",
+            "paragraphes": [
+              "Lors d’une piqûre ou d’une coupure (par exemple une écharde ou un clou rouillé), les capillaires sanguins de la zone blessée se dilatent et laissent passer du plasma ainsi que des globules blancs appelés **phagocytes** (phénomène de **diapédèse**).",
+              "Cette mobilisation rapide se manifeste par quatre signes caractéristiques : **rougeur** et **chaleur** (afflux de sang), **gonflement** ou œdème (sortie de plasma) et **douleur** (stimulation des terminaisons nerveuses). Son but est d’amener rapidement les phagocytes au contact des microbes."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente entre antigène et anticorps",
-            "contenu": "Ne pas confondre l'antigène, qui est l'élément déclencheur étranger (toxine, bactérie, virus), avec l'anticorps, qui est la molécule de défense fabriquée par l'organisme.",
-            "conclusion": "La liaison entre les deux obéit à un principe strict de complémentarité spatiale (clé-serrure)."
+            "lettre": "B",
+            "titre": "Les quatre étapes de la phagocytose",
+            "paragraphes": [
+              "Sur le lieu de l’infection, les phagocytes (polynucléaires et macrophages) détruisent les microbes en quatre étapes successives : (1) **Adhésion** du phagocyte à la surface du microbe ; (2) **Ingestion** (ou endocytose) grâce à des prolongements cytoplasmiques appelés **pseudopodes** qui enferment le microbe dans une vésicule ; (3) **Digestion** du microbe par des enzymes ; (4) **Rejet des déchets** (exocytose) à l’extérieur de la cellule.",
+              "Cette défense est dite **non spécifique** car elle s’attaque de la même manière à n’importe quel micro-organisme. Lorsque le combat est intense, l’accumulation de phagocytes morts et de débris bactériens forme le **pus**. Désinfecter immédiatement une plaie (eau propre, savon, antiseptique) aide les phagocytes à éviter une surinfection."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "POURQUOI LA PHAGOCYTOSE EST-ELLE NON SPÉCIFIQUE ?",
+            "contenu": "La phagocytose est immédiate (elle agit en quelques minutes), naturelle (présente dès la naissance) et non spécifique (elle s’exerce contre tout microbe sans distinction), mais elle ne laisse aucune mémoire immunitaire."
+          }
+        ]
       },
       {
-        "titre": "3. Mémoire immunitaire et principe de la vaccination",
-        "explication_complete": [
-          "L'une des caractéristiques fondamentales du système immunitaire adaptatif est sa capacité à garder en mémoire les contacts antérieurs avec les agents pathogènes. C'est la mémoire immunitaire.",
-          "Lors d'un premier contact avec un antigène (primoinfection), la réponse immunitaire spécifique est lente à s'établir et d'intensité modérée, car il faut du temps pour sélectionner et multiplier les lymphocytes spécifiques. Au cours de cette phase, des lymphocytes B et T mémoires sont générés et persistent de longs mois, voire des années dans l'organisme.",
-          "Lors d'un contact ultérieur avec le même antigène, la réponse secondaire est beaucoup plus rapide, plus intense et de plus longue durée. L'élimination du pathogène se fait avant l'apparition des moindres symptômes de la maladie. C'est sur ce principe biologique précis que repose la vaccination, stratégie de prévention essentielle promue par le Programme Élargi de Vaccination (PEV) au Sénégal.",
-          "La vaccination consiste à introduire dans l'organisme un antigène atténué ou inactivé (inoffensif mais conservant son pouvoir immunogène). L'organisme développe une réponse primaire et constitue un stock de lymphocytes mémoires, garantissant une protection durable contre des infections graves telles que la rougeole, le tétanos ou la poliomyélite."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "La réponse immunitaire spécifique : anticorps, lymphocytes T et mémoire",
+        "chapeau": "Si la phagocytose ne suffit pas à stopper l’infection, les ganglions lymphatiques gonflent : une réponse spécifique, plus lente au premier contact mais redoutablement efficace, prend le relais.",
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Interprétation d'une courbe de production d'anticorps",
-            "contenu": "Enoncé : On mesure la concentration d'anticorps dans le sang d'un patient suite à deux injections d'un même vaccin à un mois d'intervalle. \nRésolution :\n- Première injection : Apparition lente des anticorps après un temps de latence de 10 jours, pic faible.\n- Deuxième injection (rappel) : Augmentation immédiate, massive et prolongée de la concentration d'anticorps.\nConclusion : La seconde injection met en évidence l'efficacité de la mémoire immunitaire.",
-            "conclusion": "Les rappels vaccinaux sont indispensables pour entretenir le taux d'anticorps protecteurs."
+            "lettre": "A",
+            "titre": "Réponse à médiation humorale (lymphocytes B et anticorps)",
+            "paragraphes": [
+              "Face à des microbes extracellulaires (bactéries, toxines comme la toxine tétanique), certains globules blancs appelés **lymphocytes B** reconnaissent l’antigène précis, se multiplient et se transforment en cellules sécrétrices d’**anticorps**.",
+              "Les anticorps libérés dans le plasma se fixent de manière **spécifique** sur l’antigène qui a provoqué leur fabrication (comme une clé dans sa serrure), formant un **complexe antigène-anticorps** (neutralisation ou agglutination). Ce complexe neutralise le microbe et facilite son élimination par les phagocytes."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Réponse à médiation cellulaire (lymphocytes T) et mémoire immunitaire",
+            "paragraphes": [
+              "Lorsque les microbes pénètrent à l’intérieur des cellules de l’organisme (cas des **virus** comme la rougeole, la grippe ou l’hépatite B), les anticorps ne peuvent plus les atteindre directement. Les **lymphocytes T tueurs** (cytotoxiques) reconnaissent alors les cellules infectées et les détruisent par contact direct (lyse cellulaire), stoppant ainsi la multiplication virale.",
+              "Enfin, après une première infection (ou une vaccination), une partie des lymphocytes B et T est conservée sous forme de **cellules mémoires**. Lors d’un second contact avec le même antigène, la réponse immunitaire sera beaucoup plus **rapide**, plus **intense** et plus **durable** : c’est le principe de la **mémoire immunitaire**."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "SÉROPOSITIVITÉ : BIEN COMPRENDRE LE TERME",
+            "contenu": "Être séropositif pour un microbe donné signifie simplement que l’on possède dans son sérum (plasma) des anticorps spécifiques dirigés contre cet antigène. On peut être séropositif contre la rougeole après un vaccin (signe de protection) ou séropositif au VIH après une contamination."
+          }
+        ]
+      }
+    ],
+    "conclusion": "L’organisme se défend contre les agressions microbiennes grâce à une stratégie graduée : barrières naturelles, réaction inflammatoire et phagocytose non spécifique en première ligne, puis réponse spécifique assurée par les lymphocytes B (anticorps) et les lymphocytes T (destruction des cellules infectées) avec constitution d’une mémoire immunitaire durable.",
+    "vocabulaire": [
+      {
+        "mot": "Contamination",
+        "sens": "Pénétration d’un micro-organisme pathogène dans l’organisme."
+      },
+      {
+        "mot": "Infection",
+        "sens": "Multiplication d’un micro-organisme pathogène à l’intérieur de l’organisme."
+      },
+      {
+        "mot": "Antigène",
+        "sens": "Molécule étrangère (non-soi) capable de déclencher une réponse immunitaire."
+      },
+      {
+        "mot": "Anticorps",
+        "sens": "Protéine produite par les lymphocytes B capable de se fixer spécifiquement sur un antigène."
+      },
+      {
+        "mot": "Phagocytose",
+        "sens": "Ingestion et digestion d’un microbe par un globule blanc phagocyte."
+      },
+      {
+        "mot": "Diapédèse",
+        "sens": "Passage des globules blancs à travers la paroi des capillaires sanguins vers les tissus infectés."
+      },
+      {
+        "mot": "Mémoire immunitaire",
+        "sens": "Capacité du système immunitaire à réagir plus vite et plus fort lors d’un second contact avec le même antigène."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Analyse d'une blessure cutanée",
-        "enonce": "Fatou, élève en classe de troisième à Thiès, se blesse au genou en jouant au football. Quelques heures plus tard, elle constate que la zone autour de la plaie est rouge, chaude, gonflée et douloureuse. 1. Nommez cette réaction de l'organisme. 2. Expliquez l'origine de la rougeur et du gonflement observés.",
-        "corrige_etapes": [
-          "1. Il s'agit de la réaction inflammatoire locale, qui constitue la réponse immunitaire non spécifique de l'organisme.",
-          "2. La rougeur est provoquée par la vasodilatation des capillaires sanguins qui amènent un afflux important de sang au niveau de la lésion. Le gonflement (œdème) est dû à la sortie du plasma sanguin et des globules blancs hors des vaisseaux sanguins vers les tissus lésés."
-        ],
-        "necessite_schema": false
+        "niveau": "Application",
+        "titre": "Ordonner les étapes de la phagocytose",
+        "enonce": "Remettez dans l’ordre chronologique les quatre étapes suivantes de la phagocytose et rédigez une phrase courte pour décrire chacune : (a) Digestion du microbe ; (b) Rejet des débris ; (c) Adhésion du phagocyte au microbe ; (d) Ingestion grâce aux pseudopodes.",
+        "corrige": "Ordre chronologique : **(c) Adhésion** (le phagocyte entre en contact avec le microbe) → **(d) Ingestion** (les pseudopodes englobent le microbe dans une vésicule) → **(a) Digestion** (des enzymes détruisent le microbe) → **(b) Rejet des débris** (exocytose des restes microbiens).",
+        "necessite_schema": true
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Les étapes de la phagocytose",
-        "enonce": "Au cours de la réaction inflammatoire, des globules blancs particuliers interviennent pour détruire les bactéries entrées dans l'organisme. 1. Quel est le nom de ces cellules ? 2. Décrivez les quatre étapes successives de la destruction d'une bactérie par ces cellules.",
-        "corrige_etapes": [
-          "1. Ces cellules sont les phagocytes (polynucléaires neutrophiles et macrophages).",
-          "2. Les quatre étapes sont : a) L'adhésion du phagocyte à la bactérie ; b) L'ingestion de la bactérie grâce à l'émission de pseudopodes ; c) La digestion de la bactérie à l'aide d'enzymes contenues dans les lysosomes ; d) Le rejet des débris cellulaires hors du phagocyte."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma séquentiel en 4 vignettes montrant un macrophage capturant, englobant, digérant et rejetant une bactérie."
+        "niveau": "Application",
+        "titre": "Distinguer immunité non spécifique et immunité spécifique",
+        "enonce": "Classez chacune des affirmations suivantes dans « Immunité non spécifique » ou « Immunité spécifique » :\n1. Elle agit immédiatement après une coupure.\n2. Elle fait intervenir des anticorps dirigés contre un seul antigène.\n3. Elle détruit indifféremment toute bactérie par phagocytose.\n4. Elle laisse une mémoire immunitaire durable.",
+        "corrige": "- **Immunité non spécifique** : affirmations **1** (action immédiate) et **3** (phagocytose contre toute bactérie).\n- **Immunité spécifique** : affirmations **2** (anticorps ciblés) et **4** (mémoire immunitaire).",
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Diffrenciation des réponses immunitaires spécifiques",
-        "enonce": "On injecte deux souches différentes de pathogènes à des lots de souris. Le lot A reçoit des bactéries extracellulaires, tandis que le lot B reçoit des virus intracellulaires. 1. Quel type de réponse immunitaire spécifique sera principalement mobilisé pour le lot A ? Justifiez. 2. Quel type de réponse immunitaire spécifique sera mobilisé pour le lot B ? Justifiez.",
-        "corrige_etapes": [
-          "1. Pour le lot A (bactéries extracellulaires), c'est la réponse immunitaire humorale qui est mobilisée. Les lymphocytes B produisent des anticorps spécifiques qui neutralisent les bactéries présentes dans les liquides circulants.",
-          "2. Pour le lot B (virus intracellulaires), c'est la réponse immunitaire cellulaire qui est mobilisée. Les lymphocytes T cytotoxiques interviennent pour détruire directement les cellules infectées par le virus."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Spécificité des anticorps (expérience sur des souris)",
+        "enonce": "On injecte à une souris A guérie du tétanos une dose mortelle de toxine tétanique : elle survit. On injecte à une souris B, également guérie du tétanos, une dose mortelle de toxine diphtérique : elle meurt.\n1. Pourquoi la souris A survit-elle à la toxine tétanique ?\n2. Que prouve la mort de la souris B quant à la propriété des anticorps antitétaniques ?",
+        "corrige": "1. La souris A possède dans son sang des **anticorps antitétaniques** (et des lymphocytes mémoires) qui neutralisent immédiatement la toxine tétanique.\n2. La mort de la souris B montre que les anticorps antitétaniques ne protègent pas contre la toxine diphtérique : la réponse immunitaire par anticorps est strictement **spécifique** d’un antigène donné.",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Interprétation d'un graphique de vaccination (Contexte BFEM)",
-        "enonce": "Le tableau ci-dessous indique la concentration d'anticorps antitétaniques dans le sang d'un individu en fonction du temps suite à une première injection de vaccin (jour 0) et à un rappel (jour 30). \n- Jour 0 : 0 Unité/mL\n- Jour 10 : 2 Unités/mL\n- Jour 30 (Rappel) : 1 Unité/mL\n- Jour 33 : 50 Unités/mL\n- Jour 40 : 120 Unités/mL\n1. Tracez l'allure de la courbe de la concentration d'anticorps en fonction du temps. 2. Comparez la vitesse et l'intensité de la production d'anticorps après la première injection et après le rappel. 3. Déduisez la propriété du système immunitaire mise en évidence par cette expérience.",
-        "corrige_etapes": [
-          "1. Tracé de la courbe : axe des abscisses pour le temps en jours, axe des ordonnées pour la concentration d'anticorps. On observe un premier pic faible vers le jour 10, puis une chute, suivie d'une explosion de la concentration après le jour 30.",
-          "2. Comparaison : Après la première injection, la production est lente (latence de 10 jours) et faible (pic à quelques unités). Après le rappel, la production est immédiate, très rapide et atteint un pic considérablement plus élevé (120 Unités/mL).",
-          "3. Propriété mise en évidence : Il s'agit de la mémoire immunitaire, qui permet à l'organisme de réagir beaucoup plus efficacement lors d'un contact ultérieur avec le même antigène."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Graphique cartésien représentant la concentration d'anticorps (en U/mL) en ordonnée en fonction du temps en jours en abscisse, avec deux pics distincts."
+        "niveau": "Approfondissement",
+        "titre": "Expliquer une plaie infectée et le gonflement des ganglions",
+        "enonce": "En jouant pieds nus dans la cour, un élève de 3ème à Ziguinchor se blesse au talon avec une épine. Deux jours plus tard, la plaie est rouge, chaude, gonflée et douloureuse, et un ganglion de l’aine devient palpable.\n1. Nommez la réaction locale observée au talon et expliquez l’origine de la rougeur et du gonflement.\n2. Que signifie le gonflement du ganglion de l’aine ?",
+        "corrige": "1. Il s’agit de la **réaction inflammatoire locale**. La **rougeur** est due à la dilatation des capillaires sanguins (afflux de sang) et le **gonflement** (œdème) à la sortie de plasma et de phagocytes dans les tissus.\n2. Le gonflement du ganglion de l’aine indique que les microbes ont dépassé la défense locale et que les **lymphocytes se multiplient activement** dans le ganglion pour lancer la **réponse immunitaire spécifique**.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Mise en évidence des deux voies de l’immunité spécifique",
+        "enonce": "On réalise deux expériences de transfert d’immunité à partir d’une souris immunisée contre la bactérie X (qui libère une toxine dans le sang) et d’une souris immunisée contre le virus Y (qui infecte les cellules du foie) :\n- Expérience 1 : on injecte du sérum (liquide sans cellules) de la souris immunisée contre X à une souris neuve, puis on lui injecte la toxine X → la souris survit.\n- Expérience 2 : on injecte du sérum de la souris immunisée contre Y à une souris neuve, puis on lui inocule le virus Y → la souris meurt ; mais si on lui transfère les lymphocytes T de la souris immunisée contre Y, elle survit.\n\n1. Analysez l’expérience 1 et nommez le type de réponse immunitaire mis en jeu contre la toxine X.\n2. Analysez l’expérience 2 et expliquez pourquoi le sérum ne suffit pas contre le virus Y.\n3. Déduisez le nom et le rôle des cellules responsables de la guérison dans l’expérience 2.",
+        "corrige": "1. Dans l’expérience 1, le **sérum** (qui contient les **anticorps** sans cellules) suffit à protéger la souris contre la toxine X. Il s’agit d’une **réponse immunitaire spécifique à médiation humorale**.\n2. Dans l’expérience 2, le sérum ne protège pas car le virus Y se multiplie **à l’intérieur des cellules** du foie, hors de portée des anticorps.\n3. Ce sont les **lymphocytes T cytotoxiques (tueurs)** qui assurent la guérison en détruisant directement les cellules infectées par le virus Y : c’est la **réponse immunitaire spécifique à médiation cellulaire**.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Réponse primaire et réponse secondaire",
+        "enonce": "Lors d’une étude immunologique, on mesure le taux d’anticorps anti-antigène A dans le sang d’un animal après un 1er contact (jour 0) puis après un 2e contact avec le même antigène A (jour 30) :\n- Après le 1er contact : les anticorps apparaissent au jour 7 et atteignent un pic de $20$ unités au jour 14.\n- Après le 2e contact : les anticorps augmentent dès le jour 32 et atteignent un pic de $200$ unités au jour 36, puis restent élevés plusieurs mois.\n\n1. Comparez le délai d’apparition et l’intensité de la production d’anticorps entre le 1er et le 2e contact.\n2. Quelle propriété fondamentale du système immunitaire est ainsi démontrée ?\n3. Expliquez brièvement quelles cellules permettent cette réaction améliorée lors du 2e contact.",
+        "corrige": "1. Lors du 2e contact (**réponse secondaire**), le délai est beaucoup plus **court** (2 jours au lieu de 7 jours) et la production d’anticorps est **10 fois plus intense** ($200$ unités contre $20$) et plus durable.\n2. Cette expérience démontre l’existence de la **mémoire immunitaire**.\n3. Lors du 1er contact, l’organisme a conservé des **lymphocytes B mémoires** spécifiques de l’antigène A, capables de se multiplier et de produire massivement des anticorps dès la réapparition de cet antigène.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la première ligne de défense de l'organisme contre les agents pathogènes ?",
+        "question": "Laquelle de ces structures constitue une barrière naturelle mécanique contre les microbes ?",
         "options": [
-          "Les lymphocytes T",
-          "La peau et les muqueuses",
-          "Les anticorps circulants",
-          "La rate et les ganglions"
+          "Les globules rouges",
+          "La peau intacte",
+          "Les anticorps",
+          "L’urée"
         ],
         "correctIndex": 1,
-        "explanation": "La peau et les muqueuses constituent les barrières physiques et chimiques naturelles qui empêchent l'entrée des microbes."
+        "explanation": "La peau intacte et les muqueuses forment la première barrière mécanique contre la contamination."
       },
       {
-        "question": "Quels sont les quatre signes cardinaux de la réaction inflammatoire ?",
+        "question": "Que désigne la pénétration d’un microbe pathogène dans l’organisme ?",
         "options": [
-          "Fèvre, toux, fatigue, céphalées",
-          "Rougeur, chaleur, gonflement, douleur",
-          "Pâleur, froid, engourdissement, vertige",
-          "Démangeaison, sueur, nausée, frisson"
+          "La cicatrisation",
+          "La contamination",
+          "La phagocytose",
+          "La vaccination"
         ],
         "correctIndex": 1,
-        "explanation": "La réaction inflammatoire locale se manifeste par une rougeur, de la chaleur, un gonflement (œdème) et une douleur."
+        "explanation": "La contamination est l’entrée du microbe ; sa multiplication ensuite est l’infection."
       },
       {
-        "question": "Quelle est la dernière étape de la phagocytose ?",
+        "question": "Comment appelle-t-on une molécule étrangère déclenchant une réponse immunitaire ?",
         "options": [
-          "L'adhésion",
-          "L'ingestion",
+          "Un anticorps",
+          "Un antigène",
+          "Un phagocyte",
+          "Un neurone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tout élément du non-soi reconnu par le système immunitaire est un antigène."
+      },
+      {
+        "question": "Quelle est la première étape de la phagocytose ?",
+        "options": [
+          "Le rejet des déchets",
           "La digestion",
-          "Le rejet des débris"
+          "L’adhésion du phagocyte au microbe",
+          "La fabrication d’anticorps"
         ],
-        "correctIndex": 3,
-        "explanation": "Le cycle de la phagocytose se termine par l'expulsion (rejet) des débris microbiens hors de la cellule phagocytaire."
+        "correctIndex": 2,
+        "explanation": "La phagocytose suit l’ordre : adhésion → ingestion → digestion → rejet des déchets."
       },
       {
-        "question": "Où maturent les lymphocytes B chez l'humain ?",
+        "question": "Par quels prolongements le phagocyte entoure-t-il le microbe lors de l’ingestion ?",
         "options": [
-          "Dans le thymus",
-          "Dans la moelle osseuse",
-          "Dans la rate",
-          "Dans les ganglions lymphatiques"
+          "Des axones",
+          "Des pseudopodes",
+          "Des flagelles",
+          "Des villosités"
         ],
         "correctIndex": 1,
-        "explanation": "Les lymphocytes B naissent et maturent dans la moelle osseuse (Bone marrow en anglais, d'où la lettre B)."
+        "explanation": "Le phagocyte déforme sa membrane en pseudopodes pour englober le microbe."
       },
       {
-        "question": "Quel type de cellule assure la réponse immunitaire à médiation cellulaire ?",
+        "question": "La phagocytose appartient à :",
         "options": [
+          "L’immunité non spécifique (innée)",
+          "L’immunité spécifique humorale",
+          "La sérothérapie",
+          "La transfusion sanguine"
+        ],
+        "correctIndex": 0,
+        "explanation": "La phagocytose agit immédiatement contre n’importe quel microbe : elle est non spécifique."
+      },
+      {
+        "question": "Quelles cellules produisent les anticorps circulant dans le plasma ?",
+        "options": [
+          "Les globules rouges",
           "Les lymphocytes B",
-          "Les plasmocytes",
-          "Les lymphocytes T cytotoxiques",
-          "Les globules rouges"
+          "Les plaquettes",
+          "Les cellules musculaires"
         ],
-        "correctIndex": 2,
-        "explanation": "Ce sont les lymphocytes T cytotoxiques (tueurs) qui détruisent directement les cellules cibles infectées."
+        "correctIndex": 1,
+        "explanation": "Les lymphocytes B reconnaissent un antigène précis et sécrètent les anticorps correspondants."
       },
       {
-        "question": "Sur quel phénomène biologique repose l'efficacité de la vaccination ?",
+        "question": "Quel est le rôle principal des anticorps ?",
         "options": [
-          "La phagocytose non spécifique",
-          "La vasodilatation capillaire",
-          "La mémoire immunitaire",
-          "La multiplication des globules rouges"
+          "Transporter le dioxygène",
+          "Neutraliser spécifiquement un antigène et faciliter sa phagocytose",
+          "Fabriquer de l’urine",
+          "Digérer l’amidon"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les anticorps se fixent sur leur antigène spécifique (complexe antigène-anticorps) pour le neutraliser."
+      },
+      {
+        "question": "Quelles cellules détruisent directement les cellules de l’organisme infectées par un virus ?",
+        "options": [
+          "Les lymphocytes T tueurs (cytotoxiques)",
+          "Les hématies",
+          "Les néphrons",
+          "Les plaquettes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les lymphocytes T cytotoxiques assurent la réponse spécifique à médiation cellulaire contre les cellules infectées."
+      },
+      {
+        "question": "Pourquoi les ganglions lymphatiques gonflent-ils lors d’une infection ?",
+        "options": [
+          "Parce qu’ils se remplissent d’eau",
+          "Parce que les lymphocytes s’y multiplient activement",
+          "Parce que les globules rouges s’y accumulent",
+          "Parce qu’ils filtrent l’urine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le gonflement des ganglions traduit l’activation et la multiplication des lymphocytes."
+      },
+      {
+        "question": "Par rapport au premier contact, comment est la réponse immunitaire lors d’un second contact avec le même antigène ?",
+        "options": [
+          "Plus lente et plus faible",
+          "Identique",
+          "Plus rapide, plus intense et plus durable",
+          "Totalement absente"
         ],
         "correctIndex": 2,
-        "explanation": "La vaccination stimule la production de lymphocytes mémoires, assurant une réponse secondaire rapide et protectrice."
+        "explanation": "Grâce aux lymphocytes mémoires, la réponse secondaire est beaucoup plus rapide et efficace."
+      },
+      {
+        "question": "Qu’est-ce que le pus observé parfois au niveau d’une plaie infectée ?",
+        "options": [
+          "Un liquide produit par les reins",
+          "Un mélange de phagocytes morts et de débris microbiens",
+          "Uniquement des globules rouges",
+          "De l’antiseptique naturel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le pus témoigne de la lutte intense des phagocytes contre les bactéries."
       }
     ],
     "fiche_memo": [
-      "Les barrières naturelles (peau et muqueuses) bloquent l'entrée des agents pathogènes.",
-      "La réaction inflammatoire se manifeste par la rougeur, la chaleur, le gonflement et la douleur.",
-      "La phagocytose se déroule en quatre étapes : adhésion, ingestion, digestion et rejet.",
-      "La réponse immunitaire spécifique est assurée par les lymphocytes B (immunité humorale) et les lymphocytes T (immunité cellulaire).",
-      "Les anticorps sont des protéines spécifiques produites par les plasmocytes pour neutraliser les antigènes.",
-      "La mémoire immunitaire permet une réponse secondaire plus rapide et plus intense lors d'un second contact avec l'antigène.",
-      "La vaccination confère une immunité active et durable grâce à l'induction de cellules mémoires."
+      "Barrières naturelles : peau + muqueuses (mécaniques) et sueur, larmes, suc gastrique (chimiques).",
+      "Soi = marqueurs propres à l’individu ; Non-soi (antigène) = élément étranger déclenchant une défense.",
+      "Réaction inflammatoire locale : rougeur, chaleur, gonflement, douleur → afflux de phagocytes par diapédèse.",
+      "Phagocytose (immunité non spécifique, immédiate) : 1) Adhésion, 2) Ingestion (pseudopodes), 3) Digestion (enzymes), 4) Rejet des déchets.",
+      "Immunité spécifique : Lymphocytes B → anticorps (humorale) ; Lymphocytes T → destruction des cellules infectées (cellulaire).",
+      "Mémoire immunitaire : lymphocytes mémoires assurant une réponse secondaire plus rapide et plus forte."
     ],
     "lexique": [
       {
-        "terme": "Antigène",
-        "definition": "Substance étrangère à l'organisme capable de déclencher une réponse immunitaire spécifique."
+        "terme": "Pseudopodes",
+        "definition": "Prolongements cytoplasmiques émis par un phagocyte pour capturer un microbe."
       },
       {
-        "terme": "Anticorps",
-        "definition": "Protéine spécifique sécrétée par les plasmocytes capable de se lier à un antigène pour le neutraliser."
+        "terme": "Lymphocyte B",
+        "definition": "Globule blanc responsable de la production d’anticorps spécifiques."
       },
       {
-        "terme": "Phagocytose",
-        "definition": "Processus par lequel une cellule ingère et détruit des particules étrangères ou des microbes."
+        "terme": "Lymphocyte T",
+        "definition": "Globule blanc détruisant par contact direct les cellules infectées par un virus."
       },
       {
-        "terme": "Lymphocyte",
-        "definition": "Globule blanc jouant un rôle central dans la réponse immunitaire adaptative (types B et T)."
+        "terme": "Séropositivité",
+        "definition": "Présence d’anticorps spécifiques contre un antigène donné dans le sérum d’un individu."
       },
       {
-        "terme": "Inflammation",
-        "definition": "Réaction de défense innée et locale des tissus face à une agression."
+        "terme": "Complexe antigène-anticorps",
+        "definition": "Association spécifique d’un anticorps et de son antigène, neutralisant ce dernier."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définitions",
+        "front": "Quelle est la différence entre contamination et infection ?",
+        "back": "Contamination = entrée du microbe dans l’organisme ; Infection = multiplication du microbe dans l’organisme."
       },
       {
-        "terme": "Mémoire immunitaire",
-        "definition": "Capacité du système immunitaire à conserver le souvenir d'un contact avec un antigène pour réagir plus vite."
+        "tag": "Inflammation",
+        "front": "Quels sont les 4 signes de la réaction inflammatoire ?",
+        "back": "Rougeur, chaleur, gonflement (œdème) et douleur."
+      },
+      {
+        "tag": "Phagocytose",
+        "front": "Citez dans l’ordre les 4 étapes de la phagocytose.",
+        "back": "1) Adhésion, 2) Ingestion, 3) Digestion, 4) Rejet des déchets (exocytose)."
+      },
+      {
+        "tag": "Voie humorale",
+        "front": "Quel est le rôle des lymphocytes B ?",
+        "back": "Ils reconnaissent un antigène précis et produisent des anticorps spécifiques qui le neutralisent."
+      },
+      {
+        "tag": "Voie cellulaire",
+        "front": "Comment l’organisme élimine-t-il une cellule infectée par un virus ?",
+        "back": "Les lymphocytes T tueurs (cytotoxiques) la reconnaissent et la détruisent par contact direct."
+      },
+      {
+        "tag": "Mémoire",
+        "front": "Pourquoi ne contracte-t-on généralement pas deux fois la rougeole ?",
+        "back": "Grâce aux lymphocytes mémoires qui déclenchent une réponse secondaire très rapide et intense."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-    "resume_court": "Étude détaillée des mécanismes de défense de l'organisme, de la réaction inflammatoire non spécifique à la réponse immunitaire adaptative spécifique humorale et cellulaire, en passant par le principe fondamental de la mémoire immunitaire."
+    }
   },
   {
     "id": "3eme-svt-08-systeme-immunitaire",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
     "numero_chapitre": 8,
     "titre_chapitre": "Le système immunitaire",
+    "resume_court": "Organisation du système immunitaire humain : organes lymphoïdes centraux (moelle osseuse rouge, thymus), organes lymphoïdes périphériques (ganglions lymphatiques, rate, amygdales), circulation sanguine et lymphatique, et diversité des cellules immunitaires (leucocytes).",
+    "accroche": "Lorsque nous avons une angine, les ganglions de notre cou gonflent et deviennent sensibles au toucher. D’où viennent les milliards de globules blancs qui patrouillent dans notre corps et où apprennent-ils à reconnaître les ennemis sans attaquer nos propres cellules ?",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Distinguer les organes lymphoïdes primaires (production et maturation des cellules immunitaires)",
-      "Identifier les organes lymphoïdes secondaires et leur rôle dans la mise en place de la réponse adaptative",
-      "Expliquer le mécanisme physiologique du gonflement des ganglions lymphatiques lors d'une infection",
-      "Comprendre la coopération cellulaire entre les lymphocytes et les autres acteurs du système immunitaire"
+      "Distinguer les organes lymphoïdes centraux (moelle osseuse, thymus) des organes lymphoïdes périphériques (ganglions, rate, amygdales).",
+      "Expliquer l’origine (moelle osseuse) et le lieu de maturation des lymphocytes B et des lymphocytes T.",
+      "Identifier les principales catégories de cellules immunitaires (phagocytes, lymphocytes B, lymphocytes T) et leurs rôles respectifs.",
+      "Décrire la coopération cellulaire entre macrophages, lymphocytes T et lymphocytes B au cours d’une réponse immunitaire."
     ],
     "prerequis": [
-      "Notion de milieu intérieur (sang et lymphe)",
-      "Existence de cellules sanguines (globules blancs ou leucocytes)",
-      "Notion d'agent pathogène et d'infection"
+      "Notions d’antigène, d’anticorps, de phagocytose et de réponses immunitaires non spécifique et spécifique (Chapitre 7).",
+      "Observation d’un frottis sanguin distinguant hématies et leucocytes."
     ],
-    "sections": [
+    "introduction": [
+      "Pour défendre l’ensemble du corps contre les infections, les cellules immunitaires ne sont pas isolées : elles forment un véritable réseau structuré appelé **système immunitaire**. Ce système associe des **organes lymphoïdes**, des **cellules spécialisées** (les leucocytes ou globules blancs) et deux réseaux de transport : la circulation **sanguine** et la circulation **lymphatique**.",
+      "Comprendre où naissent, où mûrissent et où se rencontrent les cellules immunitaires permet de saisir comment notre corps coordonne ses défenses et pourquoi certaines maladies (comme le VIH/sida étudié au chapitre suivant) affaiblissent gravement l’ensemble du système."
+    ],
+    "problematique": "Comment sont organisés les organes et les cellules du système immunitaire, et comment coopèrent-ils pour assurer une surveillance permanente de tout l’organisme ?",
+    "schemas": [
       {
-        "titre": "1. Organes lymphoïdes centraux (primaires)",
-        "explication_complete": [
-          "Les organes lymphoïdes centraux, également appelés organes lymphoïdes primaires, constituent les usines de fabrication et les sites de maturation des cellules immunitaires, les lymphocytes. Chez l'être humain, ces structures comprennent la moelle osseuse rouge et le thymus.",
-          "La moelle osseuse rouge, située dans l'épiphyse des os longs et à l'intérieur des os plats (sternum, os iliaques), est le siège de l'hématopoïèse. C'est là que naissent toutes les cellules sanguines à partir d'une cellule souche hématopoïétique pluripotente. Les lymphocytes B (LB) y achèvent également leur maturation complète avant d'être libérés dans la circulation sanguine et lymphatique.",
-          "Le thymus, glande située dans le médiastin derrière le sternum, est le site privilégié de la maturation des lymphocytes T (LT). Issus de la moelle osseuse sous forme de progéniteurs immatures, ils migrent vers le thymus où ils subissent une sélection rigoureuse. Seuls les lymphocytes capables de reconnaître le soi et d'éliminer le non-soi survivent, tandis que les autres sont éliminés par apoptose."
-        ],
-        "encadres": [
+        "id": "svt-3e-08-organes-cellules",
+        "titre": "Organes lymphoïdes centraux, périphériques et cellules du système immunitaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organes lymphoïdes centraux, périphériques et cellules immunitaires\">\n  <defs>\n    <marker id=\"arrSysImm\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Architecture du système immunitaire : organes lymphoïdes et cellules de défense</text>\n\n  <!-- Panneau 1 : Organes centraux -->\n  <rect x=\"16\" y=\"38\" width=\"222\" height=\"252\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#dc2626\" stroke-width=\"1.4\"/>\n  <text x=\"127\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#991b1b\">A. Organes centraux (primaires)</text>\n  <text x=\"127\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Naissance &amp; maturation des cellules</text>\n\n  <!-- Os / Moelle osseuse -->\n  <rect x=\"36\" y=\"92\" width=\"182\" height=\"74\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <path d=\"M52 122 C46 112 58 106 66 114 L106 114 C114 106 126 112 120 122 C126 132 114 138 106 130 L66 130 C58 138 46 132 52 122 Z\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <line x1=\"66\" y1=\"122\" x2=\"106\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n  <circle cx=\"142\" cy=\"108\" r=\"10\" fill=\"#dc2626\"/><text x=\"142\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"158\" y=\"112\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Moelle</text>\n  <text x=\"158\" y=\"124\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">osseuse</text>\n  <text x=\"127\" y=\"154\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Produit toutes les cellules + mûrit LB</text>\n\n  <!-- Thymus -->\n  <rect x=\"36\" y=\"182\" width=\"182\" height=\"86\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"1.2\"/>\n  <path d=\"M74 202 C60 202 54 222 62 238 C70 248 80 242 84 228 C88 242 98 248 106 238 C114 222 108 202 94 202 C88 202 84 210 84 210 C84 210 80 202 74 202 Z\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.6\"/>\n  <circle cx=\"142\" cy=\"212\" r=\"10\" fill=\"#d97706\"/><text x=\"142\" y=\"216\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"158\" y=\"216\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e293b\">Thymus</text>\n  <text x=\"127\" y=\"258\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Maturation des lymphocytes T (LT)</text>\n\n  <!-- Flèche A -> B -->\n  <path d=\"M242 164 L262 164\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrSysImm)\"/>\n\n  <!-- Panneau 2 : Organes périphériques -->\n  <rect x=\"266\" y=\"38\" width=\"228\" height=\"252\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"380\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">B. Organes périphériques</text>\n  <text x=\"380\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Stockage &amp; rencontre avec l’antigène</text>\n\n  <!-- Ganglions -->\n  <rect x=\"284\" y=\"88\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"308\" cy=\"116\" r=\"11\" fill=\"#a7f3d0\" stroke=\"#047857\" stroke-width=\"1.6\"/>\n  <circle cx=\"326\" cy=\"108\" r=\"7\" fill=\"#6ee7b7\" stroke=\"#047857\" stroke-width=\"1.2\"/>\n  <circle cx=\"354\" cy=\"108\" r=\"10\" fill=\"#0f766e\"/><text x=\"354\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"370\" y=\"112\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Ganglions</text>\n  <text x=\"380\" y=\"135\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Cou, aisselles, aine (filtrent la lymphe)</text>\n\n  <!-- Rate -->\n  <rect x=\"284\" y=\"154\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <ellipse cx=\"314\" cy=\"182\" rx=\"18\" ry=\"12\" fill=\"#fca5a5\" stroke=\"#991b1b\" stroke-width=\"1.6\"/>\n  <circle cx=\"354\" cy=\"174\" r=\"10\" fill=\"#047857\"/><text x=\"354\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"370\" y=\"178\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Rate</text>\n  <text x=\"380\" y=\"200\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Abdomen gauche (filtre le sang)</text>\n\n  <!-- Amygdales / Muqueuses -->\n  <rect x=\"284\" y=\"220\" width=\"192\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"308\" cy=\"248\" r=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <circle cx=\"326\" cy=\"248\" r=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <circle cx=\"354\" cy=\"240\" r=\"10\" fill=\"#0d9488\"/><text x=\"354\" y=\"244\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"370\" y=\"244\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Amygdales</text>\n  <text x=\"380\" y=\"266\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">&amp; plaques de Peyer (gorge, intestin)</text>\n\n  <!-- Flèche B -> C -->\n  <path d=\"M498 164 L518 164\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arrSysImm)\"/>\n\n  <!-- Panneau 3 : Cellules immunitaires -->\n  <rect x=\"522\" y=\"38\" width=\"222\" height=\"252\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.4\"/>\n  <text x=\"633\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3730a3\">C. Cellules (Leucocytes)</text>\n  <text x=\"633\" y=\"73\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#64748b\">Effecteurs circulant dans sang &amp; lymphe</text>\n\n  <!-- Phagocytes -->\n  <rect x=\"538\" y=\"88\" width=\"190\" height=\"84\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <path d=\"M554 128 C550 112 568 104 580 110 C590 116 592 134 582 142 C570 148 556 142 554 128 Z\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"566\" cy=\"124\" r=\"5\" fill=\"#1d4ed8\"/><circle cx=\"576\" cy=\"130\" r=\"5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"610\" cy=\"112\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"610\" y=\"116\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"626\" y=\"116\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Phagocytes</text>\n  <text x=\"633\" y=\"140\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">Polynucléaires &amp; Macrophages</text>\n  <text x=\"633\" y=\"156\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#1d4ed8\">→ Phagocytose (non spécifique)</text>\n\n  <!-- Lymphocytes B et T -->\n  <rect x=\"538\" y=\"184\" width=\"190\" height=\"92\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <circle cx=\"568\" cy=\"218\" r=\"15\" fill=\"#e0e7ff\" stroke=\"#4338ca\" stroke-width=\"1.8\"/>\n  <circle cx=\"568\" cy=\"218\" r=\"10\" fill=\"#6366f1\"/>\n  <circle cx=\"610\" cy=\"206\" r=\"10\" fill=\"#4338ca\"/><text x=\"610\" y=\"210\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <text x=\"626\" y=\"210\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Lymphocytes</text>\n  <text x=\"633\" y=\"242\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">LB → Anticorps (humorale)</text>\n  <text x=\"633\" y=\"258\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">LT → Lyse cellulaire &amp; coordination</text>\n\n  <!-- Bandeau bas -->\n  <rect x=\"16\" y=\"300\" width=\"728\" height=\"30\" rx=\"8\" fill=\"#f1f5f9\" stroke=\"#cbd5e1\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e3a5f\">Le sang et la lymphe relient en permanence les organes centraux, les organes périphériques et tous les tissus de l’organisme.</text>\n</svg>",
+        "legende": [
           {
-            "type": "REGLE",
-            "titre": "Rôle des organes primaires",
-            "contenu": "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et/ou la maturation des lymphocytes. Ils ne sont pas des lieux de contact direct avec les antigènes microbiens.",
-            "conclusion": "Sans ces organes, le corps humain ne possède aucun lymphocyte fonctionnel pour se défendre."
+            "num": 1,
+            "label": "Moelle osseuse rouge : lieu de naissance de tous les leucocytes et de maturation des lymphocytes B"
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente à éviter",
-            "contenu": "Ne pas confondre la moelle osseuse rouge (tissu hématopoïétique) avec la moelle épinière (qui appartient au système nerveux central et gère les réflexes médullaires).",
-            "conclusion": "La moelle osseuse rouge est contenue dans les os."
-          }
-        ],
-        "formules": [
-          "\\text{Cellule souche hématopoïétique} \\rightarrow \\text{Lymphocyte B (Maturation dans la moelle)}",
-          "\\text{Progéniteur lymphoïde} \\xrightarrow{\\text{Migration}} \\text{Thymus} \\rightarrow \\text{Lymphocyte T (Maturation)}"
-        ]
-      },
-      {
-        "titre": "2. Organes lymphoïdes périphériques (secondaires)",
-        "explication_complete": [
-          "Une fois matures, les lymphocytes quittent les organes centraux et colonisent les organes lymphoïdes périphériques, ou secondaires. Ce groupe comprend les ganglions lymphatiques, la rate, les amygdales ainsi que le tissu lymphoïde associé aux muqueuses (MALT).",
-          "Les ganglions lymphatiques sont de petits organes ovoïdes disséminés le long des vaisseaux lymphatiques. Ils agissent comme de véritables filtres biologiques de la lymphe. Lorsqu'un antigène pénètre dans l'organisme (par exemple à travers une écorchure au pied à Dakar), il est drainé par la lymphe jusqu'au ganglion le plus proche. C'est dans ces structures que les lymphocytes rencontrent l'antigène et déclenchent la réponse immunitaire adaptative.",
-          "La rate, située dans la cavité abdominale supérieure gauche, filtre quant à elle le sang. Elle élimine les globules rouges sénescents et joue un rôle immunitaire majeur contre les agents pathogènes circulant dans le sang. Les amygdales, situées au niveau du pharynx, constituent une première barrière immunitaire contre les infections aériennes et digestives."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Pourquoi les ganglions gonflent-ils ?",
-            "contenu": "Lors d'une infection locale (par exemple une angine à Dakar ou une plaie infectée à Thiès), les antigènes microbiens affluent dans le ganglion lymphatique régional. Les lymphocytes spécifiques s'y multiplient intensément (phénomène de prolifération clonale). Cette intense activité cellulaire provoque l'augmentation du volume du ganglion, ce qui se traduit par une adénopathie douloureuse.",
-            "conclusion": "Le gonflement des ganglions est le signe visible d'une réaction immunitaire active en cours."
+            "num": 2,
+            "label": "Thymus : organe central où les lymphocytes T achèvent leur maturation"
           },
           {
-            "type": "METHODE",
-            "titre": "Identifier un organe secondaire",
-            "contenu": "Pour reconnaître un organe lymphoïde secondaire, vérifiez s'il est traversé par la lymphe ou le sang et s'il est le siège de la rencontre entre le lymphocyte et l'antigène étranger.",
-            "conclusion": "Ganglions et rate sont les exemples types."
-          }
-        ],
-        "formules": [
-          "\\text{Antigène} + \\text{Lymphe} \\xrightarrow{\\text{Drainage}} \\text{Ganglion lymphatique} \\longrightarrow \\text{Activation immunitaire}"
-        ]
-      },
-      {
-        "titre": "3. Circulation lymphatique et coopération cellulaire",
-        "explication_complete": [
-          "Le système immunitaire repose sur un réseau de transport sophistiqué : la circulation lymphatique. Le liquide interstitiel baignant les tissus est drainé dans les capillaires lymphatiques pour former la lymphe. Cette dernière circule à sens unique vers les ganglions lymphatiques, puis est épurée avant de rejoindre le système veineux par le canal thoracique.",
-          "La coopération cellulaire est indispensable pour éliminer efficacement les agents infectieux. Elle met en jeu la collaboration étroite entre les macrophages (phagocytes), les lymphocytes T auxiliaires (LT4 ou CD4+) et les lymphocytes B ou T effecteurs. Les macrophages présentent les fragments de l'antigène aux lymphocytes T4.",
-          "Une fois activés par les LT4, les lymphocytes B se différencient en plasmocytes sécréteurs d'anticorps spécifiques, tandis que les lymphocytes T cytotoxiques (LT8) détruisent directement les cellules infectées par un virus ou les cellules cancéreuses."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "La centralité du lymphocyte T4",
-            "contenu": "Le lymphocyte T4 est le chef d'orchestre de la réponse immunitaire adaptative. Il sécrète des molécules chimiques (interleukines) qui stimulent la multiplication des lymphocytes B et T cytotoxiques.",
-            "conclusion": "La destruction des LT4 par le virus du VIH paralyse l'ensemble du système immunitaire."
+            "num": 3,
+            "label": "Ganglions lymphatiques : organes périphériques filtrant la lymphe (cou, aisselles, aine)"
           },
           {
-            "type": "ATTENTION",
-            "titre": "Sens de circulation",
-            "contenu": "La lymphe circule toujours des tissus vers le cœur, en passant obligatoirement par au moins un relais ganglionnaire.",
-            "conclusion": "Il n'y a pas de pompe cardiaque pour la lymphe ; sa circulation est assurée par la contraction des muscles squelettiques et les valvules."
+            "num": 4,
+            "label": "Rate : organe périphérique filtrant le sang et éliminant microbes et vieux globules rouges"
+          },
+          {
+            "num": 5,
+            "label": "Amygdales et plaques de Peyer : défenses périphériques des voies respiratoires et digestives"
+          },
+          {
+            "num": 6,
+            "label": "Phagocytes (polynucléaires et macrophages) : acteurs de la phagocytose"
+          },
+          {
+            "num": 7,
+            "label": "Lymphocytes B et T : acteurs de l’immunité spécifique et de la mémoire immunitaire"
           }
-        ],
-        "formules": [
-          "\\text{Macrophage (Phagocytose)} \\xrightarrow{\\text{Présentation de l'antigène}} \\text{Lymphocyte T4} \\xrightarrow{\\text{Interleukines}} \\text{Activation LB et LT8}"
         ]
       }
     ],
-    "exercices": [
+    "diagnostic_quiz": [
       {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Rôle de la moelle osseuse",
-        "enonce": "Un patient subit une radiothérapie thérapeutique détruisant l'ensemble de sa moelle osseuse rouge. Expliquez les conséquences immédiates de cette destruction sur la composition de son sang et sur ses capacités immunitaires.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier la fonction de la moelle osseuse rouge (siège de l'hématopoïèse, production des globules rouges, des plaquettes et des globules blancs dont les lymphocytes B).",
-          "Étape 2 : Déduire la conséquence sur le sang : apparition d'une anémie (baisse des globules rouges), de troubles de la coagulation (baisse des plaquettes) et d'une leucopénie.",
-          "Étape 3 : Conclure sur le plan immunitaire : incapacité à renouveler les lymphocytes B et les progéniteurs des lymphocytes T, entraînant une immunodéficience sévère."
+        "question": "Dans quel organe naissent toutes les cellules immunitaires (globules blancs) ?",
+        "options": [
+          "Le cœur",
+          "La moelle osseuse rouge",
+          "Les poumons",
+          "Les reins"
         ],
-        "necessite_schema": false
+        "correctIndex": 1,
+        "explanation": "Toutes les cellules sanguines (hématies, plaquettes et leucocytes) sont produites dans la moelle osseuse rouge."
       },
       {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Le ganglion sentinelle de l'aine",
-        "enonce": "Fatou, élève à Saint-Louis, se blesse au gros orteil avec un clou rouillé. Quelques jours plus tard, elle remarque une tuméfaction douloureuse au pli de l'aine (ganglion inguinal). Proposez une explication scientifique rigoureuse de ce phénomène.",
-        "corrige_etapes": [
-          "Étape 1 : Analyser la situation : la plaie au pied constitue une porte d'entrée pour les bactéries présentes sur le clou rouillé.",
-          "Étape 2 : Expliquer le transport : les bactéries et leurs antigènes sont entraînés par la circulation lymphatique ascendante du membre inférieur.",
-          "Étape 3 : Relier au ganglion : la lymphe chargée d'antigènes arrive au premier relais ganglionnaire rencontré, qui est le ganglion inguinal (dans l'aine).",
-          "Étape 4 : Justifier le gonflement : la multiplication locale des lymphocytes spécifiques de cet antigène provoque l'augmentation de taille (adénopathie) et la douleur."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté montrant le trajet de la lymphe depuis le pied (plaie) jusqu'au ganglion inguinal, avec mise en évidence de la prolifération cellulaire."
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Maturation et différenciation",
-        "enonce": "On prélève des lymphocytes dans le thymus et dans la moelle osseuse d'un animal de laboratoire. On étudie leur capacité à reconnaître un antigène injecté directement. Discutez des différences attendues dans le comportement de ces deux populations cellulaires.",
-        "corrige_etapes": [
-          "Étape 1 : Les cellules issues de la moelle osseuse comprennent des lymphocytes B immatures et matures. Les cellules immatures ne réagissent pas encore efficacement sans maturation complète.",
-          "Étape 2 : Les cellules issues du thymus sont des lymphocytes T. Ceux prélevés dans la zone médullaire du thymus ont subi la sélection positive et négative : ils sont immunocompétents.",
-          "Étape 3 : Comparaison : les lymphocytes thymiques réagissent spécifiquement aux cellules présentant le soi altéré, tandis que les lymphocytes médullaires immatures nécessitent un contact avec les structures stromales de la moelle pour achever leur différenciation."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Coopération cellulaire et système immunitaire",
-        "enonce": "Au cours d'une infection virale à Dakar, l'analyse sanguine d'un patient montre une augmentation du taux de lymphocytes T4, puis une prolifération de lymphocytes T8 et de plasmocytes. Rédigez un texte scientifique expliquant l'enchaînement de ces événements physiologiques.",
-        "corrige_etapes": [
-          "Étape 1 : Entrée du virus et phagocytose par les macrophages qui présentent l'antigène viral.",
-          "Étape 2 : Reconnaissance de l'antigène par les lymphocytes T4 (auxiliaires), qui s'activent et se multiplient.",
-          "Étape 3 : Sécrétion d'interleukines par les T4 activés.",
-          "Étape 4 : Stimulation par ces messagers chimiques des lymphocytes B (qui se différencient en plasmocytes producteurs d'anticorps) et des lymphocytes T8 (qui deviennent des lymphocytes T cytotoxiques tueurs de cellules infectées)."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel de la coopération cellulaire : Macrophage -> LT4 -> (Interleukines) -> LB/Plasmocytes et LT8."
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quel organe est un organe lymphoïde primaire (central) ?",
+        "question": "Dans quel organe les lymphocytes T deviennent-ils matures et fonctionnels ?",
         "options": [
           "La rate",
           "Le thymus",
-          "Le ganglion lymphatique",
-          "L'amygdale"
+          "Le foie",
+          "Les amygdales"
         ],
         "correctIndex": 1,
-        "explanation": "Le thymus et la moelle osseuse rouge sont les deux organes lymphoïdes primaires où se déroulent la production et la maturation des lymphocytes."
+        "explanation": "La lettre T de « lymphocyte T » vient précisément du Thymus, organe où ils achèvent leur maturation."
       },
       {
-        "question": "Où se déroule la maturation complète des lymphocytes B chez l'être humain ?",
+        "question": "Comment reconnaît-on un lymphocyte au microscope sur un frottis sanguin ?",
         "options": [
-          "Dans la rate",
-          "Dans le thymus",
-          "Dans la moelle osseuse rouge",
-          "Dans les ganglions lymphatiques"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les lymphocytes B naissent et achèvent leur maturation au sein de la moelle osseuse rouge."
-      },
-      {
-        "question": "Quelle est la cause principale du gonflement des ganglions lymphatiques lors d'une infection ?",
-        "options": [
-          "Une accumulation de liquide sanguin stagnant",
-          "La multiplication intense des lymphocytes stimulés par l'antigène",
-          "L'obstruction des vaisseaux sanguins par le pathogène",
-          "La destruction des globules rouges"
+          "Il n’a pas de noyau",
+          "Il possède un très gros noyau arrondi qui occupe presque toute la cellule",
+          "Il est rouge vif",
+          "Il possède un long flagelle"
         ],
         "correctIndex": 1,
-        "explanation": "Le gonflement (adénopathie) est dû à la prolifération clonale des lymphocytes dans le ganglion au contact de l'antigène."
-      },
-      {
-        "question": "Quel rôle joue le lymphocyte T4 (ou CD4+) dans le système immunitaire ?",
-        "options": [
-          "Il détruit directement les cellules infectées par contact direct",
-          "Il filtre la lymphe et capture les bactéries",
-          "Il coordonne la réponse immunitaire en activant les autres lymphocytes",
-          "Il produit des anticorps circulants"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le lymphocyte T4 est la cellule pivot (auxiliaire) qui active les lymphocytes B et T8 par l'intermédiaire de substances chimiques."
-      },
-      {
-        "question": "Quel organe lymphoïde secondaire filtre principalement le sang et non la lymphe ?",
-        "options": [
-          "Les ganglions lymphatiques",
-          "La rate",
-          "Les amygdales",
-          "Le canal thoracique"
-        ],
-        "correctIndex": 1,
-        "explanation": "La rate est intercalée dans la circulation sanguine pour filtrer le sang et détruire les éléments figurés usés ainsi que les pathogènes."
-      },
-      {
-        "question": "Quel est le devenir des lymphocytes T au sein du thymus ?",
-        "options": [
-          "Ils y sont détruits sans exception",
-          "Ils y subissent une sélection rigoureuse (élimination des cellules inadaptées)",
-          "Ils y sécrètent des anticorps",
-          "Ils s'y transforment en globules rouges"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le thymus assure la sélection positive et négative des lymphocytes T pour s'assurer qu'ils reconnaissent le soi et éliminent le non-soi."
+        "explanation": "Contrairement aux hématies (sans noyau) et aux polynucléaires (noyau lobé), le lymphocyte a un gros noyau rond."
       }
-    ],
-    "fiche_memo": [
-      "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et la maturation des lymphocytes.",
-      "Les organes lymphoïdes secondaires (ganglions, rate, amygdales) sont les lieux de rencontre entre les lymphocytes et les antigènes.",
-      "La lymphe est un liquide circulant qui draine les espaces tissulaires vers les ganglions lymphatiques.",
-      "Le gonflement des ganglions (adénopathie) traduit la multiplication active des lymphocytes en réponse à une infection.",
-      "Le lymphocyte T4 (CD4+) est le chef d'orchestre indispensable de la réponse immunitaire adaptative.",
-      "La rate filtre le sang, tandis que les ganglions filtrent la lymphe."
-    ],
-    "lexique": [
-      {
-        "terme": "Organe lymphoïde primaire",
-        "definition": "Organe (moelle osseuse rouge ou thymus) où naissent et/ou mûrissent les cellules immunitaires."
-      },
-      {
-        "terme": "Organe lymphoïde secondaire",
-        "definition": "Structure (ganglion, rate) où les lymphocytes matures rencontrent les antigènes et initient la réponse immunitaire."
-      },
-      {
-        "terme": "Lymphe",
-        "definition": "Liquide biologique circulant dans les vaisseaux lymphatiques, dérivé du liquide interstitiel."
-      },
-      {
-        "terme": "Adénopathie",
-        "definition": "Augmentation anormale du volume d'un ou plusieurs ganglions lymphatiques, témoignant d'une infection."
-      },
-      {
-        "terme": "Coopération cellulaire",
-        "definition": "Ensemble des interactions de signalisation entre macrophages, lymphocytes T4, lymphocytes B et T8 pour éliminer un agent pathogène."
-      },
-      {
-        "terme": "Thymus",
-        "definition": "Organe lymphoïde primaire situé dans le thorax, indispensable à la maturation des lymphocytes T."
-      }
-    ],
-    "metadata_future": {
-      "wolof_pret": false
-    },
-    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-    "resume_court": "Ce chapitre étudie l'organisation anatomique et fonctionnelle du système immunitaire, en distinguant les organes lymphoïdes primaires (moelle osseuse et thymus) responsables de la production et de la maturation des lymphocytes, et les organes secondaires (ganglions et rate) où se déroule la réponse immunitaire grâce à la coopération cellulaire."
-  },
-  {
-    "id": "3eme-svt-09-groupes-sanguins",
-    "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
-    "matiere": "svt",
-    "numero_chapitre": 9,
-    "titre_chapitre": "Un autre exemple de spécificité immunologique : les groupes sanguins",
-    "duree_heures": 4,
-    "objectifs_pedagogiques": [
-      "Expliquer le mécanisme d'agglutination (antigène + anticorps correspondant).",
-      "Déterminer le groupe sanguin ABO et Rhésus à partir d'un test sur lame.",
-      "Appliquer les règles de compatibilité lors d'une transfusion sanguine."
-    ],
-    "prerequis": [
-      "Notion d'antigène et d'anticorps",
-      "Structure générale du sang (plasma, hématies, leucocytes)"
     ],
     "sections": [
       {
-        "titre": "1. Le système ABO et le facteur Rhésus",
-        "explication_complete": [
-          "Le sang humain est un tissu circulant composé de cellules, dont les globules rouges ou hématies, baignant dans un liquide appelé plasma. À la surface de la membrane des hématies, on trouve des molécules spécifiques appelées agglutinogènes ou antigènes. Dans le plasma, on peut trouver des anticorps naturels appelés agglutinines.",
-          "Le système ABO, découvert par Karl Landsteiner, repose sur la présence ou l'absence de deux antigènes principaux sur les hématies, notés A et B, et de deux anticorps correspondants dans le plasma, notés anti-A et anti-B.",
-          "Un individu possède dans son plasma les anticorps dirigés contre les antigènes qu'il ne possède pas sur ses propres globules rouges. C'est la loi de Landsteiner. Ainsi, un individu du groupe A possède l'antigène A sur ses hématies et les anticorps anti-B dans son plasma.",
-          "Le facteur Rhésus (Rh) constitue un autre système de marquage des hématies. La présence de l'antigène D (ou facteur Rhésus) à la surface des hématies qualifie un individu de Rhésus positif ($Rh^+$). Son absence caractérise un individu de Rhésus négatif ($Rh^-$)."
+        "chiffre": "I",
+        "titre": "Les organes du système immunitaire (organes lymphoïdes)",
+        "chapeau": "Les organes lymphoïdes se répartissent en deux grands groupes selon qu’ils produisent et forment les cellules de défense ou qu’ils accueillent la lutte contre les microbes.",
+        "schema_ids": [
+          "svt-3e-08-organes-cellules"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi de Landsteiner",
-            "contenu": "Dans le système ABO, le plasma d'un individu contient toujours les anticorps (agglutinines) naturels dirigés contre les antigènes (agglutinogènes) absents de la surface de ses propres hématies."
+            "lettre": "A",
+            "titre": "Les organes lymphoïdes centraux (primaires)",
+            "paragraphes": [
+              "Les organes centraux sont les « écoles » où naissent et mûrissent les cellules immunitaires. Ils sont au nombre de deux :",
+              "- La **moelle osseuse rouge** (située à l’intérieur des os plats comme le sternum, le bassin, les côtes et aux extrémités des os longs) : elle produit **toutes les cellules sanguines**, dont l’ensemble des globules blancs (phagocytes, lymphocytes B et futurs lymphocytes T). C’est aussi dans la moelle osseuse que les **lymphocytes B** acquièrent leur maturité.",
+              "- Le **thymus** (petit organe situé dans le thorax, derrière le sternum, très développé chez l’enfant et l’adolescent) : il reçoit des précurseurs venus de la moelle osseuse et assure la maturation des **lymphocytes T**."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Combinaisons phénotypiques du système ABO",
-            "contenu": "Groupe A : Antigène A sur les hématies, Anticorps anti-B dans le plasma. Groupe B : Antigène B sur les hématies, Anticorps anti-A dans le plasma. Groupe AB : Antigènes A et B sur les hématies, Aucun anticorps dans le plasma. Groupe O : Aucun antigène sur les hématies, Anticorps anti-A et anti-B dans le plasma."
+            "lettre": "B",
+            "titre": "Les organes lymphoïdes périphériques (secondaires)",
+            "paragraphes": [
+              "Une fois matures, les lymphocytes quittent les organes centraux et rejoignent les organes lymphoïdes périphériques où ils sont stockés et rencontrent les antigènes :",
+              "- Les **ganglions lymphatiques** (répartis le long des vaisseaux lymphatiques, notamment au cou, aux aisselles et à l’aine) : ils filtrent la lymphe et gonflent lors d’une infection locale.",
+              "- La **rate** (située dans l’abdomen, à gauche sous les côtes) : elle filtre le sang et déclenche des réponses immunitaires contre les microbes véhiculés par le sang.",
+              "- Les **amygdales** (au fond de la gorge) et les **plaques de Peyer** (dans la paroi de l’intestin) : elles protègent les portes d’entrée respiratoires et digestives."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Groupe A} \\rightarrow \\text{Antigène A} + \\text{Anti-B}",
-          "\\text{Groupe B} \\rightarrow \\text{Antigène B} + \\text{Anti-A}",
-          "\\text{Groupe AB} \\rightarrow \\text{Antigènes A et B} + \\text{Aucun anticorps}",
-          "\\text{Groupe O} \\rightarrow \\text{Aucun antigène} + \\text{Anti-A et Anti-B}"
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "LYMPHE ET VAISSEAUX LYMPHATIQUES",
+            "contenu": "La lymphe est un liquide clair issu du plasma sanguin qui baigne les cellules puis circule dans un réseau de vaisseaux lymphatiques jalonnés de ganglions, avant de rejoindre la circulation sanguine."
+          }
         ]
       },
       {
-        "titre": "2. Test d’agglutination au laboratoire",
-        "explication_complete": [
-          "La détermination du groupe sanguin d'un patient se fait par une technique immunologique simple appelée test d'agglutination sur lame. Cette méthode repose sur la réaction spécifique entre un antigène et son anticorps correspondant.",
-          "Le test consiste à mélanger un échantillon de sang total du patient avec des sérums tests de référence contenant des anticorps connus : du sérum anti-A, du sérum anti-B et du sérum anti-D (pour le facteur Rhésus).",
-          "Si l'anticorps du sérum test rencontre l'antigène correspondant présent sur les hématies, il se produit une réaction immunitaire de précipitation visible à l'œil nu ou à la loupe : les hématies s'agglomèrent en amas. C'est l'agglutination.",
-          "L'absence d'agglutination signifie que l'antigène recherché n'est pas présent sur les globules rouges du patient. L'analyse combinée des trois résultats permet d'établir sans équivoque le groupe ABO et le Rhésus."
-        ],
-        "encadres": [
+        "chiffre": "II",
+        "titre": "Les cellules immunitaires (leucocytes) et leurs rôles",
+        "chapeau": "Sur un frottis sanguin coloré, on observe à côté des globules rouges (hématies) plusieurs familles de globules blancs (leucocytes) spécialisés.",
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Interprétation d'un test d'agglutination",
-            "contenu": "On observe la présence ou l'absence de grains rouges (agglutination) dans chaque goutte. Si agglutination avec Anti-A et non Anti-B, le groupe est A. Si agglutination avec les deux, le groupe est AB. Si aucune agglutination avec Anti-A et Anti-B, le groupe est O."
+            "lettre": "A",
+            "titre": "Les phagocytes : première ligne mobile",
+            "paragraphes": [
+              "Les **polynucléaires** (ou granulocytes) possèdent un noyau divisé en plusieurs lobes. Ils sont les plus nombreux parmi les leucocytes circulants et interviennent très vite sur les lieux d’une infection pour phagocyter les bactéries.",
+              "Les **monocytes** circulent dans le sang puis passent dans les tissus où ils grossissent pour devenir des **macrophages**. Ces grands phagocytes nettoient les tissus des microbes et des débris cellulaires, et jouent un rôle clé d’alerte en présentant des fragments d’antigènes aux lymphocytes."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre sérum test et globule rouge",
-            "contenu": "Ne pas confondre les sérums tests utilisés en laboratoire (qui contiennent des anticorps) et les globules rouges du patient (qui portent les antigènes). Une erreur d'interprétation des gouttes sur la lame fausse tout le diagnostic."
+            "lettre": "B",
+            "titre": "Les lymphocytes : spécialistes de l’immunité spécifique",
+            "paragraphes": [
+              "Reconnaissables à leur gros noyau arrondi, les lymphocytes se divisent en deux grandes familles complémentaires :",
+              "- Les **lymphocytes B (LB)** : lorsqu’ils reconnaissent un antigène précis, ils se multiplient et se différencient en plasmocytes qui sécrètent de grandes quantités d’**anticorps** spécifiques dans le plasma.",
+              "- Les **lymphocytes T (LT)** : ils comprennent les **lymphocytes T4 (auxiliaires)**, véritables « chefs d’orchestre » qui stimulent les autres cellules immunitaires, et les **lymphocytes T8 (tueurs ou cytotoxiques)** qui détruisent par contact direct les cellules infectées par un virus."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Antigène A} + \\text{Anti-A} \\rightarrow \\text{Agglutination}"
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "REPÈRE SUR UN FROTTIS SANGUIN",
+            "contenu": "Hématies : nombreuses, sans noyau (transport du dioxygène). Polynucléaires : noyau plurilobé (phagocytose rapide). Monocytes/Macrophages : gros noyau en haricot (phagocytose + alerte). Lymphocytes : gros noyau rond (immunité spécifique)."
+          }
         ]
       },
       {
-        "titre": "3. Règle d’or de la transfusion sanguine",
-        "explication_complete": [
-          "La transfusion sanguine consiste à injecter du sang ou des dérivés sanguins à un patient (receveur) à partir d'un donneur. Pour éviter un accident transfusionnel mortel, il faut impérativement respecter la règle fondamentale de compatibilité.",
-          "La règle d'or de la transfusion stipule que les anticorps (agglutinines) du plasma du receveur ne doivent jamais rencontrer les antigènes (agglutinogènes) correspondants portés par les hématies du donneur. Si cette règle est violée, les hématies du sang transfusé sont détruites par agglutination puis hémolyse dans le système circulatoire du receveur.",
-          "Par conséquent, le groupe O est considéré comme le donneur universel pour le système ABO, car ses hématies ne portent aucun antigène susceptible d'être attaqué par les anticorps du receveur. Inversement, le groupe AB est le receveur universel dans le système ABO car son plasma ne contient aucun anticorps.",
-          "Le même principe s'applique au facteur Rhésus : un donneur $Rh^-$ peut donner à un receveur $Rh^+$ ou $Rh^-$, mais un donneur $Rh^+$ ne peut en principe pas donner à un receveur $Rh^-$ pour éviter l'immunisation."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "Coopération cellulaire et équilibre du système immunitaire",
+        "chapeau": "L’efficacité de la défense repose sur un travail d’équipe permanent entre les différentes cellules immunitaires.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Principe de sécurité transfusionnelle",
-            "contenu": "Le donneur fournit des antigènes (sur ses hématies) et le receveur fournit des anticorps (dans son plasma). Le danger survient si Anticorps du receveur = Antigène du donneur."
+            "lettre": "A",
+            "titre": "Comment les cellules immunitaires coopèrent",
+            "paragraphes": [
+              "Lorsqu’un microbe pénètre dans l’organisme, le **macrophage** le phagocyte et présente des fragments de ses antigènes aux **lymphocytes T4 (auxiliaires)** dans les ganglions lymphatiques.",
+              "Activés, les lymphocytes T4 libèrent des messagers chimiques (interleukines) qui stimulent à la fois la multiplication des **lymphocytes B** (production d’anticorps) et celle des **lymphocytes T8** (destruction des cellules infectées). Sans les lymphocytes T4, la réponse immunitaire spécifique s’effondre : c’est précisément la cible du VIH."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Cas d'incompatibilité transfusionnelle",
-            "contenu": "Un donneur de groupe A possède des antigènes A. Si on le transfuse à un receveur de groupe B (qui possède des anticorps anti-A), les anticorps anti-A du receveur vont agglutiner les hématies du donneur, provoquant un choc transfusionnel."
+            "lettre": "B",
+            "titre": "Numération Formule Sanguine (NFS) et suivi médical au Sénégal",
+            "paragraphes": [
+              "Dans les laboratoires d’analyses médicales (hôpitaux de Dakar, Saint-Louis, Kaolack, Thiès…), la **Numération Formule Sanguine (NFS)** compte les cellules du sang. Chez un adulte sain, on compte environ $4\\,000\\text{ à }10\\,000$ leucocytes par $\\text{mm}^3$ de sang.",
+              "Une augmentation importante des leucocytes (**hyperleucocytose**) oriente le médecin vers une infection en cours. À l’inverse, une chute des lymphocytes (notamment des lymphocytes T4) signale une **immunodéficience** qui expose l’organisme aux infections opportunistes."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Donneur O} \\rightarrow \\text{Compatible avec tous les groupes ABO}",
-          "\\text{Receveur AB} \\rightarrow \\text{Peut recevoir de tous les groupes ABO}"
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "LIEN AVEC LE CHAPITRE SUR LE VIH/SIDA",
+            "contenu": "Les lymphocytes T4 jouent un rôle central de coordination : en les infectant et en les détruisant progressivement, le VIH paralyse toute la coopération immunitaire (anticorps et lymphocytes T tueurs)."
+          }
         ]
+      }
+    ],
+    "conclusion": "Le système immunitaire forme un réseau cohérent couvrant tout le corps : les organes centraux (moelle osseuse et thymus) fabriquent et forment les cellules immunitaires, les organes périphériques (ganglions, rate, amygdales) hébergent leur rencontre avec les antigènes, et la coopération entre macrophages, lymphocytes T4, lymphocytes B et lymphocytes T8 garantit une défense efficace.",
+    "vocabulaire": [
+      {
+        "mot": "Système immunitaire",
+        "sens": "Ensemble des organes, vaisseaux et cellules assurant la défense de l’organisme."
+      },
+      {
+        "mot": "Organes lymphoïdes centraux",
+        "sens": "Moelle osseuse rouge et thymus, lieux de production et de maturation des cellules immunitaires."
+      },
+      {
+        "mot": "Organes lymphoïdes périphériques",
+        "sens": "Ganglions lymphatiques, rate et amygdales, lieux de rencontre entre antigènes et lymphocytes."
+      },
+      {
+        "mot": "Leucocytes",
+        "sens": "Globules blancs du sang comprenant les phagocytes (polynucléaires, monocytes) et les lymphocytes."
+      },
+      {
+        "mot": "Macrophage",
+        "sens": "Grand phagocyte des tissus issu de la transformation d’un monocyte sanguin."
+      },
+      {
+        "mot": "Lymphocyte T4",
+        "sens": "Lymphocyte auxiliaire qui coordonne et stimule les lymphocytes B et T8."
+      },
+      {
+        "mot": "Coopération cellulaire",
+        "sens": "Collaboration indispensable entre macrophages, lymphocytes T4, B et T8 pour éliminer un antigène."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Analyse d'une plaque d'agglutination à l'hôpital de Pikine",
-        "enonce": "Au laboratoire de l'hôpital de Pikine, un technicien réalise un test d'agglutination pour un patient accidenté. Les résultats sur la lame sont les suivants : présence d'agglutination avec le sérum anti-A, absence d'agglutination avec le sérum anti-B, et présence d'agglutination avec le sérum anti-D. Déterminez le groupe sanguin complet de ce patient.",
-        "corrige_etapes": [
-          "Étape 1 : Analyser la réaction avec le sérum anti-A. La présence d'agglutination indique la présence de l'antigène A sur les hématies.",
-          "Étape 2 : Analyser la réaction avec le sérum anti-B. L'absence d'agglutination indique l'absence de l'antigène B.",
-          "Étape 3 : Conclure pour le système ABO. Le patient appartient au groupe A.",
-          "Étape 4 : Analyser la réaction avec le sérum anti-D. La présence d'agglutination indique la présence du facteur Rhésus (antigène D).",
-          "Étape 5 : Conclusion finale. Le groupe sanguin complet du patient est A positif ($A^+$)."
-        ],
-        "necessite_schema": false
+        "niveau": "Application",
+        "titre": "Classer les organes du système immunitaire",
+        "enonce": "Classez les organes suivants en « Organes lymphoïdes centraux » et « Organes lymphoïdes périphériques », puis donnez le rôle principal de chaque catégorie : Thymus, Rate, Moelle osseuse rouge, Ganglions lymphatiques, Amygdales.",
+        "corrige": "- **Organes lymphoïdes centraux** : **Moelle osseuse rouge** et **Thymus** → assurent la production et la maturation des cellules immunitaires.\n- **Organes lymphoïdes périphériques** : **Rate**, **Ganglions lymphatiques** et **Amygdales** → stockent les lymphocytes matures et sont les lieux de rencontre avec les antigènes.",
+        "necessite_schema": true
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Choix du donneur pour une urgence médicale à Thiès",
-        "enonce": "Un patient hospitalisé d'urgence à Thiès est de groupe sanguin B négatif ($B^-$). La banque de sang dispose de quatre poches de sang provenant de donneurs différents : Poche 1 (groupe $O^-$), Poche 2 (groupe $B^+$), Poche 3 (groupe $AB^-$) et Poche 4 (groupe $A^-$). Indiquez quelle(s) poche(s) de sang peut ou peuvent être utilisées en toute sécurité pour ce patient en justifiant chaque cas.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier le profil immunologique du receveur. Le patient est de groupe $B^-$. Ses hématies portent l'antigène B et son plasma contient les anticorps anti-A et anti-D (en cas d'immunisation).",
-          "Étape 2 : Analyser la Poche 1 ($O^-$). Les hématies n'ont ni antigène A, ni B, ni Rhésus. Aucun risque d'agglutination par le plasma du receveur. Compatible.",
-          "Étape 3 : Analyser la Poche 2 ($B^+$). Les hématies portent l'antigène B (acceptable pour un receveur B) mais portent aussi l'antigène Rhésus ($+$). Or le receveur est négatif et pourrait fabriquer des anticorps anti-D. Incompatible pour une transfusion standard en urgence.",
-          "Étape 4 : Analyser la Poche 3 ($AB^-$). Les hématies portent l'antigène A qui sera attaqué par les anti-A du receveur B. Incompatible.",
-          "Étape 5 : Analyser la Poche 4 ($A^-$). Les hématies portent l'antigène A, attaqué par les anti-A du receveur. Incompatible.",
-          "Étape 6 : Conclusion. Seule la poche 1 ($O^-$) est parfaitement sécurisée et utilisable."
-        ],
+        "niveau": "Application",
+        "titre": "Associer chaque cellule immunitaire à sa fonction",
+        "enonce": "Reliez chaque cellule à son rôle principal :\n1. Polynucléaire — 2. Lymphocyte B — 3. Lymphocyte T4 — 4. Lymphocyte T8\n(a) Coordonne et stimule les autres lymphocytes.\n(b) Produit les anticorps spécifiques.\n(c) Détruit par contact les cellules infectées par un virus.\n(d) Réalise une phagocytose rapide des bactéries.",
+        "corrige": "1 → **(d)** (Polynucléaire : phagocytose rapide) ; 2 → **(b)** (Lymphocyte B : production d’anticorps) ; 3 → **(a)** (Lymphocyte T4 : coordination) ; 4 → **(c)** (Lymphocyte T8 : destruction des cellules infectées).",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dilemme transfusionnel et explication scientifique au BFEM",
-        "enonce": "Lors d'une séance de don de sang bénévole organisée dans un lycée de Saint-Louis, un élève de 3ème affirme : 'Puisque je suis de groupe O, je peux recevoir du sang de n'importe quel donneur sans aucun problème'. Critiquez cette affirmation en expliquant les risques encourus par cet élève s'il recevait du sang d'un donneur de groupe A.",
-        "corrige_etapes": [
-          "Étape 1 : Poser le diagnostic de l'affirmation de l'élève. L'affirmation est fausse et inverse les rôles de donneur et de receveur.",
-          "Étape 2 : Définir le profil du groupe O. Un individu de groupe O possède des hématies sans antigène ABO, mais son plasma contient à la fois des anticorps anti-A et des anticorps anti-B.",
-          "Étape 3 : Analyser l'apport de sang de groupe A. Les globules rouges du donneur de groupe A portent l'antigène A à leur surface.",
-          "Étape 4 : Expliquer le mécanisme du conflit immunologique. Lors de la transfusion, les anticorps anti-A présents dans le plasma du receveur de groupe O vont rencontrer et attaquer les antigènes A portés par les hématies du donneur de groupe A.",
-          "Étape 5 : Conclure sur les conséquences. Il se produit une agglutination massive suivie d'une destruction des globules rouges, entraînant un accident transfusionnel grave. L'élève de groupe O est donneur universel, mais il ne peut recevoir que du groupe O."
-        ],
-        "necessite_schema": false
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quel antigène trouve-t-on à la surface des hématies d'un individu de groupe A ?",
-        "options": [
-          "L'antigène B",
-          "L'antigène A",
-          "Les antigènes A et B",
-          "Aucun antigène"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les individus de groupe A possèdent l'antigène A sur leurs hématies et des anticorps anti-B dans leur plasma."
-      },
-      {
-        "question": "Quels anticorps sont présents dans le plasma d'un individu de groupe O ?",
-        "options": [
-          "Anti-A seulement",
-          "Anti-B seulement",
-          "Anti-A et anti-B",
-          "Aucun anticorps"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le groupe O ne possède aucun antigène sur ses globules rouges et présente donc les deux anticorps naturels anti-A et anti-B dans son plasma."
-      },
-      {
-        "question": "Qu'appelle-t-on le phénomène d'agglutination lors d'un test sanguin ?",
-        "options": [
-          "La destruction des globules blancs par phagocytose",
-          "La coagulation normale du plasma en l'absence de caillot",
-          "La formation d'amas suite à la liaison entre antigènes et anticorps correspondants",
-          "La multiplication rapide des plaquettes sanguines"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'agglutination est l'agglomération des hématies due à la réaction spécifique entre un antigène membranaire et son anticorps homologue."
-      },
-      {
-        "question": "Quel groupe sanguin est considéré comme le donneur universel dans le système ABO ?",
-        "options": [
-          "Le groupe AB",
-          "Le groupe A",
-          "Le groupe B",
-          "Le groupe O"
-        ],
-        "correctIndex": 3,
-        "explanation": "Le groupe O est donneur universel car ses hématies ne portent ni antigène A ni antigène B, évitant ainsi toute attaque par le plasma du receveur."
-      },
-      {
-        "question": "Que signifie un test positif avec le sérum anti-D sur une lame ?",
-        "options": [
-          "Le patient est de groupe Rhésus négatif",
-          "Le patient est de groupe Rhésus positif",
-          "Le patient est de groupe O",
-          "Le test n'est pas valide"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le sérum anti-D révèle la présence de l'antigène D. S'il y a agglutination, le patient possède cet antigène et est Rhésus positif."
-      },
-      {
-        "question": "Quel est le risque principal d'une erreur de compatibilité transfusionnelle ?",
-        "options": [
-          "Une simple fatigue passagère",
-          "Une agglutination et une destruction des globules rouges transfusés",
-          "Une augmentation du taux de plaquettes",
-          "Une immunité définitive contre le paludisme"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'incompatibilité entraîne une réaction d'agglutination et d'hémolyse (destruction des hématies) potentiellement fatale."
-      }
-    ],
-    "fiche_memo": [
-      "Les groupes sanguins du système ABO reposent sur la présence ou l'absence des antigènes A et B sur les hématies.",
-      "La loi de Landsteiner stipule qu'on a dans son plasma les anticorps dirigés contre les antigènes qu'on ne possède pas sur ses globules rouges.",
-      "Groupe A = antigène A + anti-B ; Groupe B = antigène B + anti-A ; Groupe AB = antigènes A et B + aucun anticorps ; Groupe O = aucun antigène + anti-A et anti-B.",
-      "Le facteur Rhésus est défini par l'antigène D : présent chez les $Rh^+$, absent chez les $Rh^-$.",
-      "Le test d'agglutination sur lame utilise des sérums tests contenant des anticorps connus pour identifier les antigènes du sang testé.",
-      "Le donneur universel en ABO est le groupe O ; le receveur universel en ABO est le groupe AB.",
-      "La règle d'or transfusionnelle : les anticorps du receveur ne doivent pas rencontrer les antigènes du donneur."
-    ],
-    "lexique": [
-      {
-        "terme": "Agglutinogène",
-        "definition": "Synonyme d'antigène situé à la surface de la membrane des globules rouges."
-      },
-      {
-        "terme": "Agglutinine",
-        "definition": "Anticorps naturel présent dans le plasma capable de se lier à un agglutinogène spécifique."
-      },
-      {
-        "terme": "Agglutination",
-        "definition": "Réaction immunologique se traduisant par la formation d'amas cellulaires lorsque l'antigène rencontre son anticorps."
-      },
-      {
-        "terme": "Sérum test",
-        "definition": "Liquide biologique de référence contenant des anticorps connus, utilisé en laboratoire pour déterminer les groupes sanguins."
-      },
-      {
-        "terme": "Facteur Rhésus",
-        "definition": "Système antigénique additionnel (noté Rh) basé sur la présence ou l'absence de l'antigène D sur les hématies."
-      },
-      {
-        "terme": "Donneur universel",
-        "definition": "Individu de groupe $O^-$ dont les globules rouges peuvent être transfusés à n'importe quel autre groupe sans risque d'agglutination majeure."
-      }
-    ],
-    "metadata_future": {
-      "wolof_pret": false
-    },
-    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-    "resume_court": "Étude approfondie des groupes sanguins (système ABO et facteur Rhésus), du mécanisme immunologique d'agglutination sur lame et des règles fondamentales de sécurité en matière de transfusion sanguine."
-  },
-  {
-    "id": "3eme-svt-10-aide-immunite",
-    "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
-    "matiere": "svt",
-    "numero_chapitre": 10,
-    "titre_chapitre": "Aide à l’immunité",
-    "duree_heures": 4.5,
-    "objectifs_pedagogiques": [
-      "Comparer vaccination et sérothérapie sur tous les critères (but, durée, principe).",
-      "Expliquer l’intérêt des rappels vaccinaux et de la sérovaccination en urgence.",
-      "Comprendre le mode d'action des antibiotiques et l'importance de leur bon usage."
-    ],
-    "prerequis": [
-      "Réaction immunitaire spécifique et non spécifique",
-      "Rôle des lymphocytes B et T",
-      "Notion de mémoire immunitaire"
-    ],
-    "sections": [
-      {
-        "titre": "1. Vaccination et sérothérapie",
-        "explication_complete": [
-          "Face aux agressions microbiennes redoutables, l'organisme peut bénéficier d'une aide externe appelée immunothérapie ou sérothérapie et prophylaxie vaccinale. La vaccination est une méthode préventive qui consiste à introduire dans l'organisme un antigène atténué ou inactivé (vaccin) afin de stimuler le système immunitaire. L'individu produit alors ses propres anticorps spécifiques et développe une mémoire immunitaire durable.",
-          "À l'inverse, la sérothérapie est une méthode curative d'urgence. Elle consiste à injecter des anticorps préconçus (sérum) prélevés sur un animal ou un donneur immunisé. Cette immunité est dite passive, car le malade ne fabrique pas lui-même ses anticorps. Elle est immédiate mais de courte durée, les anticorps étant progressivement éliminés par l'organisme."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Différence fondamentale entre vaccin et sérum",
-            "contenu": "Le vaccin apporte des antigènes pour déclencher une réaction active et lente. Le sérum apporte des anticorps pour assurer une protection passive et immédiate."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Cas pratique au dispensaire de Pikine",
-            "contenu": "Un enfant de 3 mois reçoit une injection de BCG contre la tuberculose. S'agit-il d'une vaccination ou d'une sérothérapie ? Justifier.",
-            "conclusion": "Il s'agit d'une vaccination car le vaccin introduit l'agent atténué pour stimuler durablement les défenses de l'enfant."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. Rappels vaccinaux et sérovaccination",
-        "explication_complete": [
-          "L'efficacité d'une vaccination n'est pas toujours définitive après la première injection. Pour maintenir un taux d'anticorps protecteur dans le sang, des injections ultérieures appelées rappels vaccinaux sont nécessaires. Ces rappels réactivent les lymphocytes mémoires et amplifient la réponse immunitaire secondaire, caractérisée par une production massive et rapide d'anticorps.",
-          "Dans certaines situations d'urgence absolue, comme une blessure souillée par de la terre pouvant transmettre le bacille tétanique, la vaccination seule est trop lente pour sauver le patient. On pratique alors une sérovaccination. Elle associe l'injection immédiate d'un sérum antitétanique (protection instantanée) et l'injection d'un vaccin antitétanique (protection à long terme grâce à la stimulation de la production d'anticorps par l'organisme)."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Conduite à tenir en cas de blessure suspecte",
-            "contenu": "En cas de plaie souillée chez un patient au statut vaccinal incertain à l'hôpital de Saint-Louis, le protocole d'urgence exige l'administration simultanée et en des points différents du corps d'une sérothérapie et d'une primo-vaccination."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Risque lié aux sérums d'origine animale",
-            "contenu": "Les sérums hétérologues (provenant d'animaux comme le cheval) peuvent provoquer des réactions d'hypersensibilité graves, telles qu'un choc anaphylactique. D'où l'importance de privilégier les sérums homologues humains lorsque cela est possible."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Antibiothérapie et asepsie",
-        "explication_complete": [
-          "L'antibiothérapie consiste à utiliser des substances chimiques naturelles ou de synthèse, appelées antibiotiques, pour détruire les bactéries (action bactéricide) ou bloquer leur multiplication (action bactériostatique). Il est fondamental de souligner qu'un antibiotique est totalement inefficace contre les virus.",
-          "L'utilisation abusive ou incorrecte des antibiotiques (arrêt prématuré du traitement, automédication) favorise l'émergence de souches bactériennes résistantes, posant un problème de santé publique majeur au Sénégal et dans le monde. L'asepsie, quant à elle, regroupe l'ensemble des mesures préventives visant à empêcher la contamination d'un milieu par des micro-organismes pathogènes."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Inefficacité des antibiotiques sur les infections virales",
-            "contenu": "La grippe, le rhume ou le SIDA sont causés par des virus. Prescrire ou consommer des antibiotiques pour ces affections est inutile et dangereux."
-          }
-        ],
-        "formules": []
-      }
-    ],
-    "exercices": [
-      {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Comparaison des cinétiques immunitaires",
-        "enonce": "On injecte à un cobaye un antigène A au jour J0, puis le même antigène A au jour J30. Parallèlement, on injecte un sérum immun le jour J0 à un autre cobaye. Décrire et comparer l'évolution de la concentration des anticorps dans le sang des deux cobayes.",
-        "corrige_etapes": [
-          "Première étape : Analyser la courbe du cobaye vacciné. On observe une réponse primaire lente et de faible amplitude après J0, suivie d'une réponse secondaire très rapide et de forte amplitude après J30 grâce aux cellules mémoire.",
-          "Seconde étape : Analyser la courbe du cobaye ayant reçu le sérum. La quantité d'anticorps est maximale immédiatement après l'injection, puis décroît régulièrement jusqu'à l'annulation complète.",
-          "Troisième étape : Conclure sur la différence de durabilité et de mode d'action."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Graphique représentant la concentration d'anticorps en fonction du temps pour une vaccination (courbe avec pic primaire puis pic secondaire élevé) et pour une sérothérapie (pic immédiat puis décroissance exponentielle)."
-      },
-      {
-        "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Gestion d'une urgence médicale à Thiès",
-        "enonce": "Un artisan menuisier se blesse profondément à la main avec un clou rouillé dans son atelier à Thiès. Il n'a pas mis à jour son carnet de vaccination depuis 12 ans. Le médecin urgentiste lui administre un traitement combiné. Expliquer la nature de ce traitement et son fondement immunologique.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier le risque encouru par le menuisier (infection par la toxine tétanique).",
-          "Étape 2 : Justifier l'administration du sérum antitétanique pour neutraliser immédiatement les toxines circulantes (action curative et passive).",
-          "Étape 3 : Justifier l'administration simultanée du vaccin antitétanique pour stimuler les lymphocytes B et induire une production durable d'anticorps protecteurs (sérovaccination)."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Analyse d'une antibiorésistance en milieu hospitalier",
-        "enonce": "Dans un centre de santé à Dakar, un patient souffrant d'une angine se voit prescrire de l'amoxicilline pour 3 jours au lieu de 7 jours. Au bout de 5 jours, les symptômes reviennent avec plus de virulence. Expliquer scientifiquement cet échec thérapeutique.",
-        "corrige_etapes": [
-          "Étape 1 : Rappeler le rôle d'un antibiotique (détruire ou inhiber les bactéries).",
-          "Étape 2 : Expliquer que l'arrêt prématuré du traitement élimine les bactéries les plus fragiles mais laisse survivre les souches bactériennes présentant une résistance naturelle ou acquise.",
-          "Étape 3 : Conclure sur la sélection des mutants résistants responsables de la recrudescence de l'infection."
-        ],
-        "necessite_schema": false
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quel est le principal caractère d'une vaccination ?",
-        "options": [
-          "Curatif et immédiat",
-          "Préventif et durable",
-          "Passif et temporaire",
-          "Efficace contre les virus uniquement"
-        ],
-        "correctIndex": 1,
-        "explanation": "La vaccination est une méthode préventive qui stimule durablement le système immunitaire grâce à la mémoire immunitaire."
-      },
-      {
-        "question": "Que contient un sérum thérapeutique ?",
-        "options": [
-          "Des antigènes atténués",
-          "Des toxines vivantes",
-          "Des anticorps spécifiques",
-          "Des antibiotiques"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le sérum contient des anticorps préconçus capables de neutraliser immédiatement un antigène ou une toxine."
-      },
-      {
-        "question": "Pourquoi réalise-t-on des rappels vaccinaux ?",
-        "options": [
-          "Pour détruire les antibiotiques",
-          "Pour réactiver les lymphocytes mémoire et maintenir un taux d'anticorps suffisant",
-          "Pour remplacer la sérothérapie",
-          "Pour immuniser contre toutes les maladies"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les rappels permettent d'entretenir la réponse immunitaire secondaire et d'assurer une protection à long terme."
-      },
-      {
-        "question": "Qu'associe-t-on lors d'une sérovaccination d'urgence contre le tétanos ?",
-        "options": [
-          "Deux vaccins différents",
-          "Un sérum et un antibiotique",
-          "Un sérum et un vaccin",
-          "Deux sérums d'origines animales"
-        ],
-        "correctIndex": 2,
-        "explanation": "La sérovaccination associe un apport immédiat d'anticorps (sérum) et une stimulation à long terme (vaccin)."
-      },
-      {
-        "question": "Quel est le mode d'action des antibiotiques ?",
-        "options": [
-          "Ils détruisent les cellules infectées par les virus",
-          "Ils agissent sur les bactéries en bloquant leur prolifération ou en les tuant",
-          "Ils renforcent directement la mémoire immunitaire",
-          "Ils remplacent les anticorps du sérum"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les antibiotiques ciblent spécifiquement les bactéries, sans aucun effet sur les virus."
-      }
-    ],
-    "fiche_memo": [
-      "La vaccination est préventive, active, lente et durable grâce à la mémoire immunitaire.",
-      "La sérothérapie est curative, passive, immédiate et brève.",
-      "Les rappels vaccinaux sont indispensables pour maintenir l'efficacité de la protection immunitaire.",
-      "La sérovaccination est indispensable en urgence pour les plaies tétanigènes.",
-      "Les antibiotiques sont inefficaces contre les infections virales.",
-      "Le mésusage des antibiotiques conduit à l'antibiorésistance."
-    ],
-    "lexique": [
-      {
-        "terme": "Vaccination",
-        "definition": "Introduction d'un antigène atténué pour stimuler la production d'anticorps et créer une mémoire immunitaire."
-      },
-      {
-        "terme": "Sérothérapie",
-        "definition": "Injection d'anticorps préformés pour assurer une protection curative immédiate mais temporaire."
-      },
-      {
-        "terme": "Sérovaccination",
-        "definition": "Association simultanée d'un sérum et d'un vaccin en situation d'urgence."
-      },
-      {
-        "terme": "Antibiotique",
-        "definition": "Substance chimique qui détruit les bactéries ou bloque leur prolifération."
-      },
-      {
-        "terme": "Antibiorésistance",
-        "definition": "Capacité des bactéries à résister à l'action des antibiotiques suite à des mutations ou un mauvais usage."
-      }
-    ],
-    "metadata_future": {
-      "wolof_pret": false
-    },
-    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-    "resume_court": "Etude approfondie des méthodes d'aide à l'immunité, comparant la vaccination préventive et active à la sérothérapie curative et passive, tout en abordant les rappels, la sérovaccination et l'antibiothérapie."
-  },
-  {
-    "id": "3eme-svt-11-vih-sida",
-    "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
-    "matiere": "svt",
-    "numero_chapitre": 11,
-    "titre_chapitre": "Dysfonctionnement du système immunitaire : cas de l’infection au VIH/sida",
-    "duree_heures": 4.5,
-    "objectifs_pedagogiques": [
-      "Expliquer pourquoi le VIH affaiblit tout le système immunitaire en ciblant la destruction des lymphocytes T4.",
-      "Distinguer la séropositivité asymptomatique et le stade sida déclaré marqué par l'apparition de maladies opportunistes.",
-      "Connaître les voies de transmission, les gestes sans risque et les moyens de prévention efficaces.",
-      "Comprendre l'importance du dépistage précoce et de l'accès universel aux traitements antirétroviraux (ARV)."
-    ],
-    "prerequis": [
-      "Notions de base sur le système immunitaire (reconnaissance du soi et du non-soi, acteurs de l'immunité).",
-      "Rôle des globules blancs, en particulier des lymphocytes et de la phagocytose.",
-      "Notion d'agent pathogène (bactéries, virus)."
-    ],
-    "sections": [
-      {
-        "titre": "1. Le mode d'action du VIH et sa cible privilégiée : les lymphocytes T4",
-        "explication_complete": [
-          "Le Virus de l'Immunodéficience Humaine (VIH) est un rétrovirus particulièrement redoutable qui infecte l'organisme humain. Contrairement à de nombreux autres agents pathogènes qui ciblent divers organes, le VIH présente un tropisme exclusif et destructeur pour les cellules porteuses de la molécule de surface appelée CD4. Parmi ces cellules, les lymphocytes T4 (LT4) constituent la cible principale et indispensable du système immunitaire adaptatif.",
-          "Le cycle viral débute par la fixation de la glycoprotéine de l'enveloppe du VIH (la gp120) aux récepteurs CD4 situés à la surface du lymphocyte T4, ainsi qu'à des corécepteurs membranaires. Une fois la fixation réalisée, la membrane du virus fusionne avec celle de la cellule hôte, permettant ainsi l'injection du matériel génétique viral (l'ARN viral) et des enzymes nécessaires à sa réplication, notamment la transcriptase inverse.",
-          "La transcriptase inverse est une enzyme clé qui permet de transcrire l'ARN viral en ADN proviral. Cet ADN viral nouvellement synthétisé pénètre ensuite dans le noyau de la cellule infectée et s'intègre à l'ADN chromosomique du lymphocyte T4 grâce à une autre enzyme virale, l'intégrase. À partir de ce moment, le lymphocyte T4 détourne sa propre machinerie cellulaire pour produire de nouvelles copies du virus.",
-          "La production massive de nouveaux virions conduit inévitablement à la destruction progressive des lymphocytes T4. Cette destruction s'effectue selon plusieurs mécanismes : la lyse cellulaire directe liée au bourgeonnement viral intense, l'apoptose (mort cellulaire programmée) induite par la présence de protéines virales, et l'action cytotoxique des lymphocytes T huit (LT8) qui détruisent leurs propres cellules infectées. La chute du taux de lymphocytes T4 dans le sang marque le début d'un effondrement généralisé des défenses immunitaires, puisque les LT4 jouent le rôle de chefs d'orchestre coordonnant l'ensemble de la réponse immunitaire à médiation humorale et cellulaire."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Spécificité de la cible immunitaire",
-            "contenu": "Le VIH détruit spécifiquement les lymphocytes T4 (LT4). Or, les LT4 coordonnent la production d'anticorps par les lymphocytes B et l'activation des lymphocytes T cytotoxiques. Leur destruction paralyse donc l'ensemble du système immunitaire adaptatif."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Une confusion fréquente",
-            "contenu": "Il ne faut pas confondre le VIH et le sida. Le VIH désigne le virus responsable de l'infection, tandis que le sida (Syndrome d'ImmunoDéficience Acquise) correspond au stade terminal et critique de la maladie, caractérisé par l'effondrement des défenses immunitaires."
-          }
-        ],
-        "formules": [
-          "\\text{ARN viral} \\xrightarrow{\\text{Transcriptase inverse}} \\text{ADN proviral}",
-          "\\text{Chute des LT4} \\implies \\text{Effondrement immunitaire}"
-        ]
-      },
-      {
-        "titre": "2. Évolution de l'infection : de la primo-infection au stade sida",
-        "explication_complete": [
-          "L'évolution naturelle de l'infection par le VIH chez une personne non traitée se déroule en trois grandes phases chronologiques bien distinctes : la primo-infection, la phase asymptomatique (ou de séropositivité) et le stade sida déclaré.",
-          "La primo-infection survient quelques semaines après la contamination. Elle correspond à la multiplication rapide du virus dans l'organisme. Sur le plan biologique, on observe une charge virale extrêmement élevée associée à une baisse transitoire du taux de lymphocytes T4. Cliniquement, cette phase peut passer inaperçue ou se manifester par des symptômes grippaux bénins (fièvre, fatigue, adénopathies, éruptions cutanées). C'est durant cette période que l'organisme produit des anticorps spécifiques dirigés contre les antigènes du VIH : c'est la séroconversion.",
-          "La phase asymptomatique, ou phase de séropositivité, succède à la primo-infection. Elle peut durer de nombreuses années (souvent entre 5 et 10 ans, voire plus). Durant cette longue période, la personne contaminée ne présente aucun symptôme apparent, ce qui favorise la transmission involontaire du virus. Biologiquement, le système immunitaire maintient une lutte acharnée : la charge virale diminue pour se stabiliser à un niveau bas, tandis que le taux de lymphocytes T4 décroît lentement mais régulièrement.",
-          "Le stade sida (Syndrome d'ImmunoDéficience Acquise) constitue l'étape finale de l'infection non traitée. Le taux de lymphocytes T4 s'effondre en dessous du seuil critique de $200\\text{ cellules/}\\mu\\text{L}$ de sang. Le système immunitaire ne peut plus assurer son rôle de protection. L'organisme devient alors la proie de maladies opportunistes, c'est-à-dire des infections bénignes chez un individu sain (candidose buccale, pneumocystis, tuberculose, toxoplasmose cérébrale) ou des cancers rares (sarcome de Kaposi) qui deviennent mortels en l'absence de soins adaptés."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Interprétation d'un profil sérologique et immunologique",
-            "contenu": "Pour suivre l'évolution de la maladie, les médecins mesurent deux paramètres fondamentaux :\n1. La charge virale : quantité de copies d'ARN viral par millilitre de sang.\n2. Le taux de lymphocytes T4 : nombre de cellules immunitaires par microlitre de sang.\nUne augmentation de la charge virale associée à une chute des LT4 indique une aggravation de l'infection."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse de cas clinique à l'hôpital de Dakar",
-            "contenu": "Un patient présente une charge virale très faible, un taux de LT4 à $700\\text{/}\\mu\\text{L}$ et aucun symptôme clinique depuis 4 ans. \nAnalyse : Ce patient se trouve en phase asymptomatique de séropositivité. Il est porteur du virus mais ne manifeste aucun signe de la maladie, bien qu'il puisse transmettre le VIH.",
-            "conclusion": "La séropositivité n'est pas le sida."
-          }
-        ],
-        "formules": [
-          "\\text{Stade Sida} \\iff [\\text{LT4}] < 200\\text{/}\\mu\\text{L}"
-        ]
-      },
-      {
-        "titre": "3. Modes de transmission, prévention et prise en charge médicale",
-        "explication_complete": [
-          "La transmission du VIH s'effectue exclusivement par le biais de certains fluides corporels contaminés : le sang, le sperme, les sécrétions vaginales et le lait maternel. Au Sénégal, comme dans le reste du monde, les trois principales voies de transmission sont la voie sexuelle (rapports sexuels non protégés avec un partenaire séropositif), la voie sanguine (transfusion de produits sanguins non contrôlés, partage de seringues ou d'objets tranchants souillés) et la voie de la transmission Mère-Enfant (durant la grossesse, l'accouchement ou l'allaitement maternel).",
-          "Il est scientifiquement capital de rappeler les gestes sans aucun risque de transmission : le contact cutané, les poignées de main, les embrassades, le partage de repas, de vaisselle, de vêtements, ainsi que les piqûres d'insectes (comme les moustiques). Le virus ne survit pas longtemps hors du corps humain et ne se transmet pas par l'eau ou l'air.",
-          "La prévention repose sur une stratégie combinée et rigoureuse : l'utilisation systématique et correcte du préservatif masculin ou féminin lors de tout rapport sexuel, le dépistage volontaire et régulier pour connaître son statut sérologique, le respect des règles d'asepsie dans les structures de santé (stérilisation du matériel, tests systématiques des dons de sang), et l'accès aux traitements antirétroviraux (ARV) pour les femmes enceintes séropositives afin d'interrompre la transmission mère-enfant.",
-          "Les traitements antirétroviraux (ARV) constituent une révolution médicale majeure. Bien qu'ils ne permettent pas d'éliminer totalement le virus niché dans les réservoirs profonds de l'organisme, les ARV bloquent la réplication virale à différentes étapes du cycle du VIH (inhibition de la transcriptase inverse, de la protéase ou de l'intégrase). Grâce à une trithérapie bien suivie, la charge virale sanguine peut devenir indétectable. Une charge virale indétectable signifie qu'elle est si basse qu'elle ne peut plus être transmise sexuellement (concept TasP : Treatment as Prevention). Cela permet aux personnes vivant avec le VIH (PVVIH) de mener une vie longue, stable et productive."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Voies de transmission exclusives",
-            "contenu": "Le VIH ne se transmet que par le sang, le sperme, les sécrétions vaginales et le lait maternel. Les autres fluides (salive, sueur, larmes) ne transmettent pas le virus."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Stigmatisation et discrimination",
-            "contenu": "La lutte contre le VIH/sida ne se limite pas à la médecine. Elle exige également un combat acharné contre la stigmatisation et la discrimination envers les personnes séropositives, afin de garantir leur intégration sociale, professionnelle et leur accès aux soins sans crainte."
-          }
-        ],
-        "formules": [
-          "\\text{Charge virale indétectable} \\implies \\text{Non-transmission sexuelle (TasP)}"
-        ]
-      }
-    ],
-    "exercices": [
-      {
-        "numero": 1,
-        "type": "Application",
-        "titre": "Identification des voies de transmission",
-        "enonce": "Au cours d'une séance de sensibilisation dans un collège à Thiès, un élève affirme que l'on peut attraper le VIH en partageant un bol de riz ou en se faisant piquer par un moustique. Expliquez scientifiquement pourquoi cette affirmation est fausse en citant les modes réels de transmission.",
-        "corrige_etapes": [
-          "Étape 1 : Réfuter l'affirmation en rappelant que le partage de repas et les piqûres d'insectes ne permettent pas la transmission du VIH.",
-          "Étape 2 : Justifier l'absence de transmission par moustique en expliquant que le virus ne se multiplie pas chez l'insecte et que le moustique n'injecte pas le sang du précédent piqué.",
-          "Étape 3 : Énumérer les trois voies réelles de transmission du VIH : la voie sexuelle, la voie sanguine et la voie de la transmission mère-enfant."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Analyse de l'évolution cellulaire au cours de l'infection",
-        "enonce": "Le tableau ci-dessous indique l'évolution du taux de lymphocytes T4 et de la charge virale chez un patient non traité au fil des ans.\nAnnée 0 (Primo-infection) : LT4 = 800/uL, Charge virale = Très élevée.\nAnnée 3 (Phase asymptomatique) : LT4 = 500/uL, Charge virale = Faible.\nAnnée 8 (Stade Sida) : LT4 = 150/uL, Charge virale = Très élevée.\nAnalysez ces données et expliquez la corrélation entre la baisse des LT4 et l'apparition des maladies opportunistes à l'année 8.",
-        "corrige_etapes": [
-          "Étape 1 : Observer l'évolution inverse entre la charge virale et le taux de lymphocytes T4 au cours du temps.",
-          "Étape 2 : Noter qu'à l'année 8, le taux de lymphocytes T4 chute en dessous du seuil critique de 200 cellules/uL.",
-          "Étape 3 : Conclure que la disparition quasi-totale des LT4 paralyse le système immunitaire, laissant le champ libre aux maladies opportunistes."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Courbe montrant l'évolution croisée de la charge virale (pic initial puis plateau bas puis explosion au stade sida) et du taux de lymphocytes T4 (chute initiale, décroissance lente, puis effondrement sous 200/uL)."
-      },
-      {
-        "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Mode d'action des antirétroviraux (ARV)",
-        "enonce": "Les traitements antirétroviraux modernes associent plusieurs molécules (trithérapie). L'une de ces classes de médicaments, les inhibiteurs de la transcriptase inverse, empêche la conversion de l'ARN viral en ADN proviral. Expliquez en quoi cette étape est fondamentale pour empêcher la prolifération du VIH dans l'organisme.",
-        "corrige_etapes": [
-          "Étape 1 : Rappeler que le VIH est un rétrovirus dont le matériel génétique est sous forme d'ARN.",
-          "Étape 2 : Expliquer que pour infecter durablement la cellule et se multiplier, l'ARN viral doit obligatoirement être transformé en ADN proviral grâce à la transcriptase inverse.",
-          "Étape 3 : Déduire que bloquer cette enzyme par les ARV empêche l'intégration de l'ADN viral dans le noyau des lymphocytes T4, stoppant ainsi la production de nouveaux virus."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Expérience sur le rôle du thymus (souris « nude »)",
+        "enonce": "Certaines souris naissent sans thymus (souris athymiques ou « nude »). On constate qu’elles possèdent des phagocytes et des lymphocytes B, mais aucun lymphocyte T mature. Elles ne peuvent pas rejeter une greffe de peau étrangère et résistent très mal aux infections virales.\n1. Quel rôle du thymus cette observation confirme-t-elle ?\n2. Expliquez pourquoi ces souris ne rejettent pas les greffes étrangères.",
+        "corrige": "1. L’absence de lymphocytes T chez une souris sans thymus confirme que le **thymus est indispensable à la maturation des lymphocytes T**.\n2. Le rejet de greffe (et la lutte contre les virus) dépend de la réponse spécifique à médiation cellulaire assurée par les **lymphocytes T** : en leur absence, la souris ne peut détruire les cellules étrangères de la greffe.",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Campagne de santé publique et gestion d'une situation à risque",
-        "enonce": "À Saint-Louis, une jeune femme enceinte apprend lors de son premier bilan prénatal qu'elle est séropositive pour le VIH. Paniquée, elle craint pour la santé de son futur bébé et envisage de ne pas se rendre aux consultations suivantes. En tant que conseiller en santé, rédigez une note argumentée lui expliquant comment les mesures médicales actuelles (traitements ARV et suivi) permettent de protéger son enfant et de préserver sa propre santé.",
-        "corrige_etapes": [
-          "Étape 1 : Rassurer la patiente en soulignant que la séropositivité n'est pas une fatalité et qu'un suivi médical rigoureux garantit une vie normale.",
-          "Étape 2 : Expliquer le mécanisme de la prévention de la transmission mère-enfant (PTME) grâce à la prise d'antirétroviraux pendant la grossesse et l'accouchement.",
-          "Étape 3 : Mentionner les précautions post-natales (choix de l'allaitement ou du lait artificiel selon les recommandations médicales) pour éliminer tout risque de contamination du nouveau-né."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Interprétation d’une Numération Formule Sanguine (NFS)",
+        "enonce": "Un collégien de Kaolack consulte pour une forte angine avec fièvre et ganglions gonflés au cou. Sa NFS donne : Hématies = $4{,}8 \\times 10^6 /\\text{mm}^3$ (normale : $4{,}5\\text{ à }5{,}5 \\times 10^6$) ; Leucocytes = $16\\,500 /\\text{mm}^3$ (normale : $4\\,000\\text{ à }10\\,000$).\n1. Comparez les résultats du patient aux valeurs normales.\n2. Comment expliquez-vous simultanément le taux élevé de leucocytes et le gonflement des ganglions du cou ?",
+        "corrige": "1. Le taux d’hématies est **normal**, mais le taux de leucocytes est **fortement élevé** ($16\\,500$ contre $10\\,000$ maximum : hyperleucocytose).\n2. L’organisme combat une **infection de la gorge** : la moelle osseuse et les ganglions du cou (organes périphériques proches de l’infection) produisent et multiplient activement les globules blancs pour éliminer les microbes.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Expériences sur l’origine des lymphocytes (irradiation et greffe)",
+        "enonce": "On irradie des souris adultes pour détruire toutes leurs cellules immunitaires (souris sans défenses), puis on constitue trois lots :\n- Lot 1 : souris irradiées + greffe de moelle osseuse uniquement → production de phagocytes, de LB et de LT (défense restaurée).\n- Lot 2 : souris irradiées auxquelles on a retiré le thymus + greffe de moelle osseuse → production de phagocytes et de LB, mais absence de LT.\n- Lot 3 : souris irradiées sans aucune greffe → mort rapide par infection.\n\n1. Que montre la comparaison entre le lot 1 et le lot 3 ?\n2. Que montre la comparaison entre le lot 1 et le lot 2 ?\n3. Déduisez-en le rôle exact de la moelle osseuse et celui du thymus.",
+        "corrige": "1. La comparaison Lot 1 / Lot 3 montre que la **moelle osseuse** suffit à reconstituer l’ensemble des cellules immunitaires chez une souris possédant un thymus.\n2. La comparaison Lot 1 / Lot 2 montre qu’en l’absence de thymus, la moelle osseuse produit toujours les phagocytes et les lymphocytes B, mais **ne peut plus fournir de lymphocytes T matures**.\n3. **Conclusion** : la moelle osseuse est le lieu d’origine de toutes les cellules immunitaires et de maturation des **LB**, tandis que le **thymus** est indispensable à la maturation des **LT**.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Mise en évidence de la coopération cellulaire",
+        "enonce": "On met en culture des cellules immunitaires en présence d’un antigène X (globules rouges de mouton) dans quatre milieux différents et on mesure la production d’anticorps anti-X :\n- Milieu 1 : Macrophages seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 2 : Lymphocytes B seuls + Antigène X → Production très faible.\n- Milieu 3 : Lymphocytes T4 seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 4 : Macrophages + Lymphocytes T4 + Lymphocytes B + Antigène X → Production massive d’anticorps.\n\n1. Quelles cellules sont réellement capables de fabriquer les anticorps ? Justifiez à l’aide des milieux 1, 2 et 3.\n2. Pourquoi la production est-elle massive dans le milieu 4 ?\n3. Quel phénomène immunologique fondamental cette expérience illustre-t-elle ?",
+        "corrige": "1. Seuls les **lymphocytes B** fabriquent les anticorps : ni les macrophages seuls (milieu 1) ni les LT4 seuls (milieu 3) n’en produisent, alors que les LB seuls en produisent faiblement (milieu 2).\n2. Dans le milieu 4, les macrophages présentent l’antigène aux **LT4**, qui stimulent fortement la multiplication et la transformation des **LB** en producteurs massifs d’anticorps.\n3. Cette expérience illustre la **coopération cellulaire**, indispensable à une réponse immunitaire spécifique efficace.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la principale cellule cible du VIH dans l'organisme humain ?",
+        "question": "Quels sont les deux organes lymphoïdes centraux chez l’Homme ?",
         "options": [
-          "Les globules rouges",
-          "Les lymphocytes T4",
+          "La rate et les amygdales",
+          "La moelle osseuse rouge et le thymus",
+          "Le foie et les reins",
+          "Les ganglions et les poumons"
+        ],
+        "correctIndex": 1,
+        "explanation": "La moelle osseuse rouge et le thymus sont les deux organes lymphoïdes centraux (primaires)."
+      },
+      {
+        "question": "Où naissent les lymphocytes B et T ?",
+        "options": [
+          "Dans les ganglions",
+          "Dans la moelle osseuse rouge",
+          "Dans la rate",
+          "Dans le cœur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toutes les cellules sanguines, y compris les LB et LT, naissent dans la moelle osseuse rouge."
+      },
+      {
+        "question": "Où les lymphocytes B achèvent-ils leur maturation ?",
+        "options": [
+          "Dans le thymus",
+          "Dans la moelle osseuse rouge",
+          "Dans la vessie",
+          "Dans l’estomac"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les lymphocytes B naissent et mûrissent dans la moelle osseuse rouge (B = Bone marrow)."
+      },
+      {
+        "question": "Où les lymphocytes T achèvent-ils leur maturation ?",
+        "options": [
+          "Dans le thymus",
+          "Dans la rate",
+          "Dans les amygdales",
+          "Dans les reins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les lymphocytes T migrent de la moelle osseuse vers le thymus pour devenir matures."
+      },
+      {
+        "question": "Quel organe lymphoïde périphérique filtre principalement le sang ?",
+        "options": [
+          "Le thymus",
+          "La rate",
+          "Les amygdales",
+          "La moelle osseuse"
+        ],
+        "correctIndex": 1,
+        "explanation": "La rate filtre le sang ; les ganglions lymphatiques filtrent la lymphe."
+      },
+      {
+        "question": "Où rencontre-t-on principalement les ganglions lymphatiques ?",
+        "options": [
+          "Uniquement dans le cerveau",
+          "Au cou, aux aisselles et à l’aine",
+          "Dans les os des doigts",
+          "À l’intérieur des globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les ganglions jalonnent les vaisseaux lymphatiques, notamment au cou, aux aisselles et à l’aine."
+      },
+      {
+        "question": "De quelle cellule sanguine proviennent les macrophages des tissus ?",
+        "options": [
+          "Des hématies",
+          "Des monocytes",
+          "Des plaquettes",
+          "Des lymphocytes B"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les monocytes passent du sang dans les tissus où ils se transforment en macrophages."
+      },
+      {
+        "question": "Quel leucocyte joue le rôle de « chef d’orchestre » en stimulant les LB et les LT8 ?",
+        "options": [
+          "Le polynucléaire",
+          "Le lymphocyte T4 (auxiliaire)",
+          "L’hématie",
+          "La plaquette"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les lymphocytes T4 activent et coordonnent les lymphocytes B et T8."
+      },
+      {
+        "question": "Quelle anomalie sur une NFS signale souvent une infection bactérienne en cours ?",
+        "options": [
+          "Une forte augmentation du nombre de leucocytes",
+          "Une disparition totale des hématies",
+          "Une absence de plasma",
+          "Une baisse de la température"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’hyperleucocytose traduit la mobilisation des globules blancs face à une infection."
+      },
+      {
+        "question": "Que permet la lymphe dans le système immunitaire ?",
+        "options": [
+          "De digérer les lipides dans l’estomac",
+          "De faire circuler les lymphocytes et de drainer les antigènes vers les ganglions",
+          "De fabriquer l’urine",
+          "De coaguler le sang"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les vaisseaux lymphatiques transportent la lymphe et les cellules immunitaires vers les ganglions."
+      },
+      {
+        "question": "Les plaques de Peyer protègent particulièrement :",
+        "options": [
+          "La paroi de l’intestin",
+          "La rétine de l’œil",
+          "Les os du crâne",
+          "Les reins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les plaques de Peyer sont des amas lymphoïdes situés dans la paroi de l’intestin grêle."
+      },
+      {
+        "question": "Sans coopération avec les lymphocytes T4, la production d’anticorps par les LB est :",
+        "options": [
+          "Inchangée",
+          "Très fortement diminuée",
+          "Multipliée par dix",
+          "Transformée en phagocytose"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les LT4 sont indispensables pour stimuler efficacement les LB et les LT8."
+      }
+    ],
+    "fiche_memo": [
+      "Organes centraux (primaires) : Moelle osseuse rouge (naissance de tous les leucocytes + maturation LB) et Thymus (maturation LT).",
+      "Organes périphériques (secondaires) : Ganglions lymphatiques (filtrent la lymphe), Rate (filtre le sang), Amygdales et plaques de Peyer.",
+      "Deux grandes familles de leucocytes : Phagocytes (polynucléaires, monocytes/macrophages) et Lymphocytes (LB, LT4, LT8).",
+      "Coopération cellulaire : Macrophage présente l’antigène → LT4 active LB (anticorps) et LT8 (lyse des cellules infectées).",
+      "NFS normale : $4\\,000\\text{ à }10\\,000$ leucocytes/$\\text{mm}^3$ ; une hausse évoque une infection."
+    ],
+    "lexique": [
+      {
+        "terme": "Thymus",
+        "definition": "Organe lymphoïde central situé derrière le sternum où mûrissent les lymphocytes T."
+      },
+      {
+        "terme": "Rate",
+        "definition": "Organe lymphoïde périphérique abdominal qui filtre le sang et stocke des lymphocytes."
+      },
+      {
+        "terme": "Ganglion lymphatique",
+        "definition": "Petit organe en forme de haricot situé sur les vaisseaux lymphatiques où s’activent les lymphocytes."
+      },
+      {
+        "terme": "NFS",
+        "definition": "Numération Formule Sanguine : analyse biologique mesurant le nombre de chaque type de cellules du sang."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Organes centraux",
+        "front": "Citez les deux organes lymphoïdes centraux et leurs rôles.",
+        "back": "Moelle osseuse rouge (naissance de tous les leucocytes + maturation des LB) et Thymus (maturation des LT)."
+      },
+      {
+        "tag": "Organes périphériques",
+        "front": "Quel est le rôle des ganglions lymphatiques et de la rate ?",
+        "back": "Stocker les lymphocytes matures et servir de lieu de rencontre avec les antigènes (lymphe pour les ganglions, sang pour la rate)."
+      },
+      {
+        "tag": "Cellules",
+        "front": "Comment distinguer un polynucléaire d’un lymphocyte au microscope ?",
+        "back": "Le polynucléaire a un noyau plurilobé ; le lymphocyte a un gros noyau rond occupant presque toute la cellule."
+      },
+      {
+        "tag": "Macrophages",
+        "front": "D’où viennent les macrophages présents dans nos tissus ?",
+        "back": "Ils proviennent des monocytes du sang qui passent dans les tissus et se différencient."
+      },
+      {
+        "tag": "Coopération",
+        "front": "Pourquoi qualifie-t-on le lymphocyte T4 de « chef d’orchestre » ?",
+        "back": "Parce qu’il stimule et coordonne la multiplication des lymphocytes B (anticorps) et des lymphocytes T8 (tueurs)."
+      },
+      {
+        "tag": "Analyse",
+        "front": "Que traduit généralement un taux de leucocytes supérieur à 10 000/mm³ ?",
+        "back": "Une hyperleucocytose, signe fréquent d’une infection en cours."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    }
+  },
+  {
+    "id": "3eme-svt-09-groupes-sanguins",
+    "template": "svt_manuel",
+    "niveau": "3eme",
+    "serie": "Collège — BFEM",
+    "matiere": "svt",
+    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Un autre exemple de spécificité immunologique : les groupes sanguins",
+    "resume_court": "Système ABO (antigènes membranaires A et B, anticorps plasmatiques anti-A et anti-B), agglutination, détermination d’un groupe sanguin, règles de compatibilité transfusionnelle (O → A, B → AB), facteur Rhésus (Rh+/Rh−) et don de sang au CNTS de Dakar.",
+    "accroche": "Après un accident grave ou lors d’un accouchement difficile, une transfusion sanguine peut sauver une vie en quelques minutes. Pourtant, transfuser un sang incompatible peut être mortel. Pourquoi tous les sangs humains ne peuvent-ils pas être mélangés ?",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Expliquer les bases immunologiques du système ABO : antigènes (agglutinogènes) sur les hématies et anticorps (agglutinines) dans le plasma.",
+      "Déterminer le groupe sanguin d’un individu à partir d’un test d’agglutination utilisant des sérums-tests (anti-A, anti-B, anti-AB, anti-D).",
+      "Appliquer les règles de compatibilité transfusionnelle dans les systèmes ABO et Rhésus (donneur universel O−, receveur universel AB+).",
+      "Comprendre l’importance médicale et citoyenne du don de sang volontaire au Sénégal (CNTS de Dakar)."
+    ],
+    "prerequis": [
+      "Notions de soi, de non-soi, d’antigène et de spécificité des anticorps (Chapitre 7).",
+      "Rôle des globules rouges (hématies) dans le transport du dioxygène."
+    ],
+    "introduction": [
+      "En 1900, le médecin autrichien **Karl Landsteiner** a découvert que le mélange du sang de deux personnes différentes provoquait parfois l’**agglutination** (formation d’amas) des globules rouges. Cette découverte a permis de comprendre l’existence des **groupes sanguins** et de rendre les transfusions sanguines sûres.",
+      "Les groupes sanguins (systèmes **ABO** et **Rhésus**) constituent une illustration directe de la **spécificité immunologique** : la membrane des hématies porte des marqueurs (antigènes) et le plasma renferme des anticorps dirigés contre les antigènes absents des hématies de l’individu."
+    ],
+    "problematique": "Quelles caractéristiques immunologiques définissent les groupes sanguins ABO et Rhésus, et quelles règles strictes faut-il respecter pour réussir une transfusion sanguine sans accident d’agglutination ?",
+    "schemas": [
+      {
+        "id": "svt-3e-09-compatibilite-abo",
+        "titre": "Antigènes, anticorps et schéma de compatibilité transfusionnelle ABO",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Système ABO : antigènes, anticorps et compatibilité transfusionnelle\">\n  <defs>\n    <marker id=\"arrAbo\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Le système ABO : marqueurs des hématies et compatibilité des transfusions</text>\n\n  <!-- Panneau gauche : Les 4 groupes -->\n  <rect x=\"16\" y=\"38\" width=\"388\" height=\"252\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"210\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a5f\">A. Les 4 groupes du système ABO</text>\n\n  <!-- Groupe A -->\n  <rect x=\"28\" y=\"68\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.2\"/>\n  <circle cx=\"46\" cy=\"84\" r=\"10\" fill=\"#dc2626\"/><text x=\"46\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"116\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">Groupe A</text>\n  <circle cx=\"72\" cy=\"126\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"72,102 67,110 77,110\" fill=\"#1d4ed8\"/>\n  <polygon points=\"96,126 88,121 88,131\" fill=\"#1d4ed8\"/>\n  <polygon points=\"72,150 67,142 77,142\" fill=\"#1d4ed8\"/>\n  <text x=\"148\" y=\"118\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#1d4ed8\">Antigène A</text>\n  <text x=\"148\" y=\"134\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"148\" y=\"146\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#b45309\">anti-B</text>\n\n  <!-- Groupe B -->\n  <rect x=\"216\" y=\"68\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fecaca\" stroke-width=\"1.2\"/>\n  <circle cx=\"234\" cy=\"84\" r=\"10\" fill=\"#d97706\"/><text x=\"234\" y=\"88\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"304\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Groupe B</text>\n  <circle cx=\"260\" cy=\"126\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <rect x=\"256\" y=\"102\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <rect x=\"276\" y=\"122\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <rect x=\"256\" y=\"142\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <text x=\"336\" y=\"118\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#0f766e\">Antigène B</text>\n  <text x=\"336\" y=\"134\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"336\" y=\"146\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#1d4ed8\">anti-A</text>\n\n  <!-- Groupe AB -->\n  <rect x=\"28\" y=\"178\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c7d2fe\" stroke-width=\"1.2\"/>\n  <circle cx=\"46\" cy=\"194\" r=\"10\" fill=\"#4338ca\"/><text x=\"46\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"116\" y=\"198\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3730a3\">Groupe AB</text>\n  <circle cx=\"72\" cy=\"236\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"72,212 67,220 77,220\" fill=\"#1d4ed8\"/>\n  <rect x=\"88\" y=\"232\" width=\"8\" height=\"8\" fill=\"#0f766e\"/>\n  <polygon points=\"72,260 67,252 77,252\" fill=\"#1d4ed8\"/>\n  <text x=\"148\" y=\"226\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#3730a3\">Antigènes A et B</text>\n  <text x=\"148\" y=\"244\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Aucun anticorps</text>\n  <text x=\"148\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.6\" fill=\"#475569\">anti-A ni anti-B</text>\n\n  <!-- Groupe O -->\n  <rect x=\"216\" y=\"178\" width=\"176\" height=\"100\" rx=\"8\" fill=\"#ffffff\" stroke=\"#6ee7b7\" stroke-width=\"1.2\"/>\n  <circle cx=\"234\" cy=\"194\" r=\"10\" fill=\"#0f766e\"/><text x=\"234\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"304\" y=\"198\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Groupe O</text>\n  <circle cx=\"260\" cy=\"236\" r=\"18\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"336\" y=\"226\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#0f766e\">Aucun antigène</text>\n  <text x=\"336\" y=\"244\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#475569\">Anticorps</text>\n  <text x=\"336\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"600\" fill=\"#dc2626\">anti-A et anti-B</text>\n\n  <!-- Panneau droit : Schéma de compatibilité -->\n  <rect x=\"418\" y=\"38\" width=\"326\" height=\"252\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"581\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">B. Compatibilité transfusionnelle ABO</text>\n\n  <!-- Noeud O en haut -->\n  <circle cx=\"581\" cy=\"96\" r=\"22\" fill=\"#0f766e\" stroke=\"#065f46\" stroke-width=\"2\"/>\n  <text x=\"581\" y=\"101\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">O</text>\n  <circle cx=\"654\" cy=\"88\" r=\"10\" fill=\"#0f766e\"/><text x=\"654\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"670\" y=\"92\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#065f46\">Donneur</text>\n  <text x=\"670\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#065f46\">universel</text>\n\n  <!-- Noeuds A et B au milieu -->\n  <circle cx=\"496\" cy=\"168\" r=\"22\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"2\"/>\n  <text x=\"496\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">A</text>\n\n  <circle cx=\"666\" cy=\"168\" r=\"22\" fill=\"#d97706\" stroke=\"#92400e\" stroke-width=\"2\"/>\n  <text x=\"666\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ffffff\">B</text>\n\n  <!-- Noeud AB en bas -->\n  <circle cx=\"581\" cy=\"240\" r=\"24\" fill=\"#4338ca\" stroke=\"#312e81\" stroke-width=\"2\"/>\n  <text x=\"581\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">AB</text>\n  <circle cx=\"654\" cy=\"242\" r=\"10\" fill=\"#4338ca\"/><text x=\"654\" y=\"246\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"670\" y=\"244\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#312e81\">Receveur</text>\n  <text x=\"670\" y=\"255\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#312e81\">universel</text>\n\n  <!-- Flèches de don -->\n  <path d=\"M562 112 L515 150\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M600 112 L647 150\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M581 120 L581 212\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M515 186 L560 222\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n  <path d=\"M647 186 L602 222\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arrAbo)\"/>\n\n  <!-- Note isogroupe -->\n  <text x=\"496\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">A → A</text>\n  <text x=\"666\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">B → B</text>\n  <text x=\"510\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">O → O</text>\n  <text x=\"506\" y=\"252\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">AB → AB</text>\n\n  <!-- Bandeau Rhésus bas -->\n  <rect x=\"16\" y=\"300\" width=\"728\" height=\"30\" rx=\"8\" fill=\"#eef2ff\" stroke=\"#c7d2fe\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"319\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e3a5f\">Règle Rhésus : Rh− peut donner à Rh− et Rh+ ; Rh+ ne peut donner qu’à Rh+ (donneur universel absolu = O− ; receveur universel absolu = AB+).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Groupe A : hématies portant l’antigène A ; plasma contenant des anticorps anti-B"
+          },
+          {
+            "num": 2,
+            "label": "Groupe B : hématies portant l’antigène B ; plasma contenant des anticorps anti-A"
+          },
+          {
+            "num": 3,
+            "label": "Groupe AB : hématies portant les antigènes A et B ; aucun anticorps anti-A ni anti-B"
+          },
+          {
+            "num": 4,
+            "label": "Groupe O : hématies sans antigène A ni B ; plasma contenant les anticorps anti-A et anti-B"
+          },
+          {
+            "num": 5,
+            "label": "Groupe O : donneur universel (dans le système ABO), car ses hématies ne portent aucun antigène A ou B"
+          },
+          {
+            "num": 6,
+            "label": "Groupe AB : receveur universel (dans le système ABO), car son plasma ne possède aucun anticorps anti-A ou anti-B"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quels antigènes se trouvent sur la membrane des globules rouges d’une personne de groupe O ?",
+        "options": [
+          "L’antigène A",
+          "L’antigène B",
+          "Les antigènes A et B",
+          "Aucun antigène A ni B"
+        ],
+        "correctIndex": 3,
+        "explanation": "Les hématies du groupe O ne portent ni l’antigène A ni l’antigène B."
+      },
+      {
+        "question": "Quels anticorps sont présents dans le plasma d’une personne de groupe A ?",
+        "options": [
+          "Anticorps anti-A",
+          "Anticorps anti-B",
+          "Anticorps anti-A et anti-B",
+          "Aucun anticorps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une personne de groupe A ne peut pas posséder d’anticorps anti-A (sinon elle détruirait ses propres hématies) : son plasma contient des anticorps anti-B."
+      },
+      {
+        "question": "Comment appelle-t-on l’accolement des globules rouges lors d’une transfusion incompatible ?",
+        "options": [
+          "La phagocytose",
+          "L’agglutination",
+          "La filtration",
+          "La coagulation normale"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les anticorps du receveur se fixent sur les antigènes des hématies du donneur et forment des amas : c’est l’agglutination."
+      }
+    ],
+    "sections": [
+      {
+        "chiffre": "I",
+        "titre": "Le système ABO et la détermination d’un groupe sanguin",
+        "chapeau": "Les quatre groupes sanguins A, B, AB et O se distinguent par la présence ou l’absence de deux antigènes sur les hématies et de deux anticorps dans le plasma.",
+        "schema_ids": [
+          "svt-3e-09-compatibilite-abo"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Antigènes membranaires (agglutinogènes) et anticorps plasmatiques (agglutinines)",
+            "paragraphes": [
+              "À la surface de la membrane des globules rouges (hématies), on peut trouver deux types de marqueurs antigéniques appelés **agglutinogènes** : l’**antigène A** et l’**antigène B**. Dans le plasma sanguin, on trouve naturellement des anticorps spécifiques appelés **agglutinines** (**anti-A** et **anti-B**), toujours dirigés contre les antigènes absents des hématies du sujet :",
+              "- **Groupe A** : antigène A sur les hématies ; anticorps **anti-B** dans le plasma.\n- **Groupe B** : antigène B sur les hématies ; anticorps **anti-A** dans le plasma.\n- **Groupe AB** : antigènes **A et B** sur les hématies ; **aucun anticorps** anti-A ni anti-B dans le plasma.\n- **Groupe O** : **aucun antigène** A ni B sur les hématies ; anticorps **anti-A et anti-B** dans le plasma."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Détermination du groupe sanguin par sérums-tests",
+            "paragraphes": [
+              "Pour déterminer le groupe sanguin d’un individu au laboratoire, on mélange une goutte de son sang avec trois **sérums-tests** connus : sérum **anti-A**, sérum **anti-B** et sérum **anti-AB**. Si les hématies portent l’antigène correspondant au sérum-test, il se forme des petits grumeaux visibles à l’œil nu : c’est l’**agglutination**.",
+              "Ainsi : agglutination uniquement avec anti-A (et anti-AB) → **groupe A** ; uniquement avec anti-B (et anti-AB) → **groupe B** ; avec tous les sérums → **groupe AB** ; aucune agglutination avec aucun sérum → **groupe O**."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "AGGLUTINATION",
+            "contenu": "Réaction immunologique spécifique au cours de laquelle des anticorps (agglutinines) se fixent sur les antigènes (agglutinogènes) des hématies et les regroupent en amas, provoquant ensuite leur destruction (hémolyse)."
+          }
+        ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Règles de compatibilité transfusionnelle et facteur Rhésus",
+        "chapeau": "Lors d’une transfusion, la règle d’or est absolue : les hématies apportées par le donneur ne doivent jamais être agglutinées par les anticorps du receveur.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Compatibilité dans le système ABO",
+            "paragraphes": [
+              "Une transfusion est **compatible** si les hématies du donneur ne portent aucun antigène reconnu par les anticorps présents dans le plasma du receveur. Dans la pratique médicale, on privilégie toujours une transfusion **isogroupe** ($A \\rightarrow A$, $B \\rightarrow B$, $AB \\rightarrow AB$, $O \\rightarrow O$).",
+              "En cas d’urgence, le schéma de compatibilité ABO autorise : **O** donne à tous les groupes (**donneur universel** ABO, car ses hématies n’ont ni antigène A ni antigène B) ; **A** donne à A et AB ; **B** donne à B et AB ; **AB** peut recevoir de tous les groupes (**receveur universel** ABO, car son plasma n’a ni anti-A ni anti-B)."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Le système Rhésus (Rh+ et Rh−)",
+            "paragraphes": [
+              "Indépendamment du système ABO, la membrane des hématies peut porter un autre antigène appelé **facteur Rhésus** (ou antigène D). Les personnes qui le possèdent sont **Rhésus positif ($\\text{Rh}^+$)** (environ $85\\text{ à }95\\,\\%$ de la population) ; celles qui ne le possèdent pas sont **Rhésus négatif ($\\text{Rh}^-$)**.",
+              "Contrairement au système ABO, une personne $\\text{Rh}^-$ ne possède pas naturellement d’anticorps anti-Rhésus à la naissance, mais elle en fabrique dès qu’elle reçoit du sang $\\text{Rh}^+$ (ou lors d’une grossesse d’un enfant $\\text{Rh}^+$ chez une mère $\\text{Rh}^-$). Par conséquent : un sujet $\\text{Rh}^-$ peut donner à $\\text{Rh}^-$ et $\\text{Rh}^+$, mais **un sujet $\\text{Rh}^+$ ne doit jamais donner à un sujet $\\text{Rh}^-$**. En combinant ABO et Rhésus, le donneur universel absolu est **$O^-$** et le receveur universel absolu est **$AB^+$**."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "PRÉVENTION CHEZ LA FEMME ENCEINTE Rh−",
+            "contenu": "Si une femme $\\text{Rh}^-$ porte un fœtus $\\text{Rh}^+$, le passage d’hématies fœtales lors de l’accouchement peut provoquer la fabrication d’anticorps anti-Rhésus dangereux pour une grossesse suivante. Un suivi prénatal et une injection préventive d’anticorps anti-D protègent totalement les futurs bébés."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Le don de sang au Sénégal : un geste citoyen qui sauve des vies",
+        "chapeau": "Le sang humain ne peut pas être fabriqué en usine : seule la solidarité des donneurs volontaires permet de répondre aux urgences médicales.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Rôle du CNTS de Dakar et sécurité transfusionnelle",
+            "paragraphes": [
+              "Au Sénégal, le **Centre National de Transfusion Sanguine (CNTS)** basé à Dakar (avenue Cheikh Anta Diop) et les banques de sang régionales (Saint-Louis, Thiès, Kaolack, Ziguinchor, Touba) collectent, analysent et distribuent les poches de sang aux hôpitaux. Ces poches sont vitales pour les victimes d’accidents de la route, les femmes victimes d’hémorragies lors de l’accouchement, les enfants atteints de paludisme grave ou de drépanocytose.",
+              "Chaque poche collectée subit systématiquement un **groupage ABO-Rhésus** rigoureux et un **dépistage biologique** de quatre infections transmissibles par le sang : le **VIH**, les **hépatites B et C** et la **syphilis**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Conditions pour devenir donneur volontaire",
+            "paragraphes": [
+              "Tout citoyen en bonne santé âgé de **18 à 60 ans** et pesant au moins **$50\\text{ kg}$** peut donner son sang volontairement et gratuitement (après un entretien médical confidentiel). Le prélèvement dure une dizaine de minutes, utilise du matériel stérile à usage unique et l’organisme régénère rapidement le volume prélevé."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "RÉSUMÉ DES RÈGLES TRANSFUSIONNELLES",
+            "contenu": "1) Vérifier la compatibilité ABO (les antigènes du donneur ne doivent pas rencontrer les anticorps du receveur). 2) Vérifier la compatibilité Rhésus ($\\text{Rh}^- \\rightarrow \\text{Rh}^+$ autorisé ; $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$ interdit). 3) Contrôler la sécurité infectieuse au CNTS."
+          }
+        ]
+      }
+    ],
+    "conclusion": "Les groupes sanguins ABO et Rhésus illustrent parfaitement la spécificité de la réaction antigène-anticorps. La connaissance des règles de compatibilité transfusionnelle et la sécurité assurée par le CNTS permettent aujourd’hui de sauver des milliers de vies chaque année au Sénégal.",
+    "vocabulaire": [
+      {
+        "mot": "Agglutinogène",
+        "sens": "Antigène porté par la membrane des globules rouges (A, B ou Rhésus)."
+      },
+      {
+        "mot": "Agglutinine",
+        "sens": "Anticorps présent dans le plasma sanguin (anti-A, anti-B)."
+      },
+      {
+        "mot": "Agglutination",
+        "sens": "Formation d’amas de globules rouges lors de la rencontre antigène-anticorps correspondants."
+      },
+      {
+        "mot": "Donneur universel",
+        "sens": "Individu de groupe $O^-$ dont les hématies ne portent aucun antigène A, B ou Rhésus."
+      },
+      {
+        "mot": "Receveur universel",
+        "sens": "Individu de groupe $AB^+$ dont le plasma ne contient aucun anticorps anti-A, anti-B ni anti-Rhésus."
+      },
+      {
+        "mot": "Facteur Rhésus",
+        "sens": "Antigène membranaire (D) présent chez les individus $\\text{Rh}^+$ et absent chez les individus $\\text{Rh}^-$."
+      },
+      {
+        "mot": "CNTS",
+        "sens": "Centre National de Transfusion Sanguine, établissement chargé de la collecte et de la sécurité du sang au Sénégal."
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "niveau": "Application",
+        "titre": "Compléter les caractéristiques des groupes ABO",
+        "enonce": "Pour chacun des quatre groupes sanguins (A, B, AB, O), indiquez : (1) le ou les antigènes présents sur les hématies ; (2) le ou les anticorps présents dans le plasma.",
+        "corrige": "- **Groupe A** : antigène A ; anticorps anti-B.\n- **Groupe B** : antigène B ; anticorps anti-A.\n- **Groupe AB** : antigènes A et B ; aucun anticorps anti-A ni anti-B.\n- **Groupe O** : aucun antigène A ni B ; anticorps anti-A et anti-B.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 2,
+        "niveau": "Application",
+        "titre": "Vérifier des compatibilités transfusionnelles",
+        "enonce": "Indiquez si chacune des transfusions suivantes est **possible** ou **impossible**, en justifiant en une phrase :\n1. Donneur $O^-$ → Receveur $A^+$\n2. Donneur $B^+$ → Receveur $A^+$\n3. Donneur $A^+$ → Receveur $A^-$\n4. Donneur $A^-$ → Receveur $AB^+$",
+        "corrige": "1. **Possible** : $O^-$ est donneur universel (aucun antigène A, B ni Rhésus).\n2. **Impossible** : les anticorps anti-B du receveur $A^+$ agglutineraient les hématies portant l’antigène B du donneur.\n3. **Impossible** : incompatibilité Rhésus ($\\text{Rh}^+ \\rightarrow \\text{Rh}^-$ interdit, risque d’immunisation anti-Rhésus).\n4. **Possible** : $AB^+$ est receveur universel (aucun anticorps anti-A, anti-B ni anti-Rhésus).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "niveau": "Approfondissement",
+        "titre": "Lecture d’un test de groupage sanguin",
+        "enonce": "Au laboratoire du CNTS de Dakar, on teste le sang de trois donneurs avec les sérums-tests anti-A, anti-B, anti-AB et anti-D (Rhésus) :\n- Donneur 1 : Anti-A (+), Anti-B (−), Anti-AB (+), Anti-D (+)\n- Donneur 2 : Anti-A (−), Anti-B (−), Anti-AB (−), Anti-D (−)\n- Donneur 3 : Anti-A (+), Anti-B (+), Anti-AB (+), Anti-D (−)\n*(+ = agglutination ; − = pas d’agglutination)*\n1. Déterminez le groupe sanguin complet (ABO et Rhésus) de chaque donneur.\n2. Lequel de ces trois donneurs peut donner son sang à une patiente de groupe $B^+$ en urgence ? Justifiez.",
+        "corrige": "1. Donneur 1 : **$A^+$** ; Donneur 2 : **$O^-$** ; Donneur 3 : **$AB^-$**.\n2. Seul le **Donneur 2 ($O^-$)** peut donner à une patiente $B^+$, car ses hématies ne portent aucun antigène A, B ou Rhésus et ne seront donc pas agglutinées par les anticorps anti-A de la patiente.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "niveau": "Approfondissement",
+        "titre": "Accident transfusionnel et hémolyse",
+        "enonce": "Un patient de groupe $O^+$ reçoit par erreur une poche de sang de groupe $A^+$.\n1. Quels anticorps présents dans le plasma du patient vont réagir avec les hématies transfusées ?\n2. Nommez la réaction qui se produit dans les vaisseaux sanguins du patient et expliquez pourquoi elle met sa vie en danger.",
+        "corrige": "1. Le plasma du patient $O^+$ contient des anticorps **anti-A** (et anti-B). Ce sont les anticorps **anti-A** qui vont se fixer sur l’antigène A des hématies transfusées.\n2. Il se produit une **agglutination** suivie d’une destruction des globules rouges (**hémolyse**). Les amas peuvent obstruer les capillaires sanguins (choc transfusionnel, insuffisance rénale aiguë), mettant la vie du patient en danger.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Urgence transfusionnelle à l’hôpital de Saint-Louis",
+        "enonce": "À la suite d’un accident de la route près de Saint-Louis, un blessé de groupe sanguin **$B^-$** a besoin d’une transfusion urgente. La banque de sang dispose de quatre poches étiquetées : Poche 1 ($O^+$), Poche 2 ($B^+$), Poche 3 ($O^-$), Poche 4 ($AB^-$).\n1. Précisez les antigènes présents sur les hématies du blessé et les anticorps présents dans son plasma.\n2. Pour chacune des quatre poches, indiquez si elle peut être transfusée au blessé en justifiant scientifiquement.\n3. Citez deux analyses obligatoires effectuées sur toute poche de sang avant transfusion.",
+        "corrige": "1. Le blessé ($B^-$) possède l’**antigène B** (sans antigène Rhésus) sur ses hématies et des **anticorps anti-A** dans son plasma.\n2. Analyse des poches :\n   - Poche 1 ($O^+$) : **Impossible** (incompatibilité Rhésus : $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$).\n   - Poche 2 ($B^+$) : **Impossible** (incompatibilité Rhésus : $\\text{Rh}^+ \\rightarrow \\text{Rh}^-$).\n   - Poche 3 ($O^-$) : **Possible** (aucun antigène A, B ni Rhésus : donneur universel).\n   - Poche 4 ($AB^-$) : **Impossible** (l’antigène A de la poche serait agglutiné par les anticorps anti-A du blessé).\n3. Analyses obligatoires : **groupage sanguin ABO-Rhésus** et **dépistage des maladies transmissibles** (VIH, hépatites B et C, syphilis).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Incompatibilité Rhésus mère-fœtus",
+        "enonce": "Madame N., de groupe $A^-$, attend son premier enfant dont le groupe sanguin est $A^+$. La première grossesse se déroule normalement, mais lors de l’accouchement, quelques globules rouges du bébé passent dans la circulation sanguine de la mère.\n1. Quelle réaction immunitaire se déclenche chez Madame N. après cet accouchement ?\n2. Expliquez le risque encouru si Madame N. attend un deuxième enfant également de groupe $\\text{Rh}^+$ sans suivi médical.\n3. Quelle mesure médicale simple permet d’éviter cet accident ?",
+        "corrige": "1. Les hématies $\\text{Rh}^+$ du bébé sont reconnues comme du non-soi par le système immunitaire de la mère $\\text{Rh}^-$, qui fabrique alors des **anticorps anti-Rhésus** (et des lymphocytes mémoires).\n2. Lors d’une deuxième grossesse $\\text{Rh}^+$, ces anticorps anti-Rhésus maternels peuvent traverser le placenta et détruire les globules rouges du fœtus (maladie hémolytique du nouveau-né).\n3. L’injection préventive d’**anticorps anti-D** à la mère juste après le premier accouchement détruit les hématies fœtales avant que la mère ne s’immunise.",
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel scientifique a découvert le système des groupes sanguins ABO en 1900 ?",
+        "options": [
+          "Louis Pasteur",
+          "Karl Landsteiner",
+          "Gregor Mendel",
+          "Charles Darwin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Karl Landsteiner a identifié les groupes ABO en observant les réactions d’agglutination."
+      },
+      {
+        "question": "Sur quelle partie du sang se trouvent les antigènes A et B ?",
+        "options": [
+          "Dans le plasma",
+          "À la surface de la membrane des globules rouges (hématies)",
+          "Dans les plaquettes",
+          "Dans l’urine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les agglutinogènes (antigènes A, B et Rhésus) sont portés par la membrane des hématies."
+      },
+      {
+        "question": "Quels anticorps possède une personne de groupe B dans son plasma ?",
+        "options": [
+          "Anti-B",
+          "Anti-A",
+          "Anti-A et anti-B",
+          "Aucun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une personne de groupe B porte l’antigène B et possède des anticorps anti-A."
+      },
+      {
+        "question": "Quel groupe sanguin ne possède aucun anticorps anti-A ni anti-B dans son plasma ?",
+        "options": [
+          "Groupe O",
+          "Groupe A",
+          "Groupe B",
+          "Groupe AB"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le groupe AB possède les antigènes A et B et aucun anticorps anti-A ni anti-B."
+      },
+      {
+        "question": "Quel groupe sanguin est le donneur universel absolu (ABO + Rhésus) ?",
+        "options": [
+          "AB+",
+          "O+",
+          "O−",
+          "A−"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les hématies O− ne portent aucun antigène A, B ni Rhésus."
+      },
+      {
+        "question": "Quel groupe sanguin est le receveur universel absolu (ABO + Rhésus) ?",
+        "options": [
+          "O−",
+          "AB+",
+          "AB−",
+          "B+"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le plasma d’un sujet AB+ ne contient aucun anticorps anti-A, anti-B ni anti-Rhésus."
+      },
+      {
+        "question": "Lors d’un test, le sang s’agglutine uniquement avec le sérum anti-B (et anti-AB). Quel est le groupe ?",
+        "options": [
+          "Groupe A",
+          "Groupe B",
+          "Groupe AB",
+          "Groupe O"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’agglutination avec le sérum anti-B prouve la présence de l’antigène B uniquement."
+      },
+      {
+        "question": "Lors d’un test, aucune agglutination n’est observée avec anti-A, anti-B et anti-AB. Quel est le groupe ?",
+        "options": [
+          "Groupe A",
+          "Groupe B",
+          "Groupe AB",
+          "Groupe O"
+        ],
+        "correctIndex": 3,
+        "explanation": "L’absence d’agglutination indique l’absence d’antigènes A et B : c’est le groupe O."
+      },
+      {
+        "question": "Quelle transfusion Rhésus est strictement interdite ?",
+        "options": [
+          "Rh− vers Rh−",
+          "Rh− vers Rh+",
+          "Rh+ vers Rh+",
+          "Rh+ vers Rh−"
+        ],
+        "correctIndex": 3,
+        "explanation": "Transfuser du sang Rh+ à un receveur Rh− provoque la fabrication d’anticorps anti-Rhésus."
+      },
+      {
+        "question": "Un receveur de groupe A− peut recevoir du sang de quels groupes ?",
+        "options": [
+          "A− et O− uniquement",
+          "A+, A−, O+ et O−",
+          "A− et AB−",
+          "Tous les groupes"
+        ],
+        "correctIndex": 0,
+        "explanation": "En ABO il peut recevoir A ou O ; étant Rh−, il ne peut recevoir que du Rh−, donc A− ou O−."
+      },
+      {
+        "question": "Quel organisme coordonne la collecte et la sécurité du sang au Sénégal ?",
+        "options": [
+          "La DEXCO",
+          "Le CNTS (Centre National de Transfusion Sanguine)",
+          "La SENELEC",
+          "L’Office du Bac"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le CNTS de Dakar et les banques régionales assurent la collecte, le dépistage et la distribution."
+      },
+      {
+        "question": "Parmi ces infections, laquelle est systématiquement dépistée sur chaque poche de sang au CNTS ?",
+        "options": [
+          "Le rhume banal",
+          "Le VIH et les hépatites B et C",
+          "La myopie",
+          "Le diabète"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque don est testé pour le VIH, les hépatites B et C et la syphilis."
+      }
+    ],
+    "fiche_memo": [
+      "Système ABO : A (Ag A, Ac anti-B) ; B (Ag B, Ac anti-A) ; AB (Ag A+B, aucun Ac) ; O (aucun Ag, Ac anti-A + anti-B).",
+      "Règle transfusionnelle : les antigènes des hématies du donneur ne doivent jamais être agglutinés par les anticorps du receveur.",
+      "Compatibilité ABO : $O \\rightarrow A, B, AB$ ; $A \\rightarrow A, AB$ ; $B \\rightarrow B, AB$ ; $AB \\rightarrow AB$.",
+      "Facteur Rhésus : $\\text{Rh}^- \\rightarrow \\text{Rh}^-$ et $\\text{Rh}^+$ ; $\\text{Rh}^+ \\rightarrow \\text{Rh}^+$ uniquement (jamais vers $\\text{Rh}^-$).",
+      "Donneur universel absolu = $O^-$ ; Receveur universel absolu = $AB^+$.",
+      "Sénégal : donner son sang volontairement au CNTS (18–60 ans, $\\ge 50\\text{ kg}$) sauve des vies en toute sécurité."
+    ],
+    "lexique": [
+      {
+        "terme": "Sérum-test",
+        "definition": "Solution contenant des anticorps connus (anti-A, anti-B ou anti-D) servant à identifier un groupe sanguin."
+      },
+      {
+        "terme": "Hémolyse",
+        "definition": "Éclatement des globules rouges provoqué par une réaction immunitaire incompatible."
+      },
+      {
+        "terme": "Transfusion isogroupe",
+        "definition": "Transfusion réalisée entre un donneur et un receveur du même groupe sanguin."
+      },
+      {
+        "terme": "Antigène D",
+        "definition": "Autre nom de l’antigène Rhésus présent à la surface des hématies $\\text{Rh}^+$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Groupe O",
+        "front": "Pourquoi le groupe O est-il donneur universel dans le système ABO ?",
+        "back": "Parce que ses globules rouges ne portent aucun antigène A ni B et ne peuvent pas être agglutinés par les anticorps du receveur."
+      },
+      {
+        "tag": "Groupe AB",
+        "front": "Pourquoi le groupe AB est-il receveur universel dans le système ABO ?",
+        "back": "Parce que son plasma ne contient aucun anticorps anti-A ni anti-B."
+      },
+      {
+        "tag": "Rhésus",
+        "front": "Un individu Rh+ peut-il donner son sang à un individu Rh− ?",
+        "back": "Non, jamais : le receveur Rh− fabriquerait des anticorps anti-Rhésus dangereux."
+      },
+      {
+        "tag": "Absolu",
+        "front": "Quels sont le donneur universel absolu et le receveur universel absolu ?",
+        "back": "Donneur universel absolu = O− ; Receveur universel absolu = AB+."
+      },
+      {
+        "tag": "Groupage",
+        "front": "Un sang s’agglutine avec anti-A et anti-D, mais pas avec anti-B. Quel est ce groupe ?",
+        "back": "Groupe A+ (présence des antigènes A et Rhésus)."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Quelles maladies sont dépistées sur chaque poche de sang au CNTS ?",
+        "back": "Le VIH, l’hépatite B, l’hépatite C et la syphilis."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    }
+  },
+  {
+    "id": "3eme-svt-10-aide-immunite",
+    "template": "svt_manuel",
+    "niveau": "3eme",
+    "serie": "Collège — BFEM",
+    "matiere": "svt",
+    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Aide à l’immunité",
+    "resume_court": "Asepsie et antisepsie, principe et courbes de la vaccination (immunité active, préventive, lente, durable, mémoire), principe de la sérothérapie (immunité passive, curative, immédiate, temporaire), sérovaccination, bon usage des antibiotiques et Programme Élargi de Vaccination (PEV) au Sénégal.",
+    "accroche": "Un enfant blessé par un clou rouillé à l’école reçoit d’urgence une injection de sérum antitétanique, tandis que son petit frère est vacciné gratuitement au poste de santé dès la naissance. Quelle est la différence entre un vaccin, un sérum et un antibiotique ?",
+    "duree_heures": 4.5,
+    "objectifs_pedagogiques": [
+      "Distinguer les méthodes préventives contre la contamination (asepsie) et contre l’infection locale (antisepsie).",
+      "Expliquer le principe de la vaccination (immunité active, mémoire immunitaire, rôle des rappels) et connaître le PEV au Sénégal.",
+      "Comparer sur des courbes et dans un tableau la vaccination et la sérothérapie, et définir la sérovaccination.",
+      "Préciser le rôle des antibiotiques (actifs uniquement sur les bactéries) et expliquer le danger de l’antibiorésistance."
+    ],
+    "prerequis": [
+      "Notions d’antigène, d’anticorps, de réponse primaire, de réponse secondaire et de mémoire immunitaire (Chapitre 7).",
+      "Distinction entre bactéries et virus."
+    ],
+    "introduction": [
+      "Malgré son efficacité, le système immunitaire naturel peut parfois être pris de vitesse par des microbes très virulents (tétanos, rougeole, méningite, poliomyélite) ou affaibli. La médecine moderne a développé plusieurs moyens d’**aide à l’immunité** permettant soit d’empêcher la contamination, soit de préparer ou d’assister directement nos défenses.",
+      "Parmi ces outils figurent l’**asepsie**, l’**antisepsie**, la **vaccination**, la **sérothérapie** et les **antibiotiques**. Bien comprendre le mode d’action de chacun est indispensable pour protéger sa santé et réussir les sujets d’analyse de courbes du BFEM."
+    ],
+    "problematique": "Comment la médecine aide-t-elle l’organisme à prévenir ou à combattre les infections, et en quoi la vaccination diffère-t-elle fondamentalement de la sérothérapie et de l’antibiothérapie ?",
+    "schemas": [
+      {
+        "id": "svt-3e-10-vaccin-vs-serum",
+        "titre": "Courbes comparées de la vaccination (immunité active) et de la sérothérapie (immunité passive)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes comparées vaccination versus sérothérapie\">\n  <defs>\n    <marker id=\"arrAxis10\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#334155\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"340\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"23\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#1e3a5f\">Comparaison de l’évolution du taux d’anticorps : Vaccination vs Sérothérapie</text>\n\n  <!-- Graphe 1 : Vaccination -->\n  <rect x=\"16\" y=\"38\" width=\"356\" height=\"222\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"194\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f766e\">A. Vaccination (Immunité ACTIVE)</text>\n\n  <!-- Axes Graphe 1 -->\n  <line x1=\"56\" y1=\"224\" x2=\"352\" y2=\"224\" stroke=\"#334155\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis10)\"/>\n  <line x1=\"56\" y1=\"224\" x2=\"56\" y2=\"74\" stroke=\"#334155\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis10)\"/>\n  <text x=\"342\" y=\"242\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Temps (semaines / mois)</text>\n  <text x=\"48\" y=\"84\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">Ac</text>\n\n  <!-- Seuil de protection -->\n  <line x1=\"56\" y1=\"158\" x2=\"346\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n  <circle cx=\"332\" cy=\"144\" r=\"10\" fill=\"#dc2626\"/><text x=\"332\" y=\"148\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"318\" y=\"152\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"600\" fill=\"#dc2626\">Seuil protecteur</text>\n\n  <!-- Courbe vaccination -->\n  <path d=\"M56 224 L82 224 C98 224 114 176 130 176 C146 176 164 208 186 208 C196 208 206 96 228 96 C252 96 276 122 340 130\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n\n  <!-- Injections V1 et V2 -->\n  <line x1=\"74\" y1=\"234\" x2=\"74\" y2=\"218\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <circle cx=\"74\" cy=\"244\" r=\"10\" fill=\"#0f766e\"/><text x=\"74\" y=\"248\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"90\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#0f766e\">1re injection</text>\n\n  <line x1=\"186\" y1=\"234\" x2=\"186\" y2=\"212\" stroke=\"#047857\" stroke-width=\"2\"/>\n  <circle cx=\"186\" cy=\"244\" r=\"10\" fill=\"#047857\"/><text x=\"186\" y=\"248\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"202\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#047857\">Rappel</text>\n\n  <text x=\"130\" y=\"169\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#334155\">Rép. primaire</text>\n  <text x=\"254\" y=\"88\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0f766e\">Rép. secondaire (mémoire)</text>\n\n  <!-- Graphe 2 : Sérothérapie -->\n  <rect x=\"388\" y=\"38\" width=\"356\" height=\"222\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"566\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1d4ed8\">B. Sérothérapie (Immunité PASSIVE)</text>\n\n  <!-- Axes Graphe 2 -->\n  <line x1=\"428\" y1=\"224\" x2=\"724\" y2=\"224\" stroke=\"#334155\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis10)\"/>\n  <line x1=\"428\" y1=\"224\" x2=\"428\" y2=\"74\" stroke=\"#334155\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis10)\"/>\n  <text x=\"714\" y=\"242\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Temps (semaines)</text>\n  <text x=\"420\" y=\"84\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">Ac</text>\n\n  <!-- Seuil de protection -->\n  <line x1=\"428\" y1=\"158\" x2=\"718\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n\n  <!-- Courbe sérothérapie -->\n  <path d=\"M446 224 L452 94 C484 106 530 156 592 204 C626 220 662 223 704 224\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n\n  <!-- Injection sérum -->\n  <line x1=\"448\" y1=\"234\" x2=\"448\" y2=\"218\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <circle cx=\"448\" cy=\"244\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"448\" y=\"248\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"464\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#1d4ed8\">Injection de sérum</text>\n\n  <circle cx=\"578\" cy=\"140\" r=\"10\" fill=\"#7c3aed\"/><text x=\"578\" y=\"144\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"594\" y=\"138\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"600\" fill=\"#6d28d9\">Décroissance</text>\n  <text x=\"594\" y=\"150\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(2 à 3 semaines)</text>\n\n  <text x=\"512\" y=\"90\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1d4ed8\">Pic immédiat</text>\n\n  <!-- Bandeau comparatif bas -->\n  <rect x=\"16\" y=\"272\" width=\"728\" height=\"58\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.2\"/>\n  <circle cx=\"38\" cy=\"301\" r=\"11\" fill=\"#4338ca\"/><text x=\"38\" y=\"305\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"58\" y=\"295\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#312e81\">Sérovaccination (sérum + vaccin simultanés en cas d’urgence, ex. plaie souillée non vaccinée) :</text>\n  <text x=\"58\" y=\"313\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Le sérum protège immédiatement pendant que le vaccin prépare une immunité active durable avec mémoire.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "1re injection vaccinale (antigène atténué) : déclenche une réponse primaire lente et modérée"
+          },
+          {
+            "num": 2,
+            "label": "Rappel vaccinal : déclenche une réponse secondaire rapide, intense et durable (mémoire)"
+          },
+          {
+            "num": 3,
+            "label": "Seuil de protection : concentration minimale d’anticorps nécessaire pour empêcher la maladie"
+          },
+          {
+            "num": 4,
+            "label": "Injection de sérum (anticorps prêts à l’emploi) : protection immédiate mais passive"
+          },
+          {
+            "num": 5,
+            "label": "Élimination progressive des anticorps transférés : protection temporaire (2 à 3 semaines), sans mémoire"
+          },
+          {
+            "num": 6,
+            "label": "Sérovaccination : association des deux méthodes pour allier protection immédiate et protection durable"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que contient un vaccin ?",
+        "options": [
+          "Des anticorps prêts à l’emploi",
+          "Des microbes tués, atténués ou des fragments d’antigènes inoffensifs",
+          "Des antibiotiques",
+          "Des globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le vaccin introduit un antigène rendu inoffensif pour entraîner le système immunitaire à fabriquer ses propres anticorps et cellules mémoires."
+      },
+      {
+        "question": "Quelle est la particularité d’un sérum thérapeutique ?",
+        "options": [
+          "Il protège pour toute la vie",
+          "Il apporte des anticorps déjà fabriqués pour une protection immédiate mais temporaire",
+          "Il ne fonctionne que sur les plantes",
+          "Il stimule la mémoire immunitaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "La sérothérapie confère une immunité passive, immédiate et curative, mais de courte durée (2 à 3 semaines)."
+      },
+      {
+        "question": "Contre quels micro-organismes les antibiotiques sont-ils efficaces ?",
+        "options": [
+          "Uniquement contre les virus",
+          "Uniquement contre les bactéries",
+          "Contre tous les virus et bactéries",
+          "Contre les piqûres de moustiques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les antibiotiques détruisent ou bloquent les bactéries ; ils sont totalement inefficaces contre les virus (grippe, rhume, VIH)."
+      }
+    ],
+    "sections": [
+      {
+        "chiffre": "I",
+        "titre": "Prévenir la contamination et l’infection : asepsie et antisepsie",
+        "chapeau": "Avant même de recourir aux vaccins ou aux médicaments, des gestes simples empêchent les microbes d’entrer dans l’organisme ou les détruisent au niveau d’une plaie.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "L’asepsie : empêcher toute contamination",
+            "paragraphes": [
+              "L’**asepsie** est une méthode **préventive** qui consiste à éviter tout contact entre l’organisme et les micro-organismes. Elle est appliquée dans les blocs opératoires et les centres de santé : stérilisation des instruments chirurgicaux, utilisation de seringues et aiguilles à usage unique, port de gants et de masques stériles, lavage soigneux des mains au savon.",
+              "Dans la vie quotidienne, se laver les mains avant les repas, boire de l’eau potable et utiliser un préservatif lors des rapports sexuels sont aussi des pratiques d’asepsie."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "L’antisepsie : détruire les microbes sur une plaie",
+            "paragraphes": [
+              "L’**antisepsie** est une méthode **curative locale** qui vise à détruire les microbes déjà présents sur la peau ou dans une plaie ouverte. On utilise pour cela des **antiseptiques** (alcool à $70^\\circ$, Bétadine, eau oxygénée, Dakin, savon antiseptique).",
+              "Nettoyer puis désinfecter immédiatement une égratignure aide efficacement les phagocytes et empêche la multiplication bactérienne (surinfection)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "ASEPSIE vs ANTISEPSIE",
+            "contenu": "Asepsie = empêcher l’arrivée des microbes (méthode préventive, ex. matériel stérile). Antisepsie = détruire les microbes déjà déposés sur la peau ou une plaie (méthode curative locale, ex. Bétadine)."
+          }
+        ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Vaccination, sérothérapie et sérovaccination",
+        "chapeau": "Vaccin et sérum renforcent tous deux l’immunité spécifique, mais leurs compositions, leurs délais d’action et leurs durées de protection sont opposés.",
+        "schema_ids": [
+          "svt-3e-10-vaccin-vs-serum"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "La vaccination et le Programme Élargi de Vaccination (PEV) au Sénégal",
+            "paragraphes": [
+              "Mise au point par **Louis Pasteur** (1885), la **vaccination** consiste à injecter un **antigène rendu inoffensif** (microbe tué, microbe atténué, anatoxine ou fragment viral). Le système immunitaire du sujet réagit activement en fabriquant ses propres **anticorps** et surtout des **lymphocytes mémoires**. C’est une immunité **active**, **préventive**, **lente** à s’installer (1 à 2 semaines) mais **durable** (plusieurs années grâce aux **rappels** qui entretiennent la mémoire immunitaire).",
+              "Au Sénégal, le **Programme Élargi de Vaccination (PEV)** du Ministère de la Santé assure la vaccination gratuite de tous les enfants dès la naissance contre les maladies graves : tuberculose (BCG), poliomyélite, hépatite B, diphtérie, tétanos, coqueluche, rougeole, fièvre jaune et infections à pneumocoque/rotavirus. Se faire vacciner protège l’individu et crée une **immunité collective**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "La sérothérapie et la sérovaccination",
+            "paragraphes": [
+              "La **sérothérapie** consiste à injecter un **sérum** contenant des **anticorps spécifiques déjà fabriqués** (issus d’un animal immunisé ou d’un donneur humain). Elle apporte une immunité **passive**, **curative** (utilisée en urgence lorsque la maladie est déclarée ou le risque immédiat, ex. tétanos, rage, morsure de serpent), **immédiate**, mais **temporaire** (2 à 3 semaines) et **sans mémoire immunitaire**.",
+              "Lorsque le patient blessé n’est pas vacciné (par exemple après une blessure souillée par de la terre exposant au tétanos), le médecin pratique une **sérovaccination** : il injecte simultanément (en deux points différents du corps) du **sérum** pour une protection immédiate et du **vaccin** pour déclencher une protection active durable."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "TABLEAU COMPARATIF VACCIN vs SÉRUM",
+            "contenu": "Vaccin : contient des antigènes inoffensifs → immunité ACTIVE, PRÉVENTIVE, LENTE, DURABLE (mémoire + rappels). Sérum : contient des anticorps prêts à l’emploi → immunité PASSIVE, CURATIVE, IMMÉDIATE, TEMPORAIRE (pas de mémoire)."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Les antibiotiques et la lutte contre l’antibiorésistance",
+        "chapeau": "Découverts par Alexander Fleming en 1928 avec la pénicilline, les antibiotiques ont révolutionné le traitement des infections bactériennes, mais leur mauvais usage menace aujourd’hui leur efficacité.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Mode d’action des antibiotiques et antibiogramme",
+            "paragraphes": [
+              "Un **antibiotique** est une substance chimique (d’origine naturelle ou synthétique) capable de **détruire les bactéries** (action bactéricide) ou d’**empêcher leur multiplication** (action bactériostatique). En revanche, **les antibiotiques n’ont aucun effet sur les virus** (rhume, grippe, rougeole, VIH).",
+              "Pour choisir l’antibiotique le plus efficace contre une bactérie précise, le laboratoire réalise un **antibiogramme** : on dépose des pastilles imbibées de différents antibiotiques sur une culture bactérienne. Plus la zone claire (auréole sans bactéries) autour d’une pastille est large, plus l’antibiotique est efficace."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Bon usage et danger de l’antibiorésistance",
+            "paragraphes": [
+              "Prendre des antibiotiques sans ordonnance (achetés au marché ou pris pour un simple rhume viral) ou arrêter son traitement avant la fin prescrite sélectionne des **bactéries résistantes** : c’est l’**antibiorésistance**, un problème majeur de santé publique au Sénégal et dans le monde.",
+              "Trois règles d’or s’imposent : ne jamais prendre d’antibiotiques sans prescription médicale, respecter strictement les doses et la durée du traitement (même si l’on se sent guéri plus tôt) et ne jamais partager un traitement restant."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "LES ANTIBIOTIQUES, C’EST UNIQUEMENT CONTRE LES BACTÉRIES !",
+            "contenu": "Prendre de l’amoxicilline ou tout autre antibiotique contre une grippe ou un rhume (maladies virales) est totalement inutile, fatigue l’organisme et favorise l’apparition de bactéries multirésistantes."
+          }
+        ]
+      }
+    ],
+    "conclusion": "L’asepsie, l’antisepsie, la vaccination, la sérothérapie et les antibiotiques constituent un arsenal complémentaire qui soutient efficacement notre système immunitaire. En respectant le calendrier du PEV au Sénégal et le bon usage des antibiotiques, chacun contribue à se protéger et à protéger toute la communauté.",
+    "vocabulaire": [
+      {
+        "mot": "Asepsie",
+        "sens": "Méthode préventive visant à empêcher l’introduction de microbes dans l’organisme."
+      },
+      {
+        "mot": "Antisepsie",
+        "sens": "Destruction des microbes déjà présents sur la peau ou dans une plaie grâce à un antiseptique."
+      },
+      {
+        "mot": "Vaccination",
+        "sens": "Injection d’un antigène inoffensif conférant une immunité active, préventive et durable."
+      },
+      {
+        "mot": "Sérothérapie",
+        "sens": "Injection d’anticorps prêts à l’emploi conférant une immunité passive, immédiate et temporaire."
+      },
+      {
+        "mot": "Sérovaccination",
+        "sens": "Administration simultanée d’un sérum (effet immédiat) et d’un vaccin (effet durable)."
+      },
+      {
+        "mot": "Antibiotique",
+        "sens": "Médicament détruisant ou bloquant uniquement les bactéries, inefficace contre les virus."
+      },
+      {
+        "mot": "Antibiogramme",
+        "sens": "Test de laboratoire permettant de mesurer la sensibilité d’une bactérie à différents antibiotiques."
+      },
+      {
+        "mot": "PEV",
+        "sens": "Programme Élargi de Vaccination assurant la vaccination gratuite des enfants au Sénégal."
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "niveau": "Application",
+        "titre": "Distinguer asepsie, antisepsie, vaccin, sérum et antibiotique",
+        "enonce": "Indiquez quelle méthode d’aide à l’immunité correspond à chaque situation :\n1. Le chirurgien stérilise ses pinces et porte des gants stériles.\n2. L’infirmier applique de la Bétadine sur le genou écorché d’un élève.\n3. Un nourrisson reçoit le vaccin BCG au poste de santé.\n4. Un patient mordu par un serpent reçoit un sérum antivenimeux en urgence.\n5. Un médecin prescrit un médicament pour guérir une angine bactérienne.",
+        "corrige": "1. **Asepsie** (prévention de la contamination).\n2. **Antisepsie** (destruction locale des microbes sur une plaie).\n3. **Vaccination** (immunité active préventive).\n4. **Sérothérapie** (immunité passive immédiate).\n5. **Antibiothérapie / Antibiotique** (action contre une bactérie).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 2,
+        "niveau": "Application",
+        "titre": "Comparer vaccination et sérothérapie",
+        "enonce": "Recopiez et complétez les phrases suivantes avec les mots corrects (*active, passive, antigènes, anticorps, immédiate, lente, durable, temporaire*) :\n1. Un vaccin contient des … inoffensifs ; il procure une immunité … , … à s’installer mais … .\n2. Un sérum contient des … déjà fabriqués ; il procure une immunité … , … mais … .",
+        "corrige": "1. Un vaccin contient des **antigènes** inoffensifs ; il procure une immunité **active**, **lente** à s’installer mais **durable**.\n2. Un sérum contient des **anticorps** déjà fabriqués ; il procure une immunité **passive**, **immédiate** mais **temporaire**.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 3,
+        "niveau": "Approfondissement",
+        "titre": "Interpréter un antibiogramme",
+        "enonce": "Au laboratoire d’un hôpital de Dakar, on réalise un antibiogramme sur une bactérie responsable d’une infection urinaire. Après 24 heures de culture, on mesure le diamètre de la zone claire (sans bactéries) autour de 4 disques d’antibiotiques :\n- Antibiotique A : $0\\text{ mm}$ ; Antibiotique B : $8\\text{ mm}$ ; Antibiotique C : $24\\text{ mm}$ ; Antibiotique D : $14\\text{ mm}$.\n1. Que représente la zone claire autour d’un disque ?\n2. Quel antibiotique le médecin doit-il prescrire en priorité ? Justifiez.\n3. Que peut-on dire de la bactérie vis-à-vis de l’antibiotique A ?",
+        "corrige": "1. La zone claire (auréole d’inhibition) représente la zone où les bactéries ont été **détruites ou empêchées de se multiplier** par l’antibiotique.\n2. Le médecin doit prescrire l’**antibiotique C** car il présente la plus grande zone d’inhibition ($24\\text{ mm}$), prouvant la plus forte efficacité.\n3. Avec $0\\text{ mm}$ d’inhibition, la bactérie est **résistante** à l’antibiotique A.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "niveau": "Approfondissement",
+        "titre": "Pourquoi faut-il des rappels vaccinaux ?",
+        "enonce": "Dans le calendrier vaccinal, plusieurs vaccins (comme le tétanos) nécessitent des injections de rappel.\n1. Décrivez l’évolution du taux d’anticorps après la 1re injection puis après le rappel.\n2. Expliquez pourquoi le rappel permet de maintenir le taux d’anticorps durablement au-dessus du seuil de protection.",
+        "corrige": "1. Après la 1re injection (**réponse primaire**), le taux d’anticorps augmente lentement, reste modéré et redescend vite. Après le **rappel** (**réponse secondaire**), le taux monte très vite, atteint un niveau beaucoup plus élevé et redescend très lentement.\n2. Le rappel stimule les **lymphocytes mémoires**, ce qui réactive massivement la production d’anticorps et maintient leur taux durablement au-dessus du seuil protecteur.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Prise en charge d’une blessure souillée (sérovaccination)",
+        "enonce": "Un cultivateur de la région de Kaolack se blesse profondément au pied avec un outil rouillé couvert de terre (risque élevé de tétanos). Il ne possède aucun carnet de vaccination et n’a jamais été vacciné contre le tétanos. Le médecin du centre de santé décide de lui pratiquer une **sérovaccination**.\n1. Expliquez pourquoi une simple vaccination ne suffirait pas dans cette situation d’urgence.\n2. Expliquez pourquoi une simple sérothérapie ne suffirait pas pour protéger ce cultivateur les années suivantes.\n3. Justifiez alors l’intérêt de la sérovaccination.",
+        "corrige": "1. La vaccination seule est trop **lente** à agir (1 à 2 semaines) : la toxine tétanique pourrait tuer le patient avant que son organisme n’ait fabriqué assez d’anticorps.\n2. La sérothérapie seule protège immédiatement mais son effet est **temporaire** (2 à 3 semaines) et ne crée **aucune mémoire immunitaire** : le cultivateur resterait vulnérable lors d’une future blessure.\n3. La **sérovaccination** associe les deux avantages : le sérum neutralise immédiatement la toxine présente aujourd’hui, tandis que le vaccin prépare une **immunité active et durable** pour l’avenir.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM — Vaccination infantile (PEV) et bon usage des antibiotiques",
+        "enonce": "Lors d’une causerie éducative dans un collège de Thiès, un parent affirme : « Mon enfant a la grippe, je vais lui acheter des antibiotiques à la boutique, et je ne vois pas l’intérêt de le vacciner tant qu’il est en bonne santé. »\n1. Relevez les deux erreurs scientifiques contenues dans cette affirmation et corrigez chacune d’elles.\n2. Citez trois maladies contre lesquelles le Programme Élargi de Vaccination (PEV) protège gratuitement les enfants au Sénégal.\n3. Quel risque de santé publique fait courir l’achat d’antibiotiques sans ordonnance ?",
+        "corrige": "1. **Erreur 1** : la grippe est une maladie **virale**, or les antibiotiques n’agissent que contre les **bactéries** (ils sont inutiles contre la grippe).\n   **Erreur 2** : la vaccination est une mesure **préventive** qui doit justement être réalisée **quand on est en bonne santé**, avant la rencontre avec le microbe.\n2. Exemples de maladies du PEV au Sénégal : **tuberculose (BCG)**, **poliomyélite**, **rougeole**, **tétanos**, **hépatite B**, **fièvre jaune** (3 au choix).\n3. L’automédication par antibiotiques favorise la sélection de bactéries résistantes (**antibiorésistance**), rendant les infections bactériennes futures beaucoup plus difficiles à guérir.",
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Stériliser les instruments avant une opération relève de :",
+        "options": [
+          "L’antisepsie",
+          "L’asepsie",
+          "La sérothérapie",
+          "L’antibiothérapie"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’asepsie est la méthode préventive qui évite toute contamination par les microbes."
+      },
+      {
+        "question": "Appliquer un désinfectant (Bétadine, alcool) sur une coupure relève de :",
+        "options": [
+          "L’asepsie",
+          "L’antisepsie",
+          "La vaccination",
+          "La greffe"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’antisepsie détruit les microbes déjà présents sur la peau ou dans une plaie."
+      },
+      {
+        "question": "Qui a mis au point la vaccination contre la rage en 1885 ?",
+        "options": [
+          "Karl Landsteiner",
+          "Louis Pasteur",
+          "Alexander Fleming",
+          "Gregor Mendel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Louis Pasteur est le père de la vaccination moderne (choléra des poules, charbon, rage)."
+      },
+      {
+        "question": "La vaccination confère une immunité :",
+        "options": [
+          "Passive, immédiate et temporaire",
+          "Active, préventive et durable",
+          "Non spécifique",
+          "Uniquement contre les bactéries"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le vaccin entraîne l’organisme à produire lui-même ses anticorps et lymphocytes mémoires."
+      },
+      {
+        "question": "La sérothérapie confère une immunité :",
+        "options": [
+          "Active et durable",
+          "Passive, immédiate et temporaire",
+          "Avec mémoire immunitaire",
+          "Qui met 3 semaines à agir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le sérum apporte des anticorps prêts à l’emploi : action immédiate mais éliminée en 2 à 3 semaines."
+      },
+      {
+        "question": "À quoi servent les injections de rappel d’un vaccin ?",
+        "options": [
+          "À injecter des antibiotiques",
+          "À stimuler la mémoire immunitaire pour maintenir un taux élevé d’anticorps",
+          "À remplacer les globules rouges",
+          "À nettoyer la plaie"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le rappel déclenche une réponse secondaire intense et durable."
+      },
+      {
+        "question": "En quoi consiste la sérovaccination ?",
+        "options": [
+          "Mélanger deux antibiotiques",
+          "Injecter simultanément un sérum (protection immédiate) et un vaccin (protection durable)",
+          "Prendre un vaccin par la bouche uniquement",
+          "Désinfecter une plaie deux fois"
+        ],
+        "correctIndex": 1,
+        "explanation": "La sérovaccination combine l’urgence du sérum et la durée du vaccin."
+      },
+      {
+        "question": "Que signifie le sigle PEV au Sénégal ?",
+        "options": [
+          "Plan d’Étude des Virus",
+          "Programme Élargi de Vaccination",
+          "Protection des Enfants contre les Venins",
+          "Protocole d’Examens de Vue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Programme Élargi de Vaccination assure la vaccination gratuite des enfants au Sénégal."
+      },
+      {
+        "question": "Qui a découvert le premier antibiotique (la pénicilline) en 1928 ?",
+        "options": [
+          "Alexander Fleming",
+          "Louis Pasteur",
+          "Karl Landsteiner",
+          "Robert Koch"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alexander Fleming a découvert la pénicilline produite par une moisissure (*Penicillium*)."
+      },
+      {
+        "question": "Un antibiotique est efficace pour soigner :",
+        "options": [
+          "La grippe (virus)",
+          "Une angine bactérienne",
+          "Le VIH/sida (virus)",
+          "Un rhume viral"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les antibiotiques agissent uniquement sur les bactéries, jamais sur les virus."
+      },
+      {
+        "question": "Sur un antibiogramme, comment reconnaît-on l’antibiotique le plus efficace ?",
+        "options": [
+          "Il n’y a aucune zone claire autour de sa pastille",
+          "La zone claire (sans bactéries) autour de sa pastille est la plus large",
+          "La pastille devient rouge",
+          "Les bactéries poussent par-dessus la pastille"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plus le diamètre de la zone d’inhibition est grand, plus la bactérie est sensible à l’antibiotique."
+      },
+      {
+        "question": "Quel est le principal danger de l’automédication par antibiotiques ?",
+        "options": [
+          "L’apparition de bactéries résistantes (antibiorésistance)",
+          "La disparition des globules rouges",
+          "La perte des groupes sanguins",
+          "L’augmentation de la mémoire immunitaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un mauvais usage sélectionne des bactéries résistantes qui ne répondent plus aux traitements."
+      }
+    ],
+    "fiche_memo": [
+      "Asepsie = méthode préventive contre la contamination (matériel stérile, lavage des mains). Antisepsie = destruction locale des microbes sur une plaie.",
+      "Vaccination = injection d’antigènes inoffensifs → immunité ACTIVE, PRÉVENTIVE, LENTE, DURABLE (mémoire + rappels).",
+      "Sérothérapie = injection d’anticorps prêts à l’emploi → immunité PASSIVE, CURATIVE, IMMÉDIATE, TEMPORAIRE (2–3 semaines, sans mémoire).",
+      "Sérovaccination = sérum + vaccin en urgence (protection immédiate puis relais durable).",
+      "Antibiotiques : efficaces UNIQUEMENT contre les bactéries (jamais contre les virus) ; choix guidé par l’antibiogramme.",
+      "Sénégal : suivre le calendrier gratuit du PEV et éviter l’automédication pour lutter contre l’antibiorésistance."
+    ],
+    "lexique": [
+      {
+        "terme": "Anatoxine",
+        "definition": "Toxine microbienne rendue inoffensive mais conservant son pouvoir antigénique (utilisée dans le vaccin antitétanique)."
+      },
+      {
+        "terme": "Immunité active",
+        "definition": "Immunité fabriquée par l’organisme lui-même après contact avec un antigène ou un vaccin."
+      },
+      {
+        "terme": "Immunité passive",
+        "definition": "Immunité reçue toute faite sous forme d’anticorps (sérothérapie ou anticorps maternels)."
+      },
+      {
+        "terme": "Antibiorésistance",
+        "definition": "Capacité d’une bactérie à résister aux effets d’un antibiotique devenu inefficace contre elle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Hygiène",
+        "front": "Quelle est la différence entre asepsie et antisepsie ?",
+        "back": "Asepsie = empêcher la contamination (préventif) ; Antisepsie = détruire les microbes sur une plaie (curatif local)."
+      },
+      {
+        "tag": "Vaccin",
+        "front": "Quelles sont les 4 caractéristiques de l’immunité conférée par un vaccin ?",
+        "back": "Active, préventive, lente à s’installer (1–2 semaines) et durable (mémoire + rappels)."
+      },
+      {
+        "tag": "Sérum",
+        "front": "Quelles sont les 4 caractéristiques de l’immunité conférée par un sérum ?",
+        "back": "Passive, curative, immédiate et temporaire (2–3 semaines, sans mémoire)."
+      },
+      {
+        "tag": "Urgence",
+        "front": "Quand utilise-t-on la sérovaccination ?",
+        "back": "En urgence chez une personne non vaccinée exposée à une infection grave (ex. plaie souillée / tétanos) : sérum immédiat + vaccin durable."
+      },
+      {
+        "tag": "Antibiotiques",
+        "front": "Pourquoi un antibiotique ne guérit-il pas la grippe ?",
+        "back": "Parce que la grippe est causée par un virus, alors que les antibiotiques n’agissent que contre les bactéries."
+      },
+      {
+        "tag": "Antibiogramme",
+        "front": "Que signifie une large zone claire autour d’un disque d’antibiotique ?",
+        "back": "Que la bactérie est très sensible à cet antibiotique (il détruit ou bloque efficacement sa croissance)."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    }
+  },
+  {
+    "id": "3eme-svt-11-vih-sida",
+    "template": "svt_manuel",
+    "niveau": "3eme",
+    "serie": "Collège — BFEM",
+    "matiere": "svt",
+    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Dysfonctionnement du système immunitaire : cas de l’infection au VIH/sida",
+    "resume_court": "Mode d’action du VIH sur les lymphocytes T4 (chefs d’orchestre de l’immunité), évolution en trois phases (primo-infection, phase asymptomatique de séropositivité, stade sida déclaré et maladies opportunistes), voies de transmission, prévention, dépistage volontaire au Sénégal (CNLS) et traitements antirétroviraux (ARV).",
+    "accroche": "Habituellement, notre système immunitaire élimine les microbes qui pénètrent dans l’organisme. Pourtant, un virus particulier — le VIH — réussit à paralyser nos défenses en attaquant directement leurs propres « chefs d’orchestre » : les lymphocytes T4.",
+    "duree_heures": 4.5,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi la destruction des lymphocytes T4 par le VIH entraîne un effondrement de l’ensemble du système immunitaire.",
+      "Décrire et interpréter les courbes d’évolution de la charge virale et du taux de lymphocytes T4 au cours des trois phases de l’infection.",
+      "Distinguer clairement la séropositivité (phase asymptomatique) du stade sida déclaré caractérisé par les maladies opportunistes.",
+      "Identifier les trois voies de transmission du VIH, les gestes sans risque, les moyens de prévention ainsi que le rôle du dépistage et des traitements antirétroviraux (ARV)."
+    ],
+    "prerequis": [
+      "Organisation générale du système immunitaire : reconnaissance du soi et du non-soi, globules blancs (phagocytes et lymphocytes B et T).",
+      "Notion d’antigène, d’anticorps et de réponse immunitaire spécifique (Ch. 9 et 10).",
+      "Différence entre une bactérie et un virus (parasite intracellulaire obligatoire)."
+    ],
+    "introduction": [
+      "Le **système immunitaire** protège normalement notre organisme contre les bactéries, les champignons et les virus grâce à une coopération étroite entre les phagocytes, les **lymphocytes B** (producteurs d’anticorps) et les **lymphocytes T**. Cependant, ce système peut lui-même subir un grave dysfonctionnement : c’est le cas lors d’une infection par le **VIH** (*Virus de l’Immunodéficience Humaine*), responsable du **sida** (*Syndrome d’ImmunoDéficience Acquise*).",
+      "Contrairement à d’autres virus qui ciblent les voies respiratoires ou le foie, le VIH s’attaque spécifiquement aux **lymphocytes T4 (LT4)**, véritables pivots de la réponse immunitaire. Au Sénégal, grâce à la mobilisation du **CNLS** (*Conseil National de Lutte contre le Sida*), au dépistage gratuit et à l’accès aux **antirétroviraux (ARV)**, la prévalence est maintenue parmi les plus faibles d’Afrique subsaharienne, mais la vigilance et l’information des jeunes restent essentielles."
+    ],
+    "problematique": "Comment le VIH parvient-il à paralyser l’ensemble des défenses immunitaires de l’organisme, quelles sont les étapes de l’évolution de l’infection et comment s’en protéger efficacement ?",
+    "schemas": [
+      {
+        "id": "svt-3e-11-courbes-vih",
+        "titre": "Évolution de la charge virale VIH et du taux de lymphocytes T4 au cours des trois phases",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes d'évolution de la charge virale VIH et des lymphocytes T4 au cours des 3 phases\">\n  <defs>\n    <marker id=\"arr11\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"320\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Évolution naturelle de l’infection au VIH (sans traitement ARV)</text>\n\n  <!-- Zones des 3 phases -->\n  <rect x=\"76\" y=\"38\" width=\"112\" height=\"222\" fill=\"#eff6ff\"/>\n  <rect x=\"188\" y=\"38\" width=\"320\" height=\"222\" fill=\"#f0fdf4\"/>\n  <rect x=\"508\" y=\"38\" width=\"186\" height=\"222\" fill=\"#fef2f2\"/>\n\n  <!-- Separateurs de phases -->\n  <line x1=\"188\" y1=\"38\" x2=\"188\" y2=\"260\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"508\" y1=\"38\" x2=\"508\" y2=\"260\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Titres des 3 phases -->\n  <text x=\"132\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1d4ed8\">Primo-infection</text>\n  <text x=\"132\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(quelques semaines)</text>\n\n  <text x=\"348\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Phase asymptomatique (séropositivité)</text>\n  <text x=\"348\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(plusieurs années : 5 à 10 ans)</text>\n\n  <text x=\"601\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b91c1c\">Stade sida déclaré</text>\n  <text x=\"601\" y=\"67\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(maladies opportunistes)</text>\n\n  <!-- Seuil critique 200 LT4 -->\n  <line x1=\"76\" y1=\"216\" x2=\"694\" y2=\"216\" stroke=\"#b91c1c\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"82\" y=\"211\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">Seuil critique : 200 LT4 / mm³</text>\n\n  <!-- Axes -->\n  <line x1=\"76\" y1=\"260\" x2=\"704\" y2=\"260\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n  <line x1=\"76\" y1=\"260\" x2=\"76\" y2=\"38\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n  <line x1=\"694\" y1=\"260\" x2=\"694\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arr11)\"/>\n\n  <!-- Graduations gauche LT4 -->\n  <text x=\"68\" y=\"96\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1d4ed8\">1000</text>\n  <text x=\"68\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1d4ed8\">500</text>\n  <text x=\"68\" y=\"219\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#b91c1c\">200</text>\n  <text x=\"68\" y=\"262\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1e3a5f\">0</text>\n  <text x=\"20\" y=\"152\" text-anchor=\"middle\" transform=\"rotate(-90 20 152)\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Lymphocytes T4 (/mm³)</text>\n\n  <!-- Etiquette droite Charge virale -->\n  <text x=\"738\" y=\"152\" text-anchor=\"middle\" transform=\"rotate(90 738 152)\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Charge virale (VIH)</text>\n  <text x=\"385\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a5f\">Temps écoulé après la contamination</text>\n\n  <!-- Courbe LT4 (bleue) -->\n  <path d=\"M 78 96 Q 112 102 132 152 Q 158 170 188 128 C 275 138 415 170 508 216 C 560 236 625 250 682 256\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3\"/>\n\n  <!-- Courbe Charge virale (rouge) -->\n  <path d=\"M 78 256 Q 112 240 134 92 Q 156 175 188 228 C 280 232 410 226 508 192 C 565 162 622 108 682 82\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n\n  <!-- Courbe Anticorps anti-VIH (verte en pointilles) -->\n  <path d=\"M 105 258 Q 145 235 188 168 C 290 154 420 154 508 166 C 575 176 635 208 682 232\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/>\n\n  <!-- Pastilles numerotees -->\n  <circle cx=\"134\" cy=\"92\" r=\"10\" fill=\"#dc2626\"/><text x=\"134\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"176\" cy=\"176\" r=\"10\" fill=\"#0f766e\"/><text x=\"176\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"320\" cy=\"148\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"320\" y=\"152\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"355\" cy=\"228\" r=\"10\" fill=\"#dc2626\"/><text x=\"355\" y=\"232\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"508\" cy=\"216\" r=\"10\" fill=\"#b91c1c\"/><text x=\"508\" y=\"220\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <circle cx=\"630\" cy=\"106\" r=\"10\" fill=\"#dc2626\"/><text x=\"630\" y=\"110\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n\n  <!-- Annotations masquables -->\n  <text x=\"150\" y=\"92\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">Pic viral</text>\n  <text x=\"200\" y=\"180\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0f766e\">Anticorps anti-VIH</text>\n  <text x=\"336\" y=\"144\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1d4ed8\">Baisse lente des LT4</text>\n  <text x=\"615\" y=\"138\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">Effondrement des LT4</text>\n  <text x=\"615\" y=\"150\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">&amp; explosion virale</text>\n\n  <text x=\"380\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">En l’absence d’ARV, la chute des LT4 sous 200/mm³ ouvre la porte aux maladies opportunistes.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pic initial de charge virale lors de la primo-infection (multiplication intense du VIH)"
+          },
+          {
+            "num": 2,
+            "label": "Apparition des anticorps anti-VIH (séroconversion) qui freinent temporairement le virus"
+          },
+          {
+            "num": 3,
+            "label": "Diminution lente mais continue du taux de lymphocytes T4 durant la phase asymptomatique"
+          },
+          {
+            "num": 4,
+            "label": "Charge virale maintenue à un niveau bas mais persistant (personne séropositive contagieuse)"
+          },
+          {
+            "num": 5,
+            "label": "Passage sous le seuil critique de 200 LT4/mm³ marquant l’entrée dans le stade sida déclaré"
+          },
+          {
+            "num": 6,
+            "label": "Explosion de la charge virale accompagnée de l’effondrement immunitaire et des maladies opportunistes"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle catégorie de cellules immunitaires est la cible privilégiée du VIH ?",
+        "options": [
+          "Les globules rouges (hématies)",
+          "Les lymphocytes T4 (LT4)",
           "Les plaquettes sanguines",
           "Les cellules musculaires"
         ],
         "correctIndex": 1,
-        "explanation": "Le VIH possède une glycoprotéine de surface (gp120) qui se fixe spécifiquement aux récepteurs CD4 présents à la surface des lymphocytes T4."
+        "explanation": "Le VIH infecte et détruit spécifiquement les lymphocytes T4, qui portent le récepteur membranaire CD4."
       },
       {
-        "question": "Que signifie l'acronyme SIDA ?",
+        "question": "Que signifie être « séropositif au VIH » ?",
         "options": [
-          "Syndrome d'ImmunoDéficience Acquise",
-          "Système Infectieux Destructeur Anticorps",
-          "Symptôme Inflammatoire de l'Appareil",
-          "Sérologie Infectieuse Dangereuse et Active"
-        ],
-        "correctIndex": 0,
-        "explanation": "Le SIDA correspond au Syndrome d'ImmunoDéficience Acquise, marquant le stade terminal de l'infection par le VIH."
-      },
-      {
-        "question": "Quel est le rôle de l'enzyme appelée transcriptase inverse ?",
-        "options": [
-          "Détruire les globules blancs",
-          "Transcrire l'ARN viral en ADN proviral",
-          "Fabriquer des anticorps protecteurs",
-          "Stimuler la production de lymphocytes T8"
-        ],
-        "correctIndex": 1,
-        "explanation": "La transcriptase inverse permet au virus de convertir son information génétique (ARN) en ADN afin qu'il puisse s'intégrer dans le génome de la cellule hôte."
-      },
-      {
-        "question": "Quelle affirmation concernant la phase de séropositivité asymptomatique est exacte ?",
-        "options": [
-          "Le patient présente immédiatement de graves maladies opportunistes.",
-          "Le patient ne ressent aucun symptôme mais peut transmettre le virus.",
-          "Le patient est totalement guéri de l'infection.",
-          "Le virus a totalement disparu du sang du patient."
-        ],
-        "correctIndex": 1,
-        "explanation": "Durant la phase asymptomatique, la personne ne montre aucun signe extérieur de maladie mais reste contagieuse."
-      },
-      {
-        "question": "En dessous de quel seuil de lymphocytes T4 (en cellules par microlitre de sang) parle-t-on généralement de sida déclaré ?",
-        "options": [
-          "2000 cellules/uL",
-          "1000 cellules/uL",
-          "500 cellules/uL",
-          "200 cellules/uL"
-        ],
-        "correctIndex": 3,
-        "explanation": "Un taux de lymphocytes T4 inférieur à 200 cellules par microlitre de sang caractérise le passage au stade sida et l'apparition de maladies opportunistes."
-      },
-      {
-        "question": "Lequel de ces fluides corporels ne transmet pas le VIH ?",
-        "options": [
-          "Le sperme",
-          "Le sang",
-          "La sueur",
-          "Le lait maternel"
+          "Être automatiquement au stade terminal du sida",
+          "Être définitivement guéri de l’infection",
+          "Posséder des anticorps anti-VIH dans son sang, signe de la présence du virus",
+          "Avoir un groupe sanguin Rhésus positif"
         ],
         "correctIndex": 2,
-        "explanation": "Le VIH se transmet exclusivement par le sang, le sperme, les sécrétions vaginales et le lait maternel. La sueur, la salive et les larmes ne transmettent pas le virus."
+        "explanation": "La séropositivité signifie que le test a détecté des anticorps dirigés contre le VIH : la personne est infectée par le virus mais peut ne présenter aucun symptôme pendant des années."
+      },
+      {
+        "question": "Lequel de ces gestes ne présente AUCUN risque de transmission du VIH ?",
+        "options": [
+          "Un rapport sexuel non protégé",
+          "Le partage d’une seringue souillée de sang",
+          "Partager un repas, serrer la main ou se faire piquer par un moustique",
+          "Une transfusion de sang non contrôlé"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le VIH ne se transmet ni par la vie quotidienne (repas, poignée de main, toilettes) ni par les piqûres de moustiques."
+      }
+    ],
+    "sections": [
+      {
+        "chiffre": "I",
+        "titre": "Le VIH et sa cible privilégiée : les lymphocytes T4",
+        "chapeau": "Pour comprendre la gravité de l’infection au VIH, il faut observer comment ce virus détourne et détruit les cellules qui coordonnent toute la défense de l’organisme.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Un virus qui paralyse le chef d’orchestre de l’immunité",
+            "paragraphes": [
+              "Le **VIH** (*Virus de l’Immunodéficience Humaine*) est un **rétrovirus** microscopique qui ne peut pas se multiplier seul : il doit obligatoirement pénétrer à l’intérieur d’une cellule vivante hôte. Il reconnaît spécifiquement une protéine appelée **CD4**, présente à la surface des **lymphocytes T4 (LT4)**.",
+              "Une fois entré dans le lymphocyte T4, le VIH détourne la machinerie de la cellule pour fabriquer des milliers de nouveaux virus. En sortant par bourgeonnement, ces nouveaux virions provoquent la **destruction progressive des LT4**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Pourquoi la perte des LT4 effondre-t-elle toute l’immunité ?",
+            "paragraphes": [
+              "Les **lymphocytes T4** sont les véritables **chefs d’orchestre** de la réponse immunitaire spécifique : ce sont eux qui, en sécrétant des messagers chimiques (interleukines), activent les **lymphocytes B** (pour produire des anticorps) et les **lymphocytes T tueurs / cytotoxiques** (pour détruire les cellules infectées).",
+              "Lorsque le nombre de LT4 s’effondre, ni la réponse humorale (anticorps) ni la réponse cellulaire ne peuvent fonctionner efficacement. L’organisme se retrouve alors sans défense face à des microbes habituellement inoffensifs."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "IMMUNODÉFICIENCE ACQUISE",
+            "contenu": "Affaiblissement profond du système immunitaire qui n’est pas présent à la naissance (il est « acquis » après contamination par le VIH), rendant l’organisme incapable de lutter contre les infections courantes."
+          }
+        ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Les trois phases de l’évolution de l’infection au VIH",
+        "chapeau": "En l’absence de traitement antirétroviral, l’infection par le VIH évolue silencieusement pendant plusieurs années selon trois étapes bien caractérisées par la charge virale et le taux de LT4.",
+        "schema_ids": [
+          "svt-3e-11-courbes-vih"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Primo-infection et longue phase asymptomatique (séropositivité)",
+            "paragraphes": [
+              "1. **La primo-infection (quelques semaines)** : juste après la contamination, le VIH se multiplie très vite (**pic de charge virale**) et détruit une première vague de LT4. La personne peut ressentir une fièvre passagère ressemblant à un paludisme ou une grippe, ou aucun symptôme. Au bout de 3 à 6 semaines, l’organisme fabrique des **anticorps anti-VIH** : c’est la **séroconversion** (le test de dépistage devient positif).",
+              "2. **La phase asymptomatique (5 à 10 ans en moyenne)** : grâce aux anticorps et aux défenses restantes, la charge virale redescend à un niveau bas mais le virus continue de se multiplier lentement dans les ganglions. La personne est **séropositive** : elle paraît en parfaite santé, mais **elle peut transmettre le virus** si elle ne suit pas de traitement."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Le stade sida déclaré et les maladies opportunistes",
+            "paragraphes": [
+              "3. **Le stade sida déclaré** : au bout de plusieurs années sans traitement, le taux de lymphocytes T4 chute sous le seuil critique de **$200\\text{ LT4/mm}^3$** de sang (contre $800$ à $1200/\\text{mm}^3$ chez une personne saine). Parallèlement, la charge virale explose.",
+              "Le système immunitaire étant effondré, des **maladies opportunistes** profitent de cette faiblesse pour se développer : tuberculose pulmonaire, pneumocystose, candidoses buccales, diarrhées chroniques, zona étendu ou sarcome de Kaposi. Ce sont ces maladies opportunistes qui menacent la vie du malade en l’absence de soins."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "NE PAS CONFONDRE VIH, SÉROPOSITIVITÉ ET SIDA",
+            "contenu": "Le **VIH** est le virus. Une personne **séropositive** porte le virus dans son organisme mais n’est pas forcément malade. Le **sida** est uniquement le stade avancé et grave de l’infection non traitée, marqué par les maladies opportunistes."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Transmission, prévention, dépistage et traitements au Sénégal",
+        "chapeau": "Connaître exactement comment le VIH se transmet — et comment il ne se transmet pas — permet à la fois de se protéger efficacement et de lutter contre la stigmatisation.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Les trois voies de transmission et les gestes sans risque",
+            "paragraphes": [
+              "Le VIH est présent en quantité suffisante pour contaminer uniquement dans quatre liquides biologiques : le **sang**, le **sperme**, les **sécrétions vaginales** et le **lait maternel**. Il existe donc **trois voies de transmission** : (1) la **voie sexuelle** (rapports sexuels non protégés), (2) la **voie sanguine** (transfusion de sang non testé, partage de seringues, lames de rasoir ou objets tranchants souillés), (3) la **transmission mère-enfant** (grossesse, accouchement ou allaitement sans suivi médical).",
+              "En revanche, le VIH **ne se transmet jamais** par les gestes de la vie courante : poignée de main, embrassade, partage d’un plat de thiéboudienne ou d’un verre, toux, sueur, toilettes communes ou piqûres de moustiques."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Prévention, dépistage volontaire (CNLS) et antirétroviraux (ARV)",
+            "paragraphes": [
+              "La prévention repose sur l’**abstinence**, la **fidélité mutuelle** après dépistage, l’utilisation systématique et correcte du **préservatif** (masculin ou féminin), l’usage de matériel médical ou tranchant à usage unique/stérilisé et le contrôle systématique des dons de sang (CNTS à Dakar).",
+              "Au Sénégal, le **dépistage** est **anonyme, volontaire et gratuit** dans les structures de santé publiques et les centres soutenus par le **CNLS**. En cas de résultat positif, la mise sous **traitement antirétroviral (ARV)** — également gratuit au Sénégal — bloque la multiplication du VIH : la charge virale devient **indétectable**, les LT4 remontent, la personne vit normalement et ne transmet plus le virus par voie sexuelle (principe **Indétectable = Intransmissible**), y compris pour une mère séropositive suivie en PTME (Prévention de la Transmission Mère-Enfant)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : DÉPISTAGE, ARV ET SOLIDARITÉ",
+            "contenu": "Grâce à la politique nationale de gratuité des ARV et au travail du CNLS, vivre avec le VIH au Sénégal permet aujourd’hui une espérance de vie normale à condition de se faire dépister tôt et de prendre son traitement chaque jour. Rejeter ou discriminer une personne séropositive est injustifié scientifiquement et freine le dépistage."
+          }
+        ]
+      }
+    ],
+    "conclusion": "En détruisant les lymphocytes T4, le VIH désorganise l’ensemble du système immunitaire et conduit, sans traitement, au stade sida déclaré et aux maladies opportunistes. Cependant, la connaissance précise des trois voies de transmission, le dépistage volontaire et l’accès gratuit aux antirétroviraux au Sénégal permettent aujourd’hui de prévenir l’infection et de bloquer l’évolution de la maladie.",
+    "vocabulaire": [
+      {
+        "mot": "VIH",
+        "sens": "Virus de l’Immunodéficience Humaine, rétrovirus qui infecte et détruit les lymphocytes T4."
+      },
+      {
+        "mot": "Sida",
+        "sens": "Syndrome d’ImmunoDéficience Acquise : stade avancé de l’infection au VIH caractérisé par des maladies opportunistes."
+      },
+      {
+        "mot": "Lymphocyte T4 (LT4)",
+        "sens": "Globule blanc coordonnant la réponse immunitaire spécifique (activation des lymphocytes B et T tueurs)."
+      },
+      {
+        "mot": "Séropositivité",
+        "sens": "Présence d’anticorps anti-VIH dans le sérum sanguin, prouvant que la personne a été infectée par le virus."
+      },
+      {
+        "mot": "Charge virale",
+        "sens": "Quantité de particules de VIH présentes dans un millilitre de sang."
+      },
+      {
+        "mot": "Maladie opportuniste",
+        "sens": "Infection (tuberculose, candidose, pneumocystose...) qui profite de l’effondrement immunitaire pour se développer."
+      },
+      {
+        "mot": "Antirétroviraux (ARV)",
+        "sens": "Médicaments qui bloquent la multiplication du VIH, permettent la remontée des LT4 et empêchent l’évolution vers le sida."
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "niveau": "Application",
+        "titre": "Distinguer les situations à risque et sans risque",
+        "enonce": "Classez les situations suivantes en deux catégories (« Transmission possible du VIH » et « Aucun risque de transmission ») : (a) partager une lame de rasoir chez le coiffeur ; (b) manger dans le même bol qu’un ami séropositif ; (c) avoir un rapport sexuel non protégé ; (d) se faire piquer par un moustique ; (e) accoucher sans suivi médical lorsqu’on est séropositive.",
+        "corrige": "- **Transmission possible du VIH** : (a) voie sanguine (lame souillée de sang) ; (c) voie sexuelle ; (e) transmission mère-enfant.\n- **Aucun risque de transmission** : (b) le VIH ne se transmet pas par la salive ni les aliments ; (d) les moustiques ne transmettent pas le VIH.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 2,
+        "niveau": "Application",
+        "titre": "Vocabulaire : VIH, séropositivité et sida",
+        "enonce": "Recopiez et complétez le texte avec les termes suivants : *lymphocytes T4*, *séropositive*, *sida*, *maladies opportunistes*, *antirétroviraux*.\n« Le VIH s’attaque aux _______. Durant plusieurs années, la personne infectée ne présente aucun symptôme : elle est _______. Sans traitement par _______, ses défenses s’effondrent : elle atteint le stade _______ et développe des _______. »",
+        "corrige": "« Le VIH s’attaque aux **lymphocytes T4**. Durant plusieurs années, la personne infectée ne présente aucun symptôme : elle est **séropositive**. Sans traitement par **antirétroviraux**, ses défenses s’effondrent : elle atteint le stade **sida** et développe des **maladies opportunistes**. »",
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "niveau": "Approfondissement",
+        "titre": "Analyser un bilan sanguin immunologique",
+        "enonce": "Dans un centre de santé de Kaolack, on réalise le bilan de deux patients porteurs du VIH non encore traités :\n- Patient A : taux de LT4 = $680/\\text{mm}^3$, charge virale faible, aucun symptôme.\n- Patient B : taux de LT4 = $120/\\text{mm}^3$, charge virale très élevée, tuberculose pulmonaire et candidose buccale.\n1. Identifiez la phase de l’infection pour chaque patient en justifiant par les données.\n2. Quel traitement urgent doit être proposé aux deux patients et quel en sera l’effet ?",
+        "corrige": "1. **Patient A** : il est en **phase asymptomatique (séropositivité)** car son taux de LT4 reste supérieur à $200/\\text{mm}^3$, sa charge virale est faible et il n’a aucun symptôme.\n**Patient B** : il est au **stade sida déclaré** car son taux de LT4 est effondré sous le seuil critique de $200/\\text{mm}^3$, sa charge virale est très élevée et il présente des maladies opportunistes (tuberculose, candidose).\n2. Les deux patients doivent recevoir un traitement **antirétroviral (ARV)** gratuit (et des médicaments contre la tuberculose et la candidose pour le patient B). Les ARV bloqueront la réplication du VIH, rendront la charge virale indétectable et permettront la remontée des LT4.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "niveau": "Approfondissement",
+        "titre": "Expliquer l’effondrement global de l’immunité",
+        "enonce": "Le VIH n’infecte pas directement les lymphocytes B. Pourtant, chez un patient au stade sida, la production d’anticorps contre de nouvelles bactéries devient très insuffisante. Expliquez ce paradoxe en précisant le rôle des lymphocytes T4.",
+        "corrige": "Les **lymphocytes T4** sont les chefs d’orchestre du système immunitaire : pour se multiplier et se transformer en plasmocytes sécréteurs d’anticorps, les lymphocytes B ont besoin d’être activés par les messagers chimiques (interleukines) produits par les LT4. Comme le VIH détruit les LT4, les lymphocytes B ne reçoivent plus ce signal d’activation, ce qui entraîne une chute de la production d’anticorps.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Exploitation de courbes VIH / LT4",
+        "enonce": "On suit pendant 10 ans un individu contaminé par le VIH ne prenant aucun traitement. À la 4e semaine, sa charge virale atteint un pic puis baisse dès l’apparition d’anticorps anti-VIH à la 6e semaine. De la 1re à la 8e année, ses LT4 passent lentement de $850/\\text{mm}^3$ à $210/\\text{mm}^3$ sans signe clinique. À la 9e année, ses LT4 chutent à $90/\\text{mm}^3$ tandis que la charge virale remonte fortement.\n1. Nommez l’événement qui se produit à la 6e semaine et expliquez son intérêt pour le dépistage.\n2. Délimitez les trois phases de l’infection sur la période de 10 ans.\n3. Expliquez pourquoi cet individu présentait un risque important de transmettre le virus entre la 1re et la 8e année.",
+        "corrige": "1. À la 6e semaine se produit la **séroconversion** (apparition des anticorps anti-VIH dans le sang). C’est ce qui permet au test de dépistage sérologique de détecter l’infection.\n2. **Primo-infection** : premières semaines (jusqu’à ~2-3 mois, pic viral et séroconversion) ; **Phase asymptomatique** : de la 1re à la 8e année (LT4 > 200/mm³, aucun symptôme) ; **Stade sida déclaré** : à partir de la 9e année (LT4 = 90/mm³ < 200/mm³, explosion virale).\n3. Entre la 1re et la 8e année, la personne ne présente aucun symptôme et peut ignorer sa séropositivité ; pourtant, le virus est bien présent dans son sang et ses sécrétions génitales et reste transmissible.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Prévention de la transmission mère-enfant (PTME)",
+        "enonce": "Lors d’une consultation prénatale au poste de santé de Ziguinchor, le test de dépistage volontaire révèle que Madame N. est séropositive au VIH. Très inquiète, elle craint que son futur bébé soit obligatoirement contaminé et que sa famille doive éviter de manger avec elle.\n1. Citez les trois moments où le VIH peut être transmis de la mère à l’enfant.\n2. Expliquez quelles mesures médicales permettent aujourd’hui à Madame N. de donner naissance à un enfant séronégatif.\n3. Rédigez deux arguments scientifiques pour rassurer sa famille sur la vie quotidienne.",
+        "corrige": "1. La transmission mère-enfant peut survenir pendant la **grossesse** (à travers le placenta), lors de l’**accouchement** (contact avec le sang maternel) ou pendant l’**allaitement maternel**.\n2. Grâce au programme **PTME** (suivi médical et prise régulière d’**antirétroviraux** par la mère durant la grossesse et l’allaitement, plus traitement préventif court pour le nouveau-né), la charge virale devient indétectable et le risque de transmission est réduit à moins de 1-2 %, permettant la naissance d’un bébé séronégatif.\n3. Scientifiquement, le VIH ne survit pas à l’air libre et n’est pas transmis par la salive, les aliments, la vaisselle ou les contacts cutanés : la famille peut donc partager les repas et vivre normalement avec Madame N. sans aucun danger.",
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie le sigle VIH ?",
+        "options": [
+          "Virus de l’Infection Hépatique",
+          "Virus de l’Immunodéficience Humaine",
+          "Vaccin Immunitaire Humain",
+          "Virus Inflammatoire Héréditaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "VIH signifie Virus de l’Immunodéficience Humaine."
+      },
+      {
+        "question": "Quelle cellule immunitaire est principalement détruite par le VIH ?",
+        "options": [
+          "Le lymphocyte B",
+          "Le macrophage uniquement",
+          "Le lymphocyte T4 (LT4)",
+          "Le globule rouge"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le VIH cible prioritairement les lymphocytes T4 porteurs du récepteur CD4."
+      },
+      {
+        "question": "Pourquoi qualifie-t-on les lymphocytes T4 de « chefs d’orchestre » de l’immunité ?",
+        "options": [
+          "Parce qu’ils fabriquent l’hémoglobine",
+          "Parce qu’ils activent les lymphocytes B et les lymphocytes T tueurs",
+          "Parce qu’ils coagulent le sang",
+          "Parce qu’ils produisent directement les globules rouges"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les LT4 stimulent les autres acteurs de l’immunité spécifique (LB et LT cytotoxiques)."
+      },
+      {
+        "question": "En dessous de quel seuil de LT4 considère-t-on qu’une personne non traitée entre au stade sida ?",
+        "options": [
+          "1 000 LT4 / mm³",
+          "500 LT4 / mm³",
+          "200 LT4 / mm³",
+          "2 000 LT4 / mm³"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le passage sous 200 lymphocytes T4 par mm³ de sang marque le stade sida déclaré."
+      },
+      {
+        "question": "Qu’est-ce que la séroconversion ?",
+        "options": [
+          "La disparition définitive du VIH",
+          "L’apparition des anticorps anti-VIH dans le sang après la contamination",
+          "La transformation du virus en bactérie",
+          "La guérison d’une maladie opportuniste"
+        ],
+        "correctIndex": 1,
+        "explanation": "La séroconversion correspond à l’apparition d’anticorps anti-VIH détectables par un test de dépistage."
+      },
+      {
+        "question": "Combien de temps dure généralement la phase asymptomatique sans traitement ?",
+        "options": [
+          "24 heures",
+          "2 semaines",
+          "Plusieurs années (souvent 5 à 10 ans)",
+          "2 mois exactement"
+        ],
+        "correctIndex": 2,
+        "explanation": "La phase asymptomatique dure plusieurs années, durant lesquelles le porteur reste contagieux."
+      },
+      {
+        "question": "Qu’est-ce qu’une maladie opportuniste ?",
+        "options": [
+          "Une maladie héréditaire présente dès la naissance",
+          "Une infection qui profite de l’effondrement du système immunitaire pour se développer",
+          "Un médicament contre le VIH",
+          "Une allergie saisonnière bénigne"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tuberculose, pneumocystose ou candidoses profitent de la chute des défenses immunitaires."
+      },
+      {
+        "question": "Quels sont les trois modes de transmission du VIH ?",
+        "options": [
+          "Voie aérienne, voie digestive et moustiques",
+          "Voie sexuelle, voie sanguine et transmission mère-enfant",
+          "Salive, sueur et larmes",
+          "Contact cutané, vêtements et eau potable"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le VIH se transmet exclusivement par voie sexuelle, sanguine ou de la mère à l’enfant."
+      },
+      {
+        "question": "Le moustique peut-il transmettre le VIH en piquant successivement deux personnes ?",
+        "options": [
+          "Oui, comme le paludisme",
+          "Non, jamais",
+          "Oui, uniquement pendant l’hivernage",
+          "Oui, si la personne a de la fièvre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le VIH ne survit ni ne se multiplie dans le moustique ; il n’est jamais transmis par les insectes."
+      },
+      {
+        "question": "Quel est le rôle des médicaments antirétroviraux (ARV) ?",
+        "options": [
+          "Vacciner définitivement contre le VIH en une seule injection",
+          "Bloquer la multiplication du VIH et empêcher l’évolution vers le sida",
+          "Remplacer les globules rouges",
+          "Augmenter la charge virale"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les ARV bloquent la réplication virale, rendent la charge virale indétectable et restaurent les LT4."
+      },
+      {
+        "question": "Au Sénégal, comment est organisé l’accès au dépistage et aux ARV dans les structures publiques ?",
+        "options": [
+          "Il est réservé uniquement aux hôpitaux privés payants",
+          "Le dépistage est volontaire, anonyme et gratuit, et les ARV sont gratuits",
+          "Le dépistage est interdit aux moins de 25 ans",
+          "Il n’existe aucun traitement disponible"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sous la coordination du CNLS, le dépistage et les traitements ARV sont gratuits au Sénégal."
+      },
+      {
+        "question": "Que signifie le principe « Indétectable = Intransmissible » pour une personne sous ARV ?",
+        "options": [
+          "La personne n’a plus besoin de prendre ses médicaments",
+          "Lorsque la charge virale est durablement indétectable grâce aux ARV, le VIH ne se transmet plus par voie sexuelle",
+          "Le test de dépistage ne fonctionne pas",
+          "Le virus a totalement disparu de la planète"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un traitement ARV bien suivi rend la charge virale indétectable et supprime le risque de transmission sexuelle."
       }
     ],
     "fiche_memo": [
-      "Le VIH (Virus de l'Immunodéficience Humaine) cible et détruit spécifiquement les lymphocytes T4 (LT4).",
-      "La séropositivité désigne la présence d'anticorps anti-VIH dans le sang : elle est asymptomatique pendant de nombreuses années.",
-      "Le SIDA (Syndrome d'ImmunoDéficience Acquise) est le stade ultime de l'infection, marqué par un taux de LT4 inférieur à 200/uL et l'apparition de maladies opportunistes.",
-      "Les voies de transmission exclusives sont la voie sexuelle, la voie sanguine et la transmission mère-enfant.",
-      "Le partage de repas, les poignées de main et les piqûres de moustiques ne transmettent pas le VIH.",
-      "Les traitements antirétroviraux (ARV) bloquent la multiplication virale et permettent une charge virale indétectable (concept TasP).",
-      "Le dépistage volontaire régulier et l'utilisation du préservatif restent les piliers fondamentaux de la prévention."
+      "Cible du VIH : les lymphocytes T4 (LT4), chefs d’orchestre qui activent les lymphocytes B et les lymphocytes T tueurs.",
+      "3 phases sans traitement : Primo-infection (pic viral + séroconversion) → Phase asymptomatique (séropositivité, 5–10 ans) → Stade sida déclaré ($< 200\\text{ LT4/mm}^3$, maladies opportunistes).",
+      "Séropositif ≠ malade du sida : on peut porter le VIH des années sans symptôme tout en pouvant le transmettre.",
+      "3 voies de transmission : sexuelle, sanguine et mère-enfant. Zéro transmission par les repas, la poignée de main ou les moustiques.",
+      "Prévention & soins au Sénégal : préservatif, matériel stérile, dépistage volontaire gratuit (CNLS) et traitement ARV gratuit (charge virale indétectable = vie normale et non-transmission sexuelle)."
     ],
     "lexique": [
       {
-        "terme": "VIH",
-        "definition": "Virus de l'Immunodéficience Humaine, rétrovirus responsable de l'infection conduisant au sida."
+        "terme": "Rétrovirus",
+        "definition": "Virus dont le matériel génétique est de l’ARN, comme le VIH."
       },
       {
-        "terme": "Sida",
-        "definition": "Syndrome d'ImmunoDéficience Acquise, stade avancé de l'infection caractérisé par l'effondrement des défenses immunitaires."
+        "terme": "Séroconversion",
+        "definition": "Moment où les anticorps anti-VIH apparaissent dans le sang après la contamination."
       },
       {
-        "terme": "Lymphocyte T4",
-        "definition": "Globule blanc coordonnant la réponse immunitaire adaptative, cible principale et privilégiée du VIH."
+        "terme": "PTME",
+        "definition": "Prévention de la Transmission Mère-Enfant du VIH grâce au suivi médical et aux ARV."
       },
       {
-        "terme": "Séropositivité",
-        "definition": "État d'une personne dont le sang contient des anticorps spécifiques dirigés contre le VIH."
+        "terme": "CNLS",
+        "definition": "Conseil National de Lutte contre le Sida au Sénégal."
       },
       {
-        "terme": "Maladie opportuniste",
-        "definition": "Infection ou cancer qui se développe et devient grave uniquement en raison de l'affaiblissement du système immunitaire."
+        "terme": "Charge virale indétectable",
+        "definition": "Quantité de VIH si faible sous ARV qu’elle n’est plus détectée par les analyses usuelles et n’est plus transmissible sexuellement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Cible",
+        "front": "Quelle cellule du système immunitaire est la cible principale du VIH ?",
+        "back": "Le lymphocyte T4 (LT4), chef d’orchestre de la réponse immunitaire spécifique."
       },
       {
-        "terme": "Antirétroviral (ARV)",
-        "definition": "Médicament inhibant la réplication du VIH et permettant de contrôler l'évolution de l'infection."
+        "tag": "Phases",
+        "front": "Quelles sont les 3 phases de l’infection au VIH sans traitement ?",
+        "back": "1) Primo-infection ; 2) Phase asymptomatique (séropositivité) ; 3) Stade sida déclaré."
       },
       {
-        "terme": "Transcriptase inverse",
-        "definition": "Enzyme virale permettant de synthétiser de l'ADN à partir de l'ARN viral lors du cycle d'infection."
+        "tag": "Seuil",
+        "front": "Quel taux de lymphocytes T4 marque l’entrée dans le stade sida déclaré ?",
+        "back": "Moins de 200 lymphocytes T4 par mm³ de sang (apparition des maladies opportunistes)."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Quelle est la différence entre être séropositif et avoir le sida ?",
+        "back": "Être séropositif signifie porter le VIH (souvent sans symptôme) ; le sida est le stade avancé marqué par l’effondrement immunitaire et les maladies opportunistes."
+      },
+      {
+        "tag": "Transmission",
+        "front": "Citez les 3 seules voies de transmission du VIH.",
+        "back": "Voie sexuelle, voie sanguine et transmission mère-enfant (grossesse, accouchement, allaitement)."
+      },
+      {
+        "tag": "Traitement",
+        "front": "Quel est l’effet des traitements antirétroviraux (ARV) ?",
+        "back": "Ils bloquent la multiplication du VIH, rendent la charge virale indétectable, font remonter les LT4 et empêchent l’évolution vers le sida."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Thème III — Immunité et VIH/sida",
-    "resume_court": "Ce chapitre détaille le mode d'action du VIH sur les lymphocytes T4, l'évolution clinique de l'infection de la séropositivité au stade sida, ainsi que les stratégies de prévention, de dépistage et de traitement par antirétroviraux."
+    }
   },
   {
     "id": "3eme-svt-12-tectonique-plaques",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 4 : Thème IV — Tectonique des plaques",
     "numero_chapitre": 12,
     "titre_chapitre": "La tectonique des plaques",
+    "resume_court": "De la dérive des continents d’Alfred Wegener à la théorie moderne de la tectonique des plaques : lithosphère rigide découpée en plaques mobiles sur l’asthénosphère ductile, divergence aux dorsales océaniques, convergence (subduction et collision), coulissage et moteur thermique interne (courants de convection).",
+    "accroche": "Sur une mappemonde, la côte ouest de l’Afrique (du Sénégal au golfe de Guinée) et la côte est de l’Amérique du Sud semblent s’emboîter comme deux pièces d’un puzzle. Aujourd’hui, les satellites GPS confirment que Dakar s’éloigne du Brésil d’environ 2 à 3 centimètres chaque année !",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Citer les arguments d'Alfred Wegener en faveur de la dérive des continents et de la Pangée.",
-      "Decrire la structure interne de la Terre (lithosphere et asthenosphere) et le concept de plaques lithospheriques.",
-      "Analyser les mouvements aux frontieres de plaques : divergence (dorsales) et convergence (subduction, collision).",
-      "Expliquer le moteur thermique interne responsable de la mobilite des plaques."
+      "Présenter les arguments d’Alfred Wegener en faveur de la mobilité des continents (Pangée) et expliquer le passage à la tectonique des plaques.",
+      "Distinguer la lithosphère (rigide, découpée en plaques) de l’asthénosphère (ductile) et localiser les grandes plaques, notamment la plaque africaine.",
+      "Décrire les phénomènes géologiques associés aux frontières de plaques : divergence (dorsale), convergence (subduction, collision) et coulissage.",
+      "Expliquer le rôle de la chaleur interne de la Terre et des courants de convection mantelliques dans le déplacement des plaques."
     ],
     "prerequis": [
-      "Notions de volcans et de seismes etudiees en classes anterieures.",
-      "Connaissance generale de la structure interne de la Terre (croute, manteau, noyau).",
-      "Notions de densite et de convection thermique."
+      "Structure interne globale de la Terre : croûte (continentale et océanique), manteau et noyau.",
+      "Notions de volcans, de séismes et de chaînes de montagnes.",
+      "Notion physique de densité et de mouvement de convection thermique."
+    ],
+    "introduction": [
+      "Longtemps considérée comme figée, la surface de notre planète est en réalité d’une extraordinaire mobilité. En 1912, le scientifique allemand **Alfred Wegener** a proposé la théorie de la **dérive des continents**, affirmant que tous les continents actuels formaient autrefois un unique supercontinent : la **Pangée**.",
+      "Depuis les années 1960, l’exploration des fonds océaniques et la mesure des séismes ont abouti à la théorie de la **tectonique des plaques** : l’enveloppe externe rigide de la Terre, la **lithosphère**, est découpée en une douzaine de plaques qui se déplacent sur l’**asthénosphère** plus chaude et déformable. C’est aux frontières de ces plaques que naissent les océans, les volcans, les séismes et les chaînes de montagnes."
+    ],
+    "problematique": "Comment est structurée l’enveloppe externe de la Terre, quels mouvements animent les plaques lithosphériques à leurs frontières et quel moteur interne assure leur déplacement ?",
+    "schemas": [
+      {
+        "id": "svt-3e-12-coupe-plaques",
+        "titre": "Coupe lithosphère / asthénosphère : dorsale (divergence), subduction (convergence) et convection",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe lithosphère et asthénosphère montrant dorsale, subduction et courants de convection\">\n  <defs>\n    <marker id=\"arr12\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n    <marker id=\"arr12r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"320\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"21\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Dynamique des plaques lithosphériques (dorsale, subduction et convection)</text>\n\n  <!-- Océan -->\n  <rect x=\"24\" y=\"96\" width=\"528\" height=\"44\" fill=\"#dbeafe\"/>\n  <!-- Asthénosphère -->\n  <rect x=\"24\" y=\"168\" width=\"712\" height=\"122\" fill=\"#fed7aa\"/>\n  <rect x=\"24\" y=\"232\" width=\"712\" height=\"58\" fill=\"#fdba74\"/>\n\n  <!-- Lithosphère océanique gauche (s'éloignant à gauche) -->\n  <polygon points=\"24,132 192,112 192,158 24,174\" fill=\"#64748b\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <!-- Croûte océanique gauche -->\n  <polygon points=\"24,132 192,112 192,126 24,145\" fill=\"#1e293b\"/>\n\n  <!-- Lithosphère océanique droite plongeant en subduction -->\n  <polygon points=\"212,112 496,134 612,248 584,264 476,174 212,158\" fill=\"#64748b\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <!-- Croûte océanique droite -->\n  <polygon points=\"212,112 496,134 612,248 600,254 488,146 212,126\" fill=\"#1e293b\"/>\n\n  <!-- Remontée magmatique à la dorsale -->\n  <polygon points=\"186,184 202,106 218,184\" fill=\"#dc2626\"/>\n  <circle cx=\"202\" cy=\"112\" r=\"7\" fill=\"#ef4444\"/>\n\n  <!-- Lithosphère continentale chevauchante (droite) -->\n  <polygon points=\"512,126 546,94 618,90 660,72 694,92 736,92 736,182 558,182\" fill=\"#d6d3d1\" stroke=\"#57534e\" stroke-width=\"1.4\"/>\n  <!-- Croûte continentale -->\n  <polygon points=\"512,126 546,94 618,90 660,72 694,92 736,92 736,132 542,132\" fill=\"#e7e5e4\" stroke=\"#78716c\" stroke-width=\"1.2\"/>\n\n  <!-- Volcan de marge continentale + magma -->\n  <polygon points=\"622,90 648,54 674,90\" fill=\"#78716c\" stroke=\"#44403c\" stroke-width=\"1.2\"/>\n  <path d=\"M 578 212 Q 618 164 648 64\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-dasharray=\"6 3\"/>\n  <path d=\"M 642 52 Q 648 38 656 46 Q 664 38 668 48\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\"/>\n\n  <!-- Fosse océanique (marqueur visuel) -->\n  <polygon points=\"484,132 512,126 502,152\" fill=\"#93c5fd\"/>\n\n  <!-- Flèches de mouvement des plaques -->\n  <line x1=\"168\" y1=\"84\" x2=\"108\" y2=\"84\" stroke=\"#1e3a5f\" stroke-width=\"2.4\" marker-end=\"url(#arr12)\"/>\n  <line x1=\"236\" y1=\"84\" x2=\"296\" y2=\"84\" stroke=\"#1e3a5f\" stroke-width=\"2.4\" marker-end=\"url(#arr12)\"/>\n  <line x1=\"418\" y1=\"112\" x2=\"470\" y2=\"118\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr12)\"/>\n  <line x1=\"598\" y1=\"112\" x2=\"554\" y2=\"112\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr12)\"/>\n\n  <!-- Courants de convection dans l'asthénosphère -->\n  <path d=\"M 192 276 C 186 225 184 202 154 196 C 102 192 72 206 72 240 C 72 268 112 278 164 276\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arr12r)\"/>\n  <path d=\"M 212 276 C 218 225 224 200 264 196 C 350 192 406 204 416 240 C 422 268 358 278 242 276\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#arr12r)\"/>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"202\" cy=\"70\" r=\"10\" fill=\"#dc2626\"/><text x=\"202\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"332\" cy=\"140\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"332\" y=\"144\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"318\" cy=\"238\" r=\"10\" fill=\"#b45309\"/><text x=\"318\" y=\"242\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"502\" cy=\"96\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"502\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"566\" cy=\"224\" r=\"10\" fill=\"#334155\"/><text x=\"566\" y=\"228\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <circle cx=\"688\" cy=\"60\" r=\"10\" fill=\"#dc2626\"/><text x=\"688\" y=\"64\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n\n  <!-- Textes masquables -->\n  <text x=\"202\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Dorsale (divergence)</text>\n  <text x=\"332\" y=\"124\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Lithosphère océanique</text>\n  <text x=\"318\" y=\"259\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#9a3412\">Asthénosphère &amp; convection</text>\n  <text x=\"488\" y=\"79\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">Fosse océanique</text>\n  <text x=\"652\" y=\"228\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#334155\">Subduction</text>\n  <text x=\"688\" y=\"45\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Arc volcanique</text>\n  <text x=\"670\" y=\"156\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#44403c\">Lithosphère continentale</text>\n\n  <text x=\"380\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">La lithosphère océanique naît aux dorsales (divergence) et disparaît dans le manteau aux zones de subduction (convergence).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dorsale océanique (zone de divergence et de création de nouvelle lithosphère océanique)"
+          },
+          {
+            "num": 2,
+            "label": "Lithosphère océanique rigide (croûte basaltique + partie supérieure du manteau)"
+          },
+          {
+            "num": 3,
+            "label": "Asthénosphère ductile animée par des courants de convection thermique"
+          },
+          {
+            "num": 4,
+            "label": "Fosse océanique profonde marquant la zone de convergence"
+          },
+          {
+            "num": 5,
+            "label": "Zone de subduction (plongée de la plaque océanique dense sous la plaque continentale)"
+          },
+          {
+            "num": 6,
+            "label": "Chaîne de volcans (arc volcanique) et relief de marge continentale"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment s’appelait le supercontinent unique imaginé par Alfred Wegener en 1912 ?",
+        "options": [
+          "La Méditerranée",
+          "La Pangée",
+          "L’Atlantide",
+          "Le Sahara"
+        ],
+        "correctIndex": 1,
+        "explanation": "Wegener a nommé « Pangée » le bloc continental unique qui existait il y a environ 250 millions d’années."
+      },
+      {
+        "question": "Quelle enveloppe terrestre rigide est découpée en plaques tectoniques ?",
+        "options": [
+          "Le noyau externe liquide",
+          "L’asthénosphère",
+          "La lithosphère",
+          "L’atmosphère"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les plaques sont constituées de lithosphère rigide (croûte + sommet du manteau) reposant sur l’asthénosphère ductile."
+      },
+      {
+        "question": "Que se passe-t-il au niveau d’une dorsale médio-océanique ?",
+        "options": [
+          "Deux plaques s’écartent et forment un nouveau plancher océanique",
+          "Deux continents entrent en collision pour former l’Himalaya",
+          "Une plaque océanique disparaît dans le manteau",
+          "Aucun mouvement ne s’y produit"
+        ],
+        "correctIndex": 0,
+        "explanation": "La dorsale est une frontière divergente où la remontée de magma crée en continu de la lithosphère océanique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. De la derive des continents de Wegener a la tectonique des plaques",
-        "explication_complete": [
-          "Au debut du XXe siecle, en 1912, le meteorologue allemand Alfred Wegener emet l'hypothese audacieuse de la derive des continents. Selon lui, les terres emergees formaient autrefois un supercontinent unique nomme la Pangee, entoure d'un ocean mondial unique, la Panthalassa. Il y a environ 200 millions d'annees, cette Pangee se serait fragmentee et les blocs continentaux auraient orte ou glisse a la surface du globe pour atteindre leur position actuelle.",
-          "Pour etayer sa theorie, Wegener s'appuye sur un faisceau d'arguments concordants. Malheureusement, faute de pouvoir expliquer le mecanisme physique permettant aux continents de fendre le plancher oceanique solide, sa theorie fut rejetee de son vivant par la communaute scientifique de l'epoque.",
-          "Plus tard, dans les annees 1960, les progres de l'oceanographie et de la geophysique ont permis de ressusciter et de moderniser l'idee de Wegener en formulant la theorie moderne de la tectonique des plaques. La surface de la Terre n'est plus composee de continents derivant passivement, mais d'une mosaique de plaques rigides nommees plaques lithospheriques, qui se deplacent les unes par rapport aux autres sur une couche plastique et deformable du manteau superieur : l'asthenosphere."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "De la dérive des continents à la théorie de la tectonique des plaques",
+        "chapeau": "L’idée que les continents bougent a d’abord été rejetée au début du XXe siècle avant d’être confirmée et précisée par l’étude des fonds marins.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Les trois grands arguments de Wegener",
-            "contenu": "1. L'argument morphologique : la complementarite des geometries des cotes de part et d'autre de l'ocean Atlantique (notamment l'emboitement de l'Afrique et de l'Amerique du Sud).\n2. L'argument paleontologique : la presence de fossiles d'etres vivants identiques (terrestres ou d'eau douce comme le reptile Mesosaurus) sur des continents aujourd'hui separes par des milliers de kilometres d'ocean.\n3. L'argument geologique et paleontoclimatique : la continuite de chaines de montagnes de meme age et de meme structure (comme les Appalaches en Amerique du Nord et la Caledonie en Europe) ainsi que la presence de traces de glaciation ancienne sous des latitudes tropicales actuelles."
+            "lettre": "A",
+            "titre": "Les arguments d’Alfred Wegener (1912)",
+            "paragraphes": [
+              "En 1912, **Alfred Wegener** rassemble trois familles d’arguments montrant que l’Afrique et l’Amérique du Sud étaient autrefois soudées au sein de la **Pangée** : (1) l’**argument morphologique** (emboîtement géométrique des côtes atlantiques) ; (2) l’**argument paléontologique** (présence des mêmes fossiles terrestres comme le reptile *Mesosaurus* ou la fougère *Glossopteris* de part et d’autre de l’Atlantique) ; (3) l’**argument géologique et paléoclimatique** (continuité de chaînes de montagnes anciennes et de dépôts glaciaires identiques).",
+              "Faute de connaître le moteur capable de déplacer les continents, la théorie de Wegener fut longtemps contestée. Dans les années 1960, la découverte des **dorsales océaniques** et de l’expansion des fonds marins a permis de bâtir la **tectonique des plaques**."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Difference fondamentale entre Wegener et la Tectonique des plaques",
-            "contenu": "Wegener pensait que les continents 'naguaient' et dechiraient le fond des oceans. Aujourd'hui, on sait que ce sont des portions entieres de lithosphere (englobant a la fois croute continentale et/ou croute oceanique) qui se deplacent entrainees par les mouvements profonds de la Terre."
+            "lettre": "B",
+            "titre": "Lithosphère rigide et asthénosphère ductile",
+            "paragraphes": [
+              "La partie externe de la Terre comprend la **lithosphère** (rigide, épaisse d’environ 70 à 150 km), formée de la croûte (océanique ou continentale) et du manteau supérieur rigide. Elle est découpée en une douzaine de grandes **plaques lithosphériques** (plaque africaine, sud-américaine, eurasienne, pacifique, etc.).",
+              "Ces plaques reposent sur l’**asthénosphère**, une couche du manteau plus chaude et **ductile** (solide mais capable de se déformer lentement), ce qui permet aux plaques de se déplacer de quelques centimètres par an. Le Sénégal appartient entièrement à la **plaque africaine**, dont la bordure occidentale s’est séparée de l’Amérique il y a environ 180 millions d’années lors de l’ouverture de l’océan Atlantique."
+            ]
           }
         ],
-        "formules": []
-      },
-      {
-        "titre": "2. Les plaques lithospheriques et leurs frontieres",
-        "explication_complete": [
-          "La lithosphere est l'enveloppe rigide externe de la Terre. Elle comprend la croute (continentale ou oceanique) et la partie superieure du manteau lithospherique. D'une epaisseur variable (environ 100 km), elle est decoupee en une douzaine de grandes plaques rigides (comme la plaque africaine, sud-americaine, eurasienne, pacifique) et plusieurs plus petites.",
-          "Ces plaques reposent sur l'asthenosphere, une zone du manteau superieur plus chaude, ductile et sous forme de roches partiellement fondues. Grace a cette plasticite, les plaques peuvent bouger les unes par rapport aux autres a des vitesses de l'ordre de quelques centimetres par an.",
-          "Les interactions entre ces plaques se produisent exclusivement a leurs frontieres, qui se divisent en trois types principaux : les frontieres divergentes, les frontieres convergentes et les frontieres cisaillantes (ou failles transformantes)."
-        ],
-        "encadres": [
+        "encadres_svt": [
           {
-            "type": "METHODE",
-            "titre": "Caracteriser les mouvements des plaques",
-            "contenu": "Pour determiner le type de frontiere, on observe le sens du mouvement relatif de deux plaques adjacentes : s'ecartent-elles (divergence), se rapprochent-elles (convergence) ou glissent-elles lateralement l'une contre l'autre (coulissage) ?"
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Exemple de la plaque africaine",
-            "contenu": "La plaque africaine est bordee a l'ouest par la dorsale medio-atlantique (frontiere divergente avec l'Amerique du Sud) et au nord par une zone de convergence avec la plaque eurasienne, entrainant la fermeture progressive de la Mediterranee."
+            "type": "definition",
+            "titre": "PLAQUE LITHOSPHÉRIQUE",
+            "contenu": "Vaste morceau rigide de lithosphère (pouvant porter à la fois une partie de continent et une partie d’océan) délimité par des zones étroites de forte activité sismique et volcanique."
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Moteur de la dynamique et consequences geologiques majeures",
-        "explication_complete": [
-          "Le moteur fondamental de la tectonique des plaques est la convection thermique au sein du manteau terrestre. Les zones profondes du manteau, plus chaudes et donc moins denses, ont tendance a remonter vers la surface, tandis que les roches plus froides et plus denses de la lithosphere plongeante redescendent vers l'interieur. Ce transfert de chaleur engendre des courants de convection permanents.",
-          "Aux zones de divergence, comme la dorsale medio-atlantique, les plaques s'ecartent sous l'effet de l'ascension du magma. Du nouveau plancher oceanique se forme en continu par refroidissement de ce magma basaltique.\nAux zones de convergence, deux cas se presentent : \n- La subduction : une plaque oceanique, plus dense, plonge sous une autre plaque (oceanique ou continentale) en s'enfoncant dans l'asthenosphere. Cela provoque un magmatisme intense, des fosses oceaniques et des seismes profonds.\n- La collision : lorsque deux plaques porteuses de croutes continentales se rencontrent, aucune ne peut subducter en raison de leur faible densite. Il y a formation d'une chaine de montagnes (orogenese), comme l'Himalaya ou les chaines herciniennes anciennes."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Bilan des types de frontieres lithospheriques",
-            "contenu": "1. Divergence : creation de lithosphere oceanique (dorsales).\n2. Subduction : destruction de lithosphere oceanique (fosses, arcs volcaniques).\n3. Collision : epaississement crustal et formation de montagnes sans creation ni destruction majeure de surface."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Confusions frequentes entre subduction et collision",
-            "contenu": "Ne pas confondre la subduction (qui implique obligatoirement une lithosphere oceanique dense qui plonge) et la collision (qui unit deux blocs continentaux legers)."
-          }
-        ],
-        "formules": [
-          "V = \\frac{d}{t}"
         ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Les mouvements aux frontières des plaques",
+        "chapeau": "C’est au contact entre deux plaques voisines que se concentrent les séismes, le volcanisme et la formation des grands reliefs terrestres.",
+        "schema_ids": [
+          "svt-3e-12-coupe-plaques"
+        ],
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Divergence aux dorsales et coulissage aux failles transformantes",
+            "paragraphes": [
+              "Aux **frontières divergentes** (ex. : la **dorsale médio-atlantique** entre la plaque africaine et la plaque sud-américaine), deux plaques s’écartent. La remontée de magma basaltique dans l’axe de la dorsale crée en continu de la **nouvelle lithosphère océanique** : l’océan s’élargit progressivement.",
+              "Aux **frontières coulissantes** (failles transformantes, comme la faille de San Andreas en Californie), deux plaques glissent horizontalement l’une contre l’autre, provoquant de puissants séismes sans création ni destruction de lithosphère."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Convergence : subduction et collision continentale",
+            "paragraphes": [
+              "Aux **frontières convergentes**, deux plaques se rapprochent. Deux cas se présentent :",
+              "- **La subduction** : lorsqu’une plaque océanique (plus dense) rencontre une plaque continentale (ou une autre plaque océanique plus jeune), elle plonge et disparaît dans l’asthénosphère. Ce phénomène engendre une **fosse océanique**, des séismes profonds et un **volcanisme explosif** (ex. : la cordillère des Andes).",
+              "- **La collision** : lorsque l’océan intermédiaire s’est totalement fermé, deux plaques continentales (trop légères pour plonger) s’affrontent, se plissent et s’épaississent pour former une **chaîne de montagnes** (ex. : l’Himalaya entre l’Inde et l’Eurasie, ou les Alpes entre l’Afrique et l’Europe)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "CONSERVATION DE LA SURFACE TERRESTRE",
+            "contenu": "La Terre ne gonfle pas ! La surface de lithosphère océanique **créée** au niveau des dorsales (divergence) est compensée par la surface de lithosphère océanique **détruite** dans les zones de subduction (convergence)."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Le moteur interne de la tectonique et traces au Sénégal",
+        "chapeau": "D’où provient l’énergie colossale capable de déplacer des plaques de milliers de kilomètres de large ? Elle vient des profondeurs de la Terre.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Chaleur interne et courants de convection du manteau",
+            "paragraphes": [
+              "L’intérieur de la Terre est très chaud, notamment grâce à la **désintégration radioactive** d’éléments contenus dans les roches (uranium, thorium, potassium). Cette chaleur cherche à s’évacuer vers la surface.",
+              "Dans le manteau, la matière profonde très chaude et moins dense **remonte** lentement (sous les dorsales), tandis que la lithosphère océanique refroidie, devenue plus dense en vieillissant, **plonge** dans le manteau (zones de subduction). Ces boucles lentes de matière solide appelée **courants de convection** constituent le moteur de la mobilité des plaques."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "L’empreinte de la tectonique dans la géologie du Sénégal",
+            "paragraphes": [
+              "Situé en bordure ouest de la **plaque africaine**, le Sénégal est aujourd’hui loin des frontières actives (dorsale médio-atlantique à l’ouest, collision alpine au nord), ce qui explique sa faible sismicité. Toutefois, son sous-sol garde la mémoire de cette dynamique.",
+              "À l’est (région de **Kédougou**), affleure un très vieux socle déformé par d’anciennes collisions. À l’ouest, le **bassin sédimentaire sénégalo-mauritanien** s’est formé lors de l’ouverture de l’Atlantique. Enfin, le **volcanisme des Mamelles à Dakar** témoigne d’une activité magmatique intraplaque plus récente (Quaternaire) liée aux fractures profondes de la croûte."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "BILAN DES 3 TYPES DE FRONTIÈRES DE PLAQUES",
+            "contenu": "1) **Divergence** (dorsales) : écartement et création de lithosphère océanique. 2) **Convergence** : rapprochement avec **subduction** (destruction de lithosphère océanique, fosses, volcans) ou **collision** (formation de montagnes). 3) **Coulissage** : glissement latéral et séismes."
+          }
+        ]
+      }
+    ],
+    "conclusion": "La théorie de la tectonique des plaques unifie la dérive des continents, le volcanisme, les séismes et la formation des montagnes : entraînées par la chaleur interne et les courants de convection du manteau, les plaques lithosphériques rigides naissent aux dorsales, se déplacent sur l’asthénosphère et disparaissent dans les zones de subduction.",
+    "vocabulaire": [
+      {
+        "mot": "Pangée",
+        "sens": "Supercontinent unique qui rassemblait presque toutes les terres émergées il y a 250 millions d’années."
+      },
+      {
+        "mot": "Lithosphère",
+        "sens": "Enveloppe externe rigide de la Terre (croûte + sommet du manteau), découpée en plaques."
+      },
+      {
+        "mot": "Asthénosphère",
+        "sens": "Couche ductile du manteau supérieur sur laquelle se déplacent les plaques lithosphériques."
+      },
+      {
+        "mot": "Dorsale océanique",
+        "sens": "Chaîne de montagnes sous-marine où deux plaques s’écartent et où se forme la lithosphère océanique."
+      },
+      {
+        "mot": "Subduction",
+        "sens": "Plongée d’une plaque lithosphérique océanique dense sous une autre plaque dans l’asthénosphère."
+      },
+      {
+        "mot": "Collision",
+        "sens": "Affrontement de deux plaques continentales provoquant la formation d’une chaîne de montagnes."
+      },
+      {
+        "mot": "Courants de convection",
+        "sens": "Mouvements cycliques lents de matière chaude montante et de matière froide descendante dans le manteau."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Identification des arguments de Wegener",
-        "enonce": "Au cours d'une seance de travaux pratiques au lycee a Dakar, un eleve examine une carte du monde et remarque que la cote Est de l'Amerique du Sud s'emboite presque parfaitement dans la cote Ouest de l'Afrique. 1. Quel nom donne-t-on a cet argument historique avance par Alfred Wegener ? 2. Citez deux autres categories d'arguments que Wegener a utilises pour defendre sa theorie de la derive des continents.",
-        "corrige_etapes": [
-          "Etape 1 : Analyser la situation. L'emboitement des cotes correspond a la geometrie des continents.",
-          "Etape 2 : Identifier l'argument. Il s'agit de l'argument morphologique.",
-          "Etape 3 : Citer les autres arguments. Wegener s'est aussi base sur l'argument paleontologique (presence de fossiles identiques de part et d'autre de l'Atlantique) et l'argument geologique/paleoclimatique (continuites de chaines de montagnes et traces de glaciations anciennes)."
-        ],
+        "niveau": "Application",
+        "titre": "Les arguments de Wegener",
+        "enonce": "Des fossiles du reptile d’eau douce *Mesosaurus* ont été découverts à la fois en Afrique australe et en Amérique du Sud, séparées aujourd’hui par plus de 5 000 km d’océan Atlantique. Quel type d’argument de Wegener cela illustre-t-il et qu’en déduit-on ?",
+        "corrige": "Il s’agit de l’**argument paléontologique**. Comme *Mesosaurus* était un petit reptile incapable de traverser un vaste océan salé, sa présence sur les deux continents prouve que l’Afrique et l’Amérique du Sud étaient autrefois réunies (au sein de la Pangée) avant de s’écarter.",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Calcul de la vitesse d'expansion oceanique",
-        "enonce": "La dorsale medio-atlantique elargit l'ocean Atlantique de part et d'autre de son axe. Des mesures geochronologiques realisees sur des echantillons de basalte montrent qu'un point situe a $300\\text{ km}$ de l'axe de la dorsale s'est eloigne en $15\\text{ millions d'annees}$. Calculez la vitesse d'ecartement annuelle de cette plaque en centimetres par an (cm/an). Exprimez le resultat en $cm/an$.",
-        "corrige_etapes": [
-          "Etape 1 : Rappeler la formule de la vitesse $V = \\frac{d}{t}$.",
-          "Etape 2 : Convertir la distance en centimetres. $d = 300\\text{ km} = 300 \\times 10^5\\text{ cm} = 30\\ 000\\ 000\\text{ cm}$.",
-          "Etape 3 : Convertir le temps en annees. $t = 15\\ 000\\ 000\\text{ ans}$.",
-          "Etape 4 : Appliquer la formule numerique : $V = \\frac{30\\ 000\\ 000}{15\\ 000\\ 000} = 2\\text{ cm/an}$."
-        ],
+        "niveau": "Application",
+        "titre": "Identifier les types de frontières de plaques",
+        "enonce": "Associez chaque phénomène géologique au type de frontière correspondant (divergence, subduction, collision) :\n(a) Formation de l’Himalaya entre l’Inde et l’Eurasie ;\n(b) Élargissement de l’océan Atlantique au niveau de la dorsale ;\n(c) Présence d’une fosse océanique profonde et de volcans explosifs le long des Andes.",
+        "corrige": "- (a) **Collision** (convergence de deux plaques continentales).\n- (b) **Divergence** (écartement au niveau d’une dorsale océanique).\n- (c) **Subduction** (convergence avec plongée de la plaque océanique de Nazca sous la plaque sud-américaine).",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Analyse d'une zone de subduction",
-        "enonce": "Dans une zone de subduction, la plaque oceanique s'enfonce sous la plaque continente. On constate la presence d'une fosse oceanique, d'un alignement de volcans explosifs et de foyers sismiques dont la profondeur augmente en s'eloignant de la fosse vers le continent (plan de Benioff). Expliquez pourquoi les foyers sismiques sont de plus en plus profonds du cote de la plaque chevauchante.",
-        "corrige_etapes": [
-          "Etape 1 : Definir la zone de subduction comme le plongement d'une plaque rigide dans l'asthenosphere.",
-          "Etape 2 : Relier la sismicite a la rupture mecanique de la plaque plongeante froide et rigide dans le manteau chaud.",
-          "Etape 3 : Conclure que puisque la plaque s'enfonce de maniere oblique, les seismes successifs qui s'y produisent sont de plus en plus profonds a mesure que l'on s'eloigne de la fosse vers l'interieur du continent."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schema en coupe montrant une plaque oceanique plongeant sous une plaque continentale, avec une fosse, un arc volcanique et des foyers de seismes alignes sur un plan incline."
+        "niveau": "Approfondissement",
+        "titre": "Calculer l’élargissement de l’océan Atlantique",
+        "enonce": "Des mesures GPS montrent que Dakar (plaque africaine) et Recife au Brésil (plaque sud-américaine) s’éloignent l’une de l’autre à une vitesse moyenne de $3\\text{ cm/an}$.\n1. Quel type de frontière sépare ces deux villes ?\n2. De quelle distance (en km) ces deux villes se seront-elles éloignées au bout de 10 millions d’années si la vitesse reste constante ?",
+        "corrige": "1. Elles sont séparées par une **frontière divergente** : la dorsale médio-atlantique.\n2. Distance $= 3\\text{ cm/an} \\times 10\\,000\\,000\\text{ ans} = 30\\,000\\,000\\text{ cm} = 300\\,000\\text{ m} = 300\\text{ km}$.",
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthese sur la dynamique interne du globe (BFEM)",
-        "enonce": "Un tremblement de terre d'une magnitude moderee est enregistre au large des cotes ouest-africaines. Un journal local publie un article attribuant ce seisme a la rupture d'une faille liee au fonctionnement de la tectonique des plaques. 1. Definissez la lithosphere et l'asthenosphere. 2. Expliquez le role de la convection thermique mantellique dans le deplacement des plaques lithospheriques. 3. Precisez la nature de la frontiere entre la plaque africaine et la plaque sud-americaine.",
-        "corrige_etapes": [
-          "Etape 1 : Definir la lithosphere (enveloppe rigide externe composee de la croute et du manteau superieur) et l'asthenosphere (zone ductile et chaude sous-jacente du manteau).",
-          "Etape 2 : Expliquer que la chaleur interne de la Terre engendre des mouvements de convection (roches chaudes qui montent, roches froides qui descendent) qui entrainent par friction et entrainement les plaques lithospheriques rigides qui flottent a leur surface.",
-          "Etape 3 : Identifier la frontiere entre l'Afrique et l'Amerique du Sud : il s'agit d'une frontiere divergente materializee par la dorsale medio-atlantique."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Différence entre subduction et collision",
+        "enonce": "Expliquez pourquoi une plaque océanique peut plonger dans l’asthénosphère (subduction), alors que deux plaques continentales qui se rencontrent forment une chaîne de montagnes sans plonger profondément.",
+        "corrige": "La lithosphère océanique (basaltique, refroidie en s’éloignant de la dorsale) est **plus dense** que l’asthénosphère sous-jacente : elle peut donc s’y enfoncer par gravité (subduction). À l’inverse, la croûte continentale (granitique) est **moins dense** et plus épaisse : deux blocs continentaux ne peuvent pas plonger dans le manteau ; ils se compriment, se plissent et se chevauchent pour former une chaîne de montagnes (collision).",
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Âge des basaltes du plancher atlantique",
+        "enonce": "Des forages réalisés au fond de l’océan Atlantique entre la dorsale médio-atlantique et les côtes du Sénégal donnent les âges suivants pour le basalte du plancher océanique :\n- À 0 km de la dorsale : 0 million d’années (Ma)\n- À 400 km à l’est de la dorsale : 25 Ma\n- À 1 200 km à l’est de la dorsale : 75 Ma\n- Près des côtes sénégalaises : environ 160 Ma\n1. Comment évolue l’âge du plancher océanique lorsqu’on s’éloigne de la dorsale vers le Sénégal ?\n2. Expliquez ce résultat grâce au fonctionnement de la dorsale.\n3. Calculez la vitesse moyenne de déplacement de la plaque africaine vers l’est (en cm/an).",
+        "corrige": "1. Plus on s’éloigne de la dorsale médio-atlantique vers le Sénégal, plus le plancher océanique est **ancien** (de 0 Ma à 160 Ma).\n2. Le magma qui remonte à l’axe de la dorsale forme en permanence du basalte jeune qui repousse latéralement le basalte plus ancien vers les continents : c’est l’**expansion océanique**.\n3. Vitesse $= \\frac{400\\text{ km}}{25\\text{ Ma}} = \\frac{40\\,000\\,000\\text{ cm}}{25\\,000\\,000\\text{ ans}} = 1{,}6\\text{ cm/an}$ (pour un seul côté, soit $3{,}2\\text{ cm/an}$ d’ouverture totale).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Schéma et moteur de la tectonique",
+        "enonce": "1. Citez les deux enveloppes superficielles impliquées dans la tectonique des plaques en précisant leur comportement mécanique (rigide ou ductile).\n2. Expliquez le rôle des courants de convection dans le mouvement des plaques.\n3. Expliquez pourquoi le Sénégal connaît beaucoup moins de séismes destructeurs que le Japon ou le Chili.",
+        "corrige": "1. La **lithosphère** est **rigide** (cassante) et découpée en plaques ; l’**asthénosphère** située en dessous est **ductile** (déformable).\n2. La chaleur interne de la Terre (issue de la radioactivité des roches profondes) crée des **courants de convection** dans le manteau : les roches chaudes moins denses remontent sous les dorsales et les plaques océaniques froides et denses plongent dans les zones de subduction, entraînant le mouvement des plaques.\n3. Le Sénégal est situé à l’intérieur de la plaque africaine, loin des frontières actives (marge passive), contrairement au Japon ou au Chili situés directement sur des zones de **subduction** très sismiques.",
+        "necessite_schema": true
       }
     ],
     "quiz": [
       {
-        "question": "Qui est l'auteur de la theorie de la derive des continents proposee en 1912 ?",
+        "question": "Qui a proposé la théorie de la dérive des continents en 1912 ?",
         "options": [
           "Charles Darwin",
           "Alfred Wegener",
-          "Albert Einstein",
-          "Alfred Lacroix"
+          "Louis Pasteur",
+          "Isaac Newton"
         ],
         "correctIndex": 1,
-        "explanation": "Alfred Wegener est le meteorologue allemand qui a propose l'hypothese de la Pangee et de la derive des continents en 1912."
+        "explanation": "Alfred Wegener a publié sa théorie de la dérive des continents en 1912."
       },
       {
-        "question": "Quel nom porte l'ancien supercontinent unique rasseyant toutes les terres emergees ?",
+        "question": "Quel fossile a servi d’argument paléontologique à Wegener entre l’Afrique et l’Amérique du Sud ?",
         "options": [
-          "Gondwana",
-          "Laurasia",
-          "Pangee",
-          "Panthalassa"
-        ],
-        "correctIndex": 2,
-        "explanation": "La Pangee est le nom du supercontinent unique rasseyant l'ensemble des masses continentales avant leur fracture."
-      },
-      {
-        "question": "Quelle est la couche terrestre rigide formee de la croute et du sommet du manteau ?",
-        "options": [
-          "L'asthenosphere",
-          "La lithosphere",
-          "La mesosphere",
-          "Le noyau externe"
+          "Le mammouth laineux",
+          "Le reptile Mesosaurus",
+          "Le cheval actuel",
+          "La baleine bleue"
         ],
         "correctIndex": 1,
-        "explanation": "La lithosphere est l'enveloppe rigide externe de la Terre composee de la croute et de la partie superieure du manteau."
+        "explanation": "Mesosaurus était un reptile d’eau douce incapable de traverser l’océan Atlantique."
       },
       {
-        "question": "Quel phenomene geologique trouve-t-on principalement au niveau d'une frontiere divergente ?",
+        "question": "De quoi est composée la lithosphère ?",
         "options": [
-          "Une fosse oceanique de subduction",
-          "Une chaine de collision",
-          "Une dorsale oceanique",
-          "Une faille de decrochement pur"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les dorsales oceaniques sont les zones typiques de divergence ou s'ecarte et se cree de la nouvelle lithosphere oceanique."
-      },
-      {
-        "question": "Quel est le moteur principal des mouvements des plaques lithospheriques ?",
-        "options": [
-          "L'attraction gravitationnelle de la Lune",
-          "La rotation de la Terre sur elle-meme",
-          "Les courants de convection thermique dans le manteau",
-          "Les marees oceaniques"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les transferts de chaleur par convection thermique dans l'asthenosphere constituent le moteur de la mobilite des plaques."
-      },
-      {
-        "question": "Que se produit-il lors d'une collision entre deux plaques continentales ?",
-        "options": [
-          "Une subduction profonde",
-          "La formation d'une chaine de montagnes",
-          "L'ouverture d'un nouvel ocean",
-          "La disparition complete du manteau"
+          "Uniquement du noyau interne",
+          "De la croûte et de la partie supérieure rigide du manteau",
+          "Uniquement de l’eau des océans",
+          "De l’asthénosphère liquide"
         ],
         "correctIndex": 1,
-        "explanation": "La collision de deux plaques continentales entraine un epaississement crustal et la creation de chaines de montagnes (orogenese)."
+        "explanation": "La lithosphère associe la croûte (océanique ou continentale) et le manteau lithosphérique rigide."
+      },
+      {
+        "question": "Sur quelle couche du manteau se déplacent les plaques lithosphériques ?",
+        "options": [
+          "La stratosphère",
+          "L’asthénosphère",
+          "Le noyau interne",
+          "La biosphère"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les plaques rigides reposent et glissent sur l’asthénosphère ductile."
+      },
+      {
+        "question": "Sur quelle plaque lithosphérique se trouve le Sénégal ?",
+        "options": [
+          "La plaque sud-américaine",
+          "La plaque africaine",
+          "La plaque pacifique",
+          "La plaque indienne"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Sénégal appartient à la plaque africaine."
+      },
+      {
+        "question": "À quel type de frontière appartient la dorsale médio-atlantique ?",
+        "options": [
+          "Une zone de collision",
+          "Une zone de divergence",
+          "Une zone de subduction",
+          "Une zone immobile"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dorsale médio-atlantique est une frontière divergente où l’Atlantique s’élargit."
+      },
+      {
+        "question": "Quel est l’âge des basaltes les plus jeunes du plancher océanique ?",
+        "options": [
+          "Ils se trouvent près des côtes continentales",
+          "Ils se trouvent exactement dans l’axe de la dorsale",
+          "Ils sont répartis totalement au hasard",
+          "Ils ont tous plus de 2 milliards d’années"
+        ],
+        "correctIndex": 1,
+        "explanation": "La nouvelle lithosphère océanique se forme au niveau de l’axe de la dorsale."
+      },
+      {
+        "question": "Que se passe-t-il dans une zone de subduction ?",
+        "options": [
+          "Deux plaques s’écartent",
+          "Une plaque océanique dense plonge dans l’asthénosphère sous une autre plaque",
+          "Deux plaques continentales se séparent",
+          "Un nouvel océan se crée"
+        ],
+        "correctIndex": 1,
+        "explanation": "La subduction correspond à l’enfoncement d’une lithosphère océanique dans le manteau."
+      },
+      {
+        "question": "Quel relief se forme lors de la collision de deux plaques continentales ?",
+        "options": [
+          "Une fosse océanique",
+          "Une dorsale sous-marine",
+          "Une chaîne de montagnes",
+          "Un atoll corallien"
+        ],
+        "correctIndex": 2,
+        "explanation": "La collision de deux lithosphères continentales forme une chaîne de montagnes (ex. : Himalaya)."
+      },
+      {
+        "question": "Quelle est la vitesse moyenne de déplacement des plaques lithosphériques ?",
+        "options": [
+          "Quelques kilomètres par jour",
+          "Quelques centimètres par an",
+          "Quelques mètres par seconde",
+          "Elles sont immobiles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les plaques se déplacent de l’ordre de 1 à 15 cm par an."
+      },
+      {
+        "question": "Quel est le moteur principal de la tectonique des plaques ?",
+        "options": [
+          "Les vents et les marées océaniques",
+          "La chaleur interne de la Terre et les courants de convection du manteau",
+          "L’attraction de la Lune uniquement",
+          "L’érosion par les fleuves"
+        ],
+        "correctIndex": 1,
+        "explanation": "La chaleur interne (désintégration radioactive) entretient les mouvements de convection du manteau."
+      },
+      {
+        "question": "Pourquoi la surface totale de la Terre reste-t-elle constante malgré la création de plancher aux dorsales ?",
+        "options": [
+          "Parce que la lithosphère est détruite dans les zones de subduction",
+          "Parce que les dorsales ne produisent aucune roche",
+          "Parce que les continents fondent au Soleil",
+          "Parce que les océans s’évaporent"
+        ],
+        "correctIndex": 0,
+        "explanation": "La création aux dorsales est équilibrée par la destruction de lithosphère océanique dans les zones de subduction."
       }
     ],
     "fiche_memo": [
-      "Alfred Wegener a propose la theorie de la derive des continents en 1912 en s'appuyant sur les arguments morphologiques, paleontologiques et geologiques.",
-      "La surface de la Terre est decoupee en plaques lithospheriques rigides qui se deplacent sur l'asthenosphere ductile.",
-      "Il existe trois types principaux de frontieres de plaques : divergentes (dorsales), convergentes (subduction et collision) et cisaillantes.",
-      "La convection thermique dans le manteau terrestre est le moteur de la mobilite de ces plaques.",
-      "La subduction correspond a l'enfoncement d'une plaque oceanique dense sous une autre plaque, detruisant la lithosphere oceanique et creant des fosses et du volcanisme.",
-      "La collision unit deux plaques continentales pour former de hautes chaines de montagnes."
+      "Wegener (1912) : dérive des continents et supercontinent **Pangée** (arguments morphologique, paléontologique, géologique et paléoclimatique).",
+      "Structure : **lithosphère** rigide (découpée en plaques) reposant sur l’**asthénosphère** ductile.",
+      "Frontières divergentes (dorsales) : écartement des plaques et création de lithosphère océanique.",
+      "Frontières convergentes : **subduction** (plongée d’une plaque océanique, fosse, volcans) ou **collision** (deux continents → chaîne de montagnes).",
+      "Moteur interne : chaleur interne de la Terre (radioactivité) générant les **courants de convection** du manteau."
     ],
     "lexique": [
       {
-        "terme": "Asthenosphere",
-        "definition": "Couche du manteau superieur terrestre, plastique et ductile, sur laquelle glissent les plaques lithospheriques."
+        "terme": "Expansion océanique",
+        "definition": "Élargissement progressif d’un océan par formation continue de basalte au niveau de sa dorsale."
       },
       {
-        "terme": "Collision",
-        "definition": "Affrontement de deux plaques continentales entrainant la formation de chaines de montagnes."
+        "terme": "Fosse océanique",
+        "definition": "Dépression sous-marine très profonde marquant le plongement d’une plaque en subduction."
       },
       {
-        "terme": "Divergence",
-        "definition": "Mouvement d'ecartement de deux plaques lithospheriques au niveau des dorsales oceaniques."
+        "terme": "Faille transformante",
+        "definition": "Frontière où deux plaques coulissent horizontalement l’une contre l’autre."
       },
       {
-        "terme": "Lithosphere",
-        "definition": "Enveloppe rigide externe de la Terre comprenant la croute et le sommet du manteau."
+        "terme": "Orogenèse",
+        "definition": "Ensemble des mécanismes géologiques conduisant à la formation d’une chaîne de montagnes."
       },
       {
-        "terme": "Pangee",
-        "definition": "Supercontinent unique rasseyant toutes les terres emergees il y a environ 200 millions d'annees."
+        "terme": "Marge passive",
+        "definition": "Bordure d’un continent située loin d’une frontière active (cas des côtes du Sénégal)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Histoire",
+        "front": "Quels sont les 3 grands arguments de Wegener pour la dérive des continents ?",
+        "back": "Morphologique (emboîtement des côtes), paléontologique (fossiles identiques) et géologique/paléoclimatique."
       },
       {
-        "terme": "Subduction",
-        "definition": "Enfoncement d'une plaque oceanique dense sous une autre plaque dans l'asthenosphere."
+        "tag": "Structure",
+        "front": "Quelle est la différence entre lithosphère et asthénosphère ?",
+        "back": "La lithosphère est rigide et découpée en plaques ; l’asthénosphère située dessous est plus chaude et ductile."
+      },
+      {
+        "tag": "Divergence",
+        "front": "Que se passe-t-il au niveau d’une dorsale océanique ?",
+        "back": "Les plaques s’écartent et le magma remonte pour créer une nouvelle lithosphère océanique."
+      },
+      {
+        "tag": "Subduction",
+        "front": "Pourquoi la lithosphère océanique plonge-t-elle sous la lithosphère continentale ?",
+        "back": "Parce que la lithosphère océanique refroidie est plus dense que l’asthénosphère et la croûte continentale."
+      },
+      {
+        "tag": "Collision",
+        "front": "Que produit la rencontre de deux plaques continentales ?",
+        "back": "Une collision avec plissement, épaississement de la croûte et formation d’une chaîne de montagnes."
+      },
+      {
+        "tag": "Moteur",
+        "front": "Quel est le moteur de la tectonique des plaques ?",
+        "back": "La chaleur interne de la Terre (radioactivité) qui entraîne des courants de convection dans le manteau."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 4 : Thème IV — Tectonique des plaques",
-    "resume_court": "Etude detaillee de la derive des continents de Wegener, de la structure en plaques de la lithosphere et des mouvements de divergence, subduction et collision animes par la convection thermique."
+    }
   },
   {
     "id": "3eme-svt-13-roches-metamorphiques",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 4 : Thème IV — Tectonique des plaques",
     "numero_chapitre": 13,
     "titre_chapitre": "La formation des roches métamorphiques",
+    "resume_court": "Définition du métamorphisme (transformation minéralogique et structurale à l’état solide sous l’effet de la pression et de la température), distinction entre métamorphisme de contact et métamorphisme régional, séquence argile → schiste → micaschiste → gneiss et affleurements du socle métamorphique du Sénégal oriental (Kédougou).",
+    "accroche": "Dans les collines du Sénégal oriental, autour de Kédougou et de Bakel, on observe des roches très dures parcourues de rubans clairs et sombres ondulés : des schistes et des gneiss. Pourtant, nombre de ces roches étaient autrefois de simples boues argileuses déposées au fond d’une mer ancienne !",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Definir rigoureusement le metamorphisme et la transformation a l'etat solide sans fusion totale.",
-      "Distinguer le metamorphisme de contact et le metamorphisme regional selon les facteurs thermodynamiques.",
-      "Reconnaitre les principales roches metamorphiques issues du metamorphisme regional (schiste, micaschiste, gneiss).",
-      "Expliquer l'impact de la pression et de la temperature sur la recristallisation minerale."
+      "Définir rigoureusement le métamorphisme comme une transformation à l’état solide sans fusion totale.",
+      "Expliquer le rôle des deux facteurs principaux du métamorphisme : la température et la pression (lithostatique et orientée).",
+      "Distinguer le métamorphisme de contact (thermique) du métamorphisme régional (lié aux chaînes de montagnes) à l’aide d’un diagramme Pression-Température.",
+      "Reconnaître la séquence métamorphique régionale issue d’une argile (schiste → micaschiste → gneiss) et situer les roches métamorphiques au Sénégal."
     ],
     "prerequis": [
-      "Notions de base sur les trois grands types de roches (magmatiques, sedimentaires, metamorphiques).",
-      "Structure interne de la Terre et notion de tectonique des plaques.",
-      "Composition chimique elementaire des mineraux silicates."
+      "Notions générales sur les trois familles de roches (sédimentaires, magmatiques, métamorphiques).",
+      "Tectonique des plaques : enfouissement, subduction et collision continentale (Ch. 12).",
+      "Notion de minéral et de cristal."
+    ],
+    "introduction": [
+      "Enfouie profondément dans l’écorce terrestre lors de la formation d’une chaîne de montagnes ou chauffée au voisinage d’un magma brûlant, une roche préexistante ne reste pas intacte : ses minéraux se réorganisent et de nouveaux cristaux apparaissent. Ce phénomène géologique porte le nom de **métamorphisme** (du grec *meta*, changement, et *morphê*, forme).",
+      "La règle essentielle du métamorphisme est que toutes ces transformations se produisent **à l’état solide**, sans que la roche ne fonde totalement. Au Sénégal, l’étude des roches métamorphiques revêt un intérêt concret majeur : le **socle ancien du Sénégal oriental (région de Kédougou)** est riche en schistes, micaschistes, quartzites et gneiss associés à d’importantes ressources minières (or, fer, marbre)."
+    ],
+    "problematique": "Sous l’action de quels facteurs une roche préexistante se transforme-t-elle à l’état solide en roche métamorphique, et comment reconnaître les deux grands types de métamorphisme ?",
+    "schemas": [
+      {
+        "id": "svt-3e-13-diagramme-pt",
+        "titre": "Diagramme Pression–Température du métamorphisme (contact vs régional)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme Pression-Température du métamorphisme de contact et du métamorphisme régional\">\n  <defs>\n    <marker id=\"arr13\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n    <marker id=\"arr13r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#b45309\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"320\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"21\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Domaine Pression – Température du métamorphisme (à l’état solide)</text>\n\n  <!-- Zone diagenèse (haut gauche) -->\n  <polygon points=\"88,52 212,52 198,110 88,118\" fill=\"#e0f2fe\"/>\n  <!-- Zone métamorphisme de contact (haut centre-droit) -->\n  <path d=\"M 212 52 L 560 52 L 542 108 L 204 102 Z\" fill=\"#fef3c7\"/>\n  <!-- Zone métamorphisme régional (centre) -->\n  <polygon points=\"198,110 542,108 585,264 160,264\" fill=\"#ecfdf5\"/>\n  <!-- Zone fusion partielle / anatexie (droite) -->\n  <path d=\"M 560 52 L 716 52 L 716 264 L 585 264 Q 556 162 560 52 Z\" fill=\"#fee2e2\"/>\n\n  <!-- Courbe solidus (début de fusion) -->\n  <path d=\"M 560 52 Q 554 160 585 264\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/>\n\n  <!-- Axes (T vers la droite en haut, P / profondeur vers le bas) -->\n  <line x1=\"88\" y1=\"52\" x2=\"722\" y2=\"52\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr13)\"/>\n  <line x1=\"88\" y1=\"52\" x2=\"88\" y2=\"274\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr13)\"/>\n\n  <!-- Graduations Température -->\n  <text x=\"90\" y=\"44\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e3a5f\">0 °C</text>\n  <text x=\"212\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e3a5f\">200 °C</text>\n  <text x=\"380\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e3a5f\">500 °C</text>\n  <text x=\"556\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#dc2626\">750 °C</text>\n  <text x=\"690\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Température (T)</text>\n\n  <!-- Graduations Profondeur / Pression -->\n  <text x=\"80\" y=\"102\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1e3a5f\">5 km</text>\n  <text x=\"80\" y=\"168\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1e3a5f\">15 km</text>\n  <text x=\"80\" y=\"242\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1e3a5f\">30 km</text>\n  <text x=\"24\" y=\"164\" text-anchor=\"middle\" transform=\"rotate(-90 24 164)\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Pression (P) et Profondeur</text>\n\n  <!-- Séquence métamorphisme régional : Argile -> Schiste -> Micaschiste -> Gneiss -->\n  <path d=\"M 148 92 Q 290 156 516 232\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"3\" marker-end=\"url(#arr13)\"/>\n\n  <!-- Étapes sur la flèche régionale -->\n  <rect x=\"100\" y=\"72\" width=\"76\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"1.4\"/>\n  <text x=\"138\" y=\"87\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0369a1\">Argile</text>\n\n  <rect x=\"218\" y=\"128\" width=\"78\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"257\" y=\"143\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Schiste</text>\n\n  <rect x=\"330\" y=\"166\" width=\"94\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n  <text x=\"377\" y=\"181\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Micaschiste</text>\n\n  <rect x=\"458\" y=\"210\" width=\"78\" height=\"22\" rx=\"6\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n  <text x=\"497\" y=\"225\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#065f46\">Gneiss</text>\n\n  <!-- Flèche métamorphisme de contact -->\n  <line x1=\"230\" y1=\"80\" x2=\"508\" y2=\"80\" stroke=\"#b45309\" stroke-width=\"2.4\" marker-end=\"url(#arr13r)\"/>\n  <text x=\"375\" y=\"72\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#92400e\">Métamorphisme de contact (T forte, P faible)</text>\n  <text x=\"375\" y=\"96\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#78350f\">Calcaire → Marbre ; Argile → Cornéenne</text>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"138\" cy=\"108\" r=\"10\" fill=\"#0284c7\"/><text x=\"138\" y=\"112\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"530\" cy=\"80\" r=\"10\" fill=\"#b45309\"/><text x=\"530\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"290\" cy=\"236\" r=\"10\" fill=\"#0f766e\"/><text x=\"290\" y=\"240\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"566\" cy=\"156\" r=\"10\" fill=\"#dc2626\"/><text x=\"566\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"648\" cy=\"156\" r=\"10\" fill=\"#991b1b\"/><text x=\"648\" y=\"160\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n\n  <!-- Textes de zones masquables -->\n  <text x=\"290\" y=\"256\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#065f46\">Métamorphisme régional (T et P élevées)</text>\n  <text x=\"648\" y=\"182\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#991b1b\">Fusion partielle</text>\n  <text x=\"648\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(Anatexie → Magma)</text>\n\n  <text x=\"380\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Le métamorphisme se situe entre la diagenèse (surface) et la fusion (magmatisme) : la roche reste toujours solide.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Domaine de la diagenèse (formation des roches sédimentaires à faibles T et P)"
+          },
+          {
+            "num": 2,
+            "label": "Domaine du métamorphisme de contact (forte température près d’un magma, faible pression)"
+          },
+          {
+            "num": 3,
+            "label": "Domaine du métamorphisme régional (forte température et forte pression orientée : schiste → micaschiste → gneiss)"
+          },
+          {
+            "num": 4,
+            "label": "Limite de début de fusion (solidus) au-delà de laquelle on quitte le métamorphisme"
+          },
+          {
+            "num": 5,
+            "label": "Domaine de l’anatexie (fusion partielle produisant un magma → roches magmatiques)"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel état physique une roche subit-elle le métamorphisme ?",
+        "options": [
+          "À l’état totalement liquide (magma)",
+          "À l’état solide, sans fusion totale",
+          "À l’état gazeux",
+          "En dissolution dans l’eau de mer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le métamorphisme est par définition une transformation minéralogique et structurale à l’état solide."
+      },
+      {
+        "question": "Quels sont les deux facteurs physiques majeurs qui déclenchent le métamorphisme ?",
+        "options": [
+          "Le vent et la pluie",
+          "La température et la pression",
+          "La lumière solaire et la salinité",
+          "Les marées et les fleuves"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’élévation de la température et/ou de la pression modifie la stabilité des minéraux et provoque leur recristallisation."
+      },
+      {
+        "question": "Dans quel ordre croissant d’intensité se succèdent les roches issues d’une argile en métamorphisme régional ?",
+        "options": [
+          "Gneiss → Schiste → Micaschiste",
+          "Schiste → Micaschiste → Gneiss",
+          "Basalte → Granite → Calcaire",
+          "Sable → Grès → Argile"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avec l’augmentation conjointe de T et P, l’argile donne successivement un schiste, un micaschiste puis un gneiss."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Qu'est-ce que le metamorphisme ?",
-        "explication_complete": [
-          "Le metamorphisme designe l'ensemble des transformations mineralogiques et structurales subies par une roche preexistante (dite roche mere ou protolithe), qu'elle soit sedimentaire, magmatique ou deja metamorphique, sous l'effet d'une modification des conditions de temperature et/ou de pression de son environnement geologique.",
-          "La caracteristique fondamentale du metamorphisme est qu'il se produit a l'etat solide. Cela signifie que la roche ne fond pas totalement lors de sa transformation. Si la fusion etait totale, on obtiendrait un magma et l'on entrerait dans le domaine du magmatisme.",
-          "Au cours de l'enfouissement ou lors de mouvements tectoniques majeurs, les mineraux stables dans les conditions de surface ne le sont plus en profondeur. Sous l'action conjointe de la chaleur (augmentation du gradient geothermique) et de la contrainte mecanique (pression lithostatique et pression dirigee), les liaisons chimiques se rompent et de nouveaux mineraux se forment par recristallisation sans que la roche ne perde sa cohésion solide."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Définition et facteurs du métamorphisme",
+        "chapeau": "Lorsqu’une roche quitte les conditions de surface pour des zones plus profondes ou plus chaudes, ses minéraux se réarrangent pour s’adapter à leur nouvel environnement.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Definition fondamentale du metamorphisme",
-            "contenu": "Le metamorphisme est une transformation mineralogique et texturale d'une roche a l'etat solide, induite par une variation de la temperature ($T$) et/ou de la pression ($P$), sans passage par une phase liquide (absence de fusion)."
+            "lettre": "A",
+            "titre": "Une transformation à l’état solide",
+            "paragraphes": [
+              "Le **métamorphisme** est l’ensemble des transformations **minéralogiques** (apparition de nouveaux minéraux par recristallisation) et **structurales** (orientation des minéraux en feuillets) que subit une roche préexistante (sédimentaire, magmatique ou déjà métamorphique) **à l’état solide**.",
+              "Il se situe entre deux limites : en surface, à faibles température et pression ($T < 200\\,^\\circ\\text{C}$), c’est la **diagenèse** (formation des roches sédimentaires) ; en grande profondeur, si la température dépasse environ $700\\text{ à }800\\,^\\circ\\text{C}$, la roche commence à fondre (**anatexie**) et l’on entre dans le domaine du **magmatisme**."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion a eviter avec la diagenese et le magmatisme",
-            "contenu": "La diagenese concerne la transformation des sediments meubles en roches sedimentaires a basse temperature et basse pression pres de la surface. Le metamorphisme commence la ou la diagenese s'arrete, lorsque les conditions de temperature et de pression deviennent plus intenses. A l'inverse, si la temperature depose le solidus de la roche, la fusion partielle conduit au volcanisme ou au plutonisme, ce qui exclut le domaine strictement metamorphique."
+            "lettre": "B",
+            "titre": "Les deux facteurs : température et pression",
+            "paragraphes": [
+              "1. **La température ($T$)** : elle augmente avec la profondeur selon le **gradient géothermique** (en moyenne $+30\\,^\\circ\\text{C}$ par kilomètre dans la croûte continentale) ou localement au contact d’une chambre magmatique. La chaleur favorise les réactions chimiques et la croissance de nouveaux cristaux.",
+              "2. **La pression ($P$)** : elle comprend la **pression lithostatique** (due au poids des roches situées au-dessus) et la **pression orientée** (due aux forces de compression tectoniques lors de la collision des plaques). C’est cette pression orientée qui aplatit et aligne les minéraux en feuillets parallèles (**schistosité** et **foliation**)."
+            ]
           }
         ],
-        "formules": [
-          "\\Delta T > 0 \\text{ et/ou } \\Delta P > 0 \\implies \\text{ Transformation a l'etat solide}"
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "SCHISTOSITÉ ET FOLIATION",
+            "contenu": "La **schistosité** est la capacité d’une roche (comme le schiste) à se débiter en feuillets parallèles sous l’effet d’une pression orientée. La **foliation** (visible dans le gneiss) est un rubanement net alternant des lits clairs (quartz, feldspaths) et des lits sombres (micas noirs)."
+          }
         ]
       },
       {
-        "titre": "2. Les facteurs principaux du metamorphisme : Pression et Temperature",
-        "explication_complete": [
-          "La temperature ($T$) dans la lithosphere augmente avec la profondeur selon le gradient geothermique moyen, estime generalement entre $30^\\circ\\text{C/km}$ et $50^\\circ\\text{C/km}$. Cette chaleur provient principalement de la desintegration radioactive des elements presents dans la croute terrestre et du flux thermique du manteau.",
-          "La pression se divise en deux composantes majeures. D'une part, la pression lithostatique (ou pression hydrostatique des roches), qui correspond au poids des terrains surjacents et s'exerce de maniere isotrope (egale dans toutes les directions). D'autre part, la pression dirigée (ou contraintes tectoniques), liees aux mouvements des plaques lithospheriques lors des collisions continentales, qui s'exerce de facon anisotrope et favorise l'orientation preferentielle des mineraux lamellaires ou allongees.",
-          "Sous l'effet conjugue de ces facteurs, les mineraux initiaux instables se dissolvent ou se reamenagent pour former de nouvelles especes minerales plus denses et stables dans les nouvelles conditions de pression et de temperature."
+        "chiffre": "II",
+        "titre": "Les deux grands types de métamorphisme",
+        "chapeau": "Selon que la chaleur agit seule à proximité d’un magma ou qu’elle s’associe à de fortes pressions tectoniques sur toute une région, on distingue deux types de métamorphisme.",
+        "schema_ids": [
+          "svt-3e-13-diagramme-pt"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Identifier l'influence des contraintes sur la structure",
-            "contenu": "Pour comprendre la texture d'une roche metamorphique, il faut analyser l'intensite de la pression dirigee. Si la pression est spherique (isostrope), la roche acquiert une texture grenue ou non feuilletee. Si la pression est orientee (anisotrope), les mineraux s'allongent perpendiculairement aux forces de compression, creant une schistosite ou un feuilletage caracteristique."
+            "lettre": "A",
+            "titre": "Le métamorphisme de contact (ou thermique)",
+            "paragraphes": [
+              "Le **métamorphisme de contact** est un phénomène **localisé** : il se produit lorsqu’un magma très chaud (pluton granitique) s’introduit dans des roches encaissantes plus froides près de la surface. La température est le facteur dominant, tandis que la pression reste faible.",
+              "Autour du massif magmatique se forme une **auréole de métamorphisme** (de quelques mètres à quelques centaines de mètres). Les roches obtenues sont généralement **non feuilletées** : un calcaire recristallise en **marbre**, un grès devient un **quartzite** et une argile se transforme en **cornéenne**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Le métamorphisme régional (ou général)",
+            "paragraphes": [
+              "Le **métamorphisme régional** affecte de **vastes territoires** (des centaines de kilomètres) lors de la formation des chaînes de montagnes (collision de plaques) ou dans les zones de subduction. Il associe une **forte élévation de température** et une **forte pression orientée**.",
+              "Les roches formées sont nettement **feuilletées** et s’ordonnent en séquences reflétant l’intensité croissante du métamorphisme. À partir d’une roche sédimentaire argileuse, on observe la série classique : **argile → schiste → micaschiste → gneiss**."
+            ]
           }
         ],
-        "formules": [
-          "P_{\\text{totale}} = P_{\\text{lithostatique}} + P_{\\text{dirigée}}"
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTAMORPHISME DE CONTACT VS RÉGIONAL",
+            "contenu": "Retenez le critère clé : **Contact** = localisé autour d’un magma, forte $T$, faible $P$, roches massives non feuilletées (marbre, cornéenne). **Régional** = vaste échelle (chaîne de montagnes), forte $T$ + forte $P$ orientée, roches feuilletées (schiste, micaschiste, gneiss)."
+          }
         ]
       },
       {
-        "titre": "3. Deux grands types de metamorphisme",
-        "explication_complete": [
-          "Le metamorphisme de contact (ou thermique) se produit localement au contact d'un magma chaud en fusion qui s'insere dans des roches cassa-trices plus froides. La chaleur du pluton magmatique diffuse dans l'encaissant, provoquant une recristallisation thermique sans modification majeure de la texture par deformation. Les roches obtenues sont souvent non feuilletees, telles que les corneennes (issues de argiles) ou le marbre (issu du calcaire).",
-          "Le metamorphisme regional (ou general) affecte de vastes regions de la croute terrestre, typiquement lors de l'orogenese (formation des chaines de montagnes par collision de plaques). Il combine des pressions elevees (pression dirigee) et des temperatures variables. Au fur et a mesure de l'enfouissement et de la tectonique, la roche evolue de maniere sequentielle.",
-          "Cette evolution regionale se traduit par une serie de facies caracteristiques menant de roches peu metamorphisees a des roches fortement metamorphisees : le schiste (faible degre, riche en argiles et micas fins), le micaschiste (degre moyen, apparition de micas visibles) et le gneiss (fort degre, alternance de litages sombres et clairs de quartz et feldspaths)."
-        ],
-        "encadres": [
+        "chiffre": "III",
+        "titre": "Roches métamorphiques remarquables et géologie du Sénégal",
+        "chapeau": "L’observation à l’œil nu des cristaux et du feuilletage permet d’identifier les principales roches métamorphiques et de comprendre leur importance économique au Sénégal.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Classification des roches du metamorphisme regional",
-            "contenu": "La progression du metamorphisme regional suit l'ordre croissant suivant : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss. Cette sequence reflete l'augmentation concomitante de la temperature et de la pression au sein de la chaine de montagnes."
+            "lettre": "A",
+            "titre": "Reconnaître schiste, micaschiste et gneiss",
+            "paragraphes": [
+              "- **Le schiste** (métamorphisme faible) : roche à grains très fins, terne ou légèrement satinée, qui se débite facilement en plaques fines (ardoises).",
+              "- **Le micaschiste** (métamorphisme moyen) : roche très brillante et feuilletée, riche en paillettes de **micas** (biotite noire et muscovite blanche) visibles à l’œil nu et en quartz.",
+              "- **Le gneiss** (métamorphisme intense) : roche massive et très dure présentant une **foliation** caractéristique, avec une alternance de bandes claires (quartz et feldspaths) et de bandes sombres (micas noirs). Si la température augmente encore, le gneiss commence à fondre pour donner une **migmatite**, puis un magma granitique."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Transformation du calcaire en marbre",
-            "contenu": "Enonce : Un calcaire compact forme de calcite pure ($CaCO_3$) subit un metamorphisme de contact au voisinage d'un granite en fusion. Quel est le resultat ? \nCorrection : Sous l'effet de la chaleur intense sans pression dirigée, les microcristaux de calcite se soudent et grossissent par recristallisation thermique. Le calcaire se transforme en marbre, roche massive et cristalline."
+            "lettre": "B",
+            "titre": "Le socle métamorphique du Sénégal oriental (Kédougou)",
+            "paragraphes": [
+              "Alors que les deux tiers ouest du Sénégal reposent sur un bassin sédimentaire, l’extrémité sud-est du pays (région de **Kédougou** et secteur de **Bakel**) laisse affleurer le vieux **socle précambrien** (boutonnière de Kédougou-Kéniéba), âgé de plus de 2 milliards d’années.",
+              "On y rencontre d’importantes formations de **schistes**, **micaschistes**, **quartzites**, **gneiss** et **marbres** (notamment le marbre exploité dans le Sénégal oriental). Ces terrains métamorphiques anciens hébergent l’essentiel des gisements d’**or** (Sabodala) et de **fer** (Falémé) du Sénégal."
+            ]
           }
         ],
-        "formules": [
-          "\\text{Calcaire } (CaCO_3) \\xrightarrow{\\text{Chaleur}} \\text{Marbre (cristallisation grenue)}"
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "SÉQUENCE RÉGIONALE D’UNE ARGILE (À CONNAÎTRE POUR LE BFEM)",
+            "contenu": "Roche mère sédimentaire : **Argile** → (faible $T, P$) **Schiste** (feuilletage fin) → (moyenne $T, P$) **Micaschiste** (micas brillants visibles) → (forte $T, P$) **Gneiss** (rubans clairs et sombres = foliation)."
+          }
         ]
+      }
+    ],
+    "conclusion": "Les roches métamorphiques sont les témoins des fortes pressions et températures qui règnent dans les profondeurs de la croûte terrestre. Qu’il soit de contact (au voisinage d’un magma) ou régional (dans les chaînes de montagnes), le métamorphisme transforme les roches à l’état solide et façonne les vieux socles continentaux comme celui du Sénégal oriental.",
+    "vocabulaire": [
+      {
+        "mot": "Métamorphisme",
+        "sens": "Transformation minéralogique et structurale d’une roche préexistante à l’état solide sous l’effet de T et/ou P."
+      },
+      {
+        "mot": "Roche mère (protolithe)",
+        "sens": "Roche d’origine (sédimentaire, magmatique ou métamorphique) avant sa transformation métamorphique."
+      },
+      {
+        "mot": "Gradient géothermique",
+        "sens": "Augmentation de la température en fonction de la profondeur (environ 30 °C/km dans la croûte)."
+      },
+      {
+        "mot": "Schistosité",
+        "sens": "Débit en feuillets parallèles acquis par une roche soumise à une pression orientée."
+      },
+      {
+        "mot": "Foliation",
+        "sens": "Structure rubanée du gneiss formée par l’alternance de lits clairs (quartz, feldspaths) et sombres (micas)."
+      },
+      {
+        "mot": "Auréole de métamorphisme",
+        "sens": "Zone de roches transformées autour d’une intrusion magmatique lors du métamorphisme de contact."
+      },
+      {
+        "mot": "Anatexie",
+        "sens": "Fusion partielle des roches métamorphiques à très haute température, marquant le passage au magmatisme."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Caracterisation des types de metamorphisme",
-        "enonce": "Dans la region de Kedougou, un pluton granitique s'est mis en place au sein de series sedimentaires argileuses anciennes. A proximite immediate du contact magmatique, les geologues observent une roche dure, sans plan de foliation visible, composee de mineraux recristallises. A quelques dizaines de kilometres de la, dans une zone de cisaillement tectonique, les roches presentent un feuilletage serre avec des paillettes de micas orientees. Identifiez le type de metamorphisme correspondant a chacun de ces deux affleurements.",
-        "corrige_etapes": [
-          "Etape 1 : Analyser le premier affleurement. La presence d'un pluton magmatique chaud et l'absence de deformation orientee caracterisent une action thermique localisee. Il s'agit d'un metamorphisme de contact.",
-          "Etape 2 : Analyser le second affleurement. La presence d'un cisaillement tectonique et d'un feuilletage marque indique l'intervention de fortes contraintes dirigees associees a une elevation thermique. Il s'agit d'un metamorphisme regional."
-        ],
+        "niveau": "Application",
+        "titre": "Vrai ou Faux sur le métamorphisme",
+        "enonce": "Indiquez si chaque affirmation est vraie ou fausse et corrigez les affirmations fausses :\n1. Pour devenir métamorphique, une roche doit obligatoirement fondre complètement.\n2. Le marbre est une roche métamorphique issue du calcaire.\n3. Le métamorphisme régional se déroule sur de vastes régions lors de la formation des chaînes de montagnes.",
+        "corrige": "1. **Faux** : le métamorphisme se fait **à l’état solide**, sans fusion totale (la fusion donne un magma).\n2. **Vrai** : le calcaire recristallise en marbre sous l’effet de la chaleur/pression.\n3. **Vrai** : il accompagne les collisions continentales sur de grandes étendues.",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Ordre de sequence du metamorphisme regional",
-        "enonce": "Classez les roches metamorphiques suivantes par ordre croissant d'intensite du metamorphisme regional : Micaschiste, Gneiss, Schiste. Precisez pour chacune le facteur dominant de leur texture.",
-        "corrige_etapes": [
-          "Etape 1 : Identifier le plus faible degre. Le schiste possede un feuilletage fin du a la presence de mineraux argileux et micas orientes sous pression moderee.",
-          "Etape 2 : Identifier le degre intermediaire. Le micaschiste presente des paillettes de mica de taille visible et un feuilletage plus net sous une pression et une temperature plus elevees.",
-          "Etape 3 : Identifier le degre eleve. Le gneiss montre un litage clair et sombre caracteristique d'une recristallisation poussee sous forte temperature et forte pression.",
-          "Etape 4 : Conclure sur l'ordre : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss."
-        ],
+        "niveau": "Application",
+        "titre": "Identifier les roches de la séquence régionale",
+        "enonce": "Un élève de 3ème observe trois échantillons récoltés dans la région de Kédougou :\n- Échantillon X : roche très dure à bandes alternées claires (quartz/feldspaths) et sombres (micas).\n- Échantillon Y : roche grise à grains très fins se débitant facilement en feuillets plans.\n- Échantillon Z : roche feuilletée très brillante présentant de nombreuses paillettes de micas.\nIdentifiez X, Y et Z puis classez-les par degré croissant de métamorphisme.",
+        "corrige": "- **Y = Schiste** (métamorphisme faible).\n- **Z = Micaschiste** (métamorphisme moyen).\n- **X = Gneiss** (métamorphisme intense).\nOrdre croissant : **Schiste (Y) → Micaschiste (Z) → Gneiss (X)**.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Etude d'une roche metamorphique locale",
-        "enonce": "Un eleve de troisieme de Dakar examine un echantillon de roche apporte d'une excursion geologique. L'echantillon montre des bandes alternees claires (riches en quartz et feldspaths) et sombres (riches en biotite). La roche ne presente aucune trace de fossiles. Expliquez pourquoi cette roche ne peut pas etre une roche sedimentaire et precisez son nom exact ainsi que son mode de formation.",
-        "corrige_etapes": [
-          "Etape 1 : Justifier l'exclusion de l'origine sedimentaire. Les roches sedimentaires presentent souvent une stratification horizontale et peuvent contenir des fossiles. L'alternance de lits mineraux cristallins sans fossiles exclut cette hypothese.",
-          "Etape 2 : Reconnaitre la texture. L'alternance de lits clairs et sombres est le litage gneissique typique.",
-          "Etape 3 : Nommer la roche et son origine. Il s'agit d'un gneiss, issu d'un metamorphisme regional de tres haut degre (transformation poussee d'une roche initiale sous l'effet combine d'une forte pression dirigee et d'une temperature elevee en profondeur)."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schema annote d'un echantillon de gneiss mettant en evidence l'alternance des lits clairs (quartz/feldspath) et sombres (biotite)."
+        "niveau": "Approfondissement",
+        "titre": "Calcul de température par gradient géothermique",
+        "enonce": "Dans une chaîne de montagnes, le gradient géothermique moyen vaut $30\\,^\\circ\\text{C/km}$ et la température en surface est de $20\\,^\\circ\\text{C}$.\n1. Calculez la température à 10 km puis à 20 km de profondeur.\n2. En utilisant le diagramme Pression-Température, indiquez si une argile située à 20 km de profondeur se trouve dans le domaine de la diagenèse, du métamorphisme régional ou de la fusion totale.",
+        "corrige": "1. À 10 km : $T = 20 + 10 \\times 30 = 320\\,^\\circ\\text{C}$. À 20 km : $T = 20 + 20 \\times 30 = 620\\,^\\circ\\text{C}$.\n2. À $620\\,^\\circ\\text{C}$ et 20 km de profondeur (pression élevée), l’argile se trouve dans le domaine du **métamorphisme régional** intense (formation de micaschiste/gneiss), encore en dessous de la fusion totale.",
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthese sur le metamorphisme et le BFEM",
-        "enonce": "Le defi des geologues au Senegal est de cartographier l'histoire geologique du basemen precambrien. On vous soumet un texte decrivant la transformation d'une argile initiale en une serie metamorphique complete. Redigez un paragraphe scientifique argumentant pourquoi le passage d'une argile au schiste puis au gneiss se fait strictement a l'etat solide, et comparez les deux grands types de metamorphisme etudies en classe.",
-        "corrige_etapes": [
-          "Etape 1 : Definir le cadre de la transformation a l'etat solide (absence de fusion, maintien de la cohésion minerale malgre la recristallisation).",
-          "Etape 2 : Comparer le metamorphisme de contact (local, thermique, sans deformation majeure, ex: corneenne) et le metamorphisme regional (general, lie aux chaines de montagnes, pression + temperature, ex: schiste, micaschiste, gneiss).",
-          "Etape 3 : Conclure sur la complementarite de ces mecanismes dans la dynamique interne de la Terre."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Comparer une cornéenne et un schiste",
+        "enonce": "Une même argile sédimentaire peut donner soit une cornéenne (roche massive, non feuilletée), soit un schiste (roche feuilletée). Expliquez comment deux roches d’aspects si différents peuvent provenir de la même roche mère.",
+        "corrige": "L’aspect dépend des conditions de pression et de température subies :\n- Si l’argile subit un **métamorphisme de contact** (forte chaleur près d’un magma, mais faible pression orientée), les cristaux poussent sans direction privilégiée : on obtient une **cornéenne** massive.\n- Si l’argile subit un **métamorphisme régional** (chaleur + forte pression orientée tectonique), les minéraux s’alignent perpendiculairement aux contraintes : on obtient un **schiste** feuilleté.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Auréole de métamorphisme autour d’un granite",
+        "enonce": "Sur une carte géologique du Sénégal oriental, un massif de granite recoupe des couches anciennes de calcaire et de grès. Sur une bande de 150 m autour du granite, le calcaire est remplacé par du marbre et le grès par du quartzite. Plus loin, le calcaire et le grès sont intacts.\n1. Nommez le type de métamorphisme mis en évidence et le nom donné à la bande de 150 m.\n2. Quel est le facteur principal responsable de cette transformation ?\n3. Expliquez pourquoi le marbre ne disparaît pas dans la zone où le calcaire est éloigné du granite.",
+        "corrige": "1. Il s’agit d’un **métamorphisme de contact** ; la bande transformée de 150 m est appelée **auréole de métamorphisme**.\n2. Le facteur principal est la **température** (chaleur dégagée par le magma granitique lors de sa mise en place).\n3. Plus on s’éloigne du massif granitique, moins la chaleur diffuse dans les roches encaissantes : la température reste insuffisante pour recristalliser le calcaire en marbre ou le grès en quartzite.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Du bassin sédimentaire au socle de Kédougou",
+        "enonce": "Un géologue traverse le Sénégal d’ouest en est : à Thiès, il observe des calcaires et des argiles riches en fossiles ; à Kédougou, il observe des schistes, des micaschistes et des gneiss dépourvus de fossiles.\n1. À quelle grande famille appartiennent les roches de Thiès et celles de Kédougou ?\n2. Expliquez pourquoi les fossiles présents dans les sédiments d’origine disparaissent généralement dans les micaschistes et les gneiss.\n3. Indiquez deux conditions géologiques qui ont régné dans l’histoire ancienne du socle de Kédougou.",
+        "corrige": "1. Les roches de Thiès (calcaires, argiles) sont des **roches sédimentaires** ; celles de Kédougou (schistes, micaschistes, gneiss) sont des **roches métamorphiques**.\n2. Lors d’un métamorphisme régional intense, les fortes pressions et températures déforment la roche et provoquent une **recristallisation complète des minéraux**, ce qui détruit les traces de fossiles.\n3. Le socle de Kédougou a subi un enfouissement profond et des mouvements tectoniques anciens (collision) générateurs de **fortes températures** et de **fortes pressions orientées**.",
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce que le metamorphisme en geologie ?",
+        "question": "Quelle est la caractéristique essentielle du métamorphisme ?",
         "options": [
-          "Une fusion totale de la roche en magma",
-          "Une transformation a l'etat solide d'une roche sous l'effet de P et T",
-          "Une alteration par l'eau de pluie en surface",
-          "La sedimentation de particules au fond d'un ocean"
+          "Il nécessite une fusion totale de la roche",
+          "Il s’effectue à l’état solide",
+          "Il ne concerne que les roches volcaniques",
+          "Il se produit uniquement dans les rivières"
         ],
         "correctIndex": 1,
-        "explanation": "Le metamorphisme transforme la roche sans fusion totale, uniquement a l'etat solide grace a la modification de la pression et de la temperature."
+        "explanation": "Le métamorphisme transforme les minéraux et la structure d’une roche sans fusion totale (à l’état solide)."
       },
       {
-        "question": "Quel facteur caracterise principalement le metamorphisme de contact ?",
+        "question": "Quelle roche sédimentaire donne du marbre par métamorphisme ?",
         "options": [
-          "Une pression lithostatique extreme sans chaleur",
-          "La chaleur diffusee par un magma en fusion",
-          "L'action exclusive des eaux souterraines",
-          "Les seismes de faible magnitude"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le metamorphisme de contact est essentiellement thermique, provoque par la chaleur d'un magma intrusif sur l'encaissant."
-      },
-      {
-        "question": "Parmi ces roches, laquelle est issue d'un metamorphisme regional de fort degre ?",
-        "options": [
+          "Le granite",
           "Le calcaire",
-          "L'argile",
-          "Le gneiss",
-          "Le schiste"
+          "Le basalte",
+          "Le sel gemme"
         ],
-        "correctIndex": 2,
-        "explanation": "Le gneiss represente un degre avance de metamorphisme regional, caracterise par un litage clair et sombre distinct."
+        "correctIndex": 1,
+        "explanation": "La recristallisation de la calcite du calcaire produit du marbre."
       },
       {
-        "question": "Comment appelle-t-on la roche formee par le metamorphisme de contact d'un calcaire pur ?",
+        "question": "Quelle roche métamorphique provient de la transformation d’un grès quartzeux ?",
         "options": [
-          "Le marbre",
-          "Le basalte",
-          "Le gres",
-          "Le granite"
+          "Le quartzite",
+          "L’argile",
+          "La craie",
+          "La houille"
         ],
         "correctIndex": 0,
-        "explanation": "Le marbre est la roche metamorphique non feuilletee issue de la recristallisation thermique du calcaire."
+        "explanation": "Le métamorphisme d’un grès riche en quartz forme un quartzite très dur."
       },
       {
-        "question": "Quelle est la sequence correcte du metamorphisme regional par ordre d'intensite croissante ?",
+        "question": "Quel est le facteur dominant dans le métamorphisme de contact ?",
         "options": [
-          "Gneiss $\\rightarrow$ Micaschiste $\\rightarrow$ Schiste",
-          "Schiste $\\rightarrow$ Gneiss $\\rightarrow$ Micaschiste",
-          "Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss",
-          "Micaschiste $\\rightarrow$ Schiste $\\rightarrow$ Gneiss"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'intensite croissante de la pression et de la temperature conduit du schiste au micaschiste puis au gneiss."
-      },
-      {
-        "question": "Laquelle de ces propositions decrit la pression dirigee ?",
-        "options": [
-          "Une pression egale dans toutes les directions",
-          "Une contrainte mecanique anisotrope liee aux mouvements tectoniques",
-          "La pression exercee par l'atmosphere terrestre",
-          "La pression de l'eau dans les pores des roches"
+          "L’érosion par le vent",
+          "La température (chaleur du magma)",
+          "La pression des vagues",
+          "La pluie acide"
         ],
         "correctIndex": 1,
-        "explanation": "La pression dirigee est anisotrope et s'exerce preferentiellement dans une direction, favorisant l'orientation des mineraux."
+        "explanation": "Le métamorphisme de contact est essentiellement thermique, au voisinage d’un pluton magmatique."
+      },
+      {
+        "question": "Comment appelle-t-on la zone transformée autour d’un massif magmatique ?",
+        "options": [
+          "Une dorsale",
+          "Une auréole de métamorphisme",
+          "Un delta",
+          "Une fosse"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’auréole de métamorphisme entoure l’intrusion magmatique."
+      },
+      {
+        "question": "Dans quel contexte tectonique se produit principalement le métamorphisme régional ?",
+        "options": [
+          "À la surface d’un désert",
+          "Lors de la formation des chaînes de montagnes (collision) et en subduction",
+          "Dans une rivière côtière",
+          "Uniquement autour d’un petit filon"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le métamorphisme régional touche de vastes zones soumises à de fortes pressions et températures."
+      },
+      {
+        "question": "Quel facteur provoque l’alignement des minéraux en feuillets (schistosité) ?",
+        "options": [
+          "La pression orientée",
+          "La lumière du jour",
+          "Le refroidissement rapide dans l’eau",
+          "La photosynthèse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les contraintes tectoniques orientées aplatissent et alignent les minéraux perpendiculairement à la compression."
+      },
+      {
+        "question": "Quelle roche présente une foliation nette avec alternance de rubans clairs et sombres ?",
+        "options": [
+          "Le calcaire",
+          "Le gneiss",
+          "Le sable",
+          "La ponce"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le gneiss est caractérisé par sa foliation en lits clairs (quartz, feldspaths) et sombres (micas)."
+      },
+      {
+        "question": "Dans la séquence régionale issue de l’argile, quelle roche correspond au degré moyen de métamorphisme ?",
+        "options": [
+          "Le schiste",
+          "Le micaschiste",
+          "Le gneiss",
+          "Le basalte"
+        ],
+        "correctIndex": 1,
+        "explanation": "La séquence croissante est : argile → schiste (faible) → micaschiste (moyen) → gneiss (fort)."
+      },
+      {
+        "question": "Que se passe-t-il si la température dépasse le solidus (environ 750 °C) ?",
+        "options": [
+          "La roche redevient un sédiment meuble",
+          "La roche subit une fusion partielle (anatexie) et produit un magma",
+          "La pression tombe à zéro",
+          "Les minéraux disparaissent dans l’air"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’anatexie marque la fin du métamorphisme et le passage au domaine magmatique."
+      },
+      {
+        "question": "Dans quelle région du Sénégal affleure principalement le socle métamorphique ancien ?",
+        "options": [
+          "À Saint-Louis",
+          "Dans le Sénégal oriental (région de Kédougou)",
+          "Sur la presqu’île du Cap-Vert uniquement",
+          "Dans le delta du Saloum"
+        ],
+        "correctIndex": 1,
+        "explanation": "La boutonnière de Kédougou (Sénégal oriental) expose le vieux socle métamorphique précambrien."
+      },
+      {
+        "question": "Quelle est la valeur moyenne du gradient géothermique dans la croûte continentale ?",
+        "options": [
+          "3 °C par km",
+          "30 °C par km",
+          "300 °C par km",
+          "0,3 °C par km"
+        ],
+        "correctIndex": 1,
+        "explanation": "La température augmente en moyenne d’environ 30 °C par kilomètre de profondeur."
       }
     ],
     "fiche_memo": [
-      "Le metamorphisme est une transformation mineralogique et texturale a l'etat solide.",
-      "Les deux moteurs principaux sont la temperature (chaleur) et la pression (lithostatique et dirigee).",
-      "Le metamorphisme de contact est thermique et localise au voisinage d'un magma (ex: marbre, corneenne).",
-      "Le metamorphisme regional est general et associe aux chaines de montagnes (zones de subduction ou collision).",
-      "La sequence regionale classique est : Schiste $\\rightarrow$ Micaschiste $\\rightarrow$ Gneiss.",
-      "Il n'y a jamais de fusion totale lors du metamorphisme, contrairement au magmatisme."
+      "Métamorphisme = transformation minéralogique et structurale d’une roche préexistante **à l’état solide** (entre diagenèse et fusion).",
+      "Deux facteurs majeurs : **température** (gradient géothermique ~30 °C/km ou magma) et **pression** (lithostatique + pression orientée tectonique).",
+      "Métamorphisme de **contact** : localisé autour d’un magma (auréole), forte $T$, faible $P$, roches non feuilletées (calcaire → marbre ; argile → cornéenne).",
+      "Métamorphisme **régional** : vaste échelle (chaînes de montagnes), forte $T$ + forte $P$ orientée, roches feuilletées : **argile → schiste → micaschiste → gneiss**.",
+      "Au Sénégal : le socle métamorphique ancien affleure dans le **Sénégal oriental (Kédougou)**, riche en schistes, micaschistes, gneiss, marbre, or et fer."
     ],
     "lexique": [
       {
-        "terme": "Metamorphisme",
-        "definition": "Transformation a l'etat solide d'une roche preexistante sous l'effet de la variation de temperature et/ou de pression."
+        "terme": "Diagenèse",
+        "definition": "Transformation de sédiments meubles en roche sédimentaire consolidée à faibles T et P."
       },
       {
-        "terme": "Protolithe",
-        "definition": "Roche initiale preexistante qui va subir le metamorphisme."
+        "terme": "Cornéenne",
+        "definition": "Roche métamorphique dure et non feuilletée formée par métamorphisme de contact d’une argile."
       },
       {
-        "terme": "Metamorphisme de contact",
-        "definition": "Transformation thermique d'une roche encastrant un magma en fusion."
+        "terme": "Micaschiste",
+        "definition": "Roche métamorphique régionale feuilletée riche en paillettes brillantes de micas."
       },
       {
-        "terme": "Metamorphisme regional",
-        "definition": "Transformation affectant de vastes surfaces sous l'effet combine de la temperature et de fortes contraintes tectoniques."
+        "terme": "Marbre",
+        "definition": "Roche métamorphique cristalline non feuilletée issue du métamorphisme d’un calcaire."
       },
       {
-        "terme": "Schistosite",
-        "definition": "Propriete d'une roche de se diviser en plan paralleles sous l'effet de la pression dirigee."
+        "terme": "Migmatite",
+        "definition": "Roche mixte située à la limite entre le gneiss et le granite lors du début de fusion (anatexie)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le métamorphisme ?",
+        "back": "La transformation minéralogique et structurale d’une roche préexistante à l’état solide sous l’effet de la température et/ou de la pression."
       },
       {
-        "terme": "Gneiss",
-        "definition": "Roche metamorphique de haut degre caracterisee par une alternance de lits clairs et sombres."
+        "tag": "Contact",
+        "front": "Quelles sont les caractéristiques du métamorphisme de contact ?",
+        "back": "Localisé autour d’un magma (auréole), forte température, faible pression, roches non feuilletées (marbre, cornéenne)."
+      },
+      {
+        "tag": "Régional",
+        "front": "Quelle séquence de roches donne une argile en métamorphisme régional croissant ?",
+        "back": "Argile → Schiste → Micaschiste → Gneiss."
+      },
+      {
+        "tag": "Texture",
+        "front": "Quelle est la différence entre schistosité et foliation ?",
+        "back": "La schistosité est un débit en feuillets fins (schiste) ; la foliation est un rubanement en lits clairs et sombres (gneiss)."
+      },
+      {
+        "tag": "Limite",
+        "front": "Que se passe-t-il si une roche métamorphique fond partiellement ?",
+        "back": "C’est l’anatexie : on quitte le métamorphisme pour entrer dans le domaine magmatique."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Où observe-t-on principalement les roches métamorphiques au Sénégal ?",
+        "back": "Dans le socle précambrien du Sénégal oriental (région de Kédougou et secteur de Bakel)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 4 : Thème IV — Tectonique des plaques",
-    "resume_court": "Etude approfondie de la formation des roches metamorphiques a l'etat solide sous l'effet de la pression et de la temperature, distinguant le metamorphisme de contact et le metamorphisme regional."
+    }
   },
   {
     "id": "3eme-svt-14-cycle-roches",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 5 : Thème V — Le cycle des roches",
     "numero_chapitre": 14,
     "titre_chapitre": "Le cycle des roches",
+    "resume_court": "Intégration des trois grandes familles de roches (magmatiques, sédimentaires, métamorphiques) dans un cycle géologique continu piloté par l’énergie solaire externe (altération, érosion, transport, sédimentation, diagenèse) et l’énergie thermique interne (tectonique, enfouissement, métamorphisme, fusion/anatexie, cristallisation) illustré par les grands ensembles géologiques du Sénégal.",
+    "accroche": "Un grain de quartz qui compose aujourd’hui le sable doré des plages de Saly ou des dunes du Ferlo appartenait peut-être, il y a des centaines de millions d’années, à un granite profond du Sénégal oriental, avant d’être érodé, transporté, cimenté en grès, puis peut-être un jour enfoui à nouveau !",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Relier les trois familles de roches dans un cycle continu de la matière terrestre.",
-      "Décrire les transformations d'une famille à l'autre sous l'effet des agents géologiques internes et externes."
+      "Rappeler les critères d’origine et de reconnaissance des trois grandes familles de roches : magmatiques, sédimentaires et métamorphiques.",
+      "Expliquer les processus géologiques permettant de passer d’une famille de roches à une autre au sein du cycle des roches.",
+      "Montrer que le cycle des roches n’est pas linéaire et comporte des boucles secondaires (recyclages courts).",
+      "Relier le fonctionnement du cycle des roches aux deux sources d’énergie terrestre (externe et interne) et aux paysages géologiques du Sénégal."
     ],
     "prerequis": [
-      "Notions sur les roches magmatiques, sédimentaires et métamorphiques.",
-      "Connaissance de l'érosion, du transport et de la sédimentation.",
-      "Notion de tectonique des plaques et de géodynamique interne."
+      "Formation des roches magmatiques (plutoniques et volcaniques) et des roches sédimentaires.",
+      "Tectonique des plaques (Ch. 12) et métamorphisme (Ch. 13).",
+      "Notions d’altération, d’érosion, de transport et de sédimentation."
+    ],
+    "introduction": [
+      "À l’échelle d’une vie humaine, les montagnes et les roches paraissent immuables. Pourtant, à l’échelle des **temps géologiques** (millions d’années), la matière de la croûte terrestre est en perpétuel renouvellement. Les trois grandes familles de roches — **magmatiques**, **sédimentaires** et **métamorphiques** — ne sont pas indépendantes : chacune peut se transformer en une autre.",
+      "Cet enchaînement permanent porte le nom de **cycle des roches** (ou cycle pétrogénétique). Il relie les phénomènes de surface (pluie, vent, fleuves, océans) aux phénomènes profonds (enfouissement, métamorphisme, fusion, volcanisme), comme on peut le lire sur la carte géologique du Sénégal, des basaltes des **Mamelles à Dakar** au **bassin sédimentaire** et au **socle métamorphique de Kédougou**."
+    ],
+    "problematique": "Par quels mécanismes externes et internes les trois grandes familles de roches se transforment-elles les unes dans les autres au cours du temps géologique ?",
+    "schemas": [
+      {
+        "id": "svt-3e-14-cycle-roches",
+        "titre": "Le cycle complet des roches et ses processus de transformation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cycle complet des roches magmatiques, sédimentaires et métamorphiques\">\n  <defs>\n    <marker id=\"arr14b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0284c7\"/>\n    </marker>\n    <marker id=\"arr14g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#0f766e\"/>\n    </marker>\n    <marker id=\"arr14r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"21\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Le cycle des roches : transformations et recyclage de la matière terrestre</text>\n\n  <!-- Bandeau Surface / Profondeur -->\n  <line x1=\"28\" y1=\"168\" x2=\"732\" y2=\"168\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"42\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0284c7\">SURFACE (énergie solaire externe)</text>\n  <text x=\"42\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#b91c1c\">PROFONDEUR (énergie thermique interne)</text>\n\n  <!-- Pôle 1 (Haut centre) : Sédiments meubles -->\n  <rect x=\"294\" y=\"42\" width=\"172\" height=\"44\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.8\"/>\n  <text x=\"380\" y=\"61\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">SÉDIMENTS MEUBLES</text>\n  <text x=\"380\" y=\"76\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0c4a6e\">(sables, boues, débris)</text>\n\n  <!-- Pôle 2 (Droite) : Roches sédimentaires -->\n  <rect x=\"556\" y=\"114\" width=\"176\" height=\"50\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <text x=\"644\" y=\"135\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">ROCHES SÉDIMENTAIRES</text>\n  <text x=\"644\" y=\"151\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#78350f\">(grès, calcaires, argiles)</text>\n\n  <!-- Pôle 3 (Bas droite/centre) : Roches métamorphiques -->\n  <rect x=\"466\" y=\"238\" width=\"194\" height=\"50\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"563\" y=\"259\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">ROCHES MÉTAMORPHIQUES</text>\n  <text x=\"563\" y=\"275\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#064e3b\">(schistes, micaschistes, gneiss)</text>\n\n  <!-- Pôle 4 (Bas gauche) : Magma -->\n  <rect x=\"116\" y=\"238\" width=\"166\" height=\"50\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <text x=\"199\" y=\"259\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">MAGMA</text>\n  <text x=\"199\" y=\"275\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">(roche en fusion)</text>\n\n  <!-- Pôle 5 (Gauche) : Roches magmatiques -->\n  <rect x=\"28\" y=\"106\" width=\"176\" height=\"50\" rx=\"10\" fill=\"#ede9fe\" stroke=\"#6d28d9\" stroke-width=\"1.8\"/>\n  <text x=\"116\" y=\"127\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#5b21b6\">ROCHES MAGMATIQUES</text>\n  <text x=\"116\" y=\"143\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#4c1d95\">(granite, basalte)</text>\n\n  <!-- Flèche 1 : Roches magmatiques -> Sédiments (Altération / Érosion / Transport) -->\n  <path d=\"M 164 106 Q 214 64 290 64\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" marker-end=\"url(#arr14b)\"/>\n  <!-- Flèche 2 : Sédiments -> Roches sédimentaires (Diagenèse) -->\n  <path d=\"M 468 64 Q 558 66 618 112\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.4\" marker-end=\"url(#arr14b)\"/>\n  <!-- Flèche 3 : Roches sédimentaires -> Roches métamorphiques (Enfouissement / Métamorphisme) -->\n  <path d=\"M 644 166 Q 642 212 604 236\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.4\" marker-end=\"url(#arr14g)\"/>\n  <!-- Flèche 4 : Roches métamorphiques -> Magma (Fusion / Anatexie) -->\n  <path d=\"M 464 264 L 286 264\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arr14r)\"/>\n  <!-- Flèche 5 : Magma -> Roches magmatiques (Refroidissement / Cristallisation) -->\n  <path d=\"M 148 236 Q 112 204 114 160\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arr14r)\"/>\n\n  <!-- Flèches internes (raccourcis du cycle) -->\n  <!-- Magmatiques -> Métamorphiques -->\n  <path d=\"M 206 144 Q 342 184 464 246\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\" marker-end=\"url(#arr14g)\"/>\n  <!-- Métamorphiques -> Sédiments (Surrection + érosion) -->\n  <path d=\"M 520 236 Q 456 154 398 90\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\" marker-end=\"url(#arr14b)\"/>\n  <!-- Sédimentaires -> Sédiments (érosion directe) -->\n  <path d=\"M 554 128 Q 484 110 430 88\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" marker-end=\"url(#arr14b)\"/>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"220\" cy=\"70\" r=\"10\" fill=\"#0284c7\"/><text x=\"220\" y=\"74\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"556\" cy=\"74\" r=\"10\" fill=\"#b45309\"/><text x=\"556\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"642\" cy=\"204\" r=\"10\" fill=\"#0f766e\"/><text x=\"642\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"375\" cy=\"264\" r=\"10\" fill=\"#dc2626\"/><text x=\"375\" y=\"268\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"116\" cy=\"204\" r=\"10\" fill=\"#6d28d9\"/><text x=\"116\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <circle cx=\"352\" cy=\"192\" r=\"10\" fill=\"#0f766e\"/><text x=\"352\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n\n  <!-- Étiquettes masquables -->\n  <text x=\"184\" y=\"54\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0369a1\">Altération, érosion, transport</text>\n  <text x=\"606\" y=\"66\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400e\">Sédimentation &amp; diagenèse</text>\n  <text x=\"698\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#065f46\">Métamorphisme</text>\n  <text x=\"375\" y=\"286\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#991b1b\">Fusion (anatexie)</text>\n  <text x=\"60\" y=\"208\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#5b21b6\">Refroidissement</text>\n  <text x=\"352\" y=\"212\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" fill=\"#065f46\">Raccourcis du cycle</text>\n\n  <text x=\"380\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Aucune roche n’est éternelle : chaque famille peut se transformer en une autre via des boucles longues ou courtes.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Altération, érosion et transport par l’eau et le vent produisant des sédiments meubles"
+          },
+          {
+            "num": 2,
+            "label": "Dépôt (sédimentation) et consolidation (diagenèse : compaction + cimentation) en roche sédimentaire"
+          },
+          {
+            "num": 3,
+            "label": "Enfouissement et métamorphisme (hausse de T et P à l’état solide) en roche métamorphique"
+          },
+          {
+            "num": 4,
+            "label": "Fusion partielle ou totale (anatexie) à très haute température formant un magma"
+          },
+          {
+            "num": 5,
+            "label": "Refroidissement et cristallisation du magma (en profondeur → granite ; en surface → basalte)"
+          },
+          {
+            "num": 6,
+            "label": "Boucles secondaires (raccourcis) : une roche magmatique peut se métamorphiser directement, ou une roche métamorphique être érodée en surface"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Par quel processus un sédiment meuble (comme du sable) devient-il une roche sédimentaire consolidée (comme du grès) ?",
+        "options": [
+          "La fusion",
+          "La diagenèse",
+          "Le volcanisme",
+          "La subduction"
+        ],
+        "correctIndex": 1,
+        "explanation": "La diagenèse regroupe le tassement (compaction) et la cimentation qui transforment les sédiments en roche sédimentaire."
+      },
+      {
+        "question": "Quel processus transforme une roche métamorphique enfouie très profondément en magma ?",
+        "options": [
+          "L’érosion",
+          "La fusion (anatexie)",
+          "La sédimentation",
+          "La photosynthèse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lorsque la température dépasse le solidus, la roche fond (anatexie) et forme un magma."
+      },
+      {
+        "question": "Quelles sont les deux grandes sources d’énergie qui font tourner le cycle des roches ?",
+        "options": [
+          "L’énergie solaire externe et l’énergie thermique interne de la Terre",
+          "Uniquement la force des marées",
+          "L’électricité des éclairs et le vent",
+          "La rotation de Mars et de Vénus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Soleil pilote les phénomènes de surface (érosion, transport) et la chaleur interne pilote la tectonique, le métamorphisme et le magmatisme."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Trois familles en perpétuelle transformation",
-        "explication_complete": [
-          "La lithosphère terrestre est constituée de roches que l'on peut classer en trois grandes familles selon leur mode de genèse : les roches magmatiques, les roches sédimentaires et les roches métamorphiques. Loin d'être figées, ces roches subissent des modifications chimiques et physiques permanentes au cours des temps géologiques.",
-          "Les roches magmatiques naissent de la solidification d'un magma, soit en profondeur (roches plutoniques comme le granite), soit en surface lors d'une éruption volcanique (roches volcaniques comme le basalte). Exposées aux agents atmosphériques, ces roches subissent l'altération et l'érosion. Les débris ainsi formés sont transportés par les eaux de ruissellement et le vent, puis déposés dans des bassins sédimentaires.",
-          "Par accumulation progressive et sous l'effet de la diagenèse (compactage et cimentation), ces sédiments se transforment en roches sédimentaires (grès, calcaires, argiles). Si ces roches sédimentaires ou magmatiques sont enfouies profondément dans la croûte terrestre sous l'effet des mouvements tectoniques, l'augmentation de la température et de la pression provoque leur recristallisation à l'état solide : c'est le métamorphisme, qui donne naissance aux roches métamorphiques (gneiss, schistes, quartzites)."
-        ],
-        "encadres": [
+        "chiffre": "I",
+        "titre": "Les trois grandes familles de roches et leur origine",
+        "chapeau": "Toutes les roches de la croûte terrestre se répartissent en trois grandes familles définies par leur mode de formation.",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition des trois familles lithologiques",
-            "contenu": "Les roches sédimentaires proviennent de l'accumulation de débris ou de précipités chimiques. Les roches magmatiques résultent du refroidissement d'un magma. Les roches métamorphiques proviennent de la transformation à l'état solide de roches préexistantes sous l'effet de la pression et de la température."
+            "lettre": "A",
+            "titre": "Roches magmatiques, sédimentaires et métamorphiques",
+            "paragraphes": [
+              "1. **Les roches magmatiques** naissent du **refroidissement et de la cristallisation d’un magma**. Si le refroidissement est lent en profondeur, les cristaux sont gros et visibles à l’œil nu : ce sont des **roches plutoniques** (ex. : le **granite**). Si le refroidissement est rapide en surface lors d’une éruption, la roche contient des microcristaux et du verre : c’est une **roche volcanique** (ex. : le **basalte** des Mamelles à Dakar).",
+              "2. **Les roches sédimentaires** proviennent de l’accumulation de débris issus de l’érosion, de précipités chimiques ou de restes d’êtres vivants dans un bassin, suivie de leur **diagenèse** (ex. : **grès**, **calcaires**, **argiles**, **phosphates** de Taïba/Thiès). Elles sont souvent disposées en strates et peuvent contenir des fossiles.",
+              "3. **Les roches métamorphiques** résultent de la **transformation à l’état solide** d’une roche préexistante sous l’effet d’une hausse de température et/ou de pression (ex. : **schistes**, **micaschistes**, **gneiss**, **marbres**)."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Transformation d'un granite en arène puis en roche sédimentaire",
-            "contenu": "Dans la région de Thiès, l'altération météorique du socle granitique conduit à la formation d'arène granitique. Les feldspaths du granite se transforment en argiles selon la réaction chimique d'hydrolyse : $2KAlSi_3O_8 + 2H^+ + 9H_2O \\rightarrow Al_2Si_2O_5(OH)_4 + 4H_4SiO_4 + 2K^+$. Les particules d'argile et de quartz ainsi libérées sont transportées et s'accumulent pour former de nouvelles roches sédimentaires détritiques."
+            "lettre": "B",
+            "titre": "Des roches qui se transforment continuellement",
+            "paragraphes": [
+              "Aucune de ces trois familles n’est définitive. À la surface de la Terre, toute roche exposée à la pluie, au vent et aux variations de température (chaleur diurne / fraîcheur nocturne) subit une **altération** chimique et une **érosion** mécanique qui la fragmentent en débris et en ions dissous.",
+              "Inversement, en profondeur, les mouvements des plaques enfouissent les roches, les réchauffent, les compriment (métamorphisme) ou les font fondre (magmatisme) avant que de nouveaux mouvements tectoniques ne les ramènent un jour à la surface (**surrection**)."
+            ]
           }
         ],
-        "formules": [
-          "2KAlSi_3O_8 + 2H^+ + 9H_2O \\rightarrow Al_2Si_2O_5(OH)_4 + 4H_4SiO_4 + 2K^+"
+        "encadres_svt": [
+          {
+            "type": "definition",
+            "titre": "CYCLE DES ROCHES",
+            "contenu": "Ensemble des processus géologiques externes et internes par lesquels les matériaux de la lithosphère passent continuellement d’une famille de roches à une autre (magmatique, sédimentaire, métamorphique)."
+          }
         ]
       },
       {
-        "titre": "2. Un cycle sans début ni fin",
-        "explication_complete": [
-          "Le cycle des roches illustre la conservation et le recyclage de la matière de la Terre. Aucune roche n'est éternelle et chacune peut potentiellement se transformer en une autre. Lorsque les roches métamorphiques ou magmatiques s'enfoncent encore davantage dans la lithosphère, la température devient si élevée qu'elle provoque leur fusion partielle ou totale : c'est l'anatexie.",
-          "Le liquide ainsi formé, appelé magma, remonte vers la surface en raison de sa plus faible densité par rapport aux roches encaissantes. En refroidissant, ce magma donne naissance à une nouvelle roche magmatique, bouclant ainsi la boucle du cycle. Ce dynamisme global est alimenté par deux sources d'énergie majeures : l'énergie solaire externe qui pilote l'érosion, le transport et la sédimentation, et l'énergie thermique interne de la Terre qui propulse la tectonique des plaques, le métamorphisme et le magmatisme.",
-          "Ainsi, les processus superficiels et profonds fonctionnent en synergie permanente. La croûte terrestre est donc le siège d'un flux continu de matière et d'énergie, expliquant la diversité des paysages géologiques observés au Sénégal et à travers le globe."
+        "chiffre": "II",
+        "titre": "Les étapes et les boucles du cycle des roches",
+        "chapeau": "Le cycle des roches comporte un grand parcours complet mais aussi de nombreux raccourcis qui montrent la souplesse de la dynamique terrestre.",
+        "schema_ids": [
+          "svt-3e-14-cycle-roches"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Analyser un schéma du cycle des roches",
-            "contenu": "Pour interpréter un diagramme du cycle des roches, il faut identifier les trois pôles (Magmatique, Sédimentaire, Métamorphique) et repérer les flèches représentant les processus géologiques : érosion (vers sédimentaire), fusion (vers magmatique), et métamorphisme (vers métamorphique)."
+            "lettre": "A",
+            "titre": "Le grand cycle : de la surface aux profondeurs et retour",
+            "paragraphes": [
+              "Prenons l’exemple d’un **granite** (roche magmatique) amené à l’affleurement : (1) l’**altération et l’érosion** le transforment en sable quartzeux et en argiles ; (2) le **transport** par les fleuves et le vent puis la **sédimentation** et la **diagenèse** transforment ces dépôts en **grès** ou en argilite (roches sédimentaires) ; (3) l’**enfouissement** et le **métamorphisme** les recristallisent en **quartzite**, **schiste** ou **gneiss** ; (4) une **fusion (anatexie)** encore plus profonde donne un nouveau **magma** qui, en refroidissant, reformera une **roche magmatique**."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Idée reçue sur la linéarité",
-            "contenu": "Le cycle des roches n'est pas une boucle unidirectionnelle obligatoire. Une roche sédimentaire peut être érodée à nouveau sans passer par le stade métamorphique, ou une roche magmatique peut subir directement un métamorphisme sans repasser par la surface."
+            "lettre": "B",
+            "titre": "Un cycle non linéaire : les raccourcis possibles",
+            "paragraphes": [
+              "Le cycle des roches **n’est pas une roue à sens unique obligatoire** : plusieurs courts-circuits existent en permanence dans la nature.",
+              "Par exemple, une roche sédimentaire peut être soulevée et **érodée à nouveau** pour former une nouvelle roche sédimentaire sans jamais devenir métamorphique. Une roche magmatique peut subir directement un **métamorphisme** (un granite compressé devient un gneiss appelé orthogneiss). Une roche métamorphique portée à l’affleurement peut être directement **érodée** sans fondre."
+            ]
           }
         ],
-        "formules": []
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "IDÉE REÇUE À ÉVITER",
+            "contenu": "Une roche n’est pas obligée de passer par toutes les étapes dans un ordre fixe ! Toutes les transitions directes entre les trois familles existent selon l’histoire tectonique locale."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "Les deux moteurs énergétiques et les paysages du Sénégal",
+        "chapeau": "Le cycle des roches fonctionne grâce à l’interaction constante entre l’énergie venue du Soleil et la chaleur issue de l’intérieur de la Terre.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Énergie externe (Soleil) et énergie interne (Terre)",
+            "paragraphes": [
+              "- **L’énergie solaire (moteur externe)** met en mouvement l’atmosphère et le cycle de l’eau (pluies, vents, fleuves, vagues). Elle commande toute la partie superficielle du cycle : **altération, érosion, transport et sédimentation**.",
+              "- **L’énergie thermique interne (moteur interne)**, alimentée par la radioactivité des roches profondes, entraîne la **tectonique des plaques**, la **surrection** des chaînes de montagnes, le **métamorphisme** et le **magmatisme**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Lire le cycle des roches sur la carte géologique du Sénégal",
+            "paragraphes": [
+              "Le territoire sénégalais offre un véritable musée à ciel ouvert du cycle des roches :",
+              "- **Domaine métamorphique et plutonique ancien** : le **socle de Kédougou** (Sénégal oriental) expose des schistes, micaschistes, gneiss et granites anciens qui s’érodent aujourd’hui sous le climat tropical.",
+              "- **Domaine sédimentaire** : le vaste **bassin sédimentaire sénégalo-mauritanien** (Thiès, Dakar, Louga, Kaolack, Casamance) accumule calcaires, marnes, argiles, grès et phosphates issus de dépôts marins et continentaux.",
+              "- **Domaine volcanique** : la presqu’île du Cap-Vert (volcan des **Mamelles**, îles de la Madeleine et de Gorée à Dakar) présente des **basaltes** formés par le refroidissement de laves montées des profondeurs."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "LES 4 GRANDS PROCESSUS DU CYCLE",
+            "contenu": "1) **Érosion + Diagenèse** → Roches sédimentaires. 2) **Enfouissement + Métamorphisme** ($T, P$ à l’état solide) → Roches métamorphiques. 3) **Fusion (Anatexie)** → Magma. 4) **Refroidissement + Cristallisation** → Roches magmatiques."
+          }
+        ]
+      }
+    ],
+    "conclusion": "Le cycle des roches montre que la lithosphère terrestre est un système dynamique où la matière est sans cesse recyclée entre roches magmatiques, sédimentaires et métamorphiques. Animé conjointement par l’énergie solaire en surface et la chaleur interne en profondeur, il explique la richesse et la diversité des paysages géologiques du Sénégal.",
+    "vocabulaire": [
+      {
+        "mot": "Cycle des roches",
+        "sens": "Enchaînement continu de transformations reliant les roches magmatiques, sédimentaires et métamorphiques."
+      },
+      {
+        "mot": "Altération",
+        "sens": "Dégradation chimique et physique d’une roche exposée aux agents atmosphériques (eau, vent, température)."
+      },
+      {
+        "mot": "Érosion",
+        "sens": "Arrachement et évacuation des particules issues de l’altération d’une roche."
+      },
+      {
+        "mot": "Diagenèse",
+        "sens": "Ensemble des processus (compaction et cimentation) transformant un sédiment meuble en roche sédimentaire."
+      },
+      {
+        "mot": "Surrection",
+        "sens": "Soulèvement tectonique portant en surface des roches formées en profondeur."
+      },
+      {
+        "mot": "Roche plutonique",
+        "sens": "Roche magmatique cristallisée lentement en profondeur (ex. : granite)."
+      },
+      {
+        "mot": "Roche volcanique",
+        "sens": "Roche magmatique refroidie rapidement en surface (ex. : basalte)."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Identification des processus géologiques",
-        "enonce": "Associez chaque transformation géologique à la famille de roches obtenue : (a) Refroidissement d'une lave en surface ; (b) Accumulation et cimentation de sables quartzeux ; (c) Action d'une forte pression sur du calcaire en profondeur.",
-        "corrige_etapes": [
-          "1. Le refroidissement d'une lave en surface donne une roche magmatique volcanique (ex : basalte).",
-          "2. L'accumulation et la cimentation de sables quartzeux donnent une roche sédimentaire détritique (ex : grès).",
-          "3. L'action d'une forte pression sur du calcaire en profondeur donne une roche métamorphique (ex : marbre)."
-        ],
+        "niveau": "Application",
+        "titre": "Associer processus et famille de roches",
+        "enonce": "Indiquez la famille de roches obtenue à l’issue de chacun des processus suivants :\n(a) Refroidissement rapide d’une lave basaltique aux Mamelles à Dakar ;\n(b) Compaction et cimentation de sables quartzeux ;\n(c) Recristallisation à l’état solide d’une argile enfouie à 15 km de profondeur.",
+        "corrige": "- (a) **Roche magmatique (volcanique)** : basalte.\n- (b) **Roche sédimentaire** : grès.\n- (c) **Roche métamorphique** : schiste ou micaschiste.",
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Le parcours d'un grain de quartz",
-        "enonce": "Décrivez les différentes étapes géologiques qu'un grain de quartz issu d'un massif granitique à Kédougou peut théoriquement traverser pour devenir une roche sédimentaire, puis potentiellement une roche métamorphique.",
-        "corrige_etapes": [
-          "Étape 1 : Altération et érosion du granite libérant le grain de quartz.",
-          "Étape 2 : Transport par les eaux du fleuve Gambie.",
-          "Étape 3 : Sédimentation dans un bassin de dépôt et diagenèse pour former du grès (roche sédimentaire).",
-          "Étape 4 : Enfouissement tectonique et soumission à des contraintes de pression et température, transformant le grès en quartzite (roche métamorphique)."
-        ],
+        "niveau": "Application",
+        "titre": "Classer les roches du Sénégal par famille",
+        "enonce": "Classez les roches suivantes observées au Sénégal dans un tableau à 3 colonnes (Magmatiques, Sédimentaires, Métamorphiques) : *basalte de Gorée*, *calcaire de Bargny*, *gneiss de Kédougou*, *granite de Saraya*, *grès du Ferlo*, *marbre du Sénégal oriental*.",
+        "corrige": "- **Roches magmatiques** : basalte de Gorée (volcanique), granite de Saraya (plutonique).\n- **Roches sédimentaires** : calcaire de Bargny, grès du Ferlo.\n- **Roches métamorphiques** : gneiss de Kédougou, marbre du Sénégal oriental.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Bilan thermique et dynamique du cycle",
-        "enonce": "Expliquez le rôle respectif de l'énergie solaire et de l'énergie géothermique interne dans le fonctionnement du cycle des roches.",
-        "corrige_etapes": [
-          "1. L'énergie solaire alimente la dynamique externe : évaporation, cycle de l'eau, vents, pluies, qui sont les moteurs de l'altération, de l'érosion, du transport et de la sédimentation.",
-          "2. L'énergie géothermique interne (chaleur de la Terre) alimente la dynamique interne : mouvements des plaques lithosphériques, enfouissement, augmentation de la température et de la pression provoquant le métamorphisme et l'anatexie (fusion partielle donnant le magma)."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Le voyage d’un grain de quartz",
+        "enonce": "Décrivez en 4 étapes ordonnées comment un cristal de quartz contenu dans un granite de Kédougou peut se retrouver successivement dans un sable, dans un grès, puis dans un quartzite.",
+        "corrige": "1. **Altération et érosion** : le granite affleurant est altéré par l’eau de pluie ; le quartz, très résistant, est libéré sous forme de grain de **sable** et transporté par les cours d’eau.\n2. **Sédimentation et diagenèse** : le sable se dépose dans un bassin, se compacte et se cimente pour former un **grès** (roche sédimentaire).\n3. **Enfouissement et métamorphisme** : enfoui en profondeur, le grès subit une hausse de température et de pression à l’état solide.\n4. **Recristallisation** : les grains de quartz se soudent en **quartzite** (roche métamorphique).",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Restitution des connaissances et analyse de schéma au BFEM",
-        "enonce": "Dans le cadre d'une étude géologique au Sénégal, on observe des formations sédimentaires côtières et des roches magmatiques anciennes. 1. Définissez le cycle des roches. 2. Expliquez comment une roche magmatique peut se transformer en roche sédimentaire. 3. Pourquoi qualifie-t-on ce cycle de 'continu et sans fin' ?",
-        "corrige_etapes": [
-          "1. Le cycle des roches est l'ensemble des processus géologiques par lesquels les roches magmatiques, sédimentaires et métamorphiques se transforment mutuellement au cours des temps géologiques.",
-          "2. Une roche magmatique exposée à l'air libre subit l'altération et l'érosion. Ses débris sont transportés puis s'accumulent dans un bassin avant de subir la diagenèse pour devenir une roche sédimentaire.",
-          "3. Le cycle est sans fin car la matière terrestre est recyclée en permanence : aucune roche n'est définitive et les processus d'enfouissement, de fusion, d'érosion et de métamorphisme se succèdent sans interruption."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel illustrant le cycle des roches avec les trois réservoirs (magmatiques, sédimentaires, métamorphiques) reliés par des flèches légendées (érosion, diagenèse, métamorphisme, fusion, refroidissement)."
+        "niveau": "Approfondissement",
+        "titre": "Identifier les raccourcis du cycle",
+        "enonce": "Un élève affirme : « Pour qu’un basalte se transforme en roche métamorphique, il doit d’abord devenir un sédiment puis une roche sédimentaire. »\nCette affirmation est-elle exacte ? Justifiez votre réponse à l’aide du cycle des roches.",
+        "corrige": "Cette affirmation est **inexacte**. Le cycle des roches n’est pas strictement linéaire : un basalte (roche magmatique) entraîné dans une zone de subduction subit directement une augmentation de pression et de température à l’état solide, ce qui le transforme directement en **roche métamorphique** (métagabbro / schiste vert / éclogite) sans passer par le stade sédimentaire.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Rôle des deux sources d’énergie",
+        "enonce": "1. Citez les deux grandes sources d’énergie qui assurent le fonctionnement du cycle des roches.\n2. Pour chacune d’elles, indiquez deux processus géologiques qu’elle contrôle.\n3. Expliquez ce qui se passerait pour le cycle des roches si la chaleur interne de la Terre venait à disparaître totalement.",
+        "corrige": "1. Les deux sources sont l’**énergie solaire (externe)** et l’**énergie thermique interne de la Terre** (liée à la radioactivité).\n2. L’énergie solaire contrôle l’**altération/érosion** et le **transport/sédimentation** (via le cycle de l’eau et les vents). L’énergie interne contrôle la **tectonique des plaques / surrection**, le **métamorphisme** et le **magmatisme**.\n3. Sans chaleur interne, la tectonique des plaques, le volcanisme, le métamorphisme et la formation de montagnes s’arrêteraient ; l’érosion finirait par aplanir les continents et le cycle des roches se bloquerait.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Reconstitution d’un cycle complet",
+        "enonce": "On considère la suite de roches suivante : **Basalte → Sable volcanique → Grès → Gneiss → Magma → Granite**.\n1. Indiquez la famille géologique de chaque roche citée (en excluant le sable et le magma).\n2. Nommez le processus géologique correspondant à chacune des 5 flèches.\n3. Proposez un schéma fonctionnel simple reliant les 3 familles de roches.",
+        "corrige": "1. Basalte et Granite : **roches magmatiques** ; Grès : **roche sédimentaire** ; Gneiss : **roche métamorphique**.\n2. Flèche 1 (Basalte → Sable) : **altération, érosion et transport** ; Flèche 2 (Sable → Grès) : **sédimentation et diagenèse** ; Flèche 3 (Grès → Gneiss) : **enfouissement et métamorphisme** ; Flèche 4 (Gneiss → Magma) : **fusion (anatexie)** ; Flèche 5 (Magma → Granite) : **refroidissement lent et cristallisation en profondeur**.\n3. Schéma triangulaire reliant les 3 pôles (Magmatiques, Sédimentaires, Métamorphiques) par des flèches légendées (érosion/diagenèse, métamorphisme, fusion/cristallisation).",
+        "necessite_schema": true
       }
     ],
     "quiz": [
       {
-        "question": "Quelle roche est issue de la solidification d'un magma en profondeur ?",
+        "question": "Quelles sont les trois grandes familles de roches de la croûte terrestre ?",
         "options": [
-          "Le calcaire",
-          "Le granite",
-          "L'argile",
-          "Le grès"
+          "Dures, molles et liquides",
+          "Magmatiques, sédimentaires et métamorphiques",
+          "Volcaniques, basaltiques et granitiques",
+          "Sables, argiles et poussières"
         ],
         "correctIndex": 1,
-        "explanation": "Le granite est une roche magmatique plutonique qui se forme par refroidissement lent d'un magma en profondeur."
+        "explanation": "Les roches sont classées en magmatiques, sédimentaires et métamorphiques."
       },
       {
-        "question": "Quel processus transforme des sédiments meubles en roche sédimentaire cohérente ?",
+        "question": "Comment se forme une roche magmatique plutonique comme le granite ?",
         "options": [
-          "L'anatexie",
-          "La fusion",
+          "Par refroidissement lent d’un magma en profondeur",
+          "Par dépôt de coquillages au fond de la mer",
+          "Par refroidissement brutal d’une lave dans l’eau",
+          "Par compression d’un sable sans chaleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le refroidissement lent en profondeur permet la formation de gros cristaux visibles à l’œil nu."
+      },
+      {
+        "question": "Quelle roche trouve-t-on sur les volcans des Mamelles et l’île de Gorée à Dakar ?",
+        "options": [
+          "Du basalte (roche magmatique volcanique)",
+          "Du gneiss",
+          "Du marbre",
+          "De la craie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le volcanisme quaternaire du Cap-Vert a mis en place des coulées de basalte."
+      },
+      {
+        "question": "Quels processus transforment une roche affleurante en sédiments meubles ?",
+        "options": [
+          "La fusion et la cristallisation",
+          "L’altération, l’érosion et le transport",
+          "L’anatexie et la subduction",
+          "La foliation"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’eau, le vent et les variations de température altèrent et érodent les roches de surface."
+      },
+      {
+        "question": "Quelles sont les deux étapes principales de la diagenèse ?",
+        "options": [
+          "La fusion et l’éruption",
+          "La compaction et la cimentation",
+          "La subduction et la collision",
+          "La schistosité et la foliation"
+        ],
+        "correctIndex": 1,
+        "explanation": "La diagenèse compacte les grains et les soude par un ciment minéral."
+      },
+      {
+        "question": "Par quel mécanisme une roche formée en profondeur revient-elle à la surface pour être érodée ?",
+        "options": [
+          "La surrection tectonique",
           "La diagenèse",
-          "Le métamorphisme"
-        ],
-        "correctIndex": 2,
-        "explanation": "La diagenèse regroupe l'ensemble des processus physico-chimiques (compactage, cimentation) transformant un sédiment en roche sédimentaire."
-      },
-      {
-        "question": "Qu'appelle-t-on la fusion partielle ou totale des roches en profondeur ?",
-        "options": [
-          "L'altération",
-          "L'anatexie",
           "La sédimentation",
-          "La diagenèse"
+          "La photosynthèse"
         ],
-        "correctIndex": 1,
-        "explanation": "L'anatexie correspond à la fusion des roches au cœur de la chaîne de montagnes ou en profondeur, générant des magmas."
+        "correctIndex": 0,
+        "explanation": "Les mouvements tectoniques soulèvent les roches profondes (surrection) et les exposent à l’érosion."
       },
       {
-        "question": "Quelle est la source d'énergie externe qui pilote l'érosion dans le cycle des roches ?",
+        "question": "Une roche magmatique peut-elle se transformer directement en roche métamorphique ?",
         "options": [
-          "La chaleur interne de la Terre",
-          "L'énergie solaire",
+          "Non, c’est impossible",
+          "Oui, sous l’effet d’une hausse de P et T à l’état solide",
+          "Oui, uniquement en fondant totalement",
+          "Oui, grâce au vent"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par exemple, un granite soumis au métamorphisme régional devient un gneiss."
+      },
+      {
+        "question": "Une roche sédimentaire peut-elle donner une nouvelle roche sédimentaire sans passer par le métamorphisme ?",
+        "options": [
+          "Oui, par érosion, transport, dépôt et diagenèse",
+          "Non, jamais",
+          "Uniquement dans le noyau terrestre",
+          "Uniquement si elle fond"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une boucle courte très fréquente à la surface des continents."
+      },
+      {
+        "question": "Quelle source d’énergie commande principalement l’érosion et le transport des sédiments ?",
+        "options": [
+          "L’énergie solaire (externe)",
+          "La radioactivité du noyau",
           "Le magnétisme terrestre",
-          "La radioactivité des roches"
+          "La chaleur des volcans uniquement"
         ],
-        "correctIndex": 1,
-        "explanation": "L'énergie solaire alimente le cycle de l'eau et les climats, moteurs de l'altération et de l'érosion."
+        "correctIndex": 0,
+        "explanation": "Le Soleil anime le cycle de l’eau et les vents responsables de l’érosion."
       },
       {
-        "question": "Quelle roche est le résultat du métamorphisme du calcaire ?",
+        "question": "Quelle source d’énergie pilote le métamorphisme, le magmatisme et la tectonique des plaques ?",
         "options": [
-          "Le gneiss",
-          "Le basalte",
-          "Le marbre",
-          "Le schist"
-        ],
-        "correctIndex": 2,
-        "explanation": "Sous l'effet de la chaleur et de la pression, le calcaire recristallise pour donner du marbre, roche métamorphique."
-      },
-      {
-        "question": "Les roches métamorphiques se forment principalement sous l'effet de :",
-        "options": [
-          "L'eau de pluie et du vent",
-          "La pression et de la température élevées",
-          "L'action exclusive des êtres vivants",
-          "Le refroidissement rapide en surface"
+          "La lumière de la Lune",
+          "L’énergie thermique interne de la Terre",
+          "Les pluies d’hivernage",
+          "Les courants marins"
         ],
         "correctIndex": 1,
-        "explanation": "Le métamorphisme est caractérisé par des conditions de température et de pression élevées modifiant la texture et la minéralogie à l'état solide."
+        "explanation": "La chaleur interne terrestre alimente les mouvements profonds de la lithosphère."
+      },
+      {
+        "question": "Quelle famille de roches domine dans le grand bassin sénégalo-mauritanien (Thiès, Louga, Kaolack) ?",
+        "options": [
+          "Les roches sédimentaires",
+          "Les roches volcaniques",
+          "Les météorites",
+          "Les roches du manteau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le bassin sénégalo-mauritanien est constitué d’épaisses couches sédimentaires (calcaires, marnes, grès, phosphates)."
+      },
+      {
+        "question": "Pourquoi dit-on que le cycle des roches n’a ni début ni fin ?",
+        "options": [
+          "Parce que la matière rocheuse est continuellement recyclée d’une famille à l’autre",
+          "Parce que les roches ne changent jamais",
+          "Parce qu’il dure seulement une année",
+          "Parce qu’il n’existe que trois roches sur Terre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les matériaux terrestres sont en permanence transformés et recyclés au cours des temps géologiques."
       }
     ],
     "fiche_memo": [
-      "Le cycle des roches relie les trois grandes familles : magmatiques, sédimentaires et métamorphiques.",
-      "L'énergie solaire pilote la dynamique externe (érosion, transport, sédimentation).",
-      "L'énergie géothermique interne pilote la dynamique interne (tectonique, métamorphisme, magmatisme).",
-      "La diagenèse transforme les sédiments meubles en roches sédimentaires.",
-      "Le métamorphisme transforme les roches à l'état solide sous l'effet de la pression et de la température.",
-      "L'anatexie est la fusion des roches en profondeur donnant naissance à un magma."
+      "3 familles de roches : **magmatiques** (refroidissement d’un magma), **sédimentaires** (dépôt + diagenèse), **métamorphiques** (transformation à l’état solide sous $T$ et $P$).",
+      "Grand parcours : Roche magmatique → (érosion) Sédiments → (diagenèse) Roche sédimentaire → (métamorphisme) Roche métamorphique → (fusion) Magma → (cristallisation) Roche magmatique.",
+      "Raccourcis : le cycle n’est pas linéaire ; toute roche peut être érodée, métamorphisée ou fondue directement.",
+      "2 moteurs : **énergie solaire externe** (érosion, transport, sédimentation) et **énergie thermique interne** (tectonique, surrection, métamorphisme, fusion).",
+      "Au Sénégal : socle métamorphique/granitique (Kédougou), bassin sédimentaire (Thiès, Ferlo, Casamance) et volcanisme basaltique (Mamelles, Dakar)."
     ],
     "lexique": [
       {
-        "terme": "Anatexie",
-        "definition": "Fusion partielle ou totale des roches de la croûte continentale sous l'effet de la température et de la pression en profondeur."
+        "terme": "Cycle pétrogénétique",
+        "definition": "Autre nom du cycle des roches décrivant la genèse et le recyclage des roches."
       },
       {
-        "terme": "Diagenèse",
-        "definition": "Ensemble des processus physico-chimiques qui transforment un sédiment meuble en roche sédimentaire cohérente."
+        "terme": "Compaction",
+        "definition": "Tassement des sédiments sous le poids des couches sus-jacentes avec expulsion de l’eau."
       },
       {
-        "terme": "Métamorphisme",
-        "definition": "Transformation à l'état solide d'une roche préexistante sous l'effet de modifications de la température et de la pression."
+        "terme": "Cimentation",
+        "definition": "Précipitation de minéraux (calcite, silice) entre les grains pour les souder en roche solide."
       },
       {
-        "terme": "Roche magmatique",
-        "definition": "Roche résultant du refroidissement et de la solidification d'un magma."
+        "terme": "Bassin sédimentaire",
+        "definition": "Vaste dépression de la croûte terrestre où s’accumulent les sédiments (ex. : bassin sénégalo-mauritanien)."
       },
       {
-        "terme": "Roche sédimentaire",
-        "definition": "Roche formée par l'accumulation de sédiments en surface, consolidés par la diagenèse."
+        "terme": "Cristallisation",
+        "definition": "Passage d’un magma liquide à une roche solide formée de cristaux lors du refroidissement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Familles",
+        "front": "Quelles sont les 3 grandes familles de roches ?",
+        "back": "Les roches magmatiques, les roches sédimentaires et les roches métamorphiques."
+      },
+      {
+        "tag": "Sédimentaire",
+        "front": "Quelles étapes mènent d’une roche affleurante à une roche sédimentaire ?",
+        "back": "Altération → Érosion → Transport → Sédimentation → Diagenèse (compaction + cimentation)."
+      },
+      {
+        "tag": "Magmatique",
+        "front": "Différence entre roche plutonique (granite) et volcanique (basalte) ?",
+        "back": "Le granite refroidit lentement en profondeur (gros cristaux) ; le basalte refroidit vite en surface (petits cristaux + verre)."
+      },
+      {
+        "tag": "Raccourcis",
+        "front": "Le cycle des roches est-il une boucle unique obligatoire ?",
+        "back": "Non : chaque famille peut se transformer directement en une autre ou se recycler sur elle-même."
+      },
+      {
+        "tag": "Énergie",
+        "front": "Quels sont les deux moteurs énergétiques du cycle des roches ?",
+        "back": "L’énergie solaire externe (surface) et l’énergie thermique interne de la Terre (profondeur)."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Citez un exemple sénégalais pour chacune des 3 familles de roches.",
+        "back": "Basalte des Mamelles/Dakar (magmatique), calcaire/phosphates de Thiès (sédimentaire), gneiss/schiste de Kédougou (métamorphique)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 5 : Thème V — Le cycle des roches",
-    "resume_court": "Étude des interconnexions permanentes entre roches magmatiques, sédimentaires et métamorphiques à travers les processus géologiques internes et externes."
+    }
   },
   {
     "id": "3eme-svt-15-chronologie-geologie",
+    "template": "svt_manuel",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "svt",
+    "partie": "Partie 6 : Thème VI — La chronologie",
     "numero_chapitre": 15,
     "titre_chapitre": "La chronologie en géologie",
+    "resume_court": "Méthodes de reconstitution de l’histoire de la Terre : principes de la chronologie relative (superposition, continuité, recoupement par faille ou filon, inclusion, identité paléontologique), distinction entre fossile stratigraphique et fossile de faciès, grandes ères géologiques et principe de la datation absolue par radioactivité.",
+    "accroche": "Comment les géologues savent-ils que les falaises calcaires de Popenguine ou les phosphates de Thiès sont beaucoup plus jeunes que le socle métamorphique de Kédougou, et que les dinosaures ont disparu il y a 66 millions d’années ? En lisant les roches comme les pages d’un livre d’histoire !",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Appliquer les principes de chronologie relative sur une coupe géologique simple.",
-      "Distinguer fossile stratigraphique et fossile de faciès.",
-      "Distinguer datation relative et datation absolue."
+      "Appliquer les principes de chronologie relative (superposition, recoupement, continuité, inclusion, identité paléontologique) pour reconstituer l’ordre des événements sur une coupe géologique.",
+      "Distinguer un bon fossile stratigraphique (datation relative) d’un fossile de faciès (milieu de dépôt).",
+      "Connaître les grandes ères géologiques de l’histoire de la Terre et les crises biologiques qui les délimitent.",
+      "Distinguer la datation relative (ordre chronologique) de la datation absolue (âge chiffré en années grâce à la radioactivité)."
     ],
     "prerequis": [
-      "Notions de base sur les roches sédimentaires et magmatiques",
-      "Observation des affleurements rocheux",
-      "Notions de fossilisation"
+      "Notion de couches (strates) sédimentaires, de failles et de filons magmatiques.",
+      "Cycle des roches (Ch. 14) et tectonique des plaques (Ch. 12).",
+      "Notions de fossile et de fossilisation."
+    ],
+    "introduction": [
+      "La Terre s’est formée il y a environ **4,55 milliards d’années**. Pour reconstituer cette immense histoire, les géologues disposent de deux approches complémentaires : la **chronologie relative**, qui permet de classer des couches rocheuses et des événements (plissement, faille, intrusion magmatique, érosion) du **plus ancien au plus récent** sans donner d’âge chiffré, et la **chronologie absolue**, qui attribue un âge précis en années.",
+      "La chronologie relative repose sur des principes géométriques simples et sur les **fossiles stratigraphiques** contenus dans les roches sédimentaires. Au Sénégal, c’est grâce à ces méthodes que l’on a pu dater les séries sédimentaires du **bassin sénégalo-mauritanien** (falaises de Popenguine, gisements de phosphates de Taïba) et les distinguer du très ancien socle de Kédougou."
+    ],
+    "problematique": "Quels principes permettent d’ordonner les événements géologiques sur une coupe (datation relative), quel est le rôle des fossiles et comment obtient-on un âge chiffré (datation absolue) ?",
+    "schemas": [
+      {
+        "id": "svt-3e-15-coupe-chrono",
+        "titre": "Coupe géologique illustrant les principes de chronologie relative",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 325\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe géologique illustrant superposition, recoupement par faille et filon, et identité paléontologique\">\n  <defs>\n    <marker id=\"arr15\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <rect width=\"760\" height=\"325\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"21\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Lecture d’une coupe géologique : principes de chronologie relative</text>\n\n  <!-- Bloc gauche (avant faille) : strates A (bas), B (milieu), C (haut) -->\n  <!-- Couche A gauche (la plus ancienne) -->\n  <polygon points=\"48,224 316,224 294,274 48,274\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <!-- Couche B gauche (avec ammonites) -->\n  <polygon points=\"48,170 340,170 316,224 48,224\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"/>\n  <!-- Couche C gauche -->\n  <polygon points=\"48,124 360,124 340,170 48,170\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1.3\"/>\n\n  <!-- Bloc droit (décalé vers le bas par la faille F) -->\n  <!-- Couche A droite -->\n  <polygon points=\"294,274 316,246 616,246 616,274\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"1.3\"/>\n  <!-- Couche B droite (même couche avec ammonites !) -->\n  <polygon points=\"316,246 338,196 616,196 616,246\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"1.3\"/>\n  <!-- Couche C droite -->\n  <polygon points=\"338,196 360,148 616,148 616,196\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1.3\"/>\n\n  <!-- Surface d'érosion (discordance horizontale) + Couche D (la plus récente au-dessus) -->\n  <path d=\"M 48 124 Q 120 118 200 124 Q 280 128 360 124 Q 470 118 616 124 L 616 74 L 48 74 Z\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.4\"/>\n  <!-- Remplissage érodé côté droit sous D -->\n  <polygon points=\"360,124 616,124 616,148 349,148\" fill=\"#bbf7d0\" stroke=\"#15803d\" stroke-width=\"1\"/>\n\n  <!-- Faille F (recoupe A, B, C mais s'arrête sous D) -->\n  <line x1=\"360\" y1=\"124\" x2=\"292\" y2=\"278\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n  <!-- Flèches de rejet sur la faille -->\n  <line x1=\"312\" y1=\"196\" x2=\"322\" y2=\"174\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr15)\"/>\n  <line x1=\"342\" y1=\"196\" x2=\"332\" y2=\"218\" stroke=\"#1e293b\" stroke-width=\"1.8\" marker-end=\"url(#arr15)\"/>\n\n  <!-- Filon magmatique M (recoupe TOUT : A, B, C, la faille et D !) -->\n  <polygon points=\"484,274 510,274 548,74 524,74\" fill=\"#ef4444\" stroke=\"#991b1b\" stroke-width=\"1.5\"/>\n\n  <!-- Petits fossiles stratigraphiques (spirales stylisées) dans B gauche et B droite -->\n  <circle cx=\"145\" cy=\"197\" r=\"9\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.8\"/>\n  <circle cx=\"145\" cy=\"197\" r=\"4.5\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.4\"/>\n  <circle cx=\"425\" cy=\"222\" r=\"9\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.8\"/>\n  <circle cx=\"425\" cy=\"222\" r=\"4.5\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"1.4\"/>\n\n  <!-- Étiquettes de couches -->\n  <text x=\"82\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">Couche A</text>\n  <text x=\"82\" y=\"201\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Couche B</text>\n  <text x=\"82\" y=\"151\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">Couche C</text>\n  <text x=\"82\" y=\"103\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0369a1\">Couche D</text>\n\n  <!-- Flèche âge croissant à droite -->\n  <line x1=\"654\" y1=\"264\" x2=\"654\" y2=\"82\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr15)\"/>\n  <text x=\"698\" y=\"92\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a5f\">Plus récent</text>\n  <text x=\"698\" y=\"264\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Plus ancien</text>\n\n  <!-- Pastilles numérotées -->\n  <circle cx=\"210\" cy=\"248\" r=\"10\" fill=\"#475569\"/><text x=\"210\" y=\"252\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <circle cx=\"176\" cy=\"197\" r=\"10\" fill=\"#b45309\"/><text x=\"176\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <circle cx=\"326\" cy=\"150\" r=\"10\" fill=\"#1e293b\"/><text x=\"326\" y=\"154\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <circle cx=\"258\" cy=\"100\" r=\"10\" fill=\"#0284c7\"/><text x=\"258\" y=\"104\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <circle cx=\"536\" cy=\"116\" r=\"10\" fill=\"#dc2626\"/><text x=\"536\" y=\"120\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n\n  <!-- Textes masquables -->\n  <text x=\"210\" y=\"268\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#334155\">Superposition (A &lt; B &lt; C)</text>\n  <text x=\"242\" y=\"201\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#92400e\">Fossile stratigraphique</text>\n  <text x=\"268\" y=\"154\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#1e293b\">Faille F</text>\n  <text x=\"276\" y=\"103\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#0369a1\">Érosion + dépôt D</text>\n  <text x=\"554\" y=\"120\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.8\" font-weight=\"700\" fill=\"#991b1b\">Filon M</text>\n\n  <text x=\"380\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Ordre chronologique : Couche A → Couche B → Couche C → Faille F → Érosion &amp; Couche D → Filon magmatique M</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Principe de superposition : la couche A (en bas) est plus ancienne que B, elle-même plus ancienne que C"
+          },
+          {
+            "num": 2,
+            "label": "Principe d’identité paléontologique : le même fossile stratigraphique prouve que B à gauche et B à droite ont le même âge"
+          },
+          {
+            "num": 3,
+            "label": "Principe de recoupement (faille F) : la faille décale A, B et C donc elle est plus récente que C, mais antérieure à D"
+          },
+          {
+            "num": 4,
+            "label": "Surface d’érosion puis dépôt de la couche D (plus récente que la faille F qu’elle recouvre)"
+          },
+          {
+            "num": 5,
+            "label": "Principe de recoupement (filon magmatique M) : le filon traverse A, B, C et D ; c’est l’événement le plus récent"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Selon le principe de superposition, dans une série sédimentaire non renversée, où se trouve la couche la plus ancienne ?",
+        "options": [
+          "Tout en haut",
+          "Au milieu",
+          "Tout en bas",
+          "On ne peut pas le savoir"
+        ],
+        "correctIndex": 2,
+        "explanation": "Une couche déposée au-dessus d’une autre est toujours plus récente ; la plus ancienne est donc en bas."
+      },
+      {
+        "question": "Si un filon magmatique traverse trois couches sédimentaires A, B et C, quel est l’âge relatif du filon ?",
+        "options": [
+          "Il est plus ancien que A",
+          "Il a exactement le même âge que B",
+          "Il est plus récent que A, B et C",
+          "Il est plus ancien que C mais plus récent que A"
+        ],
+        "correctIndex": 2,
+        "explanation": "D’après le principe de recoupement, toute structure qui en recoupe une autre est plus récente que celle qu’elle affecte."
+      },
+      {
+        "question": "Quelle est la différence entre datation relative et datation absolue ?",
+        "options": [
+          "La datation relative donne un ordre (plus ancien / plus récent) ; la datation absolue donne un âge chiffré en années",
+          "La datation relative utilise toujours la radioactivité",
+          "La datation absolue ne s’applique qu’aux fossiles",
+          "Il n’y a aucune différence"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chronologie relative ordonne les événements ; la chronologie absolue fournit un âge numérique (en milliers ou millions d’années)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les quatre principes de la chronologie relative",
-        "explication_complete": [
-          "La chronologie relative permet d'établir l'ordre chronologique des événements géologiques sans pour autant donner un âge en années. Elle repose sur l'observation des relations géométriques entre les différentes formations rocheuses constituant la croûte terrestre.",
-          "Le premier principe fondamental est le principe de superposition : toute couche sédimentaire ou coulée volcanique placée au-dessus d'une autre est plus récente que celle qu'elle recouvre, à condition que la série n'ait pas été totalement renversée par des mouvements tectoniques majeurs.",
-          "Le deuxième principe est le principe de continuité : une même couche sédimentaire est définie par le même âge sur toute son étendue, même si son faciès lithologique varie modérément d'un point géographique à un autre.",
-          "Le troisième principe est le principe de recoupement : toute structure géologique qui en recoupe une autre est plus récente que la structure qu'elle affecte. Cela concerne les failles, les filons magmatiques et les discordances d'érosion.",
-          "Le quatrième principe est le principe d'inclusion : tout fragment de roche inclus dans une autre formation est plus ancien que la formation qui l'encadre et qui le contient."
+        "chiffre": "I",
+        "titre": "Les principes géométriques de la chronologie relative",
+        "chapeau": "Sans appareil sophistiqué, la simple observation de la disposition des couches et des fractures sur une coupe géologique permet déjà de reconstituer l’ordre des événements.",
+        "schema_ids": [
+          "svt-3e-15-coupe-chrono"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Principe de superposition",
-            "contenu": "Dans une série sédimentaire non renversée, la couche inférieure est la plus ancienne et la couche supérieure est la plus récente.",
-            "conclusion": "Permet un classement vertical immédiat des strates."
+            "lettre": "A",
+            "titre": "Superposition et continuité latérale",
+            "paragraphes": [
+              "1. **Principe de superposition** : dans une série sédimentaire non bouleversée par la tectonique, toute couche (strate) située **au-dessus** d’une autre est **plus récente** que celle qu’elle recouvre. La strate inférieure est donc la plus ancienne.",
+              "2. **Principe de continuité** : une même couche sédimentaire limitée par un même mur (base) et un même toit (sommet) a le **même âge sur toute son étendue**, même si sa composition varie légèrement d’un point à un autre."
+            ]
           },
           {
-            "type": "METHODE",
-            "titre": "Analyse d'une coupe géologique simple",
-            "contenu": "1. Identifier les strates sédimentaires et appliquer la superposition. 2. Repérer les failles ou les intrusions magmatiques et appliquer le recoupement. 3. Conclure sur la chronologie relative des événements."
+            "lettre": "B",
+            "titre": "Recoupement et inclusion",
+            "paragraphes": [
+              "3. **Principe de recoupement** : tout événement géologique (une **faille**, un **filon magmatique**, un plissement ou une **surface d’érosion**) qui recoupe ou déforme une roche est **plus récent** que les roches qu’il affecte. En revanche, une couche qui recouvre une faille sans être coupée est plus récente que cette faille.",
+              "4. **Principe d’inclusion** : tout morceau de roche (galet, fragment) **inclus** à l’intérieur d’une autre roche est **plus ancien** que la roche qui le contient."
+            ]
           }
         ],
-        "formules": []
-      },
-      {
-        "titre": "2. Fossiles stratigraphiques et grandes ères",
-        "explication_complete": [
-          "L'utilisation des fossiles complète la chronologie relative grâce au principe d'identité paléontologique : deux couches géologiques contenant les mêmes fossiles stratigraphiques ont le même âge, quel que soit leur éloignement géographique ou leur faciès lithologique.",
-          "Un bon fossile stratigraphique doit répondre à des critères précis : il doit avoir évolué rapidement (courte durée d'existence de l'espèce), avoir connu une large répartition géographique et être abondant dans les roches pour être facilement retrouvé.",
-          "À l'inverse, le fossile de faciès renseigne sur les conditions paléoenvironnementales de dépôt (température, salinité, profondeur) mais ne permet pas une datation fine. Par exemple, les huîtres actuelles ou fossiles indiquent un milieu marin peu profond.",
-          "L'histoire de la Terre est découpée en grandes ères géologiques délimitées par des crises biologiques majeures : le Précambrien, le Paléozoïque (ère primaire), le Mésozoïque (ère secondaire) et le Cénozoïque (ères tertiaire et quaternaire)."
-        ],
-        "encadres": [
+        "encadres_svt": [
           {
-            "type": "REGLE",
-            "titre": "Critères du fossile stratigraphique",
-            "contenu": "Évolution rapide + Extension géographique maximale + Abondance = Datation relative précise.",
-            "conclusion": "Indispensable pour la corrélation à grande échelle."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Fossile de faciès versus Fossile stratigraphique",
-            "contenu": "Ne pas confondre un fossile qui indique LE MILIEU de vie (faciès) et un fossile qui indique L'ÂGE de la couche (stratigraphique)."
+            "type": "definition",
+            "titre": "CHRONOLOGIE RELATIVE",
+            "contenu": "Méthode consistant à ordonner des roches et des événements géologiques les uns par rapport aux autres (antérieur, contemporain ou postérieur) sans préciser leur âge en années."
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. La datation absolue (radiochronologie)",
-        "explication_complete": [
-          "La datation relative ne donne qu'un ordre de succession. La datation absolue permet d'attribuer un âge chiffré en années aux roches, généralement fondé sur le phénomène de la radioactivité naturelle.",
-          "Certains éléments chimiques présents à l'état de traces dans les minéraux sont instables : ce sont les radioisotopes (ou isotopes pères). Ils se désintègrent spontanément et à vitesse constante au cours du temps pour donner des isotopes stables (isotopes fils).",
-          "La vitesse de désintégration est caractérisée par la période radioactive (ou demi-vie), notée $T$, qui correspond au temps nécessaire pour que la moitié des noyaux radioactifs d'un échantillon se désintègre.",
-          "Mathématiquement, si $N_0$ est le nombre de noyaux pères à l'origine ($t=0$) et $N(t)$ le nombre de noyaux pères restants à l'instant $t$, la loi de décroissance radioactive s'exprime par la relation : $$N(t) = N_0 e^{-\\lambda t}$$ où $\\lambda$ est la constante radioactive liée à la période par $\\lambda = \\frac{\\ln(2)}{T}$."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Loi de décroissance radioactive",
-            "contenu": "La quantité d'élément radioactif diminue de moitié à chaque période $T$ écoulée.",
-            "conclusion": "Permet de remonter à l'âge $t$ de cristallisation de la roche."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul d'âge par le carbone 14",
-            "contenu": "Un échantillon de bois fossile provenant d'un site archéologique sénégalais contient le quart de sa quantité initiale de carbone 14 (dont la demi-vie est $T = 5730$ ans). Déterminer son âge.",
-            "conclusion": "Le quart correspond à $2$ demi-vies ($1 \\to 1/2 \\to 1/4$). L'âge est donc $t = 2 \\times 5730 = 11460$ ans."
-          }
-        ],
-        "formules": [
-          "N(t) = N_0 e^{-\\lambda t}",
-          "\\lambda = \\frac{\\ln(2)}{T}"
         ]
+      },
+      {
+        "chiffre": "II",
+        "titre": "Fossiles stratigraphiques, fossiles de faciès et grandes ères",
+        "chapeau": "Lorsque deux affleurements sont séparés par des centaines de kilomètres, les fossiles deviennent de précieux repères pour corréler l’âge des couches.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Principe d’identité paléontologique : stratigraphique vs faciès",
+            "paragraphes": [
+              "Selon le **principe d’identité paléontologique**, deux couches sédimentaires (même très éloignées) qui renferment les **mêmes fossiles stratigraphiques** ont le **même âge**.",
+              "Un **bon fossile stratigraphique** (ex. : **trilobites** de l’ère primaire, **ammonites** de l’ère secondaire, **nummulites** de l’ère tertiaire) doit réunir trois qualités : une **courte durée d’existence** (évolution rapide), une **grande répartition géographique** et une **forte abondance**.",
+              "À ne pas confondre avec un **fossile de faciès** (ex. : huîtres, coraux), qui a existé pendant très longtemps sans guère changer : il ne permet pas de dater finement une couche, mais il renseigne sur le **milieu de vie ancien** (mer chaude peu profonde, lac, forêt)."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Les grandes ères géologiques et le Sénégal",
+            "paragraphes": [
+              "Les grandes crises biologiques (disparitions massives d’espèces) découpent l’histoire de la Terre en quatre grandes divisions : le **Précambrien** (de $-4{,}55\\text{ Ga}$ à $-541\\text{ Ma}$, apparition de la vie ; c’est l’âge du vieux socle de **Kédougou**), le **Paléozoïque / Ère primaire** ($-541$ à $-252\\text{ Ma}$, trilobites, premiers vertébrés terrestres), le **Mésozoïque / Ère secondaire** ($-252$ à $-66\\text{ Ma}$, ammonites et dinosaures ; dépôt des calcaires profonds du bassin sénégalais et des falaises de **Popenguine** à la fin du Crétacé) et le **Cénozoïque / Ères tertiaire et quaternaire** (de $-66\\text{ Ma}$ à aujourd’hui : mammifères, **phosphates de Taïba/Thiès** à l’Éocène, apparition de l’Homme et **volcanisme des Mamelles** au Quaternaire)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "FOSSILE STRATIGRAPHIQUE VS FOSSILE DE FACIÈS",
+            "contenu": "**Stratigraphique** = indique l’**ÂGE** (courte durée de vie, grande répartition : ammonites, trilobites, nummulites). **Faciès** = indique le **MILIEU** de dépôt (longue durée de vie : coraux, huîtres)."
+          }
+        ]
+      },
+      {
+        "chiffre": "III",
+        "titre": "La datation absolue : mesurer le temps grâce à la radioactivité",
+        "chapeau": "Pour connaître l’âge exact en années d’une roche ou d’un fossile, les géologues utilisent des « horloges atomiques » naturelles contenues dans les minéraux.",
+        "sous_sections": [
+          {
+            "lettre": "A",
+            "titre": "Principe de la radiochronologie (période ou demi-vie)",
+            "paragraphes": [
+              "Certains minéraux renferment des éléments chimiques instables appelés **éléments radioactifs (isotopes pères)** qui se désintègrent spontanément, à vitesse constante et indépendante de la température ou de la pression, pour se transformer en **éléments stables (isotopes fils)**.",
+              "On appelle **période radioactive** (ou **demi-vie**, notée **$T$**) le temps nécessaire pour que la **moitié** des atomes radioactifs initialement présents se désintègre : après $1\\,T$, il reste $\\frac{1}{2}$ des atomes pères ; après $2\\,T$, il en reste $\\frac{1}{4}$ ; après $3\\,T$, il en reste $\\frac{1}{8}$. En mesurant aujourd’hui la proportion d’isotopes pères et fils dans un minéral, on calcule son **âge absolu**."
+            ]
+          },
+          {
+            "lettre": "B",
+            "titre": "Choisir le bon chronomètre radioactif",
+            "paragraphes": [
+              "Le choix de l’élément radioactif dépend de l’âge estimé de l’échantillon :",
+              "- Le **Carbone 14 ($^{14}\\text{C}$)** a une période courte ($T \\approx 5\\,730\\text{ ans}$) : il sert en archéologie et préhistoire pour dater des restes organiques (os, charbon de bois, coquillages d’amas coquilliers du Saloum) âgés de moins de **50 000 ans**.",
+              "- Le couple **Potassium–Argon ($^{40}\\text{K}/^{40}\\text{Ar}$)** ou **Uranium–Plomb ($^{238}\\text{U}/^{206}\\text{Pb}$)** possède une période très longue (milliards d’années) : il permet de dater les roches volcaniques (comme les basaltes des Mamelles) et les roches très anciennes (socle de Kédougou, âge de la Terre)."
+            ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "synthese",
+            "titre": "MÉTHODE BFEM : RÉUSSIR UNE COUPE GÉOLOGIQUE",
+            "contenu": "1) Repérez les couches sédimentaires du bas vers le haut (**superposition**). 2) Vérifiez si un fossile permet de relier deux blocs (**identité paléontologique**). 3) Placez chaque faille, plissement, surface d’érosion ou filon juste **après** la dernière couche qu’il recoupe et **avant** la couche qui le recouvre (**recoupement**)."
+          }
+        ]
+      }
+    ],
+    "conclusion": "En combinant les principes géométriques et paléontologiques de la chronologie relative avec les horloges radioactives de la datation absolue, les géologues reconstituent avec précision les 4,55 milliards d’années de l’histoire de la Terre, des plus vieux socles précambriens jusqu’aux paysages actuels du Sénégal.",
+    "vocabulaire": [
+      {
+        "mot": "Strate",
+        "sens": "Couche de roche sédimentaire déposée à une époque donnée."
+      },
+      {
+        "mot": "Principe de superposition",
+        "sens": "Une strate déposée au-dessus d’une autre est plus récente (en série non renversée)."
+      },
+      {
+        "mot": "Principe de recoupement",
+        "sens": "Toute faille, intrusion ou surface d’érosion est plus récente que les roches qu’elle recoupe."
+      },
+      {
+        "mot": "Fossile stratigraphique",
+        "sens": "Fossile à courte durée d’existence et vaste répartition permettant de dater une couche."
+      },
+      {
+        "mot": "Fossile de faciès",
+        "sens": "Fossile renseignant sur le milieu de dépôt ancien mais peu utile pour une datation précise."
+      },
+      {
+        "mot": "Datation absolue",
+        "sens": "Détermination de l’âge chiffré (en années) d’une roche grâce à la désintégration radioactive."
+      },
+      {
+        "mot": "Période (demi-vie)",
+        "sens": "Durée nécessaire pour que la moitié d’une quantité initiale d’atomes radioactifs se désintègre."
       }
     ],
     "exercices": [
       {
         "numero": 1,
-        "type": "Application",
-        "titre": "Application des principes de base",
-        "enonce": "Dans une coupe géologique de la région de Thiès, on observe de bas en haut : une strate de grès argileux (Couche A), une strate de calcaire à lumachelles (Couche B), et une coulée basaltique (Couche C). Une faille F verticale décale les couches A et B mais s'arrête sous la couche C. Établissez la chronologie relative de ces formations.",
-        "corrige_etapes": [
-          "Étape 1 : Appliquer le principe de superposition pour ordonner les couches sédimentaires. La couche A est la plus ancienne, suivie de la couche B.",
-          "Étape 2 : Analyser la coulée basaltique (Couche C). Elle recouvre la couche B, elle est donc plus récente que A et B.",
-          "Étape 3 : Analyser la faille F. Elle affecte A et B mais pas C. D'après le principe de recoupement, la faille est postérieure à A et B, mais antérieure à C.",
-          "Étape 4 : Conclure sur l'ordre chronologique complet : Couche A (plus ancienne) $\\to$ Couche B $\\to$ Faille F $\\to$ Coulée C (plus récente)."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma en coupe verticale montrant deux strates horizontales A et B traversées par une faille F, le tout recouvert par une coulée volcanique non faillée C."
+        "niveau": "Application",
+        "titre": "Appliquer superposition et recoupement",
+        "enonce": "Une coupe montre trois couches horizontales superposées de bas en haut : calcaire (1), argile (2) et grès (3). Une faille F décale les couches (1) et (2), mais ne coupe pas la couche (3). Un filon basaltique M traverse les couches (1), (2) et (3).\nClassez les 5 événements (1, 2, 3, F, M) du plus ancien au plus récent en citant les principes utilisés.",
+        "corrige": "Ordre du plus ancien au plus récent : **Couche 1 → Couche 2 → Faille F → Couche 3 → Filon M**.\n- Par **superposition**, 1 est antérieure à 2, et 3 est postérieure à 2.\n- Par **recoupement**, la faille F coupe 1 et 2 (donc plus récente que 2) mais est recouverte par 3 (donc antérieure à 3). Le filon M traverse 1, 2 et 3 : c’est l’événement le plus récent.",
+        "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Application",
-        "titre": "Reconnaissance de fossiles",
-        "enonce": "Un géologue explore deux affleurements sédimentaires distants de 50 kilomètres au Sénégal. L'affleurement 1 contient des ammonites bien conservées. L'affleurement 2 contient des restes d'huîtres fossiles. Quel est le fossile stratigraphique et quel est le fossile de faciès ? Justifiez.",
-        "corrige_etapes": [
-          "Étape 1 : Définir le rôle de chaque fossile en se basant sur leur taux d'évolution et leur répartition.",
-          "Étape 2 : L'ammonite est un mollusque céphalopode marin ayant connu une évolution rapide et une grande extension géographique au Mésozoïque. C'est un excellent fossile stratigraphique.",
-          "Étape 3 : L'huître est un bivalve inféodé aux milieux marins côtiers peu profonds. Elle témoigne avant tout d'un paléoenvironnement précis. C'est un fossile de faciès.",
-          "Étape 4 : Conclusion : L'ammonite sert à dater la strate, tandis que l'huître renseigne sur la profondeur et la nature du milieu de dépôt."
-        ],
+        "niveau": "Application",
+        "titre": "Reconnaître un bon fossile stratigraphique",
+        "enonce": "On compare deux fossiles :\n- Fossile X : présent uniquement dans une petite vallée, mais existant depuis 200 millions d’années.\n- Fossile Y : retrouvé sur tous les continents, très abondant, ayant existé pendant seulement 3 millions d’années.\nLequel est un bon fossile stratigraphique ? Justifiez.",
+        "corrige": "Le **fossile Y** est un bon fossile stratigraphique car il réunit les trois critères indispensables : **courte durée d’existence** (3 Ma), **vaste répartition géographique** (tous les continents) et **abondance**. Le fossile X est plutôt un fossile de faciès.",
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Datation absolue par le potassium-argon",
-        "enonce": "Une roche magmatique prélevée dans le socle protérozoïque contient initialement une quantité de potassium 40. Après analyse en laboratoire, le rapport entre le nombre d'atomes d'argon 40 fils et le nombre d'atomes de potassium 40 pères est égal à $1$. Sachant que la période radioactive du potassium 40 est $T = 1,25 \\times 10^9$ ans, calculez l'âge de cette roche.",
-        "corrige_etapes": [
-          "Étape 1 : Exprimer le nombre de noyaux pères $N(t)$ et de noyaux fils $N^*(t)$ formés. La somme $N(t) + N^*(t) = N_0$.",
-          "Étape 2 : Utiliser le rapport donné : $\\frac{N^*(t)}{N(t)} = 1$, ce qui implique que $N^*(t) = N(t)$.",
-          "Étape 3 : En déduire que la quantité restante de pères est $N(t) = \\frac{N_0}{2}$.",
-          "Étape 4 : Conclure que l'échantillon a perdu exactement la moitié de ses noyaux initiaux, ce qui correspond à une durée égale à une demi-vie $T$. L'âge de la roche est donc de $1,25 \\times 10^9$ ans."
-        ],
+        "niveau": "Approfondissement",
+        "titre": "Corrélation entre deux affleurements au Sénégal",
+        "enonce": "Un géologue étudie deux falaises distantes de 40 km : la falaise 1 contient une couche d’argile renfermant des nummulites (fossiles stratigraphiques de l’Éocène) ; la falaise 2 contient une couche de calcaire renfermant exactement les mêmes nummulites.\n1. Quel principe permet de comparer l’âge de ces deux couches ?\n2. Ces deux couches ont-elles le même âge malgré leur nature rocheuse différente ? Justifiez.",
+        "corrige": "1. C’est le **principe d’identité paléontologique**.\n2. **Oui**, elles ont le **même âge** (Éocène, ère tertiaire) car elles contiennent le même fossile stratigraphique, même si l’une est argileuse et l’autre calcaire (conditions locales de dépôt légèrement différentes).",
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse de chronologie géologique (Sujet type BFEM)",
-        "enonce": "Dans un secteur de la vallée du fleuve Sénégal, une mission géologique relève la succession suivante : un socle granitique ancien recoupé par un dyke de dolérite (D), surmonté en discordance par des sables fluviatiles (S) contenant des dents de mammifères fossiles caractéristiques du Quaternaire ancien. Un palé sol s'est développé au sommet des sables. Ordonnez l'ensemble des événements géologiques du plus ancien au plus récent.",
-        "corrige_etapes": [
-          "Étape 1 : Identifier la formation la plus ancienne. Le socle granitique sert de base à toute la série.",
-          "Étape 2 : Le dyke de dolérite (D) recoupe le socle granitique. Par le principe de recoupement, D est postérieur au socle.",
-          "Étape 3 : Une phase d'érosion crée une surface de discordance qui rabote le socle et le dyke D.",
-          "Étape 4 : Les sables fluviatiles (S) se déposent au-dessus de la discordance. Ils contiennent des fossiles du Quaternaire.",
-          "Étape 5 : Enfin, la pédogenèse forme le palésol au sommet des sables, constituant l'événement le plus récent.",
-          "Étape 6 : Chronologie finale : Socle granitique $\\to$ Dyke de dolérite (D) $\\to$ Érosion et discordance $\n Dépôt des sables (S) $\\to$ Formation du palésol."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Coupe géologique simplifiée montrant un socle granitique traversé par un filon magmatique sombre, surmonté par une couche de sables sédimentaires horizontaux."
+        "niveau": "Approfondissement",
+        "titre": "Calcul simple de datation absolue au Carbone 14",
+        "enonce": "Dans un amas coquillier archéologique du delta du Saloum, on mesure la quantité de Carbone 14 ($^{14}\\text{C}$, période $T = 5\\,730\\text{ ans}$) d’un fragment de charbon de bois : il ne reste plus que $\\frac{1}{4}$ ($25\\,\\%$) de la quantité initiale de $^{14}\\text{C}$.\n1. Combien de périodes radioactives $T$ se sont écoulées ?\n2. Calculez l’âge absolu approximatif de ce charbon de bois.",
+        "corrige": "1. Après $1\\,T$, il reste $\\frac{1}{2}$ ; après $2\\,T$, il reste $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. Il s’est donc écoulé **2 périodes**.\n2. Âge $= 2 \\times 5\\,730 = 11\\,460\\text{ ans}$.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Reconstitution complète d’une coupe géologique",
+        "enonce": "Sur une coupe géologique simplifiée :\n- Trois strates A (bas), B (milieu, contenant des ammonites) et C (haut) ont été plissées ensemble.\n- Une surface d’érosion horizontale E tranche le sommet des plis de A, B et C.\n- Au-dessus de la surface E repose une couche horizontale D contenant des nummulites.\n- Un filon volcanique V recoupe A, B, C, la surface E et la couche D.\n1. Reconstituez l’histoire géologique complète du plus ancien au plus récent en justifiant chaque étape.\n2. À quelle ère géologique correspond le dépôt de la couche B, puis celui de la couche D ?",
+        "corrige": "1. Chronologie relative : (1) Dépôt successif de **A, puis B, puis C** (superposition) ; (2) **Plissement** de A, B et C (recoupement/déformation) ; (3) **Érosion E** qui aplanit les plis (recoupement) ; (4) Dépôt horizontal de **D** au-dessus de E (superposition) ; (5) Mise en place du **filon volcanique V** qui traverse tout (recoupement).\n2. La couche B (ammonites) date de l’**ère secondaire (Mésozoïque)** ; la couche D (nummulites) date de l’**ère tertiaire (Cénozoïque)**.",
+        "necessite_schema": true
+      },
+      {
+        "numero": 6,
+        "niveau": "Sujet_Examen",
+        "titre": "Type BFEM Sénégal — Choisir la méthode de datation",
+        "enonce": "Un laboratoire reçoit trois échantillons prélevés au Sénégal :\n- Échantillon 1 : un os humain préhistorique estimé à 12 000 ans ;\n- Échantillon 2 : un granite du socle de Kédougou estimé à 2,1 milliards d’années ;\n- Échantillon 3 : une coupe de trois strates sédimentaires sans aucun minéral radioactif datable.\nIndiquez pour chaque échantillon la méthode de datation la plus adaptée (relative ou absolue, et quel élément radioactif si absolue) en justifiant.",
+        "corrige": "- **Échantillon 1 (os, 12 000 ans)** : **datation absolue au Carbone 14** ($T = 5\\,730\\text{ ans}$), adaptée aux restes organiques de moins de 50 000 ans.\n- **Échantillon 2 (granite, 2,1 Ga)** : **datation absolue par Uranium–Plomb ou Potassium–Argon** (période de plusieurs milliards d’années) ; le $^{14}\\text{C}$ est totalement inutilisable car il n’y a plus aucun atome de $^{14}\\text{C}$ après 50 000 ans.\n- **Échantillon 3 (strates sans radio-isotopes)** : **datation relative** (principes de superposition et identité paléontologique grâce aux fossiles stratigraphiques).",
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que stipule le principe de superposition en géologie ?",
+        "question": "Quel est l’âge approximatif de la Terre ?",
         "options": [
-          "La strate supérieure est toujours plus ancienne que la strate inférieure.",
-          "La strate inférieure est toujours plus ancienne que la strate supérieure dans une série non renversée.",
-          "Toutes les couches sédimentaires ont le même âge.",
-          "Les couches plus récentes se trouvent toujours au cœur des plis."
+          "4,55 millions d’années",
+          "4,55 milliards d’années",
+          "100 000 ans",
+          "66 millions d’années"
         ],
         "correctIndex": 1,
-        "explanation": "Le principe de superposition énonce que dans une série sédimentaire non perturbée, les couches du bas sont les plus anciennes et celles du haut les plus récentes."
+        "explanation": "La Terre s’est formée il y a environ 4,55 milliards d’années."
       },
       {
-        "question": "Quel est le critère principal d'un bon fossile stratigraphique ?",
+        "question": "Que stipule le principe de superposition ?",
         "options": [
-          "Une espèce ayant vécu très longtemps sans changer.",
-          "Une espèce rare localisée dans un seul bassin.",
-          "Une espèce ayant connu une évolution rapide et une large répartition géographique.",
-          "Une espèce vivant exclusivement en milieu continental."
+          "La couche la plus haute est la plus ancienne",
+          "Une couche déposée au-dessus d’une autre est plus récente (série non renversée)",
+          "Toutes les couches ont le même âge",
+          "Une faille est toujours plus ancienne que les couches"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les sédiments se déposent successivement du bas vers le haut."
+      },
+      {
+        "question": "Quel principe utilise-t-on pour dater une faille qui coupe une strate ?",
+        "options": [
+          "Le principe de recoupement",
+          "Le principe de continuité",
+          "Le principe d’inclusion",
+          "La radiochronologie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toute structure (faille, filon) qui en recoupe une autre lui est postérieure."
+      },
+      {
+        "question": "Selon le principe d’inclusion, un galet de granite pris dans un grès est :",
+        "options": [
+          "Plus jeune que le grès",
+          "Plus ancien que le grès",
+          "De même âge que le grès",
+          "Impossible à dater"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le fragment inclus existait déjà avant la formation de la roche qui l’englobe."
+      },
+      {
+        "question": "Quelles sont les trois qualités d’un bon fossile stratigraphique ?",
+        "options": [
+          "Longue durée de vie, rareté, zone réduite",
+          "Courte durée d’existence, vaste répartition géographique, abondance",
+          "Grande taille, couleur sombre, poids élevé",
+          "Existence actuelle uniquement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une courte durée de vie assure la précision ; une large répartition et l’abondance permettent de corréler des couches éloignées."
+      },
+      {
+        "question": "À quoi sert principalement un fossile de faciès (comme une huître ou un corail) ?",
+        "options": [
+          "À donner un âge absolu en années",
+          "À reconstituer le milieu de vie ancien (paléoenvironnement)",
+          "À mesurer la radioactivité",
+          "À repérer une faille"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les fossiles de faciès renseignent sur les conditions du milieu (profondeur, température, salinité)."
+      },
+      {
+        "question": "De quelle ère géologique les ammonites sont-elles des fossiles stratigraphiques caractéristiques ?",
+        "options": [
+          "Le Précambrien",
+          "Le Paléozoïque (ère primaire)",
+          "Le Mésozoïque (ère secondaire)",
+          "Le Quaternaire"
         ],
         "correctIndex": 2,
-        "explanation": "Un bon fossile stratigraphique caractérise une courte période géologique et se retrouve sur de vastes zones géographiques."
+        "explanation": "Les ammonites sont typiques de l’ère secondaire (Mésozoïque) et disparaissent à $-66\\text{ Ma}$."
       },
       {
-        "question": "Que permet d'obtenir la datation absolue ?",
+        "question": "De quelle ère géologique les trilobites sont-ils caractéristiques ?",
         "options": [
-          "Un ordre chronologique relatif entre deux couches.",
-          "Un âge chiffré en années fondé sur la radioactivité.",
-          "La température exacte de l'eau de mer ancienne.",
-          "La profondeur de dépôt des sédiments."
+          "Le Paléozoïque (ère primaire)",
+          "Le Mésozoïque",
+          "Le Cénozoïque",
+          "L’époque actuelle"
         ],
-        "correctIndex": 1,
-        "explanation": "La datation absolue utilise la désintégration radioactive pour attribuer un âge numérique aux roches."
+        "correctIndex": 0,
+        "explanation": "Les trilobites ont vécu durant tout le Paléozoïque (ère primaire)."
       },
       {
-        "question": "Qu'est-ce qu'une demi-vie radioactive (ou période) ?",
+        "question": "Sur quel phénomène physique repose la datation absolue ?",
         "options": [
-          "Le temps nécessaire pour que la totalité d'un isotope disparaisse.",
-          "Le temps nécessaire pour que la moitié des noyaux radioactifs se désintègre.",
-          "L'âge total de la Terre.",
-          "La durée de formation d'une strate sédimentaire."
+          "L’érosion éolienne",
+          "La désintégration radioactive naturelle",
+          "La dilatation thermique",
+          "Les marées"
         ],
         "correctIndex": 1,
-        "explanation": "La demi-vie est la durée au bout de laquelle le nombre de noyaux radioactifs pères est réduit de moitié."
+        "explanation": "La radioactivité se déroule à un rythme constant indépendant des conditions extérieures."
       },
       {
-        "question": "Si une faille recoupe trois couches sédimentaires empilées, quel est son âge relatif par rapport à ces couches ?",
+        "question": "Qu’est-ce que la période radioactive (demi-vie) d’un isotope ?",
         "options": [
-          "Elle est plus ancienne que toutes les couches.",
-          "Elle est plus récente que toutes les couches qu'elle recoupe.",
-          "Elle a exactement le même âge que la couche du milieu.",
-          "Elle est indépendante des couches."
+          "Le temps nécessaire pour que tous les atomes disparaissent",
+          "Le temps nécessaire pour que la moitié des atomes radioactifs initiaux se désintègre",
+          "La durée d’une ère géologique",
+          "Le temps de refroidissement d’un volcan"
         ],
         "correctIndex": 1,
-        "explanation": "D'après le principe de recoupement, une structure géologique (faille, intrusion) est toujours plus récente que les formations qu'elle affecte."
+        "explanation": "Au bout d’une période T, 50 % des isotopes pères se sont transformés en isotopes fils."
       },
       {
-        "question": "Que renseigne un fossile de faciès ?",
+        "question": "Après 3 périodes radioactives, quelle fraction d’atomes pères reste-t-il ?",
         "options": [
-          "L'âge précis de la roche en millions d'années.",
-          "Les conditions du milieu de dépôt (température, profondeur, salinité).",
-          "La vitesse de sédimentation.",
-          "L'intensité du champ magnétique terrestre."
+          "1/2",
+          "1/3",
+          "1/4",
+          "1/8"
         ],
-        "correctIndex": 1,
-        "explanation": "Le fossile de faciès est un indicateur paléoécologique du milieu de vie et de dépôt."
+        "correctIndex": 3,
+        "explanation": "Après 1 T : 1/2 ; après 2 T : 1/4 ; après 3 T : 1/8."
+      },
+      {
+        "question": "Pourquoi ne peut-on pas utiliser le Carbone 14 pour dater le socle de Kédougou (2 milliards d’années) ?",
+        "options": [
+          "Parce que la période du Carbone 14 (5 730 ans) est beaucoup trop courte (limite ~50 000 ans)",
+          "Parce que le Carbone 14 ne fonctionne qu’en Europe",
+          "Parce que le socle de Kédougou est trop jeune",
+          "Parce que le Carbone 14 ne se désintègre pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au-delà de 50 000 ans, il ne reste pratiquement plus de Carbone 14 mesurable ; on utilise Uranium–Plomb ou Potassium–Argon."
       }
     ],
     "fiche_memo": [
-      "La chronologie relative classe les événements géologiques les uns par rapport aux autres sans donner d'âge chiffré.",
-      "Le principe de superposition : la strate supérieure est la plus récente (série non renversée).",
-      "Le principe de recoupement : une structure qui en recoupe une autre est plus récente.",
-      "Le fossile stratigraphique permet la datation relative et la corrélation des strates à grande échelle.",
-      "Le fossile de faciès renseigne sur les caractéristiques du milieu de sédimentation ancien.",
-      "La datation absolue utilise la désintégration radioactive des isotopes pères en isotopes fils pour dater les roches en années.",
-      "La demi-vie (T) est le temps au bout duquel la moitié des noyaux radioactifs d'un échantillon s'est désintégrée."
+      "Datation **relative** = classe les événements du plus ancien au plus récent ; datation **absolue** = donne un âge chiffré en années.",
+      "4 principes géométriques : **superposition** (bas = ancien), **continuité**, **recoupement** (faille/filon = plus récent que ce qu’il coupe) et **inclusion** (fragment inclus = plus ancien).",
+      "Identité paléontologique : même **fossile stratigraphique** (courte durée, vaste répartition, abondance) = même âge. Le **fossile de faciès** indique le milieu.",
+      "Grandes ères : **Précambrien** (socle de Kédougou) → **Paléozoïque** (trilobites) → **Mésozoïque** (ammonites, dinosaures) → **Cénozoïque** (mammifères, phosphates de Thiès, Mamelles).",
+      "Datation absolue : désintégration radioactive caractérisée par la **période $T$** ($^{14}\\text{C}$ pour $< 50\\,000\\text{ ans}$ ; $\\text{U/Pb}$ ou $\\text{K/Ar}$ pour les roches de millions/milliards d’années)."
     ],
     "lexique": [
       {
-        "terme": "Chronologie relative",
-        "definition": "Méthode permettant d'établir l'ordre chronologique des événements géologiques les uns par rapport aux autres."
+        "terme": "Discordance",
+        "definition": "Surface d’érosion séparant des couches anciennes déformées de couches plus récentes horizontales."
       },
       {
-        "terme": "Strate",
-        "definition": "Couche de roche sédimentaire caractérisée par une lithologie homogène et limitée par des surfaces de stratification."
+        "terme": "Radiochronologie",
+        "definition": "Ensemble des techniques de datation absolue fondées sur la radioactivité naturelle."
       },
       {
-        "terme": "Fossile stratigraphique",
-        "definition": "Fossile d'une espèce à évolution rapide et large extension géographique, utilisé pour dater une couche géologique."
+        "terme": "Isotope père / fils",
+        "definition": "Élément radioactif instable (père) qui se désintègre en élément stable (fils)."
       },
       {
-        "terme": "Fossile de faciès",
-        "definition": "Fossile caractéristique d'un milieu écologique particulier, permettant de reconstituer les paysages anciens."
+        "terme": "Crise biologique",
+        "definition": "Disparition massive et rapide de nombreuses espèces délimitant deux ères géologiques."
       },
       {
-        "terme": "Datation absolue",
-        "definition": "Méthode géochronologique permettant d'attribuer un âge chiffré en années à une roche ou à un événement."
+        "terme": "Paléoenvironnement",
+        "definition": "Milieu de vie ancien (climat, profondeur marine...) reconstitué grâce aux roches et fossiles de faciès."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Superposition",
+        "front": "Que dit le principe de superposition ?",
+        "back": "Dans une série sédimentaire non renversée, toute couche située au-dessus d’une autre est plus récente."
       },
       {
-        "terme": "Radioactivité",
-        "definition": "Désintégration spontanée de noyaux atomiques instables en d'autres noyaux stables avec émission de rayonnements."
+        "tag": "Recoupement",
+        "front": "Comment dater une faille ou un filon par rapport aux couches traversées ?",
+        "back": "La faille ou le filon est toujours plus récent que toutes les couches qu’il recoupe, et plus ancien que la couche qui le recouvre."
       },
       {
-        "terme": "Demi-vie",
-        "definition": "Temps nécessaire pour que la moitié des noyaux d'un isotope radioactif initial se désintègre."
+        "tag": "Fossiles",
+        "front": "Différence entre fossile stratigraphique et fossile de faciès ?",
+        "back": "Le fossile stratigraphique date la couche (courte durée, vaste répartition) ; le fossile de faciès indique le milieu de dépôt."
+      },
+      {
+        "tag": "Ères",
+        "front": "Citez les 4 grandes divisions de l’histoire de la Terre dans l’ordre.",
+        "back": "Précambrien → Paléozoïque (Primaire) → Mésozoïque (Secondaire) → Cénozoïque (Tertiaire et Quaternaire)."
+      },
+      {
+        "tag": "Absolue",
+        "front": "Qu’est-ce que la période (demi-vie) d’un élément radioactif ?",
+        "back": "Le temps nécessaire pour que la moitié des noyaux radioactifs initialement présents se désintègre."
+      },
+      {
+        "tag": "Carbone 14",
+        "front": "Pour quel type d’échantillons utilise-t-on le Carbone 14 ?",
+        "back": "Pour les restes organiques (os, bois, coquillages) âgés de moins de 50 000 ans (période T = 5 730 ans)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 6 : Thème VI — La chronologie",
-    "resume_court": "Ce chapitre aborde les méthodes de datation en géologie, distinguant la chronologie relative (principes de superposition, continuité, recoupement et fossiles stratigraphiques) de la datation absolue basée sur la radiochronologie."
+    }
   },
   {
     "id": "4eme-physique-chimie-01-introduction-aux-sciences-physiques",
