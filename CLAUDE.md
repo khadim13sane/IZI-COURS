@@ -13,13 +13,17 @@ Site statique à servir depuis la racine (les ES modules interdisent `file://`) 
 python3 -m http.server 8080        # alternative (port utilisé par le propriétaire)
 ```
 
-Les fonctions `api/*.js` (chat IA, paiement Wave/Orange Money) sont des fonctions serverless Vercel : elles ne tournent pas avec `http.server`. Variables lues : `GEMINI_API_KEY`, `GEMINI_MODEL`, `OPENAI_*`, `SUPABASE_*`, `WAVE_*`, `ORANGE_MONEY_*`, `APP_BASE_URL`. Les `.env*` sont ignorés par git ; le schéma Supabase est dans `supabase/schema.sql`.
+Les fonctions `api/*.js` (chat IA, paiement Wave/Orange Money) sont des fonctions serverless Vercel : elles ne tournent pas avec `http.server`. Variables lues : `GEMINI_API_KEY`, `GEMINI_MODEL`, `OPENAI_*`, `SUPABASE_*`, `MONEROO_SECRET_KEY`, `MONEROO_WEBHOOK_SECRET`, `WAVE_*`, `ORANGE_MONEY_*`, `APP_BASE_URL`. Les `.env*` sont ignorés par git ; le schéma Supabase est dans `supabase/schema.sql`.
 
 ## Architecture
 
 - `index.html` charge `src/app.js`, qui contient le **routeur par hash** (`parseHash`) et branche chaque vue de `src/views/` (paires `renderXxxView` / `bindXxxView`). Les composants UI sont dans `src/components/`, l'état (favoris, hors-ligne, progression) dans `src/state/store.js`, Supabase et l'accès « Pass » dans `src/lib/`.
 - CSS : `styles/` (tokens → base → layout → components) plus `src/styles/`. Les formules LaTeX (`$...$`, `$$...$$`) passent par `src/utils/mathFormat.js`.
 - `sw.js` : service worker avec `CACHE_NAME` (`daraji-cache-vNNN`) et une liste `ASSETS` précachée. **Incrémenter `CACHE_NAME` après toute modification d'un fichier servi**, sinon les clients gardent l'ancienne version. Ajouter les nouveaux fichiers à `ASSETS`.
+
+### Paiement et accès Pass
+
+Les cours, fiches mémo et un quiz par chapitre sont gratuits. Le **Pass Daraji** (`hasActivePass()` dans `src/lib/passAccess.js`) verrouille l'Assistant IA, les corrigés de TD et les corrigés d'annales ; le refus ouvre `passPaywallModal.js`. Le paiement passe par **Moneroo** (page hébergée : Wave, Orange Money, carte) : `api/payment-checkout.js` crée une ligne `subscriptions` en `pending` puis renvoie le `checkoutUrl` ; `api/payment-webhook.js` (URL à déclarer chez Moneroo : `/api/payment-webhook?provider=moneroo`) vérifie la signature sur le corps brut, re-interroge l'API Moneroo (statut, montant, devise) puis passe la ligne en `active`. Seul le webhook active un Pass, jamais le retour navigateur. Wave et Orange Money directs restent supportés. Référence détaillée : dossier `izisaas mobile money skills/`.
 
 ### Pipeline de données des leçons (à lire avant de toucher au contenu)
 

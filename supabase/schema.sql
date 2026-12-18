@@ -153,7 +153,7 @@ create policy "td_progress_delete_own"
 create table if not exists public.subscriptions (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,
-  provider text not null check (provider in ('wave', 'orange_money')),
+  provider text not null check (provider in ('moneroo', 'wave', 'orange_money')),
   plan text not null check (plan in ('monthly', 'quarterly', 'annual')),
   amount_fcfa integer not null check (amount_fcfa > 0),
   status text not null default 'pending' check (status in ('pending', 'active', 'expired', 'failed')),
@@ -163,6 +163,11 @@ create table if not exists public.subscriptions (
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
+
+-- Migration pour une base existante (contrainte créée avant l'ajout de Moneroo) :
+alter table public.subscriptions drop constraint if exists subscriptions_provider_check;
+alter table public.subscriptions
+  add constraint subscriptions_provider_check check (provider in ('moneroo', 'wave', 'orange_money'));
 
 create index if not exists idx_subscriptions_user_status on public.subscriptions(user_id, status);
 

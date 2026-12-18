@@ -11,7 +11,9 @@ export default function handler(req, res) {
   const supabaseUrl = process.env.SUPABASE_URL || '';
   const supabaseAnonKey = process.env.SUPABASE_ANON_KEY || '';
   const aiEnabled = Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY);
-  const paymentsEnabled = Boolean(process.env.WAVE_API_KEY || process.env.ORANGE_MONEY_CLIENT_ID);
+  const paymentsEnabled = Boolean(
+    process.env.MONEROO_SECRET_KEY || process.env.WAVE_API_KEY || process.env.ORANGE_MONEY_CLIENT_ID
+  );
 
   res.setHeader('Cache-Control', 'no-store');
   return res.status(200).json({

@@ -21,7 +21,7 @@ function renderPaywallInner() {
             Débloque ${escapeHtml(paywallFeature)}
           </h2>
           <p class="muted" style="margin:0;font-size:0.94rem;line-height:1.55;">
-            Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> par Wave ou Orange Money, sans renouvellement automatique) pour débloquer l’Assistant IA et tous les corrigés de TD.
+            Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> via Moneroo (Wave, Orange Money ou carte), sans renouvellement automatique) pour débloquer l’Assistant IA et tous les corrigés de TD.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ function renderPaywallInner() {
 
         <div class="stack-sm">
           <a href="#/tarifs" id="pass-paywall-cta" class="btn btn-primary" style="justify-content:center;">
-            Activer mon Pass Daraji (Wave / Orange Money) →
+            Activer mon Pass Daraji avec Moneroo →
           </a>
           <button type="button" id="pass-paywall-later" class="btn btn-outline btn-sm" style="justify-content:center;">
             Continuer en accès gratuit (cours &amp; fiches mémo)

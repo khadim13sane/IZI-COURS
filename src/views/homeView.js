@@ -356,7 +356,7 @@ export function renderHomeView(store) {
             <span class="badge badge-coral">Sans renouvellement automatique</span>
           </div>
           <h2>Tarifs simples en FCFA</h2>
-          <p class="muted">Commence gratuitement, ou active le Pass Daraji par Wave ou Orange Money uniquement quand tu en as besoin.</p>
+          <p class="muted">Commence gratuitement, ou active le Pass Daraji par Moneroo (Wave, Orange Money ou carte) uniquement quand tu en as besoin.</p>
         </div>
 
         <div class="grid grid-2 pricing-grid">
@@ -427,8 +427,7 @@ export function renderHomeView(store) {
                 <span class="muted" style="font-size:0.8rem;">Paiement mobile sécurisé</span>
               </div>
               <div class="cluster">
-                <button type="button" class="btn btn-primary btn-sm pass-pay-btn" data-provider="Wave">Activer via Wave</button>
-                <button type="button" class="btn btn-coral btn-sm pass-pay-btn" data-provider="Orange Money">Activer via Orange Money</button>
+                <button type="button" class="btn btn-primary btn-sm pass-pay-btn" data-provider="Moneroo">Activer mon Pass (Wave, Orange Money, carte)</button>
               </div>
               <div id="pass-payment-feedback" class="callout callout-astuce" hidden style="margin-block:0.25rem 0;"></div>
             </div>
@@ -537,7 +536,7 @@ export function bindHomeEvents(container) {
     });
   });
 
-  // Sélecteur de durée Pass Daraji + demande de paiement Wave / Orange Money (mode aperçu)
+  // Sélecteur de durée Pass Daraji + demande de paiement Moneroo (mode aperçu sans clé marchande)
   const priceEl = container.querySelector('#pass-price-display');
   const periodEl = container.querySelector('#pass-period-display');
   const payFeedback = container.querySelector('#pass-payment-feedback');
@@ -565,12 +564,16 @@ export function bindHomeEvents(container) {
         openAuthModal({
           requiredForPass: true,
           title: `Connecte-toi pour activer le Pass Daraji (${providerLabel})`,
-          subtitle: 'La connexion est nécessaire pour lier ton paiement Wave / Orange Money à ton compte et retrouver ton Pass sur tous tes appareils.',
+          subtitle: 'La connexion est nécessaire pour lier ton paiement à ton compte et retrouver ton Pass sur tous tes appareils.',
           onSuccess: () => btn.click()
         });
         return;
       }
-      const providerKey = providerLabel.toLowerCase().includes('orange') ? 'orange_money' : 'wave';
+      const providerKey = providerLabel.toLowerCase().includes('orange')
+        ? 'orange_money'
+        : providerLabel.toLowerCase().includes('wave')
+        ? 'wave'
+        : 'moneroo';
       const planKey = selectedPrice.includes('15')
         ? 'annual'
         : selectedPrice.includes('5')

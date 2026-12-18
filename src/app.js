@@ -44,6 +44,8 @@ import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import {
   initSupabase,
+  refreshActiveSubscription,
+  isCloudPassActive,
   syncLocalToSupabase,
   scheduleCloudSync,
   fetchCloudFeaturedItems,
@@ -407,7 +409,40 @@ window.addEventListener('keydown', (e) => {
     navigate('#/admin');
   }
 });
+/**
+ * Retour de la page de paiement Moneroo (/?paiement=moneroo&paymentStatus=…).
+ * Nettoie l'URL et renvoie le statut annoncé, ou null si ce n'est pas un retour de paiement.
+ * Ce statut n'est qu'indicatif : seul le webhook serveur active réellement le Pass.
+ */
+function consumePaymentReturn() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('paiement') !== 'moneroo') return null;
+  const status = String(params.get('paymentStatus') || 'pending').toLowerCase();
+  window.history.replaceState(null, '', '/#/compte');
+  return status;
+}
+
+/** Attend l'activation du Pass par le webhook (quelques secondes) puis rafraîchit l'interface. */
+async function confirmPassAfterPayment(returnStatus) {
+  if (['failed', 'cancelled', 'canceled'].includes(returnStatus)) {
+    showToast('Paiement annulé ou échoué : aucun montant n’a été débité.');
+    return;
+  }
+  showToast('Paiement reçu, activation de ton Pass en cours…');
+  for (let attempt = 0; attempt < 8; attempt += 1) {
+    await refreshActiveSubscription().catch(() => null);
+    if (isCloudPassActive()) {
+      showToast('Pass Daraji activé. Merci !');
+      renderApp();
+      return;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 3000));
+  }
+  showToast('Ton paiement est en cours de validation. Ton Pass s’activera automatiquement sous quelques minutes.');
+}
+
 function bootApp() {
+  const paymentReturnStatus = consumePaymentReturn();
   if (window.location.pathname === '/admin' && !window.location.hash) {
     window.history.replaceState(null, '', '/#/admin');
   }
@@ -441,6 +476,10 @@ function bootApp() {
       if ((syncRes?.pulledProfile || (cloudFeatured && cloudFeatured.length)) && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
         renderApp();
       }
+      return client;
+    })
+    .then((client) => {
+      if (client && paymentReturnStatus) return confirmPassAfterPayment(paymentReturnStatus);
       return client;
     })
     .catch(() => null);
