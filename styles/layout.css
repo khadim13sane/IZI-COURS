@@ -297,9 +297,14 @@
 
   .header-search {
     order: 0;
-    flex: 1 1 170px;
-    min-width: 140px;
-    max-width: 280px;
+    flex: 1 1 220px;
+    min-width: 190px; /* le placeholder « Rechercher... » ne doit jamais être tronqué */
+    max-width: 300px;
+  }
+
+  .header-search-input {
+    padding-right: 2.9rem;
+    text-overflow: ellipsis;
   }
 
   .header-nav-links {

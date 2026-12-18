@@ -7,7 +7,6 @@ import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { getAccessToken, getCurrentUser, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
 import { openAuthModal } from '../components/authModal.js';
-import { renderWaveBadgeSvg, renderOrangeMoneyBadgeSvg } from '../components/landing/ui.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -348,88 +347,80 @@ export function renderHomeView(store) {
       </div>
     </section>
 
-    <section class="section" id="bloc-tarifs" tabindex="-1">
+    <section class="section pr-section" id="bloc-tarifs" tabindex="-1" aria-labelledby="pr-title">
       <div class="container">
-        <div class="section-header">
-          <div class="cluster">
-            <span class="badge badge-violet">Offres adaptées au Sénégal</span>
-            <span class="badge badge-coral">Sans renouvellement automatique</span>
+        <header class="pr-hero">
+          <div class="pr-trust" role="group" aria-label="Paiement sécurisé avec Wave et Orange Money">
+            <span class="pr-trust-label">Paiement sécurisé avec</span>
+            <span class="pr-trust-badge pr-trust-badge--wave"><span class="pr-dot" aria-hidden="true"></span>Wave</span>
+            <span class="pr-trust-badge pr-trust-badge--orange"><span class="pr-dot" aria-hidden="true"></span>Orange Money</span>
           </div>
-          <h2>Tarifs simples en FCFA</h2>
-          <p class="muted">Commence gratuitement, ou active le Pass Daraji par Moneroo (Wave, Orange Money ou carte) uniquement quand tu en as besoin.</p>
-        </div>
+          <h2 class="pr-title" id="pr-title">Débloque tout <span class="pr-title-accent">DaradjiSN</span></h2>
+          <p class="pr-subtitle">Commence gratuitement, ou active le Pass Daradji sans engagement ni renouvellement automatique.</p>
+        </header>
 
-        <div class="grid grid-2 pricing-grid">
-          <article class="card pricing-card">
-            <div class="pricing-card-header">
-              <div class="stack-sm">
-                <span class="badge badge-indigo" style="align-self:flex-start;">Découverte</span>
-                <h3>Gratuit</h3>
-                <p class="muted">Pour découvrir Daraji et réviser l’essentiel.</p>
-              </div>
-              <div class="pricing-price-box">
-                <span class="pricing-amount">0 FCFA</span>
-                <span class="muted" style="font-size:0.82rem;">Accès libre</span>
-              </div>
+        <div class="pr-grid">
+          <article class="pr-card">
+            <span class="pr-badge pr-badge--free">Découverte</span>
+            <div class="pr-head">
+              <h3 class="pr-plan-name">Gratuit</h3>
+              <p class="pr-plan-desc">Pour découvrir DaradjiSN et réviser l’essentiel.</p>
             </div>
-
-            <ul class="pricing-features">
-              <li>Accès aux cours essentiels (6ème à Terminale)</li>
-              <li>Fiches mémo et lexique de chapitre</li>
+            <div class="pr-price">
+              <span class="pr-amount">0 FCFA</span>
+              <span class="pr-period">Accès libre</span>
+            </div>
+            <div class="pr-slot" aria-hidden="true"></div>
+            <ul class="pr-features">
+              <li>Cours essentiels (6ème à Terminale)</li>
+              <li>Fiches mémo et lexique</li>
               <li>1 quiz rapide (5 questions) par chapitre</li>
-              <li>Mode hors-ligne limité (fiches sélectionnées)</li>
+              <li>Mode hors ligne limité</li>
             </ul>
-
-            <a href="#choisis-ta-classe" class="btn btn-outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
+            <div class="pr-actions">
+              <a href="#choisis-ta-classe" class="pr-btn pr-btn--outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
+            </div>
           </article>
 
-          <article class="card pricing-card pricing-card-featured">
-            <div class="pricing-card-header">
-              <div class="stack-sm">
-                <div class="cluster">
-                  <span class="badge badge-coral" style="align-self:flex-start;">Recommandé · BFEM &amp; Bac</span>
-                  ${
-                    isAdminBypassActive()
-                      ? '<span class="badge badge-success">Actif (Mode Admin)</span>'
-                      : isCloudPassActive()
-                        ? '<span class="badge badge-success">Pass Daraji actif</span>'
-                        : ''
-                  }
-                </div>
-                <h3>Pass Daraji</h3>
-                <p class="muted">Tout débloquer sans engagement ni renouvellement automatique.</p>
-              </div>
-              <div class="pricing-price-box">
-                <span class="pricing-amount" id="pass-price-display">2 000 FCFA</span>
-                <span class="muted" style="font-size:0.82rem;" id="pass-period-display">par mois · sans renouvellement auto</span>
-              </div>
+          <article class="pr-card pr-card--featured">
+            <div class="pr-badge-row">
+              <span class="pr-badge pr-badge--pass">Recommandé · BFEM &amp; BAC</span>
+              ${
+                isAdminBypassActive()
+                  ? '<span class="pr-badge pr-badge--ok">Actif (Mode Admin)</span>'
+                  : isCloudPassActive()
+                    ? '<span class="pr-badge pr-badge--ok">Pass Daradji actif</span>'
+                    : ''
+              }
             </div>
-
-            <div class="cluster" role="group" aria-label="Choisir la durée du Pass Daraji">
-              <button type="button" class="tab-btn is-active pass-duration-btn" data-price="2 000 FCFA" data-period="par mois · sans renouvellement auto" aria-pressed="true">2 000 F / mois</button>
-              <button type="button" class="tab-btn pass-duration-btn" data-price="5 000 FCFA" data-period="par trimestre · sans renouvellement auto" aria-pressed="false">5 000 F / trimestre</button>
-              <button type="button" class="tab-btn pass-duration-btn" data-price="15 000 FCFA" data-period="par an · sans renouvellement auto" aria-pressed="false">15 000 F / an</button>
+            <div class="pr-head">
+              <h3 class="pr-plan-name">Pass Daradji</h3>
+              <p class="pr-plan-desc">Tout débloquer, sans engagement ni renouvellement automatique.</p>
             </div>
-
-            <ul class="pricing-features">
+            <div class="pr-price">
+              <span class="pr-amount" id="pass-price-display">2 000 FCFA</span>
+              <span class="pr-period" id="pass-period-display">par mois · sans renouvellement auto</span>
+            </div>
+            <div class="pr-slot" role="group" aria-label="Choisir la durée du Pass Daradji">
+              <button type="button" class="pr-chip is-active pass-duration-btn" data-plan="monthly" data-price="2 000 FCFA" data-period="par mois · sans renouvellement auto" aria-pressed="true">2 000 F / mois</button>
+              <button type="button" class="pr-chip pass-duration-btn" data-plan="quarterly" data-price="5 000 FCFA" data-period="par trimestre · sans renouvellement auto" aria-pressed="false">5 000 F / trimestre</button>
+              <button type="button" class="pr-chip pass-duration-btn" data-plan="annual" data-price="15 000 FCFA" data-period="par an · sans renouvellement auto" aria-pressed="false">15 000 F / an</button>
+            </div>
+            <ul class="pr-features">
               <li><strong>Navigation 100 % sans publicité (Zéro pub)</strong></li>
               <li>Tous les exercices et TD corrigés pas à pas</li>
               <li>Quiz complets illimités (15 questions + suivi)</li>
-              <li>Toutes les annales BFEM &amp; Bac (2020–2025)</li>
-              <li>Assistant d’étude Daradji illimité</li>
-              <li>Téléchargement hors-ligne illimité</li>
+              <li>Toutes les annales BFEM &amp; BAC (2020–2025)</li>
+              <li>Assistant Daradji illimité</li>
+              <li>Téléchargement hors ligne illimité</li>
             </ul>
-
-            <div class="stack-sm">
-              <div class="payment-badges">
-                ${renderWaveBadgeSvg()}
-                ${renderOrangeMoneyBadgeSvg()}
-                <span class="muted" style="font-size:0.8rem;">Paiement mobile sécurisé</span>
+            <div class="pr-actions">
+              <div class="pr-pay-row">
+                <button type="button" class="pr-btn pr-btn--wave pass-pay-btn" data-provider="Moneroo">Payer avec Wave</button>
+                <button type="button" class="pr-btn pr-btn--orange pass-pay-btn" data-provider="Moneroo">Orange Money</button>
               </div>
-              <div class="cluster">
-                <button type="button" class="btn btn-primary btn-sm pass-pay-btn" data-provider="Moneroo">Activer mon Pass (Wave, Orange Money, carte)</button>
-              </div>
-              <div id="pass-payment-feedback" class="callout callout-astuce" hidden style="margin-block:0.25rem 0;"></div>
+              <p class="pr-reassure">Activation immédiate · Sans abonnement automatique</p>
+              <div id="pass-payment-feedback" class="callout callout-astuce" hidden></div>
             </div>
           </article>
         </div>
@@ -542,11 +533,13 @@ export function bindHomeEvents(container) {
   const payFeedback = container.querySelector('#pass-payment-feedback');
   let selectedPrice = '2 000 FCFA';
   let selectedPeriod = 'par mois · sans renouvellement auto';
+  let selectedPlan = 'monthly';
 
   container.querySelectorAll('.pass-duration-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       selectedPrice = btn.dataset.price || '2 000 FCFA';
       selectedPeriod = btn.dataset.period || '';
+      selectedPlan = btn.dataset.plan || 'monthly';
       if (priceEl) priceEl.textContent = selectedPrice;
       if (periodEl) periodEl.textContent = selectedPeriod;
       container.querySelectorAll('.pass-duration-btn').forEach((b) => {
@@ -559,11 +552,11 @@ export function bindHomeEvents(container) {
 
   container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
-      const providerLabel = btn.dataset.provider || 'Wave';
+      const providerLabel = btn.dataset.provider || 'Moneroo';
       if (!getCurrentUser()) {
         openAuthModal({
           requiredForPass: true,
-          title: `Connecte-toi pour activer le Pass Daraji (${providerLabel})`,
+          title: 'Connecte-toi pour activer le Pass Daradji',
           subtitle: 'La connexion est nécessaire pour lier ton paiement à ton compte et retrouver ton Pass sur tous tes appareils.',
           onSuccess: () => btn.click()
         });
@@ -574,15 +567,11 @@ export function bindHomeEvents(container) {
         : providerLabel.toLowerCase().includes('wave')
         ? 'wave'
         : 'moneroo';
-      const planKey = selectedPrice.includes('15')
-        ? 'annual'
-        : selectedPrice.includes('5')
-        ? 'quarterly'
-        : 'monthly';
+      const planKey = selectedPlan;
 
       if (payFeedback) {
         payFeedback.hidden = false;
-        payFeedback.textContent = `Préparation de la demande ${providerLabel} (${selectedPrice})...`;
+        payFeedback.textContent = `Préparation de ton paiement sécurisé (${selectedPrice})...`;
       }
 
       if (typeof fetch === 'function' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
@@ -612,7 +601,7 @@ export function bindHomeEvents(container) {
       }
 
       if (payFeedback) {
-        payFeedback.innerHTML = `<strong>Demande ${escapeHtml(providerLabel)} (${escapeHtml(selectedPrice)})</strong> : En mode aperçu, aucune transaction réelle n’est débitée. Lors de l’activation marchande, tu recevras un lien de paiement ${escapeHtml(providerLabel)} unique (sans renouvellement automatique).`;
+        payFeedback.innerHTML = `<strong>Pass Daradji (${escapeHtml(selectedPrice)})</strong> : en mode aperçu, aucune transaction réelle n’est débitée. À l’activation du paiement, tu choisiras Wave, Orange Money ou carte sur une page sécurisée (sans renouvellement automatique).`;
       }
     });
   });
