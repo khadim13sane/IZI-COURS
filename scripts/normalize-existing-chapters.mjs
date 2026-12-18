@@ -20,7 +20,7 @@ let changed = 0;
 for (const f of files) {
   const raw = await fs.readFile(path.join(dir, f), 'utf-8');
   const before = JSON.parse(raw);
-  const after = normalizeChapterFormatting(before);
+  const after = normalizeChapterFormatting(before, { matiere: arg('--matiere') });
   const out = JSON.stringify(after, null, 2);
   if (out === JSON.stringify(before, null, 2)) continue;
   changed += 1;
@@ -28,7 +28,7 @@ for (const f of files) {
   (function walk(a, b) {
     if (typeof a === 'string' && typeof b === 'string') {
       if (a === b) return;
-      for (const m of a.matchAll(/\b[A-ZÉÈÀÂÊÎÔÛ]{4,}\b/g)) {
+      for (const m of a.matchAll(/(?<![\p{L}\p{M}\p{N}_])\p{Lu}{4,}(?![\p{L}\p{M}\p{N}_])/gu)) {
         if (b.includes(`**${m[0].toLowerCase()}**`)) words.set(m[0], (words.get(m[0]) || 0) + 1);
       }
     } else if (a && typeof a === 'object') {

@@ -398,32 +398,55 @@ EXIGENCES DE PROFONDEUR OBLIGATOIRES (STANDARD COMPLET DARADJISN) :
    - Tableaux comparatifs à 3 ou 4 colonnes quand on compare des familles ou des notions.`;
 }
 
-const KEEP_UPPERCASE = new Set(['BFEM', 'BAC', 'FCFA', 'UEMOA', 'CEDEAO', 'SAR', 'GTA', 'ADN', 'ARN', 'QCM', 'NASA', 'LED', 'TGV', 'PIB', 'IDH', 'OMS', 'ONU', 'UNESCO', 'AOF', 'MEN', 'DEXCO', 'SVT', 'PVC', 'ATP', 'SENELEC', 'SONES', 'ASER', 'UCAD', 'TNT']);
+const KEEP_UPPERCASE = new Set([
+  // Examens / éducation
+  'BFEM', 'BAC', 'QCM', 'MEN', 'UCAD', 'ENSAE', 'DEXCO', 'CFPT', 'CNTS', 'CNLS', 'CNTP', 'SOCAS',
+  // Sénégal / Afrique
+  'FCFA', 'UEMOA', 'CEDEAO', 'SENELEC', 'SONES', 'ASER', 'ASUFOR', 'AIBD', 'ANSD', 'BCEAO', 'OMVS', 'IPRES', 'SAED', 'AEUMC', 'OEACP', 'PAIGC', 'FRELIMO', 'FNLA', 'GPRA', 'FEANF', 'SCOA', 'CFAO', 'SFIO', 'AOF', 'CEMAC', 'COMESA', 'AFCON', 'FILDAK',
+  // International
+  'URSS', 'OTAN', 'ONU', 'OMS', 'UNESCO', 'UNICEF', 'PNUD', 'CNUCED', 'ECOSOC', 'OCDE', 'OPEP', 'GIEC', 'BRICS', 'GAFAM', 'BATX', 'GATT', 'ALENA', 'ACEUM', 'ASEAN', 'ANASE', 'APEC', 'AUKUS', 'ANZUS', 'CECA', 'CAEM', 'OECE', 'NOEI', 'NSDAP', 'SALT', 'DUDH', 'JICA', 'USAID', 'AGOA', 'AIIB', 'CPLP', 'CJUE', 'CICAD', 'BIRD', 'NASA', 'CRUA',
+  // Sciences / divers
+  'SAR', 'GTA', 'ADN', 'ARN', 'ATP', 'LED', 'TGV', 'PIB', 'IDH', 'SVT', 'PVC', 'TNT', 'HTML'
+]);
 
-/** Adoucit les mots criards en TOUT MAJUSCULES (hors LaTeX et sigles connus) en gras Markdown. */
+/** Titres et libellés structurels : jamais retouchés (les majuscules y sont voulues). */
+const TITLE_KEYS = new Set(['titre', 'title', 'titre_chapitre', 'titre_section', 'label', 'intitule', 'numero', 'type_exercice']);
+
+/** Matières dont les majuscules sont pédagogiques (mots anglais mis en évidence). */
+const SKIP_CAPS_SUBJECTS = new Set(['anglais']);
+
+// Frontières Unicode (et non \b) : un mot accentué n'est jamais coupé (« DÉTAILLÉ », « ÉCONOMIE »).
+const SHOUTING_WORD = /(?<![\p{L}\p{M}\p{N}_])\p{Lu}{4,}(?![\p{L}\p{M}\p{N}_])/gu;
+
+/** Adoucit les mots criards en TOUT MAJUSCULES (hors LaTeX, sigles protégés) en gras Markdown. */
 function softenShoutingCaps(text) {
   return String(text)
     .split(/(\$\$[\s\S]*?\$\$|\$[^$]*\$)/g)
     .map((part, i) =>
       i % 2 === 1
         ? part
-        : part.replace(/\b[A-ZÉÈÀÂÊÎÔÛ]{4,}\b/g, (w) => (KEEP_UPPERCASE.has(w) ? w : `**${w.toLowerCase()}**`))
+        : part.replace(SHOUTING_WORD, (w) => (KEEP_UPPERCASE.has(w) ? w : `**${w.toLowerCase()}**`))
     )
     .join('');
 }
 
-/** Normalise le formatage éditorial d'un chapitre généré (récursif sur toutes les chaînes). */
-export function normalizeChapterFormatting(node) {
+/**
+ * Normalise le formatage éditorial d'un chapitre généré (récursif sur toutes les chaînes).
+ * @param {*} node
+ * @param {{matiere?: string}} [opts] matière (slug) du chapitre ; « anglais » désactive l'adoucissement des majuscules.
+ */
+export function normalizeChapterFormatting(node, opts = {}, key = '') {
   if (typeof node === 'string') {
-    return softenShoutingCaps(node)
+    const skipCaps = TITLE_KEYS.has(key) || SKIP_CAPS_SUBJECTS.has(String(opts.matiere || '').toLowerCase());
+    return (skipCaps ? node : softenShoutingCaps(node))
       .replace(/(\$\$[\s\S]*?\$\$)\s*\.(?=\s|$)/g, '$1')
       .replace(/\*\*\*\*/g, '**');
   }
-  if (Array.isArray(node)) return node.map(normalizeChapterFormatting);
+  if (Array.isArray(node)) return node.map((v) => normalizeChapterFormatting(v, opts, key));
   if (node && typeof node === 'object') {
     const out = {};
     for (const [k, v] of Object.entries(node)) {
-      out[k] = ['id', 'type', 'niveau', 'serie', 'matiere'].includes(k) ? v : normalizeChapterFormatting(v);
+      out[k] = ['id', 'type', 'niveau', 'serie', 'matiere'].includes(k) ? v : normalizeChapterFormatting(v, opts, k);
     }
     return out;
   }
@@ -539,7 +562,7 @@ async function main() {
       chapter.titre_chapitre = lesson.title;
       chapter.metadata_future = { wolof_pret: false };
 
-      await fs.writeFile(outFile, JSON.stringify(normalizeChapterFormatting(chapter), null, 2), 'utf-8');
+      await fs.writeFile(outFile, JSON.stringify(normalizeChapterFormatting(chapter, { matiere }), null, 2), 'utf-8');
       generated += 1;
       const subCount = (chapter.sections || []).reduce((a, s) => a + (s.sous_sections?.length || 0), 0);
       console.log(
