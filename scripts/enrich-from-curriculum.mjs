@@ -486,6 +486,7 @@ async function main() {
   const { INITIAL_LESSONS } = await import('../src/data/lessons.js');
   const candidates = INITIAL_LESSONS.filter(
     (l) =>
+      l.isDemo !== true && // jamais de quota API sur les leçons de démonstration
       (!l.categoryId || l.categoryId === 'cours') &&
       slugify(l.classId) === niveau &&
       slugify(l.subjectId) === matiere &&

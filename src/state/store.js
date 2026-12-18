@@ -25,8 +25,8 @@ function createDefaultState() {
       onboardingDone: false
     },
     completedLessons: [],
-    favorites: ['3eme-maths-thales'],
-    offlineIds: ['3eme-maths-thales', '3eme-maths-annale-bfem'],
+    favorites: ['3eme-maths-07-thales'],
+    offlineIds: ['3eme-maths-07-thales', '3eme-maths-annale-bfem'],
     quizScores: {},
     mockExams: [],
     teacherAssignments: [],
