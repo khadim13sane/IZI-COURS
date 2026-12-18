@@ -9,7 +9,7 @@ import { bindSvtDiagrams } from '../components/svtDiagram.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
-import { formatMathInline, formatExerciseContent, formatFormulaBox } from '../utils/mathFormat.js';
+import { formatMathInline, formatExerciseContent, formatFormulaBox, formatRichText, formatBulletList } from '../utils/mathFormat.js';
 
 const DEFAULT_EXERCISES_PER_PAGE = 10;
 const exerciseUiStateByLesson = new Map();
@@ -187,7 +187,26 @@ function renderRegleOrDefinitionBox(value, label = 'RÈGLE') {
   return renderPedagogicalBox({
     type: 'regle',
     label,
-    bodyHtml: `<div class="stack-sm">${items.map((item) => `<p style="margin:0;">${formatMathInline(item)}</p>`).join('')}</div>`
+    bodyHtml: `<div class="stack-sm">${items.map((item) => formatRichText(item)).join('')}</div>`
+  });
+}
+
+function renderSectionTitle(title) {
+  const t = String(title || '').trim();
+  const m = t.match(/^((?:[IVX]+|\d+))\.\s+(.*)$/);
+  if (!m) return escapeHtml(t);
+  return `<span class="lesson-section-num">${escapeHtml(m[1])}.</span> <span class="lesson-section-title-text">${escapeHtml(m[2])}</span>`;
+}
+
+function renderEquationsBox(eq) {
+  if (!eq) return '';
+  const items = Array.isArray(eq) ? eq : Array.isArray(eq.items) ? eq.items : [];
+  if (!items.length) return '';
+  return renderPedagogicalBox({
+    type: 'equations',
+    label: (eq.label || 'ÉQUATIONS').toUpperCase(),
+    title: eq.titre || eq.title || '',
+    bodyHtml: formatBulletList(items, 'ul')
   });
 }
 
@@ -223,7 +242,7 @@ function renderExempleResolu(ex) {
   const verificationText = ex.verification || ex.conclusion || '';
   const bodyHtml = `
     <div class="stack-sm">
-      ${ex.enonce ? `<p class="textbook-example-enonce"><strong>Énoncé :</strong> ${formatMathInline(ex.enonce)}</p>` : ''}
+      ${ex.enonce ? `<div class="textbook-example-enonce"><strong>Énoncé :</strong> ${formatRichText(ex.enonce)}</div>` : ''}
       ${
         steps.length
           ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>`
@@ -266,8 +285,16 @@ function renderMethodeBox(methode) {
   }
   const title = methode.titre || methode.title || '';
   const steps = Array.isArray(methode.etapes) ? methode.etapes : Array.isArray(methode.steps) ? methode.steps : [];
+  const blocsHtml = Array.isArray(methode.blocs)
+    ? methode.blocs
+        .map(
+          (b) => `<div class="methode-bloc"><p class="methode-bloc-title"><strong>${formatMathInline(b.titre || '')}</strong></p>${formatBulletList(b.etapes || [], 'ol')}</div>`
+        )
+        .join('')
+    : '';
   const bodyHtml = `
     <div class="stack-sm">
+      ${blocsHtml}
       ${methode.texte ? `<p style="margin:0;">${formatMathInline(methode.texte)}</p>` : ''}
       ${steps.length ? `<ol class="textbook-steps-list">${steps.map((st) => `<li>${formatMathInline(st)}</li>`).join('')}</ol>` : ''}
     </div>
@@ -313,7 +340,7 @@ function renderRemarqueBox(rem) {
   return renderPedagogicalBox({
     type: 'regle',
     label: 'REMARQUE',
-    bodyHtml: `<div class="stack-sm">${items.map((r) => `<p style="margin:0;">${formatMathInline(r)}</p>`).join('')}</div>`
+    bodyHtml: `<div class="stack-sm">${items.map((r) => formatRichText(r)).join('')}</div>`
   });
 }
 
@@ -325,7 +352,7 @@ function renderErreursFrequentes(erreurs) {
     type: 'attention',
     label: 'ATTENTION · PIÈGE',
     title: 'Erreurs fréquentes à éviter',
-    bodyHtml: `<div class="stack-sm">${items.map((it) => `<p style="margin:0;">${formatMathInline(it)}</p>`).join('')}</div>`
+    bodyHtml: `<div class="stack-sm">${items.map((it) => formatRichText(it)).join('')}</div>`
   });
 }
 
@@ -485,7 +512,7 @@ function renderSubsectionsHtml(sec) {
               ${
                 paragraphs.length
                   ? `<div class="stack-sm lesson-subsection-content">
-                      ${paragraphs.map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
+                      ${paragraphs.map((p) => formatRichText(p)).join('')}
                     </div>`
                   : ''
               }
@@ -495,6 +522,7 @@ function renderSubsectionsHtml(sec) {
               ${renderSubsectionFormula(sub.formules ?? sub.formula)}
               ${renderDemonstrationBox(sub.demonstration)}
               ${renderSubsectionTable(sub.tableau ?? sub.table)}
+              ${renderEquationsBox(sub.equations)}
               ${renderExempleResolu(sub.exempleResolu)}
               ${(Array.isArray(sub.exemplesResolus) ? sub.exemplesResolus : []).map((ex) => renderExempleResolu(ex)).join('')}
               ${renderMethodeBox(sub.methode)}
@@ -725,7 +753,7 @@ export function renderLessonView(store, lessonId) {
               .map(
                 (sec, secIdx) => `
               <section class="lesson-section" id="${escapeHtml(sec.id || `sec-${secIdx + 1}`)}">
-                <h2>${escapeHtml(sec.title)}</h2>
+                <h2 class="lesson-section-title">${renderSectionTitle(sec.title)}</h2>
                 ${
                   sec.video?.url
                     ? `<div class="section-video-wrap">
@@ -750,7 +778,7 @@ export function renderLessonView(store, lessonId) {
                     : ''
                 }
                 <div class="stack-sm" style="margin-top:0.75rem;">
-                  ${(sec.paragraphs || sec.body || []).map((p) => `<p>${formatMathInline(p)}</p>`).join('')}
+                  ${(sec.paragraphs || sec.body || []).map((p) => formatRichText(p)).join('')}
                 </div>
                 ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}

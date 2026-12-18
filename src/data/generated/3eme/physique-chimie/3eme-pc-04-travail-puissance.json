@@ -100,7 +100,7 @@
         {
           "type": "ATTENTION",
           "titre": "Ne pas confondre la longueur $L$ de la pente et la hauteur $h$",
-          "contenu": "Dans la formule $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$, $h$ est TOUJOURS la hauteur verticale (dénivellation), jamais la distance parcourue le long de la rampe inclinée ! Si l’énoncé donne la longueur $L$ et l’angle $\\alpha$, il faut impérativement calculer d’abord $h = L \\cdot \\sin \\alpha$."
+          "contenu": "Dans la formule $W(\\vec{P}) = \\pm m \\cdot g \\cdot h$, $h$ est **toujours** la hauteur verticale (dénivellation), jamais la distance parcourue le long de la rampe inclinée ! Si l’énoncé donne la longueur $L$ et l’angle $\\alpha$, il faut impérativement calculer d’abord $h = L \\cdot \\sin \\alpha$."
         }
       ],
       "formules": [

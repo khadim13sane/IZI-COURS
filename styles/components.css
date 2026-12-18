@@ -7042,3 +7042,169 @@ body.svt-lightbox-open {
     padding: 0.5rem;
   }
 }
+
+/* =========================================================
+   Rendu éditorial « page de livre » — leçons (Physique-Chimie & Sciences)
+   ========================================================= */
+
+/* Feuille de lecture : largeur optimale centrée sur desktop, 100 % sur mobile */
+.lesson-paper.is-paper-mode {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (min-width: 900px) {
+  .lesson-paper.is-paper-mode {
+    max-width: 820px;
+    margin-inline: auto;
+  }
+}
+
+/* Grands titres : numéro romain ocre/doré + intitulé bleu marine */
+.lesson-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  line-height: 1.25;
+}
+
+.lesson-section-num {
+  color: #B7791F;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.lesson-section-title-text {
+  color: #0D244D;
+}
+
+:root[data-theme="dark"] .lesson-section-num {
+  color: #F5B544;
+}
+
+:root[data-theme="dark"] .lesson-section-title-text {
+  color: #FFFFFF;
+}
+
+.lesson-paper.is-paper-mode .lesson-section-title-text {
+  color: #0D244D !important;
+}
+
+/* Sous-titres : lettre vert sarcelle + titre gras surligné jaune pâle */
+.lesson-paper.is-paper-mode .lesson-subsection-num {
+  color: #0F766E !important;
+  font-weight: 900;
+}
+
+.lesson-subsection-title-text {
+  font-weight: 800;
+  background: linear-gradient(transparent 58%, #FFF3B0 58%);
+  padding-inline: 0.15rem;
+  border-radius: 2px;
+}
+
+:root[data-theme="dark"] .lesson-subsection-title-text {
+  background: linear-gradient(transparent 58%, rgba(250, 204, 21, 0.22) 58%);
+}
+
+/* Texte aéré */
+.lesson-paper.is-paper-mode .lesson-subsection-content,
+.lesson-paper.is-paper-mode .lesson-section > .stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.lesson-paper.is-paper-mode p {
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Vraies listes dans le texte et les encadrés */
+.rich-list {
+  margin: 0.3rem 0 0.3rem;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  line-height: 1.65;
+}
+
+ul.rich-list { list-style: disc; }
+ol.rich-list { list-style: decimal; }
+.rich-list li::marker { font-weight: 800; color: #0F766E; }
+
+.ped-box-body .textbook-steps-list { gap: 0.55rem; }
+
+/* Encadré ÉQUATIONS (bleu-vert) */
+.ped-box--equations {
+  background: #E3F4F7;
+  border-color: #9AD3DC;
+}
+
+.ped-box--equations .ped-box-tag {
+  background: #0E7490;
+}
+
+:root[data-theme="dark"] .ped-box--equations {
+  background: #0E2A33;
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.lesson-paper.is-paper-mode .ped-box--equations {
+  background: #E3F4F7 !important;
+  border-color: #9AD3DC !important;
+}
+
+/* Équations en liste : indices et flèches nets, sans coupure */
+.ped-box--equations .rich-list li {
+  white-space: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Tableaux comparatifs : en-tête bleu-gris pâle, lignes aérées */
+.lesson-paper.is-paper-mode .data-table th {
+  background: #E6ECF5 !important;
+  color: #0D244D !important;
+  font-weight: 800;
+  text-align: left;
+}
+
+.lesson-paper.is-paper-mode .data-table th,
+.lesson-paper.is-paper-mode .data-table td {
+  padding: 0.7rem 0.85rem;
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.lesson-paper.is-paper-mode .data-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.lesson-paper.is-paper-mode .data-table td,
+.lesson-paper.is-paper-mode .data-table th {
+  border: 1px solid #D5DEEA;
+}
+
+.math-text {
+  font-style: normal;
+}
+
+.lesson-paper sub,
+.lesson-paper sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+
+/* Résultats de calcul mis en avant */
+.lesson-paper.is-paper-mode .ped-box--exemple strong {
+  color: #92400E !important;
+}
+
+@media (max-width: 480px) {
+  .lesson-paper.is-paper-mode {
+    padding: 1rem;
+  }
+}

@@ -57,103 +57,230 @@
   ],
   "sections": [
     {
-      "titre": "1. Définition des hydrocarbures et famille des alcanes",
-      "explication_complete": [
-        "Les hydrocarbures sont des composés organiques constitués exclusivement d'atomes de carbone ($\\text{C}$) et d'hydrogène ($\\text{H}$), de formule brute générale $\\text{C}_x\\text{H}_y$. Dans toutes les molécules organiques, chaque atome de carbone est tétravalent (il forme exactement $4$ liaisons covalentes) et chaque atome d'hydrogène est monovalent (il forme exactement $1$ liaison covalente).",
-        "La première grande famille d'hydrocarbures est celle des alcanes : ce sont des hydrocarbures saturés à chaîne ouverte, c'est-à-dire que tous les atomes de carbone y sont reliés uniquement par des liaisons covalentes simples ($\\text{C}-\\text{C}$). Leur formule générale est : $$\\text{C}_n\\text{H}_{2n+2} \\quad (n \\ge 1)$$ où $n$ est le nombre d'atomes de carbone.",
-        "Il faut connaître parfaitement les noms et formules des quatre premiers alcanes (qui sont tous gazeux à température ordinaire) :\n- $n = 1$ : le méthane ($\\text{CH}_4$), principal constituant du gaz naturel ;\n- $n = 2$ : l'éthane ($\\text{C}_2\\text{H}_6$) ;\n- $n = 3$ : le propane ($\\text{C}_3\\text{H}_8$) ;\n- $n = 4$ : le butane ($\\text{C}_4\\text{H}_{10}$), gaz de cuisine très utilisé au Sénégal.",
-        "À partir de $n = 4$ (butane $\\text{C}_4\\text{H}_{10}$), plusieurs arrangements différents des atomes sont possibles pour une même formule brute : on parle d'isomérie. Le butane possède ainsi deux isomères : le butane normal (chaîne linéaire $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_3$) et l'isobutane ou méthylpropane (chaîne ramifiée). Les alcanes de $n = 5$ (pentane) à $n = 16$ sont liquides (constituants de l'essence, du kérosène et du gasoil) ; au-delà, ils sont solides (paraffine des bougies)."
+      "titre": "I. Les hydrocarbures et la famille des alcanes",
+      "introduction": [
+        "Le gaz de la bouteille de cuisine, l'essence des motos Jakarta et le gasoil des cars rapides sont tous des hydrocarbures. Ces composés, tirés du pétrole et du gaz naturel, sont au cœur de l'énergie au Sénégal : on les étudie ici par famille, avant d'examiner leur combustion."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Formule générale et premiers alcanes",
-          "contenu": "Les alcanes sont des hydrocarbures saturés de formule générale $\\text{C}_n\\text{H}_{2n+2}$ : méthane ($\\text{CH}_4$), éthane ($\\text{C}_2\\text{H}_6$), propane ($\\text{C}_3\\text{H}_8$), butane ($\\text{C}_4\\text{H}_{10}$). Leur nom se termine toujours par le suffixe « -ane »."
+          "numero": "A.",
+          "titre": "Définition d'un hydrocarbure",
+          "contenu": [
+            "Un **hydrocarbure** est un composé organique formé **exclusivement** d'atomes de **carbone** (C) et d'**hydrogène** (H). Sa formule brute générale s'écrit $\\mathrm{C}_x\\mathrm{H}_y$.",
+            "Dans une molécule organique, chaque atome de carbone est **tétravalent** : il forme exactement 4 liaisons covalentes. Chaque atome d'hydrogène en forme 1. Les atomes de carbone peuvent se lier entre eux par des liaisons **simples**, **doubles** ou **triples**, ce qui définit les grandes familles d'hydrocarbures."
+          ],
+          "formules": [
+            "\\mathrm{C}_x\\mathrm{H}_y \\quad (\\text{carbone tétravalent : 4 liaisons} \\;;\\; \\text{hydrogène : 1 liaison})"
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Retrouver n à partir de la masse molaire d’un alcane",
-          "contenu": "La masse molaire d'un alcane $\\text{C}_n\\text{H}_{2n+2}$ vaut $M = 12n + 1(2n+2) = 14n + 2$ (en $\\text{g/mol}$). Exemple : si $M = 58\\,\\text{g/mol}$, alors $14n + 2 = 58 \\Rightarrow 14n = 56 \\Rightarrow n = 4$ (butane $\\text{C}_4\\text{H}_{10}$)."
+          "numero": "B.",
+          "titre": "Les alcanes, hydrocarbures saturés",
+          "contenu": [
+            "Les **alcanes** sont des hydrocarbures **saturés** à chaîne ouverte : tous les atomes de carbone sont reliés par des liaisons **simples** C–C. Leur formule générale est $\\mathrm{C}_n\\mathrm{H}_{2n+2}$ avec $n \\ge 1$, et leur nom se termine toujours par **-ane**.",
+            "Les quatre premiers alcanes sont le **méthane** ($\\mathrm{CH}_4$), l'**éthane** ($\\mathrm{C}_2\\mathrm{H}_6$), le **propane** ($\\mathrm{C}_3\\mathrm{H}_8$) et le **butane** ($\\mathrm{C}_4\\mathrm{H}_{10}$)."
+          ],
+          "formules": [
+            "\\mathrm{C}_n\\mathrm{H}_{2n+2} \\qquad M = 14\\,n + 2 \\;\\; (\\mathrm{g/mol})",
+            "\\mathrm{CH}_4 \\;,\\; \\mathrm{C}_2\\mathrm{H}_6 \\;,\\; \\mathrm{C}_3\\mathrm{H}_8 \\;,\\; \\mathrm{C}_4\\mathrm{H}_{10}"
+          ],
+          "methode": {
+            "titre": "Retrouver n à partir de la masse molaire d'un alcane",
+            "etapes": [
+              "Écrire la masse molaire : $M = 12n + (2n+2) = 14n + 2$.",
+              "Résoudre pour n. Exemple : si $M = 58\\,\\mathrm{g/mol}$, alors $14n + 2 = 58$ donc $n = 4$.",
+              "Conclure : c'est le **butane** $\\mathrm{C}_4\\mathrm{H}_{10}$."
+            ]
+          }
         }
-      ],
-      "formules": [
-        "\\text{Alcanes} : \\text{C}_n\\text{H}_{2n+2} \\quad (M = 14n + 2)",
-        "\\text{CH}_4,\\; \\text{C}_2\\text{H}_6,\\; \\text{C}_3\\text{H}_8,\\; \\text{C}_4\\text{H}_{10}"
       ]
     },
     {
-      "titre": "2. Hydrocarbures insaturés : alcènes et alcynes",
-      "explication_complete": [
-        "Contrairement aux alcanes qui ne comportent que des liaisons simples, les hydrocarbures insaturés possèdent au moins une liaison multiple (double ou triple) entre deux atomes de carbone. On distingue principalement les alcènes et les alcynes.",
-        "Les alcènes sont des hydrocarbures insaturés possédant une double liaison carbone-carbone ($\\text{C}=\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n$. Leur nom se termine par « -ène ». Le plus simple des alcènes ($n = 2$) est l'éthène (appelé couramment éthylène), de formule $\\text{C}_2\\text{H}_4$ ($\\text{CH}_2=\\text{CH}_2$). L'éthylène est une matière première majeure de l'industrie pétrochimique permettant de fabriquer le polyéthylène (sachets, bidons, tuyaux plastiques). Pour $n = 3$, on a le propène ($\\text{C}_3\\text{H}_6$).",
-        "Les alcynes sont des hydrocarbures insaturés possédant une triple liaison carbone-carbone ($\\text{C}\\equiv\\text{C}$). Leur formule brute générale est : $$\\text{C}_n\\text{H}_{2n-2} \\quad (n \\ge 2)$$ et leur masse molaire vaut $M = 14n - 2$. Leur nom se termine par « -yne ». Le plus simple ($n = 2$) est l'éthyne, universellement connu sous le nom d'acétylène, de formule $\\text{C}_2\\text{H}_2$ ($\\text{CH}\\equiv\\text{CH}$).",
-        "Au Sénégal, l'acétylène est très utilisé par les soudeurs métalliques dans les ateliers (chalumeau oxyacétylénique) car sa combustion dans le dioxygène atteint une température très élevée (plus de $3000\\,^{\\circ}\\text{C}$), suffisante pour couper ou souder le fer et l'acier. On peut aussi produire de l'acétylène en versant de l'eau sur du carbure de calcium ($\\text{CaC}_2$)."
+      "titre": "II. Les hydrocarbures insaturés et la comparaison des familles",
+      "introduction": [
+        "Certains hydrocarbures possèdent au moins une liaison multiple entre deux atomes de carbone : ils sont dits **insaturés**. On distingue les alcènes (double liaison) et les alcynes (triple liaison)."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Tableau comparatif des trois familles d’hydrocarbures",
-          "contenu": "Alcanes (liaisons simples) : $\\text{C}_n\\text{H}_{2n+2}$ ($M = 14n+2$). Alcènes (1 double liaison $\\text{C}=\\text{C}$) : $\\text{C}_n\\text{H}_{2n}$ ($M = 14n$, ex. éthylène $\\text{C}_2\\text{H}_4$). Alcynes (1 triple liaison $\\text{C}\\equiv\\text{C}$) : $\\text{C}_n\\text{H}_{2n-2}$ ($M = 14n-2$, ex. acétylène $\\text{C}_2\\text{H}_2$)."
+          "numero": "A.",
+          "titre": "Les alcènes et les alcynes",
+          "contenu": [
+            "Les **alcènes** contiennent une **double liaison** $\\mathrm{C}=\\mathrm{C}$ ; leur formule générale est $\\mathrm{C}_n\\mathrm{H}_{2n}$ (avec $n \\ge 2$) et leur nom se termine par **-ène**. Le plus simple est l'**éthène** (éthylène) $\\mathrm{C}_2\\mathrm{H}_4$.",
+            "Les **alcynes** contiennent une **triple liaison** $\\mathrm{C}\\equiv\\mathrm{C}$ ; leur formule générale est $\\mathrm{C}_n\\mathrm{H}_{2n-2}$ (avec $n \\ge 2$) et leur nom se termine par **-yne**. Le plus simple est l'**éthyne** (acétylène) $\\mathrm{C}_2\\mathrm{H}_2$, utilisé dans les chalumeaux de soudure."
+          ],
+          "remarque": "Il n'existe ni alcène ni alcyne pour n = 1 : former une liaison multiple demande au moins **2 atomes de carbone**."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Pas d’alcène ni d’alcyne pour n = 1",
-          "contenu": "Pour former une double ou une triple liaison entre deux atomes de carbone, il faut au minimum $2$ atomes de carbone ($n \\ge 2$). Le méthène et le méthyne n'existent donc pas."
+          "numero": "B.",
+          "titre": "Tableau comparatif des trois familles",
+          "contenu": [
+            "Le tableau ci-dessous résume les caractéristiques à connaître pour le BFEM."
+          ],
+          "tableau": {
+            "headers": [
+              "Famille",
+              "Formule générale",
+              "Liaison carbone-carbone",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "**Alcanes**",
+                "$\\mathrm{C}_n\\mathrm{H}_{2n+2}$",
+                "Liaisons **simples** $\\mathrm{C}-\\mathrm{C}$ (saturé)",
+                "Méthane $\\mathrm{CH}_4$, propane $\\mathrm{C}_3\\mathrm{H}_8$, butane $\\mathrm{C}_4\\mathrm{H}_{10}$"
+              ],
+              [
+                "**Alcènes**",
+                "$\\mathrm{C}_n\\mathrm{H}_{2n}$",
+                "Une **double** liaison $\\mathrm{C}=\\mathrm{C}$ (insaturé)",
+                "Éthène (éthylène) $\\mathrm{C}_2\\mathrm{H}_4$, propène $\\mathrm{C}_3\\mathrm{H}_6$"
+              ],
+              [
+                "**Alcynes**",
+                "$\\mathrm{C}_n\\mathrm{H}_{2n-2}$",
+                "Une **triple** liaison $\\mathrm{C}\\equiv\\mathrm{C}$ (insaturé)",
+                "Éthyne (acétylène) $\\mathrm{C}_2\\mathrm{H}_2$, propyne $\\mathrm{C}_3\\mathrm{H}_4$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "C.",
+          "titre": "Méthodes : reconnaître une famille et équilibrer une combustion",
+          "contenu": [],
+          "methode": {
+            "titre": "Deux méthodes à maîtriser",
+            "blocs": [
+              {
+                "titre": "Reconnaître la famille à partir de la formule brute",
+                "etapes": [
+                  "Compter le nombre n d'atomes de carbone dans $\\mathrm{C}_n\\mathrm{H}_y$.",
+                  "Calculer $2n+2$, $2n$ et $2n-2$.",
+                  "Comparer y à ces trois valeurs. Exemple : $\\mathrm{C}_5\\mathrm{H}_{12}$ donne $2\\times 5 + 2 = 12$ : c'est un **alcane** (le pentane)."
+                ]
+              },
+              {
+                "titre": "Équilibrer une combustion complète en 3 étapes",
+                "etapes": [
+                  "**Carbone** : placer le coefficient x devant $\\mathrm{CO}_2$ pour un hydrocarbure $\\mathrm{C}_x\\mathrm{H}_y$.",
+                  "**Hydrogène** : placer le coefficient $y/2$ devant $\\mathrm{H}_2\\mathrm{O}$.",
+                  "**Oxygène** : compter les atomes d'oxygène à droite et diviser par 2 pour obtenir le coefficient de $\\mathrm{O}_2$. Si ce coefficient est fractionnaire ($13/2$ pour le butane), **multiplier toute l'équation par 2**."
+                ]
+              }
+            ]
+          }
         }
-      ],
-      "formules": [
-        "\\text{Alcènes} : \\text{C}_n\\text{H}_{2n} \\quad (\\text{ex. } \\text{C}_2\\text{H}_4)",
-        "\\text{Alcynes} : \\text{C}_n\\text{H}_{2n-2} \\quad (\\text{ex. } \\text{C}_2\\text{H}_2)"
       ]
     },
     {
-      "titre": "3. Combustions complète et incomplète des hydrocarbures",
-      "explication_complete": [
-        "Les hydrocarbures sont d'excellents combustibles : leur combustion dans le dioxygène de l'air est fortement exothermique (elle dégage une grande quantité de chaleur). Selon la quantité de dioxygène disponible, la combustion peut être complète ou incomplète.",
-        "Lorsque le dioxygène est en quantité suffisante (en excès), la combustion est complète : la flamme est BLEUE, très chaude et ne produit pas de fumée noire. Les seuls produits formés sont le dioxyde de carbone ($\\text{CO}_2$, qui trouble l'eau de chaux) et la vapeur d'eau ($\\text{H}_2\\text{O}$, qui forme de la buée sur une paroi froide). L'équation générale de la combustion complète d'un hydrocarbure $\\text{C}_x\\text{H}_y$ s'écrit : $$\\text{C}_x\\text{H}_y + \\left(x + \\frac{y}{4}\\right)\\text{O}_2 \\longrightarrow x\\text{CO}_2 + \\frac{y}{2}\\text{H}_2\\text{O}$$.",
-        "Exemples fondamentaux à savoir équilibrer pour le BFEM :\n- Méthane : $\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$\n- Propane : $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\longrightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$\n- Butane : $2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$\n- Acétylène : $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
-        "Lorsque le dioxygène est en défaut (brûleur encrassé, pièce mal aérée), la combustion devient incomplète : la flamme est JAUNE, éclairante et fuligineuse (elle noircit le fond des marmites). En plus de $\\text{CO}_2$ et $\\text{H}_2\\text{O}$, il se forme du carbone solide ($\\text{C}$, suie noire) et surtout du monoxyde de carbone ($\\text{CO}$), un gaz incolore, inodore et extrêmement TOXIQUE pouvant entraîner l'asphyxie mortelle."
+      "titre": "III. Propriétés physiques et combustions des hydrocarbures",
+      "introduction": [
+        "Les hydrocarbures sont d'excellents combustibles : leur combustion dans le dioxygène de l'air est fortement **exothermique**, c'est-à-dire qu'elle dégage beaucoup de chaleur."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Équilibrer rapidement une combustion complète",
-          "contenu": "Respecter toujours l'ordre C, puis H, puis O : 1) Placer $x$ devant $\\text{CO}_2$. 2) Placer $y/2$ devant $\\text{H}_2\\text{O}$. 3) Compter les atomes d'oxygène à droite et diviser par $2$ pour trouver le coefficient de $\\text{O}_2$. Si ce coefficient est fractionnaire (ex. $13/2$ pour le butane), multiplier toute l'équation par $2$."
+          "numero": "A.",
+          "titre": "Propriétés physiques",
+          "contenu": [
+            "L'état physique d'un hydrocarbure dépend du nombre n d'atomes de carbone : de 1 à 4 atomes, ce sont des **gaz** (méthane, éthane, propane, butane) ; de 5 à 16 atomes environ, des **liquides** (essence, kérosène, gasoil) ; au-delà, des **solides** (paraffine, bitume). La température d'ébullition **augmente** avec n.",
+            "Les hydrocarbures sont **insolubles dans l'eau** et **moins denses** qu'elle : une nappe de pétrole flotte donc à la surface de l'eau. Ils sont très **inflammables** et leurs vapeurs forment avec l'air des mélanges explosifs."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Danger mortel du monoxyde de carbone (CO)",
-          "contenu": "Une flamme jaune sur une gazinière indique un manque d'air (combustion incomplète) : il faut nettoyer le brûleur et aérer la cuisine pour éviter toute intoxication au monoxyde de carbone ($\\text{CO}$)."
+          "numero": "B.",
+          "titre": "La combustion complète",
+          "contenu": [
+            "Lorsque le dioxygène est en **excès**, la combustion est **complète** : la flamme est **bleue**, très chaude et sans fumée noire. Les seuls produits sont le **dioxyde de carbone** $\\mathrm{CO}_2$ (il trouble l'eau de chaux) et la **vapeur d'eau** $\\mathrm{H}_2\\mathrm{O}$ (elle fait virer au bleu le sulfate de cuivre anhydre).",
+            "Le schéma général est : hydrocarbure + dioxygène donne dioxyde de carbone + eau + énergie. Voici les équations équilibrées des cinq hydrocarbures à connaître."
+          ],
+          "equations": {
+            "label": "Équations de combustion complète",
+            "titre": "Cinq hydrocarbures à connaître",
+            "items": [
+              "**Méthane** : $\\mathrm{CH}_4 + 2\\,\\mathrm{O}_2 \\longrightarrow \\mathrm{CO}_2 + 2\\,\\mathrm{H}_2\\mathrm{O}$",
+              "**Propane** : $\\mathrm{C}_3\\mathrm{H}_8 + 5\\,\\mathrm{O}_2 \\longrightarrow 3\\,\\mathrm{CO}_2 + 4\\,\\mathrm{H}_2\\mathrm{O}$",
+              "**Butane** : $2\\,\\mathrm{C}_4\\mathrm{H}_{10} + 13\\,\\mathrm{O}_2 \\longrightarrow 8\\,\\mathrm{CO}_2 + 10\\,\\mathrm{H}_2\\mathrm{O}$",
+              "**Éthylène** : $\\mathrm{C}_2\\mathrm{H}_4 + 3\\,\\mathrm{O}_2 \\longrightarrow 2\\,\\mathrm{CO}_2 + 2\\,\\mathrm{H}_2\\mathrm{O}$",
+              "**Acétylène** : $2\\,\\mathrm{C}_2\\mathrm{H}_2 + 5\\,\\mathrm{O}_2 \\longrightarrow 4\\,\\mathrm{CO}_2 + 2\\,\\mathrm{H}_2\\mathrm{O}$"
+            ]
+          }
+        },
+        {
+          "numero": "C.",
+          "titre": "La combustion incomplète et le monoxyde de carbone",
+          "contenu": [
+            "Quand l'air manque (brûleur encrassé, pièce mal aérée), la combustion est **incomplète** : la flamme est **jaune**, fuligineuse et moins chaude. Elle produit du **carbone** sous forme de suie (le noir sur les casseroles) et surtout du **monoxyde de carbone** $\\mathrm{CO}$, en plus de l'eau.",
+            "Le monoxyde de carbone est un gaz **toxique**, **incolore et inodore** : il se fixe sur l'hémoglobine du sang à la place du dioxygène et peut provoquer maux de tête, malaise, voire la mort. Chaque année, des intoxications surviennent dans des cuisines fermées ou avec des braseros dans des chambres closes."
+          ],
+          "formules": [
+            "2\\,\\mathrm{CH}_4 + 3\\,\\mathrm{O}_2 \\longrightarrow 2\\,\\mathrm{CO} + 4\\,\\mathrm{H}_2\\mathrm{O}",
+            "\\mathrm{CH}_4 + \\mathrm{O}_2 \\longrightarrow \\mathrm{C} + 2\\,\\mathrm{H}_2\\mathrm{O}"
+          ],
+          "attention": {
+            "titre": "Sécurité",
+            "contenu": "Une flamme **jaune** sur une gazinière signale un manque d'air. Nettoyer le brûleur, **aérer** la cuisine et ne jamais utiliser un réchaud à charbon ou à gaz dans une pièce fermée."
+          }
+        },
+        {
+          "numero": "D.",
+          "titre": "Calculs : exemples résolus",
+          "contenu": [
+            "Les masses molaires atomiques sont : $M(\\mathrm{H}) = 1\\,\\mathrm{g/mol}$, $M(\\mathrm{C}) = 12\\,\\mathrm{g/mol}$, $M(\\mathrm{O}) = 16\\,\\mathrm{g/mol}$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Conservation de la masse dans la combustion du méthane",
+              "enonce": "On brûle 16 g de méthane $\\mathrm{CH}_4$ avec 64 g de dioxygène. Montrer que la masse se conserve.",
+              "etapes": [
+                "Équation : $\\mathrm{CH}_4 + 2\\,\\mathrm{O}_2 \\longrightarrow \\mathrm{CO}_2 + 2\\,\\mathrm{H}_2\\mathrm{O}$.",
+                "Masses molaires : $M(\\mathrm{CH}_4) = 16$, $M(\\mathrm{O}_2) = 32$, $M(\\mathrm{CO}_2) = 44$, $M(\\mathrm{H}_2\\mathrm{O}) = 18$ g/mol.",
+                "Réactifs : $16 + 2 \\times 32 = 16 + 64 = 80\\,\\mathrm{g}$.",
+                "Produits : $44 + 2 \\times 18 = 44 + 36 = 80\\,\\mathrm{g}$."
+              ],
+              "conclusion": "**80 g** de réactifs donnent **80 g** de produits : la masse se conserve (loi de Lavoisier)."
+            },
+            {
+              "titre": "Une bouteille de gaz butane de 6 kg au Sénégal",
+              "enonce": "Une bouteille de butane de 6 kg est utilisée à Dakar pour la cuisine. Calculer la quantité de matière de butane, puis la masse de dioxyde de carbone dégagée si tout le gaz brûle complètement.",
+              "etapes": [
+                "Masse molaire du butane : $M(\\mathrm{C}_4\\mathrm{H}_{10}) = 4 \\times 12 + 10 \\times 1 = 58\\,\\mathrm{g/mol}$.",
+                "Quantité de butane : $n = \\dfrac{m}{M} = \\dfrac{6000}{58} \\approx 103{,}4\\,\\mathrm{mol}$.",
+                "Équation : $2\\,\\mathrm{C}_4\\mathrm{H}_{10} + 13\\,\\mathrm{O}_2 \\longrightarrow 8\\,\\mathrm{CO}_2 + 10\\,\\mathrm{H}_2\\mathrm{O}$ : 2 mol de butane donnent 8 mol de $\\mathrm{CO}_2$, soit $n(\\mathrm{CO}_2) = 4 \\times n(\\mathrm{C}_4\\mathrm{H}_{10}) \\approx 413{,}8\\,\\mathrm{mol}$.",
+                "Masse de dioxyde de carbone : $m = n \\times M = 413{,}8 \\times 44 \\approx 18\\,207\\,\\mathrm{g}$."
+              ],
+              "conclusion": "La bouteille contient **environ 103 mol** de butane et sa combustion complète libère **environ 18,2 kg de CO₂**."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{CH}_4 + 2\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}",
-        "2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\longrightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}",
-        "2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\longrightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}"
       ]
     },
     {
-      "titre": "4. Pétrole, gaz naturel et enjeux énergétiques au Sénégal",
-      "explication_complete": [
-        "Dans la nature, les hydrocarbures proviennent essentiellement du pétrole brut et du gaz naturel, formés il y a des millions d'années par la décomposition lente de matière organique enfouie dans les roches sédimentaires : ce sont des énergies fossiles non renouvelables.",
-        "Le pétrole brut est un mélange complexe de nombreux hydrocarbures. Pour le valoriser, on le soumet à une distillation fractionnée dans une raffinerie — au Sénégal, la Société Africaine de Raffinage (SAR) située à Mbao (Dakar). Cette séparation, basée sur les différences de température d'ébullition, permet d'obtenir par ordre croissant de température : les gaz (butane, propane), l'essence, le kérosène (aviation), le gasoil (transports et centrales électriques), le fioul lourd et le bitume (routes).",
-        "Le Sénégal est entré dans une nouvelle ère énergétique avec l'exploitation des gisements offshore de pétrole de Sangomar (au large de Mbour/Dakar) et de gaz naturel de Grand Tortue Ahmeyim (GTA, à la frontière maritime Sénégal-Mauritanie) ainsi que Yakaar-Teranga. Le gaz naturel (riche en méthane $\\text{CH}_4$) est utilisé pour produire de l'électricité à moindre coût et développer l'industrie locale.",
-        "Sur le plan environnemental, la combustion massive des hydrocarbures libère d'importantes quantités de dioxyde de carbone ($\\text{CO}_2$), un gaz à effet de serre responsable du réchauffement climatique. D'où l'importance, au Sénégal comme ailleurs, de combiner l'exploitation responsable des hydrocarbures avec le développement des énergies renouvelables (centrales solaires de Bokhol, Malicounda, Kahone, et parc éolien de Taïba Ndiaye) et les gestes d'économie d'énergie."
+      "titre": "IV. Pétrole, gaz naturel et enjeux énergétiques au Sénégal",
+      "introduction": [
+        "Dans la nature, les hydrocarbures proviennent essentiellement du pétrole brut et du gaz naturel, formés il y a des millions d'années par la décomposition lente de matière organique enfouie dans les roches sédimentaires : ce sont des énergies fossiles non renouvelables."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Raffinage du pétrole brut (distillation fractionnée)",
-          "contenu": "La distillation fractionnée sépare les hydrocarbures du pétrole selon leur température d'ébullition : des plus légers en haut de la colonne (gaz butane, essence) aux plus lourds en bas (gasoil, fioul, bitume)."
+          "numero": "A.",
+          "titre": "Du pétrole brut aux produits raffinés",
+          "contenu": [
+            "Le pétrole brut est un mélange complexe de nombreux hydrocarbures. Pour le valoriser, on le soumet à une distillation fractionnée dans une raffinerie — au Sénégal, la Société Africaine de Raffinage (SAR) située à Mbao (Dakar). Cette séparation, basée sur les différences de température d'ébullition, permet d'obtenir par ordre croissant de température : les gaz (butane, propane), l'essence, le kérosène (aviation), le gasoil (transports et centrales électriques), le fioul lourd et le bitume (routes)."
+          ],
+          "propriete": "La **distillation fractionnée** sépare les hydrocarbures du pétrole selon leur température d'ébullition : les plus légers (gaz butane, essence) en haut de la colonne, les plus lourds (gasoil, fioul, bitume) en bas."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Sécurité domestique avec le gaz butane",
-          "contenu": "Le gaz butane est plus lourd que l'air : en cas de fuite, il s'accumule au ras du sol. En cas d'odeur de gaz (due au mercaptan ajouté par sécurité), fermer immédiatement le robinet de la bouteille, ouvrir portes et fenêtres, et ne jamais allumer d'interrupteur ni d'allumette."
+          "numero": "B.",
+          "titre": "Gaz naturel, pétrole offshore et environnement",
+          "contenu": [
+            "Le Sénégal est entré dans une nouvelle ère énergétique avec l'exploitation des gisements offshore de pétrole de Sangomar (au large de Mbour/Dakar) et de gaz naturel de Grand Tortue Ahmeyim (GTA, à la frontière maritime Sénégal-Mauritanie) ainsi que Yakaar-Teranga. Le gaz naturel (riche en méthane $\\mathrm{CH}_4$) est utilisé pour produire de l'électricité à moindre coût et développer l'industrie locale.",
+            "Sur le plan environnemental, la combustion massive des hydrocarbures libère d'importantes quantités de dioxyde de carbone ($\\mathrm{CO}_2$), un gaz à effet de serre responsable du réchauffement climatique. D'où l'importance, au Sénégal comme ailleurs, de combiner l'exploitation responsable des hydrocarbures avec le développement des énergies renouvelables (centrales solaires de Bokhol, Malicounda, Kahone, et parc éolien de Taïba Ndiaye) et les gestes d'économie d'énergie."
+          ],
+          "attention": {
+            "titre": "Sécurité domestique avec le gaz butane",
+            "contenu": "Le gaz butane est **plus lourd que l'air** : en cas de fuite, il s'accumule au ras du sol.\n- Fermer immédiatement le robinet de la bouteille.\n- Ouvrir portes et fenêtres.\n- Ne jamais allumer d'interrupteur ni d'allumette."
+          }
         }
-      ],
-      "formules": [
-        "V_{\\text{air}} = 5 \\times V(\\text{O}_2) \\quad (\\text{l'air contient } 20\\% \\text{ de } \\text{O}_2)"
       ]
     }
   ],

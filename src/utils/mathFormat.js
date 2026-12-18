@@ -148,7 +148,7 @@ function renderIntegralLimits(raw) {
 }
 
 function replaceLatexCommandsRecursive(escaped) {
-  let res = escaped;
+  let res = escaped.replace(/\\[dt]frac/g, '\\frac');
 
   // Intégrales avec bornes (\int_0^1, \int_0^{\frac{\pi}{2}})
   res = renderIntegralLimits(res);
@@ -170,6 +170,10 @@ function replaceLatexCommandsRecursive(escaped) {
     return `<span class="math-bb">${map[arg] || arg}</span>`;
   });
   res = replaceLatexCommand(res, 'text', (arg) => `<span class="math-text">${arg}</span>`);
+  res = replaceLatexCommand(res, 'mathrm', (arg) => `<span class="math-text">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'textrm', (arg) => `<span class="math-text">${replaceLatexCommandsRecursive(arg)}</span>`);
+  res = replaceLatexCommand(res, 'textbf', (arg) => `<strong>${replaceLatexCommandsRecursive(arg)}</strong>`);
+  res = replaceLatexCommand(res, 'mathbf', (arg) => `<strong>${replaceLatexCommandsRecursive(arg)}</strong>`);
 
   // Remplacements de symboles LaTeX courants
   res = res
@@ -197,6 +201,25 @@ function replaceLatexCommandsRecursive(escaped) {
     .replace(/\\iff/g, '⇔')
     .replace(/\\Rightarrow/g, '⇒')
     .replace(/\\rightleftharpoons/g, '⇌')
+    .replace(/\\longleftrightarrow/g, '↔')
+    .replace(/\\longrightarrow/g, '→')
+    .replace(/\\Longrightarrow/g, '⇒')
+    .replace(/\\Leftrightarrow/g, '⇔')
+    .replace(/\\uparrow/g, '↑')
+    .replace(/\\downarrow/g, '↓')
+    .replace(/\\ge(?![a-zA-Z])/g, '≥')
+    .replace(/\\geq/g, '≥')
+    .replace(/\\leq/g, '≤')
+    .replace(/\\equiv/g, '≡')
+    .replace(/\\sim(?![a-zA-Z])/g, '~')
+    .replace(/\\%/g, '%')
+    .replace(/\\Omega(?![a-zA-Z])/g, 'Ω')
+    .replace(/\\lambda(?![a-zA-Z])/g, 'λ')
+    .replace(/\\rho(?![a-zA-Z])/g, 'ρ')
+    .replace(/\\theta(?![a-zA-Z])/g, 'θ')
+    .replace(/\\sigma(?![a-zA-Z])/g, 'σ')
+    .replace(/\\varepsilon|\\epsilon/g, 'ε')
+    .replace(/\\Rightarrow/g, '⇒')
     .replace(/\\leftrightarrow/g, '↔')
     .replace(/\\rightarrow|\\to(?![a-zA-Z])/g, '→')
     .replace(/\\perp/g, '⊥')
@@ -236,7 +259,8 @@ function replaceLatexCommandsRecursive(escaped) {
   res = res.replace(/\^\{([^{}]+)\}/g, (_, exp) => `<sup>${replaceLatexCommandsRecursive(exp)}</sup>`);
   res = res.replace(/\^([0-9a-zA-Z+-])/g, '<sup>$1</sup>');
   res = res.replace(/_\{([^{}]+)\}/g, (_, sub) => `<sub>${replaceLatexCommandsRecursive(sub)}</sub>`);
-  res = res.replace(/([A-Za-z0-9\)])_([0-9a-zA-Z]+)/g, '$1<sub>$2</sub>');
+  // Indices simples : CH_4, C_4H_10, R_eq, V_A (chiffres seuls, ou minuscules seules, ou une majuscule isolée)
+  res = res.replace(/([A-Za-z0-9\)>])_(\d+|[a-z]+|[A-Z](?![A-Za-z]))/g, '$1<sub>$2</sub>');
 
   return res;
 }
@@ -263,6 +287,9 @@ function formatPlainMath(escaped) {
     }
   );
 
+  // Gras markdown **notion clé**
+  res = res.replace(/\*\*([^*<>]+?)\*\*/g, '<strong>$1</strong>');
+
   return res;
 }
 
@@ -281,6 +308,8 @@ export function formatMathInline(text) {
       .replace(/&quot;/g, '"')
       .replace(/&#39;/g, "'");
   const normalized = escaped
+    // Point (ou virgule) isolé juste après une équation centrée : supprimé
+    .replace(/(\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\])\s*[.,;]\s*(?=$|\n)/g, '$1')
     .replace(/\\\[([\s\S]+?)\\\]/g, (_, expr) => {
       const katexHtml = tryRenderKatex(decodeEntities(expr), true);
       return `<span class="math-block" role="math">${katexHtml || formatPlainMath(expr)}</span>`;
@@ -317,8 +346,67 @@ export function formatFormulaBox(formulaText) {
     .map((s) => s.trim())
     .filter(Boolean);
   return items
-    .map((item) => `<div class="formula-item">${formatMathInline(item)}</div>`)
+    .map((item) => {
+      const hasDelimiters = /\$|\\\(|\\\[/.test(item);
+      if (!hasDelimiters && /[\\_^]/.test(item)) {
+        // Formule LaTeX brute (sans $) : rendu KaTeX direct, ou repli propre sans \longrightarrow ni _
+        const katexHtml = tryRenderKatex(item, false);
+        return `<div class="formula-item">${katexHtml || formatPlainMath(escapeHtml(item))}</div>`;
+      }
+      return `<div class="formula-item">${formatMathInline(item)}</div>`;
+    })
     .join('');
+}
+
+/**
+ * Convertit un texte en blocs HTML propres : paragraphes, vraies listes <ul>/<ol>.
+ * Gère les listes en lignes (\n- a, \n1. b) et les listes compressées "1) a 2) b 3) c".
+ */
+export function formatRichText(text) {
+  const raw = String(text ?? '').trim();
+  if (!raw) return '';
+  // Liste numérotée compressée sur une ligne : "Intro : 1) a. 2) b. 3) c."
+  let src = raw;
+  if (!src.includes('\n') && /(?:^|\s)1\)\s.+\s2\)\s/.test(src)) {
+    src = src.replace(/\s+(\d{1,2})\)\s/g, '\n$1) ').replace(/^1\)\s/, '\n1) ');
+  }
+  const lines = src.split('\n').map((l) => l.trim()).filter(Boolean);
+  const out = [];
+  let list = null;
+  const flush = () => {
+    if (list && list.tag === 'ol' && list.items.length === 1) {
+      out.push(`<p>${formatMathInline(list.origs[0])}</p>`);
+      list = null;
+    } else if (list) {
+      out.push(`<${list.tag} class="rich-list">${list.items.map((i) => `<li>${formatMathInline(i)}</li>`).join('')}</${list.tag}>`);
+      list = null;
+    }
+  };
+  lines.forEach((line) => {
+    const ul = line.match(/^(?:[-•–*])\s+(.*)$/);
+    const ol = line.match(/^(?:\d{1,2})[.)]\s+(.*)$/);
+    if (ul || ol) {
+      const tag = ol ? 'ol' : 'ul';
+      if (!list || list.tag !== tag) {
+        flush();
+        list = { tag, items: [], origs: [] };
+      }
+      list.items.push((ul || ol)[1]);
+      list.origs.push(line);
+    } else {
+      flush();
+      out.push(`<p>${formatMathInline(line)}</p>`);
+    }
+  });
+  flush();
+  return out.join('');
+}
+
+/** Liste à puces verticale (un élément par ligne), chaque item passé par formatMathInline. */
+export function formatBulletList(items, tag = 'ul') {
+  const clean = (Array.isArray(items) ? items : [items]).filter(Boolean);
+  if (!clean.length) return '';
+  return `<${tag} class="rich-list">${clean.map((i) => `<li>${formatMathInline(i)}</li>`).join('')}</${tag}>`;
 }
 
 /**
@@ -356,13 +444,7 @@ export function formatExerciseContent(text) {
         const formatted = katexHtml || formatPlainMath(escapeHtml(part.value));
         return `<div class="math-block" role="math" aria-label="${escapeHtml(part.value)}">${formatted}</div>`;
       }
-      const lines = part.value
-        .split('\n')
-        .map((line) => line.trim())
-        .filter(Boolean);
-      return lines
-        .map((line) => `<p class="exercise-line">${formatMathInline(line)}</p>`)
-        .join('');
+      return formatRichText(part.value);
     })
     .join('');
 }

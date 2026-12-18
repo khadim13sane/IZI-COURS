@@ -389,7 +389,45 @@ EXIGENCES DE PROFONDEUR OBLIGATOIRES (STANDARD COMPLET DARADJISN) :
 3. ${isScience ? '**LaTeX rigoureux** : toutes les formules dans le texte avec `$...$` (inline) ou `$$...$$` (bloc). Dans le tableau `formules`, écris le LaTeX brut sans délimiteurs externes. Vérifie chaque signe, borne, domaine et calcul.' : '**Rigueur académique Lettres/SH** : problématique explicite, définitions conceptuelles précises, citations/auteurs africains et universels, repères datés et méthodologie complète.'}
 4. **Exercices corrigés (\`exercices\`)** : **5 à 6 exercices progressifs** (\`Application\`, \`Approfondissement\`, \`Sujet_Examen\`) avec énoncés complets (contextes sénégalais réalistes : Dakar, Thiès, Saint-Louis, FCFA quand adapté) et corrigés rédigés étape par étape. Mets \`necessite_schema: true\` (+ \`description_schema\`) dès qu’une figure/courbe/circuit/carte est nécessaire.
 5. **Auto-évaluation & Révision** : **10 à 12 QCM** progressifs (\`quiz\`), **6 à 8 points \`fiche_memo\`**, **6 à 8 termes \`lexique\`** et **exactement 6 \`flashcards\`** Recto/Verso.
-6. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.`;
+6. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.
+7. **Mise en page manuel (rendu propre)** :
+   - Formules chimiques en LaTeX droit avec indices : \`$\\mathrm{CH}_4$\`, \`$\\mathrm{C}_n\\mathrm{H}_{2n+2}$\`, flèches \`\\longrightarrow\` dans des \`$...$\` ou dans \`formules\` (jamais de \`CH_4\` ni \`->\` bruts dans le texte).
+   - Une équation ou une étape par entrée : jamais de liste compressée sur une seule ligne (\`- a - b - c\` ou \`1) a 2) b 3) c\`). Pour une liste à puces, sépare les éléments par un retour à la ligne commençant par \`- \` ; pour des étapes, utilise \`etapes\` (listes numérotées).
+   - Pas de MOTS EN TOUT MAJUSCULES : écris les notions clés en gras Markdown (\`**combustion complète**\`, \`**toxique**\`).
+   - Pas de point isolé après un bloc \`$$...$$\`.
+   - Tableaux comparatifs à 3 ou 4 colonnes quand on compare des familles ou des notions.`;
+}
+
+const KEEP_UPPERCASE = new Set(['BFEM', 'BAC', 'FCFA', 'UEMOA', 'CEDEAO', 'SAR', 'GTA', 'ADN', 'ARN', 'QCM', 'NASA', 'LED', 'TGV', 'PIB', 'IDH', 'OMS', 'ONU', 'UNESCO', 'AOF', 'MEN', 'DEXCO', 'SVT', 'PVC', 'ATP', 'SENELEC', 'SONES', 'ASER', 'UCAD', 'TNT']);
+
+/** Adoucit les mots criards en TOUT MAJUSCULES (hors LaTeX et sigles connus) en gras Markdown. */
+function softenShoutingCaps(text) {
+  return String(text)
+    .split(/(\$\$[\s\S]*?\$\$|\$[^$]*\$)/g)
+    .map((part, i) =>
+      i % 2 === 1
+        ? part
+        : part.replace(/\b[A-ZÉÈÀÂÊÎÔÛ]{4,}\b/g, (w) => (KEEP_UPPERCASE.has(w) ? w : `**${w.toLowerCase()}**`))
+    )
+    .join('');
+}
+
+/** Normalise le formatage éditorial d'un chapitre généré (récursif sur toutes les chaînes). */
+export function normalizeChapterFormatting(node) {
+  if (typeof node === 'string') {
+    return softenShoutingCaps(node)
+      .replace(/(\$\$[\s\S]*?\$\$)\s*\.(?=\s|$)/g, '$1')
+      .replace(/\*\*\*\*/g, '**');
+  }
+  if (Array.isArray(node)) return node.map(normalizeChapterFormatting);
+  if (node && typeof node === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(node)) {
+      out[k] = ['id', 'type', 'niveau', 'serie', 'matiere'].includes(k) ? v : normalizeChapterFormatting(v);
+    }
+    return out;
+  }
+  return node;
 }
 
 async function generateWithRetry(ai, params, maxRetries = 5) {
@@ -501,7 +539,7 @@ async function main() {
       chapter.titre_chapitre = lesson.title;
       chapter.metadata_future = { wolof_pret: false };
 
-      await fs.writeFile(outFile, JSON.stringify(chapter, null, 2), 'utf-8');
+      await fs.writeFile(outFile, JSON.stringify(normalizeChapterFormatting(chapter), null, 2), 'utf-8');
       generated += 1;
       const subCount = (chapter.sections || []).reduce((a, s) => a + (s.sous_sections?.length || 0), 0);
       console.log(
@@ -524,7 +562,9 @@ async function main() {
   console.log(`Générés : ${generated} | Ignorés : ${skipped} | Erreurs : ${errors} | Index total : ${totalIndexed} chapitres`);
 }
 
-main().catch((err) => {
-  console.error('[ERREUR FATALE]', err.message || err);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((err) => {
+    console.error('[ERREUR FATALE]', err.message || err);
+    process.exit(1);
+  });
+}

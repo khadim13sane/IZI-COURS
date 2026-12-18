@@ -73,7 +73,7 @@
         {
           "type": "ATTENTION",
           "titre": "Sens de variation de l’acidité",
-          "contenu": "Attention : plus un acide est fort ou concentré, plus son pH est PETIT (proche de $0$). Une solution de $\\text{pH} = 1$ est beaucoup plus acide qu'une solution de $\\text{pH} = 5$."
+          "contenu": "Attention : plus un acide est fort ou concentré, plus son pH est **petit** (proche de $0$). Une solution de $\\text{pH} = 1$ est beaucoup plus acide qu'une solution de $\\text{pH} = 5$."
         }
       ],
       "formules": [
@@ -86,15 +86,15 @@
       "titre": "2. Indicateurs colorés (BBT) et effet de la dilution sur le pH",
       "explication_complete": [
         "Un indicateur coloré acido-basique est une substance chimique qui change de couleur selon la nature acide, neutre ou basique du milieu dans lequel on verse quelques gouttes. Il permet de reconnaître rapidement le caractère d'une solution sans appareil électrique.",
-        "L'indicateur le plus étudié au programme du BFEM Sénégal est le bleu de bromothymol (BBT). Ses trois teintes caractéristiques doivent être connues par cœur : le BBT est JAUNE en milieu acide ($\\text{pH} < 6$), VERT en milieu neutre (autour de $\\text{pH} = 7$) et BLEU en milieu basique ($\\text{pH} > 7,6$). D'autres indicateurs existent, comme la phénolphtaléine (incolore en milieu acide ou neutre, rose violacé en milieu basique) ou l'hélianthine (rouge en milieu acide, jaune en milieu basique).",
-        "Lorsqu'on dilue une solution acide en ajoutant de l'eau distillée, la concentration en ions $\\text{H}^+$ diminue : la solution devient moins acide, donc son pH AUGMENTE en se rapprochant de $7$, sans jamais dépasser $7$ (une solution acide diluée reste toujours acide).",
-        "Inversement, lorsqu'on dilue une solution basique en ajoutant de l'eau distillée, la concentration en ions $\\text{OH}^-$ diminue : la solution devient moins basique, donc son pH DIMINUE en se rapprochant de $7$, sans jamais descendre en dessous de $7$. Dans les deux cas, la dilution rapproche le pH de la neutralité ($7$)."
+        "L'indicateur le plus étudié au programme du BFEM Sénégal est le bleu de bromothymol (BBT). Ses trois teintes caractéristiques doivent être connues par cœur : le BBT est **jaune** en milieu acide ($\\text{pH} < 6$), **vert** en milieu neutre (autour de $\\text{pH} = 7$) et **bleu** en milieu basique ($\\text{pH} > 7,6$). D'autres indicateurs existent, comme la phénolphtaléine (incolore en milieu acide ou neutre, rose violacé en milieu basique) ou l'hélianthine (rouge en milieu acide, jaune en milieu basique).",
+        "Lorsqu'on dilue une solution acide en ajoutant de l'eau distillée, la concentration en ions $\\text{H}^+$ diminue : la solution devient moins acide, donc son pH **augmente** en se rapprochant de $7$, sans jamais dépasser $7$ (une solution acide diluée reste toujours acide).",
+        "Inversement, lorsqu'on dilue une solution basique en ajoutant de l'eau distillée, la concentration en ions $\\text{OH}^-$ diminue : la solution devient moins basique, donc son pH **diminue** en se rapprochant de $7$, sans jamais descendre en dessous de $7$. Dans les deux cas, la dilution rapproche le pH de la neutralité ($7$)."
       ],
       "encadres": [
         {
           "type": "REGLE",
           "titre": "Couleurs du Bleu de Bromothymol (BBT)",
-          "contenu": "Milieu acide : BBT JAUNE. Milieu neutre : BBT VERT. Milieu basique : BBT BLEU. Retenir l'ordre : Jaune (acide) - Vert (neutre) - Bleu (basique)."
+          "contenu": "Milieu acide : BBT **jaune**. Milieu neutre : BBT **vert**. Milieu basique : BBT **bleu**. Retenir l'ordre : Jaune (acide) - Vert (neutre) - Bleu (basique)."
         },
         {
           "type": "METHODE",
@@ -113,7 +113,7 @@
         "Lorsqu'on mélange une solution d'acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$) et une solution d'hydroxyde de sodium ou soude ($\\text{Na}^+ + \\text{OH}^-$), on observe une élévation de température du mélange : la réaction acido-basique est exothermique (elle dégage de la chaleur).",
         "Si l'on suit la réaction à l'aide de quelques gouttes de BBT, la couleur passe progressivement du jaune au vert (neutralité exacte) puis au bleu si l'on continue à verser de la soude. Lorsque le mélange devient neutre (BBT vert, $\\text{pH} = 7$), tous les ions $\\text{H}^+$ apportés par l'acide ont réagi avec tous les ions $\\text{OH}^-$ apportés par la base pour former des molécules d'eau.",
         "L'équation bilan ionique simplifiée de toute réaction entre un acide fort et une base forte s'écrit : $$\\text{H}^+ + \\text{OH}^- \\longrightarrow \\text{H}_2\\text{O}$$ (ou avec les ions hydronium : $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\text{H}_2\\text{O}$). Les ions $\\text{Na}^+$ et $\\text{Cl}^-$ ne participent pas à la réaction : ce sont des ions spectateurs (ou indifférents).",
-        "Si l'on fait évaporer l'eau de la solution neutre obtenue, il reste au fond du récipient un dépôt solide blanc de chlorure de sodium ($\\text{NaCl}$), qui n'est autre que le sel de cuisine. L'équation globale de la réaction s'écrit : $$\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$$. Plus généralement, la réaction entre un acide et une base produit un sel et de l'eau."
+        "Si l'on fait évaporer l'eau de la solution neutre obtenue, il reste au fond du récipient un dépôt solide blanc de chlorure de sodium ($\\text{NaCl}$), qui n'est autre que le sel de cuisine. L'équation globale de la réaction s'écrit : $$\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$$ Plus généralement, la réaction entre un acide et une base produit un sel et de l'eau."
       ],
       "encadres": [
         {
@@ -125,7 +125,7 @@
           "type": "EXEMPLE_RESOLU",
           "titre": "Nature d’un mélange acide-base hors équivalence",
           "contenu": "On mélange $20\\,\\text{mL}$ d'acide chlorhydrique de concentration $0,1\\,\\text{mol/L}$ avec $30\\,\\text{mL}$ de soude de concentration $0,1\\,\\text{mol/L}$. Quelle est la nature du mélange final et quelle couleur prend le BBT ?",
-          "conclusion": "Quantités initiales : $n(\\text{H}^+) = 0,1 \\times 0,020 = 0,002\\,\\text{mol}$ et $n(\\text{OH}^-) = 0,1 \\times 0,030 = 0,003\\,\\text{mol}$. Comme $n(\\text{OH}^-) > n(\\text{H}^+)$, les ions $\\text{OH}^-$ sont en excès ($0,001\\,\\text{mol}$ restant). Le mélange final est donc basique ($\\text{pH} > 7$) et le BBT prend une teinte BLEUE."
+          "conclusion": "Quantités initiales : $n(\\text{H}^+) = 0,1 \\times 0,020 = 0,002\\,\\text{mol}$ et $n(\\text{OH}^-) = 0,1 \\times 0,030 = 0,003\\,\\text{mol}$. Comme $n(\\text{OH}^-) > n(\\text{H}^+)$, les ions $\\text{OH}^-$ sont en excès ($0,001\\,\\text{mol}$ restant). Le mélange final est donc basique ($\\text{pH} > 7$) et le BBT prend une teinte **bleue**."
         }
       ],
       "formules": [
@@ -138,8 +138,8 @@
       "explication_complete": [
         "Le dosage (ou titrage) acido-basique est une technique expérimentale permettant de déterminer la concentration molaire inconnue d'une solution acide (ou basique) en la faisant réagir avec une solution basique (ou acide) de concentration connue, appelée solution titrante.",
         "Dans le dispositif classique du dosage de l'acide chlorhydrique par la soude, on place un volume précis $V_a$ de solution acide (mesuré à la pipette jaugée) dans un bécher ou un erlenmeyer, et on y ajoute quelques gouttes de BBT (la solution devient jaune). On remplit une burette graduée avec la solution de soude de concentration connue $C_b$, puis on verse la soude goutte à goutte tout en agitant.",
-        "L'équivalence acido-basique est atteinte à la goutte près lorsque le BBT vire au VERT (neutralisation exacte). On lit alors sur la burette le volume $V_b$ de base versé. À l'équivalence, les quantités de matière d'ions $\\text{H}^+$ et d'ions $\\text{OH}^-$ sont exactement égales : $$n(\\text{H}^+) = n(\\text{OH}^-)$$.",
-        "Pour un monoacide ($\\text{HCl}$, $\\text{HNO}_3$) dosé par une monobase ($\\text{NaOH}$, $\\text{KOH}$), on a $n(\\text{H}^+) = C_a \\cdot V_a$ et $n(\\text{OH}^-) = C_b \\cdot V_b$, d'où la relation fondamentale à l'équivalence : $$C_a \\cdot V_a = C_b \\cdot V_b$$. Cette relation permet de calculer directement la concentration inconnue : $C_a = \\frac{C_b \\cdot V_b}{V_a}$. Remarque : dans le cas d'un diacide comme l'acide sulfurique $\\text{H}_2\\text{SO}_4$ (qui libère $2$ ions $\\text{H}^+$ par molécule), la relation devient $2 C_a V_a = C_b V_b$."
+        "L'équivalence acido-basique est atteinte à la goutte près lorsque le BBT vire au **vert** (neutralisation exacte). On lit alors sur la burette le volume $V_b$ de base versé. À l'équivalence, les quantités de matière d'ions $\\text{H}^+$ et d'ions $\\text{OH}^-$ sont exactement égales : $$n(\\text{H}^+) = n(\\text{OH}^-)$$",
+        "Pour un monoacide ($\\text{HCl}$, $\\text{HNO}_3$) dosé par une monobase ($\\text{NaOH}$, $\\text{KOH}$), on a $n(\\text{H}^+) = C_a \\cdot V_a$ et $n(\\text{OH}^-) = C_b \\cdot V_b$, d'où la relation fondamentale à l'équivalence : $$C_a \\cdot V_a = C_b \\cdot V_b$$ Cette relation permet de calculer directement la concentration inconnue : $C_a = \\frac{C_b \\cdot V_b}{V_a}$. Remarque : dans le cas d'un diacide comme l'acide sulfurique $\\text{H}_2\\text{SO}_4$ (qui libère $2$ ions $\\text{H}^+$ par molécule), la relation devient $2 C_a V_a = C_b V_b$."
       ],
       "encadres": [
         {

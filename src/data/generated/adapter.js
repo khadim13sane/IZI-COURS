@@ -63,6 +63,10 @@ function mapRichSubsection(sub, secIdx, subIdx) {
     contenu
   };
 
+  ['definition', 'regle', 'propriete'].forEach((k) => {
+    if (sub[k]) out[k] = sub[k];
+  });
+
   if (Array.isArray(sub.formules) && sub.formules.length) {
     out.formules = sub.formules.filter(Boolean);
   }
@@ -82,10 +86,15 @@ function mapRichSubsection(sub, secIdx, subIdx) {
     };
   }
 
-  if (sub.methode && ((sub.methode.etapes || []).length || sub.methode.titre)) {
+  if (sub.equations && Array.isArray(sub.equations.items) && sub.equations.items.length) {
+    out.equations = sub.equations;
+  }
+
+  if (sub.methode && ((sub.methode.etapes || []).length || (sub.methode.blocs || []).length || sub.methode.titre)) {
     out.methode = {
       titre: String(sub.methode.titre || 'Méthode'),
-      etapes: Array.isArray(sub.methode.etapes) ? sub.methode.etapes.filter(Boolean) : []
+      etapes: Array.isArray(sub.methode.etapes) ? sub.methode.etapes.filter(Boolean) : [],
+      ...(Array.isArray(sub.methode.blocs) && sub.methode.blocs.length ? { blocs: sub.methode.blocs } : {})
     };
   }
 
@@ -129,7 +138,10 @@ function mapRichSubsection(sub, secIdx, subIdx) {
   return out;
 }
 
-function mapSection(sec, idx) {
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+
+function mapSection(sec, idx, useRoman = false) {
   // Format approfondi « Racine carrée » (sous_sections multiples 1.1, 1.2, 1.3…)
   if (Array.isArray(sec.sous_sections) && sec.sous_sections.length) {
     const introParas = Array.isArray(sec.introduction)
@@ -162,7 +174,7 @@ function mapSection(sec, idx) {
   const subsections = [];
   if (regles.length || methodes.length || exemples.length || attentions.length || (sec.formules || []).length) {
     subsections.push({
-      numero: `${idx + 1}.1`,
+      numero: useRoman ? 'A.' : `${idx + 1}.1`,
       titre: sec.titre || `Partie ${idx + 1}`,
       contenu: [
         ...(Array.isArray(sec.explication_complete) ? sec.explication_complete : [sec.explication_complete].filter(Boolean)),
@@ -207,7 +219,7 @@ function mapSection(sec, idx) {
 
   return {
     id: `sec-${idx + 1}`,
-    title: `${idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
+    title: `${useRoman ? ROMAN[idx] || idx + 1 : idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
     paragraphs: subsections.length
       ? []
       : Array.isArray(sec.explication_complete)
@@ -272,11 +284,13 @@ export function adaptGeneratedChapterToLesson(raw) {
           }))
         }
       : {}),
-    sections: Array.isArray(raw.sections) ? raw.sections.map(mapSection) : [],
+    sections: Array.isArray(raw.sections)
+      ? raw.sections.map((sec, i) => mapSection(sec, i, ['physique-chimie', 'svt'].includes(subjectId)))
+      : [],
     exercises: Array.isArray(raw.exercices)
       ? raw.exercices.map((ex, i) => ({
           id: ex.id || `ex${i + 1}`,
-          title: `Exercice ${ex.numero || i + 1} (${ex.type || 'Application'}) : ${ex.titre || ''}`.replace(/:\s*$/, ''),
+          title: `Exercice ${ex.numero || i + 1} (${String(ex.type || 'Application').replace(/_/g, ' ')}) : ${ex.titre || ''}`.replace(/:\s*$/, ''),
           statement: String(ex.enonce || ''),
           solution: Array.isArray(ex.corrige_etapes) ? ex.corrige_etapes.join('\n') : String(ex.corrige_etapes || ''),
           necessite_schema: Boolean(ex.necessite_schema)

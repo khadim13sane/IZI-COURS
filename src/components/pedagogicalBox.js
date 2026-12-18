@@ -22,7 +22,8 @@ const DEFAULT_LABELS = {
   chronologie: 'REPÈRES CHRONOLOGIQUES',
   notion: 'NOTIONS CLÉS',
   comprendre: 'À BIEN COMPRENDRE',
-  problematique: 'PROBLÉMATIQUE'
+  problematique: 'PROBLÉMATIQUE',
+  equations: 'ÉQUATIONS'
 };
 
 function resolveVariant(type) {
@@ -34,6 +35,7 @@ function resolveVariant(type) {
   if (key === 'notion') return 'notion';
   if (key === 'comprendre') return 'comprendre';
   if (key === 'problematique') return 'problematique';
+  if (key === 'equations') return 'equations';
   return 'regle';
 }
 
