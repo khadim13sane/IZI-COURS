@@ -410,7 +410,7 @@ const KEEP_UPPERCASE = new Set([
 ]);
 
 /** Titres et libellés structurels : jamais retouchés (les majuscules y sont voulues). */
-const TITLE_KEYS = new Set(['titre', 'title', 'titre_chapitre', 'titre_section', 'label', 'intitule', 'numero', 'type_exercice']);
+const TITLE_KEYS = new Set(['titre', 'title', 'titre_chapitre', 'titre_section', 'label', 'intitule', 'numero', 'type_exercice', 'partie']);
 
 /** Matières dont les majuscules sont pédagogiques (mots anglais mis en évidence). */
 const SKIP_CAPS_SUBJECTS = new Set(['anglais']);
