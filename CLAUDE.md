@@ -1,0 +1,49 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+**Daraji (DaradjiSN)** : PWA éducative sénégalaise (collège 6ème→3ème, lycée jusqu'à la Terminale), mobile-first, hors ligne. Vanilla JS en ES modules : pas de bundler, pas de framework, pas de TypeScript, **pas de build, de lint ni de tests**. Le contenu pédagogique est en français.
+
+## Lancer l'app
+
+Site statique à servir depuis la racine (les ES modules interdisent `file://`) :
+
+```bash
+./Lancer-Daraji.command            # python3 -m http.server 8765, ouvre le navigateur
+python3 -m http.server 8080        # alternative (port utilisé par le propriétaire)
+```
+
+Les fonctions `api/*.js` (chat IA, paiement Wave/Orange Money) sont des fonctions serverless Vercel : elles ne tournent pas avec `http.server`. Variables lues : `GEMINI_API_KEY`, `GEMINI_MODEL`, `OPENAI_*`, `SUPABASE_*`, `WAVE_*`, `ORANGE_MONEY_*`, `APP_BASE_URL`. Les `.env*` sont ignorés par git ; le schéma Supabase est dans `supabase/schema.sql`.
+
+## Architecture
+
+- `index.html` charge `src/app.js`, qui contient le **routeur par hash** (`parseHash`) et branche chaque vue de `src/views/` (paires `renderXxxView` / `bindXxxView`). Les composants UI sont dans `src/components/`, l'état (favoris, hors-ligne, progression) dans `src/state/store.js`, Supabase et l'accès « Pass » dans `src/lib/`.
+- CSS : `styles/` (tokens → base → layout → components) plus `src/styles/`. Les formules LaTeX (`$...$`, `$$...$$`) passent par `src/utils/mathFormat.js`.
+- `sw.js` : service worker avec `CACHE_NAME` (`daraji-cache-vNNN`) et une liste `ASSETS` précachée. **Incrémenter `CACHE_NAME` après toute modification d'un fichier servi**, sinon les clients gardent l'ancienne version. Ajouter les nouveaux fichiers à `ASSETS`.
+
+### Pipeline de données des leçons (à lire avant de toucher au contenu)
+
+`src/data/lessons.js` produit `INITIAL_LESSONS` en fusionnant deux sources :
+1. Leçons écrites à la main : `src/data/lessons-<niveau>-<matiere>-partN.js` (≈100 fichiers). `curriculum.js` décrit classes, matières et séries ; les leçons `isDemo: true` sont des démos.
+2. Chapitres « enrichis » générés : JSON dans `src/data/generated/<niveau>/<matiere>/`, **embarqués dans `src/data/generated/index.js`** (auto-généré, ne pas éditer à la main) puis convertis par `src/data/generated/adapter.js` (`adaptGeneratedChapterToLesson`). `mergeGeneratedLessons` associe un chapitre généré à une leçon de base par `id` ou par numéro de chapitre, et le généré remplace la leçon de base.
+
+Piège : modifier un JSON de `generated/` ne change rien dans l'app tant que `index.js` n'est pas reconstruit. `enrich-from-curriculum.mjs` et `extract-chapitre.mjs` le reconstruisent à chaque exécution (même en cas d'échec), ce qui produit un énorme diff ; `normalize-existing-chapters.mjs` ne le reconstruit pas. Le rendu des champs enrichis passe par `adapter.js` → `lessonView.js` / `pedagogicalBox.js` ; un nouveau champ de schéma doit être ajouté aux trois.
+
+### Génération de contenu (scripts/, Node ESM, clé `GEMINI_API_KEY` dans `.env`)
+
+```bash
+# Un chapitre (ajouter --force pour régénérer un fichier existant ; sans --id : toute la matière)
+node scripts/enrich-from-curriculum.mjs --niveau 3eme --matiere histoire --id 3eme-hist-01-decouvertes-mutations
+
+# Nettoyage éditorial des JSON existants, sans API (toujours commencer par --dry-run)
+node scripts/normalize-existing-chapters.mjs --niveau 3eme --matiere physique-chimie --dry-run
+```
+
+- `enrich-from-curriculum.mjs` lit les leçons de `lessons.js` (catégorie « cours », hors `isDemo`) et appelle Gemini. **Chaque appel consomme du quota** : privilégier `--id` ou `--limit`, tester un chapitre pilote avant une matière entière. Les erreurs 503 « high demand » sont temporaires (5 tentatives automatiques) ; ne pas boucler dessus.
+- `normalizeChapterFormatting` (exportée) passe les MOTS EN MAJUSCULES en gras, hors LaTeX, titres (`TITLE_KEYS`), matière Anglais et sigles listés dans `KEEP_UPPERCASE`. Tout nouveau sigle (URSS, OMVS…) doit y être ajouté, sinon il serait transformé.
+- `extract-chapitre.mjs` / `batch-extract.mjs` : extraction depuis des PDF officiels (voir `scripts/README.md`).
+
+## Conventions
+
+- Commits en français, style `feat(3eme-pc): …` / `fix(normalize): …`. Ne pas pousser sans accord explicite du propriétaire.
+- Contenu pédagogique : zéro emoji, formules en LaTeX, exemples ancrés au Sénégal (Dakar, FCFA…). `Gemini.md` contient la mémoire produit du projet (mission, objectifs).
