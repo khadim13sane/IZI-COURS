@@ -28,6 +28,7 @@ import { BAC_S1_MATHS_2025_OFFICE } from './bac-s1-maths-2025-office-du-bac.js';
 import { BAC_S2_MATHS_2025_OFFICE } from './bac-s2-maths-2025-office-du-bac.js';
 import { BAC_S2_PC_2025_OFFICE } from './bac-s2-pc-2025-office-du-bac.js';
 import { BAC_S2_SVT_2025_OFFICE } from './bac-s2-svt-2025-office-du-bac.js';
+import { BAC_L_ANGLAIS_2025_OFFICE } from './bac-l-anglais-2025-office-du-bac.js';
 
 export const BAC_PHILO_2025 = {
   id: 'bac-philo-2025-officiel',
@@ -390,100 +391,6 @@ export const BAC_L_HG_2025 = {
   ]
 };
 
-export const BAC_ANGLAIS_2025 = {
-  id: 'bac-anglais-2025-officiel',
-  exam: 'Baccalauréat',
-  classId: 'terminale',
-  subjectId: 'anglais',
-  subjectSlug: 'anglais',
-  subjectLabel: 'Anglais',
-  typeEpreuve: 'langues',
-  series: 'Terminale L1 / L2',
-  seriesCodes: ['L1', 'L2'],
-  year: 2025,
-  sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
-  title: 'Annales du BAC L1/L2 — Anglais (LV1) · Session 2025',
-  durationMinutes: 180,
-  durationLabel: '3 h 00',
-  coefficient: 4,
-  totalPoints: 20,
-  isFree: false,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
-  description:
-    'Épreuve complète d’Anglais BAC (3h) : Reading Passage numéroté, I. Reading Comprehension, II. Linguistic Competence et III. Essay Writing (200–250 words) avec corrigé et modèles.',
-  readingText: {
-    title: 'Youth Entrepreneurship and Digital Innovation in Dakar',
-    paragraphs: [
-      'Across West Africa, a new generation of young graduates is turning local challenges into sustainable digital businesses. In Dakar, tech hubs and university incubators are teeming with developers, designers, and agronomists building mobile applications tailored to Senegalese realities.',
-      'Unlike traditional startups that rely on expensive foreign software, these young entrepreneurs design lightweight platforms capable of running smoothly on basic smartphones with limited mobile data. From mobile-money micro-savings to offline educational apps, their solutions reach communities long ignored by conventional services.',
-      'However, launching a venture remains demanding. Access to seed funding is still scarce, and many founders must juggle freelance projects while refining their prototypes. Despite these hurdles, mentorship networks and diaspora investors are gradually bridging the gap.',
-      'For economists, this dynamic ecosystem proves that Africa’s demographic youth is not a burden but a decisive asset—provided that schools equip students with strong scientific, linguistic, and digital skills.'
-    ],
-    source: 'Original reading passage written for DaradjiSN BAC Preparation'
-  },
-  exercises: [
-    {
-      id: 'bac-ang25-p1',
-      partLabel: 'I. Reading Comprehension',
-      title: 'Text Comprehension',
-      points: 8,
-      questions: [
-        { text: 'Why are the mobile apps designed in Dakar well-suited to local users? (Quote from para. 2)', bareme: '2,5 pts' },
-        { text: 'Mention two main difficulties faced by young entrepreneurs and two sources of support (para. 3).', bareme: '3 pts' },
-        { text: 'Find in the text words meaning: a) full of activity (para. 1) · b) rare (para. 3) · c) advantage (para. 4).', bareme: '2,5 pts' }
-      ],
-      solutionSteps: [
-        '1. They are lightweight platforms capable of running smoothly on basic smartphones with limited mobile data (para. 2).',
-        '2. Difficulties: scarce access to seed funding and the need to juggle freelance work while building prototypes. Support: mentorship networks and diaspora investors (para. 3).',
-        '3. Vocabulary: a) teeming (para. 1) · b) scarce (para. 3) · c) asset (para. 4).'
-      ]
-    },
-    {
-      id: 'bac-ang25-p2',
-      partLabel: 'II. Linguistic Competence',
-      title: 'Grammar & Reformulation',
-      points: 6,
-      questions: [
-        { text: 'Rewrite using the prompt given: a) "Although funding is scarce, young founders keep innovating." → Despite...', bareme: '2 pts' },
-        { text: 'Put into reported speech: The economist declared: "Africa’s youth will drive digital growth if schools invest in STEM."', bareme: '2 pts' },
-        { text: 'Fill in with the right modal (must / should / could): "Governments _____ support incubators so that more startups _____ scale across West Africa."', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. "Despite scarce funding (or: Despite the scarcity of funding), young founders keep innovating."',
-        '2. "The economist declared that Africa’s youth would drive digital growth if schools invested in STEM."',
-        '3. "Governments should (or must) support incubators so that more startups can/could scale across West Africa."'
-      ],
-      grammarNotes: [
-        'Although + sujet + verbe ↔ Despite / In spite of + nom ou V-ing.',
-        'Discours indirect au passé : will → would ; Present Simple → Past Simple.'
-      ]
-    },
-    {
-      id: 'bac-ang25-p3',
-      partLabel: 'III. Essay Writing',
-      title: 'Essay (Choose ONE topic)',
-      wordCount: '200–250 words',
-      points: 6,
-      questions: [
-        { text: 'Topic 1: Do you think entrepreneurship is a better path than traditional public-sector employment for young African graduates? Discuss.', bareme: '6 pts' },
-        { text: 'Topic 2: How can digital tools improve education in Senegal without widening inequalities?', bareme: '6 pts' }
-      ],
-      modelEssays: [
-        {
-          title: 'Model Essay — Topic 2 (Digital tools and inclusive education in Senegal)',
-          paragraphs: [
-            'Digital technology is rapidly reshaping education across Senegal, offering students unprecedented access to structured lessons, past exam papers, and interactive exercises. Yet, to ensure that this transformation benefits every learner, inclusivity must remain at the heart of educational innovation.',
-            'First, digital platforms should be designed for low-bandwidth mobile networks and offline usage. When a student in Tambacounda or Ziguinchor can download a chapter once and revise without spending extra mobile data, geography stops being a barrier to academic excellence.',
-            'Second, affordable local payment options and free core lessons prevent financial exclusion. Equally important, teachers must be trained to integrate digital assignments into classroom instruction rather than viewing technology as a replacement for human guidance.',
-            'In conclusion, digital tools can narrow educational gaps in Senegal if they combine lightweight engineering, offline accessibility, and strong pedagogical alignment with the national curriculum.'
-          ]
-        }
-      ]
-    }
-  ]
-};
-
 export const BAC_G_ECO_2025 = {
   id: 'bac-g-eco-2025-officiel',
   exam: 'Baccalauréat',
@@ -564,7 +471,7 @@ export const BAC_STRUCTURED_PAPERS = [
   ...BAC_L_FRANCAIS_2022_2020,
   ...BAC_L_HG_2025_2023,
   ...BAC_L_HG_2022_2020,
-  BAC_ANGLAIS_2025,
+  BAC_L_ANGLAIS_2025_OFFICE,
   ...BAC_L_ANGLAIS_2024_2022,
   ...BAC_L2_MATHS_2025_2022,
   BAC_G_ECO_2025,

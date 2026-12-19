@@ -20,7 +20,8 @@ const ANNALE_ID_ALIASES = {
   'bac-s1-maths-2025-officiel': 'bac-s1-maths-2025-office-du-bac',
   'bac-s2-maths-2025-officiel': 'bac-s2-maths-2025-office-du-bac',
   'bac-s2-pc-2025-officiel': 'bac-s2-pc-2025-office-du-bac',
-  'bac-s2-svt-2025-officiel': 'bac-s2-svt-2025-office-du-bac'
+  'bac-s2-svt-2025-officiel': 'bac-s2-svt-2025-office-du-bac',
+  'bac-anglais-2025-officiel': 'bac-l-anglais-2025-office-du-bac'
 };
 
 export function resolveAnnaleId(paperId) {
