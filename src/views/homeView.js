@@ -410,7 +410,7 @@ export function renderHomeView(store) {
               <li><strong>Navigation 100 % sans publicité (Zéro pub)</strong></li>
               <li>Tous les exercices et TD corrigés pas à pas</li>
               <li>Quiz complets illimités (15 questions + suivi)</li>
-              <li>Toutes les annales BFEM &amp; BAC (2020–2025)</li>
+              <li>Toutes les annales BFEM &amp; BAC (2020–2026)</li>
               <li>Assistant Daradji illimité</li>
               <li>Téléchargement hors ligne illimité</li>
             </ul>

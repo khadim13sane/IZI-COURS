@@ -35,7 +35,7 @@ export function renderPricingSection(store) {
       features: [
         'Navigation 100 % sans publicité (Zéro pub)',
         'Tous les TD et exercices corrigés',
-        'Quiz complets illimités & annales 2020–2025',
+        'Quiz complets illimités & annales 2020–2026',
         'Assistant IA d’étude (français & wolof)',
         'Téléchargement hors-ligne illimité',
         'Suivi parent hebdomadaire sur WhatsApp'

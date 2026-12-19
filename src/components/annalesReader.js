@@ -790,7 +790,7 @@ export function renderAnnalesReader(rawPaperId) {
                         ${
                           canUnlockFreely
                             ? 'Valide ton essai sur papier pour révéler le corrigé détaillé complet de cette épreuve.'
-                            : 'Les corrigés détaillés des Annales 2020–2025 sont inclus dans le Pass Daraji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
+                            : 'Les corrigés détaillés des Annales 2020–2026 sont inclus dans le Pass Daraji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
                         }
                       </p>
                       <button
@@ -968,7 +968,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       showToast('Corrigé détaillé débloqué !');
       renderApp();
     } else {
-      openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2025' });
+      openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
     }
   });
 

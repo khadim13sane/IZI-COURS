@@ -13,10 +13,14 @@ let examFilter = '';
 let seriesFilter = '';
 let subjectFilter = '';
 let yearFilter = '';
+let lastSyncedHash = null;
 
 function syncFiltersFromHash() {
   if (typeof window === 'undefined') return;
   const raw = window.location.hash || '';
+  // Les paramètres d'URL ne s'appliquent qu'à l'arrivée sur un nouveau lien : ils ne doivent pas écraser les clics sur les filtres.
+  if (raw === lastSyncedHash) return;
+  lastSyncedHash = raw;
   const qIdx = raw.indexOf('?');
   if (qIdx === -1) return;
   const sp = new URLSearchParams(raw.slice(qIdx + 1));
@@ -30,7 +34,9 @@ function syncFiltersFromHash() {
     const match = ANNALES_PAPERS.find((p) => normalizeSubjectKey(p.subjectSlug || p.subjectId) === m);
     if (match) subjectFilter = normalizeSubjectKey(match.subjectSlug || match.subjectId);
   }
+  // « annee » (historique) ou « session » (ex. #/annales?session=2026)
   if (sp.has('annee')) yearFilter = sp.get('annee') || '';
+  else if (sp.has('session')) yearFilter = sp.get('session') || '';
 }
 
 export function renderAnnalesListView() {
@@ -57,7 +63,19 @@ export function renderAnnalesListView() {
     if (!subjectMap.has(key)) subjectMap.set(key, p.subjectLabel);
   });
   const subjects = [...subjectMap.entries()];
-  const years = [2025, 2024, 2023, 2022, 2021, 2020];
+  // Sessions proposées : celles qui ont au moins une annale pour l'examen filtré (2026 masquée tant qu'aucun sujet BFEM 2026 n'existe).
+  const years = [
+    ...new Set(
+      ANNALES_PAPERS.filter((p) => !examFilter || p.exam === examFilter)
+        .map((p) => Number(p.year))
+        .filter(Number.isFinite)
+    )
+  ].sort((a, b) => b - a);
+  const rangeLabel = years.length ? `${years[years.length - 1]}–${years[0]}` : '2020–2026';
+  const allRangeLabel = (() => {
+    const all = ANNALES_PAPERS.map((p) => Number(p.year)).filter(Number.isFinite);
+    return all.length ? `${Math.min(...all)}–${Math.max(...all)}` : '2020–2026';
+  })();
 
   return `
     <div class="container">
@@ -65,7 +83,7 @@ export function renderAnnalesListView() {
         [{ label: 'Accueil', href: '#/' }, { label: 'Annales BFEM & Bac' }],
         {
           title: 'DaradjiSN — Annales officielles BFEM & Baccalauréat',
-          text: 'Sujets officiels (2020–2025) et corrigés détaillés sur DaradjiSN'
+          text: `Sujets officiels (${allRangeLabel}) et corrigés détaillés sur DaradjiSN`
         }
       )}
 
@@ -73,7 +91,7 @@ export function renderAnnalesListView() {
         <div class="section-header section-header-row">
           <div>
             <div class="cluster" style="margin-bottom:0.4rem;">
-              <span class="badge badge-violet">Sessions 2020 à 2025</span>
+              <span class="badge badge-violet">Sessions ${allRangeLabel.replace('–', ' à ')}</span>
               <span class="badge badge-coral">BFEM (3ème) &amp; BAC (S1, S2, L1, L2, G)</span>
             </div>
             <h1>Annales BFEM &amp; Baccalauréat</h1>
@@ -131,7 +149,7 @@ export function renderAnnalesListView() {
             <div class="form-field">
               <label for="annale-year-filter">Session</label>
               <select id="annale-year-filter" class="select">
-                <option value="">Toutes les sessions (2020–2025)</option>
+                <option value="">Toutes les sessions (${rangeLabel})</option>
                 ${years
                   .map(
                     (y) =>
@@ -218,12 +236,14 @@ export function bindAnnalesView(container, renderApp, paperId = null) {
   if (!paperId) {
     bindBreadcrumbShare(container, {
       title: 'DaradjiSN — Annales officielles BFEM & Baccalauréat',
-      text: 'Sujets officiels 2020–2025 et corrigés détaillés sur DaradjiSN'
+      text: 'Sujets officiels 2020–2026 et corrigés détaillés sur DaradjiSN'
     });
 
     container.querySelector('#annale-exam-filter')?.addEventListener('change', (e) => {
       examFilter = e.target.value;
       if (examFilter === 'BFEM') seriesFilter = '';
+      // Une session sans annale pour cet examen (ex. 2026 en BFEM) est abandonnée
+      if (yearFilter && !ANNALES_PAPERS.some((p) => (!examFilter || p.exam === examFilter) && String(p.year) === String(yearFilter))) yearFilter = '';
       renderApp();
     });
     container.querySelector('#annale-subject-filter')?.addEventListener('change', (e) => {

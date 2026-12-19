@@ -14,11 +14,11 @@ const FEATURES = [
   {
     icon: 'trophy',
     iconTone: 'terracotta',
-    badge: '2020–2025',
+    badge: '2020–2026',
     badgeVariant: 'terracotta-soft',
     title: 'Quiz interactifs & Annales BFEM / BAC',
     description:
-      'Vérifie tes acquis en 5 minutes avec des corrections détaillées, entraîne-toi sur les sujets officiels 2020–2025 et lance des défis à tes amis sur WhatsApp.'
+      'Vérifie tes acquis en 5 minutes avec des corrections détaillées, entraîne-toi sur les sujets officiels 2020–2026 et lance des défis à tes amis sur WhatsApp.'
   },
   {
     icon: 'bot',

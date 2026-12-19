@@ -8,7 +8,7 @@ const FOOTER_COLUMNS = [
       { label: 'BFEM (3ème)', href: '#/classe/3eme' },
       { label: 'Baccalauréat (Terminale)', href: '#/classe/terminale' },
       { label: 'Examen blanc chronométré', href: '#/examen-blanc' },
-      { label: 'Annales 2020–2025', href: '#/annales' }
+      { label: 'Annales 2020–2026', href: '#/annales' }
     ]
   },
   {

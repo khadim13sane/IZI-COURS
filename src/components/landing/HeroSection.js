@@ -142,7 +142,7 @@ export function renderHeroSection(store) {
             <div class="ld-float-badge ld-float-badge--bottom">
               ${renderLandingIcon('award', 20)}
               <div class="ld-float-badge-text">
-                <span class="ld-float-badge-title">Annales 2020–2025</span>
+                <span class="ld-float-badge-title">Annales 2020–2026</span>
                 <span class="ld-float-badge-sub">BFEM &amp; BAC corrigés</span>
               </div>
             </div>

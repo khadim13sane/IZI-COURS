@@ -70,7 +70,7 @@ const CLASS_HERO_CONFIG = {
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta Terminale et ton BAC !',
     featuredTitle: 'PRÉPARE TON BAC AVEC DARAJI+',
-    featuredMeta: 'Annales 2020–2025 · Examens blancs',
+    featuredMeta: 'Annales 2020–2026 · Examens blancs',
     featuredHref: '#/annales',
     series: [
       { id: 'all', label: 'Toutes séries', subjects: null },
