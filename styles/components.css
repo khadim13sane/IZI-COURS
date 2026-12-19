@@ -7491,3 +7491,45 @@ ol.rich-list { list-style: decimal; }
   .pr-trust { padding-left: 0.6rem; }
   .pr-chip { flex: 1 1 auto; text-align: center; }
 }
+
+/* =========================================================
+   Lisibilité KaTeX : formules agrandies (toutes classes/matières)
+   ========================================================= */
+.katex { font-size: 1.08em; }
+.katex-display {
+  font-size: 1.22em;
+  margin: 0.75rem 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.katex-display > .katex { max-width: 100%; }
+.katex-display .katex { font-size: 1em; }
+.ped-box .katex,
+.ped-box-body .katex,
+.formula-box .katex,
+.textbook-formula-list .katex { font-size: 1.15em; }
+.ped-box .katex-display,
+.formula-box .katex-display,
+.textbook-formula-list .katex-display { font-size: 1.22em; margin: 0.5rem 0; }
+.ped-box .katex-display .katex,
+.formula-box .katex-display .katex { font-size: 1em; }
+.lesson-paper .katex,
+.td-paper .katex,
+.ar-sheet .katex { font-size: 1.08em; }
+.katex .mfrac { font-size: 1em; }
+.katex .mfrac .mfrac { font-size: 1em; }
+.formula-item {
+  white-space: normal;
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0.3rem 0;
+}
+.formula-item .katex-display { margin: 0; }
+.formula-box { gap: 0.75rem; }
+@media (max-width: 480px) {
+  .katex-display { font-size: 1.1em; }
+  .ped-box .katex-display, .formula-box .katex-display { font-size: 1.08em; }
+}

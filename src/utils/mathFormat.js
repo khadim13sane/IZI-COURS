@@ -350,8 +350,13 @@ export function formatFormulaBox(formulaText) {
       const hasDelimiters = /\$|\\\(|\\\[/.test(item);
       if (!hasDelimiters && /[\\_^]/.test(item)) {
         // Formule LaTeX brute (sans $) : rendu KaTeX direct, ou repli propre sans \longrightarrow ni _
-        const katexHtml = tryRenderKatex(item, false);
+        const katexHtml = tryRenderKatex(`\\displaystyle ${item}`, true);
         return `<div class="formula-item">${katexHtml || formatPlainMath(escapeHtml(item))}</div>`;
+      }
+      const single = item.match(/^\$([^$]+)\$$/);
+      if (single) {
+        const html = tryRenderKatex(`\\displaystyle ${decodeEntities(single[1])}`, true);
+        if (html) return `<div class="formula-item">${html}</div>`;
       }
       return `<div class="formula-item">${formatMathInline(item)}</div>`;
     })
