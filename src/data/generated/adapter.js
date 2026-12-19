@@ -292,7 +292,7 @@ export function adaptGeneratedChapterToLesson(raw) {
           id: ex.id || `ex${i + 1}`,
           title: `Exercice ${ex.numero || i + 1} (${String(ex.type || 'Application').replace(/_/g, ' ')}) : ${ex.titre || ''}`.replace(/:\s*$/, ''),
           statement: String(ex.enonce || ''),
-          solution: Array.isArray(ex.corrige_etapes) ? ex.corrige_etapes.join('\n') : String(ex.corrige_etapes || ''),
+          solution: (() => { const c = ex.corrige_etapes ?? ex.corrige; return Array.isArray(c) ? c.join('\n') : String(c || ''); })(),
           necessite_schema: Boolean(ex.necessite_schema)
         }))
       : [],
