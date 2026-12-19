@@ -31,6 +31,9 @@ import { BAC_S2_SVT_2025_OFFICE } from './bac-s2-svt-2025-office-du-bac.js';
 import { BAC_L_ANGLAIS_2025_OFFICE } from './bac-l-anglais-2025-office-du-bac.js';
 import { BAC_L_FRANCAIS_2026_OFFICE } from './bac-l-francais-2026-office-du-bac.js';
 import { BAC_L_PHILO_2026_OFFICE } from './bac-l-philo-2026-office-du-bac.js';
+import { BAC_S_PHILO_2026_OFFICE } from './bac-s-philo-2026-office-du-bac.js';
+import { BAC_L2_PC_2025_OFFICE } from './bac-l2-pc-2025-office-du-bac.js';
+import { BAC_STEG_ANGLAIS_2025_OFFICE } from './bac-steg-anglais-2025-office-du-bac.js';
 import { BAC_L_HG_2026_OFFICE } from './bac-l-hg-2026-office-du-bac.js';
 import { BAC_L_ANGLAIS_2026_OFFICE } from './bac-l-anglais-2026-office-du-bac.js';
 import { BAC_L2_SVT_2026_OFFICE } from './bac-l2-svt-2026-office-du-bac.js';
@@ -489,6 +492,9 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_L_ANGLAIS_2025_OFFICE,
   BAC_L_FRANCAIS_2026_OFFICE,
   BAC_L_PHILO_2026_OFFICE,
+  BAC_S_PHILO_2026_OFFICE,
+  BAC_L2_PC_2025_OFFICE,
+  BAC_STEG_ANGLAIS_2025_OFFICE,
   BAC_L_HG_2026_OFFICE,
   BAC_L_ANGLAIS_2026_OFFICE,
   BAC_L2_SVT_2026_OFFICE,
