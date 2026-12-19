@@ -82,8 +82,8 @@ export function renderAnnalesListView() {
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: 'Annales BFEM & Bac' }],
         {
-          title: 'DaradjiSN — Annales officielles BFEM & Baccalauréat',
-          text: `Sujets officiels (${allRangeLabel}) et corrigés détaillés sur DaradjiSN`
+          title: 'DaradjiSN — Annales BAC officielles & sujets d’entraînement BFEM',
+          text: `Annales BAC et sujets d’entraînement BFEM (${allRangeLabel}) avec corrigés détaillés sur DaradjiSN`
         }
       )}
 
@@ -96,7 +96,7 @@ export function renderAnnalesListView() {
             </div>
             <h1>Annales BFEM &amp; Baccalauréat</h1>
             <p class="muted">
-              Entraîne-toi sur les sujets officiels notés sur 20 points avec chronomètre calibré sur la durée réelle de l’épreuve, puis débloque le corrigé détaillé étape par étape.
+              Entraîne-toi sur les annales du BAC et les sujets d’entraînement type BFEM, notés sur 20 points avec chronomètre calibré sur la durée réelle de l’épreuve, puis débloque le corrigé détaillé étape par étape.
             </p>
           </div>
           <div class="cluster">
@@ -235,8 +235,8 @@ export function renderAnnaleDetailView(paperId) {
 export function bindAnnalesView(container, renderApp, paperId = null) {
   if (!paperId) {
     bindBreadcrumbShare(container, {
-      title: 'DaradjiSN — Annales officielles BFEM & Baccalauréat',
-      text: 'Sujets officiels 2020–2026 et corrigés détaillés sur DaradjiSN'
+      title: 'DaradjiSN — Annales BAC officielles & sujets d’entraînement BFEM',
+      text: 'Annales BAC et sujets d’entraînement BFEM 2020–2026 avec corrigés détaillés sur DaradjiSN'
     });
 
     container.querySelector('#annale-exam-filter')?.addEventListener('change', (e) => {
