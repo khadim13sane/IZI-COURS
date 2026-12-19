@@ -246,6 +246,82 @@ function renderDissertationCorrectionHtml(dc) {
   `;
 }
 
+
+/** Question numérotée (format officiel) : num « 1. », sous-questions a), b)… et barème aligné à droite. */
+function renderOfficialQuestion(q) {
+  const subs = Array.isArray(q.subs) && q.subs.length
+    ? `<ul class="ar-oq-subs">${q.subs.map((sq) => renderOfficialQuestion(sq)).join('')}</ul>`
+    : '';
+  return `
+    <li class="ar-oq">
+      <div class="ar-oq-row">
+        <span class="ar-oq-num">${escapeHtml(q.num || '')}</span>
+        <span class="ar-oq-text">${formatMathInline(q.text || '')}</span>
+        ${q.bareme ? `<span class="ar-oq-pts">(${escapeHtml(q.bareme)})</span>` : ''}
+      </div>
+      ${q.note ? `<p class="ar-oq-note">${formatMathInline(q.note)}</p>` : ''}
+      ${subs}
+    </li>
+  `;
+}
+
+function renderOfficialHeader(h, paper) {
+  if (!h) return '';
+  return `
+    <header class="ar-official-header" aria-label="En-tête officiel de l’épreuve">
+      <div class="ar-oh-grid">
+        <div class="ar-oh-col ar-oh-col--left">
+          <strong class="ar-oh-univ">${escapeHtml(h.institution)}</strong>
+          <strong class="ar-oh-office">${escapeHtml(h.office)}</strong>
+          <span class="ar-oh-contact">${escapeHtml(h.contact)}</span>
+        </div>
+        <div class="ar-oh-col ar-oh-col--center">
+          <span class="ar-oh-session">${escapeHtml(h.session)}</span>
+          <span class="ar-oh-group">${escapeHtml(h.groupe)}</span>
+        </div>
+        <div class="ar-oh-col ar-oh-col--right">
+          <span class="ar-oh-code">${escapeHtml(h.code)}</span>
+          <span>Durée : ${escapeHtml(h.duree)}</span>
+          <span>Séries : ${escapeHtml(h.series)} – ${escapeHtml(h.coef)}</span>
+        </div>
+      </div>
+      <h2 class="ar-oh-discipline">${escapeHtml(h.discipline)}</h2>
+      ${h.notice ? `<p class="ar-oh-notice">${escapeHtml(h.notice)}</p>` : ''}
+    </header>
+  `;
+}
+
+function renderInkSolution(blocks) {
+  if (!Array.isArray(blocks) || !blocks.length) return '';
+  return `
+    <div class="ar-ink">
+      ${blocks
+        .map(
+          (blk) => `
+        <section class="ar-ink-block">
+          ${blk.label ? `<h4 class="ar-ink-label">${escapeHtml(blk.label)}${blk.points ? `<span class="ar-ink-label-pts">${escapeHtml(blk.points)}</span>` : ''}</h4>` : ''}
+          ${(blk.items || [])
+            .map(
+              (it) => `
+            <div class="ar-ink-item">
+              <div class="ar-ink-body">
+                ${it.ref ? `<span class="ar-ink-ref">${escapeHtml(it.ref)}</span>` : ''}
+                <div class="ar-ink-content">${formatExerciseContent(it.body)}</div>
+              </div>
+              ${it.bareme ? `<span class="ar-ink-pts">${escapeHtml(it.bareme)}</span>` : ''}
+            </div>
+          `
+            )
+            .join('')}
+          ${blk.table ? renderDataTableHtml(blk.table) : ''}
+        </section>
+      `
+        )
+        .join('')}
+    </div>
+  `;
+}
+
 function renderSubjectExerciseBlock(ex, idx) {
   return `
     <article class="ar-exercise-card" id="ar-exo-${idx + 1}">
@@ -254,11 +330,12 @@ function renderSubjectExerciseBlock(ex, idx) {
         <h3>${escapeHtml(ex.title)}</h3>
         <div class="ar-exercise-badges">
           ${ex.wordCount ? `<span class="ar-meta-pill">${escapeHtml(ex.wordCount)}</span>` : ''}
-          ${ex.points ? `<span class="ar-points-badge">${escapeHtml(String(ex.points))} point${Number(ex.points) > 1 ? 's' : ''}</span>` : ''}
+          ${ex.pointsLabel ? `<span class="ar-points-badge">${escapeHtml(ex.pointsLabel)}</span>` : ex.points ? `<span class="ar-points-badge">${escapeHtml(String(ex.points))} point${Number(ex.points) > 1 ? 's' : ''}</span>` : ''}
         </div>
       </div>
 
       ${ex.intro ? `<p class="ar-exercise-intro">${formatMathInline(ex.intro)}</p>` : ''}
+      ${ex.introBlock ? `<div class="ar-statement-body">${formatExerciseContent(ex.introBlock)}</div>` : ''}
 
       ${
         ex.quoteBox
@@ -323,10 +400,13 @@ function renderSubjectExerciseBlock(ex, idx) {
                 .map(
                   (pt) => `
                 <div class="ar-subpart-block">
-                  ${pt.title ? `<h4 class="ar-subpart-title">${escapeHtml(pt.title)}</h4>` : ''}
+                  ${pt.title ? `<h4 class="ar-subpart-title"><span>${escapeHtml(pt.title)}</span>${pt.points ? `<span class="ar-subpart-pts">${escapeHtml(pt.points)}</span>` : ''}</h4>` : ''}
                   ${pt.intro ? `<p class="ar-exercise-intro">${formatMathInline(pt.intro)}</p>` : ''}
+                  ${pt.statement ? `<div class="ar-statement-body">${formatExerciseContent(pt.statement)}</div>` : ''}
                   ${
-                    Array.isArray(pt.questions) && pt.questions.length
+                    Array.isArray(pt.questions) && pt.questions.length && pt.questions[0] && pt.questions[0].num
+                      ? `<ul class="ar-oq-list">${pt.questions.map((q) => renderOfficialQuestion(q)).join('')}</ul>`
+                      : Array.isArray(pt.questions) && pt.questions.length
                       ? `<ol class="ar-question-list">
                           ${pt.questions
                             .map(
@@ -350,7 +430,9 @@ function renderSubjectExerciseBlock(ex, idx) {
       }
 
       ${
-        Array.isArray(ex.questions) && ex.questions.length
+        Array.isArray(ex.questions) && ex.questions.length && ex.questions[0] && ex.questions[0].num
+          ? `<ul class="ar-oq-list">${ex.questions.map((q) => renderOfficialQuestion(q)).join('')}</ul>`
+          : Array.isArray(ex.questions) && ex.questions.length
           ? `<ol class="ar-question-list">
               ${ex.questions
                 .map(
@@ -416,6 +498,10 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
       ${renderDataTableHtml(ex.solutionTable)}
 
       ${renderDissertationCorrectionHtml(ex.dissertationCorrection)}
+
+      ${renderInkSolution(ex.inkSolution)}
+
+      ${ex.erratum ? `<div class="ar-erratum"><strong>Vérification Daraji :</strong> ${formatMathInline(ex.erratum)}</div>` : ''}
 
       ${
         ex.docInterpretation
@@ -604,7 +690,7 @@ export function renderAnnalesReader(paperId) {
         </div>
 
         <!-- Feuille d'examen (Mode Papier permanent) -->
-        <article class="ar-sheet is-paper-mode" id="ar-sheet">
+        <article class="ar-sheet is-paper-mode${paper.officialHeader ? ' ar-sheet--official' : ''}" id="ar-sheet">
           <!-- Zone B : Page de garde / En-tête officiel -->
           <header class="ar-cover">
             <p class="ar-overline">DaradjiSN · Annales officielles du Sénégal</p>
@@ -640,6 +726,8 @@ export function renderAnnalesReader(paperId) {
                 <h2>Sujet officiel — ${escapeHtml(paper.exam)} ${paper.year} (${escapeHtml(paper.subjectLabel)})</h2>
               </div>
             </div>
+
+            ${renderOfficialHeader(paper.officialHeader, paper)}
 
             ${renderPaperSupportText(paper, typeEpreuve)}
 

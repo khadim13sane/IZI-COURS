@@ -24,6 +24,7 @@ import { BAC_L_HG_2022_2020 } from './bac-l-hg-2022-2020.js';
 import { BAC_L_ANGLAIS_2024_2022 } from './bac-l-anglais-2024-2022.js';
 import { BAC_L2_MATHS_2025_2022 } from './bac-l2-maths-2025-2022.js';
 import { BAC_G_ECO_GESTION_2024_2022 } from './bac-g-eco-gestion-2024-2022.js';
+import { BAC_S1_MATHS_2025_OFFICE } from './bac-s1-maths-2025-office-du-bac.js';
 
 export const BAC_S1_MATHS_2025 = {
   id: 'bac-s1-maths-2025-officiel',
@@ -713,6 +714,7 @@ export const BAC_G_ECO_2025 = {
 export const BAC_STRUCTURED_PAPERS = [
   ...BAC_S2_MATHS_PAPERS,
   BAC_S1_MATHS_2025,
+  BAC_S1_MATHS_2025_OFFICE,
   ...BAC_S1_MATHS_ARCHIVE,
   ...BAC_S2_PC_PAPERS,
   ...BAC_S1_PC_PAPERS,

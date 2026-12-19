@@ -7533,3 +7533,94 @@ ol.rich-list { list-style: decimal; }
   .katex-display { font-size: 1.1em; }
   .ped-box .katex-display, .formula-box .katex-display { font-size: 1.08em; }
 }
+
+/* =========================================================
+   AnnalesReader — format officiel Office du Bac
+   (en-tête 3 colonnes, questions numérotées, barème à droite,
+   corrigé en encre rouge professeur)
+   ========================================================= */
+.ar-official-header {
+  margin: 0 0 1.25rem;
+  padding: 0 0 0.9rem;
+  border-bottom: 2px solid #0D244D;
+  color: #0D244D;
+}
+:root[data-theme="dark"] .ar-official-header { color: #E2E8F0; border-bottom-color: #94A3B8; }
+.ar-oh-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.1fr;
+  gap: 0.75rem 1rem;
+  align-items: start;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.ar-oh-col { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.ar-oh-col--center { align-items: center; text-align: center; }
+.ar-oh-col--right { align-items: flex-end; text-align: right; }
+.ar-oh-univ { font-variant: small-caps; letter-spacing: 0.02em; font-size: 0.9rem; }
+.ar-oh-office { font-size: 1.02rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.ar-oh-contact { font-size: 0.78rem; opacity: 0.85; }
+.ar-oh-session { font-weight: 800; letter-spacing: 0.06em; }
+.ar-oh-group { font-weight: 800; text-decoration: underline; }
+.ar-oh-code { font-weight: 800; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.ar-oh-discipline {
+  margin: 0.9rem 0 0.35rem;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-decoration: underline;
+  letter-spacing: 0.12em;
+}
+.ar-oh-notice { margin: 0; font-size: 0.8rem; font-weight: 700; text-align: justify; line-height: 1.45; }
+@media (max-width: 640px) {
+  .ar-oh-grid { grid-template-columns: 1fr; }
+  .ar-oh-col--center, .ar-oh-col--right { align-items: flex-start; text-align: left; }
+}
+
+.ar-sheet--official .ar-exercise-head h3 { text-decoration: underline; letter-spacing: 0.02em; }
+.ar-subpart-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; text-decoration: underline; }
+.ar-subpart-title span:first-child { text-decoration: underline; }
+.ar-subpart-pts { font-weight: 800; text-decoration: none; white-space: nowrap; }
+
+/* Questions numérotées, barème aligné à droite */
+.ar-oq-list, .ar-oq-subs { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+.ar-oq-subs { margin-left: 1.6rem; }
+.ar-oq-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 0.55rem; align-items: baseline; line-height: 1.6; }
+.ar-oq-num { font-weight: 800; min-width: 1.4rem; }
+.ar-oq-pts { font-weight: 800; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.ar-oq-note { margin: 0.2rem 0 0 2rem; font-weight: 800; }
+@media (max-width: 520px) {
+  .ar-oq-row { grid-template-columns: auto minmax(0, 1fr); }
+  .ar-oq-pts { grid-column: 2; justify-self: end; }
+}
+
+/* Corrigé : encre rouge professeur */
+.ar-ink { --ink: #B91C1C; color: var(--ink); display: grid; gap: 1rem; margin-top: 0.75rem; }
+:root[data-theme="dark"] .ar-ink { --ink: #F87171; }
+.ar-ink .katex, .ar-ink .math-inline, .ar-ink .math-block { color: var(--ink) !important; }
+.ar-ink-label {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin: 0 0 0.4rem; color: var(--ink); font-size: 1rem; text-decoration: underline;
+}
+.ar-ink-label-pts { font-weight: 800; text-decoration: none; }
+.ar-ink-item {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.9rem; align-items: end;
+  padding: 0.35rem 0; border-bottom: 1px dashed color-mix(in srgb, var(--ink) 25%, transparent);
+}
+.ar-ink-body { display: flex; gap: 0.55rem; align-items: baseline; min-width: 0; }
+.ar-ink-ref { font-weight: 800; white-space: nowrap; }
+.ar-ink-content { min-width: 0; overflow-x: auto; line-height: 1.6; }
+.ar-ink-content p { margin: 0.2rem 0; }
+.ar-ink-content ul, .ar-ink-content ol { margin: 0.3rem 0; padding-left: 1.3rem; }
+.ar-ink-content strong { font-weight: 800; }
+.ar-ink-pts { font-weight: 800; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.ar-ink .ar-table-scroll { margin-top: 0.5rem; }
+.ar-ink .ar-table th, .ar-ink .ar-table td { color: var(--ink); text-align: center; }
+@media (max-width: 520px) {
+  .ar-ink-item { grid-template-columns: minmax(0, 1fr); }
+  .ar-ink-pts { justify-self: end; }
+}
+.ar-erratum {
+  margin-top: 0.9rem; padding: 0.6rem 0.8rem; border-left: 3px solid #D97706;
+  background: rgba(217, 119, 6, 0.08); border-radius: 6px; font-size: 0.86rem; line-height: 1.5;
+}
