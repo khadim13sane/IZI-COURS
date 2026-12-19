@@ -37,6 +37,10 @@ import { BAC_L2_SVT_2026_OFFICE } from './bac-l2-svt-2026-office-du-bac.js';
 import { BAC_S2_SVT_2026_OFFICE } from './bac-s2-svt-2026-office-du-bac.js';
 import { BAC_S1_MATHS_2026_OFFICE } from './bac-s1-maths-2026-office-du-bac.js';
 import { BAC_S2_MATHS_2026_OFFICE } from './bac-s2-maths-2026-office-du-bac.js';
+import { BAC_S1_PC_2026_OFFICE } from './bac-s1-pc-2026-office-du-bac.js';
+import { BAC_S2_PC_2026_OFFICE } from './bac-s2-pc-2026-office-du-bac.js';
+import { BAC_L2_PC_2026_OFFICE } from './bac-l2-pc-2026-office-du-bac.js';
+import { BAC_S1_SVT_2026_OFFICE } from './bac-s1-svt-2026-office-du-bac.js';
 
 export const BAC_PHILO_2025 = {
   id: 'bac-philo-2025-officiel',
@@ -488,6 +492,10 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_S2_SVT_2026_OFFICE,
   BAC_S1_MATHS_2026_OFFICE,
   BAC_S2_MATHS_2026_OFFICE,
+  BAC_S1_PC_2026_OFFICE,
+  BAC_S2_PC_2026_OFFICE,
+  BAC_L2_PC_2026_OFFICE,
+  BAC_S1_SVT_2026_OFFICE,
   ...BAC_L_ANGLAIS_2024_2022,
   ...BAC_L2_MATHS_2025_2022,
   BAC_G_ECO_2025,

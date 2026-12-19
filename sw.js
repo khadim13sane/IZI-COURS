@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v180';
+const CACHE_NAME = 'daraji-cache-v181';
 const ASSETS = [
   './',
   './index.html',
@@ -54,6 +54,10 @@ const ASSETS = [
   './src/data/annales/bac/bac-s2-svt-2026-office-du-bac.js',
   './src/data/annales/bac/bac-s1-maths-2026-office-du-bac.js',
   './src/data/annales/bac/bac-s2-maths-2026-office-du-bac.js',
+  './src/data/annales/bac/bac-s1-pc-2026-office-du-bac.js',
+  './src/data/annales/bac/bac-s2-pc-2026-office-du-bac.js',
+  './src/data/annales/bac/bac-l2-pc-2026-office-du-bac.js',
+  './src/data/annales/bac/bac-s1-svt-2026-office-du-bac.js',
   './src/data/annales/bac/bac-s2-pc-2025-2020.js',
   './src/data/annales/bac/bac-s1-pc-2025-2020.js',
   './src/data/annales/bac/bac-s2-svt-2024-2020.js',
