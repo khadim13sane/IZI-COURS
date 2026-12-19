@@ -1,0 +1,546 @@
+{
+  "id": "3eme-maths-09-angle-inscrit",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Angle inscrit",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Reconnaître un angle inscrit et l’angle au centre associé interceptant le même arc.",
+    "Appliquer le théorème de l’angle au centre pour calculer des mesures d’angles.",
+    "Utiliser l’égalité de deux angles inscrits interceptant le même arc et le cas particulier du diamètre.",
+    "Exploiter la propriété des angles opposés supplémentaires d’un quadrilatère inscrit dans un cercle."
+  ],
+  "prerequis": [
+    "Définition et propriétés du cercle, du rayon, du diamètre et d’une corde.",
+    "Somme des angles d’un triangle et propriétés du triangle isocèle.",
+    "Notion d’arc de cercle et d’angle au centre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la somme des mesures des angles d’un triangle quelconque ?",
+      "options": [
+        "90 degrés",
+        "180 degrés",
+        "360 degrés",
+        "270 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans tout triangle, la somme des mesures des angles intérieurs est toujours égale à 180 degrés."
+    },
+    {
+      "question": "Dans un triangle isocèle, que peut-on dire des angles à la base ?",
+      "options": [
+        "Ils sont complémentaires",
+        "Ils sont isométriques (égaux)",
+        "Ils sont supplémentaires",
+        "Ils mesurent toujours 60 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les angles adjacents à la base d'un triangle isocèle ont la même mesure."
+    },
+    {
+      "question": "Qu'appelle-t-on angle au centre dans un cercle ?",
+      "options": [
+        "Un angle dont le sommet est sur le cercle",
+        "Un angle dont le sommet est le centre du cercle",
+        "Un angle formé par deux tangentes",
+        "Un angle droit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un angle au centre a son sommet situé exactement au centre du cercle et ses côtés contiennent des rayons."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Notions fondamentales : Angle au centre et angle inscrit",
+      "introduction": [
+        "L'étude de la géométrie du cercle repose sur la position relative de ses éléments caractéristiques. Pour comprendre comment les angles se répartissent autour et sur un cercle, il est indispensable de définir rigoureusement les notions d'angle au centre et d'angle inscrit, qui constituent le socle de toute la trigonométrie circulaire au collège."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition de l'angle au centre",
+          "contenu": [
+            "On appelle angle au centre dans un cercle un angle dont le sommet est le centre de ce cercle. Les deux côtés de cet angle coupent le cercle en deux points distincts, définissant ainsi un arc de cercle intercepté par l'angle.",
+            "Considérons un cercle de centre $O$ et deux points $A$ et $B$ appartenant à ce cercle. L'angle $\\widehat{AOB}$ est un angle au centre. Il intercepte l'arc $\\widehat{AB}$ situé entre les points $A$ et $B$. Sa mesure est comprise entre $0^\\circ$ et $180^\\circ$ dans le cas d'un arc mineur.",
+            "L'utilisation des angles au centre permet de repérer des positions angulaires dans le plan muni d'un repère orthonormé ou sur des figures géométriques complexes rencontrées dans les épreuves du BFEM."
+          ],
+          "formules": [
+            "\\widehat{AOB} \\text{ est un angle au centre associé à l'arc } \\overset{\\frown}{AB}"
+          ],
+          "methode": {
+            "titre": "Identifier un angle au centre sur une figure complexe de géométrie planeuriennement correcte : \\n1. Repérer le centre $O$ du cercle.\\n2. Vérifier que le sommet de l'angle étudié coïncide avec $O$.\\n3. Identifier les points d'intersection des côtés de l'angle avec le cercle pour nommer l'arc intercepté."
+          },
+          "tableau": {
+            "headers": [
+              "Type d'élément",
+              "Position du sommet",
+              "Illustration géométrique"
+            ],
+            "rows": [
+              [
+                "Angle au centre",
+                "Au centre du cercle ($O$)",
+                "Sommet en $O$, côtés passant par deux points du cercle"
+              ],
+              [
+                "Arc intercepté",
+                "Sur la circonférence",
+                "Partie du cercle délimitée par les rayons"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Définition de l'angle inscrit",
+          "contenu": [
+            "Un angle inscrit dans un cercle est un angle dont le sommet est un point du cercle et dont les deux côtés contiennent des cordes de ce cercle. Cette configuration géométrique fondamentale relie des points de la circonférence entre eux.",
+            "Soit un cercle de centre $O$. Soient $A$, $M$ et $B$ trois points distincts situés sur ce cercle. L'angle $\\widehat{AMB}$ est un angle inscrit car son sommet $M$ appartient au cercle, et ses côtés sont les demi-droites $[MA)$ et $[MB)$.",
+            "Cet angle inscrit $\\widehat{AMB}$ intercepte le même arc $\\overset{\\frown}{AB}$ que l'angle au centre $\\widehat{AOB}$. C'est cette relation d'interception d'un même arc qui va permettre d'établir les théorèmes fondamentaux de ce chapitre."
+          ],
+          "attention": "Attention à ne pas confondre le sommet d'un angle inscrit (qui est sur le cercle) et le sommet d'un angle au centre (qui est le centre du cercle). Une confusion fréquente entraîne l'échec de la résolution au BFEM.",
+          "exemples_resolus": [
+            {
+              "titre": "Reconnaissance d'un angle inscrit",
+              "enonce": "Dans un cercle de centre $I$, $R$ et $S$ sont deux points du cercle et $T$ est un autre point du cercle. L'angle $\\widehat{RTS}$ est-il inscrit ?",
+              "etapes": [
+                "Vérifier la position du sommet $T$ : $T$ appartient au cercle de centre $I$.",
+                "Vérifier les côtés : les segments $[TR]$ et $[TS]$ sont des cordes du cercle.",
+                "Conclure : L'angle $\\widehat{RTS}$ est bien un angle inscrit interceptant l'arc $\\overset{\\frown}{RS}$."
+              ],
+              "conclusion": "L'angle $\\widehat{RTS}$ est un angle inscrit dans le cercle de centre $I$."
+            }
+          ],
+          "formules": [
+            "\\widehat{AMB} \\text{ est un angle inscrit interceptant l'arc } \\overset{\\frown}{AB}"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "2. Propriétés métriques : Théorème de l’angle au centre et égalités",
+      "introduction": [
+        "La liaison quantitative entre l'angle au centre et l'angle inscrit qui interceptent le même arc constitue l'un des théorèmes les plus puissants de la géométrie du collège. Elle permet de calculer des mesures d'angles sans trigonométrie complexe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Théorème fondamental de l'angle au centre",
+          "contenu": [
+            "Dans un cercle, la mesure d'un angle au centre est égale au double de la mesure de tout angle inscrit interceptant le même arc. Autrement dit, si $\\widehat{AOB}$ est l'angle au centre et $\\widehat{AMB}$ l'angle inscrit associé interceptant l'arc $\\overset{\\frown}{AB}$, alors $\\widehat{AOB} = 2 \\times \\widehat{AMB}$.",
+            "Cette propriété remarquable se démontre en distinguant plusieurs positions relatives du centre $O$ par rapport au triangle formé, notamment lorsque l'un des côtés de l'angle inscrit passe par le centre.",
+            "Pour exploiter ce théorème lors des exercices de composition, il faut toujours repérer l'arc commun intercepté par les deux angles concernés."
+          ],
+          "formules": [
+            "\\widehat{AOB} = 2\\widehat{AMB}"
+          ],
+          "methode": {
+            "titre": "Calculer la mesure d'un angle inscrit connaissant l'angle au centre :\\n1. Identifier l'arc intercepté en commun.\\n2. Écrire la relation du théorème : $\\widehat{AMB} = \\frac{1}{2} \\widehat{AOB}$.\\n3. Effectuer l'application numérique avec rigueur."
+          },
+          "tableau": {
+            "headers": [
+              "Type d'angle",
+              "Relation fondamentale",
+              "Conséquence directe"
+            ],
+            "rows": [
+              [
+                "Angle au centre $\\widehat{AOB}$",
+                "Double de l'angle inscrit",
+                "$\\widehat{AOB} = 2\\widehat{AMB}$"
+              ],
+              [
+                "Angle inscrit $\\widehat{AMB}$",
+                "Moitié de l'angle au centre",
+                "$\\widehat{AMB} = \\frac{1}{2}\\widehat{AOB}$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Démonstration du théorème de l'angle au centre",
+          "contenu": [
+            "La démonstration rigoureuse de la formule $\\widehat{AOB} = 2\\widehat{AMB}$ se fait par étapes successives. Plaçons-nous dans le cas particulier où le centre $O$ est situé sur l'un des côtés de l'angle inscrit, par exemple sur le segment $[MB]$.",
+            "Dans ce cas, le triangle $OAM$ est isocèle en $O$ car $OA = OM$ (ce sont des rayons du cercle). Par conséquent, les angles à la base $\\widehat{OMA}$ et $\\widehat{OAM}$ sont égaux.",
+            "L'angle $\\widehat{AOB}$ est un angle extérieur au triangle $OAM$ en $O$, il est donc égal à la somme des deux angles intérieurs non adjacents, soit $\\widehat{AOB} = \\widehat{OMA} + \\widehat{OAM} = 2\\widehat{OMA} = 2\\widehat{AMB}$. C'est exactement ce qu'il fallait démontrer."
+          ],
+          "demonstration": {
+            "titre": "Démonstration de l'angle au centre (O sur un côté)",
+            "etapes": [
+              "Soit $A$, $M$, $B$ trois points du cercle de centre $O$, avec $O$ sur le segment $[MB]$.",
+              "Le triangle $OAM$ est isocèle en $O$ car $OA = OM$ (rayons) : $\\widehat{OAM} = \\widehat{OMA} = \\widehat{AMB}$.",
+              "Dans $OAM$, la somme des angles donne $\\widehat{AOM} = 180° - 2\\widehat{AMB}$.",
+              "Les points $M$, $O$, $B$ sont alignés, donc $\\widehat{AOB} = 180° - \\widehat{AOM}$.",
+              "Ainsi $\\widehat{AOB} = 180° - (180° - 2\\widehat{AMB}) = 2\\widehat{AMB}$.",
+              "Conclusion : l'angle au centre mesure le double de l'angle inscrit qui intercepte le même arc."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Application directe du théorème",
+              "enonce": "Soit un cercle de centre $O$. $A$ et $B$ sont deux points du cercle et $M$ est un point du cercle tel que l'angle au centre $\\widehat{AOB}$ mesure $74^\\circ$. Calculer la mesure de l'angle inscrit $\\widehat{AMB}$.",
+              "etapes": [
+                "Rappeler la propriété liant l'angle au centre et l'angle inscrit interceptant le même arc : $\\widehat{AOB} = 2\\widehat{AMB}$.",
+                "Isoler l'angle inscrit recherché : $\\widehat{AMB} = \\frac{\\widehat{AOB}}{2}$.",
+                "Effectuer le calcul : $\\widehat{AMB} = \\frac{74^\\circ}{2} = 37^\\circ$."
+              ],
+              "conclusion": "L'angle inscrit $\\widehat{AMB}$ mesure $37^\\circ$."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Égalité de deux angles inscrits interceptant le même arc",
+          "contenu": [
+            "Une conséquence immédiate et fondamentale du théorème de l'angle au centre est que deux angles inscrits qui interceptent le même arc de cercle ont nécessairement la même mesure.",
+            "En effet, si $\\widehat{AMB}$ et $\\widehat{ANB}$ sont deux angles inscrits interceptant le même arc $\\overset{\\frown}{AB}$, alors chacun d'eux est égal à la moitié de l'angle au centre $\\widehat{AOB}$. On a donc $\\widehat{AMB} = \\frac{1}{2}\\widehat{AOB}$ et $\\widehat{ANB} = \\frac{1}{2}\\widehat{AOB}$, ce qui implique que $\\widehat{AMB} = \\widehat{ANB}$.",
+            "Cette propriété est largement utilisée en géométrie pour démontrer que des angles sont égaux, pour prouver que des points sont concycliques ou pour établir des configurations de triangles semblables lors des examens nationaux."
+          ],
+          "formules": [
+            "\\widehat{AMB} = \\widehat{ANB} \\text{ si et seulement s'ils interceptent le même arc } \\overset{\\frown}{AB}"
+          ],
+          "methode": {
+            "titre": "Démontrer l'égalité de deux angles dans un exercice :\\n1. Repérer les sommets des deux angles sur le cercle.\\n2. Identifier l'arc de cercle commun qu'ils interceptent.\\n3. Conclure directement par la propriété d'égalité des angles inscrits."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Cas particuliers et Quadrilatère inscriptible",
+      "introduction": [
+        "L'étude des angles inscrits se prolonge naturellement vers des configurations géométriques remarquables, telles que le triangle inscrit dans un demi-cercle et le quadrilatère inscriptible. Ces outils sont indispensables pour résoudre des problèmes de perpendicularité et de cyclicité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Triangle inscrit dans un demi-cercle et angle droit",
+          "contenu": [
+            "Si un triangle a pour sommets les extrémistés d'un diamètre d'un cercle et un troisième point situé sur ce cercle, alors ce triangle est rectangle. C'est le théorème du triangle inscrit dans un demi-cercle.",
+            "Considérons un cercle de diamètre $[AB]$ et un point $M$ appartenant au cercle, distinct de $A$ et $B$. L'angle au centre associé au diamètre est un angle plat, c'est-à-dire qu'il mesure $180^\\circ$. L'angle inscrit $\\widehat{AMB}$ intercepte ce même arc semi-circulaire.",
+            "D'après le théorème de l'angle au centre, la mesure de l'angle $\\widehat{AMB}$ est égale à la moitié de l'angle plat, soit $\\frac{180^\\circ}{2} = 90^\\circ$. Le triangle $AMB$ est donc rectangle en $M$."
+          ],
+          "formules": [
+            "\\text{Si } [AB] \\text{ est un diamètre et } M \\text{ sur le cercle, alors } \\widehat{AMB} = 90^\\circ"
+          ],
+          "methode": {
+            "titre": "Prouver qu'un triangle est rectangle en utilisant le cercle circonscrit :\\n1. Vérifier que le cercle circonscrit au triangle a pour diamètre l'un des côtés du triangle.\\n2. Conclure immédiatement que le troisième sommet forme un angle droit."
+          },
+          "tableau": {
+            "headers": [
+              "Configuration",
+              "Condition géométrique",
+              "Conséquence immédiate"
+            ],
+            "rows": [
+              [
+                "Diamètre et point sur le cercle",
+                "$[AB]$ diamètre, $M \\in \\mathcal{C}$",
+                "Triangle $AMB$ rectangle en $M$"
+              ],
+              [
+                "Angle droit et cercle",
+                "Triangle $AMB$ rectangle en $M$",
+                "Le cercle circonscrit a pour diamètre $[AB]$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Quadrilatère inscriptible et angles supplémentaires",
+          "contenu": [
+            "Un quadrilatère est dit inscriptible s'il existe un cercle qui passe par ses quatre sommets. Dans un quadrilatère inscriptible, les angles opposés sont supplémentaires, c'est-à-dire que la somme de leurs mesures est égale à $180^\\circ$.",
+            "Soit $ABCD$ un quadrilatère inscriptible dans un cercle de centre $O$. Les angles opposés $\\widehat{ABC}$ et $\\widehat{ADC}$ interceptent des arcs dont la somme forme le cercle entier ($360^\\circ$). Par conséquent, la relation $\\widehat{ABC} + \\widehat{ADC} = 180^\\circ$ est toujours vérifiée.",
+            "Cette propriété est une arme redoutable pour démontrer qu'un quadrilatère peut être inscrit dans un cercle ou pour calculer des angles inconnus dans des polygones complexes."
+          ],
+          "attention": "Attention : tous les quadrilatères ne sont pas inscriptibles. Un losange (qui n'est pas un carré) ou un parallélogramme quelconque ne sont pas inscriptibles dans un cercle.",
+          "exemples_resolus": [
+            {
+              "titre": "Calcul dans un quadrilatère inscriptible",
+              "enonce": "Soit $MNPQ$ un quadrilatère inscriptible tel que l'angle $\\widehat{MNP}$ mesure $65^\\circ$. Calculer la mesure de l'angle opposé $\\widehat{MQP}$.",
+              "etapes": [
+                "Rappeler la propriété des quadrilatères inscriptibles : les angles opposés sont supplémentaires.",
+                "Écrire l'égalité : $\\widehat{MNP} + \\widehat{MQP} = 180^\\circ$.",
+                "Isoler et calculer la valeur recherchée : $\\widehat{MQP} = 180^\\circ - 65^\\circ = 115^\\circ$."
+              ],
+              "conclusion": "L'angle opposé $\\widehat{MQP}$ mesure $115^\\circ$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul d'angles dans un cercle à Dakar",
+      "enonce": "Dans une école de Dakar, un professeur trace au tableau un cercle de centre $O$. $A$ et $B$ sont deux points du cercle tels que l'angle au centre $\\widehat{AOB} = 110^\\circ$. $M$ est un point du cercle n'appartenant pas au plus petit arc $\\overset{\\frown}{AB}$. Calculer la mesure de l'angle inscrit $\\widehat{AMB}$.",
+      "corrige_etapes": [
+        "On identifie l'angle au centre $\\widehat{AOB} = 110^\\circ$ et l'angle inscrit $\\widehat{AMB}$ qui interceptent le même arc $\\overset{\\frown}{AB}$.",
+        "On applique le théorème de l'angle au centre : $\\widehat{AOB} = 2\\widehat{AMB}$.",
+        "On en déduit : $\\widehat{AMB} = \\frac{\\widehat{AOB}}{2} = \\frac{110^\\circ}{2} = 55^\\circ$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle de centre O, points A et B sur le cercle, angle au centre AOB et point M sur le grand arc AB avec l'angle inscrit AMB."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utilisation d'un diamètre à Saint-Louis",
+      "enonce": "À Saint-Louis, lors d'un atelier de géométrie, on considère un cercle $\\mathcal{C}$ de diamètre $[EF]$ et de centre $I$. Soit $G$ un point du cercle $\\mathcal{C}$ distinct de $E$ et de $F$. Sachant que l'angle $\\widehat{FEG}$ mesure $40^\\circ$, calculer la mesure de l'angle $\\widehat{EGF}$ puis celle de l'angle $\\widehat{FIG}$.",
+      "corrige_etapes": [
+        "Le triangle $EFG$ est inscrit dans le cercle dont le diamètre est $[EF]$. D'après le théorème du triangle inscrit dans un demi-cercle, le triangle $EFG$ est rectangle en $G$. Donc $\\widehat{EGF} = 90^\\circ$.",
+        "Dans le triangle $EFG$ rectangle en $G$, la somme des angles aigus est égale à $90^\\circ$ : $\\widehat{FEG} + \\widehat{EFG} = 90^\\circ$. On en déduit $\\widehat{EFG} = 90^\\circ - 40^\\circ = 50^\\circ$.",
+        "L'angle $\\widehat{FIG}$ est l'angle au centre associé à l'angle inscrit $\\widehat{FEG}$ interceptant l'arc $\\overset{\\frown}{FG}$. Donc $\\widehat{FIG} = 2 \\times \\widehat{FEG} = 2 \\times 40^\\circ = 80^\\circ$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle avec diamètre [EF], point G sur le cercle formant le triangle EFG rectangle en G, et centre I."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Égalité d'angles inscrits",
+      "enonce": "Soit un cercle de centre $O$. $A$, $B$, $C$ et $D$ sont quatre points situés sur ce cercle dans cet ordre. Les cordes $[AC]$ et $[BD]$ se coupent en un point $I$ intérieur au cercle. Démontrer que les triangles $ABI$ et $DCJ$ [sic: $DCI$] sont semblables et que les angles $\\widehat{BAC}$ et $\\widehat{BDC}$ ont la même mesure.",
+      "corrige_etapes": [
+        "Les angles $\\widehat{BAC}$ et $\\widehat{BDC}$ sont deux angles inscrits dans le cercle qui interceptent le même arc $\\overset{\\frown}{BC}$.",
+        "D'après la propriété d'égalité des angles inscrits interceptant le même arc, on a immédiatement $\\widehat{BAC} = \\widehat{BDC}$.",
+        "De même, les angles $\\widehat{ACD}$ et $\\widehat{ABD}$ interceptent le même arc $\\overset{\\frown}{AD}$, donc $\\widehat{ACD} = \\widehat{ABD}$.",
+        "Les triangles $ABI$ et $DCI$ ont deux paires d'angles égaux et leurs angles opposés par le sommet en $I$ sont égaux, ce qui confirme leur similarité."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle avec quatre points **abcd** et cordes AC et BD se coupant à l'intérieur en I."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Quadrilatère inscriptible à Thiès",
+      "enonce": "Dans un club de mathématiques à Thiès, les élèves étudient un quadrilatère $MNOP$ inscrit dans un cercle. On donne l'angle $\\widehat{MNO} = 78^\\circ$ et l'angle $\\widehat{NOP} = 105^\\circ$. Calculer les mesures des angles $\\widehat{MPO}$ et $\\widehat{PMN}$.",
+      "corrige_etapes": [
+        "Le quadrilatère $MNOP$ est inscriptible dans un cercle. Par conséquent, ses angles opposés sont supplémentaires.",
+        "L'angle opposé à $\\widehat{MNO}$ est l'angle $\\widehat{MPO}$. On a donc $\\widehat{MNO} + \\widehat{MPO} = 180^\\circ$.",
+        "On calcule $\\widehat{MPO} = 180^\\circ - 78^\\circ = 102^\\circ$.",
+        "De même, l'angle opposé à $\\widehat{NOP}$ est l'angle $\\widehat{PMN}$. On a $\\widehat{NOP} + \\widehat{PMN} = 180^\\circ$.",
+        "On calcule $\\widehat{PMN} = 180^\\circ - 105^\\circ = 75^\\circ$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle contenant un quadrilatère inscriptible **mnop** avec les sommets sur la circonférence."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Problème type BFEM - Synthèse géométrique",
+      "enonce": "On considère un cercle $\\mathcal{C}$ de centre $O$ et de rayon $R$. Soit $[AB]$ un diamètre de ce cercle. Soit $M$ un point du cercle distinct de $A$ et de $B$. La bissectrice de l'angle $\\widehat{AMB}$ coupe le cercle en un point $N$. 1. Quelle est la nature du triangle $AMB$ ? Justifier. 2. Calculer la mesure de l'angle $\\widehat{ANB}$. 3. Démontrer que la droite $(ON)$ est perpendiculaire à la corde $(AB)$ [sic: corde AB].",
+      "corrige_etapes": [
+        "1. Le triangle $AMB$ est inscrit dans le cercle $\\mathcal{C}$ et son côté $[AB]$ est un diamètre de ce cercle. D'après le théorème du triangle inscrit dans un demi-cercle, le triangle $AMB$ est rectangle en $M$.",
+        "2. L'angle $\\widehat{AMB}$ mesure $90^\\circ$. La demi-droite $[MN)$ est la bissectrice de cet angle, donc l'angle $\\widehat{AMN} = \\frac{90^\\circ}{2} = 45^\\circ$. L'angle $\\widehat{ANB}$ est un angle inscrit qui intercepte l'arc $\\overset{\\frown}{AB}$ ? Attention, l'angle $\\widehat{ANB}$ intercepte l'arc $\\overset{\\frown}{AB}$ ? Non, l'angle $\\widehat{ANB}$ intercepte l'arc $\\overset{\\frown}{AB}$ complet ? Reprenons : $N$ est sur le cercle, l'angle $\\widehat{ANB}$ intercepte l'arc $\\overset{\\frown}{AB}$ qui est un demi-cercle, donc $\\widehat{ANB} = 90^\\circ$.",
+        "3. Le point $N$ est sur le cercle et $[AB]$ est un diamètre. Comme la bissectrice coupe l'arc $\\overset{\\frown}{AB}$ en son milieu, le rayon $(ON)$ est perpendiculaire à la corde $(AB)$ car il est l'axe de symétrie de la figure."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cercle avec diamètre AB, point M sur le cercle, bissectrice de AMB coupant le cercle en N, centre O."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le sommet d'un angle inscrit dans un cercle ?",
+      "options": [
+        "Le centre du cercle",
+        "Un point quelconque du plan",
+        "Un point situé sur le cercle",
+        "L'intersection de deux diamètres"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par définition, l'angle inscrit a son sommet placé directement sur la circonférence du cercle."
+    },
+    {
+      "question": "Si un angle au centre mesure 120 degrés, combien mesure l'angle inscrit associé interceptant le même arc ?",
+      "options": [
+        "240 degrés",
+        "120 degrés",
+        "60 degrés",
+        "30 degrés"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'angle inscrit mesure la moitié de l'angle au centre associé : 120 divisé par 2 donne 60 degrés."
+    },
+    {
+      "question": "Que peut-on dire de deux angles inscrits qui interceptent le même arc de cercle ?",
+      "options": [
+        "Ils sont complémentaires",
+        "Ils sont égaux",
+        "Ils sont supplémentaires",
+        "Leur somme fait 360 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux angles inscrits interceptant le même arc ont exactement la même mesure."
+    },
+    {
+      "question": "Quelle est la mesure de tout angle inscrit qui intercepte un demi-cercle (diamètre) ?",
+      "options": [
+        "45 degrés",
+        "90 degrés",
+        "180 degrés",
+        "360 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'angle au centre associé est un angle plat de 180 degrés, donc l'angle inscrit mesure la moitié, soit 90 degrés."
+    },
+    {
+      "question": "Dans un quadrilatère inscriptible, que dire des angles opposés ?",
+      "options": [
+        "Ils sont égaux",
+        "Ils sont complémentaires",
+        "Ils sont supplémentaires",
+        "Ils mesurent tous 90 degrés"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les angles opposés d'un quadrilatère inscriptible dans un cercle ont une somme égale à 180 degrés."
+    },
+    {
+      "question": "Si un triangle est inscrit dans un cercle avec un de ses côtés comme diamètre, le triangle est :",
+      "options": [
+        "Équilatéral",
+        "Rectangle",
+        "Quelconque",
+        "Obtusangle"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est le théorème du triangle inscrit dans un demi-cercle : il est toujours rectangle."
+    },
+    {
+      "question": "L'angle au centre associé à un arc de cercle a son sommet :",
+      "options": [
+        "Sur le cercle",
+        "Au centre du cercle",
+        "À l'extérieur du cercle",
+        "Sur une tangente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, l'angle au centre a son sommet au centre du cercle."
+    },
+    {
+      "question": "Si l'angle inscrit mesure 35 degrés, quelle est la mesure de l'angle au centre interceptant le même arc ?",
+      "options": [
+        "17,5 degrés",
+        "35 degrés",
+        "70 degrés",
+        "140 degrés"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'angle au centre est le double de l'angle inscrit : 35 multiplié par 2 donne 70 degrés."
+    },
+    {
+      "question": "Parmi ces figures, laquelle n'est pas toujours inscriptible dans un cercle ?",
+      "options": [
+        "Le carré",
+        "Le rectangle",
+        "Le losange quelconque",
+        "Le trapèze isocèle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un losange dont les angles ne sont pas droits ne peut pas être inscrit dans un cercle."
+    },
+    {
+      "question": "Deux cordes sécantes à l'intérieur d'un cercle forment des triangles qui sont :",
+      "options": [
+        "Isométriques",
+        "Semblables",
+        "Équilatéraux",
+        "Toujours rectangles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce à l'égalité des angles inscrits interceptant le même arc, les triangles formés ont leurs angles égaux deux à deux, ils sont donc semblables."
+    },
+    {
+      "question": "Quel théorème relie directement la mesure d'un angle au centre et d'un angle inscrit ?",
+      "options": [
+        "Le théorème de Pythagore",
+        "Le théorème de Thalès",
+        "Le théorème de l'angle au centre",
+        "Le théorème des milieux"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le théorème de l'angle au centre énonce que $\\widehat{AOB} = 2\\widehat{AMB}$."
+    }
+  ],
+  "fiche_memo": [
+    "Un angle au centre a son sommet au centre du cercle et mesure le double de l'angle inscrit associé interceptant le même arc.",
+    "Un angle inscrit a son sommet sur le cercle et ses côtés sont des cordes du cercle.",
+    "Deux angles inscrits qui interceptent le même arc de cercle ont exactement la même mesure.",
+    "Tout triangle inscrit dans un demi-cercle (dont un côté est un diamètre) est un triangle rectangle.",
+    "Dans un quadrilatère inscriptible dans un cercle, les angles opposés sont toujours supplémentaires (somme égale à 180 degrés).",
+    "La formule fondamentale du chapitre est : $\\widehat{AOB} = 2\\widehat{AMB}$.",
+    "Pour prouver qu'un quadrilatère est inscriptible, on peut montrer que deux angles opposés sont supplémentaires ou que deux angles s'appuyant sur le même segment sont égaux."
+  ],
+  "lexique": [
+    {
+      "terme": "Angle au centre",
+      "definition": "Angle géométrique dont le sommet est le centre du cercle."
+    },
+    {
+      "terme": "Angle inscrit",
+      "definition": "Angle dont le sommet est un point du cercle et dont les côtés contiennent des cordes du cercle."
+    },
+    {
+      "terme": "Arc intercepté",
+      "definition": "Partie de la circonférence du cercle située entre les points d'intersection des côtés d'un angle."
+    },
+    {
+      "terme": "Corde",
+      "definition": "Segment de droite joignant deux points distincts d'un cercle."
+    },
+    {
+      "terme": "Diamètre",
+      "definition": "Corde particulière passant par le centre du cercle, représentant la plus grande distance entre deux points du cercle."
+    },
+    {
+      "terme": "Quadrilatère inscriptible",
+      "definition": "Quadrilatère dont les quatre sommets appartiennent à un même cercle."
+    },
+    {
+      "terme": "Angles supplémentaires",
+      "definition": "Deux angles dont la somme des mesures est exactement égale à 180 degrés."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Théorème",
+      "front": "Quelle est la relation entre un angle au centre $\\widehat{AOB}$ et un angle inscrit $\\widehat{AMB}$ interceptant le même arc ?",
+      "back": "$\\widehat{AOB} = 2 \\times \\widehat{AMB}$"
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que peut-on dire de deux angles inscrits interceptant le même arc de cercle ?",
+      "back": "Ils ont la même mesure (ils sont égaux)."
+    },
+    {
+      "tag": "Cas particulier",
+      "front": "Quelle est la nature d'un triangle inscrit dans un cercle dont l'un des côtés est un diamètre ?",
+      "back": "C'est un triangle rectangle."
+    },
+    {
+      "tag": "Quadrilatère",
+      "front": "Quelle est la propriété des angles opposés d'un quadrilatère inscriptible dans un cercle ?",
+      "back": "Ils sont supplémentaires (leur somme vaut $180^\\circ$)."
+    },
+    {
+      "tag": "Définition",
+      "front": "Où se situe le sommet d'un angle inscrit par rapport au cercle ?",
+      "back": "Il est situé exactement sur le cercle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Où se situe le sommet d'un angle au centre par rapport au cercle ?",
+      "back": "Il est situé au centre du cercle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Chapitre complet sur l'angle inscrit et l'angle au centre destiné aux élèves de troisième pour la préparation du BFEM au Sénégal, incluant théorèmes, démonstrations, exemples résolus et exercices progressifs."
+}

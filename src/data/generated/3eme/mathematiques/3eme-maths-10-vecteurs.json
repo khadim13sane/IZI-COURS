@@ -1,0 +1,680 @@
+{
+  "id": "3eme-maths-10-vecteurs",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Vecteurs",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Utiliser la relation de Chasles et la caractérisation vectorielle du parallélogramme et du milieu.",
+    "Construire et calculer avec le produit d’un vecteur par un réel kvec{u}.",
+    "Démontrer le parallélisme de deux droites ou l’alignement de trois points par colinéarité."
+  ],
+  "prerequis": [
+    "Notion de segment, de droite et de demi-droite.",
+    "Propriétés du parallélogramme et du milieu d'un segment en géométrie plane.",
+    "Repérage cartésien simple dans le plan."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la nature d'un quadrilatère **abcd** dont les diagonales [AC] et [BD] ont le même milieu ?",
+      "options": [
+        "Un losange",
+        "Un parallélogramme",
+        "Un trapèze",
+        "Un rectangle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un quadrilatère dont les diagonales se coupent en leur milieu est par définition un parallélogramme."
+    },
+    {
+      "question": "Si I est le milieu du segment [AB], que peut-on dire des longueurs AI et AB ?",
+      "options": [
+        "AI = AB",
+        "AI = 2AB",
+        "AI = (1/2)AB",
+        "AI = AB / 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Puisque I est le milieu de [AB], la longueur AI est égale à la moitié de la longueur totale AB."
+    },
+    {
+      "question": "Que dire de deux droites (D1) et (D2) qui sont perpendiculaires à une même troisième droite (D3) ?",
+      "options": [
+        "Elles sont sécantes",
+        "Elles sont confondues",
+        "Elles sont parallèles entre elles",
+        "Elles sont perpendiculaires entre elles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Si deux droites sont perpendiculaires à une même troisième droite, alors elles sont parallèles entre elles."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Notions fondamentales sur les vecteurs",
+      "introduction": [
+        "L'étude des figures géométriques et des déplacements dans le plan trouve un outil puissant dans la notion de vecteur. En introduisant la direction, le sens et la norme, le vecteur permet de traduire mathématiquement le mouvement et la translation sans se limiter à de simples distances."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition et caractéristiques d'un vecteur",
+          "contenu": [
+            "Un vecteur est défini par trois caractéristiques fondamentales : sa direction, qui est celle de la droite support (ou de toute droite parallèle) ; son sens, qui indique de quel point vers quel point le déplacement s'effectue le long de cette direction ; et sa norme, qui représente la longueur du segment séparant l'origine de l'extrémité.",
+            "Soit A et B deux points distincts du plan. Le vecteur noté $\\vec{AB}$ a pour origine le point A et pour extrémité le point B. Sa norme est la distance AB, notée $|\\vec{AB}| = AB$. Deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont égaux s'ils ont la même direction, le même sens et la même norme, ce qui se traduit géométriquement par la construction d'un parallélogramme.",
+            "Le vecteur nul, noté $\\vec{0}$, est un vecteur particulier dont l'origine et l'extrémité confondues possèdent une norme nulle. Sa direction est indéterminée et son sens n'a pas d'importance. Pour tout point A du plan, on a $\\vec{AA} = \\vec{0}$, ce qui sert souvent de point de départ pour des simplifications vectorielles."
+          ],
+          "formules": [
+            "\\\\vec{AB} = \\\\vec{CD} \\\\iff **abdc** \\text{ est un parallélogramme}",
+            "|\\\\vec{AB}| = AB",
+            "\\\\vec{AA} = \\\\vec{0}"
+          ],
+          "tableau": {
+            "headers": [
+              "Caractéristique",
+              "Définition géométrique",
+              "Notation"
+            ],
+            "rows": [
+              [
+                "Direction",
+                "La droite support de l'objet",
+                "(AB)"
+              ],
+              [
+                "Sens",
+                "L'orientation de l'origine vers l'extrémité",
+                "De A vers B"
+              ],
+              [
+                "Norme",
+                "La distance entre l'origine et l'extrémité",
+                "$\\|\\vec{AB}\\|$ ou $AB$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Vecteurs opposés et somme vectorielle",
+          "contenu": [
+            "Le vecteur opposé d'un vecteur $\\vec{AB}$ est le vecteur $\\vec{BA}$, noté $-\\vec{AB}$. Il possède la même direction et la même norme que $\\vec{AB}$, mais son sens est strictement contraire. Ainsi, la somme d'un vecteur et de son opposé est toujours égale au vecteur nul, tradurant l'annulation d'un déplacement aller-retour.",
+            "La somme de deux vecteurs $\\vec{u}$ et $\\vec{v}$ s'obtient géométriquement en plaçant l'origine du second vecteur à l'extrémité du premier. Cette addition vectorielle est commutative et associative, ce qui permet de manipuler les expressions algébriques de la même manière que les nombres réels habituels.",
+            "L'utilisation des vecteurs permet de simplifier l'écriture des déplacements successifs dans le plan, ouvrant la voie à la célèbre relation de Chasles qui constitue le pilier central de tout calcul vectoriel au collège et au lycée."
+          ],
+          "formules": [
+            "\\\\vec{BA} = -\\\\vec{AB}",
+            "\\\\vec{AB} + \\\\vec{BA} = \\\\vec{0}"
+          ],
+          "methode": {
+            "titre": "Construire la somme de deux vecteurs par la règle du parallélogramme ou de l'extrémité commune"
+          },
+          "tableau": {
+            "headers": [
+              "Opération",
+              "Propriété algébrique",
+              "Interprétation géométrique"
+            ],
+            "rows": [
+              [
+                "Opposé",
+                "$\\vec{BA} = -\\vec{AB}$",
+                "Même norme, même direction, sens opposé"
+              ],
+              [
+                "Somme",
+                "$\\vec{u} + \\vec{v} = \\vec{v} + \\vec{u}$",
+                "Enchaînement de deux déplacements successifs"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "2. Relation de Chasles et applications géométriques",
+      "introduction": [
+        "La relation de Chasles est l'outil indispensable pour condenser des sommes de plusieurs vecteurs en un seul. Elle permet de franchir le pont entre la géométrie pure et le calcul algébrique vectoriel."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Énoncé et démonstration de la relation de Chasles",
+          "contenu": [
+            "Pour tous points A, B et C du plan, le vecteur obtenu en enchaînant le déplacement de A vers B puis de B vers C est directement le déplacement de A vers C. C'est la relation de Chasles, qui s'écrit de manière concise en faisant intervenir le point intermédiaire B.",
+            "Cette relation permet d'intercaler n'importe quel point du plan dans un vecteur donné, ce qui s'avère extrêmement pratique pour résoudre des équations vectorielles ou démontrer des propriétés d'alignement et de parallélisme lors des épreuves du BFEM.",
+            "La maîtrise de cette relation repose sur l'intuition du trajet : aller de la ville A à la ville C en passant par la ville B revient exactement au même que s'y rendre directement de A à C."
+          ],
+          "formules": [
+            "\\\\vec{AB} + \\\\vec{BC} = \\\\vec{AC}"
+          ],
+          "tableau": {
+            "headers": [
+              "Expression initiale",
+              "Intercalage du point M",
+              "Résultat avec Chasles"
+            ],
+            "rows": [
+              [
+                "$\\vec{AB}$",
+                "M",
+                "$\\vec{AM} + \\vec{MB}$"
+              ],
+              [
+                "$\\vec{CD}$",
+                "M",
+                "$\\vec{CM} + \\vec{MD}$"
+              ],
+              [
+                "$\\vec{EF}$",
+                "G",
+                "$\\vec{EG} + \\vec{GF}$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Caractérisation vectorielle du parallélogramme",
+          "contenu": [
+            "Un quadrilatère **abcd** est un parallélogramme si et seulement si ses côtés opposés sont égaux en tant que vecteurs, c'est-à-dire si $\\vec{AB} = \\vec{DC}$. Cette caractérisation est beaucoup plus rapide à manipuler que les définitions traditionnelles basées sur le parallélisme des deux paires de côtés.",
+            "On peut également utiliser l'égalité des vecteurs diagonaux ou l'égalité des vecteurs issus d'un même sommet pour caractériser un parallélogramme. Cette approche vectorielle simplifie grandement la rédaction des exercices de géométrie dans le plan.",
+            "Il est crucial de respecter l'ordre des lettres dans la nomination du quadrilatère : **abcd** est un parallélogramme signifie que $\\vec{AB} = \\vec{DC}$ et non $\\vec{AB} = \\vec{CD}$."
+          ],
+          "formules": [
+            "**abcd** \\text{ est un parallélogramme } \\\\iff \\\\vec{AB} = \\\\vec{DC}"
+          ],
+          "tableau": {
+            "headers": [
+              "Type de quadrilatère",
+              "Caractérisation vectorielle équivalente"
+            ],
+            "rows": [
+              [
+                "Parallélogramme **abcd**",
+                "$\\vec{AB} = \\vec{DC}$"
+              ],
+              [
+                "Parallélogramme **abdc**",
+                "$\\vec{AB} = \\vec{CD}$"
+              ],
+              [
+                "Autre formulation",
+                "$\\vec{AB} + \\vec{AD} = \\vec{AC} \\text{ (règle du parallélogramme)}$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Caractérisation vectorielle du milieu d'un segment",
+          "contenu": [
+            "Soit I un point du plan et [AB] un segment. Le point I est le milieu du segment [AB] si et seulement si les vecteurs $\\vec{AI}$ et $\\vec{IB}$ sont égaux. Cette égalité traduit à la fois l'égalité des distances et l'appartenance à la même direction.",
+            "Une autre formulation fondamentale très utilisée au BFEM exprime le milieu I à l'aide d'une somme vectorielle depuis n'importe quel point M du plan : $\\vec{MA} + \\vec{MB} = 2\\vec{MI}$. En particulier, si M est confondu avec I, on retrouve $\\vec{IA} + \\vec{IB} = \\vec{0}$.",
+            "Cette dernière égalité est la condition nécessaire et suffisante la plus efficace pour démontrer qu'un point est le milieu d'un segment dans un exercice de calcul vectoriel."
+          ],
+          "formules": [
+            "I \\text{ est le milieu de } [AB] \\\\iff \\\\vec{AI} = \\\\vec{IB}",
+            "I \\text{ est le milieu de } [AB] \\\\iff \\\\vec{IA} + \\\\vec{IB} = \\\\vec{0}",
+            "\\forall M, \\\\vec{MA} + \\\\vec{MB} = 2\\\\vec{MI}"
+          ],
+          "tableau": {
+            "headers": [
+              "Propriété géométrique",
+              "Traduction vectorielle équivalente"
+            ],
+            "rows": [
+              [
+                "I milieu de [AB]",
+                "$\\vec{AI} = \\vec{IB}$"
+              ],
+              [
+                "I milieu de [AB]",
+                "$\\vec{IA} + \\vec{IB} = \\vec{0}$"
+              ],
+              [
+                "Relation de Leibniz simplifiée (I milieu de [AB], M quelconque)",
+                "$\\vec{MA} + \\vec{MB} = 2\\vec{MI}$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Multiplication d'un vecteur par un nombre réel",
+      "introduction": [
+        "Multiplier un vecteur par un nombre réel permet d'étirer, de réduire ou d'inverser le sens de ce vecteur tout en conservant sa direction initiale. C'est l'outil fondamental pour définir la colinéarité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Définition et propriétés du produit k.vec{u}",
+          "contenu": [
+            "Soit $\\vec{u}$ un vecteur non nul et $k$ un nombre réel non nul. Le produit du vecteur $\\vec{u}$ par le réel $k$, noté $k\\vec{u}$, est un vecteur dont la direction est la même que celle de $\\vec{u}$, dont la norme est égale au produit de $|k|$ par la norme de $\\vec{u}$, et dont le sens est celui de $\\vec{u}$ si $k > 0$, ou le sens contraire si $k < 0$.",
+            "Si $k = 0$ ou si $\\vec{u} = \\vec{0}$, alors $k\\vec{u} = \\vec{0}$. Les règles de calcul algébrique usuelles s'appliquent : distributivité par rapport à l'addition des nombres réels ou par rapport à l'addition des vecteurs.",
+            "Cette opération permet de modéliser des agrandissements et des réductions de déplacements dans le plan, ce qui trouve des applications directes dans le théorème de Thalès vectoriel."
+          ],
+          "formules": [
+            "|k\\vec{u}| = |k| \\times |\\vec{u}|",
+            "k(\\vec{u} + \\vec{v}) = k\\vec{u} + k\\vec{v}",
+            "(k + l)\\vec{u} = k\\vec{u} + l\\vec{u}"
+          ],
+          "tableau": {
+            "headers": [
+              "Valeur du réel k",
+              "Effet sur le sens de k\\vec{u}",
+              "Effet sur la norme"
+            ],
+            "rows": [
+              [
+                "k > 1",
+                "Même sens",
+                "Augmentation de la longueur"
+              ],
+              [
+                "0 < k < 1",
+                "Même sens",
+                "Réduction de la longueur"
+              ],
+              [
+                "k = -1",
+                "Sens opposé",
+                "Conservation de la longueur (opposé)"
+              ],
+              [
+                "k < 0",
+                "Sens opposé",
+                "Modification selon la valeur absolue de k"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Notion de colinéarité de deux vecteurs",
+          "contenu": [
+            "Deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont dits colinéaires s'il existe un nombre réel $k$ tel que $\\vec{v} = k\\vec{u}$ (ou $\\vec{u} = k\\vec{v}$ dans le cas où $\\vec{u} \\neq \\vec{0}$). Géométriquement, cela signifie que les deux vecteurs ont la même direction, c'est-à-dire que leurs supports sont parallèles ou confondus.",
+            "Par convention, le vecteur nul $\\vec{0}$ est colinéaire à n'importe quel vecteur du plan, car on peut écrire $\\vec{0} = 0\\vec{u}$. La colinéarité est la notion clé permettant de caractériser à la fois le parallélisme de deux droites et l'alignement de trois points.",
+            "Pour prouver que deux vecteurs sont colinéaires, il suffit de mettre en évidence le facteur de proportionalité $k$ reliant leurs expressions vectorielles."
+          ],
+          "formules": [
+            "\\vec{u} \\text{ et } \\vec{v} \\text{ colinéaires } \\\\iff \\exists k \\in \\mathbb{R}, \\vec{v} = k\\vec{u}"
+          ],
+          "tableau": {
+            "headers": [
+              "Relation vectorielle",
+              "Conséquence géométrique directe"
+            ],
+            "rows": [
+              [
+                "$\\vec{v} = k\\vec{u}$",
+                "Les vecteurs ont la même direction (colinéaires)"
+              ],
+              [
+                "$\\vec{AB} = k\\vec{CD}$",
+                "Les droites (AB) et (CD) sont parallèles"
+              ],
+              [
+                "$\\vec{AB} = k\\vec{AC}$",
+                "Les points A, B et C sont alignés"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "4. Applications de la colinéarité au BFEM",
+      "introduction": [
+        "Les épreuves du BFEM exigent une maîtrise rigoureuse des critères de colinéarité pour résoudre des problèmes d'alignement de points et de parallélisme de droites sans passer systématiquement par un repère."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Parallélisme de deux droites",
+          "contenu": [
+            "Soit (AB) et (CD) deux droites distinctes du plan. Les droites (AB) et (CD) sont parallèles si et seulement si les vecteurs $\\vec{AB}$ et $\\vec{CD}$ sont colinéaires, c'est-à-dire s'il existe un réel $k$ tel que $\\vec{AB} = k\\vec{CD}$.",
+            "Cette propriété permet de démontrer qu'un quadrilatère est un trapèze (une seule paire de côtés opposés parallèles) ou de vérifier le positionnement relatif de segments dans une figure complexe.",
+            "Attention à ne pas confondre parallélisme et égalité : des vecteurs colinéaires n'ont pas forcément la même longueur, seul le coefficient de proportionnalité importe."
+          ],
+          "formules": [
+            "(AB) \\parallel (CD) \\\\iff \\\\vec{AB} = k\\vec{CD} \\text{ avec } k \\neq 0"
+          ],
+          "methode": {
+            "titre": "Démontrer que deux droites sont parallèles"
+          },
+          "tableau": {
+            "headers": [
+              "Objectif",
+              "Condition vectorielle suffisante",
+              "Conclusion géométrique"
+            ],
+            "rows": [
+              [
+                "Montrer (AB) || (CD)",
+                "Trouver $k$ tel que $\\vec{AB} = k\\vec{CD}$",
+                "Les droites (AB) et (CD) sont parallèles"
+              ],
+              [
+                "Montrer **abcd** trapèze",
+                "$\\vec{AB} = k\\vec{DC} \\text{ avec } AB \\neq DC$",
+                "Le quadrilatère **abcd** est un trapèze"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Alignement de trois points",
+          "contenu": [
+            "Trois points distincts A, B et C du plan sont alignés si et seulement si les vecteurs $\\vec{AB}$ et $\\vec{AC}$ sont colinéaires. En effet, dire que ces vecteurs sont colinéaires signifie que leurs droites supports (qui passent toutes deux par le point A) sont confondues.",
+            "Pour le prouver, on cherche un nombre réel $k$ tel que $\\vec{AB} = k\\vec{AC}$ (ou toute autre combinaison faisant intervenir les trois points). C'est la méthode reine en géométrie vectorielle au BFEM pour valider ou infirmer un alignement.",
+            "Cette approche évite les erreurs de lecture graphique et fournit une preuve mathématique absolue, indépendante de la précision du dessin."
+          ],
+          "formules": [
+            "A, B, C \\text{ alignés } \\\\iff \\\\vec{AB} = k\\vec{AC} \\text{ avec } k \\in \\mathbb{R}"
+          ],
+          "tableau": {
+            "headers": [
+              "Objectif",
+              "Condition vectorielle",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "Alignement de A, B, C",
+                "$\\vec{AB} = k\\vec{AC}$",
+                "Les points A, B, C appartiennent à la même droite"
+              ],
+              [
+                "Non alignement",
+                "$\\vec{AB} \\neq k\\vec{AC}$",
+                "Les points forment un triangle ABC non aplati"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Utilisation de la relation de Chasles",
+      "enonce": "Soit A, B, C et D quatre points du plan. Simplifier l'expression vectorielle suivante : $\\vec{u} = \\vec{AB} + \\vec{BC} + \\vec{CD}$.",
+      "corrige_etapes": [
+        "On observe l'expression initiale : \\vec{u} = \\vec{AB} + \\vec{BC} + \\vec{CD}.",
+        "On applique la relation de Chasles sur les deux premiers termes : \\vec{AB} + \\vec{BC} = \\vec{AC}.",
+        "L'expression devient alors : \\vec{u} = \\vec{AC} + \\vec{CD}.",
+        "On applique à nouveau la relation de Chasles : \\vec{AC} + \\vec{CD} = \\vec{AD}.",
+        "Conclusion : \\vec{u} = \\vec{AD}."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Caractérisation vectorielle du milieu",
+      "enonce": "Soit [EF] un segment de longueur 6 cm et I son milieu. 1) Exprimer la relation vectorielle entre $\\vec{EI}$ et $\\vec{IF}$. 2) Calculer la norme du vecteur $\\vec{EI}$.",
+      "corrige_etapes": [
+        "Puisque I est le milieu du segment [EF], les vecteurs \\vec{EI} et \\vec{IF} ont la même direction, le même sens et la même norme.",
+        "On a donc l'égalité vectorielle : \\vec{EI} = \\vec{IF}.",
+        "Pour la norme, on sait que |\\vec{EI}| = EI = EF / 2.",
+        "Application numérique : EI = 6 / 2 = 3 cm.",
+        "Conclusion : \\vec{EI} = \\vec{IF} et |\\vec{EI}| = 3 cm."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Segment [EF] horizontal de 6 cm avec son milieu I et les vecteurs égaux tracés."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Démonstration d'un parallélogramme",
+      "enonce": "Soit A, B, C et D quatre points du plan tels que $\\vec{AB} = \\vec{DC}$. Démontrer que le quadrilatère **abcd** est un parallélogramme.",
+      "corrige_etapes": [
+        "On rappelle l'hypothèse de l'énoncé : \\vec{AB} = \\vec{DC}.",
+        "L'égalité de ces deux vecteurs signifie qu'ils ont la même direction, le même sens et la même norme.",
+        "Dire que \\vec{AB} = \\vec{DC} implique que les segments [AD] et [BC] ont le même milieu, ou que les côtés [AB] et [DC] sont parallèles et de même longueur.",
+        "Par définition géométrique, un quadrilatère dont une paire de côtés opposés est parallèle et de même longueur est un parallélogramme.",
+        "Conclusion : le quadrilatère **abcd** est bien un parallélogramme."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Parallélogramme **abcd** avec les vecteurs \\vec{AB} et \\vec{DC} indiqués par des flèches parallèles."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Alignement de trois points par colinéarité",
+      "enonce": "Soit A, B et C trois points du plan. On suppose que $\\vec{AB} = -\\frac{3}{2}\\vec{AC}$. Que peut-on en déduire pour les points A, B et C ?",
+      "corrige_etapes": [
+        "On analyse la relation vectorielle donnée : \\vec{AB} = -\\frac{3}{2}\\vec{AC}.",
+        "Cette égalité est de la forme \\vec{AB} = k\\vec{AC} avec le nombre réel k = -3/2.",
+        "Puisque les vecteurs \\vec{AB} et \\vec{AC} sont reliés par un coefficient réel k, ils sont colinéaires.",
+        "Ces deux vecteurs ayant le point A en commun comme origine, leurs droites supports confondues passent par A.",
+        "Conclusion : les points A, B et C sont alignés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Problème type BFEM de calcul vectoriel",
+      "enonce": "Dans un plan, on considère un triangle RST. Soit M le milieu du segment [RS] et N le point tel que $\\vec{RN} = \\frac{1}{3}\\vec{RT}$. Exprimer le vecteur $\\vec{MN}$ en fonction des vecteurs $\\vec{RS}$ et $\\vec{RT}$.",
+      "corrige_etapes": [
+        "On écrit le vecteur \\vec{MN} en faisant intervenir le point R grâce à la relation de Chasles : \\vec{MN} = \\vec{MR} + \\vec{RN}.",
+        "Puisque M est le milieu de [RS], on a \\vec{MR} = -\\frac{1}{2}\\vec{RS}.",
+        "L'énoncé donne directement \\vec{RN} = \\frac{1}{3}\\vec{RT}.",
+        "En substituant ces expressions dans la décomposition de \\vec{MN}, on obtient : \\vec{MN} = -\\frac{1}{2}\\vec{RS} + \\frac{1}{3}\\vec{RT}.",
+        "Conclusion : \\vec{MN} = -\\frac{1}{2}\\vec{RS} + \\frac{1}{3}\\vec{RT}."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Triangle RST avec le point M milieu de [RS] et le point N sur le segment [RT]."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que vaut la somme vectorielle \\vec{AB} + \\vec{BC} selon la relation de Chasles ?",
+      "options": [
+        "\\vec{AC}",
+        "\\vec{CA}",
+        "\\vec{BB}",
+        "\\vec{BA}"
+      ],
+      "correctIndex": 0,
+      "explanation": "La relation de Chasles permet d'éliminer le point intermédiaire B pour obtenir \\vec{AC}."
+    },
+    {
+      "question": "Quel est l'opposé du vecteur \\vec{EF} ?",
+      "options": [
+        "\\vec{EF}",
+        "\\vec{FE}",
+        "2\\vec{EF}",
+        "-\\vec{FE}"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'opposé de \\vec{EF} est le vecteur \\vec{FE}, c'est-à-dire $-\\vec{EF}$."
+    },
+    {
+      "question": "Si I est le milieu de [AB], quelle égalité vectorielle est vraie ?",
+      "options": [
+        "\\vec{AI} = \\vec{BI}",
+        "\\vec{AI} = -\\vec{IB}",
+        "\\vec{AI} = \\vec{IB}",
+        "\\vec{AI} = 2\\vec{IB}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le milieu I divise le segment en deux vecteurs de même direction, même sens et même norme : \\vec{AI} = \\vec{IB}."
+    },
+    {
+      "question": "Que dire de deux vecteurs \\vec{u} et \\vec{v} tels que \\vec{v} = -3\\vec{u} ?",
+      "options": [
+        "Ils sont orthogonaux",
+        "Ils sont colinéaires",
+        "Ils sont égaux",
+        "Ils ont la même norme"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'existence d'un réel k tel que \\vec{v} = k\\vec{u} caractérise la colinéarité de deux vecteurs."
+    },
+    {
+      "question": "Si \\vec{AB} = \\vec{CD}, que peut-on affirmer pour le quadrilatère **abdc** ?",
+      "options": [
+        "C'est un carré",
+        "C'est un losange",
+        "C'est un parallélogramme",
+        "C'est un trapèze"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'égalité \\vec{AB} = \\vec{CD} (attention à l'ordre des sommets **abdc**) caractérise le parallélogramme."
+    },
+    {
+      "question": "Quelle est la condition vectorielle pour que trois points A, B et C soient alignés ?",
+      "options": [
+        "\\vec{AB} = \\vec{AC}",
+        "\\vec{AB} = k\\vec{AC}",
+        "\\vec{AB} + \\vec{AC} = \\vec{0}",
+        "|\\vec{AB}| = |\\vec{AC}|"
+      ],
+      "correctIndex": 1,
+      "explanation": "La colinéarité des vecteurs \\vec{AB} et \\vec{AC} est la condition nécessaire et suffisante d'alignement."
+    },
+    {
+      "question": "Que vaut le produit 0 \\times \\vec{u} pour n'importe quel vecteur \\vec{u} ?",
+      "options": [
+        "Le vecteur \\vec{u}",
+        "Le nombre 0",
+        "Le vecteur nul \\vec{0}",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplier un vecteur par le nombre réel 0 donne toujours le vecteur nul \\vec{0}."
+    },
+    {
+      "question": "Si (AB) et (CD) sont deux droites parallèles, que dire des vecteurs \\vec{AB} et \\vec{CD} ?",
+      "options": [
+        "Ils sont colinéaires",
+        "Ils sont opposés",
+        "Ils ont forcément la même norme",
+        "Leur somme est nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des droites parallèles ont des vecteurs directeurs colinéaires."
+    },
+    {
+      "question": "Que vaut la somme \\vec{IA} + \\vec{IB} lorsque I est le milieu du segment [AB] ?",
+      "options": [
+        "\\vec{AB}",
+        "\\vec{0}",
+        "2\\vec{AB}",
+        "-\\vec{AB}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque \\vec{IA} et \\vec{IB} sont opposés, leur somme est égale au vecteur nul."
+    },
+    {
+      "question": "Si k < 0, le vecteur k\\vec{u} a quel sens par rapport à \\vec{u} ?",
+      "options": [
+        "Le même sens",
+        "Un sens perpendiculaire",
+        "Le sens contrair",
+        "Un sens nul"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un coefficient négatif inverse le sens du vecteur initial."
+    },
+    {
+      "question": "Quel est le résultat de la simplification \\vec{AB} + \\vec{BC} + \\vec{CD} + \\vec{DA} ?",
+      "options": [
+        "\\vec{AC}",
+        "\\vec{BD}",
+        "\\vec{0}",
+        "2\\vec{AC}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par Chasles en boucle fermée, \\vec{AB} + \\vec{BC} + \\vec{CD} + \\vec{DA} = \\vec{AA} = \\vec{0}."
+    }
+  ],
+  "fiche_memo": [
+    "Un vecteur est caractérisé par sa direction, son sens et sa norme.",
+    "Relation de Chasles : \\vec{AB} + \\vec{BC} = \\vec{AC} pour tous points A, B et C.",
+    "L'opposé du vecteur \\vec{AB} est \\vec{BA}, soit -\\vec{AB}.",
+    "Caractérisation du parallélogramme : **abcd** est un parallélogramme \\iff \\vec{AB} = \\vec{DC}.",
+    "Caractérisation du milieu : I est le milieu de [AB] \\iff \\vec{AI} = \\vec{IB} \\iff \\vec{IA} + \\vec{IB} = \\vec{0}.",
+    "Colinéarité : \\vec{u} et \\vec{v} sont colinéaires s'il existe un réel k tel que \\vec{v} = k\\vec{u}.",
+    "Alignement : A, B, C sont alignés \\iff \\vec{AB} et \\vec{AC} sont colinéaires.",
+    "Parallélisme : (AB) || (CD) \\iff \\vec{AB} et \\vec{CD} sont colinéaires."
+  ],
+  "lexique": [
+    {
+      "terme": "Vecteur",
+      "definition": "Objet mathématique caractérisé par une direction, un sens et une norme, modélisant un déplacement dans le plan."
+    },
+    {
+      "terme": "Norme",
+      "definition": "Longueur d'un vecteur, représentant la distance entre son origine et son extrémité."
+    },
+    {
+      "terme": "Vecteur nul",
+      "definition": "Vecteur dont l'origine et l'extrémité sont confondues, noté \\vec{0}, de norme nulle."
+    },
+    {
+      "terme": "Relation de Chasles",
+      "definition": "Propriété fondamentale permettant d'additionner deux vecteurs en enchaînant leurs extrémités : \\vec{AB} + \\vec{BC} = \\vec{AC}."
+    },
+    {
+      "terme": "Colinéarité",
+      "definition": "Propriété de deux vecteurs ayant la même direction, traduisible par une relation de proportionnalité \\vec{v} = k\\vec{u}."
+    },
+    {
+      "terme": "Vecteurs opposés",
+      "definition": "Deux vecteurs de même direction et de même norme mais de sens contraires, dont la somme est le vecteur nul."
+    },
+    {
+      "terme": "Milieu d'un segment",
+      "definition": "Point équidistant des extrémités du segment, caractérisé vectoriellement par \\vec{IA} + \\vec{IB} = \\vec{0}."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quelles sont les trois caractéristiques d'un vecteur ?",
+      "back": "La direction, le sens et la norme."
+    },
+    {
+      "tag": "Théorème",
+      "front": "Que énonce la relation de Chasles pour trois points A, B et C ?",
+      "back": "$\\vec{AB} + \\vec{BC} = \\vec{AC}$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelle est la condition vectorielle pour que **abcd** soit un parallélogramme ?",
+      "back": "$\\vec{AB} = \\vec{DC}$"
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Que vaut la somme $\\vec{AI} + \\vec{IB}$ si I est le milieu de [AB] ?",
+      "back": "Le vecteur nul $\\vec{0}$"
+    },
+    {
+      "tag": "Définition",
+      "front": "Quand dit-on que deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont colinéaires ?",
+      "back": "S'il existe un réel $k$ tel que $\\vec{v} = k\\vec{u}$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment démontrer que trois points A, B et C sont alignés ?",
+      "back": "En montrant que les vecteurs $\\vec{AB}$ et $\\vec{AC}$ sont colinéaires ($\\vec{AB} = k\\vec{AC}$)"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Chapitre exhaustif sur les vecteurs en classe de troisième : relation de Chasles, milieux, parallélogramme, produit par un réel, colinéarité, alignement et parallélisme."
+}

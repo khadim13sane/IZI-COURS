@@ -1,0 +1,618 @@
+{
+  "id": "3eme-maths-12-reperage",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Repérage dans le plan",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Calculer les coordonnées d’un vecteur et du milieu d’un segment en repère orthonormé.",
+    "Calculer la distance entre deux points dans un repère orthonormé.",
+    "Tester la colinéarité et l’orthogonalité de deux vecteurs à l'aide de leurs coordonnées.",
+    "Déterminer l’équation réduite d’une droite passant par deux points, parallèle ou perpendiculaire à une autre."
+  ],
+  "prerequis": [
+    "Notion de repère du plan et lecture graphique des coordonnées d'un point.",
+    "Calculs de base sur les fractions et les racines carrées.",
+    "Propriétés des droites et notions de proportionnalité."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le milieu du segment $[AB]$ avec $A(2 ; 3)$ et $B(6 ; 7)$ ?",
+      "options": [
+        "$(4 ; 5)$",
+        "$(8 ; 10)$",
+        "$(-2 ; -2)$",
+        "$(2 ; 2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les coordonnées du milieu sont données par la formule $((x_A+x_B)/2 ; (y_A+y_B)/2)$, ce qui donne $((2+6)/2 ; (3+7)/2) = (4 ; 5)$."
+    },
+    {
+      "question": "Que vaut la racine carrée de $16 + 9$ ?",
+      "options": [
+        "7",
+        "5",
+        "25",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "On calcule d'abord la somme $16 + 9 = 25$, puis la racine carrée de $25$ qui est égale à $5$."
+    },
+    {
+      "question": "Si deux droites ont le même coefficient directeur, elles sont :",
+      "options": [
+        "Sécantes",
+        "Perpendiculaires",
+        "Parallèles",
+        "Confondues"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux droites non verticales ayant le même coefficient directeur sont strictement parallèles ou confondues."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Outils vectoriels dans le repère orthonormé",
+      "introduction": [
+        "L'étude analytique du plan repose sur la mise en correspondance des figures géométriques avec des nombres réels grâce à un repère. Dans un repère orthonormé, le vecteur devient un outil de calcul puissant permettant de caractériser les translations, les directions et les configurations géométriques complexes sans recourir uniquement à la géométrie pure."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Coordonnées d'un vecteur et égalité vectorielle",
+          "contenu": [
+            "Soient $A(x_A ; y_A)$ et $B(x_B ; y_B)$ deux points du plan muni d'un repère $(O, \\vec{i}, \\vec{j})$. Le vecteur $\\vec{AB}$ caractérise le déplacement du point $A$ vers le point $B$. Ses coordonnées s'obtiennent en soustrayant les coordonnées du point d'origine de celles du point d'arrivée.",
+            "Cette définition analytique permet de traduire rigoureusement des propriétés géométriques en relations algébriques. Ainsi, dire que deux vecteurs sont égaux revient à dire que leurs coordonnées respectives sont égales, ce qui se traduit par un système de deux équations simples à résoudre.",
+            "La maîtrise de cette notion est indispensable pour aborder l'étude des quadrilatères particuliers, car prouver qu'un quadrilatère est un parallélogramme se ramène souvent à établir l'égalité de deux vecteurs bien choisis."
+          ],
+          "formules": [
+            "\\vec{AB} \\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix}",
+            "\\vec{u} = \\vec{v} \\iff \\begin{cases} x = x' \\\\ y = y' \\end{cases}"
+          ],
+          "methode": {
+            "titre": "Calculer les coordonnées d'un vecteur à partir de deux points ordinaires ou littéraux : écrire explicitement la formule en partant des abscisses puis des ordonnées, ne jamais inverser les rôles de l'origine et de l'extrémité, et regrouper les termes soigneusement pour éviter les erreurs de signe."
+          },
+          "tableau": {
+            "headers": [
+              "Notion",
+              "Expression algébrique",
+              "Interprétation géométrique"
+            ],
+            "rows": [
+              [
+                "Vecteur $\\vec{AB}$",
+                "(x_B - x_A ; y_B - y_A)",
+                "Déplacement de A vers B"
+              ],
+              [
+                "Égalité vectorielle",
+                "x = x' et y = y'",
+                "Même direction, même sens, même norme"
+              ],
+              [
+                "Vecteur nul $\\vec{0}$",
+                "(0 ; 0)",
+                "Origine et extrémité confondues"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Coordonnées du milieu d'un segment",
+          "contenu": [
+            "Le calcul des coordonnées du milieu d'un segment est une application directe du calcul vectoriel dans le plan. Si $M$ est le milieu du segment $[AB]$, alors le vecteur $\\vec{AM}$ est égal au vecteur $\\vec{MB}$, ou encore le vecteur $\\vec{OA} + \\vec{OB} = 2\\vec{OM}$.",
+            "Analytiquement, cela signifie que l'abscisse du milieu est la moyenne arithmétique des abscisses des extrémités, et son ordonnée est la moyenne arithmétique de leurs ordonnées. Ce résultat s'applique directement dans de nombreux problèmes d'alignement ou de symétrie.",
+            "Il est fréquent de commettre des erreurs de signe lors du calcul avec des nombres négatifs. Il convient donc de systématiser l'écriture des parenthèses lors des substitutions numériques."
+          ],
+          "formules": [
+            "x_M = \\frac{x_A + x_B}{2}",
+            "y_M = \\frac{y_A + y_B}{2}"
+          ],
+          "tableau": {
+            "headers": [
+              "Point concerné",
+              "Abscisse",
+              "Ordonnée"
+            ],
+            "rows": [
+              [
+                "Extrémité A",
+                "x_A",
+                "y_A"
+              ],
+              [
+                "Extrémité B",
+                "x_B",
+                "y_B"
+              ],
+              [
+                "Milieu M",
+                "(x_A + x_B)/2",
+                "(y_A + y_B)/2"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Distance entre deux points en repère orthonormé",
+          "contenu": [
+            "La distance entre deux points $A$ et $B$, notée $AB$, représente la longueur du segment $[AB]$. Dans un repère orthonormé, cette distance se calcule à l'aide d'une formule découlant directement du théorème de Pythagore appliqué dans un triangle rectangle bien choisi.",
+            "Le carré de la distance $AB$ est égal à la somme des carrés des différences des coordonnées. La distance elle-même est toujours un nombre positif ou nul, ce qui garantit la cohérence physique et géométrique de la mesure.",
+            "Attention à ne pas oublier la racine carrée finale ni à inverser les carrés des différences, car l'ordre à l'intérieur du carré n'importe pas puisque $(x_B - x_A)^2 = (x_A - x_B)^2$."
+          ],
+          "formules": [
+            "AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}"
+          ],
+          "methode": {
+            "titre": "Calculer la distance AB : poser la formule générale, remplacer les variables par les coordonnées numériques, effectuer les soustractions, élever chaque résultat au carré, sommer les valeurs obtenues et enfin appliquer la racine carrée."
+          },
+          "tableau": {
+            "headers": [
+              "Étape",
+              "Opération",
+              "Exemple pour A(1;2) et B(4;6)"
+            ],
+            "rows": [
+              [
+                "1. Différences",
+                "x_B - x_A et y_B - y_A",
+                "4 - 1 = 3 et 6 - 2 = 4"
+              ],
+              [
+                "2. Carrés",
+                "$(x_B - x_A)^2$ et $(y_B - y_A)^2$",
+                "$3^2 = 9$ et $4^2 = 16$"
+              ],
+              [
+                "3. Somme",
+                "Somme des carrés",
+                "9 + 16 = 25"
+              ],
+              [
+                "4. Racine",
+                "Racine carrée de la somme",
+                "$\\sqrt{25} = 5$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "2. Colinéarité et orthogonalité de deux vecteurs",
+      "introduction": [
+        "L'analyse des positions relatives des droites et des points dans le plan s'appuie sur deux notions fondamentales : la colinéarité, qui traduit le parallélisme et l'alignement, et l'orthogonalité, qui traduit la perpendicularité. L'utilisation des coordonnées permet de transformer ces propriétés géométriques en tests algébriques précis."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Caractérisation analytique de la colinéarité",
+          "contenu": [
+            "Deux vecteurs non nuls $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont colinéaires s'il existe un nombre réel $k$ tel que $\\vec{u} = k\\vec{v}$. Analytiquement, cette condition se traduit par l'égalité des produits en croix des coordonnées, c'est-à-dire le déterminant des deux vecteurs.",
+            "Le déterminant de deux vecteurs $\\vec{u}$ et $\\vec{v}$ est le nombre réel défini par $xy' - x'y$. Lorsque ce déterminant est nul, les vecteurs sont colinéaires. Cette propriété est essentielle pour démontrer que trois points $A$, $B$ et $C$ sont alignés en étudiant la colinéarité de $\\vec{AB}$ et $\\vec{AC}$.",
+            "Il est primordial de veiller à l'ordre des coordonnées dans le calcul du déterminant pour ne pas inverser le signe et fausser la conclusion de l'exercice d'examen."
+          ],
+          "formules": [
+            "\\det(\\vec{u}, \\vec{v}) = xy' - x'y = 0",
+            "\\vec{u} \\text{ et } \\vec{v} \\text{ colinéaires } \\iff xy' - x'y = 0"
+          ],
+          "tableau": {
+            "headers": [
+              "Condition sur le déterminant",
+              "Relation vectorielle",
+              "Interprétation géométrique"
+            ],
+            "rows": [
+              [
+                "xy' - x'y = 0",
+                "$\\vec{u} = k\\vec{v}$",
+                "Vecteurs colinéaires (droites parallèles ou points alignés)"
+              ],
+              [
+                "$xy' - x'y \\neq 0$",
+                "Aucun réel k",
+                "Vecteurs non colinéaires (droites sécantes)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Caractérisation analytique de l'orthogonalité",
+          "contenu": [
+            "Dans un repère orthonormé, deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont orthogonaux si et seulement si le produit scalaire de ces deux vecteurs est nul. Analytiquement, cette condition s'exprime par la somme des produits de leurs coordonnées respectives.",
+            "Cette relation, $xx' + yy' = 0$, permet de caractériser l'orthogonalité sans avoir à calculer des longueurs ou à appliquer la réciproque du théorème de Pythagore de manière laborieuse. C'est l'outil privilégié pour démontrer qu'un triangle est rectangle en un point donné.",
+            "Attention à ne pas confondre le test de colinéarité ($xy' - x'y = 0$) avec le test d'orthogonalité ($xx' + yy' = 0$). Une confusion fréquente consiste à additionner les termes pour la colinéarité ou à faire un produit en croix pour l'orthogonalité."
+          ],
+          "formules": [
+            "\\vec{u} \\perp \\vec{v} \\iff xx' + yy' = 0"
+          ],
+          "tableau": {
+            "headers": [
+              "Propriété",
+              "Formule analytique",
+              "Application géométrique"
+            ],
+            "rows": [
+              [
+                "Colinéarité",
+                "xy' - x'y = 0",
+                "Alignement de points / Parallélisme"
+              ],
+              [
+                "Orthogonalité",
+                "xx' + yy' = 0",
+                "Perpendicularité / Triangle rectangle"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Équations de droites dans le plan",
+      "introduction": [
+        "Toute droite du plan non parallèle à l'axe des ordonnées peut être représentée par une relation algébrique liant l'abscisse et l'ordonnée de chacun de ses points. L'étude de l'équation réduite d'une droite constitue un pont remarquable entre l'algèbre et la géométrie analytique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Équation réduite d'une droite et coefficient directeur",
+          "contenu": [
+            "Une droite non parallèle à l'axe des ordonnées admet une équation réduite de la forme $y = mx + p$, où $m$ est le coefficient directeur (ou pente) et $p$ est l'ordonnée à l'origine. Le coefficient directeur indique la direction et la pente de la droite par rapport à l'axe horizontal.",
+            "Si l'on connaît deux points distincts $A(x_A ; y_A)$ et $B(x_B ; y_B)$ appartenant à la droite (avec $x_A \\neq x_B$), le coefficient directeur $m$ se calcule en faisant le rapport de la variation des ordonnées sur la variation des abscisses. L'ordonnée à l'origine $p$ se déduit ensuite en remplaçant $x$ et $y$ par les coordonnées de l'un des points.",
+            "Il est impératif de vérifier que $x_A \\neq x_B$ avant d'appliquer la formule du coefficient directeur, car une droite verticale possède une équation de la forme $x = c$ et n'admet pas d'équation réduite."
+          ],
+          "formules": [
+            "y = mx + p",
+            "m = \\frac{y_B - y_A}{x_B - x_A}"
+          ],
+          "methode": {
+            "titre": "Déterminer l'équation d'une droite passant par deux points : calculer d'abord le coefficient directeur m à l'aide des coordonnées des deux points, puis injecter m et les coordonnées de l'un des points dans l'équation y = mx + p pour résoudre l'équation d'inconnue p."
+          },
+          "tableau": {
+            "headers": [
+              "Type de droite",
+              "Forme de l'équation",
+              "Coefficient directeur m"
+            ],
+            "rows": [
+              [
+                "Droite quelconque non verticale",
+                "y = mx + p",
+                "m = (y_B - y_A) / (x_B - x_A)"
+              ],
+              [
+                "Droite horizontale",
+                "y = p",
+                "m = 0"
+              ],
+              [
+                "Droite verticale",
+                "x = c",
+                "Non défini"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Parallélisme et perpendicularité de droites",
+          "contenu": [
+            "Les positions relatives de deux droites dans le plan se traduisent directement sur leurs équations réduites. Soient deux droites $(D) : y = mx + p$ et $(D') : y = m'x + p'$.",
+            "Les droites $(D)$ et $(D')$ sont parallèles si et seulement si elles ont le même coefficient directeur, c'est-à-dire $m = m'$. Si de plus leurs ordonnées à l'origine sont égales ($p = p'$), les deux droites sont confondues.",
+            "Dans un repère orthonormé, les droites $(D)$ et $(D')$ sont perpendiculaires si et seulement si le produit de leurs coefficients directeurs est égal à $-1$, soit $m \\times m' = -1$. Cette condition découle directement de l'orthogonalité de leurs vecteurs directeurs respectifs."
+          ],
+          "formules": [
+            "(D) \\parallel (D') \\iff m = m'",
+            "(D) \\perp (D') \\iff m \\times m' = -1"
+          ],
+          "tableau": {
+            "headers": [
+              "Position relative",
+              "Condition sur les coefficients directeurs",
+              "Condition sur les ordonnées à l'origine"
+            ],
+            "rows": [
+              [
+                "Parallèles strictes",
+                "m = m'",
+                "$p \\neq p'$"
+              ],
+              [
+                "Confondues",
+                "m = m'",
+                "p = p'"
+              ],
+              [
+                "Perpendiculaires",
+                "$m \\times m' = -1$",
+                "Aucune restriction"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculs de coordonnées et de distances à Dakar",
+      "enonce": "Dans un repère orthonormé $(O, \\vec{i}, \\vec{j})$, on considère les points $A(1 ; 2)$, $B(4 ; 6)$ et $C(-2 ; 4)$. 1. Calculer les coordonnées des vecteurs $\\vec{AB}$ et $\\vec{AC}$. 2. Calculer la distance $AB$. 3. Déterminer les coordonnées du milieu $I$ du segment $[BC].$",
+      "corrige_etapes": [
+        "1. Coordonnées de $\\vec{AB}$ : $\\vec{AB}(4 - 1 ; 6 - 2)$, soit $\\vec{AB}(3 ; 4)$.",
+        "Coordonnées de $\\vec{AC}$ : $\\vec{AC}(-2 - 1 ; 4 - 2)$, soit $\\vec{AC}(-3 ; 2)$.",
+        "2. Calcul de la distance $AB$ : $AB = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$.",
+        "3. Coordonnées du milieu $I$ de $[BC]$ : $x_I = \\frac{4 + (-2)}{2} = \\frac{2}{2} = 1$ et $y_I = \\frac{6 + 4}{2} = \\frac{10}{2} = 5$. Ainsi, $I(1 ; 5)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Test de colinéarité et alignement",
+      "enonce": "Soient les points $E(-1 ; 1)$, $F(2 ; 3)$ et $G(8 ; 7)$ dans un repère orthonormé. 1. Calculer les coordonnées des vecteurs $\\vec{EF}$ et $\\vec{EG}$. 2. Les points $E$, $F$ et $G$ sont-ils alignés ? Justifier.",
+      "corrige_etapes": [
+        "1. Calcul des vecteurs : $\\vec{EF}(2 - (-1) ; 3 - 1) = \\vec{EF}(3 ; 2)$ et $\\vec{EG}(8 - (-1) ; 7 - 1) = \\vec{EG}(9 ; 6)$.",
+        "2. Test de colinéarité via le déterminant : $\\det(\\vec{EF}, \\vec{EG}) = (3 \\times 6) - (2 \\times 9) = 18 - 18 = 0$.",
+        "Conclusion : Le déterminant est nul, donc les vecteurs $\\vec{EF}$ et $\\vec{EG}$ sont colinéaires. Les points $E$, $F$ et $G$ partagent un point commun ($E$) et ont des vecteurs directeurs colinéaires, ils sont donc alignés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Nature d'un triangle à Thiès",
+      "enonce": "Dans un repère orthonormé, on donne les points $A(-1 ; 1)$, $B(3 ; -1)$ et $C(1 ; 5)$. 1. Calculer les distances $AB$, $AC$ et $BC$. 2. En déduire la nature du triangle $ABC$. 3. Vérifier ce résultat en utilisant le produit scalaire des vecteurs $\\vec{AB}$ et $\\vec{AC}$.",
+      "corrige_etapes": [
+        "1. Calcul des distances : $AB = \\sqrt{(3 - (-1))^2 + (-1 - 1)^2} = \\sqrt{4^2 + (-2)^2} = \\sqrt{16 + 4} = \\sqrt{20}$.",
+        "$AC = \\sqrt{(1 - (-1))^2 + (5 - 1)^2} = \\sqrt{2^2 + 4^2} = \\sqrt{4 + 16} = \\sqrt{20}$.",
+        "$BC = \\sqrt{(1 - 3)^2 + (5 - (-1))^2} = \\sqrt{(-2)^2 + 6^2} = \\sqrt{4 + 36} = \\sqrt{40}$.",
+        "2. On constate que $AB^2 = 20$, $AC^2 = 20$ et $BC^2 = 40$. Comme $AB^2 + AC^2 = 20 + 20 = 40 = BC^2$, d'après la réciproque du théorème de Pythagore, le triangle $ABC$ est rectangle et isocèle en $A$.",
+        "3. Utilisation des vecteurs : $\\vec{AB}(4 ; -2)$ et $\\vec{AC}(2 ; 4)$. Test d'orthogonalité : $(4 \\times 2) + ((-2) \\iv 4)$ attention $((-2) \\times 4) = 8 - 8 = 0$. Le produit scalaire est nul, donc $\\vec{AB} \\perp \\vec{AC}$, ce qui confirme que le triangle est rectangle en $A$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Représentation graphique d'un triangle rectangle isocèle dans un repère orthonormé avec les sommets A, B et C."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Recherche d'équation de droite à Saint-Louis",
+      "enonce": "On considère deux points $M(2 ; 3)$ et $N(4 ; 7)$ dans un repère orthonormé. 1. Déterminer l'équation réduite de la droite $(MN)$. 2. Soit $(D)$ la droite d'équation $y = -\\frac{1}{2}x + 3$. Les droites $(MN)$ et $(D)$ sont-elles perpendiculaires ? Justifier.",
+      "corrige_etapes": [
+        "1. Détermination de l'équation de $(MN)$ : La droite n'étant pas verticale car $2 \\neq 4$, son equation est de la forme $y = mx + p$. Le coefficient directeur est $m = \\frac{y_N - y_M}{x_N - x_M} = \\frac{7 - 3}{4 - 2} = \\frac{4}{2} = 2$.",
+        "L'équation est donc de la forme $y = 2x + p$. En remplaçant par les coordonnées de $M(2 ; 3)$, on obtient $3 = 2(2) + p$, soit $3 = 4 + p$, ce qui donne $p = -1$. L'équation réduite de $(MN)$ est $y = 2x - 1$.",
+        "2. Test de perpendicularité : Le coefficient directeur de $(MN)$ est $m = 2$ et celui de $(D)$ est $m' = -\\frac{1}{2}$. On calcule le produit $m \\times m' = 2 \\times \\left(-\\frac{1}{2}\\right) = -1$.",
+        "Conclusion : Le produit des coefficients directeurs est égal à $-1$, donc les droites $(MN)$ et $(D)$ sont perpendiculaires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse type BFEM",
+      "enonce": "Dans le plan muni d'un repère orthonormé $(O, \\vec{i}, \\vec{j})$, on donne les points $A(-2 ; 1)$, $B(2 ; 3)$ et $C(4 ; -1)$. 1. Placer ces points et calculer les coordonnées des vecteurs $\\vec{AB}$ et $\\vec{BC}$. 2. Démontrer que le quadrilatère $OABC$ n'est pas un parallélogramme mais que $AB = BC$. 3. Déterminer l'équation de la droite $(AB)$. 4. Soit $D$ le point tel que $ABCD$ soit un parallélogramme. Calculer les coordonnées de $D$.",
+      "corrige_etapes": [
+        "1. Coordonnées des vecteurs : $\\vec{AB}(2 - (-2) ; 3 - 1) = \\vec{AB}(4 ; 2)$ et $\\vec{BC}(4 - 2 ; -1 - 3) = \\vec{BC}(2 ; -4)$.",
+        "2. Pour que $OABC$ soit un parallélogramme, il faudrait $\\vec{OA} = \\vec{CB}$. Or $\\vec{OA}(-2 ; 1)$ et $\\vec{CB}(4 - 2 ; -1 - 3) = (2 ; -4)$, ce qui est différent, donc $OABC$ n'est pas un parallélogramme. Calcul de $AB$ et $BC$ : $AB = \\sqrt{4^2 + 2^2} = \\sqrt{20}$ et $BC = \\sqrt{2^2 + (-4)^2} = \\sqrt{20}$, donc $AB = BC$.",
+        "3. Équation de $(AB)$ : $m = \\frac{3 - 1}{2 - (-2)} = \\frac{2}{4} = \\frac{1}{2}$. L'équation est $y = \\frac{1}{2}x + p$. Avec $A(-2 ; 1)$, $1 = \\frac{1}{2}(-2) + p \\implies 1 = -1 + p \\implies p = 2$. L'équation est $y = \\frac{1}{2}x + 2$.",
+        "4. Coordonnées de $D(x_D ; y_D)$ tel que $ABCD$ soit un parallélogramme : on a $\\vec{AB} = \\dc{DC}$ ou $\\vec{AD} = \\vec{BC}$. Avec $\\vec{AD} = \\vec{BC}$, on a $x_D - (-2) = 2 \\implies x_D + 2 = 2 \\implies x_D = 0$ et $y_D - 1 = -4 \\implies y_D = -3$. Ainsi, $D(0 ; -3)$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Figure géométrique complète plaçant les points A, B, C et le point D pour former le parallélogramme **abcd**."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la formule correcte des coordonnées du vecteur \\vec{AB} ?",
+      "options": [
+        "$(x_A - x_B ; y_A - y_B)$",
+        "$(x_B - x_A ; y_B - y_A)$",
+        "$(\\frac{x_A + x_B}{2} ; \\frac{y_A + y_B}{2})$",
+        "$(x_A + x_B ; y_A + y_B)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les coordonnées d'un vecteur s'obtiennent toujours en soustrayant les coordonnées de l'origine de celles de l'extrémité."
+    },
+    {
+      "question": "Si $A(1 ; 2)$ et $B(3 ; 4)$, quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "options": [
+        "$(2 ; 2)$",
+        "$(-2 ; -2)$",
+        "$(4 ; 6)$",
+        "$(2 ; -2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On calcule $3 - 1 = 2$ pour l'abscisse et $4 - 2 = 2$ pour l'ordonnée."
+    },
+    {
+      "question": "Comment calcule-t-on l'abscisse du milieu $M$ de $[AB]$ ?",
+      "options": [
+        "$x_B - x_A$",
+        "$\\frac{x_A - x_B}{2}$",
+        "$\\frac{x_A + x_B}{2}$",
+        "$x_A \\times x_B$"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'abscisse du milieu est la moyenne arithmétique des abscisses des extrémités."
+    },
+    {
+      "question": "Dans un repère orthonormé, la distance $AB$ est égale à :",
+      "options": [
+        "$(x_B - x_A) + (y_B - y_A)$",
+        "\\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}",
+        "\\sqrt{(x_B + x_A)^2 + (y_B + y_A)^2}",
+        "$(x_B - x_A)^2 + (y_B - y_A)^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La distance découle du théorème de Pythagore avec la racine carrée de la somme des carrés des différences."
+    },
+    {
+      "question": "Deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont colinéaires si :",
+      "options": [
+        "$xx' + yy' = 0$",
+        "$xy' - x'y = 0$",
+        "$xx' - yy' = 0$",
+        "$xy' + x'y = 0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La condition analytique de colinéarité est l'annulation du déterminant $xy' - x'y = 0$."
+    },
+    {
+      "question": "Deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont orthogonaux si :",
+      "options": [
+        "$xy' - x'y = 0$",
+        "$xx' + yy' = 0$",
+        "$x + x' = 0$",
+        "$y = y'$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La condition analytique d'orthogonalité dans un repère orthonormé est la nullité du produit scalaire $xx' + yy' = 0$."
+    },
+    {
+      "question": "Que représente le nombre $p$ dans l'équation réduite d'une droite $y = mx + p$ ?",
+      "options": [
+        "Le coefficient directeur",
+        "L'ordonnée à l'origine",
+        "L'abscisse à l'origine",
+        "La pente de la droite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le nombre $p$ est l'ordonnée du point d'intersection de la droite avec l'axe des ordonnées."
+    },
+    {
+      "question": "Si deux droites ont pour équations $y = 3x + 1$ et $y = 3x - 5$, elles sont :",
+      "options": [
+        "Sécantes",
+        "Perpendiculaires",
+        "Parallèles",
+        "Confondues"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elles ont le même coefficient directeur ($m = 3$) et des ordonnées à l'origine différentes, donc elles sont strictement parallèles."
+    },
+    {
+      "question": "Quelle est la condition sur les coefficients directeurs $m$ et $m'$ de deux droites perpendiculaires ?",
+      "options": [
+        "$m = m'$",
+        "$m + m' = 0$",
+        "$m \\times m' = -1$",
+        "$m \\times m' = 1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux droites non verticales sont perpendiculaires si et seulement si le produit de leurs pentes vaut $-1$."
+    },
+    {
+      "question": "Soit une droite passant par $A(1 ; 2)$ et $B(3 ; 6)$. Quel est son coefficient directeur ?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "0.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "On calcule $m = \\frac{6 - 2}{3 - 1} = \\frac{4}{2} = 2$."
+    },
+    {
+      "question": "Trois points $A$, $B$ et $C$ sont alignés si et seulement si :",
+      "options": [
+        "$\\vec{AB}$ et $\\vec{AC}$ sont colinéaires",
+        "$\\vec{AB}$ et $\\vec{AC}$ sont orthogonaux",
+        "$AB = BC$",
+        "$B$ est le milieu de $[AC]$"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'alignement de trois points distincts deux à deux se démontre par la colinéarité de deux vecteurs formés par ces points."
+    }
+  ],
+  "fiche_memo": [
+    "Les coordonnées du vecteur $\\vec{AB}$ sont $(x_B - x_A ; y_B - y_A)$.",
+    "Le milieu $M$ du segment $[AB]$ a pour coordonnées $\\left(\\frac{x_A + x_B}{2} ; \\frac{y_A + y_B}{2}\\right)$.",
+    "La distance $AB$ en repère orthonormé est $AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.",
+    "Deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont colinéaires si et seulement si $xy' - x'y = 0$.",
+    "Deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ sont orthogonaux si et seulement si $xx' + yy' = 0$.",
+    "L'équation réduite d'une droite non verticale s'écrit sous la forme $y = mx + p$, où $m$ est le coefficient directeur et $p$ l'ordonnée à l'origine.",
+    "Le coefficient directeur $m$ d'une droite passant par $A(x_A ; y_A)$ et $B(x_B ; y_B)$ avec $x_A \\neq x_B$ est $m = \\frac{y_B - y_A}{x_B - x_A}$.",
+    "Deux droites de coefficients directeurs $m$ et $m'$ sont parallèles si $m = m'$ et perpendiculaires si $m \\times m' = -1$."
+  ],
+  "lexique": [
+    {
+      "terme": "Repère orthonormé",
+      "definition": "Repère du plan dans lequel les axes sont perpendiculaires et portent la même unité de longueur."
+    },
+    {
+      "terme": "Vecteur",
+      "definition": "Objet mathématique caractérisé par une direction, un sens et une norme (longueur)."
+    },
+    {
+      "terme": "Colinéarité",
+      "definition": "Propriété de deux vecteurs portés par des droites parallèles ou confondues."
+    },
+    {
+      "terme": "Déterminant",
+      "definition": "Nombre calculé à partir des coordonnées de deux vecteurs permettant de tester leur colinéarité."
+    },
+    {
+      "terme": "Orthogonalité",
+      "definition": "Propriété de deux vecteurs dont les directions sont perpendiculaires."
+    },
+    {
+      "terme": "Équation réduite",
+      "definition": "Écriture de la forme $y = mx + p$ caractérisant une droite non parallèle à l'axe des ordonnées."
+    },
+    {
+      "terme": "Coefficient directeur",
+      "definition": "Nombre $m$ mesurant la pente d'une droite par rapport à l'axe horizontal."
+    },
+    {
+      "terme": "Ordonnée à l'origine",
+      "definition": "Nombre $p$ représentant l'ordonnée du point d'intersection de la droite avec l'axe vertical."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Quelles sont les coordonnées du vecteur $\\vec{AB}$ ?",
+      "back": "$\\vec{AB}(x_B - x_A ; y_B - y_A)$"
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est la formule de la distance $AB$ en repère orthonormé ?",
+      "back": "$AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$"
+    },
+    {
+      "tag": "Théorème",
+      "front": "Quelle est la condition analytique de colinéarité de deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ ?",
+      "back": "$xy' - x'y = 0$"
+    },
+    {
+      "tag": "Théorème",
+      "front": "Quelle est la condition analytique d'orthogonalité de deux vecteurs $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ ?",
+      "back": "$xx' + yy' = 0$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calcule-t-on le coefficient directeur $m$ d'une droite passant par $A(x_A ; y_A)$ et $B(x_B ; y_B)$ ?",
+      "back": "$m = \\frac{y_B - y_A}{x_B - x_A}$"
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Quelle est la relation entre les coefficients directeurs $m$ et $m'$ de deux droites perpendiculaires ?",
+      "back": "$m \\times m' = -1$"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Chapitre exhaustif sur le repérage dans le plan en classe de troisième : coordonnées de vecteurs, du milieu, distance, colinéarité, orthogonalité et équations réduites de droites."
+}

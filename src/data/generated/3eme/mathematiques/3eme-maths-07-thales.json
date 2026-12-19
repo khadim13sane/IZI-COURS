@@ -1,0 +1,604 @@
+{
+  "id": "3eme-maths-07-thales",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Théorème de Thalès",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Reconnaître une configuration de Thalès (emboîtée ou papillon) et écrire les trois rapports égaux.",
+    "Calculer une longueur inconnue à l’aide du théorème direct de Thalès et du produit en croix.",
+    "Démontrer que deux droites sont parallèles (réciproque) ou sécantes (contraposée) sans utiliser d’arrondis.",
+    "Appliquer Thalès dans un trapèze et pour partager un segment en n parts égales."
+  ],
+  "prerequis": [
+    "Notion de proportionnalité et de quotients égaux.",
+    "Propriétés des droites parallèles et sécantes.",
+    "Calcul littéral simple et résolution d'équations du premier degré à une inconnue."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que peut-on dire de deux fractions $\\frac{a}{b}$ et $\\frac{c}{d}$ si $a \\times d = b \\times c$ ?",
+      "options": [
+        "Elles sont opposées",
+        "Elles sont égales",
+        "Leur somme vaut 1",
+        "Elles sont inverses"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est la propriété fondamentale des proportions (produit en croix). Si $ad = bc$, alors $\\frac{a}{b} = \\frac{c}{d}$."
+    },
+    {
+      "question": "Si deux droites sont parallèles, toute sécante à l'une est-elle sécante à l'autre ?",
+      "options": [
+        "Non, jamais",
+        "Oui, nécessairement",
+        "Uniquement si les droites sont perpendiculaires",
+        "Cela dépend de l'angle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si deux droites sont parallèles, toute droite sécante à l'une est obligatoirement sécante à l'autre."
+    },
+    {
+      "question": "Quelle est la solution de l'équation $3x = 15$ ?",
+      "options": [
+        "3",
+        "5",
+        "12",
+        "45"
+      ],
+      "correctIndex": 1,
+      "explanation": "On isole $x$ en divisant les deux membres par 3 : $x = \\frac{15}{3} = 5$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Configurations fondamentales et théorème direct de Thalès",
+      "introduction": [
+        "L'étude des proportions dans les figures géométriques trouve son aboutissement dans le théorème de Thalès, un outil puissant pour relier des mesures de longueurs. Avant de calculer, il est impératif de savoir identifier avec rigueur les configurations géométriques qui autorisent l'application de ce théorème."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Reconnaître les configurations de Thalès",
+          "contenu": [
+            "Le théorème de Thalès s'applique dans deux configurations principales du plan : la configuration des triangles emboîtés (ou configuration classique) et la configuration papillon (ou croisée). Dans les deux cas, le prérequis absolu est l'existence de deux droites sécantes coupées par deux droites parallèles.",
+            "Dans la configuration des triangles emboîtés, deux droites sécantes en un point $A$ sont coupées par deux droites parallèles $BC$ et $B'C'$. Les points $A$, $B$, $B'$ d'une part, et $A$, $C$, $C'$ d'autre part, sont alignés dans le même ordre. Le petit triangle $ABC$ est comme emboîté dans le grand triangle $AB'C'$.",
+            "Dans la configuration papillon, les droites sécantes se coupent en un point $O$. Les parallèles $AB$ et $A'B'$ coupent ces sécantes de part et d'autre du point $O$. L'ordre des points alignés est alors $O, A, A'$ sur une sécante et $O, B, B'$ sur l'autre, avec le point $O$ situé entre les points correspondants."
+          ],
+          "attention": "Attention à ne jamais appliquer Thalès si les droites ne sont pas explicitement données comme parallèles dans l'énoncé ou démontrées telles.",
+          "formules": [
+            "\\frac{AB}{AB'} = \\frac{AC}{AC'} = \\frac{BC}{B'C'}"
+          ],
+          "methode": {
+            "titre": "Identifier une configuration de Thalès et nommer les points dans l'ordre d'alignement pour éviter toute confusion de rapports."
+          },
+          "tableau": {
+            "headers": [
+              "Configuration",
+              "Position du sommet commun",
+              "Ordre des points alignés"
+            ],
+            "rows": [
+              [
+                "Triangles emboîtés",
+                "Sommet à l'extrémité des segments",
+                "A, B, B' et A, C, C'"
+              ],
+              [
+                "Configuration papillon",
+                "Sommet au milieu des sécantes",
+                "O, A, A' et O, B, B'"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Énoncé et écriture des rapports de Thalès",
+          "contenu": [
+            "Soit $ABC$ un triangle. Si $M$ est un point de la droite $(AB)$ et $N$ un point de la droite $(AC)$ tels que la droite $(MN)$ soit parallèle à la droite $(BC)$, alors les triangles $AMN$ et $ABC$ ont des côtés de longueurs proportionnelles. Ce rapport s'écrit de manière systématique en partant du sommet commun.",
+            "L'écriture correcte des rapports est la clé de voûte de tout exercice de géométrie métrique au BFEM. Le numérateur de chaque rapport doit provenir du même triangle (par exemple le petit triangle) et le dénominateur du second triangle, ou inversement, pourvu que l'homogénéité soit respectée.",
+            "La règle mémotechnique universelle consiste à écrire : $\\frac{\\text{petit côté}}{\\text{grand côté}} = \\frac{\\text{autre petit côté}}{\\text{autre grand côté}} = \\frac{\\text{petite base}}{\\text{grande base}}$. Cette disposition en trois fractions égales permet d'isoler un produit en croix dès qu'une longueur est inconnue."
+          ],
+          "formules": [
+            "\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}"
+          ],
+          "methode": {
+            "titre": "Méthode pour écrire les trois rapports égaux"
+          },
+          "tableau": {
+            "headers": [
+              "Étape",
+              "Action",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "1",
+                "Identifier le sommet commun aux deux triangles",
+                "Point A"
+              ],
+              [
+                "2",
+                "Écrire les quotients avec les sommets alignés",
+                "AM/AB et AN/AC"
+              ],
+              [
+                "3",
+                "Ajouter le rapport des côtés parallèles",
+                "MN/BC"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Calcul de longueurs par le théorème direct",
+          "contenu": [
+            "Une fois les trois rapports égaux établis et les valeurs numériques de l'énoncé injectées, le calcul d'une longueur manquante se ramène à la résolution d'une égalité entre deux quotients. On sélectionne l'égalité de deux rapports contenant exactement une seule inconnue et trois valeurs connues.",
+            "L'outil mathématique mobilisé est le produit en croix. Si $\\frac{x}{b} = \\frac{c}{d}$, alors $x = \\frac{b \\times c}{d}$. Cette manipulation algébrique exige une rigueur absolue dans la rédaction pour éviter toute confusion entre numérateurs et dénominateurs.",
+            "Il est fortement recommandé de vérifier la cohérence du résultat obtenu : dans une configuration d'emboîtement, si l'on cherche un côté du grand triangle, sa longueur doit nécessairement être supérieure à celle du segment initial correspondant."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calcul d'une longueur avec Thalès",
+              "enonce": "Soit un triangle ABC tel que AB = 6 cm, AC = 9 cm. M est sur [AB] avec AM = 2 cm. La parallèle à (BC) passant par M coupe [AC] en N. Calculer AN.",
+              "etapes": [
+                "Les points A, M, B et A, N, C sont alignés et (MN) est parallèle à (BC).",
+                "D'après le théorème de Thalès, on a : \\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}.",
+                "On remplace par les valeurs connues : \\frac{2}{6} = \\frac{AN}{9}.",
+                "On applique le produit en croix : AN = \\frac{2 \\times 9}{6} = \\frac{18}{6} = 3."
+              ],
+              "conclusion": "La longueur AN est égale à 3 cm."
+            }
+          ],
+          "formules": [
+            "AN = \\frac{AM \\times AC}{AB}"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Réciproque et contraposée du théorème de Thalès",
+      "introduction": [
+        "Si le théorème direct permet de calculer des longueurs grâce au parallélisme, la réciproque et la contraposée offrent la démarche inverse : prouver le parallélisme de deux droites ou, au contraire, affirmer qu'elles sont sécantes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La réciproque pour démontrer le parallélisme",
+          "contenu": [
+            "La réciproque du théorème de Thalès s'énonce ainsi : si $ABC$ et $AMN$ sont deux triangles tels que les points $A, M, B$ d'une part et $A, N, C$ d'autre part sont dans le même ordre, et si l'égalité des rapports $\\frac{AM}{AB} = \\frac{AN}{AC}$ est vérifiée, alors les droites $(MN)$ et $(BC)$ sont parallèles.",
+            "Pour rédiger une démonstration basée sur la réciproque au BFEM, il faut obligatoirement procéder en deux temps : vérifier l'ordre des points sur les droites sécantes, puis calculer séparément les deux rapports avec des fractions irréductibles ou des valeurs exactes décimales, avant de constater leur égalité.",
+            "Cette méthode est particulièrement utile en géométrie plane lorsqu'aucun angle n'est connu pour appliquer les critères de parallélisme usuels (angles alternes-internes ou correspondants)."
+          ],
+          "attention": "Ne jamais arrondir les valeurs des rapports lors de l'utilisation de la réciproque. Travailler exclusivement avec des fractions ou des décimaux exacts.",
+          "demonstration": {
+            "titre": "Démonstration de la réciproque de Thalès",
+            "etapes": [
+              "Soit ABC un triangle, M un point de (AB) et N un point de (AC), placés du même côté de A que B et C, avec $\\frac{AM}{AB} = \\frac{AN}{AC}$.",
+              "Soit N' le point où la parallèle à (BC) passant par M coupe (AC).",
+              "D'après le théorème de Thalès : $\\frac{AM}{AB} = \\frac{AN'}{AC}$.",
+              "Donc $\\frac{AN}{AC} = \\frac{AN'}{AC}$, soit $AN = AN'$.",
+              "N et N' sont sur la même demi-droite d'origine A et à la même distance de A : ils sont confondus.",
+              "Conclusion : (MN) est la parallèle à (BC) passant par M, donc (MN) // (BC)."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Démontrer le parallélisme de deux droites",
+              "enonce": "Soit ABC un triangle tel que AB = 10, AC = 15. M est sur [AB] avec AM = 4 et N est sur [AC] avec NC = 9 (donc AN = 6). Les droites (MN) et (BC) sont-elles parallèles ?",
+              "etapes": [
+                "Les points A, M, B et A, N, C sont dans le même ordre.",
+                "On calcule le premier rapport : \\frac{AM}{AB} = \\frac{4}{10} = 0,4.",
+                "On calcule le second rapport : \\frac{AN}{AC} = \\frac{6}{15} = \\frac{2}{5} = 0,4.",
+                "On constate que \\frac{AM}{AB} = \\frac{AN}{AC} = 0,4."
+              ],
+              "conclusion": "D'après la réciproque du théorème de Thalès, les droites (MN) et (BC) sont parallèles."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La contraposée pour prouver que les droites ne sont pas parallèles",
+          "contenu": [
+            "La contraposée du théorème de Thalès est l'outil logique par excellence pour démontrer que deux droites ne sont pas parallèles. Son principe repose sur la contraposition de l'implication : si les rapports ne sont pas égaux, alors les droites ne sont pas parallèles.",
+            "Dans la rédaction, on commence par supposer l'ordre des points, puis on calcule les deux rapports $\\frac{AM}{AB}$ et $\\frac{AN}{AC}$. Si l'on trouve des valeurs différentes, la conclusion tombe immédiatement : les droites ne peuvent pas être parallèles.",
+            "Cette distinction entre réciproque et contraposée est fondamentale pour réussir les épreuves du BFEM. La réciproque conclut à un parallélisme positif, tandis que la contraposée conclut à une sécante certaine."
+          ],
+          "formules": [
+            "\\text{Si } \\frac{AM}{AB} \\neq \\frac{AN}{AC} \\text{ alors } (MN) \\text{ et } (BC) \\text{ ne sont pas parallèles}"
+          ],
+          "methode": {
+            "titre": "Rédiger une contraposée de Thalès"
+          },
+          "tableau": {
+            "headers": [
+              "Étape",
+              "Action rédactionnelle",
+              "Justification"
+            ],
+            "rows": [
+              [
+                "1",
+                "Citer l'alignement des points",
+                "Hypothèse de base"
+              ],
+              [
+                "2",
+                "Calculer séparément les deux rapports",
+                "Vérification numérique"
+              ],
+              [
+                "3",
+                "Conclure sur la non-égalité",
+                "Application de la contraposée"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Applications avancées : Trapèze et partage de segments",
+      "introduction": [
+        "Le théorème de Thalès dépasse le cadre strict du triangle pour s'appliquer à des figures plus complexes comme le trapèze, ou pour résoudre des problèmes pratiques de proportionnalité géométrique tels que le partage d'un segment en parts égales."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Thalès dans le trapèze",
+          "contenu": [
+            "Un trapèze est un quadrilatère qui possède deux côtés opposés parallèles, appelés bases. Lorsque l'on prolonge les deux côtés non parallèles d'un trapèze, ils se coupent en un point, formant ainsi une configuration de triangles emboîtés idéale pour l'application du théorème de Thalès.",
+            "Soit un trapèze $ABCD$ de bases $(AB)$ et $(CD)$. En prolongeant les côtés $(AD)$ et $(BC)$, ceux-ci se coupent en un sommet $S$. Les droites $(AB)$ et $(CD)$ étant parallèles, on obtient immédiatement l'égalité des rapports de Thalès entre les segments issus de $S$.",
+            "Cette configuration permet de calculer la longueur d'une des bases ou la hauteur du triangle complémentaire formé par le prolongement, ce qui est très fréquent dans les problèmes de synthèse d'examen."
+          ],
+          "formules": [
+            "\\frac{SA}{SD} = \\frac{SB}{SC} = \\frac{AB}{DC}"
+          ],
+          "methode": {
+            "titre": "Prolonger les côtés non parallèles d'un trapèze pour se ramener à une configuration de Thalès classique."
+          },
+          "tableau": {
+            "headers": [
+              "Éléments du trapèze",
+              "Correspondance dans Thalès",
+              "Rapport associé"
+            ],
+            "rows": [
+              [
+                "Petite base",
+                "Côté du petit triangle",
+                "AB"
+              ],
+              [
+                "Grande base",
+                "Côté du grand triangle",
+                "DC"
+              ],
+              [
+                "Sommet de convergence",
+                "Sommet commun des sécantes",
+                "S"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Partage d'un segment en parts égales",
+          "contenu": [
+            "Le théorème de Thalès offre une méthode géométrique élégante pour partager un segment $[AB]$ donné en un nombre $n$ de parties isométriques (par exemple 5 parts égales), sans calculs décimaux complexes, en utilisant uniquement une règle et un compas ou une équerre graduée.",
+            "La méthode consiste à tracer une demi-droite d'origine $A$ distincte de $(AB)$. Sur cette demi-droite, on reporte à l'aide du compas $n$ segments consécutifs de même longueur arbitraire. Soit $P_n$ la dernière extrémité obtenue. On trace le segment $[BP_n]$.",
+            "Ensuite, par les points de division intermédiaires sur la demi-droite, on trace des droites parallèles à $(BP_n)$. D'après le corollaire du théorème de Thalès, ces droites coupent le segment $[AB]$ en $n$ points qui le partagent exactement en parts égales."
+          ],
+          "demonstration": {
+            "conclusion": "Les segments successifs découpés sur [AB] sont de longueur égale.",
+            "etapes": [
+              "On considère un angle de sommet A et les parallèles menées des points de division vers BPn.",
+              "Le corollaire de Thalès garantit que les rapports de projection sur [AB] sont tous égaux à \\frac{1}{n}.",
+              "Par conséquent, les longueurs des sous-segments de [AB] sont toutes égales à \\frac{AB}{n}."
+            ],
+            "titre": "Démonstration du partage proportionnel d'un segment"
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Partage d'un segment de 7 cm en 4 parts",
+              "enonce": "Expliquer comment diviser un segment [AB] de 7 cm en 4 segments de même longueur en utilisant une droite auxiliaire.",
+              "etapes": [
+                "On trace une demi-droite [AX) faisant un angle aigu avec [AB].",
+                "On reporte 4 segments de 1 cm sur [AX] pour obtenir les points M1, M2, M3, M4.",
+                "On trace la droite (M4B).",
+                "On mène par M1, M2 et M3 les parallèles à (M4B) qui coupent [AB] en 3 points de division."
+              ],
+              "conclusion": "Le segment [AB] est ainsi partagé géométriquement en 4 parts égales de 1,75 cm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul direct de longueur à Dakar",
+      "enonce": "Dans un chantier à Dakar, une poutre [MN] est placée parallèlement au sol représentant le segment [BC] d'un toit triangulaire ABC. On donne AB = 12 m, AC = 15 m et AM = 4 m. Sachant que (MN) est parallèle à (BC), calculer la longueur AN.",
+      "corrige_etapes": [
+        "1. Les points A, M, B d'une part et A, N, C d'autre part sont alignés, et les droites (MN) et (BC) sont parallèles.",
+        "2. D'après le théorème de Thalès, on écrit l'égalité des rapports : \\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}.",
+        "3. On substitue les valeurs numériques connues : \\frac{4}{12} = \\frac{AN}{15}.",
+        "4. On applique le produit en croix pour isoler AN : AN = \\frac{4 \\times 15}{12} = \\frac{60}{12} = 5."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Configuration papillon à Thiès",
+      "enonce": "Soit deux droites (AD) et (BC) sécantes en un point O. Les droites (AB) et (CD) sont parallèles. On donne OA = 3 cm, OB = 4 cm, OC = 8 cm. Calculer la longueur OD.",
+      "corrige_etapes": [
+        "1. Les droites (AD) et (BC) sont sécantes en O et (AB) est parallèle à (CD), ce qui caractérise une configuration papillon.",
+        "2. D'après le théorème de Thalès adapté à cette configuration, on a : \\frac{OA}{OD} = \\frac{OB}{OC} = \\frac{AB}{CD}.",
+        "3. On utilise l'égalité des deux premiers rapports : \\frac{3}{OD} = \\frac{4}{8}.",
+        "4. On remarque que \\frac{4}{8} = 0,5, donc \\frac{3}{OD} = \\frac{1}{2}.",
+        "5. Par produit en croix : OD = 3 \\times 2 = 6."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Test de parallélisme à Saint-Louis",
+      "enonce": "Un artisan menuisier à Saint-Louis découpe une planchette triangulaire ABC. Il mesure AB = 14 cm, AC = 21 cm. Sur le côté [AB], il place un point M tel que AM = 6 cm. Sur le côté [AC], il place un point N tel que AN = 9 cm. Les lignes de coupe (MN) et (BC) sont-elles parallèles ?",
+      "corrige_etapes": [
+        "1. Les points A, M, B et A, N, C sont disposés dans le même ordre sur les sécantes issues de A.",
+        "2. On calcule le rapport AM/AB : \\frac{6}{14} = \\frac{3}{7} \\approx 0,4285.",
+        "3. On calcule le rapport AN/AC : \\frac{9}{21} = \\frac{3}{7} \\approx 0,4285.",
+        "4. On constate que \\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{3}{7}.",
+        "5. Conclusion : D'après la réciproque du théorème de Thalès, les droites (MN) et (BC) sont parallèles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Utilisation de la contraposée",
+      "enonce": "Soit un triangle EFG tel que EF = 10 cm et EG = 14 cm. Soit P un point de [EF] tel que EP = 4 cm et Q un point de [EG] tel que EQ = 5 cm. Démontrer que les droites (PQ) et (FG) ne sont pas parallèles.",
+      "corrige_etapes": [
+        "1. Les points E, P, F d'une part et E, Q, G d'autre part sont alignés dans le même ordre.",
+        "2. On calcule le premier rapport : \\frac{EP}{EF} = \\frac{4}{10} = 0,4.",
+        "3. On calcule le second rapport : \\frac{EQ}{EG} = \\frac{5}{14} \\approx 0,357.",
+        "4. On compare les deux résultats : 0,4 \\neq 0,357, donc \\frac{EP}{EF} \\neq \\frac{EQ}{EG}.",
+        "5. Conclusion : D'après la contraposée du théorème de Thalès, les droites (PQ) et (FG) ne sont pas parallèles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse inspiré du BFEM",
+      "enonce": "On considère un trapèze **abcd** de bases [AB] et [DC] tel que AB = 4 cm et DC = 10 cm. Les droites (AD) et (BC) se coupent en un point S. La distance SA est égale à 3 cm. 1) Calculer la longueur SD. 2) Sachant que SB = 4,5 cm, calculer SC.",
+      "corrige_etapes": [
+        "1. Le prolongement des côtés non parallèles du trapèze forme une configuration de Thalès de sommet S.",
+        "2. On écrit les rapports de Thalès : \\frac{SA}{SD} = \\frac{SB}{SC} = \\frac{AB}{DC}.",
+        "3. Pour calculer SD, on utilise les rapports \\frac{SA}{SD} = \\frac{AB}{DC} soit \\frac{3}{SD} = \\frac{4}{10}.",
+        "4. On applique le produit en croix : SD = \\frac{3 \\times 10}{4} = \\frac{30}{4} = 7,5 cm.",
+        "5. Pour calculer SC, on utilise l'égalité \\frac{SB}{SC} = \\frac{AB}{DC} soit \\frac{4,5}{SC} = \\frac{4}{10}.",
+        "6. On résout par le produit en croix : SC = \\frac{4,5 \\times 10}{4} = \\frac{45}{4} = 11,25 cm."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un trapèze **abcd** avec ses bases horizontales et ses côtés latéraux prolongés se rejoignant en un sommet S situé au-dessus."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quelle configuration le théorème de Thalès s'applique-t-il ?",
+      "options": [
+        "Deux droites perpendiculaires",
+        "Deux droites sécantes coupées par deux droites parallèles",
+        "Un triangle rectangle quelconque",
+        "Un cercle et une tangente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le théorème de Thalès exige des droites sécantes et des droites parallèles."
+    },
+    {
+      "question": "Combien de rapports égaux écrit-on dans le théorème de Thalès ?",
+      "options": [
+        "Deux rapports",
+        "Trois rapports",
+        "Quatre rapports",
+        "Un seul rapport"
+      ],
+      "correctIndex": 1,
+      "explanation": "On écrit toujours l'égalité de trois quotients formés par les longueurs des côtés correspondants."
+    },
+    {
+      "question": "Quel outil mathématique utilise-t-on pour calculer une longueur inconnue avec Thalès ?",
+      "options": [
+        "Le théorème de Pythagore",
+        "Le produit en croix",
+        "La trigonométrie",
+        "La factorisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le produit en croix permet d'isoler l'inconnue dans l'égalité de deux quotients."
+    },
+    {
+      "question": "Que permet de démontrer la réciproque du théorème de Thalès ?",
+      "options": [
+        "Que deux droites sont perpendiculaires",
+        "Que deux droites sont parallèles",
+        "Que deux triangles sont isométriques",
+        "Qu'un triangle est rectangle"
+      ],
+      "correctIndex": 1,
+      "explanation": "La réciproque sert à prouver le parallélisme de deux droites grâce aux rapports."
+    },
+    {
+      "question": "Que permet de démontrer la contraposée du théorème de Thalès ?",
+      "options": [
+        "Que deux droites ne sont pas parallèles",
+        "Que le triangle est isocèle",
+        "Que les longueurs sont égales",
+        "Que les angles sont droits"
+      ],
+      "correctIndex": 0,
+      "explanation": "La contraposée prouve que les droites ne sont pas parallèles si les rapports diffèrent."
+    },
+    {
+      "question": "Dans une configuration papillon, où se trouve le sommet commun ?",
+      "options": [
+        "Aux extrémités des segments",
+        "Au point d'intersection des deux sécantes",
+        "Au milieu de la base",
+        "Sur la parallèle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sommet commun est le point d'intersection des sécantes formant le papillon."
+    },
+    {
+      "question": "Peut-on utiliser des valeurs approchées (arrondis) pour appliquer la réciproque de Thalès ?",
+      "options": [
+        "Oui, toujours",
+        "Non, il faut des valeurs exactes ou des fractions",
+        "Seulement au centième près",
+        "Cela n'a aucune importance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les arrondis faussent l'égalité stricte exigée par la réciproque."
+    },
+    {
+      "question": "Quel est l'autre nom de la configuration classique de Thalès ?",
+      "options": [
+        "Configuration papillon",
+        "Triangles emboîtés",
+        "Triangles superposés",
+        "Configuration trapézoïdale"
+      ],
+      "correctIndex": 1,
+      "explanation": "On parle de triangles emboîtés lorsque le petit triangle est à l'intérieur de l'angle du grand."
+    },
+    {
+      "question": "Comment appelle-t-on le quadrilatère qui permet d'appliquer Thalès en prolongeant ses côtés non parallèles ?",
+      "options": [
+        "Un parallélogramme",
+        "Un trapèze",
+        "Un losange",
+        "Un rectangle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le trapèze possède deux côtés parallèles et deux côtés sécantes lorsqu'on les prolonge."
+    },
+    {
+      "question": "Si l'on trouve AM/AB = 2/3 et AN/AC = 4/6, les droites sont-elles parallèles ?",
+      "options": [
+        "Non, car les nombres sont différents",
+        "Oui, car 4/6 se simplifie en 2/3",
+        "Impossible de conclure",
+        "Elles sont perpendiculaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "En simplifiant 4/6 par 2, on obtient bien 2/3, donc les rapports sont égaux."
+    },
+    {
+      "question": "Le théorème de Thalès est une application directe de quelle notion fondamentale ?",
+      "options": [
+        "La symétrie axiale",
+        "La proportionnalité",
+        "La translation",
+        "La rotation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thalès traduit l'égalité des rapports de proportionnalité dans les figures semblables."
+    }
+  ],
+  "fiche_memo": [
+    "Le théorème de Thalès s'applique dans deux configurations : triangles emboîtés et papillon.",
+    "L'écriture des rapports doit toujours commencer par le sommet commun aux deux triangles.",
+    "Le calcul d'une longueur inconnue se fait en posant l'égalité de deux rapports et en effectuant un produit en croix.",
+    "La réciproque de Thalès sert à démontrer que deux droites sont parallèles en vérifiant l'égalité de deux rapports.",
+    "La contraposée de Thalès sert à démontrer que deux droites ne sont pas parallèles en constatant la non-égalité des rapports.",
+    "Ne jamais utiliser de valeurs arrondies lors des démonstrations par la réciproque ou la contraposée.",
+    "Dans un trapèze, le prolongement des côtés non parallèles crée une configuration de Thalès.",
+    "Le théorème de Thalès permet de partager géométriquement un segment en n parts égales."
+  ],
+  "lexique": [
+    {
+      "terme": "Configuration de Thalès",
+      "definition": "Disposition géométrique de droites sécantes coupées par des droites parallèles."
+    },
+    {
+      "terme": "Triangles emboîtés",
+      "definition": "Configuration où un petit triangle partage un angle et un sommet avec un grand triangle."
+    },
+    {
+      "terme": "Configuration papillon",
+      "definition": "Configuration croisée de deux triangles reliés par un sommet commun central."
+    },
+    {
+      "terme": "Produit en croix",
+      "definition": "Propriété d'égalité des produits en diagonale dans une proportion de fractions."
+    },
+    {
+      "terme": "Réciproque",
+      "definition": "Implication logique inverse permettant de prouver le parallélisme par les rapports."
+    },
+    {
+      "terme": "Contraposée",
+      "definition": "Forme logique permettant de prouver que des droites ne sont pas parallèles."
+    },
+    {
+      "terme": "Trapèze",
+      "definition": "Quadrilatère possédant deux côtés opposés parallèles appelés bases."
+    },
+    {
+      "terme": "Partage de segment",
+      "definition": "Méthode géométrique utilisant Thalès pour diviser un segment en parts isométriques."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quelles sont les deux configurations principales du théorème de Thalès ?",
+      "back": "Les triangles emboîtés et la configuration papillon."
+    },
+    {
+      "tag": "Théorème",
+      "front": "Comment s'écrivent les rapports pour un triangle ABC coupé par (MN) parallèle à (BC) ?",
+      "back": "$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel calcul permet d'isoler une longueur inconnue dans $\\frac{x}{b} = \\frac{c}{d}$ ?",
+      "back": "Le produit en croix : $x = \\frac{b \\times c}{d}$"
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Peut-on utiliser des valeurs arrondies pour la réciproque de Thalès ?",
+      "back": "Non, il faut impérativement utiliser des valeurs exactes ou des fractions."
+    },
+    {
+      "tag": "Théorème",
+      "front": "À quoi sert la contraposée du théorème de Thalès ?",
+      "back": "À démontrer que deux droites ne sont pas parallèles."
+    },
+    {
+      "tag": "Application",
+      "front": "Comment se ramener à Thalès dans un trapèze ?",
+      "back": "En prolongeant les deux côtés non parallèles jusqu'à leur intersection."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Étude complète du théorème de Thalès en classe de troisième : configurations emboîtées et papillon, calculs de longueurs par le théorème direct, démonstrations de parallélisme par la réciproque et la contraposée, applications au trapèze et au partage de segments."
+}

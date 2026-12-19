@@ -1,0 +1,588 @@
+{
+  "id": "3eme-maths-13-geometrie-espace",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Géométrie dans l’espace (Pyramide, Cône, Sphère & Sections)",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Calculer l'aire latérale, l'aire totale et le volume d'une pyramide, d'un cône de révolution et d'une sphère/boule.",
+    "Appliquer le théorème de Pythagore dans l'espace pour calculer une hauteur, un apothème ou une génératrice.",
+    "Utiliser les coefficients d'agrandissement-réduction sur une section plane parallèle à la base.",
+    "Calculer le volume d'un tronc de pyramide ou de cône en contexte d'examen BFEM."
+  ],
+  "prerequis": [
+    "Théorème de Pythagore dans le plan",
+    "Théorème de Thalès et triangles semblables",
+    "Calculs d'aires et de périmètres des figures planes usuelles (cercle, triangle, carré, rectangle)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l'aire d'un disque de rayon $r = 3\\;\\mathrm{cm}$ ?",
+      "options": [
+        "$6\\pi\\;\\mathrm{cm}^2$",
+        "$9\\pi\\;\\mathrm{cm}^2$",
+        "$12\\pi\\;\\mathrm{cm}^2$",
+        "$3\\pi\\;\\mathrm{cm}^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aire d'un disque est donnée par la formule $\\mathcal{A} = \\pi r^2$. Pour $r = 3$, on a $\\mathcal{A} = \\pi \\times 3^2 = 9\\pi\\;\\mathrm{cm}^2$."
+    },
+    {
+      "question": "Dans un triangle $SHH'$ rectangle en $H'$, si l'hypoténuse $SH = 10\\;\\mathrm{cm}$ et $SH' = 6\\;\\mathrm{cm}$, quelle est la longueur $H'H$ ?",
+      "options": [
+        "$4\\;\\mathrm{cm}$",
+        "$8\\;\\mathrm{cm}$",
+        "$\\sqrt{136}\\;\\mathrm{cm}$",
+        "$2\\;\\mathrm{cm}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après le théorème de Pythagore : $SH^2 = SH'^2 + H'H^2$, soit $10^2 = 6^2 + H'H^2$, ce qui donne $100 = 36 + H'H^2$, donc $H'H^2 = 64$ et $H'H = 8\\;\\mathrm{cm}$."
+    },
+    {
+      "question": "Si les dimensions d'une figure sont multipliées par un facteur $k = 3$, par quel facteur est multipliée son aire ?",
+      "options": [
+        "$3$",
+        "$6$",
+        "$9$",
+        "$27$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les aires sont multipliées par le carré du facteur d'échelle, soit $k^2 = 3^2 = 9$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Pyramides et cônes de révolution",
+      "introduction": [
+        "L'étude des solides à sommets, tels que la pyramide et le cône de révolution, constitue une extension naturelle de la géométrie plane vers l'espace à trois dimensions. Ces solides se caractérisent par une base plane et des faces latérales ou une surface latérale convergeant vers un sommet unique, appelé sommet du cône ou sommet de la pyramide."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définitions et éléments caractéristiques de la pyramide",
+          "contenu": [
+            "Une **pyramide** est un solide constitué d'une base qui est un polygone quelconque et de faces latérales triangulaires qui se rejoignent en un même point appelé le sommet de la pyramide. La hauteur de la pyramide est le segment issu du sommet et perpendiculaire au plan de la base.",
+            "Une pyramide est dite **régulière** si sa base est un polygone régulier (triangle équilatéral, carré, etc.) et si son sommet est situé à la verticale du centre de ce polygone. Dans ce cas particulier, toutes les arêtes latérales sont de même longueur et toutes les faces latérales sont des triangles isocèles isométriques.",
+            "L'**apothème** d'une pyramide régulière est la hauteur de l'une de ses faces latérales issue du sommet. C'est un élément fondamental pour le calcul de l'aire latérale de la pyramide."
+          ],
+          "formules": [
+            "V = \\frac{1}{3} \\times \\mathcal{A}_{\\text{base}} \\times h",
+            "\\mathcal{A}_{\\text{laterale}} = \\frac{P_{\\text{base}} \\times a}{2}"
+          ],
+          "methode": {
+            "titre": "Calculer la hauteur ou l'apothème d'une pyramide régulière à base carrée de côté $c$ et de hauteur $h$. Le rayon du cercle circonscrit à la base est noté $r$. On utilise le triangle rectangle formé par le sommet, le centre de la base et le milieu d'un côté de la base (ou un sommet de la base). Démarche : Identifier le triangle rectangle adéquat dans l'espace. Appliquer le théorème de Pythagore pour lier la hauteur $h$, l'apothème $a$ et la demi-longueur de l'arête de base ou le rayon de la base. Conclure en extrayant la valeur recherchée avec les unités adaptées (en centimètres ou mètres). e.g., $a^2 = h^2 + \\left(\\frac{c}{2}\\right)^2$. Ce raisonnement est exigible à l'examen du BFEM."
+          },
+          "tableau": {
+            "headers": [
+              "Solide",
+              "Forme de la base",
+              "Aire de la base",
+              "Volume"
+            ],
+            "rows": [
+              [
+                "Pyramide à base carrée",
+                "Carré de côté $c$",
+                "$c^2$",
+                "$\\frac{1}{3} c^2 h$"
+              ],
+              [
+                "Pyramide à base rectangulaire",
+                "Rectangle ($L \\times l$)",
+                "$L \\times l$",
+                "$\\frac{1}{3} L l h$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Cône de révolution : génératrice et patron",
+          "contenu": [
+            "Un **cône de révolution** est engendré par la rotation d'un triangle rectangle autour de l'un des côtés de l'angle droit. Sa base est un disque et sa surface latérale est une portion de disque appelée secteur angulaire.",
+            "La **génératrice** du cône (souvent notée $g$) est le segment reliant le sommet du cône à un point quelconque du cercle de la base. Le triangle formé par le sommet, le centre du disque de base et un point du cercle de base est un triangle rectangle dont les côtés de l'angle droit sont la hauteur $h$ du cône et le rayon $r$ de la base, et dont l'hypoténuse est la génératrice $g$.",
+            "Le **patron** d'un cône de révolution se compose d'un disque de rayon $r$ et d'un secteur circulaire de rayon $g$. L'angle de ce secteur circulaire, noté $\\alpha$, se calcule en proportion du périmètre de la base par rapport à la circonférence du cercle complet de rayon $g$."
+          ],
+          "formules": [
+            "g^2 = h^2 + r^2",
+            "\\mathcal{A}_{\\text{lat}} = \\pi r g",
+            "V = \\frac{1}{3} \\pi r^2 h"
+          ],
+          "methode": {
+            "titre": "Calculer l'aire totale et le volume d'un cône de révolution connaissant son rayon $r$ et sa hauteur $h$. Démarche : Calculer la génératrice $g$ à l'aide du théorème de Pythagore $g = \\sqrt{h^2 + r^2}$. Calculer l'aire de la base $\\mathcal{A}_{\\text{base}} = \\pi r^2$. Calculer l'aire latérale $\\mathcal{A}_{\\text{lat}} = \\pi r g$. Sommer ces deux aires pour obtenir l'aire totale. Calculer le volume en appliquant la formule $V = \\frac{1}{3} \\pi r^2 h$."
+          },
+          "tableau": {
+            "headers": [
+              "Élément du cône",
+              "Notation",
+              "Relation géométrique associée"
+            ],
+            "rows": [
+              [
+                "Rayon de la base",
+                "$r$",
+                "Distance du centre aux bords de la base"
+              ],
+              [
+                "Hauteur",
+                "$h$",
+                "Perpendiculaire au plan de la base"
+              ],
+              [
+                "Génératrice",
+                "$g$",
+                "$g = \\sqrt{h^2 + r^2}$ (Pythagore)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "2. Sphères et boules",
+      "introduction": [
+        "La sphère et la boule sont des figures géométriques fondamentales de l'espace tridimensionnel, caractérisées par une symétrie parfaite en tout point par rapport à leur centre. Bien que souvent confondues dans le langage courant, elles recouvrent des réalités mathématiques distinctes qu'il convient de rigoureusement séparer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définitions et distinctions fondamentales",
+          "contenu": [
+            "Une **sphère** de centre $O$ et de rayon $R$ est l'ensemble de tous les points de l'espace situés à une distance exacte $R$ du point $O$. Il s'agit d'une surface fermée, l'analogue tridimensionnel du cercle dans le plan.",
+            "Une **boule** de centre $O$ et de rayon $R$ est l'ensemble de tous les points de l'espace dont la distance au point $O$ est inférieure ou égale à $R$. C'est un solide plein, qui englobe la sphère (qui constitue sa frontière) et tout l'espace intérieur.",
+            "Les grands cercles d'une sphère sont les cercles tracés sur la sphère dont le centre est confondu avec le centre $O$ de la sphère et dont le rayon est égal au rayon $R$ de la sphère. Ils constituent les plus grands chemins possibles à la surface de la sphère."
+          ],
+          "formules": [
+            "\\mathcal{A}_{\\text{sphere}} = 4 \\pi R^2",
+            "V_{\\text{boule}} = \\frac{4}{3} \\pi R^3"
+          ],
+          "methode": {
+            "titre": "Calculer l'aire d'une sphère et le volume de la boule associée. Démarche : Identifier le rayon $R$. Appliquer directement la formule de l'aire de la sphère $\\mathcal{A} = 4\\pi R^2$ pour une surface ou de la boule $V = \\frac{4}{3}\\pi R^3$ pour un volume. Conserver la valeur exacte avec $\\pi$ ou donner une valeur approchée selon la consigne de l'exercice."
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Sections planes d'une sphère",
+          "contenu": [
+            "Lorsqu'on coupe une sphère (ou une boule) par un plan, la section obtenue est toujours un cercle. Ce résultat géométrique fondamental permet d'analyser la position relative d'un plan et d'une sphère dans l'espace.",
+            "Si le plan passe par le centre $O$ de la sphère, la section est un **grand cercle** de la sphère, dont le rayon est égal au rayon $R$ de la sphère. Si le plan ne passe pas par le centre, la section est un cercle plus petit, dont le centre $H$ est le projeté orthogonal du centre $O$ de la sphère sur le plan sécant.",
+            "Dans ce cas, si $d = OH$ est la distance du centre au plan, le rayon $r$ du cercle de section est relié au rayon $R$ de la sphère et à la distance $d$ par le théorème de Pythagore dans le triangle $OHM$ rectangle en $H$ (où $M$ est un point du cercle de section)."
+          ],
+          "demonstration": {
+            "titre": "Démonstration du rayon de la section d'une sphère",
+            "etapes": [
+              "Soit une sphère de centre O et de rayon R.",
+              "Soit un plan P coupant la sphère en un cercle de centre H et de rayon r.",
+              "Soit M un point appartenant au cercle de section.",
+              "Le triangle OHM est rectangle en H car le plan est perpendiculaire au rayon OH issu du centre O.",
+              "D'après le théorème de Pythagore appliqué au triangle OHM : OM^2 = OH^2 + HM^2.",
+              "Or, OM = R (rayon de la sphère), OH = d (distance du centre au plan) et HM = r (rayon du cercle de section).",
+              "On en déduit la formule : R^2 = d^2 + r^2, soit r = \\sqrt{R^2 - d^2}.",
+              "Ce résultat est indispensable pour résoudre les problèmes de géométrie dans l'espace au BFEM."
+            ]
+          },
+          "formules": [
+            "r = \\sqrt{R^2 - d^2}",
+            "OH^2 + HM^2 = OM^2"
+          ],
+          "tableau": {
+            "headers": [
+              "Position du plan sécant",
+              "Distance $d = OH$",
+              "Nature et rayon du cercle de section"
+            ],
+            "rows": [
+              [
+                "Plan passant par le centre",
+                "$d = 0$",
+                "Grand cercle de rayon $r = R$"
+              ],
+              [
+                "Plan ne passant pas par le centre",
+                "$0 < d < R$",
+                "Cercle de rayon $r = \\sqrt{R^2 - d^2}$"
+              ],
+              [
+                "Plan tangent à la sphère",
+                "$d = R$",
+                "Un point unique de contact"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Agrandissement, réduction et sections planes parallèles",
+      "introduction": [
+        "Le passage d'un solide à un autre par agrandissement ou par réduction permet de comprendre les lois de proportionnalité géométrique dans l'espace. Les sections planes parallèles à la base d'une pyramide ou d'un cône illustrent parfaitement ce principe d'homothétie et de proportionnalité des longueurs, des aires et des volumes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Effets d'un agrandissement ou d'une réduction de rapport k",
+          "contenu": [
+            "Soit un solide de l'espace. Lorsqu'on multiplie toutes ses dimensions (longueurs, hauteurs, rayons) par un nombre strictement positif $k$ : si $k > 1$, on obtient un **agrandissement** ; si $0 < k < 1$, on obtient une **réduction**.",
+            "L'effet de ce coefficient multiplicateur $k$ se propage différemment selon la dimension géométrique considérée. Les longueurs sont multipliées par $k$, les aires (latérales, de base ou totales) sont multipliées par le carré du coefficient $k^2$, et les volumes sont multipliés par le cube du coefficient $k^3$.",
+            "Cette règle générale est universelle pour tous les solides de l'espace géométrique et constitue un outil de calcul puissant pour résoudre des problèmes de capacité, de masse volumique ou de redimensionnement de structures."
+          ],
+          "formules": [
+            "L_{\\text{nouvelle}} = k \\times L_{\\text{initiale}}",
+            "\\mathcal{A}_{\\text{nouvelle}} = k^2 \\times \\mathcal{A}_{\\text{initiale}}",
+            "V_{\\text{nouveau}} = k^3 \\times V_{\\text{initial}}"
+          ],
+          "tableau": {
+            "headers": [
+              "Grandeur géométrique",
+              "Coefficient multiplicateur",
+              "Exemple avec $k = 3$"
+            ],
+            "rows": [
+              [
+                "Longueurs (rayons, hauteurs, arêtes)",
+                "$k$",
+                "Multiplié par $3$"
+              ],
+              [
+                "Aires (base, latérale, totale)",
+                "$k^2$",
+                "Multiplié par $3^2 = 9$"
+              ],
+              [
+                "Volumes (capacités, contenances)",
+                "$k^3$",
+                "Multiplié par $3^3 = 27$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Sections planes parallèles à la base d'une pyramide ou d'un cône",
+          "contenu": [
+            "Lorsqu'on sectionne une pyramide ou un cône de révolution par un plan parallèle à la base, la section obtenue est une réduction de la base initiale. Pour un cône, la section est un disque ; pour une pyramide, la section est un polygone isométrique et semblable à la base.",
+            "Cette coupe sécante engendre un petit cône ou une petite pyramide supérieure, qui est une réduction du cône ou de la pyramide initiale de sommet $S$. Le rapport de réduction $k$ est égal au rapport de la hauteur du petit solide sur la hauteur du solide initial, ou au rapport de leurs génératrices.",
+            "D'après le théorème de Thalès appliqué dans les triangles de coupe, si $S$ est le sommet, $h$ la hauteur du petit solide et $H$ la hauteur totale, alors le coefficient de réduction est $k = \\frac{h}{H}$. La base de la petite pyramide ou du petit cône est donc une réduction de rapport $k$ de la base initiale."
+          ],
+          "demonstration": {
+            "titre": "Démonstration du rapport de réduction d'une section de cône",
+            "etapes": [
+              "Soit un cône de sommet S, de hauteur SH = H et de rayon de base R.",
+              "Un plan parallèle à la base coupe le cône à une hauteur SH' = h du sommet, avec 0 < h < H.",
+              "Ce plan coupe le cône en un disque de rayon r.",
+              "Dans le triangle rectangle SHM (où M est sur le bord de la base initiale et M' sur le cercle de section), les droites (HM) et (H'M') sont parallèles car le plan de section est parallèle à la base.",
+              "D'après le théorème de Thalès dans le triangle SHM, on a : \\frac{SH'}{SH} = \\frac{H'M'}{HM}, soit \\frac{h}{H} = \\frac{r}{R}.",
+              "On pose k = \\frac{h}{H}.",
+              "Le rayon du disque de section est donc r = kR.",
+              "Par conséquent, la section est un disque de rayon kR, ce qui prouve que le petit cône est une réduction du cône initial de rapport k."
+            ]
+          },
+          "formules": [
+            "k = \\frac{h}{H} = \\frac{r}{R} = \\frac{g_{\\text{petit}}}{g_{\\text{grand}}}",
+            "V_{\\text{petit}} = k^3 \\times V_{\\text{grand}}"
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Tronc de pyramide et tronc de cône",
+          "contenu": [
+            "Le **tronc de pyramide** (ou de cône) est la partie du solide comprise entre la base et le plan de section parallèle à la base. C'est un solide très fréquent dans l'industrie, le bâtiment et les arts culinaires (par exemple, un seau, un abat-jour ou une margelle de puit conique).",
+            "Pour calculer le volume d'un tronc de pyramide ou d'un tronc de cône, la méthode la plus rigoureuse et la plus adaptée au niveau de la classe de troisième consiste à soustraire le volume du petit solide supérieur (éliminé par la coupe) du volume total du grand solide initial.",
+            "Soit $V_{\\text{grand}}$ le volume du solide initial et $V_{\\text{petit}}$ le volume du solide supérieur de réduction de rapport $k$. Le volume du tronc est donné par la différence : $V_{\\text{tronc}} = V_{\\text{grand}} - V_{\\text{petit}} = (1 - k^3) \\times V_{\\text{grand}}$."
+          ],
+          "methode": {
+            "titre": "Calculer le volume d'un tronc de cône ou de pyramide. Démarche : Identifier le volume du grand solide initial $V_{\\text{grand}}$. Déterminer le coefficient de réduction $k$ entre le petit solide et le grand solide à l'aide des hauteurs ou des rayons ($k = \\frac{h}{H}$ ou $k = \\frac{r}{R}$). Calculer le volume du petit solide retranché : $V_{\\text{petit}} = k^3 \\times V_{\\text{grand}}$. Soustraire les deux volumes : $V_{\\text{tronc}} = V_{\\text{grand}} - V_{\\text{petit}}$."
+          },
+          "tableau": {
+            "headers": [
+              "Étape de calcul",
+              "Formule ou expression mathématique",
+              "Explication"
+            ],
+            "rows": [
+              [
+                "1. Volume initial",
+                "$V_{\\text{grand}} = \\frac{1}{3} \\mathcal{A}_{\\text{base}} H$",
+                "Calcul du volume du solide entier"
+              ],
+              [
+                "2. Coefficient $k$",
+                "$k = \\frac{h_{\\text{petit}}}{H_{\\text{grand}}} = \\frac{r}{R}$",
+                "Rapport de réduction de la coupe"
+              ],
+              [
+                "3. Volume du tronc",
+                "$V_{\\text{tronc}} = (1 - k^3) V_{\\text{grand}}$",
+                "Soustraction du petit cône/pyramide"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Pyramide régulière à base carrée",
+      "enonce": "On considère une pyramide régulière $SABCD$ à base carrée, de centre $H$. Le côté du carré de base est $ABCD$ avec $AB = 6\\;\\mathrm{cm}$ et la hauteur de la pyramide est $SH = 4\\;\\mathrm{cm}$. 1. Calculer l'aire de la base $ABCD$. 2. Calculer la longueur de l'apothème de la pyramide. 3. En déduire l'aire latérale et l'aire totale de la pyramide.",
+      "corrige_etapes": [
+        "1. Calcul de l'aire de la base : $\\mathcal{A}_{\\text{base}} = c^2 = 6^2 = 36\\;\\mathrm{cm}^2$.",
+        "2. Calcul de l'apothème $a$ : Soit $M$ le milieu du segment $[AB]$. Le triangle $SHM$ est rectangle en $H$. La longueur $HM$ vaut la moitié du côté du carré, soit $HM = \\frac{6}{2} = 3\\;\\mathrm{cm}$. D'après le théorème de Pythagore dans le triangle $SHM$ : $SM^2 = SH^2 + HM^2 = 4^2 + 3^2 = 16 + 9 = 25$. Donc l'apothème $a = SM = \\sqrt{25} = 5\\;\\mathrm{cm}$.",
+        "3. Calcul de l'aire latérale : Le périmètre de la base est $P = 4 \\times 6 = 24\\;\\mathrm{cm}$. L'aire latérale est $\\mathcal{A}_{\\text{lat}} = \\frac{P \\times a}{2} = \\frac{24 \\times 5}{2} = 60\\;\\mathrm{cm}^2$.",
+        "4. Calcul de l'aire totale : $\\mathcal{A}_{\\text{totale}} = \\mathcal{A}_{\\text{lat}} + \\mathcal{A}_{\\text{base}} = 60 + 36 = 96\\;\\mathrm{cm}^2$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Pyramide régulière à base carrée **sabcd**, hauteur SH, milieu M de [AB], triangle rectangle SHM."
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Cône de révolution et volume",
+      "enonce": "Un cône de révolution a pour rayon de base $r = 5\\;\\mathrm{cm}$ et pour hauteur $h = 12\\;\\mathrm{cm}$. 1. Calculer la génératrice $g$ de ce cône. 2. Calculer son aire latérale sous forme exacte en fonction de $\\pi$. 3. Calculer son volume exact en $\\mathrm{cm}^3$.",
+      "corrige_etapes": [
+        "1. Calcul de la génératrice $g$ : Le triangle formé par le sommet, le centre de la base et un point du cercle de base est rectangle. D'après le théorème de Pythagore : $g^2 = h^2 + r^2 = 12^2 + 5^2 = 144 + 25 = 169$. Donc $g = \\sqrt{169} = 13\\;\\mathrm{cm}$.",
+        "2. Calcul de l'aire latérale : $\\mathcal{A}_{\\text{lat}} = \\pi r g = \\pi \\times 5 \\times 13 = 65\\pi\\;\\mathrm{cm}^2$.",
+        "3. Calcul du volume : $V = \\frac{1}{3} \\pi r^2 h = \\frac{1}{3} \\times \\pi \\times 5^2 \\times 12 = \\frac{1}{3} \\times \\pi \\times 25 \\times 12 = 25 \\times 4 \\times \\pi = 100\\pi\\;\\mathrm{cm}^3$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Cône de révolution de sommet S, rayon r, hauteur h et génératrice g."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Section d'une sphère à Dakar",
+      "enonce": "Une sphère de centre $O$ et de rayon $R = 10\\;\\mathrm{cm}$ est coupée par un plan situé à une distance $d = 6\\;\\mathrm{cm}$ du centre $O$. 1. Quelle est la nature de la section obtenue ? Justifier. 2. Calculer le rayon $r$ du cercle de section. 3. Calculer l'aire de ce cercle de section (valeur exacte en fonction de $\\pi$).",
+      "corrige_etapes": [
+        "1. Nature de la section : D'après les propriétés des sections planes d'une sphère, la section d'une sphère par un plan est toujours un cercle.",
+        "2. Calcul du rayon $r$ du cercle de section : Soit $H$ le projeté orthogonal de $O$ sur le plan sécant et $M$ un point du cercle de section. Le triangle $OHM$ est rectangle en $H$. D'après le théorème de Pythagore : $OM^2 = OH^2 + HM^2$, soit $R^2 = d^2 + r^2$. On remplace par les valeurs numériques : $10^2 = 6^2 + r^2$, donc $100 = 36 + r^2$, soit $r^2 = 100 - 36 = 64$. On en déduit que $r = \\sqrt{64} = 8\\;\\mathrm{cm}$.",
+        "3. Calcul de l'aire du cercle de section : $\\mathcal{A} = \\pi r^2 = \\pi \\times 8^2 = 64\\pi\\;\\mathrm{cm}^2$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Sphère de centre O, plan sécant à distance d, triangle rectangle OHM."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Agrandissement et réduction d'un réservoir conique",
+      "enonce": "Un artisan à Thiès fabrique un réservoir conique de volume $V_1 = 540\\;\\mathrm{L}$. Il décide de construire un second réservoir semblable dont toutes les dimensions sont réduites de moitié ($k = 0{,}5$). 1. Quel est le coefficient de réduction des volumes ? 2. Calculer le volume $V_2$ du second réservoir en litres. 3. Si la surface extérieure du premier réservoir (aire latérale) est de $180\\;\\mathrm{m}^2$, quelle est l'aire latérale du second réservoir ?",
+      "corrige_etapes": [
+        "1. Coefficient de réduction des volumes : Le coefficient de réduction des longueurs est $k = 0{,}5 = \\frac{1}{2}$. Le coefficient de réduction des volumes est $k^3 = (0{,}5)^3 = 0{,}125$ (ou $\\frac{1}{8}$).",
+        "2. Calcul du volume $V_2$ : $V_2 = k^3 \\times V_1 = 0{,}125 \\times 540 = 67{,}5\\;\\mathrm{L}$.",
+        "3. Calcul de l'aire latérale du second réservoir : Le coefficient de réduction des aires est $k^2 = (0{,}5)^2 = 0{,}25$. Donc $\\mathcal{A}_2 = k^2 \\times \\mathcal{A}_1 = 0{,}25 \\times 180 = 45\\;\\mathrm{m}^2$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Problème type BFEM : Tronc de cône et emballage",
+      "enonce": "Un fabricant d'emballages conçoit un seau en fer-blanc modélisé par un tronc de cône. Le cône initial a une hauteur totale $H = 30\\;\\mathrm{cm}$ et un rayon de base $R = 15\\;\\mathrm{cm}$. Le seau est obtenu en sectionnant ce cône par un plan parallèle à la base situé à une hauteur $h' = 10\\;\\mathrm{cm}$ du sommet (le petit cône supérieur a donc une hauteur de $10\\;\\mathrm{cm}$). 1. Calculer le volume total du grand cône initial (en $\\mathrm{cm}^3$, valeur exacte avec $\\pi$). 2. Déterminer le coefficient de réduction $k$ entre le petit cône supérieur et le grand cône initial. 3. Calculer le volume du petit cône supérieur. 4. En déduire le volume du seau (tronc de cône). 5. Exprimer ce volume en litres (sachant que $1\\;\\mathrm{L} = 1000\\;\\mathrm{cm}^3$).",
+      "corrige_etapes": [
+        "1. Volume du grand cône initial : $V_{\\text{grand}} = \\frac{1}{3} \\pi R^2 H = \\frac{1}{3} \\times \\pi \\times 15^2 \\times 30 = \\frac{1}{3} \\times \\pi \\times 225 \\times 30 = 225 \\times 10 \\times \\pi = 2250\\pi\\;\\mathrm{cm}^3$.",
+        "2. Coefficient de réduction $k$ : Le petit cône a une hauteur $h' = 10\\;\\mathrm{cm}$ et le grand cône a une hauteur $H = 30\\;\\mathrm{cm}$. Le coefficient de réduction est $k = \\frac{10}{30} = \\frac{1}{3}$.",
+        "3. Volume du petit cône supérieur : $V_{\\text{petit}} = k^3 \\times V_{\\text{grand}} = \\left(\\frac{1}{3}\\right)^3 \\times 2250\\pi = \\frac{1}{27} \\times 2250\\pi = \\frac{2250\\pi}{27} = \\frac{250\\pi}{3}\\;\\mathrm{cm}^3$.",
+        "4. Volume du seau (tronc de cône) : $V_{\\text{tronc}} = V_{\\text{grand}} - V_{\\text{petit}} = 2250\\pi - \\frac{250\\pi}{3} = \\frac{6750\\pi - 250\\pi}{3} = \\frac{6500\\pi}{3}\\;\\mathrm{cm}^3$. En valeur approchée : $V_{\\text{tronc}} \\approx \\frac{6500 \\times 3{,}1416}{3} \\approx 6806{,}8\\;\\mathrm{cm}^3$.",
+        "5. Conversion en litres : $V_{\\text{tronc}} = \\frac{6806{,}8}{1000} \\approx 6{,}81\\;\\mathrm{L}$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma d'un cône initial de hauteur H et rayon R, coupé par un plan à hauteur h', formant un tronc de cône."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la formule du volume d'une pyramide de base d'aire $\\mathcal{A}$ et de hauteur $h$ ?",
+      "options": [
+        "$V = \\mathcal{A} \\times h$",
+        "$V = \\frac{1}{2} \\mathcal{A} \\times h$",
+        "$V = \\frac{1}{3} \\mathcal{A} \\times h$",
+        "$V = \\frac{4}{3} \\mathcal{A} \\times h$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le volume d'une pyramide (et d'un cône) est toujours égal au tiers du produit de l'aire de la base par la hauteur, soit $V = \\frac{1}{3} \\mathcal{A} h$."
+    },
+    {
+      "question": "Dans un cône de révolution, la génératrice $g$, la hauteur $h$ et le rayon $r$ vérifient quelle relation ?",
+      "options": [
+        "$g = h + r$",
+        "$g^2 = h^2 + r^2$",
+        "$h^2 = g^2 + r^2$",
+        "$g = \\sqrt{h - r}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après le théorème de Pythagore dans le triangle rectangle associé au cône, l'hypoténuse est la génératrice $g$, d'où $g^2 = h^2 + r^2$."
+    },
+    {
+      "question": "Quelle est l'aire d'une sphère de rayon $R = 3\\;\\mathrm{cm}$ ?",
+      "options": [
+        "$12\\pi\\;\\mathrm{cm}^2$",
+        "$36\\pi\\;\\mathrm{cm}^2$",
+        "$9\\pi\\;\\mathrm{cm}^2$",
+        "$18\\pi\\;\\mathrm{cm}^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aire d'une sphère est $\\mathcal{A} = 4\\pi R^2$. Pour $R = 3$, on a $\\mathcal{A} = 4 \\times \\pi \\times 3^2 = 36\\pi\\;\\mathrm{cm}^2$."
+    },
+    {
+      "question": "Quel est le volume d'une boule de rayon $R = 3\\;\\mathrm{cm}$ ?",
+      "options": [
+        "$36\\pi\\;\\mathrm{cm}^3$",
+        "$108\\pi\\;\\mathrm{cm}^3$",
+        "$12\\pi\\;\\mathrm{cm}^3$",
+        "$27\\pi\\;\\mathrm{cm}^3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le volume d'une boule est $V = \\frac{4}{3}\\pi R^3$. Pour $R = 3$, on a $V = \\frac{4}{3} \\times \\pi \\times 3^3 = \\frac{4}{3} \\times \\pi \\times 27 = 36\\pi\\;\\mathrm{cm}^3$."
+    },
+    {
+      "question": "Si les dimensions d'un solide sont multipliées par $k = 4$, par quel nombre est multiplié son volume ?",
+      "options": [
+        "$4$",
+        "$16$",
+        "$64$",
+        "$256$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les volumes sont multipliés par le cube du coefficient d'échelle, soit $k^3 = 4^3 = 4 \\times 4 \\times 4 = 64$."
+    },
+    {
+      "question": "Quelle est la nature de la section d'une sphère par un plan ne passant pas par son centre ?",
+      "options": [
+        "Un point",
+        "Un grand cercle",
+        "Un cercle de rayon inférieur au rayon de la sphère",
+        "Un rectangle"
+      ],
+      "correctIndex": 2,
+      "explanation": "La section d'une sphère par un plan est toujours un cercle. Si le plan ne passe pas par le centre, le rayon de ce cercle est strictement inférieur au rayon de la sphère."
+    },
+    {
+      "question": "Dans le théorème de Pythagore appliqué à la section d'une sphère de rayon $R$ par un plan à distance $d$ du centre, quel est le rayon $r$ du cercle de section ?",
+      "options": [
+        "$r = R + d$",
+        "$r = \\sqrt{R^2 - d^2}$",
+        "$r = \\sqrt{d^2 - R^2}$",
+        "$r = R - d$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après la relation $R^2 = d^2 + r^2$, on isole $r$ pour obtenir $r = \\sqrt{R^2 - d^2}$."
+    },
+    {
+      "question": "Si un plan est tangent à une sphère de centre $O$, quelle est la distance du centre $O$ à ce plan ?",
+      "options": [
+        "Nulle ($0$)",
+        "Égale au rayon $R$",
+        "Inférieure au rayon $R$",
+        "Supérieure au rayon $R$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un plan tangent à une sphère la touche en un point unique ; la distance du centre au plan est exactement égale au rayon $R$ de la sphère."
+    },
+    {
+      "question": "Quel est le coefficient de réduction des aires si le coefficient des longueurs est $k = \\frac{1}{3}$ ?",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{27}$",
+        "$3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le coefficient des aires est le carré du coefficient des longueurs, soit $k^2 = \\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$."
+    },
+    {
+      "question": "Comment calcule-t-on le volume d'un tronc de pyramide ou de cône à partir du grand solide et du petit solide retranché ?",
+      "options": [
+        "On additionne les deux volumes",
+        "On multiplie les deux volumes",
+        "On soustrait le volume du petit solide du volume du grand solide",
+        "On divise le grand volume par le petit volume"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le tronc est obtenu en retirant le petit solide supérieur du grand solide initial ; son volume est donc la différence des deux volumes."
+    }
+  ],
+  "fiche_memo": [
+    "Pyramide et cône : Le volume est toujours égal au tiers du produit de l'aire de la base par la hauteur ($V = \\frac{1}{3}\\mathcal{A}h$).",
+    "Pyramide régulière : L'apothème $a$ est la hauteur d'une face latérale, reliée à la hauteur $h$ de la pyramide par le théorème de Pythagore.",
+    "Cône de révolution : La génératrice $g$, la hauteur $h$ et le rayon $r$ sont liés par la relation fondamentale $g^2 = h^2 + r^2$.",
+    "Sphère et boule : L'aire de la sphère est $\\mathcal{A} = 4\\pi R^2$ et le volume de la boule est $V = \\frac{4}{3}\\pi R^3$.",
+    "Sections de sphère : La coupe d'une sphère par un plan donne toujours un cercle de rayon $r = \\sqrt{R^2 - d^2}$ (où $d$ est la distance du centre au plan).",
+    "Agrandissement et réduction : Si le coefficient des longueurs est $k$, les aires sont multipliées par $k^2$ et les volumes par $k^3$.",
+    "Tronc de pyramide ou de cône : $V_{\\text{tronc}} = V_{\\text{grand}} - V_{\\text{petit}} = (1 - k^3)V_{\\text{grand}}$."
+  ],
+  "lexique": [
+    {
+      "terme": "Pyramide régulière",
+      "definition": "Solide dont la base est un polygone régulier et dont les faces latérales sont des triangles isocèles se rejoignant en un sommet situé à la verticale du centre de la base."
+    },
+    {
+      "terme": "Apothème",
+      "definition": "Hauteur d'une face latérale d'une pyramide régulière issue du sommet."
+    },
+    {
+      "terme": "Cône de révolution",
+      "definition": "Solide engendré par la rotation d'un triangle rectangle autour de l'un des côtés de son angle droit, délimité par une base circulaire et une surface latérale conique."
+    },
+    {
+      "terme": "Génératrice",
+      "definition": "Segment joignant le sommet d'un cône de révolution à un point quelconque du cercle de sa base."
+    },
+    {
+      "terme": "Sphère",
+      "definition": "Surface fermée de l'espace constituée de tous les points situés à une distance constante (le rayon) d'un point fixe (le centre)."
+    },
+    {
+      "terme": "Boule",
+      "definition": "Solide plein tridimensionnel délimité par une sphère, comprenant la sphère elle-même et tous les points intérieurs."
+    },
+    {
+      "terme": "Grand cercle",
+      "definition": "Cercle tracé à la surface d'une sphère dont le centre est confondu avec le centre de la sphère et dont le rayon est égal au rayon de la sphère."
+    },
+    {
+      "terme": "Tronc de cône",
+      "definition": "Partie d'un cône de révolution comprise entre la base et un plan sécant parallèle à la base."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Quel est le volume d'une pyramide ou d'un cône ?",
+      "back": "$V = \\frac{1}{3} \\times \\mathcal{A}_{\\text{base}} \\times h$"
+    },
+    {
+      "tag": "Théorème",
+      "front": "Quelle relation lie la génératrice g, la hauteur h et le rayon r d'un cône ?",
+      "back": "$g^2 = h^2 + r^2$"
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelles sont les formules de l'aire d'une sphère et du volume d'une boule ?",
+      "back": "Aire de la sphère : $4\\pi R^2$ ; volume de la boule : $\\frac{4}{3}\\pi R^3$"
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment évoluent les aires et les volumes lors d'une réduction de rapport k ?",
+      "back": "Les aires sont multipliées par $k^2$ et les volumes par $k^3$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est le rayon r de la section d'une sphère de rayon R par un plan à distance d du centre ?",
+      "back": "$r = \\sqrt{R^2 - d^2}$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calcule-t-on le volume d'un tronc de cône ?",
+      "back": "$V_{\\text{tronc}} = V_{\\text{grand}} - V_{\\text{petit}} = (1 - k^3) \\times V_{\\text{grand}}$"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Chapitre complet sur la géométrie dans l'espace en classe de troisième : étude des pyramides, des cônes de révolution, des sphères et boules, application du théorème de Pythagore, sections planes, agrandissement-réduction et calculs de volumes de troncs de cône et de pyramide."
+}

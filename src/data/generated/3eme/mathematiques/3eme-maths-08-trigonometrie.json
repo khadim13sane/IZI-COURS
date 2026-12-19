@@ -1,0 +1,645 @@
+{
+  "id": "3eme-maths-08-trigonometrie",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Relations trigonométriques dans un triangle rectangle",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Identifier hypoténuse, côté adjacent et côté opposé par rapport à un angle aigu d'un triangle rectangle.",
+    "Calculer une longueur ou la mesure d'un angle aigu à l'aide de cos, sin ou tan.",
+    "Démontrer et utiliser cos^2 alpha + sin^2 alpha = 1, tan alpha = sin alpha / cos alpha et les angles complémentaires.",
+    "Connaître par cœur les valeurs exactes des angles remarquables 30 deg, 45 deg et 60 deg."
+  ],
+  "prerequis": [
+    "Théorème de Pythagore dans un triangle rectangle",
+    "Notion d'angles complémentaires et de droites perpendiculaires",
+    "Manipulation des fractions et des radicaux"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un triangle ABC rectangle en A, quel est le plus grand côté ?",
+      "options": [
+        "Le côté AB",
+        "Le côté AC",
+        "Le côté BC (l'hypoténuse)",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'hypoténuse est toujours le côté opposé à l'angle droit, et c'est le plus grand côté du triangle rectangle."
+    },
+    {
+      "question": "Que vaut la somme des angles d'un triangle ? ",
+      "options": [
+        "90 degrés",
+        "180 degrés",
+        "360 degrés",
+        "270 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans tout triangle, la somme des mesures des trois angles est égale à 180 degrés."
+    },
+    {
+      "question": "Quel est le carré de la longueur 3 racine carrée de 2 ?",
+      "options": [
+        "6",
+        "12",
+        "18",
+        "36"
+      ],
+      "correctIndex": 2,
+      "explanation": "(3 * sqrt(2))^2 = 3^2 * (sqrt(2))^2 = 9 * 2 = 18."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Vocabulaire et définitions dans le triangle rectangle",
+      "introduction": [
+        "L'étude des relations trigonométriques repose sur une identification rigoureuse des côtés d'un triangle rectangle par rapport à un angle aigu choisi. Ce vocabulaire constitue la base indispensable pour définir le cosinus, le sinus et la tangente d'un angle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Identification des côtés d'un triangle rectangle",
+          "contenu": [
+            "Soit un triangle rectangle. Le côté opposé à l'angle droit est appelé l'hypoténuse. C'est toujours le côté le plus long du triangle rectangle. Lorsque l'on s'intéresse à l'un des deux angles aigus de ce triangle, les deux autres côtés prennent des rôles spécifiques.",
+            "Le côté qui forme l'angle considéré avec l'hypoténuse est appelé le côté adjacent à cet angle. Le troisième côté, situé en face de l'angle considéré, est appelé le côté opposé à cet angle. Il est fondamental de noter que ces qualifications dépendent de l'angle choisi : le côté opposé à un angle devient le côté adjacent à l'autre angle aigu."
+          ],
+          "attention": "Attention à ne pas confondre le côté adjacent et l'hypoténuse : l'hypoténuse ne change jamais de place quel que soit l'angle choisi, car elle est toujours en face de l'angle droit.",
+          "exemples_resolus": [
+            {
+              "titre": "Repérage des côtés dans un triangle",
+              "enonce": "Soit un triangle EFG rectangle en F. Identifier l'hypoténuse, le côté opposé à l'angle E^ et le côté adjacent à l'angle E^.",
+              "etapes": [
+                "Identifier l'angle droit du triangle : c'est l'angle en F.",
+                "Le côté opposé à l'angle droit est [EG], c'est donc l'hypoténuse.",
+                "Pour l'angle E^, le côté qui le touche (autre que l'hypoténuse) est [EF], c'est le côté adjacent.",
+                "Le côté situé en face de l'angle E^ est [FG], c'est le côté opposé."
+              ],
+              "conclusion": "L'hypoténuse est [EG], le côté adjacent à E^ est [EF] et le côté opposé à E^ est [FG]."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Définitions du cosinus, du sinus et de la tangente",
+          "contenu": [
+            "Dans un triangle rectangle, le rapport entre la longueur du côté adjacent à un angle aigu et celle de l'hypoténuse est appelé le cosinus de cet angle. De même, le rapport entre la longueur du côté opposé et celle de l'hypoténuse est le sinus. Enfin, le rapport entre la longueur du côté opposé et celle du côté adjacent est la tangente.",
+            "Ces rapports ne dépendent pas de la taille du triangle, mais uniquement de la mesure de l'angle aigu. Ils permettent de lier les mesures des angles aux longueurs des côtés, ouvrant ainsi la voie à la résolution complète des triangles rectangles."
+          ],
+          "formules": [
+            "\\cos(\\alpha) = \\frac{\\text{côté adjacent}}{\\text{hypoténuse}}",
+            "\\sin(\\alpha) = \\frac{\\text{côté opposé}}{\\text{hypoténuse}}",
+            "\\tan(\\alpha) = \\frac{\\text{côté opposé}}{\\text{côté adjacent}}"
+          ],
+          "methode": {
+            "titre": "Méthode pour retenir les formules (SOH CAH TOA ) : S = Sinus (Opposé / Hypoténuse), C = Cosinus (Adjacent / Hypoténuse), T = Tangente (Opposé / Adjacent). Dire SOH-CAH-TOA aide à mémoriser rapidement."
+          },
+          "tableau": {
+            "headers": [
+              "Rapport trigonométrique",
+              "Abréviation",
+              "Formule géométrique"
+            ],
+            "rows": [
+              [
+                "Cosinus",
+                "cos",
+                "Adjacent / Hypoténuse"
+              ],
+              [
+                "Sinus",
+                "sin",
+                "Opposé / Hypoténuse"
+              ],
+              [
+                "Tangente",
+                "tan",
+                "Opposé / Adjacent"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "2. Propriétés fondamentales et relations trigonométriques",
+      "introduction": [
+        "Les rapports trigonométriques ne sont pas indépendants les uns des autres. Des relations algébriques puissantes unissent le cosinus, le sinus et la tangente d'un même angle aigu, simplifiant grandement les calculs géométriques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Relation fondamentale entre cosinus et sinus",
+          "contenu": [
+            "Pour tout angle aigu alpha d'un triangle rectangle, la somme du carré de son cosinus et du carré de son sinus est toujours égale à 1. Cette propriété universelle découle directement du théorème de Pythagore appliqué au triangle rectangle de référence.",
+            "Cette identité permet de calculer le sinus d'un angle connaissant son cosinus, et vice-versa, sans avoir à repasser par la construction géométrique des triangles."
+          ],
+          "formules": [
+            "\\cos^2(\\alpha) + \\sin^2(\\alpha) = 1"
+          ],
+          "tableau": {
+            "headers": [
+              "Angle alpha",
+              "Cosinus cos(alpha)",
+              "Sinus sin(alpha)",
+              "Somme des carrés cos^2 + sin^2"
+            ],
+            "rows": [
+              [
+                "30°",
+                "sqrt(3)/2",
+                "1/2",
+                "3/4 + 1/4 = 1"
+              ],
+              [
+                "45°",
+                "sqrt(2)/2",
+                "sqrt(2)/2",
+                "2/4 + 2/4 = 1"
+              ],
+              [
+                "60°",
+                "1/2",
+                "sqrt(3)/2",
+                "1/4 + 3/4 = 1"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Démonstration de la relation fondamentale et lien avec la tangente",
+          "contenu": [
+            "Il est essentiel de comprendre l'origine algébrique de la formule fondamentale et du lien unissant la tangente au sinus et au cosinus. Ces démonstrations s'appuient sur les définitions des rapports et sur le théorème de Pythagore.",
+            "Ces relations permettent d'établir des ponts solides entre les différentes fonctions trigonométriques et de résoudre des équations trigonométriques simples au niveau de la classe de troisième."
+          ],
+          "demonstration": {
+            "titre": "Relation fondamentale et formule de la tangente",
+            "etapes": [
+              "Soit ABC rectangle en A, avec BC = $a$, AC = $b$, AB = $c$, et $\\alpha$ l'angle en B.",
+              "On a $\\cos\\alpha = \\frac{c}{a}$ et $\\sin\\alpha = \\frac{b}{a}$.",
+              "D'après le théorème de Pythagore : $b^2 + c^2 = a^2$.",
+              "En divisant par $a^2$ : $\\left(\\frac{b}{a}\\right)^2 + \\left(\\frac{c}{a}\\right)^2 = 1$, soit $\\sin^2\\alpha + \\cos^2\\alpha = 1$.",
+              "De plus, $\\tan\\alpha = \\frac{b}{c} = \\frac{b/a}{c/a} = \\frac{\\sin\\alpha}{\\cos\\alpha}$."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calcul du sinus à partir du cosinus",
+              "enonce": "Soit un angle aigu alpha tel que cos(alpha) = 4/5. Calculer la valeur exacte de sin(alpha) sachant que alpha est un angle aigu.",
+              "etapes": [
+                "Utiliser la relation fondamentale : cos^2(alpha) + sin^2(alpha) = 1.",
+                "Remplacer cos(alpha) par sa valeur : (4/5)^2 + sin^2(alpha) = 1, soit 16/25 + sin^2(alpha) = 1.",
+                "Isoler sin^2(alpha) : sin^2(alpha) = 1 - 16/25 = 25/25 - 16/25 = 9/25.",
+                "Puisque alpha est un angle aigu, son sinus est positif : sin(alpha) = sqrt(9/25) = 3/5."
+              ],
+              "conclusion": "La valeur exacte de sin(alpha) est 3/5."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Angles complémentaires et relations associées",
+          "contenu": [
+            "Dans un triangle rectangle, les deux angles aigus sont complémentaires, c'est-à-dire que leur somme est égale à 90 degrés. Si l'on note alpha l'un des angles, l'autre angle mesure 90 - alpha.",
+            "Le cosinus de l'un de ces angles est égal au sinus de l'autre angle. Cette symétrie remarquable simplifie grandement l'étude trigonométrique des triangles rectangles et des configurations géométriques complexes."
+          ],
+          "formules": [
+            "\\cos(90^\\circ - \\alpha) = \\sin(\\alpha)",
+            "\\sin(90^\\circ - \\alpha) = \\cos(\\alpha)"
+          ],
+          "methode": {
+            "titre": "Pour tout angle aigu alpha, le cosinus d'un angle est égal au sinus de son complémentaire."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Valeurs exactes des angles remarquables",
+      "introduction": [
+        "Certains angles possèdent des propriétés géométriques particulières qui permettent de déterminer les valeurs exactes de leur cosinus, sinus et tangente sans calculatrice. Ces valeurs doivent être parfaitement mémorisées pour les épreuves du BFEM."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Étude des angles de 30° et 60° via le triangle équilatéral",
+          "contenu": [
+            "Considérons un triangle équilatéral de côté 2. La hauteur issue de l'un des sommets est aussi la médiatrice du côté opposé et la bissectrice de l'angle. Elle partage ce triangle en deux triangles rectangles identiques.",
+            "Dans l'un de ces triangles rectangles, l'hypoténuse mesure 2, le côté adjacent à l'angle de 60 degrés mesure 1, et la hauteur (côté opposé à 60 degrés et adjacent à 30 degrés) se calcule par le théorème de Pythagore et vaut racine carrée de 3."
+          ],
+          "demonstration": {
+            "titre": "Valeurs remarquables pour 30° et 60°",
+            "etapes": [
+              "Dans un triangle équilatéral de côté 2, la hauteur $h$ coupe un côté en son milieu : $h^2 + 1^2 = 2^2$.",
+              "Donc $h^2 = 3$, d'où $h = \\sqrt{3}$.",
+              "On en déduit $\\cos 60° = \\frac{1}{2}$, $\\sin 60° = \\frac{\\sqrt{3}}{2}$, $\\cos 30° = \\frac{\\sqrt{3}}{2}$ et $\\sin 30° = \\frac{1}{2}$."
+            ]
+          },
+          "formules": [
+            "\\cos(30^\\circ) = \\frac{\\sqrt{3}}{2}, \\quad \\sin(30^\\circ) = \\frac{1}{2}, \\quad \\tan(30^\\circ) = \\frac{\\sqrt{3}}{3}",
+            "\\cos(60^\\circ) = \\frac{1}{2}, \\quad \\sin(60^\\circ) = \\frac{\\sqrt{3}}{2}, \\quad \\tan(60^\\circ) = \\sqrt{3}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Étude de l'angle de 45° via le triangle isocèle rectangle",
+          "contenu": [
+            "Considérons un triangle isocèle rectangle dont les côtés de l'angle droit mesurent 1. Les deux angles aigus mesurent alors 45 degrés chacun. L'hypoténuse se calcule facilement grâce au théorème de Pythagore.",
+            "En appliquant les définitions du cosinus et du sinus à l'angle de 45 degrés, on obtient des valeurs exactes comportant des radicaux au dénominateur, qu'il est courant de rendre rationnel."
+          ],
+          "formules": [
+            "\\text{Hypoténuse} = \\sqrt{1^2 + 1^2} = \\sqrt{2}",
+            "\\cos(45^\\circ) = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}, \\quad \\sin(45^\\circ) = \\frac{\\sqrt{2}}{2}, \\quad \\tan(45^\\circ) = 1"
+          ],
+          "tableau": {
+            "headers": [
+              "Angle alpha",
+              "30° (pi/6)",
+              "45° (pi/4)",
+              "60° (pi/3)"
+            ],
+            "rows": [
+              [
+                "Cosinus cos(alpha)",
+                "sqrt(3)/2",
+                "sqrt(2)/2",
+                "1/2"
+              ],
+              [
+                "Sinus sin(alpha)",
+                "1/2",
+                "sqrt(2)/2",
+                "sqrt(3)/2"
+              ],
+              [
+                "Tangente tan(alpha)",
+                "sqrt(3)/3",
+                "1",
+                "sqrt(3)"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "4. Applications pratiques : calculs de longueurs et d'angles",
+      "introduction": [
+        "L'utilité majeure de la trigonométrie réside dans sa capacité à résoudre des problèmes de mesure sur le terrain, qu'il s'agisse de déterminer une hauteur inaccessible ou d'estimer une pente topographique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Calcul d'une longueur dans un triangle rectangle",
+          "contenu": [
+            "Lorsqu'on connaît la mesure d'un angle aigu et la longueur d'un côté dans un triangle rectangle, la trigonométrie permet de calculer les longueurs des deux autres côtés. Pour cela, on choisit le rapport trigonométrique (cosinus, sinus ou tangente) qui met en relation le côté connu et le côté recherché.",
+            "On pose ensuite une équation simple du premier degré dont l'inconnue est la longueur recherchée. Une résolution rigoureuse conduit à la valeur exacte ou à une valeur approchée selon la précision demandée."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calcul de la hauteur d'un mât à Thiès",
+              "enonce": "Un mât de drapeau [AB] est dressé verticalement sur un sol horizontal. Un observateur situé à un point C distant de 15 mètres du pied B du mât mesure l'angle d'élévation de son sommet A : on a angle(ACB) = 37 degrés. Calculer la hauteur AB du mât au décimètre près.",
+              "etapes": [
+                "Le triangle ABC est rectangle en B. Le côté adjacent à l'angle C^ est [BC] (15 m) et le côté opposé est [AB] (hauteur recherchée).",
+                "Le rapport trigonométrique qui relie le côté opposé et le côté adjacent est la tangente : tan(37°) = AB / BC.",
+                "Remplacer par les valeurs connues : tan(37°) = AB / 15.",
+                "Isoler AB : AB = 15 * tan(37°).",
+                "Calculer la valeur approchée : AB environ 15 * 0,75355 = 11,303 mètres."
+              ],
+              "conclusion": "La hauteur du mât est d'environ 11,3 mètres."
+            }
+          ],
+          "methode": {
+            "titre": "1. Repérer le triangle rectangle et l'angle connu. 2. Identifier le côté dont on connaît la longueur et celui dont on cherche la longueur. 3. Choisir le bon rapport (cos, sin ou tan). 4. Écrire l'égalité et effectuer le produit en croix."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Calcul de la mesure d'un angle aigu",
+          "contenu": [
+            "Lorsque l'on connaît les longueurs de deux côtés d'un triangle rectangle, il est possible de déterminer la mesure de l'un de ses angles aigus. On calcule d'abord le rapport trigonométrique correspondant (cosinus, sinus ou tangente), puis on utilise la fonction réciproque de la calculatrice (notée cos^(-1), sin^(-1) ou tan^(-1), ou arccos, arcsin, arctan).",
+            "Il convient de veiller à ce que la calculatrice soit bien configurée en mode degrés (DEG) avant d'effectuer les applications numériques."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Détermination de la pente d'une route à Saint-Louis",
+              "enonce": "Une route rectiligne s'élève de 12 mètres pour une longueur horizontale de 150 mètres. Calculer la mesure de l'angle d'inclinaison de cette route par rapport à l'horizontale, au dixième de degré près.",
+              "etapes": [
+                "Soit un triangle rectangle représentant la coupe de la route, avec le côté opposé égal à 12 m et le côté adjacent égal à 150 m.",
+                "Le rapport liant le côté opposé et le côté adjacent est la tangente : tan(alpha) = 12 / 150 = 0,08.",
+                "Utiliser la fonction arctangente : alpha = tan^(-1)(0,08).",
+                "Effectuer le calcul avec la calculatrice : alpha environ 4,5739 degrés."
+              ],
+              "conclusion": "L'angle d'inclinaison de la route est d'environ 4,6 degrés."
+            }
+          ],
+          "tableau": {
+            "headers": [
+              "Ce que l'on cherche",
+              "Données disponibles",
+              "Outil / Rapport à utiliser"
+            ],
+            "rows": [
+              [
+                "Une longueur",
+                "Angle + Hypoténuse",
+                "Cosinus ou Sinus"
+              ],
+              [
+                "Une longueur",
+                "Angle + Un côté de l'angle droit",
+                "Tangente ou Cos/Sin"
+              ],
+              [
+                "Un angle",
+                "Deux longueurs de côtés",
+                "Réciproque $\\cos^{-1}$, $\\sin^{-1}$ ou $\\tan^{-1}$"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul direct de longueurs à Dakar",
+      "enonce": "Soit RST un triangle rectangle en S tel que RS = 6 cm et l'angle SRT mesure 50 degrés. Calculer la longueur de l'hypoténuse [RT] au millimètre près.",
+      "corrige_etapes": [
+        "1. Le triangle RST est rectangle en S. L'hypoténuse est [RT].",
+        "2. Par rapport à l'angle SRT (50°), le côté [RS] (6 cm) est le côté adjacent.",
+        "3. Le rapport trigonométrique reliant le côté adjacent et l'hypoténuse est le cosinus : cos(50°) = RS / RT = 6 / RT.",
+        "4. On en déduit RT = 6 / cos(50°).",
+        "5. Application numérique : RT = 6 / 0,6428 environ 9,33 cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utilisation des valeurs remarquables",
+      "enonce": "Soit MNP un triangle rectangle en N tel que l'angle NPM mesure 30 degrés et le côté NP mesure 4 racine carrée de 3 cm. Calculer la longueur exacte de l'hypoténuse [MP].",
+      "corrige_etapes": [
+        "1. Le triangle MNP est rectangle en N. L'hypoténuse est [MP].",
+        "2. Par rapport à l'angle de 30°, le côté [NP] est le côté adjacent.",
+        "3. On a cos(30°) = NP / MP.",
+        "4. On sait que cos(30°) = sqrt(3)/2. Donc sqrt(3)/2 = (4*sqrt(3)) / MP.",
+        "5. En effectuant le produit en croix : MP * sqrt(3) = 2 * 4 * sqrt(3) = 8 * sqrt(3).",
+        "6. En divisant par sqrt(3) de chaque côté, on obtient MP = 8 cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Vérification de la relation fondamentale",
+      "enonce": "Soit un angle aigu alpha tel que sin(alpha) = 5/13. 1. Calculer la valeur exacte de cos(alpha). 2. En déduire la valeur exacte de tan(alpha).",
+      "corrige_etapes": [
+        "1. D'après la relation fondamentale, cos^2(alpha) + sin^2(alpha) = 1.",
+        "2. On remplace sin(alpha) : cos^2(alpha) + (5/13)^2 = 1, soit cos^2(alpha) + 25/169 = 1.",
+        "3. cos^2(alpha) = 1 - 25/169 = 144/169.",
+        "4. Puisque alpha est aigu, cos(alpha) = sqrt(144/169) = 12/13.",
+        "5. Pour la tangente, on utilise la formule tan(alpha) = sin(alpha) / cos(alpha) = (5/13) / (12/13) = 5/12."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse inspiré du BFEM",
+      "enonce": "Un navire navigue au large de Gorée. À un instant donné, le capitaine observe le sommet d'un phare vertical [EF] situé sur l'île. L'angle d'élévation est de 30 degrés. Le navire avance de 50 mètres en direction du phare (point C), et l'angle d'élévation devient alors de 60 degrés. Calculer la hauteur exacte du phare [EF].",
+      "corrige_etapes": [
+        "1. Soit x la distance entre le nouveau point d'observation C et le pied F du phare. La distance initiale était donc x + 50.",
+        "2. Dans le triangle rectangle EFC (rectangle en F), on a tan(60°) = EF / x, donc EF = x * tan(60°) = x * sqrt(3).",
+        "3. Dans le grand triangle rectangle initial EFB (rectangle en F), on a tan(30°) = EF / (x + 50), donc EF = (x + 50) * tan(30°) = (x + 50) * (sqrt(3)/3).",
+        "4. On égale les deux expressions de EF : x * sqrt(3) = (x + 50) * (sqrt(3)/3).",
+        "5. En simplifiant par sqrt(3) : x = (x + 50) / 3, soit 3x = x + 50, ce qui donne 2x = 50, d'où x = 25 mètres.",
+        "6. On en déduit la hauteur EF = 25 * sqrt(3) mètres."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma représentant un phare vertical EF, deux points d'observation B et C alignés avec F, avec les angles 30° en B et 60° en C, et la distance BC = 50 m."
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Calcul d'angles dans un rectangle",
+      "enonce": "Soit **abcd** un rectangle tel que AB = 8 cm et BC = 6 cm. 1. Calculer la longueur de la diagonale [AC]. 2. Calculer la mesure de l'angle BAC au dixième de degré près.",
+      "corrige_etapes": [
+        "1. Le triangle ABC est rectangle en B. D'après le théorème de Pythagore, AC^2 = AB^2 + BC^2 = 8^2 + 6^2 = 64 + 36 = 100.",
+        "2. On en déduit AC = sqrt(100) = 10 cm.",
+        "3. Pour l'angle BAC, dans le triangle ABC rectangle en B, le côté adjacent est [AB] (8 cm) et l'hypoténuse est [AC] (10 cm).",
+        "4. On a cos(angle BAC) = AB / AC = 8 / 10 = 0,8.",
+        "5. À l'aide de la calculatrice, angle BAC = cos^(-1)(0,8) environ 36,869 degrés."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Rectangle **abcd** avec la diagonale AC tracée, formant deux triangles rectangles."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans un triangle rectangle, le cosinus d'un angle aigu est égal au rapport :",
+      "options": [
+        "Côté opposé / Hypoténuse",
+        "Côté adjacent / Hypoténuse",
+        "Côté opposé / Côté adjacent",
+        "Hypoténuse / Côté adjacent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cosinus est défini par le rapport du côté adjacent sur l'hypoténuse."
+    },
+    {
+      "question": "Que vaut la valeur exacte de sin(30°) ?",
+      "options": [
+        "1/2",
+        "sqrt(3)/2",
+        "sqrt(2)/2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sinus de 30° est égal à 1/2."
+    },
+    {
+      "question": "Quelle relation est toujours vraie pour tout angle aigu alpha ?",
+      "options": [
+        "cos(alpha) + sin(alpha) = 1",
+        "cos^2(alpha) - sin^2(alpha) = 1",
+        "cos^2(alpha) + sin^2(alpha) = 1",
+        "tan(alpha) = cos(alpha) / sin(alpha)"
+      ],
+      "correctIndex": 2,
+      "explanation": "La relation fondamentale de la trigonométrie est cos^2(alpha) + sin^2(alpha) = 1."
+    },
+    {
+      "question": "Quelle est la valeur exacte de tan(45°) ?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "sqrt(3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans un triangle isocèle rectangle, les côtés de l'angle droit sont égaux, donc leur rapport (la tangente) vaut 1."
+    },
+    {
+      "question": "Si cos(alpha) = 3/5, que vaut tan(alpha) ?",
+      "options": [
+        "4/3",
+        "3/4",
+        "4/5",
+        "5/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si cos(alpha) = 3/5, alors sin(alpha) = 4/5. Donc tan(alpha) = sin / cos = (4/5) / (3/5) = 4/3."
+    },
+    {
+      "question": "Dans un triangle rectangle, la somme des deux angles aigus est égale à :",
+      "options": [
+        "45 degrés",
+        "90 degrés",
+        "180 degrés",
+        "360 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Puisque l'angle droit mesure 90° et que la somme des angles d'un triangle est 180°, les deux angles aigus sont complémentaires (somme = 90°)."
+    },
+    {
+      "question": "Quel est le sinus d'un angle dont le cosinus vaut 0 (angle limite) ?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'après cos^2 + sin^2 = 1, si cos = 0, alors sin^2 = 1, donc sin = 1 (pour un angle tendant vers 90°)."
+    },
+    {
+      "question": "Laquelle de ces expressions est égale à tan(alpha) ?",
+      "options": [
+        "cos(alpha) * sin(alpha)",
+        "sin(alpha) / cos(alpha)",
+        "cos(alpha) / sin(alpha)",
+        "1 / sin(alpha)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, tan(alpha) = (opposé/hypoténuse) / (adjacent/hypoténuse) = opposé / adjacent = sin(alpha) / cos(alpha)."
+    },
+    {
+      "question": "Que vaut cos(60°) ?",
+      "options": [
+        "1",
+        "1/2",
+        "sqrt(3)/2",
+        "sqrt(2)/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cosinus de 60° est égal à 1/2."
+    },
+    {
+      "question": "Si l'on connaît la mesure de l'hypoténuse et d'un angle aigu, quel rapport utilise-t-on pour trouver le côté opposé ?",
+      "options": [
+        "Le cosinus",
+        "Le sinus",
+        "La tangente",
+        "Le théorème de Pythagore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sinus relie le côté opposé et l'hypoténuse."
+    },
+    {
+      "question": "Que vaut sin(90° - alpha) ?",
+      "options": [
+        "sin(alpha)",
+        "cos(alpha)",
+        "tan(alpha)",
+        "1 - sin(alpha)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sinus d'un angle est égal au cosinus de son angle complémentaire."
+    }
+  ],
+  "fiche_memo": [
+    "L'hypoténuse est toujours le plus grand côté du triangle rectangle, situé en face de l'angle droit.",
+    "SOH-CAH-TOA : Sinus = Opposé / Hypoténuse ; Cosinus = Adjacent / Hypoténuse ; Tangente = Opposé / Adjacent.",
+    "Relation fondamentale : cos^2(alpha) + sin^2(alpha) = 1 pour tout angle aigu.",
+    "Lien avec la tangente : tan(alpha) = sin(alpha) / cos(alpha).",
+    "Angles remarquables à connaître par cœur : cos(30°) = sqrt(3)/2, sin(30°) = 1/2, tan(30°) = sqrt(3)/3.",
+    "Angles remarquables : cos(45°) = sqrt(2)/2, sin(45°) = sqrt(2)/2, tan(45°) = 1.",
+    "Angles remarquables : cos(60°) = 1/2, sin(60°) = sqrt(3)/2, tan(60°) = sqrt(3).",
+    "Les deux angles aigus d'un triangle rectangle sont complémentaires (leur somme vaut 90°), et cos(90° - alpha) = sin(alpha)."
+  ],
+  "lexique": [
+    {
+      "terme": "Hypoténuse",
+      "definition": "Côté d'un triangle rectangle opposé à l'angle droit, et qui est le plus long des trois côtés."
+    },
+    {
+      "terme": "Côté adjacent",
+      "definition": "Côté d'un triangle rectangle qui forme l'angle aigu considéré avec l'hypoténuse."
+    },
+    {
+      "terme": "Côté opposé",
+      "definition": "Côté d'un triangle rectangle situé en face de l'angle aigu considéré."
+    },
+    {
+      "terme": "Cosinus",
+      "definition": "Rapport trigonométrique égal au quotient de la longueur du côté adjacent par celle de l'hypoténuse."
+    },
+    {
+      "terme": "Sinus",
+      "definition": "Rapport trigonométrique égal au quotient de la longueur du côté opposé par celle de l'hypoténuse."
+    },
+    {
+      "terme": "Tangente",
+      "definition": "Rapport trigonométrique égal au quotient de la longueur du côté opposé par celle du côté adjacent."
+    },
+    {
+      "terme": "Angles complémentaires",
+      "definition": "Deux angles dont la somme des mesures est égale à 90 degrés."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que vaut $\\cos(\\alpha)$ dans un triangle rectangle ?",
+      "back": "$\\cos(\\alpha) = \\frac{\\text{côté adjacent}}{\\text{hypoténuse}}$"
+    },
+    {
+      "tag": "Théorème",
+      "front": "Quelle est la relation fondamentale entre cosinus et sinus ?",
+      "back": "$\\cos^2(\\alpha) + \\sin^2(\\alpha) = 1$"
+    },
+    {
+      "tag": "Valeur remarquable",
+      "front": "Quelle est la valeur exacte de $\\sin(30^\\circ)$ ?",
+      "back": "$\\sin(30^\\circ) = \\frac{1}{2}$"
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment exprime-t-on $\\tan(\\alpha)$ en fonction du sinus et du cosinus ?",
+      "back": "$\\tan(\\alpha) = \\frac{\\sin(\\alpha)}{\\cos(\\alpha)}$"
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Que vaut $\\cos(45^\\circ)$ sous forme avec radical ?",
+      "back": "$\\cos(45^\\circ) = \\frac{\\sqrt{2}}{2}$"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment appelle-t-on la mnémotechnique des rapports trigonométriques ?",
+      "back": "SOH-CAH-TOA (Sinus=Opp/Hyp, Cos=Adj/Hyp, Tan=Opp/Adj)"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Ce chapitre aborde l'étude des relations trigonométriques dans le triangle rectangle au programme de troisième (BFEM), incluant le vocabulaire, les définitions du cosinus, du sinus et de la tangente, la relation fondamentale, les valeurs exactes des angles remarquables et les applications pratiques."
+}

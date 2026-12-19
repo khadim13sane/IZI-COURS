@@ -1,0 +1,593 @@
+{
+  "id": "3eme-maths-05-systemes-inequations",
+  "niveau": "3eme",
+  "serie": "Tronc commun (BFEM)",
+  "matiere": "mathematiques",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Inéquations et système d’inéquations à deux inconnues",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Vérifier algébriquement si un point M(x ; y) est solution d’une inéquation ou d’un système d’inéquations à deux inconnues.",
+    "Représenter graphiquement l’ensemble des solutions de ax + by + c <= 0 (ou <, >=, >) par un demi-plan.",
+    "Déterminer la région solution d’un système d’inéquations en hachurant les zones qui ne conviennent pas.",
+    "Traduire un problème de contraintes de budget ou de production en système d’inéquations."
+  ],
+  "prerequis": [
+    "Résolution d’une équation du premier degré à une ou deux inconnues",
+    "Tracé d’une droite dans un repère cartésien à partir de son équation réduite y = mx + p",
+    "Notion de coordonnées d’un point dans le plan muni d’un repère orthonormé"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le point A(2 ; 3) appartient-il à la droite d’équation y = 2x - 1 ?",
+      "options": [
+        "Oui, car 3 = 2(2) - 1",
+        "Non, car 3 != 4",
+        "Oui, car 2 = 2(3) - 1",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "En remplaçant x par 2 dans l'équation, on obtient y = 2(2) - 1 = 3, ce qui correspond bien à l'ordonnée du point A."
+    },
+    {
+      "question": "Quel est le coefficient directeur de la droite d'équation -3x + y - 5 = 0 ?",
+      "options": [
+        "-3",
+        "3",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 1,
+      "explanation": "En écrivant l'équation sous la forme explicite y = 3x + 5, on lit directement le coefficient directeur m = 3."
+    },
+    {
+      "question": "Comment appelle-t-on l'ensemble des points dont les coordonnées vérifient une condition donnée ?",
+      "options": [
+        "Un système",
+        "Une fonction",
+        "Un ensemble de solutions ou région du plan",
+        "Une intersection"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'ensemble des couples (x; y) vérifiant une inéquation forme une région du plan, généralement un demi-plan."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. Inéquations du premier degré à deux inconnues",
+      "introduction": [
+        "L'étude des inéquations à deux inconnues constitue une extension naturelle de la représentation graphique des fonctions affines. Contrairement à une équation qui délimite une ligne frontière, une inéquation partage le plan en deux régions distinctes appelées demi-plans, ouvrant la voie à la modélisation mathématique des contraintes de la vie courante."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Notion d’inéquation et vérification algébrique",
+          "contenu": [
+            "Une inéquation du premier degré à deux inconnues x et y est une expression mathématique qui peut se mettre sous l'une des formes générales suivantes : ax + by + c < 0, ax + by + c ≤ 0, ax + by + c > 0 ou ax + by + c ≥ 0, où a, b et c sont des nombres réels donnés, avec a et b non tous deux nuls. Résoudre une telle inéquation, c'est trouver tous les couples de nombres réels (x ; y) qui rendent l'inégalité vraie.",
+            "Pour vérifier si un point particulier du plan, noté M(x_M ; y_M), est solution de l'inéquation, il suffit de substituer les coordonnées du point x_M à la place de x et y_M à la place de y dans l'expression algébrique. Si l'inégalité obtenue après calcul est vraie, alors le point M est solution ; dans le cas contraire, il ne l'est pas.",
+            "Cette démarche purement algébrique est fondamentale pour s'assurer de la validité d'une appartenance avant d'aborder la représentation graphique. Elle permet d'éviter les erreurs d'interprétation lors du choix du demi-plan solution dans les exercices d'évaluation."
+          ],
+          "formules": [
+            "ax + by + c \\le 0",
+            "ax + by + c > 0"
+          ],
+          "methode": {
+            "titre": "Vérification algébrique d'un point solution d'une inéquationux et y par les coordonnées du point M(x_M ; y_M). \\item Calculer la valeur numérique de l'expression du membre de gauche. \\item Conclure en comparant le résultat obtenu à la borne zéro selon le signe de l'inégalité strictement ou large."
+          },
+          "tableau": {
+            "headers": [
+              "Type d'inégalité",
+              "Signification de l'inégalité stricte",
+              "Signification de l'inégalité large"
+            ],
+            "rows": [
+              [
+                "Inférieur",
+                "ax + by + c < 0 (frontière exclue)",
+                "$ax + by + c \\le 0$ (frontière incluse)"
+              ],
+              [
+                "Supérieur",
+                "ax + by + c > 0 (frontière exclue)",
+                "$ax + by + c \\ge 0$ (frontière incluse)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Régionnement du plan et droite frontière",
+          "contenu": [
+            "Dans un plan muni d'un repère cartésien, la droite d'équation D : ax + by + c = 0 joue le rôle de frontière. Cette droite partage l'ensemble du plan en deux zones ouvertes disjointes appelées demi-plans ouverts, auxquels s'ajoute la droite elle-même pour former les demi-plans fermés correspondants.",
+            "Pour tracer cette droite frontière D, on détermine généralement les coordonnées de deux points distincts, par exemple ses intersections avec les axes du repère, ou bien on utilise la forme explicite y = m x + p en calculant deux couples de valeurs. Le tracé rigoureux de cette droite est l'étape critique de toute résolution graphique au BFEM.",
+            "Selon le symbole de l'inégalité, l'ensemble des solutions inclut ou exclut la droite frontière. Lorsque l'inégalité est large (inférieur ou égal, supérieur ou égal), la droite fait partie de l'ensemble solution et est tracée en trait plein. Lorsque l'inégalité est stricte (strictement inférieur, strictement supérieur), la droite ne fait pas partie des solutions et est tracée en trait interrompu."
+          ],
+          "attention": "Ne jamais tracer la droite frontière en trait plein lorsque l'inégalité est stricte (< ou >), car les points situés exactement sur la droite ne vérifient pas l'inégalité stricte.",
+          "exemples_resolus": [
+            {
+              "titre": "Tracé de la droite frontière de l'inéquation 2x - y + 4 \\ge 0",
+              "enonce": "Déterminer la nature et l'allure de la frontière associée à l'inéquation 2x - y + 4 \\ge 0.",
+              "etapes": [
+                "Identifier l'équation de la droite frontière en remplaçant l'inégalité par un signe égal : 2x - y + 4 = 0.",
+                "Isoler y pour obtenir l'équation explicite : y = 2x + 4.",
+                "Calculer deux points : si x = 0, y = 4 (point A(0 ; 4)) ; si x = -2, y = 0 (point B(-2 ; 0)).",
+                "Tracer la droite passant par A et B en trait plein puisque l'inégalité comporte le symbole \\ge."
+              ],
+              "conclusion": "La frontière est la droite d'équation y = 2x + 4 tracée en trait plein."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Méthode du point-test pour le choix du demi-plan",
+          "contenu": [
+            "Une fois la droite frontière tracée, le plan est divisé en deux demi-plans. Pour identifier graphiquement lequel des deux demi-plans constitue l'ensemble des solutions de l'inéquation, on utilise la méthode pratique dite du point-test.",
+            "Le principe consiste à choisir un point quelconque du plan qui n'appartient pas à la droite frontière. Le choix le plus judicieux et le plus simple est généralement l'origine du repère O(0 ; 0), à condition que la droite frontière ne passe pas par l'origine. On remplace ensuite les coordonnées de ce point test dans l'inéquation.",
+            "Si l'inégalité est vérifiée par les coordonnées du point test, alors le demi-plan contenant ce point est l'ensemble des solutions. Si l'inégalité est fausse, c'est l'autre demi-plan, celui qui ne contient pas le point test, qui constitue l'ensemble des solutions recherché."
+          ],
+          "demonstration": {
+            "titre": "Justification de la méthode du point-test",
+            "etapes": [
+              "Soit l'inéquation $ax + by + c \\le 0$ avec $c \\neq 0$.",
+              "On teste l'origine $O(0\\,;\\,0)$ en remplaçant $x$ et $y$ par $0$.",
+              "L'expression devient $a \\times 0 + b \\times 0 + c \\le 0$, soit $c \\le 0$.",
+              "Si cette condition est vraie, $O$ appartient au demi-plan solution ; sinon, c'est l'autre demi-plan."
+            ],
+            "conclusion": "Le signe de $c$ permet de conclure immédiatement pour l'origine."
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Détermination du demi-plan pour x + 2y - 6 < 0",
+              "enonce": "Trouver le demi-plan solution de l'inéquation x + 2y - 6 < 0 en utilisant l'origine O.",
+              "etapes": [
+                "Tracer la droite frontière x + 2y - 6 = 0 en trait interrompu.",
+                "Choisir le point O(0 ; 0) comme point-test.",
+                "Remplacer x et y par 0 dans l'inégalité : 0 + 2(0) - 6 < 0, soit -6 < 0.",
+                "Constater que cette proposition est vraie."
+              ],
+              "conclusion": "Le demi-plan contenant l'origine O est la solution ; on hachure la zone ne contenant pas O."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "2. Systèmes d'inéquations à deux inconnues",
+      "introduction": [
+        "Dans de nombreuses situations pratiques, qu'il s'agisse de gestion de production ou d'optimisation budgétaire, une seule condition ne suffit pas à modéliser le problème. Il faut alors composer avec plusieurs exigences simultanées, ce qui conduit à l'étude des systèmes d'inéquations à deux inconnues."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définition et résolution algébrique d'un système",
+          "contenu": [
+            "Un système d'inéquations du premier degré à deux inconnues est un ensemble de deux ou plusieurs inéquations portant sur les mêmes variables x et y, que l'on cherche à satisfaire en même temps. Résoudre un tel système, c'est déterminer l'ensemble de tous les couples de nombres réels (x ; y) qui vérifient simultanément toutes les inéquations du système.",
+            "Algébriquement, un couple (x_0 ; y_0) est solution du système si et seulement si, lorsqu'on substitue x_0 à x et y_0 à y, chaque inéquation composant le système se transforme en une proposition vraie. S'il existe ne serait-ce qu'une seule inéquation non satisfaite, le couple n'est pas solution du système.",
+            "La vérification algébrique d'un point pour un système s'effectue donc en testant le point dans chaque inéquation une à une. Cette méthode est particulièrement utile dans les questions de type QCM ou pour valider rapidement une réponse lors d'une vérification de fin d'épreuve."
+          ],
+          "methode": {
+            "titre": "Validation d'un couple pour un système. \\begin{enumerate} \\item Prendre le couple (x ; y) à tester. \\item Remplacer dans la première inéquation et vérifier si l'inégalité est vraie. \\item Remplacer dans la deuxième inéquation et vérifier si l'inégalité est vraie. \\item Conclure positivement seulement si toutes les inéquations sont validées. \\end{enumerate}"
+          },
+          "tableau": {
+            "headers": [
+              "Composante",
+              "Condition d'appartenance",
+              "Statut de validation"
+            ],
+            "rows": [
+              [
+                "Inéquation unique",
+                "Vérifier $ax + by + c \\le 0$",
+                "Suffit qu'une seule inéquation soit vraie"
+              ],
+              [
+                "Système d'inéquations",
+                "Vérifier toutes les inéquations simultanément",
+                "Intersection des conditions de chaque inéquation"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Représentation graphique et principe du hachurage",
+          "contenu": [
+            "La résolution graphique d'un système d'inéquations à deux inconnues repose sur la recherche de l'intersection des ensembles de solutions de chacune des inéquations qui le composent. Pour obtenir une lisibilité parfaite sur le graphique, la méthode conventionnelle enseignée au Sénégal consiste à hachurer les zones du plan qui ne conviennent pas.",
+            "Concrètement, pour chaque inéquation du système, on trace sa droite frontière, on choisit le demi-plan solution à l'aide d'un point-test, et l'on hachure immédiatement la région qui ne fait pas partie des solutions. La zone qui reste entièrement blanche, vierge de toute hachure, représente alors l'ensemble des solutions recherché.",
+            "Cette convention de hachurage par élimination évite la superposition visuelle complexe de plusieurs zones colorées et permet aux correcteurs du BFEM de repérer instantanément la région polyédrique ou ouverte constituant la solution globale du système."
+          ],
+          "attention": "Veillez à bien hachurer la zone rejetée (celle qui ne convient pas) pour que la zone solution reste parfaitement claire et blanche. Une inversion dans le sens des hachures invalide tout le graphique.",
+          "exemples_resolus": [
+            {
+              "titre": "Hachurage pour le système x \\ge 0 et y \\ge 0",
+              "enonce": "Représenter graphiquement le système traduisant la positivité des variables x \\ge 0 et y \\ge 0.",
+              "etapes": [
+                "Tracer la droite frontière x = 0 (qui est l'axe des ordonnées) et hachurer la partie où x < 0 (à gauche de l'axe).",
+                "Tracer la droite frontière y = 0 (qui est l'axe des abscisses) et hachurer la partie où y < 0 (en dessous de l'axe).",
+                "Identifier la zone restante."
+              ],
+              "conclusion": "La zone solution est le premier quadrant du repère (tous les points à abscisse et ordonnée positives)."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Interprétation des sommets et zones d'intersection",
+          "contenu": [
+            "Lorsque plusieurs inéquations délimitent une zone solution fermée, cette région prend souvent la forme d'un polygone (triangle, quadrilatère, etc.). Les sommets de ce polygone, appelés points extrémaux, jouent un rôle primordial dans les problèmes d'optimisation économique et de programmation linéaire.",
+            "Pour déterminer les coordonnées exactes d'un sommet de la zone solution, on résout le système d'équations formé par les deux droites frontières dont l'intersection engendre ce sommet précis. Cette étape combine l'algèbre linéaire classique (combinaison linéaire ou substitution) et la géométrie analytique.",
+            "Dans les problèmes d'application concrète en FCFA, les valeurs maximales ou minimales d'une fonction de coût ou de profit se trouvent nécessairement aux sommets de la zone polygonale des solutions admissibles. Savoir identifier et calculer ces sommets est une compétence clé exigée au BFEM."
+          ],
+          "demonstration": {
+            "titre": "Calcul du sommet d'intersection de deux frontières",
+            "etapes": [
+              "Soit $D_1 : x + y - 5 = 0$ et $D_2 : 2x - y - 1 = 0$.",
+              "On additionne membre à membre pour éliminer $y$ : $3x - 6 = 0$, soit $x = 2$.",
+              "On remplace dans $D_1$ : $2 + y - 5 = 0$, donc $y = 3$."
+            ],
+            "conclusion": "Le point d'intersection des deux frontières est $S(2\\,;\\,3)$."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. Modélisation de problèmes et optimisation en FCFA",
+      "introduction": [
+        "L'utilité majeure des inéquations et des systèmes d'inéquations réside dans leur capacité à traduire mathématiquement des situations concrètes de la vie économique dakaroise ou régionale, telles que la gestion d'un budget d'entreprise, l'achat de fournitures ou l'optimisation de la production agricole."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Traduction d'un problème économique en contraintes",
+          "contenu": [
+            "La modélisation d'un problème concret commence par le choix judicieux des variables. On désigne généralement par x et y deux quantités inconnues à déterminer (par exemple, le nombre de sacs de mil et le nombre de sacs de riz, ou le nombre d'articles de type A et de type B).",
+            "Ensuite, on analyse le texte pour identifier les contraintes du problème. Ces contraintes se traduisent par des inégalités portant sur les variables x et y. Il existe deux types principaux de contraintes : les contraintes techniques ou de capacité (liées au temps de fabrication, au nombre d'ouvriers ou aux stocks disponibles) et les contraintes financières (liées aux coûts unitaires et au budget maximal en FCFA).",
+            "Enfin, il ne faut jamais oublier les contraintes implicites de positivité, car dans la grande majorité des problèmes économiques réels, les quantités produites ou achetées ne peuvent pas être négatives, ce qui impose systématiquement les conditions x \\ge 0 et y \\ge 0."
+          ],
+          "methode": {
+            "titre": "Étapes de mise en inéquation d'un texte économique. \\begin{enumerate} \\item Définir clairement les variables x et y avec leurs unités. \\item Traduire chaque limitation du texte par une inégalité mathématique. \\item Ajouter les contraintes naturelles de positivité x \\ge 0 et y \\ge 0. \\item Regrouper l'ensemble sous la forme d'un système d'inéquations. \\end{enumerate}"
+          },
+          "tableau": {
+            "headers": [
+              "Énoncé textuel",
+              "Traduction mathématique",
+              "Interprétation"
+            ],
+            "rows": [
+              [
+                "Le budget ne dépasse pas 50 000 FCFA",
+                "$1000x + 2000y \\le 50000$",
+                "Contrainte financière"
+              ],
+              [
+                "Il faut au moins 10 articles au total",
+                "$x + y \\ge 10$",
+                "Contrainte de quantité minimale"
+              ],
+              [
+                "La production de y est au plus le double de x",
+                "$y \\le 2x$",
+                "Contrainte de proportionnalité"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Résolution de problèmes d'optimisation en FCFA",
+          "contenu": [
+            "Une fois le système d'inéquations établi et la zone solution représentée graphiquement dans le plan, on cherche souvent à optimiser une grandeur économique, appelée fonction objectif, qui s'exprime généralement sous la forme E = ax + by (exprimée en FCFA ou représentant un bénéfice).",
+            "Le théorème fondamental de la programmation linéaire garantit que si une fonction linéaire admet un maximum ou un minimum sur un domaine polygonal fermé et borné, cette valeur optimale est nécessairement atteinte en l'un des sommets (points extrémaux) de ce polygone.",
+            "La résolution pratique consiste donc à identifier tous les sommets de la zone solution non hachurée, à calculer la valeur de la fonction objectif E pour chacun de ces sommets, puis à comparer ces valeurs pour retenir le maximum (bénéfice maximal, chiffre d'affaires record) ou le minimum (coût minimal de revient) selon la question posée."
+          ],
+          "attention": "N'oubliez pas de vérifier si les coordonnées des sommets trouvés graphiquement sont des nombres entiers lorsque le problème porte sur des objets indivisibles (comme des sacs ou des véhicules).",
+          "exemples_resolus": [
+            {
+              "titre": "Problème d'optimisation de budget à Dakar",
+              "enonce": "Un artisan fabrique deux types de souvenirs, A et B. Un souvenir de type A coûte 2000 FCFA à produire et rapporte un bénéfice de 500 FCFA. Un souvenir de type B coûte 4000 FCFA à produire et rapporte un bénéfice de 1000 FCFA. L'artisan dispose d'un budget maximal de 40 000 FCFA et doit produire au moins 5 souvenirs au total. Déterminer le système de contraintes.",
+              "etapes": [
+                "Poser x le nombre de souvenirs de type A et y le nombre de souvenirs de type B.",
+                "Traduire la contrainte budgétaire : 2000x + 4000y \\le 40000, soit en simplifiant x + 2y \\le 20.",
+                "Traduire la contrainte de quantité minimale : x + y \\ge 5.",
+                "Ajouter les contraintes de positivité : x \\ge 0 et y \\ge 0."
+              ],
+              "conclusion": "Le système de contraintes modélisant la situation est : {x + 2y \\le 20 ; x + y \\ge 5 ; x \\ge 0 ; y \\ge 0}."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vérification algébrique de points",
+      "enonce": "On considère l'inéquation à deux inconnues : $3x - 2y + 6 > 0$. Parmi les points suivants, déterminer ceux qui sont solutions de cette inéquation : $A(1 ; 2)$, $B(-2 ; 1)$, $C(0 ; 3)$ et $D(-3 ; -1)$.",
+      "corrige_etapes": [
+        "Remplacer les coordonnées $(x ; y)$ de chaque point dans l'expression algébrique $3x - 2y + 6$.",
+        "Pour le point $A(1 ; 2)$ : $3(1) - 2(2) + 6 = 3 - 4 + 6 = 5$. Comme $5 > 0$, le point $A$ est solution.",
+        "Pour le point $B(-2 ; 1)$ : $3(-2) - 2(1) + 6 = -6 - 2 + 6 = -2$. Comme $-2 \not> 0$, le point $B$ n'est pas solution.",
+        "Pour le point $C(0 ; 3)$ : $3(0) - 2(3) + 6 = 0 - 6 + 6 = 0$. Comme $0 \not> 0$, le point $C$ n'est pas solution.",
+        "Pour le point $D(-3 ; -1)$ : $3(-3) - 2(-1) + 6 = -9 + 2 + 6 = -1$. Comme $-1 \not> 0$, le point $D$ n'est pas solution."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Représentation graphique d'une inéquation simple",
+      "enonce": "Dans un repère orthonormé $(O, I, J)$, représenter graphiquement l'ensemble des solutions de l'inéquation $x + 2y - 4 \\< 0$.",
+      "corrige_etapes": [
+        "Tracer la droite frontière d'équation $x + 2y - 4 = 0$. Pour cela, on cherche deux points : si $x = 0$, $y = 2$ (point $(0 ; 2)$) ; si $y = 0$, $x = 4$ (point $(4 ; 0)$).",
+        "Tracer cette droite en pointillés car l'inégalité est stricte ($<$), ce qui signifie que la frontière n'appartient pas à l'ensemble des solutions.",
+        "Choisir un point-test n'appartenant pas à la droite, par exemple l'origine $O(0 ; 0)$.",
+        "Remplacer les coordonnées de $O$ dans l'inéquation : $0 + 2(0) - 4 = -4$. Comme $-4 < 0$, l'inégalité est vraie.",
+        "Colorier ou hachurer la région du plan ne contenant pas la solution, ou inversement, en conservant le demi-plan contenant l'origine $O$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Repère orthonormé montrant la droite en pointillés passant par $(0 ; 2)$ et $(4 ; 0)$, avec un demi-plan hachuré du côté ne contenant pas l'origine."
+    },
+    {
+      "numero": 3,
+      "type": "Approfondissement",
+      "titre": "Résolution graphique d'un système de contraintes",
+      "enonce": "Résoudre graphiquement le système de contraintes suivant dans un repère orthonormal : \n1) $x \\ge 0$\n2) $y \\ge 0$\n3) $x + y \\le 5$\n4) $2x + y \\le 8$",
+      "corrige_etapes": [
+        "Tracer les droites frontières respectives : $x = 0$ (axe des ordonnées), $y = 0$ (axe des abscisses), $x + y = 5$ et $2x + y = 8$.",
+        "Pour $x + y = 5$, les intercepts sont $(0 ; 5)$ et $(5 ; 0)$. Pour $2x + y = 8$, les intercepts sont $(0 ; 8)$ et $(4 ; 0)$.",
+        "Déterminer les demi-plans solutions pour chaque inéquation en utilisant le point $O(0 ; 0)$ qui vérifie toutes les inégalités larges.",
+        "Hachurer les zones qui ne conviennent pas pour chaque contrainte afin de ne conserver que le polygone intersection.",
+        "Identifier les sommets de la zone non hachurée : $O(0 ; 0)$, $A(4 ; 0)$, $B$ (intersection de $x + y = 5$ et $2x + y = 8$, soit $(3 ; 2)$) et $C(0 ; 5)$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique comportant quatre droites délimitant un polygone convexe aux sommets $(0 ; 0)$, $(4 ; 0)$, $(3 ; 2)$ et $(0 ; 5)$, avec des hachures extérieures."
+    },
+    {
+      "numero": 4,
+      "type": "Sujet_Examen",
+      "titre": "Problème d'optimisation budgétaire à Dakar",
+      "enonce": "Un gérant de cybercafé à Dakar souhaite acheter au maximum 10 nouveaux équipements composés de routeurs et de concentrateurs. Un routeur coûte $15\\,000$ FCFA et un concentrateur coûte $10\\,000$ FCFA. Son budget total ne peut pas dépasser $120\\,000$ FCFA. De plus, il doit acheter au moins 2 routeurs. Traduire cette situation par un système d'inéquations et représenter graphiquement l'ensemble des choix possibles.",
+      "corrige_etapes": [
+        "Définir les variables : soit $x$ le nombre de routeurs et $y$ le nombre de concentrateurs ($x \\in \\mathbb{N}$ et $y \\in \\mathbb{N}$).",
+        "Traduire la contrainte sur le nombre total d'équipements : $x + y \\le 10$.",
+        "Traduire la contrainte budgétaire : $15\\,000x + 10\\,000y \\le 120\\,000$, ce qui se simplifie en $3x + 2y \\le 24$.",
+        "Traduire la contrainte minimale sur les routeurs : $x \\ge 2$.",
+        "Ajouter les conditions de positivité : $x \\ge 0$ et $y \\ge 0$ (incluses par $x \\ge 2$).",
+        "Tracer les droites $x + y = 10$, $3x + 2y = 24$ et $x = 2$ pour délimiter la zone des points à coordonnées entières représentant les solutions viables."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Zone polygonale délimitée par les droites dans le premier quadrant avec mise en évidence des points à coordonnées entières."
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Production agricole et maximisation de profit à Thiès",
+      "enonce": "Une coopérative agricole à Thiès cultive des oignons et des pommes de terre. La surface totale disponible est de 10 hectares. L'eau disponible permet d'irriguer l'équivalent de 30 unités de ressource, sachant qu'un hectare d'oignons consomme 2 unités et un hectare de pommes de terre en consomme 4. Chaque hectare d'oignons rapporte un bénéfice de $200\\,000$ FCFA et chaque hectare de pommes de terre rapporte $300\\,000$ FCFA. Écrire le système de contraintes associé et identifier graphiquement la zone de production.",
+      "corrige_etapes": [
+        "Soit $x$ le nombre d'hectares d'oignons et $y$ le nombre d'hectares de pommes de terre.",
+        "Écrire la contrainte de surface : $x + y \\le 10$.",
+        "Écrire la contrainte de ressource en eau : $2x + 4y \\le 30$, soit $x + 2y \\le 15$.",
+        "Ajouter les contraintes de non-négativité : $x \\ge 0$ et $y \\ge 0$.",
+        "Exprimer la fonction bénéfice à maximiser : $B = 200\\,000x + 300\\,000y$.",
+        "Tracer le polygone des contraintes défini par $x \\ge 0$, $y \\ge 0$, $x + y \\le 10$ et $x + 2y \\le 15$."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphique représentant le domaine admissible délimité par les axes et les droites d'équation $x + y = 10$ et $x + 2y = 15$."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que représente graphiquement l'ensemble des solutions d'une inéquation linéaire à deux inconnues du type ax + by + c <= 0 ?",
+      "options": [
+        "Une droite unique",
+        "Un demi-plan incluant la droite frontière",
+        "Un segment de droite",
+        "Un plan tout entier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une inéquation linéaire à deux inconnues délimite un demi-plan dont la frontière est la droite associée. Si l'inégalité est large (<= ou >=), la frontière est incluse."
+    },
+    {
+      "question": "Comment trace-t-on la droite frontière d'une inéquation stricte comme ax + by + c > 0 ?",
+      "options": [
+        "En trait plein",
+        "En pointillés",
+        "En double trait",
+        "En traits alternés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour une inégalité stricte (> ou <), les points de la droite frontière ne vérifient pas l'inéquation, on la trace donc en pointillés pour matérialiser son exclusion."
+    },
+    {
+      "question": "Quel point-test est-il recommandé d'utiliser en priorité si la droite frontière ne passe pas par l'origine du repère ?",
+      "options": [
+        "Le point (1 ; 1)",
+        "Le point (0 ; 0)",
+        "Le point (2 ; 3)",
+        "Le point (-1 ; 1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'origine O(0 ; 0) est le point le plus simple à tester car son utilisation annule directement les termes en x et y dans l'expression algébrique."
+    },
+    {
+      "question": "Que fait-on de la zone qui ne convient pas lors de la résolution graphique d'un système d'inéquations ?",
+      "options": [
+        "On la colorie en rouge",
+        "On la hachure",
+        "On l'efface",
+        "On la double"
+      ],
+      "correctIndex": 1,
+      "explanation": "La méthode classique consiste à hachurer les zones qui ne conviennent pas pour laisser apparaître clairement la zone solution non hachurée."
+    },
+    {
+      "question": "Si un point M(x ; y) vérifie toutes les inéquations d'un système de contraintes, où se situe-t-il graphiquement ?",
+      "options": [
+        "Sur l'axe des ordonnées",
+        "Dans la zone hachurée",
+        "Dans la zone non hachurée (intersection)",
+        "Strictement sur la droite frontière"
+      ],
+      "correctIndex": 2,
+      "explanation": "La zone solution d'un système correspond à l'intersection des demi-plans validés, c'est-à-dire la zone laissée blanche (non hachurée)."
+    },
+    {
+      "question": "Dans un problème de contraintes économiques en FCFA, que signifient généralement les conditions x >= 0 et y >= 0 ?",
+      "options": [
+        "Un bénéfice nul",
+        "Des quantités d'objets ou de surfaces qui ne peuvent pas être négatives",
+        "Un budget épuisé",
+        "Une perte financière"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les variables x et y représentent des quantités physiques (objets, surfaces, personnes), elles sont donc nécessairement positives ou nulles."
+    },
+    {
+      "question": "Comment vérifie-t-on algébriquement si un point A(2 ; 3) est solution de l'inéquation 2x - y + 1 <= 0 ?",
+      "options": [
+        "En calculant 2(2) - 3 + 1 et en vérifiant si le résultat est inférieur ou égal à 0",
+        "En résolvant l'équation 2x - y + 1 = 0",
+        "En traçant la droite associée",
+        "En divisant 2 par 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "La vérification algébrique consiste à substituer les coordonnées x = 2 et y = 3 dans l'expression et à tester l'inégalité."
+    },
+    {
+      "question": "Si l'inégalité d'une inéquation est large (>=), la droite frontière est :",
+      "options": [
+        "Exclue de l'ensemble solution",
+        "Incluse dans l'ensemble solution",
+        "Parallèle aux axes",
+        "Inexistante"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le symbole large (>= ou <=) inclut l'égalité, donc les points de la droite frontière font partie des solutions."
+    },
+    {
+      "question": "Lorsqu'on multiplie ou divise les deux membres d'une inéquation par un nombre négatif, que doit-on faire ?",
+      "options": [
+        "Rien du tout",
+        "Changer le sens de l'inégalité",
+        "Changer le signe des constantes uniquement",
+        "Ajouter une constante"
+      ],
+      "correctIndex": 1,
+      "explanation": "C'est une règle fondamentale des inéquations : multiplier ou diviser par un nombre strictement négatif inverse le sens du symbole d'inégalité."
+    },
+    {
+      "question": "Que représentent les sommets du polygone solution d'un système de contraintes linéaires ?",
+      "options": [
+        "Des erreurs de calcul",
+        "Les points d'intersection des droites frontières délimitant la zone optimale",
+        "Les origines du repère",
+        "Les points de coordonnées négatives"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sommets du polygone d'intersection correspondent aux intersections des droites frontières et sont cruciaux pour l'optimisation."
+    },
+    {
+      "question": "Dans l'inéquation 5x + 3y > 15, le couple (0 ; 0) est-il solution ?",
+      "options": [
+        "Oui",
+        "Non",
+        "On ne peut pas savoir",
+        "Seulement si x = 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "En remplaçant x et y par 0, on obtient 0 > 15, ce qui est faux. Le point (0 ; 0) n'est donc pas solution."
+    },
+    {
+      "question": "Quel est l'intérêt principal de la méthode du point-test ?",
+      "options": [
+        "De calculer les bénéfices en FCFA",
+        "De déterminer quel demi-plan choisir sans se tromper",
+        "De tracer les axes du repère",
+        "De trouver l'équation de la droite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le point-test permet de valider rapidement quel côté de la droite frontière constitue le demi-plan solution."
+    }
+  ],
+  "fiche_memo": [
+    "Une inéquation linéaire à deux inconnues $x$ et $y$ admet pour ensemble de solutions un demi-plan.",
+    "La droite frontière d'équation $ax + by + c = 0$ sépare le plan en deux demi-plans distincts.",
+    "Si l'inégalité est stricte ($<$ ou $>$), la frontière est en pointillés et exclue de la solution ; si elle est large ($\\le$ ou $\\ge$), elle est en trait plein et incluse.",
+    "La méthode du point-test consiste à injecter les coordonnées d'un point (souvent l'origine $O(0 ; 0)$) pour valider ou rejeter un demi-plan.",
+    "Un système d'inéquations se résout graphiquement en déterminant l'intersection des demi-plans solutions de chaque contrainte.",
+    "La technique du hachurage consiste à éliminer les zones ne convenant pas afin de conserver uniquement le polygone d'intersection.",
+    "Dans les problèmes économiques en FCFA, les contraintes de positivité $x \\ge 0$ et $y \\ge 0$ traduisent le fait que les quantités ne peuvent être négatives.",
+    "Les sommets du polygone d'intersection s'obtiennent en résolvant les systèmes formés par les équations des droites sécantes."
+  ],
+  "lexique": [
+    {
+      "terme": "Inéquation à deux inconnues",
+      "definition": "Inegalite algebrique comportant deux variables (generalement $x$ et $y$) dont on cherche a determiner tous les couples de valeurs qui la verifient."
+    },
+    {
+      "terme": "Droite frontière",
+      "definition": "Droite d'equation $ax + by + c = 0$ qui separe le plan cartesien en deux demi-plans pour une inequation lineaire."
+    },
+    {
+      "terme": "Demi-plan",
+      "definition": "Chacune des deux parties du plan delimitees par une droite. C'est l'ensemble geometrique representant les solutions d'une inequation du premier degre."
+    },
+    {
+      "terme": "Point-test",
+      "definition": "Point quelconque du plan n'appartenant pas a la droite frontière, utilise pour determiner quel demi-plan est l'ensemble solution."
+    },
+    {
+      "terme": "Système de contraintes",
+      "definition": "Ensemble de plusieurs inequations simultanees traduisant les limitations d'un probleme pratique (budget, stock, temps, capacite)."
+    },
+    {
+      "terme": "Hachurage",
+      "definition": "Procede graphique consistant a rayer ou colorier les regions du plan ne constituant pas des solutions pour un systeme d'inequations."
+    },
+    {
+      "terme": "Zone d'intersection",
+      "definition": "Region du plan non hachuree commune a toutes les contraintes d'un systeme, representant l'ensemble de toutes les solutions valides."
+    },
+    {
+      "terme": "Optimisation",
+      "definition": "Demarche mathematique visant a trouver la meilleure solution possible (maximum de profit ou minimum de cout) sous contraintes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quel est l'ensemble des solutions d'une inéquation linéaire $ax + by + c \\le 0$ ?",
+      "back": "Un demi-plan fermé incluant la droite frontière."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trace-t-on la droite frontière pour $ax + by + c < 0$ ?",
+      "back": "En traits continus ou en pointillés ?"
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Que fait-on de la droite frontière si l'inégalité est stricte ($<$ ou $>$) ?",
+      "back": "Elle est exclue de l'ensemble solution et tracée en pointillés."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quel point-test privilégie-t-on si la droite ne passe pas par l'origine ?",
+      "back": "L'origine du repère $O(0 ; 0)$ pour sa simplicité de calcul."
+    },
+    {
+      "tag": "Vocabulaire",
+      "front": "Que représente graphiquement la zone non hachurée d'un système d'inéquations ?",
+      "back": "L'intersection de tous les demi-plans solutions (le domaine admissible)."
+    },
+    {
+      "tag": "Application",
+      "front": "Comment traduct-on une condition de quantité positive pour un article $x$ ?",
+      "back": "Par l'inéquation $x \\ge 0$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques"
+}

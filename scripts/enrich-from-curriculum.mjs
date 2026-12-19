@@ -389,8 +389,11 @@ EXIGENCES DE PROFONDEUR OBLIGATOIRES (STANDARD COMPLET DARADJISN) :
 3. ${isScience ? '**LaTeX rigoureux** : toutes les formules dans le texte avec `$...$` (inline) ou `$$...$$` (bloc). Dans le tableau `formules`, écris le LaTeX brut sans délimiteurs externes. Vérifie chaque signe, borne, domaine et calcul.' : '**Rigueur académique Lettres/SH** : problématique explicite, définitions conceptuelles précises, citations/auteurs africains et universels, repères datés et méthodologie complète.'}
 4. **Exercices corrigés (\`exercices\`)** : **5 à 6 exercices progressifs** (\`Application\`, \`Approfondissement\`, \`Sujet_Examen\`) avec énoncés complets (contextes sénégalais réalistes : Dakar, Thiès, Saint-Louis, FCFA quand adapté) et corrigés rédigés étape par étape. Mets \`necessite_schema: true\` (+ \`description_schema\`) dès qu’une figure/courbe/circuit/carte est nécessaire.
 5. **Auto-évaluation & Révision** : **10 à 12 QCM** progressifs (\`quiz\`), **6 à 8 points \`fiche_memo\`**, **6 à 8 termes \`lexique\`** et **exactement 6 \`flashcards\`** Recto/Verso.
-6. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.
-7. **Mise en page manuel (rendu propre)** :
+6. **Règles de forme impératives** :
+   - \`flashcards\` : tout LaTeX du recto ou du verso est obligatoirement encadré par \`$...$\` (ex. \`$V = \\frac{1}{3} \\times \\mathcal{A} \\times h$\`), jamais de LaTeX brut.
+   - \`demonstration\` : \`titre\` COURT (8 à 10 mots maximum, sans phrase de démonstration) ; le raisonnement va uniquement dans \`etapes\` (une phrase par étape) et \`conclusion\`, avec le LaTeX entre \`$...$\`.
+7. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`metadata_future: { "wolof_pret": false }\`.
+8. **Mise en page manuel (rendu propre)** :
    - Formules chimiques en LaTeX droit avec indices : \`$\\mathrm{CH}_4$\`, \`$\\mathrm{C}_n\\mathrm{H}_{2n+2}$\`, flèches \`\\longrightarrow\` dans des \`$...$\` ou dans \`formules\` (jamais de \`CH_4\` ni \`->\` bruts dans le texte).
    - Une équation ou une étape par entrée : jamais de liste compressée sur une seule ligne (\`- a - b - c\` ou \`1) a 2) b 3) c\`). Pour une liste à puces, sépare les éléments par un retour à la ligne commençant par \`- \` ; pour des étapes, utilise \`etapes\` (listes numérotées).
    - Pas de MOTS EN TOUT MAJUSCULES : écris les notions clés en gras Markdown (\`**combustion complète**\`, \`**toxique**\`).
@@ -468,6 +471,49 @@ async function generateWithRetry(ai, params, maxRetries = 5) {
   }
 }
 
+const PART1_KEYS = ['id', 'niveau', 'serie', 'matiere', 'numero_chapitre', 'titre_chapitre', 'duree_heures', 'objectifs_pedagogiques', 'prerequis', 'diagnostic_quiz', 'sections'];
+const PART2_KEYS = ['exercices', 'quiz', 'fiche_memo', 'lexique', 'flashcards', 'metadata_future'];
+
+function subSchema(keys) {
+  return {
+    type: Type.OBJECT,
+    properties: Object.fromEntries(keys.map((k) => [k, DEEP_CHAPTER_SCHEMA.properties[k]])),
+    required: keys
+  };
+}
+
+/**
+ * Génération « en deux temps » (--deux-temps) pour les chapitres dont la réponse JSON est tronquée :
+ * 1) cours (diagnostic + sections), 2) évaluation (exercices, quiz, fiche, lexique, flashcards),
+ * le 2e appel recevant le plan du cours pour rester cohérent. Fusionne les deux JSON.
+ */
+async function generateTwoPass(ai, model, basePrompt) {
+  const call = async (prompt, schema) => {
+    const res = await generateWithRetry(ai, {
+      model,
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      config: { responseMimeType: 'application/json', responseSchema: schema, temperature: 0.25, maxOutputTokens: 32768 }
+    });
+    return JSON.parse(res.text || '{}');
+  };
+
+  const part1 = await call(
+    `${basePrompt}\n\n**GÉNÉRATION EN DEUX TEMPS : PARTIE 1/2.** Produis UNIQUEMENT les champs : ${PART1_KEYS.join(', ')}. N'écris PAS exercices, quiz, fiche_memo, lexique, flashcards ni metadata_future (ils viendront dans la partie 2). Respecte les règles de forme (LaTeX entre $...$, titres de démonstration courts).`,
+    subSchema(PART1_KEYS)
+  );
+
+  const plan = (part1.sections || [])
+    .map((sec) => `- ${sec.titre} : ${(sec.sous_sections || []).map((ss) => `${ss.numero} ${ss.titre}`).join(' ; ')}`)
+    .join('\n');
+
+  const part2 = await call(
+    `${basePrompt}\n\n**GÉNÉRATION EN DEUX TEMPS : PARTIE 2/2.** Le cours (partie 1) est déjà rédigé avec ce plan :\n${plan}\n\nProduis UNIQUEMENT les champs : ${PART2_KEYS.join(', ')}, strictement cohérents avec ce plan et avec les notions réellement traitées. N'écris PAS sections ni diagnostic_quiz. Respecte les règles de forme (flashcards avec LaTeX entre $...$).`,
+    subSchema(PART2_KEYS)
+  );
+
+  return { ...part1, ...part2 };
+}
+
 async function main() {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error('GEMINI_API_KEY manquante dans .env');
@@ -477,6 +523,7 @@ async function main() {
   const onlyId = getFlag(process.argv, '--id');
   const limit = Number(getFlag(process.argv, '--limit') || 0);
   const force = process.argv.includes('--force');
+  const twoPass = process.argv.includes('--deux-temps'); // 2 appels (cours puis évaluation) si la réponse est tronquée
 
   if (!niveau || !matiere) {
     console.error('Usage : node scripts/enrich-from-curriculum.mjs --niveau <terminale> --matiere <mathematiques> [--id <lessonId>] [--limit N] [--force]');
@@ -541,18 +588,22 @@ async function main() {
     console.log(`[${i + 1}/${batch.length}] Rédaction approfondie : ${lesson.id} — ${lesson.title}`);
     try {
       const isSvt = matiere === 'svt';
-      const res = await generateWithRetry(ai, {
-        model,
-        contents: [{ role: 'user', parts: [{ text: isSvt ? buildSvtPrompt(lesson, num) : buildPrompt(lesson, num) }] }],
-        config: {
-          responseMimeType: 'application/json',
-          responseSchema: isSvt ? SVT_MANUAL_SCHEMA : DEEP_CHAPTER_SCHEMA,
-          temperature: 0.25,
-          maxOutputTokens: 16384
-        }
-      });
-
-      const chapter = JSON.parse(res.text || '{}');
+      let chapter;
+      if (twoPass && !isSvt) {
+        chapter = await generateTwoPass(ai, model, buildPrompt(lesson, num));
+      } else {
+        const res = await generateWithRetry(ai, {
+          model,
+          contents: [{ role: 'user', parts: [{ text: isSvt ? buildSvtPrompt(lesson, num) : buildPrompt(lesson, num) }] }],
+          config: {
+            responseMimeType: 'application/json',
+            responseSchema: isSvt ? SVT_MANUAL_SCHEMA : DEEP_CHAPTER_SCHEMA,
+            temperature: 0.25,
+            maxOutputTokens: 16384
+          }
+        });
+        chapter = JSON.parse(res.text || '{}');
+      }
       chapter.id = lesson.id;
       if (isSvt) chapter.template = 'svt_manuel';
       chapter.niveau = niveau;
