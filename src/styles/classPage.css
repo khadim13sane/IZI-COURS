@@ -718,3 +718,28 @@
 :root[data-theme="dark"] .cv-num { background: color-mix(in srgb, var(--ac) 40%, transparent); color: #F1EEFF; }
 .cv-progress { height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--ac) 16%, transparent); overflow: hidden; }
 .cv-progress span { display: block; height: 100%; background: var(--ac); border-radius: 4px; }
+
+/* Cartes de leçons épurées : repère, titre centré, boutons */
+.cv-card { gap: 10px; padding: 14px 16px 16px; min-height: 190px; }
+.cv-top { align-items: center; }
+.cv-num { align-self: auto; font-size: 0.74rem; white-space: nowrap; }
+.cv-main {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+}
+.cv-main .cv-title {
+  width: 100%;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+.cv-foot { justify-content: space-between; }
+.cv-foot .cv-open { flex: 0 0 auto; }
+.cv-foot .cv-other { flex: 0 0 auto; padding: 7px 4px; }

@@ -21,7 +21,6 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
     `;
   }
 
-  const state = store.getState();
   const docs = store.getLessonsByFilter({ classId, subjectId, categoryId });
 
   return `
@@ -57,41 +56,21 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
             ? `<div class="cv-grid">
                 ${docs
                   .map((doc, idx) => {
-                    const isDone = state.completedLessons.includes(doc.id);
-                    const isFav = state.favorites.includes(doc.id);
-                    const isOffline = state.offlineIds.includes(doc.id);
-                    const qStat = state.quizScores?.[doc.id];
-                    const bestS = qStat?.bestScore ?? qStat?.score;
-                    const bestT = qStat?.bestTotal ?? qStat?.total;
                     const chapter = String(doc.chapter || '').trim();
                     const marker = chapter.match(/^(chapitre|leçon|lecon|séquence|sequence|partie|unité|unite|thème|theme)\s*\d+/i);
                     const numLabel = marker ? marker[0].replace(/\s+/g, ' ') : `Leçon ${idx + 1}`;
-                    const numWatermark = String(idx + 1).padStart(2, '0');
-                    const progressPct = isDone ? 100 : qStat ? 50 : 0;
                     const duration = String(doc.duration || '').trim();
                     const toneKey = SUBJECT_TONES.includes(subj.id) ? subj.id : 'default';
                     const href = categoryId === 'td' ? `#/td/${encodeURIComponent(doc.id)}` : `#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}`;
-                    const statuses = [
-                      bestS !== undefined && bestT ? `<span class="cv-chip">Quiz ${bestS}/${bestT}</span>` : '',
-                      isDone ? `<span class="cv-chip cv-chip--ok">${renderIcon('check', { size: 12 })} Terminé</span>` : '',
-                      isOffline ? `<span class="cv-chip">${renderIcon('download', { size: 12 })} Hors ligne</span>` : '',
-                      isFav ? `<span class="cv-chip cv-chip--fav">${renderIcon('star', { size: 12, filled: true })} Favori</span>` : ''
-                    ].join('');
                     return `
                       <article class="cv-card subj-ac--${toneKey}">
                         <div class="cv-top">
-                          <span class="cv-brand">DaradjiSN · ${escapeHtml(subj.name)}</span>
+                          <span class="cv-num">${escapeHtml(numLabel)}</span>
                           ${duration ? `<span class="cv-badge">${escapeHtml(duration)}</span>` : ''}
                         </div>
-                        <span class="cv-num">${escapeHtml(numLabel)}</span>
-                        <h2 class="cv-title">${formatMathInline(doc.title)}</h2>
-                        <div class="cv-sep" aria-hidden="true"></div>
-                        <div class="cv-visual" aria-hidden="true">
-                          <span class="cv-watermark">${numWatermark}</span>
-                          <span class="cv-book">${renderIcon('book', { size: 18 })}</span>
+                        <div class="cv-main">
+                          <h2 class="cv-title">${formatMathInline(doc.title)}</h2>
                         </div>
-                        ${progressPct ? `<div class="cv-progress" aria-label="Progression : ${progressPct}%"><span style="width:${progressPct}%;"></span></div>` : ''}
-                        ${statuses ? `<div class="cv-status">${statuses}</div>` : ''}
                         <div class="cv-foot">
                           <a href="${href}" class="cv-open">Ouvrir</a>
                           <a href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}" class="cv-other" title="Exercices, TD, fiches mémo, quiz">Autres</a>
