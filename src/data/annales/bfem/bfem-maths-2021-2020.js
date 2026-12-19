@@ -54,7 +54,7 @@ export const BFEM_MATHS_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Mathématiques · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (QCM — valeur absolue, coefficient directeur, système et angle inscrit — 6 pts), Exercice 2 (Système et inéquation — coopérative agricole de Saint-Louis — 6 pts) et Problème (Cercle, triangle inscrit et symétrie centrale — 8 pts).',
   exercises: [
@@ -173,7 +173,7 @@ export const BFEM_MATHS_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Mathématiques · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (Puissances de 10 et racines carrées — 6 pts), Exercice 2 (Statistiques — consommation d’eau à Ziguinchor — 6 pts) et Problème (Repère orthonormé, équation de droite, translation et carré — 8 pts).',
   exercises: [

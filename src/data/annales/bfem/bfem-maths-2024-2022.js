@@ -78,7 +78,7 @@ export const BFEM_MATHS_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Mathématiques · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (QCM — racines carrées, factorisation, angle inscrit et fonction affine — 6 pts), Exercice 2 (Applications affines et tarification téléphonique — 6 pts) et Problème (Repère orthonormé, vecteurs, cercle circonscrit et trigonométrie — 8 pts).',
   exercises: [
@@ -218,7 +218,7 @@ export const BFEM_MATHS_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Mathématiques · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (Racines carrées et encadrement — 6 pts), Exercice 2 (Statistiques groupées d’un CEM de Kaolack — 6 pts) et Problème (Pyramide régulière à base carrée et tronc de pyramide — 8 pts).',
   exercises: [
@@ -327,7 +327,7 @@ export const BFEM_MATHS_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Mathématiques · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (QCM — fractions, inéquations, distance et cylindre — 6 pts), Exercice 2 (Calcul littéral et équation-produit — 6 pts) et Problème (Configuration papillon de Thalès, Pythagore et trigonométrie — 8 pts).',
   exercises: [

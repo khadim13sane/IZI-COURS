@@ -625,6 +625,7 @@ export function renderAnnalesReader(rawPaperId) {
   const coeffText = paper.coefficient ? `Coefficient ${paper.coefficient}` : paper.exam === 'BFEM' ? 'Coefficient 3' : 'Coefficient 5';
   const sourceText =
     paper.sourceNotice ||
+    (paper.exam === 'BFEM' ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN' : null) ||
     'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)';
   const durationBtnLabel = formatChrono((paper.durationMinutes || 120) * 60).slice(0, 5).replace(':', 'h');
 

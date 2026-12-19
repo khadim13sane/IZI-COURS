@@ -47,7 +47,7 @@ export const BFEM_HG_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Histoire-Géographie · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Seconde Guerre mondiale et contribution de l’Afrique) et Géographie (Population du Sénégal avec graphique SVG).',
   exercises: [
@@ -157,7 +157,7 @@ export const BFEM_HG_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Histoire-Géographie · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (L’impérialisme européen et la Conférence de Berlin) et Géographie (La pêche et le tourisme au Sénégal).',
   exercises: [
@@ -272,7 +272,7 @@ export const BFEM_HG_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Histoire-Géographie · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Les résistances africaines à la colonisation au Sénégal) et Géographie (Industrie et ressources minières/énergétiques du Sénégal).',
   exercises: [

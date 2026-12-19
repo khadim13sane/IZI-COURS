@@ -43,7 +43,7 @@ export const BFEM_SVT_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète de SVT sur 20 points : Partie I (Maîtrise des connaissances — la vision et les défauts de l’œil) et Partie II (Compétences méthodologiques — excrétion urinaire et rôle du rein).',
   exercises: [
@@ -133,7 +133,7 @@ export const BFEM_SVT_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète de SVT sur 20 points : Partie I (Respiration et échanges gazeux alvéolaires) et Partie II (Mémoire immunitaire — analyse de courbe SVG des anticorps).',
   exercises: [
@@ -206,7 +206,7 @@ export const BFEM_SVT_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète de SVT sur 20 points : Partie I (Tectonique des plaques : dorsales et subduction) et Partie II (Action de l’alcool sur le système nerveux et sécurité routière).',
   exercises: [

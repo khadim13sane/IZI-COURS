@@ -23,7 +23,7 @@ export const BFEM_FR_2025 = {
   isFree: true,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2025',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français : Texte suivi de questions (Compréhension, Vocabulaire, Grammaire) + Composition française (2 sujets au choix avec corrigés rédigés complets).',
   supportText: {
@@ -187,7 +187,7 @@ export const BFEM_FR_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français 2024 : TSQ sur l’artisanat et le courage du travail + Composition française (Réussite par le travail vs facilité).',
   supportText: {
@@ -292,7 +292,7 @@ export const BFEM_FR_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français 2023 : TSQ sur la scolarisation des jeunes filles + Composition française argumentée.',
   supportText: {

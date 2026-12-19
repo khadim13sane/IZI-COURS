@@ -61,9 +61,9 @@ export const BFEM_MATHS_2025 = {
   durationLabel: '2 heures',
   totalPoints: 20,
   isFree: false,
-  statusLabel: 'Session 2025 · Officiel',
+  statusLabel: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   title: 'Annales du BFEM — Mathématiques · Session 2025',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Exercice 1 (QCM et figure de Thalès — 6 pts), Exercice 2 (Statistiques en classes — 6 pts) et Problème (Cône de révolution et tronc de cône — 8 pts).',
   exercises: [

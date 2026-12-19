@@ -86,7 +86,7 @@ export const BFEM_PC_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Combustion du méthane & Échelle de pH — 8 pts) et Physique (Lentille convergente agrandissement SVG & Énergie cinétique — 12 pts).',
   exercises: [
@@ -187,7 +187,7 @@ export const BFEM_PC_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Oxydation du fer & Solution d’acide sulfurique — 8 pts) et Physique (Diviseur de tension SVG & Rendement d’une poulie — 12 pts).',
   exercises: [
@@ -283,7 +283,7 @@ export const BFEM_PC_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Combustion du propane & Tests d’identification des ions — 8 pts) et Physique (Principe de la loupe SVG & Sécurité électrique domestique — 12 pts).',
   exercises: [

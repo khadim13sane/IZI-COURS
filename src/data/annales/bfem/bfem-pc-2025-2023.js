@@ -110,7 +110,7 @@ export const BFEM_PC_2025 = {
   isFree: true,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2025',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Solutions aqueuses NaCl & réaction Acide–Zinc — 8 pts) et Physique (Lentille convergente & Résistances en dérivation — 12 pts).',
   exercises: [
@@ -214,7 +214,7 @@ export const BFEM_PC_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Dosage acide–base & Combustion du butane — 8 pts) et Physique (Travail/puissance mécanique & Circuit mixte SVG — 12 pts).',
   exercises: [
@@ -316,7 +316,7 @@ export const BFEM_PC_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Physique-Chimie · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète sur 20 points : Chimie (Solution de soude & Réaction Acide–Fer — 8 pts) et Physique (Lentilles accolées / défauts de l’œil SVG & Facture électrique FCFA — 12 pts).',
   exercises: [

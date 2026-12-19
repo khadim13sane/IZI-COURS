@@ -41,7 +41,7 @@ export const BFEM_SVT_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète de SVT sur 20 points : Partie I (Infections microbiennes, asepsie, antisepsie et antibiotiques) et Partie II (Ondes sismiques et structure interne du globe avec schéma SVG).',
   exercises: [
@@ -128,7 +128,7 @@ export const BFEM_SVT_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — SVT · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète de SVT sur 20 points : Partie I (Groupes sanguins ABO/Rhésus et transfusion sanguine) et Partie II (Métamorphisme et cycle des roches).',
   exercises: [

@@ -23,7 +23,7 @@ export const BFEM_ANGLAIS_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Anglais (LV1) · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Anglais BFEM 2021 (20 pts) : Reading Comprehension (Clean Water and Hygiene), Linguistic Competence et Essay Writing.',
   readingText: {
@@ -117,7 +117,7 @@ export const BFEM_ANGLAIS_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Anglais (LV1) · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Anglais BFEM 2020 (20 pts) : Reading Comprehension (School Sports and Team Spirit), Linguistic Competence et Essay Writing.',
   readingText: {

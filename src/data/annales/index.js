@@ -73,10 +73,13 @@ export function normalizeAnnalePaper(paper) {
     seriesCodes,
     coefficient,
     sessionLabel: paper.sessionLabel || 'Session normale · 1er groupe',
-    statusLabel: 'Sujet + Corrigé détaillé',
+    statusLabel: paper.exam === 'BFEM' ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN' : 'Sujet + Corrigé détaillé',
+    // BFEM : aucun sujet n'est vérifié par PDF officiel, mention d'entraînement imposée.
     sourceNotice:
-      paper.sourceNotice ||
-      'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)'
+      paper.exam === 'BFEM'
+        ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
+        : paper.sourceNotice ||
+          'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)'
   };
 }
 

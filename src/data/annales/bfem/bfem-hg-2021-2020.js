@@ -23,7 +23,7 @@ export const BFEM_HG_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Histoire-Géographie · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Première Guerre mondiale et tirailleurs sénégalais) et Géographie (Transports et échanges commerciaux au Sénégal).',
   exercises: [
@@ -140,7 +140,7 @@ export const BFEM_HG_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Histoire-Géographie · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Révolution industrielle du XIXe siècle) et Géographie (Intégration régionale UEMOA / CEDEAO).',
   exercises: [

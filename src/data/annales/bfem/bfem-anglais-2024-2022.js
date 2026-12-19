@@ -23,7 +23,7 @@ export const BFEM_ANGLAIS_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Anglais (LV1) · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Anglais BFEM 2024 (20 pts) : Reading Comprehension (Girls Leading Science Clubs in Saint-Louis), Linguistic Competence et Essay Writing avec modèles.',
   readingText: {
@@ -119,7 +119,7 @@ export const BFEM_ANGLAIS_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Anglais (LV1) · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Anglais BFEM 2023 (20 pts) : Reading Comprehension (Mangrove Forests of the Sine-Saloum Delta), Linguistic Competence et Essay Writing.',
   readingText: {
@@ -214,7 +214,7 @@ export const BFEM_ANGLAIS_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Anglais (LV1) · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète d’Anglais BFEM 2022 (20 pts) : Reading Comprehension (Smartphones and Study Habits), Linguistic Competence et Essay Writing.',
   readingText: {

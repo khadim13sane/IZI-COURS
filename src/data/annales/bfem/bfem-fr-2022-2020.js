@@ -23,7 +23,7 @@ export const BFEM_FR_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français 2022 : TSQ sur la solidarité (Teranga) + Composition française sur la solidarité dans la société moderne.',
   supportText: {
@@ -123,7 +123,7 @@ export const BFEM_FR_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français 2021 : TSQ sur la protection des arbres et de la nature + Composition française sur le reboisement.',
   supportText: {
@@ -223,7 +223,7 @@ export const BFEM_FR_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BFEM — Français · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN',
   description:
     'Épreuve complète BFEM Français 2020 : TSQ sur le sport et le respect de l’adversaire + Composition française sur les valeurs du sport.',
   supportText: {
