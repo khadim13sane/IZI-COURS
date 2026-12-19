@@ -26,95 +26,6 @@ import { BAC_L2_MATHS_2025_2022 } from './bac-l2-maths-2025-2022.js';
 import { BAC_G_ECO_GESTION_2024_2022 } from './bac-g-eco-gestion-2024-2022.js';
 import { BAC_S1_MATHS_2025_OFFICE } from './bac-s1-maths-2025-office-du-bac.js';
 
-export const BAC_S1_MATHS_2025 = {
-  id: 'bac-s1-maths-2025-officiel',
-  exam: 'Baccalauréat',
-  classId: 'terminale',
-  subjectId: 'maths',
-  subjectSlug: 'mathematiques',
-  subjectLabel: 'Mathématiques',
-  typeEpreuve: 'sciences',
-  series: 'Terminale S1',
-  seriesCodes: ['S1'],
-  year: 2025,
-  sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
-  title: 'Annales du BAC S1 — Mathématiques · Session 2025',
-  durationMinutes: 240,
-  durationLabel: '4 h 00',
-  coefficient: 8,
-  totalPoints: 20,
-  isFree: true,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
-  description:
-    'Épreuve complète BAC S1 sur 20 points : Exercice 1 (Nombres complexes et transformations), Exercice 2 (Probabilités conditionnelles) et Problème d’Analyse en Parties I et II (fonction logarithme et suite).',
-  exercises: [
-    {
-      id: 'bac-s1-m25-ex1',
-      title: 'Exercice 1 : Nombres complexes et géométrie',
-      points: 5,
-      intro: 'Dans le plan complexe rapporté au repère orthonormé direct $(O; \\vec{u}, \\vec{v})$, on considère le polynôme $P(z) = z^3 - 6z^2 + 12z - 16$.',
-      questions: [
-        { text: 'Calculer $P(4)$ puis déterminer les réels $a$ et $b$ tels que $P(z) = (z - 4)(z^2 + az + b)$.', bareme: '1,5 pt' },
-        { text: 'Résoudre dans $\\mathbb{C}$ l’équation $P(z) = 0$ et écrire les solutions sous forme exponentielle.', bareme: '2 pts' },
-        { text: 'Soient $A(4)$, $B(1 + i\\sqrt{3})$ et $C(1 - i\\sqrt{3})$. Déterminer la nature précise du triangle $ABC$.', bareme: '1,5 pt' }
-      ],
-      solutionSteps: [
-        '1. $P(4) = 64 - 96 + 48 - 16 = 0$. Par identification : $(z - 4)(z^2 - 2z + 4) = z^3 - 6z^2 + 12z - 16$, donc $a = -2$ et $b = 4$.',
-        '2. $\\Delta = (-2)^2 - 4(1)(4) = -12 = (2i\\sqrt{3})^2$. Les racines sont $z_0 = 4 = 4e^{i0}$, $z_1 = 1 + i\\sqrt{3} = 2e^{i\\frac{\\pi}{3}}$ et $z_2 = 1 - i\\sqrt{3} = 2e^{-i\\frac{\\pi}{3}}$.',
-        '3. $AB = |z_B - z_A| = |-3 + i\\sqrt{3}| = \\sqrt{9 + 3} = 2\\sqrt{3}$, $AC = |-3 - i\\sqrt{3}| = 2\\sqrt{3}$ et $BC = |2i\\sqrt{3}| = 2\\sqrt{3}$. Donc $AB = AC = BC$ : le triangle $ABC$ est équilatéral.'
-      ],
-      finalResult: '$S = \\{4 ;\\; 1 + i\\sqrt{3} ;\\; 1 - i\\sqrt{3}\\}$ et le triangle $ABC$ est équilatéral.'
-    },
-    {
-      id: 'bac-s1-m25-ex2',
-      title: 'Exercice 2 : Probabilités conditionnelles',
-      points: 4,
-      intro: 'Dans un lycée scientifique de Dakar, $60\\%$ des élèves de Terminale S1 utilisent DaradjiSN régulièrement ($D$). Parmi eux, $90\\%$ obtiennent une mention ($M$). Parmi ceux qui ne l’utilisent pas, $50\\%$ obtiennent une mention.',
-      questions: [
-        { text: 'Calculer $P(D \\cap M)$ et $P(\\overline{D} \\cap M)$.', bareme: '1,5 pt' },
-        { text: 'En déduire la probabilité $P(M)$ qu’un élève choisi au hasard obtienne une mention.', bareme: '1 pt' },
-        { text: 'Sachant qu’un élève a obtenu une mention, quelle est la probabilité qu’il ait utilisé DaradjiSN ?', bareme: '1,5 pt' }
-      ],
-      solutionSteps: [
-        '1. $P(D \\cap M) = P(D) \\times P_D(M) = 0,6 \\times 0,9 = 0,54$ et $P(\\overline{D} \\cap M) = 0,4 \\times 0,5 = 0,20$.',
-        '2. D’après la formule des probabilités totales : $P(M) = 0,54 + 0,20 = 0,74$.',
-        '3. $P_M(D) = \\frac{P(D \\cap M)}{P(M)} = \\frac{0,54}{0,74} = \\frac{27}{37} \\approx 0,73$.'
-      ],
-      finalResult: '$P(M) = 0,74$ et $P_M(D) = \\frac{27}{37} \\approx 73\\%$.'
-    },
-    {
-      id: 'bac-s1-m25-pb',
-      title: 'Problème : Étude de fonction logarithme et suite numérique',
-      points: 11,
-      intro: 'On considère la fonction $f$ définie sur $]0 ; +\\infty[$ par $f(x) = x - 1 - \\ln(x)$.',
-      parts: [
-        {
-          title: 'Partie I — Étude de la fonction f',
-          questions: [
-            { text: 'Déterminer les limites de $f$ en $0^+$ et en $+\\infty$.', bareme: '2 pts' },
-            { text: 'Calculer $f\'(x)$, étudier les variations de $f$ et en déduire que pour tout $x > 0$, $\\ln(x) \\le x - 1$.', bareme: '4 pts' }
-          ]
-        },
-        {
-          title: 'Partie II — Suite associée et intégrale',
-          questions: [
-            { text: 'Calculer l’intégrale $I = \\int_1^e f(x)\\,dx$ en utilisant une intégration par parties pour $\\ln(x)$.', bareme: '3 pts' },
-            { text: 'Soit $(u_n)$ définie par $u_n = \\frac{1}{n} \\sum_{k=1}^{n} \\ln\\left(1 + \\frac{k}{n}\\right)$. Montrer que $u_n \\le \\frac{n + 1}{2n}$.', bareme: '2 pts' }
-          ]
-        }
-      ],
-      solutionSteps: [
-        'Partie I.1 : $\\lim_{x \\to 0^+} (-\\ln x) = +\\infty \\Rightarrow \\lim_{x \\to 0^+} f(x) = +\\infty$. En $+\\infty$, $f(x) = x(1 - \\frac{\\ln x}{x}) - 1 \\to +\\infty$.',
-        'Partie I.2 : $f\'(x) = 1 - \\frac{1}{x} = \\frac{x - 1}{x}$. $f$ décroît sur $]0;1]$ et croît sur $[1;+\\infty[$, avec un minimum absolu $f(1) = 0$. Donc $f(x) \\ge 0 \\iff \\ln(x) \\le x - 1$ pour tout $x > 0$.',
-        'Partie II.1 : Une primitive de $\\ln(x)$ est $x\\ln(x) - x$. Donc $I = \\left[\\frac{x^2}{2} - x - (x\\ln x - x)\\right]_1^e = \\left[\\frac{x^2}{2} - x\\ln x\\right]_1^e = \\left(\\frac{e^2}{2} - e\\right) - \\frac{1}{2} = \\frac{e^2 - 2e - 1}{2}$.',
-        'Partie II.2 : D’après l’inégalité $\\ln(1 + t) \\le t$, $\\ln\\left(1 + \\frac{k}{n}\\right) \\le \\frac{k}{n}$, donc $u_n \\le \\frac{1}{n^2} \\sum_{k=1}^n k = \\frac{1}{n^2} \\cdot \\frac{n(n+1)}{2} = \\frac{n+1}{2n}$.'
-      ],
-      finalResult: '$\\forall x > 0,\\; \\ln(x) \\le x - 1$ et $I = \\frac{e^2 - 2e - 1}{2}$.'
-    }
-  ]
-};
-
 export const BAC_S2_SVT_2025 = {
   id: 'bac-s2-svt-2025-officiel',
   exam: 'Baccalauréat',
@@ -713,7 +624,6 @@ export const BAC_G_ECO_2025 = {
 
 export const BAC_STRUCTURED_PAPERS = [
   ...BAC_S2_MATHS_PAPERS,
-  BAC_S1_MATHS_2025,
   BAC_S1_MATHS_2025_OFFICE,
   ...BAC_S1_MATHS_ARCHIVE,
   ...BAC_S2_PC_PAPERS,

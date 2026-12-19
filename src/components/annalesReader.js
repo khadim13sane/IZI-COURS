@@ -501,7 +501,7 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
 
       ${renderInkSolution(ex.inkSolution)}
 
-      ${ex.erratum ? `<div class="ar-erratum"><strong>Vérification Daraji :</strong> ${formatMathInline(ex.erratum)}</div>` : ''}
+      ${ex.erratum ? `<div class="ar-erratum"><strong>Vérification DaradjiSN :</strong> ${formatMathInline(ex.erratum)}</div>` : ''}
 
       ${
         ex.docInterpretation
