@@ -445,14 +445,14 @@
 /* =========================================================
    Tuiles pastel (Classe, Matière) et cartes « couverture de manuel »
    ========================================================= */
-.subj-ac--mathematiques { --ac: #1D4ED8; }
-.subj-ac--francais { --ac: #C2410C; }
-.subj-ac--physique-chimie { --ac: #6D28D9; }
-.subj-ac--svt { --ac: #15803D; }
-.subj-ac--histoire { --ac: #B45309; }
-.subj-ac--geographie { --ac: #0F766E; }
-.subj-ac--anglais { --ac: #4338CA; }
-.subj-ac--philosophie { --ac: #BE123C; }
+.subj-ac--mathematiques { --ac: #3B82F6; }
+.subj-ac--francais { --ac: #E85D44; }
+.subj-ac--physique-chimie { --ac: #8B5CF6; }
+.subj-ac--svt { --ac: #10B981; }
+.subj-ac--histoire { --ac: #F59E0B; }
+.subj-ac--geographie { --ac: #14B8A6; }
+.subj-ac--anglais { --ac: #6366F1; }
+.subj-ac--philosophie { --ac: #334155; }
 .subj-ac--economie { --ac: #8C5A0B; }
 .subj-ac--default { --ac: #4C3DB5; }
 
@@ -681,3 +681,40 @@
 .cv-other { font-size: 0.78rem; font-weight: 700; color: var(--text-muted, #64748B); text-decoration: none; }
 .cv-other:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .cv-card { transition: none; } }
+
+/* Visuel éditorial des cartes : numéro en filigrane + livre discret */
+.cv-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+}
+.cv-watermark {
+  font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: color-mix(in srgb, var(--ac) 22%, #FFFFFF);
+  user-select: none;
+}
+:root[data-theme="dark"] .cv-watermark { color: color-mix(in srgb, var(--ac) 45%, #1A1736); }
+.cv-book {
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  display: inline-flex;
+  color: var(--ac);
+  opacity: 0.6;
+}
+:root[data-theme="dark"] .cv-book { color: #F1EEFF; opacity: 0.5; }
+.cv-num {
+  align-self: flex-start;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ac) 12%, transparent);
+}
+:root[data-theme="dark"] .cv-num { background: color-mix(in srgb, var(--ac) 40%, transparent); color: #F1EEFF; }
+.cv-progress { height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--ac) 16%, transparent); overflow: hidden; }
+.cv-progress span { display: block; height: 100%; background: var(--ac); border-radius: 4px; }

@@ -2,7 +2,6 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline } from '../utils/mathFormat.js';
-import { hasIcon } from '../components/icons.js';
 
 const SUBJECT_TONES = ['mathematiques','francais','physique-chimie','svt','histoire','geographie','anglais','philosophie','economie'];
 
@@ -65,10 +64,12 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
                     const bestS = qStat?.bestScore ?? qStat?.score;
                     const bestT = qStat?.bestTotal ?? qStat?.total;
                     const chapter = String(doc.chapter || '').trim();
-                    const numLabel = chapter || `Leçon ${idx + 1}`;
+                    const marker = chapter.match(/^(chapitre|leçon|lecon|séquence|sequence|partie|unité|unite|thème|theme)\s*\d+/i);
+                    const numLabel = marker ? marker[0].replace(/\s+/g, ' ') : `Leçon ${idx + 1}`;
+                    const numWatermark = String(idx + 1).padStart(2, '0');
+                    const progressPct = isDone ? 100 : qStat ? 50 : 0;
                     const duration = String(doc.duration || '').trim();
                     const toneKey = SUBJECT_TONES.includes(subj.id) ? subj.id : 'default';
-                    const iconKey = hasIcon(subj.iconKey) ? subj.iconKey : 'book';
                     const href = categoryId === 'td' ? `#/td/${encodeURIComponent(doc.id)}` : `#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}`;
                     const statuses = [
                       bestS !== undefined && bestT ? `<span class="cv-chip">Quiz ${bestS}/${bestT}</span>` : '',
@@ -85,7 +86,11 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
                         <span class="cv-num">${escapeHtml(numLabel)}</span>
                         <h2 class="cv-title">${formatMathInline(doc.title)}</h2>
                         <div class="cv-sep" aria-hidden="true"></div>
-                        <span class="cv-icon" aria-hidden="true">${renderIcon(iconKey, { size: 44 })}</span>
+                        <div class="cv-visual" aria-hidden="true">
+                          <span class="cv-watermark">${numWatermark}</span>
+                          <span class="cv-book">${renderIcon('book', { size: 18 })}</span>
+                        </div>
+                        ${progressPct ? `<div class="cv-progress" aria-label="Progression : ${progressPct}%"><span style="width:${progressPct}%;"></span></div>` : ''}
                         ${statuses ? `<div class="cv-status">${statuses}</div>` : ''}
                         <div class="cv-foot">
                           <a href="${href}" class="cv-open">Ouvrir</a>

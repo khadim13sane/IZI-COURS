@@ -12,14 +12,14 @@ import { ANNALES_PAPERS } from '../data/annales.js';
 import { normalizeSubjectKey } from '../data/annales/index.js';
 
 const SUBJECT_DOT_COLORS = {
-  francais: '#E04F33',
+  francais: '#E85D44',
   mathematiques: '#3B82F6',
   histoire: '#F59E0B',
   geographie: '#14B8A6',
   anglais: '#6366F1',
   'physique-chimie': '#8B5CF6',
-  svt: '#22C55E',
-  philosophie: '#EC4899',
+  svt: '#10B981',
+  philosophie: '#334155',
   economie: '#EAB308'
 };
 
