@@ -423,6 +423,7 @@ function renderSubjectExerciseBlock(ex, idx) {
                   ${pt.title ? `<h4 class="ar-subpart-title"><span>${escapeHtml(pt.title)}</span>${pt.points ? `<span class="ar-subpart-pts">${escapeHtml(pt.points)}</span>` : ''}</h4>` : ''}
                   ${pt.intro ? `<p class="ar-exercise-intro">${formatMathInline(pt.intro)}</p>` : ''}
                   ${pt.statement ? `<div class="ar-statement-body">${formatExerciseContent(pt.statement)}</div>` : ''}
+                  ${renderDataTableHtml(pt.dataTable)}
                   ${
                     Array.isArray(pt.questions) && pt.questions.length && pt.questions[0] && pt.questions[0].num
                       ? `<ul class="ar-oq-list">${pt.questions.map((q) => renderOfficialQuestion(q)).join('')}</ul>`
