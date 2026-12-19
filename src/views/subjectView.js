@@ -73,22 +73,25 @@ const WEEKLY_HOURS_BY_SUBJECT = {
 };
 
 const RESOURCE_CARD_CONFIG = [
-  { id: 'cours', label: 'Cours', tone: 'tone-blue' },
-  { id: 'exercices', label: 'Exercices', tone: 'tone-green' },
-  { id: 'td', label: 'TD', tone: 'tone-coral' },
-  { id: 'fiches', label: 'Fiches mémo', tone: 'tone-gold' },
-  { id: 'quiz', label: 'Quiz', tone: 'tone-violet' }
+  { id: 'cours', label: 'Cours', tone: 'tone-blue', unit: ['leçon', 'leçons'] },
+  { id: 'exercices', label: 'Exercices', tone: 'tone-green', unit: ['exercice', 'exercices'] },
+  { id: 'td', label: 'TD', tone: 'tone-coral', unit: ['TD', 'TD'] },
+  { id: 'fiches', label: 'Fiches de révision', tone: 'tone-gold', unit: ['fiche', 'fiches'] },
+  { id: 'quiz', label: 'Quiz', tone: 'tone-violet', unit: ['quiz', 'quiz'] }
 ];
 
 function renderResourceIllustrationSvg(id) {
+  const open = '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
   const svgs = {
-    cours: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H11a3 3 0 0 1 3 3v14.5a2 2 0 0 0-2-2H4.5A2.5 2.5 0 0 1 2 16V5.5Z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H13a3 3 0 0 0-3 3v14.5a2 2 0 0 1 2-2h7.5A2.5 2.5 0 0 0 22 16V5.5Z" fill="#BFDBFE" stroke="#1D4ED8" stroke-width="1.8"/><path d="M6 8h3M15 8h3M15 11.5h3" stroke="#1E40AF" stroke-width="1.6" stroke-linecap="round"/></svg>`,
-    exercices: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/><path d="M8 9h8M8 13h5" stroke="#166534" stroke-width="1.8" stroke-linecap="round"/><path d="m14.5 16.5 1.5 1.5 3-3.5" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-    td: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="3" fill="#FFEDE9" stroke="#C2410C" stroke-width="1.8"/><path d="M8 2.5h8v3H8z" fill="#FDBA74" stroke="#C2410C" stroke-width="1.6"/><path d="M8 10h8M8 14h6" stroke="#9A3412" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-    fiches: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4Z" fill="#FEF3C7" stroke="#A16207" stroke-width="1.8"/><path d="M14 2v5h5" stroke="#A16207" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h4" stroke="#854D0E" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-    quiz: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.8"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 .5c0 1.7-2.5 2.2-2.5 3.8" stroke="#5B21B6" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.1" fill="#5B21B6"/></svg>`
+    cours: '<path d="M2.5 5.5A2 2 0 0 1 4.5 3.5H10a2 2 0 0 1 2 2V20a2 2 0 0 0-2-2H2.5V5.5Z"/><path d="M21.5 5.5a2 2 0 0 0-2-2H14a2 2 0 0 0-2 2V20a2 2 0 0 1 2-2h7.5V5.5Z"/><path d="M5.5 8h3M15.5 8h3M15.5 11.5h3"/>',
+    exercices: '<rect x="4.5" y="3" width="15" height="18" rx="2.5"/><path d="M8 8.5h8M8 12.5h4"/><path d="m13.5 16.5 1.6 1.6 3-3.4"/>',
+    td: '<rect x="4.5" y="4" width="15" height="17" rx="2.5"/><path d="M8.5 2.5h7v3h-7z"/><path d="M8 10.5h8M8 14.5h5.5M8 18h3"/>',
+    fiches: '<path d="M5.5 4a2 2 0 0 1 2-2H14l5 5v13a2 2 0 0 1-2 2H7.5a2 2 0 0 1-2-2V4Z"/><path d="M14 2v5h5"/><path d="M9 12.5h6M9 16.5h4"/>',
+    quiz: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 .5c0 1.7-2.5 2.2-2.5 3.8"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/>',
+    annales: '<path d="M3 9.5 12 5l9 4.5-9 4.5-9-4.5Z"/><path d="M7 12v4.5c1.5 1.6 3.2 2.3 5 2.3s3.5-.7 5-2.3V12"/><path d="M21 9.5V15"/>',
+    methodo: '<path d="M4 20 15.5 8.5"/><path d="m14 7 3 3"/><path d="m16.5 4.5 3 3L18 9l-3-3 1.5-1.5Z"/><path d="M5 6.5h4M7 4.5v4M17 17h3M18.5 15.5v3"/>'
   };
-  return svgs[id] || svgs.cours;
+  return open + (svgs[id] || svgs.cours) + '</svg>';
 }
 
 function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) {
@@ -102,7 +105,6 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
   const progressPct = isDone ? 100 : isInProgress ? 50 : 0;
 
   const lesson = item.lessonId ? store.getLessonById(item.lessonId) : null;
-  const subtitle = lesson?.description || item.part || '';
   const quizCount = Array.isArray(lesson?.quiz) ? lesson.quiz.filter((q) => q && q.question).length : 0;
 
   return `
@@ -115,7 +117,6 @@ function renderSubjectLessonCard(item, { quizScores, completedLessons, store }) 
               <strong class="subject-lesson-title">${formatMathInline(item.title)}</strong>
               <span class="badge badge-indigo" style="font-size:0.74rem;">${escapeHtml(item.duration)}</span>
             </div>
-            ${subtitle ? `<p class="subject-lesson-sub">${formatMathInline(subtitle)}</p>` : ''}
           </div>
         </div>
         <div class="subject-lesson-actions">
@@ -399,6 +400,7 @@ export function renderSubjectView(store, classId, subjectId) {
   const totalLessonCount = activePlan ? activePlan.length : fallbackLessons.length;
   const weeklyHours = WEEKLY_HOURS_BY_SUBJECT[subj.id] || '3 h par semaine';
   const skillsList = collectSubjectSkills(store, cls.id, subj.id, subj);
+  const methodoMetaForTiles = subj.id === 'francais' ? METHODO_CLASSES.find((m) => m.id === cls.id) : null;
 
   return `
     <div class="container">
@@ -489,22 +491,45 @@ export function renderSubjectView(store, classId, subjectId) {
 
       <section class="section" style="padding-bottom:0.5rem;">
         <div class="subject-resource-grid" id="subject-resource-grid">
-          ${RESOURCE_CARD_CONFIG.map((cfg) => {
-            const count = store.countResources(cls.id, subj.id, cfg.id);
-            return `
-              <a
-                href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/${encodeURIComponent(cfg.id)}"
-                class="subject-resource-card ${cfg.tone}"
-                data-resource-card="${cfg.id}"
-              >
-                <div class="cluster" style="justify-content:space-between;width:100%;">
-                  <span class="subject-resource-icon subject-resource-icon--${cfg.id}" aria-hidden="true">${renderResourceIllustrationSvg(cfg.id)}</span>
-                  <span class="badge badge-indigo">${count}</span>
-                </div>
-                <strong>${escapeHtml(cfg.label)}</strong>
-              </a>
-            `;
-          }).join('')}
+          ${[
+            ...RESOURCE_CARD_CONFIG.map((cfg) => {
+              const count = store.countResources(cls.id, subj.id, cfg.id);
+              return {
+                id: cfg.id,
+                label: cfg.label,
+                tone: cfg.tone,
+                href: `#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/${encodeURIComponent(cfg.id)}`,
+                meta: `${count} ${count > 1 ? cfg.unit[1] : cfg.unit[0]}`
+              };
+            }),
+            ...(cls.id === '3eme' || cls.id === 'terminale'
+              ? [{
+                  id: 'annales',
+                  label: 'Annales',
+                  tone: 'tone-night',
+                  href: `#/annales?exam=${encodeURIComponent(cls.id === '3eme' ? 'BFEM' : 'Baccalauréat')}&matiere=${encodeURIComponent(subj.id)}`,
+                  meta: cls.id === '3eme' ? 'BFEM corrigés' : 'BAC corrigés'
+                }]
+              : []),
+            ...(methodoMetaForTiles
+              ? [{
+                  id: 'methodo',
+                  label: 'Méthodo',
+                  tone: 'tone-peach',
+                  href: `#/methodo?classe=${encodeURIComponent(methodoMetaForTiles.id)}`,
+                  meta: 'Dissertations'
+                }]
+              : [])
+          ]
+            .map(
+              (t) => `
+              <a href="${t.href}" class="subject-resource-card ${t.tone}" data-resource-card="${t.id}">
+                <span class="subject-resource-icon subject-resource-icon--${t.id}" aria-hidden="true">${renderResourceIllustrationSvg(t.id)}</span>
+                <strong>${escapeHtml(t.label)}</strong>
+                <span class="subject-resource-count">${escapeHtml(t.meta)}</span>
+              </a>`
+            )
+            .join('')}
         </div>
       </section>
 

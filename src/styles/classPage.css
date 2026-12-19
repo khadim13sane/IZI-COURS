@@ -441,3 +441,243 @@
   background: rgba(22, 101, 52, 0.28);
   color: #BBF7D0;
 }
+
+/* =========================================================
+   Tuiles pastel (Classe, Matière) et cartes « couverture de manuel »
+   ========================================================= */
+.subj-ac--mathematiques { --ac: #1D4ED8; }
+.subj-ac--francais { --ac: #C2410C; }
+.subj-ac--physique-chimie { --ac: #6D28D9; }
+.subj-ac--svt { --ac: #15803D; }
+.subj-ac--histoire { --ac: #B45309; }
+.subj-ac--geographie { --ac: #0F766E; }
+.subj-ac--anglais { --ac: #4338CA; }
+.subj-ac--philosophie { --ac: #BE123C; }
+.subj-ac--economie { --ac: #8C5A0B; }
+.subj-ac--default { --ac: #4C3DB5; }
+
+/* ---- Page Classe : tuiles de matières ---- */
+.cp-subjects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .cp-subjects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+}
+@media (min-width: 1100px) {
+  .cp-subjects-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.cp-subject-pill-card {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 18px 12px 16px;
+  min-height: 150px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--ac, #4C3DB5) 11%, #FFFFFF);
+  border: 1.5px solid color-mix(in srgb, var(--ac, #4C3DB5) 22%, #FFFFFF);
+  box-shadow: none;
+}
+:root[data-theme="dark"] .cp-subject-pill-card {
+  background: color-mix(in srgb, var(--ac, #8B7BE8) 24%, #1A1736);
+  border-color: color-mix(in srgb, var(--ac, #8B7BE8) 40%, #1A1736);
+}
+.cp-subject-pill-card .cp-subject-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: transparent !important;
+  color: var(--ac, #4C3DB5);
+}
+:root[data-theme="dark"] .cp-subject-pill-card .cp-subject-icon { color: #F1EEFF; }
+.cp-subject-pill-card .cp-subject-info { align-items: center; }
+.cp-subject-pill-card .cp-subject-name {
+  font-size: 14px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 800;
+}
+.cp-subject-pill-card .cp-subject-meta { font-size: 12px; }
+.cp-subject-pill-card--featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  text-align: left;
+  min-height: 0;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #151330 0%, #26205A 100%);
+  border-color: rgba(233, 153, 79, 0.45);
+}
+.cp-subject-pill-card--featured .cp-subject-icon { width: 48px; height: 48px; color: #FDE4B8; }
+.cp-subject-pill-card--featured .cp-subject-info { align-items: flex-start; }
+.cp-subject-pill-card--featured .cp-subject-name { text-transform: uppercase; font-size: 13px; letter-spacing: 0.02em; }
+
+/* ---- Page Matière : tuiles de catégories ---- */
+.subject-resource-grid {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .subject-resource-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+}
+.subject-resource-card {
+  --ac: #2563EB;
+  --ink: #14173A;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  padding: 18px 10px 14px;
+  min-height: 140px;
+  border-radius: 20px;
+  border: 1.5px solid color-mix(in srgb, var(--ac) 22%, #FFFFFF);
+  background: color-mix(in srgb, var(--ac) 12%, #FFFFFF) !important;
+  color: var(--ink);
+}
+.subject-resource-card.tone-blue { --ac: #3B8FE0; }
+.subject-resource-card.tone-green { --ac: #17A57A; }
+.subject-resource-card.tone-coral { --ac: #E8705A; }
+.subject-resource-card.tone-gold { --ac: #E3A82B; }
+.subject-resource-card.tone-violet { --ac: #8A6FE0; }
+.subject-resource-card.tone-peach { --ac: #F08A4B; }
+.subject-resource-card.tone-night {
+  --ac: #1B2152;
+  --ink: #FFFFFF;
+  background: #1B2152 !important;
+  border-color: #1B2152;
+}
+:root[data-theme="dark"] .subject-resource-card {
+  --ink: #F1EEFF;
+  background: color-mix(in srgb, var(--ac) 26%, #1A1736) !important;
+  border-color: color-mix(in srgb, var(--ac) 42%, #1A1736);
+}
+:root[data-theme="dark"] .subject-resource-card.tone-night {
+  background: #1B2152 !important;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+.subject-resource-card .subject-resource-icon {
+  width: 56px;
+  height: 56px;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--ink);
+}
+.subject-resource-card strong {
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.subject-resource-count {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.72;
+  color: var(--ink);
+}
+
+/* Liste de progression : plus de longs textes sous les titres */
+.subject-lesson-sub { display: none; }
+
+/* ---- Liste des cours : cartes couverture de manuel ---- */
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+@media (max-width: 480px) {
+  .cv-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+}
+.cv-card {
+  --ac: #4C3DB5;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  gap: 8px;
+  padding: 12px 14px 14px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid color-mix(in srgb, var(--ac) 18%, #E5DFF5);
+  border-left: 6px solid var(--ac);
+  border-top: 3px solid var(--ac);
+  box-shadow: 0 8px 20px -14px rgba(13, 36, 77, 0.35);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.cv-card:hover { transform: translateY(-3px); box-shadow: 0 14px 26px -14px rgba(13, 36, 77, 0.4); }
+:root[data-theme="dark"] .cv-card { background: #1A1736; border-color: rgba(255, 255, 255, 0.1); border-left-color: var(--ac); border-top-color: var(--ac); }
+.cv-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.cv-brand {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted, #64748B);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.cv-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--ac);
+  background: color-mix(in srgb, var(--ac) 12%, transparent);
+}
+:root[data-theme="dark"] .cv-badge { color: #F1EEFF; background: color-mix(in srgb, var(--ac) 40%, transparent); }
+.cv-num { font-size: 0.78rem; font-weight: 700; color: var(--ac); }
+:root[data-theme="dark"] .cv-num { color: #CFC8FF; }
+.cv-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.cv-sep { height: 2px; border-radius: 2px; background: var(--ac); opacity: 0.55; }
+.cv-icon {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0;
+  color: var(--ac);
+  opacity: 0.55;
+}
+:root[data-theme="dark"] .cv-icon { color: #F1EEFF; opacity: 0.5; }
+.cv-status { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.cv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(100, 116, 139, 0.14);
+}
+.cv-chip--ok { background: rgba(21, 128, 61, 0.14); color: #15803D; }
+.cv-chip--fav { background: rgba(232, 93, 68, 0.14); color: #C2410C; }
+.cv-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 6px; }
+.cv-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 18px;
+  border-radius: 999px;
+  background: #E85D44;
+  color: #FFFFFF;
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.cv-open:hover { background: #D94A2B; text-decoration: none; }
+.cv-other { font-size: 0.78rem; font-weight: 700; color: var(--text-muted, #64748B); text-decoration: none; }
+.cv-other:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .cv-card { transition: none; } }

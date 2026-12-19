@@ -1,6 +1,10 @@
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
+import { formatMathInline } from '../utils/mathFormat.js';
+import { hasIcon } from '../components/icons.js';
+
+const SUBJECT_TONES = ['mathematiques','francais','physique-chimie','svt','histoire','geographie','anglais','philosophie','economie'];
 
 export function renderCategoryView(store, classId, subjectId, categoryId) {
   const cls = store.getClassById(classId);
@@ -51,33 +55,41 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
 
         ${
           docs.length
-            ? `<div class="grid grid-2">
+            ? `<div class="cv-grid">
                 ${docs
-                  .map((doc) => {
+                  .map((doc, idx) => {
                     const isDone = state.completedLessons.includes(doc.id);
                     const isFav = state.favorites.includes(doc.id);
                     const isOffline = state.offlineIds.includes(doc.id);
                     const qStat = state.quizScores?.[doc.id];
                     const bestS = qStat?.bestScore ?? qStat?.score;
                     const bestT = qStat?.bestTotal ?? qStat?.total;
+                    const chapter = String(doc.chapter || '').trim();
+                    const numLabel = chapter || `Leçon ${idx + 1}`;
+                    const duration = String(doc.duration || '').trim();
+                    const toneKey = SUBJECT_TONES.includes(subj.id) ? subj.id : 'default';
+                    const iconKey = hasIcon(subj.iconKey) ? subj.iconKey : 'book';
+                    const href = categoryId === 'td' ? `#/td/${encodeURIComponent(doc.id)}` : `#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}`;
+                    const statuses = [
+                      bestS !== undefined && bestT ? `<span class="cv-chip">Quiz ${bestS}/${bestT}</span>` : '',
+                      isDone ? `<span class="cv-chip cv-chip--ok">${renderIcon('check', { size: 12 })} Terminé</span>` : '',
+                      isOffline ? `<span class="cv-chip">${renderIcon('download', { size: 12 })} Hors ligne</span>` : '',
+                      isFav ? `<span class="cv-chip cv-chip--fav">${renderIcon('star', { size: 12, filled: true })} Favori</span>` : ''
+                    ].join('');
                     return `
-                      <article class="card card-interactive">
-                        <div class="cluster" style="justify-content:space-between;">
-                          <div class="cluster">
-                            ${bestS !== undefined && bestT ? `<span class="badge badge-success">Meilleur quiz : ${bestS}/${bestT}</span>` : ''}
-                            ${isDone ? `<span class="badge badge-success">${renderIcon('check', { size: 13 })} Terminé</span>` : ''}
-                            ${isOffline ? `<span class="badge badge-indigo">${renderIcon('download', { size: 13 })} Hors ligne</span>` : ''}
-                            ${isFav ? `<span class="badge badge-coral">${renderIcon('star', { size: 13, filled: true })} Favori</span>` : ''}
-                          </div>
+                      <article class="cv-card subj-ac--${toneKey}">
+                        <div class="cv-top">
+                          <span class="cv-brand">DaradjiSN · ${escapeHtml(subj.name)}</span>
+                          ${duration ? `<span class="cv-badge">${escapeHtml(duration)}</span>` : ''}
                         </div>
-                        <span class="muted" style="font-size:0.84rem;font-weight:700;">${escapeHtml(doc.chapter)} · ${escapeHtml(doc.duration || '25 min')}</span>
-                        <h2>${escapeHtml(doc.title)}</h2>
-                        <p style="color:var(--indigo-700);flex:1;">${escapeHtml(doc.description)}</p>
-                        <div class="cluster">
-                          <a href="${categoryId === 'td' ? `#/td/${encodeURIComponent(doc.id)}` : `#/lecon/${encodeURIComponent(doc.id)}${categoryId !== 'cours' ? `?vue=${encodeURIComponent(categoryId)}` : ''}`}" class="btn btn-primary">
-                            ${categoryId === 'exercices' ? 'Ouvrir les exercices' : categoryId === 'quiz' ? 'Faire le quiz' : categoryId === 'fiches' ? 'Lire la fiche mémo' : categoryId === 'td' ? 'Ouvrir le TD' : 'Ouvrir la leçon'}
-                          </a>
-                          <a href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}" class="btn btn-outline btn-sm">Autres catégories</a>
+                        <span class="cv-num">${escapeHtml(numLabel)}</span>
+                        <h2 class="cv-title">${formatMathInline(doc.title)}</h2>
+                        <div class="cv-sep" aria-hidden="true"></div>
+                        <span class="cv-icon" aria-hidden="true">${renderIcon(iconKey, { size: 44 })}</span>
+                        ${statuses ? `<div class="cv-status">${statuses}</div>` : ''}
+                        <div class="cv-foot">
+                          <a href="${href}" class="cv-open">Ouvrir</a>
+                          <a href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}" class="cv-other" title="Exercices, TD, fiches mémo, quiz">Autres</a>
                         </div>
                       </article>
                     `;

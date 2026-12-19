@@ -231,16 +231,16 @@ export function renderClassView(store, classId) {
                 return `
                   <a
                     href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}"
-                    class="cp-subject-pill-card"
+                    class="cp-subject-pill-card subj-ac--${toneKey}"
                     data-cp-subject-id="${escapeHtml(subj.id)}"
                     data-cp-subject-name="${escapeHtml(subj.name.toLowerCase())}"
                   >
                     <span class="cp-subject-icon cp-tone--${escapeHtml(toneKey)}" aria-hidden="true">
-                      ${renderIcon(iconKey, { size: 22 })}
+                      ${renderIcon(iconKey, { size: 40 })}
                     </span>
                     <span class="cp-subject-info">
                       <span class="cp-subject-name">${escapeHtml(subj.name)}</span>
-                      <span class="cp-subject-meta">${count} leçon${count > 1 ? 's' : ''} · TD &amp; Quiz</span>
+                      <span class="cp-subject-meta">${count} leçon${count > 1 ? 's' : ''}</span>
                     </span>
                   </a>
                 `;
