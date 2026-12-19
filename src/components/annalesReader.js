@@ -15,6 +15,25 @@ import { openPassPaywallModal } from './passPaywallModal.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
 
+/** Anciens identifiants d'annales remplacés par la version officielle de l'Office du Bac. */
+const ANNALE_ID_ALIASES = {
+  'bac-s1-maths-2025-officiel': 'bac-s1-maths-2025-office-du-bac',
+  'bac-s2-maths-2025-officiel': 'bac-s2-maths-2025-office-du-bac',
+  'bac-s2-pc-2025-officiel': 'bac-s2-pc-2025-office-du-bac',
+  'bac-s2-svt-2025-officiel': 'bac-s2-svt-2025-office-du-bac'
+};
+
+export function resolveAnnaleId(paperId) {
+  return ANNALE_ID_ALIASES[paperId] || paperId;
+}
+
+/** Classe à afficher dans la barre latérale pour une annale (Terminale pour le BAC, 3ème pour le BFEM). */
+export function getAnnaleClassId(paperId) {
+  const paper = ANNALES_PAPERS.find((p) => p.id === resolveAnnaleId(paperId));
+  if (!paper) return null;
+  return paper.classId || (paper.exam === 'BFEM' ? '3eme' : 'terminale');
+}
+
 let activeAnnaleTimerId = null;
 
 export function clearAnnaleExamTimer() {
@@ -574,8 +593,9 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
   `;
 }
 
-export function renderAnnalesReader(paperId) {
+export function renderAnnalesReader(rawPaperId) {
   clearAnnaleExamTimer();
+  const paperId = resolveAnnaleId(rawPaperId);
   const paper = ANNALES_PAPERS.find((p) => p.id === paperId);
   if (!paper) {
     return `

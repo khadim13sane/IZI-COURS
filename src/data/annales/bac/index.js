@@ -25,87 +25,9 @@ import { BAC_L_ANGLAIS_2024_2022 } from './bac-l-anglais-2024-2022.js';
 import { BAC_L2_MATHS_2025_2022 } from './bac-l2-maths-2025-2022.js';
 import { BAC_G_ECO_GESTION_2024_2022 } from './bac-g-eco-gestion-2024-2022.js';
 import { BAC_S1_MATHS_2025_OFFICE } from './bac-s1-maths-2025-office-du-bac.js';
-
-export const BAC_S2_SVT_2025 = {
-  id: 'bac-s2-svt-2025-officiel',
-  exam: 'Baccalauréat',
-  classId: 'terminale',
-  subjectId: 'svt',
-  subjectSlug: 'svt',
-  subjectLabel: 'SVT',
-  typeEpreuve: 'svt',
-  series: 'Terminale S2',
-  seriesCodes: ['S2'],
-  year: 2025,
-  sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
-  title: 'Annales du BAC S2 — SVT · Session 2025',
-  durationMinutes: 240,
-  durationLabel: '4 h 00',
-  coefficient: 6,
-  totalPoints: 20,
-  isFree: false,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
-  description:
-    'Épreuve complète de SVT Terminale S2 (Coeff 6) : Partie I (Maîtrise des connaissances — transmission synaptique) et Partie II (Compétences méthodologiques — régulation de la glycémie).',
-  exercises: [
-    {
-      id: 'bac-s2-svt25-p1',
-      partLabel: 'Partie I — Maîtrise des connaissances',
-      title: 'Mécanisme de la transmission synaptique chimique',
-      points: 8,
-      intro: 'Par un exposé clair, structuré et illustré, expliquer comment un message nerveux codé en fréquence de potentiels d’action franchit une synapse neuro-neuronique excitatrice.',
-      questions: [
-        { text: 'Rappeler les éléments ultrastructuraux d’une synapse chimique (neurone présynaptique, fente synaptique, neurone postsynaptique).', bareme: '2,5 pts' },
-        { text: 'Décrire les 5 étapes successives de la transmission synaptique depuis l’arrivée du potentiel d’action jusqu’à la naissance d’un PPSE.', bareme: '4 pts' },
-        { text: 'Expliquer comment la synapse revient rapidement à l’état de repos.', bareme: '1,5 pt' }
-      ],
-      solutionSteps: [
-        '1. Ultrastructure : bouton synaptique riche en vésicules contenant le neurotransmetteur et en mitochondries ; fente synaptique (~20–30 nm) ; membrane postsynaptique portant des récepteurs canaux chimio-dépendants spécifiques.',
-        '2. Étapes : (1) Arrivée du PA présynaptique → ouverture des canaux $\\text{Ca}^{2+}$ voltage-dépendants et entrée de $\\text{Ca}^{2+}$ ; (2) Migration et exocytose des vésicules libérant le neurotransmetteur (ex. acétylcholine) dans la fente ; (3) Fixation sur les récepteurs postsynaptiques ; (4) Ouverture des canaux $\\text{Na}^+$ chimio-dépendants et entrée de $\\text{Na}^+$ ; (5) Dépolarisation locale (PPSE) déclenchant un nouveau PA si le seuil est atteint.',
-        '3. Retour au repos : dégradation enzymatique rapide du neurotransmetteur (ex. acétylcholinestérase) et/ou recapture par le neurone présynaptique.'
-      ],
-      synthesisBox:
-        'Codage électrique (PA présynaptique) → Entrée de Ca²⁺ → Codage chimique (concentration en neurotransmetteur) → Ouverture canaux Na⁺ → PPSE / PA postsynaptique.'
-    },
-    {
-      id: 'bac-s2-svt25-p2',
-      partLabel: 'Partie II — Compétences méthodologiques',
-      title: 'Régulation de la glycémie et rôle du pancréas endocrine',
-      points: 12,
-      documents: [
-        {
-          label: 'Document 1',
-          title: 'Évolution de la glycémie et de l’insulinémie après ingestion de 75 g de glucose (HGPO)',
-          dataTable: {
-            headers: ['Temps (min)', '0', '30', '60', '120', '180'],
-            rows: [
-              ['Glycémie sujet sain (g/L)', '0,90', '1,35', '1,20', '0,95', '0,90'],
-              ['Insulinémie sujet sain (mU/L)', '10', '65', '52', '18', '11'],
-              ['Glycémie sujet diabétique type 1 (g/L)', '1,65', '2,40', '2,65', '2,30', '2,05'],
-              ['Insulinémie sujet diabétique type 1 (mU/L)', '2', '2', '3', '2', '2']
-            ]
-          },
-          source: 'Données cliniques adaptées — Programme officiel SVT Tle S2'
-        }
-      ],
-      questions: [
-        { text: 'Comparer l’évolution de la glycémie et de l’insulinémie chez le sujet sain entre 0 et 180 min.', bareme: '4 pts' },
-        { text: 'Expliquer l’hyperglycémie chronique observée chez le sujet diabétique de type 1 à partir du tableau.', bareme: '4 pts' },
-        { text: 'Préciser les cellules pancréatiques impliquées, les organes cibles de l’insuline et le mécanisme de rétroaction négative.', bareme: '4 pts' }
-      ],
-      docInterpretation:
-        'Chez le sujet sain, la hausse post-prandiale de la glycémie (pic à 1,35 g/L à 30 min) déclenche une sécrétion proportionnelle d’insuline (pic à 65 mU/L) qui ramène la glycémie à sa valeur de consigne (~0,90 g/L) en 2 heures. Chez le diabétique de type 1, l’insulinémie reste quasi nulle (2–3 mU/L) malgré une hyperglycémie sévère (2,65 g/L).',
-      solutionSteps: [
-        '1. Sujet sain : corrélation étroite entre glycémie et insulinémie ; retour à l’homéostasie (0,90 g/L) à t = 180 min.',
-        '2. Diabète de type 1 : destruction auto-immune des cellules $\\beta$ des îlots de Langerhans → absence de sécrétion d’insuline → défaut de stockage du glucose → hyperglycémie persistante.',
-        '3. L’insuline (hormone hypoglycémiante des cellules $\\beta$) agit sur le foie (glycogénogenèse), les muscles squelettiques et le tissu adipeux (lipogenèse), exerçant une rétroaction négative sur sa propre sécrétion dès que la glycémie redescend.'
-      ],
-      synthesisBox:
-        'Hyperglycémie → Détection par cellules β pancréatiques → Sécrétion d’insuline → Stockage hépatique/musculaire/adipeux → Baisse de la glycémie (retour à ~1 g/L).'
-    }
-  ]
-};
+import { BAC_S2_MATHS_2025_OFFICE } from './bac-s2-maths-2025-office-du-bac.js';
+import { BAC_S2_PC_2025_OFFICE } from './bac-s2-pc-2025-office-du-bac.js';
+import { BAC_S2_SVT_2025_OFFICE } from './bac-s2-svt-2025-office-du-bac.js';
 
 export const BAC_PHILO_2025 = {
   id: 'bac-philo-2025-officiel',
@@ -625,10 +547,12 @@ export const BAC_G_ECO_2025 = {
 export const BAC_STRUCTURED_PAPERS = [
   ...BAC_S2_MATHS_PAPERS,
   BAC_S1_MATHS_2025_OFFICE,
+  BAC_S2_MATHS_2025_OFFICE,
+  BAC_S2_PC_2025_OFFICE,
+  BAC_S2_SVT_2025_OFFICE,
   ...BAC_S1_MATHS_ARCHIVE,
   ...BAC_S2_PC_PAPERS,
   ...BAC_S1_PC_PAPERS,
-  BAC_S2_SVT_2025,
   ...BAC_S2_SVT_ARCHIVE,
   ...BAC_S1_SVT_PAPERS,
   ...BAC_S_TRONC_LETTRES,

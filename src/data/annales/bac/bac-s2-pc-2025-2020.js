@@ -4,21 +4,6 @@
  * Corrigés 100 % originaux rédigés pas à pas pour DaradjiSN.
  */
 
-const PROJECTILE_SVG = `
-<svg viewBox="0 0 360 175" width="360" height="175" role="img" aria-label="Trajectoire parabolique d'un projectile lancé avec un angle alpha" class="ar-svg-figure">
-  <line x1="30" y1="145" x2="340" y2="145" stroke="#0D244D" stroke-width="1.8" />
-  <line x1="45" y1="22" x2="45" y2="155" stroke="#0D244D" stroke-width="1.8" />
-  <path d="M 45,145 Q 175,18 305,145" fill="none" stroke="#D94A2B" stroke-width="2.5" />
-  <line x1="45" y1="145" x2="105" y2="85" stroke="#0F766E" stroke-width="2.2" />
-  <circle cx="175" cy="81" r="3.5" fill="#3B82F6" />
-  <circle cx="305" cy="145" r="3.5" fill="#D94A2B" />
-  <text x="108" y="80" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#0F766E">v₀</text>
-  <text x="72" y="138" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#0F766E">α</text>
-  <text x="175" y="70" text-anchor="middle" font-family="Sora, sans-serif" font-size="10.5" font-weight="700" fill="#1E3A8A">Sommet S (H_max)</text>
-  <text x="305" y="162" text-anchor="middle" font-family="Sora, sans-serif" font-size="10.5" font-weight="700" fill="#D94A2B">Portée P</text>
-</svg>
-`;
-
 const RLC_SVG = `
 <svg viewBox="0 0 360 155" width="360" height="155" role="img" aria-label="Circuit RLC série alimenté par un générateur basse fréquence" class="ar-svg-figure">
   <rect x="42" y="34" width="276" height="86" fill="none" stroke="#0D244D" stroke-width="2" rx="4" />
@@ -34,114 +19,6 @@ const RLC_SVG = `
   <text x="180" y="142" text-anchor="middle" font-family="Sora, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Dipôle RLC série en régime sinusoïdal forcé</text>
 </svg>
 `;
-
-export const BAC_S2_PC_2025 = {
-  id: 'bac-s2-pc-2025-officiel',
-  exam: 'Baccalauréat',
-  classId: 'terminale',
-  subjectId: 'pc',
-  subjectSlug: 'physique-chimie',
-  subjectLabel: 'Physique-Chimie',
-  typeEpreuve: 'sciences',
-  series: 'Terminale S2',
-  seriesCodes: ['S2'],
-  sessionLabel: 'Session normale · 1er groupe',
-  year: 2025,
-  coefficient: 6,
-  durationMinutes: 180,
-  durationLabel: '3 h 00',
-  totalPoints: 20,
-  isFree: true,
-  statusLabel: 'Sujet + Corrigé détaillé',
-  title: 'Annales du BAC S2 — Physique-Chimie · Session 2025',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
-  description:
-    'Épreuve complète BAC S2 (3h · Coef 6) : 2 Exercices de Chimie (Acide faible/tampon & Estérification) + 3 Exercices de Physique (Projectile SVG, Lorentz, Radioactivité).',
-  exercises: [
-    {
-      id: 'bac-s2-pc25-ex1',
-      partLabel: 'Chimie · Exercice 1',
-      title: 'Acide éthanoïque et solution tampon',
-      points: 4,
-      intro: 'Une solution d’acide éthanoïque ($\\text{CH}_3\\text{COOH}$, $pK_a = 4,8$) de concentration $C_a = 0,1\\text{ mol/L}$ a un $\\text{pH} = 2,9$.',
-      questions: [
-        { text: 'Montrer que l’acide éthanoïque est un acide faible et calculer les concentrations des espèces chimiques présentes.', bareme: '2 pts' },
-        { text: 'On verse $V_b = 10\\text{ mL}$ de soude ($0,1\\text{ mol/L}$) dans $V_a = 20\\text{ mL}$ de cet acide. Donner le pH et les propriétés du mélange obtenu.', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. Pour un acide fort à $0,1\\text{ mol/L}$, $\\text{pH} = 1 \\neq 2,9$ : c’est un acide faible. $[\\text{H}_3\\text{O}^+] = [\\text{CH}_3\\text{COO}^-] = 10^{-2,9} \\approx 1,26 \\times 10^{-3}\\text{ mol/L}$ ; $[\\text{CH}_3\\text{COOH}] \\approx 9,87 \\times 10^{-2}\\text{ mol/L}$.',
-        '2. On est à la demi-équivalence ($V_b = \\frac{V_{bE}}{2}$) : $\\text{pH} = pK_a = 4,8$. C’est une solution tampon dont le pH varie peu par dilution ou ajout modéré d’acide/base.'
-      ],
-      finalResult: 'Acide faible · Demi-équivalence : solution tampon de $\\text{pH} = 4,8$.'
-    },
-    {
-      id: 'bac-s2-pc25-ex2',
-      partLabel: 'Chimie · Exercice 2',
-      title: 'Chimie organique — Estérification',
-      points: 4,
-      intro: 'On fait réagir $0,5\\text{ mol}$ d’acide éthanoïque avec $0,5\\text{ mol}$ d’éthanol. À l’équilibre, on obtient $0,335\\text{ mol}$ d’ester.',
-      questions: [
-        { text: 'Écrire l’équation de la réaction, nommer l’ester formé et citer les 3 caractéristiques de cette réaction.', bareme: '2 pts' },
-        { text: 'Calculer le rendement de la réaction et indiquer comment obtenir une réaction totale.', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. $\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{CH}_2\\text{OH} \\rightleftharpoons \\text{CH}_3\\text{COOCH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$ (éthanoate d’éthyle). Caractéristiques : lente, limitée (réversible) et athermique.',
-        '2. Rendement $r = \\frac{0,335}{0,5} = 67\\%$. Pour la rendre totale, on remplace l’acide carboxylique par le chlorure d’éthanoyle ou l’anhydride éthanoïque.'
-      ],
-      finalResult: 'Éthanoate d’éthyle · Rendement $r = 67\\%$.'
-    },
-    {
-      id: 'bac-s2-pc25-ex3',
-      partLabel: 'Physique · Exercice 3',
-      title: 'Mécanique — Mouvement d’un projectile dans un champ de pesanteur',
-      points: 4,
-      intro: 'Un projectile est lancé depuis l’origine $O$ avec $v_0 = 20\\text{ m/s}$ faisant un angle $\\alpha = 45^\\circ$ avec l’horizontale ($g = 10\\text{ m/s}^2$).',
-      figureSvg: PROJECTILE_SVG,
-      figureCaption: 'Trajectoire parabolique du projectile ($v_0 = 20\\text{ m/s}$, $\\alpha = 45^\\circ$).',
-      questions: [
-        { text: 'Établir l’équation cartésienne $y(x)$ de la trajectoire.', bareme: '2 pts' },
-        { text: 'Calculer la portée horizontale $P$ et la flèche (hauteur maximale) $H_{\\max}$.', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. $x(t) = (v_0\\cos\\alpha)t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)t \\Rightarrow y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + x\\tan\\alpha = -\\frac{1}{40}x^2 + x$.',
-        '2. Portée ($y=0, x>0$) : $P = \\frac{v_0^2\\sin(2\\alpha)}{g} = \\frac{400}{10} = 40\\text{ m}$. Flèche ($x = 20\\text{ m}$) : $H_{\\max} = -\\frac{400}{40} + 20 = 10\\text{ m}$.'
-      ],
-      finalResult: '$y(x) = -\\frac{1}{40}x^2 + x$ · Portée $P = 40\\text{ m}$ · Flèche $H_{\\max} = 10\\text{ m}$.'
-    },
-    {
-      id: 'bac-s2-pc25-ex4',
-      partLabel: 'Physique · Exercice 4',
-      title: 'Électromagnétisme — Particule chargée dans un champ magnétique uniforme',
-      points: 4,
-      intro: 'Un proton ($m = 1,67 \\times 10^{-27}\\text{ kg}$, $q = 1,6 \\times 10^{-19}\\text{ C}$) pénètre à $v = 2 \\times 10^6\\text{ m/s}$ perpendiculairement dans un champ magnétique $B = 0,2\\text{ T}$.',
-      questions: [
-        { text: 'Montrer que le mouvement est circulaire uniforme et établir l’expression du rayon $R$.', bareme: '2 pts' },
-        { text: 'Calculer numériquement $R$ et la période cyclotron $T$.', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. Force de Lorentz $\\vec{F} = q\\vec{v} \\wedge \\vec{B} \\perp \\vec{v}$ : puissance nulle $\\Rightarrow v = \\text{cste}$. $q v B = \\frac{m v^2}{R} \\Rightarrow R = \\frac{m v}{q B}$.',
-        '2. $R = \\frac{1,67 \\times 10^{-27} \\times 2 \\times 10^6}{1,6 \\times 10^{-19} \\times 0,2} \\approx 0,104\\text{ m} = 10,4\\text{ cm}$. $T = \\frac{2\\pi R}{v} \\approx 3,28 \\times 10^{-7}\\text{ s}$.'
-      ],
-      finalResult: '$R \\approx 10,4\\text{ cm}$ · $T \\approx 3,28 \\times 10^{-7}\\text{ s}$.'
-    },
-    {
-      id: 'bac-s2-pc25-ex5',
-      partLabel: 'Physique · Exercice 5',
-      title: 'Physique nucléaire — Décroissance radioactive du Carbone 14',
-      points: 4,
-      intro: 'Le carbone 14 ($^{14}_6\\text{C}$) est radioactif $\\beta^-$ de période $T = 5\\,730\\text{ ans}$.',
-      questions: [
-        { text: 'Écrire l’équation de désintégration sachant que le noyau fils est l’azote ($^{14}_7\\text{N}$).', bareme: '1,5 pt' },
-        { text: 'Un fragment de bois ancien ne contient plus que $25\\%$ de son activité initiale $A_0$. Déterminer son âge.', bareme: '2,5 pts' }
-      ],
-      solutionSteps: [
-        '1. $^{14}_6\\text{C} \\longrightarrow {}^{14}_7\\text{N} + {}^{0}_{-1}e + \\bar{\\nu}_e$.',
-        '2. $\\frac{A(t)}{A_0} = 0,25 = \\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2 \\Rightarrow t = 2T = 2 \\times 5\\,730 = 11\\,460\\text{ ans}$.'
-      ],
-      finalResult: 'Âge de l’échantillon $= 11\\,460\\text{ ans}$.'
-    }
-  ]
-};
 
 export const BAC_S2_PC_2024 = {
   id: 'bac-s2-pc-2024-officiel',
@@ -622,7 +499,6 @@ export const BAC_S2_PC_2020 = {
 };
 
 export const BAC_S2_PC_PAPERS = [
-  BAC_S2_PC_2025,
   BAC_S2_PC_2024,
   BAC_S2_PC_2023,
   BAC_S2_PC_2022,

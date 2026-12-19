@@ -4,23 +4,6 @@
  * Corrigés 100 % originaux rédigés pas à pas pour DaradjiSN.
  */
 
-const CURVE_EXP_2025_SVG = `
-<svg viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Courbe représentative de f(x) = (x+1)e^(-x) avec maximum en (0, 1)" class="ar-svg-figure">
-  <line x1="25" y1="142" x2="340" y2="142" stroke="#0D244D" stroke-width="1.6" />
-  <line x1="125" y1="18" x2="125" y2="178" stroke="#0D244D" stroke-width="1.6" />
-  <!-- Courbe f(x) = (x+1)e^(-x) : passe par (-1,0), max (0,1), décroît vers 0+ -->
-  <path d="M 65,175 Q 80,152 85,142 Q 105,62 125,62 Q 155,62 195,98 Q 245,130 335,139" fill="none" stroke="#D94A2B" stroke-width="2.6" />
-  <circle cx="85" cy="142" r="3.5" fill="#0F766E" />
-  <circle cx="125" cy="62" r="3.8" fill="#D94A2B" />
-  <line x1="100" y1="62" x2="150" y2="62" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="4,3" />
-  <text x="133" y="54" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#D94A2B">Max (0 ; 1)</text>
-  <text x="72" y="158" font-family="Sora, sans-serif" font-size="10.5" font-weight="700" fill="#0F766E">-1</text>
-  <text x="330" y="156" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#0D244D">x</text>
-  <text x="132" y="28" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#0D244D">y</text>
-  <text x="245" y="120" font-family="Sora, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Asymptote y = 0</text>
-</svg>
-`;
-
 const CURVE_LNX_2022_SVG = `
 <svg viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Courbe représentative de f(x) = ln(x)/x avec maximum en (e, 1/e)" class="ar-svg-figure">
   <line x1="30" y1="135" x2="340" y2="135" stroke="#0D244D" stroke-width="1.6" />
@@ -37,95 +20,6 @@ const CURVE_LNX_2022_SVG = `
   <text x="73" y="28" font-family="Sora, sans-serif" font-size="11" font-weight="700" fill="#0D244D">y</text>
 </svg>
 `;
-
-export const BAC_S2_MATHS_2025 = {
-  id: 'bac-s2-maths-2025-officiel',
-  exam: 'Baccalauréat',
-  classId: 'terminale',
-  subjectId: 'maths',
-  subjectSlug: 'mathematiques',
-  subjectLabel: 'Mathématiques',
-  typeEpreuve: 'sciences',
-  series: 'Terminale S2',
-  seriesCodes: ['S2'],
-  sessionLabel: 'Session normale · 1er groupe',
-  year: 2025,
-  coefficient: 5,
-  durationMinutes: 240,
-  durationLabel: '4 h 00',
-  totalPoints: 20,
-  isFree: true,
-  statusLabel: 'Sujet + Corrigé détaillé',
-  title: 'Annales du BAC S2 — Mathématiques · Session 2025',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
-  description:
-    'Épreuve complète BAC S2 sur 20 points : Nombres complexes (5 pts), Probabilités (4 pts) et Problème d’Analyse f(x) = (x+1)e^(-x) avec courbe SVG et intégrale (11 pts).',
-  exercises: [
-    {
-      id: 'bac-s2-m25-ex1',
-      title: 'Exercice 1 : Nombres complexes',
-      points: 5,
-      intro: 'Dans le plan complexe rapporté au repère orthonormé direct $(O; \\vec{u}, \\vec{v})$, on considère l’équation $(E) : z^2 - 4z + 8 = 0$.',
-      questions: [
-        { text: 'Résoudre $(E)$ dans $\\mathbb{C}$ et écrire les solutions $z_A$ (partie imaginaire positive) et $z_B$ sous forme exponentielle.', bareme: '2,5 pts' },
-        { text: 'Calculer $\\frac{z_A}{z_B}$ et en déduire la nature exacte du triangle $OAB$.', bareme: '2,5 pts' }
-      ],
-      solutionSteps: [
-        '1. $\\Delta = (-4)^2 - 4(1)(8) = -16 = (4i)^2$. Solutions : $z_A = 2 + 2i = 2\\sqrt{2}e^{i\\frac{\\pi}{4}}$ et $z_B = 2 - 2i = 2\\sqrt{2}e^{-i\\frac{\\pi}{4}}$.',
-        '2. $\\frac{z_A}{z_B} = e^{i\\frac{\\pi}{2}} = i$. Donc $\\frac{OA}{OB} = |i| = 1$ et $(\\overrightarrow{OB}, \\overrightarrow{OA}) = \\frac{\\pi}{2}$ : le triangle $OAB$ est rectangle et isocèle en $O$.'
-      ],
-      finalResult: '$z_A = 2\\sqrt{2}e^{i\\frac{\\pi}{4}}$, $z_B = 2\\sqrt{2}e^{-i\\frac{\\pi}{4}}$, triangle $OAB$ rectangle isocèle en $O$.'
-    },
-    {
-      id: 'bac-s2-m25-ex2',
-      title: 'Exercice 2 : Probabilités — Tirages successifs sans remise',
-      points: 4,
-      intro: 'Une urne contient $4$ boules rouges et $6$ boules vertes indiscernables au toucher. On tire successivement et sans remise $2$ boules.',
-      questions: [
-        { text: 'Calculer la probabilité d’obtenir $2$ boules rouges ($R$) puis celle d’obtenir $2$ boules de même couleur.', bareme: '2 pts' },
-        { text: 'Soit $X$ le nombre de boules rouges obtenues. Donner la loi de probabilité de $X$ et calculer son espérance $E(X)$.', bareme: '2 pts' }
-      ],
-      solutionSteps: [
-        '1. Nombre d’arrangements : $A_{10}^2 = 90$. $P(X=2) = \\frac{4 \\times 3}{90} = \\frac{2}{15}$. $P(X=0) = \\frac{6 \\times 5}{90} = \\frac{1}{3}$. Même couleur : $\\frac{2}{15} + \\frac{5}{15} = \\frac{7}{15}$.',
-        '2. $P(X=1) = 1 - \\frac{7}{15} = \\frac{8}{15}$. Espérance : $E(X) = 0\\cdot\\frac{5}{15} + 1\\cdot\\frac{8}{15} + 2\\cdot\\frac{2}{15} = \\frac{12}{15} = 0,8$.'
-      ],
-      finalResult: '$P(\\text{même couleur}) = \\frac{7}{15}$ · $E(X) = 0,8$.'
-    },
-    {
-      id: 'bac-s2-m25-pb',
-      title: 'Problème : Étude de la fonction exponentielle f(x) = (x + 1)e^(-x)',
-      points: 11,
-      intro: 'On considère la fonction $f$ définie sur $\\mathbb{R}$ par $f(x) = (x + 1)e^{-x}$ et $(\\mathcal{C}_f)$ sa courbe dans un repère orthonormé (unité $2\\text{ cm}$).',
-      figureSvg: CURVE_EXP_2025_SVG,
-      figureCaption: 'Allure de la courbe $(\\mathcal{C}_f)$ de $f(x) = (x + 1)e^{-x}$ (asymptote horizontale $y = 0$ en $+\\infty$).',
-      parts: [
-        {
-          title: 'Partie I — Limites, variations et courbe',
-          questions: [
-            { text: 'Déterminer les limites de $f$ en $-\\infty$ et en $+\\infty$. Interpréter graphiquement la limite en $+\\infty$.', bareme: '2,5 pts' },
-            { text: 'Calculer $f\'(x)$, étudier le signe de $f\'(x)$ et dresser le tableau de variations de $f$.', bareme: '3,5 pts' },
-            { text: 'Déterminer une équation de la tangente $(T)$ à $(\\mathcal{C}_f)$ au point d’abscisse $-1$.', bareme: '1,5 pt' }
-          ]
-        },
-        {
-          title: 'Partie II — Calcul intégral et aire',
-          questions: [
-            { text: 'Vérifier que $F(x) = -(x + 2)e^{-x}$ est une primitive de $f$ sur $\\mathbb{R}$.', bareme: '1,5 pt' },
-            { text: 'Calculer l’intégrale $I = \\int_0^1 f(x)\\,dx$ puis en déduire en $\\text{cm}^2$ l’aire du domaine compris entre $(\\mathcal{C}_f)$, l’axe des abscisses et les droites $x = 0$ et $x = 1$.', bareme: '2 pts' }
-          ]
-        }
-      ],
-      solutionSteps: [
-        'Partie I.1 : En $-\\infty$, $(x+1) \\to -\\infty$ et $e^{-x} \\to +\\infty \\Rightarrow \\lim_{-\\infty} f = -\\infty$. En $+\\infty$, $f(x) = \\frac{x}{e^x} + \\frac{1}{e^x} \\to 0^+$ (asymptote horizontale $y = 0$).',
-        'Partie I.2 : $f\'(x) = 1\\cdot e^{-x} - (x+1)e^{-x} = -x e^{-x}$. $f\'(x) \\ge 0$ sur $]-\\infty ; 0]$ et $f\'(x) \\le 0$ sur $[0 ; +\\infty[$. Maximum absolu $f(0) = 1$.',
-        'Partie I.3 : $f(-1) = 0$ et $f\'(-1) = e$, donc $(T) : y = e(x + 1)$.',
-        'Partie II.1 : $F\'(x) = -e^{-x} + (x + 2)e^{-x} = (x + 1)e^{-x} = f(x)$.',
-        'Partie II.2 : $I = F(1) - F(0) = -3e^{-1} - (-2) = 2 - \\frac{3}{e}$. Unité d’aire $= 2^2 = 4\\text{ cm}^2$, donc $\\mathcal{A} = 4\\left(2 - \\frac{3}{e}\\right) \\approx 3,59\\text{ cm}^2$.'
-      ],
-      finalResult: 'Max $f(0) = 1$ · $I = 2 - \\frac{3}{e}$ · Aire $= 4\\left(2 - \\frac{3}{e}\\right)\\text{ cm}^2$.'
-    }
-  ]
-};
 
 export const BAC_S2_MATHS_2024 = {
   id: 'bac-s2-maths-2024-officiel',
@@ -488,7 +382,6 @@ export const BAC_S2_MATHS_2020 = {
 };
 
 export const BAC_S2_MATHS_PAPERS = [
-  BAC_S2_MATHS_2025,
   BAC_S2_MATHS_2024,
   BAC_S2_MATHS_2023,
   BAC_S2_MATHS_2022,

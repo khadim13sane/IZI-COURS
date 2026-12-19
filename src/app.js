@@ -35,6 +35,7 @@ import { renderIcon } from './components/icons.js';
 import { renderBrandLogo } from './components/brandLogo.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
 import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
+import { resolveAnnaleId, getAnnaleClassId } from './components/annalesReader.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
 import { renderChallengeView, bindChallengeView } from './views/challengeView.js';
 import { renderTeacherView, bindTeacherView, renderAssignmentView, bindAssignmentView } from './views/teacherView.js';
@@ -278,8 +279,17 @@ function renderApp() {
     mainHtml = renderTrackerView(store);
     bindMain = (c) => bindTrackerView(c, renderApp);
   } else if (segments[0] === 'annales' && segments[1]) {
-    const paperId = segments[1];
-    sidebarContext = { classId: store.getState().profile?.classId || '3eme', subjectId: '', activeSection: 'annales' };
+    const paperId = resolveAnnaleId(segments[1]);
+    if (paperId !== segments[1]) {
+      // Ancien identifiant : on corrige l'URL sans recharger la vue.
+      window.history.replaceState(null, '', `#/annales/${encodeURIComponent(paperId)}`);
+    }
+    // Une annale BAC s'ouvre toujours avec la barre latérale « Terminale » (BFEM : « 3ème »), quel que soit le profil.
+    sidebarContext = {
+      classId: getAnnaleClassId(paperId) || store.getState().profile?.classId || '3eme',
+      subjectId: '',
+      activeSection: 'annales'
+    };
     mainHtml = renderAnnaleDetailView(paperId);
     bindMain = (c) => bindAnnalesView(c, renderApp, paperId);
   } else if (segments[0] === 'annales') {
