@@ -1,0 +1,514 @@
+{
+  "id": "3eme-hist-01-decouvertes-mutations",
+  "niveau": "3eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Les découvertes scientifiques et les mutations économiques",
+  "duree_heures": 4.5,
+  "objectifs_pedagogiques": [
+    "Identifier les grandes avancées scientifiques et les nouvelles sources d'énergie de la deuxième révolution industrielle",
+    "Expliquer la transformation de l'économie mondiale par les transports, les télécommunications et les méthodes de production",
+    "Comprendre le lien direct entre l'essor industriel européen, la recherche de matières premières et l'expansion coloniale en Afrique"
+  ],
+  "prerequis": [
+    "Notions de base sur l'Afrique au XIXe siècle avant le grand partage colonial",
+    "Connaissance générale des premières machines à vapeur de la première révolution industrielle",
+    "Compréhension rudimentaire du commerce international et des échanges maritimes"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle source d'énergie symbolise principalement la première révolution industrielle (fin XVIIIe - début XIXe siècle) ?",
+      "options": [
+        "L'électricité",
+        "Le charbon et la machine à vapeur",
+        "Le pétrole",
+        "L'énergie nucléaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "La première révolution industrielle est caractérisée par l'utilisation massive de la houille (charbon) pour alimenter la machine à vapeur, inventée et perfectionnée par James Watt."
+    },
+    {
+      "question": "Quel continent a subi la colonisation européenne massive suite aux besoins accrus de la seconde révolution industrielle ?",
+      "options": [
+        "L'Amérique du Nord",
+        "L'Afrique",
+        "L'Océanie",
+        "L'Antarctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Afrique a été le théâtre principal de la course aux colonies pour s'emparer des matières premières indispensables aux industries européennes."
+    },
+    {
+      "question": "Qu'appelle-t-on le capitalisme de concentration au XIXe siècle ?",
+      "options": [
+        "La diminution du nombre d'usines au profit des champs",
+        "La fusion ou le regroupement d'entreprises pour former des monopoles ou des oligopoles",
+        "L'interdiction absolue des banques dans l'industrie",
+        "Le partage égal des terres agricoles entre paysans"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le capitalisme de concentration désigne la tendance des grandes entreprises à fusionner ou à s'allier pour dominer le marché (trusts, cartels)."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "1. La science au service de l'industrie : énergies et innovations",
+      "introduction": [
+        "Entre 1850 et 1914, le monde entre dans une nouvelle phase d'industrialisation caractérisée par l'union étroite entre la recherche scientifique de laboratoire et la production industrielle de masse. Cette alliance bouleverse les sources d'énergie et fait émerger de nouveaux secteurs de pointe qui redéfinissent la puissance des nations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L'essor de l'électricité et du pétrole",
+          "contenu": [
+            "La deuxième révolution industrielle se distingue de la première par l'apparition de deux nouvelles sources d'énergie majeures : l'électricité et le pétrole. L'électricité, dont la maîtrise s'accélère grâce aux travaux de savants comme Werner von Siemens et Thomas Edison, révolutionne à la fois l'éclairage public, les transports urbains et la force motrice dans les usines grâce au moteur électrique.",
+            "Parallèlement, l'exploitation du pétrole prend son essor avec le premier forage réussi en Pennsylvanie en 1859. L'invention du moteur à explosion par Nikolaus Otto, puis son perfectionnement par Rudolf Diesel et Gottlieb Daimler, transforment le pétrole en un carburant indispensable, amorçant le déclin relatif du charbon dans les transports et la propulsion automobile naissante."
+          ],
+          "attention": "Ne pas confondre la première révolution industrielle (basée sur le charbon et la vapeur) et la deuxième (marquée par l'électricité, le pétrole et l'acier). Au BFEM, les examinateurs sanctionnent l'oubli de la chronologie précise (1850-1914).",
+          "demonstration": {
+            "titre": "Impact énergétique des innovations de 1850 à 1914 sur la productivité industrielle en Europe et en Afrique occidentale colonisée (AOF). La transition vers l'électricité et le pétrole multiplie par trois le rendement des machines par rapport à la vapeur traditionnelle, modifiant ainsi les exigences de rentabilité des comptoirs coloniaux et des lignes de chemin de fer comme le Dakar-Niger."
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calcul comparatif de rendement énergétique",
+              "enonce": "Une machine à vapeur consomme une quantité de charbon pour produire une unité de travail mécanique, tandis qu'un moteur électrique moderne utilise une fraction équivalente d'énergie primaire. Déterminer l'avantage comparatif.",
+              "etapes": [
+                "Identifier la source d'énergie traditionnelle : le charbon avec un rendement thermique moyen de 10 % à l'époque.",
+                "Identifier la source moderne : l'électricité avec un rendement de conversion supérieur.",
+                "Conclure sur la baisse des coûts de production et la délocalisation possible des usines loin des mines de charbon."
+              ],
+              "conclusion": "L'électricité sr'affranchit de la contrainte géographique des bassins houillers, permettant l'implantation d'industries dans les villes et les ports coloniaux."
+            }
+          ],
+          "formules": [
+            "\\mathrm{P} = \\mathrm{U} \\times \\mathrm{I} \\text{ (Puissance électrique en régime continu)}",
+            "\\mathrm{E} = \\mathrm{P} \\times \\mathrm{t} \\text{ (Énergie consommée en fonction du temps)}"
+          ],
+          "methode": {
+            "titre": "Méthode d'analyse d'une mutation technologique en histoire économique et sociale : identifier l'invention, son inventeur, sa diffusion spatiale et ses répercussions socio-économiques immédiates et lointaines."
+          },
+          "tableau": {
+            "headers": [
+              "Source d'énergie",
+              "Période clé",
+              "Applications majeures",
+              "Impact géographique"
+            ],
+            "rows": [
+              [
+                "Charbon / Vapeur",
+                "1780 - 1850",
+                "Machines textiles, locomotives",
+                "Bassins miniers européens"
+              ],
+              [
+                "Électricité",
+                "1870 - 1914",
+                "Éclairage, tramways, moteurs",
+                "Villes industrialisées mondiales"
+              ],
+              [
+                "Pétrole",
+                "1890 - 1914",
+                "Moteurs à explosion, automobiles",
+                "Champs pétrolifères, axes mondiaux"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les secteurs phares : acier, chimie et automobile",
+          "contenu": [
+            "Le secteur sidérurgique connaît une mutation profonde grâce aux procédés de fabrication de l'acier à bas coût, notamment le convertisseur Bessemer et le four Martin-Siemens. L'acier remplace progressivement le fer forgé, permettant la construction de ponts gigantesques, de navires à coque métallique et de gratte-ciels.",
+            "L'industrie chimique, quant à elle, se développe spectaculairement en Allemagne et en Grande-Bretagne. Elle produit des engrais artificiels pour l'agriculture, des colorants synthétiques, des produits pharmaceutiques (comme l'aspirine) et des explosifs (la dynamite de Nobel). Enfin, l'industrie automobile naissante stimule la sidérurgie, la fabrication du caoutchouc et l'extraction pétrolière."
+          ],
+          "attention": "Éviter de présenter l'industrie chimique comme un simple laboratoire scientifique : elle devient dès 1880 un secteur capitaliste lourd nécessitant d'immenses capitaux et des brevets déposés.",
+          "methode": {
+            "titre": "Classement des innovations industrielles par secteur : identifier le lien synergique entre la métallurgie, la chimie et l'ingénierie mécanique."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "2. La révolution des transports, des communications et du capitalisme",
+      "introduction": [
+        "L'accélération de la production industrielle exige la fluidification des échanges à l'échelle planétaire. Les réseaux de transport et de télécommunication se densifient, tandis que le capitalisme se restructure à travers la concentration des entreprises et la domination de la finance."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Chemins de fer, navigation à vapeur et télégraphe",
+          "contenu": [
+            "Le chemin de fer constitue l'artère vitale de la deuxième révolution industrielle. En Europe, en Amérique et dans les colonies (comme le réseau ferroviaire Dakar-Niger en AOF), le rail désenclave les régions intérieures, achemine les matières premières vers les ports d'exportation et unifie les marchés nationaux.",
+            "Sur les mers, les navires à vapeur en acier remplacent définitivement les voiliers, réduisant considérablement la durée des traversées transatlantiques. Simultanément, l'installation des câbles télégraphiques sous-marins et terrestres permet une circulation instantanée de l'information boursière et commerciale, unifiant les marchés financiers mondiaux."
+          ],
+          "attention": "Ne pas négliger la dimension coloniale des chemins de fer : en Afrique, le rail est avant tout un outil d'exploitation économique et d'acheminement des ressources vers la métropole, et non un outil destiné au confort des populations locales.",
+          "demonstration": {
+            "titre": "Réduction du temps de trajet maritime et ferroviaire entre 1850 et 1914. La vitesse moyenne des navires passe de 8 nœuds à plus de 20 nœuds, réduisant de moitié le coût du transport des pondéreux (arachide, coton, minerai de fer), condition sine qua non de la mondialisation capitaliste."
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Analyse de l'impact du télégraphe sur le prix du coton",
+              "enonce": "Expliquer comment l'information instantanée transmise par le câble sous-marin modifie la spéculation sur les marchés internationaux entre Liverpool, New York et les comptoirs coloniaux.",
+              "etapes": [
+                "Observer la déconnexion entre le temps de transport physique des marchandises et le temps de transmission de l'information.",
+                "Montrer que les acheteurs européens connaissent les cours du marché en temps réel.",
+                "Conclure sur la standardisation des prix mondiaux et la domination des grandes firmes."
+              ],
+              "conclusion": "Le télégraphe consacre l'interdépendance économique mondiale et renforce la position dominante des métropoles industrielles."
+            }
+          ],
+          "tableau": {
+            "headers": [
+              "Moyen de transport / communication",
+              "Innovation technique",
+              "Conséquence économique majeure"
+            ],
+            "rows": [
+              [
+                "Chemin de fer",
+                "Locomotive à vapeur lourde, rails en acier",
+                "Désenclavement des terres intérieures"
+              ],
+              [
+                "Navigation maritime",
+                "Coque en acier, hélice, vapeur",
+                "Regularité et rapidité transocéanique"
+              ],
+              [
+                "Télégraphe",
+                "Câbles sous-marins électriques",
+                "Mondialisation des cours boursiers"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Concentration capitaliste et nouvelles méthodes de travail",
+          "contenu": [
+            "Face aux investissements colossaux exigés par les nouvelles industries, le capitalisme familial cède la place au capitalisme financier et monopolistique. Les entreprises se regroupent sous forme de trusts, de cartels ou de monopoles pour éliminer la concurrence et fixer les prix. Les banques jouent un rôle prépondérant en finançant l'industrie et en devenant actionnaires des grands groupes.",
+            "Sur le plan de l'organisation du travail, l'ingénieur américain Frederick Winslow Taylor introduit l'Organisation Scientifique du Travail (OST), fondée sur le chronométrage et la parcellisation des tâches. Cette méthode est perfectionnée par Henry Ford avec l'introduction de la chaîne de montage mobile, donnant naissance au fordisme, qui associe production de masse et consommation de masse."
+          ],
+          "attention": "Attention à ne pas confondre taylorisme (rationalisation des gestes ouvriers par le chronomètre) et fordisme (travail à la chaîne et hausse des salaires pour acheter les produits fabriqués).",
+          "methode": {
+            "titre": "Étude comparative des structures d'entreprises : cartels (entente sur les prix), trusts (fusion sous une direction unique) et holdings (sociétés financières)."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "3. L'essor industriel européen et l'expansion coloniale en Afrique",
+      "introduction": [
+        "La formidable expansion de la production industrielle européenne engendre des besoins insatiables en matières premières et en débouchés commerciaux. Cette quête effrénée débouche directement sur la conquête coloniale de l'Afrique, bouleversant durablement les structures politiques et économiques du continent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les motivations économiques de l'impérialisme",
+          "contenu": [
+            "Entre 1850 et 1914, l'industrie européenne, notamment britannique, allemande et française, consomme des quantités astronomiques de caoutchouc, de coton, de cuivre, de pétrole et de produits oléagineux (comme l'arachide au Sénégal). L'Europe ne produit plus assez sur son sol pour alimenter ses usines et nourrir sa population urbaine croissante.",
+            "De surcroît, la crise de surproduction de la fin du XIXe siècle pousse les puissances industrielles à ériger des barrières douanières en Europe et à chercher de nouveaux débouchés exclusifs outre-mer pour écouler leurs surplus manufacturés et placer leurs capitaux excédentaires."
+          ],
+          "attention": "Au BFEM, il ne faut pas réduire la colonisation uniquement à des motifs politiques ou de prestige : les facteurs économiques (matières premières et marchés) constituent le moteur fondamental de l'expansion impérialiste.",
+          "methode": {
+            "titre": "Analyse causale en histoire : relier la révolution industrielle européenne (effet) à la recherche de matières premières et de débouchés en Afrique (conséquence géopolitique)."
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "La Conférence de Berlin et le partage de l'Afrique",
+          "contenu": [
+            "Pour éviter les conflits armés directs entre puissances européennes rivales lors de la ruée vers l'Afrique, le chancelier allemand Otto von Bismarck convoque la Conférence de Berlin entre 1884 et 1885. Les règles du partage du continent y sont codifiées, notamment le principe de l'occupation effective d'un territoire pour en revendiquer la souveraineté.",
+            "Cette diplomatie des canonnières et des traités inégaux accélère la soumission des empires et royaumes africains. Les infrastructures de transport (chemins de fer, ports) sont alors entièrement redéployées pour piller les richesses du continent au profit exclusif de la métropole industrielle, désarticulant les économies locales traditionnelles."
+          ],
+          "attention": "Éviter de penser que les frontières actuelles de l'Afrique proviennent de choix endogènes : elles découlent directement des tracés géométriques décidés à la Conférence de Berlin sans considération des réalités ethniques et culturelles.",
+          "tableau": {
+            "headers": [
+              "Puissance coloniale",
+              "Zones d'influence principales en Afrique",
+              "Ressources exploitées"
+            ],
+            "rows": [
+              [
+                "France",
+                "Afrique Occidentale Française (AOF), AEF",
+                "Arachide, coton, caoutchouc, bois"
+              ],
+              [
+                "Grande-Bretagne",
+                "Afrique de l'Est et Australe (Le Caire - Le Cap)",
+                "Or, diamants, coton, cacao"
+              ],
+              [
+                "Allemagne",
+                "Togo, Cameroun, Sud-Ouest africain",
+                "Palme, cacao, minerais"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les sources d'énergie de la deuxième révolution industrielle",
+      "enonce": "Définir les deux principales sources d'énergie qui caractérisent la deuxième révolution industrielle et expliquer en quoi elles se distinguent de la houille de la première révolution.",
+      "corrige_etapes": [
+        "Définition de l'électricité et du pétrole comme vecteurs énergétiques majeurs de la période 1850-1914.",
+        "Comparaison avec la houille (charbon) : l'électricité se transporte par câbles et s'affranchit des contraintes des bassins miniers, tandis que le pétrole alimente le moteur à explosion.",
+        "Conclusion sur l'accroissement de la flexibilité et de la puissance des usines européennes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 2,
+      "type": "Approfondissement",
+      "titre": "Taylorisme et fordisme dans l'industrie automobile",
+      "enonce": "Expliquer comment l'Organisation Scientifique du Travail (OST) de Taylor, combinée à la chaîne de montage de Ford, a transformé la productivité des usines et le mode de consommation de la société.",
+      "corrige_etapes": [
+        "Présentation du taylorisme : parcellisation des tâches et chronométrage strict pour éliminer les temps morts.",
+        "Présentation du fordisme : introduction du convoyeur (chaîne de montage mobile) qui apporte le travail à l'ouvrier.",
+        "Analyse de la double conséquence : augmentation massive de la production (production de masse) et hausse des salaires ouvriers permettant l'achat des automobiles (consommation de masse)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 3,
+      "type": "Sujet_Examen",
+      "titre": "De l'usine européenne au comptoir colonial : le cas de l'AOF",
+      "enonce": "Dans un texte argumenté de quinze lignes, montrez le lien de causalité entre l'essor industriel de la France à la fin du XIXe siècle et l'aménagement du réseau ferroviaire (comme la ligne Dakar-Saint-Louis) dans sa colonie du Sénégal.",
+      "corrige_etapes": [
+        "Introduction posant le problème : l'industrie française a besoin de matières premières agricoles (arachide) et de débouchés.",
+        "Développement expliquant que la colonie sénégalaise est intégrée de force dans la chaîne de valeur capitaliste : le train permet d'acheminer l'arachide du bassin arachidier vers le port de Dakar pour exportation vers Marseille.",
+        "Conclusion soulignant que la colonisation est le prolongement direct des besoins de l'économie industrielle métropolitaine."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Carte schématique de l'Afrique Occidentale Française montrant le tracé des voies ferrées convergeant des zones de production agricole vers les ports maritimes d'exportation."
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "La Conférence de Berlin et le partage de l'Afrique",
+      "enonce": "Quels sont les objectifs et les principales décisions de la Conférence de Berlin (1884-1885) par rapport aux ambitions industrielles des puissances européennes ?",
+      "corrige_etapes": [
+        "Rappel du contexte : rivalités accrues entre puissances européennes pour s'approprier les richesses africaines.",
+        "Décision clé : interdiction des prises de possession côtières unilatérales sans occupation effective de l'arrière-pays.",
+        "Conséquence : accélération de la conquête militaire et partition totale de l'Afrique au profit de l'industrie européenne."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La concentration capitaliste : trusts et cartels",
+      "enonce": "Analyser les raisons pour lesquelles les entreprises passent d'un capitalisme familial à un capitalisme de concentration financière à partir de 1880.",
+      "corrige_etapes": [
+        "Mise en évidence de la cherté des investissements technologiques (aciéries, chemins de fer, électricité).",
+        "Explication de la volonté d'éliminer la concurrence en fusionnant (trusts) ou en s'entendant sur les prix (cartels).",
+        "Rôle des banques dans l'apport des capitaux nécessaires à cette concentration industrielle internationale."
+      ],
+      "necessite_schema": false
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle invention marque le début de l'exploitation commerciale du pétrole en 1859 ?",
+      "options": [
+        "Le premier forage pétrolier en Pennsylvanie",
+        "L'invention de la pile électrique par Volta",
+        "La machine à vapeur de James Watt",
+        "Le convertisseur Bessemer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le premier forage pétrolier réussi a lieu en Pennsylvanie en 1859, inaugurant l'ère des hydrocarbures."
+    },
+    {
+      "question": "Qu'est-ce que le taylorisme ?",
+      "options": [
+        "Un système politique de démocratie directe",
+        "Une méthode d'organisation scientifique du travail par la parcellisation et le chronométrage",
+        "Une technique agricole d'assolement triennal",
+        "Un traité de commerce international"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le taylorisme, imaginé par Frederick Taylor, vise à maximiser la productivité ouvrière en découpant les tâches de fabrication."
+    },
+    {
+      "question": "Quel pays européen est le principal initiateur de la Conférence de Berlin en 1884 ?",
+      "options": [
+        "La France",
+        "La Grande-Bretagne",
+        "L'Allemagne (Otto von Bismarck)",
+        "Le Portugal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le chancelier allemand Otto von Bismarck convoque la Conférence de Berlin pour régler pacifiquement les litiges coloniaux en Afrique."
+    },
+    {
+      "question": "Quel minerai remplace massivement le fer forgé grâce aux innovations de Bessemer et Martin ?",
+      "options": [
+        "L'aluminium",
+        "L'acier",
+        "Le cuivre",
+        "L'or"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'acier, produit à bas coût grâce aux convertisseurs Bessemer et fours Martin, devient le matériau roi de la seconde révolution industrielle."
+    },
+    {
+      "question": "Quel est le rôle principal du chemin de fer dans les colonies africaines pendant la période coloniale ?",
+      "options": [
+        "Faciliter les voyages touristiques des populations locales",
+        "Acheminer rapidement les matières premières vers les ports d'exportation vers l'Europe",
+        "Relier les villages traditionnels entre eux pour les fêtes",
+        "Transporter exclusivement le courrier postal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rail colonial est conçu comme un outil d'évacuation des ressources minières et agricoles vers la métropole."
+    },
+    {
+      "question": "Qu'appelle-t-on un cartel dans le capitalisme de la fin du XIXe siècle ?",
+      "options": [
+        "Une association d'entreprises indépendantes qui s'entendent sur les prix et les quotas de production",
+        "Une coopérative agricole paysanne",
+        "Un syndicat d'ouvriers métallurgistes",
+        "Une banque publique d'État"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un cartel est une entente entre entreprises du même secteur pour limiter la concurrence et contrôler les prix du marché."
+    },
+    {
+      "question": "Quelle innovation permet la transmission instantanée des informations boursières entre continents dès la fin du XIXe siècle ?",
+      "options": [
+        "Le téléphone sans fil",
+        "Le télégraphe et les câbles sous-marins",
+        "La poste aérienne",
+        "Le projecteur de cinéma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les câbles télégraphiques sous-marins relient les bourses mondiales et unifient le marché financier dès les années 1860-1880."
+    },
+    {
+      "question": "Quelle est la principale motivation économique de la course aux colonies en Afrique (1880-1914) ?",
+      "options": [
+        "Trouver des terres pour installer les chômeurs européens",
+        "S'emparer de matières premières et trouver des débouchés pour les produits industriels",
+        "Apprendre les langues africaines aux Européens",
+        "Créer des zones de repos pour les marins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les besoins en matières premières (coton, caoutchouc, minerais, arachide) et en débouchés motivent l'impérialisme."
+    },
+    {
+      "question": "Qui a introduit la chaîne de montage mobile dans l'industrie automobile ?",
+      "options": [
+        "Thomas Edison",
+        "Henry Ford",
+        "Gottlieb Daimler",
+        "Werner von Siemens"
+      ],
+      "correctIndex": 1,
+      "explanation": "Henry Ford applique le principe de la chaîne de montage pour produire en grande série la célèbre Ford T."
+    },
+    {
+      "question": "Quel principe juridique est adopté à la Conférence de Berlin pour valider une possession coloniale en Afrique ?",
+      "options": [
+        "Le droit du premier arrivé sur une carte",
+        "Le principe de l'occupation effective du terrain",
+        "Le tirage au sort entre puissances",
+        "Le vote des populations locales"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'occupation effective (présence militaire et administrative sur place) devient la règle reconnue pour s'approprier un territoire africain."
+    },
+    {
+      "question": "Quel secteur industriel symbolise l'essor de la recherche scientifique de laboratoire en Allemagne au XIXe siècle ?",
+      "options": [
+        "L'industrie chimique",
+        "La fabrication de poteries",
+        "La corderie traditionnelle",
+        "La taillanderie artisanale"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'industrie chimique allemande (colorants, pharmacie, engrais) est le fruit direct de l'alliance entre universités et usines."
+    }
+  ],
+  "fiche_memo": [
+    "La deuxième révolution industrielle (1850-1914) repose sur l'alliance de la science et de l'industrie, avec l'essor de l'électricité et du pétrole.",
+    "L'acier supplante le fer grâce aux procédés Bessemer et Martin, révolutionnant la construction navale, ferroviaire et architecturale.",
+    "Les transports et télécommunications (chemins de fer, navigation à vapeur, télégraphe) unifient le marché mondial et accélèrent la mondialisation.",
+    "Le capitalisme se transforme : concentration des entreprises (trusts, cartels) et rôle accru des banques et de la finance.",
+    "L'Organisation Scientifique du Travail (taylorisme) et le travail à la chaîne (fordisme) font exploser la productivité et créent la société de consommation.",
+    "Les besoins insatiables de l'industrie européenne en matières premières et en débouchés poussent à la conquête coloniale de l'Afrique.",
+    "La Conférence de Berlin (1884-1885) codifie le partage de l'Afrique selon le principe de l'occupation effective, bouleversant l'organisation du continent."
+  ],
+  "lexique": [
+    {
+      "terme": "Capitalisme de concentration",
+      "definition": "Mode d'organisation économique caractérisé par le regroupement d'entreprises sous forme de trusts, de cartels ou de monopoles afin de dominer le marché."
+    },
+    {
+      "terme": "Fordisme",
+      "definition": "Système de production industrielle fondé sur le travail à la chaîne, la standardisation des produits et la hausse des salaires ouvriers."
+    },
+    {
+      "terme": "Impérialisme",
+      "definition": "Politique d'expansion et de domination exercée par un État industrialisé sur d'autres territoires, notamment en Afrique et en Asie."
+    },
+    {
+      "terme": "Occupation effective",
+      "definition": "Principe édicté à la Conférence de Berlin selon lequel une puissance européenne ne peut revendiquer une colonie africaine qu'en y installant une administration et des troupes."
+    },
+    {
+      "terme": "Taylorisme",
+      "definition": "Méthode d'Organisation Scientifique du Travail (OST) par la parcellisation des tâches et le chronométrage des gestes ouvriers."
+    },
+    {
+      "terme": "Trust",
+      "definition": "Concentration d'entreprises du même secteur économique qui fusionnent ou passent sous un contrôle unique pour éliminer toute concurrence."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quelles sont les deux sources d'énergie majeures de la deuxième révolution industrielle ?",
+      "back": "L'électricité et le pétrole."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelle est la différence fondamentale entre le taylorisme et le fordisme ?",
+      "back": "Le taylorisme chronomètre et parcellise les gestes ; le fordisme y ajoute la chaîne de montage mobile et la standardisation de masse."
+    },
+    {
+      "tag": "Date clé",
+      "front": "Quel événement se tient entre $1884$ et $1885$ pour régler le partage de l'Afrique ?",
+      "back": "La Conférence de Berlin."
+    },
+    {
+      "tag": "Économie",
+      "front": "Qu'est-ce qu'un cartel dans le capitalisme industriel ?",
+      "back": "Une entente entre entreprises indépendantes pour fixer les prix et limiter la concurrence."
+    },
+    {
+      "tag": "Invention",
+      "front": "Quel métal remplace le fer forgé grâce aux procédés de Bessemer et Martin ?",
+      "back": "L'acier."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Quel est le rôle principal du chemin de fer dans les colonies africaines ?",
+      "back": "Acheminer les matières premières vers les ports d'exportation pour l'industrie métropolitaine."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La révolution industrielle et ses conséquences",
+  "resume_court": "Étude exhaustive de la deuxième révolution industrielle (1850-1914), de ses innovations scientifiques et énergétiques, des mutations économiques (taylorisme, capitalisme de concentration) et de son aboutissement géopolitique : le partage colonial de l'Afrique."
+}
