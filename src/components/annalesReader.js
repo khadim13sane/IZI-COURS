@@ -379,6 +379,21 @@ function renderSubjectExerciseBlock(ex, idx) {
       }
 
       ${
+        Array.isArray(ex.images) && ex.images.length
+          ? `<div class="ar-images-grid" style="display:grid;gap:0.85rem;margin-block:0.85rem;">
+              ${ex.images
+                .map(
+                  (img) => `<figure class="ar-figure" style="margin:0;">
+                    <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || 'Schéma officiel')}" loading="lazy" style="max-width:100%;height:auto;border-radius:6px;display:block;margin-inline:auto;" />
+                    ${img.alt ? `<figcaption class="ar-figure-caption">${escapeHtml(img.alt)}</figcaption>` : ''}
+                  </figure>`
+                )
+                .join('')}
+            </div>`
+          : ''
+      }
+
+      ${
         Array.isArray(ex.qcmTable) && ex.qcmTable.length
           ? `<div class="ar-table-scroll">
               <table class="data-table ar-qcm-table">
