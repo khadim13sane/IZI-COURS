@@ -34,7 +34,11 @@ const DELAY_MS = 350;
 
 /** Pages publiques listant les PDF, par session. */
 const SOURCES = {
-  2024: [{ type: 'epreuve', path: '/2024/07/01/420/' }],
+  2020: [{ type: 'auto', path: '/2025/02/27/2020/' }],
+  2021: [{ type: 'auto', path: '/2025/02/27/2021/' }],
+  2022: [{ type: 'auto', path: '/2025/02/27/2022/' }],
+  2023: [{ type: 'auto', path: '/2025/02/27/1251/' }],
+  2024: [{ type: 'auto', path: '/2024/07/01/420/' }],
   2025: [
     { type: 'epreuve', path: '/2025/06/16/epreuves-2025/' },
     { type: 'corrige', path: '/2025/06/16/corriges-2025/' }
@@ -213,7 +217,13 @@ async function buildCatalog() {
         if (seen.has(link.url)) continue;
         seen.add(link.url);
         const info = classify(link.titre, link.url);
-        catalog.push({ session: Number(session), type: page.type, titre: link.titre, url: link.url, ...info, page: pageUrl });
+        const resolvedType =
+          page.type === 'auto'
+            ? /corrig|grille|canevas|answer[_ -]?key|esquisse/i.test(`${link.titre} ${link.url}`)
+              ? 'corrige'
+              : 'epreuve'
+            : page.type;
+        catalog.push({ session: Number(session), type: resolvedType, titre: link.titre, url: link.url, ...info, page: pageUrl });
         added += 1;
       }
       console.log(`  ${session} ${page.type.padEnd(7)} ${pageUrl} -> ${links.length} liens, ${added} nouveaux`);
@@ -299,11 +309,20 @@ function printTable(catalog) {
 
 async function main() {
   console.log(`Sessions : ${SESSIONS.join(', ')}`);
-  const catalog = await buildCatalog();
-  const stats = CATALOG_ONLY ? null : await downloadAll(catalog);
-  await fs.writeFile(CATALOG_PATH, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
-  console.log(`\nCatalogue : ${path.relative(process.cwd(), CATALOG_PATH)} (${catalog.length} entrées, ${catalog.filter((e) => e.prioritaire).length} prioritaires)`);
-  if (!CATALOG_ONLY) printTable(catalog);
+  const fetched = await buildCatalog();
+  const stats = CATALOG_ONLY ? null : await downloadAll(fetched);
+  // Préserver les autres sessions déjà présentes dans le catalogue
+  let existing = [];
+  try {
+    existing = JSON.parse(await fs.readFile(CATALOG_PATH, 'utf8'));
+  } catch {
+    existing = [];
+  }
+  const fetchedSessions = new Set(SESSIONS.map((s) => Number(s)));
+  const merged = [...existing.filter((e) => !fetchedSessions.has(Number(e.session))), ...fetched];
+  await fs.writeFile(CATALOG_PATH, `${JSON.stringify(merged, null, 2)}\n`, 'utf8');
+  console.log(`\nCatalogue : ${path.relative(process.cwd(), CATALOG_PATH)} (${merged.length} entrées au total, ${fetched.length} récupérées sur cette passe, ${merged.filter((e) => e.prioritaire).length} prioritaires)`);
+  if (!CATALOG_ONLY) printTable(fetched);
   if (stats?.failed) process.exitCode = 1;
 }
 

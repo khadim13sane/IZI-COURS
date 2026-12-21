@@ -47,6 +47,11 @@ function mapSeriesCodes(serie) {
   return ['S1', 'S2', 'L1', 'L2'];
 }
 
+function isArabeVariant(entry) {
+  const hay = `${entry.titre || ''} ${entry.url || ''}`;
+  return /(?:^|[-_\s])l[-_]?ar(?:\b|[-_.])/i.test(hay);
+}
+
 function main() {
   const catalog = JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'));
   const targetYears = new Set([2020, 2021, 2022, 2023, 2024]);
@@ -68,13 +73,14 @@ function main() {
     const subj = SUBJECT_MAP[entry.matiere];
     if (!subj || !entry.serie) continue;
 
-    const key = `${entry.session}|${entry.matiere}|${entry.serie}`;
+    const arTag = isArabeVariant(entry) ? 'LA' : entry.serie;
+    const key = `${entry.session}|${entry.matiere}|${arTag}`;
     if (!byKey.has(key)) {
       byKey.set(key, {
         session: Number(entry.session),
         matiere: entry.matiere,
         subj,
-        serie: entry.serie,
+        serie: arTag,
         epreuve: null,
         corrige: null
       });
