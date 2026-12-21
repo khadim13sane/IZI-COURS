@@ -2801,3 +2801,13 @@
 @media (prefers-reduced-motion: reduce) {
   .ld-hero-rotator { transition: none; }
 }
+
+/* Carte d'installation PWA : bouton pleine largeur sur mobile */
+@media (max-width: 640px) {
+  .ld-pwa-bar .ld-btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+}
