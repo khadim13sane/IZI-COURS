@@ -17,7 +17,7 @@ function createDefaultState() {
     profile: {
       firstName: 'Awa',
       lastName: 'Ndiaye',
-      school: 'Lycée / Collège de démonstration (Dakar)',
+      school: 'Collège / Lycée (Sénégal)',
       classId: '3eme',
       seriesId: '',
       seriesLabel: '3ème',
@@ -26,7 +26,7 @@ function createDefaultState() {
     },
     completedLessons: [],
     favorites: ['3eme-maths-07-thales'],
-    offlineIds: ['3eme-maths-07-thales', '3eme-maths-annale-bfem'],
+    offlineIds: ['3eme-maths-07-thales'],
     quizScores: {},
     mockExams: [],
     teacherAssignments: [],

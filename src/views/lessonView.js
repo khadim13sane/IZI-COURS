@@ -706,7 +706,7 @@ export function renderLessonView(store, lessonId) {
             ${
               lesson.videoSummary
                 ? `<div class="callout callout-exemple" style="margin-top:1.25rem;">
-                    <div class="callout-header">${renderIcon('video', { size: 18 })} Lecteur capsule vidéo (Simulation démo)</div>
+                    <div class="callout-header">${renderIcon('video', { size: 18 })} Résumé de la capsule vidéo</div>
                     <p>${escapeHtml(lesson.videoSummary)}</p>
                   </div>`
                 : ''

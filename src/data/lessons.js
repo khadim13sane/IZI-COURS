@@ -1394,64 +1394,6 @@ const BASE_LESSONS = [
   },
 
   {
-    id: '3eme-maths-annale-bfem',
-    isDemo: true,
-    classId: '3eme',
-    subjectId: 'mathematiques',
-    categoryId: 'annales',
-    chapter: 'Préparation BFEM · Sujet type',
-    title: 'Sujet blanc type BFEM — Mathématiques (Démo)',
-    description: 'Épreuve d’entraînement fictive : Activités numériques, statistiques et géométrie avec corrigé.',
-    duration: '1 h 30',
-    offlineReady: true,
-    hasVideo: false,
-    tags: ['bfem', 'examen'],
-    objectives: ['S’entraîner dans les conditions d’examen sur les thèmes majeurs de 3ème.'],
-    prerequisites: ['Racines carrées, Thalès, Statistiques, Systèmes d’équations'],
-    sections: [
-      {
-        id: 'sec-bfem-enonce',
-        title: 'Présentation du sujet de démonstration',
-        paragraphs: [
-          'Ce sujet blanc fictif regroupe 3 exercices représentatifs de l’épreuve de Mathématiques au BFEM (durée conseillée : 2h, noté sur 20 points à titre indicatif).'
-        ],
-        callouts: [
-          {
-            type: 'attention',
-            title: 'Avertissement',
-            body: 'Ce sujet est un exemple de démonstration conçu pour Daraji. Il ne s’agit pas d’un sujet officiel du ministère.'
-          }
-        ]
-      }
-    ],
-    quiz: [
-      {
-        id: 'q-bfem-1',
-        question: 'Simplifier √75 :',
-        options: ['5√3', '3√5', '25√3'],
-        correctIndex: 0,
-        explanation: '75 = 25 × 3, donc √75 = √25 × √3 = 5√3.'
-      }
-    ],
-    exercises: [
-      {
-        id: 'ex-bfem-1',
-        title: 'Exercice A — Racines carrées (4 pts)',
-        statement: 'Écrire A = 2√45 − √20 + √80 sous la forme a√5 où a est un entier.',
-        solution: '2√45 = 2 × 3√5 = 6√5 ; √20 = 2√5 ; √80 = 4√5.\nDonc A = (6 − 2 + 4)√5 = 8√5.'
-      },
-      {
-        id: 'ex-bfem-2',
-        title: 'Exercice B — Statistiques (5 pts)',
-        statement: 'Les notes sur 20 d’un groupe de 5 élèves sont : 11 ; 14 ; 12 ; 16 ; 12. Calculer la moyenne et la médiane.',
-        solution: 'Moyenne = (11 + 14 + 12 + 16 + 12) / 5 = 65 / 5 = 13.\nEn ordonnant : 11 ; 12 ; 12 ; 14 ; 16. La valeur centrale (3e valeur) est 12 : la médiane vaut 12.'
-      }
-    ],
-    memo: ['Relis toujours les unités et encadre tes résultats finaux.'],
-    lexicon: [{ term: 'Médiane', def: 'Valeur qui partage une série statistique ordonnée en deux groupes de même effectif.' }]
-  },
-
-  {
     id: '3eme-maths-quiz-general',
     isDemo: true,
     classId: '3eme',
@@ -1775,52 +1717,6 @@ const BASE_LESSONS = [
     ],
     memo: ['Introduction = Amorce + Définition des termes + Problème + Annonce du plan.'],
     lexicon: [{ term: 'Refoulement', def: 'Mécanisme psychique inconscient qui maintient hors de la conscience des représentations conflictuelles.' }]
-  },
-
-  {
-    id: 'term-maths-bac-fonctions',
-    isDemo: true,
-    classId: 'terminale',
-    subjectId: 'mathematiques',
-    categoryId: 'annales',
-    chapter: 'Préparation Bac · Analyse',
-    title: 'Annale type Bac : Étude de fonction ln et exponentielle (Démo)',
-    description: 'Problème complet d’analyse avec calcul de limites, dérivée, tableau de variations et corrigé.',
-    duration: '1 h 15',
-    offlineReady: true,
-    hasVideo: false,
-    tags: ['bac', 'annales'],
-    objectives: ['Maîtriser la dérivation d’un produit avec e^x et l’interprétation graphique d’une asymptote.'],
-    prerequisites: ['Limites usuelles, dérivées, théorème des valeurs intermédiaires'],
-    sections: [
-      {
-        id: 'sec-bac-f1',
-        title: 'Énoncé de démonstration (Série S)',
-        paragraphs: [
-          'On considère la fonction f définie sur ℝ par f(x) = (x − 1)e^x + 2.'
-        ],
-        formula: 'f(x) = (x − 1)e^x + 2   |   f’(x) = x·e^x'
-      }
-    ],
-    quiz: [
-      {
-        id: 'q-bac-1',
-        question: 'Quelle est la limite de x·e^x quand x tend vers −∞ ?',
-        options: ['0', '+∞', '−∞'],
-        correctIndex: 0,
-        explanation: 'Par croissance comparée, l’exponentielle l’emporte et lim (x→−∞) x·e^x = 0.'
-      }
-    ],
-    exercises: [
-      {
-        id: 'ex-bac-1',
-        title: 'Étude des variations',
-        statement: 'Calculer f’(x) pour f(x) = (x − 1)e^x + 2 et dresser le signe de f’(x).',
-        solution: 'En posant u(x) = x − 1 et v(x) = e^x : f’(x) = 1·e^x + (x − 1)e^x = x·e^x.\nComme e^x > 0 pour tout x ∈ ℝ, f’(x) est du signe de x : négative sur ]−∞ ; 0], nulle en 0, positive sur [0 ; +∞[.'
-      }
-    ],
-    memo: ['Toujours justifier le signe de e^x > 0 avant de conclure sur le signe de la dérivée.'],
-    lexicon: [{ term: 'Asymptote', def: 'Droite dont une courbe se rapproche indéfiniment à l’infini ou près d’une borne.' }]
   },
 
   {
