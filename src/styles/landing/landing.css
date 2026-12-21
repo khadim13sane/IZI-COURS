@@ -2689,3 +2689,96 @@
   transition: border-color 160ms ease, transform 160ms ease;
 }
 .ld-hero-class-pill:hover { border-color: var(--ld-terracotta); transform: translateY(-1px); text-decoration: none; }
+
+/* ==========================================================================
+   Hero : micro-animations (CSS pur, désactivées si prefers-reduced-motion)
+   ========================================================================== */
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroDrawLine {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes heroDotBreath {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(0.82); }
+}
+
+.ld-hero--centered .ld-hero-sign,
+.ld-hero--centered .ld-hero-headline-line,
+.ld-hero--centered .ld-hero-lead,
+.ld-hero--centered .ld-hero-cta-wrap,
+.ld-hero--centered .ld-hero-classes li {
+  animation: heroFadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.ld-hero--centered .ld-hero-sign { animation-delay: 0ms; }
+.ld-hero--centered .ld-hero-headline-line:nth-child(1) { animation-delay: 80ms; }
+.ld-hero--centered .ld-hero-headline-line:nth-child(2) { animation-delay: 160ms; }
+.ld-hero--centered .ld-hero-lead { animation-delay: 260ms; }
+.ld-hero--centered .ld-hero-cta-wrap { animation-delay: 340ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(1) { animation-delay: 400ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(2) { animation-delay: 435ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(3) { animation-delay: 470ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(4) { animation-delay: 505ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(5) { animation-delay: 540ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(6) { animation-delay: 575ms; }
+.ld-hero--centered .ld-hero-classes li:nth-child(7) { animation-delay: 610ms; }
+
+/* Trait corail → or tracé de gauche à droite */
+.ld-hero--centered .ld-hero-headline-mark::after {
+  transform-origin: left;
+  animation: heroDrawLine 600ms cubic-bezier(0.22, 1, 0.36, 1) 320ms both;
+}
+
+/* Point corail qui respire */
+.ld-hero--centered .ld-hero-sign-dot { animation: heroDotBreath 2.8s ease-in-out infinite; }
+
+/* Bouton : élévation + flèche qui glisse */
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero {
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease, background-color 200ms ease;
+}
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:hover,
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -10px rgba(217, 74, 43, 0.45);
+}
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn-arrow { transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1); }
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:hover .ld-btn-arrow,
+.ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:focus-visible .ld-btn-arrow {
+  transform: translateX(5px);
+}
+
+/* Pastilles de classe */
+.ld-hero--centered .ld-hero-class-pill {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, box-shadow 180ms ease;
+}
+.ld-hero--centered .ld-hero-class-pill:hover,
+.ld-hero--centered .ld-hero-class-pill:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--ld-terracotta);
+  box-shadow: 0 8px 18px -8px rgba(217, 74, 43, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ld-hero--centered .ld-hero-sign,
+  .ld-hero--centered .ld-hero-headline-line,
+  .ld-hero--centered .ld-hero-lead,
+  .ld-hero--centered .ld-hero-cta-wrap,
+  .ld-hero--centered .ld-hero-classes li,
+  .ld-hero--centered .ld-hero-headline-mark::after,
+  .ld-hero--centered .ld-hero-sign-dot {
+    animation: none !important;
+  }
+  .ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero,
+  .ld-hero--centered .ld-hero-cta-wrap .ld-btn-arrow,
+  .ld-hero--centered .ld-hero-class-pill {
+    transition: none !important;
+  }
+  .ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:hover,
+  .ld-hero--centered .ld-hero-cta-wrap .ld-btn--cta-hero:hover .ld-btn-arrow,
+  .ld-hero--centered .ld-hero-class-pill:hover {
+    transform: none !important;
+  }
+}
