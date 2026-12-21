@@ -851,7 +851,7 @@ export function renderLessonView(store, lessonId) {
                   <div class="callout-header">${renderIcon('star', { size: 18 })} Fiche mémo</div>
                   <ul style="margin:0;padding-left:1.2rem;">
                     ${(lesson.memo?.length ? lesson.memo : ['Relis les encadrés Définition et À retenir avant ton devoir.'])
-                      .map((m) => `<li>${escapeHtml(m)}</li>`)
+                      .map((m) => `<li>${formatMathInline(m)}</li>`)
                       .join('')}
                   </ul>
                   <a href="#bloc-flashcards" class="btn btn-primary btn-sm" data-toc-target="bloc-flashcards" style="margin-top:0.85rem;align-self:flex-start;">
@@ -868,8 +868,8 @@ export function renderLessonView(store, lessonId) {
                             .map(
                               (entry) => `
                             <div>
-                              <dt style="font-weight:800;color:var(--indigo-900);">${escapeHtml(entry.term)}</dt>
-                              <dd style="margin:0.1rem 0 0;color:var(--indigo-700);font-size:0.92rem;">${escapeHtml(entry.def)}</dd>
+                              <dt style="font-weight:800;color:var(--indigo-900);">${formatMathInline(entry.term)}</dt>
+                              <dd style="margin:0.1rem 0 0;color:var(--indigo-700);font-size:0.92rem;">${formatMathInline(entry.def)}</dd>
                             </div>
                           `
                             )
