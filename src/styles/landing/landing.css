@@ -2593,56 +2593,68 @@
 }
 
 /* ==========================================================================
-   Hero éditoriale centrée (couleurs de marque inchangées)
+   Hero centrée ultra-épurée (couleurs de marque inchangées)
    ========================================================================== */
-.ld-hero--editorial { padding: 0; }
+.ld-hero--centered { padding: 0; }
 
-.ld-hero-editorial {
-  max-width: 920px;
+.ld-hero-centered {
+  max-width: 860px;
   margin: 0 auto;
   text-align: center;
-  padding: clamp(3.5rem, 7vw, 6rem) 1.5rem clamp(3.5rem, 6vw, 5.5rem);
+  padding: clamp(4.5rem, 9vw, 7.5rem) 1.5rem clamp(3.5rem, 6vw, 5.5rem);
 }
 
-.ld-hero-rule {
-  display: flex;
-  flex-wrap: wrap;
+.ld-hero-sign {
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid rgba(20, 23, 58, 0.12);
+  gap: 0.55rem;
+  margin: 0 0 1.75rem;
   font-family: var(--ld-font-display);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted, var(--ld-ink-muted));
 }
-.ld-hero-rule-left { color: var(--ld-terracotta-dark); font-weight: 600; }
-.ld-hero-rule-right { color: var(--text-muted, var(--ld-ink-muted)); }
-:root[data-theme="dark"] .ld-hero-rule { border-bottom-color: rgba(255, 255, 255, 0.18); }
-:root[data-theme="dark"] .ld-hero-rule-left { color: var(--ld-terracotta-bright); }
-@media (max-width: 640px) {
-  .ld-hero-rule { flex-direction: column; justify-content: center; text-align: center; }
+.ld-hero-sign-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ld-terracotta);
+  flex-shrink: 0;
 }
 
 .ld-hero-headline {
-  margin: 3rem auto 1.5rem;
-  max-width: 820px;
-  font-family: 'Newsreader', 'Playfair Display', Georgia, 'Times New Roman', serif;
-  font-size: clamp(2.5rem, 5.6vw, 4.5rem);
-  line-height: 1.06;
-  letter-spacing: -0.025em;
-  font-weight: 700;
+  margin: 0 auto;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
   color: var(--heading-color, var(--ld-navy));
   text-wrap: balance;
 }
-.ld-hero-headline-em { font-style: italic; color: var(--ld-terracotta); }
+:root[data-theme="dark"] .ld-hero-headline { color: #F8FAFC; }
+.ld-hero-headline-line { display: block; }
+.ld-hero-headline-mark {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.16em;
+}
+.ld-hero-headline-mark::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0.09em;
+  min-height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ld-terracotta), var(--ld-gold));
+}
 
 .ld-hero-lead {
-  max-width: 620px;
-  margin: 0 auto 2.5rem;
-  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  max-width: 520px;
+  margin: 1.75rem auto 2.5rem;
+  font-size: 1.15rem;
   line-height: 1.6;
   color: var(--text-muted, var(--ld-ink-muted));
 }
@@ -2650,14 +2662,30 @@
 .ld-hero-cta-wrap { display: flex; justify-content: center; }
 .ld-hero-cta-wrap .ld-btn--cta-hero {
   padding: 16px 34px;
-  border-radius: 999px;
-  font-size: 1.05rem;
+  border-radius: 14px;
   font-weight: 800;
 }
 
-.ld-hero-note {
-  margin: 1.25rem 0 0;
-  font-size: 0.9rem;
-  opacity: 0.78;
-  color: var(--text-muted, var(--ld-ink-muted));
+.ld-hero-classes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 2.75rem 0 0;
+  padding: 0;
+  list-style: none;
 }
+.ld-hero-class-pill {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--ld-cream-low);
+  border: 1px solid var(--ld-border-subtle);
+  color: var(--ld-navy);
+  font-family: var(--ld-font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+.ld-hero-class-pill:hover { border-color: var(--ld-terracotta); transform: translateY(-1px); text-decoration: none; }
