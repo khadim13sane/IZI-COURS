@@ -2685,6 +2685,8 @@
 .ld-hx-line2 {
   display: block;
   margin-top: 0.04em;
+  /* Taille propre à la ligne animée : « prêt pour le BFEM et le BAC. » tient sur une ligne dès 320px */
+  font-size: clamp(1.2rem, 6vw, 3.6rem);
   font-family: 'Playfair Display', 'Instrument Serif', Georgia, 'Times New Roman', serif;
   font-style: italic;
   font-weight: 600;

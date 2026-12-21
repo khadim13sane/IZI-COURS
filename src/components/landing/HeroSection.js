@@ -1,10 +1,7 @@
 import { renderLandingIcon } from './ui.js';
 import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../../data/curriculum.js';
 
-const HERO_PHRASES_BY_LEVEL = {
-  college: ['dans ta poche.', 'prêt pour le BFEM.', 'même hors ligne.'],
-  lycee: ['dans ta poche.', 'prêt pour le BAC.', 'même hors ligne.']
-};
+const HERO_PHRASES = ['dans ta poche.', 'prêt pour le BFEM et le BAC.', 'même hors ligne.'];
 const HERO_PAUSE_MS = 3000;
 const HERO_FADE_MS = 340;
 
@@ -88,7 +85,7 @@ export function renderHeroSection(store) {
       <div class="ld-hx-inner">
         <h1 class="ld-hx-title">
           <span class="ld-hx-line1">Tout ton programme</span>
-          <span class="ld-hx-line2"><span class="ld-hx-rotator" id="ld-hero-rotator">${HERO_PHRASES_BY_LEVEL.college[0]}</span></span>
+          <span class="ld-hx-line2"><span class="ld-hx-rotator" id="ld-hero-rotator">${HERO_PHRASES[0]}</span></span>
         </h1>
 
         <p class="ld-hx-sub">
@@ -140,9 +137,6 @@ export function bindHeroSection(container) {
   const toggleBtns = container.querySelectorAll('[data-hx-level]');
 
   const el = container.querySelector('#ld-hero-rotator');
-  const activeBtn = container.querySelector('[data-hx-level].is-active');
-  let level = activeBtn?.dataset.hxLevel === 'lycee' ? 'lycee' : 'college';
-  let phrases = HERO_PHRASES_BY_LEVEL[level];
   let idx = 0;
 
   const refreshSubjects = () => {
@@ -152,19 +146,6 @@ export function bindHeroSection(container) {
   toggleBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       const key = btn.dataset.hxLevel;
-      level = key;
-      phrases = HERO_PHRASES_BY_LEVEL[key] || phrases;
-      if (el) {
-        // Mot de l'autre examen à l'écran : remplacé immédiatement par celui du cycle choisi
-        const found = phrases.indexOf(el.textContent);
-        if (found < 0) {
-          idx = 1;
-          el.textContent = phrases[idx];
-          el.classList.remove('is-leaving', 'is-entering');
-        } else {
-          idx = found;
-        }
-      }
       toggleBtns.forEach((b) => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
@@ -198,8 +179,8 @@ export function bindHeroSection(container) {
     if (!document.body.contains(el)) return;
     el.classList.add('is-leaving');
     heroRotateTimer = setTimeout(() => {
-      idx = (idx + 1) % phrases.length;
-      el.textContent = phrases[idx];
+      idx = (idx + 1) % HERO_PHRASES.length;
+      el.textContent = HERO_PHRASES[idx];
       el.classList.remove('is-leaving');
       el.classList.add('is-entering');
       void el.offsetWidth; // reflow : démarre la transition d'entrée
