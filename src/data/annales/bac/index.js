@@ -51,6 +51,7 @@ import { BAC_S_ANGLAIS_2025_OFFICE } from './bac-s-anglais-2025-office-du-bac.js
 import { BAC_S3_ANGLAIS_2025_OFFICE } from './bac-s3-anglais-2025-office-du-bac.js';
 import { BAC_S_PHILO_2025_OFFICE } from './bac-s-philo-2025-office-du-bac.js';
 import { BAC_S1_PC_2025_OFFICE } from './bac-s1-pc-2025-office-du-bac.js';
+import { BAC_OFFICIAL_PDF_2020_2024 } from './bac-official-pdf-2020-2024.js';
 
 export const BAC_PHILO_2025 = {
   id: 'bac-philo-2025-officiel',
@@ -516,6 +517,7 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_S3_ANGLAIS_2025_OFFICE,
   BAC_S_PHILO_2025_OFFICE,
   BAC_S1_PC_2025_OFFICE,
+  ...BAC_OFFICIAL_PDF_2020_2024,
   ...BAC_L_ANGLAIS_2024_2022,
   ...BAC_L2_MATHS_2025_2022,
   BAC_G_ECO_2025,

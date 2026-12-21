@@ -620,10 +620,12 @@ export function renderAnnalesReader(rawPaperId) {
   const canUnlockFreely = adminBypass || Boolean(paper.isFree) || userHasPass;
   const showCorrection = adminBypass || (canUnlockFreely && isAnnaleUnlocked(paper.id));
 
+  const isOfficialPdf = paper.format === 'official-pdf';
   const typeEpreuve = detectExamType(paper);
   const sessionMeta = paper.sessionLabel || 'Session normale · 1er groupe';
   const coeffText = paper.coefficient ? `Coefficient ${paper.coefficient}` : paper.exam === 'BFEM' ? 'Coefficient 3' : 'Coefficient 5';
   const sourceText =
+    paper.sourceLabel ||
     paper.sourceNotice ||
     (paper.exam === 'BFEM' ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN' : null) ||
     'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)';
@@ -721,9 +723,11 @@ export function renderAnnalesReader(rawPaperId) {
             <div class="ar-meta-badges">
               <span class="ar-meta-pill ar-meta-pill--accent">${escapeHtml(sessionMeta)}</span>
               ${paper.series ? `<span class="ar-meta-pill">${escapeHtml(paper.series)}</span>` : ''}
-              <span class="ar-meta-pill">Durée : ${escapeHtml(paper.durationLabel || '2 heures')}</span>
+              ${paper.sourceCode ? `<span class="ar-meta-pill">Code : ${escapeHtml(paper.sourceCode)}</span>` : ''}
+              ${paper.durationLabel ? `<span class="ar-meta-pill">Durée : ${escapeHtml(paper.durationLabel)}</span>` : ''}
               <span class="ar-meta-pill">${escapeHtml(coeffText)}</span>
               <span class="ar-meta-pill">Noté sur ${paper.totalPoints || 20}</span>
+              ${isOfficialPdf ? '<span class="ar-meta-pill">PDF officiel · Office du Bac</span>' : ''}
               ${adminBypass ? '<span class="ar-meta-pill ar-meta-pill--admin">Mode Admin · Corrigé débloqué</span>' : ''}
             </div>
 
@@ -750,13 +754,34 @@ export function renderAnnalesReader(rawPaperId) {
               </div>
             </div>
 
-            ${renderOfficialHeader(paper.officialHeader, paper)}
-
-            ${renderPaperSupportText(paper, typeEpreuve)}
-
-            <div class="ar-exercises-stack">
-              ${(paper.exercises || []).map((ex, idx) => renderSubjectExerciseBlock(ex, idx)).join('')}
-            </div>
+            ${
+              isOfficialPdf
+                ? `<div class="ar-pdf-panel">
+                    <div class="ar-pdf-meta-bar">
+                      <span><strong>${escapeHtml(paper.series || 'Terminale')}</strong> · ${escapeHtml(paper.subjectLabel)} · Session juillet ${paper.year}${paper.sourceCode ? ` · Code ${escapeHtml(paper.sourceCode)}` : ''} · Épreuve du 1er groupe</span>
+                      ${
+                        paper.subjectPdfUrl
+                          ? `<a href="${escapeHtml(paper.subjectPdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                              ${renderIcon('download', { size: 14 })}
+                              <span>Ouvrir le sujet (PDF)</span>
+                            </a>`
+                          : ''
+                      }
+                    </div>
+                    ${
+                      paper.subjectPdfUrl
+                        ? `<div class="ar-pdf-frame-wrap">
+                            <iframe class="ar-pdf-iframe" src="${escapeHtml(paper.subjectPdfUrl)}#view=FitH" title="Sujet officiel PDF — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
+                          </div>`
+                        : `<p class="muted">Lien PDF du sujet indisponible.</p>`
+                    }
+                  </div>`
+                : `${renderOfficialHeader(paper.officialHeader, paper)}
+                   ${renderPaperSupportText(paper, typeEpreuve)}
+                   <div class="ar-exercises-stack">
+                     ${(paper.exercises || []).map((ex, idx) => renderSubjectExerciseBlock(ex, idx)).join('')}
+                   </div>`
+            }
 
             <p class="ar-source-notice">${escapeHtml(sourceText)}</p>
           </section>
@@ -768,17 +793,35 @@ export function renderAnnalesReader(rawPaperId) {
             <div class="ar-part-banner ar-part-banner--solution">
               <span class="ar-part-num">2</span>
               <div>
-                <span class="ar-part-kicker">PARTIE 2 · CORRECTION DÉTAILLÉE</span>
-                <h2>Corrigé détaillé — ${escapeHtml(paper.exam)} ${paper.year}</h2>
+                <span class="ar-part-kicker">PARTIE 2 · ${isOfficialPdf ? 'CORRIGÉ OFFICIEL (PDF)' : 'CORRECTION DÉTAILLÉE'}</span>
+                <h2>${isOfficialPdf ? 'Corrigé officiel (PDF)' : 'Corrigé détaillé'} — ${escapeHtml(paper.exam)} ${paper.year}</h2>
               </div>
             </div>
 
             ${
-              showCorrection
-                ? `<div class="ar-solutions-stack">
-                    ${(paper.exercises || []).map((ex, idx) => renderCorrectionExerciseBlock(paper, ex, idx)).join('')}
+              isOfficialPdf && !paper.correctionPdfUrl
+                ? `<div class="ar-pdf-unpublished">
+                    <strong>Corrigé officiel non publié</strong>
+                    <p class="muted">L’Office du Baccalauréat (UCAD) n’a pas publié de corrigé officiel PDF pour cette épreuve. DaradjiSN n’ajoute aucun corrigé reconstruit sur les annales officielles.</p>
                   </div>`
-                : `<div class="ar-locked-card" id="ar-locked-card">
+                : showCorrection
+                  ? isOfficialPdf
+                    ? `<div class="ar-pdf-panel ar-pdf-panel--correction">
+                        <div class="ar-pdf-meta-bar">
+                          <span>Corrigé officiel — ${escapeHtml(paper.sourceLabel || 'Source officielle : Office du Bac (UCAD)')}</span>
+                          <a href="${escapeHtml(paper.correctionPdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                            ${renderIcon('download', { size: 14 })}
+                            <span>Ouvrir le corrigé (PDF)</span>
+                          </a>
+                        </div>
+                        <div class="ar-pdf-frame-wrap">
+                          <iframe class="ar-pdf-iframe" src="${escapeHtml(paper.correctionPdfUrl)}#view=FitH" title="Corrigé officiel PDF — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
+                        </div>
+                      </div>`
+                    : `<div class="ar-solutions-stack">
+                        ${(paper.exercises || []).map((ex, idx) => renderCorrectionExerciseBlock(paper, ex, idx)).join('')}
+                      </div>`
+                  : `<div class="ar-locked-card" id="ar-locked-card">
                     <div class="ar-locked-blur" aria-hidden="true">
                       Exercice 1 : QCM corrigé point par point avec justifications complètes et propriétés utilisées.
                       Exercice 2 : Tableau statistique complété, calcul de la moyenne et interpolation linéaire de la médiane.
@@ -786,11 +829,13 @@ export function renderAnnalesReader(rawPaperId) {
                     </div>
                     <div class="ar-locked-overlay">
                       <span class="ar-lock-icon" aria-hidden="true">${renderIcon('lock', { size: 22 })}</span>
-                      <h3>Tu as fini ton brouillon ?</h3>
+                      <h3>${isOfficialPdf ? 'Chercher d’abord' : 'Tu as fini ton brouillon ?'}</h3>
                       <p>
                         ${
                           canUnlockFreely
-                            ? 'Valide ton essai sur papier pour révéler le corrigé détaillé complet de cette épreuve.'
+                            ? isOfficialPdf
+                              ? 'Traite d’abord le sujet sur feuille, puis révèle le corrigé officiel PDF de l’Office du Bac.'
+                              : 'Valide ton essai sur papier pour révéler le corrigé détaillé complet de cette épreuve.'
                             : 'Les corrigés détaillés des Annales 2020–2026 sont inclus dans le Pass Daraji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
                         }
                       </p>
@@ -802,7 +847,9 @@ export function renderAnnalesReader(rawPaperId) {
                       >
                         ${
                           canUnlockFreely
-                            ? 'J’ai terminé mon brouillon — Débloquer le corrigé'
+                            ? isOfficialPdf
+                              ? 'J’ai cherché — Afficher le corrigé officiel (PDF)'
+                              : 'J’ai terminé mon brouillon — Débloquer le corrigé'
                             : 'Débloquer avec le Pass Daraji'
                         }
                       </button>

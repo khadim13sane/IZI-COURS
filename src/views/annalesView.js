@@ -206,11 +206,21 @@ export function renderAnnalesListView() {
                     <h2 style="font-size:1.12rem;margin:0;">${escapeHtml(paper.title)}</h2>
                     <p class="muted" style="font-size:0.9rem;margin:0;">${escapeHtml(paper.description)}</p>
                     <div class="cluster" style="gap:0.4rem;">
-                      <span class="badge badge-success">${escapeHtml(paper.durationLabel)} · Coeff ${paper.coefficient || 3}</span>
-                      <span class="badge badge-violet">Sujet + Corrigé détaillé</span>
+                      <span class="badge badge-success">${escapeHtml(paper.durationLabel || 'Épreuve 1er groupe')}${paper.coefficient ? ` · Coeff ${paper.coefficient}` : ''}</span>
+                      <span class="badge badge-violet">${
+                        paper.format === 'official-pdf'
+                          ? paper.correctionPdfUrl
+                            ? 'PDF officiel · Sujet + Corrigé'
+                            : 'PDF officiel · Sujet'
+                          : 'Sujet + Corrigé détaillé'
+                      }</span>
                     </div>
                     <div class="cluster" style="justify-content:space-between;margin-top:auto;padding-top:0.5rem;">
-                      <span class="muted" style="font-size:0.8rem;">${paper.exercises.length} partie${paper.exercises.length > 1 ? 's' : ''} · /${paper.totalPoints || 20} pts</span>
+                      <span class="muted" style="font-size:0.8rem;">${
+                        paper.format === 'official-pdf'
+                          ? escapeHtml(paper.sourceLabel || 'Office du Bac (UCAD)')
+                          : `${(paper.exercises || []).length} partie${(paper.exercises || []).length > 1 ? 's' : ''} · /${paper.totalPoints || 20} pts`
+                      }</span>
                       <a href="#/annales/${encodeURIComponent(paper.id)}" class="btn btn-primary btn-sm">Ouvrir le sujet</a>
                     </div>
                   </article>
