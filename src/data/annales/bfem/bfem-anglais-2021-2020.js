@@ -92,6 +92,14 @@ export const BFEM_ANGLAIS_2021 = {
             'First, personal hygiene is vital: washing hands with soap before eating and drinking clean water protect us from infections. Second, eating balanced meals with local fruits, vegetables, and cereals gives our bodies the energy needed to study well. Finally, regular exercise and sleeping under a mosquito net keep both body and mind strong.',
             'In short, healthy habits cost very little, yet they protect our future and help us succeed at school.'
           ]
+        },
+        {
+          title: 'Model Essay — Topic 2 (Formal letter to the Mayor)',
+          paragraphs: [
+            'Dear Mr. Mayor, I am writing on behalf of the young residents of our neighbourhood in Pikine to respectfully request the installation of public clean water taps and additional dustbins in our streets.',
+            'Currently, several families have to walk a long distance to fetch drinking water, and the lack of rubbish bins leads to piles of plastic waste near the school gate, especially during the rainy season. This situation creates serious health risks such as malaria and stomach infections.',
+            'Installing two water fountains and six covered dustbins would greatly improve hygiene and protect children’s health. Thank you in advance for your attention to our request. Yours sincerely, Awa Diop.'
+          ]
         }
       ]
     }
@@ -184,6 +192,14 @@ export const BFEM_ANGLAIS_2020 = {
             'My favourite sport is basketball because it combines speed, intelligence, and true team spirit. I play twice a week with my friends at school.',
             'First, basketball keeps the body strong and energetic, which helps me stay concentrated in class. Second, nobody can win a basketball game alone: you must pass the ball, defend together, and encourage teammates when they miss a shot. Finally, it teaches discipline and respect for the rules.',
             'For all these reasons, I strongly recommend basketball to every student who wants to stay fit while making lifelong friends.'
+          ]
+        },
+        {
+          title: 'Model Essay — Topic 2 (A memorable school match)',
+          paragraphs: [
+            'The most memorable match I ever took part in was our inter-school football final last April in Thiès. The pitch was packed with cheering students, teachers, and parents.',
+            'During the first half, the opposing team scored early and defended very well. At half-time, our captain reminded us to stay calm and pass the ball quickly. Ten minutes before the end, I received a corner kick and headed the equaliser into the net, and our striker scored the winning goal in the final minute.',
+            'When the referee blew the final whistle, we hugged each other with joy. That day taught me never to give up before the very last second.'
           ]
         }
       ]

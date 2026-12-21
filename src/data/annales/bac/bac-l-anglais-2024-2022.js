@@ -101,6 +101,14 @@ export const BAC_L_ANGLAIS_2024_2022 = [
               'However, public policies cannot succeed without active citizen participation. Schools, youth associations, and local cooperatives can organise tree-planting campaigns, restore mangroves, reduce single-use plastics, and raise awareness in local languages so that every household understands environmental stakes.',
               'In conclusion, building climate resilience in Senegal depends on shared responsibility. When smart public investment meets grassroots ecological engagement, communities can protect both their environment and their economic future.'
             ]
+          },
+          {
+            title: 'Model Essay — Topic 2 (Formal letter to the Mayor)',
+            paragraphs: [
+              'Dear Mr. Mayor, as a concerned citizen and Terminale student living in our municipality, I am writing to suggest three practical measures to make our neighbourhood cleaner, greener, and healthier for everyone.',
+              'First, placing labelled recycling and waste bins at every bus stop and market entrance, combined with regular collection schedules, would dramatically reduce plastic litter in the streets. Second, launching a monthly "Clean Saturday" bringing together youth associations, shopkeepers, and municipal workers would foster civic pride. Third, planting native shade trees along main avenues and schoolyards would cool our streets and combat dust.',
+              'I remain convinced that these affordable initiatives would rapidly improve our living environment. Thank you for your time and consideration. Yours faithfully, Cheikh Ndiaye.'
+            ]
           }
         ]
       }
@@ -176,6 +184,15 @@ export const BAC_L_ANGLAIS_2024_2022 = [
               'Second, equal education strengthens economic competitiveness. Africa’s demographic youth is a tremendous asset, but excluding young women from scientific or leadership roles wastes half of the continent’s talent. Initiatives such as Senegal’s "Miss Sciences" prove that girls excel whenever stereotypes are removed and equitable study conditions are provided.',
               'In conclusion, gender equality in education is both a human right and a smart investment. By supporting every learner regardless of gender, African nations can build fairer, healthier, and more innovative societies.'
             ]
+          },
+          {
+            title: 'Model Essay — Topic 2 (Personal effort vs. family environment)',
+            paragraphs: [
+              'Academic success is often debated: does it stem mainly from a student’s personal determination, or from the support provided by their family? In reality, both factors interact closely, though personal effort remains decisive.',
+              'Undeniably, a supportive family environment offers valuable advantages. Parents who provide a quiet space to study, encourage reading, and monitor attendance give their children confidence and stability from an early age.',
+              'However, family privilege alone cannot guarantee success without individual discipline. Many brilliant students from modest households in Senegal achieve honours at the Baccalauréat through daily perseverance, curiosity, and smart time management, whereas privileged learners who neglect their studies often fail.',
+              'In conclusion, while family encouragement lays a strong foundation, sustained personal effort is ultimately the key that turns potential into academic achievement.'
+            ]
           }
         ]
       }
@@ -250,6 +267,14 @@ export const BAC_L_ANGLAIS_2024_2022 = [
               'On the positive side, digital networks make collaboration effortless. Class WhatsApp groups allow learners to exchange past exam papers, clarify difficult lessons, and motivate one another before mock exams. Educational channels also provide free explanations in philosophy, languages, and mathematics.',
               'Nevertheless, unchecked usage carries serious academic risks. Endless short videos steal hours of precious revision time, weaken attention spans, and disturb sleep cycles. Moreover, unverified exam rumours shared online often create needless anxiety among candidates.',
               'In conclusion, social media is neither purely good nor purely bad. When students turn off non-essential notifications during study sessions and verify every piece of information, digital tools become a valuable ally on the road to Baccalauréat success.'
+            ]
+          },
+          {
+            title: 'Model Essay — Topic 2 (A balanced daily routine in Terminale)',
+            paragraphs: [
+              'Preparing for the Baccalauréat is a marathon rather than a sprint, which means Terminale students need a structured daily routine that balances intense revision, adequate rest, and mindful smartphone use.',
+              'After returning from school and taking a short thirty-minute break, an effective schedule starts with two focused hours of revision—tackling demanding subjects like mathematics or philosophy first—with the smartphone kept in airplane mode in another room. Between 8 p.m. and 9 p.m., dinner and a brief conversation with family help relieve stress.',
+              'Before going to bed around 10:30 p.m., students can spend twenty minutes reviewing flashcards or checking class WhatsApp groups for useful summaries, avoiding screens right before sleep. Getting seven to eight hours of rest ensures sharper memory and lasting motivation all year long.'
             ]
           }
         ]

@@ -94,6 +94,14 @@ export const BFEM_ANGLAIS_2024 = {
             'First, when girls are encouraged to study mathematics, physics, and computer science, our country doubles its pool of talented doctors, engineers, and researchers. Second, competitions such as Miss Mathematics inspire younger pupils to work hard and believe in their abilities.',
             'In conclusion, schools and families must support every student equally so that boys and girls can build a brighter, more innovative future together.'
           ]
+        },
+        {
+          title: 'Model Essay — Topic 2 (Creating a Science & Robotics Club at school)',
+          paragraphs: [
+            'If I could create a new club in my school, it would be a Science and Digital Innovation Club open to all middle-school pupils, both boys and girls.',
+            'We would meet every Wednesday afternoon in the library or science room to carry out simple physics experiments, practise basic coding, and prepare together for national competitions like Miss Mathematics and science fairs. Older pupils in 3ème could mentor younger students in 6ème and 5ème.',
+            'Such a club would make scientific subjects lively and practical, build teamwork, and encourage students to imagine local solutions for clean energy and agriculture in Senegal.'
+          ]
         }
       ]
     }
@@ -189,6 +197,14 @@ export const BFEM_ANGLAIS_2023 = {
             'First, we must never throw bottles or plastic bags on the ground; instead, we should use dustbins and organise monthly clean-up days in our schoolyard. Second, planting and watering trees during the rainy season provides shade and fights desertification. Finally, saving water and electricity at home helps preserve precious resources.',
             'Let us remember that small daily habits, multiplied by thousands of students, can keep Senegal green and clean!'
           ]
+        },
+        {
+          title: 'Model Essay — Topic 2 (A natural place in Senegal I admire)',
+          paragraphs: [
+            'One of the natural places I admire most in Senegal is the Sine-Saloum Delta, a UNESCO World Heritage site located south of Dakar. It is famous for its peaceful mangrove islands, winding bolongs, and thousands of migratory birds.',
+            'Tourists love visiting the delta by pirogue to observe pelicans, dolphins, and traditional fishing villages. However, this fragile ecosystem must be deeply respected.',
+            'Visitors should never leave plastic bottles in the water, disturb wildlife, or cut mangrove branches. By respecting local guides and keeping the area clean, tourists help preserve the Sine-Saloum for future generations.'
+          ]
         }
       ]
     }
@@ -281,6 +297,15 @@ export const BFEM_ANGLAIS_2022 = {
             'Smartphones play a major role in the lives of middle-school students today, bringing both clear advantages and real risks.',
             'On the one hand, a smartphone is a fantastic learning tool. Pupils can read revision notes offline, practise quizzes, and ask teachers or classmates for help when they are stuck on homework. On the other hand, spending hours on social media or video games wastes valuable revision time and reduces sleep.',
             'In my opinion, smartphones are neither good nor bad by themselves: everything depends on self-discipline. If students set clear study hours and switch off distractions, smartphones become powerful allies for academic success.'
+          ]
+        },
+        {
+          title: 'Model Essay — Topic 2 (Dialogue between a parent and a teenager)',
+          paragraphs: [
+            'Mother: Moussa, you have been staring at your phone for over an hour! Remember that the BFEM starts in three weeks.',
+            'Moussa: I know, Mum, I was just checking a maths exercise in our class group, and then I started watching short videos.',
+            'Mother: That is the problem with smartphones—they easily distract you. Why don’t we make a clear agreement? You can keep your phone off during your two hours of evening revision, and use it for thirty minutes afterwards.',
+            'Moussa: That sounds fair, Mum. I will leave it on the living room table while I study so I can stay focused and sleep early.'
           ]
         }
       ]

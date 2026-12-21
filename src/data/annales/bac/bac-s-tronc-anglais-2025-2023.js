@@ -114,10 +114,14 @@ export const BAC_S_TRONC_ANGLAIS = [
         title: 'Text Comprehension',
         points: 8,
         questions: [
-          { text: 'Cite two benefits of renewable energy mentioned in the text and two challenges for the future.', bareme: '8 pts' }
+          { text: '1. Cite two benefits of renewable energy mentioned in the text and two challenges for the future.', bareme: '3 pts' },
+          { text: '2. True or False? Justify from the text: "Senegal relies exclusively on solar energy for its energy transition."', bareme: '2,5 pts' },
+          { text: '3. Find in the text equivalents of: (a) "lessens" · (b) "qualified".', bareme: '2,5 pts' }
         ],
         solutionSteps: [
-          '1. Benefits: reduces dependence on imported fossil fuels, supplies clean electricity to households, and creates skilled jobs for young engineers. Challenges: reliable grid storage and regional energy cooperation.'
+          '1. Benefits: reduces dependence on imported fossil fuels, supplies clean electricity to households, and creates skilled jobs for young engineers. Challenges: reliable grid storage and regional energy cooperation.',
+          '2. False — The text mentions both solar plants (Bokhol, Malicounda) and wind energy (Taïba Ndiaye wind farm).',
+          '3. (a) reduces · (b) skilled.'
         ]
       },
       {
@@ -126,28 +130,42 @@ export const BAC_S_TRONC_ANGLAIS = [
         title: 'Grammar',
         points: 6,
         questions: [
-          { text: 'Rewrite with "Unless": "If we do not invest in clean energy, pollution will worsen."', bareme: '3 pts' },
-          { text: 'Put into the right tense: "Since 2020, Taiba Ndiaye (produce) clean wind electricity."', bareme: '3 pts' }
+          { text: '1. Rewrite with "Unless": "If we do not invest in clean energy, pollution will worsen."', bareme: '2 pts' },
+          { text: '2. Put into the right tense: "Since 2020, Taïba Ndiaye _____ (produce) clean wind electricity."', bareme: '2 pts' },
+          { text: '3. Passive voice: "Young engineers maintain the solar panels." → "The solar panels _____."', bareme: '2 pts' }
         ],
         solutionSteps: [
           '1. "Unless we invest in clean energy, pollution will worsen."',
-          '2. "has produced" (ou "has been producing").'
+          '2. "has produced" (ou "has been producing").',
+          '3. "The solar panels are maintained by young engineers."'
         ],
-        grammarNotes: ['Unless = If ... not (suivi d’un verbe à la forme affirmative).']
+        grammarNotes: ['Unless = If ... not (verbe affirmatif) · Since + date = Present Perfect · Passif présent = am/is/are + participe passé.']
       },
       {
         id: 'bac-s-ang24-p3',
         partLabel: 'III. Essay Writing',
-        title: 'Essay (200–250 words)',
+        title: 'Essay (Choose ONE topic · 200–250 words)',
         wordCount: '200–250 words',
         points: 6,
-        questions: [{ text: 'How can science students contribute to fighting climate change in Senegal?', bareme: '6 pts' }],
+        questions: [
+          { text: 'Topic 1: How can science students contribute to fighting climate change in Senegal?', bareme: '6 pts' },
+          { text: 'Topic 2: Do you think renewable energy can completely replace fossil fuels in Africa within the next twenty years? Discuss.', bareme: '6 pts' }
+        ],
         modelEssays: [
           {
-            title: 'Model Essay — Science students and climate action',
+            title: 'Model Essay — Topic 1 (Science students and climate action)',
             paragraphs: [
               'Climate change directly threatens Senegal through coastal erosion, rising temperatures, and irregular rainfall. Science students have a vital role to play in designing practical, sustainable solutions.',
-              'Through physics, chemistry, and biology, future engineers can build affordable solar pumps for agriculture, improve waste recycling, and protect mangrove ecosystems. At school, raising awareness and reducing plastic consumption already make a measurable difference.'
+              'Through physics, chemistry, and biology, future engineers can build affordable solar pumps for agriculture, improve waste recycling, and protect mangrove ecosystems. At school, raising awareness and reducing plastic consumption already make a measurable difference.',
+              'In conclusion, combining scientific knowledge with civic commitment empowers young Senegalese learners to protect their environment for future generations.'
+            ]
+          },
+          {
+            title: 'Model Essay — Topic 2 (Can renewables replace fossil fuels in Africa?)',
+            paragraphs: [
+              'Africa enjoys abundant sunlight, wind, and hydroelectric potential, making renewable energy a promising pathway for sustainable growth. However, replacing fossil fuels completely within twenty years remains a complex challenge.',
+              'On the one hand, solar micro-grids and wind farms such as Taïba Ndiaye can rapidly electrify rural areas while cutting carbon emissions and creating local engineering jobs. On the other hand, heavy industry, aviation, and power-grid stability still require massive investments in battery storage and modern infrastructure.',
+              'Therefore, a realistic energy transition over the next two decades will combine rapid expansion of renewables with cleaner transitional technologies and strong regional cooperation.'
             ]
           }
         ]
@@ -172,10 +190,14 @@ export const BAC_S_TRONC_ANGLAIS = [
         title: 'Text Comprehension',
         points: 8,
         questions: [
-          { text: 'Why is scientific literacy considered a public health priority? How can schools foster it?', bareme: '8 pts' }
+          { text: '1. Why is scientific literacy considered a public health priority? How can schools foster it?', bareme: '3 pts' },
+          { text: '2. True or False? Justify from the text: "Verified medical advice always spreads faster than rumours on social media."', bareme: '2,5 pts' },
+          { text: '3. Find in the text equivalents of: (a) "crucial" · (b) "simple / only".', bareme: '2,5 pts' }
         ],
         solutionSteps: [
-          '1. Because false health rumours spread rapidly on social media; citizens must know how to verify sources. Schools foster it by teaching students to question, test hypotheses, and separate evidence from opinions.'
+          '1. Because false health rumours spread rapidly on social media; citizens must know how to verify sources. Schools foster it by teaching students to question, test hypotheses, and separate evidence from opinions.',
+          '2. False — The text states that "false rumours about health and vaccines can spread faster than verified medical advice."',
+          '3. (a) decisive · (b) mere.'
         ]
       },
       {
@@ -184,28 +206,41 @@ export const BAC_S_TRONC_ANGLAIS = [
         title: 'Grammar',
         points: 6,
         questions: [
-          { text: 'Complete with the right modal (should / mustn’t): "People _____ share unverified health rumours; they _____ check reliable medical sources."', bareme: '3 pts' },
-          { text: 'Reported speech: The teacher advised us: "Always verify your scientific sources."', bareme: '3 pts' }
+          { text: '1. Complete with the right modal (should / mustn’t): "People _____ share unverified health rumours; they _____ check reliable medical sources."', bareme: '2 pts' },
+          { text: '2. Reported speech: The teacher advised us: "Always verify your scientific sources."', bareme: '2 pts' },
+          { text: '3. Conditional Type 2: "If citizens _____ (check) their sources carefully, fake news _____ (not / spread) so fast."', bareme: '2 pts' }
         ],
         solutionSteps: [
           '1. "mustn’t" · "should".',
-          '2. "The teacher advised us to always verify our scientific sources."'
+          '2. "The teacher advised us to always verify our scientific sources."',
+          '3. "checked" · "would not spread" (ou "wouldn’t spread").'
         ],
-        grammarNotes: ['advise + objet + to + base verbale au discours indirect.']
+        grammarNotes: ['advise + objet + to + BV · Conditionnel Type 2 : If + Past Simple, would + BV.']
       },
       {
         id: 'bac-s-ang23-p3',
         partLabel: 'III. Essay Writing',
-        title: 'Essay (200–250 words)',
+        title: 'Essay (Choose ONE topic · 200–250 words)',
         wordCount: '200–250 words',
         points: 6,
-        questions: [{ text: 'Discuss the dangers of fake news on social media and propose ways to fight misinformation.', bareme: '6 pts' }],
+        questions: [
+          { text: 'Topic 1: Discuss the dangers of fake news on social media and propose ways to fight misinformation.', bareme: '6 pts' },
+          { text: 'Topic 2: Why should every citizen—even non-scientists—learn basic scientific reasoning at school?', bareme: '6 pts' }
+        ],
         modelEssays: [
           {
-            title: 'Model Essay — Fighting misinformation on social media',
+            title: 'Model Essay — Topic 1 (Fighting misinformation on social media)',
             paragraphs: [
               'Social media platforms allow instant communication, yet they also accelerate the spread of fake news that can harm public health and social harmony.',
               'To combat misinformation, citizens must develop critical thinking: checking the author, comparing official sources, and refusing to forward sensational messages without proof. Education remains our strongest shield against rumours.'
+            ]
+          },
+          {
+            title: 'Model Essay — Topic 2 (Why scientific reasoning matters for every citizen)',
+            paragraphs: [
+              'Scientific reasoning is not reserved for laboratory researchers; it is an essential life skill in the twenty-first century. Every day, citizens face decisions about nutrition, vaccination, climate change, and digital technology.',
+              'Learning how to read data, test claims, and distinguish proven facts from unsupported opinions protects people from scams and dangerous health myths. Moreover, scientifically literate citizens can participate more responsibly in public debates on energy, agriculture, and healthcare.',
+              'In short, teaching scientific thinking to every student builds a healthier, more resilient, and better-informed society.'
             ]
           }
         ]
