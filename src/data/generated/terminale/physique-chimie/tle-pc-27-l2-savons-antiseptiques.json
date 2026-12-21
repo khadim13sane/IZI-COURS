@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Dans un ion carboxylate de savon ($\\text{R—COO}^-$), quelle partie aime l’eau (hydrophile) et quelle partie aime les graisses (lipophile) ?",
-      "options": ["Tête $\\text{—COO}^-$ lipophile, chaîne $\\text{R}$ hydrophile", "Tête $\\text{—COO}^-$ hydrophile, longue chaîne carbonée $\\text{R}$ lipophile", "Les deux sont hydrophiles", "Les deux sont lipophiles"],
+      "options": [
+        "Tête $\\text{—COO}^-$ lipophile, chaîne $\\text{R}$ hydrophile",
+        "Tête $\\text{—COO}^-$ hydrophile, longue chaîne carbonée $\\text{R}$ lipophile",
+        "Les deux sont hydrophiles",
+        "Les deux sont lipophiles"
+      ],
       "correctIndex": 1,
       "explanation": "La tête ionique $\\text{—COO}^-$ est polaire (hydrophile) et la longue chaîne carbonée $\\text{R}$ est apolaire (hydrophobe / lipophile)."
     },
     {
       "question": "Pourquoi un savon mousse-t-il très mal dans une eau calcaire (eau dure) ?",
-      "options": ["Parce que l’eau est trop froide", "Parce que les ions $\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$ forment un précipité insoluble avec les ions savon", "Parce que le savon s’évapore", "Parce que l’eau est trop pure"],
+      "options": [
+        "Parce que l’eau est trop froide",
+        "Parce que les ions $\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$ forment un précipité insoluble avec les ions savon",
+        "Parce que le savon s’évapore",
+        "Parce que l’eau est trop pure"
+      ],
       "correctIndex": 1,
       "explanation": "$2\\,\\text{RCOO}^- + \\text{Ca}^{2+} \\to (\\text{RCOO})_2\\text{Ca}\\downarrow$ (précipité blanchâtre qui gaspille le savon)."
     },
     {
       "question": "Quelle est la différence fondamentale entre un ANTISEPTIQUE et un DÉSINFECTANT ?",
-      "options": ["Aucune", "L’antiseptique s’applique sur les TISSUS VIVANTS (peau, plaies) ; le désinfectant sur les SURFACES INERTES (sols, matériel)", "Le désinfectant se boit", "L’antiseptique ne tue pas les bactéries"],
+      "options": [
+        "Aucune",
+        "L’antiseptique s’applique sur les TISSUS VIVANTS (peau, plaies) ; le désinfectant sur les SURFACES INERTES (sols, matériel)",
+        "Le désinfectant se boit",
+        "L’antiseptique ne tue pas les bactéries"
+      ],
       "correctIndex": 1,
       "explanation": "Antiseptique = peau / muqueuses vivantes (ex. Bétadine, alcool $70^\\circ$) ; Désinfectant = objets / sols (ex. eau de Javel)."
     }
@@ -109,10 +124,25 @@
             "Un ANTISEPTIQUE détruit ou inhibe les micro-organismes sur un TISSU VIVANT (peau saine, plaie, muqueuse). Un DÉSINFECTANT détruit les micro-organismes sur un MILIEU INERTE (sols, instruments chirurgicaux, eau de boisson)."
           ],
           "tableau": {
-            "headers": ["Catégorie", "Cible", "Exemples courants", "Principe actif / Mode d’action"],
+            "headers": [
+              "Catégorie",
+              "Cible",
+              "Exemples courants",
+              "Principe actif / Mode d’action"
+            ],
             "rows": [
-              ["Antiseptiques", "Tissus vivants (peau, plaies)", "Alcool à $70^\\circ$, Bétadine (povidone iodée), Dakin, eau oxygénée, chlorhexidine", "Dénaturation des protéines ou oxydation douce des microbes"],
-              ["Désinfectants", "Surfaces inertes, sols, eau", "Eau de Javel ($\\text{Na}^+ + \\text{ClO}^-$), crésyl, formol, alcool concentré", "Oxydation puissante ($\\text{ClO}^-$) détruisant les membranes cellulaires"]
+              [
+                "Antiseptiques",
+                "Tissus vivants (peau, plaies)",
+                "Alcool à $70^\\circ$, Bétadine (povidone iodée), Dakin, eau oxygénée, chlorhexidine",
+                "Dénaturation des protéines ou oxydation douce des microbes"
+              ],
+              [
+                "Désinfectants",
+                "Surfaces inertes, sols, eau",
+                "Eau de Javel ($\\text{Na}^+ + \\text{ClO}^-$), crésyl, formol, alcool concentré",
+                "Oxydation puissante ($\\text{ClO}^-$) détruisant les membranes cellulaires"
+              ]
             ]
           }
         },
@@ -160,7 +190,9 @@
       "titre": "Concentration d’une eau de Javel à $12^\\circ\\text{chl}$",
       "enonce": "Un flacon d’eau de Javel commerciale indique $12^\\circ\\text{chl}$. Calculer sa concentration molaire en ions hypochlorite $\\text{ClO}^-$ ($V_m = 22,4\\text{ L}\\cdot\\text{mol}^{-1}$).",
       "corrige_etapes": [
-        "$[\\text{ClO}^-] = \\frac{12}{22,4} \\approx 0,536\\text{ mol}\\cdot\\text{L}^{-1}$."
+        "1) Définition du degré chlorométrique ($^\\circ\\text{chl}$) : $1\\ ^\\circ\\text{chl}$ correspond au dégagement de $1\\text{ L}$ de dichlore $\\mathrm{Cl}_2$ (mesuré dans les CNTP, où $V_m = 22{,}4\\text{ L}\\cdot\\text{mol}^{-1}$) par litre d’eau de Javel selon $\\mathrm{ClO}^- + \\mathrm{Cl}^- + 2\\,\\mathrm{H}_3\\mathrm{O}^+ \\longrightarrow \\mathrm{Cl}_2 + 3\\,\\mathrm{H}_2\\mathrm{O}$.",
+        "2) Relation entre concentration molaire et degré chlorométrique : $1\\text{ mol}$ de $\\mathrm{ClO}^-$ libère $1\\text{ mol}$ de $\\mathrm{Cl}_2$, donc $[\\mathrm{ClO}^-] = \\dfrac{\\text{degré chlorométrique}}{V_m}$.",
+        "3) Application numérique : $[\\mathrm{ClO}^-] = \\dfrac{12}{22{,}4} \\approx 0{,}536\\text{ mol}\\cdot\\text{L}^{-1}$ (soit environ $0{,}54\\text{ mol}\\cdot\\text{L}^{-1}$)."
       ],
       "necessite_schema": false
     },
@@ -224,73 +256,133 @@
   "quiz": [
     {
       "question": "Comment qualifie-t-on une molécule possédant à la fois une partie hydrophile et une partie lipophile ?",
-      "options": ["Isomère", "Amphiphile (ou tensioactive)", "Radioactive", "Aromatique"],
+      "options": [
+        "Isomère",
+        "Amphiphile (ou tensioactive)",
+        "Radioactive",
+        "Aromatique"
+      ],
       "correctIndex": 1,
       "explanation": "Les savons et détergents sont des espèces amphiphiles (tensioactives)."
     },
     {
       "question": "Quel est le rôle de l’eau salée saturée lors du relargage en fin de fabrication du savon ?",
-      "options": ["Dissoudre le savon", "Faire précipiter le savon (peu soluble en eau salée) pour le séparer par filtration", "Neutraliser la soude", "Parfumer le savon"],
+      "options": [
+        "Dissoudre le savon",
+        "Faire précipiter le savon (peu soluble en eau salée) pour le séparer par filtration",
+        "Neutraliser la soude",
+        "Parfumer le savon"
+      ],
       "correctIndex": 1,
       "explanation": "Le relargage diminue la solubilité du savon et permet de le récupérer sous forme solide."
     },
     {
       "question": "Quel type de savon obtient-on en remplaçant la soude ($\\text{NaOH}$) par la potasse ($\\text{KOH}$) ?",
-      "options": ["Un savon mou ou liquide (ex. savon noir)", "Un savon plus dur", "Un détergent synthétique", "Un antiseptique"],
+      "options": [
+        "Un savon mou ou liquide (ex. savon noir)",
+        "Un savon plus dur",
+        "Un détergent synthétique",
+        "Un antiseptique"
+      ],
       "correctIndex": 0,
       "explanation": "$\\text{NaOH} \\to$ savon dur ; $\\text{KOH} \\to$ savon mou / liquide."
     },
     {
       "question": "Comment s’appellent les agrégats sphériques emprisonnant les gouttelettes de graisse dans l’eau savonneuse ?",
-      "options": ["Des polymères", "Des micelles", "Des cristaux", "Des isotopes"],
+      "options": [
+        "Des polymères",
+        "Des micelles",
+        "Des cristaux",
+        "Des isotopes"
+      ],
       "correctIndex": 1,
       "explanation": "Les ions savon forment des micelles : queues lipophiles à l’intérieur (dans la graisse), têtes hydrophiles à l’extérieur (dans l’eau)."
     },
     {
       "question": "Quels ions sont responsables de la dureté d’une eau calcaire ?",
-      "options": ["$\\text{Na}^+$ et $\\text{K}^+$", "$\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$", "$\\text{Cl}^-$ et $\\text{SO}_4^{2-}$", "$\\text{H}_3\\text{O}^+$"],
+      "options": [
+        "$\\text{Na}^+$ et $\\text{K}^+$",
+        "$\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$",
+        "$\\text{Cl}^-$ et $\\text{SO}_4^{2-}$",
+        "$\\text{H}_3\\text{O}^+$"
+      ],
       "correctIndex": 1,
       "explanation": "La dureté de l’eau est due aux ions calcium $\\text{Ca}^{2+}$ et magnésium $\\text{Mg}^{2+}$."
     },
     {
       "question": "Quel produit est un ANTISEPTIQUE adapté à une plaie ?",
-      "options": ["L’eau de Javel pure", "La Bétadine (ou solution de Dakin)", "Le détartrant acide", "Le pétrole"],
+      "options": [
+        "L’eau de Javel pure",
+        "La Bétadine (ou solution de Dakin)",
+        "Le détartrant acide",
+        "Le pétrole"
+      ],
       "correctIndex": 1,
       "explanation": "La Bétadine et le Dakin sont formulés pour les tissus vivants."
     },
     {
       "question": "Quel gaz très toxique se dégage si l’on mélange eau de Javel et acide ?",
-      "options": ["$\\text{CO}_2$", "$\\text{Cl}_2$ (dichlore)", "$\\text{O}_2$", "$\\text{CH}_4$"],
+      "options": [
+        "$\\text{CO}_2$",
+        "$\\text{Cl}_2$ (dichlore)",
+        "$\\text{O}_2$",
+        "$\\text{CH}_4$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{ClO}^- + \\text{Cl}^- + 2\\,\\text{H}_3\\text{O}^+ \\to \\text{Cl}_2\\uparrow + 3\\,\\text{H}_2\\text{O}$."
     },
     {
       "question": "Pourquoi l’alcool à $70^\\circ$ est-il un meilleur antiseptique que l’alcool à $95^\\circ$ ?",
-      "options": ["Il est moins cher", "La présence d’eau facilite sa pénétration dans les bactéries avant de les détruire", "Il contient de la soude", "Il ne s’évapore pas"],
+      "options": [
+        "Il est moins cher",
+        "La présence d’eau facilite sa pénétration dans les bactéries avant de les détruire",
+        "Il contient de la soude",
+        "Il ne s’évapore pas"
+      ],
       "correctIndex": 1,
       "explanation": "L’alcool à $70^\\circ$ pénètre mieux la membrane bactérienne et s’évapore moins vite."
     },
     {
       "question": "Quel est le principal avantage environnemental d’un savon naturel par rapport à certains détergents synthétiques ?",
-      "options": ["Il lave en eau de mer", "Il est facilement biodégradable", "Il est acide", "Il contient des phosphates"],
+      "options": [
+        "Il lave en eau de mer",
+        "Il est facilement biodégradable",
+        "Il est acide",
+        "Il contient des phosphates"
+      ],
       "correctIndex": 1,
       "explanation": "Les savons issus d’huiles végétales sont rapidement dégradés par les micro-organismes."
     },
     {
       "question": "Quel est l’ion actif désinfectant de l’eau de Javel ?",
-      "options": ["$\\text{Cl}^-$", "$\\text{ClO}^-$ (ion hypochlorite)", "$\\text{Na}^+$", "$\\text{SO}_4^{2-}$"],
+      "options": [
+        "$\\text{Cl}^-$",
+        "$\\text{ClO}^-$ (ion hypochlorite)",
+        "$\\text{Na}^+$",
+        "$\\text{SO}_4^{2-}$"
+      ],
       "correctIndex": 1,
       "explanation": "L’ion hypochlorite $\\text{ClO}^-$ est un puissant oxydant antimicrobien."
     },
     {
       "question": "Comment doit-on conserver l’eau de Javel pour qu’elle garde son efficacité ?",
-      "options": ["Au soleil et au chaud", "Au frais et à l’abri de la lumière", "Mélangée à du vinaigre", "Dans un flacon ouvert"],
+      "options": [
+        "Au soleil et au chaud",
+        "Au frais et à l’abri de la lumière",
+        "Mélangée à du vinaigre",
+        "Dans un flacon ouvert"
+      ],
       "correctIndex": 1,
       "explanation": "La lumière et la chaleur décomposent $\\text{ClO}^-$ en $\\text{Cl}^-$ et $\\text{O}_2$."
     },
     {
       "question": "Un produit qui empêche les bactéries de se multiplier sans forcément les tuer est dit :",
-      "options": ["Bactéricide", "Bactériostatique", "Virucide", "Corrosif"],
+      "options": [
+        "Bactéricide",
+        "Bactériostatique",
+        "Virucide",
+        "Corrosif"
+      ],
       "correctIndex": 1,
       "explanation": "Bactériostatique = bloque la multiplication ; bactéricide = tue."
     }
@@ -304,20 +396,64 @@
     "Sécurité absolue : ne JAMAIS mélanger eau de Javel + acide (dégagement mortel de dichlore $\\text{Cl}_2$)."
   ],
   "lexique": [
-    { "terme": "Amphiphile (tensioactif)", "definition": "Espèce possédant une extrémité hydrophile (attirée par l’eau) et une extrémité lipophile (attirée par les graisses)." },
-    { "terme": "Micelle", "definition": "Agrégat sphérique d’ions savon emprisonnant une gouttelette de graisse au cœur et exposant les têtes hydrophiles à l’eau." },
-    { "terme": "Relargage", "definition": "Précipitation du savon par ajout d’une solution concentrée de chlorure de sodium." },
-    { "terme": "Eau dure", "definition": "Eau riche en ions calcium $\\text{Ca}^{2+}$ et magnésium $\\text{Mg}^{2+}$ faisant précipiter le savon." },
-    { "terme": "Antiseptique / Désinfectant", "definition": "Antiseptique : sur tissus vivants ; Désinfectant : sur surfaces inertes." },
-    { "terme": "Degré chlorométrique", "definition": "Volume de $\\text{Cl}_2$ (en L, CNTP) libérable par $1\\text{ L}$ d’eau de Javel en milieu acide." }
+    {
+      "terme": "Amphiphile (tensioactif)",
+      "definition": "Espèce possédant une extrémité hydrophile (attirée par l’eau) et une extrémité lipophile (attirée par les graisses)."
+    },
+    {
+      "terme": "Micelle",
+      "definition": "Agrégat sphérique d’ions savon emprisonnant une gouttelette de graisse au cœur et exposant les têtes hydrophiles à l’eau."
+    },
+    {
+      "terme": "Relargage",
+      "definition": "Précipitation du savon par ajout d’une solution concentrée de chlorure de sodium."
+    },
+    {
+      "terme": "Eau dure",
+      "definition": "Eau riche en ions calcium $\\text{Ca}^{2+}$ et magnésium $\\text{Mg}^{2+}$ faisant précipiter le savon."
+    },
+    {
+      "terme": "Antiseptique / Désinfectant",
+      "definition": "Antiseptique : sur tissus vivants ; Désinfectant : sur surfaces inertes."
+    },
+    {
+      "terme": "Degré chlorométrique",
+      "definition": "Volume de $\\text{Cl}_2$ (en L, CNTP) libérable par $1\\text{ L}$ d’eau de Javel en milieu acide."
+    }
   ],
   "flashcards": [
-    { "tag": "Structure", "front": "Pourquoi le savon arrive-t-il à laver une tache d’huile avec de l’eau ?", "back": "Parce qu’il est amphiphile : ses queues lipophiles piègent l’huile dans des micelles dont les têtes hydrophiles se dispersent dans l’eau." },
-    { "tag": "Eau dure", "front": "Pourquoi un savon perd-il son efficacité en eau calcaire ?", "back": "Les ions $\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$ font précipiter les ions $\\text{RCOO}^-$ en sels insolubles." },
-    { "tag": "Distinction", "front": "Quelle est la différence entre un antiseptique et un désinfectant ?", "back": "Antiseptique = tissus vivants (peau, plaies) ; Désinfectant = surfaces inertes (sols, objets)." },
-    { "tag": "Sécurité", "front": "Quel danger présente le mélange eau de Javel + vinaigre/acide ?", "back": "Dégagement brutal de dichlore gazeux $\\text{Cl}_2$ très toxique !" },
-    { "tag": "Alcool", "front": "Pourquoi utilise-t-on de l’alcool à $70^\\circ$ plutôt qu’à $95^\\circ$ comme antiseptique ?", "back": "L’eau contenue dans l’alcool à $70^\\circ$ permet de traverser la paroi bactérienne et ralentit l’évaporation." },
-    { "tag": "Relargage", "front": "À quoi sert le relargage en fin de saponification ?", "back": "À faire précipiter le savon dans l’eau salée saturée afin de le séparer par filtration." }
+    {
+      "tag": "Structure",
+      "front": "Pourquoi le savon arrive-t-il à laver une tache d’huile avec de l’eau ?",
+      "back": "Parce qu’il est amphiphile : ses queues lipophiles piègent l’huile dans des micelles dont les têtes hydrophiles se dispersent dans l’eau."
+    },
+    {
+      "tag": "Eau dure",
+      "front": "Pourquoi un savon perd-il son efficacité en eau calcaire ?",
+      "back": "Les ions $\\text{Ca}^{2+}$ et $\\text{Mg}^{2+}$ font précipiter les ions $\\text{RCOO}^-$ en sels insolubles."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Quelle est la différence entre un antiseptique et un désinfectant ?",
+      "back": "Antiseptique = tissus vivants (peau, plaies) ; Désinfectant = surfaces inertes (sols, objets)."
+    },
+    {
+      "tag": "Sécurité",
+      "front": "Quel danger présente le mélange eau de Javel + vinaigre/acide ?",
+      "back": "Dégagement brutal de dichlore gazeux $\\text{Cl}_2$ très toxique !"
+    },
+    {
+      "tag": "Alcool",
+      "front": "Pourquoi utilise-t-on de l’alcool à $70^\\circ$ plutôt qu’à $95^\\circ$ comme antiseptique ?",
+      "back": "L’eau contenue dans l’alcool à $70^\\circ$ permet de traverser la paroi bactérienne et ralentit l’évaporation."
+    },
+    {
+      "tag": "Relargage",
+      "front": "À quoi sert le relargage en fin de saponification ?",
+      "back": "À faire précipiter le savon dans l’eau salée saturée afin de le séparer par filtration."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }

@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Que vaut la puissance instantanée $\\mathcal{P} = \\vec{F}_m \\cdot \\vec{v}$ de la force magnétique de Lorentz ?",
-      "options": ["$qvB$", "$-qvB$", "$0\\text{ W}$ (elle ne travaille jamais !)", "$\\frac{1}{2}mv^2$"],
+      "options": [
+        "$qvB$",
+        "$-qvB$",
+        "$0\\text{ W}$ (elle ne travaille jamais !)",
+        "$\\frac{1}{2}mv^2$"
+      ],
       "correctIndex": 2,
       "explanation": "Comme $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ est toujours perpendiculaire à $\\vec{v}$, $\\vec{F}_m \\cdot \\vec{v} = 0$ : la force magnétique ne modifie jamais la norme de la vitesse !"
     },
     {
       "question": "Que vaut la force magnétique si la particule est immobile ($v = 0$) ou se déplace parallèlement à $\\vec{B}$ ?",
-      "options": ["$qB$", "$\\vec{0}$", "$mg$", "Infini"],
+      "options": [
+        "$qB$",
+        "$\\vec{0}$",
+        "$mg$",
+        "Infini"
+      ],
       "correctIndex": 1,
       "explanation": "$F_m = |q| v B |\\sin(\\vec{v}, \\vec{B})| = 0$ si $v = 0$ ou si $\\vec{v} \\parallel \\vec{B}$."
     },
     {
       "question": "La période $T = \\frac{2\\pi m}{|q|B}$ dans un champ magnétique uniforme dépend-elle de la vitesse $v$ de la particule ?",
-      "options": ["Oui, proportionnelle à $v$", "Oui, en $1/v$", "NON, elle est totalement indépendante de $v$ !", "Seulement pour les électrons"],
+      "options": [
+        "Oui, proportionnelle à $v$",
+        "Oui, en $1/v$",
+        "NON, elle est totalement indépendante de $v$ !",
+        "Seulement pour les électrons"
+      ],
       "correctIndex": 2,
       "explanation": "Si $v$ double, le rayon $R = \\frac{mv}{|q|B}$ double aussi, donc $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{|q|B}$ reste constante (principe du cyclotron)."
     }
@@ -206,7 +221,9 @@
       "titre": "Déviation angulaire dans une zone magnétique de largeur $\\ell$",
       "enonce": "Un faisceau d’ions de rayon de courbure $R = 20\\text{ cm}$ traverse une zone magnétique de largeur $\\ell = 10\\text{ cm}$. Calculer l’angle de déviation $\\alpha$ à la sortie.",
       "corrige_etapes": [
-        "$\\sin\\alpha = \\frac{\\ell}{R} = \\frac{10}{20} = 0,5 \\implies \\alpha = 30^\\circ$."
+        "1) Dans la zone magnétique uniforme de largeur $\\ell$, la trajectoire circulaire de rayon $R$ est tangente à la direction d’entrée : le triangle rectangle formé par le centre de courbure, le point d’entrée et le projeté du point de sortie donne $\\sin\\alpha = \\dfrac{\\ell}{R}$.",
+        "2) Application numérique (en conservant la même unité en cm) : $\\sin\\alpha = \\dfrac{10}{20} = 0{,}5$.",
+        "3) On en déduit l’angle de déviation à la sortie : $\\alpha = \\arcsin(0{,}5) = 30^\\circ$ (soit $\\dfrac{\\pi}{6}\\text{ rad}$)."
       ],
       "necessite_schema": false
     },
@@ -248,73 +265,133 @@
   "quiz": [
     {
       "question": "Quelle est l’expression vectorielle de la force magnétique de Lorentz ?",
-      "options": ["$q\\vec{B} \\wedge \\vec{v}$", "$q\\vec{v} \\wedge \\vec{B}$", "$q\\vec{v} \\cdot \\vec{B}$", "$\\frac{q\\vec{v}}{B}$"],
+      "options": [
+        "$q\\vec{B} \\wedge \\vec{v}$",
+        "$q\\vec{v} \\wedge \\vec{B}$",
+        "$q\\vec{v} \\cdot \\vec{B}$",
+        "$\\frac{q\\vec{v}}{B}$"
+      ],
       "correctIndex": 1,
       "explanation": "L’ordre du produit vectoriel est essentiel : $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$."
     },
     {
       "question": "Le travail de la force magnétique de Lorentz entre deux points $A$ et $B$ vaut toujours :",
-      "options": ["$qvB \\cdot AB$", "$0\\text{ J}$", "$qU$", "$\\frac{1}{2}mv^2$"],
+      "options": [
+        "$qvB \\cdot AB$",
+        "$0\\text{ J}$",
+        "$qU$",
+        "$\\frac{1}{2}mv^2$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{F}_m \\perp \\vec{v}$ en tout point, donc $W(\\vec{F}_m) = 0\\text{ J}$."
     },
     {
       "question": "Quelle est la formule du rayon de courbure $R$ d’une particule de charge $q$ entrant avec $\\vec{v}_0 \\perp \\vec{B}$ ?",
-      "options": ["$R = \\frac{|q|B}{m v_0}$", "$R = \\frac{m v_0}{|q| B}$", "$R = \\frac{m v_0^2}{|q| B}$", "$R = \\frac{2\\pi m}{|q| B}$"],
+      "options": [
+        "$R = \\frac{|q|B}{m v_0}$",
+        "$R = \\frac{m v_0}{|q| B}$",
+        "$R = \\frac{m v_0^2}{|q| B}$",
+        "$R = \\frac{2\\pi m}{|q| B}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{m v_0^2}{R} = |q| v_0 B \\implies R = \\frac{m v_0}{|q| B}$."
     },
     {
       "question": "Si on double la valeur de $B$, le rayon $R$ de la trajectoire circulaire est :",
-      "options": ["Doublé", "Divisé par $2$", "Multiplié par $4$", "Inchangé"],
+      "options": [
+        "Doublé",
+        "Divisé par $2$",
+        "Multiplié par $4$",
+        "Inchangé"
+      ],
       "correctIndex": 1,
       "explanation": "$R = \\frac{m v_0}{|q| B}$ est inversement proportionnel à $B$."
     },
     {
       "question": "Un électron ($q < 0$) et un proton ($q > 0$) entrent avec la même vitesse $\\vec{v}_0$ dans $\\vec{B}$. Leurs déviations sont :",
-      "options": ["Dans le même sens", "De sens opposés", "Nulles", "Identiques en rayon"],
+      "options": [
+        "Dans le même sens",
+        "De sens opposés",
+        "Nulles",
+        "Identiques en rayon"
+      ],
       "correctIndex": 1,
       "explanation": "Leurs charges étant de signes contraires, $\\vec{F}_m = q\\vec{v} \\wedge \\vec{B}$ a des sens opposés."
     },
     {
       "question": "Dans un filtre de vitesses de Wien, quelle vitesse $v_0$ traverse sans déviation ?",
-      "options": ["$v_0 = E \\cdot B$", "$v_0 = \\frac{E}{B}$", "$v_0 = \\frac{B}{E}$", "$v_0 = \\sqrt{\\frac{E}{B}}$"],
+      "options": [
+        "$v_0 = E \\cdot B$",
+        "$v_0 = \\frac{E}{B}$",
+        "$v_0 = \\frac{B}{E}$",
+        "$v_0 = \\sqrt{\\frac{E}{B}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$|q|E = |q|v_0 B \\implies v_0 = \\frac{E}{B}$."
     },
     {
       "question": "Deux isotopes de même charge sortent d’une chambre d’accélération ($U_0$ identique) et entrent dans $\\vec{B}$. Lequel a le plus grand rayon $R$ ?",
-      "options": ["Le plus léger", "Le plus lourd", "Ils ont le même rayon", "Impossible à savoir"],
+      "options": [
+        "Le plus léger",
+        "Le plus lourd",
+        "Ils ont le même rayon",
+        "Impossible à savoir"
+      ],
       "correctIndex": 1,
       "explanation": "$R = \\frac{1}{B}\\sqrt{\\frac{2 m U_0}{|q|}}$ croît avec la masse $m$."
     },
     {
       "question": "Quelle est la fréquence cyclotron $f$ d’un ion de masse $m$ et de charge $q$ dans un champ $B$ ?",
-      "options": ["$f = \\frac{2\\pi m}{|q| B}$", "$f = \\frac{|q| B}{2\\pi m}$", "$f = \\frac{m v}{|q| B}$", "$f = \\frac{|q| B}{m}$"],
+      "options": [
+        "$f = \\frac{2\\pi m}{|q| B}$",
+        "$f = \\frac{|q| B}{2\\pi m}$",
+        "$f = \\frac{m v}{|q| B}$",
+        "$f = \\frac{|q| B}{m}$"
+      ],
       "correctIndex": 1,
       "explanation": "$T = \\frac{2\\pi m}{|q|B} \\implies f = \\frac{1}{T} = \\frac{|q|B}{2\\pi m}$."
     },
     {
       "question": "Dans un cyclotron, quel champ augmente l’énergie cinétique des ions ?",
-      "options": ["Le champ magnétique $\\vec{B}$", "Le champ électrique alternatif $\\vec{E}$ entre les dés", "Le champ de pesanteur", "Aucun"],
+      "options": [
+        "Le champ magnétique $\\vec{B}$",
+        "Le champ électrique alternatif $\\vec{E}$ entre les dés",
+        "Le champ de pesanteur",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{B}$ ne travaille pas (il ne fait que courber la trajectoire) ; seul $\\vec{E}$ accélère les ions !"
     },
     {
       "question": "Si $\\vec{v}_0$ est colinéaire à $\\vec{B}$, quel est le mouvement de la particule ?",
-      "options": ["Circulaire uniforme", "Rectiligne uniforme", "Parabolique", "Immobile"],
+      "options": [
+        "Circulaire uniforme",
+        "Rectiligne uniforme",
+        "Parabolique",
+        "Immobile"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{v}_0 \\wedge \\vec{B} = \\vec{0} \\implies \\vec{F}_m = \\vec{0} \\implies$ mouvement rectiligne uniforme."
     },
     {
       "question": "La vitesse $v_0$ acquise par un ion parti du repos sous une tension accélératrice $U_0$ vaut :",
-      "options": ["$\\frac{2|q|U_0}{m}$", "$\\sqrt{\\frac{2|q|U_0}{m}}$", "$\\sqrt{\\frac{|q|U_0}{m}}$", "$\\frac{|q|U_0}{2m}$"],
+      "options": [
+        "$\\frac{2|q|U_0}{m}$",
+        "$\\sqrt{\\frac{2|q|U_0}{m}}$",
+        "$\\sqrt{\\frac{|q|U_0}{m}}$",
+        "$\\frac{|q|U_0}{2m}$"
+      ],
       "correctIndex": 1,
       "explanation": "Par le TEC : $\\frac{1}{2}mv_0^2 = |q|U_0 \\implies v_0 = \\sqrt{\\frac{2|q|U_0}{m}}$."
     },
     {
       "question": "Comment s’exprime $\\sin\\alpha$ pour une déviation dans une zone de largeur $\\ell < R$ ?",
-      "options": ["$\\frac{R}{\\ell}$", "$\\frac{\\ell}{R}$", "$\\ell \\cdot R$", "$\\frac{\\ell}{2R}$"],
+      "options": [
+        "$\\frac{R}{\\ell}$",
+        "$\\frac{\\ell}{R}$",
+        "$\\ell \\cdot R$",
+        "$\\frac{\\ell}{2R}$"
+      ],
       "correctIndex": 1,
       "explanation": "Dans le triangle rectangle formé par le centre de courbure et le point de sortie, $\\sin\\alpha = \\frac{\\ell}{R}$."
     }
@@ -328,20 +405,64 @@
     "Cyclotron : $E_{c,\\max} = \\frac{q^2 B^2 R_{\\max}^2}{2m}$."
   ],
   "lexique": [
-    { "terme": "Force de Lorentz", "definition": "Force électromagnétique $\\vec{F} = q(\\vec{E} + \\vec{v} \\wedge \\vec{B})$ subie par une charge $q$ en mouvement." },
-    { "terme": "Rayon de Larmor (courbure)", "definition": "Rayon $R = \\frac{mv_0}{|q|B}$ de la trajectoire circulaire d’une particule chargée dans $\\vec{B}$ uniforme." },
-    { "terme": "Période cyclotron", "definition": "Durée constante $T = \\frac{2\\pi m}{|q|B}$ d’un tour complet, indépendante de la vitesse." },
-    { "terme": "Filtre de Wien", "definition": "Dispositif à champs $\\vec{E}$ et $\\vec{B}$ croisés ne laissant passer en ligne droite que la vitesse $v_0 = \\frac{E}{B}$." },
-    { "terme": "Spectrographe de masse", "definition": "Appareil séparant des ions de masses différentes (isotopes) par déviation magnétique." },
-    { "terme": "Cyclotron", "definition": "Accélérateur circulaire combinant $\\vec{E}$ alternatif et $\\vec{B}$ uniforme." }
+    {
+      "terme": "Force de Lorentz",
+      "definition": "Force électromagnétique $\\vec{F} = q(\\vec{E} + \\vec{v} \\wedge \\vec{B})$ subie par une charge $q$ en mouvement."
+    },
+    {
+      "terme": "Rayon de Larmor (courbure)",
+      "definition": "Rayon $R = \\frac{mv_0}{|q|B}$ de la trajectoire circulaire d’une particule chargée dans $\\vec{B}$ uniforme."
+    },
+    {
+      "terme": "Période cyclotron",
+      "definition": "Durée constante $T = \\frac{2\\pi m}{|q|B}$ d’un tour complet, indépendante de la vitesse."
+    },
+    {
+      "terme": "Filtre de Wien",
+      "definition": "Dispositif à champs $\\vec{E}$ et $\\vec{B}$ croisés ne laissant passer en ligne droite que la vitesse $v_0 = \\frac{E}{B}$."
+    },
+    {
+      "terme": "Spectrographe de masse",
+      "definition": "Appareil séparant des ions de masses différentes (isotopes) par déviation magnétique."
+    },
+    {
+      "terme": "Cyclotron",
+      "definition": "Accélérateur circulaire combinant $\\vec{E}$ alternatif et $\\vec{B}$ uniforme."
+    }
   ],
   "flashcards": [
-    { "tag": "Travail", "front": "Un champ magnétique peut-il accélérer (augmenter la norme de $v$) une particule ?", "back": "NON ! $\\vec{F}_m \\perp \\vec{v} \\implies \\mathcal{P} = 0$ : il ne peut que courber la trajectoire." },
-    { "tag": "Rayon", "front": "Quelle est la formule du rayon $R$ dans $\\vec{B}$ uniforme ?", "back": "$R = \\frac{m v_0}{|q| B}$." },
-    { "tag": "Wien", "front": "Quelle vitesse est sélectionnée par un filtre de Wien ($\\vec{E} \\perp \\vec{B}$) ?", "back": "$v_0 = \\frac{E}{B}$." },
-    { "tag": "Piège", "front": "Quelle erreur fréquente faut-il éviter avec la règle de la main droite pour un électron ?", "back": "Oublier que $q = -e < 0$ : le vecteur $q\\vec{v}$ est de sens OPPOSÉ à $\\vec{v}$ !" },
-    { "tag": "Cyclotron", "front": "Pourquoi le cyclotron fonctionne-t-il à fréquence fixe $f = \\frac{|q|B}{2\\pi m}$ ?", "back": "Parce que la période $T = \\frac{2\\pi m}{|q|B}$ ne dépend pas de la vitesse $v$ ni du rayon $R$." },
-    { "tag": "Spectrographe", "front": "Comment varie le rayon $R$ avec la masse $m$ après accélération sous $U_0$ ?", "back": "$R = \\frac{1}{B}\\sqrt{\\frac{2m U_0}{|q|}}$, donc $R$ est proportionnel à $\\sqrt{m}$." }
+    {
+      "tag": "Travail",
+      "front": "Un champ magnétique peut-il accélérer (augmenter la norme de $v$) une particule ?",
+      "back": "NON ! $\\vec{F}_m \\perp \\vec{v} \\implies \\mathcal{P} = 0$ : il ne peut que courber la trajectoire."
+    },
+    {
+      "tag": "Rayon",
+      "front": "Quelle est la formule du rayon $R$ dans $\\vec{B}$ uniforme ?",
+      "back": "$R = \\frac{m v_0}{|q| B}$."
+    },
+    {
+      "tag": "Wien",
+      "front": "Quelle vitesse est sélectionnée par un filtre de Wien ($\\vec{E} \\perp \\vec{B}$) ?",
+      "back": "$v_0 = \\frac{E}{B}$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quelle erreur fréquente faut-il éviter avec la règle de la main droite pour un électron ?",
+      "back": "Oublier que $q = -e < 0$ : le vecteur $q\\vec{v}$ est de sens OPPOSÉ à $\\vec{v}$ !"
+    },
+    {
+      "tag": "Cyclotron",
+      "front": "Pourquoi le cyclotron fonctionne-t-il à fréquence fixe $f = \\frac{|q|B}{2\\pi m}$ ?",
+      "back": "Parce que la période $T = \\frac{2\\pi m}{|q|B}$ ne dépend pas de la vitesse $v$ ni du rayon $R$."
+    },
+    {
+      "tag": "Spectrographe",
+      "front": "Comment varie le rayon $R$ avec la masse $m$ après accélération sous $U_0$ ?",
+      "back": "$R = \\frac{1}{B}\\sqrt{\\frac{2m U_0}{|q|}}$, donc $R$ est proportionnel à $\\sqrt{m}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }

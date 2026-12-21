@@ -1335,7 +1335,32 @@ export const LESSONS_3EME_MATHS_PART1 = [
                 ['Droites strictement parallèles', '$m_1 = m_2$ et $p_1 \\neq p_2$', 'Aucune solution : $S = \\varnothing$'],
                 ['Droites confondues', '$m_1 = m_2$ et $p_1 = p_2$', 'Infinité de solutions (tous les points de la droite)']
               ]
+            },
+            methode: [
+              'Mettre chaque équation sous forme réduite $y = m_1 x + p_1$ et $y = m_2 x + p_2$ (ou repérer les vecteurs directeurs).',
+              'Comparer $m_1$ et $m_2$ : si $m_1 \\neq m_2$, les droites sont sécantes et le système admet une unique solution.',
+              'Choisir deux points simples pour tracer $(D_1)$ et deux points simples pour tracer $(D_2)$ dans un repère orthonormé $(O, I, J)$.',
+              'Lire les coordonnées $(x_0 ; y_0)$ du point d’intersection $I$ et vérifier impérativement par le calcul dans les deux équations.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : reconnaître un système sans solution ou à infinité de solutions',
+              enonce: 'Étudier graphiquement et algébriquement le système $\\begin{cases} 2x - y = 3 \\quad (E_1) \\\\ 4x - 2y = 10 \\quad (E_2) \\end{cases}$.',
+              etapes: [
+                'On écrit chaque équation sous forme réduite : $(E_1) \\iff y = 2x - 3$ et $(E_2) \\iff 2y = 4x - 10 \\iff y = 2x - 5$.',
+                'Les deux droites ont le même coefficient directeur $m_1 = m_2 = 2$, mais des ordonnées à l’origine différentes ($-3 \\neq -5$).',
+                'Algébriquement, $2(E_1) - (E_2)$ donne $0x + 0y = 6 - 10 = -4$, soit $0 = -4$ (impossible).'
+              ],
+              conclusion: 'Les deux droites sont strictement parallèles : le système n’admet aucune solution ($S = \\varnothing$).'
             }
+          },
+          {
+            numero: '3.3',
+            titre: 'Critère du déterminant et choix rapide de la méthode au BFEM',
+            contenu: [
+              'Pour un système $\\begin{cases} ax + by = c \\\\ a\'x + b\'y = c\' \\end{cases}$, le nombre $D = ab\' - a\'b$ s’appelle le déterminant du système. Si $D \\neq 0$, le système admet un couple solution unique ; si $D = 0$, les droites sont parallèles (strictement parallèles ou confondues).',
+              'Pour gagner du temps le jour du BFEM : utilisez la **substitution** dès qu’une inconnue a pour coefficient $1$ ou $-1$ ; utilisez la **combinaison linéaire** dès que tous les coefficients sont différents de $\\pm 1$ ou que deux coefficients sont déjà opposés ou égaux ; utilisez la **méthode graphique** uniquement si l’énoncé demande explicitement de tracer les droites ou de lire un point d’intersection.'
+            ],
+            formules: ['D = ab\' - a\'b \\neq 0 \\iff \\text{solution unique } (x_0 ; y_0)']
           }
         ]
       },
@@ -1362,6 +1387,24 @@ export const LESSONS_3EME_MATHS_PART1 = [
                 'On remplace dans $(E_1)$ : $3x + 2(500) = 3\\,400 \\implies 3x = 2\\,400 \\implies x = 800$.'
               ],
               conclusion: 'Le kilogramme de mangues coûte $800\\text{ FCFA}$ et celui de bananes coûte $500\\text{ FCFA}$.'
+            }
+          },
+          {
+            numero: '4.2',
+            titre: 'Problèmes d’âges, de géométrie et de périmètres',
+            contenu: [
+              'Au BFEM, un système sert aussi à déterminer les dimensions d’un terrain rectangulaire (périmètre $2(L + l)$ et différence $L - l$) ou les âges de deux personnes à deux dates différentes. La règle d’or reste identique : traduire chaque phrase de l’énoncé en une équation, vérifier la cohérence des unités (mètres, FCFA, années) et contrôler que les valeurs trouvées sont positives.'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : dimensions d’un champ rectangulaire à Thiès',
+              enonce: 'Un champ rectangulaire a un périmètre de $140\\text{ m}$. Sa longueur dépasse sa largeur de $10\\text{ m}$. Calculer sa longueur $L$, sa largeur $l$ et son aire.',
+              etapes: [
+                'Le demi-périmètre vaut $\\frac{140}{2} = 70\\text{ m}$, d’où la première équation : $L + l = 70$.',
+                'La longueur dépasse la largeur de $10\\text{ m}$, d’où la seconde équation : $L - l = 10$.',
+                'Par addition des deux équations : $2L = 80 \\implies L = 40\\text{ m}$, puis $l = 70 - 40 = 30\\text{ m}$.',
+                'Aire du champ : $\\mathcal{A} = L \\times l = 40 \\times 30 = 1\\,200\\text{ m}^2$.'
+              ],
+              conclusion: 'Le champ mesure $40\\text{ m}$ de long sur $30\\text{ m}$ de large, pour une aire de $1\\,200\\text{ m}^2$.'
             }
           }
         ]
@@ -1774,6 +1817,30 @@ export const LESSONS_3EME_MATHS_PART1 = [
               '2) Confondre l’effectif maximal ($16$) avec la classe modale ($[10 ; 15[$) : la classe modale est un intervalle, pas un effectif !',
               '3) Diviser par le nombre de classes ($4$) au lieu de l’effectif total ($N = 40$) lors du calcul de la moyenne.'
             ]
+          },
+          {
+            numero: '3.4',
+            titre: 'Interpréter et comparer deux séries statistiques au BFEM',
+            contenu: [
+              'Au BFEM, la dernière question d’un exercice de statistique demande souvent d’interpréter un pourcentage à l’aide des ECC/ECD ou de comparer les performances de deux classes (ou de deux groupes).',
+              'La **moyenne** $\\bar{x}$ résume le niveau global mais elle est sensible aux valeurs extrêmes (une note très basse ou très haute la fait varier). La **médiane** $M_e$ est insensible aux valeurs extrêmes et indique le seuil qui partage l’effectif en deux moitiés égales. Enfin, plus l’**étendue** est petite, plus la série est homogène.'
+            ],
+            methode: [
+              'Pour trouver le pourcentage d’individus ayant **moins de** $x$ : lire l’$\\text{ECC}$ correspondant à la borne $x$, diviser par $N$ et multiplier par $100$.',
+              'Pour trouver le pourcentage d’individus ayant **au moins** $x$ : lire l’$\\text{ECD}$ à la borne $x$ (ou calculer $N - \\text{ECC}$), diviser par $N$ et multiplier par $100$.',
+              'Pour comparer deux classes : comparer d’abord leurs moyennes (niveau global), puis leurs médianes et leurs étendues (homogénéité du groupe).'
+            ],
+            exempleResolu: {
+              titre: 'Exemple résolu pas à pas : lecture de pourcentages et interprétation',
+              enonce: 'Dans la classe de $40$ élèves de Saint-Louis (tableau de la partie 1.2), quel pourcentage d’élèves a obtenu au moins $10/20$ ? Comparer la moyenne ($11$) et la médiane ($11,25$).',
+              etapes: [
+                'D’après le tableau, $\\text{ECC}([5 ; 10[) = 16$ élèves ont strictement moins de $10/20$.',
+                'Le nombre d’élèves ayant au moins $10/20$ vaut donc $\\text{ECD}([10 ; 15[) = 40 - 16 = 24$ élèves.',
+                'Pourcentage : $\\frac{24}{40} \\times 100 = 60\\%$.',
+                'Comme $M_e = 11,25 > \\bar{x} = 11$, plus de la moitié des élèves ont une note supérieure à $11,25/20$, mais les $4$ notes basses de $[0 ; 5[$ tirent légèrement la moyenne vers le bas.'
+              ],
+              conclusion: '$60\\%$ des élèves ont obtenu la moyenne ($\\ge 10/20$) et la classe présente un niveau global satisfaisant.'
+            }
           }
         ]
       }
@@ -1800,7 +1867,7 @@ export const LESSONS_3EME_MATHS_PART1 = [
       { id: 'ex2', title: 'Exercice 2 : Classe médiane et interpolation linéaire', statement: 'Pour la série de l’exercice 1 ($N = 40$), déterminer la classe médiane puis calculer la médiane $M_e$.', solution: '$\\frac{N}{2} = 20$. Comme $16 < 20 \\le 32$, la classe médiane est $[10 ; 15[$.\\nInterpolation : $M_e = 10 + \\frac{20 - 16}{16} \\times 5 = 10 + 1,25 = 11,25$.' },
       { id: 'ex3', title: 'Exercice 3 : Série discrète (médiane, moyenne, étendue)', statement: 'Voici les notes de $8$ élèves en SVT : $14 ; 8 ; 12 ; 16 ; 10 ; 12 ; 9 ; 15$. Calculer la moyenne, la médiane et l’étendue.', solution: '1) On ordonne : $8 ; 9 ; 10 ; 12 ; 12 ; 14 ; 15 ; 16$.\n2) Moyenne : $\\bar{x} = \\frac{96}{8} = 12$.\n3) $N = 8$ (pair) : moyenne des $4^\\text{e}$ et $5^\\text{e}$ valeurs $\\implies M_e = \\frac{12 + 12}{2} = 12$.\n4) Étendue : $16 - 8 = 8$.' },
       { id: 'ex4', title: 'Exercice 4 : Diagramme circulaire (angles)', statement: 'Sur $50$ élèves interrogés sur leur sport préféré : $25$ football, $15$ basket, $10$ lutte sénégalaise. Calculer les fréquences en $\\%$ et les angles du diagramme circulaire.', solution: '- Football : $\\frac{25}{50} = 50\\% \\implies 180^\\circ$.\n- Basket : $\\frac{15}{50} = 30\\% \\implies 108^\\circ$.\n- Lutte : $\\frac{10}{50} = 20\\% \\implies 72^\\circ$.\\nVérification : $180^\\circ + 108^\\circ + 72^\\circ = 360^\\circ$.' },
-      { id: 'ex5', title: 'Exercice 5 : Retrouver une note manquante', statement: 'Fatou a obtenu $11$, $14$ et $13$ à ses trois premiers devoirs de maths. Quelle note $x$ doit-elle obtenir au 4e devoir pour avoir exactement $13$ de moyenne ?', solution: '$\\frac{11 + 14 + 13 + x}{4} = 13 \\implies 38 + x = 52 \\implies x = 14$. Elle doit obtenir $14/20$.' },
+      { id: 'ex5', title: 'Exercice 5 : Retrouver une note manquante', statement: 'Fatou a obtenu $11$, $14$ et $13$ à ses trois premiers devoirs de maths. Quelle note $x$ doit-elle obtenir au 4e devoir pour avoir exactement $13$ de moyenne ?', solution: '1) Pour obtenir $13$ de moyenne sur $4$ devoirs, la somme totale des $4$ notes doit valoir $4 \\times 13 = 52$.\\n2) La somme des $3$ premières notes vaut $11 + 14 + 13 = 38$.\\n3) On résout l’équation : $\\frac{38 + x}{4} = 13 \\implies 38 + x = 52 \\implies x = 52 - 38 = 14$.\\nConclusion : Fatou doit obtenir exactement $14/20$ au 4e devoir (vérification : $\\frac{11+14+13+14}{4} = \\frac{52}{4} = 13$).' },
       { id: 'ex6', title: 'Exercice 6 : Sujet complet type BFEM — Âges d’un club sportif à Ziguinchor', statement: 'Les âges des $50$ membres d’un club sportif à Ziguinchor sont répartis ainsi : $[12;16[$ ($10$), $[16;20[$ ($20$), $[20;24[$ ($15$), $[24;28[$ ($5$).\n1) Quelle est la population et le caractère étudié ?\n2) Dresser la ligne des ECC et trouver le pourcentage de membres ayant moins de $20$ ans.\n3) Calculer l’âge moyen $\\bar{x}$ et la médiane $M_e$.', solution: '1) Population : les $50$ membres du club. Caractère : l’âge (quantitatif continu).\n2) ECC : $10 ; 30 ; 45 ; 50$. Membres de moins de $20$ ans : $30$, soit $\\frac{30}{50} = 60\\%$.\n3) Centres : $14 ; 18 ; 22 ; 26$. Moyenne : $\\bar{x} = \\frac{10(14) + 20(18) + 15(22) + 5(26)}{50} = \\frac{140 + 360 + 330 + 130}{50} = \\frac{960}{50} = 19,2\\text{ ans}$.\\nMédiane : $\\frac{N}{2} = 25 \\in [16 ; 20[$ (car $10 < 25 \\le 30$). $M_e = 16 + \\frac{25 - 10}{20} \\times 4 = 16 + 3 = 19\\text{ ans}$.' }
     ],
     memo: [

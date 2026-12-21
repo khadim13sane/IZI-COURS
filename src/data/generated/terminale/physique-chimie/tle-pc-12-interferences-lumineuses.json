@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel phénomène prouve de façon décisive la nature ONDULATOIRE de la lumière ?",
-      "options": ["La propagation rectiligne", "Les interférences et la diffraction", "L’effet photoélectrique", "La réflexion sur un miroir"],
+      "options": [
+        "La propagation rectiligne",
+        "Les interférences et la diffraction",
+        "L’effet photoélectrique",
+        "La réflexion sur un miroir"
+      ],
       "correctIndex": 1,
       "explanation": "La diffraction et les interférences (franges sombres où lumière + lumière = obscurité !) sont propres aux ondes."
     },
     {
       "question": "Quelle est la condition sur la différence de marche $\\delta$ pour observer une frange BRILLANTE (interférence constructive) ?",
-      "options": ["$\\delta = (k + \\frac{1}{2})\\lambda$", "$\\delta = k\\lambda$ ($k \\in \\mathbb{Z}$)", "$\\delta = \\frac{\\lambda}{4}$", "$\\delta = \\frac{k}{\\lambda}$"],
+      "options": [
+        "$\\delta = (k + \\frac{1}{2})\\lambda$",
+        "$\\delta = k\\lambda$ ($k \\in \\mathbb{Z}$)",
+        "$\\delta = \\frac{\\lambda}{4}$",
+        "$\\delta = \\frac{k}{\\lambda}$"
+      ],
       "correctIndex": 1,
       "explanation": "Deux ondes en phase arrivent avec une différence de marche égale à un nombre ENTIER de longueurs d’onde : $\\delta = k\\lambda$."
     },
     {
       "question": "Quelle est la formule de l’interfrange $i$ pour des fentes d’Young espacées de $a$ et un écran à distance $D$ ?",
-      "options": ["$i = \\frac{a D}{\\lambda}$", "$i = \\frac{\\lambda D}{a}$", "$i = \\frac{\\lambda a}{D}$", "$i = \\frac{D}{\\lambda a}$"],
+      "options": [
+        "$i = \\frac{a D}{\\lambda}$",
+        "$i = \\frac{\\lambda D}{a}$",
+        "$i = \\frac{\\lambda a}{D}$",
+        "$i = \\frac{D}{\\lambda a}$"
+      ],
       "correctIndex": 1,
       "explanation": "$i = \\frac{\\lambda D}{a}$ (en mètres, souvent exprimé en $\\text{mm}$)."
     }
@@ -238,7 +253,10 @@
       "titre": "Immersion dans l’eau ($n = 4/3$, type BAC S2)",
       "enonce": "Dans l’air, un dispositif d’Young donne un interfrange $i = 1,2\\text{ mm}$. On plonge tout le dispositif dans l’eau d’indice $n = \\frac{4}{3}$. Calculer le nouvel interfrange $i'$.",
       "corrige_etapes": [
-        "$i' = \\frac{i}{n} = \\frac{1,2}{4/3} = 1,2 \\times \\frac{3}{4} = 0,90\\text{ mm}$ (les franges se resserrent)."
+        "1) Expression de l’interfrange dans l’air (indice $n_{\\text{air}} \\approx 1$) : $i = \\dfrac{\\lambda D}{a}$, où $\\lambda$ est la longueur d’onde dans le vide/air.",
+        "2) Dans l’eau d’indice $n = \\dfrac{4}{3}$, la fréquence $\\nu$ de la radiation ne change pas, mais la célérité devient $v = \\dfrac{c}{n}$, donc la longueur d’onde diminue : $\\lambda' = \\dfrac{\\lambda}{n}$.",
+        "3) Le nouvel interfrange vaut alors $i' = \\dfrac{\\lambda' D}{a} = \\dfrac{i}{n}$.",
+        "4) Application numérique : $i' = \\dfrac{1{,}2}{4/3} = 1{,}2 \\times \\dfrac{3}{4} = 0{,}90\\text{ mm}$. Conclusion : les franges d’interférence se resserrent dans l’eau."
       ],
       "necessite_schema": false
     }
@@ -246,73 +264,133 @@
   "quiz": [
     {
       "question": "Quelles sont les deux conditions pour que deux sources lumineuses soient cohérentes ?",
-      "options": ["Même intensité et même couleur", "Même fréquence (synchrones) et déphasage constant", "Même position et même puissance", "Lumière blanche et écran noir"],
+      "options": [
+        "Même intensité et même couleur",
+        "Même fréquence (synchrones) et déphasage constant",
+        "Même position et même puissance",
+        "Lumière blanche et écran noir"
+      ],
       "correctIndex": 1,
       "explanation": "Cohérence = même fréquence + déphasage constant dans le temps."
     },
     {
       "question": "Si l’on rapproche les deux fentes $F_1$ et $F_2$ (donc $a$ diminue), l’interfrange $i = \\frac{\\lambda D}{a}$ :",
-      "options": ["Diminue", "Augmente", "Reste constant", "S’annule"],
+      "options": [
+        "Diminue",
+        "Augmente",
+        "Reste constant",
+        "S’annule"
+      ],
       "correctIndex": 1,
       "explanation": "$i$ est inversement proportionnel à $a$ : plus $a$ est petit, plus les franges sont écartées."
     },
     {
       "question": "Dans une expérience d’Young en lumière monochromatique, la frange centrale ($x = 0$) est :",
-      "options": ["Sombre", "Brillante ($\\delta = 0$)", "Irisée", "Absente"],
+      "options": [
+        "Sombre",
+        "Brillante ($\\delta = 0$)",
+        "Irisée",
+        "Absente"
+      ],
       "correctIndex": 1,
       "explanation": "En $x = 0$, $d_1 = d_2 \\implies \\delta = 0 = 0 \\cdot \\lambda$ : interférence constructive."
     },
     {
       "question": "Quelle est la couleur de la frange centrale en lumière BLANCHE ?",
-      "options": ["Noire", "Rouge", "Blanche", "Violette"],
+      "options": [
+        "Noire",
+        "Rouge",
+        "Blanche",
+        "Violette"
+      ],
       "correctIndex": 2,
       "explanation": "En $x = 0$, toutes les longueurs d’onde du visible interfèrent constructivement simultanément : le centre est blanc."
     },
     {
       "question": "Entre la 1re et la 6e frange brillante, combien y a-t-il d’interfranges ?",
-      "options": ["$6$", "$5$", "$7$", "$3$"],
+      "options": [
+        "$6$",
+        "$5$",
+        "$7$",
+        "$3$"
+      ],
       "correctIndex": 1,
       "explanation": "$6 - 1 = 5$ interfranges."
     },
     {
       "question": "Quelle est la condition d’interférence DESTRUCTIVE (frange sombre) sur $\\delta$ ?",
-      "options": ["$\\delta = k\\lambda$", "$\\delta = (k + \\frac{1}{2})\\lambda$", "$\\delta = 2k\\lambda$", "$\\delta = 0$"],
+      "options": [
+        "$\\delta = k\\lambda$",
+        "$\\delta = (k + \\frac{1}{2})\\lambda$",
+        "$\\delta = 2k\\lambda$",
+        "$\\delta = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Opposition de phase $\\iff \\delta = (k + \\frac{1}{2})\\lambda$ ($k \\in \\mathbb{Z}$)."
     },
     {
       "question": "En remplaçant une lumière rouge ($650\\text{ nm}$) par une lumière bleue ($450\\text{ nm}$), l’interfrange $i$ :",
-      "options": ["Augmente", "Diminue", "Reste inchangé", "Double"],
+      "options": [
+        "Augmente",
+        "Diminue",
+        "Reste inchangé",
+        "Double"
+      ],
       "correctIndex": 1,
       "explanation": "$i = \\frac{\\lambda D}{a}$ est proportionnel à $\\lambda$ : comme $\\lambda_{\\text{bleu}} < \\lambda_{\\text{rouge}}$, $i$ diminue."
     },
     {
       "question": "Si on plonge tout le dispositif d’Young dans un liquide d’indice $n > 1$, l’interfrange devient :",
-      "options": ["$n \\cdot i$", "$\\frac{i}{n}$", "$i$", "$n^2 i$"],
+      "options": [
+        "$n \\cdot i$",
+        "$\\frac{i}{n}$",
+        "$i$",
+        "$n^2 i$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lambda' = \\frac{\\lambda_0}{n} \\implies i' = \\frac{i}{n}$."
     },
     {
       "question": "Si on place une lame mince d’indice $n$ devant $F_1$, vers quel côté se déplace la frange centrale ?",
-      "options": ["Vers $F_2$", "Vers $F_1$ (côté de la lame)", "Elle ne bouge pas", "Elle disparaît"],
+      "options": [
+        "Vers $F_2$",
+        "Vers $F_1$ (côté de la lame)",
+        "Elle ne bouge pas",
+        "Elle disparaît"
+      ],
       "correctIndex": 1,
       "explanation": "La lame retarde le rayon 1 ; pour compenser ($\\delta = 0$), il faut raccourcir $F_1 M$, donc aller du côté de $F_1$."
     },
     {
       "question": "Que représentent les raies noires (cannelures) d’un spectre cannelé en un point $M$ ?",
-      "options": ["Les radiations absorbées par l’air", "Les longueurs d’onde en interférence destructive en $M$", "Les radiations en interférence constructive", "Des défauts du prisme"],
+      "options": [
+        "Les radiations absorbées par l’air",
+        "Les longueurs d’onde en interférence destructive en $M$",
+        "Les radiations en interférence constructive",
+        "Des défauts du prisme"
+      ],
       "correctIndex": 1,
       "explanation": "Chaque cannelure noire correspond à $\\delta = (k + 0,5)\\lambda$ (extinction)."
     },
     {
       "question": "Quelle est la relation entre le déphasage $\\Delta\\varphi$ et la différence de marche $\\delta$ ?",
-      "options": ["$\\Delta\\varphi = \\frac{\\lambda}{2\\pi}\\delta$", "$\\Delta\\varphi = \\frac{2\\pi\\delta}{\\lambda}$", "$\\Delta\\varphi = 2\\pi\\lambda\\delta$", "$\\Delta\\varphi = \\frac{\\delta}{\\lambda}$"],
+      "options": [
+        "$\\Delta\\varphi = \\frac{\\lambda}{2\\pi}\\delta$",
+        "$\\Delta\\varphi = \\frac{2\\pi\\delta}{\\lambda}$",
+        "$\\Delta\\varphi = 2\\pi\\lambda\\delta$",
+        "$\\Delta\\varphi = \\frac{\\delta}{\\lambda}$"
+      ],
       "correctIndex": 1,
       "explanation": "Une longueur d’onde $\\lambda$ correspond à $2\\pi\\text{ rad}$, donc $\\Delta\\varphi = \\frac{2\\pi\\delta}{\\lambda}$."
     },
     {
       "question": "Quelle est la distance entre une frange brillante et la frange SOMBRE immédiatement voisine ?",
-      "options": ["$i$", "$\\frac{i}{2}$", "$2i$", "$\\frac{i}{4}$"],
+      "options": [
+        "$i$",
+        "$\\frac{i}{2}$",
+        "$2i$",
+        "$\\frac{i}{4}$"
+      ],
       "correctIndex": 1,
       "explanation": "Les franges sombres sont exactement à mi-distance entre deux franges brillantes consécutives : $\\frac{i}{2}$."
     }
@@ -326,20 +404,64 @@
     "Milieu d’indice $n$ : $i' = \\frac{i}{n}$. Lame $(n, e)$ devant $F_1$ : décalage $\\Delta x = \\frac{(n - 1)e D}{a}$ côté $F_1$ ($i$ inchangé)."
   ],
   "lexique": [
-    { "terme": "Sources cohérentes", "definition": "Sources émettant des ondes de même fréquence avec un déphasage constant dans le temps." },
-    { "terme": "Différence de marche $\\delta$", "definition": "Différence $\\delta = d_2 - d_1 = \\frac{ax}{D}$ des chemins optiques parcourus par les deux ondes jusqu’en $M$." },
-    { "terme": "Interfrange $i$", "definition": "Distance $i = \\frac{\\lambda D}{a}$ séparant les milieux de deux franges consécutives de même nature." },
-    { "terme": "Ordre d’interférence $p$", "definition": "Rapport $p = \\frac{\\delta}{\\lambda} = \\frac{x}{i}$ (entier sur une frange brillante, demi-entier sur une sombre)." },
-    { "terme": "Spectre cannelé", "definition": "Spectre continu privé de certaines radiations (cannelures noires) en interférence destructive en $M$." },
-    { "terme": "Blanc d’ordre supérieur", "definition": "Teinte blanchâtre obtenue loin du centre par recouvrement des franges de toutes les couleurs." }
+    {
+      "terme": "Sources cohérentes",
+      "definition": "Sources émettant des ondes de même fréquence avec un déphasage constant dans le temps."
+    },
+    {
+      "terme": "Différence de marche $\\delta$",
+      "definition": "Différence $\\delta = d_2 - d_1 = \\frac{ax}{D}$ des chemins optiques parcourus par les deux ondes jusqu’en $M$."
+    },
+    {
+      "terme": "Interfrange $i$",
+      "definition": "Distance $i = \\frac{\\lambda D}{a}$ séparant les milieux de deux franges consécutives de même nature."
+    },
+    {
+      "terme": "Ordre d’interférence $p$",
+      "definition": "Rapport $p = \\frac{\\delta}{\\lambda} = \\frac{x}{i}$ (entier sur une frange brillante, demi-entier sur une sombre)."
+    },
+    {
+      "terme": "Spectre cannelé",
+      "definition": "Spectre continu privé de certaines radiations (cannelures noires) en interférence destructive en $M$."
+    },
+    {
+      "terme": "Blanc d’ordre supérieur",
+      "definition": "Teinte blanchâtre obtenue loin du centre par recouvrement des franges de toutes les couleurs."
+    }
   ],
   "flashcards": [
-    { "tag": "Formule clé", "front": "Quelles sont les formules de $\\delta$ et de l’interfrange $i$ ?", "back": "$\\delta = \\frac{ax}{D}$ et $i = \\frac{\\lambda D}{a}$." },
-    { "tag": "Conditions", "front": "Quand observe-t-on une frange brillante ou sombre en $M$ ?", "back": "Brillante : $\\delta = k\\lambda$ ($x = ki$) ; Sombre : $\\delta = (k + \\frac{1}{2})\\lambda$ ($x = (k + \\frac{1}{2})i$)." },
-    { "tag": "Piège mesure", "front": "Si la distance entre la 1re et la 9e frange brillante vaut $L$, que vaut $i$ ?", "back": "$i = \\frac{L}{8}$ (il y a $9 - 1 = 8$ interfranges, jamais $9$ !)." },
-    { "tag": "Lame mince", "front": "Quel effet a une lame $(n, e)$ devant $F_1$ sur la figure d’interférences ?", "back": "Elle translate toute la figure de $\\Delta x = \\frac{(n - 1)e D}{a}$ vers $F_1$, sans changer l’interfrange $i$." },
-    { "tag": "Lumière blanche", "front": "Comment trouver les radiations éteintes (cannelures) en un point $M$ ?", "back": "Résoudre $\\lambda = \\frac{\\delta}{k + 0,5} \\in [400\\text{ nm} ; 800\\text{ nm}]$ pour $k \\in \\mathbb{N}$." },
-    { "tag": "Liquide", "front": "Que devient l’interfrange $i$ si on plonge le dispositif dans un liquide d’indice $n$ ?", "back": "$i' = \\frac{i}{n}$ (les franges se resserrent)." }
+    {
+      "tag": "Formule clé",
+      "front": "Quelles sont les formules de $\\delta$ et de l’interfrange $i$ ?",
+      "back": "$\\delta = \\frac{ax}{D}$ et $i = \\frac{\\lambda D}{a}$."
+    },
+    {
+      "tag": "Conditions",
+      "front": "Quand observe-t-on une frange brillante ou sombre en $M$ ?",
+      "back": "Brillante : $\\delta = k\\lambda$ ($x = ki$) ; Sombre : $\\delta = (k + \\frac{1}{2})\\lambda$ ($x = (k + \\frac{1}{2})i$)."
+    },
+    {
+      "tag": "Piège mesure",
+      "front": "Si la distance entre la 1re et la 9e frange brillante vaut $L$, que vaut $i$ ?",
+      "back": "$i = \\frac{L}{8}$ (il y a $9 - 1 = 8$ interfranges, jamais $9$ !)."
+    },
+    {
+      "tag": "Lame mince",
+      "front": "Quel effet a une lame $(n, e)$ devant $F_1$ sur la figure d’interférences ?",
+      "back": "Elle translate toute la figure de $\\Delta x = \\frac{(n - 1)e D}{a}$ vers $F_1$, sans changer l’interfrange $i$."
+    },
+    {
+      "tag": "Lumière blanche",
+      "front": "Comment trouver les radiations éteintes (cannelures) en un point $M$ ?",
+      "back": "Résoudre $\\lambda = \\frac{\\delta}{k + 0,5} \\in [400\\text{ nm} ; 800\\text{ nm}]$ pour $k \\in \\mathbb{N}$."
+    },
+    {
+      "tag": "Liquide",
+      "front": "Que devient l’interfrange $i$ si on plonge le dispositif dans un liquide d’indice $n$ ?",
+      "back": "$i' = \\frac{i}{n}$ (les franges se resserrent)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }

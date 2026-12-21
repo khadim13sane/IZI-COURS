@@ -205,8 +205,9 @@
       "titre": "Calcul du taux de réabsorption hydrique",
       "enonce": "Un adulte filtre $180\\text{ L/jour}$ d’urine primitive et émet $1{,}8\\text{ L/jour}$ d’urine définitive. Calculer le volume d’eau réabsorbé et le pourcentage de réabsorption.",
       "corrige_etapes": [
-        "Volume réabsorbé = $180 - 1{,}8 = 178{,}2\\text{ L/jour}$.",
-        "Pourcentage = $(178{,}2 / 180) \\times 100 = 99{,}0\\,\\%$."
+        "1) Calcul du volume d’eau réabsorbé par les tubules rénaux en $24\\text{ h}$ : $V_{\\text{réabsorbé}} = V_{\\text{filtré}} - V_{\\text{urine définitive}} = 180 - 1{,}8 = 178{,}2\\text{ L/jour}$.",
+        "2) Calcul du pourcentage de réabsorption hydrique : $\\dfrac{V_{\\text{réabsorbé}}}{V_{\\text{filtré}}} \\times 100 = \\dfrac{178{,}2}{180} \\times 100 = 99{,}0\\,\\%$.",
+        "3) Interprétation physiologique : les néphrons réabsorbent $99\\,\\%$ de l’eau filtrée (sous contrôle de l’ADH au niveau du tube collecteur), ce qui maintient constante la volémie et évite la déshydratation."
       ],
       "necessite_schema": false
     },

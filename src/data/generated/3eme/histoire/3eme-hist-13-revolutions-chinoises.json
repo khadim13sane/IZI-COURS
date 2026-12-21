@@ -174,10 +174,10 @@
       "titre": "Identifier les acteurs et les partis",
       "enonce": "Complète chaque définition en indiquant le nom précis du personnage ou de l’organisation : a) Fondateur du Guomindang et auteur des Trois Principes du peuple ; b) Parti nationaliste chinois ; c) Dirigeant nationaliste qui se réfugie à Taïwan en 1949 ; d) Chef du PCC qui s’impose durant la Longue Marche.",
       "corrige_etapes": [
-        "a) Sun Wen (ou Sun Yat-sen).",
-        "b) Le Guomindang (ou Kuomintang).",
-        "c) Tchang Kaï-chek.",
-        "d) Mao Zedong."
+        "a) **Sun Wen (ou Sun Yat-sen)** : médecin et leader révolutionnaire, fondateur du Guomindang et auteur des *Trois Principes du peuple* (nationalisme, démocratie, bien-être du peuple), premier président provisoire de la République de Chine en 1912.",
+        "b) **Le Guomindang (ou Kuomintang)** : parti nationaliste chinois fondé en 1912 pour moderniser et unifier la Chine.",
+        "c) **Tchang Kaï-chek (Jiang Jieshi)** : dirigeant nationaliste qui succède à Sun Wen à la tête du Guomindang, rompt avec les communistes en 1927 et se replie à Taïwan en 1949.",
+        "d) **Mao Zedong** : dirigeant du Parti communiste chinois (PCC), organisateur de la Longue Marche (1934–1935), qui proclame la République populaire de Chine le 1er octobre 1949."
       ],
       "necessite_schema": false
     },

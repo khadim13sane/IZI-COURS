@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le principal gaz à effet de serre d’origine humaine responsable du réchauffement climatique ?",
-      "options": ["Le diazote $\\text{N}_2$", "Le dioxyde de carbone $\\text{CO}_2$", "Le dioxygène $\\text{O}_2$", "L’argon $\\text{Ar}$"],
+      "options": [
+        "Le diazote $\\text{N}_2$",
+        "Le dioxyde de carbone $\\text{CO}_2$",
+        "Le dioxygène $\\text{O}_2$",
+        "L’argon $\\text{Ar}$"
+      ],
       "correctIndex": 1,
       "explanation": "La combustion des énergies fossiles (charbon, pétrole, gaz) libère massivement du $\\text{CO}_2$ qui piège le rayonnement infrarouge."
     },
     {
       "question": "Quels gaz sont principalement responsables des PLUIES ACIDES ($\\text{pH} < 5,6$) ?",
-      "options": ["$\\text{O}_2$ et $\\text{N}_2$", "$\\text{SO}_2$ (dioxyde de soufre) et $\\text{NO}_x$ (oxydes d’azote)", "$\\text{CH}_4$ et $\\text{H}_2$", "Les CFC"],
+      "options": [
+        "$\\text{O}_2$ et $\\text{N}_2$",
+        "$\\text{SO}_2$ (dioxyde de soufre) et $\\text{NO}_x$ (oxydes d’azote)",
+        "$\\text{CH}_4$ et $\\text{H}_2$",
+        "Les CFC"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{SO}_2$ et $\\text{NO}_x$ réagissent avec l’eau atmosphérique pour former les acides sulfurique ($\\text{H}_2\\text{SO}_4$) et nitrique ($\\text{HNO}_3$)."
     },
     {
       "question": "Qu’est-ce que l’EUTROPHISATION d’un lac ou d’un fleuve ?",
-      "options": ["La congélation de l’eau", "La prolifération excessive d’algues (due aux nitrates/phosphates) qui épuise le dioxygène et asphyxie la faune", "La filtration naturelle sur sable", "La désalinisation"],
+      "options": [
+        "La congélation de l’eau",
+        "La prolifération excessive d’algues (due aux nitrates/phosphates) qui épuise le dioxygène et asphyxie la faune",
+        "La filtration naturelle sur sable",
+        "La désalinisation"
+      ],
       "correctIndex": 1,
       "explanation": "L’excès d’engrais ($\\text{NO}_3^-, \\text{PO}_4^{3-}$) fait proliférer les algues ; leur décomposition consomme tout l’$\\text{O}_2$ dissous."
     }
@@ -53,12 +68,37 @@
             "Attention à ne JAMAIS confondre l’effet de serre, le trou de la couche d’ozone et les pluies acides : chaque phénomène a ses propres polluants et conséquences !"
           ],
           "tableau": {
-            "headers": ["Phénomène", "Polluants responsables", "Sources principales", "Conséquences"],
+            "headers": [
+              "Phénomène",
+              "Polluants responsables",
+              "Sources principales",
+              "Conséquences"
+            ],
             "rows": [
-              ["Effet de serre additionnel", "$\\text{CO}_2$, $\\text{CH}_4$ (méthane), $\\text{N}_2\\text{O}$", "Combustibles fossiles, élevage, déforestation", "Réchauffement climatique, montée des océans (érosion côtière à Saint-Louis et Rufisque)"],
-              ["Pluies acides ($\\text{pH} < 5,6$)", "$\\text{SO}_2$, $\\text{NO}_x$", "Centrales thermiques, industries, véhicules", "Acidification des lacs, dépérissement des forêts, corrosion des monuments"],
-              ["Destruction de l’ozone stratosphérique ($\\text{O}_3$)", "CFC (chlorofluorocarbures)", "Anciens réfrigérateurs, climatiseurs, aérosols", "Passage accru des rayons UV nocifs (cancers de la peau, cataractes)"],
-              ["Pollution urbaine / Smog", "Particules fines (PM2.5/PM10), $\\text{CO}$, $\\text{O}_3$ troposphérique", "Vieux véhicules diesel, poussières désertiques (Harmattan), brûlage de déchets", "Maladies respiratoires (asthme) et cardiovasculaires"]
+              [
+                "Effet de serre additionnel",
+                "$\\text{CO}_2$, $\\text{CH}_4$ (méthane), $\\text{N}_2\\text{O}$",
+                "Combustibles fossiles, élevage, déforestation",
+                "Réchauffement climatique, montée des océans (érosion côtière à Saint-Louis et Rufisque)"
+              ],
+              [
+                "Pluies acides ($\\text{pH} < 5,6$)",
+                "$\\text{SO}_2$, $\\text{NO}_x$",
+                "Centrales thermiques, industries, véhicules",
+                "Acidification des lacs, dépérissement des forêts, corrosion des monuments"
+              ],
+              [
+                "Destruction de l’ozone stratosphérique ($\\text{O}_3$)",
+                "CFC (chlorofluorocarbures)",
+                "Anciens réfrigérateurs, climatiseurs, aérosols",
+                "Passage accru des rayons UV nocifs (cancers de la peau, cataractes)"
+              ],
+              [
+                "Pollution urbaine / Smog",
+                "Particules fines (PM2.5/PM10), $\\text{CO}$, $\\text{O}_3$ troposphérique",
+                "Vieux véhicules diesel, poussières désertiques (Harmattan), brûlage de déchets",
+                "Maladies respiratoires (asthme) et cardiovasculaires"
+              ]
             ]
           }
         },
@@ -172,8 +212,9 @@
       "titre": "Équation de formation d’une pluie acide à partir de $\\text{SO}_2$",
       "enonce": "Le dioxyde de soufre $\\text{SO}_2$ s’oxyde dans l’air en trioxyde de soufre $\\text{SO}_3$, qui réagit ensuite avec l’eau de pluie pour donner de l’acide sulfurique $\\text{H}_2\\text{SO}_4$. Écrire les deux équations chimiques équilibrées.",
       "corrige_etapes": [
-        "1) $2\\,\\text{SO}_2 + \\text{O}_2 \\to 2\\,\\text{SO}_3$.",
-        "2) $\\text{SO}_3 + \\text{H}_2\\text{O} \\to \\text{H}_2\\text{SO}_4$."
+        "1) Oxydation du dioxyde de soufre dans l’atmosphère : le dioxyde de soufre $\\mathrm{SO}_2$ (issu de la combustion des carburants soufrés) réagit avec le dioxygène de l’air : $2\\,\\mathrm{SO}_2 + \\mathrm{O}_2 \\longrightarrow 2\\,\\mathrm{SO}_3$ (vérification : $2$ atomes de S et $6$ atomes d’O de chaque côté).",
+        "2) Hydratation du trioxyde de soufre au contact de l’eau de pluie : $\\mathrm{SO}_3 + \\mathrm{H}_2\\mathrm{O} \\longrightarrow \\mathrm{H}_2\\mathrm{SO}_4$ (acide sulfurique).",
+        "3) Conséquence environnementale : l’acide sulfurique est un acide fort qui abaisse le pH des pluies en dessous de $5{,}6$, provoquant l’acidification des sols, des lacs et la corrosion des bâtiments."
       ],
       "necessite_schema": false
     },
@@ -224,73 +265,133 @@
   "quiz": [
     {
       "question": "Quel rôle joue l’effet de serre NATUREL sur Terre ?",
-      "options": ["Il est entièrement néfaste", "Il maintient une température moyenne vivable ($+15\\,^\\circ\\text{C}$ au lieu de $-18\\,^\\circ\\text{C}$)", "Il détruit la couche d’ozone", "Il provoque les pluies acides"],
+      "options": [
+        "Il est entièrement néfaste",
+        "Il maintient une température moyenne vivable ($+15\\,^\\circ\\text{C}$ au lieu de $-18\\,^\\circ\\text{C}$)",
+        "Il détruit la couche d’ozone",
+        "Il provoque les pluies acides"
+      ],
       "correctIndex": 1,
       "explanation": "L’effet de serre naturel est indispensable à la vie ; c’est son RENFORCEMENT par l’homme qui cause le réchauffement."
     },
     {
       "question": "Quelles molécules ont été interdites par le Protocole de Montréal (1987) pour sauver la couche d’ozone ?",
-      "options": ["Le $\\text{CO}_2$", "Les CFC (chlorofluorocarbures)", "Les nitrates", "Le méthane"],
+      "options": [
+        "Le $\\text{CO}_2$",
+        "Les CFC (chlorofluorocarbures)",
+        "Les nitrates",
+        "Le méthane"
+      ],
       "correctIndex": 1,
       "explanation": "Les radicaux chlore issus des CFC détruisent catalytiquement l’ozone stratosphérique $\\text{O}_3$."
     },
     {
       "question": "Quel est le seuil maximal de nitrates $\\text{NO}_3^-$ toléré par l’OMS dans l’eau potable ?",
-      "options": ["$5\\text{ mg}\\cdot\\text{L}^{-1}$", "$50\\text{ mg}\\cdot\\text{L}^{-1}$", "$500\\text{ mg}\\cdot\\text{L}^{-1}$", "$1\\text{ g}\\cdot\\text{L}^{-1}$"],
+      "options": [
+        "$5\\text{ mg}\\cdot\\text{L}^{-1}$",
+        "$50\\text{ mg}\\cdot\\text{L}^{-1}$",
+        "$500\\text{ mg}\\cdot\\text{L}^{-1}$",
+        "$1\\text{ g}\\cdot\\text{L}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "La norme OMS pour l’eau potable est $[\\text{NO}_3^-] \\le 50\\text{ mg}\\cdot\\text{L}^{-1}$."
     },
     {
       "question": "Quelle étape de potabilisation permet d’éliminer les bactéries et virus ?",
-      "options": ["Le dégrillage", "La décantation", "La désinfection (chloration ou ozonation)", "Le dessablage"],
+      "options": [
+        "Le dégrillage",
+        "La décantation",
+        "La désinfection (chloration ou ozonation)",
+        "Le dessablage"
+      ],
       "correctIndex": 2,
       "explanation": "La chloration ou l’ozonation détruit les micro-organismes pathogènes."
     },
     {
       "question": "Quel gaz incolore, inodore et mortel se forme lors d’une combustion INCOMPLÈTE (manque d’$\\text{O}_2$) ?",
-      "options": ["$\\text{CO}_2$", "$\\text{CO}$ (monoxyde de carbone)", "$\\text{N}_2$", "$\\text{O}_3$"],
+      "options": [
+        "$\\text{CO}_2$",
+        "$\\text{CO}$ (monoxyde de carbone)",
+        "$\\text{N}_2$",
+        "$\\text{O}_3$"
+      ],
       "correctIndex": 1,
       "explanation": "Le monoxyde de carbone $\\text{CO}$ se fixe sur l’hémoglobine à la place de l’$\\text{O}_2$ et provoque l’asphyxie."
     },
     {
       "question": "Dans une station d’épuration des eaux usées, qui dégrade la matière organique dissoute lors du traitement biologique ?",
-      "options": ["Le chlore", "Des bactéries aérobies (boues activées)", "Le sable", "Les CFC"],
+      "options": [
+        "Le chlore",
+        "Des bactéries aérobies (boues activées)",
+        "Le sable",
+        "Les CFC"
+      ],
       "correctIndex": 1,
       "explanation": "On injecte de l’air pour que des bactéries aérobies digèrent les matières organiques polluantes."
     },
     {
       "question": "Pourquoi le mercure ($\\text{Hg}$) rejeté par l’orpaillage est-il extrêmement dangereux ?",
-      "options": ["Il s’évapore sans risque", "C’est un métal lourd non biodégradable qui se bioaccumule dans les poissons et le corps humain", "Il rend l’eau douce", "Il détruit l’ozone"],
+      "options": [
+        "Il s’évapore sans risque",
+        "C’est un métal lourd non biodégradable qui se bioaccumule dans les poissons et le corps humain",
+        "Il rend l’eau douce",
+        "Il détruit l’ozone"
+      ],
       "correctIndex": 1,
       "explanation": "Les métaux lourds (Hg, Pb, Cd) sont neurotoxiques et s’accumulent le long de la chaîne alimentaire."
     },
     {
       "question": "Quelle est la principale conséquence directe de l’eutrophisation d’un lac ?",
-      "options": ["L’augmentation du dioxygène dissous", "L’effondrement du dioxygène dissous (asphyxie des poissons)", "La baisse de la température", "La potabilisation naturelle"],
+      "options": [
+        "L’augmentation du dioxygène dissous",
+        "L’effondrement du dioxygène dissous (asphyxie des poissons)",
+        "La baisse de la température",
+        "La potabilisation naturelle"
+      ],
       "correctIndex": 1,
       "explanation": "La décomposition des algues proliférantes consomme tout l’oxygène dissous."
     },
     {
       "question": "Quel est le rôle du charbon actif dans une usine d’eau potable ?",
-      "options": ["Tuer les virus", "Adsorber les pesticides, micropolluants organiques et mauvaises odeurs", "Apporter du calcium", "Augmenter la turbidité"],
+      "options": [
+        "Tuer les virus",
+        "Adsorber les pesticides, micropolluants organiques et mauvaises odeurs",
+        "Apporter du calcium",
+        "Augmenter la turbidité"
+      ],
       "correctIndex": 1,
       "explanation": "Le charbon actif très poreux piège (adsorbe) les molécules organiques indésirables."
     },
     {
       "question": "L’ozone $\\text{O}_3$ présent au niveau du sol dans une grande ville polluée est :",
-      "options": ["Bénéfique pour la respiration", "Un polluant irritant pour les voies respiratoires (« mauvais ozone »)", "Un engrais", "Un métal lourd"],
+      "options": [
+        "Bénéfique pour la respiration",
+        "Un polluant irritant pour les voies respiratoires (« mauvais ozone »)",
+        "Un engrais",
+        "Un métal lourd"
+      ],
       "correctIndex": 1,
       "explanation": "Utile en haute altitude (stratosphère), l’ozone est toxique et irritant au niveau du sol (troposphère)."
     },
     {
       "question": "En dessous de quel $\\text{pH}$ qualifie-t-on une pluie de « pluie acide » ?",
-      "options": ["$7,0$", "$5,6$", "$8,5$", "$2,0$"],
+      "options": [
+        "$7,0$",
+        "$5,6$",
+        "$8,5$",
+        "$2,0$"
+      ],
       "correctIndex": 1,
       "explanation": "Une pluie naturelle dissout du $\\text{CO}_2$ et a $\\text{pH} \\approx 5,6$ ; en dessous, elle est anormalement acide."
     },
     {
       "question": "Quel paramètre mesure la quantité d’oxygène consommée par les bactéries en $5$ jours pour dégrader la matière organique d’une eau usée ?",
-      "options": ["Le $\\text{pH}$", "La $\\text{DBO}_5$", "Le degré chlorométrique", "La densité"],
+      "options": [
+        "Le $\\text{pH}$",
+        "La $\\text{DBO}_5$",
+        "Le degré chlorométrique",
+        "La densité"
+      ],
       "correctIndex": 1,
       "explanation": "La Demande Biochimique en Oxygène sur 5 jours ($\\text{DBO}_5$) mesure la charge organique polluante."
     }
@@ -304,20 +405,64 @@
     "Normes OMS eau potable : $6,5 \\le \\text{pH} \\le 8,5$, $[\\text{NO}_3^-] < 50\\text{ mg}\\cdot\\text{L}^{-1}$, absence de germes pathogènes."
   ],
   "lexique": [
-    { "terme": "Effet de serre additionnel", "definition": "Réchauffement climatique dû à l’accumulation de gaz ($\\text{CO}_2, \\text{CH}_4$) piégeant les infrarouges." },
-    { "terme": "Pluies acides", "definition": "Précipitations de $\\text{pH} < 5,6$ dues à la dissolution de $\\text{SO}_2$ et $\\text{NO}_x$." },
-    { "terme": "Eutrophisation", "definition": "Asphyxie d’un milieu aquatique provoquée par la prolifération d’algues nourries par nitrates et phosphates." },
-    { "terme": "Bioaccumulation", "definition": "Concentration progressive de polluants non biodégradables (métaux lourds) le long de la chaîne alimentaire." },
-    { "terme": "Coagulation-floculation", "definition": "Étape de potabilisation agglomérant les particules en suspension en flocons décantables." },
-    { "terme": "DBO5", "definition": "Demande Biochimique en Oxygène sur $5$ jours, indicateur de la pollution organique d’une eau." }
+    {
+      "terme": "Effet de serre additionnel",
+      "definition": "Réchauffement climatique dû à l’accumulation de gaz ($\\text{CO}_2, \\text{CH}_4$) piégeant les infrarouges."
+    },
+    {
+      "terme": "Pluies acides",
+      "definition": "Précipitations de $\\text{pH} < 5,6$ dues à la dissolution de $\\text{SO}_2$ et $\\text{NO}_x$."
+    },
+    {
+      "terme": "Eutrophisation",
+      "definition": "Asphyxie d’un milieu aquatique provoquée par la prolifération d’algues nourries par nitrates et phosphates."
+    },
+    {
+      "terme": "Bioaccumulation",
+      "definition": "Concentration progressive de polluants non biodégradables (métaux lourds) le long de la chaîne alimentaire."
+    },
+    {
+      "terme": "Coagulation-floculation",
+      "definition": "Étape de potabilisation agglomérant les particules en suspension en flocons décantables."
+    },
+    {
+      "terme": "DBO5",
+      "definition": "Demande Biochimique en Oxygène sur $5$ jours, indicateur de la pollution organique d’une eau."
+    }
   ],
   "flashcards": [
-    { "tag": "Polluants air", "front": "Quels gaz causent respectivement : (1) effet de serre ; (2) pluies acides ; (3) trou d’ozone ?", "back": "(1) $\\text{CO}_2, \\text{CH}_4$ ; (2) $\\text{SO}_2, \\text{NO}_x$ ; (3) CFC." },
-    { "tag": "Ozone", "front": "Pourquoi parle-t-on de « bon » et de « mauvais » ozone ?", "back": "Stratosphère : protège contre les UV (bon) ; Troposphère au sol : gaz polluant irritant (mauvais)." },
-    { "tag": "Eutrophisation", "front": "Quelles espèces chimiques déclenchent l’eutrophisation des eaux ?", "back": "Les nitrates ($\\text{NO}_3^-$) et les phosphates ($\\text{PO}_4^{3-}$) issus des engrais et lessives." },
-    { "tag": "Potabilisation", "front": "Quelles sont les $5$ étapes de production d’eau potable ?", "back": "Dégrillage $\\to$ Coagulation-floculation $\\to$ Décantation $\\to$ Filtration $\\to$ Désinfection." },
-    { "tag": "Norme OMS", "front": "Quelle est la concentration maximale autorisée en nitrates dans l’eau potable ?", "back": "$50\\text{ mg}\\cdot\\text{L}^{-1}$." },
-    { "tag": "Combustion", "front": "Quel gaz mortel inodore se forme lors d’une combustion incomplète ?", "back": "Le monoxyde de carbone $\\text{CO}$." }
+    {
+      "tag": "Polluants air",
+      "front": "Quels gaz causent respectivement : (1) effet de serre ; (2) pluies acides ; (3) trou d’ozone ?",
+      "back": "(1) $\\text{CO}_2, \\text{CH}_4$ ; (2) $\\text{SO}_2, \\text{NO}_x$ ; (3) CFC."
+    },
+    {
+      "tag": "Ozone",
+      "front": "Pourquoi parle-t-on de « bon » et de « mauvais » ozone ?",
+      "back": "Stratosphère : protège contre les UV (bon) ; Troposphère au sol : gaz polluant irritant (mauvais)."
+    },
+    {
+      "tag": "Eutrophisation",
+      "front": "Quelles espèces chimiques déclenchent l’eutrophisation des eaux ?",
+      "back": "Les nitrates ($\\text{NO}_3^-$) et les phosphates ($\\text{PO}_4^{3-}$) issus des engrais et lessives."
+    },
+    {
+      "tag": "Potabilisation",
+      "front": "Quelles sont les $5$ étapes de production d’eau potable ?",
+      "back": "Dégrillage $\\to$ Coagulation-floculation $\\to$ Décantation $\\to$ Filtration $\\to$ Désinfection."
+    },
+    {
+      "tag": "Norme OMS",
+      "front": "Quelle est la concentration maximale autorisée en nitrates dans l’eau potable ?",
+      "back": "$50\\text{ mg}\\cdot\\text{L}^{-1}$."
+    },
+    {
+      "tag": "Combustion",
+      "front": "Quel gaz mortel inodore se forme lors d’une combustion incomplète ?",
+      "back": "Le monoxyde de carbone $\\text{CO}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }

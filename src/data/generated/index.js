@@ -23652,10 +23652,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Identifier les acteurs et les partis",
         "enonce": "Complète chaque définition en indiquant le nom précis du personnage ou de l’organisation : a) Fondateur du Guomindang et auteur des Trois Principes du peuple ; b) Parti nationaliste chinois ; c) Dirigeant nationaliste qui se réfugie à Taïwan en 1949 ; d) Chef du PCC qui s’impose durant la Longue Marche.",
         "corrige_etapes": [
-          "a) Sun Wen (ou Sun Yat-sen).",
-          "b) Le Guomindang (ou Kuomintang).",
-          "c) Tchang Kaï-chek.",
-          "d) Mao Zedong."
+          "a) **Sun Wen (ou Sun Yat-sen)** : médecin et leader révolutionnaire, fondateur du Guomindang et auteur des *Trois Principes du peuple* (nationalisme, démocratie, bien-être du peuple), premier président provisoire de la République de Chine en 1912.",
+          "b) **Le Guomindang (ou Kuomintang)** : parti nationaliste chinois fondé en 1912 pour moderniser et unifier la Chine.",
+          "c) **Tchang Kaï-chek (Jiang Jieshi)** : dirigeant nationaliste qui succède à Sun Wen à la tête du Guomindang, rompt avec les communistes en 1927 et se replie à Taïwan en 1949.",
+          "d) **Mao Zedong** : dirigeant du Parti communiste chinois (PCC), organisateur de la Longue Marche (1934–1935), qui proclame la République populaire de Chine le 1er octobre 1949."
         ],
         "necessite_schema": false
       },
@@ -100976,7 +100976,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Déviation angulaire dans une zone magnétique de largeur $\\ell$",
         "enonce": "Un faisceau d’ions de rayon de courbure $R = 20\\text{ cm}$ traverse une zone magnétique de largeur $\\ell = 10\\text{ cm}$. Calculer l’angle de déviation $\\alpha$ à la sortie.",
         "corrige_etapes": [
-          "$\\sin\\alpha = \\frac{\\ell}{R} = \\frac{10}{20} = 0,5 \\implies \\alpha = 30^\\circ$."
+          "1) Dans la zone magnétique uniforme de largeur $\\ell$, la trajectoire circulaire de rayon $R$ est tangente à la direction d’entrée : le triangle rectangle formé par le centre de courbure, le point d’entrée et le projeté du point de sortie donne $\\sin\\alpha = \\dfrac{\\ell}{R}$.",
+          "2) Application numérique (en conservant la même unité en cm) : $\\sin\\alpha = \\dfrac{10}{20} = 0{,}5$.",
+          "3) On en déduit l’angle de déviation à la sortie : $\\alpha = \\arcsin(0{,}5) = 30^\\circ$ (soit $\\dfrac{\\pi}{6}\\text{ rad}$)."
         ],
         "necessite_schema": false
       },
@@ -103836,7 +103838,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Immersion dans l’eau ($n = 4/3$, type BAC S2)",
         "enonce": "Dans l’air, un dispositif d’Young donne un interfrange $i = 1,2\\text{ mm}$. On plonge tout le dispositif dans l’eau d’indice $n = \\frac{4}{3}$. Calculer le nouvel interfrange $i'$.",
         "corrige_etapes": [
-          "$i' = \\frac{i}{n} = \\frac{1,2}{4/3} = 1,2 \\times \\frac{3}{4} = 0,90\\text{ mm}$ (les franges se resserrent)."
+          "1) Expression de l’interfrange dans l’air (indice $n_{\\text{air}} \\approx 1$) : $i = \\dfrac{\\lambda D}{a}$, où $\\lambda$ est la longueur d’onde dans le vide/air.",
+          "2) Dans l’eau d’indice $n = \\dfrac{4}{3}$, la fréquence $\\nu$ de la radiation ne change pas, mais la célérité devient $v = \\dfrac{c}{n}$, donc la longueur d’onde diminue : $\\lambda' = \\dfrac{\\lambda}{n}$.",
+          "3) Le nouvel interfrange vaut alors $i' = \\dfrac{\\lambda' D}{a} = \\dfrac{i}{n}$.",
+          "4) Application numérique : $i' = \\dfrac{1{,}2}{4/3} = 1{,}2 \\times \\dfrac{3}{4} = 0{,}90\\text{ mm}$. Conclusion : les franges d’interférence se resserrent dans l’eau."
         ],
         "necessite_schema": false
       }
@@ -107658,7 +107663,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Électroneutralité d’une solution d’acide sulfurique",
         "enonce": "Écrire l’équation d’électroneutralité d’une solution contenant les ions $\\text{H}_3\\text{O}^+, \\text{OH}^-, \\text{Na}^+, \\text{Ca}^{2+}, \\text{Cl}^-, \\text{SO}_4^{2-}$.",
         "corrige_etapes": [
-          "$[\\text{H}_3\\text{O}^+] + [\\text{Na}^+] + 2[\\text{Ca}^{2+}] = [\\text{OH}^-] + [\\text{Cl}^-] + 2[\\text{SO}_4^{2-}]$."
+          "1) Une solution ionique est globalement électriquement neutre : la somme des concentrations des cations (pondérées par la valeur absolue de leur charge) est égale à la somme des concentrations des anions (pondérées par la valeur absolue de leur charge).",
+          "2) Inventaire des cations : $\\mathrm{H}_3\\mathrm{O}^+$ (charge $+1$), $\\mathrm{Na}^+$ (charge $+1$) et $\\mathrm{Ca}^{2+}$ (charge $+2$, donc coefficient $2$).",
+          "3) Inventaire des anions : $\\mathrm{OH}^-$ (charge $-1$), $\\mathrm{Cl}^-$ (charge $-1$) et $\\mathrm{SO}_4^{2-}$ (charge $-2$, donc coefficient $2$).",
+          "4) Équation d’électroneutralité : $[\\mathrm{H}_3\\mathrm{O}^+] + [\\mathrm{Na}^+] + 2[\\mathrm{Ca}^{2+}] = [\\mathrm{OH}^-] + [\\mathrm{Cl}^-] + 2[\\mathrm{SO}_4^{2-}]$. (Ne jamais oublier le facteur $2$ devant les ions divalents $\\mathrm{Ca}^{2+}$ et $\\mathrm{SO}_4^{2-}$.)"
         ],
         "necessite_schema": false
       },
@@ -110938,7 +110946,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Concentration d’une eau de Javel à $12^\\circ\\text{chl}$",
         "enonce": "Un flacon d’eau de Javel commerciale indique $12^\\circ\\text{chl}$. Calculer sa concentration molaire en ions hypochlorite $\\text{ClO}^-$ ($V_m = 22,4\\text{ L}\\cdot\\text{mol}^{-1}$).",
         "corrige_etapes": [
-          "$[\\text{ClO}^-] = \\frac{12}{22,4} \\approx 0,536\\text{ mol}\\cdot\\text{L}^{-1}$."
+          "1) Définition du degré chlorométrique ($^\\circ\\text{chl}$) : $1\\ ^\\circ\\text{chl}$ correspond au dégagement de $1\\text{ L}$ de dichlore $\\mathrm{Cl}_2$ (mesuré dans les CNTP, où $V_m = 22{,}4\\text{ L}\\cdot\\text{mol}^{-1}$) par litre d’eau de Javel selon $\\mathrm{ClO}^- + \\mathrm{Cl}^- + 2\\,\\mathrm{H}_3\\mathrm{O}^+ \\longrightarrow \\mathrm{Cl}_2 + 3\\,\\mathrm{H}_2\\mathrm{O}$.",
+          "2) Relation entre concentration molaire et degré chlorométrique : $1\\text{ mol}$ de $\\mathrm{ClO}^-$ libère $1\\text{ mol}$ de $\\mathrm{Cl}_2$, donc $[\\mathrm{ClO}^-] = \\dfrac{\\text{degré chlorométrique}}{V_m}$.",
+          "3) Application numérique : $[\\mathrm{ClO}^-] = \\dfrac{12}{22{,}4} \\approx 0{,}536\\text{ mol}\\cdot\\text{L}^{-1}$ (soit environ $0{,}54\\text{ mol}\\cdot\\text{L}^{-1}$)."
         ],
         "necessite_schema": false
       },
@@ -111417,8 +111427,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Équation de formation d’une pluie acide à partir de $\\text{SO}_2$",
         "enonce": "Le dioxyde de soufre $\\text{SO}_2$ s’oxyde dans l’air en trioxyde de soufre $\\text{SO}_3$, qui réagit ensuite avec l’eau de pluie pour donner de l’acide sulfurique $\\text{H}_2\\text{SO}_4$. Écrire les deux équations chimiques équilibrées.",
         "corrige_etapes": [
-          "1) $2\\,\\text{SO}_2 + \\text{O}_2 \\to 2\\,\\text{SO}_3$.",
-          "2) $\\text{SO}_3 + \\text{H}_2\\text{O} \\to \\text{H}_2\\text{SO}_4$."
+          "1) Oxydation du dioxyde de soufre dans l’atmosphère : le dioxyde de soufre $\\mathrm{SO}_2$ (issu de la combustion des carburants soufrés) réagit avec le dioxygène de l’air : $2\\,\\mathrm{SO}_2 + \\mathrm{O}_2 \\longrightarrow 2\\,\\mathrm{SO}_3$ (vérification : $2$ atomes de S et $6$ atomes d’O de chaque côté).",
+          "2) Hydratation du trioxyde de soufre au contact de l’eau de pluie : $\\mathrm{SO}_3 + \\mathrm{H}_2\\mathrm{O} \\longrightarrow \\mathrm{H}_2\\mathrm{SO}_4$ (acide sulfurique).",
+          "3) Conséquence environnementale : l’acide sulfurique est un acide fort qui abaisse le pH des pluies en dessous de $5{,}6$, provoquant l’acidification des sols, des lacs et la corrosion des bâtiments."
         ],
         "necessite_schema": false
       },
@@ -126397,8 +126408,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Calcul du taux de réabsorption hydrique",
         "enonce": "Un adulte filtre $180\\text{ L/jour}$ d’urine primitive et émet $1{,}8\\text{ L/jour}$ d’urine définitive. Calculer le volume d’eau réabsorbé et le pourcentage de réabsorption.",
         "corrige_etapes": [
-          "Volume réabsorbé = $180 - 1{,}8 = 178{,}2\\text{ L/jour}$.",
-          "Pourcentage = $(178{,}2 / 180) \\times 100 = 99{,}0\\,\\%$."
+          "1) Calcul du volume d’eau réabsorbé par les tubules rénaux en $24\\text{ h}$ : $V_{\\text{réabsorbé}} = V_{\\text{filtré}} - V_{\\text{urine définitive}} = 180 - 1{,}8 = 178{,}2\\text{ L/jour}$.",
+          "2) Calcul du pourcentage de réabsorption hydrique : $\\dfrac{V_{\\text{réabsorbé}}}{V_{\\text{filtré}}} \\times 100 = \\dfrac{178{,}2}{180} \\times 100 = 99{,}0\\,\\%$.",
+          "3) Interprétation physiologique : les néphrons réabsorbent $99\\,\\%$ de l’eau filtrée (sous contrôle de l’ADH au niveau du tube collecteur), ce qui maintient constante la volémie et évite la déshydratation."
         ],
         "necessite_schema": false
       },
