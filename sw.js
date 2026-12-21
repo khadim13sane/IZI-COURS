@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v190';
+const CACHE_NAME = 'daraji-cache-v191';
 const ASSETS = [
   './',
   './index.html',

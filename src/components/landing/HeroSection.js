@@ -10,8 +10,18 @@ const CLASS_PILLS = [
   { id: 'terminale', label: 'Tle (BAC)' }
 ];
 
-/** Conservé pour compatibilité avec app.js (plus aucun minuteur dans la Hero). */
-export function clearLandingHeroTimer() {}
+const HERO_PHRASES = ['Dans ta poche.', 'Même hors ligne.', 'À ton rythme.', 'Pour ton examen.'];
+const HERO_PAUSE_MS = 2600;
+const HERO_FADE_MS = 340;
+
+let heroRotateTimer = null;
+
+export function clearLandingHeroTimer() {
+  if (heroRotateTimer) {
+    clearTimeout(heroRotateTimer);
+    heroRotateTimer = null;
+  }
+}
 
 export function renderHeroSection(store) {
   const activeClassId = store.getState().profile?.classId || '3eme';
@@ -23,11 +33,11 @@ export function renderHeroSection(store) {
 
         <h1 class="ld-hero-headline">
           <span class="ld-hero-headline-line">Tout ton programme.</span>
-          <span class="ld-hero-headline-line"><span class="ld-hero-headline-mark">Dans ta poche.</span></span>
+          <span class="ld-hero-headline-line"><span class="ld-hero-headline-mark"><span class="ld-hero-rotator" id="ld-hero-rotator">${HERO_PHRASES[0]}</span></span></span>
         </h1>
 
         <p class="ld-hero-lead">
-          Leçons en mode papier, exercices corrigés et annales du BFEM &amp; BAC. Accessibles partout, même sans connexion.
+          Retrouve tes leçons de la 6ème à la Terminale, des exercices corrigés étape par étape et des quiz d’entraînement dans un espace clair, adapté au mobile et enrichi progressivement.
         </p>
 
         <div class="ld-hero-cta-wrap">
@@ -50,4 +60,28 @@ export function renderHeroSection(store) {
   `;
 }
 
-export function bindHeroSection() {}
+export function bindHeroSection(container) {
+  clearLandingHeroTimer();
+
+  const el = container?.querySelector('#ld-hero-rotator');
+  const reducedMotion =
+    typeof window !== 'undefined' &&
+    window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  if (!el || reducedMotion) return;
+
+  let idx = 0;
+  const next = () => {
+    if (!document.body.contains(el)) return;
+    el.classList.add('is-leaving');
+    heroRotateTimer = setTimeout(() => {
+      idx = (idx + 1) % HERO_PHRASES.length;
+      el.textContent = HERO_PHRASES[idx];
+      el.classList.remove('is-leaving');
+      el.classList.add('is-entering');
+      void el.offsetWidth; // reflow : démarre la transition d'entrée
+      el.classList.remove('is-entering');
+      heroRotateTimer = setTimeout(next, HERO_PAUSE_MS);
+    }, HERO_FADE_MS);
+  };
+  heroRotateTimer = setTimeout(next, HERO_PAUSE_MS);
+}
