@@ -32,7 +32,7 @@ export function renderHowItWorksSection() {
         ${renderSectionHeader({
           title: 'Comment ça marche en 3 étapes simples',
           subtitle:
-            'Pas de configuration compliquée : tu ouvres Daraji et tu commences à réviser en moins d’une minute.',
+            'Pas de configuration compliquée : tu ouvres DaradjiSN et tu commences à réviser en moins d’une minute.',
           inverse: true
         })}
         <div class="ld-grid ld-grid--3">

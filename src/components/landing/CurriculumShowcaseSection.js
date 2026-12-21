@@ -55,8 +55,8 @@ export function renderCurriculumShowcaseSection() {
               <p class="ld-showcase-more">et bien plus…</p>
             </div>
 
-            <!-- Colonne droite : mockup smartphone Daraji -->
-            <div class="ld-showcase-right" aria-label="Aperçu mobile Daraji">
+            <!-- Colonne droite : mockup smartphone DaradjiSN -->
+            <div class="ld-showcase-right" aria-label="Aperçu mobile DaradjiSN">
               <div class="ld-phone-frame">
                 <div class="ld-phone-notch" aria-hidden="true"></div>
                 <div class="ld-phone-screen">
@@ -93,7 +93,7 @@ export function renderCurriculumShowcaseSection() {
                   </div>
 
                   <div class="ld-phone-pass-box">
-                    <span class="ld-phone-pass-title">Inclus avec le Pass Daraji</span>
+                    <span class="ld-phone-pass-title">Inclus avec le Pass DaradjiSN</span>
                     <div class="ld-phone-pass-pills">
                       ${passPills.map((p) => `<span class="ld-phone-pass-pill">${escapeHtml(p)}</span>`).join('')}
                     </div>

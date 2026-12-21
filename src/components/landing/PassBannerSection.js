@@ -17,7 +17,7 @@ const EXAM_BADGES = ['BFEM', 'BAC', 'EXAMENS'];
 export function renderPassBannerSection({ ctaHref = '#tarifs', scrollTarget = 'tarifs' } = {}) {
   const scrollAttr = scrollTarget ? ` data-ld-scroll="${scrollTarget}"` : '';
   return `
-    <section class="ld-pass-banner-section" aria-label="Présentation Pass Daraji+">
+    <section class="ld-pass-banner-section" aria-label="Présentation Pass DaradjiSN+">
       <div class="ld-container">
         <div class="ld-pass-folder ld-pass-folder--centered ld-reveal">
           <div class="ld-pass-tab ld-pass-tab--hero">

@@ -88,7 +88,7 @@ export function renderLandingFooter() {
         </nav>
 
         <div class="ld-footer-bottom-bar">
-          <span id="footer-copyright-admin">© 2026 Daraji — Conçu avec fierté au Sénégal (SN)</span>
+          <span id="footer-copyright-admin">© 2026 DaradjiSN — Conçu avec fierté au Sénégal (SN)</span>
           <span>Programme officiel MEN · Lecture hors connexion · Paiements Wave &amp; Orange Money</span>
         </div>
       </div>

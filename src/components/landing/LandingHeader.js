@@ -4,11 +4,10 @@ import { getCurrentUser } from '../../lib/supabase.js';
 import { openAuthModal } from '../authModal.js';
 
 const NAV_LINKS = [
-  { href: '#probleme', label: 'Pourquoi Daraji' },
+  { href: '#probleme', label: 'Pourquoi DaradjiSN' },
   { href: '#fonctionnalites', label: 'Fonctionnalités' },
   { href: '#methode', label: 'Méthode' },
-  { href: '#tarifs', label: 'Tarifs FCFA' },
-  { href: '#temoignages', label: 'Témoignages' }
+  { href: '#tarifs', label: 'Tarifs FCFA' }
 ];
 
 export function renderLandingHeader(store) {
@@ -16,10 +15,11 @@ export function renderLandingHeader(store) {
   const isLoggedIn = Boolean(getCurrentUser());
 
   return `
-    <header class="ld-header" id="ld-header">
+    <header class="ld-header is-over-hero" id="ld-header">
       <div class="ld-container ld-header-inner">
         <a href="#/" class="ld-brand" aria-label="Accueil DaradjiSN">
-          ${renderBrandLogo({ variant: 'horizontal', compact: false, height: 40 })}
+          <span class="ld-brand-logo ld-brand-logo--default">${renderBrandLogo({ variant: 'horizontal', compact: false, height: 40 })}</span>
+          <span class="ld-brand-logo ld-brand-logo--inverse">${renderBrandLogo({ variant: 'horizontal', compact: false, inverse: true, height: 40 })}</span>
         </a>
 
         <nav class="ld-pill-nav" aria-label="Navigation principale">
@@ -29,12 +29,6 @@ export function renderLandingHeader(store) {
         </nav>
 
         <div class="ld-header-actions">
-          ${renderLandingButton({
-            label: 'Aperçu',
-            variant: 'ghost',
-            className: 'ld-desktop-only-btn',
-            attrs: 'data-open-preview'
-          })}
           ${
             !isLoggedIn
               ? renderLandingButton({
@@ -48,7 +42,8 @@ export function renderLandingHeader(store) {
           ${renderLandingButton({
             label: isLoggedIn ? 'Mon espace' : 'Commencer',
             href: `#/classe/${activeClassId}`,
-            variant: 'primary'
+            variant: 'primary',
+            className: 'ld-header-start'
           })}
 
           <button
@@ -141,8 +136,12 @@ export function bindLandingHeader(container) {
     if (window.__ldScrollHandler) {
       window.removeEventListener('scroll', window.__ldScrollHandler);
     }
+    const hero = container.querySelector('#ld-hero');
     const onScroll = () => {
       header.classList.toggle('is-scrolled', window.scrollY > 12);
+      // Header transparent tant qu'on est sur le hero sombre, puis fond clair lisible
+      const heroEnd = hero ? hero.offsetHeight - header.offsetHeight : 0;
+      header.classList.toggle('is-over-hero', window.scrollY < heroEnd);
     };
     window.__ldScrollHandler = onScroll;
     window.addEventListener('scroll', onScroll, { passive: true });

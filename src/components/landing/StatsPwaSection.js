@@ -44,7 +44,7 @@ export function bindStatsPwaSection(container) {
       try {
         const choice = await promptEv.userChoice;
         if (choice?.outcome === 'accepted') {
-          showToast('Daraji est en cours d’installation sur ton écran d’accueil !');
+          showToast('DaradjiSN est en cours d’installation sur ton écran d’accueil !');
         }
       } catch {
         // ignore
@@ -52,6 +52,6 @@ export function bindStatsPwaSection(container) {
       window.__darajiInstallPrompt = null;
       return;
     }
-    showToast('Sur Safari/Chrome mobile : Partager → « Sur l’écran d’accueil » pour installer Daraji (< 5 Mo).');
+    showToast('Sur Safari/Chrome mobile : Partager → « Sur l’écran d’accueil » pour installer DaradjiSN (< 5 Mo).');
   });
 }

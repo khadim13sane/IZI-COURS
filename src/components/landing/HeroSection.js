@@ -1,18 +1,31 @@
-import { renderLandingButton } from './ui.js';
+import { renderLandingIcon } from './ui.js';
+import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../../data/curriculum.js';
 
-const CLASS_PILLS = [
-  { id: '6eme', label: '6e' },
-  { id: '5eme', label: '5e' },
-  { id: '4eme', label: '4e' },
-  { id: '3eme', label: '3e (BFEM)' },
-  { id: 'seconde', label: '2nde' },
-  { id: 'premiere', label: '1ère' },
-  { id: 'terminale', label: 'Tle (BAC)' }
-];
-
-const HERO_PHRASES = ['Dans ta poche.', 'Même hors ligne.', 'À ton rythme.', 'Pour ton examen.'];
-const HERO_PAUSE_MS = 2600;
+const HERO_PHRASES = ['dans ta poche.', 'prêt pour le BFEM.', 'prêt pour le BAC.', 'même hors ligne.'];
+const HERO_PAUSE_MS = 3000;
 const HERO_FADE_MS = 340;
+
+const LEVELS = {
+  college: { label: 'Collège', classIds: ['6eme', '5eme', '4eme', '3eme'] },
+  lycee: { label: 'Lycée', classIds: ['seconde', 'premiere', 'terminale'] }
+};
+
+const CLASS_LABELS = {
+  '6eme': '6e',
+  '5eme': '5e',
+  '4eme': '4e',
+  '3eme': '3e (BFEM)',
+  seconde: '2nde',
+  premiere: '1ère',
+  terminale: 'Tle (BAC)'
+};
+
+const GOALS = [
+  { id: 'cours', label: 'Cours & fiches' },
+  { id: 'exercices', label: 'Exercices corrigés' },
+  { id: 'quiz', label: 'Quiz' },
+  { id: 'annales', label: 'Annales' }
+];
 
 let heroRotateTimer = null;
 
@@ -23,47 +36,138 @@ export function clearLandingHeroTimer() {
   }
 }
 
+function levelOfClass(classId) {
+  return LEVELS.lycee.classIds.includes(classId) ? 'lycee' : 'college';
+}
+
+function classOptionsHtml(levelKey, selectedId) {
+  return LEVELS[levelKey].classIds
+    .map((id) => `<option value="${id}"${id === selectedId ? ' selected' : ''}>${CLASS_LABELS[id] || id}</option>`)
+    .join('');
+}
+
+function subjectOptionsHtml(classId) {
+  const cls = INITIAL_CLASSES.find((c) => c.id === classId);
+  const ids = cls?.subjects || [];
+  const opts = ids
+    .map((sid) => {
+      const subj = INITIAL_SUBJECTS.find((s) => s.id === sid);
+      return subj ? `<option value="${subj.id}">${subj.name}</option>` : '';
+    })
+    .join('');
+  return `<option value="">Toutes les matières</option>${opts}`;
+}
+
+/** Route hash existante de l'app selon classe / matière / objectif. */
+export function buildHeroRoute({ classId, subjectId, goal }) {
+  const cls = encodeURIComponent(classId);
+  if (!subjectId) {
+    if (goal === 'annales') return '#/annales';
+    if (goal === 'quiz') return '#/recherche?cat=quiz';
+    if (goal === 'exercices') return '#/recherche?cat=exercices';
+    return `#/classe/${cls}`;
+  }
+  return `#/classe/${cls}/${encodeURIComponent(subjectId)}/${encodeURIComponent(goal)}`;
+}
+
 export function renderHeroSection(store) {
   const activeClassId = store.getState().profile?.classId || '3eme';
+  const levelKey = levelOfClass(activeClassId);
+  const selectedClass = LEVELS[levelKey].classIds.includes(activeClassId)
+    ? activeClassId
+    : LEVELS[levelKey].classIds[0];
 
   return `
-    <section class="ld-hero ld-hero--centered">
-      <div class="ld-hero-centered">
-        <p class="ld-hero-sign"><span class="ld-hero-sign-dot" aria-hidden="true"></span>Sénégal · 6ème à Terminale</p>
+    <section class="ld-hx" id="ld-hero">
+      <div class="ld-hx-glow ld-hx-glow--coral" aria-hidden="true"></div>
+      <div class="ld-hx-glow ld-hx-glow--gold" aria-hidden="true"></div>
 
-        <h1 class="ld-hero-headline">
-          <span class="ld-hero-headline-line">Tout ton programme.</span>
-          <span class="ld-hero-headline-line"><span class="ld-hero-headline-mark"><span class="ld-hero-rotator" id="ld-hero-rotator">${HERO_PHRASES[0]}</span></span></span>
+      <div class="ld-hx-inner">
+        <h1 class="ld-hx-title">
+          <span class="ld-hx-line1">Tout ton programme</span>
+          <span class="ld-hx-line2"><span class="ld-hx-rotator" id="ld-hero-rotator">${HERO_PHRASES[0]}</span></span>
         </h1>
 
-        <p class="ld-hero-lead">
+        <p class="ld-hx-sub">
           Retrouve tes leçons de la 6ème à la Terminale, des exercices corrigés étape par étape et des quiz d’entraînement dans un espace clair, adapté au mobile et enrichi progressivement.
         </p>
 
-        <div class="ld-hero-cta-wrap">
-          ${renderLandingButton({
-            label: 'Commencer gratuitement',
-            href: `#/classe/${activeClassId}`,
-            variant: 'cta-hero',
-            iconRight: 'arrowRight',
-            attrs: 'id="ld-hero-cta-primary"'
-          })}
+        <div class="ld-hx-toggle" role="tablist" aria-label="Choisir ton cycle">
+          ${Object.entries(LEVELS)
+            .map(
+              ([key, lvl]) => `
+            <button type="button" role="tab" class="ld-hx-toggle-btn${key === levelKey ? ' is-active' : ''}" data-hx-level="${key}" aria-selected="${key === levelKey}">${lvl.label}</button>`
+            )
+            .join('')}
         </div>
 
-        <ul class="ld-hero-classes" aria-label="Accès direct par classe">
-          ${CLASS_PILLS.map(
-            (c) => `<li><a class="ld-hero-class-pill" href="#/classe/${c.id}">${c.label}</a></li>`
-          ).join('')}
-        </ul>
+        <form class="ld-hx-finder" id="ld-hero-finder" aria-label="Trouver mes ressources">
+          <label class="ld-hx-field">
+            <span class="ld-hx-field-label">Classe</span>
+            <select id="ld-hx-class" name="classe" class="ld-hx-select">${classOptionsHtml(levelKey, selectedClass)}</select>
+          </label>
+          <label class="ld-hx-field">
+            <span class="ld-hx-field-label">Matière</span>
+            <select id="ld-hx-subject" name="matiere" class="ld-hx-select">${subjectOptionsHtml(selectedClass)}</select>
+          </label>
+          <label class="ld-hx-field">
+            <span class="ld-hx-field-label">Objectif</span>
+            <select id="ld-hx-goal" name="objectif" class="ld-hx-select">
+              ${GOALS.map((g) => `<option value="${g.id}">${g.label}</option>`).join('')}
+            </select>
+          </label>
+          <button type="submit" class="ld-hx-cta" id="ld-hero-cta-primary">
+            <span>Commencer</span>${renderLandingIcon('arrowRight', 18, 'ld-hx-cta-arrow')}
+          </button>
+        </form>
       </div>
     </section>
+
+    <div class="ld-hx-frieze" aria-hidden="true"></div>
   `;
 }
 
 export function bindHeroSection(container) {
   clearLandingHeroTimer();
 
-  const el = container?.querySelector('#ld-hero-rotator');
+  const classSel = container.querySelector('#ld-hx-class');
+  const subjSel = container.querySelector('#ld-hx-subject');
+  const goalSel = container.querySelector('#ld-hx-goal');
+  const form = container.querySelector('#ld-hero-finder');
+  const toggleBtns = container.querySelectorAll('[data-hx-level]');
+
+  const refreshSubjects = () => {
+    if (subjSel && classSel) subjSel.innerHTML = subjectOptionsHtml(classSel.value);
+  };
+
+  toggleBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.dataset.hxLevel;
+      toggleBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      if (classSel) {
+        classSel.innerHTML = classOptionsHtml(key, LEVELS[key].classIds[LEVELS[key].classIds.length - 1]);
+        refreshSubjects();
+      }
+    });
+  });
+
+  classSel?.addEventListener('change', refreshSubjects);
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    window.location.hash = buildHeroRoute({
+      classId: classSel?.value || '3eme',
+      subjectId: subjSel?.value || '',
+      goal: goalSel?.value || 'cours'
+    });
+  });
+
+  // Rotation de mots (fondu-glissé), désactivée si prefers-reduced-motion
+  const el = container.querySelector('#ld-hero-rotator');
   const reducedMotion =
     typeof window !== 'undefined' &&
     window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;

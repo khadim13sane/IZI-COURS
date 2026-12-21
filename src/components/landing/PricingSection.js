@@ -7,7 +7,7 @@ export function renderPricingSection(store) {
   const plans = [
     {
       title: 'Gratuit',
-      subtitle: 'Pour découvrir Daraji à ton rythme',
+      subtitle: 'Pour découvrir DaradjiSN à ton rythme',
       price: '0 FCFA',
       period: '',
       highlighted: false,
@@ -24,7 +24,7 @@ export function renderPricingSection(store) {
       ctaVariant: 'secondary'
     },
     {
-      title: 'Pass Daraji — Mensuel',
+      title: 'Pass DaradjiSN — Mensuel',
       subtitle: 'Tout le programme débloqué mois par mois',
       price: '2 000 FCFA',
       period: '/ mois',
@@ -45,7 +45,7 @@ export function renderPricingSection(store) {
       ctaVariant: 'primary'
     },
     {
-      title: 'Pass Daraji — Annuel',
+      title: 'Pass DaradjiSN — Annuel',
       subtitle: 'Toute l’année scolaire en une seule fois',
       price: '15 000 FCFA',
       period: '/ an',
@@ -55,7 +55,7 @@ export function renderPricingSection(store) {
       checkTone: 'success',
       features: [
         'Navigation 100 % sans publicité (Zéro pub)',
-        'Tout le Pass Daraji pour toute l’année',
+        'Tout le Pass DaradjiSN pour toute l’année',
         'Accès prioritaire aux examens blancs',
         'Sans renouvellement automatique'
       ],

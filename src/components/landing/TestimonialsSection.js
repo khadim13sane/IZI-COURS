@@ -4,7 +4,7 @@ import { renderTestimonialCard } from './cards.js';
 const TESTIMONIALS = [
   {
     quote:
-      'Avant, je cherchais des exercices de maths sur des groupes WhatsApp sans jamais avoir la correction complète. Avec les TD verrouillés de Daraji, j’ai gagné 3 points de moyenne avant le BFEM.',
+      'Avant, je cherchais des exercices de maths sur des groupes WhatsApp sans jamais avoir la correction complète. Avec les TD verrouillés de DaradjiSN, j’ai gagné 3 points de moyenne avant le BFEM.',
     initials: 'AD',
     avatarTone: 'terracotta',
     name: 'Awa Diop',
@@ -43,7 +43,7 @@ export function renderTestimonialsSection() {
         ${renderSectionHeader({
           title: 'Adopté par les élèves et rassurant pour les parents',
           subtitle:
-            'De Dakar à Saint-Louis en passant par Thiès, des milliers d’élèves révisent chaque soir avec Daraji.'
+            'De Dakar à Saint-Louis en passant par Thiès, des milliers d’élèves révisent chaque soir avec DaradjiSN.'
         })}
         <div class="ld-marquee" aria-label="Témoignages élèves et parents">
           <div class="ld-marquee-track ld-marquee-track--slow">
