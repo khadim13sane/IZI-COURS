@@ -138,10 +138,14 @@ export function bindLandingHeader(container) {
     }
     const hero = container.querySelector('#ld-hero');
     const onScroll = () => {
-      header.classList.toggle('is-scrolled', window.scrollY > 12);
-      // Header transparent tant qu'on est sur le hero sombre, puis fond clair lisible
+      // 1) tout en haut : transparent ; 2) défilement sur le hero : sombre opaque ;
+      // 3) hero dépassé : clair opaque (aucun chevauchement texte / menu)
+      const y = window.scrollY;
       const heroEnd = hero ? hero.offsetHeight - header.offsetHeight : 0;
-      header.classList.toggle('is-over-hero', window.scrollY < heroEnd);
+      const pastHero = y >= heroEnd;
+      header.classList.toggle('is-over-hero', !pastHero);
+      header.classList.toggle('is-scrolled-dark', !pastHero && y > 24);
+      header.classList.toggle('is-scrolled-light', pastHero);
     };
     window.__ldScrollHandler = onScroll;
     window.addEventListener('scroll', onScroll, { passive: true });

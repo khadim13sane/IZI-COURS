@@ -1404,7 +1404,7 @@
   font-family: var(--ld-font-display);
   font-size: 24px;
   font-weight: 900;
-  font-style: italic;
+  font-style: normal;
   color: var(--heading-color, var(--ld-navy));
   letter-spacing: -0.025em;
 }
@@ -2794,7 +2794,10 @@
   cursor: pointer;
   text-overflow: ellipsis;
 }
-.ld-hx-select:focus-visible { outline: 2px solid #E85D3F; outline-offset: 4px; border-radius: 4px; }
+.ld-hx-select:focus,
+.ld-hx-select:focus-visible { outline: none; }
+.ld-hx-field { border-radius: 14px; transition: background-color 160ms ease; }
+.ld-hx-field:has(.ld-hx-select:focus-visible) { background: rgba(232, 93, 63, 0.07); }
 .ld-hx-select option { color: #0B1026; background: #FFFFFF; }
 
 .ld-hx-cta {
@@ -2844,3 +2847,49 @@
 @media (prefers-reduced-motion: reduce) {
   .ld-hx-rotator, .ld-hx-cta, .ld-hx-cta-arrow, .ld-header { transition: none; }
 }
+
+/* ==========================================================================
+   Header : états sombre opaque (sur le hero) et clair opaque (hors hero)
+   ========================================================================== */
+.ld-header { transition: background-color 220ms ease, box-shadow 220ms ease, border-color 220ms ease, backdrop-filter 200ms ease; }
+
+.ld-header.is-over-hero.is-scrolled-dark,
+:root[data-theme="dark"] .ld-header.is-over-hero.is-scrolled-dark {
+  background: rgba(11, 16, 38, 0.94);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.ld-header.is-scrolled-light {
+  background: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+.ld-header.is-scrolled-light .ld-pill-link,
+.ld-header.is-scrolled-light .ld-btn--ghost { color: #0F172A; }
+.ld-header.is-scrolled-light .ld-pill-link:hover { background: rgba(15, 23, 42, 0.06); color: #0F172A; }
+.ld-header.is-scrolled-light .ld-btn--ghost:hover { background: rgba(15, 23, 42, 0.06); }
+.ld-header.is-scrolled-light .ld-header-start {
+  background: transparent;
+  color: #0F172A;
+  border: 1.5px solid #0F172A;
+  box-shadow: none;
+}
+.ld-header.is-scrolled-light .ld-header-start:hover { background: #0F172A; color: #FFFFFF; }
+.ld-header.is-scrolled-light .brand-logo-name { color: #0F172A; }
+
+/* Thème sombre de l'app : la barre claire reste sombre, texte clair */
+:root[data-theme="dark"] .ld-header.is-scrolled-light {
+  background: rgba(11, 16, 38, 0.94);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+:root[data-theme="dark"] .ld-header.is-scrolled-light .ld-pill-link,
+:root[data-theme="dark"] .ld-header.is-scrolled-light .ld-btn--ghost { color: #E2E8F0; }
+:root[data-theme="dark"] .ld-header.is-scrolled-light .ld-header-start { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.7); }
+:root[data-theme="dark"] .ld-header.is-scrolled-light .ld-header-start:hover { background: #FFFFFF; color: #0B1026; }
+:root[data-theme="dark"] .ld-header.is-scrolled-light .brand-logo-name { color: #FFFFFF; }
