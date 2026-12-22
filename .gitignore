@@ -5,3 +5,12 @@
 .env*.local
 node_modules/
 scripts/pdfs/
+.neon
+
+# izikit (Next.js)
+.next/
+frontend/.next/
+*.tsbuildinfo
+coverage/
+.turbo/
+.vercel

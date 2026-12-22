@@ -1,7 +1,42 @@
 {
+  "name": "daraji-izikit",
+  "private": true,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "dev": "pnpm --filter frontend run dev",
+    "build": "pnpm --filter frontend run build",
+    "test": "pnpm --filter frontend run test",
+    "lint": "pnpm --filter frontend run lint",
+    "typecheck": "pnpm --filter frontend run typecheck",
+    "format": "prettier --write frontend",
+    "format:check": "prettier --check frontend",
+    "db:push": "pnpm --filter frontend run db:push",
+    "db:migrate:dev": "pnpm --filter frontend run db:migrate:dev",
+    "db:migrate:deploy": "pnpm --filter frontend run db:migrate:deploy",
+    "db:migrate:status": "pnpm --filter frontend run db:migrate:status",
+    "db:studio": "pnpm --filter frontend run db:studio",
+    "db:make-superadmin": "pnpm --filter frontend run db:make-superadmin",
+    "seed:dev": "pnpm --filter frontend run seed:dev",
+    "smoke:auth": "pnpm --filter frontend run smoke:auth"
+  },
   "dependencies": {
     "@google/genai": "^3.9.0",
+    "@neon/config": "^1.18.1",
+    "@neon/env": "^2.1.30",
     "dotenv": "^18.0.10",
     "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "globals": "^15.14.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.2",
+    "prettier": "^3.4.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.20.0"
   }
 }
