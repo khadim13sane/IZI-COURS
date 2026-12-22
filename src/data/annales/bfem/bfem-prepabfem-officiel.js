@@ -198,7 +198,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         "id": "bfem-officiel-francais-orth-2023-p1",
         "title": "Français — Dictée / Orthographe — BFEM 2023 (Dictée)",
         "pointsLabel": "",
-        "introBlock": "Lecture / Pause Activer / Désactiver le son Plein écran Impossible d'accéder à la ressource audio ou vidéo à l'adresse :\nLa ressource n'est plus disponible ou vous n'êtes pas autorisé à y accéder. Veuillez vérifier votre accès puis recharger la vidéo .\nMariama Bâ [ * ] est née le 17 avril 1929 à Dakar au Sénégal .\nGlossaire Mariama Bâ\nMariama Bâ , née le 17 avril 1929 à Dakar ( Sénégal ), et morte dans la même ville le 17 août 1981 , est une femme de lettres sénégalaise. Elle est issue d'une famille Lébou musulmane. Dans son œuvre, elle critique les inégalités entre hommes et femmes dues à la tradition africaine. Féministe, elle milite pour une meilleure prise en compte des questions féminines. Elle est notamment fondatrice et présidente du Cercle Fémina. Elle est membre de la Fédération des associations féminines du Sénégal (FAFS). Mais aussi de l’Amicale Germaine Legoff, regroupant toutes les anciennes normaliennes.",
+        "introBlock": "Mariama Bâ est née le 17 avril 1929 à Dakar au Sénégal .\nGlossaire Mariama Bâ\nMariama Bâ , née le 17 avril 1929 à Dakar ( Sénégal ), et morte dans la même ville le 17 août 1981 , est une femme de lettres sénégalaise. Elle est issue d'une famille Lébou musulmane. Dans son œuvre, elle critique les inégalités entre hommes et femmes dues à la tradition africaine. Féministe, elle milite pour une meilleure prise en compte des questions féminines. Elle est notamment fondatrice et présidente du Cercle Fémina. Elle est membre de la Fédération des associations féminines du Sénégal (FAFS). Mais aussi de l’Amicale Germaine Legoff, regroupant toutes les anciennes normaliennes.",
         "images": [
           {
             "src": "https://senprof2.education.sn/%C3%89l%C3%A8ves/3.Moyen/4.Troisi%C3%A8me/PrepaBFEM/res/portrait_2023.png",
@@ -207,26 +207,27 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         ],
         "parts": [
           {
-            "title": "",
+            "title": "Dictée : Un enfant studieux",
             "questions": [
               {
                 "num": "1.",
-                "text": "Dictée : ……… ……… ………\n……… ……… ……… , Ousmane ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… , ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… , ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… - ……… ……… ……… ……… , ……… « ……… » ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… , ……… ……… ……… . ……… ……… ……… , ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… .\nMariama Ba, « Un chant écarlate, 1981. »"
+                "text": "Demande à un proche ou à ton professeur de te lire lentement le texte officiel ci-dessous (disponible dans le corrigé) puis écris-le sans faute d’orthographe ni de ponctuation.\nTitre à porter sur la copie : « Un enfant studieux » (Mariama Ba, « Un chant écarlate, 1981.»)."
               }
             ]
           }
         ],
         "inkSolution": [
           {
-            "label": "Corrigé officiel (PrépaBFEM · SENPROF)",
+            "label": "Texte officiel de référence — Un enfant studieux",
             "items": [
               {
-                "ref": "",
-                "body": "Dictée :\n, Ousmane . , , , . , . - , « » . , , , . , , .\nMariama Ba, « Un chant écarlate, 1981. »"
+                "ref": "Dictée",
+                "body": "Année après année, Ousmane se fraya un chemin dans la forêt dense du savoir de l'école des Blancs. Chaque matin, il courait pour arriver à l'heure, après avoir effectué quelques travaux domestiques, en l'absence de son père retenu à la mosquée par les prières de l'aube. La nuit, son temps lui appartenait. A la lumière de la lampe-tempête posée à terre, il « buvait » ses premières leçons. Morceau de charbon en main quand son bout de craie était usé, il composait sur les planches de la baraque, avec les mots appris, des phrases nouvelles. Les quatre opérations, quotidiennement utilisées et vérifiées, n'avaient plus de secret pour lui.\n\n— Mariama Ba, « Un chant écarlate, 1981.»"
               }
             ]
           }
-        ]
+        ],
+        "intro": "Texte de la dictée officielle (lecture audio non disponible hors SENPROF — fais-toi lire le texte par un proche ou ton professeur)."
       }
     ]
   },
@@ -413,7 +414,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Partie 3 : Résolution de problème\nL’électricité est indispensable dans plusieurs domaines de la vie courante (domestique, industrie, transport, …).\nUn conducteur ohmique est parcouru par un courant d’intensité I = 250 mA pendant un temps t = 15 mn. La tension aux bornes de ce conducteur est U = 50 V.\nOn donne la charge élémentaire e = 1,6.10 -19 C.\n3.1°/ Énonce la loi d’Ohm et donne son expression.\nI ndication ( Expression ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « E xpression/F ormule(Trous 2, 3, 4) [ * ] »\n3.2°/ Calcule la valeur de la résistance du conducteur ohmique.\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.3°/ Trouve la quantité d’électricité qui traverse le conducteur pendant ce temps.\nI ndication ( les trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n3.4°/ Détermine le nombre de charges électriques en mouvement.\nI ndication ( les trous ) [ * ] : | « S ymbole Grandeur [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.5°/ Trouve la quantité de chaleur dégagée pendant ce temps.\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » = « E xpression(Trous 2, 3, 4, 5, 6) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.6°/ Détermine la longueur du fil de ce conducteur de section constante $S = 2 mm^2 et de résistivité ρ = 1,4.10^{-8} Ω.m.$\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » = « Formule (Trous 2, 3, 4, 5) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !"
+                "text": "Partie 3 : Résolution de problème\nL’électricité est indispensable dans plusieurs domaines de la vie courante (domestique, industrie, transport, …).\nUn conducteur ohmique est parcouru par un courant d’intensité I = 250 mA pendant un temps t = 15 mn. La tension aux bornes de ce conducteur est U = 50 V.\nOn donne la charge élémentaire e = 1,6.10 -19 C.\n3.1°/ Énonce la loi d’Ohm et donne son expression.\nI ndication ( Expression ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « E xpression/F ormule(Trous 2, 3, 4) [ * ] »\n3.2°/ Calcule la valeur de la résistance du conducteur ohmique.\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.3°/ Trouve la quantité d’électricité qui traverse le conducteur pendant ce temps.\nI ndication ( les trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n3.4°/ Détermine le nombre de charges électriques en mouvement.\nI ndication ( les trous ) [ * ] : | « S ymbole Grandeur [ * ] » =« F ormule(Trous 2, 3, 4) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.5°/ Trouve la quantité de chaleur dégagée pendant ce temps.\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » = « E xpression(Trous 2, 3, 4, 5, 6) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n3.6°/ Détermine la longueur du fil de ce conducteur de section constante $S = 2\\text{ mm}^2$ et de résistivité $\\rho = 1,4 \\times 10^{-8}\\ \\Omega\\cdot\\text{m}$.\nI ndication ( les trous ) [ * ] : | « S ymbole G.P. [ * ] » = « Formule (Trous 2, 3, 4, 5) [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !"
               }
             ]
           }
@@ -801,7 +802,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         "id": "bfem-officiel-francais-orth-2022-p1",
         "title": "Français — Dictée / Orthographe — BFEM 2022 (Dictée)",
         "pointsLabel": "",
-        "introBlock": "Lecture / Pause Activer / Désactiver le son Plein écran Impossible d'accéder à la ressource audio ou vidéo à l'adresse :\nLa ressource n'est plus disponible ou vous n'êtes pas autorisé à y accéder. Veuillez vérifier votre accès puis recharger la vidéo .\nChinua ACHEBE [ * ] est né le 16 novembre 1930 à Ogidi au Nigéria .\nGlossaire Chinua Achebe\nChinua Achebe , né Albert Chinualumogu Achebe le 16 novembre 1930 à Ogidi ( Nigéria ) et mort le 21 mars 2013 à Boston ( États-Unis ), est un écrivain nigérian d'expression anglaise. Romancier et poète, il débute avec Le monde s'effondre (Things Fall Apart) qui est, avec Le Malaise (No Longer at Ease), son œuvre principale.\nCinquième de six enfants, ses parents, tous deux des Ibos (Isaiah Okafo et Janet Achebe, fervents chrétiens) Albert Chinualumogu Achebe change son prénom au cours de ses études pour un prénom Igbo classique..\nBon élève, Achebe obtient une bourse et poursuit des études au Government College d’Umuahia (une ville qui figure souvent dans ses livres) de 1944 à 1947, puis à l’université d’Ibadan de 1948 à 1953, année où il obtient son diplôme de Bachelor of Arts (BA). Avant d’entrer à la Nigerian Broadcasting Corporation (NBC), Achebe effectue quelques voyages en Afrique et aux États-Unis et travaille quelque temps comme professeur d'anglais. Il suit une formation à la BBC, et commence à travailler à la NBC en 1954.\nEn 1958, il publie son premier roman, Le monde s'effondre (Things Fall Apart). Il fait partie du Mbari Club, un centre d’activités culturelles composé d’écrivains, d’artistes et de musiciens africains, qu'il aide à fonder et dont il donne le nom, s'inspirant de l'art Mbari.\nEn 1962, il participe à une conférence controversée sur les écrivains africains au sein de l'université Makerere (Ouganda) et fonde cette même année une collection intitulée AFRICAIN chez un éditeur anglais.\nÀ la fin des années 1960, il s'illustre dans le conflit du Biafra, pendant lequel il soutient le parti sécessionniste du colonel Odumegwu Emeka Ojukwu.\nIl est nommé en 1972 rédacteur en chef du périodique Obike. En 1987, le dirigeant de l’un des principaux partis du Nord musulman lui demande d’être son adjoint. Il accepte afin de montrer à ses compatriotes qu’il est possible, venant de l’Est du pays, d’adhérer à un parti du Nord, dirigé par un mollah.\nAprès avoir enseigné dans de nombreuses universités anglaises, américaines et nigérianes, il est professeur au Bard College, dans l'État de New York, puis à l'université Brown.",
+        "introBlock": "Chinua ACHEBE est né le 16 novembre 1930 à Ogidi au Nigéria .\nGlossaire Chinua Achebe\nChinua Achebe , né Albert Chinualumogu Achebe le 16 novembre 1930 à Ogidi ( Nigéria ) et mort le 21 mars 2013 à Boston ( États-Unis ), est un écrivain nigérian d'expression anglaise. Romancier et poète, il débute avec Le monde s'effondre (Things Fall Apart) qui est, avec Le Malaise (No Longer at Ease), son œuvre principale.\nCinquième de six enfants, ses parents, tous deux des Ibos (Isaiah Okafo et Janet Achebe, fervents chrétiens) Albert Chinualumogu Achebe change son prénom au cours de ses études pour un prénom Igbo classique..\nBon élève, Achebe obtient une bourse et poursuit des études au Government College d’Umuahia (une ville qui figure souvent dans ses livres) de 1944 à 1947, puis à l’université d’Ibadan de 1948 à 1953, année où il obtient son diplôme de Bachelor of Arts (BA). Avant d’entrer à la Nigerian Broadcasting Corporation (NBC), Achebe effectue quelques voyages en Afrique et aux États-Unis et travaille quelque temps comme professeur d'anglais. Il suit une formation à la BBC, et commence à travailler à la NBC en 1954.\nEn 1958, il publie son premier roman, Le monde s'effondre (Things Fall Apart). Il fait partie du Mbari Club, un centre d’activités culturelles composé d’écrivains, d’artistes et de musiciens africains, qu'il aide à fonder et dont il donne le nom, s'inspirant de l'art Mbari.\nEn 1962, il participe à une conférence controversée sur les écrivains africains au sein de l'université Makerere (Ouganda) et fonde cette même année une collection intitulée AFRICAIN chez un éditeur anglais.\nÀ la fin des années 1960, il s'illustre dans le conflit du Biafra, pendant lequel il soutient le parti sécessionniste du colonel Odumegwu Emeka Ojukwu.\nIl est nommé en 1972 rédacteur en chef du périodique Obike. En 1987, le dirigeant de l’un des principaux partis du Nord musulman lui demande d’être son adjoint. Il accepte afin de montrer à ses compatriotes qu’il est possible, venant de l’Est du pays, d’adhérer à un parti du Nord, dirigé par un mollah.\nAprès avoir enseigné dans de nombreuses universités anglaises, américaines et nigérianes, il est professeur au Bard College, dans l'État de New York, puis à l'université Brown.",
         "images": [
           {
             "src": "https://senprof2.education.sn/%C3%89l%C3%A8ves/3.Moyen/4.Troisi%C3%A8me/PrepaBFEM/res/portrait_2022.png",
@@ -810,26 +811,27 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         ],
         "parts": [
           {
-            "title": "",
+            "title": "Dictée : La lutte traditionnelle",
             "questions": [
               {
                 "num": "1.",
-                "text": "Dictée : ……… ……… ………\n……… ……… ……… ……… - ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . [...] ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… .\nChinua ACHEBE, « Le Monde s'effondre », Présence africaine, Pages 64-65."
+                "text": "Demande à un proche ou à ton professeur de te lire lentement le texte officiel ci-dessous (disponible dans le corrigé) puis écris-le sans faute d’orthographe ni de ponctuation.\nTitre à porter sur la copie : « La lutte traditionnelle » (Chinua ACHEBE, « Le Monde s'effondre», Présence africaine, Pages 64-65.)."
               }
             ]
           }
         ],
         "inkSolution": [
           {
-            "label": "Corrigé officiel (PrépaBFEM · SENPROF)",
+            "label": "Texte officiel de référence — La lutte traditionnelle",
             "items": [
               {
-                "ref": "",
-                "body": "Dictée :\n- . . [...] . , . . , . . .\nChinua ACHEBE, « Le Monde s'effondre », Présence africaine, Pages 64-65."
+                "ref": "Dictée",
+                "body": "Les joueurs de tam-tam reprirent leurs baguettes et l'air trembla et l'atmosphère devint tendue comme un arc. Les deux équipes étaient rangées face à face de chaque côté de l'espace libre. [...] Il y avait douze hommes de chaque côté et le défi allait d'un côté à l'autre. Deux juges marchaient autour des lutteurs et quand ils estimaient qu'ils étaient de force égale, ils les faisaient arrêter. Cinq combats se terminèrent de cette manière. Mais les moments vraiment excitants, c’était quand un homme était jeté à terre. L'énorme voix de la foule s'élevait alors jusqu’au ciel et s'étendait dans toutes les directions. On l'entendait même dans les villages voisins.\n\n— Chinua ACHEBE, « Le Monde s'effondre», Présence africaine, Pages 64-65."
               }
             ]
           }
-        ]
+        ],
+        "intro": "Texte de la dictée officielle (lecture audio non disponible hors SENPROF — fais-toi lire le texte par un proche ou ton professeur)."
       }
     ]
   },
@@ -911,29 +913,84 @@ export const BFEM_PREPABFEM_OFFICIEL = [
     "exercises": [
       {
         "id": "bfem-officiel-maths-2022-p1",
-        "title": "Partie 1 — Mathématiques",
-        "pointsLabel": "",
-        "introBlock": "",
-        "parts": [
+        "title": "Exercice 1 : QCM",
+        "points": 6,
+        "pointsLabel": "6 points",
+        "intro": "Pour chacune des questions dans le tableau ci-dessous, trois réponses A, B et C sont proposées dont une seule est correcte. Pour répondre, porte sur ta copie le numéro de la question suivi de la lettre correspondant à la réponse choisie.",
+        "qcmTable": [
           {
-            "title": "",
-            "questions": [
-              {
-                "num": "",
-                "text": "Exercice 1 :\nPour chacune des questions dans le tableau ci-dessous, trois réponses A, B et C sont proposées dont une seule est correcte.\nPour répondre, tu porteras sur ta copie, le numéro de la question suivi de la lettre correspondant à la réponse choisie."
-              }
-            ]
+            "num": "1",
+            "question": "On considère deux angles $\\widehat{A}$ et $\\widehat{B}$ tels que : $\\widehat{A} = 90^\\circ - \\widehat{B}$. Quelle relation a-t-on ?",
+            "a": "$\\cos\\widehat{A} = \\cos\\widehat{B}$",
+            "b": "$\\cos\\widehat{A} = \\sin\\widehat{B}$",
+            "c": "$\\sin\\widehat{A} = \\sin\\widehat{B}$"
+          },
+          {
+            "num": "2",
+            "question": "Soit $MNP$ un triangle rectangle en $N$ tel que $MN = 6\\text{ cm}$ et $\\widehat{MPN} = 30^\\circ$. Quelle est la mesure de la longueur de $[MP]$ ?",
+            "a": "$3\\text{ cm}$",
+            "b": "$12\\text{ cm}$",
+            "c": "$6\\text{ cm}$"
+          },
+          {
+            "num": "3",
+            "question": "On donne une droite $(D)$ d’équation $3y = 6x + 2$ dans un repère orthonormal. Quel est le coefficient directeur de la droite $(D)$ ?",
+            "a": "$\\frac{3}{2}$",
+            "b": "$\\frac{2}{3}$",
+            "c": "$2$"
+          },
+          {
+            "num": "4",
+            "question": "Soient $\\overrightarrow{u}(-3 ; 1)$ et $\\overrightarrow{v}(2 ; y)$ deux vecteurs du plan. Pour quelle valeur de $y$ les vecteurs $\\overrightarrow{u}$ et $\\overrightarrow{v}$ sont-ils colinéaires ?",
+            "a": "$y = -\\frac{2}{3}$",
+            "b": "$y = -\\frac{3}{2}$",
+            "c": "$y = -6$"
+          },
+          {
+            "num": "5",
+            "question": "Dans un repère orthonormal, pour quelles valeurs de $n$ les vecteurs $\\overrightarrow{u}(n ; 1)$ et $\\overrightarrow{v}(n ; -4)$ sont-ils orthogonaux ?",
+            "a": "$n = 1$ ou $n = 4$",
+            "b": "$n = 4$ ou $n = -4$",
+            "c": "$n = 2$ ou $n = -2$"
+          },
+          {
+            "num": "6",
+            "question": "Quelle est l’aire latérale $\\mathcal{A}_L$ d’un cône de révolution de génératrice $g$, de hauteur $h$ et de rayon de base $r$ ?",
+            "a": "$\\pi g h$",
+            "b": "$\\pi r^2 g$",
+            "c": "$r g \\pi$"
           }
         ],
-        "inkSolution": [
+        "qcmCorrection": [
           {
-            "label": "Corrigé officiel (PrépaBFEM · SENPROF)",
-            "items": [
-              {
-                "ref": "",
-                "body": "N°\n| Questions\n| Réponses\n| Solutions\nA\n| B\n| C\n1\n| On considère deux angles $\\widehat{A}$ et $\\widehat{B}$ tels que : $\\widehat{A}$ = 90° - $\\widehat{B}$ . Quelle relation a-t-on ?\n| $cos\\widehat{A} = cos\\widehat{B}$\n| $cos\\widehat{A} = sin\\widehat{B}$\n| $sin\\widehat{A} = sin\\widehat{B}$\n| 1\n2\n| Soit MNP un triangle rectangle en N tel que MN = 6 cm et $\\widehat{MPN}$ = 30°.\nQuelle est la mesure de la longueur de [MP]?\n| 3cm\n| 12cm\n| 6cm\n| 2\n3\n| On donne une droite (D) d'équation $3y=6x+2$ dans un repère orthonormal.\nQuel est le coefficient directeur de la droite (D)?\n| $\\frac{3}{2}$\n| $\\frac{2}{3}$\n| 2\n| 3\n4\n| Soient $\\overrightarrow{u}(-3 ; 1)$ et $\\overrightarrow{v}(2 ; y)$ deux vecteurs du plan.\nPour quelle valeur de y, les vecteurs $\\overrightarrow{u}$ et sont $\\overrightarrow{v}$ sont-ils colinéaires\n| $y = -\\frac{2}{3}$\n| $y = -\\frac{3}{2}$\n| $y = -6$\n| 4\n5\n| Dans un repère orthonormal, pour quelles valeurs de n les vecteurs $\\overrightarrow{u}(n ; 1)$ et $\\overrightarrow{v}(n ; -4)$ sont-ils orthogonaux ?\n| $n=1 ou n=4$\n| $n = 4 ou n = -4$\n| $n=2 ou n=-2$\n| 5\n6\n| Quelle est l'aire latérale A l , d'un cône de révolution de génératrice g, de hauteur h et de rayon de base r?\n| πgh\n| πr²g\n| rgπ\n| 6"
-              }
-            ]
+            "num": "1",
+            "answer": "B ($\\cos\\widehat{A} = \\sin\\widehat{B}$)",
+            "justification": "Les angles $\\widehat{A}$ et $\\widehat{B}$ sont complémentaires ($\\widehat{A} + \\widehat{B} = 90^\\circ$), donc $\\cos\\widehat{A} = \\cos(90^\\circ - \\widehat{B}) = \\sin\\widehat{B}$."
+          },
+          {
+            "num": "2",
+            "answer": "B ($12\\text{ cm}$)",
+            "justification": "Dans le triangle $MNP$ rectangle en $N$ : $\\sin\\widehat{MPN} = \\frac{MN}{MP}$, soit $MP = \\frac{MN}{\\sin 30^\\circ} = \\frac{6}{0,5} = 12\\text{ cm}$."
+          },
+          {
+            "num": "3",
+            "answer": "C ($2$)",
+            "justification": "$3y = 6x + 2 \\iff y = 2x + \\frac{2}{3}$ ; le coefficient directeur de $(D)$ est donc $2$."
+          },
+          {
+            "num": "4",
+            "answer": "A ($y = -\\frac{2}{3}$)",
+            "justification": "Condition de colinéarité : $(-3) \\times y - 1 \\times 2 = 0 \\iff -3y = 2 \\iff y = -\\frac{2}{3}$."
+          },
+          {
+            "num": "5",
+            "answer": "C ($n = 2$ ou $n = -2$)",
+            "justification": "Condition d’orthogonalité : $n \\times n + 1 \\times (-4) = 0 \\iff n^2 = 4 \\iff n = 2$ ou $n = -2$."
+          },
+          {
+            "num": "6",
+            "answer": "C ($r g \\pi$)",
+            "justification": "L’aire latérale d’un cône de révolution de rayon de base $r$ et de génératrice $g$ est $\\mathcal{A}_L = \\pi r g = r g \\pi$."
           }
         ]
       },
@@ -948,7 +1005,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 2 :\n2.1°/ Résous dans IR l'équation $6x^2 - 4x + 5 = -x^2 - 4x + 9.$\n2.2°/ On considère l'inéquation 2(x-3)(2x+3) ≤ 0.\n$a^\\circ/ Détermine le signe de 12-18\\sqrt{3} puis déduis en que le réel 3-\\sqrt{3} est solution de cette inéquation.$\nb°/ Résous dans IR l'inéquation 2(x - 3)(2x + 3) ≤ 0.\n2.3°/ Montre que $4\\sqrt{3} - 2\\sqrt{75} + 4\\sqrt{12} - \\sqrt{27} + \\sqrt{9} = 3 - \\sqrt{3}.$\n2.4°/ Donne un encadrement de 3-\\sqrt{3} à 10^{-2} près, sachant que 1,732"
+                "text": "Exercice 2 :\n2.1°/ Résous dans IR l'équation $6x^2 - 4x + 5 = -x^2 - 4x + 9.$\n2.2°/ On considère l'inéquation 2(x-3)(2x+3) ≤ 0.\na) Détermine le signe de $12 - 18\\sqrt{3}$ puis déduis-en que le réel $3 - \\sqrt{3}$ est solution de cette inéquation.\nb°/ Résous dans IR l'inéquation 2(x - 3)(2x + 3) ≤ 0.\n2.3°/ Montre que $4\\sqrt{3} - 2\\sqrt{75} + 4\\sqrt{12} - \\sqrt{27} + \\sqrt{9} = 3 - \\sqrt{3}.$\n2.4°/ Donne un encadrement de 3-\\sqrt{3} à 10^{-2} près, sachant que 1,732"
               }
             ]
           }
@@ -963,7 +1020,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "2.",
-                "body": "$Déterminons le signe de 12-18\\sqrt{3}.$\nO n a : = et ( $\\sqrt{3})^2$ =\nI l vient alors ( $\\sqrt{3})^2$ ⟺ $\\sqrt{3}$\nS oit $\\sqrt{3}$\n$Déduisons-en que le réel 3-\\sqrt{3} est une solution de cette inéquation.$\nSoit l'inéquation $2(x-3)(2x+3) \\le 0$ . Posons x = $\\sqrt{3}$\nMontrons alors que ( $\\sqrt{3}$ )( ( $\\sqrt{3})$ )\n( $\\sqrt{3}$ )( ( $\\sqrt{3})$ ) = $\\sqrt{3}($ $\\sqrt{3}$ ) = $\\sqrt{3}($ $\\sqrt{3})$\n= $\\sqrt{3}$\nDonc $\\sqrt{3}$ de l'inéquation $2(x-3)(2x+3) \\le 0$"
+                "body": "Déterminons le signe de $12 - 18\\sqrt{3}$.\nO n a : = et ( $\\sqrt{3})^2$ =\nI l vient alors ( $\\sqrt{3})^2$ ⟺ $\\sqrt{3}$\nS oit $\\sqrt{3}$\nDéduisons-en que le réel $3 - \\sqrt{3}$ est une solution de cette inéquation.\nSoit l'inéquation $2(x-3)(2x+3) \\le 0$ . Posons x = $\\sqrt{3}$\nMontrons alors que ( $\\sqrt{3}$ )( ( $\\sqrt{3})$ )\n( $\\sqrt{3}$ )( ( $\\sqrt{3})$ ) = $\\sqrt{3}($ $\\sqrt{3}$ ) = $\\sqrt{3}($ $\\sqrt{3})$\n= $\\sqrt{3}$\nDonc $\\sqrt{3}$ de l'inéquation $2(x-3)(2x+3) \\le 0$"
               },
               {
                 "ref": "3.",
@@ -1075,7 +1132,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "2.",
-                "body": "$Montre que le coefficient de réduction k=\\frac{3}{4}$\nL es points S, et A sont dans cet ordre d'une part.\nDe même, les points S, et sont dans cet ordre d'autre part e t les droites ( ) et ( ) sont telles\nque ( ) ( )\nP ar conséquent d'après : k = = =\nI l vient k =\nO r est un d'aire dm 2 , donc son côté AB = dm e t est aussi un de côté KL = dm\nP ar suite k ="
+                "body": "Montrons que le coefficient de réduction est $k = \\frac{3}{4}$.\nL es points S, et A sont dans cet ordre d'une part.\nDe même, les points S, et sont dans cet ordre d'autre part e t les droites ( ) et ( ) sont telles\nque ( ) ( )\nP ar conséquent d'après : k = = =\nI l vient k =\nO r est un d'aire dm 2 , donc son côté AB = dm e t est aussi un de côté KL = dm\nP ar suite k ="
               },
               {
                 "ref": "3.",
@@ -1281,7 +1338,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 4 :\nL'électricité est aujourd'hui au cœur de beaucoup d'activités humaines (usage domestique, industriel, télécommunication, médical..)\n4.1°/ Lors d'une séance de travaux pratiques, un professeur et ses élèves ont réalisé le circuit électrique ci-dessous. Annote le schéma.\n| Informations [ * ]\nAnnotons le schéma en associant au chiffre le nom du composant électrique :\nAmpèremètre\nGénérateur\nRhéostat\nVoltmètre\nCurseur\nfils de connexion\nRésistor\nPlus d'éléments à catégoriser\n| | 1.\nDéposez ici\n2.\nDéposez ici\n3.\nDéposez ici\n4.\nDéposez ici\n5.\nDéposez ici\n6\nDéposez ici\n7\nDéposez ici\n4.2°/ La valeur de la résistance du résistor R est $R_1=60Ω.$ L'ampèremètre affiche une Intensité I = 200mA.\n4.2.1°/ Calcule la valeur de la tension aux bornes du résistor.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2, 3, 4) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.2.2°/ Calcule la quantité de chaleur dégagée par effet joule pour une durée de 5mn.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2, 3, 4, 5, 6) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.2.3^\\circ/ Détermine le nombre d'électrons qui traverse une section droite de ce conducteur ohmique au bout de ces 5mn. On donne e=1,6.1$0^-19$C.\nI ndication ( trous ) [ * ] : | « S ymbole G.P. [ * ] » = « F ormule(Trous 2 à 4) [ * ] » = « F ormule de calcul (Trous 2 à 4) [ * ] »\nI ndication ( Finalement ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2 à 6) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.3°/ Ce résistor de résistance $R_1$ est associé à un second conducteur ohmique de résistance $R_2.$ La valeur de la résistance équivalente $R_{eq}$\nà l'association est 20Ω.\n4.3.1°/ Comment sont associés (série ou dérivation) les deux résistors ? Justifie ta réponse.\n4.3.2^\\circ/ Détermine la valeur de la résistance $R_2$\n$La valeur de la résistance R_2 :$\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\nNB: J'indique la démarche qui me mène au calcul de R 2\nJ ' indique la démarche qui me mène au calcul de R 2 en associant dans l ' ordre correct les chiffres (❶, ❷, ❸) aux lettres (🅿, 🅱, 🅵, 🅴, 🅼) R eq = R 1 + R 2\n| $\\frac{1}{R_{eq}}$ = $\\frac{1}{R_1}$ + $\\frac{1}{R_2}$\n| Soit R 2 = R eq - R 2\n| Soit R 2 = $\\frac{R_{eq} \\times R_1}{R_1 - R_{eq}}$\n| $\\frac{1}{R_2}$ = $\\frac{1}{R_{eq}}$ - $\\frac{1}{R_1}$\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nUnité SI\n7 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nValeur Numérique\n3 e , 4 e , 5 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n6 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nRenvois & Notes Informations"
+                "text": "Exercice 4 :\nL'électricité est aujourd'hui au cœur de beaucoup d'activités humaines (usage domestique, industriel, télécommunication, médical..)\n4.1°/ Lors d'une séance de travaux pratiques, un professeur et ses élèves ont réalisé le circuit électrique ci-dessous. Annote le schéma.\n| Informations [ * ]\nAnnotons le schéma en associant au chiffre le nom du composant électrique :\nAmpèremètre\nGénérateur\nRhéostat\nVoltmètre\nCurseur\nfils de connexion\nRésistor\nPlus d'éléments à catégoriser\n| | 1.\nDéposez ici\n2.\nDéposez ici\n3.\nDéposez ici\n4.\nDéposez ici\n5.\nDéposez ici\n6\nDéposez ici\n7\nDéposez ici\n4.2°/ La valeur de la résistance du résistor R est $R_1=60Ω.$ L'ampèremètre affiche une Intensité I = 200mA.\n4.2.1°/ Calcule la valeur de la tension aux bornes du résistor.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2, 3, 4) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.2.2°/ Calcule la quantité de chaleur dégagée par effet joule pour une durée de 5mn.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2, 3, 4, 5, 6) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.2.3^\\circ/ Détermine le nombre d'électrons qui traverse une section droite de ce conducteur ohmique au bout de ces 5mn. On donne e=1,6.1$0^-19$C.\nI ndication ( trous ) [ * ] : | « S ymbole G.P. [ * ] » = « F ormule(Trous 2 à 4) [ * ] » = « F ormule de calcul (Trous 2 à 4) [ * ] »\nI ndication ( Finalement ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule(Trous 2 à 6) [ * ] » = « V aleur [ * ] » et « S ymbole Unité [ * ] »\n4.3°/ Ce résistor de résistance $R_1$ est associé à un second conducteur ohmique de résistance $R_2.$ La valeur de la résistance équivalente $R_{eq}$\nà l'association est 20Ω.\n4.3.1°/ Comment sont associés (série ou dérivation) les deux résistors ? Justifie ta réponse.\n4.3.2^\\circ/ Détermine la valeur de la résistance $R_2$\nLa valeur de la résistance $R_2$ :\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\nNB: J'indique la démarche qui me mène au calcul de R 2\nJ ' indique la démarche qui me mène au calcul de R 2 en associant dans l ' ordre correct les chiffres (❶, ❷, ❸) aux lettres (🅿, 🅱, 🅵, 🅴, 🅼) R eq = R 1 + R 2\n| $\\frac{1}{R_{eq}}$ = $\\frac{1}{R_1}$ + $\\frac{1}{R_2}$\n| Soit R 2 = R eq - R 2\n| Soit R 2 = $\\frac{R_{eq} \\times R_1}{R_1 - R_{eq}}$\n| $\\frac{1}{R_2}$ = $\\frac{1}{R_{eq}}$ - $\\frac{1}{R_1}$\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nUnité SI\n7 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nValeur Numérique\n3 e , 4 e , 5 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n6 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nRenvois & Notes Informations"
               }
             ]
           }
@@ -1308,7 +1365,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "5.",
-                "body": "$La résistance R_2 du résistor :$ R 2 ="
+                "body": "La résistance $R_2$ du résistor : R 2 ="
               }
             ]
           }
@@ -1653,7 +1710,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         "id": "bfem-officiel-francais-orth-2021-p1",
         "title": "Français — Dictée / Orthographe — BFEM 2021 (Dictée)",
         "pointsLabel": "",
-        "introBlock": "Lecture / Pause Activer / Désactiver le son Plein écran Impossible d'accéder à la ressource audio ou vidéo à l'adresse :\nLa ressource n'est plus disponible ou vous n'êtes pas autorisé à y accéder. Veuillez vérifier votre accès puis recharger la vidéo .\nRobert DELAVIGNETTE [ * ] est né le 29 mars 1897 à Sainte-Colombe-sur-Seine France .\nGlossaire Robert Delavignette\nRobert Delavignette né Robert Louis Delavignette à Sainte-Colombe-sur-Seine ( France ) le 29 mars 1897 et mort à Paris 7 e ( France ) le 4 février 1976 , était un haut fonctionnaire français, directeur de l'École nationale de la France d'outre-mer et spécialiste des questions coloniales.\nIssu d'une famille originaire de Belgique (la famille Delavignette détenant la seigneurie de Forest), Robert Delavignette fait de brillantes études secondaires au lycée Carnot de Dijon. Enrôlé en 1916, il est démobilisé en décembre 1919 avec le grade de lieutenant d’artillerie. Il rejoint alors, comme commis aux affaires indigènes, l’Afrique-Occidentale française. Vite remarqué par sa hiérarchie, il entre en mars 1920 au cabinet du gouverneur général de Dakar. L’année suivante, il est reçu à l’École Coloniale, profitant du stage réservé aux fonctionnaires subalternes leur permettant d’intégrer le corps des administrateurs coloniaux.",
+        "introBlock": "Robert DELAVIGNETTE est né le 29 mars 1897 à Sainte-Colombe-sur-Seine France .\nGlossaire Robert Delavignette\nRobert Delavignette né Robert Louis Delavignette à Sainte-Colombe-sur-Seine ( France ) le 29 mars 1897 et mort à Paris 7 e ( France ) le 4 février 1976 , était un haut fonctionnaire français, directeur de l'École nationale de la France d'outre-mer et spécialiste des questions coloniales.\nIssu d'une famille originaire de Belgique (la famille Delavignette détenant la seigneurie de Forest), Robert Delavignette fait de brillantes études secondaires au lycée Carnot de Dijon. Enrôlé en 1916, il est démobilisé en décembre 1919 avec le grade de lieutenant d’artillerie. Il rejoint alors, comme commis aux affaires indigènes, l’Afrique-Occidentale française. Vite remarqué par sa hiérarchie, il entre en mars 1920 au cabinet du gouverneur général de Dakar. L’année suivante, il est reçu à l’École Coloniale, profitant du stage réservé aux fonctionnaires subalternes leur permettant d’intégrer le corps des administrateurs coloniaux.",
         "images": [
           {
             "src": "https://senprof2.education.sn/%C3%89l%C3%A8ves/3.Moyen/4.Troisi%C3%A8me/PrepaBFEM/res/portrait_2021.png",
@@ -1662,26 +1719,27 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         ],
         "parts": [
           {
-            "title": "",
+            "title": "Dictée : La saison sèche",
             "questions": [
               {
                 "num": "1.",
-                "text": "Dictée : ……… ……… ………\n……… ……… ……… ……… ……… ……… ……… ……… ……… : ……… ……… ……… - ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… ...\n……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… ……… .\nRobert DELAVIGNETTE, « Les paysans noirs, Stock. »"
+                "text": "Demande à un proche ou à ton professeur de te lire lentement le texte officiel ci-dessous (disponible dans le corrigé) puis écris-le sans faute d’orthographe ni de ponctuation.\nTitre à porter sur la copie : « La saison sèche » (Robert DELAVIGNETTE, « Les paysans noirs, Stock.»)."
               }
             ]
           }
         ],
         "inkSolution": [
           {
-            "label": "Corrigé officiel (PrépaBFEM · SENPROF)",
+            "label": "Texte officiel de référence — La saison sèche",
             "items": [
               {
-                "ref": "",
-                "body": "Dictée :\n: - . . . , ...\n. . , , .\nRobert DELAVIGNETTE, « Les paysans noirs, Stock. »"
+                "ref": "Dictée",
+                "body": "La dernière pluie était tombée et les gens disaient : c'est cette pluie-là qui nettoie le mil. Bientôt le mil sera bon à couper si les sauterelles ne viennent pas. L'on appelait cette dernière pluie la pluie des mangues. En effet, les manguiers refleurissaient et recommençaient à porter fruit...\n\nDéjà le souvenir du temps humide s'était évanoui dans le ciel gris et le vent âpre. L'eau qui emplit et décore la terre ne reviendrait pas avant mai. Et les vieux attendaient, en toussant et en se chauffant, la première pluie qui annonce le soleil fort et qui fait jaillir l'herbe dans la brousse noircie par les feux.\n\n— Robert DELAVIGNETTE, « Les paysans noirs, Stock.»"
               }
             ]
           }
-        ]
+        ],
+        "intro": "Texte de la dictée officielle (lecture audio non disponible hors SENPROF — fais-toi lire le texte par un proche ou ton professeur)."
       }
     ]
   },
@@ -1772,7 +1830,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 1 :\n1.1°/ On considère les réels suivants :\n$A = (2 − \\sqrt{5})(2 + \\sqrt{5})^2 et B = 3\\sqrt{12} − \\frac{1}{2}\\sqrt{108} − \\sqrt{8} \\times \\sqrt{2}.$\n$a = −3\\sqrt{3} + 4 ; b = −2 − \\sqrt{5} ; c = 2 + \\sqrt{5} ; d = 3\\sqrt{3} − 4.$\nParmi les réels 𝒂 ; b ; c et d, indique celui qui est égal à 𝐀 et celui qui est égal à 𝐁.\n1.2°/ On donne $𝑥 = \\frac{1}{3−2\\sqrt{2}} ; y = \\sqrt{\\frac{1}{2}} − \\sqrt{\\frac{3}{2}} ; z = \\sqrt{\\frac{1}{2}} + \\sqrt{\\frac{3}{2}}.$\n$a^\\circ/ Montre que x = −3 − 2\\sqrt{2}$\nb^\\circ/ Donne un encadrement de x à 10^{−1} prés sachant que 1,414\nc°/ Calcule y² et z².\n$d^\\circ/ Déduis de la question précédente que \\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}=\\sqrt{6}.$"
+                "text": "Exercice 1 :\n1.1°/ On considère les réels suivants :\n$A = (2 − \\sqrt{5})(2 + \\sqrt{5})^2 et B = 3\\sqrt{12} − \\frac{1}{2}\\sqrt{108} − \\sqrt{8} \\times \\sqrt{2}.$\n$a = −3\\sqrt{3} + 4 ; b = −2 − \\sqrt{5} ; c = 2 + \\sqrt{5} ; d = 3\\sqrt{3} − 4.$\nParmi les réels 𝒂 ; b ; c et d, indique celui qui est égal à 𝐀 et celui qui est égal à 𝐁.\n1.2°/ On donne $𝑥 = \\frac{1}{3−2\\sqrt{2}} ; y = \\sqrt{\\frac{1}{2}} − \\sqrt{\\frac{3}{2}} ; z = \\sqrt{\\frac{1}{2}} + \\sqrt{\\frac{3}{2}}.$\n$a^\\circ/ Montre que x = −3 − 2\\sqrt{2}$\nb^\\circ/ Donne un encadrement de x à 10^{−1} prés sachant que 1,414\nc°/ Calcule y² et z².\nd) Déduis de la question précédente que $\\sqrt{2 - \\sqrt{3}} + \\sqrt{2 + \\sqrt{3}} = \\sqrt{6}$."
               }
             ]
           }
@@ -1791,7 +1849,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "3.",
-                "body": "$♤ Encadrons x à 10^{-1} près :$\nOn a 1,414 < $\\sqrt{2}$ < 1,415\nIl vient < $\\sqrt{2}$ <\n⟺ < $\\sqrt{2}$ <\nPar suite < x <\nS oit < x <"
+                "body": "Encadrons $x$ à $10^{-1}$ près :\nOn a 1,414 < $\\sqrt{2}$ < 1,415\nIl vient < $\\sqrt{2}$ <\n⟺ < $\\sqrt{2}$ <\nPar suite < x <\nS oit < x <"
               },
               {
                 "ref": "4.",
@@ -1799,7 +1857,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "5.",
-                "body": "$♤ Déduisons que valeurs que \\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}=\\sqrt{6} :$\nOn a $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ =\nI l vient $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ = $\\sqrt{\\frac{1}{2}}$ $\\sqrt{\\frac{3}{2}}$ $\\sqrt{\\frac{1}{2}}$ $\\sqrt{\\frac{3}{2}}$ car\net\nA insi $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ = $\\sqrt{\\frac{3}{2}}$ = $\\sqrt{6}$"
+                "body": "Déduisons que $\\sqrt{2 - \\sqrt{3}} + \\sqrt{2 + \\sqrt{3}} = \\sqrt{6}$ :\nOn a $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ =\nI l vient $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ = $\\sqrt{\\frac{1}{2}}$ $\\sqrt{\\frac{3}{2}}$ $\\sqrt{\\frac{1}{2}}$ $\\sqrt{\\frac{3}{2}}$ car\net\nA insi $\\sqrt{2-\\sqrt{3}}+\\sqrt{2+\\sqrt{3}}$ = $\\sqrt{\\frac{3}{2}}$ = $\\sqrt{6}$"
               }
             ]
           }
@@ -1822,7 +1880,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 2 :\n2.1°/ On considère l’équation suivante : $0,2𝑦 − \\frac{1}{5}𝑥 = 0,8$\nParmi les couples suivants, trouve ceux qui sont solutions de l’équation précédente :\n$a^\\circ/ (0 ; −1) ; b^\\circ/ (0,5 ; \\frac{9}{2}) ; c^\\circ/ (𝜋 ; 7,14) ; d^\\circ/ (\\frac{−6}{7} ; \\frac{22}{7})$\n$Les solutions de l'équation 0,2𝑦 − \\frac{1}{5}𝑥 = 0,8 sont :$ les couples ⦿ ⦿ ⦿ ⦿ ⦿\n2.2°/ Résous dans $IR^2$ le système d’équation suivante : $\\begin{cases}x − y + 4 = 0 x − \\frac{3}{5}y = 0\\end{cases}$\n2.3°/ Dans la figure ci-contre, ACD est un triangle rectangle en C et (BE) est parallèle à (CD).\n$On donne : BC = 4 ; CD = 5 ; BE = 3$\n$On pose AB = m et AC = n$\na°/ Montre que les réels m et n vérifient le système d’équation : \\begincasesn = m + 4 5m − 3n = 0\\endcases\nb°/ Calcule m et n\nc^\\circ/ Calcule le cosinus de l'angle \\widehatBAE"
+                "text": "Exercice 2 :\n2.1°/ On considère l’équation suivante : $0,2𝑦 − \\frac{1}{5}𝑥 = 0,8$\nParmi les couples suivants, trouve ceux qui sont solutions de l’équation précédente :\n$a^\\circ/ (0 ; −1) ; b^\\circ/ (0,5 ; \\frac{9}{2}) ; c^\\circ/ (𝜋 ; 7,14) ; d^\\circ/ (\\frac{−6}{7} ; \\frac{22}{7})$\nLes solutions de l’équation $0,2y - \\frac{1}{5}x = 0,8$ sont : les couples ⦿ ⦿ ⦿ ⦿ ⦿\n2.2°/ Résous dans $IR^2$ le système d’équation suivante : $\\begin{cases}x − y + 4 = 0 x − \\frac{3}{5}y = 0\\end{cases}$\n2.3°/ Dans la figure ci-contre, ACD est un triangle rectangle en C et (BE) est parallèle à (CD).\n$On donne : BC = 4 ; CD = 5 ; BE = 3$\n$On pose AB = m et AC = n$\na°/ Montre que les réels m et n vérifient le système d’équation : \\begincasesn = m + 4 5m − 3n = 0\\endcases\nb°/ Calcule m et n\nc^\\circ/ Calcule le cosinus de l'angle \\widehatBAE"
               }
             ]
           }
@@ -2453,7 +2511,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         "id": "bfem-officiel-francais-orth-2020-p1",
         "title": "Français — Dictée / Orthographe — BFEM 2020 (Dictée)",
         "pointsLabel": "",
-        "introBlock": "Lecture / Pause Activer / Désactiver le son Plein écran Impossible d'accéder à la ressource audio ou vidéo à l'adresse :\nLa ressource n'est plus disponible ou vous n'êtes pas autorisé à y accéder. Veuillez vérifier votre accès puis recharger la vidéo .\nMariama Bâ [ * ] est née le 17 avril 1929 à Dakar au Sénégal .\nGlossaire Mariama Bâ\nMariama Bâ , née le 17 avril 1929 à Dakar ( Sénégal ), et morte dans la même ville le 17 août 1981 , est une femme de lettres sénégalaise. Elle est issue d'une famille Lébou musulmane. Dans son œuvre, elle critique les inégalités entre hommes et femmes dues à la tradition africaine. Féministe, elle milite pour une meilleure prise en compte des questions féminines. Elle est notamment fondatrice et présidente du Cercle Fémina. Elle est membre de la Fédération des associations féminines du Sénégal (FAFS). Mais aussi de l’Amicale Germaine Legoff, regroupant toutes les anciennes normaliennes.",
+        "introBlock": "Mariama Bâ est née le 17 avril 1929 à Dakar au Sénégal .\nGlossaire Mariama Bâ\nMariama Bâ , née le 17 avril 1929 à Dakar ( Sénégal ), et morte dans la même ville le 17 août 1981 , est une femme de lettres sénégalaise. Elle est issue d'une famille Lébou musulmane. Dans son œuvre, elle critique les inégalités entre hommes et femmes dues à la tradition africaine. Féministe, elle milite pour une meilleure prise en compte des questions féminines. Elle est notamment fondatrice et présidente du Cercle Fémina. Elle est membre de la Fédération des associations féminines du Sénégal (FAFS). Mais aussi de l’Amicale Germaine Legoff, regroupant toutes les anciennes normaliennes.",
         "images": [
           {
             "src": "https://senprof2.education.sn/%C3%89l%C3%A8ves/3.Moyen/4.Troisi%C3%A8me/PrepaBFEM/res/portrait_2006.png",
@@ -2462,26 +2520,27 @@ export const BFEM_PREPABFEM_OFFICIEL = [
         ],
         "parts": [
           {
-            "title": "",
+            "title": "Dictée : Le prétendant",
             "questions": [
               {
                 "num": "1.",
-                "text": "Dictée : ……… ………\n……… ……… - ……… ……… ……… ……… ……… ……… ……… ……… Daouda Dieng, ……… ……… , ……… ……… ……… ……… ……… ……… - ……… ……… ? Daouda Dieng ……… ……… ……… ……… . ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… . ……… , ……… ……… ……… ……… ……… ……… ……… . ……… ……… ……… ……… ……… ……… , ……… ……… , ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… ……… ……… , ……… ……… ……… ……… ……… .\nMariama Bâ, « Une Si longue lettre », éd. NEAS, pp 34-35"
+                "text": "Demande à un proche ou à ton professeur de te lire lentement le texte officiel ci-dessous (disponible dans le corrigé) puis écris-le sans faute d’orthographe ni de ponctuation.\nTitre à porter sur la copie : « Le prétendant » (Mariama Bâ, « Une Si longue lettre», éd. NEAS, pp 34-35)."
               }
             ]
           }
         ],
         "inkSolution": [
           {
-            "label": "Corrigé officiel (PrépaBFEM · SENPROF)",
+            "label": "Texte officiel de référence — Le prétendant",
             "items": [
               {
-                "ref": "",
-                "body": "Dictée :\n- Daouda Dieng, , - ? Daouda Dieng . , , , , . , . , , , , , .\nMariama Bâ, « Une Si longue lettre », éd. NEAS, pp 34-35"
+                "ref": "Dictée",
+                "body": "Pourquoi devrais-je suivre l'index de ma mère pointé sur Daouda Dieng, célibataire encore, mais trop mûr pour mes dix-huit hivernages ? Daouda Dieng savait forcer les cœurs. Cadeaux utiles pour ma mère, allant du sac de riz, appréciable en cette période de pénurie de guerre, jusqu'au don futile pour moi, enveloppé avec préciosité dans du papier enrubanné. Mais, je préférais l'homme à l'éternel complet kaki. Notre mariage se fit sans dot, sans faste, sous les regards désapprobateurs de mon père, devant l'indignation douloureuse de ma mère frustrée, sous les sarcasmes de mes sœurs surprises, dans notre ville muette d'étonnement.\n\n— Mariama Bâ, « Une Si longue lettre», éd. NEAS, pp 34-35"
               }
             ]
           }
-        ]
+        ],
+        "intro": "Texte de la dictée officielle (lecture audio non disponible hors SENPROF — fais-toi lire le texte par un proche ou ton professeur)."
       }
     ]
   },
@@ -2572,7 +2631,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 1 :\n1.1°/ Réponds par vrai ou faux dans chacun des cas suivants :\nⓐ. Si m , alors \\frac{𝑚}{\\sqrt{m^2}} = −1.\nⓑ. Les nombres 2 + $\\sqrt{3}$ et 2 − $\\sqrt{3}$ sont des inverses.\nⓒ. L’inverse de $\\sqrt{5}$ + 1 est $\\frac{4}{1 −\\sqrt{5}}$\n1.2°/ Soit m un entier relatif, on pose $𝑥 = 𝑚 − 2\\sqrt{6} et y = 𝑚 + 2\\sqrt{6}.$ Détermine 𝑚 pour que 𝑥 et 𝑦 sont inverses.\na°/ Exprime 𝑝 en fonction de 𝑞.\n$b^\\circ/ Déduis-en que p^2 = \\frac{𝑝}{q}.$\nc°/ Calcule p² et q².\n$d^\\circ/ Déduis-en une écriture simplifiée de E=\\sqrt{49+20\\sqrt{6}}+\\sqrt{49-20\\sqrt{6}}.$\nDéduisons une écriture simplifiée de E :\n$E=\\sqrt{49+20\\sqrt{6}}+\\sqrt{49-20\\sqrt{6}}$\nI l vient\nS électionne la lettre (🅿 ou 🅱 ou 🅵 ou 🅴 ou 🅼) correspondant à la bonne réponse\n$E=\\sqrt{p^2} + \\sqrt{2q}$\n| $E=\\sqrt{q^2} + \\sqrt{p^2}$\n| $E=\\sqrt{2p} + \\sqrt{2q}$\n| $E=\\sqrt{q^2} - \\sqrt{p^2}$\n| $E=\\sqrt{2p} + \\sqrt{q^2}$"
+                "text": "Exercice 1 :\n1.1°/ Réponds par vrai ou faux dans chacun des cas suivants :\nⓐ. Si m , alors \\frac{𝑚}{\\sqrt{m^2}} = −1.\nⓑ. Les nombres 2 + $\\sqrt{3}$ et 2 − $\\sqrt{3}$ sont des inverses.\nⓒ. L’inverse de $\\sqrt{5}$ + 1 est $\\frac{4}{1 −\\sqrt{5}}$\n1.2°/ Soit m un entier relatif, on pose $𝑥 = 𝑚 − 2\\sqrt{6} et y = 𝑚 + 2\\sqrt{6}.$ Détermine 𝑚 pour que 𝑥 et 𝑦 sont inverses.\na°/ Exprime 𝑝 en fonction de 𝑞.\nb) Déduis-en que $p^2 = \\frac{p}{q}$.\nc°/ Calcule p² et q².\nd) Déduis-en une écriture simplifiée de $E = \\sqrt{49 + 20\\sqrt{6}} + \\sqrt{49 - 20\\sqrt{6}}$.\nDéduisons une écriture simplifiée de E :\n$E=\\sqrt{49+20\\sqrt{6}}+\\sqrt{49-20\\sqrt{6}}$\nI l vient\nS électionne la lettre (🅿 ou 🅱 ou 🅵 ou 🅴 ou 🅼) correspondant à la bonne réponse\n$E=\\sqrt{p^2} + \\sqrt{2q}$\n| $E=\\sqrt{q^2} + \\sqrt{p^2}$\n| $E=\\sqrt{2p} + \\sqrt{2q}$\n| $E=\\sqrt{q^2} - \\sqrt{p^2}$\n| $E=\\sqrt{2p} + \\sqrt{q^2}$"
               }
             ]
           }
@@ -2599,7 +2658,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "5.",
-                "body": "$Déduisons que p^2 = \\frac{𝑝}{q} :$\nD'après la question a°/, p=\nI l vient = ( )\nS oit ="
+                "body": "Déduisons que $p^2 = \\frac{p}{q}$ :\nD'après la question a°/, p=\nI l vient = ( )\nS oit ="
               },
               {
                 "ref": "6.",
@@ -2911,7 +2970,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
             "questions": [
               {
                 "num": "",
-                "text": "Exercice 4 :\nAu laboratoire, un groupe d'élèves réalise une expérience pour déterminer la résistance R 1 d'un résistor. Il réalise un circuit série fermé, comportant un générateur, le résistor en question, un Interrupteur, un ampèremètre, un voltmètre et des fils de connexion. L'intensité du courant qui traverse le résistor est I=3A et la tension aux bornes du résistor est U=120V.\n4.1°/ Schématise le circuit série réalisé.\nSchéma du circuit en série réalisé :\n4.2°/ Énonce la loi d'Ohm pour un conducteur ohmique et donne son expression.\n4.3°/ Trouve la valeur de la résistance $R_1$ du résistor.\nI ndication ( Relation ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « E xpression ou F ormule de calcul (Trous 2 à 4) [ * ] »\nI ndication ( Finalement ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule de calcul (Trous 2 à 4) [ * ] » = « V aleur [ * ] » et « Unité [ * ] »\n4.4°/ On associe au résistor de résistance $R_1$ un autre résistor de résistance $R_2.$ La résistance à l'association de $R_1 et R_2$ est alors $R_e=20Ω.$\n4.4.1°/ Les deux résistors sont-ils associés en série ou en parallèle ? Justifie ta réponse.\n4.4.2^\\circ/ Détermine la valeur de la résistance $R_2$.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\n$La valeur de la résistance R_2 :$\nJ ' indique la démarche (❶ - ❷ - ❸) qui me mène au calcul de R 2 R eq = R 1 + R 2\n| $\\frac{1}{R_{eq}}$ = $\\frac{1}{R_1}$ + $\\frac{1}{R_2}$\n| Soit R 2 = R eq - R 2\n| Soit R 2 = $\\frac{R_{eq} \\times R_1}{R_1 - R_{eq}}$\n| $\\frac{1}{R_2}$ = $\\frac{1}{R_{eq}}$ - $\\frac{1}{R_1}$\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nUnité SI\n7 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nValeur Numérique\n6 e Trou : Tu saisis la valeur numérique de la grandeur physique !"
+                "text": "Exercice 4 :\nAu laboratoire, un groupe d'élèves réalise une expérience pour déterminer la résistance R 1 d'un résistor. Il réalise un circuit série fermé, comportant un générateur, le résistor en question, un Interrupteur, un ampèremètre, un voltmètre et des fils de connexion. L'intensité du courant qui traverse le résistor est I=3A et la tension aux bornes du résistor est U=120V.\n4.1°/ Schématise le circuit série réalisé.\nSchéma du circuit en série réalisé :\n4.2°/ Énonce la loi d'Ohm pour un conducteur ohmique et donne son expression.\n4.3°/ Trouve la valeur de la résistance $R_1$ du résistor.\nI ndication ( Relation ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « E xpression ou F ormule de calcul (Trous 2 à 4) [ * ] »\nI ndication ( Finalement ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « F ormule de calcul (Trous 2 à 4) [ * ] » = « V aleur [ * ] » et « Unité [ * ] »\n4.4°/ On associe au résistor de résistance $R_1$ un autre résistor de résistance $R_2.$ La résistance à l'association de $R_1 et R_2$ est alors $R_e=20Ω.$\n4.4.1°/ Les deux résistors sont-ils associés en série ou en parallèle ? Justifie ta réponse.\n4.4.2^\\circ/ Détermine la valeur de la résistance $R_2$.\nI ndication ( trous ) [ * ] : | « S ymbole Grandeur Physique [ * ] » = « V aleur Numérique [ * ] » et « S ymbole Unité [ * ] »\nLa valeur de la résistance $R_2$ :\nJ ' indique la démarche (❶ - ❷ - ❸) qui me mène au calcul de R 2 R eq = R 1 + R 2\n| $\\frac{1}{R_{eq}}$ = $\\frac{1}{R_1}$ + $\\frac{1}{R_2}$\n| Soit R 2 = R eq - R 2\n| Soit R 2 = $\\frac{R_{eq} \\times R_1}{R_1 - R_{eq}}$\n| $\\frac{1}{R_2}$ = $\\frac{1}{R_{eq}}$ - $\\frac{1}{R_1}$\nGlossaire Comment compléter les trous correctement !\nAvant de commencer prends le temps de t'approprier la méthode de remplissage du formulaire !\nParcours alors la ligne en pointant le curseur successivement sur les mots « Grandeur Physique », « Formule Chimique » (s'il y a lieu), « Valeur Numérique », « Unité » (s'il y a lieu) !\nBonne chance !\nGrandeur Physique\n1 er Trou : Tu saisis le symbole de la grandeur physique !\nUnité SI\n6 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nUnité SI\n7 e Trou : Tu saisis le symbole de l'unité SI de la grandeur physique !\nValeur Numérique\n2 e , 3 e , 4 e Trous : Tu saisis l'expression littérale ou la formule de calcul de la grandeur physique !\nValeur Numérique\n5 e Trou : Tu saisis la valeur numérique de la grandeur physique !\nValeur Numérique\n6 e Trou : Tu saisis la valeur numérique de la grandeur physique !"
               }
             ]
           }
@@ -2926,7 +2985,7 @@ export const BFEM_PREPABFEM_OFFICIEL = [
               },
               {
                 "ref": "2.",
-                "body": "$La résistance R_1 du résistor :$\nD'après la on a : =\n⇔ Finalement R 1 = ="
+                "body": "La résistance $R_1$ du résistor :\nD'après la on a : =\n⇔ Finalement R 1 = ="
               },
               {
                 "ref": "3.",
