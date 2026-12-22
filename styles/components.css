@@ -5897,6 +5897,29 @@ body.cs-drawer-locked {
   height: auto;
 }
 
+.ar-images-grid {
+  display: grid;
+  gap: 0.85rem;
+  margin-block: 0.85rem;
+}
+
+.ar-figure--img {
+  margin: 0;
+}
+
+.ar-figure img,
+.ar-figure-img,
+.ar-images-grid img {
+  max-height: 360px;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin: 12px auto;
+  display: block;
+  border-radius: 6px;
+}
+
 .ar-figure-caption {
   margin-top: 0.55rem;
   font-size: 0.85rem;

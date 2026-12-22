@@ -259,7 +259,11 @@ function htmlFragmentToText(fragment, mode = 'statement') {
     .split('\n')
     .map((l) =>
       l
-        .replace(/^Consigne\s+/i, '')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/^Consigne\s*:?\s+/i, '')
+        .replace(/(?:\$?\s*\\frac\{\d+\}\{\d+\}\s*\$?|\b\d+\s*\/\s*\d+)\s*(?:précédent|suivant)(?:\s+(?:précédent|suivant))*\s*$/gi, '')
+        .replace(/\bprécédent\s+suivant\b/gi, '')
         .replace(/\|\s*$/g, '')
         .replace(/\s+/g, ' ')
         .trim()
@@ -271,7 +275,7 @@ function htmlFragmentToText(fragment, mode = 'statement') {
     })
     .filter((l) => {
       if (!l) return false;
-      if (/^(?:Consigne|précédent|suivant|Validez votre évaluation|Consulter les solutions|Sélectionnez la couleur de votre marqueur|\d+\s*\/\s*\d+)$/i.test(l)) return false;
+      if (/^(?:Consigne\s*:?|précédent|suivant|précédent\s+suivant|Validez votre évaluation|Consulter les solutions|Sélectionnez la couleur de votre marqueur|\d+\s*\/\s*\d+|\$?\\frac\{\d+\}\{\d+\}\$?)$/i.test(l)) return false;
       if (/^Vous avez fini l['’]évaluation/i.test(l)) return false;
       return true;
     });
