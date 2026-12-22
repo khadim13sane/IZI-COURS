@@ -17,7 +17,6 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import Link from 'next/link';
 import { api, ApiError } from '@/lib/api';
 import { useAuth, useUser } from '@/contexts/AuthContext';
 import { useToast } from '@/contexts/ToastContext';
@@ -35,11 +34,7 @@ export default function SettingsPage() {
   const [error, setError] = useState<string | null>(null);
 
   if (!user) {
-    return (
-      <main className="mx-auto flex min-h-screen max-w-md flex-col items-center justify-center gap-2 px-4">
-        <p className="text-sm text-gray-600">Chargement…</p>
-      </main>
-    );
+    return <p className="text-sm text-gray-600">Chargement…</p>;
   }
 
   const hasPassword = user.hasPassword;
@@ -98,7 +93,7 @@ export default function SettingsPage() {
   }
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-md flex-col gap-8 px-4 py-12">
+    <div className="flex max-w-xl flex-col gap-8">
       <header className="flex flex-col gap-1">
         <h1 className="text-2xl font-bold">Paramètres</h1>
         <p className="text-sm text-gray-600">Connecté en tant que {user.email}</p>
@@ -195,10 +190,6 @@ export default function SettingsPage() {
           )}
         </div>
       </section>
-
-      <Link href="/dashboard" className="text-center text-sm text-gray-600 underline">
-        Retour au dashboard
-      </Link>
-    </main>
+    </div>
   );
 }

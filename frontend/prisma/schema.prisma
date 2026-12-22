@@ -21,6 +21,9 @@ model User {
   // Optional display name — populated from OAuth profile on first sign-in.
   // Email/password users can fill it later via /api/auth/me PATCH (future).
   name              String?
+  // Prénom / nom saisis à l'inscription (le champ `name` reste le nom affiché OAuth).
+  firstName         String?
+  lastName          String?
   // Optional avatar URL — populated from OAuth profile on first sign-in.
   avatarUrl         String?
   // App-wide role. USER is the default; ADMIN unlocks /admin back-office;
@@ -42,6 +45,7 @@ model User {
   withdrawals       Withdrawal[]
   oauthAccounts     OAuthAccount[]
   adminActions      AdminAction[]
+  subscriptions     Subscription[]
 
   // Multi-tenancy is opt-in per project: by default no resource is org-scoped.
   // Apps that need it (marketplace, B2B SaaS, classifieds) wire owner relations
@@ -331,4 +335,22 @@ model Withdrawal {
   @@index([userId, requestedAt])
   @@index([status, requestedAt])
   @@index([provider, providerPayoutId])
+}
+
+// Souscription récurrente d'un utilisateur à un plan (voir lib/subscription-plans.ts).
+// Le paiement passe par Order (Bictorys) ; la souscription porte le cycle de vie.
+model Subscription {
+  id                 String    @id @default(cuid())
+  userId             String
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan               String // FREE | PRO | BUSINESS
+  status             String    @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED
+  currentPeriodStart DateTime  @default(now())
+  currentPeriodEnd   DateTime
+  canceledAt         DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+
+  @@index([userId, status])
+  @@index([status, currentPeriodEnd])
 }

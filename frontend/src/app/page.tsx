@@ -91,6 +91,27 @@ export default function Home() {
         </p>
       </section>
 
+      <nav aria-label="Accès rapide" className="mt-8 flex flex-wrap gap-3 text-sm">
+        <a
+          href="/login"
+          className="rounded-lg bg-indigo-600 px-4 py-2 font-medium text-white hover:bg-indigo-700"
+        >
+          Se connecter
+        </a>
+        <a
+          href="/signup"
+          className="rounded-lg border border-slate-300 px-4 py-2 font-medium hover:bg-slate-50"
+        >
+          Créer un compte
+        </a>
+        <a
+          href="/dashboard"
+          className="rounded-lg border border-slate-300 px-4 py-2 font-medium hover:bg-slate-50"
+        >
+          Tableau de bord
+        </a>
+      </nav>
+
       {/* ─── Live backend probes ──────────────────────────────────────── */}
       <section className="mt-10">
         <h2 className="text-xl font-semibold">Backend status</h2>

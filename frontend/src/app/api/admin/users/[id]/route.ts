@@ -18,6 +18,8 @@ const USER_SELECT = {
   id: true,
   email: true,
   name: true,
+  firstName: true,
+  lastName: true,
   avatarUrl: true,
   role: true,
   status: true,

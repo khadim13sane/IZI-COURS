@@ -20,6 +20,8 @@ export const runtime = 'nodejs';
 
 import 'server-only';
 import { NextResponse, type NextRequest } from 'next/server';
+import { z } from 'zod';
+import { verifyCsrf } from '@/lib/server/auth';
 import { requireAuth } from '@/lib/server/middleware';
 import { prisma } from '@/lib/server/prisma';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
@@ -45,6 +47,11 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
         createdAt: true,
         updatedAt: true,
         passwordHash: true,
+        name: true,
+        firstName: true,
+        lastName: true,
+        avatarUrl: true,
+        role: true,
         oauthAccounts: { select: { provider: true } },
       },
     });
@@ -70,10 +77,47 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
           ? dbUser.updatedAt.toISOString()
           : dbUser.updatedAt
         : null,
+      name: dbUser?.name ?? null,
+      firstName: dbUser?.firstName ?? null,
+      lastName: dbUser?.lastName ?? null,
+      avatarUrl: dbUser?.avatarUrl ?? null,
+      role: dbUser?.role ?? 'USER',
       hasPassword: !!dbUser?.passwordHash,
       linkedProviders: (dbUser?.oauthAccounts ?? []).map((a) => a.provider),
     };
 
+    return NextResponse.json({ user }, { status: 200, headers: { 'x-request-id': ctx.requestId } });
+  });
+}
+
+// PATCH /api/auth/me — met à jour le profil (prénom / nom).
+const ProfileBody = z.object({
+  firstName: z.string().trim().min(1).max(80),
+  lastName: z.string().trim().min(1).max(80),
+});
+
+export async function PATCH(req: NextRequest): Promise<NextResponse> {
+  const ctx = makeRequestContext(req.headers);
+  return withRequestContext(ctx, async () => {
+    const csrfFail = verifyCsrf(req);
+    if (csrfFail) return csrfFail;
+
+    const auth = await requireAuth(req.headers.get('authorization'));
+    if (auth instanceof NextResponse) return auth;
+
+    const parsed = ProfileBody.safeParse(await req.json().catch(() => null));
+    if (!parsed.success) {
+      return NextResponse.json(
+        { error: 'VALIDATION_FAILED', message: 'Prénom et nom requis (80 caractères max).' },
+        { status: 400, headers: { 'x-request-id': ctx.requestId } },
+      );
+    }
+    const { firstName, lastName } = parsed.data;
+    const user = await prisma.user.update({
+      where: { id: auth.user.sub },
+      data: { firstName, lastName, name: `${firstName} ${lastName}` },
+      select: { firstName: true, lastName: true, name: true },
+    });
     return NextResponse.json({ user }, { status: 200, headers: { 'x-request-id': ctx.requestId } });
   });
 }

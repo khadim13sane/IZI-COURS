@@ -9,7 +9,7 @@ const CSRF_STORAGE_KEY = `${COOKIE_PREFIX}-csrf`;
 
 export const BACKEND_URL = API_URL;
 
-function getCsrfToken(): string | null {
+export function getCsrfToken(): string | null {
   if (typeof window === 'undefined') return null;
   const fromStorage = localStorage.getItem(CSRF_STORAGE_KEY);
   if (fromStorage) return fromStorage;

@@ -29,6 +29,8 @@ const USER_SELECT = {
   id: true,
   email: true,
   name: true,
+  firstName: true,
+  lastName: true,
   avatarUrl: true,
   role: true,
   status: true,
@@ -60,6 +62,8 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
             OR: [
               { email: { contains: q, mode: 'insensitive' } },
               { name: { contains: q, mode: 'insensitive' } },
+              { firstName: { contains: q, mode: 'insensitive' } },
+              { lastName: { contains: q, mode: 'insensitive' } },
             ],
           }
         : {}),

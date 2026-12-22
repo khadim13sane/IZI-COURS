@@ -154,6 +154,8 @@ describe('/api/admin/users [Wave 1] — list', () => {
     expect(where?.['OR']).toEqual([
       { email: { contains: 'Foo', mode: 'insensitive' } },
       { name: { contains: 'Foo', mode: 'insensitive' } },
+      { firstName: { contains: 'Foo', mode: 'insensitive' } },
+      { lastName: { contains: 'Foo', mode: 'insensitive' } },
     ]);
   });
 
