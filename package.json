@@ -2,7 +2,7 @@
   "name": "daraji-izikit",
   "private": true,
   "engines": {
-    "node": ">=20",
+    "node": ">=20.19",
     "pnpm": ">=9"
   },
   "scripts": {
