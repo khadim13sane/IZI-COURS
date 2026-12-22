@@ -69,8 +69,7 @@ export class JobQueue<T> {
   private readonly visibilityMs: number;
   private readonly retryDelaysMs: readonly number[];
   private readonly onDeadLetter:
-    | ((job: QueueJob<T>, err: unknown) => void | Promise<void>)
-    | undefined;
+    ((job: QueueJob<T>, err: unknown) => void | Promise<void>) | undefined;
 
   constructor(options: JobQueueOptions<T>) {
     this.redis = options.redis;

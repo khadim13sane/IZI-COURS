@@ -155,8 +155,7 @@ describe('/api/admin/withdrawals [Wave 1] — list', () => {
     );
     const args = prismaMock.withdrawal.findMany.mock.calls[0]?.[0];
     const where = args?.where as
-      | { requestedAt?: { gte?: Date; lte?: Date }; createdAt?: unknown }
-      | undefined;
+      { requestedAt?: { gte?: Date; lte?: Date }; createdAt?: unknown } | undefined;
     // Must bind to requestedAt — not createdAt (model has no createdAt)
     expect(where?.requestedAt?.gte).toBeInstanceOf(Date);
     expect(where?.requestedAt?.lte).toBeInstanceOf(Date);
