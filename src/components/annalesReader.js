@@ -642,8 +642,9 @@ export function renderAnnalesReader(rawPaperId) {
   const sourceText =
     paper.sourceLabel ||
     paper.sourceNotice ||
-    (paper.exam === 'BFEM' ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN' : null) ||
-    'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)';
+    (paper.exam === 'BFEM'
+      ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
+      : 'Sujet d’entraînement type BAC · Corrigé DaradjiSN');
   const durationBtnLabel = formatChrono((paper.durationMinutes || 120) * 60).slice(0, 5).replace(':', 'h');
 
   return `

@@ -73,13 +73,18 @@ export function normalizeAnnalePaper(paper) {
     seriesCodes,
     coefficient,
     sessionLabel: paper.sessionLabel || 'Session normale · 1er groupe',
-    statusLabel: paper.exam === 'BFEM' ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN' : 'Sujet + Corrigé détaillé',
-    // BFEM : aucun sujet n'est vérifié par PDF officiel, mention d'entraînement imposée.
+    statusLabel:
+      paper.exam === 'BFEM'
+        ? /senprof2\.education\.sn/i.test(paper.sourceUrl || '')
+          ? paper.statusLabel || 'Sujet officiel PrépaBFEM · Corrigé SENPROF'
+          : 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
+        : paper.statusLabel || 'Sujet d’entraînement type BAC · Corrigé détaillé',
     sourceNotice:
       paper.exam === 'BFEM'
-        ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
-        : paper.sourceNotice ||
-          'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)'
+        ? /senprof2\.education\.sn/i.test(paper.sourceUrl || '')
+          ? paper.sourceNotice || 'Source officielle : PrépaBFEM · SENPROF (MEN Sénégal · CC BY-SA 4.0)'
+          : 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
+        : paper.sourceNotice || 'Sujet d’entraînement type BAC · Corrigé DaradjiSN'
   };
 }
 

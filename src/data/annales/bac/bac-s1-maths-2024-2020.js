@@ -23,7 +23,7 @@ export const BAC_S1_MATHS_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S1 — Mathématiques · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique diophantienne (5 pts), Similitude directe complexe (4 pts) et Problème équation différentielle & f(x) = x e^(-x) (11 pts).',
   exercises: [
@@ -91,7 +91,7 @@ export const BAC_S1_MATHS_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S1 — Mathématiques · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S1 (Coef 8 · 4h) : Congruences et Fermat (5 pts), Probabilités (4 pts) et Problème f(x) = ln(e^x + 1) (11 pts).',
   exercises: [
@@ -158,7 +158,7 @@ export const BAC_S1_MATHS_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S1 — Mathématiques · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S1 (Coef 8 · 4h) : Racines quatrièmes complexes (5 pts), PGCD/PPCM (4 pts) et Problème f(x) = x - ln(x^2 + 1) (11 pts).',
   exercises: [
@@ -222,7 +222,7 @@ export const BAC_S1_MATHS_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S1 — Mathématiques · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S1 (Coef 8 · 4h) : Suite récurrente et récurrence (5 pts), Rotation complexe (4 pts) et Problème f(x) = (e^x - 1)/(e^x + 1) (11 pts).',
   exercises: [
@@ -287,7 +287,7 @@ export const BAC_S1_MATHS_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S1 — Mathématiques · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique (5 pts), Probabilités (4 pts) et Problème f(x) = x / ln(x) (11 pts).',
   exercises: [

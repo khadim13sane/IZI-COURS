@@ -65,14 +65,14 @@ export const BAC_PHILO_2025 = {
   seriesCodes: ['L1', 'L2'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
+  statusLabel: 'Sujet d’entraînement type BAC · Corrigé détaillé',
   title: 'Annales du BAC L1/L2 — Philosophie · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
   coefficient: 6,
   totalPoints: 20,
   isFree: false,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète de Philosophie au Baccalauréat (Sénégal) : 3 sujets au choix (2 Dissertations + 1 Commentaire de texte philosophique) avec corrigés professeurs intégraux en 6 blocs.',
   exercises: [
@@ -307,14 +307,14 @@ export const BAC_L_HG_2025 = {
   seriesCodes: ['L1', 'L2'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
+  statusLabel: 'Sujet d’entraînement type BAC · Corrigé détaillé',
   title: 'Annales du BAC L1/L2 — Histoire-Géographie · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
   coefficient: 6,
   totalPoints: 20,
   isFree: false,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC L1/L2 (4h · Coeff 6) : Dissertation d’Histoire (Guerre froide et émergence du Tiers-Monde) et Étude de documents de Géographie (Intégration économique de la CEDEAO).',
   exercises: [
@@ -426,14 +426,14 @@ export const BAC_G_ECO_2025 = {
   seriesCodes: ['G'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
-  statusLabel: 'Sujet officiel · Corrigé détaillé',
+  statusLabel: 'Sujet d’entraînement type BAC · Corrigé détaillé',
   title: 'Annales du BAC G — Économie & Gestion · Session 2025',
   durationMinutes: 240,
   durationLabel: '4 h 00',
   coefficient: 8,
   totalPoints: 20,
   isFree: false,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC Série G (4h · Coeff 5) : Exercice 1 (Comptabilité analytique — coût de revient et seuil de rentabilité en FCFA) et Exercice 2 (Économie générale — balance commerciale).',
   exercises: [
@@ -474,26 +474,11 @@ export const BAC_G_ECO_2025 = {
   ]
 };
 
-export const BAC_STRUCTURED_PAPERS = [
-  ...BAC_S2_MATHS_PAPERS,
+const BAC_OFFICIAL_PAPERS_ALL = [
   BAC_S1_MATHS_2025_OFFICE,
   BAC_S2_MATHS_2025_OFFICE,
   BAC_S2_PC_2025_OFFICE,
   BAC_S2_SVT_2025_OFFICE,
-  ...BAC_S1_MATHS_ARCHIVE,
-  ...BAC_S2_PC_PAPERS,
-  ...BAC_S1_PC_PAPERS,
-  ...BAC_S2_SVT_ARCHIVE,
-  ...BAC_S1_SVT_PAPERS,
-  ...BAC_S_TRONC_LETTRES,
-  ...BAC_S_TRONC_ANGLAIS,
-  BAC_PHILO_2025,
-  ...BAC_L_PHILO_2024_2022,
-  ...BAC_L_PHILO_2021_2020,
-  ...BAC_L_FRANCAIS_2025_2023,
-  ...BAC_L_FRANCAIS_2022_2020,
-  ...BAC_L_HG_2025_2023,
-  ...BAC_L_HG_2022_2020,
   BAC_L_ANGLAIS_2025_OFFICE,
   BAC_L_FRANCAIS_2026_OFFICE,
   BAC_L_PHILO_2026_OFFICE,
@@ -517,9 +502,51 @@ export const BAC_STRUCTURED_PAPERS = [
   BAC_S3_ANGLAIS_2025_OFFICE,
   BAC_S_PHILO_2025_OFFICE,
   BAC_S1_PC_2025_OFFICE,
-  ...BAC_OFFICIAL_PDF_2020_2024,
+  ...BAC_OFFICIAL_PDF_2020_2024
+];
+
+const BAC_TRAINING_PAPERS_RAW = [
+  ...BAC_S2_MATHS_PAPERS,
+  ...BAC_S1_MATHS_ARCHIVE,
+  ...BAC_S2_PC_PAPERS,
+  ...BAC_S1_PC_PAPERS,
+  ...BAC_S2_SVT_ARCHIVE,
+  ...BAC_S1_SVT_PAPERS,
+  ...BAC_S_TRONC_LETTRES,
+  ...BAC_S_TRONC_ANGLAIS,
+  BAC_PHILO_2025,
+  ...BAC_L_PHILO_2024_2022,
+  ...BAC_L_PHILO_2021_2020,
+  ...BAC_L_FRANCAIS_2025_2023,
+  ...BAC_L_FRANCAIS_2022_2020,
+  ...BAC_L_HG_2025_2023,
+  ...BAC_L_HG_2022_2020,
   ...BAC_L_ANGLAIS_2024_2022,
   ...BAC_L2_MATHS_2025_2022,
   BAC_G_ECO_2025,
   ...BAC_G_ECO_GESTION_2024_2022
+];
+
+function normBacSubj(s) {
+  const x = String(s || '').toLowerCase();
+  if (x === 'pc' || x === 'physique-chimie') return 'physique-chimie';
+  if (x === 'maths' || x === 'mathematiques') return 'maths';
+  if (x === 'fr' || x === 'francais') return 'francais';
+  return x;
+}
+
+// Exclut tout sujet d'entraînement BAC déjà couvert par une Sujet d’entraînement type BAC Office du Bac (même année, matière et série).
+const BAC_TRAINING_DEDUPED = BAC_TRAINING_PAPERS_RAW.filter((tr) => {
+  const trSubj = normBacSubj(tr.subjectId);
+  const trSeries = new Set((tr.seriesCodes || []).map((s) => s.toUpperCase()));
+  return !BAC_OFFICIAL_PAPERS_ALL.some((of) => {
+    if (of.year !== tr.year || normBacSubj(of.subjectId) !== trSubj) return false;
+    if (/^bac-la-|^bac-s3-|^bac-s2a-|^bac-s1a-/i.test(of.id)) return false;
+    return (of.seriesCodes || []).some((s) => trSeries.has(String(s).toUpperCase()));
+  });
+});
+
+export const BAC_STRUCTURED_PAPERS = [
+  ...BAC_OFFICIAL_PAPERS_ALL,
+  ...BAC_TRAINING_DEDUPED
 ];

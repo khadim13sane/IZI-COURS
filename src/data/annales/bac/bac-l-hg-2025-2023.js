@@ -25,7 +25,7 @@ const makeLHG = (year, description, exercises) => ({
   isFree: year === 2025,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: `Annales du BAC L1/L2 — Histoire-Géographie · Session ${year}`,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description,
   exercises
 });

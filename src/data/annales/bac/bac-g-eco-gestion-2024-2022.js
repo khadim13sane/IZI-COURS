@@ -24,7 +24,7 @@ const makeGEco = (year, description, exercises) => ({
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: `Annales du BAC G — Économie, Comptabilité-Gestion & Maths financières · Session ${year}`,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description,
   exercises
 });

@@ -23,7 +23,7 @@ const makeS1Svt = (cfg) => ({
   isFree: cfg.year === 2025,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: `Annales du BAC S1 — SVT · Session ${cfg.year}`,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description: cfg.description,
   exercises: cfg.exercises
 });

@@ -47,7 +47,7 @@ const makeS2Svt = (cfg) => ({
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: `Annales du BAC S2 — SVT · Session ${cfg.year}`,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description: cfg.description,
   exercises: cfg.exercises
 });

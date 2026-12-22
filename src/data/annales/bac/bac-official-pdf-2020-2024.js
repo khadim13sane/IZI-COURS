@@ -14,8 +14,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Anglais",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -45,7 +43,8 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Anglais",
     "series": "Terminale S1/S2",
     "seriesCodes": [
-      "S1"
+      "S1",
+      "S2"
     ],
     "year": 2024,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -131,8 +130,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Français",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -190,8 +187,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Histoire-Géographie",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -281,8 +276,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Mathématiques",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -341,8 +334,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Philosophie",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -598,8 +589,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Français",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -658,7 +647,8 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Français",
     "series": "Terminale S1A/S2A",
     "seriesCodes": [
-      "S1"
+      "S1",
+      "S2"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -686,10 +676,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Français",
     "series": "Terminale STIDD",
     "seriesCodes": [
-      "S1",
-      "S2",
-      "L1",
-      "L2"
+      "STIDD"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -717,10 +704,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Mathématiques",
     "series": "Terminale F6",
     "seriesCodes": [
-      "S1",
-      "S2",
-      "L1",
-      "L2"
+      "F6"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -777,8 +761,6 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Mathématiques",
     "series": "Terminale LA",
     "seriesCodes": [
-      "S1",
-      "S2",
       "L1",
       "L2"
     ],
@@ -864,10 +846,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Mathématiques",
     "series": "Terminale STIDD",
     "seriesCodes": [
-      "S1",
-      "S2",
-      "L1",
-      "L2"
+      "STIDD"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -923,10 +902,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Physique-Chimie",
     "series": "Terminale F6",
     "seriesCodes": [
-      "S1",
-      "S2",
-      "L1",
-      "L2"
+      "F6"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",
@@ -954,10 +930,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "subjectLabel": "Physique-Chimie",
     "series": "Terminale STIDD",
     "seriesCodes": [
-      "S1",
-      "S2",
-      "L1",
-      "L2"
+      "STIDD"
     ],
     "year": 2023,
     "sessionLabel": "Session normale de juillet · 1er groupe",

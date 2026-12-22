@@ -40,7 +40,7 @@ export const BAC_S2_MATHS_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Mathématiques · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 sur 20 points : Nombres complexes (5 pts), Suite arithmético-géométrique (4 pts) et Problème d’Analyse f(x) = x - 2 + ln(x) (11 pts).',
   exercises: [
@@ -123,7 +123,7 @@ export const BAC_S2_MATHS_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Mathématiques · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 sur 20 points : Loi binomiale (5 pts), Nombres complexes (4 pts) et Problème f(x) = 2x - 1 - e^x (11 pts).',
   exercises: [
@@ -194,7 +194,7 @@ export const BAC_S2_MATHS_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Mathématiques · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 sur 20 points : Statistiques à deux variables (5 pts), Racines cubiques complexes (4 pts) et Problème f(x) = ln(x)/x avec courbe SVG (11 pts).',
   exercises: [
@@ -268,7 +268,7 @@ export const BAC_S2_MATHS_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Mathématiques · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 sur 20 points : Suite récurrente (5 pts), Tirage simultané (4 pts) et Problème f(x) = (2 - x)e^x (11 pts).',
   exercises: [
@@ -334,7 +334,7 @@ export const BAC_S2_MATHS_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Mathématiques · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 sur 20 points : Polynôme complexe (5 pts), Probabilités conditionnelles (4 pts) et Problème f(x) = x + 1 - 2ln(x) (11 pts).',
   exercises: [

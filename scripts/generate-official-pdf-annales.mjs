@@ -38,12 +38,16 @@ function isRemplacement(entry) {
 
 function mapSeriesCodes(serie) {
   const s = String(serie || '').toUpperCase();
+  if (s === 'LA' || s.includes('L-AR')) return ['L1', 'L2'];
+  if (s.includes('S1') && s.includes('S2')) return ['S1', 'S2'];
   if (s.includes('S1')) return ['S1'];
   if (s.includes('S2')) return ['S2'];
   if (s === 'S' || s.includes('S3')) return ['S1', 'S2'];
   if (s.includes('L2')) return ['L2'];
   if (s.includes('L1') || s === 'L') return ['L1', 'L2'];
   if (s.includes('STEG') || s === 'G') return ['G'];
+  if (s.includes('STIDD')) return ['STIDD'];
+  if (s.includes('F6')) return ['F6'];
   return ['S1', 'S2', 'L1', 'L2'];
 }
 

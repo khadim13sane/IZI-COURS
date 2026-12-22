@@ -39,7 +39,7 @@ export const BAC_S2_PC_2024 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Physique-Chimie · Session 2024',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 (3h · Coef 6) : Cinétique chimique, Alcools, Plan incliné, Circuit RLC série (SVG) et Pendule élastique.',
   exercises: [
@@ -137,7 +137,7 @@ export const BAC_S2_PC_2023 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Physique-Chimie · Session 2023',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 (3h · Coef 6) : Dosage base faible, Saponification, Satellite géostationnaire, Force de Laplace et Effet photoélectrique.',
   exercises: [
@@ -232,7 +232,7 @@ export const BAC_S2_PC_2022 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Physique-Chimie · Session 2022',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 (3h · Coef 6) : Acide fort/base forte, Amines, Chute libre, Dipôle RC et Interférences lumineuses.',
   exercises: [
@@ -327,7 +327,7 @@ export const BAC_S2_PC_2021 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Physique-Chimie · Session 2021',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 (3h · Coef 6) : Acides aminés, Cinétique, Champ électrique, Auto-induction RL et Énergie de liaison nucléaire.',
   exercises: [
@@ -422,7 +422,7 @@ export const BAC_S2_PC_2020 = {
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: 'Annales du BAC S2 — Physique-Chimie · Session 2020',
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
     'Épreuve complète BAC S2 (3h · Coef 6) : Acide benzoïque, Hydratation des alcènes, Pendule simple, Induction magnétique et Niveaux d’énergie de l’hydrogène.',
   exercises: [

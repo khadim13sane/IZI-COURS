@@ -24,7 +24,7 @@ const makeLAng = (year, description, readingText, exercises) => ({
   isFree: false,
   statusLabel: 'Sujet + Corrigé détaillé',
   title: `Annales du BAC L1/L2 — Anglais (LV1) · Session ${year}`,
-  sourceNotice: 'Sujet officiel — Direction des Examens et Concours (DEXCO / Office du Baccalauréat du Sénégal)',
+  sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description,
   readingText,
   exercises
