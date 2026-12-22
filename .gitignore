@@ -14,3 +14,12 @@ frontend/.next/
 coverage/
 .turbo/
 .vercel
+dist/
+*.log
+.env.*.local
+.prisma/
+next-env.d.ts
+.claude/settings.local.json
+.claude/worktrees/
+.claude/skills/ui-ux-pro-max/scripts/__pycache__/
+node-compile-cache/
