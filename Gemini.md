@@ -69,7 +69,7 @@ IZI COURS/
 ├── manifest.json                 # Manifeste PWA Daraji
 ├── sw.js                         # Service Worker PWA (cache versionné : daraji-cache-v73)
 ├── vercel.json                   # Configuration déploiement & routes API Vercel
-├── .env.example                  # Modèle des variables d'environnement (Supabase, IA, Paiement, Admin)
+├── .env.daraji.example           # Modèle des variables d'environnement Daraji (Supabase, IA, Paiement, Admin)
 ├── Gemini.md                     # Ce fichier de référence projet
 ├── assets/                       # Logo SVG Daraji + illustrations (hero, exam-prep, offline-study)
 ├── styles/

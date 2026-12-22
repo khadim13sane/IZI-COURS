@@ -51,3 +51,14 @@ node scripts/normalize-existing-chapters.mjs --niveau 3eme --matiere physique-ch
 
 - Commits en français, style `feat(3eme-pc): …` / `fix(normalize): …`. Ne pas pousser sans accord explicite du propriétaire.
 - Contenu pédagogique : zéro emoji, formules en LaTeX, exemples ancrés au Sénégal (Dakar, FCFA…). `Gemini.md` contient la mémoire produit du projet (mission, objectifs).
+
+## izikit (dossier `frontend/`) : starter Next.js + Prisma + Neon
+
+Second projet greffé au dépôt, **indépendant de l'app Daraji** (qui reste en vanilla JS sans build). Next.js 16 plein pile (routes API + Server Actions), Prisma 5, auth cookie/CSRF/JWT, base Postgres sur Neon. Workspace pnpm (`pnpm-workspace.yaml`) ; les commandes se lancent depuis la racine.
+
+- Commandes : `pnpm dev` (port 3000), `pnpm build`, `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm db:migrate:deploy`, `pnpm smoke:auth` (serveur lancé). `pnpm` est installé dans `~/.npm-global/bin`.
+- Variables : `frontend/.env.local` (ignoré par git) ; modèle dans `.env.example` à la racine (celui de Daraji est `.env.daraji.example`). Prisma ne lit que `.env` : charger `frontend/.env.local` dans le shell avant les commandes `db:*`. Les URLs Neon se rafraîchissent avec `npx neon@latest env pull`.
+- Routes API notables : `/api/auth/*`, `/api/cron/*` (purges, file d'emails, expiration des commandes), `/api/webhooks/bictorys` (webhook de paiement), `/api/withdrawals` (retraits), `/api/upload`, sondes `/api/health` et `/api/readyz`.
+- Pas de hook husky (`prepare` retiré) : les commits Daraji ne passent pas par lint-staged. `pnpm format` ne vise que `frontend/`.
+- Tests « tripwire » : `env-shape.test.ts` verrouille `.env.example` et `claude-md-shape.test.ts` ce fichier : il doit continuer à citer les surfaces cron, webhook, withdrawal et upload, et ne contenir aucun vestige d'architecture à serveur séparé (voir le test pour la liste exacte).
+- Dossier au nom contenant une espace (« IZI COURS ») : les scripts `frontend/scripts/*.ts` comparent `import.meta.url` via `pathToFileURL`.
