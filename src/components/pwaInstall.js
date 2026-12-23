@@ -6,7 +6,7 @@ export function renderPwaInstallCard() {
       <div class="cluster" style="gap:0.75rem;">
         <span class="stat-icon" style="width:38px;height:38px;" aria-hidden="true">${renderIcon('download', { size: 18 })}</span>
         <div>
-          <strong style="display:block;font-size:0.95rem;">Installer Daraji sur ton téléphone (&lt; 5 Mo · rapide en 3G)</strong>
+          <strong style="display:block;font-size:0.95rem;">Installer DaradjiSN sur ton téléphone (&lt; 5 Mo · rapide en 3G)</strong>
           <span class="muted" style="font-size:0.84rem;" id="pwa-install-hint">Ultra-léger, rapide en 3G et utilisable hors connexion.</span>
         </div>
       </div>
@@ -22,7 +22,7 @@ export function renderPwaInstallCard() {
           <span class="badge badge-violet">Installation téléphone</span>
           <button type="button" id="ios-install-close" class="btn btn-outline btn-sm" aria-label="Fermer">×</button>
         </div>
-        <h2 id="ios-install-title" style="font-size:1.25rem;">Ajouter Daraji à ton écran d’accueil</h2>
+        <h2 id="ios-install-title" style="font-size:1.25rem;">Ajouter DaradjiSN à ton écran d’accueil</h2>
         <div class="stack-sm">
           <div class="card card-lavender" style="padding:0.9rem;">
             <strong>Étape 1 · Sur iPhone (Safari) ou Android (Chrome)</strong>

@@ -53,7 +53,7 @@ export function renderHeader(store, currentRoute, isOnline) {
         ? ''
         : `<div class="demo-banner" id="demo-banner" role="note">
             <span class="demo-banner-text">
-              <strong>Daraji</strong> · Programme officiel Sénégal ·
+              <strong>DaradjiSN</strong> · Programme officiel Sénégal ·
               <span class="badge ${isOnline ? 'badge-violet' : 'badge-coral'}">
                 ${isOnline ? 'En ligne' : 'Hors connexion'}
               </span>
@@ -75,7 +75,7 @@ export function renderHeader(store, currentRoute, isOnline) {
           <a href="#/app?ancre=bloc-faq" class="header-nav-link ${currentRoute.includes('bloc-faq') ? 'is-active' : ''}">FAQ</a>
         </nav>
 
-        <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur Daraji">
+        <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur DaradjiSN">
           <span class="header-search-icon" aria-hidden="true">
             ${renderIcon('search', { size: 18 })}
           </span>
@@ -125,7 +125,7 @@ export function renderHeader(store, currentRoute, isOnline) {
                   id="header-auth-btn"
                   class="btn btn-primary btn-sm"
                   style="white-space:nowrap;"
-                  aria-label="Se connecter à Daraji"
+                  aria-label="Se connecter à DaradjiSN"
                 >
                   Se connecter
                 </button>`

@@ -83,14 +83,14 @@ export function renderAssistantPageView(store, params = {}) {
       <div class="container section">
         <article class="card stack-md" id="assistant-pass-gate" style="max-width:560px;margin:2rem auto;text-align:center;">
           <div class="cluster" style="justify-content:center;">
-            <span class="badge badge-coral">${renderIcon('lock', { size: 14 })} Réservé au Pass Daraji</span>
+            <span class="badge badge-coral">${renderIcon('lock', { size: 14 })} Réservé au Pass Daradji</span>
           </div>
           <h1 style="margin:0;">Assistant Daradji (Coach IA)</h1>
           <p class="muted" style="margin:0;line-height:1.6;">
-            Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> par Wave ou Orange Money) pour débloquer l’Assistant IA (explications étape par étape en français et wolof, photo d’exercice) et tous les corrigés de TD.
+            Active ton <strong>Pass Daradji</strong> (dès <strong>2 000 FCFA / mois</strong> par Wave ou Orange Money) pour débloquer l’Assistant IA (explications étape par étape en français et wolof, photo d’exercice) et tous les corrigés de TD.
           </p>
           <div class="cluster" style="justify-content:center;flex-wrap:wrap;margin-top:0.5rem;">
-            <a href="#/tarifs" class="btn btn-primary">Activer mon Pass Daraji (Wave / Orange Money) →</a>
+            <a href="#/tarifs" class="btn btn-primary">Activer mon Pass Daradji (Wave / Orange Money) →</a>
             <a href="#/app" class="btn btn-outline btn-sm">Retour aux cours gratuits</a>
           </div>
         </article>
@@ -185,7 +185,7 @@ export function renderAssistantPageView(store, params = {}) {
                   <span>Mode Coach</span>
                 </label>
                 <div class="assistant-credits-box" aria-label="Crédits restants">
-                  <span class="assistant-credits-label" id="assistant-credits-label">${adminUnlimited ? 'Mode Admin · Illimité' : passUnlimited ? 'Pass Daraji · Illimité' : `${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}`}</span>
+                  <span class="assistant-credits-label" id="assistant-credits-label">${adminUnlimited ? 'Mode Admin · Illimité' : passUnlimited ? 'Pass Daradji · Illimité' : `${credits} question${credits > 1 ? 's' : ''} restante${credits > 1 ? 's' : ''}`}</span>
                   <div class="assistant-credits-track">
                     <div class="assistant-credits-fill" id="assistant-credits-fill" style="width:${creditPct}%;"></div>
                   </div>
@@ -194,7 +194,7 @@ export function renderAssistantPageView(store, params = {}) {
                   adminUnlimited
                     ? '<span class="badge badge-violet">Pass Admin</span>'
                     : passUnlimited
-                      ? '<span class="badge badge-success">Pass Daraji</span>'
+                      ? '<span class="badge badge-success">Pass Daradji</span>'
                       : '<a href="#/?ancre=bloc-tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>'
                 }
               </div>
@@ -209,7 +209,7 @@ export function renderAssistantPageView(store, params = {}) {
                       </div>
                       <h1>Bonjour ${escapeHtml(firstName)} !</h1>
                       <p class="assistant-welcome-sub">
-                        Je suis ton assistant d’étude Daraji. Je t’aide à comprendre tes cours et à résoudre tes exercices, étape par étape. Écris ta question ou prends en photo ton exercice.
+                        Je suis ton assistant d’étude Daradji. Je t’aide à comprendre tes cours et à résoudre tes exercices, étape par étape. Écris ta question ou prends en photo ton exercice.
                       </p>
 
                       <div class="assistant-welcome-pills" role="group" aria-label="Suggestions rapides">

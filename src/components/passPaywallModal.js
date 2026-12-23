@@ -10,7 +10,7 @@ function renderPaywallInner() {
     <div class="auth-modal-backdrop" id="pass-paywall-backdrop" role="dialog" aria-modal="true" aria-labelledby="pass-paywall-title">
       <div class="auth-modal-card stack-md">
         <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
-          <span class="badge badge-coral">${renderIcon('lock', { size: 13 })} Réservé au Pass Daraji</span>
+          <span class="badge badge-coral">${renderIcon('lock', { size: 13 })} Réservé au Pass Daradji</span>
           <button type="button" id="pass-paywall-close" class="btn btn-outline btn-sm" aria-label="Fermer">
             ${renderIcon('close', { size: 15 })}
           </button>
@@ -21,7 +21,7 @@ function renderPaywallInner() {
             Débloque ${escapeHtml(paywallFeature)}
           </h2>
           <p class="muted" style="margin:0;font-size:0.94rem;line-height:1.55;">
-            Active ton <strong>Pass Daraji</strong> (dès <strong>2 000 FCFA / mois</strong> via Moneroo (Wave, Orange Money ou carte), sans renouvellement automatique) pour débloquer l’Assistant IA et tous les corrigés de TD.
+            Active ton <strong>Pass Daradji</strong> (dès <strong>2 000 FCFA / mois</strong> via Moneroo (Wave, Orange Money ou carte), sans renouvellement automatique) pour débloquer l’Assistant IA et tous les corrigés de TD.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ function renderPaywallInner() {
 
         <div class="stack-sm">
           <a href="#/tarifs" id="pass-paywall-cta" class="btn btn-primary" style="justify-content:center;">
-            Activer mon Pass Daraji avec Moneroo →
+            Activer mon Pass Daradji avec Moneroo →
           </a>
           <button type="button" id="pass-paywall-later" class="btn btn-outline btn-sm" style="justify-content:center;">
             Continuer en accès gratuit (cours &amp; fiches mémo)

@@ -138,7 +138,7 @@ export function renderTeacherView(store, params = {}) {
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: 'Espace Prof · Donner un devoir' }],
         {
-          title: 'Daraji — Espace Professeur',
+          title: 'DaradjiSN — Espace Professeur',
           text: 'Créez un devoir chronométré en 1 clic et envoyez-le sur WhatsApp.'
         }
       )}
@@ -357,8 +357,8 @@ export function renderTeacherView(store, params = {}) {
 
 export function bindTeacherView(container, store, params = {}, rerender = () => {}) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Espace Professeur',
-    text: 'Donnez un devoir chronométré en 1 clic sur Daraji'
+    title: 'DaradjiSN — Espace Professeur',
+    text: 'Donnez un devoir chronométré en 1 clic sur DaradjiSN'
   });
 
   if (!draftTeacherState) {
@@ -527,7 +527,7 @@ export function renderAssignmentView(store, params = {}) {
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: `Devoir · ${classe}` }],
         {
-          title: `Daraji — Devoir de ${prof}`,
+          title: `DaradjiSN — Devoir de ${prof}`,
           text: `Devoir donné par ${prof} (${classe})`
         }
       )}
@@ -565,7 +565,7 @@ export function renderAssignmentView(store, params = {}) {
                     ${renderIcon('share', { size: 16 })}
                     <span>Envoyer mon résultat au professeur sur WhatsApp</span>
                   </button>
-                  <a href="#/" class="btn btn-outline btn-sm">Retour à Daraji</a>
+                  <a href="#/" class="btn btn-outline btn-sm">Retour à DaradjiSN</a>
                 </div>
               </article>`
             : `<article class="card stack-md" id="devoir-intro-card">
@@ -623,8 +623,8 @@ export function renderAssignmentView(store, params = {}) {
 
 export function bindAssignmentView(container, store, params = {}) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Devoir en ligne',
-    text: 'Réalise ton devoir donné par ton professeur sur Daraji.'
+    title: 'DaradjiSN — Devoir en ligne',
+    text: 'Réalise ton devoir donné par ton professeur sur DaradjiSN.'
   });
 
   const assignmentId = params.id || 'demo-devoir';
@@ -639,7 +639,7 @@ export function bindAssignmentView(container, store, params = {}) {
   const bindWhatsAppResult = (btn, studentName, score, total) => {
     btn?.addEventListener('click', () => {
       const note20 = Math.round((score / total) * 20 * 10) / 10;
-      const msg = `Résultat devoir Daraji (${classe}) — ${studentName} : ${score}/${total} (${note20}/20) pour le devoir de ${prof}.`;
+      const msg = `Résultat devoir Daradji (${classe}) — ${studentName} : ${score}/${total} (${note20}/20) pour le devoir de ${prof}.`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     });
   };
@@ -757,7 +757,7 @@ export function bindAssignmentView(container, store, params = {}) {
                 ${renderIcon('share', { size: 16 })}
                 <span>Envoyer mon résultat au professeur sur WhatsApp</span>
               </button>
-              <a href="#/" class="btn btn-outline btn-sm">Retour à Daraji</a>
+              <a href="#/" class="btn btn-outline btn-sm">Retour à DaradjiSN</a>
             </div>
           `;
           bindWhatsAppResult(

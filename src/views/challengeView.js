@@ -83,7 +83,7 @@ export function renderChallengeView(store, params = {}) {
           { label: 'Défi entre amis' }
         ],
         {
-          title: `Daraji — Défi de ${challenger}`,
+          title: `DaradjiSN — Défi de ${challenger}`,
           text: `${challenger} te défie sur ${lesson.title} (${targetScore}/${total})`
         }
       )}
@@ -161,8 +161,8 @@ export function renderChallengeView(store, params = {}) {
 
 export function bindChallengeView(container, store, params = {}) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Défi entre amis',
-    text: 'Relève ce défi de quiz sur Daraji sans rien télécharger !'
+    title: 'DaradjiSN — Défi entre amis',
+    text: 'Relève ce défi de quiz sur DaradjiSN sans rien télécharger !'
   });
 
   const lesson = params.lecon ? store.getLessonById(params.lecon) : null;
@@ -253,7 +253,7 @@ export function bindChallengeView(container, store, params = {}) {
         total,
         indices: params.ids ? String(params.ids).split(',').map(Number) : questions.map((_, i) => i)
       });
-      const waMessage = `${playerName === 'Toi' ? 'J’ai' : `${playerName} a`} fait ${myScore}/${total} sur « ${lesson.title} » sur Daraji ! Peux-tu battre ce score en 1 min sans rien télécharger ? ${returnUrl}`;
+      const waMessage = `${playerName === 'Toi' ? 'J’ai' : `${playerName} a`} fait ${myScore}/${total} sur « ${lesson.title} » sur DaradjiSN ! Peux-tu battre ce score en 1 min sans rien télécharger ? ${returnUrl}`;
 
       if (resultCard) {
         resultCard.hidden = false;

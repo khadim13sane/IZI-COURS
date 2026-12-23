@@ -42,7 +42,7 @@ export function generateAssistantReply(question, store, ctx, { coachMode = true,
     if (lesson) {
       return `Naka mu ngi ci « ${lesson.title} » (${ctx.className}) : Xoolal bu baax liñu la laaj ci njëlbéen gi, jëfandikool formule bi ci cours bi (ex. ${lesson.sections?.[0]?.formula || 'méthode du chapitre'}), te nga seet ndax sa unité yi dañu yem. Bëgg nga ma jox la ab misaal ?`;
     }
-    return 'Naka ! Ci Daraji, soo bëggee jàng bu baax : tànnal sa classe, jàngal cours bi ndank-ndank, te nga jéemaat exercices yi ak quiz bi. Ban chapitre nga bëgg ñu waxtaane ci wolof ?';
+    return 'Naka ! Ci DaradjiSN, soo bëggee jàng bu baax : tànnal sa classe, jàngal cours bi ndank-ndank, te nga jéemaat exercices yi ak quiz bi. Ban chapitre nga bëgg ñu waxtaane ci wolof ?';
   }
 
   if (q.includes('plus simplement') || q.includes('simple')) {

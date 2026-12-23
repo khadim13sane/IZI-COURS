@@ -23,7 +23,7 @@ export function renderSearchView(store, params = {}) {
     <div class="container">
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: 'Explorer les ressources' }],
-        { title: 'Daraji — Recherche de ressources', text: 'Trouve un cours, un quiz, une annale ou une vidéo sur Daraji.' }
+        { title: 'DaradjiSN — Recherche de ressources', text: 'Trouve un cours, un quiz, une annale ou une vidéo sur DaradjiSN.' }
       )}
 
       <section class="section" style="padding-top:0.75rem;">
@@ -121,8 +121,8 @@ export function renderSearchView(store, params = {}) {
 
 export function bindSearchView(container, navigate) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Recherche de ressources',
-    text: 'Catalogue des cours et révisions Daraji'
+    title: 'DaradjiSN — Recherche de ressources',
+    text: 'Catalogue des cours et révisions DaradjiSN'
   });
 
   const form = container.querySelector('#search-filter-form');

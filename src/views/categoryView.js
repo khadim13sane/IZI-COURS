@@ -33,8 +33,8 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
           { label: cat.name }
         ],
         {
-          title: `Daraji — ${cat.name} · ${subj.name} (${cls.name})`,
-          text: `${cat.name} en ${subj.name} (${cls.name}) sur Daraji`
+          title: `DaradjiSN — ${cat.name} · ${subj.name} (${cls.name})`,
+          text: `${cat.name} en ${subj.name} (${cls.name}) sur DaradjiSN`
         }
       )}
 
@@ -83,7 +83,7 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
             : `<div class="card card-lavender">
                 <h2>Aucun document de démonstration dans cette catégorie pour l’instant</h2>
                 <p style="color:var(--indigo-700);">
-                  Cette première version de Daraji propose le parcours complet en <strong>3ème → Mathématiques</strong> (toutes catégories), ainsi que des ressources phares en Français, SVT, Philosophie et Géographie.
+                  Cette première version de DaradjiSN propose le parcours complet en <strong>3ème → Mathématiques</strong> (toutes catégories), ainsi que des ressources phares en Français, SVT, Philosophie et Géographie.
                   Tu peux aussi créer une nouvelle leçon ici directement via l’interface d’administration !
                 </p>
                 <div class="cluster">
@@ -103,7 +103,7 @@ export function bindCategoryView(container, store, classId, subjectId, categoryI
   const cat = store.getCategoryById(categoryId);
   if (cls && subj && cat) {
     bindBreadcrumbShare(container, {
-      title: `Daraji — ${cat.name} · ${subj.name} (${cls.name})`,
+      title: `DaradjiSN — ${cat.name} · ${subj.name} (${cls.name})`,
       text: `Liste des documents ${cat.name} en ${subj.name}`
     });
   }

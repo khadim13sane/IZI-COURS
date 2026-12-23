@@ -508,8 +508,8 @@ export function renderMockExamView(store, params = {}) {
           { label: `Examen Blanc (${badge})` }
         ],
         {
-          title: `Daraji — Examen Blanc ${badge}`,
-          text: `Mode Examen Blanc Chronométré ${badge} sur Daraji`
+          title: `DaradjiSN — Examen Blanc ${badge}`,
+          text: `Mode Examen Blanc Chronométré ${badge} sur DaradjiSN`
         }
       )}
       ${bodyHtml}
@@ -557,8 +557,8 @@ function persistMockExamToStore(store, session, paper) {
 
 export function bindMockExamView(container, store, params = {}, rerender = () => {}) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Examen Blanc Chronométré',
-    text: 'Entraînement chronométré BFEM et Baccalauréat sur Daraji'
+    title: 'DaradjiSN — Examen Blanc Chronométré',
+    text: 'Entraînement chronométré BFEM et Baccalauréat sur DaradjiSN'
   });
 
   if (!activeSession) {

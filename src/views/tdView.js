@@ -287,7 +287,7 @@ export function renderTdView(store, tdId) {
           { label: 'Travaux Dirigés' }
         ],
         {
-          title: `Daraji — ${td.title}`,
+          title: `DaradjiSN — ${td.title}`,
           text: `${td.title} (${td.classLabel})`
         }
       )}
@@ -473,7 +473,7 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
   const tdKey = td.tdId || td.id;
 
   bindBreadcrumbShare(container, {
-    title: `Daraji — ${td.title}`,
+    title: `DaradjiSN — ${td.title}`,
     text: `${td.title} (${td.classLabel})`
   });
 
@@ -536,13 +536,13 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
 
   container.querySelector('#td-share-btn')?.addEventListener('click', async () => {
     const result = await shareCurrentPage({
-      title: `Daraji — ${td.title}`,
-      text: `${td.title} (${td.classLabel}) sur Daraji`
+      title: `DaradjiSN — ${td.title}`,
+      text: `${td.title} (${td.classLabel}) sur DaradjiSN`
     });
     if (result.ok) {
       showToast(result.mode === 'clipboard' ? 'Lien du TD copié !' : 'TD partagé !');
     } else {
-      const msg = `${td.title} (${td.classLabel}) sur Daraji : ${window.location.href}`;
+      const msg = `${td.title} (${td.classLabel}) sur DaradjiSN : ${window.location.href}`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     }
   });

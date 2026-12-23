@@ -22,7 +22,7 @@ export function renderTrackerView(store) {
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: 'Suivi des programmes & Sources' }],
         {
-          title: 'Daraji — Tableau de suivi des programmes',
+          title: 'DaradjiSN — Tableau de suivi des programmes',
           text: 'Avancement des cours 6ème → Terminale et sources vérifiées.'
         }
       )}
@@ -33,7 +33,7 @@ export function renderTrackerView(store) {
             <h1>Tableau de suivi des programmes (6ème → Terminale)</h1>
             <p class="muted">
               Progression conforme au programme officiel du Sénégal.
-              Les cours Daraji sont rédigés de manière originale pour accompagner les élèves de la 6ème à la Terminale.
+              Les cours DaradjiSN sont rédigés de manière originale pour accompagner les élèves de la 6ème à la Terminale.
             </p>
           </div>
           <a href="#/lecon/6eme-maths-01-nombres-decimaux" class="btn btn-primary btn-sm">Ouvrir Lot 1 : 6ème Maths (Leçon 1)</a>
@@ -310,8 +310,8 @@ export function renderTrackerView(store) {
 
 export function bindTrackerView(container, rerender) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Suivi des programmes',
-    text: 'Tableau de suivi 6ème → Terminale sur Daraji'
+    title: 'DaradjiSN — Suivi des programmes',
+    text: 'Tableau de suivi 6ème → Terminale sur DaradjiSN'
   });
 
   const select = container.querySelector('#tracker-class-filter');

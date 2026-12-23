@@ -41,13 +41,13 @@ export function renderAccountView(store) {
       .map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : null))
       .filter(Boolean)
   ).size;
-  const parentSummaryText = `Bilan Daraji de ${profile.firstName} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
+  const parentSummaryText = `Bilan Daradji de ${profile.firstName} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
 
   return `
     <div class="container">
       ${renderBreadcrumb(
         [{ label: 'Accueil', href: '#/' }, { label: 'Mon compte élève' }],
-        { title: 'Daraji — Mon compte élève', text: 'Suivi de progression et révisions sur Daraji' }
+        { title: 'DaradjiSN — Mon compte élève', text: 'Suivi de progression et révisions sur DaradjiSN' }
       )}
 
       <section class="section" style="padding-top:0.75rem;">
@@ -72,7 +72,7 @@ export function renderAccountView(store) {
                     <div class="cluster">
                       <span class="badge badge-success">Synchronisation Cloud active</span>
                     </div>
-                    <strong>Connecté : ${escapeHtml(cloudUser.email || 'Compte Daraji')}</strong>
+                    <strong>Connecté : ${escapeHtml(cloudUser.email || 'Compte Daradji')}</strong>
                     <p class="muted" style="font-size:0.86rem;margin:0;">
                       Tes cours terminés, scores de quiz et TD débloqués sont sauvegardés sur ton compte.
                     </p>
@@ -91,7 +91,7 @@ export function renderAccountView(store) {
                   <span class="badge badge-indigo">Mode invité hors ligne actif</span>
                 </div>
                 <p class="muted" style="font-size:0.88rem;margin:0;">
-                  Connecte-toi ou crée un compte pour retrouver ta progression et ton Pass Daraji sur tous tes téléphones. Tes données locales seront fusionnées automatiquement.
+                  Connecte-toi ou crée un compte pour retrouver ta progression et ton Pass Daradji sur tous tes téléphones. Tes données locales seront fusionnées automatiquement.
                 </p>
                 <form id="cloud-auth-form" class="grid grid-3" style="margin-top:0.4rem;align-items:end;">
                   <div class="form-field">
@@ -304,8 +304,8 @@ export function renderAccountView(store) {
 
 export function bindAccountView(container, store, rerender) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Mon compte élève',
-    text: 'Profil et progression sur Daraji'
+    title: 'DaradjiSN — Mon compte élève',
+    text: 'Profil et progression sur DaradjiSN'
   });
 
   const form = container.querySelector('#profile-form');

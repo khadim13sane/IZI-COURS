@@ -128,7 +128,7 @@ export function renderClassView(store, classId) {
         <div class="container">
           ${renderBreadcrumb(
             [{ label: 'Accueil', href: '#/' }, { label: cls.name }],
-            { title: `Daraji — Classe de ${cls.name}`, text: `Découvre les matières de ${cls.name} sur Daraji.` }
+            { title: `DaradjiSN — Classe de ${cls.name}`, text: `Découvre les matières de ${cls.name} sur DaradjiSN.` }
           )}
 
           <div class="cp-hero-grid">
@@ -260,7 +260,7 @@ export function renderClassView(store, classId) {
             ? `<div class="container">
                 <div class="cp-active-pass-pill" id="cp-active-pass-badge">
                   ${renderIcon('check', { size: 15 })}
-                  <span>Pass Daraji actif — Accès illimité à tous tes cours, TD et Assistant IA</span>
+                  <span>Pass Daradji actif — Accès illimité à tous tes cours, TD et Assistant IA</span>
                 </div>
               </div>`
             : renderPassBannerSection({ ctaHref: '#/tarifs', scrollTarget: '' })
@@ -275,8 +275,8 @@ export function bindClassView(container, store, classId) {
   if (!cls) return;
 
   bindBreadcrumbShare(container, {
-    title: `Daraji — Classe de ${cls.name}`,
-    text: `Matières et révisions de ${cls.name} sur Daraji`
+    title: `DaradjiSN — Classe de ${cls.name}`,
+    text: `Matières et révisions de ${cls.name} sur DaradjiSN`
   });
 
   const cfg = CLASS_HERO_CONFIG[cls.id] || {};

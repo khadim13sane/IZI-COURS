@@ -14,7 +14,7 @@ const FORTY_EIGHT_HOURS_MS = 48 * 60 * 60 * 1000;
 
 let authModalOpen = false;
 let authModalOptions = {
-  title: 'Sauvegarde ta progression sur Daraji',
+  title: 'Sauvegarde ta progression sur DaradjiSN',
   subtitle: 'Connecte-toi en 1 clic pour retrouver tes cours, tes XP, tes scores de quiz et tes TD sur tous tes téléphones.',
   requiredForPass: false,
   onSuccess: null
@@ -46,7 +46,7 @@ export function dismissSoftQuizPrompt48h() {
 export function openAuthModal(options = {}) {
   authModalOpen = true;
   authModalOptions = {
-    title: options.title || 'Sauvegarde ta progression sur Daraji',
+    title: options.title || 'Sauvegarde ta progression sur DaradjiSN',
     subtitle:
       options.subtitle ||
       'Connecte-toi en 1 clic pour retrouver tes cours, tes XP, tes scores de quiz et tes TD sur tous tes téléphones.',
@@ -96,7 +96,7 @@ function renderAuthModalInner(store) {
     <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
       <div class="auth-modal-card stack-md">
         <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
-          <span class="badge badge-violet">${authModalOptions.requiredForPass ? 'Pass Daraji · Compte requis' : 'Compte Daraji gratuit'}</span>
+          <span class="badge badge-violet">${authModalOptions.requiredForPass ? 'Pass Daradji · Compte requis' : 'Compte Daradji gratuit'}</span>
           <button type="button" id="auth-modal-close" class="btn btn-outline btn-sm" aria-label="Fermer la fenêtre de connexion">
             ${renderIcon('close', { size: 15 })}
           </button>
@@ -243,7 +243,7 @@ function bindAuthModalEvents(scope, store, rerender) {
     closeAuthModal();
     showToast(
       mode === 'signup'
-        ? 'Compte créé et progression fusionnée sur Daraji !'
+        ? 'Compte créé et progression fusionnée sur DaradjiSN !'
         : 'Connecté ! Ta progression est synchronisée.'
     );
     rerender();

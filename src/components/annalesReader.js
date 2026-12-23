@@ -804,7 +804,7 @@ export function renderAnnalesReader(rawPaperId) {
 
           <hr class="ar-divider" />
 
-          <!-- Zone D : Partie 2 — Corrigé détaillé (Verrouillage pédagogique + Pass Daraji) -->
+          <!-- Zone D : Partie 2 — Corrigé détaillé (Verrouillage pédagogique + Pass Daradji) -->
           <section class="ar-section" id="annale-corrige-detaille">
             <div class="ar-part-banner ar-part-banner--solution">
               <span class="ar-part-num">2</span>
@@ -852,7 +852,7 @@ export function renderAnnalesReader(rawPaperId) {
                             ? isOfficialPdf
                               ? 'Traite d’abord le sujet sur feuille, puis révèle le corrigé officiel PDF de l’Office du Bac.'
                               : 'Valide ton essai sur papier pour révéler le corrigé détaillé complet de cette épreuve.'
-                            : 'Les corrigés détaillés des Annales 2020–2026 sont inclus dans le Pass Daraji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
+                            : 'Les corrigés détaillés des Annales 2020–2026 sont inclus dans le Pass Daradji (dès 2 000 FCFA/mois via Wave ou Orange Money).'
                         }
                       </p>
                       <button
@@ -866,7 +866,7 @@ export function renderAnnalesReader(rawPaperId) {
                             ? isOfficialPdf
                               ? 'J’ai cherché — Afficher le corrigé officiel (PDF)'
                               : 'J’ai terminé mon brouillon — Débloquer le corrigé'
-                            : 'Débloquer avec le Pass Daraji'
+                            : 'Débloquer avec le Pass Daradji'
                         }
                       </button>
                     </div>

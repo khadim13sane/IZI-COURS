@@ -703,7 +703,7 @@ export function renderMethodoView(store, params = {}) {
           { label: `Méthodo & Dissertations (${classMeta.label})` }
         ],
         {
-          title: `Daraji — Méthodo & Dissertations (${classMeta.label})`,
+          title: `DaradjiSN — Méthodo & Dissertations (${classMeta.label})`,
           text: classMeta.subtitle
         }
       )}
@@ -775,8 +775,8 @@ export function renderMethodoView(store, params = {}) {
 
 export function bindMethodoView(container, store, rerender = () => {}) {
   bindBreadcrumbShare(container, {
-    title: 'Daraji — Méthodo & Dissertations',
-    text: 'Méthodes, sujets corrigés, annales 2020-2025 et citations par classe sur Daraji'
+    title: 'DaradjiSN — Méthodo & Dissertations',
+    text: 'Méthodes, sujets corrigés, annales 2020-2025 et citations par classe sur DaradjiSN'
   });
 
   container.querySelectorAll('[data-methodo-class]').forEach((btn) => {

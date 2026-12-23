@@ -210,7 +210,7 @@ export function renderAdminView(store) {
             </button>
             <button type="button" id="admin-change-pin-btn" class="btn btn-outline btn-sm">Changer mon PIN</button>
             <button type="button" id="admin-logout-btn" class="btn btn-outline btn-sm">Quitter mode Admin</button>
-            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser démo</button>
+            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser l’aperçu</button>
           </div>
         </div>
 
@@ -655,7 +655,7 @@ export function bindAdminView(container, store, rerender) {
       classId: String(fd.get('classId')),
       subjectId: String(fd.get('subjectId')),
       categoryId: String(fd.get('categoryId')),
-      chapter: String(fd.get('chapter') || 'Chapitre démo').trim(),
+      chapter: String(fd.get('chapter') || 'Chapitre personnalisé').trim(),
       duration: String(fd.get('duration') || '25 min').trim(),
       title,
       description: String(fd.get('description') || '').trim(),
@@ -744,7 +744,7 @@ export function bindAdminView(container, store, rerender) {
       title: String(fd.get('title')).trim(),
       description: String(fd.get('description')).trim(),
       image: './assets/images/exam-prep.jpg',
-      imageAlt: 'Illustration de révision scolaire Daraji',
+      imageAlt: 'Illustration de révision scolaire DaradjiSN',
       lessonId
     };
     store.upsertFeatured(payload);

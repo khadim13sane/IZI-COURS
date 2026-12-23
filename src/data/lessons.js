@@ -1585,52 +1585,6 @@ const BASE_LESSONS = [
   },
 
   {
-    id: '3eme-svt-nerveux',
-    isDemo: true,
-    classId: '3eme',
-    subjectId: 'svt',
-    categoryId: 'fiches',
-    chapter: 'Biologie · Relation avec le milieu',
-    title: 'Fiche de révision : Le système nerveux et les réflexes',
-    description: 'Schéma fonctionnel de l’arc réflexe, rôle du cerveau, de la moelle épinière et des nerfs.',
-    duration: '20 min',
-    offlineReady: true,
-    hasVideo: false,
-    tags: ['bfem', 'fiche'],
-    objectives: ['Différencier un mouvement volontaire d’un réflexe médullaire.'],
-    prerequisites: ['Notions d’organes des sens et de muscles'],
-    sections: [
-      {
-        id: 'sec-svt-1',
-        title: 'Trajet de l’influx nerveux dans un réflexe',
-        paragraphs: [
-          'Lorsqu’on retire brusquement la main d’un objet brûlant, le message nerveux passe par la moelle épinière sans attendre la décision consciente du cerveau.'
-        ],
-        formula: 'Récepteur sensoriel → Nerf sensitif → Moelle épinière → Nerf moteur → Muscle (effecteur)',
-        callouts: [
-          {
-            type: 'retenir',
-            title: 'À retenir',
-            body: 'Un réflexe est une réponse involontaire, rapide et stéréotypée à un stimulus.'
-          }
-        ]
-      }
-    ],
-    quiz: [
-      {
-        id: 'q-svt-1',
-        question: 'Quel est le centre nerveux d’un réflexe médullaire ?',
-        options: ['La moelle épinière', 'L’estomac', 'Le poumon'],
-        correctIndex: 0,
-        explanation: 'La moelle épinière transforme le message sensitif en message moteur très rapidement.'
-      }
-    ],
-    exercises: [],
-    memo: ['Sensitif = vers le centre nerveux ; Moteur = vers le muscle.'],
-    lexicon: [{ term: 'Synapse', def: 'Zone de jonction permettant la transmission de l’influx nerveux entre deux neurones.' }]
-  },
-
-  {
     id: 'term-philo-conscience',
     isDemo: true,
     classId: 'terminale',

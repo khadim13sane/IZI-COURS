@@ -411,7 +411,7 @@ export function renderSubjectView(store, classId, subjectId) {
           { label: subj.name }
         ],
         {
-          title: `Daraji — ${subj.name} (${cls.name})`,
+          title: `DaradjiSN — ${subj.name} (${cls.name})`,
           text: `Toutes les catégories de ressources en ${subj.name} (${cls.name})`
         }
       )}
@@ -582,13 +582,13 @@ export function bindSubjectView(container, store, classId, subjectId) {
   const subj = store.getSubjectById(subjectId);
   if (cls && subj) {
     bindBreadcrumbShare(container, {
-      title: `Daraji — ${subj.name} (${cls.name})`,
+      title: `DaradjiSN — ${subj.name} (${cls.name})`,
       text: `Catégories de ressources en ${subj.name} pour la ${cls.name}`
     });
 
     container.querySelector('#subject-share-wa-btn')?.addEventListener('click', () => {
       const url = typeof window !== 'undefined' ? window.location.href : '';
-      const msg = `Programme de ${subj.name} (${cls.name}) sur Daraji : cours, exercices, TD et quiz gratuits. ${url}`;
+      const msg = `Programme de ${subj.name} (${cls.name}) sur DaradjiSN : cours, exercices, TD et quiz gratuits. ${url}`;
       window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     });
   }

@@ -15,7 +15,7 @@ export function clearAnimatedHeadline() {
 }
 
 export function renderAnimatedHeadline({
-  prefix = 'Daraji : ',
+  prefix = 'DaradjiSN : ',
   phrases = DEFAULT_PHRASES,
   id = 'hero-animated-headline'
 } = {}) {

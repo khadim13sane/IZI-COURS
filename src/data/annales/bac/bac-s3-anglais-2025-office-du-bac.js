@@ -16,7 +16,7 @@ export const BAC_S3_ANGLAIS_2025_OFFICE = {
   subjectLabel: 'Anglais',
   typeEpreuve: 'langues',
   series: 'Terminale S3',
-  seriesCodes: ['S1', 'S2'],
+  seriesCodes: ['S3'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
   statusLabel: 'Sujet officiel Office du Bac · Corrigé officiel',

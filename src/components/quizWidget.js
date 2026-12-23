@@ -243,7 +243,7 @@ export function bindQuizWidget(container, lesson, store) {
       ids: Array.from({ length: challengeCount }, (_, i) => i).join(',')
     });
     const challengeUrl = `${base}#/defi?${challengeQuery.toString()}`;
-    const waText = `${challengerName} a fait ${challengeCorrect}/${challengeCount} sur « ${lesson.title} » sur Daraji ! Peux-tu le battre en 1 min sans rien télécharger ? ${challengeUrl}`;
+    const waText = `${challengerName} a fait ${challengeCorrect}/${challengeCount} sur « ${lesson.title} » sur DaradjiSN ! Peux-tu le battre en 1 min sans rien télécharger ? ${challengeUrl}`;
 
     if (bestBadge && saved) {
       bestBadge.className = 'badge badge-success';

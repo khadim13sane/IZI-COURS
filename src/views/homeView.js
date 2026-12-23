@@ -209,7 +209,7 @@ export function renderHomeView(store) {
       </div>
     </section>
 
-    <div class="home-ticker" role="region" aria-label="Parcours et fonctionnalités Daraji">
+    <div class="home-ticker" role="region" aria-label="Parcours et fonctionnalités DaradjiSN">
       <div class="ticker-viewport" tabindex="0">
         <div class="ticker-track">
           <ul class="ticker-group">
@@ -436,8 +436,8 @@ export function renderHomeView(store) {
 
         <div class="faq-list">
           <details class="card faq-item" open>
-            <summary>Quelles classes sont couvertes sur Daraji ?</summary>
-            <p class="muted">Daraji couvre le collège et le lycée au Sénégal, de la 6ème à la Terminale (6ème, 5ème, 4ème, 3ème, Seconde, Première et Terminale).</p>
+            <summary>Quelles classes sont couvertes sur DaradjiSN ?</summary>
+            <p class="muted">DaradjiSN couvre le collège et le lycée au Sénégal, de la 6ème à la Terminale (6ème, 5ème, 4ème, 3ème, Seconde, Première et Terminale).</p>
           </details>
 
           <details class="card faq-item">
@@ -451,8 +451,8 @@ export function renderHomeView(store) {
           </details>
 
           <details class="card faq-item">
-            <summary>Comment fonctionnent les tarifs de Daraji ?</summary>
-            <p class="muted">Daraji est un service payant. Les montants, durées et formules d’abonnement n’ont pas encore été arrêtés : ils sont affichés comme « Tarif à définir » en attendant leur confirmation officielle.</p>
+            <summary>Comment fonctionnent les tarifs de DaradjiSN ?</summary>
+            <p class="muted">DaradjiSN est un service payant. Les montants, durées et formules d’abonnement n’ont pas encore été arrêtés : ils sont affichés comme « Tarif à définir » en attendant leur confirmation officielle.</p>
           </details>
         </div>
       </div>

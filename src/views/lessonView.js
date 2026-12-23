@@ -619,7 +619,7 @@ export function renderLessonView(store, lessonId) {
           { label: lesson.title }
         ],
         {
-          title: `Daraji — ${lesson.title}`,
+          title: `DaradjiSN — ${lesson.title}`,
           text: `${lesson.title} (${cls?.name || ''} · ${subj?.name || ''})`
         }
       )}
@@ -915,8 +915,8 @@ export function bindLessonView(container, store, lessonId) {
   if (!lesson) return;
 
   bindBreadcrumbShare(container, {
-    title: `Daraji — ${lesson.title}`,
-    text: `Réviser « ${lesson.title} » sur Daraji`
+    title: `DaradjiSN — ${lesson.title}`,
+    text: `Réviser « ${lesson.title} » sur DaradjiSN`
   });
 
   bindQuizWidget(container, lesson, store);
@@ -1116,8 +1116,8 @@ export function bindLessonView(container, store, lessonId) {
 
   container.querySelector('#lesson-share-btn')?.addEventListener('click', () => {
     shareCurrentPage({
-      title: `Daraji — ${lesson.title}`,
-      text: `Découvre cette leçon sur Daraji : ${lesson.title}`,
+      title: `DaradjiSN — ${lesson.title}`,
+      text: `Découvre cette leçon sur DaradjiSN : ${lesson.title}`,
       onSuccess: (msg) => showToast(msg)
     });
   });
