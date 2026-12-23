@@ -169,7 +169,18 @@ export const BFEM_OFFICIEL_MATHS_2020 = {
       points: 6,
       pointsLabel: '6 points',
       intro:
-        'Pour sensibiliser davantage les populations sur la protection des personnes âgées contre la COVID-19, une structure sanitaire a relevé dans sa zone les malades durant une période de trois semaines, répartis en cas importés (CI), cas contacts (CC) et cas de transmission communautaire (TC) :\nTC – CI – TC – CC – CC – CC – TC – TC – CC – CI – CC – CC – TC – CC – TC – CC – CC – TC – TC – CC – TC – TC – CC – CC – TC – CC – CC – TC – TC – CC – CI – CI – CC – CC – CC – TC – TC – CI – CI – CC – TC – CC – CC – CC – CI – CI – TC – CC – CC – TC – CC – CI – CC – CI – CI – CI – CC – CC – TC – TC – CC – CC.\nOn sait que $25\\%$ des cas importés, $50\\%$ des cas contacts et $10\\%$ des cas de transmission communautaire sont des malades âgés de plus de $60$ ans, et que le taux de mortalité de la maladie pour cette tranche d’âge est estimé à $15\\%$.',
+        'Pour sensibiliser davantage les populations sur la protection des personnes âgées contre la COVID-19, une structure sanitaire a relevé dans sa zone les $62$ malades durant une période de trois semaines, répartis en cas importés (CI), cas contacts (CC) et cas de transmission communautaire (TC). On sait que $25\\%$ des cas importés, $50\\%$ des cas contacts et $10\\%$ des cas de transmission communautaire sont des malades âgés de plus de $60$ ans, et que le taux de mortalité de la maladie pour cette tranche d’âge est estimé à $15\\%$.',
+      dataTable: {
+        headers: ['Relevé', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'],
+        rows: [
+          ['Ligne 1', 'TC', 'CI', 'TC', 'CC', 'CC', 'CC', 'TC', 'TC', 'CC', 'CI', 'CC'],
+          ['Ligne 2', 'CC', 'TC', 'CC', 'TC', 'CC', 'CC', 'TC', 'TC', 'CC', 'TC', 'TC'],
+          ['Ligne 3', 'CC', 'CC', 'TC', 'CC', 'CC', 'TC', 'TC', 'CC', 'CI', 'CI', 'CC'],
+          ['Ligne 4', 'CC', 'CC', 'TC', 'TC', 'CI', 'CI', 'CC', 'TC', 'CC', 'CC', 'CC'],
+          ['Ligne 5', 'CI', 'CI', 'TC', 'CC', 'CC', 'TC', 'CC', 'CI', 'CC', 'CI', 'CI'],
+          ['Ligne 6', 'CI', 'CC', 'CC', 'TC', 'TC', 'CC', 'CC', '—', '—', '—', '—']
+        ]
+      },
       questions: [
         {
           num: '1)',

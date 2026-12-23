@@ -7601,20 +7601,44 @@ ol.rich-list { list-style: decimal; }
 }
 
 .ar-sheet--official .ar-exercise-head h3 { text-decoration: underline; letter-spacing: 0.02em; }
-.ar-subpart-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; text-decoration: underline; }
+.ar-exercise-card .ar-exercise-head { margin-top: 28px; margin-bottom: 14px; }
+.ar-exercise-card .ar-exercise-head:first-child { margin-top: 0; }
+.ar-subpart-title {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-top: 20px; margin-bottom: 12px; text-decoration: underline;
+}
 .ar-subpart-title span:first-child { text-decoration: underline; }
-.ar-subpart-pts { font-weight: 800; text-decoration: none; white-space: nowrap; }
+.ar-subpart-pts { font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; text-align: right; }
 
-/* Questions numérotées, barème aligné à droite */
-.ar-oq-list, .ar-oq-subs { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
-.ar-oq-subs { margin-left: 1.6rem; }
-.ar-oq-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 0.55rem; align-items: baseline; line-height: 1.6; }
-.ar-oq-num { font-weight: 800; min-width: 1.4rem; }
-.ar-oq-pts { font-weight: 800; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
-.ar-oq-note { margin: 0.2rem 0 0 2rem; font-weight: 800; }
+/* Questions numérotées — hiérarchie feuille officielle 3 niveaux + barème aligné à droite */
+.ar-oq-list, .ar-oq-subs { list-style: none; margin: 0; padding: 0; }
+.ar-oq-list { margin-top: 10px; }
+.ar-oq--lvl1 { padding-left: 0; margin-bottom: 16px; line-height: 1.65; }
+.ar-oq--lvl1:last-child { margin-bottom: 0; }
+.ar-oq-subs--lvl2 { padding-left: 28px; margin-top: 8px; }
+.ar-oq--lvl2 { margin-bottom: 12px; line-height: 1.6; }
+.ar-oq--lvl2:last-child { margin-bottom: 0; }
+.ar-oq-subs--lvl3 { padding-left: 52px; margin-top: 6px; }
+.ar-oq--lvl3 { margin-bottom: 8px; line-height: 1.55; }
+.ar-oq--lvl3:last-child { margin-bottom: 0; }
+.ar-oq-row {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+}
+.ar-oq-main {
+  display: flex; align-items: baseline; gap: 8px; flex: 1; min-width: 0;
+}
+.ar-oq-num { font-weight: 700; min-width: 24px; flex-shrink: 0; }
+.ar-oq-text { flex: 1; min-width: 0; }
+.ar-oq-pts {
+  font-weight: 700; white-space: nowrap; flex-shrink: 0; text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ar-oq-note { margin: 4px 0 0 32px; font-weight: 700; }
+.ar-sheet .katex-display { margin: 12px auto; overflow-x: auto; }
 @media (max-width: 520px) {
-  .ar-oq-row { grid-template-columns: auto minmax(0, 1fr); }
-  .ar-oq-pts { grid-column: 2; justify-self: end; }
+  .ar-oq-subs--lvl2 { padding-left: 18px; }
+  .ar-oq-subs--lvl3 { padding-left: 32px; }
+  .ar-oq-row { gap: 10px; }
 }
 
 /* Corrigé : encre rouge professeur */

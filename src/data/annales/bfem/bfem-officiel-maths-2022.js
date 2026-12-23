@@ -352,8 +352,19 @@ export const BFEM_OFFICIEL_MATHS_2022 = {
             },
             {
               num: 'c)',
-              text: 'En se servant du graphique, déterminer : i) les nombres possibles de pintades s’il décide d’acheter $13$ pigeons ; ii) toutes les possibilités d’achat de ces volailles ($x \\ge 1$, $y \\ge 1$).',
-              bareme: '1 pt'
+              text: 'En se servant du graphique, déterminer :',
+              subs: [
+                {
+                  num: 'i.',
+                  text: 'les nombres possibles de pintades qu’il peut avoir s’il décide d’acheter $13$ pigeons ;',
+                  bareme: '0,5 pt'
+                },
+                {
+                  num: 'ii.',
+                  text: 'toutes les possibilités d’achat de ces volailles ($x \\ge 1$, $y \\ge 1$).',
+                  bareme: '0,5 pt'
+                }
+              ]
             }
           ]
         }

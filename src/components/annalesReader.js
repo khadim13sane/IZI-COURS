@@ -267,16 +267,20 @@ function renderDissertationCorrectionHtml(dc) {
 }
 
 
-/** Question numérotée (format officiel) : num « 1. », sous-questions a), b)… et barème aligné à droite. */
-function renderOfficialQuestion(q) {
+/** Question numérotée (format officiel) : hiérarchie 3 niveaux (1. → a) → i.) et barème aligné à droite. */
+function renderOfficialQuestion(q, depth = 1) {
+  const level = Math.min(3, Math.max(1, depth));
+  const nextLevel = Math.min(3, level + 1);
   const subs = Array.isArray(q.subs) && q.subs.length
-    ? `<ul class="ar-oq-subs">${q.subs.map((sq) => renderOfficialQuestion(sq)).join('')}</ul>`
+    ? `<ul class="ar-oq-subs ar-oq-subs--lvl${nextLevel}">${q.subs.map((sq) => renderOfficialQuestion(sq, nextLevel)).join('')}</ul>`
     : '';
   return `
-    <li class="ar-oq">
+    <li class="ar-oq ar-oq--lvl${level}">
       <div class="ar-oq-row">
-        <span class="ar-oq-num">${escapeHtml(q.num || '')}</span>
-        <span class="ar-oq-text">${formatMathInline(q.text || '')}</span>
+        <div class="ar-oq-main">
+          ${q.num ? `<span class="ar-oq-num">${escapeHtml(q.num)}</span>` : ''}
+          <span class="ar-oq-text">${formatMathInline(q.text || '')}</span>
+        </div>
         ${q.bareme ? `<span class="ar-oq-pts">(${escapeHtml(q.bareme)})</span>` : ''}
       </div>
       ${q.note ? `<p class="ar-oq-note">${formatMathInline(q.note)}</p>` : ''}
