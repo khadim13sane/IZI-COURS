@@ -36,7 +36,7 @@ const CLASS_HERO_CONFIG = {
     titleBold: 'ta 3ème et ton BFEM !',
     featuredTitle: 'PRÉPARE TON BFEM AVEC DARAJI+',
     featuredMeta: 'Annales 2020–2025 · Examens blancs',
-    featuredHref: '#/annales'
+    featuredHref: '#/classe/3eme/annales'
   },
   seconde: {
     sticker: '2de',
@@ -71,7 +71,7 @@ const CLASS_HERO_CONFIG = {
     titleBold: 'ta Terminale et ton BAC !',
     featuredTitle: 'PRÉPARE TON BAC AVEC DARAJI+',
     featuredMeta: 'Annales 2020–2026 · Examens blancs',
-    featuredHref: '#/annales',
+    featuredHref: '#/classe/terminale/annales',
     series: [
       { id: 'all', label: 'Toutes séries', subjects: null },
       { id: 'S1', label: 'S1', subjects: ['mathematiques', 'physique-chimie', 'svt', 'philosophie', 'francais', 'anglais', 'histoire', 'geographie'] },

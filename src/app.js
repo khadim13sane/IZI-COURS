@@ -229,6 +229,11 @@ function renderApp() {
     const classId = segments[1];
     mainHtml = renderClassView(store, classId);
     bindMain = (c) => bindClassView(c, store, classId);
+  } else if (segments[0] === 'classe' && segments.length === 3 && segments[2] === 'annales') {
+    const classId = segments[1];
+    sidebarContext = { classId, subjectId: '', activeSection: 'annales' };
+    mainHtml = renderAnnalesListView({ lockedClassId: classId });
+    bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'classe' && segments.length === 3) {
     const [, classId, subjectId] = segments;
     sidebarContext = { classId, subjectId, activeSection: 'cours' };
@@ -293,7 +298,15 @@ function renderApp() {
     mainHtml = renderAnnaleDetailView(paperId);
     bindMain = (c) => bindAnnalesView(c, renderApp, paperId);
   } else if (segments[0] === 'annales') {
-    sidebarContext = { classId: store.getState().profile?.classId || '3eme', subjectId: '', activeSection: 'annales' };
+    const examParam = String(params.exam || '').toLowerCase();
+    const classParam = String(params.classe || '').toLowerCase();
+    const inferredClassId =
+      classParam === '3eme' || examParam === 'bfem'
+        ? '3eme'
+        : classParam === 'terminale' || examParam === 'bac' || examParam === 'baccalauréat' || examParam === 'baccalaureat'
+        ? 'terminale'
+        : store.getState().profile?.classId || '3eme';
+    sidebarContext = { classId: inferredClassId, subjectId: params.matiere || '', activeSection: 'annales' };
     mainHtml = renderAnnalesListView();
     bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'examen-blanc') {

@@ -9,29 +9,63 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
 
+let lockedExam = '';
 let examFilter = '';
 let seriesFilter = '';
 let subjectFilter = '';
 let yearFilter = '';
-let lastSyncedHash = null;
+let lastSyncedKey = null;
 
-function syncFiltersFromHash() {
-  if (typeof window === 'undefined') return;
-  const raw = window.location.hash || '';
-  // Les paramètres d'URL ne s'appliquent qu'à l'arrivée sur un nouveau lien : ils ne doivent pas écraser les clics sur les filtres.
-  if (raw === lastSyncedHash) return;
-  lastSyncedHash = raw;
-  const qIdx = raw.indexOf('?');
-  if (qIdx === -1) return;
-  const sp = new URLSearchParams(raw.slice(qIdx + 1));
-  if (sp.has('exam')) {
-    examFilter = sp.get('exam') || '';
-    if (examFilter === 'BFEM') seriesFilter = '';
+function normalizeExamParam(value) {
+  const v = String(value || '').trim().toLowerCase();
+  if (!v) return '';
+  if (v === 'bfem' || v === '3eme' || v === '3ème') return 'BFEM';
+  if (v === 'bac' || v === 'baccalauréat' || v === 'baccalaureat' || v === 'terminale' || v === 'tle') {
+    return 'Baccalauréat';
   }
-  if (sp.has('serie')) seriesFilter = sp.get('serie') || '';
+  return '';
+}
+
+function syncFiltersFromHash(options = {}) {
+  const raw = typeof window !== 'undefined' ? window.location.hash || '' : '';
+  const lockedClassId = options.lockedClassId || '';
+  const syncKey = `${raw}::${lockedClassId}`;
+
+  // Les paramètres d'URL ne s'appliquent qu'à l'arrivée sur une nouvelle route :
+  // ils ne doivent pas écraser les clics manuels sur les filtres dans la même vue.
+  if (syncKey === lastSyncedKey) return;
+  lastSyncedKey = syncKey;
+
+  // Toujours réinitialiser les filtres à chaque changement de route / point d'entrée
+  // afin qu'un ancien contexte (ex. 3ème) ne reste jamais collé sur l'onglet global Annales.
+  lockedExam = '';
+  examFilter = '';
+  seriesFilter = '';
+  subjectFilter = '';
+  yearFilter = '';
+
+  const qIdx = raw.indexOf('?');
+  const sp = qIdx !== -1 ? new URLSearchParams(raw.slice(qIdx + 1)) : new URLSearchParams();
+
+  // 1. Détection du verrouillage contextuel (route classe ou paramètres ?exam= / ?classe=)
+  const fromLockedClass = normalizeExamParam(lockedClassId);
+  const fromClassParam = normalizeExamParam(sp.get('classe'));
+  const fromExamParam = normalizeExamParam(sp.get('exam'));
+  const contextExam = fromLockedClass || fromClassParam || fromExamParam;
+
+  if (contextExam) {
+    lockedExam = contextExam;
+    examFilter = contextExam;
+  }
+
+  // 2. Paramètres secondaires (série, matière, session)
+  if (sp.has('serie') && examFilter !== 'BFEM') {
+    seriesFilter = sp.get('serie') || '';
+  }
   if (sp.has('matiere')) {
     const m = normalizeSubjectKey(sp.get('matiere'));
-    const match = ANNALES_PAPERS.find((p) => normalizeSubjectKey(p.subjectSlug || p.subjectId) === m);
+    const scope = lockedExam ? ANNALES_PAPERS.filter((p) => p.exam === lockedExam) : ANNALES_PAPERS;
+    const match = scope.find((p) => normalizeSubjectKey(p.subjectSlug || p.subjectId) === m);
     if (match) subjectFilter = normalizeSubjectKey(match.subjectSlug || match.subjectId);
   }
   // « annee » (historique) ou « session » (ex. #/annales?session=2026)
@@ -39,69 +73,119 @@ function syncFiltersFromHash() {
   else if (sp.has('session')) yearFilter = sp.get('session') || '';
 }
 
-export function renderAnnalesListView() {
+export function renderAnnalesListView(options = {}) {
   clearAnnaleExamTimer();
-  syncFiltersFromHash();
+  syncFiltersFromHash(options);
 
-  const filtered = ANNALES_PAPERS.filter((paper) => {
-    if (examFilter && paper.exam !== examFilter) return false;
-    if (seriesFilter) {
-      if (paper.exam !== 'Baccalauréat') return false;
-      const codes = paper.seriesCodes || [];
-      if (!codes.includes(seriesFilter)) return false;
-    }
-    if (subjectFilter && normalizeSubjectKey(paper.subjectSlug || paper.subjectId) !== subjectFilter) {
-      return false;
-    }
-    if (yearFilter && String(paper.year) !== String(yearFilter)) return false;
-    return true;
-  }).sort((a, b) => b.year - a.year || a.exam.localeCompare(b.exam) || a.subjectLabel.localeCompare(b.subjectLabel));
+  const activeExam = lockedExam || examFilter;
+  const scopedPapers = lockedExam ? ANNALES_PAPERS.filter((p) => p.exam === lockedExam) : ANNALES_PAPERS;
+  const isBfemContext = lockedExam === 'BFEM';
+  const isBacContext = lockedExam === 'Baccalauréat';
 
+  const filtered = scopedPapers
+    .filter((paper) => {
+      if (activeExam && paper.exam !== activeExam) return false;
+      if (seriesFilter) {
+        if (paper.exam !== 'Baccalauréat') return false;
+        const codes = paper.seriesCodes || [];
+        if (!codes.includes(seriesFilter)) return false;
+      }
+      if (subjectFilter && normalizeSubjectKey(paper.subjectSlug || paper.subjectId) !== subjectFilter) {
+        return false;
+      }
+      if (yearFilter && String(paper.year) !== String(yearFilter)) return false;
+      return true;
+    })
+    .sort((a, b) => b.year - a.year || a.exam.localeCompare(b.exam) || a.subjectLabel.localeCompare(b.subjectLabel));
+
+  // Matières et sessions strictement calculées dans le périmètre affiché
+  const subjectPool = activeExam ? scopedPapers.filter((p) => p.exam === activeExam) : scopedPapers;
   const subjectMap = new Map();
-  ANNALES_PAPERS.forEach((p) => {
+  subjectPool.forEach((p) => {
     const key = normalizeSubjectKey(p.subjectSlug || p.subjectId);
     if (!subjectMap.has(key)) subjectMap.set(key, p.subjectLabel);
   });
-  const subjects = [...subjectMap.entries()];
-  // Sessions proposées : celles qui ont au moins une annale pour l'examen filtré (2026 masquée tant qu'aucun sujet BFEM 2026 n'existe).
+  const subjects = [...subjectMap.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+
   const years = [
     ...new Set(
-      ANNALES_PAPERS.filter((p) => !examFilter || p.exam === examFilter)
+      subjectPool
         .map((p) => Number(p.year))
         .filter(Number.isFinite)
     )
   ].sort((a, b) => b - a);
+
   const rangeLabel = years.length ? `${years[years.length - 1]}–${years[0]}` : '2020–2026';
-  const allRangeLabel = (() => {
-    const all = ANNALES_PAPERS.map((p) => Number(p.year)).filter(Number.isFinite);
+  const scopeRangeLabel = (() => {
+    const all = scopedPapers.map((p) => Number(p.year)).filter(Number.isFinite);
     return all.length ? `${Math.min(...all)}–${Math.max(...all)}` : '2020–2026';
   })();
 
+  const totalBfem = ANNALES_PAPERS.filter((p) => p.exam === 'BFEM').length;
+  const totalBac = ANNALES_PAPERS.filter((p) => p.exam === 'Baccalauréat').length;
+
+  const pageTitle = isBfemContext
+    ? 'Annales BFEM (3ème)'
+    : isBacContext
+    ? 'Annales du Baccalauréat (Terminale)'
+    : 'Annales BFEM & Baccalauréat';
+
+  const pageDescription = isBfemContext
+    ? `Entraîne-toi sur les ${scopedPapers.length} sujets du BFEM (3ème · sessions ${scopeRangeLabel}), notés sur 20 points avec chronomètre et corrigés détaillés étape par étape.`
+    : isBacContext
+    ? `Entraîne-toi sur les ${scopedPapers.length} annales du Baccalauréat (Terminale · sessions ${scopeRangeLabel}), notées sur 20 points avec sujets officiels Office du Bac et corrigés détaillés.`
+    : `Entraîne-toi sur les ${ANNALES_PAPERS.length} annales du BAC et sujets du BFEM (${scopeRangeLabel}), notés sur 20 points avec chronomètre calibré sur la durée réelle de l’épreuve, puis débloque le corrigé détaillé.`;
+
+  const breadcrumbItems = isBfemContext
+    ? [
+        { label: 'Accueil', href: '#/' },
+        { label: '3ème', href: '#/classe/3eme' },
+        { label: 'Annales BFEM' }
+      ]
+    : isBacContext
+    ? [
+        { label: 'Accueil', href: '#/' },
+        { label: 'Terminale', href: '#/classe/terminale' },
+        { label: 'Annales BAC' }
+      ]
+    : [{ label: 'Accueil', href: '#/' }, { label: 'Annales BFEM & Bac' }];
+
+  const showBacSeriesFilter = !isBfemContext && activeExam !== 'BFEM';
+
   return `
     <div class="container">
-      ${renderBreadcrumb(
-        [{ label: 'Accueil', href: '#/' }, { label: 'Annales BFEM & Bac' }],
-        {
-          title: 'DaradjiSN — Annales BAC officielles & sujets d’entraînement BFEM',
-          text: `Annales BAC et sujets d’entraînement BFEM (${allRangeLabel}) avec corrigés détaillés sur DaradjiSN`
-        }
-      )}
+      ${renderBreadcrumb(breadcrumbItems, {
+        title: `DaradjiSN — ${pageTitle}`,
+        text: `${pageTitle} (${scopeRangeLabel}) avec corrigés détaillés sur DaradjiSN`
+      })}
 
       <section class="section" style="padding-top:0.75rem;">
         <div class="section-header section-header-row">
           <div>
             <div class="cluster" style="margin-bottom:0.4rem;">
-              <span class="badge badge-violet">Sessions ${allRangeLabel.replace('–', ' à ')}</span>
-              <span class="badge badge-coral">BFEM (3ème) &amp; BAC (S1, S2, L1, L2, G)</span>
+              <span class="badge badge-violet">Sessions ${scopeRangeLabel.replace('–', ' à ')}</span>
+              ${
+                isBfemContext
+                  ? `<span class="badge badge-indigo">BFEM · 3ème · ${scopedPapers.length} sujets</span>`
+                  : isBacContext
+                  ? `<span class="badge badge-coral">BAC · Terminale · ${scopedPapers.length} sujets</span>`
+                  : `<span class="badge badge-coral">BFEM (${totalBfem}) &amp; BAC (${totalBac}) · ${ANNALES_PAPERS.length} sujets</span>`
+              }
             </div>
-            <h1>Annales BFEM &amp; Baccalauréat</h1>
-            <p class="muted">
-              Entraîne-toi sur les annales du BAC et les sujets d’entraînement type BFEM, notés sur 20 points avec chronomètre calibré sur la durée réelle de l’épreuve, puis débloque le corrigé détaillé étape par étape.
-            </p>
+            <h1>${escapeHtml(pageTitle)}</h1>
+            <p class="muted">${escapeHtml(pageDescription)}</p>
           </div>
           <div class="cluster">
-            <a href="#/classe/3eme" class="btn btn-outline btn-sm">Cours 3ème</a>
-            <a href="#/classe/terminale" class="btn btn-outline btn-sm">Cours Terminale</a>
+            ${
+              isBfemContext
+                ? `<a href="#/classe/3eme" class="btn btn-outline btn-sm">Cours 3ème</a>
+                   <a href="#/annales" class="btn btn-outline btn-sm">Toutes les annales</a>`
+                : isBacContext
+                ? `<a href="#/classe/terminale" class="btn btn-outline btn-sm">Cours Terminale</a>
+                   <a href="#/annales" class="btn btn-outline btn-sm">Toutes les annales</a>`
+                : `<a href="#/classe/3eme" class="btn btn-outline btn-sm">Cours 3ème</a>
+                   <a href="#/classe/terminale" class="btn btn-outline btn-sm">Cours Terminale</a>`
+            }
           </div>
         </div>
 
@@ -109,8 +193,13 @@ export function renderAnnalesListView() {
           <div class="cluster" style="justify-content:space-between;align-items:center;">
             <div class="stack-sm" style="gap:0.35rem;">
               <div class="cluster">
-                <span class="badge badge-violet">BFEM · 3ème</span>
-                <span class="badge badge-coral">BAC · Terminale</span>
+                ${isBfemContext ? '<span class="badge badge-violet">BFEM · 3ème</span>' : ''}
+                ${isBacContext ? '<span class="badge badge-coral">BAC · Terminale</span>' : ''}
+                ${
+                  !lockedExam
+                    ? '<span class="badge badge-violet">BFEM · 3ème</span><span class="badge badge-coral">BAC · Terminale</span>'
+                    : ''
+                }
               </div>
               <h2 style="font-size:1.2rem;margin:0;">Mode Examen Blanc Chronométré</h2>
               <p class="muted" style="font-size:0.9rem;margin:0;">
@@ -125,19 +214,23 @@ export function renderAnnalesListView() {
         </div>
 
         <div class="card card-lavender stack-md" style="margin-bottom:1.5rem;">
-          <div class="grid grid-3">
-            <div class="form-field">
-              <label for="annale-exam-filter">Examen</label>
-              <select id="annale-exam-filter" class="select">
-                <option value="">Tous les examens (${ANNALES_PAPERS.length})</option>
-                <option value="BFEM" ${examFilter === 'BFEM' ? 'selected' : ''}>BFEM (3ème)</option>
-                <option value="Baccalauréat" ${examFilter === 'Baccalauréat' ? 'selected' : ''}>Baccalauréat (Terminale)</option>
-              </select>
-            </div>
+          <div class="grid ${lockedExam ? 'grid-2' : 'grid-3'}">
+            ${
+              !lockedExam
+                ? `<div class="form-field">
+                    <label for="annale-exam-filter">Examen</label>
+                    <select id="annale-exam-filter" class="select">
+                      <option value="">Tous les examens (${ANNALES_PAPERS.length})</option>
+                      <option value="BFEM" ${examFilter === 'BFEM' ? 'selected' : ''}>BFEM (3ème · ${totalBfem})</option>
+                      <option value="Baccalauréat" ${examFilter === 'Baccalauréat' ? 'selected' : ''}>Baccalauréat (Terminale · ${totalBac})</option>
+                    </select>
+                  </div>`
+                : ''
+            }
             <div class="form-field">
               <label for="annale-subject-filter">Matière</label>
               <select id="annale-subject-filter" class="select">
-                <option value="">Toutes les matières</option>
+                <option value="">Toutes les matières (${subjects.length})</option>
                 ${subjects
                   .map(
                     ([id, label]) =>
@@ -163,7 +256,7 @@ export function renderAnnalesListView() {
           <div class="ar-filter-row">
             <span class="ar-filter-label">Session :</span>
             <div class="ar-filter-pills" role="group" aria-label="Filtrer par session">
-              <button type="button" class="ar-filter-pill ${!yearFilter ? 'is-active' : ''}" data-annale-year="">Toutes</button>
+              <button type="button" class="ar-filter-pill ${!yearFilter ? 'is-active' : ''}" data-annale-year="">Toutes (${scopedPapers.length})</button>
               ${years
                 .map(
                   (y) =>
@@ -174,7 +267,7 @@ export function renderAnnalesListView() {
           </div>
 
           ${
-            examFilter !== 'BFEM'
+            showBacSeriesFilter
               ? `<div class="ar-filter-row">
                   <span class="ar-filter-label">Série BAC :</span>
                   <div class="ar-filter-pills" role="group" aria-label="Filtrer par série du Baccalauréat">
@@ -188,6 +281,10 @@ export function renderAnnalesListView() {
               : ''
           }
         </div>
+
+        <p class="muted" style="font-size:0.88rem;margin:0 0 0.85rem;">
+          <strong>${filtered.length}</strong> sujet${filtered.length > 1 ? 's' : ''} affiché${filtered.length > 1 ? 's' : ''} sur ${scopedPapers.length}
+        </p>
 
         ${
           filtered.length
@@ -250,10 +347,25 @@ export function bindAnnalesView(container, renderApp, paperId = null) {
     });
 
     container.querySelector('#annale-exam-filter')?.addEventListener('change', (e) => {
+      if (lockedExam) return;
       examFilter = e.target.value;
       if (examFilter === 'BFEM') seriesFilter = '';
-      // Une session sans annale pour cet examen (ex. 2026 en BFEM) est abandonnée
-      if (yearFilter && !ANNALES_PAPERS.some((p) => (!examFilter || p.exam === examFilter) && String(p.year) === String(yearFilter))) yearFilter = '';
+      if (
+        yearFilter &&
+        !ANNALES_PAPERS.some((p) => (!examFilter || p.exam === examFilter) && String(p.year) === String(yearFilter))
+      ) {
+        yearFilter = '';
+      }
+      if (
+        subjectFilter &&
+        !ANNALES_PAPERS.some(
+          (p) =>
+            (!examFilter || p.exam === examFilter) &&
+            normalizeSubjectKey(p.subjectSlug || p.subjectId) === subjectFilter
+        )
+      ) {
+        subjectFilter = '';
+      }
       renderApp();
     });
     container.querySelector('#annale-subject-filter')?.addEventListener('change', (e) => {
@@ -272,13 +384,14 @@ export function bindAnnalesView(container, renderApp, paperId = null) {
     });
     container.querySelectorAll('[data-annale-series]').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (lockedExam === 'BFEM') return;
         seriesFilter = btn.dataset.annaleSeries || '';
-        if (seriesFilter) examFilter = 'Baccalauréat';
+        if (seriesFilter && !lockedExam) examFilter = 'Baccalauréat';
         renderApp();
       });
     });
     container.querySelector('#annale-reset-filters')?.addEventListener('click', () => {
-      examFilter = '';
+      examFilter = lockedExam || '';
       seriesFilter = '';
       subjectFilter = '';
       yearFilter = '';
