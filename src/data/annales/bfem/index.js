@@ -21,6 +21,9 @@ import { BFEM_ANGLAIS_2024, BFEM_ANGLAIS_2023, BFEM_ANGLAIS_2022 } from './bfem-
 import { BFEM_ANGLAIS_2021, BFEM_ANGLAIS_2020 } from './bfem-anglais-2021-2020.js';
 import { BFEM_PREPABFEM_OFFICIEL } from './bfem-prepabfem-officiel.js';
 import { BFEM_OFFICIEL_MATHS_2023 } from './bfem-officiel-maths-2023.js';
+import { BFEM_OFFICIEL_MATHS_2022 } from './bfem-officiel-maths-2022.js';
+import { BFEM_OFFICIEL_MATHS_2021 } from './bfem-officiel-maths-2021.js';
+import { BFEM_OFFICIEL_MATHS_2020 } from './bfem-officiel-maths-2020.js';
 
 export const BFEM_SVT_2025 = {
   id: 'bfem-svt-2025-officiel',
@@ -388,5 +391,10 @@ export const BFEM_STRUCTURED_PAPERS = [
   BFEM_ANGLAIS_2025,
   BFEM_ANGLAIS_2024,
   BFEM_OFFICIEL_MATHS_2023,
-  ...BFEM_PREPABFEM_OFFICIEL.filter((p) => p.id !== 'bfem-officiel-maths-2023')
+  BFEM_OFFICIEL_MATHS_2022,
+  BFEM_OFFICIEL_MATHS_2021,
+  BFEM_OFFICIEL_MATHS_2020,
+  ...BFEM_PREPABFEM_OFFICIEL.filter(
+    (p) => !['bfem-officiel-maths-2023', 'bfem-officiel-maths-2022', 'bfem-officiel-maths-2021', 'bfem-officiel-maths-2020'].includes(p.id)
+  )
 ];
