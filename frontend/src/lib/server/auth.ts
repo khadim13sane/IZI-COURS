@@ -6,24 +6,30 @@ import { cookies } from 'next/headers';
 import { NextResponse, type NextRequest } from 'next/server';
 
 // ───────────────────────────────────────────────────────────────────────
-// JWT secret + entropy guards
+// JWT secret + entropy guards (lazy so `next build` doesn't fail at module load)
 // ───────────────────────────────────────────────────────────────────────
 
-const rawSecret = process.env.JWT_SECRET;
-if (!rawSecret) {
-  throw new Error('JWT_SECRET is required. Set it in .env');
+let cachedJwtSecretBytes: Uint8Array | null = null;
+
+export function getJwtSecretBytes(): Uint8Array {
+  if (cachedJwtSecretBytes) return cachedJwtSecretBytes;
+  const rawSecret = process.env.JWT_SECRET;
+  if (!rawSecret) {
+    throw new Error('JWT_SECRET is required. Set it in .env');
+  }
+  if (rawSecret.length < 32) {
+    throw new Error(
+      `JWT_SECRET too short (${rawSecret.length} chars). Use at least 32 chars. Generate one with: openssl rand -base64 48`,
+    );
+  }
+  if (/^(change[-_ ]?me|secret|password|test|dev|todo|placeholder)/i.test(rawSecret)) {
+    throw new Error(
+      'JWT_SECRET looks like a default placeholder. Regenerate with: openssl rand -base64 48',
+    );
+  }
+  cachedJwtSecretBytes = new TextEncoder().encode(rawSecret);
+  return cachedJwtSecretBytes;
 }
-if (rawSecret.length < 32) {
-  throw new Error(
-    `JWT_SECRET too short (${rawSecret.length} chars). Use at least 32 chars. Generate one with: openssl rand -base64 48`,
-  );
-}
-if (/^(change[-_ ]?me|secret|password|test|dev|todo|placeholder)/i.test(rawSecret)) {
-  throw new Error(
-    'JWT_SECRET looks like a default placeholder. Regenerate with: openssl rand -base64 48',
-  );
-}
-export const JWT_SECRET_BYTES = new TextEncoder().encode(rawSecret);
 
 // ───────────────────────────────────────────────────────────────────────
 // Cookie names
@@ -146,7 +152,7 @@ export async function createAccessToken(payload: TokenPayload): Promise<string> 
     .setProtectedHeader({ alg: 'HS256' })
     .setIssuedAt()
     .setExpirationTime(ACCESS_TOKEN_EXPIRY)
-    .sign(JWT_SECRET_BYTES);
+    .sign(getJwtSecretBytes());
 }
 
 export async function createRefreshToken(sub: string, tokenVersion: number = 0): Promise<string> {
@@ -154,12 +160,12 @@ export async function createRefreshToken(sub: string, tokenVersion: number = 0):
     .setProtectedHeader({ alg: 'HS256' })
     .setIssuedAt()
     .setExpirationTime(REFRESH_TOKEN_EXPIRY)
-    .sign(JWT_SECRET_BYTES);
+    .sign(getJwtSecretBytes());
 }
 
 export async function verifyToken(token: string): Promise<TokenPayload | null> {
   try {
-    const { payload } = await jwtVerify(token, JWT_SECRET_BYTES);
+    const { payload } = await jwtVerify(token, getJwtSecretBytes());
     const tokenType = (payload as Record<string, unknown>).type;
     if (tokenType === 'refresh') return null;
     return payload as unknown as TokenPayload;
@@ -172,7 +178,7 @@ export async function verifyRefreshToken(
   token: string,
 ): Promise<{ sub: string; tokenVersion: number } | null> {
   try {
-    const { payload } = await jwtVerify(token, JWT_SECRET_BYTES);
+    const { payload } = await jwtVerify(token, getJwtSecretBytes());
     const tokenType = (payload as Record<string, unknown>).type;
     if (tokenType !== 'refresh') return null;
     const sub = payload.sub as string | undefined;
