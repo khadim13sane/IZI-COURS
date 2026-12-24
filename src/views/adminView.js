@@ -2,11 +2,28 @@ import { renderBreadcrumb } from '../components/breadcrumb.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { fetchCloudAdminStats, saveCloudFeaturedItem } from '../lib/supabase.js';
-import { isCloudAdmin, getCurrentUser } from '../lib/cloud.js';
+import {
+  isCloudAdmin,
+  getCurrentUser,
+  fetchAdminUsers,
+  setAdminUserStatus,
+  setAdminUserRole,
+  fetchAdminSubscriptions,
+  updateAdminSubscription,
+  fetchAdminEmailQueue,
+  adminErrorMessage
+} from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
 let activeAdminTab = 'lessons';
 let editingLessonId = '';
+
+// Onglets servis par izikit (données en ligne, pas dans le store local).
+const REMOTE_TABS = new Set(['students', 'passes', 'emails']);
+let adminUserQuery = '';
+let adminPassStatus = '';
+let remoteItems = [];
+let remoteCursor = null;
 
 const SUBJECT_ICON_CHOICES = [
   { key: 'book', label: 'Livre (Général)' },
@@ -130,6 +147,9 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'quiz' ? 'is-active' : ''}" data-admin-tab="quiz">Quiz</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'featured' ? 'is-active' : ''}" data-admin-tab="featured">À la une</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
 
         ${
@@ -378,9 +398,224 @@ export function renderAdminView(store) {
               </div>`
             : ''
         }
+        ${REMOTE_TABS.has(activeAdminTab) ? renderRemoteTabShell() : ''}
       </section>
     </div>
   `;
+}
+
+function formatAdminDate(value) {
+  if (!value) return '—';
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? '—' : d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', year: 'numeric' });
+}
+
+function displayName(u) {
+  const full = [u?.firstName, u?.lastName].filter(Boolean).join(' ').trim();
+  return full || u?.name || '—';
+}
+
+const USER_STATUS_LABELS = { ACTIVE: 'Actif', SUSPENDED: 'Suspendu' };
+const PASS_STATUS_LABELS = { PENDING: 'En attente', ACTIVE: 'Actif', CANCELED: 'Annulé', EXPIRED: 'Expiré' };
+const EMAIL_STATUS_LABELS = { PENDING: 'En attente', SENT: 'Envoyé', FAILED: 'Échec', DEAD: 'Abandonné' };
+const ROLE_LABELS = { USER: 'Élève', ADMIN: 'Admin', SUPERADMIN: 'Super-admin' };
+
+function renderRemoteTabShell() {
+  let toolbar = '';
+  if (activeAdminTab === 'students') {
+    toolbar = `
+      <form id="admin-users-search" class="cluster" role="search" style="margin-bottom:0.75rem;">
+        <input id="admin-users-q" class="input" type="search" placeholder="Rechercher par email ou nom..." value="${escapeHtml(adminUserQuery)}" style="flex:1;min-width:200px;" />
+        <button type="submit" class="btn btn-primary btn-sm">Rechercher</button>
+      </form>`;
+  } else if (activeAdminTab === 'passes') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label for="admin-pass-status">Statut</label>
+        <select id="admin-pass-status" class="select" style="max-width:220px;">
+          <option value="">Tous</option>
+          ${Object.entries(PASS_STATUS_LABELS)
+            .map(([value, label]) => `<option value="${value}" ${adminPassStatus === value ? 'selected' : ''}>${label}</option>`)
+            .join('')}
+        </select>
+      </div>`;
+  }
+  return `
+    <div class="card stack-sm" id="admin-remote-card">
+      ${toolbar}
+      <div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>
+    </div>`;
+}
+
+function renderUsersTable(items) {
+  const me = getCurrentUser();
+  const canChangeRole = me?.role === 'SUPERADMIN';
+  if (!items.length) return '<p class="muted">Aucun compte trouvé.</p>';
+  const rows = items
+    .map((u) => {
+      const isMe = me?.id === u.id;
+      const nextStatus = u.status === 'SUSPENDED' ? 'ACTIVE' : 'SUSPENDED';
+      const statusBtn = isMe
+        ? '<span class="muted">C’est toi</span>'
+        : `<button type="button" class="btn btn-outline btn-sm" data-user-status="${escapeHtml(nextStatus)}" data-user-id="${escapeHtml(u.id)}">${nextStatus === 'SUSPENDED' ? 'Suspendre' : 'Réactiver'}</button>`;
+      const roleCell =
+        canChangeRole && !isMe
+          ? `<select class="select" data-user-role data-user-id="${escapeHtml(u.id)}" aria-label="Rôle de ${escapeHtml(u.email)}">
+              ${Object.entries(ROLE_LABELS)
+                .map(([value, label]) => `<option value="${value}" ${u.role === value ? 'selected' : ''}>${label}</option>`)
+                .join('')}
+            </select>`
+          : escapeHtml(ROLE_LABELS[u.role] || u.role || '—');
+      return `<tr>
+        <td>${escapeHtml(displayName(u))}</td>
+        <td>${escapeHtml(u.email || '—')}</td>
+        <td>${roleCell}</td>
+        <td><span class="badge ${u.status === 'SUSPENDED' ? 'badge-coral' : 'badge-success'}">${escapeHtml(USER_STATUS_LABELS[u.status] || u.status || '—')}</span></td>
+        <td>${formatAdminDate(u.createdAt)}</td>
+        <td>${statusBtn}</td>
+      </tr>`;
+    })
+    .join('');
+  return `<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Nom</th><th>Email</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Action</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+function renderPassesTable(items) {
+  if (!items.length) return '<p class="muted">Aucun Pass pour ce filtre.</p>';
+  const rows = items
+    .map((sub) => {
+      const actions = [];
+      if (sub.status !== 'ACTIVE') {
+        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="activate" data-pass-id="${escapeHtml(sub.id)}">Activer</button>`);
+      }
+      if (sub.status === 'ACTIVE' || sub.status === 'PENDING') {
+        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="cancel" data-pass-id="${escapeHtml(sub.id)}">Annuler</button>`);
+      }
+      return `<tr>
+        <td>${escapeHtml(displayName(sub.user))}<br><span class="muted" style="font-size:0.8rem;">${escapeHtml(sub.user?.email || '')}</span></td>
+        <td>${escapeHtml(sub.plan || '—')}</td>
+        <td><span class="badge ${sub.status === 'ACTIVE' ? 'badge-success' : 'badge-indigo'}">${escapeHtml(PASS_STATUS_LABELS[sub.status] || sub.status || '—')}</span></td>
+        <td>${formatAdminDate(sub.createdAt)}</td>
+        <td>${formatAdminDate(sub.currentPeriodEnd)}</td>
+        <td class="cluster" style="gap:0.4rem;">${actions.join('') || '—'}</td>
+      </tr>`;
+    })
+    .join('');
+  return `<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Élève</th><th>Formule</th><th>Statut</th><th>Créé le</th><th>Fin</th><th>Action</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+function renderEmailsTable(items) {
+  if (!items.length) return '<p class="muted">Aucun email dans la file.</p>';
+  const rows = items
+    .map(
+      (job) => `<tr>
+        <td>${escapeHtml(job.to || '—')}</td>
+        <td>${escapeHtml(job.subject || '—')}</td>
+        <td><span class="badge ${job.status === 'SENT' ? 'badge-success' : job.status === 'PENDING' ? 'badge-indigo' : 'badge-coral'}">${escapeHtml(EMAIL_STATUS_LABELS[job.status] || job.status || '—')}</span></td>
+        <td>${Number(job.attempts) || 0}</td>
+        <td>${formatAdminDate(job.sentAt || job.createdAt)}</td>
+        <td>${job.lastError ? `<span class="muted" style="font-size:0.8rem;">${escapeHtml(String(job.lastError).slice(0, 160))}</span>` : '—'}</td>
+      </tr>`
+    )
+    .join('');
+  return `<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Destinataire</th><th>Objet</th><th>Statut</th><th>Essais</th><th>Date</th><th>Erreur</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+function fetchRemotePage(cursor) {
+  if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery });
+  if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
+  return fetchAdminEmailQueue({ cursor });
+}
+
+function paintRemotePanel(panel) {
+  const table =
+    activeAdminTab === 'students'
+      ? renderUsersTable(remoteItems)
+      : activeAdminTab === 'passes'
+        ? renderPassesTable(remoteItems)
+        : renderEmailsTable(remoteItems);
+  panel.innerHTML = `${table}${
+    remoteCursor ? '<div class="cluster" style="margin-top:0.75rem;"><button type="button" class="btn btn-outline btn-sm" id="admin-remote-more">Voir plus</button></div>' : ''
+  }`;
+}
+
+async function loadRemotePanel(container, { append = false } = {}) {
+  const panel = container.querySelector('#admin-remote-panel');
+  if (!panel) return;
+  const tab = activeAdminTab;
+  if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  const result = await fetchRemotePage(append ? remoteCursor : null);
+  if (tab !== activeAdminTab || !panel.isConnected) return;
+  if (!result.ok) {
+    panel.innerHTML = `<p class="muted">${escapeHtml(adminErrorMessage(result))}</p>`;
+    return;
+  }
+  const items = Array.isArray(result.data?.items) ? result.data.items : [];
+  remoteItems = append ? remoteItems.concat(items) : items;
+  remoteCursor = result.data?.nextCursor || null;
+  paintRemotePanel(panel);
+}
+
+function bindRemoteAdminPanel(container) {
+  if (!REMOTE_TABS.has(activeAdminTab)) return;
+  const panel = container.querySelector('#admin-remote-panel');
+  if (!panel) return;
+
+  container.querySelector('#admin-users-search')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    adminUserQuery = String(container.querySelector('#admin-users-q')?.value || '').trim();
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
+    adminPassStatus = e.target.value;
+    loadRemotePanel(container);
+  });
+
+  panel.addEventListener('click', async (e) => {
+    const target = e.target instanceof Element ? e.target : null;
+    if (!target) return;
+    if (target.closest('#admin-remote-more')) {
+      target.closest('#admin-remote-more').disabled = true;
+      loadRemotePanel(container, { append: true });
+      return;
+    }
+    const statusBtn = target.closest('[data-user-status]');
+    if (statusBtn) {
+      const next = statusBtn.dataset.userStatus;
+      if (next === 'SUSPENDED' && !window.confirm('Suspendre ce compte ? L’élève ne pourra plus se connecter.')) return;
+      statusBtn.disabled = true;
+      const res = await setAdminUserStatus(statusBtn.dataset.userId, next);
+      showToast(res.ok ? (next === 'SUSPENDED' ? 'Compte suspendu.' : 'Compte réactivé.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const passBtn = target.closest('[data-pass-action]');
+    if (passBtn) {
+      const action = passBtn.dataset.passAction;
+      const question = action === 'cancel' ? 'Annuler ce Pass ? L’élève perd l’accès immédiatement.' : 'Activer ce Pass sans paiement confirmé ?';
+      if (!window.confirm(question)) return;
+      passBtn.disabled = true;
+      const res = await updateAdminSubscription(passBtn.dataset.passId, action);
+      showToast(res.ok ? (action === 'cancel' ? 'Pass annulé.' : 'Pass activé.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+    }
+  });
+
+  panel.addEventListener('change', async (e) => {
+    const select = e.target instanceof Element ? e.target.closest('[data-user-role]') : null;
+    if (!select) return;
+    select.disabled = true;
+    const res = await setAdminUserRole(select.dataset.userId, select.value);
+    showToast(res.ok ? 'Rôle mis à jour.' : adminErrorMessage(res));
+    loadRemotePanel(container);
+  });
+
+  loadRemotePanel(container);
 }
 
 export function bindAdminView(container, store, rerender) {
@@ -410,6 +645,8 @@ export function bindAdminView(container, store, rerender) {
     showToast(next ? 'Tout débloquer : ON (corrigés et quotas ouverts).' : 'Tout débloquer : OFF (vue élève standard).');
     rerender();
   });
+
+  bindRemoteAdminPanel(container);
 
   container.querySelectorAll('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {

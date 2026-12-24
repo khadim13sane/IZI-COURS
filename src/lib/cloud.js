@@ -416,3 +416,82 @@ export async function saveMockExamResultCloud(entry) {
   });
   return res.ok;
 }
+
+/* -------------------------------------------------------------------------- */
+/* Administration (routes /api/admin/* d'izikit, réservées ADMIN / SUPERADMIN) */
+/* -------------------------------------------------------------------------- */
+
+const ADMIN_ERROR_MESSAGES = {
+  OFFLINE: 'Serveur injoignable. Réessaie dans un instant.',
+  ADMIN_REQUIRED: 'Réservé aux administrateurs.',
+  SUPERADMIN_REQUIRED: 'Réservé aux super-administrateurs.',
+  RESTORE_REQUIRES_SUPERADMIN: 'Seul un super-administrateur peut réactiver un compte suspendu.',
+  SUSPEND_REQUIRES_SUPERADMIN: 'Seul un super-administrateur peut suspendre un super-administrateur.',
+  LAST_SUPERADMIN: 'Impossible de retirer le dernier super-administrateur.',
+  USER_NOT_FOUND: 'Compte introuvable.',
+  SUBSCRIPTION_NOT_FOUND: 'Pass introuvable.',
+  RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
+};
+
+function adminResult(res) {
+  if (res?.ok) return { ok: true, data: res.data };
+  if (!res || res.status === 0) return { ok: false, status: 0, error: 'OFFLINE' };
+  let error = typeof res.data?.error === 'string' ? res.data.error : 'REQUEST_FAILED';
+  if (res.status === 403 && !ADMIN_ERROR_MESSAGES[error]) error = 'ADMIN_REQUIRED';
+  if (res.status === 429) error = 'RATE_LIMITED';
+  return { ok: false, status: res.status, error };
+}
+
+/** Message en français pour un résultat d'administration en échec. */
+export function adminErrorMessage(result) {
+  return ADMIN_ERROR_MESSAGES[result?.error] || 'L’action a échoué. Réessaie.';
+}
+
+function adminQuery(params) {
+  const sp = new URLSearchParams();
+  for (const [key, value] of Object.entries(params)) {
+    if (value !== undefined && value !== null && value !== '') sp.set(key, String(value));
+  }
+  const s = sp.toString();
+  return s ? `?${s}` : '';
+}
+
+/** Comptes, du plus récent au plus ancien. `cursor` vient du `nextCursor` précédent. */
+export async function fetchAdminUsers({ cursor, q } = {}) {
+  return adminResult(await apiFetch(`/api/admin/users${adminQuery({ cursor, q: String(q || '').trim().slice(0, 100) })}`));
+}
+
+/** status : 'ACTIVE' | 'SUSPENDED'. */
+export async function setAdminUserStatus(id, status) {
+  if (!id || (status !== 'ACTIVE' && status !== 'SUSPENDED')) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch(`/api/admin/users/${encodeURIComponent(id)}/status`, { method: 'PATCH', body: { status } })
+  );
+}
+
+/** role : 'USER' | 'ADMIN' | 'SUPERADMIN' (réservé SUPERADMIN côté serveur). */
+export async function setAdminUserRole(id, role) {
+  if (!id || !['USER', 'ADMIN', 'SUPERADMIN'].includes(role)) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch(`/api/admin/users/${encodeURIComponent(id)}/role`, { method: 'PATCH', body: { role } })
+  );
+}
+
+/** status : 'PENDING' | 'ACTIVE' | 'CANCELED' | 'EXPIRED' (vide = tous). */
+export async function fetchAdminSubscriptions({ cursor, status } = {}) {
+  return adminResult(await apiFetch(`/api/admin/subscriptions${adminQuery({ cursor, status })}`));
+}
+
+/** action : 'activate' | 'cancel'. */
+export async function updateAdminSubscription(id, action) {
+  const status = action === 'activate' ? 'ACTIVE' : action === 'cancel' ? 'CANCELED' : null;
+  if (!id || !status) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}`, { method: 'PATCH', body: { status } })
+  );
+}
+
+/** File d'envoi des emails (aperçu de 200 caractères, jamais le corps complet). */
+export async function fetchAdminEmailQueue({ cursor, status } = {}) {
+  return adminResult(await apiFetch(`/api/admin/email-queue${adminQuery({ cursor, status })}`));
+}
