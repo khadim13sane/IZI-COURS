@@ -114,3 +114,23 @@ export function isAllowedNext(
   }
   return isSameOriginNext(next, appUrl);
 }
+
+/**
+ * Daraji est le projet ; izikit le complète : quand une connexion Google partie
+ * de Daraji (un `next` sur une origine de ALLOWED_ORIGINS, autre qu'APP_URL)
+ * échoue, l'élève revient sur la page compte de Daraji avec le code d'erreur
+ * au lieu de rester sur la page d'erreur d'izikit. Renvoie null sinon.
+ */
+export function clientErrorTarget(
+  next: string | null | undefined,
+  appUrl: string,
+  extraOrigins: string[],
+  code: OAuthErrorCode,
+): string | null {
+  if (!next) return null;
+  const validated = isAllowedNext(next, appUrl, extraOrigins);
+  if (!validated) return null;
+  const origin = new URL(validated).origin;
+  if (origin === new URL(appUrl).origin) return null;
+  return `${origin}/#/compte?authError=${encodeURIComponent(code)}`;
+}

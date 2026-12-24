@@ -7,7 +7,7 @@ import { renderBottomNav } from './components/bottomNav.js';
 import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
-import { renderAuthModal, bindAuthModal } from './components/authModal.js';
+import { renderAuthModal, bindAuthModal, openAuthModal } from './components/authModal.js';
 import {
   renderPassPaywallModal,
   bindPassPaywallModal,
@@ -443,6 +443,20 @@ function consumePaymentReturn() {
   return status;
 }
 
+const AUTH_ERROR_MESSAGES = {
+  GOOGLE_EMAIL_NOT_VERIFIED: 'Ton adresse Google n’est pas vérifiée. Vérifie-la chez Google ou connecte-toi par email.',
+  OAUTH_PROVIDER_DISABLED: 'Connexion Google indisponible pour le moment. Connecte-toi par email.'
+};
+
+/** Erreur de connexion Google renvoyée par le serveur (#/compte?authError=CODE) : lue puis retirée de l'adresse. */
+function consumeAuthError() {
+  const { path, params } = parseHash();
+  if (!params.authError) return null;
+  const code = String(params.authError);
+  window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#${path}`);
+  return AUTH_ERROR_MESSAGES[code] || 'La connexion Google n’a pas abouti. Réessaie.';
+}
+
 /** Attend l'activation du Pass par le webhook (quelques secondes) puis rafraîchit l'interface. */
 async function confirmPassAfterPayment(returnStatus) {
   if (['failed', 'cancelled', 'canceled'].includes(returnStatus)) {
@@ -479,7 +493,10 @@ function bootApp() {
   });
   store.setCloudSyncHandler(() => scheduleCloudSync(store));
   onCloudAuthChange(() => renderApp());
+  const authErrorMessage = consumeAuthError();
+  if (authErrorMessage) openAuthModal();
   renderApp();
+  if (authErrorMessage) showToast(authErrorMessage);
   // Compte et Pass : serveur izikit (cookie de session). Hors ligne, l'app reste en invité.
   initCloud()
     .then((user) => {

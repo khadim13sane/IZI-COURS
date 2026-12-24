@@ -394,6 +394,35 @@ describe('GET /api/auth/oauth/google/callback', () => {
     });
   });
 
+  describe('errors of a sign-in started from Daraji go back to Daraji', () => {
+    afterEach(() => {
+      delete process.env.ALLOWED_ORIGINS;
+    });
+
+    it('OAUTH_STATE_MISMATCH → Daraji account page with authError', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await seedCookie('app-oauth-next', 'http://localhost:8090/#/td');
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.headers.get('location')).toBe(
+        'http://localhost:8090/#/compte?authError=OAUTH_STATE_MISMATCH',
+      );
+    });
+
+    it('GOOGLE_EMAIL_NOT_VERIFIED → Daraji account page with authError', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await seedCookie('app-oauth-state', STATE);
+      await seedCookie('app-oauth-pkce', PKCE);
+      await seedCookie('app-oauth-next', 'http://localhost:8090/#/');
+      mockDecode.mockReturnValue({ ...VALID_CLAIMS, email_verified: false } as never);
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.headers.get('location')).toBe(
+        'http://localhost:8090/#/compte?authError=GOOGLE_EMAIL_NOT_VERIFIED',
+      );
+    });
+  });
+
   describe('duplicate callback after a successful sign-in (double click on Google)', () => {
     afterEach(() => {
       delete process.env.ALLOWED_ORIGINS;

@@ -9,6 +9,7 @@ import {
   redirectToAuthError,
   isSameOriginNext,
   isAllowedNext,
+  clientErrorTarget,
   OAUTH_ERROR_CODES,
   type OAuthErrorCode,
 } from './error-redirect';
@@ -132,5 +133,26 @@ describe('isAllowedNext', () => {
   it('returns null for empty input', () => {
     expect(isAllowedNext('', 'http://localhost:3000', [daraji])).toBeNull();
     expect(isAllowedNext(null, 'http://localhost:3000', [daraji])).toBeNull();
+  });
+});
+
+describe('clientErrorTarget', () => {
+  const daraji = 'http://localhost:8090';
+  const app = 'http://localhost:3000';
+
+  it('sends the error to the account page of an allowed front-end origin', () => {
+    expect(clientErrorTarget('http://localhost:8090/#/td', app, [daraji], 'OAUTH_GENERIC')).toBe(
+      'http://localhost:8090/#/compte?authError=OAUTH_GENERIC',
+    );
+  });
+
+  it('returns null when next is on APP_URL itself', () => {
+    expect(clientErrorTarget('http://localhost:3000/dashboard', app, [daraji], 'OAUTH_GENERIC')).toBeNull();
+    expect(clientErrorTarget('/dashboard', app, [daraji], 'OAUTH_GENERIC')).toBeNull();
+  });
+
+  it('returns null when next is missing or foreign', () => {
+    expect(clientErrorTarget(undefined, app, [daraji], 'OAUTH_GENERIC')).toBeNull();
+    expect(clientErrorTarget('https://evil.com/#/', app, [daraji], 'OAUTH_GENERIC')).toBeNull();
   });
 });

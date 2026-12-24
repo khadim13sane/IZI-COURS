@@ -24,7 +24,12 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { OAuth2RequestError } from 'arctic';
 import { cookies } from 'next/headers';
 import { tryCreateGoogleProvider, decodeIdToken } from '@/lib/server/oauth/google';
-import { redirectToAuthError, isAllowedNext } from '@/lib/server/oauth/error-redirect';
+import {
+  redirectToAuthError,
+  isAllowedNext,
+  clientErrorTarget,
+  type OAuthErrorCode,
+} from '@/lib/server/oauth/error-redirect';
 import { allowedOrigins } from '@/lib/server/cors';
 import {
   setAuthCookies,
@@ -73,12 +78,6 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const appUrl = process.env.APP_URL ?? '';
     const redirectOpts = appUrl ? { appUrl } : {};
 
-    const provider = tryCreateGoogleProvider();
-    if (!provider) {
-      await clearEphemeralCookies();
-      return redirectToAuthError('OAUTH_PROVIDER_DISABLED', redirectOpts);
-    }
-
     const url = req.nextUrl;
     const code = url.searchParams.get('code');
     const state = url.searchParams.get('state');
@@ -86,6 +85,23 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const stateCookie = store.get(OAUTH_STATE_COOKIE)?.value;
     const pkceCookie = store.get(OAUTH_PKCE_COOKIE)?.value;
     const nextCookie = store.get(OAUTH_NEXT_COOKIE)?.value;
+
+    // Connexion partie de Daraji : l'erreur revient sur Daraji ; sinon page d'erreur d'izikit.
+    const fail = (errorCode: OAuthErrorCode): NextResponse => {
+      const back = clientErrorTarget(
+        nextCookie,
+        appUrl || req.nextUrl.origin,
+        allowedOrigins(),
+        errorCode,
+      );
+      return back ? NextResponse.redirect(back, 302) : redirectToAuthError(errorCode, redirectOpts);
+    };
+
+    const provider = tryCreateGoogleProvider();
+    if (!provider) {
+      await clearEphemeralCookies();
+      return fail('OAUTH_PROVIDER_DISABLED');
+    }
 
     if (!code || !state || !stateCookie || !pkceCookie || state !== stateCookie) {
       await clearEphemeralCookies();
@@ -98,7 +114,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
         const again = isAllowedNext(doneCookie, baseUrl, allowedOrigins());
         if (again) return NextResponse.redirect(again, 302);
       }
-      return redirectToAuthError('OAUTH_STATE_MISMATCH', redirectOpts);
+      return fail('OAUTH_STATE_MISMATCH');
     }
 
     let tokens: { idToken: () => string };
@@ -113,10 +129,10 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
           code: err.code,
           description: err.description,
         });
-        return redirectToAuthError('OAUTH_CODE_EXCHANGE_FAILED', redirectOpts);
+        return fail('OAUTH_CODE_EXCHANGE_FAILED');
       }
       log.error('oauth.callback: unexpected error', { err: String(err) });
-      return redirectToAuthError('OAUTH_GENERIC', redirectOpts);
+      return fail('OAUTH_GENERIC');
     }
 
     // Pitfall 1: idToken is a METHOD, not a property.
@@ -126,7 +142,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     if (claims.email_verified !== true) {
       await clearEphemeralCookies();
       log.warn('oauth.callback: email_verified=false rejected', { sub: claims.sub });
-      return redirectToAuthError('GOOGLE_EMAIL_NOT_VERIFIED', redirectOpts);
+      return fail('GOOGLE_EMAIL_NOT_VERIFIED');
     }
 
     // ───── Find-or-create ─────────────────────────────────────────────────
@@ -193,7 +209,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       // Defensive — should never happen since we just created/linked.
       await clearEphemeralCookies();
       log.error('oauth.callback: user disappeared after create', { userId });
-      return redirectToAuthError('OAUTH_GENERIC', redirectOpts);
+      return fail('OAUTH_GENERIC');
     }
     const access = await createAccessToken({
       sub: u.id,
