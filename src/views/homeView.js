@@ -533,7 +533,7 @@ export function bindHomeEvents(container) {
     });
   });
 
-  // Sélecteur de durée Pass Daraji + demande de paiement Moneroo (mode aperçu sans clé marchande)
+  // Sélecteur de durée Pass Daraji + demande de paiement (Moneriz ou Moneroo, choisi par izikit)
   const priceEl = container.querySelector('#pass-price-display');
   const periodEl = container.querySelector('#pass-period-display');
   const payFeedback = container.querySelector('#pass-payment-feedback');
@@ -572,7 +572,7 @@ export function bindHomeEvents(container) {
         payFeedback.textContent = `Préparation de ton paiement sécurisé (${selectedPrice})...`;
       }
       btn.disabled = true;
-      // Page de paiement Moneroo : Wave, Orange Money ou carte, au choix de l'élève.
+      // Page de paiement hébergée : Wave, Orange Money ou carte, au choix de l'élève.
       const result = await startPassCheckout(selectedPlan);
       if (result.ok && result.checkoutUrl) {
         window.location.href = result.checkoutUrl;

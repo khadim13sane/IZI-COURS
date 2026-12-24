@@ -413,14 +413,18 @@ window.addEventListener('keydown', (e) => {
   }
 });
 /**
- * Retour de la page de paiement Moneroo (/?paiement=moneroo&paymentStatus=…).
+ * Retour de la page de paiement : Moneriz (/?paiement=moneriz&status=…, ou
+ * &annule=1 si l'élève abandonne) ou Moneroo (/?paiement=moneroo&paymentStatus=…).
  * Nettoie l'URL et renvoie le statut annoncé, ou null si ce n'est pas un retour de paiement.
  * Ce statut n'est qu'indicatif : seul le webhook serveur active réellement le Pass.
  */
 function consumePaymentReturn() {
   const params = new URLSearchParams(window.location.search);
-  if (params.get('paiement') !== 'moneroo') return null;
-  const status = String(params.get('paymentStatus') || 'pending').toLowerCase();
+  const provider = params.get('paiement');
+  if (provider !== 'moneroo' && provider !== 'moneriz') return null;
+  const status = params.get('annule') === '1'
+    ? 'cancelled'
+    : String(params.get('paymentStatus') || params.get('status') || 'pending').toLowerCase();
   window.history.replaceState(null, '', '/#/compte');
   return status;
 }
@@ -441,7 +445,7 @@ function consumeAuthError() {
 
 /** Attend l'activation du Pass par le webhook (quelques secondes) puis rafraîchit l'interface. */
 async function confirmPassAfterPayment(returnStatus) {
-  if (['failed', 'cancelled', 'canceled'].includes(returnStatus)) {
+  if (['failed', 'cancelled', 'canceled', 'expired'].includes(returnStatus)) {
     showToast('Paiement annulé ou échoué : aucun montant n’a été débité.');
     return;
   }
