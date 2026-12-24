@@ -50,10 +50,18 @@ model User {
   adminActions      AdminAction[]
   subscriptions     Subscription[]
 
+  // Daraji : progrès de l'élève (voir docs/superpowers/plans/2026-12-24-izikit-serveur-daraji.md).
+  studentProfile       StudentProfile?
+  lessonProgress       LessonProgress[]
+  tdProgress           TdProgress[]
+  dissertationProgress DissertationProgress[]
+  mockExamResults      MockExamResult[]
+  aiUsageDaily         AiUsageDaily[]
+
   // Multi-tenancy is opt-in per project: by default no resource is org-scoped.
   // Apps that need it (marketplace, B2B SaaS, classifieds) wire owner relations
   // on their domain models.
-  ownedOrganizations Organization[]      @relation("OrgOwner")
+  ownedOrganizations Organization[]       @relation("OrgOwner")
   memberships        OrganizationMember[] @relation("OrgMembership")
 
   @@index([email])
@@ -102,14 +110,14 @@ model AdminAction {
 // used as a stable URL segment.
 // ───────────────────────────────────────────────────────────────────────
 model Organization {
-  id        String   @id @default(cuid())
-  slug      String   @unique
+  id        String               @id @default(cuid())
+  slug      String               @unique
   name      String
   ownerId   String
-  owner     User     @relation("OrgOwner", fields: [ownerId], references: [id], onDelete: Restrict)
+  owner     User                 @relation("OrgOwner", fields: [ownerId], references: [id], onDelete: Restrict)
   members   OrganizationMember[]
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  createdAt DateTime             @default(now())
+  updatedAt DateTime             @updatedAt
 
   @@index([ownerId])
 }
@@ -280,21 +288,21 @@ model WebhookLog {
 // at the call site — the schema is currency-agnostic.
 // ───────────────────────────────────────────────────────────────────────
 model Order {
-  id              String    @id @default(cuid())
-  userId          String? // nullable — guest checkout supported
-  user            User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
-  amount          Int // gross amount, smallest unit
-  currency        String    @default("XOF") // ISO 4217
-  status          String    @default("PENDING") // PENDING | PAID | EXPIRED | FAILED | REFUNDED
-  customerEmail   String?
-  customerPhone   String?
-  customerName    String?
-  metadata        Json? // app-specific fields
+  id            String  @id @default(cuid())
+  userId        String? // nullable — guest checkout supported
+  user          User?   @relation(fields: [userId], references: [id], onDelete: SetNull)
+  amount        Int // gross amount, smallest unit
+  currency      String  @default("XOF") // ISO 4217
+  status        String  @default("PENDING") // PENDING | PAID | EXPIRED | FAILED | REFUNDED
+  customerEmail String?
+  customerPhone String?
+  customerName  String?
+  metadata      Json? // app-specific fields
 
   // Stripe-grade idempotency. Required header on POST /api/orders; replay
   // with same value returns the original Order row instead of double-charging.
   // Nullable so existing rows pre-migration don't break the @unique constraint.
-  idempotencyKey  String?   @unique
+  idempotencyKey String? @unique
 
   // Provider reference
   provider         String // e.g. "bictorys"
@@ -318,12 +326,12 @@ model Order {
 }
 
 model Withdrawal {
-  id          String   @id @default(cuid())
+  id          String @id @default(cuid())
   userId      String
-  user        User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+  user        User   @relation(fields: [userId], references: [id], onDelete: Restrict)
   amount      Int // requested amount, smallest unit
-  currency    String   @default("XOF")
-  status      String   @default("PENDING") // PENDING | PROCESSING | COMPLETED | FAILED | CANCELLED
+  currency    String @default("XOF")
+  status      String @default("PENDING") // PENDING | PROCESSING | COMPLETED | FAILED | CANCELLED
   destination Json // { method: "WAVE" | "ORANGE_MONEY" | ..., phone: "+221...", accountName?: "..." }
 
   // Provider reference
@@ -356,4 +364,87 @@ model Subscription {
 
   @@index([userId, status])
   @@index([status, currentPeriodEnd])
+}
+
+// =============================================================================
+// Daraji — progrès de l'élève. Prénom et nom restent sur User.
+// =============================================================================
+
+model StudentProfile {
+  userId      String   @id
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  school      String?
+  classId     String   @default("3eme")
+  seriesId    String?
+  seriesLabel String   @default("3ème")
+  examGoal    String?
+  xp          Int      @default(0)
+  dataSaver   Boolean  @default(false)
+  kind        String   @default("student") // student | teacher
+  updatedAt   DateTime @updatedAt
+}
+
+model LessonProgress {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lessonId      String
+  completed     Boolean  @default(false)
+  isFavorite    Boolean  @default(false)
+  bestQuizScore Int?
+  bestQuizTotal Int?
+  updatedAt     DateTime @updatedAt
+
+  @@unique([userId, lessonId])
+}
+
+model TdProgress {
+  id                 String   @id @default(cuid())
+  userId             String
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tdId               String
+  completedExercises Int[]
+  drafts             Json     @default("{}")
+  updatedAt          DateTime @updatedAt
+
+  @@unique([userId, tdId])
+}
+
+model DissertationProgress {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  annaleId  String
+  unlocked  Boolean  @default(false)
+  draft     String   @default("")
+  onPaper   Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, annaleId])
+}
+
+model MockExamResult {
+  id              String   @id @default(cuid())
+  userId          String
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  examLevel       String
+  subject         String
+  format          String
+  scoreOn20       Decimal  @db.Decimal(4, 2)
+  mention         String
+  durationSeconds Int
+  details         Json
+  createdAt       DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model AiUsageDaily {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  usageDate    DateTime @db.Date
+  messageCount Int      @default(0)
+
+  @@unique([userId, usageDate])
 }
