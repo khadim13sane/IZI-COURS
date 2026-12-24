@@ -1,6 +1,6 @@
 import { renderLandingButton } from './ui.js';
 import { renderBrandLogo } from '../brandLogo.js';
-import { getCurrentUser } from '../../lib/supabase.js';
+import { getCurrentUser } from '../../lib/cloud.js';
 import { openAuthModal } from '../authModal.js';
 
 const NAV_LINKS = [

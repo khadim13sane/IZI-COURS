@@ -4,13 +4,15 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode } from './adminView.js';
+import { syncLocalToSupabase } from '../lib/supabase.js';
 import {
   getCurrentUser,
   signInWithEmail,
   signUpWithEmail,
   signOutCloud,
-  syncLocalToSupabase
-} from '../lib/supabase.js';
+  resendVerification
+} from '../lib/cloud.js';
+import { openAuthModal } from '../components/authModal.js';
 
 export function renderAccountView(store) {
   const state = store.getState();
@@ -100,7 +102,7 @@ export function renderAccountView(store) {
                   </div>
                   <div class="form-field">
                     <label for="cloud-password">Mot de passe</label>
-                    <input id="cloud-password" name="password" type="password" minlength="6" class="input" required placeholder="6 caractères min." />
+                    <input id="cloud-password" name="password" type="password" class="input" required placeholder="10 caractères min." />
                   </div>
                   <div class="cluster">
                     <button type="submit" data-auth-action="signin" class="btn btn-primary btn-sm">Connexion</button>
@@ -377,6 +379,12 @@ export function bindAccountView(container, store, rerender) {
     const password = String(authForm.querySelector('#cloud-password')?.value || '');
     const res = await signInWithEmail(email, password);
     if (!res.ok) {
+      if (res.code === 'EMAIL_NOT_VERIFIED') {
+        await resendVerification(email);
+        openAuthModal({ verifyEmail: email, onSuccess: rerender });
+        showToast('Ton email n’est pas encore vérifié : un nouveau code vient de t’être envoyé.');
+        return;
+      }
       showToast(res.error || 'Connexion impossible.');
       return;
     }
@@ -388,18 +396,20 @@ export function bindAccountView(container, store, rerender) {
   container.querySelector('#cloud-signup-btn')?.addEventListener('click', async () => {
     const email = String(container.querySelector('#cloud-email')?.value || '').trim();
     const password = String(container.querySelector('#cloud-password')?.value || '');
-    if (!email || password.length < 6) {
-      showToast('Entre un email valide et un mot de passe (6 caractères min.).');
+    if (!email || password.length < 10) {
+      showToast('Entre un email valide et un mot de passe (10 caractères min.).');
       return;
     }
-    const res = await signUpWithEmail(email, password);
+    const profileFirstName = store.getState().profile?.firstName || '';
+    // « Awa » est le prénom d'exemple du profil invité : ne pas l'envoyer au serveur.
+    const firstName = profileFirstName !== 'Awa' ? profileFirstName : '';
+    const res = await signUpWithEmail(email, password, firstName);
     if (!res.ok) {
       showToast(res.error || 'Inscription impossible.');
       return;
     }
-    await syncLocalToSupabase(store);
-    showToast('Compte créé ! Vérifie ta boîte mail si demandé.');
-    rerender();
+    openAuthModal({ verifyEmail: email, onSuccess: rerender });
+    showToast('Compte créé. Saisis le code reçu par email pour l’activer.');
   });
 
   container.querySelector('#cloud-sync-now-btn')?.addEventListener('click', async () => {

@@ -1,6 +1,6 @@
 import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
-import { getCurrentUser } from '../lib/supabase.js';
+import { getCurrentUser } from '../lib/cloud.js';
 import { openAuthModal } from './authModal.js';
 import { renderBrandLogo } from './brandLogo.js';
 

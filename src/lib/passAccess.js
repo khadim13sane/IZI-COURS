@@ -5,7 +5,7 @@
  * - Mode Admin : accès total sans restriction.
  */
 import { isAdminMode, isAdminBypassActive } from '../views/adminView.js';
-import { isCloudPassActive } from './supabase.js';
+import { isCloudPassActive } from './cloud.js';
 
 export { isAdminBypassActive };
 

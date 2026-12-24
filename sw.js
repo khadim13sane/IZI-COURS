@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v211';
+const CACHE_NAME = 'daraji-cache-v212';
 const ASSETS = [
   './',
   './index.html',
@@ -236,6 +236,8 @@ const ASSETS = [
   './src/utils/dom.js',
   './src/utils/offline.js',
   './src/lib/supabase.js',
+  './src/lib/apiClient.js',
+  './src/lib/cloud.js',
   './src/components/header.js',
   './src/components/bottomNav.js',
   './src/components/breadcrumb.js',

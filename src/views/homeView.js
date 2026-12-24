@@ -5,7 +5,8 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAccessToken, getCurrentUser, isCloudPassActive, getCachedCloudFeatured } from '../lib/supabase.js';
+import { getAccessToken, getCachedCloudFeatured } from '../lib/supabase.js';
+import { getCurrentUser, isCloudPassActive } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
 function cleanFeaturedTag(tag) {

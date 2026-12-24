@@ -1,16 +1,21 @@
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
 import { escapeHtml } from '../utils/dom.js';
+import { syncLocalToSupabase } from '../lib/supabase.js';
 import {
   signInWithGoogle,
   signInWithEmail,
   signUpWithEmail,
-  syncLocalToSupabase,
+  verifyEmail,
+  resendVerification,
   getCurrentUser
-} from '../lib/supabase.js';
+} from '../lib/cloud.js';
+import { API_BASE } from '../lib/apiClient.js';
 
 const SOFT_PROMPT_DISMISS_KEY = 'daraji_soft_auth_dismiss_until_v1';
 const FORTY_EIGHT_HOURS_MS = 48 * 60 * 60 * 1000;
+const PASSWORD_MIN_LENGTH = 10;
+const VERIFY_CODE_LENGTH = 8;
 
 let authModalOpen = false;
 let authModalOptions = {
@@ -19,6 +24,8 @@ let authModalOptions = {
   requiredForPass: false,
   onSuccess: null
 };
+let authStep = 'form';
+let pendingEmail = '';
 let activeStoreRef = null;
 let activeRerenderRef = null;
 
@@ -53,7 +60,12 @@ export function openAuthModal(options = {}) {
     requiredForPass: Boolean(options.requiredForPass),
     onSuccess: typeof options.onSuccess === 'function' ? options.onSuccess : null
   };
+  pendingEmail = typeof options.verifyEmail === 'string' ? options.verifyEmail.trim() : '';
+  authStep = pendingEmail ? 'verify' : 'form';
+  renderIntoRoot();
+}
 
+function renderIntoRoot() {
   if (typeof document !== 'undefined') {
     const existing = document.getElementById('daraji-auth-modal-root');
     if (existing && activeStoreRef) {
@@ -69,6 +81,8 @@ export function openAuthModal(options = {}) {
 
 export function closeAuthModal() {
   authModalOpen = false;
+  authStep = 'form';
+  pendingEmail = '';
   if (typeof document !== 'undefined') {
     const existing = document.getElementById('daraji-auth-modal-root');
     if (existing) existing.innerHTML = '';
@@ -86,8 +100,56 @@ function renderGoogleLogoSvg() {
   `;
 }
 
+function renderVerifyStep() {
+  return `
+    <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="auth-modal-card stack-md">
+        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
+          <span class="badge badge-violet">Vérification de l’email</span>
+          <button type="button" id="auth-modal-close" class="btn btn-outline btn-sm" aria-label="Fermer la fenêtre de connexion">
+            ${renderIcon('close', { size: 15 })}
+          </button>
+        </div>
+        <div class="stack-sm">
+          <h2 id="auth-modal-title" style="margin:0;font-size:1.3rem;">Code reçu par email</h2>
+          <p class="muted" style="margin:0;font-size:0.9rem;line-height:1.5;">
+            Nous avons envoyé un code de ${VERIFY_CODE_LENGTH} caractères à <strong>${escapeHtml(pendingEmail)}</strong>.
+            Pense à regarder dans les spams.
+          </p>
+        </div>
+        <form id="auth-verify-form" class="stack-sm">
+          <div class="form-field">
+            <label for="auth-verify-code">Code de vérification</label>
+            <input
+              id="auth-verify-code"
+              name="code"
+              type="text"
+              class="input"
+              required
+              maxlength="12"
+              autocomplete="one-time-code"
+              autocapitalize="characters"
+              spellcheck="false"
+              placeholder="Ex. 7K2M9QXA"
+              style="letter-spacing:0.18em;text-transform:uppercase;"
+            />
+          </div>
+          <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;margin-top:0.25rem;">
+            <button type="submit" id="auth-verify-btn" class="btn btn-primary btn-sm">Valider</button>
+            <button type="button" id="auth-resend-btn" class="btn btn-soft btn-sm">Renvoyer le code</button>
+          </div>
+        </form>
+        <div style="text-align:center;">
+          <button type="button" id="auth-verify-back-btn" class="btn btn-outline btn-sm">Retour</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
 function renderAuthModalInner(store) {
   if (!authModalOpen) return '';
+  if (authStep === 'verify') return renderVerifyStep();
   const { profile, classes } = store.getState();
   const safeFirstName = profile?.firstName && profile.firstName !== 'Awa' ? profile.firstName : '';
   const activeClassId = profile?.classId || '3eme';
@@ -153,9 +215,13 @@ function renderAuthModalInner(store) {
             </div>
 
             <div class="form-field">
-              <label for="auth-password-input">Mot de passe (6+ caractères)</label>
-              <input id="auth-password-input" name="password" type="password" minlength="6" class="input" required placeholder="••••••••" autocomplete="current-password" />
+              <label for="auth-password-input">Mot de passe (${PASSWORD_MIN_LENGTH} caractères minimum pour un nouveau compte)</label>
+              <input id="auth-password-input" name="password" type="password" class="input" required placeholder="••••••••••" autocomplete="current-password" />
             </div>
+
+            <p style="margin:0;font-size:0.8rem;">
+              <a href="${escapeHtml(`${API_BASE}/forgot-password`)}" id="auth-forgot-link">Mot de passe oublié ?</a>
+            </p>
 
             <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;margin-top:0.25rem;">
               <button type="submit" id="auth-email-login-btn" data-auth-mode="login" class="btn btn-primary btn-sm">Se connecter</button>
@@ -214,8 +280,12 @@ function bindAuthModalEvents(scope, store, rerender) {
     const firstName = (form?.querySelector('#auth-first-name')?.value || '').trim();
     const classId = form?.querySelector('#auth-class-select')?.value || '';
 
-    if (!email || password.length < 6) {
-      showToast('Saisis un email valide et un mot de passe d’au moins 6 caractères.');
+    if (!email || !password) {
+      showToast('Saisis ton email et ton mot de passe.');
+      return;
+    }
+    if (mode === 'signup' && password.length < PASSWORD_MIN_LENGTH) {
+      showToast(`Choisis un mot de passe d’au moins ${PASSWORD_MIN_LENGTH} caractères.`);
       return;
     }
 
@@ -234,22 +304,23 @@ function bindAuthModalEvents(scope, store, rerender) {
         : await signInWithEmail(email, password);
 
     if (!res.ok) {
+      if (res.code === 'EMAIL_NOT_VERIFIED') {
+        await resendVerification(email);
+        goToVerifyStep(email, store, rerender);
+        showToast('Ton email n’est pas encore vérifié : un nouveau code vient de t’être envoyé.');
+        return;
+      }
       showToast(res.error || 'Échec de connexion. Vérifie tes identifiants.');
       return;
     }
 
-    await syncLocalToSupabase(store);
-    const cb = authModalOptions.onSuccess;
-    closeAuthModal();
-    showToast(
-      mode === 'signup'
-        ? 'Compte créé et progression fusionnée sur DaradjiSN !'
-        : 'Connecté ! Ta progression est synchronisée.'
-    );
-    rerender();
-    if (typeof cb === 'function') {
-      cb();
+    if (mode === 'signup') {
+      goToVerifyStep(email, store, rerender);
+      showToast('Compte créé. Saisis le code reçu par email pour l’activer.');
+      return;
     }
+
+    await finishSignedIn(store, rerender, 'Connecté ! Ta progression est synchronisée.');
   };
 
   scope.querySelector('#auth-email-form')?.addEventListener('submit', (e) => {
@@ -260,6 +331,54 @@ function bindAuthModalEvents(scope, store, rerender) {
   scope.querySelector('#auth-email-signup-btn')?.addEventListener('click', () => {
     handleEmailAuth('signup');
   });
+
+  scope.querySelector('#auth-verify-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = scope.querySelector('#auth-verify-code');
+    const code = (input?.value || '').replace(/[\s-]/g, '');
+    if (code.length !== VERIFY_CODE_LENGTH) {
+      showToast(`Le code fait ${VERIFY_CODE_LENGTH} caractères.`);
+      return;
+    }
+    const btn = scope.querySelector('#auth-verify-btn');
+    if (btn) btn.disabled = true;
+    const res = await verifyEmail(pendingEmail, code);
+    if (btn) btn.disabled = false;
+    if (!res.ok) {
+      showToast(res.error || 'Code invalide ou expiré.');
+      return;
+    }
+    await finishSignedIn(store, rerender, 'Email vérifié, tu es connecté. Ta progression est sauvegardée.');
+  });
+
+  scope.querySelector('#auth-resend-btn')?.addEventListener('click', async () => {
+    const res = await resendVerification(pendingEmail);
+    showToast(res.ok ? 'Nouveau code envoyé. Regarde aussi dans les spams.' : res.error || 'Renvoi impossible.');
+  });
+
+  scope.querySelector('#auth-verify-back-btn')?.addEventListener('click', () => {
+    authStep = 'form';
+    renderIntoRoot();
+  });
+}
+
+function goToVerifyStep(email, store, rerender) {
+  pendingEmail = email;
+  authStep = 'verify';
+  activeStoreRef = store;
+  activeRerenderRef = rerender;
+  renderIntoRoot();
+}
+
+async function finishSignedIn(store, rerender, message) {
+  await syncLocalToSupabase(store);
+  const cb = authModalOptions.onSuccess;
+  closeAuthModal();
+  showToast(message);
+  rerender();
+  if (typeof cb === 'function') {
+    cb();
+  }
 }
 
 export function bindAuthModal(container, store, rerender) {

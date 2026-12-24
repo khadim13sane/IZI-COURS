@@ -2,7 +2,7 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon, hasIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
 import { renderPassBannerSection } from '../components/landing/PassBannerSection.js';
-import { isCloudPassActive } from '../lib/supabase.js';
+import { isCloudPassActive } from '../lib/cloud.js';
 import { isAdminMode } from './adminView.js';
 
 const CLASS_HERO_CONFIG = {

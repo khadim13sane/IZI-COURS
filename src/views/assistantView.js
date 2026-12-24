@@ -6,7 +6,8 @@ import {
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
-import { getAccessToken, isCloudPassActive } from '../lib/supabase.js';
+import { getAccessToken } from '../lib/supabase.js';
+import { isCloudPassActive } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { hasActivePass } from '../lib/passAccess.js';
 

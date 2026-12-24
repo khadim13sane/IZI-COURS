@@ -45,13 +45,11 @@ import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import {
   initSupabase,
-  refreshActiveSubscription,
-  isCloudPassActive,
   syncLocalToSupabase,
   scheduleCloudSync,
-  fetchCloudFeaturedItems,
-  onSupabaseAuthChange
+  fetchCloudFeaturedItems
 } from './lib/supabase.js';
+import { initCloud, onCloudAuthChange, refreshActiveSubscription, isCloudPassActive } from './lib/cloud.js';
 import { showToast } from './components/toast.js';
 
 let isOnline = navigator.onLine;
@@ -480,14 +478,17 @@ function bootApp() {
     }
   });
   store.setCloudSyncHandler(() => scheduleCloudSync(store));
-  onSupabaseAuthChange((event, user) => {
-    if (event === 'SIGNED_IN' && user) {
-      syncLocalToSupabase(store)
-        .then(() => renderApp())
-        .catch(() => null);
-    }
-  });
+  onCloudAuthChange(() => renderApp());
   renderApp();
+  // Compte et Pass : serveur izikit (cookie de session). Hors ligne, l'app reste en invité.
+  initCloud()
+    .then((user) => {
+      if (user) renderApp();
+      if (paymentReturnStatus) return confirmPassAfterPayment(paymentReturnStatus);
+      return null;
+    })
+    .catch(() => null);
+  // « À la une » et synchro des progrès : encore Supabase jusqu'aux tâches 5 à 8.
   initSupabase()
     .then(async (client) => {
       if (!client) return null;
@@ -499,10 +500,6 @@ function bootApp() {
       if ((syncRes?.pulledProfile || (cloudFeatured && cloudFeatured.length)) && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
         renderApp();
       }
-      return client;
-    })
-    .then((client) => {
-      if (client && paymentReturnStatus) return confirmPassAfterPayment(paymentReturnStatus);
       return client;
     })
     .catch(() => null);
