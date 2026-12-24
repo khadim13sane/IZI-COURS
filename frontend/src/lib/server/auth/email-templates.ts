@@ -67,34 +67,45 @@ function htmlEscape(s: string): string {
  * be earlier than promised, never later.
  */
 function ttlWording(expiresAtIso: string | undefined): string {
-  if (!expiresAtIso) return 'soon';
+  if (!expiresAtIso) return 'bientôt';
   const expiresMs = Date.parse(expiresAtIso);
-  if (Number.isNaN(expiresMs)) return 'soon';
+  if (Number.isNaN(expiresMs)) return 'bientôt';
   const remainingMs = expiresMs - Date.now();
-  if (remainingMs <= 0) return 'soon'; // expired by the time we render; pre-cron drift
+  if (remainingMs <= 0) return 'bientôt'; // expired by the time we render; pre-cron drift
   const minutes = Math.floor(remainingMs / 60_000);
-  if (minutes < 1) return 'in less than a minute';
-  if (minutes < 60) return `in ${minutes} minute${minutes === 1 ? '' : 's'}`;
+  if (minutes < 1) return 'dans moins d’une minute';
+  if (minutes < 60) return `dans ${minutes} minute${minutes === 1 ? '' : 's'}`;
   const hours = Math.floor(minutes / 60);
-  return `in ${hours} hour${hours === 1 ? '' : 's'}`;
+  return `dans ${hours} heure${hours === 1 ? '' : 's'}`;
+}
+
+// Daraji (DaradjiSN) est le projet ; izikit lui sert de serveur : les emails
+// parlent à l'élève en français, au nom de DaradjiSN.
+const BRAND = 'DaradjiSN';
+
+function codeEmail(code: string, intro: string, ttl: string): { html: string; text: string } {
+  const safe = htmlEscape(code);
+  const outro = `Ce code expire ${ttl}. Si tu n’es pas à l’origine de cette demande, ne tiens pas compte de cet email.`;
+  return {
+    html: `<p>Bonjour,</p><p>${intro} : <strong style="font-size:1.25em;letter-spacing:0.15em;">${safe}</strong></p><p>Saisis-le dans l’application ${BRAND}.</p><p>${outro}</p><p>L’équipe ${BRAND}</p>`,
+    text: `Bonjour,\n\n${intro} : ${code}\n\nSaisis-le dans l’application ${BRAND}.\n\n${outro}\n\nL’équipe ${BRAND}`,
+  };
 }
 
 export function verificationEmail(args: VerificationEmailArgs): EmailTemplate {
-  const code = htmlEscape(args.code);
-  const ttl = ttlWording(args.expiresAt);
   return {
-    subject: 'Verify your email',
-    html: `<p>Hi,</p><p>Your verification code is <strong>${code}</strong>.</p><p>It expires ${ttl}. If you did not request this, ignore this email.</p>`,
-    text: `Your verification code is ${args.code}. It expires ${ttl}. If you did not request this, ignore this email.`,
+    subject: `Ton code de vérification ${BRAND}`,
+    ...codeEmail(args.code, `Ton code de vérification ${BRAND} est`, ttlWording(args.expiresAt)),
   };
 }
 
 export function resetPasswordEmail(args: ResetPasswordEmailArgs): EmailTemplate {
-  const code = htmlEscape(args.code);
-  const ttl = ttlWording(args.expiresAt);
   return {
-    subject: 'Reset your password',
-    html: `<p>Hi,</p><p>Your password reset code is <strong>${code}</strong>.</p><p>It expires ${ttl}. If you did not request this, ignore this email.</p>`,
-    text: `Your password reset code is ${args.code}. It expires ${ttl}. If you did not request this, ignore this email.`,
+    subject: `Réinitialise ton mot de passe ${BRAND}`,
+    ...codeEmail(
+      args.code,
+      `Ton code pour choisir un nouveau mot de passe ${BRAND} est`,
+      ttlWording(args.expiresAt),
+    ),
   };
 }

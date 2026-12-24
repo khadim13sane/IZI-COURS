@@ -13,6 +13,7 @@
 ## Décisions
 
 - izikit est l'unique serveur de Daraji. Supabase est retiré à la fin (phase 6).
+- **Daraji est le projet ; izikit le complète** (décision du propriétaire, 2026-12-24). L'élève ne doit jamais atterrir sur une page d'izikit : connexion, erreurs, mot de passe oublié et emails ramènent ou parlent de DaradjiSN. Les pages d'izikit (tableau de bord, back-office) sont réservées aux administrateurs.
 - **Pas de transfert** des données Supabase : on repart à zéro. Les progrès locaux (localStorage) de chaque élève remontent vers Neon à sa première connexion, via la synchro existante.
 - Paiement : **Moneroo** (porté depuis `api/payment-checkout.js` et `api/payment-webhook.js`). Bictorys reste dans izikit mais n'est pas utilisé par Daraji. Wave / Orange Money directs ne sont pas portés.
 - Formules du Pass = celles de Daraji, elles remplacent FREE / PRO / BUSINESS d'izikit : `MONTHLY` 2000 FCFA / 30 j, `QUARTERLY` 5000 FCFA / 90 j, `ANNUAL` 15000 FCFA / 365 j.
@@ -99,6 +100,75 @@
   - izikit arrêté → l'app s'ouvre en invité sans erreur dans la console autre que réseau ;
   - jeton d'accès supprimé dans les cookies du navigateur (garder le refresh) → l'action suivante réussit grâce au refresh.
 - [ ] **Step 5: Commit** `feat(daraji): connexion, inscription et session via izikit`
+
+## Phase 1 bis — L'élève reste sur Daraji (tâches 18 à 22, avant la phase 2)
+
+Ajoutée le 2026-12-24 après le test de l'étape 1 : un double retour Google a laissé le propriétaire sur la page d'erreur puis sur le tableau de bord d'izikit. Numérotées 18 à 22 pour ne pas décaler les tâches suivantes ; elles s'exécutent avant la tâche 4.
+
+### Task 18: Emails d'izikit en français, au nom de DaradjiSN
+
+**Files:**
+- Modify: `frontend/src/lib/server/auth/email-templates.ts`
+- Test: `frontend/src/lib/server/auth/email-templates.test.ts`
+
+- [ ] **Step 1: Mettre à jour les tests** : sujets `'Ton code de vérification DaradjiSN'` et `'Réinitialise ton mot de passe DaradjiSN'` ; le texte contient le code, `DaradjiSN`, et la durée en français (`/dans 1[45] minutes/`, `'dans 2 heures'`, `'bientôt'`) ; aucun mot anglais `expires`.
+- [ ] **Step 2: Lancer les tests** — Expected : FAIL (sujets anglais).
+- [ ] **Step 3: Traduire `verificationEmail`, `resetPasswordEmail` et `ttlWording`** (tutoiement, sans emoji ; HTML échappé comme aujourd'hui).
+- [ ] **Step 4: Lancer les tests** — Expected : PASS.
+- [ ] **Step 5: Commit** `feat(daraji-api): emails de code en français au nom de DaradjiSN`
+
+### Task 19: Erreurs de connexion Google renvoyées vers Daraji
+
+**Files:**
+- Modify: `frontend/src/lib/server/oauth/error-redirect.ts`, `frontend/src/app/api/auth/oauth/google/callback/route.ts`, `src/app.js`, `sw.js`
+- Test: `frontend/src/lib/server/oauth/error-redirect.test.ts`, `frontend/src/app/api/auth/oauth/google/callback/route.test.ts`
+
+**Interfaces:**
+- Produces : `clientErrorTarget(next: string | undefined, appUrl: string, extraOrigins: string[], code: OAuthErrorCode): string | null` — si `next` est valide (`isAllowedNext`) et d'une origine différente d'`appUrl`, renvoie `<origine>/#/compte?authError=<code>` ; sinon `null` (page d'erreur d'izikit inchangée).
+
+- [ ] **Step 1: Tests** : `clientErrorTarget('http://localhost:8090/#/td', 'http://localhost:3000', ['http://localhost:8090'], 'OAUTH_GENERIC')` → `'http://localhost:8090/#/compte?authError=OAUTH_GENERIC'` ; `next` sur `APP_URL`, absent ou étranger → `null`. Callback : sans cookie de state mais avec `app-oauth-next` Daraji → 302 vers `…8090/#/compte?authError=OAUTH_STATE_MISMATCH` ; `GOOGLE_EMAIL_NOT_VERIFIED` idem.
+- [ ] **Step 2: Lancer** — Expected : FAIL (fonction absente).
+- [ ] **Step 3: Implémenter** ; dans le callback, chaque `redirectToAuthError` passe d'abord par `clientErrorTarget(nextCookie, …)`.
+- [ ] **Step 4: Lancer** — Expected : PASS.
+- [ ] **Step 5: Daraji** : au démarrage, `app.js` lit `authError` dans les paramètres du hash, affiche un message français (`GOOGLE_EMAIL_NOT_VERIFIED` → « Ton adresse Google n'est pas vérifiée. » ; `OAUTH_PROVIDER_DISABLED` → « Connexion Google indisponible pour le moment. » ; autres → « La connexion Google n'a pas abouti. Réessaie. »), ouvre la fenêtre de connexion et retire le paramètre du hash. Cache `sw.js` incrémenté.
+- [ ] **Step 6: Commit** `feat(daraji): erreurs de connexion Google affichées dans Daraji`
+
+### Task 20: Les élèves ne restent pas sur les pages d'izikit
+
+**Files:**
+- Create: `frontend/src/lib/client-app.ts`
+- Modify: `frontend/src/app/(app)/layout.tsx`, `frontend/src/components/AppShell.tsx`, `frontend/src/app/api/auth/oauth/google/callback/route.ts`, `.env.example`, `frontend/.env.local` (ligne ajoutée)
+- Test: `frontend/src/lib/client-app.test.ts`, `frontend/src/app/api/auth/oauth/google/callback/route.test.ts`
+
+**Interfaces:**
+- Produces : `CLIENT_APP_URL` (URL de Daraji ; local `http://localhost:8090`, vide = comportement actuel) ; `studentRedirectTarget(role: string | undefined, clientAppUrl: string | undefined): string | null` — `null` pour `ADMIN` / `SUPERADMIN` ou sans `CLIENT_APP_URL`, sinon l'URL de Daraji.
+
+- [ ] **Step 1: Tests** : `studentRedirectTarget('USER', 'http://localhost:8090')` → `'http://localhost:8090/'` ; `ADMIN`, `SUPERADMIN`, URL vide → `null`. Callback sans cookie `next` et avec `CLIENT_APP_URL` → 302 vers Daraji au lieu de `/`.
+- [ ] **Step 2: Lancer** — Expected : FAIL.
+- [ ] **Step 3: Implémenter** ; `(app)/layout.tsx` passe `process.env.CLIENT_APP_URL` à `AppShell`, qui fait `window.location.replace(target)` dès que `/api/auth/me` donne un rôle non admin. Documenter `CLIENT_APP_URL` dans `.env.example`.
+- [ ] **Step 4: Lancer** `pnpm typecheck && pnpm lint && pnpm test` — Expected : vert.
+- [ ] **Step 5: Vérifier à la main** : connecté en élève, `http://localhost:3000/dashboard` → Daraji.
+- [ ] **Step 6: Commit** `feat(daraji-api): renvoyer les élèves vers Daraji depuis les pages d'izikit`
+
+### Task 21: Mot de passe oublié dans Daraji
+
+**Files:**
+- Modify: `src/lib/cloud.js`, `src/components/authModal.js`, `sw.js`
+
+**Interfaces:**
+- Produces (`cloud.js`) : `requestPasswordReset(email)` → `POST /api/auth/forgot-password` → `{ ok }` ; `resetPassword(email, code, newPassword)` → `POST /api/auth/reset-password` puis `signInWithEmail(email, newPassword)` → `{ ok, error?, code? }`. Erreurs ajoutées : `VERIFICATION_CODE_EXPIRED`, `TOO_MANY_FORGOT_ATTEMPTS`, `TOO_MANY_RESET_ATTEMPTS`.
+
+- [ ] **Step 1: `cloud.js`** : les deux fonctions et les messages.
+- [ ] **Step 2: `authModal.js`** : le lien « Mot de passe oublié ? » ouvre l'étape « email » puis l'étape « code reçu + nouveau mot de passe (10 caractères minimum) » ; succès → connecté, fenêtre fermée. Plus aucun lien vers une page d'izikit. Cache `sw.js` incrémenté.
+- [ ] **Step 3: Vérifier à la main** : demande de code, envoi via les crons, nouveau mot de passe, connexion.
+- [ ] **Step 4: Commit** `feat(daraji): mot de passe oublié sans quitter Daraji`
+
+### Task 22: CLAUDE.md : izikit complète Daraji
+
+**Files:** Modify: `CLAUDE.md` (section izikit : « complément de Daraji, qui fournit ce qui manque à Daraji ; l'élève reste sur Daraji ; pages izikit réservées aux admins ; `CLIENT_APP_URL` »).
+
+- [ ] **Step 1: Modifier**, puis `pnpm test` (le test `claude-md-shape.test.ts` doit rester vert).
+- [ ] **Step 2: Commit** `docs(claude): izikit est le complément de Daraji`
 
 ## Phase 2 — Progrès de l'élève
 
