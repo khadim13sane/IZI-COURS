@@ -4,7 +4,7 @@
  * Ne lève jamais d'exception : hors ligne ou serveur injoignable, l'app reste en mode invité.
  */
 
-import { API_BASE, apiFetch } from './apiClient.js';
+import { API_BASE, apiFetch, hasSessionHint, refreshSession } from './apiClient.js';
 
 let initPromise = null;
 let reachable = false;
@@ -68,7 +68,12 @@ function applySession(data) {
 
 /** Relit la session côté serveur. Renvoie l'utilisateur ou null. */
 async function loadSession() {
-  const res = await apiFetch('/api/daraji/session');
+  let res = await apiFetch('/api/daraji/session');
+  // La route de session répond « invité » (200) quand le jeton d'accès a expiré :
+  // si un cookie de session existe encore, on tente un refresh puis on relit.
+  if (res.ok && !res.data?.user && hasSessionHint() && (await refreshSession())) {
+    res = await apiFetch('/api/daraji/session');
+  }
   if (!res.ok) {
     if (res.status !== 0) {
       reachable = true;

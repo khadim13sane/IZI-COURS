@@ -52,7 +52,16 @@ async function rawFetch(path, method, body) {
 
 let refreshInFlight = null;
 
-function refreshSession() {
+/**
+ * Indice de session : le cookie CSRF (lisible en JS) vit aussi longtemps que le refresh
+ * et disparaît à la déconnexion. Absent = invité, inutile de tenter un refresh.
+ */
+export function hasSessionHint() {
+  return Boolean(readCookie(CSRF_COOKIE));
+}
+
+/** Un seul POST /api/auth/refresh à la fois ; renvoie true si la session est renouvelée. */
+export function refreshSession() {
   if (!refreshInFlight) {
     refreshInFlight = rawFetch('/api/auth/refresh', 'POST', {})
       .then((r) => r.ok)
