@@ -54,7 +54,10 @@ node scripts/normalize-existing-chapters.mjs --niveau 3eme --matiere physique-ch
 
 ## izikit (dossier `frontend/`) : starter Next.js + Prisma + Neon
 
-Second projet greffé au dépôt, **indépendant de l'app Daraji** (qui reste en vanilla JS sans build). Next.js 16 plein pile (routes API + Server Actions), Prisma 5, auth cookie/CSRF/JWT, base Postgres sur Neon. Workspace pnpm (`pnpm-workspace.yaml`) ; les commandes se lancent depuis la racine.
+**Daraji est le projet ; izikit le complète** : il fournit à Daraji ce qui lui manque (comptes, Pass, paiement, emails, back-office) et devient son serveur (plan : `docs/superpowers/plans/2026-12-24-izikit-serveur-daraji.md`). Le code reste séparé : Daraji en vanilla JS sans build, izikit en Next.js 16 plein pile (routes API + Server Actions), Prisma 5, auth cookie/CSRF/JWT, base Postgres sur Neon. Workspace pnpm (`pnpm-workspace.yaml`) ; les commandes se lancent depuis la racine.
+
+- **L'élève reste sur Daraji.** Connexion Google, erreurs de connexion, mot de passe oublié et emails ramènent vers Daraji ou parlent au nom de DaradjiSN. Les pages d'izikit (tableau de bord, `/admin`) sont réservées aux administrateurs : `CLIENT_APP_URL` (Daraji, `http://localhost:8090` en local) y renvoie tout non-admin connecté, et une connexion Google sans destination y atterrit.
+- Daraji appelle izikit via `src/lib/apiClient.js` / `src/lib/cloud.js` (cookies, `credentials: 'include'`) ; en local l'origine de Daraji doit figurer dans `ALLOWED_ORIGINS`.
 
 - Commandes : `pnpm dev` (port 3000), `pnpm build`, `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm db:migrate:deploy`, `pnpm smoke:auth` (serveur lancé). `pnpm` est installé dans `~/.npm-global/bin`.
 - Variables : `frontend/.env.local` (ignoré par git) ; modèle dans `.env.example` à la racine (celui de Daraji est `.env.daraji.example`). Prisma ne lit que `.env` : charger `frontend/.env.local` dans le shell avant les commandes `db:*`. Les URLs Neon se rafraîchissent avec `npx neon@latest env pull`.
