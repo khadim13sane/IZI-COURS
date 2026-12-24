@@ -7,7 +7,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { api } from '@/lib/api';
 import { fullName } from '@/lib/format';
 import { cn } from '@/lib/utils';
-import { studentRedirectTarget } from '@/lib/client-app';
+import { clientRedirectTarget } from '@/lib/client-app';
 import { Loading } from '@/components/ui';
 
 const USER_NAV = [
@@ -41,17 +41,18 @@ export function AppShell({
   const [unread, setUnread] = useState(0);
   const [open, setOpen] = useState(false);
 
+  // izikit complements Daraji: everyone (students and admins) goes back to Daraji,
+  // where the account, the progress and the administration live.
+  const darajiTarget = clientRedirectTarget(clientAppUrl);
   useEffect(() => {
-    if (!loading && !user) {
+    if (darajiTarget) window.location.replace(darajiTarget);
+  }, [darajiTarget]);
+
+  useEffect(() => {
+    if (!darajiTarget && !loading && !user) {
       router.replace(`/login?next=${encodeURIComponent(pathname)}`);
     }
-  }, [loading, user, pathname, router]);
-
-  // izikit complements Daraji: a student who lands here goes back to Daraji.
-  const studentTarget = user ? studentRedirectTarget(user.role, clientAppUrl) : null;
-  useEffect(() => {
-    if (studentTarget) window.location.replace(studentTarget);
-  }, [studentTarget]);
+  }, [darajiTarget, loading, user, pathname, router]);
 
   useEffect(() => {
     if (!user) return;
@@ -62,7 +63,7 @@ export function AppShell({
 
   useEffect(() => setOpen(false), [pathname]);
 
-  if (loading || !user || studentTarget) return <Loading />;
+  if (darajiTarget || loading || !user) return <Loading />;
 
   const isAdmin = user.role === 'ADMIN' || user.role === 'SUPERADMIN';
 

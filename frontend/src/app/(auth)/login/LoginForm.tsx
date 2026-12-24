@@ -104,7 +104,7 @@ function LoginForm() {
   );
 }
 
-export default function LoginPage() {
+export default function LoginClient() {
   return (
     <Suspense fallback={null}>
       <LoginForm />
