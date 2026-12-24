@@ -19,7 +19,7 @@
 - Formules du Pass = celles de Daraji, elles remplacent FREE / PRO / BUSINESS d'izikit : `MONTHLY` 2000 FCFA / 30 j, `QUARTERLY` 5000 FCFA / 90 j, `ANNUAL` 15000 FCFA / 365 j.
 - Quotas assistant IA inchangés : 20 messages / jour pour un compte sans Pass, 5 / jour pour un invité (par IP), illimité avec un Pass actif.
 - Seul le webhook active un Pass, jamais le retour navigateur (règle existante de Daraji).
-- Le back-office (pages `/admin` d'izikit) reste sur le domaine d'izikit ; la vue admin de Daraji continue d'afficher ses statistiques via l'API.
+- **L'administration se fait aussi dans Daraji** (décision du propriétaire, 2026-12-24, remplace « le back-office reste sur izikit ») : la vue `#/admin` de Daraji s'ouvre selon le rôle du compte (ADMIN / SUPERADMIN, vérifié par le serveur) et non plus avec un code PIN ; elle reçoit les écrans d'izikit qui lui manquent. Réalisé en phase 2 bis, après la phase 2.
 
 ## Global Constraints
 
@@ -230,6 +230,42 @@ Ajoutée le 2026-12-24 après le test de l'étape 1 : un double retour Google a 
 - [ ] **Step 1: Porter les trois fonctions** dans `cloud.js` (conversion camelCase ↔ snake_case dans `cloud.js` uniquement) ; remplacer les imports dans les vues ; incrémenter `CACHE_NAME`.
 - [ ] **Step 2: Vérifier à la main** : en invité, terminer une leçon, un exercice de TD et un examen blanc ; se connecter → `GET /api/daraji/sync` (onglet Réseau) renvoie ces progrès ; vider le localStorage, recharger, se reconnecter → les progrès reviennent.
 - [ ] **Step 3: Commit** `feat(daraji): synchronisation des progrès via izikit`
+
+## Phase 2 bis — L'administration dans Daraji (tâches 23 à 25, après la phase 2)
+
+Aujourd'hui `#/admin` s'ouvre avec un code PIN vérifié dans le navigateur (`DEFAULT_LOCAL_ADMIN_PIN = '2026'` dans `src/views/adminView.js`) : n'importe qui peut entrer. Le rôle du compte izikit le remplace.
+
+### Task 23: Accès admin de Daraji par le rôle du compte
+
+**Files:** Modify: `src/views/adminView.js`, `src/app.js`, `src/lib/cloud.js`, `sw.js`
+
+**Interfaces:**
+- Consumes : `GET /api/daraji/session` → `user.role` (déjà renvoyé).
+- Produces (`cloud.js`) : `isCloudAdmin()` → `true` si `getCurrentUser()?.role` vaut `ADMIN` ou `SUPERADMIN`.
+
+- [ ] **Step 1:** `isAdminMode()` s'appuie sur `isCloudAdmin()` ; le PIN, son hachage en localStorage, le double-clic « accès fondateur » et le lien `Admin` du pied de page (visible de tous) sont retirés. Un non-admin qui ouvre `#/admin` voit « Réservé aux administrateurs » et un bouton de connexion.
+- [ ] **Step 2: Vérifier à la main** : invité et élève → refusés ; compte SUPERADMIN → la vue s'ouvre et la barre admin apparaît. Cache `sw.js` incrémenté.
+- [ ] **Step 3: Commit** `feat(daraji): accès admin par le rôle du compte, fin du code PIN`
+
+### Task 24: Écrans d'administration dans Daraji
+
+**Files:** Modify: `src/lib/cloud.js`, `src/views/adminView.js`, `sw.js`
+
+**Interfaces:**
+- Consumes (routes izikit existantes, protégées par `requireAdmin`) : `GET /api/admin/users`, `PATCH /api/admin/users/[id]/status`, `PATCH /api/admin/users/[id]/role` (SUPERADMIN), `GET /api/admin/subscriptions`, `PATCH /api/admin/subscriptions/[id]`, `GET /api/admin/email-queue`.
+- Produces (`cloud.js`) : `fetchAdminUsers({ page, q })`, `setAdminUserStatus(id, status)`, `setAdminUserRole(id, role)`, `fetchAdminSubscriptions({ page, status })`, `updateAdminSubscription(id, action)`, `fetchAdminEmailQueue({ page })` → `{ ok, data?, error? }`, sans jamais lever d'exception.
+
+- [ ] **Step 1:** onglets dans `#/admin` : Élèves (recherche, suspendre / réactiver, rôle pour un SUPERADMIN), Pass (liste, activer / annuler), Emails (file d'envoi). Textes en français, sans emoji ; une erreur 403 affiche « Réservé aux administrateurs ».
+- [ ] **Step 2: Vérifier à la main** avec le compte SUPERADMIN : lister, suspendre puis réactiver un compte de test, voir la file d'emails. Cache `sw.js` incrémenté.
+- [ ] **Step 3: Commit** `feat(daraji): élèves, Pass et emails dans l'admin de Daraji`
+
+### Task 25: Les administrateurs reviennent aussi sur Daraji
+
+**Files:** Modify: `frontend/src/lib/client-app.ts` (+ test), `frontend/src/components/AppShell.tsx`, `frontend/src/app/(auth)/login/page.tsx`, `CLAUDE.md`
+
+- [ ] **Step 1: Tests** : `studentRedirectTarget` renvoie Daraji pour tous les rôles quand `CLIENT_APP_URL` est défini (renommer en `clientRedirectTarget`) ; lancer → FAIL ; implémenter ; lancer → PASS.
+- [ ] **Step 2:** la page `/login` d'izikit, sans `next`, renvoie vers `CLIENT_APP_URL`. Les pages d'izikit restent accessibles seulement quand `CLIENT_APP_URL` est vide (développement d'izikit seul). CLAUDE.md mis à jour.
+- [ ] **Step 3: Commit** `feat(daraji-api): tout le monde revient sur Daraji après connexion`
 
 ## Phase 3 — Espace prof, « À la une », statistiques admin
 
