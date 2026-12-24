@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
+import { corsHeaders } from '@/lib/server/cors';
 
 // Silent-refresh gate for protected pages.
 //
@@ -12,6 +13,10 @@ import { NextResponse, type NextRequest } from 'next/server';
 // Protected paths are configured via AUTH_PROTECTED_PREFIXES (comma-separated,
 // e.g. "/dashboard,/account"). Empty by default — the API surface is the only
 // thing shipped, so out-of-the-box this middleware is a no-op.
+//
+// Also adds credentialed CORS headers on /api for the origins listed in
+// ALLOWED_ORIGINS (Daraji served from another port in local dev). Next allows
+// a single middleware/proxy file, so both concerns live here.
 //
 // Edge runtime: no DB, no bcrypt, no Prisma. We only inspect cookies and
 // build redirects — the heavy lifting happens in /api/auth/refresh-and-return
@@ -31,7 +36,19 @@ function isAuthedPath(pathname: string): boolean {
   return AUTHED_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 }
 
+function withCors(req: NextRequest): NextResponse {
+  const headers = corsHeaders(req.headers.get('origin'));
+  const allowed = Object.keys(headers).length > 0;
+  if (req.method === 'OPTIONS' && allowed) {
+    return new NextResponse(null, { status: 204, headers });
+  }
+  const res = NextResponse.next();
+  for (const [key, value] of Object.entries(headers)) res.headers.set(key, value);
+  return res;
+}
+
 export function middleware(req: NextRequest): NextResponse {
+  if (req.nextUrl.pathname.startsWith('/api/')) return withCors(req);
   if (AUTHED_PREFIXES.length === 0) return NextResponse.next();
 
   const { pathname, search } = req.nextUrl;
@@ -55,5 +72,5 @@ export function middleware(req: NextRequest): NextResponse {
 }
 
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon.ico|api/|.*\\..*).*)'],
+  matcher: ['/api/:path*', '/((?!_next/static|_next/image|favicon.ico|api/|.*\\..*).*)'],
 };

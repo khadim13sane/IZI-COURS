@@ -8,6 +8,7 @@ import { describe, it, expect } from 'vitest';
 import {
   redirectToAuthError,
   isSameOriginNext,
+  isAllowedNext,
   OAUTH_ERROR_CODES,
   type OAuthErrorCode,
 } from './error-redirect';
@@ -90,5 +91,46 @@ describe('isSameOriginNext', () => {
 
   it('rejects bare path without leading slash', () => {
     expect(isSameOriginNext('dashboard', APP_URL)).toBeNull();
+  });
+});
+
+describe('isAllowedNext', () => {
+  const daraji = 'http://localhost:8090';
+
+  it('accepts an absolute URL on an allowed extra origin and keeps its hash', () => {
+    expect(isAllowedNext('http://localhost:8090/#/compte', 'http://localhost:3000', [daraji])).toBe(
+      'http://localhost:8090/#/compte',
+    );
+  });
+
+  it('resolves a relative path against APP_URL and keeps its hash', () => {
+    expect(isAllowedNext('/#/compte', 'https://daradjisn.com', [])).toBe('https://daradjisn.com/#/compte');
+  });
+
+  it('accepts an absolute URL on the APP_URL origin', () => {
+    expect(isAllowedNext('http://localhost:3000/dashboard', 'http://localhost:3000', [])).toBe(
+      'http://localhost:3000/dashboard',
+    );
+  });
+
+  it('rejects a foreign absolute origin', () => {
+    expect(isAllowedNext('https://evil.com/', 'http://localhost:3000', [daraji])).toBeNull();
+  });
+
+  it('rejects protocol-relative URLs', () => {
+    expect(isAllowedNext('//evil.com', 'http://localhost:3000', [daraji])).toBeNull();
+  });
+
+  it('rejects a lookalike origin (different port)', () => {
+    expect(isAllowedNext('http://localhost:8091/', 'http://localhost:3000', [daraji])).toBeNull();
+  });
+
+  it('rejects javascript: URLs', () => {
+    expect(isAllowedNext('javascript:alert(1)', 'http://localhost:3000', [daraji])).toBeNull();
+  });
+
+  it('returns null for empty input', () => {
+    expect(isAllowedNext('', 'http://localhost:3000', [daraji])).toBeNull();
+    expect(isAllowedNext(null, 'http://localhost:3000', [daraji])).toBeNull();
   });
 });

@@ -160,6 +160,23 @@ describe('GET /api/auth/oauth/google/start', () => {
     expect(__cookieStore.has('app-oauth-next')).toBe(false);
   });
 
+  it('stores an ALLOWED_ORIGINS ?next= (Daraji) with its #hash in app-oauth-next', async () => {
+    process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+    mockTryCreate.mockReturnValue({
+      client: {
+        createAuthorizationURL: () => new URL('https://accounts.google.com/?state=x'),
+      } as unknown as ProviderClient,
+      scopes: ['openid', 'email', 'profile'] as const,
+      redirectUri: '',
+    });
+
+    const next = encodeURIComponent('http://localhost:8090/#/compte');
+    await GET(makeReq(`https://app.example.test/api/auth/oauth/google/start?next=${next}`));
+    delete process.env.ALLOWED_ORIGINS;
+
+    expect(__cookieStore.get('app-oauth-next')?.value).toBe('http://localhost:8090/#/compte');
+  });
+
   it("source contains runtime='nodejs' (Phase 0 invariant)", () => {
     const src = fs.readFileSync(path.join(__dirname, 'route.ts'), 'utf8');
     expect(src).toMatch(/export\s+const\s+runtime\s*=\s*['"]nodejs['"]/);

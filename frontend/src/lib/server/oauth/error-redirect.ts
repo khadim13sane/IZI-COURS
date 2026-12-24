@@ -90,3 +90,27 @@ export function isSameOriginNext(next: string | null | undefined, appUrl: string
     return null;
   }
 }
+
+/**
+ * Validator for OAuth `?next=` that also accepts absolute URLs on a trusted
+ * front-end origin (Daraji, listed in ALLOWED_ORIGINS) or on APP_URL itself.
+ * Relative paths go through `isSameOriginNext`. The `#hash` is preserved
+ * because Daraji uses hash routing (`/#/compte`).
+ */
+export function isAllowedNext(
+  next: string | null | undefined,
+  appUrl: string,
+  extraOrigins: string[],
+): string | null {
+  if (next === null || next === undefined || next === '') return null;
+  if (/^https?:\/\//i.test(next)) {
+    try {
+      const parsed = new URL(next);
+      const trusted = [new URL(appUrl).origin, ...extraOrigins];
+      return trusted.includes(parsed.origin) ? parsed.toString() : null;
+    } catch {
+      return null;
+    }
+  }
+  return isSameOriginNext(next, appUrl);
+}

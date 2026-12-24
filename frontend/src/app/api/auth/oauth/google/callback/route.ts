@@ -24,7 +24,8 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { OAuth2RequestError } from 'arctic';
 import { cookies } from 'next/headers';
 import { tryCreateGoogleProvider, decodeIdToken } from '@/lib/server/oauth/google';
-import { redirectToAuthError, isSameOriginNext } from '@/lib/server/oauth/error-redirect';
+import { redirectToAuthError, isAllowedNext } from '@/lib/server/oauth/error-redirect';
+import { allowedOrigins } from '@/lib/server/cors';
 import {
   setAuthCookies,
   setCsrfCookie,
@@ -194,27 +195,13 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       await createNotification(prisma, welcomeNotification(u.id, u.email));
     }
 
-    // Consume next cookie (defense-in-depth re-validation against same-origin).
-    let target: string;
-    if (nextCookie && appUrl) {
-      // The cookie value is an absolute URL set by /start; extract pathname+search,
-      // then re-validate via isSameOriginNext for defense-in-depth.
-      let pathOnly: string | null = null;
-      try {
-        if (nextCookie.startsWith('/')) {
-          pathOnly = nextCookie;
-        } else {
-          const parsed = new URL(nextCookie);
-          pathOnly = `${parsed.pathname}${parsed.search}`;
-        }
-      } catch {
-        pathOnly = null;
-      }
-      const validated = pathOnly ? isSameOriginNext(pathOnly, appUrl) : null;
-      target = validated ?? appUrl;
-    } else {
-      target = appUrl || '/';
-    }
+    // Consume next cookie (defense-in-depth re-validation: APP_URL origin or a
+    // trusted front-end origin from ALLOWED_ORIGINS; the #hash is kept for
+    // hash-routed clients such as Daraji). NextResponse.redirect needs an
+    // absolute URL, so without APP_URL we fall back to the request origin.
+    const baseUrl = appUrl || req.nextUrl.origin;
+    const validated = nextCookie ? isAllowedNext(nextCookie, baseUrl, allowedOrigins()) : null;
+    const target = validated ?? new URL('/', baseUrl).toString();
 
     await clearEphemeralCookies();
     log.info('oauth.callback: success', { userId: u.id, isNewUser });

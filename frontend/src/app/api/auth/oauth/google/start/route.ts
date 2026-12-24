@@ -16,7 +16,8 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { generateState, generateCodeVerifier } from 'arctic';
 import { cookies } from 'next/headers';
 import { tryCreateGoogleProvider } from '@/lib/server/oauth/google';
-import { isSameOriginNext } from '@/lib/server/oauth/error-redirect';
+import { isAllowedNext } from '@/lib/server/oauth/error-redirect';
+import { allowedOrigins } from '@/lib/server/cors';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 import { log } from '@/lib/server/observability/log';
 
@@ -60,7 +61,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const nextParam = req.nextUrl.searchParams.get('next');
     const appUrl = process.env.APP_URL ?? '';
     if (nextParam && appUrl) {
-      const validated = isSameOriginNext(nextParam, appUrl);
+      const validated = isAllowedNext(nextParam, appUrl, allowedOrigins());
       if (validated) {
         store.set(OAUTH_NEXT_COOKIE, validated, cookieOpts);
       } else {

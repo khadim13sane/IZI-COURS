@@ -10,7 +10,7 @@ import path from 'node:path';
 
 import { prismaMock } from '@/test-utils/prisma-mock';
 import { mockNextCookies, __cookieStore } from '@/test-utils/mock-cookies';
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { NextRequest } from 'next/server';
 import { OAuth2RequestError } from 'arctic';
 
@@ -338,6 +338,58 @@ describe('GET /api/auth/oauth/google/callback', () => {
     const res = await GET(makeReq({ code: 'c', state: STATE }));
     expect(res.status).toBe(302);
     expect(res.headers.get('location')).toBe('https://app.example.test/dashboard');
+  });
+
+  describe('return to an allowed front-end origin (Daraji)', () => {
+    async function signInReturning(): Promise<void> {
+      await seedCookie('app-oauth-state', STATE);
+      await seedCookie('app-oauth-pkce', PKCE);
+      prismaMock.oAuthAccount.findUnique.mockResolvedValue({ userId: 'u1' } as never);
+      prismaMock.user.findUnique.mockResolvedValueOnce({
+        id: 'u1',
+        email: 'a@b.com',
+        tokenVersion: 0,
+      } as never);
+    }
+
+    afterEach(() => {
+      delete process.env.ALLOWED_ORIGINS;
+    });
+
+    it('302s to an ALLOWED_ORIGINS URL and keeps its #hash', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await signInReturning();
+      await seedCookie('app-oauth-next', 'http://localhost:8090/#/compte');
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.headers.get('location')).toBe('http://localhost:8090/#/compte');
+    });
+
+    it('keeps the #hash of a same-origin next', async () => {
+      await signInReturning();
+      await seedCookie('app-oauth-next', 'https://app.example.test/#/compte');
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.headers.get('location')).toBe('https://app.example.test/#/compte');
+    });
+
+    it('falls back to APP_URL when next is on a foreign origin', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await signInReturning();
+      await seedCookie('app-oauth-next', 'https://evil.com/#/compte');
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.headers.get('location')!.startsWith('https://app.example.test')).toBe(true);
+    });
+
+    it('falls back to the request origin (no 500) when APP_URL is unset', async () => {
+      delete process.env.APP_URL;
+      await signInReturning();
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.status).toBe(302);
+      expect(res.headers.get('location')).toBe('https://app.example.test/');
+    });
   });
 
   it('clears all 3 ephemeral cookies on every exit branch (success path)', async () => {
