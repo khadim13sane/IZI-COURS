@@ -60,6 +60,10 @@ const envSchema = z.object({
   AUTH_RATE_LIMIT_FAIL_CLOSED: flag,
 
   // ── Runtime mode ─────────────────────────────────────────────────────
+  // ── Pass Daraji (Moneroo) — facultatif : sans clé, le checkout répond 503.
+  MONEROO_SECRET_KEY: z.string().optional(),
+  MONEROO_WEBHOOK_SECRET: z.string().optional(),
+
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
 });
 

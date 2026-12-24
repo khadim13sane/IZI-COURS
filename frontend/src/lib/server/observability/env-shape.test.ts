@@ -97,3 +97,15 @@ describe('.env.example phase 5 additions (CRON-05 + Phase 5 ENV)', () => {
     expect(src).toContain('ORDER_EXPIRATION_MINUTES="30"');
   });
 });
+
+// ───────────────────────────────────────────────────────────────────────
+// Daraji — paiement du Pass par Moneroo (tâche 11 du plan izikit-serveur-daraji).
+// ───────────────────────────────────────────────────────────────────────
+describe('.env.example Daraji Moneroo keys', () => {
+  const src = readFileSync(ENV_EXAMPLE, 'utf8');
+
+  it('declares MONEROO_SECRET_KEY and MONEROO_WEBHOOK_SECRET with empty defaults', () => {
+    expect(src).toMatch(/^MONEROO_SECRET_KEY=""$/m);
+    expect(src).toMatch(/^MONEROO_WEBHOOK_SECRET=""$/m);
+  });
+});
