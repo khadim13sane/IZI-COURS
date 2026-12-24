@@ -8,9 +8,10 @@ import {
   signUpWithEmail,
   verifyEmail,
   resendVerification,
+  requestPasswordReset,
+  resetPassword,
   getCurrentUser
 } from '../lib/cloud.js';
-import { API_BASE } from '../lib/apiClient.js';
 
 const SOFT_PROMPT_DISMISS_KEY = 'daraji_soft_auth_dismiss_until_v1';
 const FORTY_EIGHT_HOURS_MS = 48 * 60 * 60 * 1000;
@@ -147,9 +148,75 @@ function renderVerifyStep() {
   `;
 }
 
+function renderStepShell(badge, title, intro, body) {
+  return `
+    <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="auth-modal-card stack-md">
+        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
+          <span class="badge badge-violet">${badge}</span>
+          <button type="button" id="auth-modal-close" class="btn btn-outline btn-sm" aria-label="Fermer la fenêtre de connexion">
+            ${renderIcon('close', { size: 15 })}
+          </button>
+        </div>
+        <div class="stack-sm">
+          <h2 id="auth-modal-title" style="margin:0;font-size:1.3rem;">${title}</h2>
+          <p class="muted" style="margin:0;font-size:0.9rem;line-height:1.5;">${intro}</p>
+        </div>
+        ${body}
+        <div style="text-align:center;">
+          <button type="button" id="auth-forgot-back-btn" class="btn btn-outline btn-sm">Retour</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderForgotEmailStep() {
+  return renderStepShell(
+    'Mot de passe oublié',
+    'Recevoir un code',
+    'Saisis l’adresse email de ton compte DaradjiSN : nous t’envoyons un code pour choisir un nouveau mot de passe.',
+    `<form id="auth-forgot-form" class="stack-sm">
+          <div class="form-field">
+            <label for="auth-forgot-email">Adresse email</label>
+            <input id="auth-forgot-email" name="email" type="email" class="input" required
+              placeholder="eleve@exemple.sn" autocomplete="email" value="${escapeHtml(pendingEmail)}" />
+          </div>
+          <button type="submit" id="auth-forgot-btn" class="btn btn-primary btn-sm">Envoyer le code</button>
+        </form>`
+  );
+}
+
+function renderForgotCodeStep() {
+  return renderStepShell(
+    'Mot de passe oublié',
+    'Nouveau mot de passe',
+    `Si un compte existe pour <strong>${escapeHtml(pendingEmail)}</strong>, un code de ${VERIFY_CODE_LENGTH} caractères vient d’y être envoyé. Pense à regarder dans les spams.`,
+    `<form id="auth-reset-form" class="stack-sm">
+          <div class="form-field">
+            <label for="auth-reset-code">Code reçu par email</label>
+            <input id="auth-reset-code" name="code" type="text" class="input" required maxlength="12"
+              autocomplete="one-time-code" autocapitalize="characters" spellcheck="false"
+              placeholder="Ex. 7K2M9QXA" style="letter-spacing:0.18em;text-transform:uppercase;" />
+          </div>
+          <div class="form-field">
+            <label for="auth-reset-password">Nouveau mot de passe (${PASSWORD_MIN_LENGTH} caractères minimum)</label>
+            <input id="auth-reset-password" name="newPassword" type="password" class="input" required
+              minlength="${PASSWORD_MIN_LENGTH}" placeholder="••••••••••" autocomplete="new-password" />
+          </div>
+          <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;margin-top:0.25rem;">
+            <button type="submit" id="auth-reset-btn" class="btn btn-primary btn-sm">Changer le mot de passe</button>
+            <button type="button" id="auth-forgot-resend-btn" class="btn btn-soft btn-sm">Renvoyer le code</button>
+          </div>
+        </form>`
+  );
+}
+
 function renderAuthModalInner(store) {
   if (!authModalOpen) return '';
   if (authStep === 'verify') return renderVerifyStep();
+  if (authStep === 'forgot-email') return renderForgotEmailStep();
+  if (authStep === 'forgot-code') return renderForgotCodeStep();
   const { profile, classes } = store.getState();
   const safeFirstName = profile?.firstName && profile.firstName !== 'Awa' ? profile.firstName : '';
   const activeClassId = profile?.classId || '3eme';
@@ -220,7 +287,7 @@ function renderAuthModalInner(store) {
             </div>
 
             <p style="margin:0;font-size:0.8rem;">
-              <a href="${escapeHtml(`${API_BASE}/forgot-password`)}" id="auth-forgot-link">Mot de passe oublié ?</a>
+              <a href="#" id="auth-forgot-link">Mot de passe oublié ?</a>
             </p>
 
             <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;margin-top:0.25rem;">
@@ -354,6 +421,66 @@ function bindAuthModalEvents(scope, store, rerender) {
   scope.querySelector('#auth-resend-btn')?.addEventListener('click', async () => {
     const res = await resendVerification(pendingEmail);
     showToast(res.ok ? 'Nouveau code envoyé. Regarde aussi dans les spams.' : res.error || 'Renvoi impossible.');
+  });
+
+  scope.querySelector('#auth-forgot-link')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    pendingEmail = (scope.querySelector('#auth-email-input')?.value || '').trim();
+    authStep = 'forgot-email';
+    renderIntoRoot();
+  });
+
+  scope.querySelector('#auth-forgot-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = (scope.querySelector('#auth-forgot-email')?.value || '').trim();
+    if (!email) {
+      showToast('Saisis ton adresse email.');
+      return;
+    }
+    const btn = scope.querySelector('#auth-forgot-btn');
+    if (btn) btn.disabled = true;
+    const res = await requestPasswordReset(email);
+    if (btn) btn.disabled = false;
+    if (!res.ok) {
+      showToast(res.error || 'Envoi du code impossible pour le moment.');
+      return;
+    }
+    pendingEmail = email;
+    authStep = 'forgot-code';
+    renderIntoRoot();
+  });
+
+  scope.querySelector('#auth-reset-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const code = (scope.querySelector('#auth-reset-code')?.value || '').replace(/[\s-]/g, '');
+    const newPassword = scope.querySelector('#auth-reset-password')?.value || '';
+    if (code.length !== VERIFY_CODE_LENGTH) {
+      showToast(`Le code fait ${VERIFY_CODE_LENGTH} caractères.`);
+      return;
+    }
+    if (newPassword.length < PASSWORD_MIN_LENGTH) {
+      showToast(`Choisis un mot de passe d’au moins ${PASSWORD_MIN_LENGTH} caractères.`);
+      return;
+    }
+    const btn = scope.querySelector('#auth-reset-btn');
+    if (btn) btn.disabled = true;
+    const res = await resetPassword(pendingEmail, code, newPassword);
+    if (btn) btn.disabled = false;
+    if (!res.ok) {
+      showToast(res.error || 'Réinitialisation impossible pour le moment.');
+      return;
+    }
+    await finishSignedIn(store, rerender, 'Mot de passe changé, tu es connecté.');
+  });
+
+  scope.querySelector('#auth-forgot-resend-btn')?.addEventListener('click', async () => {
+    const res = await requestPasswordReset(pendingEmail);
+    showToast(res.ok ? 'Nouveau code envoyé. Regarde aussi dans les spams.' : res.error || 'Renvoi impossible.');
+  });
+
+  scope.querySelector('#auth-forgot-back-btn')?.addEventListener('click', () => {
+    authStep = 'form';
+    renderIntoRoot();
   });
 
   scope.querySelector('#auth-verify-back-btn')?.addEventListener('click', () => {

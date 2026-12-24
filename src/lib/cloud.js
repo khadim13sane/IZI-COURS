@@ -24,6 +24,9 @@ const ERROR_MESSAGES = {
   PASSWORD_BANNED: 'Ce mot de passe est trop courant. Choisis-en un autre.',
   PASSWORD_PWNED: 'Ce mot de passe a fuité sur internet. Choisis-en un autre.',
   VERIFICATION_CODE_INVALID: 'Code invalide ou expiré.',
+  VERIFICATION_CODE_EXPIRED: 'Ce code a expiré. Demande-en un nouveau.',
+  TOO_MANY_FORGOT_ATTEMPTS: 'Trop de demandes. Réessaie dans quelques minutes.',
+  TOO_MANY_RESET_ATTEMPTS: 'Trop de tentatives. Réessaie dans quelques minutes.',
   ACCOUNT_SUSPENDED: 'Ce compte est suspendu. Contacte le support DaradjiSN.',
   VALIDATION_FAILED: 'Vérifie les champs saisis.'
 };
@@ -37,6 +40,13 @@ function errorCodeOf(res) {
   if (typeof data.error === 'string') return data.error;
   if (data.error && typeof data.error.code === 'string') return data.error.code;
   return '';
+}
+
+function normalizeCode(code) {
+  return String(code || '')
+    .trim()
+    .toUpperCase()
+    .replace(/[\s-]/g, '');
 }
 
 function failure(res, fallback) {
@@ -147,13 +157,9 @@ export async function signUpWithEmail(email, password, firstName = '') {
 }
 
 export async function verifyEmail(email, code) {
-  const normalized = String(code || '')
-    .trim()
-    .toUpperCase()
-    .replace(/[\s-]/g, '');
   const res = await apiFetch('/api/auth/verify-email', {
     method: 'POST',
-    body: { email, code: normalized }
+    body: { email, code: normalizeCode(code) }
   });
   if (!res.ok) return failure(res, 'Vérification impossible pour le moment.');
   await loadSession();
@@ -173,6 +179,23 @@ export async function signInWithEmail(email, password) {
   await loadSession();
   notify('SIGNED_IN');
   return { ok: true, user: currentUser };
+}
+
+/** Envoie un code de réinitialisation (réponse identique que le compte existe ou non). */
+export async function requestPasswordReset(email) {
+  const res = await apiFetch('/api/auth/forgot-password', { method: 'POST', body: { email } });
+  if (!res.ok) return failure(res, 'Envoi du code impossible pour le moment.');
+  return { ok: true };
+}
+
+/** Change le mot de passe avec le code reçu, puis connecte l'élève. */
+export async function resetPassword(email, code, newPassword) {
+  const res = await apiFetch('/api/auth/reset-password', {
+    method: 'POST',
+    body: { email, code: normalizeCode(code), newPassword }
+  });
+  if (!res.ok) return failure(res, 'Réinitialisation impossible pour le moment.');
+  return signInWithEmail(email, newPassword);
 }
 
 export async function signOutCloud() {
