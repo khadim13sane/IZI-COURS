@@ -43,13 +43,15 @@ import { renderTdView, bindTdView } from './views/tdView.js';
 import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
 import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
+import { initSupabase, fetchCloudFeaturedItems } from './lib/supabase.js';
 import {
-  initSupabase,
-  syncLocalToSupabase,
-  scheduleCloudSync,
-  fetchCloudFeaturedItems
-} from './lib/supabase.js';
-import { initCloud, onCloudAuthChange, refreshActiveSubscription, isCloudPassActive } from './lib/cloud.js';
+  initCloud,
+  onCloudAuthChange,
+  refreshActiveSubscription,
+  isCloudPassActive,
+  syncLocalToCloud,
+  scheduleCloudSync
+} from './lib/cloud.js';
 import { showToast } from './components/toast.js';
 
 let isOnline = navigator.onLine;
@@ -498,23 +500,25 @@ function bootApp() {
   renderApp();
   if (authErrorMessage) showToast(authErrorMessage);
   // Compte et Pass : serveur izikit (cookie de session). Hors ligne, l'app reste en invité.
+  // Progrès de l'élève : synchronisés avec izikit dès que la session est connue.
   initCloud()
-    .then((user) => {
-      if (user) renderApp();
+    .then(async (user) => {
+      if (user) {
+        renderApp();
+        const syncRes = await syncLocalToCloud(store).catch(() => null);
+        if (syncRes?.pulledProfile) renderApp();
+      }
       if (paymentReturnStatus) return confirmPassAfterPayment(paymentReturnStatus);
       return null;
     })
     .catch(() => null);
-  // « À la une » et synchro des progrès : encore Supabase jusqu'aux tâches 5 à 8.
+  // « À la une » : encore Supabase jusqu'à la tâche 8.
   initSupabase()
     .then(async (client) => {
       if (!client) return null;
-      const [cloudFeatured, syncRes] = await Promise.all([
-        fetchCloudFeaturedItems().catch(() => null),
-        syncLocalToSupabase(store).catch(() => null)
-      ]);
+      const cloudFeatured = await fetchCloudFeaturedItems().catch(() => null);
       const currentHash = window.location.hash || '#/';
-      if ((syncRes?.pulledProfile || (cloudFeatured && cloudFeatured.length)) && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
+      if (cloudFeatured && cloudFeatured.length && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
         renderApp();
       }
       return client;

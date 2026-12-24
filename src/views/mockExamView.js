@@ -4,7 +4,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { formatExerciseContent } from '../utils/mathFormat.js';
-import { saveMockExamResultCloud } from '../lib/supabase.js';
+import { saveMockExamResultCloud } from '../lib/cloud.js';
 
 let mockExamTimerId = null;
 

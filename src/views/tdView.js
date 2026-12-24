@@ -5,7 +5,7 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 import { isAdminBypassActive } from './adminView.js';
-import { scheduleCloudSync } from '../lib/supabase.js';
+import { scheduleCloudSync } from '../lib/cloud.js';
 import { hasActivePass } from '../lib/passAccess.js';
 import { openPassPaywallModal } from '../components/passPaywallModal.js';
 

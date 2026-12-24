@@ -10,7 +10,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminBypassActive } from './adminView.js';
-import { scheduleCloudSync } from '../lib/supabase.js';
+import { scheduleCloudSync } from '../lib/cloud.js';
 
 const ANNALES_DISS_STORAGE_KEY = 'daraji_annales_diss_v1';
 let memoryAnnalesDissState = {};

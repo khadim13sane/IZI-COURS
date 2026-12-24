@@ -1,8 +1,8 @@
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
 import { escapeHtml } from '../utils/dom.js';
-import { syncLocalToSupabase } from '../lib/supabase.js';
 import {
+  syncLocalToCloud,
   signInWithGoogle,
   signInWithEmail,
   signUpWithEmail,
@@ -498,7 +498,7 @@ function goToVerifyStep(email, store, rerender) {
 }
 
 async function finishSignedIn(store, rerender, message) {
-  await syncLocalToSupabase(store);
+  await syncLocalToCloud(store);
   const cb = authModalOptions.onSuccess;
   closeAuthModal();
   showToast(message);

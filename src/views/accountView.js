@@ -4,13 +4,13 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode } from './adminView.js';
-import { syncLocalToSupabase } from '../lib/supabase.js';
 import {
   getCurrentUser,
   signInWithEmail,
   signUpWithEmail,
   signOutCloud,
-  resendVerification
+  resendVerification,
+  syncLocalToCloud
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
@@ -388,7 +388,7 @@ export function bindAccountView(container, store, rerender) {
       showToast(res.error || 'Connexion impossible.');
       return;
     }
-    await syncLocalToSupabase(store);
+    await syncLocalToCloud(store);
     showToast('Connecté ! Progression locale synchronisée.');
     rerender();
   });
@@ -413,7 +413,7 @@ export function bindAccountView(container, store, rerender) {
   });
 
   container.querySelector('#cloud-sync-now-btn')?.addEventListener('click', async () => {
-    const res = await syncLocalToSupabase(store);
+    const res = await syncLocalToCloud(store);
     showToast(res.synced ? 'Progression synchronisée sur le Cloud !' : 'Synchronisation indisponible hors connexion.');
   });
 
