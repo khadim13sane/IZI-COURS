@@ -1,6 +1,7 @@
 // POST /api/daraji/payments/checkout — { plan, returnUrl? } : crée le paiement
-// Moneroo du Pass Daraji et renvoie l'URL de la page de paiement hébergée.
-// La souscription naît ici en PENDING ; seul le webhook Moneroo l'active.
+// du Pass Daraji et renvoie l'URL de la page de paiement hébergée.
+// Prestataire : Moneriz dès que MONERIZ_SECRET_KEY est défini, sinon Moneroo.
+// La souscription naît ici en PENDING ; seul le webhook du prestataire l'active.
 export const runtime = 'nodejs';
 
 import 'server-only';
@@ -12,6 +13,8 @@ import { prisma } from '@/lib/server/prisma';
 import { allowedOrigins } from '@/lib/server/cors';
 import { isAllowedNext } from '@/lib/server/oauth/error-redirect';
 import { initMonerooPayment } from '@/lib/server/payments/moneroo';
+import { monerizMode } from '@/lib/server/payments/moneriz';
+import { startMonerizCheckout } from '@/lib/server/daraji/moneriz-checkout';
 import { clientAppHome } from '@/lib/client-app';
 import { PLAN_IDS, PLANS } from '@/lib/subscription-plans';
 import { log } from '@/lib/server/observability/log';
@@ -24,18 +27,29 @@ const Body = z.object({
 
 /**
  * URL de retour après paiement : celle demandée si son origine est autorisée,
- * sinon l'accueil de Daraji (ou d'izikit). Jamais de fragment (#) : Moneroo
- * ajoute ?paymentId=…&paymentStatus=… et Daraji lit ?paiement=moneroo.
+ * sinon l'accueil de Daraji (ou d'izikit). Jamais de fragment (#) : le
+ * prestataire ajoute ses paramètres et Daraji lit ?paiement=<prestataire>.
  */
-function paymentReturnUrl(requested: string | undefined): string {
+function paymentBaseUrl(requested: string | undefined): URL {
   const appUrl = process.env.APP_URL ?? '';
   const fallback = clientAppHome(process.env.CLIENT_APP_URL) ?? clientAppHome(appUrl) ?? 'http://localhost:3000/';
   const chosen = (requested && isAllowedNext(requested, appUrl || fallback, allowedOrigins())) || fallback;
   const url = new URL(chosen, fallback);
   url.hash = '';
+  return url;
+}
+
+function paymentReturnUrl(requested: string | undefined): string {
+  const url = paymentBaseUrl(requested);
   url.searchParams.set('paiement', 'moneroo');
   return url.toString();
 }
+
+const PAYMENTS_DISABLED = () =>
+  NextResponse.json(
+    { error: 'PAYMENTS_DISABLED', message: 'Le paiement en ligne n’est pas encore activé.' },
+    { status: 503 },
+  );
 
 function splitName(user: { email: string; firstName: string | null; lastName: string | null; name: string | null }) {
   const parts = (user.name ?? '').trim().split(/\s+/).filter(Boolean);
@@ -61,12 +75,13 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         { status: 400 },
       );
     }
-    if (!process.env.MONEROO_SECRET_KEY) {
-      return NextResponse.json(
-        { error: 'PAYMENTS_DISABLED', message: 'Le paiement en ligne n’est pas encore activé.' },
-        { status: 503 },
-      );
+    const monerizKey = process.env.MONERIZ_SECRET_KEY ?? '';
+    const mode = monerizMode(monerizKey);
+    if (monerizKey && !mode) {
+      log.warn('MONERIZ_SECRET_KEY is neither izp_test_ nor izp_live_', {});
+      return PAYMENTS_DISABLED();
     }
+    if (!mode && !process.env.MONEROO_SECRET_KEY) return PAYMENTS_DISABLED();
 
     const userId = auth.user.sub;
     const active = await prisma.subscription.findFirst({
@@ -87,6 +102,20 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     if (!user) return NextResponse.json({ error: 'Account not found' }, { status: 401 });
 
     const plan = PLANS[parsed.data.plan];
+
+    if (mode) {
+      const result = await startMonerizCheckout({
+        userId,
+        user,
+        plan,
+        mode,
+        secret: monerizKey,
+        returnUrl: paymentBaseUrl(parsed.data.returnUrl),
+      });
+      if (result.ok) return NextResponse.json({ checkoutUrl: result.checkoutUrl });
+      return NextResponse.json({ error: result.error, message: result.message }, { status: result.status });
+    }
+
     const now = new Date();
     // currentPeriodEnd provisoire : le webhook fixe la vraie période à l'activation.
     const subscription = await prisma.subscription.create({

@@ -361,6 +361,13 @@ model Subscription {
   provider           String    @default("moneroo")
   amountFcfa         Int
   externalRef        String?   @unique // identifiant du paiement chez le prestataire
+  // Moneriz : session de paiement préparée avant l'appel API (reprise idempotente).
+  // Index partiel en SQL (migration 9) : une seule souscription PENDING Moneriz par élève.
+  checkoutMode       String? // test | live (préfixe de la clé secrète)
+  idempotencyKey     String?   @unique
+  checkoutRequest    Json? // corps figé de POST /v1/checkout-sessions
+  checkoutSessionId  String?   @unique // cs_…
+  checkoutUrl        String?
   currentPeriodStart DateTime  @default(now())
   currentPeriodEnd   DateTime
   canceledAt         DateTime?

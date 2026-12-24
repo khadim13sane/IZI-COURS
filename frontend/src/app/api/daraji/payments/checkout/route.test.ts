@@ -30,6 +30,7 @@ function post(body: unknown, csrf = true) {
 
 beforeEach(() => {
   vi.stubEnv('MONEROO_SECRET_KEY', 'sk_test_abc');
+  vi.stubEnv('MONERIZ_SECRET_KEY', '');
   vi.stubEnv('APP_URL', 'http://localhost:3000');
   vi.stubEnv('CLIENT_APP_URL', 'http://localhost:8090');
   vi.stubEnv('ALLOWED_ORIGINS', 'http://localhost:8090');

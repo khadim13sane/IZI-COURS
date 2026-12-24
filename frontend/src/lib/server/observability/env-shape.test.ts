@@ -109,3 +109,13 @@ describe('.env.example Daraji Moneroo keys', () => {
     expect(src).toMatch(/^MONEROO_WEBHOOK_SECRET=""$/m);
   });
 });
+
+// Daraji — paiement du Pass par Moneriz (prioritaire sur Moneroo quand la clé est définie).
+describe('.env.example Daraji Moneriz keys', () => {
+  const src = readFileSync(ENV_EXAMPLE, 'utf8');
+
+  it('declares MONERIZ_SECRET_KEY and MONERIZ_WEBHOOK_SECRET with empty defaults', () => {
+    expect(src).toMatch(/^MONERIZ_SECRET_KEY=""$/m);
+    expect(src).toMatch(/^MONERIZ_WEBHOOK_SECRET=""$/m);
+  });
+});
