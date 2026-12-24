@@ -164,6 +164,7 @@ function renderApp() {
   stopLessonAudio();
   const root = document.getElementById('app');
   if (!root) return;
+  document.body.classList.toggle('has-admin-bar', isAdminMode());
 
   const { path, segments, params } = parseHash();
   currentLessonId = segments[0] === 'lecon' ? segments[1] : null;

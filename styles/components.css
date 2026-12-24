@@ -3696,14 +3696,31 @@
 /* =========================================================
    Barre persistante Mode Admin & accès discret footer
    ========================================================= */
+/* La barre est fixée en haut ; la page et les en-têtes (site et accueil) sont
+   décalés de sa hauteur pour qu'elle ne recouvre rien. */
+body.has-admin-bar {
+  --admin-bar-h: 44px;
+  padding-top: var(--admin-bar-h);
+}
+
+body.has-admin-bar .site-header,
+body.has-admin-bar .ld-header {
+  top: var(--admin-bar-h);
+}
+
 .admin-persistent-bar {
   background: linear-gradient(90deg, #1e1646 0%, #2d1f66 100%);
   color: #f8fafc;
   border-bottom: 1px solid rgba(196, 181, 253, 0.25);
   font-size: 0.82rem;
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 60;
+  left: 0;
+  right: 0;
+  height: var(--admin-bar-h, 44px);
+  display: flex;
+  align-items: center;
+  z-index: 1000;
 }
 
 .admin-bar-inner {
@@ -3711,9 +3728,14 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding-top: 0.42rem;
-  padding-bottom: 0.42rem;
-  flex-wrap: wrap;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+@media (max-width: 560px) {
+  .admin-bar-status strong {
+    display: none;
+  }
 }
 
 .admin-bar-status {
@@ -3727,7 +3749,8 @@
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
 }
 
 .admin-bar-btn {
