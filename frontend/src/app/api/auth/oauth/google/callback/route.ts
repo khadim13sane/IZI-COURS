@@ -31,6 +31,8 @@ import {
   setCsrfCookie,
   createAccessToken,
   createRefreshToken,
+  verifyToken,
+  COOKIE_NAME,
 } from '@/lib/server/auth';
 import { prisma } from '@/lib/server/prisma';
 import { createNotification } from '@/lib/server/notifications';
@@ -42,6 +44,10 @@ const COOKIE_PREFIX = process.env.COOKIE_PREFIX || 'app';
 const OAUTH_STATE_COOKIE = `${COOKIE_PREFIX}-oauth-state`;
 const OAUTH_PKCE_COOKIE = `${COOKIE_PREFIX}-oauth-pkce`;
 const OAUTH_NEXT_COOKIE = `${COOKIE_PREFIX}-oauth-next`;
+// Destination déjà validée d'une connexion réussie, gardée 2 minutes : un second
+// retour Google (double clic sur le compte) renvoie là au lieu d'une page d'erreur.
+const OAUTH_DONE_COOKIE = `${COOKIE_PREFIX}-oauth-done`;
+const OAUTH_DONE_MAX_AGE = 120;
 
 function isProd(): boolean {
   return process.env.NODE_ENV === 'production';
@@ -83,6 +89,15 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
 
     if (!code || !state || !stateCookie || !pkceCookie || state !== stateCookie) {
       await clearEphemeralCookies();
+      // Retour en double après une connexion réussie : la session existe déjà,
+      // on ne crée rien, on renvoie seulement vers la destination re-validée.
+      const doneCookie = store.get(OAUTH_DONE_COOKIE)?.value;
+      const accessCookie = store.get(COOKIE_NAME)?.value;
+      if (doneCookie && accessCookie && (await verifyToken(accessCookie))) {
+        const baseUrl = appUrl || req.nextUrl.origin;
+        const again = isAllowedNext(doneCookie, baseUrl, allowedOrigins());
+        if (again) return NextResponse.redirect(again, 302);
+      }
       return redirectToAuthError('OAUTH_STATE_MISMATCH', redirectOpts);
     }
 
@@ -204,6 +219,13 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const target = validated ?? new URL('/', baseUrl).toString();
 
     await clearEphemeralCookies();
+    store.set(OAUTH_DONE_COOKIE, target, {
+      httpOnly: true,
+      secure: isProd(),
+      sameSite: 'lax',
+      path: '/api/auth/oauth',
+      maxAge: OAUTH_DONE_MAX_AGE,
+    });
     log.info('oauth.callback: success', { userId: u.id, isNewUser });
     return NextResponse.redirect(target, 302);
   });

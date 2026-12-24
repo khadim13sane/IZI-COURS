@@ -31,6 +31,7 @@ vi.mock('@/lib/server/auth', async () => {
     setCsrfCookie: vi.fn().mockResolvedValue('csrf-token'),
     createAccessToken: vi.fn().mockResolvedValue('access-jwt'),
     createRefreshToken: vi.fn().mockResolvedValue('refresh-jwt'),
+    verifyToken: vi.fn().mockResolvedValue(null),
   };
 });
 
@@ -40,7 +41,7 @@ import {
   type GoogleProviderHandle,
 } from '@/lib/server/oauth/google';
 import { createNotification } from '@/lib/server/notifications';
-import { setAuthCookies, setCsrfCookie } from '@/lib/server/auth';
+import { setAuthCookies, setCsrfCookie, verifyToken } from '@/lib/server/auth';
 import { GET } from './route';
 
 const mockTryCreate = vi.mocked(tryCreateGoogleProvider);
@@ -48,6 +49,7 @@ const mockDecode = vi.mocked(decodeIdToken);
 const mockCreateNotification = vi.mocked(createNotification);
 const mockSetAuthCookies = vi.mocked(setAuthCookies);
 const mockSetCsrfCookie = vi.mocked(setCsrfCookie);
+const mockVerifyToken = vi.mocked(verifyToken);
 
 // Help TypeScript: `tryCreateGoogleProvider` returns `GoogleProviderHandle | undefined`,
 // so a bare `ReturnType<typeof …>['client']` doesn't narrow. Use the explicit
@@ -389,6 +391,59 @@ describe('GET /api/auth/oauth/google/callback', () => {
       const res = await GET(makeReq({ code: 'c', state: STATE }));
       expect(res.status).toBe(302);
       expect(res.headers.get('location')).toBe('https://app.example.test/');
+    });
+  });
+
+  describe('duplicate callback after a successful sign-in (double click on Google)', () => {
+    afterEach(() => {
+      delete process.env.ALLOWED_ORIGINS;
+    });
+
+    it('remembers the validated target for 2 minutes after success', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await seedCookie('app-oauth-state', STATE);
+      await seedCookie('app-oauth-pkce', PKCE);
+      await seedCookie('app-oauth-next', 'http://localhost:8090/#/compte');
+      prismaMock.oAuthAccount.findUnique.mockResolvedValue({ userId: 'u1' } as never);
+      prismaMock.user.findUnique.mockResolvedValueOnce({
+        id: 'u1',
+        email: 'a@b.com',
+        tokenVersion: 0,
+      } as never);
+
+      await GET(makeReq({ code: 'c', state: STATE }));
+      const done = __cookieStore.get('app-oauth-done');
+      expect(done?.value).toBe('http://localhost:8090/#/compte');
+      expect((done!.options as { maxAge?: number }).maxAge).toBe(120);
+    });
+
+    it('302s to the remembered target when the session is already valid', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await seedCookie('app-oauth-done', 'http://localhost:8090/#/compte');
+      await seedCookie('app-token', 'valid-access');
+      mockVerifyToken.mockResolvedValueOnce({ sub: 'u1', email: 'a@b.com' } as never);
+
+      const res = await GET(makeReq({ code: 'c2', state: STATE }));
+      expect(res.headers.get('location')).toBe('http://localhost:8090/#/compte');
+      expect(mockSetAuthCookies).not.toHaveBeenCalled();
+    });
+
+    it('still shows OAUTH_STATE_MISMATCH without a valid session', async () => {
+      process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
+      await seedCookie('app-oauth-done', 'http://localhost:8090/#/compte');
+      await seedCookie('app-token', 'expired-access');
+
+      const res = await GET(makeReq({ code: 'c2', state: STATE }));
+      expect(res.headers.get('location')).toContain('/auth/error?code=OAUTH_STATE_MISMATCH');
+    });
+
+    it('still shows OAUTH_STATE_MISMATCH when the remembered target is foreign', async () => {
+      await seedCookie('app-oauth-done', 'https://evil.com/#/compte');
+      await seedCookie('app-token', 'valid-access');
+      mockVerifyToken.mockResolvedValueOnce({ sub: 'u1', email: 'a@b.com' } as never);
+
+      const res = await GET(makeReq({ code: 'c2', state: STATE }));
+      expect(res.headers.get('location')).toContain('/auth/error?code=OAUTH_STATE_MISMATCH');
     });
   });
 
