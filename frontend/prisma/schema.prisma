@@ -51,12 +51,14 @@ model User {
   subscriptions     Subscription[]
 
   // Daraji : progrès de l'élève (voir docs/superpowers/plans/2026-12-24-izikit-serveur-daraji.md).
-  studentProfile       StudentProfile?
-  lessonProgress       LessonProgress[]
-  tdProgress           TdProgress[]
-  dissertationProgress DissertationProgress[]
-  mockExamResults      MockExamResult[]
-  aiUsageDaily         AiUsageDaily[]
+  studentProfile        StudentProfile?
+  lessonProgress        LessonProgress[]
+  tdProgress            TdProgress[]
+  dissertationProgress  DissertationProgress[]
+  mockExamResults       MockExamResult[]
+  aiUsageDaily          AiUsageDaily[]
+  teacherAssignments    TeacherAssignment[]
+  assignmentSubmissions AssignmentSubmission[]
 
   // Multi-tenancy is opt-in per project: by default no resource is org-scoped.
   // Apps that need it (marketplace, B2B SaaS, classifieds) wire owner relations
@@ -447,4 +449,54 @@ model AiUsageDaily {
   messageCount Int      @default(0)
 
   @@unique([userId, usageDate])
+}
+
+// « À la une » de l'accueil Daraji (géré par les admins).
+model FeaturedItem {
+  id           String   @id @default(cuid())
+  classId      String
+  lessonId     String
+  tag          String
+  title        String
+  description  String   @default("")
+  imageUrl     String   @default("./assets/images/exam-prep.jpg")
+  displayOrder Int      @default(0)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([isActive, displayOrder])
+}
+
+// Espace prof : devoir partagé par code (le prof peut être invité).
+model TeacherAssignment {
+  id            String                 @id @default(cuid())
+  code          String                 @unique
+  teacherUserId String?
+  teacher       User?                  @relation(fields: [teacherUserId], references: [id], onDelete: SetNull)
+  teacherName   String
+  className     String
+  classId       String
+  subjectId     String
+  lessonIds     String[]               @default([])
+  questionCount Int                    @default(5)
+  dueDate       String                 @default("")
+  createdAt     DateTime               @default(now())
+  submissions   AssignmentSubmission[]
+}
+
+// Copie d'un élève pour un devoir (l'élève peut être invité).
+model AssignmentSubmission {
+  id              String            @id @default(cuid())
+  assignmentId    String
+  assignment      TeacherAssignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  studentUserId   String?
+  student         User?             @relation(fields: [studentUserId], references: [id], onDelete: SetNull)
+  studentName     String
+  score           Int
+  total           Int
+  missedQuestions String[]          @default([])
+  submittedAt     DateTime          @default(now())
+
+  @@index([assignmentId, submittedAt])
 }
