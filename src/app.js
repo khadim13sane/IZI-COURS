@@ -27,7 +27,6 @@ import {
   renderAdminView,
   bindAdminView,
   isAdminMode,
-  setAdminMode,
   isAdminUnlockAll,
   setAdminUnlockAll
 } from './views/adminView.js';
@@ -88,9 +87,6 @@ function renderAdminBar() {
           >
             Tout débloquer : ${unlockOn ? 'ON' : 'OFF'}
           </button>
-          <button type="button" id="admin-bar-logout-btn" class="admin-bar-btn admin-bar-btn-exit">
-            Quitter
-          </button>
         </div>
       </div>
     </div>
@@ -144,10 +140,9 @@ function renderFooter() {
         </div>
 
         <div class="footer-bottom">
-          <span id="footer-copyright-admin" title="Double-clic : accès fondateur" style="cursor:default;user-select:none;">© 2026 Daraji — Plateforme éducative · Sénégal.</span>
+          <span>© 2026 Daraji — Plateforme éducative · Sénégal.</span>
           <span class="cluster" style="gap:0.75rem;">
             <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
-            <a href="#/admin" id="footer-admin-link" class="footer-admin-link">Admin</a>
           </span>
         </div>
       </div>
@@ -190,14 +185,6 @@ function renderApp() {
       setAdminUnlockAll(next);
       showToast(next ? 'Mode Admin · Tout débloquer : ON' : 'Mode Admin · Tout débloquer : OFF (aperçu élève)');
       renderApp();
-    });
-    root.querySelector('#admin-bar-logout-btn')?.addEventListener('click', () => {
-      setAdminMode(false);
-      showToast('Mode Admin quitté.');
-      renderApp();
-    });
-    root.querySelector('#footer-copyright-admin')?.addEventListener('dblclick', () => {
-      navigate('#/admin');
     });
     bindLandingView(root);
     bindAuthModal(root, store, renderApp);
@@ -373,15 +360,7 @@ function renderApp() {
     renderApp();
   });
 
-  root.querySelector('#admin-bar-logout-btn')?.addEventListener('click', () => {
-    setAdminMode(false);
-    showToast('Mode Admin quitté.');
-    renderApp();
-  });
 
-  root.querySelector('#footer-copyright-admin')?.addEventListener('dblclick', () => {
-    navigate('#/admin');
-  });
 
   bindHeaderEvents(root, store, navigate);
   root.querySelector('#header-assistant-btn')?.addEventListener('click', () => {

@@ -115,6 +115,12 @@ export function getCurrentUser() {
   return currentUser;
 }
 
+/** Vrai si le compte connecté est administrateur (rôle vérifié par izikit). */
+export function isCloudAdmin() {
+  const role = currentUser?.role;
+  return role === 'ADMIN' || role === 'SUPERADMIN';
+}
+
 export function getCloudFeatures() {
   return cachedFeatures;
 }

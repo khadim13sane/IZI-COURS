@@ -2,6 +2,7 @@ import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.
 import { renderIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline } from '../utils/mathFormat.js';
+import { isAdminMode } from './adminView.js';
 
 const SUBJECT_TONES = ['mathematiques','francais','physique-chimie','svt','histoire','geographie','anglais','philosophie','economie'];
 
@@ -48,7 +49,7 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
             <h1 class="cluster">${renderIcon(cat.iconKey, { size: 28 })} <span>${escapeHtml(cat.name)}</span></h1>
             <p class="muted">${escapeHtml(cat.description)}</p>
           </div>
-          <a href="#/admin" class="btn btn-outline btn-sm">+ Ajouter un contenu (Admin)</a>
+          ${isAdminMode() ? '<a href="#/admin" class="btn btn-outline btn-sm">+ Ajouter un contenu (Admin)</a>' : ''}
         </div>
 
         ${
@@ -88,7 +89,7 @@ export function renderCategoryView(store, classId, subjectId, categoryId) {
                 </p>
                 <div class="cluster">
                   <a href="#/classe/3eme/mathematiques" class="btn btn-primary">Explorer 3ème · Mathématiques</a>
-                  <a href="#/admin" class="btn btn-coral">Créer une leçon dans Admin</a>
+                  ${isAdminMode() ? '<a href="#/admin" class="btn btn-coral">Créer une leçon dans Admin</a>' : ''}
                 </div>
               </div>`
         }
