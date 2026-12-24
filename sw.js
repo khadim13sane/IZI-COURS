@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v217';
+const CACHE_NAME = 'daraji-cache-v218';
 const ASSETS = [
   './',
   './index.html',
@@ -42,6 +42,10 @@ const ASSETS = [
   './src/data/annales/bfem/bfem-officiel-maths-2022.js',
   './src/data/annales/bfem/bfem-officiel-maths-2021.js',
   './src/data/annales/bfem/bfem-officiel-maths-2020.js',
+  './src/data/annales/bfem/bfem-officiel-pc-2023.js',
+  './src/data/annales/bfem/bfem-officiel-pc-2022.js',
+  './src/data/annales/bfem/bfem-officiel-pc-2021.js',
+  './src/data/annales/bfem/bfem-officiel-pc-2020.js',
   './src/data/annales/bfem/bfem-prepabfem-officiel.js',
   './src/data/annales/bfem/index.js',
   './src/data/annales/bac/bac-s2-maths-2025-2020.js',

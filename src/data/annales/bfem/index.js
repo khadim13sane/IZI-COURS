@@ -24,6 +24,10 @@ import { BFEM_OFFICIEL_MATHS_2023 } from './bfem-officiel-maths-2023.js';
 import { BFEM_OFFICIEL_MATHS_2022 } from './bfem-officiel-maths-2022.js';
 import { BFEM_OFFICIEL_MATHS_2021 } from './bfem-officiel-maths-2021.js';
 import { BFEM_OFFICIEL_MATHS_2020 } from './bfem-officiel-maths-2020.js';
+import { BFEM_OFFICIEL_PC_2023 } from './bfem-officiel-pc-2023.js';
+import { BFEM_OFFICIEL_PC_2022 } from './bfem-officiel-pc-2022.js';
+import { BFEM_OFFICIEL_PC_2021 } from './bfem-officiel-pc-2021.js';
+import { BFEM_OFFICIEL_PC_2020 } from './bfem-officiel-pc-2020.js';
 
 export const BFEM_SVT_2025 = {
   id: 'bfem-svt-2025-officiel',
@@ -394,7 +398,21 @@ export const BFEM_STRUCTURED_PAPERS = [
   BFEM_OFFICIEL_MATHS_2022,
   BFEM_OFFICIEL_MATHS_2021,
   BFEM_OFFICIEL_MATHS_2020,
+  BFEM_OFFICIEL_PC_2023,
+  BFEM_OFFICIEL_PC_2022,
+  BFEM_OFFICIEL_PC_2021,
+  BFEM_OFFICIEL_PC_2020,
   ...BFEM_PREPABFEM_OFFICIEL.filter(
-    (p) => !['bfem-officiel-maths-2023', 'bfem-officiel-maths-2022', 'bfem-officiel-maths-2021', 'bfem-officiel-maths-2020'].includes(p.id)
+    (p) =>
+      ![
+        'bfem-officiel-maths-2023',
+        'bfem-officiel-maths-2022',
+        'bfem-officiel-maths-2021',
+        'bfem-officiel-maths-2020',
+        'bfem-officiel-physique-chimie-2023',
+        'bfem-officiel-physique-chimie-2022',
+        'bfem-officiel-physique-chimie-2021',
+        'bfem-officiel-physique-chimie-2020'
+      ].includes(p.id)
   )
 ];
