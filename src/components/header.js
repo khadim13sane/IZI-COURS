@@ -41,6 +41,11 @@ function isDemoBannerDismissed() {
 
 export function renderHeader(store, currentRoute, isOnline) {
   const { profile } = store.getState();
+  // Connecté : prénom du compte (ou début de l'email) ; invité : prénom du profil local.
+  const cloudUser = getCurrentUser();
+  const displayName = cloudUser
+    ? cloudUser.firstName || String(cloudUser.email || '').split('@')[0] || profile.firstName
+    : profile.firstName;
   const activeClassHref = `#/classe/${encodeURIComponent(profile.classId || '3eme')}`;
   const isDark = getActiveTheme() === 'dark';
   const bannerHidden = isDemoBannerDismissed();
@@ -114,9 +119,9 @@ export function renderHeader(store, currentRoute, isOnline) {
             ${renderIcon(isDark ? 'sun' : 'moon', { size: 16 })}
             <span class="theme-toggle-label">${isDark ? 'Clair' : 'Sombre'}</span>
           </button>
-          <a href="#/compte" class="btn btn-outline btn-sm header-profile-btn" aria-label="Accéder au compte élève de ${escapeHtml(profile.firstName)}">
+          <a href="#/compte" class="btn btn-outline btn-sm header-profile-btn" aria-label="Accéder au compte élève de ${escapeHtml(displayName)}">
             ${renderIcon('user', { size: 17 })}
-            <span>${escapeHtml(profile.firstName)} · ${escapeHtml(profile.seriesLabel || store.getClassById(profile.classId)?.name || '3ème')}</span>
+            <span>${escapeHtml(displayName)} · ${escapeHtml(profile.seriesLabel || store.getClassById(profile.classId)?.name || '3ème')}</span>
           </a>
           ${
             !getCurrentUser()

@@ -47,6 +47,20 @@ describe('GET /api/daraji/session', () => {
     expect(body.pass).toBeNull();
   });
 
+  it('uses the first word of the Google name when firstName is empty', async () => {
+    mockAuth.mockResolvedValue({ user: { sub: 'u1', email: USER.email } });
+    prismaMock.user.findUnique.mockResolvedValue({
+      ...USER,
+      firstName: null,
+      lastName: null,
+      name: 'Khadim Sane',
+    } as never);
+    prismaMock.subscription.findFirst.mockResolvedValue(null);
+
+    const body = await (await GET(req())).json();
+    expect(body.user).toEqual({ ...USER, firstName: 'Khadim', lastName: null });
+  });
+
   it('only asks for ACTIVE subscriptions whose period has not ended', async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date('2026-12-24T10:00:00Z'));

@@ -22,15 +22,19 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
   const ctx = makeRequestContext(req.headers);
   return withRequestContext(ctx, async () => {
     const auth = await optionalAuth(req.headers.get('authorization'));
-    const user = auth
+    const row = auth
       ? await prisma.user.findUnique({
           where: { id: auth.user.sub },
-          select: { id: true, email: true, firstName: true, lastName: true, role: true },
+          select: { id: true, email: true, firstName: true, lastName: true, name: true, role: true },
         })
       : null;
-    if (!user) {
+    if (!row) {
       return NextResponse.json({ user: null, pass: null, features: features() }, { headers: NO_STORE });
     }
+
+    // Comptes Google : seul `name` (nom complet) est enregistré ; on en tire le prénom.
+    const { name, ...user } = row;
+    if (!user.firstName && name) user.firstName = name.trim().split(/\s+/)[0] || null;
 
     const sub = await prisma.subscription.findFirst({
       where: { userId: user.id, status: 'ACTIVE', currentPeriodEnd: { gt: new Date() } },
