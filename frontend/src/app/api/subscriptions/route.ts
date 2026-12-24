@@ -1,7 +1,6 @@
-// GET  /api/subscriptions — souscriptions de l'utilisateur connecté.
-// POST /api/subscriptions — { plan } : FREE s'active tout de suite ; un plan
-//   payant est créé en PENDING (paiement attendu) et activé par un admin ou
-//   par le flux de paiement. Une seule souscription ACTIVE/PENDING à la fois.
+// GET /api/subscriptions — souscriptions (Pass Daraji) de l'utilisateur connecté.
+// Une souscription naît dans le checkout Moneroo (/api/daraji/payments/checkout)
+// et n'est activée que par le webhook Moneroo ou par un admin.
 export const runtime = 'nodejs';
 
 import 'server-only';
@@ -11,9 +10,6 @@ import { verifyCsrf } from '@/lib/server/auth';
 import { requireAuth } from '@/lib/server/middleware';
 import { prisma } from '@/lib/server/prisma';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
-import { PERIOD_DAYS, PLAN_IDS } from '@/lib/subscription-plans';
-
-const Body = z.object({ plan: z.enum(PLAN_IDS) });
 
 export async function GET(req: NextRequest): Promise<NextResponse> {
   const ctx = makeRequestContext(req.headers);
@@ -27,55 +23,6 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       take: 50,
     });
     return NextResponse.json({ items }, { headers: { 'x-request-id': ctx.requestId } });
-  });
-}
-
-export async function POST(req: NextRequest): Promise<NextResponse> {
-  const ctx = makeRequestContext(req.headers);
-  return withRequestContext(ctx, async () => {
-    const csrfFail = verifyCsrf(req);
-    if (csrfFail) return csrfFail;
-
-    const auth = await requireAuth();
-    if (auth instanceof NextResponse) return auth;
-
-    const parsed = Body.safeParse(await req.json().catch(() => null));
-    if (!parsed.success) {
-      return NextResponse.json(
-        { error: 'VALIDATION_FAILED', message: 'Plan invalide' },
-        { status: 400, headers: { 'x-request-id': ctx.requestId } },
-      );
-    }
-    const { plan } = parsed.data;
-
-    const current = await prisma.subscription.findFirst({
-      where: { userId: auth.user.sub, status: { in: ['ACTIVE', 'PENDING'] } },
-    });
-    if (current) {
-      return NextResponse.json(
-        {
-          error: 'SUBSCRIPTION_EXISTS',
-          message: 'Annulez votre souscription actuelle avant d’en choisir une autre.',
-        },
-        { status: 409, headers: { 'x-request-id': ctx.requestId } },
-      );
-    }
-
-    const now = new Date();
-    const end = new Date(now.getTime() + PERIOD_DAYS * 24 * 60 * 60 * 1000);
-    const subscription = await prisma.subscription.create({
-      data: {
-        userId: auth.user.sub,
-        plan,
-        status: plan === 'FREE' ? 'ACTIVE' : 'PENDING',
-        currentPeriodStart: now,
-        currentPeriodEnd: end,
-      },
-    });
-    return NextResponse.json(
-      { subscription },
-      { status: 201, headers: { 'x-request-id': ctx.requestId } },
-    );
   });
 }
 

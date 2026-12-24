@@ -11,9 +11,9 @@ import { prisma } from '@/lib/server/prisma';
 import { logAdminAction } from '@/lib/server/admin/audit';
 import { enforceAdminRateLimit } from '@/lib/server/middleware/rate-limit-by-userid';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
-import { PERIOD_DAYS } from '@/lib/subscription-plans';
+import { planDays } from '@/lib/subscription-plans';
 
-const Body = z.object({ status: z.enum(['ACTIVE', 'CANCELED', 'EXPIRED']) });
+const Body = z.object({ status: z.enum(['ACTIVE', 'CANCELED', 'EXPIRED', 'FAILED']) });
 
 export async function PATCH(
   req: NextRequest,
@@ -49,7 +49,7 @@ export async function PATCH(
           ...(status === 'ACTIVE' && target.status !== 'ACTIVE'
             ? {
                 currentPeriodStart: now,
-                currentPeriodEnd: new Date(now.getTime() + PERIOD_DAYS * 24 * 60 * 60 * 1000),
+                currentPeriodEnd: new Date(now.getTime() + planDays(target.plan) * 24 * 60 * 60 * 1000),
               }
             : {}),
           ...(status === 'CANCELED' ? { canceledAt: now } : {}),

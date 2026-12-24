@@ -356,8 +356,11 @@ model Subscription {
   id                 String    @id @default(cuid())
   userId             String
   user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
-  plan               String // FREE | PRO | BUSINESS
-  status             String    @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED
+  plan               String // MONTHLY | QUARTERLY | ANNUAL (Pass Daraji)
+  status             String    @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED | FAILED
+  provider           String    @default("moneroo")
+  amountFcfa         Int
+  externalRef        String?   @unique // identifiant du paiement chez le prestataire
   currentPeriodStart DateTime  @default(now())
   currentPeriodEnd   DateTime
   canceledAt         DateTime?

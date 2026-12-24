@@ -42,7 +42,7 @@ export default function DashboardPage() {
     {
       href: '/subscription',
       title: 'Souscription',
-      value: sub === undefined ? '…' : sub ? `${PLANS[sub.plan].name}` : 'Aucune',
+      value: sub === undefined ? '…' : sub ? `${PLANS[sub.plan]?.label ?? sub.plan}` : 'Aucune',
     },
   ];
 

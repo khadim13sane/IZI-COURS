@@ -79,7 +79,7 @@ export default function AdminSubscriptionsPage() {
                 <p className="font-medium">{fullName(s.user)}</p>
                 <p className="text-xs text-slate-500">{s.user.email}</p>
               </td>
-              <td className="px-4 py-3">{PLANS[s.plan as PlanId]?.name ?? s.plan}</td>
+              <td className="px-4 py-3">{PLANS[s.plan as PlanId]?.label ?? s.plan}</td>
               <td className="px-4 py-3">
                 <StatusBadge status={s.status} />
               </td>
