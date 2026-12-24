@@ -495,3 +495,147 @@ export async function updateAdminSubscription(id, action) {
 export async function fetchAdminEmailQueue({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/email-queue${adminQuery({ cursor, status })}`));
 }
+
+/* -------------------------------------------------------------------------- */
+/* « À la une », espace prof et statistiques admin (routes /api/daraji/*)      */
+/* -------------------------------------------------------------------------- */
+
+let cachedCloudFeatured = null;
+
+export function getCachedCloudFeatured() {
+  return cachedCloudFeatured;
+}
+
+/** Éléments « À la une » actifs ; null si izikit est injoignable. */
+export async function fetchCloudFeaturedItems() {
+  const res = await apiFetch('/api/daraji/featured');
+  if (!res.ok || !Array.isArray(res.data?.items)) return null;
+  cachedCloudFeatured = res.data.items.map((row) => ({
+    id: row.id,
+    classId: row.classId,
+    lessonId: row.lessonId,
+    tag: row.tag,
+    title: row.title,
+    description: row.description,
+    image: row.imageUrl,
+    href: `#/lecon/${encodeURIComponent(row.lessonId)}`
+  }));
+  return cachedCloudFeatured;
+}
+
+/** Ajoute un élément « À la une » (compte admin requis). */
+export async function saveCloudFeaturedItem(item = {}) {
+  if (!isCloudAdmin()) return { ok: false, error: 'Connexion administrateur requise.' };
+  const res = await apiFetch('/api/daraji/featured', {
+    method: 'POST',
+    body: {
+      classId: String(item.classId || '3eme'),
+      lessonId: String(item.lessonId || '3eme-maths-01-racine-carree'),
+      tag: String(item.tag || 'À la une').slice(0, 40),
+      title: String(item.title || 'Ressource').slice(0, 140),
+      description: String(item.description || '').slice(0, 500),
+      imageUrl: item.image || './assets/images/exam-prep.jpg',
+      displayOrder: Math.max(0, Math.min(1000, Math.round(Number(item.displayOrder || 1)) || 1))
+    }
+  });
+  if (!res.ok) return { ok: false, error: adminErrorMessage(adminResult(res)) };
+  await fetchCloudFeaturedItems();
+  return { ok: true, item: res.data?.item };
+}
+
+const TEACHER_CODE_RE = /^[A-Za-z0-9_-]{4,64}$/;
+
+/** Crée un devoir partagé par code (prof connecté ou invité). */
+export async function createCloudAssignment(assignment = {}) {
+  const res = await apiFetch('/api/daraji/assignments', {
+    method: 'POST',
+    body: {
+      code: String(assignment.code || ''),
+      teacherName: String(assignment.teacherName || '').trim(),
+      className: String(assignment.className || '').trim(),
+      classId: String(assignment.classId || ''),
+      subjectId: String(assignment.subjectId || ''),
+      lessonIds: Array.isArray(assignment.lessonIds) ? assignment.lessonIds : [],
+      questionCount: Number(assignment.questionCount || 5),
+      dueDate: String(assignment.dueDate || '')
+    }
+  });
+  if (res.status === 0) return { ok: false, offline: true };
+  if (!res.ok) return { ok: false, error: res.data?.error || 'REQUEST_FAILED' };
+  const a = res.data?.assignment || {};
+  return { ok: true, assignment: { id: a.id, code: a.code, created_at: a.createdAt } };
+}
+
+/** Devoir par code, au format snake_case de l'ancienne table ; null s'il n'existe pas. */
+export async function fetchCloudAssignmentByCode(code) {
+  if (!code || !TEACHER_CODE_RE.test(String(code))) return null;
+  const res = await apiFetch(`/api/daraji/assignments/${encodeURIComponent(code)}`);
+  const a = res.ok ? res.data?.assignment : null;
+  if (!a) return null;
+  return {
+    code: a.code,
+    teacher_name: a.teacherName,
+    class_name: a.className,
+    class_id: a.classId,
+    subject_id: a.subjectId,
+    lesson_ids: a.lessonIds || [],
+    question_count: a.questionCount,
+    due_date: a.dueDate,
+    created_at: a.createdAt
+  };
+}
+
+/** Rend la copie d'un élève (connecté ou invité) pour le devoir `payload.code`. */
+export async function submitCloudAssignment(payload = {}) {
+  const code = String(payload.code || '');
+  if (!TEACHER_CODE_RE.test(code)) return { ok: false, reason: 'assignment_not_found' };
+  const res = await apiFetch(`/api/daraji/assignments/${encodeURIComponent(code)}/submissions`, {
+    method: 'POST',
+    body: {
+      studentName: String(payload.studentName || '').trim(),
+      score: Math.max(0, Math.round(Number(payload.score || 0))),
+      total: Math.max(1, Math.round(Number(payload.total || 5))),
+      missedQuestions: Array.isArray(payload.missedQuestions) ? payload.missedQuestions.map(String) : []
+    }
+  });
+  if (res.status === 0) return { ok: false, offline: true };
+  if (res.status === 404) return { ok: false, reason: 'assignment_not_found' };
+  return res.ok ? { ok: true } : { ok: false, error: res.data?.error || 'REQUEST_FAILED' };
+}
+
+/** Copies reçues, groupées par code de devoir ({} si injoignable). */
+export async function fetchCloudSubmissionsByCodes(codes = []) {
+  const valid = [...new Set((codes || []).map(String).filter((c) => TEACHER_CODE_RE.test(c)))];
+  const byCode = {};
+  for (let i = 0; i < valid.length; i += 50) {
+    const chunk = valid.slice(i, i + 50);
+    const res = await apiFetch(`/api/daraji/submissions?codes=${encodeURIComponent(chunk.join(','))}`);
+    if (!res.ok || !res.data || typeof res.data !== 'object') continue;
+    for (const [code, subs] of Object.entries(res.data)) {
+      byCode[code] = (Array.isArray(subs) ? subs : []).map((s) => ({
+        studentName: s.studentName,
+        score: s.score,
+        total: s.total,
+        missedQuestions: s.missedQuestions || [],
+        submittedAt: s.submittedAt
+      }));
+    }
+  }
+  return byCode;
+}
+
+/** Compteurs du tableau de bord admin ; null si non admin ou injoignable. */
+export async function fetchCloudAdminStats() {
+  if (!isCloudAdmin()) return null;
+  const res = await apiFetch('/api/daraji/admin/stats');
+  if (!res.ok || !res.data) return null;
+  return {
+    connected: true,
+    userEmail: currentUser?.email || '',
+    featuredCount: res.data.featuredCount ?? 0,
+    assignmentsCount: res.data.assignmentsCount ?? 0,
+    submissionsCount: res.data.submissionsCount ?? 0,
+    usersCount: res.data.usersCount ?? 0,
+    activePassCount: res.data.activePassCount ?? 0
+  };
+}

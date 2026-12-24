@@ -42,14 +42,14 @@ import { renderTdView, bindTdView } from './views/tdView.js';
 import { renderAssistantPageView, bindAssistantPageView } from './views/assistantView.js';
 import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
-import { initSupabase, fetchCloudFeaturedItems } from './lib/supabase.js';
 import {
   initCloud,
   onCloudAuthChange,
   refreshActiveSubscription,
   isCloudPassActive,
   syncLocalToCloud,
-  scheduleCloudSync
+  scheduleCloudSync,
+  fetchCloudFeaturedItems
 } from './lib/cloud.js';
 import { showToast } from './components/toast.js';
 
@@ -492,16 +492,13 @@ function bootApp() {
       return null;
     })
     .catch(() => null);
-  // « À la une » : encore Supabase jusqu'à la tâche 8.
-  initSupabase()
-    .then(async (client) => {
-      if (!client) return null;
-      const cloudFeatured = await fetchCloudFeaturedItems().catch(() => null);
+  // « À la une » : servi par izikit ; on redessine l'accueil quand les cartes arrivent.
+  fetchCloudFeaturedItems()
+    .then((cloudFeatured) => {
       const currentHash = window.location.hash || '#/';
       if (cloudFeatured && cloudFeatured.length && (currentHash === '#/' || currentHash === '' || currentHash.startsWith('#/compte'))) {
         renderApp();
       }
-      return client;
     })
     .catch(() => null);
 }

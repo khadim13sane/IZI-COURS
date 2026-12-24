@@ -1,7 +1,6 @@
 import { renderBreadcrumb } from '../components/breadcrumb.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
-import { fetchCloudAdminStats, saveCloudFeaturedItem } from '../lib/supabase.js';
 import {
   isCloudAdmin,
   getCurrentUser,
@@ -11,7 +10,9 @@ import {
   fetchAdminSubscriptions,
   updateAdminSubscription,
   fetchAdminEmailQueue,
-  adminErrorMessage
+  adminErrorMessage,
+  fetchCloudAdminStats,
+  saveCloudFeaturedItem
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
@@ -135,9 +136,9 @@ export function renderAdminView(store) {
 
         <div class="card card-lavender" id="admin-cloud-stats-bar" style="margin-bottom:1rem;padding:0.85rem 1rem;">
           <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;gap:0.65rem;">
-            <span class="badge badge-violet">Supabase Full-Stack · Live</span>
+            <span class="badge badge-violet">Base en ligne</span>
             <span class="muted" id="admin-cloud-stats-text" style="font-size:0.86rem;">
-              Chargement des statistiques Supabase...
+              Chargement des statistiques...
             </span>
           </div>
         </div>
@@ -632,7 +633,7 @@ export function bindAdminView(container, store, rerender) {
           cloudStatsEl.textContent = 'Mode hors ligne (synchronisation automatique dès retour réseau).';
           return;
         }
-        cloudStatsEl.textContent = `Base connectée · ${stats.featuredCount} carte(s) À la une · ${stats.assignmentsCount} devoir(s) prof · ${stats.submissionsCount} copie(s) élève${stats.userEmail ? ` · Compte : ${stats.userEmail}` : ''}`;
+        cloudStatsEl.textContent = `${stats.usersCount} compte(s) · ${stats.activePassCount} Pass actif(s) · ${stats.featuredCount} carte(s) À la une · ${stats.assignmentsCount} devoir(s) prof · ${stats.submissionsCount} copie(s) élève`;
       })
       .catch(() => {
         cloudStatsEl.textContent = 'Mode hors ligne.';
@@ -774,9 +775,13 @@ export function bindAdminView(container, store, rerender) {
       lessonId
     };
     store.upsertFeatured(payload);
-    saveCloudFeaturedItem(payload).catch(() => null);
-    showToast('Ajouté à « À la une » (local + Supabase) !');
+    showToast('Ajouté à « À la une ».');
     rerender();
+    saveCloudFeaturedItem(payload)
+      .then((res) => {
+        if (!res?.ok) showToast(`« À la une » enregistré sur cet appareil seulement : ${res?.error || 'serveur injoignable'}`);
+      })
+      .catch(() => null);
   });
 
   container.querySelectorAll('.delete-feat-btn').forEach((btn) => {

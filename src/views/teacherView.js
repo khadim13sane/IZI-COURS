@@ -8,7 +8,7 @@ import {
   createCloudAssignment,
   submitCloudAssignment,
   fetchCloudSubmissionsByCodes
-} from '../lib/supabase.js';
+} from '../lib/cloud.js';
 
 function encodeQuery(params) {
   return Object.entries(params)
@@ -465,7 +465,7 @@ export function bindTeacherView(container, store, params = {}, rerender = () => 
       showToast('Lien prêt à être copié.');
     }
   });
-  // Charger en arrière-plan les copies élèves synchronisées depuis Supabase
+  // Charger en arrière-plan les copies élèves synchronisées en ligne
   const existingAssignments = store.getTeacherAssignments();
   const assignmentCodes = existingAssignments.map((a) => a.id).filter(Boolean);
   if (assignmentCodes.length > 0 && !container.dataset.cloudSubsLoaded) {
