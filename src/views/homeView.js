@@ -5,8 +5,13 @@ import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInsta
 import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAccessToken } from '../lib/supabase.js';
-import { getCurrentUser, isCloudPassActive, getCachedCloudFeatured } from '../lib/cloud.js';
+import {
+  getCurrentUser,
+  isCloudPassActive,
+  getCachedCloudFeatured,
+  startPassCheckout,
+  passCheckoutMessage
+} from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
 function cleanFeaturedTag(tag) {
@@ -553,7 +558,6 @@ export function bindHomeEvents(container) {
 
   container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
-      const providerLabel = btn.dataset.provider || 'Moneroo';
       if (!getCurrentUser()) {
         openAuthModal({
           requiredForPass: true,
@@ -563,47 +567,19 @@ export function bindHomeEvents(container) {
         });
         return;
       }
-      const providerKey = providerLabel.toLowerCase().includes('orange')
-        ? 'orange_money'
-        : providerLabel.toLowerCase().includes('wave')
-        ? 'wave'
-        : 'moneroo';
-      const planKey = selectedPlan;
-
       if (payFeedback) {
         payFeedback.hidden = false;
         payFeedback.textContent = `Préparation de ton paiement sécurisé (${selectedPrice})...`;
       }
-
-      if (typeof fetch === 'function' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
-        try {
-          const token = await getAccessToken();
-          const headers = { 'Content-Type': 'application/json' };
-          if (token) headers.Authorization = `Bearer ${token}`;
-          const res = await fetch('/api/payment-checkout', {
-            method: 'POST',
-            headers,
-            body: JSON.stringify({ provider: providerKey, plan: planKey })
-          });
-          if (res.ok) {
-            const data = await res.json();
-            if (data.mode === 'live' && data.checkoutUrl) {
-              window.location.href = data.checkoutUrl;
-              return;
-            }
-            if (payFeedback && data.message) {
-              payFeedback.textContent = data.message;
-              return;
-            }
-          }
-        } catch {
-          // Repli propre en mode statique local / hors ligne
-        }
+      btn.disabled = true;
+      // Page de paiement Moneroo : Wave, Orange Money ou carte, au choix de l'élève.
+      const result = await startPassCheckout(selectedPlan);
+      if (result.ok && result.checkoutUrl) {
+        window.location.href = result.checkoutUrl;
+        return;
       }
-
-      if (payFeedback) {
-        payFeedback.innerHTML = `<strong>Pass Daradji (${escapeHtml(selectedPrice)})</strong> : en mode aperçu, aucune transaction réelle n’est débitée. À l’activation du paiement, tu choisiras Wave, Orange Money ou carte sur une page sécurisée (sans renouvellement automatique).`;
-      }
+      btn.disabled = false;
+      if (payFeedback) payFeedback.textContent = passCheckoutMessage(result.error);
     });
   });
 

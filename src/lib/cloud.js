@@ -639,3 +639,45 @@ export async function fetchCloudAdminStats() {
     activePassCount: res.data.activePassCount ?? 0
   };
 }
+
+/* -------------------------------------------------------------------------- */
+/* Paiement du Pass Daraji (Moneroo, via /api/daraji/payments/checkout)        */
+/* -------------------------------------------------------------------------- */
+
+const PASS_PLANS = new Set(['MONTHLY', 'QUARTERLY', 'ANNUAL']);
+
+const CHECKOUT_ERROR_MESSAGES = {
+  NOT_SIGNED_IN: 'Connecte-toi pour activer le Pass Daradji.',
+  OFFLINE: 'Pas de connexion internet. Reconnecte-toi puis réessaie.',
+  PAYMENTS_DISABLED: 'Le paiement en ligne n’est pas encore activé. Réessaie bientôt.',
+  SUBSCRIPTION_EXISTS: 'Tu as déjà un Pass Daradji actif.',
+  PAYMENT_INIT_FAILED: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.',
+  INVALID_PLAN: 'Formule inconnue.'
+};
+
+/** Message en français pour un échec de startPassCheckout. */
+export function passCheckoutMessage(error) {
+  return CHECKOUT_ERROR_MESSAGES[error] || 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.';
+}
+
+/**
+ * Démarre le paiement du Pass. `plan` : MONTHLY | QUARTERLY | ANNUAL (les clés
+ * monthly / quarterly / annual des vues sont acceptées). Ne lève jamais.
+ * @returns {Promise<{ ok: boolean, checkoutUrl?: string, error?: string }>}
+ */
+export async function startPassCheckout(plan) {
+  const planId = String(plan || '').toUpperCase();
+  if (!PASS_PLANS.has(planId)) return { ok: false, error: 'INVALID_PLAN' };
+  if (!currentUser) return { ok: false, error: 'NOT_SIGNED_IN' };
+  const returnUrl = typeof window !== 'undefined' && window.location ? `${window.location.origin}/` : undefined;
+  const res = await apiFetch('/api/daraji/payments/checkout', {
+    method: 'POST',
+    body: returnUrl ? { plan: planId, returnUrl } : { plan: planId }
+  });
+  if (res.ok && typeof res.data?.checkoutUrl === 'string' && /^https:\/\//.test(res.data.checkoutUrl)) {
+    return { ok: true, checkoutUrl: res.data.checkoutUrl };
+  }
+  if (res.status === 0) return { ok: false, error: 'OFFLINE' };
+  if (res.status === 401) return { ok: false, error: 'NOT_SIGNED_IN' };
+  return { ok: false, error: res.data?.error || 'PAYMENT_INIT_FAILED' };
+}
