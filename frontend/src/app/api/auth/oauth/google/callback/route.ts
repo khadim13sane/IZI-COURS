@@ -20,6 +20,7 @@
 export const runtime = 'nodejs';
 
 import 'server-only';
+import { clientAppHome } from '@/lib/client-app';
 import { NextResponse, type NextRequest } from 'next/server';
 import { OAuth2RequestError } from 'arctic';
 import { cookies } from 'next/headers';
@@ -232,7 +233,9 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     // absolute URL, so without APP_URL we fall back to the request origin.
     const baseUrl = appUrl || req.nextUrl.origin;
     const validated = nextCookie ? isAllowedNext(nextCookie, baseUrl, allowedOrigins()) : null;
-    const target = validated ?? new URL('/', baseUrl).toString();
+    // Without a next cookie a sign-in lands on Daraji (CLIENT_APP_URL) when set:
+    // students stay on Daraji, admins reach izikit from its own /login page.
+    const target = validated ?? clientAppHome(process.env.CLIENT_APP_URL) ?? new URL('/', baseUrl).toString();
 
     await clearEphemeralCookies();
     store.set(OAUTH_DONE_COOKIE, target, {

@@ -7,6 +7,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { api } from '@/lib/api';
 import { fullName } from '@/lib/format';
 import { cn } from '@/lib/utils';
+import { studentRedirectTarget } from '@/lib/client-app';
 import { Loading } from '@/components/ui';
 
 const USER_NAV = [
@@ -27,7 +28,13 @@ const ADMIN_NAV = [
   { href: '/admin/emails', label: 'File d’emails' },
 ];
 
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({
+  children,
+  clientAppUrl = '',
+}: {
+  children: ReactNode;
+  clientAppUrl?: string;
+}) {
   const { user, loading, logout } = useAuth();
   const pathname = usePathname();
   const router = useRouter();
@@ -40,6 +47,12 @@ export function AppShell({ children }: { children: ReactNode }) {
     }
   }, [loading, user, pathname, router]);
 
+  // izikit complements Daraji: a student who lands here goes back to Daraji.
+  const studentTarget = user ? studentRedirectTarget(user.role, clientAppUrl) : null;
+  useEffect(() => {
+    if (studentTarget) window.location.replace(studentTarget);
+  }, [studentTarget]);
+
   useEffect(() => {
     if (!user) return;
     api<{ count: number }>('/api/notifications/count')
@@ -49,7 +62,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   useEffect(() => setOpen(false), [pathname]);
 
-  if (loading || !user) return <Loading />;
+  if (loading || !user || studentTarget) return <Loading />;
 
   const isAdmin = user.role === 'ADMIN' || user.role === 'SUPERADMIN';
 

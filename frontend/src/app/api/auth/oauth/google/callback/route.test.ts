@@ -325,6 +325,26 @@ describe('GET /api/auth/oauth/google/callback', () => {
     expect(loc.startsWith('https://app.example.test')).toBe(true);
   });
 
+  it('success branch with no app-oauth-next cookie and CLIENT_APP_URL: 302 to Daraji', async () => {
+    process.env.CLIENT_APP_URL = 'http://localhost:8090';
+    try {
+      await seedCookie('app-oauth-state', STATE);
+      await seedCookie('app-oauth-pkce', PKCE);
+      prismaMock.oAuthAccount.findUnique.mockResolvedValue({ userId: 'u1' } as never);
+      prismaMock.user.findUnique.mockResolvedValueOnce({
+        id: 'u1',
+        email: 'a@b.com',
+        tokenVersion: 0,
+      } as never);
+
+      const res = await GET(makeReq({ code: 'c', state: STATE }));
+      expect(res.status).toBe(302);
+      expect(res.headers.get('location')).toBe('http://localhost:8090/');
+    } finally {
+      delete process.env.CLIENT_APP_URL;
+    }
+  });
+
   it('success branch with valid app-oauth-next cookie: 302 to that path; revalidates same-origin', async () => {
     await seedCookie('app-oauth-state', STATE);
     await seedCookie('app-oauth-pkce', PKCE);
