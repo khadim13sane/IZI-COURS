@@ -1,6 +1,6 @@
 /**
- * Compte Daraji via le serveur izikit (remplace progressivement src/lib/supabase.js).
- * Garde les mêmes noms de fonctions que supabase.js pour que les vues changent à peine.
+ * Compte Daraji via le serveur izikit (a remplacé l'ancien client Supabase,
+ * dont il garde les noms de fonctions).
  * Ne lève jamais d'exception : hors ligne ou serveur injoignable, l'app reste en mode invité.
  */
 

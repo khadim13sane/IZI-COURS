@@ -1,4 +1,5 @@
-const CACHE_NAME = 'daraji-cache-v227';
+const CACHE_NAME = 'daraji-cache-v228';
+const IZIKIT_PAGES = new Set(['/login', '/signup', '/verify-email', '/forgot-password', '/reset-password']);
 const ASSETS = [
   './',
   './index.html',
@@ -243,7 +244,6 @@ const ASSETS = [
   './src/data/lessons-tle-pc-part2.js',
   './src/utils/dom.js',
   './src/utils/offline.js',
-  './src/lib/supabase.js',
   './src/lib/apiClient.js',
   './src/lib/cloud.js',
   './src/components/header.js',
@@ -296,6 +296,9 @@ self.addEventListener('fetch', (event) => {
   try {
     const reqUrl = new URL(event.request.url);
     if (reqUrl.pathname.startsWith('/api/')) return;
+    // Pages et fichiers d'izikit servis sur le domaine de Daraji (réécritures
+    // de vercel.json) : jamais en cache, leurs liens portent des jetons.
+    if (reqUrl.pathname.startsWith('/_next/') || IZIKIT_PAGES.has(reqUrl.pathname)) return;
   } catch {
     // ignore URL parse error
   }

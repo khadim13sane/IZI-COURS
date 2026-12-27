@@ -4,6 +4,15 @@
   "installCommand": "true",
   "buildCommand": "true",
   "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://izikit-daraji.vercel.app/api/:path*" },
+    { "source": "/_next/:path*", "destination": "https://izikit-daraji.vercel.app/_next/:path*" },
+    { "source": "/login", "destination": "https://izikit-daraji.vercel.app/login" },
+    { "source": "/signup", "destination": "https://izikit-daraji.vercel.app/signup" },
+    { "source": "/verify-email", "destination": "https://izikit-daraji.vercel.app/verify-email" },
+    { "source": "/forgot-password", "destination": "https://izikit-daraji.vercel.app/forgot-password" },
+    { "source": "/reset-password", "destination": "https://izikit-daraji.vercel.app/reset-password" }
+  ],
   "headers": [
     {
       "source": "/api/(.*)",
