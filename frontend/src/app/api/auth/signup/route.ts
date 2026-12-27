@@ -104,13 +104,34 @@ export async function POST(req: NextRequest): Promise<Response> {
     if (rateFail) return rateFail;
 
     // 4. Existing-email branch — return identical 201 with timing parity (D-22).
+    // L'adresse appartient déjà à un compte : la réponse ne change pas (pas
+    // d'énumération), mais son propriétaire reçoit un email. Compte vérifié :
+    // « tu as déjà un compte ». Compte pas encore vérifié : un nouveau code.
     const existing = await prisma.user.findUnique({
       where: { email },
-      select: { id: true },
+      select: { id: true, email: true, emailVerifiedAt: true },
     });
     if (existing) {
       await dummyBcryptCompare(password);
+      if (existing.emailVerifiedAt) {
+        await prisma.$transaction(async (tx) => {
+          await enqueueOutbox(tx, { kind: 'email.account_exists', payload: { to: existing.email } });
+        });
+      } else {
+        const code = generateVerificationCode();
+        const expiresAt = new Date(Date.now() + VERIFICATION_TTL_MS);
+        await prisma.$transaction(async (tx) => {
+          await tx.verificationCode.create({
+            data: { userId: existing.id, code, type: 'EMAIL_VERIFY', expiresAt },
+          });
+          await enqueueOutbox(tx, {
+            kind: 'email.verification_code',
+            payload: { to: existing.email, code, expiresAt: expiresAt.toISOString() },
+          });
+        });
+      }
       log.info('signup duplicate (enumeration-resist)');
+      scheduleEmailDelivery();
       const res = NextResponse.json({ ok: true }, { status: 201 });
       res.headers.set('x-request-id', ctx.requestId);
       return res;

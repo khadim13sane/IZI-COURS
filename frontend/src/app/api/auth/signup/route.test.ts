@@ -77,20 +77,50 @@ describe('POST /api/auth/signup', () => {
     expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
   });
 
-  it('returns identical 201 + dummy-bcrypts on existing email (enumeration-resist)', async () => {
-    prismaMock.user.findUnique.mockResolvedValue({ id: 'u-existing' } as never);
+  it('returns identical 201 + dummy-bcrypts on existing verified email, and tells its owner by email', async () => {
+    prismaMock.user.findUnique.mockResolvedValue({
+      id: 'u-existing',
+      email: 'existing@example.com',
+      emailVerifiedAt: new Date('2026-12-01T00:00:00Z'),
+    } as never);
 
     const res = await POST(
       makeReq({ email: 'existing@example.com', password: 'a-strong-passphrase' }),
     );
     expect(res.status).toBe(201);
-    const body = await res.json();
-    expect(body).toEqual({ ok: true });
+    expect(await res.json()).toEqual({ ok: true });
 
     expect(dummyBcryptCompare).toHaveBeenCalledTimes(1);
     expect(prismaMock.user.create).not.toHaveBeenCalled();
     expect(prismaMock.verificationCode.create).not.toHaveBeenCalled();
-    expect(enqueueOutbox).not.toHaveBeenCalled();
+    expect(enqueueOutbox).toHaveBeenCalledTimes(1);
+    expect(vi.mocked(enqueueOutbox).mock.calls[0]?.[1]).toEqual({
+      kind: 'email.account_exists',
+      payload: { to: 'existing@example.com' },
+    });
+    expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
+  });
+
+  it('re-issues a verification code when the existing account is not verified yet', async () => {
+    prismaMock.user.findUnique.mockResolvedValue({
+      id: 'u-pending',
+      email: 'pending@example.com',
+      emailVerifiedAt: null,
+    } as never);
+    prismaMock.verificationCode.create.mockResolvedValue({} as never);
+
+    const res = await POST(makeReq({ email: 'pending@example.com', password: 'a-strong-passphrase' }));
+    expect(res.status).toBe(201);
+    expect(await res.json()).toEqual({ ok: true });
+
+    expect(prismaMock.user.create).not.toHaveBeenCalled();
+    const codeArg = prismaMock.verificationCode.create.mock.calls[0]?.[0];
+    expect(codeArg?.data).toMatchObject({ userId: 'u-pending', type: 'EMAIL_VERIFY' });
+    expect(vi.mocked(enqueueOutbox).mock.calls[0]?.[1]).toMatchObject({
+      kind: 'email.verification_code',
+      payload: { to: 'pending@example.com' },
+    });
+    expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
   });
 
   it('rejects banned passwords with PASSWORD_BANNED before user lookup', async () => {

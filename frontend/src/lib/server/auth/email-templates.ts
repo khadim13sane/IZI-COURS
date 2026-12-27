@@ -81,6 +81,10 @@ function ttlWording(expiresAtIso: string | undefined): string {
 
 // Daraji (DaradjiSN) est le projet ; izikit lui sert de serveur : les emails
 // parlent à l'élève en français, au nom de DaradjiSN.
+export interface AccountExistsEmailArgs {
+  email: string;
+}
+
 const BRAND = 'DaradjiSN';
 
 function codeEmail(code: string, intro: string, ttl: string): { html: string; text: string } {
@@ -107,5 +111,24 @@ export function resetPasswordEmail(args: ResetPasswordEmailArgs): EmailTemplate 
       `Ton code pour choisir un nouveau mot de passe ${BRAND} est`,
       ttlWording(args.expiresAt),
     ),
+  };
+}
+
+/**
+ * Envoyé quand quelqu'un s'inscrit avec une adresse déjà vérifiée. La réponse
+ * HTTP reste identique (pas d'énumération) : seul le propriétaire de l'adresse
+ * apprend qu'il a déjà un compte.
+ */
+export function accountExistsEmail(_args: AccountExistsEmailArgs): EmailTemplate {
+  const lines = [
+    `Quelqu’un (sans doute toi) vient d’essayer de créer un compte ${BRAND} avec cette adresse email, mais tu as déjà un compte.`,
+    `Pour y accéder, ouvre ${BRAND}, puis choisis « Se connecter ».`,
+    `Si tu ne te souviens plus de ton mot de passe, choisis « Mot de passe oublié ? » : tu recevras un code pour en choisir un nouveau.`,
+    `Si tu n’es pas à l’origine de cette demande, ne tiens pas compte de cet email : ton compte n’a pas été modifié.`,
+  ];
+  return {
+    subject: `Tu as déjà un compte ${BRAND}`,
+    html: `<p>Bonjour,</p>${lines.map((l) => `<p>${htmlEscape(l)}</p>`).join('')}<p>L’équipe ${BRAND}</p>`,
+    text: `Bonjour,\n\n${lines.join('\n\n')}\n\nL’équipe ${BRAND}`,
   };
 }

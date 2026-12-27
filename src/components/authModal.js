@@ -115,7 +115,8 @@ function renderVerifyStep() {
           <h2 id="auth-modal-title" style="margin:0;font-size:1.3rem;">Code reçu par email</h2>
           <p class="muted" style="margin:0;font-size:0.9rem;line-height:1.5;">
             Nous avons envoyé un code de ${VERIFY_CODE_LENGTH} caractères à <strong>${escapeHtml(pendingEmail)}</strong>.
-            Pense à regarder dans les spams.
+            Pense à regarder dans les spams. Si cette adresse a déjà un compte, tu reçois plutôt un email
+            qui te le rappelle : reviens alors en arrière et choisis « Se connecter ».
           </p>
         </div>
         <form id="auth-verify-form" class="stack-sm">

@@ -166,6 +166,14 @@ async function dispatchEvent(deps: OutboxDispatcherDeps, event: OutboxEvent): Pr
       await deps.emailQueue.enqueue({ to, subject: tpl.subject, html: tpl.html });
       return;
     }
+    case 'email.account_exists': {
+      if (!deps.emailQueue) throw new Error('email queue not configured');
+      const { accountExistsEmail } = await import('../auth/email-templates');
+      const { to } = event.payload;
+      const tpl = accountExistsEmail({ email: to });
+      await deps.emailQueue.enqueue({ to, subject: tpl.subject, html: tpl.html });
+      return;
+    }
     default: {
       // Exhaustive check — TS will yell if we add a new variant and forget it.
       const _exhaustive: never = event;

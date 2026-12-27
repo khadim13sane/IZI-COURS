@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { verificationEmail, resetPasswordEmail } from './email-templates';
+import { verificationEmail, resetPasswordEmail, accountExistsEmail } from './email-templates';
 
 describe('verificationEmail', () => {
   it('returns { subject, html, text } all non-empty', () => {
@@ -95,5 +95,16 @@ describe('resetPasswordEmail', () => {
     const expiresAt = new Date(Date.now() + 15 * 60_000).toISOString();
     const t = resetPasswordEmail({ code: 'WXYZ9876', email: 'a@b.com', expiresAt });
     expect(t.text).toMatch(/dans 1[45] minutes/);
+  });
+});
+
+describe('accountExistsEmail', () => {
+  it('tells the owner an account already exists and how to get back in', () => {
+    const t = accountExistsEmail({ email: 'a@b.com' });
+    expect(t.subject).toBe('Tu as déjà un compte DaradjiSN');
+    for (const body of [t.html, t.text]) {
+      expect(body).toContain('Se connecter');
+      expect(body).toContain('Mot de passe oublié');
+    }
   });
 });

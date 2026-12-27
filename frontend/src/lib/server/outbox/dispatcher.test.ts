@@ -142,4 +142,21 @@ describe('drainOutbox (TEST-02)', () => {
     expect(stats).toEqual({ processed: 0, succeeded: 0, failed: 0, dead: 0 });
     expect(prismaMock.outboxEvent.updateMany).not.toHaveBeenCalled();
   });
+
+  it('renders email.account_exists into the email queue (French, DaradjiSN)', async () => {
+    const row = makeRow({ kind: 'email.account_exists', payload: { to: 'eleve@example.com' } });
+    prismaMock.outboxEvent.findMany.mockResolvedValue([{ id: 'oe_1' }] as never);
+    prismaMock.outboxEvent.updateMany.mockResolvedValue({ count: 1 } as never);
+    prismaMock.outboxEvent.findUnique.mockResolvedValue(row as never);
+    prismaMock.outboxEvent.update.mockResolvedValue({} as never);
+    const enqueued: Array<{ to: string; subject: string }> = [];
+    const emailQueue = { enqueue: async (job: { to: string; subject: string }) => void enqueued.push(job) };
+
+    const stats = await drainOutbox({ prisma: prismaMock, emailQueue: emailQueue as never });
+
+    expect(stats.succeeded).toBe(1);
+    expect(enqueued).toEqual([
+      expect.objectContaining({ to: 'eleve@example.com', subject: 'Tu as déjà un compte DaradjiSN' }),
+    ]);
+  });
 });
