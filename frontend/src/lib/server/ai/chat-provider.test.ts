@@ -43,7 +43,7 @@ describe('askModel', () => {
 
     const [url, init] = fetchMock.mock.calls[0]!;
     expect(String(url)).toBe(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
     );
     expect(String(url)).not.toContain('gk');
     expect(init.headers['x-goog-api-key']).toBe('gk');

@@ -35,7 +35,7 @@ function nonEmpty(text: unknown): string {
 export async function askModel(messages: ChatMessage[], system: string): Promise<string> {
   const geminiKey = process.env.GEMINI_API_KEY;
   if (geminiKey) {
-    const model = process.env.GEMINI_MODEL || 'gemini-2.0-flash';
+    const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
     const data = (await postJson(
       `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
       { 'x-goog-api-key': geminiKey },

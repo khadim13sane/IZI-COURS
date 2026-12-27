@@ -126,7 +126,7 @@ describe('.env.example Daraji AI keys', () => {
 
   it('declares GEMINI_* and OPENAI_* with empty keys and default models', () => {
     expect(src).toMatch(/^GEMINI_API_KEY=""$/m);
-    expect(src).toMatch(/^GEMINI_MODEL="gemini-2\.0-flash"$/m);
+    expect(src).toMatch(/^GEMINI_MODEL="gemini-3\.5-flash-lite"$/m);
     expect(src).toMatch(/^OPENAI_API_KEY=""$/m);
     expect(src).toMatch(/^OPENAI_MODEL="gpt-4o-mini"$/m);
   });
