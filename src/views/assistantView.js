@@ -6,7 +6,7 @@ import {
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
-import { getAccessToken } from '../lib/supabase.js';
+import { apiFetch } from '../lib/apiClient.js';
 import { isCloudPassActive } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { hasActivePass } from '../lib/passAccess.js';
@@ -54,6 +54,22 @@ function getRemainingCredits() {
   } catch {
     return MAX_FREE_CREDITS;
   }
+}
+
+/**
+ * Conversation envoyée à izikit : 20 derniers messages au plus, 4000 caractères
+ * chacun, en commençant par un message de l'élève (format attendu par le modèle).
+ */
+function toChatHistory(messages) {
+  const list = (messages || [])
+    .map(({ role, text }) => ({
+      role: role === 'user' ? 'user' : 'assistant',
+      content: String(text || '').trim().slice(0, 4000)
+    }))
+    .filter((m) => m.content)
+    .slice(-20);
+  while (list.length && list[0].role !== 'user') list.shift();
+  return list;
 }
 
 function consumeCredit() {
@@ -379,20 +395,16 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
     let reply = '';
     if (typeof fetch === 'function' && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
       try {
-        const token = await getAccessToken();
-        const headers = { 'Content-Type': 'application/json' };
-        if (token) headers.Authorization = `Bearer ${token}`;
-        const res = await fetch('/api/ai-chat', {
+        const res = await apiFetch('/api/daraji/ai-chat', {
           method: 'POST',
-          headers,
-          body: JSON.stringify({
-            message: userText,
+          body: {
+            messages: toChatHistory(thread.messages),
             coachMode,
-            contextLabel: ctx.badgeLabel
-          })
+            lessonContext: String(ctx.badgeLabel || '').slice(0, 140) || undefined
+          }
         });
         if (res.ok) {
-          const data = await res.json();
+          const data = res.data;
           if (data?.reply) reply = String(data.reply);
           if (typeof data?.remaining === 'number') {
             try {
@@ -402,8 +414,9 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
             }
           }
         } else if (res.status === 429) {
-          const errData = await res.json().catch(() => ({}));
-          showToast(errData.error || 'Quota journalier atteint.');
+          showToast(
+            res.data?.message || 'Quota du jour atteint. Le Pass Daraji débloque l’assistant sans limite.'
+          );
           return;
         }
       } catch {
