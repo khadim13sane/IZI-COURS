@@ -250,10 +250,7 @@ export function bindOnboardingModal(root, store, rerender) {
 
   modal.querySelector('#onboarding-login-link')?.addEventListener('click', () => {
     closeAndPersist(false);
-    openAuthModal({
-      title: 'Content de te revoir sur DaradjiSN !',
-      subtitle: 'Connecte-toi avec Google ou ton email pour retrouver ta classe, tes XP et ta progression.'
-    });
+    openAuthModal({ mode: 'login' });
   });
 
   modal.querySelector('#onboarding-skip-btn')?.addEventListener('click', () => closeAndPersist(false));

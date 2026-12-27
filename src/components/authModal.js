@@ -20,12 +20,12 @@ const VERIFY_CODE_LENGTH = 8;
 
 let authModalOpen = false;
 let authModalOptions = {
-  title: 'Sauvegarde ta progression sur DaradjiSN',
-  subtitle: 'Connecte-toi en 1 clic pour retrouver tes cours, tes XP, tes scores de quiz et tes TD sur tous tes téléphones.',
+  context: '',
   requiredForPass: false,
   onSuccess: null
 };
 let authStep = 'form';
+let authMode = 'login';
 let pendingEmail = '';
 let activeStoreRef = null;
 let activeRerenderRef = null;
@@ -54,13 +54,12 @@ export function dismissSoftQuizPrompt48h() {
 export function openAuthModal(options = {}) {
   authModalOpen = true;
   authModalOptions = {
-    title: options.title || 'Sauvegarde ta progression sur DaradjiSN',
-    subtitle:
-      options.subtitle ||
-      'Connecte-toi en 1 clic pour retrouver tes cours, tes XP, tes scores de quiz et tes TD sur tous tes téléphones.',
+    // Raison de l'ouverture (ex. score de quiz à sauvegarder), affichée sous le titre.
+    context: typeof options.title === 'string' ? options.title : '',
     requiredForPass: Boolean(options.requiredForPass),
     onSuccess: typeof options.onSuccess === 'function' ? options.onSuccess : null
   };
+  authMode = options.mode === 'signup' ? 'signup' : 'login';
   pendingEmail = typeof options.verifyEmail === 'string' ? options.verifyEmail.trim() : '';
   authStep = pendingEmail ? 'verify' : 'form';
   renderIntoRoot();
@@ -83,6 +82,7 @@ function renderIntoRoot() {
 export function closeAuthModal() {
   authModalOpen = false;
   authStep = 'form';
+  authMode = 'login';
   pendingEmail = '';
   if (typeof document !== 'undefined') {
     const existing = document.getElementById('daraji-auth-modal-root');
@@ -212,56 +212,16 @@ function renderForgotCodeStep() {
   );
 }
 
-function renderAuthModalInner(store) {
-  if (!authModalOpen) return '';
-  if (authStep === 'verify') return renderVerifyStep();
-  if (authStep === 'forgot-email') return renderForgotEmailStep();
-  if (authStep === 'forgot-code') return renderForgotCodeStep();
+function renderSignupExtraFields(store) {
   const { profile, classes } = store.getState();
   const safeFirstName = profile?.firstName && profile.firstName !== 'Awa' ? profile.firstName : '';
   const activeClassId = profile?.classId || '3eme';
-
   return `
-    <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
-      <div class="auth-modal-card stack-md">
-        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
-          <span class="badge badge-violet">${authModalOptions.requiredForPass ? 'Pass Daradji · Compte requis' : 'Compte Daradji gratuit'}</span>
-          <button type="button" id="auth-modal-close" class="btn btn-outline btn-sm" aria-label="Fermer la fenêtre de connexion">
-            ${renderIcon('close', { size: 15 })}
-          </button>
-        </div>
-
-        <div class="stack-sm">
-          <h2 id="auth-modal-title" style="margin:0;font-size:1.3rem;">${escapeHtml(authModalOptions.title)}</h2>
-          <p class="muted" style="margin:0;font-size:0.9rem;line-height:1.5;">
-            ${escapeHtml(authModalOptions.subtitle)}
-          </p>
-        </div>
-
-        <button type="button" id="auth-google-btn" class="btn auth-google-btn">
-          ${renderGoogleLogoSvg()}
-          <span>Continuer avec Google</span>
-        </button>
-
-        <p class="muted" style="margin:0;font-size:0.78rem;text-align:center;">
-          Collecte minimale (respect des mineurs) : uniquement ton prénom et ta classe/série. Tes progrès invités sont transférés automatiquement.
-        </p>
-
-        <details class="auth-email-details" id="auth-email-details">
-          <summary class="auth-email-summary">Ou continuer par Email et mot de passe</summary>
-          <form id="auth-email-form" class="stack-sm" style="margin-top:0.85rem;">
             <div class="grid grid-2" style="gap:0.55rem;">
               <div class="form-field">
                 <label for="auth-first-name">Prénom</label>
-                <input
-                  id="auth-first-name"
-                  name="firstName"
-                  type="text"
-                  class="input"
-                  value="${escapeHtml(safeFirstName)}"
-                  placeholder="Ex. Moussa, Fatou..."
-                  autocomplete="given-name"
-                />
+                <input id="auth-first-name" name="firstName" type="text" class="input"
+                  value="${escapeHtml(safeFirstName)}" placeholder="Ex. Moussa, Fatou..." autocomplete="given-name" />
               </div>
               <div class="form-field">
                 <label for="auth-class-select">Classe / Série</label>
@@ -274,28 +234,74 @@ function renderAuthModalInner(store) {
                     .join('')}
                 </select>
               </div>
-            </div>
+            </div>`;
+}
 
-            <div class="form-field">
-              <label for="auth-email-input">Adresse email</label>
-              <input id="auth-email-input" name="email" type="email" class="input" required placeholder="eleve@exemple.sn" autocomplete="email" />
-            </div>
+function renderAuthModalInner(store) {
+  if (!authModalOpen) return '';
+  if (authStep === 'verify') return renderVerifyStep();
+  if (authStep === 'forgot-email') return renderForgotEmailStep();
+  if (authStep === 'forgot-code') return renderForgotCodeStep();
+  const isSignup = authMode === 'signup';
+  const title = isSignup ? 'Créer un compte' : 'Connexion';
+  const subtitle = isSignup
+    ? 'Gratuit. Tes cours, tes XP et tes quiz te suivent sur tous tes téléphones.'
+    : 'Content de te revoir.';
 
-            <div class="form-field">
-              <label for="auth-password-input">Mot de passe (${PASSWORD_MIN_LENGTH} caractères minimum pour un nouveau compte)</label>
-              <input id="auth-password-input" name="password" type="password" class="input" required placeholder="••••••••••" autocomplete="current-password" />
-            </div>
+  return `
+    <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="auth-modal-card stack-md">
+        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
+          <div class="stack-sm">
+            ${authModalOptions.requiredForPass ? '<span class="badge badge-violet">Pass Daradji · Compte requis</span>' : ''}
+            <h2 id="auth-modal-title" class="auth-title">${title}</h2>
+            <p class="muted auth-subtitle">${subtitle}</p>
+          </div>
+          <button type="button" id="auth-modal-close" class="btn btn-outline btn-sm" aria-label="Fermer la fenêtre de connexion">
+            ${renderIcon('close', { size: 15 })}
+          </button>
+        </div>
 
-            <p style="margin:0;font-size:0.8rem;">
-              <a href="#" id="auth-forgot-link">Mot de passe oublié ?</a>
-            </p>
+        ${authModalOptions.context ? `<p class="auth-context">${escapeHtml(authModalOptions.context)}</p>` : ''}
 
-            <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;margin-top:0.25rem;">
-              <button type="submit" id="auth-email-login-btn" data-auth-mode="login" class="btn btn-primary btn-sm">Se connecter</button>
-              <button type="button" id="auth-email-signup-btn" class="btn btn-soft btn-sm">Créer un compte</button>
-            </div>
-          </form>
-        </details>
+        <button type="button" id="auth-google-btn" class="btn auth-google-btn">
+          ${renderGoogleLogoSvg()}
+          <span>Continuer avec Google</span>
+        </button>
+
+        <div class="auth-divider" role="separator"><span>OU</span></div>
+
+        <form id="auth-email-form" class="stack-sm" data-auth-mode="${isSignup ? 'signup' : 'login'}">
+          ${isSignup ? renderSignupExtraFields(store) : ''}
+          <div class="form-field">
+            <label for="auth-email-input">Email</label>
+            <input id="auth-email-input" name="email" type="email" class="input" required
+              placeholder="eleve@exemple.sn" autocomplete="email" value="${escapeHtml(pendingEmail)}" />
+          </div>
+          <div class="form-field">
+            <label for="auth-password-input">Mot de passe${isSignup ? ` (${PASSWORD_MIN_LENGTH} caractères minimum)` : ''}</label>
+            <input id="auth-password-input" name="password" type="password" class="input" required
+              ${isSignup ? `minlength="${PASSWORD_MIN_LENGTH}"` : ''} placeholder="••••••••••"
+              autocomplete="${isSignup ? 'new-password' : 'current-password'}" />
+          </div>
+          <button type="submit" id="auth-email-submit-btn" class="btn btn-primary auth-submit-btn">
+            ${isSignup ? 'Créer mon compte' : 'Se connecter'}
+          </button>
+        </form>
+
+        ${
+          isSignup
+            ? `<p class="muted auth-note">Collecte minimale (respect des mineurs) : uniquement ton prénom et ta classe. Tes progrès invités sont transférés automatiquement.</p>`
+            : `<div class="auth-links"><a href="#" id="auth-forgot-link" class="auth-link">Mot de passe oublié ?</a></div>`
+        }
+
+        <div class="auth-links auth-switch">
+          ${
+            isSignup
+              ? `Déjà un compte ? <a href="#" id="auth-switch-mode" class="auth-link" data-target-mode="login">Se connecter</a>`
+              : `Pas encore de compte ? <a href="#" id="auth-switch-mode" class="auth-link" data-target-mode="signup">Créer un compte</a>`
+          }
+        </div>
 
         ${
           !authModalOptions.requiredForPass
@@ -333,8 +339,7 @@ function bindAuthModalEvents(scope, store, rerender) {
     if (!res.ok) {
       if (btn) btn.disabled = false;
       showToast(res.error || 'Connexion Google indisponible. Essaie par email ci-dessous.');
-      const details = scope.querySelector('#auth-email-details');
-      if (details) details.open = true;
+      scope.querySelector('#auth-email-input')?.focus();
     } else {
       showToast('Redirection vers Google...');
     }
@@ -356,7 +361,7 @@ function bindAuthModalEvents(scope, store, rerender) {
       return;
     }
 
-    // Sauvegarde locale minimale (Prénom + Classe) avant la fusion Supabase
+    // Sauvegarde locale minimale (Prénom + Classe) avant la fusion avec le compte
     if (firstName || classId) {
       const cls = store.getClassById(classId);
       store.updateProfile({
@@ -390,13 +395,22 @@ function bindAuthModalEvents(scope, store, rerender) {
     await finishSignedIn(store, rerender, 'Connecté ! Ta progression est synchronisée.');
   };
 
-  scope.querySelector('#auth-email-form')?.addEventListener('submit', (e) => {
+  scope.querySelector('#auth-email-form')?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    handleEmailAuth('login');
+    const btn = scope.querySelector('#auth-email-submit-btn');
+    if (btn) btn.disabled = true;
+    try {
+      await handleEmailAuth(authMode === 'signup' ? 'signup' : 'login');
+    } finally {
+      if (btn && btn.isConnected) btn.disabled = false;
+    }
   });
 
-  scope.querySelector('#auth-email-signup-btn')?.addEventListener('click', () => {
-    handleEmailAuth('signup');
+  scope.querySelector('#auth-switch-mode')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    pendingEmail = (scope.querySelector('#auth-email-input')?.value || '').trim();
+    authMode = e.currentTarget.dataset.targetMode === 'signup' ? 'signup' : 'login';
+    renderIntoRoot();
   });
 
   scope.querySelector('#auth-verify-form')?.addEventListener('submit', async (e) => {

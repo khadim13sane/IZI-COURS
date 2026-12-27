@@ -3803,7 +3803,7 @@ body.has-admin-bar .ld-header {
 }
 
 /* =========================================================
-   Soft Auth Modal (Supabase Google OAuth + Email replié)
+   Fenêtre de connexion (Google + email, comptes izikit)
    ========================================================= */
 .auth-modal-backdrop {
   position: fixed;
@@ -3852,22 +3852,77 @@ body.has-admin-bar .ld-header {
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.1);
 }
 
-.auth-email-details {
-  border-top: 1px solid var(--border, #e2e8f0);
-  padding-top: 0.75rem;
+.auth-title {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 800;
 }
 
-.auth-email-summary {
-  cursor: pointer;
+.auth-subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.auth-context {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-md, 10px);
+  background: rgba(99, 102, 241, 0.08);
   font-size: 0.86rem;
   font-weight: 600;
-  color: var(--violet-700, #4f46e5);
-  text-align: center;
-  list-style: none;
 }
 
-.auth-email-summary::-webkit-details-marker {
-  display: none;
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border, #e2e8f0);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  margin-top: 0.35rem;
+}
+
+.auth-links {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.auth-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.auth-switch {
+  color: var(--ink-600, #475569);
+}
+
+.auth-switch .auth-link {
+  color: var(--violet-700, #4f46e5);
+}
+
+.auth-note {
+  margin: 0;
+  font-size: 0.78rem;
+  text-align: center;
 }
 
 .soft-auth-quiz-card {
@@ -3884,8 +3939,16 @@ body.has-admin-bar .ld-header {
   border-color: rgba(255, 255, 255, 0.14);
 }
 
-:root[data-theme="dark"] .auth-email-summary {
+:root[data-theme="dark"] .auth-switch {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .auth-switch .auth-link {
   color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .auth-context {
+  background: rgba(139, 92, 246, 0.16);
 }
 
 :root[data-theme="dark"] .soft-auth-quiz-card {
