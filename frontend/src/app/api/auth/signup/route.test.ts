@@ -18,8 +18,10 @@ vi.mock('@/lib/server/auth/dummy-bcrypt', () => ({
 vi.mock('@/lib/server/auth/hibp', () => ({
   isPwned: vi.fn().mockResolvedValue(false),
 }));
+vi.mock('@/lib/server/email-delivery', () => ({ scheduleEmailDelivery: vi.fn() }));
 
 import { POST } from './route';
+import { scheduleEmailDelivery } from '@/lib/server/email-delivery';
 import { dummyBcryptCompare } from '@/lib/server/auth/dummy-bcrypt';
 import { isPwned } from '@/lib/server/auth/hibp';
 import { enqueueOutbox } from '@/lib/server/outbox';
@@ -71,6 +73,8 @@ describe('POST /api/auth/signup', () => {
     const outboxArg = (enqueueOutbox as unknown as ReturnType<typeof vi.fn>).mock.calls[0]?.[1];
     expect(outboxArg?.kind).toBe('email.verification_code');
     expect(outboxArg?.payload?.to).toBe('new@example.com');
+    // Code envoyé tout de suite, sans attendre la tâche automatique quotidienne.
+    expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
   });
 
   it('returns identical 201 + dummy-bcrypts on existing email (enumeration-resist)', async () => {

@@ -90,3 +90,6 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     );
   });
 }
+
+// Vercel Cron appelle en GET (Authorization: Bearer CRON_SECRET).
+export const GET = POST;

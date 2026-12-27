@@ -63,6 +63,19 @@ describe('vercel.json schema (CRON-07, D-20)', () => {
     }
   });
 
+  // Offre Vercel gratuite (Hobby) : une exécution par jour au plus, sinon le
+  // déploiement échoue. L'envoi des emails ne dépend pas des crons
+  // (lib/server/email-delivery.ts) ; ils ne servent qu'aux réessais et purges.
+  it('runs every cron at most once a day (Vercel Hobby plan)', () => {
+    if (!existsSync(VERCEL_JSON)) return;
+    const cfg = JSON.parse(readFileSync(VERCEL_JSON, 'utf8')) as VercelConfig;
+    for (const c of cfg.crons ?? []) {
+      const [minute, hour] = c.schedule.split(/\s+/);
+      expect(minute, c.path).toMatch(/^\d{1,2}$/);
+      expect(hour, c.path).toMatch(/^\d{1,2}$/);
+    }
+  });
+
   it('declares schedules for the 6 canonical crons (Phase 5 + post-audit)', () => {
     if (!existsSync(VERCEL_JSON)) return;
     const cfg = JSON.parse(readFileSync(VERCEL_JSON, 'utf8')) as VercelConfig;

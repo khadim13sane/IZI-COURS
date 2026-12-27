@@ -12,8 +12,10 @@ vi.mock('@/lib/server/outbox', () => ({
 vi.mock('@/lib/server/auth/dummy-bcrypt', () => ({
   dummyBcryptCompare: vi.fn().mockResolvedValue(undefined),
 }));
+vi.mock('@/lib/server/email-delivery', () => ({ scheduleEmailDelivery: vi.fn() }));
 
 import { POST } from './route';
+import { scheduleEmailDelivery } from '@/lib/server/email-delivery';
 import { dummyBcryptCompare } from '@/lib/server/auth/dummy-bcrypt';
 import { enqueueOutbox } from '@/lib/server/outbox';
 
@@ -62,6 +64,7 @@ describe('POST /api/auth/forgot-password', () => {
     const outboxArg = (enqueueOutbox as unknown as ReturnType<typeof vi.fn>).mock.calls[0]?.[1];
     expect(outboxArg?.kind).toBe('email.password_reset');
     expect(outboxArg?.payload?.to).toBe('a@b.com');
+    expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
   });
 
   it('returns identical 200 + dummy-bcrypts when the user does NOT exist (D-23)', async () => {
@@ -75,6 +78,7 @@ describe('POST /api/auth/forgot-password', () => {
     expect(dummyBcryptCompare).toHaveBeenCalledTimes(1);
     expect(prismaMock.verificationCode.create).not.toHaveBeenCalled();
     expect(enqueueOutbox).not.toHaveBeenCalled();
+    expect(scheduleEmailDelivery).not.toHaveBeenCalled();
   });
 
   it('returns 429 TOO_MANY_FORGOT_ATTEMPTS after exceeding 3/h', async () => {
