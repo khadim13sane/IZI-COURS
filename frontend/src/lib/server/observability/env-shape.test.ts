@@ -119,3 +119,15 @@ describe('.env.example Daraji Moneriz keys', () => {
     expect(src).toMatch(/^MONERIZ_WEBHOOK_SECRET=""$/m);
   });
 });
+
+// Daraji — assistant IA (Gemini en priorité, sinon OpenAI ; sans clé, la route répond 503).
+describe('.env.example Daraji AI keys', () => {
+  const src = readFileSync(ENV_EXAMPLE, 'utf8');
+
+  it('declares GEMINI_* and OPENAI_* with empty keys and default models', () => {
+    expect(src).toMatch(/^GEMINI_API_KEY=""$/m);
+    expect(src).toMatch(/^GEMINI_MODEL="gemini-2\.0-flash"$/m);
+    expect(src).toMatch(/^OPENAI_API_KEY=""$/m);
+    expect(src).toMatch(/^OPENAI_MODEL="gpt-4o-mini"$/m);
+  });
+});

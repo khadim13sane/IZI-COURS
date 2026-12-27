@@ -65,6 +65,11 @@ const envSchema = z.object({
   MONEROO_WEBHOOK_SECRET: z.string().optional(),
   MONERIZ_SECRET_KEY: z.string().optional(),
   MONERIZ_WEBHOOK_SECRET: z.string().optional(),
+  // ── Assistant IA Daraji — facultatif : sans clé, /api/daraji/ai-chat répond 503.
+  GEMINI_API_KEY: z.string().optional(),
+  GEMINI_MODEL: z.string().optional(),
+  OPENAI_API_KEY: z.string().optional(),
+  OPENAI_MODEL: z.string().optional(),
 
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
 });
