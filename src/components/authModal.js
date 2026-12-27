@@ -215,16 +215,25 @@ function renderForgotCodeStep() {
 
 function renderSignupExtraFields(store) {
   const { profile, classes } = store.getState();
-  const safeFirstName = profile?.firstName && profile.firstName !== 'Awa' ? profile.firstName : '';
+  // Le profil de démonstration (Awa Ndiaye) ne doit pas pré-remplir l'inscription.
+  const isDemoProfile = profile?.firstName === 'Awa';
+  const safeFirstName = profile?.firstName && !isDemoProfile ? profile.firstName : '';
+  const safeLastName = profile?.lastName && !isDemoProfile ? profile.lastName : '';
   const activeClassId = profile?.classId || '3eme';
   return `
             <div class="grid grid-2" style="gap:0.55rem;">
               <div class="form-field">
                 <label for="auth-first-name">Prénom</label>
-                <input id="auth-first-name" name="firstName" type="text" class="input"
+                <input id="auth-first-name" name="firstName" type="text" class="input" maxlength="80"
                   value="${escapeHtml(safeFirstName)}" placeholder="Ex. Moussa, Fatou..." autocomplete="given-name" />
               </div>
               <div class="form-field">
+                <label for="auth-last-name">Nom</label>
+                <input id="auth-last-name" name="lastName" type="text" class="input" maxlength="80"
+                  value="${escapeHtml(safeLastName)}" placeholder="Ex. Diop, Ndiaye..." autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="form-field">
                 <label for="auth-class-select">Classe / Série</label>
                 <select id="auth-class-select" name="classId" class="select">
                   ${(classes || [])
@@ -234,7 +243,6 @@ function renderSignupExtraFields(store) {
                     )
                     .join('')}
                 </select>
-              </div>
             </div>`;
 }
 
@@ -252,8 +260,8 @@ function renderAuthModalInner(store) {
   return `
     <div class="auth-modal-backdrop" id="auth-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
       <div class="auth-modal-card stack-md">
-        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
-          <div class="stack-sm">
+        <div class="auth-header">
+          <div class="stack-sm" style="min-width:0;">
             ${authModalOptions.requiredForPass ? '<span class="badge badge-violet">Pass Daradji · Compte requis</span>' : ''}
             <h2 id="auth-modal-title" class="auth-title">${title}</h2>
             <p class="muted auth-subtitle">${subtitle}</p>
@@ -351,6 +359,7 @@ function bindAuthModalEvents(scope, store, rerender) {
     const email = (form?.querySelector('#auth-email-input')?.value || '').trim();
     const password = form?.querySelector('#auth-password-input')?.value || '';
     const firstName = (form?.querySelector('#auth-first-name')?.value || '').trim();
+    const lastName = (form?.querySelector('#auth-last-name')?.value || '').trim();
     const classId = form?.querySelector('#auth-class-select')?.value || '';
 
     if (!email || !password) {
@@ -363,17 +372,18 @@ function bindAuthModalEvents(scope, store, rerender) {
     }
 
     // Sauvegarde locale minimale (Prénom + Classe) avant la fusion avec le compte
-    if (firstName || classId) {
+    if (firstName || lastName || classId) {
       const cls = store.getClassById(classId);
       store.updateProfile({
         ...(firstName ? { firstName } : {}),
+        ...(lastName ? { lastName } : {}),
         ...(classId ? { classId, seriesLabel: cls?.name || classId } : {})
       });
     }
 
     const res =
       mode === 'signup'
-        ? await signUpWithEmail(email, password, firstName)
+        ? await signUpWithEmail(email, password, firstName, lastName)
         : await signInWithEmail(email, password);
 
     if (!res.ok) {

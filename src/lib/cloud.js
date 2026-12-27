@@ -154,9 +154,10 @@ export async function signInWithGoogle() {
   return { ok: true, url };
 }
 
-export async function signUpWithEmail(email, password, firstName = '') {
+export async function signUpWithEmail(email, password, firstName = '', lastName = '') {
   const body = { email, password };
   if (firstName) body.firstName = firstName;
+  if (lastName) body.lastName = lastName;
   const res = await apiFetch('/api/auth/signup', { method: 'POST', body });
   if (!res.ok) return failure(res, 'Inscription impossible pour le moment.');
   return { ok: true, needsVerification: true };
