@@ -413,9 +413,12 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
               // ignore
             }
           }
-        } else if (res.status === 429) {
+        } else if (res.status === 401 || res.status === 403) {
+          // Session expirée ou Pass terminé : l'assistant est réservé au Pass Daraji.
           showToast(
-            res.data?.message || 'Quota du jour atteint. Le Pass Daraji débloque l’assistant sans limite.'
+            res.status === 401
+              ? 'Connecte-toi pour utiliser l’assistant du Pass Daraji.'
+              : 'L’assistant Daraji est réservé au Pass Daraji. Active ton Pass pour continuer.'
           );
           return;
         }

@@ -17,7 +17,7 @@
 - **Pas de transfert** des données Supabase : on repart à zéro. Les progrès locaux (localStorage) de chaque élève remontent vers Neon à sa première connexion, via la synchro existante.
 - Paiement : **Moneroo** (porté depuis `api/payment-checkout.js` et `api/payment-webhook.js`). Bictorys reste dans izikit mais n'est pas utilisé par Daraji. Wave / Orange Money directs ne sont pas portés.
 - Formules du Pass = celles de Daraji, elles remplacent FREE / PRO / BUSINESS d'izikit : `MONTHLY` 2000 FCFA / 30 j, `QUARTERLY` 5000 FCFA / 90 j, `ANNUAL` 15000 FCFA / 365 j.
-- Quotas assistant IA inchangés : 20 messages / jour pour un compte sans Pass, 5 / jour pour un invité (par IP), illimité avec un Pass actif.
+- **Assistant IA réservé au Pass Daraji** (décision du propriétaire, 2026-12-27, remplace les quotas gratuits 20 / 5 par jour) : Pass actif → illimité ; administrateurs (ADMIN / SUPERADMIN) acceptés comme dans la vue Daraji ; invité → 401, compte sans Pass → 403 `PASS_REQUIRED`.
 - Seul le webhook active un Pass, jamais le retour navigateur (règle existante de Daraji).
 - **L'administration se fait aussi dans Daraji** (décision du propriétaire, 2026-12-24, remplace « le back-office reste sur izikit ») : la vue `#/admin` de Daraji s'ouvre selon le rôle du compte (ADMIN / SUPERADMIN, vérifié par le serveur) et non plus avec un code PIN ; elle reçoit les écrans d'izikit qui lui manquent. Réalisé en phase 2 bis, après la phase 2.
 
