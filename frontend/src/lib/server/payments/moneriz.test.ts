@@ -4,6 +4,7 @@ import { createHmac } from 'node:crypto';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   createMonerizCheckoutSession,
+  fetchMonerizCheckoutSession,
   monerizMode,
   parseMonerizEvent,
   verifyMonerizSignature,
@@ -168,5 +169,58 @@ describe('createMonerizCheckoutSession', () => {
       httpStatus: 403,
       code: 'KYB_REQUIRED',
     });
+  });
+});
+
+describe('fetchMonerizCheckoutSession', () => {
+  const fetchMock = vi.fn();
+  beforeEach(() => {
+    fetchMock.mockReset();
+    vi.stubGlobal('fetch', fetchMock);
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
+  const paid = {
+    id: 'cs_1',
+    object: 'checkout_session',
+    mode: 'test',
+    status: 'complete',
+    amount: 2000,
+    currency: 'XOF',
+    reference: 'sub_1',
+    metadata: { orderId: 'sub_1', plan: 'MONTHLY' },
+    customer: { email: 'eleve@example.sn' },
+    paymentId: 'pay_1',
+    paymentStatus: 'paid',
+  };
+
+  it('reads the session with the bearer key and returns its payment state', async () => {
+    fetchMock.mockResolvedValue(new Response(JSON.stringify(paid), { status: 200 }));
+    const state = await fetchMonerizCheckoutSession('cs_1', 'izp_test_sk_abc');
+    const [url, init] = fetchMock.mock.calls[0]!;
+    expect(url).toBe('https://api.moneriz.com/v1/checkout-sessions/cs_1');
+    expect((init as RequestInit).headers).toMatchObject({ Authorization: 'Bearer izp_test_sk_abc' });
+    expect(state).toEqual({
+      id: 'cs_1',
+      status: 'complete',
+      mode: 'test',
+      amount: 2000,
+      currency: 'XOF',
+      reference: 'sub_1',
+      orderId: 'sub_1',
+      paymentId: 'pay_1',
+      paymentStatus: 'paid',
+    });
+  });
+
+  it('returns null for a 404, another session, a network error or unreadable JSON', async () => {
+    fetchMock.mockResolvedValueOnce(new Response(JSON.stringify({ error: { code: 'NOT_FOUND' } }), { status: 404 }));
+    expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
+    fetchMock.mockResolvedValueOnce(new Response(JSON.stringify({ ...paid, id: 'cs_other' }), { status: 200 }));
+    expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
+    fetchMock.mockRejectedValueOnce(new Error('timeout'));
+    expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
+    fetchMock.mockResolvedValueOnce(new Response('<html>', { status: 200 }));
+    expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
   });
 });

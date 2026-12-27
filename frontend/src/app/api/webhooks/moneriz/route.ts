@@ -17,12 +17,10 @@ import {
   type MonerizEvent,
   type MonerizMode,
 } from '@/lib/server/payments/moneriz';
-import { createNotification } from '@/lib/server/notifications';
-import { PLANS, isPlanId, planDays } from '@/lib/subscription-plans';
+import { activateMonerizPass, notifyPassActivated } from '@/lib/server/daraji/pass-activation';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
-const DAY_MS = 24 * 60 * 60 * 1000;
 const MAX_BODY = 1024 * 1024;
 
 type Tx = Prisma.TransactionClient;
@@ -89,19 +87,8 @@ async function applyEvent(tx: Tx, event: MonerizEvent, mode: MonerizMode): Promi
 
   if (payment.status !== 'paid') return { kind: 'ignored', reason: `status_${String(payment.status)}` };
 
-  const start = new Date();
-  const end = new Date(start.getTime() + planDays(sub.plan) * DAY_MS);
-  const r = await tx.subscription.updateMany({
-    where: { id: sub.id, status: { not: 'ACTIVE' } },
-    data: {
-      status: 'ACTIVE',
-      currentPeriodStart: start,
-      currentPeriodEnd: end,
-      externalRef: payment.id,
-      checkoutSessionId: sub.checkoutSessionId ?? sessionId,
-    },
-  });
-  if (r.count !== 1) return { kind: 'ignored', reason: 'already_active' };
+  const end = await activateMonerizPass(tx, sub, payment.id, sessionId);
+  if (!end) return { kind: 'ignored', reason: 'already_active' };
   return { kind: 'activated', subscriptionId: sub.id, userId: sub.userId, plan: sub.plan, amountFcfa: sub.amountFcfa, end };
 }
 
@@ -150,20 +137,11 @@ export async function POST(req: NextRequest): Promise<Response> {
     }
 
     if (outcome.kind === 'activated') {
-      const label = isPlanId(outcome.plan) ? PLANS[outcome.plan].label : 'Pass Daraji';
-      try {
-        await createNotification(prisma, {
-          userId: outcome.userId,
-          type: 'PAYMENT_RECEIVED',
-          title: 'Pass Daraji activé',
-          body: `Ton ${label} est actif jusqu’au ${outcome.end.toLocaleDateString('fr-FR')}.`,
-          data: { subscriptionId: outcome.subscriptionId, plan: outcome.plan, amountFcfa: outcome.amountFcfa },
-          dedupeKey: `pass-activated:${outcome.subscriptionId}`,
-        });
-      } catch (err) {
-        // Le Pass est déjà actif : la notification manquée ne justifie pas un nouvel envoi.
-        log.warn('moneriz activation notification failed', { subscriptionId: outcome.subscriptionId, err: (err as Error).message });
-      }
+      await notifyPassActivated(
+        prisma,
+        { id: outcome.subscriptionId, userId: outcome.userId, plan: outcome.plan, amountFcfa: outcome.amountFcfa },
+        outcome.end,
+      );
     }
     return new Response(null, { status: 204 });
   });

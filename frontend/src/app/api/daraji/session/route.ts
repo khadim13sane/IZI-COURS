@@ -7,9 +7,13 @@ import 'server-only';
 import { NextResponse, type NextRequest } from 'next/server';
 import { optionalAuth } from '@/lib/server/middleware';
 import { prisma } from '@/lib/server/prisma';
+import { monerizMode } from '@/lib/server/payments/moneriz';
+import { reconcileMonerizAttempt } from '@/lib/server/daraji/moneriz-reconcile';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
 const NO_STORE = { 'Cache-Control': 'no-store' };
+/** Au-delà, une tentative en attente n'est plus rapprochée à chaque visite. */
+const RECONCILE_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 function features() {
   return {
@@ -36,11 +40,33 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const { name, ...user } = row;
     if (!user.firstName && name) user.firstName = name.trim().split(/\s+/)[0] || null;
 
-    const sub = await prisma.subscription.findFirst({
+    const activeQuery = {
       where: { userId: user.id, status: 'ACTIVE', currentPeriodEnd: { gt: new Date() } },
-      orderBy: { currentPeriodEnd: 'desc' },
+      orderBy: { currentPeriodEnd: 'desc' as const },
       select: { plan: true, status: true, currentPeriodEnd: true },
-    });
+    };
+    let sub = await prisma.subscription.findFirst(activeQuery);
+
+    // Paiement Moneriz encore en attente (retour de la page de paiement, webhook
+    // perdu) : izikit demande lui-même à Moneriz si la session est payée.
+    const monerizKey = process.env.MONERIZ_SECRET_KEY ?? '';
+    const mode = monerizMode(monerizKey);
+    if (!sub && mode) {
+      const pending = await prisma.subscription.findFirst({
+        where: {
+          userId: user.id,
+          provider: 'moneriz',
+          status: 'PENDING',
+          checkoutSessionId: { not: null },
+          createdAt: { gt: new Date(Date.now() - RECONCILE_WINDOW_MS) },
+        },
+        orderBy: { createdAt: 'desc' },
+        select: { id: true, userId: true, plan: true, amountFcfa: true, checkoutMode: true, checkoutSessionId: true },
+      });
+      if (pending && (await reconcileMonerizAttempt(pending, monerizKey, mode)) === 'activated') {
+        sub = await prisma.subscription.findFirst(activeQuery);
+      }
+    }
     const pass = sub
       ? { plan: sub.plan, status: sub.status, expiresAt: sub.currentPeriodEnd.toISOString() }
       : null;

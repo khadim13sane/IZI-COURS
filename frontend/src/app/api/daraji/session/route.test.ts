@@ -4,8 +4,10 @@ import { prismaMock } from '@/test-utils/prisma-mock';
 import { NextRequest } from 'next/server';
 
 vi.mock('@/lib/server/middleware', () => ({ optionalAuth: vi.fn() }));
+vi.mock('@/lib/server/daraji/moneriz-reconcile', () => ({ reconcileMonerizAttempt: vi.fn() }));
 
 import { optionalAuth } from '@/lib/server/middleware';
+import { reconcileMonerizAttempt } from '@/lib/server/daraji/moneriz-reconcile';
 import { GET } from './route';
 
 const mockAuth = vi.mocked(optionalAuth);
@@ -24,7 +26,10 @@ beforeEach(() => {
   delete process.env.OPENAI_API_KEY;
   delete process.env.MONEROO_SECRET_KEY;
 });
-afterEach(() => vi.useRealTimers());
+afterEach(() => {
+  vi.useRealTimers();
+  vi.unstubAllEnvs();
+});
 
 describe('GET /api/daraji/session', () => {
   it('returns user null and pass null for a guest', async () => {
@@ -105,5 +110,52 @@ describe('GET /api/daraji/session', () => {
     process.env.GEMINI_API_KEY = 'k';
     process.env.MONEROO_SECRET_KEY = 'k';
     expect((await (await GET(req())).json()).features).toEqual({ aiEnabled: true, paymentsEnabled: true });
+  });
+
+  describe('pending Moneriz payment (lost webhook)', () => {
+    const PENDING = {
+      id: 'sub_1',
+      userId: 'u1',
+      plan: 'MONTHLY',
+      amountFcfa: 2000,
+      checkoutMode: 'test',
+      checkoutSessionId: 'cs_1',
+    };
+    const ACTIVE = { plan: 'MONTHLY', status: 'ACTIVE', currentPeriodEnd: new Date('2027-01-27T00:00:00Z') };
+
+    beforeEach(() => {
+      vi.stubEnv('MONERIZ_SECRET_KEY', 'izp_test_sk_abc');
+      vi.mocked(reconcileMonerizAttempt).mockReset();
+      mockAuth.mockResolvedValue({ user: { sub: 'u1', email: USER.email } });
+      prismaMock.user.findUnique.mockResolvedValue(USER as never);
+    });
+
+    it('asks Moneriz about a recent pending payment and returns the Pass it activated', async () => {
+      prismaMock.subscription.findFirst
+        .mockResolvedValueOnce(null)
+        .mockResolvedValueOnce(PENDING as never)
+        .mockResolvedValueOnce(ACTIVE as never);
+      vi.mocked(reconcileMonerizAttempt).mockResolvedValue('activated');
+
+      const body = await (await GET(req())).json();
+      expect(reconcileMonerizAttempt).toHaveBeenCalledWith(PENDING, 'izp_test_sk_abc', 'test');
+      const pendingQuery = prismaMock.subscription.findFirst.mock.calls[1]![0]!;
+      expect(pendingQuery.where).toMatchObject({ userId: 'u1', provider: 'moneriz', status: 'PENDING' });
+      expect(body.pass).toEqual({ plan: 'MONTHLY', status: 'ACTIVE', expiresAt: '2027-01-27T00:00:00.000Z' });
+    });
+
+    it('keeps pass null while the payment is still open', async () => {
+      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      vi.mocked(reconcileMonerizAttempt).mockResolvedValue('open');
+      expect((await (await GET(req())).json()).pass).toBeNull();
+    });
+
+    it('does not call Moneriz when there is no pending payment or no Moneriz key', async () => {
+      prismaMock.subscription.findFirst.mockResolvedValue(null);
+      await GET(req());
+      vi.stubEnv('MONERIZ_SECRET_KEY', '');
+      await GET(req());
+      expect(reconcileMonerizAttempt).not.toHaveBeenCalled();
+    });
   });
 });

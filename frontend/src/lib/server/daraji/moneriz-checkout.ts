@@ -3,7 +3,10 @@
 //    enregistrée AVANT l'appel à Moneriz.
 // 2. Un nouveau clic dans la fenêtre de reprise retrouve la même tentative :
 //    même session si elle est connue, sinon même clé et même corps.
-// 3. Seul le webhook signé (api/webhooks/moneriz) active le Pass.
+// 3. Le webhook signé (api/webhooks/moneriz) active le Pass. Avant de reprendre
+//    ou d'abandonner une tentative dont la session est connue, izikit lit cette
+//    session chez Moneriz : payée, il active le Pass (webhook perdu) ; expirée,
+//    il ouvre une nouvelle page au lieu de renvoyer vers une page fermée.
 import 'server-only';
 import { randomUUID } from 'node:crypto';
 import { Prisma } from '@prisma/client';
@@ -14,6 +17,7 @@ import {
   type MonerizMode,
 } from '@/lib/server/payments/moneriz';
 import type { Plan } from '@/lib/subscription-plans';
+import { reconcileMonerizAttempt } from '@/lib/server/daraji/moneriz-reconcile';
 import { log } from '@/lib/server/observability/log';
 
 /** La session Moneriz expire après 30 minutes : on ne la propose plus au-delà de 25. */
@@ -26,7 +30,10 @@ export type CheckoutResult =
 
 interface Attempt {
   id: string;
+  userId: string;
   plan: string;
+  amountFcfa: number;
+  checkoutSessionId: string | null;
   checkoutMode: string | null;
   createdAt: Date;
   idempotencyKey: string | null;
@@ -36,7 +43,10 @@ interface Attempt {
 
 const ATTEMPT_SELECT = {
   id: true,
+  userId: true,
   plan: true,
+  amountFcfa: true,
+  checkoutSessionId: true,
   checkoutMode: true,
   createdAt: true,
   idempotencyKey: true,
@@ -49,6 +59,12 @@ const UNKNOWN: CheckoutResult = {
   status: 503,
   error: 'CHECKOUT_RESULT_UNKNOWN',
   message: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
+};
+const ALREADY_ACTIVE: CheckoutResult = {
+  ok: false,
+  status: 409,
+  error: 'SUBSCRIPTION_EXISTS',
+  message: 'Ton paiement est bien arrivé : ton Pass Daraji est actif.',
 };
 const DISABLED: CheckoutResult = {
   ok: false,
@@ -98,6 +114,14 @@ export async function startMonerizCheckout(input: {
   const pendingWhere = { userId, provider: 'moneriz', status: 'PENDING' };
 
   let attempt: Attempt | null = await prisma.subscription.findFirst({ where: pendingWhere, select: ATTEMPT_SELECT });
+  if (attempt?.checkoutSessionId) {
+    const state = await reconcileMonerizAttempt(attempt, secret, mode);
+    if (state === 'activated') return ALREADY_ACTIVE;
+    if (state === 'closed') {
+      await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });
+      attempt = null;
+    }
+  }
   if (attempt && !reusable(attempt, plan.id, mode, Date.now())) {
     // Tentative ancienne ou autre formule : abandonnée. Un paiement tardif l'activera quand même.
     await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });

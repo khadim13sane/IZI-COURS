@@ -9,16 +9,19 @@ vi.mock('@/lib/server/payments/moneroo', () => ({ initMonerooPayment: vi.fn() })
 vi.mock('@/lib/server/payments/moneriz', async (orig) => ({
   ...(await orig<typeof import('@/lib/server/payments/moneriz')>()),
   createMonerizCheckoutSession: vi.fn(),
+  fetchMonerizCheckoutSession: vi.fn(),
 }));
+vi.mock('@/lib/server/notifications', () => ({ createNotification: vi.fn(async () => null) }));
 
 import { requireAuth } from '@/lib/server/middleware';
 import { initMonerooPayment } from '@/lib/server/payments/moneroo';
-import { createMonerizCheckoutSession } from '@/lib/server/payments/moneriz';
+import { createMonerizCheckoutSession, fetchMonerizCheckoutSession } from '@/lib/server/payments/moneriz';
 import { POST } from './route';
 
 const mockAuth = vi.mocked(requireAuth);
 const mockMoneroo = vi.mocked(initMonerooPayment);
 const mockSession = vi.mocked(createMonerizCheckoutSession);
+const mockRead = vi.mocked(fetchMonerizCheckoutSession);
 const KEY = 'izp_test_sk_abc';
 const CHECKOUT = 'https://moneriz.com/payer/tok';
 
@@ -71,6 +74,9 @@ beforeEach(() => {
     checkoutUrl: null,
   })) as never);
   prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
+  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) => cb(prismaMock)) as never);
+  mockRead.mockReset();
+  mockRead.mockResolvedValue(null);
 });
 
 afterEach(() => vi.unstubAllEnvs());
@@ -230,5 +236,72 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
     expect((await res.json()).error).toBe('PAYMENTS_DISABLED');
     expect(mockSession).not.toHaveBeenCalled();
     expect(mockMoneroo).not.toHaveBeenCalled();
+  });
+
+  const recentWithSession = () => ({
+    id: 'sub_9',
+    userId: 'u1',
+    plan: 'MONTHLY',
+    amountFcfa: 2000,
+    checkoutMode: 'test',
+    createdAt: new Date(),
+    idempotencyKey: 'daraji-test-checkout-sub_9',
+    checkoutRequest: { reference: 'sub_9' },
+    checkoutSessionId: 'cs_9',
+    checkoutUrl: 'https://moneriz.com/payer/old',
+  });
+  const session = (over: Record<string, unknown>) => ({
+    id: 'cs_9',
+    status: 'open',
+    mode: 'test',
+    amount: 2000,
+    currency: 'XOF',
+    reference: 'sub_9',
+    orderId: 'sub_9',
+    paymentId: null,
+    paymentStatus: null,
+    ...over,
+  });
+
+  it('activates the Pass instead of sending the student back to an already paid page', async () => {
+    stubFindFirst(null, recentWithSession());
+    mockRead.mockResolvedValue(session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }));
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(409);
+    expect((await res.json()).error).toBe('SUBSCRIPTION_EXISTS');
+    expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith(
+      expect.objectContaining({ where: { id: 'sub_9', status: { not: 'ACTIVE' } } }),
+    );
+    expect(mockSession).not.toHaveBeenCalled();
+    expect(prismaMock.subscription.create).not.toHaveBeenCalled();
+  });
+
+  it('opens a new page when the saved session has expired, even inside the reuse window', async () => {
+    stubFindFirst(null, recentWithSession());
+    mockRead.mockResolvedValue(session({ status: 'expired' }));
+    const res = await post({ plan: 'MONTHLY' });
+    expect(await res.json()).toEqual({ checkoutUrl: CHECKOUT });
+    expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
+      where: { id: 'sub_9', status: 'PENDING' },
+      data: { status: 'FAILED' },
+    });
+    expect(createdData().plan).toBe('MONTHLY');
+  });
+
+  it('activates an older paid attempt instead of marking it FAILED', async () => {
+    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - 60 * 60 * 1000) });
+    mockRead.mockResolvedValue(session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }));
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(409);
+    expect(prismaMock.subscription.updateMany).not.toHaveBeenCalledWith(
+      expect.objectContaining({ data: { status: 'FAILED' } }),
+    );
+  });
+
+  it('still reuses an open session of a recent attempt', async () => {
+    stubFindFirst(null, recentWithSession());
+    mockRead.mockResolvedValue(session({}));
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: 'https://moneriz.com/payer/old' });
+    expect(prismaMock.subscription.create).not.toHaveBeenCalled();
   });
 });

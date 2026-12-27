@@ -135,3 +135,45 @@ export async function createMonerizCheckoutSession(
     return unknown();
   }
 }
+
+/** État d'une session lu chez Moneriz (GET /v1/checkout-sessions/:id), sans les coordonnées du payeur. */
+export interface MonerizSessionState {
+  id: string;
+  status: string;
+  mode: unknown;
+  amount: unknown;
+  currency: unknown;
+  reference: unknown;
+  orderId: unknown;
+  paymentId: string | null;
+  paymentStatus: string | null;
+}
+
+/** Lit l'état d'une session côté serveur, avec la clé secrète. null si illisible. Ne lève jamais. */
+export async function fetchMonerizCheckoutSession(id: string, secret: string): Promise<MonerizSessionState | null> {
+  try {
+    const res = await fetch(`${API}/v1/checkout-sessions/${encodeURIComponent(id)}`, {
+      method: 'GET',
+      headers: { Authorization: `Bearer ${secret}` },
+      cache: 'no-store',
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return null;
+    const result: unknown = await res.json();
+    if (!isObject(result) || result.id !== id || typeof result.status !== 'string') return null;
+    const metadata = isObject(result.metadata) ? result.metadata : {};
+    return {
+      id,
+      status: result.status,
+      mode: result.mode,
+      amount: result.amount,
+      currency: result.currency,
+      reference: result.reference,
+      orderId: metadata.orderId,
+      paymentId: typeof result.paymentId === 'string' ? result.paymentId : null,
+      paymentStatus: typeof result.paymentStatus === 'string' ? result.paymentStatus : null,
+    };
+  } catch {
+    return null;
+  }
+}

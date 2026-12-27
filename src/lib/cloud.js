@@ -215,7 +215,10 @@ export async function signOutCloud() {
 
 /** Relit le Pass actif (après un paiement par exemple). */
 export async function refreshActiveSubscription() {
+  const wasActive = isCloudPassActive();
   await loadSession();
+  // Pass activé ou expiré entre-temps : l'interface se redessine (onCloudAuthChange).
+  if (isCloudPassActive() !== wasActive) notify('PASS_CHANGED');
   return cachedActivePass;
 }
 

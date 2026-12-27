@@ -10,7 +10,8 @@ import {
   isCloudPassActive,
   getCachedCloudFeatured,
   startPassCheckout,
-  passCheckoutMessage
+  passCheckoutMessage,
+  refreshActiveSubscription
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
@@ -580,6 +581,8 @@ export function bindHomeEvents(container) {
       }
       btn.disabled = false;
       if (payFeedback) payFeedback.textContent = passCheckoutMessage(result.error);
+      // Paiement déjà reçu (confirmation retrouvée par izikit) : on affiche le Pass actif.
+      if (result.error === 'SUBSCRIPTION_EXISTS') refreshActiveSubscription().catch(() => null);
     });
   });
 
