@@ -298,6 +298,54 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
     );
   });
 
+  const HOUR = 60 * 60 * 1000;
+  const noNewPayment = () => {
+    expect(mockSession).not.toHaveBeenCalled();
+    expect(prismaMock.subscription.create).not.toHaveBeenCalled();
+    expect(prismaMock.subscription.updateMany).not.toHaveBeenCalledWith(
+      expect.objectContaining({ data: { status: 'FAILED' } }),
+    );
+  };
+
+  it('does not open a second payment while the previous one is still being confirmed', async () => {
+    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - HOUR) });
+    mockRead.mockResolvedValue(session({ status: 'complete', paymentStatus: 'pending' }));
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(409);
+    expect((await res.json()).error).toBe('PAYMENT_PROCESSING');
+    noNewPayment();
+  });
+
+  it('does not abandon an older attempt that Moneriz cannot read right now', async () => {
+    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - HOUR) });
+    mockRead.mockResolvedValue(null);
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(503);
+    expect((await res.json()).error).toBe('CHECKOUT_RESULT_UNKNOWN');
+    noNewPayment();
+  });
+
+  it('abandons an unreadable attempt older than a day (its session expired long ago)', async () => {
+    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - 25 * HOUR) });
+    mockRead.mockResolvedValue(null);
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: CHECKOUT });
+    expect(createdData().plan).toBe('MONTHLY');
+  });
+
+  it('reuses a still-open session past the 25-minute window instead of opening a second one', async () => {
+    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - 27 * 60 * 1000) });
+    mockRead.mockResolvedValue(session({}));
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: 'https://moneriz.com/payer/old' });
+    noNewPayment();
+  });
+
+  it('abandons a session that does not match its attempt and opens a new page', async () => {
+    stubFindFirst(null, recentWithSession());
+    mockRead.mockResolvedValue(session({ amount: 1 }));
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: CHECKOUT });
+    expect(createdData().plan).toBe('MONTHLY');
+  });
+
   it('still reuses an open session of a recent attempt', async () => {
     stubFindFirst(null, recentWithSession());
     mockRead.mockResolvedValue(session({}));

@@ -712,6 +712,7 @@ const CHECKOUT_ERROR_MESSAGES = {
   SUBSCRIPTION_EXISTS: 'Tu as déjà un Pass Daradji actif.',
   PAYMENT_INIT_FAILED: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.',
   CHECKOUT_RESULT_UNKNOWN: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
+  PAYMENT_PROCESSING: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
   INVALID_PLAN: 'Formule inconnue.'
 };
 

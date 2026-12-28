@@ -9,7 +9,16 @@ import { fetchMonerizCheckoutSession, type MonerizMode } from '@/lib/server/paym
 import { activateMonerizPass, notifyPassActivated } from '@/lib/server/daraji/pass-activation';
 import { log } from '@/lib/server/observability/log';
 
-export type ReconcileOutcome = 'activated' | 'open' | 'closed' | 'unknown';
+/**
+ * activated : payée, Pass actif. open : page encore payable. processing : session
+ * terminée mais paiement pas encore confirmé (ou statut inconnu) : ne jamais
+ * l'abandonner, un second paiement serait possible. closed : plus payable.
+ * invalid : ne correspond pas à la tentative. unknown : Moneriz illisible.
+ */
+export type ReconcileOutcome = 'activated' | 'open' | 'processing' | 'closed' | 'invalid' | 'unknown';
+
+const CLOSED_SESSION = new Set(['expired', 'canceled', 'cancelled', 'failed']);
+const FAILED_PAYMENT = new Set(['failed', 'canceled', 'cancelled', 'expired']);
 
 export interface PendingMonerizAttempt {
   id: string;
@@ -39,7 +48,7 @@ export async function reconcileMonerizAttempt(
     state.orderId !== attempt.id;
   if (mismatch) {
     log.warn('moneriz session does not match its subscription', { subscriptionId: attempt.id, sessionId: state.id });
-    return 'unknown';
+    return 'invalid';
   }
 
   if (state.status === 'complete' && state.paymentStatus === 'paid' && state.paymentId) {
@@ -51,5 +60,8 @@ export async function reconcileMonerizAttempt(
     }
     return 'activated';
   }
-  return state.status === 'open' ? 'open' : 'closed';
+  if (state.status === 'open') return 'open';
+  if (CLOSED_SESSION.has(state.status)) return 'closed';
+  if (state.status === 'complete' && state.paymentStatus && FAILED_PAYMENT.has(state.paymentStatus)) return 'closed';
+  return 'processing';
 }

@@ -80,10 +80,30 @@ describe('reconcileMonerizAttempt', () => {
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
   });
 
+  it('answers processing for a completed session whose payment is not confirmed yet', async () => {
+    for (const paymentStatus of [null, 'pending', 'processing', 'unpaid']) {
+      mockFetch.mockResolvedValue({ ...PAID, paymentId: null, paymentStatus });
+      expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('processing');
+    }
+    expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
+  });
+
+  it('answers closed for a completed session whose payment failed', async () => {
+    for (const paymentStatus of ['failed', 'canceled', 'cancelled', 'expired']) {
+      mockFetch.mockResolvedValue({ ...PAID, paymentId: null, paymentStatus });
+      expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('closed');
+    }
+  });
+
+  it('answers processing for a session status it does not know (never abandons it)', async () => {
+    mockFetch.mockResolvedValue({ ...PAID, status: 'requires_action', paymentId: null, paymentStatus: null });
+    expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('processing');
+  });
+
   it('never activates a session that does not match the attempt (amount, mode, reference)', async () => {
     for (const wrong of [{ amount: 100 }, { mode: 'live' }, { reference: 'sub_2' }, { orderId: 'sub_2' }, { currency: 'EUR' }]) {
       mockFetch.mockResolvedValue({ ...PAID, ...wrong });
-      expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('unknown');
+      expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('invalid');
     }
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
   });

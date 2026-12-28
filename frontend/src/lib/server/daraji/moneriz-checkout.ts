@@ -23,6 +23,13 @@ import { log } from '@/lib/server/observability/log';
 /** La session Moneriz expire après 30 minutes : on ne la propose plus au-delà de 25. */
 const SESSION_MINUTES = 30;
 const REUSE_WINDOW_MS = 25 * 60 * 1000;
+/**
+ * Une tentative dont l'issue n'est pas certaine (Moneriz illisible, paiement en
+ * cours de confirmation) bloque un nouveau paiement pendant 24 h : sinon l'élève
+ * pourrait payer deux fois. Au-delà, sa session a expiré depuis longtemps ; un
+ * webhook tardif activerait quand même la tentative abandonnée (FAILED).
+ */
+const UNCERTAIN_GUARD_MS = 24 * 60 * 60 * 1000;
 
 export type CheckoutResult =
   | { ok: true; checkoutUrl: string }
@@ -65,6 +72,12 @@ const ALREADY_ACTIVE: CheckoutResult = {
   status: 409,
   error: 'SUBSCRIPTION_EXISTS',
   message: 'Ton paiement est bien arrivé : ton Pass Daraji est actif.',
+};
+const PROCESSING: CheckoutResult = {
+  ok: false,
+  status: 409,
+  error: 'PAYMENT_PROCESSING',
+  message: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
 };
 const DISABLED: CheckoutResult = {
   ok: false,
@@ -116,10 +129,21 @@ export async function startMonerizCheckout(input: {
   let attempt: Attempt | null = await prisma.subscription.findFirst({ where: pendingWhere, select: ATTEMPT_SELECT });
   if (attempt?.checkoutSessionId) {
     const state = await reconcileMonerizAttempt(attempt, secret, mode);
+    const recent = Date.now() - attempt.createdAt.getTime() < UNCERTAIN_GUARD_MS;
     if (state === 'activated') return ALREADY_ACTIVE;
-    if (state === 'closed') {
+    if (state === 'processing' && recent) return PROCESSING;
+    if (state === 'unknown' && recent && !reusable(attempt, plan.id, mode, Date.now())) return UNKNOWN;
+    if (state === 'closed' || state === 'invalid') {
       await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });
       attempt = null;
+    } else if (
+      state === 'open' &&
+      attempt.checkoutUrl &&
+      attempt.plan === plan.id &&
+      attempt.checkoutMode === mode
+    ) {
+      // Page encore payable (même au-delà de 25 min) : la rouvrir plutôt qu'en créer une seconde.
+      return { ok: true, checkoutUrl: attempt.checkoutUrl };
     }
   }
   if (attempt && !reusable(attempt, plan.id, mode, Date.now())) {

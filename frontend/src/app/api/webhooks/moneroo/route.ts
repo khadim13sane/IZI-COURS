@@ -25,6 +25,22 @@ interface MonerooEvent {
 
 const ok = (body: Record<string, unknown>) => NextResponse.json(body, { status: 200 });
 
+// Moneroo ne signe pas d'horodatage : un événement signé intercepté pourrait être
+// renvoyé à volonté. Chaque décision définitive est enregistrée dans WebhookLog
+// (paiement + événement) ; un rejeu reçoit 200 sans rien relire chez Moneroo.
+async function markHandled(paymentId: string, eventName: string): Promise<void> {
+  const key = { externalId: paymentId, eventType: `moneroo:${eventName}` };
+  try {
+    await prisma.webhookLog.upsert({
+      where: { externalId_eventType: key },
+      create: { provider: 'moneroo', ...key, payload: { event: eventName, paymentId }, processedAt: new Date() },
+      update: { processedAt: new Date() },
+    });
+  } catch (err) {
+    log.warn('moneroo webhook not recorded', { paymentId, err: (err as Error).message });
+  }
+}
+
 export async function POST(req: NextRequest): Promise<NextResponse> {
   const ctx = makeRequestContext(req.headers);
   return withRequestContext(ctx, async () => {
@@ -44,6 +60,12 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     const paymentId = String(payload.data?.id ?? '');
     // payment.initiated et autres : informatifs, la ligne est déjà PENDING.
     if (!HANDLED_EVENTS.has(eventName) || !paymentId) return ok({ ignored: true });
+
+    const seen = await prisma.webhookLog.findUnique({
+      where: { externalId_eventType: { externalId: paymentId, eventType: `moneroo:${eventName}` } },
+      select: { processedAt: true },
+    });
+    if (seen?.processedAt) return ok({ ok: true, duplicate: true });
 
     const metaSubId = String(payload.data?.metadata?.subscription_id ?? '');
     let sub = await prisma.subscription.findUnique({ where: { externalRef: paymentId } });
@@ -90,6 +112,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
           dedupeKey: `pass-activated:${subId}`,
         });
       }
+      await markHandled(paymentId, eventName);
       return ok({ ok: true, activated });
     }
 
@@ -105,6 +128,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       await prisma.$transaction(async (tx) => {
         await tx.subscription.updateMany({ where: { id: subId, status: 'PENDING' }, data: { status: 'FAILED' } });
       });
+      await markHandled(paymentId, eventName);
       return ok({ ok: true, failed: true });
     }
 

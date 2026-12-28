@@ -112,6 +112,16 @@ describe('GET /api/daraji/session', () => {
     expect((await (await GET(req())).json()).features).toEqual({ aiEnabled: true, paymentsEnabled: true });
   });
 
+  it('reports paymentsEnabled when only Moneriz is configured', async () => {
+    mockAuth.mockResolvedValue(null);
+    vi.stubEnv('MONEROO_SECRET_KEY', '');
+    vi.stubEnv('MONERIZ_SECRET_KEY', 'izp_test_sk_abc');
+    expect((await (await GET(req())).json()).features.paymentsEnabled).toBe(true);
+    vi.stubEnv('MONERIZ_SECRET_KEY', 'not-a-moneriz-key');
+    expect((await (await GET(req())).json()).features.paymentsEnabled).toBe(false);
+    vi.unstubAllEnvs();
+  });
+
   describe('pending Moneriz payment (lost webhook)', () => {
     const PENDING = {
       id: 'sub_1',

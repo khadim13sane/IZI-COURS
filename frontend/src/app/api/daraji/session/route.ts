@@ -23,7 +23,7 @@ const RECONCILE_TIMEOUT_MS = 3000;
 function features() {
   return {
     aiEnabled: Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY),
-    paymentsEnabled: Boolean(process.env.MONEROO_SECRET_KEY),
+    paymentsEnabled: Boolean(monerizMode(process.env.MONERIZ_SECRET_KEY ?? '') || process.env.MONEROO_SECRET_KEY),
   };
 }
 

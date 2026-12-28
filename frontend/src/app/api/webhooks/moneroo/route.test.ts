@@ -127,5 +127,26 @@ describe('POST /api/webhooks/moneroo', () => {
     mockFetch.mockResolvedValue(null);
     expect((await call(event())).status).toBe(503);
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
+    expect(prismaMock.webhookLog.upsert).not.toHaveBeenCalled();
+  });
+
+  // Moneroo ne signe pas d'horodatage : un événement signé peut être rejoué.
+  // Une fois tranché, il est enregistré et un rejeu n'interroge plus Moneroo.
+  it('records a handled event so that a replay is answered without asking Moneroo', async () => {
+    await call(event());
+    expect(prismaMock.webhookLog.upsert).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: { externalId_eventType: { externalId: 'py_1', eventType: 'moneroo:payment.success' } },
+      }),
+    );
+  });
+
+  it('answers a replayed event already handled without asking Moneroo again', async () => {
+    prismaMock.webhookLog.findUnique.mockResolvedValue({ processedAt: new Date() } as never);
+    const res = await call(event());
+    expect(res.status).toBe(200);
+    expect((await res.json()).duplicate).toBe(true);
+    expect(mockFetch).not.toHaveBeenCalled();
+    expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
   });
 });
