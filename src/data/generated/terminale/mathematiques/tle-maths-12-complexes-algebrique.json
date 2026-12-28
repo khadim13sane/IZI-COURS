@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $i^2 = -1$, que vaut $i^3$ ?",
-      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "options": [
+        "$1$",
+        "$-1$",
+        "$i$",
+        "$-i$"
+      ],
       "correctIndex": 3,
       "explanation": "$i^3 = i^2 \\times i = (-1) \\times i = -i$."
     },
     {
       "question": "Que vaut le produit $(a + ib)(a - ib)$ pour $a, b \\in \\mathbb{R}$ ?",
-      "options": ["$a^2 - b^2$", "$a^2 + b^2$", "$a^2 + 2iab - b^2$", "$2a$"],
+      "options": [
+        "$a^2 - b^2$",
+        "$a^2 + b^2$",
+        "$a^2 + 2iab - b^2$",
+        "$2a$"
+      ],
       "correctIndex": 1,
       "explanation": "$(a + ib)(a - ib) = a^2 - (ib)^2 = a^2 - i^2 b^2 = a^2 + b^2$."
     },
     {
       "question": "Dans un repère orthonormé, quelle est la distance entre $A(1 ; 2)$ et $B(4 ; 6)$ ?",
-      "options": ["$5$", "$7$", "$\\sqrt{7}$", "$25$"],
+      "options": [
+        "$5$",
+        "$7$",
+        "$\\sqrt{7}$",
+        "$25$"
+      ],
       "correctIndex": 0,
       "explanation": "$AB = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$."
     }
@@ -148,12 +163,32 @@
             "Au Baccalauréat, on demande très fréquemment de déterminer l’ensemble des points $M(z)$ vérifiant une relation sur $|z|$ ou sur la partie réelle/imaginaire d’un quotient. Le tableau ci-dessous résume les 4 lieux incontournables :"
           ],
           "tableau": {
-            "headers": ["Relation complexe sur $z$ (avec $A(z_A), B(z_B)$)", "Interprétation géométrique", "Ensemble des points $M(z)$"],
+            "headers": [
+              "Relation complexe sur $z$ (avec $A(z_A), B(z_B)$)",
+              "Interprétation géométrique",
+              "Ensemble des points $M(z)$"
+            ],
             "rows": [
-              ["$|z - z_A| = R$ ($R > 0$)", "$AM = R$", "Cercle de centre $A$ et de rayon $R$"],
-              ["$|z - z_A| = |z - z_B|$ ($A \\neq B$)", "$AM = BM$", "Médiatrice du segment $[AB]$"],
-              ["$\\frac{z - z_A}{z - z_B} \\in \\mathbb{R}$ ($z \\neq z_B$)", "$\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ colinéaires", "Droite $(AB)$ privée de $B$"],
-              ["$\\frac{z - z_A}{z - z_B} \\in i\\mathbb{R}$ ($z \\neq z_B$)", "$\\overrightarrow{BM} \\perp \\overrightarrow{AM}$", "Cercle de diamètre $[AB]$ privé de $B$"]
+              [
+                "$|z - z_A| = R$ ($R > 0$)",
+                "$AM = R$",
+                "Cercle de centre $A$ et de rayon $R$"
+              ],
+              [
+                "$|z - z_A| = |z - z_B|$ ($A \\neq B$)",
+                "$AM = BM$",
+                "Médiatrice du segment $[AB]$"
+              ],
+              [
+                "$\\frac{z - z_A}{z - z_B} \\in \\mathbb{R}$ ($z \\neq z_B$)",
+                "$\\overrightarrow{BM}$ et $\\overrightarrow{AM}$ colinéaires",
+                "Droite $(AB)$ privée de $B$"
+              ],
+              [
+                "$\\frac{z - z_A}{z - z_B} \\in i\\mathbb{R}$ ($z \\neq z_B$)",
+                "$\\overrightarrow{BM} \\perp \\overrightarrow{AM}$",
+                "Cercle de diamètre $[AB]$ privé de $B$"
+              ]
             ]
           },
           "exemple_resolu": {
@@ -167,6 +202,9 @@
             "verification": "$(E)$ est donc la médiatrice du segment $[AB]$ (on peut aussi retrouver son équation cartésienne $x - y - 2 = 0$ en posant $z = x + iy$)."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-12-plan-argand"
       ]
     },
     {
@@ -296,73 +334,133 @@
   "quiz": [
     {
       "question": "Quelle est la partie imaginaire de $z = 5 - 3i$ ?",
-      "options": ["$-3i$", "$-3$", "$3$", "$5$"],
+      "options": [
+        "$-3i$",
+        "$-3$",
+        "$3$",
+        "$5$"
+      ],
       "correctIndex": 1,
       "explanation": "La partie imaginaire $\\operatorname{Im}(z)$ est toujours un nombre RÉEL (sans le $i$) : ici $-3$."
     },
     {
       "question": "Que vaut $i^{42}$ ?",
-      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "options": [
+        "$1$",
+        "$-1$",
+        "$i$",
+        "$-i$"
+      ],
       "correctIndex": 1,
       "explanation": "$42 = 4 \\times 10 + 2$, donc $i^{42} = i^2 = -1$."
     },
     {
       "question": "Quel est le conjugué de $z = -4 + 7i$ ?",
-      "options": ["$4 - 7i$", "$-4 - 7i$", "$4 + 7i$", "$7 - 4i$"],
+      "options": [
+        "$4 - 7i$",
+        "$-4 - 7i$",
+        "$4 + 7i$",
+        "$7 - 4i$"
+      ],
       "correctIndex": 1,
       "explanation": "On change uniquement le signe de la partie imaginaire : $\\bar{z} = -4 - 7i$."
     },
     {
       "question": "Quel est le module de $z = 3 - 4i$ ?",
-      "options": ["$7$", "$5$", "$\\sqrt{7}$", "$25$"],
+      "options": [
+        "$7$",
+        "$5$",
+        "$\\sqrt{7}$",
+        "$25$"
+      ],
       "correctIndex": 1,
       "explanation": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$."
     },
     {
       "question": "À quelle condition sur $\\bar{z}$ le complexe $z$ est-il imaginaire pur ?",
-      "options": ["$\\bar{z} = z$", "$\\bar{z} = -z$", "$\\bar{z} = 0$", "$z\\bar{z} = 1$"],
+      "options": [
+        "$\\bar{z} = z$",
+        "$\\bar{z} = -z$",
+        "$\\bar{z} = 0$",
+        "$z\\bar{z} = 1$"
+      ],
       "correctIndex": 1,
       "explanation": "$a - ib = -(a + ib) \\iff 2a = 0 \\iff a = 0 \\iff z \\in i\\mathbb{R}$."
     },
     {
       "question": "Que vaut $\\frac{1}{i}$ ?",
-      "options": ["$i$", "$-i$", "$-1$", "$1$"],
+      "options": [
+        "$i$",
+        "$-i$",
+        "$-1$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{1}{i} = \\frac{-i}{i(-i)} = \\frac{-i}{1} = -i$."
     },
     {
       "question": "Quel est le module de $Z = \\frac{(1 + i)^3}{3 + 4i}$ ?",
-      "options": ["$\\frac{2\\sqrt{2}}{5}$", "$\\frac{2}{5}$", "$\\frac{8}{25}$", "$\\frac{\\sqrt{2}}{5}$"],
+      "options": [
+        "$\\frac{2\\sqrt{2}}{5}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{8}{25}$",
+        "$\\frac{\\sqrt{2}}{5}$"
+      ],
       "correctIndex": 0,
       "explanation": "$|Z| = \\frac{|1 + i|^3}{|3 + 4i|} = \\frac{(\\sqrt{2})^3}{5} = \\frac{2\\sqrt{2}}{5}$."
     },
     {
       "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - 3 + 2i| = 4$ ?",
-      "options": ["La médiatrice", "Le cercle de centre $A(3 - 2i)$ et de rayon $4$", "Le cercle de centre $A(-3 + 2i)$ et de rayon $4$", "Une droite"],
+      "options": [
+        "La médiatrice",
+        "Le cercle de centre $A(3 - 2i)$ et de rayon $4$",
+        "Le cercle de centre $A(-3 + 2i)$ et de rayon $4$",
+        "Une droite"
+      ],
       "correctIndex": 1,
       "explanation": "$|z - (3 - 2i)| = 4 \\iff AM = 4$ : cercle de centre $A(3 ; -2)$ et de rayon $4$."
     },
     {
       "question": "Quel est l’ensemble des points $M(z)$ tels que $|z - i| = |z + 2|$ ?",
-      "options": ["Un cercle", "La médiatrice de $[AB]$ avec $A(i)$ et $B(-2)$", "La droite $(AB)$", "Un seul point"],
+      "options": [
+        "Un cercle",
+        "La médiatrice de $[AB]$ avec $A(i)$ et $B(-2)$",
+        "La droite $(AB)$",
+        "Un seul point"
+      ],
       "correctIndex": 1,
       "explanation": "$|z - i| = |z - (-2)| \\iff AM = BM$ : c’est la médiatrice du segment $[AB]$."
     },
     {
       "question": "Quelles sont les solutions dans $\\mathbb{C}$ de $z^2 + 2z + 5 = 0$ ?",
-      "options": ["$-1 \\pm 2i$", "$1 \\pm 2i$", "$-2 \\pm 4i$", "Aucune solution"],
+      "options": [
+        "$-1 \\pm 2i$",
+        "$1 \\pm 2i$",
+        "$-2 \\pm 4i$",
+        "Aucune solution"
+      ],
       "correctIndex": 0,
       "explanation": "$\\Delta = 4 - 20 = -16 = (4i)^2$, donc $z = \\frac{-2 \\pm 4i}{2} = -1 \\pm 2i$."
     },
     {
       "question": "Si $z_1$ est racine d’un polynôme à coefficients RÉELS, alors son conjugué $\\overline{z_1}$ est :",
-      "options": ["Toujours nul", "Également racine du polynôme", "L’opposé de la racine", "Jamais racine"],
+      "options": [
+        "Toujours nul",
+        "Également racine du polynôme",
+        "L’opposé de la racine",
+        "Jamais racine"
+      ],
       "correctIndex": 1,
       "explanation": "Comme les coefficients sont réels, $P(\\bar{z}) = \\overline{P(z)} = \\bar{0} = 0$."
     },
     {
       "question": "Que vaut $(1 + i)^2$ ?",
-      "options": ["$2$", "$2i$", "$0$", "$1 - i$"],
+      "options": [
+        "$2$",
+        "$2i$",
+        "$0$",
+        "$1 - i$"
+      ],
       "correctIndex": 1,
       "explanation": "$(1 + i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i$."
     }
@@ -376,20 +474,82 @@
     "2nd degré ($\\Delta < 0$) : $z_{1,2} = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$. Racines carrées de $A + iB$ : $x^2 - y^2 = A$, $x^2 + y^2 = |Z|$, $2xy = B$."
   ],
   "lexique": [
-    { "terme": "Forme algébrique", "definition": "Écriture unique $z = a + ib$ avec $a = \\operatorname{Re}(z) \\in \\mathbb{R}$ et $b = \\operatorname{Im}(z) \\in \\mathbb{R}$." },
-    { "terme": "Conjugué $\\bar{z}$", "definition": "Complexe $a - ib$ symétrique de $z$ par rapport à l’axe réel." },
-    { "terme": "Module $|z|$", "definition": "Distance $OM = \\sqrt{a^2 + b^2}$ du point image $M(z)$ à l’origine $O$." },
-    { "terme": "Affixe d’un point", "definition": "Nombre complexe $z_M = x_M + i y_M$ associé au point $M(x_M ; y_M)$ du plan complexe." },
-    { "terme": "Imaginaire pur", "definition": "Nombre complexe de partie réelle nulle ($z = ib$, $b \\in \\mathbb{R}$), situé sur l’axe $(Oy)$." },
-    { "terme": "Racine carrée complexe", "definition": "Tout complexe $\\delta$ vérifiant $\\delta^2 = Z$ (un complexe non nul en possède toujours deux opposées)." }
+    {
+      "terme": "Forme algébrique",
+      "definition": "Écriture unique $z = a + ib$ avec $a = \\operatorname{Re}(z) \\in \\mathbb{R}$ et $b = \\operatorname{Im}(z) \\in \\mathbb{R}$."
+    },
+    {
+      "terme": "Conjugué $\\bar{z}$",
+      "definition": "Complexe $a - ib$ symétrique de $z$ par rapport à l’axe réel."
+    },
+    {
+      "terme": "Module $|z|$",
+      "definition": "Distance $OM = \\sqrt{a^2 + b^2}$ du point image $M(z)$ à l’origine $O$."
+    },
+    {
+      "terme": "Affixe d’un point",
+      "definition": "Nombre complexe $z_M = x_M + i y_M$ associé au point $M(x_M ; y_M)$ du plan complexe."
+    },
+    {
+      "terme": "Imaginaire pur",
+      "definition": "Nombre complexe de partie réelle nulle ($z = ib$, $b \\in \\mathbb{R}$), situé sur l’axe $(Oy)$."
+    },
+    {
+      "terme": "Racine carrée complexe",
+      "definition": "Tout complexe $\\delta$ vérifiant $\\delta^2 = Z$ (un complexe non nul en possède toujours deux opposées)."
+    }
   ],
   "flashcards": [
-    { "tag": "Piège classique", "front": "Quelle est la partie imaginaire de $z = 2 - 7i$ ?", "back": "$-7$ (jamais $-7i$ : $\\operatorname{Im}(z)$ est toujours un réel)." },
-    { "tag": "Quotient", "front": "Comment mettre $\\frac{z}{a + ib}$ sous forme algébrique ?", "back": "En multipliant numérateur et dénominateur par $a - ib$, ce qui donne $a^2 + b^2$ au dénominateur." },
-    { "tag": "Module", "front": "Que vaut $|z|^2$ en fonction de $z$ et $\\bar{z}$ ?", "back": "$|z|^2 = z \\cdot \\bar{z}$." },
-    { "tag": "Lieu géométrique", "front": "Quel est l’ensemble des points $M(z)$ tels que $|z - z_A| = |z - z_B|$ ?", "back": "La médiatrice du segment $[AB]$ (car $AM = BM$)." },
-    { "tag": "Second degré", "front": "Si $az^2 + bz + c = 0$ ($a,b,c \\in \\mathbb{R}$) a $\\Delta < 0$, quelles sont ses racines ?", "back": "$z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$ (deux complexes conjugués)." },
-    { "tag": "Racines carrées", "front": "Quel système résout $(x + iy)^2 = A + iB$ ?", "back": "$x^2 - y^2 = A$, $x^2 + y^2 = \\sqrt{A^2 + B^2}$ et $2xy = B$." }
+    {
+      "tag": "Piège classique",
+      "front": "Quelle est la partie imaginaire de $z = 2 - 7i$ ?",
+      "back": "$-7$ (jamais $-7i$ : $\\operatorname{Im}(z)$ est toujours un réel)."
+    },
+    {
+      "tag": "Quotient",
+      "front": "Comment mettre $\\frac{z}{a + ib}$ sous forme algébrique ?",
+      "back": "En multipliant numérateur et dénominateur par $a - ib$, ce qui donne $a^2 + b^2$ au dénominateur."
+    },
+    {
+      "tag": "Module",
+      "front": "Que vaut $|z|^2$ en fonction de $z$ et $\\bar{z}$ ?",
+      "back": "$|z|^2 = z \\cdot \\bar{z}$."
+    },
+    {
+      "tag": "Lieu géométrique",
+      "front": "Quel est l’ensemble des points $M(z)$ tels que $|z - z_A| = |z - z_B|$ ?",
+      "back": "La médiatrice du segment $[AB]$ (car $AM = BM$)."
+    },
+    {
+      "tag": "Second degré",
+      "front": "Si $az^2 + bz + c = 0$ ($a,b,c \\in \\mathbb{R}$) a $\\Delta < 0$, quelles sont ses racines ?",
+      "back": "$z_1 = \\frac{-b - i\\sqrt{-\\Delta}}{2a}$ et $z_2 = \\frac{-b + i\\sqrt{-\\Delta}}{2a}$ (deux complexes conjugués)."
+    },
+    {
+      "tag": "Racines carrées",
+      "front": "Quel système résout $(x + iy)^2 = A + iB$ ?",
+      "back": "$x^2 - y^2 = A$, $x^2 + y^2 = \\sqrt{A^2 + B^2}$ et $2xy = B$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-12-plan-argand",
+      "titre": "Plan complexe d’Argand : affixe z = a + ib, conjugué z̄ et module |z| = OM",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Représentation d'un nombre complexe z, de son conjugué et de son module dans le plan d'Argand\">\n  <defs>\n    <marker id=\"tm12Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm12Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Plan complexe (O ; u, v) : image M(z), conjugué M’(z̄) et module |z| = OM</text>\n\n  <!-- Axes : O(140, 162) -->\n  <line x1=\"64\" y1=\"162\" x2=\"430\" y2=\"162\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm12Dark)\"/>\n  <line x1=\"140\" y1=\"268\" x2=\"140\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm12Dark)\"/>\n  <text x=\"432\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Axe réel Re(z)</text>\n  <text x=\"148\" y=\"56\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Axe imaginaire Im(z)</text>\n\n  <!-- Point M(z = a + ib) en (330, 82) ; M'(z̄) en (330, 242) -->\n  <line x1=\"330\" y1=\"82\" x2=\"330\" y2=\"242\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"140\" y1=\"82\" x2=\"330\" y2=\"82\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"140\" y1=\"242\" x2=\"330\" y2=\"242\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Vecteur OM -->\n  <line x1=\"140\" y1=\"162\" x2=\"324\" y2=\"85\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tm12Red)\"/>\n  <!-- Vecteur OM' -->\n  <line x1=\"140\" y1=\"162\" x2=\"324\" y2=\"239\" stroke=\"#3B82F6\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Angle θ -->\n  <path d=\"M196 162 A56 56 0 0 0 192 140\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"206\" y=\"153\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">θ</text>\n\n  <circle cx=\"330\" cy=\"82\" r=\"5.5\" fill=\"#E85D3F\"/>\n  <text x=\"340\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">M(z = a + ib)</text>\n  <circle cx=\"330\" cy=\"242\" r=\"5\" fill=\"#3B82F6\"/>\n  <text x=\"340\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">M’(z̄ = a − ib)</text>\n\n  <text x=\"330\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"132\" y=\"86\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">b</text>\n  <text x=\"132\" y=\"246\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">−b</text>\n  <text x=\"226\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\" transform=\"rotate(-23 226 110)\">r = |z| = √(a²+b²)</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"462\" y=\"56\" width=\"234\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules algébriques</text>\n  <text x=\"476\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• z · z̄ = a² + b² = |z|²</text>\n  <text x=\"476\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z réel ⇔ z̄ = z (b = 0)</text>\n  <text x=\"476\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z imag. pur ⇔ z̄ = −z (a = 0)</text>\n  <text x=\"476\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Symétrie : M’ = S_(Ox)(M)</text>\n  <line x1=\"476\" y1=\"196\" x2=\"682\" y2=\"196\" stroke=\"#CBD5E1\"/>\n  <text x=\"579\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Distance AB = |zB − zA|</text>\n  <text x=\"579\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Milieu I : zI = (zA + zB) / 2</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les points d’affixes z et z̄ sont symétriques par rapport à l’axe des réels ; ils ont le même module |z| = |z̄|."
+        },
+        {
+          "num": 2,
+          "label": "Multiplier le numérateur et le dénominateur par le conjugué du dénominateur permet de trouver la forme algébrique d’un quotient."
+        }
+      ]
+    }
+  ]
 }

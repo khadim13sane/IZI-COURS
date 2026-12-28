@@ -94724,6 +94724,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "conclusion": "On obtient $P(X = k) = \\binom{n}{k} p^k (1 - p)^{n - k}$ (et la somme vaut $(p + 1 - p)^n = 1$ par la formule du binôme de Newton)."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-11-loi-binomiale"
         ]
       },
       {
@@ -95044,7 +95047,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-11-loi-binomiale",
+        "titre": "Distribution de la loi binomiale B(n = 6 ; p = 0,5) et paramètres clés",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme en bâtons de la loi binomiale B(6 ; 0,5) et espérance\">\n  <defs>\n    <marker id=\"tm11Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Loi binomiale B(n = 6 ; p = 0,5) : diagramme en bâtons et espérance E(X) = np</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"242\" x2=\"432\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm11Dark)\"/>\n  <line x1=\"78\" y1=\"258\" x2=\"78\" y2=\"54\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm11Dark)\"/>\n  <text x=\"436\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">k</text>\n  <text x=\"72\" y=\"58\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">P(X=k)</text>\n\n  <!-- Bâtons B(6, 0.5) : 1/64(8px), 6/64(48px), 15/64(120px), 20/64(160px), 15/64, 6/64, 1/64 -->\n  <rect x=\"98\" y=\"234\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#93C5FD\" stroke=\"#3B82F6\"/>\n  <text x=\"112\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">0</text>\n\n  <rect x=\"146\" y=\"194\" width=\"28\" height=\"48\" rx=\"2\" fill=\"#93C5FD\" stroke=\"#3B82F6\"/>\n  <text x=\"160\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">1</text>\n\n  <rect x=\"194\" y=\"122\" width=\"28\" height=\"120\" rx=\"2\" fill=\"#60A5FA\" stroke=\"#3B82F6\"/>\n  <text x=\"208\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">2</text>\n\n  <!-- k = 3 = E(X) en corail -->\n  <rect x=\"242\" y=\"82\" width=\"28\" height=\"160\" rx=\"2\" fill=\"#E85D3F\"/>\n  <line x1=\"256\" y1=\"68\" x2=\"256\" y2=\"242\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"256\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E(X) = 3 (0,31)</text>\n  <text x=\"256\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">3</text>\n\n  <rect x=\"290\" y=\"122\" width=\"28\" height=\"120\" rx=\"2\" fill=\"#60A5FA\" stroke=\"#3B82F6\"/>\n  <text x=\"304\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">4</text>\n\n  <rect x=\"338\" y=\"194\" width=\"28\" height=\"48\" rx=\"2\" fill=\"#93C5FD\" stroke=\"#3B82F6\"/>\n  <text x=\"352\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">5</text>\n\n  <rect x=\"386\" y=\"234\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#93C5FD\" stroke=\"#3B82F6\"/>\n  <text x=\"400\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">6</text>\n\n  <!-- Encadré formules -->\n  <rect x=\"460\" y=\"56\" width=\"238\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules de B(n ; p)</text>\n  <text x=\"474\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">P(X = k) = C(n,k) · pᵏ · (1−p)ⁿ⁻ᵏ</text>\n  <text x=\"474\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Espérance : E(X) = n · p</text>\n  <text x=\"474\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Variance : V(X) = n · p · (1 − p)</text>\n  <text x=\"474\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Écart-type : σ(X) = √[n·p·(1 − p)]</text>\n  <line x1=\"474\" y1=\"200\" x2=\"684\" y2=\"200\" stroke=\"#CBD5E1\"/>\n  <text x=\"579\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Au moins 1 succès :</text>\n  <text x=\"579\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">P(X ≥ 1) = 1 − P(X = 0) = 1 − (1−p)ⁿ</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un schéma de Bernoulli répète n fois de façon identique et indépendante une épreuve à 2 issues (succès p, échec 1 − p)."
+          },
+          {
+            "num": 2,
+            "label": "Pour résoudre un problème de seuil P(X ≥ 1) ≥ 0,99 au BAC, on passe par l’événement contraire P(X = 0) = (1 − p)ⁿ puis ln."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-12-complexes-algebrique",
@@ -95250,6 +95271,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "$(E)$ est donc la médiatrice du segment $[AB]$ (on peut aussi retrouver son équation cartésienne $x - y - 2 = 0$ en posant $z = x + iy$)."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-12-plan-argand"
         ]
       },
       {
@@ -95578,7 +95602,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-12-plan-argand",
+        "titre": "Plan complexe d’Argand : affixe z = a + ib, conjugué z̄ et module |z| = OM",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Représentation d'un nombre complexe z, de son conjugué et de son module dans le plan d'Argand\">\n  <defs>\n    <marker id=\"tm12Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm12Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Plan complexe (O ; u, v) : image M(z), conjugué M’(z̄) et module |z| = OM</text>\n\n  <!-- Axes : O(140, 162) -->\n  <line x1=\"64\" y1=\"162\" x2=\"430\" y2=\"162\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm12Dark)\"/>\n  <line x1=\"140\" y1=\"268\" x2=\"140\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm12Dark)\"/>\n  <text x=\"432\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Axe réel Re(z)</text>\n  <text x=\"148\" y=\"56\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Axe imaginaire Im(z)</text>\n\n  <!-- Point M(z = a + ib) en (330, 82) ; M'(z̄) en (330, 242) -->\n  <line x1=\"330\" y1=\"82\" x2=\"330\" y2=\"242\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"140\" y1=\"82\" x2=\"330\" y2=\"82\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"140\" y1=\"242\" x2=\"330\" y2=\"242\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Vecteur OM -->\n  <line x1=\"140\" y1=\"162\" x2=\"324\" y2=\"85\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tm12Red)\"/>\n  <!-- Vecteur OM' -->\n  <line x1=\"140\" y1=\"162\" x2=\"324\" y2=\"239\" stroke=\"#3B82F6\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Angle θ -->\n  <path d=\"M196 162 A56 56 0 0 0 192 140\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"206\" y=\"153\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">θ</text>\n\n  <circle cx=\"330\" cy=\"82\" r=\"5.5\" fill=\"#E85D3F\"/>\n  <text x=\"340\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">M(z = a + ib)</text>\n  <circle cx=\"330\" cy=\"242\" r=\"5\" fill=\"#3B82F6\"/>\n  <text x=\"340\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">M’(z̄ = a − ib)</text>\n\n  <text x=\"330\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"132\" y=\"86\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">b</text>\n  <text x=\"132\" y=\"246\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">−b</text>\n  <text x=\"226\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\" transform=\"rotate(-23 226 110)\">r = |z| = √(a²+b²)</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"462\" y=\"56\" width=\"234\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules algébriques</text>\n  <text x=\"476\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• z · z̄ = a² + b² = |z|²</text>\n  <text x=\"476\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z réel ⇔ z̄ = z (b = 0)</text>\n  <text x=\"476\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z imag. pur ⇔ z̄ = −z (a = 0)</text>\n  <text x=\"476\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Symétrie : M’ = S_(Ox)(M)</text>\n  <line x1=\"476\" y1=\"196\" x2=\"682\" y2=\"196\" stroke=\"#CBD5E1\"/>\n  <text x=\"579\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Distance AB = |zB − zA|</text>\n  <text x=\"579\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Milieu I : zI = (zA + zB) / 2</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les points d’affixes z et z̄ sont symétriques par rapport à l’axe des réels ; ils ont le même module |z| = |z̄|."
+          },
+          {
+            "num": 2,
+            "label": "Multiplier le numérateur et le dénominateur par le conjugué du dénominateur permet de trouver la forme algébrique d’un quotient."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-13-complexes-exponentielle",
@@ -95830,6 +95872,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "$z_0 + z_1 + z_2 = (\\sqrt{3} - \\sqrt{3}) + (1 + 1 - 2)i = 0$ et $(-2i)^3 = -8i^3 = 8i$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-13-racines-unite"
         ]
       }
     ],
@@ -96107,7 +96152,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-13-racines-unite",
+        "titre": "Forme exponentielle e^(iθ) et polygones réguliers des racines n-ièmes de l’unité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Racines 6-ièmes de l'unité sur le cercle trigonométrique et formules d'Euler\">\n  <defs>\n    <marker id=\"tm13Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Forme exponentielle z = r·e^(iθ) et racines 6-ièmes de l’unité (hexagone régulier)</text>\n\n  <!-- Cercle unité centré en (210, 162), R = 96 -->\n  <line x1=\"86\" y1=\"162\" x2=\"342\" y2=\"162\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm13Dark)\"/>\n  <line x1=\"210\" y1=\"274\" x2=\"210\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm13Dark)\"/>\n  <circle cx=\"210\" cy=\"162\" r=\"96\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n\n  <!-- Hexagone régulier des racines 6e : angles 0, 60, 120, 180, 240, 300 -->\n  <!-- Points : (306,162), (258,79), (162,79), (114,162), (162,245), (258,245) -->\n  <polygon points=\"306,162 258,79 162,79 114,162 162,245 258,245\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <!-- Rayon vers z1 -->\n  <line x1=\"210\" y1=\"162\" x2=\"258\" y2=\"79\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <path d=\"M244 162 A34 34 0 0 0 227 132\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"248\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">2π/6</text>\n\n  <circle cx=\"306\" cy=\"162\" r=\"5\" fill=\"#E85D3F\"/><text x=\"316\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">z₀ = 1</text>\n  <circle cx=\"258\" cy=\"79\" r=\"5\" fill=\"#3B82F6\"/><text x=\"266\" y=\"74\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₁ = e^(iπ/3)</text>\n  <circle cx=\"162\" cy=\"79\" r=\"5\" fill=\"#3B82F6\"/><text x=\"154\" y=\"74\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₂</text>\n  <circle cx=\"114\" cy=\"162\" r=\"5\" fill=\"#3B82F6\"/><text x=\"104\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₃ = −1</text>\n  <circle cx=\"162\" cy=\"245\" r=\"5\" fill=\"#3B82F6\"/><text x=\"154\" y=\"256\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₄</text>\n  <circle cx=\"258\" cy=\"245\" r=\"5\" fill=\"#3B82F6\"/><text x=\"266\" y=\"256\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₅</text>\n\n  <!-- Encadré Moivre, Euler, Racines n-ièmes -->\n  <rect x=\"404\" y=\"54\" width=\"292\" height=\"212\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"550\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules incontournables</text>\n  <text x=\"418\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Euler : cos θ = (e^(iθ) + e^(−iθ)) / 2</text>\n  <text x=\"460\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">sin θ = (e^(iθ) − e^(−iθ)) / (2i)</text>\n  <text x=\"418\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Moivre : (e^(iθ))ⁿ = e^(inθ)</text>\n  <line x1=\"418\" y1=\"168\" x2=\"682\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"418\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Racines n-ièmes de Z = R·e^(iφ) :</text>\n  <text x=\"430\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">zₖ = R^(1/n) · e^[i(φ + 2kπ)/n]</text>\n  <text x=\"430\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">pour k ∈ {0, 1, ..., n − 1} (polygone régulier)</text>\n  <text x=\"430\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Somme des n racines = 0 (n ≥ 2)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les n racines n-ièmes d’un nombre complexe non nul forment toujours les sommets d’un polygone régulier à n côtés centré en O."
+          },
+          {
+            "num": 2,
+            "label": "Les formules d’Euler permettent de linéariser cosⁿ(x) et sinⁿ(x) pour calculer facilement leurs primitives."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-14-complexes-geometrie",
@@ -96228,6 +96291,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Le triangle $ABC$ est donc rectangle isocèle direct en $A$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-14-quotient-geometrie"
         ]
       },
       {
@@ -96649,7 +96715,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-14-quotient-geometrie",
+        "titre": "Interprétation géométrique du quotient (zC − zA) / (zB − zA) : longueurs et angle orienté",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Interprétation géométrique du module et de l'argument du quotient (zC - zA)/(zB - zA)\">\n  <defs>\n    <marker id=\"tm14Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tm14Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tm14Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Le quotient Z = (zC − zA) / (zB − zA) code la nature du triangle ABC</text>\n\n  <!-- Triangle ABC : A(90, 224), B(330, 224), C(170, 86) -->\n  <polygon points=\"90,224 330,224 170,86\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <line x1=\"90\" y1=\"224\" x2=\"324\" y2=\"224\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#tm14Blue)\"/>\n  <line x1=\"90\" y1=\"224\" x2=\"166\" y2=\"91\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tm14Red)\"/>\n\n  <!-- Arc angle orienté (AB, AC) -->\n  <path d=\"M164 224 A74 74 0 0 0 128 160\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tm14Teal)\"/>\n  <text x=\"172\" y=\"188\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">arg(Z)</text>\n\n  <circle cx=\"90\" cy=\"224\" r=\"5\" fill=\"#0F172A\"/><text x=\"78\" y=\"236\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A(zA)</text>\n  <circle cx=\"330\" cy=\"224\" r=\"5\" fill=\"#3B82F6\"/><text x=\"336\" y=\"242\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">B(zB)</text>\n  <circle cx=\"170\" cy=\"86\" r=\"5\" fill=\"#E85D3F\"/><text x=\"176\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">C(zC)</text>\n\n  <text x=\"210\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">AB = |zB − zA|</text>\n  <text x=\"108\" y=\"142\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">AC = |zC − zA|</text>\n\n  <!-- Tableau de lecture rapide à droite -->\n  <rect x=\"396\" y=\"50\" width=\"302\" height=\"220\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"547\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Reconnaître la configuration via Z</text>\n  <text x=\"412\" y=\"100\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">|Z| = AC / AB   ·   arg(Z) = (AB, AC) [2π]</text>\n  <line x1=\"412\" y1=\"114\" x2=\"684\" y2=\"114\" stroke=\"#CBD5E1\"/>\n  <text x=\"412\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#3B82F6\">Z ∈ ℝ*</tspan>  ⇔  A, B, C alignés</text>\n  <text x=\"412\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#0F766E\">Z ∈ iℝ*</tspan>  ⇔  (AB) ⊥ (AC) (rectangle en A)</text>\n  <text x=\"412\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#E85D3F\">Z = ±i</tspan>  ⇔  ABC rectangle isocèle en A</text>\n  <text x=\"412\" y=\"216\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#D97706\">Z = e^(±iπ/3)</tspan>  ⇔  ABC équilatéral</text>\n  <text x=\"412\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">4 points cocycliques : birapport réel !</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour caractériser un triangle ABC au BAC, calculer Z = (zC − zA) / (zB − zA) puis son module et son argument."
+          },
+          {
+            "num": 2,
+            "label": "Si Z = ±i, le triangle est à la fois rectangle (arg = ±π/2) et isocèle (|Z| = 1) en A."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-15-arithmetique-congruences",
@@ -96821,6 +96905,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Comme $0 \\le 6 < 7$, le reste cherché est $6$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-15-congruences-cycle"
         ]
       },
       {
@@ -97135,7 +97222,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-15-congruences-cycle",
+        "titre": "Division euclidienne (a = bq + r) et horloge modulaire des congruences modulo 6",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Division euclidienne et cercle modulaire des congruences modulo 6\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Division euclidienne dans ℤ et arithmétique modulaire (congruences modulo n)</text>\n\n  <!-- Gauche : Division euclidienne -->\n  <rect x=\"22\" y=\"44\" width=\"328\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"186\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Division euclidienne : a = b·q + r</text>\n\n  <rect x=\"64\" y=\"88\" width=\"244\" height=\"58\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <text x=\"186\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1D4ED8\">a = b · q + r</text>\n  <text x=\"186\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Condition stricte : 0 ≤ r &lt; |b|</text>\n\n  <text x=\"40\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Exemple positif : 29 = 6 × 4 + <tspan font-weight=\"700\" fill=\"#0F766E\">5</tspan></text>\n  <text x=\"40\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Piège négatif : −29 = 6 × (−5) + <tspan font-weight=\"700\" fill=\"#E85D3F\">1</tspan></text>\n  <text x=\"52\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">(et NON 6 × (−4) − 5 car r doit être ≥ 0 !)</text>\n  <text x=\"186\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">a ≡ r [n]  ⇔  n divise (a − r)</text>\n\n  <!-- Droite : Horloge modulaire modulo 6 -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Cercle des restes modulo 6 (ℤ/6ℤ)</text>\n\n  <!-- Cercle centré en (535, 162), R = 64 -->\n  <circle cx=\"535\" cy=\"162\" r=\"64\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2.2\"/>\n  <circle cx=\"535\" cy=\"98\" r=\"13\" fill=\"#0F172A\"/><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">0</text>\n  <circle cx=\"590\" cy=\"130\" r=\"13\" fill=\"#E85D3F\"/><text x=\"590\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">1</text>\n  <circle cx=\"590\" cy=\"194\" r=\"13\" fill=\"#3B82F6\"/><text x=\"590\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">2</text>\n  <circle cx=\"535\" cy=\"226\" r=\"13\" fill=\"#3B82F6\"/><text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">3</text>\n  <circle cx=\"480\" cy=\"194\" r=\"13\" fill=\"#3B82F6\"/><text x=\"480\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">4</text>\n  <circle cx=\"480\" cy=\"130\" r=\"13\" fill=\"#0F766E\"/><text x=\"480\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">5</text>\n\n  <text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">mod 6</text>\n  <text x=\"535\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">6 restes : 0 à 5</text>\n  <text x=\"612\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">7, 13, −5…</text>\n  <text x=\"458\" y=\"134\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">5, 11, 29…</text>\n  <text x=\"535\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Compatible avec +, −, × et puissances (mais PAS ÷ !)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans une division euclidienne, le reste r est toujours positif ou nul et strictement inférieur au diviseur."
+          },
+          {
+            "num": 2,
+            "label": "Pour trouver le reste de aⁿ modulo b, repérer une périodicité (souvent aᵏ ≡ 1 ou −1 [b])."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-16-arithmetique-bezout-gauss",
@@ -97265,6 +97370,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "conclusion": "Ainsi $a$ divise $c$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-16-euclide-bezout"
         ]
       },
       {
@@ -97631,7 +97739,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-16-euclide-bezout",
+        "titre": "Algorithme d’Euclide, remontée de Bézout et théorème de Gauss",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Algorithme d'Euclide, théorème de Bézout et théorème de Gauss\">\n  <defs>\n    <marker id=\"tm16Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tm16Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Chaîne d’Euclide (PGCD), remontée de Bézout et théorème de Gauss</text>\n\n  <!-- Gauche : Descente Euclide & Remontée Bézout sur (17, 12) -->\n  <rect x=\"22\" y=\"44\" width=\"346\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"195\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Descente (Euclide) &amp; Remontée (Bézout)</text>\n\n  <rect x=\"54\" y=\"80\" width=\"206\" height=\"32\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"157\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">17 = 12 × 1 + 5  ⇒  5 = 17 − 12</text>\n\n  <rect x=\"54\" y=\"124\" width=\"206\" height=\"32\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"157\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">12 = 5 × 2 + 2   ⇒  2 = 12 − 2×5</text>\n\n  <rect x=\"54\" y=\"168\" width=\"206\" height=\"32\" rx=\"6\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"157\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">5 = 2 × 2 + 1    ⇒  PGCD = 1</text>\n\n  <!-- Flèche descente gauche -->\n  <line x1=\"38\" y1=\"86\" x2=\"38\" y2=\"194\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tm16Blue)\"/>\n  <!-- Flèche remontée droite -->\n  <line x1=\"276\" y1=\"194\" x2=\"276\" y2=\"86\" stroke=\"#E85D3F\" stroke-width=\"2.4\" marker-end=\"url(#tm16Red)\"/>\n  <text x=\"316\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Remontée</text>\n  <text x=\"316\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#E85D3F\">Bézout</text>\n\n  <rect x=\"44\" y=\"216\" width=\"302\" height=\"38\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.5\"/>\n  <text x=\"195\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">Résultat : 17×(5) + 12×(−7) = 1</text>\n\n  <!-- Droite : Théorèmes Bézout, Gauss, Diophantienne -->\n  <rect x=\"388\" y=\"44\" width=\"310\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"543\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Les 3 piliers du BAC S1/S2</text>\n\n  <text x=\"404\" y=\"98\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Théorème de Bézout :</text>\n  <text x=\"414\" y=\"116\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">PGCD(a,b) = 1 ⇔ ∃(u,v)∈ℤ², au + bv = 1</text>\n\n  <text x=\"404\" y=\"146\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Théorème de Gauss :</text>\n  <text x=\"414\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Si a | bc et PGCD(a,b) = 1, alors a | c.</text>\n\n  <line x1=\"404\" y1=\"182\" x2=\"682\" y2=\"182\" stroke=\"#CBD5E1\"/>\n  <text x=\"404\" y=\"204\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Équation diophantienne ax + by = c :</text>\n  <text x=\"414\" y=\"224\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Existe solution ⇔ PGCD(a,b) divise c</text>\n  <text x=\"414\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• 1 solution (x₀,y₀) + Gauss ⇒ toutes solutions</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le dernier reste non nul de l’algorithme d’Euclide donne le PGCD(a, b) ; la remontée fournit un couple de Bézout (u, v)."
+          },
+          {
+            "num": 2,
+            "label": "Ne jamais oublier de vérifier l’hypothèse PGCD(a, b) = 1 avant d’appliquer le théorème de Gauss."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-17-espace-vectoriel",
@@ -97761,6 +97887,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Vérifions l’orthogonalité : $(6;3;2) \\cdot (-1;2;0) = -6 + 6 = 0$ et $(6;3;2) \\cdot (-1;0;3) = -6 + 6 = 0$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-17-produit-vectoriel"
         ]
       },
       {
@@ -98114,7 +98243,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-17-produit-vectoriel",
+        "titre": "Produit vectoriel u ∧ v dans l’espace orienté : vecteur normal et aire du parallélogramme",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Produit vectoriel u vectoriel v orthogonal au plan et aire du parallélogramme\">\n  <defs>\n    <marker id=\"tm17Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tm17Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tm17Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Produit vectoriel u ∧ v : orthogonal au plan (u, v) et norme = aire du parallélogramme</text>\n\n  <!-- Plan (P) contenant u et v -->\n  <!-- Parallélogramme OACB : O(146, 218), A(316, 218), B(216, 152), C(386, 152) -->\n  <polygon points=\"146,218 316,218 386,152 216,152\" fill=\"#EFF6FF\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"274\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Aire = ||u ∧ v||</text>\n\n  <!-- Vecteur u (O -> A) -->\n  <line x1=\"146\" y1=\"218\" x2=\"310\" y2=\"218\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#tm17Blue)\"/>\n  <text x=\"230\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">u</text>\n\n  <!-- Vecteur v (O -> B) -->\n  <line x1=\"146\" y1=\"218\" x2=\"212\" y2=\"156\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tm17Teal)\"/>\n  <text x=\"172\" y=\"176\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">v</text>\n\n  <!-- Vecteur w = u ∧ v vertical vers le haut -->\n  <line x1=\"146\" y1=\"218\" x2=\"146\" y2=\"66\" stroke=\"#E85D3F\" stroke-width=\"3.4\" marker-end=\"url(#tm17Red)\"/>\n  <text x=\"158\" y=\"82\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#E85D3F\">w = u ∧ v</text>\n\n  <!-- Angles droits -->\n  <rect x=\"146\" y=\"204\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <path d=\"M146 202 L157 192 L157 207\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"146\" cy=\"218\" r=\"4.5\" fill=\"#0F172A\"/>\n  <text x=\"136\" y=\"232\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n\n  <!-- Encadré propriétés espace -->\n  <rect x=\"424\" y=\"54\" width=\"274\" height=\"210\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"561\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Propriétés &amp; Applications BAC</text>\n  <text x=\"438\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• (u ∧ v) ⊥ u  et  (u ∧ v) ⊥ v</text>\n  <text x=\"438\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Base directe (u, v, u ∧ v)</text>\n  <text x=\"438\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Antisymétrie : v ∧ u = −(u ∧ v)</text>\n  <text x=\"438\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• u ∧ v = 0 ⇔ u et v colinéaires</text>\n  <line x1=\"438\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"438\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Aire(△ABC) = (1/2) · ||AB ∧ AC||</text>\n  <text x=\"438\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Vecteur normal au plan (ABC) : n = AB ∧ AC</text>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">• Volume tétraèdre = (1/6) | (AB ∧ AC) · AD |</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour trouver une équation cartésienne ax + by + cz + d = 0 du plan (ABC), calculer n = AB ∧ AC."
+          },
+          {
+            "num": 2,
+            "label": "La distance d’un point M à une droite (A, u) vaut d(M, D) = ||AM ∧ u|| / ||u||."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-18-isometries-similitudes",
@@ -98339,6 +98486,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\text{Indirecte } (k \\neq 1) : \\quad s = h(\\Omega, k) \\circ s_\\Delta \\implies s \\circ s = h(\\Omega, k^2)"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-18-similitude-directe"
         ]
       }
     ],
@@ -98614,7 +98764,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-18-similitude-directe",
+        "titre": "Similitude directe plane S(Ω ; k ; θ) : composition d’une homothétie et d’une rotation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Similitude directe plane de centre Oméga, rapport k et angle thêta\">\n  <defs>\n    <marker id=\"tm18Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tm18Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Similitude directe plane S(Ω ; k ; θ) : z’ = a·z + b  (a ∈ ℂ*, k = |a|, θ = arg(a))</text>\n\n  <!-- Centre Ω en (110, 232) -->\n  <!-- M en (240, 232) (distance 130) ; M1 = h(M) avec k=1.5 -> (305, 232) ; M' = r(M1) angle 50° -> (235, 83) -->\n  <line x1=\"110\" y1=\"232\" x2=\"320\" y2=\"232\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"110\" y1=\"232\" x2=\"235\" y2=\"83\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n\n  <!-- Arc de rotation de M1(305, 232) vers M'(235, 83) (R=195) -->\n  <path d=\"M305 232 A195 195 0 0 0 240 88\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\" marker-end=\"url(#tm18Red)\"/>\n\n  <!-- Angle θ -->\n  <path d=\"M168 232 A58 58 0 0 0 147 187\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"174\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">θ</text>\n\n  <!-- Points Ω, M, M1, M' -->\n  <circle cx=\"110\" cy=\"232\" r=\"5.5\" fill=\"#0F172A\"/><text x=\"98\" y=\"244\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0F172A\">Ω</text>\n  <circle cx=\"240\" cy=\"232\" r=\"5\" fill=\"#3B82F6\"/><text x=\"240\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"305\" cy=\"232\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"314\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">M₁ = h(M)</text>\n  <circle cx=\"235\" cy=\"83\" r=\"5.5\" fill=\"#E85D3F\"/><text x=\"246\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M’ = S(M)</text>\n\n  <text x=\"175\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#3B82F6\">ΩM</text>\n  <text x=\"158\" y=\"144\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">ΩM’ = k·ΩM</text>\n\n  <!-- Encadré éléments caractéristiques -->\n  <rect x=\"410\" y=\"52\" width=\"288\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"554\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Éléments caractéristiques (a ≠ 1)</text>\n  <text x=\"424\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• Centre Ω : ω = b / (1 − a)</text>\n  <text x=\"424\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Rapport : k = |a| &gt; 0</text>\n  <text x=\"424\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Angle : θ = arg(a) [2π]</text>\n  <line x1=\"424\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"424\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Forme réduite : S = h(Ω, k) ∘ r(Ω, θ)</text>\n  <text x=\"424\" y=\"216\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Si a = 1 : translation de vecteur u(b)</text>\n  <text x=\"424\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Si |a| = 1 (a ≠ 1) : rotation d’angle arg(a)</text>\n  <text x=\"424\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">• Similitude indirecte : z’ = a·z̄ + b</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une similitude directe multiplie les longueurs par k, les aires par k² et conserve les angles orientés."
+          },
+          {
+            "num": 2,
+            "label": "Si a ≠ 1, son unique point invariant Ω a pour affixe ω = b / (1 − a)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-19-courbes-parametrees",
@@ -98752,6 +98920,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "On lit alors directement le sens de déplacement du point $M(t)$ sur chaque sous-intervalle : $x \\nearrow, y \\nearrow$ (vers le haut à droite), $x \\searrow, y \\nearrow$ (vers le haut à gauche), etc."
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-19-courbe-tangentes"
         ]
       },
       {
@@ -99102,7 +99273,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-19-courbe-tangentes",
+        "titre": "Courbe paramétrée M(t) : vecteur vitesse V(t) et tangentes horizontale / verticale",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe paramétrée avec vecteur vitesse, tangente horizontale et tangente verticale\">\n  <defs>\n    <marker id=\"tm19Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm19Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tm19Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tm19Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Courbe paramétrée M(t) = (x(t) ; y(t)) : tangentes dirigées par V(t) = (x’(t) ; y’(t))</text>\n\n  <!-- Repère -->\n  <line x1=\"56\" y1=\"168\" x2=\"424\" y2=\"168\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm19Dark)\"/>\n  <line x1=\"230\" y1=\"274\" x2=\"230\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm19Dark)\"/>\n\n  <!-- Courbe lisse en huit / Lissajous centrée en (230, 168) -->\n  <path d=\"M230 168 C295 82 370 108 370 168 C370 228 295 254 230 168 C165 82 90 108 90 168 C90 228 165 254 230 168\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n\n  <!-- Tangente horizontale en haut droite (316, 114) -->\n  <line x1=\"270\" y1=\"114\" x2=\"364\" y2=\"114\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tm19Teal)\"/>\n  <circle cx=\"316\" cy=\"114\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"316\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">y’(t) = 0 (horizontale)</text>\n\n  <!-- Tangente verticale à droite (370, 168) -->\n  <line x1=\"370\" y1=\"126\" x2=\"370\" y2=\"212\" stroke=\"#E85D3F\" stroke-width=\"2.4\" marker-end=\"url(#tm19Red)\"/>\n  <circle cx=\"370\" cy=\"168\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"380\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">x’(t) = 0</text>\n  <text x=\"380\" y=\"211\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#E85D3F\">(verticale)</text>\n\n  <!-- Point ordinaire à gauche avec vecteur vitesse V(t) -->\n  <circle cx=\"136\" cy=\"122\" r=\"4.5\" fill=\"#0F172A\"/>\n  <line x1=\"136\" y1=\"122\" x2=\"178\" y2=\"108\" stroke=\"#0F172A\" stroke-width=\"2.4\" marker-end=\"url(#tm19Dark)\"/>\n  <text x=\"150\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">V(t) = (x’, y’)</text>\n\n  <!-- Encadré méthode -->\n  <rect x=\"444\" y=\"54\" width=\"254\" height=\"212\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"571\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Lecture des tangentes</text>\n  <text x=\"458\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• y’(t₀) = 0 et x’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Tangente horizontale</text>\n  <text x=\"458\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• x’(t₀) = 0 et y’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Tangente verticale</text>\n  <text x=\"458\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• x’(t₀) ≠ 0 et y’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Pente m = y’(t₀) / x’(t₀)</text>\n  <text x=\"458\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">• Point stationnaire : V(t₀) = 0</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En tout point régulier (V(t) ≠ 0), le vecteur vitesse V(t) = (x’(t) ; y’(t)) dirige la tangente et indique le sens de parcours."
+          },
+          {
+            "num": 2,
+            "label": "Toujours commencer par réduire le domaine d’étude grâce aux périodicités et symétries (x(−t), y(−t), etc.)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-20-coniques",
@@ -99213,6 +99402,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-20-classification-coniques"
         ]
       },
       {
@@ -99599,7 +99791,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-20-classification-coniques",
+        "titre": "Classification des trois coniques selon l’excentricité e = MF / MH",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Classification des coniques : ellipse, parabole et hyperbole selon l'excentricité e\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 coniques : définition foyer-directrice (MF = e · MH) et équations réduites</text>\n\n  <!-- 1. Ellipse (0 < e < 1) -->\n  <rect x=\"20\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"127\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. ELLIPSE (0 &lt; e &lt; 1)</text>\n  <line x1=\"38\" y1=\"150\" x2=\"216\" y2=\"150\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <line x1=\"127\" y1=\"92\" x2=\"127\" y2=\"208\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <ellipse cx=\"127\" cy=\"150\" rx=\"76\" ry=\"44\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <circle cx=\"72\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"72\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F’</text>\n  <circle cx=\"182\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F</text>\n  <text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x²/a² + y²/b² = 1</text>\n  <text x=\"127\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">c² = a² − b²  ·  e = c/a &lt; 1</text>\n  <text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">MF + MF’ = 2a</text>\n\n  <!-- 2. Parabole (e = 1) -->\n  <rect x=\"253\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. PARABOLE (e = 1)</text>\n  <!-- Directrice D en x=298, Sommet S(326, 150), Foyer F(354, 150) -->\n  <line x1=\"298\" y1=\"88\" x2=\"298\" y2=\"210\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <text x=\"292\" y=\"96\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">D</text>\n  <line x1=\"274\" y1=\"150\" x2=\"446\" y2=\"150\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <path d=\"M432 92 Q290 150 432 208\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.8\"/>\n  <circle cx=\"326\" cy=\"150\" r=\"3.5\" fill=\"#0F172A\"/><text x=\"326\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <circle cx=\"358\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"364\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F(p/2;0)</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">y² = 2px</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Directrice : x = −p/2</text>\n  <text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">MF = MH (e = 1)</text>\n\n  <!-- 3. Hyperbole (e > 1) -->\n  <rect x=\"486\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"593\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. HYPERBOLE (e &gt; 1)</text>\n  <!-- Asymptotes -->\n  <line x1=\"510\" y1=\"98\" x2=\"676\" y2=\"202\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"510\" y1=\"202\" x2=\"676\" y2=\"98\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <!-- 2 branches -->\n  <path d=\"M518 96 Q576 150 518 204\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <path d=\"M668 96 Q610 150 668 204\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <circle cx=\"526\" cy=\"150\" r=\"4\" fill=\"#3B82F6\"/><text x=\"520\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">F’</text>\n  <circle cx=\"660\" cy=\"150\" r=\"4\" fill=\"#3B82F6\"/><text x=\"666\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">F</text>\n  <text x=\"593\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x²/a² − y²/b² = 1</text>\n  <text x=\"593\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">c² = a² + b²  ·  Asympt. y = ±(b/a)x</text>\n  <text x=\"593\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">|MF − MF’| = 2a</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour reconnaître une conique ax² + by² + cx + dy + f = 0, mettre sous forme canonique : même signe (ellipse), un seul carré (parabole), signes opposés (hyperbole)."
+          },
+          {
+            "num": 2,
+            "label": "Attention à la relation c² : a² − b² pour l’ellipse (c < a) et a² + b² pour l’hyperbole (c > a)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-01-cinematique-point",

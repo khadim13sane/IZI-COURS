@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel angle $\\theta \\in ]-\\pi ; \\pi]$ vérifie $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = -\\frac{\\sqrt{3}}{2}$ ?",
-      "options": ["$\\frac{\\pi}{3}$", "$-\\frac{\\pi}{3}$", "$\\frac{2\\pi}{3}$", "$-\\frac{\\pi}{6}$"],
+      "options": [
+        "$\\frac{\\pi}{3}$",
+        "$-\\frac{\\pi}{3}$",
+        "$\\frac{2\\pi}{3}$",
+        "$-\\frac{\\pi}{6}$"
+      ],
       "correctIndex": 1,
       "explanation": "Cosinus positif et sinus négatif : on est dans le 4e quadrant, donc $\\theta = -\\frac{\\pi}{3}$."
     },
     {
       "question": "Quel est le module de $z = 1 - i\\sqrt{3}$ ?",
-      "options": ["$1$", "$\\sqrt{2}$", "$2$", "$4$"],
+      "options": [
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$",
+        "$4$"
+      ],
       "correctIndex": 2,
       "explanation": "$|1 - i\\sqrt{3}| = \\sqrt{1^2 + (-\\sqrt{3})^2} = \\sqrt{1 + 3} = 2$."
     },
     {
       "question": "Que vaut $\\cos\\left(\\frac{\\pi}{2}\\right) + i\\sin\\left(\\frac{\\pi}{2}\\right)$ ?",
-      "options": ["$1$", "$-1$", "$i$", "$-i$"],
+      "options": [
+        "$1$",
+        "$-1$",
+        "$i$",
+        "$-i$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\cos(\\pi/2) = 0$ et $\\sin(\\pi/2) = 1$, donc le résultat est $i$."
     }
@@ -96,12 +111,32 @@
             "Pour tous réels $\\theta, \\theta'$ et tout entier $n \\in \\mathbb{Z}$ : l’argument transforme les PRODUITS en SOMMES, les QUOTIENTS en DIFFÉRENCES et les PUISSANCES en MULTIPLICATIONS."
           ],
           "tableau": {
-            "headers": ["Opération sur $z, z' \\in \\mathbb{C}^*$", "Règle sur $e^{i\\theta}$", "Règle sur $\\arg$ (modulo $2\\pi$)"],
+            "headers": [
+              "Opération sur $z, z' \\in \\mathbb{C}^*$",
+              "Règle sur $e^{i\\theta}$",
+              "Règle sur $\\arg$ (modulo $2\\pi$)"
+            ],
             "rows": [
-              ["Produit $z z'$", "$e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$", "$\\arg(z z') \\equiv \\arg(z) + \\arg(z')$"],
-              ["Quotient $\\frac{z}{z'}$", "$\\frac{e^{i\\theta}}{e^{i\\theta'}} = e^{i(\\theta - \\theta')}$", "$\\arg\\left(\\frac{z}{z'}\\right) \\equiv \\arg(z) - \\arg(z')$"],
-              ["Puissance $z^n$", "$(e^{i\\theta})^n = e^{i n\\theta}$", "$\\arg(z^n) \\equiv n\\arg(z)$"],
-              ["Conjugué $\\bar{z}$ / Opposé $-z$", "$\\overline{e^{i\\theta}} = e^{-i\\theta}$ ; $-e^{i\\theta} = e^{i(\\theta + \\pi)}$", "$\\arg(\\bar{z}) \\equiv -\\arg(z)$ ; $\\arg(-z) \\equiv \\arg(z) + \\pi$"]
+              [
+                "Produit $z z'$",
+                "$e^{i\\theta} e^{i\\theta'} = e^{i(\\theta + \\theta')}$",
+                "$\\arg(z z') \\equiv \\arg(z) + \\arg(z')$"
+              ],
+              [
+                "Quotient $\\frac{z}{z'}$",
+                "$\\frac{e^{i\\theta}}{e^{i\\theta'}} = e^{i(\\theta - \\theta')}$",
+                "$\\arg\\left(\\frac{z}{z'}\\right) \\equiv \\arg(z) - \\arg(z')$"
+              ],
+              [
+                "Puissance $z^n$",
+                "$(e^{i\\theta})^n = e^{i n\\theta}$",
+                "$\\arg(z^n) \\equiv n\\arg(z)$"
+              ],
+              [
+                "Conjugué $\\bar{z}$ / Opposé $-z$",
+                "$\\overline{e^{i\\theta}} = e^{-i\\theta}$ ; $-e^{i\\theta} = e^{i(\\theta + \\pi)}$",
+                "$\\arg(\\bar{z}) \\equiv -\\arg(z)$ ; $\\arg(-z) \\equiv \\arg(z) + \\pi$"
+              ]
             ]
           },
           "demonstration": {
@@ -213,6 +248,9 @@
             "verification": "$z_0 + z_1 + z_2 = (\\sqrt{3} - \\sqrt{3}) + (1 + 1 - 2)i = 0$ et $(-2i)^3 = -8i^3 = 8i$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-13-racines-unite"
       ]
     }
   ],
@@ -291,73 +329,133 @@
   "quiz": [
     {
       "question": "Quel est le module de $e^{i\\theta}$ pour tout réel $\\theta$ ?",
-      "options": ["$\\theta$", "$0$", "$1$", "$e$"],
+      "options": [
+        "$\\theta$",
+        "$0$",
+        "$1$",
+        "$e$"
+      ],
       "correctIndex": 2,
       "explanation": "$|e^{i\\theta}| = \\sqrt{\\cos^2\\theta + \\sin^2\\theta} = 1$."
     },
     {
       "question": "Quelle est la forme exponentielle de $-i$ ?",
-      "options": ["$e^{i\\frac{\\pi}{2}}$", "$e^{-i\\frac{\\pi}{2}}$", "$e^{i\\pi}$", "$-e^{i\\frac{\\pi}{2}}$"],
+      "options": [
+        "$e^{i\\frac{\\pi}{2}}$",
+        "$e^{-i\\frac{\\pi}{2}}$",
+        "$e^{i\\pi}$",
+        "$-e^{i\\frac{\\pi}{2}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos(-\\pi/2) + i\\sin(-\\pi/2) = 0 - i = -i$."
     },
     {
       "question": "Quelle est la forme exponentielle de $-5 e^{i\\frac{\\pi}{6}}$ ?",
-      "options": ["$-5 e^{i\\frac{\\pi}{6}}$", "$5 e^{-i\\frac{\\pi}{6}}$", "$5 e^{-i\\frac{5\\pi}{6}}$", "$5 e^{i\\frac{5\\pi}{6}}$"],
+      "options": [
+        "$-5 e^{i\\frac{\\pi}{6}}$",
+        "$5 e^{-i\\frac{\\pi}{6}}$",
+        "$5 e^{-i\\frac{5\\pi}{6}}$",
+        "$5 e^{i\\frac{5\\pi}{6}}$"
+      ],
       "correctIndex": 2,
       "explanation": "$-5 e^{i\\frac{\\pi}{6}} = 5 e^{i(\\pi + \\frac{\\pi}{6})} = 5 e^{i\\frac{7\\pi}{6}} = 5 e^{-i\\frac{5\\pi}{6}}$."
     },
     {
       "question": "Si $\\arg(z) \\equiv \\frac{\\pi}{4}$ et $\\arg(z') \\equiv \\frac{\\pi}{6}$, que vaut $\\arg\\left(\\frac{z}{z'}\\right)$ ?",
-      "options": ["$\\frac{5\\pi}{12}$", "$\\frac{\\pi}{12}$", "$-\\frac{\\pi}{12}$", "$\\frac{3}{2}$"],
+      "options": [
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{12}$",
+        "$-\\frac{\\pi}{12}$",
+        "$\\frac{3}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\arg(z/z') \\equiv \\frac{\\pi}{4} - \\frac{\\pi}{6} = \\frac{\\pi}{12} \\pmod{2\\pi}$."
     },
     {
       "question": "Quelle est la formule d’Euler pour $\\sin\\theta$ ?",
-      "options": ["$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$", "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2}$", "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$", "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}$"],
+      "options": [
+        "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2}$",
+        "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2}$",
+        "$\\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$",
+        "$\\frac{e^{i\\theta} + e^{-i\\theta}}{2i}$"
+      ],
       "correctIndex": 2,
       "explanation": "Ne jamais oublier le $i$ au dénominateur : $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$."
     },
     {
       "question": "Que donne la formule de Moivre pour $(\\cos\\theta + i\\sin\\theta)^4$ ?",
-      "options": ["$\\cos^4\\theta + i\\sin^4\\theta$", "$4(\\cos\\theta + i\\sin\\theta)$", "$\\cos(4\\theta) + i\\sin(4\\theta)$", "$\\cos(4\\theta) - i\\sin(4\\theta)$"],
+      "options": [
+        "$\\cos^4\\theta + i\\sin^4\\theta$",
+        "$4(\\cos\\theta + i\\sin\\theta)$",
+        "$\\cos(4\\theta) + i\\sin(4\\theta)$",
+        "$\\cos(4\\theta) - i\\sin(4\\theta)$"
+      ],
       "correctIndex": 2,
       "explanation": "$(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$."
     },
     {
       "question": "Combien l’équation $z^5 = 1$ possède-t-elle de solutions distinctes dans $\\mathbb{C}$ ?",
-      "options": ["$1$", "$2$", "$5$", "Une infinité"],
+      "options": [
+        "$1$",
+        "$2$",
+        "$5$",
+        "Une infinité"
+      ],
       "correctIndex": 2,
       "explanation": "L’équation $z^n = 1$ possède exactement $n$ solutions distinctes dans $\\mathbb{C}$."
     },
     {
       "question": "Que vaut la somme $1 + j + j^2$ où $j = e^{i\\frac{2\\pi}{3}}$ ?",
-      "options": ["$1$", "$0$", "$3$", "$-1$"],
+      "options": [
+        "$1$",
+        "$0$",
+        "$3$",
+        "$-1$"
+      ],
       "correctIndex": 1,
       "explanation": "La somme de toutes les racines $n$-ièmes de l’unité ($n \\ge 2$) est toujours nulle."
     },
     {
       "question": "Quelle est la forme exponentielle de $1 + i$ ?",
-      "options": ["$2 e^{i\\frac{\\pi}{4}}$", "$\\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$", "$\\sqrt{2}\\,e^{-i\\frac{\\pi}{4}}$", "$e^{i\\frac{\\pi}{4}}$"],
+      "options": [
+        "$2 e^{i\\frac{\\pi}{4}}$",
+        "$\\sqrt{2}\\,e^{i\\frac{\\pi}{4}}$",
+        "$\\sqrt{2}\\,e^{-i\\frac{\\pi}{4}}$",
+        "$e^{i\\frac{\\pi}{4}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$|1 + i| = \\sqrt{2}$ et $\\cos\\theta = \\sin\\theta = \\frac{\\sqrt{2}}{2} \\implies \\theta = \\frac{\\pi}{4}$."
     },
     {
       "question": "Quel est un argument de $\\bar{z}$ si $\\arg(z) \\equiv \\frac{\\pi}{3} \\pmod{2\\pi}$ ?",
-      "options": ["$\\frac{\\pi}{3}$", "$-\\frac{\\pi}{3}$", "$\\frac{4\\pi}{3}$", "$\\frac{2\\pi}{3}$"],
+      "options": [
+        "$\\frac{\\pi}{3}$",
+        "$-\\frac{\\pi}{3}$",
+        "$\\frac{4\\pi}{3}$",
+        "$\\frac{2\\pi}{3}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\arg(\\bar{z}) \\equiv -\\arg(z) \\equiv -\\frac{\\pi}{3} \\pmod{2\\pi}$."
     },
     {
       "question": "Que vaut $e^{i\\pi} + 1$ ?",
-      "options": ["$2$", "$0$", "$2i$", "$-1$"],
+      "options": [
+        "$2$",
+        "$0$",
+        "$2i$",
+        "$-1$"
+      ],
       "correctIndex": 1,
       "explanation": "$e^{i\\pi} = \\cos\\pi + i\\sin\\pi = -1$, donc $e^{i\\pi} + 1 = 0$ (identité d’Euler)."
     },
     {
       "question": "Quel polygone forment les images des racines $6$-ièmes de l’unité ?",
-      "options": ["Un carré", "Un pentagone régulier", "Un hexagone régulier", "Un triangle équilatéral"],
+      "options": [
+        "Un carré",
+        "Un pentagone régulier",
+        "Un hexagone régulier",
+        "Un triangle équilatéral"
+      ],
       "correctIndex": 2,
       "explanation": "Les $6$ racines $6$-ièmes de l’unité forment un hexagone régulier inscrit dans le cercle unité."
     }
@@ -371,20 +469,82 @@
     "Racines $n$-ièmes de $R e^{i\\alpha}$ : $z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ ($k = 0, \\dots, n - 1$)."
   ],
   "lexique": [
-    { "terme": "Argument $\\arg(z)$", "definition": "Mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$ pour $z \\neq 0$, définie modulo $2\\pi$." },
-    { "terme": "Forme exponentielle", "definition": "Écriture $z = r e^{i\\theta}$ avec $r > 0$ (module) et $\\theta \\in \\mathbb{R}$ (argument)." },
-    { "terme": "Formule de Moivre", "definition": "Identité $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$ pour tout $n \\in \\mathbb{Z}$." },
-    { "terme": "Formules d’Euler", "definition": "Expressions de $\\cos\\theta$ et $\\sin\\theta$ à l’aide de $e^{i\\theta}$ et $e^{-i\\theta}$." },
-    { "terme": "Linéarisation", "definition": "Transformation d’une puissance $\\cos^n x$ ou $\\sin^n x$ en somme de $\\cos(kx)$ et $\\sin(kx)$." },
-    { "terme": "Racines $n$-ièmes de l’unité", "definition": "Les $n$ solutions $e^{i\\frac{2k\\pi}{n}}$ de $z^n = 1$, sommets d’un polygone régulier à $n$ côtés." }
+    {
+      "terme": "Argument $\\arg(z)$",
+      "definition": "Mesure en radians de l’angle orienté $(\\vec{u} ; \\overrightarrow{OM})$ pour $z \\neq 0$, définie modulo $2\\pi$."
+    },
+    {
+      "terme": "Forme exponentielle",
+      "definition": "Écriture $z = r e^{i\\theta}$ avec $r > 0$ (module) et $\\theta \\in \\mathbb{R}$ (argument)."
+    },
+    {
+      "terme": "Formule de Moivre",
+      "definition": "Identité $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$ pour tout $n \\in \\mathbb{Z}$."
+    },
+    {
+      "terme": "Formules d’Euler",
+      "definition": "Expressions de $\\cos\\theta$ et $\\sin\\theta$ à l’aide de $e^{i\\theta}$ et $e^{-i\\theta}$."
+    },
+    {
+      "terme": "Linéarisation",
+      "definition": "Transformation d’une puissance $\\cos^n x$ ou $\\sin^n x$ en somme de $\\cos(kx)$ et $\\sin(kx)$."
+    },
+    {
+      "terme": "Racines $n$-ièmes de l’unité",
+      "definition": "Les $n$ solutions $e^{i\\frac{2k\\pi}{n}}$ de $z^n = 1$, sommets d’un polygone régulier à $n$ côtés."
+    }
   ],
   "flashcards": [
-    { "tag": "Piège", "front": "Pourquoi $-3 e^{i\\frac{\\pi}{4}}$ n’est-il PAS une forme exponentielle ?", "back": "Parce que le module doit être STRICTEMENT POSITIF : $-3 e^{i\\frac{\\pi}{4}} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$." },
-    { "tag": "Euler", "front": "Quelles sont les deux formules d’Euler ?", "back": "$\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$." },
-    { "tag": "Moivre", "front": "Comment exprimer $\\cos(3\\theta)$ avec Moivre ?", "back": "On prend la partie réelle de $(\\cos\\theta + i\\sin\\theta)^3$ : $\\cos(3\\theta) = 4\\cos^3\\theta - 3\\cos\\theta$." },
-    { "tag": "Angle moitié", "front": "Comment factoriser $1 + e^{i\\theta}$ ?", "back": "$1 + e^{i\\theta} = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}$." },
-    { "tag": "Racines n-ièmes", "front": "Quelles sont les $n$ solutions de $z^n = R e^{i\\alpha}$ ($R > 0$) ?", "back": "$z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$." },
-    { "tag": "Unité", "front": "Que vaut la somme des $n$ racines $n$-ièmes de l’unité ($n \\ge 2$) ?", "back": "Toujours $0$ (car $\\frac{1 - \\omega^n}{1 - \\omega} = 0$)." }
+    {
+      "tag": "Piège",
+      "front": "Pourquoi $-3 e^{i\\frac{\\pi}{4}}$ n’est-il PAS une forme exponentielle ?",
+      "back": "Parce que le module doit être STRICTEMENT POSITIF : $-3 e^{i\\frac{\\pi}{4}} = 3 e^{i\\frac{5\\pi}{4}} = 3 e^{-i\\frac{3\\pi}{4}}$."
+    },
+    {
+      "tag": "Euler",
+      "front": "Quelles sont les deux formules d’Euler ?",
+      "back": "$\\cos\\theta = \\frac{e^{i\\theta} + e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta} - e^{-i\\theta}}{2i}$."
+    },
+    {
+      "tag": "Moivre",
+      "front": "Comment exprimer $\\cos(3\\theta)$ avec Moivre ?",
+      "back": "On prend la partie réelle de $(\\cos\\theta + i\\sin\\theta)^3$ : $\\cos(3\\theta) = 4\\cos^3\\theta - 3\\cos\\theta$."
+    },
+    {
+      "tag": "Angle moitié",
+      "front": "Comment factoriser $1 + e^{i\\theta}$ ?",
+      "back": "$1 + e^{i\\theta} = 2\\cos\\left(\\frac{\\theta}{2}\\right) e^{i\\frac{\\theta}{2}}$."
+    },
+    {
+      "tag": "Racines n-ièmes",
+      "front": "Quelles sont les $n$ solutions de $z^n = R e^{i\\alpha}$ ($R > 0$) ?",
+      "back": "$z_k = \\sqrt[n]{R}\\,e^{i(\\frac{\\alpha}{n} + \\frac{2k\\pi}{n})}$ pour $k \\in \\{0, 1, \\dots, n - 1\\}$."
+    },
+    {
+      "tag": "Unité",
+      "front": "Que vaut la somme des $n$ racines $n$-ièmes de l’unité ($n \\ge 2$) ?",
+      "back": "Toujours $0$ (car $\\frac{1 - \\omega^n}{1 - \\omega} = 0$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-13-racines-unite",
+      "titre": "Forme exponentielle e^(iθ) et polygones réguliers des racines n-ièmes de l’unité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Racines 6-ièmes de l'unité sur le cercle trigonométrique et formules d'Euler\">\n  <defs>\n    <marker id=\"tm13Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Forme exponentielle z = r·e^(iθ) et racines 6-ièmes de l’unité (hexagone régulier)</text>\n\n  <!-- Cercle unité centré en (210, 162), R = 96 -->\n  <line x1=\"86\" y1=\"162\" x2=\"342\" y2=\"162\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm13Dark)\"/>\n  <line x1=\"210\" y1=\"274\" x2=\"210\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm13Dark)\"/>\n  <circle cx=\"210\" cy=\"162\" r=\"96\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n\n  <!-- Hexagone régulier des racines 6e : angles 0, 60, 120, 180, 240, 300 -->\n  <!-- Points : (306,162), (258,79), (162,79), (114,162), (162,245), (258,245) -->\n  <polygon points=\"306,162 258,79 162,79 114,162 162,245 258,245\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <!-- Rayon vers z1 -->\n  <line x1=\"210\" y1=\"162\" x2=\"258\" y2=\"79\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <path d=\"M244 162 A34 34 0 0 0 227 132\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"248\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">2π/6</text>\n\n  <circle cx=\"306\" cy=\"162\" r=\"5\" fill=\"#E85D3F\"/><text x=\"316\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">z₀ = 1</text>\n  <circle cx=\"258\" cy=\"79\" r=\"5\" fill=\"#3B82F6\"/><text x=\"266\" y=\"74\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₁ = e^(iπ/3)</text>\n  <circle cx=\"162\" cy=\"79\" r=\"5\" fill=\"#3B82F6\"/><text x=\"154\" y=\"74\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₂</text>\n  <circle cx=\"114\" cy=\"162\" r=\"5\" fill=\"#3B82F6\"/><text x=\"104\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₃ = −1</text>\n  <circle cx=\"162\" cy=\"245\" r=\"5\" fill=\"#3B82F6\"/><text x=\"154\" y=\"256\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₄</text>\n  <circle cx=\"258\" cy=\"245\" r=\"5\" fill=\"#3B82F6\"/><text x=\"266\" y=\"256\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">z₅</text>\n\n  <!-- Encadré Moivre, Euler, Racines n-ièmes -->\n  <rect x=\"404\" y=\"54\" width=\"292\" height=\"212\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"550\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules incontournables</text>\n  <text x=\"418\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Euler : cos θ = (e^(iθ) + e^(−iθ)) / 2</text>\n  <text x=\"460\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">sin θ = (e^(iθ) − e^(−iθ)) / (2i)</text>\n  <text x=\"418\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Moivre : (e^(iθ))ⁿ = e^(inθ)</text>\n  <line x1=\"418\" y1=\"168\" x2=\"682\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"418\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Racines n-ièmes de Z = R·e^(iφ) :</text>\n  <text x=\"430\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">zₖ = R^(1/n) · e^[i(φ + 2kπ)/n]</text>\n  <text x=\"430\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">pour k ∈ {0, 1, ..., n − 1} (polygone régulier)</text>\n  <text x=\"430\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Somme des n racines = 0 (n ≥ 2)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les n racines n-ièmes d’un nombre complexe non nul forment toujours les sommets d’un polygone régulier à n côtés centré en O."
+        },
+        {
+          "num": 2,
+          "label": "Les formules d’Euler permettent de linéariser cosⁿ(x) et sinⁿ(x) pour calculer facilement leurs primitives."
+        }
+      ]
+    }
+  ]
 }

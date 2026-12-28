@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelles sont les deux grandes familles d’isométries du plan ?",
-      "options": ["Translations et homothéties", "Déplacements et antidéplacements", "Rotations et projections", "Similitudes et affinités"],
+      "options": [
+        "Translations et homothéties",
+        "Déplacements et antidéplacements",
+        "Rotations et projections",
+        "Similitudes et affinités"
+      ],
       "correctIndex": 1,
       "explanation": "Les déplacements conservent les angles orientés ; les antidéplacements les changent en leurs opposés."
     },
     {
       "question": "Si une isométrie plane fixe exactement un seul point $\\Omega$, quelle est sa nature ?",
-      "options": ["Une translation", "Une rotation de centre $\\Omega$ (angle $\\neq 0$)", "Une réflexion", "Une symétrie glissée"],
+      "options": [
+        "Une translation",
+        "Une rotation de centre $\\Omega$ (angle $\\neq 0$)",
+        "Une réflexion",
+        "Une symétrie glissée"
+      ],
       "correctIndex": 1,
       "explanation": "La seule isométrie ayant exactement un unique point fixe est une rotation d’angle non nul."
     },
     {
       "question": "Si $s_\\Delta$ est une réflexion d’axe $\\Delta$, que vaut $s_\\Delta \\circ s_\\Delta$ ?",
-      "options": ["Une symétrie centrale", "L’identité $\\operatorname{Id}$", "Une translation", "Une homothétie"],
+      "options": [
+        "Une symétrie centrale",
+        "L’identité $\\operatorname{Id}$",
+        "Une translation",
+        "Une homothétie"
+      ],
       "correctIndex": 1,
       "explanation": "Toute réflexion est involutive : $s_\\Delta \\circ s_\\Delta = \\operatorname{Id}$."
     }
@@ -66,12 +81,32 @@
             "Théorème fondamental : toute isométrie du plan qui fixe $3$ points non alignés est l’identité $\\operatorname{Id}$. On en déduit la classification exhaustive des isométries du plan :"
           ],
           "tableau": {
-            "headers": ["Ensemble des points invariants", "Si c’est un Déplacement", "Si c’est un Antidéplacement"],
+            "headers": [
+              "Ensemble des points invariants",
+              "Si c’est un Déplacement",
+              "Si c’est un Antidéplacement"
+            ],
             "rows": [
-              ["Tout le plan", "Identité $\\operatorname{Id}$", "Impossible"],
-              ["Une droite $(\\Delta)$", "Impossible", "Réflexion $s_\\Delta$ d’axe $(\\Delta)$"],
-              ["Un unique point $\\Omega$", "Rotation $r(\\Omega, \\theta)$ ($\\theta \\not\\equiv 0 \\pmod{2\\pi}$)", "Impossible"],
-              ["Ensemble vide $\\varnothing$", "Translation $t_{\\vec{u}}$ ($\\vec{u} \\neq \\vec{0}$)", "Symétrie glissée $s_\\Delta \\circ t_{\\vec{u}}$ ($\\vec{u} \\parallel \\Delta, \\vec{u} \\neq \\vec{0}$)"]
+              [
+                "Tout le plan",
+                "Identité $\\operatorname{Id}$",
+                "Impossible"
+              ],
+              [
+                "Une droite $(\\Delta)$",
+                "Impossible",
+                "Réflexion $s_\\Delta$ d’axe $(\\Delta)$"
+              ],
+              [
+                "Un unique point $\\Omega$",
+                "Rotation $r(\\Omega, \\theta)$ ($\\theta \\not\\equiv 0 \\pmod{2\\pi}$)",
+                "Impossible"
+              ],
+              [
+                "Ensemble vide $\\varnothing$",
+                "Translation $t_{\\vec{u}}$ ($\\vec{u} \\neq \\vec{0}$)",
+                "Symétrie glissée $s_\\Delta \\circ t_{\\vec{u}}$ ($\\vec{u} \\parallel \\Delta, \\vec{u} \\neq \\vec{0}$)"
+              ]
             ]
           }
         }
@@ -186,6 +221,9 @@
             "\\text{Indirecte } (k \\neq 1) : \\quad s = h(\\Omega, k) \\circ s_\\Delta \\implies s \\circ s = h(\\Omega, k^2)"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-maths-18-similitude-directe"
       ]
     }
   ],
@@ -262,73 +300,133 @@
   "quiz": [
     {
       "question": "La composée de deux antidéplacements est toujours :",
-      "options": ["Un antidéplacement", "Un déplacement", "Une réflexion", "Une homothétie"],
+      "options": [
+        "Un antidéplacement",
+        "Un déplacement",
+        "Une réflexion",
+        "Une homothétie"
+      ],
       "correctIndex": 1,
       "explanation": "Inverser deux fois l’orientation revient à la conserver : c’est un déplacement."
     },
     {
       "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes parallèles ?",
-      "options": ["Une rotation", "Une translation de vecteur $2\\overrightarrow{H_1 H_2}$", "Une réflexion", "Une symétrie glissée"],
+      "options": [
+        "Une rotation",
+        "Une translation de vecteur $2\\overrightarrow{H_1 H_2}$",
+        "Une réflexion",
+        "Une symétrie glissée"
+      ],
       "correctIndex": 1,
       "explanation": "Deux réflexions d’axes parallèles se composent en une translation perpendiculaire aux axes, de vecteur $2\\overrightarrow{H_1 H_2}$."
     },
     {
       "question": "Quelle est la composée $s_{\\Delta_2} \\circ s_{\\Delta_1}$ de deux réflexions d’axes perpendiculaires sécants en $O$ ?",
-      "options": ["L’identité", "La symétrie centrale de centre $O$ (rotation d’angle $\\pi$)", "Une translation", "Une réflexion"],
+      "options": [
+        "L’identité",
+        "La symétrie centrale de centre $O$ (rotation d’angle $\\pi$)",
+        "Une translation",
+        "Une réflexion"
+      ],
       "correctIndex": 1,
       "explanation": "L’angle de la rotation vaut $2 \\times \\frac{\\pi}{2} = \\pi$, c’est la symétrie centrale de centre $O$."
     },
     {
       "question": "Si $f$ est une symétrie glissée d’axe $(\\Delta)$ et de vecteur $\\vec{u}$, que vaut $f \\circ f$ ?",
-      "options": ["$\\operatorname{Id}$", "$t_{\\vec{u}}$", "$t_{2\\vec{u}}$", "$s_\\Delta$"],
+      "options": [
+        "$\\operatorname{Id}$",
+        "$t_{\\vec{u}}$",
+        "$t_{2\\vec{u}}$",
+        "$s_\\Delta$"
+      ],
       "correctIndex": 2,
       "explanation": "$f \\circ f = (s_\\Delta \\circ t_{\\vec{u}}) \\circ (t_{\\vec{u}} \\circ s_\\Delta) = t_{2\\vec{u}}$."
     },
     {
       "question": "Combien de points fixes possède une symétrie glissée ($\\vec{u} \\neq \\vec{0}$) ?",
-      "options": ["Aucun ($\\varnothing$)", "$1$", "Une droite entière", "Tout le plan"],
+      "options": [
+        "Aucun ($\\varnothing$)",
+        "$1$",
+        "Une droite entière",
+        "Tout le plan"
+      ],
       "correctIndex": 0,
       "explanation": "Une symétrie glissée est l’unique type d’antidéplacement sans point fixe."
     },
     {
       "question": "Une isométrie qui fixe $3$ points non alignés est obligatoirement :",
-      "options": ["Une réflexion", "Une rotation", "L’identité $\\operatorname{Id}$", "Une translation"],
+      "options": [
+        "Une réflexion",
+        "Une rotation",
+        "L’identité $\\operatorname{Id}$",
+        "Une translation"
+      ],
       "correctIndex": 2,
       "explanation": "Toute isométrie fixant $3$ points non alignés est l’identité du plan."
     },
     {
       "question": "Pour une symétrie glissée $f$ d’axe $(\\Delta)$, où se situe le milieu du segment $[M ; f(M)]$ ?",
-      "options": ["En $O$", "Toujours sur l’axe $(\\Delta)$", "Toujours sur la médiatrice", "N’importe où"],
+      "options": [
+        "En $O$",
+        "Toujours sur l’axe $(\\Delta)$",
+        "Toujours sur la médiatrice",
+        "N’importe où"
+      ],
       "correctIndex": 1,
       "explanation": "Le milieu de $[M ; f(M)]$ appartient toujours à l’axe $(\\Delta)$."
     },
     {
       "question": "Si $s$ est une similitude indirecte de centre $\\Omega$ et de rapport $k \\neq 1$, que vaut $s \\circ s$ ?",
-      "options": ["$\\operatorname{Id}$", "$h(\\Omega, k^2)$", "$r(\\Omega, \\pi)$", "Une translation"],
+      "options": [
+        "$\\operatorname{Id}$",
+        "$h(\\Omega, k^2)$",
+        "$r(\\Omega, \\pi)$",
+        "Une translation"
+      ],
       "correctIndex": 1,
       "explanation": "$(h(\\Omega, k) \\circ s_\\Delta)^2 = h(\\Omega, k^2) \\circ s_\\Delta^2 = h(\\Omega, k^2)$."
     },
     {
       "question": "Combien existe-t-il d’isométries transformant un segment $[AB]$ en un segment $[A'B']$ de même longueur ?",
-      "options": ["$1$", "$2$ (un déplacement et un antidéplacement)", "$4$", "Une infinité"],
+      "options": [
+        "$1$",
+        "$2$ (un déplacement et un antidéplacement)",
+        "$4$",
+        "Une infinité"
+      ],
       "correctIndex": 1,
       "explanation": "Il existe exactement un déplacement et un antidéplacement envoyant $A$ sur $A'$ et $B$ sur $B'$."
     },
     {
       "question": "Un antidéplacement $z' = a\\bar{z} + b$ ($|a| = 1$) est une réflexion si et seulement si :",
-      "options": ["$b = 0$", "$a\\bar{b} + b = 0$", "$a = 1$", "$a + b = 0$"],
+      "options": [
+        "$b = 0$",
+        "$a\\bar{b} + b = 0$",
+        "$a = 1$",
+        "$a + b = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "$f(f(z)) = z + a\\bar{b} + b = z \\iff a\\bar{b} + b = 0$ (involution)."
     },
     {
       "question": "Toute isométrie du plan est la composée d’au plus combien de réflexions ?",
-      "options": ["$2$", "$3$", "$4$", "$5$"],
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
       "correctIndex": 1,
       "explanation": "$1$ (réflexion), $2$ (translation ou rotation), ou $3$ (symétrie glissée)."
     },
     {
       "question": "Une similitude de rapport $k = 2$ conserve-t-elle le produit scalaire ?",
-      "options": ["Oui", "Non, elle le multiplie par $k^2 = 4$", "Non, elle le multiplie par $k = 2$", "Elle le divise par $2$"],
+      "options": [
+        "Oui",
+        "Non, elle le multiplie par $k^2 = 4$",
+        "Non, elle le multiplie par $k = 2$",
+        "Elle le divise par $2$"
+      ],
       "correctIndex": 1,
       "explanation": "Elle multiplie les normes par $k$ et conserve les angles géométriques, donc le produit scalaire est multiplié par $k^2$."
     }
@@ -342,20 +440,82 @@
     "Deux segments de même longueur ($AB = A'B'$) déterminent exactement $1$ déplacement et $1$ antidéplacement."
   ],
   "lexique": [
-    { "terme": "Isométrie", "definition": "Bijection du plan conservant toutes les distances ($M'N' = MN$)." },
-    { "terme": "Déplacement", "definition": "Isométrie conservant les angles orientés (identité, translation ou rotation)." },
-    { "terme": "Antidéplacement", "definition": "Isométrie inversant les angles orientés (réflexion ou symétrie glissée)." },
-    { "terme": "Symétrie glissée", "definition": "Composée commutative d’une réflexion d’axe $(\\Delta)$ et d’une translation de vecteur non nul $\\vec{u} \\parallel \\Delta$." },
-    { "terme": "Involution", "definition": "Transformation $f$ vérifiant $f \\circ f = \\operatorname{Id}$ (ex. réflexion, symétrie centrale)." },
-    { "terme": "Décomposition canonique", "definition": "Écriture d’une similitude comme composée commutative d’une homothétie et d’une rotation ou réflexion." }
+    {
+      "terme": "Isométrie",
+      "definition": "Bijection du plan conservant toutes les distances ($M'N' = MN$)."
+    },
+    {
+      "terme": "Déplacement",
+      "definition": "Isométrie conservant les angles orientés (identité, translation ou rotation)."
+    },
+    {
+      "terme": "Antidéplacement",
+      "definition": "Isométrie inversant les angles orientés (réflexion ou symétrie glissée)."
+    },
+    {
+      "terme": "Symétrie glissée",
+      "definition": "Composée commutative d’une réflexion d’axe $(\\Delta)$ et d’une translation de vecteur non nul $\\vec{u} \\parallel \\Delta$."
+    },
+    {
+      "terme": "Involution",
+      "definition": "Transformation $f$ vérifiant $f \\circ f = \\operatorname{Id}$ (ex. réflexion, symétrie centrale)."
+    },
+    {
+      "terme": "Décomposition canonique",
+      "definition": "Écriture d’une similitude comme composée commutative d’une homothétie et d’une rotation ou réflexion."
+    }
   ],
   "flashcards": [
-    { "tag": "Classification", "front": "Quels sont les $4$ types d’isométries planes (hors identité) ?", "back": "Translation, rotation (déplacements) ; réflexion, symétrie glissée (antidéplacements)." },
-    { "tag": "Réflexions", "front": "Que vaut $s_{\\Delta_2} \\circ s_{\\Delta_1}$ si $\\Delta_1 \\cap \\Delta_2 = \\{O\\}$ ?", "back": "La rotation de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$." },
-    { "tag": "Symétrie glissée", "front": "Comment trouver le vecteur $\\vec{u}$ d’une symétrie glissée $f$ ?", "back": "En calculant $f \\circ f = t_{2\\vec{u}}$, puis en divisant le vecteur trouvé par $2$." },
-    { "tag": "Axe", "front": "Comment trouver un point de l’axe $(\\Delta)$ d’une symétrie glissée $f$ ?", "back": "En prenant le milieu de $[M ; f(M)]$ pour n’importe quel point $M$ (par exemple $O$)." },
-    { "tag": "Test rapide", "front": "En complexe, comment distinguer réflexion et symétrie glissée pour $z' = a\\bar{z} + b$ ($|a|=1$) ?", "back": "Si $a\\bar{b} + b = 0$, c’est une réflexion ; sinon, c’est une symétrie glissée de vecteur d’affixe $\\frac{a\\bar{b} + b}{2}$." },
-    { "tag": "Similitude indirecte", "front": "Que vaut $s \\circ s$ pour une similitude indirecte $s$ de centre $\\Omega$ et rapport $k$ ?", "back": "L’homothétie $h(\\Omega, k^2)$." }
+    {
+      "tag": "Classification",
+      "front": "Quels sont les $4$ types d’isométries planes (hors identité) ?",
+      "back": "Translation, rotation (déplacements) ; réflexion, symétrie glissée (antidéplacements)."
+    },
+    {
+      "tag": "Réflexions",
+      "front": "Que vaut $s_{\\Delta_2} \\circ s_{\\Delta_1}$ si $\\Delta_1 \\cap \\Delta_2 = \\{O\\}$ ?",
+      "back": "La rotation de centre $O$ et d’angle $2(\\Delta_1 ; \\Delta_2)$."
+    },
+    {
+      "tag": "Symétrie glissée",
+      "front": "Comment trouver le vecteur $\\vec{u}$ d’une symétrie glissée $f$ ?",
+      "back": "En calculant $f \\circ f = t_{2\\vec{u}}$, puis en divisant le vecteur trouvé par $2$."
+    },
+    {
+      "tag": "Axe",
+      "front": "Comment trouver un point de l’axe $(\\Delta)$ d’une symétrie glissée $f$ ?",
+      "back": "En prenant le milieu de $[M ; f(M)]$ pour n’importe quel point $M$ (par exemple $O$)."
+    },
+    {
+      "tag": "Test rapide",
+      "front": "En complexe, comment distinguer réflexion et symétrie glissée pour $z' = a\\bar{z} + b$ ($|a|=1$) ?",
+      "back": "Si $a\\bar{b} + b = 0$, c’est une réflexion ; sinon, c’est une symétrie glissée de vecteur d’affixe $\\frac{a\\bar{b} + b}{2}$."
+    },
+    {
+      "tag": "Similitude indirecte",
+      "front": "Que vaut $s \\circ s$ pour une similitude indirecte $s$ de centre $\\Omega$ et rapport $k$ ?",
+      "back": "L’homothétie $h(\\Omega, k^2)$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-18-similitude-directe",
+      "titre": "Similitude directe plane S(Ω ; k ; θ) : composition d’une homothétie et d’une rotation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Similitude directe plane de centre Oméga, rapport k et angle thêta\">\n  <defs>\n    <marker id=\"tm18Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tm18Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Similitude directe plane S(Ω ; k ; θ) : z’ = a·z + b  (a ∈ ℂ*, k = |a|, θ = arg(a))</text>\n\n  <!-- Centre Ω en (110, 232) -->\n  <!-- M en (240, 232) (distance 130) ; M1 = h(M) avec k=1.5 -> (305, 232) ; M' = r(M1) angle 50° -> (235, 83) -->\n  <line x1=\"110\" y1=\"232\" x2=\"320\" y2=\"232\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"110\" y1=\"232\" x2=\"235\" y2=\"83\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n\n  <!-- Arc de rotation de M1(305, 232) vers M'(235, 83) (R=195) -->\n  <path d=\"M305 232 A195 195 0 0 0 240 88\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\" marker-end=\"url(#tm18Red)\"/>\n\n  <!-- Angle θ -->\n  <path d=\"M168 232 A58 58 0 0 0 147 187\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"174\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">θ</text>\n\n  <!-- Points Ω, M, M1, M' -->\n  <circle cx=\"110\" cy=\"232\" r=\"5.5\" fill=\"#0F172A\"/><text x=\"98\" y=\"244\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#0F172A\">Ω</text>\n  <circle cx=\"240\" cy=\"232\" r=\"5\" fill=\"#3B82F6\"/><text x=\"240\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"305\" cy=\"232\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"314\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">M₁ = h(M)</text>\n  <circle cx=\"235\" cy=\"83\" r=\"5.5\" fill=\"#E85D3F\"/><text x=\"246\" y=\"80\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M’ = S(M)</text>\n\n  <text x=\"175\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#3B82F6\">ΩM</text>\n  <text x=\"158\" y=\"144\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">ΩM’ = k·ΩM</text>\n\n  <!-- Encadré éléments caractéristiques -->\n  <rect x=\"410\" y=\"52\" width=\"288\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"554\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Éléments caractéristiques (a ≠ 1)</text>\n  <text x=\"424\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• Centre Ω : ω = b / (1 − a)</text>\n  <text x=\"424\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Rapport : k = |a| &gt; 0</text>\n  <text x=\"424\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Angle : θ = arg(a) [2π]</text>\n  <line x1=\"424\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"424\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Forme réduite : S = h(Ω, k) ∘ r(Ω, θ)</text>\n  <text x=\"424\" y=\"216\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Si a = 1 : translation de vecteur u(b)</text>\n  <text x=\"424\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Si |a| = 1 (a ≠ 1) : rotation d’angle arg(a)</text>\n  <text x=\"424\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">• Similitude indirecte : z’ = a·z̄ + b</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Une similitude directe multiplie les longueurs par k, les aires par k² et conserve les angles orientés."
+        },
+        {
+          "num": 2,
+          "label": "Si a ≠ 1, son unique point invariant Ω a pour affixe ω = b / (1 − a)."
+        }
+      ]
+    }
+  ]
 }

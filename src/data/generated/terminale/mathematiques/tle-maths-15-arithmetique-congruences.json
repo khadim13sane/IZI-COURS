@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le reste de la division euclidienne de $29$ par $6$ ?",
-      "options": ["$4$", "$5$", "$1$", "$-1$"],
+      "options": [
+        "$4$",
+        "$5$",
+        "$1$",
+        "$-1$"
+      ],
       "correctIndex": 1,
       "explanation": "$29 = 6 \\times 4 + 5$ avec $0 \\le 5 < 6$, donc le reste est $5$."
     },
     {
       "question": "Quel est le reste de la division euclidienne de $-17$ par $5$ ?",
-      "options": ["$-2$", "$2$", "$3$", "$4$"],
+      "options": [
+        "$-2$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
       "correctIndex": 2,
       "explanation": "Le reste doit vérifier $0 \\le r < 5$ : $-17 = 5 \\times (-4) + 3$, donc $r = 3$."
     },
     {
       "question": "Si $a \\equiv 2 \\pmod 5$, à quoi est congru $a^2$ modulo $5$ ?",
-      "options": ["$2$", "$4$", "$0$", "$1$"],
+      "options": [
+        "$2$",
+        "$4$",
+        "$0$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "$a^2 \\equiv 2^2 = 4 \\pmod 5$."
     }
@@ -153,6 +168,9 @@
             "verification": "Comme $0 \\le 6 < 7$, le reste cherché est $6$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-15-congruences-cycle"
       ]
     },
     {
@@ -268,73 +286,133 @@
   "quiz": [
     {
       "question": "Quel est le reste de la division euclidienne de $-23$ par $6$ ?",
-      "options": ["$-5$", "$5$", "$1$", "$4$"],
+      "options": [
+        "$-5$",
+        "$5$",
+        "$1$",
+        "$4$"
+      ],
       "correctIndex": 2,
       "explanation": "$-23 = 6 \\times (-4) + 1$ avec $0 \\le 1 < 6$, donc le reste est $1$."
     },
     {
       "question": "Si $a \\equiv 4 \\pmod 7$ et $b \\equiv 5 \\pmod 7$, à quoi est congru $ab$ modulo $7$ ?",
-      "options": ["$2$", "$6$", "$1$", "$0$"],
+      "options": [
+        "$2$",
+        "$6$",
+        "$1$",
+        "$0$"
+      ],
       "correctIndex": 1,
       "explanation": "$ab \\equiv 4 \\times 5 = 20 = 2 \\times 7 + 6 \\equiv 6 \\pmod 7$."
     },
     {
       "question": "À quoi est congru $10^n$ modulo $9$ pour tout $n \\in \\mathbb{N}$ ?",
-      "options": ["$0$", "$1$", "$-1$", "$n$"],
+      "options": [
+        "$0$",
+        "$1$",
+        "$-1$",
+        "$n$"
+      ],
       "correctIndex": 1,
       "explanation": "$10 \\equiv 1 \\pmod 9 \\implies 10^n \\equiv 1^n = 1 \\pmod 9$."
     },
     {
       "question": "À quoi est congru $10^3$ modulo $11$ ?",
-      "options": ["$1$", "$-1$ (soit $10$)", "$0$", "$3$"],
+      "options": [
+        "$1$",
+        "$-1$ (soit $10$)",
+        "$0$",
+        "$3$"
+      ],
       "correctIndex": 1,
       "explanation": "$10 \\equiv -1 \\pmod{11} \\implies 10^3 \\equiv (-1)^3 = -1 \\equiv 10 \\pmod{11}$."
     },
     {
       "question": "Quel est le reste de $2^{10}$ dans la division euclidienne par $3$ ?",
-      "options": ["$0$", "$1$", "$2$", "$4$"],
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$4$"
+      ],
       "correctIndex": 1,
       "explanation": "$2 \\equiv -1 \\pmod 3 \\implies 2^{10} \\equiv (-1)^{10} = 1 \\pmod 3$."
     },
     {
       "question": "De $4x \\equiv 4y \\pmod 8$, peut-on déduire $x \\equiv y \\pmod 8$ ?",
-      "options": ["Oui toujours", "Non, contre-exemple $x = 0, y = 2$", "Oui car $4 > 0$", "Seulement si $x > y$"],
+      "options": [
+        "Oui toujours",
+        "Non, contre-exemple $x = 0, y = 2$",
+        "Oui car $4 > 0$",
+        "Seulement si $x > y$"
+      ],
       "correctIndex": 1,
       "explanation": "$4(0) \\equiv 4(2) \\pmod 8$, mais $0 \\not\\equiv 2 \\pmod 8$ car $\\operatorname{PGCD}(4, 8) = 4 \\neq 1$."
     },
     {
       "question": "Combien le nombre $6$ possède-t-il de diviseurs dans $\\mathbb{Z}$ (positifs ET négatifs) ?",
-      "options": ["$4$", "$6$", "$8$", "$12$"],
+      "options": [
+        "$4$",
+        "$6$",
+        "$8$",
+        "$12$"
+      ],
       "correctIndex": 2,
       "explanation": "$4$ diviseurs positifs ($1, 2, 3, 6$) et $4$ négatifs ($-1, -2, -3, -6$), soit $8$ diviseurs dans $\\mathbb{Z}$."
     },
     {
       "question": "Quelle est la solution dans $\\mathbb{Z}$ de $3x \\equiv 1 \\pmod 5$ ?",
-      "options": ["$x \\equiv 1 \\pmod 5$", "$x \\equiv 2 \\pmod 5$", "$x \\equiv 3 \\pmod 5$", "$x \\equiv 4 \\pmod 5$"],
+      "options": [
+        "$x \\equiv 1 \\pmod 5$",
+        "$x \\equiv 2 \\pmod 5$",
+        "$x \\equiv 3 \\pmod 5$",
+        "$x \\equiv 4 \\pmod 5$"
+      ],
       "correctIndex": 1,
       "explanation": "$3 \\times 2 = 6 \\equiv 1 \\pmod 5$, donc $x \\equiv 2 \\pmod 5$."
     },
     {
       "question": "Pour tout entier $n$, $n^2$ modulo $4$ ne peut être congru qu’à :",
-      "options": ["$0$ ou $1$", "$0, 1$ ou $2$", "$1$ ou $3$", "$0, 1, 2$ ou $3$"],
+      "options": [
+        "$0$ ou $1$",
+        "$0, 1$ ou $2$",
+        "$1$ ou $3$",
+        "$0, 1, 2$ ou $3$"
+      ],
       "correctIndex": 0,
       "explanation": "$0^2 \\equiv 0$, $1^2 \\equiv 1$, $2^2 \\equiv 0$, $3^2 = 9 \\equiv 1 \\pmod 4$ : un carré n’est jamais congru à $2$ ou $3$ modulo $4$ !"
     },
     {
       "question": "Si $d \\mid a$ et $d \\mid b$, alors $d$ divise obligatoirement :",
-      "options": ["$a + b$ seulement", "$3a - 5b$", "$ab + 1$", "$a / b$"],
+      "options": [
+        "$a + b$ seulement",
+        "$3a - 5b$",
+        "$ab + 1$",
+        "$a / b$"
+      ],
       "correctIndex": 1,
       "explanation": "$d$ divise toute combinaison linéaire $au + bv$ ($u, v \\in \\mathbb{Z}$), en particulier $3a - 5b$."
     },
     {
       "question": "Quel est le chiffre des unités de $9^{2025}$ ?",
-      "options": ["$1$", "$9$", "$3$", "$7$"],
+      "options": [
+        "$1$",
+        "$9$",
+        "$3$",
+        "$7$"
+      ],
       "correctIndex": 1,
       "explanation": "$9 \\equiv -1 \\pmod{10} \\implies 9^{2025} \\equiv (-1)^{2025} = -1 \\equiv 9 \\pmod{10}$."
     },
     {
       "question": "Pour $a \\in \\mathbb{Z}$ et $b \\in \\mathbb{N}^*$, dans $a = bq + r$, la condition sur $r$ est :",
-      "options": ["$0 < r < b$", "$0 \\le r \\le b$", "$0 \\le r < b$", "$-b < r < b$"],
+      "options": [
+        "$0 < r < b$",
+        "$0 \\le r \\le b$",
+        "$0 \\le r < b$",
+        "$-b < r < b$"
+      ],
       "correctIndex": 2,
       "explanation": "Le reste vérifie toujours $0 \\le r < b$ (positif ou nul, strictement inférieur au diviseur $b$)."
     }
@@ -348,20 +426,82 @@
     "Carrés modulo $4$ : $n^2 \\equiv 0$ ou $1 \\pmod 4$ (utile pour prouver l’absence de solutions entières)."
   ],
   "lexique": [
-    { "terme": "Division euclidienne", "definition": "Écriture unique $a = bq + r$ ($b \\in \\mathbb{N}^*$) avec $0 \\le r < b$." },
-    { "terme": "Combinaison linéaire", "definition": "Expression $au + bv$ ($u, v \\in \\mathbb{Z}$) divisible par tout diviseur commun de $a$ et $b$." },
-    { "terme": "Congruence modulo $n$", "definition": "Relation $a \\equiv b \\pmod n$ signifiant que $n$ divise $a - b$." },
-    { "terme": "Inverse modulaire", "definition": "Entier $u$ tel que $au \\equiv 1 \\pmod n$ (existe si et seulement si $\\operatorname{PGCD}(a, n) = 1$)." },
-    { "terme": "Classe de congruence", "definition": "Ensemble des entiers ayant le même reste $r \\in \\{0, \\dots, n - 1\\}$ modulo $n$." },
-    { "terme": "Période des puissances", "definition": "Plus petit entier $d \\ge 1$ tel que $a^d \\equiv 1 \\pmod n$." }
+    {
+      "terme": "Division euclidienne",
+      "definition": "Écriture unique $a = bq + r$ ($b \\in \\mathbb{N}^*$) avec $0 \\le r < b$."
+    },
+    {
+      "terme": "Combinaison linéaire",
+      "definition": "Expression $au + bv$ ($u, v \\in \\mathbb{Z}$) divisible par tout diviseur commun de $a$ et $b$."
+    },
+    {
+      "terme": "Congruence modulo $n$",
+      "definition": "Relation $a \\equiv b \\pmod n$ signifiant que $n$ divise $a - b$."
+    },
+    {
+      "terme": "Inverse modulaire",
+      "definition": "Entier $u$ tel que $au \\equiv 1 \\pmod n$ (existe si et seulement si $\\operatorname{PGCD}(a, n) = 1$)."
+    },
+    {
+      "terme": "Classe de congruence",
+      "definition": "Ensemble des entiers ayant le même reste $r \\in \\{0, \\dots, n - 1\\}$ modulo $n$."
+    },
+    {
+      "terme": "Période des puissances",
+      "definition": "Plus petit entier $d \\ge 1$ tel que $a^d \\equiv 1 \\pmod n$."
+    }
   ],
   "flashcards": [
-    { "tag": "Piège", "front": "Quel est le reste de $-17$ par $5$ ?", "back": "$3$ (car $-17 = 5 \\times (-4) + 3$ et $0 \\le 3 < 5$, jamais $-2$ !)." },
-    { "tag": "Méthode", "front": "Comment trouver tous les $n$ tels que $(n + 2) \\mid (3n + 11)$ ?", "back": "Éliminer $n$ : $(3n + 11) - 3(n + 2) = 5$, donc $(n + 2) \\mid 5$." },
-    { "tag": "Puissances", "front": "Comment calculer le reste de $a^{2025}$ modulo $n$ ?", "back": "Trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis faire la division euclidienne de $2025$ par $d$." },
-    { "tag": "Critère 11", "front": "Quand un nombre en base $10$ est-il divisible par $11$ ?", "back": "Lorsque la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$." },
-    { "tag": "Interdit", "front": "Peut-on toujours simplifier $ca \\equiv cb \\pmod n$ en $a \\equiv b \\pmod n$ ?", "back": "NON ! Uniquement si $\\operatorname{PGCD}(c, n) = 1$." },
-    { "tag": "Astuce BAC", "front": "À quoi peut être congru un carré parfait $n^2$ modulo $4$ ?", "back": "Uniquement à $0$ ou $1$ modulo $4$ (jamais $2$ ni $3$)." }
+    {
+      "tag": "Piège",
+      "front": "Quel est le reste de $-17$ par $5$ ?",
+      "back": "$3$ (car $-17 = 5 \\times (-4) + 3$ et $0 \\le 3 < 5$, jamais $-2$ !)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver tous les $n$ tels que $(n + 2) \\mid (3n + 11)$ ?",
+      "back": "Éliminer $n$ : $(3n + 11) - 3(n + 2) = 5$, donc $(n + 2) \\mid 5$."
+    },
+    {
+      "tag": "Puissances",
+      "front": "Comment calculer le reste de $a^{2025}$ modulo $n$ ?",
+      "back": "Trouver $d$ tel que $a^d \\equiv \\pm 1 \\pmod n$, puis faire la division euclidienne de $2025$ par $d$."
+    },
+    {
+      "tag": "Critère 11",
+      "front": "Quand un nombre en base $10$ est-il divisible par $11$ ?",
+      "back": "Lorsque la somme alternée de ses chiffres ($a_0 - a_1 + a_2 - \\dots$) est divisible par $11$."
+    },
+    {
+      "tag": "Interdit",
+      "front": "Peut-on toujours simplifier $ca \\equiv cb \\pmod n$ en $a \\equiv b \\pmod n$ ?",
+      "back": "NON ! Uniquement si $\\operatorname{PGCD}(c, n) = 1$."
+    },
+    {
+      "tag": "Astuce BAC",
+      "front": "À quoi peut être congru un carré parfait $n^2$ modulo $4$ ?",
+      "back": "Uniquement à $0$ ou $1$ modulo $4$ (jamais $2$ ni $3$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-15-congruences-cycle",
+      "titre": "Division euclidienne (a = bq + r) et horloge modulaire des congruences modulo 6",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Division euclidienne et cercle modulaire des congruences modulo 6\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Division euclidienne dans ℤ et arithmétique modulaire (congruences modulo n)</text>\n\n  <!-- Gauche : Division euclidienne -->\n  <rect x=\"22\" y=\"44\" width=\"328\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"186\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Division euclidienne : a = b·q + r</text>\n\n  <rect x=\"64\" y=\"88\" width=\"244\" height=\"58\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <text x=\"186\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1D4ED8\">a = b · q + r</text>\n  <text x=\"186\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Condition stricte : 0 ≤ r &lt; |b|</text>\n\n  <text x=\"40\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Exemple positif : 29 = 6 × 4 + <tspan font-weight=\"700\" fill=\"#0F766E\">5</tspan></text>\n  <text x=\"40\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Piège négatif : −29 = 6 × (−5) + <tspan font-weight=\"700\" fill=\"#E85D3F\">1</tspan></text>\n  <text x=\"52\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">(et NON 6 × (−4) − 5 car r doit être ≥ 0 !)</text>\n  <text x=\"186\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">a ≡ r [n]  ⇔  n divise (a − r)</text>\n\n  <!-- Droite : Horloge modulaire modulo 6 -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Cercle des restes modulo 6 (ℤ/6ℤ)</text>\n\n  <!-- Cercle centré en (535, 162), R = 64 -->\n  <circle cx=\"535\" cy=\"162\" r=\"64\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2.2\"/>\n  <circle cx=\"535\" cy=\"98\" r=\"13\" fill=\"#0F172A\"/><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">0</text>\n  <circle cx=\"590\" cy=\"130\" r=\"13\" fill=\"#E85D3F\"/><text x=\"590\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">1</text>\n  <circle cx=\"590\" cy=\"194\" r=\"13\" fill=\"#3B82F6\"/><text x=\"590\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">2</text>\n  <circle cx=\"535\" cy=\"226\" r=\"13\" fill=\"#3B82F6\"/><text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">3</text>\n  <circle cx=\"480\" cy=\"194\" r=\"13\" fill=\"#3B82F6\"/><text x=\"480\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">4</text>\n  <circle cx=\"480\" cy=\"130\" r=\"13\" fill=\"#0F766E\"/><text x=\"480\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">5</text>\n\n  <text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">mod 6</text>\n  <text x=\"535\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">6 restes : 0 à 5</text>\n  <text x=\"612\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">7, 13, −5…</text>\n  <text x=\"458\" y=\"134\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">5, 11, 29…</text>\n  <text x=\"535\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Compatible avec +, −, × et puissances (mais PAS ÷ !)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans une division euclidienne, le reste r est toujours positif ou nul et strictement inférieur au diviseur."
+        },
+        {
+          "num": 2,
+          "label": "Pour trouver le reste de aⁿ modulo b, repérer une périodicité (souvent aᵏ ≡ 1 ou −1 [b])."
+        }
+      ]
+    }
+  ]
 }

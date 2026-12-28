@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $\\vec{u}(1 ; -2 ; 3)$ et $\\vec{v}(2 ; 1 ; 0)$, que vaut le produit scalaire $\\vec{u} \\cdot \\vec{v}$ ?",
-      "options": ["$0$", "$4$", "$-1$", "$3$"],
+      "options": [
+        "$0$",
+        "$4$",
+        "$-1$",
+        "$3$"
+      ],
       "correctIndex": 0,
       "explanation": "$\\vec{u} \\cdot \\vec{v} = 1(2) + (-2)(1) + 3(0) = 2 - 2 + 0 = 0$ : les vecteurs sont orthogonaux."
     },
     {
       "question": "Quel est un vecteur normal au plan $(\\mathcal{P}) : 2x - y + 4z - 7 = 0$ ?",
-      "options": ["$\\vec{n}(2 ; 1 ; 4)$", "$\\vec{n}(2 ; -1 ; 4)$", "$\\vec{n}(2 ; -1 ; -7)$", "$\\vec{n}(-1 ; 4 ; -7)$"],
+      "options": [
+        "$\\vec{n}(2 ; 1 ; 4)$",
+        "$\\vec{n}(2 ; -1 ; 4)$",
+        "$\\vec{n}(2 ; -1 ; -7)$",
+        "$\\vec{n}(-1 ; 4 ; -7)$"
+      ],
       "correctIndex": 1,
       "explanation": "Les coordonnées d’un vecteur normal à $ax + by + cz + d = 0$ sont $(a ; b ; c) = (2 ; -1 ; 4)$."
     },
     {
       "question": "Pour que le barycentre de $\\{(A, \\alpha), (B, \\beta), (C, \\gamma)\\}$ existe, quelle condition est nécessaire et suffisante ?",
-      "options": ["$\\alpha, \\beta, \\gamma > 0$", "$\\alpha + \\beta + \\gamma \\neq 0$", "$\\alpha + \\beta + \\gamma = 1$", "$A, B, C$ alignés"],
+      "options": [
+        "$\\alpha, \\beta, \\gamma > 0$",
+        "$\\alpha + \\beta + \\gamma \\neq 0$",
+        "$\\alpha + \\beta + \\gamma = 1$",
+        "$A, B, C$ alignés"
+      ],
       "correctIndex": 1,
       "explanation": "Le barycentre existe et est unique si et seulement si la somme des coefficients est non nulle."
     }
@@ -111,6 +126,9 @@
             "verification": "Vérifions l’orthogonalité : $(6;3;2) \\cdot (-1;2;0) = -6 + 6 = 0$ et $(6;3;2) \\cdot (-1;0;3) = -6 + 6 = 0$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-17-produit-vectoriel"
       ]
     },
     {
@@ -265,73 +283,133 @@
   "quiz": [
     {
       "question": "Que vaut $\\vec{u} \\wedge \\vec{u}$ pour tout vecteur $\\vec{u}$ de l’espace ?",
-      "options": ["$\\|\\vec{u}\\|^2$", "$\\vec{0}$", "$2\\vec{u}$", "$1$"],
+      "options": [
+        "$\\|\\vec{u}\\|^2$",
+        "$\\vec{0}$",
+        "$2\\vec{u}$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "Deux vecteurs colinéaires ont toujours un produit vectoriel nul : $\\vec{u} \\wedge \\vec{u} = \\vec{0}$."
     },
     {
       "question": "Dans une base orthonormée directe $(\\vec{i}, \\vec{j}, \\vec{k})$, que vaut $\\vec{j} \\wedge \\vec{i}$ ?",
-      "options": ["$\\vec{k}$", "$-\\vec{k}$", "$\\vec{0}$", "$\\vec{i}$"],
+      "options": [
+        "$\\vec{k}$",
+        "$-\\vec{k}$",
+        "$\\vec{0}$",
+        "$\\vec{i}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{i} \\wedge \\vec{j} = \\vec{k}$, et par antisymétrie $\\vec{j} \\wedge \\vec{i} = -\\vec{k}$."
     },
     {
       "question": "Quelle formule donne l’aire du triangle $ABC$ ?",
-      "options": ["$\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$\\frac{1}{6}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$", "$|\\overrightarrow{AB} \\cdot \\overrightarrow{AC}|$"],
+      "options": [
+        "$\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+        "$\\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+        "$\\frac{1}{6}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\|$",
+        "$|\\overrightarrow{AB} \\cdot \\overrightarrow{AC}|$"
+      ],
       "correctIndex": 1,
       "explanation": "La norme du produit vectoriel est l’aire du parallélogramme, donc celle du triangle est sa moitié."
     },
     {
       "question": "Quelle est la distance de l’origine $O(0;0;0)$ au plan $x + 2y - 2z + 6 = 0$ ?",
-      "options": ["$6$", "$2$", "$3$", "$\\frac{6}{5}$"],
+      "options": [
+        "$6$",
+        "$2$",
+        "$3$",
+        "$\\frac{6}{5}$"
+      ],
       "correctIndex": 1,
       "explanation": "$d(O, \\mathcal{P}) = \\frac{|6|}{\\sqrt{1 + 4 + 4}} = \\frac{6}{3} = 2$."
     },
     {
       "question": "Que vaut le volume du tétraèdre $ABCD$ ?",
-      "options": ["$\\frac{1}{2}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$\\frac{1}{3}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$", "$|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$"],
+      "options": [
+        "$\\frac{1}{2}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+        "$\\frac{1}{3}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+        "$\\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$",
+        "$|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\mathcal{V} = \\frac{1}{3} \\times \\frac{1}{2}\\|\\overrightarrow{AB} \\wedge \\overrightarrow{AC}\\| \\times h = \\frac{1}{6}|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}|$."
     },
     {
       "question": "Une droite $(\\mathcal{D})$ de vecteur directeur $\\vec{u}$ est parallèle au plan $(\\mathcal{P})$ de vecteur normal $\\vec{n}$ si et seulement si :",
-      "options": ["$\\vec{u} \\wedge \\vec{n} = \\vec{0}$", "$\\vec{u} \\cdot \\vec{n} = 0$", "$\\vec{u} = \\vec{n}$", "$\\|\\vec{u}\\| = \\|\\vec{n}\\|$"],
+      "options": [
+        "$\\vec{u} \\wedge \\vec{n} = \\vec{0}$",
+        "$\\vec{u} \\cdot \\vec{n} = 0$",
+        "$\\vec{u} = \\vec{n}$",
+        "$\\|\\vec{u}\\| = \\|\\vec{n}\\|$"
+      ],
       "correctIndex": 1,
       "explanation": "La droite est parallèle au plan lorsque son vecteur directeur est orthogonal au vecteur normal : $\\vec{u} \\cdot \\vec{n} = 0$."
     },
     {
       "question": "Si la distance $h$ du centre d’une sphère de rayon $R = 5$ à un plan vaut $h = 4$, l’intersection est :",
-      "options": ["Vide", "Un point", "Un cercle de rayon $3$", "Un cercle de rayon $1$"],
+      "options": [
+        "Vide",
+        "Un point",
+        "Un cercle de rayon $3$",
+        "Un cercle de rayon $1$"
+      ],
       "correctIndex": 2,
       "explanation": "$r = \\sqrt{R^2 - h^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$."
     },
     {
       "question": "Si $\\alpha + \\beta + \\gamma = 0$, alors le vecteur $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB} + \\gamma\\overrightarrow{MC}$ est :",
-      "options": ["Toujours nul", "Indépendant du point $M$", "Égal à $\\overrightarrow{MG}$", "Orthogonal à $(ABC)$"],
+      "options": [
+        "Toujours nul",
+        "Indépendant du point $M$",
+        "Égal à $\\overrightarrow{MG}$",
+        "Orthogonal à $(ABC)$"
+      ],
       "correctIndex": 1,
       "explanation": "Lorsque la somme des coefficients est nulle, la combinaison vectorielle est constante (indépendante de $M$)."
     },
     {
       "question": "Dans l’espace, l’équation $2x + 3y - z = 5$ représente :",
-      "options": ["Une droite", "Un plan", "Une sphère", "Un point"],
+      "options": [
+        "Une droite",
+        "Un plan",
+        "Une sphère",
+        "Un point"
+      ],
       "correctIndex": 1,
       "explanation": "Une équation linéaire unique $ax + by + cz + d = 0$ définit toujours un PLAN dans l’espace."
     },
     {
       "question": "Si $\\vec{n}_1(1;2;-1)$ et $\\vec{n}_2(2;-1;0)$ sont les vecteurs normaux de deux plans, ces deux plans sont :",
-      "options": ["Parallèles", "Perpendiculaires", "Confondus", "Disjoints"],
+      "options": [
+        "Parallèles",
+        "Perpendiculaires",
+        "Confondus",
+        "Disjoints"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{n}_1 \\cdot \\vec{n}_2 = 2 - 2 + 0 = 0$ : les deux plans sont perpendiculaires."
     },
     {
       "question": "Quel est le rayon de la sphère $(x - 1)^2 + y^2 + (z + 2)^2 = 16$ ?",
-      "options": ["$16$", "$4$", "$2$", "$8$"],
+      "options": [
+        "$16$",
+        "$4$",
+        "$2$",
+        "$8$"
+      ],
       "correctIndex": 1,
       "explanation": "$R^2 = 16 \\implies R = 4$."
     },
     {
       "question": "Quelle condition prouve que $4$ points $A, B, C, D$ sont coplanaires ?",
-      "options": ["$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = 0$", "$(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$", "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\vec{0}$", "$AB = CD$"],
+      "options": [
+        "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = 0$",
+        "$(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD} = 0$",
+        "$\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = \\vec{0}$",
+        "$AB = CD$"
+      ],
       "correctIndex": 1,
       "explanation": "Le volume du tétraèdre $ABCD$ est nul si et seulement si le produit mixte est nul."
     }
@@ -345,20 +423,82 @@
     "Sphère $\\cap$ Plan : si $h = d(\\Omega, \\mathcal{P}) < R$, cercle de rayon $r = \\sqrt{R^2 - h^2}$."
   ],
   "lexique": [
-    { "terme": "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$", "definition": "Vecteur orthogonal à $\\vec{u}$ et $\\vec{v}$, de norme $\\|\\vec{u}\\|\\|\\vec{v}\\|\\,|\\sin(\\vec{u},\\vec{v})|$." },
-    { "terme": "Produit mixte", "definition": "Nombre réel $(\\vec{u} \\wedge \\vec{v}) \\cdot \\vec{w}$, égal au volume algébrique du parallélépipède (et $6\\times$ celui du tétraèdre)." },
-    { "terme": "Vecteur normal à un plan", "definition": "Tout vecteur non nul orthogonal à tous les vecteurs directeurs du plan." },
-    { "terme": "Représentation paramétrique", "definition": "Système exprimant $(x, y, z)$ d’un point d’une droite en fonction d’un paramètre réel $t$." },
-    { "terme": "Associativité du barycentre", "definition": "Propriété permettant de remplacer une partie des points par leur barycentre partiel." },
-    { "terme": "Formule de Leibniz", "definition": "Identité $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i)MG^2 + \\sum \\alpha_i GA_i^2$." }
+    {
+      "terme": "Produit vectoriel $\\vec{u} \\wedge \\vec{v}$",
+      "definition": "Vecteur orthogonal à $\\vec{u}$ et $\\vec{v}$, de norme $\\|\\vec{u}\\|\\|\\vec{v}\\|\\,|\\sin(\\vec{u},\\vec{v})|$."
+    },
+    {
+      "terme": "Produit mixte",
+      "definition": "Nombre réel $(\\vec{u} \\wedge \\vec{v}) \\cdot \\vec{w}$, égal au volume algébrique du parallélépipède (et $6\\times$ celui du tétraèdre)."
+    },
+    {
+      "terme": "Vecteur normal à un plan",
+      "definition": "Tout vecteur non nul orthogonal à tous les vecteurs directeurs du plan."
+    },
+    {
+      "terme": "Représentation paramétrique",
+      "definition": "Système exprimant $(x, y, z)$ d’un point d’une droite en fonction d’un paramètre réel $t$."
+    },
+    {
+      "terme": "Associativité du barycentre",
+      "definition": "Propriété permettant de remplacer une partie des points par leur barycentre partiel."
+    },
+    {
+      "terme": "Formule de Leibniz",
+      "definition": "Identité $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i)MG^2 + \\sum \\alpha_i GA_i^2$."
+    }
   ],
   "flashcards": [
-    { "tag": "Produit vectoriel", "front": "Comment obtenir un vecteur normal au plan $(ABC)$ ?", "back": "En calculant le produit vectoriel $\\vec{n} = \\overrightarrow{AB} \\wedge \\overrightarrow{AC}$." },
-    { "tag": "Volume", "front": "Quelle formule donne le volume d’un tétraèdre $ABCD$ ?", "back": "$\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$." },
-    { "tag": "Distance", "front": "Quelle est la distance de $M_0(x_0;y_0;z_0)$ au plan $ax + by + cz + d = 0$ ?", "back": "$d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$." },
-    { "tag": "Droite/Plan", "front": "À quelle condition la droite $(\\vec{u})$ est-elle parallèle au plan $(\\vec{n})$ ?", "back": "$\\vec{u} \\cdot \\vec{n} = 0$ (orthogonalité du directeur et du normal !)." },
-    { "tag": "Sphère", "front": "Si $d(\\Omega, \\mathcal{P}) = h < R$, quel est le rayon du cercle d’intersection ?", "back": "$r = \\sqrt{R^2 - h^2}$." },
-    { "tag": "Barycentre", "front": "À quoi se réduit $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}$ si $\\alpha + \\beta \\neq 0$ ?", "back": "À $(\\alpha + \\beta)\\overrightarrow{MG}$ où $G$ est le barycentre de $(A, \\alpha)$ et $(B, \\beta)$." }
+    {
+      "tag": "Produit vectoriel",
+      "front": "Comment obtenir un vecteur normal au plan $(ABC)$ ?",
+      "back": "En calculant le produit vectoriel $\\vec{n} = \\overrightarrow{AB} \\wedge \\overrightarrow{AC}$."
+    },
+    {
+      "tag": "Volume",
+      "front": "Quelle formule donne le volume d’un tétraèdre $ABCD$ ?",
+      "back": "$\\mathcal{V}(ABCD) = \\frac{1}{6}\\left|(\\overrightarrow{AB} \\wedge \\overrightarrow{AC}) \\cdot \\overrightarrow{AD}\\right|$."
+    },
+    {
+      "tag": "Distance",
+      "front": "Quelle est la distance de $M_0(x_0;y_0;z_0)$ au plan $ax + by + cz + d = 0$ ?",
+      "back": "$d(M_0, \\mathcal{P}) = \\frac{|ax_0 + by_0 + cz_0 + d|}{\\sqrt{a^2 + b^2 + c^2}}$."
+    },
+    {
+      "tag": "Droite/Plan",
+      "front": "À quelle condition la droite $(\\vec{u})$ est-elle parallèle au plan $(\\vec{n})$ ?",
+      "back": "$\\vec{u} \\cdot \\vec{n} = 0$ (orthogonalité du directeur et du normal !)."
+    },
+    {
+      "tag": "Sphère",
+      "front": "Si $d(\\Omega, \\mathcal{P}) = h < R$, quel est le rayon du cercle d’intersection ?",
+      "back": "$r = \\sqrt{R^2 - h^2}$."
+    },
+    {
+      "tag": "Barycentre",
+      "front": "À quoi se réduit $\\alpha\\overrightarrow{MA} + \\beta\\overrightarrow{MB}$ si $\\alpha + \\beta \\neq 0$ ?",
+      "back": "À $(\\alpha + \\beta)\\overrightarrow{MG}$ où $G$ est le barycentre de $(A, \\alpha)$ et $(B, \\beta)$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-17-produit-vectoriel",
+      "titre": "Produit vectoriel u ∧ v dans l’espace orienté : vecteur normal et aire du parallélogramme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Produit vectoriel u vectoriel v orthogonal au plan et aire du parallélogramme\">\n  <defs>\n    <marker id=\"tm17Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tm17Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tm17Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Produit vectoriel u ∧ v : orthogonal au plan (u, v) et norme = aire du parallélogramme</text>\n\n  <!-- Plan (P) contenant u et v -->\n  <!-- Parallélogramme OACB : O(146, 218), A(316, 218), B(216, 152), C(386, 152) -->\n  <polygon points=\"146,218 316,218 386,152 216,152\" fill=\"#EFF6FF\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"274\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Aire = ||u ∧ v||</text>\n\n  <!-- Vecteur u (O -> A) -->\n  <line x1=\"146\" y1=\"218\" x2=\"310\" y2=\"218\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#tm17Blue)\"/>\n  <text x=\"230\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">u</text>\n\n  <!-- Vecteur v (O -> B) -->\n  <line x1=\"146\" y1=\"218\" x2=\"212\" y2=\"156\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tm17Teal)\"/>\n  <text x=\"172\" y=\"176\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">v</text>\n\n  <!-- Vecteur w = u ∧ v vertical vers le haut -->\n  <line x1=\"146\" y1=\"218\" x2=\"146\" y2=\"66\" stroke=\"#E85D3F\" stroke-width=\"3.4\" marker-end=\"url(#tm17Red)\"/>\n  <text x=\"158\" y=\"82\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#E85D3F\">w = u ∧ v</text>\n\n  <!-- Angles droits -->\n  <rect x=\"146\" y=\"204\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <path d=\"M146 202 L157 192 L157 207\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"146\" cy=\"218\" r=\"4.5\" fill=\"#0F172A\"/>\n  <text x=\"136\" y=\"232\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n\n  <!-- Encadré propriétés espace -->\n  <rect x=\"424\" y=\"54\" width=\"274\" height=\"210\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"561\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Propriétés &amp; Applications BAC</text>\n  <text x=\"438\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• (u ∧ v) ⊥ u  et  (u ∧ v) ⊥ v</text>\n  <text x=\"438\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Base directe (u, v, u ∧ v)</text>\n  <text x=\"438\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Antisymétrie : v ∧ u = −(u ∧ v)</text>\n  <text x=\"438\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• u ∧ v = 0 ⇔ u et v colinéaires</text>\n  <line x1=\"438\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"438\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Aire(△ABC) = (1/2) · ||AB ∧ AC||</text>\n  <text x=\"438\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Vecteur normal au plan (ABC) : n = AB ∧ AC</text>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">• Volume tétraèdre = (1/6) | (AB ∧ AC) · AD |</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour trouver une équation cartésienne ax + by + cz + d = 0 du plan (ABC), calculer n = AB ∧ AC."
+        },
+        {
+          "num": 2,
+          "label": "La distance d’un point M à une droite (A, u) vaut d(M, D) = ||AM ∧ u|| / ||u||."
+        }
+      ]
+    }
+  ]
 }

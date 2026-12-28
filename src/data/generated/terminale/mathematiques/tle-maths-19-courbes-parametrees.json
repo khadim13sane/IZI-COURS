@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $x(-t) = x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
-      "options": ["Symétrie par rapport à $(Oy)$", "Symétrie par rapport à $(Ox)$", "Symétrie centrale par rapport à $O$", "Aucune symétrie"],
+      "options": [
+        "Symétrie par rapport à $(Oy)$",
+        "Symétrie par rapport à $(Ox)$",
+        "Symétrie centrale par rapport à $O$",
+        "Aucune symétrie"
+      ],
       "correctIndex": 1,
       "explanation": "$M(-t) = (x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’axe des abscisses $(Ox)$."
     },
     {
       "question": "Si $x'(t_0) = 0$ et $y'(t_0) = 3 \\neq 0$, quelle est la direction de la tangente au point $M(t_0)$ ?",
-      "options": ["Horizontale", "Verticale", "De pente $3$", "Point stationnaire"],
+      "options": [
+        "Horizontale",
+        "Verticale",
+        "De pente $3$",
+        "Point stationnaire"
+      ],
       "correctIndex": 1,
       "explanation": "Le vecteur tangent $\\vec{V}(t_0) = (0 ; 3)$ est vertical : la tangente en $M(t_0)$ est verticale."
     },
     {
       "question": "Quelle est la période commune de $x(t) = \\cos t$ et $y(t) = \\sin(2t)$ ?",
-      "options": ["$\\pi$", "$2\\pi$", "$4\\pi$", "$\\frac{\\pi}{2}$"],
+      "options": [
+        "$\\pi$",
+        "$2\\pi$",
+        "$4\\pi$",
+        "$\\frac{\\pi}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos t$ est $2\\pi$-périodique et $\\sin(2t)$ est $\\pi$-périodique ; la période commune est $\\operatorname{PPCM}(2\\pi, \\pi) = 2\\pi$."
     }
@@ -61,12 +76,32 @@
             "Avant de dériver, comparez toujours $M(-t)$, $M(\\pi - t)$, $M(\\pi + t)$ ou $M(1/t)$ à $M(t)$ afin de diviser la taille du domaine d’étude par $2$ ou par $4$ !"
           ],
           "tableau": {
-            "headers": ["Relation sur $x(t')$ et $y(t')$", "Transformation géométrique", "Symétrie de la courbe"],
+            "headers": [
+              "Relation sur $x(t')$ et $y(t')$",
+              "Transformation géométrique",
+              "Symétrie de la courbe"
+            ],
             "rows": [
-              ["$x(t') = x(t)$ et $y(t') = -y(t)$", "Réflexion d’axe $(Ox)$", "Axe $(Ox)$"],
-              ["$x(t') = -x(t)$ et $y(t') = y(t)$", "Réflexion d’axe $(Oy)$", "Axe $(Oy)$"],
-              ["$x(t') = -x(t)$ et $y(t') = -y(t)$", "Symétrie centrale de centre $O$", "Centre $O$"],
-              ["$x(t') = y(t)$ et $y(t') = x(t)$", "Réflexion d’axe $y = x$", "Première bissectrice $(y = x)$"]
+              [
+                "$x(t') = x(t)$ et $y(t') = -y(t)$",
+                "Réflexion d’axe $(Ox)$",
+                "Axe $(Ox)$"
+              ],
+              [
+                "$x(t') = -x(t)$ et $y(t') = y(t)$",
+                "Réflexion d’axe $(Oy)$",
+                "Axe $(Oy)$"
+              ],
+              [
+                "$x(t') = -x(t)$ et $y(t') = -y(t)$",
+                "Symétrie centrale de centre $O$",
+                "Centre $O$"
+              ],
+              [
+                "$x(t') = y(t)$ et $y(t') = x(t)$",
+                "Réflexion d’axe $y = x$",
+                "Première bissectrice $(y = x)$"
+              ]
             ]
           }
         }
@@ -99,6 +134,9 @@
             "On lit alors directement le sens de déplacement du point $M(t)$ sur chaque sous-intervalle : $x \\nearrow, y \\nearrow$ (vers le haut à droite), $x \\searrow, y \\nearrow$ (vers le haut à gauche), etc."
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-maths-19-courbe-tangentes"
       ]
     },
     {
@@ -250,73 +288,133 @@
   "quiz": [
     {
       "question": "Si $x(-t) = -x(t)$ et $y(-t) = -y(t)$, quelle symétrie possède la courbe ?",
-      "options": ["Axe $(Ox)$", "Axe $(Oy)$", "Centre $O(0 ; 0)$", "Première bissectrice $y = x$"],
+      "options": [
+        "Axe $(Ox)$",
+        "Axe $(Oy)$",
+        "Centre $O(0 ; 0)$",
+        "Première bissectrice $y = x$"
+      ],
       "correctIndex": 2,
       "explanation": "$M(-t) = (-x(t) ; -y(t))$ est le symétrique de $M(t)$ par rapport à l’origine $O$."
     },
     {
       "question": "Quand dit-on que $M(t_0)$ est un point stationnaire ?",
-      "options": ["$x(t_0) = y(t_0) = 0$", "$x'(t_0) = 0$ et $y'(t_0) = 0$", "$x'(t_0) = 0$ seulement", "$y'(t_0) = 0$ seulement"],
+      "options": [
+        "$x(t_0) = y(t_0) = 0$",
+        "$x'(t_0) = 0$ et $y'(t_0) = 0$",
+        "$x'(t_0) = 0$ seulement",
+        "$y'(t_0) = 0$ seulement"
+      ],
       "correctIndex": 1,
       "explanation": "Un point est stationnaire lorsque le vecteur vitesse $\\vec{V}(t_0) = (x'(t_0) ; y'(t_0))$ est nul."
     },
     {
       "question": "Si $x'(t_0) = 2$ et $y'(t_0) = -6$, quelle est la pente de la tangente en $M(t_0)$ ?",
-      "options": ["$-\\frac{1}{3}$", "$-3$", "$3$", "$-12$"],
+      "options": [
+        "$-\\frac{1}{3}$",
+        "$-3$",
+        "$3$",
+        "$-12$"
+      ],
       "correctIndex": 1,
       "explanation": "La pente vaut $m = \\frac{y'(t_0)}{x'(t_0)} = \\frac{-6}{2} = -3$."
     },
     {
       "question": "Si $x'(t_0) = -4$ et $y'(t_0) = 0$, la tangente en $M(t_0)$ est :",
-      "options": ["Verticale", "Horizontale", "Oblique", "N’existe pas"],
+      "options": [
+        "Verticale",
+        "Horizontale",
+        "Oblique",
+        "N’existe pas"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{V}(t_0) = (-4 ; 0)$ est horizontal non nul : tangente horizontale."
     },
     {
       "question": "Si $x(t) \\to 3$ et $y(t) \\to +\\infty$ quand $t \\to t_0$, la courbe admet :",
-      "options": ["Une asymptote horizontale $y = 3$", "Une asymptote verticale $x = 3$", "Une asymptote oblique $y = 3x$", "Aucune asymptote"],
+      "options": [
+        "Une asymptote horizontale $y = 3$",
+        "Une asymptote verticale $x = 3$",
+        "Une asymptote oblique $y = 3x$",
+        "Aucune asymptote"
+      ],
       "correctIndex": 1,
       "explanation": "$x(t) \\to 3$ tandis que $y(t) \\to +\\infty$ correspond à l’asymptote verticale $x = 3$."
     },
     {
       "question": "Quelle courbe décrit $x(t) = 5\\cos t$, $y(t) = 5\\sin t$ ($t \\in [0 ; 2\\pi[$) ?",
-      "options": ["Une parabole", "Le cercle de centre $O$ et de rayon $5$", "Une droite", "Une hyperbole"],
+      "options": [
+        "Une parabole",
+        "Le cercle de centre $O$ et de rayon $5$",
+        "Une droite",
+        "Une hyperbole"
+      ],
       "correctIndex": 1,
       "explanation": "$x^2 + y^2 = 25(\\cos^2 t + \\sin^2 t) = 25$ : cercle de centre $O$ et rayon $5$."
     },
     {
       "question": "Si $x(t') = y(t)$ et $y(t') = x(t)$, la courbe est symétrique par rapport à :",
-      "options": ["$(Ox)$", "$(Oy)$", "La droite $y = x$", "La droite $y = -x$"],
+      "options": [
+        "$(Ox)$",
+        "$(Oy)$",
+        "La droite $y = x$",
+        "La droite $y = -x$"
+      ],
       "correctIndex": 2,
       "explanation": "Échanger l’abscisse et l’ordonnée correspond à la réflexion par rapport à la première bissectrice $y = x$."
     },
     {
       "question": "Pour rechercher une asymptote oblique $y = ax + b$ quand $x(t), y(t) \\to \\infty$, comment calcule-t-on $a$ ?",
-      "options": ["$a = \\lim \\frac{x(t)}{y(t)}$", "$a = \\lim \\frac{y(t)}{x(t)}$", "$a = \\lim (y(t) - x(t))$", "$a = \\lim y'(t)$"],
+      "options": [
+        "$a = \\lim \\frac{x(t)}{y(t)}$",
+        "$a = \\lim \\frac{y(t)}{x(t)}$",
+        "$a = \\lim (y(t) - x(t))$",
+        "$a = \\lim y'(t)$"
+      ],
       "correctIndex": 1,
       "explanation": "On calcule $a = \\lim \\frac{y(t)}{x(t)}$, puis $b = \\lim (y(t) - a x(t))$."
     },
     {
       "question": "Sur un intervalle où $x'(t) < 0$ et $y'(t) > 0$, comment se déplace le point $M(t)$ ?",
-      "options": ["Vers la droite et le haut", "Vers la gauche et le haut", "Vers la gauche et le bas", "Vers la droite et le bas"],
+      "options": [
+        "Vers la droite et le haut",
+        "Vers la gauche et le haut",
+        "Vers la gauche et le bas",
+        "Vers la droite et le bas"
+      ],
       "correctIndex": 1,
       "explanation": "$x$ décroît (gauche) et $y$ croît (haut)."
     },
     {
       "question": "Qu’est-ce qu’un point double d’une courbe paramétrée ?",
-      "options": ["Un point où $x(t) = 2y(t)$", "Un point atteint pour au moins deux valeurs distinctes $t_1 \\neq t_2$ du paramètre", "Un point stationnaire", "Un point à l’infini"],
+      "options": [
+        "Un point où $x(t) = 2y(t)$",
+        "Un point atteint pour au moins deux valeurs distinctes $t_1 \\neq t_2$ du paramètre",
+        "Un point stationnaire",
+        "Un point à l’infini"
+      ],
       "correctIndex": 1,
       "explanation": "Un point double vérifie $M(t_1) = M(t_2)$ avec $t_1 \\neq t_2$."
     },
     {
       "question": "Si $x(t) = \\cos(2t)$ et $y(t) = \\sin(3t)$, quelle est la période commune minimale ?",
-      "options": ["$\\pi$", "$2\\pi$", "$6\\pi$", "$\\frac{2\\pi}{3}$"],
+      "options": [
+        "$\\pi$",
+        "$2\\pi$",
+        "$6\\pi$",
+        "$\\frac{2\\pi}{3}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos(2t)$ a pour période $\\pi$ et $\\sin(3t)$ a pour période $\\frac{2\\pi}{3}$ ; leur plus petit multiple commun est $2\\pi$."
     },
     {
       "question": "Au point stationnaire $M(t_0)$, comment trouve-t-on la pente $m$ de la tangente ?",
-      "options": ["$m = 0$", "$m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$", "$m = x(t_0)/y(t_0)$", "Il n’y a jamais de tangente"],
+      "options": [
+        "$m = 0$",
+        "$m = \\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$",
+        "$m = x(t_0)/y(t_0)$",
+        "Il n’y a jamais de tangente"
+      ],
       "correctIndex": 1,
       "explanation": "C’est la limite de la pente de la sécante $(M(t_0) M(t))$ quand $t \\to t_0$."
     }
@@ -330,20 +428,82 @@
     "Toujours dresser un tableau de variations conjoint ($t, x', x, y, y'$) avant de tracer."
   ],
   "lexique": [
-    { "terme": "Courbe paramétrée", "definition": "Ensemble des points $M(t) = (x(t) ; y(t))$ lorsque le paramètre $t$ parcourt un domaine $D \\subset \\mathbb{R}$." },
-    { "terme": "Vecteur dérivé (vitesse)", "definition": "Vecteur $\\vec{V}(t) = (x'(t) ; y'(t))$, tangent à la courbe en tout point régulier." },
-    { "terme": "Point stationnaire", "definition": "Point $M(t_0)$ où le vecteur dérivé s’annule ($x'(t_0) = y'(t_0) = 0$)." },
-    { "terme": "Point de rebroussement", "definition": "Point stationnaire où le mobile fait demi-tour (changement de sens simultané de $x$ et $y$)." },
-    { "terme": "Point double", "definition": "Point du plan atteint pour deux valeurs distinctes $t_1 \\neq t_2$ du paramètre." },
-    { "terme": "Tableau conjoint", "definition": "Tableau unique rassemblant les variations simultanées de $x(t)$ et $y(t)$." }
+    {
+      "terme": "Courbe paramétrée",
+      "definition": "Ensemble des points $M(t) = (x(t) ; y(t))$ lorsque le paramètre $t$ parcourt un domaine $D \\subset \\mathbb{R}$."
+    },
+    {
+      "terme": "Vecteur dérivé (vitesse)",
+      "definition": "Vecteur $\\vec{V}(t) = (x'(t) ; y'(t))$, tangent à la courbe en tout point régulier."
+    },
+    {
+      "terme": "Point stationnaire",
+      "definition": "Point $M(t_0)$ où le vecteur dérivé s’annule ($x'(t_0) = y'(t_0) = 0$)."
+    },
+    {
+      "terme": "Point de rebroussement",
+      "definition": "Point stationnaire où le mobile fait demi-tour (changement de sens simultané de $x$ et $y$)."
+    },
+    {
+      "terme": "Point double",
+      "definition": "Point du plan atteint pour deux valeurs distinctes $t_1 \\neq t_2$ du paramètre."
+    },
+    {
+      "terme": "Tableau conjoint",
+      "definition": "Tableau unique rassemblant les variations simultanées de $x(t)$ et $y(t)$."
+    }
   ],
   "flashcards": [
-    { "tag": "Symétries", "front": "Quelle symétrie donne $x(-t) = -x(t)$ et $y(-t) = y(t)$ ?", "back": "Une symétrie par rapport à l’axe des ordonnées $(Oy)$." },
-    { "tag": "Tangente", "front": "À quelle condition la tangente en $M(t_0)$ est-elle verticale ?", "back": "$x'(t_0) = 0$ ET $y'(t_0) \\neq 0$." },
-    { "tag": "Pente", "front": "Comment calculer la pente de la tangente en un point régulier ($x'(t_0) \\neq 0$) ?", "back": "$m = \\frac{y'(t_0)}{x'(t_0)}$." },
-    { "tag": "Point stationnaire", "front": "Que faire si $x'(t_0) = 0$ ET $y'(t_0) = 0$ ?", "back": "Calculer $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ pour trouver la direction de la tangente." },
-    { "tag": "Asymptote oblique", "front": "Comment déterminer une asymptote oblique quand $x(t), y(t) \\to \\infty$ ?", "back": "Calculer $a = \\lim \\frac{y(t)}{x(t)}$ puis $b = \\lim(y(t) - a x(t))$." },
-    { "tag": "Paramétrisation", "front": "Quelle courbe correspond à $x(t) = a\\cos t, y(t) = b\\sin t$ ?", "back": "L’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$." }
+    {
+      "tag": "Symétries",
+      "front": "Quelle symétrie donne $x(-t) = -x(t)$ et $y(-t) = y(t)$ ?",
+      "back": "Une symétrie par rapport à l’axe des ordonnées $(Oy)$."
+    },
+    {
+      "tag": "Tangente",
+      "front": "À quelle condition la tangente en $M(t_0)$ est-elle verticale ?",
+      "back": "$x'(t_0) = 0$ ET $y'(t_0) \\neq 0$."
+    },
+    {
+      "tag": "Pente",
+      "front": "Comment calculer la pente de la tangente en un point régulier ($x'(t_0) \\neq 0$) ?",
+      "back": "$m = \\frac{y'(t_0)}{x'(t_0)}$."
+    },
+    {
+      "tag": "Point stationnaire",
+      "front": "Que faire si $x'(t_0) = 0$ ET $y'(t_0) = 0$ ?",
+      "back": "Calculer $\\lim_{t \\to t_0} \\frac{y(t) - y(t_0)}{x(t) - x(t_0)}$ pour trouver la direction de la tangente."
+    },
+    {
+      "tag": "Asymptote oblique",
+      "front": "Comment déterminer une asymptote oblique quand $x(t), y(t) \\to \\infty$ ?",
+      "back": "Calculer $a = \\lim \\frac{y(t)}{x(t)}$ puis $b = \\lim(y(t) - a x(t))$."
+    },
+    {
+      "tag": "Paramétrisation",
+      "front": "Quelle courbe correspond à $x(t) = a\\cos t, y(t) = b\\sin t$ ?",
+      "back": "L’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-19-courbe-tangentes",
+      "titre": "Courbe paramétrée M(t) : vecteur vitesse V(t) et tangentes horizontale / verticale",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe paramétrée avec vecteur vitesse, tangente horizontale et tangente verticale\">\n  <defs>\n    <marker id=\"tm19Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm19Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tm19Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tm19Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Courbe paramétrée M(t) = (x(t) ; y(t)) : tangentes dirigées par V(t) = (x’(t) ; y’(t))</text>\n\n  <!-- Repère -->\n  <line x1=\"56\" y1=\"168\" x2=\"424\" y2=\"168\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm19Dark)\"/>\n  <line x1=\"230\" y1=\"274\" x2=\"230\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"1.5\" marker-end=\"url(#tm19Dark)\"/>\n\n  <!-- Courbe lisse en huit / Lissajous centrée en (230, 168) -->\n  <path d=\"M230 168 C295 82 370 108 370 168 C370 228 295 254 230 168 C165 82 90 108 90 168 C90 228 165 254 230 168\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n\n  <!-- Tangente horizontale en haut droite (316, 114) -->\n  <line x1=\"270\" y1=\"114\" x2=\"364\" y2=\"114\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tm19Teal)\"/>\n  <circle cx=\"316\" cy=\"114\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"316\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">y’(t) = 0 (horizontale)</text>\n\n  <!-- Tangente verticale à droite (370, 168) -->\n  <line x1=\"370\" y1=\"126\" x2=\"370\" y2=\"212\" stroke=\"#E85D3F\" stroke-width=\"2.4\" marker-end=\"url(#tm19Red)\"/>\n  <circle cx=\"370\" cy=\"168\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"380\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">x’(t) = 0</text>\n  <text x=\"380\" y=\"211\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#E85D3F\">(verticale)</text>\n\n  <!-- Point ordinaire à gauche avec vecteur vitesse V(t) -->\n  <circle cx=\"136\" cy=\"122\" r=\"4.5\" fill=\"#0F172A\"/>\n  <line x1=\"136\" y1=\"122\" x2=\"178\" y2=\"108\" stroke=\"#0F172A\" stroke-width=\"2.4\" marker-end=\"url(#tm19Dark)\"/>\n  <text x=\"150\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">V(t) = (x’, y’)</text>\n\n  <!-- Encadré méthode -->\n  <rect x=\"444\" y=\"54\" width=\"254\" height=\"212\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"571\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Lecture des tangentes</text>\n  <text x=\"458\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• y’(t₀) = 0 et x’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Tangente horizontale</text>\n  <text x=\"458\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• x’(t₀) = 0 et y’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Tangente verticale</text>\n  <text x=\"458\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• x’(t₀) ≠ 0 et y’(t₀) ≠ 0 :</text>\n  <text x=\"470\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Pente m = y’(t₀) / x’(t₀)</text>\n  <text x=\"458\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">• Point stationnaire : V(t₀) = 0</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En tout point régulier (V(t) ≠ 0), le vecteur vitesse V(t) = (x’(t) ; y’(t)) dirige la tangente et indique le sens de parcours."
+        },
+        {
+          "num": 2,
+          "label": "Toujours commencer par réduire le domaine d’étude grâce aux périodicités et symétries (x(−t), y(−t), etc.)."
+        }
+      ]
+    }
+  ]
 }

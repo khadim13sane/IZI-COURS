@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si une conique a une excentricité $e = \\frac{3}{5}$, quelle est sa nature ?",
-      "options": ["Une parabole", "Une ellipse", "Une hyperbole", "Un cercle"],
+      "options": [
+        "Une parabole",
+        "Une ellipse",
+        "Une hyperbole",
+        "Un cercle"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $0 < e = 0,6 < 1$, la conique est une ellipse."
     },
     {
       "question": "Pour l’ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, quelles sont les longueurs des demi-axes $a$ et $b$ ?",
-      "options": ["$a = 25, b = 9$", "$a = 5, b = 3$", "$a = 3, b = 5$", "$a = 10, b = 6$"],
+      "options": [
+        "$a = 25, b = 9$",
+        "$a = 5, b = 3$",
+        "$a = 3, b = 5$",
+        "$a = 10, b = 6$"
+      ],
       "correctIndex": 1,
       "explanation": "$a^2 = 25 \\implies a = 5$ et $b^2 = 9 \\implies b = 3$."
     },
     {
       "question": "Laquelle de ces équations est celle d’une hyperbole ?",
-      "options": ["$\\frac{x^2}{4} + \\frac{y^2}{9} = 1$", "$\\frac{x^2}{4} - \\frac{y^2}{9} = 1$", "$y^2 = 8x$", "$x^2 + y^2 = 4$"],
+      "options": [
+        "$\\frac{x^2}{4} + \\frac{y^2}{9} = 1$",
+        "$\\frac{x^2}{4} - \\frac{y^2}{9} = 1$",
+        "$y^2 = 8x$",
+        "$x^2 + y^2 = 4$"
+      ],
       "correctIndex": 1,
       "explanation": "Le signe $-$ entre les deux carrés caractérise l’hyperbole."
     }
@@ -64,14 +79,37 @@
             "La nature géométrique de la conique dépend uniquement de la position de $e$ par rapport à $1$ :"
           ],
           "tableau": {
-            "headers": ["Excentricité $e$", "Nature de la conique", "Équation réduite (axe focal $(Ox)$)", "Relation $a, b, c$ et $e$"],
+            "headers": [
+              "Excentricité $e$",
+              "Nature de la conique",
+              "Équation réduite (axe focal $(Ox)$)",
+              "Relation $a, b, c$ et $e$"
+            ],
             "rows": [
-              ["$e = 1$", "Parabole", "$y^2 = 2px$ ($p > 0$)", "$F\\left(\\frac{p}{2} ; 0\\right)$, $(D) : x = -\\frac{p}{2}$"],
-              ["$0 < e < 1$", "Ellipse", "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$)", "$c = \\sqrt{a^2 - b^2}$, $e = \\frac{c}{a} < 1$"],
-              ["$e > 1$", "Hyperbole", "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$)", "$c = \\sqrt{a^2 + b^2}$, $e = \\frac{c}{a} > 1$"]
+              [
+                "$e = 1$",
+                "Parabole",
+                "$y^2 = 2px$ ($p > 0$)",
+                "$F\\left(\\frac{p}{2} ; 0\\right)$, $(D) : x = -\\frac{p}{2}$"
+              ],
+              [
+                "$0 < e < 1$",
+                "Ellipse",
+                "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$)",
+                "$c = \\sqrt{a^2 - b^2}$, $e = \\frac{c}{a} < 1$"
+              ],
+              [
+                "$e > 1$",
+                "Hyperbole",
+                "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$)",
+                "$c = \\sqrt{a^2 + b^2}$, $e = \\frac{c}{a} > 1$"
+              ]
             ]
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-20-classification-coniques"
       ]
     },
     {
@@ -259,73 +297,133 @@
   "quiz": [
     {
       "question": "Pour quelle valeur de l’excentricité $e$ obtient-on une parabole ?",
-      "options": ["$e = 0$", "$0 < e < 1$", "$e = 1$", "$e > 1$"],
+      "options": [
+        "$e = 0$",
+        "$0 < e < 1$",
+        "$e = 1$",
+        "$e > 1$"
+      ],
       "correctIndex": 2,
       "explanation": "La parabole correspond exactement à $e = 1$ ($MF = MH$)."
     },
     {
       "question": "Pour l’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$), quelle relation donne la demi-distance focale $c$ ?",
-      "options": ["$c^2 = a^2 + b^2$", "$c^2 = a^2 - b^2$", "$c = a - b$", "$c^2 = b^2 - a^2$"],
+      "options": [
+        "$c^2 = a^2 + b^2$",
+        "$c^2 = a^2 - b^2$",
+        "$c = a - b$",
+        "$c^2 = b^2 - a^2$"
+      ],
       "correctIndex": 1,
       "explanation": "Dans l’ellipse ($a > b$), on a $c^2 = a^2 - b^2$ (et $c < a$)."
     },
     {
       "question": "Pour l’hyperbole $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, quelle relation donne $c$ ?",
-      "options": ["$c^2 = a^2 - b^2$", "$c^2 = a^2 + b^2$", "$c = a + b$", "$c^2 = |a^2 - b^2|$"],
+      "options": [
+        "$c^2 = a^2 - b^2$",
+        "$c^2 = a^2 + b^2$",
+        "$c = a + b$",
+        "$c^2 = |a^2 - b^2|$"
+      ],
       "correctIndex": 1,
       "explanation": "Dans l’hyperbole, $c^2 = a^2 + b^2$ (donc $c > a$ et $e = \\frac{c}{a} > 1$)."
     },
     {
       "question": "Quelles sont les asymptotes de l’hyperbole $\\frac{x^2}{4} - \\frac{y^2}{9} = 1$ ?",
-      "options": ["$y = \\pm\\frac{2}{3}x$", "$y = \\pm\\frac{3}{2}x$", "$y = \\pm\\frac{9}{4}x$", "$y = \\pm x$"],
+      "options": [
+        "$y = \\pm\\frac{2}{3}x$",
+        "$y = \\pm\\frac{3}{2}x$",
+        "$y = \\pm\\frac{9}{4}x$",
+        "$y = \\pm x$"
+      ],
       "correctIndex": 1,
       "explanation": "$a = 2, b = 3 \\implies y = \\pm\\frac{b}{a}x = \\pm\\frac{3}{2}x$."
     },
     {
       "question": "Quelle est l’excentricité de toute hyperbole équilatère ($a = b$) ?",
-      "options": ["$1$", "$\\sqrt{2}$", "$2$", "$\\frac{\\sqrt{2}}{2}$"],
+      "options": [
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$",
+        "$\\frac{\\sqrt{2}}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$c = \\sqrt{a^2 + a^2} = a\\sqrt{2}$, donc $e = \\frac{c}{a} = \\sqrt{2}$."
     },
     {
       "question": "Quel est le foyer de la parabole $y^2 = 12x$ ?",
-      "options": ["$F(12 ; 0)$", "$F(6 ; 0)$", "$F(3 ; 0)$", "$F(0 ; 3)$"],
+      "options": [
+        "$F(12 ; 0)$",
+        "$F(6 ; 0)$",
+        "$F(3 ; 0)$",
+        "$F(0 ; 3)$"
+      ],
       "correctIndex": 2,
       "explanation": "$2p = 12 \\implies p = 6 \\implies \\frac{p}{2} = 3$, donc $F(3 ; 0)$."
     },
     {
       "question": "Quelle est la définition bifocale d’une ellipse de foyers $F, F'$ et de grand axe $2a$ ?",
-      "options": ["$|MF - MF'| = 2a$", "$MF + MF' = 2a$", "$MF \\cdot MF' = a^2$", "$MF = MF'$"],
+      "options": [
+        "$|MF - MF'| = 2a$",
+        "$MF + MF' = 2a$",
+        "$MF \\cdot MF' = a^2$",
+        "$MF = MF'$"
+      ],
       "correctIndex": 1,
       "explanation": "La somme des distances aux deux foyers est constante égale à $2a$."
     },
     {
       "question": "Quelle est la tangente en $M_0(x_0 ; y_0)$ à l’ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ?",
-      "options": ["$\\frac{x}{a^2} + \\frac{y}{b^2} = 1$", "$\\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1$", "$\\frac{x x_0}{a^2} - \\frac{y y_0}{b^2} = 1$", "$y y_0 = a(x + x_0)$"],
+      "options": [
+        "$\\frac{x}{a^2} + \\frac{y}{b^2} = 1$",
+        "$\\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1$",
+        "$\\frac{x x_0}{a^2} - \\frac{y y_0}{b^2} = 1$",
+        "$y y_0 = a(x + x_0)$"
+      ],
       "correctIndex": 1,
       "explanation": "Par dédoublement des variables : $\\frac{x x_0}{a^2} + \\frac{y y_0}{b^2} = 1$."
     },
     {
       "question": "Pour l’ellipse $\\frac{x^2}{4} + \\frac{y^2}{16} = 1$, quel est l’axe focal ?",
-      "options": ["L’axe $(Ox)$", "L’axe $(Oy)$", "La droite $y = x$", "Aucun"],
+      "options": [
+        "L’axe $(Ox)$",
+        "L’axe $(Oy)$",
+        "La droite $y = x$",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $16 > 4$ (dénominateur de $y^2$ plus grand), le grand axe et les foyers sont sur $(Oy)$."
     },
     {
       "question": "Quelle est la nature de la courbe d’équation $2x^2 - 3y^2 + 4x - 6y + 1 = 0$ ?",
-      "options": ["Une ellipse", "Une parabole", "Une hyperbole", "Un cercle"],
+      "options": [
+        "Une ellipse",
+        "Une parabole",
+        "Une hyperbole",
+        "Un cercle"
+      ],
       "correctIndex": 2,
       "explanation": "Les coefficients de $x^2$ ($+2$) et de $y^2$ ($-3$) sont de signes contraires : c’est une hyperbole."
     },
     {
       "question": "Quelles sont les directrices de l’ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ ?",
-      "options": ["$x = \\pm\\frac{25}{3}$", "$x = \\pm\\frac{16}{3}$", "$x = \\pm 3$", "$y = \\pm\\frac{25}{3}$"],
+      "options": [
+        "$x = \\pm\\frac{25}{3}$",
+        "$x = \\pm\\frac{16}{3}$",
+        "$x = \\pm 3$",
+        "$y = \\pm\\frac{25}{3}$"
+      ],
       "correctIndex": 0,
       "explanation": "$a = 5, b = 4, c = 3$, donc les directrices sont $x = \\pm\\frac{a^2}{c} = \\pm\\frac{25}{3}$."
     },
     {
       "question": "Quelle est l’équation de la directrice de la parabole $x^2 = 4y$ ?",
-      "options": ["$x = -1$", "$y = -1$", "$y = 1$", "$y = -2$"],
+      "options": [
+        "$x = -1$",
+        "$y = -1$",
+        "$y = 1$",
+        "$y = -2$"
+      ],
       "correctIndex": 1,
       "explanation": "$2p = 4 \\implies p = 2$, axe focal $(Oy)$, foyer $F(0 ; 1)$ et directrice $y = -\\frac{p}{2} = -1$."
     }
@@ -339,20 +437,82 @@
     "Forme développée $Ax^2 + By^2 + Cx + Dy + E = 0$ : compléter les carrés pour identifier centre et axe focal."
   ],
   "lexique": [
-    { "terme": "Excentricité $e$", "definition": "Rapport constant $e = \\frac{MF}{d(M, D)} > 0$ qui détermine la nature et l’aplatissement de la conique." },
-    { "terme": "Foyer et directrice", "definition": "Point fixe $F$ et droite fixe $(D)$ définissant la conique via $MF = e \\cdot d(M, D)$." },
-    { "terme": "Parabole", "definition": "Conique d’excentricité $e = 1$, d’équation réduite $y^2 = 2px$ (ou $x^2 = 2py$)." },
-    { "terme": "Ellipse", "definition": "Conique fermée d’excentricité $0 < e < 1$, lieu des points vérifiant $MF + MF' = 2a$." },
-    { "terme": "Hyperbole", "definition": "Conique à deux branches infinies d’excentricité $e > 1$, lieu des points vérifiant $|MF - MF'| = 2a$." },
-    { "terme": "Hyperbole équilatère", "definition": "Hyperbole dont les asymptotes sont perpendiculaires ($a = b$, $e = \\sqrt{2}$)." }
+    {
+      "terme": "Excentricité $e$",
+      "definition": "Rapport constant $e = \\frac{MF}{d(M, D)} > 0$ qui détermine la nature et l’aplatissement de la conique."
+    },
+    {
+      "terme": "Foyer et directrice",
+      "definition": "Point fixe $F$ et droite fixe $(D)$ définissant la conique via $MF = e \\cdot d(M, D)$."
+    },
+    {
+      "terme": "Parabole",
+      "definition": "Conique d’excentricité $e = 1$, d’équation réduite $y^2 = 2px$ (ou $x^2 = 2py$)."
+    },
+    {
+      "terme": "Ellipse",
+      "definition": "Conique fermée d’excentricité $0 < e < 1$, lieu des points vérifiant $MF + MF' = 2a$."
+    },
+    {
+      "terme": "Hyperbole",
+      "definition": "Conique à deux branches infinies d’excentricité $e > 1$, lieu des points vérifiant $|MF - MF'| = 2a$."
+    },
+    {
+      "terme": "Hyperbole équilatère",
+      "definition": "Hyperbole dont les asymptotes sont perpendiculaires ($a = b$, $e = \\sqrt{2}$)."
+    }
   ],
   "flashcards": [
-    { "tag": "Classification", "front": "Comment classer une conique selon son excentricité $e$ ?", "back": "$0 < e < 1$ : ellipse ; $e = 1$ : parabole ; $e > 1$ : hyperbole." },
-    { "tag": "Ellipse vs Hyperbole", "front": "Quelle différence entre $c$ dans l’ellipse ($a > b$) et dans l’hyperbole ?", "back": "Ellipse : $c = \\sqrt{a^2 - b^2}$ ($c < a$) ; Hyperbole : $c = \\sqrt{a^2 + b^2}$ ($c > a$)." },
-    { "tag": "Asymptotes", "front": "Comment retrouver instantanément les asymptotes de $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ?", "back": "Remplacer $1$ par $0$ : $\\frac{x^2}{a^2} = \\frac{y^2}{b^2} \\iff y = \\pm\\frac{b}{a}x$." },
-    { "tag": "Parabole", "front": "Quels sont le foyer et la directrice de $y^2 = 2px$ ?", "back": "$F\\left(\\frac{p}{2} ; 0\\right)$ et $(D) : x = -\\frac{p}{2}$." },
-    { "tag": "Tangente", "front": "Quelle règle donne la tangente en $M_0(x_0 ; y_0)$ à toute conique ?", "back": "Le dédoublement des variables : $x^2 \\to x x_0$, $y^2 \\to y y_0$, $x \\to \\frac{x+x_0}{2}$, $y \\to \\frac{y+y_0}{2}$." },
-    { "tag": "Bifocale", "front": "Quelles sont les définitions bifocales de l’ellipse et de l’hyperbole ?", "back": "Ellipse : $MF + MF' = 2a$ ; Hyperbole : $|MF - MF'| = 2a$." }
+    {
+      "tag": "Classification",
+      "front": "Comment classer une conique selon son excentricité $e$ ?",
+      "back": "$0 < e < 1$ : ellipse ; $e = 1$ : parabole ; $e > 1$ : hyperbole."
+    },
+    {
+      "tag": "Ellipse vs Hyperbole",
+      "front": "Quelle différence entre $c$ dans l’ellipse ($a > b$) et dans l’hyperbole ?",
+      "back": "Ellipse : $c = \\sqrt{a^2 - b^2}$ ($c < a$) ; Hyperbole : $c = \\sqrt{a^2 + b^2}$ ($c > a$)."
+    },
+    {
+      "tag": "Asymptotes",
+      "front": "Comment retrouver instantanément les asymptotes de $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ?",
+      "back": "Remplacer $1$ par $0$ : $\\frac{x^2}{a^2} = \\frac{y^2}{b^2} \\iff y = \\pm\\frac{b}{a}x$."
+    },
+    {
+      "tag": "Parabole",
+      "front": "Quels sont le foyer et la directrice de $y^2 = 2px$ ?",
+      "back": "$F\\left(\\frac{p}{2} ; 0\\right)$ et $(D) : x = -\\frac{p}{2}$."
+    },
+    {
+      "tag": "Tangente",
+      "front": "Quelle règle donne la tangente en $M_0(x_0 ; y_0)$ à toute conique ?",
+      "back": "Le dédoublement des variables : $x^2 \\to x x_0$, $y^2 \\to y y_0$, $x \\to \\frac{x+x_0}{2}$, $y \\to \\frac{y+y_0}{2}$."
+    },
+    {
+      "tag": "Bifocale",
+      "front": "Quelles sont les définitions bifocales de l’ellipse et de l’hyperbole ?",
+      "back": "Ellipse : $MF + MF' = 2a$ ; Hyperbole : $|MF - MF'| = 2a$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-20-classification-coniques",
+      "titre": "Classification des trois coniques selon l’excentricité e = MF / MH",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Classification des coniques : ellipse, parabole et hyperbole selon l'excentricité e\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 coniques : définition foyer-directrice (MF = e · MH) et équations réduites</text>\n\n  <!-- 1. Ellipse (0 < e < 1) -->\n  <rect x=\"20\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"127\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. ELLIPSE (0 &lt; e &lt; 1)</text>\n  <line x1=\"38\" y1=\"150\" x2=\"216\" y2=\"150\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <line x1=\"127\" y1=\"92\" x2=\"127\" y2=\"208\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <ellipse cx=\"127\" cy=\"150\" rx=\"76\" ry=\"44\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <circle cx=\"72\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"72\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F’</text>\n  <circle cx=\"182\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F</text>\n  <text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x²/a² + y²/b² = 1</text>\n  <text x=\"127\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">c² = a² − b²  ·  e = c/a &lt; 1</text>\n  <text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">MF + MF’ = 2a</text>\n\n  <!-- 2. Parabole (e = 1) -->\n  <rect x=\"253\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. PARABOLE (e = 1)</text>\n  <!-- Directrice D en x=298, Sommet S(326, 150), Foyer F(354, 150) -->\n  <line x1=\"298\" y1=\"88\" x2=\"298\" y2=\"210\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <text x=\"292\" y=\"96\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">D</text>\n  <line x1=\"274\" y1=\"150\" x2=\"446\" y2=\"150\" stroke=\"#94A3B8\" stroke-width=\"1.2\"/>\n  <path d=\"M432 92 Q290 150 432 208\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.8\"/>\n  <circle cx=\"326\" cy=\"150\" r=\"3.5\" fill=\"#0F172A\"/><text x=\"326\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <circle cx=\"358\" cy=\"150\" r=\"4\" fill=\"#E85D3F\"/><text x=\"364\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">F(p/2;0)</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">y² = 2px</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Directrice : x = −p/2</text>\n  <text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">MF = MH (e = 1)</text>\n\n  <!-- 3. Hyperbole (e > 1) -->\n  <rect x=\"486\" y=\"44\" width=\"214\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"593\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. HYPERBOLE (e &gt; 1)</text>\n  <!-- Asymptotes -->\n  <line x1=\"510\" y1=\"98\" x2=\"676\" y2=\"202\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"510\" y1=\"202\" x2=\"676\" y2=\"98\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <!-- 2 branches -->\n  <path d=\"M518 96 Q576 150 518 204\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <path d=\"M668 96 Q610 150 668 204\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <circle cx=\"526\" cy=\"150\" r=\"4\" fill=\"#3B82F6\"/><text x=\"520\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">F’</text>\n  <circle cx=\"660\" cy=\"150\" r=\"4\" fill=\"#3B82F6\"/><text x=\"666\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">F</text>\n  <text x=\"593\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x²/a² − y²/b² = 1</text>\n  <text x=\"593\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">c² = a² + b²  ·  Asympt. y = ±(b/a)x</text>\n  <text x=\"593\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">|MF − MF’| = 2a</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour reconnaître une conique ax² + by² + cx + dy + f = 0, mettre sous forme canonique : même signe (ellipse), un seul carré (parabole), signes opposés (hyperbole)."
+        },
+        {
+          "num": 2,
+          "label": "Attention à la relation c² : a² − b² pour l’ellipse (c < a) et a² + b² pour l’hyperbole (c > a)."
+        }
+      ]
+    }
+  ]
 }
