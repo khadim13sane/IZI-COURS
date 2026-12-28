@@ -139,7 +139,47 @@
           "paragraphes": [
             "Les poumons humains contiennent environ **300 à 400 millions d’alvéoles**, représentant une surface totale de **70 à 100 $\\text{m}^2$** (l’équivalent d’un terrain de volley). Trois caractéristiques font de l’alvéole une surface d’échange idéale : son **immense surface**, la **grande finesse** de la paroi alvéolo-capillaire ($< 1\\,\\mu\\text{m}$) et sa **très riche vascularisation** par un réseau dense de capillaires sanguins.",
             "Les échanges obéissent à une loi physique simple (la **diffusion**) : chaque gaz passe spontanément du milieu où sa pression partielle est la plus forte vers le milieu où elle est la plus faible. Ainsi, le **dioxygène** passe de l’air alvéolaire vers le sang, tandis que le **dioxyde de carbone** passe du sang vers l’air alvéolaire."
-          ]
+          ],
+          "tableau": {
+            "titre": "Composition comparée de l’air inspiré et de l’air expiré, et du sang dans les poumons",
+            "headers": [
+              "Milieu mesuré",
+              "Dioxygène ($O_2$)",
+              "Dioxyde de carbone ($CO_2$)",
+              "Diazote ($N_2$)",
+              "Interprétation"
+            ],
+            "rows": [
+              [
+                "**Air inspiré** (pour 100 mL)",
+                "$21\\,\\text{mL}$",
+                "$0{,}04\\,\\text{mL}$",
+                "$79\\,\\text{mL}$",
+                "Air atmosphérique riche en $O_2$."
+              ],
+              [
+                "**Air expiré** (pour 100 mL)",
+                "$16\\,\\text{mL}$",
+                "$4{,}5\\,\\text{mL}$",
+                "$79\\,\\text{mL}$",
+                "L’organisme a prélevé du $O_2$ et rejeté du $CO_2$ ($N_2$ inchangé)."
+              ],
+              [
+                "**Sang entrant** dans les poumons (pour 100 mL)",
+                "$15\\,\\text{mL}$",
+                "$53\\,\\text{mL}$",
+                "—",
+                "Sang rouge sombre (pauvre en $O_2$, riche en $CO_2$)."
+              ],
+              [
+                "**Sang sortant** des poumons (pour 100 mL)",
+                "$20\\,\\text{mL}$",
+                "$49\\,\\text{mL}$",
+                "—",
+                "Sang rouge vif (enrichi en $O_2$, appauvri en $CO_2$)."
+              ]
+            ]
+          }
         },
         {
           "lettre": "B",
@@ -155,6 +195,11 @@
           "type": "synthese",
           "titre": "TRANSFORMATIONS DU SANG DANS LES POUMONS (HÉMATOSE)",
           "contenu": "Dans les poumons, le sang **rouge sombre** (pauvre en $\\text{O}_2$, riche en $\\text{CO}_2$) se débarrasse de son $\\text{CO}_2$, se charge en $\\text{O}_2$ et ressort **rouge vif** en direction du cœur gauche qui le propulse vers tous les organes."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Au BFEM, ne confonds jamais **ventilation pulmonaire** (mouvement mécanique d’inspiration et d’expiration) et **échanges gazeux** (diffusion du $O_2$ et du $CO_2$ à travers la paroi alvéolo-capillaire). N’oublie pas que le **diazote ($N_2$)** reste constant à $79\\,\\%$ entre l’air inspiré et expiré : il n’est pas utilisé par l’organisme. Cite toujours les **3 caractéristiques** qui rendent les alvéoles efficaces : très grande surface ($\\approx 70\\,\\text{m}^2$), paroi très fine et riche vascularisation."
         }
       ]
     },

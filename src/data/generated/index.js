@@ -38010,7 +38010,36 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Un **réflexe médullaire** (ou réflexe inné) est une réaction **involontaire, rapide, automatique et stéréotypée** à une excitation précise (ex. : retrait de la main devant une flamme, réflexe rotulien). Il assure la protection immédiate de l’organisme. Chez une grenouille décérébrée (cerveau détruit mais moelle épinière intacte), le réflexe de flexion de la patte persiste, prouvant que le cerveau n’est pas indispensable.",
               "Le trajet parcouru par l’influx nerveux constitue l’**arc réflexe médullaire**, qui nécessite 5 éléments indispensables : (1) un **récepteur** sensoriel (ex. la peau) ; (2) un **conducteur sensitif** (fibre sensitive passant par la **racine dorsale** avec son ganglion spinal) ; (3) un **centre nerveux** (la substance grise de la **moelle épinière**, souvent avec un interneurone) ; (4) un **conducteur moteur** (fibre motrice passant par la **racine ventrale**) ; (5) un **effecteur** (le muscle qui se contracte). Les expériences historiques de section de **Bell et Magendie** confirment que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
-            ]
+            ],
+            "tableau": {
+              "titre": "Expériences de section de Bell et Magendie sur les racines d’un nerf rachidien",
+              "headers": [
+                "Section réalisée",
+                "Effet sur la sensibilité",
+                "Effet sur la motricité",
+                "Conclusion"
+              ],
+              "rows": [
+                [
+                  "Section du **nerf rachidien** (mixte)",
+                  "Perte de sensibilité (anesthésie)",
+                  "Perte de motricité (paralysie)",
+                  "Le nerf rachidien est un **nerf mixte** (fibres sensitives + motrices)."
+                ],
+                [
+                  "Section de la **racine dorsale** (avant ou après le ganglion)",
+                  "Perte de sensibilité",
+                  "Motricité conservée",
+                  "La racine dorsale conduit uniquement l’**influx sensitif** (centripète)."
+                ],
+                [
+                  "Section de la **racine ventrale**",
+                  "Sensibilité conservée",
+                  "Perte de motricité (paralysie)",
+                  "La racine ventrale conduit uniquement l’**influx moteur** (centrifuge)."
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -38018,6 +38047,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "COMPARAISON ACTE VOLONTAIRE / RÉFLEXE MÉDULLAIRE",
             "contenu": "**Acte volontaire** : conscient, variable, centre nerveux = cerveau (cortex moteur), moelle épinière = conducteur. **Réflexe médullaire** : involontaire, rapide et prévisible, centre nerveux = moelle épinière, ne nécessite pas le cerveau."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Ne confonds jamais **neurone** (une cellule nerveuse) et **nerf** (un faisceau de milliers de fibres). Sur un schéma d’arc réflexe, repère toujours la **racine dorsale** grâce à son renflement : le **ganglion spinal** (où se trouve le corps cellulaire du neurone sensitif). Enfin, indique toujours le **sens des flèches** : centripète dans la racine dorsale (du récepteur vers la moelle) et centrifuge dans la racine ventrale (de la moelle vers le muscle)."
           }
         ]
       },
@@ -38522,6 +38556,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "LES 3 ORGANES INDISPENSABLES À LA VISION",
             "contenu": "1) **L’œil** (récepteur) capte la lumière et forme l’image inversée sur la rétine ; 2) **Le nerf optique** (conducteur sensitif) transmet l’influx nerveux ; 3) **Le cerveau** (aire visuelle) interprète et redresse l’image."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Distingue bien **adaptation** (réglage de la quantité de lumière par l’**iris** et la **pupille**) et **accommodation** (mise au point selon la distance par déformation du **cristallin**). Retiens que l’image formée sur la rétine est **réelle et renversée**, mais c’est l’**aire visuelle du cerveau** (lobe occipital) qui la redresse et permet la perception consciente. Pour ne pas confondre les lentilles correctrices : **Myope = Divergente**, **Hypermétrope / Presbyte = Convergente**."
           }
         ]
       },
@@ -38541,7 +38580,47 @@ export const GENERATED_CHAPTERS_RAW = [
               "- **L’hypermétropie** : l’œil est **trop court** ou insuffisamment convergent. L’image se forme **en arrière de la rétine** : l’hypermétrope voit flou de près et fatigue vite en lisant. Elle se corrige par des **verres convergents** (lentilles biconvexes).",
               "- **La presbytie** : liée au vieillissement (vers 45 ans), le cristallin perd son élasticité et ne se bombe plus assez pour accommoder de près. Elle se corrige aussi par des **verres convergents** pour la lecture.",
               "- **Le daltonisme** : anomalie héréditaire due à l’absence ou au dysfonctionnement de certains **cônes** de la rétine, empêchant de distinguer certaines couleurs (souvent le rouge et le vert). Il ne se corrige pas par des lunettes ordinaires."
-            ]
+            ],
+            "tableau": {
+              "titre": "Tableau comparatif des principaux défauts de la vision et de leur correction",
+              "headers": [
+                "Anomalie",
+                "Cause anatomique",
+                "Position de l’image sans correction",
+                "Symptôme",
+                "Correction optique"
+              ],
+              "rows": [
+                [
+                  "**Myopie**",
+                  "Œil trop long ou cristallin trop convergent",
+                  "**En avant** de la rétine",
+                  "Vision floue **de loin**, nette de près",
+                  "Verres **divergents** (biconcaves)"
+                ],
+                [
+                  "**Hypermétropie**",
+                  "Œil trop court ou cristallin pas assez convergent",
+                  "**En arrière** de la rétine",
+                  "Vision floue **de près**, fatigue oculaire",
+                  "Verres **convergents** (biconvexes)"
+                ],
+                [
+                  "**Presbytie**",
+                  "Perte d’élasticité du cristallin liée à l’âge (> 45 ans)",
+                  "**En arrière** de la rétine (de près)",
+                  "Difficulté à lire de près (bras tendus)",
+                  "Verres **convergents**"
+                ],
+                [
+                  "**Daltonisme**",
+                  "Anomalie héréditaire des cônes de la rétine",
+                  "Image nette sur la rétine",
+                  "Confusion de certaines couleurs (rouge/vert)",
+                  "Aucune correction optique (anomalie rétinienne)"
+                ]
+              ]
+            }
           },
           {
             "lettre": "B",
@@ -38983,7 +39062,47 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Les poumons humains contiennent environ **300 à 400 millions d’alvéoles**, représentant une surface totale de **70 à 100 $\\text{m}^2$** (l’équivalent d’un terrain de volley). Trois caractéristiques font de l’alvéole une surface d’échange idéale : son **immense surface**, la **grande finesse** de la paroi alvéolo-capillaire ($< 1\\,\\mu\\text{m}$) et sa **très riche vascularisation** par un réseau dense de capillaires sanguins.",
               "Les échanges obéissent à une loi physique simple (la **diffusion**) : chaque gaz passe spontanément du milieu où sa pression partielle est la plus forte vers le milieu où elle est la plus faible. Ainsi, le **dioxygène** passe de l’air alvéolaire vers le sang, tandis que le **dioxyde de carbone** passe du sang vers l’air alvéolaire."
-            ]
+            ],
+            "tableau": {
+              "titre": "Composition comparée de l’air inspiré et de l’air expiré, et du sang dans les poumons",
+              "headers": [
+                "Milieu mesuré",
+                "Dioxygène ($O_2$)",
+                "Dioxyde de carbone ($CO_2$)",
+                "Diazote ($N_2$)",
+                "Interprétation"
+              ],
+              "rows": [
+                [
+                  "**Air inspiré** (pour 100 mL)",
+                  "$21\\,\\text{mL}$",
+                  "$0{,}04\\,\\text{mL}$",
+                  "$79\\,\\text{mL}$",
+                  "Air atmosphérique riche en $O_2$."
+                ],
+                [
+                  "**Air expiré** (pour 100 mL)",
+                  "$16\\,\\text{mL}$",
+                  "$4{,}5\\,\\text{mL}$",
+                  "$79\\,\\text{mL}$",
+                  "L’organisme a prélevé du $O_2$ et rejeté du $CO_2$ ($N_2$ inchangé)."
+                ],
+                [
+                  "**Sang entrant** dans les poumons (pour 100 mL)",
+                  "$15\\,\\text{mL}$",
+                  "$53\\,\\text{mL}$",
+                  "—",
+                  "Sang rouge sombre (pauvre en $O_2$, riche en $CO_2$)."
+                ],
+                [
+                  "**Sang sortant** des poumons (pour 100 mL)",
+                  "$20\\,\\text{mL}$",
+                  "$49\\,\\text{mL}$",
+                  "—",
+                  "Sang rouge vif (enrichi en $O_2$, appauvri en $CO_2$)."
+                ]
+              ]
+            }
           },
           {
             "lettre": "B",
@@ -38999,6 +39118,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "TRANSFORMATIONS DU SANG DANS LES POUMONS (HÉMATOSE)",
             "contenu": "Dans les poumons, le sang **rouge sombre** (pauvre en $\\text{O}_2$, riche en $\\text{CO}_2$) se débarrasse de son $\\text{CO}_2$, se charge en $\\text{O}_2$ et ressort **rouge vif** en direction du cœur gauche qui le propulse vers tous les organes."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Au BFEM, ne confonds jamais **ventilation pulmonaire** (mouvement mécanique d’inspiration et d’expiration) et **échanges gazeux** (diffusion du $O_2$ et du $CO_2$ à travers la paroi alvéolo-capillaire). N’oublie pas que le **diazote ($N_2$)** reste constant à $79\\,\\%$ entre l’air inspiré et expiré : il n’est pas utilisé par l’organisme. Cite toujours les **3 caractéristiques** qui rendent les alvéoles efficaces : très grande surface ($\\approx 70\\,\\text{m}^2$), paroi très fine et riche vascularisation."
           }
         ]
       },
@@ -39425,7 +39549,40 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "En comparant la composition de $100\\text{ mL}$ de sang entrant et de sang sortant d’un muscle au repos, on constate que le sang s’appauvrit en **dioxygène** (de $20\\text{ mL}$ à $15\\text{ mL}$) et en **glucose** (de $90\\text{ mg}$ à $80\\text{ mg}$), tandis qu’il s’enrichit en **dioxyde de carbone** (de $49\\text{ mL}$ à $53\\text{ mL}$).",
               "Lorsque le même muscle est en **activité intense**, ces prélèvements augmentent fortement : le muscle consomme jusqu’à 3 à 5 fois plus de $\\text{O}_2$ et de glucose, et rejette beaucoup plus de $\\text{CO}_2$. De plus, sa température s’élève."
-            ]
+            ],
+            "tableau": {
+              "titre": "Échanges entre le sang et un muscle squelettique au repos puis en activité (pour 100 mL de sang)",
+              "headers": [
+                "Paramètre mesuré",
+                "Sang entrant dans le muscle",
+                "Sang sortant (muscle au repos)",
+                "Sang sortant (muscle en activité)",
+                "Sens de l’échange"
+              ],
+              "rows": [
+                [
+                  "**Dioxygène ($O_2$)**",
+                  "$20\\,\\text{mL}$",
+                  "$15\\,\\text{mL}$",
+                  "$11\\,\\text{mL}$",
+                  "Consommé par le muscle (prélèvement accru à l’effort)"
+                ],
+                [
+                  "**Dioxyde de carbone ($CO_2$)**",
+                  "$49\\,\\text{mL}$",
+                  "$53\\,\\text{mL}$",
+                  "$58\\,\\text{mL}$",
+                  "Rejeté par le muscle (rejet accru à l’effort)"
+                ],
+                [
+                  "**Glucose**",
+                  "$90\\,\\text{mg}$",
+                  "$87\\,\\text{mg}$",
+                  "$75\\,\\text{mg}$",
+                  "Consommé comme nutriment énergétique par les cellules"
+                ]
+              ]
+            }
           },
           {
             "lettre": "B",
@@ -39441,6 +39598,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "definition",
             "titre": "RESPIRATION CELLULAIRE",
             "contenu": "Ensemble des réactions chimiques aérobies (en présence de $\\text{O}_2$) se déroulant dans les **mitochondries** des cellules, qui dégradent totalement le glucose en $\\text{CO}_2$ et $\\text{H}_2\\text{O}$ en libérant une grande quantité d’énergie."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
           }
         ]
       },
@@ -39921,7 +40083,48 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Lors de la **respiration aérobie**, le glucose est totalement oxydé en molécules minérales simples ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) qui ne renferment plus d’énergie chimique utilisable. Toute l’énergie potentielle du glucose ($\\approx 2\\,860\\text{ kJ/mol}$) est libérée.",
               "Lors de la **fermentation anaérobie**, la dégradation s’arrête en chemin : les résidus produits (éthanol $\\text{C}_2\\text{H}_5\\text{OH}$ ou acide lactique) sont encore des **molécules organiques** contenant près de $95\\,\\%$ de l’énergie initiale du glucose (la preuve : l’alcool brûle facilement en dégageant de la chaleur !)."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre respiration aérobie, fermentation alcoolique et fermentation lactique",
+              "headers": [
+                "Critère",
+                "Respiration cellulaire",
+                "Fermentation alcoolique",
+                "Fermentation lactique"
+              ],
+              "rows": [
+                [
+                  "**Condition de milieu**",
+                  "Aérobie (avec $O_2$)",
+                  "Anaérobie (sans $O_2$)",
+                  "Anaérobie (sans $O_2$)"
+                ],
+                [
+                  "**Agents biologiques**",
+                  "Toutes cellules aérobies (animaux, végétaux, levures)",
+                  "Levures (*Saccharomyces*)",
+                  "Bactéries lactiques (*Lactobacillus*), cellules musculaires en effort intense"
+                ],
+                [
+                  "**Dégradation du glucose**",
+                  "**Complète** (résidus minéraux : $CO_2 + H_2O$)",
+                  "**Incomplète** (résidu organique : éthanol + $CO_2$)",
+                  "**Incomplète** (résidu organique : acide lactique, sans $CO_2$)"
+                ],
+                [
+                  "**Rendement énergétique**",
+                  "**Élevé** ($\\approx 2860\\,\\text{kJ/mol}$)",
+                  "**Faible** ($\\approx 120\\,\\text{kJ/mol}$)",
+                  "**Faible** ($\\approx 150\\,\\text{kJ/mol}$)"
+                ],
+                [
+                  "**Exemple au Sénégal**",
+                  "Effort d’endurance, vie quotidienne",
+                  "Levée de la pâte à pain (tapalapa)",
+                  "Préparation du lait caillé (*sow* / thiakry), crampes musculaires"
+                ]
+              ]
+            }
           },
           {
             "lettre": "B",
@@ -39937,6 +40140,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "TABLEAU RÉCAPITULATIF : RESPIRATION vs FERMENTATION",
             "contenu": "**Milieu** : Aérobie ($+\\,\\text{O}_2$) vs Anaérobie (sans $\\text{O}_2$). **Dégradation** : Complète vs Incomplète. **Produits** : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (minéraux) vs Éthanol $+\\,\\text{CO}_2$ ou Acide lactique (organiques). **Énergie libérée** : Grande ($\\approx 2\\,860\\text{ kJ/mol}$) vs Faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$)."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Ne confonds pas les deux fermentations : la **fermentation alcoolique** dégage du **$CO_2$** (qui fait gonfler la pâte à pain et trouble l’eau de chaux) et produit de l’**éthanol**, tandis que la **fermentation lactique** ne dégage **pas de $CO_2$** et produit de l’**acide lactique** (qui fait cailler le lait *sow*). Explique toujours le faible rendement énergétique de la fermentation par le fait que la dégradation du glucose est **incomplète** : l’éthanol et l’acide lactique renferment encore beaucoup d’énergie chimique."
           }
         ]
       },
@@ -40395,7 +40603,54 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Chez un individu sain, le **plasma sanguin** contient environ $900\\text{ g/L}$ d’eau, $70\\text{ g/L}$ de **protéines**, $1\\text{ g/L}$ de **glucose**, $7\\text{ g/L}$ de sels minéraux et seulement $0{,}3\\text{ g/L}$ d’**urée**. L’**urine normale**, en revanche, ne contient **ni protéines ni glucose**, mais renferme beaucoup d’eau ($950\\text{ g/L}$), des sels minéraux ($10\\text{ à }15\\text{ g/L}$), de l’urée très concentrée ($20\\text{ à }25\\text{ g/L}$), de l’acide urique et de la créatinine.",
               "Cette comparaison prouve que le rein joue un **rôle de barrière** vis-à-vis des grosses molécules (protéines), un **rôle de récupération** vis-à-vis des nutriments utiles (glucose) et un **rôle de concentration et d’élimination** des déchets azotés (urée, acide urique), ainsi qu’un rôle de synthèse locale pour l’ammoniaque."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison de la composition du plasma sanguin et de l’urine normale chez un adulte sain (en g/L)",
+              "headers": [
+                "Constituant",
+                "Plasma sanguin (g/L)",
+                "Urine normale (g/L)",
+                "Rôle du rein mis en évidence"
+              ],
+              "rows": [
+                [
+                  "**Eau**",
+                  "$900$",
+                  "$950$",
+                  "Élimination de l’excès d’eau (équilibre hydrique)"
+                ],
+                [
+                  "**Protéines & Lipides**",
+                  "$70\\text{ à }80$",
+                  "$0$",
+                  "**Barrière sélective** (grosses molécules non filtrées)"
+                ],
+                [
+                  "**Glucose**",
+                  "$1{,}0$",
+                  "$0$",
+                  "**Réabsorption totale** au niveau du tube urinifère (sauf diabète)"
+                ],
+                [
+                  "**Sels minéraux (chlorures, etc.)**",
+                  "$7\\text{ à }9$",
+                  "$10\\text{ à }15$",
+                  "Régulation de l’équilibre minéral (excrétion de l’excès)"
+                ],
+                [
+                  "**Urée & Acide urique**",
+                  "$0{,}3$",
+                  "$20\\text{ à }25$",
+                  "**Épuration et concentration** des déchets azotés toxiques"
+                ],
+                [
+                  "**Ammoniaque**",
+                  "$0$",
+                  "$0{,}5$",
+                  "**Sécrétion** directement fabriquée par les cellules du rein"
+                ]
+              ]
+            }
           },
           {
             "lettre": "B",
@@ -40412,6 +40667,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "BILAN DES 3 ÉTAPES DE FORMATION DE L’URINE",
             "contenu": "Urine définitive = Urine primitive (filtration glomérulaire) − Substances récupérées (réabsorption tubulaire) + Déchets ajoutés (sécrétion tubulaire). La présence de glucose (glycosurie) signale souvent un diabète ; la présence de protéines (protéinurie) traduit une lésion des glomérules."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Lors d’un exercice d’analyse d’urine au BFEM, repère immédiatement deux anomalies pathologiques majeures : la présence de **glucose** dans l’urine (**glycosurie**) évoque un **diabète sucré** (glycémie dépassant le seuil rénal de $1{,}8\\,\\text{g/L}$), et la présence de **protéines / albumine** (**albuminurie**) traduit une **lésion des glomérules rénaux**. Retiens aussi les **3 étapes** dans l’ordre : (1) **filtration glomérulaire**, (2) **réabsorption tubulaire**, (3) **sécrétion tubulaire**."
           }
         ]
       },
@@ -40910,7 +41170,48 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Lorsque les microbes pénètrent à l’intérieur des cellules de l’organisme (cas des **virus** comme la rougeole, la grippe ou l’hépatite B), les anticorps ne peuvent plus les atteindre directement. Les **lymphocytes T tueurs** (cytotoxiques) reconnaissent alors les cellules infectées et les détruisent par contact direct (lyse cellulaire), stoppant ainsi la multiplication virale.",
               "Enfin, après une première infection (ou une vaccination), une partie des lymphocytes B et T est conservée sous forme de **cellules mémoires**. Lors d’un second contact avec le même antigène, la réponse immunitaire sera beaucoup plus **rapide**, plus **intense** et plus **durable** : c’est le principe de la **mémoire immunitaire**."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre réponse immunitaire non spécifique et réponse immunitaire spécifique",
+              "headers": [
+                "Caractéristique",
+                "Réponse non spécifique (innée)",
+                "Réponse spécifique humorale",
+                "Réponse spécifique cellulaire"
+              ],
+              "rows": [
+                [
+                  "**Rapidité d’action**",
+                  "Immédiate (minutes / heures)",
+                  "Lente lors du 1er contact (plusieurs jours)",
+                  "Lente lors du 1er contact (plusieurs jours)"
+                ],
+                [
+                  "**Spécificité**",
+                  "Non spécifique (agit contre tout microbe)",
+                  "Strictement spécifique d’un **antigène**",
+                  "Strictement spécifique d’un **antigène**"
+                ],
+                [
+                  "**Cellules effectrices**",
+                  "**Phagocytes** (polynucléaires, macrophages)",
+                  "**Lymphocytes B** (produisant des **anticorps**)",
+                  "**Lymphocytes T** (destructeurs / cytotoxiques)"
+                ],
+                [
+                  "**Mode d’action**",
+                  "Réaction inflammatoire + **phagocytose**",
+                  "Neutralisation des antigènes libres (complexe immun)",
+                  "Lyse directe par contact des cellules infectées"
+                ],
+                [
+                  "**Mémoire immunitaire**",
+                  "Absente",
+                  "Présente (**lymphocytes B mémoire**)",
+                  "Présente (**lymphocytes T mémoire**)"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -40918,6 +41219,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "attention",
             "titre": "SÉROPOSITIVITÉ : BIEN COMPRENDRE LE TERME",
             "contenu": "Être séropositif pour un microbe donné signifie simplement que l’on possède dans son sérum (plasma) des anticorps spécifiques dirigés contre cet antigène. On peut être séropositif contre la rougeole après un vaccin (signe de protection) ou séropositif au VIH après une contamination."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Ne confonds jamais **antigène** (molécule étrangère portée par le microbe ou sa toxine) et **anticorps** (protéine de défense en forme de Y fabriquée par les **lymphocytes B**). Pour la **phagocytose**, cite toujours les **4 étapes dans l’ordre** : (1) adhésion, (2) ingestion (absorption par pseudopodes), (3) digestion par les enzymes, (4) rejet des déchets. Enfin, retiens qu’un **sérum** apporte des anticorps déjà prêts (protection immédiate mais temporaire), tandis qu’un **vaccin** stimule la mémoire immunitaire (protection durable)."
           }
         ]
       }
@@ -41360,7 +41666,42 @@ export const GENERATED_CHAPTERS_RAW = [
               "Reconnaissables à leur gros noyau arrondi, les lymphocytes se divisent en deux grandes familles complémentaires :",
               "- Les **lymphocytes B (LB)** : lorsqu’ils reconnaissent un antigène précis, ils se multiplient et se différencient en plasmocytes qui sécrètent de grandes quantités d’**anticorps** spécifiques dans le plasma.",
               "- Les **lymphocytes T (LT)** : ils comprennent les **lymphocytes T4 (auxiliaires)**, véritables « chefs d’orchestre » qui stimulent les autres cellules immunitaires, et les **lymphocytes T8 (tueurs ou cytotoxiques)** qui détruisent par contact direct les cellules infectées par un virus."
-            ]
+            ],
+            "tableau": {
+              "titre": "Classification des organes lymphoïdes et des principales cellules immunitaires (leucocytes)",
+              "headers": [
+                "Catégorie",
+                "Éléments clés",
+                "Localisation / Origine",
+                "Rôle principal dans la défense"
+              ],
+              "rows": [
+                [
+                  "**Organes lymphoïdes centraux**",
+                  "**Moelle osseuse rouge** et **Thymus**",
+                  "Os plats/longs ; thorax (derrière le sternum)",
+                  "Production de toutes les cellules sanguines (moelle) et maturation des **lymphocytes B** (moelle) et **T** (thymus)."
+                ],
+                [
+                  "**Organes lymphoïdes périphériques**",
+                  "**Ganglions lymphatiques**, **rate**, amygdales",
+                  "Cou, aisselles, aine, abdomen",
+                  "Lieu de stockage, de rencontre avec les antigènes et de multiplication des lymphocytes (gonflement lors d’une infection)."
+                ],
+                [
+                  "**Phagocytes**",
+                  "Polynucléaires (granulocytes) et macrophages",
+                  "Sang et tissus",
+                  "Défense non spécifique immédiate par **phagocytose** ; les macrophages présentent aussi l’antigène aux lymphocytes."
+                ],
+                [
+                  "**Lymphocytes B et T**",
+                  "Lymphocytes B, T auxiliaires ($T_4$), T tueurs ($T_8$)",
+                  "Sang et lymphe",
+                  "Immunité spécifique : production d’**anticorps** (LB), coordination de la réponse ($LT_4$), destruction des cellules infectées ($LT_8$)."
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -41398,6 +41739,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "attention",
             "titre": "LIEN AVEC LE CHAPITRE SUR LE VIH/SIDA",
             "contenu": "Les lymphocytes T4 jouent un rôle central de coordination : en les infectant et en les détruisant progressivement, le VIH paralyse toute la coopération immunitaire (anticorps et lymphocytes T tueurs)."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Sache distinguer le lieu de **naissance** et le lieu de **maturation** : TOUS les leucocytes (phagocytes, LB et LT) naissent dans la **moelle osseuse rouge**, mais seuls les **lymphocytes T** migrent dans le **thymus** pour y devenir immunocompétents (d’où le « T » de Thymus et le « B » de *Bone marrow* / moelle osseuse). Sur une **Numération Formule Sanguine (NFS)**, une hausse importante des leucocytes (hyperleucocytose) est le signe d’une **infection** en cours."
           }
         ]
       }

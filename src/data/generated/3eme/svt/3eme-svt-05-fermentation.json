@@ -141,7 +141,48 @@
           "paragraphes": [
             "Lors de la **respiration aérobie**, le glucose est totalement oxydé en molécules minérales simples ($\\text{CO}_2$ et $\\text{H}_2\\text{O}$) qui ne renferment plus d’énergie chimique utilisable. Toute l’énergie potentielle du glucose ($\\approx 2\\,860\\text{ kJ/mol}$) est libérée.",
             "Lors de la **fermentation anaérobie**, la dégradation s’arrête en chemin : les résidus produits (éthanol $\\text{C}_2\\text{H}_5\\text{OH}$ ou acide lactique) sont encore des **molécules organiques** contenant près de $95\\,\\%$ de l’énergie initiale du glucose (la preuve : l’alcool brûle facilement en dégageant de la chaleur !)."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre respiration aérobie, fermentation alcoolique et fermentation lactique",
+            "headers": [
+              "Critère",
+              "Respiration cellulaire",
+              "Fermentation alcoolique",
+              "Fermentation lactique"
+            ],
+            "rows": [
+              [
+                "**Condition de milieu**",
+                "Aérobie (avec $O_2$)",
+                "Anaérobie (sans $O_2$)",
+                "Anaérobie (sans $O_2$)"
+              ],
+              [
+                "**Agents biologiques**",
+                "Toutes cellules aérobies (animaux, végétaux, levures)",
+                "Levures (*Saccharomyces*)",
+                "Bactéries lactiques (*Lactobacillus*), cellules musculaires en effort intense"
+              ],
+              [
+                "**Dégradation du glucose**",
+                "**Complète** (résidus minéraux : $CO_2 + H_2O$)",
+                "**Incomplète** (résidu organique : éthanol + $CO_2$)",
+                "**Incomplète** (résidu organique : acide lactique, sans $CO_2$)"
+              ],
+              [
+                "**Rendement énergétique**",
+                "**Élevé** ($\\approx 2860\\,\\text{kJ/mol}$)",
+                "**Faible** ($\\approx 120\\,\\text{kJ/mol}$)",
+                "**Faible** ($\\approx 150\\,\\text{kJ/mol}$)"
+              ],
+              [
+                "**Exemple au Sénégal**",
+                "Effort d’endurance, vie quotidienne",
+                "Levée de la pâte à pain (tapalapa)",
+                "Préparation du lait caillé (*sow* / thiakry), crampes musculaires"
+              ]
+            ]
+          }
         },
         {
           "lettre": "B",
@@ -157,6 +198,11 @@
           "type": "synthese",
           "titre": "TABLEAU RÉCAPITULATIF : RESPIRATION vs FERMENTATION",
           "contenu": "**Milieu** : Aérobie ($+\\,\\text{O}_2$) vs Anaérobie (sans $\\text{O}_2$). **Dégradation** : Complète vs Incomplète. **Produits** : $\\text{CO}_2 + \\text{H}_2\\text{O}$ (minéraux) vs Éthanol $+\\,\\text{CO}_2$ ou Acide lactique (organiques). **Énergie libérée** : Grande ($\\approx 2\\,860\\text{ kJ/mol}$) vs Faible ($\\approx 120\\text{–}150\\text{ kJ/mol}$)."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Ne confonds pas les deux fermentations : la **fermentation alcoolique** dégage du **$CO_2$** (qui fait gonfler la pâte à pain et trouble l’eau de chaux) et produit de l’**éthanol**, tandis que la **fermentation lactique** ne dégage **pas de $CO_2$** et produit de l’**acide lactique** (qui fait cailler le lait *sow*). Explique toujours le faible rendement énergétique de la fermentation par le fait que la dégradation du glucose est **incomplète** : l’éthanol et l’acide lactique renferment encore beaucoup d’énergie chimique."
         }
       ]
     },

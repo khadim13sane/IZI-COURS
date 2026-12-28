@@ -177,7 +177,48 @@
           "paragraphes": [
             "Lorsque les microbes pénètrent à l’intérieur des cellules de l’organisme (cas des **virus** comme la rougeole, la grippe ou l’hépatite B), les anticorps ne peuvent plus les atteindre directement. Les **lymphocytes T tueurs** (cytotoxiques) reconnaissent alors les cellules infectées et les détruisent par contact direct (lyse cellulaire), stoppant ainsi la multiplication virale.",
             "Enfin, après une première infection (ou une vaccination), une partie des lymphocytes B et T est conservée sous forme de **cellules mémoires**. Lors d’un second contact avec le même antigène, la réponse immunitaire sera beaucoup plus **rapide**, plus **intense** et plus **durable** : c’est le principe de la **mémoire immunitaire**."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre réponse immunitaire non spécifique et réponse immunitaire spécifique",
+            "headers": [
+              "Caractéristique",
+              "Réponse non spécifique (innée)",
+              "Réponse spécifique humorale",
+              "Réponse spécifique cellulaire"
+            ],
+            "rows": [
+              [
+                "**Rapidité d’action**",
+                "Immédiate (minutes / heures)",
+                "Lente lors du 1er contact (plusieurs jours)",
+                "Lente lors du 1er contact (plusieurs jours)"
+              ],
+              [
+                "**Spécificité**",
+                "Non spécifique (agit contre tout microbe)",
+                "Strictement spécifique d’un **antigène**",
+                "Strictement spécifique d’un **antigène**"
+              ],
+              [
+                "**Cellules effectrices**",
+                "**Phagocytes** (polynucléaires, macrophages)",
+                "**Lymphocytes B** (produisant des **anticorps**)",
+                "**Lymphocytes T** (destructeurs / cytotoxiques)"
+              ],
+              [
+                "**Mode d’action**",
+                "Réaction inflammatoire + **phagocytose**",
+                "Neutralisation des antigènes libres (complexe immun)",
+                "Lyse directe par contact des cellules infectées"
+              ],
+              [
+                "**Mémoire immunitaire**",
+                "Absente",
+                "Présente (**lymphocytes B mémoire**)",
+                "Présente (**lymphocytes T mémoire**)"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -185,6 +226,11 @@
           "type": "attention",
           "titre": "SÉROPOSITIVITÉ : BIEN COMPRENDRE LE TERME",
           "contenu": "Être séropositif pour un microbe donné signifie simplement que l’on possède dans son sérum (plasma) des anticorps spécifiques dirigés contre cet antigène. On peut être séropositif contre la rougeole après un vaccin (signe de protection) ou séropositif au VIH après une contamination."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Ne confonds jamais **antigène** (molécule étrangère portée par le microbe ou sa toxine) et **anticorps** (protéine de défense en forme de Y fabriquée par les **lymphocytes B**). Pour la **phagocytose**, cite toujours les **4 étapes dans l’ordre** : (1) adhésion, (2) ingestion (absorption par pseudopodes), (3) digestion par les enzymes, (4) rejet des déchets. Enfin, retiens qu’un **sérum** apporte des anticorps déjà prêts (protection immédiate mais temporaire), tandis qu’un **vaccin** stimule la mémoire immunitaire (protection durable)."
         }
       ]
     }

@@ -155,7 +155,42 @@
             "Reconnaissables à leur gros noyau arrondi, les lymphocytes se divisent en deux grandes familles complémentaires :",
             "- Les **lymphocytes B (LB)** : lorsqu’ils reconnaissent un antigène précis, ils se multiplient et se différencient en plasmocytes qui sécrètent de grandes quantités d’**anticorps** spécifiques dans le plasma.",
             "- Les **lymphocytes T (LT)** : ils comprennent les **lymphocytes T4 (auxiliaires)**, véritables « chefs d’orchestre » qui stimulent les autres cellules immunitaires, et les **lymphocytes T8 (tueurs ou cytotoxiques)** qui détruisent par contact direct les cellules infectées par un virus."
-          ]
+          ],
+          "tableau": {
+            "titre": "Classification des organes lymphoïdes et des principales cellules immunitaires (leucocytes)",
+            "headers": [
+              "Catégorie",
+              "Éléments clés",
+              "Localisation / Origine",
+              "Rôle principal dans la défense"
+            ],
+            "rows": [
+              [
+                "**Organes lymphoïdes centraux**",
+                "**Moelle osseuse rouge** et **Thymus**",
+                "Os plats/longs ; thorax (derrière le sternum)",
+                "Production de toutes les cellules sanguines (moelle) et maturation des **lymphocytes B** (moelle) et **T** (thymus)."
+              ],
+              [
+                "**Organes lymphoïdes périphériques**",
+                "**Ganglions lymphatiques**, **rate**, amygdales",
+                "Cou, aisselles, aine, abdomen",
+                "Lieu de stockage, de rencontre avec les antigènes et de multiplication des lymphocytes (gonflement lors d’une infection)."
+              ],
+              [
+                "**Phagocytes**",
+                "Polynucléaires (granulocytes) et macrophages",
+                "Sang et tissus",
+                "Défense non spécifique immédiate par **phagocytose** ; les macrophages présentent aussi l’antigène aux lymphocytes."
+              ],
+              [
+                "**Lymphocytes B et T**",
+                "Lymphocytes B, T auxiliaires ($T_4$), T tueurs ($T_8$)",
+                "Sang et lymphe",
+                "Immunité spécifique : production d’**anticorps** (LB), coordination de la réponse ($LT_4$), destruction des cellules infectées ($LT_8$)."
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -193,6 +228,11 @@
           "type": "attention",
           "titre": "LIEN AVEC LE CHAPITRE SUR LE VIH/SIDA",
           "contenu": "Les lymphocytes T4 jouent un rôle central de coordination : en les infectant et en les détruisant progressivement, le VIH paralyse toute la coopération immunitaire (anticorps et lymphocytes T tueurs)."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Sache distinguer le lieu de **naissance** et le lieu de **maturation** : TOUS les leucocytes (phagocytes, LB et LT) naissent dans la **moelle osseuse rouge**, mais seuls les **lymphocytes T** migrent dans le **thymus** pour y devenir immunocompétents (d’où le « T » de Thymus et le « B » de *Bone marrow* / moelle osseuse). Sur une **Numération Formule Sanguine (NFS)**, une hausse importante des leucocytes (hyperleucocytose) est le signe d’une **infection** en cours."
         }
       ]
     }

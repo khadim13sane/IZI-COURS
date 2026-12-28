@@ -187,6 +187,11 @@
           "type": "synthese",
           "titre": "LES 3 ORGANES INDISPENSABLES À LA VISION",
           "contenu": "1) **L’œil** (récepteur) capte la lumière et forme l’image inversée sur la rétine ; 2) **Le nerf optique** (conducteur sensitif) transmet l’influx nerveux ; 3) **Le cerveau** (aire visuelle) interprète et redresse l’image."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Distingue bien **adaptation** (réglage de la quantité de lumière par l’**iris** et la **pupille**) et **accommodation** (mise au point selon la distance par déformation du **cristallin**). Retiens que l’image formée sur la rétine est **réelle et renversée**, mais c’est l’**aire visuelle du cerveau** (lobe occipital) qui la redresse et permet la perception consciente. Pour ne pas confondre les lentilles correctrices : **Myope = Divergente**, **Hypermétrope / Presbyte = Convergente**."
         }
       ]
     },
@@ -206,7 +211,47 @@
             "- **L’hypermétropie** : l’œil est **trop court** ou insuffisamment convergent. L’image se forme **en arrière de la rétine** : l’hypermétrope voit flou de près et fatigue vite en lisant. Elle se corrige par des **verres convergents** (lentilles biconvexes).",
             "- **La presbytie** : liée au vieillissement (vers 45 ans), le cristallin perd son élasticité et ne se bombe plus assez pour accommoder de près. Elle se corrige aussi par des **verres convergents** pour la lecture.",
             "- **Le daltonisme** : anomalie héréditaire due à l’absence ou au dysfonctionnement de certains **cônes** de la rétine, empêchant de distinguer certaines couleurs (souvent le rouge et le vert). Il ne se corrige pas par des lunettes ordinaires."
-          ]
+          ],
+          "tableau": {
+            "titre": "Tableau comparatif des principaux défauts de la vision et de leur correction",
+            "headers": [
+              "Anomalie",
+              "Cause anatomique",
+              "Position de l’image sans correction",
+              "Symptôme",
+              "Correction optique"
+            ],
+            "rows": [
+              [
+                "**Myopie**",
+                "Œil trop long ou cristallin trop convergent",
+                "**En avant** de la rétine",
+                "Vision floue **de loin**, nette de près",
+                "Verres **divergents** (biconcaves)"
+              ],
+              [
+                "**Hypermétropie**",
+                "Œil trop court ou cristallin pas assez convergent",
+                "**En arrière** de la rétine",
+                "Vision floue **de près**, fatigue oculaire",
+                "Verres **convergents** (biconvexes)"
+              ],
+              [
+                "**Presbytie**",
+                "Perte d’élasticité du cristallin liée à l’âge (> 45 ans)",
+                "**En arrière** de la rétine (de près)",
+                "Difficulté à lire de près (bras tendus)",
+                "Verres **convergents**"
+              ],
+              [
+                "**Daltonisme**",
+                "Anomalie héréditaire des cônes de la rétine",
+                "Image nette sur la rétine",
+                "Confusion de certaines couleurs (rouge/vert)",
+                "Aucune correction optique (anomalie rétinienne)"
+              ]
+            ]
+          }
         },
         {
           "lettre": "B",

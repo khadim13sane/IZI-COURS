@@ -50,15 +50,23 @@ function normalizeSubjectId(matiere) {
   return SUBJECT_ALIASES[s] || s || 'mathematiques';
 }
 
-function mapRichSubsection(sub, secIdx, subIdx) {
-  const contenu = Array.isArray(sub.contenu)
-    ? sub.contenu.filter(Boolean)
-    : sub.contenu
-      ? [String(sub.contenu)]
+function mapRichSubsection(sub, secIdx, subIdx, useRoman = false) {
+  const rawContenu = sub.contenu ?? sub.paragraphes;
+  const contenu = Array.isArray(rawContenu)
+    ? rawContenu.filter(Boolean)
+    : rawContenu
+      ? [String(rawContenu)]
       : [];
 
   const out = {
-    numero: String(sub.numero || `${secIdx + 1}.${subIdx + 1}`),
+    numero: String(
+      sub.numero ||
+        (sub.lettre
+          ? `${sub.lettre}.`
+          : useRoman
+            ? `${LETTERS[subIdx] || subIdx + 1}.`
+            : `${secIdx + 1}.${subIdx + 1}`)
+    ),
     titre: String(sub.titre || `Sous-partie ${secIdx + 1}.${subIdx + 1}`),
     contenu
   };
@@ -73,6 +81,7 @@ function mapRichSubsection(sub, secIdx, subIdx) {
 
   if (sub.tableau && Array.isArray(sub.tableau.headers) && sub.tableau.headers.length && Array.isArray(sub.tableau.rows) && sub.tableau.rows.length) {
     out.tableau = {
+      ...(sub.tableau.titre ? { titre: String(sub.tableau.titre) } : {}),
       headers: sub.tableau.headers,
       rows: sub.tableau.rows
     };
@@ -144,20 +153,24 @@ const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 function mapSection(sec, idx, useRoman = false) {
   // Format approfondi « Racine carrée » (sous_sections multiples 1.1, 1.2, 1.3…)
   if (Array.isArray(sec.sous_sections) && sec.sous_sections.length) {
-    const introParas = Array.isArray(sec.introduction)
-      ? sec.introduction.filter(Boolean)
-      : sec.introduction
-        ? [String(sec.introduction)]
-        : Array.isArray(sec.explication_complete)
-          ? sec.explication_complete.filter(Boolean)
-          : [];
+    const rawIntro = sec.introduction ?? sec.chapeau ?? sec.explication_complete;
+    const introParas = Array.isArray(rawIntro)
+      ? rawIntro.filter(Boolean)
+      : rawIntro
+        ? [String(rawIntro)]
+        : [];
+    const prefix = sec.chiffre
+      ? `${sec.chiffre}.`
+      : useRoman
+        ? `${ROMAN[idx] || idx + 1}.`
+        : `${idx + 1}.`;
     return {
       id: `sec-${idx + 1}`,
       title: /^(?:\d+|[IVX]+)\./.test(String(sec.titre || '').trim())
         ? String(sec.titre).trim()
-        : `${idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
+        : `${prefix} ${sec.titre || `Section ${idx + 1}`}`,
       paragraphs: introParas,
-      subsections: sec.sous_sections.map((sub, subIdx) => mapRichSubsection(sub, idx, subIdx)),
+      subsections: sec.sous_sections.map((sub, subIdx) => mapRichSubsection(sub, idx, subIdx, useRoman)),
       ...(Array.isArray(sec.encadres_svt) && sec.encadres_svt.length ? { svtBoxes: sec.encadres_svt } : {}),
       ...(Array.isArray(sec.schemas) && sec.schemas.length ? { schemas: sec.schemas } : {}),
       ...(Array.isArray(sec.schema_ids) && sec.schema_ids.length ? { schemaIds: sec.schema_ids } : {})

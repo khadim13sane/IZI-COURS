@@ -109,7 +109,40 @@
           "paragraphes": [
             "En comparant la composition de $100\\text{ mL}$ de sang entrant et de sang sortant d’un muscle au repos, on constate que le sang s’appauvrit en **dioxygène** (de $20\\text{ mL}$ à $15\\text{ mL}$) et en **glucose** (de $90\\text{ mg}$ à $80\\text{ mg}$), tandis qu’il s’enrichit en **dioxyde de carbone** (de $49\\text{ mL}$ à $53\\text{ mL}$).",
             "Lorsque le même muscle est en **activité intense**, ces prélèvements augmentent fortement : le muscle consomme jusqu’à 3 à 5 fois plus de $\\text{O}_2$ et de glucose, et rejette beaucoup plus de $\\text{CO}_2$. De plus, sa température s’élève."
-          ]
+          ],
+          "tableau": {
+            "titre": "Échanges entre le sang et un muscle squelettique au repos puis en activité (pour 100 mL de sang)",
+            "headers": [
+              "Paramètre mesuré",
+              "Sang entrant dans le muscle",
+              "Sang sortant (muscle au repos)",
+              "Sang sortant (muscle en activité)",
+              "Sens de l’échange"
+            ],
+            "rows": [
+              [
+                "**Dioxygène ($O_2$)**",
+                "$20\\,\\text{mL}$",
+                "$15\\,\\text{mL}$",
+                "$11\\,\\text{mL}$",
+                "Consommé par le muscle (prélèvement accru à l’effort)"
+              ],
+              [
+                "**Dioxyde de carbone ($CO_2$)**",
+                "$49\\,\\text{mL}$",
+                "$53\\,\\text{mL}$",
+                "$58\\,\\text{mL}$",
+                "Rejeté par le muscle (rejet accru à l’effort)"
+              ],
+              [
+                "**Glucose**",
+                "$90\\,\\text{mg}$",
+                "$87\\,\\text{mg}$",
+                "$75\\,\\text{mg}$",
+                "Consommé comme nutriment énergétique par les cellules"
+              ]
+            ]
+          }
         },
         {
           "lettre": "B",
@@ -125,6 +158,11 @@
           "type": "definition",
           "titre": "RESPIRATION CELLULAIRE",
           "contenu": "Ensemble des réactions chimiques aérobies (en présence de $\\text{O}_2$) se déroulant dans les **mitochondries** des cellules, qui dégradent totalement le glucose en $\\text{CO}_2$ et $\\text{H}_2\\text{O}$ en libérant une grande quantité d’énergie."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
         }
       ]
     },

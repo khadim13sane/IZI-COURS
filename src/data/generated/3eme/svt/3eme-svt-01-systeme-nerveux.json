@@ -147,7 +147,36 @@
           "paragraphes": [
             "Un **réflexe médullaire** (ou réflexe inné) est une réaction **involontaire, rapide, automatique et stéréotypée** à une excitation précise (ex. : retrait de la main devant une flamme, réflexe rotulien). Il assure la protection immédiate de l’organisme. Chez une grenouille décérébrée (cerveau détruit mais moelle épinière intacte), le réflexe de flexion de la patte persiste, prouvant que le cerveau n’est pas indispensable.",
             "Le trajet parcouru par l’influx nerveux constitue l’**arc réflexe médullaire**, qui nécessite 5 éléments indispensables : (1) un **récepteur** sensoriel (ex. la peau) ; (2) un **conducteur sensitif** (fibre sensitive passant par la **racine dorsale** avec son ganglion spinal) ; (3) un **centre nerveux** (la substance grise de la **moelle épinière**, souvent avec un interneurone) ; (4) un **conducteur moteur** (fibre motrice passant par la **racine ventrale**) ; (5) un **effecteur** (le muscle qui se contracte). Les expériences historiques de section de **Bell et Magendie** confirment que la racine dorsale est exclusivement sensitive et la racine ventrale exclusivement motrice."
-          ]
+          ],
+          "tableau": {
+            "titre": "Expériences de section de Bell et Magendie sur les racines d’un nerf rachidien",
+            "headers": [
+              "Section réalisée",
+              "Effet sur la sensibilité",
+              "Effet sur la motricité",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "Section du **nerf rachidien** (mixte)",
+                "Perte de sensibilité (anesthésie)",
+                "Perte de motricité (paralysie)",
+                "Le nerf rachidien est un **nerf mixte** (fibres sensitives + motrices)."
+              ],
+              [
+                "Section de la **racine dorsale** (avant ou après le ganglion)",
+                "Perte de sensibilité",
+                "Motricité conservée",
+                "La racine dorsale conduit uniquement l’**influx sensitif** (centripète)."
+              ],
+              [
+                "Section de la **racine ventrale**",
+                "Sensibilité conservée",
+                "Perte de motricité (paralysie)",
+                "La racine ventrale conduit uniquement l’**influx moteur** (centrifuge)."
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -155,6 +184,11 @@
           "type": "synthese",
           "titre": "COMPARAISON ACTE VOLONTAIRE / RÉFLEXE MÉDULLAIRE",
           "contenu": "**Acte volontaire** : conscient, variable, centre nerveux = cerveau (cortex moteur), moelle épinière = conducteur. **Réflexe médullaire** : involontaire, rapide et prévisible, centre nerveux = moelle épinière, ne nécessite pas le cerveau."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Ne confonds jamais **neurone** (une cellule nerveuse) et **nerf** (un faisceau de milliers de fibres). Sur un schéma d’arc réflexe, repère toujours la **racine dorsale** grâce à son renflement : le **ganglion spinal** (où se trouve le corps cellulaire du neurone sensitif). Enfin, indique toujours le **sens des flèches** : centripète dans la racine dorsale (du récepteur vers la moelle) et centrifuge dans la racine ventrale (de la moelle vers le muscle)."
         }
       ]
     },

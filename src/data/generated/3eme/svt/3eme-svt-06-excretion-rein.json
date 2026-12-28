@@ -148,7 +148,54 @@
           "paragraphes": [
             "Chez un individu sain, le **plasma sanguin** contient environ $900\\text{ g/L}$ d’eau, $70\\text{ g/L}$ de **protéines**, $1\\text{ g/L}$ de **glucose**, $7\\text{ g/L}$ de sels minéraux et seulement $0{,}3\\text{ g/L}$ d’**urée**. L’**urine normale**, en revanche, ne contient **ni protéines ni glucose**, mais renferme beaucoup d’eau ($950\\text{ g/L}$), des sels minéraux ($10\\text{ à }15\\text{ g/L}$), de l’urée très concentrée ($20\\text{ à }25\\text{ g/L}$), de l’acide urique et de la créatinine.",
             "Cette comparaison prouve que le rein joue un **rôle de barrière** vis-à-vis des grosses molécules (protéines), un **rôle de récupération** vis-à-vis des nutriments utiles (glucose) et un **rôle de concentration et d’élimination** des déchets azotés (urée, acide urique), ainsi qu’un rôle de synthèse locale pour l’ammoniaque."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison de la composition du plasma sanguin et de l’urine normale chez un adulte sain (en g/L)",
+            "headers": [
+              "Constituant",
+              "Plasma sanguin (g/L)",
+              "Urine normale (g/L)",
+              "Rôle du rein mis en évidence"
+            ],
+            "rows": [
+              [
+                "**Eau**",
+                "$900$",
+                "$950$",
+                "Élimination de l’excès d’eau (équilibre hydrique)"
+              ],
+              [
+                "**Protéines & Lipides**",
+                "$70\\text{ à }80$",
+                "$0$",
+                "**Barrière sélective** (grosses molécules non filtrées)"
+              ],
+              [
+                "**Glucose**",
+                "$1{,}0$",
+                "$0$",
+                "**Réabsorption totale** au niveau du tube urinifère (sauf diabète)"
+              ],
+              [
+                "**Sels minéraux (chlorures, etc.)**",
+                "$7\\text{ à }9$",
+                "$10\\text{ à }15$",
+                "Régulation de l’équilibre minéral (excrétion de l’excès)"
+              ],
+              [
+                "**Urée & Acide urique**",
+                "$0{,}3$",
+                "$20\\text{ à }25$",
+                "**Épuration et concentration** des déchets azotés toxiques"
+              ],
+              [
+                "**Ammoniaque**",
+                "$0$",
+                "$0{,}5$",
+                "**Sécrétion** directement fabriquée par les cellules du rein"
+              ]
+            ]
+          }
         },
         {
           "lettre": "B",
@@ -165,6 +212,11 @@
           "type": "synthese",
           "titre": "BILAN DES 3 ÉTAPES DE FORMATION DE L’URINE",
           "contenu": "Urine définitive = Urine primitive (filtration glomérulaire) − Substances récupérées (réabsorption tubulaire) + Déchets ajoutés (sécrétion tubulaire). La présence de glucose (glycosurie) signale souvent un diabète ; la présence de protéines (protéinurie) traduit une lésion des glomérules."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Lors d’un exercice d’analyse d’urine au BFEM, repère immédiatement deux anomalies pathologiques majeures : la présence de **glucose** dans l’urine (**glycosurie**) évoque un **diabète sucré** (glycémie dépassant le seuil rénal de $1{,}8\\,\\text{g/L}$), et la présence de **protéines / albumine** (**albuminurie**) traduit une **lésion des glomérules rénaux**. Retiens aussi les **3 étapes** dans l’ordre : (1) **filtration glomérulaire**, (2) **réabsorption tubulaire**, (3) **sécrétion tubulaire**."
         }
       ]
     },
