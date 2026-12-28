@@ -687,11 +687,11 @@ export function renderLessonView(store, lessonId) {
                 <span class="badge badge-coral">${escapeHtml(cat?.name || lesson.categoryId)}</span>
               </div>
               <p class="muted" style="font-weight:700;font-size:0.9rem;">
-                Chapitre ${chapterNum} / ${totalSubjectChapters} · Programme officiel ${escapeHtml(cls?.name || lesson.classId)} · ${escapeHtml(lesson.duration || '25 min')}
+                Chapitre ${chapterNum} / ${totalSubjectChapters} · Programme officiel ${escapeHtml(cls?.name || lesson.classId)} · <span style="white-space:nowrap;">${escapeHtml(lesson.duration || '25 min')}</span>
               </p>
               <h1>${escapeHtml(lesson.title)}</h1>
               <p style="font-size:1.05em;color:var(--indigo-700);">${formatMathInline(lesson.description)}</p>
-              <div class="cluster" style="margin-top:0.4rem;" role="navigation" aria-label="Ressources liées à cette leçon">
+              <div class="cluster lesson-quicklinks" style="margin-top:0.4rem;" role="navigation" aria-label="Ressources liées à cette leçon">
                 <a href="#bloc-objectifs" class="btn btn-soft btn-sm" data-toc-target="bloc-objectifs">Cours</a>
                 ${lesson.exercises?.length ? `<a href="#bloc-exercices" class="btn btn-outline btn-sm" data-toc-target="bloc-exercices">Exercices (${lesson.exercises.length})</a>` : ''}
                 ${lesson.quiz?.length ? `<a href="#bloc-quiz" class="btn btn-outline btn-sm" data-toc-target="bloc-quiz">Quiz (${lesson.quiz.length})</a>` : ''}

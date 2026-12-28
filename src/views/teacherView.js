@@ -227,8 +227,8 @@ export function renderTeacherView(store, params = {}) {
                         .map((l) => {
                           const checked = draftTeacherState.lessonIds.includes(l.id);
                           return `
-                            <label class="card" style="padding:0.65rem 0.85rem;cursor:pointer;display:flex;align-items:center;gap:0.6rem;border-color:${checked ? 'var(--violet-600)' : 'var(--border)'};">
-                              <input type="checkbox" name="prof-lesson" value="${escapeHtml(l.id)}" ${checked ? 'checked' : ''} />
+                            <label class="card" style="padding:0.65rem 0.85rem;cursor:pointer;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:0.75rem;min-height:52px;border-color:${checked ? 'var(--violet-600)' : 'var(--border)'};">
+                              <input type="checkbox" name="prof-lesson" value="${escapeHtml(l.id)}" ${checked ? 'checked' : ''} style="flex:0 0 auto;width:22px;height:22px;margin:0;" />
                               <span style="font-size:0.9rem;font-weight:600;">${escapeHtml(l.title)}</span>
                             </label>
                           `;
