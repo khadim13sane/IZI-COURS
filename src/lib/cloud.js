@@ -4,7 +4,7 @@
  * Ne lève jamais d'exception : hors ligne ou serveur injoignable, l'app reste en mode invité.
  */
 
-import { API_BASE, apiFetch, hasSessionHint, refreshSession } from './apiClient.js';
+import { API_BASE, apiFetch, hasSessionHint, onSessionExpired, refreshSession } from './apiClient.js';
 
 let initPromise = null;
 let reachable = false;
@@ -76,8 +76,22 @@ function applySession(data) {
   }
 }
 
+/**
+ * Session terminée côté serveur (refresh refusé) : l'élève repasse invité et
+ * l'interface se redessine. Ses progrès locaux restent sur l'appareil.
+ */
+function expireSession() {
+  if (!currentUser) return;
+  currentUser = null;
+  cachedActivePass = null;
+  notify('SIGNED_OUT');
+}
+
+onSessionExpired(expireSession);
+
 /** Relit la session côté serveur. Renvoie l'utilisateur ou null. */
 async function loadSession() {
+  const wasSignedIn = Boolean(currentUser);
   let res = await apiFetch('/api/daraji/session');
   // La route de session répond « invité » (200) quand le jeton d'accès a expiré :
   // si un cookie de session existe encore, on tente un refresh puis on relit.
@@ -85,14 +99,16 @@ async function loadSession() {
     res = await apiFetch('/api/daraji/session');
   }
   if (!res.ok) {
-    if (res.status !== 0) {
+    // Hors ligne (0) ou panne passagère du serveur (5xx) : on garde l'état connu.
+    if (res.status !== 0 && res.status < 500) {
       reachable = true;
       applySession(null);
     }
-    return currentUser;
+  } else {
+    reachable = true;
+    applySession(res.data);
   }
-  reachable = true;
-  applySession(res.data);
+  if (wasSignedIn && !currentUser) notify('SIGNED_OUT');
   return currentUser;
 }
 

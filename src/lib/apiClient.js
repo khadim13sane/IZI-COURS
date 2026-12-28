@@ -51,6 +51,7 @@ async function rawFetch(path, method, body) {
 }
 
 let refreshInFlight = null;
+const sessionExpiredListeners = new Set();
 
 /**
  * Indice de session : le cookie CSRF (lisible en JS) vit aussi longtemps que le refresh
@@ -60,17 +61,43 @@ export function hasSessionHint() {
   return Boolean(readCookie(CSRF_COOKIE));
 }
 
-/** Un seul POST /api/auth/refresh à la fois ; renvoie true si la session est renouvelée. */
-export function refreshSession() {
+/**
+ * Un seul POST /api/auth/refresh à la fois.
+ * `rejected` : le serveur a refusé le renouvellement (session vraiment terminée),
+ * à distinguer d'un réseau coupé ou d'une panne passagère, qui ne déconnectent personne.
+ * @returns {Promise<{ ok: boolean, rejected: boolean }>}
+ */
+function refreshOutcome() {
   if (!refreshInFlight) {
     refreshInFlight = rawFetch('/api/auth/refresh', 'POST', {})
-      .then((r) => r.ok)
-      .catch(() => false)
+      .then((r) => ({ ok: r.ok, rejected: r.status >= 400 && r.status < 500 }))
+      .catch(() => ({ ok: false, rejected: false }))
       .finally(() => {
         refreshInFlight = null;
       });
   }
   return refreshInFlight;
+}
+
+/** Renvoie true si la session est renouvelée. */
+export function refreshSession() {
+  return refreshOutcome().then((o) => o.ok);
+}
+
+/** Prévient quand le serveur a mis fin à la session (refresh refusé). */
+export function onSessionExpired(cb) {
+  if (typeof cb === 'function') sessionExpiredListeners.add(cb);
+  return () => sessionExpiredListeners.delete(cb);
+}
+
+function announceSessionExpired() {
+  sessionExpiredListeners.forEach((cb) => {
+    try {
+      cb();
+    } catch {
+      // ignore listener error
+    }
+  });
 }
 
 const NO_REFRESH_PATHS = new Set(['/api/auth/refresh', '/api/auth/login', '/api/auth/logout']);
@@ -88,8 +115,11 @@ export async function apiFetch(path, { method = 'GET', body } = {}) {
   try {
     const first = await rawFetch(path, method, body);
     if (first.status !== 401 || NO_REFRESH_PATHS.has(path)) return first;
-    const refreshed = await refreshSession();
-    if (!refreshed) return first;
+    const refreshed = await refreshOutcome();
+    if (!refreshed.ok) {
+      if (refreshed.rejected) announceSessionExpired();
+      return first;
+    }
     return await rawFetch(path, method, body);
   } catch {
     return { ok: false, status: 0, data: null };
