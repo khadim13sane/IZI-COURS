@@ -94,7 +94,9 @@
           "titre": "Composition comparée du sang, de la lymphe interstitielle et de la lymphe canalaire",
           "contenu": [
             "Le **sang** ($\\approx 5\\text{ L}$ chez l'adulte) est composé de **plasma** (55 %, eau à 90 %, ions $Na^+, K^+, Cl^-$, glucose $\\approx 1\\text{ g/L}$, protéines plasmatiques $\\approx 70\\text{ g/L}$, urée) et de cellules (hématies, leucocytes, plaquettes). La **lymphe interstitielle** ($\\approx 10$ à $12\\text{ L}$) naît par filtration du plasma à travers la paroi des capillaires : elle a la même composition en eau, ions et glucose, mais est **très pauvre en grosses protéines** et **dépourvue d'hématies**.",
-            "La **lymphe canalaire** draine l'excès de lymphe interstitielle vers les ganglions lymphatiques (où elle s'enrichit en **lymphocytes**) puis retourne dans la circulation sanguine veineuse (veine sous-clavière)."
+            "La **lymphe canalaire** draine l'excès de lymphe interstitielle vers les ganglions lymphatiques (où elle s'enrichit en **lymphocytes**) puis retourne dans la circulation sanguine veineuse (veine sous-clavière).",
+            "Concept fondé par **Claude Bernard**, le **milieu intérieur** représente l’ensemble des liquides extracellulaires dans lesquels baignent directement ou indirectement toutes les cellules de l’organisme : le **sang** (plasma + éléments figurés : hématies, leucocytes, plaquettes, circulant en circuit fermé dans les vaisseaux sanguins), la **lymphe interstitielle** (liquide filtré à travers la paroi des capillaires sanguins qui baigne véritablement les cellules) et la **lymphe canalaire** (drainée par les vaisseaux lymphatiques jusqu’au canal thoracique qui la réinjecte dans la circulation veineuse sous-clavière).",
+            "La comparaison biochimique montre que le **plasma sanguin** et la **lymphe interstitielle** ont presque la même composition en eau ($90\\,\\%$), ions ($Na^+, K^+, Cl^-, HCO_3^-$), glucose ($\\approx 1\\,\\text{g/L}$) et urée, mais diffèrent sur deux points clés : la lymphe interstitielle est **dépourvue d’hématies et de plaquettes** et **très pauvre en grosses protéines plasmatiques** (albumine, fibrinogène) qui ne traversent pas la paroi capillaire intacte. Elle contient en revanche des **leucocytes** capables de diapédèse."
           ],
           "schema_ids": [
             "schema-compartiments-milieu-interieur"
@@ -105,7 +107,40 @@
               "titre": "MILIEU INTÉRIEUR (CLAUDE BERNARD)",
               "contenu": "Le **milieu intérieur** est l'ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalaire) dans lesquels baignent les cellules et qui assurent l'interface permanente avec le milieu extérieur."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison structurale et biochimique des trois compartiments du milieu intérieur",
+            "headers": [
+              "Compartiment",
+              "Localisation",
+              "Cellules présentes",
+              "Protéines plasmatiques",
+              "Rôle physiologique majeur"
+            ],
+            "rows": [
+              [
+                "**Sang** (plasma + cellules)",
+                "Vaisseaux sanguins (artères, capillaires, veines)",
+                "Hématies, leucocytes, plaquettes",
+                "Riches ($70\\text{ à }80\\,\\text{g/L}$)",
+                "Transport rapide longue distance ($O_2$, nutriments, hormones, déchets)"
+              ],
+              [
+                "**Lymphe interstitielle**",
+                "Espaces intercellulaires des tissus",
+                "Quelques leucocytes (pas d’hématies)",
+                "Très pauvre ($< 10\\,\\text{g/L}$)",
+                "Bain direct des cellules : lieu réel des échanges cellulaires"
+              ],
+              [
+                "**Lymphe canalaire**",
+                "Vaisseaux et ganglions lymphatiques",
+                "Riche en **lymphocytes** (pas d’hématies)",
+                "Intermédiaire ($20\\text{ à }40\\,\\text{g/L}$)",
+                "Drainage de l’excès de liquide (anti-œdème), absorption des lipides, immunité"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -117,7 +152,9 @@
           "titre": "Transport, interface, défense et équilibre hydrique",
           "contenu": [
             "Le milieu intérieur assure quatre grandes fonctions vitales : (1) **transport** du dioxygène (par l'hémoglobine des hématies), des nutriments (glucose, acides aminés, lipides) et des hormones ; (2) **épuration** des déchets métaboliques ($\\text{CO}_2$ vers les poumons, urée et acide urique vers les reins) ; (3) **défense immunitaire** (leucocytes, anticorps) ; (4) **thermorégulation** et maintien du pH ($7{,}38$–$7{,}42$).",
-            "Au niveau des capillaires, la pression hydrostatique du sang pousse l'eau et les petits solutés vers le liquide interstitiel (filtration), tandis que la pression oncotique des protéines plasmatiques rappelle l'eau vers le sang (réabsorption) ; le surplus est repris par les capillaires lymphatiques."
+            "Au niveau des capillaires, la pression hydrostatique du sang pousse l'eau et les petits solutés vers le liquide interstitiel (filtration), tandis que la pression oncotique des protéines plasmatiques rappelle l'eau vers le sang (réabsorption) ; le surplus est repris par les capillaires lymphatiques.",
+            "Au niveau des capillaires tissulaires, le renouvellement permanent de la lymphe interstitielle est régi par l’**équilibre de Starling** entre deux pressions opposées : du côté **artériolaire**, la **pression hydrostatique** du sang ($\\approx 35\\,\\text{mmHg}$) l’emporte sur la **pression oncotique** des protéines plasmatiques ($\\approx 25\\,\\text{mmHg}$), provoquant une **filtration** d’eau et de nutriments vers les tissus ; du côté **veinulaire**, la pression hydrostatique chute ($\\approx 15\\,\\text{mmHg}$) sous la pression oncotique, permettant la **réabsorption** d’environ $90\\,\\%$ du liquide, les $10\\,\\%$ restants étant repris par les capillaires lymphatiques (un défaut de drainage provoque un **œdème**).",
+            "Le milieu intérieur assure ainsi quatre fonctions vitales : (1) **interface d’échanges** nutritifs et respiratoires entre les cellules et les organes d’entrée/sortie (poumons, intestin, reins) ; (2) **communication hormonale** en véhiculant les messagers chimiques des glandes endocrines vers leurs organes cibles ; (3) **défense immunitaire** (anticorps, complément, leucocytes) ; (4) **maintien du pH** autour de **$7{,}40$** grâce aux **systèmes tampons** (notamment le couple acide carbonique / hydrogénocarbonate $H_2CO_3 / HCO_3^-$) et à l’élimination pulmonaire de $CO_2$ et rénale des ions $H^+$."
           ],
           "encadres_svt": [
             {
@@ -126,6 +163,13 @@
               "contenu": "Une chute importante des protéines plasmatiques (malnutrition sévère de type **kwashiorkor**, syndrome néphrotique) ou une obstruction des vaisseaux lymphatiques empêche le retour de l'eau dans les capillaires et provoque une accumulation de lymphe interstitielle : ce sont les **œdèmes**."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Ne dis jamais que les cellules baignent directement dans le sang : elles baignent dans la **lymphe interstitielle**, qui sert d’intermédiaire obligatoire entre le sang capillaire et le milieu intracellulaire. En cas de **malnutrition protéique sévère** (kwashiorkor) ou d’atteinte rénale perdant l’albumine, la **pression oncotique** du sang diminue, ce qui empêche la réabsorption veineuse de l’eau et explique l’apparition d’**œdèmes** (accumulation de lymphe interstitielle)."
         }
       ]
     }

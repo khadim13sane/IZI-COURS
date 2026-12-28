@@ -32,12 +32,30 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Boucle baroréflexe de régulation de la pression artérielle\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"275\" fill=\"#ffffff\"/>\n  <!-- 1. Hausse de PA -> Barorécepteurs -->\n  <rect x=\"24\" y=\"26\" width=\"210\" height=\"58\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"129\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b83b2a\">1. HAUSSE DE PA</text>\n  <text x=\"129\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Barorécepteurs (sinus + crosse)</text>\n\n  <!-- Flèche nerfs de Hering et Cyon (2) -->\n  <line x1=\"234\" y1=\"55\" x2=\"446\" y2=\"55\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/>\n  <polygon points=\"444,50 454,55 444,60\" fill=\"#1d4ed8\"/>\n  <text x=\"344\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\" class=\"svt-label-text\">2. Nerfs de Hering &amp; Cyon (↑ PA/s)</text>\n\n  <!-- 3. Centre bulbaire cardiomodérateur -->\n  <rect x=\"456\" y=\"22\" width=\"258\" height=\"66\" rx=\"8\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <text x=\"585\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">3. BULBE RACHIDIEN</text>\n  <text x=\"585\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#334155\" class=\"svt-label-text\">Activation centre cardiomodérateur (+)</text>\n  <text x=\"585\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#334155\" class=\"svt-label-text\">Inhibition centre vasomoteur (−)</text>\n\n  <!-- Deux voies efférentes -->\n  <!-- Voie parasympathique Nerf X (4) -->\n  <path d=\"M 520 88 L 520 156 L 430 156\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.4\"/>\n  <polygon points=\"432,151 422,156 432,161\" fill=\"#0f766e\"/>\n  <text x=\"592\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">4. Nerf vague X (↑ ACh)</text>\n\n  <!-- Voie sympathique freinée (5) -->\n  <path d=\"M 650 88 L 650 226 L 430 226\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\"/>\n  <polygon points=\"432,221 422,226 432,231\" fill=\"#b07c22\"/>\n  <text x=\"565\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#9a6b19\" class=\"svt-label-text\">5. Sympathique freiné (↓ Noradrénaline)</text>\n\n  <!-- Effecteurs : Cœur + Artérioles -->\n  <rect x=\"214\" y=\"132\" width=\"206\" height=\"48\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"317\" y=\"153\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#0f766e\">CŒUR (nœud sinusal)</text>\n  <text x=\"317\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">↓ Fréquence cardiaque → ↓ Qc</text>\n\n  <rect x=\"214\" y=\"202\" width=\"206\" height=\"48\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n  <text x=\"317\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#9a6b19\">ARTÉRIOLES</text>\n  <text x=\"317\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Vasodilatation → ↓ Résistance R</text>\n\n  <!-- 6. Retour à la normale -->\n  <path d=\"M 214 156 L 129 156 L 129 194 M 214 226 L 182 226\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <rect x=\"24\" y=\"196\" width=\"158\" height=\"54\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <text x=\"103\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f766e\">6. CORRECTION</text>\n  <text x=\"103\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">↓ PA (retour normal)</text>\n</svg>",
       "legende": [
-        { "num": 1, "label": "barorécepteurs (sinus carotidiens et crosse aortique) étirés par la hausse de PA" },
-        { "num": 2, "label": "nerfs sensitifs de Hering et de Cyon (hausse de fréquence des PA afférents)" },
-        { "num": 3, "label": "centres bulbaires (activation cardiomodérateur, inhibition vasomoteur/cardioaccélérateur)" },
-        { "num": 4, "label": "nerf vague X parasympathique (acétylcholine → bradycardie)" },
-        { "num": 5, "label": "freinage des fibres sympathiques (vasodilatation artériolaire)" },
-        { "num": 6, "label": "baisse du débit cardiaque et des résistances → retour de la PA à la normale" }
+        {
+          "num": 1,
+          "label": "barorécepteurs (sinus carotidiens et crosse aortique) étirés par la hausse de PA"
+        },
+        {
+          "num": 2,
+          "label": "nerfs sensitifs de Hering et de Cyon (hausse de fréquence des PA afférents)"
+        },
+        {
+          "num": 3,
+          "label": "centres bulbaires (activation cardiomodérateur, inhibition vasomoteur/cardioaccélérateur)"
+        },
+        {
+          "num": 4,
+          "label": "nerf vague X parasympathique (acétylcholine → bradycardie)"
+        },
+        {
+          "num": 5,
+          "label": "freinage des fibres sympathiques (vasodilatation artériolaire)"
+        },
+        {
+          "num": 6,
+          "label": "baisse du débit cardiaque et des résistances → retour de la PA à la normale"
+        }
       ]
     },
     {
@@ -46,29 +64,56 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 195\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Régulation hormonale SRAA et ADH en cas de baisse de PA\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"195\" fill=\"#ffffff\"/>\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\">\n    <rect x=\"18\" y=\"64\" width=\"130\" height=\"64\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n    <text x=\"83\" y=\"90\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#b83b2a\">BAISSE DE PA</text>\n    <text x=\"83\" y=\"108\" text-anchor=\"middle\" fill=\"#334155\">(ou hémorragie)</text>\n\n    <!-- Voie haute : SRAA -->\n    <path d=\"M 148 80 L 194 48\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n    <rect x=\"196\" y=\"18\" width=\"136\" height=\"52\" rx=\"7\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"1.6\"/>\n    <text x=\"264\" y=\"40\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#1e3a6e\">1. Rein → Rénine</text>\n    <text x=\"264\" y=\"57\" text-anchor=\"middle\" fill=\"#334155\" class=\"svt-label-text\">→ Angiotensine II</text>\n\n    <line x1=\"332\" y1=\"44\" x2=\"378\" y2=\"44\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n    <rect x=\"380\" y=\"18\" width=\"172\" height=\"52\" rx=\"7\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.6\"/>\n    <text x=\"466\" y=\"38\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#9a6b19\">2. Vasoconstriction</text>\n    <text x=\"466\" y=\"56\" text-anchor=\"middle\" fill=\"#334155\" class=\"svt-label-text\">+ Aldostérone (↑ réabs. Na+)</text>\n\n    <!-- Voie basse : ADH -->\n    <path d=\"M 148 112 L 194 146\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n    <rect x=\"196\" y=\"122\" width=\"136\" height=\"52\" rx=\"7\" fill=\"#edf2f8\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n    <text x=\"264\" y=\"144\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#0f766e\">3. Post-hypophyse</text>\n    <text x=\"264\" y=\"161\" text-anchor=\"middle\" fill=\"#334155\" class=\"svt-label-text\">Sécrétion d’ADH</text>\n\n    <line x1=\"332\" y1=\"148\" x2=\"378\" y2=\"148\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n    <rect x=\"380\" y=\"122\" width=\"172\" height=\"52\" rx=\"7\" fill=\"#f9f4e7\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n    <text x=\"466\" y=\"142\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#0f766e\">4. Reins (néphrons)</text>\n    <text x=\"466\" y=\"160\" text-anchor=\"middle\" fill=\"#334155\" class=\"svt-label-text\">↑ Réabsorption d’eau → ↑ Volémie</text>\n\n    <!-- Convergence -->\n    <path d=\"M 552 44 L 594 84 M 552 148 L 594 108\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n    <rect x=\"596\" y=\"64\" width=\"126\" height=\"64\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n    <text x=\"659\" y=\"90\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#0f766e\">HAUSSE DE PA</text>\n    <text x=\"659\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e293b\">(retour normal)</text>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "label": "rénine sécrétée par le rein convertissant l'angiotensinogène en angiotensine II" },
-        { "num": 2, "label": "vasoconstriction puissante (↑ R) et sécrétion d'aldostérone (réabsorption de Na+ et d'eau)" },
-        { "num": 3, "label": "libération d'ADH (vasopressine) par la post-hypophyse" },
-        { "num": 4, "label": "réabsorption rénale d'eau augmentant la volémie et restaurant la PA" }
+        {
+          "num": 1,
+          "label": "rénine sécrétée par le rein convertissant l'angiotensinogène en angiotensine II"
+        },
+        {
+          "num": 2,
+          "label": "vasoconstriction puissante (↑ R) et sécrétion d'aldostérone (réabsorption de Na+ et d'eau)"
+        },
+        {
+          "num": 3,
+          "label": "libération d'ADH (vasopressine) par la post-hypophyse"
+        },
+        {
+          "num": 4,
+          "label": "réabsorption rénale d'eau augmentant la volémie et restaurant la PA"
+        }
       ]
     }
   ],
   "diagnostic_quiz": [
     {
       "question": "Quelle formule relie la pression artérielle (PA) au débit cardiaque (Qc) et aux résistances vasculaires (R) ?",
-      "options": ["PA = Qc + R", "PA = Qc × R", "PA = Qc / R", "PA = R / Qc"],
+      "options": [
+        "PA = Qc + R",
+        "PA = Qc × R",
+        "PA = Qc / R",
+        "PA = R / Qc"
+      ],
       "correctIndex": 1,
       "explanation": "$PA = Q_c \\times R$, avec $Q_c = FC \\times VES$."
     },
     {
       "question": "Quel est l'effet du nerf parasympathique (nerf vague X, à acétylcholine) sur le rythme cardiaque ?",
-      "options": ["Cardioaccélérateur (tachycardie)", "Cardiomodérateur (bradycardie, ralentissement)", "Vasoconstricteur puissant", "Aucun effet"],
+      "options": [
+        "Cardioaccélérateur (tachycardie)",
+        "Cardiomodérateur (bradycardie, ralentissement)",
+        "Vasoconstricteur puissant",
+        "Aucun effet"
+      ],
       "correctIndex": 1,
       "explanation": "Le nerf vague X libère de l'acétylcholine qui ralentit le nœud sinusal (effet cardiomodérateur)."
     },
     {
       "question": "Quel est l'effet du système rénine-angiotensine-aldostérone (SRAA) sur la pression artérielle ?",
-      "options": ["Hypotenseur", "Hypertenseur (vasoconstriction + hausse de la volémie)", "Indifférent", "Arrêt du cœur"],
+      "options": [
+        "Hypotenseur",
+        "Hypertenseur (vasoconstriction + hausse de la volémie)",
+        "Indifférent",
+        "Arrêt du cœur"
+      ],
       "correctIndex": 1,
       "explanation": "L'angiotensine II est vasoconstrictrice et stimule l'aldostérone (rétention de Na+ et d'eau), ce qui élève la PA."
     }
@@ -81,7 +126,8 @@
           "numero": "A",
           "titre": "Relation PA = Qc × R et mesure tensionnelle",
           "contenu": [
-            "La **pression artérielle (PA)** obéit à la loi hémodynamique $PA = Q_c \\times R = (FC \\times VES) \\times R$, où $FC$ est la fréquence cardiaque, $VES$ le volume d'éjection systolique et $R$ les résistances périphériques (liées au diamètre des artérioles : **vasoconstriction** $\\implies R \\uparrow \\implies PA \\uparrow$ ; **vasodilatation** $\\implies R \\downarrow \\implies PA \\downarrow$). Elle dépend également de la **volémie** (volume sanguin total)."
+            "La **pression artérielle (PA)** obéit à la loi hémodynamique $PA = Q_c \\times R = (FC \\times VES) \\times R$, où $FC$ est la fréquence cardiaque, $VES$ le volume d'éjection systolique et $R$ les résistances périphériques (liées au diamètre des artérioles : **vasoconstriction** $\\implies R \\uparrow \\implies PA \\uparrow$ ; **vasodilatation** $\\implies R \\downarrow \\implies PA \\downarrow$). Elle dépend également de la **volémie** (volume sanguin total).",
+            "La **pression artérielle (PA)** obéit à la relation fondamentale $PA = Q_c \\times R$, où $Q_c = FC \\times VES$ est le **débit cardiaque** (fréquence cardiaque $\\times$ volume d’éjection systolique) et $R$ la **résistance périphérique** des artérioles (dépendant de leur diamètre : vasoconstriction augmente $R$, vasodilatation diminue $R$). Mesurée au brassard huméral, une tension normale au repos avoisine **$120/80\\,\\text{mmHg}$** ($12/8\\,\\text{cmHg}$ : pression systolique / pression diastolique) ; on parle d’**hypertension artérielle (HTA)** au-delà de $140/90\\,\\text{mmHg}$ de manière permanente."
           ]
         }
       ]
@@ -94,16 +140,45 @@
           "titre": "Barorécepteurs, centres bulbaires et nerfs cardiaques antagonistes",
           "contenu": [
             "Des **barorécepteurs** logés dans les **sinus carotidiens** et la **crosse aortique** mesurent en permanence l'étirement de la paroi artérielle et envoient des messages afférents au **bulbe rachidien** via les **nerfs sensitifs de Hering et de Cyon**.",
-            "En cas de **hausse de PA**, la fréquence des PA sur les nerfs de Hering et de Cyon augmente → le bulbe active le **centre cardiomodérateur** (qui stimule le **nerf vague X parasympathique** libérant de l'**acétylcholine** → ralentissement cardiaque) et inhibe le centre cardioaccélérateur/vasomoteur (freinage du **nerf sympathique** à **noradrénaline** → vasodilatation). La PA revient aussitôt à la normale. En cas de **baisse de PA**, le mécanisme s'inverse (tachycardie + vasoconstriction)."
+            "En cas de **hausse de PA**, la fréquence des PA sur les nerfs de Hering et de Cyon augmente → le bulbe active le **centre cardiomodérateur** (qui stimule le **nerf vague X parasympathique** libérant de l'**acétylcholine** → ralentissement cardiaque) et inhibe le centre cardioaccélérateur/vasomoteur (freinage du **nerf sympathique** à **noradrénaline** → vasodilatation). La PA revient aussitôt à la normale. En cas de **baisse de PA**, le mécanisme s'inverse (tachycardie + vasoconstriction).",
+            "La régulation nerveuse à court terme (**baroréflexe**) est une boucle de rétrocontrôle négatif. En cas d’**hypertension** (hausse de PA), les **barorécepteurs** de la crosse aortique et des sinus carotidiens augmentent leur fréquence de PA sur les nerfs sensitifs de **Cyon** et de **Héring**. Ils stimulent le **centre cardiomodérateur bulbaire** (parasympathique, nerf **pneumogastrique X**, libérant de l’**acétylcholine** qui ralentit le cœur : effet bradycardisant) et inhibent simultanément le **centre vasomoteur / cardioaccélérateur** (orthosympathique, libérant de la **noradrénaline**), provoquant une **vasodilatation** et un retour rapide de la PA à la normale. En cas d’**hypotension** (ex. hémorragie), la réponse s’inverse : tachycardie + vasoconstriction."
           ],
-          "schema_ids": ["schema-boucle-baroreflexe"],
+          "schema_ids": [
+            "schema-boucle-baroreflexe"
+          ],
           "encadres_svt": [
             {
               "type": "definition",
               "titre": "EXPÉRIENCES DE SECTION DES NERFS CARDIAQUES AU BAC",
               "contenu": "Section des **nerfs X** (parasympathiques) → **tachycardie** (prouve leur tonus cardiomodérateur permanent). Section des **nerfs de Hering/Cyon** → **hypertension et tachycardie** (le bulbe ne reçoit plus l'information de pression et freine le nerf X)."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Action comparée des deux voies nerveuses antagonistes sur le cœur et les artérioles",
+            "headers": [
+              "Voie efférente",
+              "Centre nerveux",
+              "Neurotransmetteur",
+              "Effet sur le cœur ($FC$)",
+              "Effet sur les artérioles ($R$)"
+            ],
+            "rows": [
+              [
+                "**Parasympathique** (nerf vague / X)",
+                "Centre **cardiomodérateur** bulbaire",
+                "**Acétylcholine**",
+                "**Bradycardie** (ralentit la $FC$, diminue $Q_c$)",
+                "Action directe faible (la baisse de tonus ortho induit une vasodilatation)"
+              ],
+              [
+                "**Orthosympathique** (nerfs cardiaques & vasomoteurs)",
+                "Centre **cardioaccélérateur** et vasomoteur (moelle thoracique)",
+                "**Noradrénaline**",
+                "**Tachycardie** et hausse de la force contractile ($Q_c$ augmente)",
+                "**Vasoconstriction** artériolaire ($R$ augmente, PA augmente)"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -114,9 +189,12 @@
           "numero": "A",
           "titre": "Système rénine-angiotensine-aldostérone (SRAA), ADH et adrénaline",
           "contenu": [
-            "Face à une hypotension durable ou une hémorragie, trois systèmes hormonaux hypertenseurs interviennent : (1) le **SRAA** : le rein sécrète la **rénine**, qui produit l'**angiotensine II** (vasoconstrictrice) et stimule l'**aldostérone** corticosurrénalienne (réabsorption rénale de $Na^+$ et d'eau → hausse de la volémie) ; (2) l'**ADH (vasopressine)** libérée par la post-hypophyse (réabsorption d'eau par les reins) ; (3) l'**adrénaline** médullosurrénalienne (stress, effort → tachycardie et vasoconstriction)."
+            "Face à une hypotension durable ou une hémorragie, trois systèmes hormonaux hypertenseurs interviennent : (1) le **SRAA** : le rein sécrète la **rénine**, qui produit l'**angiotensine II** (vasoconstrictrice) et stimule l'**aldostérone** corticosurrénalienne (réabsorption rénale de $Na^+$ et d'eau → hausse de la volémie) ; (2) l'**ADH (vasopressine)** libérée par la post-hypophyse (réabsorption d'eau par les reins) ; (3) l'**adrénaline** médullosurrénalienne (stress, effort → tachycardie et vasoconstriction).",
+            "À moyen et long terme, la régulation est **hormonale** et contrôle surtout la **volémie** (volume sanguin) et la vasomotricité. Une chute de pression rénale active le **système rénine-angiotensine-aldostérone (SRAA)** : le rein sécrète la **rénine**, qui transforme l’angiotensinogène hépatique en angiotensine I puis en **angiotensine II** (puissant vasoconstricteur). L’angiotensine II stimule la corticosurrénale qui libère l’**aldostérone** (réabsorption rénale de $Na^+$ et d’eau, augmentant la volémie). Parallèlement, la posthypophyse sécrète l’**ADH (vasopressine)** (réabsorption d’eau) et la médullosurrénale libère l’**adrénaline** lors du stress ou de l’effort."
           ],
-          "schema_ids": ["schema-sraa-hormonal"],
+          "schema_ids": [
+            "schema-sraa-hormonal"
+          ],
           "encadres_svt": [
             {
               "type": "attention",
@@ -124,6 +202,13 @@
               "contenu": "Une PA durablement $\\ge 140/90\\text{ mmHg}$ définit l'**hypertension artérielle**, facteur majeur d'AVC, d'infarctus et d'insuffisance rénale. La prévention repose sur la réduction de la consommation de sel (bouillons, plats trop salés), l'activité physique régulière, le contrôle du poids et le dépistage tensionnel."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Dans les expériences de **section/stimulation** au BAC (nerf de Héring, nerf de Cyon, nerf X, nerf sympathique), rappelle-toi toujours que les nerfs de **Héring et Cyon** sont exclusivement **sensitifs (afférents)** et **freinateurs permanents** : leur section supprime le frein bulbaire et provoque donc une **tachycardie et une hypertension** ! De même, la section du **nerf X (vague)** supprime le tonus cardiomodérateur et accélère immédiatement le cœur."
         }
       ]
     }
@@ -133,12 +218,30 @@
     "La partie suivante élargit cette notion de constance à l'ensemble du **milieu intérieur et de l'homéostasie** (Leçons 14 à 16)."
   ],
   "vocabulaire": [
-    { "mot": "Pression artérielle (PA)", "sens": "pression exercée par le sang sur la paroi des artères (PA = Qc × R ; normale ~120/80 mmHg)" },
-    { "mot": "Barorécepteurs", "sens": "mécanorécepteurs sensibles à la pression situés dans les sinus carotidiens et la crosse aortique" },
-    { "mot": "Nerfs de Hering et Cyon", "sens": "nerfs sensitifs afférents conduisant les messages des barorécepteurs vers le bulbe rachidien" },
-    { "mot": "Nerf vague (X)", "sens": "nerf efférent parasympathique cardiomodérateur agissant sur le cœur par l'acétylcholine" },
-    { "mot": "Angiotensine II / Aldostérone", "sens": "hormones hypertensives du SRAA (vasoconstriction + réabsorption rénale de Na+ et d'eau)" },
-    { "mot": "ADH (vasopressine)", "sens": "hormone antidiurétique post-hypophysaire augmentant la réabsorption d'eau et la volémie" }
+    {
+      "mot": "Pression artérielle (PA)",
+      "sens": "pression exercée par le sang sur la paroi des artères (PA = Qc × R ; normale ~120/80 mmHg)"
+    },
+    {
+      "mot": "Barorécepteurs",
+      "sens": "mécanorécepteurs sensibles à la pression situés dans les sinus carotidiens et la crosse aortique"
+    },
+    {
+      "mot": "Nerfs de Hering et Cyon",
+      "sens": "nerfs sensitifs afférents conduisant les messages des barorécepteurs vers le bulbe rachidien"
+    },
+    {
+      "mot": "Nerf vague (X)",
+      "sens": "nerf efférent parasympathique cardiomodérateur agissant sur le cœur par l'acétylcholine"
+    },
+    {
+      "mot": "Angiotensine II / Aldostérone",
+      "sens": "hormones hypertensives du SRAA (vasoconstriction + réabsorption rénale de Na+ et d'eau)"
+    },
+    {
+      "mot": "ADH (vasopressine)",
+      "sens": "hormone antidiurétique post-hypophysaire augmentant la réabsorption d'eau et la volémie"
+    }
   ],
   "exercices": [
     {
@@ -214,18 +317,138 @@
     }
   ],
   "quiz": [
-    { "question": "Quelle est la valeur normale approximative de la pression artérielle chez un jeune adulte au repos ?", "options": ["80 / 40 mmHg", "120 / 80 mmHg", "180 / 120 mmHg", "20 / 10 mmHg"], "correctIndex": 1, "explanation": "120 mmHg (systolique) / 80 mmHg (diastolique)." },
-    { "question": "Où sont situés les principaux barorécepteurs artériels ?", "options": ["Dans les veines des jambes", "Dans les sinus carotidiens et la crosse aortique", "Dans les alvéoles pulmonaires", "Dans le foie"], "correctIndex": 1, "explanation": "Les sinus carotidiens et la crosse aortique surveillent la pression du sang allant au cerveau et au corps." },
-    { "question": "Quel est le rôle des nerfs de Hering et de Cyon ?", "options": ["Moteurs sympathiques", "Sensitifs afférents (barorécepteurs → bulbe rachidien)", "Sécréteurs d'insuline", "Moteurs des muscles squelettiques"], "correctIndex": 1, "explanation": "Ils transmettent au bulbe l'état d'étirement des barorécepteurs." },
-    { "question": "Quel neurotransmetteur est libéré par le nerf vague (X) sur le cœur ?", "options": ["Noradrénaline", "Acétylcholine", "Dopamine", "Rénine"], "correctIndex": 1, "explanation": "L'acétylcholine parasympathique ralentit le nœud sinusal." },
-    { "question": "Quel est l'effet de la noradrénaline sympathique sur le cœur et les artérioles ?", "options": ["Bradycardie et vasodilatation", "Tachycardie et vasoconstriction (hausse de PA)", "Baisse de volémie", "Aucun effet"], "correctIndex": 1, "explanation": "Le système sympathique est cardioaccélérateur et vasoconstricteur." },
-    { "question": "Que provoque la section bilatérale des nerfs vagues (X) ?", "options": ["Un arrêt cardiaque", "Une tachycardie (accélération cardiaque)", "Une chute brutale de PA", "Une hypothermie"], "correctIndex": 1, "explanation": "La suppression du tonus freinateur permanent du nerf X accélère le cœur." },
-    { "question": "Quel organe sécrète la rénine en cas de baisse de la pression artérielle ?", "options": ["Le cœur", "Le rein", "L'hypophyse", "Le pancréas"], "correctIndex": 1, "explanation": "L'appareil juxtaglomérulaire du rein libère la rénine." },
-    { "question": "Quelle est l'action principale de l'angiotensine II ?", "options": ["Vasodilatation", "Vasoconstriction puissante et stimulation de la sécrétion d'aldostérone", "Destruction des globules rouges", "Ralentissement cardiaque"], "correctIndex": 1, "explanation": "L'angiotensine II élève directement R et stimule l'aldostérone." },
-    { "question": "Quelle glande sécrète l'aldostérone ?", "options": ["La thyroïde", "La corticosurrénale", "La post-hypophyse", "Le foie"], "correctIndex": 1, "explanation": "L'aldostérone favorise la réabsorption rénale de Na+ et d'eau." },
-    { "question": "Quel est l'effet de l'ADH (vasopressine) sur les reins ?", "options": ["Augmente la perte d'eau", "Augmente la réabsorption d'eau (réduit le volume urinaire et élève la volémie)", "Bloque la rénine", "Diminue la PA"], "correctIndex": 1, "explanation": "L'ADH est une hormone antidiurétique qui retient l'eau." },
-    { "question": "À partir de quel seuil parle-t-on généralement d'hypertension artérielle (HTA) chez l'adulte ?", "options": ["100 / 60 mmHg", "120 / 80 mmHg", "140 / 90 mmHg ou plus de façon durable", "50 / 30 mmHg"], "correctIndex": 2, "explanation": "Une PA persistante ≥ 140/90 mmHg définit l'HTA." },
-    { "question": "Pourquoi un excès de sel (NaCl) alimentaire favorise-t-il l'hypertension artérielle ?", "options": ["Il détruit le nerf X", "Il entraîne une rétention d'eau qui augmente la volémie et donc la PA", "Il dilate les artérioles", "Il ralentit le cœur"], "correctIndex": 1, "explanation": "L'excès de sodium retient l'eau par osmose, augmentant le volume sanguin et la pression artérielle." }
+    {
+      "question": "Quelle est la valeur normale approximative de la pression artérielle chez un jeune adulte au repos ?",
+      "options": [
+        "80 / 40 mmHg",
+        "120 / 80 mmHg",
+        "180 / 120 mmHg",
+        "20 / 10 mmHg"
+      ],
+      "correctIndex": 1,
+      "explanation": "120 mmHg (systolique) / 80 mmHg (diastolique)."
+    },
+    {
+      "question": "Où sont situés les principaux barorécepteurs artériels ?",
+      "options": [
+        "Dans les veines des jambes",
+        "Dans les sinus carotidiens et la crosse aortique",
+        "Dans les alvéoles pulmonaires",
+        "Dans le foie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sinus carotidiens et la crosse aortique surveillent la pression du sang allant au cerveau et au corps."
+    },
+    {
+      "question": "Quel est le rôle des nerfs de Hering et de Cyon ?",
+      "options": [
+        "Moteurs sympathiques",
+        "Sensitifs afférents (barorécepteurs → bulbe rachidien)",
+        "Sécréteurs d'insuline",
+        "Moteurs des muscles squelettiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ils transmettent au bulbe l'état d'étirement des barorécepteurs."
+    },
+    {
+      "question": "Quel neurotransmetteur est libéré par le nerf vague (X) sur le cœur ?",
+      "options": [
+        "Noradrénaline",
+        "Acétylcholine",
+        "Dopamine",
+        "Rénine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'acétylcholine parasympathique ralentit le nœud sinusal."
+    },
+    {
+      "question": "Quel est l'effet de la noradrénaline sympathique sur le cœur et les artérioles ?",
+      "options": [
+        "Bradycardie et vasodilatation",
+        "Tachycardie et vasoconstriction (hausse de PA)",
+        "Baisse de volémie",
+        "Aucun effet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le système sympathique est cardioaccélérateur et vasoconstricteur."
+    },
+    {
+      "question": "Que provoque la section bilatérale des nerfs vagues (X) ?",
+      "options": [
+        "Un arrêt cardiaque",
+        "Une tachycardie (accélération cardiaque)",
+        "Une chute brutale de PA",
+        "Une hypothermie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La suppression du tonus freinateur permanent du nerf X accélère le cœur."
+    },
+    {
+      "question": "Quel organe sécrète la rénine en cas de baisse de la pression artérielle ?",
+      "options": [
+        "Le cœur",
+        "Le rein",
+        "L'hypophyse",
+        "Le pancréas"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'appareil juxtaglomérulaire du rein libère la rénine."
+    },
+    {
+      "question": "Quelle est l'action principale de l'angiotensine II ?",
+      "options": [
+        "Vasodilatation",
+        "Vasoconstriction puissante et stimulation de la sécrétion d'aldostérone",
+        "Destruction des globules rouges",
+        "Ralentissement cardiaque"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'angiotensine II élève directement R et stimule l'aldostérone."
+    },
+    {
+      "question": "Quelle glande sécrète l'aldostérone ?",
+      "options": [
+        "La thyroïde",
+        "La corticosurrénale",
+        "La post-hypophyse",
+        "Le foie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aldostérone favorise la réabsorption rénale de Na+ et d'eau."
+    },
+    {
+      "question": "Quel est l'effet de l'ADH (vasopressine) sur les reins ?",
+      "options": [
+        "Augmente la perte d'eau",
+        "Augmente la réabsorption d'eau (réduit le volume urinaire et élève la volémie)",
+        "Bloque la rénine",
+        "Diminue la PA"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ADH est une hormone antidiurétique qui retient l'eau."
+    },
+    {
+      "question": "À partir de quel seuil parle-t-on généralement d'hypertension artérielle (HTA) chez l'adulte ?",
+      "options": [
+        "100 / 60 mmHg",
+        "120 / 80 mmHg",
+        "140 / 90 mmHg ou plus de façon durable",
+        "50 / 30 mmHg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une PA persistante ≥ 140/90 mmHg définit l'HTA."
+    },
+    {
+      "question": "Pourquoi un excès de sel (NaCl) alimentaire favorise-t-il l'hypertension artérielle ?",
+      "options": [
+        "Il détruit le nerf X",
+        "Il entraîne une rétention d'eau qui augmente la volémie et donc la PA",
+        "Il dilate les artérioles",
+        "Il ralentit le cœur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'excès de sodium retient l'eau par osmose, augmentant le volume sanguin et la pression artérielle."
+    }
   ],
   "fiche_memo": [
     "Loi hémodynamique : $PA = Q_c \\times R = (FC \\times VES) \\times R$ (normale ~120/80 mmHg).",
@@ -236,20 +459,64 @@
     "Prévention HTA : limiter le sel, activité physique, contrôle du poids et dépistage tensionnel régulier."
   ],
   "lexique": [
-    { "terme": "Débit cardiaque (Qc)", "definition": "Volume de sang éjecté par un ventricule en 1 minute ($Q_c = FC \\times VES$, ~5 L/min au repos)." },
-    { "terme": "Barorécepteurs", "definition": "Récepteurs sensibles à l'étirement de la paroi artérielle (sinus carotidiens et crosse aortique)." },
-    { "terme": "Nerf vague (X)", "definition": "Nerf parasympathique cardiomodérateur libérant de l'acétylcholine sur le tissu nodal." },
-    { "terme": "SRAA", "definition": "Système Rénine-Angiotensine-Aldostérone, voie hormonale majeure de relèvement durable de la PA." },
-    { "terme": "ADH (vasopressine)", "definition": "Hormone post-hypophysaire qui augmente la réabsorption rénale d'eau et la volémie." },
-    { "terme": "Hypertension artérielle (HTA)", "definition": "Élévation chronique de la PA (≥ 140/90 mmHg), facteur de risque majeur d'AVC et de maladies cardiaques." }
+    {
+      "terme": "Débit cardiaque (Qc)",
+      "definition": "Volume de sang éjecté par un ventricule en 1 minute ($Q_c = FC \\times VES$, ~5 L/min au repos)."
+    },
+    {
+      "terme": "Barorécepteurs",
+      "definition": "Récepteurs sensibles à l'étirement de la paroi artérielle (sinus carotidiens et crosse aortique)."
+    },
+    {
+      "terme": "Nerf vague (X)",
+      "definition": "Nerf parasympathique cardiomodérateur libérant de l'acétylcholine sur le tissu nodal."
+    },
+    {
+      "terme": "SRAA",
+      "definition": "Système Rénine-Angiotensine-Aldostérone, voie hormonale majeure de relèvement durable de la PA."
+    },
+    {
+      "terme": "ADH (vasopressine)",
+      "definition": "Hormone post-hypophysaire qui augmente la réabsorption rénale d'eau et la volémie."
+    },
+    {
+      "terme": "Hypertension artérielle (HTA)",
+      "definition": "Élévation chronique de la PA (≥ 140/90 mmHg), facteur de risque majeur d'AVC et de maladies cardiaques."
+    }
   ],
   "flashcards": [
-    { "tag": "Formule", "front": "Quelle relation relie pression artérielle (PA), débit cardiaque (Qc) et résistances (R) ?", "back": "PA = Qc × R = (FC × VES) × R. Une vasoconstriction augmente R (donc PA) ; une bradycardie baisse FC (donc PA)." },
-    { "tag": "Baroréflexe", "front": "Décrire la réponse nerveuse rapide face à une hausse de pression artérielle.", "back": "↑ étirement barorécepteurs → ↑ PA sur nerfs de Hering/Cyon → bulbe active le nerf X (ACh → bradycardie) et freine le sympathique (vasodilatation) → baisse de PA." },
-    { "tag": "Nerfs", "front": "Quel effet a la section des nerfs vagues (X) vs la section des nerfs de Hering/Cyon ?", "back": "Les deux provoquent une tachycardie (et hausse de PA), prouvant le tonus cardiomodérateur permanent du nerf X entretenu par Hering/Cyon." },
-    { "tag": "SRAA", "front": "Comment le système rénine-angiotensine-aldostérone corrige-t-il une baisse de PA ?", "back": "Rein sécrète rénine → Angiotensine II (vasoconstriction) → Aldostérone (réabsorption rénale de Na+ et d'eau → ↑ volémie) → hausse de PA." },
-    { "tag": "ADH", "front": "Où est libérée l'ADH et quel est son effet sur le rein ?", "back": "Libérée par la post-hypophyse en cas d'hypotension ou déshydratation : elle augmente la réabsorption d'eau par le rein (baisse du volume urinaire, hausse de la volémie)." },
-    { "tag": "Santé", "front": "Pourquoi l'excès de sel favorise-t-il l'hypertension artérielle ?", "back": "Le sodium en excès retient l'eau dans le sang, augmentant la volémie, le débit cardiaque et la pression artérielle." }
+    {
+      "tag": "Formule",
+      "front": "Quelle relation relie pression artérielle (PA), débit cardiaque (Qc) et résistances (R) ?",
+      "back": "PA = Qc × R = (FC × VES) × R. Une vasoconstriction augmente R (donc PA) ; une bradycardie baisse FC (donc PA)."
+    },
+    {
+      "tag": "Baroréflexe",
+      "front": "Décrire la réponse nerveuse rapide face à une hausse de pression artérielle.",
+      "back": "↑ étirement barorécepteurs → ↑ PA sur nerfs de Hering/Cyon → bulbe active le nerf X (ACh → bradycardie) et freine le sympathique (vasodilatation) → baisse de PA."
+    },
+    {
+      "tag": "Nerfs",
+      "front": "Quel effet a la section des nerfs vagues (X) vs la section des nerfs de Hering/Cyon ?",
+      "back": "Les deux provoquent une tachycardie (et hausse de PA), prouvant le tonus cardiomodérateur permanent du nerf X entretenu par Hering/Cyon."
+    },
+    {
+      "tag": "SRAA",
+      "front": "Comment le système rénine-angiotensine-aldostérone corrige-t-il une baisse de PA ?",
+      "back": "Rein sécrète rénine → Angiotensine II (vasoconstriction) → Aldostérone (réabsorption rénale de Na+ et d'eau → ↑ volémie) → hausse de PA."
+    },
+    {
+      "tag": "ADH",
+      "front": "Où est libérée l'ADH et quel est son effet sur le rein ?",
+      "back": "Libérée par la post-hypophyse en cas d'hypotension ou déshydratation : elle augmente la réabsorption d'eau par le rein (baisse du volume urinaire, hausse de la volémie)."
+    },
+    {
+      "tag": "Santé",
+      "front": "Pourquoi l'excès de sel favorise-t-il l'hypertension artérielle ?",
+      "back": "Le sodium en excès retient l'eau dans le sang, augmentant la volémie, le débit cardiaque et la pression artérielle."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }

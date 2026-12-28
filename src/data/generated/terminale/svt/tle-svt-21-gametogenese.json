@@ -118,7 +118,8 @@
           "titre": "Testicule (tubes séminifères, Sertoli, Leydig) et ovaire (folliculogenèse)",
           "contenu": [
             "Le **testicule** est une glande mixte contenant de longs **tubes séminifères** (où se déroule la spermatogenèse de la paroi vers la lumière, soutenue et nourrie par les **cellules de Sertoli**) et, entre les tubes, les **cellules interstitielles de Leydig** qui sécrètent la **testostérone**.",
-            "L'**ovaire** contient dans sa zone corticale des **follicules** à différents stades de croissance (**folliculogenèse** : primordial → primaire → secondaire → cavitaire/tertiaire → **follicule mûr de De Graaf** qui libère l'ovocyte II lors de l'ovulation puis se transforme en **corps jaune** sécréteur de progestérone)."
+            "L'**ovaire** contient dans sa zone corticale des **follicules** à différents stades de croissance (**folliculogenèse** : primordial → primaire → secondaire → cavitaire/tertiaire → **follicule mûr de De Graaf** qui libère l'ovocyte II lors de l'ovulation puis se transforme en **corps jaune** sécréteur de progestérone).",
+            "Les gonades assurent une double fonction : **exocrine** (production des gamètes haploïdes à $n = 23$ chromosomes) et **endocrine** (sécrétion des hormones sexuelles). Chez l’homme, les **testicules** renferment des **tubes séminifères** où se déroule la **spermatogenèse** (de la périphérie vers la lumière) en contact étroit avec les **cellules de Sertoli** (nutrition, soutien et barrière hémato-testiculaire) ; entre les tubes, le tissu interstitiel abrite les **cellules de Leydig** qui sécrètent la **testostérone**. Chez la femme, les **ovaires** contiennent dès la naissance un stock limité de **follicules primordiaux** qui évoluent cycliquement de la puberté à la ménopause (**folliculogenèse** : follicule primaire, secondaire, cavitaire puis follicule mûr de **De Graaf** qui expulse l’ovocyte II lors de l’**ovulation** avant de se transformer en **corps jaune**)."
           ]
         }
       ]
@@ -131,7 +132,9 @@
           "titre": "Les 4 phases de la gamétogenèse et adaptation des gamètes",
           "contenu": [
             "La **spermatogenèse** débute à la puberté et est **continue** toute la vie (durée $\\approx 74\\text{ jours}$) : multiplication des spermatogonies ($2n$) → accroissement en spermatocytes I ($2n$) → maturation (méiose donnant 2 spermatocytes II puis 4 spermatides à $n$) → différenciation (**spermiogenèse** en 4 **spermatozoïdes** mobiles : acrosome, noyau condensé, mitochondries, flagelle).",
-            "L'**ovogenèse** est **discontinue** : elle débute avant la naissance (stock limité d'ovocytes I bloqués en **prophase I**), reprend à la puberté à chaque cycle (achèvement de la 1re division avant l'ovulation → 1 **ovocyte II** bloqué en **métaphase II** + 1er globule polaire), s'arrête à la ménopause et ne s'achève que lors de la **fécondation**."
+            "L'**ovogenèse** est **discontinue** : elle débute avant la naissance (stock limité d'ovocytes I bloqués en **prophase I**), reprend à la puberté à chaque cycle (achèvement de la 1re division avant l'ovulation → 1 **ovocyte II** bloqué en **métaphase II** + 1er globule polaire), s'arrête à la ménopause et ne s'achève que lors de la **fécondation**.",
+            "La **gamétogenèse** comporte quatre phases successives : (1) **multiplication** (mitoses des gonies diploïdes à $2n$) ; (2) **accroissement** (formation des cytes I à $2n$, très prononcé dans l’ovogenèse pour accumuler des réserves nutritives) ; (3) **maturation** par **méiose** (division réductionnelle donnant des cytes II à $n$ chromosomes bichromatidiens, puis division équationnelle donnant des cellules à $n$ chromosomes monochromatidiens) ; (4) **différenciation (spermiogenèse)**, spécifique à l’homme, transformant chaque spermatide rond en **spermatozoïde** profilé (tête avec noyau haploïde et **acrosome** riche en enzymes, pièce intermédiaire riche en **mitochondries**, et **flagelle** locomoteur).",
+            "Deux particularités majeures distinguent l’**ovogenèse** de la spermatogenèse : les divisions méiotiques de l’ovogenèse sont **très inégales** (elles conservent presque tout le cytoplasme dans une seule grande cellule fécondable et rejettent de minuscules **globules polaires** qui dégénèrent : $1$ ovocyte I donne **$1$ seul ovule**, contre **$4$ spermatozoïdes** pour $1$ spermatocyte I), et la méiose féminine est **discontinue** avec deux blocages (bloquée en **prophase I** de la vie fœtale à la puberté, puis bloquée en **métaphase II** au moment de l’ovulation — elle ne s’achève que s’il y a **fécondation** !)."
           ],
           "schema_ids": [
             "schema-gametes-humains"
@@ -142,7 +145,49 @@
               "titre": "ADAPTATION STRUCTURE-FONCTION DES GAMÈTES",
               "contenu": "**Spermatozoïde** : petit, sans réserves, hydrodynamique, flagelle + mitochondries (mobilité) + acrosome (percer les enveloppes). **Ovocyte II** : gros ($120\\,\\mu\\text{m}$), immobile, cytoplasme riche en réserves pour les premières divisions de l'embryon."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison structurale et chronologique entre spermatogenèse et ovogenèse chez l’espèce humaine",
+            "headers": [
+              "Critère de comparaison",
+              "Spermatogenèse (homme)",
+              "Ovogenèse (femme)"
+            ],
+            "rows": [
+              [
+                "**Lieu et période**",
+                "Tubes séminifères · **Continue** de la puberté jusqu’à un âge avancé",
+                "Ovaires (et trompes pour la fin) · **Discontinue**, débute avant la naissance et s’arrête à la **ménopause**"
+              ],
+              [
+                "**Bilan d’un cyte I ($2n$)**",
+                "**4 spermatozoïdes** fonctionnels ($n = 23$)",
+                "**1 seul ovocyte II / ovule** ($n = 23$) + globules polaires non fécondables"
+              ],
+              [
+                "**Phase de différenciation**",
+                "**Spermiogenèse** marquée (acrosome, flagelle, perte du cytoplasme)",
+                "Absente (l’ovocyte accumule au contraire d’importantes réserves cytoplasmiques)"
+              ],
+              [
+                "**Déroulement de la méiose**",
+                "Continue sans blocage (durée totale $\\approx 74\\,\\text{jours}$)",
+                "**2 blocages** : prophase I (jusqu’à l’ovulation) puis **métaphase II** (levée uniquement par la fécondation)"
+              ],
+              [
+                "**Gamète émis**",
+                "Spermatozoïde très petit ($\\approx 60\\,\\mu\\text{m}$), mobile, sans réserves",
+                "Ovocyte II volumineux ($\\approx 120\\,\\mu\\text{m}$), immobile, entouré de la **zone pellucide** et de la corona radiata"
+              ]
+            ]
+          }
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "C’est un grand classique du BAC S2 : au moment de l’**ovulation**, la cellule expulsée par le follicule de De Graaf n’est **pas encore un ovule mûr**, mais un **ovocyte II bloqué en métaphase II** (à $n = 23$ chromosomes **bichromatidiens**, accompagné du 1er globule polaire). Il ne termine sa 2e division de méiose (expulsion du 2e globule polaire) qu’au moment de la **pénétration du spermatozoïde**. Retiens aussi la chronologie exacte du nombre de chromosomes : gonie ($2n$) → cyte I ($2n$) → cyte II ($n$ doubles) → tide / gamète ($n$ simples)."
         }
       ]
     }

@@ -102,7 +102,8 @@
           "titre": "L’expérience du foie lavé (Claude Bernard) et les réserves glucidiques",
           "contenu": [
             "En lavant un foie frais par un courant d'eau jusqu'à disparition complète du glucose dans l'eau de sortie, puis en le laissant reposer 24 h, **Claude Bernard (1855)** constate qu'un nouveau lavage contient à nouveau beaucoup de glucose : le foie est capable de stocker le glucose sous forme d'un polymère insoluble, le **glycogène** (**glycogénogenèse**), puis de l'hydrolyser en glucose libre pour le libérer dans le sang (**glycogénolyse**).",
-            "Les **muscles** stockent aussi du glycogène (mais pour leur usage propre uniquement) et le **tissu adipeux** convertit l'excès de glucose en triglycérides (**lipogenèse**)."
+            "Les **muscles** stockent aussi du glycogène (mais pour leur usage propre uniquement) et le **tissu adipeux** convertit l'excès de glucose en triglycérides (**lipogenèse**).",
+            "En 1855, **Claude Bernard** réalise la célèbre **expérience du foie lavé** : après lavage complet d’un foie frais par perfusion d’eau jusqu’à disparition totale du glucose dans l’eau de sortie, le foie est laissé $24\\,\\text{h}$ à température ambiante puis rincé à nouveau — l’eau de lavage redevient riche en glucose. Il démontre ainsi que le foie stocke le glucose en excès sous forme d’un polymère insoluble, le **glycogène** (**glycogénogenèse** après un repas), et l’hydrolyse à nouveau en glucose libérable dans le sang lors du jeûne (**glycogénolyse**). Seul le foie possède l’enzyme permettant de libérer du glucose dans la circulation générale (les muscles réservent leur glycogène à leur propre contraction)."
           ]
         }
       ]
@@ -116,7 +117,8 @@
           "contenu": [
             "Le pancréas est une **glande mixte** : ses acini sécrètent le suc pancréatique digestif (fonction exocrine), tandis que ses **îlots de Langerhans** (fonction endocrine) contiennent deux types de cellules capteurs-sécréteurs :",
             "- Les **cellules $\\beta$** (au centre) détectent l'**hyperglycémie** et sécrètent l'**insuline** (unique hormone **hypoglycémiante** de l'organisme) : elle favorise l'entrée du glucose dans les cellules (transporteurs GLUT4), la glycogénogenèse (foie + muscles) et la lipogenèse (tissu adipeux).",
-            "- Les **cellules $\\alpha$** (en périphérie) détectent l'**hypoglycémie** et sécrètent le **glucagon** (hormone **hyperglycémiante**) : il agit sur le **foie** en stimulant la **glycogénolyse** (et la néoglucogenèse) pour relever la glycémie."
+            "- Les **cellules $\\alpha$** (en périphérie) détectent l'**hypoglycémie** et sécrètent le **glucagon** (hormone **hyperglycémiante**) : il agit sur le **foie** en stimulant la **glycogénolyse** (et la néoglucogenèse) pour relever la glycémie.",
+            "Le **pancréas** est une glande mixte : ses **acini** (fonction exocrine) sécrètent le suc pancréatique digestif, tandis que les **îlots de Langerhans** (fonction endocrine) contiennent deux types de cellules qui détectent directement la glycémie et libèrent deux hormones antagonistes. En cas d’**hyperglycémie** (après un repas), les **cellules $\\beta$** (au centre de l’îlot) sécrètent l’**insuline** (seule hormone hypoglycémiante), qui stimule la pénétration du glucose dans les cellules (foie, muscles, tissu adipeux), la glycogénogenèse et la lipogenèse. En cas d’**hypoglycémie** (jeûne, effort), les **cellules $\\alpha$** (en périphérie) sécrètent le **glucagon** (hormone hyperglycémiante), qui stimule uniquement la **glycogénolyse** et la **néoglucogenèse** hépatiques."
           ],
           "schema_ids": [
             "schema-regulation-glycemie"
@@ -129,6 +131,13 @@
             }
           ]
         }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Sache interpréter les expériences historiques classiques au BAC : une **pancréatectomie totale** provoque à la fois des troubles digestifs (perte des acini) et un diabète mortel (perte des îlots) ; une **ligature du canal pancréatique** détruit les acini exocrines mais laisse les îlots intacts → troubles digestifs **sans diabète** ; une **greffe de pancréas** rétablit une glycémie normale en quelques heures, prouvant que la régulation pancréatique est de nature **hormonale (voie sanguine)** et non nerveuse."
+        }
       ]
     },
     {
@@ -138,7 +147,8 @@
           "numero": "A",
           "titre": "Mécanismes comparés et prévention au Sénégal",
           "contenu": [
-            "Le **diabète sucré** est défini par une glycémie à jeun durablement **$\\ge 1{,}26\\text{ g/L}$** (mesurée à deux reprises). On distingue : (1) le **diabète de type 1 (DID)**, survenant surtout chez le sujet jeune, dû à une destruction auto-immune des cellules $\\beta$ (absence totale d'insuline → traitement vital par **injections quotidiennes d'insuline**) ; (2) le **diabète de type 2 (DNID, 90 % des cas)**, lié à une **insulinorésistance** des cellules cibles (favorisée par le surpoids, la sédentarité et l'hérédité), puis à un épuisement progressif du pancréas."
+            "Le **diabète sucré** est défini par une glycémie à jeun durablement **$\\ge 1{,}26\\text{ g/L}$** (mesurée à deux reprises). On distingue : (1) le **diabète de type 1 (DID)**, survenant surtout chez le sujet jeune, dû à une destruction auto-immune des cellules $\\beta$ (absence totale d'insuline → traitement vital par **injections quotidiennes d'insuline**) ; (2) le **diabète de type 2 (DNID, 90 % des cas)**, lié à une **insulinorésistance** des cellules cibles (favorisée par le surpoids, la sédentarité et l'hérédité), puis à un épuisement progressif du pancréas.",
+            "Le **diabète sucré** se caractérise par une hyperglycémie chronique (glycémie à jeun $\\ge 1{,}26\\,\\text{g/L}$ à deux reprises) entraînant une **glycosurie** dès que la glycémie dépasse le seuil rénal de $1{,}8\\,\\text{g/L}$. Au Sénégal, la progression rapide du **diabète de type 2** (lié à la sédentarité, aux régimes trop sucrés/gras et au surpoids) constitue un enjeu majeur de santé publique pris en charge notamment au centre Marc Sankalé (hôpital Abass Ndao de Dakar). Sa prévention repose sur une alimentation équilibrée et une activité physique régulière."
           ],
           "encadres_svt": [
             {
@@ -146,7 +156,37 @@
               "titre": "PRÉVENTION DU DIABÈTE DE TYPE 2 AU SÉNÉGAL",
               "contenu": "En forte progression dans les villes sénégalaises, le diabète de type 2 expose à des complications graves (cécité, insuffisance rénale, plaies du pied, AVC). Sa prévention repose sur une alimentation équilibrée (réduction des boissons sucrées et excès de riz/graisses), au moins 30 min d'activité physique par jour et le dépistage régulier."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre diabète de type 1 (DID) et diabète de type 2 (DNID)",
+            "headers": [
+              "Critère",
+              "Diabète de type 1 (DID)",
+              "Diabète de type 2 (DNID)"
+            ],
+            "rows": [
+              [
+                "**Âge d’apparition typique**",
+                "Sujet jeune (enfant, adolescent, adulte jeune)",
+                "Adulte ($> 40\\,\\text{ans}$), de plus en plus précoce"
+              ],
+              [
+                "**Mécanisme physiopathologique**",
+                "Destruction **auto-immune** des cellules $\\beta$ du pancréas (**carence absolue en insuline**)",
+                "**Insulinorésistance** des cellules cibles suivie d’un épuisement progressif des cellules $\\beta$"
+              ],
+              [
+                "**Insulinémie au début**",
+                "Nulle ou effondrée",
+                "Normale voire élevée (mais inefficace)"
+              ],
+              [
+                "**Traitement principal**",
+                "Injections quotidiennes d’**insuline** à vie + autosurveillance",
+                "Régime alimentaire, exercice physique, antidiabétiques oraux (insuline en dernier recours)"
+              ]
+            ]
+          }
         }
       ]
     }

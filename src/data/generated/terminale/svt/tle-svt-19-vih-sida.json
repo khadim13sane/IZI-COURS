@@ -90,8 +90,44 @@
           "titre": "Un rétrovirus ciblant le récepteur CD4",
           "contenu": [
             "Le **VIH** est un **rétrovirus** enveloppé contenant deux molécules d'**ARN viral** et trois enzymes clés (**transcriptase inverse**, **intégrase**, **protéase**) à l'intérieur d'une capside protéique, entourée d'une enveloppe lipidique portant les glycoprotéines **gp120**.",
-            "Étapes du cycle dans le LT4 : (1) fixation de **gp120** sur le récepteur **CD4** du LT4 et fusion ; (2) **rétrotranscription** de l'ARN viral en ADN double brin grâce à la **transcriptase inverse** ; (3) intégration dans l'ADN du LT4 (provirus) par l'**intégrase** ; (4) transcription et traduction en nouvelles protéines virales, assemblage et **bourgeonnement** de milliers de nouveaux virions entraînant la mort du LT4."
-          ]
+            "Étapes du cycle dans le LT4 : (1) fixation de **gp120** sur le récepteur **CD4** du LT4 et fusion ; (2) **rétrotranscription** de l'ARN viral en ADN double brin grâce à la **transcriptase inverse** ; (3) intégration dans l'ADN du LT4 (provirus) par l'**intégrase** ; (4) transcription et traduction en nouvelles protéines virales, assemblage et **bourgeonnement** de milliers de nouveaux virions entraînant la mort du LT4.",
+            "Le **VIH (Virus de l’Immunodéficience Humaine)** est un **rétrovirus** enveloppé dont le matériel génétique est constitué de **deux molécules d’ARN** associées à trois enzymes virales indispensables : la **transcriptase inverse**, l’**intégrase** et la **protéase**. Son enveloppe lipidique porte des glycoprotéines **gp120** qui reconnaissent spécifiquement le récepteur membranaire **CD4** présent à la surface des **lymphocytes $T_4$** (et de certains macrophages). Le cycle viral comporte six étapes : fixation (gp120–CD4) et fusion, **rétrotranscription** de l’ARN viral en ADN proviral grâce à la transcriptase inverse, **intégration** dans l’ADN de la cellule hôte (intégrase), transcription et traduction des protéines virales, maturation (protéase) et **bourgeonnement** de nouveaux virions qui finissent par détruire le $LT_4$."
+          ],
+          "tableau": {
+            "titre": "Étapes du cycle du VIH dans le lymphocyte T4 et cibles des médicaments antirétroviraux (ARV)",
+            "headers": [
+              "Étape du cycle viral",
+              "Acteur / Enzyme virale",
+              "Événement moléculaire",
+              "Classe d’ARV correspondante"
+            ],
+            "rows": [
+              [
+                "**1. Fixation et entrée**",
+                "Glycoprotéine **gp120** + récepteur **CD4**",
+                "Arrimage au $LT_4$ et fusion des membranes",
+                "Inhibiteurs d’entrée / de fusion"
+              ],
+              [
+                "**2. Rétrotranscription**",
+                "**Transcriptase inverse**",
+                "Copie de l’ARN viral en ADN double brin (très mutagène)",
+                "Inhibiteurs de la transcriptase inverse (ex. AZT, Ténofovir)"
+              ],
+              [
+                "**3. Intégration**",
+                "**Intégrase**",
+                "Insertion de l’ADN proviral dans le génome du $LT_4$",
+                "Inhibiteurs d’intégrase (ex. Dolutégravir)"
+              ],
+              [
+                "**4. Assemblage & maturation**",
+                "**Protéase** virale",
+                "Découpage des polyprotéines virales et bourgeonnement",
+                "Inhibiteurs de protéase"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -103,7 +139,9 @@
           "titre": "Évolution clinique, dépistage et trithérapies au Sénégal",
           "contenu": [
             "Sans traitement, l'infection évolue en trois phases : (1) **primo-infection** (quelques semaines, pic de charge virale puis apparition des anticorps anti-VIH = **séroconversion**) ; (2) **phase asymptomatique** (plusieurs années, absence de symptômes mais destruction continue des LT4) ; (3) **phase sida déclaré** ($\\text{LT4} < 200/\\text{mm}^3$, effondrement de la RIMH et RIMC, apparition de **maladies opportunistes** comme la tuberculose ou les candidoses).",
-            "Le dépistage repose sur le test **ELISA** (recherche d'anticorps anti-VIH) confirmé par **Western Blot**. Les traitements **antirétroviraux (ARV / trithérapie)** — gratuits dans les structures publiques au Sénégal — bloquent plusieurs étapes du cycle (transcriptase inverse, intégrase, protéase), rendent la charge virale indétectable, restaurent les LT4 et empêchent la transmission."
+            "Le dépistage repose sur le test **ELISA** (recherche d'anticorps anti-VIH) confirmé par **Western Blot**. Les traitements **antirétroviraux (ARV / trithérapie)** — gratuits dans les structures publiques au Sénégal — bloquent plusieurs étapes du cycle (transcriptase inverse, intégrase, protéase), rendent la charge virale indétectable, restaurent les LT4 et empêchent la transmission.",
+            "Sans traitement, l’infection évolue en trois phases distinctes sur plusieurs années : (1) la **primo-infection** (quelques semaines : forte réplication virale, chute transitoire des $LT_4$, puis apparition des anticorps anti-VIH et des $LT_c$ anti-VIH marquant la **séroconversion**) ; (2) la **phase asymptomatique** (5 à 10 ans : aucun symptôme visible, mais le virus continue de se multiplier activement dans les ganglions et le taux de $LT_4$ décroît lentement) ; (3) le **stade sida déclaré** (taux de $LT_4 < 200\\text{ cellules/mm}^3$ : les $LT_4$ ne pouvant plus sécréter d’interleukines, **RIMH et RIMC s’effondrent conjointement**, ouvrant la voie aux **maladies opportunistes** : tuberculose, candidoses, sarcome de Kaposi, pneumocystose).",
+            "Au Sénégal, la riposte coordonnée par le **CNLS** (Conseil National de Lutte contre le Sida) assure le **dépistage volontaire gratuit** (test rapide ELISA confirmé par Western Blot recherchant les anticorps anti-VIH) et la gratuité des **antirétroviraux (ARV)** en **trithérapie**. Les ARV associent des inhibiteurs ciblant différentes étapes du cycle viral (inhibiteurs de la transcriptase inverse, de l’intégrase, de la protéase ou de l’entrée) : bien qu’ils n’éliminent pas totalement les réservoirs viraux, ils rendent la **charge virale indétectable**, restaurent le taux de $LT_4$, empêchent le passage au stade sida et bloquent la transmission sexuelle et mère-enfant."
           ],
           "schema_ids": [
             "schema-vih-phases"
@@ -115,6 +153,13 @@
               "contenu": "Le VIH se transmet uniquement par **voie sexuelle** (rapports non protégés), **voie sanguine** (matériel contaminé, transfusion non contrôlée) et **mère-enfant** (grossesse, accouchement, allaitement sans suivi ARV). Il ne se transmet PAS par les moustiques, le partage de repas ou la poignée de main. Prévention : dépistage volontaire, préservatif, matériel stérile et traitement ARV précoce."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Au BAC S2, on demande souvent d’expliquer **pourquoi la perte des seuls $LT_4$ bloque TOUTE l’immunité spécifique** : réponds clairement que les **$LT_4$** sont les **pivots de la coopération cellulaire** (sécrétion d’interleukines $IL_2$ indispensables à la différenciation des LB en plasmocytes **et** des $LT_8$ en $LT_c$). De même, explique pourquoi un **vaccin anti-VIH** est très difficile à mettre au point : la **transcriptase inverse** commet de nombreuses erreurs de copie, provoquant une **variabilité génétique extrême** des protéines de surface (gp120)."
         }
       ]
     }

@@ -116,7 +116,8 @@
           "numero": "A",
           "titre": "Barrières naturelles, réaction inflammatoire aiguë et phagocytose",
           "contenu": [
-            "La peau et les muqueuses (acidité, mucus, lysozyme) forment la première ligne de défense. En cas de brèche (plaie), des médiateurs chimiques (**histamine**, prostaglandines) déclenchent la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement/œdème, douleur) qui dilate les capillaires et attire par chimiotactisme les **phagocytes** (granulocytes et macrophages). Ceux-ci détruisent les microbes en 4 étapes : **adhésion**, **absorption (endocytose)**, **digestion** par les enzymes lysosomales et **rejet des débris**."
+            "La peau et les muqueuses (acidité, mucus, lysozyme) forment la première ligne de défense. En cas de brèche (plaie), des médiateurs chimiques (**histamine**, prostaglandines) déclenchent la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement/œdème, douleur) qui dilate les capillaires et attire par chimiotactisme les **phagocytes** (granulocytes et macrophages). Ceux-ci détruisent les microbes en 4 étapes : **adhésion**, **absorption (endocytose)**, **digestion** par les enzymes lysosomales et **rejet des débris**.",
+            "Dès qu’un agent pathogène franchit les barrières naturelles (peau, muqueuses), la **réponse immunitaire innée** se déclenche immédiatement (en quelques minutes) grâce à des **cellules sentinelles** (macrophages, cellules dendritiques, mastocytes). Elle se manifeste par la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement, douleur) due à la vasodilatation et à la **diapédèse** des phagocytes hors des capillaires. Les **phagocytes** (granulocytes et macrophages) détruisent les microbes par **phagocytose** en 4 étapes (adhésion, ingestion, digestion par les enzymes lysosomales, rejet des débris) et, pour les cellules dendritiques et macrophages, migrent vers les ganglions pour **présenter l’antigène** aux lymphocytes T : la réponse innée est indispensable au déclenchement de la réponse adaptative."
           ]
         }
       ]
@@ -130,7 +131,9 @@
           "contenu": [
             "Toutes les réponses adaptatives comportent 3 grandes phases : (1) **induction / sélection clonale** du seul clone de LB, LT4 ou LT8 spécifique de l'antigène ; (2) **amplification clonale** (mitoses) et **différenciation** sous le contrôle de l'**interleukine-2 (IL-2)** sécrétée par les **LT4 auxiliaires** (véritables chefs d'orchestre) ; (3) **phase effectrice**.",
             "- Dans la **RIMH** (contre bactéries extracellulaires, toxines et virus libres), les **LB** se différencient en **plasmocytes** sécrétant des **anticorps** en Y qui forment des **complexes immuns** neutralisant l'antigène et facilitant sa phagocytose.",
-            "- Dans la **RIMC** (contre cellules infectées par un virus, cellules cancéreuses ou greffons), les **LT8** se différencient en **LT cytotoxiques (LTc)** qui détruisent la cellule cible par **cytolyse** (libération de **perforine** creusant des pores et de **granzymes** déclenchant l'apoptose)."
+            "- Dans la **RIMC** (contre cellules infectées par un virus, cellules cancéreuses ou greffons), les **LT8** se différencient en **LT cytotoxiques (LTc)** qui détruisent la cellule cible par **cytolyse** (libération de **perforine** creusant des pores et de **granzymes** déclenchant l'apoptose).",
+            "La **réponse immunitaire adaptative** se déroule en trois grandes phases dans les organes lymphoïdes périphériques : (1) la **phase d’induction (sélection clonale)**, où seuls les clones de LB, $LT_4$ et $LT_8$ possédant le récepteur complémentaire de l’antigène sont sélectionnés ; (2) la **phase d’amplification et de différenciation**, entièrement pilotée par les **$LT_4$ auxiliaires** qui sécrètent des messagers chimiques appelés **interleukines** (notamment $IL_2$) stimulant la multiplication clonale et la différenciation des LB en **plasmocytes** (RIMH) et des $LT_8$ en **lymphocytes T cytotoxiques $LT_c$** (RIMC), tout en générant des **cellules mémoire** à longue durée de vie ; (3) la **phase effectrice**, qui neutralise l’antigène.",
+            "Dans la **réponse à médiation humorale (RIMH)**, les anticorps sécrétés par les plasmocytes se lient spécifiquement aux antigènes libres pour former des **complexes immuns** qui neutralisent toxines et virus et facilitent leur élimination par **phagocytose** (opsonisation) ou activation du complément. Dans la **réponse à médiation cellulaire (RIMC)**, les **$LT_c$** reconnaissent les cellules infectées ou tumorales et libèrent de la **perforine** (qui crée des pores dans la membrane cible) et des **granzymes** déclenchant la mort cellulaire (**lyse / apoptose**)."
           ],
           "schema_ids": [
             "schema-cooperation-immunitaire",
@@ -142,7 +145,49 @@
               "titre": "MÉMOIRE IMMUNITAIRE (RÉPONSE PRIMAIRE vs SECONDAIRE)",
               "contenu": "Lors de la différenciation se forment des **LB et LT mémoires** à très longue durée de vie : lors d'un 2e contact avec le même antigène, la **réponse secondaire** est beaucoup plus **rapide**, plus **intense** et plus **durable** (principe de la vaccination)."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre réponse immunitaire humorale (RIMH) et cellulaire (RIMC)",
+            "headers": [
+              "Critère",
+              "RIMH (Médiation humorale)",
+              "RIMC (Médiation cellulaire)"
+            ],
+            "rows": [
+              [
+                "**Cibles principales**",
+                "Antigènes **extracellulaires** (bactéries, toxines, virus libres)",
+                "Cellules **infectées** par un virus, cellules **cancéreuses**, greffons"
+              ],
+              [
+                "**Lymphocytes effecteurs**",
+                "**Plasmocytes** (issus des LB activés par $IL_2$)",
+                "**Lymphocytes T cytotoxiques ($LT_c$)** (issus des $LT_8$ activés par $IL_2$)"
+              ],
+              [
+                "**Médiateur d’action**",
+                "**Anticorps circulants** (immunoglobulines en Y)",
+                "Contact direct + sécrétion de **perforine** et **granzymes**"
+              ],
+              [
+                "**Mode d’élimination**",
+                "Formation de **complexes immuns** puis phagocytose",
+                "**Cytolyse** directe (destruction de la cellule cible)"
+              ],
+              [
+                "**Transfert possible**",
+                "Transférable par le **sérum** (contient les anticorps)",
+                "Transférable uniquement par les **lymphocytes T** vivants (pas par le sérum)"
+              ]
+            ]
+          }
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "L’expérience de **chambre de Marbrook** (deux compartiments séparés par une membrane perméable aux molécules mais imperméable aux cellules) tombe régulièrement au BAC S2 : elle prouve que la **coopération entre $LT_4$ et LB (ou $LT_8$)** passe par des molécules solubles diffusibles (les **interleukines**), et que sans $LT_4$ activés, la production d’anticorps et de $LT_c$ s’effondre. Retiens aussi la preuve expérimentale du type de réponse : si le **sérum seul** protège un animal receveur, c’est une **RIMH** ; s’il faut transférer des **lymphocytes vivants**, c’est une **RIMC**."
         }
       ]
     }

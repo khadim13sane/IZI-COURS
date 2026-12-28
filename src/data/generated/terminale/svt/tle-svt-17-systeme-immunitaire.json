@@ -94,7 +94,9 @@
           "titre": "Marqueurs du soi (CMH/HLA, groupes sanguins) et notion d’antigène",
           "contenu": [
             "Le **soi** d'un individu correspond à l'ensemble des molécules résultant de l'expression de son génome, principalement les glycoprotéines membranaires du **CMH** (**Complexe Majeur d'Histocompatibilité**, appelé **HLA** chez l'Homme), présentes sur toutes les cellules nucléées (CMH-I) et sur les cellules présentatrices d'antigène (CMH-II). Le polymorphisme extrême des gènes HLA rend chaque individu unique (sauf vrais jumeaux) et explique le **rejet d'allogreffe**.",
-            "Sur les hématies (sans noyau), les marqueurs de surface définissent les **groupes sanguins ABO** (agglutinogènes A, B) et **Rhésus** ($Rh^+/Rh^-$). Tout élément étranger à l'organisme (**non-soi** : bactéries, virus, greffon étranger) ou cellule du soi altérée (**soi modifié** : cellule cancéreuse ou infectée) capable de déclencher une réponse immunitaire est appelé **antigène**."
+            "Sur les hématies (sans noyau), les marqueurs de surface définissent les **groupes sanguins ABO** (agglutinogènes A, B) et **Rhésus** ($Rh^+/Rh^-$). Tout élément étranger à l'organisme (**non-soi** : bactéries, virus, greffon étranger) ou cellule du soi altérée (**soi modifié** : cellule cancéreuse ou infectée) capable de déclencher une réponse immunitaire est appelé **antigène**.",
+            "L’identité biologique de chaque individu (le **soi**) repose sur des glycoprotéines membranaires codées par des gènes hautement polymorphes : le **Complexe Majeur d’Histocompatibilité (CMH)**, appelé **système HLA** chez l’Homme. On distingue les molécules **CMH de classe I** (présentes sur presque toutes les cellules nucléées de l’organisme, qui présentent des peptides endogènes aux lymphocytes $T_8$) et les molécules **CMH de classe II** (exprimées uniquement par les **cellules présentatrices d’antigènes — CPA** : macrophages, cellules dendritiques, lymphocytes B, qui présentent des peptides exogènes aux lymphocytes $T_4$). Les marqueurs des groupes sanguins (**ABO** et **Rhésus**) complètent ce soi sur les hématies.",
+            "Le système immunitaire tolère le soi normal, mais déclenche une réaction contre tout **non-soi** (micro-organismes, toxines, organe greffé issu d’un donneur génétiquement différent : **allogreffe**) ainsi que contre le **soi modifié** (cellules de l’organisme infectées par un virus ou devenues **cancéreuses**, qui exposent des peptides anormaux associés à leur CMH I). Toute molécule reconnue comme étrangère et capable de déclencher une réponse immunitaire spécifique est un **antigène**, portant un ou plusieurs motifs reconnus appelés **déterminants antigéniques (épitopes)**."
           ],
           "encadres_svt": [
             {
@@ -103,6 +105,13 @@
               "contenu": "Un individu de groupe **O** (aucun antigène A/B sur ses hématies) est **donneur universel** de globules rouges ; un individu de groupe **AB** (aucun anticorps anti-A/anti-B dans son plasma) est **receveur universel**."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Retiens la différence fondamentale de reconnaissance au BAC S2 : les **LB** reconnaissent directement l’antigène libre dans le milieu intérieur, alors que les **LT** pratiquent obligatoirement une **double reconnaissance** (peptide antigénique présenté par une molécule du **CMH du soi**). Dans les exercices de **greffes** : une **autogreffe** ou **isogreffe** (vrais jumeaux, même CMH) est toujours acceptée ; une **allogreffe** (CMH différent) est rejetée en $10\\text{ à }12\\,\\text{jours}$ la 1re fois et en $3\\text{ à }5\\,\\text{jours}$ la 2e fois (**mémoire immunitaire**)."
         }
       ]
     },
@@ -114,7 +123,8 @@
           "titre": "Organes centraux vs périphériques et familles de leucocytes",
           "contenu": [
             "Toutes les cellules immunitaires naissent dans la **moelle osseuse rouge**. Les **organes lymphoïdes centraux** (**moelle osseuse** pour les **LB** ; **thymus** pour les **LT4** et **LT8**) assurent leur maturation (**immunocompétence** : acquisition des récepteurs **BCR** ou **TCR** et élimination des clones auto-réactifs). Les cellules matures rejoignent ensuite les **organes lymphoïdes périphériques** (**ganglions lymphatiques**, **rate**, amygdales), véritables lieux de rencontre avec les antigènes.",
-            "Deux grandes lignées coopèrent : (1) les **phagocytes** (granulocytes / polynucléaires et monocytes → **macrophages** et cellules dendritiques), acteurs de l'immunité innée et de la présentation d'antigènes ; (2) les **lymphocytes** (**LB** producteurs d'anticorps, **LT4** pivots coordonnateurs, **LT8** futurs tueurs cytotoxiques), acteurs de l'immunité spécifique."
+            "Deux grandes lignées coopèrent : (1) les **phagocytes** (granulocytes / polynucléaires et monocytes → **macrophages** et cellules dendritiques), acteurs de l'immunité innée et de la présentation d'antigènes ; (2) les **lymphocytes** (**LB** producteurs d'anticorps, **LT4** pivots coordonnateurs, **LT8** futurs tueurs cytotoxiques), acteurs de l'immunité spécifique.",
+            "Les cellules immunitaires (leucocytes) dérivent toutes de cellules souches hématopoïétiques de la **moelle osseuse rouge**. Les **organes lymphoïdes centraux (primaires)** assurent leur naissance et leur **immunocompétence** (acquisition des récepteurs membranaires BCR ou TCR et élimination des clones autoréactifs) : la **moelle osseuse** pour les **lymphocytes B**, et le **thymus** pour les **lymphocytes T** (des souris nées sans thymus, dites souris *nude*, acceptent les allogreffes car elles n’ont pas de LT). Les **organes lymphoïdes périphériques (secondaires)** — **ganglions lymphatiques**, **rate**, amygdales — sont les lieux de stockage, de rencontre avec les antigènes et de prolifération clonale."
           ],
           "schema_ids": [
             "schema-organes-lymphoides-maturation"
@@ -125,7 +135,40 @@
               "titre": "EXPÉRIENCE DE THYMECTOMIE CHEZ LA SOURIS",
               "contenu": "Une souris privée de thymus à la naissance (ou souris mutante « nude » sans thymus) ne produit **aucun lymphocyte T** et ne rejette plus les greffes de peau étrangères, prouvant le rôle indispensable du thymus dans la maturation des LT."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison des récepteurs et modes de reconnaissance des lymphocytes B et T",
+            "headers": [
+              "Cellule immunitaire",
+              "Lieu de maturation",
+              "Récepteur membranaire",
+              "Mode de reconnaissance de l’antigène",
+              "Cellule effectrice issue de la différenciation"
+            ],
+            "rows": [
+              [
+                "**Lymphocyte B (LB)**",
+                "Moelle osseuse rouge",
+                "**BCR** (anticorps membranaire)",
+                "Reconnaît directement un **antigène libre** (sans CMH)",
+                "**Plasmocyte** (sécréteur d’anticorps circulants)"
+              ],
+              [
+                "**Lymphocyte T4 ($LT_4$)**",
+                "Thymus",
+                "**TCR** + corécepteur **CD4**",
+                "**Double reconnaissance** : peptide étranger + **CMH II** d’une CPA",
+                "**$LT_4$ auxiliaire (helper)** sécréteur d’interleukines ($IL_2$)"
+              ],
+              [
+                "**Lymphocyte T8 ($LT_8$)**",
+                "Thymus",
+                "**TCR** + corécepteur **CD8**",
+                "**Double reconnaissance** : peptide étranger + **CMH I** d’une cellule infectée",
+                "**Lymphocyte T cytotoxique ($LT_c$)** (lyse par perforine/granzymes)"
+              ]
+            ]
+          }
         }
       ]
     }

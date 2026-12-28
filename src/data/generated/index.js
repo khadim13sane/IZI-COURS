@@ -125964,7 +125964,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Expériences de cœur isolé et ligatures de Stannius",
             "contenu": [
               "Un cœur de grenouille ou de Mammifère isolé de tout nerf et perfusé avec un liquide physiologique oxygéné à bonne température continue de battre spontanément : l'automatisme cardiaque est **myogénique** (il naît dans le cœur lui-même, sans besoin du système nerveux).",
-              "Les **ligatures de Stannius** chez la grenouille (ou la destruction sélective chez les Mammifères) localisent l'origine de ce rythme : en séparant le sinus veineux (équivalent du **nœud sinusal**) du reste du cœur, le sinus continue de battre à sa fréquence rapide normale, tandis que les oreillettes et le ventricule s'arrêtent puis reprennent à un rythme nettement plus lent."
+              "Les **ligatures de Stannius** chez la grenouille (ou la destruction sélective chez les Mammifères) localisent l'origine de ce rythme : en séparant le sinus veineux (équivalent du **nœud sinusal**) du reste du cœur, le sinus continue de battre à sa fréquence rapide normale, tandis que les oreillettes et le ventricule s'arrêtent puis reprennent à un rythme nettement plus lent.",
+              "Les expériences classiques des **ligatures de Stannius** chez la grenouille localisent précisément le centre de l’automatisme cardiaque : la **1re ligature** (entre le sinus veineux et l’oreillette droite) arrête les oreillettes et le ventricule tandis que le sinus veineux continue de battre normalement ; la **2e ligature** (entre oreillettes et ventricule) réveille le ventricule qui reprend un rythme plus lent (automatisme ventriculaire secondaire). Chez les mammifères, un cœur isolé perfusé par du liquide de Ringer oxygéné à $37\\,^\\circ\\text{C}$ continue de battre spontanément pendant des heures, démontrant le caractère **myogénique** de l’automatisme."
             ]
           }
         ]
@@ -125977,7 +125978,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Hiérarchie des fréquences et rôle du nœud sinusal",
             "contenu": [
               "Le **tissu nodal** est constitué de cellules myocardiques spécialisées capables de se dépolariser spontanément et rythmiquement (**potentiel pacemaker**). Il comprend, dans l'ordre de propagation de l'onde excitatrice : (1) le **nœud sinusal** (Keith et Flack, oreillette droite, fréquence propre **$70$ à $80\\text{ bpm}$**) ; (2) le **nœud septal** (Aschoff-Tawara, **$50\\text{ bpm}$**) qui introduit un bref délai permettant aux oreillettes de se vider avant la contraction ventriculaire ; (3) le **faisceau de His** ; (4) le **réseau de Purkinje** (**$30\\text{ bpm}$**).",
-              "Le nœud sinusal ayant la fréquence la plus élevée, il impose son rythme à l'ensemble du cœur (**rythme sinusal**). Si le faisceau de His est lésé (bloc auriculo-ventriculaire), les ventricules se dissocient des oreillettes et battent lentement à environ $30\\text{ bpm}$."
+              "Le nœud sinusal ayant la fréquence la plus élevée, il impose son rythme à l'ensemble du cœur (**rythme sinusal**). Si le faisceau de His est lésé (bloc auriculo-ventriculaire), les ventricules se dissocient des oreillettes et battent lentement à environ $30\\text{ bpm}$.",
+              "Le **tissu nodal** (cellules myocardiques embryonnaires douées de dépolarisation diastolique spontanée) impose une hiérarchie stricte des fréquences : le **nœud sinusal** (Keith et Flack, dans l’oreillette droite) impose son rythme rapide ($70\\text{ à }80\\,\\text{battements/min}$, « pacemaker » naturel) ; l’excitation gagne les deux oreillettes puis le **nœud septal** (Aschoff-Tawara, rythme propre $40\\text{ à }50\\,\\text{bpm}$) qui marque un léger délai afin que les oreillettes se vident avant la contraction ventriculaire, avant de descendre rapidement par le **faisceau de His** et le **réseau de Purkinje** ($20\\text{ à }30\\,\\text{bpm}$) dans les parois ventriculaires."
             ],
             "schema_ids": [
               "schema-tissu-nodal"
@@ -125990,6 +125992,13 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Ne confonds jamais **automatisme cardiaque** (qui est **intrinsèque et myogénique**, assuré par le tissu nodal sans intervention nerveuse) et **régulation de l’activité cardiaque** (qui est **extrinsèque**, assurée par le système nerveux autonome et les hormones pour adapter le rythme aux besoins). Retiens aussi pourquoi le cœur ne peut jamais être tétanisé : son potentiel d’action présente un **plateau calcique** prolongé, entraînant une période réfractaire presque aussi longue que la contraction elle-même."
+          }
         ]
       },
       {
@@ -125999,7 +126008,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Interprétation des ondes P, QRS et T",
             "contenu": [
-              "Une **révolution cardiaque** dure environ $0{,}8\\text{ s}$ au repos ($75\\text{ bpm}$) et comprend la **systole auriculaire** ($0{,}1\\text{ s}$), la **systole ventriculaire** ($0{,}3\\text{ s}$) et la **diastole générale** ($0{,}4\\text{ s}$). L'**électrocardiogramme (ECG)** enregistre à la surface de la peau les phénomènes électriques qui précèdent chaque contraction : **onde P** (dépolarisation auriculaire), **complexe QRS** (dépolarisation ventriculaire) et **onde T** (repolarisation ventriculaire)."
+              "Une **révolution cardiaque** dure environ $0{,}8\\text{ s}$ au repos ($75\\text{ bpm}$) et comprend la **systole auriculaire** ($0{,}1\\text{ s}$), la **systole ventriculaire** ($0{,}3\\text{ s}$) et la **diastole générale** ($0{,}4\\text{ s}$). L'**électrocardiogramme (ECG)** enregistre à la surface de la peau les phénomènes électriques qui précèdent chaque contraction : **onde P** (dépolarisation auriculaire), **complexe QRS** (dépolarisation ventriculaire) et **onde T** (repolarisation ventriculaire).",
+              "Une **révolution cardiaque** (durée $\\approx 0{,}8\\,\\text{s}$ au repos) comprend trois phases : la **systole auriculaire** ($0{,}1\\,\\text{s}$, contraction des oreillettes), la **systole ventriculaire** ($0{,}3\\,\\text{s}$, éjection du sang dans l’aorte et l’artère pulmonaire) et la **diastole générale** ($0{,}4\\,\\text{s}$, repos et remplissage passif). L’**électrocardiogramme (ECG)** enregistre les phénomènes électriques qui précèdent chaque contraction : l’**onde P** traduit la dépolarisation des oreillettes, le **complexe QRS** la dépolarisation rapide des ventricules, et l’**onde T** la repolarisation ventriculaire. La longue **période réfractaire** du myocarde ($\\approx 250\\,\\text{ms}$) rend le cœur **intétanisable**, condition vitale de son fonctionnement en pompe."
             ],
             "schema_ids": [
               "schema-ecg-normal"
@@ -126010,7 +126020,42 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "CALCUL DE LA FRÉQUENCE CARDIAQUE SUR UN ECG",
                 "contenu": "Si l'intervalle $R - R$ entre deux complexes QRS vaut $T$ (en secondes), la fréquence cardiaque en battements par minute (bpm) est donnée par : $f = \\frac{60}{T}$."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Correspondance entre ondes de l’ECG, tissu nodal et phases mécaniques de la révolution cardiaque",
+              "headers": [
+                "Onde / Intervalle ECG",
+                "Phénomène électrique",
+                "Structure nodale impliquée",
+                "Événement mécanique associé"
+              ],
+              "rows": [
+                [
+                  "**Onde P**",
+                  "Dépolarisation des oreillettes",
+                  "Nœud sinusal (Keith-Flack)",
+                  "Déclenche la **systole auriculaire** ($0{,}1\\,\\text{s}$)"
+                ],
+                [
+                  "**Intervalle PR**",
+                  "Conduction auriculo-ventriculaire",
+                  "Nœud septal (Aschoff-Tawara)",
+                  "Délai permettant la vidange complète des oreillettes"
+                ],
+                [
+                  "**Complexe QRS**",
+                  "Dépolarisation rapide des ventricules",
+                  "Faisceau de His + réseau de Purkinje",
+                  "Déclenche la **systole ventriculaire** ($0{,}3\\,\\text{s}$)"
+                ],
+                [
+                  "**Onde T**",
+                  "Repolarisation des ventricules",
+                  "Myocarde ventriculaire",
+                  "Début de la **diastole générale** ($0{,}4\\,\\text{s}$, remplissage)"
+                ]
+              ]
+            }
           }
         ]
       }
@@ -126448,7 +126493,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Relation PA = Qc × R et mesure tensionnelle",
             "contenu": [
-              "La **pression artérielle (PA)** obéit à la loi hémodynamique $PA = Q_c \\times R = (FC \\times VES) \\times R$, où $FC$ est la fréquence cardiaque, $VES$ le volume d'éjection systolique et $R$ les résistances périphériques (liées au diamètre des artérioles : **vasoconstriction** $\\implies R \\uparrow \\implies PA \\uparrow$ ; **vasodilatation** $\\implies R \\downarrow \\implies PA \\downarrow$). Elle dépend également de la **volémie** (volume sanguin total)."
+              "La **pression artérielle (PA)** obéit à la loi hémodynamique $PA = Q_c \\times R = (FC \\times VES) \\times R$, où $FC$ est la fréquence cardiaque, $VES$ le volume d'éjection systolique et $R$ les résistances périphériques (liées au diamètre des artérioles : **vasoconstriction** $\\implies R \\uparrow \\implies PA \\uparrow$ ; **vasodilatation** $\\implies R \\downarrow \\implies PA \\downarrow$). Elle dépend également de la **volémie** (volume sanguin total).",
+              "La **pression artérielle (PA)** obéit à la relation fondamentale $PA = Q_c \\times R$, où $Q_c = FC \\times VES$ est le **débit cardiaque** (fréquence cardiaque $\\times$ volume d’éjection systolique) et $R$ la **résistance périphérique** des artérioles (dépendant de leur diamètre : vasoconstriction augmente $R$, vasodilatation diminue $R$). Mesurée au brassard huméral, une tension normale au repos avoisine **$120/80\\,\\text{mmHg}$** ($12/8\\,\\text{cmHg}$ : pression systolique / pression diastolique) ; on parle d’**hypertension artérielle (HTA)** au-delà de $140/90\\,\\text{mmHg}$ de manière permanente."
             ]
           }
         ]
@@ -126461,7 +126507,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Barorécepteurs, centres bulbaires et nerfs cardiaques antagonistes",
             "contenu": [
               "Des **barorécepteurs** logés dans les **sinus carotidiens** et la **crosse aortique** mesurent en permanence l'étirement de la paroi artérielle et envoient des messages afférents au **bulbe rachidien** via les **nerfs sensitifs de Hering et de Cyon**.",
-              "En cas de **hausse de PA**, la fréquence des PA sur les nerfs de Hering et de Cyon augmente → le bulbe active le **centre cardiomodérateur** (qui stimule le **nerf vague X parasympathique** libérant de l'**acétylcholine** → ralentissement cardiaque) et inhibe le centre cardioaccélérateur/vasomoteur (freinage du **nerf sympathique** à **noradrénaline** → vasodilatation). La PA revient aussitôt à la normale. En cas de **baisse de PA**, le mécanisme s'inverse (tachycardie + vasoconstriction)."
+              "En cas de **hausse de PA**, la fréquence des PA sur les nerfs de Hering et de Cyon augmente → le bulbe active le **centre cardiomodérateur** (qui stimule le **nerf vague X parasympathique** libérant de l'**acétylcholine** → ralentissement cardiaque) et inhibe le centre cardioaccélérateur/vasomoteur (freinage du **nerf sympathique** à **noradrénaline** → vasodilatation). La PA revient aussitôt à la normale. En cas de **baisse de PA**, le mécanisme s'inverse (tachycardie + vasoconstriction).",
+              "La régulation nerveuse à court terme (**baroréflexe**) est une boucle de rétrocontrôle négatif. En cas d’**hypertension** (hausse de PA), les **barorécepteurs** de la crosse aortique et des sinus carotidiens augmentent leur fréquence de PA sur les nerfs sensitifs de **Cyon** et de **Héring**. Ils stimulent le **centre cardiomodérateur bulbaire** (parasympathique, nerf **pneumogastrique X**, libérant de l’**acétylcholine** qui ralentit le cœur : effet bradycardisant) et inhibent simultanément le **centre vasomoteur / cardioaccélérateur** (orthosympathique, libérant de la **noradrénaline**), provoquant une **vasodilatation** et un retour rapide de la PA à la normale. En cas d’**hypotension** (ex. hémorragie), la réponse s’inverse : tachycardie + vasoconstriction."
             ],
             "schema_ids": [
               "schema-boucle-baroreflexe"
@@ -126472,7 +126519,33 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "EXPÉRIENCES DE SECTION DES NERFS CARDIAQUES AU BAC",
                 "contenu": "Section des **nerfs X** (parasympathiques) → **tachycardie** (prouve leur tonus cardiomodérateur permanent). Section des **nerfs de Hering/Cyon** → **hypertension et tachycardie** (le bulbe ne reçoit plus l'information de pression et freine le nerf X)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Action comparée des deux voies nerveuses antagonistes sur le cœur et les artérioles",
+              "headers": [
+                "Voie efférente",
+                "Centre nerveux",
+                "Neurotransmetteur",
+                "Effet sur le cœur ($FC$)",
+                "Effet sur les artérioles ($R$)"
+              ],
+              "rows": [
+                [
+                  "**Parasympathique** (nerf vague / X)",
+                  "Centre **cardiomodérateur** bulbaire",
+                  "**Acétylcholine**",
+                  "**Bradycardie** (ralentit la $FC$, diminue $Q_c$)",
+                  "Action directe faible (la baisse de tonus ortho induit une vasodilatation)"
+                ],
+                [
+                  "**Orthosympathique** (nerfs cardiaques & vasomoteurs)",
+                  "Centre **cardioaccélérateur** et vasomoteur (moelle thoracique)",
+                  "**Noradrénaline**",
+                  "**Tachycardie** et hausse de la force contractile ($Q_c$ augmente)",
+                  "**Vasoconstriction** artériolaire ($R$ augmente, PA augmente)"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -126483,7 +126556,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Système rénine-angiotensine-aldostérone (SRAA), ADH et adrénaline",
             "contenu": [
-              "Face à une hypotension durable ou une hémorragie, trois systèmes hormonaux hypertenseurs interviennent : (1) le **SRAA** : le rein sécrète la **rénine**, qui produit l'**angiotensine II** (vasoconstrictrice) et stimule l'**aldostérone** corticosurrénalienne (réabsorption rénale de $Na^+$ et d'eau → hausse de la volémie) ; (2) l'**ADH (vasopressine)** libérée par la post-hypophyse (réabsorption d'eau par les reins) ; (3) l'**adrénaline** médullosurrénalienne (stress, effort → tachycardie et vasoconstriction)."
+              "Face à une hypotension durable ou une hémorragie, trois systèmes hormonaux hypertenseurs interviennent : (1) le **SRAA** : le rein sécrète la **rénine**, qui produit l'**angiotensine II** (vasoconstrictrice) et stimule l'**aldostérone** corticosurrénalienne (réabsorption rénale de $Na^+$ et d'eau → hausse de la volémie) ; (2) l'**ADH (vasopressine)** libérée par la post-hypophyse (réabsorption d'eau par les reins) ; (3) l'**adrénaline** médullosurrénalienne (stress, effort → tachycardie et vasoconstriction).",
+              "À moyen et long terme, la régulation est **hormonale** et contrôle surtout la **volémie** (volume sanguin) et la vasomotricité. Une chute de pression rénale active le **système rénine-angiotensine-aldostérone (SRAA)** : le rein sécrète la **rénine**, qui transforme l’angiotensinogène hépatique en angiotensine I puis en **angiotensine II** (puissant vasoconstricteur). L’angiotensine II stimule la corticosurrénale qui libère l’**aldostérone** (réabsorption rénale de $Na^+$ et d’eau, augmentant la volémie). Parallèlement, la posthypophyse sécrète l’**ADH (vasopressine)** (réabsorption d’eau) et la médullosurrénale libère l’**adrénaline** lors du stress ou de l’effort."
             ],
             "schema_ids": [
               "schema-sraa-hormonal"
@@ -126495,6 +126569,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Une PA durablement $\\ge 140/90\\text{ mmHg}$ définit l'**hypertension artérielle**, facteur majeur d'AVC, d'infarctus et d'insuffisance rénale. La prévention repose sur la réduction de la consommation de sel (bouillons, plats trop salés), l'activité physique régulière, le contrôle du poids et le dépistage tensionnel."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Dans les expériences de **section/stimulation** au BAC (nerf de Héring, nerf de Cyon, nerf X, nerf sympathique), rappelle-toi toujours que les nerfs de **Héring et Cyon** sont exclusivement **sensitifs (afférents)** et **freinateurs permanents** : leur section supprime le frein bulbaire et provoque donc une **tachycardie et une hypertension** ! De même, la section du **nerf X (vague)** supprime le tonus cardiomodérateur et accélère immédiatement le cœur."
           }
         ]
       }
@@ -126902,7 +126983,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Composition comparée du sang, de la lymphe interstitielle et de la lymphe canalaire",
             "contenu": [
               "Le **sang** ($\\approx 5\\text{ L}$ chez l'adulte) est composé de **plasma** (55 %, eau à 90 %, ions $Na^+, K^+, Cl^-$, glucose $\\approx 1\\text{ g/L}$, protéines plasmatiques $\\approx 70\\text{ g/L}$, urée) et de cellules (hématies, leucocytes, plaquettes). La **lymphe interstitielle** ($\\approx 10$ à $12\\text{ L}$) naît par filtration du plasma à travers la paroi des capillaires : elle a la même composition en eau, ions et glucose, mais est **très pauvre en grosses protéines** et **dépourvue d'hématies**.",
-              "La **lymphe canalaire** draine l'excès de lymphe interstitielle vers les ganglions lymphatiques (où elle s'enrichit en **lymphocytes**) puis retourne dans la circulation sanguine veineuse (veine sous-clavière)."
+              "La **lymphe canalaire** draine l'excès de lymphe interstitielle vers les ganglions lymphatiques (où elle s'enrichit en **lymphocytes**) puis retourne dans la circulation sanguine veineuse (veine sous-clavière).",
+              "Concept fondé par **Claude Bernard**, le **milieu intérieur** représente l’ensemble des liquides extracellulaires dans lesquels baignent directement ou indirectement toutes les cellules de l’organisme : le **sang** (plasma + éléments figurés : hématies, leucocytes, plaquettes, circulant en circuit fermé dans les vaisseaux sanguins), la **lymphe interstitielle** (liquide filtré à travers la paroi des capillaires sanguins qui baigne véritablement les cellules) et la **lymphe canalaire** (drainée par les vaisseaux lymphatiques jusqu’au canal thoracique qui la réinjecte dans la circulation veineuse sous-clavière).",
+              "La comparaison biochimique montre que le **plasma sanguin** et la **lymphe interstitielle** ont presque la même composition en eau ($90\\,\\%$), ions ($Na^+, K^+, Cl^-, HCO_3^-$), glucose ($\\approx 1\\,\\text{g/L}$) et urée, mais diffèrent sur deux points clés : la lymphe interstitielle est **dépourvue d’hématies et de plaquettes** et **très pauvre en grosses protéines plasmatiques** (albumine, fibrinogène) qui ne traversent pas la paroi capillaire intacte. Elle contient en revanche des **leucocytes** capables de diapédèse."
             ],
             "schema_ids": [
               "schema-compartiments-milieu-interieur"
@@ -126913,7 +126996,40 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "MILIEU INTÉRIEUR (CLAUDE BERNARD)",
                 "contenu": "Le **milieu intérieur** est l'ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalaire) dans lesquels baignent les cellules et qui assurent l'interface permanente avec le milieu extérieur."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison structurale et biochimique des trois compartiments du milieu intérieur",
+              "headers": [
+                "Compartiment",
+                "Localisation",
+                "Cellules présentes",
+                "Protéines plasmatiques",
+                "Rôle physiologique majeur"
+              ],
+              "rows": [
+                [
+                  "**Sang** (plasma + cellules)",
+                  "Vaisseaux sanguins (artères, capillaires, veines)",
+                  "Hématies, leucocytes, plaquettes",
+                  "Riches ($70\\text{ à }80\\,\\text{g/L}$)",
+                  "Transport rapide longue distance ($O_2$, nutriments, hormones, déchets)"
+                ],
+                [
+                  "**Lymphe interstitielle**",
+                  "Espaces intercellulaires des tissus",
+                  "Quelques leucocytes (pas d’hématies)",
+                  "Très pauvre ($< 10\\,\\text{g/L}$)",
+                  "Bain direct des cellules : lieu réel des échanges cellulaires"
+                ],
+                [
+                  "**Lymphe canalaire**",
+                  "Vaisseaux et ganglions lymphatiques",
+                  "Riche en **lymphocytes** (pas d’hématies)",
+                  "Intermédiaire ($20\\text{ à }40\\,\\text{g/L}$)",
+                  "Drainage de l’excès de liquide (anti-œdème), absorption des lipides, immunité"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -126925,7 +127041,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Transport, interface, défense et équilibre hydrique",
             "contenu": [
               "Le milieu intérieur assure quatre grandes fonctions vitales : (1) **transport** du dioxygène (par l'hémoglobine des hématies), des nutriments (glucose, acides aminés, lipides) et des hormones ; (2) **épuration** des déchets métaboliques ($\\text{CO}_2$ vers les poumons, urée et acide urique vers les reins) ; (3) **défense immunitaire** (leucocytes, anticorps) ; (4) **thermorégulation** et maintien du pH ($7{,}38$–$7{,}42$).",
-              "Au niveau des capillaires, la pression hydrostatique du sang pousse l'eau et les petits solutés vers le liquide interstitiel (filtration), tandis que la pression oncotique des protéines plasmatiques rappelle l'eau vers le sang (réabsorption) ; le surplus est repris par les capillaires lymphatiques."
+              "Au niveau des capillaires, la pression hydrostatique du sang pousse l'eau et les petits solutés vers le liquide interstitiel (filtration), tandis que la pression oncotique des protéines plasmatiques rappelle l'eau vers le sang (réabsorption) ; le surplus est repris par les capillaires lymphatiques.",
+              "Au niveau des capillaires tissulaires, le renouvellement permanent de la lymphe interstitielle est régi par l’**équilibre de Starling** entre deux pressions opposées : du côté **artériolaire**, la **pression hydrostatique** du sang ($\\approx 35\\,\\text{mmHg}$) l’emporte sur la **pression oncotique** des protéines plasmatiques ($\\approx 25\\,\\text{mmHg}$), provoquant une **filtration** d’eau et de nutriments vers les tissus ; du côté **veinulaire**, la pression hydrostatique chute ($\\approx 15\\,\\text{mmHg}$) sous la pression oncotique, permettant la **réabsorption** d’environ $90\\,\\%$ du liquide, les $10\\,\\%$ restants étant repris par les capillaires lymphatiques (un défaut de drainage provoque un **œdème**).",
+              "Le milieu intérieur assure ainsi quatre fonctions vitales : (1) **interface d’échanges** nutritifs et respiratoires entre les cellules et les organes d’entrée/sortie (poumons, intestin, reins) ; (2) **communication hormonale** en véhiculant les messagers chimiques des glandes endocrines vers leurs organes cibles ; (3) **défense immunitaire** (anticorps, complément, leucocytes) ; (4) **maintien du pH** autour de **$7{,}40$** grâce aux **systèmes tampons** (notamment le couple acide carbonique / hydrogénocarbonate $H_2CO_3 / HCO_3^-$) et à l’élimination pulmonaire de $CO_2$ et rénale des ions $H^+$."
             ],
             "encadres_svt": [
               {
@@ -126934,6 +127052,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Une chute importante des protéines plasmatiques (malnutrition sévère de type **kwashiorkor**, syndrome néphrotique) ou une obstruction des vaisseaux lymphatiques empêche le retour de l'eau dans les capillaires et provoque une accumulation de lymphe interstitielle : ce sont les **œdèmes**."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Ne dis jamais que les cellules baignent directement dans le sang : elles baignent dans la **lymphe interstitielle**, qui sert d’intermédiaire obligatoire entre le sang capillaire et le milieu intracellulaire. En cas de **malnutrition protéique sévère** (kwashiorkor) ou d’atteinte rénale perdant l’albumine, la **pression oncotique** du sang diminue, ce qui empêche la réabsorption veineuse de l’eau et explique l’apparition d’**œdèmes** (accumulation de lymphe interstitielle)."
           }
         ]
       }
@@ -127343,7 +127468,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Boucle de rétrocontrôle négatif et les 3 étapes rénales",
             "contenu": [
               "Toute régulation homéostasique fonctionne par **rétrocontrôle négatif** : un **capteur** détecte un écart par rapport à la valeur consigne, un **centre intégrateur** émet un message nerveux ou hormonal vers des **effecteurs** qui corrigent l'écart en sens inverse.",
-              "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin)."
+              "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin).",
+              "L’**homéostasie** (terme introduit par Walter Cannon) désigne la capacité de l’organisme à maintenir constantes les grandeurs physico-chimiques de son milieu intérieur (pH $\\approx 7{,}4$, glycémie $\\approx 1\\,\\text{g/L}$, pression osmotique $\\approx 300\\,\\text{mOsm/L}$, natrémie, température $37\\,^\\circ\\text{C}$) malgré les fluctuations du milieu extérieur. Toute régulation homéostatique fonctionne selon une **boucle de rétrocontrôle négatif** comportant quatre maillons : un **détecteur** (capteur de l’écart par rapport à la valeur de consigne), un **centre intégrateur**, une **voie de commande** (nerveuse ou hormonale) et un **effecteur** qui corrige la perturbation.",
+              "Le **rein** (environ $1$ million de **néphrons** par rein) est l’effecteur principal de l’équilibre hydrominéral et de l’excrétion des déchets azotés. La formation de l’urine définitive s’effectue en trois temps : (1) la **filtration glomérulaire** (ultrafiltration non sélective du plasma sauf grosses protéines, formant $\\approx 180\\,\\text{L/jour}$ d’urine primitive) ; (2) la **réabsorption tubulaire** ($99\\,\\%$ de l’eau, $100\\,\\%$ du glucose sous le seuil de $1{,}8\\,\\text{g/L}$, et réabsorption modulée des ions $Na^+$) ; (3) la **sécrétion tubulaire** active de substances toxiques ($NH_4^+$, $H^+$, médicaments), produisant environ $1{,}5\\,\\text{L/jour}$ d’urine définitive."
             ],
             "schema_ids": [
               "schema-nephron-urine"
@@ -127366,7 +127493,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Osmodétection hypothalamique et équilibre hydrominéral",
             "contenu": [
               "En cas de **déshydratation** ou d'ingestion d'aliments très salés, la pression osmotique du plasma augmente : des **osmorécepteurs hypothalamiques** stimulent la libération d'**ADH** par la post-hypophyse. L'ADH insère des canaux à eau (**aquaporines**) dans le tube collecteur → forte réabsorption d'eau → urine peu abondante et concentrée (et sensation de soif).",
-              "Parallèlement, en cas de baisse de natrémie ($[Na^+]$) ou de volémie, le système rénine-angiotensine stimule l'**aldostérone** corticosurrénalienne, qui active la réabsorption de $Na^+$ (et l'excrétion de $K^+$) dans le tube distal."
+              "Parallèlement, en cas de baisse de natrémie ($[Na^+]$) ou de volémie, le système rénine-angiotensine stimule l'**aldostérone** corticosurrénalienne, qui active la réabsorption de $Na^+$ (et l'excrétion de $K^+$) dans le tube distal.",
+              "Sous un climat chaud comme au Sénégal (pertes d’eau par transpiration), la **pression osmotique** du plasma augmente (hyperosmolarité). Les **osmorécepteurs hypothalamiques** sont stimulés : ils déclenchent la sensation de **soif** et la libération par la **posthypophyse** d’**ADH (hormone antidiurétique ou vasopressine)**. L’ADH se fixe sur les cellules des **tubes collecteurs** rénaux, provoque l’insertion d’**aquaporines** dans leur membrane et augmente fortement la **réabsorption d’eau** : l’urine devient peu abondante et très concentrée (diurèse faible), ramenant l’osmolarité à la normale. À l’inverse, après ingestion massive d’eau, la sécrétion d’ADH est inhibée et la diurèse augmente.",
+              "La régulation de la **natrémie** ($[Na^+]$ plasmatique) et de la **volémie** fait intervenir l’**aldostérone**, hormone stéroïde sécrétée par la **corticosurrénale** sous le contrôle du **système rénine-angiotensine** : en cas de baisse de volémie ou de carence en sel, l’aldostérone stimule la réabsorption active de **$Na^+$** (et l’excrétion de $K^+$) au niveau du tube contourné distal et du tube collecteur, entraînant par osmose une rétention d’eau qui restaure le volume sanguin."
             ],
             "encadres_svt": [
               {
@@ -127374,7 +127503,40 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "DIABÈTE INSIPIDE vs DIABÈTE SUCRÉ",
                 "contenu": "Un déficit en **ADH** provoque un **diabète insipide** (émission massive d'urine très diluée SANS glucose, jusqu'à 10 L/jour), à ne jamais confondre avec le **diabète sucré** (hyperglycémie + glycosurie par défaut d'insuline)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Régulation hormonale comparée de l’équilibre hydrique (ADH) et sodé (Aldostérone)",
+              "headers": [
+                "Hormone",
+                "Origine sécrétoire",
+                "Stimulus déclencheur",
+                "Cible rénale précise",
+                "Effet sur l’urine et le milieu intérieur"
+              ],
+              "rows": [
+                [
+                  "**ADH** (Vasopressine)",
+                  "Synthétisée par l’**hypothalamus**, libérée par la **posthypophyse**",
+                  "**Hyperosmolarité** plasmatique (déshydratation) ou forte hypovolémie",
+                  "**Tube collecteur** (insertion d’aquaporines)",
+                  "Réabsorption accrue d’**eau** → urine concentrée, baisse de l’osmolarité"
+                ],
+                [
+                  "**Aldostérone**",
+                  "**Corticosurrénale** (via système rénine-angiotensine)",
+                  "**Hypovolémie**, hypotension rénale ou baisse de natrémie",
+                  "**Tube contourné distal** et tube collecteur",
+                  "Réabsorption accrue de **$Na^+$** (et eau) + élimination de $K^+$ → hausse de la volémie"
+                ]
+              ]
+            }
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sache exploiter un graphique de **diurèse** (volume d’urine/min) après ingestion d’eau pure, d’eau salée hypertonique ou injection d’ADH : une **hausse de l’ADH fait chuter la diurèse** (effet *anti*-diurétique), tandis qu’une **lésion hypothalamo-hypophysaire** supprime l’ADH et entraîne une polyurie massive appelée **diabète insipide** (urine très abondante mais **sans glucose**, à ne pas confondre avec le diabète sucré !)."
           }
         ]
       }
@@ -127789,7 +127951,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "L’expérience du foie lavé (Claude Bernard) et les réserves glucidiques",
             "contenu": [
               "En lavant un foie frais par un courant d'eau jusqu'à disparition complète du glucose dans l'eau de sortie, puis en le laissant reposer 24 h, **Claude Bernard (1855)** constate qu'un nouveau lavage contient à nouveau beaucoup de glucose : le foie est capable de stocker le glucose sous forme d'un polymère insoluble, le **glycogène** (**glycogénogenèse**), puis de l'hydrolyser en glucose libre pour le libérer dans le sang (**glycogénolyse**).",
-              "Les **muscles** stockent aussi du glycogène (mais pour leur usage propre uniquement) et le **tissu adipeux** convertit l'excès de glucose en triglycérides (**lipogenèse**)."
+              "Les **muscles** stockent aussi du glycogène (mais pour leur usage propre uniquement) et le **tissu adipeux** convertit l'excès de glucose en triglycérides (**lipogenèse**).",
+              "En 1855, **Claude Bernard** réalise la célèbre **expérience du foie lavé** : après lavage complet d’un foie frais par perfusion d’eau jusqu’à disparition totale du glucose dans l’eau de sortie, le foie est laissé $24\\,\\text{h}$ à température ambiante puis rincé à nouveau — l’eau de lavage redevient riche en glucose. Il démontre ainsi que le foie stocke le glucose en excès sous forme d’un polymère insoluble, le **glycogène** (**glycogénogenèse** après un repas), et l’hydrolyse à nouveau en glucose libérable dans le sang lors du jeûne (**glycogénolyse**). Seul le foie possède l’enzyme permettant de libérer du glucose dans la circulation générale (les muscles réservent leur glycogène à leur propre contraction)."
             ]
           }
         ]
@@ -127803,7 +127966,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "Le pancréas est une **glande mixte** : ses acini sécrètent le suc pancréatique digestif (fonction exocrine), tandis que ses **îlots de Langerhans** (fonction endocrine) contiennent deux types de cellules capteurs-sécréteurs :",
               "- Les **cellules $\\beta$** (au centre) détectent l'**hyperglycémie** et sécrètent l'**insuline** (unique hormone **hypoglycémiante** de l'organisme) : elle favorise l'entrée du glucose dans les cellules (transporteurs GLUT4), la glycogénogenèse (foie + muscles) et la lipogenèse (tissu adipeux).",
-              "- Les **cellules $\\alpha$** (en périphérie) détectent l'**hypoglycémie** et sécrètent le **glucagon** (hormone **hyperglycémiante**) : il agit sur le **foie** en stimulant la **glycogénolyse** (et la néoglucogenèse) pour relever la glycémie."
+              "- Les **cellules $\\alpha$** (en périphérie) détectent l'**hypoglycémie** et sécrètent le **glucagon** (hormone **hyperglycémiante**) : il agit sur le **foie** en stimulant la **glycogénolyse** (et la néoglucogenèse) pour relever la glycémie.",
+              "Le **pancréas** est une glande mixte : ses **acini** (fonction exocrine) sécrètent le suc pancréatique digestif, tandis que les **îlots de Langerhans** (fonction endocrine) contiennent deux types de cellules qui détectent directement la glycémie et libèrent deux hormones antagonistes. En cas d’**hyperglycémie** (après un repas), les **cellules $\\beta$** (au centre de l’îlot) sécrètent l’**insuline** (seule hormone hypoglycémiante), qui stimule la pénétration du glucose dans les cellules (foie, muscles, tissu adipeux), la glycogénogenèse et la lipogenèse. En cas d’**hypoglycémie** (jeûne, effort), les **cellules $\\alpha$** (en périphérie) sécrètent le **glucagon** (hormone hyperglycémiante), qui stimule uniquement la **glycogénolyse** et la **néoglucogenèse** hépatiques."
             ],
             "schema_ids": [
               "schema-regulation-glycemie"
@@ -127816,6 +127980,13 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sache interpréter les expériences historiques classiques au BAC : une **pancréatectomie totale** provoque à la fois des troubles digestifs (perte des acini) et un diabète mortel (perte des îlots) ; une **ligature du canal pancréatique** détruit les acini exocrines mais laisse les îlots intacts → troubles digestifs **sans diabète** ; une **greffe de pancréas** rétablit une glycémie normale en quelques heures, prouvant que la régulation pancréatique est de nature **hormonale (voie sanguine)** et non nerveuse."
+          }
         ]
       },
       {
@@ -127825,7 +127996,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Mécanismes comparés et prévention au Sénégal",
             "contenu": [
-              "Le **diabète sucré** est défini par une glycémie à jeun durablement **$\\ge 1{,}26\\text{ g/L}$** (mesurée à deux reprises). On distingue : (1) le **diabète de type 1 (DID)**, survenant surtout chez le sujet jeune, dû à une destruction auto-immune des cellules $\\beta$ (absence totale d'insuline → traitement vital par **injections quotidiennes d'insuline**) ; (2) le **diabète de type 2 (DNID, 90 % des cas)**, lié à une **insulinorésistance** des cellules cibles (favorisée par le surpoids, la sédentarité et l'hérédité), puis à un épuisement progressif du pancréas."
+              "Le **diabète sucré** est défini par une glycémie à jeun durablement **$\\ge 1{,}26\\text{ g/L}$** (mesurée à deux reprises). On distingue : (1) le **diabète de type 1 (DID)**, survenant surtout chez le sujet jeune, dû à une destruction auto-immune des cellules $\\beta$ (absence totale d'insuline → traitement vital par **injections quotidiennes d'insuline**) ; (2) le **diabète de type 2 (DNID, 90 % des cas)**, lié à une **insulinorésistance** des cellules cibles (favorisée par le surpoids, la sédentarité et l'hérédité), puis à un épuisement progressif du pancréas.",
+              "Le **diabète sucré** se caractérise par une hyperglycémie chronique (glycémie à jeun $\\ge 1{,}26\\,\\text{g/L}$ à deux reprises) entraînant une **glycosurie** dès que la glycémie dépasse le seuil rénal de $1{,}8\\,\\text{g/L}$. Au Sénégal, la progression rapide du **diabète de type 2** (lié à la sédentarité, aux régimes trop sucrés/gras et au surpoids) constitue un enjeu majeur de santé publique pris en charge notamment au centre Marc Sankalé (hôpital Abass Ndao de Dakar). Sa prévention repose sur une alimentation équilibrée et une activité physique régulière."
             ],
             "encadres_svt": [
               {
@@ -127833,7 +128005,37 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "PRÉVENTION DU DIABÈTE DE TYPE 2 AU SÉNÉGAL",
                 "contenu": "En forte progression dans les villes sénégalaises, le diabète de type 2 expose à des complications graves (cécité, insuffisance rénale, plaies du pied, AVC). Sa prévention repose sur une alimentation équilibrée (réduction des boissons sucrées et excès de riz/graisses), au moins 30 min d'activité physique par jour et le dépistage régulier."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre diabète de type 1 (DID) et diabète de type 2 (DNID)",
+              "headers": [
+                "Critère",
+                "Diabète de type 1 (DID)",
+                "Diabète de type 2 (DNID)"
+              ],
+              "rows": [
+                [
+                  "**Âge d’apparition typique**",
+                  "Sujet jeune (enfant, adolescent, adulte jeune)",
+                  "Adulte ($> 40\\,\\text{ans}$), de plus en plus précoce"
+                ],
+                [
+                  "**Mécanisme physiopathologique**",
+                  "Destruction **auto-immune** des cellules $\\beta$ du pancréas (**carence absolue en insuline**)",
+                  "**Insulinorésistance** des cellules cibles suivie d’un épuisement progressif des cellules $\\beta$"
+                ],
+                [
+                  "**Insulinémie au début**",
+                  "Nulle ou effondrée",
+                  "Normale voire élevée (mais inefficace)"
+                ],
+                [
+                  "**Traitement principal**",
+                  "Injections quotidiennes d’**insuline** à vie + autosurveillance",
+                  "Régime alimentaire, exercice physique, antidiabétiques oraux (insuline en dernier recours)"
+                ]
+              ]
+            }
           }
         ]
       }
@@ -128239,7 +128441,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Marqueurs du soi (CMH/HLA, groupes sanguins) et notion d’antigène",
             "contenu": [
               "Le **soi** d'un individu correspond à l'ensemble des molécules résultant de l'expression de son génome, principalement les glycoprotéines membranaires du **CMH** (**Complexe Majeur d'Histocompatibilité**, appelé **HLA** chez l'Homme), présentes sur toutes les cellules nucléées (CMH-I) et sur les cellules présentatrices d'antigène (CMH-II). Le polymorphisme extrême des gènes HLA rend chaque individu unique (sauf vrais jumeaux) et explique le **rejet d'allogreffe**.",
-              "Sur les hématies (sans noyau), les marqueurs de surface définissent les **groupes sanguins ABO** (agglutinogènes A, B) et **Rhésus** ($Rh^+/Rh^-$). Tout élément étranger à l'organisme (**non-soi** : bactéries, virus, greffon étranger) ou cellule du soi altérée (**soi modifié** : cellule cancéreuse ou infectée) capable de déclencher une réponse immunitaire est appelé **antigène**."
+              "Sur les hématies (sans noyau), les marqueurs de surface définissent les **groupes sanguins ABO** (agglutinogènes A, B) et **Rhésus** ($Rh^+/Rh^-$). Tout élément étranger à l'organisme (**non-soi** : bactéries, virus, greffon étranger) ou cellule du soi altérée (**soi modifié** : cellule cancéreuse ou infectée) capable de déclencher une réponse immunitaire est appelé **antigène**.",
+              "L’identité biologique de chaque individu (le **soi**) repose sur des glycoprotéines membranaires codées par des gènes hautement polymorphes : le **Complexe Majeur d’Histocompatibilité (CMH)**, appelé **système HLA** chez l’Homme. On distingue les molécules **CMH de classe I** (présentes sur presque toutes les cellules nucléées de l’organisme, qui présentent des peptides endogènes aux lymphocytes $T_8$) et les molécules **CMH de classe II** (exprimées uniquement par les **cellules présentatrices d’antigènes — CPA** : macrophages, cellules dendritiques, lymphocytes B, qui présentent des peptides exogènes aux lymphocytes $T_4$). Les marqueurs des groupes sanguins (**ABO** et **Rhésus**) complètent ce soi sur les hématies.",
+              "Le système immunitaire tolère le soi normal, mais déclenche une réaction contre tout **non-soi** (micro-organismes, toxines, organe greffé issu d’un donneur génétiquement différent : **allogreffe**) ainsi que contre le **soi modifié** (cellules de l’organisme infectées par un virus ou devenues **cancéreuses**, qui exposent des peptides anormaux associés à leur CMH I). Toute molécule reconnue comme étrangère et capable de déclencher une réponse immunitaire spécifique est un **antigène**, portant un ou plusieurs motifs reconnus appelés **déterminants antigéniques (épitopes)**."
             ],
             "encadres_svt": [
               {
@@ -128248,6 +128452,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Un individu de groupe **O** (aucun antigène A/B sur ses hématies) est **donneur universel** de globules rouges ; un individu de groupe **AB** (aucun anticorps anti-A/anti-B dans son plasma) est **receveur universel**."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Retiens la différence fondamentale de reconnaissance au BAC S2 : les **LB** reconnaissent directement l’antigène libre dans le milieu intérieur, alors que les **LT** pratiquent obligatoirement une **double reconnaissance** (peptide antigénique présenté par une molécule du **CMH du soi**). Dans les exercices de **greffes** : une **autogreffe** ou **isogreffe** (vrais jumeaux, même CMH) est toujours acceptée ; une **allogreffe** (CMH différent) est rejetée en $10\\text{ à }12\\,\\text{jours}$ la 1re fois et en $3\\text{ à }5\\,\\text{jours}$ la 2e fois (**mémoire immunitaire**)."
           }
         ]
       },
@@ -128259,7 +128470,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Organes centraux vs périphériques et familles de leucocytes",
             "contenu": [
               "Toutes les cellules immunitaires naissent dans la **moelle osseuse rouge**. Les **organes lymphoïdes centraux** (**moelle osseuse** pour les **LB** ; **thymus** pour les **LT4** et **LT8**) assurent leur maturation (**immunocompétence** : acquisition des récepteurs **BCR** ou **TCR** et élimination des clones auto-réactifs). Les cellules matures rejoignent ensuite les **organes lymphoïdes périphériques** (**ganglions lymphatiques**, **rate**, amygdales), véritables lieux de rencontre avec les antigènes.",
-              "Deux grandes lignées coopèrent : (1) les **phagocytes** (granulocytes / polynucléaires et monocytes → **macrophages** et cellules dendritiques), acteurs de l'immunité innée et de la présentation d'antigènes ; (2) les **lymphocytes** (**LB** producteurs d'anticorps, **LT4** pivots coordonnateurs, **LT8** futurs tueurs cytotoxiques), acteurs de l'immunité spécifique."
+              "Deux grandes lignées coopèrent : (1) les **phagocytes** (granulocytes / polynucléaires et monocytes → **macrophages** et cellules dendritiques), acteurs de l'immunité innée et de la présentation d'antigènes ; (2) les **lymphocytes** (**LB** producteurs d'anticorps, **LT4** pivots coordonnateurs, **LT8** futurs tueurs cytotoxiques), acteurs de l'immunité spécifique.",
+              "Les cellules immunitaires (leucocytes) dérivent toutes de cellules souches hématopoïétiques de la **moelle osseuse rouge**. Les **organes lymphoïdes centraux (primaires)** assurent leur naissance et leur **immunocompétence** (acquisition des récepteurs membranaires BCR ou TCR et élimination des clones autoréactifs) : la **moelle osseuse** pour les **lymphocytes B**, et le **thymus** pour les **lymphocytes T** (des souris nées sans thymus, dites souris *nude*, acceptent les allogreffes car elles n’ont pas de LT). Les **organes lymphoïdes périphériques (secondaires)** — **ganglions lymphatiques**, **rate**, amygdales — sont les lieux de stockage, de rencontre avec les antigènes et de prolifération clonale."
             ],
             "schema_ids": [
               "schema-organes-lymphoides-maturation"
@@ -128270,7 +128482,40 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "EXPÉRIENCE DE THYMECTOMIE CHEZ LA SOURIS",
                 "contenu": "Une souris privée de thymus à la naissance (ou souris mutante « nude » sans thymus) ne produit **aucun lymphocyte T** et ne rejette plus les greffes de peau étrangères, prouvant le rôle indispensable du thymus dans la maturation des LT."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison des récepteurs et modes de reconnaissance des lymphocytes B et T",
+              "headers": [
+                "Cellule immunitaire",
+                "Lieu de maturation",
+                "Récepteur membranaire",
+                "Mode de reconnaissance de l’antigène",
+                "Cellule effectrice issue de la différenciation"
+              ],
+              "rows": [
+                [
+                  "**Lymphocyte B (LB)**",
+                  "Moelle osseuse rouge",
+                  "**BCR** (anticorps membranaire)",
+                  "Reconnaît directement un **antigène libre** (sans CMH)",
+                  "**Plasmocyte** (sécréteur d’anticorps circulants)"
+                ],
+                [
+                  "**Lymphocyte T4 ($LT_4$)**",
+                  "Thymus",
+                  "**TCR** + corécepteur **CD4**",
+                  "**Double reconnaissance** : peptide étranger + **CMH II** d’une CPA",
+                  "**$LT_4$ auxiliaire (helper)** sécréteur d’interleukines ($IL_2$)"
+                ],
+                [
+                  "**Lymphocyte T8 ($LT_8$)**",
+                  "Thymus",
+                  "**TCR** + corécepteur **CD8**",
+                  "**Double reconnaissance** : peptide étranger + **CMH I** d’une cellule infectée",
+                  "**Lymphocyte T cytotoxique ($LT_c$)** (lyse par perforine/granzymes)"
+                ]
+              ]
+            }
           }
         ]
       }
@@ -128697,7 +128942,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Barrières naturelles, réaction inflammatoire aiguë et phagocytose",
             "contenu": [
-              "La peau et les muqueuses (acidité, mucus, lysozyme) forment la première ligne de défense. En cas de brèche (plaie), des médiateurs chimiques (**histamine**, prostaglandines) déclenchent la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement/œdème, douleur) qui dilate les capillaires et attire par chimiotactisme les **phagocytes** (granulocytes et macrophages). Ceux-ci détruisent les microbes en 4 étapes : **adhésion**, **absorption (endocytose)**, **digestion** par les enzymes lysosomales et **rejet des débris**."
+              "La peau et les muqueuses (acidité, mucus, lysozyme) forment la première ligne de défense. En cas de brèche (plaie), des médiateurs chimiques (**histamine**, prostaglandines) déclenchent la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement/œdème, douleur) qui dilate les capillaires et attire par chimiotactisme les **phagocytes** (granulocytes et macrophages). Ceux-ci détruisent les microbes en 4 étapes : **adhésion**, **absorption (endocytose)**, **digestion** par les enzymes lysosomales et **rejet des débris**.",
+              "Dès qu’un agent pathogène franchit les barrières naturelles (peau, muqueuses), la **réponse immunitaire innée** se déclenche immédiatement (en quelques minutes) grâce à des **cellules sentinelles** (macrophages, cellules dendritiques, mastocytes). Elle se manifeste par la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement, douleur) due à la vasodilatation et à la **diapédèse** des phagocytes hors des capillaires. Les **phagocytes** (granulocytes et macrophages) détruisent les microbes par **phagocytose** en 4 étapes (adhésion, ingestion, digestion par les enzymes lysosomales, rejet des débris) et, pour les cellules dendritiques et macrophages, migrent vers les ganglions pour **présenter l’antigène** aux lymphocytes T : la réponse innée est indispensable au déclenchement de la réponse adaptative."
             ]
           }
         ]
@@ -128711,7 +128957,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "Toutes les réponses adaptatives comportent 3 grandes phases : (1) **induction / sélection clonale** du seul clone de LB, LT4 ou LT8 spécifique de l'antigène ; (2) **amplification clonale** (mitoses) et **différenciation** sous le contrôle de l'**interleukine-2 (IL-2)** sécrétée par les **LT4 auxiliaires** (véritables chefs d'orchestre) ; (3) **phase effectrice**.",
               "- Dans la **RIMH** (contre bactéries extracellulaires, toxines et virus libres), les **LB** se différencient en **plasmocytes** sécrétant des **anticorps** en Y qui forment des **complexes immuns** neutralisant l'antigène et facilitant sa phagocytose.",
-              "- Dans la **RIMC** (contre cellules infectées par un virus, cellules cancéreuses ou greffons), les **LT8** se différencient en **LT cytotoxiques (LTc)** qui détruisent la cellule cible par **cytolyse** (libération de **perforine** creusant des pores et de **granzymes** déclenchant l'apoptose)."
+              "- Dans la **RIMC** (contre cellules infectées par un virus, cellules cancéreuses ou greffons), les **LT8** se différencient en **LT cytotoxiques (LTc)** qui détruisent la cellule cible par **cytolyse** (libération de **perforine** creusant des pores et de **granzymes** déclenchant l'apoptose).",
+              "La **réponse immunitaire adaptative** se déroule en trois grandes phases dans les organes lymphoïdes périphériques : (1) la **phase d’induction (sélection clonale)**, où seuls les clones de LB, $LT_4$ et $LT_8$ possédant le récepteur complémentaire de l’antigène sont sélectionnés ; (2) la **phase d’amplification et de différenciation**, entièrement pilotée par les **$LT_4$ auxiliaires** qui sécrètent des messagers chimiques appelés **interleukines** (notamment $IL_2$) stimulant la multiplication clonale et la différenciation des LB en **plasmocytes** (RIMH) et des $LT_8$ en **lymphocytes T cytotoxiques $LT_c$** (RIMC), tout en générant des **cellules mémoire** à longue durée de vie ; (3) la **phase effectrice**, qui neutralise l’antigène.",
+              "Dans la **réponse à médiation humorale (RIMH)**, les anticorps sécrétés par les plasmocytes se lient spécifiquement aux antigènes libres pour former des **complexes immuns** qui neutralisent toxines et virus et facilitent leur élimination par **phagocytose** (opsonisation) ou activation du complément. Dans la **réponse à médiation cellulaire (RIMC)**, les **$LT_c$** reconnaissent les cellules infectées ou tumorales et libèrent de la **perforine** (qui crée des pores dans la membrane cible) et des **granzymes** déclenchant la mort cellulaire (**lyse / apoptose**)."
             ],
             "schema_ids": [
               "schema-cooperation-immunitaire",
@@ -128723,7 +128971,49 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "MÉMOIRE IMMUNITAIRE (RÉPONSE PRIMAIRE vs SECONDAIRE)",
                 "contenu": "Lors de la différenciation se forment des **LB et LT mémoires** à très longue durée de vie : lors d'un 2e contact avec le même antigène, la **réponse secondaire** est beaucoup plus **rapide**, plus **intense** et plus **durable** (principe de la vaccination)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre réponse immunitaire humorale (RIMH) et cellulaire (RIMC)",
+              "headers": [
+                "Critère",
+                "RIMH (Médiation humorale)",
+                "RIMC (Médiation cellulaire)"
+              ],
+              "rows": [
+                [
+                  "**Cibles principales**",
+                  "Antigènes **extracellulaires** (bactéries, toxines, virus libres)",
+                  "Cellules **infectées** par un virus, cellules **cancéreuses**, greffons"
+                ],
+                [
+                  "**Lymphocytes effecteurs**",
+                  "**Plasmocytes** (issus des LB activés par $IL_2$)",
+                  "**Lymphocytes T cytotoxiques ($LT_c$)** (issus des $LT_8$ activés par $IL_2$)"
+                ],
+                [
+                  "**Médiateur d’action**",
+                  "**Anticorps circulants** (immunoglobulines en Y)",
+                  "Contact direct + sécrétion de **perforine** et **granzymes**"
+                ],
+                [
+                  "**Mode d’élimination**",
+                  "Formation de **complexes immuns** puis phagocytose",
+                  "**Cytolyse** directe (destruction de la cellule cible)"
+                ],
+                [
+                  "**Transfert possible**",
+                  "Transférable par le **sérum** (contient les anticorps)",
+                  "Transférable uniquement par les **lymphocytes T** vivants (pas par le sérum)"
+                ]
+              ]
+            }
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "L’expérience de **chambre de Marbrook** (deux compartiments séparés par une membrane perméable aux molécules mais imperméable aux cellules) tombe régulièrement au BAC S2 : elle prouve que la **coopération entre $LT_4$ et LB (ou $LT_8$)** passe par des molécules solubles diffusibles (les **interleukines**), et que sans $LT_4$ activés, la production d’anticorps et de $LT_c$ s’effondre. Retiens aussi la preuve expérimentale du type de réponse : si le **sérum seul** protège un animal receveur, c’est une **RIMH** ; s’il faut transférer des **lymphocytes vivants**, c’est une **RIMC**."
           }
         ]
       }
@@ -129122,8 +129412,44 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Un rétrovirus ciblant le récepteur CD4",
             "contenu": [
               "Le **VIH** est un **rétrovirus** enveloppé contenant deux molécules d'**ARN viral** et trois enzymes clés (**transcriptase inverse**, **intégrase**, **protéase**) à l'intérieur d'une capside protéique, entourée d'une enveloppe lipidique portant les glycoprotéines **gp120**.",
-              "Étapes du cycle dans le LT4 : (1) fixation de **gp120** sur le récepteur **CD4** du LT4 et fusion ; (2) **rétrotranscription** de l'ARN viral en ADN double brin grâce à la **transcriptase inverse** ; (3) intégration dans l'ADN du LT4 (provirus) par l'**intégrase** ; (4) transcription et traduction en nouvelles protéines virales, assemblage et **bourgeonnement** de milliers de nouveaux virions entraînant la mort du LT4."
-            ]
+              "Étapes du cycle dans le LT4 : (1) fixation de **gp120** sur le récepteur **CD4** du LT4 et fusion ; (2) **rétrotranscription** de l'ARN viral en ADN double brin grâce à la **transcriptase inverse** ; (3) intégration dans l'ADN du LT4 (provirus) par l'**intégrase** ; (4) transcription et traduction en nouvelles protéines virales, assemblage et **bourgeonnement** de milliers de nouveaux virions entraînant la mort du LT4.",
+              "Le **VIH (Virus de l’Immunodéficience Humaine)** est un **rétrovirus** enveloppé dont le matériel génétique est constitué de **deux molécules d’ARN** associées à trois enzymes virales indispensables : la **transcriptase inverse**, l’**intégrase** et la **protéase**. Son enveloppe lipidique porte des glycoprotéines **gp120** qui reconnaissent spécifiquement le récepteur membranaire **CD4** présent à la surface des **lymphocytes $T_4$** (et de certains macrophages). Le cycle viral comporte six étapes : fixation (gp120–CD4) et fusion, **rétrotranscription** de l’ARN viral en ADN proviral grâce à la transcriptase inverse, **intégration** dans l’ADN de la cellule hôte (intégrase), transcription et traduction des protéines virales, maturation (protéase) et **bourgeonnement** de nouveaux virions qui finissent par détruire le $LT_4$."
+            ],
+            "tableau": {
+              "titre": "Étapes du cycle du VIH dans le lymphocyte T4 et cibles des médicaments antirétroviraux (ARV)",
+              "headers": [
+                "Étape du cycle viral",
+                "Acteur / Enzyme virale",
+                "Événement moléculaire",
+                "Classe d’ARV correspondante"
+              ],
+              "rows": [
+                [
+                  "**1. Fixation et entrée**",
+                  "Glycoprotéine **gp120** + récepteur **CD4**",
+                  "Arrimage au $LT_4$ et fusion des membranes",
+                  "Inhibiteurs d’entrée / de fusion"
+                ],
+                [
+                  "**2. Rétrotranscription**",
+                  "**Transcriptase inverse**",
+                  "Copie de l’ARN viral en ADN double brin (très mutagène)",
+                  "Inhibiteurs de la transcriptase inverse (ex. AZT, Ténofovir)"
+                ],
+                [
+                  "**3. Intégration**",
+                  "**Intégrase**",
+                  "Insertion de l’ADN proviral dans le génome du $LT_4$",
+                  "Inhibiteurs d’intégrase (ex. Dolutégravir)"
+                ],
+                [
+                  "**4. Assemblage & maturation**",
+                  "**Protéase** virale",
+                  "Découpage des polyprotéines virales et bourgeonnement",
+                  "Inhibiteurs de protéase"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -129135,7 +129461,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Évolution clinique, dépistage et trithérapies au Sénégal",
             "contenu": [
               "Sans traitement, l'infection évolue en trois phases : (1) **primo-infection** (quelques semaines, pic de charge virale puis apparition des anticorps anti-VIH = **séroconversion**) ; (2) **phase asymptomatique** (plusieurs années, absence de symptômes mais destruction continue des LT4) ; (3) **phase sida déclaré** ($\\text{LT4} < 200/\\text{mm}^3$, effondrement de la RIMH et RIMC, apparition de **maladies opportunistes** comme la tuberculose ou les candidoses).",
-              "Le dépistage repose sur le test **ELISA** (recherche d'anticorps anti-VIH) confirmé par **Western Blot**. Les traitements **antirétroviraux (ARV / trithérapie)** — gratuits dans les structures publiques au Sénégal — bloquent plusieurs étapes du cycle (transcriptase inverse, intégrase, protéase), rendent la charge virale indétectable, restaurent les LT4 et empêchent la transmission."
+              "Le dépistage repose sur le test **ELISA** (recherche d'anticorps anti-VIH) confirmé par **Western Blot**. Les traitements **antirétroviraux (ARV / trithérapie)** — gratuits dans les structures publiques au Sénégal — bloquent plusieurs étapes du cycle (transcriptase inverse, intégrase, protéase), rendent la charge virale indétectable, restaurent les LT4 et empêchent la transmission.",
+              "Sans traitement, l’infection évolue en trois phases distinctes sur plusieurs années : (1) la **primo-infection** (quelques semaines : forte réplication virale, chute transitoire des $LT_4$, puis apparition des anticorps anti-VIH et des $LT_c$ anti-VIH marquant la **séroconversion**) ; (2) la **phase asymptomatique** (5 à 10 ans : aucun symptôme visible, mais le virus continue de se multiplier activement dans les ganglions et le taux de $LT_4$ décroît lentement) ; (3) le **stade sida déclaré** (taux de $LT_4 < 200\\text{ cellules/mm}^3$ : les $LT_4$ ne pouvant plus sécréter d’interleukines, **RIMH et RIMC s’effondrent conjointement**, ouvrant la voie aux **maladies opportunistes** : tuberculose, candidoses, sarcome de Kaposi, pneumocystose).",
+              "Au Sénégal, la riposte coordonnée par le **CNLS** (Conseil National de Lutte contre le Sida) assure le **dépistage volontaire gratuit** (test rapide ELISA confirmé par Western Blot recherchant les anticorps anti-VIH) et la gratuité des **antirétroviraux (ARV)** en **trithérapie**. Les ARV associent des inhibiteurs ciblant différentes étapes du cycle viral (inhibiteurs de la transcriptase inverse, de l’intégrase, de la protéase ou de l’entrée) : bien qu’ils n’éliminent pas totalement les réservoirs viraux, ils rendent la **charge virale indétectable**, restaurent le taux de $LT_4$, empêchent le passage au stade sida et bloquent la transmission sexuelle et mère-enfant."
             ],
             "schema_ids": [
               "schema-vih-phases"
@@ -129147,6 +129475,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Le VIH se transmet uniquement par **voie sexuelle** (rapports non protégés), **voie sanguine** (matériel contaminé, transfusion non contrôlée) et **mère-enfant** (grossesse, accouchement, allaitement sans suivi ARV). Il ne se transmet PAS par les moustiques, le partage de repas ou la poignée de main. Prévention : dépistage volontaire, préservatif, matériel stérile et traitement ARV précoce."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Au BAC S2, on demande souvent d’expliquer **pourquoi la perte des seuls $LT_4$ bloque TOUTE l’immunité spécifique** : réponds clairement que les **$LT_4$** sont les **pivots de la coopération cellulaire** (sécrétion d’interleukines $IL_2$ indispensables à la différenciation des LB en plasmocytes **et** des $LT_8$ en $LT_c$). De même, explique pourquoi un **vaccin anti-VIH** est très difficile à mettre au point : la **transcriptase inverse** commet de nombreuses erreurs de copie, provoquant une **variabilité génétique extrême** des protéines de surface (gp120)."
           }
         ]
       }
@@ -129541,7 +129876,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Prévenir la contamination et traiter les infections bactériennes",
             "contenu": [
               "L'**asepsie** regroupe les méthodes préventives visant à empêcher tout contact avec les microbes (stérilisation du matériel chirurgical, lavage des mains, gants). L'**antisepsie** vise à détruire les microbes déjà présents sur une plaie ou la peau (alcool, bétadine, eau oxygénée).",
-              "Les **antibiotiques** (pénicilline, amoxicilline…) sont des médicaments **curatifs** agissant exclusivement contre les **bactéries** (bactéricides ou bactériostatiques) ; ils sont totalement inefficaces contre les virus. Le choix du meilleur antibiotique repose sur l'**antibiogramme** (mesure des zones d'inhibition autour de disques d'antibiotiques)."
+              "Les **antibiotiques** (pénicilline, amoxicilline…) sont des médicaments **curatifs** agissant exclusivement contre les **bactéries** (bactéricides ou bactériostatiques) ; ils sont totalement inefficaces contre les virus. Le choix du meilleur antibiotique repose sur l'**antibiogramme** (mesure des zones d'inhibition autour de disques d'antibiotiques).",
+              "Pour soutenir ou suppléer les défenses naturelles de l’organisme, la médecine dispose d’un arsenal complémentaire. En amont, l’**asepsie** empêche toute introduction de micro-organismes (stérilisation, gants, lavage des mains), tandis que l’**antisepsie** détruit les microbes déjà présents sur une plaie ou une muqueuse (alcool, Bétadine, Dakin). En cas d’infection bactérienne déclarée, l’**antibiothérapie** utilise des molécules naturelles ou synthétiques (**antibiotiques**) qui bloquent la synthèse de la paroi ou des protéines des **bactéries** (sans effet sur les virus). Le choix rationnel repose sur l’**antibiogramme**, qui mesure le diamètre des **zones d’inhibition** autour de disques d’antibiotiques sur boîte de Pétri."
             ],
             "encadres_svt": [
               {
@@ -129561,7 +129897,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Immunité active durable vs immunité passive immédiate",
             "contenu": [
               "La **vaccination** consiste à injecter un antigène rendu inoffensif (**anatoxine**, microbe tué/atténué ou fragment d'ARN/protéine) pour déclencher une **immunité active** et créer des **lymphocytes mémoires** : l'action est lente (1 à 2 semaines) mais **préventive et durable** (renforcée par les **rappels**).",
-              "La **sérothérapie** injecte directement un **sérum riche en anticorps** spécifiques (ex. sérum antitétanique ou antivenimeux après morsure de serpent) : l'action est **immédiate** mais **passive et temporaire** (2 à 3 semaines, sans mémoire). En cas de blessure souillée chez une personne non vaccinée contre le tétanos, on associe les deux (**sérovaccination**) : le sérum protège tout de suite, le vaccin prend le relais durablement."
+              "La **sérothérapie** injecte directement un **sérum riche en anticorps** spécifiques (ex. sérum antitétanique ou antivenimeux après morsure de serpent) : l'action est **immédiate** mais **passive et temporaire** (2 à 3 semaines, sans mémoire). En cas de blessure souillée chez une personne non vaccinée contre le tétanos, on associe les deux (**sérovaccination**) : le sérum protège tout de suite, le vaccin prend le relais durablement.",
+              "La **vaccination** (principe découvert par Jenner et généralisé par Pasteur avec le choléra des poules et la rage) repose sur la **mémoire immunitaire** : l’injection d’un antigène rendu inoffensif (microbe tué, atténué, anatoxine ou fragment protéique) déclenche une **réponse primaire** modérée qui forme un stock durable de **lymphocytes B et T mémoire**. Lors d’un contact ultérieur avec le vrai pathogène (ou lors d’une injection de **rappel**), la **réponse secondaire** est **beaucoup plus rapide, plus intense (taux d’anticorps $10$ à $100$ fois supérieur) et plus durable**, bloquant la maladie avant qu’elle ne se déclare.",
+              "La **sérothérapie** consiste à injecter directement des **anticorps spécifiques** purifiés (sérum antitétanique, antivenimeux contre les morsures de serpents au Sénégal). Elle confère une **immunité passive immédiate** (utile en urgence), mais **temporaire** ($2\\text{ à }3\\,\\text{semaines}$) car les anticorps injectés sont progressivement dégradés sans formation de cellules mémoire. La **sérovaccination** combine les deux en deux points d’injection distincts : le sérum protège immédiatement pendant que le vaccin prépare l’immunité active durable."
             ],
             "schema_ids": [
               "schema-vaccin-vs-serum"
@@ -129572,7 +129910,49 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "PEV AU SÉNÉGAL ET IMMUNITÉ COLLECTIVE",
                 "contenu": "Le **Programme Élargi de Vaccination (PEV)** du Sénégal protège gratuitement les nourrissons contre la tuberculose (BCG), la poliomyélite, la diphtérie, le tétanos, la coqueluche, l'hépatite B, la rougeole, la fièvre jaune et les méningites. Une forte **couverture vaccinale** bloque la circulation des agents pathogènes (**immunité de groupe**)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre réponse primaire / secondaire (vaccination) et sérothérapie",
+              "headers": [
+                "Critère",
+                "Vaccination (immunité active)",
+                "Sérothérapie (immunité passive)",
+                "Sérovaccination (combinée)"
+              ],
+              "rows": [
+                [
+                  "**Substance injectée**",
+                  "**Antigène** atténué, tué ou anatoxine",
+                  "**Anticorps** spécifiques déjà prêts",
+                  "Sérum + Vaccin (en 2 sites distincts)"
+                ],
+                [
+                  "**But médical**",
+                  "**Préventif** (avant exposition)",
+                  "**Curatif d’urgence** (après exposition)",
+                  "Protection immédiate + durable (ex. plaie tétanigène)"
+                ],
+                [
+                  "**Délai d’efficacité**",
+                  "Lent ($1\\text{ à }3\\,\\text{semaines}$)",
+                  "**Immédiat**",
+                  "**Immédiat** (sérum) puis relais actif (vaccin)"
+                ],
+                [
+                  "**Durée & Mémoire**",
+                  "**Longue** (années, avec rappels) · **Mémoire présente**",
+                  "**Courte** ($2\\text{ à }3\\,\\text{semaines}$) · **Aucune mémoire**",
+                  "Longue durée avec mémoire immunitaire"
+                ]
+              ]
+            }
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sache comparer sur un même graphique la **courbe de réponse primaire** (après 1re injection d’antigène : temps de latence long, pic d’anticorps faible et fugace) et la **courbe de réponse secondaire** (après 2e injection du **même** antigène : temps de latence quasi nul, pic très élevé et prolongé). Attention : si la 2e injection contient un **antigène différent (B)**, la courbe obtenue contre B est une **réponse primaire** — cela prouve la **spécificité stricte** de la mémoire immunitaire !"
           }
         ]
       }
@@ -129997,7 +130377,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Testicule (tubes séminifères, Sertoli, Leydig) et ovaire (folliculogenèse)",
             "contenu": [
               "Le **testicule** est une glande mixte contenant de longs **tubes séminifères** (où se déroule la spermatogenèse de la paroi vers la lumière, soutenue et nourrie par les **cellules de Sertoli**) et, entre les tubes, les **cellules interstitielles de Leydig** qui sécrètent la **testostérone**.",
-              "L'**ovaire** contient dans sa zone corticale des **follicules** à différents stades de croissance (**folliculogenèse** : primordial → primaire → secondaire → cavitaire/tertiaire → **follicule mûr de De Graaf** qui libère l'ovocyte II lors de l'ovulation puis se transforme en **corps jaune** sécréteur de progestérone)."
+              "L'**ovaire** contient dans sa zone corticale des **follicules** à différents stades de croissance (**folliculogenèse** : primordial → primaire → secondaire → cavitaire/tertiaire → **follicule mûr de De Graaf** qui libère l'ovocyte II lors de l'ovulation puis se transforme en **corps jaune** sécréteur de progestérone).",
+              "Les gonades assurent une double fonction : **exocrine** (production des gamètes haploïdes à $n = 23$ chromosomes) et **endocrine** (sécrétion des hormones sexuelles). Chez l’homme, les **testicules** renferment des **tubes séminifères** où se déroule la **spermatogenèse** (de la périphérie vers la lumière) en contact étroit avec les **cellules de Sertoli** (nutrition, soutien et barrière hémato-testiculaire) ; entre les tubes, le tissu interstitiel abrite les **cellules de Leydig** qui sécrètent la **testostérone**. Chez la femme, les **ovaires** contiennent dès la naissance un stock limité de **follicules primordiaux** qui évoluent cycliquement de la puberté à la ménopause (**folliculogenèse** : follicule primaire, secondaire, cavitaire puis follicule mûr de **De Graaf** qui expulse l’ovocyte II lors de l’**ovulation** avant de se transformer en **corps jaune**)."
             ]
           }
         ]
@@ -130010,7 +130391,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Les 4 phases de la gamétogenèse et adaptation des gamètes",
             "contenu": [
               "La **spermatogenèse** débute à la puberté et est **continue** toute la vie (durée $\\approx 74\\text{ jours}$) : multiplication des spermatogonies ($2n$) → accroissement en spermatocytes I ($2n$) → maturation (méiose donnant 2 spermatocytes II puis 4 spermatides à $n$) → différenciation (**spermiogenèse** en 4 **spermatozoïdes** mobiles : acrosome, noyau condensé, mitochondries, flagelle).",
-              "L'**ovogenèse** est **discontinue** : elle débute avant la naissance (stock limité d'ovocytes I bloqués en **prophase I**), reprend à la puberté à chaque cycle (achèvement de la 1re division avant l'ovulation → 1 **ovocyte II** bloqué en **métaphase II** + 1er globule polaire), s'arrête à la ménopause et ne s'achève que lors de la **fécondation**."
+              "L'**ovogenèse** est **discontinue** : elle débute avant la naissance (stock limité d'ovocytes I bloqués en **prophase I**), reprend à la puberté à chaque cycle (achèvement de la 1re division avant l'ovulation → 1 **ovocyte II** bloqué en **métaphase II** + 1er globule polaire), s'arrête à la ménopause et ne s'achève que lors de la **fécondation**.",
+              "La **gamétogenèse** comporte quatre phases successives : (1) **multiplication** (mitoses des gonies diploïdes à $2n$) ; (2) **accroissement** (formation des cytes I à $2n$, très prononcé dans l’ovogenèse pour accumuler des réserves nutritives) ; (3) **maturation** par **méiose** (division réductionnelle donnant des cytes II à $n$ chromosomes bichromatidiens, puis division équationnelle donnant des cellules à $n$ chromosomes monochromatidiens) ; (4) **différenciation (spermiogenèse)**, spécifique à l’homme, transformant chaque spermatide rond en **spermatozoïde** profilé (tête avec noyau haploïde et **acrosome** riche en enzymes, pièce intermédiaire riche en **mitochondries**, et **flagelle** locomoteur).",
+              "Deux particularités majeures distinguent l’**ovogenèse** de la spermatogenèse : les divisions méiotiques de l’ovogenèse sont **très inégales** (elles conservent presque tout le cytoplasme dans une seule grande cellule fécondable et rejettent de minuscules **globules polaires** qui dégénèrent : $1$ ovocyte I donne **$1$ seul ovule**, contre **$4$ spermatozoïdes** pour $1$ spermatocyte I), et la méiose féminine est **discontinue** avec deux blocages (bloquée en **prophase I** de la vie fœtale à la puberté, puis bloquée en **métaphase II** au moment de l’ovulation — elle ne s’achève que s’il y a **fécondation** !)."
             ],
             "schema_ids": [
               "schema-gametes-humains"
@@ -130021,7 +130404,49 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "ADAPTATION STRUCTURE-FONCTION DES GAMÈTES",
                 "contenu": "**Spermatozoïde** : petit, sans réserves, hydrodynamique, flagelle + mitochondries (mobilité) + acrosome (percer les enveloppes). **Ovocyte II** : gros ($120\\,\\mu\\text{m}$), immobile, cytoplasme riche en réserves pour les premières divisions de l'embryon."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison structurale et chronologique entre spermatogenèse et ovogenèse chez l’espèce humaine",
+              "headers": [
+                "Critère de comparaison",
+                "Spermatogenèse (homme)",
+                "Ovogenèse (femme)"
+              ],
+              "rows": [
+                [
+                  "**Lieu et période**",
+                  "Tubes séminifères · **Continue** de la puberté jusqu’à un âge avancé",
+                  "Ovaires (et trompes pour la fin) · **Discontinue**, débute avant la naissance et s’arrête à la **ménopause**"
+                ],
+                [
+                  "**Bilan d’un cyte I ($2n$)**",
+                  "**4 spermatozoïdes** fonctionnels ($n = 23$)",
+                  "**1 seul ovocyte II / ovule** ($n = 23$) + globules polaires non fécondables"
+                ],
+                [
+                  "**Phase de différenciation**",
+                  "**Spermiogenèse** marquée (acrosome, flagelle, perte du cytoplasme)",
+                  "Absente (l’ovocyte accumule au contraire d’importantes réserves cytoplasmiques)"
+                ],
+                [
+                  "**Déroulement de la méiose**",
+                  "Continue sans blocage (durée totale $\\approx 74\\,\\text{jours}$)",
+                  "**2 blocages** : prophase I (jusqu’à l’ovulation) puis **métaphase II** (levée uniquement par la fécondation)"
+                ],
+                [
+                  "**Gamète émis**",
+                  "Spermatozoïde très petit ($\\approx 60\\,\\mu\\text{m}$), mobile, sans réserves",
+                  "Ovocyte II volumineux ($\\approx 120\\,\\mu\\text{m}$), immobile, entouré de la **zone pellucide** et de la corona radiata"
+                ]
+              ]
+            }
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "C’est un grand classique du BAC S2 : au moment de l’**ovulation**, la cellule expulsée par le follicule de De Graaf n’est **pas encore un ovule mûr**, mais un **ovocyte II bloqué en métaphase II** (à $n = 23$ chromosomes **bichromatidiens**, accompagné du 1er globule polaire). Il ne termine sa 2e division de méiose (expulsion du 2e globule polaire) qu’au moment de la **pénétration du spermatozoïde**. Retiens aussi la chronologie exacte du nombre de chromosomes : gonie ($2n$) → cyte I ($2n$) → cyte II ($n$ doubles) → tide / gamète ($n$ simples)."
           }
         ]
       }

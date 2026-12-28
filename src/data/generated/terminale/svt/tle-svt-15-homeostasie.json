@@ -98,7 +98,9 @@
           "titre": "Boucle de rétrocontrôle négatif et les 3 étapes rénales",
           "contenu": [
             "Toute régulation homéostasique fonctionne par **rétrocontrôle négatif** : un **capteur** détecte un écart par rapport à la valeur consigne, un **centre intégrateur** émet un message nerveux ou hormonal vers des **effecteurs** qui corrigent l'écart en sens inverse.",
-            "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin)."
+            "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin).",
+            "L’**homéostasie** (terme introduit par Walter Cannon) désigne la capacité de l’organisme à maintenir constantes les grandeurs physico-chimiques de son milieu intérieur (pH $\\approx 7{,}4$, glycémie $\\approx 1\\,\\text{g/L}$, pression osmotique $\\approx 300\\,\\text{mOsm/L}$, natrémie, température $37\\,^\\circ\\text{C}$) malgré les fluctuations du milieu extérieur. Toute régulation homéostatique fonctionne selon une **boucle de rétrocontrôle négatif** comportant quatre maillons : un **détecteur** (capteur de l’écart par rapport à la valeur de consigne), un **centre intégrateur**, une **voie de commande** (nerveuse ou hormonale) et un **effecteur** qui corrige la perturbation.",
+            "Le **rein** (environ $1$ million de **néphrons** par rein) est l’effecteur principal de l’équilibre hydrominéral et de l’excrétion des déchets azotés. La formation de l’urine définitive s’effectue en trois temps : (1) la **filtration glomérulaire** (ultrafiltration non sélective du plasma sauf grosses protéines, formant $\\approx 180\\,\\text{L/jour}$ d’urine primitive) ; (2) la **réabsorption tubulaire** ($99\\,\\%$ de l’eau, $100\\,\\%$ du glucose sous le seuil de $1{,}8\\,\\text{g/L}$, et réabsorption modulée des ions $Na^+$) ; (3) la **sécrétion tubulaire** active de substances toxiques ($NH_4^+$, $H^+$, médicaments), produisant environ $1{,}5\\,\\text{L/jour}$ d’urine définitive."
           ],
           "schema_ids": [
             "schema-nephron-urine"
@@ -121,7 +123,9 @@
           "titre": "Osmodétection hypothalamique et équilibre hydrominéral",
           "contenu": [
             "En cas de **déshydratation** ou d'ingestion d'aliments très salés, la pression osmotique du plasma augmente : des **osmorécepteurs hypothalamiques** stimulent la libération d'**ADH** par la post-hypophyse. L'ADH insère des canaux à eau (**aquaporines**) dans le tube collecteur → forte réabsorption d'eau → urine peu abondante et concentrée (et sensation de soif).",
-            "Parallèlement, en cas de baisse de natrémie ($[Na^+]$) ou de volémie, le système rénine-angiotensine stimule l'**aldostérone** corticosurrénalienne, qui active la réabsorption de $Na^+$ (et l'excrétion de $K^+$) dans le tube distal."
+            "Parallèlement, en cas de baisse de natrémie ($[Na^+]$) ou de volémie, le système rénine-angiotensine stimule l'**aldostérone** corticosurrénalienne, qui active la réabsorption de $Na^+$ (et l'excrétion de $K^+$) dans le tube distal.",
+            "Sous un climat chaud comme au Sénégal (pertes d’eau par transpiration), la **pression osmotique** du plasma augmente (hyperosmolarité). Les **osmorécepteurs hypothalamiques** sont stimulés : ils déclenchent la sensation de **soif** et la libération par la **posthypophyse** d’**ADH (hormone antidiurétique ou vasopressine)**. L’ADH se fixe sur les cellules des **tubes collecteurs** rénaux, provoque l’insertion d’**aquaporines** dans leur membrane et augmente fortement la **réabsorption d’eau** : l’urine devient peu abondante et très concentrée (diurèse faible), ramenant l’osmolarité à la normale. À l’inverse, après ingestion massive d’eau, la sécrétion d’ADH est inhibée et la diurèse augmente.",
+            "La régulation de la **natrémie** ($[Na^+]$ plasmatique) et de la **volémie** fait intervenir l’**aldostérone**, hormone stéroïde sécrétée par la **corticosurrénale** sous le contrôle du **système rénine-angiotensine** : en cas de baisse de volémie ou de carence en sel, l’aldostérone stimule la réabsorption active de **$Na^+$** (et l’excrétion de $K^+$) au niveau du tube contourné distal et du tube collecteur, entraînant par osmose une rétention d’eau qui restaure le volume sanguin."
           ],
           "encadres_svt": [
             {
@@ -129,7 +133,40 @@
               "titre": "DIABÈTE INSIPIDE vs DIABÈTE SUCRÉ",
               "contenu": "Un déficit en **ADH** provoque un **diabète insipide** (émission massive d'urine très diluée SANS glucose, jusqu'à 10 L/jour), à ne jamais confondre avec le **diabète sucré** (hyperglycémie + glycosurie par défaut d'insuline)."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Régulation hormonale comparée de l’équilibre hydrique (ADH) et sodé (Aldostérone)",
+            "headers": [
+              "Hormone",
+              "Origine sécrétoire",
+              "Stimulus déclencheur",
+              "Cible rénale précise",
+              "Effet sur l’urine et le milieu intérieur"
+            ],
+            "rows": [
+              [
+                "**ADH** (Vasopressine)",
+                "Synthétisée par l’**hypothalamus**, libérée par la **posthypophyse**",
+                "**Hyperosmolarité** plasmatique (déshydratation) ou forte hypovolémie",
+                "**Tube collecteur** (insertion d’aquaporines)",
+                "Réabsorption accrue d’**eau** → urine concentrée, baisse de l’osmolarité"
+              ],
+              [
+                "**Aldostérone**",
+                "**Corticosurrénale** (via système rénine-angiotensine)",
+                "**Hypovolémie**, hypotension rénale ou baisse de natrémie",
+                "**Tube contourné distal** et tube collecteur",
+                "Réabsorption accrue de **$Na^+$** (et eau) + élimination de $K^+$ → hausse de la volémie"
+              ]
+            ]
+          }
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Sache exploiter un graphique de **diurèse** (volume d’urine/min) après ingestion d’eau pure, d’eau salée hypertonique ou injection d’ADH : une **hausse de l’ADH fait chuter la diurèse** (effet *anti*-diurétique), tandis qu’une **lésion hypothalamo-hypophysaire** supprime l’ADH et entraîne une polyurie massive appelée **diabète insipide** (urine très abondante mais **sans glucose**, à ne pas confondre avec le diabète sucré !)."
         }
       ]
     }

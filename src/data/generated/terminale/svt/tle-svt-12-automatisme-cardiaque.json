@@ -32,10 +32,22 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Anatomie du cœur et localisation du tissu nodal\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"275\" fill=\"#ffffff\"/>\n  <!-- Silhouette cœur -->\n  <path d=\"M 250 62 C 218 46 178 72 184 118 C 190 166 238 214 294 248 C 350 214 398 166 404 118 C 410 72 370 46 338 62 C 318 72 308 82 294 82 C 280 82 270 72 250 62 Z\" fill=\"#f6c9d2\" stroke=\"#9c4252\" stroke-width=\"2.2\"/>\n  <!-- Cavités simplifiées -->\n  <path d=\"M 206 112 C 204 82 238 72 276 86 L 276 126 L 206 126 Z\" fill=\"#fde8ec\" stroke=\"#b86b7a\" stroke-width=\"1.3\"/>\n  <path d=\"M 382 112 C 384 82 350 72 312 86 L 312 126 L 382 126 Z\" fill=\"#fde8ec\" stroke=\"#b86b7a\" stroke-width=\"1.3\"/>\n  <path d=\"M 212 138 L 280 138 L 284 226 C 242 198 216 168 212 138 Z\" fill=\"#fce0e5\" stroke=\"#b86b7a\" stroke-width=\"1.3\"/>\n  <path d=\"M 376 138 L 308 138 L 304 226 C 346 198 372 168 376 138 Z\" fill=\"#fce0e5\" stroke=\"#b86b7a\" stroke-width=\"1.3\"/>\n  <!-- 1. Nœud sinusal (Keith-Flack) dans OD -->\n  <circle cx=\"232\" cy=\"88\" r=\"9\" fill=\"#b07c22\" stroke=\"#734c10\" stroke-width=\"1.6\"/>\n  <!-- Voies internodales -->\n  <path d=\"M 238 94 C 254 108 268 116 282 124\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"2.2\" stroke-dasharray=\"4 2\"/>\n  <!-- 2. Nœud septal (Aschoff-Tawara) -->\n  <circle cx=\"288\" cy=\"128\" r=\"8\" fill=\"#0f766e\" stroke=\"#094d48\" stroke-width=\"1.6\"/>\n  <!-- 3. Faisceau de His + 2 branches -->\n  <path d=\"M 294 136 L 294 166 M 294 166 L 274 214 M 294 166 L 314 214\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3\"/>\n  <!-- 4. Réseau de Purkinje -->\n  <path d=\"M 274 214 C 250 202 228 182 218 156 M 314 214 C 338 202 360 182 370 156\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.2\" stroke-dasharray=\"5 2\"/>\n  <!-- Labels OD / OG / VD / VG -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#8c4a58\" text-anchor=\"middle\">\n    <text x=\"256\" y=\"108\">OD</text><text x=\"346\" y=\"108\">OG</text>\n    <text x=\"252\" y=\"174\">VD</text><text x=\"338\" y=\"174\">VG</text>\n  </g>\n  <!-- Légendes 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <line x1=\"224\" y1=\"84\" x2=\"148\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"136\" cy=\"58\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b07c22\" stroke-width=\"1.5\"/>\n    <text x=\"136\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b07c22\">1</text>\n    <text x=\"120\" y=\"62\" text-anchor=\"end\" class=\"svt-label-text\">Nœud sinusal (70–80 bpm)</text>\n\n    <line x1=\"296\" y1=\"128\" x2=\"462\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"474\" cy=\"96\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n    <text x=\"474\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">2</text>\n    <text x=\"490\" y=\"100\" class=\"svt-label-text\">Nœud septal (≈ 50 bpm)</text>\n\n    <line x1=\"304\" y1=\"166\" x2=\"462\" y2=\"156\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"474\" cy=\"156\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.5\"/>\n    <text x=\"474\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"490\" y=\"160\" class=\"svt-label-text\">Faisceau de His (2 branches)</text>\n\n    <line x1=\"362\" y1=\"188\" x2=\"462\" y2=\"216\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"474\" cy=\"216\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.5\"/>\n    <text x=\"474\" y=\"220\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"490\" y=\"220\" class=\"svt-label-text\">Réseau de Purkinje (≈ 30 bpm)</text>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "label": "nœud sinusal de Keith et Flack (oreillette droite, pacemaker naturel : 70–80 battements/min)" },
-        { "num": 2, "label": "nœud septal d'Aschoff-Tawara (cloison auriculo-ventriculaire, rythme propre ≈ 50/min)" },
-        { "num": 3, "label": "faisceau de His se divisant en deux branches dans le septum interventriculaire" },
-        { "num": 4, "label": "réseau de Purkinje propageant rapidement l'excitation aux ventricules (rythme propre ≈ 30/min)" }
+        {
+          "num": 1,
+          "label": "nœud sinusal de Keith et Flack (oreillette droite, pacemaker naturel : 70–80 battements/min)"
+        },
+        {
+          "num": 2,
+          "label": "nœud septal d'Aschoff-Tawara (cloison auriculo-ventriculaire, rythme propre ≈ 50/min)"
+        },
+        {
+          "num": 3,
+          "label": "faisceau de His se divisant en deux branches dans le septum interventriculaire"
+        },
+        {
+          "num": 4,
+          "label": "réseau de Purkinje propageant rapidement l'excitation aux ventricules (rythme propre ≈ 30/min)"
+        }
       ]
     },
     {
@@ -44,28 +56,52 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 205\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tracé d'un électrocardiogramme normal P QRS T\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"205\" fill=\"#ffffff\"/>\n  <line x1=\"40\" y1=\"140\" x2=\"700\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <!-- Tracé ECG -->\n  <path d=\"M 44 140 L 140 140 C 154 140 162 114 176 114 C 190 114 198 140 212 140 L 266 140 L 278 156 L 298 34 L 316 168 L 328 140 L 424 140 C 446 140 462 96 486 96 C 510 96 526 140 548 140 L 690 140\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.8\"/>\n  <!-- Pastilles 1, 2, 3 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" text-anchor=\"middle\">\n    <circle cx=\"176\" cy=\"92\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"176\" y=\"96\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"176\" y=\"72\" font-weight=\"700\" fill=\"#1e3a6e\" class=\"svt-label-text\">Onde P (dépol. oreillettes)</text>\n\n    <circle cx=\"338\" cy=\"42\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/>\n    <text x=\"338\" y=\"46\" font-weight=\"700\" fill=\"#b83b2a\">2</text>\n    <text x=\"354\" y=\"46\" text-anchor=\"start\" font-weight=\"700\" fill=\"#b83b2a\" class=\"svt-label-text\">Complexe QRS (dépol. ventricules)</text>\n\n    <circle cx=\"486\" cy=\"72\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n    <text x=\"486\" y=\"76\" font-weight=\"700\" fill=\"#0f766e\">3</text>\n    <text x=\"486\" y=\"52\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">Onde T (repol. ventricules)</text>\n\n    <text x=\"298\" y=\"190\" font-weight=\"700\" fill=\"#475569\">Systole ventriculaire</text>\n    <text x=\"610\" y=\"190\" font-weight=\"700\" fill=\"#475569\">Diastole générale</text>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "label": "onde P : dépolarisation des oreillettes précédant la systole auriculaire" },
-        { "num": 2, "label": "complexe QRS : dépolarisation rapide des ventricules déclenchant la systole ventriculaire" },
-        { "num": 3, "label": "onde T : repolarisation des ventricules marquant le début de la diastole" }
+        {
+          "num": 1,
+          "label": "onde P : dépolarisation des oreillettes précédant la systole auriculaire"
+        },
+        {
+          "num": 2,
+          "label": "complexe QRS : dépolarisation rapide des ventricules déclenchant la systole ventriculaire"
+        },
+        {
+          "num": 3,
+          "label": "onde T : repolarisation des ventricules marquant le début de la diastole"
+        }
       ]
     }
   ],
   "diagnostic_quiz": [
     {
       "question": "Quel élément du tissu nodal joue le rôle d'entraîneur naturel (pacemaker) du cœur humain ?",
-      "options": ["Le faisceau de His", "Le nœud sinusal (de Keith et Flack)", "Le réseau de Purkinje", "Le bulbe rachidien"],
+      "options": [
+        "Le faisceau de His",
+        "Le nœud sinusal (de Keith et Flack)",
+        "Le réseau de Purkinje",
+        "Le bulbe rachidien"
+      ],
       "correctIndex": 1,
       "explanation": "Le nœud sinusal possède la fréquence spontanée la plus élevée (~70–80 bpm) et impose son rythme à tout le cœur."
     },
     {
       "question": "À quel événement électrique correspond le complexe QRS sur un électrocardiogramme ?",
-      "options": ["Dépolarisation des oreillettes", "Dépolarisation des ventricules", "Repolarisation des ventricules", "Arrêt cardiaque"],
+      "options": [
+        "Dépolarisation des oreillettes",
+        "Dépolarisation des ventricules",
+        "Repolarisation des ventricules",
+        "Arrêt cardiaque"
+      ],
       "correctIndex": 1,
       "explanation": "Le complexe QRS correspond à la dépolarisation ventriculaire qui déclenche la systole ventriculaire."
     },
     {
       "question": "Pourquoi le muscle cardiaque ne peut-il jamais être tétanisé ?",
-      "options": ["Parce qu'il n'a pas d'ATP", "Parce que sa période réfractaire absolue est très longue (presque égale à la durée de la systole)", "Parce qu'il n'a pas de myosine", "Parce qu'il ne possède pas de Ca2+"],
+      "options": [
+        "Parce qu'il n'a pas d'ATP",
+        "Parce que sa période réfractaire absolue est très longue (presque égale à la durée de la systole)",
+        "Parce qu'il n'a pas de myosine",
+        "Parce qu'il ne possède pas de Ca2+"
+      ],
       "correctIndex": 1,
       "explanation": "La longue période réfractaire absolue (~250 ms) empêche toute sommation des contractions et protège la fonction de pompe."
     }
@@ -79,7 +115,8 @@
           "titre": "Expériences de cœur isolé et ligatures de Stannius",
           "contenu": [
             "Un cœur de grenouille ou de Mammifère isolé de tout nerf et perfusé avec un liquide physiologique oxygéné à bonne température continue de battre spontanément : l'automatisme cardiaque est **myogénique** (il naît dans le cœur lui-même, sans besoin du système nerveux).",
-            "Les **ligatures de Stannius** chez la grenouille (ou la destruction sélective chez les Mammifères) localisent l'origine de ce rythme : en séparant le sinus veineux (équivalent du **nœud sinusal**) du reste du cœur, le sinus continue de battre à sa fréquence rapide normale, tandis que les oreillettes et le ventricule s'arrêtent puis reprennent à un rythme nettement plus lent."
+            "Les **ligatures de Stannius** chez la grenouille (ou la destruction sélective chez les Mammifères) localisent l'origine de ce rythme : en séparant le sinus veineux (équivalent du **nœud sinusal**) du reste du cœur, le sinus continue de battre à sa fréquence rapide normale, tandis que les oreillettes et le ventricule s'arrêtent puis reprennent à un rythme nettement plus lent.",
+            "Les expériences classiques des **ligatures de Stannius** chez la grenouille localisent précisément le centre de l’automatisme cardiaque : la **1re ligature** (entre le sinus veineux et l’oreillette droite) arrête les oreillettes et le ventricule tandis que le sinus veineux continue de battre normalement ; la **2e ligature** (entre oreillettes et ventricule) réveille le ventricule qui reprend un rythme plus lent (automatisme ventriculaire secondaire). Chez les mammifères, un cœur isolé perfusé par du liquide de Ringer oxygéné à $37\\,^\\circ\\text{C}$ continue de battre spontanément pendant des heures, démontrant le caractère **myogénique** de l’automatisme."
           ]
         }
       ]
@@ -92,9 +129,12 @@
           "titre": "Hiérarchie des fréquences et rôle du nœud sinusal",
           "contenu": [
             "Le **tissu nodal** est constitué de cellules myocardiques spécialisées capables de se dépolariser spontanément et rythmiquement (**potentiel pacemaker**). Il comprend, dans l'ordre de propagation de l'onde excitatrice : (1) le **nœud sinusal** (Keith et Flack, oreillette droite, fréquence propre **$70$ à $80\\text{ bpm}$**) ; (2) le **nœud septal** (Aschoff-Tawara, **$50\\text{ bpm}$**) qui introduit un bref délai permettant aux oreillettes de se vider avant la contraction ventriculaire ; (3) le **faisceau de His** ; (4) le **réseau de Purkinje** (**$30\\text{ bpm}$**).",
-            "Le nœud sinusal ayant la fréquence la plus élevée, il impose son rythme à l'ensemble du cœur (**rythme sinusal**). Si le faisceau de His est lésé (bloc auriculo-ventriculaire), les ventricules se dissocient des oreillettes et battent lentement à environ $30\\text{ bpm}$."
+            "Le nœud sinusal ayant la fréquence la plus élevée, il impose son rythme à l'ensemble du cœur (**rythme sinusal**). Si le faisceau de His est lésé (bloc auriculo-ventriculaire), les ventricules se dissocient des oreillettes et battent lentement à environ $30\\text{ bpm}$.",
+            "Le **tissu nodal** (cellules myocardiques embryonnaires douées de dépolarisation diastolique spontanée) impose une hiérarchie stricte des fréquences : le **nœud sinusal** (Keith et Flack, dans l’oreillette droite) impose son rythme rapide ($70\\text{ à }80\\,\\text{battements/min}$, « pacemaker » naturel) ; l’excitation gagne les deux oreillettes puis le **nœud septal** (Aschoff-Tawara, rythme propre $40\\text{ à }50\\,\\text{bpm}$) qui marque un léger délai afin que les oreillettes se vident avant la contraction ventriculaire, avant de descendre rapidement par le **faisceau de His** et le **réseau de Purkinje** ($20\\text{ à }30\\,\\text{bpm}$) dans les parois ventriculaires."
           ],
-          "schema_ids": ["schema-tissu-nodal"],
+          "schema_ids": [
+            "schema-tissu-nodal"
+          ],
           "encadres_svt": [
             {
               "type": "definition",
@@ -102,6 +142,13 @@
               "contenu": "Le potentiel d'action cardiaque présente un long plateau calcique ($\\approx 250\\text{ ms}$) qui impose une **très longue période réfractaire absolue** : le cœur est donc **intétanisable** (garantissant toujours une diastole de remplissage entre deux systoles)."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Ne confonds jamais **automatisme cardiaque** (qui est **intrinsèque et myogénique**, assuré par le tissu nodal sans intervention nerveuse) et **régulation de l’activité cardiaque** (qui est **extrinsèque**, assurée par le système nerveux autonome et les hormones pour adapter le rythme aux besoins). Retiens aussi pourquoi le cœur ne peut jamais être tétanisé : son potentiel d’action présente un **plateau calcique** prolongé, entraînant une période réfractaire presque aussi longue que la contraction elle-même."
         }
       ]
     },
@@ -112,16 +159,54 @@
           "numero": "A",
           "titre": "Interprétation des ondes P, QRS et T",
           "contenu": [
-            "Une **révolution cardiaque** dure environ $0{,}8\\text{ s}$ au repos ($75\\text{ bpm}$) et comprend la **systole auriculaire** ($0{,}1\\text{ s}$), la **systole ventriculaire** ($0{,}3\\text{ s}$) et la **diastole générale** ($0{,}4\\text{ s}$). L'**électrocardiogramme (ECG)** enregistre à la surface de la peau les phénomènes électriques qui précèdent chaque contraction : **onde P** (dépolarisation auriculaire), **complexe QRS** (dépolarisation ventriculaire) et **onde T** (repolarisation ventriculaire)."
+            "Une **révolution cardiaque** dure environ $0{,}8\\text{ s}$ au repos ($75\\text{ bpm}$) et comprend la **systole auriculaire** ($0{,}1\\text{ s}$), la **systole ventriculaire** ($0{,}3\\text{ s}$) et la **diastole générale** ($0{,}4\\text{ s}$). L'**électrocardiogramme (ECG)** enregistre à la surface de la peau les phénomènes électriques qui précèdent chaque contraction : **onde P** (dépolarisation auriculaire), **complexe QRS** (dépolarisation ventriculaire) et **onde T** (repolarisation ventriculaire).",
+            "Une **révolution cardiaque** (durée $\\approx 0{,}8\\,\\text{s}$ au repos) comprend trois phases : la **systole auriculaire** ($0{,}1\\,\\text{s}$, contraction des oreillettes), la **systole ventriculaire** ($0{,}3\\,\\text{s}$, éjection du sang dans l’aorte et l’artère pulmonaire) et la **diastole générale** ($0{,}4\\,\\text{s}$, repos et remplissage passif). L’**électrocardiogramme (ECG)** enregistre les phénomènes électriques qui précèdent chaque contraction : l’**onde P** traduit la dépolarisation des oreillettes, le **complexe QRS** la dépolarisation rapide des ventricules, et l’**onde T** la repolarisation ventriculaire. La longue **période réfractaire** du myocarde ($\\approx 250\\,\\text{ms}$) rend le cœur **intétanisable**, condition vitale de son fonctionnement en pompe."
           ],
-          "schema_ids": ["schema-ecg-normal"],
+          "schema_ids": [
+            "schema-ecg-normal"
+          ],
           "encadres_svt": [
             {
               "type": "synthese",
               "titre": "CALCUL DE LA FRÉQUENCE CARDIAQUE SUR UN ECG",
               "contenu": "Si l'intervalle $R - R$ entre deux complexes QRS vaut $T$ (en secondes), la fréquence cardiaque en battements par minute (bpm) est donnée par : $f = \\frac{60}{T}$."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Correspondance entre ondes de l’ECG, tissu nodal et phases mécaniques de la révolution cardiaque",
+            "headers": [
+              "Onde / Intervalle ECG",
+              "Phénomène électrique",
+              "Structure nodale impliquée",
+              "Événement mécanique associé"
+            ],
+            "rows": [
+              [
+                "**Onde P**",
+                "Dépolarisation des oreillettes",
+                "Nœud sinusal (Keith-Flack)",
+                "Déclenche la **systole auriculaire** ($0{,}1\\,\\text{s}$)"
+              ],
+              [
+                "**Intervalle PR**",
+                "Conduction auriculo-ventriculaire",
+                "Nœud septal (Aschoff-Tawara)",
+                "Délai permettant la vidange complète des oreillettes"
+              ],
+              [
+                "**Complexe QRS**",
+                "Dépolarisation rapide des ventricules",
+                "Faisceau de His + réseau de Purkinje",
+                "Déclenche la **systole ventriculaire** ($0{,}3\\,\\text{s}$)"
+              ],
+              [
+                "**Onde T**",
+                "Repolarisation des ventricules",
+                "Myocarde ventriculaire",
+                "Début de la **diastole générale** ($0{,}4\\,\\text{s}$, remplissage)"
+              ]
+            ]
+          }
         }
       ]
     }
@@ -131,12 +216,30 @@
     "La Leçon 13 explique comment le système nerveux et les hormones adaptent en permanence cette activité cardiaque pour réguler la **pression artérielle**."
   ],
   "vocabulaire": [
-    { "mot": "Automatisme myogénique", "sens": "capacité intrinsèque du cœur à se contracter rythmiquement sans intervention nerveuse" },
-    { "mot": "Tissu nodal", "sens": "ensemble des cellules cardiaques automatiques (nœud sinusal, nœud septal, faisceau de His, Purkinje)" },
-    { "mot": "Nœud sinusal", "sens": "pacemaker naturel situé dans l'oreillette droite imposant le rythme sinusal (70–80 bpm)" },
-    { "mot": "Systole / Diastole", "sens": "phases respectives de contraction (éjection) et de relâchement (remplissage) des cavités cardiaques" },
-    { "mot": "Électrocardiogramme (ECG)", "sens": "enregistrement cutané des phénomènes électriques du cœur (ondes P, QRS et T)" },
-    { "mot": "Intétanisabilité", "sens": "impossibilité de tétaniser le myocarde grâce à sa très longue période réfractaire absolue" }
+    {
+      "mot": "Automatisme myogénique",
+      "sens": "capacité intrinsèque du cœur à se contracter rythmiquement sans intervention nerveuse"
+    },
+    {
+      "mot": "Tissu nodal",
+      "sens": "ensemble des cellules cardiaques automatiques (nœud sinusal, nœud septal, faisceau de His, Purkinje)"
+    },
+    {
+      "mot": "Nœud sinusal",
+      "sens": "pacemaker naturel situé dans l'oreillette droite imposant le rythme sinusal (70–80 bpm)"
+    },
+    {
+      "mot": "Systole / Diastole",
+      "sens": "phases respectives de contraction (éjection) et de relâchement (remplissage) des cavités cardiaques"
+    },
+    {
+      "mot": "Électrocardiogramme (ECG)",
+      "sens": "enregistrement cutané des phénomènes électriques du cœur (ondes P, QRS et T)"
+    },
+    {
+      "mot": "Intétanisabilité",
+      "sens": "impossibilité de tétaniser le myocarde grâce à sa très longue période réfractaire absolue"
+    }
   ],
   "exercices": [
     {
@@ -211,18 +314,138 @@
     }
   ],
   "quiz": [
-    { "question": "Que signifie « automatisme myogénique » du cœur ?", "options": ["Commandé volontairement par le cortex", "Naissant spontanément dans le tissu musculaire cardiaque lui-même", "Dépendant uniquement des poumons", "Uniquement présent pendant le sport"], "correctIndex": 1, "explanation": "Un cœur isolé perfusé continue de battre sans nerf grâce au tissu nodal." },
-    { "question": "Où est situé le nœud sinusal (de Keith et Flack) ?", "options": ["Dans le ventricule gauche", "Dans la paroi de l'oreillette droite", "Dans le bulbe rachidien", "Dans l'aorte"], "correctIndex": 1, "explanation": "Le nœud sinusal siège dans la paroi supérieure de l'oreillette droite." },
-    { "question": "Quelle est la fréquence propre approximative du nœud sinusal au repos ?", "options": ["30 bpm", "50 bpm", "70 à 80 bpm", "180 bpm"], "correctIndex": 2, "explanation": "C'est la fréquence la plus rapide du tissu nodal, qui s'impose aux autres étages." },
-    { "question": "Quel est le rôle fonctionnel du bref délai introduit par le nœud septal ?", "options": ["Arrêter le cœur", "Permettre aux oreillettes de finir de se vider avant la systole ventriculaire", "Empêcher le sang d'entrer", "Accélérer l'onde T"], "correctIndex": 1, "explanation": "Ce délai synchronise le remplissage optimal des ventricules avant leur contraction." },
-    { "question": "Sur un ECG normal, que représente l'onde P ?", "options": ["La dépolarisation des oreillettes", "La dépolarisation des ventricules", "La repolarisation des ventricules", "La fermeture de l'aorte"], "correctIndex": 0, "explanation": "L'onde P précède immédiatement la systole auriculaire." },
-    { "question": "Sur un ECG normal, que représente l'onde T ?", "options": ["La dépolarisation auriculaire", "La repolarisation des ventricules", "La contraction de l'aorte", "L'artefact de stimulation"], "correctIndex": 1, "explanation": "L'onde T correspond à la repolarisation ventriculaire." },
-    { "question": "Si l'intervalle R-R vaut 0,6 s, quelle est la fréquence cardiaque ?", "options": ["60 bpm", "75 bpm", "100 bpm", "120 bpm"], "correctIndex": 2, "explanation": "$f = 60 / 0{,}6 = 100\\text{ bpm}$." },
-    { "question": "Que prouve la section complète du faisceau de His ?", "options": ["Le cœur s'arrête définitivement", "Les oreillettes battent à ~75 bpm et les ventricules se dissocient à ~30 bpm", "Le cœur bat à 200 bpm", "L'ECG disparaît"], "correctIndex": 1, "explanation": "Les ventricules adoptent le rythme lent du réseau de Purkinje (~30 bpm)." },
-    { "question": "Pourquoi le myocarde est-il intétanisable ?", "options": ["Son PA est très court (1 ms)", "Sa période réfractaire absolue est très longue (~250 ms)", "Il ne contient pas de Ca2+", "Il n'a pas de mitochondries"], "correctIndex": 1, "explanation": "La longue PRA interdit la sommation des systoles." },
-    { "question": "Quelle est la durée moyenne d'une révolution cardiaque au repos (75 bpm) ?", "options": ["0,1 s", "0,8 s", "2,0 s", "5,0 s"], "correctIndex": 1, "explanation": "$T = 60 / 75 = 0{,}8\\text{ s}$ (0,1 s systole auriculaire + 0,3 s systole ventriculaire + 0,4 s diastole générale)." },
-    { "question": "Que fait le réseau de Purkinje ?", "options": ["Il fabrique le sang", "Il diffuse rapidement l'excitation électrique dans toute la paroi des ventricules", "Il ralentit les oreillettes", "Il ferme les valvules"], "correctIndex": 1, "explanation": "Il assure une contraction quasi simultanée des deux ventricules." },
-    { "question": "Durant quelle phase de la révolution cardiaque le cœur se repose-t-il et se remplit-il passivement ?", "options": ["Systole auriculaire", "Systole ventriculaire", "Diastole générale", "Complexe QRS"], "correctIndex": 2, "explanation": "La diastole générale (0,4 s) permet le remplissage passif et la récupération du myocarde." }
+    {
+      "question": "Que signifie « automatisme myogénique » du cœur ?",
+      "options": [
+        "Commandé volontairement par le cortex",
+        "Naissant spontanément dans le tissu musculaire cardiaque lui-même",
+        "Dépendant uniquement des poumons",
+        "Uniquement présent pendant le sport"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un cœur isolé perfusé continue de battre sans nerf grâce au tissu nodal."
+    },
+    {
+      "question": "Où est situé le nœud sinusal (de Keith et Flack) ?",
+      "options": [
+        "Dans le ventricule gauche",
+        "Dans la paroi de l'oreillette droite",
+        "Dans le bulbe rachidien",
+        "Dans l'aorte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le nœud sinusal siège dans la paroi supérieure de l'oreillette droite."
+    },
+    {
+      "question": "Quelle est la fréquence propre approximative du nœud sinusal au repos ?",
+      "options": [
+        "30 bpm",
+        "50 bpm",
+        "70 à 80 bpm",
+        "180 bpm"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est la fréquence la plus rapide du tissu nodal, qui s'impose aux autres étages."
+    },
+    {
+      "question": "Quel est le rôle fonctionnel du bref délai introduit par le nœud septal ?",
+      "options": [
+        "Arrêter le cœur",
+        "Permettre aux oreillettes de finir de se vider avant la systole ventriculaire",
+        "Empêcher le sang d'entrer",
+        "Accélérer l'onde T"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ce délai synchronise le remplissage optimal des ventricules avant leur contraction."
+    },
+    {
+      "question": "Sur un ECG normal, que représente l'onde P ?",
+      "options": [
+        "La dépolarisation des oreillettes",
+        "La dépolarisation des ventricules",
+        "La repolarisation des ventricules",
+        "La fermeture de l'aorte"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'onde P précède immédiatement la systole auriculaire."
+    },
+    {
+      "question": "Sur un ECG normal, que représente l'onde T ?",
+      "options": [
+        "La dépolarisation auriculaire",
+        "La repolarisation des ventricules",
+        "La contraction de l'aorte",
+        "L'artefact de stimulation"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'onde T correspond à la repolarisation ventriculaire."
+    },
+    {
+      "question": "Si l'intervalle R-R vaut 0,6 s, quelle est la fréquence cardiaque ?",
+      "options": [
+        "60 bpm",
+        "75 bpm",
+        "100 bpm",
+        "120 bpm"
+      ],
+      "correctIndex": 2,
+      "explanation": "$f = 60 / 0{,}6 = 100\\text{ bpm}$."
+    },
+    {
+      "question": "Que prouve la section complète du faisceau de His ?",
+      "options": [
+        "Le cœur s'arrête définitivement",
+        "Les oreillettes battent à ~75 bpm et les ventricules se dissocient à ~30 bpm",
+        "Le cœur bat à 200 bpm",
+        "L'ECG disparaît"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ventricules adoptent le rythme lent du réseau de Purkinje (~30 bpm)."
+    },
+    {
+      "question": "Pourquoi le myocarde est-il intétanisable ?",
+      "options": [
+        "Son PA est très court (1 ms)",
+        "Sa période réfractaire absolue est très longue (~250 ms)",
+        "Il ne contient pas de Ca2+",
+        "Il n'a pas de mitochondries"
+      ],
+      "correctIndex": 1,
+      "explanation": "La longue PRA interdit la sommation des systoles."
+    },
+    {
+      "question": "Quelle est la durée moyenne d'une révolution cardiaque au repos (75 bpm) ?",
+      "options": [
+        "0,1 s",
+        "0,8 s",
+        "2,0 s",
+        "5,0 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "$T = 60 / 75 = 0{,}8\\text{ s}$ (0,1 s systole auriculaire + 0,3 s systole ventriculaire + 0,4 s diastole générale)."
+    },
+    {
+      "question": "Que fait le réseau de Purkinje ?",
+      "options": [
+        "Il fabrique le sang",
+        "Il diffuse rapidement l'excitation électrique dans toute la paroi des ventricules",
+        "Il ralentit les oreillettes",
+        "Il ferme les valvules"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il assure une contraction quasi simultanée des deux ventricules."
+    },
+    {
+      "question": "Durant quelle phase de la révolution cardiaque le cœur se repose-t-il et se remplit-il passivement ?",
+      "options": [
+        "Systole auriculaire",
+        "Systole ventriculaire",
+        "Diastole générale",
+        "Complexe QRS"
+      ],
+      "correctIndex": 2,
+      "explanation": "La diastole générale (0,4 s) permet le remplissage passif et la récupération du myocarde."
+    }
   ],
   "fiche_memo": [
     "Automatisme cardiaque = myogénique (intrinsèque au cœur, prouvé sur cœur isolé perfusé et par les ligatures de Stannius).",
@@ -232,20 +455,64 @@
     "Intétanisabilité : due au plateau calcique du PA cardiaque créant une très longue période réfractaire absolue (~250 ms)."
   ],
   "lexique": [
-    { "terme": "Tissu nodal", "definition": "Tissu myocardique spécialisé doué d'automatisme qui génère et conduit l'excitation électrique cardiaque." },
-    { "terme": "Nœud sinusal", "definition": "Pacemaker physiologique du cœur situé dans l'oreillette droite (70–80 bpm)." },
-    { "terme": "Faisceau de His", "definition": "Seule voie conductrice électrique entre oreillettes et ventricules." },
-    { "terme": "ECG", "definition": "Électrocardiogramme : enregistrement cutané des ondes électriques P, QRS et T du cœur." },
-    { "terme": "Systole / Diastole", "definition": "Contraction (systole) et relâchement (diastole) des cavités cardiaques." },
-    { "terme": "Bloc auriculo-ventriculaire", "definition": "Interruption de la conduction entre oreillettes et ventricules provoquant une bradycardie ventriculaire (~30 bpm)." }
+    {
+      "terme": "Tissu nodal",
+      "definition": "Tissu myocardique spécialisé doué d'automatisme qui génère et conduit l'excitation électrique cardiaque."
+    },
+    {
+      "terme": "Nœud sinusal",
+      "definition": "Pacemaker physiologique du cœur situé dans l'oreillette droite (70–80 bpm)."
+    },
+    {
+      "terme": "Faisceau de His",
+      "definition": "Seule voie conductrice électrique entre oreillettes et ventricules."
+    },
+    {
+      "terme": "ECG",
+      "definition": "Électrocardiogramme : enregistrement cutané des ondes électriques P, QRS et T du cœur."
+    },
+    {
+      "terme": "Systole / Diastole",
+      "definition": "Contraction (systole) et relâchement (diastole) des cavités cardiaques."
+    },
+    {
+      "terme": "Bloc auriculo-ventriculaire",
+      "definition": "Interruption de la conduction entre oreillettes et ventricules provoquant une bradycardie ventriculaire (~30 bpm)."
+    }
   ],
   "flashcards": [
-    { "tag": "Tissu nodal", "front": "Citer les 4 constituants du tissu nodal dans l'ordre avec leurs fréquences propres.", "back": "1. Nœud sinusal (70–80 bpm, pacemaker) → 2. Nœud septal (50 bpm) → 3. Faisceau de His → 4. Réseau de Purkinje (30 bpm)." },
-    { "tag": "ECG", "front": "À quoi correspondent les ondes P, QRS et T sur un ECG ?", "back": "P = dépolarisation des oreillettes ; QRS = dépolarisation des ventricules ; T = repolarisation des ventricules." },
-    { "tag": "Calcul", "front": "Comment calculer la fréquence cardiaque en bpm à partir de l'intervalle R-R ?", "back": "f = 60 / T (avec T en secondes ; ex. T = 0,8 s → 75 bpm)." },
-    { "tag": "Myocarde", "front": "Pourquoi le cœur ne peut-il jamais être tétanisé ?", "back": "Parce que sa période réfractaire absolue (~250 ms) est presque aussi longue que la systole, empêchant toute fusion de contractions." },
-    { "tag": "Stannius", "front": "Que démontrent les ligatures de Stannius chez la grenouille ?", "back": "Elles démontrent que le sinus veineux (nœud sinusal) est le pacemaker principal et qu'il existe des centres d'automatisme secondaires plus lents." },
-    { "tag": "Clinique", "front": "Que se passe-t-il en cas de bloc complet du faisceau de His ?", "back": "Dissociation auriculo-ventriculaire : oreillettes à ~75 bpm, ventricules lents à ~30 bpm (indication de pacemaker artificiel)." }
+    {
+      "tag": "Tissu nodal",
+      "front": "Citer les 4 constituants du tissu nodal dans l'ordre avec leurs fréquences propres.",
+      "back": "1. Nœud sinusal (70–80 bpm, pacemaker) → 2. Nœud septal (50 bpm) → 3. Faisceau de His → 4. Réseau de Purkinje (30 bpm)."
+    },
+    {
+      "tag": "ECG",
+      "front": "À quoi correspondent les ondes P, QRS et T sur un ECG ?",
+      "back": "P = dépolarisation des oreillettes ; QRS = dépolarisation des ventricules ; T = repolarisation des ventricules."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calculer la fréquence cardiaque en bpm à partir de l'intervalle R-R ?",
+      "back": "f = 60 / T (avec T en secondes ; ex. T = 0,8 s → 75 bpm)."
+    },
+    {
+      "tag": "Myocarde",
+      "front": "Pourquoi le cœur ne peut-il jamais être tétanisé ?",
+      "back": "Parce que sa période réfractaire absolue (~250 ms) est presque aussi longue que la systole, empêchant toute fusion de contractions."
+    },
+    {
+      "tag": "Stannius",
+      "front": "Que démontrent les ligatures de Stannius chez la grenouille ?",
+      "back": "Elles démontrent que le sinus veineux (nœud sinusal) est le pacemaker principal et qu'il existe des centres d'automatisme secondaires plus lents."
+    },
+    {
+      "tag": "Clinique",
+      "front": "Que se passe-t-il en cas de bloc complet du faisceau de His ?",
+      "back": "Dissociation auriculo-ventriculaire : oreillettes à ~75 bpm, ventricules lents à ~30 bpm (indication de pacemaker artificiel)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  }
 }
