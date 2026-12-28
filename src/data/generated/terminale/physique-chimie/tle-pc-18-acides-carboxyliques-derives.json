@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le nom de l’ester $\\text{CH}_3\\text{—COO—CH}_2\\text{—CH}_3$ ?",
-      "options": ["Propanoate de méthyle", "Éthanoate d’éthyle", "Méthanoate de propyle", "Éthanoate de méthyle"],
+      "options": [
+        "Propanoate de méthyle",
+        "Éthanoate d’éthyle",
+        "Méthanoate de propyle",
+        "Éthanoate de méthyle"
+      ],
       "correctIndex": 1,
       "explanation": "Partie acide ($2$ C) = éthanoate ; partie alcool ($2$ C) = d’éthyle $\\implies$ éthanoate d’éthyle."
     },
     {
       "question": "Quelles sont les trois caractéristiques de la réaction d’estérification directe entre un acide et un alcool ?",
-      "options": ["Rapide, totale, exothermique", "Lente, limitée (réversible) et athermique", "Rapide, limitée, endothermique", "Lente, totale, exothermique"],
+      "options": [
+        "Rapide, totale, exothermique",
+        "Lente, limitée (réversible) et athermique",
+        "Rapide, limitée, endothermique",
+        "Lente, totale, exothermique"
+      ],
       "correctIndex": 1,
       "explanation": "L’estérification directe est lente, limitée par l’hydrolyse et athermique ($\\Delta H \\approx 0$)."
     },
     {
       "question": "Comment rendre la synthèse d’un ester RAPIDE et TOTALE ?",
-      "options": ["En ajoutant de l’eau", "En remplaçant l’acide carboxylique par un chlorure d’acyle ou un anhydride d’acide", "En refroidissant le mélange", "En utilisant un alcool tertiaire"],
+      "options": [
+        "En ajoutant de l’eau",
+        "En remplaçant l’acide carboxylique par un chlorure d’acyle ou un anhydride d’acide",
+        "En refroidissant le mélange",
+        "En utilisant un alcool tertiaire"
+      ],
       "correctIndex": 1,
       "explanation": "Chlorure d’acyle + alcool ou anhydride + alcool donnent des réactions rapides et totales ($\\eta \\approx 100\\,\\%$)."
     }
@@ -53,13 +68,43 @@
             "Maîtrisez parfaitement la reconnaissance et le nom de chaque dérivé :"
           ],
           "tableau": {
-            "headers": ["Famille", "Formule générale", "Nomenclature IUPAC", "Exemple"],
+            "headers": [
+              "Famille",
+              "Formule générale",
+              "Nomenclature IUPAC",
+              "Exemple"
+            ],
             "rows": [
-              ["Acide carboxylique", "$\\text{R—COOH}$", "Acide …oïque", "$\\text{CH}_3\\text{COOH}$ : acide éthanoïque"],
-              ["Ester", "$\\text{R—COO—R'}$", "…oate de …yle", "$\\text{HCOOCH}_3$ : méthanoate de méthyle"],
-              ["Chlorure d’acyle", "$\\text{R—COCl}$", "Chlorure de …oyle", "$\\text{CH}_3\\text{COCl}$ : chlorure d’éthanoyle"],
-              ["Anhydride d’acide", "$\\text{R—CO—O—CO—R}$", "Anhydride …oïque", "$(\\text{CH}_3\\text{CO})_2\\text{O}$ : anhydride éthanoïque"],
-              ["Amide", "$\\text{R—CO—NH}_2$", "…amide (ou $N$-alkyl…amide)", "$\\text{CH}_3\\text{CONH}_2$ : éthanamide"]
+              [
+                "Acide carboxylique",
+                "$\\text{R—COOH}$",
+                "Acide …oïque",
+                "$\\text{CH}_3\\text{COOH}$ : acide éthanoïque"
+              ],
+              [
+                "Ester",
+                "$\\text{R—COO—R'}$",
+                "…oate de …yle",
+                "$\\text{HCOOCH}_3$ : méthanoate de méthyle"
+              ],
+              [
+                "Chlorure d’acyle",
+                "$\\text{R—COCl}$",
+                "Chlorure de …oyle",
+                "$\\text{CH}_3\\text{COCl}$ : chlorure d’éthanoyle"
+              ],
+              [
+                "Anhydride d’acide",
+                "$\\text{R—CO—O—CO—R}$",
+                "Anhydride …oïque",
+                "$(\\text{CH}_3\\text{CO})_2\\text{O}$ : anhydride éthanoïque"
+              ],
+              [
+                "Amide",
+                "$\\text{R—CO—NH}_2$",
+                "…amide (ou $N$-alkyl…amide)",
+                "$\\text{CH}_3\\text{CONH}_2$ : éthanamide"
+              ]
             ]
           }
         },
@@ -99,6 +144,9 @@
           ],
           "attention": "Attention au piège classique du BAC : un catalyseur ($\\text{H}_2\\text{SO}_4$) et la température (car la réaction est athermique !) accélèrent l’atteinte de l’équilibre mais NE MODIFIENT PAS le rendement final !"
         }
+      ],
+      "schema_ids": [
+        "tle-pc-18-esterification-derivees"
       ]
     },
     {
@@ -238,73 +286,133 @@
   "quiz": [
     {
       "question": "Quel est le rendement à l’équilibre d’une estérification équimolaire avec un alcool PRIMAIRE ?",
-      "options": ["$100\\,\\%$", "$67\\,\\%$ ($2/3$)", "$50\\,\\%$", "$5\\,\\%$"],
+      "options": [
+        "$100\\,\\%$",
+        "$67\\,\\%$ ($2/3$)",
+        "$50\\,\\%$",
+        "$5\\,\\%$"
+      ],
       "correctIndex": 1,
       "explanation": "Alcool primaire $\\approx 67\\,\\%$ ; secondaire $\\approx 60\\,\\%$ ; tertiaire $\\approx 5\\text{ à } 10\\,\\%$."
     },
     {
       "question": "L’ajout d’acide sulfurique concentré dans une estérification directe :",
-      "options": ["Augmente le rendement final", "Accélère la réaction sans modifier la limite d’équilibre", "Rend la réaction totale", "Diminue la vitesse"],
+      "options": [
+        "Augmente le rendement final",
+        "Accélère la réaction sans modifier la limite d’équilibre",
+        "Rend la réaction totale",
+        "Diminue la vitesse"
+      ],
       "correctIndex": 1,
       "explanation": "C’est un catalyseur : il accélère l’atteinte de l’équilibre mais ne déplace pas la limite."
     },
     {
       "question": "Quelles sont les caractéristiques de la saponification d’un ester ?",
-      "options": ["Rapide et limitée", "Lente et TOTALE", "Lente et limitée", "Rapide et athermique"],
+      "options": [
+        "Rapide et limitée",
+        "Lente et TOTALE",
+        "Lente et limitée",
+        "Rapide et athermique"
+      ],
       "correctIndex": 1,
       "explanation": "La saponification est lente (d’où le chauffage à reflux) mais TOTALE."
     },
     {
       "question": "Quel sous-produit se forme lors de la réaction entre un anhydride d’acide et un alcool ?",
-      "options": ["De l’eau $\\text{H}_2\\text{O}$", "Un acide carboxylique $\\text{R—COOH}$", "Du gaz $\\text{HCl}$", "Du dihydrogène $\\text{H}_2$"],
+      "options": [
+        "De l’eau $\\text{H}_2\\text{O}$",
+        "Un acide carboxylique $\\text{R—COOH}$",
+        "Du gaz $\\text{HCl}$",
+        "Du dihydrogène $\\text{H}_2$"
+      ],
       "correctIndex": 1,
       "explanation": "$(\\text{RCO})_2\\text{O} + \\text{R'OH} \\to \\text{RCOOR'} + \\text{RCOOH}$ (aucune eau ne se forme $\\implies$ pas d’hydrolyse inverse !)."
     },
     {
       "question": "Quel est le nom de $\\text{CH}_3\\text{—CO—O—CO—CH}_3$ ?",
-      "options": ["Éthanoate d’éthyle", "Anhydride éthanoïque", "Acide butanoïque", "Propanone"],
+      "options": [
+        "Éthanoate d’éthyle",
+        "Anhydride éthanoïque",
+        "Acide butanoïque",
+        "Propanone"
+      ],
       "correctIndex": 1,
       "explanation": "C’est l’anhydride symétrique dérivé de l’acide éthanoïque : anhydride éthanoïque."
     },
     {
       "question": "Pourquoi chauffe-t-on « à reflux » lors d’une estérification ou d’une saponification ?",
-      "options": ["Pour refroidir le milieu", "Pour accélérer la réaction sans perdre de réactifs ni de produits par évaporation", "Pour éliminer l’eau", "Pour catalyser la réaction"],
+      "options": [
+        "Pour refroidir le milieu",
+        "Pour accélérer la réaction sans perdre de réactifs ni de produits par évaporation",
+        "Pour éliminer l’eau",
+        "Pour catalyser la réaction"
+      ],
       "correctIndex": 1,
       "explanation": "Le réfrigérant vertical condense les vapeurs qui retombent dans le ballon : aucune perte de matière."
     },
     {
       "question": "Une amine TERTIAIRE peut-elle réagir avec un chlorure d’acyle pour former un amide ?",
-      "options": ["Oui", "Non, car elle ne possède aucun atome d’hydrogène lié à l’azote", "Seulement à chaud", "Seulement en présence d’eau"],
+      "options": [
+        "Oui",
+        "Non, car elle ne possède aucun atome d’hydrogène lié à l’azote",
+        "Seulement à chaud",
+        "Seulement en présence d’eau"
+      ],
       "correctIndex": 1,
       "explanation": "Seuls $\\text{NH}_3$ et les amines primaires ou secondaires possèdent un $\\text{H}$ sur $\\text{N}$ permettant d’éliminer $\\text{HCl}$."
     },
     {
       "question": "Quelle est la formule brute générale d’un acide carboxylique ou d’un ester saturés ?",
-      "options": ["$\\text{C}_n\\text{H}_{2n}\\text{O}$", "$\\text{C}_n\\text{H}_{2n}\\text{O}_2$", "$\\text{C}_n\\text{H}_{2n+2}\\text{O}_2$", "$\\text{C}_n\\text{H}_{2n-2}\\text{O}_2$"],
+      "options": [
+        "$\\text{C}_n\\text{H}_{2n}\\text{O}$",
+        "$\\text{C}_n\\text{H}_{2n}\\text{O}_2$",
+        "$\\text{C}_n\\text{H}_{2n+2}\\text{O}_2$",
+        "$\\text{C}_n\\text{H}_{2n-2}\\text{O}_2$"
+      ],
       "correctIndex": 1,
       "explanation": "Ils sont isomères de fonction de formule $\\text{C}_n\\text{H}_{2n}\\text{O}_2$ ($M = 14n + 32$)."
     },
     {
       "question": "Quels sont les deux produits de la saponification d’un triester (corps gras) par la soude ?",
-      "options": ["Acide gras + eau", "Glycérol + savon (carboxylate de sodium)", "Éthanol + sel", "Amide + eau"],
+      "options": [
+        "Acide gras + eau",
+        "Glycérol + savon (carboxylate de sodium)",
+        "Éthanol + sel",
+        "Amide + eau"
+      ],
       "correctIndex": 1,
       "explanation": "Triester $+ 3\\,\\text{OH}^- \\to$ glycérol $+ 3$ ions carboxylates (savon)."
     },
     {
       "question": "Quel réactif transforme un acide carboxylique $\\text{R—COOH}$ en chlorure d’acyle $\\text{R—COCl}$ ?",
-      "options": ["$\\text{NaCl}$", "$\\text{SOCl}_2$ (chlorure de thionyle) ou $\\text{PCl}_5$", "$\\text{HCl}$ dilué", "$\\text{NaOH}$"],
+      "options": [
+        "$\\text{NaCl}$",
+        "$\\text{SOCl}_2$ (chlorure de thionyle) ou $\\text{PCl}_5$",
+        "$\\text{HCl}$ dilué",
+        "$\\text{NaOH}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{RCOOH} + \\text{SOCl}_2 \\to \\text{RCOCl} + \\text{SO}_2\\uparrow + \\text{HCl}\\uparrow$."
     },
     {
       "question": "Si l’on introduit un large excès d’alcool dans une estérification directe, le rendement par rapport à l’acide :",
-      "options": ["Diminue", "Augmente (dépasse $67\\,\\%$)", "Reste fixé à $67\\,\\%$", "Devient nul"],
+      "options": [
+        "Diminue",
+        "Augmente (dépasse $67\\,\\%$)",
+        "Reste fixé à $67\\,\\%$",
+        "Devient nul"
+      ],
       "correctIndex": 1,
       "explanation": "L’excès d’un réactif déplace l’équilibre dans le sens de formation de l’ester."
     },
     {
       "question": "Lors d’une estérification directe, si on part de $0,5\\text{ mol}$ d’acide et $0,5\\text{ mol}$ d’alcool primaire, quelle quantité d’ester obtient-on à l’équilibre ?",
-      "options": ["$0,50\\text{ mol}$", "$0,33\\text{ mol}$ ($\\frac{2}{3} \\times 0,5$)", "$0,25\\text{ mol}$", "$0,17\\text{ mol}$"],
+      "options": [
+        "$0,50\\text{ mol}$",
+        "$0,33\\text{ mol}$ ($\\frac{2}{3} \\times 0,5$)",
+        "$0,25\\text{ mol}$",
+        "$0,17\\text{ mol}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{2}{3} \\times 0,50 \\approx 0,33\\text{ mol}$."
     }
@@ -318,20 +426,82 @@
     "Rendement : $\\eta = \\frac{n_{\\text{exp}}}{n_{\\text{th}}} = \\frac{m_{\\text{exp}}}{m_{\\text{th}}}$."
   ],
   "lexique": [
-    { "terme": "Estérification", "definition": "Réaction entre un acide carboxylique (ou un dérivé) et un alcool formant un ester." },
-    { "terme": "Saponification", "definition": "Hydrolyse basique lente et totale d’un ester par les ions hydroxyde $\\text{OH}^-$." },
-    { "terme": "Chauffage à reflux", "definition": "Chauffage d’un mélange surmonté d’un réfrigérant vertical évitant toute perte de vapeur." },
-    { "terme": "Rendement $\\eta$", "definition": "Rapport entre la quantité de produit réellement isolée et la quantité maximale théorique." },
-    { "terme": "Réaction athermique", "definition": "Réaction qui ne dégage ni n’absorbe de chaleur ($\\Delta H \\approx 0$)." },
-    { "terme": "Amide", "definition": "Dérivé d’acide de formule $\\text{R—CO—NH}_2$ (ou substitué sur N), présent dans les liaisons peptidiques." }
+    {
+      "terme": "Estérification",
+      "definition": "Réaction entre un acide carboxylique (ou un dérivé) et un alcool formant un ester."
+    },
+    {
+      "terme": "Saponification",
+      "definition": "Hydrolyse basique lente et totale d’un ester par les ions hydroxyde $\\text{OH}^-$."
+    },
+    {
+      "terme": "Chauffage à reflux",
+      "definition": "Chauffage d’un mélange surmonté d’un réfrigérant vertical évitant toute perte de vapeur."
+    },
+    {
+      "terme": "Rendement $\\eta$",
+      "definition": "Rapport entre la quantité de produit réellement isolée et la quantité maximale théorique."
+    },
+    {
+      "terme": "Réaction athermique",
+      "definition": "Réaction qui ne dégage ni n’absorbe de chaleur ($\\Delta H \\approx 0$)."
+    },
+    {
+      "terme": "Amide",
+      "definition": "Dérivé d’acide de formule $\\text{R—CO—NH}_2$ (ou substitué sur N), présent dans les liaisons peptidiques."
+    }
   ],
   "flashcards": [
-    { "tag": "Estérification", "front": "Quelles sont les $3$ caractéristiques de l’estérification directe ?", "back": "Lente, limitée (réversible) et athermique." },
-    { "tag": "Piège", "front": "Un catalyseur ($\\text{H}_2\\text{SO}_4$) augmente-t-il le rendement d’estérification ?", "back": "NON ! Il accélère seulement l’atteinte de l’équilibre sans déplacer la limite." },
-    { "tag": "Synthèse totale", "front": "Quels dérivés d’acides rendent la synthèse d’ester rapide et totale ?", "back": "Les chlorures d’acyle ($\\text{RCOCl}$) et les anhydrides d’acide ($(\\text{RCO})_2\\text{O}$)." },
-    { "tag": "Saponification", "front": "Quelle différence essentielle entre l’hydrolyse d’un ester et sa saponification ?", "back": "L’hydrolyse est limitée ; la saponification (par $\\text{OH}^-$) est TOTALE !" },
-    { "tag": "Limites", "front": "Quels sont les rendements limites d’estérification équimolaire selon la classe de l’alcool ?", "back": "Primaire $\\approx 67\\,\\%$, secondaire $\\approx 60\\,\\%$, tertiaire $\\approx 5\\text{ à } 10\\,\\%$." },
-    { "tag": "Savon", "front": "Quels sont les produits de la saponification d’une huile (triester) par la soude ?", "back": "Du glycérol et un savon (carboxylate de sodium $\\text{RCOO}^- + \\text{Na}^+$)." }
+    {
+      "tag": "Estérification",
+      "front": "Quelles sont les $3$ caractéristiques de l’estérification directe ?",
+      "back": "Lente, limitée (réversible) et athermique."
+    },
+    {
+      "tag": "Piège",
+      "front": "Un catalyseur ($\\text{H}_2\\text{SO}_4$) augmente-t-il le rendement d’estérification ?",
+      "back": "NON ! Il accélère seulement l’atteinte de l’équilibre sans déplacer la limite."
+    },
+    {
+      "tag": "Synthèse totale",
+      "front": "Quels dérivés d’acides rendent la synthèse d’ester rapide et totale ?",
+      "back": "Les chlorures d’acyle ($\\text{RCOCl}$) et les anhydrides d’acide ($(\\text{RCO})_2\\text{O}$)."
+    },
+    {
+      "tag": "Saponification",
+      "front": "Quelle différence essentielle entre l’hydrolyse d’un ester et sa saponification ?",
+      "back": "L’hydrolyse est limitée ; la saponification (par $\\text{OH}^-$) est TOTALE !"
+    },
+    {
+      "tag": "Limites",
+      "front": "Quels sont les rendements limites d’estérification équimolaire selon la classe de l’alcool ?",
+      "back": "Primaire $\\approx 67\\,\\%$, secondaire $\\approx 60\\,\\%$, tertiaire $\\approx 5\\text{ à } 10\\,\\%$."
+    },
+    {
+      "tag": "Savon",
+      "front": "Quels sont les produits de la saponification d’une huile (triester) par la soude ?",
+      "back": "Du glycérol et un savon (carboxylate de sodium $\\text{RCOO}^- + \\text{Na}^+$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-18-esterification-derivees",
+      "titre": "Estérification directe (lente et limitée) vs synthèse par dérivés d’acides (rapide et totale)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison entre estérification directe et synthèse d'ester par chlorure d'acyle ou anhydride\">\n  <defs>\n    <marker id=\"tpc18Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc18Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Synthèse d’un ester R—COO—R’ : voie directe limitée vs voie totale (dérivés d’acides)</text>\n\n  <!-- Voie 1 : Estérification directe -->\n  <rect x=\"22\" y=\"44\" width=\"676\" height=\"104\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"68\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Estérification directe (Acide carboxylique + Alcool)</text>\n\n  <rect x=\"42\" y=\"82\" width=\"234\" height=\"36\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"159\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">R—COOH  +  R’—OH</text>\n\n  <!-- Double flèche équilibre -->\n  <line x1=\"286\" y1=\"95\" x2=\"386\" y2=\"95\" stroke=\"#3B82F6\" stroke-width=\"2.2\" marker-end=\"url(#tpc18Blue)\"/>\n  <line x1=\"386\" y1=\"106\" x2=\"286\" y2=\"106\" stroke=\"#E85D3F\" stroke-width=\"2.2\" marker-end=\"url(#tpc18Blue)\"/>\n  <text x=\"336\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#3B82F6\">Estérification</text>\n  <text x=\"336\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">Hydrolyse</text>\n\n  <rect x=\"396\" y=\"82\" width=\"282\" height=\"36\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"537\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">R—COO—R’  +  H₂O</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Lente · Limitée (r ≈ 67 % alcool I, 60 % II, 5 % III) · Athermique</text>\n\n  <!-- Voie 2 : Dérivés d'acides -->\n  <rect x=\"22\" y=\"162\" width=\"676\" height=\"110\" rx=\"12\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"186\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Synthèse rapide et totale par dérivé d’acide (Chlorure d’acyle ou Anhydride)</text>\n\n  <rect x=\"42\" y=\"200\" width=\"256\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#0F766E\"/>\n  <text x=\"170\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R—COCl  (ou R—CO—O—CO—R) + R’—OH</text>\n\n  <!-- Flèche unique totale -->\n  <line x1=\"306\" y1=\"218\" x2=\"394\" y2=\"218\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tpc18Teal)\"/>\n  <text x=\"350\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">Totale (100 %)</text>\n\n  <rect x=\"404\" y=\"200\" width=\"274\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#0F766E\"/>\n  <text x=\"541\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R—COO—R’  +  HCl (ou R—COOH)</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Rapide · Totale · Exothermique (pas d’eau formée ⇒ pas d’hydrolyse inverse !)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans l’estérification directe, un catalyseur (H₂SO₄) et le chauffage accélèrent l’atteinte de l’équilibre sans changer le rendement final."
+        },
+        {
+          "num": 2,
+          "label": "Pour augmenter le rendement, on élimine l’eau au fur et à mesure, on met un réactif en excès, ou on utilise un chlorure d’acyle / anhydride."
+        }
+      ]
+    }
+  ]
 }

@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est l’expression de la force de rappel d’un ressort de raideur $k$ allongé de $x$ ?",
-      "options": ["$\\vec{T} = +kx\\vec{i}$", "$\\vec{T} = -kx\\vec{i}$", "$\\vec{T} = -\\frac{k}{x}\\vec{i}$", "$\\vec{T} = -\\frac{1}{2}kx^2\\vec{i}$"],
+      "options": [
+        "$\\vec{T} = +kx\\vec{i}$",
+        "$\\vec{T} = -kx\\vec{i}$",
+        "$\\vec{T} = -\\frac{k}{x}\\vec{i}$",
+        "$\\vec{T} = -\\frac{1}{2}kx^2\\vec{i}$"
+      ],
       "correctIndex": 1,
       "explanation": "La force de rappel s’oppose toujours à la déformation : $\\vec{T} = -k x \\vec{i}$ (loi de Hooke)."
     },
     {
       "question": "Quelle est la période propre $T_0$ d’un pendule élastique de masse $m$ et raideur $k$ ?",
-      "options": ["$2\\pi\\sqrt{\\frac{k}{m}}$", "$2\\pi\\sqrt{\\frac{m}{k}}$", "$2\\pi\\sqrt{mk}$", "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$"],
+      "options": [
+        "$2\\pi\\sqrt{\\frac{k}{m}}$",
+        "$2\\pi\\sqrt{\\frac{m}{k}}$",
+        "$2\\pi\\sqrt{mk}$",
+        "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\omega_0 = \\sqrt{\\frac{k}{m}} \\implies T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{\\frac{m}{k}}$."
     },
     {
       "question": "Pour un pendule simple de longueur $\\ell$ aux petits angles, la période $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ dépend-elle de la masse $m$ ?",
-      "options": ["Oui, en $\\sqrt{m}$", "Non, elle est indépendante de $m$ et de l’amplitude (isochronisme)", "Oui, en $1/m$", "Oui, en $m$"],
+      "options": [
+        "Oui, en $\\sqrt{m}$",
+        "Non, elle est indépendante de $m$ et de l’amplitude (isochronisme)",
+        "Oui, en $1/m$",
+        "Oui, en $m$"
+      ],
       "correctIndex": 1,
       "explanation": "Aux petits angles ($\\theta_m < 10^\\circ$), $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ ne dépend ni de $m$ ni de $\\theta_m$."
     }
@@ -68,6 +83,9 @@
             "\\text{Équilibre vertical : } k\\Delta\\ell_0 = mg \\implies T_0 = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{\\Delta\\ell_0}{g}}"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-11-pendule-elastique"
       ]
     },
     {
@@ -159,15 +177,39 @@
             "Comparons l’équation mécanique $m\\ddot{x} + h\\dot{x} + kx = 0$ (avec frottement fluide $-h\\dot{x}$) et l’équation électrique $L\\ddot{q} + R\\dot{q} + \\frac{1}{C}q = 0$ :"
           ],
           "tableau": {
-            "headers": ["Grandeur mécanique (pendule élastique)", "Grandeur électrique (circuit RLC)"],
+            "headers": [
+              "Grandeur mécanique (pendule élastique)",
+              "Grandeur électrique (circuit RLC)"
+            ],
             "rows": [
-              ["Abscisse $x$", "Charge $q$"],
-              ["Vitesse $v = \\dot{x}$", "Intensité $i = \\dot{q}$"],
-              ["Masse $m$ (inertie)", "Inductance $L$ (inertie électrique)"],
-              ["Raideur $k$", "Inverse de la capacité $1/C$"],
-              ["Frottement fluide $h$", "Résistance $R$"],
-              ["Énergie cinétique $\\frac{1}{2}mv^2$", "Énergie magnétique $\\frac{1}{2}Li^2$"],
-              ["Énergie potentielle $\\frac{1}{2}kx^2$", "Énergie électrostatique $\\frac{q^2}{2C}$"]
+              [
+                "Abscisse $x$",
+                "Charge $q$"
+              ],
+              [
+                "Vitesse $v = \\dot{x}$",
+                "Intensité $i = \\dot{q}$"
+              ],
+              [
+                "Masse $m$ (inertie)",
+                "Inductance $L$ (inertie électrique)"
+              ],
+              [
+                "Raideur $k$",
+                "Inverse de la capacité $1/C$"
+              ],
+              [
+                "Frottement fluide $h$",
+                "Résistance $R$"
+              ],
+              [
+                "Énergie cinétique $\\frac{1}{2}mv^2$",
+                "Énergie magnétique $\\frac{1}{2}Li^2$"
+              ],
+              [
+                "Énergie potentielle $\\frac{1}{2}kx^2$",
+                "Énergie électrostatique $\\frac{q^2}{2C}$"
+              ]
             ]
           }
         },
@@ -253,73 +295,133 @@
   "quiz": [
     {
       "question": "Si l’on quadruple la masse $m$ d’un pendule élastique, sa période propre $T_0$ est :",
-      "options": ["Quadruplée", "Doublée", "Divisée par $2$", "Inchangée"],
+      "options": [
+        "Quadruplée",
+        "Doublée",
+        "Divisée par $2$",
+        "Inchangée"
+      ],
       "correctIndex": 1,
       "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}} \\implies \\sqrt{4} = 2$."
     },
     {
       "question": "La période propre $T_0$ d’un pendule élastique dépend-elle de la pesanteur $g$ ?",
-      "options": ["Oui", "Non (elle serait identique sur la Lune !)", "Seulement s’il est vertical", "Oui en $1/\\sqrt{g}$"],
+      "options": [
+        "Oui",
+        "Non (elle serait identique sur la Lune !)",
+        "Seulement s’il est vertical",
+        "Oui en $1/\\sqrt{g}$"
+      ],
       "correctIndex": 1,
       "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ ne dépend ni de $g$ ni de l’inclinaison du plan !"
     },
     {
       "question": "Par contre, la période $T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ d’un pendule simple sur la Lune ($g_L = g_T / 6$) serait :",
-      "options": ["Inchangée", "Plus grande (multipliée par $\\sqrt{6}$)", "Plus petite", "Nulle"],
+      "options": [
+        "Inchangée",
+        "Plus grande (multipliée par $\\sqrt{6}$)",
+        "Plus petite",
+        "Nulle"
+      ],
       "correctIndex": 1,
       "explanation": "$T_0$ est inversement proportionnelle à $\\sqrt{g}$, donc plus grande sur la Lune."
     },
     {
       "question": "Dans l’analogie électromécanique, à quelle grandeur électrique correspond la masse $m$ ?",
-      "options": ["La résistance $R$", "L’inductance $L$", "La capacité $C$", "La charge $q$"],
+      "options": [
+        "La résistance $R$",
+        "L’inductance $L$",
+        "La capacité $C$",
+        "La charge $q$"
+      ],
       "correctIndex": 1,
       "explanation": "La masse $m$ (inertie mécanique) correspond à l’inductance $L$ (inertie électrique)."
     },
     {
       "question": "Dans l’analogie électromécanique, à quelle grandeur électrique correspond la raideur $k$ ?",
-      "options": ["$C$", "$\\frac{1}{C}$", "$L$", "$R$"],
+      "options": [
+        "$C$",
+        "$\\frac{1}{C}$",
+        "$L$",
+        "$R$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{1}{2}kx^2 \\leftrightarrow \\frac{1}{2}\\frac{1}{C}q^2$, donc $k \\leftrightarrow \\frac{1}{C}$."
     },
     {
       "question": "Où la vitesse du pendule élastique est-elle MAXIMALE ?",
-      "options": ["Aux extrémités $x = \\pm X_m$", "Au passage par la position d’équilibre $x = 0$", "À $x = X_m / 2$", "Elle est constante"],
+      "options": [
+        "Aux extrémités $x = \\pm X_m$",
+        "Au passage par la position d’équilibre $x = 0$",
+        "À $x = X_m / 2$",
+        "Elle est constante"
+      ],
       "correctIndex": 1,
       "explanation": "À $x = 0$, $E_{pe} = 0$, donc toute l’énergie est cinétique : $v = v_{\\max} = \\omega_0 X_m$."
     },
     {
       "question": "Où l’accélération $|\\ddot{x}|$ est-elle MAXIMALE ?",
-      "options": ["À $x = 0$", "Aux extrémités $x = \\pm X_m$", "Nulle part", "Elle est constante"],
+      "options": [
+        "À $x = 0$",
+        "Aux extrémités $x = \\pm X_m$",
+        "Nulle part",
+        "Elle est constante"
+      ],
       "correctIndex": 1,
       "explanation": "$\\ddot{x} = -\\omega_0^2 x$, donc $|\\ddot{x}|$ est maximale là où $|x|$ est maximale ($a_{\\max} = \\omega_0^2 X_m$)."
     },
     {
       "question": "Quelle est l’énergie potentielle élastique d’un ressort de raideur $k$ comprimé de $x$ ?",
-      "options": ["$-\\frac{1}{2}kx^2$", "$+\\frac{1}{2}kx^2$", "$kx$", "$\\frac{1}{2}k^2 x$"],
+      "options": [
+        "$-\\frac{1}{2}kx^2$",
+        "$+\\frac{1}{2}kx^2$",
+        "$kx$",
+        "$\\frac{1}{2}k^2 x$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_{pe} = \\frac{1}{2}kx^2 \\ge 0$ (toujours positive, en allongement comme en compression)."
     },
     {
       "question": "Si on double l’amplitude $X_m$ d’un pendule élastique, son énergie mécanique $E_m$ est :",
-      "options": ["Doublée", "Multipliée par $4$", "Inchangée", "Divisée par $2$"],
+      "options": [
+        "Doublée",
+        "Multipliée par $4$",
+        "Inchangée",
+        "Divisée par $2$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_m = \\frac{1}{2}k X_m^2$ est proportionnelle au carré de l’amplitude."
     },
     {
       "question": "Si un oscillateur est lâché sans vitesse initiale depuis $x_0 = -X_m < 0$, que vaut la phase $\\varphi$ dans $X_m\\cos(\\omega_0 t + \\varphi)$ ?",
-      "options": ["$0$", "$\\pi$", "$\\frac{\\pi}{2}$", "$-\\frac{\\pi}{2}$"],
+      "options": [
+        "$0$",
+        "$\\pi$",
+        "$\\frac{\\pi}{2}$",
+        "$-\\frac{\\pi}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos\\varphi = -1 \\implies \\varphi = \\pi$."
     },
     {
       "question": "Quelle est l’unité SI de la constante de raideur $k$ ?",
-      "options": ["$\\text{N}\\cdot\\text{m}$", "$\\text{N}\\cdot\\text{m}^{-1}$", "$\\text{J}\\cdot\\text{m}$", "$\\text{kg}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$\\text{N}\\cdot\\text{m}$",
+        "$\\text{N}\\cdot\\text{m}^{-1}$",
+        "$\\text{J}\\cdot\\text{m}$",
+        "$\\text{kg}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "$T = k|\\Delta\\ell| \\implies k$ est en $\\text{N}\\cdot\\text{m}^{-1}$."
     },
     {
       "question": "Pour un pendule de torsion, quelle est la période propre $T_0$ ?",
-      "options": ["$2\\pi\\sqrt{\\frac{C}{J_\\Delta}}$", "$2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$", "$2\\pi\\sqrt{J_\\Delta C}$", "$2\\pi\\frac{J_\\Delta}{C}$"],
+      "options": [
+        "$2\\pi\\sqrt{\\frac{C}{J_\\Delta}}$",
+        "$2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$",
+        "$2\\pi\\sqrt{J_\\Delta C}$",
+        "$2\\pi\\frac{J_\\Delta}{C}$"
+      ],
       "correctIndex": 1,
       "explanation": "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$."
     }
@@ -333,20 +435,82 @@
     "Analogie électromécanique : $x \\leftrightarrow q$, $v \\leftrightarrow i$, $m \\leftrightarrow L$, $k \\leftrightarrow 1/C$, $h \\leftrightarrow R$."
   ],
   "lexique": [
-    { "terme": "Loi de Hooke", "definition": "Relation linéaire $\\vec{T} = -kx\\vec{i}$ entre la force de rappel d’un ressort et son allongement $x$." },
-    { "terme": "Oscillateur harmonique", "definition": "Système régi par $\\ddot{x} + \\omega_0^2 x = 0$, oscillant sinusoïdalement sans amortissement." },
-    { "terme": "Isochronisme", "definition": "Propriété d’un oscillateur dont la période propre $T_0$ ne dépend pas de l’amplitude des oscillations." },
-    { "terme": "Énergie potentielle élastique", "definition": "Énergie $E_{pe} = \\frac{1}{2}kx^2$ stockée dans un ressort déformé de $x$." },
-    { "terme": "Pendule de torsion", "definition": "Solide oscillant en rotation autour d’un fil exerçant un couple de rappel $-C\\theta$." },
-    { "terme": "Analogie électromécanique", "definition": "Correspondance formelle exacte entre les équations du pendule élastique et du circuit $(R, L, C)$." }
+    {
+      "terme": "Loi de Hooke",
+      "definition": "Relation linéaire $\\vec{T} = -kx\\vec{i}$ entre la force de rappel d’un ressort et son allongement $x$."
+    },
+    {
+      "terme": "Oscillateur harmonique",
+      "definition": "Système régi par $\\ddot{x} + \\omega_0^2 x = 0$, oscillant sinusoïdalement sans amortissement."
+    },
+    {
+      "terme": "Isochronisme",
+      "definition": "Propriété d’un oscillateur dont la période propre $T_0$ ne dépend pas de l’amplitude des oscillations."
+    },
+    {
+      "terme": "Énergie potentielle élastique",
+      "definition": "Énergie $E_{pe} = \\frac{1}{2}kx^2$ stockée dans un ressort déformé de $x$."
+    },
+    {
+      "terme": "Pendule de torsion",
+      "definition": "Solide oscillant en rotation autour d’un fil exerçant un couple de rappel $-C\\theta$."
+    },
+    {
+      "terme": "Analogie électromécanique",
+      "definition": "Correspondance formelle exacte entre les équations du pendule élastique et du circuit $(R, L, C)$."
+    }
   ],
   "flashcards": [
-    { "tag": "Pendule élastique", "front": "Quelle est la période propre $T_0$ d’un pendule élastique ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ (identique à l’horizontale, à la verticale et sur plan incliné !)." },
-    { "tag": "Pendule simple", "front": "Quelle est la période propre d’un pendule simple aux petits angles ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ (indépendante de $m$)." },
-    { "tag": "Énergie", "front": "Comment calculer $v_{\\max}$ à partir de $X_m$, $k$ et $m$ ?", "back": "$v_{\\max} = \\omega_0 X_m = X_m\\sqrt{\\frac{k}{m}}$ (par $\\frac{1}{2}mv_{\\max}^2 = \\frac{1}{2}k X_m^2$)." },
-    { "tag": "Analogie", "front": "Dans l’analogie RLC / mécanique, à quoi correspondent $m$, $h$ et $k$ ?", "back": "$m \\leftrightarrow L$, $h \\leftrightarrow R$, $k \\leftrightarrow \\frac{1}{C}$." },
-    { "tag": "Vertical", "front": "Pourquoi le poids $mg$ disparaît-il de l’équation du pendule élastique vertical ?", "back": "Parce qu’à l’équilibre $mg = k\\Delta\\ell_0$, donc $mg - k(\\Delta\\ell_0 + x) = -kx$." },
-    { "tag": "Torsion", "front": "Quelle est la période propre d’un pendule de torsion $(J_\\Delta, C)$ ?", "back": "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$." }
+    {
+      "tag": "Pendule élastique",
+      "front": "Quelle est la période propre $T_0$ d’un pendule élastique ?",
+      "back": "$T_0 = 2\\pi\\sqrt{\\frac{m}{k}}$ (identique à l’horizontale, à la verticale et sur plan incliné !)."
+    },
+    {
+      "tag": "Pendule simple",
+      "front": "Quelle est la période propre d’un pendule simple aux petits angles ?",
+      "back": "$T_0 = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ (indépendante de $m$)."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Comment calculer $v_{\\max}$ à partir de $X_m$, $k$ et $m$ ?",
+      "back": "$v_{\\max} = \\omega_0 X_m = X_m\\sqrt{\\frac{k}{m}}$ (par $\\frac{1}{2}mv_{\\max}^2 = \\frac{1}{2}k X_m^2$)."
+    },
+    {
+      "tag": "Analogie",
+      "front": "Dans l’analogie RLC / mécanique, à quoi correspondent $m$, $h$ et $k$ ?",
+      "back": "$m \\leftrightarrow L$, $h \\leftrightarrow R$, $k \\leftrightarrow \\frac{1}{C}$."
+    },
+    {
+      "tag": "Vertical",
+      "front": "Pourquoi le poids $mg$ disparaît-il de l’équation du pendule élastique vertical ?",
+      "back": "Parce qu’à l’équilibre $mg = k\\Delta\\ell_0$, donc $mg - k(\\Delta\\ell_0 + x) = -kx$."
+    },
+    {
+      "tag": "Torsion",
+      "front": "Quelle est la période propre d’un pendule de torsion $(J_\\Delta, C)$ ?",
+      "back": "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-11-pendule-elastique",
+      "titre": "Pendule élastique horizontal non amorti et courbe sinusoïdale x(t)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pendule élastique horizontal non amorti et courbe sinusoïdale x(t)\">\n  <defs>\n    <marker id=\"tpc11Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc11Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Oscillateur harmonique mécanique : pendule élastique horizontal (x’’ + (k/m)x = 0)</text>\n\n  <!-- Gauche : Schéma ressort + masse -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Dispositif (banc sans frottements)</text>\n\n  <!-- Mur fixe gauche + banc horizontal -->\n  <line x1=\"54\" y1=\"106\" x2=\"54\" y2=\"188\" stroke=\"#0F172A\" stroke-width=\"3.2\"/>\n  <line x1=\"54\" y1=\"188\" x2=\"324\" y2=\"188\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Ressort en zigzag de x=54 à x=206 -->\n  <polyline points=\"54,158 72,158 82,140 98,176 114,140 130,176 146,140 162,176 178,140 192,158 206,158\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <text x=\"130\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Ressort (raideur k)</text>\n\n  <!-- Masse m -->\n  <rect x=\"206\" y=\"132\" width=\"64\" height=\"56\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"238\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">m</text>\n\n  <!-- Force de rappel T = -k x vers la gauche -->\n  <line x1=\"206\" y1=\"158\" x2=\"146\" y2=\"158\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#tpc11Red)\"/>\n  <text x=\"176\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">T = −k · x</text>\n\n  <!-- Axe Ox + position d'équilibre O -->\n  <line x1=\"116\" y1=\"224\" x2=\"318\" y2=\"224\" stroke=\"#0F172A\" stroke-width=\"1.6\" marker-end=\"url(#tpc11Dark)\"/>\n  <line x1=\"178\" y1=\"216\" x2=\"178\" y2=\"232\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <line x1=\"238\" y1=\"216\" x2=\"238\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"178\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">O (x=0)</text>\n  <text x=\"238\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">x &gt; 0</text>\n  <text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Énergie mécanique : Em = ½ k Xm² = cte</text>\n\n  <!-- Droite : Courbe sinusoïdale x(t) -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Élongation x(t) = Xm · cos(ω₀t)</text>\n\n  <line x1=\"406\" y1=\"164\" x2=\"676\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc11Dark)\"/>\n  <line x1=\"422\" y1=\"234\" x2=\"422\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc11Dark)\"/>\n  <text x=\"414\" y=\"114\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">+Xm</text>\n  <text x=\"414\" y=\"220\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">−Xm</text>\n\n  <path d=\"M422 110 C450 110 450 218 478 218 C506 218 506 110 534 110 C562 110 562 218 590 218 C618 218 618 110 646 110\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <!-- Période propre T0 -->\n  <line x1=\"422\" y1=\"96\" x2=\"534\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <line x1=\"422\" y1=\"90\" x2=\"422\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <line x1=\"534\" y1=\"90\" x2=\"534\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"478\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">T₀ = 2π √(m/k)</text>\n  <text x=\"535\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Pulsation propre : ω₀ = √(k / m)</text>\n  <text x=\"535\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Indépendante de l’amplitude Xm (isochronisme)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En l’absence de frottements, l’énergie mécanique se conserve : Em = Ec + Ep = ½mv² + ½kx² = ½kXm²."
+        },
+        {
+          "num": 2,
+          "label": "Analogie électromécanique : masse m ↔ inductance L, raideur k ↔ 1/C, élongation x ↔ charge q."
+        }
+      ]
+    }
+  ]
 }

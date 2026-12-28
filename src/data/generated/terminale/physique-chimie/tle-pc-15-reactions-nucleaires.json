@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Lors d’une désintégration $\\alpha$, quelle particule est émise par le noyau père ?",
-      "options": ["Un électron ${}_{-1}^0 e$", "Un noyau d’hélium ${}_2^4\\text{He}$", "Un positon ${}_{+1}^0 e$", "Un neutron ${}_0^1 n$"],
+      "options": [
+        "Un électron ${}_{-1}^0 e$",
+        "Un noyau d’hélium ${}_2^4\\text{He}$",
+        "Un positon ${}_{+1}^0 e$",
+        "Un neutron ${}_0^1 n$"
+      ],
       "correctIndex": 1,
       "explanation": "Une particule $\\alpha$ est un noyau d’hélium-4 (${}_2^4\\text{He}$)."
     },
     {
       "question": "Au bout de $3$ demi-vies ($t = 3\\,t_{1/2}$), quelle fraction des noyaux radioactifs initiaux $N_0$ reste-t-il ?",
-      "options": ["$\\frac{N_0}{3}$", "$\\frac{N_0}{6}$", "$\\frac{N_0}{8}$", "$\\frac{N_0}{9}$"],
+      "options": [
+        "$\\frac{N_0}{3}$",
+        "$\\frac{N_0}{6}$",
+        "$\\frac{N_0}{8}$",
+        "$\\frac{N_0}{9}$"
+      ],
       "correctIndex": 2,
       "explanation": "Après $n$ demi-vies, il reste $\\frac{N_0}{2^n}$ : pour $n = 3$, $\\frac{N_0}{2^3} = \\frac{N_0}{8}$."
     },
     {
       "question": "Quelle est la relation entre la constante radioactive $\\lambda$ et la demi-vie $t_{1/2}$ ?",
-      "options": ["$t_{1/2} = \\lambda\\ln 2$", "$t_{1/2} = \\frac{\\ln 2}{\\lambda}$", "$t_{1/2} = \\frac{1}{\\lambda}$", "$t_{1/2} = \\frac{2}{\\lambda}$"],
+      "options": [
+        "$t_{1/2} = \\lambda\\ln 2$",
+        "$t_{1/2} = \\frac{\\ln 2}{\\lambda}$",
+        "$t_{1/2} = \\frac{1}{\\lambda}$",
+        "$t_{1/2} = \\frac{2}{\\lambda}$"
+      ],
       "correctIndex": 1,
       "explanation": "$N_0 e^{-\\lambda t_{1/2}} = \\frac{N_0}{2} \\implies \\lambda t_{1/2} = \\ln 2 \\implies t_{1/2} = \\frac{\\ln 2}{\\lambda}$."
     }
@@ -53,12 +68,37 @@
             "Au cours de toute réaction nucléaire, il y a conservation du nombre total de nucléons $A$ (nombre de masse) et du nombre total de charges $Z$ (numéro atomique) : $\\sum A_{\\text{avant}} = \\sum A_{\\text{après}}$ et $\\sum Z_{\\text{avant}} = \\sum Z_{\\text{après}}$."
           ],
           "tableau": {
-            "headers": ["Type", "Particule émise", "Équation générale", "Noyaux concernés"],
+            "headers": [
+              "Type",
+              "Particule émise",
+              "Équation générale",
+              "Noyaux concernés"
+            ],
             "rows": [
-              ["$\\alpha$", "Noyau d’hélium ${}_2^4\\text{He}$", "${}_Z^A X \\to {}_{Z-2}^{A-4} Y + {}_2^4\\text{He}$", "Noyaux lourds ($A > 200$, ex. $^{226}\\text{Ra}, ^{238}\\text{U}$)"],
-              ["$\\beta^-$", "Électron ${}_{-1}^0 e$ (+ antineutrino $\\bar{\\nu}$)", "${}_Z^A X \\to {}_{Z+1}^A Y + {}_{-1}^0 e + {}_0^0\\bar{\\nu}$", "Excès de neutrons ($n \\to p + e^- + \\bar{\\nu}$, ex. $^{14}\\text{C}$)"],
-              ["$\\beta^+$", "Positon ${}_{+1}^0 e$ (+ neutrino $\\nu$)", "${}_Z^A X \\to {}_{Z-1}^A Y + {}_{+1}^0 e + {}_0^0\\nu$", "Excès de protons ($p \\to n + e^+ + \\nu$, ex. $^{30}\\text{P}$)"],
-              ["$\\gamma$", "Photon très énergétique $\\gamma$", "${}_Z^A Y^* \\to {}_Z^A Y + \\gamma$", "Désexcitation d’un noyau fils excité $Y^*$"]
+              [
+                "$\\alpha$",
+                "Noyau d’hélium ${}_2^4\\text{He}$",
+                "${}_Z^A X \\to {}_{Z-2}^{A-4} Y + {}_2^4\\text{He}$",
+                "Noyaux lourds ($A > 200$, ex. $^{226}\\text{Ra}, ^{238}\\text{U}$)"
+              ],
+              [
+                "$\\beta^-$",
+                "Électron ${}_{-1}^0 e$ (+ antineutrino $\\bar{\\nu}$)",
+                "${}_Z^A X \\to {}_{Z+1}^A Y + {}_{-1}^0 e + {}_0^0\\bar{\\nu}$",
+                "Excès de neutrons ($n \\to p + e^- + \\bar{\\nu}$, ex. $^{14}\\text{C}$)"
+              ],
+              [
+                "$\\beta^+$",
+                "Positon ${}_{+1}^0 e$ (+ neutrino $\\nu$)",
+                "${}_Z^A X \\to {}_{Z-1}^A Y + {}_{+1}^0 e + {}_0^0\\nu$",
+                "Excès de protons ($p \\to n + e^+ + \\nu$, ex. $^{30}\\text{P}$)"
+              ],
+              [
+                "$\\gamma$",
+                "Photon très énergétique $\\gamma$",
+                "${}_Z^A Y^* \\to {}_Z^A Y + \\gamma$",
+                "Désexcitation d’un noyau fils excité $Y^*$"
+              ]
             ]
           }
         },
@@ -108,6 +148,9 @@
             "verification": "Comme $85\\,\\% > 50\\,\\%$, l’âge trouvé ($1\\,344\\text{ ans}$) est bien inférieur à une demi-vie ($5\\,730\\text{ ans}$)."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-15-decroissance-radioactive"
       ]
     },
     {
@@ -255,73 +298,133 @@
   "quiz": [
     {
       "question": "Que conserve-t-on dans toute équation nucléaire selon les lois de Soddy ?",
-      "options": ["La masse totale", "Le nombre de nucléons $A$ et le nombre de charges $Z$", "Le nombre de neutrons uniquement", "Le volume"],
+      "options": [
+        "La masse totale",
+        "Le nombre de nucléons $A$ et le nombre de charges $Z$",
+        "Le nombre de neutrons uniquement",
+        "Le volume"
+      ],
       "correctIndex": 1,
       "explanation": "Soddy : conservation de $A$ et de $Z$ (la masse, elle, n’est PAS conservée : $\\Delta m$ devient énergie !)."
     },
     {
       "question": "Lors d’une désintégration $\\beta^-$, comment évolue le numéro atomique $Z$ du noyau fils ?",
-      "options": ["Il diminue de $2$", "Il diminue de $1$", "Il augmente de $1$", "Il reste inchangé"],
+      "options": [
+        "Il diminue de $2$",
+        "Il diminue de $1$",
+        "Il augmente de $1$",
+        "Il reste inchangé"
+      ],
       "correctIndex": 2,
       "explanation": "Un neutron devient proton + électron (${}_{-1}^0 e$), donc $Z$ augmente de $1$ ($Z + 1$)."
     },
     {
       "question": "Quelle est l’unité SI de l’activité radioactive $A(t)$ ?",
-      "options": ["Le curie", "Le becquerel ($\\text{Bq}$)", "Le gray", "Le sievert"],
+      "options": [
+        "Le curie",
+        "Le becquerel ($\\text{Bq}$)",
+        "Le gray",
+        "Le sievert"
+      ],
       "correctIndex": 1,
       "explanation": "$1\\text{ Bq} = 1$ désintégration par seconde."
     },
     {
       "question": "Comment s’exprime l’activité $A(t)$ en fonction de $\\lambda$ et $N(t)$ ?",
-      "options": ["$A(t) = \\frac{N(t)}{\\lambda}$", "$A(t) = \\lambda N(t)$", "$A(t) = \\lambda^2 N(t)$", "$A(t) = \\frac{\\ln 2}{N(t)}$"],
+      "options": [
+        "$A(t) = \\frac{N(t)}{\\lambda}$",
+        "$A(t) = \\lambda N(t)$",
+        "$A(t) = \\lambda^2 N(t)$",
+        "$A(t) = \\frac{\\ln 2}{N(t)}$"
+      ],
       "correctIndex": 1,
       "explanation": "$A(t) = -\\frac{dN}{dt} = \\lambda N(t)$."
     },
     {
       "question": "Au bout d’une durée égale à $\\tau = \\frac{1}{\\lambda}$ (constante de temps), quelle proportion de noyaux reste-t-il ?",
-      "options": ["$50\\,\\%$", "$37\\,\\%$ ($e^{-1}$)", "$63\\,\\%$", "$10\\,\\%$"],
+      "options": [
+        "$50\\,\\%$",
+        "$37\\,\\%$ ($e^{-1}$)",
+        "$63\\,\\%$",
+        "$10\\,\\%$"
+      ],
       "correctIndex": 1,
       "explanation": "$N(\\tau) = N_0 e^{-1} \\approx 0,37\\,N_0$."
     },
     {
       "question": "La masse d’un noyau lié est toujours :",
-      "options": ["Supérieure à la somme des masses de ses nucléons", "Inférieure à la somme des masses de ses nucléons", "Égale à la somme des masses de ses nucléons", "Nulle"],
+      "options": [
+        "Supérieure à la somme des masses de ses nucléons",
+        "Inférieure à la somme des masses de ses nucléons",
+        "Égale à la somme des masses de ses nucléons",
+        "Nulle"
+      ],
       "correctIndex": 1,
       "explanation": "La différence positive $\\Delta m = \\sum m_{\\text{nucléons}} - m_{\\text{noyau}} > 0$ est le défaut de masse."
     },
     {
       "question": "Entre deux noyaux $X_1$ et $X_2$, lequel est le plus stable ?",
-      "options": ["Celui de plus grande masse", "Celui qui a la plus grande énergie de liaison PAR NUCLÉON $E_\\ell / A$", "Celui qui a le plus petit $Z$", "Celui qui a le plus grand $E_\\ell$ total"],
+      "options": [
+        "Celui de plus grande masse",
+        "Celui qui a la plus grande énergie de liaison PAR NUCLÉON $E_\\ell / A$",
+        "Celui qui a le plus petit $Z$",
+        "Celui qui a le plus grand $E_\\ell$ total"
+      ],
       "correctIndex": 1,
       "explanation": "C’est l’énergie de liaison par nucléon $E_\\ell / A$ qui compare la stabilité de deux noyaux différents."
     },
     {
       "question": "La réaction ${}_1^2\\text{H} + {}_1^3\\text{H} \\to {}_2^4\\text{He} + {}_0^1 n$ est une réaction de :",
-      "options": ["Fission", "Fusion nucléaire", "Radioactivité $\\alpha$", "Radioactivité $\\beta^-$"],
+      "options": [
+        "Fission",
+        "Fusion nucléaire",
+        "Radioactivité $\\alpha$",
+        "Radioactivité $\\beta^-$"
+      ],
       "correctIndex": 1,
       "explanation": "Deux noyaux légers s’assemblent pour former un noyau plus lourd : c’est la fusion."
     },
     {
       "question": "À partir des énergies de liaison $E_\\ell$, comment calcule-t-on l’énergie libérée $E_{\\text{lib}}$ d’une réaction exothermique ?",
-      "options": ["$E_\\ell(\\text{réactifs}) - E_\\ell(\\text{produits})$", "$E_\\ell(\\text{produits}) - E_\\ell(\\text{réactifs})$", "$E_\\ell(\\text{produits}) + E_\\ell(\\text{réactifs})$", "$\\frac{E_\\ell(\\text{produits})}{E_\\ell(\\text{réactifs})}$"],
+      "options": [
+        "$E_\\ell(\\text{réactifs}) - E_\\ell(\\text{produits})$",
+        "$E_\\ell(\\text{produits}) - E_\\ell(\\text{réactifs})$",
+        "$E_\\ell(\\text{produits}) + E_\\ell(\\text{réactifs})$",
+        "$\\frac{E_\\ell(\\text{produits})}{E_\\ell(\\text{réactifs})}$"
+      ],
       "correctIndex": 1,
       "explanation": "Les produits étant plus stables, $E_\\ell(\\text{produits}) > E_\\ell(\\text{réactifs})$, donc $E_{\\text{lib}} = \\sum E_\\ell(\\text{produits}) - \\sum E_\\ell(\\text{réactifs}) > 0$."
     },
     {
       "question": "Combien vaut $1\\text{ u} \\cdot c^2$ en $\\text{MeV}$ ?",
-      "options": ["$13,6\\text{ MeV}$", "$931,5\\text{ MeV}$", "$1,6\\text{ MeV}$", "$511\\text{ MeV}$"],
+      "options": [
+        "$13,6\\text{ MeV}$",
+        "$931,5\\text{ MeV}$",
+        "$1,6\\text{ MeV}$",
+        "$511\\text{ MeV}$"
+      ],
       "correctIndex": 1,
       "explanation": "$1\\text{ u} \\cdot c^2 = 931,5\\text{ MeV}$."
     },
     {
       "question": "Une température élevée ou une forte pression accélère-t-elle la décroissance radioactive d’un échantillon ?",
-      "options": ["Oui, fortement", "Non, la radioactivité est totalement indépendante des conditions physiques et chimiques", "Seulement pour $\\beta^-$", "Elle la ralentit"],
+      "options": [
+        "Oui, fortement",
+        "Non, la radioactivité est totalement indépendante des conditions physiques et chimiques",
+        "Seulement pour $\\beta^-$",
+        "Elle la ralentit"
+      ],
       "correctIndex": 1,
       "explanation": "La constante radioactive $\\lambda$ ne dépend que de la structure interne du noyau."
     },
     {
       "question": "Quelle est l’origine du rayonnement $\\gamma$ ?",
-      "options": ["L’éjection d’un électron", "La désexcitation d’un noyau fils formé dans un état excité", "La collision de deux protons", "L’annihilation d’un neutron"],
+      "options": [
+        "L’éjection d’un électron",
+        "La désexcitation d’un noyau fils formé dans un état excité",
+        "La collision de deux protons",
+        "L’annihilation d’un neutron"
+      ],
       "correctIndex": 1,
       "explanation": "Comme l’atome, un noyau excité $Y^*$ se désexcite en émettant un photon $\\gamma$ très énergétique."
     }
@@ -335,20 +438,82 @@
     "Énergie libérée : $E_{\\text{lib}} = (m_{\\text{avant}} - m_{\\text{après}})c^2 = E_\\ell(\\text{après}) - E_\\ell(\\text{avant}) > 0$."
   ],
   "lexique": [
-    { "terme": "Lois de Soddy", "definition": "Conservation du nombre de nucléons $A$ et du nombre de charges $Z$ lors de toute réaction nucléaire." },
-    { "terme": "Demi-vie $t_{1/2}$", "definition": "Durée nécessaire pour que la moitié des noyaux radioactifs d’un échantillon se désintègrent ($t_{1/2} = \\frac{\\ln 2}{\\lambda}$)." },
-    { "terme": "Activité $A(t)$", "definition": "Nombre de désintégrations par seconde, exprimé en becquerels ($\\text{Bq}$)." },
-    { "terme": "Défaut de masse $\\Delta m$", "definition": "Différence positive entre la somme des masses des nucléons séparés et la masse du noyau lié." },
-    { "terme": "Énergie de liaison $E_\\ell$", "definition": "Énergie $E_\\ell = \\Delta m \\cdot c^2$ nécessaire pour dissocier un noyau en ses nucléons séparés." },
-    { "terme": "Fission / Fusion", "definition": "Fission : cassure d’un noyau lourd par un neutron ; Fusion : réunion de deux noyaux légers." }
+    {
+      "terme": "Lois de Soddy",
+      "definition": "Conservation du nombre de nucléons $A$ et du nombre de charges $Z$ lors de toute réaction nucléaire."
+    },
+    {
+      "terme": "Demi-vie $t_{1/2}$",
+      "definition": "Durée nécessaire pour que la moitié des noyaux radioactifs d’un échantillon se désintègrent ($t_{1/2} = \\frac{\\ln 2}{\\lambda}$)."
+    },
+    {
+      "terme": "Activité $A(t)$",
+      "definition": "Nombre de désintégrations par seconde, exprimé en becquerels ($\\text{Bq}$)."
+    },
+    {
+      "terme": "Défaut de masse $\\Delta m$",
+      "definition": "Différence positive entre la somme des masses des nucléons séparés et la masse du noyau lié."
+    },
+    {
+      "terme": "Énergie de liaison $E_\\ell$",
+      "definition": "Énergie $E_\\ell = \\Delta m \\cdot c^2$ nécessaire pour dissocier un noyau en ses nucléons séparés."
+    },
+    {
+      "terme": "Fission / Fusion",
+      "definition": "Fission : cassure d’un noyau lourd par un neutron ; Fusion : réunion de deux noyaux légers."
+    }
   ],
   "flashcards": [
-    { "tag": "Soddy", "front": "Comment évoluent $A$ et $Z$ lors des désintégrations $\\alpha$, $\\beta^-$ et $\\beta^+$ ?", "back": "$\\alpha$ : $(A-4, Z-2)$ ; $\\beta^-$ : $(A, Z+1)$ ; $\\beta^+$ : $(A, Z-1)$." },
-    { "tag": "Demi-vie", "front": "Quelle relation lie $\\lambda$, $\\tau$ et $t_{1/2}$ ?", "back": "$t_{1/2} = \\frac{\\ln 2}{\\lambda} = \\tau\\ln 2$." },
-    { "tag": "Datation", "front": "Comment exprimer l’âge $t$ d’un échantillon connaissant $A_0$, $A$ et $t_{1/2}$ ?", "back": "$t = \\frac{t_{1/2}}{\\ln 2}\\ln\\left(\\frac{A_0}{A}\\right)$." },
-    { "tag": "Conversion", "front": "Comment passer rapidement d’un défaut de masse $\\Delta m$ (en u) à $E_\\ell$ (en MeV) ?", "back": "Multiplier par $931,5$ : $E_\\ell(\\text{MeV}) = 931,5 \\times \\Delta m(\\text{u})$." },
-    { "tag": "Piège signe", "front": "Quelle différence de sens entre les masses et les $E_\\ell$ pour calculer $E_{\\text{lib}}$ ?", "back": "Masses : (AVANT $-$ APRÈS)$c^2$ ; Énergies de liaison : $E_\\ell(\\text{APRÈS}) - E_\\ell(\\text{AVANT})$." },
-    { "tag": "Stabilité", "front": "Quel paramètre permet de comparer la stabilité de deux noyaux différents ?", "back": "L’énergie de liaison PAR NUCLÉON : $\\frac{E_\\ell}{A}$ (plus elle est grande, plus le noyau est stable)." }
+    {
+      "tag": "Soddy",
+      "front": "Comment évoluent $A$ et $Z$ lors des désintégrations $\\alpha$, $\\beta^-$ et $\\beta^+$ ?",
+      "back": "$\\alpha$ : $(A-4, Z-2)$ ; $\\beta^-$ : $(A, Z+1)$ ; $\\beta^+$ : $(A, Z-1)$."
+    },
+    {
+      "tag": "Demi-vie",
+      "front": "Quelle relation lie $\\lambda$, $\\tau$ et $t_{1/2}$ ?",
+      "back": "$t_{1/2} = \\frac{\\ln 2}{\\lambda} = \\tau\\ln 2$."
+    },
+    {
+      "tag": "Datation",
+      "front": "Comment exprimer l’âge $t$ d’un échantillon connaissant $A_0$, $A$ et $t_{1/2}$ ?",
+      "back": "$t = \\frac{t_{1/2}}{\\ln 2}\\ln\\left(\\frac{A_0}{A}\\right)$."
+    },
+    {
+      "tag": "Conversion",
+      "front": "Comment passer rapidement d’un défaut de masse $\\Delta m$ (en u) à $E_\\ell$ (en MeV) ?",
+      "back": "Multiplier par $931,5$ : $E_\\ell(\\text{MeV}) = 931,5 \\times \\Delta m(\\text{u})$."
+    },
+    {
+      "tag": "Piège signe",
+      "front": "Quelle différence de sens entre les masses et les $E_\\ell$ pour calculer $E_{\\text{lib}}$ ?",
+      "back": "Masses : (AVANT $-$ APRÈS)$c^2$ ; Énergies de liaison : $E_\\ell(\\text{APRÈS}) - E_\\ell(\\text{AVANT})$."
+    },
+    {
+      "tag": "Stabilité",
+      "front": "Quel paramètre permet de comparer la stabilité de deux noyaux différents ?",
+      "back": "L’énergie de liaison PAR NUCLÉON : $\\frac{E_\\ell}{A}$ (plus elle est grande, plus le noyau est stable)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-15-decroissance-radioactive",
+      "titre": "Courbe de décroissance radioactive N(t) = N₀·e^(−λt), demi-vie t₁/₂ et constante de temps τ",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de décroissance radioactive N(t) avec demi-vie t1/2 et constante de temps tau\">\n  <defs>\n    <marker id=\"tpc15Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Décroissance radioactive : N(t) = N₀ · e^(−λt) et lecture graphique de t₁/₂ et τ</text>\n\n  <!-- Axes : origine O(88, 244) -->\n  <line x1=\"68\" y1=\"244\" x2=\"438\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc15Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc15Dark)\"/>\n  <text x=\"442\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">t</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">N(t)</text>\n\n  <!-- N0 en y=72 (hauteur 172px) ; t1/2 = 76px => x=164 (N0/2, y=158), x=240 (N0/4, y=201), x=316 (N0/8, y=222) -->\n  <!-- tau = t1/2 / ln2 = 110px => tangente en t=0 coupe Ox à x=198 -->\n  <line x1=\"88\" y1=\"72\" x2=\"198\" y2=\"244\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"198\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n\n  <!-- Courbe N(t) -->\n  <path d=\"M88 72 C116 116 142 146 164 158 C196 184 220 194 240 201 C272 214 296 220 316 222 C356 232 390 237 424 240\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n\n  <!-- Repères N0, N0/2, N0/4 -->\n  <line x1=\"88\" y1=\"158\" x2=\"164\" y2=\"158\" stroke=\"#3B82F6\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"164\" y1=\"158\" x2=\"164\" y2=\"244\" stroke=\"#3B82F6\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"164\" cy=\"158\" r=\"5\" fill=\"#3B82F6\"/>\n\n  <line x1=\"88\" y1=\"201\" x2=\"240\" y2=\"201\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"240\" y1=\"201\" x2=\"240\" y2=\"244\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"240\" cy=\"201\" r=\"4\" fill=\"#3B82F6\"/>\n\n  <text x=\"80\" y=\"76\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">N₀</text>\n  <text x=\"80\" y=\"162\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">N₀/2</text>\n  <text x=\"80\" y=\"205\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">N₀/4</text>\n  <text x=\"164\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">t₁/₂</text>\n  <text x=\"240\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">2t₁/₂</text>\n  <text x=\"316\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">3t₁/₂</text>\n\n  <!-- Encadré lois nucléaires -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Relations radioactives</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• N(t) = N₀ · e^(−λt)</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Demi-vie : t₁/₂ = ln(2) / λ</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Constante de temps : τ = 1 / λ</text>\n  <text x=\"476\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Activité : A(t) = λ · N(t) (en Bq)</text>\n  <line x1=\"476\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"580\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Après n demi-vies : N = N₀ / 2ⁿ</text>\n  <text x=\"580\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Énergie libérée : E = |Δm| · c²</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À chaque durée égale à t₁/₂, le nombre de noyaux radioactifs restants (et l’activité A) est divisé par 2."
+        },
+        {
+          "num": 2,
+          "label": "Les lois de Soddy imposent la conservation du nombre de nucléons A et du nombre de charge Z dans toute réaction nucléaire."
+        }
+      ]
+    }
+  ]
 }

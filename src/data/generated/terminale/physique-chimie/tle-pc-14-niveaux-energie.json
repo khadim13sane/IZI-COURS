@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Pour l’atome d’hydrogène ($E_n = -\\frac{13,6}{n^2}\\text{ eV}$), quelle est l’énergie du niveau fondamental ($n = 1$) ?",
-      "options": ["$0\\text{ eV}$", "$-13,6\\text{ eV}$", "$+13,6\\text{ eV}$", "$-3,4\\text{ eV}$"],
+      "options": [
+        "$0\\text{ eV}$",
+        "$-13,6\\text{ eV}$",
+        "$+13,6\\text{ eV}$",
+        "$-3,4\\text{ eV}$"
+      ],
       "correctIndex": 1,
       "explanation": "Pour $n = 1$, $E_1 = -\\frac{13,6}{1^2} = -13,6\\text{ eV}$ (l’énergie d’ionisation vaut $+13,6\\text{ eV}$)."
     },
     {
       "question": "Lorsqu’un atome passe d’un niveau excité $E_p$ vers un niveau plus bas $E_n$ ($E_p > E_n$), il :",
-      "options": ["Absorbe un photon", "Émet un photon d’énergie $E_p - E_n$", "S’ionise", "Perd un proton"],
+      "options": [
+        "Absorbe un photon",
+        "Émet un photon d’énergie $E_p - E_n$",
+        "S’ionise",
+        "Perd un proton"
+      ],
       "correctIndex": 1,
       "explanation": "La désexcitation vers un niveau plus bas s’accompagne de l’ÉMISSION d’un photon d’énergie $h\\nu = E_p - E_n$."
     },
     {
       "question": "À quelle énergie correspond l’état ionisé ($n \\to +\\infty$) d’un atome ?",
-      "options": ["$-13,6\\text{ eV}$", "$0\\text{ eV}$", "$+13,6\\text{ eV}$", "$-\\infty$"],
+      "options": [
+        "$-13,6\\text{ eV}$",
+        "$0\\text{ eV}$",
+        "$+13,6\\text{ eV}$",
+        "$-\\infty$"
+      ],
       "correctIndex": 1,
       "explanation": "Par convention, l’électron arraché au repos à l’infini a une énergie $E_\\infty = 0\\text{ eV}$."
     }
@@ -97,11 +112,31 @@
             "On regroupe les raies d’émission selon le niveau d’arrivée $n$ :"
           ],
           "tableau": {
-            "headers": ["Nom de la série", "Niveau d’arrivée $n$", "Transitions $p \\to n$", "Domaine spectral"],
+            "headers": [
+              "Nom de la série",
+              "Niveau d’arrivée $n$",
+              "Transitions $p \\to n$",
+              "Domaine spectral"
+            ],
             "rows": [
-              ["Série de LYMAN", "$n = 1$", "$p \\ge 2 \\to 1$", "Ultraviolet (UV) : $91\\text{ à } 122\\text{ nm}$"],
-              ["Série de BALMER", "$n = 2$", "$p \\ge 3 \\to 2$", "VISIBLE (ex. $H_\\alpha = 656\\text{ nm}$, $H_\\beta = 486\\text{ nm}$) + proche UV"],
-              ["Série de PASCHEN", "$n = 3$", "$p \\ge 4 \\to 3$", "Infrarouge (IR) : $820\\text{ à } 1\\,875\\text{ nm}$"]
+              [
+                "Série de LYMAN",
+                "$n = 1$",
+                "$p \\ge 2 \\to 1$",
+                "Ultraviolet (UV) : $91\\text{ à } 122\\text{ nm}$"
+              ],
+              [
+                "Série de BALMER",
+                "$n = 2$",
+                "$p \\ge 3 \\to 2$",
+                "VISIBLE (ex. $H_\\alpha = 656\\text{ nm}$, $H_\\beta = 486\\text{ nm}$) + proche UV"
+              ],
+              [
+                "Série de PASCHEN",
+                "$n = 3$",
+                "$p \\ge 4 \\to 3$",
+                "Infrarouge (IR) : $820\\text{ à } 1\\,875\\text{ nm}$"
+              ]
             ]
           },
           "exemple_resolu": {
@@ -116,6 +151,9 @@
             "verification": "Avec $R_H = 1,097\\times 10^7\\text{ m}^{-1}$ : $\\frac{1}{\\lambda_{\\lim}} = \\frac{R_H}{4} \\implies \\lambda_{\\lim} = \\frac{4}{1,097\\times 10^7} \\approx 364,6\\text{ nm}$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-14-hydrogene-niveaux"
       ]
     },
     {
@@ -242,73 +280,133 @@
   "quiz": [
     {
       "question": "Quel est le signe des énergies des états LIÉS d’un atome (avec $E_\\infty = 0$) ?",
-      "options": ["Positif", "Négatif", "Nul", "Alternativement positif et négatif"],
+      "options": [
+        "Positif",
+        "Négatif",
+        "Nul",
+        "Alternativement positif et négatif"
+      ],
       "correctIndex": 1,
       "explanation": "L’état ionisé étant pris à $0$, tous les états liés ont une énergie négative."
     },
     {
       "question": "Dans quel domaine spectral se situe la série de Lyman ($p \\to 1$) de l’hydrogène ?",
-      "options": ["Visible", "Ultraviolet (UV)", "Infrarouge (IR)", "Ondes radio"],
+      "options": [
+        "Visible",
+        "Ultraviolet (UV)",
+        "Infrarouge (IR)",
+        "Ondes radio"
+      ],
       "correctIndex": 1,
       "explanation": "Les écarts vers $n = 1$ valent au moins $10,2\\text{ eV}$ ($\\lambda \\le 122\\text{ nm}$), soit dans l’UV."
     },
     {
       "question": "Quelle série de l’hydrogène correspond aux raies du domaine VISIBLE ?",
-      "options": ["Lyman ($n = 1$)", "Balmer ($n = 2$)", "Paschen ($n = 3$)", "Brackett ($n = 4$)"],
+      "options": [
+        "Lyman ($n = 1$)",
+        "Balmer ($n = 2$)",
+        "Paschen ($n = 3$)",
+        "Brackett ($n = 4$)"
+      ],
       "correctIndex": 1,
       "explanation": "La série de Balmer ($p \\to 2$) contient les 4 raies visibles de l’hydrogène."
     },
     {
       "question": "Combien de raies d’émission différentes au maximum peut-on observer depuis le niveau $n = 3$ ?",
-      "options": ["$2$", "$3$", "$6$", "$9$"],
+      "options": [
+        "$2$",
+        "$3$",
+        "$6$",
+        "$9$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{3 \\times 2}{2} = 3$ raies ($3\\to 2$, $3\\to 1$, $2\\to 1$)."
     },
     {
       "question": "Un atome d’hydrogène à $n = 1$ reçoit un photon de $14,6\\text{ eV}$. Que se passe-t-il ?",
-      "options": ["Rien", "L’atome est ionisé et l’électron part avec $E_c = 1,0\\text{ eV}$", "Il passe au niveau $n = 3$", "Il émet un photon de $1\\text{ eV}$"],
+      "options": [
+        "Rien",
+        "L’atome est ionisé et l’électron part avec $E_c = 1,0\\text{ eV}$",
+        "Il passe au niveau $n = 3$",
+        "Il émet un photon de $1\\text{ eV}$"
+      ],
       "correctIndex": 1,
       "explanation": "$14,6 > 13,6\\text{ eV}$ : ionisation avec $E_c = 14,6 - 13,6 = 1,0\\text{ eV}$."
     },
     {
       "question": "Un atome d’hydrogène à $n = 1$ reçoit un photon de $9,0\\text{ eV}$. Que se passe-t-il ?",
-      "options": ["Il est absorbé partiellement", "Il n’est pas absorbé ($9,0 < 10,2\\text{ eV}$)", "L’atome s’ionise", "Il passe à $n = 2$"],
+      "options": [
+        "Il est absorbé partiellement",
+        "Il n’est pas absorbé ($9,0 < 10,2\\text{ eV}$)",
+        "L’atome s’ionise",
+        "Il passe à $n = 2$"
+      ],
       "correctIndex": 1,
       "explanation": "L’énergie minimale pour passer au 1er état excité est $10,2\\text{ eV}$ : le photon traverse sans interagir."
     },
     {
       "question": "Que vaut la différence d’énergie entre le niveau $n = 2$ et le niveau $n = 1$ de l’hydrogène ?",
-      "options": ["$13,6\\text{ eV}$", "$10,2\\text{ eV}$", "$3,4\\text{ eV}$", "$1,89\\text{ eV}$"],
+      "options": [
+        "$13,6\\text{ eV}$",
+        "$10,2\\text{ eV}$",
+        "$3,4\\text{ eV}$",
+        "$1,89\\text{ eV}$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_2 - E_1 = -3,40 - (-13,6) = 10,2\\text{ eV}$."
     },
     {
       "question": "Dans un spectre de raies d’ABSORPTION, on observe :",
-      "options": ["Des raies colorées sur fond noir", "Des raies noires sur fond continu coloré", "Un fond entièrement noir", "Une seule raie blanche"],
+      "options": [
+        "Des raies colorées sur fond noir",
+        "Des raies noires sur fond continu coloré",
+        "Un fond entièrement noir",
+        "Une seule raie blanche"
+      ],
       "correctIndex": 1,
       "explanation": "Le gaz froid absorbe ses longueurs d’onde caractéristiques dans la lumière blanche, laissant des raies noires."
     },
     {
       "question": "Plus l’écart $\\Delta E$ d’une transition est GRAND, plus la longueur d’onde $\\lambda$ du photon émis est :",
-      "options": ["Grande", "Petite", "Inchangée", "Nulle"],
+      "options": [
+        "Grande",
+        "Petite",
+        "Inchangée",
+        "Nulle"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lambda = \\frac{hc}{\\Delta E}$ est inversement proportionnelle à $\\Delta E$."
     },
     {
       "question": "À quelle valeur tend $E_n = -\\frac{13,6}{n^2}$ lorsque $n \\to +\\infty$ ?",
-      "options": ["$-13,6\\text{ eV}$", "$0\\text{ eV}$", "$+\\infty$", "$-1\\text{ eV}$"],
+      "options": [
+        "$-13,6\\text{ eV}$",
+        "$0\\text{ eV}$",
+        "$+\\infty$",
+        "$-1\\text{ eV}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lim_{n \\to +\\infty} \\left(-\\frac{13,6}{n^2}\\right) = 0\\text{ eV}$ (limite d’ionisation)."
     },
     {
       "question": "Quelle est la constante de Rydberg $R_H$ dans $\\frac{1}{\\lambda} = R_H\\left(\\frac{1}{n^2} - \\frac{1}{p^2}\\right)$ ?",
-      "options": ["$1,097\\times 10^7\\text{ m}^{-1}$", "$6,62\\times 10^{-34}\\text{ m}^{-1}$", "$3,0\\times 10^8\\text{ m}^{-1}$", "$13,6\\text{ m}^{-1}$"],
+      "options": [
+        "$1,097\\times 10^7\\text{ m}^{-1}$",
+        "$6,62\\times 10^{-34}\\text{ m}^{-1}$",
+        "$3,0\\times 10^8\\text{ m}^{-1}$",
+        "$13,6\\text{ m}^{-1}$"
+      ],
       "correctIndex": 0,
       "explanation": "$R_H = \\frac{E_0}{hc} \\approx 1,097\\times 10^7\\text{ m}^{-1}$."
     },
     {
       "question": "Quel est le rôle des spectres de raies en astrophysique ?",
-      "options": ["Mesurer la masse des planètes", "Identifier les éléments chimiques présents dans l’atmosphère d’une étoile", "Calculer la constante de Planck", "Produire des rayons X"],
+      "options": [
+        "Mesurer la masse des planètes",
+        "Identifier les éléments chimiques présents dans l’atmosphère d’une étoile",
+        "Calculer la constante de Planck",
+        "Produire des rayons X"
+      ],
       "correctIndex": 1,
       "explanation": "Chaque élément possède des raies caractéristiques uniques (signature chimique)."
     }
@@ -322,20 +420,82 @@
     "Nombre max de raies depuis le niveau $n$ : $\\frac{n(n - 1)}{2}$. Ionisation si $E_{\\text{photon}} \\ge |E_n|$ ($E_c = E - |E_n|$)."
   ],
   "lexique": [
-    { "terme": "Quantification de l’énergie", "definition": "Fait que l’énergie d’un atome ne peut prendre que des valeurs discrètes bien déterminées." },
-    { "terme": "État fondamental", "definition": "Niveau d’énergie le plus bas (et le plus stable) d’un atome." },
-    { "terme": "Énergie d’ionisation", "definition": "Énergie minimale nécessaire pour arracher un électron à l’atome ($E_i = 0 - E_1 = 13,6\\text{ eV}$ pour H)." },
-    { "terme": "Série de Balmer", "definition": "Ensemble des transitions vers $n = 2$ de l’atome d’hydrogène (domaine visible)." },
-    { "terme": "Spectre de raies", "definition": "Ensemble discontinu de longueurs d’onde caractéristiques d’un élément chimique." },
-    { "terme": "Constante de Rydberg $R_H$", "definition": "Constante $R_H = \\frac{E_0}{hc} \\approx 1,097\\times 10^7\\text{ m}^{-1}$." }
+    {
+      "terme": "Quantification de l’énergie",
+      "definition": "Fait que l’énergie d’un atome ne peut prendre que des valeurs discrètes bien déterminées."
+    },
+    {
+      "terme": "État fondamental",
+      "definition": "Niveau d’énergie le plus bas (et le plus stable) d’un atome."
+    },
+    {
+      "terme": "Énergie d’ionisation",
+      "definition": "Énergie minimale nécessaire pour arracher un électron à l’atome ($E_i = 0 - E_1 = 13,6\\text{ eV}$ pour H)."
+    },
+    {
+      "terme": "Série de Balmer",
+      "definition": "Ensemble des transitions vers $n = 2$ de l’atome d’hydrogène (domaine visible)."
+    },
+    {
+      "terme": "Spectre de raies",
+      "definition": "Ensemble discontinu de longueurs d’onde caractéristiques d’un élément chimique."
+    },
+    {
+      "terme": "Constante de Rydberg $R_H$",
+      "definition": "Constante $R_H = \\frac{E_0}{hc} \\approx 1,097\\times 10^7\\text{ m}^{-1}$."
+    }
   ],
   "flashcards": [
-    { "tag": "Hydrogène", "front": "Quelle est la formule des niveaux d’énergie de l’atome d’hydrogène ?", "back": "$E_n = -\\frac{13,6}{n^2}\\text{ eV}$ ($n \\ge 1$)." },
-    { "tag": "Séries", "front": "À quels domaines correspondent Lyman ($n=1$), Balmer ($n=2$) et Paschen ($n=3$) ?", "back": "Lyman : UV ; Balmer : Visible ; Paschen : Infrarouge." },
-    { "tag": "Photon vs Électron", "front": "Un photon de $11\\text{ eV}$ et un électron de $11\\text{ eV}$ frappent H ($n=1$). Quelle différence ?", "back": "Le photon n’est PAS absorbé ($11 \\neq 10,2\\text{ eV}$) ; l’électron peut céder $10,2\\text{ eV}$ et repartir avec $0,8\\text{ eV}$ !" },
-    { "tag": "Ionisation", "front": "Que se passe-t-il si un photon de $15\\text{ eV}$ frappe H ($n=1$) ?", "back": "L’atome est ionisé et l’électron éjecté emporte $E_c = 15 - 13,6 = 1,4\\text{ eV}$." },
-    { "tag": "Nombre de raies", "front": "Combien de raies d’émission au maximum depuis le niveau $n = 4$ ?", "back": "$\\frac{4 \\times 3}{2} = 6$ raies." },
-    { "tag": "Planck-Einstein", "front": "Comment calculer $\\lambda$ à partir de $\\Delta E$ ?", "back": "$\\lambda = \\frac{hc}{\\Delta E}$ (ne jamais oublier de convertir $\\Delta E$ en joules !)." }
+    {
+      "tag": "Hydrogène",
+      "front": "Quelle est la formule des niveaux d’énergie de l’atome d’hydrogène ?",
+      "back": "$E_n = -\\frac{13,6}{n^2}\\text{ eV}$ ($n \\ge 1$)."
+    },
+    {
+      "tag": "Séries",
+      "front": "À quels domaines correspondent Lyman ($n=1$), Balmer ($n=2$) et Paschen ($n=3$) ?",
+      "back": "Lyman : UV ; Balmer : Visible ; Paschen : Infrarouge."
+    },
+    {
+      "tag": "Photon vs Électron",
+      "front": "Un photon de $11\\text{ eV}$ et un électron de $11\\text{ eV}$ frappent H ($n=1$). Quelle différence ?",
+      "back": "Le photon n’est PAS absorbé ($11 \\neq 10,2\\text{ eV}$) ; l’électron peut céder $10,2\\text{ eV}$ et repartir avec $0,8\\text{ eV}$ !"
+    },
+    {
+      "tag": "Ionisation",
+      "front": "Que se passe-t-il si un photon de $15\\text{ eV}$ frappe H ($n=1$) ?",
+      "back": "L’atome est ionisé et l’électron éjecté emporte $E_c = 15 - 13,6 = 1,4\\text{ eV}$."
+    },
+    {
+      "tag": "Nombre de raies",
+      "front": "Combien de raies d’émission au maximum depuis le niveau $n = 4$ ?",
+      "back": "$\\frac{4 \\times 3}{2} = 6$ raies."
+    },
+    {
+      "tag": "Planck-Einstein",
+      "front": "Comment calculer $\\lambda$ à partir de $\\Delta E$ ?",
+      "back": "$\\lambda = \\frac{hc}{\\Delta E}$ (ne jamais oublier de convertir $\\Delta E$ en joules !)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-14-hydrogene-niveaux",
+      "titre": "Diagramme des niveaux d’énergie de l’atome d’hydrogène (En = −13,6 / n² eV)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme des niveaux d'énergie quantifiés de l'atome d'hydrogène\">\n  <defs>\n    <marker id=\"tpc14Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc14Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc14Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Quantification de l’atome d’hydrogène : Eₙ = −13,6 / n² (en eV) et transitions</text>\n\n  <!-- Niveaux horizontaux (x=110..420) -->\n  <!-- n = infini : E = 0 eV (y=58) -->\n  <line x1=\"110\" y1=\"58\" x2=\"420\" y2=\"58\" stroke=\"#64748B\" stroke-width=\"1.8\" stroke-dasharray=\"6 3\"/>\n  <text x=\"102\" y=\"62\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\">0 eV</text>\n  <text x=\"428\" y=\"62\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">n = ∞ (Ionisation)</text>\n\n  <!-- n = 4 : -0.85 eV (y=86) -->\n  <line x1=\"110\" y1=\"86\" x2=\"420\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">−0,85 eV</text>\n  <text x=\"428\" y=\"90\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">n = 4</text>\n\n  <!-- n = 3 : -1.51 eV (y=114) -->\n  <line x1=\"110\" y1=\"114\" x2=\"420\" y2=\"114\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"102\" y=\"118\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">−1,51 eV</text>\n  <text x=\"428\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">n = 3</text>\n\n  <!-- n = 2 : -3.40 eV (y=156) -->\n  <line x1=\"110\" y1=\"156\" x2=\"420\" y2=\"156\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <text x=\"102\" y=\"160\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">−3,40 eV</text>\n  <text x=\"428\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">n = 2 (1er état excité)</text>\n\n  <!-- n = 1 : -13.6 eV (y=252) -->\n  <line x1=\"110\" y1=\"252\" x2=\"420\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"102\" y=\"256\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">−13,6 eV</text>\n  <text x=\"428\" y=\"256\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">n = 1 (État fondamental)</text>\n\n  <!-- Flèche Absorption (n=1 -> n=3) en vert sarcelle -->\n  <line x1=\"160\" y1=\"250\" x2=\"160\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Teal)\"/>\n  <text x=\"150\" y=\"206\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Absorption</text>\n\n  <!-- Flèche Émission Lyman (n=2 -> n=1, UV) en bleu -->\n  <line x1=\"254\" y1=\"158\" x2=\"254\" y2=\"248\" stroke=\"#3B82F6\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Blue)\"/>\n  <text x=\"262\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">Lyman (UV)</text>\n\n  <!-- Flèches Émission Balmer (n=3->2 et n=4->2, Visible) en corail -->\n  <line x1=\"336\" y1=\"116\" x2=\"336\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Red)\"/>\n  <line x1=\"376\" y1=\"88\" x2=\"376\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Red)\"/>\n  <text x=\"356\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Balmer (Visible)</text>\n\n  <!-- Encadré relation de Bohr -->\n  <rect x=\"536\" y=\"102\" width=\"166\" height=\"126\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"619\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Relation de Bohr</text>\n  <text x=\"619\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">|ΔE| = |E_p − E_n|</text>\n  <text x=\"619\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">= h·ν = h·c / λ</text>\n  <text x=\"619\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Énergie d’ionisation :</text>\n  <text x=\"619\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">E_i = 13,6 eV (n=1 → ∞)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Flèche montante = absorption d’un photon d’énergie exacte ΔE ; flèche descendante = émission d’un photon."
+        },
+        {
+          "num": 2,
+          "label": "Les raies visibles de l’hydrogène (série de Balmer) correspondent aux transitions aboutissant au niveau n = 2."
+        }
+      ]
+    }
+  ]
 }

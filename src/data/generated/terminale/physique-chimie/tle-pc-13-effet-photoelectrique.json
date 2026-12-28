@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Pour que l’effet photoélectrique se produise sur un métal de longueur d’onde seuil $\\lambda_0$, la longueur d’onde $\\lambda$ de la lumière incidente doit vérifier :",
-      "options": ["$\\lambda > \\lambda_0$", "$\\lambda \\le \\lambda_0$ (ou $\\nu \\ge \\nu_0$)", "$\\lambda = 2\\lambda_0$", "N’importe quelle valeur si la puissance est grande"],
+      "options": [
+        "$\\lambda > \\lambda_0$",
+        "$\\lambda \\le \\lambda_0$ (ou $\\nu \\ge \\nu_0$)",
+        "$\\lambda = 2\\lambda_0$",
+        "N’importe quelle valeur si la puissance est grande"
+      ],
       "correctIndex": 1,
       "explanation": "L’énergie du photon $E = \\frac{hc}{\\lambda}$ doit dépasser $W_0 = \\frac{hc}{\\lambda_0}$, donc $\\nu \\ge \\nu_0 \\iff \\lambda \\le \\lambda_0$."
     },
     {
       "question": "Combien vaut $1\\text{ eV}$ (électronvolt) en joules ?",
-      "options": ["$6,62\\times 10^{-34}\\text{ J}$", "$1,60\\times 10^{-19}\\text{ J}$", "$3,0\\times 10^8\\text{ J}$", "$9,1\\times 10^{-31}\\text{ J}$"],
+      "options": [
+        "$6,62\\times 10^{-34}\\text{ J}$",
+        "$1,60\\times 10^{-19}\\text{ J}$",
+        "$3,0\\times 10^8\\text{ J}$",
+        "$9,1\\times 10^{-31}\\text{ J}$"
+      ],
       "correctIndex": 1,
       "explanation": "$1\\text{ eV} = e \\times 1\\text{ V} = 1,60\\times 10^{-19}\\text{ J}$."
     },
     {
       "question": "De quelle grandeur dépend l’énergie cinétique maximale $E_{c,\\max}$ des électrons arrachés ?",
-      "options": ["Uniquement de la puissance lumineuse", "Uniquement de la fréquence $\\nu$ (et du métal $W_0$)", "De la surface de la cathode", "De la tension de saturation"],
+      "options": [
+        "Uniquement de la puissance lumineuse",
+        "Uniquement de la fréquence $\\nu$ (et du métal $W_0$)",
+        "De la surface de la cathode",
+        "De la tension de saturation"
+      ],
       "correctIndex": 1,
       "explanation": "$E_{c,\\max} = h\\nu - W_0$ ne dépend QUE de la fréquence $\\nu$ et du métal, JAMAIS de la puissance lumineuse !"
     }
@@ -112,6 +127,9 @@
             "verification": "Astuce : quand $E_{c,\\max}$ est en $\\text{eV}$, $U_0$ en volts a EXACTEMENT la même valeur numérique ($0,86\\text{ eV} \\iff U_0 = 0,86\\text{ V}$) !"
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-13-courbe-einstein"
       ]
     },
     {
@@ -127,11 +145,27 @@
             "Le tableau ci-dessous résume l’influence séparée de chaque paramètre :"
           ],
           "tableau": {
-            "headers": ["Modification (à autre paramètre fixé)", "Effet sur $U_0$ et $v_{\\max}$", "Effet sur l’intensité de saturation $I_s$"],
+            "headers": [
+              "Modification (à autre paramètre fixé)",
+              "Effet sur $U_0$ et $v_{\\max}$",
+              "Effet sur l’intensité de saturation $I_s$"
+            ],
             "rows": [
-              ["Augmenter la puissance lumineuse $P$ (à $\\nu$ fixée)", "Aucun effet ($U_0$ inchangé)", "$I_s$ augmente proportionnellement à $P$"],
-              ["Augmenter la fréquence $\\nu$ (diminuer $\\lambda$)", "$U_0$ et $v_{\\max}$ AUGMENTENT", "Dépend du nombre de photons $n_p = P/(h\\nu)$"],
-              ["Changer de métal ($W_0$ plus grand)", "$U_0$ DIMINUE (voire effet supprimé)", "Nul si $h\\nu < W_0$"]
+              [
+                "Augmenter la puissance lumineuse $P$ (à $\\nu$ fixée)",
+                "Aucun effet ($U_0$ inchangé)",
+                "$I_s$ augmente proportionnellement à $P$"
+              ],
+              [
+                "Augmenter la fréquence $\\nu$ (diminuer $\\lambda$)",
+                "$U_0$ et $v_{\\max}$ AUGMENTENT",
+                "Dépend du nombre de photons $n_p = P/(h\\nu)$"
+              ],
+              [
+                "Changer de métal ($W_0$ plus grand)",
+                "$U_0$ DIMINUE (voire effet supprimé)",
+                "Nul si $h\\nu < W_0$"
+              ]
             ]
           }
         },
@@ -247,73 +281,133 @@
   "quiz": [
     {
       "question": "Quel aspect de la lumière est mis en évidence par l’effet photoélectrique ?",
-      "options": ["L’aspect ondulatoire", "L’aspect corpusculaire (photons)", "La polarisation", "La réfraction"],
+      "options": [
+        "L’aspect ondulatoire",
+        "L’aspect corpusculaire (photons)",
+        "La polarisation",
+        "La réfraction"
+      ],
       "correctIndex": 1,
       "explanation": "L’existence d’une fréquence seuil $\\nu_0$ et l’instantanéité s’expliquent uniquement par l’aspect corpusculaire (photons)."
     },
     {
       "question": "Quelle est l’énergie d’un photon de fréquence $\\nu$ et longueur d’onde $\\lambda$ ?",
-      "options": ["$h\\lambda$", "$h\\nu = \\frac{hc}{\\lambda}$", "$\\frac{h}{\\nu}$", "$\\frac{1}{2}mc^2$"],
+      "options": [
+        "$h\\lambda$",
+        "$h\\nu = \\frac{hc}{\\lambda}$",
+        "$\\frac{h}{\\nu}$",
+        "$\\frac{1}{2}mc^2$"
+      ],
       "correctIndex": 1,
       "explanation": "Relation de Planck-Einstein : $E = h\\nu = \\frac{hc}{\\lambda}$."
     },
     {
       "question": "Si $E_{c,\\max} = 1,4\\text{ eV}$, que vaut le potentiel d’arrêt $U_0$ ?",
-      "options": ["$1,4\\text{ V}$", "$2,8\\text{ V}$", "$0,7\\text{ V}$", "$1,4\\times 10^{-19}\\text{ V}$"],
+      "options": [
+        "$1,4\\text{ V}$",
+        "$2,8\\text{ V}$",
+        "$0,7\\text{ V}$",
+        "$1,4\\times 10^{-19}\\text{ V}$"
+      ],
       "correctIndex": 0,
       "explanation": "$E_{c,\\max} = e U_0$, donc $1,4\\text{ eV} \\iff U_0 = 1,4\\text{ V}$."
     },
     {
       "question": "Si on double la puissance lumineuse $P$ (à $\\lambda < \\lambda_0$ fixée), que deviennent $U_0$ et $I_s$ ?",
-      "options": ["$U_0$ double et $I_s$ double", "$U_0$ reste inchangé et $I_s$ double", "$U_0$ double et $I_s$ reste inchangée", "Les deux restent inchangés"],
+      "options": [
+        "$U_0$ double et $I_s$ double",
+        "$U_0$ reste inchangé et $I_s$ double",
+        "$U_0$ double et $I_s$ reste inchangée",
+        "Les deux restent inchangés"
+      ],
       "correctIndex": 1,
       "explanation": "Plus de photons = plus d’électrons ($I_s$ double), mais chaque photon a la même énergie ($U_0$ inchangé)."
     },
     {
       "question": "La courbe $U_0 = f(\\nu)$ est une droite de pente :",
-      "options": ["$h$", "$\\frac{h}{e}$", "$W_0$", "$\\frac{e}{h}$"],
+      "options": [
+        "$h$",
+        "$\\frac{h}{e}$",
+        "$W_0$",
+        "$\\frac{e}{h}$"
+      ],
       "correctIndex": 1,
       "explanation": "$U_0 = \\frac{h}{e}\\nu - \\frac{W_0}{e}$."
     },
     {
       "question": "Si $\\lambda > \\lambda_0$, que se passe-t-il quand on augmente fortement la puissance du faisceau ?",
-      "options": ["L’effet finit par démarrer", "Aucun électron n’est jamais émis", "Le potentiel d’arrêt augmente", "Le métal fond instantanément"],
+      "options": [
+        "L’effet finit par démarrer",
+        "Aucun électron n’est jamais émis",
+        "Le potentiel d’arrêt augmente",
+        "Le métal fond instantanément"
+      ],
       "correctIndex": 1,
       "explanation": "Aucun photon individuel n’a assez d’énergie ($h\\nu < W_0$), donc aucun électron n’est arraché."
     },
     {
       "question": "Quelle est la relation d’Einstein pour l’effet photoélectrique ?",
-      "options": ["$h\\nu = W_0 - E_{c,\\max}$", "$h\\nu = W_0 + E_{c,\\max}$", "$W_0 = h\\nu + E_{c,\\max}$", "$E_{c,\\max} = h\\nu + W_0$"],
+      "options": [
+        "$h\\nu = W_0 - E_{c,\\max}$",
+        "$h\\nu = W_0 + E_{c,\\max}$",
+        "$W_0 = h\\nu + E_{c,\\max}$",
+        "$E_{c,\\max} = h\\nu + W_0$"
+      ],
       "correctIndex": 1,
       "explanation": "L’énergie $h\\nu$ du photon sert à extraire l’électron ($W_0$) et lui donne son énergie cinétique ($E_{c,\\max}$)."
     },
     {
       "question": "Un photon possède-t-il une masse au repos ?",
-      "options": ["Oui, $m_e$", "Non, sa masse est nulle ($m = 0$)", "Oui, $h/c^2$", "Dépend de sa couleur"],
+      "options": [
+        "Oui, $m_e$",
+        "Non, sa masse est nulle ($m = 0$)",
+        "Oui, $h/c^2$",
+        "Dépend de sa couleur"
+      ],
       "correctIndex": 1,
       "explanation": "Le photon a une masse nulle et une charge nulle, mais une énergie $h\\nu$ et une quantité de mouvement $h/\\lambda$."
     },
     {
       "question": "Quelle est la longueur d’onde de de Broglie d’une particule de masse $m$ et de vitesse $v$ ?",
-      "options": ["$\\lambda = h m v$", "$\\lambda = \\frac{h}{m v}$", "$\\lambda = \\frac{m v}{h}$", "$\\lambda = \\frac{h c}{m v}$"],
+      "options": [
+        "$\\lambda = h m v$",
+        "$\\lambda = \\frac{h}{m v}$",
+        "$\\lambda = \\frac{m v}{h}$",
+        "$\\lambda = \\frac{h c}{m v}$"
+      ],
       "correctIndex": 1,
       "explanation": "Relation de de Broglie : $\\lambda = \\frac{h}{p} = \\frac{h}{mv}$."
     },
     {
       "question": "À quelle longueur d’onde environ correspond un photon d’énergie $2,0\\text{ eV}$ ?",
-      "options": ["$200\\text{ nm}$", "$620\\text{ nm}$", "$1\\,240\\text{ nm}$", "$310\\text{ nm}$"],
+      "options": [
+        "$200\\text{ nm}$",
+        "$620\\text{ nm}$",
+        "$1\\,240\\text{ nm}$",
+        "$310\\text{ nm}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lambda \\approx \\frac{1\\,240}{2,0} = 620\\text{ nm}$ (lumière rouge-orange)."
     },
     {
       "question": "Que représente le rendement quantique $\\rho$ d’une cellule photoélectrique ?",
-      "options": ["$\\frac{n_p}{n_e}$", "$\\frac{n_e}{n_p}$ (électrons émis / photons reçus)", "$\\frac{U_0}{E}$", "$I_s \\cdot U_0$"],
+      "options": [
+        "$\\frac{n_p}{n_e}$",
+        "$\\frac{n_e}{n_p}$ (électrons émis / photons reçus)",
+        "$\\frac{U_0}{E}$",
+        "$I_s \\cdot U_0$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\rho = \\frac{n_e}{n_p} \\le 1$."
     },
     {
       "question": "Pour quel métal parmi $W_1 = 1,9\\text{ eV}$ (Cs) et $W_2 = 4,3\\text{ eV}$ (Zn) la lumière visible peut-elle déclencher l’effet photoélectrique ?",
-      "options": ["Le zinc uniquement", "Le césium uniquement ($\\lambda_0 = 653\\text{ nm}$)", "Les deux", "Aucun"],
+      "options": [
+        "Le zinc uniquement",
+        "Le césium uniquement ($\\lambda_0 = 653\\text{ nm}$)",
+        "Les deux",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "Les photons visibles ont $E \\in [1,55 ; 3,1]\\text{ eV}$, suffisant pour Cs ($1,9\\text{ eV}$) mais insuffisant pour Zn ($4,3\\text{ eV}$, qui nécessite des UV)."
     }
@@ -327,20 +421,82 @@
     "Dualité onde-corpuscule : $p_{\\text{photon}} = \\frac{h}{\\lambda}$ et $\\lambda_{\\text{de Broglie}} = \\frac{h}{mv}$."
   ],
   "lexique": [
-    { "terme": "Photon", "definition": "Quantum de lumière de masse et charge nulles, d’énergie $E = h\\nu$." },
-    { "terme": "Travail d’extraction $W_0$", "definition": "Énergie minimale nécessaire pour arracher un électron d’un métal." },
-    { "terme": "Potentiel d’arrêt $U_0$", "definition": "Valeur absolue de la tension inverse annulant le courant photoélectrique : $e U_0 = E_{c,\\max}$." },
-    { "terme": "Intensité de saturation $I_s$", "definition": "Courant maximal atteint quand tous les photoélectrons atteignent l’anode." },
-    { "terme": "Rendement quantique $\\rho$", "definition": "Proportion de photons incidents qui libèrent effectivement un électron ($n_e / n_p$)." },
-    { "terme": "Longueur d’onde de de Broglie", "definition": "Longueur d’onde $\\lambda = \\frac{h}{mv}$ associée à toute particule matérielle en mouvement." }
+    {
+      "terme": "Photon",
+      "definition": "Quantum de lumière de masse et charge nulles, d’énergie $E = h\\nu$."
+    },
+    {
+      "terme": "Travail d’extraction $W_0$",
+      "definition": "Énergie minimale nécessaire pour arracher un électron d’un métal."
+    },
+    {
+      "terme": "Potentiel d’arrêt $U_0$",
+      "definition": "Valeur absolue de la tension inverse annulant le courant photoélectrique : $e U_0 = E_{c,\\max}$."
+    },
+    {
+      "terme": "Intensité de saturation $I_s$",
+      "definition": "Courant maximal atteint quand tous les photoélectrons atteignent l’anode."
+    },
+    {
+      "terme": "Rendement quantique $\\rho$",
+      "definition": "Proportion de photons incidents qui libèrent effectivement un électron ($n_e / n_p$)."
+    },
+    {
+      "terme": "Longueur d’onde de de Broglie",
+      "definition": "Longueur d’onde $\\lambda = \\frac{h}{mv}$ associée à toute particule matérielle en mouvement."
+    }
   ],
   "flashcards": [
-    { "tag": "Einstein", "front": "Quelle est la relation d’Einstein de l’effet photoélectrique ?", "back": "$h\\nu = W_0 + E_{c,\\max} = W_0 + e U_0$." },
-    { "tag": "Astuce", "front": "Comment convertir instantanément $E_{c,\\max}$ (en eV) en potentiel d’arrêt $U_0$ (en V) ?", "back": "C’est la MÊME valeur numérique ! Ex. $E_{c,\\max} = 1,25\\text{ eV} \\iff U_0 = 1,25\\text{ V}$." },
-    { "tag": "Seuil", "front": "Quelle condition sur $\\lambda$ permet l’effet photoélectrique ?", "back": "$\\lambda \\le \\lambda_0 = \\frac{hc}{W_0}$ (plus $\\lambda$ est petite, plus le photon est énergétique)." },
-    { "tag": "Puissance", "front": "Augmenter la puissance lumineuse $P$ augmente-t-il la vitesse $v_{\\max}$ des électrons ?", "back": "NON ! Cela augmente uniquement le courant de saturation $I_s$ (nombre d’électrons), pas $v_{\\max}$." },
-    { "tag": "Rendement", "front": "Quelle formule donne le rendement quantique $\\rho$ ?", "back": "$\\rho = \\frac{n_e}{n_p} = \\frac{I_s h c}{e P \\lambda}$." },
-    { "tag": "de Broglie", "front": "Quelle est la longueur d’onde de de Broglie d’une particule $(m, v)$ ?", "back": "$\\lambda = \\frac{h}{m v}$." }
+    {
+      "tag": "Einstein",
+      "front": "Quelle est la relation d’Einstein de l’effet photoélectrique ?",
+      "back": "$h\\nu = W_0 + E_{c,\\max} = W_0 + e U_0$."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Comment convertir instantanément $E_{c,\\max}$ (en eV) en potentiel d’arrêt $U_0$ (en V) ?",
+      "back": "C’est la MÊME valeur numérique ! Ex. $E_{c,\\max} = 1,25\\text{ eV} \\iff U_0 = 1,25\\text{ V}$."
+    },
+    {
+      "tag": "Seuil",
+      "front": "Quelle condition sur $\\lambda$ permet l’effet photoélectrique ?",
+      "back": "$\\lambda \\le \\lambda_0 = \\frac{hc}{W_0}$ (plus $\\lambda$ est petite, plus le photon est énergétique)."
+    },
+    {
+      "tag": "Puissance",
+      "front": "Augmenter la puissance lumineuse $P$ augmente-t-il la vitesse $v_{\\max}$ des électrons ?",
+      "back": "NON ! Cela augmente uniquement le courant de saturation $I_s$ (nombre d’électrons), pas $v_{\\max}$."
+    },
+    {
+      "tag": "Rendement",
+      "front": "Quelle formule donne le rendement quantique $\\rho$ ?",
+      "back": "$\\rho = \\frac{n_e}{n_p} = \\frac{I_s h c}{e P \\lambda}$."
+    },
+    {
+      "tag": "de Broglie",
+      "front": "Quelle est la longueur d’onde de de Broglie d’une particule $(m, v)$ ?",
+      "back": "$\\lambda = \\frac{h}{m v}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-13-courbe-einstein",
+      "titre": "Effet photoélectrique : graphe Ec,max = h·ν − W₀ et fréquence seuil ν₀",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graphe d'Einstein de l'énergie cinétique maximale en fonction de la fréquence\">\n  <defs>\n    <marker id=\"tpc13Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Relation d’Einstein : E_c,max = h·ν − W₀ = e · U₀ (extraction si ν ≥ ν₀)</text>\n\n  <!-- Axes : origine O(108, 198) -->\n  <line x1=\"74\" y1=\"198\" x2=\"438\" y2=\"198\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc13Dark)\"/>\n  <line x1=\"108\" y1=\"274\" x2=\"108\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc13Dark)\"/>\n  <text x=\"442\" y=\"202\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">ν (Hz)</text>\n  <text x=\"100\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Ec,max</text>\n\n  <!-- Zone sans extraction (0 à nu0 = 218) -->\n  <rect x=\"109\" y=\"176\" width=\"109\" height=\"21\" fill=\"#FEE2E2\"/>\n  <text x=\"164\" y=\"191\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Pas d’effet</text>\n\n  <!-- Prolongement pointillé vers -W0 en (108, 256) -->\n  <line x1=\"108\" y1=\"256\" x2=\"218\" y2=\"198\" stroke=\"#94A3B8\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"108\" cy=\"256\" r=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"100\" y=\"260\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">−W₀</text>\n\n  <!-- Droite réelle Ec,max = h(nu - nu0) de (218, 198) à (418, 92) -->\n  <line x1=\"218\" y1=\"198\" x2=\"418\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n  <circle cx=\"218\" cy=\"198\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"218\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">ν₀ (seuil)</text>\n  <text x=\"346\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\" transform=\"rotate(-28 346 114)\">Pente = h (Planck)</text>\n\n  <!-- Encadré formules quantiques -->\n  <rect x=\"462\" y=\"52\" width=\"236\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules de l’effet photo.</text>\n  <text x=\"476\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Photon : E = h·ν = h·c / λ</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Travail d’extraction : W₀ = h·ν₀</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Condition : ν ≥ ν₀  ⇔  λ ≤ λ₀</text>\n  <line x1=\"476\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Potentiel d’arrêt U₀ :</text>\n  <text x=\"486\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Ec,max = ½ m v_max² = e · U₀</text>\n  <text x=\"580\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">1 eV = 1,6 × 10⁻¹⁹ J · h = 6,62 × 10⁻³⁴ J·s</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’extraction d’électrons n’a lieu que si l’énergie du photon hν dépasse le travail d’extraction W₀ (donc ν ≥ ν₀ ou λ ≤ λ₀)."
+        },
+        {
+          "num": 2,
+          "label": "L’intensité lumineuse augmente le nombre d’électrons émis (courant de saturation), mais ne change pas Ec,max ni U₀."
+        }
+      ]
+    }
+  ]
 }

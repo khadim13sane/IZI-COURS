@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est la formule brute générale d’une monoamine aliphatique saturée à $n$ atomes de carbone ?",
-      "options": ["$\\text{C}_n\\text{H}_{2n+1}\\text{N}$", "$\\text{C}_n\\text{H}_{2n+3}\\text{N}$", "$\\text{C}_n\\text{H}_{2n+2}\\text{N}$", "$\\text{C}_n\\text{H}_{2n}\\text{N}$"],
+      "options": [
+        "$\\text{C}_n\\text{H}_{2n+1}\\text{N}$",
+        "$\\text{C}_n\\text{H}_{2n+3}\\text{N}$",
+        "$\\text{C}_n\\text{H}_{2n+2}\\text{N}$",
+        "$\\text{C}_n\\text{H}_{2n}\\text{N}$"
+      ],
       "correctIndex": 1,
       "explanation": "L’amine dérive de $\\text{NH}_3$ par remplacement de H par des groupes alkyles : $\\text{C}_n\\text{H}_{2n+3}\\text{N}$ ($M = 14n + 17$)."
     },
     {
       "question": "Quelle est la classe de l’amine $\\text{CH}_3\\text{—NH—CH}_2\\text{—CH}_3$ ?",
-      "options": ["Primaire", "Secondaire", "Tertiaire", "Ion ammonium"],
+      "options": [
+        "Primaire",
+        "Secondaire",
+        "Tertiaire",
+        "Ion ammonium"
+      ],
       "correctIndex": 1,
       "explanation": "L’atome d’azote est lié directement à $2$ atomes de carbone (un méthyle et un éthyle) : c’est une amine SECONDAIRE."
     },
     {
       "question": "À quoi sont dues les propriétés basique et nucléophile des amines ?",
-      "options": ["Aux atomes d’hydrogène", "Au doublet non liant porté par l’atome d’azote", "À la chaîne carbonée uniquement", "À une double liaison"],
+      "options": [
+        "Aux atomes d’hydrogène",
+        "Au doublet non liant porté par l’atome d’azote",
+        "À la chaîne carbonée uniquement",
+        "À une double liaison"
+      ],
       "correctIndex": 1,
       "explanation": "Le doublet non liant de l’azote peut capter un proton $\\text{H}^+$ (basicité) ou attaquer un carbone $\\delta^+$ (nucléophilie)."
     }
@@ -54,11 +69,31 @@
             "Pour une amine aliphatique saturée, la formule brute est $\\text{C}_n\\text{H}_{2n+3}\\text{N}$, de masse molaire $M = 14n + 17\\text{ g}\\cdot\\text{mol}^{-1}$ (le pourcentage massique d’azote vaut $\\%\\text{N} = \\frac{1400}{14n + 17}$)."
           ],
           "tableau": {
-            "headers": ["Classe d’amine", "Formule générale", "Nombre de C liés à N", "Exemple et nom IUPAC"],
+            "headers": [
+              "Classe d’amine",
+              "Formule générale",
+              "Nombre de C liés à N",
+              "Exemple et nom IUPAC"
+            ],
             "rows": [
-              ["Primaire (I)", "$\\text{R—NH}_2$", "$1$", "$\\text{CH}_3\\text{CH}_2\\text{NH}_2$ : éthanamine"],
-              ["Secondaire (II)", "$\\text{R}_1\\text{—NH—R}_2$", "$2$", "$\\text{CH}_3\\text{—NH—C}_2\\text{H}_5$ : $N$-méthyléthanamine"],
-              ["Tertiaire (III)", "$\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$", "$3$", "$(\\text{CH}_3)_3\\text{N}$ : $N,N$-diméthylméthanamine"]
+              [
+                "Primaire (I)",
+                "$\\text{R—NH}_2$",
+                "$1$",
+                "$\\text{CH}_3\\text{CH}_2\\text{NH}_2$ : éthanamine"
+              ],
+              [
+                "Secondaire (II)",
+                "$\\text{R}_1\\text{—NH—R}_2$",
+                "$2$",
+                "$\\text{CH}_3\\text{—NH—C}_2\\text{H}_5$ : $N$-méthyléthanamine"
+              ],
+              [
+                "Tertiaire (III)",
+                "$\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$",
+                "$3$",
+                "$(\\text{CH}_3)_3\\text{N}$ : $N,N$-diméthylméthanamine"
+              ]
             ]
           }
         },
@@ -72,6 +107,9 @@
           ],
           "attention": "Piège classique : le 2-méthylpropan-2-amine $(\\text{CH}_3)_3\\text{C—NH}_2$ est une amine PRIMAIRE (l’azote n’est lié qu’à $1$ seul carbone !), alors que l’alcool correspondant $(\\text{CH}_3)_3\\text{C—OH}$ est un alcool TERTIAIRE !"
         }
+      ],
+      "schema_ids": [
+        "tle-pc-17-classes-amines-basicite"
       ]
     },
     {
@@ -236,73 +274,133 @@
   "quiz": [
     {
       "question": "Quelle est la masse molaire d’une monoamine aliphatique saturée à $n$ carbones ?",
-      "options": ["$14n + 18$", "$14n + 17$", "$14n + 14$", "$12n + 17$"],
+      "options": [
+        "$14n + 18$",
+        "$14n + 17$",
+        "$14n + 14$",
+        "$12n + 17$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{C}_n\\text{H}_{2n+3}\\text{N} \\implies 12n + (2n + 3) + 14 = 14n + 17$."
     },
     {
       "question": "Quelle est la classe de $(\\text{CH}_3)_3\\text{C—NH}_2$ ?",
-      "options": ["Tertiaire", "Primaire", "Secondaire", "Quaternaire"],
+      "options": [
+        "Tertiaire",
+        "Primaire",
+        "Secondaire",
+        "Quaternaire"
+      ],
       "correctIndex": 1,
       "explanation": "L’atome d’azote n’est lié qu’à $1$ seul carbone : c’est une amine PRIMAIRE !"
     },
     {
       "question": "Quelle est la géométrie autour de l’atome d’azote dans une amine ?",
-      "options": ["Plane triangulaire", "Linéaire", "Pyramidale à base triangulaire", "Octaédrique"],
+      "options": [
+        "Plane triangulaire",
+        "Linéaire",
+        "Pyramidale à base triangulaire",
+        "Octaédrique"
+      ],
       "correctIndex": 2,
       "explanation": "Comme dans $\\text{NH}_3$, les $3$ liaisons et le doublet non liant forment une pyramide (angles $\\approx 107^\\circ$)."
     },
     {
       "question": "En solution aqueuse, une amine est :",
-      "options": ["Un acide fort", "Une base faible ($\\text{pH} > 7$)", "Une base forte", "Neutre"],
+      "options": [
+        "Un acide fort",
+        "Une base faible ($\\text{pH} > 7$)",
+        "Une base forte",
+        "Neutre"
+      ],
       "correctIndex": 1,
       "explanation": "Elle capte partiellement un proton de l’eau en libérant $\\text{OH}^-$ : base faible."
     },
     {
       "question": "Quel est l’acide conjugué de la méthanamine $\\text{CH}_3\\text{NH}_2$ ?",
-      "options": ["$\\text{CH}_3\\text{NH}^-$", "$\\text{CH}_3\\text{NH}_3^+$ (ion méthylammonium)", "$\\text{NH}_4^+$", "$\\text{CH}_3\\text{OH}$"],
+      "options": [
+        "$\\text{CH}_3\\text{NH}^-$",
+        "$\\text{CH}_3\\text{NH}_3^+$ (ion méthylammonium)",
+        "$\\text{NH}_4^+$",
+        "$\\text{CH}_3\\text{OH}$"
+      ],
       "correctIndex": 1,
       "explanation": "En captant $\\text{H}^+$, $\\text{CH}_3\\text{NH}_2$ donne l’ion méthylammonium $\\text{CH}_3\\text{NH}_3^+$."
     },
     {
       "question": "Lors de la réaction d’Hofmann entre $\\text{R}_3\\text{N}$ et $\\text{CH}_3\\text{I}$, quel rôle joue l’amine ?",
-      "options": ["Électrophile", "Nucléophile (donneur de doublet)", "Oxydant", "Acide"],
+      "options": [
+        "Électrophile",
+        "Nucléophile (donneur de doublet)",
+        "Oxydant",
+        "Acide"
+      ],
       "correctIndex": 1,
       "explanation": "Son doublet non liant attaque le carbone $\\delta^+$ de $\\text{CH}_3\\text{I}$ : elle agit comme nucléophile."
     },
     {
       "question": "Quel est le nom IUPAC de $\\text{CH}_3\\text{—NH—CH}_3$ ?",
-      "options": ["Éthanamine", "$N$-méthylméthanamine", "Diméthylamide", "Propanamine"],
+      "options": [
+        "Éthanamine",
+        "$N$-méthylméthanamine",
+        "Diméthylamide",
+        "Propanamine"
+      ],
       "correctIndex": 1,
       "explanation": "Chaîne principale : méthanamine, substituant méthyle sur N : $N$-méthylméthanamine."
     },
     {
       "question": "Une solution aqueuse d’amine fait virer le bleu de bromothymol (BBT) au :",
-      "options": ["Jaune", "Vert", "Bleu", "Rouge"],
+      "options": [
+        "Jaune",
+        "Vert",
+        "Bleu",
+        "Rouge"
+      ],
       "correctIndex": 2,
       "explanation": "En milieu basique ($\\text{pH} > 7,6$), le BBT est bleu."
     },
     {
       "question": "Comment appelle-t-on le produit final $(\\text{R}_4\\text{N}^+ + \\text{I}^-)$ d’une alkylation poussée d’Hofmann ?",
-      "options": ["Un amide", "Un sel d’ammonium quaternaire", "Un ester", "Un nitrile"],
+      "options": [
+        "Un amide",
+        "Un sel d’ammonium quaternaire",
+        "Un ester",
+        "Un nitrile"
+      ],
       "correctIndex": 1,
       "explanation": "L’azote lié à $4$ groupes alkyles porte une charge $+$ : c’est un sel d’ammonium quaternaire."
     },
     {
       "question": "La réaction d’une amine avec l’acide chlorhydrique ($\\text{H}_3\\text{O}^+$) est :",
-      "options": ["Très lente et limitée", "Rapide et TOTALE", "Impossible", "Endothermique et équilibrée"],
+      "options": [
+        "Très lente et limitée",
+        "Rapide et TOTALE",
+        "Impossible",
+        "Endothermique et équilibrée"
+      ],
       "correctIndex": 1,
       "explanation": "Toute réaction entre une base faible et un acide fort $\\text{H}_3\\text{O}^+$ est rapide et totale."
     },
     {
       "question": "Combien existe-t-il d’amines isomères de formule $\\text{C}_3\\text{H}_9\\text{N}$ ?",
-      "options": ["$2$", "$3$", "$4$", "$5$"],
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
       "correctIndex": 2,
       "explanation": "$2$ primaires, $1$ secondaire et $1$ tertiaire, soit $4$ isomères."
     },
     {
       "question": "Dans la liaison $\\text{C—I}$ de l’iodométhane $\\text{CH}_3\\text{I}$, quel atome porte la charge partielle positive $\\delta^+$ ?",
-      "options": ["L’iode $\\text{I}$", "Le carbone $\\text{C}$", "Aucun", "Les deux"],
+      "options": [
+        "L’iode $\\text{I}$",
+        "Le carbone $\\text{C}$",
+        "Aucun",
+        "Les deux"
+      ],
       "correctIndex": 1,
       "explanation": "L’iode étant plus électronégatif, la liaison est polarisée $\\text{C}^{\\delta+}\\text{—I}^{\\delta-}$."
     }
@@ -316,20 +414,82 @@
     "Nomenclature : suffixes « -amine » et préfixes « $N$-alkyl » pour les substituants fixés sur l’azote."
   ],
   "lexique": [
-    { "terme": "Amine", "definition": "Composé azoté dérivant de $\\text{NH}_3$ par substitution d’un à trois hydrogènes par des groupes alkyles." },
-    { "terme": "Doublet non liant", "definition": "Paire d’électrons de valence de l’azote non engagée dans une liaison, responsable de la basicité et de la nucléophilie." },
-    { "terme": "Ion alkylammonium", "definition": "Acide conjugué d’une amine (ex. $\\text{R—NH}_3^+$)." },
-    { "terme": "Nucléophile", "definition": "Espèce riche en électrons attirée par les sites déficitaires en électrons ($\\delta^+$)." },
-    { "terme": "Alkylation d’Hofmann", "definition": "Substitution nucléophile d’un halogénoalcane $\\text{R'—X}$ par une amine." },
-    { "terme": "Sel d’ammonium quaternaire", "definition": "Composé ionique $(\\text{R}_4\\text{N}^+ + \\text{X}^-)$ obtenu en fin d’alkylation." }
+    {
+      "terme": "Amine",
+      "definition": "Composé azoté dérivant de $\\text{NH}_3$ par substitution d’un à trois hydrogènes par des groupes alkyles."
+    },
+    {
+      "terme": "Doublet non liant",
+      "definition": "Paire d’électrons de valence de l’azote non engagée dans une liaison, responsable de la basicité et de la nucléophilie."
+    },
+    {
+      "terme": "Ion alkylammonium",
+      "definition": "Acide conjugué d’une amine (ex. $\\text{R—NH}_3^+$)."
+    },
+    {
+      "terme": "Nucléophile",
+      "definition": "Espèce riche en électrons attirée par les sites déficitaires en électrons ($\\delta^+$)."
+    },
+    {
+      "terme": "Alkylation d’Hofmann",
+      "definition": "Substitution nucléophile d’un halogénoalcane $\\text{R'—X}$ par une amine."
+    },
+    {
+      "terme": "Sel d’ammonium quaternaire",
+      "definition": "Composé ionique $(\\text{R}_4\\text{N}^+ + \\text{X}^-)$ obtenu en fin d’alkylation."
+    }
   ],
   "flashcards": [
-    { "tag": "Piège classe", "front": "Quelle est la classe de $(\\text{CH}_3)_3\\text{C—NH}_2$ ?", "back": "Amine PRIMAIRE (car l’azote n’est lié qu’à $1$ seul carbone !)." },
-    { "tag": "Masse molaire", "front": "Comment relier $M$ et $n$ pour une amine aliphatique saturée ?", "back": "$M = 14n + 17$ (et $M = \\frac{1400}{\\%\\text{N}}$)." },
-    { "tag": "Basicité", "front": "Quelle est l’équation d’une amine $\\text{RNH}_2$ dans l’eau ?", "back": "$\\text{RNH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{RNH}_3^+ + \\text{OH}^-$ (base faible, $\\text{pH} > 7$)." },
-    { "tag": "Hofmann", "front": "Que donne une amine tertiaire $\\text{R}_3\\text{N}$ avec $\\text{R'—I}$ ?", "back": "En une seule étape, un sel d’ammonium quaternaire $(\\text{R}_3\\text{R'N}^+ + \\text{I}^-)$." },
-    { "tag": "Origine", "front": "Pourquoi les amines sont-elles à la fois basiques et nucléophiles ?", "back": "Grâce au doublet non liant porté par l’atome d’azote." },
-    { "tag": "Dosage", "front": "Comment déterminer $M$ d’une amine par dosage avec $\\text{HCl}$ ?", "back": "À l’équivalence $n = C_a V_{aE}$, d’où $M = \\frac{m}{C_a V_{aE}}$." }
+    {
+      "tag": "Piège classe",
+      "front": "Quelle est la classe de $(\\text{CH}_3)_3\\text{C—NH}_2$ ?",
+      "back": "Amine PRIMAIRE (car l’azote n’est lié qu’à $1$ seul carbone !)."
+    },
+    {
+      "tag": "Masse molaire",
+      "front": "Comment relier $M$ et $n$ pour une amine aliphatique saturée ?",
+      "back": "$M = 14n + 17$ (et $M = \\frac{1400}{\\%\\text{N}}$)."
+    },
+    {
+      "tag": "Basicité",
+      "front": "Quelle est l’équation d’une amine $\\text{RNH}_2$ dans l’eau ?",
+      "back": "$\\text{RNH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{RNH}_3^+ + \\text{OH}^-$ (base faible, $\\text{pH} > 7$)."
+    },
+    {
+      "tag": "Hofmann",
+      "front": "Que donne une amine tertiaire $\\text{R}_3\\text{N}$ avec $\\text{R'—I}$ ?",
+      "back": "En une seule étape, un sel d’ammonium quaternaire $(\\text{R}_3\\text{R'N}^+ + \\text{I}^-)$."
+    },
+    {
+      "tag": "Origine",
+      "front": "Pourquoi les amines sont-elles à la fois basiques et nucléophiles ?",
+      "back": "Grâce au doublet non liant porté par l’atome d’azote."
+    },
+    {
+      "tag": "Dosage",
+      "front": "Comment déterminer $M$ d’une amine par dosage avec $\\text{HCl}$ ?",
+      "back": "À l’équivalence $n = C_a V_{aE}$, d’où $M = \\frac{m}{C_a V_{aE}}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-17-classes-amines-basicite",
+      "titre": "Classes d’amines (I, II, III), doublet non liant sur l’azote et réaction acido-basique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois classes d'amines, doublet non liant sur l'azote et basicité\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Structure des 3 classes d’amines et rôle du doublet non liant de l’azote (basicité &amp; nucléophilie)</text>\n\n  <!-- 1. Amine primaire -->\n  <rect x=\"22\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"128\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Amine primaire (I)</text>\n  <!-- Doublet non liant -->\n  <circle cx=\"122\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"134\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"128\" cy=\"112\" r=\"15\" fill=\"#1D4ED8\"/><text x=\"128\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"114\" y1=\"118\" x2=\"74\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"64\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <line x1=\"128\" y1=\"127\" x2=\"128\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"128\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <line x1=\"142\" y1=\"118\" x2=\"182\" y2=\"142\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"192\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <text x=\"128\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1D4ED8\">R — NH₂ (1 groupe R)</text>\n\n  <!-- 2. Amine secondaire -->\n  <rect x=\"254\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Amine secondaire (II)</text>\n  <circle cx=\"354\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"366\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"360\" cy=\"112\" r=\"15\" fill=\"#0F766E\"/><text x=\"360\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"346\" y1=\"118\" x2=\"306\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"296\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₁</text>\n  <line x1=\"360\" y1=\"127\" x2=\"360\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <line x1=\"374\" y1=\"118\" x2=\"414\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"424\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₂</text>\n  <text x=\"360\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">R₁ — NH — R₂ (2 groupes R)</text>\n\n  <!-- 3. Amine tertiaire -->\n  <rect x=\"486\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"592\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Amine tertiaire (III)</text>\n  <circle cx=\"586\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"598\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"592\" cy=\"112\" r=\"15\" fill=\"#E85D3F\"/><text x=\"592\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"578\" y1=\"118\" x2=\"538\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"528\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₁</text>\n  <line x1=\"592\" y1=\"127\" x2=\"592\" y2=\"156\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₂</text>\n  <line x1=\"606\" y1=\"118\" x2=\"646\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"656\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₃</text>\n  <text x=\"592\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">R₁R₂R₃N (3 groupes R)</text>\n\n  <!-- Bandeau propriétés du doublet -->\n  <rect x=\"22\" y=\"206\" width=\"676\" height=\"68\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Le doublet non liant sur N confère aux amines deux propriétés majeures :</text>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">1. Caractère basique (capte H⁺) : R—NH₂ + H₂O ⇌ R—NH₃⁺ + OH⁻   (pH &gt; 7)</text>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">2. Caractère nucléophile (Hofmann) : attaque les dérivés halogénés R’—X (I → II → III → sel d’ammonium IV)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Contrairement aux alcools, la classe d’une amine dépend du nombre de groupes carbonés directement liés à l’atome d’azote N."
+        },
+        {
+          "num": 2,
+          "label": "Les amines sont des bases faibles en solution aqueuse grâce au doublet non liant disponible sur N."
+        }
+      ]
+    }
+  ]
 }

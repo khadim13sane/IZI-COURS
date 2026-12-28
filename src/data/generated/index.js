@@ -104867,6 +104867,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\text{Équilibre vertical : } k\\Delta\\ell_0 = mg \\implies T_0 = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{\\Delta\\ell_0}{g}}"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-11-pendule-elastique"
         ]
       },
       {
@@ -105275,7 +105278,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-11-pendule-elastique",
+        "titre": "Pendule élastique horizontal non amorti et courbe sinusoïdale x(t)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pendule élastique horizontal non amorti et courbe sinusoïdale x(t)\">\n  <defs>\n    <marker id=\"tpc11Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc11Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Oscillateur harmonique mécanique : pendule élastique horizontal (x’’ + (k/m)x = 0)</text>\n\n  <!-- Gauche : Schéma ressort + masse -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Dispositif (banc sans frottements)</text>\n\n  <!-- Mur fixe gauche + banc horizontal -->\n  <line x1=\"54\" y1=\"106\" x2=\"54\" y2=\"188\" stroke=\"#0F172A\" stroke-width=\"3.2\"/>\n  <line x1=\"54\" y1=\"188\" x2=\"324\" y2=\"188\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Ressort en zigzag de x=54 à x=206 -->\n  <polyline points=\"54,158 72,158 82,140 98,176 114,140 130,176 146,140 162,176 178,140 192,158 206,158\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <text x=\"130\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Ressort (raideur k)</text>\n\n  <!-- Masse m -->\n  <rect x=\"206\" y=\"132\" width=\"64\" height=\"56\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"238\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">m</text>\n\n  <!-- Force de rappel T = -k x vers la gauche -->\n  <line x1=\"206\" y1=\"158\" x2=\"146\" y2=\"158\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#tpc11Red)\"/>\n  <text x=\"176\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">T = −k · x</text>\n\n  <!-- Axe Ox + position d'équilibre O -->\n  <line x1=\"116\" y1=\"224\" x2=\"318\" y2=\"224\" stroke=\"#0F172A\" stroke-width=\"1.6\" marker-end=\"url(#tpc11Dark)\"/>\n  <line x1=\"178\" y1=\"216\" x2=\"178\" y2=\"232\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <line x1=\"238\" y1=\"216\" x2=\"238\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"178\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">O (x=0)</text>\n  <text x=\"238\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">x &gt; 0</text>\n  <text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Énergie mécanique : Em = ½ k Xm² = cte</text>\n\n  <!-- Droite : Courbe sinusoïdale x(t) -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Élongation x(t) = Xm · cos(ω₀t)</text>\n\n  <line x1=\"406\" y1=\"164\" x2=\"676\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc11Dark)\"/>\n  <line x1=\"422\" y1=\"234\" x2=\"422\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc11Dark)\"/>\n  <text x=\"414\" y=\"114\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">+Xm</text>\n  <text x=\"414\" y=\"220\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">−Xm</text>\n\n  <path d=\"M422 110 C450 110 450 218 478 218 C506 218 506 110 534 110 C562 110 562 218 590 218 C618 218 618 110 646 110\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <!-- Période propre T0 -->\n  <line x1=\"422\" y1=\"96\" x2=\"534\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <line x1=\"422\" y1=\"90\" x2=\"422\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <line x1=\"534\" y1=\"90\" x2=\"534\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"478\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">T₀ = 2π √(m/k)</text>\n  <text x=\"535\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Pulsation propre : ω₀ = √(k / m)</text>\n  <text x=\"535\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Indépendante de l’amplitude Xm (isochronisme)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En l’absence de frottements, l’énergie mécanique se conserve : Em = Ec + Ep = ½mv² + ½kx² = ½kXm²."
+          },
+          {
+            "num": 2,
+            "label": "Analogie électromécanique : masse m ↔ inductance L, raideur k ↔ 1/C, élongation x ↔ charge q."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-12-interferences-lumineuses",
@@ -105361,6 +105382,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\text{Frange brillante : } \\delta = k\\lambda \\quad (k \\in \\mathbb{Z}), \\qquad \\text{Frange sombre : } \\delta = \\left(k + \\frac{1}{2}\\right)\\lambda"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-12-fentes-young"
         ]
       },
       {
@@ -105742,7 +105766,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-12-fentes-young",
+        "titre": "Dispositif des fentes d’Young (S₁, S₂) et figure d’interférences (interfrange i)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Dispositif des fentes d'Young et franges d'interférences lumineuses\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Fentes d’Young : différence de marche δ = a·x / D et interfrange i = λ·D / a</text>\n\n  <!-- Axe optique central y=160 -->\n  <line x1=\"40\" y1=\"160\" x2=\"540\" y2=\"160\" stroke=\"#94A3B8\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Source S -->\n  <circle cx=\"58\" cy=\"160\" r=\"7\" fill=\"#E85D3F\"/>\n  <text x=\"58\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">S (λ)</text>\n\n  <!-- Écran percé des 2 fentes S1(190, 122) et S2(190, 198) -->\n  <line x1=\"190\" y1=\"54\" x2=\"190\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <line x1=\"190\" y1=\"129\" x2=\"190\" y2=\"191\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <line x1=\"190\" y1=\"205\" x2=\"190\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <text x=\"176\" y=\"124\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">S₁</text>\n  <text x=\"176\" y=\"204\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">S₂</text>\n  <text x=\"202\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">a</text>\n\n  <!-- Rayons S -> S1, S2 puis vers M(510, 102) -->\n  <line x1=\"65\" y1=\"160\" x2=\"190\" y2=\"122\" stroke=\"#F59E0B\" stroke-width=\"1.8\"/>\n  <line x1=\"65\" y1=\"160\" x2=\"190\" y2=\"198\" stroke=\"#F59E0B\" stroke-width=\"1.8\"/>\n  <line x1=\"190\" y1=\"122\" x2=\"510\" y2=\"102\" stroke=\"#3B82F6\" stroke-width=\"2.2\"/>\n  <line x1=\"190\" y1=\"198\" x2=\"510\" y2=\"102\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <text x=\"350\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">d₁ = S₁M</text>\n  <text x=\"368\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">d₂ = S₂M</text>\n\n  <!-- Écran d'observation (x=510) avec franges alternées -->\n  <rect x=\"510\" y=\"54\" width=\"22\" height=\"212\" rx=\"3\" fill=\"#0F172A\"/>\n  <!-- Franges brillantes (jaune/corail) espacées de i=26px -->\n  <rect x=\"512\" y=\"76\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n  <rect x=\"512\" y=\"102\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n  <rect x=\"512\" y=\"128\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n  <rect x=\"512\" y=\"155\" width=\"18\" height=\"10\" fill=\"#E85D3F\"/>\n  <rect x=\"512\" y=\"182\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n  <rect x=\"512\" y=\"208\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n  <rect x=\"512\" y=\"234\" width=\"18\" height=\"10\" fill=\"#FDE047\"/>\n\n  <circle cx=\"510\" cy=\"102\" r=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"502\" y=\"96\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">M(x)</text>\n  <text x=\"502\" y=\"164\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n\n  <!-- Cote D -->\n  <line x1=\"190\" y1=\"274\" x2=\"510\" y2=\"274\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"350\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Distance D (D ≫ a)</text>\n\n  <!-- Encadré conditions d'interférences -->\n  <rect x=\"546\" y=\"54\" width=\"156\" height=\"212\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"624\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Conditions</text>\n  <text x=\"556\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Frange brillante :</text>\n  <text x=\"556\" y=\"120\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">δ = k · λ  ⇒  x = k · i</text>\n  <text x=\"556\" y=\"148\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Frange sombre :</text>\n  <text x=\"556\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">δ = (k + ½) · λ</text>\n  <line x1=\"556\" y1=\"182\" x2=\"692\" y2=\"182\" stroke=\"#CBD5E1\"/>\n  <text x=\"624\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">i = λ · D / a</text>\n  <text x=\"624\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Frange centrale (k=0)</text>\n  <text x=\"624\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">toujours brillante en O</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les deux fentes S₁ et S₂ issues d’une même source S forment deux sources cohérentes et synchrones."
+          },
+          {
+            "num": 2,
+            "label": "L’interfrange i = λD/a est la distance séparant les centres de deux franges consécutives de même nature."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-13-effet-photoelectrique",
@@ -105873,6 +105915,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Astuce : quand $E_{c,\\max}$ est en $\\text{eV}$, $U_0$ en volts a EXACTEMENT la même valeur numérique ($0,86\\text{ eV} \\iff U_0 = 0,86\\text{ V}$) !"
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-13-courbe-einstein"
         ]
       },
       {
@@ -106223,7 +106268,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-13-courbe-einstein",
+        "titre": "Effet photoélectrique : graphe Ec,max = h·ν − W₀ et fréquence seuil ν₀",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Graphe d'Einstein de l'énergie cinétique maximale en fonction de la fréquence\">\n  <defs>\n    <marker id=\"tpc13Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Relation d’Einstein : E_c,max = h·ν − W₀ = e · U₀ (extraction si ν ≥ ν₀)</text>\n\n  <!-- Axes : origine O(108, 198) -->\n  <line x1=\"74\" y1=\"198\" x2=\"438\" y2=\"198\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc13Dark)\"/>\n  <line x1=\"108\" y1=\"274\" x2=\"108\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc13Dark)\"/>\n  <text x=\"442\" y=\"202\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">ν (Hz)</text>\n  <text x=\"100\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Ec,max</text>\n\n  <!-- Zone sans extraction (0 à nu0 = 218) -->\n  <rect x=\"109\" y=\"176\" width=\"109\" height=\"21\" fill=\"#FEE2E2\"/>\n  <text x=\"164\" y=\"191\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Pas d’effet</text>\n\n  <!-- Prolongement pointillé vers -W0 en (108, 256) -->\n  <line x1=\"108\" y1=\"256\" x2=\"218\" y2=\"198\" stroke=\"#94A3B8\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"108\" cy=\"256\" r=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"100\" y=\"260\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">−W₀</text>\n\n  <!-- Droite réelle Ec,max = h(nu - nu0) de (218, 198) à (418, 92) -->\n  <line x1=\"218\" y1=\"198\" x2=\"418\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n  <circle cx=\"218\" cy=\"198\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"218\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">ν₀ (seuil)</text>\n  <text x=\"346\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\" transform=\"rotate(-28 346 114)\">Pente = h (Planck)</text>\n\n  <!-- Encadré formules quantiques -->\n  <rect x=\"462\" y=\"52\" width=\"236\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules de l’effet photo.</text>\n  <text x=\"476\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Photon : E = h·ν = h·c / λ</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Travail d’extraction : W₀ = h·ν₀</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Condition : ν ≥ ν₀  ⇔  λ ≤ λ₀</text>\n  <line x1=\"476\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Potentiel d’arrêt U₀ :</text>\n  <text x=\"486\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Ec,max = ½ m v_max² = e · U₀</text>\n  <text x=\"580\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">1 eV = 1,6 × 10⁻¹⁹ J · h = 6,62 × 10⁻³⁴ J·s</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’extraction d’électrons n’a lieu que si l’énergie du photon hν dépasse le travail d’extraction W₀ (donc ν ≥ ν₀ ou λ ≤ λ₀)."
+          },
+          {
+            "num": 2,
+            "label": "L’intensité lumineuse augmente le nombre d’électrons émis (courant de saturation), mais ne change pas Ec,max ni U₀."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-14-niveaux-energie",
@@ -106378,6 +106441,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Avec $R_H = 1,097\\times 10^7\\text{ m}^{-1}$ : $\\frac{1}{\\lambda_{\\lim}} = \\frac{R_H}{4} \\implies \\lambda_{\\lim} = \\frac{4}{1,097\\times 10^7} \\approx 364,6\\text{ nm}$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-14-hydrogene-niveaux"
         ]
       },
       {
@@ -106703,7 +106769,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-14-hydrogene-niveaux",
+        "titre": "Diagramme des niveaux d’énergie de l’atome d’hydrogène (En = −13,6 / n² eV)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme des niveaux d'énergie quantifiés de l'atome d'hydrogène\">\n  <defs>\n    <marker id=\"tpc14Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc14Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc14Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Quantification de l’atome d’hydrogène : Eₙ = −13,6 / n² (en eV) et transitions</text>\n\n  <!-- Niveaux horizontaux (x=110..420) -->\n  <!-- n = infini : E = 0 eV (y=58) -->\n  <line x1=\"110\" y1=\"58\" x2=\"420\" y2=\"58\" stroke=\"#64748B\" stroke-width=\"1.8\" stroke-dasharray=\"6 3\"/>\n  <text x=\"102\" y=\"62\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#475569\">0 eV</text>\n  <text x=\"428\" y=\"62\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">n = ∞ (Ionisation)</text>\n\n  <!-- n = 4 : -0.85 eV (y=86) -->\n  <line x1=\"110\" y1=\"86\" x2=\"420\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"102\" y=\"90\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">−0,85 eV</text>\n  <text x=\"428\" y=\"90\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">n = 4</text>\n\n  <!-- n = 3 : -1.51 eV (y=114) -->\n  <line x1=\"110\" y1=\"114\" x2=\"420\" y2=\"114\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"102\" y=\"118\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">−1,51 eV</text>\n  <text x=\"428\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">n = 3</text>\n\n  <!-- n = 2 : -3.40 eV (y=156) -->\n  <line x1=\"110\" y1=\"156\" x2=\"420\" y2=\"156\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <text x=\"102\" y=\"160\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">−3,40 eV</text>\n  <text x=\"428\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">n = 2 (1er état excité)</text>\n\n  <!-- n = 1 : -13.6 eV (y=252) -->\n  <line x1=\"110\" y1=\"252\" x2=\"420\" y2=\"252\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"102\" y=\"256\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">−13,6 eV</text>\n  <text x=\"428\" y=\"256\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">n = 1 (État fondamental)</text>\n\n  <!-- Flèche Absorption (n=1 -> n=3) en vert sarcelle -->\n  <line x1=\"160\" y1=\"250\" x2=\"160\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Teal)\"/>\n  <text x=\"150\" y=\"206\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Absorption</text>\n\n  <!-- Flèche Émission Lyman (n=2 -> n=1, UV) en bleu -->\n  <line x1=\"254\" y1=\"158\" x2=\"254\" y2=\"248\" stroke=\"#3B82F6\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Blue)\"/>\n  <text x=\"262\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">Lyman (UV)</text>\n\n  <!-- Flèches Émission Balmer (n=3->2 et n=4->2, Visible) en corail -->\n  <line x1=\"336\" y1=\"116\" x2=\"336\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Red)\"/>\n  <line x1=\"376\" y1=\"88\" x2=\"376\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc14Red)\"/>\n  <text x=\"356\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Balmer (Visible)</text>\n\n  <!-- Encadré relation de Bohr -->\n  <rect x=\"536\" y=\"102\" width=\"166\" height=\"126\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"619\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Relation de Bohr</text>\n  <text x=\"619\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">|ΔE| = |E_p − E_n|</text>\n  <text x=\"619\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">= h·ν = h·c / λ</text>\n  <text x=\"619\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Énergie d’ionisation :</text>\n  <text x=\"619\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">E_i = 13,6 eV (n=1 → ∞)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Flèche montante = absorption d’un photon d’énergie exacte ΔE ; flèche descendante = émission d’un photon."
+          },
+          {
+            "num": 2,
+            "label": "Les raies visibles de l’hydrogène (série de Balmer) correspondent aux transitions aboutissant au niveau n = 2."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-15-reactions-nucleaires",
@@ -106855,6 +106939,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Comme $85\\,\\% > 50\\,\\%$, l’âge trouvé ($1\\,344\\text{ ans}$) est bien inférieur à une demi-vie ($5\\,730\\text{ ans}$)."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-15-decroissance-radioactive"
         ]
       },
       {
@@ -107201,7 +107288,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-15-decroissance-radioactive",
+        "titre": "Courbe de décroissance radioactive N(t) = N₀·e^(−λt), demi-vie t₁/₂ et constante de temps τ",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de décroissance radioactive N(t) avec demi-vie t1/2 et constante de temps tau\">\n  <defs>\n    <marker id=\"tpc15Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Décroissance radioactive : N(t) = N₀ · e^(−λt) et lecture graphique de t₁/₂ et τ</text>\n\n  <!-- Axes : origine O(88, 244) -->\n  <line x1=\"68\" y1=\"244\" x2=\"438\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc15Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc15Dark)\"/>\n  <text x=\"442\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">t</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">N(t)</text>\n\n  <!-- N0 en y=72 (hauteur 172px) ; t1/2 = 76px => x=164 (N0/2, y=158), x=240 (N0/4, y=201), x=316 (N0/8, y=222) -->\n  <!-- tau = t1/2 / ln2 = 110px => tangente en t=0 coupe Ox à x=198 -->\n  <line x1=\"88\" y1=\"72\" x2=\"198\" y2=\"244\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"198\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n\n  <!-- Courbe N(t) -->\n  <path d=\"M88 72 C116 116 142 146 164 158 C196 184 220 194 240 201 C272 214 296 220 316 222 C356 232 390 237 424 240\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n\n  <!-- Repères N0, N0/2, N0/4 -->\n  <line x1=\"88\" y1=\"158\" x2=\"164\" y2=\"158\" stroke=\"#3B82F6\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"164\" y1=\"158\" x2=\"164\" y2=\"244\" stroke=\"#3B82F6\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"164\" cy=\"158\" r=\"5\" fill=\"#3B82F6\"/>\n\n  <line x1=\"88\" y1=\"201\" x2=\"240\" y2=\"201\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"240\" y1=\"201\" x2=\"240\" y2=\"244\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"240\" cy=\"201\" r=\"4\" fill=\"#3B82F6\"/>\n\n  <text x=\"80\" y=\"76\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">N₀</text>\n  <text x=\"80\" y=\"162\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">N₀/2</text>\n  <text x=\"80\" y=\"205\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">N₀/4</text>\n  <text x=\"164\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">t₁/₂</text>\n  <text x=\"240\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">2t₁/₂</text>\n  <text x=\"316\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">3t₁/₂</text>\n\n  <!-- Encadré lois nucléaires -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Relations radioactives</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• N(t) = N₀ · e^(−λt)</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Demi-vie : t₁/₂ = ln(2) / λ</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Constante de temps : τ = 1 / λ</text>\n  <text x=\"476\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Activité : A(t) = λ · N(t) (en Bq)</text>\n  <line x1=\"476\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"580\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Après n demi-vies : N = N₀ / 2ⁿ</text>\n  <text x=\"580\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Énergie libérée : E = |Δm| · c²</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À chaque durée égale à t₁/₂, le nombre de noyaux radioactifs restants (et l’activité A) est divisé par 2."
+          },
+          {
+            "num": 2,
+            "label": "Les lois de Soddy imposent la conservation du nombre de nucléons A et du nombre de charge Z dans toute réaction nucléaire."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-16-alcools",
@@ -107378,6 +107483,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Les électrons échangés coïncident : $3 \\times 4 e^- = 12 e^-$ cédés par l’éthanol $= 2 \\times 6 e^-$ captés par $\\text{Cr}_2\\text{O}_7^{2-}$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-16-classes-oxydation-alcools"
         ]
       },
       {
@@ -107714,7 +107822,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-16-classes-oxydation-alcools",
+        "titre": "Classes d’alcools (primaire, secondaire, tertiaire) et produits de leur oxydation ménagée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Oxydation ménagée des alcools primaire, secondaire et tertiaire\">\n  <defs>\n    <marker id=\"tpc16Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tpc16Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Oxydation ménagée des 3 classes d’alcools (Cr₂O₇²⁻ / MnO₄⁻ en milieu acide)</text>\n\n  <!-- Ligne 1 : Alcool primaire -->\n  <rect x=\"22\" y=\"44\" width=\"676\" height=\"68\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"40\" y=\"68\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Alcool primaire (I)</text>\n  <text x=\"40\" y=\"88\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R — CH₂ — OH</text>\n  <line x1=\"186\" y1=\"78\" x2=\"254\" y2=\"78\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc16Blue)\"/>\n  <text x=\"220\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#3B82F6\">Ox. défaut</text>\n  <rect x=\"262\" y=\"54\" width=\"160\" height=\"48\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"342\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">ALDÉHYDE (R—CHO)</text>\n  <text x=\"342\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F766E\">DNPH + · Fehling + · Tollens +</text>\n  <line x1=\"426\" y1=\"78\" x2=\"494\" y2=\"78\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc16Blue)\"/>\n  <text x=\"460\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#3B82F6\">Ox. excès</text>\n  <rect x=\"502\" y=\"54\" width=\"182\" height=\"48\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#1D4ED8\"/>\n  <text x=\"593\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1E3A8A\">ACIDE CARBOXYLIQUE</text>\n  <text x=\"593\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">R — COOH (pH acide)</text>\n\n  <!-- Ligne 2 : Alcool secondaire -->\n  <rect x=\"22\" y=\"126\" width=\"676\" height=\"68\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"40\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Alcool secondaire (II)</text>\n  <text x=\"40\" y=\"170\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R — CH(OH) — R’</text>\n  <line x1=\"186\" y1=\"160\" x2=\"254\" y2=\"160\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tpc16Teal)\"/>\n  <text x=\"220\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F766E\">Oxydant</text>\n  <rect x=\"262\" y=\"136\" width=\"204\" height=\"48\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\"/>\n  <text x=\"364\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">CÉTONE (R — CO — R’)</text>\n  <text x=\"364\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">DNPH + · Fehling − · Tollens −</text>\n  <text x=\"580\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748B\">L’oxydation s’arrête à la cétone</text>\n\n  <!-- Ligne 3 : Alcool tertiaire -->\n  <rect x=\"22\" y=\"208\" width=\"676\" height=\"64\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"40\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Alcool tertiaire (III)</text>\n  <text x=\"40\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₁R₂R₃C — OH</text>\n  <text x=\"440\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">PAS d’oxydation ménagée (aucun atome H sur le carbone fonctionnel !)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La DNPH donne un précipité jaune-orangé avec tous les composés carbonylés (aldéhydes ET cétones)."
+          },
+          {
+            "num": 2,
+            "label": "La liqueur de Fehling (précipité rouge brique) et le réactif de Tollens (miroir d’argent) identifient spécifiquement les aldéhydes."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-17-amines",
@@ -107825,6 +107951,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "Piège classique : le 2-méthylpropan-2-amine $(\\text{CH}_3)_3\\text{C—NH}_2$ est une amine PRIMAIRE (l’azote n’est lié qu’à $1$ seul carbone !), alors que l’alcool correspondant $(\\text{CH}_3)_3\\text{C—OH}$ est un alcool TERTIAIRE !"
           }
+        ],
+        "schema_ids": [
+          "tle-pc-17-classes-amines-basicite"
         ]
       },
       {
@@ -108188,7 +108317,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-17-classes-amines-basicite",
+        "titre": "Classes d’amines (I, II, III), doublet non liant sur l’azote et réaction acido-basique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois classes d'amines, doublet non liant sur l'azote et basicité\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Structure des 3 classes d’amines et rôle du doublet non liant de l’azote (basicité &amp; nucléophilie)</text>\n\n  <!-- 1. Amine primaire -->\n  <rect x=\"22\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"128\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Amine primaire (I)</text>\n  <!-- Doublet non liant -->\n  <circle cx=\"122\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"134\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"128\" cy=\"112\" r=\"15\" fill=\"#1D4ED8\"/><text x=\"128\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"114\" y1=\"118\" x2=\"74\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"64\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <line x1=\"128\" y1=\"127\" x2=\"128\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"128\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <line x1=\"142\" y1=\"118\" x2=\"182\" y2=\"142\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"192\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <text x=\"128\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1D4ED8\">R — NH₂ (1 groupe R)</text>\n\n  <!-- 2. Amine secondaire -->\n  <rect x=\"254\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Amine secondaire (II)</text>\n  <circle cx=\"354\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"366\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"360\" cy=\"112\" r=\"15\" fill=\"#0F766E\"/><text x=\"360\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"346\" y1=\"118\" x2=\"306\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"296\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₁</text>\n  <line x1=\"360\" y1=\"127\" x2=\"360\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/><text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">H</text>\n  <line x1=\"374\" y1=\"118\" x2=\"414\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"424\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₂</text>\n  <text x=\"360\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">R₁ — NH — R₂ (2 groupes R)</text>\n\n  <!-- 3. Amine tertiaire -->\n  <rect x=\"486\" y=\"44\" width=\"212\" height=\"148\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"592\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Amine tertiaire (III)</text>\n  <circle cx=\"586\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/><circle cx=\"598\" cy=\"86\" r=\"3\" fill=\"#E85D3F\"/>\n  <circle cx=\"592\" cy=\"112\" r=\"15\" fill=\"#E85D3F\"/><text x=\"592\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">N</text>\n  <line x1=\"578\" y1=\"118\" x2=\"538\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"528\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₁</text>\n  <line x1=\"592\" y1=\"127\" x2=\"592\" y2=\"156\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₂</text>\n  <line x1=\"606\" y1=\"118\" x2=\"646\" y2=\"142\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"656\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R₃</text>\n  <text x=\"592\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">R₁R₂R₃N (3 groupes R)</text>\n\n  <!-- Bandeau propriétés du doublet -->\n  <rect x=\"22\" y=\"206\" width=\"676\" height=\"68\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Le doublet non liant sur N confère aux amines deux propriétés majeures :</text>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">1. Caractère basique (capte H⁺) : R—NH₂ + H₂O ⇌ R—NH₃⁺ + OH⁻   (pH &gt; 7)</text>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">2. Caractère nucléophile (Hofmann) : attaque les dérivés halogénés R’—X (I → II → III → sel d’ammonium IV)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Contrairement aux alcools, la classe d’une amine dépend du nombre de groupes carbonés directement liés à l’atome d’azote N."
+          },
+          {
+            "num": 2,
+            "label": "Les amines sont des bases faibles en solution aqueuse grâce au doublet non liant disponible sur N."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-18-acides-carboxyliques-derives",
@@ -108336,6 +108483,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "Attention au piège classique du BAC : un catalyseur ($\\text{H}_2\\text{SO}_4$) et la température (car la réaction est athermique !) accélèrent l’atteinte de l’équilibre mais NE MODIFIENT PAS le rendement final !"
           }
+        ],
+        "schema_ids": [
+          "tle-pc-18-esterification-derivees"
         ]
       },
       {
@@ -108674,7 +108824,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-18-esterification-derivees",
+        "titre": "Estérification directe (lente et limitée) vs synthèse par dérivés d’acides (rapide et totale)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison entre estérification directe et synthèse d'ester par chlorure d'acyle ou anhydride\">\n  <defs>\n    <marker id=\"tpc18Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc18Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Synthèse d’un ester R—COO—R’ : voie directe limitée vs voie totale (dérivés d’acides)</text>\n\n  <!-- Voie 1 : Estérification directe -->\n  <rect x=\"22\" y=\"44\" width=\"676\" height=\"104\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"68\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Estérification directe (Acide carboxylique + Alcool)</text>\n\n  <rect x=\"42\" y=\"82\" width=\"234\" height=\"36\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"159\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">R—COOH  +  R’—OH</text>\n\n  <!-- Double flèche équilibre -->\n  <line x1=\"286\" y1=\"95\" x2=\"386\" y2=\"95\" stroke=\"#3B82F6\" stroke-width=\"2.2\" marker-end=\"url(#tpc18Blue)\"/>\n  <line x1=\"386\" y1=\"106\" x2=\"286\" y2=\"106\" stroke=\"#E85D3F\" stroke-width=\"2.2\" marker-end=\"url(#tpc18Blue)\"/>\n  <text x=\"336\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#3B82F6\">Estérification</text>\n  <text x=\"336\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">Hydrolyse</text>\n\n  <rect x=\"396\" y=\"82\" width=\"282\" height=\"36\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"537\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">R—COO—R’  +  H₂O</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Lente · Limitée (r ≈ 67 % alcool I, 60 % II, 5 % III) · Athermique</text>\n\n  <!-- Voie 2 : Dérivés d'acides -->\n  <rect x=\"22\" y=\"162\" width=\"676\" height=\"110\" rx=\"12\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"42\" y=\"186\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Synthèse rapide et totale par dérivé d’acide (Chlorure d’acyle ou Anhydride)</text>\n\n  <rect x=\"42\" y=\"200\" width=\"256\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#0F766E\"/>\n  <text x=\"170\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R—COCl  (ou R—CO—O—CO—R) + R’—OH</text>\n\n  <!-- Flèche unique totale -->\n  <line x1=\"306\" y1=\"218\" x2=\"394\" y2=\"218\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tpc18Teal)\"/>\n  <text x=\"350\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">Totale (100 %)</text>\n\n  <rect x=\"404\" y=\"200\" width=\"274\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#0F766E\"/>\n  <text x=\"541\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">R—COO—R’  +  HCl (ou R—COOH)</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Rapide · Totale · Exothermique (pas d’eau formée ⇒ pas d’hydrolyse inverse !)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans l’estérification directe, un catalyseur (H₂SO₄) et le chauffage accélèrent l’atteinte de l’équilibre sans changer le rendement final."
+          },
+          {
+            "num": 2,
+            "label": "Pour augmenter le rendement, on élimine l’eau au fur et à mesure, on met un réactif en excès, ou on utilise un chlorure d’acyle / anhydride."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-19-cinetique-chimique",
@@ -108822,6 +108990,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "La vitesse de disparition de $\\text{I}^-$ est bien le double de celle de formation de $\\text{I}_2$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-19-courbe-cinetique"
         ]
       },
       {
@@ -109124,7 +109295,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-19-courbe-cinetique",
+        "titre": "Courbe cinétique de formation d’un produit [P](t), vitesse volumique et temps de demi-réaction t₁/₂",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe cinétique [P](t), tangente vitesse volumique et temps de demi-réaction t1/2\">\n  <defs>\n    <marker id=\"tpc19Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Suivi cinétique [P](t) : lecture graphique de la vitesse v(t) = d[P]/dt et de t₁/₂</text>\n\n  <!-- Axes : O(88, 242) -->\n  <line x1=\"68\" y1=\"242\" x2=\"438\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc19Dark)\"/>\n  <line x1=\"88\" y1=\"260\" x2=\"88\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc19Dark)\"/>\n  <text x=\"442\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">t (min)</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">[P](t)</text>\n\n  <!-- Asymptote [P]_inf en y = 78 -->\n  <line x1=\"88\" y1=\"78\" x2=\"424\" y2=\"78\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <text x=\"80\" y=\"82\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">[P]∞</text>\n\n  <!-- Courbe normale (bleu) : (88,242) -> (164,160) -> (260,104) -> (420,80) -->\n  <path d=\"M88 242 C122 192 152 166 164 160 C206 132 254 96 420 80\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <text x=\"386\" y=\"102\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">T₁ (normale)</text>\n\n  <!-- Courbe accélérée (T2 > T1 ou catalyseur) en vert sarcelle pointillé -->\n  <path d=\"M88 242 C108 164 134 106 196 86 C260 79 340 78 420 78\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"196\" y=\"70\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">T₂ &gt; T₁ ou catalyseur</text>\n\n  <!-- Lecture t1/2 sur courbe bleue : [P]inf/2 en y=160 -> x=164 -->\n  <line x1=\"88\" y1=\"160\" x2=\"164\" y2=\"160\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"164\" y1=\"160\" x2=\"164\" y2=\"242\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"164\" cy=\"160\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"80\" y=\"164\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">[P]∞/2</text>\n  <text x=\"164\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">t₁/₂</text>\n\n  <!-- Tangente en un point t1(240, 114) -->\n  <line x1=\"184\" y1=\"138\" x2=\"312\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <circle cx=\"240\" cy=\"114\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"278\" y=\"130\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">pente = v(t₁)</text>\n\n  <!-- Encadré synthèse -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Notions clés au BAC</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Vitesse de formation : v = d[P]/dt</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Vitesse de disparition : v = −d[R]/dt</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">(v diminue car [réactifs] diminue)</text>\n  <line x1=\"476\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Facteurs cinétiques :</text>\n  <text x=\"486\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Température ↑, [réactifs] ↑, catalyseur</text>\n  <text x=\"486\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">⇒ t₁/₂ diminue, mais [P]∞ inchangé !</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La vitesse instantanée à la date t est égale au coefficient directeur (pente) de la tangente à la courbe au point d’abscisse t."
+          },
+          {
+            "num": 2,
+            "label": "Le temps de demi-réaction t₁/₂ est la durée nécessaire pour atteindre la moitié de l’avancement final ([P] = [P]∞ / 2)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-20-autoprotolyse-ph",
