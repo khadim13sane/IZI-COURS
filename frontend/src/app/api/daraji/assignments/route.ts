@@ -1,5 +1,5 @@
 // POST /api/daraji/assignments — un prof (connecté ou invité) crée un devoir
-// partagé par code. Limité à 20 devoirs par heure et par adresse IP.
+// partagé par code et reçoit sa clé secrète de prof. Limité à 20 devoirs par heure et par adresse IP.
 export const runtime = 'nodejs';
 
 import 'server-only';
@@ -9,7 +9,7 @@ import { Prisma } from '@prisma/client';
 import { optionalAuth } from '@/lib/server/middleware';
 import { verifyCsrf } from '@/lib/server/auth';
 import { prisma } from '@/lib/server/prisma';
-import { ASSIGNMENT_CODE_RE, assignmentLimiter } from '@/lib/server/daraji/teacher';
+import { ASSIGNMENT_CODE_RE, assignmentLimiter, newTeacherKey } from '@/lib/server/daraji/teacher';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
 const Body = z.object({
@@ -41,12 +41,15 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     }
     const auth = await optionalAuth(req.headers.get('authorization'));
 
+    // Clé secrète du prof : elle seule (ou le compte qui a créé le devoir) ouvre
+    // les noms et les notes des copies. Le code, partagé aux élèves, ne suffit pas.
+    const teacherKey = newTeacherKey();
     try {
       const assignment = await prisma.teacherAssignment.create({
-        data: { ...parsed.data, teacherUserId: auth?.user.sub ?? null },
+        data: { ...parsed.data, teacherUserId: auth?.user.sub ?? null, teacherKeyHash: teacherKey.hash },
         select: { id: true, code: true, createdAt: true },
       });
-      return NextResponse.json({ assignment }, { status: 201 });
+      return NextResponse.json({ assignment: { ...assignment, teacherKey: teacherKey.key } }, { status: 201 });
     } catch (err) {
       if (err instanceof Prisma.PrismaClientKnownRequestError && err.code === 'P2002') {
         return NextResponse.json(

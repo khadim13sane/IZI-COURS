@@ -622,7 +622,8 @@ export async function createCloudAssignment(assignment = {}) {
   if (res.status === 0) return { ok: false, offline: true };
   if (!res.ok) return { ok: false, error: res.data?.error || 'REQUEST_FAILED' };
   const a = res.data?.assignment || {};
-  return { ok: true, assignment: { id: a.id, code: a.code, created_at: a.createdAt } };
+  // teacherKey : clé secrète du prof, remise une seule fois ; elle seule ouvre les copies.
+  return { ok: true, assignment: { id: a.id, code: a.code, created_at: a.createdAt, teacherKey: a.teacherKey || '' } };
 }
 
 /** Devoir par code, au format snake_case de l'ancienne table ; null s'il n'existe pas. */
@@ -662,13 +663,28 @@ export async function submitCloudAssignment(payload = {}) {
   return res.ok ? { ok: true } : { ok: false, error: res.data?.error || 'REQUEST_FAILED' };
 }
 
-/** Copies reçues, groupées par code de devoir ({} si injoignable). */
-export async function fetchCloudSubmissionsByCodes(codes = []) {
-  const valid = [...new Set((codes || []).map(String).filter((c) => TEACHER_CODE_RE.test(c)))];
+/**
+ * Copies reçues, groupées par code de devoir ({} si injoignable). Réservé au prof :
+ * chaque devoir est présenté avec sa clé secrète (`key`) ; un compte connecté voit
+ * aussi les devoirs qu'il a créés. Un devoir sans droit d'accès est absent.
+ * @param {Array<{ code: string, key?: string }>} assignments
+ */
+export async function fetchCloudSubmissionsByCodes(assignments = []) {
+  const seen = new Set();
+  const valid = [];
+  for (const a of assignments || []) {
+    const code = String(a?.code || '');
+    if (!TEACHER_CODE_RE.test(code) || seen.has(code)) continue;
+    seen.add(code);
+    const key = typeof a?.key === 'string' && a.key ? a.key : undefined;
+    valid.push(key ? { code, key } : { code });
+  }
   const byCode = {};
   for (let i = 0; i < valid.length; i += 50) {
-    const chunk = valid.slice(i, i + 50);
-    const res = await apiFetch(`/api/daraji/submissions?codes=${encodeURIComponent(chunk.join(','))}`);
+    const res = await apiFetch('/api/daraji/submissions', {
+      method: 'POST',
+      body: { assignments: valid.slice(i, i + 50) }
+    });
     if (!res.ok || !res.data || typeof res.data !== 'object') continue;
     for (const [code, subs] of Object.entries(res.data)) {
       byCode[code] = (Array.isArray(subs) ? subs : []).map((s) => ({

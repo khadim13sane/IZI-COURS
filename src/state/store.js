@@ -384,6 +384,14 @@ class DarajiStore {
     return record;
   }
 
+  /** Garde la clé secrète de prof d'un devoir (elle seule ouvre ses copies en ligne). */
+  setTeacherAssignmentKey(assignmentId, teacherKey) {
+    const target = (this.state.teacherAssignments || []).find((a) => a.id === assignmentId);
+    if (!target || !teacherKey) return;
+    target.teacherKey = teacherKey;
+    this.save();
+  }
+
   recordAssignmentSubmission(assignmentMeta, submission) {
     if (!Array.isArray(this.state.teacherAssignments)) {
       this.state.teacherAssignments = [];

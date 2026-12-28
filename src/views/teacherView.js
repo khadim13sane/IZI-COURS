@@ -437,7 +437,11 @@ export function bindTeacherView(container, store, params = {}, rerender = () => 
       lessonIds: [...draftTeacherState.lessonIds],
       questionCount: draftTeacherState.questionCount,
       dueDate: draftTeacherState.deadline
-    }).catch(() => null);
+    })
+      .then((res) => {
+        if (res?.ok && res.assignment?.teacherKey) store.setTeacherAssignmentKey(record.id, res.assignment.teacherKey);
+      })
+      .catch(() => null);
     draftTeacherState.lastCreated = record;
     showToast('Devoir créé et synchronisé ! Partagez le lien sur le groupe WhatsApp.');
     rerender();
@@ -467,10 +471,13 @@ export function bindTeacherView(container, store, params = {}, rerender = () => 
   });
   // Charger en arrière-plan les copies élèves synchronisées en ligne
   const existingAssignments = store.getTeacherAssignments();
-  const assignmentCodes = existingAssignments.map((a) => a.id).filter(Boolean);
-  if (assignmentCodes.length > 0 && !container.dataset.cloudSubsLoaded) {
+  // Seul le prof lit les copies : chaque devoir part avec sa clé secrète.
+  const ownedAssignments = existingAssignments
+    .filter((a) => a.id)
+    .map((a) => ({ code: a.id, key: a.teacherKey || '' }));
+  if (ownedAssignments.length > 0 && !container.dataset.cloudSubsLoaded) {
     container.dataset.cloudSubsLoaded = '1';
-    fetchCloudSubmissionsByCodes(assignmentCodes)
+    fetchCloudSubmissionsByCodes(ownedAssignments)
       .then((byCode) => {
         let added = 0;
         for (const a of existingAssignments) {

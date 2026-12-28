@@ -40,6 +40,16 @@ beforeEach(() => {
 });
 
 describe('POST /api/daraji/assignments', () => {
+  it('returns a secret teacher key once and stores only its hash', async () => {
+    const { createHash } = await import('node:crypto');
+    const res = await POST(postReq(ASSIGNMENT, '10.0.0.9'));
+    const body = await res.json();
+    expect(body.assignment.teacherKey).toMatch(/^[A-Za-z0-9_-]{32,}$/);
+    const data = prismaMock.teacherAssignment.create.mock.calls[0]![0].data as Record<string, unknown>;
+    expect(data.teacherKeyHash).toBe(createHash('sha256').update(body.assignment.teacherKey).digest('hex'));
+    expect(JSON.stringify(data)).not.toContain(body.assignment.teacherKey);
+  });
+
   it('returns 403 without the CSRF header', async () => {
     expect((await POST(postReq(ASSIGNMENT, '10.0.0.1', false))).status).toBe(403);
   });

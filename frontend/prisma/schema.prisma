@@ -480,19 +480,21 @@ model FeaturedItem {
 
 // Espace prof : devoir partagé par code (le prof peut être invité).
 model TeacherAssignment {
-  id            String                 @id @default(cuid())
-  code          String                 @unique
-  teacherUserId String?
-  teacher       User?                  @relation(fields: [teacherUserId], references: [id], onDelete: SetNull)
-  teacherName   String
-  className     String
-  classId       String
-  subjectId     String
-  lessonIds     String[]               @default([])
-  questionCount Int                    @default(5)
-  dueDate       String                 @default("")
-  createdAt     DateTime               @default(now())
-  submissions   AssignmentSubmission[]
+  id             String                 @id @default(cuid())
+  code           String                 @unique
+  teacherUserId  String?
+  teacher        User?                  @relation(fields: [teacherUserId], references: [id], onDelete: SetNull)
+  teacherName    String
+  // Empreinte SHA-256 de la clé secrète remise au prof à la création (jamais la clé).
+  teacherKeyHash String?
+  className      String
+  classId        String
+  subjectId      String
+  lessonIds      String[]               @default([])
+  questionCount  Int                    @default(5)
+  dueDate        String                 @default("")
+  createdAt      DateTime               @default(now())
+  submissions    AssignmentSubmission[]
 }
 
 // Copie d'un élève pour un devoir (l'élève peut être invité).
