@@ -15,7 +15,10 @@ vi.mock('@/lib/server/notifications', () => ({ createNotification: vi.fn(async (
 
 import { requireAuth } from '@/lib/server/middleware';
 import { initMonerooPayment } from '@/lib/server/payments/moneroo';
-import { createMonerizCheckoutSession, fetchMonerizCheckoutSession } from '@/lib/server/payments/moneriz';
+import {
+  createMonerizCheckoutSession,
+  fetchMonerizCheckoutSession,
+} from '@/lib/server/payments/moneriz';
 import { POST } from './route';
 
 const mockAuth = vi.mocked(requireAuth);
@@ -29,7 +32,11 @@ function post(body: unknown) {
   return POST(
     new NextRequest('http://localhost:3000/api/daraji/payments/checkout', {
       method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-csrf-token': 'tok', cookie: 'app-csrf=tok' },
+      headers: {
+        'content-type': 'application/json',
+        'x-csrf-token': 'tok',
+        cookie: 'app-csrf=tok',
+      },
       body: JSON.stringify(body),
     }),
   );
@@ -60,7 +67,10 @@ beforeEach(() => {
   mockAuth.mockReset();
   mockAuth.mockResolvedValue({ user: { sub: 'u1', email: 'eleve@example.sn' } });
   mockSession.mockReset();
-  mockSession.mockResolvedValue({ kind: 'created', session: { id: 'cs_1', checkoutUrl: CHECKOUT } });
+  mockSession.mockResolvedValue({
+    kind: 'created',
+    session: { id: 'cs_1', checkoutUrl: CHECKOUT },
+  });
   mockMoneroo.mockReset();
   prismaMock.user.findUnique.mockResolvedValue({
     email: 'eleve@example.sn',
@@ -68,13 +78,16 @@ beforeEach(() => {
     lastName: 'Ndiaye',
     name: null,
   } as never);
-  prismaMock.subscription.create.mockImplementation((async (args: { data: Record<string, unknown> }) => ({
+  prismaMock.subscription.create.mockImplementation((async (args: {
+    data: Record<string, unknown>;
+  }) => ({
     ...args.data,
     createdAt: new Date(),
     checkoutUrl: null,
   })) as never);
   prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
-  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) => cb(prismaMock)) as never);
+  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) =>
+    cb(prismaMock)) as never);
   mockRead.mockReset();
   mockRead.mockResolvedValue(null);
 });
@@ -193,7 +206,9 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
       checkoutUrl: 'https://moneriz.com/payer/c',
     };
     stubFindFirst(null, null, concurrent);
-    prismaMock.subscription.create.mockRejectedValue(Object.assign(new Error('unique'), { code: 'P2002' }));
+    prismaMock.subscription.create.mockRejectedValue(
+      Object.assign(new Error('unique'), { code: 'P2002' }),
+    );
     const res = await post({ plan: 'MONTHLY' });
     expect(await res.json()).toEqual({ checkoutUrl: 'https://moneriz.com/payer/c' });
     expect(mockSession).not.toHaveBeenCalled();
@@ -265,7 +280,9 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
 
   it('activates the Pass instead of sending the student back to an already paid page', async () => {
     stubFindFirst(null, recentWithSession());
-    mockRead.mockResolvedValue(session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }));
+    mockRead.mockResolvedValue(
+      session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }),
+    );
     const res = await post({ plan: 'MONTHLY' });
     expect(res.status).toBe(409);
     expect((await res.json()).error).toBe('SUBSCRIPTION_EXISTS');
@@ -289,8 +306,13 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
   });
 
   it('activates an older paid attempt instead of marking it FAILED', async () => {
-    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - 60 * 60 * 1000) });
-    mockRead.mockResolvedValue(session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }));
+    stubFindFirst(null, {
+      ...recentWithSession(),
+      createdAt: new Date(Date.now() - 60 * 60 * 1000),
+    });
+    mockRead.mockResolvedValue(
+      session({ status: 'complete', paymentId: 'pay_9', paymentStatus: 'paid' }),
+    );
     const res = await post({ plan: 'MONTHLY' });
     expect(res.status).toBe(409);
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalledWith(
@@ -333,9 +355,14 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
   });
 
   it('reuses a still-open session past the 25-minute window instead of opening a second one', async () => {
-    stubFindFirst(null, { ...recentWithSession(), createdAt: new Date(Date.now() - 27 * 60 * 1000) });
+    stubFindFirst(null, {
+      ...recentWithSession(),
+      createdAt: new Date(Date.now() - 27 * 60 * 1000),
+    });
     mockRead.mockResolvedValue(session({}));
-    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: 'https://moneriz.com/payer/old' });
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({
+      checkoutUrl: 'https://moneriz.com/payer/old',
+    });
     noNewPayment();
   });
 
@@ -349,7 +376,9 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
   it('still reuses an open session of a recent attempt', async () => {
     stubFindFirst(null, recentWithSession());
     mockRead.mockResolvedValue(session({}));
-    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({ checkoutUrl: 'https://moneriz.com/payer/old' });
+    expect(await (await post({ plan: 'MONTHLY' })).json()).toEqual({
+      checkoutUrl: 'https://moneriz.com/payer/old',
+    });
     expect(prismaMock.subscription.create).not.toHaveBeenCalled();
   });
 });

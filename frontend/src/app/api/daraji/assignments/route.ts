@@ -46,10 +46,17 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     const teacherKey = newTeacherKey();
     try {
       const assignment = await prisma.teacherAssignment.create({
-        data: { ...parsed.data, teacherUserId: auth?.user.sub ?? null, teacherKeyHash: teacherKey.hash },
+        data: {
+          ...parsed.data,
+          teacherUserId: auth?.user.sub ?? null,
+          teacherKeyHash: teacherKey.hash,
+        },
         select: { id: true, code: true, createdAt: true },
       });
-      return NextResponse.json({ assignment: { ...assignment, teacherKey: teacherKey.key } }, { status: 201 });
+      return NextResponse.json(
+        { assignment: { ...assignment, teacherKey: teacherKey.key } },
+        { status: 201 },
+      );
     } catch (err) {
       if (err instanceof Prisma.PrismaClientKnownRequestError && err.code === 'P2002') {
         return NextResponse.json(

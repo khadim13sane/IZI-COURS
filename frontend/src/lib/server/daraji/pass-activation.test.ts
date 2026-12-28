@@ -18,7 +18,10 @@ describe('activateMonerizPass', () => {
   it('starts now for a student with no active Pass', async () => {
     const before = Date.now();
     const end = await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
-    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as { currentPeriodStart: Date; currentPeriodEnd: Date };
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
     expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(30 * DAY_MS);
     expect(end).toEqual(data.currentPeriodEnd);
@@ -30,7 +33,10 @@ describe('activateMonerizPass', () => {
     await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
     const query = prismaMock.subscription.findFirst.mock.calls[0]![0]!;
     expect(query.where).toMatchObject({ userId: 'u1', status: 'ACTIVE', id: { not: 'sub_new' } });
-    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as { currentPeriodStart: Date; currentPeriodEnd: Date };
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
     expect(data.currentPeriodStart).toEqual(currentEnd);
     expect(data.currentPeriodEnd.getTime()).toBe(currentEnd.getTime() + 30 * DAY_MS);
   });

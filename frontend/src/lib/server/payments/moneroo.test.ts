@@ -21,7 +21,10 @@ afterEach(() => {
 });
 
 function jsonResponse(status: number, body: unknown) {
-  return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { 'content-type': 'application/json' },
+  });
 }
 
 const INPUT = {
@@ -59,7 +62,9 @@ describe('verifyMonerooSignature', () => {
 
 describe('initMonerooPayment', () => {
   it('posts XOF with the bearer key and returns paymentId and checkoutUrl', async () => {
-    fetchMock.mockResolvedValue(jsonResponse(201, { data: { id: 'py_1', checkout_url: 'https://checkout.moneroo.io/py_1' } }));
+    fetchMock.mockResolvedValue(
+      jsonResponse(201, { data: { id: 'py_1', checkout_url: 'https://checkout.moneroo.io/py_1' } }),
+    );
     const res = await initMonerooPayment(INPUT);
     expect(res).toEqual({ paymentId: 'py_1', checkoutUrl: 'https://checkout.moneroo.io/py_1' });
     const [url, init] = fetchMock.mock.calls[0]!;
@@ -78,8 +83,14 @@ describe('initMonerooPayment', () => {
   });
 
   it('sends an integer amount and "-" for a missing last name', async () => {
-    fetchMock.mockResolvedValue(jsonResponse(201, { data: { id: 'py_1', checkout_url: 'https://x' } }));
-    await initMonerooPayment({ ...INPUT, amountFcfa: 2000.6, customer: { ...INPUT.customer, lastName: '' } });
+    fetchMock.mockResolvedValue(
+      jsonResponse(201, { data: { id: 'py_1', checkout_url: 'https://x' } }),
+    );
+    await initMonerooPayment({
+      ...INPUT,
+      amountFcfa: 2000.6,
+      customer: { ...INPUT.customer, lastName: '' },
+    });
     const body = JSON.parse(fetchMock.mock.calls[0]![1].body);
     expect(body.amount).toBe(2001);
     expect(body.customer.last_name).toBe('-');
@@ -105,7 +116,14 @@ describe('initMonerooPayment', () => {
 describe('fetchMonerooPayment', () => {
   it('reads status, amount, currency and metadata from the verify endpoint', async () => {
     fetchMock.mockResolvedValue(
-      jsonResponse(200, { data: { status: 'SUCCESS', amount: 2000, currency: { code: 'xof' }, metadata: { subscription_id: 'sub_1' } } }),
+      jsonResponse(200, {
+        data: {
+          status: 'SUCCESS',
+          amount: 2000,
+          currency: { code: 'xof' },
+          metadata: { subscription_id: 'sub_1' },
+        },
+      }),
     );
     expect(await fetchMonerooPayment('py_1')).toEqual({
       status: 'success',

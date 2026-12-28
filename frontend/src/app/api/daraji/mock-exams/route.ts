@@ -19,7 +19,11 @@ const Body = z.object({
   format: z.string().min(1).max(50),
   scoreOn20: z.number().min(0).max(20),
   mention: z.string().max(100).default(''),
-  durationSeconds: z.number().int().min(0).max(24 * 3600),
+  durationSeconds: z
+    .number()
+    .int()
+    .min(0)
+    .max(24 * 3600),
   details: z
     .record(z.string(), z.unknown())
     .default({})

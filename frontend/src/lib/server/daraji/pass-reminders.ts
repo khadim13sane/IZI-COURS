@@ -70,7 +70,8 @@ export async function sendPassExpiryReminders(
         const notif = await createNotification(tx as unknown as PrismaClient, {
           userId: sub.userId,
           type: 'pass_expiring',
-          title: stage === '1d' ? 'Ton Pass se termine bientôt' : 'Ton Pass se termine dans 7 jours',
+          title:
+            stage === '1d' ? 'Ton Pass se termine bientôt' : 'Ton Pass se termine dans 7 jours',
           body: 'Renouvelle-le dès maintenant : le nouveau Pass commencera à la fin de celui-ci, sans perdre de jour.',
           data: { subscriptionId: sub.id, expiresAt, stage },
           dedupeKey,

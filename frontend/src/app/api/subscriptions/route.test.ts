@@ -33,7 +33,11 @@ describe('/api/subscriptions', () => {
     const res = await route.PATCH(
       new NextRequest('http://localhost:3000/api/subscriptions', {
         method: 'PATCH',
-        headers: { 'content-type': 'application/json', 'x-csrf-token': 'tok', cookie: 'app-csrf=tok' },
+        headers: {
+          'content-type': 'application/json',
+          'x-csrf-token': 'tok',
+          cookie: 'app-csrf=tok',
+        },
         body: JSON.stringify({ action: 'cancel' }),
       }),
     );

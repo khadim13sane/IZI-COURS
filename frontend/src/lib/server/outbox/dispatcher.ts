@@ -180,7 +180,12 @@ async function dispatchEvent(deps: OutboxDispatcherDeps, event: OutboxEvent): Pr
       const { clientAppHome } = await import('../../client-app');
       const { to, firstName, expiresAt, stage } = event.payload;
       const home = clientAppHome(process.env.CLIENT_APP_URL);
-      const tpl = passExpiringEmail({ firstName, expiresAt, stage, renewUrl: home ? `${home}#/tarifs` : null });
+      const tpl = passExpiringEmail({
+        firstName,
+        expiresAt,
+        stage,
+        renewUrl: home ? `${home}#/tarifs` : null,
+      });
       await deps.emailQueue.enqueue({ to, subject: tpl.subject, html: tpl.html });
       return;
     }

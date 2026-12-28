@@ -40,7 +40,9 @@ describe('middleware: CORS for /api', () => {
 
   it('leaves page requests untouched (no CORS headers, no redirect)', () => {
     const res = middleware(
-      new NextRequest('http://localhost:3000/dashboard', { headers: { origin: 'http://localhost:8090' } }),
+      new NextRequest('http://localhost:3000/dashboard', {
+        headers: { origin: 'http://localhost:8090' },
+      }),
     );
     expect(res.headers.get('access-control-allow-origin')).toBeNull();
     expect(res.headers.get('location')).toBeNull();

@@ -9,7 +9,10 @@ import 'server-only';
 import { NextResponse, type NextRequest } from 'next/server';
 import { verifyCronSecret } from '@/lib/server/cron/auth';
 import { withLease } from '@/lib/server/leader-lease';
-import { sendPassExpiryReminders, type PassReminderStats } from '@/lib/server/daraji/pass-reminders';
+import {
+  sendPassExpiryReminders,
+  type PassReminderStats,
+} from '@/lib/server/daraji/pass-reminders';
 import { scheduleEmailDelivery } from '@/lib/server/email-delivery';
 import { prisma } from '@/lib/server/prisma';
 import { redis } from '@/lib/server/redis';
@@ -34,7 +37,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
 
     if (stats.sent > 0) scheduleEmailDelivery();
 
-    return NextResponse.json({ ok: true, ...stats }, { headers: { 'x-request-id': ctx.requestId } });
+    return NextResponse.json(
+      { ok: true, ...stats },
+      { headers: { 'x-request-id': ctx.requestId } },
+    );
   });
 }
 

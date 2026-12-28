@@ -32,8 +32,7 @@ const REUSE_WINDOW_MS = 25 * 60 * 1000;
 const UNCERTAIN_GUARD_MS = 24 * 60 * 60 * 1000;
 
 export type CheckoutResult =
-  | { ok: true; checkoutUrl: string }
-  | { ok: false; status: number; error: string; message: string };
+  { ok: true; checkoutUrl: string } | { ok: false; status: number; error: string; message: string };
 
 interface Attempt {
   id: string;
@@ -65,7 +64,8 @@ const UNKNOWN: CheckoutResult = {
   ok: false,
   status: 503,
   error: 'CHECKOUT_RESULT_UNKNOWN',
-  message: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
+  message:
+    'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
 };
 const ALREADY_ACTIVE: CheckoutResult = {
   ok: false,
@@ -77,7 +77,8 @@ const PROCESSING: CheckoutResult = {
   ok: false,
   status: 409,
   error: 'PAYMENT_PROCESSING',
-  message: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
+  message:
+    'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
 };
 const DISABLED: CheckoutResult = {
   ok: false,
@@ -96,11 +97,20 @@ function isUniqueViolation(err: unknown): boolean {
   return typeof err === 'object' && err !== null && (err as { code?: unknown }).code === 'P2002';
 }
 
-function customerOf(user: { email: string; firstName: string | null; lastName: string | null; name: string | null }) {
-  const name = [user.firstName?.trim(), user.lastName?.trim()].filter(Boolean).join(' ') || user.name?.trim() || '';
+function customerOf(user: {
+  email: string;
+  firstName: string | null;
+  lastName: string | null;
+  name: string | null;
+}) {
+  const name =
+    [user.firstName?.trim(), user.lastName?.trim()].filter(Boolean).join(' ') ||
+    user.name?.trim() ||
+    '';
   const customer: { name?: string; email?: string } = {};
   if (name.length >= 2 && name.length <= 100) customer.name = name;
-  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(user.email) && user.email.length <= 254) customer.email = user.email;
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(user.email) && user.email.length <= 254)
+    customer.email = user.email;
   return Object.keys(customer).length ? customer : undefined;
 }
 
@@ -126,15 +136,22 @@ export async function startMonerizCheckout(input: {
   const { userId, plan, mode, secret } = input;
   const pendingWhere = { userId, provider: 'moneriz', status: 'PENDING' };
 
-  let attempt: Attempt | null = await prisma.subscription.findFirst({ where: pendingWhere, select: ATTEMPT_SELECT });
+  let attempt: Attempt | null = await prisma.subscription.findFirst({
+    where: pendingWhere,
+    select: ATTEMPT_SELECT,
+  });
   if (attempt?.checkoutSessionId) {
     const state = await reconcileMonerizAttempt(attempt, secret, mode);
     const recent = Date.now() - attempt.createdAt.getTime() < UNCERTAIN_GUARD_MS;
     if (state === 'activated') return ALREADY_ACTIVE;
     if (state === 'processing' && recent) return PROCESSING;
-    if (state === 'unknown' && recent && !reusable(attempt, plan.id, mode, Date.now())) return UNKNOWN;
+    if (state === 'unknown' && recent && !reusable(attempt, plan.id, mode, Date.now()))
+      return UNKNOWN;
     if (state === 'closed' || state === 'invalid') {
-      await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });
+      await prisma.subscription.updateMany({
+        where: { id: attempt.id, status: 'PENDING' },
+        data: { status: 'FAILED' },
+      });
       attempt = null;
     } else if (
       state === 'open' &&
@@ -148,7 +165,10 @@ export async function startMonerizCheckout(input: {
   }
   if (attempt && !reusable(attempt, plan.id, mode, Date.now())) {
     // Tentative ancienne ou autre formule : abandonnée. Un paiement tardif l'activera quand même.
-    await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });
+    await prisma.subscription.updateMany({
+      where: { id: attempt.id, status: 'PENDING' },
+      data: { status: 'FAILED' },
+    });
     attempt = null;
   }
 
@@ -194,7 +214,10 @@ export async function startMonerizCheckout(input: {
     } catch (err) {
       if (!isUniqueViolation(err)) throw err;
       // Clic concurrent : l'autre requête a ouvert la tentative, on la reprend.
-      attempt = await prisma.subscription.findFirst({ where: pendingWhere, select: ATTEMPT_SELECT });
+      attempt = await prisma.subscription.findFirst({
+        where: pendingWhere,
+        select: ATTEMPT_SELECT,
+      });
       if (!attempt || !reusable(attempt, plan.id, mode, Date.now())) return UNKNOWN;
     }
   }
@@ -221,8 +244,15 @@ export async function startMonerizCheckout(input: {
     return UNKNOWN;
   }
 
-  log.warn('moneriz checkout refused', { subscriptionId: attempt.id, status: outcome.httpStatus, code: outcome.code });
-  await prisma.subscription.updateMany({ where: { id: attempt.id, status: 'PENDING' }, data: { status: 'FAILED' } });
+  log.warn('moneriz checkout refused', {
+    subscriptionId: attempt.id,
+    status: outcome.httpStatus,
+    code: outcome.code,
+  });
+  await prisma.subscription.updateMany({
+    where: { id: attempt.id, status: 'PENDING' },
+    data: { status: 'FAILED' },
+  });
   // Clé refusée, identité marchand non validée : problème de configuration, pas de l'élève.
   if (outcome.httpStatus === 401 || outcome.httpStatus === 403) return DISABLED;
   return INIT_FAILED;

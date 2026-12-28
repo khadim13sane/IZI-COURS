@@ -13,7 +13,10 @@ import { POST } from './route';
 const mockOptional = vi.mocked(optionalAuth);
 
 function postReq(body: unknown, ip: string, csrf = true) {
-  const headers: Record<string, string> = { 'content-type': 'application/json', 'x-forwarded-for': ip };
+  const headers: Record<string, string> = {
+    'content-type': 'application/json',
+    'x-forwarded-for': ip,
+  };
   if (csrf) headers['x-csrf-token'] = 'daraji';
   return new NextRequest('http://localhost:3000/api/daraji/assignments', {
     method: 'POST',
@@ -45,8 +48,13 @@ describe('POST /api/daraji/assignments', () => {
     const res = await POST(postReq(ASSIGNMENT, '10.0.0.9'));
     const body = await res.json();
     expect(body.assignment.teacherKey).toMatch(/^[A-Za-z0-9_-]{32,}$/);
-    const data = prismaMock.teacherAssignment.create.mock.calls[0]![0].data as Record<string, unknown>;
-    expect(data.teacherKeyHash).toBe(createHash('sha256').update(body.assignment.teacherKey).digest('hex'));
+    const data = prismaMock.teacherAssignment.create.mock.calls[0]![0].data as Record<
+      string,
+      unknown
+    >;
+    expect(data.teacherKeyHash).toBe(
+      createHash('sha256').update(body.assignment.teacherKey).digest('hex'),
+    );
     expect(JSON.stringify(data)).not.toContain(body.assignment.teacherKey);
   });
 
@@ -78,12 +86,17 @@ describe('POST /api/daraji/assignments', () => {
   });
 
   it('rejects 31 questions with 400', async () => {
-    expect((await POST(postReq({ ...ASSIGNMENT, questionCount: 31 }, '10.0.0.6'))).status).toBe(400);
+    expect((await POST(postReq({ ...ASSIGNMENT, questionCount: 31 }, '10.0.0.6'))).status).toBe(
+      400,
+    );
   });
 
   it('returns 409 when the code is already used', async () => {
     prismaMock.teacherAssignment.create.mockRejectedValue(
-      new Prisma.PrismaClientKnownRequestError('Unique constraint failed', { code: 'P2002', clientVersion: 'x' }),
+      new Prisma.PrismaClientKnownRequestError('Unique constraint failed', {
+        code: 'P2002',
+        clientVersion: 'x',
+      }),
     );
     const res = await POST(postReq(ASSIGNMENT, '10.0.0.7'));
     expect(res.status).toBe(409);
@@ -92,7 +105,9 @@ describe('POST /api/daraji/assignments', () => {
 
   it('returns 429 on the 21st assignment from the same IP within the hour', async () => {
     for (let i = 0; i < 20; i += 1) {
-      expect((await POST(postReq({ ...ASSIGNMENT, code: `dev-${i}abcd` }, '10.9.9.9'))).status).toBe(201);
+      expect(
+        (await POST(postReq({ ...ASSIGNMENT, code: `dev-${i}abcd` }, '10.9.9.9'))).status,
+      ).toBe(201);
     }
     expect((await POST(postReq(ASSIGNMENT, '10.9.9.9'))).status).toBe(429);
   });

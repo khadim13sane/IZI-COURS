@@ -105,7 +105,9 @@ describe('isAllowedNext', () => {
   });
 
   it('resolves a relative path against APP_URL and keeps its hash', () => {
-    expect(isAllowedNext('/#/compte', 'https://daradjisn.com', [])).toBe('https://daradjisn.com/#/compte');
+    expect(isAllowedNext('/#/compte', 'https://daradjisn.com', [])).toBe(
+      'https://daradjisn.com/#/compte',
+    );
   });
 
   it('accepts an absolute URL on the APP_URL origin', () => {
@@ -147,7 +149,9 @@ describe('clientErrorTarget', () => {
   });
 
   it('returns null when next is on APP_URL itself', () => {
-    expect(clientErrorTarget('http://localhost:3000/dashboard', app, [daraji], 'OAUTH_GENERIC')).toBeNull();
+    expect(
+      clientErrorTarget('http://localhost:3000/dashboard', app, [daraji], 'OAUTH_GENERIC'),
+    ).toBeNull();
     expect(clientErrorTarget('/dashboard', app, [daraji], 'OAUTH_GENERIC')).toBeNull();
   });
 

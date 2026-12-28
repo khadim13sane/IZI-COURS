@@ -13,12 +13,17 @@ function sub(over: Partial<{ id: string; endsIn: number; status: string; email: 
     userId: 'u1',
     plan: 'MONTHLY',
     currentPeriodEnd: new Date(NOW.getTime() + (over.endsIn ?? 6.5 * DAY_MS)),
-    user: { email: over.email ?? 'eleve@example.com', firstName: 'Awa', status: over.status ?? 'ACTIVE' },
+    user: {
+      email: over.email ?? 'eleve@example.com',
+      firstName: 'Awa',
+      status: over.status ?? 'ACTIVE',
+    },
   };
 }
 
 beforeEach(() => {
-  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) => cb(prismaMock)) as never);
+  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) =>
+    cb(prismaMock)) as never);
   prismaMock.subscription.findFirst.mockResolvedValue(null);
   prismaMock.notification.findUnique.mockResolvedValue(null);
   prismaMock.notification.create.mockResolvedValue({ id: 'n1' } as never);
@@ -26,7 +31,9 @@ beforeEach(() => {
 });
 
 function outboxEvents() {
-  return prismaMock.outboxEvent.create.mock.calls.map((c) => c[0]!.data as { kind: string; payload: Record<string, unknown> });
+  return prismaMock.outboxEvent.create.mock.calls.map(
+    (c) => c[0]!.data as { kind: string; payload: Record<string, unknown> },
+  );
 }
 
 describe('sendPassExpiryReminders', () => {
@@ -46,7 +53,10 @@ describe('sendPassExpiryReminders', () => {
     prismaMock.subscription.findMany.mockResolvedValue([sub()] as never);
     const res = await sendPassExpiryReminders(prismaMock as never, NOW);
     expect(res).toEqual({ sent: 1, skipped: 0, failed: 0 });
-    const notif = prismaMock.notification.create.mock.calls[0]![0]!.data as { dedupeKey: string; userId: string };
+    const notif = prismaMock.notification.create.mock.calls[0]![0]!.data as {
+      dedupeKey: string;
+      userId: string;
+    };
     expect(notif.dedupeKey).toBe('pass-expiring:7d:sub_1');
     expect(notif.userId).toBe('u1');
     expect(outboxEvents()).toEqual([
@@ -63,7 +73,9 @@ describe('sendPassExpiryReminders', () => {
   });
 
   it('sends the last reminder when less than 2 days remain', async () => {
-    prismaMock.subscription.findMany.mockResolvedValue([sub({ endsIn: 26 * 60 * 60 * 1000 })] as never);
+    prismaMock.subscription.findMany.mockResolvedValue([
+      sub({ endsIn: 26 * 60 * 60 * 1000 }),
+    ] as never);
     await sendPassExpiryReminders(prismaMock as never, NOW);
     const notif = prismaMock.notification.create.mock.calls[0]![0]!.data as { dedupeKey: string };
     expect(notif.dedupeKey).toBe('pass-expiring:1d:sub_1');
@@ -95,7 +107,10 @@ describe('sendPassExpiryReminders', () => {
   });
 
   it('keeps going when one reminder fails', async () => {
-    prismaMock.subscription.findMany.mockResolvedValue([sub({ id: 'sub_a' }), sub({ id: 'sub_b' })] as never);
+    prismaMock.subscription.findMany.mockResolvedValue([
+      sub({ id: 'sub_a' }),
+      sub({ id: 'sub_b' }),
+    ] as never);
     prismaMock.outboxEvent.create.mockRejectedValueOnce(new Error('db down'));
     const res = await sendPassExpiryReminders(prismaMock as never, NOW);
     expect(res).toEqual({ sent: 1, skipped: 0, failed: 1 });

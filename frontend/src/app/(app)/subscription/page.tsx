@@ -30,7 +30,10 @@ export default function SubscriptionPage() {
 
   return (
     <>
-      <PageHeader title="Pass Daraji" description="Les trois formules du Pass Daraji. Le paiement passe par Moneroo (Wave, Orange Money, carte)." />
+      <PageHeader
+        title="Pass Daraji"
+        description="Les trois formules du Pass Daraji. Le paiement passe par Moneroo (Wave, Orange Money, carte)."
+      />
       {error && <ErrorNote message={error} />}
       {loading ? (
         <Loading />

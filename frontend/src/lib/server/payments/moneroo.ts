@@ -35,7 +35,8 @@ export async function initMonerooPayment(
   input: MonerooInitInput,
 ): Promise<{ paymentId: string; checkoutUrl: string }> {
   const key = secretKey();
-  const firstName = input.customer.firstName.trim() || input.customer.email.split('@')[0] || 'eleve';
+  const firstName =
+    input.customer.firstName.trim() || input.customer.email.split('@')[0] || 'eleve';
   const resp = await fetch(`${MONEROO_API}/v1/payments/initialize`, {
     method: 'POST',
     headers: {
@@ -64,7 +65,9 @@ export async function initMonerooPayment(
   };
   // Succès seulement si id ET checkout_url sont présents, même en 200.
   if (!resp.ok || !json.data?.id || !json.data?.checkout_url) {
-    throw new Error(`Moneroo initialize failed (HTTP ${resp.status}): ${json.message ?? 'invalid response'}`);
+    throw new Error(
+      `Moneroo initialize failed (HTTP ${resp.status}): ${json.message ?? 'invalid response'}`,
+    );
   }
   return { paymentId: json.data.id, checkoutUrl: json.data.checkout_url };
 }
@@ -74,7 +77,10 @@ export async function fetchMonerooPayment(paymentId: string): Promise<MonerooPay
   if (!paymentId || !process.env.MONEROO_SECRET_KEY) return null;
   try {
     const resp = await fetch(`${MONEROO_API}/v1/payments/${encodeURIComponent(paymentId)}/verify`, {
-      headers: { Authorization: `Bearer ${process.env.MONEROO_SECRET_KEY}`, Accept: 'application/json' },
+      headers: {
+        Authorization: `Bearer ${process.env.MONEROO_SECRET_KEY}`,
+        Accept: 'application/json',
+      },
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!resp.ok) return null;
@@ -83,12 +89,15 @@ export async function fetchMonerooPayment(paymentId: string): Promise<MonerooPay
     const currency = d.currency as { code?: string } | string | undefined;
     const metadata: Record<string, string> = {};
     if (d.metadata && typeof d.metadata === 'object') {
-      for (const [k, v] of Object.entries(d.metadata as Record<string, unknown>)) metadata[k] = String(v);
+      for (const [k, v] of Object.entries(d.metadata as Record<string, unknown>))
+        metadata[k] = String(v);
     }
     return {
       status: String(d.status ?? '').toLowerCase(),
       amount: Number(d.amount),
-      currency: String((typeof currency === 'object' ? currency?.code : currency) ?? '').toUpperCase(),
+      currency: String(
+        (typeof currency === 'object' ? currency?.code : currency) ?? '',
+      ).toUpperCase(),
       metadata,
     };
   } catch {
@@ -100,7 +109,11 @@ export async function fetchMonerooPayment(paymentId: string): Promise<MonerooPay
  * Signature du webhook (en-tête X-Moneroo-Signature) : HMAC-SHA256 hexadécimal
  * des octets bruts du corps, comparé à temps constant. Préfixe `sha256=` toléré.
  */
-export function verifyMonerooSignature(rawBody: string, signature: string | null, secret: string): boolean {
+export function verifyMonerooSignature(
+  rawBody: string,
+  signature: string | null,
+  secret: string,
+): boolean {
   if (!secret || !signature) return false;
   const expected = createHmac('sha256', secret).update(rawBody, 'utf8').digest('hex');
   const received = Buffer.from(signature.trim().replace(/^sha256=/i, ''), 'utf8');

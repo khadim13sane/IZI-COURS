@@ -23,7 +23,9 @@ const RECONCILE_TIMEOUT_MS = 3000;
 function features() {
   return {
     aiEnabled: Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY),
-    paymentsEnabled: Boolean(monerizMode(process.env.MONERIZ_SECRET_KEY ?? '') || process.env.MONEROO_SECRET_KEY),
+    paymentsEnabled: Boolean(
+      monerizMode(process.env.MONERIZ_SECRET_KEY ?? '') || process.env.MONEROO_SECRET_KEY,
+    ),
   };
 }
 
@@ -34,11 +36,21 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const row = auth
       ? await prisma.user.findUnique({
           where: { id: auth.user.sub },
-          select: { id: true, email: true, firstName: true, lastName: true, name: true, role: true },
+          select: {
+            id: true,
+            email: true,
+            firstName: true,
+            lastName: true,
+            name: true,
+            role: true,
+          },
         })
       : null;
     if (!row) {
-      return NextResponse.json({ user: null, pass: null, features: features() }, { headers: NO_STORE });
+      return NextResponse.json(
+        { user: null, pass: null, features: features() },
+        { headers: NO_STORE },
+      );
     }
 
     // Comptes Google : seul `name` (nom complet) est enregistré ; on en tire le prénom.
@@ -66,7 +78,14 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
           createdAt: { gt: new Date(Date.now() - RECONCILE_WINDOW_MS) },
         },
         orderBy: { createdAt: 'desc' },
-        select: { id: true, userId: true, plan: true, amountFcfa: true, checkoutMode: true, checkoutSessionId: true },
+        select: {
+          id: true,
+          userId: true,
+          plan: true,
+          amountFcfa: true,
+          checkoutMode: true,
+          checkoutSessionId: true,
+        },
       });
       if (pending) {
         try {

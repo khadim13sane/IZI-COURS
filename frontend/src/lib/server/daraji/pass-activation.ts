@@ -29,7 +29,12 @@ export async function passPeriod(
 ): Promise<{ start: Date; end: Date }> {
   const now = new Date();
   const current = await tx.subscription.findFirst({
-    where: { userId: sub.userId, status: 'ACTIVE', id: { not: sub.id }, currentPeriodEnd: { gt: now } },
+    where: {
+      userId: sub.userId,
+      status: 'ACTIVE',
+      id: { not: sub.id },
+      currentPeriodEnd: { gt: now },
+    },
     orderBy: { currentPeriodEnd: 'desc' },
     select: { currentPeriodEnd: true },
   });
@@ -75,6 +80,9 @@ export async function notifyPassActivated(
       dedupeKey: `pass-activated:${sub.id}`,
     });
   } catch (err) {
-    log.warn('moneriz activation notification failed', { subscriptionId: sub.id, err: (err as Error).message });
+    log.warn('moneriz activation notification failed', {
+      subscriptionId: sub.id,
+      err: (err as Error).message,
+    });
   }
 }

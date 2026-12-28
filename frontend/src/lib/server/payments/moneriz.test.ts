@@ -120,8 +120,15 @@ describe('createMonerizCheckoutSession', () => {
 
   it('posts the frozen body with the bearer key and the idempotency key', async () => {
     reply(201, created);
-    const out = await createMonerizCheckoutSession(request, 'daraji-test-checkout-sub_1', 'izp_test_sk_x');
-    expect(out).toEqual({ kind: 'created', session: { id: 'cs_1', checkoutUrl: 'https://moneriz.com/payer/tok' } });
+    const out = await createMonerizCheckoutSession(
+      request,
+      'daraji-test-checkout-sub_1',
+      'izp_test_sk_x',
+    );
+    expect(out).toEqual({
+      kind: 'created',
+      session: { id: 'cs_1', checkoutUrl: 'https://moneriz.com/payer/tok' },
+    });
     const [url, init] = fetchMock.mock.calls[0]!;
     expect(url).toBe('https://api.moneriz.com/v1/checkout-sessions');
     expect(init.method).toBe('POST');
@@ -132,28 +139,44 @@ describe('createMonerizCheckoutSession', () => {
 
   it('treats a response that does not match the request as unknown', async () => {
     reply(201, { ...created, amount: 100 });
-    expect(await createMonerizCheckoutSession(request, 'daraji-test-checkout-sub_1', 'izp_test_sk_x')).toEqual({
+    expect(
+      await createMonerizCheckoutSession(request, 'daraji-test-checkout-sub_1', 'izp_test_sk_x'),
+    ).toEqual({
       kind: 'unknown',
       code: 'CHECKOUT_RESULT_UNKNOWN',
     });
     reply(201, { ...created, mode: 'live' });
-    expect((await createMonerizCheckoutSession(request, 'daraji-test-checkout-sub_1', 'izp_test_sk_x')).kind).toBe('unknown');
+    expect(
+      (await createMonerizCheckoutSession(request, 'daraji-test-checkout-sub_1', 'izp_test_sk_x'))
+        .kind,
+    ).toBe('unknown');
   });
 
   it('treats a network error or unreadable JSON as unknown', async () => {
     fetchMock.mockRejectedValue(new Error('timeout'));
-    expect((await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind).toBe('unknown');
+    expect(
+      (await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind,
+    ).toBe('unknown');
     fetchMock.mockResolvedValue(new Response('<html>', { status: 201 }));
-    expect((await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind).toBe('unknown');
+    expect(
+      (await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind,
+    ).toBe('unknown');
   });
 
   it('treats 5xx, 429 and IDEMPOTENCY_KEY_IN_PROGRESS as unknown, keeping the code', async () => {
     reply(502, { error: { code: 'PROVIDER_ERROR' } });
-    expect(await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).toEqual({ kind: 'unknown', code: 'PROVIDER_ERROR' });
+    expect(await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).toEqual({
+      kind: 'unknown',
+      code: 'PROVIDER_ERROR',
+    });
     reply(429, { error: { code: 'RATE_LIMITED' } });
-    expect((await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind).toBe('unknown');
+    expect(
+      (await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind,
+    ).toBe('unknown');
     reply(409, { error: { code: 'IDEMPOTENCY_KEY_IN_PROGRESS' } });
-    expect((await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind).toBe('unknown');
+    expect(
+      (await createMonerizCheckoutSession(request, 'k'.repeat(16), 'izp_test_sk_x')).kind,
+    ).toBe('unknown');
   });
 
   it('treats a validation or key refusal as a certain refusal', async () => {
@@ -199,7 +222,9 @@ describe('fetchMonerizCheckoutSession', () => {
     const state = await fetchMonerizCheckoutSession('cs_1', 'izp_test_sk_abc');
     const [url, init] = fetchMock.mock.calls[0]!;
     expect(url).toBe('https://api.moneriz.com/v1/checkout-sessions/cs_1');
-    expect((init as RequestInit).headers).toMatchObject({ Authorization: 'Bearer izp_test_sk_abc' });
+    expect((init as RequestInit).headers).toMatchObject({
+      Authorization: 'Bearer izp_test_sk_abc',
+    });
     expect(state).toEqual({
       id: 'cs_1',
       status: 'complete',
@@ -214,9 +239,13 @@ describe('fetchMonerizCheckoutSession', () => {
   });
 
   it('returns null for a 404, another session, a network error or unreadable JSON', async () => {
-    fetchMock.mockResolvedValueOnce(new Response(JSON.stringify({ error: { code: 'NOT_FOUND' } }), { status: 404 }));
+    fetchMock.mockResolvedValueOnce(
+      new Response(JSON.stringify({ error: { code: 'NOT_FOUND' } }), { status: 404 }),
+    );
     expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
-    fetchMock.mockResolvedValueOnce(new Response(JSON.stringify({ ...paid, id: 'cs_other' }), { status: 200 }));
+    fetchMock.mockResolvedValueOnce(
+      new Response(JSON.stringify({ ...paid, id: 'cs_other' }), { status: 200 }),
+    );
     expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();
     fetchMock.mockRejectedValueOnce(new Error('timeout'));
     expect(await fetchMonerizCheckoutSession('cs_1', 'k')).toBeNull();

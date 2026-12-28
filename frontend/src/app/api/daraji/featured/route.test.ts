@@ -40,14 +40,28 @@ beforeEach(() => {
 describe('GET /api/daraji/featured', () => {
   it('lists active items by displayOrder, without auth', async () => {
     prismaMock.featuredItem.findMany.mockResolvedValue([
-      { id: 'f1', ...ITEM, imageUrl: './assets/images/exam-prep.jpg', isActive: true, createdAt: new Date(), updatedAt: new Date() },
+      {
+        id: 'f1',
+        ...ITEM,
+        imageUrl: './assets/images/exam-prep.jpg',
+        isActive: true,
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
     ] as never);
     const res = await GET(new NextRequest(URL_));
     expect(res.status).toBe(200);
     const body = await res.json();
-    expect(body.items[0]).toMatchObject({ id: 'f1', lessonId: '3eme-maths-07-thales', imageUrl: './assets/images/exam-prep.jpg' });
+    expect(body.items[0]).toMatchObject({
+      id: 'f1',
+      lessonId: '3eme-maths-07-thales',
+      imageUrl: './assets/images/exam-prep.jpg',
+    });
     expect(prismaMock.featuredItem.findMany).toHaveBeenCalledWith(
-      expect.objectContaining({ where: { isActive: true }, orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }] }),
+      expect.objectContaining({
+        where: { isActive: true },
+        orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }],
+      }),
     );
     expect(mockAdmin).not.toHaveBeenCalled();
   });

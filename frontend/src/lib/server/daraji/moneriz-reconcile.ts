@@ -15,7 +15,8 @@ import { log } from '@/lib/server/observability/log';
  * l'abandonner, un second paiement serait possible. closed : plus payable.
  * invalid : ne correspond pas à la tentative. unknown : Moneriz illisible.
  */
-export type ReconcileOutcome = 'activated' | 'open' | 'processing' | 'closed' | 'invalid' | 'unknown';
+export type ReconcileOutcome =
+  'activated' | 'open' | 'processing' | 'closed' | 'invalid' | 'unknown';
 
 const CLOSED_SESSION = new Set(['expired', 'canceled', 'cancelled', 'failed']);
 const FAILED_PAYMENT = new Set(['failed', 'canceled', 'cancelled', 'expired']);
@@ -36,7 +37,11 @@ export async function reconcileMonerizAttempt(
   opts: { timeoutMs?: number } = {},
 ): Promise<ReconcileOutcome> {
   if (!attempt.checkoutSessionId) return 'unknown';
-  const state = await fetchMonerizCheckoutSession(attempt.checkoutSessionId, secret, opts.timeoutMs ?? 8000);
+  const state = await fetchMonerizCheckoutSession(
+    attempt.checkoutSessionId,
+    secret,
+    opts.timeoutMs ?? 8000,
+  );
   if (!state) return 'unknown';
 
   const mismatch =
@@ -47,13 +52,18 @@ export async function reconcileMonerizAttempt(
     state.reference !== attempt.id ||
     state.orderId !== attempt.id;
   if (mismatch) {
-    log.warn('moneriz session does not match its subscription', { subscriptionId: attempt.id, sessionId: state.id });
+    log.warn('moneriz session does not match its subscription', {
+      subscriptionId: attempt.id,
+      sessionId: state.id,
+    });
     return 'invalid';
   }
 
   if (state.status === 'complete' && state.paymentStatus === 'paid' && state.paymentId) {
     const paymentId = state.paymentId;
-    const end = await prisma.$transaction((tx) => activateMonerizPass(tx, attempt, paymentId, state.id));
+    const end = await prisma.$transaction((tx) =>
+      activateMonerizPass(tx, attempt, paymentId, state.id),
+    );
     if (end) {
       log.info('moneriz pass activated by reconciliation', { subscriptionId: attempt.id });
       await notifyPassActivated(prisma, attempt, end);
@@ -62,6 +72,7 @@ export async function reconcileMonerizAttempt(
   }
   if (state.status === 'open') return 'open';
   if (CLOSED_SESSION.has(state.status)) return 'closed';
-  if (state.status === 'complete' && state.paymentStatus && FAILED_PAYMENT.has(state.paymentStatus)) return 'closed';
+  if (state.status === 'complete' && state.paymentStatus && FAILED_PAYMENT.has(state.paymentStatus))
+    return 'closed';
   return 'processing';
 }

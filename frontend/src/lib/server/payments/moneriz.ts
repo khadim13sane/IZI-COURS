@@ -49,7 +49,12 @@ export function monerizMode(secret: string | undefined): MonerizMode | null {
  * En-tête X-Moneriz-Signature : `t=<unix ms>,v1=<hex>`. HMAC-SHA256 sur
  * `${t}.${rawBody}`, comparé en temps constant, horodatage à cinq minutes près.
  */
-export function verifyMonerizSignature(rawBody: string, secret: string, header: string, now = Date.now()): boolean {
+export function verifyMonerizSignature(
+  rawBody: string,
+  secret: string,
+  header: string,
+  now = Date.now(),
+): boolean {
   if (!secret) return false;
   let t: string | undefined;
   let v1: string | undefined;
@@ -69,23 +74,30 @@ export function verifyMonerizSignature(rawBody: string, secret: string, header: 
   }
   if (!t || !/^\d+$/.test(t) || !v1 || !/^[0-9a-f]{64}$/.test(v1)) return false;
   const timestamp = Number(t);
-  if (!Number.isSafeInteger(timestamp) || Math.abs(now - timestamp) > SIGNATURE_TOLERANCE_MS) return false;
+  if (!Number.isSafeInteger(timestamp) || Math.abs(now - timestamp) > SIGNATURE_TOLERANCE_MS)
+    return false;
   const expected = createHmac('sha256', secret).update(`${t}.${rawBody}`).digest('hex');
   return timingSafeEqual(Buffer.from(v1, 'utf8'), Buffer.from(expected, 'utf8'));
 }
 
-const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+const isObject = (v: unknown): v is Record<string, unknown> =>
+  typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** Enveloppe { id: evt_…, type, createdAt, data } ; null si elle est mal formée. */
 export function parseMonerizEvent(value: unknown): MonerizEvent | null {
   if (!isObject(value)) return null;
   const { id, type, createdAt, data } = value;
   if (typeof id !== 'string' || !id.startsWith('evt_') || id.length > 256) return null;
-  if (typeof type !== 'string' || !type || typeof createdAt !== 'string' || !isObject(data)) return null;
+  if (typeof type !== 'string' || !type || typeof createdAt !== 'string' || !isObject(data))
+    return null;
   return { id, type, createdAt, data };
 }
 
-function matchesRequest(result: unknown, request: MonerizCheckoutRequest, mode: MonerizMode | null): result is { id: string; checkoutUrl: string } {
+function matchesRequest(
+  result: unknown,
+  request: MonerizCheckoutRequest,
+  mode: MonerizMode | null,
+): result is { id: string; checkoutUrl: string } {
   if (!isObject(result)) return false;
   const metadata = isObject(result.metadata) ? result.metadata : {};
   return (
@@ -108,7 +120,10 @@ export async function createMonerizCheckoutSession(
   idempotencyKey: string,
   secret: string,
 ): Promise<MonerizCheckoutOutcome> {
-  const unknown = (code = 'CHECKOUT_RESULT_UNKNOWN'): MonerizCheckoutOutcome => ({ kind: 'unknown', code });
+  const unknown = (code = 'CHECKOUT_RESULT_UNKNOWN'): MonerizCheckoutOutcome => ({
+    kind: 'unknown',
+    code,
+  });
   try {
     const res = await fetch(`${API}/v1/checkout-sessions`, {
       method: 'POST',

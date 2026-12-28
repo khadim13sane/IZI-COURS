@@ -25,8 +25,8 @@ function makeReq(email: string) {
 
 beforeEach(() => {
   vi.clearAllMocks();
-  prismaMock.$transaction.mockImplementation((cb: unknown) =>
-    (cb as (tx: typeof prismaMock) => unknown)(prismaMock) as Promise<unknown>,
+  prismaMock.$transaction.mockImplementation(
+    (cb: unknown) => (cb as (tx: typeof prismaMock) => unknown)(prismaMock) as Promise<unknown>,
   );
 });
 

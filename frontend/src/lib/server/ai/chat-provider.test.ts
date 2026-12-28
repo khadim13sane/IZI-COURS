@@ -5,7 +5,10 @@ import { aiEnabled, askModel } from './chat-provider';
 const fetchMock = vi.fn();
 
 function jsonResponse(body: unknown, status = 200) {
-  return new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { 'content-type': 'application/json' },
+  });
 }
 
 const CONVERSATION = [
@@ -38,7 +41,9 @@ describe('askModel', () => {
   it('calls Gemini with the default model, the key in a header and the whole conversation', async () => {
     vi.stubEnv('GEMINI_API_KEY', 'gk');
     vi.stubEnv('OPENAI_API_KEY', 'ok');
-    fetchMock.mockResolvedValue(jsonResponse({ candidates: [{ content: { parts: [{ text: 'a² + b² = c²' }] } }] }));
+    fetchMock.mockResolvedValue(
+      jsonResponse({ candidates: [{ content: { parts: [{ text: 'a² + b² = c²' }] } }] }),
+    );
     expect(await askModel(CONVERSATION, 'Tu es Assistant Daraji')).toBe('a² + b² = c²');
 
     const [url, init] = fetchMock.mock.calls[0]!;
@@ -59,9 +64,13 @@ describe('askModel', () => {
   it('uses GEMINI_MODEL when set', async () => {
     vi.stubEnv('GEMINI_API_KEY', 'gk');
     vi.stubEnv('GEMINI_MODEL', 'gemini-2.5-flash');
-    fetchMock.mockResolvedValue(jsonResponse({ candidates: [{ content: { parts: [{ text: 'ok' }] } }] }));
+    fetchMock.mockResolvedValue(
+      jsonResponse({ candidates: [{ content: { parts: [{ text: 'ok' }] } }] }),
+    );
     await askModel(CONVERSATION, 'sys');
-    expect(String(fetchMock.mock.calls[0]![0])).toContain('/models/gemini-2.5-flash:generateContent');
+    expect(String(fetchMock.mock.calls[0]![0])).toContain(
+      '/models/gemini-2.5-flash:generateContent',
+    );
   });
 
   it('falls back to OpenAI with gpt-4o-mini and a system message', async () => {

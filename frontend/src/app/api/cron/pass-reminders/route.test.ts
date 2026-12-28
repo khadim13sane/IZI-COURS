@@ -29,7 +29,9 @@ function makeReq(): NextRequest {
 describe('POST /api/cron/pass-reminders', () => {
   it('returns 401 when the cron secret is wrong', async () => {
     const { verifyCronSecret } = await import('@/lib/server/cron/auth');
-    (verifyCronSecret as Mock).mockReturnValueOnce(NextResponse.json({ error: 'UNAUTHORIZED' }, { status: 401 }));
+    (verifyCronSecret as Mock).mockReturnValueOnce(
+      NextResponse.json({ error: 'UNAUTHORIZED' }, { status: 401 }),
+    );
     const { POST } = await import('./route');
     const res = await POST(makeReq());
     expect(res.status).toBe(401);

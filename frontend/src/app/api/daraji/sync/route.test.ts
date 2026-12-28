@@ -31,7 +31,13 @@ const PROFILE = {
   xp: 10,
   dataSaver: false,
 };
-const LESSON = { lessonId: 'l1', completed: true, isFavorite: false, bestQuizScore: 4, bestQuizTotal: 5 };
+const LESSON = {
+  lessonId: 'l1',
+  completed: true,
+  isFavorite: false,
+  bestQuizScore: 4,
+  bestQuizTotal: 5,
+};
 const TD = { tdId: 'td1', completedExercises: [1, 2], drafts: { '1': 'brouillon' } };
 const DISS = { annaleId: 'a1', unlocked: true, draft: 'Introduction', onPaper: false };
 
@@ -66,14 +72,23 @@ describe('GET /api/daraji/sync', () => {
       kind: 'student',
       updatedAt: new Date(),
     } as never);
-    prismaMock.lessonProgress.findMany.mockResolvedValue([{ ...LESSON, id: 'x', userId: 'u1' }] as never);
+    prismaMock.lessonProgress.findMany.mockResolvedValue([
+      { ...LESSON, id: 'x', userId: 'u1' },
+    ] as never);
     prismaMock.tdProgress.findMany.mockResolvedValue([{ ...TD, id: 'y', userId: 'u1' }] as never);
-    prismaMock.dissertationProgress.findMany.mockResolvedValue([{ ...DISS, id: 'z', userId: 'u1' }] as never);
+    prismaMock.dissertationProgress.findMany.mockResolvedValue([
+      { ...DISS, id: 'z', userId: 'u1' },
+    ] as never);
 
     const res = await GET(new NextRequest(URL_));
     expect(res.status).toBe(200);
     const body = await res.json();
-    expect(body.profile).toMatchObject({ firstName: 'Awa', lastName: 'Diop', xp: 50, classId: '3eme' });
+    expect(body.profile).toMatchObject({
+      firstName: 'Awa',
+      lastName: 'Diop',
+      xp: 50,
+      classId: '3eme',
+    });
     expect(body.lessons).toEqual([LESSON]);
     expect(body.td).toEqual([TD]);
     expect(body.dissertations).toEqual([DISS]);
@@ -97,7 +112,9 @@ describe('GET /api/daraji/sync', () => {
 describe('PUT /api/daraji/sync', () => {
   it('returns 403 without the CSRF header', async () => {
     signedIn();
-    const res = await PUT(putReq({ profile: PROFILE, lessons: [], td: [], dissertations: [] }, false));
+    const res = await PUT(
+      putReq({ profile: PROFILE, lessons: [], td: [], dissertations: [] }, false),
+    );
     expect(res.status).toBe(403);
   });
 
@@ -110,7 +127,9 @@ describe('PUT /api/daraji/sync', () => {
   it('never lowers the stored xp (max of stored and sent)', async () => {
     signedIn();
     prismaMock.studentProfile.findUnique.mockResolvedValue({ xp: 50 } as never);
-    const res = await PUT(putReq({ profile: { ...PROFILE, xp: 10 }, lessons: [], td: [], dissertations: [] }));
+    const res = await PUT(
+      putReq({ profile: { ...PROFILE, xp: 10 }, lessons: [], td: [], dissertations: [] }),
+    );
     expect(res.status).toBe(200);
     const args = prismaMock.studentProfile.upsert.mock.calls[0]?.[0];
     expect(args?.update).toMatchObject({ xp: 50 });
@@ -129,11 +148,20 @@ describe('PUT /api/daraji/sync', () => {
     signedIn();
     prismaMock.studentProfile.findUnique.mockResolvedValue(null);
     const td = [
-      { ...TD, drafts: { '1': 'x'.repeat(70_000), '2': { text: 'y'.repeat(70_000), onPaper: true, photoName: 'p.jpg' } } },
+      {
+        ...TD,
+        drafts: {
+          '1': 'x'.repeat(70_000),
+          '2': { text: 'y'.repeat(70_000), onPaper: true, photoName: 'p.jpg' },
+        },
+      },
     ];
     const res = await PUT(putReq({ profile: PROFILE, lessons: [LESSON], td, dissertations: [] }));
     expect(res.status).toBe(200);
-    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.update.drafts as Record<string, unknown>;
+    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.update.drafts as Record<
+      string,
+      unknown
+    >;
     expect(drafts['1']).toHaveLength(4000);
     expect(drafts['2']).toEqual({ text: 'y'.repeat(4000), onPaper: true, photoName: 'p.jpg' });
     expect(prismaMock.lessonProgress.upsert).toHaveBeenCalled();
@@ -144,9 +172,14 @@ describe('PUT /api/daraji/sync', () => {
     prismaMock.studentProfile.findUnique.mockResolvedValue(null);
     const many: Record<string, unknown> = {};
     for (let i = 1; i <= 30; i += 1) many[String(i)] = { text: 'é'.repeat(4000), onPaper: true };
-    const res = await PUT(putReq({ profile: PROFILE, lessons: [], td: [{ ...TD, drafts: many }], dissertations: [] }));
+    const res = await PUT(
+      putReq({ profile: PROFILE, lessons: [], td: [{ ...TD, drafts: many }], dissertations: [] }),
+    );
     expect(res.status).toBe(200);
-    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.create.drafts as Record<string, { onPaper: boolean }>;
+    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.create.drafts as Record<
+      string,
+      { onPaper: boolean }
+    >;
     expect(Object.keys(drafts)).toHaveLength(30);
     expect(Object.values(drafts).every((d) => d.onPaper === true)).toBe(true);
     expect(Buffer.byteLength(JSON.stringify(drafts))).toBeLessThanOrEqual(64 * 1024);
@@ -187,7 +220,14 @@ describe('PUT /api/daraji/sync', () => {
   it('does not erase the names on User when the profile sends empty ones', async () => {
     signedIn();
     prismaMock.studentProfile.findUnique.mockResolvedValue(null);
-    await PUT(putReq({ profile: { ...PROFILE, firstName: '', lastName: '' }, lessons: [], td: [], dissertations: [] }));
+    await PUT(
+      putReq({
+        profile: { ...PROFILE, firstName: '', lastName: '' },
+        lessons: [],
+        td: [],
+        dissertations: [],
+      }),
+    );
     expect(prismaMock.user.update).not.toHaveBeenCalled();
   });
 });

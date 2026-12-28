@@ -33,7 +33,12 @@ async function markHandled(paymentId: string, eventName: string): Promise<void> 
   try {
     await prisma.webhookLog.upsert({
       where: { externalId_eventType: key },
-      create: { provider: 'moneroo', ...key, payload: { event: eventName, paymentId }, processedAt: new Date() },
+      create: {
+        provider: 'moneroo',
+        ...key,
+        payload: { event: eventName, paymentId },
+        processedAt: new Date(),
+      },
       update: { processedAt: new Date() },
     });
   } catch (err) {
@@ -72,12 +77,18 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     if (!sub && metaSubId) {
       const byId = await prisma.subscription.findUnique({ where: { id: metaSubId } });
       // Repli sur la référence de la metadata seulement si la ligne n'est liée à aucun autre paiement.
-      if (byId && byId.provider === 'moneroo' && (!byId.externalRef || byId.externalRef === paymentId)) sub = byId;
+      if (
+        byId &&
+        byId.provider === 'moneroo' &&
+        (!byId.externalRef || byId.externalRef === paymentId)
+      )
+        sub = byId;
     }
     if (!sub) return ok({ ignored: true, reason: 'unknown_payment' });
     if (sub.status === 'ACTIVE') return ok({ ok: true, alreadyActive: true });
     // Pass annulé ou expiré : un ancien succès rejoué ne le rallume jamais.
-    if (!ACTIVATABLE_STATUSES.includes(sub.status)) return ok({ ignored: true, reason: `status_${sub.status}` });
+    if (!ACTIVATABLE_STATUSES.includes(sub.status))
+      return ok({ ignored: true, reason: `status_${sub.status}` });
 
     const live = await fetchMonerooPayment(paymentId);
     if (!live) {
@@ -97,7 +108,12 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         end = period.end;
         const r = await tx.subscription.updateMany({
           where: { id: subId, status: { in: ACTIVATABLE_STATUSES } },
-          data: { status: 'ACTIVE', currentPeriodStart: start, currentPeriodEnd: end, externalRef: paymentId },
+          data: {
+            status: 'ACTIVE',
+            currentPeriodStart: start,
+            currentPeriodEnd: end,
+            externalRef: paymentId,
+          },
         });
         return r.count === 1;
       });
@@ -126,7 +142,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         });
       }
       await prisma.$transaction(async (tx) => {
-        await tx.subscription.updateMany({ where: { id: subId, status: 'PENDING' }, data: { status: 'FAILED' } });
+        await tx.subscription.updateMany({
+          where: { id: subId, status: 'PENDING' },
+          data: { status: 'FAILED' },
+        });
       });
       await markHandled(paymentId, eventName);
       return ok({ ok: true, failed: true });

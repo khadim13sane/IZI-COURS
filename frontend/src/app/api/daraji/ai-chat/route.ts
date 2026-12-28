@@ -24,7 +24,10 @@ const Body = z.object({
     )
     .min(1)
     .max(20)
-    .refine((list) => list[list.length - 1]?.role === 'user', 'last message must come from the student'),
+    .refine(
+      (list) => list[list.length - 1]?.role === 'user',
+      'last message must come from the student',
+    ),
   lessonContext: z.string().trim().max(140).optional(),
   coachMode: z.boolean().optional(),
 });
@@ -88,7 +91,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     } catch (err) {
       log.warn('daraji ai-chat model failed', { err: (err as Error).message });
       return NextResponse.json(
-        { error: 'AI_UNAVAILABLE', message: 'Erreur temporaire du service IA. Réessaie dans un instant.' },
+        {
+          error: 'AI_UNAVAILABLE',
+          message: 'Erreur temporaire du service IA. Réessaie dans un instant.',
+        },
         { status: 502 },
       );
     }

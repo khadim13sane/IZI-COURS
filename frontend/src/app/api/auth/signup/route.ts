@@ -115,7 +115,10 @@ export async function POST(req: NextRequest): Promise<Response> {
       if (existing.emailVerifiedAt) {
         await dummyBcryptCompare(password);
         await prisma.$transaction(async (tx) => {
-          await enqueueOutbox(tx, { kind: 'email.account_exists', payload: { to: existing.email } });
+          await enqueueOutbox(tx, {
+            kind: 'email.account_exists',
+            payload: { to: existing.email },
+          });
         });
       } else {
         // Compte jamais vérifié : le dernier mot de passe choisi remplace l'ancien.

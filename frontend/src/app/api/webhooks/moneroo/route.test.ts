@@ -23,23 +23,46 @@ function event(name = 'payment.success', id = 'py_1') {
   return JSON.stringify({ event: name, data: { id, metadata: { subscription_id: 'sub_1' } } });
 }
 
-function call(body: string, signature: string | null = createHmac('sha256', SECRET).update(body).digest('hex')) {
+function call(
+  body: string,
+  signature: string | null = createHmac('sha256', SECRET).update(body).digest('hex'),
+) {
   const headers: Record<string, string> = { 'content-type': 'application/json' };
   if (signature !== null) headers['x-moneroo-signature'] = signature;
-  return POST(new NextRequest('http://localhost:3000/api/webhooks/moneroo', { method: 'POST', headers, body }));
+  return POST(
+    new NextRequest('http://localhost:3000/api/webhooks/moneroo', {
+      method: 'POST',
+      headers,
+      body,
+    }),
+  );
 }
 
-const PENDING = { id: 'sub_1', userId: 'u1', plan: 'MONTHLY', status: 'PENDING', amountFcfa: 2000, externalRef: 'py_1' };
+const PENDING = {
+  id: 'sub_1',
+  userId: 'u1',
+  plan: 'MONTHLY',
+  status: 'PENDING',
+  amountFcfa: 2000,
+  externalRef: 'py_1',
+};
 
 beforeEach(() => {
   vi.stubEnv('MONEROO_WEBHOOK_SECRET', SECRET);
   vi.stubEnv('MONEROO_SECRET_KEY', 'sk_test_abc');
   mockFetch.mockReset();
   mockNotify.mockClear();
-  prismaMock.$transaction.mockImplementation(async (fn: unknown) => (fn as (tx: unknown) => unknown)(prismaMock));
+  prismaMock.$transaction.mockImplementation(async (fn: unknown) =>
+    (fn as (tx: unknown) => unknown)(prismaMock),
+  );
   prismaMock.subscription.findUnique.mockResolvedValue(PENDING as never);
   prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
-  mockFetch.mockResolvedValue({ status: 'success', amount: 2000, currency: 'XOF', metadata: { subscription_id: 'sub_1' } });
+  mockFetch.mockResolvedValue({
+    status: 'success',
+    amount: 2000,
+    currency: 'XOF',
+    metadata: { subscription_id: 'sub_1' },
+  });
 });
 
 afterEach(() => vi.unstubAllEnvs());
@@ -68,7 +91,11 @@ describe('POST /api/webhooks/moneroo', () => {
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
     expect((data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()) / DAY).toBe(30);
     expect(mockNotify).toHaveBeenCalledTimes(1);
-    expect(mockNotify.mock.calls[0]![1]).toMatchObject({ userId: 'u1', type: 'PAYMENT_RECEIVED', dedupeKey: 'pass-activated:sub_1' });
+    expect(mockNotify.mock.calls[0]![1]).toMatchObject({
+      userId: 'u1',
+      type: 'PAYMENT_RECEIVED',
+      dedupeKey: 'pass-activated:sub_1',
+    });
   });
 
   it('does not touch an already ACTIVE subscription (replayed webhook)', async () => {
@@ -136,7 +163,9 @@ describe('POST /api/webhooks/moneroo', () => {
     await call(event());
     expect(prismaMock.webhookLog.upsert).toHaveBeenCalledWith(
       expect.objectContaining({
-        where: { externalId_eventType: { externalId: 'py_1', eventType: 'moneroo:payment.success' } },
+        where: {
+          externalId_eventType: { externalId: 'py_1', eventType: 'moneroo:payment.success' },
+        },
       }),
     );
   });

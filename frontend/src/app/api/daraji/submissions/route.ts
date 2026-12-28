@@ -45,7 +45,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     const parsed = Body.safeParse(await req.json().catch(() => null));
     if (!parsed.success) {
       return NextResponse.json(
-        { error: 'VALIDATION_FAILED', message: `Between 0 and ${MAX_ASSIGNMENTS} valid assignments` },
+        {
+          error: 'VALIDATION_FAILED',
+          message: `Between 0 and ${MAX_ASSIGNMENTS} valid assignments`,
+        },
         { status: 400 },
       );
     }
@@ -59,7 +62,8 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     });
     const allowed = rows.filter(
       (a) =>
-        (auth && a.teacherUserId === auth.user.sub) || teacherKeyMatches(keyByCode.get(a.code), a.teacherKeyHash),
+        (auth && a.teacherUserId === auth.user.sub) ||
+        teacherKeyMatches(keyByCode.get(a.code), a.teacherKeyHash),
     );
     if (!allowed.length) return NextResponse.json({}, { headers: NO_STORE });
 
@@ -68,7 +72,14 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       where: { assignmentId: { in: [...codeById.keys()] } },
       orderBy: { submittedAt: 'desc' },
       take: 2000,
-      select: { studentName: true, score: true, total: true, missedQuestions: true, submittedAt: true, assignmentId: true },
+      select: {
+        studentName: true,
+        score: true,
+        total: true,
+        missedQuestions: true,
+        submittedAt: true,
+        assignmentId: true,
+      },
     });
 
     const byCode: Record<string, Copy[]> = {};

@@ -39,7 +39,10 @@ beforeEach(() => {
   mockAuth.mockReset();
   mockAuth.mockResolvedValue({ user: { sub: 'u1', email: 'eleve@example.sn' } });
   mockInit.mockReset();
-  mockInit.mockResolvedValue({ paymentId: 'py_1', checkoutUrl: 'https://checkout.moneroo.io/py_1' });
+  mockInit.mockResolvedValue({
+    paymentId: 'py_1',
+    checkoutUrl: 'https://checkout.moneroo.io/py_1',
+  });
   prismaMock.subscription.findFirst.mockResolvedValue(null);
   prismaMock.user.findUnique.mockResolvedValue({
     email: 'eleve@example.sn',
@@ -79,7 +82,10 @@ describe('POST /api/daraji/payments/checkout', () => {
 
   it('returns 409 SUBSCRIPTION_EXISTS while the active Pass still has more than 7 days left', async () => {
     const end = new Date(Date.now() + 30 * DAY_MS);
-    prismaMock.subscription.findFirst.mockResolvedValue({ id: 'old', currentPeriodEnd: end } as never);
+    prismaMock.subscription.findFirst.mockResolvedValue({
+      id: 'old',
+      currentPeriodEnd: end,
+    } as never);
     const before = Date.now();
     const res = await post({ plan: 'MONTHLY' });
     expect(res.status).toBe(409);

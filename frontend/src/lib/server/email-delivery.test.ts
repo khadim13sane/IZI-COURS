@@ -9,7 +9,9 @@ const getEmailQueue = vi.fn();
 const drainOutbox = vi.fn();
 const after = vi.fn();
 
-vi.mock('@/lib/server/queues/email-queue-singleton', () => ({ getEmailQueue: () => getEmailQueue() }));
+vi.mock('@/lib/server/queues/email-queue-singleton', () => ({
+  getEmailQueue: () => getEmailQueue(),
+}));
 vi.mock('@/lib/server/outbox/dispatcher', () => ({
   drainOutbox: (...args: unknown[]) => drainOutbox(...args),
 }));
@@ -32,7 +34,9 @@ describe('deliverPendingEmails', () => {
     await deliverPendingEmails();
     expect(drainOutbox).toHaveBeenCalledWith({ prisma: prismaMock, emailQueue: queue }, 10);
     expect(drainOne).toHaveBeenCalledTimes(3);
-    expect(drainOutbox.mock.invocationCallOrder[0]).toBeLessThan(drainOne.mock.invocationCallOrder[0]!);
+    expect(drainOutbox.mock.invocationCallOrder[0]).toBeLessThan(
+      drainOne.mock.invocationCallOrder[0]!,
+    );
   });
 
   it('sends at most 10 emails per call', async () => {

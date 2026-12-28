@@ -144,7 +144,9 @@ export interface PassExpiringEmailArgs {
 }
 
 function dakarDate(iso: string, opts: Intl.DateTimeFormatOptions): string {
-  return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Africa/Dakar', ...opts }).format(new Date(iso));
+  return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Africa/Dakar', ...opts }).format(
+    new Date(iso),
+  );
 }
 
 /** Rappel avant la fin du Pass : date de fin, et renouvellement anticipé sans perte de jours. */

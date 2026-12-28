@@ -39,7 +39,11 @@ describe('GET /api/daraji/assignments/[code]', () => {
     const res = await get('dev-lz3k9a8b');
     expect(res.status).toBe(200);
     const body = await res.json();
-    expect(body.assignment).toMatchObject({ code: 'dev-lz3k9a8b', teacherName: 'M. Diop', questionCount: 5 });
+    expect(body.assignment).toMatchObject({
+      code: 'dev-lz3k9a8b',
+      teacherName: 'M. Diop',
+      questionCount: 5,
+    });
     expect(body.assignment.teacherUserId).toBeUndefined();
     const select = prismaMock.teacherAssignment.findUnique.mock.calls[0]![0].select!;
     expect(select).not.toHaveProperty('teacherUserId');

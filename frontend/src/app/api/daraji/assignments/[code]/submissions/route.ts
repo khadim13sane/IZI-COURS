@@ -44,7 +44,10 @@ export async function POST(
 
     const { code } = await ctx.params;
     if (!ASSIGNMENT_CODE_RE.test(code)) return NextResponse.json(NOT_FOUND, { status: 404 });
-    const assignment = await prisma.teacherAssignment.findUnique({ where: { code }, select: { id: true } });
+    const assignment = await prisma.teacherAssignment.findUnique({
+      where: { code },
+      select: { id: true },
+    });
     if (!assignment) return NextResponse.json(NOT_FOUND, { status: 404 });
 
     const auth = await optionalAuth(req.headers.get('authorization'));

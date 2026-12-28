@@ -247,7 +247,8 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const validated = nextCookie ? isAllowedNext(nextCookie, baseUrl, allowedOrigins()) : null;
     // Without a next cookie a sign-in lands on Daraji (CLIENT_APP_URL) when set:
     // students stay on Daraji, admins reach izikit from its own /login page.
-    const target = validated ?? clientAppHome(process.env.CLIENT_APP_URL) ?? new URL('/', baseUrl).toString();
+    const target =
+      validated ?? clientAppHome(process.env.CLIENT_APP_URL) ?? new URL('/', baseUrl).toString();
 
     await clearEphemeralCookies();
     store.set(OAUTH_DONE_COOKIE, target, {

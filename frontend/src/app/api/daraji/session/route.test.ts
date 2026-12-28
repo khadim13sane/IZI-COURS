@@ -92,7 +92,11 @@ describe('GET /api/daraji/session', () => {
     } as never);
 
     const body = await (await GET(req())).json();
-    expect(body.pass).toEqual({ plan: 'MONTHLY', status: 'ACTIVE', expiresAt: '2027-01-23T00:00:00.000Z' });
+    expect(body.pass).toEqual({
+      plan: 'MONTHLY',
+      status: 'ACTIVE',
+      expiresAt: '2027-01-23T00:00:00.000Z',
+    });
   });
 
   it('treats a deleted account as a guest', async () => {
@@ -105,11 +109,17 @@ describe('GET /api/daraji/session', () => {
 
   it('reports aiEnabled and paymentsEnabled from the server keys', async () => {
     mockAuth.mockResolvedValue(null);
-    expect((await (await GET(req())).json()).features).toEqual({ aiEnabled: false, paymentsEnabled: false });
+    expect((await (await GET(req())).json()).features).toEqual({
+      aiEnabled: false,
+      paymentsEnabled: false,
+    });
 
     process.env.GEMINI_API_KEY = 'k';
     process.env.MONEROO_SECRET_KEY = 'k';
-    expect((await (await GET(req())).json()).features).toEqual({ aiEnabled: true, paymentsEnabled: true });
+    expect((await (await GET(req())).json()).features).toEqual({
+      aiEnabled: true,
+      paymentsEnabled: true,
+    });
   });
 
   it('reports paymentsEnabled when only Moneriz is configured', async () => {
@@ -131,7 +141,11 @@ describe('GET /api/daraji/session', () => {
       checkoutMode: 'test',
       checkoutSessionId: 'cs_1',
     };
-    const ACTIVE = { plan: 'MONTHLY', status: 'ACTIVE', currentPeriodEnd: new Date('2027-01-27T00:00:00Z') };
+    const ACTIVE = {
+      plan: 'MONTHLY',
+      status: 'ACTIVE',
+      currentPeriodEnd: new Date('2027-01-27T00:00:00Z'),
+    };
 
     beforeEach(() => {
       vi.stubEnv('MONERIZ_SECRET_KEY', 'izp_test_sk_abc');
@@ -150,20 +164,34 @@ describe('GET /api/daraji/session', () => {
       vi.mocked(reconcileMonerizAttempt).mockResolvedValue('activated');
 
       const body = await (await GET(req())).json();
-      expect(reconcileMonerizAttempt).toHaveBeenCalledWith(PENDING, 'izp_test_sk_abc', 'test', { timeoutMs: 3000 });
+      expect(reconcileMonerizAttempt).toHaveBeenCalledWith(PENDING, 'izp_test_sk_abc', 'test', {
+        timeoutMs: 3000,
+      });
       const pendingQuery = prismaMock.subscription.findFirst.mock.calls[1]![0]!;
-      expect(pendingQuery.where).toMatchObject({ userId: 'u1', provider: 'moneriz', status: 'PENDING' });
-      expect(body.pass).toEqual({ plan: 'MONTHLY', status: 'ACTIVE', expiresAt: '2027-01-27T00:00:00.000Z' });
+      expect(pendingQuery.where).toMatchObject({
+        userId: 'u1',
+        provider: 'moneriz',
+        status: 'PENDING',
+      });
+      expect(body.pass).toEqual({
+        plan: 'MONTHLY',
+        status: 'ACTIVE',
+        expiresAt: '2027-01-27T00:00:00.000Z',
+      });
     });
 
     it('keeps pass null while the payment is still open', async () => {
-      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      prismaMock.subscription.findFirst
+        .mockResolvedValueOnce(null)
+        .mockResolvedValueOnce(PENDING as never);
       vi.mocked(reconcileMonerizAttempt).mockResolvedValue('open');
       expect((await (await GET(req())).json()).pass).toBeNull();
     });
 
     it('asks Moneriz at most once every 15 seconds for the same attempt', async () => {
-      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      prismaMock.subscription.findFirst
+        .mockResolvedValueOnce(null)
+        .mockResolvedValueOnce(PENDING as never);
       prismaMock.subscription.updateMany.mockResolvedValue({ count: 0 });
       const before = Date.now();
       expect((await (await GET(req())).json()).pass).toBeNull();
@@ -176,7 +204,9 @@ describe('GET /api/daraji/session', () => {
     });
 
     it('marks an expired Moneriz session FAILED so it is not asked about again', async () => {
-      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      prismaMock.subscription.findFirst
+        .mockResolvedValueOnce(null)
+        .mockResolvedValueOnce(PENDING as never);
       vi.mocked(reconcileMonerizAttempt).mockResolvedValue('closed');
       await GET(req());
       expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
@@ -186,7 +216,9 @@ describe('GET /api/daraji/session', () => {
     });
 
     it('still answers with the signed-in student when asking Moneriz fails', async () => {
-      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      prismaMock.subscription.findFirst
+        .mockResolvedValueOnce(null)
+        .mockResolvedValueOnce(PENDING as never);
       vi.mocked(reconcileMonerizAttempt).mockRejectedValue(new Error('db down'));
       const res = await GET(req());
       expect(res.status).toBe(200);

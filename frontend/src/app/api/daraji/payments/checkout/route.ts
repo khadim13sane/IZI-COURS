@@ -33,8 +33,10 @@ const Body = z.object({
  */
 function paymentBaseUrl(requested: string | undefined): URL {
   const appUrl = process.env.APP_URL ?? '';
-  const fallback = clientAppHome(process.env.CLIENT_APP_URL) ?? clientAppHome(appUrl) ?? 'http://localhost:3000/';
-  const chosen = (requested && isAllowedNext(requested, appUrl || fallback, allowedOrigins())) || fallback;
+  const fallback =
+    clientAppHome(process.env.CLIENT_APP_URL) ?? clientAppHome(appUrl) ?? 'http://localhost:3000/';
+  const chosen =
+    (requested && isAllowedNext(requested, appUrl || fallback, allowedOrigins())) || fallback;
   const url = new URL(chosen, fallback);
   url.hash = '';
   return url;
@@ -52,7 +54,12 @@ const PAYMENTS_DISABLED = () =>
     { status: 503 },
   );
 
-function splitName(user: { email: string; firstName: string | null; lastName: string | null; name: string | null }) {
+function splitName(user: {
+  email: string;
+  firstName: string | null;
+  lastName: string | null;
+  name: string | null;
+}) {
   const parts = (user.name ?? '').trim().split(/\s+/).filter(Boolean);
   return {
     firstName: user.firstName?.trim() || parts[0] || user.email.split('@')[0] || 'eleve',
@@ -89,7 +96,11 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     // (évite un second achat par erreur). Les jours restants ne sont pas perdus :
     // le nouveau Pass commence à la fin de l'actuel (passPeriod).
     const active = await prisma.subscription.findFirst({
-      where: { userId, status: 'ACTIVE', currentPeriodEnd: { gt: new Date(Date.now() + RENEW_WINDOW_MS) } },
+      where: {
+        userId,
+        status: 'ACTIVE',
+        currentPeriodEnd: { gt: new Date(Date.now() + RENEW_WINDOW_MS) },
+      },
       orderBy: { currentPeriodEnd: 'desc' },
       select: { id: true, currentPeriodEnd: true },
     });
@@ -98,7 +109,9 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         {
           error: 'SUBSCRIPTION_EXISTS',
           message: 'Tu as déjà un Pass Daraji actif.',
-          renewableFrom: new Date(active.currentPeriodEnd.getTime() - RENEW_WINDOW_MS).toISOString(),
+          renewableFrom: new Date(
+            active.currentPeriodEnd.getTime() - RENEW_WINDOW_MS,
+          ).toISOString(),
         },
         { status: 409 },
       );
@@ -122,7 +135,10 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         returnUrl: paymentBaseUrl(parsed.data.returnUrl),
       });
       if (result.ok) return NextResponse.json({ checkoutUrl: result.checkoutUrl });
-      return NextResponse.json({ error: result.error, message: result.message }, { status: result.status });
+      return NextResponse.json(
+        { error: result.error, message: result.message },
+        { status: result.status },
+      );
     }
 
     const now = new Date();
@@ -154,10 +170,19 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       });
       return NextResponse.json({ checkoutUrl });
     } catch (err) {
-      log.warn('moneroo checkout failed', { err: (err as Error).message, subscriptionId: subscription.id });
-      await prisma.subscription.update({ where: { id: subscription.id }, data: { status: 'FAILED' } });
+      log.warn('moneroo checkout failed', {
+        err: (err as Error).message,
+        subscriptionId: subscription.id,
+      });
+      await prisma.subscription.update({
+        where: { id: subscription.id },
+        data: { status: 'FAILED' },
+      });
       return NextResponse.json(
-        { error: 'PAYMENT_INIT_FAILED', message: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.' },
+        {
+          error: 'PAYMENT_INIT_FAILED',
+          message: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.',
+        },
         { status: 502 },
       );
     }

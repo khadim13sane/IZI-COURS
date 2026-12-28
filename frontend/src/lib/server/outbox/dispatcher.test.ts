@@ -150,13 +150,18 @@ describe('drainOutbox (TEST-02)', () => {
     prismaMock.outboxEvent.findUnique.mockResolvedValue(row as never);
     prismaMock.outboxEvent.update.mockResolvedValue({} as never);
     const enqueued: Array<{ to: string; subject: string }> = [];
-    const emailQueue = { enqueue: async (job: { to: string; subject: string }) => void enqueued.push(job) };
+    const emailQueue = {
+      enqueue: async (job: { to: string; subject: string }) => void enqueued.push(job),
+    };
 
     const stats = await drainOutbox({ prisma: prismaMock, emailQueue: emailQueue as never });
 
     expect(stats.succeeded).toBe(1);
     expect(enqueued).toEqual([
-      expect.objectContaining({ to: 'eleve@example.com', subject: 'Tu as déjà un compte DaradjiSN' }),
+      expect.objectContaining({
+        to: 'eleve@example.com',
+        subject: 'Tu as déjà un compte DaradjiSN',
+      }),
     ]);
   });
 
@@ -164,20 +169,31 @@ describe('drainOutbox (TEST-02)', () => {
     vi.stubEnv('CLIENT_APP_URL', 'https://daradjisn.com');
     const row = makeRow({
       kind: 'email.pass_expiring',
-      payload: { to: 'eleve@example.com', firstName: 'Awa', expiresAt: '2027-01-27T10:00:00.000Z', stage: '7d' },
+      payload: {
+        to: 'eleve@example.com',
+        firstName: 'Awa',
+        expiresAt: '2027-01-27T10:00:00.000Z',
+        stage: '7d',
+      },
     });
     prismaMock.outboxEvent.findMany.mockResolvedValue([{ id: 'oe_1' }] as never);
     prismaMock.outboxEvent.updateMany.mockResolvedValue({ count: 1 } as never);
     prismaMock.outboxEvent.findUnique.mockResolvedValue(row as never);
     prismaMock.outboxEvent.update.mockResolvedValue({} as never);
     const enqueued: Array<{ to: string; subject: string; html: string }> = [];
-    const emailQueue = { enqueue: async (job: { to: string; subject: string; html: string }) => void enqueued.push(job) };
+    const emailQueue = {
+      enqueue: async (job: { to: string; subject: string; html: string }) =>
+        void enqueued.push(job),
+    };
 
     const stats = await drainOutbox({ prisma: prismaMock, emailQueue: emailQueue as never });
     vi.unstubAllEnvs();
 
     expect(stats.succeeded).toBe(1);
-    expect(enqueued[0]).toMatchObject({ to: 'eleve@example.com', subject: 'Ton Pass Daradji se termine le 27 janvier' });
+    expect(enqueued[0]).toMatchObject({
+      to: 'eleve@example.com',
+      subject: 'Ton Pass Daradji se termine le 27 janvier',
+    });
     expect(enqueued[0]!.html).toContain('https://daradjisn.com/#/tarifs');
   });
 });

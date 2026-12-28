@@ -38,7 +38,8 @@ const PAID = {
 beforeEach(() => {
   mockFetch.mockReset();
   mockNotify.mockClear();
-  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) => cb(prismaMock)) as never);
+  prismaMock.$transaction.mockImplementation(((cb: (tx: unknown) => unknown) =>
+    cb(prismaMock)) as never);
   prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
 });
 
@@ -49,7 +50,11 @@ describe('reconcileMonerizAttempt', () => {
     expect(mockFetch).toHaveBeenCalledWith('cs_1', 'izp_test_sk_abc', 8000);
     const update = prismaMock.subscription.updateMany.mock.calls[0]![0];
     expect(update.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
-    expect(update.data).toMatchObject({ status: 'ACTIVE', externalRef: 'pay_1', checkoutSessionId: 'cs_1' });
+    expect(update.data).toMatchObject({
+      status: 'ACTIVE',
+      externalRef: 'pay_1',
+      checkoutSessionId: 'cs_1',
+    });
     const end = (update.data as { currentPeriodEnd: Date }).currentPeriodEnd.getTime();
     expect(end - Date.now()).toBeGreaterThan(29 * 24 * 3600 * 1000);
     expect(mockNotify).toHaveBeenCalledTimes(1);
@@ -75,7 +80,12 @@ describe('reconcileMonerizAttempt', () => {
   });
 
   it('answers closed for an expired session', async () => {
-    mockFetch.mockResolvedValue({ ...PAID, status: 'expired', paymentId: null, paymentStatus: null });
+    mockFetch.mockResolvedValue({
+      ...PAID,
+      status: 'expired',
+      paymentId: null,
+      paymentStatus: null,
+    });
     expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('closed');
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
   });
@@ -96,12 +106,23 @@ describe('reconcileMonerizAttempt', () => {
   });
 
   it('answers processing for a session status it does not know (never abandons it)', async () => {
-    mockFetch.mockResolvedValue({ ...PAID, status: 'requires_action', paymentId: null, paymentStatus: null });
+    mockFetch.mockResolvedValue({
+      ...PAID,
+      status: 'requires_action',
+      paymentId: null,
+      paymentStatus: null,
+    });
     expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('processing');
   });
 
   it('never activates a session that does not match the attempt (amount, mode, reference)', async () => {
-    for (const wrong of [{ amount: 100 }, { mode: 'live' }, { reference: 'sub_2' }, { orderId: 'sub_2' }, { currency: 'EUR' }]) {
+    for (const wrong of [
+      { amount: 100 },
+      { mode: 'live' },
+      { reference: 'sub_2' },
+      { orderId: 'sub_2' },
+      { currency: 'EUR' },
+    ]) {
       mockFetch.mockResolvedValue({ ...PAID, ...wrong });
       expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('invalid');
     }
@@ -111,7 +132,9 @@ describe('reconcileMonerizAttempt', () => {
   it('answers unknown when Moneriz cannot be read or the attempt has no session', async () => {
     mockFetch.mockResolvedValue(null);
     expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('unknown');
-    expect(await reconcileMonerizAttempt({ ...ATTEMPT, checkoutSessionId: null }, 'k', 'test')).toBe('unknown');
+    expect(
+      await reconcileMonerizAttempt({ ...ATTEMPT, checkoutSessionId: null }, 'k', 'test'),
+    ).toBe('unknown');
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
   });
 });

@@ -29,15 +29,29 @@ function payment(over: Record<string, unknown> = {}) {
 }
 
 function event(type = 'payment.succeeded', pay: Record<string, unknown> = payment(), id = 'evt_1') {
-  return JSON.stringify({ id, type, createdAt: '2026-12-24T10:00:00.000Z', data: { payment: pay } });
+  return JSON.stringify({
+    id,
+    type,
+    createdAt: '2026-12-24T10:00:00.000Z',
+    data: { payment: pay },
+  });
 }
 
 function call(body: string, header?: string | null) {
   const t = Date.now();
-  const sig = header === undefined ? `t=${t},v1=${createHmac('sha256', SECRET).update(`${t}.${body}`).digest('hex')}` : header;
+  const sig =
+    header === undefined
+      ? `t=${t},v1=${createHmac('sha256', SECRET).update(`${t}.${body}`).digest('hex')}`
+      : header;
   const headers: Record<string, string> = { 'content-type': 'application/json' };
   if (sig !== null) headers['x-moneriz-signature'] = sig;
-  return POST(new NextRequest('http://localhost:3000/api/webhooks/moneriz', { method: 'POST', headers, body }));
+  return POST(
+    new NextRequest('http://localhost:3000/api/webhooks/moneriz', {
+      method: 'POST',
+      headers,
+      body,
+    }),
+  );
 }
 
 const PENDING = {
@@ -56,7 +70,9 @@ beforeEach(() => {
   vi.stubEnv('MONERIZ_WEBHOOK_SECRET', SECRET);
   vi.stubEnv('MONERIZ_SECRET_KEY', 'izp_test_sk_abc');
   mockNotify.mockClear();
-  prismaMock.$transaction.mockImplementation(async (fn: unknown) => (fn as (tx: unknown) => unknown)(prismaMock));
+  prismaMock.$transaction.mockImplementation(async (fn: unknown) =>
+    (fn as (tx: unknown) => unknown)(prismaMock),
+  );
   prismaMock.webhookLog.findUnique.mockResolvedValue(null);
   prismaMock.webhookLog.create.mockResolvedValue({} as never);
   prismaMock.webhookLog.update.mockResolvedValue({} as never);
@@ -95,7 +111,11 @@ describe('POST /api/webhooks/moneriz', () => {
     expect(res.status).toBe(204);
     const args = activation()![0]!;
     expect(args.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
-    const data = args.data as { currentPeriodStart: Date; currentPeriodEnd: Date; externalRef: string };
+    const data = args.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+      externalRef: string;
+    };
     expect(data.externalRef).toBe('pay_1');
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
     expect((data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()) / DAY).toBe(30);
@@ -109,7 +129,10 @@ describe('POST /api/webhooks/moneriz', () => {
       data: { processedAt: expect.any(Date) },
     });
     expect(mockNotify).toHaveBeenCalledTimes(1);
-    expect(mockNotify.mock.calls[0]![1]).toMatchObject({ userId: 'u1', dedupeKey: 'pass-activated:sub_1' });
+    expect(mockNotify.mock.calls[0]![1]).toMatchObject({
+      userId: 'u1',
+      dedupeKey: 'pass-activated:sub_1',
+    });
   });
 
   it('does not store the payer phone or name in the webhook log', async () => {
@@ -120,7 +143,10 @@ describe('POST /api/webhooks/moneriz', () => {
   });
 
   it('skips an event already processed (redelivery) without touching the Pass', async () => {
-    prismaMock.webhookLog.findUnique.mockResolvedValue({ id: 'w1', processedAt: new Date() } as never);
+    prismaMock.webhookLog.findUnique.mockResolvedValue({
+      id: 'w1',
+      processedAt: new Date(),
+    } as never);
     const res = await call(event());
     expect(res.status).toBe(204);
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
@@ -148,13 +174,20 @@ describe('POST /api/webhooks/moneriz', () => {
   });
 
   it('ignores a payment whose reference matches no Moneriz subscription', async () => {
-    prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, provider: 'moneroo' } as never);
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      ...PENDING,
+      provider: 'moneroo',
+    } as never);
     expect((await call(event())).status).toBe(204);
     expect(activation()).toBeUndefined();
   });
 
   it('activates a late success on an abandoned (FAILED) attempt and links the session', async () => {
-    prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status: 'FAILED', checkoutSessionId: null } as never);
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      ...PENDING,
+      status: 'FAILED',
+      checkoutSessionId: null,
+    } as never);
     await call(event());
     const data = activation()![0]!.data as { checkoutSessionId: string };
     expect(data.checkoutSessionId).toBe('cs_1');
@@ -167,7 +200,11 @@ describe('POST /api/webhooks/moneriz', () => {
   });
 
   it('cancels the Pass bought with a reversed payment', async () => {
-    prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status: 'ACTIVE', externalRef: 'pay_1' } as never);
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      ...PENDING,
+      status: 'ACTIVE',
+      externalRef: 'pay_1',
+    } as never);
     await call(event('payment.reversed', payment({ status: 'reversed' }), 'evt_4'));
     expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
       where: { id: 'sub_1', status: 'ACTIVE', externalRef: 'pay_1' },
@@ -176,7 +213,11 @@ describe('POST /api/webhooks/moneriz', () => {
   });
 
   it('never re-activates a Pass cancelled after a reversal when a success is redelivered late', async () => {
-    prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status: 'CANCELED', externalRef: 'pay_1' } as never);
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      ...PENDING,
+      status: 'CANCELED',
+      externalRef: 'pay_1',
+    } as never);
     prismaMock.subscription.updateMany.mockResolvedValue({ count: 0 });
     await call(event('payment.succeeded', payment(), 'evt_late'));
     for (const [args] of prismaMock.subscription.updateMany.mock.calls) {
@@ -194,7 +235,12 @@ describe('POST /api/webhooks/moneriz', () => {
   });
 
   it('ignores withdrawal events', async () => {
-    const body = JSON.stringify({ id: 'evt_5', type: 'withdrawal.completed', createdAt: 'x', data: { withdrawal: { id: 'wd_1' } } });
+    const body = JSON.stringify({
+      id: 'evt_5',
+      type: 'withdrawal.completed',
+      createdAt: 'x',
+      data: { withdrawal: { id: 'wd_1' } },
+    });
     expect((await call(body)).status).toBe(204);
     expect(prismaMock.subscription.findUnique).not.toHaveBeenCalled();
   });

@@ -435,7 +435,9 @@ describe('GET /api/auth/oauth/google/callback', () => {
       try {
         await seedCookie('app-oauth-next', 'https://daradjisn.com/#/td');
         const res = await GET(makeReq({ code: 'c', state: STATE }));
-        expect(res.headers.get('location')).toBe('https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH');
+        expect(res.headers.get('location')).toBe(
+          'https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH',
+        );
       } finally {
         delete process.env.CLIENT_APP_URL;
       }
@@ -446,7 +448,9 @@ describe('GET /api/auth/oauth/google/callback', () => {
       process.env.CLIENT_APP_URL = 'https://daradjisn.com';
       try {
         const res = await GET(makeReq({ code: 'c', state: STATE }));
-        expect(res.headers.get('location')).toBe('https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH');
+        expect(res.headers.get('location')).toBe(
+          'https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH',
+        );
       } finally {
         delete process.env.CLIENT_APP_URL;
       }

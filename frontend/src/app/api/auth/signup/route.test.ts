@@ -110,7 +110,9 @@ describe('POST /api/auth/signup', () => {
     } as never);
     prismaMock.verificationCode.create.mockResolvedValue({} as never);
 
-    const res = await POST(makeReq({ email: 'pending@example.com', password: 'a-strong-passphrase' }));
+    const res = await POST(
+      makeReq({ email: 'pending@example.com', password: 'a-strong-passphrase' }),
+    );
     expect(res.status).toBe(201);
     expect(await res.json()).toEqual({ ok: true });
 

@@ -12,7 +12,10 @@ import { POST } from './route';
 const mockOptional = vi.mocked(optionalAuth);
 
 function post(code: string, body: unknown, ip: string, csrf = true) {
-  const headers: Record<string, string> = { 'content-type': 'application/json', 'x-forwarded-for': ip };
+  const headers: Record<string, string> = {
+    'content-type': 'application/json',
+    'x-forwarded-for': ip,
+  };
   if (csrf) headers['x-csrf-token'] = 'daraji';
   return POST(
     new NextRequest(`http://localhost:3000/api/daraji/assignments/${code}/submissions`, {
@@ -24,7 +27,12 @@ function post(code: string, body: unknown, ip: string, csrf = true) {
   );
 }
 
-const COPY = { studentName: 'Awa Ndiaye', score: 3, total: 5, missedQuestions: ['Énoncer Thalès', 'Réciproque'] };
+const COPY = {
+  studentName: 'Awa Ndiaye',
+  score: 3,
+  total: 5,
+  missedQuestions: ['Énoncer Thalès', 'Réciproque'],
+};
 
 beforeEach(() => {
   mockOptional.mockReset();
@@ -55,7 +63,9 @@ describe('POST /api/daraji/assignments/[code]/submissions', () => {
   });
 
   it('rejects a one-letter student name with 400', async () => {
-    expect((await post('dev-lz3k9a8b', { ...COPY, studentName: 'A' }, '10.1.0.4')).status).toBe(400);
+    expect((await post('dev-lz3k9a8b', { ...COPY, studentName: 'A' }, '10.1.0.4')).status).toBe(
+      400,
+    );
   });
 
   it('returns 404 for an unknown assignment code', async () => {

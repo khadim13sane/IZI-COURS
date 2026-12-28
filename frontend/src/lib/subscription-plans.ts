@@ -13,8 +13,20 @@ export interface Plan {
 }
 
 export const PLANS: Record<PlanId, Plan> = {
-  MONTHLY: { id: 'MONTHLY', label: 'Pass mensuel', amountFcfa: 2000, days: 30, periodLabel: '/mois' },
-  QUARTERLY: { id: 'QUARTERLY', label: 'Pass trimestriel', amountFcfa: 5000, days: 90, periodLabel: '/3 mois' },
+  MONTHLY: {
+    id: 'MONTHLY',
+    label: 'Pass mensuel',
+    amountFcfa: 2000,
+    days: 30,
+    periodLabel: '/mois',
+  },
+  QUARTERLY: {
+    id: 'QUARTERLY',
+    label: 'Pass trimestriel',
+    amountFcfa: 5000,
+    days: 90,
+    periodLabel: '/3 mois',
+  },
   ANNUAL: { id: 'ANNUAL', label: 'Pass annuel', amountFcfa: 15000, days: 365, periodLabel: '/an' },
 };
 

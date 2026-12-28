@@ -75,7 +75,12 @@ describe('POST /api/daraji/ai-chat', () => {
   });
 
   it('rejects a conversation that does not end with the student with 400', async () => {
-    const body = { messages: [{ role: 'user', content: 'Bonjour' }, { role: 'assistant', content: 'Salut' }] };
+    const body = {
+      messages: [
+        { role: 'user', content: 'Bonjour' },
+        { role: 'assistant', content: 'Salut' },
+      ],
+    };
     expect((await POST(postReq(body))).status).toBe(400);
   });
 
@@ -102,7 +107,8 @@ describe('POST /api/daraji/ai-chat', () => {
     for (let i = 0; i < 50; i++) {
       const res = await POST(postReq(ONE));
       expect(res.status).toBe(200);
-      if (i === 49) expect(await res.json()).toEqual({ reply: 'Réponse du tuteur', remaining: null });
+      if (i === 49)
+        expect(await res.json()).toEqual({ reply: 'Réponse du tuteur', remaining: null });
     }
     expect(mockAsk).toHaveBeenCalledTimes(50);
   });

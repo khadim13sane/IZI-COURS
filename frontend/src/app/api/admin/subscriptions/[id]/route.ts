@@ -49,7 +49,9 @@ export async function PATCH(
           ...(status === 'ACTIVE' && target.status !== 'ACTIVE'
             ? {
                 currentPeriodStart: now,
-                currentPeriodEnd: new Date(now.getTime() + planDays(target.plan) * 24 * 60 * 60 * 1000),
+                currentPeriodEnd: new Date(
+                  now.getTime() + planDays(target.plan) * 24 * 60 * 60 * 1000,
+                ),
               }
             : {}),
           ...(status === 'CANCELED' ? { canceledAt: now } : {}),

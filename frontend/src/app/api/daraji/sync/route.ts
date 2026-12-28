@@ -50,7 +50,10 @@ function trimTdDrafts(drafts: Record<string, unknown>): Record<string, DraftValu
     let value = v;
     let size = Buffer.byteLength(JSON.stringify({ [k]: value })) - 1;
     if (bytes + size > TD_DRAFTS_MAX_BYTES) {
-      value = typeof value === 'string' ? '' : { ...value, ...(typeof value.text === 'string' ? { text: '' } : {}) };
+      value =
+        typeof value === 'string'
+          ? ''
+          : { ...value, ...(typeof value.text === 'string' ? { text: '' } : {}) };
       size = Buffer.byteLength(JSON.stringify({ [k]: value })) - 1;
       if (bytes + size > TD_DRAFTS_MAX_BYTES) break;
     }
@@ -85,10 +88,7 @@ const Lesson = z.object({
 const Td = z.object({
   tdId: id,
   completedExercises: z.array(z.number().int()).max(500).default([]),
-  drafts: z
-    .record(z.string(), z.unknown())
-    .default({})
-    .transform(trimTdDrafts),
+  drafts: z.record(z.string(), z.unknown()).default({}).transform(trimTdDrafts),
 });
 
 const Dissertation = z.object({
@@ -116,7 +116,10 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const userId = auth.user.sub;
 
     const [user, profile, lessons, td, dissertations] = await Promise.all([
-      prisma.user.findUnique({ where: { id: userId }, select: { firstName: true, lastName: true } }),
+      prisma.user.findUnique({
+        where: { id: userId },
+        select: { firstName: true, lastName: true },
+      }),
       prisma.studentProfile.findUnique({ where: { userId } }),
       prisma.lessonProgress.findMany({ where: { userId } }),
       prisma.tdProgress.findMany({ where: { userId } }),
@@ -146,7 +149,11 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
           bestQuizScore: l.bestQuizScore,
           bestQuizTotal: l.bestQuizTotal,
         })),
-        td: td.map((t) => ({ tdId: t.tdId, completedExercises: t.completedExercises, drafts: t.drafts })),
+        td: td.map((t) => ({
+          tdId: t.tdId,
+          completedExercises: t.completedExercises,
+          drafts: t.drafts,
+        })),
         dissertations: dissertations.map((d) => ({
           annaleId: d.annaleId,
           unlocked: d.unlocked,
@@ -188,7 +195,10 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
         ops.push(prisma.user.update({ where: { id: userId }, data: names }));
       }
 
-      const stored = await prisma.studentProfile.findUnique({ where: { userId }, select: { xp: true } });
+      const stored = await prisma.studentProfile.findUnique({
+        where: { userId },
+        select: { xp: true },
+      });
       const fields = {
         school: profile.school || null,
         classId: profile.classId || '3eme',

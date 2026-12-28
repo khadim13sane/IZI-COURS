@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { verificationEmail, resetPasswordEmail, accountExistsEmail, passExpiringEmail } from './email-templates';
+import {
+  verificationEmail,
+  resetPasswordEmail,
+  accountExistsEmail,
+  passExpiringEmail,
+} from './email-templates';
 
 describe('verificationEmail', () => {
   it('returns { subject, html, text } all non-empty', () => {

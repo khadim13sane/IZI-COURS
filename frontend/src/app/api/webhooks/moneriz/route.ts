@@ -17,7 +17,11 @@ import {
   type MonerizEvent,
   type MonerizMode,
 } from '@/lib/server/payments/moneriz';
-import { ACTIVATABLE_STATUSES, activateMonerizPass, notifyPassActivated } from '@/lib/server/daraji/pass-activation';
+import {
+  ACTIVATABLE_STATUSES,
+  activateMonerizPass,
+  notifyPassActivated,
+} from '@/lib/server/daraji/pass-activation';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
@@ -25,11 +29,19 @@ const MAX_BODY = 1024 * 1024;
 
 type Tx = Prisma.TransactionClient;
 type Outcome =
-  | { kind: 'activated'; subscriptionId: string; userId: string; plan: string; amountFcfa: number; end: Date }
+  | {
+      kind: 'activated';
+      subscriptionId: string;
+      userId: string;
+      plan: string;
+      amountFcfa: number;
+      end: Date;
+    }
   | { kind: 'done' }
   | { kind: 'ignored'; reason: string };
 
-const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+const isObject = (v: unknown): v is Record<string, unknown> =>
+  typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** Copie de l'événement pour le journal, sans les coordonnées du payeur. */
 function redact(event: MonerizEvent): Prisma.InputJsonValue {
@@ -50,7 +62,11 @@ async function applyEvent(tx: Tx, event: MonerizEvent, mode: MonerizMode): Promi
     return { kind: 'ignored', reason: event.type };
   }
   const payment = event.data.payment;
-  if (!isObject(payment) || typeof payment.id !== 'string' || typeof payment.reference !== 'string') {
+  if (
+    !isObject(payment) ||
+    typeof payment.id !== 'string' ||
+    typeof payment.reference !== 'string'
+  ) {
     return { kind: 'ignored', reason: 'no_payment' };
   }
   const meta = isObject(payment.metadata) ? payment.metadata : {};
@@ -90,11 +106,19 @@ async function applyEvent(tx: Tx, event: MonerizEvent, mode: MonerizMode): Promi
     return { kind: 'done' };
   }
 
-  if (payment.status !== 'paid') return { kind: 'ignored', reason: `status_${String(payment.status)}` };
+  if (payment.status !== 'paid')
+    return { kind: 'ignored', reason: `status_${String(payment.status)}` };
 
   const end = await activateMonerizPass(tx, sub, payment.id, sessionId);
   if (!end) return { kind: 'ignored', reason: 'already_active' };
-  return { kind: 'activated', subscriptionId: sub.id, userId: sub.userId, plan: sub.plan, amountFcfa: sub.amountFcfa, end };
+  return {
+    kind: 'activated',
+    subscriptionId: sub.id,
+    userId: sub.userId,
+    plan: sub.plan,
+    amountFcfa: sub.amountFcfa,
+    end,
+  };
 }
 
 export async function POST(req: NextRequest): Promise<Response> {
@@ -130,10 +154,15 @@ export async function POST(req: NextRequest): Promise<Response> {
         });
         if (existing?.processedAt) return { kind: 'ignored', reason: 'duplicate' } as Outcome;
         if (!existing) {
-          await tx.webhookLog.create({ data: { provider: 'moneriz', ...key, payload: redact(ev) } });
+          await tx.webhookLog.create({
+            data: { provider: 'moneriz', ...key, payload: redact(ev) },
+          });
         }
         const result = await applyEvent(tx, ev, mode);
-        await tx.webhookLog.update({ where: { externalId_eventType: key }, data: { processedAt: new Date() } });
+        await tx.webhookLog.update({
+          where: { externalId_eventType: key },
+          data: { processedAt: new Date() },
+        });
         return result;
       });
     } catch (err) {
@@ -144,7 +173,12 @@ export async function POST(req: NextRequest): Promise<Response> {
     if (outcome.kind === 'activated') {
       await notifyPassActivated(
         prisma,
-        { id: outcome.subscriptionId, userId: outcome.userId, plan: outcome.plan, amountFcfa: outcome.amountFcfa },
+        {
+          id: outcome.subscriptionId,
+          userId: outcome.userId,
+          plan: outcome.plan,
+          amountFcfa: outcome.amountFcfa,
+        },
         outcome.end,
       );
     }
