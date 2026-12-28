@@ -18,6 +18,47 @@ const DRAFT_MAX_CHARS = 4000;
 const TD_DRAFTS_MAX_BYTES = 64 * 1024;
 
 const id = z.string().min(1).max(200);
+
+type DraftValue = string | Record<string, string | number | boolean>;
+
+/** Un brouillon d'exercice : texte (chaîne seule, ancien format) ou objet { text, onPaper, photoName }. */
+function trimDraft(value: unknown, maxChars: number): DraftValue | null {
+  if (typeof value === 'string') return value.slice(0, maxChars);
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const out: Record<string, string | number | boolean> = {};
+  for (const [k, v] of Object.entries(value as Record<string, unknown>)) {
+    if (typeof v === 'string') out[k] = v.slice(0, k === 'text' ? maxChars : 200);
+    else if (typeof v === 'boolean' || (typeof v === 'number' && Number.isFinite(v))) out[k] = v;
+  }
+  return out;
+}
+
+/**
+ * Brouillons d'un TD ramenés à une taille raisonnable au lieu de refuser toute la
+ * synchronisation (un seul brouillon trop long bloquait tous les progrès de l'élève).
+ * Chaque texte est coupé à DRAFT_MAX_CHARS ; si le TD dépasse encore la limite, les
+ * textes des derniers exercices sont vidés, mais « rédigé sur papier » et la photo restent.
+ */
+function trimTdDrafts(drafts: Record<string, unknown>): Record<string, DraftValue> {
+  const entries = Object.entries(drafts)
+    .slice(0, 500)
+    .map(([k, v]) => [k.slice(0, 50), trimDraft(v, DRAFT_MAX_CHARS)] as const)
+    .filter((e): e is readonly [string, DraftValue] => e[1] !== null);
+  const out: Record<string, DraftValue> = {};
+  let bytes = 2;
+  for (const [k, v] of entries) {
+    let value = v;
+    let size = Buffer.byteLength(JSON.stringify({ [k]: value })) - 1;
+    if (bytes + size > TD_DRAFTS_MAX_BYTES) {
+      value = typeof value === 'string' ? '' : { ...value, ...(typeof value.text === 'string' ? { text: '' } : {}) };
+      size = Buffer.byteLength(JSON.stringify({ [k]: value })) - 1;
+      if (bytes + size > TD_DRAFTS_MAX_BYTES) break;
+    }
+    out[k] = value;
+    bytes += size;
+  }
+  return out;
+}
 const text = z.string().max(200).optional().default('');
 
 const Profile = z.object({
@@ -47,7 +88,7 @@ const Td = z.object({
   drafts: z
     .record(z.string(), z.unknown())
     .default({})
-    .refine((d) => Buffer.byteLength(JSON.stringify(d)) <= TD_DRAFTS_MAX_BYTES, 'drafts too large'),
+    .transform(trimTdDrafts),
 });
 
 const Dissertation = z.object({

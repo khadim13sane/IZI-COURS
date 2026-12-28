@@ -170,6 +170,7 @@ function renderExerciseCard(ex, progress) {
                     class="input"
                     rows="2"
                     data-td-effort-text="${ex.num}"
+                    maxlength="4000"
                     placeholder="Note ton résultat ou ta méthode avant de voir le corrigé..."
                   >${escapeHtml(draft.text || '')}</textarea>
                   <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;">

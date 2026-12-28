@@ -125,11 +125,31 @@ describe('PUT /api/daraji/sync', () => {
     expect((await res.json()).error).toBe('VALIDATION_FAILED');
   });
 
-  it('rejects TD drafts larger than 64 KB with 400', async () => {
+  it('keeps syncing and trims an over-long TD draft to 4000 characters', async () => {
     signedIn();
-    const td = [{ ...TD, drafts: { '1': 'x'.repeat(70_000) } }];
-    const res = await PUT(putReq({ profile: PROFILE, lessons: [], td, dissertations: [] }));
-    expect(res.status).toBe(400);
+    prismaMock.studentProfile.findUnique.mockResolvedValue(null);
+    const td = [
+      { ...TD, drafts: { '1': 'x'.repeat(70_000), '2': { text: 'y'.repeat(70_000), onPaper: true, photoName: 'p.jpg' } } },
+    ];
+    const res = await PUT(putReq({ profile: PROFILE, lessons: [LESSON], td, dissertations: [] }));
+    expect(res.status).toBe(200);
+    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.update.drafts as Record<string, unknown>;
+    expect(drafts['1']).toHaveLength(4000);
+    expect(drafts['2']).toEqual({ text: 'y'.repeat(4000), onPaper: true, photoName: 'p.jpg' });
+    expect(prismaMock.lessonProgress.upsert).toHaveBeenCalled();
+  });
+
+  it('keeps every exercise of a TD with many long drafts, within 64 KB', async () => {
+    signedIn();
+    prismaMock.studentProfile.findUnique.mockResolvedValue(null);
+    const many: Record<string, unknown> = {};
+    for (let i = 1; i <= 30; i += 1) many[String(i)] = { text: 'é'.repeat(4000), onPaper: true };
+    const res = await PUT(putReq({ profile: PROFILE, lessons: [], td: [{ ...TD, drafts: many }], dissertations: [] }));
+    expect(res.status).toBe(200);
+    const drafts = prismaMock.tdProgress.upsert.mock.calls[0]?.[0]?.create.drafts as Record<string, { onPaper: boolean }>;
+    expect(Object.keys(drafts)).toHaveLength(30);
+    expect(Object.values(drafts).every((d) => d.onPaper === true)).toBe(true);
+    expect(Buffer.byteLength(JSON.stringify(drafts))).toBeLessThanOrEqual(64 * 1024);
   });
 
   it('truncates a dissertation draft to 4000 characters', async () => {

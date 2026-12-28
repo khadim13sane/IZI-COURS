@@ -328,6 +328,21 @@ function mergeCloudDissertations(rows) {
   writeJsonLocal(DISS_PROGRESS_KEY, localDiss);
 }
 
+const DRAFT_MAX_CHARS = 4000;
+
+/** Brouillons d'un TD coupés à 4000 caractères, comme sur le serveur (qui refuserait sinon de les garder entiers). */
+function trimTdDrafts(drafts) {
+  if (!drafts || typeof drafts !== 'object') return {};
+  const out = {};
+  Object.entries(drafts).forEach(([num, draft]) => {
+    if (typeof draft === 'string') out[num] = draft.slice(0, DRAFT_MAX_CHARS);
+    else if (draft && typeof draft === 'object') {
+      out[num] = typeof draft.text === 'string' ? { ...draft, text: draft.text.slice(0, DRAFT_MAX_CHARS) } : { ...draft };
+    }
+  });
+  return out;
+}
+
 function buildSyncPayload(state) {
   const profile = state.profile || {};
   const completed = state.completedLessons || [];
@@ -352,13 +367,13 @@ function buildSyncPayload(state) {
     completedExercises: Array.isArray(data?.completed)
       ? data.completed.map(Number).filter(Number.isInteger)
       : [],
-    drafts: data?.drafts && typeof data.drafts === 'object' ? data.drafts : {}
+    drafts: trimTdDrafts(data?.drafts)
   }));
 
   const dissertations = Object.entries(readJsonLocal(DISS_PROGRESS_KEY, {})).map(([annaleId, data]) => ({
     annaleId,
     unlocked: Boolean(data?.unlocked),
-    draft: String(data?.draft || '').slice(0, 4000),
+    draft: String(data?.draft || '').slice(0, DRAFT_MAX_CHARS),
     onPaper: Boolean(data?.onPaper)
   }));
 
