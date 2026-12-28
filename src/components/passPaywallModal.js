@@ -7,37 +7,48 @@ let paywallFeature = 'l’Assistant IA et tous les corrigés de TD';
 function renderPaywallInner() {
   if (!paywallOpen) return '';
   return `
-    <div class="auth-modal-backdrop" id="pass-paywall-backdrop" role="dialog" aria-modal="true" aria-labelledby="pass-paywall-title">
-      <div class="auth-modal-card stack-md">
-        <div class="cluster" style="justify-content:space-between;align-items:flex-start;">
-          <span class="badge badge-coral">${renderIcon('lock', { size: 13 })} Réservé au Pass Daradji</span>
-          <button type="button" id="pass-paywall-close" class="btn btn-outline btn-sm" aria-label="Fermer">
-            ${renderIcon('close', { size: 15 })}
-          </button>
-        </div>
-
-        <div class="stack-sm">
-          <h2 id="pass-paywall-title" style="margin:0;font-size:1.28rem;">
-            Débloque ${escapeHtml(paywallFeature)}
-          </h2>
-          <p class="muted" style="margin:0;font-size:0.94rem;line-height:1.55;">
-            Active ton <strong>Pass Daradji</strong> (dès <strong>2 000 FCFA / mois</strong> via Moneroo (Wave, Orange Money ou carte), sans renouvellement automatique) pour débloquer l’Assistant IA et tous les corrigés de TD.
+    <div class="auth-modal-backdrop paywall-backdrop" id="pass-paywall-backdrop" role="dialog" aria-modal="true" aria-labelledby="pass-paywall-title">
+      <div class="paywall-card">
+        <div class="paywall-hero">
+          <div class="paywall-hero-top">
+            <span class="paywall-badge">${renderIcon('lock', { size: 13 })} Réservé au Pass Daradji</span>
+            <button type="button" id="pass-paywall-close" class="paywall-close" aria-label="Fermer">
+              ${renderIcon('close', { size: 16 })}
+            </button>
+          </div>
+          <h2 id="pass-paywall-title" class="paywall-title">Débloque ${escapeHtml(paywallFeature)}</h2>
+          <p class="paywall-price">
+            <span class="paywall-price-from">dès</span>
+            <span class="paywall-price-amount">2 000</span>
+            <span class="paywall-price-unit">FCFA / mois</span>
           </p>
+          <p class="paywall-price-note">Sans renouvellement automatique. Wave, Orange Money ou carte.</p>
         </div>
 
-        <ul class="pricing-features" style="margin:0;">
-          <li>Assistant Daradji IA (explications étape par étape en français et wolof)</li>
-          <li>Tous les corrigés détaillés de TD (6ème → Terminale)</li>
-          <li>Toutes les annales BFEM &amp; BAC 2020–2026 + zéro publicité</li>
-        </ul>
+        <div class="paywall-body">
+          <ul class="paywall-features">
+            <li>
+              <span class="paywall-check">${renderIcon('check', { size: 14 })}</span>
+              <span><strong>Assistant Daradji IA</strong> : explications étape par étape, en français et en wolof</span>
+            </li>
+            <li>
+              <span class="paywall-check">${renderIcon('check', { size: 14 })}</span>
+              <span><strong>Tous les corrigés détaillés</strong> de TD, de la 6ème à la Terminale</span>
+            </li>
+            <li>
+              <span class="paywall-check">${renderIcon('check', { size: 14 })}</span>
+              <span><strong>Annales BFEM &amp; BAC</strong> 2020–2026 corrigées, sans publicité</span>
+            </li>
+          </ul>
 
-        <div class="stack-sm">
-          <a href="#/tarifs" id="pass-paywall-cta" class="btn btn-primary" style="justify-content:center;">
-            Activer mon Pass Daradji avec Moneroo →
-          </a>
-          <button type="button" id="pass-paywall-later" class="btn btn-outline btn-sm" style="justify-content:center;">
-            Continuer en accès gratuit (cours &amp; fiches mémo)
-          </button>
+          <div class="paywall-actions">
+            <a href="#/tarifs" id="pass-paywall-cta" class="btn btn-primary paywall-cta">
+              Activer mon Pass →
+            </a>
+            <button type="button" id="pass-paywall-later" class="paywall-later">
+              Continuer en accès gratuit (cours &amp; fiches mémo)
+            </button>
+          </div>
         </div>
       </div>
     </div>

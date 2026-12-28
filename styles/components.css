@@ -3968,6 +3968,245 @@ body.has-admin-bar .ld-header {
   border-color: rgba(167, 139, 250, 0.35);
 }
 
+/* =========================================================
+   Fenêtre « Réservé au Pass Daradji » (passPaywallModal.js)
+   Carte centrée sur grand écran, feuille du bas sur téléphone.
+   ========================================================= */
+.paywall-card {
+  width: 100%;
+  max-width: 420px;
+  max-height: 92vh;
+  max-height: 92dvh;
+  overflow-y: auto;
+  background: var(--bg-surface, #ffffff);
+  color: var(--indigo-900, #1e1b4b);
+  border-radius: var(--radius-xl, 20px);
+  box-shadow: 0 28px 70px rgba(10, 8, 26, 0.38);
+  animation: paywall-in 0.22s ease-out;
+}
+
+@keyframes paywall-in {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.paywall-hero {
+  position: relative;
+  padding: 1.25rem 1.4rem 1.35rem;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(233, 153, 79, 0.35) 0%, transparent 55%),
+    linear-gradient(150deg, #1e1b4b 0%, #4c3db5 100%);
+  color: #ffffff;
+}
+
+.paywall-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.paywall-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-full, 999px);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.paywall-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full, 999px);
+  border: 0;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.paywall-close:hover,
+.paywall-close:focus-visible {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.paywall-title {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.25rem, 4.6vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.paywall-price {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.paywall-price-from,
+.paywall-price-unit {
+  font-size: 0.92rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.paywall-price-amount {
+  font-size: clamp(1.9rem, 8vw, 2.3rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.paywall-price-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  opacity: 0.8;
+}
+
+.paywall-body {
+  padding: 1.25rem 1.4rem 1.4rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.paywall-features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.paywall-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.93rem;
+  line-height: 1.45;
+  color: var(--indigo-700, #332e6e);
+}
+
+.paywall-features strong {
+  color: var(--indigo-900, #1e1b4b);
+}
+
+.paywall-check {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 0.05rem;
+  border-radius: var(--radius-full, 999px);
+  background: var(--success-100, #dcfce7);
+  color: var(--success-700, #166534);
+}
+
+.paywall-actions {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.paywall-cta {
+  width: 100%;
+  justify-content: center;
+  padding: 0.9rem 1rem;
+  font-size: 1.02rem;
+  border-radius: var(--radius-md, 12px);
+}
+
+.paywall-later {
+  width: 100%;
+  padding: 0.7rem 0.5rem;
+  border: 0;
+  background: transparent;
+  color: var(--indigo-500, #5b5591);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: var(--radius-md, 12px);
+}
+
+.paywall-later:hover,
+.paywall-later:focus-visible {
+  background: var(--bg-lavender, #f7f5fc);
+  color: var(--indigo-900, #1e1b4b);
+}
+
+/* Téléphone : la fenêtre monte du bas de l'écran, pleine largeur. */
+@media (max-width: 560px) {
+  .paywall-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .paywall-card {
+    max-width: none;
+    border-radius: var(--radius-xl, 20px) var(--radius-xl, 20px) 0 0;
+    animation-name: paywall-sheet-in;
+  }
+
+  .paywall-body {
+    padding-bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@keyframes paywall-sheet-in {
+  from { transform: translateY(100%); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paywall-card {
+    animation: none;
+  }
+}
+
+:root[data-theme="dark"] .paywall-card {
+  background: #141229;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .paywall-features li {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .paywall-features strong {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .paywall-check {
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+}
+
+:root[data-theme="dark"] .paywall-later {
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .paywall-later:hover,
+:root[data-theme="dark"] .paywall-later:focus-visible {
+  background: rgba(139, 92, 246, 0.14);
+  color: #ffffff;
+}
+
 [hidden] {
   display: none !important;
 }
