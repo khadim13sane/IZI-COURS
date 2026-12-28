@@ -5,7 +5,7 @@ import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
 import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
 import { renderDiagram } from '../components/diagrams.js';
 import { isSvtManualLesson, renderSvtManualBody } from '../components/svtLessonTemplate.js';
-import { bindSvtDiagrams } from '../components/svtDiagram.js';
+import { bindSvtDiagrams, renderSvtDiagram } from '../components/svtDiagram.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
@@ -749,9 +749,39 @@ export function renderLessonView(store, lessonId) {
 
             ${renderDiagnosticQuizBlock(lesson)}
 
-            ${(lesson.sections || [])
-              .map(
-                (sec, secIdx) => `
+            ${(() => {
+              const schemaMap = new Map();
+              (Array.isArray(lesson.schemas) ? lesson.schemas : []).forEach((s) => {
+                if (s && s.id) schemaMap.set(s.id, s);
+              });
+              const usedSchemaIds = new Set();
+              let diagramCounter = 0;
+              const resolveSectionSchemas = (sec) => {
+                const out = [];
+                if (Array.isArray(sec.schemas)) {
+                  sec.schemas.forEach((s) => {
+                    if (s && typeof s === 'object') {
+                      if (s.id) usedSchemaIds.add(s.id);
+                      out.push(s);
+                    }
+                  });
+                }
+                if (Array.isArray(sec.schemaIds)) {
+                  sec.schemaIds.forEach((sid) => {
+                    const found = schemaMap.get(sid);
+                    if (found && !usedSchemaIds.has(sid)) {
+                      usedSchemaIds.add(sid);
+                      out.push(found);
+                    }
+                  });
+                }
+                return out;
+              };
+              const sectionsHtml = (lesson.sections || [])
+                .map((sec, secIdx) => {
+                  const secSchemas = resolveSectionSchemas(sec);
+                  const secSchemasHtml = secSchemas.map((s) => renderSvtDiagram(s, diagramCounter++)).join('');
+                  return `
               <section class="lesson-section" id="${escapeHtml(sec.id || `sec-${secIdx + 1}`)}">
                 <h2 class="lesson-section-title">${renderSectionTitle(sec.title)}</h2>
                 ${
@@ -782,6 +812,7 @@ export function renderLessonView(store, lessonId) {
                 </div>
                 ${sec.formula ? `<div class="formula-box" role="region" aria-label="Formules clés">${formatFormulaBox(sec.formula)}</div>` : ''}
                 ${sec.diagram ? renderDiagram(sec.diagram) : ''}
+                ${secSchemasHtml}
                 ${
                   sec.table
                     ? `<div class="table-wrap">
@@ -804,9 +835,17 @@ export function renderLessonView(store, lessonId) {
                 ${renderComprendreBox(sec.aBienComprendre)}
                 ${(sec.callouts || (sec.callout ? [sec.callout] : [])).map((c) => renderCalloutBox(c)).join('')}
               </section>
-            `
-              )
-              .join('')}
+            `;
+                })
+                .join('');
+              const remainingSchemas = (Array.isArray(lesson.schemas) ? lesson.schemas : []).filter(
+                (s) => s && (!s.id || !usedSchemaIds.has(s.id))
+              );
+              const remainingHtml = remainingSchemas.length
+                ? `<section class="lesson-section" id="bloc-schemas">${remainingSchemas.map((s) => renderSvtDiagram(s, diagramCounter++)).join('')}</section>`
+                : '';
+              return sectionsHtml + remainingHtml;
+            })()}
 
             ${renderConclusionBlock(lesson)}
 

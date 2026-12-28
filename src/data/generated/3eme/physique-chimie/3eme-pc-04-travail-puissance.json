@@ -81,6 +81,9 @@
         "W(\\vec{F}) = F \\cdot L \\quad (\\text{moteur})",
         "W(\\vec{F}) = -F \\cdot L \\quad (\\text{résistant})",
         "W(\\vec{F}) = 0 \\quad (\\vec{F} \\perp \\text{déplacement})"
+      ],
+      "schema_ids": [
+        "3e-pc-04-travail-forces"
       ]
     },
     {
@@ -461,5 +464,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-04-travail-forces",
+      "titre": "Travail moteur, travail résistant, travail nul et travail du poids",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Travail mécanique d'une force constante et travail du poids\">\n  <defs>\n    <marker id=\"pc04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc04Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc04Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"pc04Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Travail d’une force en translation (W = F · L) et travail du poids (W = ± m·g·h)</text>\n\n  <!-- Gauche : Translation horizontale -->\n  <rect x=\"24\" y=\"42\" width=\"368\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"208\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Translation horizontale de A vers B</text>\n\n  <line x1=\"48\" y1=\"190\" x2=\"368\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <rect x=\"148\" y=\"138\" width=\"90\" height=\"52\" rx=\"6\" fill=\"#E2E8F0\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"193\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Solide</text>\n\n  <!-- F moteur -->\n  <line x1=\"238\" y1=\"164\" x2=\"340\" y2=\"164\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#pc04Teal)\"/>\n  <text x=\"292\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">F (moteur &gt; 0)</text>\n\n  <!-- f résistant -->\n  <line x1=\"148\" y1=\"182\" x2=\"66\" y2=\"182\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#pc04Red)\"/>\n  <text x=\"104\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">f (résistant &lt; 0)</text>\n\n  <!-- R et P perpendiculaires -->\n  <line x1=\"193\" y1=\"138\" x2=\"193\" y2=\"86\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#pc04Blue)\"/>\n  <text x=\"204\" y=\"96\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">R (W = 0)</text>\n\n  <!-- Déplacement L -->\n  <line x1=\"100\" y1=\"224\" x2=\"316\" y2=\"224\" stroke=\"#0F172A\" stroke-width=\"1.6\" marker-end=\"url(#pc04Dark)\"/>\n  <text x=\"208\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Déplacement L = AB · W(F) = F × L (en Joules)</text>\n  <text x=\"208\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Puissance : P = W / t = F × v (en Watts)</text>\n\n  <!-- Droite : Travail du poids -->\n  <rect x=\"412\" y=\"42\" width=\"284\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"554\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Travail du poids (dénivelé h)</text>\n\n  <!-- Plan incliné -->\n  <polygon points=\"444,218 656,218 656,112\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <circle cx=\"628\" cy=\"118\" r=\"11\" fill=\"#E85D3F\"/>\n  <text x=\"628\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">A</text>\n  <circle cx=\"468\" cy=\"198\" r=\"11\" fill=\"#0F766E\"/>\n  <text x=\"468\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">B</text>\n\n  <!-- Hauteur h -->\n  <line x1=\"670\" y1=\"112\" x2=\"670\" y2=\"218\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"682\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">h</text>\n\n  <text x=\"554\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Descente (A → B) : W(P) = + m·g·h</text>\n  <text x=\"554\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Montée (B → A) : W(P) = − m·g·h</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Une force perpendiculaire au déplacement (comme R sur un plan horizontal) a un travail nul (W = 0)."
+        },
+        {
+          "num": 2,
+          "label": "Le travail du poids ne dépend pas du chemin suivi, mais uniquement de la hauteur h."
+        }
+      ]
+    }
+  ]
 }

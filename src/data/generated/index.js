@@ -32768,6 +32768,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "formules": [
           "\\gamma = \\frac{A'B'}{AB} = \\frac{OA'}{OA}",
           "OF = OF' = f"
+        ],
+        "schema_ids": [
+          "3e-pc-01-lentille-convergente"
         ]
       },
       {
@@ -33124,7 +33127,29 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-01-lentille-convergente",
+        "titre": "Construction géométrique de l’image A’B’ par une lentille mince convergente",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Construction géométrique de l'image par une lentille mince convergente\">\n  <defs>\n    <marker id=\"pc01ArrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc01ArrBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc01ArrTeal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"pc01ArrDark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 rayons particuliers d’une lentille mince convergente (OA &gt; 2f)</text>\n\n  <!-- Axe optique -->\n  <line x1=\"34\" y1=\"165\" x2=\"686\" y2=\"165\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n  <polygon points=\"686,165 676,160 676,170\" fill=\"#64748B\"/>\n  <text x=\"678\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">Axe optique</text>\n\n  <!-- Lentille mince convergente en x=360 -->\n  <line x1=\"360\" y1=\"54\" x2=\"360\" y2=\"276\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n  <path d=\"M351 64 L360 50 L369 64\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n  <path d=\"M351 266 L360 280 L369 266\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n  <text x=\"360\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">(L)</text>\n\n  <!-- Centre optique O et foyers F (250) et F' (470) -->\n  <circle cx=\"360\" cy=\"165\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"369\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <line x1=\"250\" y1=\"159\" x2=\"250\" y2=\"171\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"250\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">F</text>\n  <line x1=\"470\" y1=\"159\" x2=\"470\" y2=\"171\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"470\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">F'</text>\n\n  <!-- Cote distance focale f -->\n  <line x1=\"360\" y1=\"274\" x2=\"470\" y2=\"274\" stroke=\"#3B82F6\" stroke-width=\"1.3\"/>\n  <line x1=\"360\" y1=\"269\" x2=\"360\" y2=\"279\" stroke=\"#3B82F6\" stroke-width=\"1.3\"/>\n  <line x1=\"470\" y1=\"269\" x2=\"470\" y2=\"279\" stroke=\"#3B82F6\" stroke-width=\"1.3\"/>\n  <text x=\"415\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">f = OF'</text>\n\n  <!-- Objet AB en x=120, y=165 -> 95 (h=70) -->\n  <line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"2.8\" marker-end=\"url(#pc01ArrDark)\"/>\n  <text x=\"120\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"110\" y=\"92\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n\n  <!-- Image A'B' : OA = -240, f = 110 => OA' = 203.08 => x = 563, h' = -59.2 => y = 224 -->\n  <!-- Rayon 1 (corail) : parallèle -> passe par F' -->\n  <line x1=\"120\" y1=\"95\" x2=\"360\" y2=\"95\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#pc01ArrRed)\"/>\n  <line x1=\"360\" y1=\"95\" x2=\"610\" y2=\"254\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"235\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">1. Parallèle à l’axe → F'</text>\n\n  <!-- Rayon 2 (bleu) : passe par O non dévié -->\n  <line x1=\"120\" y1=\"95\" x2=\"610\" y2=\"238\" stroke=\"#3B82F6\" stroke-width=\"2\" marker-end=\"url(#pc01ArrBlue)\"/>\n  <text x=\"295\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3B82F6\">2. Passe par O</text>\n\n  <!-- Rayon 3 (vert sarcelle) : passe par F -> ressort parallèle -->\n  <line x1=\"120\" y1=\"95\" x2=\"360\" y2=\"224\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"224\" x2=\"610\" y2=\"224\" stroke=\"#0F766E\" stroke-width=\"2\" marker-end=\"url(#pc01ArrTeal)\"/>\n  <text x=\"465\" y=\"241\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">3. Passe par F → parallèle</text>\n\n  <!-- Image A'B' en x=563, y=165 -> 224 -->\n  <line x1=\"563\" y1=\"165\" x2=\"563\" y2=\"224\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#pc01ArrRed)\"/>\n  <text x=\"563\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">A'</text>\n  <text x=\"574\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">B'</text>\n  <text x=\"645\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Image réelle</text>\n  <text x=\"645\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">et renversée</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Rayon incident parallèle à l’axe optique : il émerge en passant par le foyer image F’."
+          },
+          {
+            "num": 2,
+            "label": "Rayon passant par le centre optique O : il traverse la lentille sans être dévié."
+          },
+          {
+            "num": 3,
+            "label": "Rayon passant par le foyer objet F : il émerge parallèlement à l’axe optique."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-02-dispersion-lumiere",
@@ -33207,6 +33232,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "formules": [
           "400\\text{ nm (violet)} \\le \\lambda_{\\text{visible}} \\le 700\\text{ nm (rouge)}",
           "D_{\\text{rouge}} < D_{\\text{jaune}} < D_{\\text{vert}} < D_{\\text{bleu}} < D_{\\text{violet}}"
+        ],
+        "schema_ids": [
+          "3e-pc-02-prisme-dispersion"
         ]
       },
       {
@@ -33586,7 +33614,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-02-prisme-dispersion",
+        "titre": "Dispersion de la lumière blanche par un prisme en verre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Dispersion de la lumière blanche par un prisme\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dispersion de la lumière blanche par un prisme et spectre continu</text>\n\n  <!-- Source de lumière blanche -->\n  <rect x=\"28\" y=\"154\" width=\"84\" height=\"38\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"70\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">Source</text>\n  <text x=\"70\" y=\"183\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#CBD5E1\">blanche</text>\n\n  <!-- Faisceau incident blanc -->\n  <polygon points=\"112,167 278,136 282,146 112,179\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"1.2\"/>\n  <text x=\"190\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Lumière blanche</text>\n  <text x=\"190\" y=\"151\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(polychromatique)</text>\n\n  <!-- Prisme triangulaire -->\n  <polygon points=\"335,62 232,238 438,238\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <text x=\"335\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Prisme en verre</text>\n\n  <!-- Rayons réfractés dans le prisme et émergents vers l'écran (x=590) -->\n  <line x1=\"279\" y1=\"141\" x2=\"386\" y2=\"132\" stroke=\"#DC2626\" stroke-width=\"2.4\"/>\n  <line x1=\"386\" y1=\"132\" x2=\"586\" y2=\"88\" stroke=\"#DC2626\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"391\" y2=\"141\" stroke=\"#F97316\" stroke-width=\"2.2\"/>\n  <line x1=\"391\" y1=\"141\" x2=\"586\" y2=\"112\" stroke=\"#F97316\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"395\" y2=\"149\" stroke=\"#EAB308\" stroke-width=\"2.2\"/>\n  <line x1=\"395\" y1=\"149\" x2=\"586\" y2=\"136\" stroke=\"#EAB308\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"399\" y2=\"157\" stroke=\"#16A34A\" stroke-width=\"2.2\"/>\n  <line x1=\"399\" y1=\"157\" x2=\"586\" y2=\"160\" stroke=\"#16A34A\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"404\" y2=\"166\" stroke=\"#2563EB\" stroke-width=\"2.2\"/>\n  <line x1=\"404\" y1=\"166\" x2=\"586\" y2=\"184\" stroke=\"#2563EB\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"409\" y2=\"175\" stroke=\"#4F46E5\" stroke-width=\"2.2\"/>\n  <line x1=\"409\" y1=\"175\" x2=\"586\" y2=\"208\" stroke=\"#4F46E5\" stroke-width=\"3\"/>\n\n  <line x1=\"279\" y1=\"141\" x2=\"414\" y2=\"184\" stroke=\"#7C3AED\" stroke-width=\"2.4\"/>\n  <line x1=\"414\" y1=\"184\" x2=\"586\" y2=\"232\" stroke=\"#7C3AED\" stroke-width=\"3\"/>\n\n  <!-- Écran blanc -->\n  <rect x=\"586\" y=\"70\" width=\"14\" height=\"184\" rx=\"3\" fill=\"#0F172A\"/>\n  <text x=\"593\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Écran</text>\n\n  <!-- Étiquettes du spectre -->\n  <text x=\"610\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#DC2626\">Rouge (moins dévié)</text>\n  <text x=\"610\" y=\"116\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#EA580C\">Orange</text>\n  <text x=\"610\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#CA8A04\">Jaune</text>\n  <text x=\"610\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#16A34A\">Vert</text>\n  <text x=\"610\" y=\"188\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#2563EB\">Bleu</text>\n  <text x=\"610\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#4F46E5\">Indigo</text>\n  <text x=\"610\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7C3AED\">Violet (plus dévié)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La lumière blanche est polychromatique : elle résulte de la superposition de radiations colorées."
+          },
+          {
+            "num": 2,
+            "label": "En traversant le prisme, le rouge est le moins dévié et le violet est le plus dévié."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-03-forces",
@@ -33695,6 +33741,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "formules": [
           "P = m \\cdot g",
           "T = k \\cdot \\Delta l = k \\cdot (l - l_0)"
+        ],
+        "schema_ids": [
+          "3e-pc-03-forces-equilibre"
         ]
       },
       {
@@ -34047,7 +34096,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-03-forces-equilibre",
+        "titre": "Représentation vectorielle des forces : équilibre sur un support et poussée d’Archimède",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Représentation vectorielle du poids, de la réaction et de la poussée d'Archimède\">\n  <defs>\n    <marker id=\"pc03Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc03Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc03Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Modélisation vectorielle des forces usuelles (Poids, Réaction, Poussée d’Archimède)</text>\n\n  <!-- Panneau gauche : Solide sur support -->\n  <rect x=\"24\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"184\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Solide en équilibre sur un support</text>\n\n  <!-- Support horizontal -->\n  <line x1=\"64\" y1=\"184\" x2=\"304\" y2=\"184\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n  <line x1=\"80\" y1=\"184\" x2=\"68\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n  <line x1=\"120\" y1=\"184\" x2=\"108\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n  <line x1=\"160\" y1=\"184\" x2=\"148\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n  <line x1=\"200\" y1=\"184\" x2=\"188\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n  <line x1=\"240\" y1=\"184\" x2=\"228\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n  <line x1=\"280\" y1=\"184\" x2=\"268\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"1.3\"/>\n\n  <!-- Bloc solide -->\n  <rect x=\"134\" y=\"128\" width=\"100\" height=\"56\" rx=\"6\" fill=\"#E2E8F0\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"184\" cy=\"156\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"195\" y=\"154\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">G</text>\n\n  <!-- Vecteur Poids P vers le bas -->\n  <line x1=\"184\" y1=\"156\" x2=\"184\" y2=\"236\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#pc03Red)\"/>\n  <text x=\"198\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">P = m·g</text>\n\n  <!-- Vecteur Réaction R vers le haut -->\n  <line x1=\"184\" y1=\"184\" x2=\"184\" y2=\"96\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#pc03Blue)\"/>\n  <text x=\"198\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">R (Réaction)</text>\n\n  <text x=\"184\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">À l’équilibre : P + R = 0  (P = R)</text>\n\n  <!-- Panneau droit : Poussée d'Archimède -->\n  <rect x=\"376\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Solide immergé : Poussée d’Archimède</text>\n\n  <!-- Bécher et eau -->\n  <rect x=\"446\" y=\"112\" width=\"180\" height=\"128\" fill=\"#DBEAFE\"/>\n  <path d=\"M446 92 L446 240 L626 240 L626 92\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n  <line x1=\"446\" y1=\"112\" x2=\"626\" y2=\"112\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n\n  <!-- Solide immergé -->\n  <rect x=\"498\" y=\"146\" width=\"76\" height=\"52\" rx=\"6\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <circle cx=\"536\" cy=\"172\" r=\"3.5\" fill=\"#0F172A\"/>\n\n  <!-- Vecteur P vers le bas -->\n  <line x1=\"530\" y1=\"172\" x2=\"530\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#pc03Red)\"/>\n  <text x=\"518\" y=\"226\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">P</text>\n\n  <!-- Vecteur Pa vers le haut -->\n  <line x1=\"542\" y1=\"172\" x2=\"542\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#pc03Teal)\"/>\n  <text x=\"554\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Pa (Archimède)</text>\n\n  <text x=\"536\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Pa = ρ(liquide) · V(immergé) · g</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un solide en équilibre sous 2 forces subit deux forces de même droite d’action, de sens opposés et de même intensité."
+          },
+          {
+            "num": 2,
+            "label": "La poussée d’Archimède Pa est verticale, dirigée vers le haut, égale au poids du volume de fluide déplacé."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-04-travail-puissance",
@@ -34132,6 +34199,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "W(\\vec{F}) = F \\cdot L \\quad (\\text{moteur})",
           "W(\\vec{F}) = -F \\cdot L \\quad (\\text{résistant})",
           "W(\\vec{F}) = 0 \\quad (\\vec{F} \\perp \\text{déplacement})"
+        ],
+        "schema_ids": [
+          "3e-pc-04-travail-forces"
         ]
       },
       {
@@ -34512,7 +34582,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-04-travail-forces",
+        "titre": "Travail moteur, travail résistant, travail nul et travail du poids",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Travail mécanique d'une force constante et travail du poids\">\n  <defs>\n    <marker id=\"pc04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc04Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc04Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"pc04Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Travail d’une force en translation (W = F · L) et travail du poids (W = ± m·g·h)</text>\n\n  <!-- Gauche : Translation horizontale -->\n  <rect x=\"24\" y=\"42\" width=\"368\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"208\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Translation horizontale de A vers B</text>\n\n  <line x1=\"48\" y1=\"190\" x2=\"368\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <rect x=\"148\" y=\"138\" width=\"90\" height=\"52\" rx=\"6\" fill=\"#E2E8F0\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"193\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Solide</text>\n\n  <!-- F moteur -->\n  <line x1=\"238\" y1=\"164\" x2=\"340\" y2=\"164\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#pc04Teal)\"/>\n  <text x=\"292\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">F (moteur &gt; 0)</text>\n\n  <!-- f résistant -->\n  <line x1=\"148\" y1=\"182\" x2=\"66\" y2=\"182\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#pc04Red)\"/>\n  <text x=\"104\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">f (résistant &lt; 0)</text>\n\n  <!-- R et P perpendiculaires -->\n  <line x1=\"193\" y1=\"138\" x2=\"193\" y2=\"86\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#pc04Blue)\"/>\n  <text x=\"204\" y=\"96\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">R (W = 0)</text>\n\n  <!-- Déplacement L -->\n  <line x1=\"100\" y1=\"224\" x2=\"316\" y2=\"224\" stroke=\"#0F172A\" stroke-width=\"1.6\" marker-end=\"url(#pc04Dark)\"/>\n  <text x=\"208\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Déplacement L = AB · W(F) = F × L (en Joules)</text>\n  <text x=\"208\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Puissance : P = W / t = F × v (en Watts)</text>\n\n  <!-- Droite : Travail du poids -->\n  <rect x=\"412\" y=\"42\" width=\"284\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"554\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Travail du poids (dénivelé h)</text>\n\n  <!-- Plan incliné -->\n  <polygon points=\"444,218 656,218 656,112\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <circle cx=\"628\" cy=\"118\" r=\"11\" fill=\"#E85D3F\"/>\n  <text x=\"628\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">A</text>\n  <circle cx=\"468\" cy=\"198\" r=\"11\" fill=\"#0F766E\"/>\n  <text x=\"468\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">B</text>\n\n  <!-- Hauteur h -->\n  <line x1=\"670\" y1=\"112\" x2=\"670\" y2=\"218\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"682\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">h</text>\n\n  <text x=\"554\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Descente (A → B) : W(P) = + m·g·h</text>\n  <text x=\"554\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Montée (B → A) : W(P) = − m·g·h</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une force perpendiculaire au déplacement (comme R sur un plan horizontal) a un travail nul (W = 0)."
+          },
+          {
+            "num": 2,
+            "label": "Le travail du poids ne dépend pas du chemin suivi, mais uniquement de la hauteur h."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-05-electrisation-courant",
@@ -34647,6 +34735,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "formules": [
           "\\text{Sens conventionnel : } (+) \\longrightarrow (-)",
           "\\text{Sens des électrons : } (-) \\longrightarrow (+)"
+        ],
+        "schema_ids": [
+          "3e-pc-05-courant-electrons"
         ]
       },
       {
@@ -34975,7 +35066,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-05-courant-electrons",
+        "titre": "Sens conventionnel du courant électrique (I) et sens réel des électrons (e−)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sens conventionnel du courant et sens de déplacement des électrons\">\n  <defs>\n    <marker id=\"pc05Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc05Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Sens conventionnel du courant (I) vs sens réel des électrons libres (e−)</text>\n\n  <!-- Circuit rectangulaire -->\n  <rect x=\"130\" y=\"74\" width=\"460\" height=\"162\" rx=\"4\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n\n  <!-- Générateur (haut centre x=360) -->\n  <rect x=\"330\" y=\"54\" width=\"60\" height=\"40\" fill=\"#FFFFFF\"/>\n  <line x1=\"348\" y1=\"54\" x2=\"348\" y2=\"94\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <line x1=\"372\" y1=\"64\" x2=\"372\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"4.5\"/>\n  <text x=\"332\" y=\"64\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"384\" y=\"64\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">−</text>\n  <text x=\"360\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Générateur</text>\n\n  <!-- Ampèremètre (gauche) -->\n  <circle cx=\"130\" cy=\"155\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <text x=\"130\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"92\" y=\"159\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">en série</text>\n\n  <!-- Lampe (bas centre) -->\n  <circle cx=\"360\" cy=\"236\" r=\"22\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <line x1=\"345\" y1=\"221\" x2=\"375\" y2=\"251\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <line x1=\"375\" y1=\"221\" x2=\"345\" y2=\"251\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Lampe (récepteur)</text>\n\n  <!-- Interrupteur fermé (droite) -->\n  <rect x=\"576\" y=\"130\" width=\"28\" height=\"50\" fill=\"#FFFFFF\"/>\n  <circle cx=\"590\" cy=\"136\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"590\" cy=\"174\" r=\"4\" fill=\"#0F172A\"/>\n  <line x1=\"590\" y1=\"136\" x2=\"590\" y2=\"174\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"612\" y=\"159\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">K fermé</text>\n\n  <!-- Flèche sens conventionnel I (+ vers -) en rouge -->\n  <line x1=\"286\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#pc05Red)\"/>\n  <text x=\"243\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Sens du courant I (+ → −)</text>\n\n  <!-- Flèche sens réel des électrons (- vers +) en bleu -->\n  <line x1=\"434\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"#3B82F6\" stroke-width=\"2.6\" marker-end=\"url(#pc05Blue)\"/>\n  <text x=\"477\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Électrons libres e− (− → +)</text>\n\n  <!-- Formule en centre -->\n  <rect x=\"245\" y=\"136\" width=\"230\" height=\"44\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I = Q / t  et  Q = n · e</text>\n  <text x=\"360\" y=\"171\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(e = 1,6 × 10⁻¹⁹ C · I en Ampères)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’extérieur du générateur, le courant conventionnel I circule de la borne (+) vers la borne (−)."
+          },
+          {
+            "num": 2,
+            "label": "Dans les métaux, les électrons libres (chargés négativement) se déplacent en sens inverse : de (−) vers (+)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-06-resistance-electrique",
@@ -35060,6 +35169,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "U = R \\cdot I",
           "R = \\frac{U}{I}",
           "I = \\frac{U}{R}"
+        ],
+        "schema_ids": [
+          "3e-pc-06-loi-ohm"
         ]
       },
       {
@@ -35438,7 +35550,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-06-loi-ohm",
+        "titre": "Montage d’étude de la loi d’Ohm et caractéristique U = R · I d’un conducteur ohmique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Montage de la loi d'Ohm et caractéristique tension-intensité\">\n  <defs>\n    <marker id=\"pc06Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Loi d’Ohm : montage expérimental et caractéristique U = f(I)</text>\n\n  <!-- Gauche : Circuit normalisé -->\n  <rect x=\"24\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"184\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Montage ampèremètre / voltmètre</text>\n\n  <rect x=\"74\" y=\"96\" width=\"220\" height=\"122\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Générateur réglable -->\n  <circle cx=\"184\" cy=\"96\" r=\"18\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"184\" y=\"101\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">G</text>\n  <!-- Ampèremètre en série -->\n  <circle cx=\"74\" cy=\"157\" r=\"17\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2.2\"/>\n  <text x=\"74\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">A</text>\n  <!-- Conducteur ohmique R -->\n  <rect x=\"148\" y=\"206\" width=\"72\" height=\"24\" rx=\"3\" fill=\"#FEF3C7\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <text x=\"184\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <!-- Voltmètre en dérivation -->\n  <polyline points=\"132,218 132,262 236,262 236,218\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <circle cx=\"184\" cy=\"262\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <text x=\"184\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">V</text>\n\n  <!-- Droite : Graphe caractéristique U = f(I) -->\n  <rect x=\"376\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Caractéristique linéaire U = R · I</text>\n\n  <!-- Axes -->\n  <line x1=\"430\" y1=\"242\" x2=\"660\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc06Dark)\"/>\n  <line x1=\"430\" y1=\"242\" x2=\"430\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc06Dark)\"/>\n  <text x=\"664\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I (A)</text>\n  <text x=\"424\" y=\"82\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">U (V)</text>\n  <text x=\"420\" y=\"255\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">0</text>\n\n  <!-- Droite passant par l'origine -->\n  <line x1=\"430\" y1=\"242\" x2=\"635\" y2=\"104\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <!-- Triangle pente -->\n  <line x1=\"510\" y1=\"188\" x2=\"590\" y2=\"188\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"590\" y1=\"188\" x2=\"590\" y2=\"134\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"550\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">ΔI</text>\n  <text x=\"602\" y=\"165\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">ΔU</text>\n\n  <rect x=\"446\" y=\"96\" width=\"136\" height=\"36\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"514\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">U = R × I</text>\n  <text x=\"514\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Pente = R (en Ω)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’ampèremètre (A) se branche toujours en série ; le voltmètre (V) se branche en dérivation aux bornes de R."
+          },
+          {
+            "num": 2,
+            "label": "La caractéristique d’un conducteur ohmique est une droite passant par l’origine : son coefficient directeur vaut R = U / I."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-07-energie-rendement",
@@ -35601,6 +35731,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "E_a = E_u + E_{\\text{perdue}}",
           "\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}",
           "\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2"
+        ],
+        "schema_ids": [
+          "3e-pc-07-chaine-rendement"
         ]
       }
     ],
@@ -35898,7 +36031,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-07-chaine-rendement",
+        "titre": "Chaîne énergétique d’un convertisseur et bilan de rendement",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chaîne énergétique d'un convertisseur et rendement\">\n  <defs>\n    <marker id=\"pc07Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc07Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"pc07Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Chaîne énergétique, conservation de l’énergie et rendement (η)</text>\n\n  <!-- Énergie absorbée -->\n  <rect x=\"26\" y=\"96\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"106\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">Énergie absorbée</text>\n  <text x=\"106\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Ea = U · I · t</text>\n  <text x=\"106\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(100 % — électrique)</text>\n\n  <!-- Flèche entrée -->\n  <line x1=\"186\" y1=\"130\" x2=\"256\" y2=\"130\" stroke=\"#3B82F6\" stroke-width=\"3.2\" marker-end=\"url(#pc07Blue)\"/>\n\n  <!-- Convertisseur -->\n  <rect x=\"266\" y=\"84\" width=\"188\" height=\"92\" rx=\"14\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#FFFFFF\">CONVERTISSEUR</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#F2AE35\">Moteur / Pompe / Lampe</text>\n  <text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#CBD5E1\">Ea = Eu + Ep</text>\n\n  <!-- Flèche utile -->\n  <line x1=\"454\" y1=\"112\" x2=\"524\" y2=\"112\" stroke=\"#0F766E\" stroke-width=\"3.2\" marker-end=\"url(#pc07Teal)\"/>\n  <rect x=\"534\" y=\"76\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <text x=\"614\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">Énergie utile (Eu)</text>\n  <text x=\"614\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Mécanique / Lumineuse</text>\n  <text x=\"614\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. 80 %)</text>\n\n  <!-- Flèche pertes -->\n  <path d=\"M405 176 L405 218 L524 218\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#pc07Red)\"/>\n  <rect x=\"534\" y=\"184\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"614\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">Pertes thermiques (Ep)</text>\n  <text x=\"614\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Effet Joule (R · I² · t)</text>\n  <text x=\"614\" y=\"243\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. 20 % — chaleur)</text>\n\n  <!-- Encadré rendement -->\n  <rect x=\"44\" y=\"206\" width=\"310\" height=\"58\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <text x=\"199\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Rendement : η = Eu / Ea = Pu / Pa</text>\n  <text x=\"199\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#92400E\">Sans unité (ou en %), toujours strictement &lt; 1 (100 %)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’énergie se conserve toujours : l’énergie absorbée (Ea) égale l’énergie utile (Eu) plus les pertes (Ep)."
+          },
+          {
+            "num": 2,
+            "label": "Le rendement η = Eu / Ea est toujours inférieur à 100 % à cause des pertes par effet Joule et frottements."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-08-solutions-aqueuses",
@@ -36059,6 +36210,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "C_1 \\cdot V_1 = C_2 \\cdot V_2",
           "V_{\\text{eau}} = V_2 - V_1",
           "F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}"
+        ],
+        "schema_ids": [
+          "3e-pc-08-dissolution-dilution"
         ]
       }
     ],
@@ -36359,7 +36513,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-08-dissolution-dilution",
+        "titre": "Protocole expérimental de dissolution et de dilution d’une solution aqueuse",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Préparation d'une solution par dissolution puis dilution\">\n  <defs>\n    <marker id=\"pc08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Préparation d’une solution : Dissolution (Cm = m/V) et Dilution (C1·V1 = C2·V2)</text>\n\n  <!-- Étape 1 : Pesée -->\n  <rect x=\"22\" y=\"46\" width=\"204\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"124\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Pesée du soluté</text>\n  <!-- Balance électronique -->\n  <rect x=\"64\" y=\"176\" width=\"120\" height=\"36\" rx=\"6\" fill=\"#0F172A\"/>\n  <rect x=\"94\" y=\"185\" width=\"60\" height=\"18\" rx=\"3\" fill=\"#ECFDF5\"/>\n  <text x=\"124\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">m = 5,85 g</text>\n  <rect x=\"84\" y=\"164\" width=\"80\" height=\"10\" rx=\"2\" fill=\"#94A3B8\"/>\n  <path d=\"M98 164 Q124 136 150 164 Z\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"124\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#D97706\">Soluté (ex. NaCl)</text>\n  <text x=\"124\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">n = m / M</text>\n  <text x=\"124\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">C = n / V = Cm / M</text>\n\n  <!-- Flèche 1->2 -->\n  <line x1=\"230\" y1=\"158\" x2=\"254\" y2=\"158\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc08Dark)\"/>\n\n  <!-- Étape 2 : Fiole jaugée (Solution mère) -->\n  <rect x=\"260\" y=\"46\" width=\"204\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"362\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">2. Dissolution (Fiole)</text>\n  <!-- Fiole jaugée -->\n  <path d=\"M352 92 L352 146 L318 206 Q315 214 326 214 L398 214 Q409 214 406 206 L372 146 L372 92\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M352 118 L372 118 L372 146 L406 206 Q409 214 398 214 L326 214 Q315 214 318 206 L352 146 Z\" fill=\"#BFDBFE\"/>\n  <line x1=\"346\" y1=\"118\" x2=\"378\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"384\" y=\"121\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">Trait de jauge</text>\n  <text x=\"362\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Solution mère (C1, V1)</text>\n  <text x=\"362\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Compléter à l’eau distillée</text>\n\n  <!-- Flèche 2->3 -->\n  <line x1=\"468\" y1=\"158\" x2=\"492\" y2=\"158\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc08Dark)\"/>\n\n  <!-- Étape 3 : Dilution -->\n  <rect x=\"498\" y=\"46\" width=\"200\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"598\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">3. Dilution (C2 &lt; C1)</text>\n  <!-- Fiole fille plus claire -->\n  <path d=\"M588 92 L588 146 L554 206 Q551 214 562 214 L634 214 Q645 214 642 206 L608 146 L608 92\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M588 118 L608 118 L608 146 L642 206 Q645 214 634 214 L562 214 Q551 214 554 206 L588 146 Z\" fill=\"#E0F2FE\"/>\n  <line x1=\"582\" y1=\"118\" x2=\"614\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <text x=\"598\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">+ Eau distillée</text>\n  <text x=\"598\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">C1 · V1 = C2 · V2</text>\n  <text x=\"598\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Conservation de n(soluté)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dissolution : on pèse la masse m de soluté, on la dissout et on ajuste au trait de jauge avec de l’eau distillée."
+          },
+          {
+            "num": 2,
+            "label": "Dilution : la quantité de matière de soluté ne change pas (n1 = n2), d’où C1·V1 = C2·V2."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-09-acides-bases",
@@ -36443,6 +36615,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "\\text{Acide} : \\text{pH} < 7 \\quad (\\text{ions } \\text{H}^+)",
           "\\text{Neutre} : \\text{pH} = 7",
           "\\text{Basique} : \\text{pH} > 7 \\quad (\\text{ions } \\text{OH}^-)"
+        ],
+        "schema_ids": [
+          "3e-pc-09-echelle-ph"
         ]
       },
       {
@@ -36816,7 +36991,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-09-echelle-ph",
+        "titre": "Échelle de pH (0 à 14), ions majoritaires et zone de virage du BBT",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échelle de pH de 0 à 14 et virage du BBT\">\n  <defs>\n    <linearGradient id=\"pc09PhGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#DC2626\"/>\n      <stop offset=\"25%\" stop-color=\"#F97316\"/>\n      <stop offset=\"45%\" stop-color=\"#EAB308\"/>\n      <stop offset=\"50%\" stop-color=\"#16A34A\"/>\n      <stop offset=\"65%\" stop-color=\"#0EA5E9\"/>\n      <stop offset=\"85%\" stop-color=\"#2563EB\"/>\n      <stop offset=\"100%\" stop-color=\"#4338CA\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Échelle de pH en solution aqueuse, ions dominants et indicateur BBT</text>\n\n  <!-- Domaines Acide / Neutre / Basique -->\n  <text x=\"196\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#DC2626\">MILIEU ACIDE (pH &lt; 7)</text>\n  <text x=\"196\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Excès d’ions H⁺ (H₃O⁺) &gt; OH⁻</text>\n\n  <text x=\"360\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16A34A\">NEUTRE</text>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#16A34A\">pH = 7</text>\n\n  <text x=\"524\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563EB\">MILIEU BASIQUE (pH &gt; 7)</text>\n  <text x=\"524\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Excès d’ions OH⁻ &gt; H⁺</text>\n\n  <!-- Barre dégradée pH -->\n  <rect x=\"44\" y=\"84\" width=\"632\" height=\"36\" rx=\"8\" fill=\"url(#pc09PhGrad)\"/>\n  <line x1=\"360\" y1=\"78\" x2=\"360\" y2=\"128\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n\n  <!-- Graduations 0, 2, 4, 7, 10, 12, 14 -->\n  <text x=\"48\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">0</text>\n  <text x=\"138\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">2</text>\n  <text x=\"228\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">4</text>\n  <text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16A34A\">7</text>\n  <text x=\"492\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">10</text>\n  <text x=\"582\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">12</text>\n  <text x=\"672\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">14</text>\n\n  <!-- Exemples concrets -->\n  <text x=\"72\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">HCl</text>\n  <text x=\"160\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#EA580C\">Citron / Bissap</text>\n  <text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#16A34A\">Eau pure</text>\n  <text x=\"546\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#2563EB\">Eau de Javel</text>\n  <text x=\"648\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#4338CA\">Soude (NaOH)</text>\n\n  <!-- Bande BBT -->\n  <text x=\"44\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Teinte du Bleu de Bromothymol (BBT) :</text>\n  <rect x=\"44\" y=\"210\" width=\"286\" height=\"28\" rx=\"4\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"1.4\"/>\n  <text x=\"187\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#854D0E\">JAUNE (Acide)</text>\n\n  <rect x=\"330\" y=\"210\" width=\"60\" height=\"28\" rx=\"4\" fill=\"#86EFAC\" stroke=\"#16A34A\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532D\">VERT</text>\n\n  <rect x=\"390\" y=\"210\" width=\"286\" height=\"28\" rx=\"4\" fill=\"#93C5FD\" stroke=\"#2563EB\" stroke-width=\"1.4\"/>\n  <text x=\"533\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1E3A8A\">BLEU (Basique)</text>\n\n  <!-- Règle dilution -->\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Dilution : le pH se rapproche toujours de 7 (sans jamais le franchir)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Plus le pH est proche de 0, plus la solution est acide ; plus il est proche de 14, plus elle est basique."
+          },
+          {
+            "num": 2,
+            "label": "À l’équivalence d’un dosage acide-base (NaOH + HCl), le BBT vire au vert (pH = 7) : Ca·Va = Cb·Vb."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-10-metaux-usuels",
@@ -36978,6 +37171,9 @@ export const GENERATED_CHAPTERS_RAW = [
           "\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2",
           "\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2",
           "\\text{Cu} + \\text{HCl}_{\\text{(dilué)}} \\longrightarrow \\text{Pas de réaction}"
+        ],
+        "schema_ids": [
+          "3e-pc-10-metaux-acide"
         ]
       }
     ],
@@ -37273,7 +37469,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-10-metaux-acide",
+        "titre": "Action de l’acide chlorhydrique dilué (HCl) sur les 5 métaux usuels",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Action de l'acide chlorhydrique dilué sur les métaux Al, Zn, Fe, Pb, Cu\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Réactivité des 5 métaux usuels face à l’acide chlorhydrique dilué (HCl)</text>\n\n  <!-- Tube 1 : Al -->\n  <rect x=\"64\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"66\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"76\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#94A3B8\"/>\n  <circle cx=\"80\" cy=\"166\" r=\"3\" fill=\"#3B82F6\"/><circle cx=\"92\" cy=\"154\" r=\"3.5\" fill=\"#3B82F6\"/><circle cx=\"84\" cy=\"142\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"86\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑↑</text>\n  <text x=\"86\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Al</text>\n  <text x=\"86\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vive</text>\n\n  <!-- Tube 2 : Zn -->\n  <rect x=\"200\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"202\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"212\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#64748B\"/>\n  <circle cx=\"216\" cy=\"166\" r=\"3\" fill=\"#3B82F6\"/><circle cx=\"228\" cy=\"154\" r=\"3.5\" fill=\"#3B82F6\"/><circle cx=\"220\" cy=\"144\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"222\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑↑</text>\n  <text x=\"222\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Zn</text>\n  <text x=\"222\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vive</text>\n\n  <!-- Tube 3 : Fe (solution vert pâle Fe2+) -->\n  <rect x=\"336\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"338\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#BBF7D0\"/>\n  <rect x=\"348\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/>\n  <circle cx=\"354\" cy=\"164\" r=\"2.8\" fill=\"#0F766E\"/><circle cx=\"364\" cy=\"150\" r=\"2.8\" fill=\"#0F766E\"/>\n  <text x=\"358\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑</text>\n  <text x=\"358\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Fe</text>\n  <text x=\"358\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vert pâle (Fe²⁺)</text>\n\n  <!-- Tube 4 : Pb -->\n  <rect x=\"472\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"474\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#F1F5F9\"/>\n  <rect x=\"484\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#334155\"/>\n  <circle cx=\"494\" cy=\"170\" r=\"2\" fill=\"#64748B\"/>\n  <text x=\"494\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Très faible</text>\n  <text x=\"494\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Pb</text>\n  <text x=\"494\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">Quasi nulle</text>\n\n  <!-- Tube 5 : Cu (aucune réaction) -->\n  <rect x=\"608\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"610\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"620\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#C2410C\"/>\n  <text x=\"630\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#DC2626\">Aucune</text>\n  <text x=\"630\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#C2410C\">Cu</text>\n  <text x=\"630\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">Inattaqué par HCl</text>\n\n  <!-- Test H2 -->\n  <rect x=\"84\" y=\"258\" width=\"552\" height=\"28\" rx=\"7\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Test du dihydrogène (H₂) : légère détonation (« pop ») à l’approche d’une flamme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Al, Zn et Fe réagissent à froid avec HCl dilué en dégageant du dihydrogène H₂ ; le fer donne une solution vert pâle d’ions Fe²⁺."
+          },
+          {
+            "num": 2,
+            "label": "Le cuivre (Cu) n’est pas attaqué par HCl dilué à froid (mais il est attaqué par l’acide nitrique HNO₃ avec dégagement de NO₂ roux)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-11-hydrocarbures",
@@ -37448,6 +37662,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "3e-pc-11-familles-hydrocarbures"
         ]
       },
       {
@@ -37859,7 +38076,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-pc-11-familles-hydrocarbures",
+        "titre": "Structure des liaisons carbone–carbone des trois familles d’hydrocarbures",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison des liaisons des alcanes, alcènes et alcynes\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 familles d’hydrocarbures : liaisons carbone–carbone et formules générales</text>\n\n  <!-- Carte 1 : Alcanes (Éthane C2H6) -->\n  <rect x=\"24\" y=\"44\" width=\"210\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <text x=\"129\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">1. ALCANES (saturés)</text>\n  <text x=\"129\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">CₙH₂ₙ₊₂</text>\n  <!-- Molécule C2H6 -->\n  <line x1=\"94\" y1=\"156\" x2=\"164\" y2=\"156\" stroke=\"#0F172A\" stroke-width=\"3.2\"/>\n  <line x1=\"94\" y1=\"156\" x2=\"94\" y2=\"116\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"94\" y1=\"156\" x2=\"94\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"94\" y1=\"156\" x2=\"56\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"164\" y1=\"156\" x2=\"164\" y2=\"116\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"164\" y1=\"156\" x2=\"164\" y2=\"196\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"164\" y1=\"156\" x2=\"202\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <circle cx=\"94\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"94\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"164\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"164\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"94\" cy=\"112\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"94\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <circle cx=\"94\" cy=\"200\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"94\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <circle cx=\"52\" cy=\"156\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"52\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <circle cx=\"164\" cy=\"112\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"164\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <circle cx=\"164\" cy=\"200\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"164\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <circle cx=\"206\" cy=\"156\" r=\"9\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/><text x=\"206\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1D4ED8\">H</text>\n  <text x=\"129\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Liaison simple (C—C)</text>\n  <text x=\"129\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Ex : Éthane (C₂H₆)</text>\n\n  <!-- Carte 2 : Alcènes (Éthylène C2H4) -->\n  <rect x=\"255\" y=\"44\" width=\"210\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">2. ALCÈNES (insaturés)</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">CₙH₂ₙ</text>\n  <!-- Molécule C2H4 -->\n  <line x1=\"325\" y1=\"151\" x2=\"395\" y2=\"151\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <line x1=\"325\" y1=\"161\" x2=\"395\" y2=\"161\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <line x1=\"325\" y1=\"156\" x2=\"292\" y2=\"124\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"325\" y1=\"156\" x2=\"292\" y2=\"188\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"395\" y1=\"156\" x2=\"428\" y2=\"124\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"395\" y1=\"156\" x2=\"428\" y2=\"188\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <circle cx=\"325\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"325\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"395\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"395\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"288\" cy=\"120\" r=\"9\" fill=\"#CCFBF1\" stroke=\"#0F766E\"/><text x=\"288\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">H</text>\n  <circle cx=\"288\" cy=\"192\" r=\"9\" fill=\"#CCFBF1\" stroke=\"#0F766E\"/><text x=\"288\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">H</text>\n  <circle cx=\"432\" cy=\"120\" r=\"9\" fill=\"#CCFBF1\" stroke=\"#0F766E\"/><text x=\"432\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">H</text>\n  <circle cx=\"432\" cy=\"192\" r=\"9\" fill=\"#CCFBF1\" stroke=\"#0F766E\"/><text x=\"432\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">H</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Liaison double (C=C)</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Ex : Éthylène (C₂H₄)</text>\n\n  <!-- Carte 3 : Alcynes (Acétylène C2H2) -->\n  <rect x=\"486\" y=\"44\" width=\"210\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"591\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">3. ALCYNES (insaturés)</text>\n  <text x=\"591\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">CₙH₂ₙ₋₂</text>\n  <!-- Molécule C2H2 -->\n  <line x1=\"556\" y1=\"148\" x2=\"626\" y2=\"148\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"556\" y1=\"156\" x2=\"626\" y2=\"156\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"556\" y1=\"164\" x2=\"626\" y2=\"164\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"556\" y1=\"156\" x2=\"516\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <line x1=\"626\" y1=\"156\" x2=\"666\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <circle cx=\"556\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"556\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"626\" cy=\"156\" r=\"14\" fill=\"#0F172A\"/><text x=\"626\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">C</text>\n  <circle cx=\"512\" cy=\"156\" r=\"9\" fill=\"#FEE2E2\" stroke=\"#E85D3F\"/><text x=\"512\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">H</text>\n  <circle cx=\"670\" cy=\"156\" r=\"9\" fill=\"#FEE2E2\" stroke=\"#E85D3F\"/><text x=\"670\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">H</text>\n  <text x=\"591\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Liaison triple (C≡C)</text>\n  <text x=\"591\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Ex : Acétylène (C₂H₂)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque atome de carbone forme toujours 4 liaisons covalentes (tétravalence) et chaque hydrogène 1 liaison."
+          },
+          {
+            "num": 2,
+            "label": "Alcanes = liaisons simples (saturés) ; Alcènes = 1 liaison double ; Alcynes = 1 liaison triple."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-svt-01-systeme-nerveux",

@@ -157,6 +157,9 @@
         "C_1 \\cdot V_1 = C_2 \\cdot V_2",
         "V_{\\text{eau}} = V_2 - V_1",
         "F = \\frac{C_1}{C_2} = \\frac{V_2}{V_1}"
+      ],
+      "schema_ids": [
+        "3e-pc-08-dissolution-dilution"
       ]
     }
   ],
@@ -457,5 +460,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-08-dissolution-dilution",
+      "titre": "Protocole expérimental de dissolution et de dilution d’une solution aqueuse",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Préparation d'une solution par dissolution puis dilution\">\n  <defs>\n    <marker id=\"pc08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Préparation d’une solution : Dissolution (Cm = m/V) et Dilution (C1·V1 = C2·V2)</text>\n\n  <!-- Étape 1 : Pesée -->\n  <rect x=\"22\" y=\"46\" width=\"204\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"124\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Pesée du soluté</text>\n  <!-- Balance électronique -->\n  <rect x=\"64\" y=\"176\" width=\"120\" height=\"36\" rx=\"6\" fill=\"#0F172A\"/>\n  <rect x=\"94\" y=\"185\" width=\"60\" height=\"18\" rx=\"3\" fill=\"#ECFDF5\"/>\n  <text x=\"124\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">m = 5,85 g</text>\n  <rect x=\"84\" y=\"164\" width=\"80\" height=\"10\" rx=\"2\" fill=\"#94A3B8\"/>\n  <path d=\"M98 164 Q124 136 150 164 Z\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"124\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#D97706\">Soluté (ex. NaCl)</text>\n  <text x=\"124\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">n = m / M</text>\n  <text x=\"124\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">C = n / V = Cm / M</text>\n\n  <!-- Flèche 1->2 -->\n  <line x1=\"230\" y1=\"158\" x2=\"254\" y2=\"158\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc08Dark)\"/>\n\n  <!-- Étape 2 : Fiole jaugée (Solution mère) -->\n  <rect x=\"260\" y=\"46\" width=\"204\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"362\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">2. Dissolution (Fiole)</text>\n  <!-- Fiole jaugée -->\n  <path d=\"M352 92 L352 146 L318 206 Q315 214 326 214 L398 214 Q409 214 406 206 L372 146 L372 92\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M352 118 L372 118 L372 146 L406 206 Q409 214 398 214 L326 214 Q315 214 318 206 L352 146 Z\" fill=\"#BFDBFE\"/>\n  <line x1=\"346\" y1=\"118\" x2=\"378\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"384\" y=\"121\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#E85D3F\">Trait de jauge</text>\n  <text x=\"362\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Solution mère (C1, V1)</text>\n  <text x=\"362\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Compléter à l’eau distillée</text>\n\n  <!-- Flèche 2->3 -->\n  <line x1=\"468\" y1=\"158\" x2=\"492\" y2=\"158\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc08Dark)\"/>\n\n  <!-- Étape 3 : Dilution -->\n  <rect x=\"498\" y=\"46\" width=\"200\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"598\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">3. Dilution (C2 &lt; C1)</text>\n  <!-- Fiole fille plus claire -->\n  <path d=\"M588 92 L588 146 L554 206 Q551 214 562 214 L634 214 Q645 214 642 206 L608 146 L608 92\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M588 118 L608 118 L608 146 L642 206 Q645 214 634 214 L562 214 Q551 214 554 206 L588 146 Z\" fill=\"#E0F2FE\"/>\n  <line x1=\"582\" y1=\"118\" x2=\"614\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <text x=\"598\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">+ Eau distillée</text>\n  <text x=\"598\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">C1 · V1 = C2 · V2</text>\n  <text x=\"598\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Conservation de n(soluté)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dissolution : on pèse la masse m de soluté, on la dissout et on ajuste au trait de jauge avec de l’eau distillée."
+        },
+        {
+          "num": 2,
+          "label": "Dilution : la quantité de matière de soluté ne change pas (n1 = n2), d’où C1·V1 = C2·V2."
+        }
+      ]
+    }
+  ]
 }

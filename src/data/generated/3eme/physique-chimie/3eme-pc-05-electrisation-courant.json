@@ -131,6 +131,9 @@
       "formules": [
         "\\text{Sens conventionnel : } (+) \\longrightarrow (-)",
         "\\text{Sens des électrons : } (-) \\longrightarrow (+)"
+      ],
+      "schema_ids": [
+        "3e-pc-05-courant-electrons"
       ]
     },
     {
@@ -459,5 +462,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-05-courant-electrons",
+      "titre": "Sens conventionnel du courant électrique (I) et sens réel des électrons (e−)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sens conventionnel du courant et sens de déplacement des électrons\">\n  <defs>\n    <marker id=\"pc05Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"pc05Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Sens conventionnel du courant (I) vs sens réel des électrons libres (e−)</text>\n\n  <!-- Circuit rectangulaire -->\n  <rect x=\"130\" y=\"74\" width=\"460\" height=\"162\" rx=\"4\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.4\"/>\n\n  <!-- Générateur (haut centre x=360) -->\n  <rect x=\"330\" y=\"54\" width=\"60\" height=\"40\" fill=\"#FFFFFF\"/>\n  <line x1=\"348\" y1=\"54\" x2=\"348\" y2=\"94\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <line x1=\"372\" y1=\"64\" x2=\"372\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"4.5\"/>\n  <text x=\"332\" y=\"64\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"384\" y=\"64\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">−</text>\n  <text x=\"360\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Générateur</text>\n\n  <!-- Ampèremètre (gauche) -->\n  <circle cx=\"130\" cy=\"155\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <text x=\"130\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"92\" y=\"159\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">en série</text>\n\n  <!-- Lampe (bas centre) -->\n  <circle cx=\"360\" cy=\"236\" r=\"22\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <line x1=\"345\" y1=\"221\" x2=\"375\" y2=\"251\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <line x1=\"375\" y1=\"221\" x2=\"345\" y2=\"251\" stroke=\"#D97706\" stroke-width=\"2.2\"/>\n  <text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Lampe (récepteur)</text>\n\n  <!-- Interrupteur fermé (droite) -->\n  <rect x=\"576\" y=\"130\" width=\"28\" height=\"50\" fill=\"#FFFFFF\"/>\n  <circle cx=\"590\" cy=\"136\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"590\" cy=\"174\" r=\"4\" fill=\"#0F172A\"/>\n  <line x1=\"590\" y1=\"136\" x2=\"590\" y2=\"174\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"612\" y=\"159\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">K fermé</text>\n\n  <!-- Flèche sens conventionnel I (+ vers -) en rouge -->\n  <line x1=\"286\" y1=\"60\" x2=\"200\" y2=\"60\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#pc05Red)\"/>\n  <text x=\"243\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Sens du courant I (+ → −)</text>\n\n  <!-- Flèche sens réel des électrons (- vers +) en bleu -->\n  <line x1=\"434\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"#3B82F6\" stroke-width=\"2.6\" marker-end=\"url(#pc05Blue)\"/>\n  <text x=\"477\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Électrons libres e− (− → +)</text>\n\n  <!-- Formule en centre -->\n  <rect x=\"245\" y=\"136\" width=\"230\" height=\"44\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I = Q / t  et  Q = n · e</text>\n  <text x=\"360\" y=\"171\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(e = 1,6 × 10⁻¹⁹ C · I en Ampères)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’extérieur du générateur, le courant conventionnel I circule de la borne (+) vers la borne (−)."
+        },
+        {
+          "num": 2,
+          "label": "Dans les métaux, les électrons libres (chargés négativement) se déplacent en sens inverse : de (−) vers (+)."
+        }
+      ]
+    }
+  ]
 }

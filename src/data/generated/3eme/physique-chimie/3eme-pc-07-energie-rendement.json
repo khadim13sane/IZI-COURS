@@ -159,6 +159,9 @@
         "E_a = E_u + E_{\\text{perdue}}",
         "\\eta = \\frac{E_u}{E_a} = \\frac{P_u}{P_a}",
         "\\eta_{\\text{global}} = \\eta_1 \\times \\eta_2"
+      ],
+      "schema_ids": [
+        "3e-pc-07-chaine-rendement"
       ]
     }
   ],
@@ -456,5 +459,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-07-chaine-rendement",
+      "titre": "Chaîne énergétique d’un convertisseur et bilan de rendement",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chaîne énergétique d'un convertisseur et rendement\">\n  <defs>\n    <marker id=\"pc07Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"pc07Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"pc07Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Chaîne énergétique, conservation de l’énergie et rendement (η)</text>\n\n  <!-- Énergie absorbée -->\n  <rect x=\"26\" y=\"96\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"106\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">Énergie absorbée</text>\n  <text x=\"106\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Ea = U · I · t</text>\n  <text x=\"106\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(100 % — électrique)</text>\n\n  <!-- Flèche entrée -->\n  <line x1=\"186\" y1=\"130\" x2=\"256\" y2=\"130\" stroke=\"#3B82F6\" stroke-width=\"3.2\" marker-end=\"url(#pc07Blue)\"/>\n\n  <!-- Convertisseur -->\n  <rect x=\"266\" y=\"84\" width=\"188\" height=\"92\" rx=\"14\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#FFFFFF\">CONVERTISSEUR</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#F2AE35\">Moteur / Pompe / Lampe</text>\n  <text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#CBD5E1\">Ea = Eu + Ep</text>\n\n  <!-- Flèche utile -->\n  <line x1=\"454\" y1=\"112\" x2=\"524\" y2=\"112\" stroke=\"#0F766E\" stroke-width=\"3.2\" marker-end=\"url(#pc07Teal)\"/>\n  <rect x=\"534\" y=\"76\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <text x=\"614\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">Énergie utile (Eu)</text>\n  <text x=\"614\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Mécanique / Lumineuse</text>\n  <text x=\"614\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. 80 %)</text>\n\n  <!-- Flèche pertes -->\n  <path d=\"M405 176 L405 218 L524 218\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#pc07Red)\"/>\n  <rect x=\"534\" y=\"184\" width=\"160\" height=\"68\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"614\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">Pertes thermiques (Ep)</text>\n  <text x=\"614\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Effet Joule (R · I² · t)</text>\n  <text x=\"614\" y=\"243\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. 20 % — chaleur)</text>\n\n  <!-- Encadré rendement -->\n  <rect x=\"44\" y=\"206\" width=\"310\" height=\"58\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <text x=\"199\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Rendement : η = Eu / Ea = Pu / Pa</text>\n  <text x=\"199\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#92400E\">Sans unité (ou en %), toujours strictement &lt; 1 (100 %)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’énergie se conserve toujours : l’énergie absorbée (Ea) égale l’énergie utile (Eu) plus les pertes (Ep)."
+        },
+        {
+          "num": 2,
+          "label": "Le rendement η = Eu / Ea est toujours inférieur à 100 % à cause des pertes par effet Joule et frottements."
+        }
+      ]
+    }
+  ]
 }

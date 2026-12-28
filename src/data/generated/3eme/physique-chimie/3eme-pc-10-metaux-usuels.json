@@ -158,6 +158,9 @@
         "\\text{Zn} + 2\\text{H}^+ \\longrightarrow \\text{Zn}^{2+} + \\text{H}_2",
         "\\text{Fe} + 2\\text{H}^+ \\longrightarrow \\text{Fe}^{2+} + \\text{H}_2",
         "\\text{Cu} + \\text{HCl}_{\\text{(dilué)}} \\longrightarrow \\text{Pas de réaction}"
+      ],
+      "schema_ids": [
+        "3e-pc-10-metaux-acide"
       ]
     }
   ],
@@ -453,5 +456,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-10-metaux-acide",
+      "titre": "Action de l’acide chlorhydrique dilué (HCl) sur les 5 métaux usuels",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Action de l'acide chlorhydrique dilué sur les métaux Al, Zn, Fe, Pb, Cu\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Réactivité des 5 métaux usuels face à l’acide chlorhydrique dilué (HCl)</text>\n\n  <!-- Tube 1 : Al -->\n  <rect x=\"64\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"66\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"76\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#94A3B8\"/>\n  <circle cx=\"80\" cy=\"166\" r=\"3\" fill=\"#3B82F6\"/><circle cx=\"92\" cy=\"154\" r=\"3.5\" fill=\"#3B82F6\"/><circle cx=\"84\" cy=\"142\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"86\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑↑</text>\n  <text x=\"86\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Al</text>\n  <text x=\"86\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vive</text>\n\n  <!-- Tube 2 : Zn -->\n  <rect x=\"200\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"202\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"212\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#64748B\"/>\n  <circle cx=\"216\" cy=\"166\" r=\"3\" fill=\"#3B82F6\"/><circle cx=\"228\" cy=\"154\" r=\"3.5\" fill=\"#3B82F6\"/><circle cx=\"220\" cy=\"144\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"222\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑↑</text>\n  <text x=\"222\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Zn</text>\n  <text x=\"222\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vive</text>\n\n  <!-- Tube 3 : Fe (solution vert pâle Fe2+) -->\n  <rect x=\"336\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"338\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#BBF7D0\"/>\n  <rect x=\"348\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/>\n  <circle cx=\"354\" cy=\"164\" r=\"2.8\" fill=\"#0F766E\"/><circle cx=\"364\" cy=\"150\" r=\"2.8\" fill=\"#0F766E\"/>\n  <text x=\"358\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">H₂ ↑</text>\n  <text x=\"358\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Fe</text>\n  <text x=\"358\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F766E\">Vert pâle (Fe²⁺)</text>\n\n  <!-- Tube 4 : Pb -->\n  <rect x=\"472\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"474\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#F1F5F9\"/>\n  <rect x=\"484\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#334155\"/>\n  <circle cx=\"494\" cy=\"170\" r=\"2\" fill=\"#64748B\"/>\n  <text x=\"494\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Très faible</text>\n  <text x=\"494\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Pb</text>\n  <text x=\"494\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">Quasi nulle</text>\n\n  <!-- Tube 5 : Cu (aucune réaction) -->\n  <rect x=\"608\" y=\"72\" width=\"44\" height=\"132\" rx=\"22\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"610\" y=\"138\" width=\"40\" height=\"64\" rx=\"18\" fill=\"#E0F2FE\"/>\n  <rect x=\"620\" y=\"182\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#C2410C\"/>\n  <text x=\"630\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#DC2626\">Aucune</text>\n  <text x=\"630\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#C2410C\">Cu</text>\n  <text x=\"630\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">Inattaqué par HCl</text>\n\n  <!-- Test H2 -->\n  <rect x=\"84\" y=\"258\" width=\"552\" height=\"28\" rx=\"7\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Test du dihydrogène (H₂) : légère détonation (« pop ») à l’approche d’une flamme</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Al, Zn et Fe réagissent à froid avec HCl dilué en dégageant du dihydrogène H₂ ; le fer donne une solution vert pâle d’ions Fe²⁺."
+        },
+        {
+          "num": 2,
+          "label": "Le cuivre (Cu) n’est pas attaqué par HCl dilué à froid (mais il est attaqué par l’acide nitrique HNO₃ avec dégagement de NO₂ roux)."
+        }
+      ]
+    }
+  ]
 }

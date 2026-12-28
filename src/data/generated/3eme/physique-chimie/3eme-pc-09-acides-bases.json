@@ -80,6 +80,9 @@
         "\\text{Acide} : \\text{pH} < 7 \\quad (\\text{ions } \\text{H}^+)",
         "\\text{Neutre} : \\text{pH} = 7",
         "\\text{Basique} : \\text{pH} > 7 \\quad (\\text{ions } \\text{OH}^-)"
+      ],
+      "schema_ids": [
+        "3e-pc-09-echelle-ph"
       ]
     },
     {
@@ -453,5 +456,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-09-echelle-ph",
+      "titre": "Échelle de pH (0 à 14), ions majoritaires et zone de virage du BBT",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échelle de pH de 0 à 14 et virage du BBT\">\n  <defs>\n    <linearGradient id=\"pc09PhGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#DC2626\"/>\n      <stop offset=\"25%\" stop-color=\"#F97316\"/>\n      <stop offset=\"45%\" stop-color=\"#EAB308\"/>\n      <stop offset=\"50%\" stop-color=\"#16A34A\"/>\n      <stop offset=\"65%\" stop-color=\"#0EA5E9\"/>\n      <stop offset=\"85%\" stop-color=\"#2563EB\"/>\n      <stop offset=\"100%\" stop-color=\"#4338CA\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Échelle de pH en solution aqueuse, ions dominants et indicateur BBT</text>\n\n  <!-- Domaines Acide / Neutre / Basique -->\n  <text x=\"196\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#DC2626\">MILIEU ACIDE (pH &lt; 7)</text>\n  <text x=\"196\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Excès d’ions H⁺ (H₃O⁺) &gt; OH⁻</text>\n\n  <text x=\"360\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#16A34A\">NEUTRE</text>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#16A34A\">pH = 7</text>\n\n  <text x=\"524\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563EB\">MILIEU BASIQUE (pH &gt; 7)</text>\n  <text x=\"524\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Excès d’ions OH⁻ &gt; H⁺</text>\n\n  <!-- Barre dégradée pH -->\n  <rect x=\"44\" y=\"84\" width=\"632\" height=\"36\" rx=\"8\" fill=\"url(#pc09PhGrad)\"/>\n  <line x1=\"360\" y1=\"78\" x2=\"360\" y2=\"128\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n\n  <!-- Graduations 0, 2, 4, 7, 10, 12, 14 -->\n  <text x=\"48\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">0</text>\n  <text x=\"138\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">2</text>\n  <text x=\"228\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">4</text>\n  <text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#16A34A\">7</text>\n  <text x=\"492\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">10</text>\n  <text x=\"582\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">12</text>\n  <text x=\"672\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">14</text>\n\n  <!-- Exemples concrets -->\n  <text x=\"72\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">HCl</text>\n  <text x=\"160\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#EA580C\">Citron / Bissap</text>\n  <text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#16A34A\">Eau pure</text>\n  <text x=\"546\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#2563EB\">Eau de Javel</text>\n  <text x=\"648\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#4338CA\">Soude (NaOH)</text>\n\n  <!-- Bande BBT -->\n  <text x=\"44\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Teinte du Bleu de Bromothymol (BBT) :</text>\n  <rect x=\"44\" y=\"210\" width=\"286\" height=\"28\" rx=\"4\" fill=\"#FEF08A\" stroke=\"#CA8A04\" stroke-width=\"1.4\"/>\n  <text x=\"187\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#854D0E\">JAUNE (Acide)</text>\n\n  <rect x=\"330\" y=\"210\" width=\"60\" height=\"28\" rx=\"4\" fill=\"#86EFAC\" stroke=\"#16A34A\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#14532D\">VERT</text>\n\n  <rect x=\"390\" y=\"210\" width=\"286\" height=\"28\" rx=\"4\" fill=\"#93C5FD\" stroke=\"#2563EB\" stroke-width=\"1.4\"/>\n  <text x=\"533\" y=\"229\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1E3A8A\">BLEU (Basique)</text>\n\n  <!-- Règle dilution -->\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Dilution : le pH se rapproche toujours de 7 (sans jamais le franchir)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Plus le pH est proche de 0, plus la solution est acide ; plus il est proche de 14, plus elle est basique."
+        },
+        {
+          "num": 2,
+          "label": "À l’équivalence d’un dosage acide-base (NaOH + HCl), le BBT vire au vert (pH = 7) : Ca·Va = Cb·Vb."
+        }
+      ]
+    }
+  ]
 }

@@ -238,7 +238,9 @@ function mapSection(sec, idx, useRoman = false) {
       : Array.isArray(sec.explication_complete)
         ? sec.explication_complete
         : [sec.explication_complete].filter(Boolean),
-    ...(subsections.length ? { subsections } : {})
+    ...(subsections.length ? { subsections } : {}),
+    ...(Array.isArray(sec.schemas) && sec.schemas.length ? { schemas: sec.schemas } : {}),
+    ...(Array.isArray(sec.schema_ids) && sec.schema_ids.length ? { schemaIds: sec.schema_ids } : {})
   };
 }
 

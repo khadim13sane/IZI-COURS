@@ -81,6 +81,9 @@
         "U = R \\cdot I",
         "R = \\frac{U}{I}",
         "I = \\frac{U}{R}"
+      ],
+      "schema_ids": [
+        "3e-pc-06-loi-ohm"
       ]
     },
     {
@@ -459,5 +462,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-pc-06-loi-ohm",
+      "titre": "Montage d’étude de la loi d’Ohm et caractéristique U = R · I d’un conducteur ohmique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Montage de la loi d'Ohm et caractéristique tension-intensité\">\n  <defs>\n    <marker id=\"pc06Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Loi d’Ohm : montage expérimental et caractéristique U = f(I)</text>\n\n  <!-- Gauche : Circuit normalisé -->\n  <rect x=\"24\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"184\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Montage ampèremètre / voltmètre</text>\n\n  <rect x=\"74\" y=\"96\" width=\"220\" height=\"122\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Générateur réglable -->\n  <circle cx=\"184\" cy=\"96\" r=\"18\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"184\" y=\"101\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">G</text>\n  <!-- Ampèremètre en série -->\n  <circle cx=\"74\" cy=\"157\" r=\"17\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2.2\"/>\n  <text x=\"74\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">A</text>\n  <!-- Conducteur ohmique R -->\n  <rect x=\"148\" y=\"206\" width=\"72\" height=\"24\" rx=\"3\" fill=\"#FEF3C7\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <text x=\"184\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <!-- Voltmètre en dérivation -->\n  <polyline points=\"132,218 132,262 236,262 236,218\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <circle cx=\"184\" cy=\"262\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <text x=\"184\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">V</text>\n\n  <!-- Droite : Graphe caractéristique U = f(I) -->\n  <rect x=\"376\" y=\"42\" width=\"320\" height=\"240\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Caractéristique linéaire U = R · I</text>\n\n  <!-- Axes -->\n  <line x1=\"430\" y1=\"242\" x2=\"660\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc06Dark)\"/>\n  <line x1=\"430\" y1=\"242\" x2=\"430\" y2=\"86\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#pc06Dark)\"/>\n  <text x=\"664\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I (A)</text>\n  <text x=\"424\" y=\"82\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">U (V)</text>\n  <text x=\"420\" y=\"255\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">0</text>\n\n  <!-- Droite passant par l'origine -->\n  <line x1=\"430\" y1=\"242\" x2=\"635\" y2=\"104\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <!-- Triangle pente -->\n  <line x1=\"510\" y1=\"188\" x2=\"590\" y2=\"188\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"590\" y1=\"188\" x2=\"590\" y2=\"134\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"550\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">ΔI</text>\n  <text x=\"602\" y=\"165\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">ΔU</text>\n\n  <rect x=\"446\" y=\"96\" width=\"136\" height=\"36\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"514\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">U = R × I</text>\n  <text x=\"514\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Pente = R (en Ω)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’ampèremètre (A) se branche toujours en série ; le voltmètre (V) se branche en dérivation aux bornes de R."
+        },
+        {
+          "num": 2,
+          "label": "La caractéristique d’un conducteur ohmique est une droite passant par l’origine : son coefficient directeur vaut R = U / I."
+        }
+      ]
+    }
+  ]
 }
