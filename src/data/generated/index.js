@@ -109399,6 +109399,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
           }
+        ],
+        "schema_ids": [
+          "tle-pc-20-autoprotolyse-pke"
         ]
       },
       {
@@ -109790,7 +109793,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-20-autoprotolyse-pke",
+        "titre": "Autoprotolyse de l’eau, produit ionique Ke = 10⁻¹⁴ et zones de virage des indicateurs",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Autoprotolyse de l'eau, produit ionique Ke et zones de virage des indicateurs colorés\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Autoprotolyse de l’eau (2 H₂O ⇌ H₃O⁺ + OH⁻) et échelle de pH à 25 °C (pKe = 14)</text>\n\n  <!-- Équation encadrée -->\n  <rect x=\"64\" y=\"38\" width=\"592\" height=\"36\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">Ke = [H₃O⁺] · [OH⁻] = 10⁻¹⁴ (à 25 °C)   ·   pH = −log[H₃O⁺]   ⇔   [H₃O⁺] = 10⁻ᵖᴴ</text>\n\n  <!-- Axe pH de 0 (64) à 14 (656) : 1 unité = 42.3px -->\n  <line x1=\"64\" y1=\"114\" x2=\"656\" y2=\"114\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n  <line x1=\"360\" y1=\"96\" x2=\"360\" y2=\"132\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"212\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">ACIDE : [H₃O⁺] &gt; [OH⁻]</text>\n  <text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">NEUTRE (pH = ½ pKe = 7)</text>\n  <text x=\"508\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">BASIQUE : [OH⁻] &gt; [H₃O⁺]</text>\n\n  <text x=\"64\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">0</text>\n  <text x=\"191\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">3</text>\n  <text x=\"318\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">6</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">7</text>\n  <text x=\"402\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">8</text>\n  <text x=\"487\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">10</text>\n  <text x=\"656\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">14</text>\n\n  <!-- Indicateurs colorés -->\n  <!-- Hélianthine : 3,1 (195) à 4,4 (250) -->\n  <text x=\"64\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Hélianthine :</text>\n  <rect x=\"195\" y=\"162\" width=\"55\" height=\"20\" rx=\"4\" fill=\"#FED7AA\" stroke=\"#EA580C\" stroke-width=\"1.4\"/>\n  <text x=\"222\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#9A3412\">3,1 – 4,4</text>\n  <text x=\"188\" y=\"176\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">Rouge</text>\n  <text x=\"258\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#CA8A04\">Jaune</text>\n\n  <!-- BBT : 6,0 (318) à 7,6 (385) -->\n  <text x=\"64\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">BBT :</text>\n  <rect x=\"318\" y=\"198\" width=\"67\" height=\"20\" rx=\"4\" fill=\"#BBF7D0\" stroke=\"#16A34A\" stroke-width=\"1.4\"/>\n  <text x=\"351\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#14532D\">6,0 – 7,6</text>\n  <text x=\"310\" y=\"212\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#CA8A04\">Jaune</text>\n  <text x=\"394\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#2563EB\">Bleu</text>\n\n  <!-- Phénolphtaléine : 8,2 (411) à 10,0 (487) -->\n  <text x=\"64\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Phénolphtaléine :</text>\n  <rect x=\"411\" y=\"234\" width=\"76\" height=\"20\" rx=\"4\" fill=\"#FBCFE8\" stroke=\"#DB2777\" stroke-width=\"1.4\"/>\n  <text x=\"449\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#831843\">8,2 – 10,0</text>\n  <text x=\"403\" y=\"248\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">Incolore</text>\n  <text x=\"495\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DB2777\">Rose violacé</text>\n\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Attention : si T augmente, Ke augmente et pKe diminue (à 60 °C, eau neutre à pH = 6,5 !)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À toute température, une solution est neutre si [H₃O⁺] = [OH⁻], c’est-à-dire pH = ½ pKe (7 à 25 °C)."
+          },
+          {
+            "num": 2,
+            "label": "Pour choisir un indicateur coloré de dosage, sa zone de virage doit contenir le pH à l’équivalence pH_E."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-21-acide-fort-base-forte",
@@ -109943,6 +109964,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\text{Équivalence (monoacide / monobase) : } C_a V_a = C_b V_{bE}, \\qquad \\text{pH}_E = 7,0"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-21-dosage-fort-fort"
         ]
       },
       {
@@ -110243,7 +110267,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-21-dosage-fort-fort",
+        "titre": "Courbe de dosage pH-métrique d’un acide fort (HCl) par une base forte (NaOH)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de dosage pH-métrique d'un acide fort par une base forte avec méthode des tangentes\">\n  <defs>\n    <marker id=\"tpc21Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dosage acide fort / base forte (H₃O⁺ + OH⁻ → 2 H₂O) : saut brutal et équivalence à pH_E = 7</text>\n\n  <!-- Axes : O(88, 248) ; pH=0 -> 248, pH=7 -> 150, pH=14 -> 52 -->\n  <line x1=\"68\" y1=\"248\" x2=\"434\" y2=\"248\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc21Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc21Dark)\"/>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Vb (mL)</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Courbe sigmoïde très raide autour de VE = 248 -->\n  <path d=\"M88 224 C170 220 228 216 242 204 C248 190 248 110 254 96 C268 84 326 78 416 74\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n\n  <!-- Tangentes parallèles (méthode des tangentes) -->\n  <line x1=\"176\" y1=\"224\" x2=\"306\" y2=\"188\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"190\" y1=\"112\" x2=\"320\" y2=\"76\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Point d'équivalence E(248, 150) -->\n  <line x1=\"88\" y1=\"150\" x2=\"248\" y2=\"150\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"248\" y1=\"150\" x2=\"248\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"248\" cy=\"150\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"260\" y=\"154\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">E (V_E ; pH_E = 7)</text>\n\n  <text x=\"80\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">7</text>\n  <text x=\"80\" y=\"228\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">pH₀</text>\n  <text x=\"248\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">V_E</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Clés du dosage fort/fort</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Acide fort : pH = −log(Ca)</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Base forte : pH = 14 + log(Cb)</text>\n  <line x1=\"476\" y1=\"146\" x2=\"684\" y2=\"146\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"170\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">• À l’équivalence E :</text>\n  <text x=\"486\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Ca · Va = Cb · V_E</text>\n  <text x=\"486\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">pH_E = 7 (solution neutre de NaCl)</text>\n  <text x=\"486\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F766E\">Indicateur idéal : BBT (6,0 – 7,6)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un seul point d’inflexion (équivalence E) avec un très grand saut de pH (de ~3 à ~11) : la réaction H₃O⁺ + OH⁻ → 2H₂O est totale."
+          },
+          {
+            "num": 2,
+            "label": "Par la méthode des tangentes parallèles, le point E est situé sur la droite équidistante des deux tangentes."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-22-acides-bases-faibles",
@@ -110355,6 +110397,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "Classement : plus $\\text{p}K_a$ est PETIT, plus l’acide est FORT ; plus $\\text{p}K_a$ est GRAND, plus la base conjuguée est FORTE (dans l’eau, les couples faibles ont $0 < \\text{p}K_a < 14$)."
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-22-diagramme-predominance"
         ]
       },
       {
@@ -110703,7 +110748,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-22-diagramme-predominance",
+        "titre": "Diagramme de prédominance d’un couple acide/base faible AH / A⁻ et relation de Henderson",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme de prédominance d'un couple AH/A- autour du pKa\">\n  <defs>\n    <marker id=\"tpc22Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Couple acide/base faible AH / A⁻ : diagramme de prédominance et relation de Henderson</text>\n\n  <!-- Zones colorées -->\n  <rect x=\"44\" y=\"64\" width=\"316\" height=\"80\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <rect x=\"360\" y=\"64\" width=\"316\" height=\"80\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <!-- Zone tampon [pKa-1 ; pKa+1] -->\n  <rect x=\"280\" y=\"64\" width=\"160\" height=\"80\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Axe pH -->\n  <line x1=\"34\" y1=\"164\" x2=\"686\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"2.4\" marker-end=\"url(#tpc22Dark)\"/>\n  <line x1=\"360\" y1=\"54\" x2=\"360\" y2=\"178\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n  <line x1=\"280\" y1=\"156\" x2=\"280\" y2=\"172\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <line x1=\"440\" y1=\"156\" x2=\"440\" y2=\"172\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n\n  <text x=\"162\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ACIDE AH prédomine</text>\n  <text x=\"162\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[AH] &gt; [A⁻]</text>\n\n  <text x=\"558\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">BASE A⁻ prédomine</text>\n  <text x=\"558\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[A⁻] &gt; [AH]</text>\n\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Zone tampon</text>\n  <text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">[AH] = [A⁻]</text>\n  <text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">en pH = pKa</text>\n\n  <text x=\"280\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa − 1</text>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">pKa</text>\n  <text x=\"440\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa + 1</text>\n  <text x=\"684\" y=\"182\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Bandeau formules -->\n  <rect x=\"44\" y=\"212\" width=\"632\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Henderson : pH = pKa + log([A⁻] / [AH])   ·   Ka = [A⁻]·[H₃O⁺] / [AH]</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Plus pKa est petit, plus l’acide est fort · Plus pKa est grand, plus la base conjuguée est forte</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour pH < pKa − 1, l’acide AH représente plus de 90 % des espèces ; pour pH > pKa + 1, la base A⁻ dépasse 90 %."
+          },
+          {
+            "num": 2,
+            "label": "Une réaction acide/base est quasi totale si ΔpKa = pKa(acide formé) − pKa(acide réactif) ≥ 4 (Kr ≥ 10⁴)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-23-dosage-faible-tampon",
@@ -110797,6 +110860,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "conclusion": "Par la relation de Henderson : $\\text{pH} = \\text{p}K_a + \\log(1) = \\text{p}K_a$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-23-dosage-faible-fort"
         ]
       },
       {
@@ -111186,7 +111252,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-23-dosage-faible-fort",
+        "titre": "Courbe de dosage d’un acide faible (AH) par une base forte (NaOH) : demi-équivalence et équivalence",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de dosage d'un acide faible par une base forte avec demi-équivalence pH = pKa et pH_E supérieur à 7\">\n  <defs>\n    <marker id=\"tpc23Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dosage acide faible / base forte : 2 points d’inflexion (E₁/₂ à pH = pKa et E à pH_E &gt; 7)</text>\n\n  <!-- Axes : O(88, 248) -->\n  <line x1=\"68\" y1=\"248\" x2=\"434\" y2=\"248\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc23Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc23Dark)\"/>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Vb</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Zone tampon surlignée autour de VE/2 = 178 -->\n  <rect x=\"132\" y=\"162\" width=\"92\" height=\"38\" rx=\"6\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"178\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">Zone tampon</text>\n\n  <!-- Courbe acide faible + base forte : pH0(88,208) -> demi-eq(178,180) -> eq(268,126) -> plateau(416,74) -->\n  <path d=\"M88 208 C110 190 140 184 178 180 C226 175 256 168 264 146 C268 134 270 112 276 96 C292 82 346 76 416 74\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n\n  <!-- Demi-équivalence E1/2 (178, 180) -->\n  <line x1=\"88\" y1=\"180\" x2=\"178\" y2=\"180\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"178\" y1=\"180\" x2=\"178\" y2=\"248\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"178\" cy=\"180\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"80\" y=\"184\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa</text>\n  <text x=\"178\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">V_E / 2</text>\n\n  <!-- Équivalence E (268, 126) -> pH_E > 7 (ex. 8,5) -->\n  <line x1=\"88\" y1=\"126\" x2=\"268\" y2=\"126\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"268\" y1=\"126\" x2=\"268\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"268\" cy=\"126\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"80\" y=\"130\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">pH_E</text>\n  <text x=\"268\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">V_E</text>\n  <text x=\"278\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E (pH_E &gt; 7)</text>\n\n  <!-- Encadré propriétés tampon & équivalence -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Points clés au BAC</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• À la demi-équivalence (V_E/2) :</text>\n  <text x=\"486\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[AH] = [A⁻]  ⇒  pH = pKa</text>\n  <text x=\"486\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Solution tampon (pH peu sensible)</text>\n  <line x1=\"476\" y1=\"158\" x2=\"684\" y2=\"158\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• À l’équivalence E (CaVa = CbV_E) :</text>\n  <text x=\"486\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Il reste la base faible A⁻ ⇒ pH_E &gt; 7</text>\n  <text x=\"486\" y=\"222\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">Indicateur : Phénolphtaléine (8,2–10)</text>\n  <text x=\"486\" y=\"242\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Base faible + HCl ⇒ pH_E &lt; 7)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À la demi-équivalence (Vb = V_E/2), la solution est un mélange équimolaire AH/A⁻ (solution tampon) dont le pH vaut exactement pKa."
+          },
+          {
+            "num": 2,
+            "label": "À l’équivalence du dosage d’un acide faible par une base forte, le milieu est basique (pH_E > 7) à cause de la base conjuguée A⁻."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-24-acides-amines-stereochimie",
@@ -111331,6 +111415,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-24-zwitterion-peptide"
         ]
       },
       {
@@ -111670,7 +111757,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-24-zwitterion-peptide",
+        "titre": "Espèces acido-basiques (cation, zwitterion, anion) et formation d’une liaison peptidique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Zwitterion d'un acide alpha-aminé selon le pH et formation d'une liaison peptidique\">\n  <defs>\n    <marker id=\"tpc24Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Acides α-aminés : amphion (zwitterion) selon le pH et formation de la liaison peptidique</text>\n\n  <!-- Partie 1 : Diagramme pH des 3 formes -->\n  <rect x=\"22\" y=\"42\" width=\"676\" height=\"120\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"42\" y=\"64\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Prédominance des 3 formes en solution aqueuse</text>\n\n  <rect x=\"42\" y=\"76\" width=\"194\" height=\"52\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\"/>\n  <text x=\"139\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">CATION (pH &lt; pKa₁)</text>\n  <text x=\"139\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">⁺H₃N — CH(R) — COOH</text>\n\n  <rect x=\"256\" y=\"76\" width=\"208\" height=\"52\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">AMPHION / ZWITTERION</text>\n  <text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">⁺H₃N — CH(R) — COO⁻</text>\n\n  <rect x=\"484\" y=\"76\" width=\"194\" height=\"52\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"581\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">ANION (pH &gt; pKa₂)</text>\n  <text x=\"581\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">H₂N — CH(R) — COO⁻</text>\n\n  <text x=\"246\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">pKa₁ ≈ 2,3</text>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pHi = (pKa₁ + pKa₂) / 2</text>\n  <text x=\"474\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">pKa₂ ≈ 9,7</text>\n\n  <!-- Partie 2 : Liaison peptidique -->\n  <rect x=\"22\" y=\"176\" width=\"676\" height=\"104\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"42\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Condensation de 2 acides α-aminés → Dipeptide + H₂O</text>\n\n  <rect x=\"42\" y=\"212\" width=\"278\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#94A3B8\"/>\n  <text x=\"181\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">H₂N—CH(R₁)—COOH  +  H₂N—CH(R₂)—COOH</text>\n\n  <line x1=\"328\" y1=\"230\" x2=\"378\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc24Teal)\"/>\n\n  <rect x=\"386\" y=\"212\" width=\"292\" height=\"36\" rx=\"7\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"532\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">H₂N—CH(R₁)—<tspan fill=\"#E85D3F\">CO—NH</tspan>—CH(R₂)—COOH + H₂O</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Liaison peptidique (—CO—NH—) · Carbone asymétrique C* (si R ≠ H) ⇒ 2 énantiomères L et D</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À pH = pHi (point isoélectrique), l’acide aminé existe majoritairement sous forme d’amphion (zwitterion), globalement neutre."
+          },
+          {
+            "num": 2,
+            "label": "Pour synthétiser un seul dipeptide précis (ex. Ala-Gly), on bloque la fonction amine de Ala et la fonction acide de Gly."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-25-l2-energie-electrique",
@@ -111827,6 +111932,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Multiplier $U$ par $10$ a bien divisé les pertes par $100$ ($10\\text{ MW} \\to 0,1\\text{ MW}$)."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-25-transport-electricite"
         ]
       },
       {
@@ -112153,7 +112261,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-25-transport-electricite",
+        "titre": "Chaîne de production, transport haute tension (transformateurs) et distribution électrique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chaîne de transport de l'énergie électrique : centrale, transformateur élévateur, lignes HT, abaisseur, maison\">\n  <defs>\n    <marker id=\"tpc25Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc25Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc25Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Transport de l’énergie électrique : élever la tension U pour réduire les pertes Joule (r·I²)</text>\n\n  <!-- 1. Centrale -->\n  <rect x=\"20\" y=\"76\" width=\"114\" height=\"84\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <text x=\"77\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">1. Centrale</text>\n  <text x=\"77\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Alternateur</text>\n  <text x=\"77\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">≈ 20 kV</text>\n\n  <line x1=\"134\" y1=\"118\" x2=\"162\" y2=\"118\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc25Blue)\"/>\n\n  <!-- 2. Transfo élévateur -->\n  <rect x=\"170\" y=\"76\" width=\"122\" height=\"84\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <text x=\"231\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">2. Transformateur</text>\n  <text x=\"231\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">ÉLÉVATEUR</text>\n  <text x=\"231\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">U ↑↑  ⇒  I ↓↓</text>\n\n  <line x1=\"292\" y1=\"118\" x2=\"320\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc25Red)\"/>\n\n  <!-- 3. Lignes Haute Tension -->\n  <rect x=\"328\" y=\"76\" width=\"114\" height=\"84\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"385\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Lignes HT</text>\n  <text x=\"385\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">90 – 225 kV</text>\n  <text x=\"385\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Pertes ↓↓</text>\n\n  <line x1=\"442\" y1=\"118\" x2=\"470\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc25Red)\"/>\n\n  <!-- 4. Transfo abaisseur -->\n  <rect x=\"478\" y=\"76\" width=\"104\" height=\"84\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"530\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">4. Poste</text>\n  <text x=\"530\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">ABAISSEUR</text>\n  <text x=\"530\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">U ↓↓ (220 V)</text>\n\n  <line x1=\"582\" y1=\"118\" x2=\"608\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tpc25Teal)\"/>\n\n  <!-- 5. Abonné Senelec -->\n  <rect x=\"614\" y=\"76\" width=\"88\" height=\"84\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"658\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">5. Maison</text>\n  <text x=\"658\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">220 V</text>\n  <text x=\"658\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">50 Hz · Terre</text>\n\n  <!-- Bandeau formules -->\n  <rect x=\"34\" y=\"186\" width=\"652\" height=\"78\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Pertes par effet Joule en ligne : P_J = r · I² = r · (P / U)²</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Si on multiplie la tension U par 10, l’intensité I est divisée par 10 et les pertes P_J par 100 !</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Rapport de transformation : m = U₂ / U₁ = N₂ / N₁  ·  Facture : E (kWh) = P (kW) × t (h)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un transformateur ne fonctionne qu’en courant alternatif (AC) ; il conserve la puissance (U₁I₁ ≈ U₂I₂)."
+          },
+          {
+            "num": 2,
+            "label": "Côté abonné, le disjoncteur différentiel + la prise de terre protègent les personnes contre l’électrocution."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-26-l2-plastiques-textiles",
@@ -112237,6 +112363,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "- POLYCONDENSATION : réaction entre deux molécules bifonctionnelles (diacide + dialcool $\\to$ polyester PET ; diacide + diamine $\\to$ polyamide Nylon) avec ÉLIMINATION d’une petite molécule (souvent $\\text{H}_2\\text{O}$ ou $\\text{HCl}$)."
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-26-polymerisation-3r"
         ]
       },
       {
@@ -112635,7 +112764,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-26-polymerisation-3r",
+        "titre": "Polymérisation par polyaddition (éthylène → polyéthylène) et règle des 3 R",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Polymérisation de l'éthylène en polyéthylène et principe des 3 R\">\n  <defs>\n    <marker id=\"tpc26Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Polyaddition : ouverture de la double liaison C=C d’un monomère en chaîne polymère</text>\n\n  <!-- Réaction de polymérisation -->\n  <rect x=\"24\" y=\"44\" width=\"672\" height=\"114\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <rect x=\"48\" y=\"66\" width=\"210\" height=\"54\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"153\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1D4ED8\">n  CH₂ = CH₂</text>\n  <text x=\"153\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Monomère : Éthylène (M₀ = 28 g/mol)</text>\n\n  <line x1=\"268\" y1=\"93\" x2=\"366\" y2=\"93\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tpc26Teal)\"/>\n  <text x=\"317\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Polyaddition</text>\n  <text x=\"317\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(P, T, catalyseur)</text>\n\n  <rect x=\"376\" y=\"66\" width=\"296\" height=\"54\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"524\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F766E\">—( CH₂ — CH₂ )ₙ—</text>\n  <text x=\"524\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Polymère : Polyéthylène (PE) · Motif de répétition</text>\n  <text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Indice (degré) de polymérisation : n = M(polymère) / M(monomère)</text>\n\n  <!-- 3 cartes : Thermoplastiques, Tests, 3 R -->\n  <rect x=\"24\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"130\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Plastiques usuels</text>\n  <text x=\"38\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PE / PP : flottent sur l’eau</text>\n  <text x=\"38\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PVC : flamme verte (Chlore)</text>\n  <text x=\"38\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PS : soluble dans l’acétone</text>\n\n  <rect x=\"254\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\"/>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400E\">Fibres textiles</text>\n  <text x=\"268\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Naturelles : coton, laine, soie</text>\n  <text x=\"268\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Artificielles : viscose (cellulose)</text>\n  <text x=\"268\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Synthétiques : nylon, polyester</text>\n\n  <rect x=\"484\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\"/>\n  <text x=\"590\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Gestion : Règle des 3 R</text>\n  <text x=\"498\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">1. Réduire à la source</text>\n  <text x=\"498\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">2. Réutiliser (sacs durables)</text>\n  <text x=\"498\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">3. Recycler (tri sélectif)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un thermoplastique (PE, PVC, PET) ramollit à la chaleur et peut être recyclé ; un thermodurcissable ne fond pas."
+          },
+          {
+            "num": 2,
+            "label": "Au Sénégal, la loi interdit les sachets plastiques de faible micronnage pour limiter la pollution."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-27-l2-savons-antiseptiques",
@@ -112721,6 +112868,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "Mécanisme lavant : dans l’eau savonneuse, les queues lipophiles s’enfoncent dans la tache de graisse tandis que les têtes hydrophiles restent tournées vers l’eau. Par agitation, la graisse est décollée du tissu et encapsulée dans des sphères appelées MICELLES, qui se repoussent entre elles (charges négatives en surface) et sont entraînées par l’eau de rinçage !"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-27-savon-micelle"
         ]
       },
       {
@@ -113094,7 +113244,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-27-savon-micelle",
+        "titre": "Structure amphiphile de l’ion savon (R—COO⁻) et action dégraissante en micelle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure amphiphile d'un ion savon et formation d'une micelle autour d'une tache de graisse\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mode d’action du savon : ion carboxylate amphiphile (R—COO⁻) et formation de micelles</text>\n\n  <!-- Gauche : Structure d'un ion carboxylate -->\n  <rect x=\"22\" y=\"44\" width=\"332\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"188\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Structure amphiphile de R—COO⁻</text>\n\n  <!-- Queue zigzag lipophile -->\n  <polyline points=\"54,142 74,126 94,158 114,126 134,158 154,126 174,158 194,126 214,142 246,142\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <!-- Tête hydrophile -->\n  <circle cx=\"272\" cy=\"142\" r=\"24\" fill=\"#3B82F6\"/>\n  <text x=\"272\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">COO⁻</text>\n\n  <text x=\"142\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Queue apolaire (chaîne R)</text>\n  <text x=\"142\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Hydrophobe / Lipophile (aime l’huile)</text>\n\n  <text x=\"276\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Tête polaire</text>\n  <text x=\"276\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Hydrophile (aime l’eau)</text>\n\n  <text x=\"188\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Saponification : Corps gras + Soude → Savon + Glycérol</text>\n\n  <!-- Droite : Micelle dans l'eau -->\n  <rect x=\"374\" y=\"44\" width=\"324\" height=\"226\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">2. Micelle emprisonnant la graisse dans l’eau</text>\n\n  <!-- Gouttelette de graisse centrale en (536, 158) -->\n  <circle cx=\"536\" cy=\"158\" r=\"34\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"536\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">Graisse</text>\n\n  <!-- 8 ions savon radiaux autour de la graisse -->\n  <g stroke=\"#E85D3F\" stroke-width=\"2.4\">\n    <line x1=\"536\" y1=\"124\" x2=\"536\" y2=\"96\"/><line x1=\"536\" y1=\"192\" x2=\"536\" y2=\"220\"/>\n    <line x1=\"502\" y1=\"158\" x2=\"474\" y2=\"158\"/><line x1=\"570\" y1=\"158\" x2=\"598\" y2=\"158\"/>\n    <line x1=\"512\" y1=\"134\" x2=\"492\" y2=\"114\"/><line x1=\"560\" y1=\"134\" x2=\"580\" y2=\"114\"/>\n    <line x1=\"512\" y1=\"182\" x2=\"492\" y2=\"202\"/><line x1=\"560\" y1=\"182\" x2=\"580\" y2=\"202\"/>\n  </g>\n  <g fill=\"#3B82F6\">\n    <circle cx=\"536\" cy=\"92\" r=\"8\"/><circle cx=\"536\" cy=\"224\" r=\"8\"/>\n    <circle cx=\"470\" cy=\"158\" r=\"8\"/><circle cx=\"602\" cy=\"158\" r=\"8\"/>\n    <circle cx=\"489\" cy=\"111\" r=\"8\"/><circle cx=\"583\" cy=\"111\" r=\"8\"/>\n    <circle cx=\"489\" cy=\"205\" r=\"8\"/><circle cx=\"583\" cy=\"205\" r=\"8\"/>\n  </g>\n  <text x=\"656\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1D4ED8\">Eau (H₂O)</text>\n  <text x=\"536\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Les têtes COO⁻ tournées vers l’eau entraînent la graisse au rinçage</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans une eau dure (riche en ions Ca²⁺ et Mg²⁺), le savon précipite et mousse mal : les détergents synthétiques évitent ce défaut."
+          },
+          {
+            "num": 2,
+            "label": "Distinguer antiseptique (appliqué sur peau/plaie vivante) et désinfectant (appliqué sur surfaces inertes, ex. eau de Javel)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-28-l2-pollution-air-eau",
@@ -113258,6 +113426,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "Une station d’épuration (ex. Cambérène) nettoie les eaux usées avant leur rejet dans le milieu naturel (ou réutilisation agricole) en 3 phases : (1) Prétraitement physique (dégrillage, dessablage, déshuilage) ; (2) Traitement BIOLOGIQUE (des bactéries aérobies digèrent la matière organique dissoute dans des bassins aérés) ; (3) Clarification finale (séparation des boues activées et de l’eau épurée)."
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-28-traitement-eau-potable"
         ]
       },
       {
@@ -113562,7 +113733,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-28-traitement-eau-potable",
+        "titre": "Les 5 étapes clés du traitement de l’eau potable (ex. usine du lac de Guiers au Sénégal)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les cinq étapes du traitement de l'eau potable\">\n  <defs>\n    <marker id=\"tpc28Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc28Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Chaîne de potabilisation de l’eau : du captage naturel à la distribution au robinet</text>\n\n  <!-- 5 étapes en flux -->\n  <rect x=\"20\" y=\"64\" width=\"114\" height=\"98\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"77\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. Captage</text>\n  <text x=\"77\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Lac de Guiers,</text>\n  <text x=\"77\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">fleuve ou nappe</text>\n  <text x=\"77\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#3B82F6\">Eau brute</text>\n\n  <line x1=\"134\" y1=\"113\" x2=\"156\" y2=\"113\" stroke=\"#3B82F6\" stroke-width=\"2.2\" marker-end=\"url(#tpc28Blue)\"/>\n\n  <rect x=\"162\" y=\"64\" width=\"120\" height=\"98\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.6\"/>\n  <text x=\"222\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">2. Dégrillage &amp;</text>\n  <text x=\"222\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Décantation</text>\n  <text x=\"222\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Retient déchets</text>\n  <text x=\"222\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">+ floculation boues</text>\n\n  <line x1=\"282\" y1=\"113\" x2=\"304\" y2=\"113\" stroke=\"#3B82F6\" stroke-width=\"2.2\" marker-end=\"url(#tpc28Blue)\"/>\n\n  <rect x=\"310\" y=\"64\" width=\"114\" height=\"98\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"367\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">3. Filtration</text>\n  <text x=\"367\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Sable fin &amp;</text>\n  <text x=\"367\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">charbon actif</text>\n  <text x=\"367\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400E\">Eau limpide</text>\n\n  <line x1=\"424\" y1=\"113\" x2=\"446\" y2=\"113\" stroke=\"#0F766E\" stroke-width=\"2.2\" marker-end=\"url(#tpc28Teal)\"/>\n\n  <rect x=\"452\" y=\"64\" width=\"120\" height=\"98\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"512\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">4. Désinfection</text>\n  <text x=\"512\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Ozonation /</text>\n  <text x=\"512\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Chloration</text>\n  <text x=\"512\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">Microbes détruits</text>\n\n  <line x1=\"572\" y1=\"113\" x2=\"594\" y2=\"113\" stroke=\"#0F766E\" stroke-width=\"2.2\" marker-end=\"url(#tpc28Teal)\"/>\n\n  <rect x=\"600\" y=\"64\" width=\"100\" height=\"98\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#1D4ED8\" stroke-width=\"1.8\"/>\n  <text x=\"650\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">5. Château</text>\n  <text x=\"650\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">d’eau</text>\n  <text x=\"650\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Contrôle OMS</text>\n  <text x=\"650\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">Eau potable</text>\n\n  <!-- Bandeau pollution air & eau -->\n  <rect x=\"24\" y=\"184\" width=\"672\" height=\"82\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">Grands enjeux environnementaux au BAC L2</text>\n  <text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Air : Effet de serre (CO₂, CH₄), pluies acides (SO₂, NOₓ), trou d’ozone (CFC), particules fines</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Eau : Eutrophisation (nitrates/phosphates), métaux lourds, hydrocarbures → stations d’épuration (STEP)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une eau limpide n’est pas forcément potable : seule la désinfection (chlore, ozone, UV) élimine les germes pathogènes."
+          },
+          {
+            "num": 2,
+            "label": "Les eaux usées doivent passer en station d’épuration (STEP) avant d’être rejetées dans le milieu naturel."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-philo-01-origines-specificite",

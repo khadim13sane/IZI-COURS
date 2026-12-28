@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Comment appelle-t-on la petite molécule de départ qui s’enchaîne $n$ fois pour former un polymère ?",
-      "options": ["Un isomère", "Un monomère", "Un catalyseur", "Un solvant"],
+      "options": [
+        "Un isomère",
+        "Un monomère",
+        "Un catalyseur",
+        "Un solvant"
+      ],
       "correctIndex": 1,
       "explanation": "Un polymère (macromolécule) est formé par l’enchaînement d’un très grand nombre $n$ de monomères."
     },
     {
       "question": "Lequel de ces plastiques est formé par POLYADDITION de l’éthylène $\\text{CH}_2\\text{=CH}_2$ ?",
-      "options": ["Le PVC", "Le polyéthylène (PE)", "Le polystyrène (PS)", "Le Nylon"],
+      "options": [
+        "Le PVC",
+        "Le polyéthylène (PE)",
+        "Le polystyrène (PS)",
+        "Le Nylon"
+      ],
       "correctIndex": 1,
       "explanation": "$n\\,\\text{CH}_2\\text{=CH}_2 \\to -(\\text{CH}_2\\text{—CH}_2)_n-$ : c’est le polyéthylène (PE)."
     },
     {
       "question": "Parmi les familles suivantes, laquelle peut être fondue et remoulée plusieurs fois (recyclable mécaniquement) ?",
-      "options": ["Les thermodurcissables", "Les thermoplastiques", "La bakélite", "Les cendres"],
+      "options": [
+        "Les thermodurcissables",
+        "Les thermoplastiques",
+        "La bakélite",
+        "Les cendres"
+      ],
       "correctIndex": 1,
       "explanation": "Les thermoplastiques (chaînes linéaires non réticulées) ramollissent à la chaleur et sont recyclables."
     }
@@ -65,6 +80,9 @@
             "- POLYCONDENSATION : réaction entre deux molécules bifonctionnelles (diacide + dialcool $\\to$ polyester PET ; diacide + diamine $\\to$ polyamide Nylon) avec ÉLIMINATION d’une petite molécule (souvent $\\text{H}_2\\text{O}$ ou $\\text{HCl}$)."
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-26-polymerisation-3r"
       ]
     },
     {
@@ -80,13 +98,43 @@
             "Voici les caractéristiques essentielles à retenir pour le BAC L2 :"
           ],
           "tableau": {
-            "headers": ["Plastique (Code)", "Monomère", "Test caractéristique", "Usages courants"],
+            "headers": [
+              "Plastique (Code)",
+              "Monomère",
+              "Test caractéristique",
+              "Usages courants"
+            ],
             "rows": [
-              ["PET (1)", "Diacide + éthylène glycol", "Coule dans l’eau ($d \\approx 1,38$)", "Bouteilles d’eau minérale, fibres polaires"],
-              ["PE (2 / 4)", "Éthylène $\\text{CH}_2\\text{=CH}_2$", "FLOTTE sur l’eau douce ($d \\approx 0,92\\text{–}0,96$)", "Sacs, bidons, flacons, bouchons"],
-              ["PVC (3)", "Chlorure de vinyle $\\text{CH}_2\\text{=CHCl}$", "Test de BELSTEIN (+) : flamme VERTE (présence de $\\text{Cl}$)", "Tuyaux de plomberie, gaines de câbles"],
-              ["PP (5)", "Propène $\\text{CH}_2\\text{=CH—CH}_3$", "Flotte sur l’eau ($d \\approx 0,90$)", "Pare-chocs, pots de yaourt, cordages"],
-              ["PS (6)", "Styrène $\\text{CH}_2\\text{=CH—C}_6\\text{H}_5$", "Soluble dans l’acétone ; coule en eau douce ($d \\approx 1,05$)", "Gobelets, isolant expansé, boîtiers"]
+              [
+                "PET (1)",
+                "Diacide + éthylène glycol",
+                "Coule dans l’eau ($d \\approx 1,38$)",
+                "Bouteilles d’eau minérale, fibres polaires"
+              ],
+              [
+                "PE (2 / 4)",
+                "Éthylène $\\text{CH}_2\\text{=CH}_2$",
+                "FLOTTE sur l’eau douce ($d \\approx 0,92\\text{–}0,96$)",
+                "Sacs, bidons, flacons, bouchons"
+              ],
+              [
+                "PVC (3)",
+                "Chlorure de vinyle $\\text{CH}_2\\text{=CHCl}$",
+                "Test de BELSTEIN (+) : flamme VERTE (présence de $\\text{Cl}$)",
+                "Tuyaux de plomberie, gaines de câbles"
+              ],
+              [
+                "PP (5)",
+                "Propène $\\text{CH}_2\\text{=CH—CH}_3$",
+                "Flotte sur l’eau ($d \\approx 0,90$)",
+                "Pare-chocs, pots de yaourt, cordages"
+              ],
+              [
+                "PS (6)",
+                "Styrène $\\text{CH}_2\\text{=CH—C}_6\\text{H}_5$",
+                "Soluble dans l’acétone ; coule en eau douce ($d \\approx 1,05$)",
+                "Gobelets, isolant expansé, boîtiers"
+              ]
             ]
           }
         },
@@ -234,73 +282,133 @@
   "quiz": [
     {
       "question": "Comment calcule-t-on le degré de polymérisation $n$ ?",
-      "options": ["$M_{\\text{monomère}} / M_{\\text{polymère}}$", "$M_{\\text{polymère}} / M_{\\text{motif}}$", "$M_{\\text{polymère}} \\times M_{\\text{motif}}$", "$M_{\\text{polymère}} - M_{\\text{motif}}$"],
+      "options": [
+        "$M_{\\text{monomère}} / M_{\\text{polymère}}$",
+        "$M_{\\text{polymère}} / M_{\\text{motif}}$",
+        "$M_{\\text{polymère}} \\times M_{\\text{motif}}$",
+        "$M_{\\text{polymère}} - M_{\\text{motif}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$ (nombre de motifs dans la chaîne)."
     },
     {
       "question": "Quelle est la différence majeure entre polyaddition et polycondensation ?",
-      "options": ["La polyaddition élimine de l’eau", "La polycondensation élimine une petite molécule (souvent $\\text{H}_2\\text{O}$), pas la polyaddition", "Il n’y a aucune différence", "La polyaddition ne produit pas de polymère"],
+      "options": [
+        "La polyaddition élimine de l’eau",
+        "La polycondensation élimine une petite molécule (souvent $\\text{H}_2\\text{O}$), pas la polyaddition",
+        "Il n’y a aucune différence",
+        "La polyaddition ne produit pas de polymère"
+      ],
       "correctIndex": 1,
       "explanation": "Polyaddition = ouverture de double liaison sans perte ; Polycondensation = réaction entre deux fonctions avec élimination de $\\text{H}_2\\text{O}$ (ou $\\text{HCl}$)."
     },
     {
       "question": "Quel test identifie la présence de chlore dans le PVC par une flamme VERTE ?",
-      "options": ["Le test à la 2,4-DNPH", "Le test de Belstein", "La liqueur de Fehling", "Le test de flottaison"],
+      "options": [
+        "Le test à la 2,4-DNPH",
+        "Le test de Belstein",
+        "La liqueur de Fehling",
+        "Le test de flottaison"
+      ],
       "correctIndex": 1,
       "explanation": "En chauffant du PVC sur un fil de cuivre, il se forme du chlorure de cuivre colorant la flamme en vert (Belstein)."
     },
     {
       "question": "Quel plastique courant FLOTTE sur l’eau douce ($d < 1$) ?",
-      "options": ["Le PVC", "Le polyéthylène (PE) et le polypropylène (PP)", "Le PET", "Le polystyrène (PS)"],
+      "options": [
+        "Le PVC",
+        "Le polyéthylène (PE) et le polypropylène (PP)",
+        "Le PET",
+        "Le polystyrène (PS)"
+      ],
       "correctIndex": 1,
       "explanation": "PE ($d \\approx 0,94$) et PP ($d \\approx 0,90$) sont moins denses que l’eau et flottent."
     },
     {
       "question": "La bakélite est un plastique qui ne fond pas à la chaleur et carbonise directement. C’est un :",
-      "options": ["Thermoplastique", "Thermodurcissable", "Élastomère naturel", "Textile artificiel"],
+      "options": [
+        "Thermoplastique",
+        "Thermodurcissable",
+        "Élastomère naturel",
+        "Textile artificiel"
+      ],
       "correctIndex": 1,
       "explanation": "Les thermodurcissables ont une structure tridimensionnelle rigide qui ne peut pas fondre."
     },
     {
       "question": "La viscose (obtenue à partir de cellulose de bois modifiée chimiquement) est une fibre :",
-      "options": ["Naturelle", "Artificielle", "Synthétique", "Minérale"],
+      "options": [
+        "Naturelle",
+        "Artificielle",
+        "Synthétique",
+        "Minérale"
+      ],
       "correctIndex": 1,
       "explanation": "Polymère naturel (cellulose) transformé chimiquement = fibre ARTIFICIELLE."
     },
     {
       "question": "Le Nylon (polyamide) et le Tergal (polyester) sont des fibres :",
-      "options": ["Naturelles", "Artificielles", "Synthétiques", "Végétales"],
+      "options": [
+        "Naturelles",
+        "Artificielles",
+        "Synthétiques",
+        "Végétales"
+      ],
       "correctIndex": 2,
       "explanation": "Elles sont entièrement synthétisées à partir de dérivés du pétrole."
     },
     {
       "question": "Quel gaz très toxique et corrosif dégage la combustion du PVC ?",
-      "options": ["$\\text{O}_2$", "$\\text{HCl}$ (chlorure d’hydrogène)", "$\\text{N}_2$", "$\\text{H}_2$"],
+      "options": [
+        "$\\text{O}_2$",
+        "$\\text{HCl}$ (chlorure d’hydrogène)",
+        "$\\text{N}_2$",
+        "$\\text{H}_2$"
+      ],
       "correctIndex": 1,
       "explanation": "Le PVC contient $56,8\\,\\%$ de chlore, libérant du gaz $\\text{HCl}$ acide et toxique en brûlant."
     },
     {
       "question": "Quel plastique se dissout facilement dans l’acétone ?",
-      "options": ["Le PE", "Le polystyrène (PS)", "Le PP", "Le PET"],
+      "options": [
+        "Le PE",
+        "Le polystyrène (PS)",
+        "Le PP",
+        "Le PET"
+      ],
       "correctIndex": 1,
       "explanation": "Le polystyrène (gobelets, polystyrène expansé) se dissout instantanément dans l’acétone."
     },
     {
       "question": "De quelle macromolécule naturelle est principalement composé le coton ?",
-      "options": ["D’amidon", "De cellulose", "De kératine", "De nylon"],
+      "options": [
+        "D’amidon",
+        "De cellulose",
+        "De kératine",
+        "De nylon"
+      ],
       "correctIndex": 1,
       "explanation": "Le coton est composé à plus de $90\\,\\%$ de cellulose pure."
     },
     {
       "question": "Quel est le code de recyclage inscrit sous les bouteilles d’eau minérale en PET ?",
-      "options": ["$1$", "$3$", "$6$", "$7$"],
+      "options": [
+        "$1$",
+        "$3$",
+        "$6$",
+        "$7$"
+      ],
       "correctIndex": 0,
       "explanation": "PET = code $1$ (très facilement recyclable)."
     },
     {
       "question": "Quel monomère donne le PVC par polyaddition ?",
-      "options": ["$\\text{CH}_2\\text{=CH}_2$", "$\\text{CH}_2\\text{=CHCl}$ (chlorure de vinyle)", "$\\text{CH}_2\\text{=CH—CH}_3$", "$\\text{CF}_2\\text{=CF}_2$"],
+      "options": [
+        "$\\text{CH}_2\\text{=CH}_2$",
+        "$\\text{CH}_2\\text{=CHCl}$ (chlorure de vinyle)",
+        "$\\text{CH}_2\\text{=CH—CH}_3$",
+        "$\\text{CF}_2\\text{=CF}_2$"
+      ],
       "correctIndex": 1,
       "explanation": "PVC = Polychlorure de vinyle, issu du chlorure de vinyle $\\text{CH}_2\\text{=CHCl}$."
     }
@@ -314,20 +422,82 @@
     "Textiles : Naturels (coton, laine, soie), Artificiels (viscose = cellulose modifiée), Synthétiques (Nylon, polyester)."
   ],
   "lexique": [
-    { "terme": "Polymère", "definition": "Macromolécule formée par l’enchaînement d’un grand nombre $n$ de motifs identiques." },
-    { "terme": "Degré de polymérisation $n$", "definition": "Nombre moyen de motifs monomères constituant une chaîne polymère." },
-    { "terme": "Thermoplastique", "definition": "Matière plastique qui ramollit à la chaleur de façon réversible et peut être recyclée." },
-    { "terme": "Thermodurcissable", "definition": "Matière plastique réticulée qui ne fond pas à chaud et se décompose avant de fondre." },
-    { "terme": "Test de Belstein", "definition": "Test à la flamme sur fil de cuivre révélant la présence de chlore (flamme verte pour le PVC)." },
-    { "terme": "Fibre artificielle", "definition": "Fibre obtenue par transformation chimique d’un polymère naturel comme la cellulose." }
+    {
+      "terme": "Polymère",
+      "definition": "Macromolécule formée par l’enchaînement d’un grand nombre $n$ de motifs identiques."
+    },
+    {
+      "terme": "Degré de polymérisation $n$",
+      "definition": "Nombre moyen de motifs monomères constituant une chaîne polymère."
+    },
+    {
+      "terme": "Thermoplastique",
+      "definition": "Matière plastique qui ramollit à la chaleur de façon réversible et peut être recyclée."
+    },
+    {
+      "terme": "Thermodurcissable",
+      "definition": "Matière plastique réticulée qui ne fond pas à chaud et se décompose avant de fondre."
+    },
+    {
+      "terme": "Test de Belstein",
+      "definition": "Test à la flamme sur fil de cuivre révélant la présence de chlore (flamme verte pour le PVC)."
+    },
+    {
+      "terme": "Fibre artificielle",
+      "definition": "Fibre obtenue par transformation chimique d’un polymère naturel comme la cellulose."
+    }
   ],
   "flashcards": [
-    { "tag": "Calcul", "front": "Comment calculer le degré de polymérisation $n$ ?", "back": "$n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$." },
-    { "tag": "Tests", "front": "Comment identifier PE, PVC et PS en 3 tests simples ?", "back": "PE : flotte sur l’eau ; PVC : flamme verte (Belstein) ; PS : soluble dans l’acétone." },
-    { "tag": "Thermoplastique", "front": "Quelle est la différence entre un thermoplastique et un thermodurcissable ?", "back": "Thermoplastique fond à chaud (recyclable) ; thermodurcissable ne fond pas (carbonise)." },
-    { "tag": "Textiles", "front": "Citer $1$ fibre naturelle, $1$ artificielle et $1$ synthétique.", "back": "Naturelle : coton (ou laine/soie) ; Artificielle : viscose ; Synthétique : Nylon (ou polyester)." },
-    { "tag": "Polycondensation", "front": "Quelle petite molécule s’élimine lors de la synthèse du PET ou du Nylon ?", "back": "De l’eau ($\\text{H}_2\\text{O}$)." },
-    { "tag": "Environnement", "front": "Pourquoi est-il dangereux de brûler du PVC à l’air libre ?", "back": "Il dégage du chlorure d’hydrogène ($\\text{HCl}$) gazeux très toxique et des dioxines." }
+    {
+      "tag": "Calcul",
+      "front": "Comment calculer le degré de polymérisation $n$ ?",
+      "back": "$n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}}$."
+    },
+    {
+      "tag": "Tests",
+      "front": "Comment identifier PE, PVC et PS en 3 tests simples ?",
+      "back": "PE : flotte sur l’eau ; PVC : flamme verte (Belstein) ; PS : soluble dans l’acétone."
+    },
+    {
+      "tag": "Thermoplastique",
+      "front": "Quelle est la différence entre un thermoplastique et un thermodurcissable ?",
+      "back": "Thermoplastique fond à chaud (recyclable) ; thermodurcissable ne fond pas (carbonise)."
+    },
+    {
+      "tag": "Textiles",
+      "front": "Citer $1$ fibre naturelle, $1$ artificielle et $1$ synthétique.",
+      "back": "Naturelle : coton (ou laine/soie) ; Artificielle : viscose ; Synthétique : Nylon (ou polyester)."
+    },
+    {
+      "tag": "Polycondensation",
+      "front": "Quelle petite molécule s’élimine lors de la synthèse du PET ou du Nylon ?",
+      "back": "De l’eau ($\\text{H}_2\\text{O}$)."
+    },
+    {
+      "tag": "Environnement",
+      "front": "Pourquoi est-il dangereux de brûler du PVC à l’air libre ?",
+      "back": "Il dégage du chlorure d’hydrogène ($\\text{HCl}$) gazeux très toxique et des dioxines."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-26-polymerisation-3r",
+      "titre": "Polymérisation par polyaddition (éthylène → polyéthylène) et règle des 3 R",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Polymérisation de l'éthylène en polyéthylène et principe des 3 R\">\n  <defs>\n    <marker id=\"tpc26Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Polyaddition : ouverture de la double liaison C=C d’un monomère en chaîne polymère</text>\n\n  <!-- Réaction de polymérisation -->\n  <rect x=\"24\" y=\"44\" width=\"672\" height=\"114\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <rect x=\"48\" y=\"66\" width=\"210\" height=\"54\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"153\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1D4ED8\">n  CH₂ = CH₂</text>\n  <text x=\"153\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Monomère : Éthylène (M₀ = 28 g/mol)</text>\n\n  <line x1=\"268\" y1=\"93\" x2=\"366\" y2=\"93\" stroke=\"#0F766E\" stroke-width=\"3\" marker-end=\"url(#tpc26Teal)\"/>\n  <text x=\"317\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Polyaddition</text>\n  <text x=\"317\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(P, T, catalyseur)</text>\n\n  <rect x=\"376\" y=\"66\" width=\"296\" height=\"54\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"524\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F766E\">—( CH₂ — CH₂ )ₙ—</text>\n  <text x=\"524\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Polymère : Polyéthylène (PE) · Motif de répétition</text>\n  <text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Indice (degré) de polymérisation : n = M(polymère) / M(monomère)</text>\n\n  <!-- 3 cartes : Thermoplastiques, Tests, 3 R -->\n  <rect x=\"24\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"130\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Plastiques usuels</text>\n  <text x=\"38\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PE / PP : flottent sur l’eau</text>\n  <text x=\"38\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PVC : flamme verte (Chlore)</text>\n  <text x=\"38\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• PS : soluble dans l’acétone</text>\n\n  <rect x=\"254\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\"/>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400E\">Fibres textiles</text>\n  <text x=\"268\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Naturelles : coton, laine, soie</text>\n  <text x=\"268\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Artificielles : viscose (cellulose)</text>\n  <text x=\"268\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Synthétiques : nylon, polyester</text>\n\n  <rect x=\"484\" y=\"174\" width=\"212\" height=\"96\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\"/>\n  <text x=\"590\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Gestion : Règle des 3 R</text>\n  <text x=\"498\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">1. Réduire à la source</text>\n  <text x=\"498\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">2. Réutiliser (sacs durables)</text>\n  <text x=\"498\" y=\"254\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">3. Recycler (tri sélectif)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un thermoplastique (PE, PVC, PET) ramollit à la chaleur et peut être recyclé ; un thermodurcissable ne fond pas."
+        },
+        {
+          "num": 2,
+          "label": "Au Sénégal, la loi interdit les sachets plastiques de faible micronnage pour limiter la pollution."
+        }
+      ]
+    }
+  ]
 }

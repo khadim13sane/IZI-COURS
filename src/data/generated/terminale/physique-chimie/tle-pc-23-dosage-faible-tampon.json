@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
-      "options": ["Inférieur à $7$", "Égal à $7$", "Supérieur à $7$ (milieu basique)", "Égal au $\\text{p}K_a$"],
+      "options": [
+        "Inférieur à $7$",
+        "Égal à $7$",
+        "Supérieur à $7$ (milieu basique)",
+        "Égal au $\\text{p}K_a$"
+      ],
       "correctIndex": 2,
       "explanation": "À l’équivalence, tout l’acide $\\text{AH}$ est transformé en sa base faible conjuguée $\\text{A}^-$, qui rend le milieu BASIQUE ($\\text{pH}_E > 7$)."
     },
     {
       "question": "À la demi-équivalence ($V_b = \\frac{V_{bE}}{2}$) du dosage d’un acide faible par une base forte, que vaut le $\\text{pH}$ ?",
-      "options": ["$7,0$", "$\\text{p}K_a$", "$\\frac{1}{2}\\text{p}K_a$", "$14 - \\text{p}K_a$"],
+      "options": [
+        "$7,0$",
+        "$\\text{p}K_a$",
+        "$\\frac{1}{2}\\text{p}K_a$",
+        "$14 - \\text{p}K_a$"
+      ],
       "correctIndex": 1,
       "explanation": "À la demi-équivalence, $[\\text{AH}] = [\\text{A}^-]$, donc $\\text{pH} = \\text{p}K_a + \\log(1) = \\text{p}K_a$ !"
     },
     {
       "question": "Quel indicateur coloré convient le mieux pour doser de l’acide éthanoïque par de la soude ($\\text{pH}_E \\approx 8,7$) ?",
-      "options": ["L’hélianthine ($3,1\\text{–}4,4$)", "La phénolphtaléine ($8,2\\text{–}10,0$)", "Le BBT ($6,0\\text{–}7,6$)", "Aucun"],
+      "options": [
+        "L’hélianthine ($3,1\\text{–}4,4$)",
+        "La phénolphtaléine ($8,2\\text{–}10,0$)",
+        "Le BBT ($6,0\\text{–}7,6$)",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "La phénolphtaléine ($8,2\\text{–}10,0$) encadre parfaitement $\\text{pH}_E \\approx 8,7$."
     }
@@ -75,6 +90,9 @@
             "conclusion": "Par la relation de Henderson : $\\text{pH} = \\text{p}K_a + \\log(1) = \\text{p}K_a$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-23-dosage-faible-fort"
       ]
     },
     {
@@ -90,11 +108,31 @@
             "Ce tableau de synthèse vous permet de reconnaître instantanément le type de dosage à partir d’une courbe :"
           ],
           "tableau": {
-            "headers": ["Type de dosage", "Points d’inflexion", "$\\text{pH}_E$ à $25\\,^\\circ\\text{C}$", "Indicateur coloré adapté"],
+            "headers": [
+              "Type de dosage",
+              "Points d’inflexion",
+              "$\\text{pH}_E$ à $25\\,^\\circ\\text{C}$",
+              "Indicateur coloré adapté"
+            ],
             "rows": [
-              ["Acide fort + Base forte", "$1$ seul ($E$)", "$\\text{pH}_E = 7,0$", "BBT ($6,0\\text{–}7,6$)"],
-              ["Acide faible + Base forte", "$2$ ($E_{1/2}$ et $E$)", "$\\text{pH}_E > 7$ (basique)", "Phénolphtaléine ($8,2\\text{–}10,0$)"],
-              ["Base faible + Acide fort", "$2$ ($E_{1/2}$ et $E$)", "$\\text{pH}_E < 7$ (acide)", "Hélianthine ($3,1\\text{–}4,4$) ou rouge de méthyle"]
+              [
+                "Acide fort + Base forte",
+                "$1$ seul ($E$)",
+                "$\\text{pH}_E = 7,0$",
+                "BBT ($6,0\\text{–}7,6$)"
+              ],
+              [
+                "Acide faible + Base forte",
+                "$2$ ($E_{1/2}$ et $E$)",
+                "$\\text{pH}_E > 7$ (basique)",
+                "Phénolphtaléine ($8,2\\text{–}10,0$)"
+              ],
+              [
+                "Base faible + Acide fort",
+                "$2$ ($E_{1/2}$ et $E$)",
+                "$\\text{pH}_E < 7$ (acide)",
+                "Hélianthine ($3,1\\text{–}4,4$) ou rouge de méthyle"
+              ]
             ]
           }
         },
@@ -245,73 +283,133 @@
   "quiz": [
     {
       "question": "Combien de points d’inflexion possède la courbe de dosage d’un acide faible par une base forte ?",
-      "options": ["$1$", "$2$ (demi-équivalence et équivalence)", "$3$", "$0$"],
+      "options": [
+        "$1$",
+        "$2$ (demi-équivalence et équivalence)",
+        "$3$",
+        "$0$"
+      ],
       "correctIndex": 1,
       "explanation": "La courbe présente un point d’inflexion en $E_{1/2}$ (zone tampon) et un second en $E$ (saut de pH)."
     },
     {
       "question": "Lors du dosage d’une base FAIBLE par un acide FORT, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
-      "options": ["Supérieur à $7$", "Égal à $7$", "Inférieur à $7$ (milieu acide)", "Égal à $14$"],
+      "options": [
+        "Supérieur à $7$",
+        "Égal à $7$",
+        "Inférieur à $7$ (milieu acide)",
+        "Égal à $14$"
+      ],
       "correctIndex": 2,
       "explanation": "À l’équivalence, il reste l’acide faible conjugué $\\text{BH}^+$, donc $\\text{pH}_E < 7$."
     },
     {
       "question": "À la demi-équivalence d’un dosage acide faible / base forte, quel rapport vaut $1$ ?",
-      "options": ["$\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$", "$\\frac{[\\text{A}^-]}{[\\text{AH}]}$", "$\\frac{V_b}{V_a}$", "$\\frac{C_b}{C_a}$"],
+      "options": [
+        "$\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$",
+        "$\\frac{[\\text{A}^-]}{[\\text{AH}]}$",
+        "$\\frac{V_b}{V_a}$",
+        "$\\frac{C_b}{C_a}$"
+      ],
       "correctIndex": 1,
       "explanation": "La moitié de $\\text{AH}$ est convertie en $\\text{A}^-$, donc $[\\text{A}^-] = [\\text{AH}]$ et $\\text{pH} = \\text{p}K_a$."
     },
     {
       "question": "Que devient le $\\text{pH}$ d’une solution tampon lorsqu’on la dilue modérément (par exemple $2$ fois) ?",
-      "options": ["Il augmente de $+0,3$", "Il diminue de $-0,3$", "Il reste pratiquement INCHANGÉ", "Il devient égal à $7$"],
+      "options": [
+        "Il augmente de $+0,3$",
+        "Il diminue de $-0,3$",
+        "Il reste pratiquement INCHANGÉ",
+        "Il devient égal à $7$"
+      ],
       "correctIndex": 2,
       "explanation": "Le rapport $\\frac{[\\text{A}^-]}{[\\text{AH}]}$ ne change pas lors d’une dilution modérée, donc $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$ reste constant."
     },
     {
       "question": "Pour préparer une solution tampon de $\\text{pH} = 4,8$ à partir de $\\text{CH}_3\\text{COOH}$ ($C$) et de $\\text{NaOH}$ ($C$), quel rapport des volumes faut-il ?",
-      "options": ["$V_a = V_b$", "$V_a = 2 V_b$", "$V_b = 2 V_a$", "$V_a = 10 V_b$"],
+      "options": [
+        "$V_a = V_b$",
+        "$V_a = 2 V_b$",
+        "$V_b = 2 V_a$",
+        "$V_a = 10 V_b$"
+      ],
       "correctIndex": 1,
       "explanation": "Il faut se placer à la demi-équivalence : $n_b = \\frac{1}{2}n_a \\implies V_a = 2 V_b$."
     },
     {
       "question": "Quelle est l’équation de la réaction de dosage d’un acide faible $\\text{AH}$ par la soude ?",
-      "options": ["$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$", "$\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$", "$\\text{AH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{A}^- + \\text{H}_3\\text{O}^+$", "$\\text{A}^- + \\text{H}_3\\text{O}^+ \\to \\text{AH} + \\text{H}_2\\text{O}$"],
+      "options": [
+        "$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$",
+        "$\\text{AH} + \\text{OH}^- \\to \\text{A}^- + \\text{H}_2\\text{O}$",
+        "$\\text{AH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{A}^- + \\text{H}_3\\text{O}^+$",
+        "$\\text{A}^- + \\text{H}_3\\text{O}^+ \\to \\text{AH} + \\text{H}_2\\text{O}$"
+      ],
       "correctIndex": 1,
       "explanation": "L’espèce majoritaire en solution est $\\text{AH}$ : elle réagit totalement avec $\\text{OH}^-$."
     },
     {
       "question": "Si l’on dose $20\\text{ mL}$ d’acide faible ($C_a$) par $\\text{NaOH}$ ($C_b$), la relation à l’équivalence est :",
-      "options": ["$C_a V_a = 2 C_b V_{bE}$", "$C_a V_a = C_b V_{bE}$", "$C_a V_a = \\frac{1}{2} C_b V_{bE}$", "$C_a + V_a = C_b + V_{bE}$"],
+      "options": [
+        "$C_a V_a = 2 C_b V_{bE}$",
+        "$C_a V_a = C_b V_{bE}$",
+        "$C_a V_a = \\frac{1}{2} C_b V_{bE}$",
+        "$C_a + V_a = C_b + V_{bE}$"
+      ],
       "correctIndex": 1,
       "explanation": "La stœchiométrie étant $1:1$, on a toujours $C_a V_a = C_b V_{bE}$ (comme pour un acide fort !)."
     },
     {
       "question": "Quel est le rôle principal d’une solution tampon en laboratoire ?",
-      "options": ["Colorer les solutions", "Maintenir un $\\text{pH}$ constant et étalonner les pH-mètres", "Accélérer les réactions", "Précipiter les ions"],
+      "options": [
+        "Colorer les solutions",
+        "Maintenir un $\\text{pH}$ constant et étalonner les pH-mètres",
+        "Accélérer les réactions",
+        "Précipiter les ions"
+      ],
       "correctIndex": 1,
       "explanation": "Les solutions tampons servent à étalonner les pH-mètres et à maintenir le $\\text{pH}$ constant dans un milieu réactionnel."
     },
     {
       "question": "Dans quel intervalle de $\\text{pH}$ autour de $\\text{p}K_a$ un couple $\\text{AH}/\\text{A}^-$ exerce-t-il un bon effet tampon ?",
-      "options": ["$[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$", "$[0 ; 14]$", "$[6 ; 8]$ uniquement", "$\\text{pH} > 10$"],
+      "options": [
+        "$[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$",
+        "$[0 ; 14]$",
+        "$[6 ; 8]$ uniquement",
+        "$\\text{pH} > 10$"
+      ],
       "correctIndex": 0,
       "explanation": "L’effet tampon est efficace tant que les deux espèces coexistent notablement, soit $\\text{p}K_a - 1 \\le \\text{pH} \\le \\text{p}K_a + 1$."
     },
     {
       "question": "Pourquoi le saut de $\\text{pH}$ à l’équivalence est-il moins grand pour un acide faible que pour un acide fort ?",
-      "options": ["Parce que la réaction est lente", "Parce que le $\\text{pH}$ avant l’équivalence est plus élevé (zone tampon)", "Parce que $V_{bE}$ est différent", "Parce que $\\text{pH}_E = 7$"],
+      "options": [
+        "Parce que la réaction est lente",
+        "Parce que le $\\text{pH}$ avant l’équivalence est plus élevé (zone tampon)",
+        "Parce que $V_{bE}$ est différent",
+        "Parce que $\\text{pH}_E = 7$"
+      ],
       "correctIndex": 1,
       "explanation": "Le $\\text{pH}$ démarre plus haut (autour de $\\text{p}K_a$) avant le saut, donc l’amplitude du saut est réduite."
     },
     {
       "question": "Lequel de ces couples choisir pour préparer un tampon à $\\text{pH} = 9,0$ ?",
-      "options": ["$\\text{HCOOH}/\\text{HCOO}^-$ ($\\text{p}K_a = 3,8$)", "$\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-$ ($\\text{p}K_a = 4,8$)", "$\\text{NH}_4^+/\\text{NH}_3$ ($\\text{p}K_a = 9,2$)", "$\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}$ ($0$)"],
+      "options": [
+        "$\\text{HCOOH}/\\text{HCOO}^-$ ($\\text{p}K_a = 3,8$)",
+        "$\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-$ ($\\text{p}K_a = 4,8$)",
+        "$\\text{NH}_4^+/\\text{NH}_3$ ($\\text{p}K_a = 9,2$)",
+        "$\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}$ ($0$)"
+      ],
       "correctIndex": 2,
       "explanation": "On choisit toujours le couple dont le $\\text{p}K_a$ est le plus proche du $\\text{pH}$ visé ($9,2 \\approx 9,0$)."
     },
     {
       "question": "Peut-on préparer une solution tampon en mélangeant un acide FORT ($\\text{HCl}$) et une base FORTE ($\\text{NaOH}$) ?",
-      "options": ["Oui", "Non, jamais (il faut obligatoirement un couple acide/base FAIBLE)", "Seulement à $0\\,^\\circ\\text{C}$", "Seulement si $V_a = 2 V_b$"],
+      "options": [
+        "Oui",
+        "Non, jamais (il faut obligatoirement un couple acide/base FAIBLE)",
+        "Seulement à $0\\,^\\circ\\text{C}$",
+        "Seulement si $V_a = 2 V_b$"
+      ],
       "correctIndex": 1,
       "explanation": "Un mélange acide fort + base forte ne possède aucune réserve d’acide ou de base faible conjuguée."
     }
@@ -325,20 +423,82 @@
     "Calcul théorique de $\\text{pH}_E$ (acide faible) : $\\text{pH}_E = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_E)$ avec $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$."
   ],
   "lexique": [
-    { "terme": "Demi-équivalence", "definition": "Point du dosage où $V_{\\text{versé}} = \\frac{V_E}{2}$, vérifiant $[\\text{AH}] = [\\text{A}^-]$ et $\\text{pH} = \\text{p}K_a$." },
-    { "terme": "Solution tampon", "definition": "Solution contenant un acide faible et sa base conjuguée en quantités voisines, dont le $\\text{pH}$ résiste aux perturbations." },
-    { "terme": "Effet tampon", "definition": "Quasi-invariance du $\\text{pH}$ lors d’une dilution modérée ou d’un ajout modéré d’acide ou de base fort." },
-    { "terme": "Zone tampon", "definition": "Domaine $[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$ autour de la demi-équivalence où la courbe $\\text{pH} = f(V)$ est presque plate." },
-    { "terme": "Point d’inflexion", "definition": "Point où la courbe change de concavité (il y en a $2$ pour le dosage d’un faible)." },
-    { "terme": "Réaction support de dosage", "definition": "Réaction rapide, totale et unique utilisée pour déterminer une concentration inconnue." }
+    {
+      "terme": "Demi-équivalence",
+      "definition": "Point du dosage où $V_{\\text{versé}} = \\frac{V_E}{2}$, vérifiant $[\\text{AH}] = [\\text{A}^-]$ et $\\text{pH} = \\text{p}K_a$."
+    },
+    {
+      "terme": "Solution tampon",
+      "definition": "Solution contenant un acide faible et sa base conjuguée en quantités voisines, dont le $\\text{pH}$ résiste aux perturbations."
+    },
+    {
+      "terme": "Effet tampon",
+      "definition": "Quasi-invariance du $\\text{pH}$ lors d’une dilution modérée ou d’un ajout modéré d’acide ou de base fort."
+    },
+    {
+      "terme": "Zone tampon",
+      "definition": "Domaine $[\\text{p}K_a - 1 ; \\text{p}K_a + 1]$ autour de la demi-équivalence où la courbe $\\text{pH} = f(V)$ est presque plate."
+    },
+    {
+      "terme": "Point d’inflexion",
+      "definition": "Point où la courbe change de concavité (il y en a $2$ pour le dosage d’un faible)."
+    },
+    {
+      "terme": "Réaction support de dosage",
+      "definition": "Réaction rapide, totale et unique utilisée pour déterminer une concentration inconnue."
+    }
   ],
   "flashcards": [
-    { "tag": "Demi-équivalence", "front": "Comment lire le $\\text{p}K_a$ sur une courbe de dosage acide faible / base forte ?", "back": "C’est l’ordonnée $\\text{pH}$ correspondant à l’abscisse $V_b = \\frac{V_{bE}}{2}$." },
-    { "tag": "Indicateurs", "front": "Quels indicateurs choisir pour : (1) fort+fort ; (2) acide faible+base forte ; (3) base faible+acide fort ?", "back": "(1) BBT ($\\text{pH}_E = 7$) ; (2) Phénolphtaléine ($\\text{pH}_E > 7$) ; (3) Hélianthine ($\\text{pH}_E < 7$)." },
-    { "tag": "Tampon", "front": "Quelles sont les $3$ façons de préparer une solution tampon ?", "back": "1) $\\text{AH} + \\text{A}^-$ (1:1) ; 2) $\\text{AH} + \\text{OH}^-$ (2:1) ; 3) $\\text{B} + \\text{H}_3\\text{O}^+$ (2:1)." },
-    { "tag": "Propriétés", "front": "Quelles sont les $3$ propriétés d’une solution tampon ?", "back": "Son $\\text{pH}$ varie très peu par : 1) ajout modéré d’acide fort ; 2) ajout modéré de base forte ; 3) dilution modérée." },
-    { "tag": "Équivalence", "front": "Pourquoi $\\text{pH}_E > 7$ lors du dosage de $\\text{CH}_3\\text{COOH}$ par $\\text{NaOH}$ ?", "back": "Parce qu’à l’équivalence la solution contient la base faible $\\text{CH}_3\\text{COO}^-$." },
-    { "tag": "Piège", "front": "Dans $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$, que ne faut-il jamais oublier au dénominateur ?", "back": "La somme des DEUX volumes $V_a + V_{bE}$ !" }
+    {
+      "tag": "Demi-équivalence",
+      "front": "Comment lire le $\\text{p}K_a$ sur une courbe de dosage acide faible / base forte ?",
+      "back": "C’est l’ordonnée $\\text{pH}$ correspondant à l’abscisse $V_b = \\frac{V_{bE}}{2}$."
+    },
+    {
+      "tag": "Indicateurs",
+      "front": "Quels indicateurs choisir pour : (1) fort+fort ; (2) acide faible+base forte ; (3) base faible+acide fort ?",
+      "back": "(1) BBT ($\\text{pH}_E = 7$) ; (2) Phénolphtaléine ($\\text{pH}_E > 7$) ; (3) Hélianthine ($\\text{pH}_E < 7$)."
+    },
+    {
+      "tag": "Tampon",
+      "front": "Quelles sont les $3$ façons de préparer une solution tampon ?",
+      "back": "1) $\\text{AH} + \\text{A}^-$ (1:1) ; 2) $\\text{AH} + \\text{OH}^-$ (2:1) ; 3) $\\text{B} + \\text{H}_3\\text{O}^+$ (2:1)."
+    },
+    {
+      "tag": "Propriétés",
+      "front": "Quelles sont les $3$ propriétés d’une solution tampon ?",
+      "back": "Son $\\text{pH}$ varie très peu par : 1) ajout modéré d’acide fort ; 2) ajout modéré de base forte ; 3) dilution modérée."
+    },
+    {
+      "tag": "Équivalence",
+      "front": "Pourquoi $\\text{pH}_E > 7$ lors du dosage de $\\text{CH}_3\\text{COOH}$ par $\\text{NaOH}$ ?",
+      "back": "Parce qu’à l’équivalence la solution contient la base faible $\\text{CH}_3\\text{COO}^-$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dans $C_E = \\frac{C_a V_a}{V_a + V_{bE}}$, que ne faut-il jamais oublier au dénominateur ?",
+      "back": "La somme des DEUX volumes $V_a + V_{bE}$ !"
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-23-dosage-faible-fort",
+      "titre": "Courbe de dosage d’un acide faible (AH) par une base forte (NaOH) : demi-équivalence et équivalence",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de dosage d'un acide faible par une base forte avec demi-équivalence pH = pKa et pH_E supérieur à 7\">\n  <defs>\n    <marker id=\"tpc23Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dosage acide faible / base forte : 2 points d’inflexion (E₁/₂ à pH = pKa et E à pH_E &gt; 7)</text>\n\n  <!-- Axes : O(88, 248) -->\n  <line x1=\"68\" y1=\"248\" x2=\"434\" y2=\"248\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc23Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc23Dark)\"/>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Vb</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Zone tampon surlignée autour de VE/2 = 178 -->\n  <rect x=\"132\" y=\"162\" width=\"92\" height=\"38\" rx=\"6\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"178\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">Zone tampon</text>\n\n  <!-- Courbe acide faible + base forte : pH0(88,208) -> demi-eq(178,180) -> eq(268,126) -> plateau(416,74) -->\n  <path d=\"M88 208 C110 190 140 184 178 180 C226 175 256 168 264 146 C268 134 270 112 276 96 C292 82 346 76 416 74\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n\n  <!-- Demi-équivalence E1/2 (178, 180) -->\n  <line x1=\"88\" y1=\"180\" x2=\"178\" y2=\"180\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"178\" y1=\"180\" x2=\"178\" y2=\"248\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"178\" cy=\"180\" r=\"5\" fill=\"#0F766E\"/>\n  <text x=\"80\" y=\"184\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa</text>\n  <text x=\"178\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">V_E / 2</text>\n\n  <!-- Équivalence E (268, 126) -> pH_E > 7 (ex. 8,5) -->\n  <line x1=\"88\" y1=\"126\" x2=\"268\" y2=\"126\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"268\" y1=\"126\" x2=\"268\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"268\" cy=\"126\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"80\" y=\"130\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">pH_E</text>\n  <text x=\"268\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">V_E</text>\n  <text x=\"278\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E (pH_E &gt; 7)</text>\n\n  <!-- Encadré propriétés tampon & équivalence -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Points clés au BAC</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• À la demi-équivalence (V_E/2) :</text>\n  <text x=\"486\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[AH] = [A⁻]  ⇒  pH = pKa</text>\n  <text x=\"486\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Solution tampon (pH peu sensible)</text>\n  <line x1=\"476\" y1=\"158\" x2=\"684\" y2=\"158\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• À l’équivalence E (CaVa = CbV_E) :</text>\n  <text x=\"486\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Il reste la base faible A⁻ ⇒ pH_E &gt; 7</text>\n  <text x=\"486\" y=\"222\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">Indicateur : Phénolphtaléine (8,2–10)</text>\n  <text x=\"486\" y=\"242\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Base faible + HCl ⇒ pH_E &lt; 7)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À la demi-équivalence (Vb = V_E/2), la solution est un mélange équimolaire AH/A⁻ (solution tampon) dont le pH vaut exactement pKa."
+        },
+        {
+          "num": 2,
+          "label": "À l’équivalence du dosage d’un acide faible par une base forte, le milieu est basique (pH_E > 7) à cause de la base conjuguée A⁻."
+        }
+      ]
+    }
+  ]
 }

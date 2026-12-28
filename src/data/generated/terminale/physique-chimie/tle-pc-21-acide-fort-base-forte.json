@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
-      "options": ["$12$", "$2$", "$7$", "$1$"],
+      "options": [
+        "$12$",
+        "$2$",
+        "$7$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{HCl}$ est un monoacide fort : $\\text{pH} = -\\log(10^{-2}) = 2,0$."
     },
     {
       "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
-      "options": ["$3$", "$11$", "$14$", "$7$"],
+      "options": [
+        "$3$",
+        "$11$",
+        "$14$",
+        "$7$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{NaOH}$ est une monobase forte : $\\text{pH} = 14 + \\log(10^{-3}) = 14 - 3 = 11,0$."
     },
     {
       "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,^\\circ\\text{C}$ ?",
-      "options": ["$\\text{pH}_E < 7$", "$\\text{pH}_E = 7,0$ (neutre)", "$\\text{pH}_E > 7$", "Dépend de $C_a$"],
+      "options": [
+        "$\\text{pH}_E < 7$",
+        "$\\text{pH}_E = 7,0$ (neutre)",
+        "$\\text{pH}_E > 7$",
+        "Dépend de $C_a$"
+      ],
       "correctIndex": 1,
       "explanation": "À l’équivalence, il ne reste que de l’eau et des ions spectateurs (ex. $\\text{Na}^+, \\text{Cl}^-$) : la solution est neutre ($\\text{pH}_E = 7,0$)."
     }
@@ -134,6 +149,9 @@
             "\\text{Équivalence (monoacide / monobase) : } C_a V_a = C_b V_{bE}, \\qquad \\text{pH}_E = 7,0"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-21-dosage-fort-fort"
       ]
     },
     {
@@ -235,73 +253,133 @@
   "quiz": [
     {
       "question": "Quel est le $\\text{pH}$ d’une solution d’acide nitrique $\\text{HNO}_3$ à $C_a = 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
-      "options": ["$10$", "$4$", "$7$", "$3$"],
+      "options": [
+        "$10$",
+        "$4$",
+        "$7$",
+        "$3$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{HNO}_3$ est un monoacide fort : $\\text{pH} = -\\log(10^{-4}) = 4,0$."
     },
     {
       "question": "Si on dilue $10$ fois une solution de soude de $\\text{pH} = 12,0$, quel est le nouveau $\\text{pH}$ ?",
-      "options": ["$13,0$", "$11,0$", "$1,2$", "$6,0$"],
+      "options": [
+        "$13,0$",
+        "$11,0$",
+        "$1,2$",
+        "$6,0$"
+      ],
       "correctIndex": 1,
       "explanation": "Diluer $10$ fois une base forte diminue son $\\text{pH}$ de $1$ unité : $12,0 - 1 = 11,0$."
     },
     {
       "question": "Quelle est l’équation bilan réduite du dosage de $\\text{HCl}$ par $\\text{NaOH}$ ?",
-      "options": ["$\\text{Na}^+ + \\text{Cl}^- \\to \\text{NaCl}$", "$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$", "$\\text{HCl} + \\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{Cl}^-$", "$2\\,\\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{OH}^-$"],
+      "options": [
+        "$\\text{Na}^+ + \\text{Cl}^- \\to \\text{NaCl}$",
+        "$\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$",
+        "$\\text{HCl} + \\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{Cl}^-$",
+        "$2\\,\\text{H}_2\\text{O} \\to \\text{H}_3\\text{O}^+ + \\text{OH}^-$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{Na}^+$ et $\\text{Cl}^-$ sont spectateurs : seule se produit $\\text{H}_3\\text{O}^+ + \\text{OH}^- \\to 2\\,\\text{H}_2\\text{O}$."
     },
     {
       "question": "Combien de points d’inflexion possède la courbe de dosage d’un acide fort par une base forte ?",
-      "options": ["$0$", "$1$ (le point d’équivalence $E$)", "$2$", "$3$"],
+      "options": [
+        "$0$",
+        "$1$ (le point d’équivalence $E$)",
+        "$2$",
+        "$3$"
+      ],
       "correctIndex": 1,
       "explanation": "Contrairement au dosage d’un acide faible (2 points d’inflexion), il n’y a qu’UN seul point d’inflexion en $E$."
     },
     {
       "question": "Quel est le meilleur indicateur coloré pour le dosage $\\text{HCl} + \\text{NaOH}$ ?",
-      "options": ["Hélianthine ($3,1\\text{–}4,4$)", "BBT ($6,0\\text{–}7,6$)", "Aucun", "Amidon"],
+      "options": [
+        "Hélianthine ($3,1\\text{–}4,4$)",
+        "BBT ($6,0\\text{–}7,6$)",
+        "Aucun",
+        "Amidon"
+      ],
       "correctIndex": 1,
       "explanation": "Le BBT encadre exactement $\\text{pH}_E = 7,0$."
     },
     {
       "question": "Quel est le $\\text{pH}$ d’une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ à $C = 5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
-      "options": ["$2,3$", "$2,0$", "$3,0$", "$12,0$"],
+      "options": [
+        "$2,3$",
+        "$2,0$",
+        "$3,0$",
+        "$12,0$"
+      ],
       "correctIndex": 1,
       "explanation": "Diacide fort : $[\\text{H}_3\\text{O}^+] = 2C = 10^{-2} \\implies \\text{pH} = 2,0$."
     },
     {
       "question": "Dans quel domaine de concentration la formule $\\text{pH} = -\\log C_a$ est-elle valable pour un monoacide fort ?",
-      "options": ["$C_a \\le 10^{-7}$", "$10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$", "Toutes les concentrations", "$C_a > 1\\text{ mol}\\cdot\\text{L}^{-1}$"],
+      "options": [
+        "$C_a \\le 10^{-7}$",
+        "$10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$",
+        "Toutes les concentrations",
+        "$C_a > 1\\text{ mol}\\cdot\\text{L}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "En dessous de $10^{-6}$, l’eau n’est plus négligeable ; au-dessus de $10^{-1}$, les interactions ioniques modifient l’activité."
     },
     {
       "question": "Une solution de $\\text{HCl}$ à $C_a = 10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH}$ :",
-      "options": ["Égal à $8,0$", "Légèrement inférieur à $7,0$ ($\\approx 6,98$)", "Égal à $6,0$", "Égal à $14,0$"],
+      "options": [
+        "Égal à $8,0$",
+        "Légèrement inférieur à $7,0$ ($\\approx 6,98$)",
+        "Égal à $6,0$",
+        "Égal à $14,0$"
+      ],
       "correctIndex": 1,
       "explanation": "Une solution acide ne devient jamais basique par dilution : son $\\text{pH}$ tend vers $7^-$."
     },
     {
       "question": "Lors du dosage de $20\\text{ mL}$ de $\\text{HCl}$ par $\\text{NaOH}$ à $0,1\\text{ mol}\\cdot\\text{L}^{-1}$, l’équivalence a lieu à $V_{bE} = 10\\text{ mL}$. Quelle est $C_a$ ?",
-      "options": ["$0,20\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,05\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,10\\text{ mol}\\cdot\\text{L}^{-1}$", "$0,02\\text{ mol}\\cdot\\text{L}^{-1}$"],
+      "options": [
+        "$0,20\\text{ mol}\\cdot\\text{L}^{-1}$",
+        "$0,05\\text{ mol}\\cdot\\text{L}^{-1}$",
+        "$0,10\\text{ mol}\\cdot\\text{L}^{-1}$",
+        "$0,02\\text{ mol}\\cdot\\text{L}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "$C_a = \\frac{C_b V_{bE}}{V_a} = \\frac{0,1 \\times 10}{20} = 0,05\\text{ mol}\\cdot\\text{L}^{-1}$."
     },
     {
       "question": "Laquelle de ces espèces est une base forte ?",
-      "options": ["$\\text{NH}_3$", "$\\text{NaOH}$ (hydroxyde de sodium)", "$\\text{CH}_3\\text{COOH}$", "$\\text{HCl}$"],
+      "options": [
+        "$\\text{NH}_3$",
+        "$\\text{NaOH}$ (hydroxyde de sodium)",
+        "$\\text{CH}_3\\text{COOH}$",
+        "$\\text{HCl}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{NaOH}$ et $\\text{KOH}$ sont des bases fortes totalement dissociées en $\\text{OH}^-$."
     },
     {
       "question": "Lorsqu’on dose $\\text{HCl}$ par $\\text{NaOH}$ ($C_b$), vers quelle asymptote tend la courbe $\\text{pH} = f(V_b)$ quand $V_b \\to +\\infty$ ?",
-      "options": ["$7$", "$14$", "$14 + \\log C_b$", "$-\\log C_a$"],
+      "options": [
+        "$7$",
+        "$14$",
+        "$14 + \\log C_b$",
+        "$-\\log C_a$"
+      ],
       "correctIndex": 2,
       "explanation": "Quand $V_b$ est très grand, le mélange tend vers la solution titrante de soude seule : $\\text{pH} \\to 14 + \\log C_b$."
     },
     {
       "question": "Par quelle méthode graphique détermine-t-on précisément le point d’équivalence $E$ sur $\\text{pH} = f(V_b)$ ?",
-      "options": ["Méthode de Mayer", "Méthode des tangentes parallèles (ou dérivée $d\\text{pH}/dV_b$)", "Méthode des trapèzes", "Règle de la main droite"],
+      "options": [
+        "Méthode de Mayer",
+        "Méthode des tangentes parallèles (ou dérivée $d\\text{pH}/dV_b$)",
+        "Méthode des trapèzes",
+        "Règle de la main droite"
+      ],
       "correctIndex": 1,
       "explanation": "La méthode des tangentes parallèles (ou le pic de la dérivée) localise précisément le point d’inflexion $E$."
     }
@@ -315,20 +393,82 @@
     "Mélange quelconque : comparer $n_a = C_a V_a$ et $n_b = C_b V_b$ et diviser l’excès par le volume total $V_a + V_b$."
   ],
   "lexique": [
-    { "terme": "Acide fort", "definition": "Acide dont la réaction avec l’eau est totale ($[\\text{H}_3\\text{O}^+] = C_a$ pour un monoacide)." },
-    { "terme": "Base forte", "definition": "Base dont la réaction avec l’eau est totale ($[\\text{OH}^-] = C_b$ pour une monobase)." },
-    { "terme": "Ions spectateurs", "definition": "Ions présents en solution mais ne participant pas à la réaction chimique (ex. $\\text{Na}^+, \\text{Cl}^-$)." },
-    { "terme": "Point d’équivalence $E$", "definition": "Instant où les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques." },
-    { "terme": "Méthode des tangentes parallèles", "definition": "Construction géométrique permettant de repérer précisément le point d’inflexion $E$." },
-    { "terme": "Saut de pH", "definition": "Variation très brutale du $\\text{pH}$ au voisinage immédiat du volume équivalent." }
+    {
+      "terme": "Acide fort",
+      "definition": "Acide dont la réaction avec l’eau est totale ($[\\text{H}_3\\text{O}^+] = C_a$ pour un monoacide)."
+    },
+    {
+      "terme": "Base forte",
+      "definition": "Base dont la réaction avec l’eau est totale ($[\\text{OH}^-] = C_b$ pour une monobase)."
+    },
+    {
+      "terme": "Ions spectateurs",
+      "definition": "Ions présents en solution mais ne participant pas à la réaction chimique (ex. $\\text{Na}^+, \\text{Cl}^-$)."
+    },
+    {
+      "terme": "Point d’équivalence $E$",
+      "definition": "Instant où les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques."
+    },
+    {
+      "terme": "Méthode des tangentes parallèles",
+      "definition": "Construction géométrique permettant de repérer précisément le point d’inflexion $E$."
+    },
+    {
+      "terme": "Saut de pH",
+      "definition": "Variation très brutale du $\\text{pH}$ au voisinage immédiat du volume équivalent."
+    }
   ],
   "flashcards": [
-    { "tag": "Formules", "front": "Quelles sont les formules de $\\text{pH}$ d’un monoacide fort et d’une monobase forte ?", "back": "Acide fort : $\\text{pH} = -\\log C_a$ ; Base forte : $\\text{pH} = 14 + \\log C_b$ (pour $10^{-6} \\le C \\le 10^{-1}$)." },
-    { "tag": "Dilution", "front": "Que devient le $\\text{pH}$ d’un acide fort (ou base forte) dilué $10$ fois ?", "back": "Acide fort : $+1$ ; Base forte : $-1$ (se rapproche toujours de $7$)." },
-    { "tag": "Piège", "front": "Quel est le $\\text{pH}$ de $\\text{HCl}$ à $10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ ?", "back": "Environ $6,98$ (et NON $8$ ! Un acide ne devient jamais basique)." },
-    { "tag": "Dosage", "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,^\\circ\\text{C}$ et quel indicateur choisir ?", "back": "$\\text{pH}_E = 7,0$ ; indicateur idéal : BBT ($6,0\\text{–}7,6$)." },
-    { "tag": "Diacide", "front": "Quelle est la relation d’équivalence entre $\\text{H}_2\\text{SO}_4$ et $\\text{NaOH}$ ?", "back": "$2 C_a V_a = C_b V_{bE}$ (car $1\\text{ mol}$ de $\\text{H}_2\\text{SO}_4$ libère $2\\text{ mol}$ de $\\text{H}_3\\text{O}^+$)." },
-    { "tag": "Mélange", "front": "Comment calculer le $\\text{pH}$ après mélange de $n_a > n_b$ ?", "back": "$[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b}$, puis $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$." }
+    {
+      "tag": "Formules",
+      "front": "Quelles sont les formules de $\\text{pH}$ d’un monoacide fort et d’une monobase forte ?",
+      "back": "Acide fort : $\\text{pH} = -\\log C_a$ ; Base forte : $\\text{pH} = 14 + \\log C_b$ (pour $10^{-6} \\le C \\le 10^{-1}$)."
+    },
+    {
+      "tag": "Dilution",
+      "front": "Que devient le $\\text{pH}$ d’un acide fort (ou base forte) dilué $10$ fois ?",
+      "back": "Acide fort : $+1$ ; Base forte : $-1$ (se rapproche toujours de $7$)."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quel est le $\\text{pH}$ de $\\text{HCl}$ à $10^{-8}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "back": "Environ $6,98$ (et NON $8$ ! Un acide ne devient jamais basique)."
+    },
+    {
+      "tag": "Dosage",
+      "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,^\\circ\\text{C}$ et quel indicateur choisir ?",
+      "back": "$\\text{pH}_E = 7,0$ ; indicateur idéal : BBT ($6,0\\text{–}7,6$)."
+    },
+    {
+      "tag": "Diacide",
+      "front": "Quelle est la relation d’équivalence entre $\\text{H}_2\\text{SO}_4$ et $\\text{NaOH}$ ?",
+      "back": "$2 C_a V_a = C_b V_{bE}$ (car $1\\text{ mol}$ de $\\text{H}_2\\text{SO}_4$ libère $2\\text{ mol}$ de $\\text{H}_3\\text{O}^+$)."
+    },
+    {
+      "tag": "Mélange",
+      "front": "Comment calculer le $\\text{pH}$ après mélange de $n_a > n_b$ ?",
+      "back": "$[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b}$, puis $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-21-dosage-fort-fort",
+      "titre": "Courbe de dosage pH-métrique d’un acide fort (HCl) par une base forte (NaOH)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe de dosage pH-métrique d'un acide fort par une base forte avec méthode des tangentes\">\n  <defs>\n    <marker id=\"tpc21Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dosage acide fort / base forte (H₃O⁺ + OH⁻ → 2 H₂O) : saut brutal et équivalence à pH_E = 7</text>\n\n  <!-- Axes : O(88, 248) ; pH=0 -> 248, pH=7 -> 150, pH=14 -> 52 -->\n  <line x1=\"68\" y1=\"248\" x2=\"434\" y2=\"248\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc21Dark)\"/>\n  <line x1=\"88\" y1=\"262\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc21Dark)\"/>\n  <text x=\"438\" y=\"252\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Vb (mL)</text>\n  <text x=\"80\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Courbe sigmoïde très raide autour de VE = 248 -->\n  <path d=\"M88 224 C170 220 228 216 242 204 C248 190 248 110 254 96 C268 84 326 78 416 74\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n\n  <!-- Tangentes parallèles (méthode des tangentes) -->\n  <line x1=\"176\" y1=\"224\" x2=\"306\" y2=\"188\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"190\" y1=\"112\" x2=\"320\" y2=\"76\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n\n  <!-- Point d'équivalence E(248, 150) -->\n  <line x1=\"88\" y1=\"150\" x2=\"248\" y2=\"150\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"248\" y1=\"150\" x2=\"248\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"248\" cy=\"150\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"260\" y=\"154\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">E (V_E ; pH_E = 7)</text>\n\n  <text x=\"80\" y=\"154\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">7</text>\n  <text x=\"80\" y=\"228\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">pH₀</text>\n  <text x=\"248\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">V_E</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Clés du dosage fort/fort</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Acide fort : pH = −log(Ca)</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Base forte : pH = 14 + log(Cb)</text>\n  <line x1=\"476\" y1=\"146\" x2=\"684\" y2=\"146\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"170\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">• À l’équivalence E :</text>\n  <text x=\"486\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Ca · Va = Cb · V_E</text>\n  <text x=\"486\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">pH_E = 7 (solution neutre de NaCl)</text>\n  <text x=\"486\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F766E\">Indicateur idéal : BBT (6,0 – 7,6)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un seul point d’inflexion (équivalence E) avec un très grand saut de pH (de ~3 à ~11) : la réaction H₃O⁺ + OH⁻ → 2H₂O est totale."
+        },
+        {
+          "num": 2,
+          "label": "Par la méthode des tangentes parallèles, le point E est situé sur la droite équidistante des deux tangentes."
+        }
+      ]
+    }
+  ]
 }

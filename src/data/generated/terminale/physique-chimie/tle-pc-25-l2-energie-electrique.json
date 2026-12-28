@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel élément commun transforme l’énergie mécanique en énergie électrique dans les centrales thermiques, hydroélectriques et éoliennes ?",
-      "options": ["Le transformateur", "L’alternateur", "Le panneau photovoltaïque", "Le disjoncteur"],
+      "options": [
+        "Le transformateur",
+        "L’alternateur",
+        "Le panneau photovoltaïque",
+        "Le disjoncteur"
+      ],
       "correctIndex": 1,
       "explanation": "L’alternateur (rotor aimanté + stator bobiné) convertit la rotation mécanique d’une turbine en tension alternative."
     },
     {
       "question": "Pourquoi transporte-t-on l’électricité sur de longues distances sous HAUTE TENSION (ex. $225\\text{ kV}$) ?",
-      "options": ["Pour faire tourner les compteurs plus vite", "Pour diminuer l’intensité $I$ et réduire fortement les pertes par effet Joule $R I^2$", "Pour augmenter la résistance des câbles", "Pour éviter d’utiliser des transformateurs"],
+      "options": [
+        "Pour faire tourner les compteurs plus vite",
+        "Pour diminuer l’intensité $I$ et réduire fortement les pertes par effet Joule $R I^2$",
+        "Pour augmenter la résistance des câbles",
+        "Pour éviter d’utiliser des transformateurs"
+      ],
       "correctIndex": 1,
       "explanation": "À puissance $P$ constante, augmenter $U$ diminue $I = P/U$, ce qui divise les pertes Joule $P_J = R I^2$ par $k^2$ !"
     },
     {
       "question": "Combien de joules vaut $1\\text{ kWh}$ (kilowattheure) ?",
-      "options": ["$1\\,000\\text{ J}$", "$3\\,600\\text{ J}$", "$3,6\\times 10^6\\text{ J}$", "$60\\,000\\text{ J}$"],
+      "options": [
+        "$1\\,000\\text{ J}$",
+        "$3\\,600\\text{ J}$",
+        "$3,6\\times 10^6\\text{ J}$",
+        "$60\\,000\\text{ J}$"
+      ],
       "correctIndex": 2,
       "explanation": "$1\\text{ kWh} = 1\\,000\\text{ W} \\times 3\\,600\\text{ s} = 3,6\\times 10^6\\text{ J}$."
     }
@@ -61,12 +76,37 @@
             "Chaque filière présente des avantages et des contraintes environnementales :"
           ],
           "tableau": {
-            "headers": ["Type de centrale", "Source primaire", "Renouvelable ?", "Impact environnemental"],
+            "headers": [
+              "Type de centrale",
+              "Source primaire",
+              "Renouvelable ?",
+              "Impact environnemental"
+            ],
             "rows": [
-              ["Thermique (fioul, gaz, charbon)", "Combustion fossile", "Non", "Émissions de $\\text{CO}_2$ (effet de serre)"],
-              ["Hydroélectrique (ex. Manantali)", "Chute d’eau", "Oui", "Zéro $\\text{CO}_2$ en fonctionnement ; impact barrage"],
-              ["Éolienne (ex. Taïba Ndiaye)", "Vent", "Oui", "Zéro $\\text{CO}_2$ ; production intermittente"],
-              ["Solaire photovoltaïque (ex. Bokhol)", "Rayonnement solaire", "Oui", "Zéro $\\text{CO}_2$ ; production diurne intermittente"]
+              [
+                "Thermique (fioul, gaz, charbon)",
+                "Combustion fossile",
+                "Non",
+                "Émissions de $\\text{CO}_2$ (effet de serre)"
+              ],
+              [
+                "Hydroélectrique (ex. Manantali)",
+                "Chute d’eau",
+                "Oui",
+                "Zéro $\\text{CO}_2$ en fonctionnement ; impact barrage"
+              ],
+              [
+                "Éolienne (ex. Taïba Ndiaye)",
+                "Vent",
+                "Oui",
+                "Zéro $\\text{CO}_2$ ; production intermittente"
+              ],
+              [
+                "Solaire photovoltaïque (ex. Bokhol)",
+                "Rayonnement solaire",
+                "Oui",
+                "Zéro $\\text{CO}_2$ ; production diurne intermittente"
+              ]
             ]
           }
         }
@@ -113,6 +153,9 @@
             "verification": "Multiplier $U$ par $10$ a bien divisé les pertes par $100$ ($10\\text{ MW} \\to 0,1\\text{ MW}$)."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-25-transport-electricite"
       ]
     },
     {
@@ -240,73 +283,133 @@
   "quiz": [
     {
       "question": "Un transformateur fonctionne-t-il avec un courant CONTINU ?",
-      "options": ["Oui", "Non, uniquement en courant ALTERNATIF (variation de flux magnétique)", "Seulement si $N_2 > N_1$", "Seulement en haute tension"],
+      "options": [
+        "Oui",
+        "Non, uniquement en courant ALTERNATIF (variation de flux magnétique)",
+        "Seulement si $N_2 > N_1$",
+        "Seulement en haute tension"
+      ],
       "correctIndex": 1,
       "explanation": "Sans variation de flux ($\\frac{d\\Phi}{dt} = 0$), aucune tension n’est induite au secondaire."
     },
     {
       "question": "Si l’on multiplie la tension de transport $U$ par $5$ (à puissance $P$ constante), les pertes Joule $P_J$ sont :",
-      "options": ["Divisées par $5$", "Divisées par $25$", "Multipliées par $5$", "Inchangées"],
+      "options": [
+        "Divisées par $5$",
+        "Divisées par $25$",
+        "Multipliées par $5$",
+        "Inchangées"
+      ],
       "correctIndex": 1,
       "explanation": "$P_J = R\\frac{P^2}{U^2}$ est inversement proportionnelle à $U^2$ ($5^2 = 25$)."
     },
     {
       "question": "Quelle est la fréquence du réseau électrique domestique au Sénégal (Senelec) ?",
-      "options": ["$60\\text{ Hz}$", "$50\\text{ Hz}$", "$220\\text{ Hz}$", "$100\\text{ Hz}$"],
+      "options": [
+        "$60\\text{ Hz}$",
+        "$50\\text{ Hz}$",
+        "$220\\text{ Hz}$",
+        "$100\\text{ Hz}$"
+      ],
       "correctIndex": 1,
       "explanation": "Le réseau sénégalais est en $220\\text{–}230\\text{ V}$ et $50\\text{ Hz}$."
     },
     {
       "question": "Quel dispositif protège spécifiquement les PERSONNES contre l’électrocution par défaut d’isolement ?",
-      "options": ["Le fusible seul", "Le disjoncteur différentiel $30\\text{ mA}$ associé à la prise de terre", "Le compteur", "L’interrupteur"],
+      "options": [
+        "Le fusible seul",
+        "Le disjoncteur différentiel $30\\text{ mA}$ associé à la prise de terre",
+        "Le compteur",
+        "L’interrupteur"
+      ],
       "correctIndex": 1,
       "explanation": "Le différentiel compare $I_{\\text{phase}}$ et $I_{\\text{neutre}}$ et coupe dès qu’une fuite $\\ge 30\\text{ mA}$ passe vers la terre."
     },
     {
       "question": "Un transformateur ayant $N_1 = 500$ spires et $N_2 = 2\\,500$ spires est :",
-      "options": ["Abaisseur ($m = 0,2$)", "Élévateur de tension ($m = 5$)", "Un alternateur", "Un moteur"],
+      "options": [
+        "Abaisseur ($m = 0,2$)",
+        "Élévateur de tension ($m = 5$)",
+        "Un alternateur",
+        "Un moteur"
+      ],
       "correctIndex": 1,
       "explanation": "$m = \\frac{N_2}{N_1} = 5 > 1$ : il multiplie la tension par $5$."
     },
     {
       "question": "Quelle filière produit de l’électricité SANS alternateur ?",
-      "options": ["Hydraulique", "Éolienne", "Solaire photovoltaïque", "Thermique à gaz"],
+      "options": [
+        "Hydraulique",
+        "Éolienne",
+        "Solaire photovoltaïque",
+        "Thermique à gaz"
+      ],
       "correctIndex": 2,
       "explanation": "Les panneaux photovoltaïques convertissent directement la lumière en courant continu."
     },
     {
       "question": "Quelle énergie consomme un fer à repasser de $2\\,000\\text{ W}$ fonctionnant pendant $30\\text{ minutes}$ ?",
-      "options": ["$1\\text{ kWh}$", "$2\\text{ kWh}$", "$60\\text{ kWh}$", "$0,5\\text{ kWh}$"],
+      "options": [
+        "$1\\text{ kWh}$",
+        "$2\\text{ kWh}$",
+        "$60\\text{ kWh}$",
+        "$0,5\\text{ kWh}$"
+      ],
       "correctIndex": 0,
       "explanation": "$2\\text{ kW} \\times 0,5\\text{ h} = 1\\text{ kWh}$."
     },
     {
       "question": "Comment sont branchés les appareils électroménagers dans une maison ?",
-      "options": ["En série", "En dérivation (parallèle)", "En cascade", "En triangle"],
+      "options": [
+        "En série",
+        "En dérivation (parallèle)",
+        "En cascade",
+        "En triangle"
+      ],
       "correctIndex": 1,
       "explanation": "En dérivation, chaque appareil reçoit $220\\text{ V}$ et fonctionne indépendamment."
     },
     {
       "question": "Quel fil d’une prise domestique est au potentiel dangereux de $220\\text{ V}$ par rapport au sol ?",
-      "options": ["Le neutre (bleu)", "La phase (rouge/marron)", "La terre (vert/jaune)", "Aucun"],
+      "options": [
+        "Le neutre (bleu)",
+        "La phase (rouge/marron)",
+        "La terre (vert/jaune)",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "Seul le fil de phase est à $220\\text{ V}$ par rapport à la terre."
     },
     {
       "question": "Dans un transformateur idéal élévateur ($U_2 > U_1$), comment varie l’intensité $I_2$ par rapport à $I_1$ ?",
-      "options": ["$I_2 > I_1$", "$I_2 < I_1$ (car $U_1 I_1 = U_2 I_2$)", "$I_2 = I_1$", "$I_2 = 0$"],
+      "options": [
+        "$I_2 > I_1$",
+        "$I_2 < I_1$ (car $U_1 I_1 = U_2 I_2$)",
+        "$I_2 = I_1$",
+        "$I_2 = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Par conservation de la puissance, élever la tension diminue proportionnellement l’intensité."
     },
     {
       "question": "Quel est le rôle principal d’un fusible ?",
-      "options": ["Protéger les personnes à $30\\text{ mA}$", "Protéger le circuit contre les surintensités et les incendies", "Élever la tension", "Mesurer les kWh"],
+      "options": [
+        "Protéger les personnes à $30\\text{ mA}$",
+        "Protéger le circuit contre les surintensités et les incendies",
+        "Élever la tension",
+        "Mesurer les kWh"
+      ],
       "correctIndex": 1,
       "explanation": "Le fusible fond si $I$ dépasse son calibre, protégeant les câbles contre l’échauffement."
     },
     {
       "question": "Quelle est la puissance maximale d’une installation $220\\text{ V}$ protégée par un disjoncteur $10\\text{ A}$ ?",
-      "options": ["$22\\text{ W}$", "$2\\,200\\text{ W}$", "$220\\text{ W}$", "$22\\,000\\text{ W}$"],
+      "options": [
+        "$22\\text{ W}$",
+        "$2\\,200\\text{ W}$",
+        "$220\\text{ W}$",
+        "$22\\,000\\text{ W}$"
+      ],
       "correctIndex": 1,
       "explanation": "$P_{\\max} = U I_{\\max} = 220 \\times 10 = 2\\,200\\text{ W}$."
     }
@@ -320,20 +423,82 @@
     "Économies d’énergie : lampes LED, suppression des veilles, énergie solaire renouvelable."
   ],
   "lexique": [
-    { "terme": "Alternateur", "definition": "Machine électromagnétique (rotor + stator) produisant une tension alternative sinusoïdale." },
-    { "terme": "Transformateur", "definition": "Appareil statique modifiant la valeur efficace d’une tension alternative sans changer sa fréquence." },
-    { "terme": "Pertes en ligne (effet Joule)", "definition": "Énergie dissipée en chaleur dans les câbles de transport : $P_J = R I^2 = R\\frac{P^2}{U^2}$." },
-    { "terme": "Kilowattheure (kWh)", "definition": "Unité usuelle d’énergie électrique valant $3,6\\times 10^6\\text{ J}$." },
-    { "terme": "Disjoncteur différentiel", "definition": "Dispositif de sécurité coupant le courant dès qu’une fuite vers la terre dépasse $30\\text{ mA}$." },
-    { "terme": "Onduleur", "definition": "Convertisseur transformant le courant continu (panneaux solaires) en courant alternatif $50\\text{ Hz}$." }
+    {
+      "terme": "Alternateur",
+      "definition": "Machine électromagnétique (rotor + stator) produisant une tension alternative sinusoïdale."
+    },
+    {
+      "terme": "Transformateur",
+      "definition": "Appareil statique modifiant la valeur efficace d’une tension alternative sans changer sa fréquence."
+    },
+    {
+      "terme": "Pertes en ligne (effet Joule)",
+      "definition": "Énergie dissipée en chaleur dans les câbles de transport : $P_J = R I^2 = R\\frac{P^2}{U^2}$."
+    },
+    {
+      "terme": "Kilowattheure (kWh)",
+      "definition": "Unité usuelle d’énergie électrique valant $3,6\\times 10^6\\text{ J}$."
+    },
+    {
+      "terme": "Disjoncteur différentiel",
+      "definition": "Dispositif de sécurité coupant le courant dès qu’une fuite vers la terre dépasse $30\\text{ mA}$."
+    },
+    {
+      "terme": "Onduleur",
+      "definition": "Convertisseur transformant le courant continu (panneaux solaires) en courant alternatif $50\\text{ Hz}$."
+    }
   ],
   "flashcards": [
-    { "tag": "Haute Tension", "front": "Pourquoi transporter l’électricité en Haute Tension ($225\\text{ kV}$) ?", "back": "Parce que $P_J = R\\frac{P^2}{U^2}$ : multiplier $U$ par $10$ divise les pertes Joule par $100$ !" },
-    { "tag": "Transformateur", "front": "Quelles sont les relations d’un transformateur idéal ?", "back": "$m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1} = \\frac{I_1}{I_2}$ (ne fonctionne qu’en alternatif !)." },
-    { "tag": "Conversion", "front": "Combien de joules vaut $1\\text{ kWh}$ ?", "back": "$1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$." },
-    { "tag": "Sécurité", "front": "Quelle est la différence entre un fusible et un disjoncteur différentiel $30\\text{ mA}$ ?", "back": "Le fusible protège l’installation contre les surintensités/incendies ; le différentiel + terre protègent les PERSONNES contre l’électrocution." },
-    { "tag": "Photovoltaïque", "front": "Quelle particularité distingue le solaire photovoltaïque des autres centrales ?", "back": "Il produit directement du courant continu sans turbine ni alternateur." },
-    { "tag": "Secteur", "front": "Quels sont les $3$ fils d’une prise domestique ?", "back": "Phase (rouge/marron, $220\\text{ V}$), Neutre (bleu, $0\\text{ V}$) et Terre (vert/jaune)." }
+    {
+      "tag": "Haute Tension",
+      "front": "Pourquoi transporter l’électricité en Haute Tension ($225\\text{ kV}$) ?",
+      "back": "Parce que $P_J = R\\frac{P^2}{U^2}$ : multiplier $U$ par $10$ divise les pertes Joule par $100$ !"
+    },
+    {
+      "tag": "Transformateur",
+      "front": "Quelles sont les relations d’un transformateur idéal ?",
+      "back": "$m = \\frac{N_2}{N_1} = \\frac{U_2}{U_1} = \\frac{I_1}{I_2}$ (ne fonctionne qu’en alternatif !)."
+    },
+    {
+      "tag": "Conversion",
+      "front": "Combien de joules vaut $1\\text{ kWh}$ ?",
+      "back": "$1\\text{ kWh} = 3,6\\times 10^6\\text{ J}$."
+    },
+    {
+      "tag": "Sécurité",
+      "front": "Quelle est la différence entre un fusible et un disjoncteur différentiel $30\\text{ mA}$ ?",
+      "back": "Le fusible protège l’installation contre les surintensités/incendies ; le différentiel + terre protègent les PERSONNES contre l’électrocution."
+    },
+    {
+      "tag": "Photovoltaïque",
+      "front": "Quelle particularité distingue le solaire photovoltaïque des autres centrales ?",
+      "back": "Il produit directement du courant continu sans turbine ni alternateur."
+    },
+    {
+      "tag": "Secteur",
+      "front": "Quels sont les $3$ fils d’une prise domestique ?",
+      "back": "Phase (rouge/marron, $220\\text{ V}$), Neutre (bleu, $0\\text{ V}$) et Terre (vert/jaune)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-25-transport-electricite",
+      "titre": "Chaîne de production, transport haute tension (transformateurs) et distribution électrique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chaîne de transport de l'énergie électrique : centrale, transformateur élévateur, lignes HT, abaisseur, maison\">\n  <defs>\n    <marker id=\"tpc25Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc25Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc25Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Transport de l’énergie électrique : élever la tension U pour réduire les pertes Joule (r·I²)</text>\n\n  <!-- 1. Centrale -->\n  <rect x=\"20\" y=\"76\" width=\"114\" height=\"84\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <text x=\"77\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">1. Centrale</text>\n  <text x=\"77\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Alternateur</text>\n  <text x=\"77\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">≈ 20 kV</text>\n\n  <line x1=\"134\" y1=\"118\" x2=\"162\" y2=\"118\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc25Blue)\"/>\n\n  <!-- 2. Transfo élévateur -->\n  <rect x=\"170\" y=\"76\" width=\"122\" height=\"84\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <text x=\"231\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">2. Transformateur</text>\n  <text x=\"231\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">ÉLÉVATEUR</text>\n  <text x=\"231\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">U ↑↑  ⇒  I ↓↓</text>\n\n  <line x1=\"292\" y1=\"118\" x2=\"320\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc25Red)\"/>\n\n  <!-- 3. Lignes Haute Tension -->\n  <rect x=\"328\" y=\"76\" width=\"114\" height=\"84\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"385\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Lignes HT</text>\n  <text x=\"385\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">90 – 225 kV</text>\n  <text x=\"385\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Pertes ↓↓</text>\n\n  <line x1=\"442\" y1=\"118\" x2=\"470\" y2=\"118\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#tpc25Red)\"/>\n\n  <!-- 4. Transfo abaisseur -->\n  <rect x=\"478\" y=\"76\" width=\"104\" height=\"84\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <text x=\"530\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">4. Poste</text>\n  <text x=\"530\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">ABAISSEUR</text>\n  <text x=\"530\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">U ↓↓ (220 V)</text>\n\n  <line x1=\"582\" y1=\"118\" x2=\"608\" y2=\"118\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tpc25Teal)\"/>\n\n  <!-- 5. Abonné Senelec -->\n  <rect x=\"614\" y=\"76\" width=\"88\" height=\"84\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"658\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">5. Maison</text>\n  <text x=\"658\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">220 V</text>\n  <text x=\"658\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">50 Hz · Terre</text>\n\n  <!-- Bandeau formules -->\n  <rect x=\"34\" y=\"186\" width=\"652\" height=\"78\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Pertes par effet Joule en ligne : P_J = r · I² = r · (P / U)²</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Si on multiplie la tension U par 10, l’intensité I est divisée par 10 et les pertes P_J par 100 !</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Rapport de transformation : m = U₂ / U₁ = N₂ / N₁  ·  Facture : E (kWh) = P (kW) × t (h)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un transformateur ne fonctionne qu’en courant alternatif (AC) ; il conserve la puissance (U₁I₁ ≈ U₂I₂)."
+        },
+        {
+          "num": 2,
+          "label": "Côté abonné, le disjoncteur différentiel + la prise de terre protègent les personnes contre l’électrocution."
+        }
+      ]
+    }
+  ]
 }

@@ -82,6 +82,9 @@
           ],
           "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
         }
+      ],
+      "schema_ids": [
+        "tle-pc-20-autoprotolyse-pke"
       ]
     },
     {
@@ -473,5 +476,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-20-autoprotolyse-pke",
+      "titre": "Autoprotolyse de l’eau, produit ionique Ke = 10⁻¹⁴ et zones de virage des indicateurs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Autoprotolyse de l'eau, produit ionique Ke et zones de virage des indicateurs colorés\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Autoprotolyse de l’eau (2 H₂O ⇌ H₃O⁺ + OH⁻) et échelle de pH à 25 °C (pKe = 14)</text>\n\n  <!-- Équation encadrée -->\n  <rect x=\"64\" y=\"38\" width=\"592\" height=\"36\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">Ke = [H₃O⁺] · [OH⁻] = 10⁻¹⁴ (à 25 °C)   ·   pH = −log[H₃O⁺]   ⇔   [H₃O⁺] = 10⁻ᵖᴴ</text>\n\n  <!-- Axe pH de 0 (64) à 14 (656) : 1 unité = 42.3px -->\n  <line x1=\"64\" y1=\"114\" x2=\"656\" y2=\"114\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n  <line x1=\"360\" y1=\"96\" x2=\"360\" y2=\"132\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"212\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">ACIDE : [H₃O⁺] &gt; [OH⁻]</text>\n  <text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">NEUTRE (pH = ½ pKe = 7)</text>\n  <text x=\"508\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">BASIQUE : [OH⁻] &gt; [H₃O⁺]</text>\n\n  <text x=\"64\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">0</text>\n  <text x=\"191\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">3</text>\n  <text x=\"318\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">6</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">7</text>\n  <text x=\"402\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">8</text>\n  <text x=\"487\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">10</text>\n  <text x=\"656\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">14</text>\n\n  <!-- Indicateurs colorés -->\n  <!-- Hélianthine : 3,1 (195) à 4,4 (250) -->\n  <text x=\"64\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Hélianthine :</text>\n  <rect x=\"195\" y=\"162\" width=\"55\" height=\"20\" rx=\"4\" fill=\"#FED7AA\" stroke=\"#EA580C\" stroke-width=\"1.4\"/>\n  <text x=\"222\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#9A3412\">3,1 – 4,4</text>\n  <text x=\"188\" y=\"176\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DC2626\">Rouge</text>\n  <text x=\"258\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#CA8A04\">Jaune</text>\n\n  <!-- BBT : 6,0 (318) à 7,6 (385) -->\n  <text x=\"64\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">BBT :</text>\n  <rect x=\"318\" y=\"198\" width=\"67\" height=\"20\" rx=\"4\" fill=\"#BBF7D0\" stroke=\"#16A34A\" stroke-width=\"1.4\"/>\n  <text x=\"351\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#14532D\">6,0 – 7,6</text>\n  <text x=\"310\" y=\"212\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#CA8A04\">Jaune</text>\n  <text x=\"394\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#2563EB\">Bleu</text>\n\n  <!-- Phénolphtaléine : 8,2 (411) à 10,0 (487) -->\n  <text x=\"64\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Phénolphtaléine :</text>\n  <rect x=\"411\" y=\"234\" width=\"76\" height=\"20\" rx=\"4\" fill=\"#FBCFE8\" stroke=\"#DB2777\" stroke-width=\"1.4\"/>\n  <text x=\"449\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#831843\">8,2 – 10,0</text>\n  <text x=\"403\" y=\"248\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#64748B\">Incolore</text>\n  <text x=\"495\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#DB2777\">Rose violacé</text>\n\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Attention : si T augmente, Ke augmente et pKe diminue (à 60 °C, eau neutre à pH = 6,5 !)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À toute température, une solution est neutre si [H₃O⁺] = [OH⁻], c’est-à-dire pH = ½ pKe (7 à 25 °C)."
+        },
+        {
+          "num": 2,
+          "label": "Pour choisir un indicateur coloré de dosage, sa zone de virage doit contenir le pH à l’équivalence pH_E."
+        }
+      ]
+    }
+  ]
 }

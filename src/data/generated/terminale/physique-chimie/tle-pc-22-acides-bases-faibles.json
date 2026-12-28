@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Une solution d’acide éthanoïque à $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 3,4$. Cet acide est :",
-      "options": ["Fort", "Faible (car $3,4 > -\\log(10^{-2}) = 2,0$)", "Neutre", "Une base"],
+      "options": [
+        "Fort",
+        "Faible (car $3,4 > -\\log(10^{-2}) = 2,0$)",
+        "Neutre",
+        "Une base"
+      ],
       "correctIndex": 1,
       "explanation": "Un acide fort à $10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ aurait $\\text{pH} = 2,0$ ; ici $[\\text{H}_3\\text{O}^+] = 10^{-3,4} < C_a$, donc réaction partielle = acide faible."
     },
     {
       "question": "Entre l’acide méthanoïque ($\\text{p}K_a = 3,8$) et l’acide éthanoïque ($\\text{p}K_a = 4,8$), quel est l’acide le PLUS FORT ?",
-      "options": ["L’acide éthanoïque", "L’acide méthanoïque (plus petit $\\text{p}K_a$)", "Ils ont la même force", "Aucun"],
+      "options": [
+        "L’acide éthanoïque",
+        "L’acide méthanoïque (plus petit $\\text{p}K_a$)",
+        "Ils ont la même force",
+        "Aucun"
+      ],
       "correctIndex": 1,
       "explanation": "Plus le $\\text{p}K_a$ est PETIT (et $K_a$ grand), plus l’acide est FORT (et plus sa base conjuguée est faible) !"
     },
     {
       "question": "Si $\\text{pH} > \\text{p}K_a$ pour un couple $\\text{AH}/\\text{A}^-$, quelle espèce prédomine en solution ?",
-      "options": ["L’acide $\\text{AH}$", "La base conjuguée $\\text{A}^-$", "Les deux en quantités égales", "Uniquement $\\text{H}_2\\text{O}$"],
+      "options": [
+        "L’acide $\\text{AH}$",
+        "La base conjuguée $\\text{A}^-$",
+        "Les deux en quantités égales",
+        "Uniquement $\\text{H}_2\\text{O}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\log\\frac{[\\text{A}^-]}{[\\text{AH}]} = \\text{pH} - \\text{p}K_a > 0 \\implies [\\text{A}^-] > [\\text{AH}]$ : la base prédomine."
     }
@@ -93,6 +108,9 @@
             "Classement : plus $\\text{p}K_a$ est PETIT, plus l’acide est FORT ; plus $\\text{p}K_a$ est GRAND, plus la base conjuguée est FORTE (dans l’eau, les couples faibles ont $0 < \\text{p}K_a < 14$)."
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-22-diagramme-predominance"
       ]
     },
     {
@@ -242,73 +260,133 @@
   "quiz": [
     {
       "question": "Comment reconnaît-on un acide FAIBLE à partir de son taux d’avancement final $\\tau$ dans l’eau ?",
-      "options": ["$\\tau = 1$", "$\\tau < 1$", "$\\tau > 1$", "$\\tau = 0$"],
+      "options": [
+        "$\\tau = 1$",
+        "$\\tau < 1$",
+        "$\\tau > 1$",
+        "$\\tau = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Un acide fort a $\\tau = 1$ (totale) ; un acide faible a $0 < \\tau < 1$ (limitée)."
     },
     {
       "question": "Quelle est la relation de Henderson-Hasselbalch pour un couple $\\text{AH}/\\text{A}^-$ ?",
-      "options": ["$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{AH}]}{[\\text{A}^-]}$", "$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$", "$\\text{pH} = \\text{p}K_a - \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$", "$\\text{pH} = K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$"],
+      "options": [
+        "$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{AH}]}{[\\text{A}^-]}$",
+        "$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$",
+        "$\\text{pH} = \\text{p}K_a - \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$",
+        "$\\text{pH} = K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$"
+      ],
       "correctIndex": 1,
       "explanation": "Base au numérateur, acide au dénominateur : $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{Base}]}{[\\text{Acide}]}$."
     },
     {
       "question": "De combien varie le $\\text{pH}$ d’un acide faible peu dissocié lorsqu’on le dilue $10$ fois ?",
-      "options": ["$+1,0$", "$+0,5$", "$-0,5$", "$0$"],
+      "options": [
+        "$+1,0$",
+        "$+0,5$",
+        "$-0,5$",
+        "$0$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{pH} = \\frac{1}{2}(\\text{p}K_a - \\log C_a)$ : diviser $C_a$ par $10$ augmente $-\\log C_a$ de $+1$, donc le $\\text{pH}$ de $+0,5$ !"
     },
     {
       "question": "Plus le $\\text{p}K_a$ d’un couple est GRAND, plus :",
-      "options": ["L’acide est fort", "La base conjuguée est forte", "Le couple est neutre", "$K_a$ est grand"],
+      "options": [
+        "L’acide est fort",
+        "La base conjuguée est forte",
+        "Le couple est neutre",
+        "$K_a$ est grand"
+      ],
       "correctIndex": 1,
       "explanation": "Grand $\\text{p}K_a$ $\\iff$ petit $K_a$ $\\iff$ acide très faible et base conjuguée forte."
     },
     {
       "question": "À quel $\\text{pH}$ les concentrations $[\\text{AH}]$ et $[\\text{A}^-]$ sont-elles strictement égales ?",
-      "options": ["$\\text{pH} = 7$", "$\\text{pH} = \\text{p}K_a$", "$\\text{pH} = 0$", "$\\text{pH} = \\frac{1}{2}\\text{p}K_a$"],
+      "options": [
+        "$\\text{pH} = 7$",
+        "$\\text{pH} = \\text{p}K_a$",
+        "$\\text{pH} = 0$",
+        "$\\text{pH} = \\frac{1}{2}\\text{p}K_a$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\log(1) = 0 \\implies \\text{pH} = \\text{p}K_a$."
     },
     {
       "question": "Quelle est la formule approchée du $\\text{pH}$ d’un acide faible peu dissocié de concentration $C_a$ ?",
-      "options": ["$-\\log C_a$", "$\\frac{1}{2}(\\text{p}K_a - \\log C_a)$", "$7 + \\frac{1}{2}(\\text{p}K_a + \\log C_a)$", "$\\text{p}K_a - \\log C_a$"],
+      "options": [
+        "$-\\log C_a$",
+        "$\\frac{1}{2}(\\text{p}K_a - \\log C_a)$",
+        "$7 + \\frac{1}{2}(\\text{p}K_a + \\log C_a)$",
+        "$\\text{p}K_a - \\log C_a$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{pH} = \\frac{1}{2}(\\text{p}K_a - \\log C_a)$ (si $\\text{pH} \\le \\text{p}K_a - 1$ et $\\text{pH} \\le 6,5$)."
     },
     {
       "question": "Quelle est la formule approchée du $\\text{pH}$ d’une base faible peu dissociée de concentration $C_b$ ?",
-      "options": ["$14 + \\log C_b$", "$7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$", "$\\frac{1}{2}(\\text{p}K_a - \\log C_b)$", "$7 - \\frac{1}{2}(\\text{p}K_a + \\log C_b)$"],
+      "options": [
+        "$14 + \\log C_b$",
+        "$7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$",
+        "$\\frac{1}{2}(\\text{p}K_a - \\log C_b)$",
+        "$7 - \\frac{1}{2}(\\text{p}K_a + \\log C_b)$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$ à $25\\,^\\circ\\text{C}$."
     },
     {
       "question": "Une solution d’éthanoate de sodium ($\\text{CH}_3\\text{COO}^- + \\text{Na}^+$) dans l’eau est :",
-      "options": ["Acide", "Basique (car $\\text{CH}_3\\text{COO}^-$ est une base faible)", "Neutre", "Un acide fort"],
+      "options": [
+        "Acide",
+        "Basique (car $\\text{CH}_3\\text{COO}^-$ est une base faible)",
+        "Neutre",
+        "Un acide fort"
+      ],
       "correctIndex": 1,
       "explanation": "$\\text{Na}^+$ est spectateur et $\\text{CH}_3\\text{COO}^-$ est la base faible conjuguée de $\\text{CH}_3\\text{COOH}$."
     },
     {
       "question": "Que vaut la constante d’équilibre $K_r$ de $\\text{A}_1\\text{H} + \\text{A}_2^- \\rightleftharpoons \\text{A}_1^- + \\text{A}_2\\text{H}$ ?",
-      "options": ["$10^{\\text{p}K_{a1} - \\text{p}K_{a2}}$", "$10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$", "$K_{a1} \\cdot K_{a2}$", "$\\text{p}K_{a1} + \\text{p}K_{a2}$"],
+      "options": [
+        "$10^{\\text{p}K_{a1} - \\text{p}K_{a2}}$",
+        "$10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$",
+        "$K_{a1} \\cdot K_{a2}$",
+        "$\\text{p}K_{a1} + \\text{p}K_{a2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$K_r = \\frac{K_{a1}}{K_{a2}} = 10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$."
     },
     {
       "question": "Que vaut le $\\text{p}K_a$ du couple $\\text{H}_3\\text{O}^+ / \\text{H}_2\\text{O}$ ?",
-      "options": ["$7$", "$0$", "$14$", "$1$"],
+      "options": [
+        "$7$",
+        "$0$",
+        "$14$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "$K_a(\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}) = 1 \\implies \\text{p}K_a = 0$ (et $\\text{p}K_a(\\text{H}_2\\text{O}/\\text{OH}^-) = 14$)."
     },
     {
       "question": "Lorsqu’on dilue un acide faible, son taux d’avancement final $\\tau$ :",
-      "options": ["Diminue", "Augmente", "Reste constant", "Devient nul"],
+      "options": [
+        "Diminue",
+        "Augmente",
+        "Reste constant",
+        "Devient nul"
+      ],
       "correctIndex": 1,
       "explanation": "Loi d’Ostwald : la dilution déplace l’équilibre dans le sens d’une plus grande dissociation ($\\tau$ augmente)."
     },
     {
       "question": "Pour $\\text{pH} = \\text{p}K_a - 2$, l’espèce $\\text{AH}$ est :",
-      "options": ["$10$ fois plus concentrée que $\\text{A}^-$", "$100$ fois plus concentrée que $\\text{A}^-$", "$100$ fois moins concentrée que $\\text{A}^-$", "Égale à $\\text{A}^-$"],
+      "options": [
+        "$10$ fois plus concentrée que $\\text{A}^-$",
+        "$100$ fois plus concentrée que $\\text{A}^-$",
+        "$100$ fois moins concentrée que $\\text{A}^-$",
+        "Égale à $\\text{A}^-$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{[\\text{A}^-]}{[\\text{AH}]} = 10^{-2} \\implies [\\text{AH}] = 100[\\text{A}^-]$."
     }
@@ -322,20 +400,82 @@
     "Constante de réaction : $K_r = 10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$ (totale si $K_r \\ge 10^4$)."
   ],
   "lexique": [
-    { "terme": "Taux d’avancement final $\\tau$", "definition": "Rapport $x_f / x_{\\max}$ mesurant la proportion d’acide ou de base dissocié dans l’eau ($\\tau < 1$ pour un faible)." },
-    { "terme": "Constante d’acidité $K_a$", "definition": "Constante d’équilibre $K_a = \\frac{[\\text{A}^-][\\text{H}_3\\text{O}^+]}{[\\text{AH}]}$ caractéristique d’un couple acide/base." },
-    { "terme": "Relation de Henderson", "definition": "Formule $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$." },
-    { "terme": "Diagramme de prédominance", "definition": "Axe gradué en $\\text{pH}$ séparé par $\\text{p}K_a$ indiquant l’espèce majoritaire." },
-    { "terme": "Loi d’Ostwald", "definition": "Augmentation du taux de dissociation d’un électrolyte faible lors d’une dilution." },
-    { "terme": "Constante de réaction $K_r$", "definition": "Rapport $K_{a1}/K_{a2} = 10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$ déterminant le sens et le caractère total d’une réaction acido-basique." }
+    {
+      "terme": "Taux d’avancement final $\\tau$",
+      "definition": "Rapport $x_f / x_{\\max}$ mesurant la proportion d’acide ou de base dissocié dans l’eau ($\\tau < 1$ pour un faible)."
+    },
+    {
+      "terme": "Constante d’acidité $K_a$",
+      "definition": "Constante d’équilibre $K_a = \\frac{[\\text{A}^-][\\text{H}_3\\text{O}^+]}{[\\text{AH}]}$ caractéristique d’un couple acide/base."
+    },
+    {
+      "terme": "Relation de Henderson",
+      "definition": "Formule $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$."
+    },
+    {
+      "terme": "Diagramme de prédominance",
+      "definition": "Axe gradué en $\\text{pH}$ séparé par $\\text{p}K_a$ indiquant l’espèce majoritaire."
+    },
+    {
+      "terme": "Loi d’Ostwald",
+      "definition": "Augmentation du taux de dissociation d’un électrolyte faible lors d’une dilution."
+    },
+    {
+      "terme": "Constante de réaction $K_r$",
+      "definition": "Rapport $K_{a1}/K_{a2} = 10^{\\text{p}K_{a2} - \\text{p}K_{a1}}$ déterminant le sens et le caractère total d’une réaction acido-basique."
+    }
   ],
   "flashcards": [
-    { "tag": "Henderson", "front": "Quelle est la relation reliant $\\text{pH}$, $\\text{p}K_a$, $[\\text{A}^-]$ et $[\\text{AH}]$ ?", "back": "$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$." },
-    { "tag": "pH approché", "front": "Quelles sont les formules approchées du $\\text{pH}$ d’un acide faible et d’une base faible ?", "back": "Acide : $\\frac{1}{2}(\\text{p}K_a - \\log C_a)$ ; Base : $7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$." },
-    { "tag": "Dilution", "front": "Comment distinguer un acide fort d’un acide faible par une dilution d’un facteur $10$ ?", "back": "Acide fort : $\\Delta\\text{pH} = +1$ ; Acide faible peu dissocié : $\\Delta\\text{pH} = +0,5$." },
-    { "tag": "Force", "front": "Entre $\\text{p}K_{a1} = 3,8$ et $\\text{p}K_{a2} = 9,2$, quel couple possède l’acide le plus fort et lequel la base la plus forte ?", "back": "Acide le plus fort : $\\text{p}K_{a1} = 3,8$ ; Base la plus forte : $\\text{p}K_{a2} = 9,2$." },
-    { "tag": "Prédominance", "front": "Quelle espèce prédomine si $\\text{pH} < \\text{p}K_a$ ?", "back": "La forme ACIDE $\\text{AH}$." },
-    { "tag": "Réaction totale", "front": "À partir de quel écart $\\Delta\\text{p}K_a$ une réaction acido-basique est-elle considérée totale ?", "back": "$\\Delta\\text{p}K_a \\ge 4$ ($K_r \\ge 10^4$)." }
+    {
+      "tag": "Henderson",
+      "front": "Quelle est la relation reliant $\\text{pH}$, $\\text{p}K_a$, $[\\text{A}^-]$ et $[\\text{AH}]$ ?",
+      "back": "$\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{AH}]}$."
+    },
+    {
+      "tag": "pH approché",
+      "front": "Quelles sont les formules approchées du $\\text{pH}$ d’un acide faible et d’une base faible ?",
+      "back": "Acide : $\\frac{1}{2}(\\text{p}K_a - \\log C_a)$ ; Base : $7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$."
+    },
+    {
+      "tag": "Dilution",
+      "front": "Comment distinguer un acide fort d’un acide faible par une dilution d’un facteur $10$ ?",
+      "back": "Acide fort : $\\Delta\\text{pH} = +1$ ; Acide faible peu dissocié : $\\Delta\\text{pH} = +0,5$."
+    },
+    {
+      "tag": "Force",
+      "front": "Entre $\\text{p}K_{a1} = 3,8$ et $\\text{p}K_{a2} = 9,2$, quel couple possède l’acide le plus fort et lequel la base la plus forte ?",
+      "back": "Acide le plus fort : $\\text{p}K_{a1} = 3,8$ ; Base la plus forte : $\\text{p}K_{a2} = 9,2$."
+    },
+    {
+      "tag": "Prédominance",
+      "front": "Quelle espèce prédomine si $\\text{pH} < \\text{p}K_a$ ?",
+      "back": "La forme ACIDE $\\text{AH}$."
+    },
+    {
+      "tag": "Réaction totale",
+      "front": "À partir de quel écart $\\Delta\\text{p}K_a$ une réaction acido-basique est-elle considérée totale ?",
+      "back": "$\\Delta\\text{p}K_a \\ge 4$ ($K_r \\ge 10^4$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-22-diagramme-predominance",
+      "titre": "Diagramme de prédominance d’un couple acide/base faible AH / A⁻ et relation de Henderson",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme de prédominance d'un couple AH/A- autour du pKa\">\n  <defs>\n    <marker id=\"tpc22Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Couple acide/base faible AH / A⁻ : diagramme de prédominance et relation de Henderson</text>\n\n  <!-- Zones colorées -->\n  <rect x=\"44\" y=\"64\" width=\"316\" height=\"80\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <rect x=\"360\" y=\"64\" width=\"316\" height=\"80\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <!-- Zone tampon [pKa-1 ; pKa+1] -->\n  <rect x=\"280\" y=\"64\" width=\"160\" height=\"80\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n\n  <!-- Axe pH -->\n  <line x1=\"34\" y1=\"164\" x2=\"686\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"2.4\" marker-end=\"url(#tpc22Dark)\"/>\n  <line x1=\"360\" y1=\"54\" x2=\"360\" y2=\"178\" stroke=\"#0F172A\" stroke-width=\"2.6\"/>\n  <line x1=\"280\" y1=\"156\" x2=\"280\" y2=\"172\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <line x1=\"440\" y1=\"156\" x2=\"440\" y2=\"172\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n\n  <text x=\"162\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ACIDE AH prédomine</text>\n  <text x=\"162\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[AH] &gt; [A⁻]</text>\n\n  <text x=\"558\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">BASE A⁻ prédomine</text>\n  <text x=\"558\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">[A⁻] &gt; [AH]</text>\n\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Zone tampon</text>\n  <text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">[AH] = [A⁻]</text>\n  <text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">en pH = pKa</text>\n\n  <text x=\"280\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa − 1</text>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">pKa</text>\n  <text x=\"440\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">pKa + 1</text>\n  <text x=\"684\" y=\"182\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">pH</text>\n\n  <!-- Bandeau formules -->\n  <rect x=\"44\" y=\"212\" width=\"632\" height=\"62\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Henderson : pH = pKa + log([A⁻] / [AH])   ·   Ka = [A⁻]·[H₃O⁺] / [AH]</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Plus pKa est petit, plus l’acide est fort · Plus pKa est grand, plus la base conjuguée est forte</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour pH < pKa − 1, l’acide AH représente plus de 90 % des espèces ; pour pH > pKa + 1, la base A⁻ dépasse 90 %."
+        },
+        {
+          "num": 2,
+          "label": "Une réaction acide/base est quasi totale si ΔpKa = pKa(acide formé) − pKa(acide réactif) ≥ 4 (Kr ≥ 10⁴)."
+        }
+      ]
+    }
+  ]
 }

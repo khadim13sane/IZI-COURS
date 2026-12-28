@@ -82,6 +82,9 @@
             "Mécanisme lavant : dans l’eau savonneuse, les queues lipophiles s’enfoncent dans la tache de graisse tandis que les têtes hydrophiles restent tournées vers l’eau. Par agitation, la graisse est décollée du tissu et encapsulée dans des sphères appelées MICELLES, qui se repoussent entre elles (charges négatives en surface) et sont entraînées par l’eau de rinçage !"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-27-savon-micelle"
       ]
     },
     {
@@ -455,5 +458,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-27-savon-micelle",
+      "titre": "Structure amphiphile de l’ion savon (R—COO⁻) et action dégraissante en micelle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure amphiphile d'un ion savon et formation d'une micelle autour d'une tache de graisse\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mode d’action du savon : ion carboxylate amphiphile (R—COO⁻) et formation de micelles</text>\n\n  <!-- Gauche : Structure d'un ion carboxylate -->\n  <rect x=\"22\" y=\"44\" width=\"332\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"188\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Structure amphiphile de R—COO⁻</text>\n\n  <!-- Queue zigzag lipophile -->\n  <polyline points=\"54,142 74,126 94,158 114,126 134,158 154,126 174,158 194,126 214,142 246,142\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <!-- Tête hydrophile -->\n  <circle cx=\"272\" cy=\"142\" r=\"24\" fill=\"#3B82F6\"/>\n  <text x=\"272\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">COO⁻</text>\n\n  <text x=\"142\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Queue apolaire (chaîne R)</text>\n  <text x=\"142\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Hydrophobe / Lipophile (aime l’huile)</text>\n\n  <text x=\"276\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Tête polaire</text>\n  <text x=\"276\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Hydrophile (aime l’eau)</text>\n\n  <text x=\"188\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Saponification : Corps gras + Soude → Savon + Glycérol</text>\n\n  <!-- Droite : Micelle dans l'eau -->\n  <rect x=\"374\" y=\"44\" width=\"324\" height=\"226\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.4\"/>\n  <text x=\"536\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">2. Micelle emprisonnant la graisse dans l’eau</text>\n\n  <!-- Gouttelette de graisse centrale en (536, 158) -->\n  <circle cx=\"536\" cy=\"158\" r=\"34\" fill=\"#FDE68A\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"536\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">Graisse</text>\n\n  <!-- 8 ions savon radiaux autour de la graisse -->\n  <g stroke=\"#E85D3F\" stroke-width=\"2.4\">\n    <line x1=\"536\" y1=\"124\" x2=\"536\" y2=\"96\"/><line x1=\"536\" y1=\"192\" x2=\"536\" y2=\"220\"/>\n    <line x1=\"502\" y1=\"158\" x2=\"474\" y2=\"158\"/><line x1=\"570\" y1=\"158\" x2=\"598\" y2=\"158\"/>\n    <line x1=\"512\" y1=\"134\" x2=\"492\" y2=\"114\"/><line x1=\"560\" y1=\"134\" x2=\"580\" y2=\"114\"/>\n    <line x1=\"512\" y1=\"182\" x2=\"492\" y2=\"202\"/><line x1=\"560\" y1=\"182\" x2=\"580\" y2=\"202\"/>\n  </g>\n  <g fill=\"#3B82F6\">\n    <circle cx=\"536\" cy=\"92\" r=\"8\"/><circle cx=\"536\" cy=\"224\" r=\"8\"/>\n    <circle cx=\"470\" cy=\"158\" r=\"8\"/><circle cx=\"602\" cy=\"158\" r=\"8\"/>\n    <circle cx=\"489\" cy=\"111\" r=\"8\"/><circle cx=\"583\" cy=\"111\" r=\"8\"/>\n    <circle cx=\"489\" cy=\"205\" r=\"8\"/><circle cx=\"583\" cy=\"205\" r=\"8\"/>\n  </g>\n  <text x=\"656\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1D4ED8\">Eau (H₂O)</text>\n  <text x=\"536\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">Les têtes COO⁻ tournées vers l’eau entraînent la graisse au rinçage</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans une eau dure (riche en ions Ca²⁺ et Mg²⁺), le savon précipite et mousse mal : les détergents synthétiques évitent ce défaut."
+        },
+        {
+          "num": 2,
+          "label": "Distinguer antiseptique (appliqué sur peau/plaie vivante) et désinfectant (appliqué sur surfaces inertes, ex. eau de Javel)."
+        }
+      ]
+    }
+  ]
 }
