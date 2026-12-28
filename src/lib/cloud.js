@@ -152,6 +152,30 @@ export function isCloudPassActive() {
   return new Date(cachedActivePass.expiresAt).getTime() > Date.now();
 }
 
+/** Le Pass se renouvelle pendant ses 7 derniers jours (même règle que le serveur). */
+const RENEW_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * Où en est le Pass de l'élève : date de fin, date à partir de laquelle il peut
+ * le renouveler, et si c'est déjà possible. Un renouvellement commence à la fin
+ * du Pass en cours : aucun jour n'est perdu.
+ */
+export function getPassRenewalInfo() {
+  if (!isCloudPassActive()) return { active: false, canRenew: false, expiresAt: null, renewableFrom: null };
+  const expiresAt = new Date(cachedActivePass.expiresAt);
+  const renewableFrom = new Date(expiresAt.getTime() - RENEW_WINDOW_MS);
+  return { active: true, canRenew: Date.now() >= renewableFrom.getTime(), expiresAt, renewableFrom };
+}
+
+/** Date courte en français, ex. « 26 janvier ». */
+export function formatPassDate(date) {
+  try {
+    return new Date(date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', timeZone: 'Africa/Dakar' });
+  } catch {
+    return '';
+  }
+}
+
 /** L'auth passe par cookie httpOnly : aucun jeton n'est exposé au JavaScript. */
 export async function getAccessToken() {
   return '';
@@ -692,7 +716,10 @@ const CHECKOUT_ERROR_MESSAGES = {
 };
 
 /** Message en français pour un échec de startPassCheckout. */
-export function passCheckoutMessage(error) {
+export function passCheckoutMessage(error, result = {}) {
+  if (error === 'SUBSCRIPTION_EXISTS' && result?.renewableFrom) {
+    return `Ton Pass Daradji est encore actif. Tu pourras le renouveler à partir du ${formatPassDate(result.renewableFrom)}, sans perdre aucun jour.`;
+  }
   return CHECKOUT_ERROR_MESSAGES[error] || 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.';
 }
 
@@ -715,5 +742,6 @@ export async function startPassCheckout(plan) {
   }
   if (res.status === 0) return { ok: false, error: 'OFFLINE' };
   if (res.status === 401) return { ok: false, error: 'NOT_SIGNED_IN' };
-  return { ok: false, error: res.data?.error || 'PAYMENT_INIT_FAILED' };
+  const renewableFrom = typeof res.data?.renewableFrom === 'string' ? res.data.renewableFrom : undefined;
+  return { ok: false, error: res.data?.error || 'PAYMENT_INIT_FAILED', ...(renewableFrom ? { renewableFrom } : {}) };
 }

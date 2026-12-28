@@ -11,12 +11,11 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { prisma } from '@/lib/server/prisma';
 import { fetchMonerooPayment, verifyMonerooSignature } from '@/lib/server/payments/moneroo';
 import { createNotification } from '@/lib/server/notifications';
-import { PLANS, isPlanId, planDays } from '@/lib/subscription-plans';
+import { PLANS, isPlanId } from '@/lib/subscription-plans';
 import { log } from '@/lib/server/observability/log';
-import { ACTIVATABLE_STATUSES } from '@/lib/server/daraji/pass-activation';
+import { ACTIVATABLE_STATUSES, passPeriod } from '@/lib/server/daraji/pass-activation';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
-const DAY_MS = 24 * 60 * 60 * 1000;
 const HANDLED_EVENTS = new Set(['payment.success', 'payment.failed', 'payment.cancelled']);
 
 interface MonerooEvent {
@@ -69,9 +68,11 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     const subId = sub.id;
 
     if (paid && amountOk) {
-      const start = new Date();
-      const end = new Date(start.getTime() + planDays(sub.plan) * DAY_MS);
+      let end = new Date();
       const activated = await prisma.$transaction(async (tx) => {
+        const period = await passPeriod(tx, sub);
+        const start = period.start;
+        end = period.end;
         const r = await tx.subscription.updateMany({
           where: { id: subId, status: { in: ACTIVATABLE_STATUSES } },
           data: { status: 'ACTIVE', currentPeriodStart: start, currentPeriodEnd: end, externalRef: paymentId },

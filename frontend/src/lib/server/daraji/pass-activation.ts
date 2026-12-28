@@ -16,15 +16,35 @@ const DAY_MS = 24 * 60 * 60 * 1000;
  */
 export const ACTIVATABLE_STATUSES = ['PENDING', 'FAILED'];
 
+/** Un Pass peut être renouvelé pendant ses 7 derniers jours. */
+export const RENEW_WINDOW_MS = 7 * DAY_MS;
+
+/**
+ * Période d'un Pass qu'on active. Renouvellement anticipé : le nouveau Pass
+ * commence à la fin du Pass encore actif, pour que l'élève ne perde aucun jour.
+ */
+export async function passPeriod(
+  tx: Prisma.TransactionClient,
+  sub: { id: string; userId: string; plan: string },
+): Promise<{ start: Date; end: Date }> {
+  const now = new Date();
+  const current = await tx.subscription.findFirst({
+    where: { userId: sub.userId, status: 'ACTIVE', id: { not: sub.id }, currentPeriodEnd: { gt: now } },
+    orderBy: { currentPeriodEnd: 'desc' },
+    select: { currentPeriodEnd: true },
+  });
+  const start = current ? current.currentPeriodEnd : now;
+  return { start, end: new Date(start.getTime() + planDays(sub.plan) * DAY_MS) };
+}
+
 /** Passe la souscription en ACTIVE. Renvoie la fin de période, ou null si elle ne pouvait pas l'être. */
 export async function activateMonerizPass(
   tx: Prisma.TransactionClient,
-  sub: { id: string; plan: string; checkoutSessionId: string | null },
+  sub: { id: string; userId: string; plan: string; checkoutSessionId: string | null },
   paymentId: string,
   sessionId: string | null,
 ): Promise<Date | null> {
-  const start = new Date();
-  const end = new Date(start.getTime() + planDays(sub.plan) * DAY_MS);
+  const { start, end } = await passPeriod(tx, sub);
   const r = await tx.subscription.updateMany({
     where: { id: sub.id, status: { in: ACTIVATABLE_STATUSES } },
     data: {

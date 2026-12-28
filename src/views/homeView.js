@@ -8,6 +8,8 @@ import { ANNALES_PAPERS } from '../data/annales.js';
 import {
   getCurrentUser,
   isCloudPassActive,
+  getPassRenewalInfo,
+  formatPassDate,
   getCachedCloudFeatured,
   startPassCheckout,
   passCheckoutMessage,
@@ -110,6 +112,16 @@ function getExamCountdownInfo(classId) {
     daysLeft,
     targetYear: target.getFullYear()
   };
+}
+
+/** Ligne sous les boutons de paiement : renouvellement anticipé si un Pass est en cours. */
+function passReassureText() {
+  const info = getPassRenewalInfo();
+  if (!info.active || isAdminBypassActive()) return 'Activation immédiate · Sans abonnement automatique';
+  if (info.canRenew) {
+    return `Renouvelle maintenant : ton nouveau Pass commencera le ${formatPassDate(info.expiresAt)}, aucun jour perdu.`;
+  }
+  return `Tu pourras renouveler ton Pass à partir du ${formatPassDate(info.renewableFrom)}.`;
 }
 
 export function renderHomeView(store) {
@@ -396,7 +408,7 @@ export function renderHomeView(store) {
                 isAdminBypassActive()
                   ? '<span class="pr-badge pr-badge--ok">Actif (Mode Admin)</span>'
                   : isCloudPassActive()
-                    ? '<span class="pr-badge pr-badge--ok">Pass Daradji actif</span>'
+                    ? `<span class="pr-badge pr-badge--ok">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
                     : ''
               }
             </div>
@@ -426,7 +438,7 @@ export function renderHomeView(store) {
                 <button type="button" class="pr-btn pr-btn--wave pass-pay-btn" data-provider="Moneroo">Payer avec Wave</button>
                 <button type="button" class="pr-btn pr-btn--orange pass-pay-btn" data-provider="Moneroo">Orange Money</button>
               </div>
-              <p class="pr-reassure">Activation immédiate · Sans abonnement automatique</p>
+              <p class="pr-reassure">${passReassureText()}</p>
               <div id="pass-payment-feedback" class="callout callout-astuce" hidden></div>
             </div>
           </article>
@@ -580,7 +592,7 @@ export function bindHomeEvents(container) {
         return;
       }
       btn.disabled = false;
-      if (payFeedback) payFeedback.textContent = passCheckoutMessage(result.error);
+      if (payFeedback) payFeedback.textContent = passCheckoutMessage(result.error, result);
       // Paiement déjà reçu (confirmation retrouvée par izikit) : on affiche le Pass actif.
       if (result.error === 'SUBSCRIPTION_EXISTS') refreshActiveSubscription().catch(() => null);
     });

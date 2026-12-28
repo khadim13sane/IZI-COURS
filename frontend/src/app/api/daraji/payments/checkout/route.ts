@@ -19,6 +19,7 @@ import { clientAppHome } from '@/lib/client-app';
 import { PLAN_IDS, PLANS } from '@/lib/subscription-plans';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
+import { RENEW_WINDOW_MS } from '@/lib/server/daraji/pass-activation';
 
 const Body = z.object({
   plan: z.enum(PLAN_IDS),
@@ -84,13 +85,21 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     if (!mode && !process.env.MONEROO_SECRET_KEY) return PAYMENTS_DISABLED();
 
     const userId = auth.user.sub;
+    // Renouvellement possible pendant les 7 derniers jours du Pass ; avant, refus
+    // (évite un second achat par erreur). Les jours restants ne sont pas perdus :
+    // le nouveau Pass commence à la fin de l'actuel (passPeriod).
     const active = await prisma.subscription.findFirst({
-      where: { userId, status: 'ACTIVE', currentPeriodEnd: { gt: new Date() } },
-      select: { id: true },
+      where: { userId, status: 'ACTIVE', currentPeriodEnd: { gt: new Date(Date.now() + RENEW_WINDOW_MS) } },
+      orderBy: { currentPeriodEnd: 'desc' },
+      select: { id: true, currentPeriodEnd: true },
     });
     if (active) {
       return NextResponse.json(
-        { error: 'SUBSCRIPTION_EXISTS', message: 'Tu as déjà un Pass Daraji actif.' },
+        {
+          error: 'SUBSCRIPTION_EXISTS',
+          message: 'Tu as déjà un Pass Daraji actif.',
+          renewableFrom: new Date(active.currentPeriodEnd.getTime() - RENEW_WINDOW_MS).toISOString(),
+        },
         { status: 409 },
       );
     }

@@ -1,0 +1,37 @@
+// Période d'un Pass activé : un renouvellement commence à la fin du Pass en cours.
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { prismaMock } from '@/test-utils/prisma-mock';
+
+vi.mock('@/lib/server/notifications', () => ({ createNotification: vi.fn(async () => null) }));
+
+import { activateMonerizPass } from './pass-activation';
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+const SUB = { id: 'sub_new', userId: 'u1', plan: 'MONTHLY', checkoutSessionId: 'cs_1' };
+
+beforeEach(() => {
+  prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
+  prismaMock.subscription.findFirst.mockResolvedValue(null);
+});
+
+describe('activateMonerizPass', () => {
+  it('starts now for a student with no active Pass', async () => {
+    const before = Date.now();
+    const end = await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as { currentPeriodStart: Date; currentPeriodEnd: Date };
+    expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(30 * DAY_MS);
+    expect(end).toEqual(data.currentPeriodEnd);
+  });
+
+  it('starts at the end of the current Pass when the student renews early (no day lost)', async () => {
+    const currentEnd = new Date(Date.now() + 3 * DAY_MS);
+    prismaMock.subscription.findFirst.mockResolvedValue({ currentPeriodEnd: currentEnd } as never);
+    await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
+    const query = prismaMock.subscription.findFirst.mock.calls[0]![0]!;
+    expect(query.where).toMatchObject({ userId: 'u1', status: 'ACTIVE', id: { not: 'sub_new' } });
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as { currentPeriodStart: Date; currentPeriodEnd: Date };
+    expect(data.currentPeriodStart).toEqual(currentEnd);
+    expect(data.currentPeriodEnd.getTime()).toBe(currentEnd.getTime() + 30 * DAY_MS);
+  });
+});

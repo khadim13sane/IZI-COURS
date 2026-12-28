@@ -28,6 +28,8 @@ function post(body: unknown, csrf = true) {
   );
 }
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
 beforeEach(() => {
   vi.stubEnv('MONEROO_SECRET_KEY', 'sk_test_abc');
   vi.stubEnv('MONERIZ_SECRET_KEY', '');
@@ -75,13 +77,32 @@ describe('POST /api/daraji/payments/checkout', () => {
     expect(mockInit).not.toHaveBeenCalled();
   });
 
-  it('returns 409 SUBSCRIPTION_EXISTS when an unexpired Pass is active', async () => {
-    prismaMock.subscription.findFirst.mockResolvedValue({ id: 'old' } as never);
+  it('returns 409 SUBSCRIPTION_EXISTS while the active Pass still has more than 7 days left', async () => {
+    const end = new Date(Date.now() + 30 * DAY_MS);
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 'old', currentPeriodEnd: end } as never);
+    const before = Date.now();
     const res = await post({ plan: 'MONTHLY' });
     expect(res.status).toBe(409);
-    expect((await res.json()).error).toBe('SUBSCRIPTION_EXISTS');
-    const where = prismaMock.subscription.findFirst.mock.calls[0]![0]!.where!;
-    expect(where).toMatchObject({ userId: 'u1', status: 'ACTIVE', currentPeriodEnd: { gt: expect.any(Date) } });
+    const body = await res.json();
+    expect(body.error).toBe('SUBSCRIPTION_EXISTS');
+    expect(body.renewableFrom).toBe(new Date(end.getTime() - 7 * DAY_MS).toISOString());
+    const where = prismaMock.subscription.findFirst.mock.calls[0]![0]!.where! as {
+      userId: string;
+      status: string;
+      currentPeriodEnd: { gt: Date };
+    };
+    expect(where).toMatchObject({ userId: 'u1', status: 'ACTIVE' });
+    const gap = where.currentPeriodEnd.gt.getTime() - before;
+    expect(gap).toBeGreaterThanOrEqual(7 * DAY_MS - 50);
+    expect(gap).toBeLessThan(7 * DAY_MS + 5000);
+    expect(mockInit).not.toHaveBeenCalled();
+  });
+
+  it('lets a student renew in the last 7 days of the Pass', async () => {
+    // Aucun Pass ne finit après J+7 : le paiement de renouvellement est créé.
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(200);
+    expect(prismaMock.subscription.create).toHaveBeenCalled();
   });
 
   it('creates a PENDING MONTHLY subscription at 2000 FCFA and returns the checkout URL', async () => {
