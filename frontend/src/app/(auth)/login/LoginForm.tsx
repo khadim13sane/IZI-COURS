@@ -1,8 +1,7 @@
 'use client';
 
-import { Suspense, useState, type FormEvent } from 'react';
+import { useState, type FormEvent } from 'react';
 import Link from 'next/link';
-import { useRouter, useSearchParams } from 'next/navigation';
 import { api, ApiError } from '@/lib/api';
 import { useAuth } from '@/contexts/AuthContext';
 import {
@@ -15,15 +14,11 @@ import {
 } from '@/components/AuthCard';
 import { ErrorNote } from '@/components/ui';
 
-function safeNext(raw: string | null): string {
-  return raw && raw.startsWith('/') && !raw.startsWith('//') ? raw : '/dashboard';
-}
+type Props = { googleEnabled: boolean; returnTo: string };
 
-function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
-  const router = useRouter();
-  const params = useSearchParams();
+function LoginForm({ googleEnabled, returnTo }: Props) {
   const { refresh } = useAuth();
-  const next = safeNext(params.get('next'));
+  const nextQuery = `next=${encodeURIComponent(returnTo)}`;
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -38,7 +33,8 @@ function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
     try {
       await api('/api/auth/login', { method: 'POST', body: { email, password } });
       await refresh();
-      router.replace(next);
+      // Full navigation: returnTo is usually a Daraji page, not an izikit route.
+      window.location.assign(returnTo);
     } catch (err) {
       if (err instanceof ApiError) {
         if (err.code === 'EMAIL_NOT_VERIFIED') setUnverified(true);
@@ -63,7 +59,7 @@ function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
     <AuthCard
       title="Bon retour"
       subtitle="Connecte-toi pour continuer."
-      tabs={<AuthTabs active="login" />}
+      tabs={<AuthTabs active="login" query={nextQuery} />}
     >
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
         <AuthField
@@ -95,7 +91,7 @@ function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
         {error && <ErrorNote message={error} />}
         {unverified && (
           <Link
-            href={`/verify-email?email=${encodeURIComponent(email)}`}
+            href={`/verify-email?email=${encodeURIComponent(email)}&${nextQuery}`}
             className={`text-sm ${authLinkClass}`}
           >
             Vérifier mon adresse email
@@ -105,15 +101,11 @@ function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
           Se connecter
         </AuthSubmit>
       </form>
-      <GoogleSection enabled={googleEnabled} next={next} />
+      <GoogleSection enabled={googleEnabled} next={returnTo} />
     </AuthCard>
   );
 }
 
-export default function LoginClient({ googleEnabled }: { googleEnabled: boolean }) {
-  return (
-    <Suspense fallback={null}>
-      <LoginForm googleEnabled={googleEnabled} />
-    </Suspense>
-  );
+export default function LoginClient(props: Props) {
+  return <LoginForm {...props} />;
 }

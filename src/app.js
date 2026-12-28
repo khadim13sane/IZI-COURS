@@ -7,7 +7,7 @@ import { renderBottomNav } from './components/bottomNav.js';
 import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
-import { renderAuthModal, bindAuthModal, openAuthModal } from './components/authModal.js';
+import { renderAuthModal, bindAuthModal } from './components/authModal.js';
 import {
   renderPassPaywallModal,
   bindPassPaywallModal,
@@ -480,7 +480,6 @@ function bootApp() {
   store.setCloudSyncHandler(() => scheduleCloudSync(store));
   onCloudAuthChange(() => renderApp());
   const authErrorMessage = consumeAuthError();
-  if (authErrorMessage) openAuthModal();
   renderApp();
   if (authErrorMessage) showToast(authErrorMessage);
   // Compte et Pass : serveur izikit (cookie de session). Hors ligne, l'app reste en invité.

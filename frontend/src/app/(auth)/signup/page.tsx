@@ -1,9 +1,10 @@
+import { authReturnFromParams } from '@/lib/server/auth-return';
 import { isGoogleSignInConfigured } from '@/lib/server/oauth/google-config';
 import SignupForm from './SignupForm';
 
-// Read Google's configuration per request, not once at build time.
-export const dynamic = 'force-dynamic';
+type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-export default function SignupPage() {
-  return <SignupForm googleEnabled={isGoogleSignInConfigured()} />;
+export default async function SignupPage({ searchParams }: Props) {
+  const returnTo = authReturnFromParams((await searchParams).next);
+  return <SignupForm googleEnabled={isGoogleSignInConfigured()} returnTo={returnTo} />;
 }

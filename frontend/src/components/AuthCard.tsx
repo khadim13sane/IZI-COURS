@@ -147,7 +147,7 @@ export function AuthCard({
 }
 
 /** Pill segmented control between /login and /signup. */
-export function AuthTabs({ active }: { active: 'login' | 'signup' }) {
+export function AuthTabs({ active, query }: { active: 'login' | 'signup'; query?: string }) {
   const items = [
     { key: 'login', href: '/login', label: 'Se connecter' },
     { key: 'signup', href: '/signup', label: 'Créer un compte' },
@@ -162,7 +162,7 @@ export function AuthTabs({ active }: { active: 'login' | 'signup' }) {
         return (
           <Link
             key={item.key}
-            href={item.href}
+            href={query ? `${item.href}?${query}` : item.href}
             aria-current={isActive ? 'page' : undefined}
             className={cn(
               'flex min-h-10 items-center justify-center rounded-lg text-sm font-semibold transition-colors',

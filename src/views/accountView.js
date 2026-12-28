@@ -6,10 +6,7 @@ import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode } from './adminView.js';
 import {
   getCurrentUser,
-  signInWithEmail,
-  signUpWithEmail,
   signOutCloud,
-  resendVerification,
   syncLocalToCloud
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
@@ -95,20 +92,10 @@ export function renderAccountView(store) {
                 <p class="muted" style="font-size:0.88rem;margin:0;">
                   Connecte-toi ou crée un compte pour retrouver ta progression et ton Pass Daradji sur tous tes téléphones. Tes données locales seront fusionnées automatiquement.
                 </p>
-                <form id="cloud-auth-form" class="grid grid-3" style="margin-top:0.4rem;align-items:end;">
-                  <div class="form-field">
-                    <label for="cloud-email">Email</label>
-                    <input id="cloud-email" name="email" type="email" class="input" required placeholder="eleve@exemple.sn" />
-                  </div>
-                  <div class="form-field">
-                    <label for="cloud-password">Mot de passe</label>
-                    <input id="cloud-password" name="password" type="password" class="input" required placeholder="10 caractères min." />
-                  </div>
-                  <div class="cluster">
-                    <button type="submit" data-auth-action="signin" class="btn btn-primary btn-sm">Connexion</button>
-                    <button type="button" id="cloud-signup-btn" class="btn btn-outline btn-sm">Créer un compte</button>
-                  </div>
-                </form>
+                <div class="cluster" style="margin-top:0.4rem;">
+                  <button type="button" id="cloud-login-btn" class="btn btn-primary btn-sm">Se connecter</button>
+                  <button type="button" id="cloud-signup-btn" class="btn btn-outline btn-sm">Créer un compte</button>
+                </div>
               </div>
             `;
           })()}
@@ -372,45 +359,9 @@ export function bindAccountView(container, store, rerender) {
     showToast(active ? 'Mode Économiseur de data activé.' : 'Mode Économiseur de data désactivé.');
   });
 
-  const authForm = container.querySelector('#cloud-auth-form');
-  authForm?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const email = String(authForm.querySelector('#cloud-email')?.value || '').trim();
-    const password = String(authForm.querySelector('#cloud-password')?.value || '');
-    const res = await signInWithEmail(email, password);
-    if (!res.ok) {
-      if (res.code === 'EMAIL_NOT_VERIFIED') {
-        await resendVerification(email);
-        openAuthModal({ verifyEmail: email, onSuccess: rerender });
-        showToast('Ton email n’est pas encore vérifié : un nouveau code vient de t’être envoyé.');
-        return;
-      }
-      showToast(res.error || 'Connexion impossible.');
-      return;
-    }
-    await syncLocalToCloud(store);
-    showToast('Connecté ! Progression locale synchronisée.');
-    rerender();
-  });
-
-  container.querySelector('#cloud-signup-btn')?.addEventListener('click', async () => {
-    const email = String(container.querySelector('#cloud-email')?.value || '').trim();
-    const password = String(container.querySelector('#cloud-password')?.value || '');
-    if (!email || password.length < 10) {
-      showToast('Entre un email valide et un mot de passe (10 caractères min.).');
-      return;
-    }
-    const profileFirstName = store.getState().profile?.firstName || '';
-    // « Awa » est le prénom d'exemple du profil invité : ne pas l'envoyer au serveur.
-    const firstName = profileFirstName !== 'Awa' ? profileFirstName : '';
-    const res = await signUpWithEmail(email, password, firstName);
-    if (!res.ok) {
-      showToast(res.error || 'Inscription impossible.');
-      return;
-    }
-    openAuthModal({ verifyEmail: email, onSuccess: rerender });
-    showToast('Compte créé. Saisis le code reçu par email pour l’activer.');
-  });
+  // Connexion et inscription : page de connexion DaradjiSN, retour ici ensuite.
+  container.querySelector('#cloud-login-btn')?.addEventListener('click', () => openAuthModal());
+  container.querySelector('#cloud-signup-btn')?.addEventListener('click', () => openAuthModal({ mode: 'signup' }));
 
   container.querySelector('#cloud-sync-now-btn')?.addEventListener('click', async () => {
     const res = await syncLocalToCloud(store);

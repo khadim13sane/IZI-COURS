@@ -12,6 +12,7 @@ import {
   resetPassword,
   getCurrentUser
 } from '../lib/cloud.js';
+import { API_BASE } from '../lib/apiClient.js';
 
 const SOFT_PROMPT_DISMISS_KEY = 'daraji_soft_auth_dismiss_until_v1';
 const FORTY_EIGHT_HOURS_MS = 48 * 60 * 60 * 1000;
@@ -51,7 +52,32 @@ export function dismissSoftQuizPrompt48h() {
   }
 }
 
+/**
+ * Adresse de la page de connexion d'izikit (même domaine en production grâce aux
+ * réécritures de vercel.json), avec ?next= pour revenir sur la page actuelle.
+ */
+export function authPageUrl(options = {}, base = API_BASE, here = window.location.href) {
+  const next = `next=${encodeURIComponent(here)}`;
+  const email = typeof options.verifyEmail === 'string' ? options.verifyEmail.trim() : '';
+  if (email) return `${base}/verify-email?email=${encodeURIComponent(email)}&${next}`;
+  return `${base}/${options.mode === 'signup' ? 'signup' : 'login'}?${next}`;
+}
+
+/** Toute connexion passe par la page de connexion DaradjiSN, puis revient ici. */
 export function openAuthModal(options = {}) {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    showToast('Connecte-toi à internet pour te connecter à ton compte.');
+    return;
+  }
+  if (typeof window !== 'undefined' && window.location) {
+    window.location.assign(authPageUrl(options));
+    return;
+  }
+  openAuthModalInPlace(options);
+}
+
+/** Ancienne fenêtre de connexion intégrée, conservée pour un retour arrière simple. */
+function openAuthModalInPlace(options = {}) {
   authModalOpen = true;
   authModalOptions = {
     // Raison de l'ouverture (ex. score de quiz à sauvegarder), affichée sous le titre.

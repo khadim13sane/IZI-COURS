@@ -14,7 +14,13 @@ const MESSAGES: Record<string, string> = {
   VALIDATION_FAILED: 'Vérifiez les champs saisis.',
 };
 
-export default function SignupForm({ googleEnabled }: { googleEnabled: boolean }) {
+export default function SignupForm({
+  googleEnabled,
+  returnTo,
+}: {
+  googleEnabled: boolean;
+  returnTo: string;
+}) {
   const router = useRouter();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
@@ -32,7 +38,9 @@ export default function SignupForm({ googleEnabled }: { googleEnabled: boolean }
         method: 'POST',
         body: { email, password, firstName, lastName },
       });
-      router.push(`/verify-email?email=${encodeURIComponent(email)}`);
+      router.push(
+        `/verify-email?email=${encodeURIComponent(email)}&next=${encodeURIComponent(returnTo)}`,
+      );
     } catch (err) {
       setError(err instanceof ApiError ? (MESSAGES[err.code] ?? err.message) : 'Erreur réseau.');
     } finally {
@@ -44,7 +52,7 @@ export default function SignupForm({ googleEnabled }: { googleEnabled: boolean }
     <AuthCard
       title="Créer un compte"
       subtitle="Commence gratuitement en 30 secondes."
-      tabs={<AuthTabs active="signup" />}
+      tabs={<AuthTabs active="signup" query={`next=${encodeURIComponent(returnTo)}`} />}
       footer="Un code de vérification te sera envoyé par email."
     >
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
@@ -95,7 +103,7 @@ export default function SignupForm({ googleEnabled }: { googleEnabled: boolean }
           Créer mon compte
         </AuthSubmit>
       </form>
-      <GoogleSection enabled={googleEnabled} />
+      <GoogleSection enabled={googleEnabled} next={returnTo} />
     </AuthCard>
   );
 }
