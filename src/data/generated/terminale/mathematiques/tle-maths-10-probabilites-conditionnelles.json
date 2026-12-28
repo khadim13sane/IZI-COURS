@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $P(A) = 0,35$, quelle est la probabilité de l’événement contraire $\\bar{A}$ ?",
-      "options": ["$0,35$", "$0,65$", "$1,35$", "$-0,35$"],
+      "options": [
+        "$0,35$",
+        "$0,65$",
+        "$1,35$",
+        "$-0,35$"
+      ],
       "correctIndex": 1,
       "explanation": "$P(\\bar{A}) = 1 - P(A) = 1 - 0,35 = 0,65$."
     },
     {
       "question": "Que vaut le coefficient binomial $\\binom{5}{2} = C_5^2$ ?",
-      "options": ["$7$", "$10$", "$20$", "$25$"],
+      "options": [
+        "$7$",
+        "$10$",
+        "$20$",
+        "$25$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = 10$."
     },
     {
       "question": "Quelle formule relie $P(A \\cup B)$, $P(A)$, $P(B)$ et $P(A \\cap B)$ ?",
-      "options": ["$P(A \\cup B) = P(A) + P(B)$", "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$", "$P(A \\cup B) = P(A) \\times P(B)$", "$P(A \\cup B) = P(A) - P(B)$"],
+      "options": [
+        "$P(A \\cup B) = P(A) + P(B)$",
+        "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+        "$P(A \\cup B) = P(A) \\times P(B)$",
+        "$P(A \\cup B) = P(A) - P(B)$"
+      ],
       "correctIndex": 1,
       "explanation": "On retranche $P(A \\cap B)$ pour ne pas compter deux fois les issues communes à $A$ et $B$."
     }
@@ -55,11 +70,31 @@
             "Le tableau suivant récapitule les trois modèles classiques pour le tirage de $p$ objets parmi $n$ :"
           ],
           "tableau": {
-            "headers": ["Type de tirage ($p$ parmi $n$)", "Ordre ?", "Remise ?", "Formule de dénombrement"],
+            "headers": [
+              "Type de tirage ($p$ parmi $n$)",
+              "Ordre ?",
+              "Remise ?",
+              "Formule de dénombrement"
+            ],
             "rows": [
-              ["Successif AVEC remise ($p$-liste)", "Oui", "Oui", "$n^p$"],
-              ["Successif SANS remise (arrangement)", "Oui", "Non", "$A_n^p = \\frac{n!}{(n - p)!}$ (si $p = n$ : $n!$)"],
-              ["Simultané (combinaison)", "Non", "Non", "$C_n^p = \\binom{n}{p} = \\frac{n!}{p!(n - p)!}$"]
+              [
+                "Successif AVEC remise ($p$-liste)",
+                "Oui",
+                "Oui",
+                "$n^p$"
+              ],
+              [
+                "Successif SANS remise (arrangement)",
+                "Oui",
+                "Non",
+                "$A_n^p = \\frac{n!}{(n - p)!}$ (si $p = n$ : $n!$)"
+              ],
+              [
+                "Simultané (combinaison)",
+                "Non",
+                "Non",
+                "$C_n^p = \\binom{n}{p} = \\frac{n!}{p!(n - p)!}$"
+              ]
             ]
           }
         },
@@ -125,6 +160,9 @@
             "verification": "Les branches issues de $L$ vérifient $P_L(R) + P_L(\\bar{R}) = 0,7 + 0,3 = 1$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-10-arbre-pondere"
       ]
     },
     {
@@ -213,10 +251,25 @@
             "En effet, s’ils sont incompatibles, $P(A \\cap B) = 0$, alors que s’ils sont indépendants avec $P(A) > 0$ et $P(B) > 0$, on a $P(A \\cap B) = P(A)P(B) > 0$."
           ],
           "tableau": {
-            "headers": ["Notion", "Définition", "Conséquence sur $P(A \\cap B)$", "Conséquence sur $P(A \\cup B)$"],
+            "headers": [
+              "Notion",
+              "Définition",
+              "Conséquence sur $P(A \\cap B)$",
+              "Conséquence sur $P(A \\cup B)$"
+            ],
             "rows": [
-              ["Incompatibles (disjoints)", "$A \\cap B = \\varnothing$", "$P(A \\cap B) = 0$", "$P(A \\cup B) = P(A) + P(B)$"],
-              ["Indépendants", "$P_A(B) = P(B)$", "$P(A \\cap B) = P(A)P(B)$", "$P(A \\cup B) = P(A) + P(B) - P(A)P(B)$"]
+              [
+                "Incompatibles (disjoints)",
+                "$A \\cap B = \\varnothing$",
+                "$P(A \\cap B) = 0$",
+                "$P(A \\cup B) = P(A) + P(B)$"
+              ],
+              [
+                "Indépendants",
+                "$P_A(B) = P(B)$",
+                "$P(A \\cap B) = P(A)P(B)$",
+                "$P(A \\cup B) = P(A) + P(B) - P(A)P(B)$"
+              ]
             ]
           },
           "attention": "Toujours bien distinguer dans l’énoncé : « $A$ et $B$ » correspond à l’intersection $P(A \\cap B)$, tandis que « sachant $A$, la probabilité de $B$ » correspond à $P_A(B)$."
@@ -300,73 +353,133 @@
   "quiz": [
     {
       "question": "Quel outil de dénombrement utilise-t-on pour un tirage SIMULTANÉ de $p$ boules parmi $n$ ?",
-      "options": ["$n^p$", "$A_n^p$", "$\\binom{n}{p} = C_n^p$", "$n!$"],
+      "options": [
+        "$n^p$",
+        "$A_n^p$",
+        "$\\binom{n}{p} = C_n^p$",
+        "$n!$"
+      ],
       "correctIndex": 2,
       "explanation": "Un tirage simultané est sans ordre et sans remise : on utilise les combinaisons $\\binom{n}{p}$."
     },
     {
       "question": "Si $P(A) = 0,5$ et $P(A \\cap B) = 0,2$, que vaut $P_A(B)$ ?",
-      "options": ["$0,1$", "$0,4$", "$0,7$", "$2,5$"],
+      "options": [
+        "$0,1$",
+        "$0,4$",
+        "$0,7$",
+        "$2,5$"
+      ],
       "correctIndex": 1,
       "explanation": "$P_A(B) = \\frac{P(A \\cap B)}{P(A)} = \\frac{0,2}{0,5} = 0,4$."
     },
     {
       "question": "Si $P_A(B) = 0,3$, que vaut $P_A(\\bar{B})$ ?",
-      "options": ["$0,3$", "$0,7$", "Impossible à savoir", "$1 - P(A)$"],
+      "options": [
+        "$0,3$",
+        "$0,7$",
+        "Impossible à savoir",
+        "$1 - P(A)$"
+      ],
       "correctIndex": 1,
       "explanation": "$P_A$ est une probabilité, donc $P_A(\\bar{B}) = 1 - P_A(B) = 0,7$."
     },
     {
       "question": "Sur un arbre pondéré, la somme des probabilités des branches issues d’un même nœud vaut :",
-      "options": ["$0$", "$0,5$", "$1$", "$P(A)$"],
+      "options": [
+        "$0$",
+        "$0,5$",
+        "$1$",
+        "$P(A)$"
+      ],
       "correctIndex": 2,
       "explanation": "La somme des probabilités issues de tout nœud est toujours égale à $1$."
     },
     {
       "question": "Si $A$ et $B$ sont indépendants avec $P(A) = 0,6$ et $P(B) = 0,5$, que vaut $P(A \\cap B)$ ?",
-      "options": ["$0,3$", "$1,1$", "$0,1$", "$0$"],
+      "options": [
+        "$0,3$",
+        "$1,1$",
+        "$0,1$",
+        "$0$"
+      ],
       "correctIndex": 0,
       "explanation": "Par indépendance, $P(A \\cap B) = P(A) \\times P(B) = 0,6 \\times 0,5 = 0,3$."
     },
     {
       "question": "Avec les mêmes données ($A, B$ indépendants, $P(A) = 0,6$, $P(B) = 0,5$), que vaut $P(A \\cup B)$ ?",
-      "options": ["$1,1$", "$0,8$", "$0,3$", "$0,55$"],
+      "options": [
+        "$1,1$",
+        "$0,8$",
+        "$0,3$",
+        "$0,55$"
+      ],
       "correctIndex": 1,
       "explanation": "$P(A \\cup B) = 0,6 + 0,5 - 0,3 = 0,8$."
     },
     {
       "question": "Deux événements $A$ et $B$ de probabilités $0,3$ et $0,4$ sont incompatibles. Sont-ils indépendants ?",
-      "options": ["Oui toujours", "Non jamais", "Seulement si $P(A \\cup B) = 0,7$", "On ne peut pas savoir"],
+      "options": [
+        "Oui toujours",
+        "Non jamais",
+        "Seulement si $P(A \\cup B) = 0,7$",
+        "On ne peut pas savoir"
+      ],
       "correctIndex": 1,
       "explanation": "Incompatibles $\\implies P(A \\cap B) = 0$, alors que $P(A)P(B) = 0,12 \\neq 0$ : ils ne sont donc jamais indépendants."
     },
     {
       "question": "Que donne la formule des probabilités totales pour une partition $(A, \\bar{A})$ ?",
-      "options": ["$P(B) = P(A) + P(\\bar{A})$", "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$", "$P(B) = P_A(B) + P_{\\bar{A}}(B)$", "$P(B) = P(A)P(B)$"],
+      "options": [
+        "$P(B) = P(A) + P(\\bar{A})$",
+        "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$",
+        "$P(B) = P_A(B) + P_{\\bar{A}}(B)$",
+        "$P(B) = P(A)P(B)$"
+      ],
       "correctIndex": 1,
       "explanation": "$P(B) = P(A \\cap B) + P(\\bar{A} \\cap B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$."
     },
     {
       "question": "Si $P(A) = 0,4$, $P_A(B) = 0,5$ et $P(B) = 0,5$, que vaut $P_B(A)$ ?",
-      "options": ["$0,2$", "$0,4$", "$0,8$", "$0,5$"],
+      "options": [
+        "$0,2$",
+        "$0,4$",
+        "$0,8$",
+        "$0,5$"
+      ],
       "correctIndex": 1,
       "explanation": "$P_B(A) = \\frac{P(A)P_A(B)}{P(B)} = \\frac{0,4 \\times 0,5}{0,5} = 0,4$ (ici $A$ et $B$ sont indépendants !)."
     },
     {
       "question": "Combien y a-t-il de codes PIN à $4$ chiffres (de $0$ à $9$, répétitions autorisées) ?",
-      "options": ["$40$", "$A_{10}^4$", "$10^4 = 10\\,000$", "$\\binom{10}{4}$"],
+      "options": [
+        "$40$",
+        "$A_{10}^4$",
+        "$10^4 = 10\\,000$",
+        "$\\binom{10}{4}$"
+      ],
       "correctIndex": 2,
       "explanation": "Ordre important et répétition autorisée ($4$-liste parmi $10$) : $10^4 = 10\\,000$."
     },
     {
       "question": "Si $A$ et $B$ sont indépendants, alors $P(A \\cap \\bar{B})$ est égal à :",
-      "options": ["$P(A)(1 - P(B))$", "$1 - P(A)P(B)$", "$P(A) - P(B)$", "$0$"],
+      "options": [
+        "$P(A)(1 - P(B))$",
+        "$1 - P(A)P(B)$",
+        "$P(A) - P(B)$",
+        "$0$"
+      ],
       "correctIndex": 0,
       "explanation": "$A$ et $\\bar{B}$ sont aussi indépendants, donc $P(A \\cap \\bar{B}) = P(A)P(\\bar{B}) = P(A)(1 - P(B))$."
     },
     {
       "question": "Pour calculer la probabilité d’obtenir « au moins un $6$ » en lançant $3$ dés, quelle est la méthode la plus rapide ?",
-      "options": ["$1 - \\left(\\frac{5}{6}\\right)^3$", "$3 \\times \\frac{1}{6}$", "$\\left(\\frac{1}{6}\\right)^3$", "$1 - \\left(\\frac{1}{6}\\right)^3$"],
+      "options": [
+        "$1 - \\left(\\frac{5}{6}\\right)^3$",
+        "$3 \\times \\frac{1}{6}$",
+        "$\\left(\\frac{1}{6}\\right)^3$",
+        "$1 - \\left(\\frac{1}{6}\\right)^3$"
+      ],
       "correctIndex": 0,
       "explanation": "L’événement contraire est « aucun $6$ sur les $3$ lancers », de probabilité $\\left(\\frac{5}{6}\\right)^3$, d’où $1 - \\left(\\frac{5}{6}\\right)^3$."
     }
@@ -380,20 +493,82 @@
     "Indépendance : $P(A \\cap B) = P(A)P(B)$ (ne jamais confondre avec incompatibilité $P(A \\cap B) = 0$ !)."
   ],
   "lexique": [
-    { "terme": "Équiprobabilité", "definition": "Situation où toutes les issues élémentaires de l’univers fini $\\Omega$ ont la même probabilité $\\frac{1}{\\operatorname{Card}(\\Omega)}$." },
-    { "terme": "Probabilité conditionnelle $P_A(B)$", "definition": "Probabilité de réalisation de $B$ sachant que l’événement $A$ ($P(A) > 0$) est réalisé." },
-    { "terme": "Partition de $\\Omega$", "definition": "Famille d’événements deux à deux incompatibles, de probabilités non nulles, dont la réunion est $\\Omega$." },
-    { "terme": "Formule des probabilités totales", "definition": "Décomposition de $P(B)$ comme somme des $P(A_i)P_{A_i}(B)$ sur une partition." },
-    { "terme": "Théorème de Bayes", "definition": "Formule permettant de calculer $P_B(A_k)$ à partir des $P(A_i)$ et $P_{A_i}(B)$." },
-    { "terme": "Événements indépendants", "definition": "Événements vérifiant $P(A \\cap B) = P(A) \\times P(B)$." }
+    {
+      "terme": "Équiprobabilité",
+      "definition": "Situation où toutes les issues élémentaires de l’univers fini $\\Omega$ ont la même probabilité $\\frac{1}{\\operatorname{Card}(\\Omega)}$."
+    },
+    {
+      "terme": "Probabilité conditionnelle $P_A(B)$",
+      "definition": "Probabilité de réalisation de $B$ sachant que l’événement $A$ ($P(A) > 0$) est réalisé."
+    },
+    {
+      "terme": "Partition de $\\Omega$",
+      "definition": "Famille d’événements deux à deux incompatibles, de probabilités non nulles, dont la réunion est $\\Omega$."
+    },
+    {
+      "terme": "Formule des probabilités totales",
+      "definition": "Décomposition de $P(B)$ comme somme des $P(A_i)P_{A_i}(B)$ sur une partition."
+    },
+    {
+      "terme": "Théorème de Bayes",
+      "definition": "Formule permettant de calculer $P_B(A_k)$ à partir des $P(A_i)$ et $P_{A_i}(B)$."
+    },
+    {
+      "terme": "Événements indépendants",
+      "definition": "Événements vérifiant $P(A \\cap B) = P(A) \\times P(B)$."
+    }
   ],
   "flashcards": [
-    { "tag": "Dénombrement", "front": "Quand utilise-t-on $n^p$, $A_n^p$ et $\\binom{n}{p}$ ?", "back": "$n^p$ : ordre + remise ; $A_n^p$ : ordre sans remise ; $\\binom{n}{p}$ : simultané (sans ordre ni remise)." },
-    { "tag": "Conditionnement", "front": "Comment traduire « $P(A \\cap B)$ » avec une probabilité conditionnelle ?", "back": "$P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$." },
-    { "tag": "Probabilités totales", "front": "Quelle est la formule des probabilités totales pour $(A, \\bar{A})$ ?", "back": "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$." },
-    { "tag": "Bayes", "front": "Comment calculer $P_B(A)$ à partir de l’arbre donnant $P_A(B)$ ?", "back": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)P_A(B)}{P(B)}$." },
-    { "tag": "Piège BAC", "front": "Deux événements incompatibles de probabilités non nulles sont-ils indépendants ?", "back": "NON, jamais ! Car $P(A \\cap B) = 0$ tandis que $P(A)P(B) > 0$." },
-    { "tag": "Astuce", "front": "Comment calculer $P(\\text{au moins un succès})$ ?", "back": "$1 - P(\\text{aucun succès})$." }
+    {
+      "tag": "Dénombrement",
+      "front": "Quand utilise-t-on $n^p$, $A_n^p$ et $\\binom{n}{p}$ ?",
+      "back": "$n^p$ : ordre + remise ; $A_n^p$ : ordre sans remise ; $\\binom{n}{p}$ : simultané (sans ordre ni remise)."
+    },
+    {
+      "tag": "Conditionnement",
+      "front": "Comment traduire « $P(A \\cap B)$ » avec une probabilité conditionnelle ?",
+      "back": "$P(A \\cap B) = P(A) \\times P_A(B) = P(B) \\times P_B(A)$."
+    },
+    {
+      "tag": "Probabilités totales",
+      "front": "Quelle est la formule des probabilités totales pour $(A, \\bar{A})$ ?",
+      "back": "$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$."
+    },
+    {
+      "tag": "Bayes",
+      "front": "Comment calculer $P_B(A)$ à partir de l’arbre donnant $P_A(B)$ ?",
+      "back": "$P_B(A) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)P_A(B)}{P(B)}$."
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Deux événements incompatibles de probabilités non nulles sont-ils indépendants ?",
+      "back": "NON, jamais ! Car $P(A \\cap B) = 0$ tandis que $P(A)P(B) > 0$."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Comment calculer $P(\\text{au moins un succès})$ ?",
+      "back": "$1 - P(\\text{aucun succès})$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-10-arbre-pondere",
+      "titre": "Arbre pondéré de probabilités conditionnelles et formule des probabilités totales",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre pondéré de probabilités conditionnelles et formule des probabilités totales\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Arbre pondéré : règle du produit sur un chemin et formule des probabilités totales</text>\n\n  <!-- Racine -->\n  <circle cx=\"54\" cy=\"148\" r=\"5\" fill=\"#0F172A\"/>\n\n  <!-- Niveau 1 : A (190, 92) et A_barre (190, 204) -->\n  <line x1=\"54\" y1=\"148\" x2=\"184\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <line x1=\"54\" y1=\"148\" x2=\"184\" y2=\"204\" stroke=\"#64748B\" stroke-width=\"2.4\"/>\n  <text x=\"112\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">P(A)</text>\n  <text x=\"112\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748B\">P(Ā)</text>\n  <circle cx=\"190\" cy=\"92\" r=\"14\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">A</text>\n  <circle cx=\"190\" cy=\"204\" r=\"14\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Ā</text>\n\n  <!-- Niveau 2 depuis A : B (360, 62) et B_barre (360, 122) -->\n  <line x1=\"204\" y1=\"92\" x2=\"346\" y2=\"62\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"204\" y1=\"92\" x2=\"346\" y2=\"122\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n  <text x=\"276\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pₐ(B)</text>\n  <text x=\"276\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Pₐ(B̄)</text>\n\n  <!-- Niveau 2 depuis A_barre : B (360, 174) et B_barre (360, 234) -->\n  <line x1=\"204\" y1=\"204\" x2=\"346\" y2=\"174\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"204\" y1=\"204\" x2=\"346\" y2=\"234\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n  <text x=\"276\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(B|Ā)</text>\n  <text x=\"276\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">P(B̄|Ā)</text>\n\n  <!-- Nœuds terminaux -->\n  <circle cx=\"360\" cy=\"62\" r=\"13\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">B</text>\n  <circle cx=\"360\" cy=\"122\" r=\"13\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"1.8\"/><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">B̄</text>\n  <circle cx=\"360\" cy=\"174\" r=\"13\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">B</text>\n  <circle cx=\"360\" cy=\"234\" r=\"13\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"1.8\"/><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">B̄</text>\n\n  <!-- Probabilités des chemins à droite -->\n  <text x=\"386\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(A ∩ B) = P(A) × Pₐ(B)</text>\n  <text x=\"386\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">P(A ∩ B̄) = P(A) × Pₐ(B̄)</text>\n  <text x=\"386\" y=\"178\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(Ā ∩ B) = P(Ā) × P(B|Ā)</text>\n  <text x=\"386\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">P(Ā ∩ B̄) = P(Ā) × P(B̄|Ā)</text>\n\n  <!-- Bandeau bas : Probabilités totales + Bayes -->\n  <rect x=\"44\" y=\"258\" width=\"632\" height=\"30\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"277\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Probabilités totales : P(B) = P(A ∩ B) + P(Ā ∩ B)   ·   Bayes : P_B(A) = P(A ∩ B) / P(B)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La somme des probabilités des branches issues d’un même nœud vaut toujours 1 (ex. P(A) + P(Ā) = 1)."
+        },
+        {
+          "num": 2,
+          "label": "La probabilité d’un chemin est le produit des poids rencontrés ; P(B) est la somme des chemins menant à B."
+        }
+      ]
+    }
+  ]
 }

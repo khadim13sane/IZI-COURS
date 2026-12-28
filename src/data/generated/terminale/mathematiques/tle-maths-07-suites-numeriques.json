@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Pour quelles valeurs du réel $q$ la suite géométrique $(q^n)$ converge-t-elle vers $0$ ?",
-      "options": ["$q > 1$", "$-1 < q < 1$", "$q \\le 1$", "$q < 0$"],
+      "options": [
+        "$q > 1$",
+        "$-1 < q < 1$",
+        "$q \\le 1$",
+        "$q < 0$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lim_{n \\to +\\infty} q^n = 0 \\iff -1 < q < 1$ (si $q = 1$, la limite vaut $1$ ; si $q \\le -1$, pas de limite)."
     },
     {
       "question": "Une suite croissante et majorée par $5$ est :",
-      "options": ["Convergente vers $5$", "Convergente vers une limite $\\ell \\le 5$", "Divergente vers $+\\infty$", "Constante à partir d’un certain rang"],
+      "options": [
+        "Convergente vers $5$",
+        "Convergente vers une limite $\\ell \\le 5$",
+        "Divergente vers $+\\infty$",
+        "Constante à partir d’un certain rang"
+      ],
       "correctIndex": 1,
       "explanation": "Par le théorème de convergence monotone, elle converge vers une limite finie $\\ell$ qui vérifie $\\ell \\le 5$ (mais pas forcément égale à $5$ !)."
     },
     {
       "question": "Que vaut la somme $1 + q + q^2 + \\dots + q^n$ pour $q \\neq 1$ ?",
-      "options": ["$\\frac{1 - q^n}{1 - q}$", "$\\frac{1 - q^{n+1}}{1 - q}$", "$\\frac{q^n - 1}{q - 1}$", "$n q$"],
+      "options": [
+        "$\\frac{1 - q^n}{1 - q}$",
+        "$\\frac{1 - q^{n+1}}{1 - q}$",
+        "$\\frac{q^n - 1}{q - 1}$",
+        "$n q$"
+      ],
       "correctIndex": 1,
       "explanation": "Il y a $(n + 1)$ termes de $q^0$ à $q^n$, donc la somme vaut $\\frac{1 - q^{n+1}}{1 - q}$."
     }
@@ -79,11 +94,31 @@
             "Une suite arithmético-géométrique $u_{n+1} = a u_n + b$ ($a \\neq 1$) s’étudie en résolvant l’équation du point fixe $\\ell = a\\ell + b \\iff \\ell = \\frac{b}{1 - a}$, puis en posant la suite auxiliaire $v_n = u_n - \\ell$, qui est géométrique de raison $a$ !"
           ],
           "tableau": {
-            "headers": ["Type de suite", "Relation", "Terme général", "Somme $u_0 + \\dots + u_n$"],
+            "headers": [
+              "Type de suite",
+              "Relation",
+              "Terme général",
+              "Somme $u_0 + \\dots + u_n$"
+            ],
             "rows": [
-              ["Arithmétique", "$u_{n+1} = u_n + r$", "$u_n = u_0 + nr$", "$(n + 1)\\frac{u_0 + u_n}{2}$"],
-              ["Géométrique ($q \\neq 1$)", "$u_{n+1} = q u_n$", "$u_n = u_0 q^n$", "$u_0 \\frac{1 - q^{n+1}}{1 - q}$"],
-              ["Arithmético-géométrique", "$u_{n+1} = au_n + b$", "$u_n = \\ell + (u_0 - \\ell)a^n$", "Utiliser $u_k = \\ell + v_k$"]
+              [
+                "Arithmétique",
+                "$u_{n+1} = u_n + r$",
+                "$u_n = u_0 + nr$",
+                "$(n + 1)\\frac{u_0 + u_n}{2}$"
+              ],
+              [
+                "Géométrique ($q \\neq 1$)",
+                "$u_{n+1} = q u_n$",
+                "$u_n = u_0 q^n$",
+                "$u_0 \\frac{1 - q^{n+1}}{1 - q}$"
+              ],
+              [
+                "Arithmético-géométrique",
+                "$u_{n+1} = au_n + b$",
+                "$u_n = \\ell + (u_0 - \\ell)a^n$",
+                "Utiliser $u_k = \\ell + v_k$"
+              ]
             ]
           }
         }
@@ -169,6 +204,9 @@
             }
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-maths-07-suite-escalier"
       ]
     },
     {
@@ -184,12 +222,32 @@
             "Pour tout $q > 1$ et tout $\\alpha > 0$, la croissance géométrique $q^n$ l’emporte toujours sur la croissance polynomiale $n^\\alpha$, qui elle-même l’emporte sur $\\ln n$ : $\\ln n \\ll n^\\alpha \\ll q^n$."
           ],
           "tableau": {
-            "headers": ["Expression ($n \\to +\\infty$)", "Condition", "Limite"],
+            "headers": [
+              "Expression ($n \\to +\\infty$)",
+              "Condition",
+              "Limite"
+            ],
             "rows": [
-              ["$\\frac{q^n}{n^\\alpha}$", "$q > 1,\\; \\alpha > 0$", "$+\\infty$"],
-              ["$n^\\alpha q^n$", "$-1 < q < 1,\\; \\alpha > 0$", "$0$"],
-              ["$\\frac{\\ln n}{n^\\alpha}$", "$\\alpha > 0$", "$0$"],
-              ["$\\frac{q^n}{n!}$", "$q \\in \\mathbb{R}$", "$0$"]
+              [
+                "$\\frac{q^n}{n^\\alpha}$",
+                "$q > 1,\\; \\alpha > 0$",
+                "$+\\infty$"
+              ],
+              [
+                "$n^\\alpha q^n$",
+                "$-1 < q < 1,\\; \\alpha > 0$",
+                "$0$"
+              ],
+              [
+                "$\\frac{\\ln n}{n^\\alpha}$",
+                "$\\alpha > 0$",
+                "$0$"
+              ],
+              [
+                "$\\frac{q^n}{n!}$",
+                "$q \\in \\mathbb{R}$",
+                "$0$"
+              ]
             ]
           }
         },
@@ -293,73 +351,133 @@
   "quiz": [
     {
       "question": "Dans un raisonnement par récurrence, quelles sont les 3 étapes obligatoires ?",
-      "options": ["Hypothèse, calcul, résultat", "Initialisation, hérédité, conclusion", "Domaine, dérivée, limite", "Base, somme, convergence"],
+      "options": [
+        "Hypothèse, calcul, résultat",
+        "Initialisation, hérédité, conclusion",
+        "Domaine, dérivée, limite",
+        "Base, somme, convergence"
+      ],
       "correctIndex": 1,
       "explanation": "Tout raisonnement par récurrence comporte : Initialisation, Hérédité, Conclusion."
     },
     {
       "question": "Si $(u_n)$ est décroissante et minorée par $2$, alors :",
-      "options": ["$\\lim u_n = 2$", "$(u_n)$ converge vers $\\ell \\ge 2$", "$(u_n)$ diverge", "$(u_n)$ converge vers $\\ell \\le 2$"],
+      "options": [
+        "$\\lim u_n = 2$",
+        "$(u_n)$ converge vers $\\ell \\ge 2$",
+        "$(u_n)$ diverge",
+        "$(u_n)$ converge vers $\\ell \\le 2$"
+      ],
       "correctIndex": 1,
       "explanation": "Théorème de convergence monotone : décroissante et minorée par $2 \\implies$ converge vers une limite $\\ell \\ge 2$."
     },
     {
       "question": "Si $(u_n)$ est croissante et non majorée, alors :",
-      "options": ["Elle converge", "Elle oscille", "$\\lim_{n \\to +\\infty} u_n = +\\infty$", "$\\lim_{n \\to +\\infty} u_n = 0$"],
+      "options": [
+        "Elle converge",
+        "Elle oscille",
+        "$\\lim_{n \\to +\\infty} u_n = +\\infty$",
+        "$\\lim_{n \\to +\\infty} u_n = 0$"
+      ],
       "correctIndex": 2,
       "explanation": "Une suite croissante non majorée dépasse tout réel $A$ à partir d’un certain rang : elle diverge vers $+\\infty$."
     },
     {
       "question": "Pour que deux suites $(u_n)$ et $(v_n)$ soient adjacentes, il faut :",
-      "options": ["Toutes deux croissantes", "L’une croissante, l’autre décroissante, et $\\lim(v_n - u_n) = 0$", "$u_n \\le v_n$ seulement", "$\\lim u_n = 0$ et $\\lim v_n = 0$"],
+      "options": [
+        "Toutes deux croissantes",
+        "L’une croissante, l’autre décroissante, et $\\lim(v_n - u_n) = 0$",
+        "$u_n \\le v_n$ seulement",
+        "$\\lim u_n = 0$ et $\\lim v_n = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Les trois conditions : $(u_n)$ croissante, $(v_n)$ décroissante et $\\lim (v_n - u_n) = 0$."
     },
     {
       "question": "Si $u_{n+1} = f(u_n)$ converge vers $\\ell$ et $f$ est continue en $\\ell$, alors :",
-      "options": ["$f'(\\ell) = 0$", "$f(\\ell) = 0$", "$f(\\ell) = \\ell$", "$f(\\ell) = 1$"],
+      "options": [
+        "$f'(\\ell) = 0$",
+        "$f(\\ell) = 0$",
+        "$f(\\ell) = \\ell$",
+        "$f(\\ell) = 1$"
+      ],
       "correctIndex": 2,
       "explanation": "Par passage à la limite dans $u_{n+1} = f(u_n)$, on obtient $\\ell = f(\\ell)$."
     },
     {
       "question": "Que vaut $\\lim_{n \\to +\\infty} \\frac{2^n}{n^5}$ ?",
-      "options": ["$0$", "$1$", "$+\\infty$", "$\\frac{2}{5}$"],
+      "options": [
+        "$0$",
+        "$1$",
+        "$+\\infty$",
+        "$\\frac{2}{5}$"
+      ],
       "correctIndex": 2,
       "explanation": "Par croissance comparée ($q = 2 > 1$), $2^n$ l’emporte sur toute puissance $n^5$."
     },
     {
       "question": "Que vaut $\\lim_{n \\to +\\infty} (-0,8)^n$ ?",
-      "options": ["$+\\infty$", "$-\\infty$", "$0$", "N’existe pas"],
+      "options": [
+        "$+\\infty$",
+        "$-\\infty$",
+        "$0$",
+        "N’existe pas"
+      ],
       "correctIndex": 2,
       "explanation": "Comme $-1 < -0,8 < 1$, la suite géométrique $(-0,8)^n$ converge vers $0$."
     },
     {
       "question": "Que vaut la limite de $u_n = \\frac{\\sin(n)}{n}$ quand $n \\to +\\infty$ ?",
-      "options": ["$1$", "$0$", "N’existe pas", "$+\\infty$"],
+      "options": [
+        "$1$",
+        "$0$",
+        "N’existe pas",
+        "$+\\infty$"
+      ],
       "correctIndex": 1,
       "explanation": "$-\\frac{1}{n} \\le \\frac{\\sin n}{n} \\le \\frac{1}{n}$ : par le théorème des gendarmes, $\\lim u_n = 0$."
     },
     {
       "question": "Si $f$ est croissante sur $I$ stable et $u_1 < u_0$, alors la suite $u_{n+1} = f(u_n)$ est :",
-      "options": ["Croissante", "Décroissante", "Constante", "Alternée"],
+      "options": [
+        "Croissante",
+        "Décroissante",
+        "Constante",
+        "Alternée"
+      ],
       "correctIndex": 1,
       "explanation": "Si $u_1 < u_0$ et $f$ croissante, alors $u_2 = f(u_1) \\le f(u_0) = u_1$, et par récurrence $(u_n)$ est décroissante."
     },
     {
       "question": "Pour $u_{n+1} = 0,5 u_n + 4$, quelle est la limite candidate $\\ell$ ?",
-      "options": ["$4$", "$2$", "$8$", "$0,5$"],
+      "options": [
+        "$4$",
+        "$2$",
+        "$8$",
+        "$0,5$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\ell = 0,5\\ell + 4 \\iff 0,5\\ell = 4 \\iff \\ell = 8$."
     },
     {
       "question": "Que vaut la somme $S = 1 + \\frac{1}{2} + \\frac{1}{4} + \\dots + \\frac{1}{2^n}$ lorsque $n \\to +\\infty$ ?",
-      "options": ["$1$", "$2$", "$+\\infty$", "$\\frac{1}{2}$"],
+      "options": [
+        "$1$",
+        "$2$",
+        "$+\\infty$",
+        "$\\frac{1}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$S_n = \\frac{1 - (1/2)^{n+1}}{1 - 1/2} = 2\\left(1 - \\frac{1}{2^{n+1}}\\right) \\xrightarrow[n \\to +\\infty]{} 2$."
     },
     {
       "question": "Si $(u_n)$ et $(v_n)$ sont adjacentes avec limite commune $\\ell$, quelle double inégalité est vraie pour tout $n$ ?",
-      "options": ["$v_n \\le \\ell \\le u_n$", "$u_n \\le \\ell \\le v_n$", "$0 \\le \\ell \\le u_n$", "$\\ell \\le u_n \\le v_n$"],
+      "options": [
+        "$v_n \\le \\ell \\le u_n$",
+        "$u_n \\le \\ell \\le v_n$",
+        "$0 \\le \\ell \\le u_n$",
+        "$\\ell \\le u_n \\le v_n$"
+      ],
       "correctIndex": 1,
       "explanation": "$(u_n)$ croît vers $\\ell$ et $(v_n)$ décroît vers $\\ell$, donc $u_n \\le \\ell \\le v_n$ pour tout $n$."
     }
@@ -373,20 +491,82 @@
     "Arithmético-géométrique $u_{n+1} = au_n + b$ ($a \\neq 1$) : poser $v_n = u_n - \\ell$ avec $\\ell = \\frac{b}{1 - a}$."
   ],
   "lexique": [
-    { "terme": "Raisonnement par récurrence", "definition": "Méthode de démonstration en 3 étapes permettant de prouver une propriété pour tout entier $n \\ge n_0$." },
-    { "terme": "Suite majorée / minorée", "definition": "Suite telle qu’il existe un réel $M$ (ou $m$) vérifiant $u_n \\le M$ (ou $u_n \\ge m$) pour tout $n$." },
-    { "terme": "Suites adjacentes", "definition": "Couple de suites dont l’une est croissante, l’autre décroissante, et dont la différence tend vers $0$." },
-    { "terme": "Point fixe", "definition": "Réel $\\ell$ tel que $f(\\ell) = \\ell$, limite nécessaire d’une suite convergente $u_{n+1} = f(u_n)$ si $f$ est continue." },
-    { "terme": "Intervalle stable par $f$", "definition": "Intervalle $I$ vérifiant $f(I) \\subset I$, garantissant que $u_n \\in I$ pour tout $n$ dès que $u_0 \\in I$." },
-    { "terme": "Somme télescopique", "definition": "Somme $\\sum (a_{k+1} - a_k)$ dont les termes intermédiaires s’annulent deux à deux." }
+    {
+      "terme": "Raisonnement par récurrence",
+      "definition": "Méthode de démonstration en 3 étapes permettant de prouver une propriété pour tout entier $n \\ge n_0$."
+    },
+    {
+      "terme": "Suite majorée / minorée",
+      "definition": "Suite telle qu’il existe un réel $M$ (ou $m$) vérifiant $u_n \\le M$ (ou $u_n \\ge m$) pour tout $n$."
+    },
+    {
+      "terme": "Suites adjacentes",
+      "definition": "Couple de suites dont l’une est croissante, l’autre décroissante, et dont la différence tend vers $0$."
+    },
+    {
+      "terme": "Point fixe",
+      "definition": "Réel $\\ell$ tel que $f(\\ell) = \\ell$, limite nécessaire d’une suite convergente $u_{n+1} = f(u_n)$ si $f$ est continue."
+    },
+    {
+      "terme": "Intervalle stable par $f$",
+      "definition": "Intervalle $I$ vérifiant $f(I) \\subset I$, garantissant que $u_n \\in I$ pour tout $n$ dès que $u_0 \\in I$."
+    },
+    {
+      "terme": "Somme télescopique",
+      "definition": "Somme $\\sum (a_{k+1} - a_k)$ dont les termes intermédiaires s’annulent deux à deux."
+    }
   ],
   "flashcards": [
-    { "tag": "Piège BAC", "front": "Une suite croissante et majorée par $4$ converge-t-elle forcément vers $4$ ?", "back": "NON ! Elle converge vers une limite $\\ell$ qui vérifie $\\ell \\le 4$ (elle peut valoir $2$ ou $3$)." },
-    { "tag": "Suites adjacentes", "front": "Quelles sont les 3 conditions pour que $(u_n)$ et $(v_n)$ soient adjacentes ?", "back": "1) $(u_n)$ croissante ; 2) $(v_n)$ décroissante ; 3) $\\lim_{n \\to +\\infty} (v_n - u_n) = 0$." },
-    { "tag": "Point fixe", "front": "Peut-on résoudre $f(\\ell) = \\ell$ avant de prouver que $(u_n)$ converge ?", "back": "NON ! Il faut d’abord prouver l’existence de la limite $\\ell$ (convergence monotone ou IAF), puis utiliser la continuité de $f$." },
-    { "tag": "Monotonie", "front": "Si $f$ est croissante sur un intervalle stable, comment connaît-on le sens de variation de $u_{n+1} = f(u_n)$ ?", "back": "En comparant simplement $u_0$ et $u_1$ (puis récurrence) : $u_0 \\le u_1 \\implies$ croissante ; $u_0 \\ge u_1 \\implies$ décroissante." },
-    { "tag": "Suite géométrique", "front": "Quelle est la limite de $q^n$ selon la valeur de $q$ ?", "back": "Si $q > 1$ : $+\\infty$ ; si $q = 1$ : $1$ ; si $-1 < q < 1$ : $0$ ; si $q \\le -1$ : pas de limite." },
-    { "tag": "Arithmético-géométrique", "front": "Comment résoudre $u_{n+1} = a u_n + b$ ($a \\neq 1$) ?", "back": "Calculer $\\ell = \\frac{b}{1 - a}$ et poser $v_n = u_n - \\ell$ : $(v_n)$ est géométrique de raison $a$." }
+    {
+      "tag": "Piège BAC",
+      "front": "Une suite croissante et majorée par $4$ converge-t-elle forcément vers $4$ ?",
+      "back": "NON ! Elle converge vers une limite $\\ell$ qui vérifie $\\ell \\le 4$ (elle peut valoir $2$ ou $3$)."
+    },
+    {
+      "tag": "Suites adjacentes",
+      "front": "Quelles sont les 3 conditions pour que $(u_n)$ et $(v_n)$ soient adjacentes ?",
+      "back": "1) $(u_n)$ croissante ; 2) $(v_n)$ décroissante ; 3) $\\lim_{n \\to +\\infty} (v_n - u_n) = 0$."
+    },
+    {
+      "tag": "Point fixe",
+      "front": "Peut-on résoudre $f(\\ell) = \\ell$ avant de prouver que $(u_n)$ converge ?",
+      "back": "NON ! Il faut d’abord prouver l’existence de la limite $\\ell$ (convergence monotone ou IAF), puis utiliser la continuité de $f$."
+    },
+    {
+      "tag": "Monotonie",
+      "front": "Si $f$ est croissante sur un intervalle stable, comment connaît-on le sens de variation de $u_{n+1} = f(u_n)$ ?",
+      "back": "En comparant simplement $u_0$ et $u_1$ (puis récurrence) : $u_0 \\le u_1 \\implies$ croissante ; $u_0 \\ge u_1 \\implies$ décroissante."
+    },
+    {
+      "tag": "Suite géométrique",
+      "front": "Quelle est la limite de $q^n$ selon la valeur de $q$ ?",
+      "back": "Si $q > 1$ : $+\\infty$ ; si $q = 1$ : $1$ ; si $-1 < q < 1$ : $0$ ; si $q \\le -1$ : pas de limite."
+    },
+    {
+      "tag": "Arithmético-géométrique",
+      "front": "Comment résoudre $u_{n+1} = a u_n + b$ ($a \\neq 1$) ?",
+      "back": "Calculer $\\ell = \\frac{b}{1 - a}$ et poser $v_n = u_n - \\ell$ : $(v_n)$ est géométrique de raison $a$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-07-suite-escalier",
+      "titre": "Représentation en escalier d’une suite récurrente u(n+1) = f(u(n)) convergeant vers ℓ",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Construction en escalier d'une suite récurrente convergeant vers un point fixe\">\n  <defs>\n    <marker id=\"tm07Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Suite récurrente u(n+1) = f(u(n)) : construction en escalier et convergence vers f(ℓ) = ℓ</text>\n\n  <!-- Repère O(100, 244) -->\n  <line x1=\"70\" y1=\"244\" x2=\"430\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm07Dark)\"/>\n  <line x1=\"100\" y1=\"266\" x2=\"100\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm07Dark)\"/>\n  <text x=\"434\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"92\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Première bissectrice y = x : (100,244) à (360, -16) -> clippé à (300, 44) -->\n  <line x1=\"100\" y1=\"244\" x2=\"300\" y2=\"44\" stroke=\"#64748B\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"306\" y=\"54\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748B\">y = x</text>\n\n  <!-- Courbe y = f(x) passant par (100, 174) et coupant y=x en L(260, 84) -->\n  <path d=\"M100 174 Q190 108 380 68\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <text x=\"386\" y=\"74\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Cf</text>\n\n  <!-- Escalier : u0=126 -> f(u0)=156 -> report sur y=x en x=188 -> f(u1)=116 -> report en x=228 -> f(u2)=96 -> L(260,84) -->\n  <polyline points=\"126,244 126,156 188,156 188,116 228,116 228,96 248,96\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <line x1=\"188\" y1=\"156\" x2=\"188\" y2=\"244\" stroke=\"#E85D3F\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"228\" y1=\"116\" x2=\"228\" y2=\"244\" stroke=\"#E85D3F\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"244\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n\n  <circle cx=\"260\" cy=\"84\" r=\"5.5\" fill=\"#0F766E\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/>\n  <text x=\"126\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₀</text>\n  <text x=\"188\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₁</text>\n  <text x=\"228\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₂</text>\n  <text x=\"260\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">ℓ</text>\n\n  <!-- Encadré théorème du point fixe -->\n  <rect x=\"456\" y=\"58\" width=\"242\" height=\"196\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Méthode BAC (Suites)</text>\n  <text x=\"470\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">1. Montrer par récurrence que</text>\n  <text x=\"480\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(uₙ) est croissante et majorée</text>\n  <text x=\"480\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">(ou décroissante et minorée).</text>\n  <text x=\"470\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">2. Donc (uₙ) converge vers ℓ.</text>\n  <text x=\"470\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">3. f étant continue en ℓ :</text>\n  <text x=\"577\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">f(ℓ) = ℓ (point fixe)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On monte verticalement jusqu’à Cf pour lire u(n+1) = f(u(n)), puis on reporte horizontalement sur y = x."
+        },
+        {
+          "num": 2,
+          "label": "Si (uₙ) converge vers ℓ et si f est continue en ℓ, alors ℓ est obligatoirement solution de l’équation f(ℓ) = ℓ."
+        }
+      ]
+    }
+  ]
 }

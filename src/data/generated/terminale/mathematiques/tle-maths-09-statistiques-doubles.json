@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Pour la série $X = \\{2 ; 4 ; 6 ; 8\\}$, quelle est la moyenne $\\bar{x}$ ?",
-      "options": ["$4$", "$5$", "$6$", "$20$"],
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$20$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\bar{x} = \\frac{2 + 4 + 6 + 8}{4} = \\frac{20}{4} = 5$."
     },
     {
       "question": "Quelle est la formule développée (Koenig-Huygens) de la variance $V(X)$ ?",
-      "options": ["$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$", "$\\frac{1}{N}\\sum x_i^2 + \\bar{x}^2$", "$\\left(\\frac{1}{N}\\sum x_i\\right)^2$", "$\\frac{1}{N}\\sum (x_i - \\bar{x})$"],
+      "options": [
+        "$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$",
+        "$\\frac{1}{N}\\sum x_i^2 + \\bar{x}^2$",
+        "$\\left(\\frac{1}{N}\\sum x_i\\right)^2$",
+        "$\\frac{1}{N}\\sum (x_i - \\bar{x})$"
+      ],
       "correctIndex": 0,
       "explanation": "La formule de Koenig-Huygens est $V(X) = \\overline{X^2} - \\bar{x}^2 = \\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$."
     },
     {
       "question": "Par quel point particulier passe obligatoirement toute droite de régression linéaire ?",
-      "options": ["L’origine $O(0 ; 0)$", "Le premier point $(x_1 ; y_1)$", "Le point moyen $G(\\bar{x} ; \\bar{y})$", "Le dernier point $(x_N ; y_N)$"],
+      "options": [
+        "L’origine $O(0 ; 0)$",
+        "Le premier point $(x_1 ; y_1)$",
+        "Le point moyen $G(\\bar{x} ; \\bar{y})$",
+        "Le dernier point $(x_N ; y_N)$"
+      ],
       "correctIndex": 2,
       "explanation": "Les deux droites de régression $(D_{y/x})$ et $(D_{x/y})$ (ainsi que celle de Mayer) passent toutes par le point moyen $G(\\bar{x} ; \\bar{y})$."
     }
@@ -183,6 +198,9 @@
             "verification": "Pour $x = \\bar{x} = 3$, $3,5(3) + 5,5 = 16 = \\bar{y}$ : la droite passe bien par $G(3 ; 16)$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-maths-09-nuage-regression"
       ]
     },
     {
@@ -203,12 +221,32 @@
             "r = \\frac{\\operatorname{Cov}(X, Y)}{\\sigma_X \\sigma_Y} = \\frac{\\operatorname{Cov}(X, Y)}{\\sqrt{V(X) \\cdot V(Y)}}, \\qquad -1 \\le r \\le 1, \\qquad r^2 = a \\cdot a'"
           ],
           "tableau": {
-            "headers": ["Valeur de $|r|$", "Interprétation statistique", "Validité de l’ajustement linéaire"],
+            "headers": [
+              "Valeur de $|r|$",
+              "Interprétation statistique",
+              "Validité de l’ajustement linéaire"
+            ],
             "rows": [
-              ["$|r| = 1$", "Points rigoureusement alignés", "Ajustement linéaire parfait ; $(D_{y/x}) = (D_{x/y})$"],
-              ["$0,87 \\le |r| < 1$", "Forte corrélation linéaire", "Ajustement affine très fiable et justifié"],
-              ["$0,5 \\le |r| < 0,87$", "Corrélation moyenne", "Tendance linéaire modérée, prudence sur les prévisions"],
-              ["$|r| < 0,5$ (proche de $0$)", "Corrélation faible ou nulle", "Ajustement linéaire non pertinent"]
+              [
+                "$|r| = 1$",
+                "Points rigoureusement alignés",
+                "Ajustement linéaire parfait ; $(D_{y/x}) = (D_{x/y})$"
+              ],
+              [
+                "$0,87 \\le |r| < 1$",
+                "Forte corrélation linéaire",
+                "Ajustement affine très fiable et justifié"
+              ],
+              [
+                "$0,5 \\le |r| < 0,87$",
+                "Corrélation moyenne",
+                "Tendance linéaire modérée, prudence sur les prévisions"
+              ],
+              [
+                "$|r| < 0,5$ (proche de $0$)",
+                "Corrélation faible ou nulle",
+                "Ajustement linéaire non pertinent"
+              ]
             ]
           },
           "demonstration": {
@@ -321,73 +359,133 @@
   "quiz": [
     {
       "question": "Quel est le point d’intersection des droites $(D_{y/x})$ et $(D_{x/y})$ ?",
-      "options": ["$O(0 ; 0)$", "$G(\\bar{x} ; \\bar{y})$", "$(V(X) ; V(Y))$", "$(a ; a')$"],
+      "options": [
+        "$O(0 ; 0)$",
+        "$G(\\bar{x} ; \\bar{y})$",
+        "$(V(X) ; V(Y))$",
+        "$(a ; a')$"
+      ],
       "correctIndex": 1,
       "explanation": "Les deux droites de régression passent toutes deux par le point moyen $G(\\bar{x} ; \\bar{y})$."
     },
     {
       "question": "Si $\\operatorname{Cov}(X, Y) = -8$ et $V(X) = 4$, quel est le coefficient directeur $a$ de $(D_{y/x})$ ?",
-      "options": ["$-2$", "$2$", "$-0,5$", "$-32$"],
+      "options": [
+        "$-2$",
+        "$2$",
+        "$-0,5$",
+        "$-32$"
+      ],
       "correctIndex": 0,
       "explanation": "$a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)} = \\frac{-8}{4} = -2$."
     },
     {
       "question": "Laquelle de ces valeurs est IMPOSSIBLE pour un coefficient de corrélation linéaire $r$ ?",
-      "options": ["$-0,98$", "$0$", "$1$", "$1,12$"],
+      "options": [
+        "$-0,98$",
+        "$0$",
+        "$1$",
+        "$1,12$"
+      ],
       "correctIndex": 3,
       "explanation": "On a toujours $-1 \\le r \\le 1$."
     },
     {
       "question": "Si $a = 2$ (pente de $D_{y/x}$) et $a' = 0,32$ (pente de $D_{x/y}$), que vaut $r$ ?",
-      "options": ["$0,64$", "$0,8$", "$-0,8$", "$0,32$"],
+      "options": [
+        "$0,64$",
+        "$0,8$",
+        "$-0,8$",
+        "$0,32$"
+      ],
       "correctIndex": 1,
       "explanation": "$r^2 = a \\cdot a' = 0,64$ et $a > 0$, donc $r = +\\sqrt{0,64} = 0,8$."
     },
     {
       "question": "Que signifie $r = -0,95$ ?",
-      "options": ["Aucune corrélation", "Forte corrélation linéaire décroissante", "Erreur de calcul car $r$ est négatif", "Forte corrélation croissante"],
+      "options": [
+        "Aucune corrélation",
+        "Forte corrélation linéaire décroissante",
+        "Erreur de calcul car $r$ est négatif",
+        "Forte corrélation croissante"
+      ],
       "correctIndex": 1,
       "explanation": "$|r| = 0,95 \\ge 0,87$ indique une forte corrélation linéaire ; le signe $-$ signifie que $Y$ décroît quand $X$ croît."
     },
     {
       "question": "Quelle formule donne $\\operatorname{Cov}(X, Y)$ par Koenig-Huygens ?",
-      "options": ["$\\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$", "$\\frac{1}{N}\\sum x_i y_i + \\bar{x}\\bar{y}$", "$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$", "$\\bar{x}\\bar{y}$"],
+      "options": [
+        "$\\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$",
+        "$\\frac{1}{N}\\sum x_i y_i + \\bar{x}\\bar{y}$",
+        "$\\frac{1}{N}\\sum x_i^2 - \\bar{x}^2$",
+        "$\\bar{x}\\bar{y}$"
+      ],
       "correctIndex": 0,
       "explanation": "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$."
     },
     {
       "question": "Pour estimer $x$ connaissant une valeur de $y$, quelle droite utilise-t-on en priorité ?",
-      "options": ["$(D_{y/x})$", "$(D_{x/y})$", "La bissectrice $y = x$", "N’importe quelle droite passant par $O$"],
+      "options": [
+        "$(D_{y/x})$",
+        "$(D_{x/y})$",
+        "La bissectrice $y = x$",
+        "N’importe quelle droite passant par $O$"
+      ],
       "correctIndex": 1,
       "explanation": "La droite de régression de $X$ en $Y$, $(D_{x/y})$, est celle qui minimise les erreurs sur $x$."
     },
     {
       "question": "À quelle condition les deux droites $(D_{y/x})$ et $(D_{x/y})$ sont-elles confondues ?",
-      "options": ["$r = 0$", "$|r| = 1$", "$\\bar{x} = \\bar{y}$", "$V(X) = V(Y)$"],
+      "options": [
+        "$r = 0$",
+        "$|r| = 1$",
+        "$\\bar{x} = \\bar{y}$",
+        "$V(X) = V(Y)$"
+      ],
       "correctIndex": 1,
       "explanation": "Elles coïncident lorsque $a \\cdot a' = 1$, c’est-à-dire $r^2 = 1 \\iff |r| = 1$ (points alignés)."
     },
     {
       "question": "Une variance $V(X)$ peut-elle être strictement négative ?",
-      "options": ["Oui, si les $x_i$ sont négatifs", "Oui, si la corrélation est négative", "Non, jamais ($V(X) \\ge 0$)", "Seulement si $N$ est impair"],
+      "options": [
+        "Oui, si les $x_i$ sont négatifs",
+        "Oui, si la corrélation est négative",
+        "Non, jamais ($V(X) \\ge 0$)",
+        "Seulement si $N$ est impair"
+      ],
       "correctIndex": 2,
       "explanation": "$V(X) = \\frac{1}{N}\\sum (x_i - \\bar{x})^2$ est une moyenne de carrés, donc toujours $\\ge 0$."
     },
     {
       "question": "Si on pose $Z = \\ln y$ et qu’on obtient $Z = 0,4x + 1$, quelle est l’expression de $y$ ?",
-      "options": ["$y = 0,4e^x + 1$", "$y = e \\cdot e^{0,4x}$", "$y = \\ln(0,4x + 1)$", "$y = 0,4x + e$"],
+      "options": [
+        "$y = 0,4e^x + 1$",
+        "$y = e \\cdot e^{0,4x}$",
+        "$y = \\ln(0,4x + 1)$",
+        "$y = 0,4x + e$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\ln y = 0,4x + 1 \\iff y = e^{0,4x + 1} = e^1 \\cdot e^{0,4x}$."
     },
     {
       "question": "Dans la méthode de Mayer, que fait-on des points du nuage avant de le couper en deux ?",
-      "options": ["On les classe par ordonnées décroissantes", "On les classe par abscisses croissantes", "On supprime le point moyen", "On les met dans un ordre aléatoire"],
+      "options": [
+        "On les classe par ordonnées décroissantes",
+        "On les classe par abscisses croissantes",
+        "On supprime le point moyen",
+        "On les met dans un ordre aléatoire"
+      ],
       "correctIndex": 1,
       "explanation": "On ordonne toujours les couples par abscisses $x_i$ croissantes avant de former $E_1$ et $E_2$."
     },
     {
       "question": "Si $a = -1,5$ et $a' = -0,6$, quel est le signe de $r$ ?",
-      "options": ["Positif", "Négatif", "Nul", "Impossible à déterminer"],
+      "options": [
+        "Positif",
+        "Négatif",
+        "Nul",
+        "Impossible à déterminer"
+      ],
       "correctIndex": 1,
       "explanation": "$r$ a toujours le même signe que $a$, $a'$ et $\\operatorname{Cov}(X, Y)$, donc $r = -\\sqrt{0,9} \\approx -0,949 < 0$."
     }
@@ -401,20 +499,82 @@
     "Ajustement exponentiel : poser $Z = \\ln y$, ajuster $Z = bx + c$, puis $y = e^c e^{bx}$."
   ],
   "lexique": [
-    { "terme": "Nuage de points", "definition": "Représentation graphique dans un repère orthogonal des couples $(x_i ; y_i)$ d’une série statistique double." },
-    { "terme": "Point moyen $G$", "definition": "Point de coordonnées $(\\bar{x} ; \\bar{y})$ par lequel passent toutes les droites d’ajustement linéaire." },
-    { "terme": "Covariance", "definition": "Paramètre $\\operatorname{Cov}(X, Y)$ mesurant la variation conjointe de $X$ et $Y$ (positif, négatif ou nul)." },
-    { "terme": "Droite de régression $(D_{y/x})$", "definition": "Droite des moindres carrés minimisant la somme des carrés des écarts verticaux." },
-    { "terme": "Coefficient de corrélation $r$", "definition": "Nombre compris entre $-1$ et $1$ quantifiant la qualité de l’alignement linéaire du nuage." },
-    { "terme": "Méthode de Mayer", "definition": "Ajustement affine simple obtenu en reliant les points moyens $G_1$ et $G_2$ de deux sous-nuages." }
+    {
+      "terme": "Nuage de points",
+      "definition": "Représentation graphique dans un repère orthogonal des couples $(x_i ; y_i)$ d’une série statistique double."
+    },
+    {
+      "terme": "Point moyen $G$",
+      "definition": "Point de coordonnées $(\\bar{x} ; \\bar{y})$ par lequel passent toutes les droites d’ajustement linéaire."
+    },
+    {
+      "terme": "Covariance",
+      "definition": "Paramètre $\\operatorname{Cov}(X, Y)$ mesurant la variation conjointe de $X$ et $Y$ (positif, négatif ou nul)."
+    },
+    {
+      "terme": "Droite de régression $(D_{y/x})$",
+      "definition": "Droite des moindres carrés minimisant la somme des carrés des écarts verticaux."
+    },
+    {
+      "terme": "Coefficient de corrélation $r$",
+      "definition": "Nombre compris entre $-1$ et $1$ quantifiant la qualité de l’alignement linéaire du nuage."
+    },
+    {
+      "terme": "Méthode de Mayer",
+      "definition": "Ajustement affine simple obtenu en reliant les points moyens $G_1$ et $G_2$ de deux sous-nuages."
+    }
   ],
   "flashcards": [
-    { "tag": "Formule clé", "front": "Comment calculer la covariance $\\operatorname{Cov}(X, Y)$ rapidement ?", "back": "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$." },
-    { "tag": "Régression", "front": "Quelle est la pente $a$ de la droite $(D_{y/x})$ ?", "back": "$a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ (toujours $V(X)$ au dénominateur !)." },
-    { "tag": "Corrélation", "front": "Quelle relation lie $r$, $a$ et $a'$ ?", "back": "$r^2 = a \\cdot a'$, et $r$ a le même signe que $a$ et $\\operatorname{Cov}(X, Y)$." },
-    { "tag": "Interprétation", "front": "À partir de quel seuil de $|r|$ dit-on que l’ajustement linéaire est fiable ?", "back": "En Terminale au Sénégal, lorsque $|r| \\ge 0,87$ (corrélation forte)." },
-    { "tag": "Point moyen", "front": "Comment retrouver $G$ si on connaît les équations de $(D_{y/x})$ et $(D_{x/y})$ ?", "back": "En résolvant le système formé par les deux équations : $G$ est leur unique point d’intersection." },
-    { "tag": "Non linéaire", "front": "Quel changement de variable linéarise $y = A e^{bx}$ ?", "back": "$Z = \\ln y$, ce qui donne $Z = bx + \\ln A$." }
+    {
+      "tag": "Formule clé",
+      "front": "Comment calculer la covariance $\\operatorname{Cov}(X, Y)$ rapidement ?",
+      "back": "$\\operatorname{Cov}(X, Y) = \\frac{1}{N}\\sum x_i y_i - \\bar{x}\\bar{y}$."
+    },
+    {
+      "tag": "Régression",
+      "front": "Quelle est la pente $a$ de la droite $(D_{y/x})$ ?",
+      "back": "$a = \\frac{\\operatorname{Cov}(X, Y)}{V(X)}$ (toujours $V(X)$ au dénominateur !)."
+    },
+    {
+      "tag": "Corrélation",
+      "front": "Quelle relation lie $r$, $a$ et $a'$ ?",
+      "back": "$r^2 = a \\cdot a'$, et $r$ a le même signe que $a$ et $\\operatorname{Cov}(X, Y)$."
+    },
+    {
+      "tag": "Interprétation",
+      "front": "À partir de quel seuil de $|r|$ dit-on que l’ajustement linéaire est fiable ?",
+      "back": "En Terminale au Sénégal, lorsque $|r| \\ge 0,87$ (corrélation forte)."
+    },
+    {
+      "tag": "Point moyen",
+      "front": "Comment retrouver $G$ si on connaît les équations de $(D_{y/x})$ et $(D_{x/y})$ ?",
+      "back": "En résolvant le système formé par les deux équations : $G$ est leur unique point d’intersection."
+    },
+    {
+      "tag": "Non linéaire",
+      "front": "Quel changement de variable linéarise $y = A e^{bx}$ ?",
+      "back": "$Z = \\ln y$, ce qui donne $Z = bx + \\ln A$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-09-nuage-regression",
+      "titre": "Nuage de points, point moyen G(x̄ ; ȳ) et droite d’ajustement par moindres carrés",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Nuage de points, point moyen G et droite de régression linéaire\">\n  <defs>\n    <marker id=\"tm09Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Statistique à deux variables : nuage de points, point moyen G et droite de régression</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"246\" x2=\"430\" y2=\"246\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm09Dark)\"/>\n  <line x1=\"88\" y1=\"266\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm09Dark)\"/>\n  <text x=\"434\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"80\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Droite de régression y = ax + b : (110, 224) à (400, 74) passant par G(255, 149) -->\n  <line x1=\"110\" y1=\"224\" x2=\"400\" y2=\"74\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <text x=\"394\" y=\"66\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Droite D : y = ax + b</text>\n\n  <!-- Points du nuage + résidus verticaux -->\n  <line x1=\"138\" y1=\"209\" x2=\"138\" y2=\"220\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"138\" cy=\"220\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"176\" y1=\"190\" x2=\"176\" y2=\"176\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"176\" cy=\"176\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"216\" y1=\"169\" x2=\"216\" y2=\"180\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"216\" cy=\"180\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"294\" y1=\"129\" x2=\"294\" y2=\"116\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"294\" cy=\"116\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"334\" y1=\"108\" x2=\"334\" y2=\"118\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"334\" cy=\"118\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"372\" y1=\"88\" x2=\"372\" y2=\"78\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"372\" cy=\"78\" r=\"4.5\" fill=\"#3B82F6\"/>\n\n  <!-- Point moyen G(x̄ ; ȳ) en (255, 149) -->\n  <line x1=\"255\" y1=\"149\" x2=\"255\" y2=\"246\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"88\" y1=\"149\" x2=\"255\" y2=\"149\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"255\" cy=\"149\" r=\"6\" fill=\"#0F766E\" stroke=\"#FFFFFF\" stroke-width=\"2\"/>\n  <text x=\"266\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">G(x̄ ; ȳ)</text>\n  <text x=\"255\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">x̄</text>\n  <text x=\"80\" y=\"153\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">ȳ</text>\n\n  <!-- Encadré formules BAC -->\n  <rect x=\"456\" y=\"56\" width=\"242\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules des moindres carrés</text>\n  <text x=\"470\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pente : a = Cov(X, Y) / V(X)</text>\n  <text x=\"470\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Ordonnée : b = ȳ − a · x̄</text>\n  <text x=\"470\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">(La droite passe toujours par G !)</text>\n  <line x1=\"470\" y1=\"174\" x2=\"684\" y2=\"174\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Corrélation : r = Cov(X,Y)/(σx·σy)</text>\n  <text x=\"577\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">−1 ≤ r ≤ 1 · Si |r| ≥ 0,87 :</text>\n  <text x=\"577\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">forte corrélation linéaire</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La droite de régression de y en x passe obligatoirement par le point moyen G(x̄ ; ȳ) du nuage de points."
+        },
+        {
+          "num": 2,
+          "label": "Plus |r| est proche de 1, plus les points sont alignés et plus les prévisions par ajustement linéaire sont fiables."
+        }
+      ]
+    }
+  ]
 }

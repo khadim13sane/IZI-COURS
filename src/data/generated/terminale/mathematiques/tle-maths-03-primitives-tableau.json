@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $F$ est une primitive de $f$ sur un intervalle $I$, quelle relation est vraie sur $I$ ?",
-      "options": ["$f'(x) = F(x)$", "$F'(x) = f(x)$", "$F(x) = f(x) + C$", "$F'(x) = 0$"],
+      "options": [
+        "$f'(x) = F(x)$",
+        "$F'(x) = f(x)$",
+        "$F(x) = f(x) + C$",
+        "$F'(x) = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Par définition, $F$ est une primitive de $f$ sur $I$ si $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$."
     },
     {
       "question": "Quelle est une primitive de $f(x) = 3x^2 - 4x + 5$ sur $\\mathbb{R}$ ?",
-      "options": ["$6x - 4$", "$x^3 - 2x^2 + 5x$", "$3x^3 - 4x^2 + 5x$", "$x^3 - 4x^2 + 5x$"],
+      "options": [
+        "$6x - 4$",
+        "$x^3 - 2x^2 + 5x$",
+        "$3x^3 - 4x^2 + 5x$",
+        "$x^3 - 4x^2 + 5x$"
+      ],
       "correctIndex": 1,
       "explanation": "On vérifie en dérivant : $(x^3 - 2x^2 + 5x)' = 3x^2 - 4x + 5 = f(x)$."
     },
     {
       "question": "Deux primitives d’une même fonction $f$ sur un INTERVALLE $I$ diffèrent :",
-      "options": ["D’un facteur multiplicatif", "D’une fonction affine", "D’une constante réelle $C$", "Elles sont toujours identiques"],
+      "options": [
+        "D’un facteur multiplicatif",
+        "D’une fonction affine",
+        "D’une constante réelle $C$",
+        "Elles sont toujours identiques"
+      ],
       "correctIndex": 2,
       "explanation": "$(G - F)' = f - f = 0$ sur l’intervalle $I$, donc $G(x) - F(x) = C$ (constante)."
     }
@@ -87,6 +102,9 @@
             }
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-maths-03-famille-primitives"
       ]
     },
     {
@@ -102,16 +120,52 @@
             "Chaque ligne du tableau des primitives se lit simplement en inversant le tableau des dérivées. En cas de doute à l’examen, redérivez toujours votre proposition : si vous ne retrouvez pas $f(x)$, corrigez immédiatement le coefficient !"
           ],
           "tableau": {
-            "headers": ["Fonction $f(x)$", "Une primitive $F(x)$", "Intervalle de validité"],
+            "headers": [
+              "Fonction $f(x)$",
+              "Une primitive $F(x)$",
+              "Intervalle de validité"
+            ],
             "rows": [
-              ["$k$ (constante)", "$kx$", "$\\mathbb{R}$"],
-              ["$x^n$ ($n \\in \\mathbb{N}$)", "$\\frac{x^{n+1}}{n+1}$", "$\\mathbb{R}$"],
-              ["$\\frac{1}{x^n}$ ($n \\ge 2$)", "$-\\frac{1}{(n-1)x^{n-1}}$", "$]-\\infty;0[$ ou $]0;+\\infty[$"],
-              ["$\\frac{1}{\\sqrt{x}}$", "$2\\sqrt{x}$", "$]0 ; +\\infty[$"],
-              ["$x^\\alpha$ ($\\alpha \\in \\mathbb{R} \\setminus \\{-1\\}$)", "$\\frac{x^{\\alpha+1}}{\\alpha+1}$", "$]0 ; +\\infty[$"],
-              ["$\\cos(ax+b)$ ($a \\neq 0$)", "$\\frac{1}{a}\\sin(ax+b)$", "$\\mathbb{R}$"],
-              ["$\\sin(ax+b)$ ($a \\neq 0$)", "$-\\frac{1}{a}\\cos(ax+b)$", "$\\mathbb{R}$"],
-              ["$\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$", "$\\tan x$", "$\\left]-\\frac{\\pi}{2}+k\\pi ; \\frac{\\pi}{2}+k\\pi\\right[$"]
+              [
+                "$k$ (constante)",
+                "$kx$",
+                "$\\mathbb{R}$"
+              ],
+              [
+                "$x^n$ ($n \\in \\mathbb{N}$)",
+                "$\\frac{x^{n+1}}{n+1}$",
+                "$\\mathbb{R}$"
+              ],
+              [
+                "$\\frac{1}{x^n}$ ($n \\ge 2$)",
+                "$-\\frac{1}{(n-1)x^{n-1}}$",
+                "$]-\\infty;0[$ ou $]0;+\\infty[$"
+              ],
+              [
+                "$\\frac{1}{\\sqrt{x}}$",
+                "$2\\sqrt{x}$",
+                "$]0 ; +\\infty[$"
+              ],
+              [
+                "$x^\\alpha$ ($\\alpha \\in \\mathbb{R} \\setminus \\{-1\\}$)",
+                "$\\frac{x^{\\alpha+1}}{\\alpha+1}$",
+                "$]0 ; +\\infty[$"
+              ],
+              [
+                "$\\cos(ax+b)$ ($a \\neq 0$)",
+                "$\\frac{1}{a}\\sin(ax+b)$",
+                "$\\mathbb{R}$"
+              ],
+              [
+                "$\\sin(ax+b)$ ($a \\neq 0$)",
+                "$-\\frac{1}{a}\\cos(ax+b)$",
+                "$\\mathbb{R}$"
+              ],
+              [
+                "$\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$",
+                "$\\tan x$",
+                "$\\left]-\\frac{\\pi}{2}+k\\pi ; \\frac{\\pi}{2}+k\\pi\\right[$"
+              ]
             ]
           },
           "attention": "Attention au signe de la primitive de $\\sin x$ : c’est $-\\cos x$ (car $(-\\cos x)' = +\\sin x$), alors que la primitive de $\\cos x$ est $+\\sin x$ !"
@@ -124,13 +178,37 @@
             "Règle d’or : on peut toujours multiplier et diviser par une CONSTANTE non nulle $k$ ($f = \\frac{1}{k} \\cdot (k f)$), mais on ne peut JAMAIS sortir une variable $x$ d’une primitive !"
           ],
           "tableau": {
-            "headers": ["Forme reconnue", "Une primitive $F$", "Condition sur $u$"],
+            "headers": [
+              "Forme reconnue",
+              "Une primitive $F$",
+              "Condition sur $u$"
+            ],
             "rows": [
-              ["$u' \\cdot u^n$ ($n \\in \\mathbb{N}$)", "$\\frac{u^{n+1}}{n+1}$", "$u$ dérivable sur $I$"],
-              ["$\\frac{u'}{u^n}$ ($n \\ge 2$)", "$-\\frac{1}{(n-1)u^{n-1}}$", "$u$ ne s’annule pas sur $I$"],
-              ["$\\frac{u'}{\\sqrt{u}}$", "$2\\sqrt{u}$", "$u(x) > 0$ sur $I$"],
-              ["$u' \\cdot \\cos(u)$", "$\\sin(u)$", "$u$ dérivable sur $I$"],
-              ["$u' \\cdot \\sin(u)$", "$-\\cos(u)$", "$u$ dérivable sur $I$"]
+              [
+                "$u' \\cdot u^n$ ($n \\in \\mathbb{N}$)",
+                "$\\frac{u^{n+1}}{n+1}$",
+                "$u$ dérivable sur $I$"
+              ],
+              [
+                "$\\frac{u'}{u^n}$ ($n \\ge 2$)",
+                "$-\\frac{1}{(n-1)u^{n-1}}$",
+                "$u$ ne s’annule pas sur $I$"
+              ],
+              [
+                "$\\frac{u'}{\\sqrt{u}}$",
+                "$2\\sqrt{u}$",
+                "$u(x) > 0$ sur $I$"
+              ],
+              [
+                "$u' \\cdot \\cos(u)$",
+                "$\\sin(u)$",
+                "$u$ dérivable sur $I$"
+              ],
+              [
+                "$u' \\cdot \\sin(u)$",
+                "$-\\cos(u)$",
+                "$u$ dérivable sur $I$"
+              ]
             ]
           },
           "exemples_resolus": [
@@ -315,73 +393,133 @@
   "quiz": [
     {
       "question": "Une primitive de $f(x) = x^4$ sur $\\mathbb{R}$ est :",
-      "options": ["$4x^3$", "$\\frac{x^5}{5}$", "$\\frac{x^4}{4}$", "$5x^5$"],
+      "options": [
+        "$4x^3$",
+        "$\\frac{x^5}{5}$",
+        "$\\frac{x^4}{4}$",
+        "$5x^5$"
+      ],
       "correctIndex": 1,
       "explanation": "Primitive de $x^n$ : $\\frac{x^{n+1}}{n+1}$, donc $\\frac{x^5}{5}$."
     },
     {
       "question": "Une primitive de $f(x) = \\frac{1}{x^2}$ sur $]0 ; +\\infty[$ est :",
-      "options": ["$\\frac{1}{x}$", "$-\\frac{1}{x}$", "$-\\frac{2}{x^3}$", "$\\frac{1}{2x}$"],
+      "options": [
+        "$\\frac{1}{x}$",
+        "$-\\frac{1}{x}$",
+        "$-\\frac{2}{x^3}$",
+        "$\\frac{1}{2x}$"
+      ],
       "correctIndex": 1,
       "explanation": "$(-\\frac{1}{x})' = +\\frac{1}{x^2}$."
     },
     {
       "question": "Une primitive de $f(x) = \\frac{1}{\\sqrt{x}}$ sur $]0 ; +\\infty[$ est :",
-      "options": ["$\\sqrt{x}$", "$\\frac{1}{2}\\sqrt{x}$", "$2\\sqrt{x}$", "$-2\\sqrt{x}$"],
+      "options": [
+        "$\\sqrt{x}$",
+        "$\\frac{1}{2}\\sqrt{x}$",
+        "$2\\sqrt{x}$",
+        "$-2\\sqrt{x}$"
+      ],
       "correctIndex": 2,
       "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
     },
     {
       "question": "Une primitive de $f(x) = \\sin(2x)$ sur $\\mathbb{R}$ est :",
-      "options": ["$\\frac{1}{2}\\cos(2x)$", "$-\\frac{1}{2}\\cos(2x)$", "$-2\\cos(2x)$", "$2\\cos(2x)$"],
+      "options": [
+        "$\\frac{1}{2}\\cos(2x)$",
+        "$-\\frac{1}{2}\\cos(2x)$",
+        "$-2\\cos(2x)$",
+        "$2\\cos(2x)$"
+      ],
       "correctIndex": 1,
       "explanation": "$(-\\frac{1}{2}\\cos(2x))' = -\\frac{1}{2}(-2\\sin(2x)) = \\sin(2x)$."
     },
     {
       "question": "Une primitive de $u'u^3$ est :",
-      "options": ["$3u^2$", "$\\frac{u^4}{4}$", "$\\frac{u^3}{3}$", "$4u^4$"],
+      "options": [
+        "$3u^2$",
+        "$\\frac{u^4}{4}$",
+        "$\\frac{u^3}{3}$",
+        "$4u^4$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\left(\\frac{u^4}{4}\\right)' = \\frac{4u'u^3}{4} = u'u^3$."
     },
     {
       "question": "Une primitive de $\\frac{u'}{u^3}$ (avec $u \\neq 0$) est :",
-      "options": ["$-\\frac{1}{2u^2}$", "$\\frac{1}{2u^2}$", "$-\\frac{1}{3u^2}$", "$-\\frac{2}{u^2}$"],
+      "options": [
+        "$-\\frac{1}{2u^2}$",
+        "$\\frac{1}{2u^2}$",
+        "$-\\frac{1}{3u^2}$",
+        "$-\\frac{2}{u^2}$"
+      ],
       "correctIndex": 0,
       "explanation": "Formule $\\frac{u'}{u^n} \\mapsto -\\frac{1}{(n-1)u^{n-1}}$ pour $n = 3$ : $-\\frac{1}{2u^2}$."
     },
     {
       "question": "Quelle est l’unique primitive $F$ de $f(x) = 2x$ sur $\\mathbb{R}$ vérifiant $F(3) = 10$ ?",
-      "options": ["$x^2$", "$x^2 + 1$", "$x^2 + 10$", "$2x + 4$"],
+      "options": [
+        "$x^2$",
+        "$x^2 + 1$",
+        "$x^2 + 10$",
+        "$2x + 4$"
+      ],
       "correctIndex": 1,
       "explanation": "$F(x) = x^2 + C$ et $F(3) = 9 + C = 10 \\implies C = 1$."
     },
     {
       "question": "Comment linéariser $\\cos^2(x)$ pour en trouver une primitive ?",
-      "options": ["$\\frac{1 - \\cos(2x)}{2}$", "$\\frac{1 + \\cos(2x)}{2}$", "$\\frac{1 + \\sin(2x)}{2}$", "$2\\cos(2x) - 1$"],
+      "options": [
+        "$\\frac{1 - \\cos(2x)}{2}$",
+        "$\\frac{1 + \\cos(2x)}{2}$",
+        "$\\frac{1 + \\sin(2x)}{2}$",
+        "$2\\cos(2x) - 1$"
+      ],
       "correctIndex": 1,
       "explanation": "D’après $\\cos(2x) = 2\\cos^2(x) - 1$, on obtient $\\cos^2(x) = \\frac{1 + \\cos(2x)}{2}$."
     },
     {
       "question": "Une primitive de $f(x) = \\frac{1}{\\cos^2(x)}$ sur $\\left]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}\\right[$ est :",
-      "options": ["$\\sin(x)$", "$\\tan(x)$", "$-\\tan(x)$", "$\\frac{1}{\\cos(x)}$"],
+      "options": [
+        "$\\sin(x)$",
+        "$\\tan(x)$",
+        "$-\\tan(x)$",
+        "$\\frac{1}{\\cos(x)}$"
+      ],
       "correctIndex": 1,
       "explanation": "La dérivée de $\\tan(x)$ est $\\frac{1}{\\cos^2(x)} = 1 + \\tan^2(x)$."
     },
     {
       "question": "Peut-on écrire qu’une primitive de $f(x) \\cdot g(x)$ est $F(x) \\cdot G(x)$ ?",
-      "options": ["Oui, toujours", "Oui, si $f$ et $g$ sont positives", "Non, jamais en général", "Oui, à une constante près"],
+      "options": [
+        "Oui, toujours",
+        "Oui, si $f$ et $g$ sont positives",
+        "Non, jamais en général",
+        "Oui, à une constante près"
+      ],
       "correctIndex": 2,
       "explanation": "La dérivée d’un produit vaut $(FG)' = F'G + FG' \\neq F'G'$."
     },
     {
       "question": "Une primitive de $f(x) = \\frac{2x}{\\sqrt{x^2 + 3}}$ sur $\\mathbb{R}$ est :",
-      "options": ["$\\sqrt{x^2 + 3}$", "$2\\sqrt{x^2 + 3}$", "$\\frac{1}{2}\\sqrt{x^2 + 3}$", "$4\\sqrt{x^2 + 3}$"],
+      "options": [
+        "$\\sqrt{x^2 + 3}$",
+        "$2\\sqrt{x^2 + 3}$",
+        "$\\frac{1}{2}\\sqrt{x^2 + 3}$",
+        "$4\\sqrt{x^2 + 3}$"
+      ],
       "correctIndex": 1,
       "explanation": "Forme exacte $\\frac{u'}{\\sqrt{u}}$ avec $u = x^2 + 3$, donc primitive $2\\sqrt{x^2 + 3}$."
     },
     {
       "question": "Quelle est la condition suffisante classique garantissant qu’une fonction $f$ admet des primitives sur un intervalle $I$ ?",
-      "options": ["$f$ est positive sur $I$", "$f$ est continue sur $I$", "$f$ est bornée sur $I$", "$f$ s’annule sur $I$"],
+      "options": [
+        "$f$ est positive sur $I$",
+        "$f$ est continue sur $I$",
+        "$f$ est bornée sur $I$",
+        "$f$ s’annule sur $I$"
+      ],
       "correctIndex": 1,
       "explanation": "Toute fonction continue sur un intervalle $I$ admet au moins une primitive sur $I$."
     }
@@ -395,20 +533,82 @@
     "Réflexe systématique : toujours redériver la primitive trouvée pour vérifier les signes et coefficients."
   ],
   "lexique": [
-    { "terme": "Primitive", "definition": "Fonction $F$ dérivable sur un intervalle $I$ telle que $F'(x) = f(x)$ pour tout $x \\in I$." },
-    { "terme": "Condition initiale", "definition": "Valeur imposée $F(x_0) = y_0$ permettant de déterminer l’unique primitive répondant à un problème." },
-    { "terme": "Forme composée", "definition": "Expression du type $u'(x)\\,g'(u(x))$ dont une primitive immédiate est $g(u(x))$." },
-    { "terme": "Linéarisation", "definition": "Transformation d’une puissance ou d’un produit trigonométrique en somme de fonctions $\\cos(kx)$ et $\\sin(kx)$." },
-    { "terme": "Décomposition en éléments simples", "definition": "Réécriture d’une fraction rationnelle en somme de polynôme et de fractions élémentaires primitives." },
-    { "terme": "Coût marginal", "definition": "Dérivée du coût total $C'(q)$ ; inversement, le coût total est la primitive du coût marginal." }
+    {
+      "terme": "Primitive",
+      "definition": "Fonction $F$ dérivable sur un intervalle $I$ telle que $F'(x) = f(x)$ pour tout $x \\in I$."
+    },
+    {
+      "terme": "Condition initiale",
+      "definition": "Valeur imposée $F(x_0) = y_0$ permettant de déterminer l’unique primitive répondant à un problème."
+    },
+    {
+      "terme": "Forme composée",
+      "definition": "Expression du type $u'(x)\\,g'(u(x))$ dont une primitive immédiate est $g(u(x))$."
+    },
+    {
+      "terme": "Linéarisation",
+      "definition": "Transformation d’une puissance ou d’un produit trigonométrique en somme de fonctions $\\cos(kx)$ et $\\sin(kx)$."
+    },
+    {
+      "terme": "Décomposition en éléments simples",
+      "definition": "Réécriture d’une fraction rationnelle en somme de polynôme et de fractions élémentaires primitives."
+    },
+    {
+      "terme": "Coût marginal",
+      "definition": "Dérivée du coût total $C'(q)$ ; inversement, le coût total est la primitive du coût marginal."
+    }
   ],
   "flashcards": [
-    { "tag": "Définition", "front": "Comment vérifier à 100 % que $F$ est une primitive de $f$ sur $I$ ?", "back": "En dérivant $F$ et en vérifiant que $F'(x) = f(x)$ pour tout $x \\in I$." },
-    { "tag": "Piège BAC", "front": "Deux primitives d’une fonction sur $\\mathbb{R}^*$ diffèrent-elles d’une seule constante ?", "back": "NON ! $\\mathbb{R}^* = ]-\\infty;0[ \\cup ]0;+\\infty[$ n’est pas un intervalle : la constante peut différer sur chaque demi-droite." },
-    { "tag": "Formule clé", "front": "Quelle est une primitive de $\\frac{u'}{\\sqrt{u}}$ ($u > 0$) ?", "back": "$2\\sqrt{u}$ (vérification : $(2\\sqrt{u})' = 2 \\cdot \\frac{u'}{2\\sqrt{u}} = \\frac{u'}{\\sqrt{u}}$)." },
-    { "tag": "Formule clé", "front": "Quelle est une primitive de $\\frac{u'}{u^n}$ pour $n \\ge 2$ ?", "back": "$-\\frac{1}{(n-1)u^{n-1}}$." },
-    { "tag": "Trigonométrie", "front": "Comment trouver une primitive de $\\sin^2(x)$ ?", "back": "On linéarise : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$, donc $F(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$." },
-    { "tag": "Méthode", "front": "Que peut-on faire apparaître devant une expression pour reconnaître $u'u^n$ ?", "back": "Uniquement une constante multiplicative non nulle $k$ (en compensant par $\\frac{1}{k}$), jamais la variable $x$." }
+    {
+      "tag": "Définition",
+      "front": "Comment vérifier à 100 % que $F$ est une primitive de $f$ sur $I$ ?",
+      "back": "En dérivant $F$ et en vérifiant que $F'(x) = f(x)$ pour tout $x \\in I$."
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Deux primitives d’une fonction sur $\\mathbb{R}^*$ diffèrent-elles d’une seule constante ?",
+      "back": "NON ! $\\mathbb{R}^* = ]-\\infty;0[ \\cup ]0;+\\infty[$ n’est pas un intervalle : la constante peut différer sur chaque demi-droite."
+    },
+    {
+      "tag": "Formule clé",
+      "front": "Quelle est une primitive de $\\frac{u'}{\\sqrt{u}}$ ($u > 0$) ?",
+      "back": "$2\\sqrt{u}$ (vérification : $(2\\sqrt{u})' = 2 \\cdot \\frac{u'}{2\\sqrt{u}} = \\frac{u'}{\\sqrt{u}}$)."
+    },
+    {
+      "tag": "Formule clé",
+      "front": "Quelle est une primitive de $\\frac{u'}{u^n}$ pour $n \\ge 2$ ?",
+      "back": "$-\\frac{1}{(n-1)u^{n-1}}$."
+    },
+    {
+      "tag": "Trigonométrie",
+      "front": "Comment trouver une primitive de $\\sin^2(x)$ ?",
+      "back": "On linéarise : $\\sin^2(x) = \\frac{1 - \\cos(2x)}{2}$, donc $F(x) = \\frac{x}{2} - \\frac{1}{4}\\sin(2x)$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que peut-on faire apparaître devant une expression pour reconnaître $u'u^n$ ?",
+      "back": "Uniquement une constante multiplicative non nulle $k$ (en compensant par $\\frac{1}{k}$), jamais la variable $x$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-03-famille-primitives",
+      "titre": "Famille des primitives F(x) + k et unicité par une condition initiale F(x₀) = y₀",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Famille des primitives F(x) + k déduites par translation verticale\">\n  <defs>\n    <marker id=\"tm03Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm03Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Toutes les primitives de f diffèrent d’une constante k (translations verticales)</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"226\" x2=\"430\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm03Dark)\"/>\n  <line x1=\"120\" y1=\"264\" x2=\"120\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm03Dark)\"/>\n  <text x=\"434\" y=\"230\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"112\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- 3 primitives parallèles (paraboles F(x) = x²/2 + k) -->\n  <path d=\"M84 196 Q210 248 390 120\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"394\" y=\"122\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">F₁ (k = −1)</text>\n\n  <path d=\"M84 156 Q210 208 390 80\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <text x=\"394\" y=\"82\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">F₀ (unique)</text>\n\n  <path d=\"M84 116 Q210 168 390 40\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"394\" y=\"52\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">F₂ (k = +1)</text>\n\n  <!-- Flèche translation +k -->\n  <line x1=\"256\" y1=\"194\" x2=\"256\" y2=\"158\" stroke=\"#0F766E\" stroke-width=\"2\" marker-end=\"url(#tm03Teal)\"/>\n  <text x=\"266\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">+ k</text>\n\n  <!-- Point condition initiale M0(x0, y0) sur F0 en (284, 146) -->\n  <line x1=\"284\" y1=\"146\" x2=\"284\" y2=\"226\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"120\" y1=\"146\" x2=\"284\" y2=\"146\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"284\" cy=\"146\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"292\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">M₀(x₀ ; y₀)</text>\n  <text x=\"284\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">x₀</text>\n  <text x=\"112\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">y₀</text>\n\n  <!-- Encadré lien Dérivation <-> Primitive -->\n  <rect x=\"470\" y=\"60\" width=\"226\" height=\"190\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"583\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Lien fondamental</text>\n  <text x=\"583\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">F est primitive de f</text>\n  <text x=\"583\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">⇔  F’(x) = f(x)</text>\n  <line x1=\"488\" y1=\"150\" x2=\"678\" y2=\"150\" stroke=\"#CBD5E1\"/>\n  <text x=\"484\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Même pente en tout x</text>\n  <text x=\"484\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Forme générale : F(x) + k</text>\n  <text x=\"484\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• 1 condition F(x₀) = y₀</text>\n  <text x=\"494\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">fixe une unique constante k.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En tout point d’abscisse x, toutes les primitives F(x) + k ont exactement la même tangente de pente f(x)."
+        },
+        {
+          "num": 2,
+          "label": "Pour vérifier une primitive au BAC, il suffit de la dériver et de retrouver exactement f(x)."
+        }
+      ]
+    }
+  ]
 }

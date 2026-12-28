@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $f(x) = (2x - 1)^3$, que vaut $f'(x)$ ?",
-      "options": ["$3(2x - 1)^2$", "$6(2x - 1)^2$", "$2(2x - 1)^2$", "$6(2x - 1)^3$"],
+      "options": [
+        "$3(2x - 1)^2$",
+        "$6(2x - 1)^2$",
+        "$2(2x - 1)^2$",
+        "$6(2x - 1)^3$"
+      ],
       "correctIndex": 1,
       "explanation": "Par la formule $(u^n)' = n u' u^{n-1}$ avec $u(x) = 2x - 1$ et $u'(x) = 2$ : $f'(x) = 3 \\times 2 (2x - 1)^2 = 6(2x - 1)^2$."
     },
     {
       "question": "Quelle est l’équation de la tangente à $(\\mathcal{C}_f)$ au point d’abscisse $x_0$ ?",
-      "options": ["$y = f(x_0)(x - x_0) + f'(x_0)$", "$y = f'(x_0)(x - x_0) + f(x_0)$", "$y = f'(x_0)x + f(x_0)$", "$y = f'(x)(x - x_0)$"],
+      "options": [
+        "$y = f(x_0)(x - x_0) + f'(x_0)$",
+        "$y = f'(x_0)(x - x_0) + f(x_0)$",
+        "$y = f'(x_0)x + f(x_0)$",
+        "$y = f'(x)(x - x_0)$"
+      ],
       "correctIndex": 1,
       "explanation": "La tangente en $x_0$ passe par $(x_0 ; f(x_0))$ avec pour coefficient directeur $f'(x_0)$ : $y = f'(x_0)(x - x_0) + f(x_0)$."
     },
     {
       "question": "La fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable en $0$ ?",
-      "options": ["Oui, $f'(0) = 0$", "Oui, $f'(0) = 1$", "Non, car $\\lim_{x \\to 0^+} \\frac{\\sqrt{x}}{x} = +\\infty$", "Non, car elle n’est pas continue en $0$"],
+      "options": [
+        "Oui, $f'(0) = 0$",
+        "Oui, $f'(0) = 1$",
+        "Non, car $\\lim_{x \\to 0^+} \\frac{\\sqrt{x}}{x} = +\\infty$",
+        "Non, car elle n’est pas continue en $0$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\frac{\\sqrt{x} - 0}{x - 0} = \\frac{1}{\\sqrt{x}} \\xrightarrow[x \\to 0^+]{} +\\infty$ : la courbe admet une demi-tangente verticale en $0$."
     }
@@ -58,11 +73,27 @@
             "f \\text{ dérivable en } x_0 \\iff f'_g(x_0) = f'_d(x_0) \\in \\mathbb{R}"
           ],
           "tableau": {
-            "headers": ["Limite du taux d’accroissement en $x_0$", "Dérivabilité en $x_0$", "Interprétation graphique sur $(\\mathcal{C}_f)$"],
+            "headers": [
+              "Limite du taux d’accroissement en $x_0$",
+              "Dérivabilité en $x_0$",
+              "Interprétation graphique sur $(\\mathcal{C}_f)$"
+            ],
             "rows": [
-              ["Limite finie unique $\\ell$", "Dérivable ($f'(x_0) = \\ell$)", "Tangente d’équation $y = \\ell(x - x_0) + f(x_0)$"],
-              ["$f'_g(x_0) \\neq f'_d(x_0)$ (tous deux finis)", "Non dérivable en $x_0$", "Point anguleux : deux demi-tangentes de pentes distinctes"],
-              ["Limite infinie ($+\\infty$ ou $-\\infty$)", "Non dérivable en $x_0$", "Tangente (ou demi-tangente) verticale $x = x_0$"]
+              [
+                "Limite finie unique $\\ell$",
+                "Dérivable ($f'(x_0) = \\ell$)",
+                "Tangente d’équation $y = \\ell(x - x_0) + f(x_0)$"
+              ],
+              [
+                "$f'_g(x_0) \\neq f'_d(x_0)$ (tous deux finis)",
+                "Non dérivable en $x_0$",
+                "Point anguleux : deux demi-tangentes de pentes distinctes"
+              ],
+              [
+                "Limite infinie ($+\\infty$ ou $-\\infty$)",
+                "Non dérivable en $x_0$",
+                "Tangente (ou demi-tangente) verticale $x = x_0$"
+              ]
             ]
           },
           "attention": "Ne jamais appliquer directement les formules de dérivation en un point où un radical $\\sqrt{u(x)}$ ou une valeur absolue $|u(x)|$ s’annule : il faut impérativement revenir à la limite du taux d’accroissement !"
@@ -208,6 +239,9 @@
           ],
           "attention": "Pour conclure que $k^n \\to 0$, la constante $k$ doit être STRICTEMENT inférieure à $1$ ($0 < k < 1$). Si on trouve seulement $|f'(x)| \\le 1$, l’IAF ne suffit pas pour prouver la convergence !"
         }
+      ],
+      "schema_ids": [
+        "tle-maths-02-tangente-taf"
       ]
     },
     {
@@ -223,12 +257,32 @@
             "Une étude de fonction rigoureuse enchaîne toujours : (1) domaine de définition et parité/périodicité éventuelles ; (2) limites aux bornes et branches infinies ; (3) dérivabilité, calcul de $f'(x)$ et étude de son signe ; (4) tableau de variations complet ; (5) points particuliers, tangentes, intersections avec les axes ; (6) tracé soigné de la courbe $(\\mathcal{C}_f)$ avec ses asymptotes et tangentes."
           ],
           "tableau": {
-            "headers": ["Étape", "Ce que vérifie le correcteur du BAC", "Piège à éviter"],
+            "headers": [
+              "Étape",
+              "Ce que vérifie le correcteur du BAC",
+              "Piège à éviter"
+            ],
             "rows": [
-              ["Domaine $D_f$", "Conditions d’existence (dénominateur $\\neq 0$, radicande $\\ge 0$)", "Oublier une borne ou un point isolé"],
-              ["Limites & asymptotes", "Toutes les bornes de $D_f$ + interprétation géométrique", "Écrire seulement la valeur sans dire « asymptote »"],
-              ["Signe de $f'(x)$", "Factorisation propre + tableau de signes cohérent", "Confondre le signe de $f'$ avec celui de $f$"],
-              ["Tracé de $(\\mathcal{C}_f)$", "Respect de l’unité graphique, asymptotes, tangentes horizontales", "Courbe qui coupe une asymptote verticale"]
+              [
+                "Domaine $D_f$",
+                "Conditions d’existence (dénominateur $\\neq 0$, radicande $\\ge 0$)",
+                "Oublier une borne ou un point isolé"
+              ],
+              [
+                "Limites & asymptotes",
+                "Toutes les bornes de $D_f$ + interprétation géométrique",
+                "Écrire seulement la valeur sans dire « asymptote »"
+              ],
+              [
+                "Signe de $f'(x)$",
+                "Factorisation propre + tableau de signes cohérent",
+                "Confondre le signe de $f'$ avec celui de $f$"
+              ],
+              [
+                "Tracé de $(\\mathcal{C}_f)$",
+                "Respect de l’unité graphique, asymptotes, tangentes horizontales",
+                "Courbe qui coupe une asymptote verticale"
+              ]
             ]
           }
         },
@@ -325,73 +379,133 @@
   "quiz": [
     {
       "question": "Si $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$, la courbe $(\\mathcal{C}_f)$ admet au point $(x_0 ; f(x_0))$ :",
-      "options": ["Une tangente horizontale", "Une demi-tangente verticale", "Une asymptote verticale", "Un point d’inflexion"],
+      "options": [
+        "Une tangente horizontale",
+        "Une demi-tangente verticale",
+        "Une asymptote verticale",
+        "Un point d’inflexion"
+      ],
       "correctIndex": 1,
       "explanation": "La fonction est définie en $x_0$ et le taux d’accroissement tend vers $+\\infty$ : il s’agit d’une demi-tangente verticale (pas une asymptote)."
     },
     {
       "question": "Quelle est la dérivée de $f(x) = \\sqrt{3x + 1}$ pour $x > -\\frac{1}{3}$ ?",
-      "options": ["$\\frac{1}{2\\sqrt{3x + 1}}$", "$\\frac{3}{2\\sqrt{3x + 1}}$", "$\\frac{3}{\\sqrt{3x + 1}}$", "$\\frac{1}{\\sqrt{3x + 1}}$"],
+      "options": [
+        "$\\frac{1}{2\\sqrt{3x + 1}}$",
+        "$\\frac{3}{2\\sqrt{3x + 1}}$",
+        "$\\frac{3}{\\sqrt{3x + 1}}$",
+        "$\\frac{1}{\\sqrt{3x + 1}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ avec $u'(x) = 3$, soit $\\frac{3}{2\\sqrt{3x + 1}}$."
     },
     {
       "question": "Quelle est la dérivée de $g(x) = \\sin(4x + 1)$ ?",
-      "options": ["$\\cos(4x + 1)$", "$-4\\cos(4x + 1)$", "$4\\cos(4x + 1)$", "$4\\sin(4x + 1)$"],
+      "options": [
+        "$\\cos(4x + 1)$",
+        "$-4\\cos(4x + 1)$",
+        "$4\\cos(4x + 1)$",
+        "$4\\sin(4x + 1)$"
+      ],
       "correctIndex": 2,
       "explanation": "$(\\sin u)' = u'\\cos u$, donc $g'(x) = 4\\cos(4x + 1)$."
     },
     {
       "question": "Si $f'_g(2) = -1$ et $f'_d(2) = 3$, alors en $x_0 = 2$ la courbe présente :",
-      "options": ["Une tangente horizontale", "Un point d’inflexion", "Un point anguleux", "Une asymptote"],
+      "options": [
+        "Une tangente horizontale",
+        "Un point d’inflexion",
+        "Un point anguleux",
+        "Une asymptote"
+      ],
       "correctIndex": 2,
       "explanation": "Deux demi-tangentes de coefficients directeurs distincts ($-1 \\neq 3$) forment un point anguleux."
     },
     {
       "question": "Une fonction deux fois dérivable sur $I$ est convexe sur $I$ si et seulement si :",
-      "options": ["$f'(x) \\ge 0$", "$f''(x) \\ge 0$", "$f''(x) \\le 0$", "$f(x) \\ge 0$"],
+      "options": [
+        "$f'(x) \\ge 0$",
+        "$f''(x) \\ge 0$",
+        "$f''(x) \\le 0$",
+        "$f(x) \\ge 0$"
+      ],
       "correctIndex": 1,
       "explanation": "La convexité équivaut à $f'$ croissante, c’est-à-dire $f''(x) \\ge 0$ sur $I$."
     },
     {
       "question": "Pour que $I(x_0 ; f(x_0))$ soit un point d’inflexion, il suffit que :",
-      "options": ["$f'(x_0) = 0$", "$f''(x_0) = 0$", "$f''$ s’annule en $x_0$ en changeant de signe", "$f(x_0) = 0$"],
+      "options": [
+        "$f'(x_0) = 0$",
+        "$f''(x_0) = 0$",
+        "$f''$ s’annule en $x_0$ en changeant de signe",
+        "$f(x_0) = 0$"
+      ],
       "correctIndex": 2,
       "explanation": "Un changement de signe de $f''$ (passage de concave à convexe ou inversement) caractérise un point d’inflexion."
     },
     {
       "question": "Dans le théorème des accroissements finis sur $[a ; b]$, le réel $c \\in ]a ; b[$ vérifie :",
-      "options": ["$f'(c) = 0$", "$f(b) - f(a) = f'(c)(b - a)$", "$f(c) = \\frac{f(a) + f(b)}{2}$", "$f''(c) = 0$"],
+      "options": [
+        "$f'(c) = 0$",
+        "$f(b) - f(a) = f'(c)(b - a)$",
+        "$f(c) = \\frac{f(a) + f(b)}{2}$",
+        "$f''(c) = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "C’est l’égalité des accroissements finis : la pente de la tangente en $c$ égale la pente de la corde $(AB)$."
     },
     {
       "question": "Si $|f'(x)| \\le \\frac{1}{2}$ sur $[0 ; 4]$, alors pour tous $x, y \\in [0 ; 4]$ :",
-      "options": ["$|f(x) - f(y)| \\le 2|x - y|$", "$|f(x) - f(y)| \\le \\frac{1}{2}|x - y|$", "$|f(x) - f(y)| \\ge \\frac{1}{2}|x - y|$", "$f(x) = \\frac{1}{2}x$"],
+      "options": [
+        "$|f(x) - f(y)| \\le 2|x - y|$",
+        "$|f(x) - f(y)| \\le \\frac{1}{2}|x - y|$",
+        "$|f(x) - f(y)| \\ge \\frac{1}{2}|x - y|$",
+        "$f(x) = \\frac{1}{2}x$"
+      ],
       "correctIndex": 1,
       "explanation": "C’est l’application directe de l’inégalité des accroissements finis avec $k = \\frac{1}{2}$."
     },
     {
       "question": "Pour utiliser l’IAF afin de prouver que $u_{n+1} = f(u_n)$ converge vers $\\alpha$, il faut majorer $|f'(x)| \\le k$ avec :",
-      "options": ["$k > 1$", "$k = 1$", "$0 < k < 1$", "$k < 0$"],
+      "options": [
+        "$k > 1$",
+        "$k = 1$",
+        "$0 < k < 1$",
+        "$k < 0$"
+      ],
       "correctIndex": 2,
       "explanation": "Il faut $0 < k < 1$ pour que $k^n \\xrightarrow[n \\to +\\infty]{} 0$."
     },
     {
       "question": "La courbe $(\\mathcal{C}_f)$ admet le point $\\Omega(a ; b)$ comme centre de symétrie si pour tout $x$ convenable :",
-      "options": ["$f(2a - x) = f(x)$", "$f(2a - x) + f(x) = 2b$", "$f(a - x) = b$", "$f(-x) = f(x)$"],
+      "options": [
+        "$f(2a - x) = f(x)$",
+        "$f(2a - x) + f(x) = 2b$",
+        "$f(a - x) = b$",
+        "$f(-x) = f(x)$"
+      ],
       "correctIndex": 1,
       "explanation": "Le milieu de $(x ; f(x))$ et $(2a - x ; f(2a - x))$ doit être $\\Omega(a ; b)$, d’où $f(2a - x) + f(x) = 2b$."
     },
     {
       "question": "Que vaut la dérivée de $x \\mapsto \\frac{1}{(2x + 1)^2}$ ?",
-      "options": ["$\\frac{-2}{(2x + 1)^3}$", "$\\frac{-4}{(2x + 1)^3}$", "$\\frac{4}{(2x + 1)^3}$", "$\\frac{-1}{(2x + 1)^3}$"],
+      "options": [
+        "$\\frac{-2}{(2x + 1)^3}$",
+        "$\\frac{-4}{(2x + 1)^3}$",
+        "$\\frac{4}{(2x + 1)^3}$",
+        "$\\frac{-1}{(2x + 1)^3}$"
+      ],
       "correctIndex": 1,
       "explanation": "$((2x + 1)^{-2})' = -2 \\times 2 (2x + 1)^{-3} = \\frac{-4}{(2x + 1)^3}$."
     },
     {
       "question": "Quelle est la dérivée seconde de $f(x) = \\cos(2x)$ ?",
-      "options": ["$4\\cos(2x)$", "$-4\\cos(2x)$", "$-2\\sin(2x)$", "$-2\\cos(2x)$"],
+      "options": [
+        "$4\\cos(2x)$",
+        "$-4\\cos(2x)$",
+        "$-2\\sin(2x)$",
+        "$-2\\cos(2x)$"
+      ],
       "correctIndex": 1,
       "explanation": "$f'(x) = -2\\sin(2x)$, puis $f''(x) = -4\\cos(2x)$."
     }
@@ -405,20 +519,82 @@
     "Convergence de $u_{n+1} = f(u_n)$ vers le point fixe $\\alpha$ : si $f(I) \\subset I$ et $|f'| \\le k < 1$ sur $I$, alors $|u_n - \\alpha| \\le k^n |u_0 - \\alpha| \\to 0$."
   ],
   "lexique": [
-    { "terme": "Taux d’accroissement", "definition": "Quotient $\\frac{f(x) - f(x_0)}{x - x_0}$ représentant la pente de la sécante entre $x_0$ et $x$." },
-    { "terme": "Point anguleux", "definition": "Point où $f$ admet deux demi-tangentes de pentes finies mais distinctes ($f'_g(x_0) \\neq f'_d(x_0)$)." },
-    { "terme": "Fonction convexe", "definition": "Fonction dont la courbe est située au-dessus de chacune de ses tangentes ($f'' \\ge 0$)." },
-    { "terme": "Point d’inflexion", "definition": "Point où la courbe change de concavité et traverse sa tangente ($f''$ s’annule en changeant de signe)." },
-    { "terme": "Inégalité des accroissements finis (IAF)", "definition": "Majoration $|f(b) - f(a)| \\le k|b - a|$ dès que $|f'(x)| \\le k$ sur $[a ; b]$." },
-    { "terme": "Point fixe", "definition": "Réel $\\alpha$ solution de l’équation $f(\\alpha) = \\alpha$, limite candidate d’une suite $u_{n+1} = f(u_n)$." }
+    {
+      "terme": "Taux d’accroissement",
+      "definition": "Quotient $\\frac{f(x) - f(x_0)}{x - x_0}$ représentant la pente de la sécante entre $x_0$ et $x$."
+    },
+    {
+      "terme": "Point anguleux",
+      "definition": "Point où $f$ admet deux demi-tangentes de pentes finies mais distinctes ($f'_g(x_0) \\neq f'_d(x_0)$)."
+    },
+    {
+      "terme": "Fonction convexe",
+      "definition": "Fonction dont la courbe est située au-dessus de chacune de ses tangentes ($f'' \\ge 0$)."
+    },
+    {
+      "terme": "Point d’inflexion",
+      "definition": "Point où la courbe change de concavité et traverse sa tangente ($f''$ s’annule en changeant de signe)."
+    },
+    {
+      "terme": "Inégalité des accroissements finis (IAF)",
+      "definition": "Majoration $|f(b) - f(a)| \\le k|b - a|$ dès que $|f'(x)| \\le k$ sur $[a ; b]$."
+    },
+    {
+      "terme": "Point fixe",
+      "definition": "Réel $\\alpha$ solution de l’équation $f(\\alpha) = \\alpha$, limite candidate d’une suite $u_{n+1} = f(u_n)$."
+    }
   ],
   "flashcards": [
-    { "tag": "Interprétation", "front": "Que signifie géométriquement $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$ ?", "back": "$f$ n’est pas dérivable à droite en $x_0$ et $(\\mathcal{C}_f)$ admet une demi-tangente verticale en $(x_0 ; f(x_0))$." },
-    { "tag": "Formule clé", "front": "Quelle est la dérivée de $\\sqrt{u(x)}$ lorsque $u > 0$ ?", "back": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ (ne jamais oublier le $u'$ au numérateur !)." },
-    { "tag": "Point d’inflexion", "front": "$f''(x_0) = 0$ suffit-il pour avoir un point d’inflexion ?", "back": "NON ! Il faut que $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE (contre-exemple : $x^4$ en $0$)." },
-    { "tag": "IAF", "front": "Énoncer l’inégalité des accroissements finis (forme en valeur absolue).", "back": "Si $f$ est dérivable sur $I$ et $|f'(x)| \\le k$ sur $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$." },
-    { "tag": "Suites & IAF", "front": "Comment prouver $u_n \\to \\alpha$ pour $u_{n+1} = f(u_n)$ avec l’IAF ?", "back": "Montrer $f(I) \\subset I$, $|f'| \\le k < 1$ sur $I$, puis $|u_{n+1} - \\alpha| \\le k|u_n - \\alpha| \\implies |u_n - \\alpha| \\le k^n|u_0 - \\alpha| \\to 0$." },
-    { "tag": "Symétrie", "front": "Condition pour que $\\Omega(a ; b)$ soit centre de symétrie de $(\\mathcal{C}_f)$ ?", "back": "$2a - x \\in D_f$ et $f(2a - x) + f(x) = 2b$ pour tout $x \\in D_f$." }
+    {
+      "tag": "Interprétation",
+      "front": "Que signifie géométriquement $\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0} = +\\infty$ ?",
+      "back": "$f$ n’est pas dérivable à droite en $x_0$ et $(\\mathcal{C}_f)$ admet une demi-tangente verticale en $(x_0 ; f(x_0))$."
+    },
+    {
+      "tag": "Formule clé",
+      "front": "Quelle est la dérivée de $\\sqrt{u(x)}$ lorsque $u > 0$ ?",
+      "back": "$(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$ (ne jamais oublier le $u'$ au numérateur !)."
+    },
+    {
+      "tag": "Point d’inflexion",
+      "front": "$f''(x_0) = 0$ suffit-il pour avoir un point d’inflexion ?",
+      "back": "NON ! Il faut que $f''$ s’annule en $x_0$ EN CHANGEANT DE SIGNE (contre-exemple : $x^4$ en $0$)."
+    },
+    {
+      "tag": "IAF",
+      "front": "Énoncer l’inégalité des accroissements finis (forme en valeur absolue).",
+      "back": "Si $f$ est dérivable sur $I$ et $|f'(x)| \\le k$ sur $I$, alors pour tous $x, y \\in I$, $|f(x) - f(y)| \\le k|x - y|$."
+    },
+    {
+      "tag": "Suites & IAF",
+      "front": "Comment prouver $u_n \\to \\alpha$ pour $u_{n+1} = f(u_n)$ avec l’IAF ?",
+      "back": "Montrer $f(I) \\subset I$, $|f'| \\le k < 1$ sur $I$, puis $|u_{n+1} - \\alpha| \\le k|u_n - \\alpha| \\implies |u_n - \\alpha| \\le k^n|u_0 - \\alpha| \\to 0$."
+    },
+    {
+      "tag": "Symétrie",
+      "front": "Condition pour que $\\Omega(a ; b)$ soit centre de symétrie de $(\\mathcal{C}_f)$ ?",
+      "back": "$2a - x \\in D_f$ et $f(2a - x) + f(x) = 2b$ pour tout $x \\in D_f$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-02-tangente-taf",
+      "titre": "Interprétation géométrique du nombre dérivé et du Théorème des Accroissements Finis (TAF)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Théorème des accroissements finis : tangente parallèle à la corde AB\">\n  <defs>\n    <marker id=\"tm02Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Théorème des Accroissements Finis (TAF) : il existe c ∈ ]a ; b[ tel que la tangente // (AB)</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"246\" x2=\"430\" y2=\"246\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm02Dark)\"/>\n  <line x1=\"88\" y1=\"268\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm02Dark)\"/>\n  <text x=\"434\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"80\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Courbe concave C_f : A(136, 206), sommet vers (246, 102), B(376, 126) -->\n  <path d=\"M116 232 Q220 72 396 138\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n\n  <!-- Corde AB : pente = (126-206)/(376-136) = -80/240 = -1/3 -->\n  <line x1=\"136\" y1=\"206\" x2=\"376\" y2=\"126\" stroke=\"#0F766E\" stroke-width=\"2.4\" stroke-dasharray=\"6 3\"/>\n  <circle cx=\"136\" cy=\"206\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"126\" y=\"200\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <circle cx=\"376\" cy=\"126\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"386\" y=\"122\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n\n  <!-- Point C(240, 127) où tangente parallèle à AB (pente -1/3) -->\n  <line x1=\"146\" y1=\"158\" x2=\"350\" y2=\"90\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <circle cx=\"240\" cy=\"127\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"236\" y=\"112\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">C(c ; f(c))</text>\n\n  <!-- Projections a, c, b -->\n  <line x1=\"136\" y1=\"206\" x2=\"136\" y2=\"246\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"240\" y1=\"127\" x2=\"240\" y2=\"246\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"376\" y1=\"126\" x2=\"376\" y2=\"246\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <text x=\"136\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"240\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">c</text>\n  <text x=\"376\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n\n  <!-- Encadré formules TAF & IAF -->\n  <rect x=\"456\" y=\"60\" width=\"242\" height=\"194\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">TAF &amp; IAF (au BAC)</text>\n  <text x=\"470\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pente tangente en C = f’(c)</text>\n  <text x=\"470\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Pente corde (AB) = [f(b)−f(a)]/(b−a)</text>\n  <line x1=\"470\" y1=\"152\" x2=\"684\" y2=\"152\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">f(b) − f(a) = f’(c) · (b − a)</text>\n  <text x=\"577\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">IAF : si |f’(x)| ≤ M sur [a ; b],</text>\n  <text x=\"577\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">|f(b) − f(a)| ≤ M · |b − a|</text>\n  <text x=\"577\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Tangente en x₀ : y = f’(x₀)(x−x₀) + f(x₀)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Si f est continue sur [a ; b] et dérivable sur ]a ; b[, il existe au moins un c ∈ ]a ; b[ où la tangente est parallèle à la corde (AB)."
+        },
+        {
+          "num": 2,
+          "label": "L’Inégalité des Accroissements Finis (IAF) est très utilisée au BAC pour encadrer |u(n+1) − ℓ| ≤ k |u(n) − ℓ|."
+        }
+      ]
+    }
+  ]
 }

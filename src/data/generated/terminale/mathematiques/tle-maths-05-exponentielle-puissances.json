@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le signe de $e^x$ pour tout nombre réel $x \\in \\mathbb{R}$ ?",
-      "options": ["Positif ou nul ($e^x \\ge 0$)", "Strictement positif ($e^x > 0$)", "Dépend du signe de $x$", "Toujours supérieur à $1$"],
+      "options": [
+        "Positif ou nul ($e^x \\ge 0$)",
+        "Strictement positif ($e^x > 0$)",
+        "Dépend du signe de $x$",
+        "Toujours supérieur à $1$"
+      ],
       "correctIndex": 1,
       "explanation": "L’image de $\\mathbb{R}$ par $\\exp$ (réciproque de $\\ln$) est $]0 ; +\\infty[$ : $e^x$ est STRICTEMENT positif pour tout réel $x$, même très négatif."
     },
     {
       "question": "Que vaut $e^{\\ln(5)}$ ?",
-      "options": ["$1$", "$\\ln 5$", "$5$", "$5e$"],
+      "options": [
+        "$1$",
+        "$\\ln 5$",
+        "$5$",
+        "$5e$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\exp$ et $\\ln$ sont bijections réciproques : pour tout $a > 0$, $e^{\\ln a} = a$, donc $e^{\\ln 5} = 5$."
     },
     {
       "question": "Quelle est la dérivée de $f(x) = e^{3x}$ ?",
-      "options": ["$e^{3x}$", "$3e^{3x}$", "$\\frac{1}{3}e^{3x}$", "$3xe^{3x-1}$"],
+      "options": [
+        "$e^{3x}$",
+        "$3e^{3x}$",
+        "$\\frac{1}{3}e^{3x}$",
+        "$3xe^{3x-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "Par $(e^u)' = u'e^u$ avec $u(x) = 3x$, on obtient $f'(x) = 3e^{3x}$."
     }
@@ -113,13 +128,37 @@
             "En $-\\infty$, $\\lim_{x \\to -\\infty} e^x = 0^+$ : l’axe des abscisses ($y = 0$) est asymptote horizontale à $(\\mathcal{C}_{\\exp})$. En $+\\infty$, $\\frac{e^x}{x} \\to +\\infty$ : la courbe présente une branche parabolique de direction l’axe des ordonnées $(Oy)$."
           ],
           "tableau": {
-            "headers": ["Limite à connaître par cœur", "Valeur", "Interprétation / Usage"],
+            "headers": [
+              "Limite à connaître par cœur",
+              "Valeur",
+              "Interprétation / Usage"
+            ],
             "rows": [
-              ["$\\lim_{x \\to +\\infty} e^x$", "$+\\infty$", "Croissance exponentielle"],
-              ["$\\lim_{x \\to -\\infty} e^x$", "$0^+$", "Asymptote horizontale $y = 0$"],
-              ["$\\lim_{x \\to +\\infty} \\frac{e^x}{x^n}$ ($n > 0$)", "$+\\infty$", "Croissance comparée : $e^x$ domine $x^n$"],
-              ["$\\lim_{x \\to -\\infty} x^n e^x$ ($n > 0$)", "$0$", "Croissance comparée en $-\\infty$"],
-              ["$\\lim_{x \\to 0} \\frac{e^x - 1}{x}$", "$1$", "Nombre dérivé de $e^x$ en $0$"]
+              [
+                "$\\lim_{x \\to +\\infty} e^x$",
+                "$+\\infty$",
+                "Croissance exponentielle"
+              ],
+              [
+                "$\\lim_{x \\to -\\infty} e^x$",
+                "$0^+$",
+                "Asymptote horizontale $y = 0$"
+              ],
+              [
+                "$\\lim_{x \\to +\\infty} \\frac{e^x}{x^n}$ ($n > 0$)",
+                "$+\\infty$",
+                "Croissance comparée : $e^x$ domine $x^n$"
+              ],
+              [
+                "$\\lim_{x \\to -\\infty} x^n e^x$ ($n > 0$)",
+                "$0$",
+                "Croissance comparée en $-\\infty$"
+              ],
+              [
+                "$\\lim_{x \\to 0} \\frac{e^x - 1}{x}$",
+                "$1$",
+                "Nombre dérivé de $e^x$ en $0$"
+              ]
             ]
           },
           "demonstration": {
@@ -152,6 +191,9 @@
           ],
           "attention": "En $+\\infty$, $xe^{-x} = \\frac{x}{e^x} \\to 0$ (et NON $+\\infty$ !). Toujours vérifier le signe de l’exposant avant d’appliquer la croissance comparée."
         }
+      ],
+      "schema_ids": [
+        "tle-maths-05-courbe-exp-ln"
       ]
     },
     {
@@ -219,12 +261,37 @@
             "On retrouve la hiérarchie fondamentale des croissances comparées en $+\\infty$ : $\\ln x \\ll x^\\alpha \\ll e^x$ (pour tout $\\alpha > 0$)."
           ],
           "tableau": {
-            "headers": ["Fonction sur $]0 ; +\\infty[$", "Dérivée", "Sens de variation", "Limite en $+\\infty$"],
+            "headers": [
+              "Fonction sur $]0 ; +\\infty[$",
+              "Dérivée",
+              "Sens de variation",
+              "Limite en $+\\infty$"
+            ],
             "rows": [
-              ["$x^\\alpha$ ($\\alpha > 0$)", "$\\alpha x^{\\alpha - 1} > 0$", "Strictement croissante", "$+\\infty$"],
-              ["$x^\\alpha$ ($\\alpha < 0$)", "$\\alpha x^{\\alpha - 1} < 0$", "Strictement décroissante", "$0^+$"],
-              ["$a^x$ ($a > 1$)", "$(\\ln a) a^x > 0$", "Strictement croissante", "$+\\infty$"],
-              ["$a^x$ ($0 < a < 1$)", "$(\\ln a) a^x < 0$", "Strictement décroissante", "$0^+$"]
+              [
+                "$x^\\alpha$ ($\\alpha > 0$)",
+                "$\\alpha x^{\\alpha - 1} > 0$",
+                "Strictement croissante",
+                "$+\\infty$"
+              ],
+              [
+                "$x^\\alpha$ ($\\alpha < 0$)",
+                "$\\alpha x^{\\alpha - 1} < 0$",
+                "Strictement décroissante",
+                "$0^+$"
+              ],
+              [
+                "$a^x$ ($a > 1$)",
+                "$(\\ln a) a^x > 0$",
+                "Strictement croissante",
+                "$+\\infty$"
+              ],
+              [
+                "$a^x$ ($0 < a < 1$)",
+                "$(\\ln a) a^x < 0$",
+                "Strictement décroissante",
+                "$0^+$"
+              ]
             ]
           }
         }
@@ -310,73 +377,133 @@
   "quiz": [
     {
       "question": "Pour tout réel $x$, que vaut $e^{-x} \\times e^{3x}$ ?",
-      "options": ["$e^{-3x^2}$", "$e^{2x}$", "$e^{4x}$", "$2e^x$"],
+      "options": [
+        "$e^{-3x^2}$",
+        "$e^{2x}$",
+        "$e^{4x}$",
+        "$2e^x$"
+      ],
       "correctIndex": 1,
       "explanation": "$e^a \\cdot e^b = e^{a+b}$, donc $e^{-x + 3x} = e^{2x}$."
     },
     {
       "question": "Quelles sont les solutions réelles de $e^x = -2$ ?",
-      "options": ["$\\ln(-2)$", "$-\\ln 2$", "Aucune solution ($S = \\varnothing$)", "$e^{-2}$"],
+      "options": [
+        "$\\ln(-2)$",
+        "$-\\ln 2$",
+        "Aucune solution ($S = \\varnothing$)",
+        "$e^{-2}$"
+      ],
       "correctIndex": 2,
       "explanation": "$e^x$ est strictement positif pour tout $x \\in \\mathbb{R}$, donc $e^x = -2$ n’a aucune solution."
     },
     {
       "question": "Que vaut $\\lim_{x \\to -\\infty} e^x$ ?",
-      "options": ["$-\\infty$", "$0$", "$1$", "$+\\infty$"],
+      "options": [
+        "$-\\infty$",
+        "$0$",
+        "$1$",
+        "$+\\infty$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\lim_{x \\to -\\infty} e^x = 0^+$ (asymptote horizontale $y = 0$)."
     },
     {
       "question": "Que vaut $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3}$ ?",
-      "options": ["$0$", "$1$", "$+\\infty$", "$3$"],
+      "options": [
+        "$0$",
+        "$1$",
+        "$+\\infty$",
+        "$3$"
+      ],
       "correctIndex": 2,
       "explanation": "Par croissance comparée, $e^x$ l’emporte toujours sur $x^n$ en $+\\infty$."
     },
     {
       "question": "Que vaut $\\lim_{x \\to -\\infty} x^2 e^x$ ?",
-      "options": ["$+\\infty$", "$-\\infty$", "$0$", "$1$"],
+      "options": [
+        "$+\\infty$",
+        "$-\\infty$",
+        "$0$",
+        "$1$"
+      ],
       "correctIndex": 2,
       "explanation": "Par croissance comparée en $-\\infty$, $\\lim_{x \\to -\\infty} x^n e^x = 0$."
     },
     {
       "question": "Que vaut $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ ?",
-      "options": ["$0$", "$1$", "$e$", "$+\\infty$"],
+      "options": [
+        "$0$",
+        "$1$",
+        "$e$",
+        "$+\\infty$"
+      ],
       "correctIndex": 1,
       "explanation": "C’est le taux d’accroissement de $\\exp$ en $0$, qui tend vers $\\exp'(0) = e^0 = 1$."
     },
     {
       "question": "Quelle est la dérivée de $f(x) = e^{-2x + 1}$ ?",
-      "options": ["$e^{-2x + 1}$", "$-2e^{-2x + 1}$", "$-\\frac{1}{2}e^{-2x + 1}$", "$(-2x + 1)e^{-2x}$"],
+      "options": [
+        "$e^{-2x + 1}$",
+        "$-2e^{-2x + 1}$",
+        "$-\\frac{1}{2}e^{-2x + 1}$",
+        "$(-2x + 1)e^{-2x}$"
+      ],
       "correctIndex": 1,
       "explanation": "$(e^u)' = u'e^u = -2e^{-2x + 1}$."
     },
     {
       "question": "Une primitive de $f(x) = e^{4x}$ sur $\\mathbb{R}$ est :",
-      "options": ["$4e^{4x}$", "$e^{4x}$", "$\\frac{1}{4}e^{4x}$", "$\\frac{e^{4x+1}}{4x+1}$"],
+      "options": [
+        "$4e^{4x}$",
+        "$e^{4x}$",
+        "$\\frac{1}{4}e^{4x}$",
+        "$\\frac{e^{4x+1}}{4x+1}$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\left(\\frac{1}{4}e^{4x}\\right)' = \\frac{1}{4} \\cdot 4e^{4x} = e^{4x}$."
     },
     {
       "question": "Quelle inégalité de convexité est vraie pour tout $x \\in \\mathbb{R}$ ?",
-      "options": ["$e^x \\le x + 1$", "$e^x \\ge x + 1$", "$e^x \\ge x^2$", "$e^x \\le 1 - x$"],
+      "options": [
+        "$e^x \\le x + 1$",
+        "$e^x \\ge x + 1$",
+        "$e^x \\ge x^2$",
+        "$e^x \\le 1 - x$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\exp''(x) = e^x > 0$ : la courbe de $\\exp$ est toujours au-dessus de sa tangente en $0$ ($y = x + 1$)."
     },
     {
       "question": "Comment est définie $2^x$ pour tout réel $x \\in \\mathbb{R}$ ?",
-      "options": ["$e^{2\\ln x}$", "$e^{x\\ln 2}$", "$2e^x$", "$\\ln(2x)$"],
+      "options": [
+        "$e^{2\\ln x}$",
+        "$e^{x\\ln 2}$",
+        "$2e^x$",
+        "$\\ln(2x)$"
+      ],
       "correctIndex": 1,
       "explanation": "Pour tout $a > 0$, $a^x = e^{x\\ln a}$, donc $2^x = e^{x\\ln 2}$."
     },
     {
       "question": "Quelle est la dérivée de $x \\mapsto 3^x$ sur $\\mathbb{R}$ ?",
-      "options": ["$x 3^{x-1}$", "$3^x$", "$(\\ln 3) 3^x$", "$\\frac{3^x}{\\ln 3}$"],
+      "options": [
+        "$x 3^{x-1}$",
+        "$3^x$",
+        "$(\\ln 3) 3^x$",
+        "$\\frac{3^x}{\\ln 3}$"
+      ],
       "correctIndex": 2,
       "explanation": "$(3^x)' = (e^{x\\ln 3})' = (\\ln 3) e^{x\\ln 3} = (\\ln 3) 3^x$."
     },
     {
       "question": "Quel est le sens de variation de $f(x) = (0,5)^x$ sur $\\mathbb{R}$ ?",
-      "options": ["Strictement croissante", "Strictement décroissante", "Constante", "Décroissante puis croissante"],
+      "options": [
+        "Strictement croissante",
+        "Strictement décroissante",
+        "Constante",
+        "Décroissante puis croissante"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $0 < 0,5 < 1$, $\\ln(0,5) < 0$, donc $f'(x) = \\ln(0,5)(0,5)^x < 0$ : strictement décroissante."
     }
@@ -390,20 +517,82 @@
     "Base $a > 0$ : $a^x = e^{x\\ln a}$ ; Puissance $\\alpha \\in \\mathbb{R}$ : $x^\\alpha = e^{\\alpha\\ln x}$ ($x > 0$)."
   ],
   "lexique": [
-    { "terme": "Fonction exponentielle ($\\exp$)", "definition": "Bijection réciproque de $\\ln$, définie sur $\\mathbb{R}$, strictement positive et égale à sa propre dérivée." },
-    { "terme": "Changement de variable $X = e^x$", "definition": "Technique ramenant une équation polynomiale en $e^x$ à une équation algébrique en $X > 0$." },
-    { "terme": "Croissances comparées", "definition": "Hiérarchie en $+\\infty$ : $\\ln x \\ll x^\\alpha \\ll e^x$ pour tout $\\alpha > 0$." },
-    { "terme": "Convexité de $\\exp$", "definition": "Propriété issue de $\\exp''(x) = e^x > 0$, impliquant $e^x \\ge x + 1$ sur $\\mathbb{R}$." },
-    { "terme": "Exponentielle de base $a$", "definition": "Fonction $x \\mapsto a^x = e^{x\\ln a}$ définie pour $a > 0$ et $x \\in \\mathbb{R}$." },
-    { "terme": "Fonction puissance $x^\\alpha$", "definition": "Fonction définie sur $]0 ; +\\infty[$ par $x^\\alpha = e^{\\alpha\\ln x}$ pour tout exposant réel $\\alpha$." }
+    {
+      "terme": "Fonction exponentielle ($\\exp$)",
+      "definition": "Bijection réciproque de $\\ln$, définie sur $\\mathbb{R}$, strictement positive et égale à sa propre dérivée."
+    },
+    {
+      "terme": "Changement de variable $X = e^x$",
+      "definition": "Technique ramenant une équation polynomiale en $e^x$ à une équation algébrique en $X > 0$."
+    },
+    {
+      "terme": "Croissances comparées",
+      "definition": "Hiérarchie en $+\\infty$ : $\\ln x \\ll x^\\alpha \\ll e^x$ pour tout $\\alpha > 0$."
+    },
+    {
+      "terme": "Convexité de $\\exp$",
+      "definition": "Propriété issue de $\\exp''(x) = e^x > 0$, impliquant $e^x \\ge x + 1$ sur $\\mathbb{R}$."
+    },
+    {
+      "terme": "Exponentielle de base $a$",
+      "definition": "Fonction $x \\mapsto a^x = e^{x\\ln a}$ définie pour $a > 0$ et $x \\in \\mathbb{R}$."
+    },
+    {
+      "terme": "Fonction puissance $x^\\alpha$",
+      "definition": "Fonction définie sur $]0 ; +\\infty[$ par $x^\\alpha = e^{\\alpha\\ln x}$ pour tout exposant réel $\\alpha$."
+    }
   ],
   "flashcards": [
-    { "tag": "Propriété clé", "front": "Pourquoi factoriser systématiquement par $e^{u(x)}$ dans une dérivée ?", "back": "Parce que $e^{u(x)} > 0$ pour tout $x$ : le signe de $f'(x)$ est immédiatement celui du facteur restant." },
-    { "tag": "Croissances comparées", "front": "Que valent $\\lim_{+\\infty} \\frac{e^x}{x^n}$ et $\\lim_{-\\infty} x^n e^x$ ($n > 0$) ?", "back": "$\\lim_{+\\infty} \\frac{e^x}{x^n} = +\\infty$ et $\\lim_{-\\infty} x^n e^x = 0$." },
-    { "tag": "Limite en 0", "front": "Que vaut $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ ?", "back": "$1$ (c’est le nombre dérivé de $\\exp$ en $0$)." },
-    { "tag": "Primitives", "front": "Quelle est une primitive de $e^{ax + b}$ ($a \\neq 0$) ?", "back": "$\\frac{1}{a}e^{ax + b} + C$." },
-    { "tag": "Convexité", "front": "Quelle inégalité lie $e^x$ et $x + 1$ sur $\\mathbb{R}$ ?", "back": "Pour tout $x \\in \\mathbb{R}$, $e^x \\ge x + 1$ (avec égalité seulement en $x = 0$)." },
-    { "tag": "Base a", "front": "Comment dériver $a^x$ ($a > 0$) ?", "back": "Comme $a^x = e^{x\\ln a}$, on a $(a^x)' = (\\ln a)\\,a^x$." }
+    {
+      "tag": "Propriété clé",
+      "front": "Pourquoi factoriser systématiquement par $e^{u(x)}$ dans une dérivée ?",
+      "back": "Parce que $e^{u(x)} > 0$ pour tout $x$ : le signe de $f'(x)$ est immédiatement celui du facteur restant."
+    },
+    {
+      "tag": "Croissances comparées",
+      "front": "Que valent $\\lim_{+\\infty} \\frac{e^x}{x^n}$ et $\\lim_{-\\infty} x^n e^x$ ($n > 0$) ?",
+      "back": "$\\lim_{+\\infty} \\frac{e^x}{x^n} = +\\infty$ et $\\lim_{-\\infty} x^n e^x = 0$."
+    },
+    {
+      "tag": "Limite en 0",
+      "front": "Que vaut $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$ ?",
+      "back": "$1$ (c’est le nombre dérivé de $\\exp$ en $0$)."
+    },
+    {
+      "tag": "Primitives",
+      "front": "Quelle est une primitive de $e^{ax + b}$ ($a \\neq 0$) ?",
+      "back": "$\\frac{1}{a}e^{ax + b} + C$."
+    },
+    {
+      "tag": "Convexité",
+      "front": "Quelle inégalité lie $e^x$ et $x + 1$ sur $\\mathbb{R}$ ?",
+      "back": "Pour tout $x \\in \\mathbb{R}$, $e^x \\ge x + 1$ (avec égalité seulement en $x = 0$)."
+    },
+    {
+      "tag": "Base a",
+      "front": "Comment dériver $a^x$ ($a > 0$) ?",
+      "back": "Comme $a^x = e^{x\\ln a}$, on a $(a^x)' = (\\ln a)\\,a^x$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-05-courbe-exp-ln",
+      "titre": "Symétrie entre y = eˣ et y = ln(x) par rapport à la première bissectrice y = x",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes symétriques de l'exponentielle et du logarithme népérien\">\n  <defs>\n    <marker id=\"tm05Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Fonctions réciproques : y = eˣ (convexe) et y = ln(x) (symétriques par rapport à y = x)</text>\n\n  <!-- Repère orthonormé : O(210, 196), unité = 44px -->\n  <line x1=\"60\" y1=\"196\" x2=\"424\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm05Dark)\"/>\n  <line x1=\"210\" y1=\"274\" x2=\"210\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm05Dark)\"/>\n  <text x=\"428\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"202\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Première bissectrice y = x -->\n  <line x1=\"136\" y1=\"270\" x2=\"354\" y2=\"52\" stroke=\"#64748B\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/>\n  <text x=\"358\" y=\"60\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748B\">y = x</text>\n\n  <!-- Courbe y = e^x : (-3,0.05)=(78,194), (-1,0.37)=(166,180), (0,1)=(210,152), (1,2.72)=(254,76) -->\n  <path d=\"M74 194 Q158 190 210 152 Q242 124 260 54\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <text x=\"266\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">y = eˣ</text>\n\n  <!-- Courbe y = ln(x) : (0.14,-2)=(216,284), (0.37,-1)=(226,240), (1,0)=(254,196), (2.72,1)=(330,152), (4,1.39)=(386,135) -->\n  <path d=\"M218 274 Q228 228 254 196 Q296 164 396 132\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <text x=\"394\" y=\"124\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">y = ln(x)</text>\n\n  <!-- Points symétriques (0;1) et (1;0) -->\n  <circle cx=\"210\" cy=\"152\" r=\"4.5\" fill=\"#E85D3F\"/>\n  <text x=\"200\" y=\"148\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">(0 ; 1)</text>\n  <circle cx=\"254\" cy=\"196\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <text x=\"256\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(1 ; 0)</text>\n\n  <!-- Encadré propriétés exp -->\n  <rect x=\"456\" y=\"56\" width=\"242\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Propriétés de l’exponentielle</text>\n  <text x=\"470\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• ∀x ∈ ℝ, eˣ &gt; 0  et  (eˣ)’ = eˣ</text>\n  <text x=\"470\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→−∞) eˣ = 0  (AH : y = 0)</text>\n  <text x=\"470\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→+∞) eˣ/xⁿ = +∞</text>\n  <text x=\"470\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→−∞) xⁿ·eˣ = 0</text>\n  <line x1=\"470\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Convexité : ∀x ∈ ℝ, eˣ ≥ x + 1</text>\n  <text x=\"577\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Croissance : eˣ l’emporte sur xⁿ et ln(x)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les courbes de exp et ln sont symétriques par rapport à la droite y = x car elles sont réciproques l’une de l’autre."
+        },
+        {
+          "num": 2,
+          "label": "La fonction exponentielle est strictement positive, convexe sur ℝ (eˣ ≥ x + 1) et domine toute puissance xⁿ en +∞."
+        }
+      ]
+    }
+  ]
 }

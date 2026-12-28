@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $F$ est une primitive de $f$ sur $[a ; b]$, que vaut $\\int_a^b f(t)\\,dt$ ?",
-      "options": ["$F(a) - F(b)$", "$F(b) - F(a)$", "$f(b) - f(a)$", "$F'(b) - F'(a)$"],
+      "options": [
+        "$F(a) - F(b)$",
+        "$F(b) - F(a)$",
+        "$f(b) - f(a)$",
+        "$F'(b) - F'(a)$"
+      ],
       "correctIndex": 1,
       "explanation": "Par définition, $\\int_a^b f(t)\\,dt = [F(t)]_a^b = F(b) - F(a)$ (borne du haut moins borne du bas)."
     },
     {
       "question": "Que vaut $\\int_0^2 3x^2\\,dx$ ?",
-      "options": ["$6$", "$8$", "$12$", "$4$"],
+      "options": [
+        "$6$",
+        "$8$",
+        "$12$",
+        "$4$"
+      ],
       "correctIndex": 1,
       "explanation": "Une primitive de $3x^2$ est $x^3$, donc $[x^3]_0^2 = 2^3 - 0^3 = 8$."
     },
     {
       "question": "Si le repère orthogonal a pour unités $2\\text{ cm}$ sur $(Ox)$ et $3\\text{ cm}$ sur $(Oy)$, que vaut $1$ unité d’aire (1 u.a.) ?",
-      "options": ["$5\\text{ cm}^2$", "$6\\text{ cm}^2$", "$1\\text{ cm}^2$", "$1,5\\text{ cm}^2$"],
+      "options": [
+        "$5\\text{ cm}^2$",
+        "$6\\text{ cm}^2$",
+        "$1\\text{ cm}^2$",
+        "$1,5\\text{ cm}^2$"
+      ],
       "correctIndex": 1,
       "explanation": "$1\\text{ u.a.} = \\|\\vec{i}\\| \\times \\|\\vec{j}\\| = 2 \\times 3 = 6\\text{ cm}^2$."
     }
@@ -109,11 +124,27 @@
             "Pour que la nouvelle intégrale $\\int u'v$ soit plus simple que $\\int uv'$, on choisit pour $u$ la fonction qui se SIMPLIFIE en dérivant : en priorité $\\ln$ (qui devient $\\frac{1}{x}$), puis les polynômes (dont le degré baisse), et on laisse $\\exp$, $\\cos$, $\\sin$ pour $v'$ !"
           ],
           "tableau": {
-            "headers": ["Type d’intégrale", "Choix de $u(t)$ (à dériver)", "Choix de $v'(t)$ (à primitiver)"],
+            "headers": [
+              "Type d’intégrale",
+              "Choix de $u(t)$ (à dériver)",
+              "Choix de $v'(t)$ (à primitiver)"
+            ],
             "rows": [
-              ["$\\int P(t)\\ln(t)\\,dt$ ou $\\int \\ln(t)\\,dt$", "$u(t) = \\ln(t)$", "$v'(t) = P(t)$ (ou $1$)"],
-              ["$\\int P(t)e^{at}\\,dt$", "$u(t) = P(t)$", "$v'(t) = e^{at}$"],
-              ["$\\int P(t)\\cos(at)\\,dt$ ou $\\sin(at)$", "$u(t) = P(t)$", "$v'(t) = \\cos(at)$ ou $\\sin(at)$"]
+              [
+                "$\\int P(t)\\ln(t)\\,dt$ ou $\\int \\ln(t)\\,dt$",
+                "$u(t) = \\ln(t)$",
+                "$v'(t) = P(t)$ (ou $1$)"
+              ],
+              [
+                "$\\int P(t)e^{at}\\,dt$",
+                "$u(t) = P(t)$",
+                "$v'(t) = e^{at}$"
+              ],
+              [
+                "$\\int P(t)\\cos(at)\\,dt$ ou $\\sin(at)$",
+                "$u(t) = P(t)$",
+                "$v'(t) = \\cos(at)$ ou $\\sin(at)$"
+              ]
             ]
           },
           "exemples_resolus": [
@@ -168,6 +199,9 @@
             "G(x) = \\int_a^x f(t)\\,dt \\implies G'(x) = f(x) \\quad \\text{et} \\quad G(a) = 0"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-maths-06-integrale-aire"
       ]
     },
     {
@@ -291,73 +325,133 @@
   "quiz": [
     {
       "question": "Que vaut $\\int_2^2 (x^5 + e^x)\\,dx$ ?",
-      "options": ["$2$", "$e^2$", "$0$", "$32 + e^2$"],
+      "options": [
+        "$2$",
+        "$e^2$",
+        "$0$",
+        "$32 + e^2$"
+      ],
       "correctIndex": 2,
       "explanation": "Lorsque les deux bornes sont égales, $\\int_a^a f(t)\\,dt = F(a) - F(a) = 0$."
     },
     {
       "question": "Que vaut $\\int_0^1 e^x\\,dx$ ?",
-      "options": ["$e$", "$e - 1$", "$e + 1$", "$1$"],
+      "options": [
+        "$e$",
+        "$e - 1$",
+        "$e + 1$",
+        "$1$"
+      ],
       "correctIndex": 1,
       "explanation": "$[e^x]_0^1 = e^1 - e^0 = e - 1$."
     },
     {
       "question": "Que vaut $\\int_1^e \\frac{1}{x}\\,dx$ ?",
-      "options": ["$e$", "$0$", "$1$", "$e - 1$"],
+      "options": [
+        "$e$",
+        "$0$",
+        "$1$",
+        "$e - 1$"
+      ],
       "correctIndex": 2,
       "explanation": "$[\\ln x]_1^e = \\ln e - \\ln 1 = 1 - 0 = 1$."
     },
     {
       "question": "Si $\\int_0^2 f(x)\\,dx = 5$ et $\\int_2^5 f(x)\\,dx = -2$, que vaut $\\int_0^5 f(x)\\,dx$ ?",
-      "options": ["$7$", "$3$", "$-10$", "$2$"],
+      "options": [
+        "$7$",
+        "$3$",
+        "$-10$",
+        "$2$"
+      ],
       "correctIndex": 1,
       "explanation": "Par la relation de Chasles : $\\int_0^5 f = \\int_0^2 f + \\int_2^5 f = 5 + (-2) = 3$."
     },
     {
       "question": "Dans une IPP pour calculer $\\int_1^e x^2 \\ln x\\,dx$, quel est le meilleur choix pour $u(x)$ ?",
-      "options": ["$u(x) = x^2$", "$u(x) = \\ln x$", "$u(x) = x^2\\ln x$", "$u(x) = 1$"],
+      "options": [
+        "$u(x) = x^2$",
+        "$u(x) = \\ln x$",
+        "$u(x) = x^2\\ln x$",
+        "$u(x) = 1$"
+      ],
       "correctIndex": 1,
       "explanation": "On choisit toujours $u(x) = \\ln x$ afin de le dériver en $\\frac{1}{x}$ (qui se simplifie avec $x^3$)."
     },
     {
       "question": "Si $f(x) \\le 0$ sur $[1 ; 4]$ et $\\int_1^4 f(x)\\,dx = -7$, quelle est l’aire entre $(\\mathcal{C}_f)$ et $(Ox)$ sur $[1 ; 4]$ (en u.a.) ?",
-      "options": ["$-7$", "$7$", "$0$", "$3$"],
+      "options": [
+        "$-7$",
+        "$7$",
+        "$0$",
+        "$3$"
+      ],
       "correctIndex": 1,
       "explanation": "Une aire est toujours positive : $\\mathcal{A} = -\\int_1^4 f(x)\\,dx = +7\\text{ u.a.}$"
     },
     {
       "question": "Quelle est la valeur moyenne de $f(x) = 2x$ sur $[0 ; 4]$ ?",
-      "options": ["$16$", "$4$", "$8$", "$2$"],
+      "options": [
+        "$16$",
+        "$4$",
+        "$8$",
+        "$2$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\mu = \\frac{1}{4 - 0}\\int_0^4 2x\\,dx = \\frac{1}{4}[x^2]_0^4 = \\frac{16}{4} = 4$."
     },
     {
       "question": "Si $G(x) = \\int_2^x \\frac{e^t}{t}\\,dt$ pour $x > 0$, que vaut $G'(x)$ ?",
-      "options": ["$\\frac{e^x}{x} - \\frac{e^2}{2}$", "$\\frac{e^x}{x}$", "$0$", "$e^x$"],
+      "options": [
+        "$\\frac{e^x}{x} - \\frac{e^2}{2}$",
+        "$\\frac{e^x}{x}$",
+        "$0$",
+        "$e^x$"
+      ],
       "correctIndex": 1,
       "explanation": "La dérivée de $x \\mapsto \\int_a^x f(t)\\,dt$ est tout simplement $f(x)$."
     },
     {
       "question": "Que vaut $\\int_1^0 2x\\,dx$ ?",
-      "options": ["$1$", "$-1$", "$2$", "$-2$"],
+      "options": [
+        "$1$",
+        "$-1$",
+        "$2$",
+        "$-2$"
+      ],
       "correctIndex": 1,
       "explanation": "$[x^2]_1^0 = 0^2 - 1^2 = -1$ (inverser les bornes change le signe)."
     },
     {
       "question": "Si $f$ est paire et continue sur $[-a ; a]$, alors $\\int_{-a}^a f(t)\\,dt$ vaut :",
-      "options": ["$0$", "$2\\int_0^a f(t)\\,dt$", "$\\int_0^a f(t)\\,dt$", "$-2\\int_0^a f(t)\\,dt$"],
+      "options": [
+        "$0$",
+        "$2\\int_0^a f(t)\\,dt$",
+        "$\\int_0^a f(t)\\,dt$",
+        "$-2\\int_0^a f(t)\\,dt$"
+      ],
       "correctIndex": 1,
       "explanation": "Par symétrie par rapport à $(Oy)$, les deux moitiés s’additionnent (pour une fonction impaire, la somme vaut $0$)."
     },
     {
       "question": "Si $2 \\le f(t) \\le 5$ sur $[1 ; 4]$, quel encadrement de $\\int_1^4 f(t)\\,dt$ est garanti ?",
-      "options": ["$2 \\le I \\le 5$", "$6 \\le I \\le 15$", "$8 \\le I \\le 20$", "$3 \\le I \\le 15$"],
+      "options": [
+        "$2 \\le I \\le 5$",
+        "$6 \\le I \\le 15$",
+        "$8 \\le I \\le 20$",
+        "$3 \\le I \\le 15$"
+      ],
       "correctIndex": 1,
       "explanation": "Longueur $b - a = 4 - 1 = 3$, donc $2 \\times 3 \\le I \\le 5 \\times 3$, soit $6 \\le I \\le 15$."
     },
     {
       "question": "Dans un repère orthonormé d’unité $2\\text{ cm}$, si $\\int_a^b f(x)\\,dx = 3$ ($f \\ge 0$), l’aire en $\\text{cm}^2$ vaut :",
-      "options": ["$3\\text{ cm}^2$", "$6\\text{ cm}^2$", "$12\\text{ cm}^2$", "$9\\text{ cm}^2$"],
+      "options": [
+        "$3\\text{ cm}^2$",
+        "$6\\text{ cm}^2$",
+        "$12\\text{ cm}^2$",
+        "$9\\text{ cm}^2$"
+      ],
       "correctIndex": 2,
       "explanation": "$1\\text{ u.a.} = 2 \\times 2 = 4\\text{ cm}^2$, donc $\\mathcal{A} = 3 \\times 4 = 12\\text{ cm}^2$."
     }
@@ -371,20 +465,82 @@
     "Dérivée d’une fonction intégrale : $\\left(\\int_a^x f(t)\\,dt\\right)' = f(x)$."
   ],
   "lexique": [
-    { "terme": "Intégrale définie", "definition": "Nombre réel $F(b) - F(a)$ associé à une fonction continue $f$ sur $[a ; b]$." },
-    { "terme": "Relation de Chasles", "definition": "Propriété d’additivité sur les bornes : $\\int_a^c f + \\int_c^b f = \\int_a^b f$." },
-    { "terme": "Intégration par parties (IPP)", "definition": "Méthode issue de $(uv)' = u'v + uv'$ permettant d’intégrer un produit de fonctions." },
-    { "terme": "Unité d’aire (u.a.)", "definition": "Aire du rectangle construit sur les vecteurs de base du repère : $\\|\\vec{i}\\| \\times \\|\\vec{j}\\|$." },
-    { "terme": "Valeur moyenne", "definition": "Réel $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$ représentant la hauteur moyenne de $f$ sur $[a ; b]$." },
-    { "terme": "Suite d’intégrales", "definition": "Suite $(I_n)$ définie par $I_n = \\int_a^b f_n(t)\\,dt$, étudiée par monotonie, encadrement et IPP." }
+    {
+      "terme": "Intégrale définie",
+      "definition": "Nombre réel $F(b) - F(a)$ associé à une fonction continue $f$ sur $[a ; b]$."
+    },
+    {
+      "terme": "Relation de Chasles",
+      "definition": "Propriété d’additivité sur les bornes : $\\int_a^c f + \\int_c^b f = \\int_a^b f$."
+    },
+    {
+      "terme": "Intégration par parties (IPP)",
+      "definition": "Méthode issue de $(uv)' = u'v + uv'$ permettant d’intégrer un produit de fonctions."
+    },
+    {
+      "terme": "Unité d’aire (u.a.)",
+      "definition": "Aire du rectangle construit sur les vecteurs de base du repère : $\\|\\vec{i}\\| \\times \\|\\vec{j}\\|$."
+    },
+    {
+      "terme": "Valeur moyenne",
+      "definition": "Réel $\\mu = \\frac{1}{b - a}\\int_a^b f(t)\\,dt$ représentant la hauteur moyenne de $f$ sur $[a ; b]$."
+    },
+    {
+      "terme": "Suite d’intégrales",
+      "definition": "Suite $(I_n)$ définie par $I_n = \\int_a^b f_n(t)\\,dt$, étudiée par monotonie, encadrement et IPP."
+    }
   ],
   "flashcards": [
-    { "tag": "IPP", "front": "Énoncer la formule d’intégration par parties entre $a$ et $b$.", "back": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$." },
-    { "tag": "Astuce IPP", "front": "Dans $\\int x^n \\ln x\\,dx$, choisit-on $u = x^n$ ou $u = \\ln x$ ?", "back": "TOUJOURS $u = \\ln x$ (car $(\\ln x)' = \\frac{1}{x}$ supprime le logarithme !)." },
-    { "tag": "Piège BAC", "front": "Dans un repère orthonormé d’unité $2\\text{ cm}$, combien vaut $1\\text{ u.a.}$ ?", "back": "$1\\text{ u.a.} = 2\\text{ cm} \\times 2\\text{ cm} = 4\\text{ cm}^2$ (et pas $2\\text{ cm}^2$ !)." },
-    { "tag": "Aire", "front": "Comment calculer l’aire si $(\\mathcal{C}_f)$ est en dessous de $(D) : y = ax + b$ sur $[a ; b]$ ?", "back": "On intègre « courbe du haut minus courbe du bas » : $\\int_a^b [(ax + b) - f(x)]\\,dx$." },
-    { "tag": "Fonction intégrale", "front": "Que vaut la dérivée de $G(x) = \\int_1^x e^{-t^2}\\,dt$ ?", "back": "$G'(x) = e^{-x^2}$ (inutile de connaître une primitive explicite !)." },
-    { "tag": "Suites d’intégrales", "front": "Comment montrer que $I_n = \\int_0^1 f_n(t)\\,dt$ est décroissante ?", "back": "En montrant que $f_{n+1}(t) - f_n(t) \\le 0$ pour tout $t \\in [0 ; 1]$, puis en intégrant entre $0$ et $1$." }
+    {
+      "tag": "IPP",
+      "front": "Énoncer la formule d’intégration par parties entre $a$ et $b$.",
+      "back": "$\\int_a^b u(t)v'(t)\\,dt = [u(t)v(t)]_a^b - \\int_a^b u'(t)v(t)\\,dt$."
+    },
+    {
+      "tag": "Astuce IPP",
+      "front": "Dans $\\int x^n \\ln x\\,dx$, choisit-on $u = x^n$ ou $u = \\ln x$ ?",
+      "back": "TOUJOURS $u = \\ln x$ (car $(\\ln x)' = \\frac{1}{x}$ supprime le logarithme !)."
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Dans un repère orthonormé d’unité $2\\text{ cm}$, combien vaut $1\\text{ u.a.}$ ?",
+      "back": "$1\\text{ u.a.} = 2\\text{ cm} \\times 2\\text{ cm} = 4\\text{ cm}^2$ (et pas $2\\text{ cm}^2$ !)."
+    },
+    {
+      "tag": "Aire",
+      "front": "Comment calculer l’aire si $(\\mathcal{C}_f)$ est en dessous de $(D) : y = ax + b$ sur $[a ; b]$ ?",
+      "back": "On intègre « courbe du haut minus courbe du bas » : $\\int_a^b [(ax + b) - f(x)]\\,dx$."
+    },
+    {
+      "tag": "Fonction intégrale",
+      "front": "Que vaut la dérivée de $G(x) = \\int_1^x e^{-t^2}\\,dt$ ?",
+      "back": "$G'(x) = e^{-x^2}$ (inutile de connaître une primitive explicite !)."
+    },
+    {
+      "tag": "Suites d’intégrales",
+      "front": "Comment montrer que $I_n = \\int_0^1 f_n(t)\\,dt$ est décroissante ?",
+      "back": "En montrant que $f_{n+1}(t) - f_n(t) \\le 0$ pour tout $t \\in [0 ; 1]$, puis en intégrant entre $0$ et $1$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-06-integrale-aire",
+      "titre": "Interprétation géométrique de l’intégrale et aire comprise entre deux courbes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Aire sous une courbe et aire entre deux courbes par calcul intégral\">\n  <defs>\n    <marker id=\"tm06Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Calcul d’aires planes par intégration (en unités d’aire u.a.)</text>\n\n  <!-- Gauche : Aire sous Cf (f >= 0) -->\n  <rect x=\"22\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Aire sous une courbe (f ≥ 0 sur [a ; b])</text>\n\n  <!-- Surface colorée -->\n  <path d=\"M112 226 L112 152 Q185 96 286 134 L286 226 Z\" fill=\"#DBEAFE\"/>\n  <path d=\"M84 166 Q185 90 314 146\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n  <line x1=\"56\" y1=\"226\" x2=\"328\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"76\" y1=\"246\" x2=\"76\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"112\" y1=\"152\" x2=\"112\" y2=\"226\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"286\" y1=\"134\" x2=\"286\" y2=\"226\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"112\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"286\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n  <text x=\"198\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">A = ∫ f(x) dx</text>\n  <text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">A = [F(b) − F(a)] × u.a.</text>\n\n  <!-- Droite : Aire entre Cf et Cg (f >= g) -->\n  <rect x=\"372\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Aire entre deux courbes (f ≥ g sur [a ; b])</text>\n\n  <!-- Zone entre Cf (haut) et Cg (bas) -->\n  <path d=\"M454 134 Q544 92 638 118 L638 186 Q544 202 454 188 Z\" fill=\"#CCFBF1\"/>\n  <path d=\"M430 144 Q544 88 662 126\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <path d=\"M430 186 Q544 204 662 182\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.6\"/>\n  <line x1=\"404\" y1=\"226\" x2=\"678\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"422\" y1=\"246\" x2=\"422\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"454\" y1=\"134\" x2=\"454\" y2=\"226\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"638\" y1=\"118\" x2=\"638\" y2=\"226\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"652\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Cf</text>\n  <text x=\"652\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Cg</text>\n  <text x=\"454\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"638\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n  <text x=\"546\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">∫ [f(x) − g(x)] dx</text>\n  <text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Toujours : (Courbe du haut − Courbe du bas)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Une aire est toujours positive : si f ≤ 0 sur [a ; b], l’aire vaut −∫ f(x) dx (en unités d’aire)."
+        },
+        {
+          "num": 2,
+          "label": "En cm², multiplier l’intégrale par l’unité d’aire u.a. = ||i|| × ||j|| (ex. 2 cm × 2 cm = 4 cm²)."
+        }
+      ]
+    }
+  ]
 }

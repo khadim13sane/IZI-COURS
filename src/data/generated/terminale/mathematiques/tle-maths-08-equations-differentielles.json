@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $f(x) = C e^{-3x}$ ($C \\in \\mathbb{R}$), quelle relation lie $f'(x)$ et $f(x)$ ?",
-      "options": ["$f'(x) = 3f(x)$", "$f'(x) = -3f(x)$", "$f'(x) = -\\frac{1}{3}f(x)$", "$f'(x) = f(x) - 3$"],
+      "options": [
+        "$f'(x) = 3f(x)$",
+        "$f'(x) = -3f(x)$",
+        "$f'(x) = -\\frac{1}{3}f(x)$",
+        "$f'(x) = f(x) - 3$"
+      ],
       "correctIndex": 1,
       "explanation": "$f'(x) = C(-3)e^{-3x} = -3f(x)$."
     },
     {
       "question": "Quelle est la dérivée seconde de $g(x) = \\cos(3x)$ ?",
-      "options": ["$3\\cos(3x)$", "$-3\\cos(3x)$", "$-9\\cos(3x)$", "$9\\sin(3x)$"],
+      "options": [
+        "$3\\cos(3x)$",
+        "$-3\\cos(3x)$",
+        "$-9\\cos(3x)$",
+        "$9\\sin(3x)$"
+      ],
       "correctIndex": 2,
       "explanation": "$g'(x) = -3\\sin(3x)$ puis $g''(x) = -9\\cos(3x) = -3^2 g(x)$."
     },
     {
       "question": "Quelles sont les racines dans $\\mathbb{C}$ de l’équation $r^2 + 4 = 0$ ?",
-      "options": ["$r = 2$ et $r = -2$", "$r = 2i$ et $r = -2i$", "$r = 4i$ et $r = -4i$", "Aucune racine dans $\\mathbb{C}$"],
+      "options": [
+        "$r = 2$ et $r = -2$",
+        "$r = 2i$ et $r = -2i$",
+        "$r = 4i$ et $r = -4i$",
+        "Aucune racine dans $\\mathbb{C}$"
+      ],
       "correctIndex": 1,
       "explanation": "$r^2 = -4 = (2i)^2$, donc $r_1 = 2i$ et $r_2 = -2i$."
     }
@@ -130,11 +145,27 @@
             "Le tableau ci-dessous résume les formes d’essai classiques à connaître :"
           ],
           "tableau": {
-            "headers": ["Forme du second membre $f(x)$", "Forme d’essai de $y_p(x)$", "Cas particulier (résonance)"],
+            "headers": [
+              "Forme du second membre $f(x)$",
+              "Forme d’essai de $y_p(x)$",
+              "Cas particulier (résonance)"
+            ],
             "rows": [
-              ["Polynôme $P(x)$ de degré $n$", "Polynôme $Q(x)$ de degré $n$ (si $a \\neq 0$)", "Si $a = 0$, on intègre directement $P(x)$"],
-              ["Exponentielle $k e^{\\alpha x}$", "$\\lambda e^{\\alpha x}$ si $\\alpha \\neq a$", "Si $\\alpha = a$, essayer $\\lambda x e^{ax}$"],
-              ["$k\\cos(\\omega x) + m\\sin(\\omega x)$", "$\\alpha\\cos(\\omega x) + \\beta\\sin(\\omega x)$", "Toujours garder $\\cos$ ET $\\sin$"]
+              [
+                "Polynôme $P(x)$ de degré $n$",
+                "Polynôme $Q(x)$ de degré $n$ (si $a \\neq 0$)",
+                "Si $a = 0$, on intègre directement $P(x)$"
+              ],
+              [
+                "Exponentielle $k e^{\\alpha x}$",
+                "$\\lambda e^{\\alpha x}$ si $\\alpha \\neq a$",
+                "Si $\\alpha = a$, essayer $\\lambda x e^{ax}$"
+              ],
+              [
+                "$k\\cos(\\omega x) + m\\sin(\\omega x)$",
+                "$\\alpha\\cos(\\omega x) + \\beta\\sin(\\omega x)$",
+                "Toujours garder $\\cos$ ET $\\sin$"
+              ]
             ]
           },
           "exemple_resolu": {
@@ -191,6 +222,9 @@
           },
           "attention": "Attention au signe de $\\omega$ ! Dans $y'' + 4y = 0$, c’est $\\omega^2 = 4$ donc $\\omega = 2$ (et NON $\\omega = 4$). De même, dans $y'' + 5y = 0$, $\\omega = \\sqrt{5}$."
         }
+      ],
+      "schema_ids": [
+        "tle-maths-08-equadiff-solutions"
       ]
     },
     {
@@ -207,11 +241,27 @@
             "Comme $e^{rx}$ ne s’annule jamais, $e^{rx}$ est solution si et seulement si $r$ est racine de l’équation caractéristique $(EC) : ar^2 + br + c = 0$, de discriminant $\\Delta = b^2 - 4ac$."
           ],
           "tableau": {
-            "headers": ["Signe de $\\Delta = b^2 - 4ac$", "Racines de $ar^2 + br + c = 0$", "Solutions réelles générales de $ay'' + by' + cy = 0$"],
+            "headers": [
+              "Signe de $\\Delta = b^2 - 4ac$",
+              "Racines de $ar^2 + br + c = 0$",
+              "Solutions réelles générales de $ay'' + by' + cy = 0$"
+            ],
             "rows": [
-              ["$\\Delta > 0$", "Deux racines réelles distinctes $r_1, r_2$", "$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"],
-              ["$\\Delta = 0$", "Une racine réelle double $r_0 = -\\frac{b}{2a}$", "$y(x) = (C_1 x + C_2) e^{r_0 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"],
-              ["$\\Delta < 0$", "Deux racines complexes conjuguées $\\alpha \\pm i\\beta$ ($\\beta > 0$)", "$y(x) = e^{\\alpha x}\\bigl(A\\cos(\\beta x) + B\\sin(\\beta x)\\bigr)$ ($A, B \\in \\mathbb{R}$)"]
+              [
+                "$\\Delta > 0$",
+                "Deux racines réelles distinctes $r_1, r_2$",
+                "$y(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"
+              ],
+              [
+                "$\\Delta = 0$",
+                "Une racine réelle double $r_0 = -\\frac{b}{2a}$",
+                "$y(x) = (C_1 x + C_2) e^{r_0 x}$ ($C_1, C_2 \\in \\mathbb{R}$)"
+              ],
+              [
+                "$\\Delta < 0$",
+                "Deux racines complexes conjuguées $\\alpha \\pm i\\beta$ ($\\beta > 0$)",
+                "$y(x) = e^{\\alpha x}\\bigl(A\\cos(\\beta x) + B\\sin(\\beta x)\\bigr)$ ($A, B \\in \\mathbb{R}$)"
+              ]
             ]
           },
           "demonstration": {
@@ -327,73 +377,133 @@
   "quiz": [
     {
       "question": "Quelle est la solution générale de $y' + 5y = 0$ sur $\\mathbb{R}$ ?",
-      "options": ["$C e^{5x}$", "$C e^{-5x}$", "$5 e^{Cx}$", "$C x - 5$"],
+      "options": [
+        "$C e^{5x}$",
+        "$C e^{-5x}$",
+        "$5 e^{Cx}$",
+        "$C x - 5$"
+      ],
       "correctIndex": 1,
       "explanation": "$y' + 5y = 0 \\iff y' = -5y$, donc $y(x) = C e^{-5x}$."
     },
     {
       "question": "Quelle est la solution particulière constante de $y' = 4y - 12$ ?",
-      "options": ["$y_p = -3$", "$y_p = 3$", "$y_p = 4$", "$y_p = -12$"],
+      "options": [
+        "$y_p = -3$",
+        "$y_p = 3$",
+        "$y_p = 4$",
+        "$y_p = -12$"
+      ],
       "correctIndex": 1,
       "explanation": "$0 = 4y_p - 12 \\iff y_p = 3$."
     },
     {
       "question": "Quelle est la solution de $y' = 2y - 4$ telle que $y(0) = 5$ ?",
-      "options": ["$5e^{2x} + 2$", "$3e^{2x} + 2$", "$5e^{2x} - 2$", "$7e^{2x} - 2$"],
+      "options": [
+        "$5e^{2x} + 2$",
+        "$3e^{2x} + 2$",
+        "$5e^{2x} - 2$",
+        "$7e^{2x} - 2$"
+      ],
       "correctIndex": 1,
       "explanation": "$y(x) = C e^{2x} + 2$. $y(0) = C + 2 = 5 \\implies C = 3$, donc $y(x) = 3e^{2x} + 2$."
     },
     {
       "question": "Quelle est la solution générale de $y'' + 9y = 0$ ?",
-      "options": ["$A\\cos(9x) + B\\sin(9x)$", "$A\\cos(3x) + B\\sin(3x)$", "$C_1 e^{3x} + C_2 e^{-3x}$", "$(C_1 x + C_2)e^{3x}$"],
+      "options": [
+        "$A\\cos(9x) + B\\sin(9x)$",
+        "$A\\cos(3x) + B\\sin(3x)$",
+        "$C_1 e^{3x} + C_2 e^{-3x}$",
+        "$(C_1 x + C_2)e^{3x}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\omega^2 = 9 \\implies \\omega = 3$, donc $y(x) = A\\cos(3x) + B\\sin(3x)$."
     },
     {
       "question": "Quelle est la solution générale de $y'' - 9y = 0$ ?",
-      "options": ["$A\\cos(3x) + B\\sin(3x)$", "$C_1 e^{3x} + C_2 e^{-3x}$", "$C_1 e^{9x} + C_2$", "$(C_1 x + C_2)e^{3x}$"],
+      "options": [
+        "$A\\cos(3x) + B\\sin(3x)$",
+        "$C_1 e^{3x} + C_2 e^{-3x}$",
+        "$C_1 e^{9x} + C_2$",
+        "$(C_1 x + C_2)e^{3x}$"
+      ],
       "correctIndex": 1,
       "explanation": "Équation caractéristique $r^2 - 9 = 0 \\iff r = 3$ ou $r = -3$ ($\\Delta > 0$), donc $C_1 e^{3x} + C_2 e^{-3x}$."
     },
     {
       "question": "Quelle est l’équation caractéristique de $2y'' - 5y' + 3y = 0$ ?",
-      "options": ["$2r^2 - 5r + 3 = 0$", "$2r - 5 + 3 = 0$", "$r^2 - 5r + 6 = 0$", "$2r^2 + 5r + 3 = 0$"],
+      "options": [
+        "$2r^2 - 5r + 3 = 0$",
+        "$2r - 5 + 3 = 0$",
+        "$r^2 - 5r + 6 = 0$",
+        "$2r^2 + 5r + 3 = 0$"
+      ],
       "correctIndex": 0,
       "explanation": "On remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par $1$ : $2r^2 - 5r + 3 = 0$."
     },
     {
       "question": "Si l’équation caractéristique admet une racine double $r_0 = -1$, quelle est la solution générale ?",
-      "options": ["$C e^{-x}$", "$(C_1 + C_2)e^{-x}$", "$(C_1 x + C_2)e^{-x}$", "$e^{-x}(A\\cos x + B\\sin x)$"],
+      "options": [
+        "$C e^{-x}$",
+        "$(C_1 + C_2)e^{-x}$",
+        "$(C_1 x + C_2)e^{-x}$",
+        "$e^{-x}(A\\cos x + B\\sin x)$"
+      ],
       "correctIndex": 2,
       "explanation": "Dans le cas $\\Delta = 0$, la solution générale est $(C_1 x + C_2)e^{r_0 x}$."
     },
     {
       "question": "Si les racines caractéristiques sont $r = -2 \\pm 5i$, quelle est la solution générale réelle ?",
-      "options": ["$e^{5x}(A\\cos 2x + B\\sin 2x)$", "$e^{-2x}(A\\cos 5x + B\\sin 5x)$", "$C_1 e^{-2x} + C_2 e^{5x}$", "$(C_1 x + C_2)e^{-2x}$"],
+      "options": [
+        "$e^{5x}(A\\cos 2x + B\\sin 2x)$",
+        "$e^{-2x}(A\\cos 5x + B\\sin 5x)$",
+        "$C_1 e^{-2x} + C_2 e^{5x}$",
+        "$(C_1 x + C_2)e^{-2x}$"
+      ],
       "correctIndex": 1,
       "explanation": "Avec $\\alpha = -2$ et $\\beta = 5$, on a $y(x) = e^{-2x}(A\\cos 5x + B\\sin 5x)$."
     },
     {
       "question": "Combien de conditions initiales faut-il pour déterminer une unique solution d’une équation différentielle du second ordre ?",
-      "options": ["$1$", "$2$", "$3$", "Aucune"],
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "Aucune"
+      ],
       "correctIndex": 1,
       "explanation": "La solution générale contient 2 constantes arbitraires : il faut donc 2 conditions (ex. $y(x_0)$ et $y'(x_0)$)."
     },
     {
       "question": "Pour $y(x) = 3\\cos(2x) + 4\\sin(2x)$, quelle est l’amplitude $R$ sous forme $R\\cos(2x + \\varphi)$ ?",
-      "options": ["$7$", "$5$", "$\\sqrt{7}$", "$12$"],
+      "options": [
+        "$7$",
+        "$5$",
+        "$\\sqrt{7}$",
+        "$12$"
+      ],
       "correctIndex": 1,
       "explanation": "$R = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
     },
     {
       "question": "Si $y_1$ et $y_2$ sont deux solutions de $y' - ay = f(x)$, alors $y_1 - y_2$ est solution de :",
-      "options": ["$y' - ay = 2f(x)$", "$y' - ay = 0$", "$y' + ay = 0$", "$y' = 0$"],
+      "options": [
+        "$y' - ay = 2f(x)$",
+        "$y' - ay = 0$",
+        "$y' + ay = 0$",
+        "$y' = 0$"
+      ],
       "correctIndex": 1,
       "explanation": "Par linéarité, $(y_1 - y_2)' - a(y_1 - y_2) = f(x) - f(x) = 0$."
     },
     {
       "question": "Quelle limite a $y(t) = 30 + 60e^{-0,1 t}$ lorsque $t \\to +\\infty$ ?",
-      "options": ["$0$", "$30$", "$60$", "$90$"],
+      "options": [
+        "$0$",
+        "$30$",
+        "$60$",
+        "$90$"
+      ],
       "correctIndex": 1,
       "explanation": "$e^{-0,1 t} \\to 0$ quand $t \\to +\\infty$, donc $y(t) \\to 30$ (équilibre thermique)."
     }
@@ -407,20 +517,82 @@
     "Toujours calculer les constantes à la fin à l’aide des conditions initiales $y(x_0)$ (et $y'(x_0)$ au 2nd ordre)."
   ],
   "lexique": [
-    { "terme": "Équation différentielle homogène", "definition": "Équation sans second membre (membre de droite égal à $0$), dont l’ensemble des solutions est un espace vectoriel." },
-    { "terme": "Condition initiale", "definition": "Valeur imposée à $y(x_0)$ (et $y'(x_0)$ au second ordre) permettant de fixer de manière unique les constantes d’intégration." },
-    { "terme": "Principe de superposition", "definition": "Propriété selon laquelle toute solution de $(E)$ s’écrit $y = y_h + y_p$." },
-    { "terme": "Oscillateur harmonique", "definition": "Système régi par $y'' + \\omega^2 y = 0$, de pulsation $\\omega$ et de période $T = \\frac{2\\pi}{\\omega}$." },
-    { "terme": "Équation caractéristique", "definition": "Équation algébrique $ar^2 + br + c = 0$ associée à $ay'' + by' + cy = 0$." },
-    { "terme": "Résonance (second membre)", "definition": "Situation où le second membre $k e^{\\alpha x}$ est déjà solution de l’équation homogène ($\\alpha = a$), imposant d’essayer $\\lambda x e^{ax}$." }
+    {
+      "terme": "Équation différentielle homogène",
+      "definition": "Équation sans second membre (membre de droite égal à $0$), dont l’ensemble des solutions est un espace vectoriel."
+    },
+    {
+      "terme": "Condition initiale",
+      "definition": "Valeur imposée à $y(x_0)$ (et $y'(x_0)$ au second ordre) permettant de fixer de manière unique les constantes d’intégration."
+    },
+    {
+      "terme": "Principe de superposition",
+      "definition": "Propriété selon laquelle toute solution de $(E)$ s’écrit $y = y_h + y_p$."
+    },
+    {
+      "terme": "Oscillateur harmonique",
+      "definition": "Système régi par $y'' + \\omega^2 y = 0$, de pulsation $\\omega$ et de période $T = \\frac{2\\pi}{\\omega}$."
+    },
+    {
+      "terme": "Équation caractéristique",
+      "definition": "Équation algébrique $ar^2 + br + c = 0$ associée à $ay'' + by' + cy = 0$."
+    },
+    {
+      "terme": "Résonance (second membre)",
+      "definition": "Situation où le second membre $k e^{\\alpha x}$ est déjà solution de l’équation homogène ($\\alpha = a$), imposant d’essayer $\\lambda x e^{ax}$."
+    }
   ],
   "flashcards": [
-    { "tag": "1er ordre", "front": "Quelle est la solution générale de $y' = ay + b$ ($a \\neq 0$) ?", "back": "$y(x) = C e^{ax} - \\frac{b}{a}$ ($C \\in \\mathbb{R}$)." },
-    { "tag": "Piège", "front": "Dans $y' = ay + b$ avec $b \\neq 0$, a-t-on $C = y(0)$ ?", "back": "NON ! $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$." },
-    { "tag": "2nd ordre", "front": "Quelle est la solution générale de $y'' + \\omega^2 y = 0$ ($\\omega > 0$) ?", "back": "$y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$." },
-    { "tag": "Discriminant nul", "front": "Quelle est la solution de $ay'' + by' + cy = 0$ si $\\Delta = 0$ (racine $r_0$) ?", "back": "$y(x) = (C_1 x + C_2) e^{r_0 x}$ (ne jamais oublier le $x$ !)." },
-    { "tag": "Discriminant négatif", "front": "Quelle est la solution réelle si $r = \\alpha \\pm i\\beta$ ($\\beta > 0$) ?", "back": "$y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$." },
-    { "tag": "Superposition", "front": "Comment résoudre $y' - ay = f(x)$ une fois $y_p$ trouvée ?", "back": "On additionne : $y(x) = C e^{ax} + y_p(x)$." }
+    {
+      "tag": "1er ordre",
+      "front": "Quelle est la solution générale de $y' = ay + b$ ($a \\neq 0$) ?",
+      "back": "$y(x) = C e^{ax} - \\frac{b}{a}$ ($C \\in \\mathbb{R}$)."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dans $y' = ay + b$ avec $b \\neq 0$, a-t-on $C = y(0)$ ?",
+      "back": "NON ! $y(0) = C - \\frac{b}{a}$, donc $C = y(0) + \\frac{b}{a}$."
+    },
+    {
+      "tag": "2nd ordre",
+      "front": "Quelle est la solution générale de $y'' + \\omega^2 y = 0$ ($\\omega > 0$) ?",
+      "back": "$y(x) = A\\cos(\\omega x) + B\\sin(\\omega x)$."
+    },
+    {
+      "tag": "Discriminant nul",
+      "front": "Quelle est la solution de $ay'' + by' + cy = 0$ si $\\Delta = 0$ (racine $r_0$) ?",
+      "back": "$y(x) = (C_1 x + C_2) e^{r_0 x}$ (ne jamais oublier le $x$ !)."
+    },
+    {
+      "tag": "Discriminant négatif",
+      "front": "Quelle est la solution réelle si $r = \\alpha \\pm i\\beta$ ($\\beta > 0$) ?",
+      "back": "$y(x) = e^{\\alpha x}(A\\cos(\\beta x) + B\\sin(\\beta x))$."
+    },
+    {
+      "tag": "Superposition",
+      "front": "Comment résoudre $y' - ay = f(x)$ une fois $y_p$ trouvée ?",
+      "back": "On additionne : $y(x) = C e^{ax} + y_p(x)$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-maths-08-equadiff-solutions",
+      "titre": "Allure des solutions des équations différentielles du 1er ordre et du 2nd ordre",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Allure des solutions d'une équation différentielle du 1er ordre et d'un oscillateur harmonique\">\n  <defs>\n    <marker id=\"tm08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Équations différentielles : régime exponentiel (1er ordre) et sinusoïdal (2nd ordre)</text>\n\n  <!-- Gauche : y' = ay + b (a < 0) -->\n  <rect x=\"22\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. 1er ordre : y’ = ay + b  (a &lt; 0)</text>\n\n  <line x1=\"56\" y1=\"226\" x2=\"326\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <line x1=\"74\" y1=\"244\" x2=\"74\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <!-- Asymptote y = -b/a -->\n  <line x1=\"74\" y1=\"116\" x2=\"322\" y2=\"116\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"318\" y=\"108\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">y = −b/a (régime permanent)</text>\n\n  <!-- Courbe montante C<0 -->\n  <path d=\"M74 226 Q130 124 320 119\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n  <!-- Courbe descendante C>0 -->\n  <path d=\"M74 84 Q140 112 320 114\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">y(x) = C·eᵃˣ − b/a</text>\n  <text x=\"185\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. charge d’un condensateur RC)</text>\n\n  <!-- Droite : y'' + w²y = 0 -->\n  <rect x=\"372\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. 2nd ordre : y’’ + ω²y = 0</text>\n\n  <line x1=\"398\" y1=\"164\" x2=\"676\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <line x1=\"418\" y1=\"238\" x2=\"418\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n\n  <!-- Sinusoïde cosinus période 112px : crêtes en x=418, 530, 642 -->\n  <path d=\"M418 112 C446 112 446 216 474 216 C502 216 502 112 530 112 C558 112 558 216 586 216 C614 216 614 112 642 112\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <!-- Flèche période T -->\n  <line x1=\"418\" y1=\"96\" x2=\"530\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <line x1=\"418\" y1=\"90\" x2=\"418\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <line x1=\"530\" y1=\"90\" x2=\"530\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"474\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">T = 2π / ω</text>\n\n  <text x=\"410\" y=\"116\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">+A</text>\n  <text x=\"410\" y=\"220\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">−A</text>\n  <text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">y(t) = A·cos(ωt) + B·sin(ωt)</text>\n  <text x=\"535\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(oscillateur harmonique non amorti)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour y’ = ay + b (a ≠ 0), la solution générale est y(x) = C·eᵃˣ − b/a ; la condition initiale y(x₀) = y₀ fixe C."
+        },
+        {
+          "num": 2,
+          "label": "Pour y’’ + ω²y = 0, les solutions sont sinusoïdales de période T = 2π/ω (2 conditions initiales fixent A et B)."
+        }
+      ]
+    }
+  ]
 }

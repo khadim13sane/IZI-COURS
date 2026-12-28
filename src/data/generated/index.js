@@ -88826,6 +88826,9 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-01-asymptotes-tvi"
         ]
       },
       {
@@ -89253,7 +89256,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-01-asymptotes-tvi",
+        "titre": "Asymptotes (verticale et horizontale) et Théorème des Valeurs Intermédiaires (TVI)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Asymptotes verticale et horizontale et théorème des valeurs intermédiaires\">\n  <defs>\n    <marker id=\"tm01Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Interprétation graphique des limites (asymptotes) et théorème de la bijection (TVI)</text>\n\n  <!-- Panneau gauche : Asymptotes -->\n  <rect x=\"22\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Asymptotes verticale (x = a) &amp; horizontale (y = b)</text>\n\n  <line x1=\"44\" y1=\"210\" x2=\"328\" y2=\"210\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm01Dark)\"/>\n  <line x1=\"110\" y1=\"262\" x2=\"110\" y2=\"78\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm01Dark)\"/>\n  <!-- Asymptote verticale x=a en x=176 -->\n  <line x1=\"176\" y1=\"80\" x2=\"176\" y2=\"256\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"182\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">x = a (AV)</text>\n  <!-- Asymptote horizontale y=b en y=148 -->\n  <line x1=\"48\" y1=\"148\" x2=\"322\" y2=\"148\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"278\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">y = b (AH)</text>\n\n  <!-- Branches hyperboliques -->\n  <path d=\"M52 154 C120 156 164 176 170 254\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <path d=\"M182 82 C190 132 228 142 320 144\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">lim(x→a⁺) f(x) = +∞  ·  lim(x→+∞) f(x) = b</text>\n\n  <!-- Panneau droit : TVI / Bijection -->\n  <rect x=\"372\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. TVI strict (f continue et strict. croissante)</text>\n\n  <line x1=\"398\" y1=\"234\" x2=\"676\" y2=\"234\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm01Dark)\"/>\n  <line x1=\"424\" y1=\"256\" x2=\"424\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm01Dark)\"/>\n\n  <!-- Courbe croissante de A(464, 210) à B(636, 98) -->\n  <path d=\"M464 210 C516 202 560 132 636 98\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n  <!-- Niveau k en y=158 -> coupe la courbe en x=548 -->\n  <line x1=\"424\" y1=\"158\" x2=\"646\" y2=\"158\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"548\" y1=\"158\" x2=\"548\" y2=\"234\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"548\" cy=\"158\" r=\"5\" fill=\"#E85D3F\"/>\n  <circle cx=\"464\" cy=\"210\" r=\"3.5\" fill=\"#0F172A\"/>\n  <circle cx=\"636\" cy=\"98\" r=\"3.5\" fill=\"#0F172A\"/>\n\n  <text x=\"418\" y=\"214\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">f(a)</text>\n  <text x=\"418\" y=\"162\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">k</text>\n  <text x=\"418\" y=\"102\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">f(b)</text>\n  <text x=\"464\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">a</text>\n  <text x=\"548\" y=\"249\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">α unique</text>\n  <text x=\"636\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">b</text>\n  <text x=\"535\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">f(x) = k admet une unique solution α ∈ [a ; b]</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Si lim(x→a) f(x) = ±∞, la droite x = a est asymptote verticale ; si lim(x→±∞) f(x) = b, y = b est asymptote horizontale."
+          },
+          {
+            "num": 2,
+            "label": "Corollaire du TVI : continuité + stricte monotonie sur [a ; b] + k compris entre f(a) et f(b) garantissent l’unicité de α."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-02-derivabilite-taf",
@@ -89496,6 +89517,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "Pour conclure que $k^n \\to 0$, la constante $k$ doit être STRICTEMENT inférieure à $1$ ($0 < k < 1$). Si on trouve seulement $|f'(x)| \\le 1$, l’IAF ne suffit pas pour prouver la convergence !"
           }
+        ],
+        "schema_ids": [
+          "tle-maths-02-tangente-taf"
         ]
       },
       {
@@ -89832,7 +89856,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-02-tangente-taf",
+        "titre": "Interprétation géométrique du nombre dérivé et du Théorème des Accroissements Finis (TAF)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Théorème des accroissements finis : tangente parallèle à la corde AB\">\n  <defs>\n    <marker id=\"tm02Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Théorème des Accroissements Finis (TAF) : il existe c ∈ ]a ; b[ tel que la tangente // (AB)</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"246\" x2=\"430\" y2=\"246\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm02Dark)\"/>\n  <line x1=\"88\" y1=\"268\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm02Dark)\"/>\n  <text x=\"434\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"80\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Courbe concave C_f : A(136, 206), sommet vers (246, 102), B(376, 126) -->\n  <path d=\"M116 232 Q220 72 396 138\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n\n  <!-- Corde AB : pente = (126-206)/(376-136) = -80/240 = -1/3 -->\n  <line x1=\"136\" y1=\"206\" x2=\"376\" y2=\"126\" stroke=\"#0F766E\" stroke-width=\"2.4\" stroke-dasharray=\"6 3\"/>\n  <circle cx=\"136\" cy=\"206\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"126\" y=\"200\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <circle cx=\"376\" cy=\"126\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"386\" y=\"122\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n\n  <!-- Point C(240, 127) où tangente parallèle à AB (pente -1/3) -->\n  <line x1=\"146\" y1=\"158\" x2=\"350\" y2=\"90\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <circle cx=\"240\" cy=\"127\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"236\" y=\"112\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">C(c ; f(c))</text>\n\n  <!-- Projections a, c, b -->\n  <line x1=\"136\" y1=\"206\" x2=\"136\" y2=\"246\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"240\" y1=\"127\" x2=\"240\" y2=\"246\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"376\" y1=\"126\" x2=\"376\" y2=\"246\" stroke=\"#94A3B8\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <text x=\"136\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"240\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">c</text>\n  <text x=\"376\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n\n  <!-- Encadré formules TAF & IAF -->\n  <rect x=\"456\" y=\"60\" width=\"242\" height=\"194\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">TAF &amp; IAF (au BAC)</text>\n  <text x=\"470\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pente tangente en C = f’(c)</text>\n  <text x=\"470\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Pente corde (AB) = [f(b)−f(a)]/(b−a)</text>\n  <line x1=\"470\" y1=\"152\" x2=\"684\" y2=\"152\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">f(b) − f(a) = f’(c) · (b − a)</text>\n  <text x=\"577\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">IAF : si |f’(x)| ≤ M sur [a ; b],</text>\n  <text x=\"577\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">|f(b) − f(a)| ≤ M · |b − a|</text>\n  <text x=\"577\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Tangente en x₀ : y = f’(x₀)(x−x₀) + f(x₀)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Si f est continue sur [a ; b] et dérivable sur ]a ; b[, il existe au moins un c ∈ ]a ; b[ où la tangente est parallèle à la corde (AB)."
+          },
+          {
+            "num": 2,
+            "label": "L’Inégalité des Accroissements Finis (IAF) est très utilisée au BAC pour encadrer |u(n+1) − ℓ| ≤ k |u(n) − ℓ|."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-03-primitives-tableau",
@@ -89938,6 +89980,9 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-03-famille-primitives"
         ]
       },
       {
@@ -90425,7 +90470,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-03-famille-primitives",
+        "titre": "Famille des primitives F(x) + k et unicité par une condition initiale F(x₀) = y₀",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Famille des primitives F(x) + k déduites par translation verticale\">\n  <defs>\n    <marker id=\"tm03Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tm03Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Toutes les primitives de f diffèrent d’une constante k (translations verticales)</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"226\" x2=\"430\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm03Dark)\"/>\n  <line x1=\"120\" y1=\"264\" x2=\"120\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm03Dark)\"/>\n  <text x=\"434\" y=\"230\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"112\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- 3 primitives parallèles (paraboles F(x) = x²/2 + k) -->\n  <path d=\"M84 196 Q210 248 390 120\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"394\" y=\"122\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">F₁ (k = −1)</text>\n\n  <path d=\"M84 156 Q210 208 390 80\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <text x=\"394\" y=\"82\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">F₀ (unique)</text>\n\n  <path d=\"M84 116 Q210 168 390 40\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"394\" y=\"52\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">F₂ (k = +1)</text>\n\n  <!-- Flèche translation +k -->\n  <line x1=\"256\" y1=\"194\" x2=\"256\" y2=\"158\" stroke=\"#0F766E\" stroke-width=\"2\" marker-end=\"url(#tm03Teal)\"/>\n  <text x=\"266\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">+ k</text>\n\n  <!-- Point condition initiale M0(x0, y0) sur F0 en (284, 146) -->\n  <line x1=\"284\" y1=\"146\" x2=\"284\" y2=\"226\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"120\" y1=\"146\" x2=\"284\" y2=\"146\" stroke=\"#E85D3F\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"284\" cy=\"146\" r=\"5.5\" fill=\"#E85D3F\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"292\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">M₀(x₀ ; y₀)</text>\n  <text x=\"284\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">x₀</text>\n  <text x=\"112\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">y₀</text>\n\n  <!-- Encadré lien Dérivation <-> Primitive -->\n  <rect x=\"470\" y=\"60\" width=\"226\" height=\"190\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"583\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Lien fondamental</text>\n  <text x=\"583\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">F est primitive de f</text>\n  <text x=\"583\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">⇔  F’(x) = f(x)</text>\n  <line x1=\"488\" y1=\"150\" x2=\"678\" y2=\"150\" stroke=\"#CBD5E1\"/>\n  <text x=\"484\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Même pente en tout x</text>\n  <text x=\"484\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Forme générale : F(x) + k</text>\n  <text x=\"484\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• 1 condition F(x₀) = y₀</text>\n  <text x=\"494\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">fixe une unique constante k.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En tout point d’abscisse x, toutes les primitives F(x) + k ont exactement la même tangente de pente f(x)."
+          },
+          {
+            "num": 2,
+            "label": "Pour vérifier une primitive au BAC, il suffit de la dériver et de retrouver exactement f(x)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-04-logarithme-neperien",
@@ -90629,6 +90692,9 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-04-courbe-ln"
         ]
       },
       {
@@ -90977,7 +91043,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-04-courbe-ln",
+        "titre": "Courbe représentative de la fonction logarithme népérien ln(x) et tangente en x = 1",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe représentative de la fonction ln(x) sur ]0, +infini[\">\n  <defs>\n    <marker id=\"tm04Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Courbe de f(x) = ln(x) sur ]0 ; +∞[ : concavité, asymptote x = 0 et tangente y = x − 1</text>\n\n  <!-- Repère : O(110, 178), unité = 66px -->\n  <line x1=\"70\" y1=\"178\" x2=\"436\" y2=\"178\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm04Dark)\"/>\n  <line x1=\"110\" y1=\"274\" x2=\"110\" y2=\"48\" stroke=\"#E85D3F\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\" marker-end=\"url(#tm04Dark)\"/>\n  <text x=\"440\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"102\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">x = 0 (AV)</text>\n\n  <!-- Tangente en x=1 : y = x - 1 -> (0.2, -0.8)=(123,231) à (2.8, 1.8)=(295, 59) -->\n  <line x1=\"123\" y1=\"231\" x2=\"295\" y2=\"59\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"298\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">y = x − 1</text>\n\n  <!-- Courbe ln(x) : x=0.25(126,269), x=0.5(143,224), x=1(176,178), x=2(242,132), x=e=2.72(289,112), x=4.5(407,79) -->\n  <path d=\"M126 269 Q143 210 176 178 T289 112 T418 76\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n  <text x=\"404\" y=\"102\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">y = ln(x)</text>\n\n  <!-- Points clés (1;0) et (e;1) -->\n  <circle cx=\"176\" cy=\"178\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"176\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">1</text>\n\n  <line x1=\"289\" y1=\"112\" x2=\"289\" y2=\"178\" stroke=\"#94A3B8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"110\" y1=\"112\" x2=\"289\" y2=\"112\" stroke=\"#94A3B8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <circle cx=\"289\" cy=\"112\" r=\"5\" fill=\"#3B82F6\"/>\n  <text x=\"289\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">e ≈ 2,72</text>\n  <text x=\"102\" y=\"116\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">1</text>\n\n  <!-- Encadré limites & croissances comparées -->\n  <rect x=\"462\" y=\"56\" width=\"234\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Limites &amp; Inégalité clés</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#E85D3F\">• lim(x→0⁺) ln(x) = −∞</text>\n  <text x=\"476\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#3B82F6\">• lim(x→+∞) ln(x) = +∞</text>\n  <text x=\"476\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• lim(x→+∞) ln(x)/x = 0</text>\n  <text x=\"476\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• lim(x→0⁺) x·ln(x) = 0</text>\n  <line x1=\"476\" y1=\"188\" x2=\"682\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"579\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Concavité : ∀x &gt; 0, ln(x) ≤ x − 1</text>\n  <text x=\"579\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">ln(x) &lt; 0 sur ]0;1[ · ln(x) &gt; 0 sur ]1;+∞[</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La courbe de ln est entièrement située dans le demi-plan x > 0 et admet l’axe des ordonnées (x = 0) pour asymptote verticale."
+          },
+          {
+            "num": 2,
+            "label": "En x = 1, la tangente d’équation y = x − 1 est toujours au-dessus de la courbe (fonction concave car ln’’(x) = −1/x² < 0)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-05-exponentielle-puissances",
@@ -91172,6 +91256,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "En $+\\infty$, $xe^{-x} = \\frac{x}{e^x} \\to 0$ (et NON $+\\infty$ !). Toujours vérifier le signe de l’exposant avant d’appliquer la croissance comparée."
           }
+        ],
+        "schema_ids": [
+          "tle-maths-05-courbe-exp-ln"
         ]
       },
       {
@@ -91554,7 +91641,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-05-courbe-exp-ln",
+        "titre": "Symétrie entre y = eˣ et y = ln(x) par rapport à la première bissectrice y = x",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes symétriques de l'exponentielle et du logarithme népérien\">\n  <defs>\n    <marker id=\"tm05Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Fonctions réciproques : y = eˣ (convexe) et y = ln(x) (symétriques par rapport à y = x)</text>\n\n  <!-- Repère orthonormé : O(210, 196), unité = 44px -->\n  <line x1=\"60\" y1=\"196\" x2=\"424\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm05Dark)\"/>\n  <line x1=\"210\" y1=\"274\" x2=\"210\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm05Dark)\"/>\n  <text x=\"428\" y=\"200\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"202\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Première bissectrice y = x -->\n  <line x1=\"136\" y1=\"270\" x2=\"354\" y2=\"52\" stroke=\"#64748B\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/>\n  <text x=\"358\" y=\"60\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748B\">y = x</text>\n\n  <!-- Courbe y = e^x : (-3,0.05)=(78,194), (-1,0.37)=(166,180), (0,1)=(210,152), (1,2.72)=(254,76) -->\n  <path d=\"M74 194 Q158 190 210 152 Q242 124 260 54\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n  <text x=\"266\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">y = eˣ</text>\n\n  <!-- Courbe y = ln(x) : (0.14,-2)=(216,284), (0.37,-1)=(226,240), (1,0)=(254,196), (2.72,1)=(330,152), (4,1.39)=(386,135) -->\n  <path d=\"M218 274 Q228 228 254 196 Q296 164 396 132\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\"/>\n  <text x=\"394\" y=\"124\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">y = ln(x)</text>\n\n  <!-- Points symétriques (0;1) et (1;0) -->\n  <circle cx=\"210\" cy=\"152\" r=\"4.5\" fill=\"#E85D3F\"/>\n  <text x=\"200\" y=\"148\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">(0 ; 1)</text>\n  <circle cx=\"254\" cy=\"196\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <text x=\"256\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(1 ; 0)</text>\n\n  <!-- Encadré propriétés exp -->\n  <rect x=\"456\" y=\"56\" width=\"242\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Propriétés de l’exponentielle</text>\n  <text x=\"470\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• ∀x ∈ ℝ, eˣ &gt; 0  et  (eˣ)’ = eˣ</text>\n  <text x=\"470\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→−∞) eˣ = 0  (AH : y = 0)</text>\n  <text x=\"470\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→+∞) eˣ/xⁿ = +∞</text>\n  <text x=\"470\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• lim(x→−∞) xⁿ·eˣ = 0</text>\n  <line x1=\"470\" y1=\"188\" x2=\"684\" y2=\"188\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Convexité : ∀x ∈ ℝ, eˣ ≥ x + 1</text>\n  <text x=\"577\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Croissance : eˣ l’emporte sur xⁿ et ln(x)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les courbes de exp et ln sont symétriques par rapport à la droite y = x car elles sont réciproques l’une de l’autre."
+          },
+          {
+            "num": 2,
+            "label": "La fonction exponentielle est strictement positive, convexe sur ℝ (eˣ ≥ x + 1) et domine toute puissance xⁿ en +∞."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-06-calcul-integral",
@@ -91757,6 +91862,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "G(x) = \\int_a^x f(t)\\,dt \\implies G'(x) = f(x) \\quad \\text{et} \\quad G(a) = 0"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-06-integrale-aire"
         ]
       },
       {
@@ -92079,7 +92187,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-06-integrale-aire",
+        "titre": "Interprétation géométrique de l’intégrale et aire comprise entre deux courbes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Aire sous une courbe et aire entre deux courbes par calcul intégral\">\n  <defs>\n    <marker id=\"tm06Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Calcul d’aires planes par intégration (en unités d’aire u.a.)</text>\n\n  <!-- Gauche : Aire sous Cf (f >= 0) -->\n  <rect x=\"22\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Aire sous une courbe (f ≥ 0 sur [a ; b])</text>\n\n  <!-- Surface colorée -->\n  <path d=\"M112 226 L112 152 Q185 96 286 134 L286 226 Z\" fill=\"#DBEAFE\"/>\n  <path d=\"M84 166 Q185 90 314 146\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n  <line x1=\"56\" y1=\"226\" x2=\"328\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"76\" y1=\"246\" x2=\"76\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"112\" y1=\"152\" x2=\"112\" y2=\"226\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"286\" y1=\"134\" x2=\"286\" y2=\"226\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"112\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"286\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n  <text x=\"198\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">A = ∫ f(x) dx</text>\n  <text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">A = [F(b) − F(a)] × u.a.</text>\n\n  <!-- Droite : Aire entre Cf et Cg (f >= g) -->\n  <rect x=\"372\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Aire entre deux courbes (f ≥ g sur [a ; b])</text>\n\n  <!-- Zone entre Cf (haut) et Cg (bas) -->\n  <path d=\"M454 134 Q544 92 638 118 L638 186 Q544 202 454 188 Z\" fill=\"#CCFBF1\"/>\n  <path d=\"M430 144 Q544 88 662 126\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <path d=\"M430 186 Q544 204 662 182\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2.6\"/>\n  <line x1=\"404\" y1=\"226\" x2=\"678\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"422\" y1=\"246\" x2=\"422\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm06Dark)\"/>\n  <line x1=\"454\" y1=\"134\" x2=\"454\" y2=\"226\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"638\" y1=\"118\" x2=\"638\" y2=\"226\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"652\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Cf</text>\n  <text x=\"652\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Cg</text>\n  <text x=\"454\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">a</text>\n  <text x=\"638\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">b</text>\n  <text x=\"546\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">∫ [f(x) − g(x)] dx</text>\n  <text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Toujours : (Courbe du haut − Courbe du bas)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une aire est toujours positive : si f ≤ 0 sur [a ; b], l’aire vaut −∫ f(x) dx (en unités d’aire)."
+          },
+          {
+            "num": 2,
+            "label": "En cm², multiplier l’intégrale par l’unité d’aire u.a. = ||i|| × ||j|| (ex. 2 cm × 2 cm = 4 cm²)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-07-suites-numeriques",
@@ -92287,6 +92413,9 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-maths-07-suite-escalier"
         ]
       },
       {
@@ -92630,7 +92759,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-07-suite-escalier",
+        "titre": "Représentation en escalier d’une suite récurrente u(n+1) = f(u(n)) convergeant vers ℓ",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Construction en escalier d'une suite récurrente convergeant vers un point fixe\">\n  <defs>\n    <marker id=\"tm07Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Suite récurrente u(n+1) = f(u(n)) : construction en escalier et convergence vers f(ℓ) = ℓ</text>\n\n  <!-- Repère O(100, 244) -->\n  <line x1=\"70\" y1=\"244\" x2=\"430\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm07Dark)\"/>\n  <line x1=\"100\" y1=\"266\" x2=\"100\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm07Dark)\"/>\n  <text x=\"434\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"92\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Première bissectrice y = x : (100,244) à (360, -16) -> clippé à (300, 44) -->\n  <line x1=\"100\" y1=\"244\" x2=\"300\" y2=\"44\" stroke=\"#64748B\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"306\" y=\"54\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748B\">y = x</text>\n\n  <!-- Courbe y = f(x) passant par (100, 174) et coupant y=x en L(260, 84) -->\n  <path d=\"M100 174 Q190 108 380 68\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <text x=\"386\" y=\"74\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Cf</text>\n\n  <!-- Escalier : u0=126 -> f(u0)=156 -> report sur y=x en x=188 -> f(u1)=116 -> report en x=228 -> f(u2)=96 -> L(260,84) -->\n  <polyline points=\"126,244 126,156 188,156 188,116 228,116 228,96 248,96\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <line x1=\"188\" y1=\"156\" x2=\"188\" y2=\"244\" stroke=\"#E85D3F\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"228\" y1=\"116\" x2=\"228\" y2=\"244\" stroke=\"#E85D3F\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"244\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n\n  <circle cx=\"260\" cy=\"84\" r=\"5.5\" fill=\"#0F766E\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/>\n  <text x=\"126\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₀</text>\n  <text x=\"188\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₁</text>\n  <text x=\"228\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">u₂</text>\n  <text x=\"260\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">ℓ</text>\n\n  <!-- Encadré théorème du point fixe -->\n  <rect x=\"456\" y=\"58\" width=\"242\" height=\"196\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Méthode BAC (Suites)</text>\n  <text x=\"470\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">1. Montrer par récurrence que</text>\n  <text x=\"480\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(uₙ) est croissante et majorée</text>\n  <text x=\"480\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">(ou décroissante et minorée).</text>\n  <text x=\"470\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">2. Donc (uₙ) converge vers ℓ.</text>\n  <text x=\"470\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">3. f étant continue en ℓ :</text>\n  <text x=\"577\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">f(ℓ) = ℓ (point fixe)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On monte verticalement jusqu’à Cf pour lire u(n+1) = f(u(n)), puis on reporte horizontalement sur y = x."
+          },
+          {
+            "num": 2,
+            "label": "Si (uₙ) converge vers ℓ et si f est continue en ℓ, alors ℓ est obligatoirement solution de l’équation f(ℓ) = ℓ."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-08-equations-differentielles",
@@ -92856,6 +93003,9 @@ export const GENERATED_CHAPTERS_RAW = [
             },
             "attention": "Attention au signe de $\\omega$ ! Dans $y'' + 4y = 0$, c’est $\\omega^2 = 4$ donc $\\omega = 2$ (et NON $\\omega = 4$). De même, dans $y'' + 5y = 0$, $\\omega = \\sqrt{5}$."
           }
+        ],
+        "schema_ids": [
+          "tle-maths-08-equadiff-solutions"
         ]
       },
       {
@@ -93207,7 +93357,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-08-equadiff-solutions",
+        "titre": "Allure des solutions des équations différentielles du 1er ordre et du 2nd ordre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Allure des solutions d'une équation différentielle du 1er ordre et d'un oscillateur harmonique\">\n  <defs>\n    <marker id=\"tm08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Équations différentielles : régime exponentiel (1er ordre) et sinusoïdal (2nd ordre)</text>\n\n  <!-- Gauche : y' = ay + b (a < 0) -->\n  <rect x=\"22\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. 1er ordre : y’ = ay + b  (a &lt; 0)</text>\n\n  <line x1=\"56\" y1=\"226\" x2=\"326\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <line x1=\"74\" y1=\"244\" x2=\"74\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <!-- Asymptote y = -b/a -->\n  <line x1=\"74\" y1=\"116\" x2=\"322\" y2=\"116\" stroke=\"#E85D3F\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"318\" y=\"108\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">y = −b/a (régime permanent)</text>\n\n  <!-- Courbe montante C<0 -->\n  <path d=\"M74 226 Q130 124 320 119\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.8\"/>\n  <!-- Courbe descendante C>0 -->\n  <path d=\"M74 84 Q140 112 320 114\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">y(x) = C·eᵃˣ − b/a</text>\n  <text x=\"185\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(ex. charge d’un condensateur RC)</text>\n\n  <!-- Droite : y'' + w²y = 0 -->\n  <rect x=\"372\" y=\"42\" width=\"326\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. 2nd ordre : y’’ + ω²y = 0</text>\n\n  <line x1=\"398\" y1=\"164\" x2=\"676\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n  <line x1=\"418\" y1=\"238\" x2=\"418\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tm08Dark)\"/>\n\n  <!-- Sinusoïde cosinus période 112px : crêtes en x=418, 530, 642 -->\n  <path d=\"M418 112 C446 112 446 216 474 216 C502 216 502 112 530 112 C558 112 558 216 586 216 C614 216 614 112 642 112\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <!-- Flèche période T -->\n  <line x1=\"418\" y1=\"96\" x2=\"530\" y2=\"96\" stroke=\"#0F766E\" stroke-width=\"1.8\"/>\n  <line x1=\"418\" y1=\"90\" x2=\"418\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <line x1=\"530\" y1=\"90\" x2=\"530\" y2=\"102\" stroke=\"#0F766E\" stroke-width=\"1.6\"/>\n  <text x=\"474\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">T = 2π / ω</text>\n\n  <text x=\"410\" y=\"116\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">+A</text>\n  <text x=\"410\" y=\"220\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">−A</text>\n  <text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">y(t) = A·cos(ωt) + B·sin(ωt)</text>\n  <text x=\"535\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(oscillateur harmonique non amorti)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour y’ = ay + b (a ≠ 0), la solution générale est y(x) = C·eᵃˣ − b/a ; la condition initiale y(x₀) = y₀ fixe C."
+          },
+          {
+            "num": 2,
+            "label": "Pour y’’ + ω²y = 0, les solutions sont sinusoïdales de période T = 2π/ω (2 conditions initiales fixent A et B)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-09-statistiques-doubles",
@@ -93409,6 +93577,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Pour $x = \\bar{x} = 3$, $3,5(3) + 5,5 = 16 = \\bar{y}$ : la droite passe bien par $G(3 ; 16)$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-09-nuage-regression"
         ]
       },
       {
@@ -93766,7 +93937,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-09-nuage-regression",
+        "titre": "Nuage de points, point moyen G(x̄ ; ȳ) et droite d’ajustement par moindres carrés",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Nuage de points, point moyen G et droite de régression linéaire\">\n  <defs>\n    <marker id=\"tm09Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Statistique à deux variables : nuage de points, point moyen G et droite de régression</text>\n\n  <!-- Axes -->\n  <line x1=\"60\" y1=\"246\" x2=\"430\" y2=\"246\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm09Dark)\"/>\n  <line x1=\"88\" y1=\"266\" x2=\"88\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tm09Dark)\"/>\n  <text x=\"434\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"80\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Droite de régression y = ax + b : (110, 224) à (400, 74) passant par G(255, 149) -->\n  <line x1=\"110\" y1=\"224\" x2=\"400\" y2=\"74\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <text x=\"394\" y=\"66\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Droite D : y = ax + b</text>\n\n  <!-- Points du nuage + résidus verticaux -->\n  <line x1=\"138\" y1=\"209\" x2=\"138\" y2=\"220\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"138\" cy=\"220\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"176\" y1=\"190\" x2=\"176\" y2=\"176\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"176\" cy=\"176\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"216\" y1=\"169\" x2=\"216\" y2=\"180\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"216\" cy=\"180\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"294\" y1=\"129\" x2=\"294\" y2=\"116\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"294\" cy=\"116\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"334\" y1=\"108\" x2=\"334\" y2=\"118\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"334\" cy=\"118\" r=\"4.5\" fill=\"#3B82F6\"/>\n  <line x1=\"372\" y1=\"88\" x2=\"372\" y2=\"78\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/><circle cx=\"372\" cy=\"78\" r=\"4.5\" fill=\"#3B82F6\"/>\n\n  <!-- Point moyen G(x̄ ; ȳ) en (255, 149) -->\n  <line x1=\"255\" y1=\"149\" x2=\"255\" y2=\"246\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"88\" y1=\"149\" x2=\"255\" y2=\"149\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"255\" cy=\"149\" r=\"6\" fill=\"#0F766E\" stroke=\"#FFFFFF\" stroke-width=\"2\"/>\n  <text x=\"266\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">G(x̄ ; ȳ)</text>\n  <text x=\"255\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">x̄</text>\n  <text x=\"80\" y=\"153\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">ȳ</text>\n\n  <!-- Encadré formules BAC -->\n  <rect x=\"456\" y=\"56\" width=\"242\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"577\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Formules des moindres carrés</text>\n  <text x=\"470\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pente : a = Cov(X, Y) / V(X)</text>\n  <text x=\"470\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Ordonnée : b = ȳ − a · x̄</text>\n  <text x=\"470\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">(La droite passe toujours par G !)</text>\n  <line x1=\"470\" y1=\"174\" x2=\"684\" y2=\"174\" stroke=\"#CBD5E1\"/>\n  <text x=\"577\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Corrélation : r = Cov(X,Y)/(σx·σy)</text>\n  <text x=\"577\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">−1 ≤ r ≤ 1 · Si |r| ≥ 0,87 :</text>\n  <text x=\"577\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">forte corrélation linéaire</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La droite de régression de y en x passe obligatoirement par le point moyen G(x̄ ; ȳ) du nuage de points."
+          },
+          {
+            "num": 2,
+            "label": "Plus |r| est proche de 1, plus les points sont alignés et plus les prévisions par ajustement linéaire sont fiables."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-10-probabilites-conditionnelles",
@@ -93930,6 +94119,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Les branches issues de $L$ vérifient $P_L(R) + P_L(\\bar{R}) = 0,7 + 0,3 = 1$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-maths-10-arbre-pondere"
         ]
       },
       {
@@ -94319,7 +94511,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-maths-10-arbre-pondere",
+        "titre": "Arbre pondéré de probabilités conditionnelles et formule des probabilités totales",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre pondéré de probabilités conditionnelles et formule des probabilités totales\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Arbre pondéré : règle du produit sur un chemin et formule des probabilités totales</text>\n\n  <!-- Racine -->\n  <circle cx=\"54\" cy=\"148\" r=\"5\" fill=\"#0F172A\"/>\n\n  <!-- Niveau 1 : A (190, 92) et A_barre (190, 204) -->\n  <line x1=\"54\" y1=\"148\" x2=\"184\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <line x1=\"54\" y1=\"148\" x2=\"184\" y2=\"204\" stroke=\"#64748B\" stroke-width=\"2.4\"/>\n  <text x=\"112\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">P(A)</text>\n  <text x=\"112\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748B\">P(Ā)</text>\n  <circle cx=\"190\" cy=\"92\" r=\"14\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">A</text>\n  <circle cx=\"190\" cy=\"204\" r=\"14\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Ā</text>\n\n  <!-- Niveau 2 depuis A : B (360, 62) et B_barre (360, 122) -->\n  <line x1=\"204\" y1=\"92\" x2=\"346\" y2=\"62\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"204\" y1=\"92\" x2=\"346\" y2=\"122\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n  <text x=\"276\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Pₐ(B)</text>\n  <text x=\"276\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Pₐ(B̄)</text>\n\n  <!-- Niveau 2 depuis A_barre : B (360, 174) et B_barre (360, 234) -->\n  <line x1=\"204\" y1=\"204\" x2=\"346\" y2=\"174\" stroke=\"#E85D3F\" stroke-width=\"2.6\"/>\n  <line x1=\"204\" y1=\"204\" x2=\"346\" y2=\"234\" stroke=\"#94A3B8\" stroke-width=\"2\"/>\n  <text x=\"276\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(B|Ā)</text>\n  <text x=\"276\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">P(B̄|Ā)</text>\n\n  <!-- Nœuds terminaux -->\n  <circle cx=\"360\" cy=\"62\" r=\"13\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">B</text>\n  <circle cx=\"360\" cy=\"122\" r=\"13\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"1.8\"/><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">B̄</text>\n  <circle cx=\"360\" cy=\"174\" r=\"13\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">B</text>\n  <circle cx=\"360\" cy=\"234\" r=\"13\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"1.8\"/><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">B̄</text>\n\n  <!-- Probabilités des chemins à droite -->\n  <text x=\"386\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(A ∩ B) = P(A) × Pₐ(B)</text>\n  <text x=\"386\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">P(A ∩ B̄) = P(A) × Pₐ(B̄)</text>\n  <text x=\"386\" y=\"178\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">P(Ā ∩ B) = P(Ā) × P(B|Ā)</text>\n  <text x=\"386\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">P(Ā ∩ B̄) = P(Ā) × P(B̄|Ā)</text>\n\n  <!-- Bandeau bas : Probabilités totales + Bayes -->\n  <rect x=\"44\" y=\"258\" width=\"632\" height=\"30\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"277\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Probabilités totales : P(B) = P(A ∩ B) + P(Ā ∩ B)   ·   Bayes : P_B(A) = P(A ∩ B) / P(B)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La somme des probabilités des branches issues d’un même nœud vaut toujours 1 (ex. P(A) + P(Ā) = 1)."
+          },
+          {
+            "num": 2,
+            "label": "La probabilité d’un chemin est le produit des poids rencontrés ; P(B) est la somme des chemins menant à B."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-maths-11-variables-aleatoires-binomiale",
