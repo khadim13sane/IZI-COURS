@@ -11,7 +11,7 @@
 //   4. on dispatch failure with attempts >= MAX_ATTEMPTS, marks the row DEAD.
 //   5. concurrent claim losing the race (claimed.count === 0) is skipped
 //      without further work.
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { mockDeep, mockReset, type DeepMockProxy } from 'vitest-mock-extended';
 import type { PrismaClient } from '@prisma/client';
 import { drainOutbox } from './dispatcher';
@@ -158,5 +158,26 @@ describe('drainOutbox (TEST-02)', () => {
     expect(enqueued).toEqual([
       expect.objectContaining({ to: 'eleve@example.com', subject: 'Tu as déjà un compte DaradjiSN' }),
     ]);
+  });
+
+  it('renders email.pass_expiring into the email queue', async () => {
+    vi.stubEnv('CLIENT_APP_URL', 'https://daradjisn.com');
+    const row = makeRow({
+      kind: 'email.pass_expiring',
+      payload: { to: 'eleve@example.com', firstName: 'Awa', expiresAt: '2027-01-27T10:00:00.000Z', stage: '7d' },
+    });
+    prismaMock.outboxEvent.findMany.mockResolvedValue([{ id: 'oe_1' }] as never);
+    prismaMock.outboxEvent.updateMany.mockResolvedValue({ count: 1 } as never);
+    prismaMock.outboxEvent.findUnique.mockResolvedValue(row as never);
+    prismaMock.outboxEvent.update.mockResolvedValue({} as never);
+    const enqueued: Array<{ to: string; subject: string; html: string }> = [];
+    const emailQueue = { enqueue: async (job: { to: string; subject: string; html: string }) => void enqueued.push(job) };
+
+    const stats = await drainOutbox({ prisma: prismaMock, emailQueue: emailQueue as never });
+    vi.unstubAllEnvs();
+
+    expect(stats.succeeded).toBe(1);
+    expect(enqueued[0]).toMatchObject({ to: 'eleve@example.com', subject: 'Ton Pass Daradji se termine le 27 janvier' });
+    expect(enqueued[0]!.html).toContain('https://daradjisn.com/#/tarifs');
   });
 });

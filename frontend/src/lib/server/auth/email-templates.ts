@@ -132,3 +132,49 @@ export function accountExistsEmail(_args: AccountExistsEmailArgs): EmailTemplate
     text: `Bonjour,\n\n${lines.join('\n\n')}\n\nL’équipe ${BRAND}`,
   };
 }
+
+export interface PassExpiringEmailArgs {
+  firstName: string | null;
+  /** Fin du Pass (ISO). */
+  expiresAt: string;
+  /** 7d : premier rappel, 7 jours avant ; 1d : dernier rappel, la veille. */
+  stage: '7d' | '1d';
+  /** Page des tarifs de Daraji, ou null si CLIENT_APP_URL n'est pas défini. */
+  renewUrl: string | null;
+}
+
+function dakarDate(iso: string, opts: Intl.DateTimeFormatOptions): string {
+  return new Intl.DateTimeFormat('fr-FR', { timeZone: 'Africa/Dakar', ...opts }).format(new Date(iso));
+}
+
+/** Rappel avant la fin du Pass : date de fin, et renouvellement anticipé sans perte de jours. */
+export function passExpiringEmail(args: PassExpiringEmailArgs): EmailTemplate {
+  const day = dakarDate(args.expiresAt, { day: 'numeric', month: 'long' });
+  const full = dakarDate(args.expiresAt, {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+  const subject =
+    args.stage === '1d'
+      ? `Dernier rappel : ton Pass Daradji se termine le ${day}`
+      : `Ton Pass Daradji se termine le ${day}`;
+  const hello = args.firstName ? `Bonjour ${args.firstName},` : 'Bonjour,';
+  const lines = [
+    `Ton Pass Daradji reste actif jusqu’au ${full} (heure de Dakar). Ensuite, l’Assistant IA et les corrigés des TD et des annales seront de nouveau verrouillés.`,
+    `Tu peux le renouveler dès maintenant : le nouveau Pass commencera à la fin de celui-ci, tu ne perds aucun jour.`,
+  ];
+  const how = args.renewUrl
+    ? `Renouveler mon Pass : ${args.renewUrl}`
+    : `Pour le renouveler, ouvre ${BRAND} puis choisis « Activer mon Pass ».`;
+  const howHtml = args.renewUrl
+    ? `<p><a href="${htmlEscape(args.renewUrl)}">Renouveler mon Pass</a></p><p>${htmlEscape(args.renewUrl)}</p>`
+    : `<p>${htmlEscape(how)}</p>`;
+  return {
+    subject,
+    html: `<p>${htmlEscape(hello)}</p>${lines.map((l) => `<p>${htmlEscape(l)}</p>`).join('')}${howHtml}<p>L’équipe ${BRAND}</p>`,
+    text: `${hello}\n\n${lines.join('\n\n')}\n\n${how}\n\nL’équipe ${BRAND}`,
+  };
+}

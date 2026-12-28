@@ -174,6 +174,16 @@ async function dispatchEvent(deps: OutboxDispatcherDeps, event: OutboxEvent): Pr
       await deps.emailQueue.enqueue({ to, subject: tpl.subject, html: tpl.html });
       return;
     }
+    case 'email.pass_expiring': {
+      if (!deps.emailQueue) throw new Error('email queue not configured');
+      const { passExpiringEmail } = await import('../auth/email-templates');
+      const { clientAppHome } = await import('../../client-app');
+      const { to, firstName, expiresAt, stage } = event.payload;
+      const home = clientAppHome(process.env.CLIENT_APP_URL);
+      const tpl = passExpiringEmail({ firstName, expiresAt, stage, renewUrl: home ? `${home}#/tarifs` : null });
+      await deps.emailQueue.enqueue({ to, subject: tpl.subject, html: tpl.html });
+      return;
+    }
     default: {
       // Exhaustive check — TS will yell if we add a new variant and forget it.
       const _exhaustive: never = event;

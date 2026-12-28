@@ -14,7 +14,8 @@ export type OutboxEvent =
   | EmailPaymentConfirmationEvent
   | EmailVerificationCodeEvent
   | EmailPasswordResetEvent
-  | EmailAccountExistsEvent;
+  | EmailAccountExistsEvent
+  | EmailPassExpiringEvent;
 
 export interface NotificationPaymentReceivedEvent {
   kind: 'notification.payment_received';
@@ -67,6 +68,17 @@ export interface EmailAccountExistsEvent {
   kind: 'email.account_exists';
   payload: {
     to: string;
+  };
+}
+
+/** Rappel avant la fin du Pass Daraji (7 jours avant, puis la veille). */
+export interface EmailPassExpiringEvent {
+  kind: 'email.pass_expiring';
+  payload: {
+    to: string;
+    firstName: string | null;
+    expiresAt: string;
+    stage: '7d' | '1d';
   };
 }
 

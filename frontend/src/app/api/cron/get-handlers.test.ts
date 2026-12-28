@@ -5,6 +5,7 @@ import * as emailJobPurge from './email-job-purge/route';
 import * as emailQueueDrain from './email-queue-drain/route';
 import * as orderExpiration from './order-expiration/route';
 import * as outboxDrain from './outbox-drain/route';
+import * as passReminders from './pass-reminders/route';
 import * as verificationCleanup from './verification-cleanup/route';
 import * as webhookLogPurge from './webhook-log-purge/route';
 
@@ -13,6 +14,7 @@ const ROUTES = {
   'email-queue-drain': emailQueueDrain,
   'order-expiration': orderExpiration,
   'outbox-drain': outboxDrain,
+  'pass-reminders': passReminders,
   'verification-cleanup': verificationCleanup,
   'webhook-log-purge': webhookLogPurge,
 } as Record<string, { GET?: unknown; POST?: unknown }>;

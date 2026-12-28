@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { verificationEmail, resetPasswordEmail, accountExistsEmail } from './email-templates';
+import { verificationEmail, resetPasswordEmail, accountExistsEmail, passExpiringEmail } from './email-templates';
 
 describe('verificationEmail', () => {
   it('returns { subject, html, text } all non-empty', () => {
@@ -106,5 +106,38 @@ describe('accountExistsEmail', () => {
       expect(body).toContain('Se connecter');
       expect(body).toContain('Mot de passe oublié');
     }
+  });
+});
+
+describe('passExpiringEmail', () => {
+  const expiresAt = '2027-01-27T10:00:00.000Z';
+  const renewUrl = 'https://daradjisn.com/#/tarifs';
+
+  it('7 days before: gives the end date (Dakar time), the renew link and says no day is lost', () => {
+    const t = passExpiringEmail({ firstName: 'Awa', expiresAt, stage: '7d', renewUrl });
+    expect(t.subject).toBe('Ton Pass Daradji se termine le 27 janvier');
+    for (const body of [t.html, t.text]) {
+      expect(body).toContain('Bonjour Awa');
+      expect(body).toContain('27 janvier 2027 à 10:00');
+      expect(body).toContain(renewUrl);
+      expect(body).toContain('aucun jour');
+    }
+  });
+
+  it('the day before: last reminder subject', () => {
+    const t = passExpiringEmail({ firstName: null, expiresAt, stage: '1d', renewUrl });
+    expect(t.subject).toBe('Dernier rappel : ton Pass Daradji se termine le 27 janvier');
+    expect(t.text).toContain('Bonjour,');
+  });
+
+  it('escapes the first name in html', () => {
+    const t = passExpiringEmail({ firstName: '<b>x</b>', expiresAt, stage: '7d', renewUrl });
+    expect(t.html).not.toContain('<b>x</b>');
+  });
+
+  it('without a renew URL, tells the student to open DaradjiSN', () => {
+    const t = passExpiringEmail({ firstName: 'Awa', expiresAt, stage: '7d', renewUrl: null });
+    expect(t.text).toContain('ouvre DaradjiSN');
+    expect(t.html).not.toContain('href');
   });
 });
