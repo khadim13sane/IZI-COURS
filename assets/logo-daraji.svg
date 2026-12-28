@@ -1,27 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
-  <defs>
-    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E85D44" />
-      <stop offset="100%" stop-color="#F2725C" />
-    </linearGradient>
-    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E98A24" />
-      <stop offset="100%" stop-color="#F39C12" />
-    </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EAA835" />
-      <stop offset="100%" stop-color="#F5B942" />
-    </linearGradient>
-  </defs>
-  <rect x="4" y="4" width="212" height="212" rx="48" fill="#14173A" stroke="#EAA835" stroke-width="5" />
-  <g transform="translate(26, 36) scale(0.86)">
-    <rect x="0" y="0" width="135" height="15.5" rx="7.75" fill="url(#coralGrad)" />
-    <rect x="18" y="21.5" width="144" height="15.5" rx="7.75" fill="url(#orangeGrad)" />
-    <rect x="36" y="43" width="140" height="15.5" rx="7.75" fill="url(#goldGrad)" />
-    <rect x="52" y="64.5" width="130" height="15.5" rx="7.75" fill="url(#goldGrad)" />
-    <rect x="36" y="86" width="140" height="15.5" rx="7.75" fill="url(#goldGrad)" />
-    <rect x="18" y="107.5" width="144" height="15.5" rx="7.75" fill="url(#orangeGrad)" />
-    <rect x="0" y="129" width="135" height="15.5" rx="7.75" fill="url(#coralGrad)" />
-  </g>
-  <text x="196" y="196" text-anchor="end" font-family="Sora, sans-serif" font-weight="800" font-size="38" letter-spacing="-1" fill="#EAA835">SN</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="220" height="220" role="img" aria-label="Logo DaradjiSN">
+  <rect width="100" height="100" rx="22" fill="#15173A" />
+  <path fill="#EA5F43" d="M23 19H60a7 7 0 0 1 0 14H23Z" />
+  <path fill="#F39C12" d="M23 35H74a7 7 0 0 1 0 14H23Z" />
+  <path fill="#F2AE35" d="M23 51H74a7 7 0 0 1 0 14H23Z" />
+  <path fill="#F7BC45" d="M23 67H60a7 7 0 0 1 0 14H23Z" />
 </svg>

@@ -570,7 +570,7 @@
   height: 20px;
 }
 
-/* Logo officiel DaradjiSN — Icône 7 barres SVG + Texte HTML/CSS net & contrasté */
+/* Logo officiel DaradjiSN (« Les paliers ») — 4 barres SVG formant un D + Texte HTML/CSS net & contrasté */
 .brand-logo-lockup {
   display: inline-flex;
   align-items: center;
@@ -586,21 +586,21 @@
 }
 
 .brand-logo-icon {
-  border-radius: 10px;
+  border-radius: 22%;
 }
 
 .brand-logo-text {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  line-height: 1.1;
+  line-height: 1.05;
 }
 
 .brand-logo-wordmark {
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   line-height: 1.05;
 }
 
@@ -611,20 +611,20 @@
 }
 
 .brand-logo-name {
-  color: #1A1D42;
+  color: #15173A;
 }
 
 .brand-logo-sn {
-  color: #EAA835;
+  color: #B86E0B;
 }
 
 .brand-logo-subtitle {
-  margin-top: 3px;
+  margin-top: 4px;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #1E293B;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #4A4D70;
   opacity: 1;
   line-height: 1.1;
 }
@@ -634,8 +634,8 @@
 }
 
 .brand-logo-lockup--lg .brand-logo-subtitle {
-  font-size: 13.5px;
-  margin-top: 4px;
+  font-size: 11.5px;
+  margin-top: 5px;
 }
 
 :root[data-theme="dark"] .brand-logo-name,
@@ -643,17 +643,25 @@
   color: #FFFFFF;
 }
 
+:root[data-theme="dark"] .brand-logo-sn,
+.brand-logo-lockup--inverse .brand-logo-sn {
+  color: #F2AE35;
+}
+
 :root[data-theme="dark"] .brand-logo-subtitle,
 .brand-logo-lockup--inverse .brand-logo-subtitle {
-  color: #E2E8F0;
+  color: #C9CBE0;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .brand-logo-name {
     color: #FFFFFF;
   }
+  :root:not([data-theme="light"]) .brand-logo-sn {
+    color: #F2AE35;
+  }
   :root:not([data-theme="light"]) .brand-logo-subtitle {
-    color: #E2E8F0;
+    color: #C9CBE0;
   }
 }
 
@@ -665,7 +673,7 @@
     font-size: 18px;
   }
   .brand-logo-subtitle {
-    font-size: 9.5px;
-    letter-spacing: 0.02em;
+    font-size: 9px;
+    letter-spacing: 0.1em;
   }
 }
