@@ -5,8 +5,8 @@ import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { api, ApiError } from '@/lib/api';
 import { useToast } from '@/contexts/ToastContext';
-import { AuthCard } from '@/components/AuthCard';
-import { Button, ErrorNote, Field } from '@/components/ui';
+import { AuthCard, AuthField, AuthSubmit, authLinkClass } from '@/components/AuthCard';
+import { ErrorNote } from '@/components/ui';
 
 function ResetForm() {
   const router = useRouter();
@@ -43,30 +43,33 @@ function ResetForm() {
   return (
     <AuthCard
       title="Nouveau mot de passe"
-      subtitle="Saisissez le code reçu par email."
+      subtitle="Saisis le code reçu par email et choisis un nouveau mot de passe."
       footer={
-        <Link href="/login" className="underline">
+        <Link href="/login" className={authLinkClass}>
           Retour à la connexion
         </Link>
       }
     >
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
-        <Field
+        <AuthField
           label="Email"
+          icon="mail"
           type="email"
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
-        <Field
+        <AuthField
           label="Code"
+          icon="key"
           required
           autoComplete="one-time-code"
           value={code}
           onChange={(e) => setCode(e.target.value.trim())}
         />
-        <Field
+        <AuthField
           label="Nouveau mot de passe"
+          icon="lock"
           type="password"
           required
           autoComplete="new-password"
@@ -74,9 +77,9 @@ function ResetForm() {
           onChange={(e) => setNewPassword(e.target.value)}
         />
         {error && <ErrorNote message={error} />}
-        <Button type="submit" disabled={busy}>
-          {busy ? 'Enregistrement…' : 'Réinitialiser'}
-        </Button>
+        <AuthSubmit busy={busy} busyLabel="Enregistrement…">
+          Réinitialiser
+        </AuthSubmit>
       </form>
     </AuthCard>
   );

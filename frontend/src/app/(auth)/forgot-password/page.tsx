@@ -4,8 +4,8 @@ import { useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { api, ApiError } from '@/lib/api';
-import { AuthCard } from '@/components/AuthCard';
-import { Button, ErrorNote, Field } from '@/components/ui';
+import { AuthCard, AuthField, AuthSubmit, authLinkClass } from '@/components/AuthCard';
+import { ErrorNote } from '@/components/ui';
 
 export default function ForgotPasswordPage() {
   const router = useRouter();
@@ -34,26 +34,28 @@ export default function ForgotPasswordPage() {
   return (
     <AuthCard
       title="Mot de passe oublié"
-      subtitle="Nous vous envoyons un code de réinitialisation."
+      subtitle="Indique ton email : on t'envoie un code de réinitialisation."
       footer={
-        <Link href="/login" className="underline">
+        <Link href="/login" className={authLinkClass}>
           Retour à la connexion
         </Link>
       }
     >
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
-        <Field
+        <AuthField
           label="Email"
+          icon="mail"
           type="email"
           required
           autoComplete="email"
+          placeholder="fatou@exemple.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
         {error && <ErrorNote message={error} />}
-        <Button type="submit" disabled={busy}>
-          {busy ? 'Envoi…' : 'Envoyer le code'}
-        </Button>
+        <AuthSubmit busy={busy} busyLabel="Envoi…">
+          Envoyer le code
+        </AuthSubmit>
       </form>
     </AuthCard>
   );

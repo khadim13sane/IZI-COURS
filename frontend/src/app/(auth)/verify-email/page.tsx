@@ -6,8 +6,8 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { api, ApiError, storeCsrfToken } from '@/lib/api';
 import { useAuth } from '@/contexts/AuthContext';
 import { useToast } from '@/contexts/ToastContext';
-import { AuthCard } from '@/components/AuthCard';
-import { Button, ErrorNote, Field } from '@/components/ui';
+import { AuthCard, AuthField, AuthSubmit, authLinkClass } from '@/components/AuthCard';
+import { ErrorNote } from '@/components/ui';
 
 function VerifyForm() {
   const router = useRouter();
@@ -55,24 +55,26 @@ function VerifyForm() {
 
   return (
     <AuthCard
-      title="Vérifiez votre email"
-      subtitle="Saisissez le code reçu par email."
+      title="Vérifie ton email"
+      subtitle="Saisis le code reçu par email pour activer ton compte."
       footer={
-        <Link href="/login" className="underline">
+        <Link href="/login" className={authLinkClass}>
           Retour à la connexion
         </Link>
       }
     >
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
-        <Field
+        <AuthField
           label="Email"
+          icon="mail"
           type="email"
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
-        <Field
+        <AuthField
           label="Code de vérification"
+          icon="key"
           required
           inputMode="text"
           autoComplete="one-time-code"
@@ -80,12 +82,17 @@ function VerifyForm() {
           onChange={(e) => setCode(e.target.value.trim())}
         />
         {error && <ErrorNote message={error} />}
-        <Button type="submit" disabled={busy}>
-          {busy ? 'Vérification…' : 'Vérifier'}
-        </Button>
-        <Button type="button" variant="secondary" onClick={resend} disabled={!email}>
+        <AuthSubmit busy={busy} busyLabel="Vérification…">
+          Vérifier
+        </AuthSubmit>
+        <button
+          type="button"
+          onClick={resend}
+          disabled={!email}
+          className="min-h-12 w-full cursor-pointer rounded-xl border border-[#E2E8F0] bg-white px-4 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F8FAFC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E85D3F] disabled:cursor-not-allowed disabled:opacity-50"
+        >
           Renvoyer le code
-        </Button>
+        </button>
       </form>
     </AuthCard>
   );

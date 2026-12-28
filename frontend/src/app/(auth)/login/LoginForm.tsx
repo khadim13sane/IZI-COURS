@@ -5,14 +5,21 @@ import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { api, ApiError } from '@/lib/api';
 import { useAuth } from '@/contexts/AuthContext';
-import { AuthCard, Divider, GoogleButton } from '@/components/AuthCard';
-import { Button, ErrorNote, Field } from '@/components/ui';
+import {
+  AuthCard,
+  AuthField,
+  AuthSubmit,
+  AuthTabs,
+  GoogleSection,
+  authLinkClass,
+} from '@/components/AuthCard';
+import { ErrorNote } from '@/components/ui';
 
 function safeNext(raw: string | null): string {
   return raw && raw.startsWith('/') && !raw.startsWith('//') ? raw : '/dashboard';
 }
 
-function LoginForm() {
+function LoginForm({ googleEnabled }: { googleEnabled: boolean }) {
   const router = useRouter();
   const params = useSearchParams();
   const { refresh } = useAuth();
@@ -54,60 +61,59 @@ function LoginForm() {
 
   return (
     <AuthCard
-      title="Connexion"
-      subtitle="Content de vous revoir."
-      footer={
-        <>
-          Pas encore de compte ?{' '}
-          <Link href="/signup" className="font-medium text-indigo-700 underline">
-            Créer un compte
-          </Link>
-        </>
-      }
+      title="Bon retour"
+      subtitle="Connecte-toi pour continuer."
+      tabs={<AuthTabs active="login" />}
     >
-      <GoogleButton next={next} />
-      <Divider>ou</Divider>
       <form onSubmit={onSubmit} className="flex flex-col gap-4">
-        <Field
+        <AuthField
           label="Email"
+          icon="mail"
           type="email"
           required
           autoComplete="email"
+          placeholder="fatou@exemple.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
         />
-        <Field
+        <AuthField
           label="Mot de passe"
+          icon="lock"
           type="password"
           required
           autoComplete="current-password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
+          aside={
+            <div className="flex justify-end">
+              <Link href="/forgot-password" className={`text-sm ${authLinkClass}`}>
+                Mot de passe oublié ?
+              </Link>
+            </div>
+          }
         />
         {error && <ErrorNote message={error} />}
         {unverified && (
           <Link
             href={`/verify-email?email=${encodeURIComponent(email)}`}
-            className="text-sm text-indigo-700 underline"
+            className={`text-sm ${authLinkClass}`}
           >
             Vérifier mon adresse email
           </Link>
         )}
-        <Button type="submit" disabled={busy}>
-          {busy ? 'Connexion…' : 'Se connecter'}
-        </Button>
-        <Link href="/forgot-password" className="text-center text-sm text-slate-600 underline">
-          Mot de passe oublié ?
-        </Link>
+        <AuthSubmit busy={busy} busyLabel="Connexion…">
+          Se connecter
+        </AuthSubmit>
       </form>
+      <GoogleSection enabled={googleEnabled} next={next} />
     </AuthCard>
   );
 }
 
-export default function LoginClient() {
+export default function LoginClient({ googleEnabled }: { googleEnabled: boolean }) {
   return (
     <Suspense fallback={null}>
-      <LoginForm />
+      <LoginForm googleEnabled={googleEnabled} />
     </Suspense>
   );
 }
