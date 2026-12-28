@@ -2895,3 +2895,16 @@
 :root[data-theme="dark"] .ld-header.is-scrolled-light .ld-header-start { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.7); }
 :root[data-theme="dark"] .ld-header.is-scrolled-light .ld-header-start:hover { background: #FFFFFF; color: #0B1026; }
 :root[data-theme="dark"] .ld-header.is-scrolled-light .brand-logo-name { color: #FFFFFF; }
+
+/* Menu mobile : fond clair (sombre en thème sombre). Le bouton « Se connecter »
+   suit les liens du menu, pas les couleurs de l'en-tête posé sur le bandeau. */
+.ld-header .ld-mobile-drawer .ld-btn.ld-btn--ghost {
+  background: transparent;
+  color: var(--ld-navy);
+  box-shadow: none;
+  border: 1px solid var(--ld-border-subtle);
+}
+.ld-header .ld-mobile-drawer .ld-btn.ld-btn--ghost:hover {
+  background: var(--ld-cream-low);
+  color: var(--ld-navy);
+}
