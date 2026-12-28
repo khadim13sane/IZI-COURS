@@ -63,28 +63,27 @@ export function renderLandingHeader(store) {
       <div class="ld-mobile-drawer" id="ld-mobile-drawer">
         <div class="ld-mobile-drawer-inner">
           <nav class="ld-mobile-nav" aria-label="Navigation mobile">
-            ${NAV_LINKS.map(
-              (l) => `<a href="${l.href}" class="ld-mobile-link" data-ld-scroll="${l.href.slice(1)}">${l.label}</a>`
-            ).join('')}
             <div class="ld-mobile-actions">
+              ${
+                !isLoggedIn
+                  ? renderLandingButton({
+                      label: 'Se connecter',
+                      variant: 'primary',
+                      fullWidth: true,
+                      attrs: 'id="ld-mobile-auth-btn"'
+                    })
+                  : ''
+              }
               ${renderLandingButton({
                 label: 'Voir un aperçu de cours',
                 variant: 'secondary',
                 fullWidth: true,
                 attrs: 'data-open-preview'
               })}
-              ${
-                !isLoggedIn
-                  ? renderLandingButton({
-                      label: 'Se connecter',
-                      variant: 'ghost',
-                      fullWidth: true,
-                      attrs: 'id="ld-mobile-auth-btn"'
-                    })
-                  : ''
-              }
             </div>
-          </nav>
+            ${NAV_LINKS.map(
+              (l) => `<a href="${l.href}" class="ld-mobile-link" data-ld-scroll="${l.href.slice(1)}">${l.label}</a>`
+            ).join('')}
         </div>
       </div>
     </header>

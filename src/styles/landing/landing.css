@@ -2896,15 +2896,34 @@
 :root[data-theme="dark"] .ld-header.is-scrolled-light .ld-header-start:hover { background: #FFFFFF; color: #0B1026; }
 :root[data-theme="dark"] .ld-header.is-scrolled-light .brand-logo-name { color: #FFFFFF; }
 
-/* Menu mobile : fond clair (sombre en thème sombre). Le bouton « Se connecter »
-   suit les liens du menu, pas les couleurs de l'en-tête posé sur le bandeau. */
-.ld-header .ld-mobile-drawer .ld-btn.ld-btn--ghost {
-  background: transparent;
-  color: var(--ld-navy);
-  box-shadow: none;
-  border: 1px solid var(--ld-border-subtle);
+/* Menu mobile : l'en-tête est fixe, donc le menu ne doit jamais dépasser
+   l'écran. Les boutons (Se connecter, aperçu) sont en haut, visibles tout de
+   suite ; le menu défile lui-même sur les petits écrans. */
+.ld-mobile-drawer.is-open .ld-mobile-drawer-inner {
+  max-height: calc(100vh - 72px);
+  max-height: calc(100dvh - 72px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
-.ld-header .ld-mobile-drawer .ld-btn.ld-btn--ghost:hover {
-  background: var(--ld-cream-low);
-  color: var(--ld-navy);
+.ld-mobile-nav {
+  gap: 2px;
+  padding: 14px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+}
+.ld-mobile-actions {
+  margin: 0 0 8px;
+  padding: 0 0 14px;
+  border-top: 0;
+  border-bottom: 1px solid var(--ld-border-subtle);
+  gap: 10px;
+}
+.ld-mobile-actions .ld-btn {
+  min-height: 48px;
+  font-size: 15px;
+}
+.ld-mobile-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
 }
