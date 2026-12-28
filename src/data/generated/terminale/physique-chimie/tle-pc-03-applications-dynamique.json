@@ -17,24 +17,39 @@
   "prerequis": [
     "Cinématique du point : MRUV, MCU et repère de Frenet (Chapitre 1).",
     "Théorème du centre d’inertie (TCI) et méthode des projections (Chapitre 2).",
-    "Trigonométrie ($\u005csin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$)."
+    "Trigonométrie ($\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$, $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$)."
   ],
   "diagnostic_quiz": [
     {
       "question": "Sur un plan incliné d’angle $\\alpha$ par rapport à l’horizontale, quelle est la composante du poids $\\vec{P}$ parallèle à la ligne de plus grande pente ?",
-      "options": ["$mg\\cos\\alpha$", "$mg\\sin\\alpha$", "$mg\\tan\\alpha$", "$\\frac{mg}{\\sin\\alpha}$"],
+      "options": [
+        "$mg\\cos\\alpha$",
+        "$mg\\sin\\alpha$",
+        "$mg\\tan\\alpha$",
+        "$\\frac{mg}{\\sin\\alpha}$"
+      ],
       "correctIndex": 1,
       "explanation": "Lorsque $\\alpha = 0$ (plan horizontal), la composante le long du plan est nulle : c’est donc bien $mg\\sin\\alpha$ (et $mg\\cos\\alpha$ selon la normale)."
     },
     {
       "question": "Pour un projectile en chute libre (sans frottement de l’air), que vaut son vecteur accélération $\\vec{a}$ ?",
-      "options": ["$\\vec{a} = \\vec{0}$", "$\\vec{a} = \\vec{g}$ (constant)", "$\\vec{a} = m\\vec{g}$", "$\\vec{a}$ dépend de la masse $m$"],
+      "options": [
+        "$\\vec{a} = \\vec{0}$",
+        "$\\vec{a} = \\vec{g}$ (constant)",
+        "$\\vec{a} = m\\vec{g}$",
+        "$\\vec{a}$ dépend de la masse $m$"
+      ],
       "correctIndex": 1,
       "explanation": "$m\\vec{a} = m\\vec{g} \\implies \\vec{a} = \\vec{g}$, indépendant de la masse $m$."
     },
     {
       "question": "Au sommet $S$ de la trajectoire parabolique d’un projectile, quelle composante de la vitesse s’annule ?",
-      "options": ["$v_x = 0$", "$v_y = 0$", "$v_x = v_y = 0$", "Aucune"],
+      "options": [
+        "$v_x = 0$",
+        "$v_y = 0$",
+        "$v_x = v_y = 0$",
+        "Aucune"
+      ],
       "correctIndex": 1,
       "explanation": "Au sommet, la tangente est horizontale : $v_y = 0$, mais $v_x = v_0\\cos\\alpha \\neq 0$ !"
     }
@@ -108,6 +123,9 @@
             "conclusion": "Deux angles complémentaires $\\alpha$ et $90^\\circ - \\alpha$ donnent exactement la même portée !"
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-03-tir-parabolique"
       ]
     },
     {
@@ -252,73 +270,133 @@
   "quiz": [
     {
       "question": "Sans frottement sur un plan incliné d’angle $\\alpha$, quelle est l’accélération $a$ d’un solide en descente ?",
-      "options": ["$g\\cos\\alpha$", "$g\\sin\\alpha$", "$mg\\sin\\alpha$", "$g\\tan\\alpha$"],
+      "options": [
+        "$g\\cos\\alpha$",
+        "$g\\sin\\alpha$",
+        "$mg\\sin\\alpha$",
+        "$g\\tan\\alpha$"
+      ],
       "correctIndex": 1,
       "explanation": "$ma = mg\\sin\\alpha \\implies a = g\\sin\\alpha$ (indépendant de la masse $m$)."
     },
     {
       "question": "Pour un projectile lancé depuis le sol, quel angle $\\alpha$ maximise la portée horizontale ?",
-      "options": ["$30^\\circ$", "$45^\\circ$", "$60^\\circ$", "$90^\\circ$"],
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
       "correctIndex": 1,
       "explanation": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$ est maximal pour $\\sin(2\\alpha) = 1 \\iff 2\\alpha = 90^\\circ \\iff \\alpha = 45^\\circ$."
     },
     {
-      "question": "La trajectoire d’un projectile en chute libre ($\u005cvec{v}_0$ non vertical) est :",
-      "options": ["Une droite", "Un arc de cercle", "Un arc de parabole", "Une sinusoïde"],
+      "question": "La trajectoire d’un projectile en chute libre ($\\vec{v}_0$ non vertical) est :",
+      "options": [
+        "Une droite",
+        "Un arc de cercle",
+        "Un arc de parabole",
+        "Une sinusoïde"
+      ],
       "correctIndex": 2,
       "explanation": "$y(x) = -\\frac{g}{2v_0^2\\cos^2\\alpha}x^2 + (\\tan\\alpha)x$ est une équation de parabole."
     },
     {
       "question": "Quelle est la vitesse du projectile au sommet $S$ de sa trajectoire ?",
-      "options": ["$0$", "$v_0\\cos\\alpha$", "$v_0\\sin\\alpha$", "$v_0$"],
+      "options": [
+        "$0$",
+        "$v_0\\cos\\alpha$",
+        "$v_0\\sin\\alpha$",
+        "$v_0$"
+      ],
       "correctIndex": 1,
       "explanation": "Au sommet, $v_y = 0$, mais la composante horizontale reste constante : $v_S = v_x = v_0\\cos\\alpha$."
     },
     {
       "question": "Dans un condensateur plan, quel est le mouvement d’une particule chargée APRÈS la sortie des armatures ?",
-      "options": ["Parabolique", "Circulaire", "Rectiligne uniforme", "Rectiligne uniformément accéléré"],
+      "options": [
+        "Parabolique",
+        "Circulaire",
+        "Rectiligne uniforme",
+        "Rectiligne uniformément accéléré"
+      ],
       "correctIndex": 2,
       "explanation": "En dehors des plaques, $\\vec{E} = \\vec{0}$ (et poids négligeable) : le système est pseudo-isolé, donc MRU."
     },
     {
       "question": "Pour un électron ($q = -e < 0$) dans un champ $\\vec{E}$ dirigé vers le bas, la force électrique $q\\vec{E}$ est dirigée :",
-      "options": ["Vers le bas", "Vers le haut (vers l’armature positive)", "Horizontalement", "Est nulle"],
+      "options": [
+        "Vers le bas",
+        "Vers le haut (vers l’armature positive)",
+        "Horizontalement",
+        "Est nulle"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $q < 0$, $\\vec{F} = q\\vec{E}$ est de sens contraire à $\\vec{E}$, donc attirée par l’armature positive."
     },
     {
       "question": "Pour un pendule conique de longueur $L$, quelle est la vitesse angulaire critique $\\omega_0$ de décollement ?",
-      "options": ["$\\sqrt{gL}$", "$\\sqrt{\\frac{g}{L}}$", "$\\frac{g}{L}$", "$2\\pi\\sqrt{\\frac{L}{g}}$"],
+      "options": [
+        "$\\sqrt{gL}$",
+        "$\\sqrt{\\frac{g}{L}}$",
+        "$\\frac{g}{L}$",
+        "$2\\pi\\sqrt{\\frac{L}{g}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos\\theta = \\frac{g}{L\\omega^2} < 1 \\iff \\omega > \\sqrt{\\frac{g}{L}}$."
     },
     {
       "question": "Si on double la vitesse initiale $v_0$ d’un projectile (à même angle $\\alpha$), la portée $x_P$ est multipliée par :",
-      "options": ["$2$", "$4$", "$\\sqrt{2}$", "$8$"],
+      "options": [
+        "$2$",
+        "$4$",
+        "$\\sqrt{2}$",
+        "$8$"
+      ],
       "correctIndex": 1,
       "explanation": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$ est proportionnelle à $v_0^2$ : $2^2 = 4$."
     },
     {
       "question": "La déflexion $Y$ d’un faisceau d’électrons sur l’écran d’un oscilloscope est proportionnelle à :",
-      "options": ["$U^2$", "$U$", "$1/U$", "$\\sqrt{U}$"],
+      "options": [
+        "$U^2$",
+        "$U$",
+        "$1/U$",
+        "$\\sqrt{U}$"
+      ],
       "correctIndex": 1,
       "explanation": "$Y = \\frac{e\\ell D}{md v_0^2} U$ : c’est pourquoi l’oscilloscope mesure directement les tensions !"
     },
     {
       "question": "Sur un plan incliné d’angle $\\alpha$, la réaction normale $R_N$ (sans force extérieure verticale autre que $\\vec{P}$) vaut :",
-      "options": ["$mg$", "$mg\\cos\\alpha$", "$mg\\sin\\alpha$", "$0$"],
+      "options": [
+        "$mg$",
+        "$mg\\cos\\alpha$",
+        "$mg\\sin\\alpha$",
+        "$0$"
+      ],
       "correctIndex": 1,
       "explanation": "Projection sur la normale au plan : $R_N - mg\\cos\\alpha = 0 \\implies R_N = mg\\cos\\alpha$."
     },
     {
       "question": "Deux projectiles lancés avec la même vitesse $v_0$ sous des angles $30^\\circ$ et $60^\\circ$ ont :",
-      "options": ["La même flèche", "La même portée horizontale", "La même durée de vol", "La même trajectoire"],
+      "options": [
+        "La même flèche",
+        "La même portée horizontale",
+        "La même durée de vol",
+        "La même trajectoire"
+      ],
       "correctIndex": 1,
       "explanation": "$\\sin(60^\\circ) = \\sin(120^\\circ)$, donc ils retombent exactement au même point $x_P$ !"
     },
     {
       "question": "Dans un pendule conique en rotation ($\\theta > 0$), la tension du fil vaut :",
-      "options": ["$T = mg$", "$T = mg\\cos\\theta$", "$T = mL\\omega^2$", "$T = mg\\sin\\theta$"],
+      "options": [
+        "$T = mg$",
+        "$T = mg\\cos\\theta$",
+        "$T = mL\\omega^2$",
+        "$T = mg\\sin\\theta$"
+      ],
       "correctIndex": 2,
       "explanation": "$T\\sin\\theta = m(L\\sin\\theta)\\omega^2 \\implies T = mL\\omega^2$."
     }
@@ -332,20 +410,82 @@
     "Pendule conique : $T = \\frac{mg}{\\cos\\theta} = mL\\omega^2$, $\\cos\\theta = \\frac{g}{L\\omega^2}$ pour $\\omega > \\omega_0 = \\sqrt{\\frac{g}{L}}$."
   ],
   "lexique": [
-    { "terme": "Flèche d’un projectile", "definition": "Altitude maximale $y_S$ atteinte au sommet de la trajectoire parabolique (où $v_y = 0$)." },
-    { "terme": "Portée horizontale", "definition": "Distance horizontale $x_P$ parcourue par le projectile avant de retomber à son altitude de départ." },
-    { "terme": "Champ électrostatique uniforme", "definition": "Champ $\\vec{E}$ constant en direction, sens et norme $E = \\frac{U}{d}$ entre deux plaques parallèles." },
-    { "terme": "Déflexion électrostatique $Y$", "definition": "Déplacement vertical du spot lumineux sur l’écran d’un oscilloscope proportionnel à $U$." },
-    { "terme": "Pendule conique", "definition": "Pendule simple tournant à vitesse angulaire constante $\\omega$ autour d’un axe vertical en décrivant un cône." },
-    { "terme": "Vitesse angulaire critique", "definition": "Seuil $\\omega_0 = \\sqrt{\\frac{g}{L}}$ au-delà duquel le pendule conique s’écarte de la verticale." }
+    {
+      "terme": "Flèche d’un projectile",
+      "definition": "Altitude maximale $y_S$ atteinte au sommet de la trajectoire parabolique (où $v_y = 0$)."
+    },
+    {
+      "terme": "Portée horizontale",
+      "definition": "Distance horizontale $x_P$ parcourue par le projectile avant de retomber à son altitude de départ."
+    },
+    {
+      "terme": "Champ électrostatique uniforme",
+      "definition": "Champ $\\vec{E}$ constant en direction, sens et norme $E = \\frac{U}{d}$ entre deux plaques parallèles."
+    },
+    {
+      "terme": "Déflexion électrostatique $Y$",
+      "definition": "Déplacement vertical du spot lumineux sur l’écran d’un oscilloscope proportionnel à $U$."
+    },
+    {
+      "terme": "Pendule conique",
+      "definition": "Pendule simple tournant à vitesse angulaire constante $\\omega$ autour d’un axe vertical en décrivant un cône."
+    },
+    {
+      "terme": "Vitesse angulaire critique",
+      "definition": "Seuil $\\omega_0 = \\sqrt{\\frac{g}{L}}$ au-delà duquel le pendule conique s’écarte de la verticale."
+    }
   ],
   "flashcards": [
-    { "tag": "Plan incliné", "front": "Comment retenir quelle composante du poids prend $\\sin\\alpha$ et laquelle prend $\\cos\\alpha$ ?", "back": "Tester $\\alpha = 0$ : sur le plan horizontal, la composante le long du plan est $0$ ($\\sin 0 = 0$) et la normale vaut $mg$ ($\\cos 0 = 1$)." },
-    { "tag": "Projectile", "front": "Quelle est la formule de la portée horizontale $x_P$ et pour quel angle est-elle maximale ?", "back": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$, maximale pour $\\alpha = 45^\\circ$." },
-    { "tag": "Sommet", "front": "Que vaut la vitesse au sommet $S$ de la trajectoire parabolique ?", "back": "$v_S = v_0\\cos\\alpha$ (car $v_y = 0$ mais $v_x$ reste constante !)." },
-    { "tag": "Condensateur", "front": "Quelle est la condition pour qu’une particule sorte sans toucher une plaque d’espacement $d$ ?", "back": "$|y_S| < \\frac{d}{2}$ à $x = \\ell$." },
-    { "tag": "Pendule conique", "front": "Quelle relation lie $\\cos\\theta$, $g$, $L$ et $\\omega$ dans un pendule conique ?", "back": "$\\cos\\theta = \\frac{g}{L\\omega^2}$ (avec $T = mL\\omega^2$)." },
-    { "tag": "Poids négligeable", "front": "Pourquoi néglige-t-on le poids d’un électron dans un condensateur ?", "back": "Parce que $mg \\sim 10^{-29}\\text{ N}$ est minuscule devant $eE \\sim 10^{-15}\\text{ N}$." }
+    {
+      "tag": "Plan incliné",
+      "front": "Comment retenir quelle composante du poids prend $\\sin\\alpha$ et laquelle prend $\\cos\\alpha$ ?",
+      "back": "Tester $\\alpha = 0$ : sur le plan horizontal, la composante le long du plan est $0$ ($\\sin 0 = 0$) et la normale vaut $mg$ ($\\cos 0 = 1$)."
+    },
+    {
+      "tag": "Projectile",
+      "front": "Quelle est la formule de la portée horizontale $x_P$ et pour quel angle est-elle maximale ?",
+      "back": "$x_P = \\frac{v_0^2\\sin(2\\alpha)}{g}$, maximale pour $\\alpha = 45^\\circ$."
+    },
+    {
+      "tag": "Sommet",
+      "front": "Que vaut la vitesse au sommet $S$ de la trajectoire parabolique ?",
+      "back": "$v_S = v_0\\cos\\alpha$ (car $v_y = 0$ mais $v_x$ reste constante !)."
+    },
+    {
+      "tag": "Condensateur",
+      "front": "Quelle est la condition pour qu’une particule sorte sans toucher une plaque d’espacement $d$ ?",
+      "back": "$|y_S| < \\frac{d}{2}$ à $x = \\ell$."
+    },
+    {
+      "tag": "Pendule conique",
+      "front": "Quelle relation lie $\\cos\\theta$, $g$, $L$ et $\\omega$ dans un pendule conique ?",
+      "back": "$\\cos\\theta = \\frac{g}{L\\omega^2}$ (avec $T = mL\\omega^2$)."
+    },
+    {
+      "tag": "Poids négligeable",
+      "front": "Pourquoi néglige-t-on le poids d’un électron dans un condensateur ?",
+      "back": "Parce que $mg \\sim 10^{-29}\\text{ N}$ est minuscule devant $eE \\sim 10^{-15}\\text{ N}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-03-tir-parabolique",
+      "titre": "Mouvement d’un projectile dans un champ de pesanteur uniforme g (flèche et portée)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trajectoire parabolique d'un projectile : vecteur vitesse initiale, flèche S et portée P\">\n  <defs>\n    <marker id=\"tpc03Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc03Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc03Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc03Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Tir parabolique dans le champ de pesanteur g (sans frottements) : sommet S et portée P</text>\n\n  <!-- Axes O(72, 236) -->\n  <line x1=\"54\" y1=\"236\" x2=\"466\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc03Dark)\"/>\n  <line x1=\"72\" y1=\"256\" x2=\"72\" y2=\"54\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc03Dark)\"/>\n  <text x=\"470\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"64\" y=\"56\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">z</text>\n\n  <!-- Parabole de O(72, 236) à P(424, 236), sommet S(248, 86) -->\n  <path d=\"M72 236 Q248 -64 424 236\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n\n  <!-- Vecteur v0 -->\n  <line x1=\"72\" y1=\"236\" x2=\"146\" y2=\"112\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#tpc03Red)\"/>\n  <path d=\"M114 236 A42 42 0 0 0 94 200\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"116\" y=\"220\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <text x=\"128\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">v₀</text>\n\n  <!-- Sommet S (flèche) : v horizontal, vz = 0 -->\n  <circle cx=\"248\" cy=\"86\" r=\"5\" fill=\"#0F766E\"/>\n  <line x1=\"248\" y1=\"86\" x2=\"318\" y2=\"86\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tpc03Teal)\"/>\n  <text x=\"248\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">S (v_z = 0)</text>\n  <line x1=\"248\" y1=\"86\" x2=\"248\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"260\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Flèche z_S</text>\n\n  <!-- Champ g -->\n  <line x1=\"398\" y1=\"74\" x2=\"398\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2.2\" marker-end=\"url(#tpc03Dark)\"/>\n  <text x=\"410\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">g</text>\n\n  <!-- Portée P -->\n  <circle cx=\"424\" cy=\"236\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"424\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Portée x_P</text>\n  <text x=\"72\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">O</text>\n\n  <!-- Encadré équations -->\n  <rect x=\"488\" y=\"54\" width=\"212\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"594\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Équations du tir</text>\n  <text x=\"500\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• x(t) = (v₀ cos α) · t</text>\n  <text x=\"500\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z(t) = −½ g t² + (v₀ sin α) t</text>\n  <line x1=\"500\" y1=\"142\" x2=\"686\" y2=\"142\" stroke=\"#CBD5E1\"/>\n  <text x=\"500\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Flèche (v_z = 0) :</text>\n  <text x=\"510\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">z_S = (v₀² sin² α) / (2g)</text>\n  <text x=\"500\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Portée (z = 0) :</text>\n  <text x=\"510\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">x_P = (v₀² sin 2α) / g</text>\n  <text x=\"594\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Portée maximale pour α = 45°</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’accélération a = g est constante et verticale : le mouvement est uniforme sur Ox (vₓ = v₀ cos α) et uniformément varié sur Oz."
+        },
+        {
+          "num": 2,
+          "label": "En éliminant le temps t entre x(t) et z(t), on obtient l’équation cartésienne d’une parabole."
+        }
+      ]
+    }
+  ]
 }

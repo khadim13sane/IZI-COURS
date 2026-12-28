@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est la formule de Thomson donnant la période propre $T_0$ d’un circuit $(L, C)$ idéal ?",
-      "options": ["$T_0 = 2\\pi LC$", "$T_0 = 2\\pi\\sqrt{LC}$", "$T_0 = \\frac{1}{2\\pi\\sqrt{LC}}$", "$T_0 = 2\\pi\\sqrt{\\frac{L}{C}}$"],
+      "options": [
+        "$T_0 = 2\\pi LC$",
+        "$T_0 = 2\\pi\\sqrt{LC}$",
+        "$T_0 = \\frac{1}{2\\pi\\sqrt{LC}}$",
+        "$T_0 = 2\\pi\\sqrt{\\frac{L}{C}}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\omega_0 = \\frac{1}{\\sqrt{LC}} \\implies T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{LC}$."
     },
     {
       "question": "En régime sinusoïdal, quel lien existe entre l’amplitude $U_m$ et la valeur efficace $U$ ?",
-      "options": ["$U = U_m \\sqrt{2}$", "$U = \\frac{U_m}{\\sqrt{2}}$", "$U = 2 U_m$", "$U = \\frac{U_m}{2}$"],
+      "options": [
+        "$U = U_m \\sqrt{2}$",
+        "$U = \\frac{U_m}{\\sqrt{2}}$",
+        "$U = 2 U_m$",
+        "$U = \\frac{U_m}{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "Pour tout signal sinusoïdal, $U = \\frac{U_m}{\\sqrt{2}}$ (et $I = \\frac{I_m}{\\sqrt{2}}$)."
     },
     {
       "question": "À la résonance d’intensité d’un circuit $(R, L, C)$ série, que vaut l’impédance totale $Z$ ?",
-      "options": ["$0$", "$R$ (minimale !)", "$L\\omega_0$", "Infinie"],
+      "options": [
+        "$0$",
+        "$R$ (minimale !)",
+        "$L\\omega_0$",
+        "Infinie"
+      ],
       "correctIndex": 1,
       "explanation": "À la résonance, $L\\omega_0 = \\frac{1}{C\\omega_0}$, donc $Z = \\sqrt{R^2 + 0} = R$ (minimum d’impédance $\\implies$ maximum d’intensité)."
     }
@@ -166,6 +181,9 @@
             "verification": "$U_C = \\frac{I_0}{C\\omega_0} = \\frac{0,50}{10^{-5} \\times 10^3} = 50\\text{ V}$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-10-resonance-rlc"
       ]
     }
   ],
@@ -244,73 +262,133 @@
   "quiz": [
     {
       "question": "Dans un circuit $(L, C)$ idéal, quelle est la relation entre $u_C$ et $i$ ?",
-      "options": ["En phase", "En opposition de phase", "En quadrature de phase ($\\pm\\frac{\\pi}{2}$)", "Déphasés de $\\frac{\\pi}{4}$"],
+      "options": [
+        "En phase",
+        "En opposition de phase",
+        "En quadrature de phase ($\\pm\\frac{\\pi}{2}$)",
+        "Déphasés de $\\frac{\\pi}{4}$"
+      ],
       "correctIndex": 2,
       "explanation": "$i = C\\dot{u}_C$ : lorsque $u_C$ est maximale, $i = 0$, et inversement (quadrature)."
     },
     {
       "question": "Si on multiplie la capacité $C$ par $4$ dans un circuit $(L, C)$, la période propre $T_0$ est :",
-      "options": ["Multipliée par $4$", "Multipliée par $2$", "Divisée par $2$", "Inchangée"],
+      "options": [
+        "Multipliée par $4$",
+        "Multipliée par $2$",
+        "Divisée par $2$",
+        "Inchangée"
+      ],
       "correctIndex": 1,
       "explanation": "$T_0 = 2\\pi\\sqrt{LC} \\implies \\sqrt{4} = 2$."
     },
     {
       "question": "Qu’est-ce qui cause l’amortissement des oscillations dans un circuit $(R, L, C)$ libre ?",
-      "options": ["La capacité $C$", "L’inductance $L$", "La dissipation d’énergie par effet Joule dans les résistances", "Le champ magnétique terrestre"],
+      "options": [
+        "La capacité $C$",
+        "L’inductance $L$",
+        "La dissipation d’énergie par effet Joule dans les résistances",
+        "Le champ magnétique terrestre"
+      ],
       "correctIndex": 2,
       "explanation": "$\\frac{dE_T}{dt} = -R_t i^2 \\le 0$ : l’effet Joule dissipe l’énergie."
     },
     {
       "question": "Dans un circuit $(R, L, C)$ forcé, lorsque $L\\omega > \\frac{1}{C\\omega}$, le circuit est dit :",
-      "options": ["Capacitif ($\\varphi < 0$)", "Inductif ($\\varphi > 0$, $u$ en avance sur $i$)", "Résistif ($\\varphi = 0$)", "En court-circuit"],
+      "options": [
+        "Capacitif ($\\varphi < 0$)",
+        "Inductif ($\\varphi > 0$, $u$ en avance sur $i$)",
+        "Résistif ($\\varphi = 0$)",
+        "En court-circuit"
+      ],
       "correctIndex": 1,
       "explanation": "$\\tan\\varphi = \\frac{L\\omega - 1/(C\\omega)}{R} > 0 \\implies \\varphi > 0$ (circuit inductif)."
     },
     {
       "question": "À la résonance d’intensité, quel est le déphasage $\\varphi$ entre $u(t)$ et $i(t)$ ?",
-      "options": ["$\\frac{\\pi}{2}$", "$-\\frac{\\pi}{2}$", "$0$ (en phase)", "$\\pi$"],
+      "options": [
+        "$\\frac{\\pi}{2}$",
+        "$-\\frac{\\pi}{2}$",
+        "$0$ (en phase)",
+        "$\\pi$"
+      ],
       "correctIndex": 2,
       "explanation": "À la résonance, $L\\omega_0 = \\frac{1}{C\\omega_0} \\implies \\tan\\varphi = 0 \\implies \\varphi = 0$."
     },
     {
       "question": "À la résonance, que vaut le rapport $\\frac{U_C}{U}$ ?",
-      "options": ["$1$", "$Q$ (facteur de qualité)", "$R$", "$1/Q$"],
+      "options": [
+        "$1$",
+        "$Q$ (facteur de qualité)",
+        "$R$",
+        "$1/Q$"
+      ],
       "correctIndex": 1,
       "explanation": "$U_C = \\frac{I_0}{C\\omega_0} = \\frac{U}{R C \\omega_0} = Q \\cdot U$ (phénomène de surtension si $Q > 1$)."
     },
     {
       "question": "Aux fréquences limites $N_1$ et $N_2$ de la bande passante à $-3\\text{ dB}$, l’intensité efficace vaut :",
-      "options": ["$\\frac{I_0}{2}$", "$\\frac{I_0}{\\sqrt{2}}$", "$0,63\\,I_0$", "$I_0$"],
+      "options": [
+        "$\\frac{I_0}{2}$",
+        "$\\frac{I_0}{\\sqrt{2}}$",
+        "$0,63\\,I_0$",
+        "$I_0$"
+      ],
       "correctIndex": 1,
       "explanation": "La bande passante correspond à $I \\ge \\frac{I_0}{\\sqrt{2}}$ (puissance moyenne $\\ge \\frac{P_{\\max}}{2}$)."
     },
     {
       "question": "Comment varie la largeur de la bande passante $\\Delta N = \\frac{R}{2\\pi L}$ si l’on diminue $R$ ?",
-      "options": ["Elle augmente", "Elle diminue (la résonance devient plus aiguë / sélective)", "Elle reste constante", "Elle devient infinie"],
+      "options": [
+        "Elle augmente",
+        "Elle diminue (la résonance devient plus aiguë / sélective)",
+        "Elle reste constante",
+        "Elle devient infinie"
+      ],
       "correctIndex": 1,
       "explanation": "Plus $R$ est petite, plus $\\Delta N$ est étroite et plus le facteur de qualité $Q$ est élevé."
     },
     {
       "question": "Quelle est l’expression de la puissance active moyenne $P$ consommée par un circuit $(R, L, C)$ ?",
-      "options": ["$U I$", "$U I \\cos\\varphi = R I^2$", "$Z I^2$", "$U I \\sin\\varphi$"],
+      "options": [
+        "$U I$",
+        "$U I \\cos\\varphi = R I^2$",
+        "$Z I^2$",
+        "$U I \\sin\\varphi$"
+      ],
       "correctIndex": 1,
       "explanation": "$P = U I \\cos\\varphi = R I^2$ (en watts)."
     },
     {
       "question": "Dans un circuit $(L, C)$ idéal, lorsque $u_C = 0$, où se trouve toute l’énergie du circuit ?",
-      "options": ["Dans le condensateur", "Sous forme magnétique dans la bobine ($E_m = \\frac{1}{2} L I_m^2$)", "Elle est nulle", "Dissipée en chaleur"],
+      "options": [
+        "Dans le condensateur",
+        "Sous forme magnétique dans la bobine ($E_m = \\frac{1}{2} L I_m^2$)",
+        "Elle est nulle",
+        "Dissipée en chaleur"
+      ],
       "correctIndex": 1,
       "explanation": "À $u_C = 0$, $E_e = 0$ et $i = \\pm I_m$, donc $E_T = E_m = \\frac{1}{2} L I_m^2$."
     },
     {
       "question": "Quelle est la période des oscillations de l’ÉNERGIE $E_e(t)$ par rapport à $T_0$ ?",
-      "options": ["$T_0$", "$\\frac{T_0}{2}$", "$2 T_0$", "$\\frac{T_0}{4}$"],
+      "options": [
+        "$T_0$",
+        "$\\frac{T_0}{2}$",
+        "$2 T_0$",
+        "$\\frac{T_0}{4}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\cos^2(\\omega_0 t) = \\frac{1 + \\cos(2\\omega_0 t)}{2}$ oscille à la pulsation $2\\omega_0$, donc de période $\\frac{T_0}{2}$ !"
     },
     {
       "question": "Comment calcule-t-on $|\\varphi|$ à partir d’un décalage horaire $\\Delta t$ lu sur un oscilloscope de période $T$ ?",
-      "options": ["$\\frac{\\Delta t}{T}$", "$2\\pi \\frac{\\Delta t}{T}$", "$\\pi \\frac{\\Delta t}{T}$", "$2\\pi \\frac{T}{\\Delta t}$"],
+      "options": [
+        "$\\frac{\\Delta t}{T}$",
+        "$2\\pi \\frac{\\Delta t}{T}$",
+        "$\\pi \\frac{\\Delta t}{T}$",
+        "$2\\pi \\frac{T}{\\Delta t}$"
+      ],
       "correctIndex": 1,
       "explanation": "Une période $T$ correspond à $2\\pi\\text{ rad}$, donc $|\\varphi| = 2\\pi\\frac{\\Delta t}{T}$."
     }
@@ -324,20 +402,82 @@
     "Sélectivité : $\\Delta N = \\frac{R}{2\\pi L}$, $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R} = \\frac{U_C}{U}$ (surtension si $Q > 1$)."
   ],
   "lexique": [
-    { "terme": "Formule de Thomson", "definition": "Expression de la période propre d’un oscillateur $(L, C)$ : $T_0 = 2\\pi\\sqrt{LC}$." },
-    { "terme": "Impédance $Z$", "definition": "Rapport $Z = \\frac{U}{I}$ (en ohms $\\Omega$) généralisant la résistance en régime sinusoïdal." },
-    { "terme": "Déphasage $\\varphi$", "definition": "Avance de phase de la tension $u(t)$ par rapport à l’intensité $i(t)$ ($\\varphi = \\varphi_u - \\varphi_i$)." },
-    { "terme": "Résonance d’intensité", "definition": "Maximum de $I$ obtenu pour $N = N_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ ($Z = R$, $\\varphi = 0$)." },
-    { "terme": "Bande passante $\\Delta N$", "definition": "Largeur de l’intervalle des fréquences où $I \\ge \\frac{I_0}{\\sqrt{2}}$ : $\\Delta N = \\frac{R}{2\\pi L}$." },
-    { "terme": "Facteur de qualité $Q$", "definition": "Grandeur sans unité $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R}$ mesurant la sélectivité et la surtension." }
+    {
+      "terme": "Formule de Thomson",
+      "definition": "Expression de la période propre d’un oscillateur $(L, C)$ : $T_0 = 2\\pi\\sqrt{LC}$."
+    },
+    {
+      "terme": "Impédance $Z$",
+      "definition": "Rapport $Z = \\frac{U}{I}$ (en ohms $\\Omega$) généralisant la résistance en régime sinusoïdal."
+    },
+    {
+      "terme": "Déphasage $\\varphi$",
+      "definition": "Avance de phase de la tension $u(t)$ par rapport à l’intensité $i(t)$ ($\\varphi = \\varphi_u - \\varphi_i$)."
+    },
+    {
+      "terme": "Résonance d’intensité",
+      "definition": "Maximum de $I$ obtenu pour $N = N_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ ($Z = R$, $\\varphi = 0$)."
+    },
+    {
+      "terme": "Bande passante $\\Delta N$",
+      "definition": "Largeur de l’intervalle des fréquences où $I \\ge \\frac{I_0}{\\sqrt{2}}$ : $\\Delta N = \\frac{R}{2\\pi L}$."
+    },
+    {
+      "terme": "Facteur de qualité $Q$",
+      "definition": "Grandeur sans unité $Q = \\frac{N_0}{\\Delta N} = \\frac{L\\omega_0}{R}$ mesurant la sélectivité et la surtension."
+    }
   ],
   "flashcards": [
-    { "tag": "Thomson", "front": "Quelles sont $\\omega_0$ et $T_0$ pour un circuit $(L, C)$ idéal ?", "back": "$\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et $T_0 = 2\\pi\\sqrt{LC}$." },
-    { "tag": "Impédance", "front": "Quelle est la formule de l’impédance $Z$ d’un circuit $(R, L, C)$ série ?", "back": "$Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}$." },
-    { "tag": "Résonance", "front": "Que valent $Z$, $I_0$ et $\\varphi$ à la résonance d’intensité ?", "back": "$Z = R$, $I_0 = \\frac{U}{R}$ et $\\varphi = 0$." },
-    { "tag": "Surtension", "front": "Comment s’exprime $U_C$ à la résonance en fonction de $Q$ et $U$ ?", "back": "$U_C = U_L = Q \\cdot U$ (avec $Q = \\frac{L\\omega_0}{R}$)." },
-    { "tag": "Énergie", "front": "Quelle est la période de l’énergie électrique $E_e(t)$ dans un circuit $(L, C)$ ?", "back": "$\\frac{T_0}{2}$ (elle atteint son maximum $2$ fois par période $T_0$ !)." },
-    { "tag": "Puissance", "front": "Quelle formule relie $P$, $U$, $I$ et $\\cos\\varphi$ ?", "back": "$P = U I \\cos\\varphi = R I^2$." }
+    {
+      "tag": "Thomson",
+      "front": "Quelles sont $\\omega_0$ et $T_0$ pour un circuit $(L, C)$ idéal ?",
+      "back": "$\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et $T_0 = 2\\pi\\sqrt{LC}$."
+    },
+    {
+      "tag": "Impédance",
+      "front": "Quelle est la formule de l’impédance $Z$ d’un circuit $(R, L, C)$ série ?",
+      "back": "$Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2}$."
+    },
+    {
+      "tag": "Résonance",
+      "front": "Que valent $Z$, $I_0$ et $\\varphi$ à la résonance d’intensité ?",
+      "back": "$Z = R$, $I_0 = \\frac{U}{R}$ et $\\varphi = 0$."
+    },
+    {
+      "tag": "Surtension",
+      "front": "Comment s’exprime $U_C$ à la résonance en fonction de $Q$ et $U$ ?",
+      "back": "$U_C = U_L = Q \\cdot U$ (avec $Q = \\frac{L\\omega_0}{R}$)."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Quelle est la période de l’énergie électrique $E_e(t)$ dans un circuit $(L, C)$ ?",
+      "back": "$\\frac{T_0}{2}$ (elle atteint son maximum $2$ fois par période $T_0$ !)."
+    },
+    {
+      "tag": "Puissance",
+      "front": "Quelle formule relie $P$, $U$, $I$ et $\\cos\\varphi$ ?",
+      "back": "$P = U I \\cos\\varphi = R I^2$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-10-resonance-rlc",
+      "titre": "Courbes de résonance d’intensité I(N) d’un circuit (R, L, C) série et bande passante",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes de résonance d'intensité d'un circuit RLC série et bande passante à -3 dB\">\n  <defs>\n    <marker id=\"tpc10Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Résonance d’intensité en circuit (R, L, C) forcé : fréquence N₀, bande passante ΔN et facteur Q</text>\n\n  <!-- Axes -->\n  <line x1=\"64\" y1=\"242\" x2=\"434\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc10Dark)\"/>\n  <line x1=\"84\" y1=\"258\" x2=\"84\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc10Dark)\"/>\n  <text x=\"438\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">N (Hz)</text>\n  <text x=\"76\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I (A)</text>\n\n  <!-- Courbe R1 faible (résonance aiguë, pic en x=240, y=72) -->\n  <path d=\"M96 238 C164 234 196 200 218 118 C228 82 234 72 240 72 C246 72 252 82 262 118 C284 200 326 232 414 238\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"276\" y=\"78\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">R₁ faible (aiguë)</text>\n\n  <!-- Courbe R2 grande (résonance floue, pic en x=240, y=172) -->\n  <path d=\"M96 238 C156 234 198 172 240 172 C282 172 330 232 414 238\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n  <text x=\"336\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">R₂ élevée (floue)</text>\n\n  <!-- Fréquence N0 -->\n  <line x1=\"240\" y1=\"72\" x2=\"240\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"240\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">N₀</text>\n\n  <!-- Niveau I_max / sqrt(2) en y = 122 : coupe R1 en x=216 (N1) et x=264 (N2) -->\n  <line x1=\"84\" y1=\"122\" x2=\"264\" y2=\"122\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"216\" y1=\"122\" x2=\"216\" y2=\"242\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"264\" y1=\"122\" x2=\"264\" y2=\"242\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"216\" y1=\"122\" x2=\"264\" y2=\"122\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"78\" y=\"126\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">I₀/√2</text>\n  <text x=\"216\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">N₁</text>\n  <text x=\"264\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">N₂</text>\n  <text x=\"292\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">ΔN = N₂ − N₁</text>\n\n  <!-- Encadré formules résonance -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">À la résonance (N = N₀)</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• L·C·ω₀² = 1  ⇒  N₀ = 1/(2π√LC)</text>\n  <text x=\"476\" y=\"130\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Impédance minimale : Z = R</text>\n  <text x=\"476\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• u et i en phase : φ = 0</text>\n  <text x=\"476\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Intensité max : I₀ = U / R</text>\n  <line x1=\"476\" y1=\"190\" x2=\"684\" y2=\"190\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Bande passante : ΔN = R / (2πL)</text>\n  <text x=\"476\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• Facteur de qualité : Q = N₀ / ΔN</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À la résonance, la bobine et le condensateur se compensent (Lω₀ = 1/Cω₀) : le circuit se comporte comme une résistance pure R."
+        },
+        {
+          "num": 2,
+          "label": "Plus la résistance R est faible, plus le facteur de qualité Q est grand (surtension aux bornes de C ou L : U_C = Q · U)."
+        }
+      ]
+    }
+  ]
 }

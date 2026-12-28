@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Un conducteur rectiligne de longueur $\\ell = 20\\text{ cm}$ parcouru par $I = 5\\text{ A}$ est placé perpendiculairement dans $B = 0,4\\text{ T}$. Quelle est l’intensité de la force de Laplace ?",
-      "options": ["$40\\text{ N}$", "$0,4\\text{ N}$", "$4\\text{ N}$", "$0,04\\text{ N}$"],
+      "options": [
+        "$40\\text{ N}$",
+        "$0,4\\text{ N}$",
+        "$4\\text{ N}$",
+        "$0,04\\text{ N}$"
+      ],
       "correctIndex": 1,
       "explanation": "$F = I\\ell B\\sin 90^\\circ = 5 \\times 0,20 \\times 0,4 = 0,4\\text{ N}$."
     },
     {
       "question": "Que vaut la force de Laplace si le conducteur est parallèle aux lignes de champ $\\vec{B}$ ?",
-      "options": ["$I\\ell B$", "$0\\text{ N}$", "$-I\\ell B$", "Maximale"],
+      "options": [
+        "$I\\ell B$",
+        "$0\\text{ N}$",
+        "$-I\\ell B$",
+        "Maximale"
+      ],
       "correctIndex": 1,
       "explanation": "$\\sin 0^\\circ = 0$, donc $\\vec{F} = \\vec{0}$."
     },
     {
       "question": "Dans un conducteur où $\\vec{B}$ est uniforme, où s’applique la force de Laplace résultante ?",
-      "options": ["À l’extrémité d’entrée du courant", "Au milieu de la portion plongée dans $\\vec{B}$", "Au centre de la Terre", "À l’extrémité de sortie"],
+      "options": [
+        "À l’extrémité d’entrée du courant",
+        "Au milieu de la portion plongée dans $\\vec{B}$",
+        "Au centre de la Terre",
+        "À l’extrémité de sortie"
+      ],
       "correctIndex": 1,
       "explanation": "La force étant répartie uniformément sur la portion $\\ell$ plongée dans $\\vec{B}$, sa résultante s’applique en son MILIEU."
     }
@@ -106,6 +121,9 @@
           ],
           "attention": "Lisez très attentivement l’énoncé sur des rails inclinés : $\\vec{B}$ perpendiculaire aux rails donne $F = mg\\sin\\alpha$, tandis que $\\vec{B}$ vertical donne $F = mg\\tan\\alpha$ !"
         }
+      ],
+      "schema_ids": [
+        "tle-pc-07-rails-laplace"
       ]
     },
     {
@@ -245,73 +263,133 @@
   "quiz": [
     {
       "question": "Quelle est l’expression vectorielle de la loi de Laplace ?",
-      "options": ["$\\vec{F} = I\\,\\vec{B} \\wedge \\vec{\\ell}$", "$\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$", "$\\vec{F} = I\\,\\vec{\\ell} \\cdot \\vec{B}$", "$\\vec{F} = \\frac{I\\vec{\\ell}}{B}$"],
+      "options": [
+        "$\\vec{F} = I\\,\\vec{B} \\wedge \\vec{\\ell}$",
+        "$\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$",
+        "$\\vec{F} = I\\,\\vec{\\ell} \\cdot \\vec{B}$",
+        "$\\vec{F} = \\frac{I\\vec{\\ell}}{B}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$."
     },
     {
       "question": "Deux fils parallèles parcourus par des courants de MÊME sens :",
-      "options": ["Se repoussent", "S’attirent", "N’interagissent pas", "Tournent"],
+      "options": [
+        "Se repoussent",
+        "S’attirent",
+        "N’interagissent pas",
+        "Tournent"
+      ],
       "correctIndex": 1,
       "explanation": "Courants de même sens $\\implies$ attraction ; courants de sens contraires $\\implies$ répulsion."
     },
     {
       "question": "Si l’on inverse à la fois le sens du courant $I$ et le sens de $\\vec{B}$, la force de Laplace :",
-      "options": ["Change de sens", "Reste inchangée", "S’annule", "Double"],
+      "options": [
+        "Change de sens",
+        "Reste inchangée",
+        "S’annule",
+        "Double"
+      ],
       "correctIndex": 1,
       "explanation": "$(-I\\vec{\\ell}) \\wedge (-\\vec{B}) = +I\\,\\vec{\\ell} \\wedge \\vec{B}$."
     },
     {
       "question": "Sur des rails inclinés d’angle $\\alpha$ dans un champ $\\vec{B}$ VERTICAL, la condition d’équilibre sans frottement est :",
-      "options": ["$I\\ell B = mg\\sin\\alpha$", "$I\\ell B = mg\\tan\\alpha$", "$I\\ell B = mg\\cos\\alpha$", "$I\\ell B = mg$"],
+      "options": [
+        "$I\\ell B = mg\\sin\\alpha$",
+        "$I\\ell B = mg\\tan\\alpha$",
+        "$I\\ell B = mg\\cos\\alpha$",
+        "$I\\ell B = mg$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{F}$ est horizontale : $F\\cos\\alpha = mg\\sin\\alpha \\implies F = mg\\tan\\alpha$."
     },
     {
       "question": "Quel est le moment moteur $\\mathcal{M}$ d’une roue de Barlow de rayon $R$ ?",
-      "options": ["$I B R$", "$I B R^2$", "$\\frac{1}{2} I B R^2$", "$2 I B R^2$"],
+      "options": [
+        "$I B R$",
+        "$I B R^2$",
+        "$\\frac{1}{2} I B R^2$",
+        "$2 I B R^2$"
+      ],
       "correctIndex": 2,
       "explanation": "$F = IRB$ s’applique au milieu du rayon (bras de levier $R/2$), donc $\\mathcal{M} = \\frac{1}{2} I B R^2$."
     },
     {
       "question": "Contrairement à la force magnétique de Lorentz sur une particule libre, la force de Laplace sur une tige mobile :",
-      "options": ["Ne travaille jamais", "Peut travailler ($W = I\\ell B d = I\\,\\Delta\\Phi$)", "Est toujours nulle", "Ne dépend pas de $I$"],
+      "options": [
+        "Ne travaille jamais",
+        "Peut travailler ($W = I\\ell B d = I\\,\\Delta\\Phi$)",
+        "Est toujours nulle",
+        "Ne dépend pas de $I$"
+      ],
       "correctIndex": 1,
       "explanation": "La tige se déplace dans le sens de $\\vec{F}$, donc la force de Laplace fournit un travail moteur $W = I\\ell B d$ !"
     },
     {
       "question": "Dans une balance de Cotton à bras égaux, $B$ est donnée par :",
-      "options": ["$B = \\frac{I\\ell}{m'g}$", "$B = \\frac{m'g}{I\\ell}$", "$B = m'g I\\ell$", "$B = \\frac{m'}{I\\ell}$"],
+      "options": [
+        "$B = \\frac{I\\ell}{m'g}$",
+        "$B = \\frac{m'g}{I\\ell}$",
+        "$B = m'g I\\ell$",
+        "$B = \\frac{m'}{I\\ell}$"
+      ],
       "correctIndex": 1,
       "explanation": "$I\\ell B = m'g \\implies B = \\frac{m'g}{I\\ell}$."
     },
     {
       "question": "La force de Laplace est la résultante microscopique des forces de :",
-      "options": ["Gravitation", "Lorentz sur les porteurs de charge", "Frottement", "Coulomb"],
+      "options": [
+        "Gravitation",
+        "Lorentz sur les porteurs de charge",
+        "Frottement",
+        "Coulomb"
+      ],
       "correctIndex": 1,
       "explanation": "Elle résulte de la somme des forces de Lorentz $q\\vec{v} \\wedge \\vec{B}$ transmises au conducteur."
     },
     {
       "question": "Si un conducteur fait un angle de $30^\\circ$ avec $\\vec{B}$, sa norme $F$ vaut :",
-      "options": ["$I\\ell B$", "$0,5\\,I\\ell B$", "$0,866\\,I\\ell B$", "$0$"],
+      "options": [
+        "$I\\ell B$",
+        "$0,5\\,I\\ell B$",
+        "$0,866\\,I\\ell B$",
+        "$0$"
+      ],
       "correctIndex": 1,
       "explanation": "$F = I\\ell B \\sin 30^\\circ = 0,5\\,I\\ell B$."
     },
     {
       "question": "Quelle longueur $\\ell$ utilise-t-on dans $F = I\\ell B$ si seule une partie du fil baigne dans $\\vec{B}$ ?",
-      "options": ["La longueur totale du fil", "Uniquement la longueur plongée dans $\\vec{B}$", "La moitié du fil", "Le diamètre du fil"],
+      "options": [
+        "La longueur totale du fil",
+        "Uniquement la longueur plongée dans $\\vec{B}$",
+        "La moitié du fil",
+        "Le diamètre du fil"
+      ],
       "correctIndex": 1,
       "explanation": "Là où $\\vec{B} = \\vec{0}$, la force est nulle : seule compte la longueur $\\ell$ dans le champ."
     },
     {
       "question": "Pour une tige suspendue entièrement plongée dans $\\vec{B}$ horizontal, $\\tan\\theta$ vaut :",
-      "options": ["$\\frac{mg}{ILB}$", "$\\frac{ILB}{mg}$", "$\\frac{ILB}{2mg}$", "$\\frac{2ILB}{mg}$"],
+      "options": [
+        "$\\frac{mg}{ILB}$",
+        "$\\frac{ILB}{mg}$",
+        "$\\frac{ILB}{2mg}$",
+        "$\\frac{2ILB}{mg}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{P}$ et $\\vec{F}$ ont le même bras de levier $L/2$, donc $\\tan\\theta = \\frac{F}{P} = \\frac{ILB}{mg}$."
     },
     {
       "question": "Dans un haut-parleur électrodynamique, le champ magnétique de l’aimant est :",
-      "options": ["Uniforme vertical", "Radial", "Nul", "Alternatif"],
+      "options": [
+        "Uniforme vertical",
+        "Radial",
+        "Nul",
+        "Alternatif"
+      ],
       "correctIndex": 1,
       "explanation": "Le champ radial est toujours perpendiculaire aux spires de la bobine, assurant une force axiale $F = B L i(t)$."
     }
@@ -325,20 +403,82 @@
     "Roue de Barlow : $\\mathcal{M} = \\frac{1}{2} I B R^2$, $\\mathcal{P} = \\mathcal{M}\\omega$. Deux courants parallèles de même sens s’attirent."
   ],
   "lexique": [
-    { "terme": "Force de Laplace", "definition": "Force électromagnétique $\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$ exercée par un champ magnétique sur un conducteur parcouru par un courant." },
-    { "terme": "Rails de Laplace", "definition": "Dispositif expérimental où une tige conductrice mobile glisse sous l’action de la force de Laplace." },
-    { "terme": "Balance de Cotton", "definition": "Balance électromagnétique permettant de mesurer précisément l’intensité $B$ d’un champ magnétique." },
-    { "terme": "Roue de Barlow", "definition": "Premier moteur électrique homopolaire reposant sur le moment $\\mathcal{M} = \\frac{1}{2}IBR^2$." },
-    { "terme": "Théorème des moments", "definition": "Condition d’équilibre d’un solide en rotation autour d’un axe fixe : $\\sum \\mathcal{M}_\\Delta(\\vec{F}) = 0$." },
-    { "terme": "Flux coupé", "definition": "Flux magnétique $\\Delta\\Phi = B\\ell d$ balayé par une tige lors de son déplacement $d$." }
+    {
+      "terme": "Force de Laplace",
+      "definition": "Force électromagnétique $\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$ exercée par un champ magnétique sur un conducteur parcouru par un courant."
+    },
+    {
+      "terme": "Rails de Laplace",
+      "definition": "Dispositif expérimental où une tige conductrice mobile glisse sous l’action de la force de Laplace."
+    },
+    {
+      "terme": "Balance de Cotton",
+      "definition": "Balance électromagnétique permettant de mesurer précisément l’intensité $B$ d’un champ magnétique."
+    },
+    {
+      "terme": "Roue de Barlow",
+      "definition": "Premier moteur électrique homopolaire reposant sur le moment $\\mathcal{M} = \\frac{1}{2}IBR^2$."
+    },
+    {
+      "terme": "Théorème des moments",
+      "definition": "Condition d’équilibre d’un solide en rotation autour d’un axe fixe : $\\sum \\mathcal{M}_\\Delta(\\vec{F}) = 0$."
+    },
+    {
+      "terme": "Flux coupé",
+      "definition": "Flux magnétique $\\Delta\\Phi = B\\ell d$ balayé par une tige lors de son déplacement $d$."
+    }
   ],
   "flashcards": [
-    { "tag": "Formule", "front": "Quelle est la loi de Laplace (vecteur et norme) ?", "back": "$\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$ et $F = I\\ell B |\\sin\\alpha|$." },
-    { "tag": "Piège rails", "front": "Sur rails inclinés ($\\alpha$), quelle différence entre $\\vec{B} \\perp$ rails et $\\vec{B}$ vertical ?", "back": "$\\vec{B} \\perp$ rails $\\implies F = mg\\sin\\alpha$ ; $\\vec{B}$ vertical $\\implies F = mg\\tan\\alpha$." },
-    { "tag": "Point d’application", "front": "Où s’applique $\\vec{F}$ si seule la moitié inférieure d’une tige baigne dans $\\vec{B}$ ?", "back": "Au milieu de la moitié inférieure (à $3L/4$ du haut), et NON au milieu $G$ de la tige !" },
-    { "tag": "Barlow", "front": "Quel est le moment moteur de la roue de Barlow ?", "back": "$\\mathcal{M} = \\frac{1}{2} I B R^2$." },
-    { "tag": "Cotton", "front": "Comment la balance de Cotton mesure-t-elle $B$ ?", "back": "Par équilibre des moments : $I\\ell B = m'g \\implies B = \\frac{m'g}{I\\ell}$." },
-    { "tag": "Fils parallèles", "front": "Deux fils parallèles parcourus par des courants de sens opposés s’attirent-ils ?", "back": "NON, ils se repoussent (ils s’attirent quand les courants sont de même sens)." }
+    {
+      "tag": "Formule",
+      "front": "Quelle est la loi de Laplace (vecteur et norme) ?",
+      "back": "$\\vec{F} = I\\,\\vec{\\ell} \\wedge \\vec{B}$ et $F = I\\ell B |\\sin\\alpha|$."
+    },
+    {
+      "tag": "Piège rails",
+      "front": "Sur rails inclinés ($\\alpha$), quelle différence entre $\\vec{B} \\perp$ rails et $\\vec{B}$ vertical ?",
+      "back": "$\\vec{B} \\perp$ rails $\\implies F = mg\\sin\\alpha$ ; $\\vec{B}$ vertical $\\implies F = mg\\tan\\alpha$."
+    },
+    {
+      "tag": "Point d’application",
+      "front": "Où s’applique $\\vec{F}$ si seule la moitié inférieure d’une tige baigne dans $\\vec{B}$ ?",
+      "back": "Au milieu de la moitié inférieure (à $3L/4$ du haut), et NON au milieu $G$ de la tige !"
+    },
+    {
+      "tag": "Barlow",
+      "front": "Quel est le moment moteur de la roue de Barlow ?",
+      "back": "$\\mathcal{M} = \\frac{1}{2} I B R^2$."
+    },
+    {
+      "tag": "Cotton",
+      "front": "Comment la balance de Cotton mesure-t-elle $B$ ?",
+      "back": "Par équilibre des moments : $I\\ell B = m'g \\implies B = \\frac{m'g}{I\\ell}$."
+    },
+    {
+      "tag": "Fils parallèles",
+      "front": "Deux fils parallèles parcourus par des courants de sens opposés s’attirent-ils ?",
+      "back": "NON, ils se repoussent (ils s’attirent quand les courants sont de même sens)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-07-rails-laplace",
+      "titre": "Expérience des rails de Laplace et expression de la force électromagnétique F = I·ℓ ∧ B",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Expérience des rails de Laplace et force électromagnétique F = I l vectoriel B\">\n  <defs>\n    <marker id=\"tpc07Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc07Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc07Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Rails de Laplace : une tige parcourue par I dans un champ B subit la force F = I · MN ∧ B</text>\n\n  <!-- Générateur à gauche -->\n  <rect x=\"34\" y=\"114\" width=\"54\" height=\"64\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"61\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">G</text>\n  <text x=\"61\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"61\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">−</text>\n\n  <!-- Deux rails horizontaux -->\n  <line x1=\"88\" y1=\"118\" x2=\"416\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"88\" y1=\"210\" x2=\"416\" y2=\"210\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I →</text>\n\n  <!-- Zone champ B (vertical vers le haut ⊙) -->\n  <rect x=\"196\" y=\"84\" width=\"176\" height=\"160\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"222\" cy=\"104\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/><circle cx=\"222\" cy=\"104\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"238\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">B (⊙ sortant)</text>\n\n  <!-- Tige mobile MN en x=268 -->\n  <line x1=\"268\" y1=\"112\" x2=\"268\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"268\" y1=\"138\" x2=\"268\" y2=\"184\" stroke=\"#F2AE35\" stroke-width=\"2.6\" marker-end=\"url(#tpc07Red)\"/>\n  <text x=\"268\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">M</text>\n  <text x=\"268\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">N</text>\n  <text x=\"256\" y=\"168\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I (ℓ)</text>\n\n  <!-- Force de Laplace F vers la droite -->\n  <line x1=\"272\" y1=\"164\" x2=\"364\" y2=\"164\" stroke=\"#0F766E\" stroke-width=\"3.4\" marker-end=\"url(#tpc07Teal)\"/>\n  <text x=\"326\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">F (Laplace)</text>\n\n  <!-- Encadré caractéristiques -->\n  <rect x=\"444\" y=\"54\" width=\"254\" height=\"202\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"571\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Caractéristiques de F</text>\n  <text x=\"458\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">• F = I · ℓ · B · sin(α)</text>\n  <text x=\"458\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Si MN ⊥ B (α = 90°) : F = I · ℓ · B</text>\n  <line x1=\"458\" y1=\"146\" x2=\"684\" y2=\"146\" stroke=\"#CBD5E1\"/>\n  <text x=\"458\" y=\"170\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Point d’application : milieu de MN</text>\n  <text x=\"458\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Direction : ⊥ au plan (I·ℓ, B)</text>\n  <text x=\"458\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Sens : règle des 3 doigts / main droite</text>\n  <text x=\"458\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">• Travail : W = F · Δx = I · ΔΦ (Maxwell)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Seule la portion ℓ de la tige effectivement plongée dans le champ magnétique B subit la force de Laplace."
+        },
+        {
+          "num": 2,
+          "label": "Si l’on inverse le sens de I ou le sens de B (mais pas les deux), le sens de la force F s’inverse."
+        }
+      ]
+    }
+  ]
 }

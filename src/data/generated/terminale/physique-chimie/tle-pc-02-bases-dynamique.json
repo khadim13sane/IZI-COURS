@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si la somme des forces extérieures appliquées à un solide est nulle, son centre d’inertie $G$ :",
-      "options": ["Est forcément immobile", "Est au repos ou en mouvement rectiligne uniforme", "Décrit un cercle uniforme", "Accélère uniformément"],
+      "options": [
+        "Est forcément immobile",
+        "Est au repos ou en mouvement rectiligne uniforme",
+        "Décrit un cercle uniforme",
+        "Accélère uniformément"
+      ],
       "correctIndex": 1,
       "explanation": "C’est la 1re loi de Newton (principe d’inertie) : $\\vec{v}_G = \\overrightarrow{\\text{cste}}$ (repos ou MRU)."
     },
     {
       "question": "Quelle est l’unité SI de la quantité de mouvement $p = mv$ ?",
-      "options": ["$\\text{J}$", "$\\text{N}$", "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$"],
+      "options": [
+        "$\\text{J}$",
+        "$\\text{N}$",
+        "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$",
+        "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$"
+      ],
       "correctIndex": 2,
       "explanation": "Masse ($\\text{kg}$) $\\times$ vitesse ($\\text{m}\\cdot\\text{s}^{-1}$) $= \\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
     },
     {
       "question": "Si une force $\\vec{R}_N$ est perpendiculaire à la trajectoire en tout point, que vaut son travail $W_{AB}(\\vec{R}_N)$ ?",
-      "options": ["$R_N \\cdot AB$", "$-R_N \\cdot AB$", "$0\\text{ J}$", "$\\frac{1}{2}mv^2$"],
+      "options": [
+        "$R_N \\cdot AB$",
+        "$-R_N \\cdot AB$",
+        "$0\\text{ J}$",
+        "$\\frac{1}{2}mv^2$"
+      ],
       "correctIndex": 2,
       "explanation": "Une force toujours orthogonale au déplacement ne travaille pas : $W_{AB}(\\vec{R}_N) = 0\\text{ J}$."
     }
@@ -64,11 +79,27 @@
             "Les lois de Newton ne sont valables que dans un RÉFÉRENTIEL GALILÉEN (où le principe d’inertie est vérifié). Tout référentiel en translation rectiligne uniforme par rapport à un référentiel galiléen est lui-même galiléen."
           ],
           "tableau": {
-            "headers": ["Référentiel", "Origine et axes", "Domaine de validité galiléenne"],
+            "headers": [
+              "Référentiel",
+              "Origine et axes",
+              "Domaine de validité galiléenne"
+            ],
             "rows": [
-              ["Héliocentrique (Copernic)", "Centre du Soleil + 3 étoiles fixes", "Mouvement des planètes et sondes spatiales"],
-              ["Géocentrique", "Centre de la Terre + 3 étoiles fixes", "Mouvement des satellites terrestres et de la Lune"],
-              ["Terrestre (laboratoire)", "Lié à la surface de la Terre", "Expériences brèves (quelques secondes/minutes) sur Terre"]
+              [
+                "Héliocentrique (Copernic)",
+                "Centre du Soleil + 3 étoiles fixes",
+                "Mouvement des planètes et sondes spatiales"
+              ],
+              [
+                "Géocentrique",
+                "Centre de la Terre + 3 étoiles fixes",
+                "Mouvement des satellites terrestres et de la Lune"
+              ],
+              [
+                "Terrestre (laboratoire)",
+                "Lié à la surface de la Terre",
+                "Expériences brèves (quelques secondes/minutes) sur Terre"
+              ]
             ]
           }
         }
@@ -147,6 +178,9 @@
             "verification": "$R_N = 146\\text{ N} > 0$ : la caisse reste bien en contact avec le sol."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-02-plan-incline-forces"
       ]
     },
     {
@@ -266,73 +300,133 @@
   "quiz": [
     {
       "question": "Quel est l’énoncé vectoriel du théorème du centre d’inertie (masse constante) ?",
-      "options": ["$\\sum \\vec{F}_{\\text{ext}} = m\\vec{v}_G$", "$\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$", "$\\sum \\vec{F}_{\\text{ext}} = \\frac{1}{2}mv_G^2$", "$\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$"],
+      "options": [
+        "$\\sum \\vec{F}_{\\text{ext}} = m\\vec{v}_G$",
+        "$\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$",
+        "$\\sum \\vec{F}_{\\text{ext}} = \\frac{1}{2}mv_G^2$",
+        "$\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$"
+      ],
       "correctIndex": 1,
       "explanation": "La 2e loi de Newton (TCI) s’écrit $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$ dans un référentiel galiléen."
     },
     {
       "question": "Dans quel référentiel étudie-t-on le mouvement d’un satellite autour de la Terre ?",
-      "options": ["Terrestre", "Géocentrique", "Héliocentrique", "De Frenet"],
+      "options": [
+        "Terrestre",
+        "Géocentrique",
+        "Héliocentrique",
+        "De Frenet"
+      ],
       "correctIndex": 1,
       "explanation": "Le référentiel géocentrique (centre de la Terre + 3 étoiles fixes) est galiléen pour les satellites terrestres."
     },
     {
       "question": "Que dit la 3e loi de Newton (principe des actions réciproques) ?",
-      "options": ["$\\vec{F}_{A/B} = \\vec{F}_{B/A}$", "$\\vec{F}_{A/B} = -\\vec{F}_{B/A}$", "$\\vec{F}_{A/B} = m\\vec{a}$", "$\\vec{F}_{A/B} = \\vec{0}$"],
+      "options": [
+        "$\\vec{F}_{A/B} = \\vec{F}_{B/A}$",
+        "$\\vec{F}_{A/B} = -\\vec{F}_{B/A}$",
+        "$\\vec{F}_{A/B} = m\\vec{a}$",
+        "$\\vec{F}_{A/B} = \\vec{0}$"
+      ],
       "correctIndex": 1,
       "explanation": "Les deux forces d’interaction sont toujours opposées : $\\vec{F}_{A/B} = -\\vec{F}_{B/A}$."
     },
     {
       "question": "Quel est le travail du poids $\\vec{P}$ lors d’une DESCENTE de dénivelé $h = z_A - z_B > 0$ ?",
-      "options": ["$-mgh$", "$+mgh$", "$0$", "$\\frac{1}{2}mgh$"],
+      "options": [
+        "$-mgh$",
+        "$+mgh$",
+        "$0$",
+        "$\\frac{1}{2}mgh$"
+      ],
       "correctIndex": 1,
       "explanation": "En descente, le poids est moteur : $W_{AB}(\\vec{P}) = mg(z_A - z_B) = +mgh > 0$."
     },
     {
       "question": "Une force de frottement constante $f$ sur une distance $L$ effectue un travail :",
-      "options": ["$+fL$", "$-fL$", "$0$", "$\\frac{1}{2}fL^2$"],
+      "options": [
+        "$+fL$",
+        "$-fL$",
+        "$0$",
+        "$\\frac{1}{2}fL^2$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{f}$ est toujours opposée au déplacement : $W(\\vec{f}) = -f \\cdot L < 0$ (travail résistant)."
     },
     {
       "question": "L’énergie mécanique $E_m = E_c + E_{pp}$ se conserve lorsque :",
-      "options": ["La vitesse est constante", "Aucune force non conservative (frottement) ne travaille", "Le poids ne travaille pas", "La masse est nulle"],
+      "options": [
+        "La vitesse est constante",
+        "Aucune force non conservative (frottement) ne travaille",
+        "Le poids ne travaille pas",
+        "La masse est nulle"
+      ],
       "correctIndex": 1,
       "explanation": "$\\Delta E_m = W(\\vec{F}_{\\text{nc}}) = 0 \\implies E_m = \\text{cste}$."
     },
     {
       "question": "Un solide de $2\\text{ kg}$ subit une force résultante de $10\\text{ N}$. Quelle est son accélération ?",
-      "options": ["$20\\text{ m}\\cdot\\text{s}^{-2}$", "$5\\text{ m}\\cdot\\text{s}^{-2}$", "$0,2\\text{ m}\\cdot\\text{s}^{-2}$", "$8\\text{ m}\\cdot\\text{s}^{-2}$"],
+      "options": [
+        "$20\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$5\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$0,2\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$8\\text{ m}\\cdot\\text{s}^{-2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$a = \\frac{F}{m} = \\frac{10}{2} = 5\\text{ m}\\cdot\\text{s}^{-2}$."
     },
     {
       "question": "Si la vitesse d’un mobile double, son énergie cinétique $E_c$ est multipliée par :",
-      "options": ["$2$", "$4$", "$8$", "$\\sqrt{2}$"],
+      "options": [
+        "$2$",
+        "$4$",
+        "$8$",
+        "$\\sqrt{2}$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_c = \\frac{1}{2}mv^2$ est proportionnelle au carré de la vitesse : $2^2 = 4$."
     },
     {
       "question": "Dans un choc isolé entre deux mobiles, quelle grandeur se conserve TOUJOURS ?",
-      "options": ["L’énergie cinétique totale", "Le vecteur quantité de mouvement totale $\\vec{p}$", "La vitesse de chaque mobile", "L’accélération"],
+      "options": [
+        "L’énergie cinétique totale",
+        "Le vecteur quantité de mouvement totale $\\vec{p}$",
+        "La vitesse de chaque mobile",
+        "L’accélération"
+      ],
       "correctIndex": 1,
       "explanation": "Pour tout système isolé, $\\vec{p}_{\\text{totale}}$ se conserve (même lors d’un choc mou où $E_c$ diminue)."
     },
     {
       "question": "Une bille lâchée sans vitesse initiale d’une hauteur $h$ sans frottement arrive en bas avec la vitesse :",
-      "options": ["$v = 2gh$", "$v = \\sqrt{2gh}$", "$v = \\sqrt{gh}$", "$v = m\\sqrt{2gh}$"],
+      "options": [
+        "$v = 2gh$",
+        "$v = \\sqrt{2gh}$",
+        "$v = \\sqrt{gh}$",
+        "$v = m\\sqrt{2gh}$"
+      ],
       "correctIndex": 1,
       "explanation": "Par le TEC, $\\frac{1}{2}mv^2 = mgh \\implies v = \\sqrt{2gh}$."
     },
     {
       "question": "Lors d’un mouvement circulaire uniforme dans le plan horizontal, la somme des forces extérieures est :",
-      "options": ["Nulle", "Centripète de norme $m\\frac{v^2}{R}$", "Tangente au cercle", "Verticale"],
+      "options": [
+        "Nulle",
+        "Centripète de norme $m\\frac{v^2}{R}$",
+        "Tangente au cercle",
+        "Verticale"
+      ],
       "correctIndex": 1,
       "explanation": "D’après le TCI, $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a} = m\\frac{v^2}{R}\\vec{u}_n$."
     },
     {
       "question": "Que vaut $\\vec{p}$ pour un objet de $500\\text{ g}$ se déplaçant à $4\\text{ m}\\cdot\\text{s}^{-1}$ ?",
-      "options": ["$2\\,000\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$2\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$8\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$", "$4\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$2\\,000\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$",
+        "$2\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$",
+        "$8\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$",
+        "$4\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "$m = 0,5\\text{ kg}$, donc $p = 0,5 \\times 4 = 2\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
     }
@@ -346,20 +440,82 @@
     "Énergie mécanique : $E_m = E_c + E_{pp}$ ; $\\Delta E_m = W(\\vec{F}_{\\text{nc}})$."
   ],
   "lexique": [
-    { "terme": "Référentiel galiléen", "definition": "Référentiel dans lequel le principe d’inertie et les lois de Newton sont vérifiés." },
-    { "terme": "Quantité de mouvement $\\vec{p}$", "definition": "Vecteur $\\vec{p} = m\\vec{v}_G$ exprimé en $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$." },
-    { "terme": "Théorème du centre d’inertie (TCI)", "definition": "Relation $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$ reliant forces extérieures et accélération." },
-    { "terme": "Réaction normale $\\vec{R}_N$", "definition": "Composante de la réaction du support perpendiculaire à la surface de contact (travail nul)." },
-    { "terme": "Théorème de l’énergie cinétique", "definition": "La variation $\\Delta E_c$ entre deux positions égale la somme des travaux des forces extérieures." },
-    { "terme": "Force conservative", "definition": "Force dont le travail ne dépend pas du chemin suivi (ex. le poids $\\vec{P}$)." }
+    {
+      "terme": "Référentiel galiléen",
+      "definition": "Référentiel dans lequel le principe d’inertie et les lois de Newton sont vérifiés."
+    },
+    {
+      "terme": "Quantité de mouvement $\\vec{p}$",
+      "definition": "Vecteur $\\vec{p} = m\\vec{v}_G$ exprimé en $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$."
+    },
+    {
+      "terme": "Théorème du centre d’inertie (TCI)",
+      "definition": "Relation $\\sum \\vec{F}_{\\text{ext}} = m\\vec{a}_G$ reliant forces extérieures et accélération."
+    },
+    {
+      "terme": "Réaction normale $\\vec{R}_N$",
+      "definition": "Composante de la réaction du support perpendiculaire à la surface de contact (travail nul)."
+    },
+    {
+      "terme": "Théorème de l’énergie cinétique",
+      "definition": "La variation $\\Delta E_c$ entre deux positions égale la somme des travaux des forces extérieures."
+    },
+    {
+      "terme": "Force conservative",
+      "definition": "Force dont le travail ne dépend pas du chemin suivi (ex. le poids $\\vec{P}$)."
+    }
   ],
   "flashcards": [
-    { "tag": "TCI", "front": "Quelles sont les 5 étapes obligatoires pour appliquer le TCI au BAC ?", "back": "1) Système ; 2) Référentiel galiléen ; 3) Bilan des forces + schéma ; 4) Relation vectorielle ; 5) Projections." },
-    { "tag": "TEC", "front": "Quand privilégier le TEC plutôt que le TCI ?", "back": "Lorsqu’on cherche une vitesse ou une force de frottement sur un trajet sans que le temps $t$ n’intervienne." },
-    { "tag": "Poids", "front": "Quelle est la formule du travail du poids entre $A$ et $B$ ?", "back": "$W_{AB}(\\vec{P}) = mg(z_A - z_B)$ (positif en descente, négatif en montée)." },
-    { "tag": "Frottements", "front": "Comment varie l’énergie mécanique en présence de frottements $f$ ?", "back": "Elle diminue : $\\Delta E_m = W_{AB}(\\vec{f}) = -f \\cdot d < 0$." },
-    { "tag": "Conservation", "front": "Que se conserve-t-il dans un choc isolé ?", "back": "Le vecteur quantité de mouvement totale $\\vec{p}_{\\text{avant}} = \\vec{p}_{\\text{après}}$." },
-    { "tag": "Frenet", "front": "Au bas d’une piste circulaire, quelle est la relation donnant $R_N$ ?", "back": "$R_N - mg = m\\frac{v^2}{r}$, donc $R_N = m\\left(g + \\frac{v^2}{r}\\right)$." }
+    {
+      "tag": "TCI",
+      "front": "Quelles sont les 5 étapes obligatoires pour appliquer le TCI au BAC ?",
+      "back": "1) Système ; 2) Référentiel galiléen ; 3) Bilan des forces + schéma ; 4) Relation vectorielle ; 5) Projections."
+    },
+    {
+      "tag": "TEC",
+      "front": "Quand privilégier le TEC plutôt que le TCI ?",
+      "back": "Lorsqu’on cherche une vitesse ou une force de frottement sur un trajet sans que le temps $t$ n’intervienne."
+    },
+    {
+      "tag": "Poids",
+      "front": "Quelle est la formule du travail du poids entre $A$ et $B$ ?",
+      "back": "$W_{AB}(\\vec{P}) = mg(z_A - z_B)$ (positif en descente, négatif en montée)."
+    },
+    {
+      "tag": "Frottements",
+      "front": "Comment varie l’énergie mécanique en présence de frottements $f$ ?",
+      "back": "Elle diminue : $\\Delta E_m = W_{AB}(\\vec{f}) = -f \\cdot d < 0$."
+    },
+    {
+      "tag": "Conservation",
+      "front": "Que se conserve-t-il dans un choc isolé ?",
+      "back": "Le vecteur quantité de mouvement totale $\\vec{p}_{\\text{avant}} = \\vec{p}_{\\text{après}}$."
+    },
+    {
+      "tag": "Frenet",
+      "front": "Au bas d’une piste circulaire, quelle est la relation donnant $R_N$ ?",
+      "back": "$R_N - mg = m\\frac{v^2}{r}$, donc $R_N = m\\left(g + \\frac{v^2}{r}\\right)$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-02-plan-incline-forces",
+      "titre": "Bilan des forces sur un plan incliné d’angle α et projection selon les axes (Ox, Oy)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bilan des forces sur un solide glissant sur un plan incliné d'angle alpha\">\n  <defs>\n    <marker id=\"tpc02Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc02Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc02Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc02Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">2e loi de Newton sur un plan incliné : projection du poids P et de la réaction R = Rₙ + f</text>\n\n  <!-- Plan incliné 30° : base (56, 250) -> (396, 250), sommet (56, 70) -->\n  <polygon points=\"56,250 396,250 56,70\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M336 250 A60 60 0 0 1 344 222\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"326\" y=\"241\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n\n  <!-- Solide centré vers G(212, 134), tourné de +28° -->\n  <g transform=\"translate(212, 134) rotate(28)\">\n    <rect x=\"-32\" y=\"-22\" width=\"64\" height=\"38\" rx=\"5\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <!-- Axe Ox (sens descente) -->\n    <line x1=\"0\" y1=\"0\" x2=\"112\" y2=\"0\" stroke=\"#0F172A\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#tpc02Dark)\"/>\n    <text x=\"116\" y=\"4\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n    <!-- Réaction normale Rn -->\n    <line x1=\"0\" y1=\"16\" x2=\"0\" y2=\"-66\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#tpc02Blue)\"/>\n    <text x=\"8\" y=\"-60\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Rₙ</text>\n    <!-- Frottement f (opposé au mouvement) -->\n    <line x1=\"0\" y1=\"16\" x2=\"-68\" y2=\"16\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc02Teal)\"/>\n    <text x=\"-72\" y=\"10\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">f</text>\n  </g>\n\n  <!-- Poids P vertical vers le bas depuis G(212, 134) -->\n  <circle cx=\"212\" cy=\"134\" r=\"4\" fill=\"#0F172A\"/>\n  <line x1=\"212\" y1=\"134\" x2=\"212\" y2=\"236\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tpc02Red)\"/>\n  <text x=\"224\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">P = m·g</text>\n\n  <!-- Encadré projections -->\n  <rect x=\"430\" y=\"52\" width=\"268\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"564\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Projections (descente sur Ox)</text>\n  <text x=\"444\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Pₓ = + m·g·sin(α)</text>\n  <text x=\"444\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Pᵧ = − m·g·cos(α)</text>\n  <text x=\"444\" y=\"148\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#3B82F6\">• Sur Oy : Rₙ − m·g·cos(α) = 0</text>\n  <line x1=\"444\" y1=\"166\" x2=\"684\" y2=\"166\" stroke=\"#CBD5E1\"/>\n  <text x=\"444\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">2e loi de Newton sur Ox :</text>\n  <text x=\"564\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">a = g·sin(α) − f / m</text>\n  <text x=\"564\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Sans frottements (f = 0) : a = g·sin(α)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Toujours orienter l’axe Ox parallèlement au plan incliné et l’axe Oy perpendiculairement (Rₙ est alors purement selon Oy)."
+        },
+        {
+          "num": 2,
+          "label": "Astuce anti-erreur : quand α → 0 (plan horizontal), sin(α) → 0 donc Pₓ = 0 et cos(α) → 1 donc Pᵧ = −mg."
+        }
+      ]
+    }
+  ]
 }

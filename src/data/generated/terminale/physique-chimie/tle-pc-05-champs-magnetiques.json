@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est l’unité SI de la valeur $B$ d’un champ magnétique ?",
-      "options": ["Le weber ($\\text{Wb}$)", "Le tesla ($\\text{T}$)", "Le henry ($\\text{H}$)", "Le newton ($\\text{N}$)"],
+      "options": [
+        "Le weber ($\\text{Wb}$)",
+        "Le tesla ($\\text{T}$)",
+        "Le henry ($\\text{H}$)",
+        "Le newton ($\\text{N}$)"
+      ],
       "correctIndex": 1,
       "explanation": "L’intensité $B$ d’un champ magnétique s’exprime en tesla ($\\text{T}$) et se mesure au teslamètre."
     },
     {
       "question": "Dans un aimant droit, dans quel sens sont orientées les lignes de champ à l’EXTÉRIEUR de l’aimant ?",
-      "options": ["Du pôle Sud vers le pôle Nord", "Du pôle Nord vers le pôle Sud", "Perpendiculairement à l’aimant", "Elles ne sont pas orientées"],
+      "options": [
+        "Du pôle Sud vers le pôle Nord",
+        "Du pôle Nord vers le pôle Sud",
+        "Perpendiculairement à l’aimant",
+        "Elles ne sont pas orientées"
+      ],
       "correctIndex": 1,
       "explanation": "Les lignes de champ sortent par le pôle Nord et rentrent par le pôle Sud de l’aimant."
     },
     {
       "question": "Deux vecteurs orthogonaux $\\vec{B}_1$ ($3\\text{ mT}$) et $\\vec{B}_2$ ($4\\text{ mT}$) se superposent. Quelle est la norme du champ résultant ?",
-      "options": ["$7\\text{ mT}$", "$5\\text{ mT}$", "$1\\text{ mT}$", "$12\\text{ mT}$"],
+      "options": [
+        "$7\\text{ mT}$",
+        "$5\\text{ mT}$",
+        "$1\\text{ mT}$",
+        "$12\\text{ mT}$"
+      ],
       "correctIndex": 1,
       "explanation": "Par Pythagore : $B = \\sqrt{3^2 + 4^2} = 5\\text{ mT}$."
     }
@@ -93,11 +108,27 @@
             "La perméabilité magnétique du vide (et de l’air) vaut $\\mu_0 = 4\\pi\\times 10^{-7}\\text{ T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$."
           ],
           "tableau": {
-            "headers": ["Conducteur parcouru par $I$", "Formule de l’intensité $B$", "Propriétés du champ"],
+            "headers": [
+              "Conducteur parcouru par $I$",
+              "Formule de l’intensité $B$",
+              "Propriétés du champ"
+            ],
             "rows": [
-              ["Solénoïde long ($N$ spires, longueur $L \\ge 10R$)", "$B = \\mu_0 \\frac{N}{L} I = \\mu_0 n I$", "Uniforme à l’intérieur, parallèle à l’axe"],
-              ["Fil rectiligne infini (à distance $d$)", "$B = \\frac{\\mu_0 I}{2\\pi d} = 2\\times 10^{-7}\\frac{I}{d}$", "Lignes de champ circulaires centrées sur le fil"],
-              ["Bobine plate circulaire ($N$ spires, rayon $R$)", "$B = \\frac{\\mu_0 N I}{2R}$ (au centre)", "Perpendiculaire au plan de la bobine"]
+              [
+                "Solénoïde long ($N$ spires, longueur $L \\ge 10R$)",
+                "$B = \\mu_0 \\frac{N}{L} I = \\mu_0 n I$",
+                "Uniforme à l’intérieur, parallèle à l’axe"
+              ],
+              [
+                "Fil rectiligne infini (à distance $d$)",
+                "$B = \\frac{\\mu_0 I}{2\\pi d} = 2\\times 10^{-7}\\frac{I}{d}$",
+                "Lignes de champ circulaires centrées sur le fil"
+              ],
+              [
+                "Bobine plate circulaire ($N$ spires, rayon $R$)",
+                "$B = \\frac{\\mu_0 N I}{2R}$ (au centre)",
+                "Perpendiculaire au plan de la bobine"
+              ]
             ]
           }
         }
@@ -138,6 +169,9 @@
             "verification": "Comme $B_s > B_h$, l’angle $\\alpha$ est bien supérieur à $45^\\circ$."
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-05-solenoide-champ"
       ]
     },
     {
@@ -243,73 +277,133 @@
   "quiz": [
     {
       "question": "Quel appareil permet de mesurer l’intensité d’un champ magnétique ?",
-      "options": ["Un ampèremètre", "Un teslamètre", "Un voltmètre", "Un ohmmètre"],
+      "options": [
+        "Un ampèremètre",
+        "Un teslamètre",
+        "Un voltmètre",
+        "Un ohmmètre"
+      ],
       "correctIndex": 1,
       "explanation": "L’intensité en tesla se mesure avec un teslamètre (sonde à effet Hall)."
     },
     {
       "question": "Quelle est la formule du champ magnétique au centre d’un solénoïde long ($N$ spires, longueur $L$) ?",
-      "options": ["$B = \\mu_0 N L I$", "$B = \\mu_0 \\frac{N}{L} I$", "$B = \\frac{\\mu_0 I}{2\\pi L}$", "$B = \\mu_0 \\frac{L}{N} I$"],
+      "options": [
+        "$B = \\mu_0 N L I$",
+        "$B = \\mu_0 \\frac{N}{L} I$",
+        "$B = \\frac{\\mu_0 I}{2\\pi L}$",
+        "$B = \\mu_0 \\frac{L}{N} I$"
+      ],
       "correctIndex": 1,
       "explanation": "$B = \\mu_0 n I = \\mu_0 \\frac{N}{L} I$."
     },
     {
       "question": "Quelle est la valeur de la perméabilité magnétique du vide $\\mu_0$ ?",
-      "options": ["$4\\pi\\times 10^{-7}\\text{ SI}$", "$6,67\\times 10^{-11}\\text{ SI}$", "$9\\times 10^9\\text{ SI}$", "$1,6\\times 10^{-19}\\text{ SI}$"],
+      "options": [
+        "$4\\pi\\times 10^{-7}\\text{ SI}$",
+        "$6,67\\times 10^{-11}\\text{ SI}$",
+        "$9\\times 10^9\\text{ SI}$",
+        "$1,6\\times 10^{-19}\\text{ SI}$"
+      ],
       "correctIndex": 0,
       "explanation": "$\\mu_0 = 4\\pi\\times 10^{-7}\\text{ T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$."
     },
     {
       "question": "Dans la représentation 3D, que signifie le symbole $\\odot$ ?",
-      "options": ["Champ nul", "Vecteur sortant vers l’observateur", "Vecteur entrant dans la feuille", "Courant alternatif"],
+      "options": [
+        "Champ nul",
+        "Vecteur sortant vers l’observateur",
+        "Vecteur entrant dans la feuille",
+        "Courant alternatif"
+      ],
       "correctIndex": 1,
       "explanation": "$\\odot$ représente la pointe d’une flèche qui vient vers nous (sortant), et $\\otimes$ l’empennage (entrant)."
     },
     {
       "question": "Si on double l’intensité $I$ dans un solénoïde long, la norme $B$ du champ est :",
-      "options": ["Inchangée", "Doublée", "Multipliée par $4$", "Divisée par $2$"],
+      "options": [
+        "Inchangée",
+        "Doublée",
+        "Multipliée par $4$",
+        "Divisée par $2$"
+      ],
       "correctIndex": 1,
       "explanation": "$B = \\mu_0 n I$ est directement proportionnel à $I$."
     },
     {
       "question": "À l’intérieur d’un solénoïde long, les lignes de champ magnétique sont :",
-      "options": ["Circulaires", "Parallèles à l’axe et régulièrement espacées (champ uniforme)", "Perpendiculaires à l’axe", "Radiales"],
+      "options": [
+        "Circulaires",
+        "Parallèles à l’axe et régulièrement espacées (champ uniforme)",
+        "Perpendiculaires à l’axe",
+        "Radiales"
+      ],
       "correctIndex": 1,
       "explanation": "Un solénoïde long ($L \\ge 10 R$) produit un champ magnétique uniforme parallèle à son axe."
     },
     {
       "question": "Si $\\vec{B}_s \\perp \\vec{B}_h$ et que l’aiguille dévie de $\\alpha$ par rapport à $\\vec{B}_h$, alors $\\tan\\alpha$ vaut :",
-      "options": ["$\\frac{B_h}{B_s}$", "$\\frac{B_s}{B_h}$", "$B_s \\cdot B_h$", "$\\frac{B_s}{B}$"],
+      "options": [
+        "$\\frac{B_h}{B_s}$",
+        "$\\frac{B_s}{B_h}$",
+        "$B_s \\cdot B_h$",
+        "$\\frac{B_s}{B}$"
+      ],
       "correctIndex": 1,
       "explanation": "Dans le triangle rectangle vectoriel, $\\tan\\alpha = \\frac{\\text{opposé}}{\\text{adjacent}} = \\frac{B_s}{B_h}$."
     },
     {
       "question": "Par quelle face d’un solénoïde sortent les lignes de champ magnétique ?",
-      "options": ["La face Sud", "La face Nord", "Les deux faces", "Aucune"],
+      "options": [
+        "La face Sud",
+        "La face Nord",
+        "Les deux faces",
+        "Aucune"
+      ],
       "correctIndex": 1,
       "explanation": "Comme pour un aimant, les lignes de champ sortent par la face Nord et entrent par la face Sud."
     },
     {
       "question": "Pour un fil rectiligne infini, comment varie $B$ avec la distance $d$ au fil ?",
-      "options": ["Proportionnel à $d$", "Inversement proportionnel à $d$ ($1/d$)", "Inversement proportionnel à $d^2$", "Constant"],
+      "options": [
+        "Proportionnel à $d$",
+        "Inversement proportionnel à $d$ ($1/d$)",
+        "Inversement proportionnel à $d^2$",
+        "Constant"
+      ],
       "correctIndex": 1,
       "explanation": "$B = \\frac{\\mu_0 I}{2\\pi d}$ décroît en $1/d$."
     },
     {
       "question": "Quel est l’ordre de grandeur de la composante horizontale $B_h$ du champ magnétique terrestre ?",
-      "options": ["$2\\text{ T}$", "$2\\times 10^{-5}\\text{ T}$ ($20\\,\\mu\\text{T}$)", "$2\\text{ mT}$", "$2\\times 10^{-9}\\text{ T}$"],
+      "options": [
+        "$2\\text{ T}$",
+        "$2\\times 10^{-5}\\text{ T}$ ($20\\,\\mu\\text{T}$)",
+        "$2\\text{ mT}$",
+        "$2\\times 10^{-9}\\text{ T}$"
+      ],
       "correctIndex": 1,
       "explanation": "$B_h \\approx 2\\times 10^{-5}\\text{ T} = 20\\,\\mu\\text{T}$."
     },
     {
       "question": "Si l’on inverse le sens du courant $I$ dans un solénoïde, le vecteur $\\vec{B}$ :",
-      "options": ["Ne change pas", "S’annule", "Change de sens (devient $-\\vec{B}$)", "Tourne de $90^\\circ$"],
+      "options": [
+        "Ne change pas",
+        "S’annule",
+        "Change de sens (devient $-\\vec{B}$)",
+        "Tourne de $90^\\circ$"
+      ],
       "correctIndex": 2,
       "explanation": "Les faces Nord et Sud s’inversent, donc $\\vec{B}$ devient $-\\vec{B}$."
     },
     {
       "question": "Le champ $B$ à l’intérieur d’un solénoïde long dépend-il de son rayon $R$ ?",
-      "options": ["Oui, en $1/R$", "Non, il ne dépend que de $n = N/L$ et de $I$", "Oui, en $R^2$", "Oui, en $R$"],
+      "options": [
+        "Oui, en $1/R$",
+        "Non, il ne dépend que de $n = N/L$ et de $I$",
+        "Oui, en $R^2$",
+        "Oui, en $R$"
+      ],
       "correctIndex": 1,
       "explanation": "Tant que $L \\ge 10R$, $B = \\mu_0 \\frac{N}{L} I$ est indépendant du rayon $R$."
     }
@@ -323,20 +417,82 @@
     "3D : $\\odot$ = vecteur sortant (vers nous) ; $\\otimes$ = vecteur entrant (dans la feuille)."
   ],
   "lexique": [
-    { "terme": "Champ magnétique uniforme", "definition": "Région où $\\vec{B}$ garde même direction, même sens et même valeur en tout point." },
-    { "terme": "Ligne de champ", "definition": "Courbe tangente en chacun de ses points au vecteur $\\vec{B}$ et orientée dans son sens." },
-    { "terme": "Solénoïde long", "definition": "Bobine cylindrique de longueur $L \\ge 10 R$ créant un champ uniforme $B = \\mu_0 n I$ en son cœur." },
-    { "terme": "Perméabilité du vide $\\mu_0$", "definition": "Constante fondamentale valant $4\\pi\\times 10^{-7}\\text{ T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$." },
-    { "terme": "Méridien magnétique", "definition": "Plan vertical contenant le vecteur champ magnétique terrestre $\\vec{B}_T$." },
-    { "terme": "Teslamètre", "definition": "Appareil mesurant la valeur $B$ d’un champ magnétique." }
+    {
+      "terme": "Champ magnétique uniforme",
+      "definition": "Région où $\\vec{B}$ garde même direction, même sens et même valeur en tout point."
+    },
+    {
+      "terme": "Ligne de champ",
+      "definition": "Courbe tangente en chacun de ses points au vecteur $\\vec{B}$ et orientée dans son sens."
+    },
+    {
+      "terme": "Solénoïde long",
+      "definition": "Bobine cylindrique de longueur $L \\ge 10 R$ créant un champ uniforme $B = \\mu_0 n I$ en son cœur."
+    },
+    {
+      "terme": "Perméabilité du vide $\\mu_0$",
+      "definition": "Constante fondamentale valant $4\\pi\\times 10^{-7}\\text{ T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$."
+    },
+    {
+      "terme": "Méridien magnétique",
+      "definition": "Plan vertical contenant le vecteur champ magnétique terrestre $\\vec{B}_T$."
+    },
+    {
+      "terme": "Teslamètre",
+      "definition": "Appareil mesurant la valeur $B$ d’un champ magnétique."
+    }
   ],
   "flashcards": [
-    { "tag": "Solénoïde", "front": "Quelle est la formule de $B$ au cœur d’un solénoïde long ?", "back": "$B = \\mu_0 n I = \\mu_0 \\frac{N}{L} I$ (avec $\\mu_0 = 4\\pi\\times 10^{-7}\\text{ SI}$)." },
-    { "tag": "Main droite", "front": "Comment trouver le sens de $\\vec{B}$ dans un solénoïde ?", "back": "Les 4 doigts de la main droite suivent le courant $I$ dans les spires ; le pouce tendu donne le sens de $\\vec{B}$ (vers la face Nord)." },
-    { "tag": "Superposition", "front": "Si $\\vec{B}_s \\perp \\vec{B}_h$, comment relier l’angle de déviation $\\alpha$ aux normes ?", "back": "$\\tan\\alpha = \\frac{B_s}{B_h}$ et $B = \\sqrt{B_s^2 + B_h^2}$." },
-    { "tag": "Fil rectiligne", "front": "Que vaut $B$ à distance $d$ d’un fil rectiligne parcouru par $I$ ?", "back": "$B = \\frac{\\mu_0 I}{2\\pi d} = 2\\times 10^{-7}\\frac{I}{d}$." },
-    { "tag": "Symboles 3D", "front": "Que représentent $\\odot$ et $\\otimes$ ?", "back": "$\\odot$ = sortant (vers l’observateur) ; $\\otimes$ = entrant (dans le plan de la feuille)." },
-    { "tag": "Spires jointives", "front": "Que vaut $n = N/L$ pour un solénoïde à $1$ couche de spires jointives de diamètre $d$ ?", "back": "$n = \\frac{1}{d}$ (en $\\text{m}^{-1}$)." }
+    {
+      "tag": "Solénoïde",
+      "front": "Quelle est la formule de $B$ au cœur d’un solénoïde long ?",
+      "back": "$B = \\mu_0 n I = \\mu_0 \\frac{N}{L} I$ (avec $\\mu_0 = 4\\pi\\times 10^{-7}\\text{ SI}$)."
+    },
+    {
+      "tag": "Main droite",
+      "front": "Comment trouver le sens de $\\vec{B}$ dans un solénoïde ?",
+      "back": "Les 4 doigts de la main droite suivent le courant $I$ dans les spires ; le pouce tendu donne le sens de $\\vec{B}$ (vers la face Nord)."
+    },
+    {
+      "tag": "Superposition",
+      "front": "Si $\\vec{B}_s \\perp \\vec{B}_h$, comment relier l’angle de déviation $\\alpha$ aux normes ?",
+      "back": "$\\tan\\alpha = \\frac{B_s}{B_h}$ et $B = \\sqrt{B_s^2 + B_h^2}$."
+    },
+    {
+      "tag": "Fil rectiligne",
+      "front": "Que vaut $B$ à distance $d$ d’un fil rectiligne parcouru par $I$ ?",
+      "back": "$B = \\frac{\\mu_0 I}{2\\pi d} = 2\\times 10^{-7}\\frac{I}{d}$."
+    },
+    {
+      "tag": "Symboles 3D",
+      "front": "Que représentent $\\odot$ et $\\otimes$ ?",
+      "back": "$\\odot$ = sortant (vers l’observateur) ; $\\otimes$ = entrant (dans le plan de la feuille)."
+    },
+    {
+      "tag": "Spires jointives",
+      "front": "Que vaut $n = N/L$ pour un solénoïde à $1$ couche de spires jointives de diamètre $d$ ?",
+      "back": "$n = \\frac{1}{d}$ (en $\\text{m}^{-1}$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-05-solenoide-champ",
+      "titre": "Champ magnétique uniforme B à l’intérieur d’un solénoïde long et conventions 3D",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Champ magnétique uniforme à l'intérieur d'un solénoïde long\">\n  <defs>\n    <marker id=\"tpc05Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc05Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Solénoïde long (L ≥ 10 R) : champ magnétique B uniforme orienté de la face S vers la face N</text>\n\n  <!-- Corps du solénoïde (x=130..430, y=96..196) -->\n  <rect x=\"130\" y=\"96\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/>\n  <!-- Spires (enroulements) -->\n  <g stroke=\"#0F172A\" stroke-width=\"2.4\" fill=\"none\">\n    <path d=\"M150 96 C158 96 158 196 150 196\"/><path d=\"M185 96 C193 96 193 196 185 196\"/>\n    <path d=\"M220 96 C228 96 228 196 220 196\"/><path d=\"M255 96 C263 96 263 196 255 196\"/>\n    <path d=\"M290 96 C298 96 298 196 290 196\"/><path d=\"M325 96 C333 96 333 196 325 196\"/>\n    <path d=\"M360 96 C368 96 368 196 360 196\"/><path d=\"M395 96 C403 96 403 196 395 196\"/>\n  </g>\n  <!-- Bornes courant I -->\n  <line x1=\"150\" y1=\"196\" x2=\"150\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <line x1=\"395\" y1=\"196\" x2=\"395\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <text x=\"164\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">I ↑</text>\n  <text x=\"408\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">I ↓</text>\n\n  <!-- Lignes de champ uniformes intérieures (S -> N) -->\n  <line x1=\"74\" y1=\"126\" x2=\"486\" y2=\"126\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc05Blue)\"/>\n  <line x1=\"74\" y1=\"146\" x2=\"486\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#tpc05Blue)\"/>\n  <line x1=\"74\" y1=\"166\" x2=\"486\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc05Blue)\"/>\n\n  <!-- Faces Sud (gauche) et Nord (droite) -->\n  <circle cx=\"110\" cy=\"76\" r=\"14\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"110\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">S</text>\n  <circle cx=\"450\" cy=\"76\" r=\"14\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"450\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"488\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">B</text>\n\n  <!-- Encadré formule + conventions 3D -->\n  <rect x=\"518\" y=\"54\" width=\"182\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"609\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Intensité au centre</text>\n  <text x=\"609\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#3B82F6\">B = μ₀ · (N / L) · I</text>\n  <text x=\"609\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">μ₀ = 4π × 10⁻⁷ SI · B en Tesla (T)</text>\n  <line x1=\"532\" y1=\"142\" x2=\"686\" y2=\"142\" stroke=\"#CBD5E1\"/>\n  <text x=\"609\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Conventions 3D</text>\n  <!-- Sortant ⊙ -->\n  <circle cx=\"556\" cy=\"192\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#0F766E\" stroke-width=\"2\"/><circle cx=\"556\" cy=\"192\" r=\"3\" fill=\"#0F766E\"/>\n  <text x=\"576\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">B sortant</text>\n  <!-- Entrant ⊗ -->\n  <circle cx=\"556\" cy=\"228\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"549\" y1=\"221\" x2=\"563\" y2=\"235\" stroke=\"#E85D3F\" stroke-width=\"2\"/><line x1=\"563\" y1=\"221\" x2=\"549\" y2=\"235\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"576\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">B entrant</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’intérieur d’un solénoïde long, le champ magnétique est uniforme : même direction, même sens (S → N) et même norme B = μ₀·n·I."
+        },
+        {
+          "num": 2,
+          "label": "La règle de la main droite (pouce suivant B, doigts enroulés suivant I) donne toujours le sens du vecteur B."
+        }
+      ]
+    }
+  ]
 }

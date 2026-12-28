@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Dans quel référentiel étudie-t-on le mouvement d’un satellite artificiel autour de la Terre ?",
-      "options": ["Référentiel terrestre", "Référentiel géocentrique", "Référentiel héliocentrique", "Référentiel du satellite"],
+      "options": [
+        "Référentiel terrestre",
+        "Référentiel géocentrique",
+        "Référentiel héliocentrique",
+        "Référentiel du satellite"
+      ],
       "correctIndex": 1,
       "explanation": "Le référentiel géocentrique (centre de la Terre, axes vers 3 étoiles fixes) est galiléen pour les satellites terrestres."
     },
     {
       "question": "Si l’on double la distance $r$ séparant deux astres, la force gravitationnelle entre eux est :",
-      "options": ["Divisée par $2$", "Divisée par $4$", "Multipliée par $2$", "Inchangée"],
+      "options": [
+        "Divisée par $2$",
+        "Divisée par $4$",
+        "Multipliée par $2$",
+        "Inchangée"
+      ],
       "correctIndex": 1,
       "explanation": "$F = G\\frac{M m}{r^2}$ est inversement proportionnelle à $r^2$, donc divisée par $2^2 = 4$."
     },
     {
       "question": "Quelle est la période de révolution d’un satellite géostationnaire ?",
-      "options": ["$1\\text{ heure}$", "$12\\text{ heures}$", "$23\\text{ h } 56\\text{ min } 4\\text{ s} \\approx 24\\text{ h}$", "$365,25\\text{ jours}$"],
+      "options": [
+        "$1\\text{ heure}$",
+        "$12\\text{ heures}$",
+        "$23\\text{ h } 56\\text{ min } 4\\text{ s} \\approx 24\\text{ h}$",
+        "$365,25\\text{ jours}$"
+      ],
       "correctIndex": 2,
       "explanation": "Un satellite géostationnaire a exactement la même période de révolution que la rotation sidérale de la Terre ($T \\approx 86\\,164\\text{ s}$)."
     }
@@ -114,6 +129,9 @@
             "verification": "Un satellite en orbite basse fait environ $15$ tours de Terre par jour !"
           }
         }
+      ],
+      "schema_ids": [
+        "tle-pc-04-satellite-orbite"
       ]
     },
     {
@@ -250,73 +268,133 @@
   "quiz": [
     {
       "question": "La vitesse orbitale d’un satellite en orbite circulaire de rayon $r$ autour de la Terre vaut :",
-      "options": ["$v = \\frac{GM_T}{r}$", "$v = \\sqrt{\\frac{GM_T}{r}}$", "$v = \\sqrt{\\frac{GM_T m}{r}}$", "$v = \\sqrt{GM_T r}$"],
+      "options": [
+        "$v = \\frac{GM_T}{r}$",
+        "$v = \\sqrt{\\frac{GM_T}{r}}$",
+        "$v = \\sqrt{\\frac{GM_T m}{r}}$",
+        "$v = \\sqrt{GM_T r}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{v^2}{r} = \\frac{GM_T}{r^2} \\implies v = \\sqrt{\\frac{GM_T}{r}}$ (indépendant de la masse $m$ du satellite)."
     },
     {
       "question": "Plus un satellite est placé à une altitude élevée, plus sa vitesse orbitale est :",
-      "options": ["Grande", "Petite", "Inchangée", "Nulle"],
+      "options": [
+        "Grande",
+        "Petite",
+        "Inchangée",
+        "Nulle"
+      ],
       "correctIndex": 1,
       "explanation": "$v = \\sqrt{\\frac{GM_T}{R_T + h}}$ décroît quand $h$ augmente."
     },
     {
       "question": "Dans la 3e loi de Kepler $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{GM}$, $M$ désigne la masse de :",
-      "options": ["Le satellite", "L’astre attracteur central", "La somme des deux masses", "La Lune"],
+      "options": [
+        "Le satellite",
+        "L’astre attracteur central",
+        "La somme des deux masses",
+        "La Lune"
+      ],
       "correctIndex": 1,
       "explanation": "C’est la masse $M$ de l’astre attracteur (Soleil pour les planètes, Terre pour les satellites terrestres)."
     },
     {
       "question": "Quelle est l’altitude approximative de tout satellite géostationnaire ?",
-      "options": ["$500\\text{ km}$", "$6\\,370\\text{ km}$", "$35\\,800\\text{ km}$", "$384\\,000\\text{ km}$"],
+      "options": [
+        "$500\\text{ km}$",
+        "$6\\,370\\text{ km}$",
+        "$35\\,800\\text{ km}$",
+        "$384\\,000\\text{ km}$"
+      ],
       "correctIndex": 2,
       "explanation": "$r \\approx 42\\,160\\text{ km}$, donc $h = r - R_T \\approx 35\\,800\\text{ km}$."
     },
     {
       "question": "Dans quel plan se situe obligatoirement l’orbite d’un satellite géostationnaire ?",
-      "options": ["Le plan méridien de Dakar", "Le plan équatorial", "Un plan polaire", "N’importe quel plan"],
+      "options": [
+        "Le plan méridien de Dakar",
+        "Le plan équatorial",
+        "Un plan polaire",
+        "N’importe quel plan"
+      ],
       "correctIndex": 1,
       "explanation": "L’orbite doit être dans le plan de l’équateur pour que le satellite reste fixe à la verticale d’un point de la Terre."
     },
     {
       "question": "Que vaut le produit $G M_T$ en fonction de $g_0$ et $R_T$ ?",
-      "options": ["$g_0 R_T$", "$g_0 R_T^2$", "$\\frac{g_0}{R_T^2}$", "$2 g_0 R_T$"],
+      "options": [
+        "$g_0 R_T$",
+        "$g_0 R_T^2$",
+        "$\\frac{g_0}{R_T^2}$",
+        "$2 g_0 R_T$"
+      ],
       "correctIndex": 1,
       "explanation": "Au sol, $g_0 = \\frac{GM_T}{R_T^2} \\implies GM_T = g_0 R_T^2$."
     },
     {
       "question": "Pour un satellite en orbite circulaire, quel est le signe de son énergie mécanique $E_m$ (avec $E_p(\\infty) = 0$) ?",
-      "options": ["Positif", "Négatif ($E_m = -\\frac{GMm}{2r}$)", "Nul", "Dépend de $r$"],
+      "options": [
+        "Positif",
+        "Négatif ($E_m = -\\frac{GMm}{2r}$)",
+        "Nul",
+        "Dépend de $r$"
+      ],
       "correctIndex": 1,
       "explanation": "Un système lié gravitationnellement a toujours une énergie mécanique négative : $E_m = -E_c = -\\frac{GMm}{2r}$."
     },
     {
       "question": "Quelle est la vitesse de libération à la surface de la Terre ?",
-      "options": ["$7,9\\text{ km}\\cdot\\text{s}^{-1}$", "$11,2\\text{ km}\\cdot\\text{s}^{-1}$", "$3,1\\text{ km}\\cdot\\text{s}^{-1}$", "$300\\,000\\text{ km}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$7,9\\text{ km}\\cdot\\text{s}^{-1}$",
+        "$11,2\\text{ km}\\cdot\\text{s}^{-1}$",
+        "$3,1\\text{ km}\\cdot\\text{s}^{-1}$",
+        "$300\\,000\\text{ km}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "$v_L = \\sqrt{2g_0 R_T} \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1}$."
     },
     {
       "question": "Que dit la 2e loi de Kepler (loi des aires) pour une planète sur son orbite elliptique ?",
-      "options": ["Sa vitesse est constante", "Elle va plus vite près du Soleil (périhélie) que loin du Soleil (aphélie)", "Son orbite est circulaire", "$T^2 = a^3$"],
+      "options": [
+        "Sa vitesse est constante",
+        "Elle va plus vite près du Soleil (périhélie) que loin du Soleil (aphélie)",
+        "Son orbite est circulaire",
+        "$T^2 = a^3$"
+      ],
       "correctIndex": 1,
       "explanation": "Pour balayer des aires égales en des temps égaux, la planète accélère lorsqu’elle se rapproche du Soleil."
     },
     {
       "question": "Si on double la masse $m$ d’un satellite sur la même orbite $r$, sa période $T$ est :",
-      "options": ["Doublée", "Divisée par $2$", "Inchangée", "Multipliée par $\\sqrt{2}$"],
+      "options": [
+        "Doublée",
+        "Divisée par $2$",
+        "Inchangée",
+        "Multipliée par $\\sqrt{2}$"
+      ],
       "correctIndex": 2,
       "explanation": "$T = 2\\pi\\sqrt{\\frac{r^3}{GM_T}}$ ne dépend pas de $m$."
     },
     {
       "question": "Le vecteur champ de gravitation $\\vec{\\mathcal{G}}$ créé par la Terre est toujours dirigé :",
-      "options": ["Vers l’extérieur", "Vers le centre de la Terre (centripète)", "Tangent à l’orbite", "Vers le Soleil"],
+      "options": [
+        "Vers l’extérieur",
+        "Vers le centre de la Terre (centripète)",
+        "Tangent à l’orbite",
+        "Vers le Soleil"
+      ],
       "correctIndex": 1,
       "explanation": "La gravitation est toujours attractive, donc $\\vec{\\mathcal{G}}$ est radial et centripète."
     },
     {
       "question": "Si un satellite passe d’une orbite basse $r_1$ à une orbite haute $r_2 > r_1$, son énergie mécanique $E_m$ :",
-      "options": ["Diminue", "Augmente (il faut fournir de l’énergie)", "Reste constante", "Devient positive"],
+      "options": [
+        "Diminue",
+        "Augmente (il faut fournir de l’énergie)",
+        "Reste constante",
+        "Devient positive"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $E_m = -\\frac{GMm}{2r}$ est négative, quand $r$ augmente, $E_m$ se rapproche de $0$ donc augmente."
     }
@@ -330,20 +408,82 @@
     "Vitesse de libération : $v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R} \\approx 11,2\\text{ km}\\cdot\\text{s}^{-1}$ sur Terre."
   ],
   "lexique": [
-    { "terme": "Champ de gravitation $\\vec{\\mathcal{G}}$", "definition": "Force gravitationnelle par unité de masse créée par un astre : $\\mathcal{G}(r) = \\frac{GM}{r^2}$." },
-    { "terme": "Vitesse orbitale", "definition": "Vitesse constante $v = \\sqrt{\\frac{GM}{r}}$ d’un satellite en orbite circulaire de rayon $r$." },
-    { "terme": "3e loi de Kepler", "definition": "Constance du rapport $\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM}$ pour tous les satellites d’un même astre." },
-    { "terme": "Satellite géostationnaire", "definition": "Satellite équatorial de période $23\\text{ h } 56\\text{ min}$ paraissant immobile dans le ciel ($h \\approx 35\\,800\\text{ km}$)." },
-    { "terme": "Périhélie / Aphélie", "definition": "Points d’une orbite elliptique respectivement le plus proche et le plus éloigné du Soleil." },
-    { "terme": "Vitesse de libération", "definition": "Vitesse minimale $v_L = \\sqrt{2g_0 R}$ permettant d’échapper définitivement à l’attraction d’un astre." }
+    {
+      "terme": "Champ de gravitation $\\vec{\\mathcal{G}}$",
+      "definition": "Force gravitationnelle par unité de masse créée par un astre : $\\mathcal{G}(r) = \\frac{GM}{r^2}$."
+    },
+    {
+      "terme": "Vitesse orbitale",
+      "definition": "Vitesse constante $v = \\sqrt{\\frac{GM}{r}}$ d’un satellite en orbite circulaire de rayon $r$."
+    },
+    {
+      "terme": "3e loi de Kepler",
+      "definition": "Constance du rapport $\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM}$ pour tous les satellites d’un même astre."
+    },
+    {
+      "terme": "Satellite géostationnaire",
+      "definition": "Satellite équatorial de période $23\\text{ h } 56\\text{ min}$ paraissant immobile dans le ciel ($h \\approx 35\\,800\\text{ km}$)."
+    },
+    {
+      "terme": "Périhélie / Aphélie",
+      "definition": "Points d’une orbite elliptique respectivement le plus proche et le plus éloigné du Soleil."
+    },
+    {
+      "terme": "Vitesse de libération",
+      "definition": "Vitesse minimale $v_L = \\sqrt{2g_0 R}$ permettant d’échapper définitivement à l’attraction d’un astre."
+    }
   ],
   "flashcards": [
-    { "tag": "Astuce", "front": "Comment remplacer $GM_T$ si l’énoncé donne $g_0$ et $R_T$ mais pas $M_T$ ?", "back": "Utiliser $GM_T = g_0 R_T^2$." },
-    { "tag": "Preuve BAC", "front": "Comment prouver qu’un satellite en orbite circulaire a un mouvement uniforme ?", "back": "TCI en Frenet : $\\vec{a} = \\frac{GM}{r^2}\\vec{u}_n \\implies a_t = \\frac{dv}{dt} = 0 \\implies v = \\text{cste}$." },
-    { "tag": "Kepler", "front": "Comment calculer la masse $M$ d’une planète à partir d’un de ses satellites ($r, T$) ?", "back": "$M = \\frac{4\\pi^2 r^3}{G T^2}$." },
-    { "tag": "Géostationnaire", "front": "Quelles sont les $3$ conditions pour qu’un satellite soit géostationnaire ?", "back": "1) Orbite circulaire dans le plan équatorial ; 2) Sens Ouest $\\to$ Est ; 3) $T = 23\\text{ h } 56\\text{ min}$." },
-    { "tag": "Énergie", "front": "Quelle relation lie $E_m$, $E_c$ et $E_p$ pour un satellite en orbite circulaire ?", "back": "$E_m = -E_c = \\frac{1}{2}E_p = -\\frac{GMm}{2r}$." },
-    { "tag": "Libération", "front": "Quelle est la formule de la vitesse de libération $v_L$ ?", "back": "$v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R}$." }
+    {
+      "tag": "Astuce",
+      "front": "Comment remplacer $GM_T$ si l’énoncé donne $g_0$ et $R_T$ mais pas $M_T$ ?",
+      "back": "Utiliser $GM_T = g_0 R_T^2$."
+    },
+    {
+      "tag": "Preuve BAC",
+      "front": "Comment prouver qu’un satellite en orbite circulaire a un mouvement uniforme ?",
+      "back": "TCI en Frenet : $\\vec{a} = \\frac{GM}{r^2}\\vec{u}_n \\implies a_t = \\frac{dv}{dt} = 0 \\implies v = \\text{cste}$."
+    },
+    {
+      "tag": "Kepler",
+      "front": "Comment calculer la masse $M$ d’une planète à partir d’un de ses satellites ($r, T$) ?",
+      "back": "$M = \\frac{4\\pi^2 r^3}{G T^2}$."
+    },
+    {
+      "tag": "Géostationnaire",
+      "front": "Quelles sont les $3$ conditions pour qu’un satellite soit géostationnaire ?",
+      "back": "1) Orbite circulaire dans le plan équatorial ; 2) Sens Ouest $\\to$ Est ; 3) $T = 23\\text{ h } 56\\text{ min}$."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Quelle relation lie $E_m$, $E_c$ et $E_p$ pour un satellite en orbite circulaire ?",
+      "back": "$E_m = -E_c = \\frac{1}{2}E_p = -\\frac{GMm}{2r}$."
+    },
+    {
+      "tag": "Libération",
+      "front": "Quelle est la formule de la vitesse de libération $v_L$ ?",
+      "back": "$v_L = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2g_0 R}$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-04-satellite-orbite",
+      "titre": "Satellite en orbite circulaire autour de la Terre : force gravitationnelle et 3e loi de Kepler",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Satellite en orbite circulaire autour de la Terre soumis à la force de gravitation\">\n  <defs>\n    <marker id=\"tpc04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc04Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mouvement circulaire uniforme d’un satellite à l’altitude h (r = R_T + h)</text>\n\n  <!-- Orbite circulaire centrée en O(210, 162), R_orb = 104 -->\n  <circle cx=\"210\" cy=\"162\" r=\"104\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <!-- Terre centrée en O(210, 162), R_T = 44 -->\n  <circle cx=\"210\" cy=\"162\" r=\"44\" fill=\"#DBEAFE\" stroke=\"#1D4ED8\" stroke-width=\"2.2\"/>\n  <circle cx=\"210\" cy=\"162\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"210\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Terre</text>\n  <text x=\"210\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1D4ED8\">(M_T, R_T)</text>\n\n  <!-- Satellite S en haut droite : (284, 88) -->\n  <line x1=\"210\" y1=\"162\" x2=\"284\" y2=\"88\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <text x=\"266\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">r = R_T + h</text>\n\n  <!-- Force gravitationnelle F_T/S vers O -->\n  <line x1=\"284\" y1=\"88\" x2=\"246\" y2=\"126\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tpc04Red)\"/>\n  <text x=\"234\" y=\"106\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">F_T/S</text>\n\n  <!-- Vitesse v tangente -->\n  <line x1=\"284\" y1=\"88\" x2=\"338\" y2=\"142\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#tpc04Teal)\"/>\n  <text x=\"344\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">v</text>\n\n  <!-- Satellite -->\n  <rect x=\"275\" y=\"79\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#0F172A\"/>\n  <text x=\"296\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Satellite S (m)</text>\n\n  <!-- Encadré lois de Kepler & vitesse -->\n  <rect x=\"404\" y=\"52\" width=\"294\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"551\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Relations fondamentales (Frenet)</text>\n  <text x=\"418\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Gravitation : F = G · M_T · m / r²</text>\n  <text x=\"418\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Vitesse orbitale : v = √(G · M_T / r)</text>\n  <text x=\"418\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Période : T = 2π·r / v</text>\n  <line x1=\"418\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"551\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">3e loi de Kepler : T² / r³ = 4π² / (G·M_T)</text>\n  <text x=\"551\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Indépendante de la masse m du satellite !</text>\n  <text x=\"551\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Géostationnaire : plan équatorial, T ≈ 24 h (h ≈ 36 000 km)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans le référentiel géocentrique, la force gravitationnelle est purement radiale : aₜ = 0 (v constante) et aₙ = v²/r = GM_T/r²."
+        },
+        {
+          "num": 2,
+          "label": "Ne jamais oublier r = R_T + h (en mètres) et la relation au sol g₀ = GM_T / R_T²."
+        }
+      ]
+    }
+  ]
 }

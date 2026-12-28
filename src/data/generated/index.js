@@ -99964,6 +99964,9 @@ export const GENERATED_CHAPTERS_RAW = [
             },
             "attention": "Piège classique du BAC : un mobile ayant $a_x = -2\\text{ m}\\cdot\\text{s}^{-2}$ et $v_x = -5\\text{ m}\\cdot\\text{s}^{-1}$ est ACCÉLÉRÉ (car $a_x v_x = +10 > 0$, sa vitesse augmente en norme dans le sens négatif) !"
           }
+        ],
+        "schema_ids": [
+          "tle-pc-01-repere-frenet"
         ]
       },
       {
@@ -100320,7 +100323,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-01-repere-frenet",
+        "titre": "Repère de Frenet (M ; uₜ, uₙ) : vecteurs vitesse et accélération en mouvement curviligne",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère de Frenet, vecteur vitesse et décomposition du vecteur accélération\">\n  <defs>\n    <marker id=\"tpc01Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc01Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc01Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tpc01Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Repère de Frenet (M ; uₜ, uₙ) : décomposition de l’accélération a = aₜ + aₙ</text>\n\n  <!-- Trajectoire curviligne -->\n  <path d=\"M62 246 Q178 66 396 146\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/>\n  <text x=\"86\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Trajectoire</text>\n\n  <!-- Point M(208, 134) où tangente horizontale (pente 0) -->\n  <!-- Vecteur tangent a_t (horizontal vers la droite) -->\n  <line x1=\"208\" y1=\"134\" x2=\"310\" y2=\"134\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#tpc01Blue)\"/>\n  <text x=\"320\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">aₜ (et v)</text>\n  <!-- Vecteur normal a_n (vertical vers le bas = vers la concavité) -->\n  <line x1=\"208\" y1=\"134\" x2=\"208\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#tpc01Teal)\"/>\n  <text x=\"196\" y=\"226\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">aₙ (centripète)</text>\n\n  <!-- Rectangle de projection -->\n  <line x1=\"310\" y1=\"134\" x2=\"310\" y2=\"230\" stroke=\"#CBD5E1\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"208\" y1=\"230\" x2=\"310\" y2=\"230\" stroke=\"#CBD5E1\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <rect x=\"208\" y=\"134\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.4\"/>\n\n  <!-- Accélération résultante a -->\n  <line x1=\"208\" y1=\"134\" x2=\"305\" y2=\"225\" stroke=\"#E85D3F\" stroke-width=\"3.2\" marker-end=\"url(#tpc01Red)\"/>\n  <text x=\"276\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#E85D3F\">a</text>\n\n  <!-- Point M -->\n  <circle cx=\"208\" cy=\"134\" r=\"5.5\" fill=\"#0F172A\"/>\n  <text x=\"202\" y=\"122\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">M(t)</text>\n\n  <!-- Encadré formules -->\n  <rect x=\"424\" y=\"52\" width=\"274\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"561\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Composantes dans Frenet</text>\n  <text x=\"438\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">• aₜ = dv / dt  (variation de la norme v)</text>\n  <text x=\"438\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">• aₙ = v² / R  (courbure, rayon R)</text>\n  <text x=\"438\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">• Norme : a = √(aₜ² + aₙ²)</text>\n  <line x1=\"438\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"438\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#0F766E\">a · v &gt; 0</tspan> : mouvement accéléré</text>\n  <text x=\"438\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#E85D3F\">a · v &lt; 0</tspan> : mouvement retardé</text>\n  <text x=\"438\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#3B82F6\">MCU (v = cte)</tspan> : aₜ = 0, a = aₙ = v²/R</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le vecteur vitesse v est toujours tangent à la trajectoire ; le vecteur accélération a est toujours orienté vers l’intérieur de la courbure."
+          },
+          {
+            "num": 2,
+            "label": "En mouvement circulaire uniforme (MCU), la vitesse garde une norme constante mais a ≠ 0 car a = aₙ = v²/R (centripète)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-02-bases-dynamique",
@@ -100502,6 +100523,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "$R_N = 146\\text{ N} > 0$ : la caisse reste bien en contact avec le sol."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-02-plan-incline-forces"
         ]
       },
       {
@@ -100820,7 +100844,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-02-plan-incline-forces",
+        "titre": "Bilan des forces sur un plan incliné d’angle α et projection selon les axes (Ox, Oy)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bilan des forces sur un solide glissant sur un plan incliné d'angle alpha\">\n  <defs>\n    <marker id=\"tpc02Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc02Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc02Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc02Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">2e loi de Newton sur un plan incliné : projection du poids P et de la réaction R = Rₙ + f</text>\n\n  <!-- Plan incliné 30° : base (56, 250) -> (396, 250), sommet (56, 70) -->\n  <polygon points=\"56,250 396,250 56,70\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <path d=\"M336 250 A60 60 0 0 1 344 222\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"326\" y=\"241\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n\n  <!-- Solide centré vers G(212, 134), tourné de +28° -->\n  <g transform=\"translate(212, 134) rotate(28)\">\n    <rect x=\"-32\" y=\"-22\" width=\"64\" height=\"38\" rx=\"5\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <!-- Axe Ox (sens descente) -->\n    <line x1=\"0\" y1=\"0\" x2=\"112\" y2=\"0\" stroke=\"#0F172A\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#tpc02Dark)\"/>\n    <text x=\"116\" y=\"4\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n    <!-- Réaction normale Rn -->\n    <line x1=\"0\" y1=\"16\" x2=\"0\" y2=\"-66\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#tpc02Blue)\"/>\n    <text x=\"8\" y=\"-60\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Rₙ</text>\n    <!-- Frottement f (opposé au mouvement) -->\n    <line x1=\"0\" y1=\"16\" x2=\"-68\" y2=\"16\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc02Teal)\"/>\n    <text x=\"-72\" y=\"10\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">f</text>\n  </g>\n\n  <!-- Poids P vertical vers le bas depuis G(212, 134) -->\n  <circle cx=\"212\" cy=\"134\" r=\"4\" fill=\"#0F172A\"/>\n  <line x1=\"212\" y1=\"134\" x2=\"212\" y2=\"236\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tpc02Red)\"/>\n  <text x=\"224\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">P = m·g</text>\n\n  <!-- Encadré projections -->\n  <rect x=\"430\" y=\"52\" width=\"268\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"564\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Projections (descente sur Ox)</text>\n  <text x=\"444\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Pₓ = + m·g·sin(α)</text>\n  <text x=\"444\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Pᵧ = − m·g·cos(α)</text>\n  <text x=\"444\" y=\"148\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#3B82F6\">• Sur Oy : Rₙ − m·g·cos(α) = 0</text>\n  <line x1=\"444\" y1=\"166\" x2=\"684\" y2=\"166\" stroke=\"#CBD5E1\"/>\n  <text x=\"444\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">2e loi de Newton sur Ox :</text>\n  <text x=\"564\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">a = g·sin(α) − f / m</text>\n  <text x=\"564\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Sans frottements (f = 0) : a = g·sin(α)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Toujours orienter l’axe Ox parallèlement au plan incliné et l’axe Oy perpendiculairement (Rₙ est alors purement selon Oy)."
+          },
+          {
+            "num": 2,
+            "label": "Astuce anti-erreur : quand α → 0 (plan horizontal), sin(α) → 0 donc Pₓ = 0 et cos(α) → 1 donc Pᵧ = −mg."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-03-applications-dynamique",
@@ -100947,6 +100989,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "conclusion": "Deux angles complémentaires $\\alpha$ et $90^\\circ - \\alpha$ donnent exactement la même portée !"
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-03-tir-parabolique"
         ]
       },
       {
@@ -101290,7 +101335,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-03-tir-parabolique",
+        "titre": "Mouvement d’un projectile dans un champ de pesanteur uniforme g (flèche et portée)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trajectoire parabolique d'un projectile : vecteur vitesse initiale, flèche S et portée P\">\n  <defs>\n    <marker id=\"tpc03Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc03Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc03Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc03Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Tir parabolique dans le champ de pesanteur g (sans frottements) : sommet S et portée P</text>\n\n  <!-- Axes O(72, 236) -->\n  <line x1=\"54\" y1=\"236\" x2=\"466\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc03Dark)\"/>\n  <line x1=\"72\" y1=\"256\" x2=\"72\" y2=\"54\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc03Dark)\"/>\n  <text x=\"470\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"64\" y=\"56\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">z</text>\n\n  <!-- Parabole de O(72, 236) à P(424, 236), sommet S(248, 86) -->\n  <path d=\"M72 236 Q248 -64 424 236\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n\n  <!-- Vecteur v0 -->\n  <line x1=\"72\" y1=\"236\" x2=\"146\" y2=\"112\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#tpc03Red)\"/>\n  <path d=\"M114 236 A42 42 0 0 0 94 200\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"116\" y=\"220\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <text x=\"128\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">v₀</text>\n\n  <!-- Sommet S (flèche) : v horizontal, vz = 0 -->\n  <circle cx=\"248\" cy=\"86\" r=\"5\" fill=\"#0F766E\"/>\n  <line x1=\"248\" y1=\"86\" x2=\"318\" y2=\"86\" stroke=\"#0F766E\" stroke-width=\"2.4\" marker-end=\"url(#tpc03Teal)\"/>\n  <text x=\"248\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">S (v_z = 0)</text>\n  <line x1=\"248\" y1=\"86\" x2=\"248\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"260\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Flèche z_S</text>\n\n  <!-- Champ g -->\n  <line x1=\"398\" y1=\"74\" x2=\"398\" y2=\"124\" stroke=\"#0F172A\" stroke-width=\"2.2\" marker-end=\"url(#tpc03Dark)\"/>\n  <text x=\"410\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">g</text>\n\n  <!-- Portée P -->\n  <circle cx=\"424\" cy=\"236\" r=\"5\" fill=\"#E85D3F\"/>\n  <text x=\"424\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Portée x_P</text>\n  <text x=\"72\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">O</text>\n\n  <!-- Encadré équations -->\n  <rect x=\"488\" y=\"54\" width=\"212\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"594\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Équations du tir</text>\n  <text x=\"500\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• x(t) = (v₀ cos α) · t</text>\n  <text x=\"500\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• z(t) = −½ g t² + (v₀ sin α) t</text>\n  <line x1=\"500\" y1=\"142\" x2=\"686\" y2=\"142\" stroke=\"#CBD5E1\"/>\n  <text x=\"500\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">Flèche (v_z = 0) :</text>\n  <text x=\"510\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">z_S = (v₀² sin² α) / (2g)</text>\n  <text x=\"500\" y=\"210\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Portée (z = 0) :</text>\n  <text x=\"510\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">x_P = (v₀² sin 2α) / g</text>\n  <text x=\"594\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Portée maximale pour α = 45°</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’accélération a = g est constante et verticale : le mouvement est uniforme sur Ox (vₓ = v₀ cos α) et uniformément varié sur Oz."
+          },
+          {
+            "num": 2,
+            "label": "En éliminant le temps t entre x(t) et z(t), on obtient l’équation cartésienne d’une parabole."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-04-gravitation",
@@ -101423,6 +101486,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Un satellite en orbite basse fait environ $15$ tours de Terre par jour !"
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-04-satellite-orbite"
         ]
       },
       {
@@ -101758,7 +101824,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-04-satellite-orbite",
+        "titre": "Satellite en orbite circulaire autour de la Terre : force gravitationnelle et 3e loi de Kepler",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Satellite en orbite circulaire autour de la Terre soumis à la force de gravitation\">\n  <defs>\n    <marker id=\"tpc04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc04Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mouvement circulaire uniforme d’un satellite à l’altitude h (r = R_T + h)</text>\n\n  <!-- Orbite circulaire centrée en O(210, 162), R_orb = 104 -->\n  <circle cx=\"210\" cy=\"162\" r=\"104\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <!-- Terre centrée en O(210, 162), R_T = 44 -->\n  <circle cx=\"210\" cy=\"162\" r=\"44\" fill=\"#DBEAFE\" stroke=\"#1D4ED8\" stroke-width=\"2.2\"/>\n  <circle cx=\"210\" cy=\"162\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"210\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Terre</text>\n  <text x=\"210\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1D4ED8\">(M_T, R_T)</text>\n\n  <!-- Satellite S en haut droite : (284, 88) -->\n  <line x1=\"210\" y1=\"162\" x2=\"284\" y2=\"88\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <text x=\"266\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">r = R_T + h</text>\n\n  <!-- Force gravitationnelle F_T/S vers O -->\n  <line x1=\"284\" y1=\"88\" x2=\"246\" y2=\"126\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#tpc04Red)\"/>\n  <text x=\"234\" y=\"106\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">F_T/S</text>\n\n  <!-- Vitesse v tangente -->\n  <line x1=\"284\" y1=\"88\" x2=\"338\" y2=\"142\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#tpc04Teal)\"/>\n  <text x=\"344\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">v</text>\n\n  <!-- Satellite -->\n  <rect x=\"275\" y=\"79\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#0F172A\"/>\n  <text x=\"296\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Satellite S (m)</text>\n\n  <!-- Encadré lois de Kepler & vitesse -->\n  <rect x=\"404\" y=\"52\" width=\"294\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"551\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Relations fondamentales (Frenet)</text>\n  <text x=\"418\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Gravitation : F = G · M_T · m / r²</text>\n  <text x=\"418\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Vitesse orbitale : v = √(G · M_T / r)</text>\n  <text x=\"418\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Période : T = 2π·r / v</text>\n  <line x1=\"418\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"551\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">3e loi de Kepler : T² / r³ = 4π² / (G·M_T)</text>\n  <text x=\"551\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Indépendante de la masse m du satellite !</text>\n  <text x=\"551\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Géostationnaire : plan équatorial, T ≈ 24 h (h ≈ 36 000 km)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans le référentiel géocentrique, la force gravitationnelle est purement radiale : aₜ = 0 (v constante) et aₙ = v²/r = GM_T/r²."
+          },
+          {
+            "num": 2,
+            "label": "Ne jamais oublier r = R_T + h (en mètres) et la relation au sol g₀ = GM_T / R_T²."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-05-champs-magnetiques",
@@ -101931,6 +102015,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "Comme $B_s > B_h$, l’angle $\\alpha$ est bien supérieur à $45^\\circ$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-05-solenoide-champ"
         ]
       },
       {
@@ -102235,7 +102322,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-05-solenoide-champ",
+        "titre": "Champ magnétique uniforme B à l’intérieur d’un solénoïde long et conventions 3D",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Champ magnétique uniforme à l'intérieur d'un solénoïde long\">\n  <defs>\n    <marker id=\"tpc05Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc05Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Solénoïde long (L ≥ 10 R) : champ magnétique B uniforme orienté de la face S vers la face N</text>\n\n  <!-- Corps du solénoïde (x=130..430, y=96..196) -->\n  <rect x=\"130\" y=\"96\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#94A3B8\" stroke-width=\"1.4\"/>\n  <!-- Spires (enroulements) -->\n  <g stroke=\"#0F172A\" stroke-width=\"2.4\" fill=\"none\">\n    <path d=\"M150 96 C158 96 158 196 150 196\"/><path d=\"M185 96 C193 96 193 196 185 196\"/>\n    <path d=\"M220 96 C228 96 228 196 220 196\"/><path d=\"M255 96 C263 96 263 196 255 196\"/>\n    <path d=\"M290 96 C298 96 298 196 290 196\"/><path d=\"M325 96 C333 96 333 196 325 196\"/>\n    <path d=\"M360 96 C368 96 368 196 360 196\"/><path d=\"M395 96 C403 96 403 196 395 196\"/>\n  </g>\n  <!-- Bornes courant I -->\n  <line x1=\"150\" y1=\"196\" x2=\"150\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <line x1=\"395\" y1=\"196\" x2=\"395\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <text x=\"164\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">I ↑</text>\n  <text x=\"408\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">I ↓</text>\n\n  <!-- Lignes de champ uniformes intérieures (S -> N) -->\n  <line x1=\"74\" y1=\"126\" x2=\"486\" y2=\"126\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc05Blue)\"/>\n  <line x1=\"74\" y1=\"146\" x2=\"486\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#tpc05Blue)\"/>\n  <line x1=\"74\" y1=\"166\" x2=\"486\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"2.4\" marker-end=\"url(#tpc05Blue)\"/>\n\n  <!-- Faces Sud (gauche) et Nord (droite) -->\n  <circle cx=\"110\" cy=\"76\" r=\"14\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"110\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1D4ED8\">S</text>\n  <circle cx=\"450\" cy=\"76\" r=\"14\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"450\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"488\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">B</text>\n\n  <!-- Encadré formule + conventions 3D -->\n  <rect x=\"518\" y=\"54\" width=\"182\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"609\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Intensité au centre</text>\n  <text x=\"609\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#3B82F6\">B = μ₀ · (N / L) · I</text>\n  <text x=\"609\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">μ₀ = 4π × 10⁻⁷ SI · B en Tesla (T)</text>\n  <line x1=\"532\" y1=\"142\" x2=\"686\" y2=\"142\" stroke=\"#CBD5E1\"/>\n  <text x=\"609\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Conventions 3D</text>\n  <!-- Sortant ⊙ -->\n  <circle cx=\"556\" cy=\"192\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#0F766E\" stroke-width=\"2\"/><circle cx=\"556\" cy=\"192\" r=\"3\" fill=\"#0F766E\"/>\n  <text x=\"576\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">B sortant</text>\n  <!-- Entrant ⊗ -->\n  <circle cx=\"556\" cy=\"228\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"549\" y1=\"221\" x2=\"563\" y2=\"235\" stroke=\"#E85D3F\" stroke-width=\"2\"/><line x1=\"563\" y1=\"221\" x2=\"549\" y2=\"235\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"576\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">B entrant</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’intérieur d’un solénoïde long, le champ magnétique est uniforme : même direction, même sens (S → N) et même norme B = μ₀·n·I."
+          },
+          {
+            "num": 2,
+            "label": "La règle de la main droite (pouce suivant B, doigts enroulés suivant I) donne toujours le sens du vecteur B."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-06-force-lorentz",
@@ -102361,6 +102466,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\sin\\alpha = \\frac{\\ell}{R} = \\frac{|q| B \\ell}{m v_0}"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-06-lorentz-circulaire"
         ]
       },
       {
@@ -102703,7 +102811,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-06-lorentz-circulaire",
+        "titre": "Déviation circulaire d’une particule chargée dans un champ B uniforme (Force de Lorentz)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trajectoire circulaire d'une particule chargée soumise à la force de Lorentz\">\n  <defs>\n    <marker id=\"tpc06Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc06Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Force de Lorentz Fm = q·v ∧ B : mouvement circulaire uniforme de rayon R = mv / (|q|B)</text>\n\n  <!-- Zone de champ B entrant ⊗ -->\n  <rect x=\"148\" y=\"50\" width=\"268\" height=\"214\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n  <text x=\"396\" y=\"72\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">Champ B uniforme (⊗ entrant)</text>\n\n  <!-- Symboles ⊗ -->\n  <g stroke=\"#93C5FD\" stroke-width=\"1.6\" fill=\"none\">\n    <circle cx=\"192\" cy=\"96\" r=\"8\"/><line x1=\"187\" y1=\"91\" x2=\"197\" y2=\"101\"/><line x1=\"197\" y1=\"91\" x2=\"187\" y2=\"101\"/>\n    <circle cx=\"348\" cy=\"110\" r=\"8\"/><line x1=\"343\" y1=\"105\" x2=\"353\" y2=\"115\"/><line x1=\"353\" y1=\"105\" x2=\"343\" y2=\"115\"/>\n    <circle cx=\"204\" cy=\"226\" r=\"8\"/><line x1=\"199\" y1=\"221\" x2=\"209\" y2=\"231\"/><line x1=\"209\" y1=\"221\" x2=\"199\" y2=\"231\"/>\n    <circle cx=\"364\" cy=\"226\" r=\"8\"/><line x1=\"359\" y1=\"221\" x2=\"369\" y2=\"231\"/><line x1=\"369\" y1=\"221\" x2=\"359\" y2=\"231\"/>\n  </g>\n\n  <!-- Entrée rectiligne puis arc circulaire (centre C(148, 128), R = 92) -->\n  <line x1=\"50\" y1=\"220\" x2=\"148\" y2=\"220\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc06Teal)\"/>\n  <text x=\"96\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">v₀ (q &gt; 0)</text>\n\n  <!-- Quart de cercle de (148, 220) à (240, 128) -->\n  <path d=\"M148 220 A92 92 0 0 0 240 128\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <!-- Point M sur l'arc en (213, 193) : v tangent, Fm vers C(148, 128) -->\n  <circle cx=\"213\" cy=\"193\" r=\"5\" fill=\"#0F172A\"/>\n  <line x1=\"213\" y1=\"193\" x2=\"250\" y2=\"156\" stroke=\"#0F766E\" stroke-width=\"2.6\" marker-end=\"url(#tpc06Teal)\"/>\n  <text x=\"260\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">v</text>\n  <line x1=\"213\" y1=\"193\" x2=\"174\" y2=\"154\" stroke=\"#E85D3F\" stroke-width=\"2.8\" marker-end=\"url(#tpc06Red)\"/>\n  <text x=\"166\" y=\"168\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Fm</text>\n\n  <!-- Centre de courbure C et rayon R -->\n  <circle cx=\"148\" cy=\"128\" r=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"138\" y=\"132\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">C</text>\n  <line x1=\"148\" y1=\"128\" x2=\"240\" y2=\"128\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <text x=\"194\" y=\"121\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"438\" y=\"50\" width=\"260\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"568\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Résultats clés (v₀ ⊥ B)</text>\n  <text x=\"452\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Puissance P(Fm) = Fm · v = 0</text>\n  <text x=\"462\" y=\"120\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">⇒ la norme v = v₀ reste constante !</text>\n  <text x=\"452\" y=\"148\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">• Rayon : R = m·v₀ / (|q|·B)</text>\n  <text x=\"452\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">• Période : T = 2π·m / (|q|·B)</text>\n  <line x1=\"452\" y1=\"192\" x2=\"684\" y2=\"192\" stroke=\"#CBD5E1\"/>\n  <text x=\"452\" y=\"216\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Spectrographe : sépare isotopes selon m</text>\n  <text x=\"452\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Filtre de Wien (E ⊥ B) : v = E / B</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La force magnétique Fm étant toujours perpendiculaire à v, son travail est nul : elle dévie la particule sans modifier sa vitesse."
+          },
+          {
+            "num": 2,
+            "label": "Dans un spectrographe de masse, les ions plus lourds (m plus grande) décrivent un demi-cercle de plus grand rayon R."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-07-laplace",
@@ -102828,6 +102954,9 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "attention": "Lisez très attentivement l’énoncé sur des rails inclinés : $\\vec{B}$ perpendiculaire aux rails donne $F = mg\\sin\\alpha$, tandis que $\\vec{B}$ vertical donne $F = mg\\tan\\alpha$ !"
           }
+        ],
+        "schema_ids": [
+          "tle-pc-07-rails-laplace"
         ]
       },
       {
@@ -103166,7 +103295,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-07-rails-laplace",
+        "titre": "Expérience des rails de Laplace et expression de la force électromagnétique F = I·ℓ ∧ B",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Expérience des rails de Laplace et force électromagnétique F = I l vectoriel B\">\n  <defs>\n    <marker id=\"tpc07Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"tpc07Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc07Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Rails de Laplace : une tige parcourue par I dans un champ B subit la force F = I · MN ∧ B</text>\n\n  <!-- Générateur à gauche -->\n  <rect x=\"34\" y=\"114\" width=\"54\" height=\"64\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"61\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">G</text>\n  <text x=\"61\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"61\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">−</text>\n\n  <!-- Deux rails horizontaux -->\n  <line x1=\"88\" y1=\"118\" x2=\"416\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"88\" y1=\"210\" x2=\"416\" y2=\"210\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I →</text>\n\n  <!-- Zone champ B (vertical vers le haut ⊙) -->\n  <rect x=\"196\" y=\"84\" width=\"176\" height=\"160\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"222\" cy=\"104\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/><circle cx=\"222\" cy=\"104\" r=\"2.5\" fill=\"#3B82F6\"/>\n  <text x=\"238\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">B (⊙ sortant)</text>\n\n  <!-- Tige mobile MN en x=268 -->\n  <line x1=\"268\" y1=\"112\" x2=\"268\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"268\" y1=\"138\" x2=\"268\" y2=\"184\" stroke=\"#F2AE35\" stroke-width=\"2.6\" marker-end=\"url(#tpc07Red)\"/>\n  <text x=\"268\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">M</text>\n  <text x=\"268\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">N</text>\n  <text x=\"256\" y=\"168\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I (ℓ)</text>\n\n  <!-- Force de Laplace F vers la droite -->\n  <line x1=\"272\" y1=\"164\" x2=\"364\" y2=\"164\" stroke=\"#0F766E\" stroke-width=\"3.4\" marker-end=\"url(#tpc07Teal)\"/>\n  <text x=\"326\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">F (Laplace)</text>\n\n  <!-- Encadré caractéristiques -->\n  <rect x=\"444\" y=\"54\" width=\"254\" height=\"202\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"571\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Caractéristiques de F</text>\n  <text x=\"458\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">• F = I · ℓ · B · sin(α)</text>\n  <text x=\"458\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Si MN ⊥ B (α = 90°) : F = I · ℓ · B</text>\n  <line x1=\"458\" y1=\"146\" x2=\"684\" y2=\"146\" stroke=\"#CBD5E1\"/>\n  <text x=\"458\" y=\"170\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Point d’application : milieu de MN</text>\n  <text x=\"458\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Direction : ⊥ au plan (I·ℓ, B)</text>\n  <text x=\"458\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Sens : règle des 3 doigts / main droite</text>\n  <text x=\"458\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">• Travail : W = F · Δx = I · ΔΦ (Maxwell)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Seule la portion ℓ de la tige effectivement plongée dans le champ magnétique B subit la force de Laplace."
+          },
+          {
+            "num": 2,
+            "label": "Si l’on inverse le sens de I ou le sens de B (mais pas les deux), le sens de la force F s’inverse."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-08-induction-rl",
@@ -103322,6 +103469,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "Tension aux bornes de la bobine : $u_L(t) = r i(t) + L\\frac{di}{dt} = r I_p + R I_p e^{-t/\\tau}$ (si $r = 0$, $u_L(t) = E e^{-t/\\tau}$ décroît de $E$ à $0$)."
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-08-dipole-rl-courbe"
         ]
       },
       {
@@ -103637,7 +103787,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-08-dipole-rl-courbe",
+        "titre": "Établissement du courant dans un dipôle (R, L) série et constante de temps τ = L / R",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe d'établissement du courant i(t) dans un dipôle RL et constante de temps tau\">\n  <defs>\n    <marker id=\"tpc08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dipôle (R, L) : établissement du courant i(t) = I₀(1 − e^(−t/τ)) avec τ = L / R</text>\n\n  <!-- Gauche : Schéma circuit RL -->\n  <rect x=\"22\" y=\"46\" width=\"234\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"139\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Circuit (R, L) série</text>\n\n  <rect x=\"58\" y=\"96\" width=\"162\" height=\"110\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"58\" cy=\"151\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"58\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">E</text>\n  <!-- Résistor R en haut -->\n  <rect x=\"108\" y=\"86\" width=\"60\" height=\"20\" rx=\"3\" fill=\"#FEF3C7\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"138\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <!-- Bobine L en bas (arceaux) -->\n  <rect x=\"104\" y=\"196\" width=\"70\" height=\"20\" fill=\"#F8FAFC\"/>\n  <path d=\"M106 206 Q114 188 122 206 Q130 188 138 206 Q146 188 154 206 Q162 188 170 206\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <text x=\"138\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Bobine (L, r)</text>\n  <text x=\"139\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_L = L·(di/dt) + r·i</text>\n\n  <!-- Droite : Graphe i(t) -->\n  <rect x=\"276\" y=\"46\" width=\"422\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"487\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Courbe i(t) : régime transitoire puis permanent</text>\n\n  <line x1=\"326\" y1=\"236\" x2=\"674\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc08Dark)\"/>\n  <line x1=\"326\" y1=\"246\" x2=\"326\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc08Dark)\"/>\n  <text x=\"678\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">t</text>\n  <text x=\"318\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">i(t)</text>\n\n  <!-- Asymptote I0 en y=104 -->\n  <line x1=\"326\" y1=\"104\" x2=\"664\" y2=\"104\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <text x=\"318\" y=\"108\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I₀</text>\n  <text x=\"654\" y=\"98\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">I₀ = E / R_tot</text>\n\n  <!-- Tangente à l'origine coupant I0 à t = tau (x = 392) -->\n  <line x1=\"326\" y1=\"236\" x2=\"392\" y2=\"104\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"392\" y1=\"104\" x2=\"392\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <text x=\"392\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n\n  <!-- Courbe i(t) = I0(1-e^-t/tau) : (326,236), (392,153), (458,122), (524,111), (656,105) -->\n  <path d=\"M326 236 C356 178 392 140 458 120 C520 107 588 105 660 105\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <circle cx=\"392\" cy=\"153\" r=\"4.5\" fill=\"#0F766E\"/>\n  <line x1=\"326\" y1=\"153\" x2=\"392\" y2=\"153\" stroke=\"#94A3B8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <text x=\"318\" y=\"157\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">0,63·I₀</text>\n  <text x=\"586\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">5τ (régime permanent)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une bobine s’oppose aux variations brusques du courant : i(t) est toujours continue (jamais de saut vertical)."
+          },
+          {
+            "num": 2,
+            "label": "Méthode graphique pour lire τ = L/R_tot : intersection de la tangente à t = 0 avec l’asymptote I₀, ou abscisse à 63 % de I₀."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-09-dipole-rc",
@@ -103763,6 +103931,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "- Méthode de la tangente : la tangente à $u_C(t)$ à l’origine $t = 0$ (de pente $\\frac{E}{\\tau}$) coupe l’asymptote horizontale $u_C = E$ exactement à l’abscisse $t = \\tau$ !"
             ]
           }
+        ],
+        "schema_ids": [
+          "tle-pc-09-charge-decharge-rc"
         ]
       },
       {
@@ -104108,7 +104279,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-09-charge-decharge-rc",
+        "titre": "Charge et décharge d’un condensateur dans un dipôle (R, C) et lecture de τ = R · C",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes de charge et de décharge d'un condensateur RC avec constante de temps tau\">\n  <defs>\n    <marker id=\"tpc09Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dipôle (R, C) : charge u_C = E(1 − e^(−t/τ)) et décharge u_C = E·e^(−t/τ)  (τ = R·C)</text>\n\n  <!-- Gauche : Charge -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">1. Charge du condensateur</text>\n\n  <line x1=\"68\" y1=\"230\" x2=\"328\" y2=\"230\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <line x1=\"68\" y1=\"242\" x2=\"68\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <text x=\"60\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C</text>\n  <line x1=\"68\" y1=\"106\" x2=\"318\" y2=\"106\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"60\" y=\"110\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E</text>\n\n  <line x1=\"68\" y1=\"230\" x2=\"122\" y2=\"106\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"122\" y1=\"106\" x2=\"122\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <path d=\"M68 230 C92 174 122 140 176 120 C226 108 274 107 316 107\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <circle cx=\"122\" cy=\"152\" r=\"4.5\" fill=\"#0F766E\"/>\n  <text x=\"122\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n  <text x=\"60\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">0,63E</text>\n  <text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C(τ) = 0,63·E  ·  Charge complète à 5τ</text>\n\n  <!-- Droite : Décharge -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2. Décharge dans R</text>\n\n  <line x1=\"418\" y1=\"230\" x2=\"678\" y2=\"230\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <line x1=\"418\" y1=\"242\" x2=\"418\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <text x=\"410\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C</text>\n  <text x=\"410\" y=\"110\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E</text>\n\n  <line x1=\"418\" y1=\"106\" x2=\"472\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"472\" y1=\"184\" x2=\"472\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <path d=\"M418 106 C442 162 472 196 526 216 C576 227 624 229 666 229\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"472\" cy=\"184\" r=\"4.5\" fill=\"#0F766E\"/>\n  <text x=\"472\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n  <text x=\"410\" y=\"188\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">0,37E</text>\n  <text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C(τ) = 0,37·E  ·  Énergie : E_e = ½ C u_C²</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La tension u_C(t) aux bornes d’un condensateur est toujours continue ; l’intensité i = C·(du_C/dt) peut subir une discontinuité."
+          },
+          {
+            "num": 2,
+            "label": "Analyse dimensionnelle : [τ] = [R]·[C] = (V/A)·(A·s/V) = s (secondes)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-10-oscillations-electriques",
@@ -104293,6 +104482,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "verification": "$U_C = \\frac{I_0}{C\\omega_0} = \\frac{0,50}{10^{-5} \\times 10^3} = 50\\text{ V}$."
             }
           }
+        ],
+        "schema_ids": [
+          "tle-pc-10-resonance-rlc"
         ]
       }
     ],
@@ -104570,7 +104762,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "tle-pc-10-resonance-rlc",
+        "titre": "Courbes de résonance d’intensité I(N) d’un circuit (R, L, C) série et bande passante",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes de résonance d'intensité d'un circuit RLC série et bande passante à -3 dB\">\n  <defs>\n    <marker id=\"tpc10Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Résonance d’intensité en circuit (R, L, C) forcé : fréquence N₀, bande passante ΔN et facteur Q</text>\n\n  <!-- Axes -->\n  <line x1=\"64\" y1=\"242\" x2=\"434\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc10Dark)\"/>\n  <line x1=\"84\" y1=\"258\" x2=\"84\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#tpc10Dark)\"/>\n  <text x=\"438\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">N (Hz)</text>\n  <text x=\"76\" y=\"54\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">I (A)</text>\n\n  <!-- Courbe R1 faible (résonance aiguë, pic en x=240, y=72) -->\n  <path d=\"M96 238 C164 234 196 200 218 118 C228 82 234 72 240 72 C246 72 252 82 262 118 C284 200 326 232 414 238\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"276\" y=\"78\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">R₁ faible (aiguë)</text>\n\n  <!-- Courbe R2 grande (résonance floue, pic en x=240, y=172) -->\n  <path d=\"M96 238 C156 234 198 172 240 172 C282 172 330 232 414 238\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n  <text x=\"336\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">R₂ élevée (floue)</text>\n\n  <!-- Fréquence N0 -->\n  <line x1=\"240\" y1=\"72\" x2=\"240\" y2=\"242\" stroke=\"#0F172A\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"240\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">N₀</text>\n\n  <!-- Niveau I_max / sqrt(2) en y = 122 : coupe R1 en x=216 (N1) et x=264 (N2) -->\n  <line x1=\"84\" y1=\"122\" x2=\"264\" y2=\"122\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"216\" y1=\"122\" x2=\"216\" y2=\"242\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"264\" y1=\"122\" x2=\"264\" y2=\"242\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"216\" y1=\"122\" x2=\"264\" y2=\"122\" stroke=\"#0F766E\" stroke-width=\"3\"/>\n  <text x=\"78\" y=\"126\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">I₀/√2</text>\n  <text x=\"216\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">N₁</text>\n  <text x=\"264\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">N₂</text>\n  <text x=\"292\" y=\"126\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">ΔN = N₂ − N₁</text>\n\n  <!-- Encadré formules résonance -->\n  <rect x=\"462\" y=\"54\" width=\"236\" height=\"206\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"580\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">À la résonance (N = N₀)</text>\n  <text x=\"476\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• L·C·ω₀² = 1  ⇒  N₀ = 1/(2π√LC)</text>\n  <text x=\"476\" y=\"130\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• Impédance minimale : Z = R</text>\n  <text x=\"476\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• u et i en phase : φ = 0</text>\n  <text x=\"476\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Intensité max : I₀ = U / R</text>\n  <line x1=\"476\" y1=\"190\" x2=\"684\" y2=\"190\" stroke=\"#CBD5E1\"/>\n  <text x=\"476\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Bande passante : ΔN = R / (2πL)</text>\n  <text x=\"476\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">• Facteur de qualité : Q = N₀ / ΔN</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À la résonance, la bobine et le condensateur se compensent (Lω₀ = 1/Cω₀) : le circuit se comporte comme une résistance pure R."
+          },
+          {
+            "num": 2,
+            "label": "Plus la résistance R est faible, plus le facteur de qualité Q est grand (surtension aux bornes de C ou L : U_C = Q · U)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tle-pc-11-oscillations-mecaniques",

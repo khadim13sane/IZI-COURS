@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est l’unité SI du flux magnétique $\\Phi$ ?",
-      "options": ["Le tesla ($\\text{T}$)", "Le weber ($\\text{Wb}$)", "Le henry ($\\text{H}$)", "Le volt ($\\text{V}$)"],
+      "options": [
+        "Le tesla ($\\text{T}$)",
+        "Le weber ($\\text{Wb}$)",
+        "Le henry ($\\text{H}$)",
+        "Le volt ($\\text{V}$)"
+      ],
       "correctIndex": 1,
       "explanation": "Le flux magnétique $\\Phi = BS\\cos\\theta$ s’exprime en weber ($1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$)."
     },
     {
       "question": "Quelle est l’unité SI de l’inductance propre $L$ d’une bobine ?",
-      "options": ["Le farad ($\\text{F}$)", "Le henry ($\\text{H}$)", "L’ohm ($\\Omega$)", "Le weber ($\\text{Wb}$)"],
+      "options": [
+        "Le farad ($\\text{F}$)",
+        "Le henry ($\\text{H}$)",
+        "L’ohm ($\\Omega$)",
+        "Le weber ($\\text{Wb}$)"
+      ],
       "correctIndex": 1,
       "explanation": "L’inductance $L$ s’exprime en henry ($\\text{H}$)."
     },
     {
       "question": "Dans un circuit $(R, L)$ alimenté par une tension continue $E$, quelle est la tension aux bornes d’une bobine IDÉALE ($r = 0$) en régime PERMANENT ($i = \\text{cste}$) ?",
-      "options": ["$E$", "$0\\text{ V}$ (elle se comporte comme un fil)", "$L I$", "$R I$"],
+      "options": [
+        "$E$",
+        "$0\\text{ V}$ (elle se comporte comme un fil)",
+        "$L I$",
+        "$R I$"
+      ],
       "correctIndex": 1,
       "explanation": "En régime permanent, $\\frac{di}{dt} = 0$, donc $u_L = L\\frac{di}{dt} = 0\\text{ V}$."
     }
@@ -137,6 +152,9 @@
             "Tension aux bornes de la bobine : $u_L(t) = r i(t) + L\\frac{di}{dt} = r I_p + R I_p e^{-t/\\tau}$ (si $r = 0$, $u_L(t) = E e^{-t/\\tau}$ décroît de $E$ à $0$)."
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-08-dipole-rl-courbe"
       ]
     },
     {
@@ -253,73 +271,133 @@
   "quiz": [
     {
       "question": "D’après la loi de Faraday, la f.é.m. induite $e$ vaut :",
-      "options": ["$e = +\\frac{d\\Phi}{dt}$", "$e = -\\frac{d\\Phi}{dt}$", "$e = -L i$", "$e = R i$"],
+      "options": [
+        "$e = +\\frac{d\\Phi}{dt}$",
+        "$e = -\\frac{d\\Phi}{dt}$",
+        "$e = -L i$",
+        "$e = R i$"
+      ],
       "correctIndex": 1,
       "explanation": "$e = -\\frac{d\\Phi}{dt}$ (le signe $-$ traduit la loi de Lenz)."
     },
     {
       "question": "Si le flux $\\Phi$ à travers un circuit reste CONSTANT dans le temps, la f.é.m. induite vaut :",
-      "options": ["$NBS$", "$0\\text{ V}$", "$-\\Phi$", "$L i$"],
+      "options": [
+        "$NBS$",
+        "$0\\text{ V}$",
+        "$-\\Phi$",
+        "$L i$"
+      ],
       "correctIndex": 1,
       "explanation": "Il n’y a induction que si le flux VARIE : $\\frac{d\\Phi}{dt} = 0 \\implies e = 0$."
     },
     {
       "question": "Quelle grandeur physique est toujours CONTINUE aux bornes d’une bobine ?",
-      "options": ["La tension $u_L(t)$", "L’intensité $i(t)$", "La dérivée $\\frac{di}{dt}$", "La puissance"],
+      "options": [
+        "La tension $u_L(t)$",
+        "L’intensité $i(t)$",
+        "La dérivée $\\frac{di}{dt}$",
+        "La puissance"
+      ],
       "correctIndex": 1,
       "explanation": "Une bobine s’oppose aux variations brutales du courant : $i(t)$ est toujours continue."
     },
     {
       "question": "Quelle est la constante de temps $\\tau$ d’un circuit $(R, L)$ de résistance totale $R_t = R + r$ ?",
-      "options": ["$\\tau = R_t L$", "$\\tau = \\frac{L}{R_t}$", "$\\tau = \\frac{R_t}{L}$", "$\\tau = \\sqrt{L R_t}$"],
+      "options": [
+        "$\\tau = R_t L$",
+        "$\\tau = \\frac{L}{R_t}$",
+        "$\\tau = \\frac{R_t}{L}$",
+        "$\\tau = \\sqrt{L R_t}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\tau = \\frac{L}{R + r}$ (en secondes)."
     },
     {
       "question": "Lors de l’établissement du courant dans $(R, L)$, que vaut $i(\\tau)$ ?",
-      "options": ["$0,37\\,I_p$", "$0,63\\,I_p$", "$0,50\\,I_p$", "$I_p$"],
+      "options": [
+        "$0,37\\,I_p$",
+        "$0,63\\,I_p$",
+        "$0,50\\,I_p$",
+        "$I_p$"
+      ],
       "correctIndex": 1,
       "explanation": "$i(\\tau) = I_p(1 - e^{-1}) \\approx 0,63\\,I_p$."
     },
     {
       "question": "Lors de la rupture du courant dans $(R, L)$, que vaut $i(\\tau)$ ?",
-      "options": ["$0,63\\,I_p$", "$0,37\\,I_p$", "$0$", "$0,50\\,I_p$"],
+      "options": [
+        "$0,63\\,I_p$",
+        "$0,37\\,I_p$",
+        "$0$",
+        "$0,50\\,I_p$"
+      ],
       "correctIndex": 1,
       "explanation": "$i(\\tau) = I_p e^{-1} \\approx 0,37\\,I_p$."
     },
     {
       "question": "Quelle est l’énergie magnétique emmagasinée dans une bobine d’inductance $L$ parcourue par $i$ ?",
-      "options": ["$L i^2$", "$\\frac{1}{2} L i^2$", "$\\frac{1}{2} L^2 i$", "$L \\frac{di}{dt}$"],
+      "options": [
+        "$L i^2$",
+        "$\\frac{1}{2} L i^2$",
+        "$\\frac{1}{2} L^2 i$",
+        "$L \\frac{di}{dt}$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_m = \\frac{1}{2} L i^2$ (en joules)."
     },
     {
       "question": "À quoi sert une diode de roue libre montée en parallèle d’une bobine ?",
-      "options": ["À augmenter $I_p$", "À éviter la surtension et l’étincelle à l’ouverture de l’interrupteur", "À redresser le courant alternatif", "À charger la bobine plus vite"],
+      "options": [
+        "À augmenter $I_p$",
+        "À éviter la surtension et l’étincelle à l’ouverture de l’interrupteur",
+        "À redresser le courant alternatif",
+        "À charger la bobine plus vite"
+      ],
       "correctIndex": 1,
       "explanation": "Elle offre un chemin fermé au courant lors de l’ouverture, évitant une rupture brutale ($\\frac{di}{dt} \\to -\\infty$)."
     },
     {
       "question": "En convention récepteur, la tension aux bornes d’une bobine réelle $(L, r)$ s’écrit :",
-      "options": ["$u_L = r i - L\\frac{di}{dt}$", "$u_L = r i + L\\frac{di}{dt}$", "$u_L = L i + r\\frac{di}{dt}$", "$u_L = -L\\frac{di}{dt}$"],
+      "options": [
+        "$u_L = r i - L\\frac{di}{dt}$",
+        "$u_L = r i + L\\frac{di}{dt}$",
+        "$u_L = L i + r\\frac{di}{dt}$",
+        "$u_L = -L\\frac{di}{dt}$"
+      ],
       "correctIndex": 1,
       "explanation": "En convention récepteur : $u_L = r i + L\\frac{di}{dt}$."
     },
     {
       "question": "Comment varie l’inductance $L = \\mu_0 \\frac{N^2 S}{\\ell}$ d’un solénoïde si on double le nombre de spires $N$ (à $S, \\ell$ fixés) ?",
-      "options": ["Doublée", "Multipliée par $4$", "Divisée par $2$", "Inchangée"],
+      "options": [
+        "Doublée",
+        "Multipliée par $4$",
+        "Divisée par $2$",
+        "Inchangée"
+      ],
       "correctIndex": 1,
       "explanation": "$L$ est proportionnelle à $N^2$, donc $2^2 = 4$."
     },
     {
       "question": "Une tige de longueur $\\ell$ glisse à vitesse $v$ perpendiculairement à $\\vec{B}$. Quelle est la f.é.m. induite $|e|$ ?",
-      "options": ["$B\\ell / v$", "$B\\ell v$", "$\\frac{1}{2} B\\ell v^2$", "$B v / \\ell$"],
+      "options": [
+        "$B\\ell / v$",
+        "$B\\ell v$",
+        "$\\frac{1}{2} B\\ell v^2$",
+        "$B v / \\ell$"
+      ],
       "correctIndex": 1,
       "explanation": "$|e| = \\frac{d\\Phi}{dt} = B\\ell\\frac{dx}{dt} = B\\ell v$."
     },
     {
       "question": "Que vaut la tension $u_L(0^+)$ juste après la fermeture de l’interrupteur ($i(0^+) = 0$) ?",
-      "options": ["$0\\text{ V}$", "$E$", "$r I_p$", "$E / 2$"],
+      "options": [
+        "$0\\text{ V}$",
+        "$E$",
+        "$r I_p$",
+        "$E / 2$"
+      ],
       "correctIndex": 1,
       "explanation": "Comme $i(0^+) = 0$, $u_R(0^+) = 0$, donc par la loi des mailles $u_L(0^+) = E$."
     }
@@ -333,20 +411,82 @@
     "Rupture : $i(t) = I_p e^{-t/\\tau}$ ($i(\\tau) = 0,37\\,I_p$)."
   ],
   "lexique": [
-    { "terme": "Flux magnétique $\\Phi$", "definition": "Grandeur algébrique $\\Phi = NBS\\cos\\theta$ (en weber) mesurant le champ traversant une surface." },
-    { "terme": "Loi de Lenz", "definition": "Loi de modération : les effets de l’induction s’opposent toujours à la cause qui la produit." },
-    { "terme": "Auto-induction", "definition": "Induction créée dans une bobine par la variation de son propre courant $i(t)$." },
-    { "terme": "Inductance propre $L$", "definition": "Coefficient positif (en henry $\\text{H}$) liant le flux propre au courant : $\\Phi_p = Li$." },
-    { "terme": "Constante de temps $\\tau$", "definition": "Durée caractéristique $\\tau = \\frac{L}{R + r}$ du régime transitoire d’un dipôle $(R, L)$." },
-    { "terme": "Diode de roue libre", "definition": "Diode protégeant un circuit inductif contre les surtensions lors de l’ouverture." }
+    {
+      "terme": "Flux magnétique $\\Phi$",
+      "definition": "Grandeur algébrique $\\Phi = NBS\\cos\\theta$ (en weber) mesurant le champ traversant une surface."
+    },
+    {
+      "terme": "Loi de Lenz",
+      "definition": "Loi de modération : les effets de l’induction s’opposent toujours à la cause qui la produit."
+    },
+    {
+      "terme": "Auto-induction",
+      "definition": "Induction créée dans une bobine par la variation de son propre courant $i(t)$."
+    },
+    {
+      "terme": "Inductance propre $L$",
+      "definition": "Coefficient positif (en henry $\\text{H}$) liant le flux propre au courant : $\\Phi_p = Li$."
+    },
+    {
+      "terme": "Constante de temps $\\tau$",
+      "definition": "Durée caractéristique $\\tau = \\frac{L}{R + r}$ du régime transitoire d’un dipôle $(R, L)$."
+    },
+    {
+      "terme": "Diode de roue libre",
+      "definition": "Diode protégeant un circuit inductif contre les surtensions lors de l’ouverture."
+    }
   ],
   "flashcards": [
-    { "tag": "Faraday", "front": "Quelle est la formule de la loi de Faraday ?", "back": "$e = -\\frac{d\\Phi}{dt}$ (et $e = -L\\frac{di}{dt}$ en auto-induction)." },
-    { "tag": "Continuité", "front": "Quelle grandeur ne peut pas subir de discontinuité dans un dipôle $(R, L)$ ?", "back": "L’intensité $i(t)$ (tandis que $u_L(t)$ peut sauter brusquement !)." },
-    { "tag": "Constante de temps", "front": "Quelle est l’expression de $\\tau$ dans un circuit $(R, L, r)$ ?", "back": "$\\tau = \\frac{L}{R + r}$ (ne jamais oublier la résistance interne $r$ de la bobine !)." },
-    { "tag": "Établissement", "front": "Quelle est l’expression de $i(t)$ lors de l’établissement du courant ?", "back": "$i(t) = I_p(1 - e^{-t/\\tau})$ avec $I_p = \\frac{E}{R + r}$." },
-    { "tag": "Énergie", "front": "Quelle est l’énergie emmagasinée par une bobine ?", "back": "$E_m = \\frac{1}{2} L i^2$ (en joules)." },
-    { "tag": "Graphique", "front": "Comment lire $\\tau$ sur la courbe $i(t)$ d’établissement ?", "back": "Intersection de la tangente en $t = 0$ avec l’asymptote $I_p$, ou abscisse correspondant à $0,63\\,I_p$." }
+    {
+      "tag": "Faraday",
+      "front": "Quelle est la formule de la loi de Faraday ?",
+      "back": "$e = -\\frac{d\\Phi}{dt}$ (et $e = -L\\frac{di}{dt}$ en auto-induction)."
+    },
+    {
+      "tag": "Continuité",
+      "front": "Quelle grandeur ne peut pas subir de discontinuité dans un dipôle $(R, L)$ ?",
+      "back": "L’intensité $i(t)$ (tandis que $u_L(t)$ peut sauter brusquement !)."
+    },
+    {
+      "tag": "Constante de temps",
+      "front": "Quelle est l’expression de $\\tau$ dans un circuit $(R, L, r)$ ?",
+      "back": "$\\tau = \\frac{L}{R + r}$ (ne jamais oublier la résistance interne $r$ de la bobine !)."
+    },
+    {
+      "tag": "Établissement",
+      "front": "Quelle est l’expression de $i(t)$ lors de l’établissement du courant ?",
+      "back": "$i(t) = I_p(1 - e^{-t/\\tau})$ avec $I_p = \\frac{E}{R + r}$."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Quelle est l’énergie emmagasinée par une bobine ?",
+      "back": "$E_m = \\frac{1}{2} L i^2$ (en joules)."
+    },
+    {
+      "tag": "Graphique",
+      "front": "Comment lire $\\tau$ sur la courbe $i(t)$ d’établissement ?",
+      "back": "Intersection de la tangente en $t = 0$ avec l’asymptote $I_p$, ou abscisse correspondant à $0,63\\,I_p$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-08-dipole-rl-courbe",
+      "titre": "Établissement du courant dans un dipôle (R, L) série et constante de temps τ = L / R",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe d'établissement du courant i(t) dans un dipôle RL et constante de temps tau\">\n  <defs>\n    <marker id=\"tpc08Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dipôle (R, L) : établissement du courant i(t) = I₀(1 − e^(−t/τ)) avec τ = L / R</text>\n\n  <!-- Gauche : Schéma circuit RL -->\n  <rect x=\"22\" y=\"46\" width=\"234\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"139\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Circuit (R, L) série</text>\n\n  <rect x=\"58\" y=\"96\" width=\"162\" height=\"110\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"58\" cy=\"151\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"58\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">E</text>\n  <!-- Résistor R en haut -->\n  <rect x=\"108\" y=\"86\" width=\"60\" height=\"20\" rx=\"3\" fill=\"#FEF3C7\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <text x=\"138\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">R</text>\n  <!-- Bobine L en bas (arceaux) -->\n  <rect x=\"104\" y=\"196\" width=\"70\" height=\"20\" fill=\"#F8FAFC\"/>\n  <path d=\"M106 206 Q114 188 122 206 Q130 188 138 206 Q146 188 154 206 Q162 188 170 206\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/>\n  <text x=\"138\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Bobine (L, r)</text>\n  <text x=\"139\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_L = L·(di/dt) + r·i</text>\n\n  <!-- Droite : Graphe i(t) -->\n  <rect x=\"276\" y=\"46\" width=\"422\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"487\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Courbe i(t) : régime transitoire puis permanent</text>\n\n  <line x1=\"326\" y1=\"236\" x2=\"674\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc08Dark)\"/>\n  <line x1=\"326\" y1=\"246\" x2=\"326\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc08Dark)\"/>\n  <text x=\"678\" y=\"240\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">t</text>\n  <text x=\"318\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">i(t)</text>\n\n  <!-- Asymptote I0 en y=104 -->\n  <line x1=\"326\" y1=\"104\" x2=\"664\" y2=\"104\" stroke=\"#E85D3F\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/>\n  <text x=\"318\" y=\"108\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">I₀</text>\n  <text x=\"654\" y=\"98\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">I₀ = E / R_tot</text>\n\n  <!-- Tangente à l'origine coupant I0 à t = tau (x = 392) -->\n  <line x1=\"326\" y1=\"236\" x2=\"392\" y2=\"104\" stroke=\"#0F766E\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"392\" y1=\"104\" x2=\"392\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <text x=\"392\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n\n  <!-- Courbe i(t) = I0(1-e^-t/tau) : (326,236), (392,153), (458,122), (524,111), (656,105) -->\n  <path d=\"M326 236 C356 178 392 140 458 120 C520 107 588 105 660 105\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <circle cx=\"392\" cy=\"153\" r=\"4.5\" fill=\"#0F766E\"/>\n  <line x1=\"326\" y1=\"153\" x2=\"392\" y2=\"153\" stroke=\"#94A3B8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n  <text x=\"318\" y=\"157\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F766E\">0,63·I₀</text>\n  <text x=\"586\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">5τ (régime permanent)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Une bobine s’oppose aux variations brusques du courant : i(t) est toujours continue (jamais de saut vertical)."
+        },
+        {
+          "num": 2,
+          "label": "Méthode graphique pour lire τ = L/R_tot : intersection de la tangente à t = 0 avec l’asymptote I₀, ou abscisse à 63 % de I₀."
+        }
+      ]
+    }
+  ]
 }

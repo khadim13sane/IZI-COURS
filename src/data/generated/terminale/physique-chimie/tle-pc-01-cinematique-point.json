@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Si $x(t) = 3t^2 - 4t + 2$ (en mètres), quelle est la vitesse $v_x(t) = \\frac{dx}{dt}$ ?",
-      "options": ["$3t - 4$", "$6t - 4$", "$6t$", "$t^3 - 2t^2 + 2t$"],
+      "options": [
+        "$3t - 4$",
+        "$6t - 4$",
+        "$6t$",
+        "$t^3 - 2t^2 + 2t$"
+      ],
       "correctIndex": 1,
       "explanation": "La vitesse est la dérivée première de la position par rapport au temps : $v_x(t) = \\frac{d}{dt}(3t^2 - 4t + 2) = 6t - 4\\text{ m}\\cdot\\text{s}^{-1}$."
     },
     {
       "question": "Quelle est l’unité SI de l’accélération ?",
-      "options": ["$\\text{m}\\cdot\\text{s}^{-1}$", "$\\text{m}\\cdot\\text{s}^{-2}$", "$\\text{N}\\cdot\\text{kg}$", "$\\text{rad}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$\\text{m}\\cdot\\text{s}^{-1}$",
+        "$\\text{m}\\cdot\\text{s}^{-2}$",
+        "$\\text{N}\\cdot\\text{kg}$",
+        "$\\text{rad}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "L’accélération est une variation de vitesse ($\\text{m}\\cdot\\text{s}^{-1}$) par seconde, donc en $\\text{m}\\cdot\\text{s}^{-2}$."
     },
     {
       "question": "Dans un mouvement circulaire uniforme de rayon $R$ et de vitesse $v$, l’accélération est-elle nulle ?",
-      "options": ["Oui car $v$ est constante", "Non, elle est centripète de norme $a = \\frac{v^2}{R}$", "Non, elle est tangente au cercle", "Oui car la trajectoire est fermée"],
+      "options": [
+        "Oui car $v$ est constante",
+        "Non, elle est centripète de norme $a = \\frac{v^2}{R}$",
+        "Non, elle est tangente au cercle",
+        "Oui car la trajectoire est fermée"
+      ],
       "correctIndex": 1,
       "explanation": "Bien que la norme $v$ soit constante ($a_t = 0$), la direction du vecteur $\\vec{v}$ change sans cesse : $\\vec{a} = \\frac{v^2}{R}\\vec{u}_n \\neq \\vec{0}$."
     }
@@ -111,15 +126,34 @@
             "Pour savoir si un mouvement est accéléré ou retardé à un instant $t$ (même en mouvement rectiligne), on ne regarde JAMAIS le signe de $a_x$ seul, mais le signe du produit scalaire $\\vec{a} \\cdot \\vec{v}$ !"
           ],
           "tableau": {
-            "headers": ["Signe de $\\vec{a} \\cdot \\vec{v}$", "Variation de la norme $v$", "Nature du mouvement"],
+            "headers": [
+              "Signe de $\\vec{a} \\cdot \\vec{v}$",
+              "Variation de la norme $v$",
+              "Nature du mouvement"
+            ],
             "rows": [
-              ["$\\vec{a} \\cdot \\vec{v} > 0$", "$v$ augmente ($\\frac{dv}{dt} > 0$)", "Mouvement ACCÉLÉRÉ"],
-              ["$\\vec{a} \\cdot \\vec{v} < 0$", "$v$ diminue ($\\frac{dv}{dt} < 0$)", "Mouvement RETARDÉ (décéléré)"],
-              ["$\\vec{a} \\cdot \\vec{v} = 0$", "$v$ est constante ($\\frac{dv}{dt} = 0$)", "Mouvement UNIFORME"]
+              [
+                "$\\vec{a} \\cdot \\vec{v} > 0$",
+                "$v$ augmente ($\\frac{dv}{dt} > 0$)",
+                "Mouvement ACCÉLÉRÉ"
+              ],
+              [
+                "$\\vec{a} \\cdot \\vec{v} < 0$",
+                "$v$ diminue ($\\frac{dv}{dt} < 0$)",
+                "Mouvement RETARDÉ (décéléré)"
+              ],
+              [
+                "$\\vec{a} \\cdot \\vec{v} = 0$",
+                "$v$ est constante ($\\frac{dv}{dt} = 0$)",
+                "Mouvement UNIFORME"
+              ]
             ]
           },
           "attention": "Piège classique du BAC : un mobile ayant $a_x = -2\\text{ m}\\cdot\\text{s}^{-2}$ et $v_x = -5\\text{ m}\\cdot\\text{s}^{-1}$ est ACCÉLÉRÉ (car $a_x v_x = +10 > 0$, sa vitesse augmente en norme dans le sens négatif) !"
         }
+      ],
+      "schema_ids": [
+        "tle-pc-01-repere-frenet"
       ]
     },
     {
@@ -208,7 +242,7 @@
       "corrige_etapes": [
         "1) $\\vec{v}(t) = (3 ;\\; 4t - 4)$ et $\\vec{a}(t) = (0 ;\\; 4)$. À $t = 2\\text{ s}$ : $\\vec{v}(2) = (3 ; 4) \\implies v(2) = \\sqrt{9 + 16} = 5\\text{ m}\\cdot\\text{s}^{-1}$.",
         "2) $t = \\frac{x + 1}{3} \\implies y = 2\\left(\\frac{x + 1}{3}\\right)^2 - 4\\left(\\frac{x + 1}{3}\\right) = \\frac{2}{9}(x + 1)^2 - \\frac{4}{3}(x + 1)$ (parabole).",
-        "3) $\\vec{a} \\cdot \\vec{v} = 0(3) + 4(4t - 4) = 16(t - 1)$. Le mouvement est accéléré ($\u003e 0$) pour $t > 1\\text{ s}$ et retardé pour $0 \\le t < 1\\text{ s}$."
+        "3) $\\vec{a} \\cdot \\vec{v} = 0(3) + 4(4t - 4) = 16(t - 1)$. Le mouvement est accéléré ($> 0$) pour $t > 1\\text{ s}$ et retardé pour $0 \\le t < 1\\text{ s}$."
       ],
       "necessite_schema": false
     },
@@ -277,73 +311,133 @@
   "quiz": [
     {
       "question": "Comment obtient-on le vecteur accélération $\\vec{a}(t)$ à partir du vecteur vitesse $\\vec{v}(t)$ ?",
-      "options": ["En intégrant $\\vec{v}(t)$", "En dérivant $\\vec{v}(t)$ par rapport au temps", "En multipliant $\\vec{v}(t)$ par $t$", "En divisant $\\vec{v}(t)$ par $t$"],
+      "options": [
+        "En intégrant $\\vec{v}(t)$",
+        "En dérivant $\\vec{v}(t)$ par rapport au temps",
+        "En multipliant $\\vec{v}(t)$ par $t$",
+        "En divisant $\\vec{v}(t)$ par $t$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\vec{a}(t) = \\frac{d\\vec{v}}{dt}$."
     },
     {
       "question": "Dans la base de Frenet, que vaut la composante normale $a_n$ de l’accélération ?",
-      "options": ["$\\frac{dv}{dt}$", "$\\frac{v^2}{R}$", "$\\frac{v}{R}$", "$R v^2$"],
+      "options": [
+        "$\\frac{dv}{dt}$",
+        "$\\frac{v^2}{R}$",
+        "$\\frac{v}{R}$",
+        "$R v^2$"
+      ],
       "correctIndex": 1,
       "explanation": "$a_n = \\frac{v^2}{R}$ (toujours dirigée vers le centre de courbure)."
     },
     {
       "question": "Un mouvement est accéléré lorsque :",
-      "options": ["$a_x > 0$", "$v_x > 0$", "$\\vec{a} \\cdot \\vec{v} > 0$", "$\\vec{a} \\cdot \\vec{v} < 0$"],
+      "options": [
+        "$a_x > 0$",
+        "$v_x > 0$",
+        "$\\vec{a} \\cdot \\vec{v} > 0$",
+        "$\\vec{a} \\cdot \\vec{v} < 0$"
+      ],
       "correctIndex": 2,
       "explanation": "La norme de la vitesse augmente si et seulement si $\\vec{a} \\cdot \\vec{v} = v\\frac{dv}{dt} > 0$."
     },
     {
       "question": "Quelle est la relation indépendante du temps dans un MRUV ?",
-      "options": ["$v - v_0 = 2a\\Delta x$", "$v^2 - v_0^2 = 2a(x - x_0)$", "$v^2 + v_0^2 = 2a(x - x_0)$", "$x - x_0 = v^2 / a$"],
+      "options": [
+        "$v - v_0 = 2a\\Delta x$",
+        "$v^2 - v_0^2 = 2a(x - x_0)$",
+        "$v^2 + v_0^2 = 2a(x - x_0)$",
+        "$x - x_0 = v^2 / a$"
+      ],
       "correctIndex": 1,
       "explanation": "$v^2 - v_0^2 = 2a(x - x_0)$."
     },
     {
       "question": "Convertir $72\\text{ km}\\cdot\\text{h}^{-1}$ en $\\text{m}\\cdot\\text{s}^{-1}$ :",
-      "options": ["$20\\text{ m}\\cdot\\text{s}^{-1}$", "$25\\text{ m}\\cdot\\text{s}^{-1}$", "$7,2\\text{ m}\\cdot\\text{s}^{-1}$", "$259,2\\text{ m}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$20\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$25\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$7,2\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$259,2\\text{ m}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 0,
       "explanation": "Pour passer de $\\text{km}\\cdot\\text{h}^{-1}$ à $\\text{m}\\cdot\\text{s}^{-1}$, on divise par $3,6$ : $\\frac{72}{3,6} = 20\\text{ m}\\cdot\\text{s}^{-1}$."
     },
     {
       "question": "Si $x(t) = 4t$ et $y(t) = 2t^2$, quelle est la nature de la trajectoire ?",
-      "options": ["Une droite", "Un cercle", "Une parabole", "Une hyperbole"],
+      "options": [
+        "Une droite",
+        "Un cercle",
+        "Une parabole",
+        "Une hyperbole"
+      ],
       "correctIndex": 2,
       "explanation": "$t = \\frac{x}{4} \\implies y = \\frac{1}{8}x^2$ : c’est une parabole."
     },
     {
       "question": "Dans un MCU de rayon $R$ et vitesse angulaire $\\omega$, quelle relation lie $v$ et $\\omega$ ?",
-      "options": ["$v = \\frac{\\omega}{R}$", "$v = R\\omega$", "$v = R\\omega^2$", "$v = \\frac{R}{\\omega}$"],
+      "options": [
+        "$v = \\frac{\\omega}{R}$",
+        "$v = R\\omega$",
+        "$v = R\\omega^2$",
+        "$v = \\frac{R}{\\omega}$"
+      ],
       "correctIndex": 1,
       "explanation": "$v = R\\omega$."
     },
     {
       "question": "Dans un mouvement rectiligne uniforme (MRU), que vaut le vecteur accélération $\\vec{a}$ ?",
-      "options": ["$\\vec{a} = \\vec{0}$", "$\\vec{a} = \\text{cste} \\neq \\vec{0}$", "$a = v^2 / R$", "$\\vec{a} = \\vec{v}$"],
+      "options": [
+        "$\\vec{a} = \\vec{0}$",
+        "$\\vec{a} = \\text{cste} \\neq \\vec{0}$",
+        "$a = v^2 / R$",
+        "$\\vec{a} = \\vec{v}$"
+      ],
       "correctIndex": 0,
       "explanation": "Le vecteur vitesse $\\vec{v}$ est constant en norme et en direction, donc sa dérivée $\\vec{a} = \\vec{0}$."
     },
     {
       "question": "Dans un MCU, l’accélération tangentielle $a_t$ vaut :",
-      "options": ["$R\\omega^2$", "$0$", "$\\frac{v^2}{R}$", "$\\omega$"],
+      "options": [
+        "$R\\omega^2$",
+        "$0$",
+        "$\\frac{v^2}{R}$",
+        "$\\omega$"
+      ],
       "correctIndex": 1,
       "explanation": "La vitesse $v$ est constante, donc $a_t = \\frac{dv}{dt} = 0$."
     },
     {
       "question": "Si $x(t) = 0,05\\cos(4t)$, quelle est la vitesse maximale $v_{\\max}$ ?",
-      "options": ["$0,05\\text{ m}\\cdot\\text{s}^{-1}$", "$0,20\\text{ m}\\cdot\\text{s}^{-1}$", "$0,80\\text{ m}\\cdot\\text{s}^{-1}$", "$4\\text{ m}\\cdot\\text{s}^{-1}$"],
+      "options": [
+        "$0,05\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$0,20\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$0,80\\text{ m}\\cdot\\text{s}^{-1}$",
+        "$4\\text{ m}\\cdot\\text{s}^{-1}$"
+      ],
       "correctIndex": 1,
       "explanation": "$v_{\\max} = \\omega X_m = 4 \\times 0,05 = 0,20\\text{ m}\\cdot\\text{s}^{-1}$."
     },
     {
       "question": "La période $T$ d’un MCU de vitesse angulaire $\\omega$ vaut :",
-      "options": ["$T = 2\\pi\\omega$", "$T = \\frac{2\\pi}{\\omega}$", "$T = \\frac{\\omega}{2\\pi}$", "$T = \\frac{\\pi}{\\omega}$"],
+      "options": [
+        "$T = 2\\pi\\omega$",
+        "$T = \\frac{2\\pi}{\\omega}$",
+        "$T = \\frac{\\omega}{2\\pi}$",
+        "$T = \\frac{\\pi}{\\omega}$"
+      ],
       "correctIndex": 1,
       "explanation": "$T = \\frac{2\\pi}{\\omega}$."
     },
     {
       "question": "Si $a_t = 3\\text{ m}\\cdot\\text{s}^{-2}$ et $a_n = 4\\text{ m}\\cdot\\text{s}^{-2}$, quelle est la norme de $\\vec{a}$ ?",
-      "options": ["$7\\text{ m}\\cdot\\text{s}^{-2}$", "$5\\text{ m}\\cdot\\text{s}^{-2}$", "$1\\text{ m}\\cdot\\text{s}^{-2}$", "$12\\text{ m}\\cdot\\text{s}^{-2}$"],
+      "options": [
+        "$7\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$5\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$1\\text{ m}\\cdot\\text{s}^{-2}$",
+        "$12\\text{ m}\\cdot\\text{s}^{-2}$"
+      ],
       "correctIndex": 1,
       "explanation": "La base de Frenet est orthonormée : $a = \\sqrt{a_t^2 + a_n^2} = \\sqrt{9 + 16} = 5\\text{ m}\\cdot\\text{s}^{-2}$."
     }
@@ -357,20 +451,82 @@
     "Sinusoïdal : $x(t) = X_m\\cos(\\omega t + \\varphi) \\implies \\ddot{x} + \\omega^2 x = 0$, $v_{\\max} = \\omega X_m$, $a_{\\max} = \\omega^2 X_m$."
   ],
   "lexique": [
-    { "terme": "Référentiel", "definition": "Solide de référence muni d’une horloge par rapport auquel on décrit le mouvement." },
-    { "terme": "Équations horaires", "definition": "Fonctions $x(t), y(t), z(t)$ donnant les coordonnées du mobile en fonction du temps $t$." },
-    { "terme": "Repère de Frenet", "definition": "Repère mobile orthonormé $(M ; \\vec{u}_t, \\vec{u}_n)$ lié au mobile, tangent et normal à la trajectoire." },
-    { "terme": "Accélération centripète", "definition": "Composante normale $a_n = \\frac{v^2}{R}$ dirigée vers le centre de courbure." },
-    { "terme": "MRUV", "definition": "Mouvement rectiligne dont le vecteur accélération est constant non nul." },
-    { "terme": "Vitesse angulaire $\\omega$", "definition": "Dérivée de l’angle $\\dot{\\theta}$ en $\\text{rad}\\cdot\\text{s}^{-1}$, liée à la période par $\\omega = \\frac{2\\pi}{T}$." }
+    {
+      "terme": "Référentiel",
+      "definition": "Solide de référence muni d’une horloge par rapport auquel on décrit le mouvement."
+    },
+    {
+      "terme": "Équations horaires",
+      "definition": "Fonctions $x(t), y(t), z(t)$ donnant les coordonnées du mobile en fonction du temps $t$."
+    },
+    {
+      "terme": "Repère de Frenet",
+      "definition": "Repère mobile orthonormé $(M ; \\vec{u}_t, \\vec{u}_n)$ lié au mobile, tangent et normal à la trajectoire."
+    },
+    {
+      "terme": "Accélération centripète",
+      "definition": "Composante normale $a_n = \\frac{v^2}{R}$ dirigée vers le centre de courbure."
+    },
+    {
+      "terme": "MRUV",
+      "definition": "Mouvement rectiligne dont le vecteur accélération est constant non nul."
+    },
+    {
+      "terme": "Vitesse angulaire $\\omega$",
+      "definition": "Dérivée de l’angle $\\dot{\\theta}$ en $\\text{rad}\\cdot\\text{s}^{-1}$, liée à la période par $\\omega = \\frac{2\\pi}{T}$."
+    }
   ],
   "flashcards": [
-    { "tag": "Frenet", "front": "Quelle est l’expression de $\\vec{a}$ dans le repère de Frenet ?", "back": "$\\vec{a} = \\frac{dv}{dt}\\vec{u}_t + \\frac{v^2}{R}\\vec{u}_n$." },
-    { "tag": "Piège", "front": "Un mobile avec $a_x < 0$ est-il forcément ralenti ?", "back": "NON ! Il faut tester le signe de $\\vec{a} \\cdot \\vec{v}$ : si $v_x < 0$ aussi, $a_x v_x > 0$ donc il accélère !" },
-    { "tag": "MRUV", "front": "Quelle relation relie $v$, $v_0$, $a$ et la distance $d$ sans utiliser $t$ ?", "back": "$v^2 - v_0^2 = 2ad$." },
-    { "tag": "MCU", "front": "Quelle est l’accélération d’un mobile en mouvement circulaire uniforme ?", "back": "$\\vec{a} = \\frac{v^2}{R}\\vec{u}_n = R\\omega^2\\vec{u}_n$ (purement centripète)." },
-    { "tag": "Conversion", "front": "Comment convertir une vitesse de $\\text{km}\\cdot\\text{h}^{-1}$ en $\\text{m}\\cdot\\text{s}^{-1}$ ?", "back": "Diviser par $3,6$ (ex. $90\\text{ km/h} = 25\\text{ m/s}$)." },
-    { "tag": "Sinusoïdal", "front": "Quelle équation différentielle vérifie $x(t) = X_m\\cos(\\omega t + \\varphi)$ ?", "back": "$\\ddot{x} + \\omega^2 x = 0$." }
+    {
+      "tag": "Frenet",
+      "front": "Quelle est l’expression de $\\vec{a}$ dans le repère de Frenet ?",
+      "back": "$\\vec{a} = \\frac{dv}{dt}\\vec{u}_t + \\frac{v^2}{R}\\vec{u}_n$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Un mobile avec $a_x < 0$ est-il forcément ralenti ?",
+      "back": "NON ! Il faut tester le signe de $\\vec{a} \\cdot \\vec{v}$ : si $v_x < 0$ aussi, $a_x v_x > 0$ donc il accélère !"
+    },
+    {
+      "tag": "MRUV",
+      "front": "Quelle relation relie $v$, $v_0$, $a$ et la distance $d$ sans utiliser $t$ ?",
+      "back": "$v^2 - v_0^2 = 2ad$."
+    },
+    {
+      "tag": "MCU",
+      "front": "Quelle est l’accélération d’un mobile en mouvement circulaire uniforme ?",
+      "back": "$\\vec{a} = \\frac{v^2}{R}\\vec{u}_n = R\\omega^2\\vec{u}_n$ (purement centripète)."
+    },
+    {
+      "tag": "Conversion",
+      "front": "Comment convertir une vitesse de $\\text{km}\\cdot\\text{h}^{-1}$ en $\\text{m}\\cdot\\text{s}^{-1}$ ?",
+      "back": "Diviser par $3,6$ (ex. $90\\text{ km/h} = 25\\text{ m/s}$)."
+    },
+    {
+      "tag": "Sinusoïdal",
+      "front": "Quelle équation différentielle vérifie $x(t) = X_m\\cos(\\omega t + \\varphi)$ ?",
+      "back": "$\\ddot{x} + \\omega^2 x = 0$."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-01-repere-frenet",
+      "titre": "Repère de Frenet (M ; uₜ, uₙ) : vecteurs vitesse et accélération en mouvement curviligne",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère de Frenet, vecteur vitesse et décomposition du vecteur accélération\">\n  <defs>\n    <marker id=\"tpc01Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"tpc01Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"tpc01Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n    <marker id=\"tpc01Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Repère de Frenet (M ; uₜ, uₙ) : décomposition de l’accélération a = aₜ + aₙ</text>\n\n  <!-- Trajectoire curviligne -->\n  <path d=\"M62 246 Q178 66 396 146\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/>\n  <text x=\"86\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#64748B\">Trajectoire</text>\n\n  <!-- Point M(208, 134) où tangente horizontale (pente 0) -->\n  <!-- Vecteur tangent a_t (horizontal vers la droite) -->\n  <line x1=\"208\" y1=\"134\" x2=\"310\" y2=\"134\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#tpc01Blue)\"/>\n  <text x=\"320\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">aₜ (et v)</text>\n  <!-- Vecteur normal a_n (vertical vers le bas = vers la concavité) -->\n  <line x1=\"208\" y1=\"134\" x2=\"208\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#tpc01Teal)\"/>\n  <text x=\"196\" y=\"226\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">aₙ (centripète)</text>\n\n  <!-- Rectangle de projection -->\n  <line x1=\"310\" y1=\"134\" x2=\"310\" y2=\"230\" stroke=\"#CBD5E1\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"208\" y1=\"230\" x2=\"310\" y2=\"230\" stroke=\"#CBD5E1\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <rect x=\"208\" y=\"134\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.4\"/>\n\n  <!-- Accélération résultante a -->\n  <line x1=\"208\" y1=\"134\" x2=\"305\" y2=\"225\" stroke=\"#E85D3F\" stroke-width=\"3.2\" marker-end=\"url(#tpc01Red)\"/>\n  <text x=\"276\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#E85D3F\">a</text>\n\n  <!-- Point M -->\n  <circle cx=\"208\" cy=\"134\" r=\"5.5\" fill=\"#0F172A\"/>\n  <text x=\"202\" y=\"122\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">M(t)</text>\n\n  <!-- Encadré formules -->\n  <rect x=\"424\" y=\"52\" width=\"274\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"561\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Composantes dans Frenet</text>\n  <text x=\"438\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">• aₜ = dv / dt  (variation de la norme v)</text>\n  <text x=\"438\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">• aₙ = v² / R  (courbure, rayon R)</text>\n  <text x=\"438\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">• Norme : a = √(aₜ² + aₙ²)</text>\n  <line x1=\"438\" y1=\"168\" x2=\"684\" y2=\"168\" stroke=\"#CBD5E1\"/>\n  <text x=\"438\" y=\"192\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#0F766E\">a · v &gt; 0</tspan> : mouvement accéléré</text>\n  <text x=\"438\" y=\"214\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#E85D3F\">a · v &lt; 0</tspan> : mouvement retardé</text>\n  <text x=\"438\" y=\"236\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\" fill=\"#3B82F6\">MCU (v = cte)</tspan> : aₜ = 0, a = aₙ = v²/R</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le vecteur vitesse v est toujours tangent à la trajectoire ; le vecteur accélération a est toujours orienté vers l’intérieur de la courbure."
+        },
+        {
+          "num": 2,
+          "label": "En mouvement circulaire uniforme (MCU), la vitesse garde une norme constante mais a ≠ 0 car a = aₙ = v²/R (centripète)."
+        }
+      ]
+    }
+  ]
 }

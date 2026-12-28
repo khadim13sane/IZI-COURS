@@ -22,19 +22,34 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est l’unité SI de la capacité $C$ d’un condensateur ?",
-      "options": ["Le henry ($\\text{H}$)", "Le farad ($\\text{F}$)", "Le coulomb ($\\text{C}$)", "Le weber ($\\text{Wb}$)"],
+      "options": [
+        "Le henry ($\\text{H}$)",
+        "Le farad ($\\text{F}$)",
+        "Le coulomb ($\\text{C}$)",
+        "Le weber ($\\text{Wb}$)"
+      ],
       "correctIndex": 1,
       "explanation": "La capacité $C = \\frac{q}{u_C}$ s’exprime en farad ($\\text{F}$), souvent en $\\mu\\text{F}$ ($10^{-6}\\text{ F}$) ou $\\text{nF}$ ($10^{-9}\\text{ F}$)."
     },
     {
       "question": "Quelle grandeur est TOUJOURS continue aux bornes d’un condensateur ?",
-      "options": ["L’intensité $i(t)$", "La tension $u_C(t)$ (et la charge $q(t)$)", "La dérivée $\\frac{du_C}{dt}$", "La puissance"],
+      "options": [
+        "L’intensité $i(t)$",
+        "La tension $u_C(t)$ (et la charge $q(t)$)",
+        "La dérivée $\\frac{du_C}{dt}$",
+        "La puissance"
+      ],
       "correctIndex": 1,
       "explanation": "Contrairement à la bobine (continuité de $i$), le condensateur assure la continuité de la tension $u_C(t)$."
     },
     {
       "question": "Quelle est la constante de temps $\\tau$ d’un dipôle $(R, C)$ ?",
-      "options": ["$\\tau = \\frac{R}{C}$", "$\\tau = \\frac{C}{R}$", "$\\tau = R C$", "$\\tau = \\sqrt{RC}$"],
+      "options": [
+        "$\\tau = \\frac{R}{C}$",
+        "$\\tau = \\frac{C}{R}$",
+        "$\\tau = R C$",
+        "$\\tau = \\sqrt{RC}$"
+      ],
       "correctIndex": 2,
       "explanation": "$\\tau = RC$ (en secondes : $\\Omega \\cdot \\text{F} = \\text{s}$)."
     }
@@ -107,6 +122,9 @@
             "- Méthode de la tangente : la tangente à $u_C(t)$ à l’origine $t = 0$ (de pente $\\frac{E}{\\tau}$) coupe l’asymptote horizontale $u_C = E$ exactement à l’abscisse $t = \\tau$ !"
           ]
         }
+      ],
+      "schema_ids": [
+        "tle-pc-09-charge-decharge-rc"
       ]
     },
     {
@@ -253,73 +271,133 @@
   "quiz": [
     {
       "question": "En convention récepteur, quelle relation relie $i(t)$ et $u_C(t)$ aux bornes d’un condensateur ?",
-      "options": ["$i = \\frac{1}{C}\\frac{du_C}{dt}$", "$i = C\\frac{du_C}{dt}$", "$u_C = C\\frac{di}{dt}$", "$i = -C\\frac{du_C}{dt}$"],
+      "options": [
+        "$i = \\frac{1}{C}\\frac{du_C}{dt}$",
+        "$i = C\\frac{du_C}{dt}$",
+        "$u_C = C\\frac{di}{dt}$",
+        "$i = -C\\frac{du_C}{dt}$"
+      ],
       "correctIndex": 1,
       "explanation": "$q = C u_C$ et $i = \\frac{dq}{dt} = C\\frac{du_C}{dt}$."
     },
     {
       "question": "En régime continu permanent, un condensateur chargé se comporte comme :",
-      "options": ["Un fil conducteur", "Un interrupteur ouvert ($i = 0$)", "Un générateur", "Une bobine"],
+      "options": [
+        "Un fil conducteur",
+        "Un interrupteur ouvert ($i = 0$)",
+        "Un générateur",
+        "Une bobine"
+      ],
       "correctIndex": 1,
       "explanation": "$u_C = \\text{cste} \\implies i = C\\frac{du_C}{dt} = 0$."
     },
     {
       "question": "Quelle est l’équation différentielle de la CHARGE d’un dipôle $(R, C)$ sous $E$ ?",
-      "options": ["$RC\\frac{du_C}{dt} + u_C = 0$", "$RC\\frac{du_C}{dt} + u_C = E$", "$\\frac{R}{C}\\frac{du_C}{dt} + u_C = E$", "$RC\\frac{d^2 u_C}{dt^2} + u_C = E$"],
+      "options": [
+        "$RC\\frac{du_C}{dt} + u_C = 0$",
+        "$RC\\frac{du_C}{dt} + u_C = E$",
+        "$\\frac{R}{C}\\frac{du_C}{dt} + u_C = E$",
+        "$RC\\frac{d^2 u_C}{dt^2} + u_C = E$"
+      ],
       "correctIndex": 1,
       "explanation": "Loi des mailles : $u_R + u_C = E \\iff RC\\frac{du_C}{dt} + u_C = E$."
     },
     {
       "question": "Lors de la charge, que vaut $u_C(\\tau)$ ?",
-      "options": ["$0,37\\,E$", "$0,63\\,E$", "$0,50\\,E$", "$E$"],
+      "options": [
+        "$0,37\\,E$",
+        "$0,63\\,E$",
+        "$0,50\\,E$",
+        "$E$"
+      ],
       "correctIndex": 1,
       "explanation": "$u_C(\\tau) = E(1 - e^{-1}) \\approx 0,63\\,E$."
     },
     {
       "question": "Lors de la décharge, que vaut $u_C(\\tau)$ ?",
-      "options": ["$0,63\\,E$", "$0,37\\,E$", "$0$", "$0,50\\,E$"],
+      "options": [
+        "$0,63\\,E$",
+        "$0,37\\,E$",
+        "$0$",
+        "$0,50\\,E$"
+      ],
       "correctIndex": 1,
       "explanation": "$u_C(\\tau) = E e^{-1} \\approx 0,37\\,E$."
     },
     {
       "question": "Deux condensateurs de $4\\,\\mu\\text{F}$ montés en SÉRIE ont une capacité équivalente de :",
-      "options": ["$8\\,\\mu\\text{F}$", "$2\\,\\mu\\text{F}$", "$4\\,\\mu\\text{F}$", "$16\\,\\mu\\text{F}$"],
+      "options": [
+        "$8\\,\\mu\\text{F}$",
+        "$2\\,\\mu\\text{F}$",
+        "$4\\,\\mu\\text{F}$",
+        "$16\\,\\mu\\text{F}$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\frac{1}{C_{\\text{eq}}} = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2} \\implies C_{\\text{eq}} = 2\\,\\mu\\text{F}$."
     },
     {
       "question": "Quelle est l’énergie électrostatique stockée dans un condensateur $C$ chargé sous $u_C$ ?",
-      "options": ["$C u_C^2$", "$\\frac{1}{2} C u_C^2$", "$\\frac{1}{2} C^2 u_C$", "$C u_C$"],
+      "options": [
+        "$C u_C^2$",
+        "$\\frac{1}{2} C u_C^2$",
+        "$\\frac{1}{2} C^2 u_C$",
+        "$C u_C$"
+      ],
       "correctIndex": 1,
       "explanation": "$E_e = \\frac{1}{2} C u_C^2 = \\frac{q^2}{2C}$."
     },
     {
       "question": "Quel est le rendement énergétique de la charge d’un condensateur sous tension constante $E$ à travers $R$ ?",
-      "options": ["$100\\,\\%$", "$50\\,\\%$", "$63\\,\\%$", "Dépend de $R$"],
+      "options": [
+        "$100\\,\\%$",
+        "$50\\,\\%$",
+        "$63\\,\\%$",
+        "Dépend de $R$"
+      ],
       "correctIndex": 1,
       "explanation": "Le générateur fournit $CE^2$, le condensateur stocke $\\frac{1}{2}CE^2$ et $R$ dissipe $\\frac{1}{2}CE^2$ : rendement $= 50\\,\\%$."
     },
     {
       "question": "Si on double la résistance $R$ dans un circuit $(R, C)$, la durée de charge est :",
-      "options": ["Divisée par $2$", "Doublée", "Inchangée", "Multipliée par $4$"],
+      "options": [
+        "Divisée par $2$",
+        "Doublée",
+        "Inchangée",
+        "Multipliée par $4$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\tau = RC$ est proportionnelle à $R$."
     },
     {
       "question": "Que vaut le temps de demi-décharge $t_{1/2}$ en fonction de $\\tau$ ?",
-      "options": ["$\\tau / 2$", "$\\tau \\ln 2$", "$2\\tau$", "$\\tau / \\ln 2$"],
+      "options": [
+        "$\\tau / 2$",
+        "$\\tau \\ln 2$",
+        "$2\\tau$",
+        "$\\tau / \\ln 2$"
+      ],
       "correctIndex": 1,
       "explanation": "$e^{-t_{1/2}/\\tau} = \\frac{1}{2} \\implies t_{1/2} = \\tau\\ln 2 \\approx 0,693\\,\\tau$."
     },
     {
       "question": "En début de charge ($t = 0^+$), que vaut l’intensité $i(0^+)$ si le condensateur était déchargé ?",
-      "options": ["$0$", "$\\frac{E}{R}$", "$\\frac{E}{C}$", "$C E$"],
+      "options": [
+        "$0$",
+        "$\\frac{E}{R}$",
+        "$\\frac{E}{C}$",
+        "$C E$"
+      ],
       "correctIndex": 1,
       "explanation": "$u_C(0^+) = 0 \\implies u_R(0^+) = E \\implies i(0^+) = \\frac{E}{R}$."
     },
     {
       "question": "Quelle est la pente de la courbe $\\ln(u_C(t))$ lors d’une décharge $(R, C)$ ?",
-      "options": ["$-RC$", "$-\\frac{1}{RC}$", "$+\\frac{1}{RC}$", "$\\ln E$"],
+      "options": [
+        "$-RC$",
+        "$-\\frac{1}{RC}$",
+        "$+\\frac{1}{RC}$",
+        "$\\ln E$"
+      ],
       "correctIndex": 1,
       "explanation": "$\\ln(u_C) = -\\frac{1}{\\tau}t + \\ln E$ : droite de pente $-\\frac{1}{\\tau} = -\\frac{1}{RC}$."
     }
@@ -333,20 +411,82 @@
     "Énergie : $E_e = \\frac{1}{2}Cu_C^2 = \\frac{q^2}{2C}$. Bilan de charge : $W_{\\text{gén}} = CE^2$, $E_e = W_J = \\frac{1}{2}CE^2$."
   ],
   "lexique": [
-    { "terme": "Capacité $C$", "definition": "Constante positive (en farad $\\text{F}$) traduisant l’aptitude d’un condensateur à stocker des charges : $q = Cu_C$." },
-    { "terme": "Constante de temps $\\tau = RC$", "definition": "Durée caractéristique du régime transitoire d’un dipôle $(R, C)$." },
-    { "terme": "Énergie électrostatique", "definition": "Énergie $E_e = \\frac{1}{2}Cu_C^2$ emmagasinée dans le champ électrique entre les armatures." },
-    { "terme": "Régime transitoire", "definition": "Phase d’évolution exponentielle ($0 \\le t \\le 5\\tau$) avant d’atteindre le régime permanent." },
-    { "terme": "Temps de demi-décharge $t_{1/2}$", "definition": "Durée $t_{1/2} = \\tau\\ln 2$ au bout de laquelle la tension est divisée par $2$." },
-    { "terme": "Diélectrique", "definition": "Matériau isolant placé entre les deux armatures conductrices d’un condensateur." }
+    {
+      "terme": "Capacité $C$",
+      "definition": "Constante positive (en farad $\\text{F}$) traduisant l’aptitude d’un condensateur à stocker des charges : $q = Cu_C$."
+    },
+    {
+      "terme": "Constante de temps $\\tau = RC$",
+      "definition": "Durée caractéristique du régime transitoire d’un dipôle $(R, C)$."
+    },
+    {
+      "terme": "Énergie électrostatique",
+      "definition": "Énergie $E_e = \\frac{1}{2}Cu_C^2$ emmagasinée dans le champ électrique entre les armatures."
+    },
+    {
+      "terme": "Régime transitoire",
+      "definition": "Phase d’évolution exponentielle ($0 \\le t \\le 5\\tau$) avant d’atteindre le régime permanent."
+    },
+    {
+      "terme": "Temps de demi-décharge $t_{1/2}$",
+      "definition": "Durée $t_{1/2} = \\tau\\ln 2$ au bout de laquelle la tension est divisée par $2$."
+    },
+    {
+      "terme": "Diélectrique",
+      "definition": "Matériau isolant placé entre les deux armatures conductrices d’un condensateur."
+    }
   ],
   "flashcards": [
-    { "tag": "Continuité", "front": "Quelle est la grande différence entre un condensateur et une bobine à $t = 0^+$ ?", "back": "Le condensateur impose la continuité de $u_C(t)$ ; la bobine impose la continuité de $i(t)$." },
-    { "tag": "Formule", "front": "Quelle est l’expression de $u_C(t)$ en charge et en décharge ?", "back": "Charge : $E(1 - e^{-t/\\tau})$ ; Décharge : $E e^{-t/\\tau}$ (avec $\\tau = RC$)." },
-    { "tag": "Associations", "front": "Comment s’associent deux condensateurs en série et en parallèle ?", "back": "Parallèle : $C_1 + C_2$ ; Série : $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$." },
-    { "tag": "Bilan", "front": "Combien d’énergie est dissipée par effet Joule lors de la charge complète sous $E$ ?", "back": "Exactement $\\frac{1}{2} C E^2$ (la moitié de l’énergie $CE^2$ fournie par le générateur !)." },
-    { "tag": "Graphique", "front": "Comment déterminer $\\tau$ sur la courbe de décharge $u_C(t)$ ?", "back": "Intersection de la tangente à $t = 0$ avec l’axe des temps, ou abscisse où $u_C = 0,37\\,E$." },
-    { "tag": "Régime permanent", "front": "Comment se comporte un condensateur en courant continu permanent ?", "back": "Comme un interrupteur ouvert ($i = 0$ et $u_C = E$)." }
+    {
+      "tag": "Continuité",
+      "front": "Quelle est la grande différence entre un condensateur et une bobine à $t = 0^+$ ?",
+      "back": "Le condensateur impose la continuité de $u_C(t)$ ; la bobine impose la continuité de $i(t)$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est l’expression de $u_C(t)$ en charge et en décharge ?",
+      "back": "Charge : $E(1 - e^{-t/\\tau})$ ; Décharge : $E e^{-t/\\tau}$ (avec $\\tau = RC$)."
+    },
+    {
+      "tag": "Associations",
+      "front": "Comment s’associent deux condensateurs en série et en parallèle ?",
+      "back": "Parallèle : $C_1 + C_2$ ; Série : $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$."
+    },
+    {
+      "tag": "Bilan",
+      "front": "Combien d’énergie est dissipée par effet Joule lors de la charge complète sous $E$ ?",
+      "back": "Exactement $\\frac{1}{2} C E^2$ (la moitié de l’énergie $CE^2$ fournie par le générateur !)."
+    },
+    {
+      "tag": "Graphique",
+      "front": "Comment déterminer $\\tau$ sur la courbe de décharge $u_C(t)$ ?",
+      "back": "Intersection de la tangente à $t = 0$ avec l’axe des temps, ou abscisse où $u_C = 0,37\\,E$."
+    },
+    {
+      "tag": "Régime permanent",
+      "front": "Comment se comporte un condensateur en courant continu permanent ?",
+      "back": "Comme un interrupteur ouvert ($i = 0$ et $u_C = E$)."
+    }
   ],
-  "metadata_future": { "wolof_pret": false }
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "schemas": [
+    {
+      "id": "tle-pc-09-charge-decharge-rc",
+      "titre": "Charge et décharge d’un condensateur dans un dipôle (R, C) et lecture de τ = R · C",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes de charge et de décharge d'un condensateur RC avec constante de temps tau\">\n  <defs>\n    <marker id=\"tpc09Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Dipôle (R, C) : charge u_C = E(1 − e^(−t/τ)) et décharge u_C = E·e^(−t/τ)  (τ = R·C)</text>\n\n  <!-- Gauche : Charge -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">1. Charge du condensateur</text>\n\n  <line x1=\"68\" y1=\"230\" x2=\"328\" y2=\"230\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <line x1=\"68\" y1=\"242\" x2=\"68\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <text x=\"60\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C</text>\n  <line x1=\"68\" y1=\"106\" x2=\"318\" y2=\"106\" stroke=\"#E85D3F\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <text x=\"60\" y=\"110\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E</text>\n\n  <line x1=\"68\" y1=\"230\" x2=\"122\" y2=\"106\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"122\" y1=\"106\" x2=\"122\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <path d=\"M68 230 C92 174 122 140 176 120 C226 108 274 107 316 107\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <circle cx=\"122\" cy=\"152\" r=\"4.5\" fill=\"#0F766E\"/>\n  <text x=\"122\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n  <text x=\"60\" y=\"156\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">0,63E</text>\n  <text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C(τ) = 0,63·E  ·  Charge complète à 5τ</text>\n\n  <!-- Droite : Décharge -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"236\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2. Décharge dans R</text>\n\n  <line x1=\"418\" y1=\"230\" x2=\"678\" y2=\"230\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <line x1=\"418\" y1=\"242\" x2=\"418\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"1.8\" marker-end=\"url(#tpc09Dark)\"/>\n  <text x=\"410\" y=\"88\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C</text>\n  <text x=\"410\" y=\"110\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">E</text>\n\n  <line x1=\"418\" y1=\"106\" x2=\"472\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"472\" y1=\"184\" x2=\"472\" y2=\"230\" stroke=\"#0F766E\" stroke-width=\"1.3\" stroke-dasharray=\"3 3\"/>\n  <path d=\"M418 106 C442 162 472 196 526 216 C576 227 624 229 666 229\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"472\" cy=\"184\" r=\"4.5\" fill=\"#0F766E\"/>\n  <text x=\"472\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">τ</text>\n  <text x=\"410\" y=\"188\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#0F766E\">0,37E</text>\n  <text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">u_C(τ) = 0,37·E  ·  Énergie : E_e = ½ C u_C²</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La tension u_C(t) aux bornes d’un condensateur est toujours continue ; l’intensité i = C·(du_C/dt) peut subir une discontinuité."
+        },
+        {
+          "num": 2,
+          "label": "Analyse dimensionnelle : [τ] = [R]·[C] = (V/A)·(A·s/V) = s (secondes)."
+        }
+      ]
+    }
+  ]
 }
