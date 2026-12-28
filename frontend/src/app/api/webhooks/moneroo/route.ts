@@ -13,6 +13,7 @@ import { fetchMonerooPayment, verifyMonerooSignature } from '@/lib/server/paymen
 import { createNotification } from '@/lib/server/notifications';
 import { PLANS, isPlanId, planDays } from '@/lib/subscription-plans';
 import { log } from '@/lib/server/observability/log';
+import { ACTIVATABLE_STATUSES } from '@/lib/server/daraji/pass-activation';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -54,6 +55,8 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     }
     if (!sub) return ok({ ignored: true, reason: 'unknown_payment' });
     if (sub.status === 'ACTIVE') return ok({ ok: true, alreadyActive: true });
+    // Pass annulé ou expiré : un ancien succès rejoué ne le rallume jamais.
+    if (!ACTIVATABLE_STATUSES.includes(sub.status)) return ok({ ignored: true, reason: `status_${sub.status}` });
 
     const live = await fetchMonerooPayment(paymentId);
     if (!live) {
@@ -70,7 +73,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       const end = new Date(start.getTime() + planDays(sub.plan) * DAY_MS);
       const activated = await prisma.$transaction(async (tx) => {
         const r = await tx.subscription.updateMany({
-          where: { id: subId, status: { not: 'ACTIVE' } },
+          where: { id: subId, status: { in: ACTIVATABLE_STATUSES } },
           data: { status: 'ACTIVE', currentPeriodStart: start, currentPeriodEnd: end, externalRef: paymentId },
         });
         return r.count === 1;

@@ -128,6 +128,8 @@ describe('GET /api/daraji/session', () => {
       vi.mocked(reconcileMonerizAttempt).mockReset();
       mockAuth.mockResolvedValue({ user: { sub: 'u1', email: USER.email } });
       prismaMock.user.findUnique.mockResolvedValue(USER as never);
+      prismaMock.subscription.updateMany.mockReset();
+      prismaMock.subscription.updateMany.mockResolvedValue({ count: 1 });
     });
 
     it('asks Moneriz about a recent pending payment and returns the Pass it activated', async () => {
@@ -138,7 +140,7 @@ describe('GET /api/daraji/session', () => {
       vi.mocked(reconcileMonerizAttempt).mockResolvedValue('activated');
 
       const body = await (await GET(req())).json();
-      expect(reconcileMonerizAttempt).toHaveBeenCalledWith(PENDING, 'izp_test_sk_abc', 'test');
+      expect(reconcileMonerizAttempt).toHaveBeenCalledWith(PENDING, 'izp_test_sk_abc', 'test', { timeoutMs: 3000 });
       const pendingQuery = prismaMock.subscription.findFirst.mock.calls[1]![0]!;
       expect(pendingQuery.where).toMatchObject({ userId: 'u1', provider: 'moneriz', status: 'PENDING' });
       expect(body.pass).toEqual({ plan: 'MONTHLY', status: 'ACTIVE', expiresAt: '2027-01-27T00:00:00.000Z' });
@@ -148,6 +150,39 @@ describe('GET /api/daraji/session', () => {
       prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
       vi.mocked(reconcileMonerizAttempt).mockResolvedValue('open');
       expect((await (await GET(req())).json()).pass).toBeNull();
+    });
+
+    it('asks Moneriz at most once every 15 seconds for the same attempt', async () => {
+      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      prismaMock.subscription.updateMany.mockResolvedValue({ count: 0 });
+      const before = Date.now();
+      expect((await (await GET(req())).json()).pass).toBeNull();
+      expect(reconcileMonerizAttempt).not.toHaveBeenCalled();
+      const claim = prismaMock.subscription.updateMany.mock.calls[0]![0]!;
+      const where = claim.where as { id: string; status: string; updatedAt: { lt: Date } };
+      expect(where).toMatchObject({ id: 'sub_1', status: 'PENDING' });
+      expect(before - where.updatedAt.lt.getTime()).toBeGreaterThanOrEqual(15_000 - 50);
+      expect(before - where.updatedAt.lt.getTime()).toBeLessThan(16_000);
+    });
+
+    it('marks an expired Moneriz session FAILED so it is not asked about again', async () => {
+      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      vi.mocked(reconcileMonerizAttempt).mockResolvedValue('closed');
+      await GET(req());
+      expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
+        where: { id: 'sub_1', status: 'PENDING' },
+        data: { status: 'FAILED' },
+      });
+    });
+
+    it('still answers with the signed-in student when asking Moneriz fails', async () => {
+      prismaMock.subscription.findFirst.mockResolvedValueOnce(null).mockResolvedValueOnce(PENDING as never);
+      vi.mocked(reconcileMonerizAttempt).mockRejectedValue(new Error('db down'));
+      const res = await GET(req());
+      expect(res.status).toBe(200);
+      const body = await res.json();
+      expect(body.user).toEqual(USER);
+      expect(body.pass).toBeNull();
     });
 
     it('does not call Moneriz when there is no pending payment or no Moneriz key', async () => {

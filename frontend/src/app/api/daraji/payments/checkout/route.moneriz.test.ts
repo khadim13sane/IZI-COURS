@@ -270,7 +270,7 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
     expect(res.status).toBe(409);
     expect((await res.json()).error).toBe('SUBSCRIPTION_EXISTS');
     expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith(
-      expect.objectContaining({ where: { id: 'sub_9', status: { not: 'ACTIVE' } } }),
+      expect.objectContaining({ where: { id: 'sub_9', status: { in: ['PENDING', 'FAILED'] } } }),
     );
     expect(mockSession).not.toHaveBeenCalled();
     expect(prismaMock.subscription.create).not.toHaveBeenCalled();

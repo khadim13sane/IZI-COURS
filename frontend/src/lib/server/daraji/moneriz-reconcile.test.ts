@@ -46,9 +46,9 @@ describe('reconcileMonerizAttempt', () => {
   it('activates the Pass of a paid session whose webhook never arrived', async () => {
     mockFetch.mockResolvedValue(PAID);
     expect(await reconcileMonerizAttempt(ATTEMPT, 'izp_test_sk_abc', 'test')).toBe('activated');
-    expect(mockFetch).toHaveBeenCalledWith('cs_1', 'izp_test_sk_abc');
+    expect(mockFetch).toHaveBeenCalledWith('cs_1', 'izp_test_sk_abc', 8000);
     const update = prismaMock.subscription.updateMany.mock.calls[0]![0];
-    expect(update.where).toEqual({ id: 'sub_1', status: { not: 'ACTIVE' } });
+    expect(update.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
     expect(update.data).toMatchObject({ status: 'ACTIVE', externalRef: 'pay_1', checkoutSessionId: 'cs_1' });
     const end = (update.data as { currentPeriodEnd: Date }).currentPeriodEnd.getTime();
     expect(end - Date.now()).toBeGreaterThan(29 * 24 * 3600 * 1000);
@@ -60,6 +60,12 @@ describe('reconcileMonerizAttempt', () => {
     prismaMock.subscription.updateMany.mockResolvedValue({ count: 0 });
     expect(await reconcileMonerizAttempt(ATTEMPT, 'k', 'test')).toBe('activated');
     expect(mockNotify).not.toHaveBeenCalled();
+  });
+
+  it('passes a shorter timeout to Moneriz when the caller asks for one', async () => {
+    mockFetch.mockResolvedValue({ ...PAID, status: 'open', paymentId: null, paymentStatus: null });
+    await reconcileMonerizAttempt(ATTEMPT, 'k', 'test', { timeoutMs: 3000 });
+    expect(mockFetch).toHaveBeenCalledWith('cs_1', 'k', 3000);
   });
 
   it('answers open for a session still waiting for payment, without touching the subscription', async () => {

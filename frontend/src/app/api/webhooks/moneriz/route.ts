@@ -17,7 +17,7 @@ import {
   type MonerizEvent,
   type MonerizMode,
 } from '@/lib/server/payments/moneriz';
-import { activateMonerizPass, notifyPassActivated } from '@/lib/server/daraji/pass-activation';
+import { ACTIVATABLE_STATUSES, activateMonerizPass, notifyPassActivated } from '@/lib/server/daraji/pass-activation';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
@@ -80,6 +80,11 @@ async function applyEvent(tx: Tx, event: MonerizEvent, mode: MonerizMode): Promi
     // Paiement annulé après coup : le Pass acheté avec ce paiement est retiré.
     await tx.subscription.updateMany({
       where: { id: sub.id, status: 'ACTIVE', externalRef: payment.id },
+      data: { status: 'CANCELED', canceledAt: new Date() },
+    });
+    // Retourné avant que l'activation n'arrive : la tentative ne pourra plus jamais être activée.
+    await tx.subscription.updateMany({
+      where: { id: sub.id, status: { in: ACTIVATABLE_STATUSES } },
       data: { status: 'CANCELED', canceledAt: new Date() },
     });
     return { kind: 'done' };

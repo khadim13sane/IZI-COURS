@@ -94,7 +94,7 @@ describe('POST /api/webhooks/moneriz', () => {
     const res = await call(event());
     expect(res.status).toBe(204);
     const args = activation()![0]!;
-    expect(args.where).toEqual({ id: 'sub_1', status: { not: 'ACTIVE' } });
+    expect(args.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
     const data = args.data as { currentPeriodStart: Date; currentPeriodEnd: Date; externalRef: string };
     expect(data.externalRef).toBe('pay_1');
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
@@ -171,6 +171,24 @@ describe('POST /api/webhooks/moneriz', () => {
     await call(event('payment.reversed', payment({ status: 'reversed' }), 'evt_4'));
     expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
       where: { id: 'sub_1', status: 'ACTIVE', externalRef: 'pay_1' },
+      data: { status: 'CANCELED', canceledAt: expect.any(Date) },
+    });
+  });
+
+  it('never re-activates a Pass cancelled after a reversal when a success is redelivered late', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status: 'CANCELED', externalRef: 'pay_1' } as never);
+    prismaMock.subscription.updateMany.mockResolvedValue({ count: 0 });
+    await call(event('payment.succeeded', payment(), 'evt_late'));
+    for (const [args] of prismaMock.subscription.updateMany.mock.calls) {
+      expect(args!.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
+    }
+    expect(mockNotify).not.toHaveBeenCalled();
+  });
+
+  it('cancels a still pending or abandoned attempt when its payment is reversed first', async () => {
+    await call(event('payment.reversed', payment({ status: 'reversed' }), 'evt_5'));
+    expect(prismaMock.subscription.updateMany).toHaveBeenCalledWith({
+      where: { id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } },
       data: { status: 'CANCELED', canceledAt: expect.any(Date) },
     });
   });

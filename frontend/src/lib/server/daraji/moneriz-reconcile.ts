@@ -24,9 +24,10 @@ export async function reconcileMonerizAttempt(
   attempt: PendingMonerizAttempt,
   secret: string,
   mode: MonerizMode,
+  opts: { timeoutMs?: number } = {},
 ): Promise<ReconcileOutcome> {
   if (!attempt.checkoutSessionId) return 'unknown';
-  const state = await fetchMonerizCheckoutSession(attempt.checkoutSessionId, secret);
+  const state = await fetchMonerizCheckoutSession(attempt.checkoutSessionId, secret, opts.timeoutMs ?? 8000);
   if (!state) return 'unknown';
 
   const mismatch =

@@ -9,7 +9,14 @@ import { log } from '@/lib/server/observability/log';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** Passe la souscription en ACTIVE. Renvoie la fin de période, ou null si elle l'était déjà. */
+/**
+ * Seules une tentative en attente (PENDING) ou abandonnée (FAILED, paiement tardif)
+ * peuvent devenir ACTIVE : jamais un Pass annulé (paiement retourné, annulation)
+ * ni expiré, même si une ancienne confirmation de paiement arrive en retard.
+ */
+export const ACTIVATABLE_STATUSES = ['PENDING', 'FAILED'];
+
+/** Passe la souscription en ACTIVE. Renvoie la fin de période, ou null si elle ne pouvait pas l'être. */
 export async function activateMonerizPass(
   tx: Prisma.TransactionClient,
   sub: { id: string; plan: string; checkoutSessionId: string | null },
@@ -19,7 +26,7 @@ export async function activateMonerizPass(
   const start = new Date();
   const end = new Date(start.getTime() + planDays(sub.plan) * DAY_MS);
   const r = await tx.subscription.updateMany({
-    where: { id: sub.id, status: { not: 'ACTIVE' } },
+    where: { id: sub.id, status: { in: ACTIVATABLE_STATUSES } },
     data: {
       status: 'ACTIVE',
       currentPeriodStart: start,

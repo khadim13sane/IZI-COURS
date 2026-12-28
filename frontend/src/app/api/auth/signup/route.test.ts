@@ -25,6 +25,7 @@ import { scheduleEmailDelivery } from '@/lib/server/email-delivery';
 import { dummyBcryptCompare } from '@/lib/server/auth/dummy-bcrypt';
 import { isPwned } from '@/lib/server/auth/hibp';
 import { enqueueOutbox } from '@/lib/server/outbox';
+import { verifyPassword } from '@/lib/server/auth';
 
 function makeReq(body: unknown): NextRequest {
   // Build init inline so optional fields (body) aren't typed as `T | undefined`,
@@ -121,6 +122,37 @@ describe('POST /api/auth/signup', () => {
       payload: { to: 'pending@example.com' },
     });
     expect(scheduleEmailDelivery).toHaveBeenCalledTimes(1);
+  });
+
+  it('replaces the password of a never-verified account, so an earlier stranger cannot keep a way in', async () => {
+    prismaMock.user.findUnique.mockResolvedValue({
+      id: 'u-pending',
+      email: 'pending@example.com',
+      emailVerifiedAt: null,
+    } as never);
+    prismaMock.verificationCode.create.mockResolvedValue({} as never);
+    prismaMock.user.update.mockResolvedValue({} as never);
+
+    await POST(makeReq({ email: 'pending@example.com', password: 'the-real-owner-passphrase' }));
+
+    expect(prismaMock.user.update).toHaveBeenCalledTimes(1);
+    const arg = prismaMock.user.update.mock.calls[0]![0];
+    expect(arg.where).toEqual({ id: 'u-pending' });
+    const data = arg.data as { passwordHash: string; tokenVersion: unknown };
+    expect(typeof data.passwordHash).toBe('string');
+    expect(data.passwordHash).not.toContain('the-real-owner-passphrase');
+    expect(await verifyPassword('the-real-owner-passphrase', data.passwordHash)).toBe(true);
+    expect(data.tokenVersion).toEqual({ increment: 1 });
+  });
+
+  it('never changes the password of an already verified account', async () => {
+    prismaMock.user.findUnique.mockResolvedValue({
+      id: 'u-existing',
+      email: 'existing@example.com',
+      emailVerifiedAt: new Date('2026-12-01T00:00:00Z'),
+    } as never);
+    await POST(makeReq({ email: 'existing@example.com', password: 'a-strong-passphrase' }));
+    expect(prismaMock.user.update).not.toHaveBeenCalled();
   });
 
   it('rejects banned passwords with PASSWORD_BANNED before user lookup', async () => {

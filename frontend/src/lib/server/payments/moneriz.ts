@@ -150,13 +150,17 @@ export interface MonerizSessionState {
 }
 
 /** Lit l'état d'une session côté serveur, avec la clé secrète. null si illisible. Ne lève jamais. */
-export async function fetchMonerizCheckoutSession(id: string, secret: string): Promise<MonerizSessionState | null> {
+export async function fetchMonerizCheckoutSession(
+  id: string,
+  secret: string,
+  timeoutMs = 8000,
+): Promise<MonerizSessionState | null> {
   try {
     const res = await fetch(`${API}/v1/checkout-sessions/${encodeURIComponent(id)}`, {
       method: 'GET',
       headers: { Authorization: `Bearer ${secret}` },
       cache: 'no-store',
-      signal: AbortSignal.timeout(8000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) return null;
     const result: unknown = await res.json();

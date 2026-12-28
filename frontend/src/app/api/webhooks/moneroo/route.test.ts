@@ -62,7 +62,7 @@ describe('POST /api/webhooks/moneroo', () => {
     expect(res.status).toBe(200);
     expect(mockFetch).toHaveBeenCalledWith('py_1');
     const args = prismaMock.subscription.updateMany.mock.calls[0]![0];
-    expect(args.where).toEqual({ id: 'sub_1', status: { not: 'ACTIVE' } });
+    expect(args.where).toEqual({ id: 'sub_1', status: { in: ['PENDING', 'FAILED'] } });
     const data = args.data as { status: string; currentPeriodStart: Date; currentPeriodEnd: Date };
     expect(data.status).toBe('ACTIVE');
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
@@ -75,6 +75,15 @@ describe('POST /api/webhooks/moneroo', () => {
     prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status: 'ACTIVE' } as never);
     const res = await call(event());
     expect(res.status).toBe(200);
+    expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
+    expect(mockNotify).not.toHaveBeenCalled();
+  });
+
+  it('never re-activates a CANCELED or EXPIRED Pass (replayed success)', async () => {
+    for (const status of ['CANCELED', 'EXPIRED']) {
+      prismaMock.subscription.findUnique.mockResolvedValue({ ...PENDING, status } as never);
+      expect((await call(event())).status).toBe(200);
+    }
     expect(prismaMock.subscription.updateMany).not.toHaveBeenCalled();
     expect(mockNotify).not.toHaveBeenCalled();
   });

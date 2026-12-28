@@ -112,15 +112,24 @@ export async function POST(req: NextRequest): Promise<Response> {
       select: { id: true, email: true, emailVerifiedAt: true },
     });
     if (existing) {
-      await dummyBcryptCompare(password);
       if (existing.emailVerifiedAt) {
+        await dummyBcryptCompare(password);
         await prisma.$transaction(async (tx) => {
           await enqueueOutbox(tx, { kind: 'email.account_exists', payload: { to: existing.email } });
         });
       } else {
+        // Compte jamais vérifié : le dernier mot de passe choisi remplace l'ancien.
+        // Sinon un inconnu qui aurait inscrit cette adresse avant son propriétaire
+        // garderait un accès une fois l'adresse vérifiée. L'accès exige toujours le
+        // code reçu dans la boîte mail. Le hachage remplace aussi le faux bcrypt.
+        const newHash = await hashPassword(password);
         const code = generateVerificationCode();
         const expiresAt = new Date(Date.now() + VERIFICATION_TTL_MS);
         await prisma.$transaction(async (tx) => {
+          await tx.user.update({
+            where: { id: existing.id },
+            data: { passwordHash: newHash, tokenVersion: { increment: 1 } },
+          });
           await tx.verificationCode.create({
             data: { userId: existing.id, code, type: 'EMAIL_VERIFY', expiresAt },
           });
