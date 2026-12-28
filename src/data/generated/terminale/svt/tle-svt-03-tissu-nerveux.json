@@ -64,7 +64,8 @@
           "titre": "Organisation cytologique du neurone multipolaire",
           "contenu": [
             "Le **neurone** est l'unité structurale, fonctionnelle et trophique du tissu nerveux. Un neurone multipolaire comprend un **corps cellulaire** (noyau clair à nucléole, mitochondries, neurofibrilles et amas de réticulum endoplasmique rugueux appelés **corps de Nissl**), des **dendrites** ramifiées (conduction cellulipète vers le soma) et un **axone** unique (conduction cellulifuge du cône d'émergence vers l'**arborisation terminale** et les **boutons synaptiques**).",
-            "Dans les fibres myélinisées, l'axone est isolé par des manchons lipidiques de **myéline** interrompus régulièrement par les **nœuds de Ranvier**, ce qui accélère considérablement la propagation de l'influx nerveux."
+            "Dans les fibres myélinisées, l'axone est isolé par des manchons lipidiques de **myéline** interrompus régulièrement par les **nœuds de Ranvier**, ce qui accélère considérablement la propagation de l'influx nerveux.",
+            "L’observation au microscope optique d’un frottis de substance grise (coloré au bleu de méthylène) révèle que le **péricaryon** (corps cellulaire) est riche en **corps de Nissl** (amas de réticulum endoplasmique rugueux responsables d’une intense synthèse protéique) et en **neurofibrilles** assurant le cytosquelette et le transport axonal. Les **cellules gliales** (astrocytes, oligodendrocytes dans le SNC, cellules de Schwann dans le SNP, microglies) sont dix fois plus nombreuses que les neurones : elles assurent le soutien mécanique, la nutrition, la barrière hémato-encéphalique, la phagocytose des débris et la myélinisation."
           ],
           "schema_ids": [
             "schema-neurone-multipolaire"
@@ -86,7 +87,8 @@
           "numero": "A",
           "titre": "Fibres myélinisées, fibres amyéliniques et coupe de nerf",
           "contenu": [
-            "Un **nerf périphérique** n'est pas un seul neurone : c'est un câble regroupant des milliers de fibres nerveuses myélinisées ($10$ à $120\\text{ m/s}$) et amyéliniques ($0{,}5$ à $2\\text{ m/s}$) réunies en faisceaux par trois enveloppes conjonctives vascularisées : l'**épinèvre** (externe), le **périnèvre** (autour de chaque faisceau) et l'**endonèvre** (autour de chaque fibre)."
+            "Un **nerf périphérique** n'est pas un seul neurone : c'est un câble regroupant des milliers de fibres nerveuses myélinisées ($10$ à $120\\text{ m/s}$) et amyéliniques ($0{,}5$ à $2\\text{ m/s}$) réunies en faisceaux par trois enveloppes conjonctives vascularisées : l'**épinèvre** (externe), le **périnèvre** (autour de chaque faisceau) et l'**endonèvre** (autour de chaque fibre).",
+            "Sur une coupe transversale de **nerf périphérique** (comme le nerf sciatique), on observe des faisceaux de fibres nerveuses regroupés par des enveloppes conjonctives : l’**endonèvre** entoure chaque fibre, le **périnèvre** délimite chaque faisceau et l’**épinèvre** enveloppe l’ensemble du nerf tout en abritant les vaisseaux sanguins nourriciers. Dans une **fibre myélinisée**, la gaine de myéline (isolant lipidique riche en phospholipides) est régulièrement interrompue par les **nœuds de Ranvier** où la membrane axonale est à nu ; la gaine de Schwann (neurilemme) entoure la myéline dans le SNP."
           ],
           "schema_ids": [
             "schema-coupe-nerf"
@@ -97,7 +99,36 @@
               "titre": "SUBSTANCE GRISE, SUBSTANCE BLANCHE ET NERF",
               "contenu": "Substance grise = **corps cellulaires** + dendrites + synapses. Substance blanche (SNC) = **fibres myélinisées par oligodendrocytes** (sans gaine de Schwann). Nerf (SNP) = **faisceaux de fibres avec gaine de Schwann** dans du tissu conjonctif."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre substance grise, substance blanche et nerf périphérique",
+            "headers": [
+              "Structure nerveuse",
+              "Localisation anatomique",
+              "Constituants histologiques majeurs",
+              "Rôle fonctionnel principal"
+            ],
+            "rows": [
+              [
+                "**Substance grise**",
+                "Périphérie du cerveau (cortex) ; centre de la moelle épinière (cornes)",
+                "Corps cellulaires des neurones (péricaryons), dendrites, synapses, cellules gliales",
+                "Traitement, intégration de l’information et élaboration des messages nerveux"
+              ],
+              [
+                "**Substance blanche**",
+                "Centre du cerveau ; périphérie de la moelle épinière",
+                "Axones myélinisés (sans gaine de Schwann, myélinisés par oligodendrocytes)",
+                "Conduction rapide de l’influx nerveux entre centres nerveux"
+              ],
+              [
+                "**Nerf périphérique**",
+                "Hors du SNC (12 paires crâniennes, 31 paires rachidiennes)",
+                "Faisceaux de fibres myélinisées (gaine de Schwann) et amyéliniques + tissu conjonctif",
+                "Liaison entre les récepteurs, les centres nerveux et les effecteurs"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -109,7 +140,8 @@
           "titre": "Mérotomie de l’amibe, dégénérescence wallérienne et régénération",
           "contenu": [
             "L'expérience de **mérotomie** sur une amibe montre que le fragment anucléé dégénère et meurt alors que le fragment nucléé survit et régénère : le noyau exerce un **rôle trophique indispensable**. Par analogie, lors de la **dégénérescence wallérienne** d'un nerf sectionné, le bout périphérique dégénère tandis que le bout central (relié aux corps cellulaires) survit : corps cellulaire et axone forment donc bien une **même cellule**.",
-            "Dans un nerf périphérique suturé, les **cellules de Schwann** survivent et forment un tube guide dans lequel l'axone du bout central repousse à environ **$1$ à $2\\text{ mm/jour}$** avant d'être remyélinisé."
+            "Dans un nerf périphérique suturé, les **cellules de Schwann** survivent et forment un tube guide dans lequel l'axone du bout central repousse à environ **$1$ à $2\\text{ mm/jour}$** avant d'être remyélinisé.",
+            "L’expérience historique de **Waller (1850)** confirme que le corps cellulaire est indispensable à la survie de la fibre : après section d’un nerf rachidien, le **bout périphérique** (séparé du corps cellulaire) subit une **dégénérescence wallérienne** (fragmentation de l’axone et de la myéline, phagocytose par les macrophages), tandis que le **bout central** (relié au péricaryon) survit et bourgeonne lentement ($1\\text{ à }2\\,\\text{mm/jour}$) à l’intérieur de la gaine de Schwann conservée, permettant une régénération périphérique si les deux extrémités ne sont pas trop éloignées."
           ],
           "encadres_svt": [
             {
@@ -118,6 +150,13 @@
               "contenu": "Dans le cerveau et la moelle épinière (SNC), l'absence de **gaine de Schwann** et la formation d'une cicatrice gliale empêchent la repousse axonale : toute section de la moelle épinière reste donc irréversible, à la différence d'un nerf périphérique suturé."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Au BAC S2, on demande très souvent d’interpréter une **expérience de dégénérescence wallérienne** (couplée à Bell-Magendie) : rappelle toujours le principe de base (**la partie séparée du corps cellulaire dégénère**) pour localiser le corps cellulaire d’un neurone sensitif (dans le **ganglion spinal**) ou moteur (dans la **corne ventrale** de la moelle épinière). Ne confonds pas non plus **oligodendrocyte** (myélinise plusieurs axones dans le SNC) et **cellule de Schwann** (myélinise un segment d’un seul axone dans le SNP)."
         }
       ]
     }

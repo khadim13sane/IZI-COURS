@@ -64,7 +64,8 @@
           "titre": "Conditions d’efficacité d’un stimulus et courbe intensité-durée",
           "contenu": [
             "L'**excitabilité** est la capacité du tissu nerveux à répondre à une stimulation efficace (en laboratoire, on utilise le **stimulus électrique**, dosable, reproductible et non destructeur). Pour être efficace, un stimulus doit posséder une intensité suffisante, une durée suffisante et un établissement brusque (sinon le nerf s'adapte sans répondre : c'est le phénomène d'**accommodation**).",
-            "En traçant l'intensité seuil en fonction de la durée, on obtient la **courbe de Lapicque** qui définit la **rhéobase** ($Rh$, seuil absolu), le **temps utile** ($Tu$) et surtout la **chronaxie** ($Ch$, durée minimale pour $2\\,Rh$). Plus la chronaxie est petite, plus le nerf est excitable."
+            "En traçant l'intensité seuil en fonction de la durée, on obtient la **courbe de Lapicque** qui définit la **rhéobase** ($Rh$, seuil absolu), le **temps utile** ($Tu$) et surtout la **chronaxie** ($Ch$, durée minimale pour $2\\,Rh$). Plus la chronaxie est petite, plus le nerf est excitable.",
+            "La **courbe de Lapicque** (ou courbe intensité-durée) trace l’intensité seuil $I$ nécessaire pour déclencher une réponse en fonction de la durée d’application $t$ du stimulus. Elle sépare le plan en deux domaines : au-dessus de la courbe se trouve la **zone d’excitation efficace**, et en dessous la **zone d’inefficacité** (stimuli infraliminaires). On y lit trois grandeurs clés : la **rhéobase** ($I_r$, intensité minimale efficace quelle que soit la durée), le **temps utile** ($t_u$, durée minimale correspondant à la rhéobase) et la **chronaxie** ($C$, durée minimale d’excitation pour une intensité égale au double de la rhéobase $2I_r$). Plus la chronaxie est faible, plus le tissu est excitable."
           ],
           "schema_ids": [
             "schema-courbe-lapicque"
@@ -86,7 +87,8 @@
           "numero": "A",
           "titre": "Loi du tout ou rien et loi du recrutement",
           "contenu": [
-            "Soumise à des intensités croissantes, une **fibre nerveuse isolée** obéit à la **loi du tout ou rien** : aucune réponse sous le seuil, puis réponse d'emblée maximale et constante ($\\approx 100\\text{ mV}$) dès le seuil atteint (l'intensité est donc codée en **fréquence** de PA). À l'inverse, un **nerf entier** présente une réponse globale graduée par **recrutement progressif** de fibres de seuils différents, jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées."
+            "Soumise à des intensités croissantes, une **fibre nerveuse isolée** obéit à la **loi du tout ou rien** : aucune réponse sous le seuil, puis réponse d'emblée maximale et constante ($\\approx 100\\text{ mV}$) dès le seuil atteint (l'intensité est donc codée en **fréquence** de PA). À l'inverse, un **nerf entier** présente une réponse globale graduée par **recrutement progressif** de fibres de seuils différents, jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées.",
+            "Cette différence de réponse s’explique par la structure anatomique : une **fibre isolée** possède un seuil unique et obéit strictement à la **loi du tout ou rien** (amplitude maximale d’emblée dès le seuil atteint). Un **nerf entier** regroupe au contraire des centaines de fibres de diamètres et de seuils d’excitabilité différents : lorsque l’intensité augmente au-dessus du seuil global, on recrute progressivement un nombre croissant de fibres (**loi du recrutement**), jusqu’à atteindre une **intensité maximale** où toutes les fibres du nerf répondent simultanément (plateau d’amplitude maximale)."
           ],
           "schema_ids": [
             "schema-fibre-vs-nerf"
@@ -104,7 +106,37 @@
               "titre": "INFATIGABILITÉ DE L’AXONE",
               "contenu": "En présence de dioxygène, un nerf isolé est pratiquement **infatigable** grâce à la pompe $Na^+/K^+$ ; lors d'un effort prolongé, la fatigue siège au niveau des **synapses** et du **muscle**."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre fibre nerveuse isolée et nerf entier, et périodes réfractaires",
+            "headers": [
+              "Critère d’étude",
+              "Fibre nerveuse isolée",
+              "Nerf entier (ex. nerf sciatique)"
+            ],
+            "rows": [
+              [
+                "**Réponse à une intensité croissante**",
+                "**Loi du tout ou rien** : amplitude constante dès que $I \\ge I_{\\text{seuil}}$",
+                "**Loi du recrutement** : amplitude croissante par paliers jusqu’à un plateau maximal"
+              ],
+              [
+                "**Origine de la courbe**",
+                "Une seule membrane excitable à seuil unique",
+                "Somme des réponses de centaines de fibres à seuils différents"
+              ],
+              [
+                "**Période réfractaire absolue (PRA)**",
+                "Aucune nouvelle réponse possible, quelle que soit l’intensité (inactivation des canaux $Na^+$)",
+                "Limite la fréquence maximale de décharge des fibres du nerf"
+              ],
+              [
+                "**Période réfractaire relative (PRR)**",
+                "Nouvelle réponse possible uniquement si stimulus **supraliminaire** (hyperpolarisation $K^+$)",
+                "Seuil global temporairement élevé avant retour à l’excitabilité normale"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -116,7 +148,8 @@
           "titre": "Conditions physiologiques et conductibilité indifférente",
           "contenu": [
             "La **conductibilité** propage le potentiel d'action sans diminution d'amplitude (**conduction sans décrément**). Elle exige l'intégrité anatomique du nerf, une température physiologique, du dioxygène et l'absence d'anesthésiques locaux (comme la **lidocaïne** ou l'**éther** qui bloquent réversiblement les canaux $Na^+$).",
-            "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques."
+            "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques.",
+            "L’expérience de ligature, de refroidissement local ($0\\,^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
           ],
           "encadres_svt": [
             {
@@ -125,6 +158,13 @@
               "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Sur un graphique de **Lapicque**, lis toujours la **rhéobase** sur l’asymptote horizontale (axe des ordonnées), puis double cette valeur ($2I_r$) et projette horizontalement sur la courbe puis verticalement sur l’axe des durées pour obtenir la **chronaxie**. Attention au piège classique : deux nerfs ayant la même rhéobase peuvent avoir des excitabilités différentes — c’est la **chronaxie la plus petite** qui désigne toujours le nerf le plus excitable."
         }
       ]
     }

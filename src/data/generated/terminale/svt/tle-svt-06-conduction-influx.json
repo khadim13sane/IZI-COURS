@@ -64,7 +64,8 @@
           "titre": "Conduction continue (fibre amyélinique) et conduction saltatoire (fibre myélinisée)",
           "contenu": [
             "Dans une **fibre amyélinique**, la différence de potentiel entre la zone dépolarisée (PA) et la zone adjacente au repos crée des **courants locaux** qui amènent la zone aval au seuil ($-55\\text{ mV}$) et régénèrent le PA de proche en proche (**conduction continue**, lente : $0{,}5$ à $2\\text{ m/s}$). La zone située juste en amont étant en **période réfractaire absolue**, le PA ne peut pas revenir en arrière.",
-            "Dans une **fibre myélinisée**, la gaine lipidique isolante empêche les échanges ioniques sous les internœuds : les courants locaux sautent directement d'un **nœud de Ranvier** au suivant (**conduction saltatoire**), offrant une vitesse très élevée ($10$ à $120\\text{ m/s}$) et une forte économie d'ATP."
+            "Dans une **fibre myélinisée**, la gaine lipidique isolante empêche les échanges ioniques sous les internœuds : les courants locaux sautent directement d'un **nœud de Ranvier** au suivant (**conduction saltatoire**), offrant une vitesse très élevée ($10$ à $120\\text{ m/s}$) et une forte économie d'ATP.",
+            "Le potentiel d’action se propage sans atténuation d’amplitude (**propagation régénérative**) grâce à la création de **courants locaux** entre la zone excitée (dont la face interne est devenue positive) et la zone membranaire voisine encore au repos. Dans une **fibre amyélinique**, ces courants locaux dépolarisent la membrane **de proche en proche** (conduction continue), ce qui est lent et coûteux en ATP. Dans une **fibre myélinisée**, la gaine de myéline joue le rôle d’isolant électrique : les canaux $Na^+$ voltage-dépendants étant concentrés aux **nœuds de Ranvier**, le potentiel d’action « saute » d’un nœud au suivant (**conduction saltatoire**), ce qui multiplie la vitesse par $10$ à $50$ tout en économisant l’énergie de la pompe $Na^+/K^+$."
           ],
           "schema_ids": [
             "schema-conduction-continue-saltatoire"
@@ -75,7 +76,42 @@
               "titre": "DOUBLE AVANTAGE DE LA MYÉLINISATION",
               "contenu": "La conduction saltatoire multiplie la vitesse par 10 à 100 sans augmenter l'encombrement des nerfs, et réduit considérablement la dépense d'ATP par la pompe $Na^+/K^+$ (échanges limités aux nœuds de Ranvier)."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre conduction continue et conduction saltatoire",
+            "headers": [
+              "Critère",
+              "Conduction continue",
+              "Conduction saltatoire"
+            ],
+            "rows": [
+              [
+                "**Type de fibre**",
+                "Fibre **amyélinique** (sans gaine de myéline)",
+                "Fibre **myélinisée** (avec nœuds de Ranvier)"
+              ],
+              [
+                "**Localisation des canaux $Na^+$ VD**",
+                "Répartis uniformément sur toute la membrane axonale",
+                "Concentrés exclusivement aux **nœuds de Ranvier**"
+              ],
+              [
+                "**Mode de propagation**",
+                "De proche en proche par courants locaux continus",
+                "Par sauts rapides d’un nœud de Ranvier au suivant"
+              ],
+              [
+                "**Vitesse typique**",
+                "Lente : $0{,}5\\text{ à }2\\,\\text{m/s}$",
+                "Rapide : $15\\text{ à }120\\,\\text{m/s}$"
+              ],
+              [
+                "**Coût énergétique (ATP)**",
+                "Élevé (pompes $Na^+/K^+$ actives sur toute la longueur)",
+                "Économique (échanges ioniques limités aux nœuds)"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -86,7 +122,8 @@
           "numero": "A",
           "titre": "Myéline, diamètre axonal et température",
           "contenu": [
-            "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,^\\circ\\text{C}$)."
+            "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,^\\circ\\text{C}$).",
+            "Trois facteurs principaux conditionnent la vitesse de conduction d’une fibre nerveuse : (1) la **myélinisation** (à diamètre égal, une fibre myélinisée conduit beaucoup plus vite qu’une fibre amyélinique) ; (2) le **diamètre de l’axone** (plus le diamètre est grand, plus la résistance interne au passage des courants locaux est faible et plus la vitesse augmente — exemple célèbre de l’axone géant du calmar de $500\\,\\mu\\text{m}$) ; (3) la **température** (chez les mammifères homéothermes à $37\\,^\\circ\\text{C}$, les réactions enzymatiques et l’ouverture des canaux ioniques sont beaucoup plus rapides que chez une grenouille à $20\\,^\\circ\\text{C}$)."
           ],
           "encadres_svt": [
             {
@@ -105,7 +142,8 @@
           "numero": "A",
           "titre": "Modulation de fréquence et spécificité des voies sensorielles",
           "contenu": [
-            "Au niveau du récepteur sensoriel, le stimulus crée un **potentiel de récepteur** codé en **amplitude**. Dès le premier nœud de Ranvier, le message se propage sous forme d'un train de potentiels d'action d'amplitude constante dont la **fréquence** (nombre de PA/s) code l'intensité du stimulus. Tous les PA étant identiques, la **nature** de la sensation (vue, ouïe, toucher) dépend exclusivement de la **voie nerveuse** empruntée et de l'**aire corticale** d'arrivée."
+            "Au niveau du récepteur sensoriel, le stimulus crée un **potentiel de récepteur** codé en **amplitude**. Dès le premier nœud de Ranvier, le message se propage sous forme d'un train de potentiels d'action d'amplitude constante dont la **fréquence** (nombre de PA/s) code l'intensité du stimulus. Tous les PA étant identiques, la **nature** de la sensation (vue, ouïe, toucher) dépend exclusivement de la **voie nerveuse** empruntée et de l'**aire corticale** d'arrivée.",
+            "Puisque l’amplitude d’un PA sur une fibre isolée est invariable (loi du tout ou rien), l’intensité d’un stimulus (pression faible ou forte sur la peau, étirement léger ou intense d’un muscle) est codée en **modulation de fréquence** de potentiels d’action : plus le stimulus est intense, plus la fréquence des PA émis par le récepteur est élevée (jusqu’à la limite imposée par la période réfractaire). Au niveau d’un **nerf entier**, l’intensité est codée à la fois par la fréquence des PA et par le **nombre de fibres recrutées**."
           ],
           "schema_ids": [
             "schema-codage-frequence"
@@ -117,6 +155,13 @@
               "contenu": "Sur une fibre nerveuse isolée, l'intensité du stimulus est codée par la **fréquence des potentiels d'action** (et sa durée par la durée du train de PA), leur amplitude demeurant invariable."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Si un sujet de BAC te montre un **tracé composé de plusieurs pics** sur un nerf entier (ex. fibres $A\\alpha$, $A\\beta$, $C$), rappelle-toi que les fibres les plus grosses et myélinisées arrivent les premières (vitesse la plus élevée), créant plusieurs pics distincts quand la distance entre stimulation et réception augmente. Ne confonds jamais le **codage sur une fibre** (en **fréquence de PA**) avec le **codage au niveau synaptique** (en **concentration de neurotransmetteur** libéré dans la fente)."
         }
       ]
     }

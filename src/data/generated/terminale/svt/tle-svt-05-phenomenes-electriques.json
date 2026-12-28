@@ -64,7 +64,8 @@
           "titre": "Asymétrie ionique, canaux de fuite et pompe Na+/K+ ATPase",
           "contenu": [
             "En enfonçant une microélectrode à l'intérieur d'un axone au repos, l'oscilloscope enregistre une différence de potentiel permanente de **$-70\\text{ mV}$** (face interne négative) : c'est le **potentiel de repos (PR)**.",
-            "Il résulte de l'asymétrie ionique ($K^+$ 30 fois plus concentré à l'intérieur, $Na^+$ 10 fois plus concentré à l'extérieur) couplée à deux mécanismes : (1) une sortie passive continue de $K^+$ par les **canaux de fuite** (bien plus perméables à $K^+$ qu'à $Na^+$), qui crée la négativité interne ; (2) le transport actif de la **pompe $Na^+/K^+$ ATPase**, qui expulse **$3\\,Na^+$** et fait entrer **$2\\,K^+$** en consommant de l'ATP pour maintenir durablement les gradients."
+            "Il résulte de l'asymétrie ionique ($K^+$ 30 fois plus concentré à l'intérieur, $Na^+$ 10 fois plus concentré à l'extérieur) couplée à deux mécanismes : (1) une sortie passive continue de $K^+$ par les **canaux de fuite** (bien plus perméables à $K^+$ qu'à $Na^+$), qui crée la négativité interne ; (2) le transport actif de la **pompe $Na^+/K^+$ ATPase**, qui expulse **$3\\,Na^+$** et fait entrer **$2\\,K^+$** en consommant de l'ATP pour maintenir durablement les gradients.",
+            "À l’aide d’un **oscilloscope cathodique** muni d’une microélectrode interne et d’une électrode de référence externe, on mesure au repos une différence de potentiel transmembranaire stable d’environ **$-70\\,\\text{mV}$** (intérieur négatif par rapport à l’extérieur) : c’est le **potentiel de repos (PR)**. Il résulte d’une répartition ionique asymétrique ($[Na^+]_{\\text{ext}} \\gg [Na^+]_{\\text{int}}$ et $[K^+]_{\\text{int}} \\gg [K^+]_{\\text{ext}}$), d’une perméabilité membranaire de repos nettement supérieure pour $K^+$ (canaux de fuite), et de l’activité permanente de la **pompe $Na^+/K^+$ ATPase** qui expulse activement $3\\,Na^+$ contre l’entrée de $2\\,K^+$ en consommant de l’**ATP**."
           ],
           "encadres_svt": [
             {
@@ -83,7 +84,8 @@
           "numero": "A",
           "titre": "Phases du PA et canaux voltage-dépendants (Na+ et K+)",
           "contenu": [
-            "Dès qu'une stimulation amène la membrane au **potentiel seuil ($-55\\text{ mV}$)**, l'oscilloscope enregistre un **potentiel d'action (PA) monophasique** de $100\\text{ mV}$ d'amplitude totale ($-70\\text{ mV} \\to +30\\text{ mV}$) en $1$ à $2\\text{ ms}$ : **artefact**, **temps de latence**, **dépolarisation** (ouverture brusque des **canaux $Na^+$ voltage-dépendants** → entrée massive passive de $Na^+$), **repolarisation** (inactivation des canaux $Na^+$ + ouverture des **canaux $K^+$ voltage-dépendants** → sortie massive passive de $K^+$), puis brève **hyperpolarisation** ($-80\\text{ mV}$) avant le retour à $-70\\text{ mV}$."
+            "Dès qu'une stimulation amène la membrane au **potentiel seuil ($-55\\text{ mV}$)**, l'oscilloscope enregistre un **potentiel d'action (PA) monophasique** de $100\\text{ mV}$ d'amplitude totale ($-70\\text{ mV} \\to +30\\text{ mV}$) en $1$ à $2\\text{ ms}$ : **artefact**, **temps de latence**, **dépolarisation** (ouverture brusque des **canaux $Na^+$ voltage-dépendants** → entrée massive passive de $Na^+$), **repolarisation** (inactivation des canaux $Na^+$ + ouverture des **canaux $K^+$ voltage-dépendants** → sortie massive passive de $K^+$), puis brève **hyperpolarisation** ($-80\\text{ mV}$) avant le retour à $-70\\text{ mV}$.",
+            "Lorsqu’une stimulation efficace atteint le **seuil de dépolarisation** (environ $-50\\,\\text{mV}$), on enregistre un **potentiel d’action (PA) monophasique** de $+100\\,\\text{mV}$ d’amplitude totale (de $-70\\,\\text{mV}$ à $+30\\,\\text{mV}$), précédé d’un bref **artéfact de stimulation** et d’un **temps de latence** (temps de propagation de la stimulation jusqu’à l’électrode réceptrice). Les mouvements ioniques se déroulent en trois phases précises : (1) **dépolarisation** brutale par ouverture massive des **canaux $Na^+$ voltage-dépendants** (entrée rapide de $Na^+$) ; (2) **repolarisation** par fermeture/inactivation des canaux $Na^+$ et ouverture retardée des **canaux $K^+$ voltage-dépendants** (sortie de $K^+$) ; (3) **hyperpolarisation** transitoire ($\\approx -80\\,\\text{mV}$) due à la fermeture lente des canaux $K^+$, suivie du retour à $-70\\,\\text{mV}$ grâce à la pompe $Na^+/K^+$."
           ],
           "schema_ids": [
             "schema-pa-monophasique"
@@ -94,7 +96,42 @@
               "titre": "PREUVES PHARMACOLOGIQUES AU BAC (TTX & TEA)",
               "contenu": "La **tétrodotoxine (TTX)** bloque les canaux $Na^+$ voltage-dépendants et supprime la dépolarisation (plus de PA). Le **TEA** bloque les canaux $K^+$ voltage-dépendants, allonge fortement la repolarisation et supprime l'hyperpolarisation."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Phases du potentiel d’action monophasique et mécanismes ioniques associés",
+            "headers": [
+              "Phase du tracé",
+              "Variation du potentiel",
+              "État des canaux voltage-dépendants",
+              "Flux ionique dominant"
+            ],
+            "rows": [
+              [
+                "**Potentiel de repos**",
+                "Stable à $-70\\,\\text{mV}$",
+                "Canaux $Na^+$ et $K^+$ VD fermés ; canaux de fuite ouverts",
+                "Équilibre maintenu par la pompe $Na^+/K^+$ ATPase ($3\\,Na^+$ sortis / $2\\,K^+$ entrés)"
+              ],
+              [
+                "**Dépolarisation**",
+                "De $-50\\,\\text{mV}$ à $+30\\,\\text{mV}$",
+                "Ouverture rapide et massive des canaux $Na^+$ VD",
+                "**Entrée massive de $Na^+$** selon le gradient électrochimique"
+              ],
+              [
+                "**Repolarisation**",
+                "De $+30\\,\\text{mV}$ à $-70\\,\\text{mV}$",
+                "Inactivation des canaux $Na^+$ VD ; ouverture des canaux $K^+$ VD",
+                "**Sortie massive de $K^+$** vers le milieu extracellulaire"
+              ],
+              [
+                "**Hyperpolarisation**",
+                "Jusqu’à $-80\\,\\text{mV}$ puis $-70\\,\\text{mV}$",
+                "Fermeture lente et retardée des canaux $K^+$ VD",
+                "Sortie prolongée de $K^+$ puis restauration par la pompe $Na^+/K^+$"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -106,7 +143,8 @@
           "titre": "Interprétation du PA diphasique et méthode des deux distances",
           "contenu": [
             "Lorsque les deux électrodes réceptrices $R_1$ et $R_2$ sont posées à la surface externe d'un nerf intact, le tracé part de $0\\text{ mV}$ et présente deux ondes inversées (**PA diphasique**), correspondant au passage successif de l'onde de négativité sous $R_1$ puis sous $R_2$. Si l'on écrase le nerf entre $R_1$ et $R_2$, la seconde onde disparaît (tracé monophasique).",
-            "La vitesse de conduction se calcule avec précision par la méthode différentielle : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m/s}$, avec $d$ en mètres et $t$ en secondes)."
+            "La vitesse de conduction se calcule avec précision par la méthode différentielle : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m/s}$, avec $d$ en mètres et $t$ en secondes).",
+            "Lorsque les deux électrodes réceptrices $R_1$ et $R_2$ sont posées à la surface externe de la fibre, on obtient un **PA diphasique** (deux ondes inversées séparées ou accolées selon la distance $R_1R_2$). Pour calculer la **vitesse de conduction $v$** sans erreur due au délai d’excitation, on utilise la **méthode des deux distances** : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m}\\cdot\\text{s}^{-1}$), en veillant à convertir les distances en mètres et les temps en secondes ($1\\,\\text{ms} = 10^{-3}\\,\\text{s}$)."
           ],
           "schema_ids": [
             "schema-pa-diphasique"
@@ -118,6 +156,13 @@
               "contenu": "Pendant le potentiel d'action, l'entrée de $Na^+$ et la sortie de $K^+$ sont **passives** (selon les gradients, sans ATP direct) ; l'ATP est consommé ensuite par la pompe $Na^+/K^+$ pour restaurer l'équilibre ionique."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Vérifie toujours la **position des électrodes** sur le schéma d’oscilloscope avant d’interpréter un tracé : une électrode interne + une électrode externe donnent un **PA monophasique** (partant de $-70\\,\\text{mV}$) ; deux électrodes externes donnent un **PA diphasique** (partant de $0\\,\\text{mV}$). Dans le calcul de vitesse $v = \\frac{\\Delta d}{\\Delta t}$, convertis systématiquement les $\\text{cm}$ en $\\text{m}$ ($\\times 10^{-2}$) et les $\\text{ms}$ en $\\text{s}$ ($\\times 10^{-3}$) : une vitesse nerveuse physiologique se situe généralement entre **$1\\,\\text{m/s}$ et $120\\,\\text{m/s}$**."
         }
       ]
     }

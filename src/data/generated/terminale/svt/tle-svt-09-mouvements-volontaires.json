@@ -64,7 +64,8 @@
           "titre": "Hiérarchie des aires motrices et homoncule de Penfield",
           "contenu": [
             "Un mouvement volontaire naît dans le **cortex préfrontal** (intention et décision), est programmé par l'**aire prémotrice** et l'aire motrice supplémentaire (une lésion provoque une **apraxie**), puis est exécuté par l'**aire motrice primaire** située juste en avant de la **scissure de Rolando** (cellules pyramidales de Betz).",
-            "Sur l'aire motrice primaire, chaque territoire corporel est représenté selon une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée (**homoncule moteur de Penfield**) : les mains, les lèvres et la langue occupent une surface immense en raison de la finesse de leurs mouvements."
+            "Sur l'aire motrice primaire, chaque territoire corporel est représenté selon une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée (**homoncule moteur de Penfield**) : les mains, les lèvres et la langue occupent une surface immense en raison de la finesse de leurs mouvements.",
+            "L’exécution d’un geste volontaire mobilise une chaîne hiérarchisée dans le **lobe frontal** : l’**aire préfrontale** formule l’intention motrice, l’**aire prémotrice** (et l’aire motrice supplémentaire) planifie la séquence coordonnée des contractions, puis l’**aire motrice primaire** (circonvolution frontale ascendante) déclenche l’influx moteur effectif. La cartographie établie par **Wilder Penfield** (**homoncule moteur**) montre que la surface corticale dédiée à chaque partie du corps n’est pas proportionnelle à sa taille anatomique, mais à la **précision et la finesse des mouvements** qu’elle réalise (mains, pouce, lèvres et langue occupent une surface considérable)."
           ],
           "encadres_svt": [
             {
@@ -84,7 +85,8 @@
           "titre": "Voie pyramidale croisée, voies extrapyramidales et cervelet",
           "contenu": [
             "La **voie pyramidale (cortico-spinale)** relie l'aire motrice primaire au muscle par une chaîne directe de **2 neurones** : le neurone pyramidal central (qui croise la ligne médiane à 80 % dans le **bulbe rachidien**, ou **décussation pyramidale**) fait synapse dans la corne ventrale controlatérale avec le **motoneurone $\\alpha$** (voie finale commune).",
-            "En parallèle, les **voies extrapyramidales** et les noyaux gris centraux règlent le tonus et la fluidité du geste (leur déficit provoque la maladie de Parkinson), tandis que le **cervelet** ajuste en temps réel la précision et l'équilibre (sa lésion entraîne une **ataxie** sans paralysie)."
+            "En parallèle, les **voies extrapyramidales** et les noyaux gris centraux règlent le tonus et la fluidité du geste (leur déficit provoque la maladie de Parkinson), tandis que le **cervelet** ajuste en temps réel la précision et l'équilibre (sa lésion entraîne une **ataxie** sans paralysie).",
+            "Deux grands faisceaux conduisent la commande motrice jusqu’aux motoneurones médullaires : (1) la **voie pyramidale directe** (faisceau cortico-spinal), constituée de neurones géants (cellules de Betz) qui **croisent la ligne médiane (décussation)** au niveau du bulbe rachidien — ce qui explique que l’**hémisphère cérébral gauche commande la moitié droite du corps** et inversement — et assure les mouvements fins et précis ; (2) les **voies extrapyramidales** (relayées par les noyaux gris centraux et le tronc cérébral), qui ajustent le tonus musculaire et la posture. Le **cervelet**, connecté au cortex et aux récepteurs proprioceptifs, compare en permanence le mouvement voulu et le mouvement exécuté pour assurer l’équilibre et la coordination."
           ],
           "schema_ids": [
             "schema-voie-pyramidale"
@@ -95,7 +97,42 @@
               "titre": "COMMANDE CONTROLATÉRALE",
               "contenu": "En raison de la **décussation bulbaire**, l'hémisphère cérébral **gauche** commande la moitié **droite** du corps, et l'hémisphère **droit** commande la moitié **gauche**."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Localisation d’une lésion nerveuse et conséquences motrices",
+            "headers": [
+              "Siège de la lésion",
+              "Type de déficit moteur",
+              "Territoire atteint",
+              "Explication anatomique"
+            ],
+            "rows": [
+              [
+                "**Hémisphère cérébral gauche** (aire motrice)",
+                "**Hémiplégie droite** (controlatérale)",
+                "Moitié droite du corps (visage, bras, jambe)",
+                "**Décussation** (croisement) de la voie pyramidale au bulbe rachidien"
+              ],
+              [
+                "**Moelle épinière lombaire / thoracique**",
+                "**Paraplégie**",
+                "Les deux membres inférieurs",
+                "Interruption des voies descendantes sous le niveau cervical"
+              ],
+              [
+                "**Moelle épinière cervicale haute**",
+                "**Tétraplégie**",
+                "Les quatre membres (et tronc)",
+                "Interruption des voies motrices avant les nerfs des bras et des jambes"
+              ],
+              [
+                "**Cervelet**",
+                "**Ataxie cérébelleuse** (pas de paralysie)",
+                "Coordination et équilibre perturbés",
+                "Le cervelet coordonne le geste mais n’est pas le siège de la commande volontaire"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -107,7 +144,8 @@
           "titre": "Mécanismes des AVC, types de paralysies et hygiène nerveuse",
           "contenu": [
             "Un **AVC** (ischémique par caillot dans 80 % des cas, ou hémorragique par rupture artérielle dans 20 % des cas) prive brutalement les neurones d'$\\text{O}_2$ et de glucose. S'il touche l'aire motrice primaire gauche, il entraîne une **hémiplégie droite** (souvent associée à une aphasie).",
-            "Ne pas confondre : **hémiplégie** (moitié gauche/droite → encéphale opposé), **paraplégie** (deux jambes → moelle thoracique/lombaire) et **tétraplégie** (quatre membres → moelle cervicale)."
+            "Ne pas confondre : **hémiplégie** (moitié gauche/droite → encéphale opposé), **paraplégie** (deux jambes → moelle thoracique/lombaire) et **tétraplégie** (quatre membres → moelle cervicale).",
+            "Au Sénégal, les **Accidents Vasculaires Cérébraux (AVC)** constituent la première cause d’hospitalisation en neurologie (notamment au CHNU de Fann à Dakar). On distingue l’**AVC ischémique** (obstruction d’une artère cérébrale par un caillot, environ $80\\,\\%$ des cas) et l’**AVC hémorragique** (rupture d’un vaisseau intracérébral, souvent liée à une **hypertension artérielle** non contrôlée). Selon la localisation de la lésion, il en résulte une **hémiplégie** controlatérale (lésion d’un hémisphère cérébral), une **paraplégie** (lésion médullaire thoracique ou lombaire) ou une **tétraplégie** (lésion médullaire cervicale haute)."
           ],
           "encadres_svt": [
             {
@@ -116,6 +154,13 @@
               "contenu": "L'**hypertension artérielle** non contrôlée est le premier facteur de risque d'AVC. La prévention passe par le suivi tensionnel régulier, une alimentation modérée en sel et graisses, l'activité physique, le contrôle du diabète et l'évitement du tabac et de l'alcool."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Retiens la règle d’or de la **commande controlatérale** : une lésion de l’**aire motrice droite** entraîne une paralysie du **côté gauche** du corps (et inversement), à cause du croisement (décussation) des faisceaux pyramidaux dans le bulbe rachidien. En cas d’atteinte du **cervelet**, le sujet n’est **pas paralysé**, mais ses mouvements deviennent maladroits, saccadés et mal dosés (hypermétrie, troubles de l’équilibre)."
         }
       ]
     }

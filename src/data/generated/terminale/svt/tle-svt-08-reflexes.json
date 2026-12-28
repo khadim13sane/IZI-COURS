@@ -64,7 +64,8 @@
           "titre": "Arc réflexe monosynaptique et coordination des muscles antagonistes",
           "contenu": [
             "Le **réflexe myotatique** (rotulien, achilléen) est la contraction involontaire d'un muscle en réponse à son propre étirement, détecté par les **fuseaux neuromusculaires** : le muscle est à la fois récepteur et effecteur. Il assure le maintien automatique de la posture debout et du tonus musculaire.",
-            "Dans la substance grise médullaire, la fibre sensitive rapide **Ia** se bifurque : une branche fait une **synapse excitatrice directe (+)** sur le motoneurone $\\alpha_1$ du muscle étiré (**circuit monosynaptique**, contraction) ; l'autre active un **interneurone inhibiteur (−)** qui libère de la glycine (PPSI) sur le motoneurone $\\alpha_2$ du muscle opposé (**circuit disynaptique**, relâchement). C'est l'**innervation réciproque**."
+            "Dans la substance grise médullaire, la fibre sensitive rapide **Ia** se bifurque : une branche fait une **synapse excitatrice directe (+)** sur le motoneurone $\\alpha_1$ du muscle étiré (**circuit monosynaptique**, contraction) ; l'autre active un **interneurone inhibiteur (−)** qui libère de la glycine (PPSI) sur le motoneurone $\\alpha_2$ du muscle opposé (**circuit disynaptique**, relâchement). C'est l'**innervation réciproque**.",
+            "Le **réflexe myotatique** (ex. réflexe achilléen ou rotulien) est la contraction réflexe d’un muscle en réponse à son propre étirement. C’est un réflexe **monosynaptique** pour le muscle étiré : l’étirement stimule les **fuseaux neuromusculaires** (mécanorécepteurs), déclenchant des PA conduits par une fibre sensitive $Ia$ jusqu’à la moelle épinière, où elle s’articule directement par une synapse excitatrice avec le **motoneurone $\\alpha$** du même muscle. Parallèlement, une collatérale de la fibre $Ia$ active un **interneurone inhibiteur** qui libère un neurotransmetteur inhibiteur (glycine) sur le motoneurone du **muscle antagoniste** : c’est le principe de l’**innervation réciproque** (contraction du muscle étiré + relâchement simultané de son antagoniste), essentiel au maintien de la posture debout."
           ],
           "schema_ids": [
             "schema-reflexe-myotatique"
@@ -77,6 +78,13 @@
             }
           ]
         }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Sur un schéma d’**innervation réciproque** au BAC, vérifie toujours la présence de l’**interneurone inhibiteur** (marqué par un signe « $-$ ») sur la voie du muscle antagoniste : la voie du muscle étiré est **monosynaptique excitatrice ($+$)**, tandis que la voie du muscle antagoniste est **disynaptique inhibitrice ($+$ puis $-$)**. Pour un exercice sur **Pavlov**, précise toujours l’ordre chronologique obligatoire lors de l’acquisition : le **stimulus neutre (son)** doit précéder immédiatement le **stimulus absolu (viande)**."
+        }
       ]
     },
     {
@@ -86,7 +94,8 @@
           "numero": "A",
           "titre": "Réflexe de flexion (retrait) et extension croisée",
           "contenu": [
-            "Face à une brûlure ou une piqûre cutanée (nocicepteurs), la moelle épinière déclenche un **réflexe de flexion** protecteur via plusieurs **interneurones** (**réflexe polysynaptique**), accompagné aux membres inférieurs d'un **réflexe d'extension croisée** qui raidit la jambe opposée pour éviter la chute."
+            "Face à une brûlure ou une piqûre cutanée (nocicepteurs), la moelle épinière déclenche un **réflexe de flexion** protecteur via plusieurs **interneurones** (**réflexe polysynaptique**), accompagné aux membres inférieurs d'un **réflexe d'extension croisée** qui raidit la jambe opposée pour éviter la chute.",
+            "Contrairement au réflexe myotatique, les **réflexes de protection** (retrait d’un pied posé sur un objet pointu ou brûlant) sont **polysynaptiques** : ils font intervenir plusieurs interneurones dans la substance grise médullaire. L’excitation des nocicepteurs cutanés provoque simultanément la contraction des muscles fléchisseurs du membre stimulé (**réflexe de flexion**) et, via des interneurones croisés, la contraction des muscles extenseurs du membre opposé (**réflexe d’extension croisée**) afin de maintenir l’équilibre du corps."
           ]
         }
       ]
@@ -98,7 +107,8 @@
           "numero": "A",
           "titre": "Conditionnement répondant (Pavlov) et opérant (Skinner)",
           "contenu": [
-            "Dans le conditionnement classique de **Pavlov**, l'association répétée d'un **stimulus neutre** (cloche) précédant de peu un **stimulus absolu** (viande) crée une **nouvelle liaison synaptique corticale** : la cloche seule devient **stimulus conditionnel** et déclenche la salivation. Dans le conditionnement opérant de **Skinner**, le sujet agit activement (ex. appuyer sur un levier) pour obtenir une récompense (renforcement positif)."
+            "Dans le conditionnement classique de **Pavlov**, l'association répétée d'un **stimulus neutre** (cloche) précédant de peu un **stimulus absolu** (viande) crée une **nouvelle liaison synaptique corticale** : la cloche seule devient **stimulus conditionnel** et déclenche la salivation. Dans le conditionnement opérant de **Skinner**, le sujet agit activement (ex. appuyer sur un levier) pour obtenir une récompense (renforcement positif).",
+            "Les **réflexes conditionnels (acquis)** mis en évidence par **Ivan Pavlov** (salivation du chien au son d’une cloche associée à la nourriture) nécessitent l’intégrité du **cortex cérébral**, qui établit une nouvelle liaison nerveuse fonctionnelle entre l’aire sensorielle du stimulus conditionnel (son) et le centre réflexe inné (salivation). Ils sont **individuels, acquis par apprentissage, non héréditaires** et s’**éteignent** progressivement si le stimulus conditionnel n’est plus périodiquement renforcé par le stimulus absolu. Dans le **conditionnement opérant de Skinner**, l’animal apprend à associer une action volontaire (appuyer sur un levier) à une récompense ou une sanction."
           ],
           "schema_ids": [
             "schema-pavlov"
@@ -109,7 +119,37 @@
               "titre": "RÉFLEXE INNÉ vs RÉFLEXE CONDITIONNEL",
               "contenu": "Un réflexe inné est héréditaire, commun à l'espèce, permanent et sous-cortical. Un réflexe conditionnel est **acquis, individuel, non héréditaire, exige le cortex cérébral** et **s'éteint** sans renforcement périodique."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre réflexe inné (médullaire) et réflexe conditionnel (acquis)",
+            "headers": [
+              "Caractéristique",
+              "Réflexe inné (ex. myotatique, flexion)",
+              "Réflexe conditionnel (ex. Pavlov)"
+            ],
+            "rows": [
+              [
+                "**Origine**",
+                "Présent dès la naissance, **héréditaire** et commun à toute l’espèce",
+                "**Acquis** par apprentissage individuel, **non héréditaire**"
+              ],
+              [
+                "**Centre nerveux indispensable**",
+                "**Moelle épinière** (ou tronc cérébral) ; persiste sans cerveau",
+                "**Cortex cérébral** indispensable (établissement de nouvelles liaisons)"
+              ],
+              [
+                "**Type de stimulus**",
+                "Stimulus **absolu** (étirement, chaleur, douleur)",
+                "Stimulus initialement **neutre** devenu **conditionnel** par association"
+              ],
+              [
+                "**Stabilité dans le temps**",
+                "**Immuable** et permanent toute la vie",
+                "**Temporaire** : nécessite un **renforcement** sinon extinction"
+              ]
+            ]
+          }
         }
       ]
     }

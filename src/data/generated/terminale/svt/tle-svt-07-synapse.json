@@ -64,7 +64,8 @@
           "titre": "Les 6 étapes de la transmission synaptique",
           "contenu": [
             "Une **synapse chimique** comprend un bouton présynaptique (mitochondries, **vésicules synaptiques**, canaux $Ca^{2+}$ voltage-dépendants), une **fente synaptique** ($20$ à $50\\text{ nm}$) et une membrane postsynaptique portant des **récepteurs-canaux chimio-dépendants**. Cette asymétrie garantit une conduction strictement **unidirectionnelle**.",
-            "Chronologie : (1) arrivée du PA → (2) ouverture des canaux $Ca^{2+}$ et entrée de **$Ca^{2+}$** → (3) **exocytose** du neurotransmetteur (codage chimique en concentration) → (4) diffusion et fixation sur les récepteurs postsynaptiques → (5) ouverture des canaux ioniques postsynaptiques (**PPSE** ou **PPSI**) → (6) inactivation rapide par dégradation enzymatique (ex. **acétylcholinestérase**) ou **recapture** présynaptique."
+            "Chronologie : (1) arrivée du PA → (2) ouverture des canaux $Ca^{2+}$ et entrée de **$Ca^{2+}$** → (3) **exocytose** du neurotransmetteur (codage chimique en concentration) → (4) diffusion et fixation sur les récepteurs postsynaptiques → (5) ouverture des canaux ioniques postsynaptiques (**PPSE** ou **PPSI**) → (6) inactivation rapide par dégradation enzymatique (ex. **acétylcholinestérase**) ou **recapture** présynaptique.",
+            "Au niveau d’une **synapse chimique**, la transmission ne se fait jamais par passage direct du courant électrique : l’arrivée du PA dans le bouton présynaptique ouvre des **canaux $Ca^{2+}$ voltage-dépendants**, provoquant une entrée de $Ca^{2+}$ indispensable à l’**exocytose** des vésicules synaptiques contenant le **neurotransmetteur** (acétylcholine, glutamate, GABA, dopamine…). Le neurotransmetteur diffuse dans la **fente synaptique** ($20\\text{ à }40\\,\\text{nm}$), se fixe sur des **récepteurs-canaux chimiodépendants** de la membrane postsynaptique, ce qui modifie son potentiel. Ce mécanisme impose un **délai synaptique** ($0{,}5\\text{ à }1\\,\\text{ms}$) et une **polarisation unidirectionnelle** stricte (du neurone présynaptique vers le neurone postsynaptique), suivie de l’inactivation rapide du neurotransmetteur (dégradation enzymatique par l’**acétylcholinestérase** ou recapture)."
           ],
           "schema_ids": [
             "schema-synapse-chimique"
@@ -80,7 +81,8 @@
           "titre": "Synapses excitatrices, inhibitrices et sommations",
           "contenu": [
             "Une synapse **excitatrice** (acétylcholine sur muscle, glutamate) ouvre des canaux $Na^+$ → dépolarisation locale (**PPSE**). Une synapse **inhibitrice** (GABA, glycine) ouvre des canaux $Cl^-$ et/ou $K^+$ → hyperpolarisation locale (**PPSI**).",
-            "Le neurone postsynaptique réalise au niveau de son **cône d'émergence** la somme algébrique des signaux reçus : par **sommation spatiale** (plusieurs synapses activées simultanément) et par **sommation temporelle** (salve de PA rapprochés sur une même synapse). Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, un PA naît et se propage."
+            "Le neurone postsynaptique réalise au niveau de son **cône d'émergence** la somme algébrique des signaux reçus : par **sommation spatiale** (plusieurs synapses activées simultanément) et par **sommation temporelle** (salve de PA rapprochés sur une même synapse). Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, un PA naît et se propage.",
+            "Un neurone moteur reçoit simultanément des milliers de synapses excitatrices (générant des **PPSE**, dépolarisations locales dues à une entrée de $Na^+$) et inhibitrices (générant des **PPSI**, hyperpolarisations dues à une entrée de $Cl^-$ ou une sortie de $K^+$). Au niveau du **cône d’implantation de l’axone** (segment initial), le neurone effectue en permanence l’**intégration neuronale** par **sommation spatiale** (addition de potentiels provenant de plusieurs synapses actives au même instant) et **sommation temporelle** (addition de potentiels rapprochés issus d’une même synapse). Un PA n’est déclenché sur l’axone postsynaptique que si la somme algébrique $\\sum \\text{PPSE} + \\sum \\text{PPSI}$ atteint ou dépasse le **seuil d’excitabilité** (environ $-50\\,\\text{mV}$)."
           ],
           "schema_ids": [
             "schema-sommation-neuronale"
@@ -91,7 +93,37 @@
               "titre": "INTÉGRATION NEURONALE",
               "contenu": "Un neurone intègre à chaque instant des milliers de PPSE (+) et de PPSI (−) : $V_{\\text{cône}} = PR + \\sum \\text{PPSE} + \\sum \\text{PPSI}$. C'est le récepteur postsynaptique qui détermine si une synapse est excitatrice ou inhibitrice."
             }
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre synapse excitatrice (PPSE) et synapse inhibitrice (PPSI)",
+            "headers": [
+              "Critère",
+              "Synapse excitatrice (PPSE)",
+              "Synapse inhibitrice (PPSI)"
+            ],
+            "rows": [
+              [
+                "**Exemples de neurotransmetteurs**",
+                "Acétylcholine (plaque motrice), Glutamate",
+                "GABA (encéphale), Glycine (moelle épinière)"
+              ],
+              [
+                "**Canaux chimiodépendants ouverts**",
+                "Canaux $Na^+$ (entrée de charges positives)",
+                "Canaux $Cl^-$ (entrée de $Cl^-$) ou canaux $K^+$ (sortie de $K^+$)"
+              ],
+              [
+                "**Effet sur le potentiel postsynaptique**",
+                "**Dépolarisation** locale (ex. $-70\\,\\text{mV} \\rightarrow -62\\,\\text{mV}$)",
+                "**Hyperpolarisation** locale (ex. $-70\\,\\text{mV} \\rightarrow -76\\,\\text{mV}$)"
+              ],
+              [
+                "**Conséquence sur l’émission d’un PA**",
+                "Rapproche le potentiel du seuil ($-50\\,\\text{mV}$) : **facilite** le PA",
+                "Éloigne le potentiel du seuil : **freine ou bloque** le PA"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -102,7 +134,8 @@
           "numero": "A",
           "titre": "Agonistes, antagonistes et circuit de la récompense",
           "contenu": [
-            "De nombreuses molécules perturbent la synapse : le **curare** et le **venin de cobra/mamba** bloquent les récepteurs à acétylcholine de la plaque motrice (antagonistes → paralysie flasque) ; la **toxine botulique** bloque l'exocytose d'ACh (paralysie flasque) alors que la **toxine tétanique** bloque l'exocytose de glycine inhibitrice (contractures permanentes) ; la **cocaïne** bloque la recapture de la **dopamine** dans le circuit de la récompense, induisant tolérance et dépendance."
+            "De nombreuses molécules perturbent la synapse : le **curare** et le **venin de cobra/mamba** bloquent les récepteurs à acétylcholine de la plaque motrice (antagonistes → paralysie flasque) ; la **toxine botulique** bloque l'exocytose d'ACh (paralysie flasque) alors que la **toxine tétanique** bloque l'exocytose de glycine inhibitrice (contractures permanentes) ; la **cocaïne** bloque la recapture de la **dopamine** dans le circuit de la récompense, induisant tolérance et dépendance.",
+            "De nombreuses substances exogènes (médicaments, venins, drogues) perturbent la synapse chimique en agissant comme **agonistes** (imitent le neurotransmetteur, ex. morphine sur les récepteurs aux endorphines, nicotine sur les récepteurs à l’acétylcholine), **antagonistes** (bloquent les récepteurs sans les ouvrir, ex. **curare** sur la plaque motrice entraînant une paralysie flasque, ou **strychnine** bloquant la glycine inhibitrice et provoquant des convulsions), ou **inhibiteurs de recapture/dégradation** (ex. cocaïne bloquant la recapture de dopamine dans le circuit de la récompense, ou insecticides organophosphorés bloquant l’acétylcholinestérase)."
           ],
           "encadres_svt": [
             {
@@ -111,6 +144,13 @@
               "contenu": "Si une toxine (tétanos, strychnine) bloque une synapse **inhibitrice**, les motoneurones ne sont plus freinés et provoquent des convulsions ou contractures violentes, et non une paralysie flasque."
             }
           ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+          "contenu": "Dans un exercice de type BAC portant sur un poison ou un venin (curare, venin de mamba, tétrodotoxine, GABA, morphine), procède toujours par **comparaison avec le témoin** et identifie précisément **quelle étape des 6 étapes synaptiques** est bloquée ou amplifiée (entrée de $Ca^{2+}$, exocytose, fixation sur le récepteur, dégradation enzymatique ou recapture). N’oublie jamais que les PPSE et PPSI sont des potentiels **graduables et décrémentiels** (ils ne suivent pas la loi du tout ou rien), contrairement au PA généré au cône axonal."
         }
       ]
     }

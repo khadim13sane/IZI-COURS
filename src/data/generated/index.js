@@ -121127,7 +121127,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Organisation cytologique du neurone multipolaire",
             "contenu": [
               "Le **neurone** est l'unité structurale, fonctionnelle et trophique du tissu nerveux. Un neurone multipolaire comprend un **corps cellulaire** (noyau clair à nucléole, mitochondries, neurofibrilles et amas de réticulum endoplasmique rugueux appelés **corps de Nissl**), des **dendrites** ramifiées (conduction cellulipète vers le soma) et un **axone** unique (conduction cellulifuge du cône d'émergence vers l'**arborisation terminale** et les **boutons synaptiques**).",
-              "Dans les fibres myélinisées, l'axone est isolé par des manchons lipidiques de **myéline** interrompus régulièrement par les **nœuds de Ranvier**, ce qui accélère considérablement la propagation de l'influx nerveux."
+              "Dans les fibres myélinisées, l'axone est isolé par des manchons lipidiques de **myéline** interrompus régulièrement par les **nœuds de Ranvier**, ce qui accélère considérablement la propagation de l'influx nerveux.",
+              "L’observation au microscope optique d’un frottis de substance grise (coloré au bleu de méthylène) révèle que le **péricaryon** (corps cellulaire) est riche en **corps de Nissl** (amas de réticulum endoplasmique rugueux responsables d’une intense synthèse protéique) et en **neurofibrilles** assurant le cytosquelette et le transport axonal. Les **cellules gliales** (astrocytes, oligodendrocytes dans le SNC, cellules de Schwann dans le SNP, microglies) sont dix fois plus nombreuses que les neurones : elles assurent le soutien mécanique, la nutrition, la barrière hémato-encéphalique, la phagocytose des débris et la myélinisation."
             ],
             "schema_ids": [
               "schema-neurone-multipolaire"
@@ -121149,7 +121150,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Fibres myélinisées, fibres amyéliniques et coupe de nerf",
             "contenu": [
-              "Un **nerf périphérique** n'est pas un seul neurone : c'est un câble regroupant des milliers de fibres nerveuses myélinisées ($10$ à $120\\text{ m/s}$) et amyéliniques ($0{,}5$ à $2\\text{ m/s}$) réunies en faisceaux par trois enveloppes conjonctives vascularisées : l'**épinèvre** (externe), le **périnèvre** (autour de chaque faisceau) et l'**endonèvre** (autour de chaque fibre)."
+              "Un **nerf périphérique** n'est pas un seul neurone : c'est un câble regroupant des milliers de fibres nerveuses myélinisées ($10$ à $120\\text{ m/s}$) et amyéliniques ($0{,}5$ à $2\\text{ m/s}$) réunies en faisceaux par trois enveloppes conjonctives vascularisées : l'**épinèvre** (externe), le **périnèvre** (autour de chaque faisceau) et l'**endonèvre** (autour de chaque fibre).",
+              "Sur une coupe transversale de **nerf périphérique** (comme le nerf sciatique), on observe des faisceaux de fibres nerveuses regroupés par des enveloppes conjonctives : l’**endonèvre** entoure chaque fibre, le **périnèvre** délimite chaque faisceau et l’**épinèvre** enveloppe l’ensemble du nerf tout en abritant les vaisseaux sanguins nourriciers. Dans une **fibre myélinisée**, la gaine de myéline (isolant lipidique riche en phospholipides) est régulièrement interrompue par les **nœuds de Ranvier** où la membrane axonale est à nu ; la gaine de Schwann (neurilemme) entoure la myéline dans le SNP."
             ],
             "schema_ids": [
               "schema-coupe-nerf"
@@ -121160,7 +121162,36 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "SUBSTANCE GRISE, SUBSTANCE BLANCHE ET NERF",
                 "contenu": "Substance grise = **corps cellulaires** + dendrites + synapses. Substance blanche (SNC) = **fibres myélinisées par oligodendrocytes** (sans gaine de Schwann). Nerf (SNP) = **faisceaux de fibres avec gaine de Schwann** dans du tissu conjonctif."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre substance grise, substance blanche et nerf périphérique",
+              "headers": [
+                "Structure nerveuse",
+                "Localisation anatomique",
+                "Constituants histologiques majeurs",
+                "Rôle fonctionnel principal"
+              ],
+              "rows": [
+                [
+                  "**Substance grise**",
+                  "Périphérie du cerveau (cortex) ; centre de la moelle épinière (cornes)",
+                  "Corps cellulaires des neurones (péricaryons), dendrites, synapses, cellules gliales",
+                  "Traitement, intégration de l’information et élaboration des messages nerveux"
+                ],
+                [
+                  "**Substance blanche**",
+                  "Centre du cerveau ; périphérie de la moelle épinière",
+                  "Axones myélinisés (sans gaine de Schwann, myélinisés par oligodendrocytes)",
+                  "Conduction rapide de l’influx nerveux entre centres nerveux"
+                ],
+                [
+                  "**Nerf périphérique**",
+                  "Hors du SNC (12 paires crâniennes, 31 paires rachidiennes)",
+                  "Faisceaux de fibres myélinisées (gaine de Schwann) et amyéliniques + tissu conjonctif",
+                  "Liaison entre les récepteurs, les centres nerveux et les effecteurs"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -121172,7 +121203,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Mérotomie de l’amibe, dégénérescence wallérienne et régénération",
             "contenu": [
               "L'expérience de **mérotomie** sur une amibe montre que le fragment anucléé dégénère et meurt alors que le fragment nucléé survit et régénère : le noyau exerce un **rôle trophique indispensable**. Par analogie, lors de la **dégénérescence wallérienne** d'un nerf sectionné, le bout périphérique dégénère tandis que le bout central (relié aux corps cellulaires) survit : corps cellulaire et axone forment donc bien une **même cellule**.",
-              "Dans un nerf périphérique suturé, les **cellules de Schwann** survivent et forment un tube guide dans lequel l'axone du bout central repousse à environ **$1$ à $2\\text{ mm/jour}$** avant d'être remyélinisé."
+              "Dans un nerf périphérique suturé, les **cellules de Schwann** survivent et forment un tube guide dans lequel l'axone du bout central repousse à environ **$1$ à $2\\text{ mm/jour}$** avant d'être remyélinisé.",
+              "L’expérience historique de **Waller (1850)** confirme que le corps cellulaire est indispensable à la survie de la fibre : après section d’un nerf rachidien, le **bout périphérique** (séparé du corps cellulaire) subit une **dégénérescence wallérienne** (fragmentation de l’axone et de la myéline, phagocytose par les macrophages), tandis que le **bout central** (relié au péricaryon) survit et bourgeonne lentement ($1\\text{ à }2\\,\\text{mm/jour}$) à l’intérieur de la gaine de Schwann conservée, permettant une régénération périphérique si les deux extrémités ne sont pas trop éloignées."
             ],
             "encadres_svt": [
               {
@@ -121181,6 +121213,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Dans le cerveau et la moelle épinière (SNC), l'absence de **gaine de Schwann** et la formation d'une cicatrice gliale empêchent la repousse axonale : toute section de la moelle épinière reste donc irréversible, à la différence d'un nerf périphérique suturé."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Au BAC S2, on demande très souvent d’interpréter une **expérience de dégénérescence wallérienne** (couplée à Bell-Magendie) : rappelle toujours le principe de base (**la partie séparée du corps cellulaire dégénère**) pour localiser le corps cellulaire d’un neurone sensitif (dans le **ganglion spinal**) ou moteur (dans la **corne ventrale** de la moelle épinière). Ne confonds pas non plus **oligodendrocyte** (myélinise plusieurs axones dans le SNC) et **cellule de Schwann** (myélinise un segment d’un seul axone dans le SNP)."
           }
         ]
       }
@@ -121642,7 +121681,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Conditions d’efficacité d’un stimulus et courbe intensité-durée",
             "contenu": [
               "L'**excitabilité** est la capacité du tissu nerveux à répondre à une stimulation efficace (en laboratoire, on utilise le **stimulus électrique**, dosable, reproductible et non destructeur). Pour être efficace, un stimulus doit posséder une intensité suffisante, une durée suffisante et un établissement brusque (sinon le nerf s'adapte sans répondre : c'est le phénomène d'**accommodation**).",
-              "En traçant l'intensité seuil en fonction de la durée, on obtient la **courbe de Lapicque** qui définit la **rhéobase** ($Rh$, seuil absolu), le **temps utile** ($Tu$) et surtout la **chronaxie** ($Ch$, durée minimale pour $2\\,Rh$). Plus la chronaxie est petite, plus le nerf est excitable."
+              "En traçant l'intensité seuil en fonction de la durée, on obtient la **courbe de Lapicque** qui définit la **rhéobase** ($Rh$, seuil absolu), le **temps utile** ($Tu$) et surtout la **chronaxie** ($Ch$, durée minimale pour $2\\,Rh$). Plus la chronaxie est petite, plus le nerf est excitable.",
+              "La **courbe de Lapicque** (ou courbe intensité-durée) trace l’intensité seuil $I$ nécessaire pour déclencher une réponse en fonction de la durée d’application $t$ du stimulus. Elle sépare le plan en deux domaines : au-dessus de la courbe se trouve la **zone d’excitation efficace**, et en dessous la **zone d’inefficacité** (stimuli infraliminaires). On y lit trois grandeurs clés : la **rhéobase** ($I_r$, intensité minimale efficace quelle que soit la durée), le **temps utile** ($t_u$, durée minimale correspondant à la rhéobase) et la **chronaxie** ($C$, durée minimale d’excitation pour une intensité égale au double de la rhéobase $2I_r$). Plus la chronaxie est faible, plus le tissu est excitable."
             ],
             "schema_ids": [
               "schema-courbe-lapicque"
@@ -121664,7 +121704,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Loi du tout ou rien et loi du recrutement",
             "contenu": [
-              "Soumise à des intensités croissantes, une **fibre nerveuse isolée** obéit à la **loi du tout ou rien** : aucune réponse sous le seuil, puis réponse d'emblée maximale et constante ($\\approx 100\\text{ mV}$) dès le seuil atteint (l'intensité est donc codée en **fréquence** de PA). À l'inverse, un **nerf entier** présente une réponse globale graduée par **recrutement progressif** de fibres de seuils différents, jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées."
+              "Soumise à des intensités croissantes, une **fibre nerveuse isolée** obéit à la **loi du tout ou rien** : aucune réponse sous le seuil, puis réponse d'emblée maximale et constante ($\\approx 100\\text{ mV}$) dès le seuil atteint (l'intensité est donc codée en **fréquence** de PA). À l'inverse, un **nerf entier** présente une réponse globale graduée par **recrutement progressif** de fibres de seuils différents, jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées.",
+              "Cette différence de réponse s’explique par la structure anatomique : une **fibre isolée** possède un seuil unique et obéit strictement à la **loi du tout ou rien** (amplitude maximale d’emblée dès le seuil atteint). Un **nerf entier** regroupe au contraire des centaines de fibres de diamètres et de seuils d’excitabilité différents : lorsque l’intensité augmente au-dessus du seuil global, on recrute progressivement un nombre croissant de fibres (**loi du recrutement**), jusqu’à atteindre une **intensité maximale** où toutes les fibres du nerf répondent simultanément (plateau d’amplitude maximale)."
             ],
             "schema_ids": [
               "schema-fibre-vs-nerf"
@@ -121682,7 +121723,37 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "INFATIGABILITÉ DE L’AXONE",
                 "contenu": "En présence de dioxygène, un nerf isolé est pratiquement **infatigable** grâce à la pompe $Na^+/K^+$ ; lors d'un effort prolongé, la fatigue siège au niveau des **synapses** et du **muscle**."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre fibre nerveuse isolée et nerf entier, et périodes réfractaires",
+              "headers": [
+                "Critère d’étude",
+                "Fibre nerveuse isolée",
+                "Nerf entier (ex. nerf sciatique)"
+              ],
+              "rows": [
+                [
+                  "**Réponse à une intensité croissante**",
+                  "**Loi du tout ou rien** : amplitude constante dès que $I \\ge I_{\\text{seuil}}$",
+                  "**Loi du recrutement** : amplitude croissante par paliers jusqu’à un plateau maximal"
+                ],
+                [
+                  "**Origine de la courbe**",
+                  "Une seule membrane excitable à seuil unique",
+                  "Somme des réponses de centaines de fibres à seuils différents"
+                ],
+                [
+                  "**Période réfractaire absolue (PRA)**",
+                  "Aucune nouvelle réponse possible, quelle que soit l’intensité (inactivation des canaux $Na^+$)",
+                  "Limite la fréquence maximale de décharge des fibres du nerf"
+                ],
+                [
+                  "**Période réfractaire relative (PRR)**",
+                  "Nouvelle réponse possible uniquement si stimulus **supraliminaire** (hyperpolarisation $K^+$)",
+                  "Seuil global temporairement élevé avant retour à l’excitabilité normale"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -121694,7 +121765,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Conditions physiologiques et conductibilité indifférente",
             "contenu": [
               "La **conductibilité** propage le potentiel d'action sans diminution d'amplitude (**conduction sans décrément**). Elle exige l'intégrité anatomique du nerf, une température physiologique, du dioxygène et l'absence d'anesthésiques locaux (comme la **lidocaïne** ou l'**éther** qui bloquent réversiblement les canaux $Na^+$).",
-              "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques."
+              "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques.",
+              "L’expérience de ligature, de refroidissement local ($0\\,^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
             ],
             "encadres_svt": [
               {
@@ -121703,6 +121775,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sur un graphique de **Lapicque**, lis toujours la **rhéobase** sur l’asymptote horizontale (axe des ordonnées), puis double cette valeur ($2I_r$) et projette horizontalement sur la courbe puis verticalement sur l’axe des durées pour obtenir la **chronaxie**. Attention au piège classique : deux nerfs ayant la même rhéobase peuvent avoir des excitabilités différentes — c’est la **chronaxie la plus petite** qui désigne toujours le nerf le plus excitable."
           }
         ]
       }
@@ -122131,7 +122210,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Asymétrie ionique, canaux de fuite et pompe Na+/K+ ATPase",
             "contenu": [
               "En enfonçant une microélectrode à l'intérieur d'un axone au repos, l'oscilloscope enregistre une différence de potentiel permanente de **$-70\\text{ mV}$** (face interne négative) : c'est le **potentiel de repos (PR)**.",
-              "Il résulte de l'asymétrie ionique ($K^+$ 30 fois plus concentré à l'intérieur, $Na^+$ 10 fois plus concentré à l'extérieur) couplée à deux mécanismes : (1) une sortie passive continue de $K^+$ par les **canaux de fuite** (bien plus perméables à $K^+$ qu'à $Na^+$), qui crée la négativité interne ; (2) le transport actif de la **pompe $Na^+/K^+$ ATPase**, qui expulse **$3\\,Na^+$** et fait entrer **$2\\,K^+$** en consommant de l'ATP pour maintenir durablement les gradients."
+              "Il résulte de l'asymétrie ionique ($K^+$ 30 fois plus concentré à l'intérieur, $Na^+$ 10 fois plus concentré à l'extérieur) couplée à deux mécanismes : (1) une sortie passive continue de $K^+$ par les **canaux de fuite** (bien plus perméables à $K^+$ qu'à $Na^+$), qui crée la négativité interne ; (2) le transport actif de la **pompe $Na^+/K^+$ ATPase**, qui expulse **$3\\,Na^+$** et fait entrer **$2\\,K^+$** en consommant de l'ATP pour maintenir durablement les gradients.",
+              "À l’aide d’un **oscilloscope cathodique** muni d’une microélectrode interne et d’une électrode de référence externe, on mesure au repos une différence de potentiel transmembranaire stable d’environ **$-70\\,\\text{mV}$** (intérieur négatif par rapport à l’extérieur) : c’est le **potentiel de repos (PR)**. Il résulte d’une répartition ionique asymétrique ($[Na^+]_{\\text{ext}} \\gg [Na^+]_{\\text{int}}$ et $[K^+]_{\\text{int}} \\gg [K^+]_{\\text{ext}}$), d’une perméabilité membranaire de repos nettement supérieure pour $K^+$ (canaux de fuite), et de l’activité permanente de la **pompe $Na^+/K^+$ ATPase** qui expulse activement $3\\,Na^+$ contre l’entrée de $2\\,K^+$ en consommant de l’**ATP**."
             ],
             "encadres_svt": [
               {
@@ -122150,7 +122230,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Phases du PA et canaux voltage-dépendants (Na+ et K+)",
             "contenu": [
-              "Dès qu'une stimulation amène la membrane au **potentiel seuil ($-55\\text{ mV}$)**, l'oscilloscope enregistre un **potentiel d'action (PA) monophasique** de $100\\text{ mV}$ d'amplitude totale ($-70\\text{ mV} \\to +30\\text{ mV}$) en $1$ à $2\\text{ ms}$ : **artefact**, **temps de latence**, **dépolarisation** (ouverture brusque des **canaux $Na^+$ voltage-dépendants** → entrée massive passive de $Na^+$), **repolarisation** (inactivation des canaux $Na^+$ + ouverture des **canaux $K^+$ voltage-dépendants** → sortie massive passive de $K^+$), puis brève **hyperpolarisation** ($-80\\text{ mV}$) avant le retour à $-70\\text{ mV}$."
+              "Dès qu'une stimulation amène la membrane au **potentiel seuil ($-55\\text{ mV}$)**, l'oscilloscope enregistre un **potentiel d'action (PA) monophasique** de $100\\text{ mV}$ d'amplitude totale ($-70\\text{ mV} \\to +30\\text{ mV}$) en $1$ à $2\\text{ ms}$ : **artefact**, **temps de latence**, **dépolarisation** (ouverture brusque des **canaux $Na^+$ voltage-dépendants** → entrée massive passive de $Na^+$), **repolarisation** (inactivation des canaux $Na^+$ + ouverture des **canaux $K^+$ voltage-dépendants** → sortie massive passive de $K^+$), puis brève **hyperpolarisation** ($-80\\text{ mV}$) avant le retour à $-70\\text{ mV}$.",
+              "Lorsqu’une stimulation efficace atteint le **seuil de dépolarisation** (environ $-50\\,\\text{mV}$), on enregistre un **potentiel d’action (PA) monophasique** de $+100\\,\\text{mV}$ d’amplitude totale (de $-70\\,\\text{mV}$ à $+30\\,\\text{mV}$), précédé d’un bref **artéfact de stimulation** et d’un **temps de latence** (temps de propagation de la stimulation jusqu’à l’électrode réceptrice). Les mouvements ioniques se déroulent en trois phases précises : (1) **dépolarisation** brutale par ouverture massive des **canaux $Na^+$ voltage-dépendants** (entrée rapide de $Na^+$) ; (2) **repolarisation** par fermeture/inactivation des canaux $Na^+$ et ouverture retardée des **canaux $K^+$ voltage-dépendants** (sortie de $K^+$) ; (3) **hyperpolarisation** transitoire ($\\approx -80\\,\\text{mV}$) due à la fermeture lente des canaux $K^+$, suivie du retour à $-70\\,\\text{mV}$ grâce à la pompe $Na^+/K^+$."
             ],
             "schema_ids": [
               "schema-pa-monophasique"
@@ -122161,7 +122242,42 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "PREUVES PHARMACOLOGIQUES AU BAC (TTX & TEA)",
                 "contenu": "La **tétrodotoxine (TTX)** bloque les canaux $Na^+$ voltage-dépendants et supprime la dépolarisation (plus de PA). Le **TEA** bloque les canaux $K^+$ voltage-dépendants, allonge fortement la repolarisation et supprime l'hyperpolarisation."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Phases du potentiel d’action monophasique et mécanismes ioniques associés",
+              "headers": [
+                "Phase du tracé",
+                "Variation du potentiel",
+                "État des canaux voltage-dépendants",
+                "Flux ionique dominant"
+              ],
+              "rows": [
+                [
+                  "**Potentiel de repos**",
+                  "Stable à $-70\\,\\text{mV}$",
+                  "Canaux $Na^+$ et $K^+$ VD fermés ; canaux de fuite ouverts",
+                  "Équilibre maintenu par la pompe $Na^+/K^+$ ATPase ($3\\,Na^+$ sortis / $2\\,K^+$ entrés)"
+                ],
+                [
+                  "**Dépolarisation**",
+                  "De $-50\\,\\text{mV}$ à $+30\\,\\text{mV}$",
+                  "Ouverture rapide et massive des canaux $Na^+$ VD",
+                  "**Entrée massive de $Na^+$** selon le gradient électrochimique"
+                ],
+                [
+                  "**Repolarisation**",
+                  "De $+30\\,\\text{mV}$ à $-70\\,\\text{mV}$",
+                  "Inactivation des canaux $Na^+$ VD ; ouverture des canaux $K^+$ VD",
+                  "**Sortie massive de $K^+$** vers le milieu extracellulaire"
+                ],
+                [
+                  "**Hyperpolarisation**",
+                  "Jusqu’à $-80\\,\\text{mV}$ puis $-70\\,\\text{mV}$",
+                  "Fermeture lente et retardée des canaux $K^+$ VD",
+                  "Sortie prolongée de $K^+$ puis restauration par la pompe $Na^+/K^+$"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -122173,7 +122289,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Interprétation du PA diphasique et méthode des deux distances",
             "contenu": [
               "Lorsque les deux électrodes réceptrices $R_1$ et $R_2$ sont posées à la surface externe d'un nerf intact, le tracé part de $0\\text{ mV}$ et présente deux ondes inversées (**PA diphasique**), correspondant au passage successif de l'onde de négativité sous $R_1$ puis sous $R_2$. Si l'on écrase le nerf entre $R_1$ et $R_2$, la seconde onde disparaît (tracé monophasique).",
-              "La vitesse de conduction se calcule avec précision par la méthode différentielle : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m/s}$, avec $d$ en mètres et $t$ en secondes)."
+              "La vitesse de conduction se calcule avec précision par la méthode différentielle : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m/s}$, avec $d$ en mètres et $t$ en secondes).",
+              "Lorsque les deux électrodes réceptrices $R_1$ et $R_2$ sont posées à la surface externe de la fibre, on obtient un **PA diphasique** (deux ondes inversées séparées ou accolées selon la distance $R_1R_2$). Pour calculer la **vitesse de conduction $v$** sans erreur due au délai d’excitation, on utilise la **méthode des deux distances** : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m}\\cdot\\text{s}^{-1}$), en veillant à convertir les distances en mètres et les temps en secondes ($1\\,\\text{ms} = 10^{-3}\\,\\text{s}$)."
             ],
             "schema_ids": [
               "schema-pa-diphasique"
@@ -122185,6 +122302,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Pendant le potentiel d'action, l'entrée de $Na^+$ et la sortie de $K^+$ sont **passives** (selon les gradients, sans ATP direct) ; l'ATP est consommé ensuite par la pompe $Na^+/K^+$ pour restaurer l'équilibre ionique."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Vérifie toujours la **position des électrodes** sur le schéma d’oscilloscope avant d’interpréter un tracé : une électrode interne + une électrode externe donnent un **PA monophasique** (partant de $-70\\,\\text{mV}$) ; deux électrodes externes donnent un **PA diphasique** (partant de $0\\,\\text{mV}$). Dans le calcul de vitesse $v = \\frac{\\Delta d}{\\Delta t}$, convertis systématiquement les $\\text{cm}$ en $\\text{m}$ ($\\times 10^{-2}$) et les $\\text{ms}$ en $\\text{s}$ ($\\times 10^{-3}$) : une vitesse nerveuse physiologique se situe généralement entre **$1\\,\\text{m/s}$ et $120\\,\\text{m/s}$**."
           }
         ]
       }
@@ -122624,7 +122748,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Conduction continue (fibre amyélinique) et conduction saltatoire (fibre myélinisée)",
             "contenu": [
               "Dans une **fibre amyélinique**, la différence de potentiel entre la zone dépolarisée (PA) et la zone adjacente au repos crée des **courants locaux** qui amènent la zone aval au seuil ($-55\\text{ mV}$) et régénèrent le PA de proche en proche (**conduction continue**, lente : $0{,}5$ à $2\\text{ m/s}$). La zone située juste en amont étant en **période réfractaire absolue**, le PA ne peut pas revenir en arrière.",
-              "Dans une **fibre myélinisée**, la gaine lipidique isolante empêche les échanges ioniques sous les internœuds : les courants locaux sautent directement d'un **nœud de Ranvier** au suivant (**conduction saltatoire**), offrant une vitesse très élevée ($10$ à $120\\text{ m/s}$) et une forte économie d'ATP."
+              "Dans une **fibre myélinisée**, la gaine lipidique isolante empêche les échanges ioniques sous les internœuds : les courants locaux sautent directement d'un **nœud de Ranvier** au suivant (**conduction saltatoire**), offrant une vitesse très élevée ($10$ à $120\\text{ m/s}$) et une forte économie d'ATP.",
+              "Le potentiel d’action se propage sans atténuation d’amplitude (**propagation régénérative**) grâce à la création de **courants locaux** entre la zone excitée (dont la face interne est devenue positive) et la zone membranaire voisine encore au repos. Dans une **fibre amyélinique**, ces courants locaux dépolarisent la membrane **de proche en proche** (conduction continue), ce qui est lent et coûteux en ATP. Dans une **fibre myélinisée**, la gaine de myéline joue le rôle d’isolant électrique : les canaux $Na^+$ voltage-dépendants étant concentrés aux **nœuds de Ranvier**, le potentiel d’action « saute » d’un nœud au suivant (**conduction saltatoire**), ce qui multiplie la vitesse par $10$ à $50$ tout en économisant l’énergie de la pompe $Na^+/K^+$."
             ],
             "schema_ids": [
               "schema-conduction-continue-saltatoire"
@@ -122635,7 +122760,42 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "DOUBLE AVANTAGE DE LA MYÉLINISATION",
                 "contenu": "La conduction saltatoire multiplie la vitesse par 10 à 100 sans augmenter l'encombrement des nerfs, et réduit considérablement la dépense d'ATP par la pompe $Na^+/K^+$ (échanges limités aux nœuds de Ranvier)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre conduction continue et conduction saltatoire",
+              "headers": [
+                "Critère",
+                "Conduction continue",
+                "Conduction saltatoire"
+              ],
+              "rows": [
+                [
+                  "**Type de fibre**",
+                  "Fibre **amyélinique** (sans gaine de myéline)",
+                  "Fibre **myélinisée** (avec nœuds de Ranvier)"
+                ],
+                [
+                  "**Localisation des canaux $Na^+$ VD**",
+                  "Répartis uniformément sur toute la membrane axonale",
+                  "Concentrés exclusivement aux **nœuds de Ranvier**"
+                ],
+                [
+                  "**Mode de propagation**",
+                  "De proche en proche par courants locaux continus",
+                  "Par sauts rapides d’un nœud de Ranvier au suivant"
+                ],
+                [
+                  "**Vitesse typique**",
+                  "Lente : $0{,}5\\text{ à }2\\,\\text{m/s}$",
+                  "Rapide : $15\\text{ à }120\\,\\text{m/s}$"
+                ],
+                [
+                  "**Coût énergétique (ATP)**",
+                  "Élevé (pompes $Na^+/K^+$ actives sur toute la longueur)",
+                  "Économique (échanges ioniques limités aux nœuds)"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -122646,7 +122806,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Myéline, diamètre axonal et température",
             "contenu": [
-              "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,^\\circ\\text{C}$)."
+              "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,^\\circ\\text{C}$).",
+              "Trois facteurs principaux conditionnent la vitesse de conduction d’une fibre nerveuse : (1) la **myélinisation** (à diamètre égal, une fibre myélinisée conduit beaucoup plus vite qu’une fibre amyélinique) ; (2) le **diamètre de l’axone** (plus le diamètre est grand, plus la résistance interne au passage des courants locaux est faible et plus la vitesse augmente — exemple célèbre de l’axone géant du calmar de $500\\,\\mu\\text{m}$) ; (3) la **température** (chez les mammifères homéothermes à $37\\,^\\circ\\text{C}$, les réactions enzymatiques et l’ouverture des canaux ioniques sont beaucoup plus rapides que chez une grenouille à $20\\,^\\circ\\text{C}$)."
             ],
             "encadres_svt": [
               {
@@ -122665,7 +122826,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Modulation de fréquence et spécificité des voies sensorielles",
             "contenu": [
-              "Au niveau du récepteur sensoriel, le stimulus crée un **potentiel de récepteur** codé en **amplitude**. Dès le premier nœud de Ranvier, le message se propage sous forme d'un train de potentiels d'action d'amplitude constante dont la **fréquence** (nombre de PA/s) code l'intensité du stimulus. Tous les PA étant identiques, la **nature** de la sensation (vue, ouïe, toucher) dépend exclusivement de la **voie nerveuse** empruntée et de l'**aire corticale** d'arrivée."
+              "Au niveau du récepteur sensoriel, le stimulus crée un **potentiel de récepteur** codé en **amplitude**. Dès le premier nœud de Ranvier, le message se propage sous forme d'un train de potentiels d'action d'amplitude constante dont la **fréquence** (nombre de PA/s) code l'intensité du stimulus. Tous les PA étant identiques, la **nature** de la sensation (vue, ouïe, toucher) dépend exclusivement de la **voie nerveuse** empruntée et de l'**aire corticale** d'arrivée.",
+              "Puisque l’amplitude d’un PA sur une fibre isolée est invariable (loi du tout ou rien), l’intensité d’un stimulus (pression faible ou forte sur la peau, étirement léger ou intense d’un muscle) est codée en **modulation de fréquence** de potentiels d’action : plus le stimulus est intense, plus la fréquence des PA émis par le récepteur est élevée (jusqu’à la limite imposée par la période réfractaire). Au niveau d’un **nerf entier**, l’intensité est codée à la fois par la fréquence des PA et par le **nombre de fibres recrutées**."
             ],
             "schema_ids": [
               "schema-codage-frequence"
@@ -122677,6 +122839,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Sur une fibre nerveuse isolée, l'intensité du stimulus est codée par la **fréquence des potentiels d'action** (et sa durée par la durée du train de PA), leur amplitude demeurant invariable."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Si un sujet de BAC te montre un **tracé composé de plusieurs pics** sur un nerf entier (ex. fibres $A\\alpha$, $A\\beta$, $C$), rappelle-toi que les fibres les plus grosses et myélinisées arrivent les premières (vitesse la plus élevée), créant plusieurs pics distincts quand la distance entre stimulation et réception augmente. Ne confonds jamais le **codage sur une fibre** (en **fréquence de PA**) avec le **codage au niveau synaptique** (en **concentration de neurotransmetteur** libéré dans la fente)."
           }
         ]
       }
@@ -123109,7 +123278,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Les 6 étapes de la transmission synaptique",
             "contenu": [
               "Une **synapse chimique** comprend un bouton présynaptique (mitochondries, **vésicules synaptiques**, canaux $Ca^{2+}$ voltage-dépendants), une **fente synaptique** ($20$ à $50\\text{ nm}$) et une membrane postsynaptique portant des **récepteurs-canaux chimio-dépendants**. Cette asymétrie garantit une conduction strictement **unidirectionnelle**.",
-              "Chronologie : (1) arrivée du PA → (2) ouverture des canaux $Ca^{2+}$ et entrée de **$Ca^{2+}$** → (3) **exocytose** du neurotransmetteur (codage chimique en concentration) → (4) diffusion et fixation sur les récepteurs postsynaptiques → (5) ouverture des canaux ioniques postsynaptiques (**PPSE** ou **PPSI**) → (6) inactivation rapide par dégradation enzymatique (ex. **acétylcholinestérase**) ou **recapture** présynaptique."
+              "Chronologie : (1) arrivée du PA → (2) ouverture des canaux $Ca^{2+}$ et entrée de **$Ca^{2+}$** → (3) **exocytose** du neurotransmetteur (codage chimique en concentration) → (4) diffusion et fixation sur les récepteurs postsynaptiques → (5) ouverture des canaux ioniques postsynaptiques (**PPSE** ou **PPSI**) → (6) inactivation rapide par dégradation enzymatique (ex. **acétylcholinestérase**) ou **recapture** présynaptique.",
+              "Au niveau d’une **synapse chimique**, la transmission ne se fait jamais par passage direct du courant électrique : l’arrivée du PA dans le bouton présynaptique ouvre des **canaux $Ca^{2+}$ voltage-dépendants**, provoquant une entrée de $Ca^{2+}$ indispensable à l’**exocytose** des vésicules synaptiques contenant le **neurotransmetteur** (acétylcholine, glutamate, GABA, dopamine…). Le neurotransmetteur diffuse dans la **fente synaptique** ($20\\text{ à }40\\,\\text{nm}$), se fixe sur des **récepteurs-canaux chimiodépendants** de la membrane postsynaptique, ce qui modifie son potentiel. Ce mécanisme impose un **délai synaptique** ($0{,}5\\text{ à }1\\,\\text{ms}$) et une **polarisation unidirectionnelle** stricte (du neurone présynaptique vers le neurone postsynaptique), suivie de l’inactivation rapide du neurotransmetteur (dégradation enzymatique par l’**acétylcholinestérase** ou recapture)."
             ],
             "schema_ids": [
               "schema-synapse-chimique"
@@ -123125,7 +123295,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Synapses excitatrices, inhibitrices et sommations",
             "contenu": [
               "Une synapse **excitatrice** (acétylcholine sur muscle, glutamate) ouvre des canaux $Na^+$ → dépolarisation locale (**PPSE**). Une synapse **inhibitrice** (GABA, glycine) ouvre des canaux $Cl^-$ et/ou $K^+$ → hyperpolarisation locale (**PPSI**).",
-              "Le neurone postsynaptique réalise au niveau de son **cône d'émergence** la somme algébrique des signaux reçus : par **sommation spatiale** (plusieurs synapses activées simultanément) et par **sommation temporelle** (salve de PA rapprochés sur une même synapse). Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, un PA naît et se propage."
+              "Le neurone postsynaptique réalise au niveau de son **cône d'émergence** la somme algébrique des signaux reçus : par **sommation spatiale** (plusieurs synapses activées simultanément) et par **sommation temporelle** (salve de PA rapprochés sur une même synapse). Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, un PA naît et se propage.",
+              "Un neurone moteur reçoit simultanément des milliers de synapses excitatrices (générant des **PPSE**, dépolarisations locales dues à une entrée de $Na^+$) et inhibitrices (générant des **PPSI**, hyperpolarisations dues à une entrée de $Cl^-$ ou une sortie de $K^+$). Au niveau du **cône d’implantation de l’axone** (segment initial), le neurone effectue en permanence l’**intégration neuronale** par **sommation spatiale** (addition de potentiels provenant de plusieurs synapses actives au même instant) et **sommation temporelle** (addition de potentiels rapprochés issus d’une même synapse). Un PA n’est déclenché sur l’axone postsynaptique que si la somme algébrique $\\sum \\text{PPSE} + \\sum \\text{PPSI}$ atteint ou dépasse le **seuil d’excitabilité** (environ $-50\\,\\text{mV}$)."
             ],
             "schema_ids": [
               "schema-sommation-neuronale"
@@ -123136,7 +123307,37 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "INTÉGRATION NEURONALE",
                 "contenu": "Un neurone intègre à chaque instant des milliers de PPSE (+) et de PPSI (−) : $V_{\\text{cône}} = PR + \\sum \\text{PPSE} + \\sum \\text{PPSI}$. C'est le récepteur postsynaptique qui détermine si une synapse est excitatrice ou inhibitrice."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre synapse excitatrice (PPSE) et synapse inhibitrice (PPSI)",
+              "headers": [
+                "Critère",
+                "Synapse excitatrice (PPSE)",
+                "Synapse inhibitrice (PPSI)"
+              ],
+              "rows": [
+                [
+                  "**Exemples de neurotransmetteurs**",
+                  "Acétylcholine (plaque motrice), Glutamate",
+                  "GABA (encéphale), Glycine (moelle épinière)"
+                ],
+                [
+                  "**Canaux chimiodépendants ouverts**",
+                  "Canaux $Na^+$ (entrée de charges positives)",
+                  "Canaux $Cl^-$ (entrée de $Cl^-$) ou canaux $K^+$ (sortie de $K^+$)"
+                ],
+                [
+                  "**Effet sur le potentiel postsynaptique**",
+                  "**Dépolarisation** locale (ex. $-70\\,\\text{mV} \\rightarrow -62\\,\\text{mV}$)",
+                  "**Hyperpolarisation** locale (ex. $-70\\,\\text{mV} \\rightarrow -76\\,\\text{mV}$)"
+                ],
+                [
+                  "**Conséquence sur l’émission d’un PA**",
+                  "Rapproche le potentiel du seuil ($-50\\,\\text{mV}$) : **facilite** le PA",
+                  "Éloigne le potentiel du seuil : **freine ou bloque** le PA"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -123147,7 +123348,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Agonistes, antagonistes et circuit de la récompense",
             "contenu": [
-              "De nombreuses molécules perturbent la synapse : le **curare** et le **venin de cobra/mamba** bloquent les récepteurs à acétylcholine de la plaque motrice (antagonistes → paralysie flasque) ; la **toxine botulique** bloque l'exocytose d'ACh (paralysie flasque) alors que la **toxine tétanique** bloque l'exocytose de glycine inhibitrice (contractures permanentes) ; la **cocaïne** bloque la recapture de la **dopamine** dans le circuit de la récompense, induisant tolérance et dépendance."
+              "De nombreuses molécules perturbent la synapse : le **curare** et le **venin de cobra/mamba** bloquent les récepteurs à acétylcholine de la plaque motrice (antagonistes → paralysie flasque) ; la **toxine botulique** bloque l'exocytose d'ACh (paralysie flasque) alors que la **toxine tétanique** bloque l'exocytose de glycine inhibitrice (contractures permanentes) ; la **cocaïne** bloque la recapture de la **dopamine** dans le circuit de la récompense, induisant tolérance et dépendance.",
+              "De nombreuses substances exogènes (médicaments, venins, drogues) perturbent la synapse chimique en agissant comme **agonistes** (imitent le neurotransmetteur, ex. morphine sur les récepteurs aux endorphines, nicotine sur les récepteurs à l’acétylcholine), **antagonistes** (bloquent les récepteurs sans les ouvrir, ex. **curare** sur la plaque motrice entraînant une paralysie flasque, ou **strychnine** bloquant la glycine inhibitrice et provoquant des convulsions), ou **inhibiteurs de recapture/dégradation** (ex. cocaïne bloquant la recapture de dopamine dans le circuit de la récompense, ou insecticides organophosphorés bloquant l’acétylcholinestérase)."
             ],
             "encadres_svt": [
               {
@@ -123156,6 +123358,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "Si une toxine (tétanos, strychnine) bloque une synapse **inhibitrice**, les motoneurones ne sont plus freinés et provoquent des convulsions ou contractures violentes, et non une paralysie flasque."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Dans un exercice de type BAC portant sur un poison ou un venin (curare, venin de mamba, tétrodotoxine, GABA, morphine), procède toujours par **comparaison avec le témoin** et identifie précisément **quelle étape des 6 étapes synaptiques** est bloquée ou amplifiée (entrée de $Ca^{2+}$, exocytose, fixation sur le récepteur, dégradation enzymatique ou recapture). N’oublie jamais que les PPSE et PPSI sont des potentiels **graduables et décrémentiels** (ils ne suivent pas la loi du tout ou rien), contrairement au PA généré au cône axonal."
           }
         ]
       }
@@ -123597,7 +123806,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Arc réflexe monosynaptique et coordination des muscles antagonistes",
             "contenu": [
               "Le **réflexe myotatique** (rotulien, achilléen) est la contraction involontaire d'un muscle en réponse à son propre étirement, détecté par les **fuseaux neuromusculaires** : le muscle est à la fois récepteur et effecteur. Il assure le maintien automatique de la posture debout et du tonus musculaire.",
-              "Dans la substance grise médullaire, la fibre sensitive rapide **Ia** se bifurque : une branche fait une **synapse excitatrice directe (+)** sur le motoneurone $\\alpha_1$ du muscle étiré (**circuit monosynaptique**, contraction) ; l'autre active un **interneurone inhibiteur (−)** qui libère de la glycine (PPSI) sur le motoneurone $\\alpha_2$ du muscle opposé (**circuit disynaptique**, relâchement). C'est l'**innervation réciproque**."
+              "Dans la substance grise médullaire, la fibre sensitive rapide **Ia** se bifurque : une branche fait une **synapse excitatrice directe (+)** sur le motoneurone $\\alpha_1$ du muscle étiré (**circuit monosynaptique**, contraction) ; l'autre active un **interneurone inhibiteur (−)** qui libère de la glycine (PPSI) sur le motoneurone $\\alpha_2$ du muscle opposé (**circuit disynaptique**, relâchement). C'est l'**innervation réciproque**.",
+              "Le **réflexe myotatique** (ex. réflexe achilléen ou rotulien) est la contraction réflexe d’un muscle en réponse à son propre étirement. C’est un réflexe **monosynaptique** pour le muscle étiré : l’étirement stimule les **fuseaux neuromusculaires** (mécanorécepteurs), déclenchant des PA conduits par une fibre sensitive $Ia$ jusqu’à la moelle épinière, où elle s’articule directement par une synapse excitatrice avec le **motoneurone $\\alpha$** du même muscle. Parallèlement, une collatérale de la fibre $Ia$ active un **interneurone inhibiteur** qui libère un neurotransmetteur inhibiteur (glycine) sur le motoneurone du **muscle antagoniste** : c’est le principe de l’**innervation réciproque** (contraction du muscle étiré + relâchement simultané de son antagoniste), essentiel au maintien de la posture debout."
             ],
             "schema_ids": [
               "schema-reflexe-myotatique"
@@ -123610,6 +123820,13 @@ export const GENERATED_CHAPTERS_RAW = [
               }
             ]
           }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sur un schéma d’**innervation réciproque** au BAC, vérifie toujours la présence de l’**interneurone inhibiteur** (marqué par un signe « $-$ ») sur la voie du muscle antagoniste : la voie du muscle étiré est **monosynaptique excitatrice ($+$)**, tandis que la voie du muscle antagoniste est **disynaptique inhibitrice ($+$ puis $-$)**. Pour un exercice sur **Pavlov**, précise toujours l’ordre chronologique obligatoire lors de l’acquisition : le **stimulus neutre (son)** doit précéder immédiatement le **stimulus absolu (viande)**."
+          }
         ]
       },
       {
@@ -123619,7 +123836,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Réflexe de flexion (retrait) et extension croisée",
             "contenu": [
-              "Face à une brûlure ou une piqûre cutanée (nocicepteurs), la moelle épinière déclenche un **réflexe de flexion** protecteur via plusieurs **interneurones** (**réflexe polysynaptique**), accompagné aux membres inférieurs d'un **réflexe d'extension croisée** qui raidit la jambe opposée pour éviter la chute."
+              "Face à une brûlure ou une piqûre cutanée (nocicepteurs), la moelle épinière déclenche un **réflexe de flexion** protecteur via plusieurs **interneurones** (**réflexe polysynaptique**), accompagné aux membres inférieurs d'un **réflexe d'extension croisée** qui raidit la jambe opposée pour éviter la chute.",
+              "Contrairement au réflexe myotatique, les **réflexes de protection** (retrait d’un pied posé sur un objet pointu ou brûlant) sont **polysynaptiques** : ils font intervenir plusieurs interneurones dans la substance grise médullaire. L’excitation des nocicepteurs cutanés provoque simultanément la contraction des muscles fléchisseurs du membre stimulé (**réflexe de flexion**) et, via des interneurones croisés, la contraction des muscles extenseurs du membre opposé (**réflexe d’extension croisée**) afin de maintenir l’équilibre du corps."
             ]
           }
         ]
@@ -123631,7 +123849,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Conditionnement répondant (Pavlov) et opérant (Skinner)",
             "contenu": [
-              "Dans le conditionnement classique de **Pavlov**, l'association répétée d'un **stimulus neutre** (cloche) précédant de peu un **stimulus absolu** (viande) crée une **nouvelle liaison synaptique corticale** : la cloche seule devient **stimulus conditionnel** et déclenche la salivation. Dans le conditionnement opérant de **Skinner**, le sujet agit activement (ex. appuyer sur un levier) pour obtenir une récompense (renforcement positif)."
+              "Dans le conditionnement classique de **Pavlov**, l'association répétée d'un **stimulus neutre** (cloche) précédant de peu un **stimulus absolu** (viande) crée une **nouvelle liaison synaptique corticale** : la cloche seule devient **stimulus conditionnel** et déclenche la salivation. Dans le conditionnement opérant de **Skinner**, le sujet agit activement (ex. appuyer sur un levier) pour obtenir une récompense (renforcement positif).",
+              "Les **réflexes conditionnels (acquis)** mis en évidence par **Ivan Pavlov** (salivation du chien au son d’une cloche associée à la nourriture) nécessitent l’intégrité du **cortex cérébral**, qui établit une nouvelle liaison nerveuse fonctionnelle entre l’aire sensorielle du stimulus conditionnel (son) et le centre réflexe inné (salivation). Ils sont **individuels, acquis par apprentissage, non héréditaires** et s’**éteignent** progressivement si le stimulus conditionnel n’est plus périodiquement renforcé par le stimulus absolu. Dans le **conditionnement opérant de Skinner**, l’animal apprend à associer une action volontaire (appuyer sur un levier) à une récompense ou une sanction."
             ],
             "schema_ids": [
               "schema-pavlov"
@@ -123642,7 +123861,37 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "RÉFLEXE INNÉ vs RÉFLEXE CONDITIONNEL",
                 "contenu": "Un réflexe inné est héréditaire, commun à l'espèce, permanent et sous-cortical. Un réflexe conditionnel est **acquis, individuel, non héréditaire, exige le cortex cérébral** et **s'éteint** sans renforcement périodique."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre réflexe inné (médullaire) et réflexe conditionnel (acquis)",
+              "headers": [
+                "Caractéristique",
+                "Réflexe inné (ex. myotatique, flexion)",
+                "Réflexe conditionnel (ex. Pavlov)"
+              ],
+              "rows": [
+                [
+                  "**Origine**",
+                  "Présent dès la naissance, **héréditaire** et commun à toute l’espèce",
+                  "**Acquis** par apprentissage individuel, **non héréditaire**"
+                ],
+                [
+                  "**Centre nerveux indispensable**",
+                  "**Moelle épinière** (ou tronc cérébral) ; persiste sans cerveau",
+                  "**Cortex cérébral** indispensable (établissement de nouvelles liaisons)"
+                ],
+                [
+                  "**Type de stimulus**",
+                  "Stimulus **absolu** (étirement, chaleur, douleur)",
+                  "Stimulus initialement **neutre** devenu **conditionnel** par association"
+                ],
+                [
+                  "**Stabilité dans le temps**",
+                  "**Immuable** et permanent toute la vie",
+                  "**Temporaire** : nécessite un **renforcement** sinon extinction"
+                ]
+              ]
+            }
           }
         ]
       }
@@ -124080,7 +124329,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Hiérarchie des aires motrices et homoncule de Penfield",
             "contenu": [
               "Un mouvement volontaire naît dans le **cortex préfrontal** (intention et décision), est programmé par l'**aire prémotrice** et l'aire motrice supplémentaire (une lésion provoque une **apraxie**), puis est exécuté par l'**aire motrice primaire** située juste en avant de la **scissure de Rolando** (cellules pyramidales de Betz).",
-              "Sur l'aire motrice primaire, chaque territoire corporel est représenté selon une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée (**homoncule moteur de Penfield**) : les mains, les lèvres et la langue occupent une surface immense en raison de la finesse de leurs mouvements."
+              "Sur l'aire motrice primaire, chaque territoire corporel est représenté selon une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée (**homoncule moteur de Penfield**) : les mains, les lèvres et la langue occupent une surface immense en raison de la finesse de leurs mouvements.",
+              "L’exécution d’un geste volontaire mobilise une chaîne hiérarchisée dans le **lobe frontal** : l’**aire préfrontale** formule l’intention motrice, l’**aire prémotrice** (et l’aire motrice supplémentaire) planifie la séquence coordonnée des contractions, puis l’**aire motrice primaire** (circonvolution frontale ascendante) déclenche l’influx moteur effectif. La cartographie établie par **Wilder Penfield** (**homoncule moteur**) montre que la surface corticale dédiée à chaque partie du corps n’est pas proportionnelle à sa taille anatomique, mais à la **précision et la finesse des mouvements** qu’elle réalise (mains, pouce, lèvres et langue occupent une surface considérable)."
             ],
             "encadres_svt": [
               {
@@ -124100,7 +124350,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Voie pyramidale croisée, voies extrapyramidales et cervelet",
             "contenu": [
               "La **voie pyramidale (cortico-spinale)** relie l'aire motrice primaire au muscle par une chaîne directe de **2 neurones** : le neurone pyramidal central (qui croise la ligne médiane à 80 % dans le **bulbe rachidien**, ou **décussation pyramidale**) fait synapse dans la corne ventrale controlatérale avec le **motoneurone $\\alpha$** (voie finale commune).",
-              "En parallèle, les **voies extrapyramidales** et les noyaux gris centraux règlent le tonus et la fluidité du geste (leur déficit provoque la maladie de Parkinson), tandis que le **cervelet** ajuste en temps réel la précision et l'équilibre (sa lésion entraîne une **ataxie** sans paralysie)."
+              "En parallèle, les **voies extrapyramidales** et les noyaux gris centraux règlent le tonus et la fluidité du geste (leur déficit provoque la maladie de Parkinson), tandis que le **cervelet** ajuste en temps réel la précision et l'équilibre (sa lésion entraîne une **ataxie** sans paralysie).",
+              "Deux grands faisceaux conduisent la commande motrice jusqu’aux motoneurones médullaires : (1) la **voie pyramidale directe** (faisceau cortico-spinal), constituée de neurones géants (cellules de Betz) qui **croisent la ligne médiane (décussation)** au niveau du bulbe rachidien — ce qui explique que l’**hémisphère cérébral gauche commande la moitié droite du corps** et inversement — et assure les mouvements fins et précis ; (2) les **voies extrapyramidales** (relayées par les noyaux gris centraux et le tronc cérébral), qui ajustent le tonus musculaire et la posture. Le **cervelet**, connecté au cortex et aux récepteurs proprioceptifs, compare en permanence le mouvement voulu et le mouvement exécuté pour assurer l’équilibre et la coordination."
             ],
             "schema_ids": [
               "schema-voie-pyramidale"
@@ -124111,7 +124362,42 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "COMMANDE CONTROLATÉRALE",
                 "contenu": "En raison de la **décussation bulbaire**, l'hémisphère cérébral **gauche** commande la moitié **droite** du corps, et l'hémisphère **droit** commande la moitié **gauche**."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Localisation d’une lésion nerveuse et conséquences motrices",
+              "headers": [
+                "Siège de la lésion",
+                "Type de déficit moteur",
+                "Territoire atteint",
+                "Explication anatomique"
+              ],
+              "rows": [
+                [
+                  "**Hémisphère cérébral gauche** (aire motrice)",
+                  "**Hémiplégie droite** (controlatérale)",
+                  "Moitié droite du corps (visage, bras, jambe)",
+                  "**Décussation** (croisement) de la voie pyramidale au bulbe rachidien"
+                ],
+                [
+                  "**Moelle épinière lombaire / thoracique**",
+                  "**Paraplégie**",
+                  "Les deux membres inférieurs",
+                  "Interruption des voies descendantes sous le niveau cervical"
+                ],
+                [
+                  "**Moelle épinière cervicale haute**",
+                  "**Tétraplégie**",
+                  "Les quatre membres (et tronc)",
+                  "Interruption des voies motrices avant les nerfs des bras et des jambes"
+                ],
+                [
+                  "**Cervelet**",
+                  "**Ataxie cérébelleuse** (pas de paralysie)",
+                  "Coordination et équilibre perturbés",
+                  "Le cervelet coordonne le geste mais n’est pas le siège de la commande volontaire"
+                ]
+              ]
+            }
           }
         ]
       },
@@ -124123,7 +124409,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Mécanismes des AVC, types de paralysies et hygiène nerveuse",
             "contenu": [
               "Un **AVC** (ischémique par caillot dans 80 % des cas, ou hémorragique par rupture artérielle dans 20 % des cas) prive brutalement les neurones d'$\\text{O}_2$ et de glucose. S'il touche l'aire motrice primaire gauche, il entraîne une **hémiplégie droite** (souvent associée à une aphasie).",
-              "Ne pas confondre : **hémiplégie** (moitié gauche/droite → encéphale opposé), **paraplégie** (deux jambes → moelle thoracique/lombaire) et **tétraplégie** (quatre membres → moelle cervicale)."
+              "Ne pas confondre : **hémiplégie** (moitié gauche/droite → encéphale opposé), **paraplégie** (deux jambes → moelle thoracique/lombaire) et **tétraplégie** (quatre membres → moelle cervicale).",
+              "Au Sénégal, les **Accidents Vasculaires Cérébraux (AVC)** constituent la première cause d’hospitalisation en neurologie (notamment au CHNU de Fann à Dakar). On distingue l’**AVC ischémique** (obstruction d’une artère cérébrale par un caillot, environ $80\\,\\%$ des cas) et l’**AVC hémorragique** (rupture d’un vaisseau intracérébral, souvent liée à une **hypertension artérielle** non contrôlée). Selon la localisation de la lésion, il en résulte une **hémiplégie** controlatérale (lésion d’un hémisphère cérébral), une **paraplégie** (lésion médullaire thoracique ou lombaire) ou une **tétraplégie** (lésion médullaire cervicale haute)."
             ],
             "encadres_svt": [
               {
@@ -124132,6 +124419,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "L'**hypertension artérielle** non contrôlée est le premier facteur de risque d'AVC. La prévention passe par le suivi tensionnel régulier, une alimentation modérée en sel et graisses, l'activité physique, le contrôle du diabète et l'évitement du tabac et de l'alcool."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Retiens la règle d’or de la **commande controlatérale** : une lésion de l’**aire motrice droite** entraîne une paralysie du **côté gauche** du corps (et inversement), à cause du croisement (décussation) des faisceaux pyramidaux dans le bulbe rachidien. En cas d’atteinte du **cervelet**, le sujet n’est **pas paralysé**, mais ses mouvements deviennent maladroits, saccadés et mal dosés (hypermétrie, troubles de l’équilibre)."
           }
         ]
       }
@@ -124618,7 +124912,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Du muscle entier à la fibre musculaire plurinucléée",
             "contenu": [
               "Un muscle strié squelettique est enveloppé d'une gaine conjonctive (épimysium) et découpé en **faisceaux** (entourés de périmysium) contenant chacun des centaines de **fibres musculaires** (ou rhabdomyocytes). Chaque fibre musculaire est une cellule géante cylindrique pouvant atteindre plusieurs centimètres de long, limitée par une membrane plasmique excitable appelée **sarcolemme**.",
-              "Son cytoplasme (**sarcoplasme**) contient de nombreux **noyaux** refoulés en périphérie, d'innombrables **mitochondries** (production d'ATP), des réserves de **glycogène** et de **myoglobine** (pigment rouge fixant l'$\\text{O}_2$), un **réticulum sarcoplasmique** très développé stockant les ions **$Ca^{2+}$**, ainsi que des faisceaux parallèles de **myofibrilles** contractiles."
+              "Son cytoplasme (**sarcoplasme**) contient de nombreux **noyaux** refoulés en périphérie, d'innombrables **mitochondries** (production d'ATP), des réserves de **glycogène** et de **myoglobine** (pigment rouge fixant l'$\\text{O}_2$), un **réticulum sarcoplasmique** très développé stockant les ions **$Ca^{2+}$**, ainsi que des faisceaux parallèles de **myofibrilles** contractiles.",
+              "À l’échelle microscopique, chaque **fibre musculaire striée squelettique** (rhabdomyocyte) est une cellule géante cylindrique **plurinucléée** (syncytium pouvant atteindre plusieurs centimètres de long), délimitée par le **sarcolemme** et remplie d’un cytoplasme (**sarcoplasme**) riche en **myoglobine** (stockage local de $O_2$), en **glycogène** et en nombreuses **mitochondries**. Le sarcolemme forme des invaginations profondes appelées **tubules transverses (tubules T)**, étroitement accolées aux citernes du **réticulum sarcoplasmique** (réservoir majeur d’ions **$Ca^{2+}$**), formant les **triades** indispensables au couplage excitation-contraction."
             ],
             "schema_ids": [
               "schema-echelles-muscle"
@@ -124640,7 +124935,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Organisation du sarcomère et origine de la striation",
             "contenu": [
-              "Chaque myofibrille est formée de la répétition en série d'unités contractiles identiques de $2{,}5\\,\\mu\\text{m}$ de long : les **sarcomères**, compris entre deux **stries Z**. L'alignement parfait des sarcomères de toutes les myofibrilles donne à la fibre son aspect strié transversal : une alternance de **bandes sombres A** (anisotropes, contenant toute la longueur des filaments épais de myosine et les extrémités des filaments fins d'actine) et de **bandes claires I** (isotropes, contenant uniquement des filaments fins d'actine). Au centre de chaque bande A se trouve une région plus claire, la **zone H** (uniquement de la myosine), traversée par la **ligne M**."
+              "Chaque myofibrille est formée de la répétition en série d'unités contractiles identiques de $2{,}5\\,\\mu\\text{m}$ de long : les **sarcomères**, compris entre deux **stries Z**. L'alignement parfait des sarcomères de toutes les myofibrilles donne à la fibre son aspect strié transversal : une alternance de **bandes sombres A** (anisotropes, contenant toute la longueur des filaments épais de myosine et les extrémités des filaments fins d'actine) et de **bandes claires I** (isotropes, contenant uniquement des filaments fins d'actine). Au centre de chaque bande A se trouve une région plus claire, la **zone H** (uniquement de la myosine), traversée par la **ligne M**.",
+              "La striation transversale visible au microscope résulte de l’alignement parfait des **sarcomères** (unités structurales et fonctionnelles comprises entre deux **stries Z** successives, d’environ $2{,}2\\,\\mu\\text{m}$ au repos) le long des myofibrilles. On distingue : la **bande claire I** (isotrope, uniquement des myofilaments fins d’**actine** ancrés sur la strie Z), la **bande sombre A** (anisotrope, contenant les myofilaments épais de **myosine** chevauchés aux extrémités par l’actine), la **bande H** (zone centrale plus claire de la bande A contenant uniquement de la myosine au repos) et la **ligne M** au milieu du sarcomère."
             ],
             "schema_ids": [
               "schema-sarcomere"
@@ -124659,7 +124955,49 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "CORRESPONDANCE ENTRE BANDES ET MYOFILAMENTS",
                 "contenu": "**Bande I** = Actine seule · **Zone H** = Myosine seule · **Zones sombres latérales de la bande A** = Superposition Actine + Myosine (où se forment les ponts contractiles)."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Organisation du sarcomère et évolution de ses zones lors de la contraction musculaire",
+              "headers": [
+                "Zone du sarcomère",
+                "Composition en myofilaments",
+                "Évolution pendant la contraction",
+                "Explication mécanique"
+              ],
+              "rows": [
+                [
+                  "**Sarcomère** (entre 2 stries Z)",
+                  "Actine + Myosine",
+                  "**Raccourcissement** net",
+                  "Rapprochement des deux stries Z"
+                ],
+                [
+                  "**Bande claire I**",
+                  "Myofilaments fins d’**actine** seuls",
+                  "**Raccourcissement** important",
+                  "L’actine glisse profondément entre les filaments de myosine"
+                ],
+                [
+                  "**Bande H** (centre de A)",
+                  "Myofilaments épais de **myosine** seuls",
+                  "**Rétrécissement** voire disparition",
+                  "Les filaments d’actine se rapprochent du centre (ligne M)"
+                ],
+                [
+                  "**Bande sombre A**",
+                  "Toute la longueur des filaments de **myosine**",
+                  "**Longueur constante** (invariable)",
+                  "Les myofilaments ne raccourcissent pas : ils **glissent** les uns sur les autres"
+                ]
+              ]
+            }
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "C’est l’un des pièges les plus fréquents au BAC S2 : lors de la contraction, **la longueur des filaments d’actine et de myosine ne change jamais**, et donc **la largeur de la bande sombre A reste strictement constante** ! Seules la **bande claire I**, la **bande H** et la longueur totale du **sarcomère** (distance $Z - Z$) diminuent par glissement des filaments fins d’actine vers le centre."
           }
         ]
       },
@@ -124670,7 +125008,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Innervation des fibres musculaires squelettiques",
             "contenu": [
-              "Chaque fibre musculaire squelettique est commandée par la ramification terminale d'un **motoneurone $\\alpha$** au niveau d'une synapse chimique excitatrice géante à **acétylcholine** appelée **plaque motrice** (ou jonction neuromusculaire). L'ensemble formé par un motoneurone et toutes les fibres musculaires qu'il innerve constitue une **unité motrice** : petite (5 à 10 fibres) pour les mouvements fins (œil, doigts), grande (plus de 500 fibres) pour les muscles puissants (quadriceps)."
+              "Chaque fibre musculaire squelettique est commandée par la ramification terminale d'un **motoneurone $\\alpha$** au niveau d'une synapse chimique excitatrice géante à **acétylcholine** appelée **plaque motrice** (ou jonction neuromusculaire). L'ensemble formé par un motoneurone et toutes les fibres musculaires qu'il innerve constitue une **unité motrice** : petite (5 à 10 fibres) pour les mouvements fins (œil, doigts), grande (plus de 500 fibres) pour les muscles puissants (quadriceps).",
+              "Chaque fibre musculaire est innervée par une seule terminaison axonale d’un motoneurone $\\alpha$ au niveau d’une synapse chimique spécialisée appelée **plaque motrice** (ou jonction neuromusculaire), dont le neurotransmetteur exclusif est l’**acétylcholine**. Un motoneurone et l’ensemble des fibres musculaires qu’il innerve constituent une **unité motrice** : les muscles de précision (doigts, œil) possèdent de petites unités motrices (quelques fibres par motoneurone), alors que les muscles posturaux ou puissants (quadriceps, mollet) possèdent de grandes unités motrices (plusieurs centaines de fibres)."
             ],
             "encadres_svt": [
               {
@@ -125101,7 +125440,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Secousse isolée, sommation, tétanos et fatigue musculaire",
             "contenu": [
               "Une stimulation efficace unique provoque une **secousse musculaire isolée** en trois phases : **temps de latence** (transmission + libération de $Ca^{2+}$), **phase de contraction** (raccourcissement rapide) et **phase de relâchement** (retour plus lent). Comme un nerf entier, un muscle entier obéit à la **loi du recrutement** d'unités motrices lorsque l'intensité augmente.",
-              "En augmentant la fréquence des stimulations : si le 2e choc tombe pendant le relâchement, on obtient une **fusion incomplète (tétanos imparfait** à plateau ondulé) ; s'il tombe pendant la contraction, la fusion est complète (**tétanos parfait** à plateau rectiligne, qui correspond au mode naturel des contractions volontaires). Si l'effort se prolonge, l'amplitude diminue et le relâchement s'allonge : c'est la **fatigue musculaire**."
+              "En augmentant la fréquence des stimulations : si le 2e choc tombe pendant le relâchement, on obtient une **fusion incomplète (tétanos imparfait** à plateau ondulé) ; s'il tombe pendant la contraction, la fusion est complète (**tétanos parfait** à plateau rectiligne, qui correspond au mode naturel des contractions volontaires). Si l'effort se prolonge, l'amplitude diminue et le relâchement s'allonge : c'est la **fatigue musculaire**.",
+              "L’enregistrement mécanique d’un muscle isolé (**myogramme**) suite à une excitation unique efficace donne une **secousse musculaire isolée** en trois phases : un **temps de latence** (propagation du PA et libération de $Ca^{2+}$), une **phase de contraction** (raccourcissement rapide) et une **phase de relâchement** (plus lente). Si l’on applique une série de stimulations rapprochées, on observe une **fusion incomplète** (**tétanos imparfait** en dents de scie) lorsque chaque excitation tombe pendant le relâchement de la précédente, puis une **fusion complète** (**tétanos parfait** en plateau lisse d’amplitude maximale) lorsque les excitations surviennent pendant la phase de contraction."
             ],
             "schema_ids": [
               "schema-myogrammes"
@@ -125117,7 +125457,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Couplage excitation-contraction et cycle des ponts actomyosine",
             "contenu": [
               "Le PA musculaire se propage par les **tubules T** et déclenche la libération massive de **$Ca^{2+}$** par le réticulum sarcoplasmique. Le $Ca^{2+}$ se fixe sur la **troponine**, déplace la **tropomyosine** et démasque les sites de l'actine.",
-              "Les **têtes de myosine** (chargées d'ADP + $P_i$) se fixent sur l'actine (**pont actomyosine**), libèrent ADP + $P_i$ et pivotent, faisant **glisser les filaments fins d'actine vers le centre du sarcomère** : les **stries Z se rapprochent**, la **bande I** et la **zone H** raccourcissent, mais la **bande A reste constante**. La fixation d'une **nouvelle molécule d'ATP** est indispensable pour **détacher** la tête de myosine (sans ATP, le muscle reste bloqué : **rigidité cadavérique**). Le relâchement survient quand le $Ca^{2+}$ est repompé activement dans le réticulum sarcoplasmique."
+              "Les **têtes de myosine** (chargées d'ADP + $P_i$) se fixent sur l'actine (**pont actomyosine**), libèrent ADP + $P_i$ et pivotent, faisant **glisser les filaments fins d'actine vers le centre du sarcomère** : les **stries Z se rapprochent**, la **bande I** et la **zone H** raccourcissent, mais la **bande A reste constante**. La fixation d'une **nouvelle molécule d'ATP** est indispensable pour **détacher** la tête de myosine (sans ATP, le muscle reste bloqué : **rigidité cadavérique**). Le relâchement survient quand le $Ca^{2+}$ est repompé activement dans le réticulum sarcoplasmique.",
+              "À l’échelle moléculaire, le **couplage excitation-contraction** repose sur le duo **$Ca^{2+}$ + ATP** : le PA se propage dans les tubules T et déclenche la libération massive de **$Ca^{2+}$** par le réticulum sarcoplasmique. Les ions $Ca^{2+}$ se fixent sur la **troponine**, ce qui déplace la **tropomyosine** et démasque les sites de liaison sur l’actine. Les têtes de myosine (chargées d’ADP + $P_i$) se fixent sur l’actine (formation des **ponts actomyosine**), pivotent en libérant ADP + $P_i$ (**glissement** de l’actine vers le centre), puis la fixation d’une **nouvelle molécule d’ATP** permet le **détachement** des têtes de myosine (sans ATP, le muscle reste bloqué : c’est la rigidité cadavérique)."
             ],
             "schema_ids": [
               "schema-glissement-sarcomere"
@@ -125129,6 +125470,13 @@ export const GENERATED_CHAPTERS_RAW = [
                 "contenu": "1. **Hydrolyse de l'ATP** : fournit l'énergie du pivotement des têtes de myosine (raccourcissement). 2. **Fixation d'un nouvel ATP** : permet le **détachement** des ponts actomyosine (et le pompage actif du $Ca^{2+}$ pour le relâchement)."
               }
             ]
+          }
+        ],
+        "encadres_svt": [
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BAC",
+            "contenu": "Sache distinguer les **deux rôles exacts de l’ATP** dans le cycle de contraction : (1) sa **fixation** sur la tête de myosine provoque le **détachement** du pont actomyosine ; (2) son **hydrolyse** ($\\text{ATP} \\rightarrow \\text{ADP} + P_i$) fournit l’énergie nécessaire au **redressement (armement)** de la tête de myosine avant un nouveau cycle. Pour les phénomènes thermiques, associe toujours **chaleur initiale** (contraction + relâchement, voies anaérobies) et **chaleur retardée** (après la secousse, régénération aérobie dans les mitochondries — qui disparaît en anaérobiose)."
           }
         ]
       },
@@ -125151,7 +125499,40 @@ export const GENERATED_CHAPTERS_RAW = [
                 "titre": "CHOIX MÉTABOLIQUE SELON L’EFFORT SPORTIF",
                 "contenu": "Sprint 100 m → **Phosphocréatine + Fermentation lactique** · Course 400–800 m → **Fermentation lactique** dominante · Marathon / Match de football (90 min) → **Respiration aérobie** dominante."
               }
-            ]
+            ],
+            "tableau": {
+              "titre": "Les trois voies de régénération de l’ATP dans la fibre musculaire",
+              "headers": [
+                "Voie métabolique",
+                "Substrat / Condition",
+                "Délai & Durée d’effort",
+                "Rendement en ATP",
+                "Déchets & Chaleur associée"
+              ],
+              "rows": [
+                [
+                  "**1. Voie anaérobie alactique** (phosphocréatine)",
+                  "$\\text{PCr} + \\text{ADP} \\rightarrow \\text{Cr} + \\text{ATP}$ (sans $O_2$)",
+                  "Immédiate ($0\\text{ à }10\\,\\text{s}$ : sprint $100\\,\\text{m}$)",
+                  "$1\\,\\text{ATP}$ par $\\text{PCr}$ (très rapide, réserve faible)",
+                  "Aucun acide lactique · **Chaleur initiale**"
+                ],
+                [
+                  "**2. Voie anaérobie lactique** (fermentation)",
+                  "Glucose $\\rightarrow 2\\,\\text{Acide lactique} + 2\\,\\text{ATP}$ (sans $O_2$)",
+                  "Rapide ($15\\,\\text{s}\\text{ à }2\\,\\text{min}$ : $400\\,\\text{m}$)",
+                  "Faible : **$2\\,\\text{ATP}$** / glucose",
+                  "Accumulation d’**acide lactique** (fatigue musculaire)"
+                ],
+                [
+                  "**3. Voie aérobie** (respiration cellulaire)",
+                  "Glucose $+ 6\\,O_2 \\rightarrow 6\\,CO_2 + 6\\,H_2O$ (mitochondries)",
+                  "Lente à s’installer, durable ($> 2\\,\\text{min}$ : marathon)",
+                  "Très élevé : **$36\\text{ à }38\\,\\text{ATP}$** / glucose",
+                  "$CO_2 + H_2O$ · **Chaleur retardée** (prolongée après l’effort)"
+                ]
+              ]
+            }
           }
         ]
       }
