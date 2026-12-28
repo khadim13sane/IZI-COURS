@@ -117,7 +117,47 @@
           "paragraphes": [
             "Pour déterminer le groupe sanguin d’un individu au laboratoire, on mélange une goutte de son sang avec trois **sérums-tests** connus : sérum **anti-A**, sérum **anti-B** et sérum **anti-AB**. Si les hématies portent l’antigène correspondant au sérum-test, il se forme des petits grumeaux visibles à l’œil nu : c’est l’**agglutination**.",
             "Ainsi : agglutination uniquement avec anti-A (et anti-AB) → **groupe A** ; uniquement avec anti-B (et anti-AB) → **groupe B** ; avec tous les sérums → **groupe AB** ; aucune agglutination avec aucun sérum → **groupe O**."
-          ]
+          ],
+          "tableau": {
+            "titre": "Détermination des groupes sanguins dans le système ABO et compatibilité transfusionnelle",
+            "headers": [
+              "Groupe sanguin",
+              "Agglutinogène (sur les hématies)",
+              "Agglutinine (dans le plasma)",
+              "Agglutination avec sérums-tests (Anti-A / Anti-B)",
+              "Peut recevoir de"
+            ],
+            "rows": [
+              [
+                "**Groupe A**",
+                "Antigène **A**",
+                "Anticorps **anti-B**",
+                "Anti-A : **oui** · Anti-B : non",
+                "A, O"
+              ],
+              [
+                "**Groupe B**",
+                "Antigène **B**",
+                "Anticorps **anti-A**",
+                "Anti-A : non · Anti-B : **oui**",
+                "B, O"
+              ],
+              [
+                "**Groupe AB** (receveur universel)",
+                "Antigènes **A et B**",
+                "**Aucun**",
+                "Anti-A : **oui** · Anti-B : **oui**",
+                "A, B, AB, O"
+              ],
+              [
+                "**Groupe O** (donneur universel)",
+                "**Aucun**",
+                "Anticorps **anti-A et anti-B**",
+                "Anti-A : non · Anti-B : non",
+                "O uniquement"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -155,6 +195,11 @@
           "type": "attention",
           "titre": "PRÉVENTION CHEZ LA FEMME ENCEINTE Rh−",
           "contenu": "Si une femme $\\text{Rh}^-$ porte un fœtus $\\text{Rh}^+$, le passage d’hématies fœtales lors de l’accouchement peut provoquer la fabrication d’anticorps anti-Rhésus dangereux pour une grossesse suivante. Un suivi prénatal et une injection préventive d’anticorps anti-D protègent totalement les futurs bébés."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Lors d’une transfusion sanguine, vérifie toujours que les **anticorps (agglutinines) du receveur** ne correspondent pas aux **antigènes (agglutinogènes) des hématies du donneur**, sinon il y a **agglutination** (accident transfusionnel mortel). Pour le facteur Rhésus : un individu **$Rh^-$** ne doit jamais recevoir du sang **$Rh^+$** (risque d’immunisation puis d’accident grave lors d’une seconde transfusion ou d’une grossesse), alors qu’un receveur **$Rh^+$** peut recevoir du sang **$Rh^+$** ou **$Rh^-$**."
         }
       ]
     },

@@ -144,7 +144,54 @@
           "paragraphes": [
             "Le **métamorphisme régional** affecte de **vastes territoires** (des centaines de kilomètres) lors de la formation des chaînes de montagnes (collision de plaques) ou dans les zones de subduction. Il associe une **forte élévation de température** et une **forte pression orientée**.",
             "Les roches formées sont nettement **feuilletées** et s’ordonnent en séquences reflétant l’intensité croissante du métamorphisme. À partir d’une roche sédimentaire argileuse, on observe la série classique : **argile → schiste → micaschiste → gneiss**."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison des deux types de métamorphisme et de la séquence argileuse",
+            "headers": [
+              "Type / Roche",
+              "Facteur dominant",
+              "Contexte géologique",
+              "Structure / Texture caractéristique",
+              "Exemple ou présence au Sénégal"
+            ],
+            "rows": [
+              [
+                "**Métamorphisme de contact**",
+                "**Température ($T$)** très élevée, faible pression",
+                "Au contact d’une intrusion de **magma** (auréole métamorphique)",
+                "Recristallisation sans orientation préférentielle (cornéennes, marbre)",
+                "Bordures des massifs granitiques de Kédougou"
+              ],
+              [
+                "**Métamorphisme régional**",
+                "**Température ($T$) et Pression ($P$)** élevées simultanément",
+                "Zones de **convergence** et de formation de chaînes de montagnes",
+                "Orientation nette des minéraux en feuillets (**schistosité**, **foliation**)",
+                "Socle birrimien du Sénégal oriental (Kédougou-Kéniéba)"
+              ],
+              [
+                "**Schiste** (métamorphisme faible)",
+                "$T$ et $P$ modérées",
+                "Transformation d’une roche argileuse en profondeur",
+                "Débit facile en feuillets parallèles (**schistosité**), aspect soyeux",
+                "Formations schisteuses de la Falémé"
+              ],
+              [
+                "**Micaschiste** (moyen)",
+                "$T$ et $P$ moyennes à fortes",
+                "Enfouissement plus profond",
+                "Feuillets brillants riches en **micas** (biotite, muscovite) et quartz",
+                "Socle ancien du Sénégal oriental"
+              ],
+              [
+                "**Gneiss** (intense)",
+                "$T$ et $P$ très élevées (avant fusion)",
+                "Base des chaînes de montagnes",
+                "**Foliation** : alternance de lits clairs (quartz/feldspath) et lits sombres (micas)",
+                "Gneiss du socle précambrien (Kédougou)"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -183,6 +230,11 @@
           "type": "synthese",
           "titre": "SÉQUENCE RÉGIONALE D’UNE ARGILE (À CONNAÎTRE POUR LE BFEM)",
           "contenu": "Roche mère sédimentaire : **Argile** → (faible $T, P$) **Schiste** (feuilletage fin) → (moyenne $T, P$) **Micaschiste** (micas brillants visibles) → (forte $T, P$) **Gneiss** (rubans clairs et sombres = foliation)."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Insiste toujours sur un mot clé indispensable au BFEM : le métamorphisme est une transformation minéralogique et structurale qui se produit **à l’état solide** (sans fusion de la roche ! S’il y a fusion complète, on obtient un **magma** puis une roche **magmatique**). Sache classer par intensité croissante de métamorphisme la série argileuse : **Argile (sédimentaire) → Schiste → Micaschiste → Gneiss**."
         }
       ]
     }

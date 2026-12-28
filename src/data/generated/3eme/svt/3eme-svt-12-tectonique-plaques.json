@@ -149,7 +149,47 @@
             "Aux **frontières convergentes**, deux plaques se rapprochent. Deux cas se présentent :",
             "- **La subduction** : lorsqu’une plaque océanique (plus dense) rencontre une plaque continentale (ou une autre plaque océanique plus jeune), elle plonge et disparaît dans l’asthénosphère. Ce phénomène engendre une **fosse océanique**, des séismes profonds et un **volcanisme explosif** (ex. : la cordillère des Andes).",
             "- **La collision** : lorsque l’océan intermédiaire s’est totalement fermé, deux plaques continentales (trop légères pour plonger) s’affrontent, se plissent et s’épaississent pour former une **chaîne de montagnes** (ex. : l’Himalaya entre l’Inde et l’Eurasie, ou les Alpes entre l’Afrique et l’Europe)."
-          ]
+          ],
+          "tableau": {
+            "titre": "Les trois types de mouvements aux frontières des plaques lithosphériques",
+            "headers": [
+              "Type de frontière",
+              "Mouvement relatif",
+              "Reliefs et structures associés",
+              "Phénomènes géologiques majeurs",
+              "Exemple mondial"
+            ],
+            "rows": [
+              [
+                "**Divergence** (zone d’accrétion)",
+                "Écartement de deux plaques",
+                "**Dorsale médio-océanique** (rift central)",
+                "Volcanisme effusif (basalte), création de nouvelle lithosphère océanique, séismes superficiels",
+                "Dorsale médio-atlantique (ouverture entre Afrique et Amérique du Sud)"
+              ],
+              [
+                "**Convergence : subduction**",
+                "Plongement d’une plaque océanique dense sous une autre plaque",
+                "**Fosse océanique**, cordillère ou arc insulaire",
+                "Volcanisme explosif, séismes profonds (plan de Wadati-Benioff), disparition de lithosphère",
+                "Cordillère des Andes (plaque Nazca sous plaque sud-américaine)"
+              ],
+              [
+                "**Convergence : collision**",
+                "Affrontement de deux plaques continentales de même densité",
+                "**Chaîne de montagnes** élevée (plis, failles inverses)",
+                "Épaississement crustal, métamorphisme intense, séismes violents",
+                "Himalaya (plaque indienne contre plaque eurasiatique)"
+              ],
+              [
+                "**Coulissage** (faille transformante)",
+                "Glissement horizontal en sens opposé",
+                "Faille décrochante de grande longueur",
+                "Séismes superficiels très fréquents, sans création ni destruction de croûte",
+                "Faille de San Andreas (Californie)"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -187,6 +227,11 @@
           "type": "synthese",
           "titre": "BILAN DES 3 TYPES DE FRONTIÈRES DE PLAQUES",
           "contenu": "1) **Divergence** (dorsales) : écartement et création de lithosphère océanique. 2) **Convergence** : rapprochement avec **subduction** (destruction de lithosphère océanique, fosses, volcans) ou **collision** (formation de montagnes). 3) **Coulissage** : glissement latéral et séismes."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Ne confonds pas **croûte** et **lithosphère** : une plaque tectonique est constituée de **lithosphère** rigide (croûte + partie supérieure du manteau) qui repose sur l’**asthénosphère** plus ductile. Retiens que le moteur profond des déplacements est constitué par les **courants de convection** du manteau alimentés par la chaleur interne de la Terre. Au Sénégal, la complémentarité des côtes ouest-africaines et sud-américaines (arguments morphologique, paléontologique et pétrographique de **Wegener**) illustre l’ouverture de l’océan Atlantique."
         }
       ]
     }

@@ -152,6 +152,11 @@
           "type": "attention",
           "titre": "FOSSILE STRATIGRAPHIQUE VS FOSSILE DE FACIÈS",
           "contenu": "**Stratigraphique** = indique l’**ÂGE** (courte durée de vie, grande répartition : ammonites, trilobites, nummulites). **Faciès** = indique le **MILIEU** de dépôt (longue durée de vie : coraux, huîtres)."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Distingue avec précision **fossile stratigraphique** (permet de **dater** une couche : courte durée d’existence à l’échelle géologique + grande répartition géographique) et **fossile de faciès** (permet de reconstituer le **milieu de dépôt ancien** : longue durée d’existence + milieu de vie très strict, comme les coraux). En datation absolue, retiens que la quantité d’élément père est divisée par $2$ à chaque période $T$ : après $1T$ il reste $50\\,\\%$, après $2T$ il reste $25\\,\\%$, après $3T$ il reste $12{,}5\\,\\%$."
         }
       ]
     },
@@ -175,7 +180,47 @@
             "Le choix de l’élément radioactif dépend de l’âge estimé de l’échantillon :",
             "- Le **Carbone 14 ($^{14}\\text{C}$)** a une période courte ($T \\approx 5\\,730\\text{ ans}$) : il sert en archéologie et préhistoire pour dater des restes organiques (os, charbon de bois, coquillages d’amas coquilliers du Saloum) âgés de moins de **50 000 ans**.",
             "- Le couple **Potassium–Argon ($^{40}\\text{K}/^{40}\\text{Ar}$)** ou **Uranium–Plomb ($^{238}\\text{U}/^{206}\\text{Pb}$)** possède une période très longue (milliards d’années) : il permet de dater les roches volcaniques (comme les basaltes des Mamelles) et les roches très anciennes (socle de Kédougou, âge de la Terre)."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison entre chronologie relative et datation absolue (radiochronologie)",
+            "headers": [
+              "Méthode de datation",
+              "Principe utilisé",
+              "Résultat obtenu",
+              "Outils / Exemples clés",
+              "Limites ou conditions"
+            ],
+            "rows": [
+              [
+                "**Superposition** (relative)",
+                "Dans une série non déformée, une couche est plus jeune que celle qu’elle recouvre",
+                "Ordre chronologique (plus ancien / plus récent)",
+                "Strates sédimentaires du bassin sénégalais",
+                "Non valable si les couches ont été renversées par un pli"
+              ],
+              [
+                "**Recoupement & Inclusion** (relative)",
+                "Tout objet (faille, filon) qui en recoupe un autre lui est **postérieur** ; un fragment inclus est **antérieur**",
+                "Ordre chronologique des événements",
+                "Filon volcanique ou faille traversant des strates",
+                "Ne donne aucun âge chiffré en années"
+              ],
+              [
+                "**Identité paléontologique** (relative)",
+                "Deux strates contenant le même **fossile stratigraphique** ont le même âge",
+                "Corrélation d’âge à grande distance",
+                "Trilobites (Primaire), Ammonites (Secondaire), Nummulites (Tertiaire)",
+                "Exige un bon fossile stratigraphique (courte durée de vie, vaste répartition)"
+              ],
+              [
+                "**Datation absolue** (radiochronologie)",
+                "Décroissance radioactive d’un isotope père en élément fils selon sa **période $T$**",
+                "**Âge chiffré** en années (ou Ma)",
+                "Carbone 14 ($T = 5730\\,\\text{ans}$, $< 50\\,000\\,\\text{ans}$), Potassium-Argon, Uranium-Plomb",
+                "Nécessite un système clos et un chronomètre adapté à l’âge de l’échantillon"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [

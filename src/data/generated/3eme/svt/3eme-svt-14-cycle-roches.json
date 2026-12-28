@@ -116,7 +116,40 @@
           "paragraphes": [
             "Aucune de ces trois familles n’est définitive. À la surface de la Terre, toute roche exposée à la pluie, au vent et aux variations de température (chaleur diurne / fraîcheur nocturne) subit une **altération** chimique et une **érosion** mécanique qui la fragmentent en débris et en ions dissous.",
             "Inversement, en profondeur, les mouvements des plaques enfouissent les roches, les réchauffent, les compriment (métamorphisme) ou les font fondre (magmatisme) avant que de nouveaux mouvements tectoniques ne les ramènent un jour à la surface (**surrection**)."
-          ]
+          ],
+          "tableau": {
+            "titre": "Les trois grandes familles de roches et leurs transformations dans le cycle géologique",
+            "headers": [
+              "Famille de roches",
+              "Mode de formation",
+              "Moteur énergétique principal",
+              "Exemples classiques (et au Sénégal)",
+              "Évolution possible dans le cycle"
+            ],
+            "rows": [
+              [
+                "**Roches magmatiques** (plutoniques et volcaniques)",
+                "Refroidissement et solidification d’un **magma** (en profondeur ou en surface)",
+                "Énergie **interne** de la Terre",
+                "Granite (Kédougou), **basalte** (presqu’île du Cap-Vert, îles de la Madeleine, Mamelles)",
+                "Érosion → sédiments, ou enfouissement → roche métamorphique"
+              ],
+              [
+                "**Roches sédimentaires**",
+                "Érosion, transport, dépôt (**sédimentation**) puis **diagenèse** (compaction + cimentation)",
+                "Énergie **externe** (Soleil, eau, vent, gravité)",
+                "Calcaires de Bargny/Rufisque, grès, sables côtiers, **phosphates de Taïba/Thiès**",
+                "Érosion directe, ou enfouissement ($T, P$) → roche métamorphique"
+              ],
+              [
+                "**Roches métamorphiques**",
+                "Transformation **à l’état solide** d’une roche préexistante sous forte $T$ et/ou $P$",
+                "Énergie **interne** (tectonique, géothermie)",
+                "Schiste, micaschiste, gneiss, marbre (socle de Kédougou)",
+                "Exhumation + érosion → sédiments, ou fusion partielle/totale → magma"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -188,6 +221,11 @@
           "type": "synthese",
           "titre": "LES 4 GRANDS PROCESSUS DU CYCLE",
           "contenu": "1) **Érosion + Diagenèse** → Roches sédimentaires. 2) **Enfouissement + Métamorphisme** ($T, P$ à l’état solide) → Roches métamorphiques. 3) **Fusion (Anatexie)** → Magma. 4) **Refroidissement + Cristallisation** → Roches magmatiques."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Le cycle des roches n’est **pas un cercle unique obligatoire** : une roche magmatique peut être directement érodée en roche sédimentaire sans passer par le métamorphisme, et une roche sédimentaire peut être érodée à nouveau pour donner une autre roche sédimentaire. Ne confonds jamais **diagenèse** (transformation d’un sédiment meuble en roche sédimentaire cohérente à faible $T$ et $P$) et **métamorphisme** (transformation à l’état solide à fortes $T$ et $P$)."
         }
       ]
     }

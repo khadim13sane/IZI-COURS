@@ -147,7 +147,54 @@
           "paragraphes": [
             "La **sérothérapie** consiste à injecter un **sérum** contenant des **anticorps spécifiques déjà fabriqués** (issus d’un animal immunisé ou d’un donneur humain). Elle apporte une immunité **passive**, **curative** (utilisée en urgence lorsque la maladie est déclarée ou le risque immédiat, ex. tétanos, rage, morsure de serpent), **immédiate**, mais **temporaire** (2 à 3 semaines) et **sans mémoire immunitaire**.",
             "Lorsque le patient blessé n’est pas vacciné (par exemple après une blessure souillée par de la terre exposant au tétanos), le médecin pratique une **sérovaccination** : il injecte simultanément (en deux points différents du corps) du **sérum** pour une protection immédiate et du **vaccin** pour déclencher une protection active durable."
-          ]
+          ],
+          "tableau": {
+            "titre": "Comparaison des grands moyens d’aide à la réponse immunitaire",
+            "headers": [
+              "Méthode",
+              "Nature / Principe",
+              "Action préventive ou curative",
+              "Délai et durée d’efficacité",
+              "Exemple au Sénégal"
+            ],
+            "rows": [
+              [
+                "**Asepsie**",
+                "Empêcher tout microbe d’entrer (stérilisation, lavage des mains)",
+                "**Préventive**",
+                "Immédiate (pendant l’acte)",
+                "Stérilisation des instruments en bloc opératoire"
+              ],
+              [
+                "**Antisepsie**",
+                "Détruire les microbes sur une plaie (alcool, Bétadine, Dakin)",
+                "**Curative locale**",
+                "Immédiate et ponctuelle",
+                "Désinfection d’une coupure après un match"
+              ],
+              [
+                "**Vaccination**",
+                "Injecter un antigène atténué pour créer une **mémoire immunitaire**",
+                "**Préventive**",
+                "Action lente (semaines), **durable** (années + rappels)",
+                "PEV : BCG, DTCoq, Rougeole, Fièvre jaune, Hépatite B"
+              ],
+              [
+                "**Sérothérapie**",
+                "Injecter des **anticorps déjà prêts** (immunité passive)",
+                "**Curative d’urgence**",
+                "Action **immédiate**, courte durée (2 à 3 semaines)",
+                "Sérum antitétanique ou antivenimeux"
+              ],
+              [
+                "**Antibiotiques**",
+                "Médicaments détruisant uniquement les **bactéries**",
+                "**Curative**",
+                "Rapide (quelques jours sur prescription)",
+                "Amoxicilline choisie grâce à un **antibiogramme**"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -185,6 +232,11 @@
           "type": "attention",
           "titre": "LES ANTIBIOTIQUES, C’EST UNIQUEMENT CONTRE LES BACTÉRIES !",
           "contenu": "Prendre de l’amoxicilline ou tout autre antibiotique contre une grippe ou un rhume (maladies virales) est totalement inutile, fatigue l’organisme et favorise l’apparition de bactéries multirésistantes."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Ne confonds jamais **vaccin** (préventif, immunité active durable par mémoire immunitaire) et **sérum** (curatif d’urgence, immunité passive immédiate mais temporaire). Attention aussi au piège classique : les **antibiotiques** sont totalement **inefficaces contre les virus** (grippe, VIH, rougeole) ; ils n’agissent que sur les **bactéries**. Sur un **antibiogramme**, l’antibiotique le plus efficace est celui entouré de la plus grande **auréole d’inhibition** (zone sans bactéries)."
         }
       ]
     }

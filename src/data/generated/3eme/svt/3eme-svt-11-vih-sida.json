@@ -148,7 +148,40 @@
           "paragraphes": [
             "3. **Le stade sida déclaré** : au bout de plusieurs années sans traitement, le taux de lymphocytes T4 chute sous le seuil critique de **$200\\text{ LT4/mm}^3$** de sang (contre $800$ à $1200/\\text{mm}^3$ chez une personne saine). Parallèlement, la charge virale explose.",
             "Le système immunitaire étant effondré, des **maladies opportunistes** profitent de cette faiblesse pour se développer : tuberculose pulmonaire, pneumocystose, candidoses buccales, diarrhées chroniques, zona étendu ou sarcome de Kaposi. Ce sont ces maladies opportunistes qui menacent la vie du malade en l’absence de soins."
-          ]
+          ],
+          "tableau": {
+            "titre": "Évolution comparée des trois phases de l’infection par le VIH (en l’absence de traitement ARV)",
+            "headers": [
+              "Phase de l’infection",
+              "Durée moyenne",
+              "Évolution des lymphocytes $T_4$",
+              "Charge virale et anticorps anti-VIH",
+              "Signes cliniques"
+            ],
+            "rows": [
+              [
+                "**1. Primo-infection**",
+                "Quelques semaines",
+                "Baisse transitoire puis remontée partielle",
+                "Pic viral élevé ; apparition des anticorps (**séroconversion**)",
+                "Symptômes grippaux discrets (fièvre, fatigue, ganglions) ou aucun signe"
+              ],
+              [
+                "**2. Phase asymptomatique**",
+                "Plusieurs années (5 à 10 ans)",
+                "Diminution lente et progressive (de $1000$ vers $200/\\text{mm}^3$)",
+                "Virus présent et actif ; **séropositivité** détectable par test",
+                "Aucun signe apparent, mais la personne peut **transmettre le VIH**"
+              ],
+              [
+                "**3. Stade sida déclaré**",
+                "Variable sans traitement",
+                "Effondrement ($< 200\\,LT_4/\\text{mm}^3$)",
+                "Charge virale très élevée ; effondrement immunitaire",
+                "Apparition de **maladies opportunistes** (tuberculose, mycoses, pneumonies)"
+              ]
+            ]
+          }
         }
       ],
       "encadres_svt": [
@@ -186,6 +219,11 @@
           "type": "synthese",
           "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : DÉPISTAGE, ARV ET SOLIDARITÉ",
           "contenu": "Grâce à la politique nationale de gratuité des ARV et au travail du CNLS, vivre avec le VIH au Sénégal permet aujourd’hui une espérance de vie normale à condition de se faire dépister tôt et de prendre son traitement chaque jour. Rejeter ou discriminer une personne séropositive est injustifié scientifiquement et freine le dépistage."
+        },
+        {
+          "type": "attention",
+          "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+          "contenu": "Distingue bien **séropositif au VIH** (porteur du virus possédant des anticorps anti-VIH dans son sang, souvent sans symptômes) et **malade du sida** (stade avancé d’immunodéficience avec maladies opportunistes). Explique toujours le mécanisme central : le VIH détruit les **lymphocytes $T_4$**, qui sont les « chefs d’orchestre » indispensables à l’activation des lymphocytes B et $T_8$. Rappelle les **3 seules voies de transmission** (sexuelle, sanguine, mère-enfant) : ni les moustiques, ni le partage d’un repas (*bol de thiéboudienne*), ni la poignée de main ne transmettent le VIH."
         }
       ]
     }

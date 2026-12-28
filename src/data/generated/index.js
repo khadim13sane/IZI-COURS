@@ -42143,7 +42143,47 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Pour déterminer le groupe sanguin d’un individu au laboratoire, on mélange une goutte de son sang avec trois **sérums-tests** connus : sérum **anti-A**, sérum **anti-B** et sérum **anti-AB**. Si les hématies portent l’antigène correspondant au sérum-test, il se forme des petits grumeaux visibles à l’œil nu : c’est l’**agglutination**.",
               "Ainsi : agglutination uniquement avec anti-A (et anti-AB) → **groupe A** ; uniquement avec anti-B (et anti-AB) → **groupe B** ; avec tous les sérums → **groupe AB** ; aucune agglutination avec aucun sérum → **groupe O**."
-            ]
+            ],
+            "tableau": {
+              "titre": "Détermination des groupes sanguins dans le système ABO et compatibilité transfusionnelle",
+              "headers": [
+                "Groupe sanguin",
+                "Agglutinogène (sur les hématies)",
+                "Agglutinine (dans le plasma)",
+                "Agglutination avec sérums-tests (Anti-A / Anti-B)",
+                "Peut recevoir de"
+              ],
+              "rows": [
+                [
+                  "**Groupe A**",
+                  "Antigène **A**",
+                  "Anticorps **anti-B**",
+                  "Anti-A : **oui** · Anti-B : non",
+                  "A, O"
+                ],
+                [
+                  "**Groupe B**",
+                  "Antigène **B**",
+                  "Anticorps **anti-A**",
+                  "Anti-A : non · Anti-B : **oui**",
+                  "B, O"
+                ],
+                [
+                  "**Groupe AB** (receveur universel)",
+                  "Antigènes **A et B**",
+                  "**Aucun**",
+                  "Anti-A : **oui** · Anti-B : **oui**",
+                  "A, B, AB, O"
+                ],
+                [
+                  "**Groupe O** (donneur universel)",
+                  "**Aucun**",
+                  "Anticorps **anti-A et anti-B**",
+                  "Anti-A : non · Anti-B : non",
+                  "O uniquement"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -42181,6 +42221,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "attention",
             "titre": "PRÉVENTION CHEZ LA FEMME ENCEINTE Rh−",
             "contenu": "Si une femme $\\text{Rh}^-$ porte un fœtus $\\text{Rh}^+$, le passage d’hématies fœtales lors de l’accouchement peut provoquer la fabrication d’anticorps anti-Rhésus dangereux pour une grossesse suivante. Un suivi prénatal et une injection préventive d’anticorps anti-D protègent totalement les futurs bébés."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Lors d’une transfusion sanguine, vérifie toujours que les **anticorps (agglutinines) du receveur** ne correspondent pas aux **antigènes (agglutinogènes) des hématies du donneur**, sinon il y a **agglutination** (accident transfusionnel mortel). Pour le facteur Rhésus : un individu **$Rh^-$** ne doit jamais recevoir du sang **$Rh^+$** (risque d’immunisation puis d’accident grave lors d’une seconde transfusion ou d’une grossesse), alors qu’un receveur **$Rh^+$** peut recevoir du sang **$Rh^+$** ou **$Rh^-$**."
           }
         ]
       },
@@ -42640,7 +42685,54 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "La **sérothérapie** consiste à injecter un **sérum** contenant des **anticorps spécifiques déjà fabriqués** (issus d’un animal immunisé ou d’un donneur humain). Elle apporte une immunité **passive**, **curative** (utilisée en urgence lorsque la maladie est déclarée ou le risque immédiat, ex. tétanos, rage, morsure de serpent), **immédiate**, mais **temporaire** (2 à 3 semaines) et **sans mémoire immunitaire**.",
               "Lorsque le patient blessé n’est pas vacciné (par exemple après une blessure souillée par de la terre exposant au tétanos), le médecin pratique une **sérovaccination** : il injecte simultanément (en deux points différents du corps) du **sérum** pour une protection immédiate et du **vaccin** pour déclencher une protection active durable."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison des grands moyens d’aide à la réponse immunitaire",
+              "headers": [
+                "Méthode",
+                "Nature / Principe",
+                "Action préventive ou curative",
+                "Délai et durée d’efficacité",
+                "Exemple au Sénégal"
+              ],
+              "rows": [
+                [
+                  "**Asepsie**",
+                  "Empêcher tout microbe d’entrer (stérilisation, lavage des mains)",
+                  "**Préventive**",
+                  "Immédiate (pendant l’acte)",
+                  "Stérilisation des instruments en bloc opératoire"
+                ],
+                [
+                  "**Antisepsie**",
+                  "Détruire les microbes sur une plaie (alcool, Bétadine, Dakin)",
+                  "**Curative locale**",
+                  "Immédiate et ponctuelle",
+                  "Désinfection d’une coupure après un match"
+                ],
+                [
+                  "**Vaccination**",
+                  "Injecter un antigène atténué pour créer une **mémoire immunitaire**",
+                  "**Préventive**",
+                  "Action lente (semaines), **durable** (années + rappels)",
+                  "PEV : BCG, DTCoq, Rougeole, Fièvre jaune, Hépatite B"
+                ],
+                [
+                  "**Sérothérapie**",
+                  "Injecter des **anticorps déjà prêts** (immunité passive)",
+                  "**Curative d’urgence**",
+                  "Action **immédiate**, courte durée (2 à 3 semaines)",
+                  "Sérum antitétanique ou antivenimeux"
+                ],
+                [
+                  "**Antibiotiques**",
+                  "Médicaments détruisant uniquement les **bactéries**",
+                  "**Curative**",
+                  "Rapide (quelques jours sur prescription)",
+                  "Amoxicilline choisie grâce à un **antibiogramme**"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -42678,6 +42770,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "attention",
             "titre": "LES ANTIBIOTIQUES, C’EST UNIQUEMENT CONTRE LES BACTÉRIES !",
             "contenu": "Prendre de l’amoxicilline ou tout autre antibiotique contre une grippe ou un rhume (maladies virales) est totalement inutile, fatigue l’organisme et favorise l’apparition de bactéries multirésistantes."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Ne confonds jamais **vaccin** (préventif, immunité active durable par mémoire immunitaire) et **sérum** (curatif d’urgence, immunité passive immédiate mais temporaire). Attention aussi au piège classique : les **antibiotiques** sont totalement **inefficaces contre les virus** (grippe, VIH, rougeole) ; ils n’agissent que sur les **bactéries**. Sur un **antibiogramme**, l’antibiotique le plus efficace est celui entouré de la plus grande **auréole d’inhibition** (zone sans bactéries)."
           }
         ]
       }
@@ -43113,7 +43210,40 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "3. **Le stade sida déclaré** : au bout de plusieurs années sans traitement, le taux de lymphocytes T4 chute sous le seuil critique de **$200\\text{ LT4/mm}^3$** de sang (contre $800$ à $1200/\\text{mm}^3$ chez une personne saine). Parallèlement, la charge virale explose.",
               "Le système immunitaire étant effondré, des **maladies opportunistes** profitent de cette faiblesse pour se développer : tuberculose pulmonaire, pneumocystose, candidoses buccales, diarrhées chroniques, zona étendu ou sarcome de Kaposi. Ce sont ces maladies opportunistes qui menacent la vie du malade en l’absence de soins."
-            ]
+            ],
+            "tableau": {
+              "titre": "Évolution comparée des trois phases de l’infection par le VIH (en l’absence de traitement ARV)",
+              "headers": [
+                "Phase de l’infection",
+                "Durée moyenne",
+                "Évolution des lymphocytes $T_4$",
+                "Charge virale et anticorps anti-VIH",
+                "Signes cliniques"
+              ],
+              "rows": [
+                [
+                  "**1. Primo-infection**",
+                  "Quelques semaines",
+                  "Baisse transitoire puis remontée partielle",
+                  "Pic viral élevé ; apparition des anticorps (**séroconversion**)",
+                  "Symptômes grippaux discrets (fièvre, fatigue, ganglions) ou aucun signe"
+                ],
+                [
+                  "**2. Phase asymptomatique**",
+                  "Plusieurs années (5 à 10 ans)",
+                  "Diminution lente et progressive (de $1000$ vers $200/\\text{mm}^3$)",
+                  "Virus présent et actif ; **séropositivité** détectable par test",
+                  "Aucun signe apparent, mais la personne peut **transmettre le VIH**"
+                ],
+                [
+                  "**3. Stade sida déclaré**",
+                  "Variable sans traitement",
+                  "Effondrement ($< 200\\,LT_4/\\text{mm}^3$)",
+                  "Charge virale très élevée ; effondrement immunitaire",
+                  "Apparition de **maladies opportunistes** (tuberculose, mycoses, pneumonies)"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -43151,6 +43281,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : DÉPISTAGE, ARV ET SOLIDARITÉ",
             "contenu": "Grâce à la politique nationale de gratuité des ARV et au travail du CNLS, vivre avec le VIH au Sénégal permet aujourd’hui une espérance de vie normale à condition de se faire dépister tôt et de prendre son traitement chaque jour. Rejeter ou discriminer une personne séropositive est injustifié scientifiquement et freine le dépistage."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Distingue bien **séropositif au VIH** (porteur du virus possédant des anticorps anti-VIH dans son sang, souvent sans symptômes) et **malade du sida** (stade avancé d’immunodéficience avec maladies opportunistes). Explique toujours le mécanisme central : le VIH détruit les **lymphocytes $T_4$**, qui sont les « chefs d’orchestre » indispensables à l’activation des lymphocytes B et $T_8$. Rappelle les **3 seules voies de transmission** (sexuelle, sanguine, mère-enfant) : ni les moustiques, ni le partage d’un repas (*bol de thiéboudienne*), ni la poignée de main ne transmettent le VIH."
           }
         ]
       }
@@ -43586,7 +43721,47 @@ export const GENERATED_CHAPTERS_RAW = [
               "Aux **frontières convergentes**, deux plaques se rapprochent. Deux cas se présentent :",
               "- **La subduction** : lorsqu’une plaque océanique (plus dense) rencontre une plaque continentale (ou une autre plaque océanique plus jeune), elle plonge et disparaît dans l’asthénosphère. Ce phénomène engendre une **fosse océanique**, des séismes profonds et un **volcanisme explosif** (ex. : la cordillère des Andes).",
               "- **La collision** : lorsque l’océan intermédiaire s’est totalement fermé, deux plaques continentales (trop légères pour plonger) s’affrontent, se plissent et s’épaississent pour former une **chaîne de montagnes** (ex. : l’Himalaya entre l’Inde et l’Eurasie, ou les Alpes entre l’Afrique et l’Europe)."
-            ]
+            ],
+            "tableau": {
+              "titre": "Les trois types de mouvements aux frontières des plaques lithosphériques",
+              "headers": [
+                "Type de frontière",
+                "Mouvement relatif",
+                "Reliefs et structures associés",
+                "Phénomènes géologiques majeurs",
+                "Exemple mondial"
+              ],
+              "rows": [
+                [
+                  "**Divergence** (zone d’accrétion)",
+                  "Écartement de deux plaques",
+                  "**Dorsale médio-océanique** (rift central)",
+                  "Volcanisme effusif (basalte), création de nouvelle lithosphère océanique, séismes superficiels",
+                  "Dorsale médio-atlantique (ouverture entre Afrique et Amérique du Sud)"
+                ],
+                [
+                  "**Convergence : subduction**",
+                  "Plongement d’une plaque océanique dense sous une autre plaque",
+                  "**Fosse océanique**, cordillère ou arc insulaire",
+                  "Volcanisme explosif, séismes profonds (plan de Wadati-Benioff), disparition de lithosphère",
+                  "Cordillère des Andes (plaque Nazca sous plaque sud-américaine)"
+                ],
+                [
+                  "**Convergence : collision**",
+                  "Affrontement de deux plaques continentales de même densité",
+                  "**Chaîne de montagnes** élevée (plis, failles inverses)",
+                  "Épaississement crustal, métamorphisme intense, séismes violents",
+                  "Himalaya (plaque indienne contre plaque eurasiatique)"
+                ],
+                [
+                  "**Coulissage** (faille transformante)",
+                  "Glissement horizontal en sens opposé",
+                  "Faille décrochante de grande longueur",
+                  "Séismes superficiels très fréquents, sans création ni destruction de croûte",
+                  "Faille de San Andreas (Californie)"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -43624,6 +43799,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "BILAN DES 3 TYPES DE FRONTIÈRES DE PLAQUES",
             "contenu": "1) **Divergence** (dorsales) : écartement et création de lithosphère océanique. 2) **Convergence** : rapprochement avec **subduction** (destruction de lithosphère océanique, fosses, volcans) ou **collision** (formation de montagnes). 3) **Coulissage** : glissement latéral et séismes."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Ne confonds pas **croûte** et **lithosphère** : une plaque tectonique est constituée de **lithosphère** rigide (croûte + partie supérieure du manteau) qui repose sur l’**asthénosphère** plus ductile. Retiens que le moteur profond des déplacements est constitué par les **courants de convection** du manteau alimentés par la chaleur interne de la Terre. Au Sénégal, la complémentarité des côtes ouest-africaines et sud-américaines (arguments morphologique, paléontologique et pétrographique de **Wegener**) illustre l’ouverture de l’océan Atlantique."
           }
         ]
       }
@@ -44054,7 +44234,54 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Le **métamorphisme régional** affecte de **vastes territoires** (des centaines de kilomètres) lors de la formation des chaînes de montagnes (collision de plaques) ou dans les zones de subduction. Il associe une **forte élévation de température** et une **forte pression orientée**.",
               "Les roches formées sont nettement **feuilletées** et s’ordonnent en séquences reflétant l’intensité croissante du métamorphisme. À partir d’une roche sédimentaire argileuse, on observe la série classique : **argile → schiste → micaschiste → gneiss**."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison des deux types de métamorphisme et de la séquence argileuse",
+              "headers": [
+                "Type / Roche",
+                "Facteur dominant",
+                "Contexte géologique",
+                "Structure / Texture caractéristique",
+                "Exemple ou présence au Sénégal"
+              ],
+              "rows": [
+                [
+                  "**Métamorphisme de contact**",
+                  "**Température ($T$)** très élevée, faible pression",
+                  "Au contact d’une intrusion de **magma** (auréole métamorphique)",
+                  "Recristallisation sans orientation préférentielle (cornéennes, marbre)",
+                  "Bordures des massifs granitiques de Kédougou"
+                ],
+                [
+                  "**Métamorphisme régional**",
+                  "**Température ($T$) et Pression ($P$)** élevées simultanément",
+                  "Zones de **convergence** et de formation de chaînes de montagnes",
+                  "Orientation nette des minéraux en feuillets (**schistosité**, **foliation**)",
+                  "Socle birrimien du Sénégal oriental (Kédougou-Kéniéba)"
+                ],
+                [
+                  "**Schiste** (métamorphisme faible)",
+                  "$T$ et $P$ modérées",
+                  "Transformation d’une roche argileuse en profondeur",
+                  "Débit facile en feuillets parallèles (**schistosité**), aspect soyeux",
+                  "Formations schisteuses de la Falémé"
+                ],
+                [
+                  "**Micaschiste** (moyen)",
+                  "$T$ et $P$ moyennes à fortes",
+                  "Enfouissement plus profond",
+                  "Feuillets brillants riches en **micas** (biotite, muscovite) et quartz",
+                  "Socle ancien du Sénégal oriental"
+                ],
+                [
+                  "**Gneiss** (intense)",
+                  "$T$ et $P$ très élevées (avant fusion)",
+                  "Base des chaînes de montagnes",
+                  "**Foliation** : alternance de lits clairs (quartz/feldspath) et lits sombres (micas)",
+                  "Gneiss du socle précambrien (Kédougou)"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -44093,6 +44320,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "SÉQUENCE RÉGIONALE D’UNE ARGILE (À CONNAÎTRE POUR LE BFEM)",
             "contenu": "Roche mère sédimentaire : **Argile** → (faible $T, P$) **Schiste** (feuilletage fin) → (moyenne $T, P$) **Micaschiste** (micas brillants visibles) → (forte $T, P$) **Gneiss** (rubans clairs et sombres = foliation)."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Insiste toujours sur un mot clé indispensable au BFEM : le métamorphisme est une transformation minéralogique et structurale qui se produit **à l’état solide** (sans fusion de la roche ! S’il y a fusion complète, on obtient un **magma** puis une roche **magmatique**). Sache classer par intensité croissante de métamorphisme la série argileuse : **Argile (sédimentaire) → Schiste → Micaschiste → Gneiss**."
           }
         ]
       }
@@ -44495,7 +44727,40 @@ export const GENERATED_CHAPTERS_RAW = [
             "paragraphes": [
               "Aucune de ces trois familles n’est définitive. À la surface de la Terre, toute roche exposée à la pluie, au vent et aux variations de température (chaleur diurne / fraîcheur nocturne) subit une **altération** chimique et une **érosion** mécanique qui la fragmentent en débris et en ions dissous.",
               "Inversement, en profondeur, les mouvements des plaques enfouissent les roches, les réchauffent, les compriment (métamorphisme) ou les font fondre (magmatisme) avant que de nouveaux mouvements tectoniques ne les ramènent un jour à la surface (**surrection**)."
-            ]
+            ],
+            "tableau": {
+              "titre": "Les trois grandes familles de roches et leurs transformations dans le cycle géologique",
+              "headers": [
+                "Famille de roches",
+                "Mode de formation",
+                "Moteur énergétique principal",
+                "Exemples classiques (et au Sénégal)",
+                "Évolution possible dans le cycle"
+              ],
+              "rows": [
+                [
+                  "**Roches magmatiques** (plutoniques et volcaniques)",
+                  "Refroidissement et solidification d’un **magma** (en profondeur ou en surface)",
+                  "Énergie **interne** de la Terre",
+                  "Granite (Kédougou), **basalte** (presqu’île du Cap-Vert, îles de la Madeleine, Mamelles)",
+                  "Érosion → sédiments, ou enfouissement → roche métamorphique"
+                ],
+                [
+                  "**Roches sédimentaires**",
+                  "Érosion, transport, dépôt (**sédimentation**) puis **diagenèse** (compaction + cimentation)",
+                  "Énergie **externe** (Soleil, eau, vent, gravité)",
+                  "Calcaires de Bargny/Rufisque, grès, sables côtiers, **phosphates de Taïba/Thiès**",
+                  "Érosion directe, ou enfouissement ($T, P$) → roche métamorphique"
+                ],
+                [
+                  "**Roches métamorphiques**",
+                  "Transformation **à l’état solide** d’une roche préexistante sous forte $T$ et/ou $P$",
+                  "Énergie **interne** (tectonique, géothermie)",
+                  "Schiste, micaschiste, gneiss, marbre (socle de Kédougou)",
+                  "Exhumation + érosion → sédiments, ou fusion partielle/totale → magma"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
@@ -44567,6 +44832,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "synthese",
             "titre": "LES 4 GRANDS PROCESSUS DU CYCLE",
             "contenu": "1) **Érosion + Diagenèse** → Roches sédimentaires. 2) **Enfouissement + Métamorphisme** ($T, P$ à l’état solide) → Roches métamorphiques. 3) **Fusion (Anatexie)** → Magma. 4) **Refroidissement + Cristallisation** → Roches magmatiques."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Le cycle des roches n’est **pas un cercle unique obligatoire** : une roche magmatique peut être directement érodée en roche sédimentaire sans passer par le métamorphisme, et une roche sédimentaire peut être érodée à nouveau pour donner une autre roche sédimentaire. Ne confonds jamais **diagenèse** (transformation d’un sédiment meuble en roche sédimentaire cohérente à faible $T$ et $P$) et **métamorphisme** (transformation à l’état solide à fortes $T$ et $P$)."
           }
         ]
       }
@@ -45005,6 +45275,11 @@ export const GENERATED_CHAPTERS_RAW = [
             "type": "attention",
             "titre": "FOSSILE STRATIGRAPHIQUE VS FOSSILE DE FACIÈS",
             "contenu": "**Stratigraphique** = indique l’**ÂGE** (courte durée de vie, grande répartition : ammonites, trilobites, nummulites). **Faciès** = indique le **MILIEU** de dépôt (longue durée de vie : coraux, huîtres)."
+          },
+          {
+            "type": "attention",
+            "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
+            "contenu": "Distingue avec précision **fossile stratigraphique** (permet de **dater** une couche : courte durée d’existence à l’échelle géologique + grande répartition géographique) et **fossile de faciès** (permet de reconstituer le **milieu de dépôt ancien** : longue durée d’existence + milieu de vie très strict, comme les coraux). En datation absolue, retiens que la quantité d’élément père est divisée par $2$ à chaque période $T$ : après $1T$ il reste $50\\,\\%$, après $2T$ il reste $25\\,\\%$, après $3T$ il reste $12{,}5\\,\\%$."
           }
         ]
       },
@@ -45028,7 +45303,47 @@ export const GENERATED_CHAPTERS_RAW = [
               "Le choix de l’élément radioactif dépend de l’âge estimé de l’échantillon :",
               "- Le **Carbone 14 ($^{14}\\text{C}$)** a une période courte ($T \\approx 5\\,730\\text{ ans}$) : il sert en archéologie et préhistoire pour dater des restes organiques (os, charbon de bois, coquillages d’amas coquilliers du Saloum) âgés de moins de **50 000 ans**.",
               "- Le couple **Potassium–Argon ($^{40}\\text{K}/^{40}\\text{Ar}$)** ou **Uranium–Plomb ($^{238}\\text{U}/^{206}\\text{Pb}$)** possède une période très longue (milliards d’années) : il permet de dater les roches volcaniques (comme les basaltes des Mamelles) et les roches très anciennes (socle de Kédougou, âge de la Terre)."
-            ]
+            ],
+            "tableau": {
+              "titre": "Comparaison entre chronologie relative et datation absolue (radiochronologie)",
+              "headers": [
+                "Méthode de datation",
+                "Principe utilisé",
+                "Résultat obtenu",
+                "Outils / Exemples clés",
+                "Limites ou conditions"
+              ],
+              "rows": [
+                [
+                  "**Superposition** (relative)",
+                  "Dans une série non déformée, une couche est plus jeune que celle qu’elle recouvre",
+                  "Ordre chronologique (plus ancien / plus récent)",
+                  "Strates sédimentaires du bassin sénégalais",
+                  "Non valable si les couches ont été renversées par un pli"
+                ],
+                [
+                  "**Recoupement & Inclusion** (relative)",
+                  "Tout objet (faille, filon) qui en recoupe un autre lui est **postérieur** ; un fragment inclus est **antérieur**",
+                  "Ordre chronologique des événements",
+                  "Filon volcanique ou faille traversant des strates",
+                  "Ne donne aucun âge chiffré en années"
+                ],
+                [
+                  "**Identité paléontologique** (relative)",
+                  "Deux strates contenant le même **fossile stratigraphique** ont le même âge",
+                  "Corrélation d’âge à grande distance",
+                  "Trilobites (Primaire), Ammonites (Secondaire), Nummulites (Tertiaire)",
+                  "Exige un bon fossile stratigraphique (courte durée de vie, vaste répartition)"
+                ],
+                [
+                  "**Datation absolue** (radiochronologie)",
+                  "Décroissance radioactive d’un isotope père en élément fils selon sa **période $T$**",
+                  "**Âge chiffré** en années (ou Ma)",
+                  "Carbone 14 ($T = 5730\\,\\text{ans}$, $< 50\\,000\\,\\text{ans}$), Potassium-Argon, Uranium-Plomb",
+                  "Nécessite un système clos et un chronomètre adapté à l’âge de l’échantillon"
+                ]
+              ]
+            }
           }
         ],
         "encadres_svt": [
