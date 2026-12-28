@@ -212,7 +212,7 @@ export function renderAssistantPageView(store, params = {}) {
                     ? '<span class="badge badge-violet">Pass Admin</span>'
                     : passUnlimited
                       ? '<span class="badge badge-success">Pass Daradji</span>'
-                      : '<a href="#/?ancre=bloc-tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>'
+                      : '<a href="#/tarifs" id="assistant-credits-btn" class="btn btn-coral btn-sm">+ Crédits</a>'
                 }
               </div>
             </header>

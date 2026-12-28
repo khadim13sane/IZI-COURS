@@ -6,16 +6,11 @@ import { escapeHtml } from '../utils/dom.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import {
-  getCurrentUser,
   isCloudPassActive,
   getPassRenewalInfo,
   formatPassDate,
-  getCachedCloudFeatured,
-  startPassCheckout,
-  passCheckoutMessage,
-  refreshActiveSubscription
+  getCachedCloudFeatured
 } from '../lib/cloud.js';
-import { openAuthModal } from '../components/authModal.js';
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -112,16 +107,6 @@ function getExamCountdownInfo(classId) {
     daysLeft,
     targetYear: target.getFullYear()
   };
-}
-
-/** Ligne sous les boutons de paiement : renouvellement anticipé si un Pass est en cours. */
-function passReassureText() {
-  const info = getPassRenewalInfo();
-  if (!info.active || isAdminBypassActive()) return 'Activation immédiate · Sans abonnement automatique';
-  if (info.canRenew) {
-    return `Renouvelle maintenant : ton nouveau Pass commencera le ${formatPassDate(info.expiresAt)}, aucun jour perdu.`;
-  }
-  return `Tu pourras renouveler ton Pass à partir du ${formatPassDate(info.renewableFrom)}.`;
 }
 
 export function renderHomeView(store) {
@@ -378,70 +363,22 @@ export function renderHomeView(store) {
           <p class="pr-subtitle">Commence gratuitement, ou active le Pass Daradji sans engagement ni renouvellement automatique.</p>
         </header>
 
-        <div class="pr-grid">
-          <article class="pr-card">
-            <span class="pr-badge pr-badge--free">Découverte</span>
-            <div class="pr-head">
-              <h3 class="pr-plan-name">Gratuit</h3>
-              <p class="pr-plan-desc">Pour découvrir DaradjiSN et réviser l’essentiel.</p>
-            </div>
-            <div class="pr-price">
-              <span class="pr-amount">0 FCFA</span>
-              <span class="pr-period">Accès libre</span>
-            </div>
-            <div class="pr-slot" aria-hidden="true"></div>
-            <ul class="pr-features">
-              <li>Cours essentiels (6ème à Terminale)</li>
-              <li>Fiches mémo et lexique</li>
-              <li>1 quiz rapide (5 questions) par chapitre</li>
-              <li>Mode hors ligne limité</li>
-            </ul>
-            <div class="pr-actions">
-              <a href="#choisis-ta-classe" class="pr-btn pr-btn--outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
-            </div>
-          </article>
-
-          <article class="pr-card pr-card--featured">
-            <div class="pr-badge-row">
-              <span class="pr-badge pr-badge--pass">Recommandé · BFEM &amp; BAC</span>
-              ${
-                isAdminBypassActive()
-                  ? '<span class="pr-badge pr-badge--ok">Actif (Mode Admin)</span>'
-                  : isCloudPassActive()
-                    ? `<span class="pr-badge pr-badge--ok">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
-                    : ''
-              }
-            </div>
-            <div class="pr-head">
-              <h3 class="pr-plan-name">Pass Daradji</h3>
-              <p class="pr-plan-desc">Tout débloquer, sans engagement ni renouvellement automatique.</p>
-            </div>
-            <div class="pr-price">
-              <span class="pr-amount" id="pass-price-display">2 000 FCFA</span>
-              <span class="pr-period" id="pass-period-display">par mois · sans renouvellement auto</span>
-            </div>
-            <div class="pr-slot" role="group" aria-label="Choisir la durée du Pass Daradji">
-              <button type="button" class="pr-chip is-active pass-duration-btn" data-plan="monthly" data-price="2 000 FCFA" data-period="par mois · sans renouvellement auto" aria-pressed="true">2 000 F / mois</button>
-              <button type="button" class="pr-chip pass-duration-btn" data-plan="quarterly" data-price="5 000 FCFA" data-period="par trimestre · sans renouvellement auto" aria-pressed="false">5 000 F / trimestre</button>
-              <button type="button" class="pr-chip pass-duration-btn" data-plan="annual" data-price="15 000 FCFA" data-period="par an · sans renouvellement auto" aria-pressed="false">15 000 F / an</button>
-            </div>
-            <ul class="pr-features">
-              <li><strong>Navigation 100 % sans publicité (Zéro pub)</strong></li>
-              <li>Tous les exercices et TD corrigés pas à pas</li>
-              <li>Quiz complets illimités (15 questions + suivi)</li>
-              <li>Toutes les annales BFEM &amp; BAC (2020–2026)</li>
-              <li>Assistant Daradji illimité</li>
-              <li>Téléchargement hors ligne illimité</li>
-            </ul>
-            <div class="pr-actions">
-              <div class="pr-pay-row">
-                <button type="button" class="pr-btn pr-btn--wave pass-pay-btn" data-provider="Moneroo">Payer avec Wave</button>
-                <button type="button" class="pr-btn pr-btn--orange pass-pay-btn" data-provider="Moneroo">Orange Money</button>
-              </div>
-              <p class="pr-reassure">${passReassureText()}</p>
-              <div id="pass-payment-feedback" class="callout callout-astuce" hidden></div>
-            </div>
-          </article>
+        <div class="pass-teaser">
+          ${
+            isAdminBypassActive()
+              ? '<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Actif (Mode Admin)</span>'
+              : isCloudPassActive()
+                ? `<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
+                : ''
+          }
+          <h3 class="pass-card-name">Pass Daradji</h3>
+          <p class="pass-price"><span class="pass-price-amount">2 000 F</span><span class="pass-price-unit">/ mois</span></p>
+          <ul class="pass-list">
+            <li><span class="pass-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span><span>Zéro publicité, TD et exercices corrigés</span></li>
+            <li><span class="pass-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span><span>Annales BFEM &amp; BAC, Assistant Daradji illimité</span></li>
+          </ul>
+          <a href="#/tarifs" class="pass-cta" style="text-decoration:none;">Voir les Pass</a>
+          <a href="#choisis-ta-classe" class="pass-teaser-link" data-scroll-target="choisis-ta-classe">Ou commence gratuitement</a>
         </div>
       </div>
     </section>
@@ -543,58 +480,6 @@ export function bindHomeEvents(container) {
       e.preventDefault();
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       target.focus({ preventScroll: true });
-    });
-  });
-
-  // Sélecteur de durée Pass Daraji + demande de paiement (Moneriz ou Moneroo, choisi par izikit)
-  const priceEl = container.querySelector('#pass-price-display');
-  const periodEl = container.querySelector('#pass-period-display');
-  const payFeedback = container.querySelector('#pass-payment-feedback');
-  let selectedPrice = '2 000 FCFA';
-  let selectedPeriod = 'par mois · sans renouvellement auto';
-  let selectedPlan = 'monthly';
-
-  container.querySelectorAll('.pass-duration-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      selectedPrice = btn.dataset.price || '2 000 FCFA';
-      selectedPeriod = btn.dataset.period || '';
-      selectedPlan = btn.dataset.plan || 'monthly';
-      if (priceEl) priceEl.textContent = selectedPrice;
-      if (periodEl) periodEl.textContent = selectedPeriod;
-      container.querySelectorAll('.pass-duration-btn').forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-    });
-  });
-
-  container.querySelectorAll('.pass-pay-btn').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      if (!getCurrentUser()) {
-        openAuthModal({
-          requiredForPass: true,
-          title: 'Connecte-toi pour activer le Pass Daradji',
-          subtitle: 'La connexion est nécessaire pour lier ton paiement à ton compte et retrouver ton Pass sur tous tes appareils.',
-          onSuccess: () => btn.click()
-        });
-        return;
-      }
-      if (payFeedback) {
-        payFeedback.hidden = false;
-        payFeedback.textContent = `Préparation de ton paiement sécurisé (${selectedPrice})...`;
-      }
-      btn.disabled = true;
-      // Page de paiement hébergée : Wave, Orange Money ou carte, au choix de l'élève.
-      const result = await startPassCheckout(selectedPlan);
-      if (result.ok && result.checkoutUrl) {
-        window.location.href = result.checkoutUrl;
-        return;
-      }
-      btn.disabled = false;
-      if (payFeedback) payFeedback.textContent = passCheckoutMessage(result.error, result);
-      // Paiement déjà reçu (confirmation retrouvée par izikit) : on affiche le Pass actif.
-      if (result.error === 'SUBSCRIPTION_EXISTS') refreshActiveSubscription().catch(() => null);
     });
   });
 
