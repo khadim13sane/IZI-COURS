@@ -121,6 +121,9 @@
             ]
           }
         }
+      ],
+      "schema_ids": [
+        "3e-maths-08-triangle-trigo"
       ]
     },
     {
@@ -641,5 +644,23 @@
     "wolof_pret": false
   },
   "partie": "Partie 2 : Activités géométriques",
-  "resume_court": "Ce chapitre aborde l'étude des relations trigonométriques dans le triangle rectangle au programme de troisième (BFEM), incluant le vocabulaire, les définitions du cosinus, du sinus et de la tangente, la relation fondamentale, les valeurs exactes des angles remarquables et les applications pratiques."
+  "resume_court": "Ce chapitre aborde l'étude des relations trigonométriques dans le triangle rectangle au programme de troisième (BFEM), incluant le vocabulaire, les définitions du cosinus, du sinus et de la tangente, la relation fondamentale, les valeurs exactes des angles remarquables et les applications pratiques.",
+  "schemas": [
+    {
+      "id": "3e-maths-08-triangle-trigo",
+      "titre": "Rapports trigonométriques dans un triangle rectangle (SOH · CAH · TOA)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle rectangle et formules sin, cos et tan\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Trigonométrie dans un triangle ABC rectangle en B</text>\n\n  <!-- Triangle rectangle ABC : A(74, 240), B(364, 240), C(364, 78) -->\n  <polygon points=\"74,240 364,240 364,78\" fill=\"#F8FAFC\"/>\n  <!-- Angle droit en B -->\n  <rect x=\"348\" y=\"224\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <!-- Arc angle A -->\n  <path d=\"M126 240 A52 52 0 0 0 119 214\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"142\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n\n  <!-- Côtés colorés -->\n  <line x1=\"74\" y1=\"240\" x2=\"364\" y2=\"240\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n  <line x1=\"364\" y1=\"240\" x2=\"364\" y2=\"78\" stroke=\"#0F766E\" stroke-width=\"3.2\"/>\n  <line x1=\"74\" y1=\"240\" x2=\"364\" y2=\"78\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n\n  <!-- Sommets -->\n  <text x=\"60\" y=\"248\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"374\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"374\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n\n  <!-- Labels côtés -->\n  <text x=\"219\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">Côté adjacent (AB)</text>\n  <text x=\"378\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Côté opposé</text>\n  <text x=\"378\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">(BC)</text>\n  <text x=\"206\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\" transform=\"rotate(-29 206 146)\">Hypoténuse (AC)</text>\n\n  <!-- Encadré formules SOH CAH TOA -->\n  <rect x=\"466\" y=\"54\" width=\"230\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"581\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Mémo : SOH · CAH · TOA</text>\n  <text x=\"482\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">sin(α) = Opposé / Hypot.</text>\n  <text x=\"498\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= BC / AC</text>\n  <text x=\"482\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">cos(α) = Adjacent / Hypot.</text>\n  <text x=\"498\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= AB / AC</text>\n  <text x=\"482\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">tan(α) = Opposé / Adjacent</text>\n  <text x=\"498\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= BC / AB = sin(α) / cos(α)</text>\n  <line x1=\"482\" y1=\"228\" x2=\"680\" y2=\"228\" stroke=\"#CBD5E1\"/>\n  <text x=\"581\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">cos²(α) + sin²(α) = 1</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’hypoténuse est toujours le côté le plus long, situé en face de l’angle droit B."
+        },
+        {
+          "num": 2,
+          "label": "Pour tout angle aigu α : 0 < sin(α) < 1, 0 < cos(α) < 1 et cos²(α) + sin²(α) = 1."
+        }
+      ]
+    }
+  ]
 }

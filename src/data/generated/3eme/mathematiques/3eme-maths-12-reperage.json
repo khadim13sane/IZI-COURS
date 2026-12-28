@@ -180,6 +180,9 @@
             ]
           }
         }
+      ],
+      "schema_ids": [
+        "3e-maths-12-repere-distance"
       ]
     },
     {
@@ -614,5 +617,23 @@
     "wolof_pret": false
   },
   "partie": "Partie 2 : Activités géométriques",
-  "resume_court": "Chapitre exhaustif sur le repérage dans le plan en classe de troisième : coordonnées de vecteurs, du milieu, distance, colinéarité, orthogonalité et équations réduites de droites."
+  "resume_court": "Chapitre exhaustif sur le repérage dans le plan en classe de troisième : coordonnées de vecteurs, du milieu, distance, colinéarité, orthogonalité et équations réduites de droites.",
+  "schemas": [
+    {
+      "id": "3e-maths-12-repere-distance",
+      "titre": "Repère orthonormé (O ; I, J) : coordonnées d’un vecteur, milieu et distance AB",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coordonnées d'un vecteur, milieu et distance dans un repère orthonormé\">\n  <defs>\n    <marker id=\"m12Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"m12Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Outils dans un repère orthonormé : vecteur AB, milieu M et distance AB</text>\n\n  <!-- Repère : O(100, 240), unité = 44px -->\n  <g stroke=\"#E2E8F0\" stroke-width=\"1\">\n    <line x1=\"144\" y1=\"54\" x2=\"144\" y2=\"240\"/><line x1=\"188\" y1=\"54\" x2=\"188\" y2=\"240\"/>\n    <line x1=\"232\" y1=\"54\" x2=\"232\" y2=\"240\"/><line x1=\"276\" y1=\"54\" x2=\"276\" y2=\"240\"/>\n    <line x1=\"320\" y1=\"54\" x2=\"320\" y2=\"240\"/><line x1=\"364\" y1=\"54\" x2=\"364\" y2=\"240\"/>\n    <line x1=\"100\" y1=\"196\" x2=\"386\" y2=\"196\"/><line x1=\"100\" y1=\"152\" x2=\"386\" y2=\"152\"/>\n    <line x1=\"100\" y1=\"108\" x2=\"386\" y2=\"108\"/><line x1=\"100\" y1=\"64\" x2=\"386\" y2=\"64\"/>\n  </g>\n  <line x1=\"80\" y1=\"240\" x2=\"394\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m12Dark)\"/>\n  <line x1=\"100\" y1=\"262\" x2=\"100\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m12Dark)\"/>\n  <text x=\"398\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"92\" y=\"50\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n  <text x=\"90\" y=\"254\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">O</text>\n  <text x=\"144\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">1</text>\n  <text x=\"320\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">5</text>\n  <text x=\"90\" y=\"200\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">1</text>\n  <text x=\"90\" y=\"68\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">4</text>\n\n  <!-- A(1;1)=(144,196), B(5;4)=(320,64), M(3;2.5)=(232,130) -->\n  <!-- Triangle composantes Δx et Δy -->\n  <line x1=\"144\" y1=\"196\" x2=\"320\" y2=\"196\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"320\" y1=\"196\" x2=\"320\" y2=\"64\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"308\" y=\"184\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.3\"/>\n  <text x=\"232\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">xB − xA = 4</text>\n  <text x=\"328\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">yB − yA = 3</text>\n\n  <!-- Vecteur AB -->\n  <line x1=\"144\" y1=\"196\" x2=\"314\" y2=\"68\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#m12Red)\"/>\n  <circle cx=\"144\" cy=\"196\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"134\" y=\"192\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">A(1;1)</text>\n  <circle cx=\"320\" cy=\"64\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"328\" y=\"60\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">B(5;4)</text>\n  <circle cx=\"232\" cy=\"130\" r=\"5\" fill=\"#3B82F6\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"220\" y=\"118\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">M(3; 2,5)</text>\n\n  <!-- Formules à droite -->\n  <rect x=\"424\" y=\"56\" width=\"272\" height=\"202\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"560\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Formules clés du repère</text>\n  <text x=\"438\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Vecteur AB :</text>\n  <text x=\"450\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AB ( xB − xA ; yB − yA ) = (4 ; 3)</text>\n  <text x=\"438\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Milieu M de [AB] :</text>\n  <text x=\"450\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">M ( (xA + xB)/2 ; (yA + yB)/2 )</text>\n  <text x=\"438\" y=\"202\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Distance AB (Pythagore) :</text>\n  <text x=\"450\" y=\"220\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AB = √[(xB − xA)² + (yB − yA)²]</text>\n  <text x=\"450\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Ici : AB = √(4² + 3²) = √25 = 5</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour les coordonnées d’un vecteur AB, on fait toujours Extrémité (B) moins Origine (A)."
+        },
+        {
+          "num": 2,
+          "label": "La formule de distance AB n’est valable que dans un repère orthonormé (axes perpendiculaires, même unité)."
+        }
+      ]
+    }
+  ]
 }

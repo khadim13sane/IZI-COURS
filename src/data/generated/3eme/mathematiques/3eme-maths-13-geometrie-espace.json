@@ -320,6 +320,9 @@
             ]
           }
         }
+      ],
+      "schema_ids": [
+        "3e-maths-13-pyramide-cone-section"
       ]
     }
   ],
@@ -584,5 +587,23 @@
     "wolof_pret": false
   },
   "partie": "Partie 2 : Activités géométriques",
-  "resume_court": "Chapitre complet sur la géométrie dans l'espace en classe de troisième : étude des pyramides, des cônes de révolution, des sphères et boules, application du théorème de Pythagore, sections planes, agrandissement-réduction et calculs de volumes de troncs de cône et de pyramide."
+  "resume_court": "Chapitre complet sur la géométrie dans l'espace en classe de troisième : étude des pyramides, des cônes de révolution, des sphères et boules, application du théorème de Pythagore, sections planes, agrandissement-réduction et calculs de volumes de troncs de cône et de pyramide.",
+  "schemas": [
+    {
+      "id": "3e-maths-13-pyramide-cone-section",
+      "titre": "Pyramide, cône de révolution et section plane parallèle à la base (rapport k)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide et cône de révolution coupés par un plan parallèle à la base\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Sections planes parallèles à la base : rapport de réduction k = SO’ / SO</text>\n\n  <!-- Gauche : Pyramide à base rectangulaire + section -->\n  <rect x=\"24\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Pyramide SABCD &amp; section A’B’C’D’</text>\n\n  <!-- Sommet S(185, 84) ; Base ABCD : A(90,226), B(240,226), C(280,192), D(130,192) ; O(185, 209) -->\n  <polygon points=\"90,226 240,226 280,192 130,192\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"90\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"240\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"280\" y2=\"192\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"130\" y2=\"192\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <!-- Hauteur SO -->\n  <line x1=\"185\" y1=\"84\" x2=\"185\" y2=\"209\" stroke=\"#3B82F6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <!-- Section parallèle à k = 0.5 : A'(137.5,155), B'(212.5,155), C'(232.5,138), D'(157.5,138) -->\n  <polygon points=\"138,155 212,155 232,138 158,138\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <text x=\"242\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Section (k)</text>\n  <text x=\"194\" y=\"213\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">O</text>\n  <text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">V(pyramide) = (1/3) × Aire(base) × h</text>\n\n  <!-- Droite : Cône de révolution + lois k, k², k³ -->\n  <rect x=\"374\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Cône de révolution &amp; lois d’échelle</text>\n\n  <!-- Cône : S(464, 86), base ellipse cx=464, cy=216, rx=62, ry=16 -->\n  <ellipse cx=\"464\" cy=\"216\" rx=\"62\" ry=\"16\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"402\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"526\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"464\" y2=\"216\" stroke=\"#3B82F6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"464\" y1=\"216\" x2=\"526\" y2=\"216\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <!-- Section parallèle k=0.5 -->\n  <ellipse cx=\"464\" cy=\"151\" rx=\"31\" ry=\"8\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"464\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <text x=\"456\" y=\"182\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">h</text>\n  <text x=\"496\" y=\"211\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">R</text>\n  <text x=\"506\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">g</text>\n\n  <!-- Encadré lois k, k², k³ -->\n  <rect x=\"546\" y=\"92\" width=\"138\" height=\"134\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"615\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Réduction (k &lt; 1)</text>\n  <text x=\"556\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Longueurs × k</text>\n  <text x=\"556\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Aires × k²</text>\n  <text x=\"556\" y=\"186\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Volumes × k³</text>\n  <text x=\"615\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">V(cône) = (1/3)πR²h</text>\n\n  <text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Tronc = Grand solide − Petit solide = V(1 − k³)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La section d’une pyramide ou d’un cône par un plan parallèle à la base est une réduction de la base de rapport k = SO’ / SO."
+        },
+        {
+          "num": 2,
+          "label": "Les longueurs sont multipliées par k, les aires par k² et les volumes par k³."
+        }
+      ]
+    }
+  ]
 }

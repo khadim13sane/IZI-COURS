@@ -28046,6 +28046,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "conclusion": "Le point d'intersection des deux frontières est $S(2\\,;\\,3)$."
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-05-demi-plans"
         ]
       },
       {
@@ -28407,7 +28410,25 @@ export const GENERATED_CHAPTERS_RAW = [
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "Partie 1 : Activités numériques"
+    "partie": "Partie 1 : Activités numériques",
+    "schemas": [
+      {
+        "id": "3e-maths-05-demi-plans",
+        "titre": "Résolution graphique d’un système d’inéquations à deux inconnues (demi-plans)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Résolution graphique d'un système d'inéquations à deux inconnues\">\n  <defs>\n    <marker id=\"m05Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <pattern id=\"m05Hatch\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/>\n    </pattern>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Résolution graphique d’un système d’inéquations : zone solution non hachurée</text>\n\n  <!-- Zone repère x: 90..430, y: 50..256 (O en 150, 226) -->\n  <!-- Zone rejetée (hachurée) -->\n  <polygon points=\"90,50 430,50 430,256 90,256\" fill=\"url(#m05Hatch)\" opacity=\"0.55\"/>\n  <!-- Zone solution (x>=0, y>=0, x+y<=4) : triangle (150,226) - (310,226) - (150,66) -->\n  <polygon points=\"150,226 310,226 150,66\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"2.2\"/>\n  <text x=\"200\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">ZONE</text>\n  <text x=\"200\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">SOLUTION</text>\n\n  <!-- Axes -->\n  <line x1=\"90\" y1=\"226\" x2=\"430\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m05Dark)\"/>\n  <line x1=\"150\" y1=\"260\" x2=\"150\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m05Dark)\"/>\n  <text x=\"434\" y=\"230\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"142\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Droite frontière (D) : x + y = 4 -->\n  <line x1=\"130\" y1=\"46\" x2=\"340\" y2=\"256\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <text x=\"304\" y=\"132\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">(D) : x + y = 4</text>\n  <circle cx=\"150\" cy=\"226\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"140\" y=\"242\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">O(0;0)</text>\n  <text x=\"310\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n  <text x=\"138\" y=\"70\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n\n  <!-- Encadré méthode -->\n  <rect x=\"462\" y=\"58\" width=\"234\" height=\"196\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Méthode en 3 étapes</text>\n  <text x=\"476\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">1. Tracer chaque droite frontière.</text>\n  <text x=\"476\" y=\"132\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">2. Tester le point O(0 ; 0) :</text>\n  <text x=\"486\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">0 + 0 ≤ 4 (Vrai → on garde O)</text>\n  <text x=\"476\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">3. Hachurer les demi-plans qui</text>\n  <text x=\"486\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">ne conviennent pas.</text>\n  <text x=\"579\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">La partie libre = solutions !</text>\n  <text x=\"579\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Ici : x ≥ 0, y ≥ 0 et x + y ≤ 4</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On hachure toujours les demi-plans qui ne vérifient pas les inéquations : la zone non hachurée représente l’ensemble solution."
+          },
+          {
+            "num": 2,
+            "label": "Pour un test rapide, on utilise le point O(0 ; 0) dès qu’il n’appartient pas à la droite frontière."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-07-thales",
@@ -28569,6 +28590,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "AN = \\frac{AM \\times AC}{AB}"
             ]
           }
+        ],
+        "schema_ids": [
+          "3e-maths-07-thales-configs"
         ]
       },
       {
@@ -29011,7 +29035,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Étude complète du théorème de Thalès en classe de troisième : configurations emboîtées et papillon, calculs de longueurs par le théorème direct, démonstrations de parallélisme par la réciproque et la contraposée, applications au trapèze et au partage de segments."
+    "resume_court": "Étude complète du théorème de Thalès en classe de troisième : configurations emboîtées et papillon, calculs de longueurs par le théorème direct, démonstrations de parallélisme par la réciproque et la contraposée, applications au trapèze et au partage de segments.",
+    "schemas": [
+      {
+        "id": "3e-maths-07-thales-configs",
+        "titre": "Les deux configurations du théorème de Thalès (triangle et papillon)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Configurations triangle et papillon du théorème de Thalès\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Théorème de Thalès : si (MN) // (BC), alors AM / AB = AN / AC = MN / BC</text>\n\n  <!-- Gauche : Configuration triangle -->\n  <rect x=\"24\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Configuration « Triangle »</text>\n\n  <polygon points=\"185,84 82,238 298,238\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Segment MN parallèle à BC en y=161 : M(133.5,161), N(241.5,161) -->\n  <line x1=\"133\" y1=\"161\" x2=\"242\" y2=\"161\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <line x1=\"82\" y1=\"238\" x2=\"298\" y2=\"238\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <text x=\"185\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"122\" y=\"160\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M</text>\n  <text x=\"252\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"72\" y=\"244\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"308\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n  <text x=\"185\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(MN) // (BC) · M ∈ [AB], N ∈ [AC]</text>\n\n  <!-- Droite : Configuration papillon -->\n  <rect x=\"374\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Configuration « Papillon »</text>\n\n  <!-- Sommet A en (535, 160) ; M(462, 96), N(608, 96) ; B(628, 240), C(442, 240) -->\n  <polygon points=\"535,160 462,96 608,96\" fill=\"#FEF2F2\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"535,160 628,240 442,240\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"462\" y1=\"96\" x2=\"608\" y2=\"96\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <line x1=\"442\" y1=\"240\" x2=\"628\" y2=\"240\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <circle cx=\"535\" cy=\"160\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"550\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"454\" y=\"92\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M</text>\n  <text x=\"616\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"434\" y=\"246\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n  <text x=\"636\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"535\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">A entre M et B, et entre N et C</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Théorème direct : sert à calculer une longueur quand on sait que (MN) // (BC)."
+          },
+          {
+            "num": 2,
+            "label": "Réciproque : sert à démontrer que (MN) // (BC) si AM/AB = AN/AC et si les points sont alignés dans le même ordre."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-08-trigonometrie",
@@ -29136,6 +29178,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-08-triangle-trigo"
         ]
       },
       {
@@ -29656,7 +29701,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Ce chapitre aborde l'étude des relations trigonométriques dans le triangle rectangle au programme de troisième (BFEM), incluant le vocabulaire, les définitions du cosinus, du sinus et de la tangente, la relation fondamentale, les valeurs exactes des angles remarquables et les applications pratiques."
+    "resume_court": "Ce chapitre aborde l'étude des relations trigonométriques dans le triangle rectangle au programme de troisième (BFEM), incluant le vocabulaire, les définitions du cosinus, du sinus et de la tangente, la relation fondamentale, les valeurs exactes des angles remarquables et les applications pratiques.",
+    "schemas": [
+      {
+        "id": "3e-maths-08-triangle-trigo",
+        "titre": "Rapports trigonométriques dans un triangle rectangle (SOH · CAH · TOA)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle rectangle et formules sin, cos et tan\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Trigonométrie dans un triangle ABC rectangle en B</text>\n\n  <!-- Triangle rectangle ABC : A(74, 240), B(364, 240), C(364, 78) -->\n  <polygon points=\"74,240 364,240 364,78\" fill=\"#F8FAFC\"/>\n  <!-- Angle droit en B -->\n  <rect x=\"348\" y=\"224\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <!-- Arc angle A -->\n  <path d=\"M126 240 A52 52 0 0 0 119 214\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"142\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n\n  <!-- Côtés colorés -->\n  <line x1=\"74\" y1=\"240\" x2=\"364\" y2=\"240\" stroke=\"#3B82F6\" stroke-width=\"3.2\"/>\n  <line x1=\"364\" y1=\"240\" x2=\"364\" y2=\"78\" stroke=\"#0F766E\" stroke-width=\"3.2\"/>\n  <line x1=\"74\" y1=\"240\" x2=\"364\" y2=\"78\" stroke=\"#E85D3F\" stroke-width=\"3.2\"/>\n\n  <!-- Sommets -->\n  <text x=\"60\" y=\"248\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"374\" y=\"248\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"374\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n\n  <!-- Labels côtés -->\n  <text x=\"219\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">Côté adjacent (AB)</text>\n  <text x=\"378\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Côté opposé</text>\n  <text x=\"378\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">(BC)</text>\n  <text x=\"206\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\" transform=\"rotate(-29 206 146)\">Hypoténuse (AC)</text>\n\n  <!-- Encadré formules SOH CAH TOA -->\n  <rect x=\"466\" y=\"54\" width=\"230\" height=\"214\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"581\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Mémo : SOH · CAH · TOA</text>\n  <text x=\"482\" y=\"108\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">sin(α) = Opposé / Hypot.</text>\n  <text x=\"498\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= BC / AC</text>\n  <text x=\"482\" y=\"152\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">cos(α) = Adjacent / Hypot.</text>\n  <text x=\"498\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= AB / AC</text>\n  <text x=\"482\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">tan(α) = Opposé / Adjacent</text>\n  <text x=\"498\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">= BC / AB = sin(α) / cos(α)</text>\n  <line x1=\"482\" y1=\"228\" x2=\"680\" y2=\"228\" stroke=\"#CBD5E1\"/>\n  <text x=\"581\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">cos²(α) + sin²(α) = 1</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’hypoténuse est toujours le côté le plus long, situé en face de l’angle droit B."
+          },
+          {
+            "num": 2,
+            "label": "Pour tout angle aigu α : 0 < sin(α) < 1, 0 < cos(α) < 1 et cos²(α) + sin²(α) = 1."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-09-angle-inscrit",
@@ -29867,6 +29930,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "titre": "Démontrer l'égalité de deux angles dans un exercice :\\n1. Repérer les sommets des deux angles sur le cercle.\\n2. Identifier l'arc de cercle commun qu'ils interceptent.\\n3. Conclure directement par la propriété d'égalité des angles inscrits."
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-09-angle-inscrit-centre"
         ]
       },
       {
@@ -30202,7 +30268,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Chapitre complet sur l'angle inscrit et l'angle au centre destiné aux élèves de troisième pour la préparation du BFEM au Sénégal, incluant théorèmes, démonstrations, exemples résolus et exercices progressifs."
+    "resume_court": "Chapitre complet sur l'angle inscrit et l'angle au centre destiné aux élèves de troisième pour la préparation du BFEM au Sénégal, incluant théorèmes, démonstrations, exemples résolus et exercices progressifs.",
+    "schemas": [
+      {
+        "id": "3e-maths-09-angle-inscrit-centre",
+        "titre": "Théorème de l’angle inscrit et de l’angle au centre interceptant le même arc",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Angle au centre et angles inscrits interceptant le même arc\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Angle au centre (2α) et angles inscrits (α) interceptant le même arc AB</text>\n\n  <!-- Cercle centre O(225, 162), R = 104 -->\n  <circle cx=\"225\" cy=\"162\" r=\"104\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Arc AB en bas en surbrillance : A(152, 236), B(298, 236) -->\n  <path d=\"M152 236 A104 104 0 0 0 298 236\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"4.2\"/>\n\n  <!-- Angle au centre AOB (90° ici) -->\n  <line x1=\"225\" y1=\"162\" x2=\"152\" y2=\"236\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <line x1=\"225\" y1=\"162\" x2=\"298\" y2=\"236\" stroke=\"#E85D3F\" stroke-width=\"2.4\"/>\n  <path d=\"M204 183 A30 30 0 0 0 246 183\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"225\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2α</text>\n\n  <!-- Angle inscrit AMB : M(168, 75) -->\n  <line x1=\"168\" y1=\"75\" x2=\"152\" y2=\"236\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <line x1=\"168\" y1=\"75\" x2=\"298\" y2=\"236\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <circle cx=\"168\" cy=\"75\" r=\"4\" fill=\"#3B82F6\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <text x=\"176\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">α</text>\n\n  <!-- Deuxième angle inscrit ANB : N(282, 75) -->\n  <line x1=\"282\" y1=\"75\" x2=\"152\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <line x1=\"282\" y1=\"75\" x2=\"298\" y2=\"236\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <circle cx=\"282\" cy=\"75\" r=\"4\" fill=\"#0F766E\"/>\n  <text x=\"290\" y=\"66\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">N</text>\n  <text x=\"266\" y=\"106\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">α</text>\n\n  <!-- Points O, A, B -->\n  <circle cx=\"225\" cy=\"162\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <circle cx=\"152\" cy=\"236\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"142\" y=\"250\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <circle cx=\"298\" cy=\"236\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"308\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"225\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Arc intercepté AB</text>\n\n  <!-- Encadré propriétés -->\n  <rect x=\"404\" y=\"64\" width=\"292\" height=\"192\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"550\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Propriétés fondamentales</text>\n  <text x=\"420\" y=\"120\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">1. Angle au centre = 2 × Angle inscrit</text>\n  <text x=\"434\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AOB = 2 × AMB  (même arc AB)</text>\n  <text x=\"420\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">2. Deux angles inscrits égaux</text>\n  <text x=\"434\" y=\"186\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AMB = ANB = α  (même arc AB)</text>\n  <text x=\"420\" y=\"216\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">3. Cas du diamètre (AOB = 180°)</text>\n  <text x=\"434\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">Tout angle inscrit vaut 90° (triangle rect.)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un angle inscrit a son sommet sur le cercle et ses côtés coupent le cercle : il mesure la moitié de l’angle au centre associé."
+          },
+          {
+            "num": 2,
+            "label": "Dans un quadrilatère inscrit dans un cercle, deux angles opposés sont supplémentaires (somme = 180°)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-10-vecteurs",
@@ -30447,6 +30531,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-10-vecteurs-chasles"
         ]
       },
       {
@@ -30882,7 +30969,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Chapitre exhaustif sur les vecteurs en classe de troisième : relation de Chasles, milieux, parallélogramme, produit par un réel, colinéarité, alignement et parallélisme."
+    "resume_court": "Chapitre exhaustif sur les vecteurs en classe de troisième : relation de Chasles, milieux, parallélogramme, produit par un réel, colinéarité, alignement et parallélisme.",
+    "schemas": [
+      {
+        "id": "3e-maths-10-vecteurs-chasles",
+        "titre": "Égalité de vecteurs (parallélogramme) et relation de Chasles",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Égalité de vecteurs et relation de Chasles\">\n  <defs>\n    <marker id=\"m10Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"m10Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"m10Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F766E\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Égalité de deux vecteurs (parallélogramme) et somme vectorielle (Chasles)</text>\n\n  <!-- Gauche : Parallélogramme ABDC -->\n  <rect x=\"24\" y=\"42\" width=\"322\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Égalité : AB = CD ⇔ ABDC parallélogramme</text>\n\n  <polygon points=\"96,112 276,112 240,204 60,204\" fill=\"#EFF6FF\" stroke=\"#94A3B8\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"96\" y1=\"112\" x2=\"270\" y2=\"112\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#m10Blue)\"/>\n  <line x1=\"60\" y1=\"204\" x2=\"234\" y2=\"204\" stroke=\"#3B82F6\" stroke-width=\"3\" marker-end=\"url(#m10Blue)\"/>\n  <text x=\"86\" y=\"106\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"284\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"52\" y=\"218\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n  <text x=\"250\" y=\"218\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">D</text>\n  <text x=\"185\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">Même direction, même sens, même norme</text>\n\n  <!-- Droite : Relation de Chasles -->\n  <rect x=\"374\" y=\"42\" width=\"322\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Relation de Chasles : AB + BC = AC</text>\n\n  <!-- A(420, 210), B(524, 102), C(650, 198) -->\n  <line x1=\"420\" y1=\"210\" x2=\"520\" y2=\"106\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-end=\"url(#m10Blue)\"/>\n  <line x1=\"524\" y1=\"102\" x2=\"644\" y2=\"193\" stroke=\"#0F766E\" stroke-width=\"2.8\" marker-end=\"url(#m10Teal)\"/>\n  <line x1=\"420\" y1=\"210\" x2=\"643\" y2=\"198\" stroke=\"#E85D3F\" stroke-width=\"3.2\" marker-end=\"url(#m10Red)\"/>\n\n  <text x=\"410\" y=\"218\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"524\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"660\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n\n  <text x=\"456\" y=\"144\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">AB</text>\n  <text x=\"600\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">BC</text>\n  <text x=\"535\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">AC = AB + BC</text>\n  <text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Enchaînement bout à bout (point relais B)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Attention à l’ordre des sommets : vecteur AB = vecteur CD équivaut à ABDC parallélogramme (et non ABCD)."
+          },
+          {
+            "num": 2,
+            "label": "La relation de Chasles AB + BC = AC permet de décomposer ou simplifier toute somme de vecteurs."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-11-transformations",
@@ -31101,6 +31206,9 @@ export const GENERATED_CHAPTERS_RAW = [
               "\\widehat{MOM'} = \\alpha"
             ]
           }
+        ],
+        "schema_ids": [
+          "3e-maths-11-isometries"
         ]
       },
       {
@@ -31452,7 +31560,25 @@ export const GENERATED_CHAPTERS_RAW = [
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "Partie 2 : Activités géométriques"
+    "partie": "Partie 2 : Activités géométriques",
+    "schemas": [
+      {
+        "id": "3e-maths-11-isometries",
+        "titre": "Les trois isométries clés : symétrie axiale, symétrie centrale et rotation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie axiale, symétrie centrale et rotation\">\n  <defs>\n    <marker id=\"m11Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Isométries du plan : conservation des longueurs, des angles et des aires</text>\n\n  <!-- 1. Symétrie axiale -->\n  <rect x=\"20\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">1. Symétrie axiale</text>\n  <line x1=\"127\" y1=\"80\" x2=\"127\" y2=\"230\" stroke=\"#E85D3F\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n  <text x=\"135\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">(Δ)</text>\n  <line x1=\"62\" y1=\"156\" x2=\"192\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/>\n  <rect x=\"127\" y=\"146\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <circle cx=\"62\" cy=\"156\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"52\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"192\" cy=\"156\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"202\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"127\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">(Δ) = médiatrice de [MM']</text>\n\n  <!-- 2. Symétrie centrale -->\n  <rect x=\"253\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Symétrie centrale</text>\n  <line x1=\"290\" y1=\"204\" x2=\"430\" y2=\"112\" stroke=\"#64748B\" stroke-width=\"1.8\"/>\n  <circle cx=\"360\" cy=\"158\" r=\"5\" fill=\"#E85D3F\"/><text x=\"368\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">O</text>\n  <circle cx=\"290\" cy=\"204\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"282\" y=\"218\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"430\" cy=\"112\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"438\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">O = milieu de [MM'] (180°)</text>\n\n  <!-- 3. Rotation -->\n  <rect x=\"486\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"593\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Rotation (O ; α)</text>\n  <!-- O en (550, 200), M en (642, 200), M' en (596, 120) (angle 60°) -->\n  <line x1=\"550\" y1=\"200\" x2=\"642\" y2=\"200\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <line x1=\"550\" y1=\"200\" x2=\"596\" y2=\"120\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <path d=\"M610 200 A60 60 0 0 0 580 148\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#m11Red)\"/>\n  <text x=\"614\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <circle cx=\"550\" cy=\"200\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"540\" y=\"212\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <circle cx=\"642\" cy=\"200\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"652\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"596\" cy=\"120\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"606\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"593\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">OM = OM' et angle MOM' = α</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Toutes les isométries (translation, symétries, rotation) conservent l’alignement, les distances, les angles et les aires."
+          },
+          {
+            "num": 2,
+            "label": "La composée de deux symétries axiales d’axes parallèles est une translation ; d’axes sécants en O, c’est une rotation de centre O."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-12-reperage",
@@ -31636,6 +31762,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-12-repere-distance"
         ]
       },
       {
@@ -32070,7 +32199,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Chapitre exhaustif sur le repérage dans le plan en classe de troisième : coordonnées de vecteurs, du milieu, distance, colinéarité, orthogonalité et équations réduites de droites."
+    "resume_court": "Chapitre exhaustif sur le repérage dans le plan en classe de troisième : coordonnées de vecteurs, du milieu, distance, colinéarité, orthogonalité et équations réduites de droites.",
+    "schemas": [
+      {
+        "id": "3e-maths-12-repere-distance",
+        "titre": "Repère orthonormé (O ; I, J) : coordonnées d’un vecteur, milieu et distance AB",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coordonnées d'un vecteur, milieu et distance dans un repère orthonormé\">\n  <defs>\n    <marker id=\"m12Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <marker id=\"m12Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Outils dans un repère orthonormé : vecteur AB, milieu M et distance AB</text>\n\n  <!-- Repère : O(100, 240), unité = 44px -->\n  <g stroke=\"#E2E8F0\" stroke-width=\"1\">\n    <line x1=\"144\" y1=\"54\" x2=\"144\" y2=\"240\"/><line x1=\"188\" y1=\"54\" x2=\"188\" y2=\"240\"/>\n    <line x1=\"232\" y1=\"54\" x2=\"232\" y2=\"240\"/><line x1=\"276\" y1=\"54\" x2=\"276\" y2=\"240\"/>\n    <line x1=\"320\" y1=\"54\" x2=\"320\" y2=\"240\"/><line x1=\"364\" y1=\"54\" x2=\"364\" y2=\"240\"/>\n    <line x1=\"100\" y1=\"196\" x2=\"386\" y2=\"196\"/><line x1=\"100\" y1=\"152\" x2=\"386\" y2=\"152\"/>\n    <line x1=\"100\" y1=\"108\" x2=\"386\" y2=\"108\"/><line x1=\"100\" y1=\"64\" x2=\"386\" y2=\"64\"/>\n  </g>\n  <line x1=\"80\" y1=\"240\" x2=\"394\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m12Dark)\"/>\n  <line x1=\"100\" y1=\"262\" x2=\"100\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m12Dark)\"/>\n  <text x=\"398\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"92\" y=\"50\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n  <text x=\"90\" y=\"254\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">O</text>\n  <text x=\"144\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">1</text>\n  <text x=\"320\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">5</text>\n  <text x=\"90\" y=\"200\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">1</text>\n  <text x=\"90\" y=\"68\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">4</text>\n\n  <!-- A(1;1)=(144,196), B(5;4)=(320,64), M(3;2.5)=(232,130) -->\n  <!-- Triangle composantes Δx et Δy -->\n  <line x1=\"144\" y1=\"196\" x2=\"320\" y2=\"196\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"320\" y1=\"196\" x2=\"320\" y2=\"64\" stroke=\"#0F766E\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"308\" y=\"184\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.3\"/>\n  <text x=\"232\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">xB − xA = 4</text>\n  <text x=\"328\" y=\"134\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">yB − yA = 3</text>\n\n  <!-- Vecteur AB -->\n  <line x1=\"144\" y1=\"196\" x2=\"314\" y2=\"68\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#m12Red)\"/>\n  <circle cx=\"144\" cy=\"196\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"134\" y=\"192\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">A(1;1)</text>\n  <circle cx=\"320\" cy=\"64\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"328\" y=\"60\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">B(5;4)</text>\n  <circle cx=\"232\" cy=\"130\" r=\"5\" fill=\"#3B82F6\" stroke=\"#FFFFFF\" stroke-width=\"1.6\"/>\n  <text x=\"220\" y=\"118\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">M(3; 2,5)</text>\n\n  <!-- Formules à droite -->\n  <rect x=\"424\" y=\"56\" width=\"272\" height=\"202\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"560\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Formules clés du repère</text>\n  <text x=\"438\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Vecteur AB :</text>\n  <text x=\"450\" y=\"128\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AB ( xB − xA ; yB − yA ) = (4 ; 3)</text>\n  <text x=\"438\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F766E\">Milieu M de [AB] :</text>\n  <text x=\"450\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">M ( (xA + xB)/2 ; (yA + yB)/2 )</text>\n  <text x=\"438\" y=\"202\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Distance AB (Pythagore) :</text>\n  <text x=\"450\" y=\"220\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">AB = √[(xB − xA)² + (yB − yA)²]</text>\n  <text x=\"450\" y=\"238\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Ici : AB = √(4² + 3²) = √25 = 5</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour les coordonnées d’un vecteur AB, on fait toujours Extrémité (B) moins Origine (A)."
+          },
+          {
+            "num": 2,
+            "label": "La formule de distance AB n’est valable que dans un repère orthonormé (axes perpendiculaires, même unité)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-maths-13-geometrie-espace",
@@ -32394,6 +32541,9 @@ export const GENERATED_CHAPTERS_RAW = [
               ]
             }
           }
+        ],
+        "schema_ids": [
+          "3e-maths-13-pyramide-cone-section"
         ]
       }
     ],
@@ -32658,7 +32808,25 @@ export const GENERATED_CHAPTERS_RAW = [
       "wolof_pret": false
     },
     "partie": "Partie 2 : Activités géométriques",
-    "resume_court": "Chapitre complet sur la géométrie dans l'espace en classe de troisième : étude des pyramides, des cônes de révolution, des sphères et boules, application du théorème de Pythagore, sections planes, agrandissement-réduction et calculs de volumes de troncs de cône et de pyramide."
+    "resume_court": "Chapitre complet sur la géométrie dans l'espace en classe de troisième : étude des pyramides, des cônes de révolution, des sphères et boules, application du théorème de Pythagore, sections planes, agrandissement-réduction et calculs de volumes de troncs de cône et de pyramide.",
+    "schemas": [
+      {
+        "id": "3e-maths-13-pyramide-cone-section",
+        "titre": "Pyramide, cône de révolution et section plane parallèle à la base (rapport k)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide et cône de révolution coupés par un plan parallèle à la base\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Sections planes parallèles à la base : rapport de réduction k = SO’ / SO</text>\n\n  <!-- Gauche : Pyramide à base rectangulaire + section -->\n  <rect x=\"24\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Pyramide SABCD &amp; section A’B’C’D’</text>\n\n  <!-- Sommet S(185, 84) ; Base ABCD : A(90,226), B(240,226), C(280,192), D(130,192) ; O(185, 209) -->\n  <polygon points=\"90,226 240,226 280,192 130,192\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"90\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"240\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"280\" y2=\"192\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"185\" y1=\"84\" x2=\"130\" y2=\"192\" stroke=\"#64748B\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <!-- Hauteur SO -->\n  <line x1=\"185\" y1=\"84\" x2=\"185\" y2=\"209\" stroke=\"#3B82F6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <!-- Section parallèle à k = 0.5 : A'(137.5,155), B'(212.5,155), C'(232.5,138), D'(157.5,138) -->\n  <polygon points=\"138,155 212,155 232,138 158,138\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2.2\"/>\n  <text x=\"185\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <text x=\"242\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Section (k)</text>\n  <text x=\"194\" y=\"213\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">O</text>\n  <text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">V(pyramide) = (1/3) × Aire(base) × h</text>\n\n  <!-- Droite : Cône de révolution + lois k, k², k³ -->\n  <rect x=\"374\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Cône de révolution &amp; lois d’échelle</text>\n\n  <!-- Cône : S(464, 86), base ellipse cx=464, cy=216, rx=62, ry=16 -->\n  <ellipse cx=\"464\" cy=\"216\" rx=\"62\" ry=\"16\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"402\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"526\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"464\" y1=\"86\" x2=\"464\" y2=\"216\" stroke=\"#3B82F6\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"464\" y1=\"216\" x2=\"526\" y2=\"216\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <!-- Section parallèle k=0.5 -->\n  <ellipse cx=\"464\" cy=\"151\" rx=\"31\" ry=\"8\" fill=\"#FEE2E2\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"464\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">S</text>\n  <text x=\"456\" y=\"182\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">h</text>\n  <text x=\"496\" y=\"211\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">R</text>\n  <text x=\"506\" y=\"142\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">g</text>\n\n  <!-- Encadré lois k, k², k³ -->\n  <rect x=\"546\" y=\"92\" width=\"138\" height=\"134\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"615\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Réduction (k &lt; 1)</text>\n  <text x=\"556\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Longueurs × k</text>\n  <text x=\"556\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">• Aires × k²</text>\n  <text x=\"556\" y=\"186\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Volumes × k³</text>\n  <text x=\"615\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">V(cône) = (1/3)πR²h</text>\n\n  <text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">Tronc = Grand solide − Petit solide = V(1 − k³)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La section d’une pyramide ou d’un cône par un plan parallèle à la base est une réduction de la base de rapport k = SO’ / SO."
+          },
+          {
+            "num": 2,
+            "label": "Les longueurs sont multipliées par k, les aires par k² et les volumes par k³."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-pc-01-lentilles-minces",

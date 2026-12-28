@@ -228,6 +228,9 @@
             "conclusion": "Le point d'intersection des deux frontières est $S(2\\,;\\,3)$."
           }
         }
+      ],
+      "schema_ids": [
+        "3e-maths-05-demi-plans"
       ]
     },
     {
@@ -589,5 +592,23 @@
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "Partie 1 : Activités numériques"
+  "partie": "Partie 1 : Activités numériques",
+  "schemas": [
+    {
+      "id": "3e-maths-05-demi-plans",
+      "titre": "Résolution graphique d’un système d’inéquations à deux inconnues (demi-plans)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Résolution graphique d'un système d'inéquations à deux inconnues\">\n  <defs>\n    <marker id=\"m05Dark\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0F172A\"/></marker>\n    <pattern id=\"m05Hatch\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\">\n      <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"8\" stroke=\"#94A3B8\" stroke-width=\"1.6\"/>\n    </pattern>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Résolution graphique d’un système d’inéquations : zone solution non hachurée</text>\n\n  <!-- Zone repère x: 90..430, y: 50..256 (O en 150, 226) -->\n  <!-- Zone rejetée (hachurée) -->\n  <polygon points=\"90,50 430,50 430,256 90,256\" fill=\"url(#m05Hatch)\" opacity=\"0.55\"/>\n  <!-- Zone solution (x>=0, y>=0, x+y<=4) : triangle (150,226) - (310,226) - (150,66) -->\n  <polygon points=\"150,226 310,226 150,66\" fill=\"#ECFDF5\" stroke=\"#0F766E\" stroke-width=\"2.2\"/>\n  <text x=\"200\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">ZONE</text>\n  <text x=\"200\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F766E\">SOLUTION</text>\n\n  <!-- Axes -->\n  <line x1=\"90\" y1=\"226\" x2=\"430\" y2=\"226\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m05Dark)\"/>\n  <line x1=\"150\" y1=\"260\" x2=\"150\" y2=\"48\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#m05Dark)\"/>\n  <text x=\"434\" y=\"230\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">x</text>\n  <text x=\"142\" y=\"52\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">y</text>\n\n  <!-- Droite frontière (D) : x + y = 4 -->\n  <line x1=\"130\" y1=\"46\" x2=\"340\" y2=\"256\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <text x=\"304\" y=\"132\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">(D) : x + y = 4</text>\n  <circle cx=\"150\" cy=\"226\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"140\" y=\"242\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">O(0;0)</text>\n  <text x=\"310\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n  <text x=\"138\" y=\"70\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n\n  <!-- Encadré méthode -->\n  <rect x=\"462\" y=\"58\" width=\"234\" height=\"196\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"579\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Méthode en 3 étapes</text>\n  <text x=\"476\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">1. Tracer chaque droite frontière.</text>\n  <text x=\"476\" y=\"132\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">2. Tester le point O(0 ; 0) :</text>\n  <text x=\"486\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0F766E\">0 + 0 ≤ 4 (Vrai → on garde O)</text>\n  <text x=\"476\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">3. Hachurer les demi-plans qui</text>\n  <text x=\"486\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">ne conviennent pas.</text>\n  <text x=\"579\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">La partie libre = solutions !</text>\n  <text x=\"579\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Ici : x ≥ 0, y ≥ 0 et x + y ≤ 4</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On hachure toujours les demi-plans qui ne vérifient pas les inéquations : la zone non hachurée représente l’ensemble solution."
+        },
+        {
+          "num": 2,
+          "label": "Pour un test rapide, on utilise le point O(0 ; 0) dès qu’il n’appartient pas à la droite frontière."
+        }
+      ]
+    }
+  ]
 }

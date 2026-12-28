@@ -1,3 +1,5 @@
+import { MATHS_3EME_PART1_SCHEMAS } from './maths3emeSchemas.js';
+
 function buildM3Lesson({
   id,
   part,
@@ -1894,3 +1896,21 @@ export const LESSONS_3EME_MATHS_PART1 = [
     ]
   })
 ];
+
+const PART1_SCHEMA_SECTION_TARGET = {
+  '3eme-maths-01-racine-carree': 'sec-1',
+  '3eme-maths-03-equations-inequations': 'sec-3',
+  '3eme-maths-04-systemes-equations': 'sec-3',
+  '3eme-maths-06-statistiques': 'sec-2'
+};
+
+LESSONS_3EME_MATHS_PART1.forEach((lesson) => {
+  const schema = MATHS_3EME_PART1_SCHEMAS[lesson.id];
+  if (!schema) return;
+  lesson.schemas = [schema];
+  const targetSecId = PART1_SCHEMA_SECTION_TARGET[lesson.id];
+  const sec = (lesson.sections || []).find((s) => s.id === targetSecId) || lesson.sections?.[0];
+  if (sec) {
+    sec.schemaIds = Array.isArray(sec.schemaIds) ? [...sec.schemaIds, schema.id] : [schema.id];
+  }
+});

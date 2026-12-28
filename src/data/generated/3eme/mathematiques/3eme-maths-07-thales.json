@@ -158,6 +158,9 @@
             "AN = \\frac{AM \\times AC}{AB}"
           ]
         }
+      ],
+      "schema_ids": [
+        "3e-maths-07-thales-configs"
       ]
     },
     {
@@ -600,5 +603,23 @@
     "wolof_pret": false
   },
   "partie": "Partie 2 : Activités géométriques",
-  "resume_court": "Étude complète du théorème de Thalès en classe de troisième : configurations emboîtées et papillon, calculs de longueurs par le théorème direct, démonstrations de parallélisme par la réciproque et la contraposée, applications au trapèze et au partage de segments."
+  "resume_court": "Étude complète du théorème de Thalès en classe de troisième : configurations emboîtées et papillon, calculs de longueurs par le théorème direct, démonstrations de parallélisme par la réciproque et la contraposée, applications au trapèze et au partage de segments.",
+  "schemas": [
+    {
+      "id": "3e-maths-07-thales-configs",
+      "titre": "Les deux configurations du théorème de Thalès (triangle et papillon)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Configurations triangle et papillon du théorème de Thalès\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Théorème de Thalès : si (MN) // (BC), alors AM / AB = AN / AC = MN / BC</text>\n\n  <!-- Gauche : Configuration triangle -->\n  <rect x=\"24\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Configuration « Triangle »</text>\n\n  <polygon points=\"185,84 82,238 298,238\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.2\"/>\n  <!-- Segment MN parallèle à BC en y=161 : M(133.5,161), N(241.5,161) -->\n  <line x1=\"133\" y1=\"161\" x2=\"242\" y2=\"161\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <line x1=\"82\" y1=\"238\" x2=\"298\" y2=\"238\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <text x=\"185\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"122\" y=\"160\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M</text>\n  <text x=\"252\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"72\" y=\"244\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"308\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n  <text x=\"185\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">(MN) // (BC) · M ∈ [AB], N ∈ [AC]</text>\n\n  <!-- Droite : Configuration papillon -->\n  <rect x=\"374\" y=\"42\" width=\"322\" height=\"238\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Configuration « Papillon »</text>\n\n  <!-- Sommet A en (535, 160) ; M(462, 96), N(608, 96) ; B(628, 240), C(442, 240) -->\n  <polygon points=\"535,160 462,96 608,96\" fill=\"#FEF2F2\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"535,160 628,240 442,240\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"462\" y1=\"96\" x2=\"608\" y2=\"96\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n  <line x1=\"442\" y1=\"240\" x2=\"628\" y2=\"240\" stroke=\"#E85D3F\" stroke-width=\"2.8\"/>\n\n  <circle cx=\"535\" cy=\"160\" r=\"3.5\" fill=\"#0F172A\"/>\n  <text x=\"550\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">A</text>\n  <text x=\"454\" y=\"92\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">M</text>\n  <text x=\"616\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">N</text>\n  <text x=\"434\" y=\"246\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">C</text>\n  <text x=\"636\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">B</text>\n  <text x=\"535\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">A entre M et B, et entre N et C</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Théorème direct : sert à calculer une longueur quand on sait que (MN) // (BC)."
+        },
+        {
+          "num": 2,
+          "label": "Réciproque : sert à démontrer que (MN) // (BC) si AM/AB = AN/AC et si les points sont alignés dans le même ordre."
+        }
+      ]
+    }
+  ]
 }

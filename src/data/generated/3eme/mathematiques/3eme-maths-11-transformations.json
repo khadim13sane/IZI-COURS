@@ -215,6 +215,9 @@
             "\\widehat{MOM'} = \\alpha"
           ]
         }
+      ],
+      "schema_ids": [
+        "3e-maths-11-isometries"
       ]
     },
     {
@@ -566,5 +569,23 @@
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "Partie 2 : Activités géométriques"
+  "partie": "Partie 2 : Activités géométriques",
+  "schemas": [
+    {
+      "id": "3e-maths-11-isometries",
+      "titre": "Les trois isométries clés : symétrie axiale, symétrie centrale et rotation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie axiale, symétrie centrale et rotation\">\n  <defs>\n    <marker id=\"m11Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Isométries du plan : conservation des longueurs, des angles et des aires</text>\n\n  <!-- 1. Symétrie axiale -->\n  <rect x=\"20\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">1. Symétrie axiale</text>\n  <line x1=\"127\" y1=\"80\" x2=\"127\" y2=\"230\" stroke=\"#E85D3F\" stroke-width=\"2.4\" stroke-dasharray=\"5 3\"/>\n  <text x=\"135\" y=\"92\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">(Δ)</text>\n  <line x1=\"62\" y1=\"156\" x2=\"192\" y2=\"156\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/>\n  <rect x=\"127\" y=\"146\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <circle cx=\"62\" cy=\"156\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"52\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"192\" cy=\"156\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"202\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"127\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">(Δ) = médiatrice de [MM']</text>\n\n  <!-- 2. Symétrie centrale -->\n  <rect x=\"253\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">2. Symétrie centrale</text>\n  <line x1=\"290\" y1=\"204\" x2=\"430\" y2=\"112\" stroke=\"#64748B\" stroke-width=\"1.8\"/>\n  <circle cx=\"360\" cy=\"158\" r=\"5\" fill=\"#E85D3F\"/><text x=\"368\" y=\"176\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">O</text>\n  <circle cx=\"290\" cy=\"204\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"282\" y=\"218\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"430\" cy=\"112\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"438\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">O = milieu de [MM'] (180°)</text>\n\n  <!-- 3. Rotation -->\n  <rect x=\"486\" y=\"42\" width=\"214\" height=\"228\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"593\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Rotation (O ; α)</text>\n  <!-- O en (550, 200), M en (642, 200), M' en (596, 120) (angle 60°) -->\n  <line x1=\"550\" y1=\"200\" x2=\"642\" y2=\"200\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <line x1=\"550\" y1=\"200\" x2=\"596\" y2=\"120\" stroke=\"#0F766E\" stroke-width=\"2\"/>\n  <path d=\"M610 200 A60 60 0 0 0 580 148\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#m11Red)\"/>\n  <text x=\"614\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <circle cx=\"550\" cy=\"200\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"540\" y=\"212\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <circle cx=\"642\" cy=\"200\" r=\"4.5\" fill=\"#3B82F6\"/><text x=\"652\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">M</text>\n  <circle cx=\"596\" cy=\"120\" r=\"4.5\" fill=\"#0F766E\"/><text x=\"606\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F766E\">M'</text>\n  <text x=\"593\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">OM = OM' et angle MOM' = α</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Toutes les isométries (translation, symétries, rotation) conservent l’alignement, les distances, les angles et les aires."
+        },
+        {
+          "num": 2,
+          "label": "La composée de deux symétries axiales d’axes parallèles est une translation ; d’axes sécants en O, c’est une rotation de centre O."
+        }
+      ]
+    }
+  ]
 }
