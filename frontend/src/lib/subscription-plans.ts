@@ -16,7 +16,7 @@ export const PLANS: Record<PlanId, Plan> = {
   MONTHLY: {
     id: 'MONTHLY',
     label: 'Pass mensuel',
-    amountFcfa: 100, // TEMPORAIRE : test Moneriz en production (minimum Moneriz 100 F), remettre 2000
+    amountFcfa: 50, // TEMPORAIRE : test Moneriz en production, remettre 2000
     days: 30,
     periodLabel: '/mois',
   },
