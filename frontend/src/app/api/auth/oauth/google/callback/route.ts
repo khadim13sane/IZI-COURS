@@ -95,7 +95,19 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
         allowedOrigins(),
         errorCode,
       );
-      return back ? NextResponse.redirect(back, 302) : redirectToAuthError(errorCode, redirectOpts);
+      if (back) return NextResponse.redirect(back, 302);
+      // Daraji défini (CLIENT_APP_URL) : l'erreur y revient toujours, même quand
+      // Daraji et izikit partagent l'adresse (daradjisn.com) ou que la connexion
+      // a commencé ailleurs (pas de cookie next). La page /auth/error d'izikit
+      // n'est pas servie sur le domaine de Daraji.
+      const daraji = clientAppHome(process.env.CLIENT_APP_URL);
+      if (daraji) {
+        return NextResponse.redirect(
+          `${new URL(daraji).origin}/#/compte?authError=${encodeURIComponent(errorCode)}`,
+          302,
+        );
+      }
+      return redirectToAuthError(errorCode, redirectOpts);
     };
 
     const provider = tryCreateGoogleProvider();

@@ -429,6 +429,29 @@ describe('GET /api/auth/oauth/google/callback', () => {
       );
     });
 
+    it('goes back to Daraji when Daraji and izikit share one address (daradjisn.com)', async () => {
+      process.env.APP_URL = 'https://daradjisn.com';
+      process.env.CLIENT_APP_URL = 'https://daradjisn.com';
+      try {
+        await seedCookie('app-oauth-next', 'https://daradjisn.com/#/td');
+        const res = await GET(makeReq({ code: 'c', state: STATE }));
+        expect(res.headers.get('location')).toBe('https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH');
+      } finally {
+        delete process.env.CLIENT_APP_URL;
+      }
+    });
+
+    it('goes back to Daraji even when the sign-in was started elsewhere (no next cookie)', async () => {
+      process.env.APP_URL = 'https://daradjisn.com';
+      process.env.CLIENT_APP_URL = 'https://daradjisn.com';
+      try {
+        const res = await GET(makeReq({ code: 'c', state: STATE }));
+        expect(res.headers.get('location')).toBe('https://daradjisn.com/#/compte?authError=OAUTH_STATE_MISMATCH');
+      } finally {
+        delete process.env.CLIENT_APP_URL;
+      }
+    });
+
     it('GOOGLE_EMAIL_NOT_VERIFIED → Daraji account page with authError', async () => {
       process.env.ALLOWED_ORIGINS = 'http://localhost:8090';
       await seedCookie('app-oauth-state', STATE);
