@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="220" height="220" role="img" aria-label="Logo DaradjiSN">
   <rect width="100" height="100" rx="22" fill="#15173A" />
-  <path fill="#EA5F43" d="M23 19H60a7 7 0 0 1 0 14H23Z" />
-  <path fill="#F39C12" d="M23 35H74a7 7 0 0 1 0 14H23Z" />
-  <path fill="#F2AE35" d="M23 51H74a7 7 0 0 1 0 14H23Z" />
-  <path fill="#F7BC45" d="M23 67H60a7 7 0 0 1 0 14H23Z" />
+  <clipPath id="drj-d"><path d="M23 19H48C68 19 82 32 82 50S68 81 48 81H23Z" /></clipPath>
+  <rect x="23" y="19" width="59" height="12.875" clip-path="url(#drj-d)" fill="#EA5F43" />
+  <rect x="23" y="35.375" width="59" height="12.875" clip-path="url(#drj-d)" fill="#F39C12" />
+  <rect x="23" y="51.75" width="59" height="12.875" clip-path="url(#drj-d)" fill="#F2AE35" />
+  <rect x="23" y="68.125" width="59" height="12.875" clip-path="url(#drj-d)" fill="#F7BC45" />
 </svg>

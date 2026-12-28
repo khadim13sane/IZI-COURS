@@ -1,10 +1,13 @@
-const CACHE_NAME = 'daraji-cache-v241';
+const CACHE_NAME = 'daraji-cache-v242';
 const IZIKIT_PAGES = new Set(['/login', '/signup', '/verify-email', '/forgot-password', '/reset-password']);
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './assets/logo-daraji.svg',
+  './assets/icone-32.png',
+  './assets/icone-180.png',
+  './assets/icone-512.png',
   './assets/images/hero-students.jpg',
   './assets/images/exam-prep.jpg',
   './assets/images/offline-study.jpg',

@@ -1,17 +1,28 @@
 {
-  "name": "Daraji — Plateforme éducative Sénégal",
-  "short_name": "Daraji",
+  "name": "DaradjiSN — Plateforme éducative Sénégal",
+  "short_name": "DaradjiSN",
   "description": "Cours, exercices corrigés, quiz et préparation au BFEM et au Baccalauréat au Sénégal.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F6F4FB",
-  "theme_color": "#1E1B4B",
+  "theme_color": "#15173A",
   "lang": "fr",
   "icons": [
     {
       "src": "./assets/logo-daraji.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "./assets/icone-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
