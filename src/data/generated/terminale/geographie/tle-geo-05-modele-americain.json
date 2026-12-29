@@ -76,7 +76,10 @@
           "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards $/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-geo-05-puissance-fragilites"
+      ]
     },
     {
       "titre": "II. Une puissance sectorielle complète : agrobusiness, industries de pointe et économie tertiaire",
@@ -443,5 +446,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-geo-05-puissance-fragilites",
+      "titre": "Le modèle économique américain : piliers de l’hyperpuissance et fragilités",
+      "legende": "Bilan structuré opposant les quatre grands atouts du modèle américain (dollar, innovation, secteurs complets, soft/hard power) à ses quatre limites structurelles.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le modèle américain : puissance complète et fragilités internes</text>\n\n  <!-- Left: Puissance -->\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"222\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#3B82F6\"/>\n  <text x=\"177\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">4 piliers de l’hyperpuissance</text>\n\n  <text x=\"36\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">1. Suprématie financière &amp; monétaire</text>\n  <text x=\"44\" y=\"111\" font-size=\"9.5\" fill=\"#334155\">Dollar (1re monnaie mondiale), Wall Street, Nasdaq</text>\n\n  <text x=\"36\" y=\"135\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">2. Innovation, R&amp;D &amp; GAFAM</text>\n  <text x=\"44\" y=\"150\" font-size=\"9.5\" fill=\"#334155\">Silicon Valley, IA, universités (MIT, Harvard), brain drain</text>\n\n  <text x=\"36\" y=\"174\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">3. Puissance sectorielle complète</text>\n  <text x=\"44\" y=\"189\" font-size=\"9.5\" fill=\"#334155\">Agrobusiness, 1er producteur pétrole/gaz, aéronautique</text>\n\n  <text x=\"36\" y=\"213\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">4. État-stratège, Hard &amp; Soft Power</text>\n  <text x=\"44\" y=\"228\" font-size=\"9.5\" fill=\"#334155\">1er budget militaire, IRA/CHIPS Act, culture (Hollywood)</text>\n  <text x=\"36\" y=\"254\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3B82F6\">1er PIB mondial (~28 000 Mds USD)</text>\n\n  <!-- Right: Fragilités -->\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"222\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#E85D3F\"/>\n  <text x=\"503\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">4 fragilités structurelles</text>\n\n  <text x=\"362\" y=\"96\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">1. Déficits jumeaux &amp; dette colossale</text>\n  <text x=\"370\" y=\"111\" font-size=\"9.5\" fill=\"#334155\">Déficit commercial + dette fédérale (&gt; 120 % du PIB)</text>\n\n  <text x=\"362\" y=\"135\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">2. Fractures sociales &amp; territoriales</text>\n  <text x=\"370\" y=\"150\" font-size=\"9.5\" fill=\"#334155\">Fortes inégalités, accès inégal à la santé, polarisation</text>\n\n  <text x=\"362\" y=\"174\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">3. Infrastructures &amp; empreinte carbone</text>\n  <text x=\"370\" y=\"189\" font-size=\"9.5\" fill=\"#334155\">Réseaux vieillissants · 2e émetteur mondial de CO2</text>\n\n  <text x=\"362\" y=\"213\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">4. Contestation géopolitique</text>\n  <text x=\"370\" y=\"228\" font-size=\"9.5\" fill=\"#334155\">Rivalité technologique avec la Chine, montée des BRICS+</text>\n  <text x=\"362\" y=\"254\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Vers un monde de plus en plus multipolaire</text>\n\n  <rect x=\"24\" y=\"282\" width=\"632\" height=\"40\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\"/>\n  <text x=\"340\" y=\"306\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Nuance BAC : une puissance non pas en déclin absolu, mais en « déclin relatif » face à l’Asie.</text>\n</svg>"
+    }
+  ]
 }

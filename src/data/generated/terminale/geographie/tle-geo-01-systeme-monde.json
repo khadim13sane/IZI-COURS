@@ -120,7 +120,10 @@
           "contenu": "En Afrique de l’Ouest, les capitales littorales dotées de ports en eau profonde et d’aéroports internationaux (Dakar, Abidjan, Lagos, Tema) sont des interfaces actives connectées aux grandes routes maritimes et aux câbles numériques. En revanche, les espaces sahéliens enclavés (Mali, Niger, Burkina Faso) subissent des surcoûts logistiques élevés et une fragilité sécuritaire qui freinent leur intégration, d’où l’enjeu stratégique de la ZLECAf."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-geo-01-centres-peripheries"
+      ]
     },
     {
       "titre": "IV. Tensions, contestations et défis contemporains du système-monde",
@@ -442,5 +445,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-geo-01-centres-peripheries",
+      "titre": "Architecture hiérarchisée du système-monde : centres, périphéries et marges",
+      "legende": "Modèle centre-périphérie montrant la polarisation des flux (capitaux, marchandises, données, migrations) autour des pôles d’impulsion et la diversité des périphéries.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le système-monde : hiérarchie des territoires et flux</text>\n\n  <!-- Concentric model left -->\n  <ellipse cx=\"220\" cy=\"182\" rx=\"196\" ry=\"126\" fill=\"#F8FAFC\" stroke=\"#94A3B8\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/>\n  <text x=\"220\" y=\"75\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\">MARGES &amp; PÉRIPHÉRIES ENCLAVÉES (PMA, zones en crise)</text>\n\n  <ellipse cx=\"220\" cy=\"188\" rx=\"146\" ry=\"92\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"220\" y=\"114\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#047857\">PÉRIPHÉRIES INTÉGRÉES (BRICS, pays émergents, pétroliers)</text>\n\n  <ellipse cx=\"220\" cy=\"194\" rx=\"90\" ry=\"54\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"220\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">CENTRES D’IMPULSION</text>\n  <text x=\"220\" y=\"193\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0F172A\">Amérique du Nord · UE · Asie de l’Est</text>\n  <text x=\"220\" y=\"209\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">Villes mondiales, bourses, R&amp;D, FTN</text>\n\n  <!-- Flux arrows -->\n  <line x1=\"120\" y1=\"242\" x2=\"160\" y2=\"218\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <polygon points=\"158,214 167,214 162,222\" fill=\"#E85D3F\"/>\n  <line x1=\"280\" y1=\"218\" x2=\"320\" y2=\"242\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <polygon points=\"322,238 327,246 318,245\" fill=\"#3B82F6\"/>\n  <text x=\"92\" y=\"260\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"600\" fill=\"#E85D3F\">Matières 1res, produits</text>\n  <text x=\"92\" y=\"272\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"600\" fill=\"#E85D3F\">manufacturés, migrations</text>\n  <text x=\"346\" y=\"260\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"600\" fill=\"#3B82F6\">IDE, technologies,</text>\n  <text x=\"346\" y=\"272\" text-anchor=\"middle\" font-size=\"9\" font-weight=\"600\" fill=\"#3B82F6\">services &amp; normes</text>\n\n  <!-- Right panel: Actors & Flows -->\n  <rect x=\"434\" y=\"54\" width=\"222\" height=\"122\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.4\"/>\n  <text x=\"545\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Acteurs moteurs</text>\n  <text x=\"446\" y=\"94\" font-size=\"9.5\" fill=\"#0F172A\">- FTN (chaînes de valeur mondiales)</text>\n  <text x=\"446\" y=\"111\" font-size=\"9.5\" fill=\"#0F172A\">- États &amp; blocs régionaux (UE, ACEUM)</text>\n  <text x=\"446\" y=\"128\" font-size=\"9.5\" fill=\"#0F172A\">- Institutions (OMC, FMI, BM, G20)</text>\n  <text x=\"446\" y=\"145\" font-size=\"9.5\" fill=\"#0F172A\">- ONG, diasporas &amp; métropoles</text>\n  <text x=\"446\" y=\"162\" font-size=\"9.5\" font-weight=\"600\" fill=\"#E85D3F\">- Acteurs illicites (zones grises)</text>\n\n  <rect x=\"434\" y=\"188\" width=\"222\" height=\"122\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"545\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">4 grands types de flux</text>\n  <text x=\"446\" y=\"228\" font-size=\"9.5\" fill=\"#0F172A\">- Marchandises (80 % par mer,</text>\n  <text x=\"454\" y=\"241\" font-size=\"9.5\" fill=\"#334155\">conteneurisation, façades maritimes)</text>\n  <text x=\"446\" y=\"259\" font-size=\"9.5\" fill=\"#0F172A\">- Capitaux &amp; IDE (instantanés)</text>\n  <text x=\"446\" y=\"276\" font-size=\"9.5\" fill=\"#0F172A\">- Informations (câbles sous-marins)</text>\n  <text x=\"446\" y=\"293\" font-size=\"9.5\" fill=\"#0F172A\">- Humains (migrations, tourisme)</text>\n</svg>"
+    }
+  ]
 }
