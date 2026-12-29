@@ -44,6 +44,29 @@ describe('corrigés de TD', () => {
     expect(checked).toBeGreaterThan(100);
   });
 
+  it('aucune correction n’est restée dans les leçons publiques (lessonView les charge ici)', () => {
+    const lessonsText = readFileSync(
+      join(process.cwd(), '..', 'src/data/publicLessons.generated.js'),
+      'utf8',
+    );
+    expect(lessonsText).not.toMatch(/"solution":/);
+    let checked = 0;
+    for (const file of files) {
+      const data = JSON.parse(readFileSync(join(DIR, file), 'utf8')) as Group;
+      for (const solutions of Object.values(data)) {
+        for (const text of Object.values(solutions)) {
+          if (text.length < 120) continue; // textes courts : recoupements possibles avec le cours
+          checked += 1;
+          expect(
+            lessonsText.includes(JSON.stringify(text).slice(1, -1)),
+            `${file} : une correction figure dans les leçons publiques`,
+          ).toBe(false);
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(500);
+  });
+
   it('les TD du dossier et le TD rédigé à la main sont couverts', () => {
     expect(TD_CORRIGES_GROUP['6eme-maths-01-nombres-decimaux']).toBeTruthy();
     expect(TD_CORRIGES_GROUP['3eme-maths-01-racine-carree']).toBeTruthy();

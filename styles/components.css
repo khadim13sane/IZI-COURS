@@ -689,6 +689,12 @@
   margin-bottom: 1rem;
 }
 
+.solution-lock {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 0.3rem;
+}
+
 .solution-box {
   margin-top: 0.85rem;
   padding: 0.9rem 1rem;

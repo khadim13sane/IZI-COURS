@@ -59,7 +59,7 @@ export function generateAssistantReply(question, store, ctx, { coachMode = true,
       const ex = lesson.exercises[0];
       return coachMode
         ? `Voici un entraînement type examen sur « ${lesson.title} » :\n${ex.statement}\nÉtape 1 : quelle formule ou propriété du cours vas-tu utiliser en premier ?`
-        : `Exercice type sur « ${lesson.title} » :\n${ex.statement}\nCorrection :\n${ex.solution}`;
+        : `Exercice type sur « ${lesson.title} » :\n${ex.statement}\nEssaie de le résoudre, puis compare avec la correction détaillée de l’exercice dans la section « Exercices » du chapitre (Pass).`;
     }
     return 'Astuce examen (BFEM / Bac) : va dans la rubrique « Annales » pour traiter un sujet complet de 2020 à 2025 sur 20 points avec le chronomètre !';
   }

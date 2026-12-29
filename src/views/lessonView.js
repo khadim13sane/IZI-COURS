@@ -9,7 +9,13 @@ import { bindSvtDiagrams, renderSvtDiagram } from '../components/svtDiagram.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
-import { formatMathInline, formatExerciseContent, formatFormulaBox, formatRichText, formatBulletList } from '../utils/mathFormat.js';
+import { formatMathInline, formatExerciseContent, formatFormulaBox, formatRichText, formatBulletList, renderAllMath } from '../utils/mathFormat.js';
+import { hasActivePass } from '../lib/passAccess.js';
+import { getCurrentUser } from '../lib/cloud.js';
+import { getCachedTdSolutions, loadTdCorrections } from '../lib/corriges.js';
+import { lessonExerciseKey } from '../data/tdBuild.js';
+import { openPassPaywallModal } from '../components/passPaywallModal.js';
+import { openAuthModal } from '../components/authModal.js';
 
 const DEFAULT_EXERCISES_PER_PAGE = 10;
 const exerciseUiStateByLesson = new Map();
@@ -38,29 +44,57 @@ function formatExerciseHeading(ex, globalIdx) {
   return `Exercice ${num} : ${title}`;
 }
 
-function renderExerciseCardsHtml(exercises, startIdx, expandedSet) {
+const SOLUTION_MISSING_TEXT = 'Correction non disponible pour cet exercice.';
+
+/**
+ * Correction d'un exercice : texte local (leçon personnalisée) ou correction servie par izikit
+ * (Pass exigé), déjà chargée. null = pas (encore) disponible ; undefined = rien à afficher.
+ */
+function exerciseSolutionText(lesson, ex, globalIdx) {
+  if (typeof ex.solution === 'string') return ex.solution;
+  if (lesson.corrigesServeur !== true) return undefined;
+  const loaded = getCachedTdSolutions(lesson.id);
+  if (!loaded) return null;
+  return (
+    loaded[`L${globalIdx + 1}`] ??
+    loaded[lessonExerciseKey(lesson.exercises.length, globalIdx)] ??
+    SOLUTION_MISSING_TEXT
+  );
+}
+
+function solutionButtonHtml(expanded, locked) {
+  if (expanded) return 'Masquer la correction';
+  return `Afficher la correction détaillée${locked ? ` <span class="solution-lock" aria-label="réservé au Pass">${renderIcon('lock', { size: 14 })}</span>` : ''}`;
+}
+
+function renderExerciseCardsHtml(exercises, startIdx, expandedSet, lesson) {
+  const locked = !hasActivePass();
   return exercises
     .map((ex, offset) => {
       const globalIdx = startIdx + offset;
-      const isExpanded = expandedSet.has(globalIdx);
+      const text = exerciseSolutionText(lesson, ex, globalIdx);
+      const hasSolutionUi = text !== undefined;
+      const isExpanded = expandedSet.has(globalIdx) && typeof text === 'string';
       return `
         <article class="exercise-card" data-exercise-index="${globalIdx}">
           <h3>${formatMathInline(formatExerciseHeading(ex, globalIdx))}</h3>
           <div class="exercise-statement" style="margin-top:0.45rem;">${formatExerciseContent(ex.statement)}</div>
-          <button
+          ${
+            hasSolutionUi
+              ? `<button
             type="button"
             class="btn btn-outline btn-sm toggle-solution-btn"
             data-target="solution-${globalIdx}"
             data-exercise-index="${globalIdx}"
             aria-expanded="${isExpanded ? 'true' : 'false'}"
             style="margin-top:0.75rem;"
-          >
-            ${isExpanded ? 'Masquer la correction' : 'Afficher la correction détaillée'}
-          </button>
+          >${solutionButtonHtml(isExpanded, text === null && locked)}</button>
           <div id="solution-${globalIdx}" class="solution-box" ${isExpanded ? '' : 'hidden'}>
             <strong>Correction pas à pas :</strong>
-            <div class="exercise-solution" style="margin-top:0.35rem;">${formatExerciseContent(ex.solution)}</div>
-          </div>
+            <div class="exercise-solution" style="margin-top:0.35rem;">${typeof text === 'string' && isExpanded ? formatExerciseContent(text) : ''}</div>
+          </div>`
+              : ''
+          }
         </article>
       `;
     })
@@ -876,7 +910,7 @@ export function renderLessonView(store, lessonId) {
                     <div id="exercises-section-body" style="margin-top:0.85rem;">
                       ${renderPaginationBar('top', exUi.page, totalPages, allExercises.length, pageSize)}
                       <div id="exercises-list">
-                        ${renderExerciseCardsHtml(visibleExercises, startIdx, exUi.expanded)}
+                        ${renderExerciseCardsHtml(visibleExercises, startIdx, exUi.expanded, lesson)}
                       </div>
                       ${renderPaginationBar('bottom', exUi.page, totalPages, allExercises.length, pageSize)}
                     </div>
@@ -1175,7 +1209,7 @@ export function bindLessonView(container, store, lessonId) {
       exercisesBody.innerHTML = `
         ${renderPaginationBar('top', exUi.page, totalPages, allExercises.length, pageSize)}
         <div id="exercises-list">
-          ${renderExerciseCardsHtml(visible, startIdx, exUi.expanded)}
+          ${renderExerciseCardsHtml(visible, startIdx, exUi.expanded, lesson)}
         </div>
         ${renderPaginationBar('bottom', exUi.page, totalPages, allExercises.length, pageSize)}
       `;
@@ -1189,15 +1223,48 @@ export function bindLessonView(container, store, lessonId) {
       if (solBtn) {
         const box = exercisesBody.querySelector(`#${solBtn.dataset.target}`);
         if (!box) return;
-        const hidden = box.hidden;
-        box.hidden = !hidden;
         const idx = Number(solBtn.dataset.exerciseIndex);
-        if (Number.isFinite(idx)) {
-          if (hidden) exUi.expanded.add(idx);
-          else exUi.expanded.delete(idx);
+        const setOpen = (open) => {
+          box.hidden = !open;
+          if (Number.isFinite(idx)) {
+            if (open) exUi.expanded.add(idx);
+            else exUi.expanded.delete(idx);
+          }
+          solBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          solBtn.innerHTML = solutionButtonHtml(open, false);
+        };
+        const fill = (text) => {
+          const body = box.querySelector('.exercise-solution');
+          if (body) body.innerHTML = formatExerciseContent(text);
+          renderAllMath(box);
+        };
+        if (!box.hidden) return setOpen(false);
+
+        const text = Number.isFinite(idx) ? exerciseSolutionText(lesson, allExercises[idx], idx) : undefined;
+        if (typeof text === 'string') {
+          fill(text);
+          return setOpen(true);
         }
-        solBtn.setAttribute('aria-expanded', hidden ? 'true' : 'false');
-        solBtn.textContent = hidden ? 'Masquer la correction' : 'Afficher la correction détaillée';
+        // Correction servie par izikit : compte et Pass exigés (le serveur vérifie aussi).
+        if (!getCurrentUser()) return openAuthModal();
+        if (!hasActivePass()) return openPassPaywallModal({ feature: 'les corrections détaillées des exercices' });
+        solBtn.disabled = true;
+        const body = box.querySelector('.exercise-solution');
+        if (body) body.textContent = 'Chargement de la correction…';
+        setOpen(true);
+        loadTdCorrections(lesson.id).then((outcome) => {
+          solBtn.disabled = false;
+          if (!box.isConnected) return;
+          if (outcome === 'ok') {
+            fill(exerciseSolutionText(lesson, allExercises[idx], idx) || SOLUTION_MISSING_TEXT);
+            return;
+          }
+          setOpen(false);
+          if (outcome === 'login') openAuthModal();
+          else if (outcome === 'pass') openPassPaywallModal({ feature: 'les corrections détaillées des exercices' });
+          else if (outcome === 'missing') showToast(SOLUTION_MISSING_TEXT);
+          else showToast('Impossible de charger la correction. Vérifie ta connexion et réessaie.');
+        });
         return;
       }
 

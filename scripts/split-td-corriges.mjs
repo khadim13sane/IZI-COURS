@@ -2,7 +2,7 @@
 /**
  * Sépare les corrigés des TD des énoncés.
  *
- * Entrées : src/data/lessons.js (TD construits à partir des exercices des leçons),
+ * Entrées : src/data/lessons.source.js (TD construits à partir des exercices des leçons),
  *           src/data/td-sources/ (TD du dossier et TD rédigé à la main, corrigés compris).
  * Sorties :
  *  - src/data/td-publics.generated.js : les TD du dossier et le TD rédigé à la main, sans corrigés
@@ -21,7 +21,12 @@
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { TD_SOLUTION_PLACEHOLDERS, buildTdFromLesson, normalizeFolderTd } from '../src/data/tdBuild.js';
+import {
+  TD_SOLUTION_PLACEHOLDERS,
+  buildTdFromLesson,
+  lessonExerciseKey,
+  normalizeFolderTd
+} from '../src/data/tdBuild.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC_OUT = join(ROOT, 'src/data/td-publics.generated.js');
@@ -81,6 +86,25 @@ export function buildOutputs({ lessons, folderDocs, curatedDocs }) {
     put(raw.lessonId || raw.id, raw.classId || '6eme', raw.subjectId || 'mathematiques', normalizeFolderTd(raw));
   }
 
+  // Corrections des exercices DANS la leçon (lessonView) : elles ne sont plus dans les leçons
+  // publiques. Quand le TD d'un même id vient d'un autre document (dossier ou TD rédigé à la main),
+  // ses clés A1/B1… ne correspondent pas aux exercices de la leçon : on ajoute alors des clés
+  // « L1 », « L2 »… (exercice n de la leçon). Sinon A/B suffisent (lessonExerciseKey, tdBuild.js).
+  for (const lesson of lessons) {
+    const exs = Array.isArray(lesson.exercises) ? lesson.exercises : [];
+    exs.forEach((ex, j) => {
+      const text = ex?.solution;
+      if (typeof text !== 'string' || !text || TD_SOLUTION_PLACEHOLDERS.includes(text)) return;
+      let entry = byId.get(lesson.id);
+      if (entry?.solutions[lessonExerciseKey(exs.length, j)] === text) return;
+      if (!entry) {
+        entry = { group: `${lesson.classId}__${lesson.subjectId}`, solutions: {} };
+        byId.set(lesson.id, entry);
+      }
+      entry.solutions[`L${j + 1}`] = text;
+    });
+  }
+
   const groups = new Map();
   const groupOf = {};
   for (const tdId of [...byId.keys()].sort()) {
@@ -115,7 +139,7 @@ export function buildOutputs({ lessons, folderDocs, curatedDocs }) {
 async function main() {
   const check = process.argv.includes('--check');
   const url = (rel) => pathToFileURL(join(ROOT, rel)).href;
-  const { INITIAL_LESSONS } = await import(url('src/data/lessons.js'));
+  const { INITIAL_LESSONS } = await import(url('src/data/lessons.source.js'));
   const { TD_FOLDER_DOCUMENTS } = await import(url('src/data/td-sources/index.js'));
   const { CURATED_TD_DOCUMENTS } = await import(url('src/data/td-sources/curated.js'));
   const out = buildOutputs({

@@ -126,6 +126,17 @@ export function normalizeFolderTd(raw) {
   };
 }
 
+/**
+ * Clé, dans la réponse du serveur, de la correction de l'exercice `index` (base 0) d'une leçon
+ * qui compte `count` exercices : même découpage A/B que buildTdFromLesson (première moitié en A).
+ * Si le TD du même id est un autre document, la correction est sous « L<n> » (voir
+ * scripts/split-td-corriges.mjs) : lire d'abord `solutions[L<n>]`, puis cette clé.
+ */
+export function lessonExerciseKey(count, index) {
+  const mid = Math.max(1, Math.ceil(count / 2));
+  return `${index < mid ? 'A' : 'B'}${index + 1}`;
+}
+
 /** Clé d'un exercice dans la réponse du serveur : série + numéro (« A1 », « B7 »). */
 export function tdSolutionKey(part, num) {
   return `${part}${num}`;

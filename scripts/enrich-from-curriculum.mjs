@@ -530,7 +530,7 @@ async function main() {
     process.exit(1);
   }
 
-  const { INITIAL_LESSONS } = await import('../src/data/lessons.js');
+  const { INITIAL_LESSONS } = await import('../src/data/lessons.source.js');
   const candidates = INITIAL_LESSONS.filter(
     (l) =>
       l.isDemo !== true && // jamais de quota API sur les leçons de démonstration
