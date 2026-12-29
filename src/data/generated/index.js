@@ -123434,6 +123434,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Le centre nerveux du réflexe rotulien siège dans la moelle lombaire (L2–L4), située au-dessous de la lésion thoracique T8. Les arcs réflexes lombaires étant intacts, les réflexes rotuliens sont conservés des deux côtés."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Chute d'un manguier : lésion de la moelle épinière",
+        "enonce": "À Kaolack, un jeune homme tombe d'un manguier. Au service de traumatologie, le médecin conclut à une section complète de la moelle épinière au niveau thoracique. Une fois la phase initiale passée, il constate : absence de mouvements volontaires et de sensibilité dans les deux jambes, mais un réflexe rotulien (extension de la jambe après un coup sur le tendon) toujours présent.\n1) Expliquer pourquoi le blessé ne ressent plus rien dans les jambes et ne peut plus les bouger volontairement.\n2) Expliquer pourquoi le réflexe rotulien persiste malgré la section.\n3) Rappeler les lois de Magendie sur les racines rachidiennes et prévoir l'effet de la section de la seule racine dorsale d'un nerf rachidien de la jambe.",
+        "corrige_etapes": [
+          "1) Les messages sensitifs montent vers l'encéphale par des voies ascendantes de la substance blanche, et les ordres moteurs volontaires descendent par des voies descendantes. La section interrompt ces deux voies : l'information sensitive n'atteint plus le cortex (plus de sensation) et les ordres du cortex n'atteignent plus les motoneurones des jambes (plus de mouvement volontaire).",
+          "2) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : neurone sensitif, centre nerveux médullaire, motoneurone. Cet arc est intact et ne dépend pas de l'encéphale, donc le réflexe persiste. Le blessé ne le ressent pas, car l'information ne remonte plus.",
+          "3) Loi de Magendie : la racine dorsale (avec le ganglion spinal) est sensitive, la racine ventrale est motrice. La section de la seule racine dorsale supprime la sensibilité de la région concernée, mais la motricité volontaire reste possible ; le réflexe correspondant est lui aussi aboli, puisque l'entrée de l'arc est coupée."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123986,6 +123998,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. La fibre A est une fibre nerveuse myélinisée de gros calibre ; la fibre B est une fibre nerveuse amyélinique (fibre de Remak).",
           "2. Les 60 couches membranaires forment la gaine de myéline. Elle se forme par l'enroulement progressif en spirale de la membrane plasmique d'une cellule de Schwann autour de l'axone, avec expulsion du cytoplasme entre les spires (d'où une gaine riche en lipides isolants).",
           "3. Rapport des vitesses : $\\frac{v_A}{v_B} = \\frac{72}{1{,}2} = 60$. La fibre A conduit 60 fois plus vite que la fibre B grâce à deux facteurs structuraux : (a) la présence de la gaine de myéline interrompue par les nœuds de Ranvier, qui impose une conduction saltatoire rapide ; (b) son diamètre beaucoup plus grand ($12\\,\\mu\\text{m}$ contre $1\\,\\mu\\text{m}$), qui réduit la résistance électrique interne de l'axoplasme."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La lèpre et les cellules de Schwann",
+        "enonce": "Dans un centre de santé de Dakar, un patient atteint de lèpre ne sent plus les brûlures aux doigts : il se blesse sans s'en apercevoir en préparant le repas. Le bacille responsable s'installe dans les cellules de Schwann des nerfs périphériques et détruit peu à peu la gaine de myéline.\n1) Rappeler le rôle des cellules de Schwann et celui de la gaine de myéline.\n2) Un nerf conduit l'influx à $80\\text{ m.s}^{-1}$ quand ses fibres sont myélinisées, et à $1\\text{ m.s}^{-1}$ quand elles ne le sont plus. Calculer la durée de conduction sur $1{,}6\\text{ m}$ (de la main à la moelle puis au cerveau) dans les deux cas.\n3) Expliquer l'insensibilité du malade et le danger qui en résulte.",
+        "corrige_etapes": [
+          "1) Les cellules de Schwann s'enroulent autour de l'axone et forment la gaine de myéline, isolant électrique. La myéline accélère la conduction : l'influx saute d'un nœud de Ranvier au suivant (conduction saltatoire) au lieu de se propager de proche en proche.",
+          "2) $t = \\frac{d}{v}$. Fibre myélinisée : $t = \\frac{1{,}6}{80} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre sans myéline : $t = \\frac{1{,}6}{1} = 1{,}6\\text{ s}$, soit 80 fois plus.",
+          "3) La destruction de la myéline ralentit ou bloque l'influx sensitif : les messages de douleur et de chaleur n'arrivent plus, ou trop tard, au cerveau. Le malade ne se protège plus (retrait de la main) et s'expose aux brûlures et plaies non remarquées, qui s'infectent."
         ],
         "necessite_schema": false
       }
@@ -124549,6 +124573,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Durant la période réfractaire absolue ($\\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}$), la fibre est totalement inexcitable : la fréquence maximale théorique est donc plafonnée à $f_{\\max} = \\frac{1}{2\\times 10^{-3}} = 500\\text{ PA/s}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Excitabilité d'un nerf sciatique de grenouille",
+        "enonce": "Au lycée de Ziguinchor, des élèves stimulent un nerf sciatique de grenouille avec des chocs électriques d'intensité croissante et enregistrent l'amplitude de la réponse globale du nerf :\n\nIntensité (V) : 0,1 ; 0,2 ; 0,3 ; 0,5 ; 1,0 ; 2,0 ; 3,0\nAmplitude (mV) : 0 ; 0 ; 1,5 ; 4 ; 7 ; 9 ; 9\n1) Déterminer approximativement l'intensité seuil de stimulation du nerf.\n2) Expliquer pourquoi l'amplitude augmente avec l'intensité puis reste constante.\n3) Pourquoi la réponse d'une fibre nerveuse isolée est-elle différente de celle du nerf entier ?",
+        "corrige_etapes": [
+          "1) Aucune réponse à $0{,}2\\text{ V}$, une réponse à $0{,}3\\text{ V}$ : le seuil se situe entre $0{,}2\\text{ V}$ et $0{,}3\\text{ V}$ (environ $0{,}3\\text{ V}$).",
+          "2) Un nerf contient de nombreuses fibres, de seuils d'excitabilité différents. Quand l'intensité augmente, de plus en plus de fibres sont excitées (recrutement) et leurs potentiels d'action s'additionnent : l'amplitude croît. À partir de $2{,}0\\text{ V}$, toutes les fibres sont recrutées : l'amplitude atteint un plateau.",
+          "3) Une fibre isolée obéit à la loi du tout ou rien : sous son seuil, pas de potentiel d'action ; au-dessus, un potentiel d'action d'amplitude constante, indépendante de l'intensité. La réponse graduée du nerf entier vient donc de la somme de réponses de fibres, non d'une réponse graduée de chaque fibre."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -125077,6 +125113,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Analyse : (a) Le potentiel de repos reste strictement inchangé à $-70\\text{ mV}$ quelle que soit la concentration externe de $Na^+$. (b) En revanche, lorsque $[Na^+]_{\\text{ext}}$ diminue de moitié, l'amplitude du PA chute de $100\\text{ mV}$ à $80\\text{ mV}$ (pic $+10\\text{ mV}$), et en absence totale de $Na^+$ externe, le PA disparaît complètement.",
           "2. Explication : (a) Au repos, la membrane est très peu perméable aux $Na^+$ (le PR dépend surtout de la sortie de $K^+$), donc $[Na^+]_{\\text{ext}}$ influence très peu le PR. (b) Lors du PA, la dépolarisation est due à l'entrée massive de $Na^+$ selon son gradient de concentration : réduire $[Na^+]_{\\text{ext}}$ réduit la force motrice d'entrée des $Na^+$ (donc l'amplitude du pic), et supprimer les $Na^+$ externes rend toute dépolarisation impossible.",
           "3. Une diminution de $[Na^+]_{\\text{ext}}$ réduit la pente et l'amplitude de dépolarisation, ce qui ralentit l'activation des zones voisines et diminue donc la vitesse de conduction."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Tétrodotoxine du poisson-ballon",
+        "enonce": "Un pêcheur de Joal-Fadiouth consomme par erreur un poisson-ballon, dont les organes contiennent de la tétrodotoxine (TTX). Il ressent rapidement des fourmillements, puis une paralysie, et il faut l'assister pour respirer. En laboratoire, on enregistre sur un axone géant : potentiel de repos $-70\\text{ mV}$, seuil $-55\\text{ mV}$, sommet du potentiel d'action $+30\\text{ mV}$. Après ajout de TTX, la même stimulation dépolarise l'axone jusqu'à $-60\\text{ mV}$ seulement, sans potentiel d'action.\n1) Calculer l'amplitude du potentiel d'action normal.\n2) Décrire les mouvements ioniques responsables des phases du potentiel d'action.\n3) Déduire de l'expérience le site d'action de la TTX et expliquer la paralysie du pêcheur.",
+        "corrige_etapes": [
+          "1) Amplitude $= +30 - (-70) = 100\\text{ mV}$.",
+          "2) Quand le seuil est atteint, des canaux à $\\text{Na}^+$ voltage-dépendants s'ouvrent : l'entrée de $\\text{Na}^+$ dépolarise la membrane jusqu'à $+30\\text{ mV}$. Puis ces canaux se ferment, des canaux à $\\text{K}^+$ s'ouvrent : la sortie de $\\text{K}^+$ repolarise la membrane (avec une brève hyperpolarisation).",
+          "3) Avec la TTX, la dépolarisation s'arrête à $-60\\text{ mV}$, sous le seuil de $-55\\text{ mV}$ : les canaux à $\\text{Na}^+$ voltage-dépendants sont bloqués. Sans potentiel d'action, aucun influx ne se propage : les motoneurones ne commandent plus les muscles, notamment les muscles respiratoires, d'où la paralysie et le besoin d'assistance respiratoire."
         ],
         "necessite_schema": false
       }
@@ -125613,6 +125661,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. La démyélinisation détruit l'isolant lipidique internodal : les courants locaux fuient à travers la membrane au lieu de sauter efficacement d'un nœud de Ranvier au suivant, ce qui remplace partiellement la conduction saltatoire par une conduction continue beaucoup plus lente."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La double douleur d'un pied blessé",
+        "enonce": "Sur la plage de Yoff, un enfant marche sur un coquillage coupant. Il ressent d'abord une douleur vive et brève, puis, un peu plus tard, une douleur sourde et durable. Deux types de fibres sensitives transmettent la douleur du pied jusqu'au cerveau, sur une distance de $1{,}5\\text{ m}$ : des fibres A, myélinisées, de vitesse $20\\text{ m.s}^{-1}$, et des fibres C, sans myéline, de vitesse $1\\text{ m.s}^{-1}$.\n1) Calculer la durée de conduction dans chaque type de fibre.\n2) En déduire l'écart entre les deux sensations.\n3) Expliquer pourquoi les fibres A conduisent plus vite que les fibres C.",
+        "corrige_etapes": [
+          "1) $t = \\frac{d}{v}$. Fibres A : $t_A = \\frac{1{,}5}{20} = 0{,}075\\text{ s} = 75\\text{ ms}$. Fibres C : $t_C = \\frac{1{,}5}{1} = 1{,}5\\text{ s}$.",
+          "2) $\\Delta t = 1{,}5 - 0{,}075 \\approx 1{,}4\\text{ s}$ : la douleur sourde arrive environ $1{,}4\\text{ s}$ après la douleur vive, ce qui explique la sensation de double douleur.",
+          "3) Les fibres A sont myélinisées : l'influx saute de nœud de Ranvier en nœud de Ranvier (conduction saltatoire), ce qui accélère la propagation. Les fibres C, amyélinisées, conduisent de proche en proche et donc lentement."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -126131,6 +126191,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. En présence de cocaïne, la concentration maximale de dopamine dans la fente presque triple ($28$ vs $10\\text{ u.a.}$), persiste plus de 8 fois plus longtemps ($> 4\\text{ s}$ vs $0{,}5\\text{ s}$), et la fréquence de décharge du neurone postsynaptique passe de $15$ à $65\\text{ PA/s}$.",
           "2. La cocaïne se fixe sur les transporteurs membranaires présynaptiques de la dopamine et bloque sa recapture : la dopamine s'accumule alors durablement dans la fente et stimule excessivement les récepteurs postsynaptiques.",
           "3. Pour compenser cette stimulation excessive chronique, le neurone postsynaptique diminue le nombre de ses récepteurs à la dopamine (tolérance : besoin d'augmenter les doses). À l'arrêt, la stimulation naturelle devient insuffisante, créant un manque intense (dépendance)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Insecticide organophosphoré et plaque motrice",
+        "enonce": "Dans les Niayes, un maraîcher pulvérise un insecticide organophosphoré sans gants ni masque. Quelques heures plus tard, il présente des contractions musculaires incontrôlées, une salivation abondante et des sueurs. Le produit inhibe l'acétylcholinestérase, enzyme présente dans la fente synaptique de la plaque motrice.\n1) Rappeler le rôle normal de l'acétylcholinestérase.\n2) Expliquer l'effet de son inhibition sur la plaque motrice et les contractions observées.\n3) Le curare, lui, se fixe sur les récepteurs de l'acétylcholine sans les activer. Comparer ses effets à ceux de l'insecticide.",
+        "corrige_etapes": [
+          "1) L'acétylcholine libérée par le motoneurone se fixe sur les récepteurs de la fibre musculaire, puis l'acétylcholinestérase la dégrade rapidement, ce qui arrête la stimulation et permet un nouveau cycle.",
+          "2) Si l'enzyme est inhibée, l'acétylcholine reste dans la fente et stimule les récepteurs de manière continue : la fibre musculaire est dépolarisée en permanence et se contracte de façon incontrôlée. Une action semblable sur les synapses du système nerveux autonome explique salivation et sueurs.",
+          "3) Le curare empêche l'acétylcholine d'agir : la fibre musculaire n'est plus stimulée, d'où une paralysie flasque. L'insecticide produit l'effet inverse (stimulation excessive et continue). Dans les deux cas la transmission synaptique est perturbée, et la mort peut venir d'une atteinte des muscles respiratoires."
         ],
         "necessite_schema": false
       }
@@ -126658,6 +126730,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1. Essai 1 : la cloche est un stimulus neutre (0 goutte). Essai 2 : la viande déclenche le réflexe inné de salivation (12 gouttes). Essais 3 à 25 : phase d'acquisition par associations répétées (SN puis SA). Essai 26 : la cloche seule déclenche 10 gouttes → établissement du réflexe conditionnel. Essais 27 à 45 : sans renforcement, la réponse décroît jusqu'à 0 goutte → extinction du réflexe conditionnel.",
           "2. Chez le chien à cortex auditif lésé, le réflexe inné (essai 2 = 12 gouttes) persiste car son centre siège dans le bulbe rachidien (sous-cortical), tandis que le réflexe conditionnel devient impossible (essai 26 = 0 goutte) : l'établissement d'un réflexe conditionnel nécessite obligatoirement l'intégrité du cortex cérébral (où se créent les nouvelles liaisons synaptiques)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "L'enfant et la braise : un réflexe plus rapide que la douleur",
+        "enonce": "Dans une cuisine de Dakar où l'on cuisine au charbon de bois, un enfant effleure une braise et retire aussitôt la main, puis ressent la brûlure un instant après. On admet : voie sensitive de $0{,}6\\text{ m}$ et voie motrice de $0{,}6\\text{ m}$, toutes deux parcourues à $60\\text{ m.s}^{-1}$ ; un délai de $1\\text{ ms}$ par synapse ; une seule synapse dans la moelle. La sensation consciente de douleur n'apparaît qu'environ $150\\text{ ms}$ après le contact.\n1) Nommer les éléments de l'arc réflexe du retrait de la main.\n2) Calculer la durée totale du réflexe.\n3) Expliquer pourquoi l'enfant retire la main avant de sentir la douleur.",
+        "corrige_etapes": [
+          "1) Récepteur sensoriel (peau), neurone sensitif (ganglion spinal), centre nerveux (moelle épinière), motoneurone, effecteur (muscles du bras).",
+          "2) Conduction sensitive : $\\frac{0{,}6}{60} = 0{,}010\\text{ s} = 10\\text{ ms}$. Conduction motrice : $10\\text{ ms}$. Synapse : $1\\text{ ms}$. Durée totale $\\approx 10 + 1 + 10 = 21\\text{ ms}$.",
+          "3) Le réflexe est traité dans la moelle, sans passage par le cortex : il est achevé en environ $21\\text{ ms}$. La douleur consciente exige la remontée de l'information jusqu'au cortex et son traitement, soit environ $150\\text{ ms}$. Le retrait précède donc la sensation, ce qui protège l'enfant."
         ],
         "necessite_schema": false
       }
@@ -127816,6 +127900,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "C3 (superposition myosine entourée de 6 filaments d'actine) correspond aux ZONES SOMBRES LATÉRALES DE LA BANDE A (zone de chevauchement contractile)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Du muscle du lutteur au sarcomère",
+        "enonce": "Un lutteur de Dakar s'entraîne pour le prochain combat. Son muscle biceps contient des fibres musculaires, chacune formée de myofibrilles découpées en sarcomères. Au repos, un sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$ ; en contraction, il mesure $1{,}9\\text{ }\\mu\\text{m}$. On considère une myofibrille de $10\\text{ cm}$ de longueur au repos.\n1) Classer par ordre de taille croissante : sarcomère, fibre musculaire, myofibrille, faisceau musculaire.\n2) Calculer le nombre de sarcomères en série dans la myofibrille et sa longueur lorsque tous sont contractés.\n3) Par l'entraînement, le muscle du lutteur augmente de volume. Expliquer cette hypertrophie.",
+        "corrige_etapes": [
+          "1) Sarcomère $<$ myofibrille $<$ fibre musculaire $<$ faisceau musculaire.",
+          "2) $N = \\frac{0{,}10}{2{,}5 \\times 10^{-6}} = 40\\,000$ sarcomères. Contractés : $L = 40\\,000 \\times 1{,}9\\text{ }\\mu\\text{m} = 76\\,000\\text{ }\\mu\\text{m} = 7{,}6\\text{ cm}$, soit un raccourcissement de $24\\ \\%$.",
+          "3) L'entraînement augmente la synthèse de protéines contractiles (actine et myosine) : chaque fibre contient plus de myofibrilles et devient plus grosse. Le muscle gagne ainsi en volume et en force."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -128329,6 +128425,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "La chaleur initiale persiste à l'identique sans $\\text{O}_2$ : elle provient des réactions anaérobies immédiates pendant la secousse (hydrolyse d'ATP et régénération par la phosphocréatine).",
           "La chaleur retardée disparaît sans $\\text{O}_2$ : elle est donc produite par la respiration cellulaire aérobie mitochondriale qui oxyde le glucose (et l'acide lactique) après l'effort pour reconstituer les stocks de phosphocréatine et de glycogène."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Glissement des myofilaments pendant un sprint",
+        "enonce": "Un sprinteur s'entraîne sur la Corniche de Dakar. On modélise un sarcomère : filaments épais de $1{,}6\\text{ }\\mu\\text{m}$ au centre, filaments fins de $1{,}0\\text{ }\\mu\\text{m}$ fixés de chaque côté sur les stries Z. Au repos le sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$, en contraction $1{,}9\\text{ }\\mu\\text{m}$. On admet que la longueur de chaque type de filament ne change pas.\n1) Calculer la longueur de la bande I (filaments fins seuls, de part et d'autre) au repos et en contraction, sachant que la bande A mesure $1{,}6\\text{ }\\mu\\text{m}$.\n2) Calculer la longueur de la zone H (filaments épais seuls) au repos et en contraction.\n3) Interpréter ces résultats et préciser le rôle de l'ATP ; expliquer l'origine des crampes après un effort intense.",
+        "corrige_etapes": [
+          "1) Bande I $=$ longueur du sarcomère $-$ bande A. Repos : $2{,}5 - 1{,}6 = 0{,}9\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 1{,}6 = 0{,}3\\text{ }\\mu\\text{m}$.",
+          "2) Zone H $=$ longueur du sarcomère $-$ $2 \\times$ filaments fins. Repos : $2{,}5 - 2{,}0 = 0{,}5\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 2{,}0 < 0$, la zone H disparaît (les filaments fins se rejoignent et se chevauchent).",
+          "3) La bande A reste constante, la bande I et la zone H diminuent : les filaments ne raccourcissent pas, ils glissent les uns sur les autres. Les têtes de myosine se fixent sur l'actine, pivotent, puis se détachent grâce à la fixation d'une nouvelle molécule d'ATP, qu'elles hydrolysent pour recommencer. Pendant un effort intense, l'oxygène manque : la fermentation lactique produit de l'acide lactique, qui s'accumule et contribue à la fatigue et aux crampes."
         ],
         "necessite_schema": false
       }
@@ -128848,6 +128956,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1. Les ondes P ($80\\text{ bpm}$) montrent que le nœud sinusal fonctionne normalement, mais l'onde n'atteint plus les ventricules qui battent à leur rythme propre ($32\\text{ bpm}$) : il s'agit d'un bloc auriculo-ventriculaire complet (interruption du faisceau de His).",
           "2. L'implantation d'un stimulateur cardiaque artificiel (**pacemaker**) rétablit une fréquence ventriculaire adaptée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Un bloc auriculo-ventriculaire à l'hôpital",
+        "enonce": "À l'hôpital de Dakar, une patiente de $68\\text{ ans}$ se plaint de vertiges. Son pouls est régulier à $38\\text{ battements par minute}$. L'électrocardiogramme montre des ondes P (contraction des oreillettes) à $75\\text{ par minute}$ et des complexes QRS (contraction des ventricules) à $38\\text{ par minute}$, sans relation entre eux.\n1) Calculer la durée d'un cycle des oreillettes et d'un cycle des ventricules.\n2) Quelle structure impose normalement le rythme du cœur et par où l'excitation est-elle transmise aux ventricules ?\n3) Interpréter l'électrocardiogramme et proposer un traitement.",
+        "corrige_etapes": [
+          "1) Oreillettes : $\\frac{60}{75} = 0{,}80\\text{ s}$. Ventricules : $\\frac{60}{38} \\approx 1{,}58\\text{ s}$.",
+          "2) Le nœud sinusal, situé dans l'oreillette droite, est le centre automatique qui impose le rythme (environ $70$ à $80$ par minute au repos). L'excitation gagne les oreillettes, puis le nœud auriculo-ventriculaire, le faisceau de His et le réseau de Purkinje, qui l'amènent aux ventricules.",
+          "3) Les oreillettes battent au rythme du nœud sinusal, mais l'excitation ne passe plus aux ventricules : c'est un bloc auriculo-ventriculaire complet. Les ventricules se contractent alors au rythme plus lent d'un centre automatique situé plus bas (environ $38$ par minute), insuffisant pour irriguer le cerveau, d'où les vertiges. Le traitement est la pose d'un stimulateur cardiaque (pacemaker) qui impose un rythme normal aux ventricules."
         ],
         "necessite_schema": false
       }
@@ -129371,6 +129491,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "À $20\\text{ min}$, l'élévation de la rénine, de l'aldostérone et de l'ADH traduit la régulation hormonale : aldostérone et ADH augmentent la réabsorption rénale de $Na^+$ et d'eau, ce qui réduit fortement le volume urinaire (antidiurèse) pour restaurer la volémie."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Hypertension et barorécepteurs",
+        "enonce": "Au centre de santé de Pikine, la pression artérielle d'un patient est de $160/100\\text{ mmHg}$ (systolique/diastolique). On calcule la pression artérielle moyenne par : $\\text{PAM} = P_d + \\frac{P_s - P_d}{3}$. Pour une personne en bonne santé, on prend $120/80\\text{ mmHg}$. On rappelle que la compression des artères carotides chez un sujet normal provoque une élévation de la pression artérielle.\n1) Calculer la PAM du patient et celle d'une personne en bonne santé.\n2) Décrire comment les barorécepteurs corrigent une baisse brutale de pression, par exemple en se levant vite.\n3) Le médecin conseille de réduire le sel. Expliquer pourquoi un excès de sel peut favoriser l'hypertension.",
+        "corrige_etapes": [
+          "1) Patient : $\\text{PAM} = 100 + \\frac{160 - 100}{3} = 100 + 20 = 120\\text{ mmHg}$. Personne en bonne santé : $80 + \\frac{120 - 80}{3} \\approx 93\\text{ mmHg}$. La PAM du patient est nettement supérieure.",
+          "2) Les barorécepteurs de la crosse aortique et des sinus carotidiens détectent la baisse de pression : la fréquence des influx qu'ils envoient au bulbe rachidien diminue. Le centre cardio-vasculaire augmente alors l'activité sympathique et diminue l'activité parasympathique : le cœur accélère et se contracte plus fortement, et les artérioles se resserrent. La pression remonte. La compression des carotides imite une baisse de pression en aval et déclenche la même réponse.",
+          "3) Un excès de sodium retient l'eau dans le sang et augmente le volume sanguin, donc le débit et la pression sur les parois des artères. À long terme, la pression reste élevée, avec un risque d'accident vasculaire cérébral et d'atteinte rénale."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -129853,6 +129985,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Lorsque l’albumine chute à $16\\text{ g/L}$, la force de rappel de l’eau vers le sang diminue fortement : l’eau filtrée reste dans l’espace interstitiel, provoquant les œdèmes."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Hématocrite et paludisme",
+        "enonce": "Au poste de santé d'un village de Casamance, un enfant fiévreux est diagnostiqué paludéen. L'infirmier prélève du sang dans un tube capillaire : après centrifugation, le tube de $10\\text{ cm}$ contient $2{,}8\\text{ cm}$ de culot rouge (hématies), une très fine couche blanchâtre (leucocytes et plaquettes) et le reste de plasma. Chez un enfant en bonne santé, l'hématocrite est d'environ $35$ à $40\\ \\%$.\n1) Calculer l'hématocrite de l'enfant et conclure.\n2) Expliquer le lien avec le paludisme.\n3) Pour une diarrhée associée, on donne une solution de réhydratation orale (eau, sel, sucre). Justifier son intérêt pour le milieu intérieur.",
+        "corrige_etapes": [
+          "1) Hématocrite $= \\frac{2{,}8}{10} \\times 100 = 28\\ \\%$, inférieur à la normale : l'enfant est anémique.",
+          "2) Le parasite du paludisme, Plasmodium, se développe dans les hématies et les détruit lorsqu'il les éclate : le nombre d'hématies diminue, d'où l'anémie, la pâleur et la fatigue.",
+          "3) La diarrhée fait perdre de l'eau et des sels minéraux, ce qui diminue le volume du plasma et modifie le milieu intérieur. La solution de réhydratation compense ces pertes : le glucose facilite l'absorption intestinale du sodium et de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -130330,6 +130474,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Absence de glucose dans les urines → ce n’est pas un diabète sucré.",
           "La normalisation immédiate par l’ADH prouve qu’il s’agit d’un diabète insipide central (déficit de sécrétion d’ADH par la post-hypophyse, les reins répondant normalement à l’hormone)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Thermorégulation en saison chaude",
+        "enonce": "Pendant un match de football en pleine chaleur à Dakar, un lycéen de $80\\text{ kg}$ perd $1{,}5\\text{ L}$ de sueur en deux heures. On admet que $1\\text{ L}$ de sueur a la masse de $1\\text{ kg}$, que son évaporation absorbe $2\\,400\\text{ kJ}$ par litre, et qu'une perte de masse corporelle de plus de $2\\ \\%$ par déshydratation diminue les performances.\n1) Calculer la chaleur évacuée par la sudation et le pourcentage de masse corporelle perdu.\n2) Décrire les réactions de l'organisme face à l'élévation de la température interne.\n3) Pourquoi ce lycéen doit-il boire pendant l'effort ?",
+        "corrige_etapes": [
+          "1) Chaleur évacuée $= 1{,}5 \\times 2\\,400 = 3\\,600\\text{ kJ}$. Perte de masse $= \\frac{1{,}5}{80} \\times 100 \\approx 1{,}9\\ \\%$, proche du seuil de $2\\ \\%$.",
+          "2) Les thermorécepteurs informent l'hypothalamus, centre de régulation, qui commande la vasodilatation cutanée (la chaleur est cédée à l'air) et la sudation (l'évaporation refroidit la peau). La température interne reste voisine de $37\\text{ °C}$ : c'est l'homéostasie.",
+          "3) La sueur contient de l'eau et des sels minéraux. Sans apport, le volume sanguin diminue, la sudation devient moins efficace et la température interne monte (risque de coup de chaleur). Boire compense les pertes et maintient la constance du milieu intérieur."
         ],
         "necessite_schema": false
       }
@@ -131309,6 +131465,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Lors de la 2e grossesse Rh+, la réponse secondaire rapide produit des anticorps anti-Rh qui traversent le placenta. Prévention : injection d’immunoglobulines anti-Rh à la mère dans les 72 h après le 1er accouchement pour détruire les hématies fœtales avant immunisation."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un leucogramme au centre de santé de Pikine",
+        "enonce": "Un patient fiévreux consulte au centre de santé de Pikine. Son leucogramme montre $14\\,000$ leucocytes par $\\text{mm}^3$ de sang, dont $80\\ \\%$ de polynucléaires neutrophiles et $15\\ \\%$ de lymphocytes. Valeurs normales : $4\\,000$ à $10\\,000$ leucocytes par $\\text{mm}^3$, dont $40$ à $70\\ \\%$ de polynucléaires neutrophiles.\n1) Calculer le nombre de polynucléaires neutrophiles et de lymphocytes par $\\text{mm}^3$.\n2) Interpréter ce leucogramme.\n3) Rappeler le rôle des polynucléaires neutrophiles et préciser à quelle immunité il se rattache.",
+        "corrige_etapes": [
+          "1) Neutrophiles : $14\\,000 \\times 0{,}80 = 11\\,200\\text{ par mm}^3$. Lymphocytes : $14\\,000 \\times 0{,}15 = 2\\,100\\text{ par mm}^3$.",
+          "2) Le nombre total de leucocytes ($14\\,000$) dépasse la normale : il y a hyperleucocytose, avec une proportion de neutrophiles ($80\\ \\%$) supérieure à la normale (polynucléose neutrophile). Ce tableau évoque une infection bactérienne en cours.",
+          "3) Les polynucléaires neutrophiles quittent les vaisseaux, gagnent le foyer infectieux et détruisent les micro-organismes par phagocytose. Il s'agit de l'immunité innée (non spécifique), rapide et immédiate."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -131803,6 +131971,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "La réponse secondaire est plus rapide (2 j vs 7 j), 100 fois plus intense (1000 vs 10 u.a.) et beaucoup plus durable.",
           "Explication : la 1re injection a laissé un stock important de LB et LT4 mémoires spécifiques prêts à réagir immédiatement au 2e contact."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Vaccination d'un enfant et rappel",
+        "enonce": "Dans le cadre du programme élargi de vaccination, un enfant de Thiès reçoit une première injection de vaccin, puis un rappel à $28\\text{ jours}$. On mesure le taux d'anticorps dans le sang (en unités arbitraires, UA) :\n\nJour 7 : 0 ; jour 14 : 8 ; jour 21 : 15 ; jour 28 (rappel) : 10 ; jour 31 : 60 ; jour 35 : 200 ; jour 42 : 180\n1) Décrire l'évolution du taux d'anticorps après chaque injection.\n2) Comparer les deux réponses et expliquer la différence.\n3) Justifier l'intérêt du rappel.",
+        "corrige_etapes": [
+          "1) Après la première injection, les anticorps n'apparaissent qu'entre les jours 7 et 14 et atteignent seulement $15\\text{ UA}$ au jour 21. Après le rappel, ils montent dès le jour 31 ($60\\text{ UA}$) et atteignent $200\\text{ UA}$ au jour 35.",
+          "2) La réponse secondaire est plus rapide (quelques jours contre plus d'une semaine) et plus intense ($200$ contre $15\\text{ UA}$) que la réponse primaire. Lors de la première rencontre avec l'antigène, des lymphocytes B et T spécifiques ont proliféré et donné des plasmocytes sécréteurs d'anticorps, mais aussi des lymphocytes mémoire, qui persistent.",
+          "3) Au rappel, les lymphocytes mémoire reconnaissent l'antigène et se multiplient très vite : la réponse est rapide et forte, la protection est durable. Le rappel renforce donc l'immunité de l'enfant contre la maladie."
         ],
         "necessite_schema": false
       }
@@ -133239,6 +133419,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Oligospermie (concentration trop faible), asthénospermie (mobilité réduite empêchant d’atteindre les trompes) et tératozoospermie (absence d’acrosome fonctionnel empêchant de digérer la zone pellucide)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un spermogramme et la spermatogenèse",
+        "enonce": "Un homme de $32\\text{ ans}$ consulte dans un hôpital de Dakar pour une infertilité du couple. Son spermogramme indique $8$ millions de spermatozoïdes par mL pour un volume d'éjaculat de $3\\text{ mL}$. Le seuil de référence est de $15$ millions par mL.\n1) Calculer le nombre total de spermatozoïdes de l'éjaculat et interpréter le résultat.\n2) Décrire brièvement les étapes de la spermatogenèse.\n3) Comparer la gamétogenèse masculine et féminine (début, durée, nombre de gamètes obtenus).",
+        "corrige_etapes": [
+          "1) Nombre total $= 8 \\times 3 = 24$ millions. La concentration ($8$ millions par mL) est inférieure à $15$ millions par mL : il y a oligospermie, ce qui diminue les chances de fécondation.",
+          "2) Dans les tubes séminifères, les spermatogonies se multiplient par mitoses ; les spermatocytes I entrent en méiose et donnent des spermatocytes II, puis des spermatides haploïdes ; les spermatides se différencient en spermatozoïdes (spermiogenèse).",
+          "3) La spermatogenèse commence à la puberté, se poursuit toute la vie, dure environ deux mois et demi et donne $4$ spermatozoïdes par cellule initiale, en très grand nombre. L'ovogenèse débute avant la naissance, se bloque, reprend à la puberté de façon cyclique, et ne donne qu'un seul ovule fonctionnel (plus des globules polaires) à chaque cycle."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -134280,6 +134472,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Chez une lapine impubère, on réalise trois lots d’expériences :\n- Lot 1 : injection d’œstrogènes seuls → l’endomètre s’épaissit sans former de dentelle utérine.\n- Lot 2 : injection de progestérone seule → aucune modification de l’endomètre.\n- Lot 3 : injection d’œstrogènes suivie d’injection de progestérone → développement complet de la dentelle utérine.\nExpliquez ces résultats et montrez leur lien avec les deux phases du cycle utérin humain.",
         "corrige": "- **Lot 1** : les œstrogènes provoquent la prolifération (épaississement) de l’endomètre.\n- **Lot 2 et Lot 3** : la progestérone seule est inefficace ; elle nécessite une imprégnation préalable par les œstrogènes (qui induisent la synthèse des récepteurs à la progestérone dans l’endomètre) pour transformer la muqueuse en **dentelle utérine**.\n- **Lien avec le cycle humain** : la phase folliculaire (œstrogènes) prépare l’endomètre en le faisant proliférer, puis la phase lutéale (progestérone + œstrogènes) le transforme en dentelle utérine apte à la nidation.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Calendrier d'un cycle de 30 jours",
+        "enonce": "Une lycéenne de Louga a des cycles réguliers de $30\\text{ jours}$. Le premier jour de ses dernières règles est le $3\\text{ mars}$ (J1). L'ovulation a lieu $14\\text{ jours}$ avant les règles suivantes. Les spermatozoïdes survivent jusqu'à environ $5\\text{ jours}$ dans les voies génitales féminines et l'ovule environ $24\\text{ heures}$.\n1) Déterminer le jour du cycle et la date de l'ovulation.\n2) Déterminer la période pendant laquelle une fécondation est possible.\n3) Quelle hormone hypophysaire déclenche l'ovulation, et quelle hormone ovarienne domine pendant la phase lutéale ?",
+        "corrige_etapes": [
+          "1) Les règles suivantes surviennent à J31 (le $2\\text{ avril}$). L'ovulation a lieu $14$ jours avant, soit à J16, le $18\\text{ mars}$.",
+          "2) La fécondation est possible de $5$ jours avant l'ovulation jusqu'à $1$ jour après : de J11 à J17, soit du $13$ au $19\\text{ mars}$.",
+          "3) L'ovulation est déclenchée par le pic de LH (hormone lutéinisante), qui suit le pic d'œstrogènes. Pendant la phase lutéale, le corps jaune sécrète surtout de la progestérone (et des œstrogènes), qui prépare et maintient la muqueuse utérine."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -134737,6 +134941,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Rôle du fœtus dans le déclenchement de la parturition",
         "enonce": "Chez la brebis, la destruction de l’hypophyse ou des glandes surrénales du fœtus prolonge anormalement la gestation bien au-delà du terme. Inversement, l’injection de cortisol au fœtus déclenche un accouchement prématuré en quelques jours.\nDéduisez le rôle du fœtus dans le déclenchement de l’accouchement et résumez la cascade hormonale qui s’ensuit.",
         "corrige": "Ces expériences montrent que le **signal déclencheur de l’accouchement provient du fœtus lui-même** (axe hypophyso-surrénalien fœtal → sécrétion de **cortisol**). Le cortisol fœtal agit sur le placenta pour faire chuter la **progestérone** et augmenter le rapport œstrogènes/progestérone, ce qui stimule les **prostaglandines**, multiplie les récepteurs à l’**ocytocine** sur le myomètre et enclenche le réflexe positif de l’ocytocine.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Suivi d'une grossesse au poste de santé",
+        "enonce": "Une femme se présente au poste de santé de son quartier à Kaolack. Elle indique que ses dernières règles ont débuté le $12\\text{ mars }2026$ et qu'un test urinaire de grossesse est positif. On compte la durée de la grossesse à $280\\text{ jours}$ à partir du premier jour des dernières règles.\n1) Calculer la date prévue d'accouchement.\n2) Expliquer le principe du test urinaire de grossesse et le rôle de l'hormone concernée.\n3) Décrire le déclenchement de l'accouchement.",
+        "corrige_etapes": [
+          "1) $12\\text{ mars }2026 + 280\\text{ jours} = 17\\text{ décembre }2026$ (la règle de Naegele donne le $19\\text{ décembre}$, à quelques jours près).",
+          "2) Le test détecte l'hormone hCG, produite dès la nidation par le trophoblaste puis le placenta. La hCG maintient le corps jaune, qui continue à sécréter progestérone et œstrogènes : la muqueuse utérine est conservée et les règles n'ont pas lieu.",
+          "3) À terme, l'utérus devient plus sensible à l'ocytocine. Les contractions utérines débutantes dilatent le col, ce qui stimule la sécrétion d'ocytocine par l'hypophyse postérieure : les contractions s'amplifient (rétrocontrôle positif) jusqu'à l'expulsion du bébé, puis du placenta (délivrance)."
+        ],
         "necessite_schema": false
       }
     ],
@@ -135202,6 +135418,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Avantages du colostrum et allaitement exclusif",
         "enonce": "Dans certaines pratiques traditionnelles, on hésite parfois à donner le colostrum au nouveau-né ou on lui donne de l’eau dès les premiers jours.\n1. À partir de la composition du colostrum, montrez pourquoi il est indispensable de le donner dès la première heure.\n2. Donnez deux arguments scientifiques justifiant l’allaitement maternel exclusif jusqu’à 6 mois.",
         "corrige": "1. Le **colostrum** est extrêmement riche en **anticorps IgA**, en globules blancs, en protéines et en vitamine A : il protège immédiatement le tube digestif du nouveau-né contre les microbes (véritable premier vaccin) et facilite l’expulsion du méconium.\n2. Deux arguments : (a) le lait maternel contient **87 % d’eau**, ce qui hydrate totalement le nourrisson sans risque de contamination hydrique (diarrhées) même par forte chaleur ; (b) il apporte tous les nutriments (acides gras essentiels, lactose, anticorps) dans des proportions parfaitement adaptées à la croissance cérébrale et immunitaire jusqu’à 6 mois.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "L'allaitement : succion, prolactine et ocytocine",
+        "enonce": "À Kaolack, une mère allaite son nouveau-né. Elle remarque que le lait coule quand le bébé tète, ou même quand elle l'entend pleurer. Le médecin lui recommande l'allaitement exclusif jusqu'à six mois et lui explique que la succion déclenche la sécrétion de deux hormones hypophysaires.\n1) Citer les deux hormones et leur rôle respectif.\n2) Décrire la boucle neuroendocrinienne déclenchée par la succion.\n3) Expliquer pourquoi l'allaitement fréquent retarde le retour des cycles sans constituer une méthode de contraception sûre.",
+        "corrige_etapes": [
+          "1) La prolactine (hypophyse antérieure) stimule la production de lait par les cellules des glandes mammaires. L'ocytocine (libérée par l'hypophyse postérieure) provoque la contraction des cellules entourant les canaux : c'est l'éjection du lait.",
+          "2) La succion stimule les récepteurs du mamelon ; des influx nerveux gagnent l'hypothalamus, qui commande la libération de prolactine et d'ocytocine. Plus l'enfant tète, plus ces hormones sont sécrétées : la production de lait s'adapte à la demande.",
+          "3) La succion fréquente maintient des taux élevés de prolactine, qui freinent la sécrétion hypothalamique de GnRH et donc de FSH et LH : l'ovulation est retardée. Cet effet varie selon les femmes et diminue quand les tétées s'espacent, une ovulation pouvant survenir avant le retour des règles : ce n'est pas une contraception sûre."
+        ],
         "necessite_schema": false
       }
     ],
@@ -136592,6 +136820,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Gène létal chez la souris",
         "enonce": "Le croisement de deux souris jaunes donne toujours environ 2/3 de souris jaunes et 1/3 de souris grises. Le croisement d’une souris jaune par une souris grise donne 1/2 de jaunes et 1/2 de grises.\n1. Montrez que les souris jaunes sont toujours hétérozygotes.\n2. Expliquez les proportions 2/3 – 1/3 obtenues dans le premier croisement.",
         "corrige": "1. Deux souris jaunes donnent des souriceaux gris : l’allèle jaune ($J$) est **dominant** sur gris ($g$) et les souris jaunes sont **hétérozygotes** ($J//g$), ce que confirme le test-cross $J//g \\times g//g$ (1/2 $[J]$, 1/2 $[g]$).\n2. Le croisement $J//g \\times J//g$ produit théoriquement $1/4\\,J//J$, $2/4\\,J//g$ et $1/4\\,g//g$. L’allèle $J$ étant **létal à l’état homozygote** ($J//J$ meurt in utero), il ne survit que $2/3$ de souris jaunes ($J//g$) et $1/3$ de souris grises ($g//g$).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Croisement de niébé à fleurs violettes et blanches",
+        "enonce": "Dans un champ-école près de Thiès, des élèves croisent deux lignées pures de niébé (Vigna unguiculata) : l'une à fleurs violettes, l'autre à fleurs blanches. Toute la génération F1 a des fleurs violettes. Les plants de F1 sont autofécondés ; la F2 compte $1\\,600$ plants dont $1\\,212$ à fleurs violettes et $388$ à fleurs blanches. Les élèves croisent ensuite un plant de F1 avec un plant à fleurs blanches (test-cross).\n1) Interpréter les résultats de F1 et définir les allèles (symboles $V$ et $v$) ; donner les génotypes des parents et de la F1.\n2) Établir l'échiquier de croisement F1 × F1 et comparer les résultats prévus à ceux observés.\n3) Prévoir les résultats du test-cross sur $50$ descendants et préciser son intérêt.",
+        "corrige_etapes": [
+          "1) La F1 est homogène et violette : les lignées parentales sont pures et l'allèle violet $V$ est dominant sur l'allèle blanc $v$ (récessif). Parents : $VV$ (violet) et $vv$ (blanc) ; F1 : $Vv$, hétérozygotes, tous violets.",
+          "2) Gamètes de la F1 : $\\frac{1}{2}V$ et $\\frac{1}{2}v$. Échiquier : $\\frac{1}{4}VV$, $\\frac{1}{2}Vv$, $\\frac{1}{4}vv$, soit $\\frac{3}{4}$ de violets et $\\frac{1}{4}$ de blancs. Sur $1\\,600$ plants, on attend $1\\,200$ violets et $400$ blancs ; on observe $1\\,212$ et $388$ (rapport $\\frac{1\\,212}{388} \\approx 3{,}1$), très proche de $3 : 1$.",
+          "3) $Vv \\times vv$ donne $\\frac{1}{2}Vv$ (violets) et $\\frac{1}{2}vv$ (blancs) : environ $25$ plants violets et $25$ blancs sur $50$. Le test-cross avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant : le rapport $1 : 1$ prouve que le plant testé est hétérozygote."
+        ],
         "necessite_schema": false
       }
     ],

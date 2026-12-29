@@ -220,6 +220,18 @@
         "3. Le centre nerveux du réflexe rotulien siège dans la moelle lombaire (L2–L4), située au-dessous de la lésion thoracique T8. Les arcs réflexes lombaires étant intacts, les réflexes rotuliens sont conservés des deux côtés."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Chute d'un manguier : lésion de la moelle épinière",
+      "enonce": "À Kaolack, un jeune homme tombe d'un manguier. Au service de traumatologie, le médecin conclut à une section complète de la moelle épinière au niveau thoracique. Une fois la phase initiale passée, il constate : absence de mouvements volontaires et de sensibilité dans les deux jambes, mais un réflexe rotulien (extension de la jambe après un coup sur le tendon) toujours présent.\n1) Expliquer pourquoi le blessé ne ressent plus rien dans les jambes et ne peut plus les bouger volontairement.\n2) Expliquer pourquoi le réflexe rotulien persiste malgré la section.\n3) Rappeler les lois de Magendie sur les racines rachidiennes et prévoir l'effet de la section de la seule racine dorsale d'un nerf rachidien de la jambe.",
+      "corrige_etapes": [
+        "1) Les messages sensitifs montent vers l'encéphale par des voies ascendantes de la substance blanche, et les ordres moteurs volontaires descendent par des voies descendantes. La section interrompt ces deux voies : l'information sensitive n'atteint plus le cortex (plus de sensation) et les ordres du cortex n'atteignent plus les motoneurones des jambes (plus de mouvement volontaire).",
+        "2) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : neurone sensitif, centre nerveux médullaire, motoneurone. Cet arc est intact et ne dépend pas de l'encéphale, donc le réflexe persiste. Le blessé ne le ressent pas, car l'information ne remonte plus.",
+        "3) Loi de Magendie : la racine dorsale (avec le ganglion spinal) est sensitive, la racine ventrale est motrice. La section de la seule racine dorsale supprime la sensibilité de la région concernée, mais la motricité volontaire reste possible ; le réflexe correspondant est lui aussi aboli, puisque l'entrée de l'arc est coupée."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

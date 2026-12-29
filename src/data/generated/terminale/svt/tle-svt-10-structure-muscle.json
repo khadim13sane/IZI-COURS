@@ -345,6 +345,18 @@
         "C3 (superposition myosine entourée de 6 filaments d'actine) correspond aux ZONES SOMBRES LATÉRALES DE LA BANDE A (zone de chevauchement contractile)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Du muscle du lutteur au sarcomère",
+      "enonce": "Un lutteur de Dakar s'entraîne pour le prochain combat. Son muscle biceps contient des fibres musculaires, chacune formée de myofibrilles découpées en sarcomères. Au repos, un sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$ ; en contraction, il mesure $1{,}9\\text{ }\\mu\\text{m}$. On considère une myofibrille de $10\\text{ cm}$ de longueur au repos.\n1) Classer par ordre de taille croissante : sarcomère, fibre musculaire, myofibrille, faisceau musculaire.\n2) Calculer le nombre de sarcomères en série dans la myofibrille et sa longueur lorsque tous sont contractés.\n3) Par l'entraînement, le muscle du lutteur augmente de volume. Expliquer cette hypertrophie.",
+      "corrige_etapes": [
+        "1) Sarcomère $<$ myofibrille $<$ fibre musculaire $<$ faisceau musculaire.",
+        "2) $N = \\frac{0{,}10}{2{,}5 \\times 10^{-6}} = 40\\,000$ sarcomères. Contractés : $L = 40\\,000 \\times 1{,}9\\text{ }\\mu\\text{m} = 76\\,000\\text{ }\\mu\\text{m} = 7{,}6\\text{ cm}$, soit un raccourcissement de $24\\ \\%$.",
+        "3) L'entraînement augmente la synthèse de protéines contractiles (actine et myosine) : chaque fibre contient plus de myofibrilles et devient plus grosse. Le muscle gagne ainsi en volume et en force."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

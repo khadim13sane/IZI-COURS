@@ -243,6 +243,18 @@
         "3. Une diminution de $[Na^+]_{\\text{ext}}$ réduit la pente et l'amplitude de dépolarisation, ce qui ralentit l'activation des zones voisines et diminue donc la vitesse de conduction."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Tétrodotoxine du poisson-ballon",
+      "enonce": "Un pêcheur de Joal-Fadiouth consomme par erreur un poisson-ballon, dont les organes contiennent de la tétrodotoxine (TTX). Il ressent rapidement des fourmillements, puis une paralysie, et il faut l'assister pour respirer. En laboratoire, on enregistre sur un axone géant : potentiel de repos $-70\\text{ mV}$, seuil $-55\\text{ mV}$, sommet du potentiel d'action $+30\\text{ mV}$. Après ajout de TTX, la même stimulation dépolarise l'axone jusqu'à $-60\\text{ mV}$ seulement, sans potentiel d'action.\n1) Calculer l'amplitude du potentiel d'action normal.\n2) Décrire les mouvements ioniques responsables des phases du potentiel d'action.\n3) Déduire de l'expérience le site d'action de la TTX et expliquer la paralysie du pêcheur.",
+      "corrige_etapes": [
+        "1) Amplitude $= +30 - (-70) = 100\\text{ mV}$.",
+        "2) Quand le seuil est atteint, des canaux à $\\text{Na}^+$ voltage-dépendants s'ouvrent : l'entrée de $\\text{Na}^+$ dépolarise la membrane jusqu'à $+30\\text{ mV}$. Puis ces canaux se ferment, des canaux à $\\text{K}^+$ s'ouvrent : la sortie de $\\text{K}^+$ repolarise la membrane (avec une brève hyperpolarisation).",
+        "3) Avec la TTX, la dépolarisation s'arrête à $-60\\text{ mV}$, sous le seuil de $-55\\text{ mV}$ : les canaux à $\\text{Na}^+$ voltage-dépendants sont bloqués. Sans potentiel d'action, aucun influx ne se propage : les motoneurones ne commandent plus les muscles, notamment les muscles respiratoires, d'où la paralysie et le besoin d'assistance respiratoire."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

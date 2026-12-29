@@ -308,6 +308,18 @@
         "La chaleur retardée disparaît sans $\\text{O}_2$ : elle est donc produite par la respiration cellulaire aérobie mitochondriale qui oxyde le glucose (et l'acide lactique) après l'effort pour reconstituer les stocks de phosphocréatine et de glycogène."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Glissement des myofilaments pendant un sprint",
+      "enonce": "Un sprinteur s'entraîne sur la Corniche de Dakar. On modélise un sarcomère : filaments épais de $1{,}6\\text{ }\\mu\\text{m}$ au centre, filaments fins de $1{,}0\\text{ }\\mu\\text{m}$ fixés de chaque côté sur les stries Z. Au repos le sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$, en contraction $1{,}9\\text{ }\\mu\\text{m}$. On admet que la longueur de chaque type de filament ne change pas.\n1) Calculer la longueur de la bande I (filaments fins seuls, de part et d'autre) au repos et en contraction, sachant que la bande A mesure $1{,}6\\text{ }\\mu\\text{m}$.\n2) Calculer la longueur de la zone H (filaments épais seuls) au repos et en contraction.\n3) Interpréter ces résultats et préciser le rôle de l'ATP ; expliquer l'origine des crampes après un effort intense.",
+      "corrige_etapes": [
+        "1) Bande I $=$ longueur du sarcomère $-$ bande A. Repos : $2{,}5 - 1{,}6 = 0{,}9\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 1{,}6 = 0{,}3\\text{ }\\mu\\text{m}$.",
+        "2) Zone H $=$ longueur du sarcomère $-$ $2 \\times$ filaments fins. Repos : $2{,}5 - 2{,}0 = 0{,}5\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 2{,}0 < 0$, la zone H disparaît (les filaments fins se rejoignent et se chevauchent).",
+        "3) La bande A reste constante, la bande I et la zone H diminuent : les filaments ne raccourcissent pas, ils glissent les uns sur les autres. Les têtes de myosine se fixent sur l'actine, pivotent, puis se détachent grâce à la fixation d'une nouvelle molécule d'ATP, qu'elles hydrolysent pour recommencer. Pendant un effort intense, l'oxygène manque : la fermentation lactique produit de l'acide lactique, qui s'accumule et contribue à la fatigue et aux crampes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

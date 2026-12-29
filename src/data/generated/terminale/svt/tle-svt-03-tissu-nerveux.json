@@ -235,6 +235,18 @@
         "3. Rapport des vitesses : $\\frac{v_A}{v_B} = \\frac{72}{1{,}2} = 60$. La fibre A conduit 60 fois plus vite que la fibre B grâce à deux facteurs structuraux : (a) la présence de la gaine de myéline interrompue par les nœuds de Ranvier, qui impose une conduction saltatoire rapide ; (b) son diamètre beaucoup plus grand ($12\\,\\mu\\text{m}$ contre $1\\,\\mu\\text{m}$), qui réduit la résistance électrique interne de l'axoplasme."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La lèpre et les cellules de Schwann",
+      "enonce": "Dans un centre de santé de Dakar, un patient atteint de lèpre ne sent plus les brûlures aux doigts : il se blesse sans s'en apercevoir en préparant le repas. Le bacille responsable s'installe dans les cellules de Schwann des nerfs périphériques et détruit peu à peu la gaine de myéline.\n1) Rappeler le rôle des cellules de Schwann et celui de la gaine de myéline.\n2) Un nerf conduit l'influx à $80\\text{ m.s}^{-1}$ quand ses fibres sont myélinisées, et à $1\\text{ m.s}^{-1}$ quand elles ne le sont plus. Calculer la durée de conduction sur $1{,}6\\text{ m}$ (de la main à la moelle puis au cerveau) dans les deux cas.\n3) Expliquer l'insensibilité du malade et le danger qui en résulte.",
+      "corrige_etapes": [
+        "1) Les cellules de Schwann s'enroulent autour de l'axone et forment la gaine de myéline, isolant électrique. La myéline accélère la conduction : l'influx saute d'un nœud de Ranvier au suivant (conduction saltatoire) au lieu de se propager de proche en proche.",
+        "2) $t = \\frac{d}{v}$. Fibre myélinisée : $t = \\frac{1{,}6}{80} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre sans myéline : $t = \\frac{1{,}6}{1} = 1{,}6\\text{ s}$, soit 80 fois plus.",
+        "3) La destruction de la myéline ralentit ou bloque l'influx sensitif : les messages de douleur et de chaleur n'arrivent plus, ou trop tard, au cerveau. Le malade ne se protège plus (retrait de la main) et s'expose aux brûlures et plaies non remarquées, qui s'infectent."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -290,6 +290,18 @@
         "Oligospermie (concentration trop faible), asthénospermie (mobilité réduite empêchant d’atteindre les trompes) et tératozoospermie (absence d’acrosome fonctionnel empêchant de digérer la zone pellucide)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Un spermogramme et la spermatogenèse",
+      "enonce": "Un homme de $32\\text{ ans}$ consulte dans un hôpital de Dakar pour une infertilité du couple. Son spermogramme indique $8$ millions de spermatozoïdes par mL pour un volume d'éjaculat de $3\\text{ mL}$. Le seuil de référence est de $15$ millions par mL.\n1) Calculer le nombre total de spermatozoïdes de l'éjaculat et interpréter le résultat.\n2) Décrire brièvement les étapes de la spermatogenèse.\n3) Comparer la gamétogenèse masculine et féminine (début, durée, nombre de gamètes obtenus).",
+      "corrige_etapes": [
+        "1) Nombre total $= 8 \\times 3 = 24$ millions. La concentration ($8$ millions par mL) est inférieure à $15$ millions par mL : il y a oligospermie, ce qui diminue les chances de fécondation.",
+        "2) Dans les tubes séminifères, les spermatogonies se multiplient par mitoses ; les spermatocytes I entrent en méiose et donnent des spermatocytes II, puis des spermatides haploïdes ; les spermatides se différencient en spermatozoïdes (spermiogenèse).",
+        "3) La spermatogenèse commence à la puberté, se poursuit toute la vie, dure environ deux mois et demi et donne $4$ spermatozoïdes par cellule initiale, en très grand nombre. L'ovogenèse débute avant la naissance, se bloque, reprend à la puberté de façon cyclique, et ne donne qu'un seul ovule fonctionnel (plus des globules polaires) à chaque cycle."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

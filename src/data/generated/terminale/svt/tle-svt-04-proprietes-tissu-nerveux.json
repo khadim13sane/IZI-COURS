@@ -242,6 +242,18 @@
         "3. Durant la période réfractaire absolue ($\\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}$), la fibre est totalement inexcitable : la fréquence maximale théorique est donc plafonnée à $f_{\\max} = \\frac{1}{2\\times 10^{-3}} = 500\\text{ PA/s}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Excitabilité d'un nerf sciatique de grenouille",
+      "enonce": "Au lycée de Ziguinchor, des élèves stimulent un nerf sciatique de grenouille avec des chocs électriques d'intensité croissante et enregistrent l'amplitude de la réponse globale du nerf :\n\nIntensité (V) : 0,1 ; 0,2 ; 0,3 ; 0,5 ; 1,0 ; 2,0 ; 3,0\nAmplitude (mV) : 0 ; 0 ; 1,5 ; 4 ; 7 ; 9 ; 9\n1) Déterminer approximativement l'intensité seuil de stimulation du nerf.\n2) Expliquer pourquoi l'amplitude augmente avec l'intensité puis reste constante.\n3) Pourquoi la réponse d'une fibre nerveuse isolée est-elle différente de celle du nerf entier ?",
+      "corrige_etapes": [
+        "1) Aucune réponse à $0{,}2\\text{ V}$, une réponse à $0{,}3\\text{ V}$ : le seuil se situe entre $0{,}2\\text{ V}$ et $0{,}3\\text{ V}$ (environ $0{,}3\\text{ V}$).",
+        "2) Un nerf contient de nombreuses fibres, de seuils d'excitabilité différents. Quand l'intensité augmente, de plus en plus de fibres sont excitées (recrutement) et leurs potentiels d'action s'additionnent : l'amplitude croît. À partir de $2{,}0\\text{ V}$, toutes les fibres sont recrutées : l'amplitude atteint un plateau.",
+        "3) Une fibre isolée obéit à la loi du tout ou rien : sous son seuil, pas de potentiel d'action ; au-dessus, un potentiel d'action d'amplitude constante, indépendante de l'intensité. La réponse graduée du nerf entier vient donc de la somme de réponses de fibres, non d'une réponse graduée de chaque fibre."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

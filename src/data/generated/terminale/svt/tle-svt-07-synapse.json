@@ -229,6 +229,18 @@
         "3. Pour compenser cette stimulation excessive chronique, le neurone postsynaptique diminue le nombre de ses récepteurs à la dopamine (tolérance : besoin d'augmenter les doses). À l'arrêt, la stimulation naturelle devient insuffisante, créant un manque intense (dépendance)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Insecticide organophosphoré et plaque motrice",
+      "enonce": "Dans les Niayes, un maraîcher pulvérise un insecticide organophosphoré sans gants ni masque. Quelques heures plus tard, il présente des contractions musculaires incontrôlées, une salivation abondante et des sueurs. Le produit inhibe l'acétylcholinestérase, enzyme présente dans la fente synaptique de la plaque motrice.\n1) Rappeler le rôle normal de l'acétylcholinestérase.\n2) Expliquer l'effet de son inhibition sur la plaque motrice et les contractions observées.\n3) Le curare, lui, se fixe sur les récepteurs de l'acétylcholine sans les activer. Comparer ses effets à ceux de l'insecticide.",
+      "corrige_etapes": [
+        "1) L'acétylcholine libérée par le motoneurone se fixe sur les récepteurs de la fibre musculaire, puis l'acétylcholinestérase la dégrade rapidement, ce qui arrête la stimulation et permet un nouveau cycle.",
+        "2) Si l'enzyme est inhibée, l'acétylcholine reste dans la fente et stimule les récepteurs de manière continue : la fibre musculaire est dépolarisée en permanence et se contracte de façon incontrôlée. Une action semblable sur les synapses du système nerveux autonome explique salivation et sueurs.",
+        "3) Le curare empêche l'acétylcholine d'agir : la fibre musculaire n'est plus stimulée, d'où une paralysie flasque. L'insecticide produit l'effet inverse (stimulation excessive et continue). Dans les deux cas la transmission synaptique est perturbée, et la mort peut venir d'une atteinte des muscles respiratoires."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

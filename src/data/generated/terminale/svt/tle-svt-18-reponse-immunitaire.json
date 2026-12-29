@@ -289,6 +289,18 @@
         "Explication : la 1re injection a laissé un stock important de LB et LT4 mémoires spécifiques prêts à réagir immédiatement au 2e contact."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Vaccination d'un enfant et rappel",
+      "enonce": "Dans le cadre du programme élargi de vaccination, un enfant de Thiès reçoit une première injection de vaccin, puis un rappel à $28\\text{ jours}$. On mesure le taux d'anticorps dans le sang (en unités arbitraires, UA) :\n\nJour 7 : 0 ; jour 14 : 8 ; jour 21 : 15 ; jour 28 (rappel) : 10 ; jour 31 : 60 ; jour 35 : 200 ; jour 42 : 180\n1) Décrire l'évolution du taux d'anticorps après chaque injection.\n2) Comparer les deux réponses et expliquer la différence.\n3) Justifier l'intérêt du rappel.",
+      "corrige_etapes": [
+        "1) Après la première injection, les anticorps n'apparaissent qu'entre les jours 7 et 14 et atteignent seulement $15\\text{ UA}$ au jour 21. Après le rappel, ils montent dès le jour 31 ($60\\text{ UA}$) et atteignent $200\\text{ UA}$ au jour 35.",
+        "2) La réponse secondaire est plus rapide (quelques jours contre plus d'une semaine) et plus intense ($200$ contre $15\\text{ UA}$) que la réponse primaire. Lors de la première rencontre avec l'antigène, des lymphocytes B et T spécifiques ont proliféré et donné des plasmocytes sécréteurs d'anticorps, mais aussi des lymphocytes mémoire, qui persistent.",
+        "3) Au rappel, les lymphocytes mémoire reconnaissent l'antigène et se multiplient très vite : la réponse est rapide et forte, la protection est durable. Le rappel renforce donc l'immunité de l'enfant contre la maladie."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

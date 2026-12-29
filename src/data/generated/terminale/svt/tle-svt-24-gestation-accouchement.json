@@ -260,6 +260,18 @@
       "enonce": "Chez la brebis, la destruction de l’hypophyse ou des glandes surrénales du fœtus prolonge anormalement la gestation bien au-delà du terme. Inversement, l’injection de cortisol au fœtus déclenche un accouchement prématuré en quelques jours.\nDéduisez le rôle du fœtus dans le déclenchement de l’accouchement et résumez la cascade hormonale qui s’ensuit.",
       "corrige": "Ces expériences montrent que le **signal déclencheur de l’accouchement provient du fœtus lui-même** (axe hypophyso-surrénalien fœtal → sécrétion de **cortisol**). Le cortisol fœtal agit sur le placenta pour faire chuter la **progestérone** et augmenter le rapport œstrogènes/progestérone, ce qui stimule les **prostaglandines**, multiplie les récepteurs à l’**ocytocine** sur le myomètre et enclenche le réflexe positif de l’ocytocine.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Suivi d'une grossesse au poste de santé",
+      "enonce": "Une femme se présente au poste de santé de son quartier à Kaolack. Elle indique que ses dernières règles ont débuté le $12\\text{ mars }2026$ et qu'un test urinaire de grossesse est positif. On compte la durée de la grossesse à $280\\text{ jours}$ à partir du premier jour des dernières règles.\n1) Calculer la date prévue d'accouchement.\n2) Expliquer le principe du test urinaire de grossesse et le rôle de l'hormone concernée.\n3) Décrire le déclenchement de l'accouchement.",
+      "corrige_etapes": [
+        "1) $12\\text{ mars }2026 + 280\\text{ jours} = 17\\text{ décembre }2026$ (la règle de Naegele donne le $19\\text{ décembre}$, à quelques jours près).",
+        "2) Le test détecte l'hormone hCG, produite dès la nidation par le trophoblaste puis le placenta. La hCG maintient le corps jaune, qui continue à sécréter progestérone et œstrogènes : la muqueuse utérine est conservée et les règles n'ont pas lieu.",
+        "3) À terme, l'utérus devient plus sensible à l'ocytocine. Les contractions utérines débutantes dilatent le col, ce qui stimule la sécrétion d'ocytocine par l'hypophyse postérieure : les contractions s'amplifient (rétrocontrôle positif) jusqu'à l'expulsion du bébé, puis du placenta (délivrance)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

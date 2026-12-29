@@ -245,6 +245,18 @@
       "enonce": "Le croisement de deux souris jaunes donne toujours environ 2/3 de souris jaunes et 1/3 de souris grises. Le croisement d’une souris jaune par une souris grise donne 1/2 de jaunes et 1/2 de grises.\n1. Montrez que les souris jaunes sont toujours hétérozygotes.\n2. Expliquez les proportions 2/3 – 1/3 obtenues dans le premier croisement.",
       "corrige": "1. Deux souris jaunes donnent des souriceaux gris : l’allèle jaune ($J$) est **dominant** sur gris ($g$) et les souris jaunes sont **hétérozygotes** ($J//g$), ce que confirme le test-cross $J//g \\times g//g$ (1/2 $[J]$, 1/2 $[g]$).\n2. Le croisement $J//g \\times J//g$ produit théoriquement $1/4\\,J//J$, $2/4\\,J//g$ et $1/4\\,g//g$. L’allèle $J$ étant **létal à l’état homozygote** ($J//J$ meurt in utero), il ne survit que $2/3$ de souris jaunes ($J//g$) et $1/3$ de souris grises ($g//g$).",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Croisement de niébé à fleurs violettes et blanches",
+      "enonce": "Dans un champ-école près de Thiès, des élèves croisent deux lignées pures de niébé (Vigna unguiculata) : l'une à fleurs violettes, l'autre à fleurs blanches. Toute la génération F1 a des fleurs violettes. Les plants de F1 sont autofécondés ; la F2 compte $1\\,600$ plants dont $1\\,212$ à fleurs violettes et $388$ à fleurs blanches. Les élèves croisent ensuite un plant de F1 avec un plant à fleurs blanches (test-cross).\n1) Interpréter les résultats de F1 et définir les allèles (symboles $V$ et $v$) ; donner les génotypes des parents et de la F1.\n2) Établir l'échiquier de croisement F1 × F1 et comparer les résultats prévus à ceux observés.\n3) Prévoir les résultats du test-cross sur $50$ descendants et préciser son intérêt.",
+      "corrige_etapes": [
+        "1) La F1 est homogène et violette : les lignées parentales sont pures et l'allèle violet $V$ est dominant sur l'allèle blanc $v$ (récessif). Parents : $VV$ (violet) et $vv$ (blanc) ; F1 : $Vv$, hétérozygotes, tous violets.",
+        "2) Gamètes de la F1 : $\\frac{1}{2}V$ et $\\frac{1}{2}v$. Échiquier : $\\frac{1}{4}VV$, $\\frac{1}{2}Vv$, $\\frac{1}{4}vv$, soit $\\frac{3}{4}$ de violets et $\\frac{1}{4}$ de blancs. Sur $1\\,600$ plants, on attend $1\\,200$ violets et $400$ blancs ; on observe $1\\,212$ et $388$ (rapport $\\frac{1\\,212}{388} \\approx 3{,}1$), très proche de $3 : 1$.",
+        "3) $Vv \\times vv$ donne $\\frac{1}{2}Vv$ (violets) et $\\frac{1}{2}vv$ (blancs) : environ $25$ plants violets et $25$ blancs sur $50$. Le test-cross avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant : le rapport $1 : 1$ prouve que le plant testé est hétérozygote."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

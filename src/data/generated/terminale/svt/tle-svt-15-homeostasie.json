@@ -272,6 +272,18 @@
         "La normalisation immédiate par l’ADH prouve qu’il s’agit d’un diabète insipide central (déficit de sécrétion d’ADH par la post-hypophyse, les reins répondant normalement à l’hormone)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Thermorégulation en saison chaude",
+      "enonce": "Pendant un match de football en pleine chaleur à Dakar, un lycéen de $80\\text{ kg}$ perd $1{,}5\\text{ L}$ de sueur en deux heures. On admet que $1\\text{ L}$ de sueur a la masse de $1\\text{ kg}$, que son évaporation absorbe $2\\,400\\text{ kJ}$ par litre, et qu'une perte de masse corporelle de plus de $2\\ \\%$ par déshydratation diminue les performances.\n1) Calculer la chaleur évacuée par la sudation et le pourcentage de masse corporelle perdu.\n2) Décrire les réactions de l'organisme face à l'élévation de la température interne.\n3) Pourquoi ce lycéen doit-il boire pendant l'effort ?",
+      "corrige_etapes": [
+        "1) Chaleur évacuée $= 1{,}5 \\times 2\\,400 = 3\\,600\\text{ kJ}$. Perte de masse $= \\frac{1{,}5}{80} \\times 100 \\approx 1{,}9\\ \\%$, proche du seuil de $2\\ \\%$.",
+        "2) Les thermorécepteurs informent l'hypothalamus, centre de régulation, qui commande la vasodilatation cutanée (la chaleur est cédée à l'air) et la sudation (l'évaporation refroidit la peau). La température interne reste voisine de $37\\text{ °C}$ : c'est l'homéostasie.",
+        "3) La sueur contient de l'eau et des sels minéraux. Sans apport, le volume sanguin diminue, la sudation devient moins efficace et la température interne monte (risque de coup de chaleur). Boire compense les pertes et maintient la constance du milieu intérieur."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

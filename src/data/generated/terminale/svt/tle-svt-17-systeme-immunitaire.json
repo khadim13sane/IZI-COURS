@@ -272,6 +272,18 @@
         "Lors de la 2e grossesse Rh+, la réponse secondaire rapide produit des anticorps anti-Rh qui traversent le placenta. Prévention : injection d’immunoglobulines anti-Rh à la mère dans les 72 h après le 1er accouchement pour détruire les hématies fœtales avant immunisation."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Un leucogramme au centre de santé de Pikine",
+      "enonce": "Un patient fiévreux consulte au centre de santé de Pikine. Son leucogramme montre $14\\,000$ leucocytes par $\\text{mm}^3$ de sang, dont $80\\ \\%$ de polynucléaires neutrophiles et $15\\ \\%$ de lymphocytes. Valeurs normales : $4\\,000$ à $10\\,000$ leucocytes par $\\text{mm}^3$, dont $40$ à $70\\ \\%$ de polynucléaires neutrophiles.\n1) Calculer le nombre de polynucléaires neutrophiles et de lymphocytes par $\\text{mm}^3$.\n2) Interpréter ce leucogramme.\n3) Rappeler le rôle des polynucléaires neutrophiles et préciser à quelle immunité il se rattache.",
+      "corrige_etapes": [
+        "1) Neutrophiles : $14\\,000 \\times 0{,}80 = 11\\,200\\text{ par mm}^3$. Lymphocytes : $14\\,000 \\times 0{,}15 = 2\\,100\\text{ par mm}^3$.",
+        "2) Le nombre total de leucocytes ($14\\,000$) dépasse la normale : il y a hyperleucocytose, avec une proportion de neutrophiles ($80\\ \\%$) supérieure à la normale (polynucléose neutrophile). Ce tableau évoque une infection bactérienne en cours.",
+        "3) Les polynucléaires neutrophiles quittent les vaisseaux, gagnent le foyer infectieux et détruisent les micro-organismes par phagocytose. Il s'agit de l'immunité innée (non spécifique), rapide et immédiate."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

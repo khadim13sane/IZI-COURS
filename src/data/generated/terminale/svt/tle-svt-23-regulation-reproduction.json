@@ -309,6 +309,18 @@
       "enonce": "Chez une lapine impubère, on réalise trois lots d’expériences :\n- Lot 1 : injection d’œstrogènes seuls → l’endomètre s’épaissit sans former de dentelle utérine.\n- Lot 2 : injection de progestérone seule → aucune modification de l’endomètre.\n- Lot 3 : injection d’œstrogènes suivie d’injection de progestérone → développement complet de la dentelle utérine.\nExpliquez ces résultats et montrez leur lien avec les deux phases du cycle utérin humain.",
       "corrige": "- **Lot 1** : les œstrogènes provoquent la prolifération (épaississement) de l’endomètre.\n- **Lot 2 et Lot 3** : la progestérone seule est inefficace ; elle nécessite une imprégnation préalable par les œstrogènes (qui induisent la synthèse des récepteurs à la progestérone dans l’endomètre) pour transformer la muqueuse en **dentelle utérine**.\n- **Lien avec le cycle humain** : la phase folliculaire (œstrogènes) prépare l’endomètre en le faisant proliférer, puis la phase lutéale (progestérone + œstrogènes) le transforme en dentelle utérine apte à la nidation.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Calendrier d'un cycle de 30 jours",
+      "enonce": "Une lycéenne de Louga a des cycles réguliers de $30\\text{ jours}$. Le premier jour de ses dernières règles est le $3\\text{ mars}$ (J1). L'ovulation a lieu $14\\text{ jours}$ avant les règles suivantes. Les spermatozoïdes survivent jusqu'à environ $5\\text{ jours}$ dans les voies génitales féminines et l'ovule environ $24\\text{ heures}$.\n1) Déterminer le jour du cycle et la date de l'ovulation.\n2) Déterminer la période pendant laquelle une fécondation est possible.\n3) Quelle hormone hypophysaire déclenche l'ovulation, et quelle hormone ovarienne domine pendant la phase lutéale ?",
+      "corrige_etapes": [
+        "1) Les règles suivantes surviennent à J31 (le $2\\text{ avril}$). L'ovulation a lieu $14$ jours avant, soit à J16, le $18\\text{ mars}$.",
+        "2) La fécondation est possible de $5$ jours avant l'ovulation jusqu'à $1$ jour après : de J11 à J17, soit du $13$ au $19\\text{ mars}$.",
+        "3) L'ovulation est déclenchée par le pic de LH (hormone lutéinisante), qui suit le pic d'œstrogènes. Pendant la phase lutéale, le corps jaune sécrète surtout de la progestérone (et des œstrogènes), qui prépare et maintient la muqueuse utérine."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -239,6 +239,18 @@
         "3. La démyélinisation détruit l'isolant lipidique internodal : les courants locaux fuient à travers la membrane au lieu de sauter efficacement d'un nœud de Ranvier au suivant, ce qui remplace partiellement la conduction saltatoire par une conduction continue beaucoup plus lente."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La double douleur d'un pied blessé",
+      "enonce": "Sur la plage de Yoff, un enfant marche sur un coquillage coupant. Il ressent d'abord une douleur vive et brève, puis, un peu plus tard, une douleur sourde et durable. Deux types de fibres sensitives transmettent la douleur du pied jusqu'au cerveau, sur une distance de $1{,}5\\text{ m}$ : des fibres A, myélinisées, de vitesse $20\\text{ m.s}^{-1}$, et des fibres C, sans myéline, de vitesse $1\\text{ m.s}^{-1}$.\n1) Calculer la durée de conduction dans chaque type de fibre.\n2) En déduire l'écart entre les deux sensations.\n3) Expliquer pourquoi les fibres A conduisent plus vite que les fibres C.",
+      "corrige_etapes": [
+        "1) $t = \\frac{d}{v}$. Fibres A : $t_A = \\frac{1{,}5}{20} = 0{,}075\\text{ s} = 75\\text{ ms}$. Fibres C : $t_C = \\frac{1{,}5}{1} = 1{,}5\\text{ s}$.",
+        "2) $\\Delta t = 1{,}5 - 0{,}075 \\approx 1{,}4\\text{ s}$ : la douleur sourde arrive environ $1{,}4\\text{ s}$ après la douleur vive, ce qui explique la sensation de double douleur.",
+        "3) Les fibres A sont myélinisées : l'influx saute de nœud de Ranvier en nœud de Ranvier (conduction saltatoire), ce qui accélère la propagation. Les fibres C, amyélinisées, conduisent de proche en proche et donc lentement."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
