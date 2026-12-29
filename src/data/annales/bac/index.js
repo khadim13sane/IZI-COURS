@@ -53,6 +53,7 @@ import { BAC_S_PHILO_2025_OFFICE } from './bac-s-philo-2025-office-du-bac.js';
 import { BAC_S1_PC_2025_OFFICE } from './bac-s1-pc-2025-office-du-bac.js';
 import { BAC_OFFICIAL_PDF_2020_2024 } from './bac-official-pdf-2020-2024.js';
 import { BAC_OFFICIAL_TRANSCRIPTIONS } from './bac-official-transcriptions.js';
+import { BAC_OFFICIAL_PDF_2025_2026, BAC_OFFICIAL_PDF_LINKS } from './bac-official-pdf-2025-2026.js';
 
 // Sujets PDF officiels dont l'énoncé est transcrit (corrigé transcrit réservé au Pass ; PDF et corrigé officiels restent gratuits).
 const BAC_OFFICIAL_PDF_WITH_TRANSCRIPTIONS = BAC_OFFICIAL_PDF_2020_2024.map((paper) => {
@@ -481,6 +482,9 @@ export const BAC_G_ECO_2025 = {
   ]
 };
 
+// Épreuves 2025–2026 transcrites : on leur rattache le PDF officiel (sujet + corrigé) de l'Office du Bac.
+const withOfficialLinks = (paper) => (BAC_OFFICIAL_PDF_LINKS[paper.id] ? { ...paper, ...BAC_OFFICIAL_PDF_LINKS[paper.id] } : paper);
+
 const BAC_OFFICIAL_PAPERS_ALL = [
   BAC_S1_MATHS_2025_OFFICE,
   BAC_S2_MATHS_2025_OFFICE,
@@ -509,8 +513,9 @@ const BAC_OFFICIAL_PAPERS_ALL = [
   BAC_S3_ANGLAIS_2025_OFFICE,
   BAC_S_PHILO_2025_OFFICE,
   BAC_S1_PC_2025_OFFICE,
-  ...BAC_OFFICIAL_PDF_WITH_TRANSCRIPTIONS
-];
+  ...BAC_OFFICIAL_PDF_WITH_TRANSCRIPTIONS,
+  ...BAC_OFFICIAL_PDF_2025_2026
+].map(withOfficialLinks);
 
 const BAC_TRAINING_PAPERS_RAW = [
   ...BAC_S2_MATHS_PAPERS,

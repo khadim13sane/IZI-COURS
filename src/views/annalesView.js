@@ -1,5 +1,5 @@
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { BAC_SERIES_LIST, normalizeSubjectKey } from '../data/annales/helpers.js';
+import { BAC_SERIES_LIST, normalizeSubjectKey, isOfficialAnnale } from '../data/annales/helpers.js';
 import {
   renderAnnalesReader,
   bindAnnalesReader,
@@ -72,14 +72,17 @@ export function subjectIdForAnnales(store, classId, raw) {
 }
 
 function subjectRow(cls, subj, idx) {
-  const range = yearsRange(subj.papers);
-  const n = subj.papers.length;
+  const official = subj.papers.filter(isOfficialAnnale);
+  const range = yearsRange(official.length ? official : subj.papers);
+  const n = official.length;
+  const nTrain = subj.papers.length - n;
+  const trainTxt = nTrain ? ` · ${nTrain} d’entraînement` : '';
   return `
     <a class="cl-row" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales">
       <span class="cl-num">${idx + 1}</span>
       <span class="cl-body">
         <span class="cl-title">${escapeHtml(subj.name)}</span>
-        <span class="cl-meta">${escapeHtml(examShort(EXAM_BY_CLASS[cls.id]))} · ${n} sujet${n > 1 ? 's' : ''} · Sessions ${escapeHtml(range)}</span>
+        <span class="cl-meta">${escapeHtml(examShort(EXAM_BY_CLASS[cls.id]))} · ${n} sujet${n > 1 ? 's' : ''} officiel${n > 1 ? 's' : ''} · Sessions ${escapeHtml(range)}${escapeHtml(trainTxt)}</span>
       </span>
       <span class="cl-chev" aria-hidden="true">›</span>
     </a>`;
@@ -113,7 +116,7 @@ export function renderAnnalesHubView(store, classId = '') {
       <header class="cl-head">
         ${single ? `<a class="cl-eyebrow" href="#/classe/${encodeURIComponent(single.id)}">${escapeHtml(single.name)} · Annales</a>` : '<span class="cl-eyebrow">Annales</span>'}
         <h1 class="cl-h1">${escapeHtml(title)}</h1>
-        <p class="cl-intro">Choisis ta matière : chaque sujet est rangé par classe et par matière, avec chronomètre et corrigé détaillé.</p>
+        <p class="cl-intro">Choisis ta matière : les sujets officiels sont les PDF publiés par l’Office du Bac et le MEN ; les sujets d’entraînement DaradjiSN sont signalés comme non officiels.</p>
         <a href="#/examen-blanc" class="cl-cta">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
       </header>
       <div class="cl-wrap">
@@ -150,29 +153,40 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
   const showSeries = exam === 'Baccalauréat' && seriesList.length > 1;
   const shown = seriesFilter ? all.filter((p) => (p.seriesCodes || []).includes(seriesFilter)) : all;
 
-  const cards = shown
-    .map((paper, idx) => {
-      const pdf = paper.format === 'official-pdf';
-      const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).join(' · ')}` : '';
-      const status = pdf ? (paper.correctionPdfUrl ? 'Sujet + corrigé' : 'Sujet') : 'Corrigé détaillé';
-      return `
+  const renderCard = (paper, idx) => {
+    const official = isOfficialAnnale(paper);
+    const pdf = paper.format === 'official-pdf';
+    const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).join(' · ')}` : '';
+    let status;
+    if (!official) status = 'Entraînement · non officiel';
+    else if (pdf || paper.subjectPdfUrl) status = paper.correctionPdfUrl || paper.correctionPdfs ? 'PDF officiel · sujet + corrigé' : 'PDF officiel · sujet';
+    else status = 'Sujet officiel';
+    return `
         <a class="cl-row" href="#/annales/${encodeURIComponent(paper.id)}">
           <span class="cl-num">${idx + 1}</span>
           <span class="cl-body">
             <span class="cl-title">${escapeHtml(paper.title)}</span>
-            <span class="cl-meta">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}${escapeHtml(serie)} · <span class="cl-ok">${status}</span></span>
+            <span class="cl-meta">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}${escapeHtml(serie)} · <span class="${official ? 'cl-ok' : 'cl-training'}">${status}</span></span>
           </span>
           <span class="cl-chev" aria-hidden="true">›</span>
         </a>`;
-    })
-    .join('');
+  };
+  const shownOfficial = shown.filter(isOfficialAnnale);
+  const shownTraining = shown.filter((p) => !isOfficialAnnale(p));
+  const section = (heading, count, rows, note = '') =>
+    rows.length
+      ? `<div class="cl-sec-head"><h2 class="cl-h2">${heading}</h2><span class="cl-count">${count} sujet${count > 1 ? 's' : ''}</span></div>
+          ${note}
+          <div class="cl-list">${rows.map(renderCard).join('')}</div>`
+      : '';
+  const officialAll = all.filter(isOfficialAnnale);
 
   return `
     <div class="cl-page">
       <header class="cl-head">
         <a class="cl-eyebrow" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subjectId)}">${escapeHtml(cls.name)} · ${escapeHtml(subjectName)}</a>
         <h1 class="cl-h1">${escapeHtml(title)}</h1>
-        <p class="cl-intro">${all.length} sujet${all.length > 1 ? 's' : ''} · sessions ${escapeHtml(yearsRange(all))}</p>
+        <p class="cl-intro">${officialAll.length} sujet${officialAll.length > 1 ? 's' : ''} officiel${officialAll.length > 1 ? 's' : ''}${officialAll.length ? ` · sessions ${escapeHtml(yearsRange(officialAll))}` : ''}${all.length > officialAll.length ? ` · ${all.length - officialAll.length} sujet${all.length - officialAll.length > 1 ? 's' : ''} d’entraînement` : ''}</p>
         <a href="#/examen-blanc" class="cl-cta">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
       </header>
       <div class="cl-wrap">
@@ -193,10 +207,15 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
             : ''
         }
         <div>
-          <div class="cl-sec-head"><h2 class="cl-h2">Sujets</h2><span class="cl-count">${shown.length} sujet${shown.length > 1 ? 's' : ''}</span></div>
           ${
             shown.length
-              ? `<div class="cl-list">${cards}</div>`
+              ? `${section('Sujets officiels', shownOfficial.length, shownOfficial) || '<p class="cl-note">Aucun sujet officiel de cette matière pour le moment.</p>'}
+                 ${section(
+                   'Sujets d’entraînement DaradjiSN',
+                   shownTraining.length,
+                   shownTraining,
+                   '<p class="cl-note">Ces sujets ne sont pas des épreuves officielles : ils ont été rédigés par DaradjiSN sur le modèle de l’examen pour t’entraîner.</p>'
+                 )}`
               : `<div class="cl-empty"><p>Aucune annale de ${escapeHtml(subjectName)} pour le moment.</p>
                   <a href="#/classe/${encodeURIComponent(cls.id)}/annales" class="cl-cta cl-cta--dark">Toutes les matières</a></div>`
           }

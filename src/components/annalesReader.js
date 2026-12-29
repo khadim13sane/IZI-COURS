@@ -6,7 +6,7 @@
  * - Zone D : Partie 2 — Corrigé détaillé avec verrouillage anti-spoil + passAccess.js + Mode Admin 100 % déverrouillé
  */
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAdjacentAnnales, normalizeSubjectKey } from '../data/annales/helpers.js';
+import { getAdjacentAnnales, normalizeSubjectKey, isOfficialAnnale } from '../data/annales/helpers.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from './breadcrumb.js';
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
@@ -26,6 +26,18 @@ const ANNALE_ID_ALIASES = {
   'bac-s2-svt-2025-officiel': 'bac-s2-svt-2025-office-du-bac',
   'bac-anglais-2025-officiel': 'bac-l-anglais-2025-office-du-bac'
 };
+
+/** Liens vers le PDF officiel d'une épreuve transcrite (sujet et corrigé de l'Office du Bac). */
+function renderOfficialPdfLinks(paper) {
+  if (!paper.subjectPdfUrl) return '';
+  const link = (url, label) =>
+    `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${renderIcon('download', { size: 14 })}<span>${label}</span></a>`;
+  return `<div class="ar-pdf-meta-bar ar-pdf-links">
+    <span><strong>Document officiel</strong> · Office du Bac (UCAD)</span>
+    ${link(paper.subjectPdfUrl, 'Sujet officiel (PDF)')}
+    ${paper.correctionPdfUrl ? link(paper.correctionPdfUrl, 'Corrigé officiel (PDF)') : ''}
+  </div>`;
+}
 
 /** Corrigés PDF d'une annale officielle : liste `correctionPdfs` ([{ label, url }]) ou `correctionPdfUrl` seul. */
 function correctionPdfList(paper) {
@@ -681,6 +693,7 @@ export function renderAnnalesReader(rawPaperId) {
   const showCorrection = adminBypass || (canUnlockFreely && isAnnaleUnlocked(paper.id));
 
   const isOfficialPdf = paper.format === 'official-pdf';
+  const isTraining = !isOfficialAnnale(paper);
   const typeEpreuve = detectExamType(paper);
   const sessionMeta = paper.sessionLabel || 'Session normale · 1er groupe';
   const coeffText = paper.coefficient ? `Coefficient ${paper.coefficient}` : paper.exam === 'BFEM' ? 'Coefficient 3' : 'Coefficient 5';
@@ -790,9 +803,18 @@ export function renderAnnalesReader(rawPaperId) {
               <span class="ar-meta-pill">${escapeHtml(coeffText)}</span>
               <span class="ar-meta-pill">Noté sur ${paper.totalPoints || 20}</span>
               ${isOfficialPdf ? '<span class="ar-meta-pill">PDF officiel · Office du Bac</span>' : ''}
+              ${isTraining ? '<span class="ar-meta-pill ar-meta-pill--training">Sujet d’entraînement · non officiel</span>' : ''}
               ${adminBypass ? '<span class="ar-meta-pill ar-meta-pill--admin">Mode Admin · Corrigé débloqué</span>' : ''}
             </div>
 
+            ${
+              isTraining
+                ? `<div class="ar-training-notice" role="note">
+                    <strong>Ce n’est pas une épreuve officielle.</strong>
+                    <p>Ce sujet a été rédigé par DaradjiSN sur le modèle de l’examen, pour t’entraîner. Pour les vrais sujets, ouvre les annales officielles en PDF depuis la liste de la matière.</p>
+                  </div>`
+                : ''
+            }
             <div class="ar-guide-box">
               <strong>Mode d’emploi · Avant de commencer</strong>
               <p>
@@ -812,7 +834,7 @@ export function renderAnnalesReader(rawPaperId) {
               <span class="ar-part-num">1</span>
               <div>
                 <span class="ar-part-kicker">PARTIE 1 · ÉNONCÉ COMPLET</span>
-                <h2>Sujet officiel — ${escapeHtml(paper.exam)} ${paper.year} (${escapeHtml(paper.subjectLabel)})</h2>
+                <h2>${isTraining ? 'Sujet d’entraînement' : 'Sujet officiel'} — ${escapeHtml(paper.exam)} ${paper.year} (${escapeHtml(paper.subjectLabel)})</h2>
               </div>
             </div>
 
@@ -839,7 +861,8 @@ export function renderAnnalesReader(rawPaperId) {
                     }
                   </div>
                   ${renderTranscribedSubject(paper)}`
-                : `${renderOfficialHeader(paper.officialHeader, paper)}
+                : `${renderOfficialPdfLinks(paper)}
+                   ${renderOfficialHeader(paper.officialHeader, paper)}
                    ${renderPaperSupportText(paper, typeEpreuve)}
                    <div class="ar-exercises-stack">
                      ${(paper.exercises || []).map((ex, idx) => renderSubjectExerciseBlock(ex, idx)).join('')}

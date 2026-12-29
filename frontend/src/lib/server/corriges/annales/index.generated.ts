@@ -20,7 +20,6 @@ export const ANNALE_CORRIGES_LOADERS: Record<string, () => Promise<{ default: un
   "bac-l-philo-2022-officiel": () => import("./bac-l-philo-2022-officiel.json"),
   "bac-l-philo-2023-officiel": () => import("./bac-l-philo-2023-officiel.json"),
   "bac-l2-maths-2022-officiel": () => import("./bac-l2-maths-2022-officiel.json"),
-  "bac-philo-2025-officiel": () => import("./bac-philo-2025-officiel.json"),
   "bac-s-anglais-2023-officiel": () => import("./bac-s-anglais-2023-officiel.json"),
   "bac-s-fr-2024-officiel": () => import("./bac-s-fr-2024-officiel.json"),
   "bac-s-hg-2023-officiel": () => import("./bac-s-hg-2023-officiel.json"),

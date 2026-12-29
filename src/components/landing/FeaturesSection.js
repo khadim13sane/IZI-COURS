@@ -18,7 +18,7 @@ const FEATURES = [
     badgeVariant: 'terracotta-soft',
     title: 'Quiz interactifs & Annales BFEM / BAC',
     description:
-      'Vérifie tes acquis en 5 minutes avec des corrections détaillées, entraîne-toi sur les sujets officiels 2020–2026 et lance des défis à tes amis sur WhatsApp.'
+      'Vérifie tes acquis en 5 minutes avec des corrections détaillées, entraîne-toi sur les sujets officiels en PDF (Bac 2023–2026) et sur des sujets d’entraînement signalés, et lance des défis à tes amis sur WhatsApp.'
   },
   {
     icon: 'bot',

@@ -7534,7 +7534,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le corrigé officiel comporte des coquilles corrigées ici : (1) en C.1.a), « croissante sur $]0\\,;1]$ » doit se lire « décroissante » ; (2) en D.1.c), la primitive de $\\frac{(e-2)^2}{x^2}$ est $-\\frac{(e-2)^2}{x}$ (le carré manque) et le volume publié, négatif, est faux ; (3) en D.3, l’aire vaut $4^{n-1}(e-2)\\ln 2$ et non $4^{n-1}(e-1)\\ln 2$ car $h_n(x)-(x-1)=4^{n-1}\\frac{e-2}{x}$ ; (4) en A.1.b), le cas $a=-1$, $b\\neq 0$ donne l’ensemble vide (le résultat est omis dans le corrigé)."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/EPREUVE-MATHS-S1S1AS3.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Corrige_MATHS-S1G1.pdf"
  },
  {
   "id": "bac-s2-maths-2025-office-du-bac",
@@ -8062,7 +8064,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le corrigé officiel formule la question A.5 « Montrons que l’équation $1{,}7 < \\alpha < 1{,}8$ » : il faut comprendre « montrons que $1{,}7 < \\alpha < 1{,}8$ ». L’aire est bien $(8\\ln 2 - 3)\\ \\text{cm}^2$ ; l’écriture « $-3 + 8\\ln 2$ » du corrigé comporte une parenthèse mal placée."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/EPREUVE-MATHS-S2S2AS4S5-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/CORRIGES2_12025.pdf"
  },
  {
   "id": "bac-s2-pc-2025-office-du-bac",
@@ -8811,7 +8815,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Sciences-PHYSIQUES-S2_-SUJET-1er-groupe25.pdf",
+  "correctionPdfUrl": null
  },
  {
   "id": "bac-s2-svt-2025-office-du-bac",
@@ -9226,7 +9232,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le corrigé arrondit $30 \\times 23{,}3 = 699$ à $700$ millimoles pour pouvoir conclure que la quantité de substances éliminées est constante. Le document 2a (osmolarités $500$ et $1200$ mOsm) n’est pas exploité par le corrigé officiel."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Sujet-SVT-S2-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Corrige-SVT-S2-2025.pdf"
  },
  {
   "id": "bac-l-anglais-2025-office-du-bac",
@@ -9660,7 +9668,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/anglais-l-ar.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/corrige-anglais-l-ar.pdf"
  },
  {
   "id": "bac-l-francais-2026-office-du-bac",
@@ -10209,7 +10219,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/FR-L-1er-gr-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Corriges-epreuve-premier-groupe-session-normale-L.pdf"
  },
  {
   "id": "bac-l-philo-2026-office-du-bac",
@@ -10484,7 +10496,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/PHILO-L-1ER-GR.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Canevas-Bac-philo-2026.doc-1.pdf"
  },
  {
   "id": "bac-s-philo-2026-office-du-bac",
@@ -10774,7 +10788,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/PHILO-S-1ER-GR-26.pdf",
+  "correctionPdfUrl": null
  },
  {
   "id": "bac-l2-pc-2025-office-du-bac",
@@ -11150,7 +11166,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/SPCH-L2-1er-gr-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Corrige-SCPH-Bac-L2-1er-gr-2025-1.pdf"
  },
  {
   "id": "bac-steg-anglais-2025-office-du-bac",
@@ -11517,7 +11535,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "la grille de l’answer key officiel liste quatre critères (2 + 1 + 1 + 1 = 5 marks) alors que la partie Writing est notée sur 4 marks dans l’énoncé ; la grille est reproduite telle quelle. L’épreuve donne la date « In May 2024 » dans le tableau de la partie A ; l’answer key complète « July 14 (2024) » pour la case 2."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Anglais_STEG-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/ANGLAIS-STEG-2025_Answer_Key.pdf"
  },
  {
   "id": "bac-l-hg-2026-office-du-bac",
@@ -12119,7 +12139,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/HG-LS-1er-gr-26.pdf",
+  "correctionPdfUrl": null
  },
  {
   "id": "bac-l-anglais-2026-office-du-bac",
@@ -12551,7 +12573,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/ANLAIS-L-AR-1ER-GR-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/corrige-ANG-L-AR-1ER-GR.pdf"
  },
  {
   "id": "bac-l2-svt-2026-office-du-bac",
@@ -12855,7 +12879,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "$\\text{II}_4$ et $\\text{II}_5$ sont sains mais ont un enfant malade ($\\text{III}_6$ : $\\dfrac{m}{m}$) : ils sont nécessairement hétérozygotes $\\dfrac{S}{m}$. La notation « $\\text{III}_3$ : $\\dfrac{S}{S}$ ou $\\dfrac{S}{m}$ » compte pour deux génotypes, ce qui explique le « $0{,}5 \\times 7$ » du barème : $\\text{II}_4$, $\\text{II}_5$, $\\text{III}_6$ (un génotype chacun) et $\\text{III}_3$, $\\text{III}_4$ (deux génotypes chacun) font bien $7$ génotypes, soit $3{,}5$ points."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/SVT-L2-1ER-GR-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/L2_corrige-SVT-L2-1ER-GR-26.pdf"
  },
  {
   "id": "bac-s2-svt-2026-office-du-bac",
@@ -13439,7 +13465,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le total des barèmes détaillés de l’exercice 2 fait bien $7$ points hors communication ($1{,}75 + 1 + 0{,}75 + 1{,}25 + 1{,}25 + 1$ = 7), en plus des $2$ points de communication de l’épreuve. Le corrigé qualifie de « immunité innée » l’action des anticorps sur les GRM (agglutination puis lyse par le complément) : l’énoncé reprend cette formulation, bien que les anticorps relèvent classiquement de l’immunité adaptative à médiation humorale."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/SVT-S2-1ER-GR-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/CORRIGE-SVT-S2.pdf"
  },
  {
   "id": "bac-s1-maths-2026-office-du-bac",
@@ -14057,7 +14085,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le corrigé regroupe les questions du problème en « partie A (2,5 points) », « partie B (4,5 points) » et « partie C (3,25 points) », alors que l’énoncé les nomme « partie I (02,75 points) », « partie II (03,75 points) » et « partie III (03,5 points) » (total $10$ dans les deux cas) : les intitulés et totaux de l’énoncé sont conservés ici. Dans la question 2.c) de la partie II, le maximum $y_n$ est atteint en $n - 2 \\geq 0 > -2$ ; vérification : $y_2 = \\dfrac{e^2}{2}\\left(\\dfrac{2}{e}\\right)^2 = 2$ et $f_2(0) = \\dfrac{1}{2} \\times 2^2 \\times 1 = 2$. Pour $n = 1$, le maximum de $f_1$ est $e$, atteint en $x = -1$ (partie I)."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/MATHS-S1-1ER-GR-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Esquisse_Corrige_S1_2026.pdf"
  },
  {
   "id": "bac-s2-maths-2026-office-du-bac",
@@ -14536,7 +14566,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "dans la question 2 de la partie B, le corrigé écrit « $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^+} \\left(x + \\ln\\left|\\dfrac{3x-3}{x+1}\\right|\\right)$ » : la limite à gauche est bien $\\lim_{x \\to 0^-}$, comme corrigé ici. La question 8.b) du corrigé ne détaille pas le calcul ; pour $x \\neq -1$, $x < 0$ : $f(x) = x + \\ln|3x-3| - \\ln|x+1|$ donne $f'(x) = 1 + \\dfrac{3}{3x-3} - \\dfrac{1}{x+1} = 1 + \\dfrac{1}{x-1} - \\dfrac{1}{x+1} = 1 + \\dfrac{2}{x^2-1} = \\dfrac{x^2+1}{x^2-1}$. Valeur de contrôle : $f'_d(0) = -2\\ln 3 + \\dfrac{2}{3} \\approx -1{,}53 \\neq f'_g(0) = -1$."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-S2.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/BAC-S2-2026-Esquisse-de-corrige.pdf"
  },
  {
   "id": "bac-s1-pc-2026-office-du-bac",
@@ -15240,7 +15272,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "dans les données de l’énoncé, la constante de Coulomb est écrite « $K = 9{,}0 \\times 10^{-9}$ S.I. » : il faut lire $K = 9{,}0 \\times 10^{9}\\ \\text{N.m}^2.\\text{C}^{-2}$, valeur utilisée par le corrigé pour obtenir $E_0 = 13{,}6$ eV."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/SCIENCES-PHYSIQUES-S1_26-1ER-GR-.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/corrige-bac-s1-1er-groupe-2026.pdf"
  },
  {
   "id": "bac-s2-pc-2026-office-du-bac",
@@ -15889,7 +15923,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "au corrigé 5.2, $\\lambda_{32}$ est calculée à « $655$ nm » alors que $\\dfrac{hc}{\\Delta E_{32}} = 656$ nm (valeur retenue par l’énoncé en 5.4) ; de même, $1/\\lambda_{31}$ vaut $9{,}76 \\times 10^6\\ \\text{m}^{-1}$ avec $\\lambda_{31} = 102{,}5$ nm (le corrigé écrit $102 \\times 10^{-9}$ m dans la vérification). Ces écarts sont des arrondis sans incidence sur la conclusion."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/SCIENCES-PHYSIQUES-S2-1ER-GR-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Corrige_epreuve_S2_1-ergroupe_2026_stabilise.pdf"
  },
  {
   "id": "bac-l2-pc-2026-office-du-bac",
@@ -16293,7 +16329,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "au corrigé 4.4.3, la formule écrite pour la quantité de matière est « $n(C_2H_4O)$ » : il faut lire $n(C_2H_3O_2Na)$, ou $n(\\text{ester})$, qui vaut $1$ mol ; le résultat $82$ g est exact."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Sciences-Physiques-L2.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Corrige_epreuve_L2_1ergroupe_2026.pdf"
  },
  {
   "id": "bac-s1-svt-2026-office-du-bac",
@@ -16636,7 +16674,9 @@ export const ANNALES_PAPERS = [
      ]
     }
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/svt-s1-1er-gr-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/CORRIGE-svt-s1_2026_TS1.pdf"
  },
  {
   "id": "bac-s-anglais-2026-office-du-bac",
@@ -17090,7 +17130,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/ANGLAIS-S-1er-gr-26.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/corrige-ANGLAIS-S-1ER-GR-.pdf"
  },
  {
   "id": "bac-steg-anglais-2026-office-du-bac",
@@ -17472,7 +17514,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Anglais_STEG-2026.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/STEG_2026_Answer_Key.pdf"
  },
  {
   "id": "bac-steg-maths-2026-office-du-bac",
@@ -17860,7 +17904,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "le corrigé donne les résultats essentiels (dont le tableau de variations et la primitive $F$) sans détailler le calcul final de l’aire ni les facteurs de $f'$ ; ils ont été complétés ici et vérifiés : $2e^{2x} - 5e^x + 2 = (2e^x - 1)(e^x - 2)$, $f(\\ln 2) = 3 + 3\\ln 2$, et une intégration numérique de $f$ sur $[\\ln 3\\,,\\,\\ln 5]$ donne $\\approx 3{,}1147$, en accord avec $\\mathcal{A}$."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Epreuve-Maths-STEG.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Corrige_STEG.pdf"
  },
  {
   "id": "bac-s-anglais-2025-office-du-bac",
@@ -18312,7 +18358,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/ANGLAIS-S1-S1A-S2-S2A-S4-et-S5.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/CORRIGE-ANGLAIS-S1-S1A-S2-S2A-S4-et-S5.pdf"
  },
  {
   "id": "bac-s3-anglais-2025-office-du-bac",
@@ -18709,7 +18757,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/ANGLAIS_S3-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/CORRIGE-ANGLAIS-S3-2025_.pdf"
  },
  {
   "id": "bac-s-philo-2025-office-du-bac",
@@ -18914,7 +18964,9 @@ export const ANNALES_PAPERS = [
      }
     ]
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/PHILO-S.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/CANEVAS-SERIE-S-BAC-2025.pdf"
  },
  {
   "id": "bac-s1-pc-2025-office-du-bac",
@@ -19529,7 +19581,9 @@ export const ANNALES_PAPERS = [
     ],
     "erratum": "à la question 5.4.2, le corrigé officiel écrit $\\dfrac{0{,}95 - 0{,}72}{30 - 0} = 9{,}2 \\times 10^{-3}$ pour le granite A : numériquement $\\dfrac{0{,}23}{30} \\approx 7{,}67 \\times 10^{-3}$ (la valeur $9{,}2 \\times 10^{-3}$ correspond en fait à un point lu à $u = 25$, puisque $\\dfrac{0{,}23}{25} = 9{,}2 \\times 10^{-3}$, cohérent avec la figure 6 où la droite A atteint $v = 0{,}95$ vers $u = 25$)."
    }
-  ]
+  ],
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/sujet-S1_SCPH-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/corrigeS1_PC2025-1.pdf"
  },
  {
   "id": "bac-la-anglais-2024-official-pdf",
@@ -21679,6 +21733,702 @@ export const ANNALES_PAPERS = [
   "coefficient": 6
  },
  {
+  "id": "bac-f6-anglais-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "anglais",
+  "subjectSlug": "anglais",
+  "subjectLabel": "Anglais",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Anglais F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Anglais (série F6, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Anglais_F6_2026.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/F6-2026_Answer_Key-1.pdf",
+  "exercises": [],
+  "typeEpreuve": "langues",
+  "coefficient": 4
+ },
+ {
+  "id": "bac-stidd-anglais-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "anglais",
+  "subjectSlug": "anglais",
+  "subjectLabel": "Anglais",
+  "series": "Terminale STIDD",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Anglais STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Anglais (série STIDD, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Anglais_STIDD-T1T2_2026.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/STIDD-T1T2_2026_Answer_Key.pdf",
+  "exercises": [],
+  "typeEpreuve": "langues",
+  "coefficient": 4
+ },
+ {
+  "id": "bac-s-francais-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale S",
+  "seriesCodes": [
+   "S1",
+   "S2"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2026 — Français S · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série S, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/FRANCAIS-S-1ER-GR-26.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-s1a-francais-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale S1A",
+  "seriesCodes": [
+   "S1"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2026 — Français S1A · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série S1A, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/FR-S1A-S2A-1ER-GR-26.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-stidd-francais-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale STIDD",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Français STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série STIDD, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Fancais-TEC-STIDD-T1T2-2026_VF.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Francais-_Corrige-epreuve-STIDD_T1-T2-F6-1.pdf",
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-f6-maths-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Mathématiques F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série F6, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS_F6-1er-Groupe-2026.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Corrige_MATHS-F6-1er-2026.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-l-maths-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale L",
+  "seriesCodes": [
+   "L1",
+   "L2"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2026 — Mathématiques L · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série L, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-stidd-maths-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale STIDD",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Mathématiques STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série STIDD, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/MATHS-STIDD_T1-T2-1er-Groupe-2026-.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Corrige_MATHS-STIDD-2026.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-steg-philosophie-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "philosophie",
+  "subjectSlug": "philosophie",
+  "subjectLabel": "Philosophie",
+  "series": "Terminale STEG",
+  "seriesCodes": [
+   "G"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2026 — Philosophie STEG · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Philosophie (série STEG, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Philo-STEG-1er-GP1-2026.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-f6-physique-chimie-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "physique-chimie",
+  "subjectSlug": "physique-chimie",
+  "subjectLabel": "Physique-Chimie",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Physique-Chimie F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Physique-Chimie (série F6, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/physique_-F6-1er-gr-_2026.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/Sujet-1_corrige_1er-gr-physique_-F6-_2026.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-stidd-physique-chimie-2026-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "physique-chimie",
+  "subjectSlug": "physique-chimie",
+  "subjectLabel": "Physique-Chimie",
+  "series": "Terminale STIDD",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2026,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2026 — Physique-Chimie STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
+  "description": "Épreuve officielle PDF de Physique-Chimie (série STIDD, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/SCIENCES-PHYSIQUES-1er-gr-2026_STIDD.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/06/SCIENCES-PHYSIQUES-CORRIGE_1er-gr-2026_STIDD.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-f6-anglais-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "anglais",
+  "subjectSlug": "anglais",
+  "subjectLabel": "Anglais",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Anglais F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Anglais (série F6, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/ANGLAIS_F6_2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/F6_2025_Anglais_Key.pdf",
+  "exercises": [],
+  "typeEpreuve": "langues",
+  "coefficient": 4
+ },
+ {
+  "id": "bac-stidd-t1-t2-anglais-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "anglais",
+  "subjectSlug": "anglais",
+  "subjectLabel": "Anglais",
+  "series": "Terminale STIDD/T1/T2",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Anglais STIDD/T1/T2 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Anglais (série STIDD/T1/T2, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/ANGLAIS_STIDD-T1T2_2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/STIDD-T1T2_2025_Answer_Key.pdf",
+  "exercises": [],
+  "typeEpreuve": "langues",
+  "coefficient": 4
+ },
+ {
+  "id": "bac-s-francais-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale S",
+  "seriesCodes": [
+   "S1",
+   "S2"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Français S · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série S, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/francais-S-1.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/FrancaisSERIES_S1AS2A_CORRIGES_EPREUVES_PREMIER_GROUPE.docx.pdf",
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-s1a-s2a-francais-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale S1A/S2A",
+  "seriesCodes": [
+   "S1",
+   "S2"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2025 — Français S1A/S2A · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série S1A/S2A, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Francais-S1A-S2A-1.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-steg-francais-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "francais",
+  "subjectSlug": "francais",
+  "subjectLabel": "Français",
+  "series": "Terminale STEG",
+  "seriesCodes": [
+   "G"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Français STEG · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Français (série STEG, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/FRANCAIS-TEC-STIDD-TF6-GP1-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Grilles-de-correction-des-copies-pour-les-epreuves-du-premier-groupe-STEG.pdf",
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-f6-maths-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Mathématiques F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série F6, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/MATHS-F6_G1-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Corrige_MATHS-F6_G1-2025.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-l-maths-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale L",
+  "seriesCodes": [
+   "L1",
+   "L2"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2025 — Mathématiques L · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série L, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-stidd-maths-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale STIDD",
+  "seriesCodes": [
+   "STIDD"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Mathématiques STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série STIDD, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/MATHS-STIDD_T-G1-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Corrige_-MATHS-STIDD-T-_G1-2025.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-l-philosophie-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "philosophie",
+  "subjectSlug": "philosophie",
+  "subjectLabel": "Philosophie",
+  "series": "Terminale L",
+  "seriesCodes": [
+   "L1",
+   "L2"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Philosophie L · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Philosophie (série L, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/SUJET-philo-l-ar-2025-1er-gr.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/grille-de-correction-philososphie-L-AR.pdf",
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-steg-stidd-philosophie-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "philosophie",
+  "subjectSlug": "philosophie",
+  "subjectLabel": "Philosophie",
+  "series": "Terminale STEG/STIDD",
+  "seriesCodes": [
+   "G"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2025 — Philosophie STEG/STIDD · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Philosophie (série STEG/STIDD, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Philosophie-STEG-STIDD-GP1-2025.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-f6-physique-chimie-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "physique-chimie",
+  "subjectSlug": "physique-chimie",
+  "subjectLabel": "Physique-Chimie",
+  "series": "Terminale F6",
+  "seriesCodes": [
+   "F6"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — Physique-Chimie F6 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Physique-Chimie (série F6, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Epreuve-physique-F6-2025.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/corrige-physique-F6.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-l2-svt-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "svt",
+  "subjectSlug": "svt",
+  "subjectLabel": "SVT",
+  "series": "Terminale L2",
+  "seriesCodes": [
+   "L2"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2025 — SVT L2 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de SVT (série L2, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/GRILLE-DE-COERRECTION-RESUME-LLA-TTES-SERIES.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Corrige-SVT-L2-1er-groupe-1.pdf",
+  "exercises": [],
+  "typeEpreuve": "svt",
+  "coefficient": 6
+ },
+ {
   "id": "bac-s2-maths-2024-officiel",
   "exam": "Baccalauréat",
   "classId": "terminale",
@@ -23637,86 +24387,6 @@ export const ANNALES_PAPERS = [
   "corrigesServeur": true
  },
  {
-  "id": "bac-s-fr-2025-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "francais",
-  "subjectSlug": "francais",
-  "subjectLabel": "Français",
-  "typeEpreuve": "lettres_sh",
-  "series": "Terminale S1 / S2",
-  "seriesCodes": [
-   "S1",
-   "S2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2025,
-  "coefficient": 2,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": true,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1/S2 — Français · 2025",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve BAC S1/S2 Français 2025 (4h · Coef 2) : Dissertation littéraire sur le rôle de la littérature dans la société africaine.",
-  "exercises": [
-   {
-    "id": "bac-s-fr25-s1",
-    "partLabel": "Sujet au choix · Dissertation littéraire",
-    "title": "« La littérature n’est pas un luxe inutile : elle éclaire les consciences et prépare l’avenir. » Discutez cette affirmation à partir d’œuvres lues.",
-    "points": 20,
-    "dissertationCorrection": {
-     "analyse": {
-      "motsCles": [
-       {
-        "terme": "Luxe inutile",
-        "definition": "Préjugé réduisant les lettres à un simple divertissement face aux sciences."
-       },
-       {
-        "terme": "Éclairer les consciences",
-        "definition": "Fonction critique, civique et humaniste de l’écrivain."
-       }
-      ],
-      "reformulation": "Défendre l’utilité sociale et morale de la littérature tout en reconnaissant sa dimension esthétique."
-     },
-     "problematique": "En quoi la littérature, loin d’être un simple divertissement, joue-t-elle un rôle irremplaçable dans l’éveil moral et citoyen ?",
-     "introduction": "Dans un monde fasciné par la rentabilité et la technologie, certains jugent la littérature superflue. Pourtant, de Sembène Ousmane à Victor Hugo, les écrivains ont toujours été des éveilleurs de conscience.",
-     "plan": [
-      {
-       "titre": "I. La littérature comme miroir critique et arme d’éveil",
-       "sousParties": [
-        {
-         "titre": "A. Dénoncer les injustices et défendre la dignité",
-         "developpement": "Les romans africains et universels donnent voix aux opprimés.",
-         "exemple": "Sembène Ousmane, Les Bouts de bois de Dieu ; Mariama Bâ, Une si longue lettre."
-        }
-       ],
-       "transition": "Mais réduire la littérature à un tract politique ferait oublier sa beauté propre."
-      },
-      {
-       "titre": "II. Plaisir esthétique et formation de l’esprit humain",
-       "sousParties": [
-        {
-         "titre": "A. Sensibilité, nuance et dialogue des cultures",
-         "developpement": "La poésie et le roman affinent notre empathie et notre maîtrise du langage.",
-         "exemple": "Léopold Sédar Senghor, Chants d’ombre ; Cheikh Hamidou Kane, L’Aventure ambiguë."
-        }
-       ]
-      }
-     ],
-     "conclusion": "Indispensable complément des sciences, la littérature forme des citoyens lucides, sensibles et libres.",
-     "baremeCorrecteur": [
-      "Compréhension & problématique : /6",
-      "Œuvres & citations : /6",
-      "Plan & transitions : /4",
-      "Style & orthographe : /4"
-     ]
-    }
-   }
-  ]
- },
- {
   "id": "bac-s-fr-2024-officiel",
   "exam": "Baccalauréat",
   "classId": "terminale",
@@ -24027,61 +24697,6 @@ export const ANNALES_PAPERS = [
       "bareme": "6 pts"
      }
     ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-philo-2025-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "philosophie",
-  "subjectSlug": "philosophie",
-  "subjectLabel": "Philosophie",
-  "typeEpreuve": "lettres_sh",
-  "series": "Terminale L1 / L2",
-  "seriesCodes": [
-   "L1",
-   "L2"
-  ],
-  "year": 2025,
-  "sessionLabel": "Session normale · 1er groupe",
-  "statusLabel": "Sujet d’entraînement type BAC · Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2025",
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "coefficient": 6,
-  "totalPoints": 20,
-  "isFree": false,
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète de Philosophie au Baccalauréat (Sénégal) : 3 sujets au choix (2 Dissertations + 1 Commentaire de texte philosophique) avec corrigés professeurs intégraux en 6 blocs.",
-  "exercises": [
-   {
-    "id": "bac-philo25-s1",
-    "partLabel": "Sujet 1 · Dissertation philosophique",
-    "title": "L’État est-il l’ennemi ou le garant de la liberté individuelle ?",
-    "points": 20,
-    "intro": "Le candidat traitera un seul des trois sujets au choix."
-   },
-   {
-    "id": "bac-philo25-s2",
-    "partLabel": "Sujet 2 · Dissertation philosophique",
-    "title": "Le progrès technique nous rend-il nécessairement plus humains ?",
-    "points": 20
-   },
-   {
-    "id": "bac-philo25-s3",
-    "partLabel": "Sujet 3 · Commentaire de texte philosophique",
-    "title": "Explication d’un texte sur la conscience et le travail",
-    "points": 20,
-    "quoteBox": {
-     "title": "Texte à commenter",
-     "paragraphs": [
-      "« Ce qui distingue dès l’abord le plus mauvais architecte de l’abeille la plus experte, c’est qu’il a construit la cellule dans sa tête avant de la construire dans la ruche. Le résultat auquel le travail aboutit préexiste idéalement dans l’imagination du travailleur. Ce n’est pas qu’il opère seulement un changement de forme dans les matières naturelles ; il y réalise du même coup son propre but, dont il a conscience, qui détermine comme loi son mode d’action, et auquel il doit subordonner sa volonté. »"
-     ],
-     "author": "Karl Marx, Le Capital, Livre I"
-    },
-    "intro": "Dégagez l’intérêt philosophique de ce texte à partir de son étude ordonnée."
    }
   ],
   "corrigesServeur": true
@@ -25921,125 +26536,6 @@ export const ANNALES_PAPERS = [
    }
   ],
   "corrigesServeur": true
- },
- {
-  "id": "bac-l2-maths-2025-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale L2",
-  "seriesCodes": [
-   "L2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2025,
-  "coefficient": 2,
-  "durationMinutes": 120,
-  "durationLabel": "2 h 00",
-  "totalPoints": 20,
-  "isFree": true,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC L2 — Mathématiques · 2025",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC L2 Mathématiques 2025 (2h · Coef 2) : Exercice 1 (Suite géométrique en FCFA), Exercice 2 (Probabilités et tirage simultané), Problème (Étude d’une fonction rationnelle).",
-  "exercises": [
-   {
-    "id": "bac-l2-m25-ex1",
-    "title": "Exercice 1 : Suite géométrique et épargne",
-    "points": 5,
-    "intro": "Une association culturelle de Thiès place un capital initial $u_0 = 200\\,000\\text{ FCFA}$ sur un compte rémunéré à $5\\%$ par an à intérêts composés. On note $u_n$ le capital disponible au bout de $n$ années.",
-    "questions": [
-     {
-      "text": "Calculer $u_1$ et $u_2$.",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Montrer que $(u_n)$ est une suite géométrique dont on précisera la raison $q$, puis exprimer $u_n$ en fonction de $n$.",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Calculer la somme cumulée $S_4 = u_0 + u_1 + u_2 + u_3 + u_4$ arrondie au franc près. (On donne $1,05^5 \\approx 1,27628$)",
-      "bareme": "2 pts"
-     }
-    ],
-    "solutionSteps": [
-     "1. Augmenter de $5\\%$ revient à multiplier par $1 + \\frac{5}{100} = 1,05$ : $u_1 = 200\\,000 \\times 1,05 = 210\\,000\\text{ FCFA}$ et $u_2 = 210\\,000 \\times 1,05 = 220\\,500\\text{ FCFA}$.",
-     "2. Pour tout $n \\in \\mathbb{N}$, $u_{n+1} = 1,05\\,u_n$ : $(u_n)$ est donc une suite géométrique de premier terme $u_0 = 200\\,000$ et de raison $q = 1,05$. Terme général : $u_n = 200\\,000 \\times 1,05^n$.",
-     "3. Somme des $5$ premiers termes : $S_4 = u_0 \\times \\frac{1,05^5 - 1}{1,05 - 1} = 200\\,000 \\times \\frac{1,27628156 - 1}{0,05} = 200\\,000 \\times 5,52563125 \\approx 1\\,105\\,126\\text{ FCFA}$."
-    ],
-    "finalResult": "$u_n = 200\\,000 \\times 1,05^n$ et $S_4 \\approx 1\\,105\\,126\\text{ FCFA}$."
-   },
-   {
-    "id": "bac-l2-m25-ex2",
-    "title": "Exercice 2 : Dénombrement et probabilités",
-    "points": 5,
-    "intro": "Une urne contient $10$ boules indiscernables au toucher : $5$ boules vertes, $3$ boules jaunes et $2$ boules rouges. On tire simultanément $2$ boules de l’urne.",
-    "questions": [
-     {
-      "text": "Calculer le nombre total de tirages possibles.",
-      "bareme": "1 pt"
-     },
-     {
-      "text": "Calculer la probabilité de l’événement $A$ : « obtenir $2$ boules vertes ».",
-      "bareme": "1 pt"
-     },
-     {
-      "text": "Calculer la probabilité de l’événement $B$ : « obtenir $2$ boules de même couleur », puis en déduire $P(C)$ où $C$ est « obtenir $2$ boules de couleurs différentes ».",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Calculer la probabilité de l’événement $D$ : « obtenir au moins une boule rouge ».",
-      "bareme": "1,5 pt"
-     }
-    ],
-    "solutionSteps": [
-     "1. Tirage simultané de $2$ boules parmi $10$ : $\\text{Card}(\\Omega) = C_{10}^2 = \\frac{10 \\times 9}{2} = 45$.",
-     "2. $\\text{Card}(A) = C_5^2 = 10$, donc $P(A) = \\frac{10}{45} = \\frac{2}{9}$.",
-     "3. $\\text{Card}(B) = C_5^2 + C_3^2 + C_2^2 = 10 + 3 + 1 = 14$, donc $P(B) = \\frac{14}{45}$. $C = \\overline{B}$, donc $P(C) = 1 - \\frac{14}{45} = \\frac{31}{45}$.",
-     "4. L’événement contraire $\\overline{D}$ (« aucune boule rouge ») correspond au choix de $2$ boules parmi les $8$ non rouges : $\\text{Card}(\\overline{D}) = C_8^2 = 28$. Donc $P(D) = 1 - \\frac{28}{45} = \\frac{17}{45}$."
-    ],
-    "finalResult": "$P(A) = \\frac{2}{9}$, $P(B) = \\frac{14}{45}$, $P(C) = \\frac{31}{45}$ et $P(D) = \\frac{17}{45}$."
-   },
-   {
-    "id": "bac-l2-m25-pb",
-    "title": "Problème : Étude d’une fonction rationnelle",
-    "points": 10,
-    "intro": "On considère la fonction $f$ définie sur $D_f = \\mathbb{R} \\setminus \\{1\\}$ par $f(x) = \\frac{x^2 - x + 4}{x - 1}$. On note $(\\mathcal{C}_f)$ sa courbe représentative dans un repère orthonormé $(O; \\vec{i}, \\vec{j})$.",
-    "questions": [
-     {
-      "text": "Vérifier que pour tout $x \\in D_f$, $f(x) = x + \\frac{4}{x - 1}$.",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Calculer les limites de $f$ aux bornes de $D_f$ et préciser les asymptotes de $(\\mathcal{C}_f)$.",
-      "bareme": "2,5 pts"
-     },
-     {
-      "text": "Calculer $f'(x)$, étudier son signe et dresser le tableau de variations complet de $f$.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Déterminer une équation de la tangente $(T)$ à $(\\mathcal{C}_f)$ au point d’abscisse $x_0 = 0$.",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Montrer que le point $I(1 ; 1)$ est centre de symétrie de $(\\mathcal{C}_f)$.",
-      "bareme": "1,5 pt"
-     }
-    ],
-    "solutionSteps": [
-     "1. $x + \\frac{4}{x - 1} = \\frac{x(x - 1) + 4}{x - 1} = \\frac{x^2 - x + 4}{x - 1} = f(x)$.",
-     "2. $\\lim_{x \\to -\\infty} f(x) = -\\infty$, $\\lim_{x \\to +\\infty} f(x) = +\\infty$. $\\lim_{x \\to 1^-} f(x) = -\\infty$ et $\\lim_{x \\to 1^+} f(x) = +\\infty$ $\\Rightarrow$ asymptote verticale d’équation $x = 1$. Comme $\\lim_{x \\to \\pm\\infty} [f(x) - x] = \\lim \\frac{4}{x - 1} = 0$, la droite $(D) : y = x$ est asymptote oblique en $\\pm\\infty$.",
-     "3. $f'(x) = 1 - \\frac{4}{(x - 1)^2} = \\frac{(x - 1)^2 - 4}{(x - 1)^2} = \\frac{(x - 3)(x + 1)}{(x - 1)^2}$. Signe du numérateur : positif sur $]-\\infty ; -1[$ et $]3 ; +\\infty[$, négatif sur $]-1 ; 1[$ et $]1 ; 3[$. Maximum local en $x = -1$ ($f(-1) = -3$) et minimum local en $x = 3$ ($f(3) = 5$).",
-     "4. $f(0) = -4$ et $f'(0) = 1 - 4 = -3$. Équation de $(T)$ : $y = -3(x - 0) - 4 = -3x - 4$.",
-     "5. Pour tout $h \\neq 0$, $1 - h$ et $1 + h \\in D_f$, et $f(1 - h) + f(1 + h) = (1 - h - \\frac{4}{h}) + (1 + h + \\frac{4}{h}) = 2 = 2 \\times 1$. Donc $I(1 ; 1)$ est bien centre de symétrie."
-    ],
-    "finalResult": "Asymptotes $x = 1$ et $y = x$, extrema $f(-1) = -3$ et $f(3) = 5$, tangente $y = -3x - 4$, centre $I(1 ; 1)$."
-   }
-  ]
  },
  {
   "id": "bac-l2-maths-2022-officiel",

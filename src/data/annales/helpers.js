@@ -5,6 +5,17 @@
 
 export const BAC_SERIES_LIST = ['S1', 'S2', 'L1', 'L2', 'G'];
 
+/**
+ * Une annale est « officielle » quand c'est un sujet réel de l'Office du Bac, de la DEXCO ou du MEN
+ * (PDF ou transcription). Les sujets rédigés par DaradjiSN sur le modèle de l'examen sont des
+ * sujets d'entraînement, jamais présentés comme officiels.
+ */
+export function isOfficialAnnale(paper) {
+  if (!paper) return false;
+  if (paper.format === 'official-pdf') return true;
+  return !/DaradjiSN|entraînement/i.test(`${paper.sourceNotice || ''} ${paper.statusLabel || ''}`);
+}
+
 export function normalizeSubjectKey(raw) {
   const s = String(raw || '').toLowerCase();
   if (s === 'maths' || s === 'mathematiques') return 'mathematiques';
