@@ -7,6 +7,7 @@ import {
   fetchAdminUsers,
   fetchAdminUser,
   fetchAdminPayments,
+  fetchAdminOverview,
   fetchAdminReports,
   fetchAdminAssistant,
   fetchAdminAudit,
@@ -34,6 +35,7 @@ import {
   saveCloudFeaturedItem
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
+import { renderOverviewPanel } from './adminOverview.js';
 import { ADMIN_SECTIONS, sectionOfTab, normalizeTab, defaultTabOf } from '../lib/adminSections.js';
 import { computeCatalogStats } from '../lib/catalogStats.js';
 import { INITIAL_LESSONS } from '../data/lessons.js';
@@ -50,6 +52,7 @@ let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
 const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
 const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
+let adminOverviewPeriod = '30d';
 let adminPassStatus = '';
 let adminEmailStatus = '';
 let adminAuditFilters = { action: '', days: '' };
@@ -1086,7 +1089,9 @@ async function loadRemotePanel(container, { append = false } = {}) {
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
   if (tab === 'overview') {
-    panel.innerHTML = '<p class="muted">Vue d’ensemble en préparation.</p>';
+    const res = await fetchAdminOverview(adminOverviewPeriod);
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderOverviewPanel(res.data, adminOverviewPeriod) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
     return;
   }
   if (tab === 'catalog') {
@@ -1434,6 +1439,15 @@ function bindRemoteAdminPanel(container) {
     showToast(res.ok ? 'Rôle mis à jour.' : adminErrorMessage(res));
     loadRemotePanel(container);
   });
+
+  if (activeAdminTab === 'overview') {
+    panel.addEventListener('change', (e) => {
+      const select = e.target instanceof Element ? e.target.closest('#admin-overview-period') : null;
+      if (!select) return;
+      adminOverviewPeriod = String(select.value || '30d');
+      loadRemotePanel(container);
+    });
+  }
 
   loadRemotePanel(container);
 }

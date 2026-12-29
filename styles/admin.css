@@ -153,3 +153,157 @@
     transition: none;
   }
 }
+
+/* Vue d'ensemble */
+.adm-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.adm-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-weight: 700;
+}
+
+.adm-toolbar .select {
+  min-height: 44px;
+  max-width: 190px;
+}
+
+.adm-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.adm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.adm-card {
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 1.15rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--indigo-100);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xs);
+}
+
+.adm-card h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.adm-kpi-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.adm-kpi-label {
+  margin-top: 0.25rem;
+  color: var(--text-muted);
+}
+
+.adm-kpi-sub {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--indigo-100);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.adm-empty {
+  margin: 0;
+  padding: 0.5rem 0;
+  text-align: center;
+}
+
+/* Graphiques en barres */
+.adm-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 190px;
+  --bar: var(--coral-600);
+}
+
+.adm-bars--gold {
+  --bar: var(--gold-500);
+}
+
+.adm-bar-col {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+}
+
+.adm-bar {
+  width: 100%;
+  background: var(--bar);
+  border-radius: 6px 6px 0 0;
+}
+
+.adm-bar-val,
+.adm-bar-label {
+  max-width: 100%;
+  min-height: 1em;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+/* Répartitions */
+.adm-dist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.adm-dist-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.adm-dist-label {
+  flex: none;
+  width: 5.5rem;
+  font-weight: 600;
+}
+
+.adm-dist-track {
+  flex: 1;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--indigo-100);
+}
+
+.adm-dist-fill {
+  display: block;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background: var(--surface-ink);
+}
+
+.adm-dist-val {
+  flex: none;
+  min-width: 2.5rem;
+  text-align: right;
+}
