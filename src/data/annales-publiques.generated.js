@@ -22612,230 +22612,154 @@ export const ANNALES_PAPERS = [
   "coefficient": 5
  },
  {
-  "id": "bac-s2-maths-2022-officiel",
+  "id": "bac-s1-s1a-s3-maths-2020-official-pdf",
+  "format": "official-pdf",
   "exam": "Baccalauréat",
   "classId": "terminale",
   "subjectId": "maths",
   "subjectSlug": "mathematiques",
   "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S2",
+  "series": "Terminale S1/S1A/S3",
   "seriesCodes": [
-   "S2"
+   "S1"
   ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2022,
-  "coefficient": 5,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2022",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S2 sur 20 points : Statistiques à deux variables (5 pts), Racines cubiques complexes (4 pts) et Problème f(x) = ln(x)/x avec courbe SVG (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s2-m22-ex1",
-    "title": "Exercice 1 : Statistique à deux variables — Ajustement affine",
-    "points": 5,
-    "dataTable": {
-     "headers": [
-      "Rang année ($x_i$)",
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-     ],
-     "rows": [
-      [
-       "Production ($y_i$, en tonnes)",
-       "6",
-       "8",
-       "10",
-       "12",
-       "14"
-      ]
-     ]
-    },
-    "questions": [
-     {
-      "text": "Calculer les coordonnées du point moyen $G(\\bar{x} ; \\bar{y})$.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Déterminer la droite de régression de $y$ en $x$ et estimer la production pour $x = 8$.",
-      "bareme": "3 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m22-ex2",
-    "title": "Exercice 2 : Racines cubiques d’un nombre complexe",
-    "points": 4,
-    "questions": [
-     {
-      "text": "Déterminer les trois racines cubiques de $Z = 8i$ sous forme exponentielle puis algébrique.",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m22-pb",
-    "title": "Problème : Étude de f(x) = ln(x) / x",
-    "points": 11,
-    "figureSvg": "\n<svg viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" role=\"img\" aria-label=\"Courbe représentative de f(x) = ln(x)/x avec maximum en (e, 1/e)\" class=\"ar-svg-figure\">\n  <line x1=\"30\" y1=\"135\" x2=\"340\" y2=\"135\" stroke=\"#0D244D\" stroke-width=\"1.6\" />\n  <line x1=\"65\" y1=\"18\" x2=\"65\" y2=\"178\" stroke=\"#0D244D\" stroke-width=\"1.6\" />\n  <!-- Courbe f(x) = ln(x)/x : asymptote x=0, passe par (1,0), max en (e, 1/e), tend vers 0+ -->\n  <path d=\"M 74,178 Q 82,150 98,135 Q 130,68 165,68 Q 215,68 270,98 Q 310,115 338,122\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.6\" />\n  <circle cx=\"98\" cy=\"135\" r=\"3.5\" fill=\"#0F766E\" />\n  <circle cx=\"165\" cy=\"68\" r=\"3.8\" fill=\"#D94A2B\" />\n  <line x1=\"165\" y1=\"68\" x2=\"165\" y2=\"135\" stroke=\"#D94A2B\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" />\n  <text x=\"165\" y=\"56\" text-anchor=\"middle\" font-family=\"Sora, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#D94A2B\">Max (e ; 1/e)</text>\n  <text x=\"96\" y=\"152\" font-family=\"Sora, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F766E\">1</text>\n  <text x=\"162\" y=\"152\" font-family=\"Sora, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#D94A2B\">e</text>\n  <text x=\"330\" y=\"150\" font-family=\"Sora, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0D244D\">x</text>\n  <text x=\"73\" y=\"28\" font-family=\"Sora, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0D244D\">y</text>\n</svg>\n",
-    "figureCaption": "Courbe représentative de $f(x) = \\frac{\\ln x}{x}$ sur $]0 ; +\\infty[$ (maximum absolu en $x = e$).",
-    "questions": [
-     {
-      "text": "Déterminer les limites en $0^+$ et $+\\infty$ et préciser les deux asymptotes de $(\\mathcal{C}_f)$.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Calculer $f'(x)$, étudier les variations et déterminer le maximum de $f$.",
-      "bareme": "4 pts"
-     },
-     {
-      "text": "Calculer $I = \\int_1^e \\frac{\\ln x}{x}\\,dx$ (forme $u'u$).",
-      "bareme": "4 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s2-maths-2021-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S2",
-  "seriesCodes": [
-   "S2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2021,
-  "coefficient": 5,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2021",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S2 sur 20 points : Suite récurrente (5 pts), Tirage simultané (4 pts) et Problème f(x) = (2 - x)e^x (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s2-m21-ex1",
-    "title": "Exercice 1 : Suite récurrente",
-    "points": 5,
-    "intro": "On donne $u_0 = 3$ et $u_{n+1} = \\frac{2}{3}u_n + 4$. On pose $v_n = u_n - 12$.",
-    "questions": [
-     {
-      "text": "Montrer que $(v_n)$ est géométrique de raison $\\frac{2}{3}$, puis exprimer $u_n$ en fonction de $n$ et calculer $\\lim u_n$.",
-      "bareme": "5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m21-ex2",
-    "title": "Exercice 2 : Probabilités — Tirage simultané",
-    "points": 4,
-    "intro": "Un sac contient $5$ boules blanches et $3$ boules noires. On tire simultanément $3$ boules.",
-    "questions": [
-     {
-      "text": "Calculer la probabilité d’obtenir $3$ boules blanches, puis au moins $1$ boule noire.",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m21-pb",
-    "title": "Problème : Fonction f(x) = (2 - x)e^x",
-    "points": 11,
-    "questions": [
-     {
-      "text": "Étudier les limites en $-\\infty$ et $+\\infty$, calculer $f'(x)$ et dresser le tableau de variations.",
-      "bareme": "6 pts"
-     },
-     {
-      "text": "À l’aide d’une intégration par parties, calculer $I = \\int_0^1 (2 - x)e^x\\,dx$.",
-      "bareme": "5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s2-maths-2020-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S2",
-  "seriesCodes": [
-   "S2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
   "year": 2020,
-  "coefficient": 5,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "Sujet officiel Office du Bac (copie) · Sujet + Corrigé",
+  "title": "BAC 2020 — Mathématiques S1/S1A/S3 · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
-  "durationLabel": "4 h 00",
+  "durationLabel": "Épreuve 1er groupe",
   "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2020",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S2 sur 20 points : Polynôme complexe (5 pts), Probabilités conditionnelles (4 pts) et Problème f(x) = x + 1 - 2ln(x) (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s2-m20-ex1",
-    "title": "Exercice 1 : Polynôme complexe de degré 3",
-    "points": 5,
-    "intro": "Soit $P(z) = z^3 - 3z^2 + 4z - 2$.",
-    "questions": [
-     {
-      "text": "Calculer $P(1)$, factoriser $P(z)$ puis résoudre $P(z) = 0$ dans $\\mathbb{C}$.",
-      "bareme": "5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m20-ex2",
-    "title": "Exercice 2 : Probabilités conditionnelles (Test médical)",
-    "points": 4,
-    "intro": "Dans une population, $5\\%$ des individus sont porteurs d’un virus ($M$). Un test est positif ($T$) pour $96\\%$ des malades et pour $2\\%$ des personnes saines.",
-    "questions": [
-     {
-      "text": "Calculer $P(T)$ puis $P_T(M)$ (arrondi à $10^{-3}$ près).",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m20-pb",
-    "title": "Problème : Fonction f(x) = x + 1 - 2ln(x)",
-    "points": 11,
-    "questions": [
-     {
-      "text": "Étudier les limites en $0^+$ et $+\\infty$, calculer $f'(x)$ et montrer que $f(x) > 0$ sur $]0 ; +\\infty[$.",
-      "bareme": "6 pts"
-     },
-     {
-      "text": "Calculer l’intégrale $I = \\int_1^e f(x)\\,dx$.",
-      "bareme": "5 pts"
-     }
-    ]
-   }
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite",
+  "sourceNotice": "Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale 2020, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).",
+  "description": "Épreuve de Mathématiques (série S1/S1A/S3, session normale 2020, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.",
+  "subjectPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/sujet-bac-s1-s1a-s3-maths-2020-senegal.pdf",
+  "correctionPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/corrige-bac-s1-s3-maths-2020-senegal.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s1-s1a-s3-maths-2021-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale S1/S1A/S3",
+  "seriesCodes": [
+   "S1"
   ],
-  "corrigesServeur": true
+  "year": 2021,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "Sujet officiel Office du Bac (copie) · Sujet + Corrigé",
+  "title": "BAC 2021 — Mathématiques S1/S1A/S3 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite",
+  "sourceNotice": "Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale 2021, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).",
+  "description": "Épreuve de Mathématiques (série S1/S1A/S3, session normale 2021, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.",
+  "subjectPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/sujet-bac-s1-s1a-s3-maths-2021-senegal.pdf",
+  "correctionPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/corrige-bac-s1-s1a-s3-maths-2021-senegal.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s2-s2a-s4-s5-maths-2020-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale S2/S2A/S4/S5",
+  "seriesCodes": [
+   "S2"
+  ],
+  "year": 2020,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "Sujet officiel Office du Bac (copie) · Sujet + Corrigé",
+  "title": "BAC 2020 — Mathématiques S2/S2A/S4/S5 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite",
+  "sourceNotice": "Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale 2020, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).",
+  "description": "Épreuve de Mathématiques (série S2/S2A/S4/S5, session normale 2020, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.",
+  "subjectPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/sujet-bac-s2-s4-s5-maths-2020-senegal.pdf",
+  "correctionPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/corrige-bac-s2-s4-s5-maths-2020-senegal.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s2-s2a-s4-s5-maths-2021-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale S2/S2A/S4/S5",
+  "seriesCodes": [
+   "S2"
+  ],
+  "year": 2021,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "Sujet officiel Office du Bac (copie) · Sujet + Corrigé",
+  "title": "BAC 2021 — Mathématiques S2/S2A/S4/S5 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite",
+  "sourceNotice": "Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale 2021, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).",
+  "description": "Épreuve de Mathématiques (série S2/S2A/S4/S5, session normale 2021, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.",
+  "subjectPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/sujet-bac-s2-s2a-s4-s5-maths-2021-senegal.pdf",
+  "correctionPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/corrige-bac-s2-s2a-s4-s5-maths-2021-senegal.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s2-s2a-s4-s5-maths-2022-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
+  "series": "Terminale S2/S2A/S4/S5",
+  "seriesCodes": [
+   "S2"
+  ],
+  "year": 2022,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "Sujet officiel Office du Bac (copie) · Sujet + Corrigé",
+  "title": "BAC 2022 — Mathématiques S2/S2A/S4/S5 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite",
+  "sourceNotice": "Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale 2022, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).",
+  "description": "Épreuve de Mathématiques (série S2/S2A/S4/S5, session normale 2022, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.",
+  "subjectPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/sujet-bac-s2-s2a-s4-s5-maths-2022-senegal.pdf",
+  "correctionPdfUrl": "https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/corrige-bac-s2-s2a-s4-s5-maths-2022-senegal.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
  },
  {
   "id": "bac-s1-maths-2022-officiel",
@@ -22895,136 +22819,6 @@ export const ANNALES_PAPERS = [
      {
       "text": "Déterminer la tangente au point d’abscisse $1$ et montrer que c’est un point d’inflexion.",
       "bareme": "5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s1-maths-2021-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S1",
-  "seriesCodes": [
-   "S1"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2021,
-  "coefficient": 8,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2021",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Suite récurrente et récurrence (5 pts), Rotation complexe (4 pts) et Problème f(x) = (e^x - 1)/(e^x + 1) (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s1-m21-ex1",
-    "title": "Exercice 1 : Suite récurrente et convergence monotone",
-    "points": 5,
-    "intro": "Soit $u_0 = 0$ et $u_{n+1} = \\sqrt{2 + u_n}$.",
-    "questions": [
-     {
-      "text": "Montrer par récurrence que $0 \\le u_n < 2$ et que $(u_n)$ est croissante, puis calculer sa limite $\\ell$.",
-      "bareme": "5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m21-ex2",
-    "title": "Exercice 2 : Rotation complexe",
-    "points": 4,
-    "questions": [
-     {
-      "text": "Déterminer l’écriture complexe de la rotation de centre $\\Omega(1 + i)$ et d’angle $\\frac{\\pi}{2}$, puis l’image de $A(3 + i)$.",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m21-pb",
-    "title": "Problème : Fonction f(x) = (e^x - 1) / (e^x + 1)",
-    "points": 11,
-    "questions": [
-     {
-      "text": "Montrer que $f$ est impaire, calculer ses limites en $\\pm\\infty$ et étudier ses variations.",
-      "bareme": "6 pts"
-     },
-     {
-      "text": "Déterminer une primitive de $f$ en écrivant $f(x) = \\frac{2e^x}{e^x + 1} - 1$ et calculer $\\int_0^{\\ln 2} f(x)\\,dx$.",
-      "bareme": "5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s1-maths-2020-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S1",
-  "seriesCodes": [
-   "S1"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2020,
-  "coefficient": 8,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2020",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique (5 pts), Probabilités (4 pts) et Problème f(x) = x / ln(x) (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s1-m20-ex1",
-    "title": "Exercice 1 : Arithmétique — Algorithme d’Euclide",
-    "points": 5,
-    "questions": [
-     {
-      "text": "Résoudre dans $\\mathbb{Z}^2$ l’équation $13x - 9y = 1$ après avoir déterminé une solution particulière.",
-      "bareme": "5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m20-ex2",
-    "title": "Exercice 2 : Probabilités",
-    "points": 4,
-    "intro": "Une boîte contient $6$ stylos bleus et $4$ stylos noirs. On tire $2$ stylos simultanément.",
-    "questions": [
-     {
-      "text": "Calculer la probabilité d’obtenir $2$ stylos de couleurs différentes.",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m20-pb",
-    "title": "Problème : Étude de f(x) = x / ln(x) sur ]1 ; +∞[",
-    "points": 11,
-    "questions": [
-     {
-      "text": "Calculer les limites en $1^+$ et $+\\infty$, calculer $f'(x)$ et dresser le tableau de variations de $f$.",
-      "bareme": "7 pts"
-     },
-     {
-      "text": "En déduire que pour tout $x > 1$, $\\frac{x}{\\ln x} \\ge e$, puis comparer $e^\\pi$ et $\\pi^e$.",
-      "bareme": "4 pts"
      }
     ]
    }

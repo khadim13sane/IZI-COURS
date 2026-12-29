@@ -29,6 +29,18 @@ const SPECS = [
   { year: 2025, subject: 'economie', serie: 'STEG', codes: ['G'], epreuve: 'ECONOMIE-STEG-GP1-2025.pdf', corrige: null }
 ];
 
+// Sessions 2020–2022 : l'Office du Bac n'a rien publié sur officedubac.sn. Copies fidèles des sujets et corrigés officiels
+// (en-tête UCAD / Office du Bac, numéro d'épreuve, vérifiés page 1) hébergées par Groupe Réussite. S1 2022 exclu :
+// version retapée par le site, pas le document de l'Office.
+const GR = 'https://groupe-reussite.fr/ressources/wp-content/uploads/Annales/bac/senegal/';
+const EXTERNAL = [
+  { year: 2020, serie: 'S1/S1A/S3', slug: 's1-s1a-s3', codes: ['S1'], epreuve: 'sujet-bac-s1-s1a-s3-maths-2020-senegal.pdf', corrige: 'corrige-bac-s1-s3-maths-2020-senegal.pdf' },
+  { year: 2021, serie: 'S1/S1A/S3', slug: 's1-s1a-s3', codes: ['S1'], epreuve: 'sujet-bac-s1-s1a-s3-maths-2021-senegal.pdf', corrige: 'corrige-bac-s1-s1a-s3-maths-2021-senegal.pdf' },
+  { year: 2020, serie: 'S2/S2A/S4/S5', slug: 's2-s2a-s4-s5', codes: ['S2'], epreuve: 'sujet-bac-s2-s4-s5-maths-2020-senegal.pdf', corrige: 'corrige-bac-s2-s4-s5-maths-2020-senegal.pdf' },
+  { year: 2021, serie: 'S2/S2A/S4/S5', slug: 's2-s2a-s4-s5', codes: ['S2'], epreuve: 'sujet-bac-s2-s2a-s4-s5-maths-2021-senegal.pdf', corrige: 'corrige-bac-s2-s2a-s4-s5-maths-2021-senegal.pdf' },
+  { year: 2022, serie: 'S2/S2A/S4/S5', slug: 's2-s2a-s4-s5', codes: ['S2'], epreuve: 'sujet-bac-s2-s2a-s4-s5-maths-2022-senegal.pdf', corrige: 'corrige-bac-s2-s2a-s4-s5-maths-2022-senegal.pdf' }
+];
+
 const urlOf = (year, file) => {
   const e = catalog.find((x) => Number(x.session) === year && x.url.split('/').pop() === file);
   if (!e) throw new Error(`Introuvable dans le catalogue : ${year} ${file}`);
@@ -64,6 +76,33 @@ const papers = SPECS.map((s) => {
     exercises: []
   };
 });
+
+const mathsSubj = SUBJECTS.maths;
+const externalPapers = EXTERNAL.map((s) => ({
+  id: `bac-${s.slug}-maths-${s.year}-official-pdf`,
+  format: 'official-pdf',
+  exam: 'Baccalauréat',
+  classId: 'terminale',
+  ...mathsSubj,
+  series: `Terminale ${s.serie}`,
+  seriesCodes: s.codes,
+  year: s.year,
+  sessionLabel: 'Session normale · 1er groupe',
+  statusLabel: 'Sujet officiel Office du Bac (copie) · Sujet + Corrigé',
+  title: `BAC ${s.year} — Mathématiques ${s.serie} · 1er groupe (PDF officiel)`,
+  durationMinutes: 240,
+  durationLabel: 'Épreuve 1er groupe',
+  totalPoints: 20,
+  isFree: true,
+  sourceCode: '',
+  sourceLabel: 'Sujet de l’Office du Bac (UCAD), copie hébergée par Groupe Réussite',
+  sourceNotice: `Sujet et corrigé de l’Office du Baccalauréat (UCAD), session normale ${s.year}, 1er groupe. L’Office ne publie pas cette session sur officedubac.sn : le PDF est une copie hébergée par Groupe Réussite (groupe-reussite.fr).`,
+  description: `Épreuve de Mathématiques (série ${s.serie}, session normale ${s.year}, 1er groupe) de l’Office du Baccalauréat, avec son corrigé, en PDF.`,
+  subjectPdfUrl: GR + s.epreuve,
+  correctionPdfUrl: GR + s.corrige,
+  exercises: []
+}));
+papers.push(...externalPapers);
 
 fs.writeFileSync(
   OUT,
