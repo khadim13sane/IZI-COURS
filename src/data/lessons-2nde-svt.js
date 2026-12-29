@@ -72,6 +72,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Appareil de Berlèse',
         prompt: 'Quel est le principe de l’appareil de Berlèse pour récolter la faune du sol ?',
         solution: 'Une lampe chauffe et éclaire le haut de l’échantillon de litière/sol ; les petits arthropodes lucifuges et fuyant la dessiccation descendent à travers le tamis et tombent dans le flacon d’alcool.'
+      },
+      {
+        id: 'ex-2nde-svt-01-4',
+        title: 'Exercice 4 : Aire minimale en savane de Bandia',
+        prompt: 'Dans la Réserve de Bandia (savane arborée, région de Thiès), un élève de seconde compte les espèces végétales dans des carrés emboîtés. Surface (m²) : 1, 2, 4, 8, 16, 32, 64. Nombre d’espèces recensées : 4, 7, 10, 12, 13, 13, 13. Ensuite, il pose 20 quadrats de 16 m² : Acacia seyal est présent dans 15 d’entre eux. 1) Représentez la courbe nombre d’espèces en fonction de la surface (aire en abscisse). 2) Déterminez l’aire minimale et justifiez. 3) Calculez la fréquence d’Acacia seyal. 4) Pourquoi les quadrats de l’étude doivent-ils avoir une surface au moins égale à l’aire minimale ?',
+        solution: '1) La courbe monte vite (4 à 12 espèces entre 1 et 8 m²), puis se stabilise à 13 espèces à partir de 16 m² : elle présente un palier. 2) L’aire minimale est de 16 m² : c’est la plus petite surface qui contient presque toutes les espèces du milieu (13 sur 13), l’agrandir n’en fait plus apparaître. 3) Fréquence = nombre de quadrats où l’espèce est présente / nombre total de quadrats = 15 / 20 = 0,75, soit 75 %. Acacia seyal est donc une espèce très fréquente dans ce milieu. 4) Un quadrat plus petit que l’aire minimale passerait à côté d’espèces présentes et donnerait une image fausse de la composition floristique du milieu ; on ne pourrait ni comparer correctement deux milieux ni calculer des fréquences fiables.'
       }
     ],
     quiz: [
@@ -180,6 +186,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Pyramide d’énergie',
         prompt: 'Pourquoi les chaînes alimentaires dépassent-elles rarement 4 ou 5 maillons ?',
         solution: 'En raison des pertes d’énergie (environ 90 % à chaque transfert), il ne reste plus assez d’énergie disponible pour nourrir un niveau supplémentaire viable.'
+      },
+      {
+        id: 'ex-2nde-svt-02-4',
+        title: 'Exercice 4 : Rendements de transfert dans une prairie du Ferlo',
+        prompt: 'Dans une prairie du Ferlo (nord du Sénégal), on mesure pour une année la production de matière, exprimée en énergie : producteurs (herbes) 12 000 kJ/m²/an ; herbivores (moutons, criquets) 1 080 kJ/m²/an ; carnivores (chacals, rapaces) 99 kJ/m²/an. 1) Calculez le rendement écologique de chaque transfert (production du niveau suivant divisée par production du niveau précédent). 2) Comparez-les à la règle des 10 %. 3) Où est passée l’énergie non transmise ? 4) Pourquoi les chaînes trophiques comptent-elles rarement plus de quatre ou cinq maillons ?',
+        solution: '1) Producteurs vers herbivores : 1 080 / 12 000 = 0,09, soit 9 %. Herbivores vers carnivores : 99 / 1 080 ≈ 0,092, soit environ 9,2 %. 2) Les deux rendements sont voisins de 10 % : ils vérifient la règle empirique selon laquelle environ 10 % de l’énergie passent au maillon suivant. 3) Le reste (environ 90 %) est dissipé : respiration (perdue sous forme de chaleur), matière non consommée ou non assimilée (excréments, parties non mangées) qui retourne aux décomposeurs. L’énergie ne fait pas de cycle : le flux est unidirectionnel et décroissant. 4) À chaque transfert l’énergie disponible est divisée par dix environ : au bout de quatre ou cinq maillons il n’en reste plus assez pour entretenir une population viable de prédateurs.'
       }
     ],
     quiz: [
@@ -287,6 +299,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Upwelling',
         prompt: 'Expliquez en deux phrases comment l’upwelling favorise la pêche au Sénégal.',
         solution: 'L’upwelling fait remonter des eaux profondes riches en sels minéraux vers la zone éclairée, stimulant la prolifération du phytoplancton puis du zooplancton, ce qui attire d’abondants bancs de poissons pélagiques.'
+      },
+      {
+        id: 'ex-2nde-svt-03-4',
+        title: 'Exercice 4 : Pluviométrie et domaines du Sénégal',
+        prompt: 'Précipitations annuelles moyennes, arrondies, de cinq stations : Saint-Louis 300 mm ; Kaolack 650 mm ; Tambacounda 800 mm ; Kédougou 1 150 mm ; Ziguinchor 1 400 mm. On rappelle : domaine sahélien moins de 400 mm, domaine soudanien de 500 à 1 000 mm, domaine subguinéen plus de 1 000 mm. 1) Classez chaque station dans son domaine. 2) Quelle formation végétale attendez-vous à Saint-Louis et à Ziguinchor ? 3) Décrivez la variation de la pluviométrie du nord au sud et son effet sur la végétation. 4) Citez un écosystème qui ne dépend pas seulement de la pluie, et expliquez pourquoi.',
+        solution: '1) Saint-Louis (300 mm) : domaine sahélien. Kaolack (650 mm) et Tambacounda (800 mm) : domaine soudanien. Kédougou (1 150 mm) et Ziguinchor (1 400 mm) : domaine subguinéen. 2) À Saint-Louis : une steppe à acacias (Acacia tortilis, Balanites) adaptée à l’aridité. À Ziguinchor : forêts denses sèches et forêts-galeries, avec fromager et palmier à huile. 3) La pluviométrie augmente régulièrement du nord vers le sud (de 300 à 1 400 mm), la saison des pluies s’allonge, et la végétation passe de la steppe à la savane arborée puis à la forêt : plus il pleut, plus le couvert végétal est dense et haut. 4) La mangrove du Sine-Saloum (ou le Djoudj) : ces milieux dépendent surtout de l’eau des fleuves, des marées et de la salinité, pas seulement de la pluie locale.'
       }
     ],
     quiz: [
@@ -394,6 +412,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Lutte contre l’érosion',
         prompt: 'Citez deux aménagements adaptés pour freiner le ruissellement sur un terrain en pente.',
         solution: 'Les cordons pierreux disposés selon les courbes de niveau et les haies vives / bandes enherbées.'
+      },
+      {
+        id: 'ex-2nde-svt-04-4',
+        title: 'Exercice 4 : Mesurer l’érosion d’une parcelle de Dior',
+        prompt: 'Dans le Bassin arachidier, on suit trois parcelles voisines sur sol Dior (sol sableux, pente faible). Pertes de sol mesurées en tonnes par hectare et par an : parcelle A en sol nu 18 t/ha/an ; parcelle B avec cordons de pierres et haies 4 t/ha/an ; parcelle C avec paillage (résidus de mil) 2 t/ha/an. 1) Calculez la réduction des pertes de B et de C par rapport à A, en pourcentage. 2) Sachant qu’une couche de 1 mm de sol représente environ 13 t/ha, de quelle épaisseur la parcelle A perd-elle son sol chaque année ? 3) Expliquez pourquoi le paillage et les haies protègent le sol. 4) Pourquoi la perte de la couche superficielle réduit-elle la fertilité ?',
+        solution: '1) Parcelle B : (18 − 4) / 18 = 14 / 18 ≈ 0,78, soit environ 78 % de pertes en moins. Parcelle C : (18 − 2) / 18 = 16 / 18 ≈ 0,89, soit environ 89 % de pertes en moins. 2) 18 / 13 ≈ 1,4 mm de sol perdu par an, soit près de 14 mm en dix ans, alors qu’un sol se forme extrêmement lentement : la perte est quasi irréversible à l’échelle humaine. 3) Le paillage amortit l’impact des gouttes de pluie et ralentit le ruissellement ; les haies et cordons freinent l’eau, la font s’infiltrer et retiennent les particules. Un sol nu est exposé au ruissellement de début d’hivernage et à l’harmattan. 4) La couche superficielle contient l’humus et le complexe argilo-humique, qui fixent l’eau et les sels minéraux : l’emporter laisse un sol plus pauvre, plus sableux et moins productif.'
       }
     ],
     quiz: [
@@ -501,6 +525,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Pollution et santé',
         prompt: 'Citez deux sources de pollution des eaux douces au Sénégal et une conséquence sanitaire.',
         solution: 'Rejets domestiques non traités et rejets miniers (orpaillage) ou agricoles (nitrates/pesticides). Conséquence : maladies hydriques (diarrhées, choléra) ou intoxication aux métaux lourds.'
+      },
+      {
+        id: 'ex-2nde-svt-05-4',
+        title: 'Exercice 4 : Besoins en eau d’un village et débit du forage',
+        prompt: 'Un village du centre du Sénégal compte 1 200 habitants et dispose d’un forage dans la nappe du Maastrichtien. On admet un besoin de 30 litres par habitant et par jour. Le forage fournit 15 m³ par heure. 1) Calculez le besoin journalier du village en m³. 2) Pendant combien d’heures le forage doit-il fonctionner chaque jour ? 3) En fin de saison sèche, le débit tombe à 9 m³ par heure : quelle durée de pompage faut-il alors ? 4) La population augmente de 3 % par an : combien d’habitants dans dix ans, et que faut-il prévoir pour la gestion de la nappe ?',
+        solution: '1) 1 200 × 30 = 36 000 litres par jour, soit 36 m³ par jour. 2) Durée = 36 / 15 = 2,4 h, soit 2 h 24 min de pompage par jour. 3) 36 / 9 = 4 h de pompage par jour : la durée augmente quand le débit baisse. 4) 1 200 × 1,03^10 ≈ 1 200 × 1,344 ≈ 1 613 habitants : le besoin passerait à environ 48 m³ par jour. Une nappe profonde se renouvelle très lentement : il faut limiter les prélèvements, éviter le gaspillage, surveiller le niveau de la nappe, réparer les fuites et développer d’autres ressources (récupération des eaux de pluie) pour ne pas épuiser la ressource.'
       }
     ],
     quiz: [
@@ -609,6 +639,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Biomasse durable',
         prompt: 'À quelle condition le bois-énergie reste-t-il une énergie renouvelable ?',
         solution: 'Uniquement si la coupe de bois est compensée par le reboisement et la régénération naturelle des forêts.'
+      },
+      {
+        id: 'ex-2nde-svt-06-4',
+        title: 'Exercice 4 : Électrifier une case de santé par le solaire',
+        prompt: 'Une case de santé d’un village de Kédougou n’est pas reliée au réseau. Ses besoins quotidiens : 4 lampes LED de 10 W allumées 5 h ; un réfrigérateur à vaccins de 60 W qui fonctionne l’équivalent de 10 h ; la recharge de téléphones, 20 Wh. Un panneau solaire de 250 W-crête reçoit l’équivalent de 5,5 h de plein soleil par jour ; on admet que 75 % de l’énergie produite est réellement utilisable. 1) Calculez l’énergie consommée par jour. 2) Calculez l’énergie utilisable fournie par un panneau. 3) Combien de panneaux faut-il ? 4) Un groupe électrogène émet environ 0,8 kg de CO2 par kWh : quelle masse de CO2 le solaire évite-t-il en un an ?',
+        solution: '1) Lampes : 4 × 10 W × 5 h = 200 Wh. Réfrigérateur : 60 W × 10 h = 600 Wh. Téléphones : 20 Wh. Total : 820 Wh par jour. 2) Production brute : 250 × 5,5 = 1 375 Wh ; énergie utilisable : 1 375 × 0,75 ≈ 1 031 Wh par jour. 3) 820 / 1 031 ≈ 0,8 : un seul panneau suffit en principe ; on en prévoit souvent deux et une batterie pour les jours nuageux et la nuit. 4) 820 Wh = 0,82 kWh par jour, soit 0,82 × 365 ≈ 299 kWh par an, et 299 × 0,8 ≈ 240 kg de CO2 évités par an. Le solaire est une énergie renouvelable qui limite les émissions responsables du réchauffement climatique.'
       }
     ],
     quiz: [
@@ -714,6 +750,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Cultures de décrue',
         prompt: 'Pourquoi la construction de barrages réduit-elle les cultures traditionnelles de décrue ?',
         solution: 'Parce que le barrage régularise le débit du fleuve et supprime ou réduit l’inondation naturelle saisonnière des terres du Walo.'
+      },
+      {
+        id: 'ex-2nde-svt-07-4',
+        title: 'Exercice 4 : Bilan des feux de brousse dans une zone de Tambacounda',
+        prompt: 'Une zone de 150 000 ha de la région de Tambacounda est touchée chaque année par les feux de brousse : 18 % de la surface brûlait avant la création de comités villageois. Après trois ans de pare-feu ouverts avant la saison sèche et de sensibilisation, 11 % seulement de la surface brûle. 1) Calculez la surface brûlée avant, puis après. 2) Quelle surface est épargnée chaque année ? 3) Exprimez la baisse en pourcentage de la surface brûlée initiale. 4) Expliquez trois effets des feux tardifs sur le milieu et pourquoi les pare-feu doivent être ouverts avant la saison sèche.',
+        solution: '1) Avant : 150 000 × 0,18 = 27 000 ha. Après : 150 000 × 0,11 = 16 500 ha. 2) 27 000 − 16 500 = 10 500 ha épargnés chaque année. 3) Baisse = (18 − 11) / 18 ≈ 0,39, soit environ 39 % de moins de surface brûlée. 4) Les feux tardifs détruisent la strate herbacée, brûlent les jeunes arbres et la régénération, appauvrissent le sol en humus et en micro-organismes, et chassent ou tuent la faune. Les pare-feu doivent être ouverts avant la saison sèche, quand l’herbe est encore peu inflammable : une fois la végétation sèche, le feu part trop vite pour être arrêté.'
       }
     ],
     quiz: [
@@ -820,6 +862,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Valorisation des déchets',
         prompt: 'Quelle part des ordures ménagères peut être transformée en compost utile pour les Niayes ?',
         solution: 'La fraction organique biodégradable (épluchures, restes alimentaires, déchets verts), qui représente souvent plus de la moitié du poids des ordures ménagères.'
+      },
+      {
+        id: 'ex-2nde-svt-08-4',
+        title: 'Exercice 4 : Déchets d’une ville moyenne',
+        prompt: 'Une ville moyenne du Sénégal compte 500 000 habitants. Chaque habitant produit en moyenne 0,6 kg de déchets par jour. Le service de collecte ramasse 70 % des déchets ; les matières organiques représentent 55 % des déchets collectés. 1) Calculez la masse de déchets produite par jour, en tonnes. 2) Quelle masse est collectée, et quelle masse reste dans les rues ou les terrains vagues ? 3) Quelle masse de matière organique est collectée chaque jour ? Si on la transforme en compost avec un rendement de 1 tonne de compost pour 3 tonnes de déchets organiques, combien de compost obtient-on ? 4) Citez deux conséquences sanitaires des déchets non collectés pendant l’hivernage.',
+        solution: '1) 500 000 × 0,6 = 300 000 kg, soit 300 t par jour. 2) Collecté : 300 × 0,70 = 210 t par jour. Non collecté : 300 − 210 = 90 t par jour, soit environ 32 850 t par an. 3) Matière organique : 210 × 0,55 ≈ 115,5 t par jour. Compost : 115,5 / 3 = 38,5 t par jour. Le compostage réduit le volume à enfouir et fournit un amendement pour les sols pauvres. 4) Les déchets bouchent les caniveaux, l’eau stagne et favorise les moustiques (paludisme, dengue), aggrave les inondations et peut contaminer l’eau par des maladies diarrhéiques (choléra, typhoïde). La pollution de l’air due à la combustion des déchets augmente aussi les maladies respiratoires.'
       }
     ],
     quiz: [
@@ -926,6 +974,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Calculer une moyenne simple',
         prompt: 'Cinq gousses mesurent 3,0 cm ; 3,4 cm ; 3,2 cm ; 3,6 cm ; 3,8 cm. Calculez la longueur moyenne.',
         solution: 'Moyenne = (3,0 + 3,4 + 3,2 + 3,6 + 3,8) / 5 = 17,0 / 5 = 3,4 cm.'
+      },
+      {
+        id: 'ex-2nde-svt-09-4',
+        title: 'Exercice 4 : Biométrie des gousses d’arachide',
+        prompt: 'À Kaolack, on mesure la longueur de 30 gousses d’arachide d’une même variété. Classes en mm (effectifs) : [24 ; 28[ : 3 ; [28 ; 32[ : 6 ; [32 ; 36[ : 10 ; [36 ; 40[ : 7 ; [40 ; 44[ : 4. On prend le centre de chaque classe (26, 30, 34, 38, 42). 1) Tracez l’histogramme et indiquez la classe modale. 2) Calculez la moyenne. 3) Calculez la variance et l’écart-type. 4) La courbe est-elle unimodale ou bimodale ? Que dit-elle de la population ? Cette variation est-elle continue ou discontinue ?',
+        solution: '1) Les effectifs sont 3, 6, 10, 7, 4 : l’histogramme a un seul sommet, la classe modale est [32 ; 36[ (effectif 10). 2) Moyenne = (26×3 + 30×6 + 34×10 + 38×7 + 42×4) / 30 = 1 032 / 30 = 34,4 mm. 3) Variance : somme des effectifs × (centre − moyenne)² = 3×70,56 + 6×19,36 + 10×0,16 + 7×12,96 + 4×57,76 = 651,2, divisée par 30 : s² ≈ 21,7 mm². Écart-type s = racine de 21,7 ≈ 4,7 mm. 4) La courbe est unimodale (un seul mode) : la population est homogène, centrée sur 34 mm. La longueur est mesurable avec toutes les valeurs intermédiaires : c’est une variation continue (à la différence d’un caractère comme le groupe sanguin).'
       }
     ],
     quiz: [
@@ -1034,6 +1088,12 @@ export const LESSONS_2NDE_SVT = [
         title: 'Exercice 3 : Résistance bactérienne',
         prompt: 'Expliquez l’apparition de bactéries résistantes aux antibiotiques selon la théorie synthétique.',
         solution: 'Des mutations aléatoires préexistantes confèrent à quelques bactéries une résistance ; l’antibiotique élimine les bactéries sensibles et sélectionne les résistantes qui se multiplient.'
+      },
+      {
+        id: 'ex-2nde-svt-10-4',
+        title: 'Exercice 4 : Moustiques résistants aux insecticides',
+        prompt: 'Dans un village de la vallée du fleuve Sénégal, une population de 1 000 moustiques Anopheles (vecteur du paludisme) contient 2 % d’individus porteurs d’un allèle de résistance à un insecticide, soit 20 moustiques. On pulvérise l’insecticide : on admet que tous les résistants survivent et que 98 % des non résistants meurent. 1) Calculez le nombre de survivants parmi les non résistants, puis le nombre total de survivants. 2) Quelle est alors la proportion de résistants ? 3) Interprétez ce résultat avec la sélection naturelle de Darwin. 4) Pourquoi l’explication de Lamarck (l’insecticide ferait acquérir la résistance aux moustiques) ne convient-elle pas ? Quelle conséquence pour la lutte contre le paludisme ?',
+        solution: '1) Non résistants : 1 000 − 20 = 980 ; 2 % survivent, soit 980 × 0,02 ≈ 20 moustiques. Total de survivants : 20 + 20 = 40 environ. 2) Résistants : 20 sur 40, soit environ 50 % (contre 2 % au départ). 3) Il existait une variation héréditaire préexistante dans la population ; l’insecticide, facteur du milieu, exerce une sélection : les résistants survivent et se reproduisent davantage, et transmettent l’allèle à leurs descendants. La proportion de résistants augmente de génération en génération. 4) Les résistants n’ont pas acquis leur résistance pendant leur vie : l’allèle existait déjà par mutation, avant le traitement, et c’est le tri par le milieu qui l’a rendu fréquent ; les caractères acquis ne se transmettent pas. Conséquence : un même insecticide employé seul perd son efficacité, il faut alterner les moyens de lutte (moustiquaires imprégnées, assainissement, suppression des eaux stagnantes).'
       }
     ],
     quiz: [
