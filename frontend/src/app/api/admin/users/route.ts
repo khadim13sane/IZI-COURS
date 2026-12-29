@@ -24,6 +24,7 @@ import { prisma } from '@/lib/server/prisma';
 import { clampLimit, cursorWhere, buildPage, decodeCursor } from '@/lib/server/pagination/paginate';
 import { enforceAdminRateLimit } from '@/lib/server/middleware/rate-limit-by-userid';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
+import { passStateOf, studentWhere } from '@/lib/server/admin/student-state';
 
 const USER_SELECT = {
   id: true,
@@ -36,6 +37,14 @@ const USER_SELECT = {
   status: true,
   emailVerifiedAt: true,
   createdAt: true,
+  // Classe et série de l'élève, et sa dernière période payée (pour l'état du Pass).
+  studentProfile: { select: { classId: true, seriesLabel: true } },
+  subscriptions: {
+    where: { status: { in: ['ACTIVE', 'EXPIRED'] } },
+    orderBy: { currentPeriodEnd: 'desc' },
+    take: 5,
+    select: { status: true, currentPeriodEnd: true },
+  },
 } as const satisfies Prisma.UserSelect;
 
 const Q_MAX = 200;
@@ -69,8 +78,14 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
         : {}),
       ...(status ? { status } : {}),
       ...(role ? { role } : {}),
-      ...cursorWhere(cursor),
+      ...studentWhere(url.searchParams),
     };
+    // Le curseur utilise aussi OR : avec une recherche, il va dans AND pour ne pas l'écraser.
+    const cursorClause = cursorWhere(cursor);
+    if (cursorClause.OR) {
+      if (where.OR) where.AND = [...(Array.isArray(where.AND) ? where.AND : []), cursorClause];
+      else Object.assign(where, cursorClause);
+    }
 
     const rows = await prisma.user.findMany({
       where,
@@ -79,9 +94,23 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       select: USER_SELECT,
     });
 
+    const now = new Date();
     const page = buildPage(rows, limit);
-    return NextResponse.json(page, {
-      headers: { 'x-request-id': ctx.requestId },
+    const items = page.items.map(({ studentProfile, subscriptions, ...user }) => {
+      const pass = passStateOf(subscriptions, now);
+      return {
+        ...user,
+        classId: studentProfile?.classId ?? null,
+        seriesLabel: studentProfile?.seriesLabel ?? null,
+        passState: pass.state,
+        passUntil: pass.until ? pass.until.toISOString() : null,
+      };
     });
+    return NextResponse.json(
+      { ...page, items },
+      {
+        headers: { 'x-request-id': ctx.requestId },
+      },
+    );
   });
 }

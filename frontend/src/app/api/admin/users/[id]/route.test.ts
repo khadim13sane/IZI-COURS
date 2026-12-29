@@ -51,6 +51,12 @@ describe('/api/admin/users/[id] — detail', () => {
       emailVerifiedAt: new Date('2026-01-01T00:00:00Z'),
       createdAt: new Date('2026-05-01T00:00:00Z'),
     } as never);
+    prismaMock.lessonProgress.count.mockResolvedValue(0 as never);
+    prismaMock.tdProgress.findMany.mockResolvedValue([] as never);
+    prismaMock.dissertationProgress.count.mockResolvedValue(0 as never);
+    prismaMock.mockExamResult.count.mockResolvedValue(0 as never);
+    prismaMock.aiUsageDaily.aggregate.mockResolvedValue({ _sum: { messageCount: null } } as never);
+    prismaMock.subscription.findMany.mockResolvedValue([] as never);
 
     const res = await GET(makeGet('http://test/api/admin/users/u1'), ctxWith('u1'));
     expect(res.status).toBe(200);
