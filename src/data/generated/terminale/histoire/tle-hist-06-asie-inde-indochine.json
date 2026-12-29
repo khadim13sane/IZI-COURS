@@ -142,7 +142,10 @@
           "contenu": "Sujet classique par excellence au BAC Sénégal ! Bâtissez votre comparaison sur 4 axes : 1) Nature des mouvements nationalistes (non-violence gandhienne et rivalité religieuse vs guérilla marxiste-léniniste du Vietminh) ; 2) Attitude des métropoles (pragmatisme travailliste britannique vs refus assimilationniste français) ; 3) Contexte international (décolonisation avant la Guerre froide en Asie vs guerre internationalisée de Guerre froide dès 1950) ; 4) Bilan tragique commun (partition dans les deux cas : Inde/Pakistan en 1947 et Nord/Sud Vietnam en 1954)."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-hist-06-inde-vs-indochine"
+      ]
     }
   ],
   "exercices": [
@@ -443,5 +446,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-hist-06-inde-vs-indochine",
+      "titre": "Décolonisation en Asie : Inde négociée (1947) vs Indochine armée (1946–1954)",
+      "legende": "Comparaison chronologique des deux modèles emblématiques de la décolonisation asiatique : indépendance négociée et partition de l’Inde face à la guerre d’Indochine.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Deux modèles asiatiques : l’Inde (1947) et l’Indochine (1946–1954)</text>\n\n  <!-- Left: Inde -->\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"222\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#10B981\"/>\n  <text x=\"177\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">Inde britannique : voie négociée &amp; Partition</text>\n\n  <text x=\"36\" y=\"96\" font-size=\"10\" font-weight=\"700\" fill=\"#047857\">1920–1942 : Lutte non-violente</text>\n  <text x=\"36\" y=\"111\" font-size=\"9.5\" fill=\"#0F172A\">- Congrès (Gandhi, Nehru) : Satyagraha, Marche du</text>\n  <text x=\"44\" y=\"124\" font-size=\"9.5\" fill=\"#334155\">sel (1930), mouvement « Quit India » (1942)</text>\n\n  <text x=\"36\" y=\"146\" font-size=\"10\" font-weight=\"700\" fill=\"#047857\">Rivalité communautaire</text>\n  <text x=\"36\" y=\"161\" font-size=\"9.5\" fill=\"#0F172A\">- Ligue musulmane (Ali Jinnah) exige un État</text>\n  <text x=\"44\" y=\"174\" font-size=\"9.5\" fill=\"#334155\">séparé (Pakistan) face au Congrès laïc</text>\n\n  <text x=\"36\" y=\"196\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">15 août 1947 : Indépendance &amp; Partition</text>\n  <text x=\"36\" y=\"211\" font-size=\"9.5\" fill=\"#0F172A\">- Plan Mountbatten → Union indienne + Pakistan</text>\n  <text x=\"36\" y=\"226\" font-size=\"9.5\" fill=\"#334155\">- Tragédie : ~1 M de morts, 14 M de déplacés,</text>\n  <text x=\"44\" y=\"239\" font-size=\"9.5\" fill=\"#334155\">assassinat de Gandhi (1948), conflit du Cachemire</text>\n\n  <!-- Right: Indochine -->\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"222\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#E85D3F\"/>\n  <text x=\"503\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">Indochine française : guerre de 8 ans</text>\n\n  <text x=\"362\" y=\"96\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">2 sept. 1945 : Proclamation à Hanoï</text>\n  <text x=\"362\" y=\"111\" font-size=\"9.5\" fill=\"#0F172A\">- Hô Chi Minh (Vietminh) proclame la RD du Vietnam</text>\n  <text x=\"362\" y=\"126\" font-size=\"9.5\" fill=\"#334155\">- Échec négociations → bombardement Haïphong (1946)</text>\n\n  <text x=\"362\" y=\"148\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">1950 : Internationalisation (Guerre froide)</text>\n  <text x=\"362\" y=\"163\" font-size=\"9.5\" fill=\"#0F172A\">- Chine de Mao &amp; URSS arment le Vietminh (Giap)</text>\n  <text x=\"362\" y=\"178\" font-size=\"9.5\" fill=\"#0F172A\">- États-Unis financent l’effort militaire français</text>\n\n  <text x=\"362\" y=\"200\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">7 mai &amp; 20 juil. 1954 : Diên Biên Phu &amp; Genève</text>\n  <text x=\"362\" y=\"215\" font-size=\"9.5\" fill=\"#0F172A\">- Défaite décisive de l’armée française</text>\n  <text x=\"362\" y=\"230\" font-size=\"9.5\" fill=\"#334155\">- Accords de Genève : Laos &amp; Cambodge indépendants,</text>\n  <text x=\"370\" y=\"243\" font-size=\"9.5\" fill=\"#334155\">Vietnam divisé au 17e parallèle (Nord / Sud)</text>\n\n  <rect x=\"24\" y=\"282\" width=\"632\" height=\"40\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"340\" y=\"306\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Point commun : deux décolonisations précoces qui ouvrent la voie à Bandoeng (1955) mais laissent des partitions durables.</text>\n</svg>"
+    }
+  ]
 }

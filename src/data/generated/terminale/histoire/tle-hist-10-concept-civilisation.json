@@ -97,7 +97,10 @@
           "contenu": "Espace : Sahel, savanes et forêts autour des bassins du Niger et du Sénégal. Société : famille étendue, lignages, royautés à contre-pouvoirs. Économie : agriculture vivrière, métallurgie du fer, commerce transsaharien de l’or et du sel. Mentalités : tradition orale, force vitale, solidarité communautaire."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-hist-10-grille-braudel-diop"
+      ]
     },
     {
       "titre": "III. Déconstruire l’ethnocentrisme : l’apport de Cheikh Anta Diop et de l’anthropologie",
@@ -438,5 +441,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-hist-10-grille-braudel-diop",
+      "titre": "Étude des civilisations : grille de Fernand Braudel et déconstruction de l’ethnocentrisme",
+      "legende": "À gauche, les quatre composantes fondamentales d’une civilisation selon Fernand Braudel ; à droite, le passage au pluriel des civilisations et l’apport de Cheikh Anta Diop.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le concept de civilisation : composantes et dialogue des cultures</text>\n\n  <!-- Left: 4 composantes de Fernand Braudel -->\n  <rect x=\"24\" y=\"46\" width=\"322\" height=\"272\" rx=\"10\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"185\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">1. Les 4 piliers selon Fernand Braudel</text>\n\n  <rect x=\"40\" y=\"82\" width=\"290\" height=\"48\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#93C5FD\"/>\n  <text x=\"52\" y=\"100\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">A. Un espace géographique (aire culturelle)</text>\n  <text x=\"52\" y=\"116\" font-size=\"9\" fill=\"#334155\">Milieu, paysages, routes, échanges et frontières mouvantes</text>\n\n  <rect x=\"40\" y=\"138\" width=\"290\" height=\"48\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#93C5FD\"/>\n  <text x=\"52\" y=\"156\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">B. Une société et une économie</text>\n  <text x=\"52\" y=\"172\" font-size=\"9\" fill=\"#334155\">Organisation politique, métiers, techniques, villes et campagnes</text>\n\n  <rect x=\"40\" y=\"194\" width=\"290\" height=\"48\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#93C5FD\"/>\n  <text x=\"52\" y=\"212\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">C. Des mentalités collectives (valeurs)</text>\n  <text x=\"52\" y=\"228\" font-size=\"9\" fill=\"#334155\">Religions, langues, arts, visions du monde et traditions</text>\n\n  <rect x=\"40\" y=\"250\" width=\"290\" height=\"52\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\"/>\n  <text x=\"52\" y=\"268\" font-size=\"10\" font-weight=\"700\" fill=\"#1D4ED8\">D. Une continuité dans la « longue durée »</text>\n  <text x=\"52\" y=\"284\" font-size=\"9\" fill=\"#0F172A\">Héritages transmis sur des siècles tout en évoluant</text>\n\n  <!-- Right: Du singulier au pluriel + Cheikh Anta Diop -->\n  <rect x=\"362\" y=\"46\" width=\"294\" height=\"130\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"509\" y=\"68\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2. Déconstruire l’ethnocentrisme</text>\n  <text x=\"374\" y=\"88\" font-size=\"9.5\" fill=\"#0F172A\">- XVIIIe–XIXe s. : « La Civilisation » au singulier</text>\n  <text x=\"382\" y=\"102\" font-size=\"9\" fill=\"#334155\">utilisée pour hiérarchiser et justifier la colonisation</text>\n  <text x=\"374\" y=\"122\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">- XXe s. : « les civilisations » au pluriel</text>\n  <text x=\"374\" y=\"140\" font-size=\"9.5\" fill=\"#0F172A\">- Cheikh Anta Diop (Nations nègres et culture, 1954) :</text>\n  <text x=\"382\" y=\"154\" font-size=\"9\" fill=\"#334155\">restitue l’historicité africaine et l’apport de l’Égypte</text>\n\n  <rect x=\"362\" y=\"190\" width=\"294\" height=\"128\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"509\" y=\"212\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">3. Dynamique et dialogue des cultures</text>\n  <text x=\"374\" y=\"232\" font-size=\"9.5\" fill=\"#0F172A\">- Aucune civilisation n’est figée ni totalement pure</text>\n  <text x=\"374\" y=\"250\" font-size=\"9.5\" fill=\"#0F172A\">- Contacts permanents : commerce, migrations, sciences</text>\n  <text x=\"374\" y=\"268\" font-size=\"9.5\" fill=\"#0F172A\">- Réactions : emprunts féconds, syncrétisme ou refus</text>\n  <text x=\"374\" y=\"290\" font-size=\"9.5\" font-weight=\"700\" fill=\"#047857\">L. S. Senghor : « Civilisation de l’Universel »</text>\n  <text x=\"374\" y=\"304\" font-size=\"9\" fill=\"#334155\">(enracinement dans sa culture + ouverture aux autres)</text>\n</svg>"
+    }
+  ]
 }
