@@ -61,6 +61,7 @@ import {
   fetchCloudFeaturedItems
 } from './lib/cloud.js';
 import { showToast } from './components/toast.js';
+import { updateDocumentSeo } from './utils/seo.js';
 
 let isOnline = navigator.onLine;
 let currentLessonId = null;
@@ -118,6 +119,7 @@ function renderFooter() {
             <h3 class="footer-title">Rubriques</h3>
             <ul class="footer-links">
               <li><a href="#/">Accueil</a></li>
+              <li><a href="/cours/">Plan des cours (toutes les classes)</a></li>
               <li><a href="#/classe/3eme">Collège · 3ème (BFEM)</a></li>
               <li><a href="#/classe/terminale">Lycée · Terminale (Bac)</a></li>
               <li><a href="#/recherche?cat=quiz">Quiz interactifs</a></li>
@@ -176,6 +178,7 @@ function renderApp() {
   document.body.classList.toggle('has-admin-bar', isAdminMode());
 
   const { path, segments, params } = parseHash();
+  updateDocumentSeo(segments, (id) => store.getLessonById(id));
   currentLessonId = segments[0] === 'lecon' ? segments[1] : null;
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
   currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;

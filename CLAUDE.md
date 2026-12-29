@@ -37,6 +37,10 @@ Piège : modifier un JSON de `generated/` ne change rien dans l'app tant que `in
 
 Les sources complètes (corrigés compris) sont `src/data/annales.source.js` et `src/data/annales/{bfem,bac}/` ; `vercel.json` les redirige, elles ne sont pas servies. L'app importe `src/data/annales.js`, qui réexporte `annales-publiques.generated.js` : les épreuves gratuites (`isFree`) y sont entières, celles qui sont payantes n'ont plus leurs corrigés (`corrigesServeur: true`). Ces corrigés sont des JSON de `frontend/src/lib/server/corriges/annales/`, servis par `GET /api/daraji/corriges/annale/:id` après vérification du Pass ou du rôle admin (`src/lib/corriges.js` côté Daraji). **Après toute modification d'un fichier d'annales, relancer `node scripts/split-annales-corriges.mjs`** (`--check` pour vérifier). Les aides pures (`normalizeSubjectKey`…) sont dans `src/data/annales/helpers.js`.
 
+### Référencement (SEO)
+
+Le routeur par hash n'est pas indexable par Google : `node scripts/generate-seo.mjs` génère donc des pages statiques `cours/<classe>/<matiere>/<leçon>/index.html` (titre, description, JSON-LD, fil d'Ariane, lien vers l'app), `sitemap.xml` et `robots.txt` (domaine : `SITE_URL`, défaut `https://daradjisn.com`). Ces fichiers sont versionnés : **relancer le script après tout ajout ou renommage de leçon**. `src/utils/seo.js` met à jour titre, description et canonical selon la route de l'app.
+
 ### Génération de contenu (scripts/, Node ESM, clé `GEMINI_API_KEY` dans `.env`)
 
 ```bash

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v271';
+const CACHE_NAME = 'daraji-cache-v272';
 const IZIKIT_PAGES = new Set(['/login', '/signup', '/verify-email', '/forgot-password', '/reset-password']);
 const ASSETS = [
   './',
@@ -206,7 +206,8 @@ const ASSETS = [
   './src/views/teacherView.js',
   './src/views/tdView.js',
   './src/views/assistantView.js',
-  './src/views/methodoView.js'
+  './src/views/methodoView.js',
+  './src/utils/seo.js'
 ];
 
 self.addEventListener('install', (event) => {
