@@ -372,6 +372,18 @@
       ],
       "necessite_schema": true,
       "description_schema": "Courbe de f(x) = x - 1 + e^(-x) tangente à l'axe (Ox) en O(0;0) et au-dessus de son asymptote oblique y = x - 1 en +inf."
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Refroidissement d'un verre d'attaya",
+      "enonce": "À Dakar, une théière d'attaya sert un verre à la température $T_0 = 90\\ °\\text{C}$ dans une pièce à $30\\ °\\text{C}$. La température du verre, en $°\\text{C}$, au bout de $t$ minutes est $T(t) = 30 + 60\\,e^{-kt}$ avec $k > 0$.\n1) Sachant que $T(10) = 60\\ °\\text{C}$, déterminer la valeur exacte de $k$.\n2) Étudier les variations de $T$ sur $[0\\,;\\,+\\infty[$ et calculer $\\lim_{t \\to +\\infty} T(t)$. Interpréter.\n3) Au bout de combien de temps (à la minute près) le thé atteint-il $40\\ °\\text{C}$, température agréable pour le boire ?",
+      "corrige_etapes": [
+        "1) $T(10) = 30 + 60\\,e^{-10k} = 60 \\iff e^{-10k} = \\frac{1}{2} \\iff -10k = -\\ln 2 \\iff k = \\frac{\\ln 2}{10} \\approx 0{,}069\\text{ min}^{-1}$.",
+        "2) $T'(t) = -60k\\,e^{-kt} < 0$ : $T$ est strictement décroissante. Comme $k > 0$, $\\lim_{t \\to +\\infty} e^{-kt} = 0$ donc $\\lim_{t \\to +\\infty} T(t) = 30$ : le thé tend vers la température de la pièce sans jamais descendre en dessous.",
+        "3) $T(t) = 40 \\iff e^{-kt} = \\frac{10}{60} = \\frac{1}{6} \\iff t = \\frac{\\ln 6}{k} = \\frac{10\\ln 6}{\\ln 2} \\approx 25{,}8$. Le thé atteint $40\\ °\\text{C}$ après environ $26$ minutes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

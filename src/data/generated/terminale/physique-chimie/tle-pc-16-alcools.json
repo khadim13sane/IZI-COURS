@@ -308,6 +308,18 @@
         "Dans le butan-2-ol $\\text{CH}_3\\text{—}\\text{C}^*\\text{H(OH)—CH}_2\\text{CH}_3$, le carbone $n^\\circ 2$ porte $\\text{—H}$, $\\text{—OH}$, $\\text{—CH}_3$ et $\\text{—C}_2\\text{H}_5$ : c’est le seul alcool chiral de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ !"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Éthanol issu de la canne à sucre de Richard-Toll",
+      "enonce": "À Richard-Toll, la canne à sucre est transformée en sucre et en mélasse, que l'on peut fermenter pour produire de l'éthanol $\\text{C}_2\\text{H}_5\\text{OH}$. On considère $180\\text{ kg}$ de glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ dans la mélasse, dont la fermentation obéit à l'équation $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$. Données : $M(\\text{C}_6\\text{H}_{12}\\text{O}_6) = 180\\text{ g.mol}^{-1}$, $M(\\text{C}_2\\text{H}_5\\text{OH}) = 46\\text{ g.mol}^{-1}$, masse volumique de l'éthanol $0{,}79\\text{ kg.L}^{-1}$.\n1) Donner la classe de l'éthanol et le nom du produit de son oxydation ménagée complète.\n2) Calculer la masse d'éthanol obtenue si la transformation est totale.\n3) Le rendement réel est de $80\\ \\%$. Calculer la masse puis le volume d'éthanol réellement obtenus.",
+      "corrige_etapes": [
+        "1) Le carbone qui porte le groupe hydroxyle est lié à un seul autre carbone : l'éthanol est un alcool primaire. Son oxydation ménagée donne d'abord l'éthanal, puis, avec un oxydant en excès, l'acide éthanoïque.",
+        "2) $n(\\text{glucose}) = \\frac{180 \\times 10^{3}}{180} = 1\\,000\\text{ mol}$. L'équation donne $n(\\text{éthanol}) = 2 \\times 1\\,000 = 2\\,000\\text{ mol}$, soit $m = 2\\,000 \\times 46 = 92\\,000\\text{ g} = 92\\text{ kg}$.",
+        "3) $m_{\\text{réel}} = 0{,}80 \\times 92 = 73{,}6\\text{ kg}$ et $V = \\frac{73{,}6}{0{,}79} \\approx 93\\text{ L}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

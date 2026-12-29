@@ -347,6 +347,18 @@
         "2) $(1,06)^n = 2 \\iff n\\ln(1,06) = \\ln 2 \\iff n = \\frac{\\ln 2}{\\ln 1,06} \\approx \\frac{0,693}{0,0583} \\approx 11,89$, soit $12$ années entières."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Placement d'une tontine et croissance d'une ville",
+      "enonce": "1) Une tontine de Dakar place un capital de $2\\,000\\,000\\text{ FCFA}$ au taux de $5\\ \\%$ par an. Le capital après $n$ années est $C_n = 2\\,000\\,000 \\times 1{,}05^n$. Déterminer le plus petit entier $n$ tel que $C_n \\geq 3\\,000\\,000$.\n2) La population d'une ville sénégalaise augmente de $3\\ \\%$ par an. Au bout de combien d'années aura-t-elle doublé ?\n3) Résoudre dans $\\mathbb{R}$ l'inéquation $\\ln(x - 1) + \\ln(x + 2) \\leq \\ln 4$.",
+      "corrige_etapes": [
+        "1) $C_n \\geq 3\\,000\\,000 \\iff 1{,}05^n \\geq 1{,}5 \\iff n\\ln 1{,}05 \\geq \\ln 1{,}5 \\iff n \\geq \\frac{\\ln 1{,}5}{\\ln 1{,}05} \\approx 8{,}3$ (car $\\ln 1{,}05 > 0$). Le plus petit entier est $n = 9$ ; on vérifie $C_9 \\approx 3\\,102\\,656\\text{ FCFA}$.",
+        "2) La population est multipliée par $1{,}03^n$. Elle a doublé quand $1{,}03^n \\geq 2$, soit $n \\geq \\frac{\\ln 2}{\\ln 1{,}03} \\approx 23{,}4$ : il faut $24$ ans.",
+        "3) Condition d'existence : $x - 1 > 0$ et $x + 2 > 0$, soit $x > 1$. Alors $\\ln\\left[(x - 1)(x + 2)\\right] \\leq \\ln 4 \\iff (x - 1)(x + 2) \\leq 4$ ($\\ln$ est croissante) $\\iff x^2 + x - 6 \\leq 0 \\iff (x - 2)(x + 3) \\leq 0 \\iff -3 \\leq x \\leq 2$. Avec $x > 1$, l'ensemble des solutions est $]1\\,;\\,2]$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -290,6 +290,18 @@
         "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}} \\implies C = \\frac{4\\pi^2 J_\\Delta}{T_0^2} = \\frac{4\\pi^2 \\times 2,0\\times 10^{-3}}{0,64} \\approx 0,123\\text{ N}\\cdot\\text{m}\\cdot\\text{rad}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Mesure de $g$ avec un pendule simple",
+      "enonce": "Pour mesurer l'intensité de la pesanteur à Dakar, une élève réalise un pendule simple formé d'une petite bille accrochée à un fil inextensible de longueur $\\ell = 1{,}00\\text{ m}$. Elle écarte le pendule d'un petit angle et mesure la durée de $20$ oscillations : $40{,}2\\text{ s}$.\n1) Calculer la période $T$ des oscillations.\n2) Rappeler l'expression de $T$ pour de petites oscillations et en déduire la valeur de $g$.\n3) Quelle serait la période du même pendule sur la Lune, où $g_L = 1{,}6\\text{ m.s}^{-2}$ ?",
+      "corrige_etapes": [
+        "1) $T = \\frac{40{,}2}{20} = 2{,}01\\text{ s}$.",
+        "2) Pour de petites oscillations, $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, donc $g = \\frac{4\\pi^2\\ell}{T^2} = \\frac{4\\pi^2 \\times 1{,}00}{2{,}01^2} \\approx 9{,}77\\text{ m.s}^{-2}$.",
+        "3) $T_L = 2\\pi\\sqrt{\\frac{\\ell}{g_L}} = 2\\pi\\sqrt{\\frac{1{,}00}{1{,}6}} \\approx 5{,}0\\text{ s}$ : la période est environ $2{,}5$ fois plus grande."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

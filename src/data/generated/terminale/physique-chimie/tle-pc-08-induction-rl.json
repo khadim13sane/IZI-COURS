@@ -266,6 +266,18 @@
         "2) Toute l’énergie magnétique initiale est convertie en chaleur : $W_J = E_m(0) = \\frac{1}{2} L I_p^2 = 0,5 \\times 0,40 \\times 0,25 = 0,050\\text{ J} = 50\\text{ mJ}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Bobine d'allumage d'un taxi de Dakar",
+      "enonce": "Un taxi de Dakar est alimenté par une batterie de $E = 12\\text{ V}$. On modélise une bobine de son circuit d'allumage par une inductance $L = 0{,}20\\text{ H}$ de résistance interne $r = 10\\ \\Omega$, placée en série avec un conducteur ohmique de résistance $R = 30\\ \\Omega$ et un interrupteur. On ferme l'interrupteur à $t = 0$.\n1) Établir l'équation différentielle vérifiée par l'intensité $i(t)$ et donner sa solution.\n2) Calculer l'intensité finale $I_0$ et la constante de temps $\\tau$.\n3) Calculer l'énergie magnétique emmagasinée dans la bobine en régime permanent.",
+      "corrige_etapes": [
+        "1) Loi des mailles : $E = (R + r)\\,i + L\\frac{di}{dt}$, soit $\\frac{di}{dt} + \\frac{R + r}{L}\\,i = \\frac{E}{L}$. Avec $i(0) = 0$ (la bobine s'oppose à la variation brusque du courant), la solution est $i(t) = \\frac{E}{R + r}\\left(1 - e^{-t/\\tau}\\right)$ avec $\\tau = \\frac{L}{R + r}$.",
+        "2) $I_0 = \\frac{E}{R + r} = \\frac{12}{40} = 0{,}30\\text{ A}$ et $\\tau = \\frac{L}{R + r} = \\frac{0{,}20}{40} = 5{,}0 \\times 10^{-3}\\text{ s} = 5{,}0\\text{ ms}$. Le régime permanent est atteint en $5\\tau \\approx 25\\text{ ms}$.",
+        "3) $E_m = \\frac{1}{2}LI_0^2 = \\frac{1}{2} \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}\\text{ J} = 9{,}0\\text{ mJ}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

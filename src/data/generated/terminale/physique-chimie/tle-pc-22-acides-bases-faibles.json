@@ -255,6 +255,18 @@
         "$\\text{pH} = \\frac{1}{2}(\\text{p}K_a - \\log C) = \\frac{1}{2}(9,2 + 1) = 5,10$ (valide car $5,10 \\le 8,2$ et $5,10 \\le 6,5$)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le vinaigre : un acide faible de la cuisine",
+      "enonce": "Le vinaigre acheté en boutique à Dakar pour assaisonner salades et sauces est une solution d'acide éthanoïque $\\text{CH}_3\\text{COOH}$, acide faible de $\\text{p}K_a = 4{,}75$. On considère une solution aqueuse d'acide éthanoïque de concentration $C = 0{,}10\\text{ mol.L}^{-1}$.\n1) Écrire l'équation de la réaction de l'acide avec l'eau et exprimer $K_a$.\n2) En supposant l'acide peu dissocié, calculer le $\\text{pH}$ de la solution.\n3) Calculer le coefficient de dissociation $\\alpha$ et vérifier l'hypothèse.",
+      "corrige_etapes": [
+        "1) $\\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COO}^- + \\text{H}_3\\text{O}^+$ et $K_a = \\frac{[\\text{CH}_3\\text{COO}^-][\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COOH}]}$.",
+        "2) Avec $[\\text{CH}_3\\text{COO}^-] = [\\text{H}_3\\text{O}^+]$ et $[\\text{CH}_3\\text{COOH}] \\approx C$ : $K_a = \\frac{[\\text{H}_3\\text{O}^+]^2}{C}$, d'où $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_a - \\log C\\right) = \\frac{1}{2}(4{,}75 + 1) \\approx 2{,}9$.",
+        "3) $[\\text{H}_3\\text{O}^+] = 10^{-2{,}88} \\approx 1{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}$ donc $\\alpha = \\frac{[\\text{H}_3\\text{O}^+]}{C} \\approx 1{,}3\\ \\%$. L'acide est très peu dissocié ($\\alpha \\ll 1$) : l'hypothèse est vérifiée."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

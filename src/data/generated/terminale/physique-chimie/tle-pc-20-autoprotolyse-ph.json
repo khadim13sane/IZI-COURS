@@ -272,6 +272,18 @@
         "À $\\text{pH} = 7,8 = \\text{p}K_i + 1$ : $\\frac{[\\text{In}^-]}{[\\text{HIn}]} = 10^1 = 10$ ($91\\,\\%$ bleu, $9\\,\\%$ jaune $\\implies$ couleur BLEUE)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "pH de l'eau du robinet et effet de la température",
+      "enonce": "L'eau du robinet d'un quartier de Dakar a un $\\text{pH} = 7{,}6$ à $25\\ °\\text{C}$, où $K_e = 1{,}0 \\times 10^{-14}$.\n1) Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{HO}^-]$ dans cette eau. Est-elle acide, neutre ou basique ?\n2) À $40\\ °\\text{C}$, température d'une eau stockée en plein soleil, le produit ionique de l'eau vaut $K_e = 2{,}9 \\times 10^{-14}$. Calculer le $\\text{pH}$ de l'eau pure à cette température.\n3) L'eau pure à $40\\ °\\text{C}$ est-elle acide ? Justifier.",
+      "corrige_etapes": [
+        "1) $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}} = 10^{-7{,}6} \\approx 2{,}5 \\times 10^{-8}\\text{ mol.L}^{-1}$ et $[\\text{HO}^-] = \\frac{K_e}{[\\text{H}_3\\text{O}^+]} = \\frac{1{,}0 \\times 10^{-14}}{2{,}5 \\times 10^{-8}} \\approx 4{,}0 \\times 10^{-7}\\text{ mol.L}^{-1}$. Comme $[\\text{HO}^-] > [\\text{H}_3\\text{O}^+]$, la solution est légèrement basique.",
+        "2) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-] = \\sqrt{K_e} = \\sqrt{2{,}9 \\times 10^{-14}} \\approx 1{,}7 \\times 10^{-7}\\text{ mol.L}^{-1}$, donc $\\text{pH} = -\\log(1{,}7 \\times 10^{-7}) \\approx 6{,}77$.",
+        "3) Non : l'eau pure reste neutre, car $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-]$. Le $\\text{pH}$ de neutralité dépend de la température ; $\\text{pH} = 7$ n'est la neutralité qu'à $25\\ °\\text{C}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -295,6 +295,18 @@
         "TCI projeté sur l’axe du mouvement : $-f = ma \\implies a = -\\frac{f}{m} = -\\frac{70}{70} = -1\\text{ m}\\cdot\\text{s}^{-2}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Camion de ciment sur la route Dakar–Thiès",
+      "enonce": "Un camion de masse $m = 12\\text{ t}$ démarre sur une portion rectiligne et horizontale de la route nationale Dakar–Thiès. Le moteur exerce sur le camion une force motrice constante $F = 18\\text{ kN}$ ; l'ensemble des frottements équivaut à une force constante $f = 3\\text{ kN}$ opposée au mouvement.\n1) Calculer l'accélération du camion.\n2) Calculer sa vitesse (en $\\text{m.s}^{-1}$ puis en $\\text{km.h}^{-1}$) et la distance parcourue au bout de $8\\text{ s}$.\n3) À cet instant le chauffeur coupe le moteur. Calculer la nouvelle accélération, la durée de l'arrêt et la distance d'arrêt (frottements inchangés).",
+      "corrige_etapes": [
+        "1) Le système est le camion, dans le référentiel terrestre supposé galiléen. Projection de la deuxième loi de Newton sur l'axe du mouvement : $F - f = ma$, d'où $a = \\frac{18\\,000 - 3\\,000}{12\\,000} = 1{,}25\\text{ m.s}^{-2}$.",
+        "2) Mouvement rectiligne uniformément accéléré sans vitesse initiale : $v = at = 1{,}25 \\times 8 = 10\\text{ m.s}^{-1} = 36\\text{ km.h}^{-1}$ et $d = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 1{,}25 \\times 64 = 40\\text{ m}$.",
+        "3) Moteur coupé, seule la force de frottement agit : $-f = ma'$, d'où $a' = -\\frac{3\\,000}{12\\,000} = -0{,}25\\text{ m.s}^{-2}$. Le camion s'arrête quand $v' = 10 - 0{,}25\\,\\Delta t = 0$, soit $\\Delta t = 40\\text{ s}$. La distance d'arrêt est $d' = \\frac{v^2}{2|a'|} = \\frac{100}{0{,}5} = 200\\text{ m}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

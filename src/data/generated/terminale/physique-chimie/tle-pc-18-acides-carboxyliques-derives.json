@@ -281,6 +281,18 @@
         "L’ester $E$ est donc le méthanoate de 1-méthyléthyle (méthanoate d’isopropyle) : $\\text{H—COO—CH(CH}_3)_2$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Savon artisanal à partir de l'huile d'arachide",
+      "enonce": "Dans la région de Kaolack, on fabrique du savon avec de l'huile d'arachide, que l'on assimile à de l'oléine (trioléate de glycéryle, $M = 885\\text{ g.mol}^{-1}$), et de la soude $\\text{NaOH}$. On saponifie $1{,}00\\text{ kg}$ d'huile. Données : $M(\\text{NaOH}) = 40\\text{ g.mol}^{-1}$, $M(\\text{oléate de sodium}) = 304\\text{ g.mol}^{-1}$.\n1) Écrire l'équation de la saponification de l'oléine par la soude (l'acide gras est $\\text{C}_{17}\\text{H}_{33}\\text{COOH}$).\n2) Calculer la quantité de soude nécessaire et sa masse.\n3) Calculer la masse de savon (oléate de sodium) obtenue si le rendement est de $90\\ \\%$.",
+      "corrige_etapes": [
+        "1) $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\,(\\text{Na}^+ + \\text{HO}^-) \\longrightarrow 3\\,(\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Na}^+) + \\text{C}_3\\text{H}_5(\\text{OH})_3$ : la réaction est totale et donne le savon et le glycérol.",
+        "2) $n(\\text{huile}) = \\frac{1\\,000}{885} \\approx 1{,}13\\text{ mol}$. Il faut $n(\\text{NaOH}) = 3 \\times 1{,}13 \\approx 3{,}39\\text{ mol}$, soit $m = 3{,}39 \\times 40 \\approx 136\\text{ g}$.",
+        "3) Théoriquement $n(\\text{savon}) = 3{,}39\\text{ mol}$, soit $3{,}39 \\times 304 \\approx 1\\,031\\text{ g}$. Avec un rendement de $90\\ \\%$ : $m = 0{,}90 \\times 1\\,031 \\approx 928\\text{ g}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

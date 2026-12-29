@@ -293,6 +293,18 @@
         "Conservation de $Z$ : $92 = 82 + 2x - y = 82 + 16 - y \\implies y = 98 - 92 = 6$ désintégrations $\\beta^-$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Source de cobalt 60 d'un service de radiothérapie",
+      "enonce": "Un service de radiothérapie de Dakar utilise une source de cobalt $^{60}_{27}\\text{Co}$ de période radioactive $T = 5{,}27\\text{ ans}$. Son activité à la mise en service est $A_0 = 2{,}0 \\times 10^{14}\\text{ Bq}$. On donne $1\\text{ an} = 3{,}16 \\times 10^{7}\\text{ s}$, $M(\\text{Co}) = 60\\text{ g.mol}^{-1}$ et $N_A = 6{,}02 \\times 10^{23}\\text{ mol}^{-1}$.\n1) Calculer la constante radioactive $\\lambda$ en $\\text{s}^{-1}$.\n2) Calculer le nombre de noyaux initial et la masse de cobalt 60 correspondante.\n3) Calculer l'activité de la source $10$ ans après sa mise en service. Au bout de combien d'années est-elle réduite au quart de sa valeur initiale ?",
+      "corrige_etapes": [
+        "1) $\\lambda = \\frac{\\ln 2}{T} = \\frac{0{,}693}{5{,}27 \\times 3{,}16 \\times 10^{7}} \\approx 4{,}2 \\times 10^{-9}\\text{ s}^{-1}$.",
+        "2) $A_0 = \\lambda N_0$ donc $N_0 = \\frac{A_0}{\\lambda} = \\frac{2{,}0 \\times 10^{14}}{4{,}16 \\times 10^{-9}} \\approx 4{,}8 \\times 10^{22}$ noyaux. La masse est $m = \\frac{N_0}{N_A}M = \\frac{4{,}8 \\times 10^{22}}{6{,}02 \\times 10^{23}} \\times 60 \\approx 4{,}8\\text{ g}$.",
+        "3) $A(t) = A_0\\,e^{-\\lambda t} = A_0 \\times 2^{-t/T}$, donc $A(10\\text{ ans}) = 2{,}0 \\times 10^{14} \\times 2^{-10/5{,}27} \\approx 5{,}4 \\times 10^{13}\\text{ Bq}$. L'activité est divisée par $4$ au bout de $2T = 10{,}5\\text{ ans}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

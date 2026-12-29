@@ -272,6 +272,18 @@
         "$\\frac{2}{x} = \\frac{8}{15 - x} \\iff 30 - 2x = 8x \\iff 10x = 30 \\implies x = 3\\text{ cm}$ du fil $1$ (et $12\\text{ cm}$ du fil $2$)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Solénoïde d'un TP au lycée de Thiès",
+      "enonce": "Au laboratoire d'un lycée de Thiès, un solénoïde long de longueur $L = 50\\text{ cm}$ comporte $N = 500$ spires et est parcouru par un courant $I = 2{,}0\\text{ A}$. On donne $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ SI}$. On admet que la composante horizontale du champ magnétique terrestre à Dakar vaut environ $B_h = 3 \\times 10^{-5}\\text{ T}$.\n1) Calculer la valeur du champ magnétique $B$ au centre du solénoïde.\n2) Une petite boussole est placée au centre du solénoïde, dont l'axe est horizontal et perpendiculaire à la direction nord-sud. De quel angle l'aiguille est-elle déviée ?\n3) Quelle intensité faudrait-il pour que le champ du solénoïde soit égal à $B_h$ ?",
+      "corrige_etapes": [
+        "1) $B = \\mu_0\\frac{N}{L}I = 4\\pi \\times 10^{-7} \\times \\frac{500}{0{,}50} \\times 2{,}0 \\approx 2{,}5 \\times 10^{-3}\\text{ T} = 2{,}5\\text{ mT}$.",
+        "2) Les deux champs sont perpendiculaires. L'aiguille s'oriente suivant le champ résultant, d'où $\\tan\\theta = \\frac{B}{B_h} = \\frac{2{,}5 \\times 10^{-3}}{3 \\times 10^{-5}} \\approx 84$, soit $\\theta \\approx 89°$ : l'aiguille s'aligne presque sur l'axe du solénoïde.",
+        "3) $B = B_h \\implies I = \\frac{B_h L}{\\mu_0 N} = \\frac{3 \\times 10^{-5} \\times 0{,}50}{4\\pi \\times 10^{-7} \\times 500} \\approx 2{,}4 \\times 10^{-2}\\text{ A} = 24\\text{ mA}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

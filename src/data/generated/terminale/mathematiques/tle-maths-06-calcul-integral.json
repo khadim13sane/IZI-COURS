@@ -320,6 +320,18 @@
         "Pour $n = 1$ : $I_2 = e - 2I_1 = e - 2$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Volume d'eau pompé par un forage",
+      "enonce": "Un forage de la région de Kaolack alimente un château d'eau. Son débit, en $\\text{m}^3.\\text{h}^{-1}$, à l'instant $t$ (en heures, $0 \\leq t \\leq 8$) après le démarrage de la pompe est $d(t) = 50\\,t\\,e^{-t/4}$.\n1) À l'aide d'une intégration par parties, calculer $I = \\int_0^8 t\\,e^{-t/4}\\,dt$.\n2) En déduire le volume d'eau pompé pendant les $8$ premières heures.\n3) Déterminer l'instant où le débit est maximal.",
+      "corrige_etapes": [
+        "1) On pose $u(t) = t$ et $v'(t) = e^{-t/4}$, donc $u'(t) = 1$ et $v(t) = -4\\,e^{-t/4}$. Alors $I = \\left[-4t\\,e^{-t/4}\\right]_0^8 + 4\\int_0^8 e^{-t/4}\\,dt = -32\\,e^{-2} + 4\\left[-4\\,e^{-t/4}\\right]_0^8 = -32\\,e^{-2} - 16\\,e^{-2} + 16 = 16 - 48\\,e^{-2}$.",
+        "2) Le volume est $V = \\int_0^8 d(t)\\,dt = 50\\,I = 800 - 2\\,400\\,e^{-2} \\approx 475\\text{ m}^3$.",
+        "3) $d'(t) = 50\\,e^{-t/4}\\left(1 - \\frac{t}{4}\\right)$, qui s'annule en $t = 4$, positive avant et négative après : le débit est maximal à $t = 4\\text{ h}$ et vaut $d(4) = 200\\,e^{-1} \\approx 74\\text{ m}^3.\\text{h}^{-1}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

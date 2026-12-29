@@ -265,6 +265,18 @@
         "$U_{\\max} = \\frac{1,67\\times 10^{-27} \\times (0,04)^2 \\times 10^{12}}{1,6\\times 10^{-19} \\times (0,10)^2} = \\frac{2,672\\times 10^{-18}}{1,6\\times 10^{-21}} = 1\\,670\\text{ V}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Coup franc au stade Léopold Sédar Senghor",
+      "enonce": "Lors d'un match au stade Léopold Sédar Senghor de Dakar, un joueur tire un coup franc. Le ballon, assimilé à un point matériel, quitte le sol à l'origine $O$ avec une vitesse $v_0 = 20\\text{ m.s}^{-1}$ inclinée de $\\alpha = 30°$ sur l'horizontale. On néglige les frottements de l'air et on prend $g = 10\\text{ m.s}^{-2}$.\n1) Établir les équations horaires $x(t)$ et $y(t)$ du mouvement, puis l'équation de la trajectoire.\n2) Calculer la durée du vol, la portée et la hauteur maximale atteinte.\n3) Le mur adverse est placé à $9{,}15\\text{ m}$ du tireur et mesure $1{,}80\\text{ m}$. Le ballon passe-t-il au-dessus du mur ?",
+      "corrige_etapes": [
+        "1) Seul le poids agit : $\\vec{a} = \\vec{g}$. Donc $a_x = 0$ et $a_y = -g$. Par intégration avec $\\vec{v}_0 = (v_0\\cos\\alpha ; v_0\\sin\\alpha)$ et $O$ pour position initiale : $x(t) = (v_0\\cos\\alpha)\\,t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)\\,t$. En éliminant $t$ : $y = -\\frac{g}{2v_0^2\\cos^2\\alpha}\\,x^2 + (\\tan\\alpha)\\,x$.",
+        "2) Le ballon retombe quand $y = 0$, soit $t_v = \\frac{2v_0\\sin\\alpha}{g} = \\frac{2 \\times 20 \\times 0{,}5}{10} = 2{,}0\\text{ s}$. La portée est $x(t_v) = v_0\\cos\\alpha \\times t_v = 20 \\times 0{,}866 \\times 2{,}0 \\approx 34{,}6\\text{ m}$. Au sommet, $v_y = 0$ donc $t_s = 1{,}0\\text{ s}$ et $y_{\\max} = \\frac{(v_0\\sin\\alpha)^2}{2g} = \\frac{10^2}{20} = 5{,}0\\text{ m}$.",
+        "3) Pour $x = 9{,}15\\text{ m}$ : $y = -\\frac{10}{2 \\times 400 \\times 0{,}75} \\times 9{,}15^2 + 0{,}577 \\times 9{,}15 \\approx -1{,}40 + 5{,}28 \\approx 3{,}9\\text{ m}$. Comme $3{,}9\\text{ m} > 1{,}80\\text{ m}$, le ballon passe largement au-dessus du mur."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

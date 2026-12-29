@@ -374,6 +374,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Courbe de f(x) = x + sqrt(x^2 + 1) avec asymptote horizontale y = 0 en -inf et asymptote oblique y = 2x en +inf."
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Bénéfice d'un maraîcher des Niayes",
+      "enonce": "Un maraîcher des Niayes vend ses légumes sur les marchés de Dakar. Pour une quantité vendue de $x$ tonnes ($0 \\leq x \\leq 7$), son bénéfice mensuel, en dizaines de milliers de FCFA, est $B(x) = -x^3 + 9x^2 - 15x - 10$.\n1) Calculer $B'(x)$ et étudier son signe.\n2) Dresser le tableau de variations de $B$ sur $[0\\,;\\,7]$.\n3) Pour quelle quantité le bénéfice est-il maximal ? Quel est ce bénéfice en FCFA ?\n4) Montrer que l'équation $B(x) = 0$ admet une unique solution dans $[1\\,;\\,5]$ et en donner un encadrement d'amplitude $1$.",
+      "corrige_etapes": [
+        "1) $B'(x) = -3x^2 + 18x - 15 = -3(x^2 - 6x + 5) = -3(x - 1)(x - 5)$. $B'(x) < 0$ sur $[0\\,;\\,1[$ et sur $]5\\,;\\,7]$, $B'(x) > 0$ sur $]1\\,;\\,5[$.",
+        "2) $B$ décroît sur $[0\\,;\\,1]$ de $B(0) = -10$ à $B(1) = -1 + 9 - 15 - 10 = -17$, croît sur $[1\\,;\\,5]$ jusqu'à $B(5) = -125 + 225 - 75 - 10 = 15$, puis décroît sur $[5\\,;\\,7]$ jusqu'à $B(7) = -343 + 441 - 105 - 10 = -17$.",
+        "3) Le maximum de $B$ sur $[0\\,;\\,7]$ est $B(5) = 15$ : le bénéfice est maximal pour $5$ tonnes vendues et vaut $15$ dizaines de milliers de FCFA, soit $150\\,000\\text{ FCFA}$.",
+        "4) Sur $[1\\,;\\,5]$, $B$ est continue et strictement croissante, avec $B(1) = -17 < 0$ et $B(5) = 15 > 0$ : d'après le théorème des valeurs intermédiaires (corollaire de la bijection), l'équation $B(x) = 0$ a une unique solution $\\alpha$. Comme $B(4) = -64 + 144 - 60 - 10 = 10 > 0$ et $B(3) = -27 + 81 - 45 - 10 = -1 < 0$, on obtient $3 < \\alpha < 4$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

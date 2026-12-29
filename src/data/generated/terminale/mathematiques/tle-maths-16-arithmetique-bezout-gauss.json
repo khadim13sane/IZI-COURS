@@ -291,6 +291,17 @@
         "3) Donc $x = 5(7m + 6) + 2 = 35m + 32$, soit $x \\equiv 32 \\pmod{35}$. Réciproque : $32 = 6(5) + 2$ et $32 = 4(7) + 4$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Lots de sacs et paiement en pièces",
+      "enonce": "1) Un commerçant du marché de Kaolack a $252$ sacs de riz et $198$ sacs de mil. Il veut former le plus grand nombre possible de lots identiques, sans reste. Déterminer ce nombre et la composition d'un lot.\n2) Il doit payer une facture de $3\\,400\\text{ FCFA}$ avec des pièces de $200\\text{ FCFA}$ et de $500\\text{ FCFA}$. Résoudre dans $\\mathbb{N}^2$ l'équation $200x + 500y = 3\\,400$, où $x$ est le nombre de pièces de $200\\text{ F}$ et $y$ celui de pièces de $500\\text{ F}$.",
+      "corrige_etapes": [
+        "1) Le nombre de lots est un diviseur commun de $252$ et $198$ ; il est maximal pour le PGCD. Algorithme d'Euclide : $252 = 198 \\times 1 + 54$, $198 = 54 \\times 3 + 36$, $54 = 36 \\times 1 + 18$, $36 = 18 \\times 2 + 0$. Donc $\\text{PGCD}(252, 198) = 18$. On forme $18$ lots, chacun contenant $\\frac{252}{18} = 14$ sacs de riz et $\\frac{198}{18} = 11$ sacs de mil.",
+        "2) En simplifiant par $100$ : $2x + 5y = 34$. Une solution particulière est $(x_0, y_0) = (12, 2)$ car $24 + 10 = 34$. Si $(x, y)$ est solution, par soustraction $2(x - 12) = -5(y - 2)$ ; comme $2$ et $5$ sont premiers entre eux, le théorème de Gauss donne $5 \\mid (x - 12)$, soit $x = 12 + 5k$, puis $y = 2 - 2k$ avec $k \\in \\mathbb{Z}$. Les conditions $x \\geq 0$ et $y \\geq 0$ donnent $k \\geq -2$ (car $12 + 5k \\geq 0$) et $k \\leq 1$ (car $2 - 2k \\geq 0$). Les solutions dans $\\mathbb{N}^2$ sont donc $(2, 6)$, $(7, 4)$, $(12, 2)$ et $(17, 0)$ : par exemple $6$ pièces de $500\\text{ F}$ et $2$ pièces de $200\\text{ F}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -283,6 +283,18 @@
         "La courbe est donc l’ellipse de centre $\\Omega(2 ; -1)$ et de demi-axes $a = 3$ et $b = 2$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Trajectoire d'un cerf-volant sur la plage de Yoff",
+      "enonce": "Un cerf-volant évolue au-dessus de la plage de Yoff. Dans un repère donné (unité : $1\\text{ m}$), sa trajectoire est la courbe $(\\Gamma)$ de représentation paramétrique $x(t) = 3\\sin t$ et $y(t) = 2\\sin 2t$, $t \\in \\mathbb{R}$.\n1) Montrer que l'on peut restreindre l'étude à $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$ et préciser les symétries utilisées.\n2) Calculer $x'(t)$ et $y'(t)$, puis dresser le tableau de variations conjoint sur $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$.\n3) Déterminer les points où la tangente est horizontale ou verticale.",
+      "corrige_etapes": [
+        "1) $x$ et $y$ sont $2\\pi$-périodiques, on étudie sur une période. Pour tout $t$, $x(\\pi - t) = x(t)$ et $y(\\pi - t) = -y(t)$ : $M(\\pi - t)$ est le symétrique de $M(t)$ par rapport à $(Ox)$, ce qui ramène l'étude de $[0\\,;\\,\\pi]$ à $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$. De plus $x(t + \\pi) = -x(t)$ et $y(t + \\pi) = y(t)$ : $M(t + \\pi)$ est le symétrique de $M(t)$ par rapport à $(Oy)$, ce qui donne le reste de la période.",
+        "2) $x'(t) = 3\\cos t$ et $y'(t) = 4\\cos 2t$. Sur $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$, $x' \\geq 0$ ; $y' \\geq 0$ sur $\\left[0\\,;\\,\\frac{\\pi}{4}\\right]$ et $y' \\leq 0$ sur $\\left[\\frac{\\pi}{4}\\,;\\,\\frac{\\pi}{2}\\right]$. Donc $x$ croît de $0$ à $3$, et $y$ croît de $0$ à $y\\left(\\frac{\\pi}{4}\\right) = 2$ puis décroît jusqu'à $y\\left(\\frac{\\pi}{2}\\right) = 0$.",
+        "3) Tangente horizontale : $y'(t) = 0$ et $x'(t) \\neq 0$, soit $t = \\frac{\\pi}{4}$, au point $\\left(\\frac{3\\sqrt{2}}{2}\\,;\\,2\\right) \\approx (2{,}1\\,;\\,2)$. Tangente verticale : $x'(t) = 0$ et $y'(t) \\neq 0$, soit $t = \\frac{\\pi}{2}$, au point $(3\\,;\\,0)$. En $t = 0$, $M(0) = O$ est un point de passage (point double de la courbe) avec la tangente de pente $\\frac{y'(0)}{x'(0)} = \\frac{4}{3}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
