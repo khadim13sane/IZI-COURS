@@ -749,7 +749,7 @@
 .cl-head { background: #15173A; color: #fff; padding: 32px 36px; border-radius: 20px; }
 .cl-eyebrow { display: inline-block; font-size: 13px; font-weight: 600; color: #C9CBE0; text-decoration: none; }
 .cl-eyebrow:hover { text-decoration: underline; color: #fff; }
-.cl-h1 { margin: 8px 0 0; font-family: Sora, var(--font-sans); font-size: 36px; line-height: 1.15; color: #fff; }
+.cl-h1 { hyphens: none; overflow-wrap: break-word; text-wrap: balance; margin: 8px 0 0; font-family: Sora, var(--font-sans); font-size: 36px; line-height: 1.15; color: #fff; }
 .cl-intro { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #C9CBE0; }
 .cl-prog { margin-top: 20px; max-width: 320px; }
 .cl-prog-top { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
@@ -795,3 +795,14 @@
 :root[data-theme="dark"] .cl-num { background: rgba(255, 255, 255, .08); color: #CFC8FF; }
 :root[data-theme="dark"] .cl-meta, :root[data-theme="dark"] .cl-count, :root[data-theme="dark"] .cl-chev { color: #B9B4DA; }
 @media (prefers-reduced-motion: reduce) { .cl-row { transition: none; } }
+
+/* Annales : actions et filtre de série */
+.cl-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; min-height: 44px; padding: 0 18px; box-sizing: border-box; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+.cl-cta:hover { background: rgba(255, 255, 255, .12); text-decoration: none; }
+.cl-cta--dark { border-color: #15173A; color: #15173A; }
+.cl-cta--dark:hover { background: rgba(21, 23, 58, .06); }
+.cl-empty { background: #fff; border: 1px solid #E3E1EF; border-radius: 16px; padding: 20px; color: #585B7E; }
+.cl-empty p { margin: 0; }
+.cl-wrap .ar-filter-row { margin: 0; }
+:root[data-theme="dark"] .cl-empty { background: #1A1736; border-color: rgba(255, 255, 255, .1); color: #B9B4DA; }
+:root[data-theme="dark"] .cl-cta--dark { border-color: rgba(255, 255, 255, .35); color: #F1EEFF; }
