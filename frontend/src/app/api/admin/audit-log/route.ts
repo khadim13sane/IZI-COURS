@@ -89,7 +89,23 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       },
     });
 
-    return NextResponse.json(buildPage(rows, limit), {
+    // Email de l'acteur, pour lire le journal sans connaître les identifiants.
+    const actorIds = [
+      ...new Set(rows.map((r) => r.actorId).filter((v): v is string => Boolean(v))),
+    ];
+    const actors = actorIds.length
+      ? await prisma.user.findMany({
+          where: { id: { in: actorIds } },
+          select: { id: true, email: true },
+        })
+      : [];
+    const emailById = new Map((actors ?? []).map((u) => [u.id, u.email]));
+    const withActor = rows.map((r) => ({
+      ...r,
+      actorEmail: (r.actorId && emailById.get(r.actorId)) || null,
+    }));
+
+    return NextResponse.json(buildPage(withActor, limit), {
       headers: { 'x-request-id': ctx.requestId },
     });
   });

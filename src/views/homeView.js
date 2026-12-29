@@ -3,6 +3,7 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
+import { renderAnnouncementSlot, bindAnnouncements } from '../components/announcementBanner.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import {
@@ -123,6 +124,7 @@ export function renderHomeView(store) {
   );
 
   return `
+    ${renderAnnouncementSlot()}
     <section class="hero-section">
       <div class="container">
         <div class="hero-card">
@@ -455,6 +457,7 @@ export function renderHomeView(store) {
 export function bindHomeEvents(container) {
   bindAnimatedHeadline(container, { startDelayMs: 250 });
   bindPwaInstallCard(container);
+  bindAnnouncements(container);
 
   const scrollButtons = [
     { trigger: '#cta-choose-class', target: '#choisis-ta-classe' },

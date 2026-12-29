@@ -11,6 +11,7 @@ import { requireAuth } from '@/lib/server/middleware';
 import { verifyCsrf } from '@/lib/server/auth';
 import { prisma } from '@/lib/server/prisma';
 import { aiEnabled, askModel } from '@/lib/server/ai/chat-provider';
+import { isAssistantEnabled, recordAssistantUse } from '@/lib/server/admin/assistant';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
@@ -84,9 +85,20 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
       );
     }
 
+    if (!(await isAssistantEnabled())) {
+      return NextResponse.json(
+        {
+          error: 'AI_PAUSED',
+          message: 'L’assistant est momentanément suspendu. Réessaie plus tard.',
+        },
+        { status: 503 },
+      );
+    }
+
     const { messages, lessonContext, coachMode } = parsed.data;
     try {
       const reply = await askModel(messages, systemPrompt(lessonContext, coachMode !== false));
+      await recordAssistantUse(auth.user.sub);
       return NextResponse.json({ reply, remaining: null });
     } catch (err) {
       log.warn('daraji ai-chat model failed', { err: (err as Error).message });

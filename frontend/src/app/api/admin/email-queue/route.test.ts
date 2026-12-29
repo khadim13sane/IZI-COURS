@@ -41,10 +41,14 @@ function makeGet(url: string): NextRequest {
   return new NextRequest(url, { method: 'GET' });
 }
 
+// Le type de groupBy (générique) n'expose pas mockResolvedValue : on le relit comme un mock simple.
+const groupByMock = prismaMock.emailJob.groupBy as unknown as ReturnType<typeof vi.fn>;
+
 beforeEach(() => {
   vi.clearAllMocks();
   __cookieStore.clear();
   mockRequireAdmin.mockResolvedValue(adminCtx);
+  groupByMock.mockResolvedValue([] as never);
   mockEnforceAdminRateLimit.mockResolvedValue(null);
 });
 
@@ -116,7 +120,11 @@ describe('/api/admin/email-queue [Wave 1]', () => {
     const res = await GET(makeGet('http://test/api/admin/email-queue'));
     expect(res.status).toBe(200);
     const body = await res.json();
-    expect(body).toEqual({ items: [], nextCursor: null });
+    expect(body).toEqual({
+      items: [],
+      nextCursor: null,
+      counts: { PENDING: 0, SENT: 0, FAILED: 0, DEAD: 0 },
+    });
   });
 
   it('GET returns nextCursor when more rows exist', async () => {
@@ -173,6 +181,18 @@ describe('/api/admin/email-queue [Wave 1]', () => {
     prismaMock.emailJob.findMany.mockResolvedValue([] as never);
     const res = await GET(makeGet('http://test/api/admin/email-queue'));
     expect(res.headers.get('x-request-id')).toBeTruthy();
+  });
+});
+
+describe('/api/admin/email-queue counts', () => {
+  it('renvoie les compteurs par statut, zéro par défaut', async () => {
+    prismaMock.emailJob.findMany.mockResolvedValue([] as never);
+    groupByMock.mockResolvedValue([
+      { status: 'SENT', _count: { _all: 7 } },
+      { status: 'DEAD', _count: { _all: 2 } },
+    ] as never);
+    const res = await GET(makeGet('http://localhost/api/admin/email-queue'));
+    expect((await res.json()).counts).toEqual({ PENDING: 0, SENT: 7, FAILED: 0, DEAD: 2 });
   });
 });
 

@@ -119,6 +119,49 @@ describe('POST /api/daraji/ai-chat', () => {
     expect((await POST(postReq(ONE))).status).toBe(200);
   });
 
+  it('counts one question per successful answer', async () => {
+    signedIn('u2');
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);
+    expect((await POST(postReq(ONE))).status).toBe(200);
+    expect(prismaMock.aiUsageDaily.upsert).toHaveBeenCalledTimes(1);
+    const arg = prismaMock.aiUsageDaily.upsert.mock.calls[0]![0]!;
+    expect(arg.create).toMatchObject({ userId: 'u2', messageCount: 1 });
+    expect(arg.update).toEqual({ messageCount: { increment: 1 } });
+  });
+
+  it('still answers when the usage counter fails', async () => {
+    signedIn('u2');
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);
+    prismaMock.aiUsageDaily.upsert.mockRejectedValue(new Error('db down'));
+    expect((await POST(postReq(ONE))).status).toBe(200);
+  });
+
+  it('does not count a failed model call', async () => {
+    signedIn('u2');
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);
+    mockAsk.mockRejectedValue(new Error('AI_UPSTREAM'));
+    await POST(postReq(ONE));
+    expect(prismaMock.aiUsageDaily.upsert).not.toHaveBeenCalled();
+  });
+
+  it('answers 503 AI_PAUSED, without calling the model, when an admin paused the assistant', async () => {
+    signedIn('u2');
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);
+    prismaMock.appSetting.findUnique.mockResolvedValue({ value: 'false' } as never);
+    const res = await POST(postReq(ONE));
+    expect(res.status).toBe(503);
+    expect((await res.json()).error).toBe('AI_PAUSED');
+    expect(mockAsk).not.toHaveBeenCalled();
+    expect(prismaMock.aiUsageDaily.upsert).not.toHaveBeenCalled();
+  });
+
+  it('keeps answering when the setting cannot be read', async () => {
+    signedIn('u2');
+    prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);
+    prismaMock.appSetting.findUnique.mockRejectedValue(new Error('db down'));
+    expect((await POST(postReq(ONE))).status).toBe(200);
+  });
+
   it('answers 502 AI_UNAVAILABLE when the model fails', async () => {
     signedIn('u2');
     prismaMock.subscription.findFirst.mockResolvedValue({ id: 's1' } as never);

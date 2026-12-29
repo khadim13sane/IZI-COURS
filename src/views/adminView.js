@@ -6,6 +6,15 @@ import {
   getCurrentUser,
   fetchAdminUsers,
   fetchAdminUser,
+  fetchAdminPayments,
+  fetchAdminReports,
+  fetchAdminAssistant,
+  fetchAdminAudit,
+  fetchAdminSettings,
+  saveAdminSettings,
+  setAdminAssistantEnabled,
+  updateAdminReport,
+  downloadAdminPaymentsCsv,
   setAdminUserStatus,
   setAdminUserRole,
   fetchAdminSubscriptions,
@@ -14,23 +23,47 @@ import {
   updateAdminSubscription,
   reconcileAdminSubscription,
   fetchAdminEmailQueue,
+  fetchAdminAnnouncements,
+  saveAdminAnnouncement,
+  retryAdminEmail,
   adminErrorMessage,
   fetchCloudAdminStats,
   saveCloudFeaturedItem
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
+import { computeCatalogStats } from '../lib/catalogStats.js';
+import { INITIAL_LESSONS } from '../data/lessons.js';
+import { ANNALES_PAPERS } from '../data/annales.js';
+import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 
 let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['students', 'passes', 'pricing', 'emails']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
 const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
 const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
+let adminEmailStatus = '';
+let adminAuditFilters = { action: '', days: '' };
+let adminEmailCounts = null;
+let adminAnnouncements = [];
+let adminAnnouncementEditing = null;
+let adminPayFilters = { status: '', plan: '', days: '' };
+let adminPayKpis = null;
+let adminCatalogFilter = { classId: '', subjectId: '' };
+let adminReportStatus = '';
+let adminReportOpenCount = null;
+const REPORT_STATUS_LABELS = { NEW: 'Nouveau', IN_PROGRESS: 'En cours', FIXED: 'Corrigé' };
+const REPORT_PRIORITY_LABELS = { LOW: 'Basse', NORMAL: 'Normale', HIGH: 'Haute' };
+const REPORT_KIND_LABELS = { lesson: 'Leçon', td: 'TD', annale: 'Annale', quiz: 'Quiz', other: 'Autre' };
+const PAY_STATUS_FILTERS = [['PAID', 'Payé'], ['PENDING', 'En attente'], ['FAILED', 'Échoué'], ['CANCELED', 'Annulé ou remboursé']];
+const PAY_PLAN_FILTERS = [['MONTHLY', 'Mensuel'], ['QUARTERLY', 'Trimestriel'], ['ANNUAL', 'Annuel']];
+const PAY_DAYS_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours'], ['90', '90 derniers jours']];
+const PROVIDER_LABELS = { moneriz: 'Moneriz', moneroo: 'Moneroo' };
 let remoteItems = [];
 let remoteCursor = null;
 
@@ -156,10 +189,17 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'quiz' ? 'is-active' : ''}" data-admin-tab="quiz">Quiz</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'featured' ? 'is-active' : ''}" data-admin-tab="featured">À la une</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'catalog' ? 'is-active' : ''}" data-admin-tab="catalog">Catalogue</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'reports' ? 'is-active' : ''}" data-admin-tab="reports">Signalements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'announcements' ? 'is-active' : ''}" data-admin-tab="announcements">Annonces</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'audit' ? 'is-active' : ''}" data-admin-tab="audit">Audit</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'settings' ? 'is-active' : ''}" data-admin-tab="settings">Paramètres</button>
         </div>
 
         ${
@@ -518,6 +558,64 @@ function renderRemoteTabShell() {
         ${filterSelect('status', 'Compte', [['SUSPENDED', 'Suspendu'], ['ACTIVE', 'Actif']])}
         ${filterSelect('since', 'Inscription', SINCE_FILTERS)}
       </div>`;
+  } else if (activeAdminTab === 'catalog') {
+    const subjects = INITIAL_SUBJECTS.filter((sub) => !adminCatalogFilter.classId || (INITIAL_CLASSES.find((c) => c.id === adminCatalogFilter.classId)?.subjects || []).includes(sub.id));
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label>Classe
+          <select class="select" id="admin-catalog-class" style="max-width:190px;">
+            <option value="">Toutes</option>
+            ${INITIAL_CLASSES.map((c) => `<option value="${escapeHtml(c.id)}" ${adminCatalogFilter.classId === c.id ? 'selected' : ''}>${escapeHtml(c.name)}</option>`).join('')}
+          </select></label>
+        <label>Matière
+          <select class="select" id="admin-catalog-subject" style="max-width:220px;">
+            <option value="">Toutes</option>
+            ${subjects.map((sub) => `<option value="${escapeHtml(sub.id)}" ${adminCatalogFilter.subjectId === sub.id ? 'selected' : ''}>${escapeHtml(sub.name)}</option>`).join('')}
+          </select></label>
+      </div>`;
+  } else if (activeAdminTab === 'reports') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label for="admin-report-status">Statut</label>
+        <select id="admin-report-status" class="select" style="max-width:220px;">
+          <option value="">Tous</option>
+          ${Object.entries(REPORT_STATUS_LABELS).map(([value, label]) => `<option value="${value}" ${adminReportStatus === value ? 'selected' : ''}>${label}</option>`).join('')}
+        </select>
+      </div>`;
+  } else if (activeAdminTab === 'payments') {
+    const canExport = getCurrentUser()?.role === 'SUPERADMIN';
+    const sel = (key, label, options) => `<label>${label}
+      <select class="select" data-pay-filter="${key}" style="max-width:190px;">
+        <option value="">Tous</option>
+        ${options.map(([value, text]) => `<option value="${value}" ${adminPayFilters[key] === value ? 'selected' : ''}>${text}</option>`).join('')}
+      </select></label>`;
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        ${sel('status', 'Statut', PAY_STATUS_FILTERS)}${sel('plan', 'Formule', PAY_PLAN_FILTERS)}${sel('days', 'Période', PAY_DAYS_FILTERS)}
+        ${canExport ? '<button type="button" class="btn btn-outline btn-sm" id="admin-pay-export">Exporter en CSV</button>' : ''}
+      </div>`;
+  } else if (activeAdminTab === 'audit') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label>Action
+          <select class="select" data-audit-filter="action" style="max-width:260px;">
+            <option value="">Toutes</option>
+            ${Object.entries(AUDIT_ACTION_LABELS).map(([value, label]) => `<option value="${value}" ${adminAuditFilters.action === value ? 'selected' : ''}>${label}</option>`).join('')}
+          </select></label>
+        <label>Période
+          <select class="select" data-audit-filter="days" style="max-width:190px;">
+            ${[['', 'Tout'], ['1', '24 heures'], ['7', '7 jours'], ['30', '30 jours']].map(([value, label]) => `<option value="${value}" ${adminAuditFilters.days === value ? 'selected' : ''}>${label}</option>`).join('')}
+          </select></label>
+      </div>`;
+  } else if (activeAdminTab === 'emails') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label for="admin-email-status">Statut</label>
+        <select id="admin-email-status" class="select" style="max-width:220px;">
+          <option value="">Tous</option>
+          ${Object.entries(EMAIL_STATUS_LABELS).map(([value, label]) => `<option value="${value}" ${adminEmailStatus === value ? 'selected' : ''}>${label}</option>`).join('')}
+        </select>
+      </div>`;
   } else if (activeAdminTab === 'passes') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -535,6 +633,55 @@ function renderRemoteTabShell() {
       ${toolbar}
       <div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>
     </div>`;
+}
+
+const AUDIT_ACTION_LABELS = {
+  'user.role_change': 'Changement de rôle',
+  'user.suspend': 'Compte suspendu',
+  'user.restore': 'Compte réactivé',
+  'subscription.manual_activate': 'Pass activé à la main',
+  'subscription.reconcile': 'Paiement rapproché',
+  'pricing.update': 'Tarif modifié',
+  'payments.export': 'Export des paiements',
+  'assistant.toggle': 'Assistant suspendu / rétabli',
+  'report.update': 'Signalement traité',
+  'announcement.create': 'Annonce créée',
+  'announcement.update': 'Annonce modifiée',
+  'email.retry': 'Email relancé',
+  'settings.update': 'Paramètres modifiés',
+  'withdrawal.cancel': 'Retrait annulé'
+};
+
+function renderAuditPanel(items) {
+  if (!items.length) return '<p class="muted">Aucune action enregistrée pour ce filtre.</p>';
+  const rows = items
+    .map((a) => {
+      const target = [a.targetType, a.targetId ? String(a.targetId).slice(0, 12) : ''].filter(Boolean).join(' · ');
+      const meta = a.metadata && Object.keys(a.metadata).length ? JSON.stringify(a.metadata, null, 2) : '';
+      return `<tr>
+        <td>${formatAdminDate(a.createdAt)}</td>
+        <td>${escapeHtml(a.actorEmail || 'Compte supprimé')}</td>
+        <td><strong>${escapeHtml(AUDIT_ACTION_LABELS[a.action] || a.action)}</strong><br><span class="muted" style="font-size:0.8rem;">${escapeHtml(a.action)}</span></td>
+        <td>${escapeHtml(target || '—')}</td>
+        <td>${meta ? `<details><summary>Voir</summary><pre style="white-space:pre-wrap;font-size:0.78rem;max-width:340px;overflow:auto;">${escapeHtml(meta)}</pre></details>` : '—'}</td>
+      </tr>`;
+    })
+    .join('');
+  return `<div class="table-wrap"><table class="data-table"><thead><tr><th>Date</th><th>Administrateur</th><th>Action</th><th>Cible</th><th>Détail</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="muted" style="font-size:0.85rem;">Lecture seule. Le journal conserve les actions faites depuis l’administration ; il n’a pas de bouton de suppression.</p>`;
+}
+
+function renderSettingsPanel(data) {
+  const ro = data.canEdit ? '' : 'disabled';
+  return `<form id="admin-settings-form" class="stack-sm" novalidate ${data.maintenance ? 'data-was-maintenance="1"' : ''}>
+    <label class="cluster" style="align-items:center;"><input type="checkbox" name="maintenance" ${data.maintenance ? 'checked' : ''} ${ro}> <strong>Mode maintenance</strong></label>
+    <p class="muted" style="margin:0;font-size:0.85rem;">Quand il est activé, les élèves voient un écran d’attente sur Daraji. Les administrateurs gardent l’accès. Il masque l’interface, il ne coupe pas le serveur.</p>
+    <label>Email de support<input class="input" type="email" name="supportEmail" maxlength="120" value="${escapeHtml(data.supportEmail || '')}" ${ro}></label>
+    <label>Lien des conditions d’utilisation (#/… ou https://…)<input class="input" name="cguUrl" maxlength="300" value="${escapeHtml(data.cguUrl || '')}" ${ro}></label>
+    <label>Lien de la politique de confidentialité (#/… ou https://…)<input class="input" name="privacyUrl" maxlength="300" value="${escapeHtml(data.privacyUrl || '')}" ${ro}></label>
+    ${data.canEdit ? '<div class="cluster"><button type="submit" class="btn btn-primary btn-sm">Enregistrer</button></div>' : '<p class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut modifier les paramètres.</p>'}
+    <p class="muted" style="font-size:0.85rem;">Un champ laissé vide n’affiche rien sur Daraji. Chaque modification est enregistrée dans l’onglet Audit.</p>
+  </form>`;
 }
 
 function renderUsersTable(items) {
@@ -571,6 +718,183 @@ function renderUsersTable(items) {
   return `<div class="table-wrap"><table class="data-table">
     <thead><tr><th>Nom</th><th>Email</th><th>Classe</th><th>Série</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Actions</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
+}
+
+function formatFcfa(n) {
+  return `${Number(n || 0).toLocaleString('fr-FR')} F`;
+}
+
+function renderPaymentsPanel(items) {
+  const k = adminPayKpis;
+  const kpi = (label, value, hint = '') =>
+    `<div class="card" style="flex:1;min-width:150px;"><div class="muted" style="font-size:0.8rem;">${label}</div><strong style="font-size:1.25rem;">${value}</strong>${hint ? `<div class="muted" style="font-size:0.75rem;">${hint}</div>` : ''}</div>`;
+  const cards = k
+    ? `<div class="cluster" style="margin-bottom:0.75rem;align-items:stretch;">
+        ${kpi('Encaissé (brut)', formatFcfa(k.gross), 'paiements confirmés')}
+        ${kpi('Commission 5 %', formatFcfa(k.commission))}
+        ${kpi('Net', formatFcfa(k.net))}
+        ${kpi('En attente', Number(k.pendingCount) || 0)}
+        ${kpi('Échoués', Number(k.failedCount) || 0)}
+      </div>`
+    : '';
+  if (!items.length) return `${cards}<p class="muted">Aucun paiement pour ce filtre.</p>`;
+  const rows = items
+    .map((p) => {
+      const action = p.canReconcile
+        ? `<button type="button" class="btn btn-primary btn-sm" data-pass-action="reconcile" data-pass-id="${escapeHtml(p.id)}">Revérifier</button>`
+        : '—';
+      const tone = p.label === 'Payé' ? 'badge-success' : p.label === 'Échoué' || p.label.startsWith('Annulé') ? 'badge-coral' : 'badge-indigo';
+      return `<tr>
+        <td><code>${escapeHtml(String(p.id).slice(-8))}</code></td>
+        <td>${escapeHtml(displayName(p.user))}<br><span class="muted" style="font-size:0.8rem;">${escapeHtml(p.user?.email || '')}</span></td>
+        <td>${escapeHtml(p.plan || '—')}</td>
+        <td>${formatFcfa(p.amountFcfa)}</td>
+        <td>${escapeHtml(PROVIDER_LABELS[p.provider] || p.provider || '—')}</td>
+        <td><span class="badge ${tone}">${escapeHtml(p.label)}</span></td>
+        <td>${formatAdminDate(p.createdAt)}</td>
+        <td>${action}</td>
+      </tr>`;
+    })
+    .join('');
+  return `${cards}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Réf.</th><th>Élève</th><th>Formule</th><th>Montant</th><th>Fournisseur</th><th>Statut</th><th>Date</th><th>Action</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+function renderCatalogPanel() {
+  const stats = computeCatalogStats(INITIAL_LESSONS, ANNALES_PAPERS, adminCatalogFilter);
+  const kpi = (label, value, hint = '') =>
+    `<div class="card" style="flex:1;min-width:150px;"><div class="muted" style="font-size:0.8rem;">${label}</div><strong style="font-size:1.25rem;">${Number(value).toLocaleString('fr-FR')}</strong>${hint ? `<div class="muted" style="font-size:0.75rem;">${hint}</div>` : ''}</div>`;
+  const open = adminCatalogFilter.classId
+    ? `<a class="btn btn-outline btn-sm" href="#/classe/${encodeURIComponent(adminCatalogFilter.classId)}${adminCatalogFilter.subjectId ? `/${encodeURIComponent(adminCatalogFilter.subjectId)}` : ''}">Ouvrir dans l’application</a>`
+    : '';
+  return `<div class="cluster" style="margin-bottom:0.75rem;align-items:stretch;">
+      ${kpi('Cours', stats.cours, 'chapitres hors démos')}
+      ${kpi('TD', stats.td, 'chapitres avec exercices')}
+      ${kpi('Exercices', stats.exercices)}
+      ${kpi('Questions de quiz', stats.questionsQuiz)}
+      ${kpi('Annales', stats.annales, `${stats.bfem} BFEM + ${stats.bac} Bac`)}
+    </div>
+    <p class="muted" style="font-size:0.85rem;">Compteurs calculés sur les contenus livrés avec l’application. Les schémas ne sont pas comptés.</p>
+    ${open}`;
+}
+
+function renderReportsPanel(items) {
+  const head = adminReportOpenCount === null ? '' : `<p><strong>${adminReportOpenCount}</strong> signalement(s) à traiter.</p>`;
+  if (!items.length) return `${head}<p class="muted">Aucun signalement pour ce filtre.</p>`;
+  const rows = items
+    .map((r) => {
+      const link =
+        r.kind === 'lesson' ? `#/lecon/${encodeURIComponent(r.targetId)}` : r.kind === 'annale' ? `#/annales/${encodeURIComponent(r.targetId)}` : '';
+      const actions = [];
+      if (link) actions.push(`<a class="btn btn-outline btn-sm" href="${link}">Ouvrir</a>`);
+      if (r.status === 'NEW') actions.push(`<button type="button" class="btn btn-outline btn-sm" data-report-set="IN_PROGRESS" data-report-id="${escapeHtml(r.id)}">Prendre en charge</button>`);
+      if (r.status !== 'FIXED') actions.push(`<button type="button" class="btn btn-primary btn-sm" data-report-set="FIXED" data-report-id="${escapeHtml(r.id)}">Marquer corrigé</button>`);
+      const tone = r.status === 'FIXED' ? 'badge-success' : r.status === 'NEW' ? 'badge-coral' : 'badge-indigo';
+      return `<tr>
+        <td>${escapeHtml(String(r.message || '').slice(0, 400))}</td>
+        <td>${escapeHtml(REPORT_KIND_LABELS[r.kind] || r.kind)} · ${escapeHtml(r.targetLabel || r.targetId)}</td>
+        <td>${escapeHtml(r.user?.email || '—')}</td>
+        <td><span class="badge ${tone}">${escapeHtml(REPORT_STATUS_LABELS[r.status] || r.status)}</span></td>
+        <td>${escapeHtml(REPORT_PRIORITY_LABELS[r.priority] || r.priority)}</td>
+        <td>${formatAdminDate(r.createdAt)}</td>
+        <td>${actions.join(' ') || '—'}</td>
+      </tr>`;
+    })
+    .join('');
+  return `${head}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Signalement</th><th>Contenu</th><th>Signalé par</th><th>Statut</th><th>Priorité</th><th>Date</th><th>Actions</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+const ANN_AUDIENCE_LABELS = { ALL: 'Tous les élèves', PASS: 'Avec Pass', NOPASS: 'Sans Pass' };
+
+function toLocalInput(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+
+function annStatus(a, now = Date.now()) {
+  if (!a.isActive) return ['Désactivée', 'badge-coral'];
+  if (new Date(a.startsAt).getTime() > now) return ['Programmée', 'badge-indigo'];
+  if (a.endsAt && new Date(a.endsAt).getTime() <= now) return ['Terminée', 'badge-coral'];
+  return ['En cours', 'badge-success'];
+}
+
+function renderAnnouncementsPanel(items) {
+  const e = adminAnnouncementEditing;
+  const form = `<form id="admin-ann-form" class="stack-sm card" style="padding:1rem;margin-bottom:1rem;" novalidate>
+    <strong>${e ? 'Modifier l’annonce' : 'Nouvelle annonce'}</strong>
+    <label>Titre (80 caractères max.)<input class="input" name="title" maxlength="80" required value="${escapeHtml(e?.title || '')}"></label>
+    <label>Message (300 caractères max.)<textarea class="input" name="message" maxlength="300" rows="3" required>${escapeHtml(e?.message || '')}</textarea></label>
+    <label>Lien facultatif (#/pass ou https://…)<input class="input" name="linkUrl" maxlength="300" value="${escapeHtml(e?.linkUrl || '')}"></label>
+    <div class="cluster">
+      <label>Public<select class="select" name="audience">${Object.entries(ANN_AUDIENCE_LABELS).map(([v, l]) => `<option value="${v}" ${(e?.audience || 'ALL') === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label>Début<input class="input" type="datetime-local" name="startsAt" value="${toLocalInput(e?.startsAt)}"></label>
+      <label>Fin (facultatif)<input class="input" type="datetime-local" name="endsAt" value="${toLocalInput(e?.endsAt)}"></label>
+    </div>
+    <label class="cluster" style="align-items:center;"><input type="checkbox" name="isActive" ${e ? (e.isActive ? 'checked' : '') : 'checked'}> Active</label>
+    <div class="cluster"><button type="submit" class="btn btn-primary btn-sm">${e ? 'Enregistrer' : 'Publier'}</button>${e ? '<button type="button" class="btn btn-outline btn-sm" data-ann-cancel>Annuler</button>' : ''}</div>
+  </form>`;
+  const rows = items
+    .map((a) => {
+      const [label, tone] = annStatus(a);
+      return `<tr>
+        <td><strong>${escapeHtml(a.title)}</strong><br><span class="muted" style="font-size:0.85rem;">${escapeHtml(String(a.message).slice(0, 160))}</span></td>
+        <td>${escapeHtml(ANN_AUDIENCE_LABELS[a.audience] || a.audience)}</td>
+        <td><span class="badge ${tone}">${label}</span></td>
+        <td>${formatAdminDate(a.startsAt)}${a.endsAt ? `<br>→ ${formatAdminDate(a.endsAt)}` : ''}</td>
+        <td><button type="button" class="btn btn-outline btn-sm" data-ann-edit="${escapeHtml(a.id)}">Modifier</button>
+          <button type="button" class="btn btn-outline btn-sm" data-ann-toggle="${escapeHtml(a.id)}">${a.isActive ? 'Désactiver' : 'Activer'}</button></td>
+      </tr>`;
+    })
+    .join('');
+  const table = items.length
+    ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Annonce</th><th>Public</th><th>État</th><th>Période</th><th>Actions</th></tr></thead><tbody>${rows}</tbody></table></div>`
+    : '<p class="muted">Aucune annonce.</p>';
+  return `${form}${table}<p class="muted" style="font-size:0.85rem;">Le bandeau s’affiche sur l’accueil de Daraji (3 annonces au plus). L’élève peut le fermer. Les annonces ne sont pas supprimées : désactive-les.</p>`;
+}
+
+const AI_PROVIDER_LABELS = { gemini: 'Gemini', openai: 'OpenAI' };
+
+function renderAssistantPanel(data) {
+  const card = (label, value, hint = '') =>
+    `<div class="card" style="padding:0.9rem 1rem;min-width:150px;"><p class="muted" style="margin:0;font-size:0.8rem;">${label}</p><p style="margin:0.2rem 0 0;font-size:1.6rem;font-weight:700;">${Number(value).toLocaleString('fr-FR')}</p>${hint ? `<p class="muted" style="margin:0;font-size:0.75rem;">${hint}</p>` : ''}</div>`;
+  const provider = data.provider ? AI_PROVIDER_LABELS[data.provider] : '';
+  const state = data.enabled
+    ? '<span class="badge badge-success">Actif</span>'
+    : '<span class="badge badge-coral">Suspendu</span>';
+  const toggle = data.canToggle
+    ? `<button type="button" class="btn ${data.enabled ? 'btn-outline' : 'btn-primary'} btn-sm" data-assistant-set="${data.enabled ? 'off' : 'on'}">${data.enabled ? 'Suspendre l’assistant' : 'Rétablir l’assistant'}</button>`
+    : '<span class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut suspendre ou rétablir l’assistant.</span>';
+  const max = Math.max(1, ...data.daily.map((d) => d.questions));
+  const bars = data.daily
+    .map((d) => `<div title="${escapeHtml(d.date)} : ${d.questions}" style="flex:1;min-width:3px;background:var(--indigo-500,#4f46e5);opacity:${d.questions ? 1 : 0.15};height:${Math.max(3, Math.round((d.questions / max) * 56))}px;border-radius:2px;"></div>`)
+    .join('');
+  const top = data.top.length
+    ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Élève</th><th>Questions (${data.windowDays} j)</th></tr></thead><tbody>${data.top
+        .map((u) => `<tr><td>${escapeHtml(u.name || '—')}<br><span class="muted" style="font-size:0.8rem;">${escapeHtml(u.email || '')}</span></td><td>${u.count}</td></tr>`)
+        .join('')}</tbody></table></div>`
+    : '<p class="muted">Aucune question posée sur la période.</p>';
+  return `
+    <div class="cluster" style="margin-bottom:0.75rem;align-items:center;">
+      <strong>État :</strong> ${state}
+      <span class="muted">Fournisseur : ${provider ? escapeHtml(provider) : '<strong>aucun configuré</strong> (l’assistant répond « non activé »)'}</span>
+      ${toggle}
+    </div>
+    <div class="cluster" style="margin-bottom:0.75rem;">
+      ${card('Questions aujourd’hui', data.questionsToday)}
+      ${card('Élèves actifs aujourd’hui', data.activeToday)}
+      ${card(`Questions sur ${data.windowDays} jours`, data.questionsWindow)}
+      ${card(`Élèves actifs sur ${data.windowDays} jours`, data.activeWindow)}
+    </div>
+    <p class="muted" style="margin:0 0 0.25rem;font-size:0.85rem;">Questions par jour (${data.windowDays} derniers jours)</p>
+    <div style="display:flex;align-items:flex-end;gap:2px;height:60px;margin-bottom:1rem;">${bars}</div>
+    <h3 style="margin:0.5rem 0;">Les plus actifs</h3>
+    ${top}
+    <p class="muted" style="font-size:0.85rem;">Le comptage démarre à la mise en ligne de cette version : les questions posées avant ne sont pas comptées. Le texte des échanges n’est pas conservé. Le Pass reste illimité : pas de quota.</p>`;
 }
 
 function renderPassesTable(items) {
@@ -647,8 +971,14 @@ function renderPricingPanel(data) {
       <tbody>${rows}</tbody></table></div>${hist}`;
 }
 
+function renderEmailCounts() {
+  if (!adminEmailCounts) return '';
+  const c = adminEmailCounts;
+  return `<p><strong>${c.SENT}</strong> envoyé(s) · <strong>${c.PENDING}</strong> en attente · <strong>${c.FAILED}</strong> en échec (réessai automatique) · <strong>${c.DEAD}</strong> abandonné(s)</p>`;
+}
+
 function renderEmailsTable(items) {
-  if (!items.length) return '<p class="muted">Aucun email dans la file.</p>';
+  if (!items.length) return `${renderEmailCounts()}<p class="muted">Aucun email pour ce filtre.</p>`;
   const rows = items
     .map(
       (job) => `<tr>
@@ -658,25 +988,35 @@ function renderEmailsTable(items) {
         <td>${Number(job.attempts) || 0}</td>
         <td>${formatAdminDate(job.sentAt || job.createdAt)}</td>
         <td>${job.lastError ? `<span class="muted" style="font-size:0.8rem;">${escapeHtml(String(job.lastError).slice(0, 160))}</span>` : '—'}</td>
+        <td>${job.status === 'DEAD' ? `<button type="button" class="btn btn-outline btn-sm" data-email-retry="${escapeHtml(job.id)}">Relancer</button>` : '—'}</td>
       </tr>`
     )
     .join('');
-  return `<div class="table-wrap"><table class="data-table">
-    <thead><tr><th>Destinataire</th><th>Objet</th><th>Statut</th><th>Essais</th><th>Date</th><th>Erreur</th></tr></thead>
+  return `${renderEmailCounts()}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Destinataire</th><th>Objet</th><th>Statut</th><th>Essais</th><th>Date</th><th>Erreur</th><th></th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
 function fetchRemotePage(cursor) {
   if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery, ...adminUserFilters });
+  if (activeAdminTab === 'reports') return fetchAdminReports({ cursor, status: adminReportStatus });
+  if (activeAdminTab === 'payments') return fetchAdminPayments({ cursor, ...adminPayFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
-  return fetchAdminEmailQueue({ cursor });
+  if (activeAdminTab === 'audit') return fetchAdminAudit({ cursor, ...adminAuditFilters });
+  return fetchAdminEmailQueue({ cursor, status: adminEmailStatus });
 }
 
 function paintRemotePanel(panel) {
   const table =
     activeAdminTab === 'students'
       ? renderUsersTable(remoteItems)
-      : activeAdminTab === 'passes'
+      : activeAdminTab === 'reports'
+        ? renderReportsPanel(remoteItems)
+      : activeAdminTab === 'payments'
+        ? renderPaymentsPanel(remoteItems)
+        : activeAdminTab === 'audit'
+        ? renderAuditPanel(remoteItems)
+        : activeAdminTab === 'passes'
         ? renderPassesTable(remoteItems)
         : renderEmailsTable(remoteItems);
   panel.innerHTML = `${table}${
@@ -689,10 +1029,33 @@ async function loadRemotePanel(container, { append = false } = {}) {
   if (!panel) return;
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  if (tab === 'catalog') {
+    panel.innerHTML = renderCatalogPanel();
+    return;
+  }
   if (tab === 'pricing') {
     const priced = await fetchAdminPricing();
     if (tab !== activeAdminTab || !panel.isConnected) return;
     panel.innerHTML = priced.ok ? renderPricingPanel(priced.data) : `<p class="muted">${escapeHtml(adminErrorMessage(priced))}</p>`;
+    return;
+  }
+  if (tab === 'announcements') {
+    const res = await fetchAdminAnnouncements();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    if (res.ok) adminAnnouncements = Array.isArray(res.data?.items) ? res.data.items : [];
+    panel.innerHTML = res.ok ? renderAnnouncementsPanel(adminAnnouncements) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
+  if (tab === 'settings') {
+    const res = await fetchAdminSettings();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderSettingsPanel(res.data) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
+  if (tab === 'assistant') {
+    const res = await fetchAdminAssistant();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderAssistantPanel(res.data) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
     return;
   }
   const result = await fetchRemotePage(append ? remoteCursor : null);
@@ -704,6 +1067,9 @@ async function loadRemotePanel(container, { append = false } = {}) {
   const items = Array.isArray(result.data?.items) ? result.data.items : [];
   remoteItems = append ? remoteItems.concat(items) : items;
   remoteCursor = result.data?.nextCursor || null;
+  if (tab === 'payments' && result.data?.kpis) adminPayKpis = result.data.kpis;
+  if (tab === 'emails' && result.data?.counts) adminEmailCounts = result.data.counts;
+  if (tab === 'reports') adminReportOpenCount = Number.isFinite(result.data?.openCount) ? result.data.openCount : null;
   paintRemotePanel(panel);
 }
 
@@ -723,8 +1089,109 @@ function bindRemoteAdminPanel(container) {
       loadRemotePanel(container);
     });
   });
+  container.querySelectorAll('[data-pay-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminPayFilters[el.dataset.payFilter] = String(el.value || '');
+      loadRemotePanel(container);
+    });
+  });
+  container.querySelector('#admin-pay-export')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    if (!window.confirm('Exporter les paiements en CSV ? Le fichier contient les emails des élèves et cet export sera enregistré dans le journal.')) return;
+    btn.disabled = true;
+    const res = await downloadAdminPaymentsCsv(adminPayFilters);
+    btn.disabled = false;
+    if (!res.ok) {
+      showToast(adminErrorMessage(res));
+      return;
+    }
+    const url = URL.createObjectURL(res.blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = res.filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast('Export téléchargé (journalisé).');
+  });
+  container.querySelector('#admin-catalog-class')?.addEventListener('change', (e) => {
+    adminCatalogFilter = { classId: e.target.value, subjectId: '' };
+    container.querySelector('#admin-remote-card')?.replaceWith(Object.assign(document.createElement('div'), { innerHTML: renderRemoteTabShell() }).firstElementChild);
+    bindRemoteAdminPanel(container);
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-catalog-subject')?.addEventListener('change', (e) => {
+    adminCatalogFilter.subjectId = e.target.value;
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-report-status')?.addEventListener('change', (e) => {
+    adminReportStatus = e.target.value;
+    loadRemotePanel(container);
+  });
   container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
     adminPassStatus = e.target.value;
+    loadRemotePanel(container);
+  });
+
+  container.querySelectorAll('[data-audit-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminAuditFilters[el.dataset.auditFilter] = String(el.value || '');
+      loadRemotePanel(container);
+    });
+  });
+  panel.addEventListener('submit', async (e) => {
+    const form = e.target instanceof Element ? e.target.closest('#admin-settings-form') : null;
+    if (!form) return;
+    e.preventDefault();
+    const f = new FormData(form);
+    const maintenance = f.get('maintenance') === 'on';
+    if (maintenance && !form.dataset.wasMaintenance && !window.confirm('Activer le mode maintenance ? Les élèves verront un écran d’attente. Cette action est enregistrée dans le journal.')) return;
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const res = await saveAdminSettings({
+      maintenance,
+      supportEmail: String(f.get('supportEmail') || '').trim(),
+      cguUrl: String(f.get('cguUrl') || '').trim(),
+      privacyUrl: String(f.get('privacyUrl') || '').trim()
+    });
+    showToast(res.ok ? 'Paramètres enregistrés.' : adminErrorMessage(res));
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-email-status')?.addEventListener('change', (e) => {
+    adminEmailStatus = e.target.value;
+    loadRemotePanel(container);
+  });
+  panel.addEventListener('submit', async (e) => {
+    const form = e.target instanceof Element ? e.target.closest('#admin-ann-form') : null;
+    if (!form) return;
+    e.preventDefault();
+    const f = new FormData(form);
+    const iso = (v) => (v ? new Date(String(v)).toISOString() : null);
+    const payload = {
+      title: String(f.get('title') || '').trim(),
+      message: String(f.get('message') || '').trim(),
+      linkUrl: String(f.get('linkUrl') || '').trim() || null,
+      audience: String(f.get('audience') || 'ALL'),
+      endsAt: iso(f.get('endsAt')),
+      isActive: f.get('isActive') === 'on'
+    };
+    const start = iso(f.get('startsAt'));
+    if (start) payload.startsAt = start;
+    if (!payload.title || !payload.message) {
+      showToast('Titre et message obligatoires.');
+      return;
+    }
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const res = await saveAdminAnnouncement(adminAnnouncementEditing?.id || '', payload);
+    if (btn) btn.disabled = false;
+    if (!res.ok) {
+      showToast(adminErrorMessage(res));
+      return;
+    }
+    showToast(adminAnnouncementEditing ? 'Annonce modifiée.' : 'Annonce publiée.');
+    adminAnnouncementEditing = null;
     loadRemotePanel(container);
   });
 
@@ -734,6 +1201,57 @@ function bindRemoteAdminPanel(container) {
     if (target.closest('#admin-remote-more')) {
       target.closest('#admin-remote-more').disabled = true;
       loadRemotePanel(container, { append: true });
+      return;
+    }
+    const retryBtn = target.closest('[data-email-retry]');
+    if (retryBtn) {
+      if (!window.confirm('Relancer cet email abandonné ? Il sera renvoyé au destinataire.')) return;
+      retryBtn.disabled = true;
+      const res = await retryAdminEmail(retryBtn.dataset.emailRetry);
+      showToast(res.ok ? 'Email remis en file.' : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const annEdit = target.closest('[data-ann-edit]');
+    if (annEdit) {
+      adminAnnouncementEditing = adminAnnouncements.find((a) => a.id === annEdit.dataset.annEdit) || null;
+      loadRemotePanel(container);
+      return;
+    }
+    if (target.closest('[data-ann-cancel]')) {
+      adminAnnouncementEditing = null;
+      loadRemotePanel(container);
+      return;
+    }
+    const annToggle = target.closest('[data-ann-toggle]');
+    if (annToggle) {
+      const item = adminAnnouncements.find((a) => a.id === annToggle.dataset.annToggle);
+      if (!item) return;
+      annToggle.disabled = true;
+      const res = await saveAdminAnnouncement(item.id, { isActive: !item.isActive });
+      showToast(res.ok ? (item.isActive ? 'Annonce désactivée.' : 'Annonce activée.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const aiBtn = target.closest('[data-assistant-set]');
+    if (aiBtn) {
+      const off = aiBtn.dataset.assistantSet === 'off';
+      const question = off
+        ? 'Suspendre l’assistant pour tous les élèves ? Ils seront prévenus que l’assistant est suspendu, jusqu’à ce que tu le rétablisses. Cette action est enregistrée dans le journal.'
+        : 'Rétablir l’assistant pour les élèves ayant un Pass ? Cette action est enregistrée dans le journal.';
+      if (!window.confirm(question)) return;
+      aiBtn.disabled = true;
+      const res = await setAdminAssistantEnabled(!off);
+      showToast(res.ok ? (off ? 'Assistant suspendu.' : 'Assistant rétabli.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const reportBtn = target.closest('[data-report-set]');
+    if (reportBtn) {
+      reportBtn.disabled = true;
+      const res = await updateAdminReport(reportBtn.dataset.reportId, { status: reportBtn.dataset.reportSet });
+      showToast(res.ok ? `Statut : ${REPORT_STATUS_LABELS[reportBtn.dataset.reportSet]}.` : adminErrorMessage(res));
+      loadRemotePanel(container);
       return;
     }
     const ficheBtn = target.closest('[data-user-fiche]');

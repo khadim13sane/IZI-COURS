@@ -7,7 +7,8 @@ import { renderBottomNav } from './components/bottomNav.js';
 import { renderClassSidebarShell, bindClassSidebar } from './components/classSidebar.js';
 import { renderBackToTop, bindBackToTop } from './components/backToTop.js';
 import { renderOnboardingModal, bindOnboardingModal } from './components/onboardingModal.js';
-import { renderAuthModal, bindAuthModal } from './components/authModal.js';
+import { renderAuthModal, bindAuthModal, authPageUrl } from './components/authModal.js';
+import { getSiteSettings, loadSiteSettings } from './lib/siteSettings.js';
 import {
   renderPassPaywallModal,
   bindPassPaywallModal,
@@ -146,6 +147,7 @@ function renderFooter() {
               <li><a href="#/" data-social="YouTube">YouTube Daraji (démo)</a></li>
               <li><a href="#/" data-social="Instagram">Instagram @daraji.sn (démo)</a></li>
               <li><a href="#/" data-legal="mentions">Mentions légales &amp; confidentialité</a></li>
+              ${renderSiteSettingsLinks()}
             </ul>
           </div>
         </div>
@@ -159,6 +161,41 @@ function renderFooter() {
       </div>
     </footer>
   `;
+}
+
+function escAttr(value) {
+  return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/** CGU, confidentialité et email de support renseignés par l'administration (rien s'ils sont vides). */
+function renderSiteSettingsLinks() {
+  const { cguUrl, privacyUrl, supportEmail } = getSiteSettings();
+  const link = (url, label) =>
+    url ? `<li><a href="${escAttr(url)}" ${url.startsWith('#') ? '' : 'target="_blank" rel="noopener noreferrer"'}>${label}</a></li>` : '';
+  return `${link(cguUrl, 'Conditions d’utilisation')}${link(privacyUrl, 'Politique de confidentialité')}${
+    supportEmail ? `<li><a href="mailto:${escAttr(supportEmail)}">Contacter le support</a></li>` : ''
+  }`;
+}
+
+/** Mode maintenance : écran d'attente pour les élèves ; les administrateurs gardent l'accès. */
+function renderMaintenanceOverlay() {
+  document.getElementById('maintenance-overlay')?.remove();
+  const { maintenance, supportEmail } = getSiteSettings();
+  if (!maintenance || isAdminMode()) return;
+  const overlay = document.createElement('div');
+  overlay.id = 'maintenance-overlay';
+  overlay.setAttribute('role', 'alertdialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-labelledby', 'maintenance-title');
+  overlay.style.cssText =
+    'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:1.5rem;background:var(--color-bg,#fff);text-align:center;';
+  overlay.innerHTML = `<div style="max-width:28rem;">
+    <h1 id="maintenance-title" style="font-size:1.5rem;margin:0 0 0.75rem;">DaradjiSN est en maintenance</h1>
+    <p style="margin:0 0 1rem;">Nous améliorons la plateforme. Reviens dans quelques instants : tes progrès sont conservés.</p>
+    ${supportEmail ? `<p style="margin:0 0 1rem;"><a href="mailto:${escAttr(supportEmail)}">${escAttr(supportEmail)}</a></p>` : ''}
+    <p style="margin:0;"><a class="btn btn-outline btn-sm" href="${escAttr(authPageUrl())}">Accès administrateur</a></p>
+  </div>`;
+  document.body.appendChild(overlay);
 }
 
 function navigate(hash) {
@@ -422,6 +459,7 @@ function renderApp() {
     });
   });
 
+  renderMaintenanceOverlay();
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
@@ -518,6 +556,12 @@ function bootApp() {
       }
       if (paymentReturnStatus) return confirmPassAfterPayment(paymentReturnStatus);
       return null;
+    })
+    .catch(() => null);
+  // Réglages du site (maintenance, support, liens légaux) : on redessine s'ils ont changé.
+  loadSiteSettings()
+    .then((changed) => {
+      if (changed) renderApp();
     })
     .catch(() => null);
   // « À la une » : servi par izikit ; on redessine l'accueil quand les cartes arrivent.

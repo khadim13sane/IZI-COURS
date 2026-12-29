@@ -118,6 +118,17 @@ describe('GET /api/admin/audit-log [Wave 1]', () => {
     expect(decoded?.createdAt.toISOString()).toBe('2026-05-02T00:00:00.000Z');
   });
 
+  it('GET ajoute l’email de l’acteur (null si compte introuvable)', async () => {
+    prismaMock.adminAction.findMany.mockResolvedValue([
+      row({ id: 'a-1', actorId: 'u-1' }),
+      row({ id: 'a-2', actorId: 'u-gone' }),
+    ] as never);
+    prismaMock.user.findMany.mockResolvedValue([{ id: 'u-1', email: 'x@test.local' }] as never);
+    const body = await (await GET(makeGet('http://test/api/admin/audit-log'))).json();
+    expect(body.items[0].actorEmail).toBe('x@test.local');
+    expect(body.items[1].actorEmail).toBeNull();
+  });
+
   it('GET filters by ?actor (exact actorId match)', async () => {
     prismaMock.adminAction.findMany.mockResolvedValue([] as never);
     await GET(makeGet('http://test/api/admin/audit-log?actor=admin-7'));

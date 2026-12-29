@@ -500,6 +500,9 @@ const ADMIN_ERROR_MESSAGES = {
   PLAN_CHANGED: 'Un autre administrateur a modifié ce tarif. Recharge l’onglet puis recommence.',
   VALIDATION_FAILED: 'Valeur refusée : prix de 100 à 1 000 000 F, durée de 1 à 730 jours.',
   NOT_FOUND: 'Introuvable.',
+  EMAIL_NOT_CONFIGURED: 'L’envoi d’emails n’est pas configuré sur le serveur.',
+  NOT_RETRYABLE: 'Seuls les emails abandonnés peuvent être relancés.',
+  AUDIT_FAILED: 'L’export n’a pas pu être enregistré dans le journal : rien n’a été exporté.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -509,11 +512,13 @@ function adminResult(res) {
   let error = typeof res.data?.error === 'string' ? res.data.error : 'REQUEST_FAILED';
   if (res.status === 403 && !ADMIN_ERROR_MESSAGES[error]) error = 'ADMIN_REQUIRED';
   if (res.status === 429) error = 'RATE_LIMITED';
-  return { ok: false, status: res.status, error };
+  const message = typeof res.data?.message === 'string' ? res.data.message : '';
+  return { ok: false, status: res.status, error, message };
 }
 
 /** Message en français pour un résultat d'administration en échec. */
 export function adminErrorMessage(result) {
+  if (result?.error === 'VALIDATION_FAILED' && result.message) return result.message;
   return ADMIN_ERROR_MESSAGES[result?.error] || 'L’action a échoué. Réessaie.';
 }
 
@@ -551,6 +556,108 @@ export async function setAdminUserRole(id, role) {
   return adminResult(
     await apiFetch(`/api/admin/users/${encodeURIComponent(id)}/role`, { method: 'PATCH', body: { role } })
   );
+}
+
+/** Un élève signale une erreur de contenu. kind : lesson | td | annale | quiz | other. */
+export async function sendContentReport({ kind, targetId, targetLabel, message }) {
+  const res = await apiFetch('/api/daraji/reports', {
+    method: 'POST',
+    body: { kind, targetId, targetLabel: String(targetLabel || '').slice(0, 200), message }
+  });
+  if (res?.ok) return { ok: true };
+  if (res?.status === 429) return { ok: false, message: 'Tu as déjà envoyé beaucoup de signalements aujourd’hui. Réessaie demain.' };
+  if (res?.status === 401) return { ok: false, message: 'Connecte-toi pour signaler une erreur.' };
+  return { ok: false };
+}
+
+/** Signalements à traiter. status : NEW | IN_PROGRESS | FIXED (vide = tous). */
+export async function fetchAdminReports({ cursor, status } = {}) {
+  return adminResult(await apiFetch(`/api/admin/reports${adminQuery({ cursor, status })}`));
+}
+
+/** Annonces en cours pour le visiteur (bandeau de l'accueil). Jamais d'erreur visible : liste vide. */
+export async function fetchAnnouncements() {
+  const res = await apiFetch('/api/daraji/announcements');
+  return res.ok && Array.isArray(res.data?.items) ? res.data.items : [];
+}
+
+export async function fetchAdminAnnouncements() {
+  return adminResult(await apiFetch('/api/admin/announcements'));
+}
+
+/** Crée (id vide) ou modifie une annonce. */
+export async function saveAdminAnnouncement(id, payload) {
+  return adminResult(
+    await apiFetch(id ? `/api/admin/announcements/${encodeURIComponent(id)}` : '/api/admin/announcements', {
+      method: id ? 'PATCH' : 'POST',
+      body: payload
+    })
+  );
+}
+
+/** Relance un email abandonné (DEAD). */
+export async function retryAdminEmail(id) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(await apiFetch(`/api/admin/email-queue/${encodeURIComponent(id)}/retry`, { method: 'POST', body: {} }));
+}
+
+/** Usage de l'Assistant (compteurs seulement), fournisseur configuré et interrupteur. */
+export async function fetchAdminAssistant() {
+  return adminResult(await apiFetch('/api/admin/assistant'));
+}
+
+/** Coupe ou rétablit l'Assistant pour tous les élèves (SUPERADMIN, journalisé). */
+export async function setAdminAssistantEnabled(enabled) {
+  return adminResult(await apiFetch('/api/admin/assistant', { method: 'PATCH', body: { enabled: Boolean(enabled) } }));
+}
+
+/** Journal des actions d'administration (lecture seule). days : 1 | 7 | 30. */
+export async function fetchAdminAudit({ cursor, action, targetType, days } = {}) {
+  const since = days ? new Date(Date.now() - Number(days) * 86400000).toISOString() : '';
+  return adminResult(await apiFetch(`/api/admin/audit-log${adminQuery({ cursor, action, targetType, since, limit: 30 })}`));
+}
+
+/** Réglages publics du site (maintenance, support, liens légaux). Null si le serveur ne répond pas. */
+export async function fetchSiteSettings() {
+  const res = await apiFetch('/api/daraji/settings');
+  return res.ok && res.data && typeof res.data === 'object' ? res.data : null;
+}
+
+export async function fetchAdminSettings() {
+  return adminResult(await apiFetch('/api/admin/settings'));
+}
+
+/** changes : { maintenance?, supportEmail?, cguUrl?, privacyUrl? } (SUPERADMIN, journalisé). */
+export async function saveAdminSettings(changes) {
+  return adminResult(await apiFetch('/api/admin/settings', { method: 'PATCH', body: changes }));
+}
+
+/** changes : { status?, priority? }. */
+export async function updateAdminReport(id, changes) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(await apiFetch(`/api/admin/reports/${encodeURIComponent(id)}`, { method: 'PATCH', body: changes }));
+}
+
+/** Paiements et revenus. status : PAID | PENDING | FAILED | CANCELED | ACTIVE | EXPIRED ; days : 7 | 30 | 90. */
+export async function fetchAdminPayments({ cursor, status, plan, days } = {}) {
+  return adminResult(await apiFetch(`/api/admin/payments${adminQuery({ cursor, status, plan, days })}`));
+}
+
+/** Export CSV (SUPERADMIN, journalisé côté serveur). Renvoie { ok, blob, filename } ou { ok: false, error }. */
+export async function downloadAdminPaymentsCsv({ status, plan, days } = {}) {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/payments/export${adminQuery({ status, plan, days })}`, { credentials: 'include' });
+    if (!res.ok) {
+      const body = await res.json().catch(() => ({}));
+      if (res.status === 403) return { ok: false, error: 'SUPERADMIN_REQUIRED' };
+      if (res.status === 429) return { ok: false, error: 'RATE_LIMITED' };
+      return { ok: false, error: body?.error || 'REQUEST_FAILED' };
+    }
+    const match = /filename="([^"]+)"/.exec(res.headers.get('content-disposition') || '');
+    return { ok: true, blob: await res.blob(), filename: match?.[1] || 'paiements.csv' };
+  } catch {
+    return { ok: false, error: 'REQUEST_FAILED' };
+  }
 }
 
 /** status : 'PENDING' | 'ACTIVE' | 'CANCELED' | 'EXPIRED' (vide = tous). */
