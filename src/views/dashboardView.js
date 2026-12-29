@@ -129,43 +129,8 @@ export function renderDashboardView(store) {
   const passActive = isCloudPassActive() || isAdminBypassActive();
   const renewal = getPassRenewalInfo();
 
-  const navItems = [
-    ['school', '#/compte', 'Accueil', true],
-    ['book', `#/classe/${encodeURIComponent(cls.id)}`, 'Cours'],
-    [
-      'checkSquare',
-      mission ? `#/lecon/${encodeURIComponent(mission.lesson.id)}?vue=quiz` : `#/classe/${encodeURIComponent(cls.id)}`,
-      'Quiz'
-    ],
-    ['books', annalesHref, 'Annales'],
-    ['star', '#/tarifs', 'Pass Daradji'],
-    ['user', '#/compte?vue=parametres', 'Mon profil']
-  ];
-
-  const fullName = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || firstName;
-
   return `
     <div class="dash">
-      <aside class="dash-side" aria-label="Espace élève">
-        <nav class="dash-nav">
-          ${navItems
-            .map(
-              ([icon, href, label, active]) =>
-                `<a href="${href}" class="dash-nav-link ${active ? 'is-active' : ''}">${renderIcon(icon, { size: 20 })}<span>${label}</span></a>`
-            )
-            .join('')}
-        </nav>
-        ${
-          countdown
-            ? `<div class="dash-exam"><span>Examen visé</span><strong>${countdown.examName}</strong><b>${countdown.daysLeft}</b><span>jours restants</span></div>`
-            : ''
-        }
-        <a href="#/compte?vue=parametres" class="dash-profile">
-          <span class="dash-avatar" aria-hidden="true">${escapeHtml((firstName || '?').charAt(0).toUpperCase())}</span>
-          <span><strong>${escapeHtml(fullName)}</strong><small>${escapeHtml(cls.name)}</small></span>
-        </a>
-      </aside>
-
       <div class="dash-main">
         <header class="dash-top">
           <div>
@@ -252,6 +217,7 @@ export function renderDashboardView(store) {
             }
           </aside>
         </div>
+        <p class="dash-foot"><a href="#/compte?vue=parametres">Réglages du compte</a></p>
       </div>
     </div>`;
 }
