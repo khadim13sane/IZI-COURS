@@ -497,6 +497,9 @@ const ADMIN_ERROR_MESSAGES = {
   NOT_RECONCILABLE: 'Ce Pass est annulé ou expiré : il ne peut pas être rouvert.',
   NO_SESSION: 'Aucune session Moneriz n’existe pour cette tentative.',
   PAYMENTS_DISABLED: 'Moneriz n’est pas configuré.',
+  PLAN_CHANGED: 'Un autre administrateur a modifié ce tarif. Recharge l’onglet puis recommence.',
+  VALIDATION_FAILED: 'Valeur refusée : prix de 100 à 1 000 000 F, durée de 1 à 730 jours.',
+  NOT_FOUND: 'Introuvable.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -547,6 +550,38 @@ export async function setAdminUserRole(id, role) {
 /** status : 'PENDING' | 'ACTIVE' | 'CANCELED' | 'EXPIRED' (vide = tous). */
 export async function fetchAdminSubscriptions({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/subscriptions${adminQuery({ cursor, status })}`));
+}
+
+/** Tarifs du Pass (toutes les formules, actives ou non) et derniers changements de prix. */
+export async function fetchAdminPricing() {
+  return adminResult(await apiFetch('/api/admin/pricing'));
+}
+
+/**
+ * Modifie une formule (réservé super-administrateur). `version` est celle qu'on a lue :
+ * le serveur refuse si un autre admin a modifié la formule entre-temps.
+ */
+export async function updateAdminPricing(id, version, changes) {
+  if (!id || !Number.isInteger(version) || !changes || typeof changes !== 'object') {
+    return { ok: false, error: 'REQUEST_FAILED' };
+  }
+  return adminResult(
+    await apiFetch(`/api/admin/pricing/${encodeURIComponent(id)}`, {
+      method: 'PATCH',
+      body: { version, ...changes }
+    })
+  );
+}
+
+/**
+ * Formules du Pass affichées à l'élève (prix lus en base). Renvoie null si le serveur ne
+ * répond pas : la page garde alors ses prix par défaut.
+ * @returns {Promise<Array<{id:string,label:string,priceFcfa:number,days:number,badge:string|null}>|null>}
+ */
+export async function fetchPassPlans() {
+  const res = await apiFetch('/api/daraji/pricing');
+  if (!res.ok || !Array.isArray(res.data?.plans)) return null;
+  return res.data.plans;
 }
 
 /**
@@ -753,7 +788,8 @@ const CHECKOUT_ERROR_MESSAGES = {
   PAYMENT_INIT_FAILED: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.',
   CHECKOUT_RESULT_UNKNOWN: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
   PAYMENT_PROCESSING: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
-  INVALID_PLAN: 'Formule inconnue.'
+  INVALID_PLAN: 'Formule inconnue.',
+  PLAN_UNAVAILABLE: 'Cette formule n’est plus proposée. Recharge la page.'
 };
 
 /** Message en français pour un échec de startPassCheckout. */

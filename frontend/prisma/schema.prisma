@@ -515,3 +515,35 @@ model AssignmentSubmission {
 
   @@index([assignmentId, submittedAt])
 }
+
+// Tarifs du Pass Daraji, lus en base à la création de chaque paiement. Le prix et la durée
+// payés sont ensuite figés sur la Subscription : modifier un tarif ne touche pas aux anciens achats.
+model PricingPlan {
+  id           String           @id @default(cuid())
+  code         String           @unique // MONTHLY | QUARTERLY | ANNUAL
+  name         String
+  priceFcfa    Int
+  durationDays Int
+  badge        String?
+  benefits     String[]
+  active       Boolean          @default(true)
+  // Verrou optimiste : une modification doit citer la version qu'elle a lue.
+  version      Int              @default(1)
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  history      PricingHistory[]
+}
+
+model PricingHistory {
+  id              String      @id @default(cuid())
+  planId          String
+  plan            PricingPlan @relation(fields: [planId], references: [id], onDelete: Restrict)
+  oldPriceFcfa    Int
+  newPriceFcfa    Int
+  oldDurationDays Int
+  newDurationDays Int
+  changedById     String
+  createdAt       DateTime    @default(now())
+
+  @@index([planId, createdAt])
+}

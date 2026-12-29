@@ -176,6 +176,8 @@ describe.skipIf(!enabled)('Moneriz de bout en bout (base locale, faux Moneriz)',
     await prisma.notification.deleteMany();
     await prisma.webhookLog.deleteMany();
     await prisma.subscription.deleteMany();
+    await prisma.pricingHistory.deleteMany();
+    await prisma.pricingPlan.deleteMany();
     await prisma.user.deleteMany();
     const u = await prisma.user.create({
       data: { email: 'eleve-test@example.org', firstName: 'Awa', lastName: 'Diop' },
@@ -424,5 +426,52 @@ describe.skipIf(!enabled)('Moneriz de bout en bout (base locale, faux Moneriz)',
     await send(event('payment.succeeded', sub));
     const after = await prisma.subscription.findUniqueOrThrow({ where: { id: sub.id } });
     expect((after.currentPeriodEnd.getTime() - after.currentPeriodStart.getTime()) / DAY).toBe(90);
+  });
+
+  it('23. un changement de tarif ne touche que les paiements créés ensuite', async () => {
+    await prisma.pricingPlan.create({
+      data: { id: 'pp1', code: 'MONTHLY', name: 'Pass mensuel', priceFcfa: 2000, durationDays: 30 },
+    });
+    const first = await buy();
+    expect(first.status).toBe(200);
+    const old = await prisma.subscription.findFirstOrThrow();
+    expect(old).toMatchObject({ amountFcfa: 2000, durationDays: 30 });
+    // L'admin change le tarif : l'achat déjà enregistré garde son prix et sa durée.
+    await prisma.pricingPlan.update({
+      where: { code: 'MONTHLY' },
+      data: { priceFcfa: 2500, durationDays: 31, version: { increment: 1 } },
+    });
+    const same = await prisma.subscription.findUniqueOrThrow({ where: { id: old.id } });
+    expect(same).toMatchObject({ amountFcfa: 2000, durationDays: 30 });
+    // Son webhook (au prix d'origine) active toujours le Pass pour 30 jours.
+    expect((await send(event('payment.succeeded', old))).status).toBe(204);
+    const done = await prisma.subscription.findUniqueOrThrow({ where: { id: old.id } });
+    expect(done.status).toBe('ACTIVE');
+    expect((done.currentPeriodEnd.getTime() - done.currentPeriodStart.getTime()) / DAY).toBe(30);
+    // Un nouvel achat (renouvellement anticipé) est au nouveau prix.
+    await prisma.subscription.update({
+      where: { id: old.id },
+      data: { currentPeriodEnd: new Date(Date.now() + 3 * DAY) },
+    });
+    expect((await buy()).status).toBe(200);
+    const fresh = await prisma.subscription.findFirstOrThrow({ where: { status: 'PENDING' } });
+    expect(fresh).toMatchObject({ amountFcfa: 2500, durationDays: 31 });
+  });
+
+  it('24. une formule désactivée ne peut plus être achetée', async () => {
+    await prisma.pricingPlan.create({
+      data: {
+        id: 'pp1',
+        code: 'MONTHLY',
+        name: 'Pass mensuel',
+        priceFcfa: 2000,
+        durationDays: 30,
+        active: false,
+      },
+    });
+    const res = await buy();
+    expect(res.status).toBe(409);
+    expect(await prisma.subscription.count()).toBe(0);
+    expect(sessionCalls).toBe(0);
   });
 });

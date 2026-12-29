@@ -66,6 +66,40 @@ describe('POST /api/daraji/payments/checkout', () => {
     expect((await post({ plan: 'MONTHLY' })).status).toBe(401);
   });
 
+  it('facture le prix lu en base, pas celui du navigateur', async () => {
+    prismaMock.pricingPlan.findUnique.mockResolvedValue({
+      code: 'MONTHLY',
+      name: 'Pass mensuel',
+      priceFcfa: 2500,
+      durationDays: 31,
+      badge: null,
+      benefits: [],
+      active: true,
+    } as never);
+    await post({ plan: 'MONTHLY', amountFcfa: 1 });
+    expect(prismaMock.subscription.create.mock.calls[0]![0].data).toMatchObject({
+      amountFcfa: 2500,
+      durationDays: 31,
+    });
+    expect(mockInit.mock.calls[0]![0]).toMatchObject({ amountFcfa: 2500 });
+  });
+
+  it('refuse une formule désactivée avec 409 PLAN_UNAVAILABLE', async () => {
+    prismaMock.pricingPlan.findUnique.mockResolvedValue({
+      code: 'MONTHLY',
+      name: 'Pass mensuel',
+      priceFcfa: 2000,
+      durationDays: 30,
+      badge: null,
+      benefits: [],
+      active: false,
+    } as never);
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(409);
+    expect((await res.json()).error).toBe('PLAN_UNAVAILABLE');
+    expect(prismaMock.subscription.create).not.toHaveBeenCalled();
+  });
+
   it('rejects an unknown plan with 400', async () => {
     const res = await post({ plan: 'PRO' });
     expect(res.status).toBe(400);

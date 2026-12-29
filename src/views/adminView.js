@@ -8,6 +8,8 @@ import {
   setAdminUserStatus,
   setAdminUserRole,
   fetchAdminSubscriptions,
+  fetchAdminPricing,
+  updateAdminPricing,
   updateAdminSubscription,
   reconcileAdminSubscription,
   fetchAdminEmailQueue,
@@ -21,7 +23,7 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['students', 'passes', 'emails']);
+const REMOTE_TABS = new Set(['students', 'passes', 'pricing', 'emails']);
 let adminUserQuery = '';
 let adminPassStatus = '';
 let remoteItems = [];
@@ -151,6 +153,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
 
@@ -524,6 +527,48 @@ function renderPassesTable(items) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
+const PRICING_NAMES = { MONTHLY: 'Mensuel', QUARTERLY: 'Trimestriel', ANNUAL: 'Annuel' };
+
+/** Tarifs du Pass : lecture pour un admin, modification pour un super-admin. */
+function renderPricingPanel(data) {
+  const canEdit = getCurrentUser()?.role === 'SUPERADMIN';
+  const plans = Array.isArray(data?.plans) ? data.plans : [];
+  const history = Array.isArray(data?.history) ? data.history : [];
+  const rows = plans
+    .map((p) => {
+      const id = escapeHtml(p.id);
+      const dis = canEdit ? '' : ' disabled';
+      return `<tr data-pricing-row="${id}" data-version="${Number(p.version)}">
+        <td><strong>${escapeHtml(PRICING_NAMES[p.code] || p.code)}</strong></td>
+        <td><input class="input" type="number" min="100" max="1000000" step="1" inputmode="numeric" data-field="priceFcfa" data-initial="${Number(p.priceFcfa)}" value="${Number(p.priceFcfa)}" aria-label="Prix en francs CFA, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:7.5rem;"${dis} /> F</td>
+        <td><input class="input" type="number" min="1" max="730" step="1" inputmode="numeric" data-field="durationDays" data-initial="${Number(p.durationDays)}" value="${Number(p.durationDays)}" aria-label="Durée en jours, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:5.5rem;"${dis} /> j</td>
+        <td><input class="input" type="text" maxlength="30" data-field="badge" data-initial="${escapeHtml(p.badge || '')}" value="${escapeHtml(p.badge || '')}" aria-label="Étiquette, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:7rem;"${dis} /></td>
+        <td><label class="cluster" style="gap:0.35rem;"><input type="checkbox" data-field="active" data-initial="${p.active ? '1' : '0'}" ${p.active ? 'checked' : ''}${dis} /> Proposée</label></td>
+        <td>${canEdit ? `<button type="button" class="btn btn-primary btn-sm" data-pricing-save="${id}">Enregistrer</button>` : ''}</td>
+      </tr>`;
+    })
+    .join('');
+  const hist = history.length
+    ? `<h3 style="margin-top:1rem;">Derniers changements de prix</h3>
+       <div class="table-wrap"><table class="data-table">
+         <thead><tr><th>Formule</th><th>Avant</th><th>Après</th><th>Date</th></tr></thead>
+         <tbody>${history
+           .map(
+             (h) => `<tr><td>${escapeHtml(PRICING_NAMES[h.plan?.code] || h.plan?.code || '')}</td>
+               <td>${Number(h.oldPriceFcfa).toLocaleString('fr-FR')} F · ${Number(h.oldDurationDays)} j</td>
+               <td>${Number(h.newPriceFcfa).toLocaleString('fr-FR')} F · ${Number(h.newDurationDays)} j</td>
+               <td>${escapeHtml(new Date(h.createdAt).toLocaleString('fr-FR'))}</td></tr>`
+           )
+           .join('')}</tbody></table></div>`
+    : '';
+  return `<p class="muted">Le prix et la durée valent pour les paiements créés après l’enregistrement. Les Pass déjà payés ne changent pas.${
+    canEdit ? '' : ' Seul un super-administrateur peut modifier les tarifs.'
+  }</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>Formule</th><th>Prix</th><th>Durée</th><th>Étiquette</th><th>Statut</th><th></th></tr></thead>
+      <tbody>${rows}</tbody></table></div>${hist}`;
+}
+
 function renderEmailsTable(items) {
   if (!items.length) return '<p class="muted">Aucun email dans la file.</p>';
   const rows = items
@@ -566,6 +611,12 @@ async function loadRemotePanel(container, { append = false } = {}) {
   if (!panel) return;
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  if (tab === 'pricing') {
+    const priced = await fetchAdminPricing();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = priced.ok ? renderPricingPanel(priced.data) : `<p class="muted">${escapeHtml(adminErrorMessage(priced))}</p>`;
+    return;
+  }
   const result = await fetchRemotePage(append ? remoteCursor : null);
   if (tab !== activeAdminTab || !panel.isConnected) return;
   if (!result.ok) {
@@ -608,6 +659,34 @@ function bindRemoteAdminPanel(container) {
       statusBtn.disabled = true;
       const res = await setAdminUserStatus(statusBtn.dataset.userId, next);
       showToast(res.ok ? (next === 'SUSPENDED' ? 'Compte suspendu.' : 'Compte réactivé.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const priceBtn = target.closest('[data-pricing-save]');
+    if (priceBtn) {
+      const row = priceBtn.closest('[data-pricing-row]');
+      if (!row) return;
+      const changes = {};
+      let priceText = '';
+      row.querySelectorAll('[data-field]').forEach((input) => {
+        const field = input.dataset.field;
+        if (field === 'active') {
+          if ((input.checked ? '1' : '0') !== input.dataset.initial) changes.active = input.checked;
+        } else if (field === 'badge') {
+          if (input.value.trim() !== input.dataset.initial) changes.badge = input.value.trim() || null;
+        } else if (input.value !== input.dataset.initial) {
+          changes[field] = Number(input.value);
+          if (field === 'priceFcfa') priceText = ` Nouveau prix : ${Number(input.value).toLocaleString('fr-FR')} F.`;
+        }
+      });
+      if (!Object.keys(changes).length) {
+        showToast('Aucun changement à enregistrer.');
+        return;
+      }
+      if (!window.confirm(`Enregistrer ce tarif ?${priceText} Il vaudra pour les prochains paiements ; les Pass déjà payés ne changent pas.`)) return;
+      priceBtn.disabled = true;
+      const res = await updateAdminPricing(row.dataset.pricingRow, Number(row.dataset.version), changes);
+      showToast(res.ok ? 'Tarif enregistré (journalisé).' : adminErrorMessage(res));
       loadRemotePanel(container);
       return;
     }
