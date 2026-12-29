@@ -492,6 +492,11 @@ const ADMIN_ERROR_MESSAGES = {
   LAST_SUPERADMIN: 'Impossible de retirer le dernier super-administrateur.',
   USER_NOT_FOUND: 'Compte introuvable.',
   SUBSCRIPTION_NOT_FOUND: 'Pass introuvable.',
+  REASON_REQUIRED: 'Un motif d’au moins 10 caractères est obligatoire.',
+  NOT_MONERIZ: 'Ce Pass n’a pas été payé par Moneriz.',
+  NOT_RECONCILABLE: 'Ce Pass est annulé ou expiré : il ne peut pas être rouvert.',
+  NO_SESSION: 'Aucune session Moneriz n’existe pour cette tentative.',
+  PAYMENTS_DISABLED: 'Moneriz n’est pas configuré.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -544,12 +549,28 @@ export async function fetchAdminSubscriptions({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/subscriptions${adminQuery({ cursor, status })}`));
 }
 
-/** action : 'activate' | 'cancel'. */
-export async function updateAdminSubscription(id, action) {
+/**
+ * action : 'activate' | 'cancel'. L'activation manuelle (sans paiement confirmé) est
+ * réservée au super-administrateur et exige un motif ; le serveur le revérifie.
+ */
+export async function updateAdminSubscription(id, action, reason = '') {
   const status = action === 'activate' ? 'ACTIVE' : action === 'cancel' ? 'CANCELED' : null;
   if (!id || !status) return { ok: false, error: 'REQUEST_FAILED' };
+  const body = status === 'ACTIVE' ? { status, reason: String(reason || '').trim() } : { status };
   return adminResult(
-    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}`, { method: 'PATCH', body: { status } })
+    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}`, { method: 'PATCH', body })
+  );
+}
+
+/**
+ * « Rapprocher avec Moneriz » : izikit lit la session de paiement chez Moneriz et active
+ * le Pass seulement si elle est payée. Résultat : data.outcome (activated, open, processing,
+ * closed, invalid, unknown).
+ */
+export async function reconcileAdminSubscription(id) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}/reconcile`, { method: 'POST', body: {} })
   );
 }
 

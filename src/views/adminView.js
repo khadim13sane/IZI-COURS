@@ -9,6 +9,7 @@ import {
   setAdminUserRole,
   fetchAdminSubscriptions,
   updateAdminSubscription,
+  reconcileAdminSubscription,
   fetchAdminEmailQueue,
   adminErrorMessage,
   fetchCloudAdminStats,
@@ -417,7 +418,16 @@ function displayName(u) {
 }
 
 const USER_STATUS_LABELS = { ACTIVE: 'Actif', SUSPENDED: 'Suspendu' };
-const PASS_STATUS_LABELS = { PENDING: 'En attente', ACTIVE: 'Actif', CANCELED: 'Annulé', EXPIRED: 'Expiré' };
+const PASS_STATUS_LABELS = { PENDING: 'En attente', ACTIVE: 'Actif', CANCELED: 'Annulé', EXPIRED: 'Expiré', FAILED: 'Échoué' };
+const RECONCILE_MESSAGES = {
+  activated: 'Paiement confirmé chez Moneriz : Pass activé.',
+  open: 'Le paiement n’a pas encore été effectué chez Moneriz.',
+  processing: 'Paiement en cours de confirmation chez Moneriz. Réessaie dans quelques minutes.',
+  closed: 'La session de paiement est fermée (expirée, annulée ou échouée).',
+  invalid: 'La session ne correspond pas à ce Pass : rien n’a été activé.',
+  unknown: 'Moneriz ne répond pas. Réessaie dans un instant.'
+};
+const MIN_MANUAL_REASON = 10;
 const EMAIL_STATUS_LABELS = { PENDING: 'En attente', SENT: 'Envoyé', FAILED: 'Échec', DEAD: 'Abandonné' };
 const ROLE_LABELS = { USER: 'Élève', ADMIN: 'Admin', SUPERADMIN: 'Super-admin' };
 
@@ -484,11 +494,17 @@ function renderUsersTable(items) {
 
 function renderPassesTable(items) {
   if (!items.length) return '<p class="muted">Aucun Pass pour ce filtre.</p>';
+  const isSuperAdmin = getCurrentUser()?.role === 'SUPERADMIN';
   const rows = items
     .map((sub) => {
       const actions = [];
-      if (sub.status !== 'ACTIVE') {
-        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="activate" data-pass-id="${escapeHtml(sub.id)}">Activer</button>`);
+      // Un paiement Moneriz en attente ou échoué se rapproche : izikit lit la session chez Moneriz.
+      if (sub.provider === 'moneriz' && sub.checkoutSessionId && (sub.status === 'PENDING' || sub.status === 'FAILED')) {
+        actions.push(`<button type="button" class="btn btn-primary btn-sm" data-pass-action="reconcile" data-pass-id="${escapeHtml(sub.id)}">Rapprocher avec Moneriz</button>`);
+      }
+      // Activation sans paiement confirmé : super-administrateur seulement, avec un motif.
+      if (isSuperAdmin && sub.status !== 'ACTIVE') {
+        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="activate" data-pass-id="${escapeHtml(sub.id)}">Activer à la main</button>`);
       }
       if (sub.status === 'ACTIVE' || sub.status === 'PENDING') {
         actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="cancel" data-pass-id="${escapeHtml(sub.id)}">Annuler</button>`);
@@ -598,11 +614,28 @@ function bindRemoteAdminPanel(container) {
     const passBtn = target.closest('[data-pass-action]');
     if (passBtn) {
       const action = passBtn.dataset.passAction;
-      const question = action === 'cancel' ? 'Annuler ce Pass ? L’élève perd l’accès immédiatement.' : 'Activer ce Pass sans paiement confirmé ?';
-      if (!window.confirm(question)) return;
+      if (action === 'reconcile') {
+        passBtn.disabled = true;
+        const res = await reconcileAdminSubscription(passBtn.dataset.passId);
+        showToast(res.ok ? RECONCILE_MESSAGES[res.data?.outcome] || 'Rapprochement terminé.' : adminErrorMessage(res));
+        loadRemotePanel(container);
+        return;
+      }
+      let reason = '';
+      if (action === 'activate') {
+        const typed = window.prompt('Activer ce Pass SANS paiement confirmé par Moneriz.\nMotif obligatoire (il sera gardé dans le journal) :');
+        if (typed === null) return;
+        reason = typed.trim();
+        if (reason.length < MIN_MANUAL_REASON) {
+          showToast(`Motif trop court (${MIN_MANUAL_REASON} caractères minimum). Rien n’a été activé.`);
+          return;
+        }
+      } else if (!window.confirm('Annuler ce Pass ? L’élève perd l’accès immédiatement.')) {
+        return;
+      }
       passBtn.disabled = true;
-      const res = await updateAdminSubscription(passBtn.dataset.passId, action);
-      showToast(res.ok ? (action === 'cancel' ? 'Pass annulé.' : 'Pass activé.') : adminErrorMessage(res));
+      const res = await updateAdminSubscription(passBtn.dataset.passId, action, reason);
+      showToast(res.ok ? (action === 'cancel' ? 'Pass annulé.' : 'Pass activé (journalisé).') : adminErrorMessage(res));
       loadRemotePanel(container);
     }
   });
