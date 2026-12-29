@@ -2,7 +2,7 @@
  * Espace élève : tableau de bord de l'accueil connecté (#/app).
  * Tout vient de l'état local (progression, quiz, examens blancs) : aucune donnée inventée.
  */
-import { realFirstName, realFullName } from '../utils/profileName.js';
+import { displayFirstName, realFirstName, realFullName } from '../utils/profileName.js';
 import { dashIcon } from '../components/dashIcons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
@@ -102,7 +102,7 @@ export function renderDashboardView(store) {
   const profile = state.profile || {};
   const cls = store.getClassById(profile.classId || '3eme') || state.classes[0];
   const subjects = (cls?.subjects || []).map((id) => store.getSubjectById(id)).filter(Boolean);
-  const firstName = getCurrentUser()?.name?.split(' ')[0] || realFirstName(profile);
+  const firstName = displayFirstName(getCurrentUser(), profile);
   const stats = store.getProgressStats(cls.id);
   const streak = store.getStreak();
   const countdown = getExamCountdownInfo(cls.id);

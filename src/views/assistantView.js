@@ -1,4 +1,4 @@
-import { realFirstName } from '../utils/profileName.js';
+import { displayFirstName } from '../utils/profileName.js';
 import {
   buildAssistantContext,
   generateAssistantReply,
@@ -8,7 +8,7 @@ import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { apiFetch } from '../lib/apiClient.js';
-import { isCloudPassActive } from '../lib/cloud.js';
+import { getCurrentUser, isCloudPassActive } from '../lib/cloud.js';
 import { isAdminBypassActive } from './adminView.js';
 import { hasActivePass } from '../lib/passAccess.js';
 
@@ -117,7 +117,7 @@ export function renderAssistantPageView(store, params = {}) {
   }
 
   const { profile } = store.getState();
-  const firstName = realFirstName(profile) || 'Élève';
+  const firstName = displayFirstName(getCurrentUser(), profile) || 'Élève';
   const ctx = buildAssistantContext(store, {
     lessonId: params.lecon || null,
     classId: params.classe || null,

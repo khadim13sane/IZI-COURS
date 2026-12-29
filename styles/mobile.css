@@ -360,7 +360,8 @@
    texte. On se fie au type de pointeur plutôt qu'à la largeur. */
 @media (pointer: coarse) {
   .btn-sm,
-  .dash-btn {
+  .dash-btn,
+  .admin-bar-btn {
     min-height: 44px;
   }
 

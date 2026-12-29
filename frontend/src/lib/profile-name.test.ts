@@ -7,6 +7,10 @@ import { describe, expect, it } from 'vitest';
 interface Mod {
   realFirstName: (profile?: { firstName?: string } | null) => string;
   realFullName: (profile?: { firstName?: string; lastName?: string } | null) => string;
+  displayFirstName: (
+    cloudUser?: { firstName?: string | null; email?: string | null } | null,
+    profile?: { firstName?: string } | null,
+  ) => string;
 }
 
 async function load(): Promise<Mod> {
@@ -43,5 +47,27 @@ describe('realFullName', () => {
     const { realFullName } = await load();
     expect(realFullName({ firstName: 'Moussa', lastName: 'Diop' })).toBe('Moussa Diop');
     expect(realFullName({ firstName: 'Moussa', lastName: '' })).toBe('Moussa');
+  });
+});
+
+describe('displayFirstName', () => {
+  it('connecté : prénom du compte izikit (firstName)', async () => {
+    const { displayFirstName } = await load();
+    expect(displayFirstName({ firstName: 'Aminata', email: 'a@x.sn' }, { firstName: 'Awa' })).toBe(
+      'Aminata',
+    );
+  });
+
+  it('connecté sans prénom : début de l’email, jamais le profil de démonstration', async () => {
+    const { displayFirstName } = await load();
+    expect(displayFirstName({ firstName: '', email: 'moussa@x.sn' }, { firstName: 'Awa' })).toBe(
+      'moussa',
+    );
+  });
+
+  it('invité : prénom réel du profil local, vide pour la démonstration', async () => {
+    const { displayFirstName } = await load();
+    expect(displayFirstName(null, { firstName: 'Fatou' })).toBe('Fatou');
+    expect(displayFirstName(null, { firstName: 'Awa' })).toBe('');
   });
 });

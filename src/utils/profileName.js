@@ -14,3 +14,14 @@ export function realFullName(profile) {
   if (!first) return '';
   return [first, String(profile?.lastName || '').trim()].filter(Boolean).join(' ');
 }
+
+/**
+ * Prénom à afficher. Connecté : prénom du compte (ou début de l'email), jamais le profil de
+ * démonstration ; invité : prénom réel du profil local, sinon ''.
+ */
+export function displayFirstName(cloudUser, profile) {
+  if (cloudUser) {
+    return String(cloudUser.firstName || '').trim() || String(cloudUser.email || '').split('@')[0] || realFirstName(profile);
+  }
+  return realFirstName(profile);
+}

@@ -1,4 +1,4 @@
-import { realFirstName } from '../utils/profileName.js';
+import { displayFirstName } from '../utils/profileName.js';
 import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 import { getCurrentUser } from '../lib/cloud.js';
@@ -44,9 +44,7 @@ export function renderHeader(store, currentRoute, isOnline) {
   const { profile } = store.getState();
   // Connecté : prénom du compte (ou début de l'email) ; invité : prénom du profil local.
   const cloudUser = getCurrentUser();
-  const displayName = cloudUser
-    ? cloudUser.firstName || String(cloudUser.email || '').split('@')[0] || realFirstName(profile)
-    : realFirstName(profile);
+  const displayName = displayFirstName(cloudUser, profile);
   const activeClassHref = `#/classe/${encodeURIComponent(profile.classId || '3eme')}`;
   const isDark = getActiveTheme() === 'dark';
   const bannerHidden = isDemoBannerDismissed();

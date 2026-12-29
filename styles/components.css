@@ -5740,6 +5740,9 @@ body.cs-drawer-locked {
     height: 38px;
     right: 0.65rem;
     bottom: 4.85rem;
+  }
+
+  .back-to-top-btn.is-visible {
     opacity: 0.88;
   }
 }
