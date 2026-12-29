@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers : cours de Mathématiques Terminale | DaradjiSN</title>
+<meta name="description" content="PGCD et algorithme d’Euclide, PPCM et relation operatornamePGCD(a, b) × operatornamePPCM(a, b) = |ab|, théorèmes de Bézout et de Gauss, résolution complète…" />
+<link rel="canonical" href="https://daradjisn.com/cours/terminale/mathematiques/tle-maths-16-arithmetique-bezout-gauss/" />
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+<meta name="theme-color" content="#15173A" />
+<link rel="icon" type="image/svg+xml" href="/assets/logo-daraji.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icone-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icone-180.png" />
+<link rel="manifest" href="/manifest.json" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="DaradjiSN" />
+<meta property="og:locale" content="fr_SN" />
+<meta property="og:title" content="Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers : cours de Mathématiques Terminale | DaradjiSN" />
+<meta property="og:description" content="PGCD et algorithme d’Euclide, PPCM et relation operatornamePGCD(a, b) × operatornamePPCM(a, b) = |ab|, théorèmes de Bézout et de Gauss, résolution complète…" />
+<meta property="og:url" content="https://daradjisn.com/cours/terminale/mathematiques/tle-maths-16-arithmetique-bezout-gauss/" />
+<meta property="og:image" content="https://daradjisn.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="DaradjiSN : réussis ton BFEM et ton Bac au Sénégal" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers : cours de Mathématiques Terminale | DaradjiSN" />
+<meta name="twitter:description" content="PGCD et algorithme d’Euclide, PPCM et relation operatornamePGCD(a, b) × operatornamePPCM(a, b) = |ab|, théorèmes de Bézout et de Gauss, résolution complète…" />
+<meta name="twitter:image" content="https://daradjisn.com/assets/og-image.png" />
+<link rel="stylesheet" href="/cours/seo.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://daradjisn.com/"},{"@type":"ListItem","position":2,"name":"Cours","item":"https://daradjisn.com/cours/"},{"@type":"ListItem","position":3,"name":"Terminale","item":"https://daradjisn.com/cours/terminale/"},{"@type":"ListItem","position":4,"name":"Mathématiques","item":"https://daradjisn.com/cours/terminale/mathematiques/"},{"@type":"ListItem","position":5,"name":"Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers","item":"https://daradjisn.com/cours/terminale/mathematiques/tle-maths-16-arithmetique-bezout-gauss/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers","description":"PGCD et algorithme d’Euclide, PPCM et relation operatornamePGCD(a, b) × operatornamePPCM(a, b) = |ab|, théorèmes de Bézout et de Gauss, résolution complète…","url":"https://daradjisn.com/cours/terminale/mathematiques/tle-maths-16-arithmetique-bezout-gauss/","inLanguage":"fr-SN","educationalLevel":"Terminale","learningResourceType":"Cours","teaches":["Calculer le PGCD de deux entiers par l’algorithme d’Euclide et exploiter la relation entre PGCD et PPCM.","Appliquer le théorème de Bézout (y compris par remontée de l’algorithme d’Euclide) et le théorème de Gauss.","Résoudre complètement dans mathbbZ^2 toute équation diophantienne linéaire ax + by = c (avec vérification de la réciproque).","Utiliser la décomposition en facteurs premiers et le petit théorème de Fermat (a^p-1 equiv 1 pmod p) pour calculer des congruences et démontrer des divisibilités."],"isAccessibleForFree":true,"about":"Mathématiques","provider":{"@type":"Organization","name":"DaradjiSN","url":"https://daradjisn.com"}}</script>
+</head>
+<body>
+<header class="seo-header"><div class="seo-wrap"><a class="seo-brand" href="/">DaradjiSN</a><nav class="seo-nav" aria-label="Rubriques"><a href="/cours/">Cours</a><a href="/td/">TD</a><a href="/annales/">Annales</a></nav><a class="seo-open" href="/">Ouvrir l’application</a></div></header>
+<main class="seo-wrap" id="main">
+<nav class="seo-crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> <span aria-hidden="true">›</span> <a href="/cours/">Cours</a> <span aria-hidden="true">›</span> <a href="/cours/terminale/">Terminale</a> <span aria-hidden="true">›</span> <a href="/cours/terminale/mathematiques/">Mathématiques</a> <span aria-hidden="true">›</span> <span aria-current="page">Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers</span></nav>
+<h1>Arithmétique (2) : PGCD, Bézout, Gauss et nombres premiers</h1>
+<p class="seo-lead">Mathématiques · Terminale · Partie 4 : Arithmétique (Série S1) · 45 min</p>
+<p>PGCD et algorithme d’Euclide, PPCM et relation operatornamePGCD(a, b) × operatornamePPCM(a, b) = |ab|, théorèmes de Bézout et de Gauss, résolution complète des équations diophantiennes ax + by = c, décomposition en facteurs premiers et petit théorème de Fermat.</p>
+<h2>Objectifs du chapitre</h2><ul><li>Calculer le PGCD de deux entiers par l’algorithme d’Euclide et exploiter la relation entre PGCD et PPCM.</li><li>Appliquer le théorème de Bézout (y compris par remontée de l’algorithme d’Euclide) et le théorème de Gauss.</li><li>Résoudre complètement dans mathbbZ^2 toute équation diophantienne linéaire ax + by = c (avec vérification de la réciproque).</li><li>Utiliser la décomposition en facteurs premiers et le petit théorème de Fermat (a^p-1 equiv 1 pmod p) pour calculer des congruences et démontrer des divisibilités.</li></ul>
+<h2>Pré-requis</h2><ul><li>Divisibilité dans mathbbZ, division euclidienne et congruences (Chapitre 15).</li><li>Nombres premiers et multiples/diviseurs.</li><li>Raisonnement par équivalence et double implication (sens direct + réciproque).</li></ul>
+<h2>Plan du cours</h2><ol><li>PGCD, algorithme d’Euclide et PPCM</li><li>Théorèmes de Bézout et de Gauss</li><li>Résolution des équations diophantiennes ax + by = c</li><li>Nombres premiers et petit théorème de Fermat</li></ol>
+<p><a class="seo-cta" href="/#/lecon/tle-maths-16-arithmetique-bezout-gauss">Lire le cours complet, faire les exercices et le quiz</a></p>
+<nav class="seo-pn" aria-label="Chapitres voisins"><a href="/cours/terminale/mathematiques/tle-maths-15-arithmetique-congruences/">← Arithmétique (1) : divisibilité et congruences</a><a href="/cours/terminale/mathematiques/tle-maths-17-espace-vectoriel/">Calculs barycentriques et géométrie dans l’espace →</a></nav>
+</main>
+<footer class="seo-footer"><div class="seo-wrap"><p>DaradjiSN : cours, exercices corrigés, quiz et annales du BFEM et du Baccalauréat pour les élèves du Sénégal, de la 6ème à la Terminale.</p></div></footer>
+</body>
+</html>
