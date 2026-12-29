@@ -78,3 +78,16 @@ export function conversionRate(payers: number, students: number): number | null 
   if (students <= 0) return null;
   return Math.round((payers / students) * 1000) / 10;
 }
+
+/** Nom affiché d'un compte : nom, sinon prénom et nom, sinon email. */
+export function whoOf(u: {
+  name: string | null;
+  firstName: string | null;
+  lastName: string | null;
+  email: string;
+}): string {
+  const name = u.name?.trim();
+  if (name) return name;
+  const full = [u.firstName, u.lastName].filter(Boolean).join(' ').trim();
+  return full || u.email;
+}
