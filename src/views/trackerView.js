@@ -220,8 +220,8 @@ export function renderTrackerView(store) {
                     const verClass = row.verificationStatus === 'Vérifiée' ? 'badge-violet' : 'badge-coral';
                     return `
                       <tr>
-                        <td><a href="#/classe/${encodeURIComponent(row.classId)}"><strong>${escapeHtml(clsName)}</strong></a></td>
-                        <td><a href="#/classe/${encodeURIComponent(row.classId)}/${encodeURIComponent(row.subjectId)}">${escapeHtml(subjName)}</a></td>
+                        <td><a class="table-link" href="#/classe/${encodeURIComponent(row.classId)}"><strong>${escapeHtml(clsName)}</strong></a></td>
+                        <td><a class="table-link" href="#/classe/${encodeURIComponent(row.classId)}/${encodeURIComponent(row.subjectId)}">${escapeHtml(subjName)}</a></td>
                         <td style="font-size:0.86rem;">${escapeHtml(row.series)}</td>
                         <td style="font-size:0.86rem;">
                           <div><strong>${escapeHtml(row.officialDocTitle)}</strong> (${escapeHtml(row.docYear)})</div>
