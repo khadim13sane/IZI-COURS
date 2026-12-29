@@ -154,12 +154,20 @@ describe('renderOverviewPanel', () => {
   });
 
   it('marque la période choisie dans le sélecteur', async () => {
-    const html = (await load())(full(), '7d');
+    const html = (await load())({ ...full(), period: '7d' }, '7d');
     expect(html).toMatch(/<option value="7d" selected>/);
   });
 
   it("n'affiche aucun chiffre sans donnée en base (actifs 7 j, Wave)", async () => {
     const html = (await load())(full(), '30d');
     expect(html).not.toMatch(/Actifs 7|Wave|Orange/);
+  });
+
+  it('la période affichée est celle des données reçues, pas celle demandée (réponses dans le désordre)', async () => {
+    const data = { ...full(), period: '7d' };
+    const html = (await load())(data, '12m');
+    expect(html).toMatch(/<option value="7d" selected>/);
+    expect(html).toContain('Inscriptions (7 jours)');
+    expect(html).not.toMatch(/<option value="12m" selected>/);
   });
 });

@@ -155,4 +155,27 @@ describe('GET /api/admin/overview', () => {
     expect(body.byClass).toEqual([{ classId: 'terminale', count: 4 }]);
     expect(body.terminaleBySeries).toEqual([{ series: 'S2', count: 3 }]);
   });
+
+  it('les cartes suivent la fenêtre glissante de l’onglet Paiements (maintenant moins N jours)', async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-12-29T10:00:00Z'));
+    try {
+      await get('?period=7d');
+    } finally {
+      vi.useRealTimers();
+    }
+    const call = prismaMock.subscription.aggregate.mock.calls.at(-1)?.[0] as {
+      where: { createdAt: { gte: Date } };
+    };
+    expect(call.where.createdAt.gte.toISOString()).toBe('2026-12-22T10:00:00.000Z');
+  });
+
+  it('conversion et Pass actifs ne comptent que les élèves (rôle USER), comme le dénominateur', async () => {
+    await get();
+    const distinctCalls = prismaMock.subscription.findMany.mock.calls
+      .map((c) => c[0] as { distinct?: string[]; where: { user?: unknown } })
+      .filter((a) => a.distinct);
+    expect(distinctCalls).toHaveLength(2);
+    for (const a of distinctCalls) expect(a.where.user).toEqual({ role: 'USER' });
+  });
 });
