@@ -7,6 +7,7 @@ import {
   fillSeries,
   parsePeriod,
   periodStart,
+  whoOf,
 } from './overview';
 
 const NOW = new Date('2026-12-29T10:00:00Z'); // un mardi
@@ -92,5 +93,15 @@ describe('conversionRate', () => {
   it('pourcentage arrondi à 0,1', () => {
     expect(conversionRate(3, 20)).toBe(15);
     expect(conversionRate(1, 3)).toBe(33.3);
+  });
+});
+
+describe('whoOf', () => {
+  it('nom affiché, sinon prénom et nom, sinon email', () => {
+    expect(whoOf({ name: 'Awa D.', firstName: 'A', lastName: 'B', email: 'a@x' })).toBe('Awa D.');
+    expect(whoOf({ name: null, firstName: 'Awa', lastName: 'Diop', email: 'a@x' })).toBe(
+      'Awa Diop',
+    );
+    expect(whoOf({ name: ' ', firstName: null, lastName: null, email: 'a@x' })).toBe('a@x');
   });
 });
