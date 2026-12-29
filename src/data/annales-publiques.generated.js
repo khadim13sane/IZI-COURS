@@ -22429,168 +22429,187 @@ export const ANNALES_PAPERS = [
   "coefficient": 6
  },
  {
-  "id": "bac-s2-maths-2024-officiel",
+  "id": "bac-s1-s3-maths-2024-official-pdf",
+  "format": "official-pdf",
   "exam": "Baccalauréat",
   "classId": "terminale",
   "subjectId": "maths",
   "subjectSlug": "mathematiques",
   "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S2",
+  "series": "Terminale S1/S3",
   "seriesCodes": [
-   "S2"
+   "S1"
   ],
-  "sessionLabel": "Session normale · 1er groupe",
   "year": 2024,
-  "coefficient": 5,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2024 — Mathématiques S1/S3 · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
-  "durationLabel": "4 h 00",
+  "durationLabel": "Épreuve 1er groupe",
   "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2024",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S2 sur 20 points : Nombres complexes (5 pts), Suite arithmético-géométrique (4 pts) et Problème d’Analyse f(x) = x - 2 + ln(x) (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s2-m24-ex1",
-    "title": "Exercice 1 : Nombres complexes et puissance",
-    "points": 5,
-    "intro": "On résout dans $\\mathbb{C}$ l’équation $z^2 - 2\\sqrt{3}z + 4 = 0$.",
-    "questions": [
-     {
-      "text": "Déterminer les solutions $z_1$ et $z_2$ sous forme algébrique puis trigonométrique.",
-      "bareme": "2,5 pts"
-     },
-     {
-      "text": "Calculer $(z_1)^6$ et montrer que c’est un nombre réel négatif.",
-      "bareme": "2,5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m24-ex2",
-    "title": "Exercice 2 : Suite numérique",
-    "points": 4,
-    "intro": "Soit $(u_n)$ définie par $u_0 = 2$ et $u_{n+1} = \\frac{1}{2}u_n + 3$, et on pose $v_n = u_n - 6$.",
-    "questions": [
-     {
-      "text": "Montrer que $(v_n)$ est géométrique de raison $\\frac{1}{2}$ et préciser $v_0$.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Exprimer $u_n$ en fonction de $n$ et déterminer $\\lim_{n \\to +\\infty} u_n$.",
-      "bareme": "2 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m24-pb",
-    "title": "Problème : Fonction logarithme f(x) = x - 2 + ln(x)",
-    "points": 11,
-    "intro": "On étudie $f(x) = x - 2 + \\ln(x)$ sur $]0 ; +\\infty[$.",
-    "parts": [
-     {
-      "title": "Partie I — Variations et équation f(x) = 0",
-      "questions": [
-       {
-        "text": "Calculer les limites en $0^+$ et $+\\infty$, puis étudier les variations de $f$.",
-        "bareme": "4 pts"
-       },
-       {
-        "text": "Montrer que $f(x) = 0$ admet une unique solution $\\alpha \\in ]1,5 ; 1,6[$.",
-        "bareme": "3 pts"
-       }
-      ]
-     },
-     {
-      "title": "Partie II — Intégrale",
-      "questions": [
-       {
-        "text": "En rappelant qu’une primitive de $\\ln(x)$ est $x\\ln(x) - x$, calculer $I = \\int_1^e f(x)\\,dx$.",
-        "bareme": "4 pts"
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2024, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série S1/S3, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/MATHS-S1S3.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Corrige_MATHS-S1S3-1.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
  },
  {
-  "id": "bac-s2-maths-2023-officiel",
+  "id": "bac-s2-s4-s5-maths-2024-official-pdf",
+  "format": "official-pdf",
   "exam": "Baccalauréat",
   "classId": "terminale",
   "subjectId": "maths",
   "subjectSlug": "mathematiques",
   "subjectLabel": "Mathématiques",
+  "series": "Terminale S2/S4/S5",
+  "seriesCodes": [
+   "S2"
+  ],
+  "year": 2024,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2024 — Mathématiques S2/S4/S5 · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2024, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série S2/S4/S5, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/MATHS-S2S4S5.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Corrige_MATHS-S2.pdf",
+  "exercises": [],
   "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s2-maths-2023-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "maths",
+  "subjectSlug": "mathematiques",
+  "subjectLabel": "Mathématiques",
   "series": "Terminale S2",
   "seriesCodes": [
    "S2"
   ],
-  "sessionLabel": "Session normale · 1er groupe",
   "year": 2023,
-  "coefficient": 5,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+  "title": "BAC 2023 — Mathématiques S2 · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
-  "durationLabel": "4 h 00",
+  "durationLabel": "Épreuve 1er groupe",
   "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2023",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S2 sur 20 points : Loi binomiale (5 pts), Nombres complexes (4 pts) et Problème f(x) = 2x - 1 - e^x (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s2-m23-ex1",
-    "title": "Exercice 1 : Probabilités — Loi binomiale",
-    "points": 5,
-    "intro": "Un tireur atteint sa cible avec la probabilité $p = 0,6$ à chaque essai indépendant. Il effectue $5$ tirs successifs. Soit $X$ le nombre de succès.",
-    "questions": [
-     {
-      "text": "Justifier la loi suivie par $X$, puis calculer $P(X = 3)$ et $P(X \\ge 1)$.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Calculer l’espérance $E(X)$ et la variance $V(X)$.",
-      "bareme": "2 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m23-ex2",
-    "title": "Exercice 2 : Complexes et carré",
-    "points": 4,
-    "intro": "Soient $A(1+i)$, $B(-1+i)$, $C(-1-i)$ et $D(1-i)$.",
-    "questions": [
-     {
-      "text": "Calculer le rapport $\\frac{z_B - z_A}{z_D - z_A}$ et démontrer que $ABCD$ est un carré dont on précisera l’aire.",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s2-m23-pb",
-    "title": "Problème : Fonction f(x) = 2x - 1 - e^x",
-    "points": 11,
-    "intro": "On étudie $f(x) = 2x - 1 - e^x$ sur $\\mathbb{R}$.",
-    "questions": [
-     {
-      "text": "Déterminer les limites en $-\\infty$ et $+\\infty$ (en factorisant par $e^x$ en $+\\infty$) et montrer que $(D) : y = 2x - 1$ est asymptote oblique en $-\\infty$.",
-      "bareme": "3,5 pts"
-     },
-     {
-      "text": "Calculer $f'(x)$, dresser le tableau de variations et montrer que $f(x) < 0$ pour tout $x \\in \\mathbb{R}$.",
-      "bareme": "4 pts"
-     },
-     {
-      "text": "Calculer l’intégrale $I = \\int_0^{\\ln 2} f(x)\\,dx$.",
-      "bareme": "3,5 pts"
-     }
-    ]
-   }
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
+  "description": "Épreuve officielle PDF de Mathématiques (série S2, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/Epreuve-et-Corrige-MATHS-S2-2023.pdf",
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/Epreuve-et-Corrige-MATHS-S2-2023.pdf",
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-s-et-l-hg-2023-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "hg",
+  "subjectSlug": "histoire-geo",
+  "subjectLabel": "Histoire-Géographie",
+  "series": "Terminale S et L",
+  "seriesCodes": [
+   "S1",
+   "S2",
+   "L1",
+   "L2"
   ],
-  "corrigesServeur": true
+  "year": 2023,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2023 — Histoire-Géographie S et L · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
+  "description": "Épreuve officielle PDF de Histoire-Géographie (série S et L, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/SUJET-HG-2023.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "lettres_sh",
+  "coefficient": 6
+ },
+ {
+  "id": "bac-steg-economie-2023-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "economie",
+  "subjectSlug": "economie",
+  "subjectLabel": "Économie générale",
+  "series": "Terminale STEG",
+  "seriesCodes": [
+   "G"
+  ],
+  "year": 2023,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2023 — Économie générale STEG · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
+  "description": "Épreuve officielle PDF de Économie générale (série STEG, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/03/Economie-SETG-GP1-2023.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
+ },
+ {
+  "id": "bac-steg-economie-2025-official-pdf",
+  "format": "official-pdf",
+  "exam": "Baccalauréat",
+  "classId": "terminale",
+  "subjectId": "economie",
+  "subjectSlug": "economie",
+  "subjectLabel": "Économie générale",
+  "series": "Terminale STEG",
+  "seriesCodes": [
+   "G"
+  ],
+  "year": 2025,
+  "sessionLabel": "Session normale · 1er groupe",
+  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "title": "BAC 2025 — Économie générale STEG · 1er groupe (PDF officiel)",
+  "durationMinutes": 240,
+  "durationLabel": "Épreuve 1er groupe",
+  "totalPoints": 20,
+  "isFree": true,
+  "sourceCode": "",
+  "sourceLabel": "Source officielle : Office du Bac (UCAD)",
+  "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
+  "description": "Épreuve officielle PDF de Économie générale (série STEG, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
+  "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/ECONOMIE-STEG-GP1-2025.pdf",
+  "correctionPdfUrl": null,
+  "exercises": [],
+  "typeEpreuve": "sciences",
+  "coefficient": 5
  },
  {
   "id": "bac-s2-maths-2022-officiel",
@@ -22812,76 +22831,6 @@ export const ANNALES_PAPERS = [
      {
       "text": "Calculer l’intégrale $I = \\int_1^e f(x)\\,dx$.",
       "bareme": "5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s1-maths-2024-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "maths",
-  "subjectSlug": "mathematiques",
-  "subjectLabel": "Mathématiques",
-  "typeEpreuve": "sciences",
-  "series": "Terminale S1",
-  "seriesCodes": [
-   "S1"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2024,
-  "coefficient": 8,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2024",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique diophantienne (5 pts), Similitude directe complexe (4 pts) et Problème équation différentielle & f(x) = x e^(-x) (11 pts).",
-  "exercises": [
-   {
-    "id": "bac-s1-m24-ex1",
-    "title": "Exercice 1 : Arithmétique — Équation diophantienne (Bézout & Gauss)",
-    "points": 5,
-    "intro": "On considère dans $\\mathbb{Z}^2$ l’équation $(E) : 7x - 5y = 1$.",
-    "questions": [
-     {
-      "text": "Justifier l’existence de solutions et vérifier que $(3 ; 4)$ est solution particulière.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Résoudre complètement $(E)$ dans $\\mathbb{Z}^2$ à l’aide du théorème de Gauss.",
-      "bareme": "3 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m24-ex2",
-    "title": "Exercice 2 : Similitude plane directe",
-    "points": 4,
-    "intro": "Soit $s$ la transformation complexe définie par $z' = (1 + i)z + 2$.",
-    "questions": [
-     {
-      "text": "Déterminer les éléments caractéristiques de $s$ (rapport, angle et centre $\\Omega$).",
-      "bareme": "4 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-s1-m24-pb",
-    "title": "Problème : Équation différentielle et fonction f(x) = x e^(-x)",
-    "points": 11,
-    "questions": [
-     {
-      "text": "Résoudre l’équation différentielle $(E_0) : y' + y = 0$, puis vérifier que $f(x) = x e^{-x}$ est solution de $(E) : y' + y = e^{-x}$ vérifiant $f(0) = 0$.",
-      "bareme": "4 pts"
-     },
-     {
-      "text": "Étudier les variations de $f$ sur $\\mathbb{R}$ et calculer $I_n = \\int_0^1 x^n e^{-x}\\,dx$ pour $n = 0$ et $n = 1$.",
-      "bareme": "7 pts"
      }
     ]
    }
@@ -24517,98 +24466,6 @@ export const ANNALES_PAPERS = [
   ]
  },
  {
-  "id": "bac-s-hg-2024-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "histoire-geo",
-  "subjectSlug": "histoire-geo",
-  "subjectLabel": "Histoire-Géographie",
-  "typeEpreuve": "lettres_sh",
-  "series": "Terminale S1 / S2",
-  "seriesCodes": [
-   "S1",
-   "S2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2024,
-  "coefficient": 2,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1/S2 — Histoire-Géographie · 2024",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve BAC S1/S2 Histoire-Géographie 2024 (4h · Coef 2) : Les crises de la Guerre froide + L’espace nord-américain (États-Unis).",
-  "exercises": [
-   {
-    "id": "bac-s-hg24-hist",
-    "partLabel": "Partie I · Histoire (Dissertation)",
-    "title": "Les grandes crises de la Guerre froide (1947–1962) : de Berlin à Cuba",
-    "points": 10
-   },
-   {
-    "id": "bac-s-hg24-geo",
-    "partLabel": "Partie II · Géographie",
-    "title": "Les fondements et limites de la puissance économique des États-Unis",
-    "points": 10,
-    "questions": [
-     {
-      "text": "Présenter trois facteurs clés de la puissance économique américaine (innovation, dollar, multinationales) et deux défis actuels.",
-      "bareme": "10 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-s-hg-2023-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "histoire-geo",
-  "subjectSlug": "histoire-geo",
-  "subjectLabel": "Histoire-Géographie",
-  "typeEpreuve": "lettres_sh",
-  "series": "Terminale S1 / S2",
-  "seriesCodes": [
-   "S1",
-   "S2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2023,
-  "coefficient": 2,
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC S1/S2 — Histoire-Géographie · 2023",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve BAC S1/S2 Histoire-Géographie 2023 (4h · Coef 2) : La fin de la Guerre froide (1985–1991) + La Chine puissance émergente.",
-  "exercises": [
-   {
-    "id": "bac-s-hg23-hist",
-    "partLabel": "Partie I · Histoire (Dissertation)",
-    "title": "L’effondrement du bloc soviétique et la fin de la Guerre froide (1985–1991)",
-    "points": 10
-   },
-   {
-    "id": "bac-s-hg23-geo",
-    "partLabel": "Partie II · Géographie",
-    "title": "La Chine : une grande puissance économique mondiale et ses défis",
-    "points": 10,
-    "questions": [
-     {
-      "text": "Analyser les facteurs de l’essor économique chinois (réformes de Deng Xiaoping, ZES, main-d’œuvre) et les défis démographiques/environnementaux.",
-      "bareme": "10 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
   "id": "bac-s-anglais-2023-officiel",
   "exam": "Baccalauréat",
   "classId": "terminale",
@@ -25668,156 +25525,6 @@ export const ANNALES_PAPERS = [
   ]
  },
  {
-  "id": "bac-l-hg-2023-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "hg",
-  "subjectSlug": "histoire-geo",
-  "subjectLabel": "Histoire-Géographie",
-  "typeEpreuve": "lettres_sh",
-  "series": "Terminale L1 / L2",
-  "seriesCodes": [
-   "L1",
-   "L2"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2023,
-  "coefficient": "4 (L1) / 6 (L2)",
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2023",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2023 (4h · Coef 4/6) : Histoire (Décolonisation en Afrique anglophone et australe, Fin de la Guerre froide 1985–1991, Commentaire sur l’ONU 1945) et Géographie (Brésil puissance émergente, Défis de l’urbanisation en Afrique, Statistiques démographie mondiale).",
-  "exercises": [
-   {
-    "id": "bac-l-hg23-h1",
-    "partLabel": "HISTOIRE · Sujet 1 : Dissertation (au choix)",
-    "title": "La décolonisation en Afrique anglophone : l’exemple de la Gold Coast (Ghana) et du Kenya",
-    "points": 10,
-    "statement": "Sujet : À partir des exemples de la Gold Coast (Ghana, 1957) et du Kenya (1963), montrez la diversité des formes de la décolonisation en Afrique anglophone après 1945."
-   },
-   {
-    "id": "bac-l-hg23-h2",
-    "partLabel": "HISTOIRE · Sujet 2 : Dissertation (au choix)",
-    "title": "De la Perestroïka à la chute de l’URSS : la fin du monde bipolaire (1985–1991)",
-    "points": 10,
-    "statement": "Sujet : Expliquez comment les réformes engagées par Mikhaïl Gorbatchev à partir de 1985 ont accéléré l’effondrement du bloc soviétique et la fin de la Guerre froide entre 1989 et 1991."
-   },
-   {
-    "id": "bac-l-hg23-h3",
-    "partLabel": "HISTOIRE · Sujet 3 : Commentaire de texte historique (au choix)",
-    "title": "La Charte des Nations Unies (San Francisco, 26 juin 1945)",
-    "points": 10,
-    "quoteBox": {
-     "title": "Préambule de la Charte de l’ONU (26 juin 1945)",
-     "paragraphs": [
-      "« Nous, peuples des Nations Unies, résolus à préserver les générations futures du fléau de la guerre qui deux fois en l’espace d’une vie humaine a infligé à l’humanité d’indicibles souffrances, à proclamer à nouveau notre foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine, dans l’égalité de droits des hommes et des femmes, ainsi que des nations, grandes et petites ;",
-      "À unir nos forces pour maintenir la paix et la sécurité internationales, et à recourir aux institutions internationales pour favoriser le progrès économique et social de tous les peuples, avons décidé d’associer nos efforts pour réaliser ces desseins. »"
-     ],
-     "source": "Charte des Nations Unies, signée à San Francisco le 26 juin 1945."
-    },
-    "questions": [
-     {
-      "text": "Présenter le texte et le contexte historique de juin 1945 dans lequel naît l’ONU.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Relever et expliquer les trois grandes missions assignées à l’ONU dans ce préambule.",
-      "bareme": "4 pts"
-     },
-     {
-      "text": "Montrer brièvement comment l’ONU a été à la fois freinée par la Guerre froide et renforcée par la décolonisation.",
-      "bareme": "3 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-l-hg23-g1",
-    "partLabel": "GÉOGRAPHIE · Sujet 1 : Dissertation (au choix)",
-    "title": "Le Brésil : une puissance émergente d’Amérique latine aux profonds contrastes",
-    "points": 10,
-    "statement": "Sujet : Montrez les atouts qui font du Brésil le géant économique de l’Amérique latine et un membre majeur des BRICS, puis analysez les inégalités socio-spatiales et les enjeux environnementaux qui fragilisent son développement."
-   },
-   {
-    "id": "bac-l-hg23-g2",
-    "partLabel": "GÉOGRAPHIE · Sujet 2 : Dissertation (au choix)",
-    "title": "L’urbanisation rapide en Afrique subsaharienne : moteurs et défis",
-    "points": 10,
-    "statement": "Sujet : Analysez les facteurs de la croissance urbaine rapide en Afrique subsaharienne (en vous appuyant notamment sur l’exemple de Dakar), puis montrez les principaux défis d’aménagement qu’elle pose aux États."
-   },
-   {
-    "id": "bac-l-hg23-g3",
-    "partLabel": "GÉOGRAPHIE · Sujet 3 : Commentaire de documents statistiques (au choix)",
-    "title": "Les grands contrastes démographiques dans le monde contemporain",
-    "points": 10,
-    "documents": [
-     {
-      "label": "Document 1",
-      "title": "Indicateurs démographiques comparés de quatre grands ensembles (ordres de grandeur)",
-      "dataTable": {
-       "headers": [
-        "Ensemble / Pays",
-        "Fécondité (enfants/femme)",
-        "Part des < 15 ans (%)",
-        "Part des ≥ 65 ans (%)",
-        "Espérance de vie"
-       ],
-       "rows": [
-        [
-         "Afrique subsaharienne",
-         "~4,4",
-         "~41 %",
-         "~3 %",
-         "~61 ans"
-        ],
-        [
-         "Union européenne",
-         "~1,5",
-         "~15 %",
-         "~21 %",
-         "~81 ans"
-        ],
-        [
-         "Japon",
-         "~1,2",
-         "~11 %",
-         "~29 %",
-         "~84 ans"
-        ],
-        [
-         "États-Unis",
-         "~1,6",
-         "~18 %",
-         "~17 %",
-         "~77 ans"
-        ]
-       ]
-      },
-      "source": "Synthèse pédagogique BAC Sénégal (d’après Division de la population de l’ONU)."
-     }
-    ],
-    "questions": [
-     {
-      "text": "Comparer la situation démographique de l’Afrique subsaharienne à celle de l’Union européenne et du Japon à partir des indicateurs du tableau.",
-      "bareme": "3,5 pts"
-     },
-     {
-      "text": "Expliquer les raisons de la position intermédiaire des États-Unis par rapport au Japon et à l’Europe.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Analyser les conséquences économiques et sociales opposées de la jeunesse démographique au Sud et du vieillissement au Nord.",
-      "bareme": "3,5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
   "id": "bac-l-hg-2022-officiel",
   "exam": "Baccalauréat",
   "classId": "terminale",
@@ -26625,73 +26332,6 @@ export const ANNALES_PAPERS = [
   "corrigesServeur": true
  },
  {
-  "id": "bac-g-eco-2025-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "economie",
-  "subjectSlug": "economie",
-  "subjectLabel": "Économie & Gestion",
-  "typeEpreuve": "sciences",
-  "series": "Terminale G",
-  "seriesCodes": [
-   "G"
-  ],
-  "year": 2025,
-  "sessionLabel": "Session normale · 1er groupe",
-  "statusLabel": "Sujet d’entraînement type BAC · Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC G — Économie & Gestion · 2025",
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "coefficient": 8,
-  "totalPoints": 20,
-  "isFree": false,
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC Série G (4h · Coeff 5) : Exercice 1 (Comptabilité analytique — coût de revient et seuil de rentabilité en FCFA) et Exercice 2 (Économie générale — balance commerciale).",
-  "exercises": [
-   {
-    "id": "bac-g-eco25-ex1",
-    "title": "Exercice 1 : Gestion — Coût de revient et seuil de rentabilité",
-    "points": 10,
-    "intro": "Une PME agroalimentaire de Rufisque transforme des céréales locales en paquets vendus $1\\,500\\text{ FCFA}$ l’unité. Pour un mois donné, elle produit et vend $4\\,000$ paquets. Les charges variables unitaires s’élèvent à $900\\text{ FCFA}$ et les charges fixes mensuelles sont de $1\\,800\\,000\\text{ FCFA}$.",
-    "questions": [
-     {
-      "text": "Calculer le chiffre d’affaires (CA), la marge sur coût variable (MCV) totale et le taux de MCV.",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Calculer le résultat mensuel de l’entreprise.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Déterminer le seuil de rentabilité (SR) en valeur (FCFA) et en quantité (nombre de paquets).",
-      "bareme": "3 pts"
-     },
-     {
-      "text": "Calculer la marge de sécurité et l’indice de sécurité, puis commenter.",
-      "bareme": "2 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-g-eco25-ex2",
-    "title": "Exercice 2 : Économie — Échanges extérieurs et balance commerciale",
-    "points": 10,
-    "intro": "Un pays enregistre sur une année $3\\,200$ milliards de FCFA d’exportations de marchandises (FAB) et $4\\,000$ milliards de FCFA d’importations de marchandises (FAB).",
-    "questions": [
-     {
-      "text": "Calculer le solde commercial et le taux de couverture. Interpréter.",
-      "bareme": "4 pts"
-     },
-     {
-      "text": "Expliquer deux causes structurelles d’un déficit commercial en Afrique de l’Ouest et proposer deux mesures de redressement.",
-      "bareme": "6 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
   "id": "bac-g-eco-2024-officiel",
   "exam": "Baccalauréat",
   "classId": "terminale",
@@ -26770,96 +26410,6 @@ export const ANNALES_PAPERS = [
      },
      {
       "text": "Présenter deux instruments dont dispose la BCEAO pour contenir l’inflation tout en préservant la croissance.",
-      "bareme": "2,5 pts"
-     }
-    ]
-   }
-  ],
-  "corrigesServeur": true
- },
- {
-  "id": "bac-g-eco-2023-officiel",
-  "exam": "Baccalauréat",
-  "classId": "terminale",
-  "subjectId": "economie",
-  "subjectSlug": "economie",
-  "subjectLabel": "Économie & Gestion",
-  "typeEpreuve": "sciences",
-  "series": "Terminale G",
-  "seriesCodes": [
-   "G"
-  ],
-  "sessionLabel": "Session normale · 1er groupe",
-  "year": 2023,
-  "coefficient": "8 (Gestion) / 5 (Éco)",
-  "durationMinutes": 240,
-  "durationLabel": "4 h 00",
-  "totalPoints": 20,
-  "isFree": false,
-  "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2023",
-  "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC Série G 2023 (4h) : Exercice 1 (Comptabilité analytique — Coût d’achat, coût de production et résultat analytique), Exercice 2 (Maths financières — Emprunt indivis à amortissements constants), Exercice 3 (Économie — Croissance du PIB et IDH).",
-  "exercises": [
-   {
-    "id": "bac-g-23-ex1",
-    "partLabel": "Partie I · Comptabilité analytique de gestion",
-    "title": "Calcul des coûts complets et du résultat analytique",
-    "points": 7,
-    "intro": "Une PME de Thiès achète $500\\text{ kg}$ de matière première à $1\\,200\\text{ FCFA/kg}$ avec $100\\,000\\text{ FCFA}$ de frais d’achat. Elle consomme la totalité des $500\\text{ kg}$ pour fabriquer $1\\,000$ unités de produit fini (main-d’œuvre directe : $300\\,000\\text{ FCFA}$, charges indirectes d’atelier : $200\\,000\\text{ FCFA}$). Elle vend les $1\\,000$ unités à $1\\,650\\text{ FCFA}$ pièce avec $150\\,000\\text{ FCFA}$ de frais de distribution.",
-    "questions": [
-     {
-      "text": "Calculer le coût d’achat total et le coût d’achat unitaire (par kg) de la matière première.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Calculer le coût de production total et unitaire des $1\\,000$ unités fabriquées.",
-      "bareme": "2,5 pts"
-     },
-     {
-      "text": "Calculer le coût de revient, le chiffre d’affaires et le résultat analytique total et unitaire.",
-      "bareme": "2,5 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-g-23-ex2",
-    "partLabel": "Partie II · Mathématiques financières",
-    "title": "Tableau d’amortissement d’un emprunt indivis",
-    "points": 6,
-    "intro": "Une entreprise contracte un emprunt bancaire de $V_0 = 10\\,000\\,000\\text{ FCFA}$ remboursable sur $5$ ans par amortissements constants au taux annuel de $8\\%$.",
-    "questions": [
-     {
-      "text": "Calculer le montant de l’amortissement constant annuel $A$.",
-      "bareme": "1,5 pt"
-     },
-     {
-      "text": "Calculer les intérêts et les annuités des années $1$, $2$ et $5$.",
-      "bareme": "2,5 pts"
-     },
-     {
-      "text": "Calculer le coût total des intérêts payés sur les $5$ années.",
-      "bareme": "2 pts"
-     }
-    ]
-   },
-   {
-    "id": "bac-g-23-ex3",
-    "partLabel": "Partie III · Économie générale",
-    "title": "Croissance économique (PIB) et développement humain (IDH)",
-    "points": 7,
-    "intro": "Le PIB réel d’un pays passe de $16\\,000$ milliards de FCFA en 2022 à $17\\,200$ milliards de FCFA en 2023.",
-    "questions": [
-     {
-      "text": "Calculer le taux de croissance économique entre 2022 et 2023.",
-      "bareme": "2 pts"
-     },
-     {
-      "text": "Expliquer la différence entre croissance économique et développement, puis rappeler les trois dimensions de l’IDH.",
-      "bareme": "2,5 pts"
-     },
-     {
-      "text": "Montrer pourquoi le PIB seul ne suffit pas à mesurer le bien-être d’une population.",
       "bareme": "2,5 pts"
      }
     ]
