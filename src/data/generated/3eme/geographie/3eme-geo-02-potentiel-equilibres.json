@@ -98,7 +98,10 @@
           "contenu": "Dans le Delta du Saloum, les palétuviers (flore) fixent les berges contre l'érosion marine, filtrent l'eau et servent de nurserie aux poissons, crevettes et huîtres (faune), qui nourrissent les oiseaux et les populations locales. Couper la mangrove détruit à la fois la protection côtière et la ressource halieutique."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-02-spheres-durable"
+      ]
     },
     {
       "titre": "3. Les milieux naturels et leurs équilibres fragiles au Sénégal et dans le monde",
@@ -439,5 +442,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-02-spheres-durable",
+      "titre": "Interactions des 4 sphères terrestres et les 3 piliers du développement durable",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 sphères terrestres en interaction et les 3 piliers du développement durable\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Équilibres naturels (4 sphères) et principe du développement durable (3 piliers)</text>\n\n  <!-- Gauche : 4 sphères terrestres autour de Biosphère -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Interactions des 4 sphères</text>\n\n  <rect x=\"122\" y=\"82\" width=\"126\" height=\"34\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"185\" y=\"103\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">ATMOSPHÈRE (Air)</text>\n\n  <rect x=\"34\" y=\"152\" width=\"116\" height=\"36\" rx=\"8\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"1.6\"/>\n  <text x=\"92\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369A1\">HYDROSPHÈRE</text>\n\n  <rect x=\"220\" y=\"152\" width=\"116\" height=\"36\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"278\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">LITHOSPHÈRE</text>\n\n  <rect x=\"116\" y=\"218\" width=\"138\" height=\"38\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">BIOSPHÈRE (Vie)</text>\n  <text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#065F46\">Écosystèmes en équilibre</text>\n\n  <!-- Flèches d'interaction -->\n  <line x1=\"185\" y1=\"116\" x2=\"185\" y2=\"218\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"150\" y1=\"170\" x2=\"220\" y2=\"170\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"112\" y1=\"188\" x2=\"152\" y2=\"218\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n  <line x1=\"258\" y1=\"188\" x2=\"218\" y2=\"218\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n\n  <!-- Droite : 3 piliers du développement durable -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Développement durable (3 piliers)</text>\n\n  <circle cx=\"535\" cy=\"134\" r=\"52\" fill=\"#ECFDF5\" fill-opacity=\"0.78\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">ÉCOLOGIQUE</text>\n  <text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#065F46\">Préserver la nature</text>\n\n  <circle cx=\"490\" cy=\"202\" r=\"52\" fill=\"#EFF6FF\" fill-opacity=\"0.78\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"466\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">ÉCONOMIQUE</text>\n  <text x=\"466\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1E40AF\">Créer des richesses</text>\n\n  <circle cx=\"580\" cy=\"202\" r=\"52\" fill=\"#FEF2F2\" fill-opacity=\"0.78\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"604\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">SOCIAL</text>\n  <text x=\"604\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#991B1B\">Équité &amp; bien-être</text>\n\n  <circle cx=\"535\" cy=\"176\" r=\"24\" fill=\"#0F172A\"/>\n  <text x=\"535\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#FFFFFF\">DURABLE</text>\n  <text x=\"535\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"7.5\" fill=\"#F2AE35\">Équilibre</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Toute perturbation d’une sphère (pollution de l’air, déforestation) déséquilibre l’ensemble des écosystèmes."
+        },
+        {
+          "num": 2,
+          "label": "Le développement durable concilie efficacité économique, justice sociale et protection de l’environnement."
+        }
+      ]
+    }
+  ]
 }

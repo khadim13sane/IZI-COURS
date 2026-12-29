@@ -119,7 +119,10 @@
           "contenu": "En période d'inflation mondiale, l'État du Sénégal intervient dans le marché libre en plafonnant les prix ou en subventionnant des produits de première nécessité (riz brisé, sucre, huile, pain, gaz butane, électricité) afin de préserver le pouvoir d'achat des ménages tout en laissant le secteur privé importer et distribuer ces biens."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-06-systemes-eco"
+      ]
     },
     {
       "titre": "4. Le poids et les enjeux de l'économie informelle au Sénégal",
@@ -439,5 +442,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-06-systemes-eco",
+      "titre": "Comparaison des trois grands systèmes économiques : capitaliste, socialiste et mixte",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison des systèmes économiques capitaliste, socialiste et mixte\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 grands systèmes économiques : propriété, régulation et rôle de l’État</text>\n\n  <!-- 1. Capitalisme -->\n  <rect x=\"20\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"127\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. CAPITALISME</text>\n  <text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Économie de marché)</text>\n  <text x=\"34\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Propriété <tspan font-weight=\"700\">privée</tspan> des moyens</text>\n  <text x=\"34\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Loi de l’<tspan font-weight=\"700\">offre et la demande</tspan></text>\n  <text x=\"34\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Moteur : concurrence &amp; profit</text>\n  <text x=\"34\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#E85D3F\">• Risque : inégalités &amp; crises</text>\n  <text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">Ex : États-Unis</text>\n\n  <!-- 2. Socialisme -->\n  <rect x=\"253\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2. SOCIALISME</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Économie planifiée)</text>\n  <text x=\"267\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Propriété <tspan font-weight=\"700\">collective / État</tspan></text>\n  <text x=\"267\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Planification</tspan> centrale des prix</text>\n  <text x=\"267\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Objectif : égalité sociale</text>\n  <text x=\"267\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#E85D3F\">• Risque : pénuries, rigidité</text>\n  <text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Ex : Ex-URSS, Cuba</text>\n\n  <!-- 3. Économie mixte -->\n  <rect x=\"486\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"593\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">3. ÉCONOMIE MIXTE</text>\n  <text x=\"593\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#065F46\">(Modèle dominant)</text>\n  <text x=\"500\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Coexistence <tspan font-weight=\"700\">privé + public</tspan></text>\n  <text x=\"500\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Marché régulé par l’<tspan font-weight=\"700\">État</tspan></text>\n  <text x=\"500\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Services publics &amp; protection</text>\n  <text x=\"500\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#047857\">• Compromis efficacité / équité</text>\n  <text x=\"593\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#047857\">Ex : Sénégal, France, Chine</text>\n\n  <!-- Bandeau secteur informel Sénégal -->\n  <rect x=\"20\" y=\"228\" width=\"680\" height=\"48\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Spécificité au Sénégal : poids majeur du secteur informel (commerce, artisanat, transport)</text>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#92400E\">Amortisseur social d’emplois, mais manque de protection sociale et faible contribution fiscale</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Aujourd’hui, presque tous les États (dont le Sénégal) pratiquent une économie mixte associant initiative privée et régulation publique."
+        },
+        {
+          "num": 2,
+          "label": "Au Sénégal, la formalisation progressive du secteur informel (PME, artisans) est un défi majeur pour le développement."
+        }
+      ]
+    }
+  ]
 }

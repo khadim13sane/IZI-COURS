@@ -76,7 +76,10 @@
           "contenu": "Structurez toujours votre réponse autour de trois secteurs clés : 1) Énergie, industrie et transports (combustion du charbon, pétrole, gaz -> CO2) ; 2) Déforestation (perte de puits de carbone) ; 3) Agriculture intensive et élevage (méthane CH4 et protoxyde d'azote)."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-04-effet-serre"
+      ]
     },
     {
       "titre": "2. La dégradation de la couche d’ozone : un problème distinct",
@@ -442,5 +445,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-04-effet-serre",
+      "titre": "Mécanisme de l’effet de serre naturel et de l’effet de serre additionnel",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mécanisme de l'effet de serre naturel et additionnel\">\n  <defs>\n    <marker id=\"g04Sun\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#F59E0B\"/></marker>\n    <marker id=\"g04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"g04Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Effet de serre : bilan radiatif et réchauffement climatique mondial</text>\n\n  <!-- Soleil en haut à gauche -->\n  <circle cx=\"82\" cy=\"72\" r=\"24\" fill=\"#F59E0B\"/>\n  <text x=\"82\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">Soleil</text>\n\n  <!-- Couche atmosphérique / GES -->\n  <path d=\"M34 142 Q240 104 452 142 L452 168 Q240 130 34 168 Z\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"242\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Atmosphère + Gaz à Effet de Serre (CO₂, CH₄, N₂O)</text>\n\n  <!-- Surface terrestre en bas -->\n  <path d=\"M34 252 Q240 226 452 252 L452 278 L34 278 Z\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"242\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#065F46\">Surface de la Terre (océans, sols, villes)</text>\n\n  <!-- 1. Rayon solaire entrant -->\n  <line x1=\"102\" y1=\"90\" x2=\"176\" y2=\"238\" stroke=\"#F59E0B\" stroke-width=\"3\" marker-end=\"url(#g04Sun)\"/>\n  <text x=\"108\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#D97706\">Rayonnement</text>\n  <text x=\"108\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#D97706\">solaire</text>\n\n  <!-- 2. Infrarouge émis par la Terre (une partie s'échappe) -->\n  <line x1=\"228\" y1=\"238\" x2=\"274\" y2=\"62\" stroke=\"#3B82F6\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\" marker-end=\"url(#g04Blue)\"/>\n  <text x=\"294\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3B82F6\">Chaleur vers l’espace</text>\n\n  <!-- 3. Infrarouge piégé et renvoyé vers le sol -->\n  <line x1=\"294\" y1=\"238\" x2=\"344\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#g04Red)\"/>\n  <line x1=\"354\" y1=\"152\" x2=\"394\" y2=\"238\" stroke=\"#E85D3F\" stroke-width=\"3.2\" marker-end=\"url(#g04Red)\"/>\n  <text x=\"384\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Chaleur piégée</text>\n  <text x=\"384\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#E85D3F\">(réchauffement)</text>\n\n  <!-- Encadré synthèse -->\n  <rect x=\"472\" y=\"50\" width=\"228\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"586\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Naturel vs Additionnel</text>\n  <text x=\"486\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10B981\">• Effet naturel (vital) :</text>\n  <text x=\"496\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">+15 °C en moyenne (vs −18 °C)</text>\n  <text x=\"486\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Effet additionnel (humain) :</text>\n  <text x=\"496\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Charbon, pétrole, déforestation</text>\n  <text x=\"496\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">⇒ hausse des températures, sécheresses</text>\n  <line x1=\"486\" y1=\"190\" x2=\"686\" y2=\"190\" stroke=\"#CBD5E1\"/>\n  <text x=\"486\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Accord de Paris (COP 21) :</text>\n  <text x=\"496\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Limiter le réchauffement &lt; +2 °C</text>\n  <text x=\"496\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Transition : solaire, éolien (Taïba)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Ne pas confondre l’effet de serre (CO₂, CH₄ → réchauffement) avec la destruction de la couche d’ozone (CFC → rayons UV)."
+        },
+        {
+          "num": 2,
+          "label": "Au Sénégal, la transition énergétique s’appuie notamment sur les centrales solaires et le parc éolien de Taïba Ndiaye."
+        }
+      ]
+    }
+  ]
 }

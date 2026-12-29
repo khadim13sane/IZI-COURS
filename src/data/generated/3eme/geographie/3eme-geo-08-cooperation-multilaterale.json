@@ -119,7 +119,10 @@
           "contenu": "Grâce au barrage antisel de Diama (Sénégal/Mauritanie) et au barrage hydroélectrique de Manantali (Mali), les pays membres de l'OMVS ont développé des milliers d'hectares de riziculture irriguée dans la vallée du fleuve Sénégal et sécurisé une partie de l'approvisionnement en électricité et en eau potable."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-08-cercles-multilateralisme"
+      ]
     },
     {
       "titre": "4. Atouts, limites et réforme de la coopération multilatérale",
@@ -439,5 +442,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-08-cercles-multilateralisme",
+      "titre": "Les 4 échelles emboîtées de la coopération multilatérale autour du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 cercles emboîtés de la coopération multilatérale : sous-régional, africain, interrégional et mondial\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Architecture du multilatéralisme : du niveau sous-régional au système des Nations unies</text>\n\n  <!-- 4 cercles concentriques à gauche (centre 206, 162) -->\n  <circle cx=\"206\" cy=\"162\" r=\"116\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"88\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"60\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"30\" fill=\"#0F172A\"/>\n\n  <text x=\"206\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">SÉNÉGAL</text>\n  <text x=\"206\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#047857\">OMVS · UEMOA</text>\n  <text x=\"206\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#047857\">CEDEAO</text>\n  <text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400E\">UA · BAD · ZLECAf</text>\n  <text x=\"206\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">ONU · FMI · BM · OMC</text>\n\n  <!-- Tableau explicatif à droite -->\n  <rect x=\"352\" y=\"46\" width=\"346\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Les 4 niveaux d’intégration</text>\n\n  <rect x=\"368\" y=\"84\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#10B981\"/>\n  <text x=\"388\" y=\"94\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">1. Sous-régional (Afrique de l’Ouest)</text>\n  <text x=\"388\" y=\"109\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">OMVS (fleuve Sénégal), UEMOA (FCFA), CEDEAO</text>\n\n  <rect x=\"368\" y=\"128\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#D97706\"/>\n  <text x=\"388\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">2. Continental (Afrique)</text>\n  <text x=\"388\" y=\"153\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Union Africaine (UA), BAD, marché ZLECAf</text>\n\n  <rect x=\"368\" y=\"172\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#E85D3F\"/>\n  <text x=\"388\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Interrégional &amp; Culturel</text>\n  <text x=\"388\" y=\"197\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Partenariat UE-ACP (Samoa), OIF, OCI</text>\n\n  <rect x=\"368\" y=\"216\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#3B82F6\"/>\n  <text x=\"388\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">4. Mondial (Système ONU)</text>\n  <text x=\"388\" y=\"241\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">ONU (OMS, UNESCO, UNICEF, FAO), FMI, BM, OMC</text>\n  <text x=\"525\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Objectif : mutualiser les moyens, la paix et le commerce</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La coopération multilatérale réunit au moins trois États au sein d’une organisation internationale ou régionale."
+        },
+        {
+          "num": 2,
+          "label": "L’OMVS (barrages de Diama et Manantali) est un modèle reconnu de gestion partagée d’un fleuve en Afrique de l’Ouest."
+        }
+      ]
+    }
+  ]
 }

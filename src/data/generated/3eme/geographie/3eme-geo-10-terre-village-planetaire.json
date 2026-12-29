@@ -75,7 +75,10 @@
           "contenu": "Un collégien sénégalais peut suivre en direct sur son téléphone un match de football européen ou la CAN, discuter par appel vidéo avec un oncle vivant à New York ou à Milan, et consommer du riz importé d'Asie tout en écoutant de la musique produite à Dakar ou Lagos."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-10-village-planetaire"
+      ]
     },
     {
       "titre": "2. Échanges culturels : entre uniformisation et métissage",
@@ -441,5 +444,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-10-village-planetaire",
+      "titre": "La Terre, un « village planétaire » : moteurs d’intégration et limites d’un monde inégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma synthétique du village planétaire : moteurs de mondialisation et limites\">\n  <defs>\n    <marker id=\"g10Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"g10Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Le « village planétaire » (M. McLuhan) : interdépendance mondiale et fractures persistantes</text>\n\n  <!-- Gauche : 4 moteurs d'intégration -->\n  <rect x=\"22\" y=\"50\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"129\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">TIC &amp; Réseaux sociaux</text>\n  <text x=\"129\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Information instantanée</text>\n\n  <rect x=\"22\" y=\"106\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"129\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Transports rapides</text>\n  <text x=\"129\" y=\"141\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Rétrécissement espace-temps</text>\n\n  <rect x=\"22\" y=\"162\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"129\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Commerce &amp; Diasporas</text>\n  <text x=\"129\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Flux de biens, capitaux, transferts</text>\n\n  <rect x=\"22\" y=\"218\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"129\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Métissage culturel</text>\n  <text x=\"129\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Musique, sport, cinéma, langues</text>\n\n  <!-- Flèches vers le centre -->\n  <line x1=\"238\" y1=\"72\" x2=\"298\" y2=\"128\" stroke=\"#3B82F6\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"128\" x2=\"294\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"184\" x2=\"294\" y2=\"168\" stroke=\"#10B981\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"240\" x2=\"298\" y2=\"186\" stroke=\"#10B981\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n\n  <!-- Centre : Village planétaire -->\n  <circle cx=\"360\" cy=\"156\" r=\"60\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">VILLAGE</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#F2AE35\">PLANÉTAIRE</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#CBD5E1\">Interdépendance</text>\n\n  <!-- Flèches vers limites à droite -->\n  <line x1=\"422\" y1=\"128\" x2=\"476\" y2=\"86\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n  <line x1=\"422\" y1=\"156\" x2=\"476\" y2=\"156\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n  <line x1=\"422\" y1=\"184\" x2=\"476\" y2=\"226\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n\n  <!-- Droite : 3 limites majeures -->\n  <rect x=\"484\" y=\"56\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">1. Inégalités &amp; Frontières</text>\n  <text x=\"591\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Écarts Nord/Sud, visas, murs</text>\n\n  <rect x=\"484\" y=\"128\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">2. Uniformisation culturelle</text>\n  <text x=\"591\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Pression sur les langues locales</text>\n\n  <rect x=\"484\" y=\"200\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Crises globalisées</text>\n  <text x=\"591\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Climat, pandémies, cyber-risques</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’expression « village planétaire » (Marshall McLuhan) décrit un monde où les distances s’effacent grâce aux médias et transports."
+        },
+        {
+          "num": 2,
+          "label": "Le défi de la jeunesse sénégalaise : s’ouvrir au monde numérique tout en valorisant son identité culturelle (enracinement et ouverture)."
+        }
+      ]
+    }
+  ]
 }

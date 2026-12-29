@@ -76,7 +76,10 @@
           "contenu": "Ne vous limitez jamais au PIB seul. Comparez toujours au moins trois colonnes : 1) le PIB par habitant (richesse produite) ; 2) l'IDH (développement global) ; 3) l'espérance de vie ou le taux d'alphabétisation (conditions sociales concrètes)."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-geo-05-idh-inegalites"
+      ]
     },
     {
       "titre": "2. La géographie mondiale des inégalités : Nord, Sud et diversité des États",
@@ -440,5 +443,23 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-geo-05-idh-inegalites",
+      "titre": "Les 3 composantes de l’IDH et comparaison des niveaux de développement dans le monde",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois composantes de l'IDH et comparaison des groupes de pays\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mesurer le développement : les 3 critères de l’IDH (PNUD, de 0 à 1) et écarts Nord / Sud</text>\n\n  <!-- Gauche : 3 piliers de l'IDH -->\n  <rect x=\"22\" y=\"44\" width=\"318\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"181\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Calcul de l’IDH (3 dimensions)</text>\n\n  <rect x=\"44\" y=\"86\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">SANTÉ &amp; LONGÉVITÉ</text>\n  <text x=\"181\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Espérance de vie à la naissance</text>\n\n  <rect x=\"44\" y=\"144\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">ÉDUCATION &amp; SAVOIR</text>\n  <text x=\"181\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Durée moyenne et attendue de scolarisation</text>\n\n  <rect x=\"44\" y=\"202\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400E\">NIVEAU DE VIE</text>\n  <text x=\"181\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">RNB par habitant (en PPA)</text>\n\n  <!-- Droite : Graphique comparatif IDH -->\n  <rect x=\"360\" y=\"44\" width=\"338\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"529\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Hiérarchie mondiale des IDH (ordres de grandeur)</text>\n\n  <!-- Barres horizontales (max = 220px pour IDH = 1,00) -->\n  <text x=\"376\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Pays du Nord (OCDE)</text>\n  <rect x=\"376\" y=\"110\" width=\"204\" height=\"18\" rx=\"4\" fill=\"#3B82F6\"/>\n  <text x=\"588\" y=\"123\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">~0,92</text>\n\n  <text x=\"376\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10B981\">Émergents (Chine, Brésil)</text>\n  <rect x=\"376\" y=\"156\" width=\"168\" height=\"18\" rx=\"4\" fill=\"#10B981\"/>\n  <text x=\"552\" y=\"169\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">~0,76</text>\n\n  <text x=\"376\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#D97706\">Sénégal (IDH faible/moyen)</text>\n  <rect x=\"376\" y=\"202\" width=\"114\" height=\"18\" rx=\"4\" fill=\"#F59E0B\"/>\n  <text x=\"498\" y=\"215\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">~0,52</text>\n\n  <text x=\"376\" y=\"242\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">PMA les plus fragiles</text>\n  <rect x=\"376\" y=\"248\" width=\"90\" height=\"18\" rx=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"474\" y=\"261\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">~0,41</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’IDH complète le PIB/habitant car il mesure aussi l’accès à la santé et à l’éducation (un pays riche en pétrole peut avoir un IDH moyen)."
+        },
+        {
+          "num": 2,
+          "label": "Les « Suds » sont aujourd’hui très diversifiés : puissances émergentes (BRICS), pays intermédiaires et PMA."
+        }
+      ]
+    }
+  ]
 }

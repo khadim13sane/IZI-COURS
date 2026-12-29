@@ -13782,7 +13782,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Les saisons ne s'expliquent pas par le fait que la Terre serait plus proche du Soleil en été. En réalité, la Terre est légèrement plus proche du Soleil début janvier (en plein hiver de l'hémisphère Nord). Les saisons résultent uniquement de la révolution combinée à l'inclinaison de l'axe terrestre (23°27')."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-01-rotation-revolution"
+        ]
       },
       {
         "titre": "3. L'influence vitale du Soleil sur la Terre et les climats",
@@ -14129,7 +14132,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-01-rotation-revolution",
+        "titre": "Mouvements de la Terre : rotation (24 h) et révolution autour du Soleil (saisons)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mouvements de rotation et de révolution de la Terre autour du Soleil et cycle des saisons\">\n  <defs>\n    <marker id=\"g01Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Rotation (24 h → jour/nuit) et révolution autour du Soleil (365 j ¼ → saisons)</text>\n\n  <!-- Orbite elliptique centrée en (260, 162) -->\n  <ellipse cx=\"260\" cy=\"162\" rx=\"186\" ry=\"96\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/>\n  <!-- Soleil au centre -->\n  <circle cx=\"260\" cy=\"162\" r=\"28\" fill=\"#F59E0B\" stroke=\"#D97706\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Soleil</text>\n\n  <!-- 4 positions de la Terre avec axe incliné 23°27' -->\n  <!-- 21 juin (gauche : 74, 162) -->\n  <circle cx=\"74\" cy=\"162\" r=\"16\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"65\" y1=\"184\" x2=\"83\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"74\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">21 juin</text>\n  <text x=\"74\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Solstice d’été (N)</text>\n\n  <!-- 21 décembre (droite : 446, 162) -->\n  <circle cx=\"446\" cy=\"162\" r=\"16\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"437\" y1=\"184\" x2=\"455\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"446\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#3B82F6\">21 déc.</text>\n  <text x=\"446\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Solstice d’hiver (N)</text>\n\n  <!-- 21 mars (bas : 260, 258) -->\n  <circle cx=\"260\" cy=\"258\" r=\"14\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"252\" y1=\"276\" x2=\"268\" y2=\"240\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"260\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#10B981\">21 mars · Équinoxe de printemps</text>\n\n  <!-- 23 sept (haut : 260, 66) -->\n  <circle cx=\"260\" cy=\"66\" r=\"14\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <line x1=\"252\" y1=\"84\" x2=\"268\" y2=\"48\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <text x=\"260\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#10B981\">23 sept. · Équinoxe d’automne</text>\n\n  <!-- Flèche sens de révolution -->\n  <path d=\"M126 98 A186 96 0 0 1 186 74\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.2\" marker-end=\"url(#g01Blue)\"/>\n\n  <!-- Encadré repères clés -->\n  <rect x=\"492\" y=\"54\" width=\"208\" height=\"210\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"596\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Repères clés (BFEM)</text>\n  <text x=\"504\" y=\"106\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Rotation : 23h 56 min</text>\n  <text x=\"514\" y=\"124\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Ouest → Est · 24 fuseaux (15°/h)</text>\n  <text x=\"504\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Révolution : 365 j 6 h</text>\n  <text x=\"514\" y=\"168\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Axe incliné à 23°27’ ⇒ Saisons</text>\n  <line x1=\"504\" y1=\"184\" x2=\"686\" y2=\"184\" stroke=\"#CBD5E1\"/>\n  <text x=\"504\" y=\"208\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10B981\">• Sénégal (zone tropicale) :</text>\n  <text x=\"514\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Fuseau GMT (UTC+0)</text>\n  <text x=\"514\" y=\"244\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">2 saisons : sèche &amp; hivernage</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La rotation de la Terre sur elle-même (24 h) explique l’alternance jour/nuit et le découpage en 24 fuseaux horaires."
+          },
+          {
+            "num": 2,
+            "label": "L’inclinaison constante de l’axe terrestre (23°27’) pendant la révolution crée l’inégalité des jours et le cycle des saisons."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-02-potentiel-equilibres",
@@ -14231,7 +14252,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Dans le Delta du Saloum, les palétuviers (flore) fixent les berges contre l'érosion marine, filtrent l'eau et servent de nurserie aux poissons, crevettes et huîtres (faune), qui nourrissent les oiseaux et les populations locales. Couper la mangrove détruit à la fois la protection côtière et la ressource halieutique."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-02-spheres-durable"
+        ]
       },
       {
         "titre": "3. Les milieux naturels et leurs équilibres fragiles au Sénégal et dans le monde",
@@ -14572,7 +14596,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-02-spheres-durable",
+        "titre": "Interactions des 4 sphères terrestres et les 3 piliers du développement durable",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 sphères terrestres en interaction et les 3 piliers du développement durable\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Équilibres naturels (4 sphères) et principe du développement durable (3 piliers)</text>\n\n  <!-- Gauche : 4 sphères terrestres autour de Biosphère -->\n  <rect x=\"22\" y=\"44\" width=\"326\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Interactions des 4 sphères</text>\n\n  <rect x=\"122\" y=\"82\" width=\"126\" height=\"34\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"185\" y=\"103\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">ATMOSPHÈRE (Air)</text>\n\n  <rect x=\"34\" y=\"152\" width=\"116\" height=\"36\" rx=\"8\" fill=\"#E0F2FE\" stroke=\"#0284C7\" stroke-width=\"1.6\"/>\n  <text x=\"92\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0369A1\">HYDROSPHÈRE</text>\n\n  <rect x=\"220\" y=\"152\" width=\"116\" height=\"36\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.6\"/>\n  <text x=\"278\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">LITHOSPHÈRE</text>\n\n  <rect x=\"116\" y=\"218\" width=\"138\" height=\"38\" rx=\"10\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">BIOSPHÈRE (Vie)</text>\n  <text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#065F46\">Écosystèmes en équilibre</text>\n\n  <!-- Flèches d'interaction -->\n  <line x1=\"185\" y1=\"116\" x2=\"185\" y2=\"218\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"150\" y1=\"170\" x2=\"220\" y2=\"170\" stroke=\"#64748B\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"112\" y1=\"188\" x2=\"152\" y2=\"218\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n  <line x1=\"258\" y1=\"188\" x2=\"218\" y2=\"218\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n\n  <!-- Droite : 3 piliers du développement durable -->\n  <rect x=\"372\" y=\"44\" width=\"326\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Développement durable (3 piliers)</text>\n\n  <circle cx=\"535\" cy=\"134\" r=\"52\" fill=\"#ECFDF5\" fill-opacity=\"0.78\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">ÉCOLOGIQUE</text>\n  <text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#065F46\">Préserver la nature</text>\n\n  <circle cx=\"490\" cy=\"202\" r=\"52\" fill=\"#EFF6FF\" fill-opacity=\"0.78\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"466\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">ÉCONOMIQUE</text>\n  <text x=\"466\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#1E40AF\">Créer des richesses</text>\n\n  <circle cx=\"580\" cy=\"202\" r=\"52\" fill=\"#FEF2F2\" fill-opacity=\"0.78\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"604\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">SOCIAL</text>\n  <text x=\"604\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#991B1B\">Équité &amp; bien-être</text>\n\n  <circle cx=\"535\" cy=\"176\" r=\"24\" fill=\"#0F172A\"/>\n  <text x=\"535\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#FFFFFF\">DURABLE</text>\n  <text x=\"535\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"7.5\" fill=\"#F2AE35\">Équilibre</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Toute perturbation d’une sphère (pollution de l’air, déforestation) déséquilibre l’ensemble des écosystèmes."
+          },
+          {
+            "num": 2,
+            "label": "Le développement durable concilie efficacité économique, justice sociale et protection de l’environnement."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-03-surexploitation-ressources",
@@ -14696,7 +14738,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "La désertification ne signifie pas que le Sahara « marche » comme un mur de sable ; elle naît sur place partout où les sols sahéliens sont dénudés et épuisés par l'homme et le climat."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-03-pressions-senegal"
+        ]
       },
       {
         "titre": "4. Les stratégies de lutte et de gestion durable des ressources",
@@ -15019,7 +15064,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-03-pressions-senegal",
+        "titre": "Carte schématique des grandes pressions environnementales au Sénégal et solutions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique des pressions environnementales au Sénégal : désertification, érosion côtière et déforestation\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Carte schématique des menaces sur les ressources naturelles au Sénégal</text>\n\n  <!-- Océan Atlantique à gauche -->\n  <rect x=\"24\" y=\"46\" width=\"388\" height=\"232\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"56\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\" transform=\"rotate(-90 56 160)\">OCÉAN ATLANTIQUE</text>\n\n  <!-- Silhouette schématique du Sénégal -->\n  <path d=\"M122 86 L236 68 L322 96 L382 184 L368 242 L262 246 L142 252 L114 232 L132 198 L212 192 L212 182 L114 184 L96 154 L126 126 Z\" fill=\"#FEF3C7\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <!-- Enclave Gambie -->\n  <rect x=\"114\" y=\"182\" width=\"98\" height=\"12\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"1.2\"/>\n  <text x=\"164\" y=\"191\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8\" fill=\"#475569\">Gambie</text>\n\n  <!-- Zone 1 : Sahel / Ferlo (Désertification) -->\n  <ellipse cx=\"242\" cy=\"116\" rx=\"68\" ry=\"26\" fill=\"#FDBA74\" fill-opacity=\"0.7\" stroke=\"#EA580C\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"242\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#9A3412\">Ferlo / Sahel</text>\n  <text x=\"242\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#9A3412\">Désertification</text>\n\n  <!-- Zone 2 : Littoral (Saint-Louis, Dakar, Rufisque : Érosion & Surpêche) -->\n  <path d=\"M118 88 Q106 126 94 156 Q104 172 114 182\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"4\"/>\n  <circle cx=\"120\" cy=\"88\" r=\"4\" fill=\"#E85D3F\"/><text x=\"130\" y=\"84\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Saint-Louis</text>\n  <circle cx=\"96\" cy=\"154\" r=\"4.5\" fill=\"#E85D3F\"/><text x=\"106\" y=\"156\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">Dakar</text>\n\n  <!-- Zone 3 : Casamance & Sud-Est (Déforestation) -->\n  <ellipse cx=\"220\" cy=\"226\" rx=\"74\" ry=\"18\" fill=\"#BBF7D0\" fill-opacity=\"0.85\" stroke=\"#10B981\" stroke-width=\"1.6\"/>\n  <text x=\"220\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#065F46\">Casamance / Sud-Est (Forêts)</text>\n\n  <!-- Légende & Solutions à droite -->\n  <rect x=\"430\" y=\"46\" width=\"268\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"564\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Menaces &amp; Solutions durables</text>\n\n  <rect x=\"446\" y=\"84\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#FDBA74\" stroke=\"#EA580C\"/>\n  <text x=\"468\" y=\"95\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9A3412\">Désertification (Sahel)</text>\n  <text x=\"468\" y=\"110\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">→ Grande Muraille Verte, reboisement</text>\n\n  <rect x=\"446\" y=\"128\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#E85D3F\"/>\n  <text x=\"468\" y=\"139\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Érosion côtière &amp; Surpêche</text>\n  <text x=\"468\" y=\"154\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">→ Repos biologique, digues, AMP</text>\n\n  <rect x=\"446\" y=\"172\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#BBF7D0\" stroke=\"#10B981\"/>\n  <text x=\"468\" y=\"183\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#065F46\">Déforestation &amp; Sols</text>\n  <text x=\"468\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">→ Foyers améliorés, gaz butane, pare-feux</text>\n\n  <line x1=\"446\" y1=\"216\" x2=\"682\" y2=\"216\" stroke=\"#CBD5E1\"/>\n  <text x=\"564\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Pression démographique + climat</text>\n  <text x=\"564\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#3B82F6\">Exigent une gestion rationnelle des ressources</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La Langue de Barbarie (Saint-Louis), Rufisque et Bargny sont particulièrement exposées à l’avancée de la mer."
+          },
+          {
+            "num": 2,
+            "label": "Les Aires Marines Protégées (AMP) et la Grande Muraille Verte constituent des réponses concrètes au Sénégal."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-04-consequences-climatiques",
@@ -15099,7 +15162,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Structurez toujours votre réponse autour de trois secteurs clés : 1) Énergie, industrie et transports (combustion du charbon, pétrole, gaz -> CO2) ; 2) Déforestation (perte de puits de carbone) ; 3) Agriculture intensive et élevage (méthane CH4 et protoxyde d'azote)."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-04-effet-serre"
+        ]
       },
       {
         "titre": "2. La dégradation de la couche d’ozone : un problème distinct",
@@ -15465,7 +15531,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-04-effet-serre",
+        "titre": "Mécanisme de l’effet de serre naturel et de l’effet de serre additionnel",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mécanisme de l'effet de serre naturel et additionnel\">\n  <defs>\n    <marker id=\"g04Sun\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#F59E0B\"/></marker>\n    <marker id=\"g04Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"g04Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Effet de serre : bilan radiatif et réchauffement climatique mondial</text>\n\n  <!-- Soleil en haut à gauche -->\n  <circle cx=\"82\" cy=\"72\" r=\"24\" fill=\"#F59E0B\"/>\n  <text x=\"82\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#FFFFFF\">Soleil</text>\n\n  <!-- Couche atmosphérique / GES -->\n  <path d=\"M34 142 Q240 104 452 142 L452 168 Q240 130 34 168 Z\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"242\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Atmosphère + Gaz à Effet de Serre (CO₂, CH₄, N₂O)</text>\n\n  <!-- Surface terrestre en bas -->\n  <path d=\"M34 252 Q240 226 452 252 L452 278 L34 278 Z\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"242\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#065F46\">Surface de la Terre (océans, sols, villes)</text>\n\n  <!-- 1. Rayon solaire entrant -->\n  <line x1=\"102\" y1=\"90\" x2=\"176\" y2=\"238\" stroke=\"#F59E0B\" stroke-width=\"3\" marker-end=\"url(#g04Sun)\"/>\n  <text x=\"108\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#D97706\">Rayonnement</text>\n  <text x=\"108\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#D97706\">solaire</text>\n\n  <!-- 2. Infrarouge émis par la Terre (une partie s'échappe) -->\n  <line x1=\"228\" y1=\"238\" x2=\"274\" y2=\"62\" stroke=\"#3B82F6\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\" marker-end=\"url(#g04Blue)\"/>\n  <text x=\"294\" y=\"76\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3B82F6\">Chaleur vers l’espace</text>\n\n  <!-- 3. Infrarouge piégé et renvoyé vers le sol -->\n  <line x1=\"294\" y1=\"238\" x2=\"344\" y2=\"152\" stroke=\"#E85D3F\" stroke-width=\"2.6\" marker-end=\"url(#g04Red)\"/>\n  <line x1=\"354\" y1=\"152\" x2=\"394\" y2=\"238\" stroke=\"#E85D3F\" stroke-width=\"3.2\" marker-end=\"url(#g04Red)\"/>\n  <text x=\"384\" y=\"194\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Chaleur piégée</text>\n  <text x=\"384\" y=\"206\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#E85D3F\">(réchauffement)</text>\n\n  <!-- Encadré synthèse -->\n  <rect x=\"472\" y=\"50\" width=\"228\" height=\"226\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"586\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Naturel vs Additionnel</text>\n  <text x=\"486\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10B981\">• Effet naturel (vital) :</text>\n  <text x=\"496\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">+15 °C en moyenne (vs −18 °C)</text>\n  <text x=\"486\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">• Effet additionnel (humain) :</text>\n  <text x=\"496\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Charbon, pétrole, déforestation</text>\n  <text x=\"496\" y=\"174\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">⇒ hausse des températures, sécheresses</text>\n  <line x1=\"486\" y1=\"190\" x2=\"686\" y2=\"190\" stroke=\"#CBD5E1\"/>\n  <text x=\"486\" y=\"212\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3B82F6\">• Accord de Paris (COP 21) :</text>\n  <text x=\"496\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Limiter le réchauffement &lt; +2 °C</text>\n  <text x=\"496\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Transition : solaire, éolien (Taïba)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Ne pas confondre l’effet de serre (CO₂, CH₄ → réchauffement) avec la destruction de la couche d’ozone (CFC → rayons UV)."
+          },
+          {
+            "num": 2,
+            "label": "Au Sénégal, la transition énergétique s’appuie notamment sur les centrales solaires et le parc éolien de Taïba Ndiaye."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-05-inegalites-developpement",
@@ -15545,7 +15629,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Ne vous limitez jamais au PIB seul. Comparez toujours au moins trois colonnes : 1) le PIB par habitant (richesse produite) ; 2) l'IDH (développement global) ; 3) l'espérance de vie ou le taux d'alphabétisation (conditions sociales concrètes)."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-05-idh-inegalites"
+        ]
       },
       {
         "titre": "2. La géographie mondiale des inégalités : Nord, Sud et diversité des États",
@@ -15909,7 +15996,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-05-idh-inegalites",
+        "titre": "Les 3 composantes de l’IDH et comparaison des niveaux de développement dans le monde",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois composantes de l'IDH et comparaison des groupes de pays\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Mesurer le développement : les 3 critères de l’IDH (PNUD, de 0 à 1) et écarts Nord / Sud</text>\n\n  <!-- Gauche : 3 piliers de l'IDH -->\n  <rect x=\"22\" y=\"44\" width=\"318\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"181\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Calcul de l’IDH (3 dimensions)</text>\n\n  <rect x=\"44\" y=\"86\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">SANTÉ &amp; LONGÉVITÉ</text>\n  <text x=\"181\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Espérance de vie à la naissance</text>\n\n  <rect x=\"44\" y=\"144\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1D4ED8\">ÉDUCATION &amp; SAVOIR</text>\n  <text x=\"181\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Durée moyenne et attendue de scolarisation</text>\n\n  <rect x=\"44\" y=\"202\" width=\"274\" height=\"44\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"181\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400E\">NIVEAU DE VIE</text>\n  <text x=\"181\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">RNB par habitant (en PPA)</text>\n\n  <!-- Droite : Graphique comparatif IDH -->\n  <rect x=\"360\" y=\"44\" width=\"338\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"529\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Hiérarchie mondiale des IDH (ordres de grandeur)</text>\n\n  <!-- Barres horizontales (max = 220px pour IDH = 1,00) -->\n  <text x=\"376\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Pays du Nord (OCDE)</text>\n  <rect x=\"376\" y=\"110\" width=\"204\" height=\"18\" rx=\"4\" fill=\"#3B82F6\"/>\n  <text x=\"588\" y=\"123\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">~0,92</text>\n\n  <text x=\"376\" y=\"150\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#10B981\">Émergents (Chine, Brésil)</text>\n  <rect x=\"376\" y=\"156\" width=\"168\" height=\"18\" rx=\"4\" fill=\"#10B981\"/>\n  <text x=\"552\" y=\"169\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">~0,76</text>\n\n  <text x=\"376\" y=\"196\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#D97706\">Sénégal (IDH faible/moyen)</text>\n  <rect x=\"376\" y=\"202\" width=\"114\" height=\"18\" rx=\"4\" fill=\"#F59E0B\"/>\n  <text x=\"498\" y=\"215\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">~0,52</text>\n\n  <text x=\"376\" y=\"242\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">PMA les plus fragiles</text>\n  <rect x=\"376\" y=\"248\" width=\"90\" height=\"18\" rx=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"474\" y=\"261\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">~0,41</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’IDH complète le PIB/habitant car il mesure aussi l’accès à la santé et à l’éducation (un pays riche en pétrole peut avoir un IDH moyen)."
+          },
+          {
+            "num": 2,
+            "label": "Les « Suds » sont aujourd’hui très diversifiés : puissances émergentes (BRICS), pays intermédiaires et PMA."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-06-systemes-economiques",
@@ -16032,7 +16137,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "En période d'inflation mondiale, l'État du Sénégal intervient dans le marché libre en plafonnant les prix ou en subventionnant des produits de première nécessité (riz brisé, sucre, huile, pain, gaz butane, électricité) afin de préserver le pouvoir d'achat des ménages tout en laissant le secteur privé importer et distribuer ces biens."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-06-systemes-eco"
+        ]
       },
       {
         "titre": "4. Le poids et les enjeux de l'économie informelle au Sénégal",
@@ -16352,7 +16460,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-06-systemes-eco",
+        "titre": "Comparaison des trois grands systèmes économiques : capitaliste, socialiste et mixte",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison des systèmes économiques capitaliste, socialiste et mixte\">\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Les 3 grands systèmes économiques : propriété, régulation et rôle de l’État</text>\n\n  <!-- 1. Capitalisme -->\n  <rect x=\"20\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"127\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">1. CAPITALISME</text>\n  <text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Économie de marché)</text>\n  <text x=\"34\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Propriété <tspan font-weight=\"700\">privée</tspan> des moyens</text>\n  <text x=\"34\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Loi de l’<tspan font-weight=\"700\">offre et la demande</tspan></text>\n  <text x=\"34\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Moteur : concurrence &amp; profit</text>\n  <text x=\"34\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#E85D3F\">• Risque : inégalités &amp; crises</text>\n  <text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">Ex : États-Unis</text>\n\n  <!-- 2. Socialisme -->\n  <rect x=\"253\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">2. SOCIALISME</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Économie planifiée)</text>\n  <text x=\"267\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Propriété <tspan font-weight=\"700\">collective / État</tspan></text>\n  <text x=\"267\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Planification</tspan> centrale des prix</text>\n  <text x=\"267\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Objectif : égalité sociale</text>\n  <text x=\"267\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#E85D3F\">• Risque : pénuries, rigidité</text>\n  <text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#E85D3F\">Ex : Ex-URSS, Cuba</text>\n\n  <!-- 3. Économie mixte -->\n  <rect x=\"486\" y=\"46\" width=\"214\" height=\"168\" rx=\"12\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"593\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">3. ÉCONOMIE MIXTE</text>\n  <text x=\"593\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#065F46\">(Modèle dominant)</text>\n  <text x=\"500\" y=\"114\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Coexistence <tspan font-weight=\"700\">privé + public</tspan></text>\n  <text x=\"500\" y=\"136\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Marché régulé par l’<tspan font-weight=\"700\">État</tspan></text>\n  <text x=\"500\" y=\"158\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#0F172A\">• Services publics &amp; protection</text>\n  <text x=\"500\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#047857\">• Compromis efficacité / équité</text>\n  <text x=\"593\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#047857\">Ex : Sénégal, France, Chine</text>\n\n  <!-- Bandeau secteur informel Sénégal -->\n  <rect x=\"20\" y=\"228\" width=\"680\" height=\"48\" rx=\"10\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.5\"/>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Spécificité au Sénégal : poids majeur du secteur informel (commerce, artisanat, transport)</text>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#92400E\">Amortisseur social d’emplois, mais manque de protection sociale et faible contribution fiscale</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Aujourd’hui, presque tous les États (dont le Sénégal) pratiquent une économie mixte associant initiative privée et régulation publique."
+          },
+          {
+            "num": 2,
+            "label": "Au Sénégal, la formalisation progressive du secteur informel (PME, artisans) est un défi majeur pour le développement."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-07-cooperation-bilaterale",
@@ -16475,7 +16601,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "L'autoroute Ila Touba (financée et construite dans le cadre de la coopération Sénégal-Chine) a réduit le temps de trajet entre Dakar et Touba à environ deux heures, facilitant les échanges commerciaux et les déplacements lors du Grand Magal."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-07-axes-bilateraux"
+        ]
       },
       {
         "titre": "4. Avantages, limites et exigences d'une coopération bilatérale équilibrée",
@@ -16794,7 +16923,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-07-axes-bilateraux",
+        "titre": "Axes de la coopération bilatérale du Sénégal : partenariats Nord-Sud et Sud-Sud",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des axes de coopération bilatérale Nord-Sud et Sud-Sud du Sénégal\">\n  <defs>\n    <marker id=\"g07Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"g07Teal\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#10B981\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Coopération bilatérale (d’État à État) : diversification des partenaires du Sénégal</text>\n\n  <!-- Gauche : Partenaires Nord-Sud -->\n  <rect x=\"22\" y=\"52\" width=\"222\" height=\"162\" rx=\"12\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"133\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1D4ED8\">COOPÉRATION NORD-SUD</text>\n  <text x=\"133\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(Partenaires historiques)</text>\n  <text x=\"36\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">France (AFD)</tspan> : TER, éducation</text>\n  <text x=\"36\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Japon (JICA)</tspan> : pêche, santé, eau</text>\n  <text x=\"36\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">États-Unis (USAID)</tspan> : énergie, santé</text>\n  <text x=\"36\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Allemagne (GIZ)</tspan> : solaire, emploi</text>\n\n  <!-- Centre : Sénégal -->\n  <circle cx=\"360\" cy=\"134\" r=\"56\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\">SÉNÉGAL</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#F2AE35\">Diplomatie</text>\n  <text x=\"360\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#F2AE35\">économique</text>\n\n  <!-- Flèches bidirectionnelles -->\n  <line x1=\"248\" y1=\"134\" x2=\"298\" y2=\"134\" stroke=\"#3B82F6\" stroke-width=\"2.8\" marker-start=\"url(#g07Blue)\" marker-end=\"url(#g07Blue)\"/>\n  <line x1=\"422\" y1=\"134\" x2=\"472\" y2=\"134\" stroke=\"#10B981\" stroke-width=\"2.8\" marker-start=\"url(#g07Teal)\" marker-end=\"url(#g07Teal)\"/>\n\n  <!-- Droite : Partenaires Sud-Sud / Émergents -->\n  <rect x=\"476\" y=\"52\" width=\"222\" height=\"162\" rx=\"12\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.6\"/>\n  <text x=\"587\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">COOPÉRATION SUD-SUD</text>\n  <text x=\"587\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#065F46\">(Partenaires émergents)</text>\n  <text x=\"490\" y=\"118\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Chine</tspan> : autoroutes, Arène, MCN</text>\n  <text x=\"490\" y=\"140\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Maroc</tspan> : banques, agriculture, bourses</text>\n  <text x=\"490\" y=\"162\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Turquie</tspan> : AIBD, stade, BTP</text>\n  <text x=\"490\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#0F172A\">• <tspan font-weight=\"700\">Inde / Golfe</tspan> : riz, routes, énergie</text>\n\n  <!-- Bandeau instruments et enjeux -->\n  <rect x=\"22\" y=\"228\" width=\"676\" height=\"48\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Instruments : Dons · Prêts concessionnels · Assistance technique · Bourses d’études · Investissements</text>\n  <text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#E85D3F\">Enjeu majeur : passer d’une aide asymétrique à un partenariat « gagnant-gagnant » maîtrisant la dette</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La coopération bilatérale unit deux États souverains par des accords directs (aide financière, technique, culturelle ou commerciale)."
+          },
+          {
+            "num": 2,
+            "label": "Le Sénégal diversifie ses partenaires entre pays du Nord et puissances émergentes du Sud pour renforcer son autonomie."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-08-cooperation-multilaterale",
@@ -16917,7 +17064,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Grâce au barrage antisel de Diama (Sénégal/Mauritanie) et au barrage hydroélectrique de Manantali (Mali), les pays membres de l'OMVS ont développé des milliers d'hectares de riziculture irriguée dans la vallée du fleuve Sénégal et sécurisé une partie de l'approvisionnement en électricité et en eau potable."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-08-cercles-multilateralisme"
+        ]
       },
       {
         "titre": "4. Atouts, limites et réforme de la coopération multilatérale",
@@ -17237,7 +17387,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-08-cercles-multilateralisme",
+        "titre": "Les 4 échelles emboîtées de la coopération multilatérale autour du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les 4 cercles emboîtés de la coopération multilatérale : sous-régional, africain, interrégional et mondial\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Architecture du multilatéralisme : du niveau sous-régional au système des Nations unies</text>\n\n  <!-- 4 cercles concentriques à gauche (centre 206, 162) -->\n  <circle cx=\"206\" cy=\"162\" r=\"116\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"88\" fill=\"#FEF3C7\" stroke=\"#D97706\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"60\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.8\"/>\n  <circle cx=\"206\" cy=\"162\" r=\"30\" fill=\"#0F172A\"/>\n\n  <text x=\"206\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#FFFFFF\">SÉNÉGAL</text>\n  <text x=\"206\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#047857\">OMVS · UEMOA</text>\n  <text x=\"206\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#047857\">CEDEAO</text>\n  <text x=\"206\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400E\">UA · BAD · ZLECAf</text>\n  <text x=\"206\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1D4ED8\">ONU · FMI · BM · OMC</text>\n\n  <!-- Tableau explicatif à droite -->\n  <rect x=\"352\" y=\"46\" width=\"346\" height=\"232\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">Les 4 niveaux d’intégration</text>\n\n  <rect x=\"368\" y=\"84\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#10B981\"/>\n  <text x=\"388\" y=\"94\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">1. Sous-régional (Afrique de l’Ouest)</text>\n  <text x=\"388\" y=\"109\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">OMVS (fleuve Sénégal), UEMOA (FCFA), CEDEAO</text>\n\n  <rect x=\"368\" y=\"128\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#D97706\"/>\n  <text x=\"388\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">2. Continental (Afrique)</text>\n  <text x=\"388\" y=\"153\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Union Africaine (UA), BAD, marché ZLECAf</text>\n\n  <rect x=\"368\" y=\"172\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#E85D3F\"/>\n  <text x=\"388\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Interrégional &amp; Culturel</text>\n  <text x=\"388\" y=\"197\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Partenariat UE-ACP (Samoa), OIF, OCI</text>\n\n  <rect x=\"368\" y=\"216\" width=\"12\" height=\"12\" rx=\"3\" fill=\"#3B82F6\"/>\n  <text x=\"388\" y=\"226\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">4. Mondial (Système ONU)</text>\n  <text x=\"388\" y=\"241\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">ONU (OMS, UNESCO, UNICEF, FAO), FMI, BM, OMC</text>\n  <text x=\"525\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#475569\">Objectif : mutualiser les moyens, la paix et le commerce</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La coopération multilatérale réunit au moins trois États au sein d’une organisation internationale ou régionale."
+          },
+          {
+            "num": 2,
+            "label": "L’OMVS (barrages de Diama et Manantali) est un modèle reconnu de gestion partagée d’un fleuve en Afrique de l’Ouest."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-09-communication-mondiale",
@@ -17360,7 +17528,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Un territoire privé de routes praticables et de réseau de télécommunication fiable (enclavement) peine à écouler sa production agricole, à attirer des investisseurs et à accéder aux services d'éducation et de santé."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-09-fracture-numerique"
+        ]
       },
       {
         "titre": "4. Les problèmes économiques, culturels et sécuritaires de la communication",
@@ -17681,7 +17852,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-09-fracture-numerique",
+        "titre": "Les vecteurs de la communication mondiale et la fracture numérique (taux d’accès à Internet)",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vecteurs de communication mondiale et graphique de la fracture numérique\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Révolution des transports et TIC : un monde connecté mais marqué par la fracture numérique</text>\n\n  <!-- Gauche : 3 vecteurs de la communication -->\n  <rect x=\"22\" y=\"44\" width=\"318\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"181\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">1. Les 3 piliers des flux mondiaux</text>\n\n  <rect x=\"40\" y=\"84\" width=\"282\" height=\"50\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"54\" y=\"104\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Transports maritimes &amp; aériens</text>\n  <text x=\"54\" y=\"122\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Conteneurs (&gt; 80 % du fret) · Port de Dakar, AIBD</text>\n\n  <rect x=\"40\" y=\"146\" width=\"282\" height=\"50\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"54\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Câbles sous-marins (Fibre optique)</text>\n  <text x=\"54\" y=\"184\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">&gt; 95 % du trafic Internet · Hub de Dakar (ACE, 2Africa)</text>\n\n  <rect x=\"40\" y=\"208\" width=\"282\" height=\"50\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#D97706\"/>\n  <text x=\"54\" y=\"228\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400E\">Réseaux mobiles &amp; Satellites</text>\n  <text x=\"54\" y=\"246\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">4G/5G, Mobile Money (Wave, OM), e-éducation</text>\n\n  <!-- Droite : Graphique fracture numérique -->\n  <rect x=\"360\" y=\"44\" width=\"338\" height=\"234\" rx=\"12\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"529\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">2. Fracture numérique (% population connectée)</text>\n\n  <text x=\"376\" y=\"102\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Europe / Amérique du Nord</text>\n  <rect x=\"376\" y=\"108\" width=\"240\" height=\"18\" rx=\"4\" fill=\"#3B82F6\"/>\n  <text x=\"624\" y=\"121\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">~91 %</text>\n\n  <text x=\"376\" y=\"146\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Moyenne mondiale</text>\n  <rect x=\"376\" y=\"152\" width=\"176\" height=\"18\" rx=\"4\" fill=\"#64748B\"/>\n  <text x=\"560\" y=\"165\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">~67 %</text>\n\n  <text x=\"376\" y=\"190\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Sénégal (essor via mobile)</text>\n  <rect x=\"376\" y=\"196\" width=\"158\" height=\"18\" rx=\"4\" fill=\"#10B981\"/>\n  <text x=\"542\" y=\"209\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">~60 %</text>\n\n  <text x=\"376\" y=\"234\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Afrique subsaharienne (moy.)</text>\n  <rect x=\"376\" y=\"240\" width=\"98\" height=\"18\" rx=\"4\" fill=\"#E85D3F\"/>\n  <text x=\"482\" y=\"253\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">~37 %</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La fracture numérique existe entre le Nord et le Sud, mais aussi à l’intérieur d’un même pays entre villes (Dakar) et zones rurales."
+          },
+          {
+            "num": 2,
+            "label": "L’essor du smartphone et des services mobiles permet à l’Afrique de franchir des étapes (paiement mobile, cours hors ligne)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-geo-10-terre-village-planetaire",
@@ -17760,7 +17949,10 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": "Un collégien sénégalais peut suivre en direct sur son téléphone un match de football européen ou la CAN, discuter par appel vidéo avec un oncle vivant à New York ou à Milan, et consommer du riz importé d'Asie tout en écoutant de la musique produite à Dakar ou Lagos."
           }
         ],
-        "formules": []
+        "formules": [],
+        "schema_ids": [
+          "3e-geo-10-village-planetaire"
+        ]
       },
       {
         "titre": "2. Échanges culturels : entre uniformisation et métissage",
@@ -18126,7 +18318,25 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "metadata_future": {
       "wolof_pret": false
-    }
+    },
+    "schemas": [
+      {
+        "id": "3e-geo-10-village-planetaire",
+        "titre": "La Terre, un « village planétaire » : moteurs d’intégration et limites d’un monde inégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma synthétique du village planétaire : moteurs de mondialisation et limites\">\n  <defs>\n    <marker id=\"g10Blue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#3B82F6\"/></marker>\n    <marker id=\"g10Red\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#E85D3F\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"700\" fill=\"#0F172A\">Le « village planétaire » (M. McLuhan) : interdépendance mondiale et fractures persistantes</text>\n\n  <!-- Gauche : 4 moteurs d'intégration -->\n  <rect x=\"22\" y=\"50\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"129\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">TIC &amp; Réseaux sociaux</text>\n  <text x=\"129\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Information instantanée</text>\n\n  <rect x=\"22\" y=\"106\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\"/>\n  <text x=\"129\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1D4ED8\">Transports rapides</text>\n  <text x=\"129\" y=\"141\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Rétrécissement espace-temps</text>\n\n  <rect x=\"22\" y=\"162\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"129\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Commerce &amp; Diasporas</text>\n  <text x=\"129\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Flux de biens, capitaux, transferts</text>\n\n  <rect x=\"22\" y=\"218\" width=\"214\" height=\"44\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"129\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#047857\">Métissage culturel</text>\n  <text x=\"129\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#0F172A\">Musique, sport, cinéma, langues</text>\n\n  <!-- Flèches vers le centre -->\n  <line x1=\"238\" y1=\"72\" x2=\"298\" y2=\"128\" stroke=\"#3B82F6\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"128\" x2=\"294\" y2=\"146\" stroke=\"#3B82F6\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"184\" x2=\"294\" y2=\"168\" stroke=\"#10B981\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n  <line x1=\"238\" y1=\"240\" x2=\"298\" y2=\"186\" stroke=\"#10B981\" stroke-width=\"2\" marker-end=\"url(#g10Blue)\"/>\n\n  <!-- Centre : Village planétaire -->\n  <circle cx=\"360\" cy=\"156\" r=\"60\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#FFFFFF\">VILLAGE</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#F2AE35\">PLANÉTAIRE</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#CBD5E1\">Interdépendance</text>\n\n  <!-- Flèches vers limites à droite -->\n  <line x1=\"422\" y1=\"128\" x2=\"476\" y2=\"86\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n  <line x1=\"422\" y1=\"156\" x2=\"476\" y2=\"156\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n  <line x1=\"422\" y1=\"184\" x2=\"476\" y2=\"226\" stroke=\"#E85D3F\" stroke-width=\"2\" marker-end=\"url(#g10Red)\"/>\n\n  <!-- Droite : 3 limites majeures -->\n  <rect x=\"484\" y=\"56\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">1. Inégalités &amp; Frontières</text>\n  <text x=\"591\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Écarts Nord/Sud, visas, murs</text>\n\n  <rect x=\"484\" y=\"128\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">2. Uniformisation culturelle</text>\n  <text x=\"591\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Pression sur les langues locales</text>\n\n  <rect x=\"484\" y=\"200\" width=\"214\" height=\"58\" rx=\"10\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"591\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">3. Crises globalisées</text>\n  <text x=\"591\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#0F172A\">Climat, pandémies, cyber-risques</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’expression « village planétaire » (Marshall McLuhan) décrit un monde où les distances s’effacent grâce aux médias et transports."
+          },
+          {
+            "num": 2,
+            "label": "Le défi de la jeunesse sénégalaise : s’ouvrir au monde numérique tout en valorisant son identité culturelle (enracinement et ouverture)."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "3eme-hist-01-decouvertes-mutations",
