@@ -6,3 +6,6 @@ coverage
 pnpm-lock.yaml
 *.md
 backend/src/generated
+
+# Corrigés d'annales générés (scripts/split-annales-corriges.mjs)
+frontend/src/lib/server/corriges/annales/

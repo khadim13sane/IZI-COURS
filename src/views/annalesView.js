@@ -1,5 +1,5 @@
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { BAC_SERIES_LIST, normalizeSubjectKey } from '../data/annales/index.js';
+import { BAC_SERIES_LIST, normalizeSubjectKey } from '../data/annales/helpers.js';
 import {
   renderAnnalesReader,
   bindAnnalesReader,
