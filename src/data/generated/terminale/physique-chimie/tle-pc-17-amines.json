@@ -269,6 +269,18 @@
         "Avec $\\text{H}_3\\text{O}^+$ : $\\text{CH}_3\\text{CH(NH}_2\\text{)C}_2\\text{H}_5 + \\text{H}_3\\text{O}^+ \\to \\text{CH}_3\\text{CH(NH}_3^+\\text{)C}_2\\text{H}_5 + \\text{H}_2\\text{O}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Neutraliser l'odeur du poisson avec du citron",
+      "enonce": "L'odeur du poisson frais devenu trop vieux est due à la triméthylamine $(\\text{CH}_3)_3\\text{N}$. Au marché de Soumbédioune, on ajoute souvent du jus de citron, de $\\text{pH} = 2{,}3$, pour atténuer cette odeur. On donne $\\text{p}K_a\\left((\\text{CH}_3)_3\\text{NH}^+ / (\\text{CH}_3)_3\\text{N}\\right) = 9{,}8$.\n1) Donner la classe de cette amine et son nom en nomenclature officielle.\n2) Écrire l'équation de sa réaction avec les ions oxonium $\\text{H}_3\\text{O}^+$.\n3) Calculer le rapport $\\frac{[(\\text{CH}_3)_3\\text{N}]}{[(\\text{CH}_3)_3\\text{NH}^+]}$ dans le jus de citron et expliquer pourquoi l'odeur disparaît.",
+      "corrige_etapes": [
+        "1) L'azote est lié à trois groupes carbonés : c'est une amine tertiaire. Son nom est la $N,N$-diméthylméthanamine.",
+        "2) $(\\text{CH}_3)_3\\text{N} + \\text{H}_3\\text{O}^+ \\rightleftharpoons (\\text{CH}_3)_3\\text{NH}^+ + \\text{H}_2\\text{O}$ : l'amine se comporte comme une base de Brönsted.",
+        "3) $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{base}]}{[\\text{acide}]}$ donc $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{\\text{pH} - \\text{p}K_a} = 10^{2{,}3 - 9{,}8} = 10^{-7{,}5} \\approx 3 \\times 10^{-8}$. L'amine est pratiquement entièrement transformée en ion ammonium $(\\text{CH}_3)_3\\text{NH}^+$, qui n'est pas volatil : l'odeur disparaît."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

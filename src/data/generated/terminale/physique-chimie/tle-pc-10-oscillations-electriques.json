@@ -257,6 +257,18 @@
         "$U_m = \\sqrt{\\frac{2 E_T}{C}} = \\sqrt{\\frac{5\\times 10^{-4}}{5\\times 10^{-6}}} = 10\\text{ V}$ ; $I_m = \\sqrt{\\frac{2 E_T}{L}} = \\sqrt{\\frac{5\\times 10^{-4}}{0,20}} = 0,050\\text{ A} = 50\\text{ mA}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Accorder un poste de radio sur une station",
+      "enonce": "Pour recevoir une station de radio émettant en ondes moyennes à $f_0 = 900\\text{ kHz}$, un poste utilise un circuit $(R, L, C)$ série de bobine $L = 0{,}20\\text{ mH}$ et de résistance totale $R = 10\\ \\Omega$. Le condensateur est de capacité variable.\n1) Quelle valeur faut-il donner à la capacité $C$ pour que le circuit soit en résonance d'intensité à $900\\text{ kHz}$ ?\n2) Calculer le facteur de qualité $Q$ du circuit.\n3) En déduire la largeur de la bande passante à $-3\\text{ dB}$ et conclure sur la sélectivité du poste.",
+      "corrige_etapes": [
+        "1) À la résonance d'intensité, $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, donc $C = \\frac{1}{4\\pi^2f_0^2L} = \\frac{1}{4\\pi^2 \\times (9{,}0 \\times 10^{5})^2 \\times 0{,}20 \\times 10^{-3}} \\approx 1{,}6 \\times 10^{-10}\\text{ F} = 160\\text{ pF}$.",
+        "2) $Q = \\frac{L\\omega_0}{R} = \\frac{2\\pi f_0 L}{R} = \\frac{2\\pi \\times 9{,}0 \\times 10^{5} \\times 0{,}20 \\times 10^{-3}}{10} \\approx 113$.",
+        "3) $\\Delta f = \\frac{f_0}{Q} = \\frac{900}{113} \\approx 8\\text{ kHz}$. Cette bande est étroite devant la fréquence d'accord : le poste sépare bien deux stations voisines (bonne sélectivité)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -183,7 +183,7 @@
       "enonce": "Expliquez le sens de cette expression en analysant les causes du vieillissement chinois et ses conséquences économiques et sociales.",
       "corrige_etapes": [
         "Causes du vieillissement accéléré : effet cumulé de 36 ans de politique de l’enfant unique (chute brutale de la natalité) et de l’allongement de l’espérance de vie (~78 ans), amplifié aujourd’hui par le coût élevé de la vie et de l’éducation qui maintient la fécondité autour de 1,0.",
-        "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 $) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
+        "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 USD) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
         "Conséquences économiques : baisse de la population en âge de travailler, hausse des coûts salariaux réduisant la compétitivité dans les industries de main-d’œuvre, ralentissement de la consommation et nécessité d’investir massivement dans la robotisation.",
         "Conséquences sociales : pression énorme sur des systèmes de retraite et de santé encore inégaux entre villes et campagnes, et charge familiale lourde du modèle « 4-2-1 »."
       ],
@@ -357,7 +357,7 @@
       "question": "Pourquoi dit-on que la Chine risque de « devenir vieille avant d’être riche » ?",
       "options": [
         "Parce que son espérance de vie diminue chaque année",
-        "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 $) reste nettement inférieur à celui des pays développés",
+        "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 USD) reste nettement inférieur à celui des pays développés",
         "Parce qu’elle refuse toute industrie de haute technologie",
         "Parce qu’elle n’a plus aucune ville dynamique"
       ],
@@ -422,7 +422,7 @@
     {
       "tag": "Vieillissement",
       "front": "Que signifie « devenir vieux avant d’être riche » pour la Chine ?",
-      "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 $) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
+      "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 USD) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
     },
     {
       "tag": "Société",

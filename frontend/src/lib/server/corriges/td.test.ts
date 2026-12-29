@@ -65,7 +65,8 @@ describe('corrigés de TD', () => {
       }
     }
     expect(checked).toBeGreaterThan(500);
-  });
+    // ~4 000 recherches dans un fichier de 12 Mo : plus de 5 s quand toute la suite tourne en parallèle.
+  }, 60_000);
 
   it('les TD du dossier et le TD rédigé à la main sont couverts', () => {
     expect(TD_CORRIGES_GROUP['6eme-maths-01-nombres-decimaux']).toBeTruthy();

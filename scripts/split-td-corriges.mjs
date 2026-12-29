@@ -74,7 +74,9 @@ export function buildOutputs({ lessons, folderDocs, curatedDocs }) {
       byId.delete(tdId);
       return;
     }
-    byId.set(tdId, { group: `${classId}__${subjectId}`, solutions });
+    // « maths » et « mathematiques » désignent la même matière : un seul fichier par classe.
+    const subject = subjectId === 'maths' ? 'mathematiques' : subjectId;
+    byId.set(tdId, { group: `${classId}__${subject}`, solutions });
   };
 
   for (const lesson of lessons) {

@@ -311,6 +311,18 @@
         "2. L'implantation d'un stimulateur cardiaque artificiel (**pacemaker**) rétablit une fréquence ventriculaire adaptée."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Un bloc auriculo-ventriculaire à l'hôpital",
+      "enonce": "À l'hôpital de Dakar, une patiente de $68\\text{ ans}$ se plaint de vertiges. Son pouls est régulier à $38\\text{ battements par minute}$. L'électrocardiogramme montre des ondes P (contraction des oreillettes) à $75\\text{ par minute}$ et des complexes QRS (contraction des ventricules) à $38\\text{ par minute}$, sans relation entre eux.\n1) Calculer la durée d'un cycle des oreillettes et d'un cycle des ventricules.\n2) Quelle structure impose normalement le rythme du cœur et par où l'excitation est-elle transmise aux ventricules ?\n3) Interpréter l'électrocardiogramme et proposer un traitement.",
+      "corrige_etapes": [
+        "1) Oreillettes : $\\frac{60}{75} = 0{,}80\\text{ s}$. Ventricules : $\\frac{60}{38} \\approx 1{,}58\\text{ s}$.",
+        "2) Le nœud sinusal, situé dans l'oreillette droite, est le centre automatique qui impose le rythme (environ $70$ à $80$ par minute au repos). L'excitation gagne les oreillettes, puis le nœud auriculo-ventriculaire, le faisceau de His et le réseau de Purkinje, qui l'amènent aux ventricules.",
+        "3) Les oreillettes battent au rythme du nœud sinusal, mais l'excitation ne passe plus aux ventricules : c'est un bloc auriculo-ventriculaire complet. Les ventricules se contractent alors au rythme plus lent d'un centre automatique situé plus bas (environ $38$ par minute), insuffisant pour irriguer le cerveau, d'où les vertiges. Le traitement est la pose d'un stimulateur cardiaque (pacemaker) qui impose un rythme normal aux ventricules."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

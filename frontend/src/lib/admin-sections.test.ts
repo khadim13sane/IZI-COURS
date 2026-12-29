@@ -106,7 +106,17 @@ describe('adminView.js garde toutes ses fonctions', () => {
   });
 
   it.each(EXISTING_TABS)('le panneau « %s » est toujours géré par adminView.js', (tab) => {
-    const handled = view.includes(`activeAdminTab === '${tab}'`) || view.includes(`'${tab}'`);
-    expect(handled).toBe(true);
+    // Une vraie branche (ou l'entrée de REMOTE_TABS), pas seulement la présence du mot entre guillemets.
+    const branch = new RegExp(`(?:activeAdminTab|tab) === '${tab}'`);
+    const remote = new RegExp(`REMOTE_TABS = new Set\\(\\[[^\\]]*'${tab}'`);
+    expect(branch.test(view) || remote.test(view)).toBe(true);
+  });
+
+  it('accessibilité : navigation sans faux onglets, focus piégé dans le tiroir, annonce ciblée', () => {
+    expect(view).not.toContain('role="tab"');
+    expect(view).not.toContain('aria-live="polite"><p');
+    expect(view).toContain('trapTabKey');
+    expect(view).toContain('id="admin-live"');
+    expect(view).toContain('aria-describedby="admin-unlock-help"');
   });
 });

@@ -37,11 +37,14 @@ import {
 import { openAuthModal } from '../components/authModal.js';
 import { renderOverviewPanel } from './adminOverview.js';
 import { ADMIN_SECTIONS, sectionOfTab, normalizeTab, defaultTabOf } from '../lib/adminSections.js';
+import { trapTabKey } from '../lib/focusTrap.js';
 import { computeCatalogStats } from '../lib/catalogStats.js';
 import { INITIAL_LESSONS } from '../data/lessons.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 
+// Après un changement de section ou de rubrique la vue est redessinée : on rend le focus au bouton choisi.
+let pendingAdminFocus = null;
 let activeAdminTab = 'overview';
 let editingLessonId = '';
 
@@ -168,7 +171,7 @@ export function renderAdminView(store) {
 
   return `
     <div class="container">
-      ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }])}
+      ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }, { label: section.label }])}
 
       <section class="section adm-section">
         <div class="adm-shell">
@@ -180,17 +183,17 @@ export function renderAdminView(store) {
           <div class="adm-main">
             <header class="adm-head">
               <div>
-                <div class="adm-crumb">Administration / ${escapeHtml(section.label)}</div>
                 <h1>${escapeHtml(section.label)}</h1>
                 <p class="muted">${escapeHtml(section.subtitle)}</p>
               </div>
               <div class="cluster">
-                <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm" title="Ouvre tous les corrigés de TD, annales de dissertation et quotas IA dans ton navigateur">
+                <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm" aria-describedby="admin-unlock-help">
                   Tout débloquer : ${isAdminUnlockAll() ? 'ON' : 'OFF'}
                 </button>
                 <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser l’aperçu</button>
               </div>
             </header>
+            <p class="muted adm-help" id="admin-unlock-help">« Tout débloquer » ouvre, dans ce navigateur seulement, tous les corrigés de TD, les annales de dissertation et les quotas IA (aperçu élève).</p>
 
             <div class="adm-statsbar" id="admin-cloud-stats-bar">
               <span class="badge badge-violet">Base en ligne</span>
@@ -199,9 +202,9 @@ export function renderAdminView(store) {
 
             ${
               section.tabs.length > 1
-                ? `<div class="adm-subtabs" role="tablist" aria-label="Rubriques de ${escapeHtml(section.label)}">
-              ${section.tabs.map((t) => `<button type="button" role="tab" aria-selected="${t.tab === activeAdminTab}" class="adm-subtab ${t.tab === activeAdminTab ? 'is-active' : ''}" data-admin-tab="${t.tab}">${escapeHtml(t.label)}</button>`).join('')}
-            </div>`
+                ? `<nav class="adm-subtabs" aria-label="Rubriques de ${escapeHtml(section.label)}">
+              ${section.tabs.map((t) => `<button type="button" class="adm-subtab ${t.tab === activeAdminTab ? 'is-active' : ''}" ${t.tab === activeAdminTab ? 'aria-current="page"' : ''} data-admin-tab="${t.tab}">${escapeHtml(t.label)}</button>`).join('')}
+            </nav>`
                 : ''
             }
 
@@ -540,7 +543,13 @@ async function openStudentFiche(container, id) {
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay || (e.target instanceof Element && e.target.closest('[data-fiche-close]'))) close();
   });
-  overlay.addEventListener('keydown', (e) => e.key === 'Escape' && close());
+  overlay.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close();
+    else {
+      const drawer = overlay.querySelector('#admin-fiche-body');
+      if (drawer) trapTabKey(drawer, e);
+    }
+  });
   container.appendChild(overlay);
   overlay.querySelector('#admin-fiche-body')?.focus();
   const res = await fetchAdminUser(id);
@@ -638,12 +647,13 @@ function renderRemoteTabShell() {
       </div>`;
   }
   if (activeAdminTab === 'overview') {
-    return '<div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>';
+    return '<div class="sr-only" role="status" id="admin-live"></div><div id="admin-remote-panel"><p class="muted">Chargement...</p></div>';
   }
   return `
     <div class="card stack-sm" id="admin-remote-card">
       ${toolbar}
-      <div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>
+      <div class="sr-only" role="status" id="admin-live"></div>
+      <div id="admin-remote-panel"><p class="muted">Chargement...</p></div>
     </div>`;
 }
 
@@ -1087,7 +1097,14 @@ function paintRemotePanel(panel) {
   }`;
 }
 
-async function loadRemotePanel(container, { append = false } = {}) {
+// Annonce aux lecteurs d'écran la fin du chargement (et non tout le contenu du panneau).
+async function loadRemotePanel(container, options = {}) {
+  await loadRemotePanelContent(container, options);
+  const live = container.querySelector('#admin-live');
+  if (live && !options.append) live.textContent = 'Rubrique chargée.';
+}
+
+async function loadRemotePanelContent(container, { append = false } = {}) {
   const panel = container.querySelector('#admin-remote-panel');
   if (!panel) return;
   const tab = activeAdminTab;
@@ -1489,9 +1506,23 @@ export function bindAdminView(container, store, rerender) {
   // Sur mobile la barre défile : garde la section active visible.
   container.querySelector('.adm-nav-btn.is-active')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 
+  // Le dégradé du bord droit n'a de sens que tant qu'il reste des sections à faire défiler.
+  const navEl = container.querySelector('.adm-nav');
+  if (navEl) {
+    const updateNavEdge = () => navEl.classList.toggle('is-end', navEl.scrollLeft + navEl.clientWidth >= navEl.scrollWidth - 2);
+    navEl.addEventListener('scroll', updateNavEdge, { passive: true });
+    updateNavEdge();
+  }
+
+  if (pendingAdminFocus) {
+    container.querySelector(pendingAdminFocus)?.focus({ preventScroll: true });
+    pendingAdminFocus = null;
+  }
+
   container.querySelectorAll('[data-admin-section]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeAdminTab = defaultTabOf(btn.dataset.adminSection);
+      pendingAdminFocus = `[data-admin-section="${btn.dataset.adminSection}"]`;
       rerender();
     });
   });
@@ -1499,6 +1530,7 @@ export function bindAdminView(container, store, rerender) {
   container.querySelectorAll('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeAdminTab = btn.dataset.adminTab;
+      pendingAdminFocus = `[data-admin-tab="${btn.dataset.adminTab}"]`;
       rerender();
     });
   });

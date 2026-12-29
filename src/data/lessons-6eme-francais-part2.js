@@ -565,7 +565,7 @@ export const LESSONS_6EME_FRANCAIS_PART2 = [
             body: 'N’écris jamais *« elles ont mangées » : avec l’auxiliaire avoir (« ont »), le participe passé ne s’accorde pas avec le sujet (« elles ») ! On écrit « elles ont mangé ».'
           }
         ]
-      },,
+      },
       {
         id: 'sec-6f11-homophones',
         title: '2. Méthode pour distinguer les homophones grammaticaux',

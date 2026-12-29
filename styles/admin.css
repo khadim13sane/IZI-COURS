@@ -98,10 +98,10 @@
   margin: 0.3rem 0 0;
 }
 
-.adm-crumb {
-  color: var(--violet-700);
-  font-size: 0.9rem;
-  font-weight: 600;
+.adm-help {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 
 .adm-statsbar {
@@ -112,7 +112,7 @@
   padding: 0.7rem 1rem;
   background: var(--bg-lavender-soft);
   border-radius: var(--radius-lg);
-  font-size: 0.86rem;
+  font-size: 0.875rem;
 }
 
 /* Sous-onglets */
@@ -158,6 +158,11 @@
     /* Estompe le bord droit : indique qu'il y a d'autres sections à faire défiler */
     -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
     mask-image: linear-gradient(to right, #000 88%, transparent);
+  }
+
+  .adm-nav.is-end {
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .adm-nav-btn {
@@ -239,7 +244,7 @@
   padding-top: 0.5rem;
   border-top: 1px solid var(--indigo-100);
   color: var(--text-muted);
-  font-size: 0.82rem;
+  font-size: 0.875rem;
   line-height: 1.5;
 }
 
@@ -288,7 +293,7 @@
   max-width: 100%;
   min-height: 1em;
   color: var(--text-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   white-space: nowrap;
 }
 

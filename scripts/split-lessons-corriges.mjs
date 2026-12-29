@@ -34,12 +34,20 @@ export function stripLessonSolutions(lesson) {
   return stripped ? { ...lesson, exercises, corrigesServeur: true } : lesson;
 }
 
+/**
+ * JSON.stringify écrit un « trou » ou un `undefined` de tableau (virgule en trop dans une source)
+ * en `null`, que le code ne saurait pas ignorer comme `map`/`forEach` ignorent un trou : on les écarte.
+ */
+function dropEmptySlots(_key, value) {
+  return Array.isArray(value) ? value.filter((x) => x !== undefined) : value;
+}
+
 export function renderPublicFile(lessons) {
   return (
     '// GÉNÉRÉ par scripts/split-lessons-corriges.mjs : ne pas éditer à la main.\n' +
     '// Leçons sans corrections d\'exercices (servies par izikit, Pass exigé). Source : lessons.source.js\n' +
     'export const PUBLIC_LESSONS = [\n' +
-    lessons.map((l) => JSON.stringify(stripLessonSolutions(l))).join(',\n') +
+    lessons.map((l) => JSON.stringify(stripLessonSolutions(l), dropEmptySlots)).join(',\n') +
     '\n];\n'
   );
 }

@@ -58,7 +58,7 @@ export function buildOutputs(papers) {
   const publicPapers = [];
   const privateFiles = new Map();
   for (const paper of papers) {
-    if (paper.isFree) {
+    if (paper.isFree && !paper.corrigesTranscritsPayants) {
       publicPapers.push(paper);
       continue;
     }

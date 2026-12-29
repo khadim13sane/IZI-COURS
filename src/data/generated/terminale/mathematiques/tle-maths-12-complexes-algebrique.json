@@ -329,6 +329,18 @@
         "$Z \\in i\\mathbb{R} \\iff \\operatorname{Re}(Z) = 0$ et $z \\neq -1 \\iff x^2 + x + y^2 - 2y = 0 \\iff \\left(x + \\frac{1}{2}\\right)^2 + (y - 1)^2 = \\frac{5}{4}$ : c’est le cercle de diamètre $[AB]$ privé du point $B(-1 ; 0)$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Borner un terrain à Thiès",
+      "enonce": "Le plan complexe est muni d'un repère orthonormé $(O\\,;\\,\\vec{u}, \\vec{v})$ d'unité $100\\text{ m}$. Un géomètre de Thiès place trois bornes $A$, $B$ et $C$ d'affixes $z_A = 1 + i$, $z_B = 4 + 5i$ et $z_C = 8i$.\n1) Calculer les distances $AB$, $BC$ et $AC$. Quelle est la nature du triangle $ABC$ ?\n2) Déterminer l'affixe du point $D$ tel que $ABCD$ soit un carré.\n3) Calculer l'aire du terrain $ABCD$ en hectares ($1\\text{ ha} = 10\\,000\\text{ m}^2$).",
+      "corrige_etapes": [
+        "1) $z_B - z_A = 3 + 4i$ donc $AB = |3 + 4i| = 5$. $z_C - z_B = -4 + 3i$ donc $BC = 5$. $z_C - z_A = -1 + 7i$ donc $AC = \\sqrt{50} = 5\\sqrt{2}$. Comme $AB = BC$ et $AB^2 + BC^2 = 50 = AC^2$, le triangle $ABC$ est rectangle isocèle en $B$.",
+        "2) $ABCD$ est un carré si et seulement si c'est un parallélogramme (le triangle étant rectangle isocèle en $B$) : $z_D = z_A + z_C - z_B = (1 + i) + 8i - (4 + 5i) = -3 + 4i$. Vérification : $z_D - z_A = -4 + 3i$ et $|-4 + 3i| = 5$.",
+        "3) Le côté vaut $5$ unités, soit $500\\text{ m}$. L'aire est $500^2 = 250\\,000\\text{ m}^2 = 25\\text{ ha}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

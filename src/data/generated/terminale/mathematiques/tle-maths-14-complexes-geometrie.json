@@ -337,6 +337,18 @@
         "2) Une similitude de rapport $k = 2$ transforme tout cercle en un cercle de rayon $k R = 2 \\times 3 = 6$, dont le centre est $A' = s(A)$ : $z_{A'} = (1 - i\\sqrt{3})(1) + 2i\\sqrt{3} = 1 + i\\sqrt{3}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Agrandir un plan de lotissement avec une similitude",
+      "enonce": "Un logiciel de dessin agrandit le plan d'un lotissement de Rufisque par la transformation $s$ du plan complexe qui, au point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = (1 + i\\sqrt{3})\\,z + 2$.\n1) Donner la nature de $s$ et ses éléments caractéristiques (rapport, angle).\n2) Déterminer l'affixe $\\omega$ du point invariant $\\Omega$ et écrire $s$ sous la forme $z' - \\omega = a(z - \\omega)$.\n3) Une borne du plan est en $A(1)$. Calculer l'affixe de son image $A'$ et la distance $\\Omega A'$.",
+      "corrige_etapes": [
+        "1) $s$ est de la forme $z' = az + b$ avec $a = 1 + i\\sqrt{3} \\neq 1$ : c'est une similitude directe de rapport $|a| = 2$ et d'angle $\\arg a = \\frac{\\pi}{3}$ (car $a = 2\\,e^{i\\pi/3}$).",
+        "2) Le point invariant vérifie $\\omega = (1 + i\\sqrt{3})\\,\\omega + 2$, soit $-i\\sqrt{3}\\,\\omega = 2$, donc $\\omega = \\frac{2}{-i\\sqrt{3}} = \\frac{2i}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}\\,i$. Par soustraction, $z' - \\omega = (1 + i\\sqrt{3})(z - \\omega)$ : $s$ est la similitude de centre $\\Omega$, de rapport $2$ et d'angle $\\frac{\\pi}{3}$.",
+        "3) $z_{A'} = (1 + i\\sqrt{3}) \\times 1 + 2 = 3 + i\\sqrt{3}$. Alors $\\Omega A' = 2\\,\\Omega A$ avec $\\Omega A = \\left|1 - \\frac{2i}{\\sqrt{3}}\\right| = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$, donc $\\Omega A' = 2\\sqrt{\\frac{7}{3}} \\approx 3{,}05$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

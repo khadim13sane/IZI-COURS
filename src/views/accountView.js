@@ -1,3 +1,4 @@
+import { realFirstName } from '../utils/profileName.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { renderIcon } from '../components/icons.js';
@@ -40,7 +41,7 @@ export function renderAccountView(store) {
       .map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : null))
       .filter(Boolean)
   ).size;
-  const parentSummaryText = `Bilan Daradji de ${profile.firstName} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
+  const parentSummaryText = `Bilan Daradji de ${realFirstName(profile) || 'l’élève'} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
 
   return `
     <div class="container">
@@ -132,7 +133,7 @@ export function renderAccountView(store) {
               <div class="grid grid-2">
                 <div class="form-field">
                   <label for="prof-firstName">Prénom</label>
-                  <input id="prof-firstName" name="firstName" class="input" value="${escapeHtml(profile.firstName)}" required />
+                  <input id="prof-firstName" name="firstName" class="input" value="${escapeHtml(realFirstName(profile))}" required />
                 </div>
                 <div class="form-field">
                   <label for="prof-lastName">Nom</label>

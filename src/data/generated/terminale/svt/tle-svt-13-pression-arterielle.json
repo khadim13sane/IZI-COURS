@@ -314,6 +314,18 @@
         "À $20\\text{ min}$, l'élévation de la rénine, de l'aldostérone et de l'ADH traduit la régulation hormonale : aldostérone et ADH augmentent la réabsorption rénale de $Na^+$ et d'eau, ce qui réduit fortement le volume urinaire (antidiurèse) pour restaurer la volémie."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Hypertension et barorécepteurs",
+      "enonce": "Au centre de santé de Pikine, la pression artérielle d'un patient est de $160/100\\text{ mmHg}$ (systolique/diastolique). On calcule la pression artérielle moyenne par : $\\text{PAM} = P_d + \\frac{P_s - P_d}{3}$. Pour une personne en bonne santé, on prend $120/80\\text{ mmHg}$. On rappelle que la compression des artères carotides chez un sujet normal provoque une élévation de la pression artérielle.\n1) Calculer la PAM du patient et celle d'une personne en bonne santé.\n2) Décrire comment les barorécepteurs corrigent une baisse brutale de pression, par exemple en se levant vite.\n3) Le médecin conseille de réduire le sel. Expliquer pourquoi un excès de sel peut favoriser l'hypertension.",
+      "corrige_etapes": [
+        "1) Patient : $\\text{PAM} = 100 + \\frac{160 - 100}{3} = 100 + 20 = 120\\text{ mmHg}$. Personne en bonne santé : $80 + \\frac{120 - 80}{3} \\approx 93\\text{ mmHg}$. La PAM du patient est nettement supérieure.",
+        "2) Les barorécepteurs de la crosse aortique et des sinus carotidiens détectent la baisse de pression : la fréquence des influx qu'ils envoient au bulbe rachidien diminue. Le centre cardio-vasculaire augmente alors l'activité sympathique et diminue l'activité parasympathique : le cœur accélère et se contracte plus fortement, et les artérioles se resserrent. La pression remonte. La compression des carotides imite une baisse de pression en aval et déclenche la même réponse.",
+        "3) Un excès de sodium retient l'eau dans le sang et augmente le volume sanguin, donc le débit et la pression sur les parois des artères. À long terme, la pression reste élevée, avec un risque d'accident vasculaire cérébral et d'atteinte rénale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

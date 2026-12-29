@@ -258,6 +258,18 @@
         "$F_m = I_m L B = 0,4 \\times 9,42 \\times 0,5 \\approx 1,88\\text{ N}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Tige sur rails inclinés",
+      "enonce": "Lors d'un TP au lycée de Saint-Louis, une tige de cuivre homogène, de masse $m = 15\\text{ g}$ et de longueur $L = 20\\text{ cm}$, repose perpendiculairement à deux rails parallèles, conducteurs, inclinés d'un angle $\\alpha = 20°$ sur l'horizontale. L'ensemble baigne dans un champ magnétique uniforme vertical $B = 0{,}10\\text{ T}$. Le contact est sans frottement et on prend $g = 10\\text{ m.s}^{-2}$.\n1) Faire le bilan des forces appliquées à la tige lorsqu'elle est parcourue par un courant $I$ et préciser la direction de la force de Laplace.\n2) Exprimer l'intensité $I$ qui maintient la tige en équilibre, puis la calculer.\n3) Calculer la valeur de la force de Laplace dans ce cas.",
+      "corrige_etapes": [
+        "1) La tige est soumise à son poids $\\vec{P}$ (vertical, vers le bas), à la réaction des rails $\\vec{R}$ (perpendiculaire aux rails, sans frottement) et à la force de Laplace $\\vec{F} = I\\vec{L} \\wedge \\vec{B}$. Comme $\\vec{B}$ est vertical et la tige horizontale, $\\vec{F}$ est horizontale et perpendiculaire à la tige.",
+        "2) À l'équilibre, la somme des projections sur la ligne de plus grande pente est nulle : $F\\cos\\alpha - mg\\sin\\alpha = 0$, avec $F = ILB$. D'où $I = \\frac{mg\\tan\\alpha}{LB} = \\frac{0{,}015 \\times 10 \\times \\tan 20°}{0{,}20 \\times 0{,}10} \\approx \\frac{0{,}15 \\times 0{,}364}{0{,}020} \\approx 2{,}7\\text{ A}$.",
+        "3) $F = ILB = 2{,}73 \\times 0{,}20 \\times 0{,}10 \\approx 5{,}5 \\times 10^{-2}\\text{ N}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

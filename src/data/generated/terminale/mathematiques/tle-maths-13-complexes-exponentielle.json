@@ -324,6 +324,18 @@
         "2) Puisque $0 < \\frac{\\theta}{2} < \\pi$, on a $\\sin\\left(\\frac{\\theta}{2}\\right) > 0$. Ainsi $|Z| = 2\\sin\\left(\\frac{\\theta}{2}\\right)$ et $\\arg(Z) \\equiv \\frac{\\theta - \\pi}{2} \\pmod{2\\pi}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'étoile verte du drapeau du Sénégal",
+      "enonce": "Le drapeau du Sénégal porte en son centre une étoile verte à cinq branches. On modélise ses cinq sommets par les points $S_k$ ($k = 0, 1, 2, 3, 4$) du plan complexe d'affixes $z_k = r\\,e^{i\\left(\\frac{\\pi}{2} + \\frac{2k\\pi}{5}\\right)}$ avec $r = 10\\text{ cm}$ : ils sont sur un cercle de centre $O$ et $S_0$ est le sommet du haut.\n1) Écrire $z_0$ et montrer que $z_k = z_0\\,\\omega^k$ où $\\omega = e^{2i\\pi/5}$.\n2) Montrer que $z^5 = r^5\\,i$ pour $z = z_k$, puis que $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$. En déduire la somme $z_0 + z_1 + z_2 + z_3 + z_4$.\n3) Calculer la distance entre deux sommets consécutifs.",
+      "corrige_etapes": [
+        "1) $z_0 = r\\,e^{i\\pi/2} = ri = 10i$. Pour tout $k$, $z_k = r\\,e^{i\\pi/2}\\,e^{2ik\\pi/5} = z_0\\,\\omega^k$.",
+        "2) $z_k^5 = z_0^5\\,\\omega^{5k} = z_0^5 \\times \\left(e^{2i\\pi}\\right)^k = z_0^5 = r^5\\,i^5 = r^5\\,i$. Les nombres $\\omega^k$ sont les racines cinquièmes de l'unité, solutions de $z^5 - 1 = 0$ ; comme $z^5 - 1 = (z - 1)(1 + z + z^2 + z^3 + z^4)$ et $\\omega \\neq 1$, on a $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$. Donc $\\sum_{k=0}^{4} z_k = z_0\\sum_{k=0}^{4}\\omega^k = 0$ : le centre $O$ est l'isobarycentre des sommets.",
+        "3) $|z_{k+1} - z_k| = |z_k|\\,|\\omega - 1| = r\\left|e^{2i\\pi/5} - 1\\right| = r \\times 2\\sin\\frac{\\pi}{5} \\approx 10 \\times 2 \\times 0{,}588 \\approx 11{,}8\\text{ cm}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

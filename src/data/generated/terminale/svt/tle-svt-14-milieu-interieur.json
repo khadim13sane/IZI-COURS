@@ -274,6 +274,18 @@
         "Lorsque l’albumine chute à $16\\text{ g/L}$, la force de rappel de l’eau vers le sang diminue fortement : l’eau filtrée reste dans l’espace interstitiel, provoquant les œdèmes."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Hématocrite et paludisme",
+      "enonce": "Au poste de santé d'un village de Casamance, un enfant fiévreux est diagnostiqué paludéen. L'infirmier prélève du sang dans un tube capillaire : après centrifugation, le tube de $10\\text{ cm}$ contient $2{,}8\\text{ cm}$ de culot rouge (hématies), une très fine couche blanchâtre (leucocytes et plaquettes) et le reste de plasma. Chez un enfant en bonne santé, l'hématocrite est d'environ $35$ à $40\\ \\%$.\n1) Calculer l'hématocrite de l'enfant et conclure.\n2) Expliquer le lien avec le paludisme.\n3) Pour une diarrhée associée, on donne une solution de réhydratation orale (eau, sel, sucre). Justifier son intérêt pour le milieu intérieur.",
+      "corrige_etapes": [
+        "1) Hématocrite $= \\frac{2{,}8}{10} \\times 100 = 28\\ \\%$, inférieur à la normale : l'enfant est anémique.",
+        "2) Le parasite du paludisme, Plasmodium, se développe dans les hématies et les détruit lorsqu'il les éclate : le nombre d'hématies diminue, d'où l'anémie, la pâleur et la fatigue.",
+        "3) La diarrhée fait perdre de l'eau et des sels minéraux, ce qui diminue le volume du plasma et modifie le milieu intérieur. La solution de réhydratation compense ces pertes : le glucose facilite l'absorption intestinale du sodium et de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

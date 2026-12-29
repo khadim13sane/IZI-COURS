@@ -15767,11 +15767,11 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Sujet type BFEM — Commentaire de tableau statistique",
-        "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 $ | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 $ | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 $ | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 $ | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
+        "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 USD | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 USD | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 USD | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 USD | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
         "corrige_etapes": [
           "1) Classement et catégories : 1er Norvège (IDH 0,966 : pays développé du Nord) ; 2e Brésil (IDH 0,760 : pays émergent) ; 3e Sénégal (IDH 0,517 : pays en développement en transition) ; 4e Niger (IDH 0,394 : Pays le Moins Avancé / PMA).",
           "2) Comparaison Norvège / Sénégal : Rapport du PIB/habitant = 87 000 / 1 700 = environ 51 fois plus élevé en Norvège qu'au Sénégal. Pour l'espérance de vie, l'écart est de 83 - 68 = 15 années de vie supplémentaires en moyenne en Norvège.",
-          "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 $) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
+          "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 USD) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
         ],
         "necessite_schema": false
       }
@@ -72732,7 +72732,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment le système-monde parvient-il simultanément à unifier la planète par une mise en réseau sans précédent tout en renforçant la hiérarchisation des territoires et les fractures socio-économiques ?",
           "INTRODUCTION RÉDIGÉE : Depuis la fin du XXe siècle, l’accélération de la mondialisation a transformé la planète en un véritable système-monde où aucun territoire n’évolue plus en vase clos. Porté par la révolution des transports, du numérique et de la libéralisation financière, cet espace réticulaire multiplie les interdépendances entre les continents. Pourtant, loin d’instaurer une prospérité homogène, cette intégration planétaire s’accompagne d’une vive concurrence territoriale et d’écarts de développement persistants. Dès lors, comment le système-monde parvient-il à unifier les espaces par l’intensification des flux tout en produisant des hiérarchies profondes et des tensions majeures ? Nous analyserons d’abord les moteurs et les flux qui fondent l’interdépendance planétaire, avant d’étudier la hiérarchisation inégale des territoires entre centres et périphéries, puis les contestations et défis géopolitiques qui redessinent aujourd’hui ce système.",
-          "PLAN DÉTAILLÉ — I. Un système-monde unifié par l’intensification des flux et le jeu des acteurs : A. La révolution des transports (maritimisation, conteneurisation, façades maritimes) et des TIC (câbles sous-marins, instantanéité). B. L’explosion des flux matériels (marchandises > 24 000 Mds $) et immatériels (capitaux, IDE, données, mobilités humaines). C. Des acteurs moteurs qui connectent les territoires (stratégies de DIPP des FMN, politiques d’attractivité des États, régulation de l’OMC/FMI).",
+          "PLAN DÉTAILLÉ — I. Un système-monde unifié par l’intensification des flux et le jeu des acteurs : A. La révolution des transports (maritimisation, conteneurisation, façades maritimes) et des TIC (câbles sous-marins, instantanéité). B. L’explosion des flux matériels (marchandises > 24 000 Mds USD) et immatériels (capitaux, IDE, données, mobilités humaines). C. Des acteurs moteurs qui connectent les territoires (stratégies de DIPP des FMN, politiques d’attractivité des États, régulation de l’OMC/FMI).",
           "PLAN DÉTAILLÉ — II. Une intégration sélective qui hiérarchise les territoires : A. La domination persistante des centres d’impulsion traditionnels (Triade, villes mondiales, économie d’archipel). B. La recomposition portée par les puissances émergentes (Chine, Inde, Brésil, BRICS+) qui bousculent l’ordre ancien. C. La vulnérabilité des périphéries extraverties et la marginalisation relative des PMA, notamment en Afrique subsaharienne (~3 % du commerce mondial).",
           "PLAN DÉTAILLÉ — III. Des fractures et des contestations qui remettent en cause l’équilibre du système : A. Creusement des inégalités sociales internes et sentiment de déclassement. B. Retour des rivalités géopolitiques, protectionnisme et fragilité des chaînes logistiques (guerre commerciale sino-américaine, crises maritimes). C. Urgence climatique, injustice environnementale et quête d’une gouvernance mondiale plus équilibrée (réforme de l’ONU, intégrations régionales comme la ZLECAf).",
           "CONCLUSION RÉDIGÉE : En définitive, le système-monde présente un visage fondamentalement ambivalent. S’il a incontestablement raccourci les distances et intégré l’ensemble des continents dans un vaste réseau d’échanges matériels, financiers et culturels, il demeure un espace profondément sélectif qui concentre la richesse dans les métropoles centrales et les pôles émergents tout en exposant les périphéries les plus fragiles. Face aux tensions géopolitiques et à l’urgence climatique, l’avenir de la mondialisation dépendra moins d’un repli illusoire que de la capacité des États et des organisations internationales à bâtir une gouvernance multipolaire plus juste, dans laquelle l’Afrique entend désormais peser par son intégration continentale et la valorisation locale de ses ressources."
@@ -72890,7 +72890,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "Système-monde : espace planétaire unifié par des interdépendances économiques, politiques, financières et culturelles, mais fortement hiérarchisé.",
       "Flux matériels : plus de 80 % du volume des marchandises circulent par mer (maritimisation, conteneurisation, façades maritimes, détroits stratégiques).",
-      "Flux immatériels : explosion de la finance (Forex > 7 500 Mds $/jour) et des données numériques (98 % via câbles sous-marins en fibre optique).",
+      "Flux immatériels : explosion de la finance (Forex > 7 500 Mds USD/jour) et des données numériques (98 % via câbles sous-marins en fibre optique).",
       "Acteurs majeurs : FMN (stratégie de DIPP, > 2/3 du commerce mondial), États (souveraineté, aménagement, retour des politiques industrielles), organisations internationales (OMC, FMI, ONU, G20, BRICS+) et société civile (ONG, diasporas).",
       "Hiérarchisation spatiale : centres d’impulsion traditionnels (Triade, villes mondiales), puissances émergentes (Chine, Inde, Brésil), périphéries intégrées extraverties et périphéries marginalisées (PMA).",
       "Insertion paradoxale de l’Afrique : seulement ~3 % du commerce mondial de marchandises, mais un poids démographique croissant (~18 %), des minerais critiques stratégiques et l’ambition de la ZLECAf.",
@@ -73192,7 +73192,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "INTRODUCTION RÉDIGÉE : S’étendant sur près de 21,8 millions de km² entre trois océans, l’espace nord-américain (États-Unis, Canada, Mexique) impressionne par sa démesure géographique. Depuis la colonisation européenne jusqu’à l’affirmation de l’hyperpuissance américaine, la richesse de ses sols, de son sous-sol et de ses fleuves a largement alimenté son essor économique. Pourtant, des incendies géants du Canada aux ouragans du golfe du Mexique en passant par la menace sismique californienne, la nature nord-américaine se révèle également brutale et imprévisible. Dès lors, comment un milieu naturel aussi contrasté peut-il être à la fois le socle de la première puissance économique mondiale et un espace de vulnérabilités majeures ? Nous montrerons d’abord les atouts exceptionnels de ce cadre naturel, avant d’analyser ses contraintes et risques multiples, puis d’évaluer la maîtrise technique et les limites écologiques de sa mise en valeur.",
           "PLAN DÉTAILLÉ — I. Des atouts naturels d’une ampleur exceptionnelle au service de la puissance : A. Une immensité territoriale ouverte sur trois façades maritimes (Atlantique, Pacifique, Arctique) et structurée par de vastes plaines centrales fertiles. B. Un réseau hydrographique remarquable (Grands Lacs-Saint-Laurent, Mississippi-Missouri) favorisant le transport, l’irrigation et l’hydroélectricité. C. Un réservoir agricole, forestier, minier et énergétique de premier rang (pétrole/gaz de schiste américains, sables bitumineux et potasse canadiens, argent et pétrole mexicains).",
           "PLAN DÉTAILLÉ — II. Des contraintes sévères et des risques naturels majeurs : A. Des contraintes liées au relief méridien et aux latitudes extrêmes (barrière des Rocheuses, grand froid et pergélisol du Nord canadien, aridité à l’ouest du 100e méridien). B. Des risques géologiques permanents sur la façade pacifique (Ceinture de feu, faille de San Andreas, volcans mexicains). C. Des aléas climatiques violents amplifiés par le réchauffement (Tornado Alley, blizzards, ouragans comme Katrina ou Ian, mégasécheresses et mégafeux canadiens).",
-          "PLAN DÉTAILLÉ — III. Une maîtrise humaine remarquable mais confrontée à ses limites écologiques et sociales : A. Une longue tradition d’aménagement volontariste (voies transcontinentales, voie maritime du Saint-Laurent, grands barrages du Colorado, surveillance NOAA et normes parasismiques). B. Une surexploitation des ressources qui fragilise les équilibres (épuisement du Colorado et de la nappe de l’Ogallala, empreinte carbone très élevée). C. Des vulnérabilités socio-spatiales inégales face aux catastrophes (coûts dépassant 100 Mds $/an, populations modestes plus exposées) imposant une transition écologique urgente.",
+          "PLAN DÉTAILLÉ — III. Une maîtrise humaine remarquable mais confrontée à ses limites écologiques et sociales : A. Une longue tradition d’aménagement volontariste (voies transcontinentales, voie maritime du Saint-Laurent, grands barrages du Colorado, surveillance NOAA et normes parasismiques). B. Une surexploitation des ressources qui fragilise les équilibres (épuisement du Colorado et de la nappe de l’Ogallala, empreinte carbone très élevée). C. Des vulnérabilités socio-spatiales inégales face aux catastrophes (coûts dépassant 100 Mds USD/an, populations modestes plus exposées) imposant une transition écologique urgente.",
           "CONCLUSION RÉDIGÉE : Au terme de cette analyse, le milieu naturel nord-américain apparaît bien comme un espace de contrastes extrêmes, à la fois généreux et exigeant. Si ses plaines fertiles, ses grands axes fluviaux et ses immenses réserves énergétiques et minières ont fourni le socle matériel de la puissance nord-américaine, ses contraintes climatiques et ses risques géologiques demeurent redoutables. C’est en définitive la capacité d’aménagement, d’innovation et d’investissement des sociétés nord-américaines qui a transformé ces potentialités en puissance. Toutefois, face à l’intensification des catastrophes climatiques et au stress hydrique de l’Ouest, le défi du XXIe siècle n’est plus de dominer la nature par la technique, mais d’inventer un modèle de développement plus sobre et véritablement résilient."
         ],
         "necessite_schema": false
@@ -74025,7 +74025,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "titre": "IV. Frontières, tensions migratoires et incertitudes géopolitiques",
         "explication_complete": [
-          "La frontière entre les États-Unis et le Mexique — longue de 3 145 km entre San Diego/Tijuana et Brownsville/Matamoros — incarne le paradoxe fondamental de la construction nord-américaine : elle est à la fois la frontière la plus traversée au monde par les flux économiques (des dizaines de milliers de camions et plus d’un million de passages légaux quotidiens) et l’une des plus militarisées et des plus inégalitaires de la planète, séparant deux pays dont le PIB par habitant varie du simple au sextuple (~82 000 $ aux États-Unis contre ~14 000 $ au Mexique). Contrairement à l’espace Schengen européen, la libre circulation s’arrête strictement aux marchandises et aux capitaux : les personnes restent soumises à un contrôle sévère.",
+          "La frontière entre les États-Unis et le Mexique — longue de 3 145 km entre San Diego/Tijuana et Brownsville/Matamoros — incarne le paradoxe fondamental de la construction nord-américaine : elle est à la fois la frontière la plus traversée au monde par les flux économiques (des dizaines de milliers de camions et plus d’un million de passages légaux quotidiens) et l’une des plus militarisées et des plus inégalitaires de la planète, séparant deux pays dont le PIB par habitant varie du simple au sextuple (~82 000 USD aux États-Unis contre ~14 000 USD au Mexique). Contrairement à l’espace Schengen européen, la libre circulation s’arrête strictement aux marchandises et aux capitaux : les personnes restent soumises à un contrôle sévère.",
           "Cette « frontière-passoire » pour les biens mais « frontière-barrière » pour les hommes est matérialisée par des murs, des clôtures, des capteurs électroniques, des drones et des milliers d’agents de la Border Patrol. Malgré ce dispositif dissuasif, les flux migratoires irréguliers en provenance du Mexique, mais aujourd’hui majoritairement d’Amérique centrale (Guatemala, Honduras, Salvador), du Venezuela, d’Haïti et même d’Afrique et d’Asie, demeurent élevés et exposent les migrants aux dangers du désert de Sonora et à l’exploitation par les cartels criminels. Ces mêmes réseaux narcotrafiquants profitent de la densité du trafic commercial transfrontalier pour acheminer drogues (fentanyl) vers le nord et armes américaines vers le sud, nourrissant une insécurité chronique dans plusieurs régions mexicaines.",
           "Sur le plan commercial et politique, l’espace nord-américain est régulièrement secoué par des différends bilatéraux. Entre les États-Unis et le Canada, les litiges portent sur le bois d’œuvre, la gestion de l’offre laitière canadienne, les subventions vertes américaines (Inflation Reduction Act) ou les projets d’oléoducs contestés pour des raisons écologiques (annulation de Keystone XL). Entre les États-Unis et le Mexique, les tensions concernent la politique énergétique nationaliste mexicaine (favorisant les entreprises publiques Pemex et CFE), le maïs génétiquement modifié, le partage des eaux du Rio Grande et du Colorado, ainsi que la crainte américaine de voir des constructeurs automobiles chinois contourner les droits de douane américains en assemblant leurs véhicules au Mexique.",
           "À l’horizon de la révision obligatoire de l’ACEUM prévue en 2026 et face au retour d’un discours fortement protectionniste à Washington (menaces de droits de douane généralisés pour faire pression sur l’immigration et le déficit commercial), l’avenir de l’espace nord-américain est à la croisée des chemins. Néanmoins, le degré d’imbrication des chaînes productives, énergétiques et logistiques entre les trois pays est tel qu’une rupture brutale serait économiquement dévastatrice pour tous, y compris pour l’industrie et les consommateurs américains."
@@ -74053,7 +74053,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Présentez sous forme structurée (points communs et différences majeures) le passage de l’ALENA (1994) à l’ACEUM/USMCA (2020) en insistant sur les règles d’origine automobile et la clause de révision.",
         "corrige_etapes": [
           "Points communs : Les deux accords réunissent les trois mêmes pays (États-Unis, Canada, Mexique), maintiennent le principe d’une zone de libre-échange sans tarif extérieur commun ni libre circulation des travailleurs, et préservent la quasi-totalité des exemptions douanières sur les marchandises intra-zone.",
-          "Différence 1 (Règles d’origine automobile) : L’ACEUM relève de 62,5 % à 75 % la part des composants d’un véhicule devant être produits en Amérique du Nord pour circuler sans droits de douane, et impose que 40 à 45 % de la valeur soit produite par des salariés payés au moins 16 $/heure (mesure visant à limiter les délocalisations bas coûts).",
+          "Différence 1 (Règles d’origine automobile) : L’ACEUM relève de 62,5 % à 75 % la part des composants d’un véhicule devant être produits en Amérique du Nord pour circuler sans droits de douane, et impose que 40 à 45 % de la valeur soit produite par des salariés payés au moins 16 USD/heure (mesure visant à limiter les délocalisations bas coûts).",
           "Différence 2 (Modernisation et normes sociales) : L’ACEUM ajoute un chapitre sur le commerce numérique, renforce la propriété intellectuelle et crée un mécanisme de contrôle rapide des libertés syndicales au Mexique.",
           "Différence 3 (Durée et révision) : Contrairement à l’ALENA qui était sans échéance fixe, l’ACEUM est conclu pour 16 ans avec une clause de révision obligatoire tous les 6 ans (première révision en 2026)."
         ],
@@ -74104,7 +74104,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment l’intégration économique nord-américaine, passée de l’ALENA à l’ACEUM, parvient-elle à bâtir un espace productif d’une redoutable compétitivité malgré une profonde asymétrie de puissance et des limites sociales et frontalières persistantes ?",
           "INTRODUCTION RÉDIGÉE : Né officiellement le 1er janvier 1994 avec l’entrée en vigueur de l’ALENA, puis modernisé en juillet 2020 sous le nom d’ACEUM (USMCA), l’espace économique nord-américain rassemble les États-Unis, le Canada et le Mexique au sein d’un vaste marché de plus de 510 millions d’habitants générant près de 30 % du PIB mondial. Original par son association inédite entre deux pays développés du Nord et un pays émergent du Sud, cet espace a profondément transformé les échanges et les chaînes de production continentales. Pourtant, loin d’instaurer une intégration homogène, il demeure traversé par la domination écrasante de son pivot américain et par de vives crispations sociales et migratoires. Dès lors, comment ce bloc régional réussit-il à conjuguer une forte efficacité productive avec des asymétries structurelles aussi marquées ? Nous analyserons d’abord les fondements institutionnels et les complémentarités qui assurent le succès de cet espace, avant d’étudier les asymétries et dépendances qui le caractérisent, puis les tensions frontalières et géopolitiques qui interrogent son avenir.",
-          "PLAN DÉTAILLÉ — I. Un bloc commercial majeur fondé sur le libre-échange et la complémentarité productive : A. Une intégration pragmatique et souple, de l’ALENA (1994) à l’ACEUM (2020) : suppression des barrières douanières, règles d’origine renforcées (75 % dans l’automobile), commerce numérique. B. Des complémentarités factorielles remarquables (capitaux/tech américains, ressources naturelles canadiennes, main-d’œuvre compétitive mexicaine). C. L’essor des échanges intra-zone (> 1 500 Mds $), des chaînes de valeur transfrontalières (automobile, énergie), des maquiladoras et du nearshoring (Mexique devenu 1er fournisseur des États-Unis).",
+          "PLAN DÉTAILLÉ — I. Un bloc commercial majeur fondé sur le libre-échange et la complémentarité productive : A. Une intégration pragmatique et souple, de l’ALENA (1994) à l’ACEUM (2020) : suppression des barrières douanières, règles d’origine renforcées (75 % dans l’automobile), commerce numérique. B. Des complémentarités factorielles remarquables (capitaux/tech américains, ressources naturelles canadiennes, main-d’œuvre compétitive mexicaine). C. L’essor des échanges intra-zone (> 1 500 Mds USD), des chaînes de valeur transfrontalières (automobile, énergie), des maquiladoras et du nearshoring (Mexique devenu 1er fournisseur des États-Unis).",
           "PLAN DÉTAILLÉ — II. Une intégration fortement asymétrique et créatrice de déséquilibres : A. L’hégémonie écrasante des États-Unis (~86 % du PIB du bloc) organisant un commerce en étoile et une dépendance vitale du Canada (~75 % des exportations) et du Mexique (~80 %). B. Un bilan socio-territorial contrasté au Mexique : essor industriel du Nord/Centre mais marginalisation du Sud rural et fragilisation de la petite paysannerie face à l’agrobusiness américain. C. Des pertes d’emplois industriels dans la Rust Belt américaine et l’Ontario, nourrissant la contestation du libre-échange.",
           "PLAN DÉTAILLÉ — III. Les limites d’une simple zone de libre-échange face aux tensions frontalières et géopolitiques : A. Le paradoxe de la frontière américano-mexicaine (3 145 km) : hyper-ouverte aux marchandises mais militarisée contre les migrations humaines et marquée par les trafics. B. Des litiges commerciaux et politiques récurrents (bois, produits laitiers, énergie mexicaine, composants chinois) et l’absence de politiques de solidarité à la différence de l’UE. C. Les incertitudes liées à la montée du protectionnisme américain et à l’échéance de la révision de 2026.",
           "CONCLUSION RÉDIGÉE : En définitive, la construction de l’espace économique nord-américain offre un bilan contrasté mais stratégiquement décisif. Par sa souplesse institutionnelle et la mise en synergie de trois économies complémentaires, le passage de l’ALENA à l’ACEUM a consolidé un pôle productif et énergétique de premier rang, encore renforcé aujourd’hui par le nearshoring. Toutefois, en choisissant de limiter l’intégration à une simple zone de libre-échange dépourvue de solidarité budgétaire et de libre circulation humaine, cet espace perpétue une asymétrie profonde au profit des États-Unis et cristallise de vives tensions le long du Rio Grande. Alors que se profile la révision de 2026 dans un contexte de rivalité mondiale accrue avec la Chine, la pérennité de l’ACEUM dépendra de la capacité de ses trois membres à équilibrer protection industrielle et coopération régionale, une leçon précieuse pour d’autres projets d’intégration comme la ZLECAf en Afrique."
@@ -74115,12 +74115,12 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC : Poids économiques et dépendances au sein de l’ACEUM",
-        "enonce": "Document — Indicateurs économiques et commerciaux des pays de l’ACEUM (estimations 2023-2024, FMI / OMC / US Census Bureau) :\n- États-Unis : PIB 28 000 Mds $ | PIB/hab. 82 800 $ | Part des exportations vers l’ACEUM : 33 %\n- Canada : PIB 2 200 Mds $ | PIB/hab. 53 600 $ | Part des exportations vers l’ACEUM : 77 %\n- Mexique : PIB 1 800 Mds $ | PIB/hab. 13 800 $ | Part des exportations vers l’ACEUM : 82 %\n\nConsignes :\n1. Calculez le PIB total de l’espace ACEUM et la part (en %) de chacun des trois pays.\n2. Montrez à l’aide de deux indicateurs précis du tableau que l’espace nord-américain repose sur une profonde asymétrie.\n3. Expliquez les conséquences économiques et spatiales de l’écart de PIB par habitant entre les États-Unis et le Mexique.",
+        "enonce": "Document — Indicateurs économiques et commerciaux des pays de l’ACEUM (estimations 2023-2024, FMI / OMC / US Census Bureau) :\n- États-Unis : PIB 28 000 Mds USD | PIB/hab. 82 800 USD | Part des exportations vers l’ACEUM : 33 %\n- Canada : PIB 2 200 Mds USD | PIB/hab. 53 600 USD | Part des exportations vers l’ACEUM : 77 %\n- Mexique : PIB 1 800 Mds USD | PIB/hab. 13 800 USD | Part des exportations vers l’ACEUM : 82 %\n\nConsignes :\n1. Calculez le PIB total de l’espace ACEUM et la part (en %) de chacun des trois pays.\n2. Montrez à l’aide de deux indicateurs précis du tableau que l’espace nord-américain repose sur une profonde asymétrie.\n3. Expliquez les conséquences économiques et spatiales de l’écart de PIB par habitant entre les États-Unis et le Mexique.",
         "corrige_etapes": [
           "Étape 1 (Calculs) : PIB total de l’ACEUM = 28 000 + 2 200 + 1 800 = 32 000 milliards de dollars. Parts respectives : États-Unis = (28 000 / 32 000) × 100 = 87,5 % ; Canada = (2 200 / 32 000) × 100 ≈ 6,9 % ; Mexique = (1 800 / 32 000) × 100 ≈ 5,6 %.",
           "Étape 2 (Démonstration de l’asymétrie) : Deux indicateurs majeurs prouvent cette asymétrie : 1) le poids du PIB, où les États-Unis concentrent à eux seuls 87,5 % de la richesse du bloc (près de 13 fois le Canada et 15 fois le Mexique) ; 2) la dépendance commerciale, car 82 % des exportations mexicaines et 77 % des exportations canadiennes partent vers le marché régional (essentiellement les États-Unis), alors que les États-Unis n’y destinent que 33 % de leurs exportations, disposant de débouchés mondiaux bien plus diversifiés.",
-          "Étape 3 (Conséquences de l’écart de PIB/habitant USA–Mexique) : Le PIB par habitant américain (82 800 $) est exactement 6 fois supérieur à celui du Mexique (13 800 $). Sur le plan économique, ce différentiel de coûts salariaux explique l’implantation des maquiladoras et le boom actuel du nearshoring au nord du Mexique (complémentarité productive). Sur le plan spatial et humain, cette discontinuité brutale alimente des flux migratoires persistants du Sud vers le Nord, entraînant en réponse la militarisation et la construction de murs le long des 3 145 km de frontière.",
-          "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds $), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
+          "Étape 3 (Conséquences de l’écart de PIB/habitant USA–Mexique) : Le PIB par habitant américain (82 800 USD) est exactement 6 fois supérieur à celui du Mexique (13 800 USD). Sur le plan économique, ce différentiel de coûts salariaux explique l’implantation des maquiladoras et le boom actuel du nearshoring au nord du Mexique (complémentarité productive). Sur le plan spatial et humain, cette discontinuité brutale alimente des flux migratoires persistants du Sud vers le Nord, entraînant en réponse la militarisation et la construction de murs le long des 3 145 km de frontière.",
+          "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds USD), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
         ],
         "necessite_schema": false
       }
@@ -74262,7 +74262,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "De l’ALENA (1er janvier 1994) à l’ACEUM/USMCA (1er juillet 2020) : création d’une vaste zone de libre-échange de ~510 millions d’habitants et ~30 % du PIB mondial (États-Unis, Canada, Mexique).",
       "Nature institutionnelle : simple zone de libre-échange (pas de tarif extérieur commun, pas de monnaie unique, pas de libre circulation des travailleurs, pas de fonds de solidarité, à la différence de l’UE).",
-      "Apports de l’ACEUM (2020) : règles d’origine automobile durcies (75 % de contenu régional + seuil salarial de 16 $/h), commerce numérique, droits syndicaux au Mexique et clause de révision tous les 6 ans (2026).",
+      "Apports de l’ACEUM (2020) : règles d’origine automobile durcies (75 % de contenu régional + seuil salarial de 16 USD/h), commerce numérique, droits syndicaux au Mexique et clause de révision tous les 6 ans (2026).",
       "Complémentarités productives : capitaux et technologie américains, ressources naturelles et énergie canadiennes, main-d’œuvre compétitive mexicaine ; échanges intra-zone > 1 500 milliards de dollars.",
       "Chaînes de valeur et nearshoring : essor des maquiladoras au nord du Mexique (Tijuana, Ciudad Juárez, Monterrey) ; le Mexique a dépassé la Chine en 2023 comme 1er fournisseur des États-Unis.",
       "Forte asymétrie : les États-Unis pèsent ~86-87 % du PIB du bloc ; ~80 % des exportations mexicaines et ~75 % des exportations canadiennes dépendent du marché américain.",
@@ -74316,7 +74316,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Industrie",
         "front": "Quelles sont les deux grandes nouveautés de l’ACEUM dans le secteur automobile ?",
-        "back": "75 % des composants doivent être produits en Amérique du Nord (contre 62,5 % sous l’ALENA) et 40 à 45 % de la valeur doit être fabriquée par des ouvriers payés au moins 16 $/heure."
+        "back": "75 % des composants doivent être produits en Amérique du Nord (contre 62,5 % sous l’ALENA) et 40 à 45 % de la valeur doit être fabriquée par des ouvriers payés au moins 16 USD/heure."
       },
       {
         "tag": "Géographie",
@@ -74421,7 +74421,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "ATTENTION",
             "titre": "Ne pas caricaturer le libéralisme américain",
-            "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards $/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
+            "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards USD/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
           }
         ],
         "formules": [],
@@ -74441,7 +74441,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "EXEMPLE_RESOLU",
             "titre": "Nvidia et la révolution de l’Intelligence Artificielle (2023-2025)",
-            "contenu": "L’ascension fulgurante de l’entreprise californienne Nvidia — conceptrice des processeurs graphiques (GPU) indispensables à l’entraînement des modèles d’intelligence artificielle et devenue l’une des premières capitalisations boursières mondiales (> 3 000 Mds $) — illustre la capacité unique du modèle américain à capter les grandes vagues d’innovation de rupture, tout en révélant sa dépendance envers Taïwan (TSMC) pour la gravure physique des puces."
+            "contenu": "L’ascension fulgurante de l’entreprise californienne Nvidia — conceptrice des processeurs graphiques (GPU) indispensables à l’entraînement des modèles d’intelligence artificielle et devenue l’une des premières capitalisations boursières mondiales (> 3 000 Mds USD) — illustre la capacité unique du modèle américain à capter les grandes vagues d’innovation de rupture, tout en révélant sa dépendance envers Taïwan (TSMC) pour la gravure physique des puces."
           },
           {
             "type": "METHODE",
@@ -74476,7 +74476,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "titre": "IV. Une hyperpuissance contestée dans un monde multipolaire",
         "explication_complete": [
-          "Sur la scène internationale, la suprématie économique américaine n’est plus sans partage. Le défi stratégique majeur du XXIe siècle est la montée en puissance de la Chine, deuxième économie mondiale en dollars courants (~18 000 milliards $) et première en parité de pouvoir d’achat (PPA). Pékin ne se contente plus d’être un atelier à bas coût : la Chine est devenue le premier exportateur mondial de marchandises, le leader mondial des véhicules électriques (BYD), des panneaux solaires, des batteries et des infrastructures 5G, et investit massivement dans l’intelligence artificielle et le spatial. Face à ce rival systémique, les États-Unis ont abandonné le dogme du libre-échange intégral pour engager une guerre commerciale et technologique durable : hausse brutale des droits de douane sur les produits chinois, restrictions d’exportation de puces électroniques avancées vers la Chine et politique de « de-risking » (réduction des dépendances stratégiques).",
+          "Sur la scène internationale, la suprématie économique américaine n’est plus sans partage. Le défi stratégique majeur du XXIe siècle est la montée en puissance de la Chine, deuxième économie mondiale en dollars courants (~18 000 milliards USD) et première en parité de pouvoir d’achat (PPA). Pékin ne se contente plus d’être un atelier à bas coût : la Chine est devenue le premier exportateur mondial de marchandises, le leader mondial des véhicules électriques (BYD), des panneaux solaires, des batteries et des infrastructures 5G, et investit massivement dans l’intelligence artificielle et le spatial. Face à ce rival systémique, les États-Unis ont abandonné le dogme du libre-échange intégral pour engager une guerre commerciale et technologique durable : hausse brutale des droits de douane sur les produits chinois, restrictions d’exportation de puces électroniques avancées vers la Chine et politique de « de-risking » (réduction des dépendances stratégiques).",
           "L’hégémonie du dollar fait également l’objet de tentatives progressives de contournement. L’utilisation intensive des sanctions financières américaines (gel des avoirs russes en 2022, embargos extraterritoriaux) a incité plusieurs puissances émergentes — notamment au sein des BRICS+ élargis (Chine, Russie, Inde, Brésil, Émirats arabes unis, etc.) — à accroître le règlement de leurs échanges bilatéraux en monnaies nationales (yuan, roupie, dirham) et à diversifier les réserves de leurs banques centrales vers l’or. Si aucune monnaie ne semble en mesure de remplacer le dollar à court terme (le yuan reste non pleinement convertible et l’euro manque d’un marché obligataire unifié comparable), cette érosion lente annonce un système monétaire plus multipolaire.",
           "La concurrence commerciale s’exerce aussi vis-à-vis des alliés traditionnels (Union européenne, Japon, Corée du Sud), parfois irrités par le caractère unilatéral des subventions industrielles américaines (IRA) ou par les menaces de droits de douane généralisés. Par ailleurs, dans les pays du Sud global — et particulièrement en Afrique —, l’influence économique américaine est fortement concurrencée par les investissements massifs chinois (Nouvelles Routes de la Soie / BRI), européens, turcs et des pays du Golfe, poussant Washington à relancer sa diplomatie économique africaine (programme AGOA, partenariat pour le corridor ferroviaire de Lobito en Afrique australe).",
           "En définitive, loin de connaître un déclin linéaire, le modèle économique américain démontre une capacité de rebond remarquable (croissance nettement supérieure à celle de la zone euro et du Japon après la pandémie de Covid-19, leadership sur l’IA et l’énergie). Son avenir dépendra de sa capacité à maîtriser sa trajectoire budgétaire, à réparer ses fractures sociales et politiques internes, et à s’adapter à un monde où les États-Unis demeurent la première puissance, mais ne sont plus la seule."
@@ -74485,7 +74485,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "EXEMPLE_RESOLU",
             "titre": "La bataille des semi-conducteurs entre les États-Unis et la Chine",
-            "contenu": "Les puces électroniques de pointe sont le « pétrole du XXIe siècle ». Les États-Unis conçoivent les architectures (Nvidia, Apple) et contrôlent les logiciels de conception, mais dépendent de Taïwan (TSMC) pour la fabrication. Pour freiner la Chine et sécuriser leur sol, Washington a voté le CHIPS Act (52 Mds $) afin d’attirer des usines de gravure en Arizona et en Ohio tout en interdisant l’exportation des puces les plus avancées vers Pékin."
+            "contenu": "Les puces électroniques de pointe sont le « pétrole du XXIe siècle ». Les États-Unis conçoivent les architectures (Nvidia, Apple) et contrôlent les logiciels de conception, mais dépendent de Taïwan (TSMC) pour la fabrication. Pour freiner la Chine et sécuriser leur sol, Washington a voté le CHIPS Act (52 Mds USD) afin d’attirer des usines de gravure en Arizona et en Ohio tout en interdisant l’exportation des puces les plus avancées vers Pékin."
           },
           {
             "type": "METHODE",
@@ -74518,7 +74518,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Citez et expliquez brièvement quatre fragilités internes majeures qui tempèrent l’image de l’hyperpuissance économique américaine.",
         "corrige_etapes": [
           "1. La dette publique et les déficits jumeaux : une dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB) et un déficit commercial annuel sur les marchandises supérieur à 1 000 milliards de dollars.",
-          "2. Les inégalités sociales et la précarité : fort coefficient de Gini (~0,41), coût très élevé de la santé et des études supérieures (dette étudiante > 1 700 Mds $), working poors et crise des opioïdes pesant sur l’espérance de vie.",
+          "2. Les inégalités sociales et la précarité : fort coefficient de Gini (~0,41), coût très élevé de la santé et des études supérieures (dette étudiante > 1 700 Mds USD), working poors et crise des opioïdes pesant sur l’espérance de vie.",
           "3. Le vieillissement des infrastructures : retard d’entretien des ponts, routes, réseaux électriques et ferroviaires, aggravé par le coût croissant des catastrophes climatiques.",
           "4. La polarisation politique et le défi climatique : divisions profondes entre métropoles et Amérique périphérique, blocages au Congrès et empreinte carbone par habitant très élevée."
         ],
@@ -74544,7 +74544,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "À partir des exemples du CHIPS Act (2022), de l’Inflation Reduction Act (2022) et des droits de douane face à la Chine, montrez comment le modèle économique américain s’est éloigné du libre-échange orthodoxe.",
         "corrige_etapes": [
           "Constat de rupture : Longtemps champions du libre-échange mondialisé, les États-Unis assument désormais une politique industrielle volontariste et protectionniste pour contrer la Chine et réindustrialiser leur territoire.",
-          "Outils offensifs (subventions massives) : Le CHIPS Act (52 Mds $) subventionne la construction d’usines de semi-conducteurs sur le sol américain ; l’IRA (370 Mds $) conditionne ses crédits d’impôt verts (véhicules électriques, batteries) à une fabrication en Amérique du Nord.",
+          "Outils offensifs (subventions massives) : Le CHIPS Act (52 Mds USD) subventionne la construction d’usines de semi-conducteurs sur le sol américain ; l’IRA (370 Mds USD) conditionne ses crédits d’impôt verts (véhicules électriques, batteries) à une fabrication en Amérique du Nord.",
           "Outils défensifs (droits de douane et restrictions) : Tarifs douaniers élevés sur l’acier, l’aluminium, les panneaux solaires et les véhicules électriques chinois, et embargo technologique sur les puces d’IA de pointe.",
           "Conséquences : Relance des investissements industriels aux États-Unis et près de la frontière mexicaine (nearshoring), mais vives tensions avec Pékin et frictions avec les alliés européens."
         ],
@@ -74558,8 +74558,8 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment le modèle économique américain parvient-il à maintenir son hégémonie mondiale malgré l’ampleur de ses déséquilibres internes et l’affirmation de concurrents redoutables comme la Chine ?",
           "INTRODUCTION RÉDIGÉE : Avec un PIB d’environ 28 500 milliards de dollars, soit plus du quart de la richesse planétaire, les États-Unis demeurent au XXIe siècle le cœur battant du système-monde. Porté par le dollar, la puissance de Wall Street, l’innovation de la Silicon Valley et une autonomie énergétique retrouvée, le modèle économique américain fascine par sa capacité d’adaptation. Pourtant, l’explosion de la dette publique, la persistance de fractures sociales aiguës et l’essor fulgurant de la Chine et des BRICS+ alimentent régulièrement la thèse d’un déclin américain. Dès lors, les fragilités internes et les défis géopolitiques menacent-ils réellement la suprématie du modèle économique américain ? Nous étudierons d’abord les fondements structurels et sectoriels de cette hyperpuissance, puis ses vulnérabilités internes préoccupantes, avant d’analyser les défis d’un monde multipolaire et la résilience stratégique des États-Unis.",
-          "PLAN DÉTAILLÉ — I. Un modèle économique d’une puissance complète et profondément renouvelée : A. Les piliers systémiques : capitalisme libéral agile, primauté du dollar (~58 % des réserves mondiales), marchés financiers profonds (Wall Street) et soutien décisif de l’État-stratège (défense, DARPA, CHIPS Act, IRA). B. Le leadership mondial dans l’innovation et les services supérieurs : R&D (> 800 Mds $/an), universités d’élite, GAFAM, Nvidia, cloud et intelligence artificielle, renforcés par le soft power. C. Une base matérielle solide : premier exportateur mondial d’agrobusiness, 1er producteur mondial de pétrole et gaz (schiste) et industrie de pointe (aéronautique, spatial, pharmacie).",
-          "PLAN DÉTAILLÉ — II. Des fragilités internes structurelles qui pèsent sur le modèle : A. Des déséquilibres macroéconomiques massifs : déficits jumeaux, déficit commercial sur les marchandises (> 1 000 Mds $/an) et dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB). B. Un modèle social très inégalitaire : coefficient de Gini élevé (~0,41), coût prohibitif de la santé et des études (dette étudiante), working poors, crise des opioïdes et espérance de vie en retrait par rapport à l’Europe. C. Des infrastructures physiques vieillissantes, une forte empreinte carbone et une polarisation politique qui freine parfois la gouvernance fédérale.",
+          "PLAN DÉTAILLÉ — I. Un modèle économique d’une puissance complète et profondément renouvelée : A. Les piliers systémiques : capitalisme libéral agile, primauté du dollar (~58 % des réserves mondiales), marchés financiers profonds (Wall Street) et soutien décisif de l’État-stratège (défense, DARPA, CHIPS Act, IRA). B. Le leadership mondial dans l’innovation et les services supérieurs : R&D (> 800 Mds USD/an), universités d’élite, GAFAM, Nvidia, cloud et intelligence artificielle, renforcés par le soft power. C. Une base matérielle solide : premier exportateur mondial d’agrobusiness, 1er producteur mondial de pétrole et gaz (schiste) et industrie de pointe (aéronautique, spatial, pharmacie).",
+          "PLAN DÉTAILLÉ — II. Des fragilités internes structurelles qui pèsent sur le modèle : A. Des déséquilibres macroéconomiques massifs : déficits jumeaux, déficit commercial sur les marchandises (> 1 000 Mds USD/an) et dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB). B. Un modèle social très inégalitaire : coefficient de Gini élevé (~0,41), coût prohibitif de la santé et des études (dette étudiante), working poors, crise des opioïdes et espérance de vie en retrait par rapport à l’Europe. C. Des infrastructures physiques vieillissantes, une forte empreinte carbone et une polarisation politique qui freine parfois la gouvernance fédérale.",
           "PLAN DÉTAILLÉ — III. Une hégémonie contestée dans un monde multipolaire, mais loin d’un déclin absolu : A. La rivalité frontale avec la Chine (1re industrie mondiale, leadership sur les véhicules électriques et le solaire) et l’affirmation du Sud global (BRICS+, tentatives de dédollarisation progressive). B. La riposte stratégique américaine : abandon du libre-échange naïf, guerre technologique sur les semi-conducteurs, protectionnisme douanier et réindustrialisation subventionnée. C. Un bilan nuancé : déclin relatif de la part américaine dans le PIB mondial, mais résilience supérieure à l’Europe et au Japon et maintien d’une avance décisive sur l’IA, la finance et la monnaie.",
           "CONCLUSION RÉDIGÉE : En définitive, le modèle économique américain ne s’effondre pas ; il se transforme sous la pression de ses propres contradictions et de la compétition mondiale. Si la dette colossale, les fractures sociales et le défi industriel chinois constituent des fragilités indéniables, les États-Unis conservent des atouts qu’aucune autre puissance ne réunit simultanément : une monnaie universelle, un leadership technologique écrasant dans le numérique et l’intelligence artificielle, l’autosuffisance énergétique et agricole, ainsi qu’une remarquable capacité de rebond. Plutôt que d’un déclin, il convient donc de parler d’une recomposition vers un monde multipolaire où les États-Unis restent la première puissance, contraints désormais de concilier compétitivité, cohésion sociale interne et transition écologique."
         ],
@@ -74569,10 +74569,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC : Les États-Unis face aux autres grands pôles économiques mondiaux",
-        "enonce": "Document — Indicateurs comparés de quatre grands pôles économiques (estimations 2024, FMI / Banque mondiale / OMC) :\n- États-Unis : PIB 28 700 Mds $ | PIB/hab. 85 000 $ | Dépenses R&D (% PIB) : 3,5 % | Dette publique (% PIB) : 122 % | Balance commerciale biens : -1 060 Mds $\n- Union européenne (27) : PIB 19 400 Mds $ | PIB/hab. 43 200 $ | Dépenses R&D (% PIB) : 2,2 % | Dette publique (% PIB) : 82 % | Balance commerciale biens : +40 Mds $\n- Chine : PIB 18 500 Mds $ | PIB/hab. 13 100 $ | Dépenses R&D (% PIB) : 2,6 % | Dette publique (% PIB) : 88 % | Balance commerciale biens : +820 Mds $\n- Japon : PIB 4 100 Mds $ | PIB/hab. 33 100 $ | Dépenses R&D (% PIB) : 3,4 % | Dette publique (% PIB) : 255 % | Balance commerciale biens : -45 Mds $\n\nConsignes :\n1. Calculez le rapport entre le PIB américain et celui de la Chine, puis entre le PIB par habitant américain et celui de l’Union européenne.\n2. Analysez les indicateurs qui démontrent la suprématie économique et technologique des États-Unis.\n3. À partir de la dette publique et de la balance commerciale, mettez en évidence les fragilités américaines et expliquez l’origine de la rivalité commerciale sino-américaine.",
+        "enonce": "Document — Indicateurs comparés de quatre grands pôles économiques (estimations 2024, FMI / Banque mondiale / OMC) :\n- États-Unis : PIB 28 700 Mds USD | PIB/hab. 85 000 USD | Dépenses R&D (% PIB) : 3,5 % | Dette publique (% PIB) : 122 % | Balance commerciale biens : -1 060 Mds USD\n- Union européenne (27) : PIB 19 400 Mds USD | PIB/hab. 43 200 USD | Dépenses R&D (% PIB) : 2,2 % | Dette publique (% PIB) : 82 % | Balance commerciale biens : +40 Mds USD\n- Chine : PIB 18 500 Mds USD | PIB/hab. 13 100 USD | Dépenses R&D (% PIB) : 2,6 % | Dette publique (% PIB) : 88 % | Balance commerciale biens : +820 Mds USD\n- Japon : PIB 4 100 Mds USD | PIB/hab. 33 100 USD | Dépenses R&D (% PIB) : 3,4 % | Dette publique (% PIB) : 255 % | Balance commerciale biens : -45 Mds USD\n\nConsignes :\n1. Calculez le rapport entre le PIB américain et celui de la Chine, puis entre le PIB par habitant américain et celui de l’Union européenne.\n2. Analysez les indicateurs qui démontrent la suprématie économique et technologique des États-Unis.\n3. À partir de la dette publique et de la balance commerciale, mettez en évidence les fragilités américaines et expliquez l’origine de la rivalité commerciale sino-américaine.",
         "corrige_etapes": [
           "Étape 1 (Calculs) : Rapport PIB USA / Chine = 28 700 / 18 500 ≈ 1,55 (le PIB nominal américain est 1,55 fois supérieur à celui de la Chine). Rapport PIB/hab. USA / UE = 85 000 / 43 200 ≈ 1,97 (le PIB par habitant américain est près du double de la moyenne européenne).",
-          "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds $, loin devant l’UE à 19 400 Mds $ et la Chine à 18 500 Mds $) et par le niveau de richesse par habitant (85 000 $). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
+          "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds USD, loin devant l’UE à 19 400 Mds USD et la Chine à 18 500 Mds USD) et par le niveau de richesse par habitant (85 000 USD). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
           "Étape 3 (Fragilités et rivalité sino-américaine) : Deux clignotants rouges ressortent pour les États-Unis : une dette publique très élevée (122 % du PIB, supérieure à l’UE et à la Chine, bien qu’inférieure au Japon à 255 %) et surtout un déficit commercial colossal sur les marchandises (-1 060 milliards de dollars). Ce déficit contraste directement avec l’immense excédent commercial chinois (+820 milliards de dollars). Cette asymétrie commerciale, couplée à la montée technologique rapide de Pékin (2,6 % en R&D), explique la guerre commerciale et technologique engagée par Washington (droits de douane, CHIPS Act, embargo sur les puces avancées).",
           "Étape 4 (Conclusion) : Le tableau confirme que les États-Unis restent la première puissance économique et technologique mondiale, mais que leur modèle fondé sur une forte consommation financée à crédit et par le privilège du dollar est directement défié par la puissance industrielle et exportatrice chinoise."
         ],
@@ -74718,7 +74718,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Piliers financiers et monétaires : Wall Street (> 45 % de la capitalisation boursière mondiale), statut du dollar (~58 % des réserves mondiales, « privilège exorbitant ») et extraterritorialité du droit.",
       "Leadership technologique et État-stratège : R&D (~3,5 % du PIB), universités d’élite, GAFAM, Nvidia et IA ; soutien fédéral massif via le complexe militaro-industriel, le CHIPS Act (2022) et l’IRA (2022).",
       "Performance des trois secteurs : agrobusiness (1er exportateur mondial, Bourse de Chicago), industrie de pointe et 1er producteur d’hydrocarbures (schiste), tertiaire dominant (~78 % du PIB : finance, cloud, soft power).",
-      "Fragilités macroéconomiques : déficits jumeaux (déficit commercial biens > 1 000 Mds $/an et déficit budgétaire ~6 % du PIB) et dette publique fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB).",
+      "Fragilités macroéconomiques : déficits jumeaux (déficit commercial biens > 1 000 Mds USD/an et déficit budgétaire ~6 % du PIB) et dette publique fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB).",
       "Fractures internes : fortes inégalités sociales (Gini ~0,41), coût élevé de la santé et des universités, crise des opioïdes, vieillissement des infrastructures physiques et forte empreinte carbone.",
       "Défi multipolaire : rivalité commerciale et technologique frontale avec la Chine, tentatives progressives de dédollarisation des BRICS+, retour du protectionnisme américain, mais maintien d’une avance absolue décisive."
     ],
@@ -74769,7 +74769,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Industrie",
         "front": "Que montrent les lois CHIPS Act et Inflation Reduction Act (2022) sur le modèle américain ?",
-        "back": "Elles prouvent le retour assumé d’un État-stratège protectionniste qui subventionne massivement les semi-conducteurs (52 Mds $) et les technologies vertes (370 Mds $) face à la Chine."
+        "back": "Elles prouvent le retour assumé d’un État-stratège protectionniste qui subventionne massivement les semi-conducteurs (52 Mds USD) et les technologies vertes (370 Mds USD) face à la Chine."
       },
       {
         "tag": "Secteurs",
@@ -75633,7 +75633,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Jalons institutionnels : 1951 CECA (Paris), 1957 CEE (Rome), 1986 Acte unique, 1992 UE et euro (Maastricht), 2007 traité de Lisbonne.",
       "Élargissements : de 6 membres (1951) à 15 (1995), 25 (2004, grand élargissement à l’Est), 28 (2013), puis 27 depuis le Brexit effectif en 2020.",
       "Géométrie variable : UE (27 États), zone euro (20 États membres de l’UE gérés par la BCE), espace Schengen (29 pays dont 4 hors UE).",
-      "Puissance économique : ~449 M d’habitants, PIB > 18 000 Md$, 1er pôle commercial mondial (biens + services), > 60 % d’échanges intracommunautaires, puissance normative (« effet Bruxelles »).",
+      "Puissance économique : ~449 M d’habitants, PIB > 18 000 Md USD, 1er pôle commercial mondial (biens + services), > 60 % d’échanges intracommunautaires, puissance normative (« effet Bruxelles »).",
       "Organisation spatiale : polarisation autour de la dorsale européenne (Londres-Milan) et de la Northern Range (Rotterdam, Anvers-Bruges, Hambourg), face à des périphéries en rattrapage à l’Est et au Sud.",
       "Solidarité financière : budget ordinaire ~1 % du RNB (PAC + Politique de cohésion FEDER/FSE+) complété par le plan d’emprunt commun NextGenerationEU (2020).",
       "Défis majeurs : vieillissement démographique (ISF ~1,45), retard technologique face aux USA et à la Chine, guerre en Ukraine (énergie et défense), montée des euroscepticismes.",
@@ -75945,9 +75945,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : France et Allemagne en chiffres",
-        "enonce": "Document : Indicateurs économiques comparés de l’Allemagne et de la France (ordres de grandeur récents, FMI / Eurostat / Banque mondiale).\n- PIB nominal : Allemagne 4 500 Md$ | France 3 100 Md$\n- Population : Allemagne 84,4 M | France 68,4 M\n- Part de l’industrie manufacturière dans le PIB : Allemagne 19,5 % | France 10,5 %\n- Solde commercial des biens : Allemagne +210 Md€ | France -90 Md€\n- Dette publique (% du PIB) : Allemagne 63 % | France 112 %\n- Dépenses de R&D (% du PIB) : Allemagne 3,1 % | France 2,2 %\n- Indice de fécondité (enfants/femme) : Allemagne 1,38 | France 1,66\n\nConsignes : 1) Présentez le document et calculez le PIB nominal par habitant approximatif de chaque pays. 2) Analysez les écarts industriels, commerciaux et budgétaires entre les deux pays. 3) En mobilisant le tableau et vos connaissances, nuancez l’idée d’une supériorité absolue du modèle allemand.",
+        "enonce": "Document : Indicateurs économiques comparés de l’Allemagne et de la France (ordres de grandeur récents, FMI / Eurostat / Banque mondiale).\n- PIB nominal : Allemagne 4 500 Md USD | France 3 100 Md USD\n- Population : Allemagne 84,4 M | France 68,4 M\n- Part de l’industrie manufacturière dans le PIB : Allemagne 19,5 % | France 10,5 %\n- Solde commercial des biens : Allemagne +210 Md€ | France -90 Md€\n- Dette publique (% du PIB) : Allemagne 63 % | France 112 %\n- Dépenses de R&D (% du PIB) : Allemagne 3,1 % | France 2,2 %\n- Indice de fécondité (enfants/femme) : Allemagne 1,38 | France 1,66\n\nConsignes : 1) Présentez le document et calculez le PIB nominal par habitant approximatif de chaque pays. 2) Analysez les écarts industriels, commerciaux et budgétaires entre les deux pays. 3) En mobilisant le tableau et vos connaissances, nuancez l’idée d’une supériorité absolue du modèle allemand.",
         "corrige_etapes": [
-          "1. Présentation et calculs : Tableau statistique comparatif (FMI, Eurostat, Banque mondiale) présentant sept indicateurs démographiques, économiques et financiers de l’Allemagne et de la France. PIB nominal par habitant approximatif : Allemagne = 4 500 000 M$ / 84,4 M ≈ 53 318 $/hab. ; France = 3 100 000 M$ / 68,4 M ≈ 45 322 $/hab. L’Allemagne devance la France tant en volume global de richesse qu’en PIB par habitant.",
+          "1. Présentation et calculs : Tableau statistique comparatif (FMI, Eurostat, Banque mondiale) présentant sept indicateurs démographiques, économiques et financiers de l’Allemagne et de la France. PIB nominal par habitant approximatif : Allemagne = 4 500 000 M USD / 84,4 M ≈ 53 318 USD/hab. ; France = 3 100 000 M USD / 68,4 M ≈ 45 322 USD/hab. L’Allemagne devance la France tant en volume global de richesse qu’en PIB par habitant.",
           "2. Analyse des écarts industriels, commerciaux et budgétaires : L’industrie manufacturière pèse presque deux fois plus dans le PIB allemand (19,5 %) que dans le PIB français (10,5 %), ce qui s’accompagne d’un effort de R&D nettement supérieur (3,1 % contre 2,2 %) et du dynamisme du Mittelstand. Cette spécialisation industrielle explique directement l’opposition des balances commerciales : +210 Md€ d’excédent pour l’Allemagne contre -90 Md€ de déficit pour la France. Sur le plan financier, l’Allemagne maintient une dette publique contenue (63 % du PIB, proche du critère de Maastricht de 60 %), alors que celle de la France atteint 112 % du PIB.",
           "3. Nuances sur la supériorité allemande : Le tableau révèle d’abord un avantage démographique français (fécondité de 1,66 contre 1,38), gage d’un vieillissement moins brutal de la population active. De plus, nos connaissances montrent que le solde commercial des biens ne reflète pas les excédents français dans les services (tourisme, luxe, finance) ni l’atout énergétique décisif du nucléaire français face à la vulnérabilité gazière allemande depuis 2022. Enfin, la forte dépendance allemande aux exportations vers la Chine fragilise aujourd’hui son industrie automobile.",
           "Conclusion : Le tableau confirme l’opposition entre un modèle industriel exportateur allemand et une économie tertiarisée française, tout en invitant à une lecture nuancée qui montre l’intérêt d’une convergence franco-allemande."
@@ -76090,7 +76090,7 @@ export const GENERATED_CHAPTERS_RAW = [
       }
     ],
     "fiche_memo": [
-      "Poids dans l’UE : Allemagne (~4 500 Md$, 84,4 M hab.) et France (~3 100 Md$, 68,4 M hab.) génèrent ensemble plus de 40 % du PIB de l’UE à 27.",
+      "Poids dans l’UE : Allemagne (~4 500 Md USD, 84,4 M hab.) et France (~3 100 Md USD, 68,4 M hab.) génèrent ensemble plus de 40 % du PIB de l’UE à 27.",
       "Territoires : fédéralisme polycentrique en Allemagne (Francfort, Munich, Hambourg, Berlin, Stuttgart) vs centralisation autour de Paris en France (> 30 % du PIB).",
       "Modèle allemand : capitalisme rhénan (cogestion, apprentissage dual), industrie manufacturière (~20 % du PIB), Mittelstand (PME/ETI familiales leaders de niches), R&D > 3 % du PIB, excédents commerciaux et dette contenue (~63 %).",
       "Modèle français : économie tertiarisée (~80 % du PIB), État stratège, champions mondiaux (Airbus, LVMH, L’Oréal, Sanofi), 1re puissance agricole de l’UE, 1re destination touristique mondiale, parc nucléaire décarboné.",
@@ -76403,7 +76403,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : Les visages contrastés de l’Asie-Pacifique",
-        "enonce": "Document : Indicateurs démographiques et économiques de six pays d’Asie-Pacifique (ordres de grandeur récents, Banque mondiale / PNUD / FMI).\n- Japon : Population 124 M | PIB/hab. nominal : 33 800 $ | IDH : 0,920 | Fécondité : 1,20\n- Corée du Sud : Population 51,7 M | PIB/hab. nominal : 33 100 $ | IDH : 0,929 | Fécondité : 0,72\n- Singapour : Population 6,0 M | PIB/hab. nominal : 84 700 $ | IDH : 0,949 | Fécondité : 0,97\n- Chine : Population 1 409 M | PIB/hab. nominal : 12 600 $ | IDH : 0,788 | Fécondité : 1,00\n- Vietnam : Population 100 M | PIB/hab. nominal : 4 300 $ | IDH : 0,726 | Fécondité : 1,91\n- Cambodge : Population 17 M | PIB/hab. nominal : 1 900 $ | IDH : 0,600 | Fécondité : 2,30\n\nConsignes : 1) Présentez le document et classez ces six pays en grands groupes de développement. 2) Calculez le rapport entre le PIB/hab. de Singapour et celui du Cambodge, puis commentez l’ampleur des contrastes régionaux. 3) Analysez la relation entre niveau de développement et fécondité visible dans le tableau et expliquez-en les conséquences pour l’avenir de l’Asie-Pacifique.",
+        "enonce": "Document : Indicateurs démographiques et économiques de six pays d’Asie-Pacifique (ordres de grandeur récents, Banque mondiale / PNUD / FMI).\n- Japon : Population 124 M | PIB/hab. nominal : 33 800 USD | IDH : 0,920 | Fécondité : 1,20\n- Corée du Sud : Population 51,7 M | PIB/hab. nominal : 33 100 USD | IDH : 0,929 | Fécondité : 0,72\n- Singapour : Population 6,0 M | PIB/hab. nominal : 84 700 USD | IDH : 0,949 | Fécondité : 0,97\n- Chine : Population 1 409 M | PIB/hab. nominal : 12 600 USD | IDH : 0,788 | Fécondité : 1,00\n- Vietnam : Population 100 M | PIB/hab. nominal : 4 300 USD | IDH : 0,726 | Fécondité : 1,91\n- Cambodge : Population 17 M | PIB/hab. nominal : 1 900 USD | IDH : 0,600 | Fécondité : 2,30\n\nConsignes : 1) Présentez le document et classez ces six pays en grands groupes de développement. 2) Calculez le rapport entre le PIB/hab. de Singapour et celui du Cambodge, puis commentez l’ampleur des contrastes régionaux. 3) Analysez la relation entre niveau de développement et fécondité visible dans le tableau et expliquez-en les conséquences pour l’avenir de l’Asie-Pacifique.",
         "corrige_etapes": [
           "1. Présentation et typologie : Tableau statistique (Banque mondiale, PNUD, FMI) comparant six États d’Asie-Pacifique selon leur population, leur PIB/hab., leur IDH et leur indice de fécondité. On distingue trois groupes : les pays très développés à IDH > 0,90 (Singapour, Corée du Sud, Japon, correspondant aux 1re et 2e vagues), les grands pays émergents à IDH élevé (Chine, 0,788, et Vietnam, 0,726, en forte industrialisation), et un pays moins avancé en rattrapage progressif (Cambodge, IDH 0,600).",
           "2. Calcul et commentaire des écarts : Rapport Singapour / Cambodge = 84 700 / 1 900 ≈ 44,6. Un habitant de Singapour dispose en moyenne d’un PIB par habitant près de 45 fois supérieur à celui d’un habitant du Cambodge. Cet écart considérable illustre l’hétérogénéité extrême de l’Asie-Pacifique : Singapour est une cité-État hyper-connectée, hub financier et portuaire mondial, alors que le Cambodge reste largement agricole et dépendant d’industries légères (textile).",
@@ -76552,7 +76552,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Modèle du « vol d’oies sauvages » (Akamatsu) : industrialisation par vagues successives et remontée de filière : Japon -> 4 Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour) -> Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam) -> Chine.",
       "Facteurs clés de l’émergence : État stratège (chaebols, keiretsu, infrastructures), stratégie extravertie (IPE), investissement massif dans l’éducation, forte épargne et ouverture maritime (détroit de Malacca).",
       "Intégration régionale : ASEAN (10 pays, 1967), APEC, réseaux de la diaspora chinoise, commerce intrarégional > 55 %, et RCEP (2022, plus vaste zone de libre-échange au monde à 15 pays).",
-      "Limites socio-spatiales : forts écarts de richesse (Singapour ~84 700 $/hab. vs Cambodge ~1 900 $/hab.), littoralisation excessive, congestion des mégapoles et risque du piège du revenu intermédiaire.",
+      "Limites socio-spatiales : forts écarts de richesse (Singapour ~84 700 USD/hab. vs Cambodge ~1 900 USD/hab.), littoralisation excessive, congestion des mégapoles et risque du piège du revenu intermédiaire.",
       "Limites écologiques : 1re région émettrice de CO2 (charbon), pollution urbaine, déforestation en Asie du Sud-Est, vulnérabilité aux typhons et à la montée des eaux (transfert de Jakarta vers Nusantara).",
       "Retournement démographique : vieillissement ultrarapide en Asie du Nord-Est (Corée du Sud ~0,72 enfant/femme, Japon et Chine en déclin démographique) face à une ASEAN plus jeune.",
       "Tensions géopolitiques : absence d’intégration politique, rivalité Chine/USA (AUKUS, Quad, stratégie « China + 1 »), détroit de Taïwan (semi-conducteurs TSMC), mer de Chine méridionale et Corée du Nord."
@@ -76862,7 +76862,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de document statistique type BAC Sénégal : Le défi démographique et économique du Japon",
-        "enonce": "Document : Évolution de quelques indicateurs démographiques et économiques du Japon (1990-2024, ordres de grandeur Banque mondiale / FMI / Bureau des statistiques du Japon).\n- 1990 : Population 123,5 M | Part des 65 ans et + : 12,1 % | PIB nominal : 3 130 Md$ | Dette publique (% PIB) : 67 %\n- 2005 : Population 127,8 M | Part des 65 ans et + : 20,2 % | PIB nominal : 4 760 Md$ | Dette publique (% PIB) : 175 %\n- 2015 : Population 127,1 M | Part des 65 ans et + : 26,6 % | PIB nominal : 4 445 Md$ | Dette publique (% PIB) : 228 %\n- 2024 : Population 123,8 M | Part des 65 ans et + : 29,3 % | PIB nominal : 4 070 Md$ | Dette publique (% PIB) : 255 %\n\nConsignes : 1) Présentez le document et dégagez les deux grandes tendances qui s’en dégagent. 2) Calculez l’évolution en pourcentage de la population japonaise entre 2005 et 2024, ainsi que l’augmentation en points de pourcentage de la part des 65 ans et plus entre 1990 et 2024. 3) Expliquez les liens entre le vieillissement démographique, la stagnation du PIB nominal et l’envolée de la dette publique, puis indiquez comment le Japon tente d’y répondre.",
+        "enonce": "Document : Évolution de quelques indicateurs démographiques et économiques du Japon (1990-2024, ordres de grandeur Banque mondiale / FMI / Bureau des statistiques du Japon).\n- 1990 : Population 123,5 M | Part des 65 ans et + : 12,1 % | PIB nominal : 3 130 Md USD | Dette publique (% PIB) : 67 %\n- 2005 : Population 127,8 M | Part des 65 ans et + : 20,2 % | PIB nominal : 4 760 Md USD | Dette publique (% PIB) : 175 %\n- 2015 : Population 127,1 M | Part des 65 ans et + : 26,6 % | PIB nominal : 4 445 Md USD | Dette publique (% PIB) : 228 %\n- 2024 : Population 123,8 M | Part des 65 ans et + : 29,3 % | PIB nominal : 4 070 Md USD | Dette publique (% PIB) : 255 %\n\nConsignes : 1) Présentez le document et dégagez les deux grandes tendances qui s’en dégagent. 2) Calculez l’évolution en pourcentage de la population japonaise entre 2005 et 2024, ainsi que l’augmentation en points de pourcentage de la part des 65 ans et plus entre 1990 et 2024. 3) Expliquez les liens entre le vieillissement démographique, la stagnation du PIB nominal et l’envolée de la dette publique, puis indiquez comment le Japon tente d’y répondre.",
         "corrige_etapes": [
           "1. Présentation et tendances générales : Tableau chronologique (1990-2024) issu des données de la Banque mondiale, du FMI et du Bureau des statistiques du Japon. Deux grandes tendances ressortent : d’une part, un retournement et un vieillissement démographique spectaculaires après le pic de population de 2005-2010 ; d’autre part, une stagnation du PIB nominal en dollars accompagnée d’une explosion de la dette publique.",
           "2. Calculs précis : Évolution de la population entre 2005 et 2024 = ((123,8 - 127,8) / 127,8) × 100 = (-4,0 / 127,8) × 100 ≈ -3,13 % (perte de 4 millions d’habitants en moins de vingt ans). Hausse de la part des 65 ans et plus entre 1990 et 2024 = 29,3 - 12,1 = +17,2 points de pourcentage (elle a plus que doublé en 34 ans pour approcher un tiers de la population).",
@@ -77010,7 +77010,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Milieu très contraignant : archipel de 377 975 km² montagneux à > 70 %, ceinture de feu du Pacifique (séismes, tsunamis, typhons), quasi-absence de matières premières et d’énergie fossile (~90 % d’énergie importée).",
       "Organisation spatiale dissymétrique : mégalopole Tokyo-Nagoya-Osaka-Fukuoka (1 200 km, > 80 % de la population, ~85 % du PIB, Shinkansen, terre-pleins/polders) vs « Japon de l’envers » rural et vieillissant.",
       "Piliers du modèle nippon : État stratège (MITI/METI), keiretsu (Mitsubishi, Mitsui), toyotisme et kaizen (« 5 zéros », juste-à-temps), effort de R&D élevé (~3,3 % du PIB).",
-      "Secteurs de puissance : 4e PIB mondial (~4 000-4 200 Md$), automobile (Toyota), robotique industrielle (Fanuc, ~50 % du marché mondial), composants de précision, 1er créancier net mondial et soft power (« Cool Japan »).",
+      "Secteurs de puissance : 4e PIB mondial (~4 000-4 200 Md USD), automobile (Toyota), robotique industrielle (Fanuc, ~50 % du marché mondial), composants de précision, 1er créancier net mondial et soft power (« Cool Japan »).",
       "Choc démographique : ~124 M d’habitants, espérance de vie ~84,5 ans, fécondité ~1,20, près de 30 % de 65 ans et +, perte de 700 000 à 800 000 hab./an, pénuries de main-d’œuvre et maisons abandonnées (akiya).",
       "Fragilités financières et énergétiques : croissance faible depuis 1990, dette publique > 250 % du PIB (détenue surtout en interne), dépendance énergétique accrue depuis Fukushima (2011).",
       "Concurrence et géopolitique : pression sud-coréenne et chinoise (électronique, voiture électrique), réarmement défensif (objectif 2 % du PIB), alliance américaine/Quad et diplomatie économique (TICAD en Afrique)."
@@ -77282,7 +77282,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Expliquez le sens de cette expression en analysant les causes du vieillissement chinois et ses conséquences économiques et sociales.",
         "corrige_etapes": [
           "Causes du vieillissement accéléré : effet cumulé de 36 ans de politique de l’enfant unique (chute brutale de la natalité) et de l’allongement de l’espérance de vie (~78 ans), amplifié aujourd’hui par le coût élevé de la vie et de l’éducation qui maintient la fécondité autour de 1,0.",
-          "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 $) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
+          "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 USD) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
           "Conséquences économiques : baisse de la population en âge de travailler, hausse des coûts salariaux réduisant la compétitivité dans les industries de main-d’œuvre, ralentissement de la consommation et nécessité d’investir massivement dans la robotisation.",
           "Conséquences sociales : pression énorme sur des systèmes de retraite et de santé encore inégaux entre villes et campagnes, et charge familiale lourde du modèle « 4-2-1 »."
         ],
@@ -77456,7 +77456,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "question": "Pourquoi dit-on que la Chine risque de « devenir vieille avant d’être riche » ?",
         "options": [
           "Parce que son espérance de vie diminue chaque année",
-          "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 $) reste nettement inférieur à celui des pays développés",
+          "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 USD) reste nettement inférieur à celui des pays développés",
           "Parce qu’elle refuse toute industrie de haute technologie",
           "Parce qu’elle n’a plus aucune ville dynamique"
         ],
@@ -77521,7 +77521,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Vieillissement",
         "front": "Que signifie « devenir vieux avant d’être riche » pour la Chine ?",
-        "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 $) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
+        "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 USD) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
       },
       {
         "tag": "Société",
@@ -77768,7 +77768,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment l’« économie socialiste de marché » a-t-elle permis à la Chine de devenir en moins d’un demi-siècle une superpuissance économique et technologique mondiale, et dans quelle mesure ses déséquilibres internes et les tensions internationales remettent-ils aujourd’hui en cause ce modèle ?",
           "INTRODUCTION RÉDIGÉE : En moins d’un demi-siècle, la Chine a opéré l’une des transformations économiques et sociales les plus foudroyantes de l’histoire mondiale. Pays rural et pauvre au sortir de l’ère maoïste en 1976, la République populaire s’est hissée au rang de deuxième économie mondiale, de premier exportateur de marchandises et de leader incontournable des technologies de la transition énergétique. Ce succès repose sur un modèle hybride original, l’« économie socialiste de marché », lancé par Deng Xiaoping en 1978. Pourtant, le ralentissement de la croissance, la crise immobilière, les fractures socio-spatiales, le coût environnemental, le déclin démographique et la rivalité sino-américaine révèlent aujourd’hui les limites de ce modèle. Dès lors, comment expliquer la réussite spectaculaire du développement chinois et quels défis majeurs menacent désormais sa poursuite ? Nous analyserons d’abord les ressorts et les acquis du modèle chinois depuis 1978, avant d’étudier sa montée en gamme technologique et sa projection mondiale, puis les fragilités internes et externes qui l’obligent à se réinventer.",
-          "I. L’ÉCONOMIE SOCIALISTE DE MARCHÉ : LES RESSORTS D’UN DÉCOLLAGE SPECTACULAIRE — A. Une stratégie progressive pilotée par l’État-parti : réformes de 1978 (décollectivisation agricole), création des ZES littorales (Shenzhen, 1980) pour capter les IDE, puis adhésion à l’OMC (2001) faisant de la Chine l’« atelier du monde ». B. Des résultats économiques et sociaux historiques : croissance proche de 9-10 %/an pendant trois décennies, 2e PIB nominal (~18 000 Md$, 1er en PPA), ~30 % de la production manufacturière mondiale, sortie de l’extrême pauvreté de près de 800 millions d’habitants et naissance d’une classe moyenne urbaine (> 400 millions). Transition : Loin de se limiter aux industries à bas coûts, la Chine a ensuite accéléré sa montée en gamme et son rayonnement mondial.",
+          "I. L’ÉCONOMIE SOCIALISTE DE MARCHÉ : LES RESSORTS D’UN DÉCOLLAGE SPECTACULAIRE — A. Une stratégie progressive pilotée par l’État-parti : réformes de 1978 (décollectivisation agricole), création des ZES littorales (Shenzhen, 1980) pour capter les IDE, puis adhésion à l’OMC (2001) faisant de la Chine l’« atelier du monde ». B. Des résultats économiques et sociaux historiques : croissance proche de 9-10 %/an pendant trois décennies, 2e PIB nominal (~18 000 Md USD, 1er en PPA), ~30 % de la production manufacturière mondiale, sortie de l’extrême pauvreté de près de 800 millions d’habitants et naissance d’une classe moyenne urbaine (> 400 millions). Transition : Loin de se limiter aux industries à bas coûts, la Chine a ensuite accéléré sa montée en gamme et son rayonnement mondial.",
           "II. MONTÉE EN GAMME TECHNOLOGIQUE ET PROJECTION GÉOÉCONOMIQUE MONDIALE — A. Une nouvelle superpuissance technologique et verte : plan « Made in China 2025 », R&D > 2,6 % du PIB, domination des « trois nouveaux piliers » (véhicules électriques BYD, batteries CATL, > 80 % des panneaux solaires mondiaux), écosystème numérique (BATX, Huawei 5G, TikTok), > 45 000 km de trains à grande vitesse et programme spatial (Tiangong). B. Le déploiement mondial par les Nouvelles Routes de la Soie (BRI, 2013) : corridors terrestres et maritimes dans plus de 140 pays, 1er partenaire commercial de plus de 120 États et de l’Afrique (FOCAC), illustré au Sénégal par l’autoroute Ila Touba, le Musée des Civilisations noires et le parc industriel de Diamniadio. Transition : Néanmoins, cette ascension fulgurante s’accompagne de contradictions internes et externes de plus en plus aiguës.",
           "III. DES LIMITES STRUCTURELLES INTERNES ET DES TENSIONS EXTÉRIEURES CROISSANTES — A. Essoufflement économique, fractures sociales et crise écologique : crise immobilière depuis 2021 (Evergrande), dette locale, consommation intérieure trop faible (~38-40 % du PIB), chômage des jeunes diplômés, fractures Est/Ouest (ligne Hu) et inégalités sociales (Gini ~0,46, hukou des mingong), coût écologique majeur (1er émetteur de CO2 ~30 %, charbon) malgré les investissements verts. B. Choc démographique et rivalité géopolitique : vieillissement rapide et déclin démographique dès 2022, dépendance résiduelle aux puces de pointe, guerre commerciale et technologique avec les États-Unis et droits de douane occidentaux (« dérisquage »).",
           "CONCLUSION RÉDIGÉE : Au terme de cette étude, le modèle de développement chinois apparaît comme une réussite économique et sociale sans précédent par sa rapidité et son ampleur, ayant transformé un géant pauvre en une superpuissance industrielle, technologique et commerciale de premier plan. Toutefois, les ressorts anciens de cette croissance — main-d’œuvre abondante, immobilier, exportations massives et énergie bon marché au charbon — atteignent aujourd’hui leurs limites face au vieillissement démographique, aux inégalités socio-spatiales, à l’urgence climatique et à la rivalité occidentale. L’avenir du modèle chinois dépendra donc de sa capacité à rééquilibrer sa croissance vers la consommation intérieure, la protection sociale et la transition écologique — une évolution cruciale pour l’économie mondiale et pour ses partenaires africains, au premier rang desquels le Sénégal."
@@ -77779,7 +77779,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : L’ascension économique de la Chine et ses paradoxes",
-        "enonce": "Document : Indicateurs économiques, sociaux et environnementaux de la Chine (1980-2024, ordres de grandeur Banque mondiale / FMI / AIE).\n- 1980 : PIB nominal 191 Md$ | Part des exportations mondiales de biens : 0,9 % | Extrême pauvreté : 88 % | Part dans les émissions mondiales de CO2 : 7,5 %\n- 2001 : PIB nominal 1 340 Md$ | Part des exportations mondiales de biens : 4,3 % | Extrême pauvreté : 32 % | Part dans les émissions mondiales de CO2 : 14,0 %\n- 2010 : PIB nominal 6 087 Md$ | Part des exportations mondiales de biens : 10,4 % | Extrême pauvreté : 11 % | Part dans les émissions mondiales de CO2 : 25,5 %\n- 2024 : PIB nominal 18 200 Md$ | Part des exportations mondiales de biens : 14,2 % | Extrême pauvreté : < 1 % | Part dans les émissions mondiales de CO2 : 30,5 %\n\nConsignes : 1) Présentez le document et dégagez-en l’idée directrice. 2) Calculez par combien le PIB nominal chinois a été multiplié entre 1980 et 2024, puis entre 2001 et 2024, et expliquez le rôle de l’année 2001. 3) Montrez le double visage (progrès social remarquable et coût écologique majeur) révélé par ce tableau, puis complétez par les limites contemporaines non visibles dans ces chiffres.",
+        "enonce": "Document : Indicateurs économiques, sociaux et environnementaux de la Chine (1980-2024, ordres de grandeur Banque mondiale / FMI / AIE).\n- 1980 : PIB nominal 191 Md USD | Part des exportations mondiales de biens : 0,9 % | Extrême pauvreté : 88 % | Part dans les émissions mondiales de CO2 : 7,5 %\n- 2001 : PIB nominal 1 340 Md USD | Part des exportations mondiales de biens : 4,3 % | Extrême pauvreté : 32 % | Part dans les émissions mondiales de CO2 : 14,0 %\n- 2010 : PIB nominal 6 087 Md USD | Part des exportations mondiales de biens : 10,4 % | Extrême pauvreté : 11 % | Part dans les émissions mondiales de CO2 : 25,5 %\n- 2024 : PIB nominal 18 200 Md USD | Part des exportations mondiales de biens : 14,2 % | Extrême pauvreté : < 1 % | Part dans les émissions mondiales de CO2 : 30,5 %\n\nConsignes : 1) Présentez le document et dégagez-en l’idée directrice. 2) Calculez par combien le PIB nominal chinois a été multiplié entre 1980 et 2024, puis entre 2001 et 2024, et expliquez le rôle de l’année 2001. 3) Montrez le double visage (progrès social remarquable et coût écologique majeur) révélé par ce tableau, puis complétez par les limites contemporaines non visibles dans ces chiffres.",
         "corrige_etapes": [
           "1. Présentation et idée directrice : Tableau statistique chronologique (1980-2024) issu de la Banque mondiale, du FMI et de l’Agence internationale de l’énergie (AIE). Il met en évidence l’ascension économique et commerciale fulgurante de la Chine depuis les réformes d’ouverture, accompagnée d’un recul historique de l’extrême pauvreté mais aussi d’une explosion de son empreinte carbone.",
           "2. Calculs et rôle de 2001 : Entre 1980 et 2024, le PIB nominal a été multiplié par 18 200 / 191 ≈ 95,3 (près de 95 fois en 44 ans !). Entre 2001 et 2024, il a été multiplié par 18 200 / 1 340 ≈ 13,6. L’année 2001 constitue une rupture majeure : c’est l’entrée de la Chine à l’OMC, qui fait bondir sa part dans les exportations mondiales de 4,3 % en 2001 à 10,4 % en 2010 puis 14,2 % en 2024, consacrant son rang de 1er exportateur mondial.",
@@ -77821,7 +77821,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "5e économie mondiale"
         ],
         "correctIndex": 1,
-        "explanation": "Avec un PIB nominal autour de 18 000 Md$, la Chine est la 2e économie mondiale (et la 1re en parité de pouvoir d’achat)."
+        "explanation": "Avec un PIB nominal autour de 18 000 Md USD, la Chine est la 2e économie mondiale (et la 1re en parité de pouvoir d’achat)."
       },
       {
         "question": "Combien de Chinois environ sont sortis de l’extrême pauvreté depuis 1978 selon la Banque mondiale ?",
@@ -77926,7 +77926,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "Modèle original : « économie socialiste de marché » lancée en 1978 par Deng Xiaoping (capitalisme + contrôle politique et stratégique du PCC).",
       "Étapes clés : décollectivisation agricole (1978) -> ZES littorales (Shenzhen, 1980) -> entrée à l’OMC (2001) -> montée en gamme (« Made in China 2025 ») et Nouvelles Routes de la Soie (2013).",
-      "Puissance économique et sociale : 2e PIB nominal (~18 000 Md$, 1er en PPA), 1er exportateur mondial (~14 % des biens), ~30 % de la production manufacturière mondiale, ~800 millions de personnes sorties de l’extrême pauvreté.",
+      "Puissance économique et sociale : 2e PIB nominal (~18 000 Md USD, 1er en PPA), 1er exportateur mondial (~14 % des biens), ~30 % de la production manufacturière mondiale, ~800 millions de personnes sorties de l’extrême pauvreté.",
       "Superpuissance technologique et verte : leadership mondial dans le solaire (> 80 %), les batteries (CATL), les voitures électriques (BYD, 1er exportateur auto depuis 2023), la 5G (Huawei), les BATX, le TGV (> 45 000 km) et le spatial.",
       "Projection mondiale : Nouvelles Routes de la Soie (BRI, > 140 pays, corridors terrestres et ports maritimes), 1er partenaire commercial de l’Afrique (FOCAC ; exemples au Sénégal : autoroute Ila Touba, Musée des Civilisations noires, Diamniadio).",
       "Fragilités économiques et sociales : ralentissement (~5 %), crise immobilière depuis 2021 (Evergrande), consommation intérieure trop faible (~38-40 % du PIB), inégalités Est/Ouest et sociales (Gini ~0,46), chômage des jeunes diplômés.",
@@ -81184,7 +81184,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Économie",
         "front": "Que décident les accords de Bretton Woods (juillet 1944) ?",
-        "back": "Ils font du dollar la monnaie de référence internationale convertible en or (35 $/once) et créent le FMI et la BIRD (Banque mondiale)."
+        "back": "Ils font du dollar la monnaie de référence internationale convertible en or (35 USD/once) et créent le FMI et la BIRD (Banque mondiale)."
       },
       {
         "tag": "ONU",
@@ -90511,6 +90511,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Courbe de f(x) = x + sqrt(x^2 + 1) avec asymptote horizontale y = 0 en -inf et asymptote oblique y = 2x en +inf."
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Bénéfice d'un maraîcher des Niayes",
+        "enonce": "Un maraîcher des Niayes vend ses légumes sur les marchés de Dakar. Pour une quantité vendue de $x$ tonnes ($0 \\leq x \\leq 7$), son bénéfice mensuel, en dizaines de milliers de FCFA, est $B(x) = -x^3 + 9x^2 - 15x - 10$.\n1) Calculer $B'(x)$ et étudier son signe.\n2) Dresser le tableau de variations de $B$ sur $[0\\,;\\,7]$.\n3) Pour quelle quantité le bénéfice est-il maximal ? Quel est ce bénéfice en FCFA ?\n4) Montrer que l'équation $B(x) = 0$ admet une unique solution dans $[1\\,;\\,5]$ et en donner un encadrement d'amplitude $1$.",
+        "corrige_etapes": [
+          "1) $B'(x) = -3x^2 + 18x - 15 = -3(x^2 - 6x + 5) = -3(x - 1)(x - 5)$. $B'(x) < 0$ sur $[0\\,;\\,1[$ et sur $]5\\,;\\,7]$, $B'(x) > 0$ sur $]1\\,;\\,5[$.",
+          "2) $B$ décroît sur $[0\\,;\\,1]$ de $B(0) = -10$ à $B(1) = -1 + 9 - 15 - 10 = -17$, croît sur $[1\\,;\\,5]$ jusqu'à $B(5) = -125 + 225 - 75 - 10 = 15$, puis décroît sur $[5\\,;\\,7]$ jusqu'à $B(7) = -343 + 441 - 105 - 10 = -17$.",
+          "3) Le maximum de $B$ sur $[0\\,;\\,7]$ est $B(5) = 15$ : le bénéfice est maximal pour $5$ tonnes vendues et vaut $15$ dizaines de milliers de FCFA, soit $150\\,000\\text{ FCFA}$.",
+          "4) Sur $[1\\,;\\,5]$, $B$ est continue et strictement croissante, avec $B(1) = -17 < 0$ et $B(5) = 15 > 0$ : d'après le théorème des valeurs intermédiaires (corollaire de la bijection), l'équation $B(x) = 0$ a une unique solution $\\alpha$. Comme $B(4) = -64 + 144 - 60 - 10 = 10 > 0$ et $B(3) = -27 + 81 - 45 - 10 = -1 < 0$, on obtient $3 < \\alpha < 4$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -91698,6 +91711,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $(1,06)^n = 2 \\iff n\\ln(1,06) = \\ln 2 \\iff n = \\frac{\\ln 2}{\\ln 1,06} \\approx \\frac{0,693}{0,0583} \\approx 11,89$, soit $12$ années entières."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Placement d'une tontine et croissance d'une ville",
+        "enonce": "1) Une tontine de Dakar place un capital de $2\\,000\\,000\\text{ FCFA}$ au taux de $5\\ \\%$ par an. Le capital après $n$ années est $C_n = 2\\,000\\,000 \\times 1{,}05^n$. Déterminer le plus petit entier $n$ tel que $C_n \\geq 3\\,000\\,000$.\n2) La population d'une ville sénégalaise augmente de $3\\ \\%$ par an. Au bout de combien d'années aura-t-elle doublé ?\n3) Résoudre dans $\\mathbb{R}$ l'inéquation $\\ln(x - 1) + \\ln(x + 2) \\leq \\ln 4$.",
+        "corrige_etapes": [
+          "1) $C_n \\geq 3\\,000\\,000 \\iff 1{,}05^n \\geq 1{,}5 \\iff n\\ln 1{,}05 \\geq \\ln 1{,}5 \\iff n \\geq \\frac{\\ln 1{,}5}{\\ln 1{,}05} \\approx 8{,}3$ (car $\\ln 1{,}05 > 0$). Le plus petit entier est $n = 9$ ; on vérifie $C_9 \\approx 3\\,102\\,656\\text{ FCFA}$.",
+          "2) La population est multipliée par $1{,}03^n$. Elle a doublé quand $1{,}03^n \\geq 2$, soit $n \\geq \\frac{\\ln 2}{\\ln 1{,}03} \\approx 23{,}4$ : il faut $24$ ans.",
+          "3) Condition d'existence : $x - 1 > 0$ et $x + 2 > 0$, soit $x > 1$. Alors $\\ln\\left[(x - 1)(x + 2)\\right] \\leq \\ln 4 \\iff (x - 1)(x + 2) \\leq 4$ ($\\ln$ est croissante) $\\iff x^2 + x - 6 \\leq 0 \\iff (x - 2)(x + 3) \\leq 0 \\iff -3 \\leq x \\leq 2$. Avec $x > 1$, l'ensemble des solutions est $]1\\,;\\,2]$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92296,6 +92321,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Courbe de f(x) = x - 1 + e^(-x) tangente à l'axe (Ox) en O(0;0) et au-dessus de son asymptote oblique y = x - 1 en +inf."
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Refroidissement d'un verre d'attaya",
+        "enonce": "À Dakar, une théière d'attaya sert un verre à la température $T_0 = 90\\ °\\text{C}$ dans une pièce à $30\\ °\\text{C}$. La température du verre, en $°\\text{C}$, au bout de $t$ minutes est $T(t) = 30 + 60\\,e^{-kt}$ avec $k > 0$.\n1) Sachant que $T(10) = 60\\ °\\text{C}$, déterminer la valeur exacte de $k$.\n2) Étudier les variations de $T$ sur $[0\\,;\\,+\\infty[$ et calculer $\\lim_{t \\to +\\infty} T(t)$. Interpréter.\n3) Au bout de combien de temps (à la minute près) le thé atteint-il $40\\ °\\text{C}$, température agréable pour le boire ?",
+        "corrige_etapes": [
+          "1) $T(10) = 30 + 60\\,e^{-10k} = 60 \\iff e^{-10k} = \\frac{1}{2} \\iff -10k = -\\ln 2 \\iff k = \\frac{\\ln 2}{10} \\approx 0{,}069\\text{ min}^{-1}$.",
+          "2) $T'(t) = -60k\\,e^{-kt} < 0$ : $T$ est strictement décroissante. Comme $k > 0$, $\\lim_{t \\to +\\infty} e^{-kt} = 0$ donc $\\lim_{t \\to +\\infty} T(t) = 30$ : le thé tend vers la température de la pièce sans jamais descendre en dessous.",
+          "3) $T(t) = 40 \\iff e^{-kt} = \\frac{10}{60} = \\frac{1}{6} \\iff t = \\frac{\\ln 6}{k} = \\frac{10\\ln 6}{\\ln 2} \\approx 25{,}8$. Le thé atteint $40\\ °\\text{C}$ après environ $26$ minutes."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92840,6 +92877,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Sur $[1 ; e]$, $0 \\le \\ln x \\le 1$, donc $(\\ln x)^n \\ge 0 \\implies I_n \\ge 0$, et $(\\ln x)^{n+1} \\le (\\ln x)^n \\implies I_{n+1} \\le I_n$ : $(I_n)$ est décroissante.",
           "3) IPP sur $I_{n+1}$ avec $u(x) = (\\ln x)^{n+1}$ ($u'(x) = \\frac{n+1}{x}(\\ln x)^n$) et $v'(x) = 1$ ($v(x) = x$) : $I_{n+1} = [x(\\ln x)^{n+1}]_1^e - (n+1)\\int_1^e (\\ln x)^n\\,dx = e - (n+1)I_n$.",
           "Pour $n = 1$ : $I_2 = e - 2I_1 = e - 2$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Volume d'eau pompé par un forage",
+        "enonce": "Un forage de la région de Kaolack alimente un château d'eau. Son débit, en $\\text{m}^3.\\text{h}^{-1}$, à l'instant $t$ (en heures, $0 \\leq t \\leq 8$) après le démarrage de la pompe est $d(t) = 50\\,t\\,e^{-t/4}$.\n1) À l'aide d'une intégration par parties, calculer $I = \\int_0^8 t\\,e^{-t/4}\\,dt$.\n2) En déduire le volume d'eau pompé pendant les $8$ premières heures.\n3) Déterminer l'instant où le débit est maximal.",
+        "corrige_etapes": [
+          "1) On pose $u(t) = t$ et $v'(t) = e^{-t/4}$, donc $u'(t) = 1$ et $v(t) = -4\\,e^{-t/4}$. Alors $I = \\left[-4t\\,e^{-t/4}\\right]_0^8 + 4\\int_0^8 e^{-t/4}\\,dt = -32\\,e^{-2} + 4\\left[-4\\,e^{-t/4}\\right]_0^8 = -32\\,e^{-2} - 16\\,e^{-2} + 16 = 16 - 48\\,e^{-2}$.",
+          "2) Le volume est $V = \\int_0^8 d(t)\\,dt = 50\\,I = 800 - 2\\,400\\,e^{-2} \\approx 475\\text{ m}^3$.",
+          "3) $d'(t) = 50\\,e^{-t/4}\\left(1 - \\frac{t}{4}\\right)$, qui s'annule en $t = 4$, positive avant et négative après : le débit est maximal à $t = 4\\text{ h}$ et vaut $d(4) = 200\\,e^{-1} \\approx 74\\text{ m}^3.\\text{h}^{-1}$."
         ],
         "necessite_schema": false
       }
@@ -94010,6 +94059,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $y_p' = -\\alpha\\sin x + \\beta\\cos x$ et $y_p'' = -\\alpha\\cos x - \\beta\\sin x$. Ainsi $y_p'' - 3y_p' + 2y_p = (\\alpha - 3\\beta)\\cos x + (3\\alpha + \\beta)\\sin x$.",
           "On résout $\\begin{cases} \\alpha - 3\\beta = 10 \\\\ 3\\alpha + \\beta = 0 \\end{cases} \\implies \\beta = -3\\alpha \\implies 10\\alpha = 10 \\implies \\alpha = 1$ et $\\beta = -3$. Donc $y_p(x) = \\cos x - 3\\sin x$.",
           "3) Solution générale : $y(x) = C_1 e^x + C_2 e^{2x} + \\cos x - 3\\sin x$. $y(0) = C_1 + C_2 + 1 = 1 \\implies C_1 + C_2 = 0$. $y'(0) = C_1 + 2C_2 - 3 = 0 \\implies C_1 + 2C_2 = 3$. Par soustraction : $C_2 = 3$ et $C_1 = -3$. Solution unique : $y(x) = -3e^x + 3e^{2x} + \\cos x - 3\\sin x$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Pollution d'un bassin de décantation",
+        "enonce": "Dans une zone industrielle de Dakar, un bassin de décantation reçoit des eaux usées. La concentration $y(t)$ d'un polluant, en $\\text{mg.L}^{-1}$, $t$ heures après le début du rejet, vérifie l'équation différentielle $(E) : y' + 0{,}5\\,y = 4$ avec $y(0) = 2$.\n1) Résoudre l'équation homogène associée, puis déterminer une solution particulière constante de $(E)$.\n2) En déduire la solution $y$ de $(E)$ vérifiant $y(0) = 2$.\n3) Calculer $\\lim_{t \\to +\\infty} y(t)$ et déterminer à quel instant la concentration atteint $6\\text{ mg.L}^{-1}$.",
+        "corrige_etapes": [
+          "1) L'équation homogène $y' + 0{,}5\\,y = 0$ a pour solutions $y(t) = K\\,e^{-0{,}5t}$ ($K \\in \\mathbb{R}$). La constante $y = c$ est solution de $(E)$ si $0{,}5\\,c = 4$, soit $c = 8$.",
+          "2) Les solutions de $(E)$ sont $y(t) = 8 + K\\,e^{-0{,}5t}$. La condition $y(0) = 2$ donne $8 + K = 2$, donc $K = -6$ et $y(t) = 8 - 6\\,e^{-0{,}5t}$.",
+          "3) Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} y(t) = 8\\text{ mg.L}^{-1}$ : le bassin se stabilise à cette concentration. Ensuite $y(t) = 6 \\iff e^{-0{,}5t} = \\frac{1}{3} \\iff t = 2\\ln 3 \\approx 2{,}2\\text{ h}$."
         ],
         "necessite_schema": false
       }
@@ -96257,6 +96318,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$Z \\in i\\mathbb{R} \\iff \\operatorname{Re}(Z) = 0$ et $z \\neq -1 \\iff x^2 + x + y^2 - 2y = 0 \\iff \\left(x + \\frac{1}{2}\\right)^2 + (y - 1)^2 = \\frac{5}{4}$ : c’est le cercle de diamètre $[AB]$ privé du point $B(-1 ; 0)$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Borner un terrain à Thiès",
+        "enonce": "Le plan complexe est muni d'un repère orthonormé $(O\\,;\\,\\vec{u}, \\vec{v})$ d'unité $100\\text{ m}$. Un géomètre de Thiès place trois bornes $A$, $B$ et $C$ d'affixes $z_A = 1 + i$, $z_B = 4 + 5i$ et $z_C = 8i$.\n1) Calculer les distances $AB$, $BC$ et $AC$. Quelle est la nature du triangle $ABC$ ?\n2) Déterminer l'affixe du point $D$ tel que $ABCD$ soit un carré.\n3) Calculer l'aire du terrain $ABCD$ en hectares ($1\\text{ ha} = 10\\,000\\text{ m}^2$).",
+        "corrige_etapes": [
+          "1) $z_B - z_A = 3 + 4i$ donc $AB = |3 + 4i| = 5$. $z_C - z_B = -4 + 3i$ donc $BC = 5$. $z_C - z_A = -1 + 7i$ donc $AC = \\sqrt{50} = 5\\sqrt{2}$. Comme $AB = BC$ et $AB^2 + BC^2 = 50 = AC^2$, le triangle $ABC$ est rectangle isocèle en $B$.",
+          "2) $ABCD$ est un carré si et seulement si c'est un parallélogramme (le triangle étant rectangle isocèle en $B$) : $z_D = z_A + z_C - z_B = (1 + i) + 8i - (4 + 5i) = -3 + 4i$. Vérification : $z_D - z_A = -4 + 3i$ et $|-4 + 3i| = 5$.",
+          "3) Le côté vaut $5$ unités, soit $500\\text{ m}$. L'aire est $500^2 = 250\\,000\\text{ m}^2 = 25\\text{ ha}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -96805,6 +96878,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1) $Z = e^{i\\frac{\\theta}{2}}\\left(e^{-i\\frac{\\theta}{2}} - e^{i\\frac{\\theta}{2}}\\right) = e^{i\\frac{\\theta}{2}}\\left(-2i\\sin\\frac{\\theta}{2}\\right)$. Comme $-i = e^{-i\\frac{\\pi}{2}}$, on obtient $Z = 2\\sin\\left(\\frac{\\theta}{2}\\right) e^{i\\left(\\frac{\\theta - \\pi}{2}\\right)}$.",
           "2) Puisque $0 < \\frac{\\theta}{2} < \\pi$, on a $\\sin\\left(\\frac{\\theta}{2}\\right) > 0$. Ainsi $|Z| = 2\\sin\\left(\\frac{\\theta}{2}\\right)$ et $\\arg(Z) \\equiv \\frac{\\theta - \\pi}{2} \\pmod{2\\pi}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'étoile verte du drapeau du Sénégal",
+        "enonce": "Le drapeau du Sénégal porte en son centre une étoile verte à cinq branches. On modélise ses cinq sommets par les points $S_k$ ($k = 0, 1, 2, 3, 4$) du plan complexe d'affixes $z_k = r\\,e^{i\\left(\\frac{\\pi}{2} + \\frac{2k\\pi}{5}\\right)}$ avec $r = 10\\text{ cm}$ : ils sont sur un cercle de centre $O$ et $S_0$ est le sommet du haut.\n1) Écrire $z_0$ et montrer que $z_k = z_0\\,\\omega^k$ où $\\omega = e^{2i\\pi/5}$.\n2) Montrer que $z^5 = r^5\\,i$ pour $z = z_k$, puis que $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$. En déduire la somme $z_0 + z_1 + z_2 + z_3 + z_4$.\n3) Calculer la distance entre deux sommets consécutifs.",
+        "corrige_etapes": [
+          "1) $z_0 = r\\,e^{i\\pi/2} = ri = 10i$. Pour tout $k$, $z_k = r\\,e^{i\\pi/2}\\,e^{2ik\\pi/5} = z_0\\,\\omega^k$.",
+          "2) $z_k^5 = z_0^5\\,\\omega^{5k} = z_0^5 \\times \\left(e^{2i\\pi}\\right)^k = z_0^5 = r^5\\,i^5 = r^5\\,i$. Les nombres $\\omega^k$ sont les racines cinquièmes de l'unité, solutions de $z^5 - 1 = 0$ ; comme $z^5 - 1 = (z - 1)(1 + z + z^2 + z^3 + z^4)$ et $\\omega \\neq 1$, on a $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$. Donc $\\sum_{k=0}^{4} z_k = z_0\\sum_{k=0}^{4}\\omega^k = 0$ : le centre $O$ est l'isobarycentre des sommets.",
+          "3) $|z_{k+1} - z_k| = |z_k|\\,|\\omega - 1| = r\\left|e^{2i\\pi/5} - 1\\right| = r \\times 2\\sin\\frac{\\pi}{5} \\approx 10 \\times 2 \\times 0{,}588 \\approx 11{,}8\\text{ cm}$."
         ],
         "necessite_schema": false
       }
@@ -97370,6 +97455,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Une similitude de rapport $k = 2$ transforme tout cercle en un cercle de rayon $k R = 2 \\times 3 = 6$, dont le centre est $A' = s(A)$ : $z_{A'} = (1 - i\\sqrt{3})(1) + 2i\\sqrt{3} = 1 + i\\sqrt{3}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Agrandir un plan de lotissement avec une similitude",
+        "enonce": "Un logiciel de dessin agrandit le plan d'un lotissement de Rufisque par la transformation $s$ du plan complexe qui, au point $M$ d'affixe $z$, associe le point $M'$ d'affixe $z' = (1 + i\\sqrt{3})\\,z + 2$.\n1) Donner la nature de $s$ et ses éléments caractéristiques (rapport, angle).\n2) Déterminer l'affixe $\\omega$ du point invariant $\\Omega$ et écrire $s$ sous la forme $z' - \\omega = a(z - \\omega)$.\n3) Une borne du plan est en $A(1)$. Calculer l'affixe de son image $A'$ et la distance $\\Omega A'$.",
+        "corrige_etapes": [
+          "1) $s$ est de la forme $z' = az + b$ avec $a = 1 + i\\sqrt{3} \\neq 1$ : c'est une similitude directe de rapport $|a| = 2$ et d'angle $\\arg a = \\frac{\\pi}{3}$ (car $a = 2\\,e^{i\\pi/3}$).",
+          "2) Le point invariant vérifie $\\omega = (1 + i\\sqrt{3})\\,\\omega + 2$, soit $-i\\sqrt{3}\\,\\omega = 2$, donc $\\omega = \\frac{2}{-i\\sqrt{3}} = \\frac{2i}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}\\,i$. Par soustraction, $z' - \\omega = (1 + i\\sqrt{3})(z - \\omega)$ : $s$ est la similitude de centre $\\Omega$, de rapport $2$ et d'angle $\\frac{\\pi}{3}$.",
+          "3) $z_{A'} = (1 + i\\sqrt{3}) \\times 1 + 2 = 3 + i\\sqrt{3}$. Alors $\\Omega A' = 2\\,\\Omega A$ avec $\\Omega A = \\left|1 - \\frac{2i}{\\sqrt{3}}\\right| = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$, donc $\\Omega A' = 2\\sqrt{\\frac{7}{3}} \\approx 3{,}05$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -97875,6 +97972,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Modulo $5$ : $2^0 \\equiv 1$, $2^1 \\equiv 2$, $2^2 \\equiv 4$, $2^3 \\equiv 3$, $2^4 \\equiv 1$ (période $4$).",
           "2) Comme $3 \\equiv -2 \\pmod 5$, on a $2^n + 3^n \\equiv 2^n + (-2)^n = 2^n(1 + (-1)^n) \\pmod 5$.",
           "Si $n$ est impair : $1 + (-1)^n = 0$, donc $2^n + 3^n \\equiv 0 \\pmod 5$. Si $n$ est pair : $2^n(2) = 2^{n+1} \\not\\equiv 0 \\pmod 5$. Les solutions sont exactement tous les entiers naturels IMPAIRS."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Quel jour de la semaine sera le 4 avril 2060 ?",
+        "enonce": "Le Sénégal est devenu indépendant le lundi $4$ avril $1960$. On numérote les jours de la semaine modulo $7$ : lundi $\\equiv 0$, mardi $\\equiv 1$, ..., dimanche $\\equiv 6 \\pmod 7$.\n1) Un jour d'une certaine date tombe un jour $j$ (modulo $7$). Quel jour tombera la même date $N$ jours plus tard ?\n2) Entre le $4$ avril $1960$ et le $4$ avril $2060$, il y a $100$ années dont $25$ jours supplémentaires de $29$ février. Calculer le nombre $N$ de jours écoulés et son reste dans la division euclidienne par $7$.\n3) En déduire le jour de la semaine du $4$ avril $2060$.",
+        "corrige_etapes": [
+          "1) Si la date tombe le jour $j$, elle tombera $N$ jours plus tard le jour $j + N$ modulo $7$, c'est-à-dire le jour dont le numéro est le reste de la division euclidienne de $j + N$ par $7$.",
+          "2) $N = 100 \\times 365 + 25 = 36\\,525$ jours. Comme $36\\,525 = 7 \\times 5\\,217 + 6$, on a $N \\equiv 6 \\pmod 7$ (on peut aussi écrire $365 = 7 \\times 52 + 1$ donc $365 \\equiv 1$, puis $36\\,500 + 25 \\equiv 100 + 25 = 125 \\equiv 6 \\pmod 7$).",
+          "3) Le $4$ avril $1960$ est un lundi, numéro $0$. Le $4$ avril $2060$ correspond donc au numéro $0 + 6 \\equiv 6 \\pmod 7$ : c'est un dimanche."
         ],
         "necessite_schema": false
       }
@@ -98394,6 +98503,17 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Donc $x = 5(7m + 6) + 2 = 35m + 32$, soit $x \\equiv 32 \\pmod{35}$. Réciproque : $32 = 6(5) + 2$ et $32 = 4(7) + 4$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Lots de sacs et paiement en pièces",
+        "enonce": "1) Un commerçant du marché de Kaolack a $252$ sacs de riz et $198$ sacs de mil. Il veut former le plus grand nombre possible de lots identiques, sans reste. Déterminer ce nombre et la composition d'un lot.\n2) Il doit payer une facture de $3\\,400\\text{ FCFA}$ avec des pièces de $200\\text{ FCFA}$ et de $500\\text{ FCFA}$. Résoudre dans $\\mathbb{N}^2$ l'équation $200x + 500y = 3\\,400$, où $x$ est le nombre de pièces de $200\\text{ F}$ et $y$ celui de pièces de $500\\text{ F}$.",
+        "corrige_etapes": [
+          "1) Le nombre de lots est un diviseur commun de $252$ et $198$ ; il est maximal pour le PGCD. Algorithme d'Euclide : $252 = 198 \\times 1 + 54$, $198 = 54 \\times 3 + 36$, $54 = 36 \\times 1 + 18$, $36 = 18 \\times 2 + 0$. Donc $\\text{PGCD}(252, 198) = 18$. On forme $18$ lots, chacun contenant $\\frac{252}{18} = 14$ sacs de riz et $\\frac{198}{18} = 11$ sacs de mil.",
+          "2) En simplifiant par $100$ : $2x + 5y = 34$. Une solution particulière est $(x_0, y_0) = (12, 2)$ car $24 + 10 = 34$. Si $(x, y)$ est solution, par soustraction $2(x - 12) = -5(y - 2)$ ; comme $2$ et $5$ sont premiers entre eux, le théorème de Gauss donne $5 \\mid (x - 12)$, soit $x = 12 + 5k$, puis $y = 2 - 2k$ avec $k \\in \\mathbb{Z}$. Les conditions $x \\geq 0$ et $y \\geq 0$ donnent $k \\geq -2$ (car $12 + 5k \\geq 0$) et $k \\leq 1$ (car $2 - 2k \\geq 0$). Les solutions dans $\\mathbb{N}^2$ sont donc $(2, 6)$, $(7, 4)$, $(12, 2)$ et $(17, 0)$ : par exemple $6$ pièces de $500\\text{ F}$ et $2$ pièces de $200\\text{ F}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -98896,6 +99016,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Forme canonique : $(x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 4 + 1 + 9 - 5 = 9 = 3^2$. Sphère de centre $\\Omega(2 ; -1 ; 3)$ et rayon $R = 3$.",
           "2) $d(\\Omega, \\mathcal{P}) = \\frac{|2(2) + 2(-1) - 3 + 10|}{\\sqrt{4 + 4 + 1}} = \\frac{|4 - 2 - 3 + 10|}{3} = \\frac{9}{3} = 3 = R$ : donc $(\\mathcal{P})$ est bien tangent à $(\\mathcal{S})$.",
           "Point de contact $H = \\Omega + t\\vec{n}$ : $2(2 + 2t) + 2(-1 + 2t) - (3 - t) + 10 = 0 \\implies 9t + 9 = 0 \\implies t = -1$, d’où $H(0 ; -3 ; 4)$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Trois balises dans la zone portuaire de Dakar",
+        "enonce": "L'espace est muni d'un repère orthonormé $(O\\,;\\,\\vec{i}, \\vec{j}, \\vec{k})$ (unité : $100\\text{ m}$). Trois balises du port de Dakar sont placées en $A(0\\,;\\,0\\,;\\,0)$, $B(4\\,;\\,0\\,;\\,2)$ et $C(0\\,;\\,6\\,;\\,4)$.\n1) Déterminer les coordonnées du barycentre $G$ de $(A, 1)$, $(B, 2)$ et $(C, 1)$ et calculer $AG$.\n2) Calculer $\\vec{AB} \\wedge \\vec{AC}$ et en déduire l'aire du triangle $ABC$.\n3) Déterminer une équation cartésienne du plan $(ABC)$ et la distance du point $D(5\\,;\\,5\\,;\\,5)$ à ce plan.",
+        "corrige_etapes": [
+          "1) $G\\left(\\frac{0 + 2 \\times 4 + 0}{4}\\,;\\,\\frac{0 + 0 + 6}{4}\\,;\\,\\frac{0 + 2 \\times 2 + 4}{4}\\right) = G\\left(2\\,;\\,\\frac{3}{2}\\,;\\,2\\right)$ et $AG = \\sqrt{2^2 + \\left(\\frac{3}{2}\\right)^2 + 2^2} = \\sqrt{\\frac{41}{4}} = \\frac{\\sqrt{41}}{2} \\approx 3{,}20$.",
+          "2) $\\vec{AB} = (4\\,;\\,0\\,;\\,2)$ et $\\vec{AC} = (0\\,;\\,6\\,;\\,4)$ donc $\\vec{AB} \\wedge \\vec{AC} = (0 \\times 4 - 2 \\times 6\\,;\\,2 \\times 0 - 4 \\times 4\\,;\\,4 \\times 6 - 0 \\times 0) = (-12\\,;\\,-16\\,;\\,24)$. L'aire est $\\frac{1}{2}\\left\\|\\vec{AB} \\wedge \\vec{AC}\\right\\| = \\frac{1}{2}\\sqrt{144 + 256 + 576} = \\frac{\\sqrt{976}}{2} = 2\\sqrt{61} \\approx 15{,}6$.",
+          "3) Le vecteur $\\vec{n}(3\\,;\\,4\\,;\\,-6)$, colinéaire à $(-12\\,;\\,-16\\,;\\,24)$, est normal au plan ; comme $A$ est l'origine, $(ABC) : 3x + 4y - 6z = 0$. On vérifie $B : 12 - 12 = 0$ et $C : 24 - 24 = 0$. Alors $d(D, (ABC)) = \\frac{|15 + 20 - 30|}{\\sqrt{9 + 16 + 36}} = \\frac{5}{\\sqrt{61}} \\approx 0{,}64$, soit environ $64\\text{ m}$."
         ],
         "necessite_schema": false
       }
@@ -99419,6 +99551,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Point fixe $\\omega = x + iy$ : $x + iy = (1 + i)(x - iy) + 2 = (x + y + 2) + i(x - y) \\iff \\begin{cases} y + 2 = 0 \\\\ x - 2y = 0 \\end{cases} \\iff y = -2$ et $x = -4$, donc centre $\\Omega(-4 ; -2)$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Frise d'un motif de pagne : symétrie glissée",
+        "enonce": "Une frise décorative de pagne est obtenue en répétant un motif. Dans le plan complexe, on appelle $s$ la transformation qui, au point $M(z)$, associe $M'(z')$ avec $z' = \\bar{z} + 2$, et on place le premier motif au point $M_0$ d'affixe $z_0 = 1 + i$.\n1) Calculer les affixes de $M_1 = s(M_0)$ et $M_2 = s(M_1)$.\n2) Montrer que $s$ est une symétrie glissée dont on précisera l'axe et le vecteur.\n3) Déterminer la nature de $s \\circ s$. En déduire l'affixe de $M_{10}$.",
+        "corrige_etapes": [
+          "1) $z_1 = \\overline{1 + i} + 2 = 1 - i + 2 = 3 - i$ et $z_2 = \\overline{3 - i} + 2 = 3 + i + 2 = 5 + i$.",
+          "2) $z \\mapsto \\bar{z}$ est la réflexion d'axe $(Ox)$, et $z \\mapsto z + 2$ est la translation de vecteur $2\\vec{u}$ parallèle à cet axe. $s$ est donc la composée de la réflexion d'axe $(Ox)$ et de la translation de vecteur $2\\vec{u}$ : une symétrie glissée d'axe $(Ox)$ et de vecteur $2\\vec{u}$. Elle n'a aucun point invariant.",
+          "3) $s(s(z)) = \\overline{\\bar{z} + 2} + 2 = z + 2 + 2 = z + 4$ : $s \\circ s$ est la translation de vecteur $4\\vec{u}$ (le carré d'une symétrie glissée est une translation). Donc $z_{10} = z_0 + 5 \\times 4 = 21 + i$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -99926,6 +100070,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$\\cos t = \\frac{x - 2}{3}$ et $\\sin t = \\frac{y + 1}{2}$.",
           "Comme $\\cos^2 t + \\sin^2 t = 1$, on obtient $\\frac{(x - 2)^2}{9} + \\frac{(y + 1)^2}{4} = 1$.",
           "La courbe est donc l’ellipse de centre $\\Omega(2 ; -1)$ et de demi-axes $a = 3$ et $b = 2$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Trajectoire d'un cerf-volant sur la plage de Yoff",
+        "enonce": "Un cerf-volant évolue au-dessus de la plage de Yoff. Dans un repère donné (unité : $1\\text{ m}$), sa trajectoire est la courbe $(\\Gamma)$ de représentation paramétrique $x(t) = 3\\sin t$ et $y(t) = 2\\sin 2t$, $t \\in \\mathbb{R}$.\n1) Montrer que l'on peut restreindre l'étude à $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$ et préciser les symétries utilisées.\n2) Calculer $x'(t)$ et $y'(t)$, puis dresser le tableau de variations conjoint sur $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$.\n3) Déterminer les points où la tangente est horizontale ou verticale.",
+        "corrige_etapes": [
+          "1) $x$ et $y$ sont $2\\pi$-périodiques, on étudie sur une période. Pour tout $t$, $x(\\pi - t) = x(t)$ et $y(\\pi - t) = -y(t)$ : $M(\\pi - t)$ est le symétrique de $M(t)$ par rapport à $(Ox)$, ce qui ramène l'étude de $[0\\,;\\,\\pi]$ à $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$. De plus $x(t + \\pi) = -x(t)$ et $y(t + \\pi) = y(t)$ : $M(t + \\pi)$ est le symétrique de $M(t)$ par rapport à $(Oy)$, ce qui donne le reste de la période.",
+          "2) $x'(t) = 3\\cos t$ et $y'(t) = 4\\cos 2t$. Sur $\\left[0\\,;\\,\\frac{\\pi}{2}\\right]$, $x' \\geq 0$ ; $y' \\geq 0$ sur $\\left[0\\,;\\,\\frac{\\pi}{4}\\right]$ et $y' \\leq 0$ sur $\\left[\\frac{\\pi}{4}\\,;\\,\\frac{\\pi}{2}\\right]$. Donc $x$ croît de $0$ à $3$, et $y$ croît de $0$ à $y\\left(\\frac{\\pi}{4}\\right) = 2$ puis décroît jusqu'à $y\\left(\\frac{\\pi}{2}\\right) = 0$.",
+          "3) Tangente horizontale : $y'(t) = 0$ et $x'(t) \\neq 0$, soit $t = \\frac{\\pi}{4}$, au point $\\left(\\frac{3\\sqrt{2}}{2}\\,;\\,2\\right) \\approx (2{,}1\\,;\\,2)$. Tangente verticale : $x'(t) = 0$ et $y'(t) \\neq 0$, soit $t = \\frac{\\pi}{2}$, au point $(3\\,;\\,0)$. En $t = 0$, $M(0) = O$ est un point de passage (point double de la courbe) avec la tangente de pente $\\frac{y'(0)}{x'(0)} = \\frac{4}{3}$."
         ],
         "necessite_schema": false
       }
@@ -100444,6 +100600,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Équation de $(T)$ : $y y_0 = p(x + x_0)$. En $y = 0$, $x_K = -x_0$, donc $K(-x_0 ; 0)$.",
           "Distance $FK = \\left|\\frac{p}{2} - (-x_0)\\right| = x_0 + \\frac{p}{2}$ (car $x_0 > 0$).",
           "Par définition foyer-directrice de la parabole ($e = 1$, directrice $x = -\\frac{p}{2}$) : $FM_0 = d(M_0, D) = x_0 + \\frac{p}{2} = FK$. Le triangle $FKM_0$ est donc isocèle en $F$ (principe des antennes paraboliques !)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Antenne parabolique : où placer le récepteur ?",
+        "enonce": "Une antenne parabolique de réception télévisée, installée sur un toit à Dakar, a pour section méridienne une parabole de sommet $O$ et d'axe $(Oy)$. Son ouverture est de $1{,}2\\text{ m}$ de diamètre et sa profondeur de $0{,}15\\text{ m}$. Dans un repère orthonormé d'unité $1\\text{ m}$, la parabole a pour équation $x^2 = 4py$.\n1) Déterminer $p$ à l'aide des dimensions de l'antenne.\n2) En déduire les coordonnées du foyer $F$ et l'équation de la directrice.\n3) À quelle distance du fond de l'antenne faut-il placer le récepteur et pourquoi à cet endroit ?",
+        "corrige_etapes": [
+          "1) Le bord de l'antenne est le point $(0{,}6\\,;\\,0{,}15)$ (demi-ouverture $0{,}6\\text{ m}$, profondeur $0{,}15\\text{ m}$). Donc $0{,}6^2 = 4p \\times 0{,}15$, soit $0{,}36 = 0{,}6\\,p$ et $p = 0{,}6$. La parabole a pour équation $x^2 = 2{,}4\\,y$.",
+          "2) Pour $x^2 = 4py$, le foyer est $F(0\\,;\\,p) = F(0\\,;\\,0{,}6)$ et la directrice a pour équation $y = -p$, soit $y = -0{,}6$. L'excentricité vaut $e = 1$.",
+          "3) Le récepteur doit être placé au foyer $F$, à $0{,}60\\text{ m}$ du sommet (le fond) de l'antenne, mesuré le long de l'axe. Toute onde arrivant parallèlement à l'axe se réfléchit sur la parabole en passant par le foyer : c'est la propriété focale de la parabole."
         ],
         "necessite_schema": false
       }
@@ -101499,6 +101667,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "TCI projeté sur l’axe du mouvement : $-f = ma \\implies a = -\\frac{f}{m} = -\\frac{70}{70} = -1\\text{ m}\\cdot\\text{s}^{-2}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Camion de ciment sur la route Dakar–Thiès",
+        "enonce": "Un camion de masse $m = 12\\text{ t}$ démarre sur une portion rectiligne et horizontale de la route nationale Dakar–Thiès. Le moteur exerce sur le camion une force motrice constante $F = 18\\text{ kN}$ ; l'ensemble des frottements équivaut à une force constante $f = 3\\text{ kN}$ opposée au mouvement.\n1) Calculer l'accélération du camion.\n2) Calculer sa vitesse (en $\\text{m.s}^{-1}$ puis en $\\text{km.h}^{-1}$) et la distance parcourue au bout de $8\\text{ s}$.\n3) À cet instant le chauffeur coupe le moteur. Calculer la nouvelle accélération, la durée de l'arrêt et la distance d'arrêt (frottements inchangés).",
+        "corrige_etapes": [
+          "1) Le système est le camion, dans le référentiel terrestre supposé galiléen. Projection de la deuxième loi de Newton sur l'axe du mouvement : $F - f = ma$, d'où $a = \\frac{18\\,000 - 3\\,000}{12\\,000} = 1{,}25\\text{ m.s}^{-2}$.",
+          "2) Mouvement rectiligne uniformément accéléré sans vitesse initiale : $v = at = 1{,}25 \\times 8 = 10\\text{ m.s}^{-1} = 36\\text{ km.h}^{-1}$ et $d = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 1{,}25 \\times 64 = 40\\text{ m}$.",
+          "3) Moteur coupé, seule la force de frottement agit : $-f = ma'$, d'où $a' = -\\frac{3\\,000}{12\\,000} = -0{,}25\\text{ m.s}^{-2}$. Le camion s'arrête quand $v' = 10 - 0{,}25\\,\\Delta t = 0$, soit $\\Delta t = 40\\text{ s}$. La distance d'arrêt est $d' = \\frac{v^2}{2|a'|} = \\frac{100}{0{,}5} = 200\\text{ m}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -101988,6 +102168,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Condition de sortie : $y_S < \\frac{d}{2} \\iff \\frac{e U \\ell^2}{2 m d v_0^2} < \\frac{d}{2} \\iff U < \\frac{m d^2 v_0^2}{e \\ell^2}$.",
           "$U_{\\max} = \\frac{1,67\\times 10^{-27} \\times (0,04)^2 \\times 10^{12}}{1,6\\times 10^{-19} \\times (0,10)^2} = \\frac{2,672\\times 10^{-18}}{1,6\\times 10^{-21}} = 1\\,670\\text{ V}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Coup franc au stade Léopold Sédar Senghor",
+        "enonce": "Lors d'un match au stade Léopold Sédar Senghor de Dakar, un joueur tire un coup franc. Le ballon, assimilé à un point matériel, quitte le sol à l'origine $O$ avec une vitesse $v_0 = 20\\text{ m.s}^{-1}$ inclinée de $\\alpha = 30°$ sur l'horizontale. On néglige les frottements de l'air et on prend $g = 10\\text{ m.s}^{-2}$.\n1) Établir les équations horaires $x(t)$ et $y(t)$ du mouvement, puis l'équation de la trajectoire.\n2) Calculer la durée du vol, la portée et la hauteur maximale atteinte.\n3) Le mur adverse est placé à $9{,}15\\text{ m}$ du tireur et mesure $1{,}80\\text{ m}$. Le ballon passe-t-il au-dessus du mur ?",
+        "corrige_etapes": [
+          "1) Seul le poids agit : $\\vec{a} = \\vec{g}$. Donc $a_x = 0$ et $a_y = -g$. Par intégration avec $\\vec{v}_0 = (v_0\\cos\\alpha ; v_0\\sin\\alpha)$ et $O$ pour position initiale : $x(t) = (v_0\\cos\\alpha)\\,t$ et $y(t) = -\\frac{1}{2}gt^2 + (v_0\\sin\\alpha)\\,t$. En éliminant $t$ : $y = -\\frac{g}{2v_0^2\\cos^2\\alpha}\\,x^2 + (\\tan\\alpha)\\,x$.",
+          "2) Le ballon retombe quand $y = 0$, soit $t_v = \\frac{2v_0\\sin\\alpha}{g} = \\frac{2 \\times 20 \\times 0{,}5}{10} = 2{,}0\\text{ s}$. La portée est $x(t_v) = v_0\\cos\\alpha \\times t_v = 20 \\times 0{,}866 \\times 2{,}0 \\approx 34{,}6\\text{ m}$. Au sommet, $v_y = 0$ donc $t_s = 1{,}0\\text{ s}$ et $y_{\\max} = \\frac{(v_0\\sin\\alpha)^2}{2g} = \\frac{10^2}{20} = 5{,}0\\text{ m}$.",
+          "3) Pour $x = 9{,}15\\text{ m}$ : $y = -\\frac{10}{2 \\times 400 \\times 0{,}75} \\times 9{,}15^2 + 0{,}577 \\times 9{,}15 \\approx -1{,}40 + 5{,}28 \\approx 3{,}9\\text{ m}$. Comme $3{,}9\\text{ m} > 1{,}80\\text{ m}$, le ballon passe largement au-dessus du mur."
         ],
         "necessite_schema": false
       }
@@ -102977,6 +103169,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$\\frac{2}{x} = \\frac{8}{15 - x} \\iff 30 - 2x = 8x \\iff 10x = 30 \\implies x = 3\\text{ cm}$ du fil $1$ (et $12\\text{ cm}$ du fil $2$)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Solénoïde d'un TP au lycée de Thiès",
+        "enonce": "Au laboratoire d'un lycée de Thiès, un solénoïde long de longueur $L = 50\\text{ cm}$ comporte $N = 500$ spires et est parcouru par un courant $I = 2{,}0\\text{ A}$. On donne $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ SI}$. On admet que la composante horizontale du champ magnétique terrestre à Dakar vaut environ $B_h = 3 \\times 10^{-5}\\text{ T}$.\n1) Calculer la valeur du champ magnétique $B$ au centre du solénoïde.\n2) Une petite boussole est placée au centre du solénoïde, dont l'axe est horizontal et perpendiculaire à la direction nord-sud. De quel angle l'aiguille est-elle déviée ?\n3) Quelle intensité faudrait-il pour que le champ du solénoïde soit égal à $B_h$ ?",
+        "corrige_etapes": [
+          "1) $B = \\mu_0\\frac{N}{L}I = 4\\pi \\times 10^{-7} \\times \\frac{500}{0{,}50} \\times 2{,}0 \\approx 2{,}5 \\times 10^{-3}\\text{ T} = 2{,}5\\text{ mT}$.",
+          "2) Les deux champs sont perpendiculaires. L'aiguille s'oriente suivant le champ résultant, d'où $\\tan\\theta = \\frac{B}{B_h} = \\frac{2{,}5 \\times 10^{-3}}{3 \\times 10^{-5}} \\approx 84$, soit $\\theta \\approx 89°$ : l'aiguille s'aligne presque sur l'axe du solénoïde.",
+          "3) $B = B_h \\implies I = \\frac{B_h L}{\\mu_0 N} = \\frac{3 \\times 10^{-5} \\times 0{,}50}{4\\pi \\times 10^{-7} \\times 500} \\approx 2{,}4 \\times 10^{-2}\\text{ A} = 24\\text{ mA}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -103466,6 +103670,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$\\Delta D = \\frac{2 \\times 3,32\\times 10^{-27} \\times 2\\times 10^5}{1,6\\times 10^{-19} \\times 0,5} = 1,66\\times 10^{-2}\\text{ m} = 1,66\\text{ cm}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Faisceau d'électrons dans un tube de démonstration",
+        "enonce": "Dans un tube de démonstration utilisé au lycée, des électrons de charge $-e$ et de masse $m = 9{,}11 \\times 10^{-31}\\text{ kg}$ sont accélérés, sans vitesse initiale, par une tension $U = 500\\text{ V}$, puis pénètrent dans un champ magnétique uniforme $\\vec{B}$ perpendiculaire à leur vitesse, de valeur $B = 1{,}0\\text{ mT}$. On donne $e = 1{,}60 \\times 10^{-19}\\text{ C}$.\n1) Calculer la vitesse $v$ des électrons à l'entrée du champ magnétique.\n2) Montrer que le mouvement est circulaire uniforme et calculer le rayon $R$ de la trajectoire.\n3) Calculer la période de révolution $T$ et conclure sur son lien avec la vitesse.",
+        "corrige_etapes": [
+          "1) Théorème de l'énergie cinétique : $\\frac{1}{2}mv^2 = eU$, d'où $v = \\sqrt{\\frac{2eU}{m}} = \\sqrt{\\frac{2 \\times 1{,}60 \\times 10^{-19} \\times 500}{9{,}11 \\times 10^{-31}}} \\approx 1{,}3 \\times 10^{7}\\text{ m.s}^{-1}$.",
+          "2) La force de Lorentz $\\vec{F} = -e\\vec{v} \\wedge \\vec{B}$ est perpendiculaire à $\\vec{v}$ : elle ne travaille pas, donc $v$ est constant. Elle est aussi dans le plan perpendiculaire à $\\vec{B}$ : le mouvement est plan, uniforme et circulaire. La deuxième loi de Newton donne $ma_n = evB$ avec $a_n = \\frac{v^2}{R}$, d'où $R = \\frac{mv}{eB} = \\frac{9{,}11 \\times 10^{-31} \\times 1{,}33 \\times 10^{7}}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 7{,}6 \\times 10^{-2}\\text{ m} \\approx 7{,}6\\text{ cm}$.",
+          "3) $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{eB} = \\frac{2\\pi \\times 9{,}11 \\times 10^{-31}}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 3{,}6 \\times 10^{-8}\\text{ s}$. La période ne dépend pas de la vitesse (donc ni de $U$) : c'est le principe du cyclotron."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -103948,6 +104164,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Longueur totale du fil : $L = N \\cdot 2\\pi r = 100 \\times 2\\pi \\times 0,015 = 3\\pi \\approx 9,42\\text{ m}$.",
           "$F_m = I_m L B = 0,4 \\times 9,42 \\times 0,5 \\approx 1,88\\text{ N}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Tige sur rails inclinés",
+        "enonce": "Lors d'un TP au lycée de Saint-Louis, une tige de cuivre homogène, de masse $m = 15\\text{ g}$ et de longueur $L = 20\\text{ cm}$, repose perpendiculairement à deux rails parallèles, conducteurs, inclinés d'un angle $\\alpha = 20°$ sur l'horizontale. L'ensemble baigne dans un champ magnétique uniforme vertical $B = 0{,}10\\text{ T}$. Le contact est sans frottement et on prend $g = 10\\text{ m.s}^{-2}$.\n1) Faire le bilan des forces appliquées à la tige lorsqu'elle est parcourue par un courant $I$ et préciser la direction de la force de Laplace.\n2) Exprimer l'intensité $I$ qui maintient la tige en équilibre, puis la calculer.\n3) Calculer la valeur de la force de Laplace dans ce cas.",
+        "corrige_etapes": [
+          "1) La tige est soumise à son poids $\\vec{P}$ (vertical, vers le bas), à la réaction des rails $\\vec{R}$ (perpendiculaire aux rails, sans frottement) et à la force de Laplace $\\vec{F} = I\\vec{L} \\wedge \\vec{B}$. Comme $\\vec{B}$ est vertical et la tige horizontale, $\\vec{F}$ est horizontale et perpendiculaire à la tige.",
+          "2) À l'équilibre, la somme des projections sur la ligne de plus grande pente est nulle : $F\\cos\\alpha - mg\\sin\\alpha = 0$, avec $F = ILB$. D'où $I = \\frac{mg\\tan\\alpha}{LB} = \\frac{0{,}015 \\times 10 \\times \\tan 20°}{0{,}20 \\times 0{,}10} \\approx \\frac{0{,}15 \\times 0{,}364}{0{,}020} \\approx 2{,}7\\text{ A}$.",
+          "3) $F = ILB = 2{,}73 \\times 0{,}20 \\times 0{,}10 \\approx 5{,}5 \\times 10^{-2}\\text{ N}$."
         ],
         "necessite_schema": false
       }
@@ -104442,6 +104670,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Toute l’énergie magnétique initiale est convertie en chaleur : $W_J = E_m(0) = \\frac{1}{2} L I_p^2 = 0,5 \\times 0,40 \\times 0,25 = 0,050\\text{ J} = 50\\text{ mJ}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Bobine d'allumage d'un taxi de Dakar",
+        "enonce": "Un taxi de Dakar est alimenté par une batterie de $E = 12\\text{ V}$. On modélise une bobine de son circuit d'allumage par une inductance $L = 0{,}20\\text{ H}$ de résistance interne $r = 10\\ \\Omega$, placée en série avec un conducteur ohmique de résistance $R = 30\\ \\Omega$ et un interrupteur. On ferme l'interrupteur à $t = 0$.\n1) Établir l'équation différentielle vérifiée par l'intensité $i(t)$ et donner sa solution.\n2) Calculer l'intensité finale $I_0$ et la constante de temps $\\tau$.\n3) Calculer l'énergie magnétique emmagasinée dans la bobine en régime permanent.",
+        "corrige_etapes": [
+          "1) Loi des mailles : $E = (R + r)\\,i + L\\frac{di}{dt}$, soit $\\frac{di}{dt} + \\frac{R + r}{L}\\,i = \\frac{E}{L}$. Avec $i(0) = 0$ (la bobine s'oppose à la variation brusque du courant), la solution est $i(t) = \\frac{E}{R + r}\\left(1 - e^{-t/\\tau}\\right)$ avec $\\tau = \\frac{L}{R + r}$.",
+          "2) $I_0 = \\frac{E}{R + r} = \\frac{12}{40} = 0{,}30\\text{ A}$ et $\\tau = \\frac{L}{R + r} = \\frac{0{,}20}{40} = 5{,}0 \\times 10^{-3}\\text{ s} = 5{,}0\\text{ ms}$. Le régime permanent est atteint en $5\\tau \\approx 25\\text{ ms}$.",
+          "3) $E_m = \\frac{1}{2}LI_0^2 = \\frac{1}{2} \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}\\text{ J} = 9{,}0\\text{ mJ}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -104934,6 +105174,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Pente : $-\\frac{1}{\\tau} = -2,5 \\implies \\tau = 0,40\\text{ s}$, d’où $C = \\frac{\\tau}{R} = \\frac{0,40}{10^4} = 40\\,\\mu\\text{F}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Charge d'un condensateur au lycée de Kaolack",
+        "enonce": "Au lycée de Kaolack, des élèves étudient la charge d'un condensateur de capacité $C = 100\\ \\mu\\text{F}$ initialement déchargé, à travers un conducteur ohmique de résistance $R = 10\\ \\text{k}\\Omega$, sous une tension constante $E = 6{,}0\\text{ V}$.\n1) Calculer la constante de temps $\\tau$ du circuit.\n2) Donner l'expression de $u_C(t)$ et déterminer la date à laquelle la tension atteint $90\\ \\%$ de $E$.\n3) Calculer l'énergie emmagasinée par le condensateur en fin de charge.",
+        "corrige_etapes": [
+          "1) $\\tau = RC = 10 \\times 10^{3} \\times 100 \\times 10^{-6} = 1{,}0\\text{ s}$.",
+          "2) $u_C(t) = E\\left(1 - e^{-t/\\tau}\\right)$. La condition $u_C = 0{,}90\\,E$ donne $e^{-t/\\tau} = 0{,}10$, soit $t = \\tau\\ln 10 \\approx 2{,}3\\text{ s}$.",
+          "3) $E_e = \\frac{1}{2}CE^2 = \\frac{1}{2} \\times 100 \\times 10^{-6} \\times 6{,}0^2 = 1{,}8 \\times 10^{-3}\\text{ J} = 1{,}8\\text{ mJ}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -105415,6 +105667,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "$E_T = \\frac{1}{2}Cu_C(0)^2 + \\frac{1}{2}Li(0)^2 = 0,5(5\\times 10^{-6})(36) + 0,5(0,20)(1,6\\times 10^{-3}) = 9\\times 10^{-5} + 1,6\\times 10^{-4} = 2,5\\times 10^{-4}\\text{ J}$.",
           "$U_m = \\sqrt{\\frac{2 E_T}{C}} = \\sqrt{\\frac{5\\times 10^{-4}}{5\\times 10^{-6}}} = 10\\text{ V}$ ; $I_m = \\sqrt{\\frac{2 E_T}{L}} = \\sqrt{\\frac{5\\times 10^{-4}}{0,20}} = 0,050\\text{ A} = 50\\text{ mA}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Accorder un poste de radio sur une station",
+        "enonce": "Pour recevoir une station de radio émettant en ondes moyennes à $f_0 = 900\\text{ kHz}$, un poste utilise un circuit $(R, L, C)$ série de bobine $L = 0{,}20\\text{ mH}$ et de résistance totale $R = 10\\ \\Omega$. Le condensateur est de capacité variable.\n1) Quelle valeur faut-il donner à la capacité $C$ pour que le circuit soit en résonance d'intensité à $900\\text{ kHz}$ ?\n2) Calculer le facteur de qualité $Q$ du circuit.\n3) En déduire la largeur de la bande passante à $-3\\text{ dB}$ et conclure sur la sélectivité du poste.",
+        "corrige_etapes": [
+          "1) À la résonance d'intensité, $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, donc $C = \\frac{1}{4\\pi^2f_0^2L} = \\frac{1}{4\\pi^2 \\times (9{,}0 \\times 10^{5})^2 \\times 0{,}20 \\times 10^{-3}} \\approx 1{,}6 \\times 10^{-10}\\text{ F} = 160\\text{ pF}$.",
+          "2) $Q = \\frac{L\\omega_0}{R} = \\frac{2\\pi f_0 L}{R} = \\frac{2\\pi \\times 9{,}0 \\times 10^{5} \\times 0{,}20 \\times 10^{-3}}{10} \\approx 113$.",
+          "3) $\\Delta f = \\frac{f_0}{Q} = \\frac{900}{113} \\approx 8\\text{ kHz}$. Cette bande est étroite devant la fréquence d'accord : le poste sépare bien deux stations voisines (bonne sélectivité)."
         ],
         "necessite_schema": false
       }
@@ -105933,6 +106197,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$T_0 = 2\\pi\\sqrt{\\frac{J_\\Delta}{C}} \\implies C = \\frac{4\\pi^2 J_\\Delta}{T_0^2} = \\frac{4\\pi^2 \\times 2,0\\times 10^{-3}}{0,64} \\approx 0,123\\text{ N}\\cdot\\text{m}\\cdot\\text{rad}^{-1}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Mesure de $g$ avec un pendule simple",
+        "enonce": "Pour mesurer l'intensité de la pesanteur à Dakar, une élève réalise un pendule simple formé d'une petite bille accrochée à un fil inextensible de longueur $\\ell = 1{,}00\\text{ m}$. Elle écarte le pendule d'un petit angle et mesure la durée de $20$ oscillations : $40{,}2\\text{ s}$.\n1) Calculer la période $T$ des oscillations.\n2) Rappeler l'expression de $T$ pour de petites oscillations et en déduire la valeur de $g$.\n3) Quelle serait la période du même pendule sur la Lune, où $g_L = 1{,}6\\text{ m.s}^{-2}$ ?",
+        "corrige_etapes": [
+          "1) $T = \\frac{40{,}2}{20} = 2{,}01\\text{ s}$.",
+          "2) Pour de petites oscillations, $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$, donc $g = \\frac{4\\pi^2\\ell}{T^2} = \\frac{4\\pi^2 \\times 1{,}00}{2{,}01^2} \\approx 9{,}77\\text{ m.s}^{-2}$.",
+          "3) $T_L = 2\\pi\\sqrt{\\frac{\\ell}{g_L}} = 2\\pi\\sqrt{\\frac{1{,}00}{1{,}6}} \\approx 5{,}0\\text{ s}$ : la période est environ $2{,}5$ fois plus grande."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -106419,6 +106695,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Dans l’eau d’indice $n = \\dfrac{4}{3}$, la fréquence $\\nu$ de la radiation ne change pas, mais la célérité devient $v = \\dfrac{c}{n}$, donc la longueur d’onde diminue : $\\lambda' = \\dfrac{\\lambda}{n}$.",
           "3) Le nouvel interfrange vaut alors $i' = \\dfrac{\\lambda' D}{a} = \\dfrac{i}{n}$.",
           "4) Application numérique : $i' = \\dfrac{1{,}2}{4/3} = 1{,}2 \\times \\dfrac{3}{4} = 0{,}90\\text{ mm}$. Conclusion : les franges d’interférence se resserrent dans l’eau."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Fentes d'Young avec un pointeur laser",
+        "enonce": "Lors d'un TP au lycée de Mbour, des élèves éclairent un dispositif de fentes d'Young, distantes de $a = 0{,}50\\text{ mm}$, avec un pointeur laser de longueur d'onde $\\lambda = 650\\text{ nm}$. L'écran est placé à $D = 2{,}0\\text{ m}$ du plan des fentes.\n1) Exprimer et calculer l'interfrange $i$.\n2) À quelle distance de la frange centrale se trouve la quatrième frange brillante ?\n3) On remplace le laser par un laser vert de longueur d'onde $532\\text{ nm}$. Comment varie l'interfrange ? Calculer sa nouvelle valeur.",
+        "corrige_etapes": [
+          "1) $i = \\frac{\\lambda D}{a} = \\frac{650 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} = 2{,}6 \\times 10^{-3}\\text{ m} = 2{,}6\\text{ mm}$.",
+          "2) La $k$-ième frange brillante est en $x_k = k\\,i$ ; pour $k = 4$ : $x_4 = 4 \\times 2{,}6 = 10{,}4\\text{ mm}$.",
+          "3) $i$ est proportionnel à $\\lambda$ : il diminue. $i' = \\frac{532 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} \\approx 2{,}1\\text{ mm}$."
         ],
         "necessite_schema": false
       }
@@ -107943,6 +108231,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conservation de $Z$ : $92 = 82 + 2x - y = 82 + 16 - y \\implies y = 98 - 92 = 6$ désintégrations $\\beta^-$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Source de cobalt 60 d'un service de radiothérapie",
+        "enonce": "Un service de radiothérapie de Dakar utilise une source de cobalt $^{60}_{27}\\text{Co}$ de période radioactive $T = 5{,}27\\text{ ans}$. Son activité à la mise en service est $A_0 = 2{,}0 \\times 10^{14}\\text{ Bq}$. On donne $1\\text{ an} = 3{,}16 \\times 10^{7}\\text{ s}$, $M(\\text{Co}) = 60\\text{ g.mol}^{-1}$ et $N_A = 6{,}02 \\times 10^{23}\\text{ mol}^{-1}$.\n1) Calculer la constante radioactive $\\lambda$ en $\\text{s}^{-1}$.\n2) Calculer le nombre de noyaux initial et la masse de cobalt 60 correspondante.\n3) Calculer l'activité de la source $10$ ans après sa mise en service. Au bout de combien d'années est-elle réduite au quart de sa valeur initiale ?",
+        "corrige_etapes": [
+          "1) $\\lambda = \\frac{\\ln 2}{T} = \\frac{0{,}693}{5{,}27 \\times 3{,}16 \\times 10^{7}} \\approx 4{,}2 \\times 10^{-9}\\text{ s}^{-1}$.",
+          "2) $A_0 = \\lambda N_0$ donc $N_0 = \\frac{A_0}{\\lambda} = \\frac{2{,}0 \\times 10^{14}}{4{,}16 \\times 10^{-9}} \\approx 4{,}8 \\times 10^{22}$ noyaux. La masse est $m = \\frac{N_0}{N_A}M = \\frac{4{,}8 \\times 10^{22}}{6{,}02 \\times 10^{23}} \\times 60 \\approx 4{,}8\\text{ g}$.",
+          "3) $A(t) = A_0\\,e^{-\\lambda t} = A_0 \\times 2^{-t/T}$, donc $A(10\\text{ ans}) = 2{,}0 \\times 10^{14} \\times 2^{-10/5{,}27} \\approx 5{,}4 \\times 10^{13}\\text{ Bq}$. L'activité est divisée par $4$ au bout de $2T = 10{,}5\\text{ ans}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -108477,6 +108777,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Dans le butan-2-ol $\\text{CH}_3\\text{—}\\text{C}^*\\text{H(OH)—CH}_2\\text{CH}_3$, le carbone $n^\\circ 2$ porte $\\text{—H}$, $\\text{—OH}$, $\\text{—CH}_3$ et $\\text{—C}_2\\text{H}_5$ : c’est le seul alcool chiral de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ !"
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Éthanol issu de la canne à sucre de Richard-Toll",
+        "enonce": "À Richard-Toll, la canne à sucre est transformée en sucre et en mélasse, que l'on peut fermenter pour produire de l'éthanol $\\text{C}_2\\text{H}_5\\text{OH}$. On considère $180\\text{ kg}$ de glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ dans la mélasse, dont la fermentation obéit à l'équation $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$. Données : $M(\\text{C}_6\\text{H}_{12}\\text{O}_6) = 180\\text{ g.mol}^{-1}$, $M(\\text{C}_2\\text{H}_5\\text{OH}) = 46\\text{ g.mol}^{-1}$, masse volumique de l'éthanol $0{,}79\\text{ kg.L}^{-1}$.\n1) Donner la classe de l'éthanol et le nom du produit de son oxydation ménagée complète.\n2) Calculer la masse d'éthanol obtenue si la transformation est totale.\n3) Le rendement réel est de $80\\ \\%$. Calculer la masse puis le volume d'éthanol réellement obtenus.",
+        "corrige_etapes": [
+          "1) Le carbone qui porte le groupe hydroxyle est lié à un seul autre carbone : l'éthanol est un alcool primaire. Son oxydation ménagée donne d'abord l'éthanal, puis, avec un oxydant en excès, l'acide éthanoïque.",
+          "2) $n(\\text{glucose}) = \\frac{180 \\times 10^{3}}{180} = 1\\,000\\text{ mol}$. L'équation donne $n(\\text{éthanol}) = 2 \\times 1\\,000 = 2\\,000\\text{ mol}$, soit $m = 2\\,000 \\times 46 = 92\\,000\\text{ g} = 92\\text{ kg}$.",
+          "3) $m_{\\text{réel}} = 0{,}80 \\times 92 = 73{,}6\\text{ kg}$ et $V = \\frac{73{,}6}{0{,}79} \\approx 93\\text{ L}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -108970,6 +109282,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "C’est la butan-2-amine : $\\text{CH}_3\\text{—C}^*\\text{H(NH}_2\\text{)—CH}_2\\text{CH}_3$ (le carbone $n^\\circ 2$ porte $\\text{H}, \\text{NH}_2, \\text{CH}_3, \\text{C}_2\\text{H}_5$).",
           "Avec $\\text{H}_3\\text{O}^+$ : $\\text{CH}_3\\text{CH(NH}_2\\text{)C}_2\\text{H}_5 + \\text{H}_3\\text{O}^+ \\to \\text{CH}_3\\text{CH(NH}_3^+\\text{)C}_2\\text{H}_5 + \\text{H}_2\\text{O}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Neutraliser l'odeur du poisson avec du citron",
+        "enonce": "L'odeur du poisson frais devenu trop vieux est due à la triméthylamine $(\\text{CH}_3)_3\\text{N}$. Au marché de Soumbédioune, on ajoute souvent du jus de citron, de $\\text{pH} = 2{,}3$, pour atténuer cette odeur. On donne $\\text{p}K_a\\left((\\text{CH}_3)_3\\text{NH}^+ / (\\text{CH}_3)_3\\text{N}\\right) = 9{,}8$.\n1) Donner la classe de cette amine et son nom en nomenclature officielle.\n2) Écrire l'équation de sa réaction avec les ions oxonium $\\text{H}_3\\text{O}^+$.\n3) Calculer le rapport $\\frac{[(\\text{CH}_3)_3\\text{N}]}{[(\\text{CH}_3)_3\\text{NH}^+]}$ dans le jus de citron et expliquer pourquoi l'odeur disparaît.",
+        "corrige_etapes": [
+          "1) L'azote est lié à trois groupes carbonés : c'est une amine tertiaire. Son nom est la $N,N$-diméthylméthanamine.",
+          "2) $(\\text{CH}_3)_3\\text{N} + \\text{H}_3\\text{O}^+ \\rightleftharpoons (\\text{CH}_3)_3\\text{NH}^+ + \\text{H}_2\\text{O}$ : l'amine se comporte comme une base de Brönsted.",
+          "3) $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{base}]}{[\\text{acide}]}$ donc $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{\\text{pH} - \\text{p}K_a} = 10^{2{,}3 - 9{,}8} = 10^{-7{,}5} \\approx 3 \\times 10^{-8}$. L'amine est pratiquement entièrement transformée en ion ammonium $(\\text{CH}_3)_3\\text{NH}^+$, qui n'est pas volatil : l'odeur disparaît."
         ],
         "necessite_schema": false
       }
@@ -109479,6 +109803,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "L’ester $E$ est donc le méthanoate de 1-méthyléthyle (méthanoate d’isopropyle) : $\\text{H—COO—CH(CH}_3)_2$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Savon artisanal à partir de l'huile d'arachide",
+        "enonce": "Dans la région de Kaolack, on fabrique du savon avec de l'huile d'arachide, que l'on assimile à de l'oléine (trioléate de glycéryle, $M = 885\\text{ g.mol}^{-1}$), et de la soude $\\text{NaOH}$. On saponifie $1{,}00\\text{ kg}$ d'huile. Données : $M(\\text{NaOH}) = 40\\text{ g.mol}^{-1}$, $M(\\text{oléate de sodium}) = 304\\text{ g.mol}^{-1}$.\n1) Écrire l'équation de la saponification de l'oléine par la soude (l'acide gras est $\\text{C}_{17}\\text{H}_{33}\\text{COOH}$).\n2) Calculer la quantité de soude nécessaire et sa masse.\n3) Calculer la masse de savon (oléate de sodium) obtenue si le rendement est de $90\\ \\%$.",
+        "corrige_etapes": [
+          "1) $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\,(\\text{Na}^+ + \\text{HO}^-) \\longrightarrow 3\\,(\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Na}^+) + \\text{C}_3\\text{H}_5(\\text{OH})_3$ : la réaction est totale et donne le savon et le glycérol.",
+          "2) $n(\\text{huile}) = \\frac{1\\,000}{885} \\approx 1{,}13\\text{ mol}$. Il faut $n(\\text{NaOH}) = 3 \\times 1{,}13 \\approx 3{,}39\\text{ mol}$, soit $m = 3{,}39 \\times 40 \\approx 136\\text{ g}$.",
+          "3) Théoriquement $n(\\text{savon}) = 3{,}39\\text{ mol}$, soit $3{,}39 \\times 304 \\approx 1\\,031\\text{ g}$. Avec un rendement de $90\\ \\%$ : $m = 0{,}90 \\times 1\\,031 \\approx 928\\text{ g}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -109950,6 +110286,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Deux courbes x(t) tendant vers la même asymptote x_max = 4 mmol, la courbe 2 montant beaucoup plus vite."
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Conservation de l'eau oxygénée sous la chaleur",
+        "enonce": "L'eau oxygénée (solution de peroxyde d'hydrogène $\\text{H}_2\\text{O}_2$), vendue en pharmacie à Dakar, se décompose lentement : $2\\,\\text{H}_2\\text{O}_2 \\longrightarrow 2\\,\\text{H}_2\\text{O} + \\text{O}_2$. Un suivi à température constante d'une solution de concentration initiale $C_0 = 0{,}100\\text{ mol.L}^{-1}$ donne :\n- à $t = 0$ : $C = 0{,}100\\text{ mol.L}^{-1}$ ;\n- à $t = 30\\text{ min}$ : $C = 0{,}050\\text{ mol.L}^{-1}$ ;\n- à $t = 60\\text{ min}$ : $C = 0{,}025\\text{ mol.L}^{-1}$ ;\n- à $t = 90\\text{ min}$ : $C = 0{,}0125\\text{ mol.L}^{-1}$.\n1) Définir et déterminer graphiquement ou par le calcul le temps de demi-réaction $t_{1/2}$.\n2) La loi est du premier ordre, $v = kC$. Calculer $k$ et la vitesse volumique initiale de disparition de $\\text{H}_2\\text{O}_2$.\n3) Pourquoi conseille-t-on de conserver l'eau oxygénée au frais et à l'abri de la lumière ?",
+        "corrige_etapes": [
+          "1) Le temps de demi-réaction est la durée au bout de laquelle la moitié du réactif initial a disparu. Ici $C$ passe de $0{,}100$ à $0{,}050\\text{ mol.L}^{-1}$ en $30\\text{ min}$ : $t_{1/2} = 30\\text{ min}$ (la concentration est ensuite divisée par $2$ toutes les $30\\text{ min}$).",
+          "2) Pour une réaction du premier ordre, $k = \\frac{\\ln 2}{t_{1/2}} = \\frac{0{,}693}{30} \\approx 2{,}3 \\times 10^{-2}\\text{ min}^{-1}$. La vitesse volumique initiale de disparition est $v_0 = kC_0 = 2{,}3 \\times 10^{-2} \\times 0{,}100 \\approx 2{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}.\\text{min}^{-1}$.",
+          "3) La température est un facteur cinétique : la chaleur (très présente à Dakar une grande partie de l'année) augmente $k$ et accélère la décomposition ; la lumière favorise aussi la décomposition du peroxyde d'hydrogène. Conserver au frais et à l'abri de la lumière ralentit la perte d'efficacité du produit."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -110448,6 +110796,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "À $\\text{pH} = 7,8 = \\text{p}K_i + 1$ : $\\frac{[\\text{In}^-]}{[\\text{HIn}]} = 10^1 = 10$ ($91\\,\\%$ bleu, $9\\,\\%$ jaune $\\implies$ couleur BLEUE)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "pH de l'eau du robinet et effet de la température",
+        "enonce": "L'eau du robinet d'un quartier de Dakar a un $\\text{pH} = 7{,}6$ à $25\\ °\\text{C}$, où $K_e = 1{,}0 \\times 10^{-14}$.\n1) Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{HO}^-]$ dans cette eau. Est-elle acide, neutre ou basique ?\n2) À $40\\ °\\text{C}$, température d'une eau stockée en plein soleil, le produit ionique de l'eau vaut $K_e = 2{,}9 \\times 10^{-14}$. Calculer le $\\text{pH}$ de l'eau pure à cette température.\n3) L'eau pure à $40\\ °\\text{C}$ est-elle acide ? Justifier.",
+        "corrige_etapes": [
+          "1) $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}} = 10^{-7{,}6} \\approx 2{,}5 \\times 10^{-8}\\text{ mol.L}^{-1}$ et $[\\text{HO}^-] = \\frac{K_e}{[\\text{H}_3\\text{O}^+]} = \\frac{1{,}0 \\times 10^{-14}}{2{,}5 \\times 10^{-8}} \\approx 4{,}0 \\times 10^{-7}\\text{ mol.L}^{-1}$. Comme $[\\text{HO}^-] > [\\text{H}_3\\text{O}^+]$, la solution est légèrement basique.",
+          "2) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-] = \\sqrt{K_e} = \\sqrt{2{,}9 \\times 10^{-14}} \\approx 1{,}7 \\times 10^{-7}\\text{ mol.L}^{-1}$, donc $\\text{pH} = -\\log(1{,}7 \\times 10^{-7}) \\approx 6{,}77$.",
+          "3) Non : l'eau pure reste neutre, car $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-]$. Le $\\text{pH}$ de neutralité dépend de la température ; $\\text{pH} = 7$ n'est la neutralité qu'à $25\\ °\\text{C}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -110920,6 +111280,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Électroneutralité : $[\\text{H}_3\\text{O}^+] = [\\text{Cl}^-] + [\\text{OH}^-] = C_a + \\frac{K_e}{[\\text{H}_3\\text{O}^+]}$.",
           "Posons $h = [\\text{H}_3\\text{O}^+] > 0$ : $h^2 - 10^{-7} h - 10^{-14} = 0 \\implies h = \\frac{10^{-7} + \\sqrt{5}\\times 10^{-7}}{2} \\approx 1,618\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
           "$\\text{pH} = -\\log(1,618\\times 10^{-7}) \\approx 6,79 < 7$ (bien acide !)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Dosage d'un détartrant vendu en quincaillerie",
+        "enonce": "Un détartrant pour carrelage, acheté dans une quincaillerie de Dakar, est une solution d'acide chlorhydrique $(\\text{H}_3\\text{O}^+ + \\text{Cl}^-)$ de concentration inconnue $C_0$. On la dilue $10$ fois pour obtenir une solution $S$ de concentration $C_S$. On dose $V_S = 20{,}0\\text{ mL}$ de $S$ par une solution d'hydroxyde de sodium de concentration $C_B = 0{,}100\\text{ mol.L}^{-1}$ ; l'équivalence est atteinte pour $V_{BE} = 15{,}0\\text{ mL}$. Donnée : $M(\\text{HCl}) = 36{,}5\\text{ g.mol}^{-1}$.\n1) Écrire l'équation de la réaction de dosage et donner la valeur du $\\text{pH}$ à l'équivalence.\n2) Calculer $C_S$ puis $C_0$.\n3) Calculer le $\\text{pH}$ de la solution $S$ et la masse de chlorure d'hydrogène par litre de détartrant.",
+        "corrige_etapes": [
+          "1) $\\text{H}_3\\text{O}^+ + \\text{HO}^- \\longrightarrow 2\\,\\text{H}_2\\text{O}$. Dosage d'un acide fort par une base forte : à l'équivalence, la solution ne contient que $\\text{Na}^+$ et $\\text{Cl}^-$, ions spectateurs, donc $\\text{pH} = 7$ à $25\\ °\\text{C}$.",
+          "2) À l'équivalence, $C_S V_S = C_B V_{BE}$, donc $C_S = \\frac{0{,}100 \\times 15{,}0}{20{,}0} = 0{,}075\\text{ mol.L}^{-1}$. La solution commerciale étant $10$ fois plus concentrée, $C_0 = 10\\,C_S = 0{,}75\\text{ mol.L}^{-1}$.",
+          "3) Acide fort : $\\text{pH}_S = -\\log C_S = -\\log(0{,}075) \\approx 1{,}1$. La masse par litre vaut $C_0 \\times M = 0{,}75 \\times 36{,}5 \\approx 27\\text{ g.L}^{-1}$."
         ],
         "necessite_schema": false
       }
@@ -111401,6 +111773,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "$\\text{Cl}^-$ est spectateur ; $\\text{NH}_4^+$ est un ACIDE FAIBLE, donc la solution est ACIDE.",
           "$\\text{pH} = \\frac{1}{2}(\\text{p}K_a - \\log C) = \\frac{1}{2}(9,2 + 1) = 5,10$ (valide car $5,10 \\le 8,2$ et $5,10 \\le 6,5$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le vinaigre : un acide faible de la cuisine",
+        "enonce": "Le vinaigre acheté en boutique à Dakar pour assaisonner salades et sauces est une solution d'acide éthanoïque $\\text{CH}_3\\text{COOH}$, acide faible de $\\text{p}K_a = 4{,}75$. On considère une solution aqueuse d'acide éthanoïque de concentration $C = 0{,}10\\text{ mol.L}^{-1}$.\n1) Écrire l'équation de la réaction de l'acide avec l'eau et exprimer $K_a$.\n2) En supposant l'acide peu dissocié, calculer le $\\text{pH}$ de la solution.\n3) Calculer le coefficient de dissociation $\\alpha$ et vérifier l'hypothèse.",
+        "corrige_etapes": [
+          "1) $\\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COO}^- + \\text{H}_3\\text{O}^+$ et $K_a = \\frac{[\\text{CH}_3\\text{COO}^-][\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COOH}]}$.",
+          "2) Avec $[\\text{CH}_3\\text{COO}^-] = [\\text{H}_3\\text{O}^+]$ et $[\\text{CH}_3\\text{COOH}] \\approx C$ : $K_a = \\frac{[\\text{H}_3\\text{O}^+]^2}{C}$, d'où $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_a - \\log C\\right) = \\frac{1}{2}(4{,}75 + 1) \\approx 2{,}9$.",
+          "3) $[\\text{H}_3\\text{O}^+] = 10^{-2{,}88} \\approx 1{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}$ donc $\\alpha = \\frac{[\\text{H}_3\\text{O}^+]}{C} \\approx 1{,}3\\ \\%$. L'acide est très peu dissocié ($\\alpha \\ll 1$) : l'hypothèse est vérifiée."
         ],
         "necessite_schema": false
       }
@@ -111907,6 +112291,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Dans $100\\text{ mL}$ d’eau pure : $[\\text{H}_3\\text{O}^+] = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH}$ chute de $7,0$ à $2,0$ ($-5,0$ unités !)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Préparer et tester une solution tampon",
+        "enonce": "Au laboratoire d'un lycée de Louga, on prépare une solution tampon en mélangeant $50{,}0\\text{ mL}$ d'acide éthanoïque à $0{,}10\\text{ mol.L}^{-1}$ et $50{,}0\\text{ mL}$ d'éthanoate de sodium à $0{,}10\\text{ mol.L}^{-1}$. On donne $\\text{p}K_a(\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-) = 4{,}75$.\n1) Calculer le $\\text{pH}$ de cette solution et citer les propriétés d'une solution tampon.\n2) On ajoute $1{,}0\\text{ mL}$ d'acide chlorhydrique à $1{,}0\\text{ mol.L}^{-1}$ (volume supposé inchangé). Calculer le nouveau $\\text{pH}$.\n3) Quel serait le $\\text{pH}$ si l'on ajoutait la même quantité d'acide à $100\\text{ mL}$ d'eau pure ?",
+        "corrige_etapes": [
+          "1) Les quantités sont égales : $n(\\text{acide}) = n(\\text{base}) = 5{,}0 \\times 10^{-3}\\text{ mol}$, donc $\\text{pH} = \\text{p}K_a + \\log\\frac{n(\\text{base})}{n(\\text{acide})} = 4{,}75$. Une solution tampon voit son $\\text{pH}$ varier très peu par ajout modéré d'acide ou de base, ou par dilution.",
+          "2) L'acide ajouté contient $1{,}0 \\times 10^{-3}\\text{ mol}$ d'ions $\\text{H}_3\\text{O}^+$, qui réagissent totalement avec la base : $n(\\text{base}) = 4{,}0 \\times 10^{-3}\\text{ mol}$ et $n(\\text{acide}) = 6{,}0 \\times 10^{-3}\\text{ mol}$. Donc $\\text{pH} = 4{,}75 + \\log\\frac{4{,}0}{6{,}0} \\approx 4{,}57$ : le $\\text{pH}$ n'a baissé que de $0{,}18$ unité.",
+          "3) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = \\frac{1{,}0 \\times 10^{-3}}{0{,}101} \\approx 9{,}9 \\times 10^{-3}\\text{ mol.L}^{-1}$, soit $\\text{pH} \\approx 2{,}0$ : la variation est de plus de $5$ unités, ce qui montre l'intérêt du tampon."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -112410,6 +112806,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "La condensation élimine $1$ molécule d’eau ($M(\\text{H}_2\\text{O}) = 18\\text{ g}\\cdot\\text{mol}^{-1}$).",
           "$M(\\text{Ala—Val}) = 89 + 117 - 18 = 188\\text{ g}\\cdot\\text{mol}^{-1}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'alanine des protéines du niébé",
+        "enonce": "Le niébé et l'arachide, aliments de base au Sénégal, sont riches en protéines, formées d'acides $\\alpha$-aminés. On étudie l'alanine $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$, de $\\text{p}K_{a1} = 2{,}3$ (couple $-\\text{COOH}/-\\text{COO}^-$) et $\\text{p}K_{a2} = 9{,}7$ (couple $-\\text{NH}_3^+/-\\text{NH}_2$). Données : $M(\\text{glycine}) = 75\\text{ g.mol}^{-1}$, $M(\\text{alanine}) = 89\\text{ g.mol}^{-1}$.\n1) L'alanine est-elle chirale ? Justifier et représenter les deux énantiomères en projection de Fischer.\n2) Écrire la formule de l'ion dipolaire (amphion) et calculer le $\\text{pH}$ isoélectrique.\n3) Écrire la formation du dipeptide glycyl-alanine à partir de la glycine et de l'alanine et calculer sa masse molaire.",
+        "corrige_etapes": [
+          "1) L'atome de carbone $\\alpha$ est lié à quatre groupes différents : $-\\text{NH}_2$, $-\\text{COOH}$, $-\\text{CH}_3$ et $-\\text{H}$. C'est un carbone asymétrique : l'alanine est chirale et existe sous deux énantiomères, $\\text{D}$ et $\\text{L}$, images l'un de l'autre dans un miroir, avec $-\\text{COOH}$ en haut de la projection de Fischer et $-\\text{NH}_2$ à droite ($\\text{D}$) ou à gauche ($\\text{L}$).",
+          "2) L'amphion est $\\text{CH}_3-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^-$. Au point isoélectrique, la molécule est globalement neutre : $\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2} = \\frac{2{,}3 + 9{,}7}{2} = 6{,}0$.",
+          "3) La liaison peptidique se forme entre le groupe $-\\text{COOH}$ de la glycine et le groupe $-\\text{NH}_2$ de l'alanine, avec élimination d'eau : $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{COOH} \\longrightarrow \\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH} + \\text{H}_2\\text{O}$. $M = 75 + 89 - 18 = 146\\text{ g.mol}^{-1}$."
         ],
         "necessite_schema": false
       }
@@ -113897,6 +114305,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Bactéricide : TUE les bactéries. Bactériostatique : bloque seulement leur multiplication (croissance).",
           "Le lavage au savon élimine mécaniquement les salissures grasses et une grande partie des germes (détersion), permettant ensuite à l’antiseptique d’agir efficacement sur une peau propre."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Désinfecter l'eau d'un réservoir avec de l'eau de Javel",
+        "enonce": "Pour désinfecter l'eau d'un réservoir de $10\\text{ m}^3$ dans un village de la région de Kaffrine, on veut obtenir une concentration en chlore actif de $2{,}0\\text{ mg.L}^{-1}$ à l'aide d'une eau de Javel à $12\\ °$ chlorométriques. Le degré chlorométrique est le volume (en litres, dans les conditions normales) de dichlore $\\text{Cl}_2$ que peut libérer $1\\text{ L}$ de solution. Données : volume molaire $V_m = 22{,}4\\text{ L.mol}^{-1}$, $M(\\text{Cl}_2) = 70{,}9\\text{ g.mol}^{-1}$.\n1) Calculer la concentration en chlore actif de l'eau de Javel, en $\\text{mol.L}^{-1}$.\n2) Calculer la masse puis la quantité de dichlore nécessaires pour traiter le réservoir.\n3) En déduire le volume d'eau de Javel à verser dans le réservoir.",
+        "corrige_etapes": [
+          "1) $12\\ °$ chlorométriques signifient que $1\\text{ L}$ de solution libère $12\\text{ L}$ de dichlore, soit $n = \\frac{12}{22{,}4} \\approx 0{,}54\\text{ mol}$ de $\\text{Cl}_2$ par litre : $C \\approx 0{,}54\\text{ mol.L}^{-1}$.",
+          "2) $V = 10\\text{ m}^3 = 10\\,000\\text{ L}$ donc $m = 2{,}0 \\times 10^{-3} \\times 10\\,000 = 20\\text{ g}$ de dichlore actif, soit $n = \\frac{20}{70{,}9} \\approx 0{,}28\\text{ mol}$.",
+          "3) Le volume de Javel à verser est $V_J = \\frac{0{,}28}{0{,}54} \\approx 0{,}53\\text{ L}$, soit un peu plus d'un demi-litre pour $10\\text{ m}^3$ d'eau."
         ],
         "necessite_schema": false
       }
@@ -123014,6 +123434,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Le centre nerveux du réflexe rotulien siège dans la moelle lombaire (L2–L4), située au-dessous de la lésion thoracique T8. Les arcs réflexes lombaires étant intacts, les réflexes rotuliens sont conservés des deux côtés."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Chute d'un manguier : lésion de la moelle épinière",
+        "enonce": "À Kaolack, un jeune homme tombe d'un manguier. Au service de traumatologie, le médecin conclut à une section complète de la moelle épinière au niveau thoracique. Une fois la phase initiale passée, il constate : absence de mouvements volontaires et de sensibilité dans les deux jambes, mais un réflexe rotulien (extension de la jambe après un coup sur le tendon) toujours présent.\n1) Expliquer pourquoi le blessé ne ressent plus rien dans les jambes et ne peut plus les bouger volontairement.\n2) Expliquer pourquoi le réflexe rotulien persiste malgré la section.\n3) Rappeler les lois de Magendie sur les racines rachidiennes et prévoir l'effet de la section de la seule racine dorsale d'un nerf rachidien de la jambe.",
+        "corrige_etapes": [
+          "1) Les messages sensitifs montent vers l'encéphale par des voies ascendantes de la substance blanche, et les ordres moteurs volontaires descendent par des voies descendantes. La section interrompt ces deux voies : l'information sensitive n'atteint plus le cortex (plus de sensation) et les ordres du cortex n'atteignent plus les motoneurones des jambes (plus de mouvement volontaire).",
+          "2) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : neurone sensitif, centre nerveux médullaire, motoneurone. Cet arc est intact et ne dépend pas de l'encéphale, donc le réflexe persiste. Le blessé ne le ressent pas, car l'information ne remonte plus.",
+          "3) Loi de Magendie : la racine dorsale (avec le ganglion spinal) est sensitive, la racine ventrale est motrice. La section de la seule racine dorsale supprime la sensibilité de la région concernée, mais la motricité volontaire reste possible ; le réflexe correspondant est lui aussi aboli, puisque l'entrée de l'arc est coupée."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123566,6 +123998,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. La fibre A est une fibre nerveuse myélinisée de gros calibre ; la fibre B est une fibre nerveuse amyélinique (fibre de Remak).",
           "2. Les 60 couches membranaires forment la gaine de myéline. Elle se forme par l'enroulement progressif en spirale de la membrane plasmique d'une cellule de Schwann autour de l'axone, avec expulsion du cytoplasme entre les spires (d'où une gaine riche en lipides isolants).",
           "3. Rapport des vitesses : $\\frac{v_A}{v_B} = \\frac{72}{1{,}2} = 60$. La fibre A conduit 60 fois plus vite que la fibre B grâce à deux facteurs structuraux : (a) la présence de la gaine de myéline interrompue par les nœuds de Ranvier, qui impose une conduction saltatoire rapide ; (b) son diamètre beaucoup plus grand ($12\\,\\mu\\text{m}$ contre $1\\,\\mu\\text{m}$), qui réduit la résistance électrique interne de l'axoplasme."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La lèpre et les cellules de Schwann",
+        "enonce": "Dans un centre de santé de Dakar, un patient atteint de lèpre ne sent plus les brûlures aux doigts : il se blesse sans s'en apercevoir en préparant le repas. Le bacille responsable s'installe dans les cellules de Schwann des nerfs périphériques et détruit peu à peu la gaine de myéline.\n1) Rappeler le rôle des cellules de Schwann et celui de la gaine de myéline.\n2) Un nerf conduit l'influx à $80\\text{ m.s}^{-1}$ quand ses fibres sont myélinisées, et à $1\\text{ m.s}^{-1}$ quand elles ne le sont plus. Calculer la durée de conduction sur $1{,}6\\text{ m}$ (de la main à la moelle puis au cerveau) dans les deux cas.\n3) Expliquer l'insensibilité du malade et le danger qui en résulte.",
+        "corrige_etapes": [
+          "1) Les cellules de Schwann s'enroulent autour de l'axone et forment la gaine de myéline, isolant électrique. La myéline accélère la conduction : l'influx saute d'un nœud de Ranvier au suivant (conduction saltatoire) au lieu de se propager de proche en proche.",
+          "2) $t = \\frac{d}{v}$. Fibre myélinisée : $t = \\frac{1{,}6}{80} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre sans myéline : $t = \\frac{1{,}6}{1} = 1{,}6\\text{ s}$, soit 80 fois plus.",
+          "3) La destruction de la myéline ralentit ou bloque l'influx sensitif : les messages de douleur et de chaleur n'arrivent plus, ou trop tard, au cerveau. Le malade ne se protège plus (retrait de la main) et s'expose aux brûlures et plaies non remarquées, qui s'infectent."
         ],
         "necessite_schema": false
       }
@@ -124129,6 +124573,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Durant la période réfractaire absolue ($\\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}$), la fibre est totalement inexcitable : la fréquence maximale théorique est donc plafonnée à $f_{\\max} = \\frac{1}{2\\times 10^{-3}} = 500\\text{ PA/s}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Excitabilité d'un nerf sciatique de grenouille",
+        "enonce": "Au lycée de Ziguinchor, des élèves stimulent un nerf sciatique de grenouille avec des chocs électriques d'intensité croissante et enregistrent l'amplitude de la réponse globale du nerf :\n\nIntensité (V) : 0,1 ; 0,2 ; 0,3 ; 0,5 ; 1,0 ; 2,0 ; 3,0\nAmplitude (mV) : 0 ; 0 ; 1,5 ; 4 ; 7 ; 9 ; 9\n1) Déterminer approximativement l'intensité seuil de stimulation du nerf.\n2) Expliquer pourquoi l'amplitude augmente avec l'intensité puis reste constante.\n3) Pourquoi la réponse d'une fibre nerveuse isolée est-elle différente de celle du nerf entier ?",
+        "corrige_etapes": [
+          "1) Aucune réponse à $0{,}2\\text{ V}$, une réponse à $0{,}3\\text{ V}$ : le seuil se situe entre $0{,}2\\text{ V}$ et $0{,}3\\text{ V}$ (environ $0{,}3\\text{ V}$).",
+          "2) Un nerf contient de nombreuses fibres, de seuils d'excitabilité différents. Quand l'intensité augmente, de plus en plus de fibres sont excitées (recrutement) et leurs potentiels d'action s'additionnent : l'amplitude croît. À partir de $2{,}0\\text{ V}$, toutes les fibres sont recrutées : l'amplitude atteint un plateau.",
+          "3) Une fibre isolée obéit à la loi du tout ou rien : sous son seuil, pas de potentiel d'action ; au-dessus, un potentiel d'action d'amplitude constante, indépendante de l'intensité. La réponse graduée du nerf entier vient donc de la somme de réponses de fibres, non d'une réponse graduée de chaque fibre."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -124657,6 +125113,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Analyse : (a) Le potentiel de repos reste strictement inchangé à $-70\\text{ mV}$ quelle que soit la concentration externe de $Na^+$. (b) En revanche, lorsque $[Na^+]_{\\text{ext}}$ diminue de moitié, l'amplitude du PA chute de $100\\text{ mV}$ à $80\\text{ mV}$ (pic $+10\\text{ mV}$), et en absence totale de $Na^+$ externe, le PA disparaît complètement.",
           "2. Explication : (a) Au repos, la membrane est très peu perméable aux $Na^+$ (le PR dépend surtout de la sortie de $K^+$), donc $[Na^+]_{\\text{ext}}$ influence très peu le PR. (b) Lors du PA, la dépolarisation est due à l'entrée massive de $Na^+$ selon son gradient de concentration : réduire $[Na^+]_{\\text{ext}}$ réduit la force motrice d'entrée des $Na^+$ (donc l'amplitude du pic), et supprimer les $Na^+$ externes rend toute dépolarisation impossible.",
           "3. Une diminution de $[Na^+]_{\\text{ext}}$ réduit la pente et l'amplitude de dépolarisation, ce qui ralentit l'activation des zones voisines et diminue donc la vitesse de conduction."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Tétrodotoxine du poisson-ballon",
+        "enonce": "Un pêcheur de Joal-Fadiouth consomme par erreur un poisson-ballon, dont les organes contiennent de la tétrodotoxine (TTX). Il ressent rapidement des fourmillements, puis une paralysie, et il faut l'assister pour respirer. En laboratoire, on enregistre sur un axone géant : potentiel de repos $-70\\text{ mV}$, seuil $-55\\text{ mV}$, sommet du potentiel d'action $+30\\text{ mV}$. Après ajout de TTX, la même stimulation dépolarise l'axone jusqu'à $-60\\text{ mV}$ seulement, sans potentiel d'action.\n1) Calculer l'amplitude du potentiel d'action normal.\n2) Décrire les mouvements ioniques responsables des phases du potentiel d'action.\n3) Déduire de l'expérience le site d'action de la TTX et expliquer la paralysie du pêcheur.",
+        "corrige_etapes": [
+          "1) Amplitude $= +30 - (-70) = 100\\text{ mV}$.",
+          "2) Quand le seuil est atteint, des canaux à $\\text{Na}^+$ voltage-dépendants s'ouvrent : l'entrée de $\\text{Na}^+$ dépolarise la membrane jusqu'à $+30\\text{ mV}$. Puis ces canaux se ferment, des canaux à $\\text{K}^+$ s'ouvrent : la sortie de $\\text{K}^+$ repolarise la membrane (avec une brève hyperpolarisation).",
+          "3) Avec la TTX, la dépolarisation s'arrête à $-60\\text{ mV}$, sous le seuil de $-55\\text{ mV}$ : les canaux à $\\text{Na}^+$ voltage-dépendants sont bloqués. Sans potentiel d'action, aucun influx ne se propage : les motoneurones ne commandent plus les muscles, notamment les muscles respiratoires, d'où la paralysie et le besoin d'assistance respiratoire."
         ],
         "necessite_schema": false
       }
@@ -125193,6 +125661,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. La démyélinisation détruit l'isolant lipidique internodal : les courants locaux fuient à travers la membrane au lieu de sauter efficacement d'un nœud de Ranvier au suivant, ce qui remplace partiellement la conduction saltatoire par une conduction continue beaucoup plus lente."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La double douleur d'un pied blessé",
+        "enonce": "Sur la plage de Yoff, un enfant marche sur un coquillage coupant. Il ressent d'abord une douleur vive et brève, puis, un peu plus tard, une douleur sourde et durable. Deux types de fibres sensitives transmettent la douleur du pied jusqu'au cerveau, sur une distance de $1{,}5\\text{ m}$ : des fibres A, myélinisées, de vitesse $20\\text{ m.s}^{-1}$, et des fibres C, sans myéline, de vitesse $1\\text{ m.s}^{-1}$.\n1) Calculer la durée de conduction dans chaque type de fibre.\n2) En déduire l'écart entre les deux sensations.\n3) Expliquer pourquoi les fibres A conduisent plus vite que les fibres C.",
+        "corrige_etapes": [
+          "1) $t = \\frac{d}{v}$. Fibres A : $t_A = \\frac{1{,}5}{20} = 0{,}075\\text{ s} = 75\\text{ ms}$. Fibres C : $t_C = \\frac{1{,}5}{1} = 1{,}5\\text{ s}$.",
+          "2) $\\Delta t = 1{,}5 - 0{,}075 \\approx 1{,}4\\text{ s}$ : la douleur sourde arrive environ $1{,}4\\text{ s}$ après la douleur vive, ce qui explique la sensation de double douleur.",
+          "3) Les fibres A sont myélinisées : l'influx saute de nœud de Ranvier en nœud de Ranvier (conduction saltatoire), ce qui accélère la propagation. Les fibres C, amyélinisées, conduisent de proche en proche et donc lentement."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -125711,6 +126191,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. En présence de cocaïne, la concentration maximale de dopamine dans la fente presque triple ($28$ vs $10\\text{ u.a.}$), persiste plus de 8 fois plus longtemps ($> 4\\text{ s}$ vs $0{,}5\\text{ s}$), et la fréquence de décharge du neurone postsynaptique passe de $15$ à $65\\text{ PA/s}$.",
           "2. La cocaïne se fixe sur les transporteurs membranaires présynaptiques de la dopamine et bloque sa recapture : la dopamine s'accumule alors durablement dans la fente et stimule excessivement les récepteurs postsynaptiques.",
           "3. Pour compenser cette stimulation excessive chronique, le neurone postsynaptique diminue le nombre de ses récepteurs à la dopamine (tolérance : besoin d'augmenter les doses). À l'arrêt, la stimulation naturelle devient insuffisante, créant un manque intense (dépendance)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Insecticide organophosphoré et plaque motrice",
+        "enonce": "Dans les Niayes, un maraîcher pulvérise un insecticide organophosphoré sans gants ni masque. Quelques heures plus tard, il présente des contractions musculaires incontrôlées, une salivation abondante et des sueurs. Le produit inhibe l'acétylcholinestérase, enzyme présente dans la fente synaptique de la plaque motrice.\n1) Rappeler le rôle normal de l'acétylcholinestérase.\n2) Expliquer l'effet de son inhibition sur la plaque motrice et les contractions observées.\n3) Le curare, lui, se fixe sur les récepteurs de l'acétylcholine sans les activer. Comparer ses effets à ceux de l'insecticide.",
+        "corrige_etapes": [
+          "1) L'acétylcholine libérée par le motoneurone se fixe sur les récepteurs de la fibre musculaire, puis l'acétylcholinestérase la dégrade rapidement, ce qui arrête la stimulation et permet un nouveau cycle.",
+          "2) Si l'enzyme est inhibée, l'acétylcholine reste dans la fente et stimule les récepteurs de manière continue : la fibre musculaire est dépolarisée en permanence et se contracte de façon incontrôlée. Une action semblable sur les synapses du système nerveux autonome explique salivation et sueurs.",
+          "3) Le curare empêche l'acétylcholine d'agir : la fibre musculaire n'est plus stimulée, d'où une paralysie flasque. L'insecticide produit l'effet inverse (stimulation excessive et continue). Dans les deux cas la transmission synaptique est perturbée, et la mort peut venir d'une atteinte des muscles respiratoires."
         ],
         "necessite_schema": false
       }
@@ -126238,6 +126730,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1. Essai 1 : la cloche est un stimulus neutre (0 goutte). Essai 2 : la viande déclenche le réflexe inné de salivation (12 gouttes). Essais 3 à 25 : phase d'acquisition par associations répétées (SN puis SA). Essai 26 : la cloche seule déclenche 10 gouttes → établissement du réflexe conditionnel. Essais 27 à 45 : sans renforcement, la réponse décroît jusqu'à 0 goutte → extinction du réflexe conditionnel.",
           "2. Chez le chien à cortex auditif lésé, le réflexe inné (essai 2 = 12 gouttes) persiste car son centre siège dans le bulbe rachidien (sous-cortical), tandis que le réflexe conditionnel devient impossible (essai 26 = 0 goutte) : l'établissement d'un réflexe conditionnel nécessite obligatoirement l'intégrité du cortex cérébral (où se créent les nouvelles liaisons synaptiques)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "L'enfant et la braise : un réflexe plus rapide que la douleur",
+        "enonce": "Dans une cuisine de Dakar où l'on cuisine au charbon de bois, un enfant effleure une braise et retire aussitôt la main, puis ressent la brûlure un instant après. On admet : voie sensitive de $0{,}6\\text{ m}$ et voie motrice de $0{,}6\\text{ m}$, toutes deux parcourues à $60\\text{ m.s}^{-1}$ ; un délai de $1\\text{ ms}$ par synapse ; une seule synapse dans la moelle. La sensation consciente de douleur n'apparaît qu'environ $150\\text{ ms}$ après le contact.\n1) Nommer les éléments de l'arc réflexe du retrait de la main.\n2) Calculer la durée totale du réflexe.\n3) Expliquer pourquoi l'enfant retire la main avant de sentir la douleur.",
+        "corrige_etapes": [
+          "1) Récepteur sensoriel (peau), neurone sensitif (ganglion spinal), centre nerveux (moelle épinière), motoneurone, effecteur (muscles du bras).",
+          "2) Conduction sensitive : $\\frac{0{,}6}{60} = 0{,}010\\text{ s} = 10\\text{ ms}$. Conduction motrice : $10\\text{ ms}$. Synapse : $1\\text{ ms}$. Durée totale $\\approx 10 + 1 + 10 = 21\\text{ ms}$.",
+          "3) Le réflexe est traité dans la moelle, sans passage par le cortex : il est achevé en environ $21\\text{ ms}$. La douleur consciente exige la remontée de l'information jusqu'au cortex et son traitement, soit environ $150\\text{ ms}$. Le retrait précède donc la sensation, ce qui protège l'enfant."
         ],
         "necessite_schema": false
       }
@@ -127396,6 +127900,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "C3 (superposition myosine entourée de 6 filaments d'actine) correspond aux ZONES SOMBRES LATÉRALES DE LA BANDE A (zone de chevauchement contractile)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Du muscle du lutteur au sarcomère",
+        "enonce": "Un lutteur de Dakar s'entraîne pour le prochain combat. Son muscle biceps contient des fibres musculaires, chacune formée de myofibrilles découpées en sarcomères. Au repos, un sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$ ; en contraction, il mesure $1{,}9\\text{ }\\mu\\text{m}$. On considère une myofibrille de $10\\text{ cm}$ de longueur au repos.\n1) Classer par ordre de taille croissante : sarcomère, fibre musculaire, myofibrille, faisceau musculaire.\n2) Calculer le nombre de sarcomères en série dans la myofibrille et sa longueur lorsque tous sont contractés.\n3) Par l'entraînement, le muscle du lutteur augmente de volume. Expliquer cette hypertrophie.",
+        "corrige_etapes": [
+          "1) Sarcomère $<$ myofibrille $<$ fibre musculaire $<$ faisceau musculaire.",
+          "2) $N = \\frac{0{,}10}{2{,}5 \\times 10^{-6}} = 40\\,000$ sarcomères. Contractés : $L = 40\\,000 \\times 1{,}9\\text{ }\\mu\\text{m} = 76\\,000\\text{ }\\mu\\text{m} = 7{,}6\\text{ cm}$, soit un raccourcissement de $24\\ \\%$.",
+          "3) L'entraînement augmente la synthèse de protéines contractiles (actine et myosine) : chaque fibre contient plus de myofibrilles et devient plus grosse. Le muscle gagne ainsi en volume et en force."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -127909,6 +128425,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "La chaleur initiale persiste à l'identique sans $\\text{O}_2$ : elle provient des réactions anaérobies immédiates pendant la secousse (hydrolyse d'ATP et régénération par la phosphocréatine).",
           "La chaleur retardée disparaît sans $\\text{O}_2$ : elle est donc produite par la respiration cellulaire aérobie mitochondriale qui oxyde le glucose (et l'acide lactique) après l'effort pour reconstituer les stocks de phosphocréatine et de glycogène."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Glissement des myofilaments pendant un sprint",
+        "enonce": "Un sprinteur s'entraîne sur la Corniche de Dakar. On modélise un sarcomère : filaments épais de $1{,}6\\text{ }\\mu\\text{m}$ au centre, filaments fins de $1{,}0\\text{ }\\mu\\text{m}$ fixés de chaque côté sur les stries Z. Au repos le sarcomère mesure $2{,}5\\text{ }\\mu\\text{m}$, en contraction $1{,}9\\text{ }\\mu\\text{m}$. On admet que la longueur de chaque type de filament ne change pas.\n1) Calculer la longueur de la bande I (filaments fins seuls, de part et d'autre) au repos et en contraction, sachant que la bande A mesure $1{,}6\\text{ }\\mu\\text{m}$.\n2) Calculer la longueur de la zone H (filaments épais seuls) au repos et en contraction.\n3) Interpréter ces résultats et préciser le rôle de l'ATP ; expliquer l'origine des crampes après un effort intense.",
+        "corrige_etapes": [
+          "1) Bande I $=$ longueur du sarcomère $-$ bande A. Repos : $2{,}5 - 1{,}6 = 0{,}9\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 1{,}6 = 0{,}3\\text{ }\\mu\\text{m}$.",
+          "2) Zone H $=$ longueur du sarcomère $-$ $2 \\times$ filaments fins. Repos : $2{,}5 - 2{,}0 = 0{,}5\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 2{,}0 < 0$, la zone H disparaît (les filaments fins se rejoignent et se chevauchent).",
+          "3) La bande A reste constante, la bande I et la zone H diminuent : les filaments ne raccourcissent pas, ils glissent les uns sur les autres. Les têtes de myosine se fixent sur l'actine, pivotent, puis se détachent grâce à la fixation d'une nouvelle molécule d'ATP, qu'elles hydrolysent pour recommencer. Pendant un effort intense, l'oxygène manque : la fermentation lactique produit de l'acide lactique, qui s'accumule et contribue à la fatigue et aux crampes."
         ],
         "necessite_schema": false
       }
@@ -128428,6 +128956,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1. Les ondes P ($80\\text{ bpm}$) montrent que le nœud sinusal fonctionne normalement, mais l'onde n'atteint plus les ventricules qui battent à leur rythme propre ($32\\text{ bpm}$) : il s'agit d'un bloc auriculo-ventriculaire complet (interruption du faisceau de His).",
           "2. L'implantation d'un stimulateur cardiaque artificiel (**pacemaker**) rétablit une fréquence ventriculaire adaptée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Un bloc auriculo-ventriculaire à l'hôpital",
+        "enonce": "À l'hôpital de Dakar, une patiente de $68\\text{ ans}$ se plaint de vertiges. Son pouls est régulier à $38\\text{ battements par minute}$. L'électrocardiogramme montre des ondes P (contraction des oreillettes) à $75\\text{ par minute}$ et des complexes QRS (contraction des ventricules) à $38\\text{ par minute}$, sans relation entre eux.\n1) Calculer la durée d'un cycle des oreillettes et d'un cycle des ventricules.\n2) Quelle structure impose normalement le rythme du cœur et par où l'excitation est-elle transmise aux ventricules ?\n3) Interpréter l'électrocardiogramme et proposer un traitement.",
+        "corrige_etapes": [
+          "1) Oreillettes : $\\frac{60}{75} = 0{,}80\\text{ s}$. Ventricules : $\\frac{60}{38} \\approx 1{,}58\\text{ s}$.",
+          "2) Le nœud sinusal, situé dans l'oreillette droite, est le centre automatique qui impose le rythme (environ $70$ à $80$ par minute au repos). L'excitation gagne les oreillettes, puis le nœud auriculo-ventriculaire, le faisceau de His et le réseau de Purkinje, qui l'amènent aux ventricules.",
+          "3) Les oreillettes battent au rythme du nœud sinusal, mais l'excitation ne passe plus aux ventricules : c'est un bloc auriculo-ventriculaire complet. Les ventricules se contractent alors au rythme plus lent d'un centre automatique situé plus bas (environ $38$ par minute), insuffisant pour irriguer le cerveau, d'où les vertiges. Le traitement est la pose d'un stimulateur cardiaque (pacemaker) qui impose un rythme normal aux ventricules."
         ],
         "necessite_schema": false
       }
@@ -128951,6 +129491,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "À $20\\text{ min}$, l'élévation de la rénine, de l'aldostérone et de l'ADH traduit la régulation hormonale : aldostérone et ADH augmentent la réabsorption rénale de $Na^+$ et d'eau, ce qui réduit fortement le volume urinaire (antidiurèse) pour restaurer la volémie."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Hypertension et barorécepteurs",
+        "enonce": "Au centre de santé de Pikine, la pression artérielle d'un patient est de $160/100\\text{ mmHg}$ (systolique/diastolique). On calcule la pression artérielle moyenne par : $\\text{PAM} = P_d + \\frac{P_s - P_d}{3}$. Pour une personne en bonne santé, on prend $120/80\\text{ mmHg}$. On rappelle que la compression des artères carotides chez un sujet normal provoque une élévation de la pression artérielle.\n1) Calculer la PAM du patient et celle d'une personne en bonne santé.\n2) Décrire comment les barorécepteurs corrigent une baisse brutale de pression, par exemple en se levant vite.\n3) Le médecin conseille de réduire le sel. Expliquer pourquoi un excès de sel peut favoriser l'hypertension.",
+        "corrige_etapes": [
+          "1) Patient : $\\text{PAM} = 100 + \\frac{160 - 100}{3} = 100 + 20 = 120\\text{ mmHg}$. Personne en bonne santé : $80 + \\frac{120 - 80}{3} \\approx 93\\text{ mmHg}$. La PAM du patient est nettement supérieure.",
+          "2) Les barorécepteurs de la crosse aortique et des sinus carotidiens détectent la baisse de pression : la fréquence des influx qu'ils envoient au bulbe rachidien diminue. Le centre cardio-vasculaire augmente alors l'activité sympathique et diminue l'activité parasympathique : le cœur accélère et se contracte plus fortement, et les artérioles se resserrent. La pression remonte. La compression des carotides imite une baisse de pression en aval et déclenche la même réponse.",
+          "3) Un excès de sodium retient l'eau dans le sang et augmente le volume sanguin, donc le débit et la pression sur les parois des artères. À long terme, la pression reste élevée, avec un risque d'accident vasculaire cérébral et d'atteinte rénale."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -129433,6 +129985,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Lorsque l’albumine chute à $16\\text{ g/L}$, la force de rappel de l’eau vers le sang diminue fortement : l’eau filtrée reste dans l’espace interstitiel, provoquant les œdèmes."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Hématocrite et paludisme",
+        "enonce": "Au poste de santé d'un village de Casamance, un enfant fiévreux est diagnostiqué paludéen. L'infirmier prélève du sang dans un tube capillaire : après centrifugation, le tube de $10\\text{ cm}$ contient $2{,}8\\text{ cm}$ de culot rouge (hématies), une très fine couche blanchâtre (leucocytes et plaquettes) et le reste de plasma. Chez un enfant en bonne santé, l'hématocrite est d'environ $35$ à $40\\ \\%$.\n1) Calculer l'hématocrite de l'enfant et conclure.\n2) Expliquer le lien avec le paludisme.\n3) Pour une diarrhée associée, on donne une solution de réhydratation orale (eau, sel, sucre). Justifier son intérêt pour le milieu intérieur.",
+        "corrige_etapes": [
+          "1) Hématocrite $= \\frac{2{,}8}{10} \\times 100 = 28\\ \\%$, inférieur à la normale : l'enfant est anémique.",
+          "2) Le parasite du paludisme, Plasmodium, se développe dans les hématies et les détruit lorsqu'il les éclate : le nombre d'hématies diminue, d'où l'anémie, la pâleur et la fatigue.",
+          "3) La diarrhée fait perdre de l'eau et des sels minéraux, ce qui diminue le volume du plasma et modifie le milieu intérieur. La solution de réhydratation compense ces pertes : le glucose facilite l'absorption intestinale du sodium et de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -129910,6 +130474,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Absence de glucose dans les urines → ce n’est pas un diabète sucré.",
           "La normalisation immédiate par l’ADH prouve qu’il s’agit d’un diabète insipide central (déficit de sécrétion d’ADH par la post-hypophyse, les reins répondant normalement à l’hormone)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Thermorégulation en saison chaude",
+        "enonce": "Pendant un match de football en pleine chaleur à Dakar, un lycéen de $80\\text{ kg}$ perd $1{,}5\\text{ L}$ de sueur en deux heures. On admet que $1\\text{ L}$ de sueur a la masse de $1\\text{ kg}$, que son évaporation absorbe $2\\,400\\text{ kJ}$ par litre, et qu'une perte de masse corporelle de plus de $2\\ \\%$ par déshydratation diminue les performances.\n1) Calculer la chaleur évacuée par la sudation et le pourcentage de masse corporelle perdu.\n2) Décrire les réactions de l'organisme face à l'élévation de la température interne.\n3) Pourquoi ce lycéen doit-il boire pendant l'effort ?",
+        "corrige_etapes": [
+          "1) Chaleur évacuée $= 1{,}5 \\times 2\\,400 = 3\\,600\\text{ kJ}$. Perte de masse $= \\frac{1{,}5}{80} \\times 100 \\approx 1{,}9\\ \\%$, proche du seuil de $2\\ \\%$.",
+          "2) Les thermorécepteurs informent l'hypothalamus, centre de régulation, qui commande la vasodilatation cutanée (la chaleur est cédée à l'air) et la sudation (l'évaporation refroidit la peau). La température interne reste voisine de $37\\text{ °C}$ : c'est l'homéostasie.",
+          "3) La sueur contient de l'eau et des sels minéraux. Sans apport, le volume sanguin diminue, la sudation devient moins efficace et la température interne monte (risque de coup de chaleur). Boire compense les pertes et maintient la constance du milieu intérieur."
         ],
         "necessite_schema": false
       }
@@ -130889,6 +131465,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Lors de la 2e grossesse Rh+, la réponse secondaire rapide produit des anticorps anti-Rh qui traversent le placenta. Prévention : injection d’immunoglobulines anti-Rh à la mère dans les 72 h après le 1er accouchement pour détruire les hématies fœtales avant immunisation."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un leucogramme au centre de santé de Pikine",
+        "enonce": "Un patient fiévreux consulte au centre de santé de Pikine. Son leucogramme montre $14\\,000$ leucocytes par $\\text{mm}^3$ de sang, dont $80\\ \\%$ de polynucléaires neutrophiles et $15\\ \\%$ de lymphocytes. Valeurs normales : $4\\,000$ à $10\\,000$ leucocytes par $\\text{mm}^3$, dont $40$ à $70\\ \\%$ de polynucléaires neutrophiles.\n1) Calculer le nombre de polynucléaires neutrophiles et de lymphocytes par $\\text{mm}^3$.\n2) Interpréter ce leucogramme.\n3) Rappeler le rôle des polynucléaires neutrophiles et préciser à quelle immunité il se rattache.",
+        "corrige_etapes": [
+          "1) Neutrophiles : $14\\,000 \\times 0{,}80 = 11\\,200\\text{ par mm}^3$. Lymphocytes : $14\\,000 \\times 0{,}15 = 2\\,100\\text{ par mm}^3$.",
+          "2) Le nombre total de leucocytes ($14\\,000$) dépasse la normale : il y a hyperleucocytose, avec une proportion de neutrophiles ($80\\ \\%$) supérieure à la normale (polynucléose neutrophile). Ce tableau évoque une infection bactérienne en cours.",
+          "3) Les polynucléaires neutrophiles quittent les vaisseaux, gagnent le foyer infectieux et détruisent les micro-organismes par phagocytose. Il s'agit de l'immunité innée (non spécifique), rapide et immédiate."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -131383,6 +131971,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "La réponse secondaire est plus rapide (2 j vs 7 j), 100 fois plus intense (1000 vs 10 u.a.) et beaucoup plus durable.",
           "Explication : la 1re injection a laissé un stock important de LB et LT4 mémoires spécifiques prêts à réagir immédiatement au 2e contact."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Vaccination d'un enfant et rappel",
+        "enonce": "Dans le cadre du programme élargi de vaccination, un enfant de Thiès reçoit une première injection de vaccin, puis un rappel à $28\\text{ jours}$. On mesure le taux d'anticorps dans le sang (en unités arbitraires, UA) :\n\nJour 7 : 0 ; jour 14 : 8 ; jour 21 : 15 ; jour 28 (rappel) : 10 ; jour 31 : 60 ; jour 35 : 200 ; jour 42 : 180\n1) Décrire l'évolution du taux d'anticorps après chaque injection.\n2) Comparer les deux réponses et expliquer la différence.\n3) Justifier l'intérêt du rappel.",
+        "corrige_etapes": [
+          "1) Après la première injection, les anticorps n'apparaissent qu'entre les jours 7 et 14 et atteignent seulement $15\\text{ UA}$ au jour 21. Après le rappel, ils montent dès le jour 31 ($60\\text{ UA}$) et atteignent $200\\text{ UA}$ au jour 35.",
+          "2) La réponse secondaire est plus rapide (quelques jours contre plus d'une semaine) et plus intense ($200$ contre $15\\text{ UA}$) que la réponse primaire. Lors de la première rencontre avec l'antigène, des lymphocytes B et T spécifiques ont proliféré et donné des plasmocytes sécréteurs d'anticorps, mais aussi des lymphocytes mémoire, qui persistent.",
+          "3) Au rappel, les lymphocytes mémoire reconnaissent l'antigène et se multiplient très vite : la réponse est rapide et forte, la protection est durable. Le rappel renforce donc l'immunité de l'enfant contre la maladie."
         ],
         "necessite_schema": false
       }
@@ -132819,6 +133419,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Oligospermie (concentration trop faible), asthénospermie (mobilité réduite empêchant d’atteindre les trompes) et tératozoospermie (absence d’acrosome fonctionnel empêchant de digérer la zone pellucide)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un spermogramme et la spermatogenèse",
+        "enonce": "Un homme de $32\\text{ ans}$ consulte dans un hôpital de Dakar pour une infertilité du couple. Son spermogramme indique $8$ millions de spermatozoïdes par mL pour un volume d'éjaculat de $3\\text{ mL}$. Le seuil de référence est de $15$ millions par mL.\n1) Calculer le nombre total de spermatozoïdes de l'éjaculat et interpréter le résultat.\n2) Décrire brièvement les étapes de la spermatogenèse.\n3) Comparer la gamétogenèse masculine et féminine (début, durée, nombre de gamètes obtenus).",
+        "corrige_etapes": [
+          "1) Nombre total $= 8 \\times 3 = 24$ millions. La concentration ($8$ millions par mL) est inférieure à $15$ millions par mL : il y a oligospermie, ce qui diminue les chances de fécondation.",
+          "2) Dans les tubes séminifères, les spermatogonies se multiplient par mitoses ; les spermatocytes I entrent en méiose et donnent des spermatocytes II, puis des spermatides haploïdes ; les spermatides se différencient en spermatozoïdes (spermiogenèse).",
+          "3) La spermatogenèse commence à la puberté, se poursuit toute la vie, dure environ deux mois et demi et donne $4$ spermatozoïdes par cellule initiale, en très grand nombre. L'ovogenèse débute avant la naissance, se bloque, reprend à la puberté de façon cyclique, et ne donne qu'un seul ovule fonctionnel (plus des globules polaires) à chaque cycle."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -133860,6 +134472,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Chez une lapine impubère, on réalise trois lots d’expériences :\n- Lot 1 : injection d’œstrogènes seuls → l’endomètre s’épaissit sans former de dentelle utérine.\n- Lot 2 : injection de progestérone seule → aucune modification de l’endomètre.\n- Lot 3 : injection d’œstrogènes suivie d’injection de progestérone → développement complet de la dentelle utérine.\nExpliquez ces résultats et montrez leur lien avec les deux phases du cycle utérin humain.",
         "corrige": "- **Lot 1** : les œstrogènes provoquent la prolifération (épaississement) de l’endomètre.\n- **Lot 2 et Lot 3** : la progestérone seule est inefficace ; elle nécessite une imprégnation préalable par les œstrogènes (qui induisent la synthèse des récepteurs à la progestérone dans l’endomètre) pour transformer la muqueuse en **dentelle utérine**.\n- **Lien avec le cycle humain** : la phase folliculaire (œstrogènes) prépare l’endomètre en le faisant proliférer, puis la phase lutéale (progestérone + œstrogènes) le transforme en dentelle utérine apte à la nidation.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Calendrier d'un cycle de 30 jours",
+        "enonce": "Une lycéenne de Louga a des cycles réguliers de $30\\text{ jours}$. Le premier jour de ses dernières règles est le $3\\text{ mars}$ (J1). L'ovulation a lieu $14\\text{ jours}$ avant les règles suivantes. Les spermatozoïdes survivent jusqu'à environ $5\\text{ jours}$ dans les voies génitales féminines et l'ovule environ $24\\text{ heures}$.\n1) Déterminer le jour du cycle et la date de l'ovulation.\n2) Déterminer la période pendant laquelle une fécondation est possible.\n3) Quelle hormone hypophysaire déclenche l'ovulation, et quelle hormone ovarienne domine pendant la phase lutéale ?",
+        "corrige_etapes": [
+          "1) Les règles suivantes surviennent à J31 (le $2\\text{ avril}$). L'ovulation a lieu $14$ jours avant, soit à J16, le $18\\text{ mars}$.",
+          "2) La fécondation est possible de $5$ jours avant l'ovulation jusqu'à $1$ jour après : de J11 à J17, soit du $13$ au $19\\text{ mars}$.",
+          "3) L'ovulation est déclenchée par le pic de LH (hormone lutéinisante), qui suit le pic d'œstrogènes. Pendant la phase lutéale, le corps jaune sécrète surtout de la progestérone (et des œstrogènes), qui prépare et maintient la muqueuse utérine."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -134317,6 +134941,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Rôle du fœtus dans le déclenchement de la parturition",
         "enonce": "Chez la brebis, la destruction de l’hypophyse ou des glandes surrénales du fœtus prolonge anormalement la gestation bien au-delà du terme. Inversement, l’injection de cortisol au fœtus déclenche un accouchement prématuré en quelques jours.\nDéduisez le rôle du fœtus dans le déclenchement de l’accouchement et résumez la cascade hormonale qui s’ensuit.",
         "corrige": "Ces expériences montrent que le **signal déclencheur de l’accouchement provient du fœtus lui-même** (axe hypophyso-surrénalien fœtal → sécrétion de **cortisol**). Le cortisol fœtal agit sur le placenta pour faire chuter la **progestérone** et augmenter le rapport œstrogènes/progestérone, ce qui stimule les **prostaglandines**, multiplie les récepteurs à l’**ocytocine** sur le myomètre et enclenche le réflexe positif de l’ocytocine.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Suivi d'une grossesse au poste de santé",
+        "enonce": "Une femme se présente au poste de santé de son quartier à Kaolack. Elle indique que ses dernières règles ont débuté le $12\\text{ mars }2026$ et qu'un test urinaire de grossesse est positif. On compte la durée de la grossesse à $280\\text{ jours}$ à partir du premier jour des dernières règles.\n1) Calculer la date prévue d'accouchement.\n2) Expliquer le principe du test urinaire de grossesse et le rôle de l'hormone concernée.\n3) Décrire le déclenchement de l'accouchement.",
+        "corrige_etapes": [
+          "1) $12\\text{ mars }2026 + 280\\text{ jours} = 17\\text{ décembre }2026$ (la règle de Naegele donne le $19\\text{ décembre}$, à quelques jours près).",
+          "2) Le test détecte l'hormone hCG, produite dès la nidation par le trophoblaste puis le placenta. La hCG maintient le corps jaune, qui continue à sécréter progestérone et œstrogènes : la muqueuse utérine est conservée et les règles n'ont pas lieu.",
+          "3) À terme, l'utérus devient plus sensible à l'ocytocine. Les contractions utérines débutantes dilatent le col, ce qui stimule la sécrétion d'ocytocine par l'hypophyse postérieure : les contractions s'amplifient (rétrocontrôle positif) jusqu'à l'expulsion du bébé, puis du placenta (délivrance)."
+        ],
         "necessite_schema": false
       }
     ],
@@ -134782,6 +135418,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Avantages du colostrum et allaitement exclusif",
         "enonce": "Dans certaines pratiques traditionnelles, on hésite parfois à donner le colostrum au nouveau-né ou on lui donne de l’eau dès les premiers jours.\n1. À partir de la composition du colostrum, montrez pourquoi il est indispensable de le donner dès la première heure.\n2. Donnez deux arguments scientifiques justifiant l’allaitement maternel exclusif jusqu’à 6 mois.",
         "corrige": "1. Le **colostrum** est extrêmement riche en **anticorps IgA**, en globules blancs, en protéines et en vitamine A : il protège immédiatement le tube digestif du nouveau-né contre les microbes (véritable premier vaccin) et facilite l’expulsion du méconium.\n2. Deux arguments : (a) le lait maternel contient **87 % d’eau**, ce qui hydrate totalement le nourrisson sans risque de contamination hydrique (diarrhées) même par forte chaleur ; (b) il apporte tous les nutriments (acides gras essentiels, lactose, anticorps) dans des proportions parfaitement adaptées à la croissance cérébrale et immunitaire jusqu’à 6 mois.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "L'allaitement : succion, prolactine et ocytocine",
+        "enonce": "À Kaolack, une mère allaite son nouveau-né. Elle remarque que le lait coule quand le bébé tète, ou même quand elle l'entend pleurer. Le médecin lui recommande l'allaitement exclusif jusqu'à six mois et lui explique que la succion déclenche la sécrétion de deux hormones hypophysaires.\n1) Citer les deux hormones et leur rôle respectif.\n2) Décrire la boucle neuroendocrinienne déclenchée par la succion.\n3) Expliquer pourquoi l'allaitement fréquent retarde le retour des cycles sans constituer une méthode de contraception sûre.",
+        "corrige_etapes": [
+          "1) La prolactine (hypophyse antérieure) stimule la production de lait par les cellules des glandes mammaires. L'ocytocine (libérée par l'hypophyse postérieure) provoque la contraction des cellules entourant les canaux : c'est l'éjection du lait.",
+          "2) La succion stimule les récepteurs du mamelon ; des influx nerveux gagnent l'hypothalamus, qui commande la libération de prolactine et d'ocytocine. Plus l'enfant tète, plus ces hormones sont sécrétées : la production de lait s'adapte à la demande.",
+          "3) La succion fréquente maintient des taux élevés de prolactine, qui freinent la sécrétion hypothalamique de GnRH et donc de FSH et LH : l'ovulation est retardée. Cet effet varie selon les femmes et diminue quand les tétées s'espacent, une ovulation pouvant survenir avant le retour des règles : ce n'est pas une contraception sûre."
+        ],
         "necessite_schema": false
       }
     ],
@@ -136172,6 +136820,18 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Gène létal chez la souris",
         "enonce": "Le croisement de deux souris jaunes donne toujours environ 2/3 de souris jaunes et 1/3 de souris grises. Le croisement d’une souris jaune par une souris grise donne 1/2 de jaunes et 1/2 de grises.\n1. Montrez que les souris jaunes sont toujours hétérozygotes.\n2. Expliquez les proportions 2/3 – 1/3 obtenues dans le premier croisement.",
         "corrige": "1. Deux souris jaunes donnent des souriceaux gris : l’allèle jaune ($J$) est **dominant** sur gris ($g$) et les souris jaunes sont **hétérozygotes** ($J//g$), ce que confirme le test-cross $J//g \\times g//g$ (1/2 $[J]$, 1/2 $[g]$).\n2. Le croisement $J//g \\times J//g$ produit théoriquement $1/4\\,J//J$, $2/4\\,J//g$ et $1/4\\,g//g$. L’allèle $J$ étant **létal à l’état homozygote** ($J//J$ meurt in utero), il ne survit que $2/3$ de souris jaunes ($J//g$) et $1/3$ de souris grises ($g//g$).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Croisement de niébé à fleurs violettes et blanches",
+        "enonce": "Dans un champ-école près de Thiès, des élèves croisent deux lignées pures de niébé (Vigna unguiculata) : l'une à fleurs violettes, l'autre à fleurs blanches. Toute la génération F1 a des fleurs violettes. Les plants de F1 sont autofécondés ; la F2 compte $1\\,600$ plants dont $1\\,212$ à fleurs violettes et $388$ à fleurs blanches. Les élèves croisent ensuite un plant de F1 avec un plant à fleurs blanches (test-cross).\n1) Interpréter les résultats de F1 et définir les allèles (symboles $V$ et $v$) ; donner les génotypes des parents et de la F1.\n2) Établir l'échiquier de croisement F1 × F1 et comparer les résultats prévus à ceux observés.\n3) Prévoir les résultats du test-cross sur $50$ descendants et préciser son intérêt.",
+        "corrige_etapes": [
+          "1) La F1 est homogène et violette : les lignées parentales sont pures et l'allèle violet $V$ est dominant sur l'allèle blanc $v$ (récessif). Parents : $VV$ (violet) et $vv$ (blanc) ; F1 : $Vv$, hétérozygotes, tous violets.",
+          "2) Gamètes de la F1 : $\\frac{1}{2}V$ et $\\frac{1}{2}v$. Échiquier : $\\frac{1}{4}VV$, $\\frac{1}{2}Vv$, $\\frac{1}{4}vv$, soit $\\frac{3}{4}$ de violets et $\\frac{1}{4}$ de blancs. Sur $1\\,600$ plants, on attend $1\\,200$ violets et $400$ blancs ; on observe $1\\,212$ et $388$ (rapport $\\frac{1\\,212}{388} \\approx 3{,}1$), très proche de $3 : 1$.",
+          "3) $Vv \\times vv$ donne $\\frac{1}{2}Vv$ (violets) et $\\frac{1}{2}vv$ (blancs) : environ $25$ plants violets et $25$ blancs sur $50$. Le test-cross avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant : le rapport $1 : 1$ prouve que le plant testé est hétérozygote."
+        ],
         "necessite_schema": false
       }
     ],

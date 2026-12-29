@@ -228,6 +228,18 @@
         "2. Chez le chien à cortex auditif lésé, le réflexe inné (essai 2 = 12 gouttes) persiste car son centre siège dans le bulbe rachidien (sous-cortical), tandis que le réflexe conditionnel devient impossible (essai 26 = 0 goutte) : l'établissement d'un réflexe conditionnel nécessite obligatoirement l'intégrité du cortex cérébral (où se créent les nouvelles liaisons synaptiques)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "L'enfant et la braise : un réflexe plus rapide que la douleur",
+      "enonce": "Dans une cuisine de Dakar où l'on cuisine au charbon de bois, un enfant effleure une braise et retire aussitôt la main, puis ressent la brûlure un instant après. On admet : voie sensitive de $0{,}6\\text{ m}$ et voie motrice de $0{,}6\\text{ m}$, toutes deux parcourues à $60\\text{ m.s}^{-1}$ ; un délai de $1\\text{ ms}$ par synapse ; une seule synapse dans la moelle. La sensation consciente de douleur n'apparaît qu'environ $150\\text{ ms}$ après le contact.\n1) Nommer les éléments de l'arc réflexe du retrait de la main.\n2) Calculer la durée totale du réflexe.\n3) Expliquer pourquoi l'enfant retire la main avant de sentir la douleur.",
+      "corrige_etapes": [
+        "1) Récepteur sensoriel (peau), neurone sensitif (ganglion spinal), centre nerveux (moelle épinière), motoneurone, effecteur (muscles du bras).",
+        "2) Conduction sensitive : $\\frac{0{,}6}{60} = 0{,}010\\text{ s} = 10\\text{ ms}$. Conduction motrice : $10\\text{ ms}$. Synapse : $1\\text{ ms}$. Durée totale $\\approx 10 + 1 + 10 = 21\\text{ ms}$.",
+        "3) Le réflexe est traité dans la moelle, sans passage par le cortex : il est achevé en environ $21\\text{ ms}$. La douleur consciente exige la remontée de l'information jusqu'au cortex et son traitement, soit environ $150\\text{ ms}$. Le retrait précède donc la sensation, ce qui protège l'enfant."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

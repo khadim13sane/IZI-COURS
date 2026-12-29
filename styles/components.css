@@ -2606,7 +2606,7 @@
   left: 0.85rem;
   padding: 0.15rem 0.6rem;
   font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   border-radius: 4px;
@@ -2685,7 +2685,7 @@
 
 .td-part-overline {
   font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   color: #5b21b6;
@@ -2882,7 +2882,7 @@
 }
 
 .assistant-thread-meta {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: #64748b;
 }
 
@@ -3143,7 +3143,7 @@
 .assistant-disclaimer {
   margin: 0.45rem 0 0;
   text-align: center;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: #64748b;
 }
 
@@ -3615,7 +3615,7 @@
 
 .methodo-transition-label {
   display: inline-block;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -4681,7 +4681,7 @@ body.has-admin-bar .ld-header {
   padding: 0.2rem 0.62rem;
   border-radius: 6px;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -5440,7 +5440,7 @@ body.has-admin-bar .ld-header {
   margin: 0 0 0.45rem;
   padding-inline: 0.45rem;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -5820,7 +5820,7 @@ body.cs-drawer-locked {
   border: 1px solid rgba(255, 255, 255, 0.28);
   background: rgba(255, 255, 255, 0.12);
   color: #FFFFFF;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -6120,7 +6120,7 @@ body.cs-drawer-locked {
 .ar-part-kicker {
   display: block;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.07em;
   color: #D94A2B;
@@ -6471,7 +6471,7 @@ body.cs-drawer-locked {
   background: #EEF2FF;
   color: #3730A3;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -6503,7 +6503,7 @@ body.cs-drawer-locked {
 .ar-reading-kicker {
   display: block;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.07em;
   color: #B45309;
@@ -6573,7 +6573,7 @@ body.cs-drawer-locked {
   background: #0F766E;
   color: #FFFFFF;
   font-family: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -6736,7 +6736,7 @@ body.cs-drawer-locked {
   margin-bottom: 1.5rem;
   border-bottom: 1px solid #e2e8f0;
   font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #64748b;
@@ -6840,7 +6840,7 @@ body.cs-drawer-locked {
 .svt-box-badge {
   display: inline-block;
   font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;

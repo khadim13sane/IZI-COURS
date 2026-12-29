@@ -53,6 +53,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Comment reconnaître sur une carte topographique le sens d’écoulement d’un cours d’eau sans voir de flèche ?',
         solution: 'Les courbes de niveau forment un V dont la pointe montre l’amont ; l’eau coule donc de la pointe du V vers son ouverture (l’aval).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Sur une carte topographique de la presqu’île du Cap-Vert à l’échelle 1/50 000, deux points A et B sont distants de 6 cm. L’altitude de A est de 20 m et celle de B de 80 m. L’équidistance des courbes de niveau est de 10 m.\n1) Calculer la distance réelle AB en km.\n2) Calculer la pente moyenne entre A et B (en %).\n3) Combien de courbes de niveau sépare A de B, et comment reconnaît-on une pente forte sur la carte ?',
+        solution: '1) 6 cm × 50 000 = 300 000 cm = 3 km.\n2) Dénivelé = 80 − 20 = 60 m ; pente = 60 / 3 000 = 0,02, soit 2 %.\n3) Entre 20 m et 80 m, les courbes de 30, 40, 50, 60 et 70 m séparent A de B : 5 courbes. Les courbes de niveau sont d’autant plus rapprochées que la pente est forte.'
       }
     ],
     quiz: [
@@ -145,6 +150,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Quel type de contrainte tectonique provoque une faille inverse ?',
         solution: 'Une contrainte compressive (raccourcissement horizontal).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'On étudie le log simplifié d’un forage réalisé près de Bargny, où l’on exploite du calcaire pour fabriquer du ciment. Il traverse de haut en bas : sable (0 à 12 m), calcaire (12 à 47 m), marnes (47 à 60 m), argiles (60 à 90 m). Les couches sont horizontales et non perturbées.\n1) Calculer l’épaisseur du calcaire et de l’ensemble sédimentaire traversé.\n2) Quelle est la couche la plus ancienne ? Justifier par un principe de stratigraphie.\n3) Décrire la coupe géologique simplifiée.',
+        solution: '1) Calcaire : 47 − 12 = 35 m. Ensemble traversé : 90 m.\n2) Les argiles (60 à 90 m) sont les plus anciennes : d’après le principe de superposition, dans des couches non déformées, la couche la plus profonde est la plus ancienne.\n3) De haut en bas : sable de 12 m, calcaire de 35 m, marnes de 13 m, argiles de 30 m, toutes parallèles à la surface (couches horizontales).'
       }
     ],
     quiz: [
@@ -325,6 +335,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Pourquoi les roches sédimentaires sont-elles les seules à contenir abondamment des fossiles ?',
         solution: 'Parce qu’elles se forment en surface à basse température et pression, préservant coquilles et squelettes enfouis dans les strates.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Un élève prélève un morceau de roche blanchâtre dans une carrière près de Rufisque. Il verse dessus de l’acide chlorhydrique dilué : une vive effervescence se produit et le gaz trouble l’eau de chaux. La roche contient des fragments de coquilles. L’équation est : CaCO₃ + 2 H⁺ → Ca²⁺ + CO₂ + H₂O. On donne M(CaCO₃) = 100 g/mol et un volume molaire de 24 L/mol.\n1) Identifier le gaz et la nature de la roche.\n2) Calculer le volume de gaz libéré par 10 g de calcaire pur.\n3) Décrire comment une telle roche se forme en milieu marin.',
+        solution: '1) Le gaz est le dioxyde de carbone (il trouble l’eau de chaux) : la roche est un calcaire, roche sédimentaire riche en carbonate de calcium.\n2) 10 g = 0,1 mol de CaCO₃, qui libère 0,1 mol de CO₂, soit 2,4 L.\n3) Des organismes marins (coquilles, coraux) meurent, leurs débris s’accumulent au fond, se tassent et sont cimentés (diagenèse) : les sédiments deviennent une roche calcaire contenant des fossiles.'
       }
     ],
     quiz: [
@@ -416,6 +431,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Pourquoi les volcans à magma très riche en silice sont-ils les plus dangereux ?',
         solution: 'La silice rend le magma visqueux : les gaz s’accumulent sous pression et provoquent des explosions violentes et des nuées ardentes.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Deux échantillons sont étudiés. L’échantillon A, noir, provient des roches volcaniques de la presqu’île du Cap-Vert (Mamelles) : il présente des cristaux microscopiques et du verre. L’échantillon B, clair, provient du socle de la région de Kédougou : il est formé de cristaux visibles à l’œil nu, jointifs, de quartz, de feldspath et de mica.\n1) Donner la structure de chaque roche (microlitique ou grenue).\n2) Déduire où et comment chaque roche s’est refroidie.\n3) Citer le nom d’une roche possible pour chaque échantillon.',
+        solution: '1) A : structure microlitique (microlites dans un verre) ; B : structure grenue.\n2) A : refroidissement rapide, en surface (coulée de lave). B : refroidissement lent en profondeur, ce qui laisse le temps aux gros cristaux de se former (roche plutonique).\n3) A : basalte (roche volcanique). B : granite (roche plutonique).'
       }
     ],
     quiz: [
@@ -516,6 +536,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Qu’est-ce qui distingue la foliation du gneiss de la simple schistosité d’une ardoise ?',
         solution: 'La foliation montre une alternance de lits clairs (quartz/feldspaths) et de lits sombres (micas) avec recristallisation poussée.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'À Kédougou, on observe des roches formées à partir d’argiles sous l’effet de la température et de la pression : schiste (environ 300 °C), micaschiste (environ 500 °C) puis gneiss (environ 700 °C). On suppose que la température augmente de 30 °C par km de profondeur et on néglige la température en surface.\n1) Calculer la profondeur de formation de chaque roche.\n2) Qu’est-ce que le métamorphisme ? Comment le gneiss se distingue-t-il du granite ?\n3) À quoi voit-on que ces roches ont été enfouies puis ramenées à la surface ?',
+        solution: '1) Profondeur = température / 30 : schiste 300 / 30 = 10 km ; micaschiste 500 / 30 ≈ 17 km ; gneiss 700 / 30 ≈ 23 km.\n2) Le métamorphisme est la transformation à l’état solide d’une roche sous l’effet de la température et de la pression, sans fusion. Le gneiss est une roche à minéraux orientés en bandes (foliation), alors que le granite est une roche magmatique à cristaux sans orientation.\n3) Ces roches formées en profondeur affleurent à la surface : elles ont été remontées par les mouvements de la croûte puis dégagées par l’érosion.'
       }
     ],
     quiz: [
@@ -616,6 +641,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Un calcaire peut-il redevenir directement un sédiment sans devenir d’abord métamorphique ?',
         solution: 'Oui : par dissolution et érosion en surface, ses débris et ions alimentent de nouveaux dépôts sédimentaires.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Le granite du socle de Kédougou s’altère lentement. Les sables obtenus sont transportés par les cours d’eau vers le bassin sédimentaire, s’accumulent puis se transforment en grès. Enfouis plus profondément, les grès deviennent des quartzites. Si la température s’élève trop, la roche fond. On admet que l’érosion enlève 0,05 mm par an.\n1) Nommer chaque transformation (altération, transport, sédimentation, diagenèse, métamorphisme, fusion).\n2) Calculer l’épaisseur érodée en un million d’années.\n3) Pourquoi parle-t-on de cycle des roches ?',
+        solution: '1) Granite → sable : altération et érosion, puis transport et sédimentation ; sable → grès : diagenèse ; grès → quartzite : métamorphisme ; quartzite → magma : fusion, puis cristallisation qui redonne une roche magmatique.\n2) 0,05 mm × 10⁶ = 50 000 mm = 50 m.\n3) Une roche peut se transformer en roche d’un autre type, et le magma qui cristallise redonne des roches magmatiques : la matière est recyclée de façon continue.'
       }
     ],
     quiz: [
@@ -814,6 +844,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Un échantillon contenait initialement N₀ noyaux de Carbone 14 (T = 5 730 ans). Aujourd’hui il n’en reste que N₀/4. Quel est son âge ?',
         solution: '1/4 = (1/2)², donc 2 demi-vies : 2 × 5 730 = 11 460 ans.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Fadiouth est une île construite en grande partie avec des coquilles de mollusques (amas coquilliers) près de Joal. Un coquillage prélevé dans l’amas conserve 80 % de son carbone 14 initial. La période (demi-vie) du carbone 14 est de 5 730 ans. La loi de décroissance est N = N₀ × (1/2)^(t/T).\n1) Calculer l’âge du coquillage.\n2) Quelle serait la quantité restante après 11 460 ans ?\n3) Pourquoi la méthode du carbone 14 ne convient-elle pas pour dater un fossile de 50 millions d’années ?',
+        solution: '1) 0,8 = (1/2)^(t/T), donc t = T × ln(0,8) / ln(0,5) = 5 730 × 0,322 ≈ 1 845 ans.\n2) 11 460 ans = 2 périodes : il reste (1/2)² = 25 %.\n3) Après quelques dizaines de milliers d’années (environ 50 000 ans), il ne reste presque plus de carbone 14 : la mesure devient impossible. Il faut un autre radioélément, de plus grande période.'
       }
     ],
     quiz: [
@@ -925,6 +960,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Quelle différence fondamentale sépare un fossile stratigraphique d’un fossile de faciès ?',
         solution: 'Le fossile stratigraphique sert à dater une couche (existence brève) ; le fossile de faciès sert à reconstituer le milieu et le climat de dépôt.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Dans la région de Taïba, des roches phosphatées contiennent des dents de requin, des coquilles de mollusques marins et des restes de poissons. À une autre profondeur, on trouve des couches riches en grains de sable bien arrondis et des traces de racines.\n1) Quel paléoenvironnement les fossiles marins indiquent-ils ?\n2) Que suggère le passage des couches marines aux couches à racines ?\n3) Pourquoi dit-on que le présent permet d’interpréter le passé ?',
+        solution: '1) Un milieu marin chaud et peu profond, proche d’une côte : des animaux marins vivaient là et leurs restes se sont accumulés au fond de la mer.\n2) La mer s’est retirée (régression marine) et le milieu est devenu émergé, continental, avec une végétation.\n3) Le principe d’actualisme : les processus actuels (sédimentation en mer, érosion) sont supposés identiques à ceux du passé, ce qui permet de reconstituer les milieux anciens à partir des fossiles et des roches.'
       }
     ],
     quiz: [
@@ -1021,6 +1061,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Comparez épaisseur et densité de la croûte continentale et de la croûte océanique.',
         solution: 'Croûte continentale : épaisse (30-70 km), granitique, moins dense (2,7). Croûte océanique : mince (~7 km), basaltique, plus dense (2,9-3,0).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Un séisme est enregistré à la station de Mbour. Les ondes P (vitesse 8 km/s) arrivent 5 minutes avant les ondes S (vitesse 4 km/s). On suppose des vitesses constantes dans le manteau.\n1) Calculer la distance entre l’épicentre et la station.\n2) Pourquoi ne détecte-t-on pas d’ondes S de l’autre côté de la Terre ?\n3) Qu’est-ce que la discontinuité de Mohorovičić ?',
+        solution: '1) Δt = d (1/4 − 1/8) = d / 8 ; avec Δt = 300 s, d = 8 × 300 = 2 400 km.\n2) Les ondes S ne traversent pas les liquides : leur disparition montre que le noyau externe est liquide.\n3) C’est la limite entre la croûte et le manteau, où les ondes sismiques accélèrent brusquement (la vitesse des ondes P passe d’environ 6 à 8 km/s).'
       }
     ],
     quiz: [
@@ -1122,6 +1167,11 @@ export const LESSONS_1ERE_SVT_PART2 = [
         title: 'Exercice',
         statement: 'Quel phénomène explique la formation des Andes à l’ouest de l’Amérique du Sud, et celui de l’Himalaya ?',
         solution: 'Andes : subduction de la plaque océanique de Nazca sous la plaque sud-américaine. Himalaya : collision continentale entre l’Inde et l’Eurasie.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Le Sénégal est situé sur la plaque africaine, à l’est de la dorsale médio-atlantique. La distance entre Dakar et la côte brésilienne (Natal) est d’environ 3 000 km. L’Atlantique s’élargit de 2,5 cm par an.\n1) Calculer le temps nécessaire pour atteindre cette distance.\n2) Comment les anomalies magnétiques de part et d’autre de la dorsale confirment-elles l’expansion océanique ?\n3) Citer deux arguments en faveur de l’ancienne union entre l’Afrique et l’Amérique du Sud.',
+        solution: '1) 3 000 km = 3 × 10⁶ m ; temps = 3 × 10⁶ / 0,025 = 1,2 × 10⁸ ans, soit 120 millions d’années, du même ordre que l’ouverture de l’Atlantique (environ 130 millions d’années).\n2) Le basalte garde l’orientation du champ magnétique de l’époque de sa formation : les bandes d’anomalies sont symétriques de part et d’autre de la dorsale, ce qui montre que la lave se forme à l’axe et s’écarte de chaque côté.\n3) L’emboîtement des côtes, les fossiles et les formations géologiques identiques de part et d’autre de l’Atlantique.'
       }
     ],
     quiz: [

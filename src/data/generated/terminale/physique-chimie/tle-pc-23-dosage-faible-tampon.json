@@ -278,6 +278,18 @@
         "Dans $100\\text{ mL}$ d’eau pure : $[\\text{H}_3\\text{O}^+] = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH}$ chute de $7,0$ à $2,0$ ($-5,0$ unités !)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Préparer et tester une solution tampon",
+      "enonce": "Au laboratoire d'un lycée de Louga, on prépare une solution tampon en mélangeant $50{,}0\\text{ mL}$ d'acide éthanoïque à $0{,}10\\text{ mol.L}^{-1}$ et $50{,}0\\text{ mL}$ d'éthanoate de sodium à $0{,}10\\text{ mol.L}^{-1}$. On donne $\\text{p}K_a(\\text{CH}_3\\text{COOH}/\\text{CH}_3\\text{COO}^-) = 4{,}75$.\n1) Calculer le $\\text{pH}$ de cette solution et citer les propriétés d'une solution tampon.\n2) On ajoute $1{,}0\\text{ mL}$ d'acide chlorhydrique à $1{,}0\\text{ mol.L}^{-1}$ (volume supposé inchangé). Calculer le nouveau $\\text{pH}$.\n3) Quel serait le $\\text{pH}$ si l'on ajoutait la même quantité d'acide à $100\\text{ mL}$ d'eau pure ?",
+      "corrige_etapes": [
+        "1) Les quantités sont égales : $n(\\text{acide}) = n(\\text{base}) = 5{,}0 \\times 10^{-3}\\text{ mol}$, donc $\\text{pH} = \\text{p}K_a + \\log\\frac{n(\\text{base})}{n(\\text{acide})} = 4{,}75$. Une solution tampon voit son $\\text{pH}$ varier très peu par ajout modéré d'acide ou de base, ou par dilution.",
+        "2) L'acide ajouté contient $1{,}0 \\times 10^{-3}\\text{ mol}$ d'ions $\\text{H}_3\\text{O}^+$, qui réagissent totalement avec la base : $n(\\text{base}) = 4{,}0 \\times 10^{-3}\\text{ mol}$ et $n(\\text{acide}) = 6{,}0 \\times 10^{-3}\\text{ mol}$. Donc $\\text{pH} = 4{,}75 + \\log\\frac{4{,}0}{6{,}0} \\approx 4{,}57$ : le $\\text{pH}$ n'a baissé que de $0{,}18$ unité.",
+        "3) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = \\frac{1{,}0 \\times 10^{-3}}{0{,}101} \\approx 9{,}9 \\times 10^{-3}\\text{ mol.L}^{-1}$, soit $\\text{pH} \\approx 2{,}0$ : la variation est de plus de $5$ unités, ce qui montre l'intérêt du tampon."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

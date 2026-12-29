@@ -84,5 +84,6 @@ describe('computeCatalogStats', () => {
     const stats = compute(INITIAL_LESSONS, ANNALES_PAPERS);
     expect(stats.cours).toBeGreaterThan(100);
     expect(stats.annales).toBe(stats.bfem + stats.bac);
-  });
+    // Charge toute la base de leçons et d'annales (plusieurs Mo) : lent sur un serveur de CI.
+  }, 60_000);
 });

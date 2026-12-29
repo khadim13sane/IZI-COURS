@@ -267,6 +267,18 @@
       "enonce": "Dans certaines pratiques traditionnelles, on hésite parfois à donner le colostrum au nouveau-né ou on lui donne de l’eau dès les premiers jours.\n1. À partir de la composition du colostrum, montrez pourquoi il est indispensable de le donner dès la première heure.\n2. Donnez deux arguments scientifiques justifiant l’allaitement maternel exclusif jusqu’à 6 mois.",
       "corrige": "1. Le **colostrum** est extrêmement riche en **anticorps IgA**, en globules blancs, en protéines et en vitamine A : il protège immédiatement le tube digestif du nouveau-né contre les microbes (véritable premier vaccin) et facilite l’expulsion du méconium.\n2. Deux arguments : (a) le lait maternel contient **87 % d’eau**, ce qui hydrate totalement le nourrisson sans risque de contamination hydrique (diarrhées) même par forte chaleur ; (b) il apporte tous les nutriments (acides gras essentiels, lactose, anticorps) dans des proportions parfaitement adaptées à la croissance cérébrale et immunitaire jusqu’à 6 mois.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "L'allaitement : succion, prolactine et ocytocine",
+      "enonce": "À Kaolack, une mère allaite son nouveau-né. Elle remarque que le lait coule quand le bébé tète, ou même quand elle l'entend pleurer. Le médecin lui recommande l'allaitement exclusif jusqu'à six mois et lui explique que la succion déclenche la sécrétion de deux hormones hypophysaires.\n1) Citer les deux hormones et leur rôle respectif.\n2) Décrire la boucle neuroendocrinienne déclenchée par la succion.\n3) Expliquer pourquoi l'allaitement fréquent retarde le retour des cycles sans constituer une méthode de contraception sûre.",
+      "corrige_etapes": [
+        "1) La prolactine (hypophyse antérieure) stimule la production de lait par les cellules des glandes mammaires. L'ocytocine (libérée par l'hypophyse postérieure) provoque la contraction des cellules entourant les canaux : c'est l'éjection du lait.",
+        "2) La succion stimule les récepteurs du mamelon ; des influx nerveux gagnent l'hypothalamus, qui commande la libération de prolactine et d'ocytocine. Plus l'enfant tète, plus ces hormones sont sécrétées : la production de lait s'adapte à la demande.",
+        "3) La succion fréquente maintient des taux élevés de prolactine, qui freinent la sécrétion hypothalamique de GnRH et donc de FSH et LH : l'ovulation est retardée. Cet effet varie selon les femmes et diminue quand les tétées s'espacent, une ovulation pouvant survenir avant le retour des règles : ce n'est pas une contraception sûre."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
