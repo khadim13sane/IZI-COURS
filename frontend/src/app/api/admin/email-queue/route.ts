@@ -124,6 +124,18 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     const nextCursor =
       hasMore && last ? encodeCursor({ createdAt: last.createdAt, id: last.id }) : null;
 
-    return NextResponse.json({ items, nextCursor }, { headers: { 'x-request-id': ctx.requestId } });
+    // Compteurs par statut sur toute la file (la purge quotidienne borne sa taille).
+    const grouped = await prisma.emailJob.groupBy({ by: ['status'], _count: { _all: true } });
+    const counts: Record<EmailJobStatus, number> = { PENDING: 0, SENT: 0, FAILED: 0, DEAD: 0 };
+    for (const g of grouped) {
+      if (VALID_STATUSES.has(g.status as EmailJobStatus)) {
+        counts[g.status as EmailJobStatus] = g._count._all;
+      }
+    }
+
+    return NextResponse.json(
+      { items, nextCursor, counts },
+      { headers: { 'x-request-id': ctx.requestId } },
+    );
   });
 }

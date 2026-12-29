@@ -20,6 +20,9 @@ import {
   updateAdminSubscription,
   reconcileAdminSubscription,
   fetchAdminEmailQueue,
+  fetchAdminAnnouncements,
+  saveAdminAnnouncement,
+  retryAdminEmail,
   adminErrorMessage,
   fetchCloudAdminStats,
   saveCloudFeaturedItem
@@ -34,13 +37,17 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'emails']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
 const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
 const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
+let adminEmailStatus = '';
+let adminEmailCounts = null;
+let adminAnnouncements = [];
+let adminAnnouncementEditing = null;
 let adminPayFilters = { status: '', plan: '', days: '' };
 let adminPayKpis = null;
 let adminCatalogFilter = { classId: '', subjectId: '' };
@@ -185,6 +192,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'announcements' ? 'is-active' : ''}" data-admin-tab="announcements">Annonces</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
 
@@ -580,6 +588,15 @@ function renderRemoteTabShell() {
         ${sel('status', 'Statut', PAY_STATUS_FILTERS)}${sel('plan', 'Formule', PAY_PLAN_FILTERS)}${sel('days', 'Période', PAY_DAYS_FILTERS)}
         ${canExport ? '<button type="button" class="btn btn-outline btn-sm" id="admin-pay-export">Exporter en CSV</button>' : ''}
       </div>`;
+  } else if (activeAdminTab === 'emails') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label for="admin-email-status">Statut</label>
+        <select id="admin-email-status" class="select" style="max-width:220px;">
+          <option value="">Tous</option>
+          ${Object.entries(EMAIL_STATUS_LABELS).map(([value, label]) => `<option value="${value}" ${adminEmailStatus === value ? 'selected' : ''}>${label}</option>`).join('')}
+        </select>
+      </div>`;
   } else if (activeAdminTab === 'passes') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -722,6 +739,56 @@ function renderReportsPanel(items) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
+const ANN_AUDIENCE_LABELS = { ALL: 'Tous les élèves', PASS: 'Avec Pass', NOPASS: 'Sans Pass' };
+
+function toLocalInput(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+
+function annStatus(a, now = Date.now()) {
+  if (!a.isActive) return ['Désactivée', 'badge-coral'];
+  if (new Date(a.startsAt).getTime() > now) return ['Programmée', 'badge-indigo'];
+  if (a.endsAt && new Date(a.endsAt).getTime() <= now) return ['Terminée', 'badge-coral'];
+  return ['En cours', 'badge-success'];
+}
+
+function renderAnnouncementsPanel(items) {
+  const e = adminAnnouncementEditing;
+  const form = `<form id="admin-ann-form" class="stack-sm card" style="padding:1rem;margin-bottom:1rem;" novalidate>
+    <strong>${e ? 'Modifier l’annonce' : 'Nouvelle annonce'}</strong>
+    <label>Titre (80 caractères max.)<input class="input" name="title" maxlength="80" required value="${escapeHtml(e?.title || '')}"></label>
+    <label>Message (300 caractères max.)<textarea class="input" name="message" maxlength="300" rows="3" required>${escapeHtml(e?.message || '')}</textarea></label>
+    <label>Lien facultatif (#/pass ou https://…)<input class="input" name="linkUrl" maxlength="300" value="${escapeHtml(e?.linkUrl || '')}"></label>
+    <div class="cluster">
+      <label>Public<select class="select" name="audience">${Object.entries(ANN_AUDIENCE_LABELS).map(([v, l]) => `<option value="${v}" ${(e?.audience || 'ALL') === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label>Début<input class="input" type="datetime-local" name="startsAt" value="${toLocalInput(e?.startsAt)}"></label>
+      <label>Fin (facultatif)<input class="input" type="datetime-local" name="endsAt" value="${toLocalInput(e?.endsAt)}"></label>
+    </div>
+    <label class="cluster" style="align-items:center;"><input type="checkbox" name="isActive" ${e ? (e.isActive ? 'checked' : '') : 'checked'}> Active</label>
+    <div class="cluster"><button type="submit" class="btn btn-primary btn-sm">${e ? 'Enregistrer' : 'Publier'}</button>${e ? '<button type="button" class="btn btn-outline btn-sm" data-ann-cancel>Annuler</button>' : ''}</div>
+  </form>`;
+  const rows = items
+    .map((a) => {
+      const [label, tone] = annStatus(a);
+      return `<tr>
+        <td><strong>${escapeHtml(a.title)}</strong><br><span class="muted" style="font-size:0.85rem;">${escapeHtml(String(a.message).slice(0, 160))}</span></td>
+        <td>${escapeHtml(ANN_AUDIENCE_LABELS[a.audience] || a.audience)}</td>
+        <td><span class="badge ${tone}">${label}</span></td>
+        <td>${formatAdminDate(a.startsAt)}${a.endsAt ? `<br>→ ${formatAdminDate(a.endsAt)}` : ''}</td>
+        <td><button type="button" class="btn btn-outline btn-sm" data-ann-edit="${escapeHtml(a.id)}">Modifier</button>
+          <button type="button" class="btn btn-outline btn-sm" data-ann-toggle="${escapeHtml(a.id)}">${a.isActive ? 'Désactiver' : 'Activer'}</button></td>
+      </tr>`;
+    })
+    .join('');
+  const table = items.length
+    ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Annonce</th><th>Public</th><th>État</th><th>Période</th><th>Actions</th></tr></thead><tbody>${rows}</tbody></table></div>`
+    : '<p class="muted">Aucune annonce.</p>';
+  return `${form}${table}<p class="muted" style="font-size:0.85rem;">Le bandeau s’affiche sur l’accueil de Daraji (3 annonces au plus). L’élève peut le fermer. Les annonces ne sont pas supprimées : désactive-les.</p>`;
+}
+
 const AI_PROVIDER_LABELS = { gemini: 'Gemini', openai: 'OpenAI' };
 
 function renderAssistantPanel(data) {
@@ -836,8 +903,14 @@ function renderPricingPanel(data) {
       <tbody>${rows}</tbody></table></div>${hist}`;
 }
 
+function renderEmailCounts() {
+  if (!adminEmailCounts) return '';
+  const c = adminEmailCounts;
+  return `<p><strong>${c.SENT}</strong> envoyé(s) · <strong>${c.PENDING}</strong> en attente · <strong>${c.FAILED}</strong> en échec (réessai automatique) · <strong>${c.DEAD}</strong> abandonné(s)</p>`;
+}
+
 function renderEmailsTable(items) {
-  if (!items.length) return '<p class="muted">Aucun email dans la file.</p>';
+  if (!items.length) return `${renderEmailCounts()}<p class="muted">Aucun email pour ce filtre.</p>`;
   const rows = items
     .map(
       (job) => `<tr>
@@ -847,11 +920,12 @@ function renderEmailsTable(items) {
         <td>${Number(job.attempts) || 0}</td>
         <td>${formatAdminDate(job.sentAt || job.createdAt)}</td>
         <td>${job.lastError ? `<span class="muted" style="font-size:0.8rem;">${escapeHtml(String(job.lastError).slice(0, 160))}</span>` : '—'}</td>
+        <td>${job.status === 'DEAD' ? `<button type="button" class="btn btn-outline btn-sm" data-email-retry="${escapeHtml(job.id)}">Relancer</button>` : '—'}</td>
       </tr>`
     )
     .join('');
-  return `<div class="table-wrap"><table class="data-table">
-    <thead><tr><th>Destinataire</th><th>Objet</th><th>Statut</th><th>Essais</th><th>Date</th><th>Erreur</th></tr></thead>
+  return `${renderEmailCounts()}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Destinataire</th><th>Objet</th><th>Statut</th><th>Essais</th><th>Date</th><th>Erreur</th><th></th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
@@ -860,7 +934,7 @@ function fetchRemotePage(cursor) {
   if (activeAdminTab === 'reports') return fetchAdminReports({ cursor, status: adminReportStatus });
   if (activeAdminTab === 'payments') return fetchAdminPayments({ cursor, ...adminPayFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
-  return fetchAdminEmailQueue({ cursor });
+  return fetchAdminEmailQueue({ cursor, status: adminEmailStatus });
 }
 
 function paintRemotePanel(panel) {
@@ -894,6 +968,13 @@ async function loadRemotePanel(container, { append = false } = {}) {
     panel.innerHTML = priced.ok ? renderPricingPanel(priced.data) : `<p class="muted">${escapeHtml(adminErrorMessage(priced))}</p>`;
     return;
   }
+  if (tab === 'announcements') {
+    const res = await fetchAdminAnnouncements();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    if (res.ok) adminAnnouncements = Array.isArray(res.data?.items) ? res.data.items : [];
+    panel.innerHTML = res.ok ? renderAnnouncementsPanel(adminAnnouncements) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
   if (tab === 'assistant') {
     const res = await fetchAdminAssistant();
     if (tab !== activeAdminTab || !panel.isConnected) return;
@@ -910,6 +991,7 @@ async function loadRemotePanel(container, { append = false } = {}) {
   remoteItems = append ? remoteItems.concat(items) : items;
   remoteCursor = result.data?.nextCursor || null;
   if (tab === 'payments' && result.data?.kpis) adminPayKpis = result.data.kpis;
+  if (tab === 'emails' && result.data?.counts) adminEmailCounts = result.data.counts;
   if (tab === 'reports') adminReportOpenCount = Number.isFinite(result.data?.openCount) ? result.data.openCount : null;
   paintRemotePanel(panel);
 }
@@ -975,12 +1057,79 @@ function bindRemoteAdminPanel(container) {
     loadRemotePanel(container);
   });
 
+  container.querySelector('#admin-email-status')?.addEventListener('change', (e) => {
+    adminEmailStatus = e.target.value;
+    loadRemotePanel(container);
+  });
+  panel.addEventListener('submit', async (e) => {
+    const form = e.target instanceof Element ? e.target.closest('#admin-ann-form') : null;
+    if (!form) return;
+    e.preventDefault();
+    const f = new FormData(form);
+    const iso = (v) => (v ? new Date(String(v)).toISOString() : null);
+    const payload = {
+      title: String(f.get('title') || '').trim(),
+      message: String(f.get('message') || '').trim(),
+      linkUrl: String(f.get('linkUrl') || '').trim() || null,
+      audience: String(f.get('audience') || 'ALL'),
+      endsAt: iso(f.get('endsAt')),
+      isActive: f.get('isActive') === 'on'
+    };
+    const start = iso(f.get('startsAt'));
+    if (start) payload.startsAt = start;
+    if (!payload.title || !payload.message) {
+      showToast('Titre et message obligatoires.');
+      return;
+    }
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const res = await saveAdminAnnouncement(adminAnnouncementEditing?.id || '', payload);
+    if (btn) btn.disabled = false;
+    if (!res.ok) {
+      showToast(adminErrorMessage(res));
+      return;
+    }
+    showToast(adminAnnouncementEditing ? 'Annonce modifiée.' : 'Annonce publiée.');
+    adminAnnouncementEditing = null;
+    loadRemotePanel(container);
+  });
+
   panel.addEventListener('click', async (e) => {
     const target = e.target instanceof Element ? e.target : null;
     if (!target) return;
     if (target.closest('#admin-remote-more')) {
       target.closest('#admin-remote-more').disabled = true;
       loadRemotePanel(container, { append: true });
+      return;
+    }
+    const retryBtn = target.closest('[data-email-retry]');
+    if (retryBtn) {
+      if (!window.confirm('Relancer cet email abandonné ? Il sera renvoyé au destinataire.')) return;
+      retryBtn.disabled = true;
+      const res = await retryAdminEmail(retryBtn.dataset.emailRetry);
+      showToast(res.ok ? 'Email remis en file.' : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const annEdit = target.closest('[data-ann-edit]');
+    if (annEdit) {
+      adminAnnouncementEditing = adminAnnouncements.find((a) => a.id === annEdit.dataset.annEdit) || null;
+      loadRemotePanel(container);
+      return;
+    }
+    if (target.closest('[data-ann-cancel]')) {
+      adminAnnouncementEditing = null;
+      loadRemotePanel(container);
+      return;
+    }
+    const annToggle = target.closest('[data-ann-toggle]');
+    if (annToggle) {
+      const item = adminAnnouncements.find((a) => a.id === annToggle.dataset.annToggle);
+      if (!item) return;
+      annToggle.disabled = true;
+      const res = await saveAdminAnnouncement(item.id, { isActive: !item.isActive });
+      showToast(res.ok ? (item.isActive ? 'Annonce désactivée.' : 'Annonce activée.') : adminErrorMessage(res));
+      loadRemotePanel(container);
       return;
     }
     const aiBtn = target.closest('[data-assistant-set]');

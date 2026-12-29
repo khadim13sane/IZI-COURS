@@ -500,6 +500,8 @@ const ADMIN_ERROR_MESSAGES = {
   PLAN_CHANGED: 'Un autre administrateur a modifié ce tarif. Recharge l’onglet puis recommence.',
   VALIDATION_FAILED: 'Valeur refusée : prix de 100 à 1 000 000 F, durée de 1 à 730 jours.',
   NOT_FOUND: 'Introuvable.',
+  EMAIL_NOT_CONFIGURED: 'L’envoi d’emails n’est pas configuré sur le serveur.',
+  NOT_RETRYABLE: 'Seuls les emails abandonnés peuvent être relancés.',
   AUDIT_FAILED: 'L’export n’a pas pu être enregistré dans le journal : rien n’a été exporté.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
@@ -510,11 +512,13 @@ function adminResult(res) {
   let error = typeof res.data?.error === 'string' ? res.data.error : 'REQUEST_FAILED';
   if (res.status === 403 && !ADMIN_ERROR_MESSAGES[error]) error = 'ADMIN_REQUIRED';
   if (res.status === 429) error = 'RATE_LIMITED';
-  return { ok: false, status: res.status, error };
+  const message = typeof res.data?.message === 'string' ? res.data.message : '';
+  return { ok: false, status: res.status, error, message };
 }
 
 /** Message en français pour un résultat d'administration en échec. */
 export function adminErrorMessage(result) {
+  if (result?.error === 'VALIDATION_FAILED' && result.message) return result.message;
   return ADMIN_ERROR_MESSAGES[result?.error] || 'L’action a échoué. Réessaie.';
 }
 
@@ -569,6 +573,32 @@ export async function sendContentReport({ kind, targetId, targetLabel, message }
 /** Signalements à traiter. status : NEW | IN_PROGRESS | FIXED (vide = tous). */
 export async function fetchAdminReports({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/reports${adminQuery({ cursor, status })}`));
+}
+
+/** Annonces en cours pour le visiteur (bandeau de l'accueil). Jamais d'erreur visible : liste vide. */
+export async function fetchAnnouncements() {
+  const res = await apiFetch('/api/daraji/announcements');
+  return res.ok && Array.isArray(res.data?.items) ? res.data.items : [];
+}
+
+export async function fetchAdminAnnouncements() {
+  return adminResult(await apiFetch('/api/admin/announcements'));
+}
+
+/** Crée (id vide) ou modifie une annonce. */
+export async function saveAdminAnnouncement(id, payload) {
+  return adminResult(
+    await apiFetch(id ? `/api/admin/announcements/${encodeURIComponent(id)}` : '/api/admin/announcements', {
+      method: id ? 'PATCH' : 'POST',
+      body: payload
+    })
+  );
+}
+
+/** Relance un email abandonné (DEAD). */
+export async function retryAdminEmail(id) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(await apiFetch(`/api/admin/email-queue/${encodeURIComponent(id)}/retry`, { method: 'POST', body: {} }));
 }
 
 /** Usage de l'Assistant (compteurs seulement), fournisseur configuré et interrupteur. */
