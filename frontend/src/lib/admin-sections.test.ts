@@ -1,4 +1,5 @@
 // Sections et sous-onglets de l'administration (src/lib/adminSections.js, côté Daraji).
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { describe, expect, it } from 'vitest';
@@ -93,5 +94,19 @@ describe('sectionOfTab / normalizeTab / defaultTabOf', () => {
     expect(m.defaultTabOf('content')).toBe('catalog');
     expect(m.defaultTabOf('settings')).toBe('settings');
     expect(m.defaultTabOf('nimporte')).toBe('overview');
+  });
+});
+
+describe('adminView.js garde toutes ses fonctions', () => {
+  const view = readFileSync(join(process.cwd(), '..', 'src/views/adminView.js'), 'utf8');
+
+  it('utilise la coque à sections', () => {
+    expect(view).toContain('data-admin-section');
+    expect(view).toContain("from '../lib/adminSections.js'");
+  });
+
+  it.each(EXISTING_TABS)('le panneau « %s » est toujours géré par adminView.js', (tab) => {
+    const handled = view.includes(`activeAdminTab === '${tab}'`) || view.includes(`'${tab}'`);
+    expect(handled).toBe(true);
   });
 });

@@ -34,16 +34,17 @@ import {
   saveCloudFeaturedItem
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
+import { ADMIN_SECTIONS, sectionOfTab, normalizeTab, defaultTabOf } from '../lib/adminSections.js';
 import { computeCatalogStats } from '../lib/catalogStats.js';
 import { INITIAL_LESSONS } from '../data/lessons.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 
-let activeAdminTab = 'lessons';
+let activeAdminTab = 'overview';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings', 'promos']);
+const REMOTE_TABS = new Set(['overview', 'catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings', 'promos']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
@@ -156,6 +157,8 @@ export function renderAdminView(store) {
     `;
   }
 
+  activeAdminTab = normalizeTab(activeAdminTab);
+  const section = ADMIN_SECTIONS.find((x) => x.id === sectionOfTab(activeAdminTab)) || ADMIN_SECTIONS[0];
   const state = store.getState();
   const categories = store.getCategories();
   const editingLesson = editingLessonId ? store.getLessonById(editingLessonId) : null;
@@ -164,47 +167,40 @@ export function renderAdminView(store) {
     <div class="container">
       ${renderBreadcrumb([{ label: 'Accueil', href: '#/' }, { label: 'Administration' }])}
 
-      <section class="section" style="padding-top:0.75rem;">
-        <div class="section-header section-header-row">
-          <div>
-            <h1>Tableau de bord Admin</h1>
-            <p class="muted">Gère les classes, matières, leçons, quiz et « À la une ». Avec « Tout débloquer : ON », tous les corrigés de TD, annales de dissertation et quotas IA sont accessibles sans restriction.</p>
-          </div>
-          <div class="cluster">
-            <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm">
-              Tout débloquer : ${isAdminUnlockAll() ? 'ON' : 'OFF'}
-            </button>
-            <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser l’aperçu</button>
-          </div>
-        </div>
+      <section class="section adm-section">
+        <div class="adm-shell">
+          <nav class="adm-nav" aria-label="Sections d'administration">
+            ${ADMIN_SECTIONS.map(
+              (item) => `<button type="button" class="adm-nav-btn ${item.id === section.id ? 'is-active' : ''}" data-admin-section="${item.id}" ${item.id === section.id ? 'aria-current="page"' : ''}>${escapeHtml(item.label)}</button>`
+            ).join('')}
+          </nav>
+          <div class="adm-main">
+            <header class="adm-head">
+              <div>
+                <div class="adm-crumb">Administration / ${escapeHtml(section.label)}</div>
+                <h1>${escapeHtml(section.label)}</h1>
+                <p class="muted">${escapeHtml(section.subtitle)}</p>
+              </div>
+              <div class="cluster">
+                <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm" title="Ouvre tous les corrigés de TD, annales de dissertation et quotas IA dans ton navigateur">
+                  Tout débloquer : ${isAdminUnlockAll() ? 'ON' : 'OFF'}
+                </button>
+                <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser l’aperçu</button>
+              </div>
+            </header>
 
-        <div class="card card-lavender" id="admin-cloud-stats-bar" style="margin-bottom:1rem;padding:0.85rem 1rem;">
-          <div class="cluster" style="justify-content:space-between;flex-wrap:wrap;gap:0.65rem;">
-            <span class="badge badge-violet">Base en ligne</span>
-            <span class="muted" id="admin-cloud-stats-text" style="font-size:0.86rem;">
-              Chargement des statistiques...
-            </span>
-          </div>
-        </div>
+            <div class="adm-statsbar" id="admin-cloud-stats-bar">
+              <span class="badge badge-violet">Base en ligne</span>
+              <span class="muted" id="admin-cloud-stats-text">Chargement des statistiques...</span>
+            </div>
 
-        <div class="tabs" role="tablist" aria-label="Sections d'administration">
-          <button type="button" class="tab-btn ${activeAdminTab === 'lessons' ? 'is-active' : ''}" data-admin-tab="lessons">Leçons &amp; Documents</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'quiz' ? 'is-active' : ''}" data-admin-tab="quiz">Quiz</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'featured' ? 'is-active' : ''}" data-admin-tab="featured">À la une</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'catalog' ? 'is-active' : ''}" data-admin-tab="catalog">Catalogue</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'reports' ? 'is-active' : ''}" data-admin-tab="reports">Signalements</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'promos' ? 'is-active' : ''}" data-admin-tab="promos">Codes promo</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'announcements' ? 'is-active' : ''}" data-admin-tab="announcements">Annonces</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'audit' ? 'is-active' : ''}" data-admin-tab="audit">Audit</button>
-          <button type="button" class="tab-btn ${activeAdminTab === 'settings' ? 'is-active' : ''}" data-admin-tab="settings">Paramètres</button>
-        </div>
+            ${
+              section.tabs.length > 1
+                ? `<div class="adm-subtabs" role="tablist" aria-label="Rubriques de ${escapeHtml(section.label)}">
+              ${section.tabs.map((t) => `<button type="button" role="tab" aria-selected="${t.tab === activeAdminTab}" class="adm-subtab ${t.tab === activeAdminTab ? 'is-active' : ''}" data-admin-tab="${t.tab}">${escapeHtml(t.label)}</button>`).join('')}
+            </div>`
+                : ''
+            }
 
         ${
           activeAdminTab === 'lessons'
@@ -453,6 +449,8 @@ export function renderAdminView(store) {
             : ''
         }
         ${REMOTE_TABS.has(activeAdminTab) ? renderRemoteTabShell() : ''}
+          </div>
+        </div>
       </section>
     </div>
   `;
@@ -631,6 +629,9 @@ function renderRemoteTabShell() {
             .join('')}
         </select>
       </div>`;
+  }
+  if (activeAdminTab === 'overview') {
+    return '<div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>';
   }
   return `
     <div class="card stack-sm" id="admin-remote-card">
@@ -1084,6 +1085,10 @@ async function loadRemotePanel(container, { append = false } = {}) {
   if (!panel) return;
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  if (tab === 'overview') {
+    panel.innerHTML = '<p class="muted">Vue d’ensemble en préparation.</p>';
+    return;
+  }
   if (tab === 'catalog') {
     panel.innerHTML = renderCatalogPanel();
     return;
@@ -1462,6 +1467,13 @@ export function bindAdminView(container, store, rerender) {
   });
 
   bindRemoteAdminPanel(container);
+
+  container.querySelectorAll('[data-admin-section]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeAdminTab = defaultTabOf(btn.dataset.adminSection);
+      rerender();
+    });
+  });
 
   container.querySelectorAll('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
