@@ -9,6 +9,9 @@ import {
   fetchAdminPayments,
   fetchAdminReports,
   fetchAdminAssistant,
+  fetchAdminAudit,
+  fetchAdminSettings,
+  saveAdminSettings,
   setAdminAssistantEnabled,
   updateAdminReport,
   downloadAdminPaymentsCsv,
@@ -37,7 +40,7 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
@@ -45,6 +48,7 @@ const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['exp
 const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
 let adminEmailStatus = '';
+let adminAuditFilters = { action: '', days: '' };
 let adminEmailCounts = null;
 let adminAnnouncements = [];
 let adminAnnouncementEditing = null;
@@ -194,6 +198,8 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'announcements' ? 'is-active' : ''}" data-admin-tab="announcements">Annonces</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'audit' ? 'is-active' : ''}" data-admin-tab="audit">Audit</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'settings' ? 'is-active' : ''}" data-admin-tab="settings">Paramètres</button>
         </div>
 
         ${
@@ -588,6 +594,19 @@ function renderRemoteTabShell() {
         ${sel('status', 'Statut', PAY_STATUS_FILTERS)}${sel('plan', 'Formule', PAY_PLAN_FILTERS)}${sel('days', 'Période', PAY_DAYS_FILTERS)}
         ${canExport ? '<button type="button" class="btn btn-outline btn-sm" id="admin-pay-export">Exporter en CSV</button>' : ''}
       </div>`;
+  } else if (activeAdminTab === 'audit') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label>Action
+          <select class="select" data-audit-filter="action" style="max-width:260px;">
+            <option value="">Toutes</option>
+            ${Object.entries(AUDIT_ACTION_LABELS).map(([value, label]) => `<option value="${value}" ${adminAuditFilters.action === value ? 'selected' : ''}>${label}</option>`).join('')}
+          </select></label>
+        <label>Période
+          <select class="select" data-audit-filter="days" style="max-width:190px;">
+            ${[['', 'Tout'], ['1', '24 heures'], ['7', '7 jours'], ['30', '30 jours']].map(([value, label]) => `<option value="${value}" ${adminAuditFilters.days === value ? 'selected' : ''}>${label}</option>`).join('')}
+          </select></label>
+      </div>`;
   } else if (activeAdminTab === 'emails') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -614,6 +633,55 @@ function renderRemoteTabShell() {
       ${toolbar}
       <div id="admin-remote-panel" aria-live="polite"><p class="muted">Chargement...</p></div>
     </div>`;
+}
+
+const AUDIT_ACTION_LABELS = {
+  'user.role_change': 'Changement de rôle',
+  'user.suspend': 'Compte suspendu',
+  'user.restore': 'Compte réactivé',
+  'subscription.manual_activate': 'Pass activé à la main',
+  'subscription.reconcile': 'Paiement rapproché',
+  'pricing.update': 'Tarif modifié',
+  'payments.export': 'Export des paiements',
+  'assistant.toggle': 'Assistant suspendu / rétabli',
+  'report.update': 'Signalement traité',
+  'announcement.create': 'Annonce créée',
+  'announcement.update': 'Annonce modifiée',
+  'email.retry': 'Email relancé',
+  'settings.update': 'Paramètres modifiés',
+  'withdrawal.cancel': 'Retrait annulé'
+};
+
+function renderAuditPanel(items) {
+  if (!items.length) return '<p class="muted">Aucune action enregistrée pour ce filtre.</p>';
+  const rows = items
+    .map((a) => {
+      const target = [a.targetType, a.targetId ? String(a.targetId).slice(0, 12) : ''].filter(Boolean).join(' · ');
+      const meta = a.metadata && Object.keys(a.metadata).length ? JSON.stringify(a.metadata, null, 2) : '';
+      return `<tr>
+        <td>${formatAdminDate(a.createdAt)}</td>
+        <td>${escapeHtml(a.actorEmail || 'Compte supprimé')}</td>
+        <td><strong>${escapeHtml(AUDIT_ACTION_LABELS[a.action] || a.action)}</strong><br><span class="muted" style="font-size:0.8rem;">${escapeHtml(a.action)}</span></td>
+        <td>${escapeHtml(target || '—')}</td>
+        <td>${meta ? `<details><summary>Voir</summary><pre style="white-space:pre-wrap;font-size:0.78rem;max-width:340px;overflow:auto;">${escapeHtml(meta)}</pre></details>` : '—'}</td>
+      </tr>`;
+    })
+    .join('');
+  return `<div class="table-wrap"><table class="data-table"><thead><tr><th>Date</th><th>Administrateur</th><th>Action</th><th>Cible</th><th>Détail</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="muted" style="font-size:0.85rem;">Lecture seule. Le journal conserve les actions faites depuis l’administration ; il n’a pas de bouton de suppression.</p>`;
+}
+
+function renderSettingsPanel(data) {
+  const ro = data.canEdit ? '' : 'disabled';
+  return `<form id="admin-settings-form" class="stack-sm" novalidate ${data.maintenance ? 'data-was-maintenance="1"' : ''}>
+    <label class="cluster" style="align-items:center;"><input type="checkbox" name="maintenance" ${data.maintenance ? 'checked' : ''} ${ro}> <strong>Mode maintenance</strong></label>
+    <p class="muted" style="margin:0;font-size:0.85rem;">Quand il est activé, les élèves voient un écran d’attente sur Daraji. Les administrateurs gardent l’accès. Il masque l’interface, il ne coupe pas le serveur.</p>
+    <label>Email de support<input class="input" type="email" name="supportEmail" maxlength="120" value="${escapeHtml(data.supportEmail || '')}" ${ro}></label>
+    <label>Lien des conditions d’utilisation (#/… ou https://…)<input class="input" name="cguUrl" maxlength="300" value="${escapeHtml(data.cguUrl || '')}" ${ro}></label>
+    <label>Lien de la politique de confidentialité (#/… ou https://…)<input class="input" name="privacyUrl" maxlength="300" value="${escapeHtml(data.privacyUrl || '')}" ${ro}></label>
+    ${data.canEdit ? '<div class="cluster"><button type="submit" class="btn btn-primary btn-sm">Enregistrer</button></div>' : '<p class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut modifier les paramètres.</p>'}
+    <p class="muted" style="font-size:0.85rem;">Un champ laissé vide n’affiche rien sur Daraji. Chaque modification est enregistrée dans l’onglet Audit.</p>
+  </form>`;
 }
 
 function renderUsersTable(items) {
@@ -934,6 +1002,7 @@ function fetchRemotePage(cursor) {
   if (activeAdminTab === 'reports') return fetchAdminReports({ cursor, status: adminReportStatus });
   if (activeAdminTab === 'payments') return fetchAdminPayments({ cursor, ...adminPayFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
+  if (activeAdminTab === 'audit') return fetchAdminAudit({ cursor, ...adminAuditFilters });
   return fetchAdminEmailQueue({ cursor, status: adminEmailStatus });
 }
 
@@ -945,6 +1014,8 @@ function paintRemotePanel(panel) {
         ? renderReportsPanel(remoteItems)
       : activeAdminTab === 'payments'
         ? renderPaymentsPanel(remoteItems)
+        : activeAdminTab === 'audit'
+        ? renderAuditPanel(remoteItems)
         : activeAdminTab === 'passes'
         ? renderPassesTable(remoteItems)
         : renderEmailsTable(remoteItems);
@@ -973,6 +1044,12 @@ async function loadRemotePanel(container, { append = false } = {}) {
     if (tab !== activeAdminTab || !panel.isConnected) return;
     if (res.ok) adminAnnouncements = Array.isArray(res.data?.items) ? res.data.items : [];
     panel.innerHTML = res.ok ? renderAnnouncementsPanel(adminAnnouncements) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
+  if (tab === 'settings') {
+    const res = await fetchAdminSettings();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderSettingsPanel(res.data) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
     return;
   }
   if (tab === 'assistant') {
@@ -1057,6 +1134,30 @@ function bindRemoteAdminPanel(container) {
     loadRemotePanel(container);
   });
 
+  container.querySelectorAll('[data-audit-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminAuditFilters[el.dataset.auditFilter] = String(el.value || '');
+      loadRemotePanel(container);
+    });
+  });
+  panel.addEventListener('submit', async (e) => {
+    const form = e.target instanceof Element ? e.target.closest('#admin-settings-form') : null;
+    if (!form) return;
+    e.preventDefault();
+    const f = new FormData(form);
+    const maintenance = f.get('maintenance') === 'on';
+    if (maintenance && !form.dataset.wasMaintenance && !window.confirm('Activer le mode maintenance ? Les élèves verront un écran d’attente. Cette action est enregistrée dans le journal.')) return;
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const res = await saveAdminSettings({
+      maintenance,
+      supportEmail: String(f.get('supportEmail') || '').trim(),
+      cguUrl: String(f.get('cguUrl') || '').trim(),
+      privacyUrl: String(f.get('privacyUrl') || '').trim()
+    });
+    showToast(res.ok ? 'Paramètres enregistrés.' : adminErrorMessage(res));
+    loadRemotePanel(container);
+  });
   container.querySelector('#admin-email-status')?.addEventListener('change', (e) => {
     adminEmailStatus = e.target.value;
     loadRemotePanel(container);

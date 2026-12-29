@@ -611,6 +611,27 @@ export async function setAdminAssistantEnabled(enabled) {
   return adminResult(await apiFetch('/api/admin/assistant', { method: 'PATCH', body: { enabled: Boolean(enabled) } }));
 }
 
+/** Journal des actions d'administration (lecture seule). days : 1 | 7 | 30. */
+export async function fetchAdminAudit({ cursor, action, targetType, days } = {}) {
+  const since = days ? new Date(Date.now() - Number(days) * 86400000).toISOString() : '';
+  return adminResult(await apiFetch(`/api/admin/audit-log${adminQuery({ cursor, action, targetType, since, limit: 30 })}`));
+}
+
+/** Réglages publics du site (maintenance, support, liens légaux). Null si le serveur ne répond pas. */
+export async function fetchSiteSettings() {
+  const res = await apiFetch('/api/daraji/settings');
+  return res.ok && res.data && typeof res.data === 'object' ? res.data : null;
+}
+
+export async function fetchAdminSettings() {
+  return adminResult(await apiFetch('/api/admin/settings'));
+}
+
+/** changes : { maintenance?, supportEmail?, cguUrl?, privacyUrl? } (SUPERADMIN, journalisé). */
+export async function saveAdminSettings(changes) {
+  return adminResult(await apiFetch('/api/admin/settings', { method: 'PATCH', body: changes }));
+}
+
 /** changes : { status?, priority? }. */
 export async function updateAdminReport(id, changes) {
   if (!id) return { ok: false, error: 'REQUEST_FAILED' };
