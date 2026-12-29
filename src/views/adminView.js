@@ -509,6 +509,7 @@ function renderStudentFiche(data) {
         .join('')}</tbody></table>`
     : '<p class="muted">Aucun paiement.</p>';
   return `<div class="stack-sm">
+    <div class="cluster" style="justify-content:flex-end;"><button type="button" class="btn btn-outline btn-sm" data-fiche-close>Fermer</button></div>
     <h3 id="admin-fiche-title" style="margin:0;">${escapeHtml(displayName(user))}</h3>
     <p class="muted" style="margin:0;">${escapeHtml(user.email || '')}</p>
     <ul style="list-style:none;padding:0;margin:0;" class="stack-sm">
@@ -526,19 +527,22 @@ function renderStudentFiche(data) {
 
 async function openStudentFiche(container, id) {
   container.querySelector('#admin-fiche')?.remove();
+  const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   const overlay = document.createElement('div');
   overlay.id = 'admin-fiche';
-  overlay.setAttribute('role', 'dialog');
-  overlay.setAttribute('aria-modal', 'true');
-  overlay.setAttribute('aria-labelledby', 'admin-fiche-title');
-  overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;justify-content:flex-end;z-index:60;';
-  overlay.innerHTML = '<div class="card" style="width:min(460px,100%);height:100%;overflow:auto;border-radius:0;" id="admin-fiche-body"><p class="muted" id="admin-fiche-title">Chargement...</p></div>';
-  const close = () => overlay.remove();
+  overlay.className = 'adm-drawer-overlay';
+  overlay.innerHTML =
+    '<aside class="adm-drawer" role="dialog" aria-modal="true" aria-labelledby="admin-fiche-title" tabindex="-1" id="admin-fiche-body"><p class="muted" id="admin-fiche-title">Chargement...</p></aside>';
+  const close = () => {
+    overlay.remove();
+    if (opener && opener.isConnected) opener.focus();
+  };
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay || (e.target instanceof Element && e.target.closest('[data-fiche-close]'))) close();
   });
   overlay.addEventListener('keydown', (e) => e.key === 'Escape' && close());
   container.appendChild(overlay);
+  overlay.querySelector('#admin-fiche-body')?.focus();
   const res = await fetchAdminUser(id);
   const body = overlay.querySelector('#admin-fiche-body');
   if (!body) return;
@@ -1481,6 +1485,9 @@ export function bindAdminView(container, store, rerender) {
   });
 
   bindRemoteAdminPanel(container);
+
+  // Sur mobile la barre défile : garde la section active visible.
+  container.querySelector('.adm-nav-btn.is-active')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 
   container.querySelectorAll('[data-admin-section]').forEach((btn) => {
     btn.addEventListener('click', () => {
