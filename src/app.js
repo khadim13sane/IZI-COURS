@@ -53,6 +53,7 @@ import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import {
   initCloud,
+  getCurrentUser,
   onCloudAuthChange,
   refreshActiveSubscription,
   isCloudPassActive,
@@ -180,7 +181,8 @@ function renderApp() {
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
   currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;
 
-  const isLandingRoute = segments.length === 0 && !params.ancre;
+  // Un élève connecté arrive directement sur son espace (tableau de bord), les visiteurs sur la page d'accueil publique.
+  const isLandingRoute = segments.length === 0 && !params.ancre && !getCurrentUser();
 
   if (isLandingRoute) {
     root.innerHTML = `
@@ -210,7 +212,7 @@ function renderApp() {
   if (segments[0] === 'tarifs' || segments[0] === 'pass') {
     mainHtml = renderPassView();
     bindMain = (c) => bindPassView(c);
-  } else if (segments[0] === 'app' && !params.ancre) {
+  } else if ((segments[0] === 'app' || segments.length === 0) && !params.ancre) {
     mainHtml = renderDashboardView(store);
     bindMain = () => {};
   } else if (segments.length === 0 || segments[0] === 'app') {
