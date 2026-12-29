@@ -218,6 +218,20 @@
         "4) Rivalité avivée : ce traité oppose directement la France (Brazza sur la rive droite du Congo) au roi Léopold II de Belgique (qui emploie Stanley sur la rive gauche) ainsi qu’au Portugal, ce qui constitue l’une des causes majeures de la Conférence de Berlin (1884-1885)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Deux explorateurs, deux fleuves : Mungo Park et René Caillié",
+      "enonce": "L'Écossais Mungo Park part de la Gambie en 1795 et atteint le fleuve Niger près de Ségou en 1796. Le Français René Caillié atteint Tombouctou en 1828, puis rejoint le Maroc ; il reçoit un prix de la Société de géographie de Paris.\n\n1) Calculer le nombre d'années qui séparent l'arrivée de Park au Niger de celle de Caillié à Tombouctou.\n2) Pourquoi les fleuves Sénégal, Gambie et Niger intéressent-ils tant les Européens ?\n3) Quel lien peut-on faire entre ces explorations et la conquête coloniale qui suit ?",
+      "corrige_etapes": [
+        "1) $1828 - 1796 = 32$ ans.",
+        "2) Les fleuves sont des voies de pénétration vers l'intérieur de l'Afrique, des routes commerciales (or, gomme, esclaves puis produits agricoles) et des repères géographiques. Les Européens veulent savoir où coule le Niger et atteindre les grandes villes commerçantes comme Tombouctou, dont la réputation de richesse est immense.",
+        "3) Les explorations rassemblent des informations sur les routes, les peuples, les ressources et les pouvoirs en place. Ces connaissances servent ensuite aux commerçants, aux missionnaires et aux militaires. Elles préparent donc la conquête, qui s'appuie sur les fleuves, comme dans la vallée du Sénégal à l'époque de Faidherbe.",
+        "4) À retenir : exploration, mission et commerce forment le trio qui prépare la colonisation, formule résumée par les « 3 C » de Livingstone : Christianisme, Commerce, Civilisation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

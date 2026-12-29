@@ -231,6 +231,20 @@
         "3. Exemples d’application et portée historique : Ce texte est immédiatement appliqué en République dominicaine (contrôle des douanes en 1905 puis occupation), à Cuba (interventions au titre de l’amendement Platt), au Nicaragua (interventions dès 1909-1912) et en Haïti (occupation de 1915 à 1934). Portée historique : le Corollaire Roosevelt officialise la tutelle militaire et politique de Washington sur l’Amérique centrale et les Caraïbes, nourrissant durablement un fort sentiment anti-impérialiste en Amérique latine."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Monroe et Monrovia : les États-Unis et l'Afrique",
+      "enonce": "En 1822, une société américaine installe sur la côte ouest-africaine d'anciens esclaves noirs des États-Unis. Leur établissement devient le Liberia, indépendant en 1847, et sa capitale est nommée Monrovia en l'honneur du président James Monroe. En 1823, ce même Monroe énonce une doctrine sur l'Amérique.\n\n1) Calculer le nombre d'années entre l'installation de 1822 et l'indépendance du Liberia.\n2) Rappeler le contenu de la doctrine Monroe (1823).\n3) Pourquoi la création du Liberia montre-t-elle que les États-Unis s'intéressent déjà à l'Afrique, alors même que leur impérialisme vise surtout l'Amérique et le Pacifique ?",
+      "corrige_etapes": [
+        "1) $1847 - 1822 = 25$ ans.",
+        "2) La doctrine Monroe affirme que les puissances européennes ne doivent plus intervenir ni coloniser sur le continent américain : « l'Amérique aux Américains ». Elle sera ensuite utilisée pour justifier l'influence des États-Unis dans la région.",
+        "3) Le Liberia est un projet à la fois philanthropique et politique : certains Américains voulaient renvoyer en Afrique des Noirs libérés. Cela montre un intérêt ancien pour la côte africaine, mais sans conquête coloniale. Les grandes interventions américaines de la fin du XIXe siècle (Cuba, Philippines, Panama) se concentrent sur l'Amérique latine et le Pacifique.",
+        "4) À retenir : le Liberia, avec l'Éthiopie, fait partie des rares territoires africains qui échappent à la colonisation européenne au moment du partage de l'Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

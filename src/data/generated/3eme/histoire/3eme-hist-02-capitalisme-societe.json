@@ -222,6 +222,20 @@
         "4) Portée historique : le rapport Villermé sensibilise l’opinion publique et les gouvernements à la « question sociale » et aboutit directement, en France, à la première grande loi sociale du 22 mars 1841 interdisant le travail des enfants de moins de 8 ans dans les manufactures de plus de 20 ouvriers."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'arachide du Sine-Saloum, du paysan à l'huilerie : une économie de traite",
+      "enonce": "À la fin du XIXe siècle, une maison de commerce installée à Kaolack achète l'arachide des paysans du Sine-Saloum, la fait transporter par chemin de fer et par bateau, puis la revend à des huileries de Marseille. Dans cet exercice, les prix sont fictifs et servent seulement au calcul.\n\nLa maison achète $5\\,000$ kg d'arachide à $8$ F le kilogramme. Elle paie $15\\,000$ F de frais de transport et de manutention. Elle revend la totalité à $12$ F le kilogramme.\n\n1) Calculer le coût total de la maison, puis son bénéfice.\n2) Calculer le bénéfice en pourcentage du coût total (arrondir à l'unité).\n3) Expliquer en quoi ce circuit illustre le capitalisme du XIXe siècle et pourquoi on parle d'« économie de traite ».",
+      "corrige_etapes": [
+        "1) Achat : $5\\,000 \\times 8 = 40\\,000$ F. Coût total : $40\\,000 + 15\\,000 = 55\\,000$ F. Recette : $5\\,000 \\times 12 = 60\\,000$ F. Bénéfice : $60\\,000 - 55\\,000 = 5\\,000$ F.",
+        "2) Taux de bénéfice sur le coût : $\\dfrac{5\\,000}{55\\,000} \\approx 0{,}091$, soit environ $9\\ \\%$.",
+        "3) Le négociant investit un capital, achète une matière première bon marché, la revend plus cher sur un marché lointain et en tire un profit : c'est la logique du capitalisme commercial et financier. Les huileries européennes ont besoin d'huile d'arachide pour leur industrie (savon, huile alimentaire). La colonie fournit la matière première et reçoit en échange des produits manufacturés européens (tissus, outils, sucre). On parle d'économie de traite parce que le commerce de l'arachide, aux mains de maisons européennes, organise toute la vie économique du pays.",
+        "4) Conséquences pour le Sénégal : les paysans consacrent de plus en plus de terres à une seule culture d'exportation, leurs revenus dépendent d'un prix fixé à des milliers de kilomètres, et la construction de lignes comme Dakar-Saint-Louis (1885) sert d'abord à évacuer la production vers les ports."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

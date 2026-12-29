@@ -234,6 +234,20 @@
         "3. Hommage à Sun Yat-sen et portée historique : Mao rend hommage à Sun Wen (Sun Yat-sen) car la révolution républicaine de 1911 a renversé l’empire et ouvert la voie à l’émancipation nationale ; Mao se présente ainsi comme l’héritier qui achève l’œuvre d’indépendance et d’unité de la Chine. La portée du 1er octobre 1949 est considérable : la Chine retrouve sa pleine souveraineté, rejoint le camp communiste en pleine Guerre froide et devient un symbole puissant pour les peuples colonisés d’Asie et d’Afrique."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Chine et Sénégal : deux chemins vers l'émancipation",
+      "enonce": "En Chine, la révolution de 1911 renverse la dynastie des Qing et la République est proclamée en 1912. En 1949, Mao Zedong proclame la République populaire de Chine. Le Sénégal, lui, accède à l'indépendance en 1960 après une évolution politique négociée avec la France.\n\n1) Calculer l'écart entre 1911 et 1960, puis entre 1949 et 1960.\n2) Expliquer en une phrase la différence entre une révolution et une accession à l'indépendance négociée.\n3) Citer une conséquence de la révolution de 1949 pour la Chine.",
+      "corrige_etapes": [
+        "1) $1960 - 1911 = 49$ ans et $1960 - 1949 = 11$ ans.",
+        "2) Une révolution renverse brutalement un pouvoir par la force ou par un mouvement populaire et change le régime ; une indépendance négociée transfère progressivement la souveraineté d'une puissance coloniale à un État nouveau par accord politique.",
+        "3) La victoire des communistes met fin à la guerre civile qui opposait le Parti communiste aux nationalistes du Guomindang. Elle instaure un régime communiste à parti unique et réorganise la société (réforme agraire, nationalisation de l'économie).",
+        "4) À retenir : la Chine n'a pas connu la colonisation complète mais a subi des traités inégaux ; son histoire révolutionnaire est donc différente de celle des colonies africaines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

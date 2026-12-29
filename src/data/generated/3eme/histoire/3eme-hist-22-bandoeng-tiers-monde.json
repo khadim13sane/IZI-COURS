@@ -206,6 +206,20 @@
         "3) Impact sur l'Afrique : l'« esprit de Bandoeng » donne un élan moral et diplomatique décisif aux mouvements nationalistes africains (Maroc et Tunisie indépendants en 1956, Ghana en 1957, Guinée en 1958, puis 17 pays africains dont le Sénégal en 1960) et pousse l'ONU à voter la résolution 1514 en décembre 1960."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le Sénégal et le Tiers-Monde : de Bandoeng (1955) à l'ONU (1960)",
+      "enonce": "En avril 1955, la conférence de Bandoeng réunit 29 pays d'Asie et d'Afrique. Le Sénégal est alors encore un territoire français. Il devient indépendant en 1960 et entre à l'ONU en septembre de cette année-là.\n\n1) Pourquoi le Sénégal n'est-il pas représenté à Bandoeng en 1955 ?\n2) Calculer le nombre d'années entre Bandoeng et l'indépendance du Sénégal.\n3) Que retient-on de Bandoeng pour les futurs États africains ?\n4) Citer deux autres étapes de l'affirmation du Tiers-Monde.",
+      "corrige_etapes": [
+        "1) Parce qu'il n'est pas un État souverain : en 1955, il fait partie de l'AOF, donc de l'empire colonial français. Seuls des États indépendants (ou quelques mouvements de libération invités) participent à la conférence.",
+        "2) $1960 - 1955 = 5$ ans.",
+        "3) Bandoeng affirme la solidarité entre peuples colonisés et anciens colonisés, condamne le colonialisme et refuse de choisir entre les blocs de la Guerre froide. Ces idées inspirent les dirigeants africains qui préparent leur indépendance.",
+        "4) La conférence de Belgrade (1961), qui donne naissance au Mouvement des non-alignés, et la création du Groupe des 77 (1964) à l'ONU pour défendre les intérêts économiques des pays en développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
