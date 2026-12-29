@@ -97,7 +97,10 @@
           "contenu": "Dans son poème « Souffles » (Leurres et Lueurs), l’écrivain sénégalais Birago Diop exprime magistralement cette ontologie : « Les morts ne sont pas sous la terre : ils sont dans l’arbre qui frémit, ils sont dans le bois qui gémit, ils sont dans l’eau qui coule... »"
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-hist-13-cosmogonie-religions-trad"
+      ]
     },
     {
       "titre": "III. Rites initiatiques, bois sacré et médiateurs spirituels",
@@ -440,5 +443,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-hist-13-cosmogonie-religions-trad",
+      "titre": "Architecture du sacré dans les religions traditionnelles africaines",
+      "legende": "Pyramide cosmogonique illustrant le monothéisme diffus (Dieu suprême unique, esprits intermédiaires, ancêtres et communauté des vivants) ainsi que les rites et valeurs.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Cosmogonie et hiérarchie du sacré dans les religions traditionnelles</text>\n\n  <!-- Left: Pyramid of the Sacred -->\n  <polygon points=\"194,48 124,106 264,106\" fill=\"#0F172A\"/>\n  <text x=\"194\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Dieu suprême</text>\n  <text x=\"194\" y=\"98\" text-anchor=\"middle\" font-size=\"8.5\" fill=\"#CBD5E1\">Roog · Mawu · Nyame</text>\n\n  <polygon points=\"124,110 264,110 302,166 86,166\" fill=\"#3B82F6\"/>\n  <text x=\"194\" y=\"135\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Esprits &amp; Génies intermédiaires</text>\n  <text x=\"194\" y=\"151\" text-anchor=\"middle\" font-size=\"9\" fill=\"#EFF6FF\">Pangool (Sérères) · Forces de la nature (eau, terre, forêt)</text>\n\n  <polygon points=\"86,170 302,170 338,226 50,226\" fill=\"#10B981\"/>\n  <text x=\"194\" y=\"195\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Ancêtres fondateurs (« les morts ne sont pas morts »)</text>\n  <text x=\"194\" y=\"211\" text-anchor=\"middle\" font-size=\"9\" fill=\"#ECFDF5\">Intercesseurs entre le monde invisible et les vivants</text>\n\n  <polygon points=\"50,230 338,230 364,286 24,286\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"194\" y=\"255\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">Communauté des vivants &amp; Nature</text>\n  <text x=\"194\" y=\"271\" text-anchor=\"middle\" font-size=\"9\" fill=\"#0F172A\">Rites, offrandes, respect de la vie et de l’équilibre cosmique</text>\n\n  <text x=\"194\" y=\"310\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0F172A\">« Monothéisme diffus » (rejet des clichés animisme/fétichisme)</text>\n\n  <!-- Right: Rites & Ethics -->\n  <rect x=\"386\" y=\"48\" width=\"270\" height=\"126\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.4\"/>\n  <text x=\"521\" y=\"68\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Rites, lieux et médiateurs</text>\n  <text x=\"398\" y=\"88\" font-size=\"9.5\" fill=\"#0F172A\">- Rites de passage : naissance, initiation</text>\n  <text x=\"406\" y=\"101\" font-size=\"9.5\" fill=\"#334155\">(bois sacré, Bukut diola), funérailles</text>\n  <text x=\"398\" y=\"119\" font-size=\"9.5\" fill=\"#0F172A\">- Médiateurs : prêtres/prêtresses, saltigués</text>\n  <text x=\"406\" y=\"132\" font-size=\"9.5\" fill=\"#334155\">(Sérères), devins, guérisseurs</text>\n  <text x=\"398\" y=\"152\" font-size=\"9.5\" font-weight=\"600\" fill=\"#3B82F6\">- Arts sacrés : masques, danses, tambours</text>\n\n  <rect x=\"386\" y=\"188\" width=\"270\" height=\"126\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.4\"/>\n  <text x=\"521\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">Éthique écologique &amp; dialogue religieux</text>\n  <text x=\"398\" y=\"228\" font-size=\"9.5\" fill=\"#0F172A\">- Protection des bois sacrés, sources et totems</text>\n  <text x=\"398\" y=\"246\" font-size=\"9.5\" fill=\"#0F172A\">- Religion vécue au quotidien (sans prosélytisme)</text>\n  <text x=\"398\" y=\"264\" font-size=\"9.5\" fill=\"#0F172A\">- Rencontre avec l’islam et le christianisme :</text>\n  <text x=\"406\" y=\"277\" font-size=\"9.5\" fill=\"#334155\">inculturation, tolérance et survivances</text>\n  <text x=\"398\" y=\"298\" font-size=\"9.5\" font-weight=\"700\" fill=\"#047857\">Poème de Birago Diop : « Souffles »</text>\n</svg>"
+    }
+  ]
 }

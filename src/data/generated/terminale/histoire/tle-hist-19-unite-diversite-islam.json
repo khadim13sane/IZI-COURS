@@ -120,7 +120,10 @@
           "contenu": "1) Qadiriyya (Ndiassane, Cheikh Bou Kounta) ; 2) Tidjaniyya (Tivaouane avec El Hadj Malick Sy, Médina Baye/Kaolack avec Cheikh Ibrahima Niass, Fouta avec El Hadj Oumar Tall) ; 3) Mouridisme (Touba, Cheikh Ahmadou Bamba) ; 4) Layènes (Yoff/Cambérène, Seydina Limamou Laye)."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-hist-19-unite-confreries-senegal"
+      ]
     },
     {
       "titre": "4. Diversité géopolitique contemporaine et modèle sénégalais de dialogue islamo-chrétien",
@@ -448,5 +451,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-hist-19-unite-confreries-senegal",
+      "titre": "Unité et diversité du monde musulman : courants et modèle confrérique du Sénégal",
+      "legende": "Synthèse des facteurs d’unité de la Oumma, des trois grands courants doctrinaux et du rayonnement des confréries soufies et du dialogue interreligieux au Sénégal.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Unité de la Oumma, diversité doctrinale et modèle sénégalais</text>\n\n  <!-- Top: Unité -->\n  <rect x=\"24\" y=\"44\" width=\"632\" height=\"58\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">Facteurs d’unité de la Oumma (~1,9 milliard de musulmans dans le monde)</text>\n  <text x=\"340\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0F172A\">Un même Livre (Coran) · Un même Prophète (PSL) · 5 piliers communs · Une même Qibla (La Mecque) · Fêtes (Korité, Tabaski)</text>\n\n  <!-- Left: 3 Courants doctrinaux -->\n  <rect x=\"24\" y=\"116\" width=\"306\" height=\"154\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"177\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Diversité doctrinale (issue de 656–661)</text>\n  <text x=\"36\" y=\"158\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">- Sunnisme (~85–90 %)</text>\n  <text x=\"44\" y=\"172\" font-size=\"9\" fill=\"#334155\">Attachement à la Sunna, 4 écoles juridiques (Malikisme</text>\n  <text x=\"44\" y=\"185\" font-size=\"9\" fill=\"#334155\">en Afrique de l’Ouest), pas de clergé hiérarchisé</text>\n  <text x=\"36\" y=\"205\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">- Chiisme (~10–15 % : Iran, Irak, Liban…)</text>\n  <text x=\"44\" y=\"219\" font-size=\"9\" fill=\"#334155\">Légitimité d’Ali et des Imams descendants du Prophète</text>\n  <text x=\"36\" y=\"239\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">- Kharidjisme / Ibadisme (minoritaire : Oman, Mzab)</text>\n  <text x=\"44\" y=\"253\" font-size=\"9\" fill=\"#334155\">Choix du chef selon la piété et le mérite seul</text>\n\n  <!-- Right: Soufisme & Confréries au Sénégal -->\n  <rect x=\"350\" y=\"116\" width=\"306\" height=\"154\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"503\" y=\"136\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Soufisme &amp; confréries au Sénégal</text>\n  <text x=\"362\" y=\"158\" font-size=\"9.5\" fill=\"#0F172A\">- <tspan font-weight=\"700\">Tidjaniya</tspan> : El Hadj Omar Tall, El Hadj Malick Sy</text>\n  <text x=\"370\" y=\"171\" font-size=\"9\" fill=\"#334155\">(Tivaouane), Cheikh Ibrahima Niass (Kaolack)</text>\n  <text x=\"362\" y=\"191\" font-size=\"9.5\" fill=\"#0F172A\">- <tspan font-weight=\"700\">Mouridisme</tspan> : Cheikh Ahmadou Bamba (Touba,</text>\n  <text x=\"370\" y=\"204\" font-size=\"9\" fill=\"#334155\">Grand Magal, éthique du travail et de la paix)</text>\n  <text x=\"362\" y=\"224\" font-size=\"9.5\" fill=\"#0F172A\">- <tspan font-weight=\"700\">Qadiriya</tspan> (Ndiassane) &amp; <tspan font-weight=\"700\">Layènes</tspan> (Yoff, Seydina</text>\n  <text x=\"370\" y=\"237\" font-size=\"9\" fill=\"#334155\">Limamou Laye)</text>\n  <text x=\"362\" y=\"257\" font-size=\"9\" font-weight=\"700\" fill=\"#047857\">Rôle majeur : éducation, cohésion sociale, médiation</text>\n\n  <!-- Bottom: Dialogue & Géopolitique -->\n  <rect x=\"24\" y=\"282\" width=\"632\" height=\"40\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.3\"/>\n  <text x=\"340\" y=\"306\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0F172A\">Modèle sénégalais : tolérance, laïcité apaisée et dialogue islamo-chrétien exemplaire au sein de la diversité (OCI).</text>\n</svg>"
+    }
+  ]
 }
