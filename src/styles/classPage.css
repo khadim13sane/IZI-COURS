@@ -743,3 +743,49 @@
 .cv-foot { justify-content: space-between; }
 .cv-foot .cv-open { flex: 0 0 auto; }
 .cv-foot .cv-other { flex: 0 0 auto; padding: 7px 4px; }
+
+/* ---- Liste des chapitres (cours, TD, etc.) : maquette « Tes cours / TD » ---- */
+.cl-page { background: #F6F5FA; color: #15173A; font-family: 'Plus Jakarta Sans', var(--font-sans); min-height: 100%; }
+.cl-head { background: #15173A; color: #fff; padding: 32px 40px; }
+.cl-eyebrow { display: inline-block; font-size: 13px; font-weight: 600; color: #C9CBE0; text-decoration: none; }
+.cl-eyebrow:hover { text-decoration: underline; color: #fff; }
+.cl-h1 { margin: 8px 0 0; font-family: Sora, var(--font-sans); font-size: 36px; line-height: 1.15; color: #fff; }
+.cl-intro { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #C9CBE0; }
+.cl-prog { margin-top: 20px; max-width: 320px; }
+.cl-prog-top { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
+.cl-prog-n { color: #F7BC45; }
+.cl-bar { margin-top: 8px; height: 6px; border-radius: 6px; background: #34376A; }
+.cl-bar > div { height: 6px; border-radius: 6px; background: #F2AE35; min-width: 6px; }
+.cl-wrap { padding: 32px 40px; display: flex; flex-direction: column; gap: 28px; }
+.cl-sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.cl-h2 { margin: 0; font-family: Sora, var(--font-sans); font-size: 18px; color: #15173A; }
+.cl-count { font-size: 13px; color: #585B7E; white-space: nowrap; }
+.cl-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.cl-row {
+  display: flex; align-items: center; gap: 14px; min-height: 88px; box-sizing: border-box;
+  padding: 16px; background: #fff; border: 1px solid #E3E1EF; border-radius: 16px;
+  color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s;
+}
+.cl-row:hover { border-color: #B5472E; box-shadow: 0 6px 18px -10px rgba(21, 23, 58, .35); text-decoration: none; }
+.cl-row:focus-visible { outline: 2px solid #B5472E; outline-offset: 2px; }
+.cl-num {
+  width: 44px; height: 44px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  font-family: Sora, var(--font-sans); font-weight: 700; background: #EEEDF7; color: #3D3893;
+}
+.cl-body { flex: 1; min-width: 0; }
+.cl-title { display: block; font-size: 15px; font-weight: 700; line-height: 1.4; color: #15173A; }
+.cl-meta { display: block; margin-top: 4px; font-size: 13px; color: #585B7E; }
+.cl-ok { color: #1C6B42; font-weight: 700; }
+.cl-go { color: #A8321C; font-weight: 700; }
+.cl-chev { font-size: 22px; color: #585B7E; }
+@media (max-width: 640px) {
+  .cl-head { padding: 20px 16px; }
+  .cl-h1 { font-size: 30px; }
+  .cl-wrap { padding: 20px 16px; }
+}
+:root[data-theme="dark"] .cl-page { background: #0F0E1F; color: #F1EEFF; }
+:root[data-theme="dark"] .cl-h2, :root[data-theme="dark"] .cl-title { color: #F1EEFF; }
+:root[data-theme="dark"] .cl-row { background: #1A1736; border-color: rgba(255, 255, 255, .1); }
+:root[data-theme="dark"] .cl-num { background: rgba(255, 255, 255, .08); color: #CFC8FF; }
+:root[data-theme="dark"] .cl-meta, :root[data-theme="dark"] .cl-count, :root[data-theme="dark"] .cl-chev { color: #B9B4DA; }
+@media (prefers-reduced-motion: reduce) { .cl-row { transition: none; } }
