@@ -500,6 +500,7 @@ const ADMIN_ERROR_MESSAGES = {
   PLAN_CHANGED: 'Un autre administrateur a modifié ce tarif. Recharge l’onglet puis recommence.',
   VALIDATION_FAILED: 'Valeur refusée : prix de 100 à 1 000 000 F, durée de 1 à 730 jours.',
   NOT_FOUND: 'Introuvable.',
+  AUDIT_FAILED: 'L’export n’a pas pu être enregistré dans le journal : rien n’a été exporté.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -551,6 +552,28 @@ export async function setAdminUserRole(id, role) {
   return adminResult(
     await apiFetch(`/api/admin/users/${encodeURIComponent(id)}/role`, { method: 'PATCH', body: { role } })
   );
+}
+
+/** Paiements et revenus. status : PAID | PENDING | FAILED | CANCELED | ACTIVE | EXPIRED ; days : 7 | 30 | 90. */
+export async function fetchAdminPayments({ cursor, status, plan, days } = {}) {
+  return adminResult(await apiFetch(`/api/admin/payments${adminQuery({ cursor, status, plan, days })}`));
+}
+
+/** Export CSV (SUPERADMIN, journalisé côté serveur). Renvoie { ok, blob, filename } ou { ok: false, error }. */
+export async function downloadAdminPaymentsCsv({ status, plan, days } = {}) {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/payments/export${adminQuery({ status, plan, days })}`, { credentials: 'include' });
+    if (!res.ok) {
+      const body = await res.json().catch(() => ({}));
+      if (res.status === 403) return { ok: false, error: 'SUPERADMIN_REQUIRED' };
+      if (res.status === 429) return { ok: false, error: 'RATE_LIMITED' };
+      return { ok: false, error: body?.error || 'REQUEST_FAILED' };
+    }
+    const match = /filename="([^"]+)"/.exec(res.headers.get('content-disposition') || '');
+    return { ok: true, blob: await res.blob(), filename: match?.[1] || 'paiements.csv' };
+  } catch {
+    return { ok: false, error: 'REQUEST_FAILED' };
+  }
 }
 
 /** status : 'PENDING' | 'ACTIVE' | 'CANCELED' | 'EXPIRED' (vide = tous). */

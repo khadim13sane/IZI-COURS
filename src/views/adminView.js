@@ -6,6 +6,8 @@ import {
   getCurrentUser,
   fetchAdminUsers,
   fetchAdminUser,
+  fetchAdminPayments,
+  downloadAdminPaymentsCsv,
   setAdminUserStatus,
   setAdminUserRole,
   fetchAdminSubscriptions,
@@ -24,13 +26,19 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['students', 'passes', 'pricing', 'emails']);
+const REMOTE_TABS = new Set(['students', 'passes', 'payments', 'pricing', 'emails']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
 const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
 const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
+let adminPayFilters = { status: '', plan: '', days: '' };
+let adminPayKpis = null;
+const PAY_STATUS_FILTERS = [['PAID', 'Payé'], ['PENDING', 'En attente'], ['FAILED', 'Échoué'], ['CANCELED', 'Annulé ou remboursé']];
+const PAY_PLAN_FILTERS = [['MONTHLY', 'Mensuel'], ['QUARTERLY', 'Trimestriel'], ['ANNUAL', 'Annuel']];
+const PAY_DAYS_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours'], ['90', '90 derniers jours']];
+const PROVIDER_LABELS = { moneriz: 'Moneriz', moneroo: 'Moneroo' };
 let remoteItems = [];
 let remoteCursor = null;
 
@@ -158,6 +166,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
@@ -518,6 +527,18 @@ function renderRemoteTabShell() {
         ${filterSelect('status', 'Compte', [['SUSPENDED', 'Suspendu'], ['ACTIVE', 'Actif']])}
         ${filterSelect('since', 'Inscription', SINCE_FILTERS)}
       </div>`;
+  } else if (activeAdminTab === 'payments') {
+    const canExport = getCurrentUser()?.role === 'SUPERADMIN';
+    const sel = (key, label, options) => `<label>${label}
+      <select class="select" data-pay-filter="${key}" style="max-width:190px;">
+        <option value="">Tous</option>
+        ${options.map(([value, text]) => `<option value="${value}" ${adminPayFilters[key] === value ? 'selected' : ''}>${text}</option>`).join('')}
+      </select></label>`;
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        ${sel('status', 'Statut', PAY_STATUS_FILTERS)}${sel('plan', 'Formule', PAY_PLAN_FILTERS)}${sel('days', 'Période', PAY_DAYS_FILTERS)}
+        ${canExport ? '<button type="button" class="btn btn-outline btn-sm" id="admin-pay-export">Exporter en CSV</button>' : ''}
+      </div>`;
   } else if (activeAdminTab === 'passes') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -570,6 +591,47 @@ function renderUsersTable(items) {
     .join('');
   return `<div class="table-wrap"><table class="data-table">
     <thead><tr><th>Nom</th><th>Email</th><th>Classe</th><th>Série</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Actions</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
+function formatFcfa(n) {
+  return `${Number(n || 0).toLocaleString('fr-FR')} F`;
+}
+
+function renderPaymentsPanel(items) {
+  const k = adminPayKpis;
+  const kpi = (label, value, hint = '') =>
+    `<div class="card" style="flex:1;min-width:150px;"><div class="muted" style="font-size:0.8rem;">${label}</div><strong style="font-size:1.25rem;">${value}</strong>${hint ? `<div class="muted" style="font-size:0.75rem;">${hint}</div>` : ''}</div>`;
+  const cards = k
+    ? `<div class="cluster" style="margin-bottom:0.75rem;align-items:stretch;">
+        ${kpi('Encaissé (brut)', formatFcfa(k.gross), 'paiements confirmés')}
+        ${kpi('Commission 5 %', formatFcfa(k.commission))}
+        ${kpi('Net', formatFcfa(k.net))}
+        ${kpi('En attente', Number(k.pendingCount) || 0)}
+        ${kpi('Échoués', Number(k.failedCount) || 0)}
+      </div>`
+    : '';
+  if (!items.length) return `${cards}<p class="muted">Aucun paiement pour ce filtre.</p>`;
+  const rows = items
+    .map((p) => {
+      const action = p.canReconcile
+        ? `<button type="button" class="btn btn-primary btn-sm" data-pass-action="reconcile" data-pass-id="${escapeHtml(p.id)}">Revérifier</button>`
+        : '—';
+      const tone = p.label === 'Payé' ? 'badge-success' : p.label === 'Échoué' || p.label.startsWith('Annulé') ? 'badge-coral' : 'badge-indigo';
+      return `<tr>
+        <td><code>${escapeHtml(String(p.id).slice(-8))}</code></td>
+        <td>${escapeHtml(displayName(p.user))}<br><span class="muted" style="font-size:0.8rem;">${escapeHtml(p.user?.email || '')}</span></td>
+        <td>${escapeHtml(p.plan || '—')}</td>
+        <td>${formatFcfa(p.amountFcfa)}</td>
+        <td>${escapeHtml(PROVIDER_LABELS[p.provider] || p.provider || '—')}</td>
+        <td><span class="badge ${tone}">${escapeHtml(p.label)}</span></td>
+        <td>${formatAdminDate(p.createdAt)}</td>
+        <td>${action}</td>
+      </tr>`;
+    })
+    .join('');
+  return `${cards}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Réf.</th><th>Élève</th><th>Formule</th><th>Montant</th><th>Fournisseur</th><th>Statut</th><th>Date</th><th>Action</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
@@ -668,6 +730,7 @@ function renderEmailsTable(items) {
 
 function fetchRemotePage(cursor) {
   if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery, ...adminUserFilters });
+  if (activeAdminTab === 'payments') return fetchAdminPayments({ cursor, ...adminPayFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
   return fetchAdminEmailQueue({ cursor });
 }
@@ -676,7 +739,9 @@ function paintRemotePanel(panel) {
   const table =
     activeAdminTab === 'students'
       ? renderUsersTable(remoteItems)
-      : activeAdminTab === 'passes'
+      : activeAdminTab === 'payments'
+        ? renderPaymentsPanel(remoteItems)
+        : activeAdminTab === 'passes'
         ? renderPassesTable(remoteItems)
         : renderEmailsTable(remoteItems);
   panel.innerHTML = `${table}${
@@ -704,6 +769,7 @@ async function loadRemotePanel(container, { append = false } = {}) {
   const items = Array.isArray(result.data?.items) ? result.data.items : [];
   remoteItems = append ? remoteItems.concat(items) : items;
   remoteCursor = result.data?.nextCursor || null;
+  if (tab === 'payments' && result.data?.kpis) adminPayKpis = result.data.kpis;
   paintRemotePanel(panel);
 }
 
@@ -722,6 +788,32 @@ function bindRemoteAdminPanel(container) {
       adminUserFilters[el.dataset.userFilter] = String(el.value || '').trim();
       loadRemotePanel(container);
     });
+  });
+  container.querySelectorAll('[data-pay-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminPayFilters[el.dataset.payFilter] = String(el.value || '');
+      loadRemotePanel(container);
+    });
+  });
+  container.querySelector('#admin-pay-export')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    if (!window.confirm('Exporter les paiements en CSV ? Le fichier contient les emails des élèves et cet export sera enregistré dans le journal.')) return;
+    btn.disabled = true;
+    const res = await downloadAdminPaymentsCsv(adminPayFilters);
+    btn.disabled = false;
+    if (!res.ok) {
+      showToast(adminErrorMessage(res));
+      return;
+    }
+    const url = URL.createObjectURL(res.blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = res.filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast('Export téléchargé (journalisé).');
   });
   container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
     adminPassStatus = e.target.value;
