@@ -139,6 +139,9 @@
     overflow-x: auto;
     padding: 0.4rem;
     -webkit-overflow-scrolling: touch;
+    /* Estompe le bord droit : indique qu'il y a d'autres sections à faire défiler */
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
+    mask-image: linear-gradient(to right, #000 88%, transparent);
   }
 
   .adm-nav-btn {
@@ -224,6 +227,10 @@
   line-height: 1.5;
 }
 
+.adm-card .table-wrap {
+  margin-block: 0;
+}
+
 .adm-empty {
   margin: 0;
   padding: 0.5rem 0;
@@ -284,7 +291,7 @@
 
 .adm-dist-label {
   flex: none;
-  width: 5.5rem;
+  width: 7rem;
   font-weight: 600;
 }
 
@@ -306,4 +313,42 @@
   flex: none;
   min-width: 2.5rem;
   text-align: right;
+}
+
+/* Fiche élève en tiroir latéral */
+.adm-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.adm-drawer {
+  width: min(460px, 100%);
+  height: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: 1.25rem;
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  box-shadow: var(--shadow-lg);
+}
+
+.adm-drawer:focus {
+  outline: none;
+}
+
+.adm-drawer .btn,
+.adm-main .btn,
+.adm-main .select,
+.adm-main .input {
+  min-height: 44px;
+}
+
+/* Tableaux : défilent dans leur cadre, jamais dans la page */
+.adm-main .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
 }
