@@ -9896,6 +9896,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. Rappel de vigilance BFEM : pour vérifier que « développe » est bien au subjonctif après « bien que », on peut remplacer mentalement par un verbe du 3ème groupe comme « faire » (« Bien que la lecture fasse grandir l’esprit... »)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Analyser des phrases de la vie quotidienne à Dakar et à Thiès",
+        "enonce": "Lisez les phrases suivantes.\n\na) « Quand la pluie tombe sur Kaolack, les vendeurs de la rue rentrent leurs étals. »\nb) « Aminata, qui vend du bissap près du marché Sandaga, affirme que les clients sont plus nombreux le vendredi. »\nc) « Les enfants de Thiès attendent la Tabaski avec impatience. »\nd) « Le pêcheur de Soumbédioune tire sa pirogue sur la plage et prépare ses filets. »\n\n1) Indiquez pour chaque phrase si elle est simple ou complexe et donnez le nombre de propositions.\n2) Pour la phrase b), relevez la principale et les subordonnées, en précisant la nature et la fonction de chacune.\n3) Transformez la phrase c) en phrase complexe en remplaçant « la Tabaski » par une proposition subordonnée.",
+        "corrige_etapes": [
+          "1) a) Phrase complexe, 2 propositions (une principale et une subordonnée circonstancielle de temps). b) Phrase complexe, 3 propositions. c) Phrase simple : un seul verbe conjugué, « attendent ». d) Phrase complexe, 2 propositions indépendantes coordonnées par « et » (le sujet « le pêcheur » est commun) : il y a coordination, sans subordination.",
+          "2) Principale : « Aminata affirme ». Subordonnée relative « qui vend du bissap près du marché Sandaga » : elle complète l'antécédent « Aminata » (fonction : complément de l'antécédent, introduite par le pronom relatif « qui »). Subordonnée complétive « que les clients sont plus nombreux le vendredi » : elle est complément d'objet direct du verbe « affirme » (introduite par la conjonction « que »).",
+          "3) « Les enfants de Thiès attendent avec impatience que la Tabaski arrive. » La subordonnée complétive « que la Tabaski arrive » est complément d'objet du verbe « attendent » ; le verbe est au subjonctif après « attendre que ».",
+          "4) Méthode : on compte les verbes conjugués pour compter les propositions ; on cherche ensuite le mot qui introduit chaque subordonnée (conjonction, pronom relatif) pour en trouver la nature."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -10344,6 +10358,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. « soit » est au subjonctif présent du verbe « être ». Il est obligatoire parce qu’il se trouve dans une proposition subordonnée circonstancielle de but introduite par la locution conjonctive « afin que »."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les temps du récit : l'arrivée des cousins de Ziguinchor",
+        "enonce": "Lisez le texte suivant.\n\n« Ndèye préparait le thiéboudienne lorsque ses cousins de Ziguinchor arrivèrent. Ils avaient voyagé toute la nuit. Elle les accueillit avec joie et leur servit du bissap glacé. Demain, nous irons tous à la plage de Yoff. »\n\n1) Donnez le temps et la valeur des verbes suivants : préparait, arrivèrent, avaient voyagé, accueillit, irons.\n2) Mettez la phrase « Elle les accueillit avec joie » à la voix passive.\n3) Mettez les verbes « accueillit » et « servit » au passé composé en faisant les accords nécessaires.",
+        "corrige_etapes": [
+          "1) « préparait » : imparfait, action en cours qui sert de cadre au récit. « arrivèrent » : passé simple, action ponctuelle qui interrompt le décor. « avaient voyagé » : plus-que-parfait, action antérieure à celles du passé simple. « accueillit » : passé simple, action de premier plan. « irons » : futur simple, action à venir.",
+          "2) « Ils furent accueillis avec joie par elle. » Le complément d'objet « les » (les cousins, masculin pluriel) devient sujet ; le verbe « accueillir » passe à la forme « être + participe passé » au temps de départ (passé simple) et le participe s'accorde avec le sujet.",
+          "3) « Elle les a accueillis avec joie et leur a servi du bissap glacé. » Le participe « accueillis » s'accorde avec le COD « les » placé avant l'auxiliaire. Le participe « servi » reste invariable, car « leur » est un complément d'objet indirect et le COD « du bissap » est placé après.",
+          "4) À retenir : l'imparfait décrit le décor, le passé simple fait avancer l'action, le plus-que-parfait marque l'antériorité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -10794,6 +10822,22 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Réécriture : « Les jeunes garçons se sont rappelé les recommandations que leur grand-mère leur avait données, puis ils se sont rendus à l’école, tout fiers de leur réussite. » (Notez : « rappelé » reste invariable ; « données » s’accorde au féminin pluriel avec « recommandations » ; « tout fiers » : au masculin pluriel, l’adverbe « tout » reste invariable « tout » !)"
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Accorder les participes passés : fêtes, plats et marchés du Sénégal",
+        "enonce": "Accordez les participes passés entre parenthèses et justifiez chaque réponse.\n\n1) Les mangues que Fatou a (acheter) au marché de Kaolack étaient délicieuses.\n2) Les pêcheurs sont (rentrer) de Saint-Louis avant la nuit.\n3) Les invitées se sont (saluer) dans la cour.\n4) Awa et Ndèye se sont (parler) longuement.\n5) Le thiéboudienne que nous avons (manger) hier chez ma tante était excellent.\n6) Quelle belle fête nous avons (passer) à Joal !",
+        "corrige_etapes": [
+          "1) achetées : avec l'auxiliaire avoir, le participe s'accorde avec le COD « que » (mis pour « les mangues », féminin pluriel) placé avant le verbe.",
+          "2) rentrés : avec l'auxiliaire être, le participe s'accorde avec le sujet « les pêcheurs » (masculin pluriel).",
+          "3) saluées : verbe pronominal ; le pronom « se » est COD (elles ont salué quelqu'un : elles-mêmes, les unes les autres) et placé avant le verbe : accord avec « les invitées » (féminin pluriel).",
+          "4) parlé : verbe pronominal dont le pronom « se » est complément d'objet indirect (on parle à quelqu'un) : le participe reste invariable.",
+          "5) mangé : le COD « que » (mis pour « le thiéboudienne », masculin singulier) est placé avant le verbe ; le participe prend donc la forme du masculin singulier.",
+          "6) passée : le COD « quelle belle fête » est placé avant le verbe ; accord avec « fête » (féminin singulier)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -11242,6 +11286,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Proposition de réécriture modèle : « Dès les premières lueurs du jour, le marché de Tilène s’éveille tel un immense orchestre matinal. La foule murmure, s’anime, puis explose en une symphonie joyeuse où se mêlent rires, clameurs et marchandages animés. Entre les étals chatoyants de tissus multicolores et les pyramides de fruits frais, les voix chaleureuses des vendeuses interpellent les passants dans une effervescence ininterrompue. »"
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les mots wolof dans le français du Sénégal : emprunts et sens",
+        "enonce": "Dans le français parlé au Sénégal, de nombreux mots viennent du wolof : téranga, bissap, sabar, thiéboudienne, toubab.\n\n1) Donnez le sens de chacun de ces cinq mots.\n2) Comment appelle-t-on, en lexicologie, un mot pris à une autre langue ? Expliquez pourquoi ces mots sont utilisés.\n3) Proposez un équivalent français pour « téranga » et dites ce que le mot wolof exprime en plus.\n4) Le mot « toubab » est-il toujours neutre ? Justifiez en une phrase.",
+        "corrige_etapes": [
+          "1) téranga : hospitalité, sens de l'accueil généreux, valeur centrale de la culture sénégalaise. bissap : boisson rouge préparée avec des fleurs d'hibiscus (oseille de Guinée). sabar : tambour wolof, et par extension la danse et la fête qui l'accompagnent. thiéboudienne : plat de riz au poisson, très répandu au Sénégal. toubab : mot qui désigne une personne d'origine européenne.",
+          "2) Un mot pris à une autre langue est un emprunt. Ces mots sont utilisés parce qu'ils désignent des réalités locales (plats, objets, valeurs) pour lesquelles le français n'a pas de mot exactement équivalent ; ils enrichissent le vocabulaire.",
+          "3) Équivalent : « hospitalité ». Le mot wolof exprime en plus une valeur culturelle de partage et de fierté : accueillir l'étranger fait partie de l'identité du pays, ce que le mot français rend moins fortement.",
+          "4) Non : selon le contexte et le ton, « toubab » peut être neutre, familier ou moqueur ; il faut donc l'employer avec prudence."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -11687,6 +11745,21 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Pour un élève de 3ème, le roman transmet le goût de l’effort persévérant, le sens de la responsabilité et l’idée que la réussite véritable exige de la rigueur et du courage face aux difficultés."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Quatre grandes œuvres d'auteurs sénégalais : genres, narrateurs et thèmes",
+        "enonce": "Voici quatre œuvres d'auteurs sénégalais : « Une si longue lettre », « L'Aventure ambiguë », « Les Bouts de bois de Dieu » et « Les Contes d'Amadou Koumba ». Elles ne figurent pas forcément au programme de votre classe ; confirmez avec votre professeur la liste officielle.\n\n1) Associez chaque titre à son auteur et à son genre : Mariama Bâ, Cheikh Hamidou Kane, Sembène Ousmane, Birago Diop ; roman épistolaire, roman, contes, roman social.\n2) Dans « Une si longue lettre », qui écrit à qui ? Quelle est la forme du récit et qui est le narrateur ?\n3) Pourquoi le choix de la lettre convient-il au sujet de l'œuvre ?\n4) « Les Bouts de bois de Dieu » s'inspire de la grève des cheminots du Dakar-Niger (1947-1948). En quoi ce roman est-il à la fois une fiction et un témoignage historique ?",
+        "corrige_etapes": [
+          "1) « Une si longue lettre » : Mariama Bâ, roman épistolaire (1979). « L'Aventure ambiguë » : Cheikh Hamidou Kane, roman (1961). « Les Bouts de bois de Dieu » : Sembène Ousmane, roman social inspiré d'un fait historique (1960). « Les Contes d'Amadou Koumba » : Birago Diop, recueil de contes (1947).",
+          "2) Ramatoulaye écrit à son amie Aïssatou. Le récit prend la forme d'une longue lettre ; le narrateur est un narrateur-personnage (narration à la première personne), qui raconte sa propre vie, son veuvage et les épreuves de la condition féminine.",
+          "3) La lettre convient parce qu'elle permet la confidence : l'héroïne s'adresse à une amie proche et peut dire librement ses sentiments, ses souvenirs et sa révolte, ce qui donne une voix personnelle à un sujet de société (place des femmes, mariage, polygamie).",
+          "4) C'est une fiction, car les personnages et les scènes sont inventés ; c'est aussi un témoignage, parce que le roman s'appuie sur une grève réelle, celle des cheminots africains qui réclamaient l'égalité de traitement, et fait vivre les conditions de travail et de lutte de l'époque. On peut le relier à l'histoire du syndicalisme étudiée en classe d'histoire.",
+          "5) Méthode : pour toute œuvre intégrale, savoir donner l'auteur, le genre, le narrateur, le cadre, les personnages principaux et le thème central."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -12136,6 +12209,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion modèle : En somme, le téléphone portable n'est ni un ennemi absolu ni un outil miracle : tout dépend de l'usage que l'on en fait. S'il doit rester éteint en classe et rangé pendant les heures de sommeil, il peut devenir un allié précieux pour apprendre dès lors que les parents fixent des règles claires et que le collégien fait preuve de responsabilité. L'essentiel n'est donc pas d'interdire la technologie, mais d'apprendre aux jeunes à la maîtriser."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Résumer un texte sur le mouvement « Set Setal » de Dakar",
+        "enonce": "Lisez le texte suivant (109 mots).\n\n« Au début des années 1990, des jeunes de Dakar ont lancé le mouvement « Set Setal », qui signifie « être propre, rendre propre » en wolof. Chaque quartier a nettoyé ses rues, évacué les ordures et repeint les murs de fresques colorées. Cette initiative a montré que les habitants peuvent améliorer eux-mêmes leur cadre de vie sans attendre les autorités. Elle a aussi renforcé la solidarité entre voisins, car les jeunes comme les anciens y ont participé. Cependant, le mouvement s'est essoufflé avec le temps, faute de moyens et d'organisation. Aujourd'hui, la propreté des villes reste un défi que seule la participation durable de tous permettra de relever. »\n\n1) Relevez la thèse de l'auteur et deux arguments.\n2) Résumez le texte au quart de sa longueur (environ 27 mots, avec une marge de 10 %).\n3) Proposez une phrase de discussion : êtes-vous d'accord avec l'idée que la propreté d'une ville dépend de tous ses habitants ?",
+        "corrige_etapes": [
+          "1) Thèse : les habitants peuvent améliorer eux-mêmes leur cadre de vie, mais la propreté demande une participation durable de tous. Arguments : le mouvement a nettoyé et embelli les quartiers ; il a renforcé la solidarité entre voisins, jeunes et anciens.",
+          "2) Résumé modèle (29 mots) : « « Set Setal » a prouvé, dans les années 1990, que les habitants de Dakar peuvent nettoyer leurs quartiers. Essoufflé, il rappelle que la propreté exige l'engagement de tous. » La longueur attendue est d'environ 27 mots, soit de 25 à 30 mots. Le résumé reprend l'idée centrale et la restriction finale, sans exemple ni détail.",
+          "3) Réponse possible : « Je suis d'accord, car aucune équipe municipale ne peut nettoyer seule des quartiers entiers : chaque habitant qui jette ses ordures au bon endroit agit à son échelle, comme l'ont montré les jeunes de Dakar. Pourtant, l'effort des habitants doit s'accompagner de moyens publics, comme le ramassage régulier des déchets. »",
+          "4) Rappel : un résumé garde l'ordre du texte, n'ajoute aucun avis personnel et ne recopie pas les phrases."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -12580,6 +12667,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion modèle : En somme, la préservation de l'environnement est une urgence vitale pour la santé, l'agriculture et l'avenir du Sénégal. Loin d'être impuissants, les collégiens peuvent devenir de véritables ambassadeurs de l'écologie grâce à leurs gestes quotidiens et à leur engagement collectif. C'est en unissant l'éducation des jeunes, la responsabilité des citoyens et le soutien des autorités locales que nous léguerons aux générations futures un pays plus vert et plus sain."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Plan dialectique : le jeune doit-il quitter son village pour Dakar ?",
+        "enonce": "Sujet : « Pour réussir sa vie, un jeune doit-il quitter son village pour s'installer à Dakar ? »\n\n1) Dites quel type de plan convient et pourquoi.\n2) Proposez un plan détaillé en trois parties (thèse, antithèse, synthèse) avec au moins un argument et un exemple pour chaque partie.\n3) Rédigez la phrase de transition entre la thèse et l'antithèse.",
+        "corrige_etapes": [
+          "1) Le sujet pose une question à laquelle on peut répondre par oui ou par non (« doit-il... ? ») : le plan dialectique est le mieux adapté, car il permet d'examiner l'opinion favorable, puis l'opinion contraire, puis de dépasser l'opposition.",
+          "2) I. Oui : Dakar concentre les universités, les hôpitaux, les entreprises et les administrations ; un jeune de la région de Kolda peut y trouver une formation ou un emploi qui n'existent pas dans son village. II. Non : l'exode rural vide les villages de leurs bras, et les jeunes se heurtent à la vie chère, au logement difficile et au chômage dans les banlieues comme Pikine ; la terre, la pêche et l'élevage offrent aussi de vrais métiers. III. Dépassement : réussir ne dépend pas du lieu mais du projet ; on peut se former en ville puis revenir investir dans son terroir, ou profiter des villes secondaires comme Thiès, Kaolack ou Ziguinchor.",
+          "3) « Si la capitale offre de réelles chances de formation et d'emploi, elle n'est pas pour autant la seule voie de réussite, et le départ comporte aussi des risques qu'il faut mesurer. »",
+          "4) Méthode : chaque partie commence par une idée directrice, développe un ou deux arguments et les illustre par un exemple précis (lieu, métier, fait)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -13019,6 +13120,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion modèle : En conclusion, ce poème émouvant unit la beauté des paysages africains à la force intime des racines. Par ses apostrophes lyriques, ses métaphores lumineuses et l'image protectrice de la mère, l'auteur prouve que l'on peut vivre loin de sa terre natale sans jamais perdre ce qu'elle nous a transmis. Cette célébration fidèle du terroir fait écho aux grands poèmes de Léopold Sédar Senghor dédiés à son royaume d'enfance à Joal."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Commenter un passage sur l'île de Gorée",
+        "enonce": "Texte rédigé pour l'exercice : « Sur l'île de Gorée, la Maison des Esclaves se dresse face à l'océan. Ses murs ocre gardent le silence des siècles. Par la porte étroite qui s'ouvre sur les vagues, des hommes, des femmes et des enfants partaient pour ne plus revenir. »\n\n1) Appliquez la méthode « Citer, Nommer, Interpréter » aux deux procédés suivants : « Ses murs ocre gardent le silence des siècles » et « des hommes, des femmes et des enfants ».\n2) Proposez deux axes pour un commentaire composé de ce passage.\n3) Rédigez le paragraphe correspondant au premier axe.",
+        "corrige_etapes": [
+          "1) Citer : « Ses murs ocre gardent le silence des siècles » ; nommer : personnification (des murs, qui sont des objets, « gardent » un silence comme des êtres vivants) ; interpréter : le lieu devient un témoin de l'histoire, il conserve la mémoire de la traite des esclaves. Citer : « des hommes, des femmes et des enfants » ; nommer : énumération ternaire ; interpréter : elle insiste sur le fait que personne n'a été épargné, quel que soit l'âge ou le sexe, et donne une dimension humaine à la tragédie.",
+          "2) Axe 1 : un lieu qui garde la mémoire (personnification, cadre face à l'océan). Axe 2 : la souffrance humaine évoquée avec sobriété (énumération, formule « pour ne plus revenir »).",
+          "3) Paragraphe : « Le texte fait d'abord de la Maison des Esclaves un lieu qui garde la mémoire. La phrase « Ses murs ocre gardent le silence des siècles » est une personnification : les murs, qui sont des objets, semblent conserver volontairement un silence. Ce procédé les transforme en témoins muets de l'histoire. Il suggère que le passé de l'île de Gorée reste présent, même si plus personne n'en parle, et invite le lecteur au recueillement. »",
+          "4) Rappel : un commentaire n'est pas un résumé ; chaque idée s'appuie sur une citation, un procédé nommé et une interprétation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -13462,6 +13577,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion modèle : En somme, les réseaux sociaux sont à double tranchant : dangereux lorsqu'ils remplacent le travail personnel et le sommeil, ils deviennent utiles dès qu'ils servent à s'informer et à s'entraider. La réussite scolaire au collège ne dépend donc pas de l'outil lui-même, mais de la discipline de l'élève et de l'accompagnement des parents. Apprendre à gérer son temps d'écran est aujourd'hui une compétence essentielle pour réussir ses études et préparer son avenir."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Composition : le sabar et la musique traditionnelle face aux musiques modernes",
+        "enonce": "Sujet : « Certains jeunes Sénégalais estiment que le sabar et la musique traditionnelle sont dépassés et préfèrent les musiques venues d'ailleurs. Que pensez-vous de cette opinion ? Vous donnerez votre point de vue en vous appuyant sur des arguments et des exemples précis. »\n\n1) Identifiez le thème et la question posée.\n2) Proposez un plan en deux parties avec deux arguments chacune.\n3) Rédigez un paragraphe argumenté selon la méthode A-E-E (Affirmation, Explication, Exemple).",
+        "corrige_etapes": [
+          "1) Thème : la place de la musique traditionnelle chez les jeunes. Question : faut-il considérer le sabar comme dépassé ? On attend un avis nuancé et argumenté.",
+          "2) Plan possible. I. Les raisons de cette opinion : (a) les musiques modernes, diffusées par la radio, la télévision et les réseaux sociaux, séduisent par leur rythme et leur nouveauté ; (b) certains jeunes associent le sabar aux cérémonies familiales et le jugent peu adapté à leur quotidien. II. Pourquoi la tradition reste vivante : (a) le sabar fait partie de l'identité culturelle et rassemble les familles lors des baptêmes et des mariages ; (b) la musique sénégalaise moderne puise elle-même dans les rythmes traditionnels, comme le mbalax, qui s'appuie sur les percussions wolof.",
+          "3) Paragraphe : « Le sabar reste vivant parce qu'il nourrit la création moderne. En effet, de nombreux artistes sénégalais construisent leurs morceaux sur des rythmes de percussions traditionnelles, qu'ils adaptent aux instruments électriques. Par exemple, le mbalax, très populaire chez les jeunes, doit beaucoup aux tambours du sabar. La tradition n'est donc pas dépassée : elle se renouvelle. »",
+          "4) Conseil : terminer l'argumentation par une courte conclusion qui répond clairement à la question posée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

@@ -219,6 +219,21 @@
         "3. Pour un élève de 3ème, le roman transmet le goût de l’effort persévérant, le sens de la responsabilité et l’idée que la réussite véritable exige de la rigueur et du courage face aux difficultés."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Quatre grandes œuvres d'auteurs sénégalais : genres, narrateurs et thèmes",
+      "enonce": "Voici quatre œuvres d'auteurs sénégalais : « Une si longue lettre », « L'Aventure ambiguë », « Les Bouts de bois de Dieu » et « Les Contes d'Amadou Koumba ». Elles ne figurent pas forcément au programme de votre classe ; confirmez avec votre professeur la liste officielle.\n\n1) Associez chaque titre à son auteur et à son genre : Mariama Bâ, Cheikh Hamidou Kane, Sembène Ousmane, Birago Diop ; roman épistolaire, roman, contes, roman social.\n2) Dans « Une si longue lettre », qui écrit à qui ? Quelle est la forme du récit et qui est le narrateur ?\n3) Pourquoi le choix de la lettre convient-il au sujet de l'œuvre ?\n4) « Les Bouts de bois de Dieu » s'inspire de la grève des cheminots du Dakar-Niger (1947-1948). En quoi ce roman est-il à la fois une fiction et un témoignage historique ?",
+      "corrige_etapes": [
+        "1) « Une si longue lettre » : Mariama Bâ, roman épistolaire (1979). « L'Aventure ambiguë » : Cheikh Hamidou Kane, roman (1961). « Les Bouts de bois de Dieu » : Sembène Ousmane, roman social inspiré d'un fait historique (1960). « Les Contes d'Amadou Koumba » : Birago Diop, recueil de contes (1947).",
+        "2) Ramatoulaye écrit à son amie Aïssatou. Le récit prend la forme d'une longue lettre ; le narrateur est un narrateur-personnage (narration à la première personne), qui raconte sa propre vie, son veuvage et les épreuves de la condition féminine.",
+        "3) La lettre convient parce qu'elle permet la confidence : l'héroïne s'adresse à une amie proche et peut dire librement ses sentiments, ses souvenirs et sa révolte, ce qui donne une voix personnelle à un sujet de société (place des femmes, mariage, polygamie).",
+        "4) C'est une fiction, car les personnages et les scènes sont inventés ; c'est aussi un témoignage, parce que le roman s'appuie sur une grève réelle, celle des cheminots africains qui réclamaient l'égalité de traitement, et fait vivre les conditions de travail et de lutte de l'époque. On peut le relier à l'histoire du syndicalisme étudiée en classe d'histoire.",
+        "5) Méthode : pour toute œuvre intégrale, savoir donner l'auteur, le genre, le narrateur, le cadre, les personnages principaux et le thème central."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -217,6 +217,20 @@
         "Conclusion modèle : En conclusion, ce poème émouvant unit la beauté des paysages africains à la force intime des racines. Par ses apostrophes lyriques, ses métaphores lumineuses et l'image protectrice de la mère, l'auteur prouve que l'on peut vivre loin de sa terre natale sans jamais perdre ce qu'elle nous a transmis. Cette célébration fidèle du terroir fait écho aux grands poèmes de Léopold Sédar Senghor dédiés à son royaume d'enfance à Joal."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Commenter un passage sur l'île de Gorée",
+      "enonce": "Texte rédigé pour l'exercice : « Sur l'île de Gorée, la Maison des Esclaves se dresse face à l'océan. Ses murs ocre gardent le silence des siècles. Par la porte étroite qui s'ouvre sur les vagues, des hommes, des femmes et des enfants partaient pour ne plus revenir. »\n\n1) Appliquez la méthode « Citer, Nommer, Interpréter » aux deux procédés suivants : « Ses murs ocre gardent le silence des siècles » et « des hommes, des femmes et des enfants ».\n2) Proposez deux axes pour un commentaire composé de ce passage.\n3) Rédigez le paragraphe correspondant au premier axe.",
+      "corrige_etapes": [
+        "1) Citer : « Ses murs ocre gardent le silence des siècles » ; nommer : personnification (des murs, qui sont des objets, « gardent » un silence comme des êtres vivants) ; interpréter : le lieu devient un témoin de l'histoire, il conserve la mémoire de la traite des esclaves. Citer : « des hommes, des femmes et des enfants » ; nommer : énumération ternaire ; interpréter : elle insiste sur le fait que personne n'a été épargné, quel que soit l'âge ou le sexe, et donne une dimension humaine à la tragédie.",
+        "2) Axe 1 : un lieu qui garde la mémoire (personnification, cadre face à l'océan). Axe 2 : la souffrance humaine évoquée avec sobriété (énumération, formule « pour ne plus revenir »).",
+        "3) Paragraphe : « Le texte fait d'abord de la Maison des Esclaves un lieu qui garde la mémoire. La phrase « Ses murs ocre gardent le silence des siècles » est une personnification : les murs, qui sont des objets, semblent conserver volontairement un silence. Ce procédé les transforme en témoins muets de l'histoire. Il suggère que le passé de l'île de Gorée reste présent, même si plus personne n'en parle, et invite le lecteur au recueillement. »",
+        "4) Rappel : un commentaire n'est pas un résumé ; chaque idée s'appuie sur une citation, un procédé nommé et une interprétation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

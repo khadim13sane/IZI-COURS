@@ -225,6 +225,20 @@
         "4. Rappel de vigilance BFEM : pour vérifier que « développe » est bien au subjonctif après « bien que », on peut remplacer mentalement par un verbe du 3ème groupe comme « faire » (« Bien que la lecture fasse grandir l’esprit... »)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Analyser des phrases de la vie quotidienne à Dakar et à Thiès",
+      "enonce": "Lisez les phrases suivantes.\n\na) « Quand la pluie tombe sur Kaolack, les vendeurs de la rue rentrent leurs étals. »\nb) « Aminata, qui vend du bissap près du marché Sandaga, affirme que les clients sont plus nombreux le vendredi. »\nc) « Les enfants de Thiès attendent la Tabaski avec impatience. »\nd) « Le pêcheur de Soumbédioune tire sa pirogue sur la plage et prépare ses filets. »\n\n1) Indiquez pour chaque phrase si elle est simple ou complexe et donnez le nombre de propositions.\n2) Pour la phrase b), relevez la principale et les subordonnées, en précisant la nature et la fonction de chacune.\n3) Transformez la phrase c) en phrase complexe en remplaçant « la Tabaski » par une proposition subordonnée.",
+      "corrige_etapes": [
+        "1) a) Phrase complexe, 2 propositions (une principale et une subordonnée circonstancielle de temps). b) Phrase complexe, 3 propositions. c) Phrase simple : un seul verbe conjugué, « attendent ». d) Phrase complexe, 2 propositions indépendantes coordonnées par « et » (le sujet « le pêcheur » est commun) : il y a coordination, sans subordination.",
+        "2) Principale : « Aminata affirme ». Subordonnée relative « qui vend du bissap près du marché Sandaga » : elle complète l'antécédent « Aminata » (fonction : complément de l'antécédent, introduite par le pronom relatif « qui »). Subordonnée complétive « que les clients sont plus nombreux le vendredi » : elle est complément d'objet direct du verbe « affirme » (introduite par la conjonction « que »).",
+        "3) « Les enfants de Thiès attendent avec impatience que la Tabaski arrive. » La subordonnée complétive « que la Tabaski arrive » est complément d'objet du verbe « attendent » ; le verbe est au subjonctif après « attendre que ».",
+        "4) Méthode : on compte les verbes conjugués pour compter les propositions ; on cherche ensuite le mot qui introduit chaque subordonnée (conjonction, pronom relatif) pour en trouver la nature."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

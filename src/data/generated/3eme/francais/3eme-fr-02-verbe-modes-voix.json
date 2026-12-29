@@ -222,6 +222,20 @@
         "3. « soit » est au subjonctif présent du verbe « être ». Il est obligatoire parce qu’il se trouve dans une proposition subordonnée circonstancielle de but introduite par la locution conjonctive « afin que »."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les temps du récit : l'arrivée des cousins de Ziguinchor",
+      "enonce": "Lisez le texte suivant.\n\n« Ndèye préparait le thiéboudienne lorsque ses cousins de Ziguinchor arrivèrent. Ils avaient voyagé toute la nuit. Elle les accueillit avec joie et leur servit du bissap glacé. Demain, nous irons tous à la plage de Yoff. »\n\n1) Donnez le temps et la valeur des verbes suivants : préparait, arrivèrent, avaient voyagé, accueillit, irons.\n2) Mettez la phrase « Elle les accueillit avec joie » à la voix passive.\n3) Mettez les verbes « accueillit » et « servit » au passé composé en faisant les accords nécessaires.",
+      "corrige_etapes": [
+        "1) « préparait » : imparfait, action en cours qui sert de cadre au récit. « arrivèrent » : passé simple, action ponctuelle qui interrompt le décor. « avaient voyagé » : plus-que-parfait, action antérieure à celles du passé simple. « accueillit » : passé simple, action de premier plan. « irons » : futur simple, action à venir.",
+        "2) « Ils furent accueillis avec joie par elle. » Le complément d'objet « les » (les cousins, masculin pluriel) devient sujet ; le verbe « accueillir » passe à la forme « être + participe passé » au temps de départ (passé simple) et le participe s'accorde avec le sujet.",
+        "3) « Elle les a accueillis avec joie et leur a servi du bissap glacé. » Le participe « accueillis » s'accorde avec le COD « les » placé avant l'auxiliaire. Le participe « servi » reste invariable, car « leur » est un complément d'objet indirect et le COD « du bissap » est placé après.",
+        "4) À retenir : l'imparfait décrit le décor, le passé simple fait avancer l'action, le plus-que-parfait marque l'antériorité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

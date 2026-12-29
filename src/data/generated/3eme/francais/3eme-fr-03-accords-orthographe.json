@@ -224,6 +224,22 @@
         "3. Réécriture : « Les jeunes garçons se sont rappelé les recommandations que leur grand-mère leur avait données, puis ils se sont rendus à l’école, tout fiers de leur réussite. » (Notez : « rappelé » reste invariable ; « données » s’accorde au féminin pluriel avec « recommandations » ; « tout fiers » : au masculin pluriel, l’adverbe « tout » reste invariable « tout » !)"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Accorder les participes passés : fêtes, plats et marchés du Sénégal",
+      "enonce": "Accordez les participes passés entre parenthèses et justifiez chaque réponse.\n\n1) Les mangues que Fatou a (acheter) au marché de Kaolack étaient délicieuses.\n2) Les pêcheurs sont (rentrer) de Saint-Louis avant la nuit.\n3) Les invitées se sont (saluer) dans la cour.\n4) Awa et Ndèye se sont (parler) longuement.\n5) Le thiéboudienne que nous avons (manger) hier chez ma tante était excellent.\n6) Quelle belle fête nous avons (passer) à Joal !",
+      "corrige_etapes": [
+        "1) achetées : avec l'auxiliaire avoir, le participe s'accorde avec le COD « que » (mis pour « les mangues », féminin pluriel) placé avant le verbe.",
+        "2) rentrés : avec l'auxiliaire être, le participe s'accorde avec le sujet « les pêcheurs » (masculin pluriel).",
+        "3) saluées : verbe pronominal ; le pronom « se » est COD (elles ont salué quelqu'un : elles-mêmes, les unes les autres) et placé avant le verbe : accord avec « les invitées » (féminin pluriel).",
+        "4) parlé : verbe pronominal dont le pronom « se » est complément d'objet indirect (on parle à quelqu'un) : le participe reste invariable.",
+        "5) mangé : le COD « que » (mis pour « le thiéboudienne », masculin singulier) est placé avant le verbe ; le participe prend donc la forme du masculin singulier.",
+        "6) passée : le COD « quelle belle fête » est placé avant le verbe ; accord avec « fête » (féminin singulier)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

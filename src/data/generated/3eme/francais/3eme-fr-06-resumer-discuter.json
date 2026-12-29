@@ -223,6 +223,20 @@
         "Conclusion modèle : En somme, le téléphone portable n'est ni un ennemi absolu ni un outil miracle : tout dépend de l'usage que l'on en fait. S'il doit rester éteint en classe et rangé pendant les heures de sommeil, il peut devenir un allié précieux pour apprendre dès lors que les parents fixent des règles claires et que le collégien fait preuve de responsabilité. L'essentiel n'est donc pas d'interdire la technologie, mais d'apprendre aux jeunes à la maîtriser."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Résumer un texte sur le mouvement « Set Setal » de Dakar",
+      "enonce": "Lisez le texte suivant (109 mots).\n\n« Au début des années 1990, des jeunes de Dakar ont lancé le mouvement « Set Setal », qui signifie « être propre, rendre propre » en wolof. Chaque quartier a nettoyé ses rues, évacué les ordures et repeint les murs de fresques colorées. Cette initiative a montré que les habitants peuvent améliorer eux-mêmes leur cadre de vie sans attendre les autorités. Elle a aussi renforcé la solidarité entre voisins, car les jeunes comme les anciens y ont participé. Cependant, le mouvement s'est essoufflé avec le temps, faute de moyens et d'organisation. Aujourd'hui, la propreté des villes reste un défi que seule la participation durable de tous permettra de relever. »\n\n1) Relevez la thèse de l'auteur et deux arguments.\n2) Résumez le texte au quart de sa longueur (environ 27 mots, avec une marge de 10 %).\n3) Proposez une phrase de discussion : êtes-vous d'accord avec l'idée que la propreté d'une ville dépend de tous ses habitants ?",
+      "corrige_etapes": [
+        "1) Thèse : les habitants peuvent améliorer eux-mêmes leur cadre de vie, mais la propreté demande une participation durable de tous. Arguments : le mouvement a nettoyé et embelli les quartiers ; il a renforcé la solidarité entre voisins, jeunes et anciens.",
+        "2) Résumé modèle (29 mots) : « « Set Setal » a prouvé, dans les années 1990, que les habitants de Dakar peuvent nettoyer leurs quartiers. Essoufflé, il rappelle que la propreté exige l'engagement de tous. » La longueur attendue est d'environ 27 mots, soit de 25 à 30 mots. Le résumé reprend l'idée centrale et la restriction finale, sans exemple ni détail.",
+        "3) Réponse possible : « Je suis d'accord, car aucune équipe municipale ne peut nettoyer seule des quartiers entiers : chaque habitant qui jette ses ordures au bon endroit agit à son échelle, comme l'ont montré les jeunes de Dakar. Pourtant, l'effort des habitants doit s'accompagner de moyens publics, comme le ramassage régulier des déchets. »",
+        "4) Rappel : un résumé garde l'ordre du texte, n'ajoute aucun avis personnel et ne recopie pas les phrases."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

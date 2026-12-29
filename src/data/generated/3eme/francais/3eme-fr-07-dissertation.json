@@ -222,6 +222,20 @@
         "Conclusion modèle : En somme, la préservation de l'environnement est une urgence vitale pour la santé, l'agriculture et l'avenir du Sénégal. Loin d'être impuissants, les collégiens peuvent devenir de véritables ambassadeurs de l'écologie grâce à leurs gestes quotidiens et à leur engagement collectif. C'est en unissant l'éducation des jeunes, la responsabilité des citoyens et le soutien des autorités locales que nous léguerons aux générations futures un pays plus vert et plus sain."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Plan dialectique : le jeune doit-il quitter son village pour Dakar ?",
+      "enonce": "Sujet : « Pour réussir sa vie, un jeune doit-il quitter son village pour s'installer à Dakar ? »\n\n1) Dites quel type de plan convient et pourquoi.\n2) Proposez un plan détaillé en trois parties (thèse, antithèse, synthèse) avec au moins un argument et un exemple pour chaque partie.\n3) Rédigez la phrase de transition entre la thèse et l'antithèse.",
+      "corrige_etapes": [
+        "1) Le sujet pose une question à laquelle on peut répondre par oui ou par non (« doit-il... ? ») : le plan dialectique est le mieux adapté, car il permet d'examiner l'opinion favorable, puis l'opinion contraire, puis de dépasser l'opposition.",
+        "2) I. Oui : Dakar concentre les universités, les hôpitaux, les entreprises et les administrations ; un jeune de la région de Kolda peut y trouver une formation ou un emploi qui n'existent pas dans son village. II. Non : l'exode rural vide les villages de leurs bras, et les jeunes se heurtent à la vie chère, au logement difficile et au chômage dans les banlieues comme Pikine ; la terre, la pêche et l'élevage offrent aussi de vrais métiers. III. Dépassement : réussir ne dépend pas du lieu mais du projet ; on peut se former en ville puis revenir investir dans son terroir, ou profiter des villes secondaires comme Thiès, Kaolack ou Ziguinchor.",
+        "3) « Si la capitale offre de réelles chances de formation et d'emploi, elle n'est pas pour autant la seule voie de réussite, et le départ comporte aussi des risques qu'il faut mesurer. »",
+        "4) Méthode : chaque partie commence par une idée directrice, développe un ou deux arguments et les illustre par un exemple précis (lieu, métier, fait)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

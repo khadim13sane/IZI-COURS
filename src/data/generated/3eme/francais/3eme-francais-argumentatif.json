@@ -221,6 +221,20 @@
         "Conclusion modèle : En somme, les réseaux sociaux sont à double tranchant : dangereux lorsqu'ils remplacent le travail personnel et le sommeil, ils deviennent utiles dès qu'ils servent à s'informer et à s'entraider. La réussite scolaire au collège ne dépend donc pas de l'outil lui-même, mais de la discipline de l'élève et de l'accompagnement des parents. Apprendre à gérer son temps d'écran est aujourd'hui une compétence essentielle pour réussir ses études et préparer son avenir."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Composition : le sabar et la musique traditionnelle face aux musiques modernes",
+      "enonce": "Sujet : « Certains jeunes Sénégalais estiment que le sabar et la musique traditionnelle sont dépassés et préfèrent les musiques venues d'ailleurs. Que pensez-vous de cette opinion ? Vous donnerez votre point de vue en vous appuyant sur des arguments et des exemples précis. »\n\n1) Identifiez le thème et la question posée.\n2) Proposez un plan en deux parties avec deux arguments chacune.\n3) Rédigez un paragraphe argumenté selon la méthode A-E-E (Affirmation, Explication, Exemple).",
+      "corrige_etapes": [
+        "1) Thème : la place de la musique traditionnelle chez les jeunes. Question : faut-il considérer le sabar comme dépassé ? On attend un avis nuancé et argumenté.",
+        "2) Plan possible. I. Les raisons de cette opinion : (a) les musiques modernes, diffusées par la radio, la télévision et les réseaux sociaux, séduisent par leur rythme et leur nouveauté ; (b) certains jeunes associent le sabar aux cérémonies familiales et le jugent peu adapté à leur quotidien. II. Pourquoi la tradition reste vivante : (a) le sabar fait partie de l'identité culturelle et rassemble les familles lors des baptêmes et des mariages ; (b) la musique sénégalaise moderne puise elle-même dans les rythmes traditionnels, comme le mbalax, qui s'appuie sur les percussions wolof.",
+        "3) Paragraphe : « Le sabar reste vivant parce qu'il nourrit la création moderne. En effet, de nombreux artistes sénégalais construisent leurs morceaux sur des rythmes de percussions traditionnelles, qu'ils adaptent aux instruments électriques. Par exemple, le mbalax, très populaire chez les jeunes, doit beaucoup aux tambours du sabar. La tradition n'est donc pas dépassée : elle se renouvelle. »",
+        "4) Conseil : terminer l'argumentation par une courte conclusion qui répond clairement à la question posée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

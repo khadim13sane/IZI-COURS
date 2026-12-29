@@ -222,6 +222,20 @@
         "Proposition de réécriture modèle : « Dès les premières lueurs du jour, le marché de Tilène s’éveille tel un immense orchestre matinal. La foule murmure, s’anime, puis explose en une symphonie joyeuse où se mêlent rires, clameurs et marchandages animés. Entre les étals chatoyants de tissus multicolores et les pyramides de fruits frais, les voix chaleureuses des vendeuses interpellent les passants dans une effervescence ininterrompue. »"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les mots wolof dans le français du Sénégal : emprunts et sens",
+      "enonce": "Dans le français parlé au Sénégal, de nombreux mots viennent du wolof : téranga, bissap, sabar, thiéboudienne, toubab.\n\n1) Donnez le sens de chacun de ces cinq mots.\n2) Comment appelle-t-on, en lexicologie, un mot pris à une autre langue ? Expliquez pourquoi ces mots sont utilisés.\n3) Proposez un équivalent français pour « téranga » et dites ce que le mot wolof exprime en plus.\n4) Le mot « toubab » est-il toujours neutre ? Justifiez en une phrase.",
+      "corrige_etapes": [
+        "1) téranga : hospitalité, sens de l'accueil généreux, valeur centrale de la culture sénégalaise. bissap : boisson rouge préparée avec des fleurs d'hibiscus (oseille de Guinée). sabar : tambour wolof, et par extension la danse et la fête qui l'accompagnent. thiéboudienne : plat de riz au poisson, très répandu au Sénégal. toubab : mot qui désigne une personne d'origine européenne.",
+        "2) Un mot pris à une autre langue est un emprunt. Ces mots sont utilisés parce qu'ils désignent des réalités locales (plats, objets, valeurs) pour lesquelles le français n'a pas de mot exactement équivalent ; ils enrichissent le vocabulaire.",
+        "3) Équivalent : « hospitalité ». Le mot wolof exprime en plus une valeur culturelle de partage et de fierté : accueillir l'étranger fait partie de l'identité du pays, ce que le mot français rend moins fortement.",
+        "4) Non : selon le contexte et le ton, « toubab » peut être neutre, familier ou moqueur ; il faut donc l'employer avec prudence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
