@@ -9,6 +9,7 @@
  * Base de leçons et ressources de Daraji.
  */
 
+import { SERIES_BY_CLASS_SUBJECT } from './curriculum.js';
 import { LESSONS_6EME_MATHS_SUITE } from './lessons-6eme-maths-part2.js';
 import { LESSONS_6EME_MATHS_GEOM_FIN } from './lessons-6eme-maths-part3.js';
 import { LESSONS_6EME_FRANCAIS_PART1 } from './lessons-6eme-francais-part1.js';
@@ -1756,4 +1757,19 @@ const BASE_LESSONS = [
   }
 ];
 
-export const INITIAL_LESSONS = mergeGeneratedLessons(BASE_LESSONS, GENERATED_LESSONS);
+/**
+ * Série d'une leçon : séparateur unique « , » (« L & S » devient « L, S ») et valeur par défaut quand
+ * le fichier source n'en porte pas (3ème : tronc commun ; lycée : séries de SERIES_BY_CLASS_SUBJECT,
+ * sinon « L, S » pour les matières communes). Les variantes propres à un chapitre sont conservées.
+ */
+function normalizeLessonSeries(lesson) {
+  const raw = typeof lesson.series === 'string' ? lesson.series.trim() : '';
+  if (raw) return { ...lesson, series: raw.replace(/\s*&\s*/g, ', ') };
+  if (!lesson.classId) return lesson;
+  if (['6eme', '5eme', '4eme'].includes(lesson.classId)) return { ...lesson, series: 'Tronc commun' };
+  if (lesson.classId === '3eme') return { ...lesson, series: 'Tronc commun (BFEM)' };
+  const known = SERIES_BY_CLASS_SUBJECT[`${lesson.classId}:${lesson.subjectId}`];
+  return { ...lesson, series: known ? known.join(', ') : 'L, S' };
+}
+
+export const INITIAL_LESSONS = mergeGeneratedLessons(BASE_LESSONS, GENERATED_LESSONS).map(normalizeLessonSeries);
