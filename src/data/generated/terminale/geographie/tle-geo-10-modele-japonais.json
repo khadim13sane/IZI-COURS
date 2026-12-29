@@ -98,7 +98,10 @@
           "contenu": "Depuis les années 1980, les firmes japonaises produisent une grande partie de leurs biens hors de l’archipel (en ASEAN, en Chine, aux USA et en Europe). Le Japon tire ainsi des revenus considérables non seulement de ses exportations, mais surtout de ses investissements directs à l’étranger."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-geo-10-archipel-modele-japon"
+      ]
     },
     {
       "titre": "3. Des fragilités internes préoccupantes : vieillissement, dette publique et stagnation",
@@ -443,5 +446,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-geo-10-archipel-modele-japon",
+      "titre": "Le modèle économique japonais : contraintes surmontées, mégalopole et défis",
+      "legende": "Synthèse opposant les contraintes extrêmes de l’archipel aux réponses industrielles et territoriales (Mégalopole, keiretsu, robotique) ainsi qu’aux fragilités contemporaines.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le modèle japonais : de la contrainte naturelle à la haute technologie</text>\n\n  <!-- Left: Contraintes -> Réponses -->\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"106\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"177\" y=\"66\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">1. Contraintes naturelles extrêmes</text>\n  <text x=\"36\" y=\"85\" font-size=\"9.5\" fill=\"#0F172A\">- Archipel exigu (378 000 km²), 75 % de montagnes</text>\n  <text x=\"36\" y=\"101\" font-size=\"9.5\" fill=\"#0F172A\">- Risques majeurs : séismes, tsunamis (2011), typhons</text>\n  <text x=\"36\" y=\"117\" font-size=\"9.5\" fill=\"#0F172A\">- Quasi-absence de matières premières et d’énergie</text>\n  <text x=\"36\" y=\"135\" font-size=\"9.5\" font-weight=\"600\" fill=\"#E85D3F\">→ Contrainte transformée en moteur d’innovation</text>\n\n  <rect x=\"24\" y=\"164\" width=\"306\" height=\"154\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"177\" y=\"184\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">2. Piliers de la puissance &amp; Mégalopole</text>\n  <text x=\"36\" y=\"204\" font-size=\"9.5\" fill=\"#0F172A\">- Mégalopole japonaise (Tokyo–Nagoya–Osaka–Fukuoka) :</text>\n  <text x=\"44\" y=\"218\" font-size=\"9.5\" fill=\"#334155\">100 M hab., terre-pleins industriels (ZIP), Shinkansen</text>\n  <text x=\"36\" y=\"236\" font-size=\"9.5\" fill=\"#0F172A\">- État stratège (ex-MITI/METI) + Keiretsu &amp; Sogo Shosha</text>\n  <text x=\"36\" y=\"253\" font-size=\"9.5\" fill=\"#0F172A\">- Toyotisme (juste-à-temps), robotique, R&amp;D (&gt; 3 % PIB)</text>\n  <text x=\"36\" y=\"270\" font-size=\"9.5\" fill=\"#0F172A\">- 1er créancier mondial · Soft power (manga, culture)</text>\n  <text x=\"36\" y=\"294\" font-size=\"9.5\" font-weight=\"700\" fill=\"#047857\">Économie de transformation ouverte sur le Pacifique</text>\n\n  <!-- Right: Défis contemporains -->\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"272\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"503\" y=\"65\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">3. Fragilités &amp; repositionnement</text>\n\n  <rect x=\"366\" y=\"90\" width=\"274\" height=\"54\" rx=\"6\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/>\n  <text x=\"378\" y=\"108\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">Choc démographique aigu</text>\n  <text x=\"378\" y=\"124\" font-size=\"9.5\" fill=\"#0F172A\">~29 % de 65 ans et + · Déclin de la population</text>\n  <text x=\"378\" y=\"137\" font-size=\"9\" fill=\"#475569\">Pénurie de main-d’œuvre (réponse : robotisation)</text>\n\n  <rect x=\"366\" y=\"154\" width=\"274\" height=\"50\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/>\n  <text x=\"378\" y=\"172\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Stagnation &amp; dette publique record</text>\n  <text x=\"378\" y=\"188\" font-size=\"9.5\" fill=\"#334155\">Dette &gt; 250 % du PIB · Déflation longue (depuis 1990)</text>\n\n  <rect x=\"366\" y=\"214\" width=\"274\" height=\"44\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\"/>\n  <text x=\"378\" y=\"232\" font-size=\"10\" font-weight=\"700\" fill=\"#0F172A\">Dépendance énergétique post-Fukushima</text>\n  <text x=\"378\" y=\"248\" font-size=\"9.5\" fill=\"#334155\">Importation massive d’hydrocarbures · Relance nucléaire</text>\n\n  <rect x=\"366\" y=\"266\" width=\"274\" height=\"40\" rx=\"6\" fill=\"#ECFDF5\" stroke=\"#10B981\"/>\n  <text x=\"378\" y=\"284\" font-size=\"10\" font-weight=\"700\" fill=\"#047857\">Concurrence Chine/Corée &amp; coopération Afrique</text>\n  <text x=\"378\" y=\"299\" font-size=\"9\" fill=\"#0F172A\">TICAD · Alliance USA · Recentrage sur l’Indo-Pacifique</text>\n</svg>"
+    }
+  ]
 }

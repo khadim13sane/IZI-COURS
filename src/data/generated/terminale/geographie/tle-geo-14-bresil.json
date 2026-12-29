@@ -120,7 +120,10 @@
           "contenu": "Inaugurée en 1960 par le président Juscelino Kubitschek, dessinée par Lúcio Costa et Oscar Niemeyer, Brasília visait à déplacer le centre de gravité politique loin du littoral (Rio de Janeiro) pour peupler et intégrer le Centre-Ouest et l’Amazonie. L’aire métropolitaine compte aujourd’hui plus de 4,5 millions d’habitants."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "tle-geo-14-bresil-contrastes"
+      ]
     },
     {
       "titre": "4. Fractures sociales persistantes et défis environnementaux mondiaux",
@@ -439,5 +442,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "tle-geo-14-bresil-contrastes",
+      "titre": "Le Brésil : puissance émergente (BRICS) et contrastes régionaux",
+      "legende": "Schéma des quatre grands ensembles régionaux du Brésil (Sudeste moteur, Nordeste en retard, Centre-Ouest pionnier, Amazonie menacée) et bilan de son émergence.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le Brésil : un géant émergent au territoire à plusieurs vitesses</text>\n\n  <!-- 4 Regional Cards (2x2 grid) -->\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"108\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"36\" y=\"66\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">1. Amazonie (Nord)</text>\n  <text x=\"36\" y=\"84\" font-size=\"9.5\" fill=\"#0F172A\">- Plus vaste forêt équatoriale du monde (« poumon vert »)</text>\n  <text x=\"36\" y=\"100\" font-size=\"9.5\" fill=\"#0F172A\">- Réserve de biodiversité, d’eau et de minerais (fer)</text>\n  <text x=\"36\" y=\"116\" font-size=\"9.5\" fill=\"#E85D3F\">- Menacée par l’« arc de déforestation » (soja, bœuf,</text>\n  <text x=\"44\" y=\"130\" font-size=\"9.5\" fill=\"#E85D3F\">orpaillage) et atteintes aux peuples autochtones</text>\n\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"108\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"362\" y=\"66\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">2. Nordeste (périphérie en retard)</text>\n  <text x=\"362\" y=\"84\" font-size=\"9.5\" fill=\"#0F172A\">- Foyer historique de la colonisation (sucre, cacao)</text>\n  <text x=\"362\" y=\"100\" font-size=\"9.5\" fill=\"#0F172A\">- Intérieur semi-aride (Sertão) : pauvreté rurale</text>\n  <text x=\"362\" y=\"116\" font-size=\"9.5\" fill=\"#0F172A\">- Forte émigration interne vers le Sudeste</text>\n  <text x=\"362\" y=\"132\" font-size=\"9.5\" fill=\"#334155\">- Aides sociales (Bolsa Família) &amp; tourisme littoral</text>\n\n  <rect x=\"24\" y=\"166\" width=\"306\" height=\"106\" rx=\"8\" fill=\"#FFF7ED\" stroke=\"#E85D3F\" stroke-width=\"1.4\"/>\n  <text x=\"36\" y=\"186\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">3. Centre-Ouest (front pionnier)</text>\n  <text x=\"36\" y=\"204\" font-size=\"9.5\" fill=\"#0F172A\">- Capitale fédérale Brasilia (1960) pour équilibrer le pays</text>\n  <text x=\"36\" y=\"220\" font-size=\"9.5\" fill=\"#0F172A\">- Cœur de l’agrobusiness brésilien (Cerrado) :</text>\n  <text x=\"44\" y=\"234\" font-size=\"9.5\" fill=\"#334155\">1er exportateur mondial de soja, café, sucre, bœuf</text>\n  <text x=\"36\" y=\"254\" font-size=\"9.5\" font-weight=\"600\" fill=\"#E85D3F\">Conflits fonciers (latifundios vs Mouvement des Sans-Terre)</text>\n\n  <rect x=\"350\" y=\"166\" width=\"306\" height=\"106\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.6\"/>\n  <text x=\"362\" y=\"186\" font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">4. Sudeste &amp; Sud (Cœur économique)</text>\n  <text x=\"362\" y=\"204\" font-size=\"9.5\" fill=\"#0F172A\">- Triangle São Paulo – Rio de Janeiro – Belo Horizonte</text>\n  <text x=\"362\" y=\"220\" font-size=\"9.5\" fill=\"#0F172A\">- &gt; 55 % du PIB : finance, industrie (Embraer, Petrobras)</text>\n  <text x=\"362\" y=\"236\" font-size=\"9.5\" fill=\"#0F172A\">- Mix énergétique propre (hydroélectricité, biocarburants)</text>\n  <text x=\"362\" y=\"254\" font-size=\"9.5\" font-weight=\"600\" fill=\"#3B82F6\">Mais favelas, violences urbaines et inégalités raciales</text>\n\n  <!-- Bottom summary -->\n  <rect x=\"24\" y=\"284\" width=\"632\" height=\"38\" rx=\"7\" fill=\"#0F172A\"/>\n  <text x=\"340\" y=\"307\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Leader régional (Mercosur) et voix du Sud global (BRICS+, G20, coopération Brésil–Afrique)</text>\n</svg>"
+    }
+  ]
 }
