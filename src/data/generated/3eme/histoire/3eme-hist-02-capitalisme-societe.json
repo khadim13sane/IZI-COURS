@@ -117,7 +117,10 @@
           "contenu": "Au XIXe siècle, la bourgeoisie ne détruit pas totalement la noblesse : la haute bourgeoisie adopte souvent des codes aristocratiques (châteaux, mariages d’alliance) tout en imposant ses valeurs économiques capitalistes."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-hist-02-capitalisme-classes"
+      ]
     },
     {
       "titre": "4. Le prolétariat, l’urbanisation et la question sociale",
@@ -441,5 +444,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-hist-02-capitalisme-classes",
+      "titre": "Capitalisme financier et polarisation sociale au XIXe siècle",
+      "legende": "À gauche, les instruments du capitalisme financier et de la concentration des entreprises ; à droite, la société industrielle divisée entre bourgeoisie dominante et prolétariat ouvrier.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le capitalisme financier et les classes sociales au XIXe siècle</text>\n\n  <!-- Left panel: Capitalisme financier -->\n  <rect x=\"24\" y=\"44\" width=\"306\" height=\"274\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"177\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">1. Mécanismes du capitalisme</text>\n\n  <rect x=\"40\" y=\"80\" width=\"274\" height=\"62\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1\"/>\n  <text x=\"52\" y=\"99\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Financement de l’industrie</text>\n  <text x=\"52\" y=\"116\" font-size=\"10\" fill=\"#334155\">- Sociétés anonymes (actions en Bourse)</text>\n  <text x=\"52\" y=\"132\" font-size=\"10\" fill=\"#334155\">- Banques de dépôt et banques d’affaires</text>\n\n  <rect x=\"40\" y=\"154\" width=\"274\" height=\"82\" rx=\"7\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1\"/>\n  <text x=\"52\" y=\"173\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\">Concentration des entreprises</text>\n  <text x=\"52\" y=\"190\" font-size=\"10\" fill=\"#0F172A\">- Horizontale : même secteur (Cartel)</text>\n  <text x=\"52\" y=\"206\" font-size=\"10\" fill=\"#0F172A\">- Verticale : de la mine au produit fini (Trust)</text>\n  <text x=\"52\" y=\"222\" font-size=\"10\" fill=\"#0F172A\">- Financière : société mère (Holding)</text>\n\n  <rect x=\"40\" y=\"248\" width=\"274\" height=\"56\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1\"/>\n  <text x=\"52\" y=\"267\" font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Crises cycliques de surproduction</text>\n  <text x=\"52\" y=\"284\" font-size=\"10\" fill=\"#334155\">Baisse des prix → faillites → chômage ouvrier</text>\n  <text x=\"52\" y=\"298\" font-size=\"10\" fill=\"#334155\">(ex. Grande Dépression 1873–1896)</text>\n\n  <!-- Right panel: Pyramide sociale -->\n  <rect x=\"350\" y=\"44\" width=\"306\" height=\"274\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"503\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">2. Polarisation de la société industrielle</text>\n\n  <!-- Pyramid tiers -->\n  <polygon points=\"503,82 435,142 571,142\" fill=\"#0F172A\"/>\n  <text x=\"503\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Bourgeoisie</text>\n  <text x=\"503\" y=\"133\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#CBD5E1\">Capitaux &amp; pouvoir</text>\n\n  <polygon points=\"435,146 571,146 606,204 400,204\" fill=\"#3B82F6\"/>\n  <text x=\"503\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#FFFFFF\">Classes moyennes</text>\n  <text x=\"503\" y=\"189\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#EFF6FF\">Commerçants, fonctionnaires, artisans</text>\n\n  <polygon points=\"400,208 606,208 640,276 366,276\" fill=\"#E85D3F\"/>\n  <text x=\"503\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#FFFFFF\">Prolétariat ouvrier (majoritaire)</text>\n  <text x=\"503\" y=\"253\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#FFF7ED\">12 à 16 h/jour · bas salaires · travail des enfants</text>\n  <text x=\"503\" y=\"268\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#FFF7ED\">Logements insalubres · aucune protection sociale</text>\n\n  <text x=\"503\" y=\"302\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#E85D3F\">→ Naissance de la « question sociale »</text>\n</svg>"
+    }
+  ]
 }

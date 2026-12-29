@@ -96,7 +96,10 @@
           "contenu": "Là où il n’existait pas de royaumes centralisés (par exemple chez les Igbo du sud-est du Nigeria), les Britanniques ont dû inventer des « chefs à brevet » (warrant chiefs) sans légitimité coutumière, provoquant de vives résistances populaires comme la révolte des femmes d’Aba en 1929."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-hist-08-france-vs-uk"
+      ]
     },
     {
       "titre": "3. L’exploitation économique : le pacte colonial et l’économie de traite",
@@ -431,5 +434,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-hist-08-france-vs-uk",
+      "titre": "Système colonial français (Administration directe) vs britannique (Indirect Rule)",
+      "legende": "Comparaison structurée des deux grands modèles d’administration coloniale en Afrique et de leur socle économique commun (pacte colonial et économie de traite).",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Deux modèles coloniaux en Afrique : France vs Royaume-Uni</text>\n\n  <!-- Left: France -->\n  <rect x=\"24\" y=\"44\" width=\"306\" height=\"196\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"44\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#3B82F6\"/>\n  <text x=\"177\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">Système français : Administration directe</text>\n  <text x=\"36\" y=\"92\" font-size=\"10\" fill=\"#0F172A\">- Principe : Assimilation (puis Association)</text>\n  <text x=\"36\" y=\"110\" font-size=\"10\" fill=\"#0F172A\">- Centralisation : AOF (Dakar, 1895) &amp; AEF (Brazzaville)</text>\n  <text x=\"36\" y=\"128\" font-size=\"10\" fill=\"#0F172A\">- Hiérarchie : Gouverneur général → Commandant de cercle</text>\n  <text x=\"36\" y=\"146\" font-size=\"10\" fill=\"#0F172A\">- Chefs traditionnels réduits au rôle d’auxiliaires</text>\n  <text x=\"36\" y=\"164\" font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">- Code de l’Indigénat (1887) : sujets sans droits civiques</text>\n  <text x=\"36\" y=\"182\" font-size=\"10\" font-weight=\"600\" fill=\"#3B82F6\">- Exception : Quatre Communes du Sénégal</text>\n  <text x=\"46\" y=\"197\" font-size=\"9.5\" fill=\"#334155\">(Saint-Louis, Gorée, Rufisque, Dakar → citoyens, Blaise Diagne 1914)</text>\n  <text x=\"36\" y=\"220\" font-size=\"9.5\" fill=\"#475569\">Langue unique : français à l’école et dans l’administration</text>\n\n  <!-- Right: UK -->\n  <rect x=\"350\" y=\"44\" width=\"306\" height=\"196\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <rect x=\"350\" y=\"44\" width=\"306\" height=\"30\" rx=\"8\" fill=\"#10B981\"/>\n  <text x=\"503\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#FFFFFF\">Système britannique : Indirect Rule</text>\n  <text x=\"362\" y=\"92\" font-size=\"10\" fill=\"#0F172A\">- Théoricien : Lord Frederick Lugard (Nigeria)</text>\n  <text x=\"362\" y=\"110\" font-size=\"10\" fill=\"#0F172A\">- Principe : gouverner à travers les autorités locales</text>\n  <text x=\"362\" y=\"128\" font-size=\"10\" fill=\"#0F172A\">- Émirs et rois maintenus (impôt, justice coutumière)</text>\n  <text x=\"362\" y=\"146\" font-size=\"10\" fill=\"#0F172A\">- Contrôle discret d’un résident britannique</text>\n  <text x=\"362\" y=\"164\" font-size=\"10\" fill=\"#0F172A\">- Coût administratif réduit et moins de révoltes locales</text>\n  <text x=\"362\" y=\"182\" font-size=\"10\" fill=\"#0F172A\">- Statuts variés : colonies de la Couronne, protectorats</text>\n  <text x=\"362\" y=\"200\" font-size=\"10\" fill=\"#0F172A\">- Respect relatif des langues et coutumes locales</text>\n  <text x=\"362\" y=\"220\" font-size=\"9.5\" fill=\"#475569\">Exemples : Nigeria, Gold Coast (Ghana), Gambie, Kenya</text>\n\n  <!-- Common economic base -->\n  <rect x=\"24\" y=\"254\" width=\"632\" height=\"72\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"340\" y=\"274\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">Socle commun : le Pacte colonial et l’économie de traite</text>\n  <text x=\"340\" y=\"294\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0F172A\">Colonie → exporte matières premières brutes (arachide au Sénégal, cacao, bois, minerais) via ports &amp; rails (Dakar–Saint-Louis 1885)</text>\n  <text x=\"340\" y=\"312\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">Métropole → vend produits manufacturés chers · Impôt de capitation · Travail forcé · Monoculture</text>\n</svg>"
+    }
+  ]
 }

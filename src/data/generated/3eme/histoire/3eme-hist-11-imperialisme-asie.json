@@ -117,7 +117,10 @@
           "contenu": "Citez toujours un exemple précis (traité de Nankin, 1842) et détaillez ses trois types de clauses : territoriale (Hong Kong), commerciale/douanière (ports ouverts, taxes imposées) et juridique (extraterritorialité)."
         }
       ],
-      "formules": []
+      "formules": [],
+      "schema_ids": [
+        "3e-hist-11-imperialismes-asie"
+      ]
     },
     {
       "titre": "4. L’impérialisme continental de la Russie en Asie",
@@ -434,5 +437,13 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "schemas": [
+    {
+      "id": "3e-hist-11-imperialismes-asie",
+      "titre": "Les grandes formes d’impérialisme européen en Asie au XIXe siècle",
+      "legende": "Synthèse comparée des 4 grands foyers de domination européenne en Asie : Inde britannique, Indochine française, Chine semi-colonie et expansion continentale russe.",
+      "svgCode": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;background:#FFFFFF;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"340\" rx=\"12\" fill=\"#FFFFFF\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Les impérialismes européens en Asie au XIXe siècle</text>\n\n  <!-- Card 1: Inde britannique -->\n  <rect x=\"24\" y=\"46\" width=\"306\" height=\"122\" rx=\"8\" fill=\"#FEF2F2\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/>\n  <text x=\"36\" y=\"68\" font-size=\"11.5\" font-weight=\"700\" fill=\"#E85D3F\">1. Inde britannique (« Joyau de la Couronne »)</text>\n  <text x=\"36\" y=\"88\" font-size=\"10\" fill=\"#0F172A\">- Compagnie des Indes → Révolte des Cipayes (1857)</text>\n  <text x=\"36\" y=\"105\" font-size=\"10\" fill=\"#0F172A\">- 1858 : Administration directe (Raj britannique)</text>\n  <text x=\"36\" y=\"122\" font-size=\"10\" fill=\"#0F172A\">- 1877 : Reine Victoria « Impératrice des Indes »</text>\n  <text x=\"36\" y=\"139\" font-size=\"10\" fill=\"#334155\">- Exploitation : coton, thé, jute, réseau ferré</text>\n  <text x=\"36\" y=\"156\" font-size=\"9.5\" font-weight=\"600\" fill=\"#0F172A\">→ Colonie d’exploitation majeure de l’Empire</text>\n\n  <!-- Card 2: Indochine française -->\n  <rect x=\"350\" y=\"46\" width=\"306\" height=\"122\" rx=\"8\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"362\" y=\"68\" font-size=\"11.5\" font-weight=\"700\" fill=\"#3B82F6\">2. Indochine française &amp; Asie du Sud-Est</text>\n  <text x=\"362\" y=\"88\" font-size=\"10\" fill=\"#0F172A\">- 1887 : Union indochinoise (Cochinchine, Annam,</text>\n  <text x=\"370\" y=\"103\" font-size=\"10\" fill=\"#0F172A\">Tonkin, Cambodge) + Laos (1893)</text>\n  <text x=\"362\" y=\"122\" font-size=\"10\" fill=\"#0F172A\">- Autres empires maritimes : Indes néerlandaises</text>\n  <text x=\"370\" y=\"137\" font-size=\"10\" fill=\"#334155\">(Pays-Bas), Philippines (Espagne puis USA 1898)</text>\n  <text x=\"362\" y=\"156\" font-size=\"9.5\" font-weight=\"600\" fill=\"#0F172A\">→ État tampon indépendant : Siam (Thaïlande)</text>\n\n  <!-- Card 3: Chine semi-colonie -->\n  <rect x=\"24\" y=\"182\" width=\"306\" height=\"132\" rx=\"8\" fill=\"#ECFDF5\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <text x=\"36\" y=\"204\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">3. La Chine réduite au statut de semi-colonie</text>\n  <text x=\"36\" y=\"224\" font-size=\"10\" fill=\"#0F172A\">- Guerres de l’opium (1839–1842, 1856–1860)</text>\n  <text x=\"36\" y=\"241\" font-size=\"10\" fill=\"#0F172A\">- Traités inégaux (Nankin 1842) : Hong Kong cédé,</text>\n  <text x=\"44\" y=\"255\" font-size=\"10\" fill=\"#0F172A\">ports ouverts, concessions étrangères</text>\n  <text x=\"36\" y=\"273\" font-size=\"10\" fill=\"#0F172A\">- Dépeçage en « zones d’influence » (UK, FR, DE, RU, JP)</text>\n  <text x=\"36\" y=\"290\" font-size=\"10\" fill=\"#334155\">- Révolte nationaliste des Boxers (1900) écrasée</text>\n  <text x=\"36\" y=\"305\" font-size=\"9.5\" font-weight=\"600\" fill=\"#047857\">→ Souveraineté formelle mais tutelle étrangère</text>\n\n  <!-- Card 4: Russie en Asie -->\n  <rect x=\"350\" y=\"182\" width=\"306\" height=\"132\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"362\" y=\"204\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0F172A\">4. Impérialisme continental de la Russie</text>\n  <text x=\"362\" y=\"224\" font-size=\"10\" fill=\"#0F172A\">- Expansion terrestre continue vers l’Est et le Sud</text>\n  <text x=\"362\" y=\"241\" font-size=\"10\" fill=\"#0F172A\">- Colonisation de la Sibérie et de l’Asie centrale</text>\n  <text x=\"362\" y=\"258\" font-size=\"10\" fill=\"#0F172A\">- Chemin de fer Transsibérien (1891–1904) →</text>\n  <text x=\"370\" y=\"272\" font-size=\"10\" fill=\"#0F172A\">Vladivostok et Mandchourie (Port-Arthur)</text>\n  <text x=\"362\" y=\"290\" font-size=\"10\" fill=\"#334155\">- Rivalité anglo-russe (« Grand Jeu ») et choc</text>\n  <text x=\"370\" y=\"305\" font-size=\"9.5\" font-weight=\"600\" fill=\"#E85D3F\">contre le Japon (défaite de 1905)</text>\n</svg>"
+    }
+  ]
 }
