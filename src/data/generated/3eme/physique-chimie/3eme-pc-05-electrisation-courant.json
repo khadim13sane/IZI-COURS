@@ -244,6 +244,19 @@
         "5. Nombre d’électrons traversant le fil de cuivre : $n = \\frac{Q}{e} = \\frac{240}{1,6 \\times 10^{-19}} = 1,5 \\times 10^{21}\\text{ électrons}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La lampe solaire d'un village de Kédougou",
+      "enonce": "Dans un village près de Kédougou, une lampe solaire alimentée par une batterie de $7\\text{ Ah}$ débite un courant d'intensité constante $I = 0{,}25\\text{ A}$ chaque nuit pendant $6\\text{ h}$.\n1) Calculer la quantité d'électricité $Q$, en coulombs, qui traverse la lampe pendant une nuit.\n2) Exprimer la capacité de la batterie, $7\\text{ Ah}$, en coulombs.\n3) Pendant combien d'heures la batterie pleine peut-elle alimenter la lampe ? En déduire le nombre de nuits complètes d'éclairage sans recharge.",
+      "corrige_etapes": [
+        "1) $Q = I \\times t$ avec $t = 6\\text{ h} = 6 \\times 3\\,600 = 21\\,600\\text{ s}$ : $Q = 0{,}25 \\times 21\\,600 = 5\\,400\\text{ C}$.",
+        "2) $1\\text{ Ah} = 3\\,600\\text{ C}$, donc $7\\text{ Ah} = 7 \\times 3\\,600 = 25\\,200\\text{ C}$.",
+        "3) Durée $= \\frac{7\\text{ Ah}}{0{,}25\\text{ A}} = 28\\text{ h}$ (ou $\\frac{25\\,200}{0{,}25} = 100\\,800\\text{ s} = 28\\text{ h}$). Nombre de nuits : $\\frac{28}{6} \\approx 4{,}67$ : la batterie assure $4$ nuits complètes d'éclairage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

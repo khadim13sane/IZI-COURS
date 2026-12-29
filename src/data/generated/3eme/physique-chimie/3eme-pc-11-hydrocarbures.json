@@ -367,6 +367,19 @@
         "5. Quantité d'eau formée : $n(\\text{H}_2\\text{O}) = (n+1) \\times 0,5 = 4 \\times 0,5 = 2\\,\\text{mol}$. Masse d'eau ($M = 18\\,\\text{g/mol}$) : $m(\\text{H}_2\\text{O}) = 2 \\times 18 = 36\\,\\text{g}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le biogaz d'une ferme près de Thiès",
+      "enonce": "Un biodigesteur d'une ferme près de Thiès produit du méthane $\\text{CH}_4$, utilisé pour la cuisine. On brûle complètement $24\\text{ L}$ de méthane dans le dioxygène. On donne $V_m = 24\\text{ L/mol}$, $M(\\text{H}_2\\text{O}) = 18\\text{ g/mol}$.\n1) Écrire et équilibrer l'équation de la combustion complète du méthane.\n2) Calculer la quantité de matière de méthane brûlée.\n3) Calculer le volume de dioxygène nécessaire, le volume de dioxyde de carbone formé et la masse d'eau formée.",
+      "corrige_etapes": [
+        "1) $\\text{CH}_4 + 2\\,\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$.",
+        "2) $n(\\text{CH}_4) = \\frac{V}{V_m} = \\frac{24}{24} = 1\\text{ mol}$.",
+        "3) D'après l'équation : $n(\\text{O}_2) = 2\\text{ mol}$, soit $V(\\text{O}_2) = 2 \\times 24 = 48\\text{ L}$ ; $n(\\text{CO}_2) = 1\\text{ mol}$, soit $V(\\text{CO}_2) = 24\\text{ L}$ ; $n(\\text{H}_2\\text{O}) = 2\\text{ mol}$, soit $m = 2 \\times 18 = 36\\text{ g}$ d'eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

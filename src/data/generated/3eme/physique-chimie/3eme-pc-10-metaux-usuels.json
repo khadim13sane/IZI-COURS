@@ -243,6 +243,20 @@
         "3. c) Quantité de $\\text{H}_2$ formée : $n(\\text{H}_2) = \\frac{n_0(\\text{H}^+)}{2} = \\frac{0,10}{2} = 0,05\\,\\text{mol}$, soit $V(\\text{H}_2) = 0,05 \\times 24 = 1,2\\,\\text{L}$. Quantité de zinc consommée : $0,05\\,\\text{mol}$, donc il reste $0,06 - 0,05 = 0,01\\,\\text{mol}$ de zinc, soit $m_{\\text{restante}} = 0,01 \\times 65 = 0,65\\,\\text{g}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le portail rouillé d'un atelier de Saint-Louis",
+      "enonce": "À Saint-Louis, l'air marin accélère la rouille. Un portail en fer d'un atelier perd $11{,}2\\text{ g}$ de fer, entièrement transformé en rouille d'oxyde de fer $\\text{III}$ $\\text{Fe}_2\\text{O}_3$ selon l'équation : $4\\,\\text{Fe} + 3\\,\\text{O}_2 \\longrightarrow 2\\,\\text{Fe}_2\\text{O}_3$. On donne $M(\\text{Fe}) = 56\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$ et $V_m = 24\\text{ L/mol}$.\n1) Calculer la quantité de matière de fer qui a réagi.\n2) Calculer la masse de rouille $\\text{Fe}_2\\text{O}_3$ formée.\n3) Calculer le volume de dioxygène consommé.\n4) Citer un moyen de protéger le portail contre la corrosion.",
+      "corrige_etapes": [
+        "1) $n(\\text{Fe}) = \\frac{m}{M} = \\frac{11{,}2}{56} = 0{,}2\\text{ mol}$.",
+        "2) D'après l'équation, $4$ mol de $\\text{Fe}$ donnent $2$ mol de $\\text{Fe}_2\\text{O}_3$ : $n(\\text{Fe}_2\\text{O}_3) = \\frac{0{,}2}{2} = 0{,}1\\text{ mol}$. $M(\\text{Fe}_2\\text{O}_3) = 2 \\times 56 + 3 \\times 16 = 160\\text{ g/mol}$, donc $m = 0{,}1 \\times 160 = 16\\text{ g}$.",
+        "3) $4$ mol de $\\text{Fe}$ consomment $3$ mol de $\\text{O}_2$ : $n(\\text{O}_2) = \\frac{3}{4} \\times 0{,}2 = 0{,}15\\text{ mol}$, donc $V = 0{,}15 \\times 24 = 3{,}6\\text{ L}$.",
+        "4) On peut peindre le portail (antirouille), le galvaniser (recouvrir de zinc) ou le graisser pour l'isoler de l'air et de l'humidité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

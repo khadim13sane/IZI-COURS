@@ -245,6 +245,19 @@
         "5. Pour le sac ($m_s = 50\\,\\text{kg}$) au départ ($h = 18\\,\\text{m}, v = 0$) : $E_m = E_p = 50 \\times 10 \\times 18 = 9000\\,\\text{J}$. À $h' = 5,2\\,\\text{m}$ : $E_p' = 50 \\times 10 \\times 5,2 = 2600\\,\\text{J}$. Par conservation : $E_c' = E_m - E_p' = 9000 - 2600 = 6400\\,\\text{J}$. Or $\\frac{1}{2} m_s v'^2 = 6400 \\Rightarrow v'^2 = \\frac{2 \\times 6400}{50} = 256 \\Rightarrow v' = \\sqrt{256} = 16\\,\\text{m/s}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Un panneau solaire à Louga",
+      "enonce": "À Louga, un panneau solaire de surface $S = 1{,}6\\text{ m}^2$ reçoit en plein soleil une puissance lumineuse de $1\\,000\\text{ W}$ par mètre carré. Il fournit une puissance électrique de $250\\text{ W}$.\n1) Calculer la puissance lumineuse reçue par le panneau.\n2) Calculer son rendement, en pourcentage (arrondi au dixième).\n3) Quelle énergie électrique, en kWh, fournit-il en $5\\text{ h}$ de plein soleil ? Pendant combien d'heures cette énergie peut-elle alimenter une lampe LED de $10\\text{ W}$ ?",
+      "corrige_etapes": [
+        "1) $P_{reçue} = 1\\,000 \\times 1{,}6 = 1\\,600\\text{ W}$.",
+        "2) $\\eta = \\frac{P_{utile}}{P_{reçue}} = \\frac{250}{1\\,600} \\approx 0{,}156$, soit un rendement d'environ $15{,}6\\ \\%$.",
+        "3) $E = P \\times t = 250\\text{ W} \\times 5\\text{ h} = 1\\,250\\text{ Wh} = 1{,}25\\text{ kWh}$. Durée d'éclairage : $\\frac{1\\,250\\text{ Wh}}{10\\text{ W}} = 125\\text{ h}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

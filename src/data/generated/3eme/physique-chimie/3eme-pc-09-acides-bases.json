@@ -242,6 +242,20 @@
         "3. Quantité de $\\text{KCl}$ formée à l'équivalence : $n(\\text{KCl}) = C_b \\cdot V_b = 0,25 \\times 0,024 = 0,006\\,\\text{mol}$. Masse molaire : $M(\\text{KCl}) = 39 + 35,5 = 74,5\\,\\text{g/mol}$. Masse de sel : $m(\\text{KCl}) = 0,006 \\times 74,5 = 0,447\\,\\text{g}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La soude d'une savonnerie de Touba",
+      "enonce": "Une savonnerie de Touba prépare $5\\text{ L}$ de solution d'hydroxyde de sodium $\\text{NaOH}$ de concentration $C_b = 0{,}1\\text{ mol/L}$. Avant de rejeter les restes, elle les neutralise avec une solution d'acide chlorhydrique de concentration $C_a = 0{,}2\\text{ mol/L}$. On donne $M(\\text{NaCl}) = 58{,}5\\text{ g/mol}$.\n1) La solution de soude est-elle acide, basique ou neutre ? Quelle teinte prend le papier pH ou le BBT (bleu de bromothymol) ?\n2) Écrire l'équation de la réaction de neutralisation.\n3) Calculer le volume d'acide nécessaire pour neutraliser les $5\\text{ L}$ de soude.\n4) Calculer la masse de chlorure de sodium formée.",
+      "corrige_etapes": [
+        "1) La solution de soude est basique (son pH est supérieur à $7$) : le BBT prend une teinte bleue.",
+        "2) $\\text{H}^+ + \\text{Cl}^- + \\text{Na}^+ + \\text{OH}^- \\longrightarrow \\text{Na}^+ + \\text{Cl}^- + \\text{H}_2\\text{O}$, soit en bilan $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$.",
+        "3) Quantité de soude : $n_b = C_b V_b = 0{,}1 \\times 5 = 0{,}5\\text{ mol}$. À l'équivalence, $n_a = n_b = 0{,}5\\text{ mol}$, donc $V_a = \\frac{n_a}{C_a} = \\frac{0{,}5}{0{,}2} = 2{,}5\\text{ L}$.",
+        "4) Il se forme autant de $\\text{NaCl}$ que de $\\text{NaOH}$ consommé : $n = 0{,}5\\text{ mol}$, donc $m = n \\times M = 0{,}5 \\times 58{,}5 = 29{,}25\\text{ g}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

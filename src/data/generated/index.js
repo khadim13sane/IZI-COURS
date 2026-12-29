@@ -34589,6 +34589,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. L’eau salée (eau de mer ou eau très salée du Lac Rose) a une masse volumique $\\rho$ supérieure à celle de l’eau douce. Pour un même volume immergé, la poussée d’Archimède $P_A = \\rho \\cdot V_i \\cdot g$ est donc plus grande, ce qui facilite la flottaison."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le peson d'un poissonnier de Mbour",
+        "enonce": "Un poissonnier du quai de pêche de Mbour utilise un peson à ressort. À vide, le ressort mesure $l_0 = 10\\text{ cm}$. Quand on suspend un lot de poissons de masse $m = 2\\text{ kg}$, le ressort mesure $l = 14\\text{ cm}$. On donne $g = 10\\text{ N/kg}$ et on admet que l'allongement du ressort est proportionnel à la force exercée.\n1) Calculer le poids $P$ du lot de poissons.\n2) Calculer l'allongement du ressort, puis la force nécessaire pour allonger le ressort de $1\\text{ cm}$.\n3) Pour un panier de poissons, le ressort mesure $19\\text{ cm}$. Calculer la masse du panier.",
+        "corrige_etapes": [
+          "1) $P = m \\times g = 2 \\times 10 = 20\\text{ N}$.",
+          "2) L'allongement est $\\Delta l = l - l_0 = 14 - 10 = 4\\text{ cm}$ pour une force de $20\\text{ N}$. Par proportionnalité, il faut $\\frac{20}{4} = 5\\text{ N}$ pour allonger le ressort de $1\\text{ cm}$ (soit une raideur $k = 500\\text{ N/m}$).",
+          "3) L'allongement est $19 - 10 = 9\\text{ cm}$, donc la force exercée vaut $9 \\times 5 = 45\\text{ N}$. À l'équilibre, la tension du ressort est égale au poids : $P = 45\\text{ N}$, d'où $m = \\frac{P}{g} = \\frac{45}{10} = 4{,}5\\text{ kg}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -35559,6 +35572,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "5. Nombre d’électrons traversant le fil de cuivre : $n = \\frac{Q}{e} = \\frac{240}{1,6 \\times 10^{-19}} = 1,5 \\times 10^{21}\\text{ électrons}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La lampe solaire d'un village de Kédougou",
+        "enonce": "Dans un village près de Kédougou, une lampe solaire alimentée par une batterie de $7\\text{ Ah}$ débite un courant d'intensité constante $I = 0{,}25\\text{ A}$ chaque nuit pendant $6\\text{ h}$.\n1) Calculer la quantité d'électricité $Q$, en coulombs, qui traverse la lampe pendant une nuit.\n2) Exprimer la capacité de la batterie, $7\\text{ Ah}$, en coulombs.\n3) Pendant combien d'heures la batterie pleine peut-elle alimenter la lampe ? En déduire le nombre de nuits complètes d'éclairage sans recharge.",
+        "corrige_etapes": [
+          "1) $Q = I \\times t$ avec $t = 6\\text{ h} = 6 \\times 3\\,600 = 21\\,600\\text{ s}$ : $Q = 0{,}25 \\times 21\\,600 = 5\\,400\\text{ C}$.",
+          "2) $1\\text{ Ah} = 3\\,600\\text{ C}$, donc $7\\text{ Ah} = 7 \\times 3\\,600 = 25\\,200\\text{ C}$.",
+          "3) Durée $= \\frac{7\\text{ Ah}}{0{,}25\\text{ A}} = 28\\text{ h}$ (ou $\\frac{25\\,200}{0{,}25} = 100\\,800\\text{ s} = 28\\text{ h}$). Nombre de nuits : $\\frac{28}{6} \\approx 4{,}67$ : la batterie assure $4$ nuits complètes d'éclairage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -36043,6 +36069,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. Pour obtenir $250\\,\\Omega$ à partir de deux résistors identiques de $500\\,\\Omega$, il faut les associer en **parallèle** : $R_{\\text{eq}} = \\frac{500}{2} = 250\\,\\Omega = R_1$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le poste radio réparé à Sandaga",
+        "enonce": "Un réparateur du marché Sandaga, à Dakar, monte deux résistors $R_1 = 100\\ \\Omega$ et $R_2 = 150\\ \\Omega$ aux bornes d'une alimentation de tension $U = 12{,}5\\text{ V}$.\n1) Les deux résistors sont montés en série. Calculer la résistance équivalente, l'intensité du courant, puis les tensions $U_1$ et $U_2$ aux bornes de chaque résistor.\n2) Il monte maintenant les deux résistors en dérivation (en parallèle) sous la même tension. Calculer la résistance équivalente et l'intensité du courant fourni par l'alimentation (arrondie au centième d'ampère).\n3) Dans quel montage l'alimentation débite-t-elle le plus de courant ?",
+        "corrige_etapes": [
+          "1) En série : $R_{eq} = R_1 + R_2 = 250\\ \\Omega$. $I = \\frac{U}{R_{eq}} = \\frac{12{,}5}{250} = 0{,}05\\text{ A}$. $U_1 = R_1 I = 100 \\times 0{,}05 = 5\\text{ V}$ et $U_2 = R_2 I = 150 \\times 0{,}05 = 7{,}5\\text{ V}$ (on vérifie $U_1 + U_2 = 12{,}5\\text{ V}$).",
+          "2) En dérivation : $R_{eq} = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{100 \\times 150}{250} = 60\\ \\Omega$. $I = \\frac{12{,}5}{60} \\approx 0{,}21\\text{ A}$.",
+          "3) L'alimentation débite le plus de courant dans le montage en dérivation ($0{,}21\\text{ A}$ contre $0{,}05\\text{ A}$), car la résistance équivalente y est plus faible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -36528,6 +36567,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "5. Pour le sac ($m_s = 50\\,\\text{kg}$) au départ ($h = 18\\,\\text{m}, v = 0$) : $E_m = E_p = 50 \\times 10 \\times 18 = 9000\\,\\text{J}$. À $h' = 5,2\\,\\text{m}$ : $E_p' = 50 \\times 10 \\times 5,2 = 2600\\,\\text{J}$. Par conservation : $E_c' = E_m - E_p' = 9000 - 2600 = 6400\\,\\text{J}$. Or $\\frac{1}{2} m_s v'^2 = 6400 \\Rightarrow v'^2 = \\frac{2 \\times 6400}{50} = 256 \\Rightarrow v' = \\sqrt{256} = 16\\,\\text{m/s}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Un panneau solaire à Louga",
+        "enonce": "À Louga, un panneau solaire de surface $S = 1{,}6\\text{ m}^2$ reçoit en plein soleil une puissance lumineuse de $1\\,000\\text{ W}$ par mètre carré. Il fournit une puissance électrique de $250\\text{ W}$.\n1) Calculer la puissance lumineuse reçue par le panneau.\n2) Calculer son rendement, en pourcentage (arrondi au dixième).\n3) Quelle énergie électrique, en kWh, fournit-il en $5\\text{ h}$ de plein soleil ? Pendant combien d'heures cette énergie peut-elle alimenter une lampe LED de $10\\text{ W}$ ?",
+        "corrige_etapes": [
+          "1) $P_{reçue} = 1\\,000 \\times 1{,}6 = 1\\,600\\text{ W}$.",
+          "2) $\\eta = \\frac{P_{utile}}{P_{reçue}} = \\frac{250}{1\\,600} \\approx 0{,}156$, soit un rendement d'environ $15{,}6\\ \\%$.",
+          "3) $E = P \\times t = 250\\text{ W} \\times 5\\text{ h} = 1\\,250\\text{ Wh} = 1{,}25\\text{ kWh}$. Durée d'éclairage : $\\frac{1\\,250\\text{ Wh}}{10\\text{ W}} = 125\\text{ h}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -37006,6 +37058,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Concentration molaire du mélange : $C = \\frac{n}{V} = \\frac{0,07}{0,25} = 0,28\\,\\text{mol/L}$. Concentration massique : $C_m = C \\cdot M = 0,28 \\times 56 = 15,68\\,\\text{g/L}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'eau salée du Lac Rose",
+        "enonce": "Les saliniers du Lac Rose (Retba) récoltent du sel dans une eau très salée dont la concentration massique en chlorure de sodium $\\text{NaCl}$ est $C_m = 250\\text{ g/L}$ (valeur donnée à titre d'exercice). On donne $M(\\text{NaCl}) = 58{,}5\\text{ g/mol}$.\n1) Quelle masse de sel contiennent $20\\text{ L}$ de cette eau ?\n2) Calculer la concentration molaire $C$ de cette eau en $\\text{mol/L}$ (arrondie au centième).\n3) On prélève $100\\text{ mL}$ de cette eau et on ajoute de l'eau distillée pour obtenir $1\\text{ L}$ de solution. Calculer le facteur de dilution et la nouvelle concentration molaire.",
+        "corrige_etapes": [
+          "1) $m = C_m \\times V = 250 \\times 20 = 5\\,000\\text{ g}$, soit $5\\text{ kg}$ de sel.",
+          "2) $C = \\frac{C_m}{M} = \\frac{250}{58{,}5} \\approx 4{,}27\\text{ mol/L}$.",
+          "3) Facteur de dilution $= \\frac{V_{finale}}{V_{prélevé}} = \\frac{1\\,000}{100} = 10$. La nouvelle concentration est $C' = \\frac{C}{10} \\approx 0{,}43\\text{ mol/L}$ (soit une concentration massique de $25\\text{ g/L}$)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -37488,6 +37553,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Quantité de $\\text{KCl}$ formée à l'équivalence : $n(\\text{KCl}) = C_b \\cdot V_b = 0,25 \\times 0,024 = 0,006\\,\\text{mol}$. Masse molaire : $M(\\text{KCl}) = 39 + 35,5 = 74,5\\,\\text{g/mol}$. Masse de sel : $m(\\text{KCl}) = 0,006 \\times 74,5 = 0,447\\,\\text{g}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La soude d'une savonnerie de Touba",
+        "enonce": "Une savonnerie de Touba prépare $5\\text{ L}$ de solution d'hydroxyde de sodium $\\text{NaOH}$ de concentration $C_b = 0{,}1\\text{ mol/L}$. Avant de rejeter les restes, elle les neutralise avec une solution d'acide chlorhydrique de concentration $C_a = 0{,}2\\text{ mol/L}$. On donne $M(\\text{NaCl}) = 58{,}5\\text{ g/mol}$.\n1) La solution de soude est-elle acide, basique ou neutre ? Quelle teinte prend le papier pH ou le BBT (bleu de bromothymol) ?\n2) Écrire l'équation de la réaction de neutralisation.\n3) Calculer le volume d'acide nécessaire pour neutraliser les $5\\text{ L}$ de soude.\n4) Calculer la masse de chlorure de sodium formée.",
+        "corrige_etapes": [
+          "1) La solution de soude est basique (son pH est supérieur à $7$) : le BBT prend une teinte bleue.",
+          "2) $\\text{H}^+ + \\text{Cl}^- + \\text{Na}^+ + \\text{OH}^- \\longrightarrow \\text{Na}^+ + \\text{Cl}^- + \\text{H}_2\\text{O}$, soit en bilan $\\text{HCl} + \\text{NaOH} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}$.",
+          "3) Quantité de soude : $n_b = C_b V_b = 0{,}1 \\times 5 = 0{,}5\\text{ mol}$. À l'équivalence, $n_a = n_b = 0{,}5\\text{ mol}$, donc $V_a = \\frac{n_a}{C_a} = \\frac{0{,}5}{0{,}2} = 2{,}5\\text{ L}$.",
+          "4) Il se forme autant de $\\text{NaCl}$ que de $\\text{NaOH}$ consommé : $n = 0{,}5\\text{ mol}$, donc $m = n \\times M = 0{,}5 \\times 58{,}5 = 29{,}25\\text{ g}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -37967,6 +38046,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. c) Quantité de $\\text{H}_2$ formée : $n(\\text{H}_2) = \\frac{n_0(\\text{H}^+)}{2} = \\frac{0,10}{2} = 0,05\\,\\text{mol}$, soit $V(\\text{H}_2) = 0,05 \\times 24 = 1,2\\,\\text{L}$. Quantité de zinc consommée : $0,05\\,\\text{mol}$, donc il reste $0,06 - 0,05 = 0,01\\,\\text{mol}$ de zinc, soit $m_{\\text{restante}} = 0,01 \\times 65 = 0,65\\,\\text{g}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le portail rouillé d'un atelier de Saint-Louis",
+        "enonce": "À Saint-Louis, l'air marin accélère la rouille. Un portail en fer d'un atelier perd $11{,}2\\text{ g}$ de fer, entièrement transformé en rouille d'oxyde de fer $\\text{III}$ $\\text{Fe}_2\\text{O}_3$ selon l'équation : $4\\,\\text{Fe} + 3\\,\\text{O}_2 \\longrightarrow 2\\,\\text{Fe}_2\\text{O}_3$. On donne $M(\\text{Fe}) = 56\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$ et $V_m = 24\\text{ L/mol}$.\n1) Calculer la quantité de matière de fer qui a réagi.\n2) Calculer la masse de rouille $\\text{Fe}_2\\text{O}_3$ formée.\n3) Calculer le volume de dioxygène consommé.\n4) Citer un moyen de protéger le portail contre la corrosion.",
+        "corrige_etapes": [
+          "1) $n(\\text{Fe}) = \\frac{m}{M} = \\frac{11{,}2}{56} = 0{,}2\\text{ mol}$.",
+          "2) D'après l'équation, $4$ mol de $\\text{Fe}$ donnent $2$ mol de $\\text{Fe}_2\\text{O}_3$ : $n(\\text{Fe}_2\\text{O}_3) = \\frac{0{,}2}{2} = 0{,}1\\text{ mol}$. $M(\\text{Fe}_2\\text{O}_3) = 2 \\times 56 + 3 \\times 16 = 160\\text{ g/mol}$, donc $m = 0{,}1 \\times 160 = 16\\text{ g}$.",
+          "3) $4$ mol de $\\text{Fe}$ consomment $3$ mol de $\\text{O}_2$ : $n(\\text{O}_2) = \\frac{3}{4} \\times 0{,}2 = 0{,}15\\text{ mol}$, donc $V = 0{,}15 \\times 24 = 3{,}6\\text{ L}$.",
+          "4) On peut peindre le portail (antirouille), le galvaniser (recouvrir de zinc) ou le graisser pour l'isoler de l'air et de l'humidité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -38569,6 +38662,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "5. Quantité d'eau formée : $n(\\text{H}_2\\text{O}) = (n+1) \\times 0,5 = 4 \\times 0,5 = 2\\,\\text{mol}$. Masse d'eau ($M = 18\\,\\text{g/mol}$) : $m(\\text{H}_2\\text{O}) = 2 \\times 18 = 36\\,\\text{g}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le biogaz d'une ferme près de Thiès",
+        "enonce": "Un biodigesteur d'une ferme près de Thiès produit du méthane $\\text{CH}_4$, utilisé pour la cuisine. On brûle complètement $24\\text{ L}$ de méthane dans le dioxygène. On donne $V_m = 24\\text{ L/mol}$, $M(\\text{H}_2\\text{O}) = 18\\text{ g/mol}$.\n1) Écrire et équilibrer l'équation de la combustion complète du méthane.\n2) Calculer la quantité de matière de méthane brûlée.\n3) Calculer le volume de dioxygène nécessaire, le volume de dioxyde de carbone formé et la masse d'eau formée.",
+        "corrige_etapes": [
+          "1) $\\text{CH}_4 + 2\\,\\text{O}_2 \\longrightarrow \\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$.",
+          "2) $n(\\text{CH}_4) = \\frac{V}{V_m} = \\frac{24}{24} = 1\\text{ mol}$.",
+          "3) D'après l'équation : $n(\\text{O}_2) = 2\\text{ mol}$, soit $V(\\text{O}_2) = 2 \\times 24 = 48\\text{ L}$ ; $n(\\text{CO}_2) = 1\\text{ mol}$, soit $V(\\text{CO}_2) = 24\\text{ L}$ ; $n(\\text{H}_2\\text{O}) = 2\\text{ mol}$, soit $m = 2 \\times 18 = 36\\text{ g}$ d'eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

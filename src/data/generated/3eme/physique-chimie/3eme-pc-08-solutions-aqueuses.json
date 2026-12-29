@@ -242,6 +242,19 @@
         "Concentration molaire du mélange : $C = \\frac{n}{V} = \\frac{0,07}{0,25} = 0,28\\,\\text{mol/L}$. Concentration massique : $C_m = C \\cdot M = 0,28 \\times 56 = 15,68\\,\\text{g/L}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'eau salée du Lac Rose",
+      "enonce": "Les saliniers du Lac Rose (Retba) récoltent du sel dans une eau très salée dont la concentration massique en chlorure de sodium $\\text{NaCl}$ est $C_m = 250\\text{ g/L}$ (valeur donnée à titre d'exercice). On donne $M(\\text{NaCl}) = 58{,}5\\text{ g/mol}$.\n1) Quelle masse de sel contiennent $20\\text{ L}$ de cette eau ?\n2) Calculer la concentration molaire $C$ de cette eau en $\\text{mol/L}$ (arrondie au centième).\n3) On prélève $100\\text{ mL}$ de cette eau et on ajoute de l'eau distillée pour obtenir $1\\text{ L}$ de solution. Calculer le facteur de dilution et la nouvelle concentration molaire.",
+      "corrige_etapes": [
+        "1) $m = C_m \\times V = 250 \\times 20 = 5\\,000\\text{ g}$, soit $5\\text{ kg}$ de sel.",
+        "2) $C = \\frac{C_m}{M} = \\frac{250}{58{,}5} \\approx 4{,}27\\text{ mol/L}$.",
+        "3) Facteur de dilution $= \\frac{V_{finale}}{V_{prélevé}} = \\frac{1\\,000}{100} = 10$. La nouvelle concentration est $C' = \\frac{C}{10} \\approx 0{,}43\\text{ mol/L}$ (soit une concentration massique de $25\\text{ g/L}$)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

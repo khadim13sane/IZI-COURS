@@ -242,6 +242,19 @@
         "4. L’eau salée (eau de mer ou eau très salée du Lac Rose) a une masse volumique $\\rho$ supérieure à celle de l’eau douce. Pour un même volume immergé, la poussée d’Archimède $P_A = \\rho \\cdot V_i \\cdot g$ est donc plus grande, ce qui facilite la flottaison."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le peson d'un poissonnier de Mbour",
+      "enonce": "Un poissonnier du quai de pêche de Mbour utilise un peson à ressort. À vide, le ressort mesure $l_0 = 10\\text{ cm}$. Quand on suspend un lot de poissons de masse $m = 2\\text{ kg}$, le ressort mesure $l = 14\\text{ cm}$. On donne $g = 10\\text{ N/kg}$ et on admet que l'allongement du ressort est proportionnel à la force exercée.\n1) Calculer le poids $P$ du lot de poissons.\n2) Calculer l'allongement du ressort, puis la force nécessaire pour allonger le ressort de $1\\text{ cm}$.\n3) Pour un panier de poissons, le ressort mesure $19\\text{ cm}$. Calculer la masse du panier.",
+      "corrige_etapes": [
+        "1) $P = m \\times g = 2 \\times 10 = 20\\text{ N}$.",
+        "2) L'allongement est $\\Delta l = l - l_0 = 14 - 10 = 4\\text{ cm}$ pour une force de $20\\text{ N}$. Par proportionnalité, il faut $\\frac{20}{4} = 5\\text{ N}$ pour allonger le ressort de $1\\text{ cm}$ (soit une raideur $k = 500\\text{ N/m}$).",
+        "3) L'allongement est $19 - 10 = 9\\text{ cm}$, donc la force exercée vaut $9 \\times 5 = 45\\text{ N}$. À l'équilibre, la tension du ressort est égale au poids : $P = 45\\text{ N}$, d'où $m = \\frac{P}{g} = \\frac{45}{10} = 4{,}5\\text{ kg}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

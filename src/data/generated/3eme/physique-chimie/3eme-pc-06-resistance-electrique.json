@@ -244,6 +244,19 @@
         "4. Pour obtenir $250\\,\\Omega$ à partir de deux résistors identiques de $500\\,\\Omega$, il faut les associer en **parallèle** : $R_{\\text{eq}} = \\frac{500}{2} = 250\\,\\Omega = R_1$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le poste radio réparé à Sandaga",
+      "enonce": "Un réparateur du marché Sandaga, à Dakar, monte deux résistors $R_1 = 100\\ \\Omega$ et $R_2 = 150\\ \\Omega$ aux bornes d'une alimentation de tension $U = 12{,}5\\text{ V}$.\n1) Les deux résistors sont montés en série. Calculer la résistance équivalente, l'intensité du courant, puis les tensions $U_1$ et $U_2$ aux bornes de chaque résistor.\n2) Il monte maintenant les deux résistors en dérivation (en parallèle) sous la même tension. Calculer la résistance équivalente et l'intensité du courant fourni par l'alimentation (arrondie au centième d'ampère).\n3) Dans quel montage l'alimentation débite-t-elle le plus de courant ?",
+      "corrige_etapes": [
+        "1) En série : $R_{eq} = R_1 + R_2 = 250\\ \\Omega$. $I = \\frac{U}{R_{eq}} = \\frac{12{,}5}{250} = 0{,}05\\text{ A}$. $U_1 = R_1 I = 100 \\times 0{,}05 = 5\\text{ V}$ et $U_2 = R_2 I = 150 \\times 0{,}05 = 7{,}5\\text{ V}$ (on vérifie $U_1 + U_2 = 12{,}5\\text{ V}$).",
+        "2) En dérivation : $R_{eq} = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{100 \\times 150}{250} = 60\\ \\Omega$. $I = \\frac{12{,}5}{60} \\approx 0{,}21\\text{ A}$.",
+        "3) L'alimentation débite le plus de courant dans le montage en dérivation ($0{,}21\\text{ A}$ contre $0{,}05\\text{ A}$), car la résistance équivalente y est plus faible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
