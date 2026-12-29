@@ -11,4 +11,6 @@ h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;margin:.4rem 0 .6rem}h2{fo
 .seo-list{padding-left:1.4rem}.seo-list li{margin:.7rem 0}.seo-list p{margin:.1rem 0 0;color:#3d3f63;font-size:.95rem}
 .seo-cta{display:inline-block;margin:1.2rem 0;padding:.75rem 1.2rem;background:#15173A;color:#fff;border-radius:.7rem;text-decoration:none;font-weight:700}
 .seo-pn{display:flex;justify-content:space-between;gap:1rem;margin:1rem 0;font-size:.9rem}
+.seo-nav{display:flex;gap:1rem;margin-left:auto;margin-right:1rem}.seo-nav a{color:#d8d2ee;text-decoration:none;font-weight:600;font-size:.9rem}.seo-nav a:hover{color:#fff}
+.seo-facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
 .seo-footer{margin-top:3rem;padding:1.5rem 0;background:#15173A;color:#d8d2ee;font-size:.9rem}

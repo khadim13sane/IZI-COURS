@@ -9,6 +9,8 @@
  *   /cours/<classe>/                          matières d'une classe
  *   /cours/<classe>/<matiere>/                chapitres d'une matière
  *   /cours/<classe>/<matiere>/<leçon>/        fiche d'une leçon (objectifs, plan)
+ *   /td/<classe>/<matiere>/<leçon>/           énoncés d'un TD (jamais les solutions)
+ *   /annales/<bfem|bac>/<matiere>/<id>/       fiche d'une annale (jamais le corrigé)
  *
  * ainsi que /sitemap.xml et /robots.txt. Chaque page ouvre l'app (`/#/...`) via un
  * bouton ; il n'y a aucune redirection automatique (le robot et l'élève voient
@@ -29,6 +31,7 @@ const OG_IMAGE = `${SITE_URL}/assets/icone-512.png`;
 
 const { INITIAL_CLASSES, INITIAL_SUBJECTS } = await import(pathToFileURL(path.join(ROOT, 'src/data/curriculum.js')));
 const { INITIAL_LESSONS } = await import(pathToFileURL(path.join(ROOT, 'src/data/lessons.js')));
+const { ANNALES_PAPERS } = await import(pathToFileURL(path.join(ROOT, 'src/data/annales.js')));
 
 const esc = (v) =>
   String(v ?? '')
@@ -65,6 +68,7 @@ const subjectName = new Map(INITIAL_SUBJECTS.map((s) => [s.id, s]));
 const classes = INITIAL_CLASSES;
 const lessons = INITIAL_LESSONS.filter((l) => !l.isDemo && l.categoryId === 'cours' && l.title);
 
+const absUrl = (...parts) => `${SITE_URL}/${parts.filter(Boolean).join('/')}/`;
 const urlOf = (...parts) => `${SITE_URL}/cours/${parts.filter(Boolean).join('/')}${parts.length ? '/' : ''}`;
 const appUrl = (hash) => `/#${hash}`;
 
@@ -112,7 +116,7 @@ ${jsonLd(crumbLd)}
 ${extraLd.map(jsonLd).join('\n')}
 </head>
 <body>
-<header class="seo-header"><div class="seo-wrap"><a class="seo-brand" href="/">${SITE_NAME}</a><a class="seo-open" href="/">Ouvrir l’application</a></div></header>
+<header class="seo-header"><div class="seo-wrap"><a class="seo-brand" href="/">${SITE_NAME}</a><nav class="seo-nav" aria-label="Rubriques"><a href="/cours/">Cours</a><a href="/td/">TD</a><a href="/annales/">Annales</a></nav><a class="seo-open" href="/">Ouvrir l’application</a></div></header>
 <main class="seo-wrap" id="main">
 <nav class="seo-crumbs" aria-label="Fil d’Ariane">${nav}</nav>
 <h1>${esc(h1)}</h1>
@@ -133,7 +137,11 @@ async function emit(segments, html, lastmod) {
   written.push({ loc: urlOf(...segments), lastmod });
 }
 
+const TD_OUT = path.join(ROOT, 'td');
+const ANN_OUT = path.join(ROOT, 'annales');
 await rm(OUT, { recursive: true, force: true });
+await rm(TD_OUT, { recursive: true, force: true });
+await rm(ANN_OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 
 const today = new Date().toISOString().slice(0, 10);
@@ -160,7 +168,8 @@ await emit(
     breadcrumb: [home, hub],
     body: `<ul class="seo-grid">${classes
       .map((c) => `<li><a href="/cours/${c.id}/"><strong>${esc(c.name)}</strong><span>${esc(c.cycle)} · ${esc(c.badge)}</span><small>${classLessonCount(c.id)} chapitres</small></a></li>`)
-      .join('')}</ul>`
+      .join('')}</ul>
+<p>Aussi : <a href="/td/">travaux dirigés par chapitre</a> et <a href="/annales/">annales du BFEM et du Bac</a>.</p>`
   }),
   today
 );
@@ -284,6 +293,259 @@ for (const c of classes) {
   }
 }
 
+
+// =====================================================================
+// TD : une page par leçon qui comporte des exercices (énoncés seulement,
+// JAMAIS les solutions : elles sont réservées au Pass).
+// =====================================================================
+async function emitTop(dirRoot, segments, html) {
+  const dir = path.join(dirRoot, ...segments);
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, 'index.html'), html);
+  written.push({ loc: absUrl(path.basename(dirRoot), ...segments), lastmod: today });
+}
+
+const tdLessons = lessons.filter((l) => Array.isArray(l.exercises) && l.exercises.length);
+const tdBy = new Map();
+for (const l of tdLessons) {
+  const k = `${l.classId}|${l.subjectId}`;
+  if (!tdBy.has(k)) tdBy.set(k, []);
+  tdBy.get(k).push(l);
+}
+const tdHub = { name: 'TD', url: absUrl('td') };
+
+await emitTop(
+  TD_OUT,
+  [],
+  page({
+    title: `Travaux dirigés (TD) du programme sénégalais, 6ème à Terminale | ${SITE_NAME}`,
+    description: 'Travaux dirigés par chapitre pour réviser le programme sénégalais : exercices guidés et problèmes de synthèse de la 6ème à la Terminale, avec corrigés dans l’application.',
+    canonical: absUrl('td'),
+    h1: 'Travaux dirigés (TD) par classe',
+    lead: 'Des exercices classés par chapitre pour s’entraîner avant les devoirs, le BFEM et le Bac.',
+    breadcrumb: [home, tdHub],
+    body: `<ul class="seo-grid">${classes
+      .filter((c) => tdLessons.some((l) => l.classId === c.id))
+      .map((c) => `<li><a href="/td/${c.id}/"><strong>TD de ${esc(c.name)}</strong><span>${esc(c.cycle)} · ${esc(c.badge)}</span><small>${tdLessons.filter((l) => l.classId === c.id).length} TD</small></a></li>`)
+      .join('')}</ul>`
+  })
+);
+
+for (const c of classes) {
+  const subs = c.subjects.filter((sid) => tdBy.has(`${c.id}|${sid}`));
+  if (!subs.length) continue;
+  await emitTop(
+    TD_OUT,
+    [c.id],
+    page({
+      title: `TD de ${c.name} : exercices par matière | ${SITE_NAME}`,
+      description: clip(`Travaux dirigés de ${c.name} au Sénégal : ${subs.map((x) => subjectName.get(x)?.name).filter(Boolean).join(', ')}. Exercices guidés et problèmes de synthèse.`, 158),
+      canonical: absUrl('td', c.id),
+      h1: `Travaux dirigés de ${c.name}`,
+      lead: c.description,
+      breadcrumb: [home, tdHub, { name: c.name, url: absUrl('td', c.id) }],
+      body: `<ul class="seo-grid">${subs
+        .map((sid) => `<li><a href="/td/${c.id}/${sid}/"><strong>${esc(subjectName.get(sid)?.name || sid)}</strong><small>${tdBy.get(`${c.id}|${sid}`).length} TD</small></a></li>`)
+        .join('')}</ul>`
+    })
+  );
+  for (const sid of subs) {
+    const sName = subjectName.get(sid)?.name || sid;
+    const list = tdBy.get(`${c.id}|${sid}`);
+    const subUrl = absUrl('td', c.id, sid);
+    await emitTop(
+      TD_OUT,
+      [c.id, sid],
+      page({
+        title: `TD de ${sName} en ${c.name} : ${list.length} séries d’exercices | ${SITE_NAME}`,
+        description: clip(`${list.length} travaux dirigés de ${sName} en ${c.name} au Sénégal, chapitre par chapitre, avec corrigés dans l’application.`, 158),
+        canonical: subUrl,
+        h1: `TD de ${sName} en ${c.name}`,
+        breadcrumb: [home, tdHub, { name: c.name, url: absUrl('td', c.id) }, { name: sName, url: subUrl }],
+        body: `<ol class="seo-list">${list
+          .map((l) => `<li><a href="/td/${c.id}/${sid}/${l.id}/"><strong>TD : ${esc(plain(l.title))}</strong></a><p>${l.exercises.length} exercice${l.exercises.length > 1 ? 's' : ''}</p></li>`)
+          .join('')}</ol>
+<p><a class="seo-cta" href="${appUrl(`/classe/${c.id}/${sid}`)}">Ouvrir ${esc(sName)} en ${esc(c.name)} dans l’application</a></p>`
+      })
+    );
+    for (const l of list) {
+      const title = plain(l.title);
+      const canon = absUrl('td', c.id, sid, l.id);
+      const exos = l.exercises
+        .map((ex) => {
+          const stmt = String(ex.statement || '')
+            .split('\n')
+            .map(plain)
+            .filter(Boolean)
+            .join(' ');
+          return `<li><strong>${esc(plain(ex.title))}</strong>${stmt ? `<p>${esc(clip(stmt, 320))}</p>` : ''}</li>`;
+        })
+        .join('');
+      const desc = clip(`TD de ${sName} en ${c.name} : ${title}. ${l.exercises.length} exercices avec corrigés détaillés dans l’application.`, 158);
+      await emitTop(
+        TD_OUT,
+        [c.id, sid, l.id],
+        page({
+          title: `TD ${clip(title, 60)} : exercices de ${sName} ${c.name} | ${SITE_NAME}`,
+          description: desc,
+          canonical: canon,
+          h1: `TD : ${title}`,
+          lead: `${sName} · ${c.name} · ${l.exercises.length} exercice${l.exercises.length > 1 ? 's' : ''}`,
+          breadcrumb: [home, tdHub, { name: c.name, url: absUrl('td', c.id) }, { name: sName, url: subUrl }, { name: clip(title, 60), url: canon }],
+          extraLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'LearningResource',
+              name: `TD : ${title}`,
+              description: desc,
+              url: canon,
+              inLanguage: 'fr-SN',
+              educationalLevel: c.name,
+              learningResourceType: 'Travaux dirigés',
+              about: sName,
+              provider: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL }
+            }
+          ],
+          body: `<h2>Énoncés</h2><ol class="seo-list">${exos}</ol>
+<p>Les corrigés détaillés sont disponibles dans l’application avec le Pass ${SITE_NAME}. Le cours du chapitre est gratuit : <a href="/cours/${c.id}/${sid}/${l.id}/">${esc(title)}</a>.</p>
+<p><a class="seo-cta" href="${appUrl(`/td/${l.id}`)}">Faire ce TD dans l’application</a></p>`
+        })
+      );
+    }
+  }
+}
+
+// =====================================================================
+// Annales BFEM / Bac : métadonnées et plan de l'épreuve uniquement
+// (ni énoncés détaillés, ni corrigés).
+// =====================================================================
+const examSlug = (e) => (/bac/i.test(e) ? 'bac' : 'bfem');
+const examLabel = (e) => (examSlug(e) === 'bac' ? 'Baccalauréat' : 'BFEM');
+const annHub = { name: 'Annales', url: absUrl('annales') };
+const papers = ANNALES_PAPERS.filter((p) => p.id && p.title && p.year);
+const annBy = new Map();
+for (const p of papers) {
+  const k = `${examSlug(p.exam)}|${p.subjectSlug}`;
+  if (!annBy.has(k)) annBy.set(k, []);
+  annBy.get(k).push(p);
+}
+for (const list of annBy.values()) list.sort((a, b) => b.year - a.year);
+const paperSeries = (p) => (p.seriesCodes?.length ? `série ${p.seriesCodes.join('/')}` : '');
+
+await emitTop(
+  ANN_OUT,
+  [],
+  page({
+    title: `Annales du BFEM et du Bac au Sénégal par matière | ${SITE_NAME}`,
+    description: `${papers.length} sujets d’annales du BFEM et du Baccalauréat sénégalais, classés par examen et par matière, avec corrigés dans l’application.`,
+    canonical: absUrl('annales'),
+    h1: 'Annales du BFEM et du Baccalauréat',
+    lead: 'Entraîne-toi sur des sujets d’examen, classés par examen, matière et année.',
+    breadcrumb: [home, annHub],
+    body: `<ul class="seo-grid">${['bfem', 'bac']
+      .map((e) => {
+        const n = papers.filter((p) => examSlug(p.exam) === e).length;
+        return `<li><a href="/annales/${e}/"><strong>Annales du ${e === 'bac' ? 'Baccalauréat' : 'BFEM'}</strong><small>${n} sujets</small></a></li>`;
+      })
+      .join('')}</ul>`
+  })
+);
+
+for (const e of ['bfem', 'bac']) {
+  const subs = [...new Set(papers.filter((p) => examSlug(p.exam) === e).map((p) => p.subjectSlug))];
+  const eName = e === 'bac' ? 'Baccalauréat' : 'BFEM';
+  const eUrl = absUrl('annales', e);
+  await emitTop(
+    ANN_OUT,
+    [e],
+    page({
+      title: `Annales du ${eName} au Sénégal : sujets par matière | ${SITE_NAME}`,
+      description: clip(`Annales du ${eName} sénégalais par matière : ${subs.map((x) => annBy.get(`${e}|${x}`)[0].subjectLabel).join(', ')}. Sujets récents avec corrigés dans l’application.`, 158),
+      canonical: eUrl,
+      h1: `Annales du ${eName}`,
+      breadcrumb: [home, annHub, { name: eName, url: eUrl }],
+      body: `<ul class="seo-grid">${subs
+        .map((sl) => {
+          const list = annBy.get(`${e}|${sl}`);
+          return `<li><a href="/annales/${e}/${sl}/"><strong>${esc(list[0].subjectLabel)}</strong><small>${list.length} sujet${list.length > 1 ? 's' : ''}</small></a></li>`;
+        })
+        .join('')}</ul>`
+    })
+  );
+  for (const sl of subs) {
+    const list = annBy.get(`${e}|${sl}`);
+    const sLabel = list[0].subjectLabel;
+    const sUrl = absUrl('annales', e, sl);
+    await emitTop(
+      ANN_OUT,
+      [e, sl],
+      page({
+        title: `Annales ${eName} ${sLabel} : ${list.length} sujets (${list[list.length - 1].year}-${list[0].year}) | ${SITE_NAME}`,
+        description: clip(`${list.length} sujets d’annales du ${eName} en ${sLabel} au Sénégal, de ${list[list.length - 1].year} à ${list[0].year}, avec corrigés dans l’application.`, 158),
+        canonical: sUrl,
+        h1: `Annales du ${eName} en ${sLabel}`,
+        breadcrumb: [home, annHub, { name: eName, url: eUrl }, { name: sLabel, url: sUrl }],
+        extraLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: `Annales du ${eName} en ${sLabel}`,
+            numberOfItems: list.length,
+            itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: plain(p.title), url: absUrl('annales', e, sl, p.id) }))
+          }
+        ],
+        body: `<ol class="seo-list">${list
+          .map((p) => `<li><a href="/annales/${e}/${sl}/${p.id}/"><strong>${esc(plain(p.title))}</strong></a><p>${esc([p.sessionLabel, paperSeries(p), p.durationLabel].filter(Boolean).join(' · '))}</p></li>`)
+          .join('')}</ol>
+<p><a class="seo-cta" href="${appUrl('/annales')}">Ouvrir les annales dans l’application</a></p>`
+      })
+    );
+    for (const p of list) {
+      const title = plain(p.title);
+      const canon = absUrl('annales', e, sl, p.id);
+      const facts = [
+        ['Session', p.sessionLabel],
+        ['Série', paperSeries(p).replace('série ', '')],
+        ['Durée', p.durationLabel],
+        ['Coefficient', p.coefficient],
+        ['Barème', p.totalPoints ? `${p.totalPoints} points` : '']
+      ].filter(([, v]) => v);
+      const desc = clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : sujet d’examen en ${(p.exercises || []).length} exercices${p.durationLabel ? `, durée ${p.durationLabel}` : ''}. Corrigé détaillé dans l’application.`, 158);
+      await emitTop(
+        ANN_OUT,
+        [e, sl, p.id],
+        page({
+          title: `${eName} ${sLabel} ${p.year}${paperSeries(p) ? ` ${paperSeries(p)}` : ''} : sujet et corrigé | ${SITE_NAME}`,
+          description: desc,
+          canonical: canon,
+          h1: title,
+          lead: plain(p.sourceNotice || p.statusLabel || ''),
+          breadcrumb: [home, annHub, { name: eName, url: eUrl }, { name: sLabel, url: sUrl }, { name: `${p.year}`, url: canon }],
+          extraLd: [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'LearningResource',
+              name: title,
+              description: desc,
+              url: canon,
+              inLanguage: 'fr-SN',
+              learningResourceType: 'Annale d’examen',
+              educationalLevel: e === 'bac' ? 'Terminale' : '3ème',
+              datePublished: String(p.year),
+              about: sLabel,
+              provider: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL }
+            }
+          ],
+          body: `<ul class="seo-facts">${facts.map(([k, v]) => `<li><strong>${esc(k)}</strong> : ${esc(v)}</li>`).join('')}</ul>
+${(p.exercises || []).length ? `<h2>Plan de l’épreuve</h2><ol>${p.exercises.map((x) => `<li>${esc(plain(x.title))}${x.points ? ` <em>(${esc(x.points)} pts)</em>` : ''}</li>`).join('')}</ol>` : ''}
+<p>Le sujet complet s’ouvre dans l’application ; le corrigé détaillé est réservé aux détenteurs du Pass ${SITE_NAME}.</p>
+<p><a class="seo-cta" href="${appUrl(`/annales/${p.id}`)}">Ouvrir ce sujet dans l’application</a></p>`
+        })
+      );
+    }
+  }
+}
+
 // --- CSS partagé (léger, sans dépendance)
 await writeFile(
   path.join(OUT, 'seo.css'),
@@ -300,6 +562,8 @@ h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2;margin:.4rem 0 .6rem}h2{fo
 .seo-list{padding-left:1.4rem}.seo-list li{margin:.7rem 0}.seo-list p{margin:.1rem 0 0;color:#3d3f63;font-size:.95rem}
 .seo-cta{display:inline-block;margin:1.2rem 0;padding:.75rem 1.2rem;background:#15173A;color:#fff;border-radius:.7rem;text-decoration:none;font-weight:700}
 .seo-pn{display:flex;justify-content:space-between;gap:1rem;margin:1rem 0;font-size:.9rem}
+.seo-nav{display:flex;gap:1rem;margin-left:auto;margin-right:1rem}.seo-nav a{color:#d8d2ee;text-decoration:none;font-weight:600;font-size:.9rem}.seo-nav a:hover{color:#fff}
+.seo-facts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
 .seo-footer{margin-top:3rem;padding:1.5rem 0;background:#15173A;color:#d8d2ee;font-size:.9rem}
 `
 );
@@ -332,4 +596,4 @@ ${urls.map((u) => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.lastmod}</lastmod
 `
 );
 
-console.log(`${written.length} pages générées dans cours/ (+ sitemap.xml, robots.txt) pour ${SITE_URL}`);
+console.log(`${written.length} pages générées (cours, td, annales + sitemap.xml, robots.txt) pour ${SITE_URL}`);
