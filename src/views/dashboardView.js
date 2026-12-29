@@ -3,6 +3,7 @@
  * Tout vient de l'état local (progression, quiz, examens blancs) : aucune donnée inventée.
  */
 import { renderIcon } from '../components/icons.js';
+import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
 import { isCloudPassActive, getPassRenewalInfo, formatPassDate, getCurrentUser } from '../lib/cloud.js';
@@ -118,6 +119,17 @@ export function renderDashboardView(store) {
   const mission = pickMission(store, cls.id, subjects);
   const weakest = [...subjectStats].sort((a, b) => a.percent - b.percent)[0];
   const rows = activityRows(store);
+
+  const quizEntries = Object.values(state.quizScores || {});
+  const quizPercents = quizEntries.map((q) => {
+    const sc = q.bestScore ?? q.score ?? 0;
+    const tot = q.bestTotal ?? q.total ?? 1;
+    return tot > 0 ? (sc / tot) * 100 : 0;
+  });
+  const quizAvg = quizPercents.length ? Math.round(quizPercents.reduce((a, b) => a + b, 0) / quizPercents.length) : null;
+  const activeDays = new Set(quizEntries.map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : '')).filter(Boolean)).size;
+  const doneCount = (state.completedLessons || []).length;
+  const parentSummary = `Bilan Daradji de ${profile.firstName || firstName} (${cls.name}) : ${doneCount} leçon(s) terminée(s), moyenne quiz ${quizAvg != null ? `${quizAvg}%` : 'aucun quiz encore'}, ${activeDays} jour(s) actif(s).`;
   const fullName = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || firstName;
 
   const examName = countdown?.examName === 'BAC' ? 'Baccalauréat' : 'BFEM';
@@ -227,6 +239,36 @@ export function renderDashboardView(store) {
             </div>
           </aside>
         </div>
+
+        <section class="dash-parent" id="espace-parent-preview">
+          <div class="dash-parent-head">
+            <h2>${renderIcon('school', { size: 18 })} Espace Parent (bientôt · aperçu)</h2>
+            <span class="dash-parent-badge">Réassurance famille</span>
+          </div>
+          <p class="dash-sub">Partage en un clic un résumé clair des progrès de l’élève sur WhatsApp avec ses parents ou son tuteur.</p>
+          <div class="dash-parent-stats">
+            <div><span>Leçons terminées</span><strong>${doneCount}</strong></div>
+            <div><span>Moyenne aux quiz</span><strong>${quizAvg != null ? `${quizAvg}%` : '—'}</strong></div>
+            <div><span>Jours actifs enregistrés</span><strong>${activeDays} jour${activeDays > 1 ? 's' : ''}</strong></div>
+          </div>
+          <div class="dash-actions">
+            <a class="dash-btn dash-btn--primary" href="https://wa.me/?text=${encodeURIComponent(parentSummary)}" target="_blank" rel="noopener">Partager le bilan sur WhatsApp</a>
+            <button type="button" class="dash-btn dash-btn--outline" id="dash-parent-copy" data-summary="${escapeHtml(parentSummary)}">Copier le résumé</button>
+          </div>
+        </section>
       </div>
     </div>`;
+}
+
+export function bindDashboardView(container) {
+  const btn = container.querySelector('#dash-parent-copy');
+  btn?.addEventListener('click', async () => {
+    const txt = btn.dataset.summary || '';
+    try {
+      await navigator.clipboard.writeText(txt);
+      showToast('Résumé parent copié, prêt à coller sur WhatsApp !');
+    } catch {
+      showToast(txt);
+    }
+  });
 }

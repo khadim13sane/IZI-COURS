@@ -16,7 +16,7 @@ import {
 import { hasActivePass } from './lib/passAccess.js';
 import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
-import { renderDashboardView } from './views/dashboardView.js';
+import { renderDashboardView, bindDashboardView } from './views/dashboardView.js';
 import { renderPassView, bindPassView } from './views/passView.js';
 import { clearLandingHeroTimer } from './components/landing/HeroSection.js';
 import { renderClassView, bindClassView } from './views/classView.js';
@@ -282,7 +282,7 @@ function renderApp() {
   } else if (segments[0] === 'compte' && params.vue !== 'parametres') {
     // Espace élève : tableau de bord. Les réglages (compte, synchronisation, hors ligne) restent dans ?vue=parametres.
     mainHtml = renderDashboardView(store);
-    bindMain = () => {};
+    bindMain = (c) => bindDashboardView(c);
   } else if (segments[0] === 'compte') {
     mainHtml = renderAccountView(store);
     bindMain = (c) => bindAccountView(c, store, renderApp);
