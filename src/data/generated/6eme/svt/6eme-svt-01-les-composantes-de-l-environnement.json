@@ -119,6 +119,19 @@
         "Groupe Milieu physique : eau, voiture (artificiel mais composante de l'environnement urbain/routier), route, roche, bâtiment, air, sol."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les composantes de l'environnement d'un village du Sine",
+      "enonce": "Karim, élève de 6ème à Fatick, décrit ce qu'il voit autour de son village : un baobab, un champ de mil, une mare, des vaches, du sable, une charrette, un puits, des oiseaux, le soleil et le vent.\n1) Classe ces éléments en trois groupes : êtres vivants, éléments non vivants naturels, objets fabriqués par l'homme.\n2) Cite deux éléments non vivants dont le baobab a besoin pour vivre.\n3) En saison sèche, la mare s'assèche. Quelles conséquences cela peut-il avoir sur les plantes et les animaux du village ?",
+      "corrige_etapes": [
+        "1) Êtres vivants : baobab, mil, vaches, oiseaux. Éléments non vivants naturels : mare, sable, soleil, vent. Objets fabriqués par l'homme : charrette, puits.",
+        "2) Le baobab a besoin d'eau et de lumière (soleil), ainsi que du sol (sable et sels minéraux) et de l'air.",
+        "3) Sans eau, les plantes risquent de se dessécher et les animaux ne trouvent plus de quoi boire. Ils doivent aller chercher l'eau ailleurs, et certains êtres vivants peuvent mourir : les êtres vivants dépendent des éléments non vivants de leur milieu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

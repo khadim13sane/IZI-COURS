@@ -117,6 +117,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Graphique représentant la baisse décroissante du taux de dioxyde de carbone de $90\\%$ à $0\\%$ sur une période de 9 jours."
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le plant de mil à l'obscurité",
+      "enonce": "À Kaffrine, Awa plante deux plants de mil identiques dans deux pots. Le plant A est placé dehors, au soleil ; le plant B est placé dans une case fermée, sans lumière. Les deux plants sont arrosés de la même façon. Après dix jours, le plant A est vert et a grandi, tandis que le plant B est jaunâtre et chétif.\n1) Quelle condition diffère entre les deux plants ?\n2) Explique pourquoi le plant B jaunit et ne grandit presque pas.\n3) Quelles substances le plant A prélève-t-il dans son milieu pour fabriquer sa matière organique ? Où les prélève-t-il ?",
+      "corrige_etapes": [
+        "1) Seule la lumière diffère : le plant A en reçoit, le plant B n'en reçoit pas.",
+        "2) Sans lumière, la plante chlorophyllienne ne peut pas fabriquer sa matière organique. La chlorophylle, qui donne la couleur verte, n'est plus maintenue ; le plant jaunit et manque de matière pour grandir.",
+        "3) Le plant A prélève l'eau et les sels minéraux par ses racines, et le dioxyde de carbone de l'air par ses feuilles. Grâce à la lumière, il les transforme en matière organique et rejette du dioxygène."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

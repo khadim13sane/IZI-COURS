@@ -110,6 +110,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma comparatif montrant d'une part une plage de sable en pente douce avec une mangrove et d'autre part une falaise rocheuse battue par les vagues."
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le ruissellement sur un sol nu à Kaffrine",
+      "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d'herbe et d'arbres. La parcelle B est un sol nu, sans végétation. Sur la parcelle B, ils observent des rigoles et de la terre entraînée vers le bas de la pente ; sur la parcelle A, l'eau s'infiltre et le sol reste en place.\n1) Quel agent d'érosion agit sur la parcelle B ?\n2) Explique pourquoi la parcelle A est protégée.\n3) Cite une action de l'homme qui peut accentuer l'érosion et une action qui peut la limiter.",
+      "corrige_etapes": [
+        "1) L'eau de pluie qui ruisselle : c'est un agent d'érosion qui détache et transporte la terre.",
+        "2) Sur la parcelle A, les racines retiennent le sol et les feuilles ralentissent la pluie ; l'eau s'infiltre au lieu de ruisseler.",
+        "3) Couper les arbres et laisser le sol nu accentue l'érosion ; planter des arbres ou de l'herbe, ou cultiver en suivant les courbes de la pente, la limite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

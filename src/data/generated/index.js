@@ -52732,6 +52732,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Groupe Milieu physique : eau, voiture (artificiel mais composante de l'environnement urbain/routier), route, roche, bâtiment, air, sol."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les composantes de l'environnement d'un village du Sine",
+        "enonce": "Karim, élève de 6ème à Fatick, décrit ce qu'il voit autour de son village : un baobab, un champ de mil, une mare, des vaches, du sable, une charrette, un puits, des oiseaux, le soleil et le vent.\n1) Classe ces éléments en trois groupes : êtres vivants, éléments non vivants naturels, objets fabriqués par l'homme.\n2) Cite deux éléments non vivants dont le baobab a besoin pour vivre.\n3) En saison sèche, la mare s'assèche. Quelles conséquences cela peut-il avoir sur les plantes et les animaux du village ?",
+        "corrige_etapes": [
+          "1) Êtres vivants : baobab, mil, vaches, oiseaux. Éléments non vivants naturels : mare, sable, soleil, vent. Objets fabriqués par l'homme : charrette, puits.",
+          "2) Le baobab a besoin d'eau et de lumière (soleil), ainsi que du sol (sable et sels minéraux) et de l'air.",
+          "3) Sans eau, les plantes risquent de se dessécher et les animaux ne trouvent plus de quoi boire. Ils doivent aller chercher l'eau ailleurs, et certains êtres vivants peuvent mourir : les êtres vivants dépendent des éléments non vivants de leur milieu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -53149,6 +53162,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2- Decrire la pollution des baies : deversement d'ordures et de substances toxiques entrainant la mort des organismes aquatiques et la perturbation de la chaine alimentaire marine."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La chaîne alimentaire de la mangrove du Saloum",
+        "enonce": "Dans la mangrove du Saloum, on observe les êtres vivants suivants : des algues microscopiques dans l'eau, des crevettes qui se nourrissent d'algues, des poissons qui mangent des crevettes, et des pélicans qui mangent des poissons. Les pêcheurs de la région capturent aussi des poissons.\n1) Écris une chaîne alimentaire avec ces êtres vivants, en utilisant des flèches.\n2) Quel est le producteur ? Justifie.\n3) Quel est le prédateur du poisson dans cette chaîne ? Quelle est sa proie ?\n4) Si la pêche est trop intense et que les poissons deviennent rares, que peut-il arriver aux pélicans et aux crevettes ?",
+        "corrige_etapes": [
+          "1) Algues → crevettes → poissons → pélicans (la flèche signifie « est mangé par »).",
+          "2) Le producteur est l'algue : c'est un être vivant végétal qui fabrique sa matière organique à partir de matière minérale.",
+          "3) Le pélican est le prédateur du poisson, et le poisson est sa proie. Le poisson est lui-même le prédateur de la crevette.",
+          "4) Les pélicans manquent de nourriture et risquent de diminuer ou de partir. Les crevettes, moins mangées, deviennent plus nombreuses. Une chaîne alimentaire est un équilibre : l'action de l'homme peut le modifier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -53374,6 +53401,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Graphique représentant la baisse décroissante du taux de dioxyde de carbone de $90\\%$ à $0\\%$ sur une période de 9 jours."
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le plant de mil à l'obscurité",
+        "enonce": "À Kaffrine, Awa plante deux plants de mil identiques dans deux pots. Le plant A est placé dehors, au soleil ; le plant B est placé dans une case fermée, sans lumière. Les deux plants sont arrosés de la même façon. Après dix jours, le plant A est vert et a grandi, tandis que le plant B est jaunâtre et chétif.\n1) Quelle condition diffère entre les deux plants ?\n2) Explique pourquoi le plant B jaunit et ne grandit presque pas.\n3) Quelles substances le plant A prélève-t-il dans son milieu pour fabriquer sa matière organique ? Où les prélève-t-il ?",
+        "corrige_etapes": [
+          "1) Seule la lumière diffère : le plant A en reçoit, le plant B n'en reçoit pas.",
+          "2) Sans lumière, la plante chlorophyllienne ne peut pas fabriquer sa matière organique. La chlorophylle, qui donne la couleur verte, n'est plus maintenue ; le plant jaunit et manque de matière pour grandir.",
+          "3) Le plant A prélève l'eau et les sels minéraux par ses racines, et le dioxyde de carbone de l'air par ses feuilles. Grâce à la lumière, il les transforme en matière organique et rejette du dioxygène."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -53563,6 +53603,21 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 4 : Associer 'Embouche' à la mise en enclos des animaux pour les engraisser."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "L'élevage de poulets d'une ferme de Thiès",
+        "enonce": "Une ferme de Thiès démarre un élevage de 200 poussins. Au bout de six semaines, 15 poussins sont morts de maladie. Les poulets restants pèsent en moyenne $1{,}8\\text{ kg}$ chacun et sont vendus $3\\,000\\text{ F}$ la pièce (valeurs simplifiées, données à titre d'exercice).\n1) Combien de poulets sont vendus ?\n2) Calculer le pourcentage de poussins morts.\n3) Calculer la masse totale de viande produite.\n4) Calculer la recette de la vente.\n5) Cite deux mesures qui permettent de réduire la mortalité dans un poulailler.",
+        "corrige_etapes": [
+          "1) $200 - 15 = 185$ poulets sont vendus.",
+          "2) $\\frac{15}{200} \\times 100 = 7{,}5\\ \\%$ des poussins sont morts.",
+          "3) $185 \\times 1{,}8 = 333\\text{ kg}$ de viande.",
+          "4) $185 \\times 3\\,000 = 555\\,000\\text{ F}$.",
+          "5) Vacciner les poussins et garder le poulailler propre (eau propre, litière changée) ; on peut aussi bien les nourrir et les protéger de la chaleur et des prédateurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -54548,6 +54603,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma chronologique illustrant les 5 étapes du cycle de développement de l'anophèle (œufs, larve, nymphe, émergence, adulte) avec des flèches directionnelles."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une moustiquaire pour une famille de Kédougou",
+        "enonce": "Dans un quartier de Kédougou, une famille de six personnes dort sans moustiquaire. Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Le centre de santé le plus proche diagnostique un paludisme. Derrière la maison, une flaque d'eau stagnante reste présente toute la saison des pluies.\n1) Quel est l'agent pathogène du paludisme ? Quel est son vecteur ?\n2) Pourquoi dormir sous une moustiquaire imprégnée protège-t-il du paludisme ?\n3) Pourquoi faut-il supprimer la flaque d'eau stagnante derrière la maison ?\n4) Que doit faire la famille quand un enfant a de la fièvre ?",
+        "corrige_etapes": [
+          "1) L'agent pathogène est un parasite, le Plasmodium. Son vecteur est l'anophèle femelle, un moustique.",
+          "2) L'anophèle pique surtout la nuit. La moustiquaire imprégnée empêche le moustique de piquer la personne qui dort et de lui transmettre le parasite.",
+          "3) L'eau stagnante est un gîte larvaire : les larves de moustique s'y développent. La supprimer (la vider, la combler) réduit le nombre de moustiques.",
+          "4) Il faut consulter rapidement un centre de santé pour un test et un traitement, sans attendre ni se soigner seul."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -54777,6 +54846,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma circulaire ou en étapes montrant l'ascaris adulte dans l'intestin humain, le rejet des œufs par les selles sur le sol, la contamination par l'eau ou les aliments souillés, et la migration interne (intestin-poumons-intestin)."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Les vers d'une école de Tambacounda",
+        "enonce": "Dans une école de Tambacounda, plusieurs enfants se plaignent de maux de ventre et sont fatigués. Un infirmier découvre chez eux des ascaris dans les selles. Il remarque que les enfants jouent à terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l'eau qui a été souillée par des excréments.\n1) De quelle maladie souffrent ces enfants ? Quel est le parasite responsable ?\n2) Explique comment les œufs d'ascaris peuvent arriver dans l'intestin d'un enfant.\n3) Propose trois mesures de prévention pour l'école.",
+        "corrige_etapes": [
+          "1) Ils souffrent d'ascaridiase, maladie causée par l'ascaris, un ver rond parasite de l'intestin grêle.",
+          "2) Les œufs, rejetés avec les selles d'une personne infestée, souillent le sol, l'eau et les légumes. L'enfant les avale avec des mains sales ou des aliments mal lavés : c'est le péril fécal.",
+          "3) Se laver les mains avant de manger et après les toilettes ; laver soigneusement les légumes ; utiliser des latrines propres et éviter de souiller le sol et l'eau d'arrosage. Un traitement contre les vers peut aussi être proposé par le centre de santé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -55008,6 +55090,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 3 : Tirer la conclusion : la présence de bactéries en forme de virgule (*Vibrio cholerae*) dans les selles confirme de manière certaine qu'il s'agit d'une épidémie de choléra d'origine hydrique."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les inondations de Pikine et le choléra",
+        "enonce": "Après de fortes pluies, des quartiers de Pikine sont inondés. L'eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte une épidémie de choléra.\n1) Quel est l'agent pathogène du choléra ? Comment se transmet-il ?\n2) Pourquoi une diarrhée violente est-elle dangereuse, surtout chez un enfant ?\n3) Propose trois mesures pour limiter la propagation de la maladie dans le quartier.",
+        "corrige_etapes": [
+          "1) L'agent pathogène est une bactérie, le vibrion cholérique. Il se transmet par l'eau ou les aliments souillés par des excréments de personnes malades, ou par les mains sales.",
+          "2) Elle fait perdre beaucoup d'eau et de sels minéraux à l'organisme : c'est la déshydratation, qui peut être mortelle si elle n'est pas traitée rapidement. On donne alors des sels de réhydratation orale (SRO) en attendant les soins.",
+          "3) Traiter l'eau avant de la boire (eau de Javel, ébullition) ; se laver les mains avec du savon ; éviter de déféquer à l'air libre et utiliser des latrines ; amener rapidement un malade au centre de santé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -55230,6 +55325,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma comparatif montrant d'une part une plage de sable en pente douce avec une mangrove et d'autre part une falaise rocheuse battue par les vagues."
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le ruissellement sur un sol nu à Kaffrine",
+        "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d'herbe et d'arbres. La parcelle B est un sol nu, sans végétation. Sur la parcelle B, ils observent des rigoles et de la terre entraînée vers le bas de la pente ; sur la parcelle A, l'eau s'infiltre et le sol reste en place.\n1) Quel agent d'érosion agit sur la parcelle B ?\n2) Explique pourquoi la parcelle A est protégée.\n3) Cite une action de l'homme qui peut accentuer l'érosion et une action qui peut la limiter.",
+        "corrige_etapes": [
+          "1) L'eau de pluie qui ruisselle : c'est un agent d'érosion qui détache et transporte la terre.",
+          "2) Sur la parcelle A, les racines retiennent le sol et les feuilles ralentissent la pluie ; l'eau s'infiltre au lieu de ruisseler.",
+          "3) Couper les arbres et laisser le sol nu accentue l'érosion ; planter des arbres ou de l'herbe, ou cultiver en suivant les courbes de la pente, la limite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

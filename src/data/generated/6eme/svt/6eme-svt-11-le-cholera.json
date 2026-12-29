@@ -120,6 +120,19 @@
         "Étape 3 : Tirer la conclusion : la présence de bactéries en forme de virgule (*Vibrio cholerae*) dans les selles confirme de manière certaine qu'il s'agit d'une épidémie de choléra d'origine hydrique."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les inondations de Pikine et le choléra",
+      "enonce": "Après de fortes pluies, des quartiers de Pikine sont inondés. L'eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte une épidémie de choléra.\n1) Quel est l'agent pathogène du choléra ? Comment se transmet-il ?\n2) Pourquoi une diarrhée violente est-elle dangereuse, surtout chez un enfant ?\n3) Propose trois mesures pour limiter la propagation de la maladie dans le quartier.",
+      "corrige_etapes": [
+        "1) L'agent pathogène est une bactérie, le vibrion cholérique. Il se transmet par l'eau ou les aliments souillés par des excréments de personnes malades, ou par les mains sales.",
+        "2) Elle fait perdre beaucoup d'eau et de sels minéraux à l'organisme : c'est la déshydratation, qui peut être mortelle si elle n'est pas traitée rapidement. On donne alors des sels de réhydratation orale (SRO) en attendant les soins.",
+        "3) Traiter l'eau avant de la boire (eau de Javel, ébullition) ; se laver les mains avec du savon ; éviter de déféquer à l'air libre et utiliser des latrines ; amener rapidement un malade au centre de santé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

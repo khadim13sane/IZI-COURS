@@ -103,6 +103,20 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma chronologique illustrant les 5 étapes du cycle de développement de l'anophèle (œufs, larve, nymphe, émergence, adulte) avec des flèches directionnelles."
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une moustiquaire pour une famille de Kédougou",
+      "enonce": "Dans un quartier de Kédougou, une famille de six personnes dort sans moustiquaire. Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Le centre de santé le plus proche diagnostique un paludisme. Derrière la maison, une flaque d'eau stagnante reste présente toute la saison des pluies.\n1) Quel est l'agent pathogène du paludisme ? Quel est son vecteur ?\n2) Pourquoi dormir sous une moustiquaire imprégnée protège-t-il du paludisme ?\n3) Pourquoi faut-il supprimer la flaque d'eau stagnante derrière la maison ?\n4) Que doit faire la famille quand un enfant a de la fièvre ?",
+      "corrige_etapes": [
+        "1) L'agent pathogène est un parasite, le Plasmodium. Son vecteur est l'anophèle femelle, un moustique.",
+        "2) L'anophèle pique surtout la nuit. La moustiquaire imprégnée empêche le moustique de piquer la personne qui dort et de lui transmettre le parasite.",
+        "3) L'eau stagnante est un gîte larvaire : les larves de moustique s'y développent. La supprimer (la vider, la combler) réduit le nombre de moustiques.",
+        "4) Il faut consulter rapidement un centre de santé pour un test et un traitement, sans attendre ni se soigner seul."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

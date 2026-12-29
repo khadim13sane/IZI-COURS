@@ -115,6 +115,20 @@
         "2- Decrire la pollution des baies : deversement d'ordures et de substances toxiques entrainant la mort des organismes aquatiques et la perturbation de la chaine alimentaire marine."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La chaîne alimentaire de la mangrove du Saloum",
+      "enonce": "Dans la mangrove du Saloum, on observe les êtres vivants suivants : des algues microscopiques dans l'eau, des crevettes qui se nourrissent d'algues, des poissons qui mangent des crevettes, et des pélicans qui mangent des poissons. Les pêcheurs de la région capturent aussi des poissons.\n1) Écris une chaîne alimentaire avec ces êtres vivants, en utilisant des flèches.\n2) Quel est le producteur ? Justifie.\n3) Quel est le prédateur du poisson dans cette chaîne ? Quelle est sa proie ?\n4) Si la pêche est trop intense et que les poissons deviennent rares, que peut-il arriver aux pélicans et aux crevettes ?",
+      "corrige_etapes": [
+        "1) Algues → crevettes → poissons → pélicans (la flèche signifie « est mangé par »).",
+        "2) Le producteur est l'algue : c'est un être vivant végétal qui fabrique sa matière organique à partir de matière minérale.",
+        "3) Le pélican est le prédateur du poisson, et le poisson est sa proie. Le poisson est lui-même le prédateur de la crevette.",
+        "4) Les pélicans manquent de nourriture et risquent de diminuer ou de partir. Les crevettes, moins mangées, deviennent plus nombreuses. Une chaîne alimentaire est un équilibre : l'action de l'homme peut le modifier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

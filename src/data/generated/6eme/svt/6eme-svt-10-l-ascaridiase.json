@@ -143,6 +143,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma circulaire ou en étapes montrant l'ascaris adulte dans l'intestin humain, le rejet des œufs par les selles sur le sol, la contamination par l'eau ou les aliments souillés, et la migration interne (intestin-poumons-intestin)."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Les vers d'une école de Tambacounda",
+      "enonce": "Dans une école de Tambacounda, plusieurs enfants se plaignent de maux de ventre et sont fatigués. Un infirmier découvre chez eux des ascaris dans les selles. Il remarque que les enfants jouent à terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l'eau qui a été souillée par des excréments.\n1) De quelle maladie souffrent ces enfants ? Quel est le parasite responsable ?\n2) Explique comment les œufs d'ascaris peuvent arriver dans l'intestin d'un enfant.\n3) Propose trois mesures de prévention pour l'école.",
+      "corrige_etapes": [
+        "1) Ils souffrent d'ascaridiase, maladie causée par l'ascaris, un ver rond parasite de l'intestin grêle.",
+        "2) Les œufs, rejetés avec les selles d'une personne infestée, souillent le sol, l'eau et les légumes. L'enfant les avale avec des mains sales ou des aliments mal lavés : c'est le péril fécal.",
+        "3) Se laver les mains avant de manger et après les toilettes ; laver soigneusement les légumes ; utiliser des latrines propres et éviter de souiller le sol et l'eau d'arrosage. Un traitement contre les vers peut aussi être proposé par le centre de santé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

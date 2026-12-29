@@ -104,6 +104,21 @@
         "Étape 4 : Associer 'Embouche' à la mise en enclos des animaux pour les engraisser."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L'élevage de poulets d'une ferme de Thiès",
+      "enonce": "Une ferme de Thiès démarre un élevage de 200 poussins. Au bout de six semaines, 15 poussins sont morts de maladie. Les poulets restants pèsent en moyenne $1{,}8\\text{ kg}$ chacun et sont vendus $3\\,000\\text{ F}$ la pièce (valeurs simplifiées, données à titre d'exercice).\n1) Combien de poulets sont vendus ?\n2) Calculer le pourcentage de poussins morts.\n3) Calculer la masse totale de viande produite.\n4) Calculer la recette de la vente.\n5) Cite deux mesures qui permettent de réduire la mortalité dans un poulailler.",
+      "corrige_etapes": [
+        "1) $200 - 15 = 185$ poulets sont vendus.",
+        "2) $\\frac{15}{200} \\times 100 = 7{,}5\\ \\%$ des poussins sont morts.",
+        "3) $185 \\times 1{,}8 = 333\\text{ kg}$ de viande.",
+        "4) $185 \\times 3\\,000 = 555\\,000\\text{ F}$.",
+        "5) Vacciner les poussins et garder le poulailler propre (eau propre, litière changée) ; on peut aussi bien les nourrir et les protéger de la chaleur et des prédateurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
