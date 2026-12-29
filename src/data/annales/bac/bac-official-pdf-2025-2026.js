@@ -198,7 +198,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     "sourceLabel": "Source officielle : Office du Bac (UCAD)",
     "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2026, 1er groupe.",
     "description": "Épreuve officielle PDF de Mathématiques (série L, session normale 2026, 1er groupe) publiée par l’Office du Baccalauréat.",
-    "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/maths-l-ar-1er-gr-26.pdf",
+    "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2026/07/Maths-L-1ER-GR-26.pdf",
     "correctionPdfUrl": null,
     "exercises": []
   },
@@ -414,7 +414,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     ],
     "year": 2025,
     "sessionLabel": "Session normale · 1er groupe",
-    "statusLabel": "PDF officiel Office du Bac · Sujet",
+    "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
     "title": "BAC 2025 — Français S1A/S2A · 1er groupe (PDF officiel)",
     "durationMinutes": 240,
     "durationLabel": "Épreuve 1er groupe",
@@ -425,7 +425,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
     "description": "Épreuve officielle PDF de Français (série S1A/S2A, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Francais-S1A-S2A-1.pdf",
-    "correctionPdfUrl": null,
+    "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/FrancaisSERIES_S1AS2A_CORRIGES_EPREUVES_PREMIER_GROUPE.docx.pdf",
     "exercises": []
   },
   {
@@ -509,7 +509,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     "sourceLabel": "Source officielle : Office du Bac (UCAD)",
     "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
     "description": "Épreuve officielle PDF de Mathématiques (série L, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
-    "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/maths-L-ar-1.pdf",
+    "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/MATHS-L-1.pdf",
     "correctionPdfUrl": null,
     "exercises": []
   },
@@ -683,7 +683,7 @@ export const BAC_OFFICIAL_PDF_LINKS = {
   },
   "bac-s2-pc-2025-office-du-bac": {
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/Sciences-PHYSIQUES-S2_-SUJET-1er-groupe25.pdf",
-    "correctionPdfUrl": null
+    "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/corrige_S2_1ergroupe-SCPH.pdf"
   },
   "bac-s1-pc-2025-office-du-bac": {
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/sujet-S1_SCPH-2025.pdf",

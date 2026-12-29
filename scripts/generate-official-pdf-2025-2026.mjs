@@ -54,8 +54,12 @@ for (const e of catalog) {
   if (!YEARS.has(Number(e.session)) || e.groupe !== '1er' || isRemplacement(e) || !SUBJECT_MAP[e.matiere] || !e.serie) continue;
   const key = `${e.session}|${e.matiere}|${e.serie}`;
   const r = byKey.get(key) || { year: Number(e.session), matiere: e.matiere, serie: e.serie };
-  if (e.type === 'epreuve' && !r.epreuve) r.epreuve = e;
-  if (e.type === 'corrige' && !r.corrige) r.corrige = e;
+  // Série L : le catalogue mêle la version française (L) et la version arabe (L-AR) sous la même clé.
+  // On garde la version L ; la version L-AR n'est retenue que si elle est seule.
+  const isAr = (x) => /(^|[-_ ])(L-?)?AR([-_. ]|$)/i.test(`${x.titre || ''} ${String(x.url || '').split('/').pop()}`);
+  const better = (cur, x) => !cur || (isAr(cur) && !isAr(x));
+  if (e.type === 'epreuve' && better(r.epreuve, e)) r.epreuve = e;
+  if (e.type === 'corrige' && better(r.corrige, e)) r.corrige = e;
   byKey.set(key, r);
 }
 
