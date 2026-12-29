@@ -20024,7 +20024,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "1.2.4.1",
-      "text": "Donner le nom et la fonction chimique du composé E.",
+      "text": "La déshydratation de l’acide carboxylique A en présence de $\\text{P}_4\\text{O}_{10}$ conduit à la formation d’un composé organique E. Donner le nom et la fonction chimique du composé E.",
       "bareme": "0,25pt"
      },
      {
@@ -20052,12 +20052,12 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "2.3.1",
-      "text": "Décrire la préparation de $500 \\text{ mL}$ de la solution $S_1$ en précisant le matériel utilisé ainsi que le mode opératoire.",
+      "text": "On prépare une solution diluée $S_1$ de concentration $C_1 = \\frac{C_0}{100}$ à partir de $S_0$. Matériel disponible : pH-mètre, béchers (100 mL, 250 mL, 500 mL), pipettes jaugées (5,0 mL, 10 mL, 20 mL), fioles jaugées (100 mL, 250 mL, 500 mL), éprouvettes graduées (25 mL, 50 mL, 100 mL) et burette graduée de 25 mL. Décrire la préparation de $500 \\text{ mL}$ de la solution $S_1$ en précisant le matériel utilisé ainsi que le mode opératoire.",
       "bareme": "0,25pt"
      },
      {
       "num": "2.3.2.1",
-      "text": "Faire le schéma annoté du dispositif de dosage.",
+      "text": "Les élèves dosent par pH-métrie un échantillon de volume $V_1 = 20$ mL de $S_1$ avec une solution d’acide chlorhydrique de concentration $C_A = 1{,}0 \\cdot 10^{-1}$ mol·L⁻¹. L’équivalence est obtenue pour un volume d’acide versé $V_{AE} = 13{,}0$ mL. Faire le schéma annoté du dispositif de dosage.",
       "bareme": "0,25pt"
      },
      {
@@ -20095,7 +20095,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "3.2.1",
-      "text": "Recopier le schéma de la figure 1 et y représenter le vecteur champ $\\vec{E}_0$.",
+      "text": "L’ion $^A_2\\text{He}^{2+}$, animé d’une vitesse $\\vec{v}_0$ horizontale, pénètre en O entre les armatures horizontales PP' et QQ' d’un condensateur plan où règne un champ électrique uniforme $\\vec{E}_0$. Ces armatures ont pour longueur $L$ et sont distantes de $d$. Un écran fluorescent (E) est placé perpendiculairement aux armatures, à la distance $D$ de celles-ci (figure 1). On applique la tension $U_0 = V_P - V_Q = 5{,}0$ kV. Recopier le schéma de la figure 1 et y représenter le vecteur champ $\\vec{E}_0$.",
       "bareme": "0,25pt"
      },
      {
@@ -20120,7 +20120,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "3.3.1",
-      "text": "Etablir les expressions de $v_1$ et de $v_2$ en fonction de $e$, $U_1$, $m_1$ et ou $m_2$. Que vaut le rapport $\\frac{v_1}{v_2}$ ?",
+      "text": "On désire séparer les ions $^3_2\\text{He}^{2+}$ et $^4_2\\text{He}^{2+}$ d’un mélange isotopique avec le dispositif de la figure 2. Ces particules, de vitesse initiale nulle en A et de masses $m_1$ et $m_2$, sont soumises dans la chambre (C) à la tension accélératrice $U_1 = 10$ kV ; elles traversent un petit trou T avec des vitesses $\\vec{v}_1$ et $\\vec{v}_2$ perpendiculaires à $(\\text{O}_1\\text{O}_2)$ et sont soumises à un champ $\\vec{B}$ uniforme ($B = 1{,}0$ T), orthogonal à $\\vec{v}_1$ et $\\vec{v}_2$ et normal au plan de la figure. $\\text{O}_1$ et $\\text{O}_2$ sont les points d’impact des ions $^3_2\\text{He}^{2+}$ et $^4_2\\text{He}^{2+}$ sur une plaque photographique. On suppose que la distance minimale de séparation est $a_{\\text{min}} = 1{,}0$ mm. Etablir les expressions de $v_1$ et de $v_2$ en fonction de $e$, $U_1$, $m_1$ et ou $m_2$. Que vaut le rapport $\\frac{v_1}{v_2}$ ?",
       "bareme": "0,5pt"
      },
      {
@@ -20148,7 +20148,7 @@ export const ANNALES_PAPERS = [
     "questions": [
      {
       "num": "4.1.1",
-      "text": "Etablir l'équation différentielle relative à la tension $u_c$ aux bornes du condensateur.",
+      "text": "Partie A : $K_1$ et $K_2$ sont fermés, $K_3$ et $K_4$ sont ouverts. Etablir l'équation différentielle relative à la tension $u_c$ aux bornes du condensateur.",
       "bareme": "0,5pt"
      },
      {
@@ -20168,7 +20168,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "4.2.1",
-      "text": "Etablir l'équation différentielle relative à la tension $u_b$ aux bornes de la bobine.",
+      "text": "Partie B : $K_1$ et $K_3$ sont fermés, $K_2$ et $K_4$ sont ouverts. Etablir l'équation différentielle relative à la tension $u_b$ aux bornes de la bobine.",
       "bareme": "0,5pt"
      },
      {
@@ -20188,7 +20188,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "4.2.5.1",
-      "text": "Montrer que : $\\frac{t_0}{t_1} = \\frac{R_1}{R_1 + r}$. Calculer la valeur de $r$ si $t_0 = 1,0 \\text{ ms}$ et $t_1 = 1,2 \\text{ ms}$.",
+      "text": "Soit $t_1$ l’abscisse du point d’intersection de la tangente (T) avec l’axe des temps et $t_0$ l’abscisse du point M d’intersection de (T) avec l’asymptote horizontale à la courbe. Montrer que : $\\frac{t_0}{t_1} = \\frac{R_1}{R_1 + r}$. Calculer la valeur de $r$ si $t_0 = 1,0 \\text{ ms}$ et $t_1 = 1,2 \\text{ ms}$.",
       "bareme": "0,5pt"
      },
      {
@@ -20198,7 +20198,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "4.3.1",
-      "text": "Etablir l'expression de l'intensité $i_5$ en fonction de $i_1$ et $i_4$ puis celle de l'intensité $i_1$ en fonction de $E$, $R_1$, $R_2$, et $i_4$.",
+      "text": "Partie C : $K_1$, $K_3$ et $K_4$ sont fermés, $K_2$ est ouvert. Etablir l'expression de l'intensité $i_5$ en fonction de $i_1$ et $i_4$ puis celle de l'intensité $i_1$ en fonction de $E$, $R_1$, $R_2$, et $i_4$.",
       "bareme": "0,5pt"
      },
      {
@@ -20231,7 +20231,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "5.3-1",
-      "text": "Ecrire la réaction de désintégration d'un noyau de cobalt 60, puis en appliquant les lois de conservation à préciser identifier le noyau-fils émis.",
+      "text": "Le cobalt 60 est un émetteur $\\beta^-$ de constante radioactive $\\lambda = 0{,}132\\ \\text{an}^{-1}$. Ecrire la réaction de désintégration d'un noyau de cobalt 60, puis en appliquant les lois de conservation à préciser identifier le noyau-fils émis.",
       "bareme": "0,5pt"
      },
      {
@@ -20246,7 +20246,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "5.3-4-1",
-      "text": "Tracer le graphe N=f(t) en complétant d'abord le tableau suivant et en prenant comme Échelles : 1 cm pour 1,31 ans et 1 cm pour $1,05 \\cdot 10^{24}$ noyaux",
+      "text": "La loi de décroissance radioactive s’écrit $N(t) = N_0 e^{-\\lambda t}$. Tableau à compléter : $t$ (ans) = 0 ; 1,31 ; 2,62 ; 3,94 ; 5,25 ; 6,56 ; 7,87 ; 9,18 ; 10,5, et $N(t)$ correspondant. Tracer le graphe N=f(t) en complétant d'abord le tableau suivant et en prenant comme Échelles : 1 cm pour 1,31 ans et 1 cm pour $1,05 \\cdot 10^{24}$ noyaux",
       "bareme": "0,5 pt"
      },
      {
@@ -20324,7 +20324,7 @@ export const ANNALES_PAPERS = [
     "questions": [
      {
       "num": "1.1.1",
-      "text": "Donner les caractéristiques de cette réaction. Pourquoi ajoute-t-on de l’acide sulfurique ?",
+      "text": "Synthèse à partir de l’acide éthanoïque : on mélange dans un ballon de l’acide éthanoïque et du phénylméthanol en présence d’acide sulfurique concentré, puis on chauffe le mélange quelques minutes. Donner les caractéristiques de cette réaction. Pourquoi ajoute-t-on de l’acide sulfurique ?",
       "bareme": "0,75pt"
      },
      {
@@ -20334,7 +20334,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "1.2.1",
-      "text": "Quel est l’avantage de cette synthèse comparée à celle de la partie 1.1. ?",
+      "text": "Synthèse à partir de l’anhydride éthanoïque : on introduit dans un ballon du phénylméthanol de masse $m_1 = 3{,}0$ g, de l’anhydride éthanoïque de volume $V = 2{,}50$ cm³ et quelques grains de pierre ponce, puis on chauffe à reflux quelques minutes. Après extraction et purification, on obtient de l’éthanoate de benzyle de masse $m_2 = 3{,}5$ g. Quel est l’avantage de cette synthèse comparée à celle de la partie 1.1. ?",
       "bareme": "0,25pt"
      },
      {
@@ -20354,7 +20354,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "1.3.1",
-      "text": "Déterminer les vitesses volumiques de disparition de cette réaction aux dates t1 = 40 min et t2 = 120 min",
+      "text": "Étude cinétique de la synthèse à partir de l’anhydride : le suivi par titrage a donné l’évolution de la concentration $C$ en anhydride éthanoïque en fonction du temps $t$ (courbe de la figure 1, dans le sujet PDF). Déterminer les vitesses volumiques de disparition de cette réaction aux dates t1 = 40 min et t2 = 120 min",
       "bareme": "0,5pt"
      },
      {
@@ -20368,7 +20368,7 @@ export const ANNALES_PAPERS = [
     "id": "bac-s2-physique-chimie-2024-ex2",
     "title": "EXERCICE 2",
     "points": 4,
-    "intro": "Les amines sont des composés organiques qui peuvent être considérés comme des dérivés de l'ammoniac ($\\text{NH}_3$) où un ou plusieurs des atomes d'hydrogène sont remplacés par des groupes alkyle ou aryle.\nUn groupe d’élèves se propose d’étudier une amine notée B. Pour cela, les élèves introduisent une solution aqueuse de l’amine B de concentration molaire $C_0$ inconnue et de volume $V_0 = 20 \\text{ mL}$ dans une fiole jaugée de $500 \\text{ mL}$. Ils complètent jusqu’au trait de jauge avec de l’eau distillée. Ils obtiennent ainsi une solution aqueuse S.\nLes élèves dosent un volume $V = 20 \\text{ mL}$ de la solution S à l’aide d’une solution d’acide chlorhydrique ($\\text{H}_3\\text{O}^+ + \\text{C}\\ell^-$) de concentration molaire $C_a = 0,05 \\text{ mol} \\cdot \\text{L}^{-1}$.\n(voir tableau de valeurs du sujet officiel)",
+    "intro": "Les amines sont des composés organiques qui peuvent être considérés comme des dérivés de l'ammoniac ($\\text{NH}_3$) où un ou plusieurs des atomes d'hydrogène sont remplacés par des groupes alkyle ou aryle.\nUn groupe d’élèves se propose d’étudier une amine notée B. Pour cela, les élèves introduisent une solution aqueuse de l’amine B de concentration molaire $C_0$ inconnue et de volume $V_0 = 20 \\text{ mL}$ dans une fiole jaugée de $500 \\text{ mL}$. Ils complètent jusqu’au trait de jauge avec de l’eau distillée. Ils obtiennent ainsi une solution aqueuse S.\nLes élèves dosent un volume $V = 20 \\text{ mL}$ de la solution S à l’aide d’une solution d’acide chlorhydrique ($\\text{H}_3\\text{O}^+ + \\text{C}\\ell^-$) de concentration molaire $C_a = 0,05 \\text{ mol} \\cdot \\text{L}^{-1}$.\nLe dosage suivi au pH-mètre à 25 °C a donné le tableau de valeurs suivant.\n$V_a$ (mL) : 10 ; 15 ; 20 ; 25 ; 30 ; 35 ; 36 ; 38 ; 39 ; 40 ; 41,5 ; 43 ; 45 ; 50\npH : 11,1 ; 10,9 ; 10,7 ; 10,5 ; 10,2 ; 9,8 ; 9,7 ; 9,3 ; 8,5 ; 6,1 ; 3,3 ; 2,7 ; 2,4 ; 2,1",
     "questions": [
      {
       "num": "2.1",
@@ -20445,7 +20445,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "3.2.1.",
-      "text": "Déterminer le sens du champ magnétique $\\vec{B}$ pour que les ions $^{63}\\text{Cu}^{2+}$, arrivant en $\\text{O}_2$, traversent le dispositif par un mouvement rectiligne uniforme avec la vitesse v.",
+      "text": "Filtre de vitesse : les ions pénètrent en $\\text{O}_2$ entre deux plaques horizontales P et Q distantes de $d = 20$ cm, entre lesquelles on établit la différence de potentiel $U = V_P - V_Q = 1{,}50 \\cdot 10^3$ V, qui crée un champ électrique $\\vec{E}$. Un champ magnétique $\\vec{B}$, perpendiculaire aux vitesses $\\vec{v}$ et $\\vec{v}'$ et au champ $\\vec{E}$, règne entre les plaques. Déterminer le sens du champ magnétique $\\vec{B}$ pour que les ions $^{63}\\text{Cu}^{2+}$, arrivant en $\\text{O}_2$, traversent le dispositif par un mouvement rectiligne uniforme avec la vitesse v.",
       "bareme": "0,25pt"
      },
      {
@@ -20460,7 +20460,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "3.3.1",
-      "text": "Etablir l'expression du rayon R de la trajectoire de l'ion $^{63}\\text{Cu}^{2+}$. Calculer R.",
+      "text": "Spectrographe de masse : en faisant varier $B$ dans le filtre de vitesse, on fait passer par le point O l’un ou l’autre des isotopes. Les ions pénètrent alors dans la chambre de déviation, où règne un champ magnétique $\\vec{B}_0$ d’intensité $B_0 = 0{,}5$ T. C et C’ sont les points d’impact des ions $^{63}\\text{Cu}^{2+}$ et $^{x}\\text{Cu}^{2+}$ (figure 2). Etablir l'expression du rayon R de la trajectoire de l'ion $^{63}\\text{Cu}^{2+}$. Calculer R.",
       "bareme": "0,5pt"
      },
      {
@@ -20483,7 +20483,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "4.2.1",
-      "text": "identifier uL(t) sachant que la tension uL(t) est en avance de phase sur u(t) .",
+      "text": "Base de temps : 2,5 ms/div ; sensibilité verticale : 2 V/div (oscillogrammes de la figure 4, dans le sujet PDF). identifier uL(t) sachant que la tension uL(t) est en avance de phase sur u(t) .",
       "bareme": "0,5 pt"
      },
      {
@@ -20521,7 +20521,7 @@ export const ANNALES_PAPERS = [
     "questions": [
      {
       "num": "5.1.1",
-      "text": "Définir l’effet photoélectrique. Quel modèle de la lumière permet de l’expliquer ?",
+      "text": "Étude de l’effet photoélectrique : on utilise un laser qui émet une lumière monochromatique de longueur d’onde $\\lambda = 435{,}3$ nm. On éclaire une plaque de métal avec cette radiation ; un capteur détecte un électron d’énergie cinétique $E_c = 0{,}55$ eV. Définir l’effet photoélectrique. Quel modèle de la lumière permet de l’expliquer ?",
       "bareme": "0,5pt"
      },
      {
@@ -20541,7 +20541,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "5.2.1",
-      "text": "L’atome est au niveau d’énergie n = 2. Il absorbe un photon de longueur d’onde $\\lambda = 435,3 \\text{ nm}$. On note une transition du niveau d’énergie n = 2 au niveau d’énergie m. Déterminer la valeur de m puis schématiser la transition électronique correspondante.",
+      "text": "Niveaux d’énergie de l’atome d’hydrogène : $E_n = -\\frac{E_0}{n^2}$ avec $E_0 = 13{,}6$ eV et $n$ entier naturel non nul. L’atome est au niveau d’énergie n = 2. Il absorbe un photon de longueur d’onde $\\lambda = 435,3 \\text{ nm}$. On note une transition du niveau d’énergie n = 2 au niveau d’énergie m. Déterminer la valeur de m puis schématiser la transition électronique correspondante.",
       "bareme": "01pt"
      },
      {
@@ -20942,7 +20942,7 @@ export const ANNALES_PAPERS = [
     "id": "bac-s1-maths-2023-ex1",
     "title": "EXERCICE 1",
     "points": 4,
-    "intro": "Dans le plan complexe rapporté à un repère orthonormé direct ($O ; \\vec{u}, \\vec{v}$) d’unité graphique $1\\text{ cm}$, on considère les points $A$, $B$, $C$ et $D$ d’affixes respectives : $Z_A = 1$, $Z_B = 1 - i\\sqrt{3}$, $Z_C = \\frac{1}{4} - i\\frac{\\sqrt{3}}{4}$ et $Z_D = 4$.",
+    "intro": "Dans le plan complexe rapporté à un repère orthonormé direct ($O ; \\vec{u}, \\vec{v}$) d’unité graphique $1\\text{ cm}$, on considère les points $A$, $B$, $C$ et $D$ d’affixes respectives : $Z_A = 1$, $Z_B = 1 - i\\sqrt{3}$, $Z_C = \\frac{1}{4} - i\\frac{\\sqrt{3}}{4}$ et $Z_D = 4$.\nSoit $f$ la similitude plane directe qui transforme $A$ en $C$ et $D$ en $B$.\nOn considère la courbe $(\\mathcal{E})$ d’équation $x^2 + \\frac{4}{3}y^2 = 16$ et la courbe $(\\Gamma)$ d’équation $15x^2 + 13y^2 - 2xy\\sqrt{3} - 768 = 0$.",
     "questions": [
      {
       "num": "1. a.",
@@ -21004,7 +21004,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "2. a.",
-      "text": "Démontrer que $S_{6n} \\equiv 3 [7]$.",
+      "text": "On pose $S_n = 2^n + 4^n + 6^n$ où $n$ est un entier naturel. Démontrer que $S_{6n} \\equiv 3 [7]$.",
       "bareme": "0,75 pt"
      },
      {
@@ -21014,7 +21014,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "3. a.",
-      "text": "Déterminer la loi de probabilité de $X$.",
+      "text": "Jeu : le joueur tire un jeton, note le numéro et le remet dans l’urne avant un second tirage. Pour chaque tirage, il gagne un nombre de points égal au reste, dans la division euclidienne par $7$, du nombre inscrit sur le jeton. $X$ est la variable aléatoire égale au nombre de points obtenus à l’issue des deux tirages. Déterminer la loi de probabilité de $X$.",
       "bareme": "01 pt"
      },
      {
@@ -21033,7 +21033,7 @@ export const ANNALES_PAPERS = [
     "id": "bac-s1-maths-2023-ex3",
     "title": "PROBLEME",
     "points": 11,
-    "intro": "Le plan est muni d’un repère orthonormé $(O ; \\vec{i}, \\vec{j})$ d’unité graphique $3\\text{ cm}$. Partie A, B, C et D.",
+    "intro": "Le plan est muni d’un repère orthonormé $(O ; \\vec{i}, \\vec{j})$ d’unité graphique $3\\text{ cm}$. \nPartie A : $f_m(x) = \\frac{1}{2}\\ln\\left(\\frac{m + x}{m - x}\\right)$ où $m$ est un paramètre réel non nul ; $(C_m)$ est la courbe représentative de $f_m$ dans le repère $(O ; \\vec{i}, \\vec{j})$.\nPartie C : $\\Phi$ est une primitive de $(f_1)^{-1}$ sur $\\mathbb{R}$.\nPartie D : pour tout entier naturel $n$ non nul, $F_n(x) = \\int_0^x \\left((f_1)^{-1}(t)\\right)^n dt$.",
     "questions": [
      {
       "num": "PARTIE A 1.",
@@ -21057,7 +21057,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "PARTIE A 3. a.",
-      "text": "Etudier les variations de $f_m$.",
+      "text": "On suppose dans cette question que $m$ est un réel strictement positif. Etudier les variations de $f_m$.",
       "bareme": "0,5 pt"
      },
      {
@@ -21107,7 +21107,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "PARTIE C 2. a.",
-      "text": "Démontrer que $\\int_0^x tf'_1(t)dt = -\\frac{1}{2}\\ln(1 - x^2)$.",
+      "text": "Soit $x$ un élément de $]-1, 1[$. Démontrer que $\\int_0^x tf'_1(t)dt = -\\frac{1}{2}\\ln(1 - x^2)$.",
       "bareme": "0,5 pt"
      },
      {
@@ -21122,7 +21122,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "PARTIE C 3. a.",
-      "text": "Montrer qu’on a : $((f_1)^{-1}(x))' = 1 - ((f_1)^{-1}(x))^2$.",
+      "text": "Soit $x$ un réel et $A$ le point de $C_{(f_1)^{-1}}$ d’abscisse $\\ln\\sqrt{2}$. Montrer qu’on a : $((f_1)^{-1}(x))' = 1 - ((f_1)^{-1}(x))^2$.",
       "bareme": "0,5 pt"
      },
      {
@@ -21213,7 +21213,7 @@ export const ANNALES_PAPERS = [
      },
      {
       "num": "2) a)",
-      "text": "Exprimer $B$ en fonction $x$ et $y$.",
+      "text": "L’entrepreneur réalise par jour un bénéfice de $30\\,000$ F sur le travail de chaque carreleur et $40\\,000$ F sur celui de chaque peintre. On note $B$ le bénéfice total qu’il réalise par jour. Exprimer $B$ en fonction $x$ et $y$.",
       "bareme": "01,5 point"
      },
      {
@@ -21388,27 +21388,27 @@ export const ANNALES_PAPERS = [
     "questions": [
      {
       "num": "1.",
-      "text": "Soit $f$ la fonction numérique à variable réelle définie par $f(x) = \\ln(x^2)$. Quel est l'ensemble de définition de $f$ ?",
+      "text": "Soit $f$ la fonction numérique à variable réelle définie par $f(x) = \\ln(x^2)$. Quel est l'ensemble de définition de $f$ ? Réponses : A. $\\mathbb{R}$ ; B. $]0, +\\infty[$ ; C. $]1, +\\infty[$ ; D. $\\mathbb{R} \\setminus \\{0\\}$.",
       "bareme": "1 pt"
      },
      {
       "num": "2.",
-      "text": "Quelle est la limite quand $x$ tend vers $1$ de $\\frac{\\text{e}^{x-1}-1}{x^2-1}$ ?",
+      "text": "Quelle est la limite quand $x$ tend vers $1$ de $\\frac{\\text{e}^{x-1}-1}{x^2-1}$ ? Réponses : A. $0$ ; B. $\\frac{1}{2}$ ; C. $+\\infty$ ; D. $1$.",
       "bareme": "1 pt"
      },
      {
       "num": "3.",
-      "text": "Quelle est l'écriture sous forme exponentielle du nombre complexe $z = -\\sqrt{3} - i\\sqrt{3}$ ?",
+      "text": "Quelle est l'écriture sous forme exponentielle du nombre complexe $z = -\\sqrt{3} - i\\sqrt{3}$ ? Réponses : A. $\\sqrt{6}\\,e^{-i\\frac{\\pi}{4}}$ ; B. $\\sqrt{6}\\,e^{i\\frac{5\\pi}{4}}$ ; C. $\\sqrt{3}\\,e^{i\\frac{5\\pi}{4}}$ ; D. $\\sqrt{3}\\,e^{-i\\frac{\\pi}{4}}$.",
       "bareme": "1 pt"
      },
      {
       "num": "4.",
-      "text": "Soit $f$ définie par $f(x) = x^3(\\ln x)^2$. Quelle est l'expression de sa dérivée ?",
+      "text": "Soit $f$ définie par $f(x) = x^3(\\ln x)^2$. Quelle est l'expression de sa dérivée ? Réponses : A. $x^2(3\\ln^2 x + 2)$ ; B. $3x^2 + \\frac{2}{x}$ ; C. $x^2(3\\ln^2 x + 1)$ ; D. $x^2\\ln x(3\\ln x + 2)$.",
       "bareme": "1 pt"
      },
      {
       "num": "5.",
-      "text": "Quelle est l'expression de la solution de l'équation différentielle $y'' + 4y = 0$ vérifiant $y(0) = 1$ et $y'(0) = 0$ ?",
+      "text": "Quelle est l'expression de la solution de l'équation différentielle $y'' + 4y = 0$ vérifiant $y(0) = 1$ et $y'(0) = 0$ ? Réponses : A. $\\cos 4x$ ; B. $1 + \\sin 2x$ ; C. $\\cos 2x$ ; D. $2 - e^{-4x}$.",
       "bareme": "1 pt"
      }
     ]
