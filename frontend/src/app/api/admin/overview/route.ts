@@ -16,6 +16,7 @@ import {
   buildBuckets,
   conversionRate,
   fillSeries,
+  kpiSince,
   parsePeriod,
   periodStart,
   whoOf,
@@ -33,7 +34,8 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
 
     const now = new Date();
     const period = parsePeriod(req.nextUrl.searchParams.get('period'));
-    const since = periodStart(period, now);
+    const since = periodStart(period, now); // début des graphiques (seaux calendaires)
+    const from = kpiSince(period, now); // début des chiffres clés (même fenêtre que l'onglet Paiements)
     const buckets = buildBuckets(period, now);
     const students = { role: 'USER' } as const;
 
@@ -57,17 +59,17 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
     ] = await Promise.all([
       prisma.user.count({ where: students }),
       prisma.subscription.findMany({
-        where: { status: 'ACTIVE', currentPeriodEnd: { gt: now } },
+        where: { status: 'ACTIVE', currentPeriodEnd: { gt: now }, user: students },
         distinct: ['userId'],
         select: { userId: true },
       }),
-      prisma.user.count({ where: { ...students, createdAt: { gte: since } } }),
+      prisma.user.count({ where: { ...students, createdAt: { gte: from } } }),
       prisma.subscription.aggregate({
-        where: { ...PAID_WHERE, createdAt: { gte: since } },
+        where: { ...PAID_WHERE, createdAt: { gte: from } },
         _sum: { amountFcfa: true },
       }),
       prisma.subscription.findMany({
-        where: PAID_WHERE,
+        where: { ...PAID_WHERE, user: students },
         distinct: ['userId'],
         select: { userId: true },
       }),

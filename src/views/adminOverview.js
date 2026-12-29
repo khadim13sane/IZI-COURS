@@ -60,7 +60,9 @@ function listCard(title, head, rows) {
   return `<section class="adm-card"><h2>${escapeHtml(title)}</h2><div class="table-wrap"><table class="data-table"><thead><tr>${th}</tr></thead><tbody>${body}</tbody></table></div></section>`;
 }
 
-export function renderOverviewPanel(data, period = '30d') {
+export function renderOverviewPanel(data, requestedPeriod = '30d') {
+  // Les libellés suivent les données reçues : une réponse tardive d'une autre période ne ment pas.
+  const period = data?.period || requestedPeriod;
   const k = data?.kpis || {};
   const rev = k.revenue || { gross: 0, commission: 0, net: 0 };
   const periodLabel = (PERIODS.find(([v]) => v === period) || PERIODS[1])[1];

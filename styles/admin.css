@@ -12,6 +12,22 @@
   gap: 1.25rem;
 }
 
+/* Couleur de l'élément actif : l'encre du thème en clair, un violet franc en sombre
+   (en sombre, --surface-ink est presque identique au fond de la barre). */
+:root {
+  --adm-active: var(--surface-ink);
+}
+
+:root[data-theme="dark"] {
+  --adm-active: #4c3db5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --adm-active: #4c3db5;
+  }
+}
+
 /* Barre latérale */
 .adm-nav {
   flex: 0 0 230px;
@@ -44,7 +60,7 @@
 }
 
 .adm-nav-btn.is-active {
-  background: var(--surface-ink);
+  background: var(--adm-active);
   color: #ffffff;
 }
 
@@ -126,8 +142,8 @@
 }
 
 .adm-subtab.is-active {
-  background: var(--surface-ink);
-  border-color: var(--surface-ink);
+  background: var(--adm-active);
+  border-color: var(--adm-active);
   color: #ffffff;
 }
 
@@ -306,7 +322,7 @@
   display: block;
   height: 10px;
   border-radius: var(--radius-full);
-  background: var(--surface-ink);
+  background: var(--adm-active);
 }
 
 .adm-dist-val {

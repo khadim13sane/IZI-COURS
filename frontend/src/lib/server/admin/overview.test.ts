@@ -5,6 +5,7 @@ import {
   buildBuckets,
   conversionRate,
   fillSeries,
+  kpiSince,
   parsePeriod,
   periodStart,
   whoOf,
@@ -32,12 +33,12 @@ describe('buildBuckets', () => {
   it('30 jours : 30 seaux', () => {
     expect(buildBuckets('30d', NOW)).toHaveLength(30);
   });
-  it('90 jours : 13 semaines dont toutes les clés sont des lundis', () => {
+  it('90 jours : 14 semaines (couvrent au moins 90 jours) dont toutes les clés sont des lundis', () => {
     const b = buildBuckets('90d', NOW);
-    expect(b).toHaveLength(13);
+    expect(b).toHaveLength(14);
     for (const x of b) expect(new Date(`${x.key}T00:00:00Z`).getUTCDay()).toBe(1);
-    expect(b[12]?.key).toBe('2026-12-28');
-    expect(b[12]?.label).toBe('28/12');
+    expect(b[13]?.key).toBe('2026-12-28');
+    expect(b[13]?.label).toBe('28/12');
   });
   it('12 mois : de janvier à décembre 2026, étiquettes initiales', () => {
     const b = buildBuckets('12m', NOW);
@@ -66,7 +67,7 @@ describe('periodStart', () => {
   it('commence au premier seau, à minuit UTC', () => {
     expect(periodStart('7d', NOW).toISOString()).toBe('2026-12-23T00:00:00.000Z');
     expect(periodStart('12m', NOW).toISOString()).toBe('2026-01-01T00:00:00.000Z');
-    expect(periodStart('90d', NOW).toISOString()).toBe('2026-10-05T00:00:00.000Z');
+    expect(periodStart('90d', NOW).toISOString()).toBe('2026-09-28T00:00:00.000Z');
   });
 });
 
@@ -103,5 +104,21 @@ describe('whoOf', () => {
       'Awa Diop',
     );
     expect(whoOf({ name: ' ', firstName: null, lastName: null, email: 'a@x' })).toBe('a@x');
+  });
+});
+
+describe('kpiSince', () => {
+  it('7 / 30 / 90 jours : fenêtre glissante « maintenant moins N jours », comme l’onglet Paiements', () => {
+    expect(kpiSince('7d', NOW).toISOString()).toBe('2026-12-22T10:00:00.000Z');
+    expect(kpiSince('30d', NOW).toISOString()).toBe('2026-11-29T10:00:00.000Z');
+    expect(kpiSince('90d', NOW).toISOString()).toBe('2026-09-30T10:00:00.000Z');
+  });
+  it('12 mois : mois calendaires, comme le graphique', () => {
+    expect(kpiSince('12m', NOW).toISOString()).toBe('2026-01-01T00:00:00.000Z');
+  });
+  it('les graphiques couvrent toujours au moins la fenêtre glissante, sauf le premier jour partiel (7 et 30 jours)', () => {
+    for (const p of ['90d', '12m'] as const) {
+      expect(periodStart(p, NOW).getTime()).toBeLessThanOrEqual(kpiSince(p, NOW).getTime());
+    }
   });
 });

@@ -40,8 +40,8 @@ export function buildBuckets(period: OverviewPeriod, now: Date): Bucket[] {
   }
   if (period === '90d') {
     const last = mondayOf(now);
-    return Array.from({ length: 13 }, (_, i) => {
-      const ms = last - (12 - i) * 7 * DAY_MS;
+    return Array.from({ length: 14 }, (_, i) => {
+      const ms = last - (13 - i) * 7 * DAY_MS;
       const d = new Date(ms);
       return { key: dayKey(ms), label: `${pad(d.getUTCDate())}/${pad(d.getUTCMonth() + 1)}` };
     });
@@ -52,6 +52,17 @@ export function buildBuckets(period: OverviewPeriod, now: Date): Bucket[] {
     const ms = today - (days - 1 - i) * DAY_MS;
     return { key: dayKey(ms), label: pad(new Date(ms).getUTCDate()) };
   });
+}
+
+/**
+ * Début des chiffres clés. 7, 30 et 90 jours : fenêtre glissante « maintenant moins N jours »,
+ * la même que le filtre Période de l'onglet Paiements (mêmes totaux). 12 mois : mois calendaires,
+ * comme le graphique (l'onglet Paiements n'a pas de filtre 12 mois).
+ */
+export function kpiSince(period: OverviewPeriod, now: Date): Date {
+  if (period === '12m') return periodStart(period, now);
+  const days = period === '7d' ? 7 : period === '30d' ? 30 : 90;
+  return new Date(now.getTime() - days * DAY_MS);
 }
 
 export function bucketKey(period: OverviewPeriod, date: Date): string {
