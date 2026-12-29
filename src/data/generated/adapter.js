@@ -232,7 +232,8 @@ function mapSection(sec, idx, useRoman = false) {
 
   return {
     id: `sec-${idx + 1}`,
-    title: `${useRoman ? ROMAN[idx] || idx + 1 : idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
+    // Le titre généré porte parfois déjà son numéro (« 1. De la phrase… ») : ne pas le doubler.
+    title: `${useRoman ? ROMAN[idx] || idx + 1 : idx + 1}. ${String(sec.titre || `Section ${idx + 1}`).trim().replace(/^(?:\d+|[IVX]+)\s*[.)]\s*/, '')}`,
     paragraphs: subsections.length
       ? []
       : Array.isArray(sec.explication_complete)
