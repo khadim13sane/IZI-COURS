@@ -53,6 +53,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi les bactéries sont-elles qualifiées de procaryotes ?',
         solution: 'Parce que leur chromosome circulaire baigne directement dans le cytoplasme sans enveloppe nucléaire.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Au lycée de Pikine, un élève observe au microscope optique une cellule épidermique d’oignon, cultivé dans les Niayes. Sur la micrographie, grossie 400 fois, la cellule mesure 6 cm de long.\n1) Calculer la taille réelle de la cellule en µm.\n2) Quelles structures permettent d’affirmer qu’il s’agit d’une cellule végétale ?\n3) Pourquoi ne peut-on pas observer les ribosomes (environ 25 nm) au microscope optique ?',
+        solution: '1) 6 cm = 60 000 µm ; taille réelle = 60 000 / 400 = 150 µm.\n2) La paroi pectocellulosique, la grande vacuole centrale (et, dans les cellules chlorophylliennes, les chloroplastes).\n3) Le pouvoir de résolution du microscope optique est d’environ 0,2 µm (200 nm), très supérieur à 25 nm : seul le microscope électronique permet de voir les ribosomes.'
       }
     ],
     quiz: [
@@ -151,6 +156,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Quel rôle joue le nucléole à l’intérieur du noyau ?',
         solution: 'Il est le site de synthèse des ARN ribosomiques (ARNr) et d’assemblage des sous-unités des ribosomes.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Un lutteur de Dakar s’entraîne tous les matins. Une cellule de son muscle squelettique contient environ 2 000 mitochondries, alors qu’une cellule de peau de la même personne en contient environ 200.\n1) Calculer le rapport entre ces deux nombres.\n2) Rappeler le rôle de la mitochondrie et expliquer la différence observée.\n3) Une cellule de feuille de niébé contient en plus des chloroplastes. Quel est leur rôle ?',
+        solution: '1) 2 000 / 200 = 10 : la cellule musculaire contient dix fois plus de mitochondries.\n2) La mitochondrie réalise la respiration cellulaire, qui produit l’ATP (énergie) à partir du glucose et du dioxygène. Le muscle consomme beaucoup d’ATP lors de la contraction, donc il a besoin de nombreuses mitochondries.\n3) Les chloroplastes réalisent la photosynthèse : ils utilisent l’énergie lumineuse, l’eau et le CO₂ pour fabriquer des glucides et du dioxygène.'
       }
     ],
     quiz: [
@@ -241,6 +251,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Comment distingue-t-on expérimentalement un transport actif d’une diffusion facilitée ?',
         solution: 'Le transport actif s’effectue contre le gradient de concentration et s’arrête si on bloque la synthèse d’ATP (respiration).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'À Joal, on conserve du poisson en le salant puis en le séchant. Pour comprendre le principe, un élève place des rondelles de pomme de terre de 50 g dans trois solutions. Après une heure : dans l’eau distillée, la masse passe à 54 g ; dans une solution à 9 g/L de NaCl, elle reste à 50 g ; dans une solution saturée de sel, elle passe à 42 g.\n1) Calculer la variation de masse (en %) dans l’eau distillée et dans la solution saturée.\n2) Interpréter chaque résultat (milieu hypotonique, isotonique ou hypertonique).\n3) Expliquer pourquoi le sel permet de conserver le poisson.',
+        solution: '1) Eau distillée : (54 − 50) / 50 = +8 %. Solution saturée : (42 − 50) / 50 = −16 %.\n2) Eau distillée : milieu hypotonique, l’eau entre dans les cellules par osmose et la masse augmente. Solution à 9 g/L : milieu isotonique, pas de variation. Solution saturée : milieu hypertonique, l’eau sort des cellules (plasmolyse).\n3) Le sel crée un milieu hypertonique : l’eau sort aussi des cellules des bactéries, qui ne peuvent plus se multiplier, et le poisson se déshydrate, ce qui ralentit son altération.'
       }
     ],
     quiz: [
@@ -347,6 +362,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi qualifie-t-on la réplication de l’ADN de « semi-conservative » ?',
         solution: 'Parce que chacune des deux doubles hélices filles est constituée d’un brin parental conservé et d’un brin nouvellement synthétisé.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'À l’hôpital de Pikine, une infection digestive est causée par la bactérie Escherichia coli, dont le chromosome circulaire compte 4,6 millions de paires de bases. Lors de la réplication, deux fourches se déplacent en sens opposés, chacune à 1 000 paires de bases par seconde.\n1) Calculer la durée de la réplication du chromosome.\n2) Des bactéries cultivées longtemps sur un milieu à azote lourd (15N) sont transférées sur un milieu à azote normal (14N). Quelle proportion des molécules d’ADN contient encore du 15N après 3 générations ?\n3) Quelle propriété de la réplication ce résultat illustre-t-il ?',
+        solution: '1) Chaque fourche réplique 4,6 × 10⁶ / 2 = 2,3 × 10⁶ paires de bases à 1 000 par seconde, soit 2 300 s, environ 38 minutes.\n2) Après 3 générations, il y a 2³ = 8 molécules. Comme la réplication est semi-conservative, 2 molécules seulement conservent un brin lourd : 2/8 = 25 %.\n3) La réplication est semi-conservative : chaque molécule fille contient un brin parental et un brin néosynthétisé.'
       }
     ],
     quiz: [
@@ -436,6 +456,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Que signifie le fait que le code génétique soit « redondant » ?',
         solution: 'Plusieurs codons différents (souvent ne différant que par la 3e base) peuvent coder pour le même acide aminé, mais un codon donné ne code jamais pour deux acides aminés différents.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'La drépanocytose, fréquente en Afrique de l’Ouest et au Sénégal, est due à une mutation du gène de la chaîne β de l’hémoglobine. Au codon 6, le brin transcrit de l’allèle normal porte 3’-C T C-5’ et celui de l’allèle muté porte 3’-C A C-5’. Extraits du code génétique : GAG et GAA = acide glutamique ; GUG = valine.\n1) Écrire les codons de l’ARNm pour chaque allèle et les acides aminés correspondants.\n2) Quelle est la mutation ponctuelle en cause ?\n3) Expliquer comment cette modification change la forme des globules rouges.',
+        solution: '1) Allèle normal : ARNm 5’-G A G-3’ = acide glutamique. Allèle muté : ARNm 5’-G U G-3’ = valine.\n2) Une substitution de base (T remplacé par A sur le brin transcrit), qui remplace un acide glutamique par une valine dans la chaîne β.\n3) La protéine modifiée forme, en faible teneur en dioxygène, de longs polymères qui déforment les globules rouges en faucille. Ces cellules rigides obstruent les capillaires et sont détruites plus vite, d’où l’anémie et les douleurs.'
       }
     ],
     quiz: [
@@ -527,6 +552,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi dit-on que la mitose est une division conforme ?',
         solution: 'Parce que les deux cellules filles reçoivent exactement le même nombre de chromosomes et la même information génétique que la cellule mère.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Dans un lycée de Kaolack, des élèves observent au microscope une coupe de pointe de racine d’arachide en germination. Sur 200 cellules comptées : 150 en interphase, 20 en prophase, 10 en métaphase, 8 en anaphase et 12 en télophase. On admet que le cycle cellulaire dure 20 heures.\n1) Calculer la durée de chaque phase.\n2) Quelle est la phase la plus longue ? Que se passe-t-il pendant la phase S ?\n3) Quel est l’intérêt de la mitose pour la plante ?',
+        solution: '1) Durée = proportion × 20 h : interphase 150/200 × 20 = 15 h ; prophase 2 h ; métaphase 1 h ; anaphase 0,8 h ; télophase 1,2 h (total 20 h).\n2) L’interphase est la plus longue. Pendant la phase S, l’ADN est répliqué : chaque chromosome passe de une à deux chromatides.\n3) La mitose produit deux cellules filles identiques à la cellule mère : elle assure la croissance de la racine et le renouvellement des cellules, en conservant l’information génétique.'
       }
     ],
     quiz: [
@@ -629,6 +659,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi bloque-t-on les cellules en métaphase plutôt qu’en interphase pour établir un caryotype ?',
         solution: 'En interphase, l’ADN est déroulé en chromatine invisible au microscope optique ; en métaphase, les chromosomes sont maximalement condensés et bien individualisés.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Dans un hôpital de Dakar, un enfant présente une trisomie 21. Son caryotype montre 47 chromosomes avec trois chromosomes 21.\n1) Écrire la formule chromosomique de cet enfant s’il s’agit d’un garçon, et celle d’une fille sans anomalie.\n2) Expliquer l’origine possible de cette anomalie lors de la méiose.\n3) Pourquoi le caryotype est-il le même dans toutes les cellules du corps ?',
+        solution: '1) Garçon trisomique : 47, XY, +21. Fille sans anomalie : 46, XX.\n2) Lors de la formation d’un gamète, les deux chromosomes 21 ne se sont pas séparés (non-disjonction) à l’anaphase I ou II. Un gamète avec 24 chromosomes (deux chromosomes 21), fécondé par un gamète normal à 23, donne un zygote à 47 chromosomes.\n3) Le zygote se divise par mitoses, qui conservent le caryotype : toutes les cellules héritent des trois chromosomes 21.'
       }
     ],
     quiz: [
@@ -720,6 +755,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi n’y a-t-il PAS de phase S entre la méiose I et la méiose II ?',
         solution: 'Parce que les chromosomes ont déjà 2 chromatides en fin de méiose I ; une nouvelle réplication empêcherait le passage à l’état haploïde normal.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Le mil, céréale de base de la région de Kaolack et du Sine-Saloum, a 14 chromosomes dans ses cellules somatiques (2n = 14).\n1) Combien de chromosomes comptent ses gamètes ?\n2) En ne considérant que le brassage interchromosomique, combien de types de gamètes une plante peut-elle produire ?\n3) Combien de zygotes différents peut-on obtenir par fécondation entre deux plantes de ce type ? Quel est l’intérêt de ce brassage ?',
+        solution: '1) n = 14 / 2 = 7 chromosomes.\n2) Chaque paire de chromosomes se répartit indépendamment : 2⁷ = 128 types de gamètes.\n3) 128 × 128 = 16 384 combinaisons possibles. Le brassage (interchromosomique, auquel s’ajoute le crossing-over, et la fécondation) crée de la diversité génétique, ce qui permet à la population de mil de s’adapter à des conditions variables (sécheresse, maladies).'
       }
     ],
     quiz: [
@@ -817,6 +857,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi dit-on que les protéines sont des aliments principalement « plastiques » (bâtisseurs) ?',
         solution: 'Parce qu’elles servent avant tout à construire et renouveler les tissus, muscles, membranes et enzymes.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Au lycée de Mbour, on teste quatre aliments : le riz, la pâte d’arachide, le niébé cuit et la mangue mûre. Résultats : le riz colore l’eau iodée en bleu-noir ; la pâte d’arachide laisse une tache translucide sur le papier ; le niébé donne une coloration violette avec le réactif du biuret ; le jus de mangue donne un précipité rouge brique avec la liqueur de Fehling chauffée.\n1) Identifier la substance détectée par chaque test.\n2) Pour 100 g d’arachide grillée on admet 26 g de protides, 49 g de lipides et 16 g de glucides (4 kcal/g pour protides et glucides, 9 kcal/g pour les lipides). Calculer l’énergie apportée.\n3) Pourquoi l’arachide est-elle un aliment très énergétique ?',
+        solution: '1) Riz : amidon. Pâte d’arachide : lipides. Niébé : protéines (protides). Mangue : sucres réducteurs (glucose, fructose).\n2) 26 × 4 + 49 × 9 + 16 × 4 = 104 + 441 + 64 = 609 kcal pour 100 g.\n3) Elle contient près de la moitié de sa masse en lipides, qui apportent plus de deux fois plus d’énergie par gramme que les protides ou les glucides.'
       }
     ],
     quiz: [
@@ -912,6 +957,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi l’amylase salivaire cesse-t-elle d’agir dans l’estomac ?',
         solution: 'Parce que le suc gastrique est très acide (pH ≈ 2), ce qui inactive l’amylase (pH optimal ≈ 7).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Au lycée de Pikine, des élèves constatent qu’un morceau de pain ou de riz mâché longtemps prend un goût sucré. Ils réalisent l’expérience suivante avec de l’empois d’amidon et de la salive : tube 1 à 37 °C ; tube 2 à 0 °C ; tube 3 avec de la salive préalablement bouillie, à 37 °C ; tube 4 à 37 °C avec du jus de citron (pH 2). Après 15 minutes, la liqueur de Fehling chauffée donne un précipité rouge brique dans le tube 1 seulement.\n1) Quelle substance l’amylase salivaire produit-elle à partir de l’amidon ?\n2) Interpréter les résultats des tubes 2, 3 et 4.\n3) Pourquoi la digestion de l’amidon se poursuit-elle dans l’intestin grêle ?',
+        solution: '1) L’amylase hydrolyse l’amidon en sucres plus simples (maltose, glucose), réducteurs : d’où le goût sucré et le test de Fehling positif.\n2) Tube 2 : le froid ralentit l’enzyme. Tube 3 : la chaleur a dénaturé l’amylase, elle est inactive. Tube 4 : un pH très acide inactive l’enzyme, qui agit à un pH voisin de la neutralité. Une enzyme dépend donc de la température et du pH.\n3) L’action de l’amylase salivaire est interrompue dans l’estomac acide. L’amylase pancréatique, déversée dans l’intestin grêle, prend le relais et achève la digestion jusqu’au glucose.'
       }
     ],
     quiz: [
@@ -1011,6 +1061,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Quel organe reçoit en premier le sang chargé de glucose et d’acides aminés issu de l’intestin ?',
         solution: 'Le foie, via la veine porte hépatique.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'L’intestin grêle d’un adulte mesure environ 6 m de long pour 3 cm de diamètre. On le modélise par un cylindre lisse. Les replis, les villosités et les microvillosités multiplient la surface d’absorption par environ 500. Un enfant de Pikine atteint de diarrhée reçoit une solution de réhydratation orale contenant de l’eau, du sel et du glucose.\n1) Calculer la surface du cylindre lisse, puis la surface réelle d’absorption.\n2) Expliquer le rôle de ces dispositions anatomiques.\n3) Pourquoi la solution de réhydratation contient-elle du glucose ?',
+        solution: '1) Surface lisse = π × 0,03 × 6 ≈ 0,57 m². Surface réelle ≈ 0,57 × 500 ≈ 280 m².\n2) Une très grande surface, très vascularisée, de cellules à bordure en brosse augmente les échanges : les nutriments passent dans le sang et la lymphe de manière efficace.\n3) Le glucose est absorbé avec le sodium par un même transporteur, ce qui entraîne l’eau : il facilite la réabsorption de l’eau et du sel malgré la diarrhée.'
       }
     ],
     quiz: [
@@ -1101,6 +1156,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Calculez le quotient respiratoire (QR = V_CO2 rejeté / V_O2 consommé) pour l’oxydation du glucose.',
         solution: 'QR = 6 CO₂ / 6 O₂ = 1.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Un coureur du cross de Dakar brûle du glucose dans ses muscles. Équation de la respiration : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Masse molaire du glucose : 180 g/mol ; volume molaire des gaz : 24 L/mol. Une mole de glucose produit environ 36 ATP en respiration et 2 ATP en fermentation lactique. On prend 30 kJ par mole d’ATP, et 2 870 kJ par mole de glucose.\n1) Pour 18 g de glucose, calculer le volume de dioxygène consommé et de dioxyde de carbone produit.\n2) Calculer le rendement énergétique de la respiration et celui de la fermentation lactique.\n3) Que peut-on en conclure sur les effets du manque de dioxygène ?',
+        solution: '1) 18 g = 0,1 mol de glucose ; O₂ consommé : 0,6 mol, soit 0,6 × 24 = 14,4 L ; CO₂ produit : 0,6 mol, soit 14,4 L.\n2) Respiration : 36 × 30 / 2 870 ≈ 38 %. Fermentation lactique : 2 × 30 / 2 870 ≈ 2 %.\n3) Sans dioxygène suffisant, la cellule passe à la fermentation : le rendement est 18 fois plus faible, la fatigue apparaît vite et l’acide lactique s’accumule.'
       }
     ],
     quiz: [
@@ -1191,6 +1251,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Calculez le rendement de la fermentation lactique sachant que 2 ATP stockent ~61 kJ et 1 mole de glucose contient 2 840 kJ.',
         solution: '(61 / 2 840) × 100 ≈ 2,15 % (contre ~40 % en respiration).'
+      },
+      {
+        title: 'Exercice',
+        statement: 'En Casamance, la sève du palmier récoltée le matin fermente en quelques heures et donne du vin de palme. Cette fermentation est réalisée par des levures : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. On donne : M(glucose) = 180 g/mol, M(éthanol) = 46 g/mol, volume molaire = 24 L/mol.\n1) À partir de 90 g de glucose, calculer la masse d’éthanol et le volume de CO₂ produits.\n2) Quel est le bilan énergétique de cette fermentation ?\n3) Le lait caillé consommé à Dakar résulte d’une autre fermentation. Laquelle, et pourquoi le lait épaissit-il ?',
+        solution: '1) 90 g = 0,5 mol de glucose, d’où 1 mol d’éthanol, soit 46 g, et 1 mol de CO₂, soit 24 L.\n2) La fermentation alcoolique ne produit que 2 ATP par glucose, ce qui est un faible rendement par rapport à la respiration, car l’oxydation du glucose est incomplète.\n3) C’est la fermentation lactique : des bactéries transforment le lactose en acide lactique. L’acidification fait coaguler la caséine, protéine du lait, qui épaissit.'
       }
     ],
     quiz: [
@@ -1292,6 +1357,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi une femme allaitante a-t-elle des besoins énergétiques et protéiques accrus ?',
         solution: 'Parce que la synthèse du lait maternel exige un supplément d’énergie (~2 000 kJ/j) et de nutriments bâtisseurs.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'Un lycéen de Dakar a un métabolisme de base de 1 700 kcal par jour. Son niveau d’activité physique (NAP) est de 1,6. Un lutteur du même âge s’entraîne trois heures par jour : son métabolisme de base est identique mais son NAP vaut 2,2. On rappelle 1 kcal = 4,18 kJ.\n1) Calculer la dépense énergétique journalière du lycéen en kcal puis en kJ.\n2) Calculer celle du lutteur et comparer.\n3) Citer deux facteurs qui font varier les besoins énergétiques.',
+        solution: '1) Dépense = MB × NAP = 1 700 × 1,6 = 2 720 kcal, soit 2 720 × 4,18 ≈ 11 370 kJ.\n2) Lutteur : 1 700 × 2,2 = 3 740 kcal (≈ 15 630 kJ), soit environ 1 020 kcal de plus que le lycéen, soit 37 % de plus.\n3) L’activité physique, l’âge, le sexe, la taille, la température ambiante, la grossesse ou l’allaitement.'
       }
     ],
     quiz: [
@@ -1388,6 +1458,11 @@ export const LESSONS_1ERE_SVT_PART1 = [
         title: 'Exercice',
         statement: 'Pourquoi recommande-t-on le sel iodé dans les régions éloignées de la mer ?',
         solution: 'Pour prévenir la carence en iode responsable du goitre endémique et des troubles du développement thyroïdien.'
+      },
+      {
+        title: 'Exercice',
+        statement: 'La ration d’une journée d’un élève de Dakar, avec un thiéboudienne comprenant une grande portion de riz, apporte : 70 g de protides, 80 g de lipides et 380 g de glucides. On rappelle 4 kcal/g pour les protides et glucides, 9 kcal/g pour les lipides. Les apports recommandés sont d’environ 10 à 15 % pour les protides, 30 à 35 % pour les lipides, 50 à 55 % pour les glucides.\n1) Calculer l’énergie totale de la ration.\n2) Calculer la part de chaque catégorie d’aliments.\n3) La ration est-elle équilibrée ? Que conseiller ?',
+        solution: '1) 70 × 4 + 80 × 9 + 380 × 4 = 280 + 720 + 1 520 = 2 520 kcal.\n2) Protides : 280 / 2 520 ≈ 11 % ; lipides : 720 / 2 520 ≈ 29 % ; glucides : 1 520 / 2 520 ≈ 60 %.\n3) Les glucides dépassent la recommandation et les lipides sont un peu en dessous. Il faut réduire la quantité de riz et augmenter les légumes, le poisson et le niébé, riches en fibres, vitamines et protéines.'
       }
     ],
     quiz: [
