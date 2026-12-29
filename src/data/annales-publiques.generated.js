@@ -18,7 +18,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Mathématiques · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — Mathématiques · 2025",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète sur 20 points : Exercice 1 (QCM et figure de Thalès — 6 pts), Exercice 2 (Statistiques en classes — 6 pts) et Problème (Cône de révolution et tronc de cône — 8 pts).",
   "exercises": [
@@ -159,7 +159,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Mathématiques · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — Mathématiques · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète sur 20 points : Exercice 1 (QCM — racines carrées, factorisation, angle inscrit et fonction affine — 6 pts), Exercice 2 (Applications affines et tarification téléphonique — 6 pts) et Problème (Repère orthonormé, vecteurs, cercle circonscrit et trigonométrie — 8 pts).",
   "exercises": [
@@ -290,7 +290,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Physique-Chimie · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — Physique-Chimie · 2025",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète sur 20 points : Chimie (Solutions aqueuses NaCl & réaction Acide–Zinc — 8 pts) et Physique (Lentille convergente & Résistances en dérivation — 12 pts).",
   "exercises": [
@@ -428,7 +428,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Physique-Chimie · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — Physique-Chimie · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète sur 20 points : Chimie (Dosage acide–base & Combustion du butane — 8 pts) et Physique (Travail/puissance mécanique & Circuit mixte SVG — 12 pts).",
   "exercises": [
@@ -540,7 +540,7 @@ export const ANNALES_PAPERS = [
   "year": 2025,
   "sessionLabel": "Session normale · 1er groupe",
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — SVT · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — SVT · 2025",
   "durationMinutes": 90,
   "durationLabel": "1 h 30",
   "coefficient": 2,
@@ -700,7 +700,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — SVT · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — SVT · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète de SVT sur 20 points : Partie I (Maîtrise des connaissances — la vision et les défauts de l’œil) et Partie II (Compétences méthodologiques — excrétion urinaire et rôle du rein).",
   "exercises": [
@@ -825,7 +825,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Français · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — Français · 2025",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète BFEM Français : Texte suivi de questions (Compréhension, Vocabulaire, Grammaire) + Composition française (2 sujets au choix avec corrigés rédigés complets).",
   "supportText": {
@@ -1002,7 +1002,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Français · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — Français · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète BFEM Français 2024 : TSQ sur l’artisanat et le courage du travail + Composition française (Réussite par le travail vs facilité).",
   "supportText": {
@@ -1059,7 +1059,7 @@ export const ANNALES_PAPERS = [
   "year": 2025,
   "sessionLabel": "Session normale · 1er groupe",
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2025",
   "durationMinutes": 120,
   "durationLabel": "2 h 00",
   "coefficient": 2,
@@ -1159,7 +1159,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Seconde Guerre mondiale et contribution de l’Afrique) et Géographie (Population du Sénégal avec graphique SVG).",
   "exercises": [
@@ -1221,7 +1221,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2023",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2023",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (L’impérialisme européen et la Conférence de Berlin) et Géographie (La pêche et le tourisme au Sénégal).",
   "exercises": [
@@ -1303,7 +1303,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2022",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2022",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Les résistances africaines à la colonisation au Sénégal) et Géographie (Industrie et ressources minières/énergétiques du Sénégal).",
   "exercises": [
@@ -1343,7 +1343,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2021",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2021",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Première Guerre mondiale et tirailleurs sénégalais) et Géographie (Transports et échanges commerciaux au Sénégal).",
   "exercises": [
@@ -1432,7 +1432,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Histoire-Géographie · Session 2020",
+  "title": "Sujet d’entraînement type BFEM — Histoire-Géographie · 2020",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Histoire-Géographie (20 pts) : Histoire (Révolution industrielle du XIXe siècle) et Géographie (Intégration régionale UEMOA / CEDEAO).",
   "exercises": [
@@ -1509,7 +1509,7 @@ export const ANNALES_PAPERS = [
   "year": 2025,
   "sessionLabel": "Session normale · 1er groupe",
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Anglais (LV1) · Session 2025",
+  "title": "Sujet d’entraînement type BFEM — Anglais (LV1) · 2025",
   "durationMinutes": 120,
   "durationLabel": "2 h 00",
   "coefficient": 2,
@@ -1608,7 +1608,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
-  "title": "Annales du BFEM — Anglais (LV1) · Session 2024",
+  "title": "Sujet d’entraînement type BFEM — Anglais (LV1) · 2024",
   "sourceNotice": "Sujet d’entraînement type BFEM · Corrigé DaradjiSN",
   "description": "Épreuve complète d’Anglais BFEM 2024 (20 pts) : Reading Comprehension (Girls Leading Science Clubs in Saint-Louis), Linguistic Competence et Essay Writing avec modèles.",
   "readingText": {
@@ -20627,7 +20627,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Mathématiques · Session 2024",
+  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 sur 20 points : Nombres complexes (5 pts), Suite arithmético-géométrique (4 pts) et Problème d’Analyse f(x) = x - 2 + ln(x) (11 pts).",
   "exercises": [
@@ -20716,7 +20716,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Mathématiques · Session 2023",
+  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 sur 20 points : Loi binomiale (5 pts), Nombres complexes (4 pts) et Problème f(x) = 2x - 1 - e^x (11 pts).",
   "exercises": [
@@ -20791,7 +20791,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Mathématiques · Session 2022",
+  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 sur 20 points : Statistiques à deux variables (5 pts), Racines cubiques complexes (4 pts) et Problème f(x) = ln(x)/x avec courbe SVG (11 pts).",
   "exercises": [
@@ -20885,7 +20885,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Mathématiques · Session 2021",
+  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 sur 20 points : Suite récurrente (5 pts), Tirage simultané (4 pts) et Problème f(x) = (2 - x)e^x (11 pts).",
   "exercises": [
@@ -20951,7 +20951,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Mathématiques · Session 2020",
+  "title": "Sujet d’entraînement type BAC S2 — Mathématiques · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 sur 20 points : Polynôme complexe (5 pts), Probabilités conditionnelles (4 pts) et Problème f(x) = x + 1 - 2ln(x) (11 pts).",
   "exercises": [
@@ -21017,7 +21017,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Mathématiques · Session 2024",
+  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique diophantienne (5 pts), Similitude directe complexe (4 pts) et Problème équation différentielle & f(x) = x e^(-x) (11 pts).",
   "exercises": [
@@ -21087,7 +21087,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Mathématiques · Session 2022",
+  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Racines quatrièmes complexes (5 pts), PGCD/PPCM (4 pts) et Problème f(x) = x - ln(x^2 + 1) (11 pts).",
   "exercises": [
@@ -21151,7 +21151,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Mathématiques · Session 2021",
+  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Suite récurrente et récurrence (5 pts), Rotation complexe (4 pts) et Problème f(x) = (e^x - 1)/(e^x + 1) (11 pts).",
   "exercises": [
@@ -21216,7 +21216,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Mathématiques · Session 2020",
+  "title": "Sujet d’entraînement type BAC S1 — Mathématiques · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (Coef 8 · 4h) : Arithmétique (5 pts), Probabilités (4 pts) et Problème f(x) = x / ln(x) (11 pts).",
   "exercises": [
@@ -21281,7 +21281,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Physique-Chimie · Session 2023",
+  "title": "Sujet d’entraînement type BAC S2 — Physique-Chimie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 (3h · Coef 6) : Dosage base faible, Saponification, Satellite géostationnaire, Force de Laplace et Effet photoélectrique.",
   "exercises": [
@@ -21372,7 +21372,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Physique-Chimie · Session 2022",
+  "title": "Sujet d’entraînement type BAC S2 — Physique-Chimie · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 (3h · Coef 6) : Acide fort/base forte, Amines, Chute libre, Dipôle RC et Interférences lumineuses.",
   "exercises": [
@@ -21463,7 +21463,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Physique-Chimie · Session 2021",
+  "title": "Sujet d’entraînement type BAC S2 — Physique-Chimie · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 (3h · Coef 6) : Acides aminés, Cinétique, Champ électrique, Auto-induction RL et Énergie de liaison nucléaire.",
   "exercises": [
@@ -21554,7 +21554,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — Physique-Chimie · Session 2020",
+  "title": "Sujet d’entraînement type BAC S2 — Physique-Chimie · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 (3h · Coef 6) : Acide benzoïque, Hydratation des alcènes, Pendule simple, Induction magnétique et Niveaux d’énergie de l’hydrogène.",
   "exercises": [
@@ -21645,7 +21645,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Physique-Chimie · Session 2023",
+  "title": "Sujet d’entraînement type BAC S1 — Physique-Chimie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (4h · Coef 8) : Solutions tampons, Alcools, Conservation de l’énergie, Rails de Laplace et Radioactivité α.",
   "exercises": [
@@ -21732,7 +21732,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Physique-Chimie · Session 2022",
+  "title": "Sujet d’entraînement type BAC S1 — Physique-Chimie · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (4h · Coef 8) : Dosage conductimétrique, Amides, Satellite, Filtre RLC et Effet Doppler/Ondes.",
   "exercises": [
@@ -21819,7 +21819,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Physique-Chimie · Session 2021",
+  "title": "Sujet d’entraînement type BAC S1 — Physique-Chimie · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (4h · Coef 8) : Base forte, Estérification, Pendule élastique vertical, Champ magnétique d’un solénoïde et Radioactivité.",
   "exercises": [
@@ -21906,7 +21906,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — Physique-Chimie · Session 2020",
+  "title": "Sujet d’entraînement type BAC S1 — Physique-Chimie · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 (4h · Coef 8) : Dosage acide-base, Cinétique, PFD, Oscillateur RC et Effet photoélectrique.",
   "exercises": [
@@ -21993,7 +21993,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — SVT · Session 2022",
+  "title": "Sujet d’entraînement type BAC S2 — SVT · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 SVT (4h · Coef 6) : Régulation hormonale du cycle sexuel féminin (8 pts) + Réflexe myotatique et potentiel d’action (12 pts).",
   "exercises": [
@@ -22083,7 +22083,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — SVT · Session 2021",
+  "title": "Sujet d’entraînement type BAC S2 — SVT · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 SVT (4h · Coef 6) : Régulation de la pression artérielle (8 pts) + Dihybridisme et liaison génétique (12 pts).",
   "exercises": [
@@ -22162,7 +22162,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S2 — SVT · Session 2020",
+  "title": "Sujet d’entraînement type BAC S2 — SVT · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S2 SVT (4h · Coef 6) : Contraction musculaire et régénération de l’ATP (8 pts) + Contrôle hormonal de la glycémie (12 pts).",
   "exercises": [
@@ -22228,7 +22228,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — SVT · Session 2025",
+  "title": "Sujet d’entraînement type BAC S1 — SVT · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 SVT (2h · Coef 2) : Potentiel de repos et potentiel d’action (8 pts) + Régulation hormonale de la glycémie (12 pts).",
   "exercises": [
@@ -22318,7 +22318,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — SVT · Session 2022",
+  "title": "Sujet d’entraînement type BAC S1 — SVT · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 SVT (2h · Coef 2) : Reproduction humaine et fécondation (8 pts) + Régulation de la pression artérielle (12 pts).",
   "exercises": [
@@ -22395,7 +22395,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — SVT · Session 2021",
+  "title": "Sujet d’entraînement type BAC S1 — SVT · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 SVT (2h · Coef 2) : Hérédité liée au sexe (8 pts) + Contraction musculaire (12 pts).",
   "exercises": [
@@ -22472,7 +22472,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1 — SVT · Session 2020",
+  "title": "Sujet d’entraînement type BAC S1 — SVT · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC S1 SVT (2h · Coef 2) : Automatisme cardiaque (8 pts) + Vitesse de conduction nerveuse (12 pts).",
   "exercises": [
@@ -22552,7 +22552,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Philosophie · Session 2023",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Philosophie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Philosophie 2023 (4h · Coef 2) : La culture nous éloigne-t-elle de la nature ?",
   "exercises": [
@@ -22586,7 +22586,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Français · Session 2025",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Français · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Français 2025 (4h · Coef 2) : Dissertation littéraire sur le rôle de la littérature dans la société africaine.",
   "exercises": [
@@ -22666,7 +22666,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Français · Session 2024",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Français · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Français 2024 (4h · Coef 2) : Tradition et modernité dans le roman africain.",
   "exercises": [
@@ -22700,7 +22700,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Histoire-Géographie · Session 2025",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Histoire-Géographie · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Histoire-Géographie 2025 (4h · Coef 2) : Décolonisation en Afrique (10 pts) + Mondialisation et Afrique (10 pts).",
   "exercises": [
@@ -22796,7 +22796,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Histoire-Géographie · Session 2024",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Histoire-Géographie · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Histoire-Géographie 2024 (4h · Coef 2) : Les crises de la Guerre froide + L’espace nord-américain (États-Unis).",
   "exercises": [
@@ -22842,7 +22842,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Histoire-Géographie · Session 2023",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Histoire-Géographie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Histoire-Géographie 2023 (4h · Coef 2) : La fin de la Guerre froide (1985–1991) + La Chine puissance émergente.",
   "exercises": [
@@ -22888,7 +22888,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC S1/S2 — Anglais (LV1) · Session 2023",
+  "title": "Sujet d’entraînement type BAC S1/S2 — Anglais (LV1) · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve BAC S1/S2 Anglais 2023 (3h · Coef 2) : Stem Cells, Vaccination and Scientific Literacy.",
   "readingText": {
@@ -22976,7 +22976,7 @@ export const ANNALES_PAPERS = [
   "year": 2025,
   "sessionLabel": "Session normale · 1er groupe",
   "statusLabel": "Sujet d’entraînement type BAC · Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Philosophie · Session 2025",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2025",
   "durationMinutes": 240,
   "durationLabel": "4 h 00",
   "coefficient": 6,
@@ -23036,7 +23036,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Philosophie · Session 2023",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Philosophie 2023 (4h · Coef 6) : Autrui, Art & Réel, Commentaire de Kant (Qu’est-ce que les Lumières ?).",
   "exercises": [
@@ -23089,7 +23089,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Philosophie · Session 2022",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Philosophie 2022 (4h · Coef 6) : Utilité de la philosophie, Violence & Légitimité, Commentaire de Descartes.",
   "exercises": [
@@ -23142,7 +23142,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Philosophie · Session 2021",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Philosophie 2021 (4h · Coef 6) : Passions & Liberté, Travail & Contrainte, Commentaire de Spinoza.",
   "exercises": [
@@ -23195,7 +23195,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Philosophie · Session 2020",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Philosophie · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Philosophie 2020 (4h · Coef 6) : Tradition & Liberté, Vérité, Commentaire de Platon (Apologie de Socrate).",
   "exercises": [
@@ -23248,7 +23248,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Français · Session 2025",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Français · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Français 2025 (4h · Coef 5/4) : Résumé + Discussion (Langues africaines et numérique), Commentaire composé, Dissertation (Engagement et esthétique).",
   "exercises": [
@@ -23459,7 +23459,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Français · Session 2022",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Français · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Français 2022 (4h · Coef 5/4) : Résumé/Discussion (L’exil et la migration), Commentaire composé, Dissertation (Le roman, miroir du réel).",
   "exercises": [
@@ -23520,7 +23520,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Français · Session 2021",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Français · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Français 2021 (4h · Coef 5/4) : Résumé/Discussion (L’école et la citoyenneté), Commentaire composé, Dissertation (La femme dans le roman africain).",
   "exercises": [
@@ -23581,7 +23581,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Français · Session 2020",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Français · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Français 2020 (4h · Coef 5/4) : Résumé/Discussion (Le livre et l’écran), Commentaire composé, Dissertation (Fonction du conte et de la fable).",
   "exercises": [
@@ -23642,7 +23642,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Histoire-Géographie · Session 2025",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2025 (4h · Coef 4/6) : Histoire (Guerre froide & Non-Alignés, Décolonisation de l’AOF, Commentaire sur Bandung 1955) et Géographie (Espace nord-américain, Chine puissance émergente, Statistiques CEDEAO).",
   "exercises": [
@@ -24002,7 +24002,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Histoire-Géographie · Session 2023",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2023 (4h · Coef 4/6) : Histoire (Décolonisation en Afrique anglophone et australe, Fin de la Guerre froide 1985–1991, Commentaire sur l’ONU 1945) et Géographie (Brésil puissance émergente, Défis de l’urbanisation en Afrique, Statistiques démographie mondiale).",
   "exercises": [
@@ -24152,7 +24152,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Histoire-Géographie · Session 2022",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2022 (4h · Coef 4/6) : Histoire (La Chine de Mao à Deng Xiaoping, La décolonisation au Maghreb : l’Algérie, Commentaire sur le discours de Nelson Mandela 1994) et Géographie (Espace Asie-Pacifique, Agriculture et sécurité alimentaire en Afrique, Statistiques commerce mondial).",
   "exercises": [
@@ -24297,7 +24297,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Histoire-Géographie · Session 2021",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2021",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2021 (4h · Coef 4/6) : Histoire (Les causes et conséquences de la Seconde Guerre mondiale, L’évolution politique du Sénégal de 1960 à 2000, Commentaire sur le Plan Marshall 1947) et Géographie (ALENA/ACEUM et dynamiques nord-américaines, L’intégration régionale en Afrique de l’Ouest, Statistiques énergie/ressources).",
   "exercises": [
@@ -24442,7 +24442,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Histoire-Géographie · Session 2020",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Histoire-Géographie · 2020",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Histoire-Géographie 2020 (4h · Coef 4/6) : Histoire (Les grandes civilisations face à la mondialisation, La question palestinienne 1947–1993, Commentaire sur le discours de Kwame Nkrumah 1957) et Géographie (La mondialisation : acteurs et territoires inégaux, Les atouts et contraintes du développement du Sénégal, Statistiques IDE dans le monde).",
   "exercises": [
@@ -24587,7 +24587,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Anglais (LV1) · Session 2024",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Anglais (LV1) · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Anglais 2024 (3h · Coef 4/3) : Reading Passage (Climate Resilience in Coastal Senegal), I. Reading Comprehension (8 pts), II. Linguistic Competence (6 pts), III. Essay Writing (6 pts).",
   "readingText": {
@@ -24682,7 +24682,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Anglais (LV1) · Session 2023",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Anglais (LV1) · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Anglais 2023 (3h · Coef 4/3) : Reading Passage (Girls in STEM Education in West Africa), I. Reading Comprehension (8 pts), II. Linguistic Competence (6 pts), III. Essay Writing (6 pts).",
   "readingText": {
@@ -24777,7 +24777,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L1/L2 — Anglais (LV1) · Session 2022",
+  "title": "Sujet d’entraînement type BAC L1/L2 — Anglais (LV1) · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L1/L2 Anglais 2022 (3h · Coef 4/3) : Reading Passage (Social Media and Information Literacy), I. Reading Comprehension (8 pts), II. Linguistic Competence (6 pts), III. Essay Writing (6 pts).",
   "readingText": {
@@ -24871,7 +24871,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": true,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L2 — Mathématiques · Session 2025",
+  "title": "Sujet d’entraînement type BAC L2 — Mathématiques · 2025",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L2 Mathématiques 2025 (2h · Coef 2) : Exercice 1 (Suite géométrique en FCFA), Exercice 2 (Probabilités et tirage simultané), Problème (Étude d’une fonction rationnelle).",
   "exercises": [
@@ -24990,7 +24990,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC L2 — Mathématiques · Session 2022",
+  "title": "Sujet d’entraînement type BAC L2 — Mathématiques · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC L2 Mathématiques 2022 (2h · Coef 2) : Exercice 1 (Polynôme de degré 3 et équation exponentielle), Exercice 2 (Variable aléatoire et espérance), Problème (Fonction polynôme et point d’inflexion).",
   "exercises": [
@@ -25072,7 +25072,7 @@ export const ANNALES_PAPERS = [
   "year": 2025,
   "sessionLabel": "Session normale · 1er groupe",
   "statusLabel": "Sujet d’entraînement type BAC · Corrigé détaillé",
-  "title": "Annales du BAC G — Économie & Gestion · Session 2025",
+  "title": "Sujet d’entraînement type BAC G — Économie & Gestion · 2025",
   "durationMinutes": 240,
   "durationLabel": "4 h 00",
   "coefficient": 8,
@@ -25144,7 +25144,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC G — Économie, Comptabilité-Gestion & Maths financières · Session 2024",
+  "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC Série G 2024 (4h) : Exercice 1 (Comptabilité SYSCOHADA — Amortissement linéaire & cession), Exercice 2 (Maths financières — Intérêts composés), Exercice 3 (Économie — Inflation et politique monétaire BCEAO).",
   "exercises": [
@@ -25230,7 +25230,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC G — Économie, Comptabilité-Gestion & Maths financières · Session 2023",
+  "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2023",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC Série G 2023 (4h) : Exercice 1 (Comptabilité analytique — Coût d’achat, coût de production et résultat analytique), Exercice 2 (Maths financières — Emprunt indivis à amortissements constants), Exercice 3 (Économie — Croissance du PIB et IDH).",
   "exercises": [
@@ -25320,7 +25320,7 @@ export const ANNALES_PAPERS = [
   "totalPoints": 20,
   "isFree": false,
   "statusLabel": "Sujet + Corrigé détaillé",
-  "title": "Annales du BAC G — Économie, Comptabilité-Gestion & Maths financières · Session 2022",
+  "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
   "description": "Épreuve complète BAC Série G 2022 (4h) : Exercice 1 (Analyse financière — Bilan fonctionnel, FRNG, BFR, Trésorerie nette), Exercice 2 (Maths financières — Annuités constantes de placement), Exercice 3 (Économie — Financement des PME et secteur informel au Sénégal).",
   "exercises": [

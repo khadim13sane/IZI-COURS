@@ -54,13 +54,25 @@ function inferCoefficient(paper, subjectSlug) {
   return 4;
 }
 
+/** Un sujet « d'entraînement » est écrit par DaradjiSN : il ne doit pas se présenter comme une annale officielle. */
+export function isTrainingPaper(paper) {
+  return paper.format !== 'official-pdf' && /entraînement/i.test(`${paper.sourceNotice || ''} ${paper.statusLabel || ''}`);
+}
+
+/** « Annales du BAC S2 — Maths · Session 2025 » devient « Sujet d’entraînement type BAC S2 — Maths · 2025 ». */
+function trainingTitle(title) {
+  return String(title || '')
+    .replace(/^Annales du (BAC|BFEM)\b/, 'Sujet d’entraînement type $1')
+    .replace(/·\s*Session\s+(\d{4})/, '· $1');
+}
+
 export function normalizeAnnalePaper(paper) {
   const subjectSlug = normalizeSubjectKey(paper.subjectSlug || paper.subjectId);
   const typeEpreuve = paper.typeEpreuve || inferExamType(subjectSlug);
   const seriesCodes = inferSeriesCodes(paper);
   const coefficient = inferCoefficient(paper, subjectSlug);
   const classId = paper.classId || (paper.exam === 'BFEM' ? '3eme' : 'terminale');
-  return {
+  const normalized = {
     ...paper,
     classId,
     subjectSlug,
@@ -81,6 +93,8 @@ export function normalizeAnnalePaper(paper) {
           : 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
         : paper.sourceNotice || 'Sujet d’entraînement type BAC · Corrigé DaradjiSN'
   };
+  if (isTrainingPaper(normalized)) normalized.title = trainingTitle(normalized.title);
+  return normalized;
 }
 
 export function getAdjacentAnnales(allPapers, currentPaper) {
