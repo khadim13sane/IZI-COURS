@@ -10,6 +10,9 @@ import {
   fetchAdminReports,
   fetchAdminAssistant,
   fetchAdminAudit,
+  fetchAdminPromoCodes,
+  createAdminPromoCode,
+  updateAdminPromoCode,
   fetchAdminSettings,
   saveAdminSettings,
   setAdminAssistantEnabled,
@@ -40,7 +43,7 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'announcements', 'emails', 'audit', 'settings', 'promos']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
@@ -195,6 +198,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'promos' ? 'is-active' : ''}" data-admin-tab="promos">Codes promo</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'announcements' ? 'is-active' : ''}" data-admin-tab="announcements">Annonces</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
@@ -649,6 +653,8 @@ const AUDIT_ACTION_LABELS = {
   'announcement.update': 'Annonce modifiée',
   'email.retry': 'Email relancé',
   'settings.update': 'Paramètres modifiés',
+  'promo.create': 'Code promo créé',
+  'promo.update': 'Code promo modifié',
   'withdrawal.cancel': 'Retrait annulé'
 };
 
@@ -669,6 +675,55 @@ function renderAuditPanel(items) {
     .join('');
   return `<div class="table-wrap"><table class="data-table"><thead><tr><th>Date</th><th>Administrateur</th><th>Action</th><th>Cible</th><th>Détail</th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="muted" style="font-size:0.85rem;">Lecture seule. Le journal conserve les actions faites depuis l’administration ; il n’a pas de bouton de suppression.</p>`;
+}
+
+const PROMO_KIND_LABELS = { PERCENT: 'Pourcentage', FIXED: 'Montant fixe' };
+
+function promoState(c) {
+  if (!c.isActive) return ['Désactivé', 'badge-coral'];
+  if (c.endsAt && new Date(c.endsAt).getTime() <= Date.now()) return ['Expiré', 'badge-coral'];
+  if (c.maxUses !== null && c.uses >= c.maxUses) return ['Épuisé', 'badge-coral'];
+  return ['Actif', 'badge-success'];
+}
+
+function renderPromoPanel(data) {
+  const items = Array.isArray(data.items) ? data.items : [];
+  const fmt = (n) => Number(n).toLocaleString('fr-FR');
+  const form = data.canEdit
+    ? `<form id="admin-promo-form" class="stack-sm card" style="padding:1rem;margin-bottom:1rem;" novalidate>
+        <strong>Nouveau code promo</strong>
+        <div class="cluster">
+          <label>Code (3 à 24 : lettres, chiffres, - _)<input class="input" name="code" maxlength="24" required style="text-transform:uppercase;"></label>
+          <label>Type<select class="select" name="kind"><option value="PERCENT">Pourcentage (1 à 90)</option><option value="FIXED">Montant fixe en F (100 à 100 000)</option></select></label>
+          <label>Valeur<input class="input" type="number" name="value" min="1" step="1" required style="max-width:120px;"></label>
+        </div>
+        <div class="cluster">
+          <label>Utilisations max. (facultatif)<input class="input" type="number" name="maxUses" min="1" step="1" style="max-width:160px;"></label>
+          <label>Fin (facultatif)<input class="input" type="datetime-local" name="endsAt"></label>
+        </div>
+        <div class="cluster"><button type="submit" class="btn btn-primary btn-sm">Créer le code</button></div>
+        <p class="muted" style="margin:0;font-size:0.85rem;">Le code, le type et la valeur ne se modifient plus ensuite : crée un nouveau code si besoin. Le prix payé ne descend jamais sous 100 F.</p>
+      </form>`
+    : '<p class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut créer ou modifier un code promo.</p>';
+  const rows = items
+    .map((c) => {
+      const [label, tone] = promoState(c);
+      const value = c.kind === 'PERCENT' ? `${c.value} %` : `${fmt(c.value)} F`;
+      return `<tr>
+        <td><strong>${escapeHtml(c.code)}</strong></td>
+        <td>${escapeHtml(PROMO_KIND_LABELS[c.kind] || c.kind)} · ${value}</td>
+        <td>${c.uses}${c.maxUses !== null ? ` / ${c.maxUses}` : ''}</td>
+        <td>${fmt(c.discountFcfa)} F</td>
+        <td>${c.endsAt ? formatAdminDate(c.endsAt) : '—'}</td>
+        <td><span class="badge ${tone}">${label}</span></td>
+        <td>${data.canEdit ? `<button type="button" class="btn btn-outline btn-sm" data-promo-toggle="${escapeHtml(c.id)}">${c.isActive ? 'Désactiver' : 'Activer'}</button>` : ''}</td>
+      </tr>`;
+    })
+    .join('');
+  const table = items.length
+    ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Code</th><th>Réduction</th><th>Utilisations</th><th>Réduction accordée</th><th>Fin</th><th>État</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`
+    : '<p class="muted">Aucun code promo.</p>';
+  return `${form}${table}<p class="muted" style="font-size:0.85rem;">Une utilisation = un Pass payé avec le code (les paiements annulés ou remboursés libèrent la place). Les paiements en cours d’autres élèves, ouverts depuis moins de 30 minutes, réservent une place. Les revenus de l’onglet Paiements sont les montants réellement payés, réductions déduites.</p>`;
 }
 
 function renderSettingsPanel(data) {
@@ -1046,6 +1101,12 @@ async function loadRemotePanel(container, { append = false } = {}) {
     panel.innerHTML = res.ok ? renderAnnouncementsPanel(adminAnnouncements) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
     return;
   }
+  if (tab === 'promos') {
+    const res = await fetchAdminPromoCodes();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderPromoPanel(res.data) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
   if (tab === 'settings') {
     const res = await fetchAdminSettings();
     if (tab !== activeAdminTab || !panel.isConnected) return;
@@ -1141,6 +1202,27 @@ function bindRemoteAdminPanel(container) {
     });
   });
   panel.addEventListener('submit', async (e) => {
+    const form = e.target instanceof Element ? e.target.closest('#admin-promo-form') : null;
+    if (!form) return;
+    e.preventDefault();
+    const f = new FormData(form);
+    const maxUses = String(f.get('maxUses') || '').trim();
+    const endsAt = String(f.get('endsAt') || '').trim();
+    const payload = {
+      code: String(f.get('code') || '').trim(),
+      kind: String(f.get('kind') || 'PERCENT'),
+      value: Number(f.get('value')),
+      ...(maxUses ? { maxUses: Number(maxUses) } : {}),
+      ...(endsAt ? { endsAt: new Date(endsAt).toISOString() } : {})
+    };
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const res = await createAdminPromoCode(payload);
+    if (btn) btn.disabled = false;
+    showToast(res.ok ? `Code ${payload.code.toUpperCase()} créé.` : adminErrorMessage(res));
+    if (res.ok) loadRemotePanel(container);
+  });
+  panel.addEventListener('submit', async (e) => {
     const form = e.target instanceof Element ? e.target.closest('#admin-settings-form') : null;
     if (!form) return;
     e.preventDefault();
@@ -1230,6 +1312,19 @@ function bindRemoteAdminPanel(container) {
       annToggle.disabled = true;
       const res = await saveAdminAnnouncement(item.id, { isActive: !item.isActive });
       showToast(res.ok ? (item.isActive ? 'Annonce désactivée.' : 'Annonce activée.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const promoBtn = target.closest('[data-promo-toggle]');
+    if (promoBtn) {
+      const turnOff = promoBtn.textContent.trim() === 'Désactiver';
+      const question = turnOff
+        ? 'Désactiver ce code promo ? Il ne sera plus accepté au paiement. Cette action est enregistrée dans le journal.'
+        : 'Réactiver ce code promo ? Cette action est enregistrée dans le journal.';
+      if (!window.confirm(question)) return;
+      promoBtn.disabled = true;
+      const res = await updateAdminPromoCode(promoBtn.dataset.promoToggle, { isActive: !turnOff });
+      showToast(res.ok ? (turnOff ? 'Code désactivé.' : 'Code réactivé.') : adminErrorMessage(res));
       loadRemotePanel(container);
       return;
     }

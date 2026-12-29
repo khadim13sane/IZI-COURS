@@ -11,7 +11,8 @@ import {
   startPassCheckout,
   fetchPassPlans,
   passCheckoutMessage,
-  refreshActiveSubscription
+  refreshActiveSubscription,
+  checkPromoCode
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
 
@@ -100,6 +101,15 @@ export function renderPassView() {
               ).join('')}
             </div>
 
+            <form class="pass-promo" id="pass-promo-form" novalidate style="margin:0.75rem 0;">
+              <label for="pass-promo-input" style="display:block;font-size:0.9rem;margin-bottom:0.35rem;">Code promo (facultatif)</label>
+              <div style="display:flex;gap:0.5rem;">
+                <input id="pass-promo-input" class="input" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Ex. RENTREE20" style="flex:1;min-width:0;min-height:44px;">
+                <button type="submit" class="btn btn-outline" style="min-height:44px;">Appliquer</button>
+              </div>
+              <p id="pass-promo-msg" role="status" aria-live="polite" style="margin:0.4rem 0 0;font-size:0.9rem;" hidden></p>
+            </form>
+
             <button type="button" class="pass-cta" id="pass-pay-btn">Activer le Pass</button>
             <p class="pass-note">${escapeHtml(reassure)}<br />Paiement par Wave ou Orange Money.</p>
             <div class="callout callout-astuce pass-feedback" id="pass-feedback" hidden></div>
@@ -126,12 +136,69 @@ export function bindPassView(container) {
   // Copie locale : les prix lus sur le serveur la mettent à jour sans toucher aux valeurs par défaut.
   const plans = PASS_PLANS.map((p) => ({ ...p }));
   let selected = plans[0];
+  // Code promo contrôlé par le serveur pour une formule donnée ; le paiement le recontrôle.
+  let promo = null;
+  const promoForm = container.querySelector('#pass-promo-form');
+  const promoInput = container.querySelector('#pass-promo-input');
+  const promoMsg = container.querySelector('#pass-promo-msg');
+  const fmt = (n) => Number(n).toLocaleString('fr-FR').replace(/[\u202f\u00a0]/g, ' ');
+  const activePromo = () => (promo && promo.planId === selected.id ? promo : null);
+  const setPromoMsg = (text, ok = false) => {
+    if (!promoMsg) return;
+    promoMsg.hidden = !text;
+    promoMsg.textContent = text || '';
+    promoMsg.style.color = ok ? 'var(--color-success, #1a7f4b)' : 'var(--color-danger, #b3261e)';
+  };
+  const renderPrice = () => {
+    if (!priceEl) return;
+    const p = activePromo();
+    priceEl.textContent = p ? `${fmt(p.finalFcfa)} F` : `${selected.price} F`;
+  };
+  async function applyPromo({ quiet = false } = {}) {
+    const code = String(promoInput?.value || '').trim();
+    if (!code) {
+      promo = null;
+      setPromoMsg('');
+      renderPrice();
+      return;
+    }
+    if (!getCurrentUser()) {
+      setPromoMsg('Connecte-toi pour utiliser un code promo.');
+      if (!quiet) openAuthModal({ requiredForPass: true, title: 'Connecte-toi pour utiliser un code promo', onSuccess: () => applyPromo() });
+      return;
+    }
+    const planAtCheck = selected.id;
+    setPromoMsg('Vérification du code...', true);
+    const res = await checkPromoCode(code, planAtCheck);
+    if (selected.id !== planAtCheck) return;
+    if (res.ok && res.valid) {
+      promo = { code: res.code, planId: planAtCheck, finalFcfa: res.finalFcfa };
+      setPromoMsg(`Code ${res.code} appliqué : −${fmt(res.discountFcfa)} F (au lieu de ${fmt(res.baseFcfa)} F).`, true);
+    } else {
+      promo = null;
+      setPromoMsg(res.message || 'Ce code n’est pas valable.');
+    }
+    renderPrice();
+  }
+  promoForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    applyPromo();
+  });
+  promoInput?.addEventListener('input', () => {
+    promoInput.value = promoInput.value.toUpperCase();
+    if (promo) {
+      promo = null;
+      setPromoMsg('');
+      renderPrice();
+    }
+  });
 
   container.querySelectorAll('.pass-period').forEach((btn) => {
     btn.addEventListener('click', () => {
       selected = plans.find((p) => p.id === btn.dataset.plan) || plans[0];
-      if (priceEl) priceEl.textContent = `${selected.price} F`;
+      renderPrice();
       if (unitEl) unitEl.textContent = `/ ${selected.unit}`;
+      if (promo && promoInput?.value.trim()) applyPromo({ quiet: true });
       container.querySelectorAll('.pass-period').forEach((b) => {
         const on = b === btn;
         b.classList.toggle('is-active', on);
@@ -178,7 +245,7 @@ export function bindPassView(container) {
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
       }
-      if (priceEl) priceEl.textContent = `${selected.price} F`;
+      renderPrice();
     })
     .catch(() => null);
 
@@ -195,17 +262,24 @@ export function bindPassView(container) {
     }
     if (feedback) {
       feedback.hidden = false;
-      feedback.textContent = `Préparation de ton paiement sécurisé (${selected.price} F)...`;
+      const p = activePromo();
+      feedback.textContent = `Préparation de ton paiement sécurisé (${p ? fmt(p.finalFcfa) : selected.price} F)...`;
     }
     payBtn.disabled = true;
     // Page de paiement hébergée : Wave, Orange Money ou carte, au choix de l'élève.
-    const result = await startPassCheckout(selected.id);
+    const result = await startPassCheckout(selected.id, activePromo()?.code || '');
     if (result.ok && result.checkoutUrl) {
       window.location.href = result.checkoutUrl;
       return;
     }
     payBtn.disabled = false;
     if (feedback) feedback.textContent = passCheckoutMessage(result.error, result);
+    if (result.error === 'PROMO_INVALID') {
+      // Le code n'est plus valable (expiré, épuisé…) : on retire la réduction affichée.
+      promo = null;
+      setPromoMsg(passCheckoutMessage(result.error, result));
+      renderPrice();
+    }
     // Paiement déjà reçu (confirmation retrouvée par izikit) : on affiche le Pass actif.
     if (result.error === 'SUBSCRIPTION_EXISTS') refreshActiveSubscription().catch(() => null);
   });

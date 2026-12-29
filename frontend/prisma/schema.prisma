@@ -354,32 +354,55 @@ model Withdrawal {
 // Souscription récurrente d'un utilisateur à un plan (voir lib/subscription-plans.ts).
 // Le paiement passe par Order (Bictorys) ; la souscription porte le cycle de vie.
 model Subscription {
-  id                 String    @id @default(cuid())
+  id                 String     @id @default(cuid())
   userId             String
-  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  user               User       @relation(fields: [userId], references: [id], onDelete: Cascade)
   plan               String // MONTHLY | QUARTERLY | ANNUAL (Pass Daraji)
-  status             String    @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED | FAILED
-  provider           String    @default("moneroo")
+  status             String     @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED | FAILED
+  provider           String     @default("moneroo")
   amountFcfa         Int
   // Durée du Pass en jours, figée à la création du paiement : un changement de tarif
   // ou de formule ensuite ne modifie pas ce qui a été acheté. Null = ancienne ligne (durée de la formule).
   durationDays       Int?
-  externalRef        String?   @unique // identifiant du paiement chez le prestataire
+  externalRef        String?    @unique // identifiant du paiement chez le prestataire
   // Moneriz : session de paiement préparée avant l'appel API (reprise idempotente).
   // Index partiel en SQL (migration 9) : une seule souscription PENDING Moneriz par élève.
   checkoutMode       String? // test | live (préfixe de la clé secrète)
-  idempotencyKey     String?   @unique
+  idempotencyKey     String?    @unique
   checkoutRequest    Json? // corps figé de POST /v1/checkout-sessions
-  checkoutSessionId  String?   @unique // cs_…
+  checkoutSessionId  String?    @unique // cs_…
   checkoutUrl        String?
-  currentPeriodStart DateTime  @default(now())
+  currentPeriodStart DateTime   @default(now())
   currentPeriodEnd   DateTime
   canceledAt         DateTime?
-  createdAt          DateTime  @default(now())
-  updatedAt          DateTime  @updatedAt
+  // Code promo appliqué au paiement. amountFcfa est déjà le montant réduit (celui envoyé au
+  // prestataire et contrôlé par le webhook) ; discountFcfa garde la réduction accordée.
+  promoCodeId        String?
+  promoCode          PromoCode? @relation(fields: [promoCodeId], references: [id], onDelete: SetNull)
+  discountFcfa       Int        @default(0)
+  createdAt          DateTime   @default(now())
+  updatedAt          DateTime   @updatedAt
 
   @@index([userId, status])
   @@index([status, currentPeriodEnd])
+  @@index([promoCodeId])
+}
+
+// Code promo du Pass. PERCENT : value = pourcentage (1 à 90). FIXED : value = francs retirés.
+// Le prix final ne descend jamais sous 100 F. Le nombre d'utilisations est compté sur les
+// paiements confirmés (voir lib/server/daraji/promo.ts), pas sur un compteur modifiable.
+model PromoCode {
+  id            String         @id @default(cuid())
+  code          String         @unique // majuscules
+  kind          String // PERCENT | FIXED
+  value         Int
+  maxUses       Int?
+  endsAt        DateTime?
+  isActive      Boolean        @default(true)
+  createdById   String?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  subscriptions Subscription[]
 }
 
 // =============================================================================

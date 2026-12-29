@@ -45,6 +45,7 @@ interface Attempt {
   idempotencyKey: string | null;
   checkoutRequest: Prisma.JsonValue | null;
   checkoutUrl: string | null;
+  promoCodeId: string | null;
 }
 
 const ATTEMPT_SELECT = {
@@ -58,6 +59,7 @@ const ATTEMPT_SELECT = {
   idempotencyKey: true,
   checkoutRequest: true,
   checkoutUrl: true,
+  promoCodeId: true,
 } as const;
 
 const UNKNOWN: CheckoutResult = {
@@ -114,9 +116,17 @@ function customerOf(user: {
   return Object.keys(customer).length ? customer : undefined;
 }
 
-function reusable(attempt: Attempt, planId: string, mode: MonerizMode, now: number): boolean {
+function reusable(
+  attempt: Attempt,
+  planId: string,
+  mode: MonerizMode,
+  now: number,
+  promoCodeId: string | null,
+): boolean {
   return (
     attempt.plan === planId &&
+    // Un autre code (ou plus de code) change le montant : il faut une nouvelle tentative.
+    (attempt.promoCodeId ?? null) === promoCodeId &&
     attempt.checkoutMode === mode &&
     now - attempt.createdAt.getTime() < REUSE_WINDOW_MS &&
     !!attempt.idempotencyKey &&
@@ -132,8 +142,11 @@ export async function startMonerizCheckout(input: {
   secret: string;
   /** URL de retour Daraji sans paramètre paiement (déjà filtrée par origine). */
   returnUrl: URL;
+  /** Code promo déjà contrôlé : `plan.amountFcfa` est alors le montant réduit. */
+  promo?: { id: string; discountFcfa: number };
 }): Promise<CheckoutResult> {
   const { userId, plan, mode, secret } = input;
+  const promoId = input.promo?.id ?? null;
   const pendingWhere = { userId, provider: 'moneriz', status: 'PENDING' };
 
   let attempt: Attempt | null = await prisma.subscription.findFirst({
@@ -145,7 +158,7 @@ export async function startMonerizCheckout(input: {
     const recent = Date.now() - attempt.createdAt.getTime() < UNCERTAIN_GUARD_MS;
     if (state === 'activated') return ALREADY_ACTIVE;
     if (state === 'processing' && recent) return PROCESSING;
-    if (state === 'unknown' && recent && !reusable(attempt, plan.id, mode, Date.now()))
+    if (state === 'unknown' && recent && !reusable(attempt, plan.id, mode, Date.now(), promoId))
       return UNKNOWN;
     if (state === 'closed' || state === 'invalid') {
       await prisma.subscription.updateMany({
@@ -157,13 +170,14 @@ export async function startMonerizCheckout(input: {
       state === 'open' &&
       attempt.checkoutUrl &&
       attempt.plan === plan.id &&
+      (attempt.promoCodeId ?? null) === promoId &&
       attempt.checkoutMode === mode
     ) {
       // Page encore payable (même au-delà de 25 min) : la rouvrir plutôt qu'en créer une seconde.
       return { ok: true, checkoutUrl: attempt.checkoutUrl };
     }
   }
-  if (attempt && !reusable(attempt, plan.id, mode, Date.now())) {
+  if (attempt && !reusable(attempt, plan.id, mode, Date.now(), promoId)) {
     // Tentative ancienne ou autre formule : abandonnée. Un paiement tardif l'activera quand même.
     await prisma.subscription.updateMany({
       where: { id: attempt.id, status: 'PENDING' },
@@ -203,6 +217,9 @@ export async function startMonerizCheckout(input: {
           provider: 'moneriz',
           amountFcfa: plan.amountFcfa,
           durationDays: plan.days,
+          ...(input.promo
+            ? { promoCodeId: input.promo.id, discountFcfa: input.promo.discountFcfa }
+            : {}),
           checkoutMode: mode,
           idempotencyKey: `daraji-${mode}-checkout-${id}`,
           checkoutRequest: request as unknown as Prisma.InputJsonValue,
@@ -219,7 +236,7 @@ export async function startMonerizCheckout(input: {
         where: pendingWhere,
         select: ATTEMPT_SELECT,
       });
-      if (!attempt || !reusable(attempt, plan.id, mode, Date.now())) return UNKNOWN;
+      if (!attempt || !reusable(attempt, plan.id, mode, Date.now(), promoId)) return UNKNOWN;
     }
   }
 
