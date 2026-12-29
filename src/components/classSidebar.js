@@ -9,7 +9,7 @@ import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
 import { METHODO_CLASSES } from '../data/methodoData.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { normalizeSubjectKey } from '../data/annales/index.js';
+import { normalizeSubjectKey } from '../data/annales/helpers.js';
 
 const SUBJECT_DOT_COLORS = {
   francais: '#E85D44',

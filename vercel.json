@@ -4,6 +4,19 @@
   "installCommand": "true",
   "buildCommand": "true",
   "outputDirectory": ".",
+  "redirects": [
+    { "source": "/frontend/:path*", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales.source.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales/index.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales/bfem-maths-2025.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales/bfem/:path*", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales/bac/:path*", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales-bfem.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales-bfem-pc.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales-bfem-fr.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales-bac.js", "destination": "/", "permanent": false },
+    { "source": "/src/data/annales-bac-pc.js", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/api/:path*", "destination": "https://izikit-daraji.vercel.app/api/:path*" },
     { "source": "/_next/:path*", "destination": "https://izikit-daraji.vercel.app/_next/:path*" },
@@ -18,7 +31,26 @@
       "source": "/api/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "no-store, max-age=0" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" }
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/cours/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/(sitemap.xml|robots.txt)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=3600" }
       ]
     },
     {

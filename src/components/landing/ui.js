@@ -70,10 +70,31 @@ export function renderOrangeMoneyBadgeSvg() {
   `;
 }
 
+// Teinte duotone (même principe que icons.js), calée sur les formes Lucide de cette bibliothèque.
+const LANDING_TINT = {
+  book: '<path d="M6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+  bookOpen: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+  phoneOff: '<rect width="14" height="20" x="5" y="2" rx="2"/>',
+  helpCircle: '<circle cx="12" cy="12" r="10"/>',
+  globe: '<circle cx="12" cy="12" r="10"/>',
+  bot: '<rect width="16" height="12" x="4" y="8" rx="2"/>',
+  shieldCheck: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+  play: '<polygon points="6 3 20 12 6 21 6 3"/>',
+  lock: '<rect width="18" height="11" x="3" y="11" rx="2"/>',
+  unlock: '<rect width="18" height="11" x="3" y="11" rx="2"/>',
+  award: '<circle cx="12" cy="8" r="6"/>',
+  calculator: '<rect width="16" height="20" x="4" y="2" rx="2"/>',
+  leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/>',
+  feather: '<path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>'
+};
+function landingTint(name) {
+  return LANDING_TINT[name] ? `<g fill="currentColor" fill-opacity="0.2" stroke="none">${LANDING_TINT[name]}</g>` : '';
+}
+
 export function renderLandingIcon(name, size = 20, className = '') {
   const paths = LANDING_ICONS[name] || LANDING_ICONS.book;
   const cls = className ? ` class="${escapeHtml(className)}"` : '';
-  return `<svg${cls} aria-hidden="true" width="${Number(size)}" height="${Number(size)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${paths}</svg>`;
+  return `<svg${cls} aria-hidden="true" width="${Number(size)}" height="${Number(size)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${landingTint(name)}${paths}</svg>`;
 }
 
 /**

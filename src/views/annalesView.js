@@ -1,16 +1,15 @@
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { BAC_SERIES_LIST, normalizeSubjectKey } from '../data/annales/index.js';
+import { BAC_SERIES_LIST, normalizeSubjectKey } from '../data/annales/helpers.js';
 import {
   renderAnnalesReader,
   bindAnnalesReader,
   clearAnnaleExamTimer
 } from '../components/annalesReader.js';
-import { renderBreadcrumb, bindBreadcrumbShare } from '../components/breadcrumb.js';
+import { bindBreadcrumbShare } from '../components/breadcrumb.js';
 import { renderIcon } from '../components/icons.js';
 import { escapeHtml } from '../utils/dom.js';
 
 const EXAM_BY_CLASS = { '3eme': 'BFEM', terminale: 'Baccalauréat' };
-const SUBJECT_TONES = ['mathematiques', 'francais', 'physique-chimie', 'svt', 'histoire', 'geographie', 'anglais', 'philosophie', 'economie'];
 
 let seriesFilter = '';
 let lastSubjectKey = '';
@@ -72,24 +71,20 @@ export function subjectIdForAnnales(store, classId, raw) {
   return (subjects.find((s) => s.id === raw) || subjects.find((s) => normalizeSubjectKey(s.id) === key))?.id || raw;
 }
 
-function subjectTile(cls, subj) {
-  const toneKey = SUBJECT_TONES.includes(subj.id) ? subj.id : 'default';
+function subjectRow(cls, subj, idx) {
   const range = yearsRange(subj.papers);
+  const n = subj.papers.length;
   return `
-    <article class="cv-card subj-ac--${toneKey}">
-      <div class="cv-top">
-        <span class="cv-num">${escapeHtml(examShort(EXAM_BY_CLASS[cls.id]))} · ${escapeHtml(cls.name)}</span>
-        <span class="cv-badge">${subj.papers.length} sujet${subj.papers.length > 1 ? 's' : ''}</span>
-      </div>
-      <h2 class="cv-title">${escapeHtml(subj.name)}</h2>
-      <p class="muted" style="margin:0;font-size:0.82rem;">Sessions ${escapeHtml(range)}</p>
-      <div class="cv-foot">
-        <a href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales" class="cv-open">Ouvrir</a>
-      </div>
-    </article>`;
+    <a class="cl-row" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales">
+      <span class="cl-num">${idx + 1}</span>
+      <span class="cl-body">
+        <span class="cl-title">${escapeHtml(subj.name)}</span>
+        <span class="cl-meta">${escapeHtml(examShort(EXAM_BY_CLASS[cls.id]))} · ${n} sujet${n > 1 ? 's' : ''} · Sessions ${escapeHtml(range)}</span>
+      </span>
+      <span class="cl-chev" aria-hidden="true">›</span>
+    </a>`;
 }
 
-/** Accueil des annales : une classe (liste des matières) ou les deux classes d'examen. */
 export function renderAnnalesHubView(store, classId = '') {
   clearAnnaleExamTimer();
   const classes = (classId ? [classId] : Object.keys(EXAM_BY_CLASS))
@@ -99,34 +94,34 @@ export function renderAnnalesHubView(store, classId = '') {
   const title = single
     ? `Annales du ${EXAM_BY_CLASS[single.id] === 'BFEM' ? 'BFEM' : 'Baccalauréat'} — ${single.name}`
     : 'Annales BFEM & Baccalauréat';
-  const crumbs = single
-    ? [{ label: 'Accueil', href: '#/' }, { label: single.name, href: `#/classe/${encodeURIComponent(single.id)}` }, { label: 'Annales' }]
-    : [{ label: 'Accueil', href: '#/' }, { label: 'Annales' }];
 
+  const total = classes.reduce((n, cls) => n + annaleSubjectsOf(store, cls.id).length, 0);
   const blocks = classes
     .map((cls) => {
       const subjects = annaleSubjectsOf(store, cls.id);
+      const rows = subjects.map((s, i) => subjectRow(cls, s, i)).join('');
       return `
-        <div class="stack-md" style="margin-bottom:1.5rem;">
-          ${single ? '' : `<h2 style="margin:0;">${escapeHtml(cls.name)} · ${escapeHtml(EXAM_BY_CLASS[cls.id])}</h2>`}
-          <div class="cv-grid">${subjects.map((s) => subjectTile(cls, s)).join('')}</div>
-        </div>`;
+        <section>
+          ${single ? '' : `<div class="cl-sec-head"><h2 class="cl-h2">${escapeHtml(cls.name)} · ${escapeHtml(EXAM_BY_CLASS[cls.id])}</h2></div>`}
+          <div class="cl-list">${rows}</div>
+        </section>`;
     })
     .join('');
 
   return `
-    <div class="container">
-      ${renderBreadcrumb(crumbs, { title: `DaradjiSN — ${title}`, text: `${title} avec corrigés sur DaradjiSN` })}
-      <section class="section" style="padding-top:0.75rem;">
-        <div class="section-header section-header-row">
-          <div class="stack-sm">
-            <h1>${escapeHtml(title)}</h1>
-            <p class="muted">Choisis ta matière : chaque sujet est rangé par classe et par matière, avec chronomètre et corrigé détaillé.</p>
-          </div>
-          <a href="#/examen-blanc" class="btn btn-primary btn-sm">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
+    <div class="cl-page">
+      <header class="cl-head">
+        ${single ? `<a class="cl-eyebrow" href="#/classe/${encodeURIComponent(single.id)}">${escapeHtml(single.name)} · Annales</a>` : '<span class="cl-eyebrow">Annales</span>'}
+        <h1 class="cl-h1">${escapeHtml(title)}</h1>
+        <p class="cl-intro">Choisis ta matière : chaque sujet est rangé par classe et par matière, avec chronomètre et corrigé détaillé.</p>
+        <a href="#/examen-blanc" class="cl-cta">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
+      </header>
+      <div class="cl-wrap">
+        <div>
+          <div class="cl-sec-head"><h2 class="cl-h2">Matières</h2><span class="cl-count">${total} matière${total > 1 ? 's' : ''}</span></div>
+          ${blocks}
         </div>
-        ${blocks}
-      </section>
+      </div>
     </div>`;
 }
 
@@ -154,56 +149,36 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
   const seriesList = BAC_SERIES_LIST.filter((s) => all.some((p) => (p.seriesCodes || []).includes(s)));
   const showSeries = exam === 'Baccalauréat' && seriesList.length > 1;
   const shown = seriesFilter ? all.filter((p) => (p.seriesCodes || []).includes(seriesFilter)) : all;
-  const toneKey = SUBJECT_TONES.includes(subjectId) ? subjectId : 'default';
 
   const cards = shown
-    .map((paper) => {
+    .map((paper, idx) => {
       const pdf = paper.format === 'official-pdf';
-      const badge = paper.exam === 'Baccalauréat' ? (paper.seriesCodes || []).join(' · ') : '';
+      const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).join(' · ')}` : '';
+      const status = pdf ? (paper.correctionPdfUrl ? 'Sujet + corrigé' : 'Sujet') : 'Corrigé détaillé';
       return `
-        <article class="cv-card subj-ac--${toneKey}">
-          <div class="cv-top">
-            <span class="cv-num">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}</span>
-            ${badge ? `<span class="cv-badge">${escapeHtml(badge)}</span>` : ''}
-          </div>
-          <h2 class="cv-title">${escapeHtml(paper.title)}</h2>
-          <div class="cv-status">
-            <span class="cv-chip cv-chip--ok">${pdf ? (paper.correctionPdfUrl ? 'Sujet + corrigé' : 'Sujet') : 'Corrigé détaillé'}</span>
-          </div>
-          <div class="cv-foot">
-            <a href="#/annales/${encodeURIComponent(paper.id)}" class="cv-open">Ouvrir</a>
-          </div>
-        </article>`;
+        <a class="cl-row" href="#/annales/${encodeURIComponent(paper.id)}">
+          <span class="cl-num">${idx + 1}</span>
+          <span class="cl-body">
+            <span class="cl-title">${escapeHtml(paper.title)}</span>
+            <span class="cl-meta">${escapeHtml(examShort(paper.exam))} ${escapeHtml(String(paper.year))}${escapeHtml(serie)} · <span class="cl-ok">${status}</span></span>
+          </span>
+          <span class="cl-chev" aria-hidden="true">›</span>
+        </a>`;
     })
     .join('');
 
   return `
-    <div class="container">
-      ${renderBreadcrumb(
-        [
-          { label: 'Accueil', href: '#/' },
-          { label: cls.name, href: `#/classe/${encodeURIComponent(cls.id)}` },
-          { label: subjectName, href: `#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subjectId)}` },
-          { label: 'Annales' }
-        ],
-        { title: `DaradjiSN — ${title}`, text: `${title} avec corrigés sur DaradjiSN` }
-      )}
-      <section class="section" style="padding-top:0.75rem;">
-        <div class="section-header section-header-row">
-          <div class="stack-sm">
-            <div class="cluster">
-              <span class="badge badge-violet">${escapeHtml(cls.name)}</span>
-              <span class="badge badge-indigo">${escapeHtml(subjectName)}</span>
-            </div>
-            <h1>${escapeHtml(title)}</h1>
-            <p class="muted">${all.length} sujet${all.length > 1 ? 's' : ''} · sessions ${escapeHtml(yearsRange(all))}</p>
-          </div>
-          <a href="#/examen-blanc" class="btn btn-outline btn-sm">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
-        </div>
-
+    <div class="cl-page">
+      <header class="cl-head">
+        <a class="cl-eyebrow" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subjectId)}">${escapeHtml(cls.name)} · ${escapeHtml(subjectName)}</a>
+        <h1 class="cl-h1">${escapeHtml(title)}</h1>
+        <p class="cl-intro">${all.length} sujet${all.length > 1 ? 's' : ''} · sessions ${escapeHtml(yearsRange(all))}</p>
+        <a href="#/examen-blanc" class="cl-cta">${renderIcon('play', { size: 16 })}<span>Examen blanc</span></a>
+      </header>
+      <div class="cl-wrap">
         ${
           showSeries
-            ? `<div class="ar-filter-row" style="margin-bottom:1rem;">
+            ? `<div class="ar-filter-row">
                 <span class="ar-filter-label">Série :</span>
                 <div class="ar-filter-pills" role="group" aria-label="Filtrer par série du Baccalauréat">
                   <button type="button" class="ar-filter-pill ${!seriesFilter ? 'is-active' : ''}" data-annale-series="">Toutes</button>
@@ -217,14 +192,16 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
               </div>`
             : ''
         }
-
-        ${
-          shown.length
-            ? `<div class="cv-grid">${cards}</div>`
-            : `<div class="card"><p class="muted">Aucune annale de ${escapeHtml(subjectName)} pour le moment.</p>
-                <a href="#/classe/${encodeURIComponent(cls.id)}/annales" class="btn btn-outline btn-sm" style="align-self:flex-start;">Toutes les matières</a></div>`
-        }
-      </section>
+        <div>
+          <div class="cl-sec-head"><h2 class="cl-h2">Sujets</h2><span class="cl-count">${shown.length} sujet${shown.length > 1 ? 's' : ''}</span></div>
+          ${
+            shown.length
+              ? `<div class="cl-list">${cards}</div>`
+              : `<div class="cl-empty"><p>Aucune annale de ${escapeHtml(subjectName)} pour le moment.</p>
+                  <a href="#/classe/${encodeURIComponent(cls.id)}/annales" class="cl-cta cl-cta--dark">Toutes les matières</a></div>`
+          }
+        </div>
+      </div>
     </div>`;
 }
 

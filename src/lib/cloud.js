@@ -5,6 +5,7 @@
  */
 
 import { API_BASE, apiFetch, hasSessionHint, onSessionExpired, refreshSession } from './apiClient.js';
+import { clearCorrectionsCache } from './corriges.js';
 
 let initPromise = null;
 let reachable = false;
@@ -84,6 +85,7 @@ function expireSession() {
   if (!currentUser) return;
   currentUser = null;
   cachedActivePass = null;
+  clearCorrectionsCache();
   notify('SIGNED_OUT');
 }
 
@@ -249,6 +251,7 @@ export async function signOutCloud() {
   await apiFetch('/api/auth/logout', { method: 'POST', body: {} });
   currentUser = null;
   cachedActivePass = null;
+  clearCorrectionsCache();
   notify('SIGNED_OUT');
   return { ok: true };
 }

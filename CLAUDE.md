@@ -33,6 +33,14 @@ Les cours, fiches mémo et un quiz par chapitre sont gratuits. Le **Pass Daraji*
 
 Piège : modifier un JSON de `generated/` ne change rien dans l'app tant que `index.js` n'est pas reconstruit. `enrich-from-curriculum.mjs` et `extract-chapitre.mjs` le reconstruisent à chaque exécution (même en cas d'échec), ce qui produit un énorme diff ; `normalize-existing-chapters.mjs` ne le reconstruit pas. Le rendu des champs enrichis passe par `adapter.js` → `lessonView.js` / `pedagogicalBox.js` ; un nouveau champ de schéma doit être ajouté aux trois.
 
+### Annales : sources et corrigés payants
+
+Les sources complètes (corrigés compris) sont `src/data/annales.source.js` et `src/data/annales/{bfem,bac}/` ; `vercel.json` les redirige, elles ne sont pas servies. L'app importe `src/data/annales.js`, qui réexporte `annales-publiques.generated.js` : les épreuves gratuites (`isFree`) y sont entières, celles qui sont payantes n'ont plus leurs corrigés (`corrigesServeur: true`). Ces corrigés sont des JSON de `frontend/src/lib/server/corriges/annales/`, servis par `GET /api/daraji/corriges/annale/:id` après vérification du Pass ou du rôle admin (`src/lib/corriges.js` côté Daraji). **Après toute modification d'un fichier d'annales, relancer `node scripts/split-annales-corriges.mjs`** (`--check` pour vérifier). Les aides pures (`normalizeSubjectKey`…) sont dans `src/data/annales/helpers.js`.
+
+### Référencement (SEO)
+
+Le routeur par hash n'est pas indexable par Google : `node scripts/generate-seo.mjs` génère donc des pages statiques `cours/<classe>/<matiere>/<leçon>/index.html` (titre, description, JSON-LD, fil d'Ariane, lien vers l'app), `sitemap.xml` et `robots.txt` (domaine : `SITE_URL`, défaut `https://daradjisn.com`). Ces fichiers sont versionnés : **relancer le script après tout ajout ou renommage de leçon**. `src/utils/seo.js` met à jour titre, description et canonical selon la route de l'app.
+
 ### Génération de contenu (scripts/, Node ESM, clé `GEMINI_API_KEY` dans `.env`)
 
 ```bash

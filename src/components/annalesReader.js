@@ -6,12 +6,14 @@
  * - Zone D : Partie 2 — Corrigé détaillé avec verrouillage anti-spoil + passAccess.js + Mode Admin 100 % déverrouillé
  */
 import { ANNALES_PAPERS } from '../data/annales.js';
-import { getAdjacentAnnales, normalizeSubjectKey } from '../data/annales/index.js';
+import { getAdjacentAnnales, normalizeSubjectKey } from '../data/annales/helpers.js';
 import { renderBreadcrumb, bindBreadcrumbShare } from './breadcrumb.js';
 import { renderIcon } from './icons.js';
 import { showToast } from './toast.js';
 import { hasActivePass, isAdminBypassActive } from '../lib/passAccess.js';
 import { openPassPaywallModal } from './passPaywallModal.js';
+import { openAuthModal } from './authModal.js';
+import { loadAnnaleCorrections, needsServerCorrections, getCachedCorrections, withCorrections } from '../lib/corriges.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
 
@@ -839,8 +841,12 @@ export function renderAnnalesReader(rawPaperId) {
                           <iframe class="ar-pdf-iframe" src="${escapeHtml(paper.correctionPdfUrl)}#view=FitH" title="Corrigé officiel PDF — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
                         </div>
                       </div>`
-                    : `<div class="ar-solutions-stack">
-                        ${(paper.exercises || []).map((ex, idx) => renderCorrectionExerciseBlock(paper, ex, idx)).join('')}
+                    : needsServerCorrections(paper) && !getCachedCorrections(paper.id)
+                      ? `<div class="ar-corr-loading" id="ar-corr-loading" data-ar-corr-load="${escapeHtml(paper.id)}" role="status" aria-live="polite">
+                          <p class="muted">Chargement du corrigé…</p>
+                        </div>`
+                      : `<div class="ar-solutions-stack">
+                        ${(withCorrections(paper).exercises || []).map((ex, idx) => renderCorrectionExerciseBlock(paper, ex, idx)).join('')}
                       </div>`
                   : `<div class="ar-locked-card" id="ar-locked-card">
                     <div class="ar-locked-blur" aria-hidden="true">
@@ -1028,6 +1034,45 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     const durShort = formatChrono(totalSec).slice(0, 5).replace(':', 'h');
     if (chronoLabel) chronoLabel.textContent = `Mode Examen (${durShort})`;
   });
+
+  // Corrigé d'une épreuve payante : lu sur le serveur, qui vérifie le Pass.
+  const corrLoading = root.querySelector('[data-ar-corr-load]');
+  if (corrLoading) {
+    const id = corrLoading.dataset.arCorrLoad;
+    const showMessage = (html) => {
+      corrLoading.innerHTML = html;
+    };
+    const run = () => {
+      showMessage('<p class="muted">Chargement du corrigé…</p>');
+      loadAnnaleCorrections(id).then((outcome) => {
+        if (!corrLoading.isConnected) return;
+        if (outcome === 'ok') {
+          renderApp();
+        } else if (outcome === 'login') {
+          showMessage(
+            '<p><strong>Connecte-toi pour voir le corrigé.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-corr-login>Se connecter</button>'
+          );
+          corrLoading.querySelector('[data-ar-corr-login]')?.addEventListener('click', () => openAuthModal());
+        } else if (outcome === 'pass') {
+          showMessage(
+            '<p><strong>Ce corrigé est réservé au Pass Daraji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-corr-pass>Découvrir le Pass</button>'
+          );
+          corrLoading.querySelector('[data-ar-corr-pass]')?.addEventListener('click', () =>
+            openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' })
+          );
+          openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
+        } else if (outcome === 'missing') {
+          showMessage('<p class="muted">Le corrigé de cette épreuve n’est pas disponible.</p>');
+        } else {
+          showMessage(
+            '<p class="muted">Impossible de charger le corrigé (connexion requise).</p><button type="button" class="btn btn-outline btn-sm" data-ar-corr-retry>Réessayer</button>'
+          );
+          corrLoading.querySelector('[data-ar-corr-retry]')?.addEventListener('click', run);
+        }
+      });
+    };
+    run();
+  }
 
   // Déblocage du corrigé (gratuit/Pass Daraji)
   const unlockBtn = root.querySelector('#ar-unlock-btn');
