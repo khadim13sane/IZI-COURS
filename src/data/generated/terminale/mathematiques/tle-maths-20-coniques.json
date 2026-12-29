@@ -292,6 +292,18 @@
         "Par définition foyer-directrice de la parabole ($e = 1$, directrice $x = -\\frac{p}{2}$) : $FM_0 = d(M_0, D) = x_0 + \\frac{p}{2} = FK$. Le triangle $FKM_0$ est donc isocèle en $F$ (principe des antennes paraboliques !)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Antenne parabolique : où placer le récepteur ?",
+      "enonce": "Une antenne parabolique de réception télévisée, installée sur un toit à Dakar, a pour section méridienne une parabole de sommet $O$ et d'axe $(Oy)$. Son ouverture est de $1{,}2\\text{ m}$ de diamètre et sa profondeur de $0{,}15\\text{ m}$. Dans un repère orthonormé d'unité $1\\text{ m}$, la parabole a pour équation $x^2 = 4py$.\n1) Déterminer $p$ à l'aide des dimensions de l'antenne.\n2) En déduire les coordonnées du foyer $F$ et l'équation de la directrice.\n3) À quelle distance du fond de l'antenne faut-il placer le récepteur et pourquoi à cet endroit ?",
+      "corrige_etapes": [
+        "1) Le bord de l'antenne est le point $(0{,}6\\,;\\,0{,}15)$ (demi-ouverture $0{,}6\\text{ m}$, profondeur $0{,}15\\text{ m}$). Donc $0{,}6^2 = 4p \\times 0{,}15$, soit $0{,}36 = 0{,}6\\,p$ et $p = 0{,}6$. La parabole a pour équation $x^2 = 2{,}4\\,y$.",
+        "2) Pour $x^2 = 4py$, le foyer est $F(0\\,;\\,p) = F(0\\,;\\,0{,}6)$ et la directrice a pour équation $y = -p$, soit $y = -0{,}6$. L'excentricité vaut $e = 1$.",
+        "3) Le récepteur doit être placé au foyer $F$, à $0{,}60\\text{ m}$ du sommet (le fond) de l'antenne, mesuré le long de l'axe. Toute onde arrivant parallèlement à l'axe se réfléchit sur la parabole en passant par le foyer : c'est la propriété focale de la parabole."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

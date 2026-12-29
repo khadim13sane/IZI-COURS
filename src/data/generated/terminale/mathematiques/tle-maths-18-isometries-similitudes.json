@@ -295,6 +295,18 @@
         "Point fixe $\\omega = x + iy$ : $x + iy = (1 + i)(x - iy) + 2 = (x + y + 2) + i(x - y) \\iff \\begin{cases} y + 2 = 0 \\\\ x - 2y = 0 \\end{cases} \\iff y = -2$ et $x = -4$, donc centre $\\Omega(-4 ; -2)$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Frise d'un motif de pagne : symétrie glissée",
+      "enonce": "Une frise décorative de pagne est obtenue en répétant un motif. Dans le plan complexe, on appelle $s$ la transformation qui, au point $M(z)$, associe $M'(z')$ avec $z' = \\bar{z} + 2$, et on place le premier motif au point $M_0$ d'affixe $z_0 = 1 + i$.\n1) Calculer les affixes de $M_1 = s(M_0)$ et $M_2 = s(M_1)$.\n2) Montrer que $s$ est une symétrie glissée dont on précisera l'axe et le vecteur.\n3) Déterminer la nature de $s \\circ s$. En déduire l'affixe de $M_{10}$.",
+      "corrige_etapes": [
+        "1) $z_1 = \\overline{1 + i} + 2 = 1 - i + 2 = 3 - i$ et $z_2 = \\overline{3 - i} + 2 = 3 + i + 2 = 5 + i$.",
+        "2) $z \\mapsto \\bar{z}$ est la réflexion d'axe $(Ox)$, et $z \\mapsto z + 2$ est la translation de vecteur $2\\vec{u}$ parallèle à cet axe. $s$ est donc la composée de la réflexion d'axe $(Ox)$ et de la translation de vecteur $2\\vec{u}$ : une symétrie glissée d'axe $(Ox)$ et de vecteur $2\\vec{u}$. Elle n'a aucun point invariant.",
+        "3) $s(s(z)) = \\overline{\\bar{z} + 2} + 2 = z + 2 + 2 = z + 4$ : $s \\circ s$ est la translation de vecteur $4\\vec{u}$ (le carré d'une symétrie glissée est une translation). Donc $z_{10} = z_0 + 5 \\times 4 = 21 + i$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

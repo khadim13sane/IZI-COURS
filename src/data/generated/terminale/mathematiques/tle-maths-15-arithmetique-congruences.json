@@ -281,6 +281,18 @@
         "Si $n$ est impair : $1 + (-1)^n = 0$, donc $2^n + 3^n \\equiv 0 \\pmod 5$. Si $n$ est pair : $2^n(2) = 2^{n+1} \\not\\equiv 0 \\pmod 5$. Les solutions sont exactement tous les entiers naturels IMPAIRS."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Quel jour de la semaine sera le 4 avril 2060 ?",
+      "enonce": "Le Sénégal est devenu indépendant le lundi $4$ avril $1960$. On numérote les jours de la semaine modulo $7$ : lundi $\\equiv 0$, mardi $\\equiv 1$, ..., dimanche $\\equiv 6 \\pmod 7$.\n1) Un jour d'une certaine date tombe un jour $j$ (modulo $7$). Quel jour tombera la même date $N$ jours plus tard ?\n2) Entre le $4$ avril $1960$ et le $4$ avril $2060$, il y a $100$ années dont $25$ jours supplémentaires de $29$ février. Calculer le nombre $N$ de jours écoulés et son reste dans la division euclidienne par $7$.\n3) En déduire le jour de la semaine du $4$ avril $2060$.",
+      "corrige_etapes": [
+        "1) Si la date tombe le jour $j$, elle tombera $N$ jours plus tard le jour $j + N$ modulo $7$, c'est-à-dire le jour dont le numéro est le reste de la division euclidienne de $j + N$ par $7$.",
+        "2) $N = 100 \\times 365 + 25 = 36\\,525$ jours. Comme $36\\,525 = 7 \\times 5\\,217 + 6$, on a $N \\equiv 6 \\pmod 7$ (on peut aussi écrire $365 = 7 \\times 52 + 1$ donc $365 \\equiv 1$, puis $36\\,500 + 25 \\equiv 100 + 25 = 125 \\equiv 6 \\pmod 7$).",
+        "3) Le $4$ avril $1960$ est un lundi, numéro $0$. Le $4$ avril $2060$ correspond donc au numéro $0 + 6 \\equiv 6 \\pmod 7$ : c'est un dimanche."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

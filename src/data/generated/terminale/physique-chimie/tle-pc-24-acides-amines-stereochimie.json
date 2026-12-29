@@ -279,6 +279,18 @@
         "$M(\\text{Ala—Val}) = 89 + 117 - 18 = 188\\text{ g}\\cdot\\text{mol}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'alanine des protéines du niébé",
+      "enonce": "Le niébé et l'arachide, aliments de base au Sénégal, sont riches en protéines, formées d'acides $\\alpha$-aminés. On étudie l'alanine $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$, de $\\text{p}K_{a1} = 2{,}3$ (couple $-\\text{COOH}/-\\text{COO}^-$) et $\\text{p}K_{a2} = 9{,}7$ (couple $-\\text{NH}_3^+/-\\text{NH}_2$). Données : $M(\\text{glycine}) = 75\\text{ g.mol}^{-1}$, $M(\\text{alanine}) = 89\\text{ g.mol}^{-1}$.\n1) L'alanine est-elle chirale ? Justifier et représenter les deux énantiomères en projection de Fischer.\n2) Écrire la formule de l'ion dipolaire (amphion) et calculer le $\\text{pH}$ isoélectrique.\n3) Écrire la formation du dipeptide glycyl-alanine à partir de la glycine et de l'alanine et calculer sa masse molaire.",
+      "corrige_etapes": [
+        "1) L'atome de carbone $\\alpha$ est lié à quatre groupes différents : $-\\text{NH}_2$, $-\\text{COOH}$, $-\\text{CH}_3$ et $-\\text{H}$. C'est un carbone asymétrique : l'alanine est chirale et existe sous deux énantiomères, $\\text{D}$ et $\\text{L}$, images l'un de l'autre dans un miroir, avec $-\\text{COOH}$ en haut de la projection de Fischer et $-\\text{NH}_2$ à droite ($\\text{D}$) ou à gauche ($\\text{L}$).",
+        "2) L'amphion est $\\text{CH}_3-\\text{CH}(\\text{NH}_3^+)-\\text{COO}^-$. Au point isoélectrique, la molécule est globalement neutre : $\\text{pH}_i = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2} = \\frac{2{,}3 + 9{,}7}{2} = 6{,}0$.",
+        "3) La liaison peptidique se forme entre le groupe $-\\text{COOH}$ de la glycine et le groupe $-\\text{NH}_2$ de l'alanine, avec élimination d'eau : $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{COOH} \\longrightarrow \\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH} + \\text{H}_2\\text{O}$. $M = 75 + 89 - 18 = 146\\text{ g.mol}^{-1}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

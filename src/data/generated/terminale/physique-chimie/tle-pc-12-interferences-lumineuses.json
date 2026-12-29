@@ -262,6 +262,18 @@
         "4) Application numérique : $i' = \\dfrac{1{,}2}{4/3} = 1{,}2 \\times \\dfrac{3}{4} = 0{,}90\\text{ mm}$. Conclusion : les franges d’interférence se resserrent dans l’eau."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Fentes d'Young avec un pointeur laser",
+      "enonce": "Lors d'un TP au lycée de Mbour, des élèves éclairent un dispositif de fentes d'Young, distantes de $a = 0{,}50\\text{ mm}$, avec un pointeur laser de longueur d'onde $\\lambda = 650\\text{ nm}$. L'écran est placé à $D = 2{,}0\\text{ m}$ du plan des fentes.\n1) Exprimer et calculer l'interfrange $i$.\n2) À quelle distance de la frange centrale se trouve la quatrième frange brillante ?\n3) On remplace le laser par un laser vert de longueur d'onde $532\\text{ nm}$. Comment varie l'interfrange ? Calculer sa nouvelle valeur.",
+      "corrige_etapes": [
+        "1) $i = \\frac{\\lambda D}{a} = \\frac{650 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} = 2{,}6 \\times 10^{-3}\\text{ m} = 2{,}6\\text{ mm}$.",
+        "2) La $k$-ième frange brillante est en $x_k = k\\,i$ ; pour $k = 4$ : $x_4 = 4 \\times 2{,}6 = 10{,}4\\text{ mm}$.",
+        "3) $i$ est proportionnel à $\\lambda$ : il diminue. $i' = \\frac{532 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} \\approx 2{,}1\\text{ mm}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

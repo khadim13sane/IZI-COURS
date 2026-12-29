@@ -278,6 +278,18 @@
         "Point de contact $H = \\Omega + t\\vec{n}$ : $2(2 + 2t) + 2(-1 + 2t) - (3 - t) + 10 = 0 \\implies 9t + 9 = 0 \\implies t = -1$, d’où $H(0 ; -3 ; 4)$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Trois balises dans la zone portuaire de Dakar",
+      "enonce": "L'espace est muni d'un repère orthonormé $(O\\,;\\,\\vec{i}, \\vec{j}, \\vec{k})$ (unité : $100\\text{ m}$). Trois balises du port de Dakar sont placées en $A(0\\,;\\,0\\,;\\,0)$, $B(4\\,;\\,0\\,;\\,2)$ et $C(0\\,;\\,6\\,;\\,4)$.\n1) Déterminer les coordonnées du barycentre $G$ de $(A, 1)$, $(B, 2)$ et $(C, 1)$ et calculer $AG$.\n2) Calculer $\\vec{AB} \\wedge \\vec{AC}$ et en déduire l'aire du triangle $ABC$.\n3) Déterminer une équation cartésienne du plan $(ABC)$ et la distance du point $D(5\\,;\\,5\\,;\\,5)$ à ce plan.",
+      "corrige_etapes": [
+        "1) $G\\left(\\frac{0 + 2 \\times 4 + 0}{4}\\,;\\,\\frac{0 + 0 + 6}{4}\\,;\\,\\frac{0 + 2 \\times 2 + 4}{4}\\right) = G\\left(2\\,;\\,\\frac{3}{2}\\,;\\,2\\right)$ et $AG = \\sqrt{2^2 + \\left(\\frac{3}{2}\\right)^2 + 2^2} = \\sqrt{\\frac{41}{4}} = \\frac{\\sqrt{41}}{2} \\approx 3{,}20$.",
+        "2) $\\vec{AB} = (4\\,;\\,0\\,;\\,2)$ et $\\vec{AC} = (0\\,;\\,6\\,;\\,4)$ donc $\\vec{AB} \\wedge \\vec{AC} = (0 \\times 4 - 2 \\times 6\\,;\\,2 \\times 0 - 4 \\times 4\\,;\\,4 \\times 6 - 0 \\times 0) = (-12\\,;\\,-16\\,;\\,24)$. L'aire est $\\frac{1}{2}\\left\\|\\vec{AB} \\wedge \\vec{AC}\\right\\| = \\frac{1}{2}\\sqrt{144 + 256 + 576} = \\frac{\\sqrt{976}}{2} = 2\\sqrt{61} \\approx 15{,}6$.",
+        "3) Le vecteur $\\vec{n}(3\\,;\\,4\\,;\\,-6)$, colinéaire à $(-12\\,;\\,-16\\,;\\,24)$, est normal au plan ; comme $A$ est l'origine, $(ABC) : 3x + 4y - 6z = 0$. On vérifie $B : 12 - 12 = 0$ et $C : 24 - 24 = 0$. Alors $d(D, (ABC)) = \\frac{|15 + 20 - 30|}{\\sqrt{9 + 16 + 36}} = \\frac{5}{\\sqrt{61}} \\approx 0{,}64$, soit environ $64\\text{ m}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

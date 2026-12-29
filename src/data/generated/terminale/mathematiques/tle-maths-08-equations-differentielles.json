@@ -372,6 +372,18 @@
         "3) Solution générale : $y(x) = C_1 e^x + C_2 e^{2x} + \\cos x - 3\\sin x$. $y(0) = C_1 + C_2 + 1 = 1 \\implies C_1 + C_2 = 0$. $y'(0) = C_1 + 2C_2 - 3 = 0 \\implies C_1 + 2C_2 = 3$. Par soustraction : $C_2 = 3$ et $C_1 = -3$. Solution unique : $y(x) = -3e^x + 3e^{2x} + \\cos x - 3\\sin x$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Pollution d'un bassin de décantation",
+      "enonce": "Dans une zone industrielle de Dakar, un bassin de décantation reçoit des eaux usées. La concentration $y(t)$ d'un polluant, en $\\text{mg.L}^{-1}$, $t$ heures après le début du rejet, vérifie l'équation différentielle $(E) : y' + 0{,}5\\,y = 4$ avec $y(0) = 2$.\n1) Résoudre l'équation homogène associée, puis déterminer une solution particulière constante de $(E)$.\n2) En déduire la solution $y$ de $(E)$ vérifiant $y(0) = 2$.\n3) Calculer $\\lim_{t \\to +\\infty} y(t)$ et déterminer à quel instant la concentration atteint $6\\text{ mg.L}^{-1}$.",
+      "corrige_etapes": [
+        "1) L'équation homogène $y' + 0{,}5\\,y = 0$ a pour solutions $y(t) = K\\,e^{-0{,}5t}$ ($K \\in \\mathbb{R}$). La constante $y = c$ est solution de $(E)$ si $0{,}5\\,c = 4$, soit $c = 8$.",
+        "2) Les solutions de $(E)$ sont $y(t) = 8 + K\\,e^{-0{,}5t}$. La condition $y(0) = 2$ donne $8 + K = 2$, donc $K = -6$ et $y(t) = 8 - 6\\,e^{-0{,}5t}$.",
+        "3) Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} y(t) = 8\\text{ mg.L}^{-1}$ : le bassin se stabilise à cette concentration. Ensuite $y(t) = 6 \\iff e^{-0{,}5t} = \\frac{1}{3} \\iff t = 2\\ln 3 \\approx 2{,}2\\text{ h}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
