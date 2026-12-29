@@ -31,7 +31,9 @@ describe('GET /api/daraji/admin/stats', () => {
     prismaMock.teacherAssignment.count.mockResolvedValue(7);
     prismaMock.assignmentSubmission.count.mockResolvedValue(42);
     prismaMock.user.count.mockResolvedValue(120);
-    prismaMock.subscription.count.mockResolvedValue(9);
+    prismaMock.subscription.findMany.mockResolvedValue(
+      Array.from({ length: 9 }, (_, i) => ({ userId: `u${i}` })) as never,
+    );
     const res = await GET(req());
     expect(res.status).toBe(200);
     expect(await res.json()).toEqual({
@@ -42,8 +44,21 @@ describe('GET /api/daraji/admin/stats', () => {
       activePassCount: 9,
     });
     expect(prismaMock.featuredItem.count).toHaveBeenCalledWith({ where: { isActive: true } });
-    const passWhere = prismaMock.subscription.count.mock.calls[0]![0]!.where!;
-    expect(passWhere.status).toBe('ACTIVE');
-    expect(passWhere.currentPeriodEnd).toEqual({ gt: expect.any(Date) });
+  });
+
+  it('compte les Pass actifs comme la vue d’ensemble : élèves distincts, admins exclus', async () => {
+    prismaMock.featuredItem.count.mockResolvedValue(0);
+    prismaMock.teacherAssignment.count.mockResolvedValue(0);
+    prismaMock.assignmentSubmission.count.mockResolvedValue(0);
+    prismaMock.user.count.mockResolvedValue(0);
+    prismaMock.subscription.findMany.mockResolvedValue([] as never);
+    await GET(req());
+    const args = prismaMock.subscription.findMany.mock.calls[0]![0]!;
+    expect(args.where).toMatchObject({
+      status: 'ACTIVE',
+      currentPeriodEnd: { gt: expect.any(Date) },
+      user: { role: 'USER' },
+    });
+    expect(args.distinct).toEqual(['userId']);
   });
 });
