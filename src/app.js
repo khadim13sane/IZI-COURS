@@ -34,7 +34,14 @@ import {
 import { renderIcon } from './components/icons.js';
 import { renderBrandLogo } from './components/brandLogo.js';
 import { renderTrackerView, bindTrackerView } from './views/trackerView.js';
-import { renderAnnalesListView, renderAnnaleDetailView, bindAnnalesView } from './views/annalesView.js';
+import {
+  renderAnnalesHubView,
+  renderSubjectAnnalesView,
+  renderAnnaleDetailView,
+  bindAnnalesView,
+  classIdFromAnnalesParams,
+  subjectIdForAnnales
+} from './views/annalesView.js';
 import { resolveAnnaleId, getAnnaleClassId } from './components/annalesReader.js';
 import { renderMockExamView, bindMockExamView } from './views/mockExamView.js';
 import { renderChallengeView, bindChallengeView } from './views/challengeView.js';
@@ -224,13 +231,18 @@ function renderApp() {
   } else if (segments[0] === 'classe' && segments.length === 3 && segments[2] === 'annales') {
     const classId = segments[1];
     sidebarContext = { classId, subjectId: '', activeSection: 'annales' };
-    mainHtml = renderAnnalesListView({ lockedClassId: classId });
+    mainHtml = renderAnnalesHubView(store, classId);
     bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'classe' && segments.length === 3) {
     const [, classId, subjectId] = segments;
     sidebarContext = { classId, subjectId, activeSection: 'cours' };
     mainHtml = renderSubjectView(store, classId, subjectId);
     bindMain = (c) => bindSubjectView(c, store, classId, subjectId);
+  } else if (segments[0] === 'classe' && segments.length === 4 && segments[3] === 'annales') {
+    const [, classId, subjectId] = segments;
+    sidebarContext = { classId, subjectId, activeSection: 'annales' };
+    mainHtml = renderSubjectAnnalesView(store, classId, subjectId);
+    bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'classe' && segments.length >= 4) {
     const [, classId, subjectId, categoryId] = segments;
     sidebarContext = { classId, subjectId, activeSection: categoryId };
@@ -290,16 +302,17 @@ function renderApp() {
     mainHtml = renderAnnaleDetailView(paperId);
     bindMain = (c) => bindAnnalesView(c, renderApp, paperId);
   } else if (segments[0] === 'annales') {
-    const examParam = String(params.exam || '').toLowerCase();
-    const classParam = String(params.classe || '').toLowerCase();
-    const inferredClassId =
-      classParam === '3eme' || examParam === 'bfem'
-        ? '3eme'
-        : classParam === 'terminale' || examParam === 'bac' || examParam === 'baccalauréat' || examParam === 'baccalaureat'
-        ? 'terminale'
-        : store.getState().profile?.classId || '3eme';
-    sidebarContext = { classId: inferredClassId, subjectId: params.matiere || '', activeSection: 'annales' };
-    mainHtml = renderAnnalesListView();
+    // Anciens liens (?exam=BFEM&matiere=…) : on range l'annale par classe puis par matière.
+    const classId = classIdFromAnnalesParams(params);
+    if (classId && params.matiere) {
+      const subjectId = subjectIdForAnnales(store, classId, params.matiere);
+      window.history.replaceState(null, '', `#/classe/${encodeURIComponent(classId)}/${encodeURIComponent(subjectId)}/annales`);
+      sidebarContext = { classId, subjectId, activeSection: 'annales' };
+      mainHtml = renderSubjectAnnalesView(store, classId, subjectId);
+    } else {
+      sidebarContext = { classId: classId || store.getState().profile?.classId || '3eme', subjectId: '', activeSection: 'annales' };
+      mainHtml = renderAnnalesHubView(store, classId);
+    }
     bindMain = (c) => bindAnnalesView(c, renderApp, null);
   } else if (segments[0] === 'examen-blanc') {
     mainHtml = renderMockExamView(store, params);

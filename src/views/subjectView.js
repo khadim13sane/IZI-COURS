@@ -440,7 +440,7 @@ export function renderSubjectView(store, classId, subjectId) {
             ${
               cls.id === '3eme' || cls.id === 'terminale'
                 ? `<a
-                    href="#/annales?exam=${encodeURIComponent(cls.id === '3eme' ? 'BFEM' : 'Baccalauréat')}&matiere=${encodeURIComponent(subj.id)}"
+                    href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales"
                     class="btn btn-primary btn-sm"
                   >
                     ${renderIcon('books', { size: 15 })}
@@ -507,7 +507,7 @@ export function renderSubjectView(store, classId, subjectId) {
                   id: 'annales',
                   label: 'Annales',
                   tone: 'tone-night',
-                  href: `#/annales?exam=${encodeURIComponent(cls.id === '3eme' ? 'BFEM' : 'Baccalauréat')}&matiere=${encodeURIComponent(subj.id)}`,
+                  href: `#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}/annales`,
                   meta: cls.id === '3eme' ? 'BFEM corrigés' : 'BAC corrigés'
                 }]
               : []),

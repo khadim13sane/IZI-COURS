@@ -649,6 +649,7 @@ export function renderAnnalesReader(rawPaperId) {
     (paper.exam === 'BFEM'
       ? 'Sujet d’entraînement type BFEM · Corrigé DaradjiSN'
       : 'Sujet d’entraînement type BAC · Corrigé DaradjiSN');
+  const annalesBackHref = `#/classe/${encodeURIComponent(classId)}/${encodeURIComponent(subjectSlug === 'histoire-geo' ? 'histoire' : subjectSlug)}/annales`;
   const durationBtnLabel = formatChrono((paper.durationMinutes || 120) * 60).slice(0, 5).replace(':', 'h');
 
   return `
@@ -659,7 +660,7 @@ export function renderAnnalesReader(rawPaperId) {
             { label: 'Accueil', href: '#/' },
             { label: classLabel, href: `#/classe/${encodeURIComponent(classId)}` },
             { label: paper.subjectLabel, href: `#/classe/${encodeURIComponent(classId)}/${encodeURIComponent(subjectSlug)}` },
-            { label: 'Annales', href: '#/annales' },
+            { label: 'Annales', href: annalesBackHref },
             { label: `${paper.exam} ${paper.year}` }
           ],
           {
@@ -684,9 +685,9 @@ export function renderAnnalesReader(rawPaperId) {
         <!-- Zone A : Barre supérieure & outils de lecture (statique en haut du sujet) -->
         <div class="ar-sticky-bar" id="ar-sticky-bar">
           <div class="ar-session-nav">
-            <a href="#/annales" class="btn btn-outline btn-sm">
+            <a href="${annalesBackHref}" class="btn btn-outline btn-sm">
               ${renderIcon('arrowLeft', { size: 14 })}
-              <span>Retour au catalogue</span>
+              <span>Retour aux annales ${escapeHtml(paper.subjectLabel)}</span>
             </a>
             <div class="ar-session-arrows">
               ${
