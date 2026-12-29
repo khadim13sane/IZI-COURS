@@ -35,8 +35,13 @@ function renderOfficialPdfLinks(paper) {
   return `<div class="ar-pdf-meta-bar ar-pdf-links">
     <span><strong>Document officiel</strong> · Office du Bac (UCAD)</span>
     ${link(paper.subjectPdfUrl, 'Sujet officiel (PDF)')}
-    ${paper.correctionPdfUrl ? link(paper.correctionPdfUrl, 'Corrigé officiel (PDF)') : ''}
+    ${paper.correctionPdfUrl ? link(paper.correctionPdfUrl, `${correctionNoun(paper)} (PDF)`) : ''}
   </div>`;
+}
+
+/** Nom du document de correction : « Grille de correction officielle » quand l'Office ne publie qu'une grille (correctionKind: 'grille'). */
+function correctionNoun(paper) {
+  return paper.correctionKind === 'grille' ? 'Grille de correction officielle' : 'Corrigé officiel';
 }
 
 /** Corrigés PDF d'une annale officielle : liste `correctionPdfs` ([{ label, url }]) ou `correctionPdfUrl` seul. */
@@ -879,8 +884,8 @@ export function renderAnnalesReader(rawPaperId) {
             <div class="ar-part-banner ar-part-banner--solution">
               <span class="ar-part-num">2</span>
               <div>
-                <span class="ar-part-kicker">PARTIE 2 · ${isOfficialPdf ? 'CORRIGÉ OFFICIEL (PDF)' : 'CORRECTION DÉTAILLÉE'}</span>
-                <h2>${isOfficialPdf ? 'Corrigé officiel (PDF)' : 'Corrigé détaillé'} — ${escapeHtml(paper.exam)} ${paper.year}</h2>
+                <span class="ar-part-kicker">PARTIE 2 · ${isOfficialPdf ? (paper.correctionKind === 'grille' ? 'GRILLE DE CORRECTION (PDF)' : 'CORRIGÉ OFFICIEL (PDF)') : 'CORRECTION DÉTAILLÉE'}</span>
+                <h2>${isOfficialPdf ? `${correctionNoun(paper)} (PDF)` : 'Corrigé détaillé'} — ${escapeHtml(paper.exam)} ${paper.year}</h2>
               </div>
             </div>
 
@@ -896,14 +901,14 @@ export function renderAnnalesReader(rawPaperId) {
                         .map(
                           (pdf) => `<div class="ar-pdf-panel ar-pdf-panel--correction">
                         <div class="ar-pdf-meta-bar">
-                          <span>Corrigé officiel${pdf.label ? ` : ${escapeHtml(pdf.label)}` : ''} — ${escapeHtml(paper.sourceLabel || 'Source officielle : Office du Bac (UCAD)')}</span>
+                          <span>${correctionNoun(paper)}${pdf.label ? ` : ${escapeHtml(pdf.label)}` : ''} — ${escapeHtml(paper.sourceLabel || 'Source officielle : Office du Bac (UCAD)')}</span>
                           <a href="${escapeHtml(pdf.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                             ${renderIcon('download', { size: 14 })}
                             <span>Ouvrir le corrigé (PDF)</span>
                           </a>
                         </div>
                         <div class="ar-pdf-frame-wrap">
-                          <iframe class="ar-pdf-iframe" src="${escapeHtml(pdf.url)}#view=FitH" title="Corrigé officiel PDF${pdf.label ? ` (${escapeHtml(pdf.label)})` : ''} — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
+                          <iframe class="ar-pdf-iframe" src="${escapeHtml(pdf.url)}#view=FitH" title="${correctionNoun(paper)} PDF${pdf.label ? ` (${escapeHtml(pdf.label)})` : ''} — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
                         </div>
                       </div>`
                         )

@@ -159,7 +159,11 @@ export function renderSubjectAnnalesView(store, classId, subjectId) {
     const serie = paper.exam === 'Baccalauréat' && (paper.seriesCodes || []).length ? ` · Série ${(paper.seriesCodes || []).join(' · ')}` : '';
     let status;
     if (!official) status = 'Entraînement · non officiel';
-    else if (pdf || paper.subjectPdfUrl) status = paper.correctionPdfUrl || paper.correctionPdfs ? 'PDF officiel · sujet + corrigé' : 'PDF officiel · sujet';
+    else if (pdf || paper.subjectPdfUrl) {
+      const hasCorr = paper.correctionPdfUrl || paper.correctionPdfs;
+      const corr = paper.correctionKind === 'grille' ? 'grille de correction' : 'corrigé';
+      status = !paper.subjectPdfUrl && hasCorr ? `PDF officiel · ${corr} seul` : hasCorr ? `PDF officiel · sujet + ${corr}` : 'PDF officiel · sujet';
+    }
     else status = 'Sujet officiel';
     return `
         <a class="cl-row" href="#/annales/${encodeURIComponent(paper.id)}">
