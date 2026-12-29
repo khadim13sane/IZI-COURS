@@ -130,7 +130,7 @@ export function renderDashboardView(store) {
   const renewal = getPassRenewalInfo();
 
   const navItems = [
-    ['school', '#/app', 'Accueil', true],
+    ['school', '#/compte', 'Accueil', true],
     ['book', `#/classe/${encodeURIComponent(cls.id)}`, 'Cours'],
     [
       'checkSquare',
@@ -138,7 +138,8 @@ export function renderDashboardView(store) {
       'Quiz'
     ],
     ['books', annalesHref, 'Annales'],
-    ['star', '#/tarifs', 'Pass Daradji']
+    ['star', '#/tarifs', 'Pass Daradji'],
+    ['user', '#/compte?vue=parametres', 'Mon profil']
   ];
 
   const fullName = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || firstName;
@@ -159,7 +160,7 @@ export function renderDashboardView(store) {
             ? `<div class="dash-exam"><span>Examen visé</span><strong>${countdown.examName}</strong><b>${countdown.daysLeft}</b><span>jours restants</span></div>`
             : ''
         }
-        <a href="#/compte" class="dash-profile">
+        <a href="#/compte?vue=parametres" class="dash-profile">
           <span class="dash-avatar" aria-hidden="true">${escapeHtml((firstName || '?').charAt(0).toUpperCase())}</span>
           <span><strong>${escapeHtml(fullName)}</strong><small>${escapeHtml(cls.name)}</small></span>
         </a>
@@ -240,7 +241,7 @@ export function renderDashboardView(store) {
           <aside class="dash-side-col">
             ${
               weakest && weakest.percent < 100
-                ? `<section class="dash-tip"><span class="dash-kicker dash-kicker--gold">${renderIcon('lightbulb', { size: 16 })} Conseil du jour</span>
+                ? `<section class="dash-tip"><span class="dash-kicker dash-kicker--gold">${renderIcon('lightbulb', { size: 16 })} Conseil du prof</span>
                    <p>${escapeHtml(weakest.subj.name)} est ta matière la moins avancée (${weakest.percent}%). Passe 15 min par jour dessus cette semaine.</p></section>`
                 : ''
             }

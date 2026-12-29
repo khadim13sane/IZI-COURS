@@ -53,7 +53,6 @@ import { renderMethodoView, bindMethodoView } from './views/methodoView.js';
 import { registerOfflineWorker } from './utils/offline.js';
 import {
   initCloud,
-  getCurrentUser,
   onCloudAuthChange,
   refreshActiveSubscription,
   isCloudPassActive,
@@ -181,8 +180,7 @@ function renderApp() {
   currentClassId = segments[0] === 'classe' ? segments[1] : null;
   currentSubjectId = segments[0] === 'classe' && segments.length >= 3 ? segments[2] : null;
 
-  // Un élève connecté arrive directement sur son espace (tableau de bord), les visiteurs sur la page d'accueil publique.
-  const isLandingRoute = segments.length === 0 && !params.ancre && !getCurrentUser();
+  const isLandingRoute = segments.length === 0 && !params.ancre;
 
   if (isLandingRoute) {
     root.innerHTML = `
@@ -212,9 +210,6 @@ function renderApp() {
   if (segments[0] === 'tarifs' || segments[0] === 'pass') {
     mainHtml = renderPassView();
     bindMain = (c) => bindPassView(c);
-  } else if ((segments[0] === 'app' || segments.length === 0) && !params.ancre) {
-    mainHtml = renderDashboardView(store);
-    bindMain = () => {};
   } else if (segments.length === 0 || segments[0] === 'app') {
     const targetAncre = params.ancre || '';
     mainHtml = renderHomeView(store);
@@ -284,6 +279,10 @@ function renderApp() {
   } else if (segments[0] === 'recherche') {
     mainHtml = renderSearchView(store, params);
     bindMain = (c) => bindSearchView(c, navigate);
+  } else if (segments[0] === 'compte' && params.vue !== 'parametres') {
+    // Espace élève : tableau de bord. Les réglages (compte, synchronisation, hors ligne) restent dans ?vue=parametres.
+    mainHtml = renderDashboardView(store);
+    bindMain = () => {};
   } else if (segments[0] === 'compte') {
     mainHtml = renderAccountView(store);
     bindMain = (c) => bindAccountView(c, store, renderApp);
