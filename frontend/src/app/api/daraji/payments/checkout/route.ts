@@ -18,6 +18,7 @@ import { startMonerizCheckout } from '@/lib/server/daraji/moneriz-checkout';
 import { clientAppHome } from '@/lib/client-app';
 import { PLAN_IDS } from '@/lib/subscription-plans';
 import { getCheckoutPlan } from '@/lib/server/daraji/pricing';
+import { PROMO_MESSAGES, resolvePromo } from '@/lib/server/daraji/promo';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 import { RENEW_WINDOW_MS } from '@/lib/server/daraji/pass-activation';
@@ -25,6 +26,7 @@ import { RENEW_WINDOW_MS } from '@/lib/server/daraji/pass-activation';
 const Body = z.object({
   plan: z.enum(PLAN_IDS),
   returnUrl: z.string().max(500).optional(),
+  promoCode: z.string().max(40).optional(),
 });
 
 /**
@@ -125,12 +127,36 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     if (!user) return NextResponse.json({ error: 'Account not found' }, { status: 401 });
 
     // Prix et durée relus en base : le navigateur n'envoie que le nom de la formule.
-    const plan = await getCheckoutPlan(parsed.data.plan);
-    if (!plan) {
+    const basePlan = await getCheckoutPlan(parsed.data.plan);
+    if (!basePlan) {
       return NextResponse.json(
         { error: 'PLAN_UNAVAILABLE', message: 'Cette formule n’est plus proposée.' },
         { status: 409 },
       );
+    }
+
+    // Code promo : relu et recalculé ici. Un code refusé n'est jamais ignoré en silence :
+    // l'élève ne doit pas payer plein tarif en croyant avoir sa réduction.
+    let plan = basePlan;
+    let promo: { id: string; discountFcfa: number } | undefined;
+    if (parsed.data.promoCode?.trim()) {
+      const resolved = await resolvePromo({
+        code: parsed.data.promoCode,
+        baseAmount: basePlan.amountFcfa,
+        userId,
+      });
+      if (!resolved.ok) {
+        return NextResponse.json(
+          {
+            error: 'PROMO_INVALID',
+            reason: resolved.reason,
+            message: PROMO_MESSAGES[resolved.reason],
+          },
+          { status: 422 },
+        );
+      }
+      plan = { ...basePlan, amountFcfa: resolved.final };
+      promo = { id: resolved.promo.id, discountFcfa: resolved.discount };
     }
 
     if (mode) {
@@ -141,6 +167,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         mode,
         secret: monerizKey,
         returnUrl: paymentBaseUrl(parsed.data.returnUrl),
+        ...(promo ? { promo } : {}),
       });
       if (result.ok) return NextResponse.json({ checkoutUrl: result.checkoutUrl });
       return NextResponse.json(
@@ -159,6 +186,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         provider: 'moneroo',
         amountFcfa: plan.amountFcfa,
         durationDays: plan.days,
+        ...(promo ? { promoCodeId: promo.id, discountFcfa: promo.discountFcfa } : {}),
         currentPeriodStart: now,
         currentPeriodEnd: now,
       },

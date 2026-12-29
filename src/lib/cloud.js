@@ -503,6 +503,7 @@ const ADMIN_ERROR_MESSAGES = {
   EMAIL_NOT_CONFIGURED: 'L’envoi d’emails n’est pas configuré sur le serveur.',
   NOT_RETRYABLE: 'Seuls les emails abandonnés peuvent être relancés.',
   AUDIT_FAILED: 'L’export n’a pas pu être enregistré dans le journal : rien n’a été exporté.',
+  CODE_EXISTS: 'Ce code existe déjà.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -609,6 +610,21 @@ export async function fetchAdminAssistant() {
 /** Coupe ou rétablit l'Assistant pour tous les élèves (SUPERADMIN, journalisé). */
 export async function setAdminAssistantEnabled(enabled) {
   return adminResult(await apiFetch('/api/admin/assistant', { method: 'PATCH', body: { enabled: Boolean(enabled) } }));
+}
+
+export async function fetchAdminPromoCodes() {
+  return adminResult(await apiFetch('/api/admin/promo-codes'));
+}
+
+/** payload : { code, kind: 'PERCENT'|'FIXED', value, maxUses?, endsAt? } (SUPERADMIN, journalisé). */
+export async function createAdminPromoCode(payload) {
+  return adminResult(await apiFetch('/api/admin/promo-codes', { method: 'POST', body: payload }));
+}
+
+/** changes : { isActive?, maxUses?, endsAt? } (SUPERADMIN, journalisé). */
+export async function updateAdminPromoCode(id, changes) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(await apiFetch(`/api/admin/promo-codes/${encodeURIComponent(id)}`, { method: 'PATCH', body: changes }));
 }
 
 /** Journal des actions d'administration (lecture seule). days : 1 | 7 | 30. */
@@ -902,7 +918,8 @@ const CHECKOUT_ERROR_MESSAGES = {
   CHECKOUT_RESULT_UNKNOWN: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
   PAYMENT_PROCESSING: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
   INVALID_PLAN: 'Formule inconnue.',
-  PLAN_UNAVAILABLE: 'Cette formule n’est plus proposée. Recharge la page.'
+  PLAN_UNAVAILABLE: 'Cette formule n’est plus proposée. Recharge la page.',
+  PROMO_INVALID: 'Ce code promo n’est pas valable.'
 };
 
 /** Message en français pour un échec de startPassCheckout. */
@@ -910,6 +927,7 @@ export function passCheckoutMessage(error, result = {}) {
   if (error === 'SUBSCRIPTION_EXISTS' && result?.renewableFrom) {
     return `Ton Pass Daradji est encore actif. Tu pourras le renouveler à partir du ${formatPassDate(result.renewableFrom)}, sans perdre aucun jour.`;
   }
+  if (error === 'PROMO_INVALID' && result?.message) return result.message;
   return CHECKOUT_ERROR_MESSAGES[error] || 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.';
 }
 
@@ -918,14 +936,18 @@ export function passCheckoutMessage(error, result = {}) {
  * monthly / quarterly / annual des vues sont acceptées). Ne lève jamais.
  * @returns {Promise<{ ok: boolean, checkoutUrl?: string, error?: string }>}
  */
-export async function startPassCheckout(plan) {
+export async function startPassCheckout(plan, promoCode = '') {
   const planId = String(plan || '').toUpperCase();
   if (!PASS_PLANS.has(planId)) return { ok: false, error: 'INVALID_PLAN' };
   if (!currentUser) return { ok: false, error: 'NOT_SIGNED_IN' };
   const returnUrl = typeof window !== 'undefined' && window.location ? `${window.location.origin}/` : undefined;
   const res = await apiFetch('/api/daraji/payments/checkout', {
     method: 'POST',
-    body: returnUrl ? { plan: planId, returnUrl } : { plan: planId }
+    body: {
+      plan: planId,
+      ...(returnUrl ? { returnUrl } : {}),
+      ...(promoCode ? { promoCode: String(promoCode).trim() } : {})
+    }
   });
   if (res.ok && typeof res.data?.checkoutUrl === 'string' && /^https:\/\//.test(res.data.checkoutUrl)) {
     return { ok: true, checkoutUrl: res.data.checkoutUrl };
@@ -933,5 +955,29 @@ export async function startPassCheckout(plan) {
   if (res.status === 0) return { ok: false, error: 'OFFLINE' };
   if (res.status === 401) return { ok: false, error: 'NOT_SIGNED_IN' };
   const renewableFrom = typeof res.data?.renewableFrom === 'string' ? res.data.renewableFrom : undefined;
-  return { ok: false, error: res.data?.error || 'PAYMENT_INIT_FAILED', ...(renewableFrom ? { renewableFrom } : {}) };
+  const message = typeof res.data?.message === 'string' ? res.data.message : undefined;
+  return {
+    ok: false,
+    error: res.data?.error || 'PAYMENT_INIT_FAILED',
+    ...(renewableFrom ? { renewableFrom } : {}),
+    ...(res.data?.error === 'PROMO_INVALID' && message ? { message } : {})
+  };
+}
+
+/**
+ * Contrôle un code promo avant paiement (indicatif : le serveur recalcule au paiement).
+ * @returns {Promise<{ ok: boolean, valid?: boolean, code?: string, baseFcfa?: number, finalFcfa?: number, discountFcfa?: number, message?: string }>}
+ */
+export async function checkPromoCode(code, plan) {
+  const planId = String(plan || '').toUpperCase();
+  if (!PASS_PLANS.has(planId)) return { ok: false, message: 'Formule inconnue.' };
+  if (!currentUser) return { ok: false, error: 'NOT_SIGNED_IN', message: 'Connecte-toi pour utiliser un code promo.' };
+  const res = await apiFetch('/api/daraji/promo/check', { method: 'POST', body: { code: String(code || '').trim(), plan: planId } });
+  if (res.status === 0) return { ok: false, message: 'Pas de connexion internet. Réessaie.' };
+  if (res.status === 429) return { ok: false, message: 'Trop d’essais. Patiente une minute.' };
+  if (!res.ok) return { ok: false, message: 'Le code n’a pas pu être vérifié. Réessaie.' };
+  const d = res.data || {};
+  return d.valid === true
+    ? { ok: true, valid: true, code: d.code, baseFcfa: d.baseFcfa, finalFcfa: d.finalFcfa, discountFcfa: d.discountFcfa }
+    : { ok: true, valid: false, message: typeof d.message === 'string' ? d.message : 'Ce code n’est pas valable.' };
 }
