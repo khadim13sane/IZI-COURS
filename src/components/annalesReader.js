@@ -26,6 +26,12 @@ const ANNALE_ID_ALIASES = {
   'bac-anglais-2025-officiel': 'bac-l-anglais-2025-office-du-bac'
 };
 
+/** Corrigés PDF d'une annale officielle : liste `correctionPdfs` ([{ label, url }]) ou `correctionPdfUrl` seul. */
+function correctionPdfList(paper) {
+  if (Array.isArray(paper.correctionPdfs) && paper.correctionPdfs.length) return paper.correctionPdfs;
+  return paper.correctionPdfUrl ? [{ label: '', url: paper.correctionPdfUrl }] : [];
+}
+
 export function resolveAnnaleId(paperId) {
   return ANNALE_ID_ALIASES[paperId] || paperId;
 }
@@ -829,18 +835,22 @@ export function renderAnnalesReader(rawPaperId) {
                   </div>`
                 : showCorrection
                   ? isOfficialPdf
-                    ? `<div class="ar-pdf-panel ar-pdf-panel--correction">
+                    ? correctionPdfList(paper)
+                        .map(
+                          (pdf) => `<div class="ar-pdf-panel ar-pdf-panel--correction">
                         <div class="ar-pdf-meta-bar">
-                          <span>Corrigé officiel — ${escapeHtml(paper.sourceLabel || 'Source officielle : Office du Bac (UCAD)')}</span>
-                          <a href="${escapeHtml(paper.correctionPdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                          <span>Corrigé officiel${pdf.label ? ` : ${escapeHtml(pdf.label)}` : ''} — ${escapeHtml(paper.sourceLabel || 'Source officielle : Office du Bac (UCAD)')}</span>
+                          <a href="${escapeHtml(pdf.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                             ${renderIcon('download', { size: 14 })}
                             <span>Ouvrir le corrigé (PDF)</span>
                           </a>
                         </div>
                         <div class="ar-pdf-frame-wrap">
-                          <iframe class="ar-pdf-iframe" src="${escapeHtml(paper.correctionPdfUrl)}#view=FitH" title="Corrigé officiel PDF — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
+                          <iframe class="ar-pdf-iframe" src="${escapeHtml(pdf.url)}#view=FitH" title="Corrigé officiel PDF${pdf.label ? ` (${escapeHtml(pdf.label)})` : ''} — ${escapeHtml(paper.title)}" loading="lazy"></iframe>
                         </div>
                       </div>`
+                        )
+                        .join('')
                     : needsServerCorrections(paper) && !getCachedCorrections(paper.id)
                       ? `<div class="ar-corr-loading" id="ar-corr-loading" data-ar-corr-load="${escapeHtml(paper.id)}" role="status" aria-live="polite">
                           <p class="muted">Chargement du corrigé…</p>

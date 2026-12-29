@@ -20124,7 +20124,7 @@ export const ANNALES_PAPERS = [
   ],
   "year": 2023,
   "sessionLabel": "Session normale de juillet · 1er groupe",
-  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
   "title": "BAC 2023 — Français L · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
   "durationLabel": "Épreuve 1er groupe",
@@ -20135,7 +20135,21 @@ export const ANNALES_PAPERS = [
   "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
   "description": "Épreuve officielle PDF de Français (série L, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/FRANCAIS-L.pdf",
-  "correctionPdfUrl": null,
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/VF-Corrige_L-Dissertation.pdf",
+  "correctionPdfs": [
+   {
+    "label": "Dissertation littéraire",
+    "url": "https://officedubac.sn/wp-content/uploads/2025/02/VF-Corrige_L-Dissertation.pdf"
+   },
+   {
+    "label": "Résumé suivi de discussion",
+    "url": "https://officedubac.sn/wp-content/uploads/2025/02/VF-Corrige_-L-Resume-suivi-de-discussion.pdf"
+   },
+   {
+    "label": "Commentaire suivi et composé",
+    "url": "https://officedubac.sn/wp-content/uploads/2025/02/VF-Grille_Corrige_Commentaires.pdf"
+   }
+  ],
   "exercises": [],
   "typeEpreuve": "lettres_sh",
   "coefficient": 6
@@ -20367,7 +20381,7 @@ export const ANNALES_PAPERS = [
   ],
   "year": 2023,
   "sessionLabel": "Session normale de juillet · 1er groupe",
-  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
   "title": "BAC 2023 — Mathématiques S1 · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
   "durationLabel": "Épreuve 1er groupe",
@@ -20378,7 +20392,7 @@ export const ANNALES_PAPERS = [
   "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
   "description": "Épreuve officielle PDF de Mathématiques (série S1, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/EPREUVE-MATH-S1S3.pdf",
-  "correctionPdfUrl": null,
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/Corrige_MATHS-S1S3-G1.pdf",
   "exercises": [],
   "typeEpreuve": "sciences",
   "coefficient": 5
@@ -20547,7 +20561,7 @@ export const ANNALES_PAPERS = [
   ],
   "year": 2023,
   "sessionLabel": "Session normale de juillet · 1er groupe",
-  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
   "title": "BAC 2023 — SVT S1/S1A · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
   "durationLabel": "Épreuve 1er groupe",
@@ -20558,7 +20572,7 @@ export const ANNALES_PAPERS = [
   "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
   "description": "Épreuve officielle PDF de SVT (série S1/S1A, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/SVT-S1S1A.pdf",
-  "correctionPdfUrl": null,
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/CORRIGE-SVT-S1-1ER-GR-2023.pdf",
   "exercises": [],
   "typeEpreuve": "svt",
   "coefficient": 6
@@ -20577,7 +20591,7 @@ export const ANNALES_PAPERS = [
   ],
   "year": 2023,
   "sessionLabel": "Session normale de juillet · 1er groupe",
-  "statusLabel": "PDF officiel Office du Bac · Sujet",
+  "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
   "title": "BAC 2023 — SVT S2/S2A · 1er groupe (PDF officiel)",
   "durationMinutes": 240,
   "durationLabel": "Épreuve 1er groupe",
@@ -20588,7 +20602,7 @@ export const ANNALES_PAPERS = [
   "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2023, 1er groupe.",
   "description": "Épreuve officielle PDF de SVT (série S2/S2A, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/SVT-S2S2A.pdf",
-  "correctionPdfUrl": null,
+  "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/CORRIGE-SVT-S2-1ER-2023.pdf",
   "exercises": [],
   "typeEpreuve": "svt",
   "coefficient": 6
