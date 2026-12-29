@@ -655,6 +655,11 @@ export async function updateAdminReport(id, changes) {
 }
 
 /** Paiements et revenus. status : PAID | PENDING | FAILED | CANCELED | ACTIVE | EXPIRED ; days : 7 | 30 | 90. */
+/** Vue d'ensemble de l'administration. period : 7d | 30d | 90d | 12m. */
+export async function fetchAdminOverview(period = '30d') {
+  return adminResult(await apiFetch(`/api/admin/overview${adminQuery({ period })}`));
+}
+
 export async function fetchAdminPayments({ cursor, status, plan, days } = {}) {
   return adminResult(await apiFetch(`/api/admin/payments${adminQuery({ cursor, status, plan, days })}`));
 }

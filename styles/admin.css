@@ -1,0 +1,155 @@
+/* Administration : coque à barre latérale (maquette DaradjiSN). Préfixe adm-.
+   Couleurs via les jetons de tokens.css pour suivre le mode sombre. */
+
+.adm-section {
+  padding-top: 0.75rem;
+}
+
+.adm-shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+/* Barre latérale */
+.adm-nav {
+  flex: 0 0 230px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.6rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--indigo-100);
+  border-radius: var(--radius-lg);
+  box-sizing: border-box;
+}
+
+.adm-nav-btn {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--indigo-900);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.adm-nav-btn:hover {
+  background: var(--violet-50);
+}
+
+.adm-nav-btn.is-active {
+  background: var(--surface-ink);
+  color: #ffffff;
+}
+
+.adm-nav-btn:focus-visible,
+.adm-subtab:focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 2px;
+}
+
+/* Colonne principale */
+.adm-main {
+  flex: 999 1 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.adm-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+}
+
+.adm-head h1 {
+  margin: 0.3rem 0 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.adm-head p {
+  margin: 0.3rem 0 0;
+}
+
+.adm-crumb {
+  color: var(--violet-700);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.adm-statsbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  padding: 0.7rem 1rem;
+  background: var(--bg-lavender-soft);
+  border-radius: var(--radius-lg);
+  font-size: 0.86rem;
+}
+
+/* Sous-onglets */
+.adm-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--indigo-100);
+}
+
+.adm-subtab {
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border: 2px solid var(--indigo-200);
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  color: var(--indigo-900);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.adm-subtab:hover {
+  background: var(--violet-50);
+}
+
+.adm-subtab.is-active {
+  background: var(--surface-ink);
+  border-color: var(--surface-ink);
+  color: #ffffff;
+}
+
+/* Mobile : la barre devient une rangée qui défile */
+@media (max-width: 760px) {
+  .adm-nav {
+    flex: 1 1 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0.4rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .adm-nav-btn {
+    flex: none;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adm-nav-btn,
+  .adm-subtab {
+    transition: none;
+  }
+}
