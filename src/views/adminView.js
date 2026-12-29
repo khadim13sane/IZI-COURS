@@ -8,6 +8,8 @@ import {
   fetchAdminUser,
   fetchAdminPayments,
   fetchAdminReports,
+  fetchAdminAssistant,
+  setAdminAssistantEnabled,
   updateAdminReport,
   downloadAdminPaymentsCsv,
   setAdminUserStatus,
@@ -32,7 +34,7 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'emails']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'assistant', 'emails']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
@@ -182,6 +184,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'assistant' ? 'is-active' : ''}" data-admin-tab="assistant">Assistant</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
 
@@ -719,6 +722,46 @@ function renderReportsPanel(items) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
+const AI_PROVIDER_LABELS = { gemini: 'Gemini', openai: 'OpenAI' };
+
+function renderAssistantPanel(data) {
+  const card = (label, value, hint = '') =>
+    `<div class="card" style="padding:0.9rem 1rem;min-width:150px;"><p class="muted" style="margin:0;font-size:0.8rem;">${label}</p><p style="margin:0.2rem 0 0;font-size:1.6rem;font-weight:700;">${Number(value).toLocaleString('fr-FR')}</p>${hint ? `<p class="muted" style="margin:0;font-size:0.75rem;">${hint}</p>` : ''}</div>`;
+  const provider = data.provider ? AI_PROVIDER_LABELS[data.provider] : '';
+  const state = data.enabled
+    ? '<span class="badge badge-success">Actif</span>'
+    : '<span class="badge badge-coral">Suspendu</span>';
+  const toggle = data.canToggle
+    ? `<button type="button" class="btn ${data.enabled ? 'btn-outline' : 'btn-primary'} btn-sm" data-assistant-set="${data.enabled ? 'off' : 'on'}">${data.enabled ? 'Suspendre l’assistant' : 'Rétablir l’assistant'}</button>`
+    : '<span class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut suspendre ou rétablir l’assistant.</span>';
+  const max = Math.max(1, ...data.daily.map((d) => d.questions));
+  const bars = data.daily
+    .map((d) => `<div title="${escapeHtml(d.date)} : ${d.questions}" style="flex:1;min-width:3px;background:var(--indigo-500,#4f46e5);opacity:${d.questions ? 1 : 0.15};height:${Math.max(3, Math.round((d.questions / max) * 56))}px;border-radius:2px;"></div>`)
+    .join('');
+  const top = data.top.length
+    ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Élève</th><th>Questions (${data.windowDays} j)</th></tr></thead><tbody>${data.top
+        .map((u) => `<tr><td>${escapeHtml(u.name || '—')}<br><span class="muted" style="font-size:0.8rem;">${escapeHtml(u.email || '')}</span></td><td>${u.count}</td></tr>`)
+        .join('')}</tbody></table></div>`
+    : '<p class="muted">Aucune question posée sur la période.</p>';
+  return `
+    <div class="cluster" style="margin-bottom:0.75rem;align-items:center;">
+      <strong>État :</strong> ${state}
+      <span class="muted">Fournisseur : ${provider ? escapeHtml(provider) : '<strong>aucun configuré</strong> (l’assistant répond « non activé »)'}</span>
+      ${toggle}
+    </div>
+    <div class="cluster" style="margin-bottom:0.75rem;">
+      ${card('Questions aujourd’hui', data.questionsToday)}
+      ${card('Élèves actifs aujourd’hui', data.activeToday)}
+      ${card(`Questions sur ${data.windowDays} jours`, data.questionsWindow)}
+      ${card(`Élèves actifs sur ${data.windowDays} jours`, data.activeWindow)}
+    </div>
+    <p class="muted" style="margin:0 0 0.25rem;font-size:0.85rem;">Questions par jour (${data.windowDays} derniers jours)</p>
+    <div style="display:flex;align-items:flex-end;gap:2px;height:60px;margin-bottom:1rem;">${bars}</div>
+    <h3 style="margin:0.5rem 0;">Les plus actifs</h3>
+    ${top}
+    <p class="muted" style="font-size:0.85rem;">Le comptage démarre à la mise en ligne de cette version : les questions posées avant ne sont pas comptées. Le texte des échanges n’est pas conservé. Le Pass reste illimité : pas de quota.</p>`;
+}
+
 function renderPassesTable(items) {
   if (!items.length) return '<p class="muted">Aucun Pass pour ce filtre.</p>';
   const isSuperAdmin = getCurrentUser()?.role === 'SUPERADMIN';
@@ -851,6 +894,12 @@ async function loadRemotePanel(container, { append = false } = {}) {
     panel.innerHTML = priced.ok ? renderPricingPanel(priced.data) : `<p class="muted">${escapeHtml(adminErrorMessage(priced))}</p>`;
     return;
   }
+  if (tab === 'assistant') {
+    const res = await fetchAdminAssistant();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = res.ok ? renderAssistantPanel(res.data) : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p>`;
+    return;
+  }
   const result = await fetchRemotePage(append ? remoteCursor : null);
   if (tab !== activeAdminTab || !panel.isConnected) return;
   if (!result.ok) {
@@ -932,6 +981,19 @@ function bindRemoteAdminPanel(container) {
     if (target.closest('#admin-remote-more')) {
       target.closest('#admin-remote-more').disabled = true;
       loadRemotePanel(container, { append: true });
+      return;
+    }
+    const aiBtn = target.closest('[data-assistant-set]');
+    if (aiBtn) {
+      const off = aiBtn.dataset.assistantSet === 'off';
+      const question = off
+        ? 'Suspendre l’assistant pour tous les élèves ? Ils seront prévenus que l’assistant est suspendu, jusqu’à ce que tu le rétablisses. Cette action est enregistrée dans le journal.'
+        : 'Rétablir l’assistant pour les élèves ayant un Pass ? Cette action est enregistrée dans le journal.';
+      if (!window.confirm(question)) return;
+      aiBtn.disabled = true;
+      const res = await setAdminAssistantEnabled(!off);
+      showToast(res.ok ? (off ? 'Assistant suspendu.' : 'Assistant rétabli.') : adminErrorMessage(res));
+      loadRemotePanel(container);
       return;
     }
     const reportBtn = target.closest('[data-report-set]');

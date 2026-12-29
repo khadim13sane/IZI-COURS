@@ -568,3 +568,12 @@ model ContentReport {
   @@index([status, createdAt])
   @@index([userId, createdAt])
 }
+
+// Réglages de la plateforme modifiables par un administrateur (clé → valeur texte).
+// Clé en usage : "assistant.enabled" ("true" / "false" ; absente = activé).
+model AppSetting {
+  key         String   @id
+  value       String
+  updatedById String?
+  updatedAt   DateTime @updatedAt
+}

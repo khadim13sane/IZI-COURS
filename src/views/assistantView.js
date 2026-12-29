@@ -421,6 +421,9 @@ export function bindAssistantPageView(container, store, params = {}, rerender = 
               : 'L’assistant Daraji est réservé au Pass Daraji. Active ton Pass pour continuer.'
           );
           return;
+        } else if (res.data?.error === 'AI_PAUSED') {
+          // Suspendu par un administrateur : on le dit, puis repli sur le moteur local ci-dessous.
+          showToast('L’assistant est momentanément suspendu. Réponse limitée en attendant.');
         }
       } catch {
         // Repli transparent vers le moteur local hors ligne / statique

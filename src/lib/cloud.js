@@ -571,6 +571,16 @@ export async function fetchAdminReports({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/reports${adminQuery({ cursor, status })}`));
 }
 
+/** Usage de l'Assistant (compteurs seulement), fournisseur configuré et interrupteur. */
+export async function fetchAdminAssistant() {
+  return adminResult(await apiFetch('/api/admin/assistant'));
+}
+
+/** Coupe ou rétablit l'Assistant pour tous les élèves (SUPERADMIN, journalisé). */
+export async function setAdminAssistantEnabled(enabled) {
+  return adminResult(await apiFetch('/api/admin/assistant', { method: 'PATCH', body: { enabled: Boolean(enabled) } }));
+}
+
 /** changes : { status?, priority? }. */
 export async function updateAdminReport(id, changes) {
   if (!id) return { ok: false, error: 'REQUEST_FAILED' };
