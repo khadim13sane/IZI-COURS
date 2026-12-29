@@ -369,6 +369,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma d'un losange **abcd** avec ses diagonales se coupant en O, servant de motif décoratif."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Un motif de tissu teint à Rufisque",
+      "enonce": "Une artisane de Rufisque dessine un motif de tissu teint dans un repère orthonormé d'unité $1\\text{ cm}$ : le triangle $ABC$ avec $A(0\\,;\\,0)$, $B(2\\,;\\,0)$ et $C(0\\,;\\,3)$.\n1) Déterminer les coordonnées de $A'$, $B'$, $C'$, images de $A$, $B$, $C$ par la translation de vecteur $\\vec{u}(4\\,;\\,1)$.\n2) Déterminer les coordonnées de $A''$, $B''$, $C''$, images de $A$, $B$, $C$ par la symétrie centrale de centre $O(0\\,;\\,0)$.\n3) Calculer l'aire et le périmètre de $ABC$ (valeur approchée au dixième). Que valent l'aire et le périmètre de $A'B'C'$ ? Justifier.",
+      "corrige_etapes": [
+        "1) La translation ajoute les coordonnées de $\\vec{u}$ : $A'(4\\,;\\,1)$, $B'(6\\,;\\,1)$, $C'(4\\,;\\,4)$.",
+        "2) La symétrie de centre $O$ transforme $M(x\\,;\\,y)$ en $M'(-x\\,;\\,-y)$ : $A''(0\\,;\\,0)$, $B''(-2\\,;\\,0)$, $C''(0\\,;\\,-3)$.",
+        "3) $ABC$ est rectangle en $A$ : aire $= \\frac{2 \\times 3}{2} = 3\\text{ cm}^2$. $BC^2 = 2^2 + 3^2 = 13$, donc $BC = \\sqrt{13} \\approx 3{,}6\\text{ cm}$ et périmètre $= 2 + 3 + \\sqrt{13} \\approx 8{,}6\\text{ cm}$. Une translation (comme une symétrie centrale) conserve les longueurs et les aires : $A'B'C'$ a la même aire, $3\\text{ cm}^2$, et le même périmètre, environ $8{,}6\\text{ cm}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

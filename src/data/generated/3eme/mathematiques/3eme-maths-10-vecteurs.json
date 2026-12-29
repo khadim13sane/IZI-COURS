@@ -478,6 +478,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Triangle RST avec le point M milieu de [RS] et le point N sur le segment [RT]."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le puits et le poste de santé",
+      "enonce": "Trois villages $A$, $B$ et $C$ d'une commune du Sine-Saloum sont les sommets d'un triangle. Un puits est creusé au point $I$, milieu de $[BC]$. La commune veut construire un poste de santé au point $D$ tel que $ABDC$ soit un parallélogramme.\n1) Montrer que $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI}$.\n2) Exprimer $\\overrightarrow{AD}$ en fonction de $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$.\n3) En déduire que $I$ est le milieu de $[AD]$ et que les points $A$, $I$ et $D$ sont alignés.",
+      "corrige_etapes": [
+        "1) Par la relation de Chasles : $\\overrightarrow{AB} = \\overrightarrow{AI} + \\overrightarrow{IB}$ et $\\overrightarrow{AC} = \\overrightarrow{AI} + \\overrightarrow{IC}$. En ajoutant : $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI} + \\overrightarrow{IB} + \\overrightarrow{IC}$. Comme $I$ est le milieu de $[BC]$, $\\overrightarrow{IB} + \\overrightarrow{IC} = \\vec{0}$, d'où $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI}$.",
+        "2) $ABDC$ est un parallélogramme, donc $\\overrightarrow{BD} = \\overrightarrow{AC}$. Alors $\\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BD} = \\overrightarrow{AB} + \\overrightarrow{AC}$.",
+        "3) D'après 1) et 2), $\\overrightarrow{AD} = 2\\overrightarrow{AI}$, soit $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AD}$ : $I$ est le milieu de $[AD]$ (les diagonales d'un parallélogramme se coupent en leur milieu). Les vecteurs $\\overrightarrow{AD}$ et $\\overrightarrow{AI}$ sont colinéaires, donc $A$, $I$ et $D$ sont alignés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

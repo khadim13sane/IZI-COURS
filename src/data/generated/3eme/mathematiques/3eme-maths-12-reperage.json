@@ -412,6 +412,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Figure géométrique complète plaçant les points A, B, C et le point D pour former le parallélogramme **abcd**."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le plan d'un quartier de Pikine",
+      "enonce": "Sur le plan d'un quartier de Pikine, muni d'un repère orthonormé dont l'unité représente $100\\text{ m}$, l'école est en $A(1\\,;\\,2)$, le dispensaire en $B(5\\,;\\,5)$ et le marché en $C(8\\,;\\,1)$.\n1) Calculer $AB$, $BC$ et $AC$. Donner les distances réelles en mètres pour $AB$ et $BC$.\n2) Montrer que le triangle $ABC$ est rectangle et isocèle.\n3) Calculer les coordonnées du point $D$ tel que $ABCD$ soit un parallélogramme. Quelle est la nature de $ABCD$ ?",
+      "corrige_etapes": [
+        "1) $AB = \\sqrt{(5-1)^2 + (5-2)^2} = \\sqrt{16 + 9} = 5$ ; $BC = \\sqrt{(8-5)^2 + (1-5)^2} = \\sqrt{9 + 16} = 5$ ; $AC = \\sqrt{(8-1)^2 + (1-2)^2} = \\sqrt{49 + 1} = \\sqrt{50}$. Sur le terrain, $AB = BC = 500\\text{ m}$.",
+        "2) $AB = BC$ donc $ABC$ est isocèle en $B$. De plus $AB^2 + BC^2 = 25 + 25 = 50 = AC^2$ : d'après la réciproque du théorème de Pythagore, $ABC$ est rectangle en $B$.",
+        "3) $ABCD$ est un parallélogramme si $\\overrightarrow{AB} = \\overrightarrow{DC}$. $\\overrightarrow{AB}(4\\,;\\,3)$ et $\\overrightarrow{DC}(8 - x_D\\,;\\,1 - y_D)$ donnent $8 - x_D = 4$ et $1 - y_D = 3$, donc $D(4\\,;\\,-2)$. Ce parallélogramme a un angle droit et deux côtés consécutifs égaux : c'est un carré de côté $500\\text{ m}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

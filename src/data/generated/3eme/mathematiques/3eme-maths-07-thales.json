@@ -398,6 +398,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma d'un trapèze **abcd** avec ses bases horizontales et ses côtés latéraux prolongés se rejoignant en un sommet S situé au-dessus."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "La hauteur d'un baobab",
+      "enonce": "Pour mesurer un baobab près de Fatick, Ibrahima, qui mesure $1{,}60\\text{ m}$, constate à midi que son ombre mesure $2\\text{ m}$ ; au même moment l'ombre du baobab mesure $25{,}5\\text{ m}$. On suppose le sol horizontal et le baobab et Ibrahima verticaux.\n1) Pourquoi les triangles formés par chaque personne ou arbre, son ombre et le rayon du soleil sont-ils dans une configuration de Thalès ?\n2) Calculer la hauteur du baobab.\n3) Au même moment, l'ombre d'un poteau électrique mesure $9\\text{ m}$. Quelle est sa hauteur ?",
+      "corrige_etapes": [
+        "1) Les rayons du soleil sont parallèles, et Ibrahima comme le baobab sont perpendiculaires au sol : les droites joignant les sommets des objets aux extrémités des ombres sont parallèles. On peut appliquer le théorème de Thalès (les deux triangles ont le même angle au sol).",
+        "2) Le rapport hauteur/ombre est le même : $\\frac{h}{25{,}5} = \\frac{1{,}60}{2}$, donc $h = \\frac{1{,}60 \\times 25{,}5}{2} = 20{,}4\\text{ m}$.",
+        "3) $\\frac{h'}{9} = \\frac{1{,}60}{2} = 0{,}8$, donc $h' = 0{,}8 \\times 9 = 7{,}2\\text{ m}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

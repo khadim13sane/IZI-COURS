@@ -345,6 +345,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Cercle avec diamètre AB, point M sur le cercle, bissectrice de AMB coupant le cercle en N, centre O."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le rond-point de Thiès",
+      "enonce": "Un rond-point de Thiès est modélisé par un cercle $\\mathcal{C}$ de centre $O$. Trois bornes $A$, $B$ et $C$ sont placées sur ce cercle, avec $\\widehat{AOB} = 100^\\circ$ et $C$ sur le grand arc $AB$. Le point $D$ est le point diamétralement opposé à $A$ ($[AD]$ est un diamètre).\n1) Calculer l'angle inscrit $\\widehat{ACB}$.\n2) Quelle est la nature du triangle $ABD$ ? Justifier.\n3) Calculer $\\widehat{OAB}$ puis $\\widehat{ADB}$. Que remarque-t-on par rapport à la question 1 ?",
+      "corrige_etapes": [
+        "1) $\\widehat{ACB}$ est un angle inscrit qui intercepte le même arc $AB$ que l'angle au centre $\\widehat{AOB}$ : $\\widehat{ACB} = \\frac{1}{2}\\widehat{AOB} = 50^\\circ$.",
+        "2) $B$ est sur le cercle de diamètre $[AD]$ : le triangle $ABD$ est rectangle en $B$.",
+        "3) $OA = OB$ donc le triangle $OAB$ est isocèle en $O$ : $\\widehat{OAB} = \\frac{180^\\circ - 100^\\circ}{2} = 40^\\circ$. Comme $D$, $O$, $A$ sont alignés, $\\widehat{BAD} = 40^\\circ$ et, dans le triangle rectangle $ABD$, $\\widehat{ADB} = 90^\\circ - 40^\\circ = 50^\\circ$. On retrouve $\\widehat{ADB} = \\widehat{ACB} = 50^\\circ$ : deux angles inscrits qui interceptent le même arc $AB$ sont égaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

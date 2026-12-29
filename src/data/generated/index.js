@@ -29282,6 +29282,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma d'un trapèze **abcd** avec ses bases horizontales et ses côtés latéraux prolongés se rejoignant en un sommet S situé au-dessus."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "La hauteur d'un baobab",
+        "enonce": "Pour mesurer un baobab près de Fatick, Ibrahima, qui mesure $1{,}60\\text{ m}$, constate à midi que son ombre mesure $2\\text{ m}$ ; au même moment l'ombre du baobab mesure $25{,}5\\text{ m}$. On suppose le sol horizontal et le baobab et Ibrahima verticaux.\n1) Pourquoi les triangles formés par chaque personne ou arbre, son ombre et le rayon du soleil sont-ils dans une configuration de Thalès ?\n2) Calculer la hauteur du baobab.\n3) Au même moment, l'ombre d'un poteau électrique mesure $9\\text{ m}$. Quelle est sa hauteur ?",
+        "corrige_etapes": [
+          "1) Les rayons du soleil sont parallèles, et Ibrahima comme le baobab sont perpendiculaires au sol : les droites joignant les sommets des objets aux extrémités des ombres sont parallèles. On peut appliquer le théorème de Thalès (les deux triangles ont le même angle au sol).",
+          "2) Le rapport hauteur/ombre est le même : $\\frac{h}{25{,}5} = \\frac{1{,}60}{2}$, donc $h = \\frac{1{,}60 \\times 25{,}5}{2} = 20{,}4\\text{ m}$.",
+          "3) $\\frac{h'}{9} = \\frac{1{,}60}{2} = 0{,}8$, donc $h' = 0{,}8 \\times 9 = 7{,}2\\text{ m}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -29952,6 +29965,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Rectangle **abcd** avec la diagonale AC tracée, formant deux triangles rectangles."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Un cerf-volant sur la plage de Saly",
+        "enonce": "Sur la plage de Saly, un enfant lâche $40\\text{ m}$ de fil à son cerf-volant. Le fil, supposé tendu et rectiligne, fait un angle de $35^\\circ$ avec le sol horizontal. On donne $\\sin 35^\\circ \\approx 0{,}574$, $\\cos 35^\\circ \\approx 0{,}819$ et $\\tan 35^\\circ \\approx 0{,}700$. On néglige la taille de l'enfant.\n1) Faire un schéma et calculer la hauteur du cerf-volant au-dessus du sol (arrondie au dixième de mètre).\n2) Calculer la distance horizontale entre l'enfant et le point du sol situé à la verticale du cerf-volant (arrondie au dixième).\n3) Vérifier ces résultats avec la tangente.",
+        "corrige_etapes": [
+          "1) Le triangle formé par l'enfant $E$, le cerf-volant $C$ et son pied $H$ est rectangle en $H$ ; l'hypoténuse est $EC = 40\\text{ m}$. $\\sin 35^\\circ = \\frac{CH}{EC}$, donc $CH = 40 \\times \\sin 35^\\circ \\approx 40 \\times 0{,}574 = 22{,}96$, soit environ $23{,}0\\text{ m}$.",
+          "2) $\\cos 35^\\circ = \\frac{EH}{EC}$, donc $EH = 40 \\times \\cos 35^\\circ \\approx 40 \\times 0{,}819 = 32{,}76$, soit environ $32{,}8\\text{ m}$.",
+          "3) $\\tan 35^\\circ = \\frac{CH}{EH} \\approx \\frac{22{,}96}{32{,}76} \\approx 0{,}70$, ce qui concorde avec $\\tan 35^\\circ \\approx 0{,}700$. (On vérifie aussi avec Pythagore : $22{,}96^2 + 32{,}76^2 \\approx 1\\,600{,}4 \\approx 40^2$.)"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -30520,6 +30546,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Cercle avec diamètre AB, point M sur le cercle, bissectrice de AMB coupant le cercle en N, centre O."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le rond-point de Thiès",
+        "enonce": "Un rond-point de Thiès est modélisé par un cercle $\\mathcal{C}$ de centre $O$. Trois bornes $A$, $B$ et $C$ sont placées sur ce cercle, avec $\\widehat{AOB} = 100^\\circ$ et $C$ sur le grand arc $AB$. Le point $D$ est le point diamétralement opposé à $A$ ($[AD]$ est un diamètre).\n1) Calculer l'angle inscrit $\\widehat{ACB}$.\n2) Quelle est la nature du triangle $ABD$ ? Justifier.\n3) Calculer $\\widehat{OAB}$ puis $\\widehat{ADB}$. Que remarque-t-on par rapport à la question 1 ?",
+        "corrige_etapes": [
+          "1) $\\widehat{ACB}$ est un angle inscrit qui intercepte le même arc $AB$ que l'angle au centre $\\widehat{AOB}$ : $\\widehat{ACB} = \\frac{1}{2}\\widehat{AOB} = 50^\\circ$.",
+          "2) $B$ est sur le cercle de diamètre $[AD]$ : le triangle $ABD$ est rectangle en $B$.",
+          "3) $OA = OB$ donc le triangle $OAB$ est isocèle en $O$ : $\\widehat{OAB} = \\frac{180^\\circ - 100^\\circ}{2} = 40^\\circ$. Comme $D$, $O$, $A$ sont alignés, $\\widehat{BAD} = 40^\\circ$ et, dans le triangle rectangle $ABD$, $\\widehat{ADB} = 90^\\circ - 40^\\circ = 50^\\circ$. On retrouve $\\widehat{ADB} = \\widehat{ACB} = 50^\\circ$ : deux angles inscrits qui interceptent le même arc $AB$ sont égaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -31220,6 +31259,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Triangle RST avec le point M milieu de [RS] et le point N sur le segment [RT]."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le puits et le poste de santé",
+        "enonce": "Trois villages $A$, $B$ et $C$ d'une commune du Sine-Saloum sont les sommets d'un triangle. Un puits est creusé au point $I$, milieu de $[BC]$. La commune veut construire un poste de santé au point $D$ tel que $ABDC$ soit un parallélogramme.\n1) Montrer que $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI}$.\n2) Exprimer $\\overrightarrow{AD}$ en fonction de $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$.\n3) En déduire que $I$ est le milieu de $[AD]$ et que les points $A$, $I$ et $D$ sont alignés.",
+        "corrige_etapes": [
+          "1) Par la relation de Chasles : $\\overrightarrow{AB} = \\overrightarrow{AI} + \\overrightarrow{IB}$ et $\\overrightarrow{AC} = \\overrightarrow{AI} + \\overrightarrow{IC}$. En ajoutant : $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI} + \\overrightarrow{IB} + \\overrightarrow{IC}$. Comme $I$ est le milieu de $[BC]$, $\\overrightarrow{IB} + \\overrightarrow{IC} = \\vec{0}$, d'où $\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AI}$.",
+          "2) $ABDC$ est un parallélogramme, donc $\\overrightarrow{BD} = \\overrightarrow{AC}$. Alors $\\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BD} = \\overrightarrow{AB} + \\overrightarrow{AC}$.",
+          "3) D'après 1) et 2), $\\overrightarrow{AD} = 2\\overrightarrow{AI}$, soit $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AD}$ : $I$ est le milieu de $[AD]$ (les diagonales d'un parallélogramme se coupent en leur milieu). Les vecteurs $\\overrightarrow{AD}$ et $\\overrightarrow{AI}$ sont colinéaires, donc $A$, $I$ et $D$ sont alignés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -31812,6 +31864,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma d'un losange **abcd** avec ses diagonales se coupant en O, servant de motif décoratif."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Un motif de tissu teint à Rufisque",
+        "enonce": "Une artisane de Rufisque dessine un motif de tissu teint dans un repère orthonormé d'unité $1\\text{ cm}$ : le triangle $ABC$ avec $A(0\\,;\\,0)$, $B(2\\,;\\,0)$ et $C(0\\,;\\,3)$.\n1) Déterminer les coordonnées de $A'$, $B'$, $C'$, images de $A$, $B$, $C$ par la translation de vecteur $\\vec{u}(4\\,;\\,1)$.\n2) Déterminer les coordonnées de $A''$, $B''$, $C''$, images de $A$, $B$, $C$ par la symétrie centrale de centre $O(0\\,;\\,0)$.\n3) Calculer l'aire et le périmètre de $ABC$ (valeur approchée au dixième). Que valent l'aire et le périmètre de $A'B'C'$ ? Justifier.",
+        "corrige_etapes": [
+          "1) La translation ajoute les coordonnées de $\\vec{u}$ : $A'(4\\,;\\,1)$, $B'(6\\,;\\,1)$, $C'(4\\,;\\,4)$.",
+          "2) La symétrie de centre $O$ transforme $M(x\\,;\\,y)$ en $M'(-x\\,;\\,-y)$ : $A''(0\\,;\\,0)$, $B''(-2\\,;\\,0)$, $C''(0\\,;\\,-3)$.",
+          "3) $ABC$ est rectangle en $A$ : aire $= \\frac{2 \\times 3}{2} = 3\\text{ cm}^2$. $BC^2 = 2^2 + 3^2 = 13$, donc $BC = \\sqrt{13} \\approx 3{,}6\\text{ cm}$ et périmètre $= 2 + 3 + \\sqrt{13} \\approx 8{,}6\\text{ cm}$. Une translation (comme une symétrie centrale) conserve les longueurs et les aires : $A'B'C'$ a la même aire, $3\\text{ cm}^2$, et le même périmètre, environ $8{,}6\\text{ cm}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -32446,6 +32511,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Figure géométrique complète plaçant les points A, B, C et le point D pour former le parallélogramme **abcd**."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le plan d'un quartier de Pikine",
+        "enonce": "Sur le plan d'un quartier de Pikine, muni d'un repère orthonormé dont l'unité représente $100\\text{ m}$, l'école est en $A(1\\,;\\,2)$, le dispensaire en $B(5\\,;\\,5)$ et le marché en $C(8\\,;\\,1)$.\n1) Calculer $AB$, $BC$ et $AC$. Donner les distances réelles en mètres pour $AB$ et $BC$.\n2) Montrer que le triangle $ABC$ est rectangle et isocèle.\n3) Calculer les coordonnées du point $D$ tel que $ABCD$ soit un parallélogramme. Quelle est la nature de $ABCD$ ?",
+        "corrige_etapes": [
+          "1) $AB = \\sqrt{(5-1)^2 + (5-2)^2} = \\sqrt{16 + 9} = 5$ ; $BC = \\sqrt{(8-5)^2 + (1-5)^2} = \\sqrt{9 + 16} = 5$ ; $AC = \\sqrt{(8-1)^2 + (1-2)^2} = \\sqrt{49 + 1} = \\sqrt{50}$. Sur le terrain, $AB = BC = 500\\text{ m}$.",
+          "2) $AB = BC$ donc $ABC$ est isocèle en $B$. De plus $AB^2 + BC^2 = 25 + 25 = 50 = AC^2$ : d'après la réciproque du théorème de Pythagore, $ABC$ est rectangle en $B$.",
+          "3) $ABCD$ est un parallélogramme si $\\overrightarrow{AB} = \\overrightarrow{DC}$. $\\overrightarrow{AB}(4\\,;\\,3)$ et $\\overrightarrow{DC}(8 - x_D\\,;\\,1 - y_D)$ donnent $8 - x_D = 4$ et $1 - y_D = 3$, donc $D(4\\,;\\,-2)$. Ce parallélogramme a un angle droit et deux côtés consécutifs égaux : c'est un carré de côté $500\\text{ m}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -33067,6 +33145,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma d'un cône initial de hauteur H et rayon R, coupé par un plan à hauteur h', formant un tronc de cône."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Un grenier à mil de Diourbel",
+        "enonce": "Un grenier à mil de la région de Diourbel a la forme d'un cylindre de rayon $1\\text{ m}$ et de hauteur $1{,}5\\text{ m}$, surmonté d'un cône de révolution de même base et de hauteur $0{,}6\\text{ m}$. On prendra $\\pi \\approx 3{,}14$.\n1) Calculer le volume du cylindre, puis celui du cône (valeurs exactes en fonction de $\\pi$).\n2) En déduire le volume total, arrondi au centième de $\\text{m}^3$, puis sa contenance en litres.\n3) Un mètre cube de mil pèse environ $700\\text{ kg}$. Combien de sacs pleins de $50\\text{ kg}$ peut-on remplir avec la récolte contenue dans le grenier plein ?",
+        "corrige_etapes": [
+          "1) Cylindre : $V_1 = \\pi r^2 h = \\pi \\times 1^2 \\times 1{,}5 = 1{,}5\\pi\\text{ m}^3$. Cône : $V_2 = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\pi \\times 1^2 \\times 0{,}6 = 0{,}2\\pi\\text{ m}^3$.",
+          "2) $V = V_1 + V_2 = 1{,}7\\pi \\approx 1{,}7 \\times 3{,}14 = 5{,}338$, soit environ $5{,}34\\text{ m}^3$. Comme $1\\text{ m}^3 = 1\\,000\\text{ L}$, la contenance est d'environ $5\\,340\\text{ L}$.",
+          "3) Masse de mil : $5{,}34 \\times 700 = 3\\,738\\text{ kg}$. Nombre de sacs : $\\frac{3\\,738}{50} = 74{,}76$, donc on remplit $74$ sacs pleins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

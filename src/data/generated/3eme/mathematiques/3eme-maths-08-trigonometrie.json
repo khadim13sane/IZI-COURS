@@ -443,6 +443,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Rectangle **abcd** avec la diagonale AC tracée, formant deux triangles rectangles."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Un cerf-volant sur la plage de Saly",
+      "enonce": "Sur la plage de Saly, un enfant lâche $40\\text{ m}$ de fil à son cerf-volant. Le fil, supposé tendu et rectiligne, fait un angle de $35^\\circ$ avec le sol horizontal. On donne $\\sin 35^\\circ \\approx 0{,}574$, $\\cos 35^\\circ \\approx 0{,}819$ et $\\tan 35^\\circ \\approx 0{,}700$. On néglige la taille de l'enfant.\n1) Faire un schéma et calculer la hauteur du cerf-volant au-dessus du sol (arrondie au dixième de mètre).\n2) Calculer la distance horizontale entre l'enfant et le point du sol situé à la verticale du cerf-volant (arrondie au dixième).\n3) Vérifier ces résultats avec la tangente.",
+      "corrige_etapes": [
+        "1) Le triangle formé par l'enfant $E$, le cerf-volant $C$ et son pied $H$ est rectangle en $H$ ; l'hypoténuse est $EC = 40\\text{ m}$. $\\sin 35^\\circ = \\frac{CH}{EC}$, donc $CH = 40 \\times \\sin 35^\\circ \\approx 40 \\times 0{,}574 = 22{,}96$, soit environ $23{,}0\\text{ m}$.",
+        "2) $\\cos 35^\\circ = \\frac{EH}{EC}$, donc $EH = 40 \\times \\cos 35^\\circ \\approx 40 \\times 0{,}819 = 32{,}76$, soit environ $32{,}8\\text{ m}$.",
+        "3) $\\tan 35^\\circ = \\frac{CH}{EH} \\approx \\frac{22{,}96}{32{,}76} \\approx 0{,}70$, ce qui concorde avec $\\tan 35^\\circ \\approx 0{,}700$. (On vérifie aussi avec Pythagore : $22{,}96^2 + 32{,}76^2 \\approx 1\\,600{,}4 \\approx 40^2$.)"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
