@@ -316,6 +316,20 @@
       "enonce": "On met en culture des cellules immunitaires en présence d’un antigène X (globules rouges de mouton) dans quatre milieux différents et on mesure la production d’anticorps anti-X :\n- Milieu 1 : Macrophages seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 2 : Lymphocytes B seuls + Antigène X → Production très faible.\n- Milieu 3 : Lymphocytes T4 seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 4 : Macrophages + Lymphocytes T4 + Lymphocytes B + Antigène X → Production massive d’anticorps.\n\n1. Quelles cellules sont réellement capables de fabriquer les anticorps ? Justifiez à l’aide des milieux 1, 2 et 3.\n2. Pourquoi la production est-elle massive dans le milieu 4 ?\n3. Quel phénomène immunologique fondamental cette expérience illustre-t-elle ?",
       "corrige": "1. Seuls les **lymphocytes B** fabriquent les anticorps : ni les macrophages seuls (milieu 1) ni les LT4 seuls (milieu 3) n’en produisent, alors que les LB seuls en produisent faiblement (milieu 2).\n2. Dans le milieu 4, les macrophages présentent l’antigène aux **LT4**, qui stimulent fortement la multiplication et la transformation des **LB** en producteurs massifs d’anticorps.\n3. Cette expérience illustre la **coopération cellulaire**, indispensable à une réponse immunitaire spécifique efficace.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les ganglions gonflés de Mariama à Mbour",
+      "enonce": "Mariama, élève à Mbour, a une angine : elle a mal à la gorge, de la fièvre et des ganglions gonflés et douloureux dans le cou. Le médecin lui explique que ses ganglions travaillent.\n1) À quelle catégorie d'organes appartiennent les ganglions : lymphoïdes centraux ou périphériques ?\n2) Quel est le rôle d'un ganglion lymphatique dans une infection ?\n3) Pourquoi les ganglions du cou, et non ceux de l'aine, sont-ils gonflés ?\n4) Citer deux types de cellules immunitaires qui se multiplient dans ces ganglions.",
+      "corrige_etapes": [
+        "1) Les ganglions sont des organes lymphoïdes périphériques (les organes centraux sont la moelle osseuse et le thymus).",
+        "2) Les ganglions filtrent la lymphe : ils retiennent les microbes et leurs antigènes, et les lymphocytes y rencontrent l'antigène, se multiplient et fabriquent des anticorps. Cette activité intense fait gonfler le ganglion.",
+        "3) Les ganglions du cou drainent la lymphe de la gorge, siège de l'infection : ce sont les premiers à recevoir les microbes.",
+        "4) Les lymphocytes B (qui deviennent plasmocytes et sécrètent des anticorps) et les lymphocytes T (par exemple les T4)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

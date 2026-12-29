@@ -334,6 +334,19 @@
       "enonce": "Lors d’une campagne de dépistage gratuit à l’hôpital régional de Thiès, on réalise des analyses urinaires chez deux patients :\n- Patient A : glycémie à jeun = $2{,}4\\text{ g/L}$ (normale $\\le 1{,}1\\text{ g/L}$), présence de glucose dans l’urine, absence de protéines.\n- Patient B : glycémie normale ($0{,}95\\text{ g/L}$), absence de glucose dans l’urine, présence importante de protéines dans l’urine et hypertension artérielle ancienne.\n\n1. Nommez l’anomalie urinaire présentée par le patient A et expliquez son origine.\n2. Nommez l’anomalie présentée par le patient B et indiquez quelle structure du néphron est probablement altérée.\n3. Proposez trois mesures concrètes de prévention contre l’insuffisance rénale.",
       "corrige": "1. Le patient A présente une **glycosurie** (présence de glucose dans l’urine). Sa glycémie ($2{,}4\\text{ g/L}$) dépasse le seuil maximal de réabsorption rénale ($\\approx 1{,}6\\text{ à }1{,}8\\text{ g/L}$) : le tube rénal ne peut plus réabsorber tout le glucose filtré, signe probable d’un **diabète sucré**.\n2. Le patient B présente une **protéinurie** (albumine dans l’urine). Elle traduit une lésion de la **barrière de filtration glomérulaire** (glomérule de Malpighi / capsule de Bowman), souvent fragilisée par une hypertension artérielle non traitée.\n3. Trois mesures de prévention : (a) boire $1{,}5\\text{ à }2\\text{ L}$ d’eau potable par jour ; (b) réduire sa consommation de sel et surveiller régulièrement sa tension artérielle et sa glycémie ; (c) éviter l’automédication (anti-inflammatoires, plantes toxiques) et les produits dépigmentants.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Glucose dans l'urine : le dépistage du diabète à Touba",
+      "enonce": "Lors d'une campagne de dépistage à Touba, on trouve du glucose dans l'urine d'un patient. Chez un sujet sain, les glomérules filtrent $180\\text{ L}$ de plasma par jour et le glucose est entièrement réabsorbé par le tube urinaire tant que sa concentration dans le sang ne dépasse pas $1{,}8\\text{ g/L}$ (seuil simplifié). La glycémie du patient est de $3\\text{ g/L}$.\n1) Calculer la masse de glucose filtrée par jour chez le patient.\n2) Calculer la masse maximale de glucose que le rein peut réabsorber par jour, puis la masse de glucose rejetée dans l'urine.\n3) Pourquoi l'urine d'un sujet sain ne contient-elle pas de glucose ?",
+      "corrige_etapes": [
+        "1) Masse filtrée $= 180 \\times 3 = 540\\text{ g}$ de glucose par jour.",
+        "2) Le rein réabsorbe au maximum la quantité filtrée au seuil de $1{,}8\\text{ g/L}$ : $180 \\times 1{,}8 = 324\\text{ g}$ par jour. Glucose rejeté : $540 - 324 = 216\\text{ g}$ par jour (glycosurie, signe d'un excès de sucre dans le sang).",
+        "3) Chez un sujet sain, la glycémie reste sous le seuil : tout le glucose filtré est réabsorbé dans le tube urinaire et retourne dans le sang, donc l'urine n'en contient pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

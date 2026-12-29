@@ -324,6 +324,20 @@
       "enonce": "Lors d’une causerie éducative dans un collège de Thiès, un parent affirme : « Mon enfant a la grippe, je vais lui acheter des antibiotiques à la boutique, et je ne vois pas l’intérêt de le vacciner tant qu’il est en bonne santé. »\n1. Relevez les deux erreurs scientifiques contenues dans cette affirmation et corrigez chacune d’elles.\n2. Citez trois maladies contre lesquelles le Programme Élargi de Vaccination (PEV) protège gratuitement les enfants au Sénégal.\n3. Quel risque de santé publique fait courir l’achat d’antibiotiques sans ordonnance ?",
       "corrige": "1. **Erreur 1** : la grippe est une maladie **virale**, or les antibiotiques n’agissent que contre les **bactéries** (ils sont inutiles contre la grippe).\n   **Erreur 2** : la vaccination est une mesure **préventive** qui doit justement être réalisée **quand on est en bonne santé**, avant la rencontre avec le microbe.\n2. Exemples de maladies du PEV au Sénégal : **tuberculose (BCG)**, **poliomyélite**, **rougeole**, **tétanos**, **hépatite B**, **fièvre jaune** (3 au choix).\n3. L’automédication par antibiotiques favorise la sélection de bactéries résistantes (**antibiorésistance**), rendant les infections bactériennes futures beaucoup plus difficiles à guérir.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Une morsure de vipère à Kolda",
+      "enonce": "Un cultivateur de Kolda est mordu à la jambe par une vipère. Au centre de santé, l'infirmier lui injecte un sérum antivenimeux fabriqué à partir d'anticorps d'un animal immunisé contre le venin, puis lui administre aussi une injection antitétanique de rappel.\n1) De quel type d'aide à l'immunité relève le sérum antivenimeux ? Pourquoi le vaccin contre le venin serait-il inutile dans cette urgence ?\n2) Quelle est l'origine des anticorps du sérum ?\n3) Le sérum protège-t-il durablement le cultivateur contre une nouvelle morsure ? Justifier.\n4) Quel est l'intérêt du rappel antitétanique ?",
+      "corrige_etapes": [
+        "1) Le sérum antivenimeux est une sérothérapie : il apporte des anticorps tout faits (immunité passive), donc une action immédiate. Un vaccin stimulerait la production d'anticorps par l'organisme (immunité active), mais cette réponse prend plusieurs jours, trop longtemps avant que le venin n'agisse.",
+        "2) Les anticorps viennent d'un animal (par exemple un cheval) immunisé au préalable avec de petites doses de venin.",
+        "3) Non : ces anticorps sont étrangers à l'organisme, qui ne les renouvelle pas ; ils disparaissent en quelques jours ou semaines et le cultivateur ne garde pas de cellules mémoire.",
+        "4) Le rappel stimule les lymphocytes mémoire contre la toxine tétanique : la réponse secondaire est rapide et forte, ce qui protège contre le tétanos après une plaie souillée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

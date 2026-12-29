@@ -312,6 +312,20 @@
       "enonce": "Madame N., de groupe $A^-$, attend son premier enfant dont le groupe sanguin est $A^+$. La première grossesse se déroule normalement, mais lors de l’accouchement, quelques globules rouges du bébé passent dans la circulation sanguine de la mère.\n1. Quelle réaction immunitaire se déclenche chez Madame N. après cet accouchement ?\n2. Expliquez le risque encouru si Madame N. attend un deuxième enfant également de groupe $\\text{Rh}^+$ sans suivi médical.\n3. Quelle mesure médicale simple permet d’éviter cet accident ?",
       "corrige": "1. Les hématies $\\text{Rh}^+$ du bébé sont reconnues comme du non-soi par le système immunitaire de la mère $\\text{Rh}^-$, qui fabrique alors des **anticorps anti-Rhésus** (et des lymphocytes mémoires).\n2. Lors d’une deuxième grossesse $\\text{Rh}^+$, ces anticorps anti-Rhésus maternels peuvent traverser le placenta et détruire les globules rouges du fœtus (maladie hémolytique du nouveau-né).\n3. L’injection préventive d’**anticorps anti-D** à la mère juste après le premier accouchement détruit les hématies fœtales avant que la mère ne s’immunise.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La collecte de sang d'un lycée de Ziguinchor",
+      "enonce": "Lors d'une collecte organisée avec le centre de transfusion sanguine de Ziguinchor, $200$ élèves et enseignants donnent leur sang. La répartition des groupes (valeurs simplifiées) est : $90$ de groupe O, $50$ de groupe A, $50$ de groupe B et $10$ de groupe AB. On ne considère que le système ABO.\n1) Calculer le pourcentage de chaque groupe dans l'échantillon.\n2) Quel groupe est donneur universel ? Combien de dons pourraient être transfusés à un patient du groupe AB ?\n3) Combien de donneurs peuvent donner à un patient de groupe B ? Quel pourcentage des donneurs cela représente-t-il ?\n4) Un patient de groupe O ne peut recevoir que quel groupe ? Combien de dons lui conviennent ?",
+      "corrige_etapes": [
+        "1) O : $\\frac{90}{200} = 45\\ \\%$ ; A : $25\\ \\%$ ; B : $25\\ \\%$ ; AB : $\\frac{10}{200} = 5\\ \\%$.",
+        "2) Le groupe O est donneur universel (ses globules rouges n'ont aucun antigène A ni B). Un patient AB, receveur universel, peut recevoir les $200$ dons.",
+        "3) Un patient B (anticorps anti-A dans le plasma) peut recevoir les groupes B et O : $50 + 90 = 140$ dons, soit $\\frac{140}{200} = 70\\ \\%$.",
+        "4) Un patient O possède des anticorps anti-A et anti-B : il ne peut recevoir que du sang O, donc $90$ dons sur $200$ (soit $45\\ \\%$)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

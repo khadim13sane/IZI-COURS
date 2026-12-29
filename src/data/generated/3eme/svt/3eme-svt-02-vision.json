@@ -350,6 +350,20 @@
       "enonce": "Un professeur de SVT réalise en classe l’expérience de la bougie placée devant une lentille convergente et un écran blanc : on observe sur l’écran une image nette, plus petite et renversée de la flamme.\n1. À quels éléments de l’œil correspondent respectivement la lentille convergente et l’écran blanc ?\n2. Lorsqu’on rapproche la bougie de la lentille, l’image sur l’écran devient floue. Comment l’œil humain résout-il ce problème sans déplacer la rétine ?\n3. Pourquoi voyons-nous pourtant les objets à l’endroit dans la vie courante ?",
       "corrige": "1. La lentille convergente correspond aux **milieux transparents de l’œil** (notamment le **cristallin** et la cornée) ; l’écran blanc correspond à la **rétine**.\n2. Contrairement à une lentille en verre rigide, le **cristallin est souple** : il se bombe grâce aux muscles ciliaires (**accommodation**) pour augmenter sa convergence et reformer une image nette sur la rétine immobile.\n3. Bien que l’image soit renversée sur la rétine, l’influx nerveux transmis par le nerf optique est traité et **redressé par l’aire visuelle du cerveau**.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les lunettes d'Aïssatou, élève à Louga",
+      "enonce": "Aïssatou, élève de 3ème à Louga, lit sans difficulté dans son cahier mais ne distingue pas ce qui est écrit au tableau depuis le fond de la classe. Chez l'ophtalmologue, on constate que les rayons lumineux provenant d'un objet éloigné se rejoignent en un point situé **devant** la rétine.\n1) Quel est le défaut de vision d'Aïssatou ? Citer une cause possible.\n2) Quel type de verre correcteur doit-elle porter ? Justifier.\n3) Ses lunettes ont une vergence de $-2\\ \\delta$. Calculer la distance focale de chaque verre en centimètres.\n4) Son camarade Moussa voit net de loin mais mal de près, car chez lui l'image d'un objet proche se forme **derrière** la rétine. Quel est son défaut et quel verre lui faut-il ?",
+      "corrige_etapes": [
+        "1) Aïssatou est myope : l'image des objets éloignés se forme devant la rétine. La cause peut être un globe oculaire trop long ou un cristallin trop convergent.",
+        "2) Elle doit porter des verres divergents : ils écartent les rayons avant leur entrée dans l'œil, ce qui reporte l'image sur la rétine.",
+        "3) $f = \\frac{1}{C} = \\frac{1}{-2} = -0{,}5\\text{ m} = -50\\text{ cm}$ (la distance focale est négative pour une lentille divergente).",
+        "4) Moussa est hypermétrope : l'image se forme derrière la rétine pour les objets proches. Il lui faut des verres convergents, qui rapprochent le point de convergence des rayons."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

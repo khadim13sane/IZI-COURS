@@ -314,6 +314,19 @@
       "enonce": "Lors d’une étude immunologique, on mesure le taux d’anticorps anti-antigène A dans le sang d’un animal après un 1er contact (jour 0) puis après un 2e contact avec le même antigène A (jour 30) :\n- Après le 1er contact : les anticorps apparaissent au jour 7 et atteignent un pic de $20$ unités au jour 14.\n- Après le 2e contact : les anticorps augmentent dès le jour 32 et atteignent un pic de $200$ unités au jour 36, puis restent élevés plusieurs mois.\n\n1. Comparez le délai d’apparition et l’intensité de la production d’anticorps entre le 1er et le 2e contact.\n2. Quelle propriété fondamentale du système immunitaire est ainsi démontrée ?\n3. Expliquez brièvement quelles cellules permettent cette réaction améliorée lors du 2e contact.",
       "corrige": "1. Lors du 2e contact (**réponse secondaire**), le délai est beaucoup plus **court** (2 jours au lieu de 7 jours) et la production d’anticorps est **10 fois plus intense** ($200$ unités contre $20$) et plus durable.\n2. Cette expérience démontre l’existence de la **mémoire immunitaire**.\n3. Lors du 1er contact, l’organisme a conservé des **lymphocytes B mémoires** spécifiques de l’antigène A, capables de se multiplier et de produire massivement des anticorps dès la réapparition de cet antigène.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La rougeole d'un enfant de Fatick",
+      "enonce": "Un enfant de Fatick a eu la rougeole à $5$ ans. À $12$ ans, il est exposé au virus par son petit frère malade, mais ne tombe pas malade. On mesure le taux d'anticorps anti-rougeole (en unités arbitraires, UA) : après la maladie à $5$ ans, il atteint un maximum de $5\\text{ UA}$ au bout de $12$ jours ; après l'exposition à $12$ ans, il atteint $100\\text{ UA}$ au bout de $3$ jours.\n1) Comparer l'intensité et la rapidité des deux réponses (calculer le rapport des taux maximaux).\n2) Quelles cellules expliquent cette différence ? Comment s'appelle la seconde réponse ?\n3) Pourquoi l'enfant n'a-t-il pas eu de symptômes la seconde fois ?",
+      "corrige_etapes": [
+        "1) Le maximum passe de $5$ à $100\\text{ UA}$, soit $\\frac{100}{5} = 20$ fois plus ; il est atteint en $3$ jours au lieu de $12$, donc $4$ fois plus vite.",
+        "2) Ce sont les lymphocytes mémoire, formés lors du premier contact avec le virus. La seconde réponse s'appelle la réponse secondaire.",
+        "3) Les anticorps sont produits très vite et en grande quantité : le virus est neutralisé avant d'avoir pu se multiplier et provoquer la maladie. L'enfant est immunisé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

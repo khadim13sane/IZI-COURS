@@ -39771,6 +39771,20 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Un professeur de SVT réalise en classe l’expérience de la bougie placée devant une lentille convergente et un écran blanc : on observe sur l’écran une image nette, plus petite et renversée de la flamme.\n1. À quels éléments de l’œil correspondent respectivement la lentille convergente et l’écran blanc ?\n2. Lorsqu’on rapproche la bougie de la lentille, l’image sur l’écran devient floue. Comment l’œil humain résout-il ce problème sans déplacer la rétine ?\n3. Pourquoi voyons-nous pourtant les objets à l’endroit dans la vie courante ?",
         "corrige": "1. La lentille convergente correspond aux **milieux transparents de l’œil** (notamment le **cristallin** et la cornée) ; l’écran blanc correspond à la **rétine**.\n2. Contrairement à une lentille en verre rigide, le **cristallin est souple** : il se bombe grâce aux muscles ciliaires (**accommodation**) pour augmenter sa convergence et reformer une image nette sur la rétine immobile.\n3. Bien que l’image soit renversée sur la rétine, l’influx nerveux transmis par le nerf optique est traité et **redressé par l’aire visuelle du cerveau**.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les lunettes d'Aïssatou, élève à Louga",
+        "enonce": "Aïssatou, élève de 3ème à Louga, lit sans difficulté dans son cahier mais ne distingue pas ce qui est écrit au tableau depuis le fond de la classe. Chez l'ophtalmologue, on constate que les rayons lumineux provenant d'un objet éloigné se rejoignent en un point situé **devant** la rétine.\n1) Quel est le défaut de vision d'Aïssatou ? Citer une cause possible.\n2) Quel type de verre correcteur doit-elle porter ? Justifier.\n3) Ses lunettes ont une vergence de $-2\\ \\delta$. Calculer la distance focale de chaque verre en centimètres.\n4) Son camarade Moussa voit net de loin mais mal de près, car chez lui l'image d'un objet proche se forme **derrière** la rétine. Quel est son défaut et quel verre lui faut-il ?",
+        "corrige_etapes": [
+          "1) Aïssatou est myope : l'image des objets éloignés se forme devant la rétine. La cause peut être un globe oculaire trop long ou un cristallin trop convergent.",
+          "2) Elle doit porter des verres divergents : ils écartent les rayons avant leur entrée dans l'œil, ce qui reporte l'image sur la rétine.",
+          "3) $f = \\frac{1}{C} = \\frac{1}{-2} = -0{,}5\\text{ m} = -50\\text{ cm}$ (la distance focale est négative pour une lentille divergente).",
+          "4) Moussa est hypermétrope : l'image se forme derrière la rétine pour les objets proches. Il lui faut des verres convergents, qui rapprochent le point de convergence des rayons."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -40288,6 +40302,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Une famille laisse un fourneau à charbon (*fourneau malgache*) allumé toute la nuit dans une chambre fermée pendant la saison fraîche. Au matin, plusieurs membres souffrent de violents maux de tête et de vertiges. L’analyse sanguine révèle que $30\\,\\%$ de leur hémoglobine est bloquée par du monoxyde de carbone ($\\text{CO}$) sous forme de carboxyhémoglobine ($\\text{HbCO}$).\n1. Expliquez pourquoi le $\\text{CO}$ empêche le transport normal du dioxygène par le sang.\n2. Quel comportement dangereux à l’origine de cet accident faut-il absolument éviter ?\n3. Citez deux autres substances toxiques présentes dans la fumée de cigarette et leurs effets sur l’appareil respiratoire.",
         "corrige": "1. Le monoxyde de carbone ($\\text{CO}$) se fixe sur l’**hémoglobine** au même endroit que le dioxygène, mais de façon beaucoup plus stable (environ 200 fois plus forte). Les $30\\,\\%$ d’hémoglobine bloquée ne peuvent plus transporter de $\\text{O}_2$, entraînant une asphyxie des organes (notamment le cerveau, d’où vertiges et maux de tête).\n2. Il ne faut jamais laisser un fourneau à charbon allumé dans une pièce fermée et non ventilée.\n3. Les **goudrons** (détruisent les cils bronchiques, encrassent les poumons et causent des cancers) et la **nicotine** (provoque une forte dépendance et accélère le rythme cardiaque).",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les poumons d'un adulte de Dakar",
+        "enonce": "Au repos, un adulte de Dakar inspire en moyenne $0{,}5\\text{ L}$ d'air par mouvement respiratoire, à raison de $15$ mouvements par minute. L'air inspiré contient $21\\ \\%$ de dioxygène ; l'air expiré en contient $16\\ \\%$ (valeurs simplifiées, données à titre d'exercice). La surface totale d'échange des alvéoles pulmonaires est d'environ $70\\text{ m}^2$.\n1) Calculer le volume d'air inspiré par minute, puis par heure.\n2) Calculer le volume de dioxygène absorbé par minute.\n3) Une salle de classe mesure $7\\text{ m}$ sur $8\\text{ m}$. Comparer sa surface à celle des alvéoles. Pourquoi cette grande surface est-elle utile aux échanges gazeux ?",
+        "corrige_etapes": [
+          "1) Débit : $0{,}5 \\times 15 = 7{,}5\\text{ L/min}$, soit $7{,}5 \\times 60 = 450\\text{ L}$ par heure.",
+          "2) Le dioxygène absorbé représente $21\\ \\% - 16\\ \\% = 5\\ \\%$ du volume d'air inspiré : $7{,}5 \\times 0{,}05 = 0{,}375\\text{ L}$ de $\\text{O}_2$ par minute.",
+          "3) Surface de la classe : $7 \\times 8 = 56\\text{ m}^2$. Les alvéoles offrent $70\\text{ m}^2$, soit environ $1{,}25$ fois la surface de la classe. Cette grande surface, très fine et très vascularisée, permet de faire passer rapidement beaucoup de dioxygène vers le sang et de dioxyde de carbone vers l'air."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -41841,6 +41868,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Lors d’une campagne de dépistage gratuit à l’hôpital régional de Thiès, on réalise des analyses urinaires chez deux patients :\n- Patient A : glycémie à jeun = $2{,}4\\text{ g/L}$ (normale $\\le 1{,}1\\text{ g/L}$), présence de glucose dans l’urine, absence de protéines.\n- Patient B : glycémie normale ($0{,}95\\text{ g/L}$), absence de glucose dans l’urine, présence importante de protéines dans l’urine et hypertension artérielle ancienne.\n\n1. Nommez l’anomalie urinaire présentée par le patient A et expliquez son origine.\n2. Nommez l’anomalie présentée par le patient B et indiquez quelle structure du néphron est probablement altérée.\n3. Proposez trois mesures concrètes de prévention contre l’insuffisance rénale.",
         "corrige": "1. Le patient A présente une **glycosurie** (présence de glucose dans l’urine). Sa glycémie ($2{,}4\\text{ g/L}$) dépasse le seuil maximal de réabsorption rénale ($\\approx 1{,}6\\text{ à }1{,}8\\text{ g/L}$) : le tube rénal ne peut plus réabsorber tout le glucose filtré, signe probable d’un **diabète sucré**.\n2. Le patient B présente une **protéinurie** (albumine dans l’urine). Elle traduit une lésion de la **barrière de filtration glomérulaire** (glomérule de Malpighi / capsule de Bowman), souvent fragilisée par une hypertension artérielle non traitée.\n3. Trois mesures de prévention : (a) boire $1{,}5\\text{ à }2\\text{ L}$ d’eau potable par jour ; (b) réduire sa consommation de sel et surveiller régulièrement sa tension artérielle et sa glycémie ; (c) éviter l’automédication (anti-inflammatoires, plantes toxiques) et les produits dépigmentants.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Glucose dans l'urine : le dépistage du diabète à Touba",
+        "enonce": "Lors d'une campagne de dépistage à Touba, on trouve du glucose dans l'urine d'un patient. Chez un sujet sain, les glomérules filtrent $180\\text{ L}$ de plasma par jour et le glucose est entièrement réabsorbé par le tube urinaire tant que sa concentration dans le sang ne dépasse pas $1{,}8\\text{ g/L}$ (seuil simplifié). La glycémie du patient est de $3\\text{ g/L}$.\n1) Calculer la masse de glucose filtrée par jour chez le patient.\n2) Calculer la masse maximale de glucose que le rein peut réabsorber par jour, puis la masse de glucose rejetée dans l'urine.\n3) Pourquoi l'urine d'un sujet sain ne contient-elle pas de glucose ?",
+        "corrige_etapes": [
+          "1) Masse filtrée $= 180 \\times 3 = 540\\text{ g}$ de glucose par jour.",
+          "2) Le rein réabsorbe au maximum la quantité filtrée au seuil de $1{,}8\\text{ g/L}$ : $180 \\times 1{,}8 = 324\\text{ g}$ par jour. Glucose rejeté : $540 - 324 = 216\\text{ g}$ par jour (glycosurie, signe d'un excès de sucre dans le sang).",
+          "3) Chez un sujet sain, la glycémie reste sous le seuil : tout le glucose filtré est réabsorbé dans le tube urinaire et retourne dans le sang, donc l'urine n'en contient pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -42359,6 +42399,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Lors d’une étude immunologique, on mesure le taux d’anticorps anti-antigène A dans le sang d’un animal après un 1er contact (jour 0) puis après un 2e contact avec le même antigène A (jour 30) :\n- Après le 1er contact : les anticorps apparaissent au jour 7 et atteignent un pic de $20$ unités au jour 14.\n- Après le 2e contact : les anticorps augmentent dès le jour 32 et atteignent un pic de $200$ unités au jour 36, puis restent élevés plusieurs mois.\n\n1. Comparez le délai d’apparition et l’intensité de la production d’anticorps entre le 1er et le 2e contact.\n2. Quelle propriété fondamentale du système immunitaire est ainsi démontrée ?\n3. Expliquez brièvement quelles cellules permettent cette réaction améliorée lors du 2e contact.",
         "corrige": "1. Lors du 2e contact (**réponse secondaire**), le délai est beaucoup plus **court** (2 jours au lieu de 7 jours) et la production d’anticorps est **10 fois plus intense** ($200$ unités contre $20$) et plus durable.\n2. Cette expérience démontre l’existence de la **mémoire immunitaire**.\n3. Lors du 1er contact, l’organisme a conservé des **lymphocytes B mémoires** spécifiques de l’antigène A, capables de se multiplier et de produire massivement des anticorps dès la réapparition de cet antigène.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La rougeole d'un enfant de Fatick",
+        "enonce": "Un enfant de Fatick a eu la rougeole à $5$ ans. À $12$ ans, il est exposé au virus par son petit frère malade, mais ne tombe pas malade. On mesure le taux d'anticorps anti-rougeole (en unités arbitraires, UA) : après la maladie à $5$ ans, il atteint un maximum de $5\\text{ UA}$ au bout de $12$ jours ; après l'exposition à $12$ ans, il atteint $100\\text{ UA}$ au bout de $3$ jours.\n1) Comparer l'intensité et la rapidité des deux réponses (calculer le rapport des taux maximaux).\n2) Quelles cellules expliquent cette différence ? Comment s'appelle la seconde réponse ?\n3) Pourquoi l'enfant n'a-t-il pas eu de symptômes la seconde fois ?",
+        "corrige_etapes": [
+          "1) Le maximum passe de $5$ à $100\\text{ UA}$, soit $\\frac{100}{5} = 20$ fois plus ; il est atteint en $3$ jours au lieu de $12$, donc $4$ fois plus vite.",
+          "2) Ce sont les lymphocytes mémoire, formés lors du premier contact avec le virus. La seconde réponse s'appelle la réponse secondaire.",
+          "3) Les anticorps sont produits très vite et en grande quantité : le virus est neutralisé avant d'avoir pu se multiplier et provoquer la maladie. L'enfant est immunisé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -42879,6 +42932,20 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "On met en culture des cellules immunitaires en présence d’un antigène X (globules rouges de mouton) dans quatre milieux différents et on mesure la production d’anticorps anti-X :\n- Milieu 1 : Macrophages seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 2 : Lymphocytes B seuls + Antigène X → Production très faible.\n- Milieu 3 : Lymphocytes T4 seuls + Antigène X → Aucune production d’anticorps.\n- Milieu 4 : Macrophages + Lymphocytes T4 + Lymphocytes B + Antigène X → Production massive d’anticorps.\n\n1. Quelles cellules sont réellement capables de fabriquer les anticorps ? Justifiez à l’aide des milieux 1, 2 et 3.\n2. Pourquoi la production est-elle massive dans le milieu 4 ?\n3. Quel phénomène immunologique fondamental cette expérience illustre-t-elle ?",
         "corrige": "1. Seuls les **lymphocytes B** fabriquent les anticorps : ni les macrophages seuls (milieu 1) ni les LT4 seuls (milieu 3) n’en produisent, alors que les LB seuls en produisent faiblement (milieu 2).\n2. Dans le milieu 4, les macrophages présentent l’antigène aux **LT4**, qui stimulent fortement la multiplication et la transformation des **LB** en producteurs massifs d’anticorps.\n3. Cette expérience illustre la **coopération cellulaire**, indispensable à une réponse immunitaire spécifique efficace.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les ganglions gonflés de Mariama à Mbour",
+        "enonce": "Mariama, élève à Mbour, a une angine : elle a mal à la gorge, de la fièvre et des ganglions gonflés et douloureux dans le cou. Le médecin lui explique que ses ganglions travaillent.\n1) À quelle catégorie d'organes appartiennent les ganglions : lymphoïdes centraux ou périphériques ?\n2) Quel est le rôle d'un ganglion lymphatique dans une infection ?\n3) Pourquoi les ganglions du cou, et non ceux de l'aine, sont-ils gonflés ?\n4) Citer deux types de cellules immunitaires qui se multiplient dans ces ganglions.",
+        "corrige_etapes": [
+          "1) Les ganglions sont des organes lymphoïdes périphériques (les organes centraux sont la moelle osseuse et le thymus).",
+          "2) Les ganglions filtrent la lymphe : ils retiennent les microbes et leurs antigènes, et les lymphocytes y rencontrent l'antigène, se multiplient et fabriquent des anticorps. Cette activité intense fait gonfler le ganglion.",
+          "3) Les ganglions du cou drainent la lymphe de la gorge, siège de l'infection : ce sont les premiers à recevoir les microbes.",
+          "4) Les lymphocytes B (qui deviennent plasmocytes et sécrètent des anticorps) et les lymphocytes T (par exemple les T4)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -43390,6 +43457,20 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Madame N., de groupe $A^-$, attend son premier enfant dont le groupe sanguin est $A^+$. La première grossesse se déroule normalement, mais lors de l’accouchement, quelques globules rouges du bébé passent dans la circulation sanguine de la mère.\n1. Quelle réaction immunitaire se déclenche chez Madame N. après cet accouchement ?\n2. Expliquez le risque encouru si Madame N. attend un deuxième enfant également de groupe $\\text{Rh}^+$ sans suivi médical.\n3. Quelle mesure médicale simple permet d’éviter cet accident ?",
         "corrige": "1. Les hématies $\\text{Rh}^+$ du bébé sont reconnues comme du non-soi par le système immunitaire de la mère $\\text{Rh}^-$, qui fabrique alors des **anticorps anti-Rhésus** (et des lymphocytes mémoires).\n2. Lors d’une deuxième grossesse $\\text{Rh}^+$, ces anticorps anti-Rhésus maternels peuvent traverser le placenta et détruire les globules rouges du fœtus (maladie hémolytique du nouveau-né).\n3. L’injection préventive d’**anticorps anti-D** à la mère juste après le premier accouchement détruit les hématies fœtales avant que la mère ne s’immunise.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La collecte de sang d'un lycée de Ziguinchor",
+        "enonce": "Lors d'une collecte organisée avec le centre de transfusion sanguine de Ziguinchor, $200$ élèves et enseignants donnent leur sang. La répartition des groupes (valeurs simplifiées) est : $90$ de groupe O, $50$ de groupe A, $50$ de groupe B et $10$ de groupe AB. On ne considère que le système ABO.\n1) Calculer le pourcentage de chaque groupe dans l'échantillon.\n2) Quel groupe est donneur universel ? Combien de dons pourraient être transfusés à un patient du groupe AB ?\n3) Combien de donneurs peuvent donner à un patient de groupe B ? Quel pourcentage des donneurs cela représente-t-il ?\n4) Un patient de groupe O ne peut recevoir que quel groupe ? Combien de dons lui conviennent ?",
+        "corrige_etapes": [
+          "1) O : $\\frac{90}{200} = 45\\ \\%$ ; A : $25\\ \\%$ ; B : $25\\ \\%$ ; AB : $\\frac{10}{200} = 5\\ \\%$.",
+          "2) Le groupe O est donneur universel (ses globules rouges n'ont aucun antigène A ni B). Un patient AB, receveur universel, peut recevoir les $200$ dons.",
+          "3) Un patient B (anticorps anti-A dans le plasma) peut recevoir les groupes B et O : $50 + 90 = 140$ dons, soit $\\frac{140}{200} = 70\\ \\%$.",
+          "4) Un patient O possède des anticorps anti-A et anti-B : il ne peut recevoir que du sang O, donc $90$ dons sur $200$ (soit $45\\ \\%$)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -43914,6 +43995,20 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Lors d’une causerie éducative dans un collège de Thiès, un parent affirme : « Mon enfant a la grippe, je vais lui acheter des antibiotiques à la boutique, et je ne vois pas l’intérêt de le vacciner tant qu’il est en bonne santé. »\n1. Relevez les deux erreurs scientifiques contenues dans cette affirmation et corrigez chacune d’elles.\n2. Citez trois maladies contre lesquelles le Programme Élargi de Vaccination (PEV) protège gratuitement les enfants au Sénégal.\n3. Quel risque de santé publique fait courir l’achat d’antibiotiques sans ordonnance ?",
         "corrige": "1. **Erreur 1** : la grippe est une maladie **virale**, or les antibiotiques n’agissent que contre les **bactéries** (ils sont inutiles contre la grippe).\n   **Erreur 2** : la vaccination est une mesure **préventive** qui doit justement être réalisée **quand on est en bonne santé**, avant la rencontre avec le microbe.\n2. Exemples de maladies du PEV au Sénégal : **tuberculose (BCG)**, **poliomyélite**, **rougeole**, **tétanos**, **hépatite B**, **fièvre jaune** (3 au choix).\n3. L’automédication par antibiotiques favorise la sélection de bactéries résistantes (**antibiorésistance**), rendant les infections bactériennes futures beaucoup plus difficiles à guérir.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Une morsure de vipère à Kolda",
+        "enonce": "Un cultivateur de Kolda est mordu à la jambe par une vipère. Au centre de santé, l'infirmier lui injecte un sérum antivenimeux fabriqué à partir d'anticorps d'un animal immunisé contre le venin, puis lui administre aussi une injection antitétanique de rappel.\n1) De quel type d'aide à l'immunité relève le sérum antivenimeux ? Pourquoi le vaccin contre le venin serait-il inutile dans cette urgence ?\n2) Quelle est l'origine des anticorps du sérum ?\n3) Le sérum protège-t-il durablement le cultivateur contre une nouvelle morsure ? Justifier.\n4) Quel est l'intérêt du rappel antitétanique ?",
+        "corrige_etapes": [
+          "1) Le sérum antivenimeux est une sérothérapie : il apporte des anticorps tout faits (immunité passive), donc une action immédiate. Un vaccin stimulerait la production d'anticorps par l'organisme (immunité active), mais cette réponse prend plusieurs jours, trop longtemps avant que le venin n'agisse.",
+          "2) Les anticorps viennent d'un animal (par exemple un cheval) immunisé au préalable avec de petites doses de venin.",
+          "3) Non : ces anticorps sont étrangers à l'organisme, qui ne les renouvelle pas ; ils disparaissent en quelques jours ou semaines et le cultivateur ne garde pas de cellules mémoire.",
+          "4) Le rappel stimule les lymphocytes mémoire contre la toxine tétanique : la réponse secondaire est rapide et forte, ce qui protège contre le tétanos après une plaie souillée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

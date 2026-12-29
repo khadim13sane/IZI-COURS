@@ -313,6 +313,19 @@
       "enonce": "Une famille laisse un fourneau à charbon (*fourneau malgache*) allumé toute la nuit dans une chambre fermée pendant la saison fraîche. Au matin, plusieurs membres souffrent de violents maux de tête et de vertiges. L’analyse sanguine révèle que $30\\,\\%$ de leur hémoglobine est bloquée par du monoxyde de carbone ($\\text{CO}$) sous forme de carboxyhémoglobine ($\\text{HbCO}$).\n1. Expliquez pourquoi le $\\text{CO}$ empêche le transport normal du dioxygène par le sang.\n2. Quel comportement dangereux à l’origine de cet accident faut-il absolument éviter ?\n3. Citez deux autres substances toxiques présentes dans la fumée de cigarette et leurs effets sur l’appareil respiratoire.",
       "corrige": "1. Le monoxyde de carbone ($\\text{CO}$) se fixe sur l’**hémoglobine** au même endroit que le dioxygène, mais de façon beaucoup plus stable (environ 200 fois plus forte). Les $30\\,\\%$ d’hémoglobine bloquée ne peuvent plus transporter de $\\text{O}_2$, entraînant une asphyxie des organes (notamment le cerveau, d’où vertiges et maux de tête).\n2. Il ne faut jamais laisser un fourneau à charbon allumé dans une pièce fermée et non ventilée.\n3. Les **goudrons** (détruisent les cils bronchiques, encrassent les poumons et causent des cancers) et la **nicotine** (provoque une forte dépendance et accélère le rythme cardiaque).",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les poumons d'un adulte de Dakar",
+      "enonce": "Au repos, un adulte de Dakar inspire en moyenne $0{,}5\\text{ L}$ d'air par mouvement respiratoire, à raison de $15$ mouvements par minute. L'air inspiré contient $21\\ \\%$ de dioxygène ; l'air expiré en contient $16\\ \\%$ (valeurs simplifiées, données à titre d'exercice). La surface totale d'échange des alvéoles pulmonaires est d'environ $70\\text{ m}^2$.\n1) Calculer le volume d'air inspiré par minute, puis par heure.\n2) Calculer le volume de dioxygène absorbé par minute.\n3) Une salle de classe mesure $7\\text{ m}$ sur $8\\text{ m}$. Comparer sa surface à celle des alvéoles. Pourquoi cette grande surface est-elle utile aux échanges gazeux ?",
+      "corrige_etapes": [
+        "1) Débit : $0{,}5 \\times 15 = 7{,}5\\text{ L/min}$, soit $7{,}5 \\times 60 = 450\\text{ L}$ par heure.",
+        "2) Le dioxygène absorbé représente $21\\ \\% - 16\\ \\% = 5\\ \\%$ du volume d'air inspiré : $7{,}5 \\times 0{,}05 = 0{,}375\\text{ L}$ de $\\text{O}_2$ par minute.",
+        "3) Surface de la classe : $7 \\times 8 = 56\\text{ m}^2$. Les alvéoles offrent $70\\text{ m}^2$, soit environ $1{,}25$ fois la surface de la classe. Cette grande surface, très fine et très vascularisée, permet de faire passer rapidement beaucoup de dioxygène vers le sang et de dioxyde de carbone vers l'air."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
