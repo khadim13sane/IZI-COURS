@@ -608,7 +608,7 @@
 :root[data-theme="dark"] .cv-card { background: #1A1736; border-color: rgba(255, 255, 255, 0.1); border-left-color: var(--ac); border-top-color: var(--ac); }
 .cv-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
 .cv-brand {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -620,7 +620,7 @@
 }
 .cv-badge {
   flex-shrink: 0;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   padding: 2px 8px;
   border-radius: 999px;
@@ -656,7 +656,7 @@
   display: inline-flex;
   align-items: center;
   gap: 3px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 999px;
@@ -722,7 +722,7 @@
 /* Cartes de leçons épurées : repère, titre centré, boutons */
 .cv-card { gap: 10px; padding: 14px 16px 16px; min-height: 190px; }
 .cv-top { align-items: center; }
-.cv-num { align-self: auto; font-size: 0.74rem; white-space: nowrap; }
+.cv-num { align-self: auto; font-size: 0.75rem; white-space: nowrap; }
 .cv-main {
   flex: 1 1 auto;
   display: flex;

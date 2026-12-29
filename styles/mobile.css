@@ -354,3 +354,49 @@
     text-align: left;
   }
 }
+
+/* ---------- Écrans tactiles (téléphones ET tablettes) : cibles de 44 px minimum ----------
+   Les règles < 640 px ci-dessus ne couvraient pas les tablettes (640-1024 px) ni les liens
+   texte. On se fie au type de pointeur plutôt qu'à la largeur. */
+@media (pointer: coarse) {
+  .btn-sm,
+  .dash-btn {
+    min-height: 44px;
+  }
+
+  .brand-link,
+  .ld-header-start {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .demo-banner-close,
+  .back-to-top-btn,
+  .cs-mobile-close-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  .cs-sublink,
+  .cs-all-class-link,
+  .breadcrumb a,
+  .site-footer a,
+  .dash-card-head a,
+  .cl-eyebrow,
+  .pass-teaser-link,
+  .ld-footer-col-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .cs-sublink,
+  .cs-all-class-link {
+    display: flex;
+  }
+
+  .faq-item summary {
+    min-height: 44px;
+  }
+}

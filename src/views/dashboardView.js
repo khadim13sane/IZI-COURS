@@ -2,6 +2,7 @@
  * Espace élève : tableau de bord de l'accueil connecté (#/app).
  * Tout vient de l'état local (progression, quiz, examens blancs) : aucune donnée inventée.
  */
+import { realFirstName, realFullName } from '../utils/profileName.js';
 import { dashIcon } from '../components/dashIcons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
@@ -101,7 +102,7 @@ export function renderDashboardView(store) {
   const profile = state.profile || {};
   const cls = store.getClassById(profile.classId || '3eme') || state.classes[0];
   const subjects = (cls?.subjects || []).map((id) => store.getSubjectById(id)).filter(Boolean);
-  const firstName = getCurrentUser()?.name?.split(' ')[0] || profile.firstName || '';
+  const firstName = getCurrentUser()?.name?.split(' ')[0] || realFirstName(profile);
   const stats = store.getProgressStats(cls.id);
   const streak = store.getStreak();
   const countdown = getExamCountdownInfo(cls.id);
@@ -129,8 +130,8 @@ export function renderDashboardView(store) {
   const quizAvg = quizPercents.length ? Math.round(quizPercents.reduce((a, b) => a + b, 0) / quizPercents.length) : null;
   const activeDays = new Set(quizEntries.map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : '')).filter(Boolean)).size;
   const doneCount = (state.completedLessons || []).length;
-  const parentSummary = `Bilan Daradji de ${profile.firstName || firstName} (${cls.name}) : ${doneCount} leçon(s) terminée(s), moyenne quiz ${quizAvg != null ? `${quizAvg}%` : 'aucun quiz encore'}, ${activeDays} jour(s) actif(s).`;
-  const fullName = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || firstName;
+  const parentSummary = `Bilan Daradji de ${realFirstName(profile) || firstName || 'l’élève'} (${cls.name}) : ${doneCount} leçon(s) terminée(s), moyenne quiz ${quizAvg != null ? `${quizAvg}%` : 'aucun quiz encore'}, ${activeDays} jour(s) actif(s).`;
+  const fullName = realFullName(profile) || firstName || 'Élève';
 
   const examName = countdown?.examName === 'BAC' ? 'Baccalauréat' : 'BFEM';
   const years = ANNALES_PAPERS.filter((p) => p.exam === examName)

@@ -1,3 +1,4 @@
+import { realFirstName } from '../utils/profileName.js';
 import {
   buildAssistantContext,
   generateAssistantReply,
@@ -116,7 +117,7 @@ export function renderAssistantPageView(store, params = {}) {
   }
 
   const { profile } = store.getState();
-  const firstName = (profile?.firstName || 'Élève').trim() || 'Élève';
+  const firstName = realFirstName(profile) || 'Élève';
   const ctx = buildAssistantContext(store, {
     lessonId: params.lecon || null,
     classId: params.classe || null,
