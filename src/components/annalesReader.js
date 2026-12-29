@@ -501,6 +501,38 @@ function renderSubjectExerciseBlock(ex, idx) {
   `;
 }
 
+/** Sujet PDF officiel dont l'énoncé est transcrit : exercices lisibles sous le PDF (figures : voir le PDF). */
+function renderTranscribedSubject(paper) {
+  if (!paper.corrigesTranscritsPayants || !(paper.exercises || []).length) return '';
+  const missing = (paper.notTranscribed || []).filter(Boolean);
+  return `<div class="ar-transcribed">
+    <p class="ar-transcribed-note muted">Énoncé transcrit par DaradjiSN pour une lecture facile sur téléphone. Les figures, courbes et tableaux restent dans le sujet officiel (PDF) ci-dessus, qui fait foi.</p>
+    ${missing.length ? `<ul class="ar-transcribed-missing muted">${missing.map((m) => `<li>${formatMathInline(String(m))}</li>`).join('')}</ul>` : ''}
+    <div class="ar-exercises-stack">
+      ${paper.exercises.map((ex, idx) => renderSubjectExerciseBlock(ex, idx)).join('')}
+    </div>
+  </div>`;
+}
+
+/** Corrigé transcrit (Pass) sous les corrigés officiels : chargé au clic, jamais d'ouverture automatique de la modale. */
+function renderTranscribedCorrection(paper) {
+  if (!paper.corrigesTranscritsPayants || !(paper.exercises || []).length) return '';
+  const loaded = getCachedCorrections(paper.id);
+  const head = `<div class="ar-part-banner ar-part-banner--solution ar-transcribed-banner">
+    <div><span class="ar-part-kicker">CORRIGÉ DÉTAILLÉ DARADJISN · PASS</span>
+    <h3>Corrigé rédigé question par question</h3></div></div>`;
+  if (loaded) {
+    return `<div class="ar-transcribed-corr">${head}<div class="ar-solutions-stack">
+      ${(withCorrections(paper).exercises || []).map((ex, idx) => renderCorrectionExerciseBlock(paper, ex, idx)).join('')}
+    </div></div>`;
+  }
+  return `<div class="ar-transcribed-corr" id="ar-tcorr" data-ar-tcorr="${escapeHtml(paper.id)}">${head}
+    <p class="muted">Le corrigé officiel est ci-dessus. Le corrigé détaillé DaradjiSN, question par question, est inclus dans le Pass.</p>
+    <button type="button" class="btn btn-primary btn-sm" data-ar-tcorr-btn>Voir le corrigé détaillé</button>
+    <div data-ar-tcorr-msg class="muted" role="status" aria-live="polite"></div>
+  </div>`;
+}
+
 function renderCorrectionExerciseBlock(paper, ex, idx) {
   const assistantPrompt = encodeURIComponent(
     `Explique-moi étape par étape ${ex.title} du sujet ${paper.exam} ${paper.year} (${paper.subjectLabel}).`
@@ -804,7 +836,8 @@ export function renderAnnalesReader(rawPaperId) {
                           </div>`
                         : `<p class="muted">Lien PDF du sujet indisponible.</p>`
                     }
-                  </div>`
+                  </div>
+                  ${renderTranscribedSubject(paper)}`
                 : `${renderOfficialHeader(paper.officialHeader, paper)}
                    ${renderPaperSupportText(paper, typeEpreuve)}
                    <div class="ar-exercises-stack">
@@ -850,7 +883,7 @@ export function renderAnnalesReader(rawPaperId) {
                         </div>
                       </div>`
                         )
-                        .join('')
+                        .join('') + renderTranscribedCorrection(paper)
                     : needsServerCorrections(paper) && !getCachedCorrections(paper.id)
                       ? `<div class="ar-corr-loading" id="ar-corr-loading" data-ar-corr-load="${escapeHtml(paper.id)}" role="status" aria-live="polite">
                           <p class="muted">Chargement du corrigé…</p>
@@ -1082,6 +1115,31 @@ export function bindAnnalesReader(container, renderApp, paperId) {
       });
     };
     run();
+  }
+
+  // Corrigé transcrit d'un sujet PDF : au clic seulement (Pass vérifié côté client puis côté serveur).
+  const tcorr = root.querySelector('[data-ar-tcorr]');
+  if (tcorr) {
+    const id = tcorr.dataset.arTcorr;
+    const btn = tcorr.querySelector('[data-ar-tcorr-btn]');
+    const msg = tcorr.querySelector('[data-ar-tcorr-msg]');
+    btn?.addEventListener('click', () => {
+      if (!isAdminBypassActive() && !hasActivePass()) {
+        openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' });
+        return;
+      }
+      btn.disabled = true;
+      msg.textContent = 'Chargement du corrigé…';
+      loadAnnaleCorrections(id).then((outcome) => {
+        if (!tcorr.isConnected) return;
+        btn.disabled = false;
+        if (outcome === 'ok') renderApp();
+        else if (outcome === 'login') { msg.textContent = 'Connecte-toi pour voir le corrigé.'; openAuthModal(); }
+        else if (outcome === 'pass') { msg.textContent = 'Ce corrigé est réservé au Pass Daraji.'; openPassPaywallModal({ feature: 'les corrigés détaillés des Annales 2020–2026' }); }
+        else if (outcome === 'missing') msg.textContent = 'Le corrigé de cette épreuve n’est pas disponible.';
+        else msg.textContent = 'Impossible de charger le corrigé (connexion requise).';
+      });
+    });
   }
 
   // Déblocage du corrigé (gratuit/Pass Daraji)

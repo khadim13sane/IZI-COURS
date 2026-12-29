@@ -19985,9 +19985,309 @@ export const ANNALES_PAPERS = [
   "description": "Épreuve officielle PDF de Physique-Chimie (série S1, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/epreuve-S1.pdf",
   "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Corrige-du-PC-S1.pdf",
-  "exercises": [],
+  "exercises": [
+   {
+    "id": "bac-s1-physique-chimie-2024-ex1",
+    "title": "EXERCICE 1 : Préparation d'un ester et de dérivés d'acide",
+    "points": 3,
+    "intro": "Les dérivés d'acide, notamment les dérivés d'acides carboxyliques, jouent un rôle crucial en chimie organique dans de nombreuses applications industrielles et biologiques. Très utilisés en chimie organique, avec des applications variées allant de la synthèse à la production industrielle et aux sciences biologiques, ils jouent un rôle important dans le domaine de la biochimie.\n1.1-Préparation d'un ester\nLe méthanoate d'éthyle est un ester utilisé comme solvant dans l'industrie des matières plastiques, mais également comme arôme pour la limonade et les essences aromatiques.\nUn groupe d'élèves prépare le méthanoate d'éthyle en faisant réagir un acide carboxylique A de masse volumique $\\rho_A = 1,2 \\text{ g}\\cdot\\text{mL}^{-1}$, de volume $V_A = 11,5 \\text{ mL}$ avec un alcool B de masse volumique $\\rho_B = 0,79 \\text{ g}\\cdot\\text{mL}^{-1}$.\n1.2- Préparation de dérivés d'acide\nOn donne en $\\text{g}\\cdot\\text{mol}^{-1} : \\text{M}(\\text{C}) = 12 ; \\text{M}(\\text{O}) = 16 ; \\text{M}(\\text{H}) = 1$",
+    "questions": [
+     {
+      "num": "1.1.1",
+      "text": "Donner les formules semi-développées de l'acide A et de l'alcool B puis écrire l'équation-bilan de la synthèse du méthanoate d'éthyle.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "1.1.2",
+      "text": "Déterminer le volume $V_B$ de l'alcool B qu'il faudrait mélanger avec l'acide A sachant que le mélange initial d'acide et d'alcool est équimolaire.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.1.3",
+      "text": "Après réaction, la masse de l'ester obtenu est $m_E = 14,8 \\text{ g}$. Déterminer le rendement r de la réaction.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.2.1",
+      "text": "La réaction entre l'acide A et le chlorure de thionyle ($\\text{SOC}\\ell_2$) donne un composé organique C. Écrire l'équation-bilan de cette réaction puis nommer le composé C en précisant sa fonction chimique.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "1.2.2",
+      "text": "On fait réagir le composé C avec l'alcool B. Écrire l'équation-bilan de la réaction puis donner ses caractéristiques.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "1.2.3",
+      "text": "le composé C réagit avec la N-méthyléthanamine ($\\text{C}_2\\text{H}_5-\\text{NH}-\\text{CH}_3$) pour donner un composé organique D. Donner la formule semi-développée et le nom du composé D.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.2.4.1",
+      "text": "Donner le nom et la fonction chimique du composé E.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.2.4.2",
+      "text": "Écrire l'équation-bilan de la réaction entre le composé E et l'alcool B.",
+      "bareme": "0,25pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-physique-chimie-2024-ex2",
+    "title": "EXERCICE 2 : Étude d'une solution d'amine",
+    "points": 3,
+    "intro": "Les amines sont des composés polyvalents et essentiels dans de nombreux domaines de la chimie, de la biologie, et de l'industrie. Leur réactivité et leurs propriétés chimiques permettent une large gamme d'applications pratiques et scientifiques.\nUn groupe d'élèves de terminale trouve dans le laboratoire de leur lycée une bouteille contenant une solution d'une amine B dont l'étiquette porte les indications suivantes :\n• Formule moléculaire : $\\left(\\text{CH}_3\\right)_3\\text{N}$\n• Pourcentage en masse : $p = 45,3 \\%$,\n• Densité par rapport à l'eau : $d = 0,86$\n• Masse molaire moléculaire : $59 \\text{ g}\\cdot\\text{mol}^{-1}$\nLes élèves se proposent de déterminer expérimentalement la concentration molaire volumique ainsi que le $\\text{pK}_a$ du couple auquel appartient cette amine.\nOn donne les masses molaires atomiques en $\\text{g}\\cdot\\text{mol}^{-1} : \\text{H} : 1,0 ; \\text{C} : 12 ; \\text{O} : 16 ; \\text{N} : 14$.",
+    "questions": [
+     {
+      "num": "2.1",
+      "text": "Ecrire l'équation-bilan de la réaction de cette amine avec l'eau, puis donner les couples acide/base mis en jeu.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.2",
+      "text": "Etablir l'expression de la concentration molaire volumique $C_0$ de la solution commerciale $(S_0)$ de cette amine en fonction de $p$, $d$ et de sa masse molaire $M_B$ puis calculer sa valeur à partir des données.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.3.1",
+      "text": "Décrire la préparation de $500 \\text{ mL}$ de la solution $S_1$ en précisant le matériel utilisé ainsi que le mode opératoire.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.3.2.1",
+      "text": "Faire le schéma annoté du dispositif de dosage.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.3.2.2",
+      "text": "Ecrire l'équation-bilan de la réaction support de ce dosage.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.3.2.3",
+      "text": "Définir l'équivalence acido-basique, puis à partir de la relation à l'équivalence calculer la concentration molaire volumique $C_1$ de la solution $S_1$, puis en déduire $C_0$.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "2.3.3",
+      "text": "Soit $V_A$ le volume d'acide versé. Montrer que pour $0 < V_A < V_{AE}$, la constante d'acidité du couple $\\text{BH}^+/\\text{B}$ auquel appartient l'amine peut s'exprimer sous la forme : $K_a \\left(\\text{BH}^+/\\text{B}\\right) = [\\text{H}_3\\text{O}^+] \\left(\\frac{V_{AE}}{V_A} - 1\\right)$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.3.4",
+      "text": "Une mesure du pH du milieu réactionnel lorsqu'on a versé un volume d'acide $V_A = \\frac{V_{AE}}{2}$, a donné $\\text{pH} = 9,9$. En déduire la valeur du $\\text{pK}_a$ du couple $(\\text{BH}^+/\\text{B})$.",
+      "bareme": "0,25pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-physique-chimie-2024-ex3",
+    "title": "EXERCICE 3 : Spectrographe de masse et étude de particules chargées",
+    "points": 4.75,
+    "intro": "Les spectrographes de masse sont des instruments utilisés dans de nombreux domaines. Leur capacité à identifier, quantifier et analyser les composés chimiques avec une grande précision en fait un outil essentiel pour la recherche scientifique, le diagnostic médical, la sécurité alimentaire, le contrôle environnemental, et bien d'autres applications industrielles.\nDonnées : $1 \\text{ u.m.a} = 1 \\text{ u} = 1,67 \\cdot 10^{-27} \\text{ Kg} ; L = d = 10 \\text{ cm} ; D = 20 \\text{ cm} ; e = 1,6 \\cdot 10^{-19} \\text{ C} ; v_0 = 1,0 \\cdot 10^6 \\text{ m}\\cdot\\text{s}^{-1}$ ; $U_1 = 10 \\text{ kV} ; B = 1,0 \\text{ T}$.",
+    "questions": [
+     {
+      "num": "3.1",
+      "text": "Un noyau d'hélium $_2^A\\text{He}^{2+}$ lancé à la vitesse $\\vec{v}_1$ dans un plan horizontal heurte un neutron $_0^1\\text{n}$ au repos. Ce dernier est projeté avec une vitesse $v'_2 = 1,6 v_1$ suivant la direction de $\\vec{v}_1$. Le choc étant élastique montrer que A = 4 sachant que $m(_2^A\\text{He}^{2+}) = A\\text{u}$ et $m(_0^1\\text{n}) = 1\\text{ u}$ où $\\text{u}$ représente l'unité de masse atomique.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.2.1",
+      "text": "Recopier le schéma de la figure 1 et y représenter le vecteur champ $\\vec{E}_0$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.2.2",
+      "text": "Etablir l'équation cartésienne de la trajectoire de cet ion pendant la traversée du condensateur.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.2.3",
+      "text": "Déterminer les valeurs des coordonnées du point de sortie S.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.2.4",
+      "text": "Quelle est la nature du mouvement de cet ion après sa sortie du condensateur ? Justifier.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.2.5",
+      "text": "Déterminer l'ordonnée $y_M$ du point d'impact de l'ion sur l'écran.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.3.1",
+      "text": "Etablir les expressions de $v_1$ et de $v_2$ en fonction de $e$, $U_1$, $m_1$ et ou $m_2$. Que vaut le rapport $\\frac{v_1}{v_2}$ ?",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.3.2",
+      "text": "Reprendre la figure 2, en y représentant la force magnétique $\\vec{F}_m$ au point T, le champ magnétique $\\vec{B}$ puis montrer que dans la zone où règne le champ $\\vec{B}$ chaque ion décrit un mouvement circulaire uniforme dont on déterminera les rayons respectifs $R_1$ et $R_2$. Faire l'application numérique",
+      "bareme": "1pt"
+     },
+     {
+      "num": "3.3.3",
+      "text": "Montrer que la distance $a = O_1O_2$ séparant les points d'impact des ions peut s'exprimer comme suit : $a = \\frac{2}{B} \\sqrt{\\frac{m_1 U_1}{e}} \\left(\\frac{2}{\\sqrt{3}} - 1\\right)$",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.3.4",
+      "text": "Calculer sa valeur. Les deux types d'ions sont-ils séparés ? Justifier.",
+      "bareme": "0,75pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-physique-chimie-2024-ex4",
+    "title": "EXERCICE 4 : Étude de circuits électriques (RC, RL et RLC)",
+    "points": 5.25,
+    "intro": "Les parties A, B et C sont indépendantes.\nDans toutes les parties on notera par $t = 0$ la date où les interrupteurs basculent vers leurs positions respectives choisies.\nOn considère le circuit électrique représenté sur la figure 3, qui comporte :\n- Un générateur idéal de tension, de force électromotrice $E = 12 \\text{ V}$.\n- Une bobine d'inductance $L$ et de résistance interne $r$.\n- Un condensateur de capacité $C = 2,0 \\cdot 10^{-7} \\text{ F}$.\n- Deux conducteurs ohmiques de résistances $R_1 = 10 \\ \\Omega$ et $R_2 = 30 \\ \\Omega$.\n- Quatre interrupteurs $K_1, K_2, K_3$ et $K_4$.",
+    "questions": [
+     {
+      "num": "4.1.1",
+      "text": "Etablir l'équation différentielle relative à la tension $u_c$ aux bornes du condensateur.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.1.2",
+      "text": "Donner la valeur de la tension $u_c$ en régime permanent.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.1.3",
+      "text": "Déterminer l'expression temporelle $u_c(t)$ en supposant que le condensateur est initialement déchargé.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.1.4",
+      "text": "Déterminer la durée nécessaire pour que la tension $u_c$ passe de $5 \\%$ à $95 \\%$ de sa valeur maximale.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.2.1",
+      "text": "Etablir l'équation différentielle relative à la tension $u_b$ aux bornes de la bobine.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.2.2",
+      "text": "Montrer qu'à la date $t = 0 \\text{ s}$, $u_b(0) = E$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.2.3",
+      "text": "L'expression de la tension $u_b(t)$ aux bornes de la bobine est : $u_b(t) = A_1 + B_1 e^{-\\frac{t}{\\tau_1}}$ avec $\\tau_1 = \\frac{L}{R_1+r}$. En exploitant les conditions initiales et le régime permanent, exprimer les constantes $A_1$ et $B_1$ en fonction de $E$, $r$ et $R_1$.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.2.4",
+      "text": "La figure 4, montre l'évolution de la tension $u_b(t)$ en fonction du temps. Soit (T) la droite tangente à la courbe $u_b(t)$ à la date $t = 0$. Montrer que l'équation de la tangente (T) est : $u_T(t) = -\\frac{R_1 E}{L} t + E$",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.2.5.1",
+      "text": "Montrer que : $\\frac{t_0}{t_1} = \\frac{R_1}{R_1 + r}$. Calculer la valeur de $r$ si $t_0 = 1,0 \\text{ ms}$ et $t_1 = 1,2 \\text{ ms}$.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.2.5.2",
+      "text": "Déterminer l'inductance $L$ de la bobine.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.3.1",
+      "text": "Etablir l'expression de l'intensité $i_5$ en fonction de $i_1$ et $i_4$ puis celle de l'intensité $i_1$ en fonction de $E$, $R_1$, $R_2$, et $i_4$.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.3.2",
+      "text": "Montrer que l'équation différentielle régissant l'intensité $i_4$ s'écrit : $\\frac{d i_4}{d t} + \\left(\\frac{R_1 r + R_2 r + R_1 R_2}{L \\times (R_1 + R_2)}\\right) i_4 = \\frac{R_2 E}{L \\times (R_1 + R_2)}$",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.3.3",
+      "text": "Vérifier que $i_4(t) = A_2 + B_2 e^{-\\frac{t}{\\tau_2}}$ est solution de l'équation différentielle où $A_2$, $B_2$ et $\\tau_2$ sont des constantes qu'on exprimera en fonction de $R_1$, $R_2$, $E$, $r$ et $L$.",
+      "bareme": "0,75pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-physique-chimie-2024-ex5",
+    "title": "EXERCICE 5 : Radioactivité et décroissance radioactive",
+    "points": 4,
+    "intro": "Dans beaucoup de pays développés ou en voie de développement, les centrales nucléaires fournissent l'essentiel des besoins en électricité. Elles utilisent l'énergie libérée lors de la fission contrôlée de noyaux d'uranium $_{92}^{235}\\text{U}$ en noyaux plus légers. Bien que ne rejetant pas de $\\text{CO}_2$ (g) dans l'atmosphère, ces fissions produisent des déchets radioactifs comme le cobalt 60 dont le traitement et le stockage sont complexes.\nLa découverte de la radioactivité a permis entre autres de faire de nombreuses avancées dans le domaine médical avec l'apparition des premières radiographies et des traitements par radiothérapie.\nOn donne les symboles des éléments chimiques avec leur numéro atomique : $_{25}\\text{Mn}$, $_{26}\\text{Fe}$, $_{27}\\text{Co}$, $_{28}\\text{Ni}$.\nDonnées : $M(\\text{Co}) = 60 \\text{ g}\\cdot\\text{mol}^{-1}$ ; $M(\\text{Ni}) = 59,7 \\text{ g}\\cdot\\text{mol}^{-1}$ ; Nombre d'Avogadro $N_A = 6,02 \\times 10^{23} \\text{ mol}^{-1}$ ; $1 \\text{ an} = 365 \\text{ jours}$.",
+    "questions": [
+     {
+      "num": "5.1",
+      "text": "Citez les trois (03) types de radioactivité.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "5.2",
+      "text": "Donner la signification des lettres X, A et Z pour un noyau noté $_Z^X\\text{A}$ ?",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "5.3-1",
+      "text": "Ecrire la réaction de désintégration d'un noyau de cobalt 60, puis en appliquant les lois de conservation à préciser identifier le noyau-fils émis.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.3-2",
+      "text": "Déterminer le nombre initial de noyaux radioactifs $N_0$ de cobalt 60 contenus dans une masse $m_0 = 1,2 \\text{ kg}$ de déchets renfermant $70 \\%$ en masse de cobalt 60.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "5.3-3",
+      "text": "On définit l'activité massique notée $A_m$ par le rapport de l'activité A sur la masse m à la date t. Calculer l'activité massique $A_{m0}$ du cobalt 60 à la date $t_0 = 0 \\text{ s}$ en l'exprimant en $\\text{Bq}\\cdot\\text{g}^{-1}$.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.3-4-1",
+      "text": "Tracer le graphe N=f(t) en complétant d'abord le tableau suivant et en prenant comme Échelles : 1 cm pour 1,31 ans et 1 cm pour $1,05 \\cdot 10^{24}$ noyaux",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "5.3-4-2",
+      "text": "Déterminer graphiquement la demi-vie $t_{1/2}$ du cobalt 60.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "5.3-4-3",
+      "text": "Calculer la masse du noyau-fils formé à la date $t_1$ correspondant à la date pour laquelle les trois quarts (3/4) des noyaux initiaux de cobalt 60 se sont désintégrés.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.3-4-4",
+      "text": "Calculer l'activité radioactive $A_1$ à la date $t_1$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "5.3-4-5",
+      "text": "On suppose que le cobalt 60 n'est plus radioactif lorsque le rapport $\\frac{N(t)}{N_0} = \\frac{1}{1000}$ avec $t = k t_{1/2}$, où k est un entier naturel. Déterminer k puis en déduire la durée nécessaire pour que le cobalt 60 ne soit plus radioactif.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.3-4-6",
+      "text": "Sachant que la désintégration du cobalt 60 aboutit à la formation d'un noyau stable, non radioactif. Conclure en justifiant la nécessité ou non d'enfouir le cobalt 60 pour des raisons de sécurité.",
+      "bareme": "0,25pt"
+     }
+    ]
+   }
+  ],
+  "notTranscribed": [
+   "Schéma du dispositif de dosage pH-métrique",
+   "Figure 1 et Figure 2 du sujet (dispositifs de déviation des ions)",
+   "Figure 3 (circuit électrique avec bobine et condensateur)",
+   "Figure 4 (courbe ub(t) et tangente (T))",
+   "Graphe N=f(t) de l'exercice 5"
+  ],
+  "corrigesTranscritsPayants": true,
   "typeEpreuve": "sciences",
-  "coefficient": 6
+  "coefficient": 6,
+  "corrigesServeur": true
  },
  {
   "id": "bac-s2-physique-chimie-2024-official-pdf",
@@ -20015,9 +20315,253 @@ export const ANNALES_PAPERS = [
   "description": "Épreuve officielle PDF de Physique-Chimie (série S2, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Epreuve-S2.pdf",
   "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/corrige-PC-S2.pdf",
-  "exercises": [],
+  "exercises": [
+   {
+    "id": "bac-s2-physique-chimie-2024-ex1",
+    "title": "EXERCICE 1",
+    "points": 4,
+    "intro": "L’acétate de benzyle ou l’éthanoate de benzyle de formule chimique $\\text{C}_9\\text{H}_{10}\\text{O}_2$ est un composé important dans l'industrie des parfums et des arômes. Apprécié pour son parfum floral et ses propriétés polyvalentes, il est utilisé comme solvant dans certaines synthèses organiques et il permet de donner le gout de fruits à des composés.\nAu laboratoire, l’éthanoate de benzyle peut être synthétisé en faisant réagir le phénylméthanol de formule $\\text{C}_6\\text{H}_5 - \\text{CH}_2 - \\text{OH}$ avec un acide carboxylique ou un de ses dérivés.\nMasses molaires en $\\text{g} \\cdot \\text{mol}^{-1}$ : Anhydride éthanoïque : $102$ ; éthanoate de benzyle : $150$ ; Phénylméthanol : $108$ ;\nMasse volumique de l’anhydride éthanoïque en $\\text{g} \\cdot \\text{cm}^{-3}$ : $1,08$.",
+    "questions": [
+     {
+      "num": "1.1.1",
+      "text": "Donner les caractéristiques de cette réaction. Pourquoi ajoute-t-on de l’acide sulfurique ?",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "1.1.3",
+      "text": "Ecrire l’équation bilan de cette réaction.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.2.1",
+      "text": "Quel est l’avantage de cette synthèse comparée à celle de la partie 1.1. ?",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "1.2.2",
+      "text": "Ecrire l’équation bilan de cette réaction.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "1.2.3",
+      "text": "Montrer qu’un réactif est utilisé en excès. Préciser lequel",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "1.2.4",
+      "text": "Calculer le rendement de cette réaction.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "1.3.1",
+      "text": "Déterminer les vitesses volumiques de disparition de cette réaction aux dates t1 = 40 min et t2 = 120 min",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "1.3.2",
+      "text": "Définir et déterminer le temps de demi-réaction.",
+      "bareme": "0,5pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s2-physique-chimie-2024-ex2",
+    "title": "EXERCICE 2",
+    "points": 4,
+    "intro": "Les amines sont des composés organiques qui peuvent être considérés comme des dérivés de l'ammoniac ($\\text{NH}_3$) où un ou plusieurs des atomes d'hydrogène sont remplacés par des groupes alkyle ou aryle.\nUn groupe d’élèves se propose d’étudier une amine notée B. Pour cela, les élèves introduisent une solution aqueuse de l’amine B de concentration molaire $C_0$ inconnue et de volume $V_0 = 20 \\text{ mL}$ dans une fiole jaugée de $500 \\text{ mL}$. Ils complètent jusqu’au trait de jauge avec de l’eau distillée. Ils obtiennent ainsi une solution aqueuse S.\nLes élèves dosent un volume $V = 20 \\text{ mL}$ de la solution S à l’aide d’une solution d’acide chlorhydrique ($\\text{H}_3\\text{O}^+ + \\text{C}\\ell^-$) de concentration molaire $C_a = 0,05 \\text{ mol} \\cdot \\text{L}^{-1}$.\n(voir tableau de valeurs du sujet officiel)",
+    "questions": [
+     {
+      "num": "2.1",
+      "text": "Définir une base selon Bronsted.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.2",
+      "text": "Faire un schéma annoté du dispositif de dosage.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.3.1",
+      "text": "Tracer la courbe de variation du pH du milieu en fonction du volume Va d’acide versé. Echelles : 1cm pour 5mL et 1 cm pour une unité de pH",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.3.2",
+      "text": "Déterminer graphiquement les coordonnées du point d’équivalence et la valeur du pka du couple acide/base. En déduire la formule et le nom de la base dosée. On donne : (CH3)3NH+/(CH3)3N : pKa = 9,8 ; C2H5NH3+/C2H5NH2 : pKa = 10,7 et NH4+/NH3 : pKa= 9,2.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "2.3.3",
+      "text": "Déterminer la concentration C0 de la solution de base.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.3.4",
+      "text": "Calculer les concentrations des espèces chimiques B de la base et BH+ de son acide conjugué en solution au moment où le volume d’acide chlorhydrique versé vaut 40 mL. Retrouver la valeur du pKa du couple BH+/B.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.4.1",
+      "text": "Ecrire l’équation bilan de la réaction support du dosage.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "2.4.2",
+      "text": "Calculer la constante de réaction Kr. Conclure.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "2.5",
+      "text": "En fait, l’amine est le produit d’une réaction de décarboxylation d’un acide \\alpha-aminé noté R-CH(NH2)COOH. Ecrire l’équation de décarboxylation et identifier R",
+      "bareme": "0,5 pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s2-physique-chimie-2024-ex3",
+    "title": "EXERCICE 3",
+    "points": 4,
+    "intro": "On considère un dispositif d’analyse de particules, constitué de trois parties : une chambre d’accélération, un filtre de vitesse et une chambre de déviation.\nDes ions positifs isotopes du cuivre $^{63}\\text{Cu}^{2+}$ et $^x\\text{Cu}^{2+}$ de même charge $q = 2e$, de masse respective $m = 63u$ et $m' = x u$, émis à partir du point $\\text{O}_1$ avec une vitesse initiale négligeable, sont accélérés entre $\\text{O}_1$ et $\\text{O}_2$ par la tension $U_0$ existant entre les plaques $\\text{P}_1$ et $\\text{P}_2$ telle que $|U_0| = |U_{\\text{P}_1\\text{P}_2}| = 5 \\cdot 10^3 \\text{ V}$.\nOn donne : $e = 1,6 \\cdot 10^{-19} \\text{ C}$ et $u = 1,67 \\cdot 10^{-27} \\text{ kg}$.",
+    "questions": [
+     {
+      "num": "3.1.1",
+      "text": "Quel est le signe de la tension $U_{\\text{P}_1\\text{P}_2}$? Justifier.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.1.2",
+      "text": "Calculer la vitesse v de l'isotope $^{63}\\text{Cu}^{2+}$ en $\\text{O}_2$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.1.3",
+      "text": "v et v' désignent respectivement les vitesses en $\\text{O}_2$ des deux isotopes $^{63}\\text{Cu}^{2+}$ et $^x\\text{Cu}^{2+}$. Etablir la relation entre v, v', m et m'.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.1.4",
+      "text": "Le rapport $\\frac{v}{v'} = 1,016$ ; en déduire la valeur entière x du nombre de masse de l'ion $^x\\text{Cu}^{2+}$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "3.2.1.",
+      "text": "Déterminer le sens du champ magnétique $\\vec{B}$ pour que les ions $^{63}\\text{Cu}^{2+}$, arrivant en $\\text{O}_2$, traversent le dispositif par un mouvement rectiligne uniforme avec la vitesse v.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "3.2.2.",
+      "text": "Exprimer l’intensité B du champ magnétique en fonction de v, U, d. Calculer B. Dans quel sens sont alors déviés les ions $^x\\text{Cu}^{2+}$ ?",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.2.3",
+      "text": "Déterminer la valeur B' du champ magnétique pour que les ions $^x\\text{Cu}^{2+}$ traversent le dispositif sans subir de déviation.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.3.1",
+      "text": "Etablir l'expression du rayon R de la trajectoire de l'ion $^{63}\\text{Cu}^{2+}$. Calculer R.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "3.3.2",
+      "text": "On place au niveau des collecteurs C et C’ un dispositif permettant de mesurer les intensités des courants I et I’ correspondant au nombre d’ions N et N’ y arrivant par seconde. On trouve que $I = \\frac{7}{3} I'$. En déduire les pourcentages en ions $^{63}\\text{Cu}^{2+}$ et $^x\\text{Cu}^{2+}$ dans le cuivre naturel.",
+      "bareme": "1pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s2-physique-chimie-2024-ex4",
+    "title": "EXERCICE 4",
+    "points": 4,
+    "intro": "Un générateur délivrant une tension alternative sinusoïdale de fréquence N, de valeur maximale $U_m$ et d’expression $u(t) = U_m \\cos(2\\pi Nt)$, un résistor de résistance $R = 16 \\; \\Omega$, une bobine d’inductance L et de résistance négligeable, un condensateur de capacité C et un ampèremètre (figure 3). Un oscilloscope bicourbe permet de visualiser les tensions $u(t)$ aux bornes du générateur et $u_L(t)$ aux bornes de la bobine.\n(voir figures 2, 3 et 4 du sujet officiel)",
+    "questions": [
+     {
+      "num": "4.1",
+      "text": "Reproduire la figure 3 sur la copie et préciser les branchements de l’oscilloscope permettant de visualiser u et uL.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.2.1",
+      "text": "identifier uL(t) sachant que la tension uL(t) est en avance de phase sur u(t) .",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "4.2.2",
+      "text": "Déterminer : - les tensions maximales Um aux bornes du générateur et ULm aux bornes de la bobine ; - la fréquence N de la tension u(t) délivrée par le générateur ; - la phase ($\\varphi_{u_L/u}$) de la tension uL(t) par rapport à la tension u(t).",
+      "bareme": "01pt"
+     },
+     {
+      "num": "4.3.1",
+      "text": "Écrire les équations horaires numériques des tensions u(t) et uL(t).",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "4.3.2",
+      "text": "Déterminer la phase ($\\varphi_{i/u}$) de l’intensité i(t) du courant par rapport à la tension u(t) aux bornes du générateur sachant que $\\varphi_{i/u} = \\varphi_{i/u_L} + \\varphi_{u_L/u}$.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.3.3",
+      "text": "Justifier que le circuit est à la résonance d’intensité.",
+      "bareme": "0,25pt"
+     },
+     {
+      "num": "4.4",
+      "text": "Déterminer : la valeur de l’intensité du courant mesurée par l’ampèremètre ; la valeur de l’inductance L ; la capacité C ; la largeur de la bande passante en fréquence $\\Delta N$.",
+      "bareme": "01pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s2-physique-chimie-2024-ex5",
+    "title": "EXERCICE 5",
+    "points": 4,
+    "intro": "En $1887$ le physicien allemand Heinrich HERTZ réalise des expériences sur les ondes électromagnétiques de grandes longueurs d’onde. Il remarque alors qu’un rayonnement peut favoriser des décharges électriques.\nDonnées : Constante de Planck : $h = 6,63 \\cdot 10^{-34} \\text{ J} \\cdot \\text{s}$ ; Électron volt ($\\text{eV}$) : $1,6 \\cdot 10^{-19} \\text{ J}$ ; célérité de la lumière : $c = 3,0 \\cdot 10^8 \\text{ m} \\cdot \\text{s}^{-1}$ ; masse électron $m_e = 9,1 \\cdot 10^{-31} \\text{ kg}$ ; nanomètre : $1 \\text{ nm} = 10^{-9} \\text{ m}$.",
+    "questions": [
+     {
+      "num": "5.1.1",
+      "text": "Définir l’effet photoélectrique. Quel modèle de la lumière permet de l’expliquer ?",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.1.2",
+      "text": "Calculer la vitesse de l’électron émis.",
+      "bareme": "0,5pt"
+     },
+     {
+      "num": "5.1.3",
+      "text": "Définir le travail d’extraction W0 puis calculer sa valeur pour le métal utilisé.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "5.1.4",
+      "text": "On éclaire le même métal par un autre laser de longueur d’onde $\\lambda_1 = 580 \\text{ nm}$. L’effet photo électrique est –il toujours observé ? Justifier la réponse.",
+      "bareme": "0,75pt"
+     },
+     {
+      "num": "5.2.1",
+      "text": "L’atome est au niveau d’énergie n = 2. Il absorbe un photon de longueur d’onde $\\lambda = 435,3 \\text{ nm}$. On note une transition du niveau d’énergie n = 2 au niveau d’énergie m. Déterminer la valeur de m puis schématiser la transition électronique correspondante.",
+      "bareme": "01pt"
+     },
+     {
+      "num": "5.2.2",
+      "text": "On éclaire le tube rempli de gaz hydrogène se trouvant à l’état fondamental avec un photon d’énergie E= 14,0 eV. Quel est l’état final de l’atome d’hydrogène ?",
+      "bareme": "0,5pt"
+     }
+    ]
+   }
+  ],
+  "notTranscribed": [
+   "Figure 1",
+   "Figure 2",
+   "Figure 3",
+   "Figure 4"
+  ],
+  "corrigesTranscritsPayants": true,
   "typeEpreuve": "sciences",
-  "coefficient": 6
+  "coefficient": 6,
+  "corrigesServeur": true
  },
  {
   "id": "bac-l2-svt-2024-official-pdf",
@@ -20393,9 +20937,241 @@ export const ANNALES_PAPERS = [
   "description": "Épreuve officielle PDF de Mathématiques (série S1, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/EPREUVE-MATH-S1S3.pdf",
   "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/02/Corrige_MATHS-S1S3-G1.pdf",
-  "exercises": [],
+  "exercises": [
+   {
+    "id": "bac-s1-maths-2023-ex1",
+    "title": "EXERCICE 1",
+    "points": 4,
+    "intro": "Dans le plan complexe rapporté à un repère orthonormé direct ($O ; \\vec{u}, \\vec{v}$) d’unité graphique $1\\text{ cm}$, on considère les points $A$, $B$, $C$ et $D$ d’affixes respectives : $Z_A = 1$, $Z_B = 1 - i\\sqrt{3}$, $Z_C = \\frac{1}{4} - i\\frac{\\sqrt{3}}{4}$ et $Z_D = 4$.",
+    "questions": [
+     {
+      "num": "1. a.",
+      "text": "Déterminer les éléments géométriques caractéristiques de $f$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "1. b.",
+      "text": "Déterminer l’image $(\\mathcal{C}')$ du cercle $(\\mathcal{C})$ de centre $A$ et de rayon $6$ par $f$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "2. a.",
+      "text": "Déterminer la nature et les éléments caractéristiques (excentricité, axes, directrices, foyers, et sommets) de $(\\mathcal{E})$.",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "2. b.",
+      "text": "Déterminer l’équation de la tangente $(\\mathbb{T})$ à $(\\mathcal{E})$ au point $E(2, 3)$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "2. c.",
+      "text": "Tracer soigneusement $(\\mathcal{E})$ et $(\\mathbb{T})$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "3. a.",
+      "text": "Montrer que $(\\Gamma)$ est l’image réciproque de $(\\mathcal{E})$ par $f$.",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "3. b.",
+      "text": "En déduire que $(\\Gamma)$ est une conique dont on déterminera la nature et les éléments caractéristiques (excentricité, axes, directrices, foyers, et sommets).",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "3. c.",
+      "text": "Tracer soigneusement $(\\Gamma)$ sur la même figure que $(\\mathcal{E})$.",
+      "bareme": "0,25 pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-maths-2023-ex2",
+    "title": "EXERCICE 2",
+    "points": 5,
+    "intro": "Une urne contient quinze ($15$) jetons indiscernables au toucher sur lesquels on a inscrit des entiers naturels en base $2$, $5$, $16$ et $10$. L’urne contient :\n- deux ($02$) jetons portant le nombre $a = \\overline{1001}_2$,\n- quatre ($04$) jetons portant le nombre $b = \\overline{431}_5$,\n- six ($06$) jetons portant le nombre $c = \\overline{7E6}_{16}$,\n- trois ($03$) jetons portant le nombre $d = 2023$.",
+    "questions": [
+     {
+      "num": "1. a.",
+      "text": "Déterminer les écritures des nombres $a$, $b$ et $c$ dans la base décimale.",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "1. b.",
+      "text": "Déterminer le reste dans la division euclidienne par $7$ de chacun des nombres inscrits sur les jetons.",
+      "bareme": "01 pt"
+     },
+     {
+      "num": "2. a.",
+      "text": "Démontrer que $S_{6n} \\equiv 3 [7]$.",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "2. b.",
+      "text": "Déterminer le reste de la division euclidienne de $S_{2023}$ par $7$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "3. a.",
+      "text": "Déterminer la loi de probabilité de $X$.",
+      "bareme": "01 pt"
+     },
+     {
+      "num": "3. b.",
+      "text": "Calculer son espérance mathématique $E(X)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "3. c.",
+      "text": "Calculer la probabilité d’avoir un gain qui dépasse l’espérance.",
+      "bareme": "0,5 pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-s1-maths-2023-ex3",
+    "title": "PROBLEME",
+    "points": 11,
+    "intro": "Le plan est muni d’un repère orthonormé $(O ; \\vec{i}, \\vec{j})$ d’unité graphique $3\\text{ cm}$. Partie A, B, C et D.",
+    "questions": [
+     {
+      "num": "PARTIE A 1.",
+      "text": "Déterminer le domaine de définition $D_m$ de $f_m$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE A 2. a.",
+      "text": "Montrer que $f_m$ est impaire.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE A 2. b.",
+      "text": "Calculer les limites de $f_m$ aux bornes de $D_m$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE A 2. c.",
+      "text": "Montrer que pour tout réel $m$ non nul, on a : $\\forall x \\in D_m, f_{(-m)}(x) = -f_m(x)$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE A 3. a.",
+      "text": "Etudier les variations de $f_m$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE A 3. b.",
+      "text": "Montrer que $f_m$ réalise une bijection de $D_m$ sur un intervalle $J$ à préciser.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE A 3. c.",
+      "text": "Soit $(f_m)^{-1}$ la bijection réciproque de $f_m$. Définir $(f_m)^{-1}$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE B 1.",
+      "text": "Dresser le tableau de variations de $f_1$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE B 2.",
+      "text": "Soit $(T)$ la tangente à $(C_1)$ au point d’abscisse $0$. Etudier la position de $(C_1)$ par rapport à $(T)$.",
+      "bareme": "01 pt"
+     },
+     {
+      "num": "PARTIE B 3.",
+      "text": "Construire dans le même repère $(C_1)$ et $(T)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE B 4.",
+      "text": "On note $C_{(f_1)^{-1}}$ la courbe représentative de $(f_1)^{-1}$ dans le plan muni du repère $(O ; \\vec{i}, \\vec{j})$. Par quelles transformations du plan obtient-on les courbes $C_{(-1)}$ et $C_{(f_1)^{-1}}$ à partir de $(C_1)$ ? (On ne demande pas de les construire).",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 1. a.",
+      "text": "Démontrer que $\\Phi \\circ f_1$ est une primitive de la fonction $x \\mapsto xf'_1(x)$ sur $]-1, 1[$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE C 1. b.",
+      "text": "Démontrer alors que pour tous réels $a$ et $b$ appartenant à l’intervalle $]-1, 1[$, on a : $\\int_a^b (f_1)^{-1}(t)dt = \\int_{f_1(a)}^{f_1(b)} tf'_1(t)dt$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 1. c.",
+      "text": "En déduire que pour tout réel $x$ appartenant à l’intervalle $]-1, 1[$, on a : $\\int_0^x (f_1)^{-1}(t)dt = \\int_0^{f_1(x)} tf'_1(t)dt$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "PARTIE C 2. a.",
+      "text": "Démontrer que $\\int_0^x tf'_1(t)dt = -\\frac{1}{2}\\ln(1 - x^2)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 2. b.",
+      "text": "En déduire que pour tout élément $y$ de $\\mathbb{R}$, $\\int_0^y (f_1)^{-1}(t)dt = \\ln\\left(\\frac{e^y + e^{-y}}{2}\\right)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 2. c.",
+      "text": "Calculer alors l’aire $\\mathcal{A}$, en $\\text{cm}^2$, de la partie du plan délimitée par la courbe $C_{(f_1)^{-1}}$ de $(f_1)^{-1}$, les droites d’équations $x = 0$ et $x = 1$ et l’axe des abscisses.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 3. a.",
+      "text": "Montrer qu’on a : $((f_1)^{-1}(x))' = 1 - ((f_1)^{-1}(x))^2$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE C 3. b.",
+      "text": "En déduire le volume du solide engendré par la rotation de l’arc $\\widehat{OA}$ de $C_{(f_1)^{-1}}$ autour de l’axe des abscisses.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 1. a.",
+      "text": "Montrer que $\\forall x \\in \\mathbb{R}^+, \\forall n \\in \\mathbb{N}^*, 0 \\le F_n(x) \\le x((f_1)^{-1}(x))^n$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 1. b.",
+      "text": "En déduire, pour tout réel positif $x$ fixé, la limite de $F_n(x)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 2. a.",
+      "text": "Montrer que : $\\forall n \\in \\mathbb{N}^*, F_{n+2}(x) = F_n(x) - \\frac{1}{n+1}((f_1)^{-1}(x))^{n+1}$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 2. b.",
+      "text": "En déduire que : $\\forall n \\in \\mathbb{N}^*, F_{2n}(x) = x - \\sum_{p=1}^n \\left(\\frac{1}{2p - 1}\\right) ((f_1)^{-1}(x))^{2p - 1}$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 3. a.",
+      "text": "Montrer que pour tout réel $x$ appartenant à $[0, 1[$ et pour tout entier naturel non nul, $x + \\frac{1}{3}x^3 + \\dots + \\frac{1}{2n - 1}x^{2n-1} = f_1(x) - F_{2n}(f_1(x))$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "PARTIE D 3. b.",
+      "text": "En déduire $\\lim_{n \\to +\\infty} \\left(\\frac{1}{3} + \\frac{1}{3 \\times 3^3} + \\dots + \\frac{1}{(2n - 1) \\times 3^{2n-1}}\\right)$.",
+      "bareme": "0,25 pt"
+     }
+    ]
+   }
+  ],
+  "notTranscribed": [
+   "Figure de l'exercice 1 (courbes (E), (T), (G))",
+   "Tableau de la loi de probabilité de l'exercice 2",
+   "Tableau de variations de la fonction f1"
+  ],
+  "corrigesTranscritsPayants": true,
   "typeEpreuve": "sciences",
-  "coefficient": 5
+  "coefficient": 5,
+  "corrigesServeur": true
  },
  {
   "id": "bac-steg-maths-2023-official-pdf",
@@ -20423,9 +21199,159 @@ export const ANNALES_PAPERS = [
   "description": "Épreuve officielle PDF de Mathématiques (série STEG, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/03/EPREUVE-Maths-STEG-1ER-GR-2023.pdf",
   "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/03/Corrige_STEG1-Maths-GP1-2023.pdf",
-  "exercises": [],
+  "exercises": [
+   {
+    "id": "bac-steg-maths-2023-ex1",
+    "title": "EXERCICE 1",
+    "points": 5,
+    "intro": "Un entrepreneur doit effectuer des travaux de carrelage et de peinture sur un chantier.\nLes travaux de carrelage nécessitent par jour et par carreleur $150\\,000$ F de matériel et $50\\,000$ F de main d’œuvre.\nLes travaux de peinture nécessitent par jour et par peintre $100\\,000$ F de matériel et $100\\,000$ F de main d’œuvre.\nChaque ouvrier doit disposer d’une brouette et l’entreprise en possède $7$.\nL’entrepreneur dispose par jour d’un budget de $1\\,000\\,000$ F pour le matériel et de $600\\,000$ F pour la main d’œuvre.\nOn note $x$ le nombre de carreleurs embauchés par jour et $y$ le nombre de peintres embauchés par jour.",
+    "questions": [
+     {
+      "num": "1)",
+      "text": "Montrer que les contraintes de cet entrepreneur se traduisent par le système d’inéquations $(E)$ suivant : $(E) : \\left\\{\\begin{matrix} x \\ge 0 ; y \\ge 0 \\\\ x + y \\le 7 \\\\ x + 2y \\le 12 \\\\ 3x + 2y \\le 20 \\end{matrix}\\right.$",
+      "bareme": "01 point"
+     },
+     {
+      "num": "2) a)",
+      "text": "Exprimer $B$ en fonction $x$ et $y$.",
+      "bareme": "01,5 point"
+     },
+     {
+      "num": "b)",
+      "text": "Déterminer graphiquement le nombre de carreleurs et le nombre de peintres que l’entrepreneur doit faire travailler chaque jour pour assurer un bénéfice maximal.",
+      "bareme": "01,5 point"
+     },
+     {
+      "num": "c)",
+      "text": "Calculer ce bénéfice maximal.",
+      "bareme": "01 point"
+     }
+    ]
+   },
+   {
+    "id": "bac-steg-maths-2023-ex2",
+    "title": "EXERCICE 2",
+    "points": 5,
+    "intro": "Le service d’un emprunt remboursable en annuités constantes, la première échéance un an après l’obtention du prêt, fait apparaître les renseignements suivants :\n- La différence des deux premiers amortissements est : $41\\,888{,}733$ F.\n- La différence du cinquième et du quatrième amortissement est : $48\\,491{,}43$ F.\n- Le dernier amortissement est : $1\\,178\\,832{,}856$ F.",
+    "questions": [
+     {
+      "num": "1)",
+      "text": "Le taux de l’emprunt et le premier amortissement.",
+      "bareme": "01,5 point"
+     },
+     {
+      "num": "2)",
+      "text": "Le montant de l’annuité constante.",
+      "bareme": "01 point"
+     },
+     {
+      "num": "3)",
+      "text": "Le nombre d’annuités.",
+      "bareme": "01 point"
+     },
+     {
+      "num": "4)",
+      "text": "Le montant de la dette.",
+      "bareme": "01 point"
+     },
+     {
+      "num": "5)",
+      "text": "Le capital remboursé après versement de la cinquième annuité.",
+      "bareme": "0,5 point"
+     }
+    ]
+   },
+   {
+    "id": "bac-steg-maths-2023-ex3",
+    "title": "PROBLEME",
+    "points": 10,
+    "intro": "PARTIE A (03,5 points)\nSoit $g$ la fonction définie sur $]0, +\\infty[$ par : $g(x) = -\\ln x + \\frac{4}{x} + \\frac{3}{x^2}$.\n\nPARTIE B (06,5 points)\nSoit la fonction $f$ définie par : $f(x) = e^{-x}\\left(\\ln x - \\frac{3}{x}\\right) + 1$ et $(C_f)$ sa courbe représentative dans le plan muni d’un repère orthogonal $(O ; \\vec{i}, \\vec{j})$ avec $\\|\\vec{i}\\| = 1\\text{ cm}$ et $\\|\\vec{j}\\| = 5\\text{ cm}$.",
+    "questions": [
+     {
+      "num": "PARTIE A 1)",
+      "text": "Calculer la limite de $g$ en $0$ et en $+\\infty$.",
+      "bareme": "0,25 + 0,25 point"
+     },
+     {
+      "num": "PARTIE A 2)",
+      "text": "Etudier les variations de $g$.",
+      "bareme": "01 point"
+     },
+     {
+      "num": "PARTIE A 3)",
+      "text": "Dresser le tableau de variations de $g$.",
+      "bareme": "0,75 point"
+     },
+     {
+      "num": "PARTIE A 4) a)",
+      "text": "Montrer que l’équation $g(x) = 0$ admet une solution unique. On la notera $\\alpha$.",
+      "bareme": "0,5 point"
+     },
+     {
+      "num": "PARTIE A 4) b)",
+      "text": "Montrer que $\\alpha$ est compris entre $3{,}6$ et $3{,}7$.",
+      "bareme": "0,25 point"
+     },
+     {
+      "num": "PARTIE A 5)",
+      "text": "En déduire le signe de $g$.",
+      "bareme": "0,5 point"
+     },
+     {
+      "num": "PARTIE B 1)",
+      "text": "Déterminer le domaine de définition $D_f$ de $f$.",
+      "bareme": "0,25 point"
+     },
+     {
+      "num": "PARTIE B 2)",
+      "text": "Calculer la limite de $f$ en $0$, puis interpréter graphiquement le résultat.",
+      "bareme": "0,5 + 0,25 point"
+     },
+     {
+      "num": "PARTIE B 3) a)",
+      "text": "Montrer que pour $x > 0$, $f(x) = \\left(\\frac{\\ln x}{x}\\right)\\left(\\frac{x}{e^x}\\right) - \\frac{3}{xe^x} + 1$.",
+      "bareme": "0,5 point"
+     },
+     {
+      "num": "PARTIE B 3) b)",
+      "text": "Calculer la limite de $f$ en $+\\infty$ puis, interpréter graphiquement le résultat.",
+      "bareme": "0,5 + 0,25 point"
+     },
+     {
+      "num": "PARTIE B 4) a)",
+      "text": "Montrer que pour tout réel $x$ strictement positif, $f'(x) = e^{-x}g(x)$.",
+      "bareme": "01,5 point"
+     },
+     {
+      "num": "PARTIE B 4) b)",
+      "text": "Déterminer alors le signe de $f'(x)$ suivant les valeurs de $x$.",
+      "bareme": "0,5 point"
+     },
+     {
+      "num": "PARTIE B 4) c)",
+      "text": "Dresser le tableau de variation de $f$.",
+      "bareme": "0,75 point"
+     },
+     {
+      "num": "PARTIE B 5)",
+      "text": "Montrer que : $f(\\alpha) = e^{-\\alpha}\\left(\\frac{\\alpha + 3}{\\alpha^2}\\right) + 1$.",
+      "bareme": "0,5 point"
+     },
+     {
+      "num": "PARTIE B 6)",
+      "text": "Tracer soigneusement la courbe $(C_f)$ (On prendra $\\alpha \\approx 3{,}7$).",
+      "bareme": "01 point"
+     }
+    ]
+   }
+  ],
+  "notTranscribed": [
+   "Courbe de la fonction f dans la partie B du problème (voir figure du sujet officiel)"
+  ],
+  "corrigesTranscritsPayants": true,
   "typeEpreuve": "sciences",
-  "coefficient": 5
+  "coefficient": 5,
+  "corrigesServeur": true
  },
  {
   "id": "bac-stidd-maths-2023-official-pdf",
@@ -20453,9 +21379,154 @@ export const ANNALES_PAPERS = [
   "description": "Épreuve officielle PDF de Mathématiques (série STIDD, session normale 2023, 1er groupe) publiée par l’Office du Baccalauréat.",
   "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/03/Maths-STIDD-GP1-2023.pdf",
   "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/03/Corrige_STIDD-Maths-GP1-2023.pdf",
-  "exercises": [],
+  "exercises": [
+   {
+    "id": "bac-stidd-maths-2023-ex1",
+    "title": "Exercice 1 : QCM",
+    "points": 5,
+    "intro": "Pour chacune des questions de ce questionnaire à choix multiples, quatre réponses A, B, C et D sont proposées dont une seule est correcte. Sur ta copie, indique le numéro de la question, la réponse correcte et une justification de la réponse. Une réponse correcte est notée 0,5 point et la justification 0,5 point. Une réponse fausse ou une absence de réponse sont notées 0 point.",
+    "questions": [
+     {
+      "num": "1.",
+      "text": "Soit $f$ la fonction numérique à variable réelle définie par $f(x) = \\ln(x^2)$. Quel est l'ensemble de définition de $f$ ?",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "2.",
+      "text": "Quelle est la limite quand $x$ tend vers $1$ de $\\frac{\\text{e}^{x-1}-1}{x^2-1}$ ?",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "3.",
+      "text": "Quelle est l'écriture sous forme exponentielle du nombre complexe $z = -\\sqrt{3} - i\\sqrt{3}$ ?",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "4.",
+      "text": "Soit $f$ définie par $f(x) = x^3(\\ln x)^2$. Quelle est l'expression de sa dérivée ?",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "5.",
+      "text": "Quelle est l'expression de la solution de l'équation différentielle $y'' + 4y = 0$ vérifiant $y(0) = 1$ et $y'(0) = 0$ ?",
+      "bareme": "1 pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-stidd-maths-2023-ex2",
+    "title": "Exercice 2",
+    "points": 4,
+    "intro": "Dans l'espace muni du repère orthonormal direct $(O ; \\vec{i}, \\vec{j}, \\vec{k})$, on considère les points $A(1, 2, -3)$, $B(-5, -2, -4)$, $C(3, -6, 2)$, $D(3, -2, 0)$ et $E(-2, 4, 5)$.",
+    "questions": [
+     {
+      "num": "1.",
+      "text": "Démontrer que les points $A$, $B$, $C$ et $D$ sont coplanaires.",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "2.",
+      "text": "Déterminer une équation cartésienne du plan $(P)$ passant par les points $A$, $B$ et $C$.",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "3.",
+      "text": "Montrer que le point $E$ n'appartient pas au plan $(P)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "4.",
+      "text": "Dans sa politique de gestion de l'environnement, la mairesse d'une commune décide pour le stockage des déchets plastiques de construire un entrepôt ayant la forme du solide $EABC$, l'unité étant de $10\\text{ m}$. Dans cette commune la quantité de déchets plastiques produits par jour est estimée à $4500\\text{ kg}$ au début de la première année et reste constante tout au long de l'année. Cette quantité augmente au début de chaque année de $50\\text{ kg}$ de déchets et reste constante tout au long de l'année. Madame la mairesse souhaiterait que cet entrepôt reçoive les déchets plastiques produites dans sa commune pour une durée de $5$ années. On suppose que $100\\text{ kg}$ de déchets plastiques occupent un volume de $1\\text{ m}^3$. Dire avec justification à l'appui si cet entrepôt satisfait au souhait de madame la mairesse. Donnée : $1\\text{ an} = 365\\text{ jours}$.",
+      "bareme": "1,5 pt"
+     }
+    ]
+   },
+   {
+    "id": "bac-stidd-maths-2023-ex3",
+    "title": "Problème",
+    "points": 11,
+    "intro": "Partie A (3,5 pts) Soit $g$ la fonction définie sur $\\mathbb{R}$ par $g(x) = -\\text{e}^x - x + 2$.\nPartie B (5,5 pts) Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x) = \\frac{x-1}{\\text{e}^x} - x + 3$ et $(C)$ sa courbe représentative dans un plan muni d'un repère orthonormal $(O ; \\vec{i}, \\vec{j})$, (unité graphique $2\\text{ cm}$).\nPartie C (2 pts) Un menuisier métallique reçoit une commande d'abris de scooters ayant deux faces. Chaque face latérale est représentée par le domaine délimité par $(C)$, l'axe des abscisses et les droites d'équations $x = 0$ et $x = 2,5$. L'unité est le mètre. Il veut connaître l'aire d'une face latérale pour avoir une idée sur le nombre de plaques de forme rectangulaire nécessaires dont une dimension est $2,5\\text{ m}$. Il voudrait ainsi réduire les déchets sur la fabrication d'une face latérale.",
+    "questions": [
+     {
+      "num": "Partie A - 1.",
+      "text": "Calculer les limites aux bornes de l'ensemble de définition de $g$.",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "Partie A - 2. a)",
+      "text": "Calculer l'expression de la dérivée $g'$ de $g$ puis étudier son signe.",
+      "bareme": "0,75 pt"
+     },
+     {
+      "num": "Partie A - 2. b)",
+      "text": "Etablir alors le tableau de variation de $g$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie A - 3. a)",
+      "text": "Montrer que l'équation $g(x) = 0$ admet une unique solution. On la notera $\\alpha$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie A - 3. b)",
+      "text": "Montrer que $\\alpha$ est compris entre $0,4$ et $0,5$.",
+      "bareme": "0,25 pt"
+     },
+     {
+      "num": "Partie A - 4.",
+      "text": "Déterminer alors le signe de $g(x)$ suivant les valeurs de $x$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie B - 1.",
+      "text": "Calculer la limite de $f$ en $-\\infty$ et la limite de $f$ en $+\\infty$.",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "Partie B - 2. a)",
+      "text": "Montrer que pour tout réel $x$, $f'(x) = \\frac{g(x)}{\\text{e}^x}$.",
+      "bareme": "1 pt"
+     },
+     {
+      "num": "Partie B - 2. b)",
+      "text": "Dresser le tableau de variations de $f$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie B - 3. a)",
+      "text": "Montrer que la droite $(D)$ d'équation $y = -x + 3$ est asymptote à $(C)$ en $+\\infty$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie B - 3. b)",
+      "text": "Etudier la position relative de $(C)$ et $(D)$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie B - 3. c)",
+      "text": "Etudier la branche infinie de $(C)$ en $-\\infty$.",
+      "bareme": "0,5 pt"
+     },
+     {
+      "num": "Partie B - 3. d)",
+      "text": "Tracer $(C)$ et $(D)$. On prendra $\\alpha \\approx 0,44$.",
+      "bareme": "1,5 pt"
+     },
+     {
+      "num": "Partie C",
+      "text": "Déterminer une valeur approchée à $0,01\\text{ m}^2$ près de l'aire d'une face latérale d'un abri et une valeur approchée minimale à $0,01\\text{ m}$ près de l'autre dimension d'une plaque pour réduire les déchets.",
+      "bareme": "2 pts"
+     }
+    ]
+   }
+  ],
+  "notTranscribed": [
+   "Représentation graphique de la courbe (C) et de la droite (D) de la partie B du Problème"
+  ],
+  "corrigesTranscritsPayants": true,
   "typeEpreuve": "sciences",
-  "coefficient": 5
+  "coefficient": 5,
+  "corrigesServeur": true
  },
  {
   "id": "bac-steg-philosophie-2023-official-pdf",

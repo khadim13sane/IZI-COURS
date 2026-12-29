@@ -52,6 +52,13 @@ import { BAC_S3_ANGLAIS_2025_OFFICE } from './bac-s3-anglais-2025-office-du-bac.
 import { BAC_S_PHILO_2025_OFFICE } from './bac-s-philo-2025-office-du-bac.js';
 import { BAC_S1_PC_2025_OFFICE } from './bac-s1-pc-2025-office-du-bac.js';
 import { BAC_OFFICIAL_PDF_2020_2024 } from './bac-official-pdf-2020-2024.js';
+import { BAC_OFFICIAL_TRANSCRIPTIONS } from './bac-official-transcriptions.js';
+
+// Sujets PDF officiels dont l'énoncé est transcrit (corrigé transcrit réservé au Pass ; PDF et corrigé officiels restent gratuits).
+const BAC_OFFICIAL_PDF_WITH_TRANSCRIPTIONS = BAC_OFFICIAL_PDF_2020_2024.map((paper) => {
+  const t = BAC_OFFICIAL_TRANSCRIPTIONS[paper.id];
+  return t ? { ...paper, exercises: t.exercises, notTranscribed: t.notTranscribed || [], corrigesTranscritsPayants: true } : paper;
+});
 
 export const BAC_PHILO_2025 = {
   id: 'bac-philo-2025-officiel',
@@ -502,7 +509,7 @@ const BAC_OFFICIAL_PAPERS_ALL = [
   BAC_S3_ANGLAIS_2025_OFFICE,
   BAC_S_PHILO_2025_OFFICE,
   BAC_S1_PC_2025_OFFICE,
-  ...BAC_OFFICIAL_PDF_2020_2024
+  ...BAC_OFFICIAL_PDF_WITH_TRANSCRIPTIONS
 ];
 
 const BAC_TRAINING_PAPERS_RAW = [
