@@ -102,6 +102,7 @@ import { LESSONS_TLE_SVT_PART2 } from './lessons-tle-svt-part2.js';
 import { LESSONS_TLE_PC_PART1 } from './lessons-tle-pc-part1.js';
 import { LESSONS_TLE_PC_PART2 } from './lessons-tle-pc-part2.js';
 import { GENERATED_LESSONS } from './generated/index.js';
+import { balanceQuizAnswers } from './quizBalance.js';
 
 function extractChapterNum(lesson) {
   const fromId = String(lesson.id || '').match(/-(\d{2})-/);
@@ -1749,4 +1750,4 @@ const BASE_LESSONS = [
   }
 ];
 
-export const INITIAL_LESSONS = mergeGeneratedLessons(BASE_LESSONS, GENERATED_LESSONS);
+export const INITIAL_LESSONS = balanceQuizAnswers(mergeGeneratedLessons(BASE_LESSONS, GENERATED_LESSONS));
