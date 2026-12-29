@@ -2,7 +2,7 @@
  * Espace élève : tableau de bord de l'accueil connecté (#/app).
  * Tout vient de l'état local (progression, quiz, examens blancs) : aucune donnée inventée.
  */
-import { renderIcon } from '../components/icons.js';
+import { dashIcon } from '../components/dashIcons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml } from '../utils/dom.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
@@ -75,11 +75,11 @@ function activityRows(store) {
     const lesson = a.lessonId ? store.getLessonById(a.lessonId) : null;
     const title = lesson?.title || a.title || '';
     if (a.type === 'quiz') {
-      return { icon: 'checkSquare', tone: 'coral', title: `Quiz — ${title}`, when: a.at, value: `${a.score}/${a.total}` };
+      return { icon: 'checkCircle', tone: 'coral', title: `Quiz — ${title}`, when: a.at, value: `${a.score}/${a.total}` };
     }
     if (a.type === 'exam') {
       return {
-        icon: 'exercises',
+        icon: 'document',
         tone: 'sun',
         title: title || 'Examen blanc',
         when: a.at,
@@ -150,19 +150,19 @@ export function renderDashboardView(store) {
             <p class="dash-hello">${greeting()},</p>
             <h1>Prêt(e) à réviser${firstName ? `, ${escapeHtml(firstName)}` : ''} ?</h1>
           </div>
-          ${streak > 0 ? `<span class="dash-streak" title="Jours d’étude d’affilée">${renderIcon('sparkles', { size: 16 })} ${streak} j.</span>` : ''}
+          ${streak > 0 ? `<span class="dash-streak" title="Jours d’étude d’affilée">${dashIcon('flame', 16)} ${streak} j.</span>` : ''}
         </header>
 
         <div class="dash-grid">
           <section class="dash-mission">
-            <span class="dash-kicker">${renderIcon('target', { size: 16 })} Mission du jour</span>
+            <span class="dash-kicker">${dashIcon('target', 16)} Mission du jour</span>
             ${
               mission
                 ? `<h2>${escapeHtml(mission.lesson.title)}</h2>
                    <p class="dash-sub">${escapeHtml(mission.subject.name)}${mission.lesson.chapter ? ` · ${escapeHtml(mission.lesson.chapter)}` : ''}${mission.lesson.duration ? ` · ${escapeHtml(mission.lesson.duration)}` : ''}</p>
                    <div class="dash-actions">
-                     <a class="dash-btn dash-btn--primary" href="#/lecon/${encodeURIComponent(mission.lesson.id)}">${renderIcon('play', { size: 16 })} Reprendre le cours</a>
-                     ${mission.lesson.quiz?.length ? `<a class="dash-btn dash-btn--ghost" href="#/lecon/${encodeURIComponent(mission.lesson.id)}?vue=quiz">${renderIcon('checkSquare', { size: 16 })} Quiz rapide (${mission.lesson.quiz.length}Q)</a>` : ''}
+                     <a class="dash-btn dash-btn--primary" href="#/lecon/${encodeURIComponent(mission.lesson.id)}">${dashIcon('play', 16)} Reprendre le cours</a>
+                     ${mission.lesson.quiz?.length ? `<a class="dash-btn dash-btn--ghost" href="#/lecon/${encodeURIComponent(mission.lesson.id)}?vue=quiz">${dashIcon('quiz', 18)} Quiz rapide (${mission.lesson.quiz.length}Q)</a>` : ''}
                    </div>`
                 : `<h2>Tout le programme est vu</h2><p class="dash-sub">Bravo ! Entraîne-toi maintenant sur les annales.</p>
                    <div class="dash-actions"><a class="dash-btn dash-btn--primary" href="${annalesHref}">Parcourir les annales</a></div>`
@@ -183,7 +183,7 @@ export function renderDashboardView(store) {
                   const color = SUBJECT_COLORS[subj.id] || '#EAA835';
                   return `
                   <a class="dash-subject" href="#/classe/${encodeURIComponent(cls.id)}/${encodeURIComponent(subj.id)}">
-                    <span class="dash-subject-top"><span class="dash-subject-icon" style="color:${color};">${renderIcon(SUBJECT_ICONS[subj.id] || 'book', { size: 18 })}</span><strong>${escapeHtml(subj.name)}</strong></span>
+                    <span class="dash-subject-top"><span class="dash-subject-icon" style="color:${color};">${dashIcon(SUBJECT_ICONS[subj.id] || 'book', 22)}</span><strong>${escapeHtml(subj.name)}</strong></span>
                     <span class="dash-bar"><i style="width:${percent}%;background:${color};"></i></span>
                     <span class="dash-subject-foot"><span>${seen}/${total} chapitres</span><b style="color:${color};">${percent}%</b></span>
                   </a>`;
@@ -200,7 +200,7 @@ export function renderDashboardView(store) {
                     .map(
                       (r) => `
                   <div class="dash-row">
-                    <span class="dash-row-icon dash-row-icon--${r.tone}">${renderIcon(r.icon, { size: 18 })}</span>
+                    <span class="dash-row-icon dash-row-icon--${r.tone}">${dashIcon(r.icon, 20)}</span>
                     <span class="dash-row-text"><strong>${escapeHtml(r.title)}</strong><small>${escapeHtml(relativeDate(r.when))}</small></span>
                     <b>${escapeHtml(r.value)}</b>
                   </div>`
@@ -211,7 +211,7 @@ export function renderDashboardView(store) {
           </section>
 
           <section class="dash-annales">
-            <span class="dash-annales-icon">${renderIcon('books', { size: 22 })}</span>
+            <span class="dash-annales-icon">${dashIcon('archive', 22)}</span>
             <div><strong>Annales ${examName === 'BFEM' ? 'BFEM' : 'BAC'}${annalesRange ? ` — ${annalesRange}` : ''}</strong><small>${passActive ? 'Corrigés détaillés inclus avec ton Pass Daradji' : 'Corrigés disponibles avec le Pass Daradji'}</small></div>
             <a class="dash-btn dash-btn--outline" href="${annalesHref}">Parcourir les annales</a>
           </section>
@@ -219,7 +219,7 @@ export function renderDashboardView(store) {
           <aside class="dash-side-col">
             ${
               weakest && weakest.percent < 100
-                ? `<section class="dash-tip"><span class="dash-kicker dash-kicker--gold">${renderIcon('lightbulb', { size: 16 })} Conseil du prof</span>
+                ? `<section class="dash-tip"><span class="dash-kicker dash-kicker--gold">${dashIcon('lightbulb', 16)} Conseil du prof</span>
                    <p>${escapeHtml(weakest.subj.name)} est ta matière la moins avancée (${weakest.percent}%). Passe 15 min par jour dessus cette semaine.</p></section>`
                 : ''
             }
@@ -242,7 +242,7 @@ export function renderDashboardView(store) {
 
         <section class="dash-parent" id="espace-parent-preview">
           <div class="dash-parent-head">
-            <h2>${renderIcon('school', { size: 18 })} Espace Parent (bientôt · aperçu)</h2>
+            <h2>${dashIcon('family', 18)} Espace Parent (bientôt · aperçu)</h2>
             <span class="dash-parent-badge">Réassurance famille</span>
           </div>
           <p class="dash-sub">Partage en un clic un résumé clair des progrès de l’élève sur WhatsApp avec ses parents ou son tuteur.</p>
