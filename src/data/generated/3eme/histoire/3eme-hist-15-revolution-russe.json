@@ -233,6 +233,20 @@
         "3. Mesures et limites de la NEP : Lénine annonce la Nouvelle Politique Économique (NEP) : fin des réquisitions, impôt fixe, liberté pour les paysans de vendre leurs excédents sur le marché local. Ce « recul » reste strictement limité : l’État garde les secteurs stratégiques (« grande industrie, transports, banques ») et le Parti communiste maintient son monopole politique absolu. La NEP relance l’économie jusqu’à sa suppression par Staline en 1928."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "1917-1918 : la Russie sort de la guerre, la France recrute en Afrique",
+      "enonce": "En 1917, la Russie connaît deux révolutions (février puis octobre). En mars 1918, les bolcheviks signent la paix de Brest-Litovsk avec l'Allemagne. Au même moment, la France, épuisée, intensifie le recrutement de soldats en Afrique : en 1918, Blaise Diagne, député du Sénégal, est chargé par Clemenceau de cette mission. En avril 1917, des tirailleurs sénégalais avaient déjà subi de lourdes pertes lors de l'offensive du Chemin des Dames.\n\n1) Que change la sortie de la Russie pour le front occidental ?\n2) Pourquoi la France cherche-t-elle plus de soldats africains en 1918 ?\n3) Quels événements de 1917 et 1918 sont liés à l'histoire du Sénégal ?",
+      "corrige_etapes": [
+        "1) La Russie quitte la guerre : l'Allemagne n'a plus à combattre sur deux fronts et peut transférer des troupes sur le front de l'Ouest, où elle lance de grandes offensives au printemps 1918.",
+        "2) La France, qui a déjà subi de très lourdes pertes, doit remplacer ses soldats morts ou épuisés et faire face aux offensives allemandes. Elle se tourne vers l'empire colonial, notamment l'Afrique-Occidentale française.",
+        "3) Les liens avec le Sénégal : les tirailleurs sénégalais engagés au Chemin des Dames en avril 1917, puis la mission de Blaise Diagne en 1918. Les décisions prises à Paris, Petrograd et Berlin ont des conséquences sur la vie de familles de Saint-Louis à Kaolack.",
+        "4) À retenir : la Première Guerre mondiale est mondiale parce que l'empire colonial y participe ; les événements d'un front influencent les autres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -220,6 +220,20 @@
         "Question 3 (Portée historique) : Ce traité inaugure le système des « traités inégaux » bientôt imités par la France, les États-Unis et la Russie. Complété par l’extraterritorialité et le contrôle des douanes, puis par le découpage en zones d’influence, il réduit la Chine impériale au statut de semi-colonie."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Hong Kong et Saint-Louis : ports ouverts et comptoirs",
+      "enonce": "À l'issue de la guerre de l'opium (1839-1842), le traité de Nankin (1842) cède Hong Kong aux Britanniques et ouvre cinq ports chinois au commerce européen. Au Sénégal, Saint-Louis est un comptoir français depuis 1659.\n\n1) Calculer depuis combien d'années Saint-Louis est un comptoir au moment du traité de Nankin.\n2) Définir « comptoir » et « traité inégal ».\n3) Citer une ressemblance et une différence entre la situation de la Chine en 1842 et celle d'un comptoir comme Saint-Louis à la même époque.",
+      "corrige_etapes": [
+        "1) $1842 - 1659 = 183$ ans.",
+        "2) Un comptoir est un établissement commercial installé par des Européens sur une côte ou un fleuve, avec l'accord ou non des autorités locales, pour acheter et vendre. Un traité inégal est un accord imposé par la force qui donne des avantages à une seule des parties.",
+        "3) Ressemblance : dans les deux cas, les Européens cherchent surtout à contrôler le commerce par des points d'appui sur la côte. Différence : la Chine, grand empire, est contrainte par la guerre à ouvrir ses ports par un traité inégal, tandis que les comptoirs sénégalais restent longtemps de petits établissements dépendant des relations avec les pouvoirs locaux, avant que la conquête de l'intérieur ne commence dans la seconde moitié du XIXe siècle.",
+        "4) À retenir : l'impérialisme commence souvent par le commerce et les points d'appui avant de devenir domination politique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

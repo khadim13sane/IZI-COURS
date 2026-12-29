@@ -19087,6 +19087,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Portée historique : le rapport Villermé sensibilise l’opinion publique et les gouvernements à la « question sociale » et aboutit directement, en France, à la première grande loi sociale du 22 mars 1841 interdisant le travail des enfants de moins de 8 ans dans les manufactures de plus de 20 ouvriers."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'arachide du Sine-Saloum, du paysan à l'huilerie : une économie de traite",
+        "enonce": "À la fin du XIXe siècle, une maison de commerce installée à Kaolack achète l'arachide des paysans du Sine-Saloum, la fait transporter par chemin de fer et par bateau, puis la revend à des huileries de Marseille. Dans cet exercice, les prix sont fictifs et servent seulement au calcul.\n\nLa maison achète $5\\,000$ kg d'arachide à $8$ F le kilogramme. Elle paie $15\\,000$ F de frais de transport et de manutention. Elle revend la totalité à $12$ F le kilogramme.\n\n1) Calculer le coût total de la maison, puis son bénéfice.\n2) Calculer le bénéfice en pourcentage du coût total (arrondir à l'unité).\n3) Expliquer en quoi ce circuit illustre le capitalisme du XIXe siècle et pourquoi on parle d'« économie de traite ».",
+        "corrige_etapes": [
+          "1) Achat : $5\\,000 \\times 8 = 40\\,000$ F. Coût total : $40\\,000 + 15\\,000 = 55\\,000$ F. Recette : $5\\,000 \\times 12 = 60\\,000$ F. Bénéfice : $60\\,000 - 55\\,000 = 5\\,000$ F.",
+          "2) Taux de bénéfice sur le coût : $\\dfrac{5\\,000}{55\\,000} \\approx 0{,}091$, soit environ $9\\ \\%$.",
+          "3) Le négociant investit un capital, achète une matière première bon marché, la revend plus cher sur un marché lointain et en tire un profit : c'est la logique du capitalisme commercial et financier. Les huileries européennes ont besoin d'huile d'arachide pour leur industrie (savon, huile alimentaire). La colonie fournit la matière première et reçoit en échange des produits manufacturés européens (tissus, outils, sucre). On parle d'économie de traite parce que le commerce de l'arachide, aux mains de maisons européennes, organise toute la vie économique du pays.",
+          "4) Conséquences pour le Sénégal : les paysans consacrent de plus en plus de terres à une seule culture d'exportation, leurs revenus dépendent d'un prix fixé à des milliers de kilomètres, et la construction de lignes comme Dakar-Saint-Louis (1885) sert d'abord à évacuer la production vers les ports."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -19542,6 +19556,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Organisation de 1864 : l’Association Internationale des Travailleurs (Première Internationale), fondée à Londres en 1864. Elle se dissout en 1876 à cause de la répression après la Commune de Paris (1871) et surtout du conflit irréconciliable entre marxistes (Marx) et anarchistes (Bakounine)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La grève des cheminots du Dakar-Niger (1947-1948) : le syndicalisme en Afrique",
+        "enonce": "Entre octobre 1947 et mars 1948, les cheminots africains de la ligne Dakar-Niger se mettent en grève pendant environ cinq mois. Ils réclament surtout le même traitement que leurs collègues européens (salaires, allocations, statut). Des syndicats, des familles et des habitants de Thiès, grand centre ferroviaire, soutiennent le mouvement. Le romancier sénégalais Sembène Ousmane s'en est inspiré pour « Les Bouts de bois de Dieu » (1960).\n\n1) Pourquoi peut-on dire que cette grève poursuit, en Afrique, le combat du syndicalisme européen du XIXe siècle ?\n2) En France, la liberté syndicale est reconnue par la loi de 1884. Elle n'est reconnue dans les colonies françaises qu'en 1937. Calculer l'écart en années et dire ce que cela révèle de la condition des travailleurs coloniaux.\n3) Quel moyen d'action des ouvriers européens retrouve-t-on dans cette grève ?",
+        "corrige_etapes": [
+          "1) Comme les ouvriers européens du XIXe siècle, les cheminots s'organisent en syndicat pour défendre leurs droits face à un employeur puissant (ici une société ferroviaire coloniale). Ils demandent de meilleurs salaires et l'égalité de traitement, ce qui correspond aux objectifs du syndicalisme : améliorer les conditions de travail et obtenir des droits sociaux.",
+          "2) $1937 - 1884 = 53$ ans. Les travailleurs des colonies ont dû attendre plus d'un demi-siècle de plus que ceux de la métropole pour être autorisés à s'organiser. Cela montre qu'ils étaient traités en inférieurs, avec moins de droits, ce qui explique la force de leurs revendications d'égalité après la Seconde Guerre mondiale.",
+          "3) La grève, arme principale du syndicalisme : l'arrêt collectif du travail fait pression sur l'employeur. La solidarité (caisses de soutien, entraide des familles et des quartiers) rappelle aussi les pratiques du mouvement ouvrier européen.",
+          "4) À retenir : l'idée d'égalité défendue par le socialisme et le syndicalisme se retrouve dans la lutte contre l'inégalité coloniale. La grève de 1947-1948 est un jalon du mouvement qui conduira aux indépendances."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -19990,6 +20018,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Plan de dissertation possible : Partie I — Les fondements de la puissance industrielle et financière de l’Europe au XIXe siècle ; Partie II — Les fractures sociales et l’essor du mouvement ouvrier (syndicalisme et socialisme)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Construire le plan d'une dissertation sur le Sénégal colonial",
+        "enonce": "Sujet : « Les Sénégalais face à la colonisation française au XIXe siècle : entre résistance et adaptation. »\n\nFaits à utiliser : la résistance armée de Lat Dior, damel du Cayor, mort à Dékhelé en 1886 ; l'existence des Quatre Communes (Saint-Louis, Gorée, Rufisque, Dakar) dont les habitants votent ; l'élection de Blaise Diagne comme député du Sénégal en 1914.\n\n1) Définir les termes du sujet et dégager la problématique.\n2) Proposer un plan en deux parties avec, pour chacune, deux arguments illustrés par un exemple précis.\n3) Rédiger une phrase de transition entre les deux parties.",
+        "corrige_etapes": [
+          "1) Termes : « face à la colonisation » renvoie aux réactions des populations ; « résistance » désigne le refus actif (armé, politique, culturel) ; « adaptation » désigne l'utilisation du cadre colonial pour obtenir des droits. Problématique : comment les Sénégalais ont-ils réagi à la domination française, en la combattant par les armes ou en cherchant à en tirer parti ?",
+          "2) Plan possible. I. Une résistance armée et politique : (a) la lutte de souverains comme Lat Dior contre la pénétration française, avec la bataille de Dékhelé en 1886 ; (b) le refus du chemin de fer et de la perte de l'indépendance des royaumes. II. Une adaptation par les droits : (a) les habitants des Quatre Communes exercent des droits politiques et élisent des représentants ; (b) Blaise Diagne, premier Africain député en 1914, défend les intérêts des Sénégalais dans le cadre français.",
+          "3) Transition : « Si certains ont choisi les armes pour défendre leur indépendance, d'autres ont préféré se servir des institutions coloniales pour obtenir des droits. »",
+          "4) Conseil de méthode : l'introduction doit annoncer la problématique et le plan ; chaque partie contient des arguments appuyés sur des dates, des noms et des lieux précis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -20434,6 +20476,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Rivalité avivée : ce traité oppose directement la France (Brazza sur la rive droite du Congo) au roi Léopold II de Belgique (qui emploie Stanley sur la rive gauche) ainsi qu’au Portugal, ce qui constitue l’une des causes majeures de la Conférence de Berlin (1884-1885)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Deux explorateurs, deux fleuves : Mungo Park et René Caillié",
+        "enonce": "L'Écossais Mungo Park part de la Gambie en 1795 et atteint le fleuve Niger près de Ségou en 1796. Le Français René Caillié atteint Tombouctou en 1828, puis rejoint le Maroc ; il reçoit un prix de la Société de géographie de Paris.\n\n1) Calculer le nombre d'années qui séparent l'arrivée de Park au Niger de celle de Caillié à Tombouctou.\n2) Pourquoi les fleuves Sénégal, Gambie et Niger intéressent-ils tant les Européens ?\n3) Quel lien peut-on faire entre ces explorations et la conquête coloniale qui suit ?",
+        "corrige_etapes": [
+          "1) $1828 - 1796 = 32$ ans.",
+          "2) Les fleuves sont des voies de pénétration vers l'intérieur de l'Afrique, des routes commerciales (or, gomme, esclaves puis produits agricoles) et des repères géographiques. Les Européens veulent savoir où coule le Niger et atteindre les grandes villes commerçantes comme Tombouctou, dont la réputation de richesse est immense.",
+          "3) Les explorations rassemblent des informations sur les routes, les peuples, les ressources et les pouvoirs en place. Ces connaissances servent ensuite aux commerçants, aux missionnaires et aux militaires. Elles préparent donc la conquête, qui s'appuie sur les fleuves, comme dans la vallée du Sénégal à l'époque de Faidherbe.",
+          "4) À retenir : exploration, mission et commerce forment le trio qui prépare la colonisation, formule résumée par les « 3 C » de Livingstone : Christianisme, Commerce, Civilisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -22680,6 +22736,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Question 3 (Connaissances et nuance) : Malgré cet espoir, le Japon poursuit sa propre politique impérialiste : il contrôle la Mandchourie méridionale, impose son protectorat puis annexe la Corée en 1910 en y appliquant une politique autoritaire et d’exploitation économique, avant d’envahir toute la Mandchourie en 1931."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Pourquoi le Japon n'a-t-il pas été colonisé alors que le Sénégal l'a été ?",
+        "enonce": "En 1868, le Japon engage les réformes de l'ère Meiji. En 1884-1885, la conférence de Berlin organise le partage de l'Afrique. À la même époque, le Sénégal est déjà largement sous contrôle français : le fort de Saint-Louis existe depuis 1659 et Faidherbe a créé le corps des tirailleurs sénégalais en 1857.\n\n1) Calculer le nombre d'années entre le début de l'ère Meiji et la conférence de Berlin (1885).\n2) Citer trois réformes de l'ère Meiji qui renforcent le Japon.\n3) Expliquer pourquoi la puissance du Japon en 1905 contraste avec la situation des royaumes africains face à l'Europe.",
+        "corrige_etapes": [
+          "1) $1885 - 1868 = 17$ ans.",
+          "2) Le Japon met fin à la féodalité et centralise l'État, instaure le service militaire et modernise l'armée et la marine, construit des usines, des chemins de fer et un système scolaire moderne.",
+          "3) Le Japon dispose d'un État unifié, d'une industrie et d'une armée moderne qui lui permettent de vaincre la Chine (1895) puis la Russie (1905). Les royaumes d'Afrique de l'Ouest, comme ceux du Cayor, du Baol, du Sine et du Saloum, sont séparés, n'ont ni industrie lourde ni armes équivalentes à celles des Européens, qui s'appuient sur des canons, des fusils à répétition et des troupes coloniales. Leur résistance, courageuse, est vaincue par la supériorité militaire.",
+          "4) Nuance : le Japon a aussi subi des traités inégaux, mais il a su se réformer vite. La victoire de 1905 a eu un grand retentissement chez les peuples colonisés, qui y ont vu la preuve qu'un pays non européen pouvait vaincre une puissance européenne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -23130,6 +23200,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Question 3 (Portée historique) : Ce traité inaugure le système des « traités inégaux » bientôt imités par la France, les États-Unis et la Russie. Complété par l’extraterritorialité et le contrôle des douanes, puis par le découpage en zones d’influence, il réduit la Chine impériale au statut de semi-colonie."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Hong Kong et Saint-Louis : ports ouverts et comptoirs",
+        "enonce": "À l'issue de la guerre de l'opium (1839-1842), le traité de Nankin (1842) cède Hong Kong aux Britanniques et ouvre cinq ports chinois au commerce européen. Au Sénégal, Saint-Louis est un comptoir français depuis 1659.\n\n1) Calculer depuis combien d'années Saint-Louis est un comptoir au moment du traité de Nankin.\n2) Définir « comptoir » et « traité inégal ».\n3) Citer une ressemblance et une différence entre la situation de la Chine en 1842 et celle d'un comptoir comme Saint-Louis à la même époque.",
+        "corrige_etapes": [
+          "1) $1842 - 1659 = 183$ ans.",
+          "2) Un comptoir est un établissement commercial installé par des Européens sur une côte ou un fleuve, avec l'accord ou non des autorités locales, pour acheter et vendre. Un traité inégal est un accord imposé par la force qui donne des avantages à une seule des parties.",
+          "3) Ressemblance : dans les deux cas, les Européens cherchent surtout à contrôler le commerce par des points d'appui sur la côte. Différence : la Chine, grand empire, est contrainte par la guerre à ouvrir ses ports par un traité inégal, tandis que les comptoirs sénégalais restent longtemps de petits établissements dépendant des relations avec les pouvoirs locaux, avant que la conquête de l'intérieur ne commence dans la seconde moitié du XIXe siècle.",
+          "4) À retenir : l'impérialisme commence souvent par le commerce et les points d'appui avant de devenir domination politique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -23590,6 +23674,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Exemples d’application et portée historique : Ce texte est immédiatement appliqué en République dominicaine (contrôle des douanes en 1905 puis occupation), à Cuba (interventions au titre de l’amendement Platt), au Nicaragua (interventions dès 1909-1912) et en Haïti (occupation de 1915 à 1934). Portée historique : le Corollaire Roosevelt officialise la tutelle militaire et politique de Washington sur l’Amérique centrale et les Caraïbes, nourrissant durablement un fort sentiment anti-impérialiste en Amérique latine."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Monroe et Monrovia : les États-Unis et l'Afrique",
+        "enonce": "En 1822, une société américaine installe sur la côte ouest-africaine d'anciens esclaves noirs des États-Unis. Leur établissement devient le Liberia, indépendant en 1847, et sa capitale est nommée Monrovia en l'honneur du président James Monroe. En 1823, ce même Monroe énonce une doctrine sur l'Amérique.\n\n1) Calculer le nombre d'années entre l'installation de 1822 et l'indépendance du Liberia.\n2) Rappeler le contenu de la doctrine Monroe (1823).\n3) Pourquoi la création du Liberia montre-t-elle que les États-Unis s'intéressent déjà à l'Afrique, alors même que leur impérialisme vise surtout l'Amérique et le Pacifique ?",
+        "corrige_etapes": [
+          "1) $1847 - 1822 = 25$ ans.",
+          "2) La doctrine Monroe affirme que les puissances européennes ne doivent plus intervenir ni coloniser sur le continent américain : « l'Amérique aux Américains ». Elle sera ensuite utilisée pour justifier l'influence des États-Unis dans la région.",
+          "3) Le Liberia est un projet à la fois philanthropique et politique : certains Américains voulaient renvoyer en Afrique des Noirs libérés. Cela montre un intérêt ancien pour la côte africaine, mais sans conquête coloniale. Les grandes interventions américaines de la fin du XIXe siècle (Cuba, Philippines, Panama) se concentrent sur l'Amérique latine et le Pacifique.",
+          "4) À retenir : le Liberia, avec l'Éthiopie, fait partie des rares territoires africains qui échappent à la colonisation européenne au moment du partage de l'Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -24054,6 +24152,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Hommage à Sun Yat-sen et portée historique : Mao rend hommage à Sun Wen (Sun Yat-sen) car la révolution républicaine de 1911 a renversé l’empire et ouvert la voie à l’émancipation nationale ; Mao se présente ainsi comme l’héritier qui achève l’œuvre d’indépendance et d’unité de la Chine. La portée du 1er octobre 1949 est considérable : la Chine retrouve sa pleine souveraineté, rejoint le camp communiste en pleine Guerre froide et devient un symbole puissant pour les peuples colonisés d’Asie et d’Afrique."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Chine et Sénégal : deux chemins vers l'émancipation",
+        "enonce": "En Chine, la révolution de 1911 renverse la dynastie des Qing et la République est proclamée en 1912. En 1949, Mao Zedong proclame la République populaire de Chine. Le Sénégal, lui, accède à l'indépendance en 1960 après une évolution politique négociée avec la France.\n\n1) Calculer l'écart entre 1911 et 1960, puis entre 1949 et 1960.\n2) Expliquer en une phrase la différence entre une révolution et une accession à l'indépendance négociée.\n3) Citer une conséquence de la révolution de 1949 pour la Chine.",
+        "corrige_etapes": [
+          "1) $1960 - 1911 = 49$ ans et $1960 - 1949 = 11$ ans.",
+          "2) Une révolution renverse brutalement un pouvoir par la force ou par un mouvement populaire et change le régime ; une indépendance négociée transfère progressivement la souveraineté d'une puissance coloniale à un État nouveau par accord politique.",
+          "3) La victoire des communistes met fin à la guerre civile qui opposait le Parti communiste aux nationalistes du Guomindang. Elle instaure un régime communiste à parti unique et réorganise la société (réforme agraire, nationalisation de l'économie).",
+          "4) À retenir : la Chine n'a pas connu la colonisation complète mais a subi des traités inégaux ; son histoire révolutionnaire est donc différente de celle des colonies africaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -24977,6 +25089,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Mesures et limites de la NEP : Lénine annonce la Nouvelle Politique Économique (NEP) : fin des réquisitions, impôt fixe, liberté pour les paysans de vendre leurs excédents sur le marché local. Ce « recul » reste strictement limité : l’État garde les secteurs stratégiques (« grande industrie, transports, banques ») et le Parti communiste maintient son monopole politique absolu. La NEP relance l’économie jusqu’à sa suppression par Staline en 1928."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "1917-1918 : la Russie sort de la guerre, la France recrute en Afrique",
+        "enonce": "En 1917, la Russie connaît deux révolutions (février puis octobre). En mars 1918, les bolcheviks signent la paix de Brest-Litovsk avec l'Allemagne. Au même moment, la France, épuisée, intensifie le recrutement de soldats en Afrique : en 1918, Blaise Diagne, député du Sénégal, est chargé par Clemenceau de cette mission. En avril 1917, des tirailleurs sénégalais avaient déjà subi de lourdes pertes lors de l'offensive du Chemin des Dames.\n\n1) Que change la sortie de la Russie pour le front occidental ?\n2) Pourquoi la France cherche-t-elle plus de soldats africains en 1918 ?\n3) Quels événements de 1917 et 1918 sont liés à l'histoire du Sénégal ?",
+        "corrige_etapes": [
+          "1) La Russie quitte la guerre : l'Allemagne n'a plus à combattre sur deux fronts et peut transférer des troupes sur le front de l'Ouest, où elle lance de grandes offensives au printemps 1918.",
+          "2) La France, qui a déjà subi de très lourdes pertes, doit remplacer ses soldats morts ou épuisés et faire face aux offensives allemandes. Elle se tourne vers l'empire colonial, notamment l'Afrique-Occidentale française.",
+          "3) Les liens avec le Sénégal : les tirailleurs sénégalais engagés au Chemin des Dames en avril 1917, puis la mission de Blaise Diagne en 1918. Les décisions prises à Paris, Petrograd et Berlin ont des conséquences sur la vie de familles de Saint-Louis à Kaolack.",
+          "4) À retenir : la Première Guerre mondiale est mondiale parce que l'empire colonial y participe ; les événements d'un front influencent les autres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -25439,6 +25565,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. La solution du New Deal et comparaison avec l’Allemagne : Roosevelt annonce l’intervention directe et massive de l’État fédéral pour créer des emplois (« recrutement direct par le gouvernement »), rompant avec le libéralisme traditionnel. Deux réalisations concrètes : les grands travaux publics (comme la Tennessee Valley Authority — TVA) et les lois sociales/agricoles (AAA, Social Security Act de 1935). Différence avec l’Allemagne : alors qu’Adolf Hitler, arrivé au pouvoir quelques semaines plus tôt (30 janvier 1933), détruit les libertés et relance l’économie par la dictature et le réarmement, Roosevelt choisit de combattre la crise tout en préservant les institutions démocratiques américaines."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La chute des prix de l'arachide dans les années 1930",
+        "enonce": "La crise de 1929 fait chuter les prix des matières premières. Dans cet exercice aux valeurs fictives, un paysan du Baol doit payer un impôt de $60$ F par an. En 1929, il vend l'arachide à $0{,}50$ F le kilogramme. En 1933, le prix tombe à $0{,}25$ F le kilogramme.\n\n1) Combien de kilogrammes doit-il vendre en 1929 pour payer l'impôt ? Et en 1933 ?\n2) De quel pourcentage le prix a-t-il baissé ?\n3) Pourquoi la crise touche-t-elle durement une colonie comme le Sénégal ?",
+        "corrige_etapes": [
+          "1) En 1929 : $60 \\div 0{,}50 = 120$ kg. En 1933 : $60 \\div 0{,}25 = 240$ kg.",
+          "2) Baisse : $\\dfrac{0{,}50 - 0{,}25}{0{,}50} = 0{,}5$, soit $50\\ \\%$. Le paysan doit vendre deux fois plus d'arachide pour payer le même impôt.",
+          "3) Le Sénégal dépend d'une culture d'exportation vendue sur le marché mondial : quand les prix s'effondrent, les revenus des paysans diminuent, l'endettement augmente et les commerçants réduisent leurs achats. L'impôt, payé en argent, reste le même et pèse davantage.",
+          "4) À retenir : la crise de 1929 touche aussi les colonies, qui subissent les conséquences d'une économie tournée vers l'exportation de produits bruts."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -25876,6 +26016,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Objectifs et portée anticoloniale : le texte fixe comme buts le maintien de la paix (« préserver du fléau de la guerre ») et la défense des droits fondamentaux et de l'égalité des nations. En proclamant l'égalité des « nations, grandes et petites » et le droit des peuples à disposer d'eux-mêmes, cette Charte donne un argument moral et juridique puissant aux mouvements nationalistes d'Asie et d'Afrique qui réclament l'indépendance."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'attaque de Dakar (septembre 1940) et le ralliement de l'AOF",
+        "enonce": "Après la défaite de la France en juin 1940, l'Afrique-Occidentale française (AOF) reste d'abord fidèle au régime de Vichy. Du 23 au 25 septembre 1940, des forces britanniques et de la France libre attaquent Dakar, sans succès. L'AOF ne rejoint la cause alliée que fin 1942.\n\n1) Pourquoi Dakar a-t-elle une grande importance stratégique ?\n2) Calculer la durée de l'attaque, puis le temps écoulé entre l'attaque et le ralliement (environ).\n3) Quelle conséquence l'échec de 1940 a-t-il sur l'AOF jusqu'en 1942 ?",
+        "corrige_etapes": [
+          "1) Dakar est le port le plus occidental de l'Afrique, proche des routes de l'Atlantique et face à l'Amérique du Sud. Son port, sa base navale et son aéroport en font un point d'appui essentiel pour contrôler l'Atlantique.",
+          "2) L'attaque dure trois jours ($25 - 23 + 1 = 3$). Entre septembre 1940 et la fin de 1942, il s'écoule environ deux ans ($1942 - 1940 = 2$).",
+          "3) Dakar reste sous l'autorité de Vichy : l'AOF continue d'appliquer les mesures du régime, avec des restrictions et un effort de guerre imposé aux populations, avant de rejoindre les Alliés après le débarquement allié en Afrique du Nord de novembre 1942.",
+          "4) À retenir : le Sénégal est un acteur de la guerre par sa position géographique et par les tirailleurs, et pas seulement un territoire éloigné des combats."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -28041,6 +28195,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Impact sur l'Afrique : l'« esprit de Bandoeng » donne un élan moral et diplomatique décisif aux mouvements nationalistes africains (Maroc et Tunisie indépendants en 1956, Ghana en 1957, Guinée en 1958, puis 17 pays africains dont le Sénégal en 1960) et pousse l'ONU à voter la résolution 1514 en décembre 1960."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le Sénégal et le Tiers-Monde : de Bandoeng (1955) à l'ONU (1960)",
+        "enonce": "En avril 1955, la conférence de Bandoeng réunit 29 pays d'Asie et d'Afrique. Le Sénégal est alors encore un territoire français. Il devient indépendant en 1960 et entre à l'ONU en septembre de cette année-là.\n\n1) Pourquoi le Sénégal n'est-il pas représenté à Bandoeng en 1955 ?\n2) Calculer le nombre d'années entre Bandoeng et l'indépendance du Sénégal.\n3) Que retient-on de Bandoeng pour les futurs États africains ?\n4) Citer deux autres étapes de l'affirmation du Tiers-Monde.",
+        "corrige_etapes": [
+          "1) Parce qu'il n'est pas un État souverain : en 1955, il fait partie de l'AOF, donc de l'empire colonial français. Seuls des États indépendants (ou quelques mouvements de libération invités) participent à la conférence.",
+          "2) $1960 - 1955 = 5$ ans.",
+          "3) Bandoeng affirme la solidarité entre peuples colonisés et anciens colonisés, condamne le colonialisme et refuse de choisir entre les blocs de la Guerre froide. Ces idées inspirent les dirigeants africains qui préparent leur indépendance.",
+          "4) La conférence de Belgrade (1961), qui donne naissance au Mouvement des non-alignés, et la création du Groupe des 77 (1964) à l'ONU pour défendre les intérêts économiques des pays en développement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

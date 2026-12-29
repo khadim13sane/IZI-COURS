@@ -221,6 +221,20 @@
         "4) Organisation de 1864 : l’Association Internationale des Travailleurs (Première Internationale), fondée à Londres en 1864. Elle se dissout en 1876 à cause de la répression après la Commune de Paris (1871) et surtout du conflit irréconciliable entre marxistes (Marx) et anarchistes (Bakounine)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La grève des cheminots du Dakar-Niger (1947-1948) : le syndicalisme en Afrique",
+      "enonce": "Entre octobre 1947 et mars 1948, les cheminots africains de la ligne Dakar-Niger se mettent en grève pendant environ cinq mois. Ils réclament surtout le même traitement que leurs collègues européens (salaires, allocations, statut). Des syndicats, des familles et des habitants de Thiès, grand centre ferroviaire, soutiennent le mouvement. Le romancier sénégalais Sembène Ousmane s'en est inspiré pour « Les Bouts de bois de Dieu » (1960).\n\n1) Pourquoi peut-on dire que cette grève poursuit, en Afrique, le combat du syndicalisme européen du XIXe siècle ?\n2) En France, la liberté syndicale est reconnue par la loi de 1884. Elle n'est reconnue dans les colonies françaises qu'en 1937. Calculer l'écart en années et dire ce que cela révèle de la condition des travailleurs coloniaux.\n3) Quel moyen d'action des ouvriers européens retrouve-t-on dans cette grève ?",
+      "corrige_etapes": [
+        "1) Comme les ouvriers européens du XIXe siècle, les cheminots s'organisent en syndicat pour défendre leurs droits face à un employeur puissant (ici une société ferroviaire coloniale). Ils demandent de meilleurs salaires et l'égalité de traitement, ce qui correspond aux objectifs du syndicalisme : améliorer les conditions de travail et obtenir des droits sociaux.",
+        "2) $1937 - 1884 = 53$ ans. Les travailleurs des colonies ont dû attendre plus d'un demi-siècle de plus que ceux de la métropole pour être autorisés à s'organiser. Cela montre qu'ils étaient traités en inférieurs, avec moins de droits, ce qui explique la force de leurs revendications d'égalité après la Seconde Guerre mondiale.",
+        "3) La grève, arme principale du syndicalisme : l'arrêt collectif du travail fait pression sur l'employeur. La solidarité (caisses de soutien, entraide des familles et des quartiers) rappelle aussi les pratiques du mouvement ouvrier européen.",
+        "4) À retenir : l'idée d'égalité défendue par le socialisme et le syndicalisme se retrouve dans la lutte contre l'inégalité coloniale. La grève de 1947-1948 est un jalon du mouvement qui conduira aux indépendances."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

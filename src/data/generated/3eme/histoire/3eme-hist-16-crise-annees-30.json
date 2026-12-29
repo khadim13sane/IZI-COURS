@@ -232,6 +232,20 @@
         "3. La solution du New Deal et comparaison avec l’Allemagne : Roosevelt annonce l’intervention directe et massive de l’État fédéral pour créer des emplois (« recrutement direct par le gouvernement »), rompant avec le libéralisme traditionnel. Deux réalisations concrètes : les grands travaux publics (comme la Tennessee Valley Authority — TVA) et les lois sociales/agricoles (AAA, Social Security Act de 1935). Différence avec l’Allemagne : alors qu’Adolf Hitler, arrivé au pouvoir quelques semaines plus tôt (30 janvier 1933), détruit les libertés et relance l’économie par la dictature et le réarmement, Roosevelt choisit de combattre la crise tout en préservant les institutions démocratiques américaines."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La chute des prix de l'arachide dans les années 1930",
+      "enonce": "La crise de 1929 fait chuter les prix des matières premières. Dans cet exercice aux valeurs fictives, un paysan du Baol doit payer un impôt de $60$ F par an. En 1929, il vend l'arachide à $0{,}50$ F le kilogramme. En 1933, le prix tombe à $0{,}25$ F le kilogramme.\n\n1) Combien de kilogrammes doit-il vendre en 1929 pour payer l'impôt ? Et en 1933 ?\n2) De quel pourcentage le prix a-t-il baissé ?\n3) Pourquoi la crise touche-t-elle durement une colonie comme le Sénégal ?",
+      "corrige_etapes": [
+        "1) En 1929 : $60 \\div 0{,}50 = 120$ kg. En 1933 : $60 \\div 0{,}25 = 240$ kg.",
+        "2) Baisse : $\\dfrac{0{,}50 - 0{,}25}{0{,}50} = 0{,}5$, soit $50\\ \\%$. Le paysan doit vendre deux fois plus d'arachide pour payer le même impôt.",
+        "3) Le Sénégal dépend d'une culture d'exportation vendue sur le marché mondial : quand les prix s'effondrent, les revenus des paysans diminuent, l'endettement augmente et les commerçants réduisent leurs achats. L'impôt, payé en argent, reste le même et pèse davantage.",
+        "4) À retenir : la crise de 1929 touche aussi les colonies, qui subissent les conséquences d'une économie tournée vers l'exportation de produits bruts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

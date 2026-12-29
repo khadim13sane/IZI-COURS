@@ -220,6 +220,20 @@
         "Question 3 (Connaissances et nuance) : Malgré cet espoir, le Japon poursuit sa propre politique impérialiste : il contrôle la Mandchourie méridionale, impose son protectorat puis annexe la Corée en 1910 en y appliquant une politique autoritaire et d’exploitation économique, avant d’envahir toute la Mandchourie en 1931."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Pourquoi le Japon n'a-t-il pas été colonisé alors que le Sénégal l'a été ?",
+      "enonce": "En 1868, le Japon engage les réformes de l'ère Meiji. En 1884-1885, la conférence de Berlin organise le partage de l'Afrique. À la même époque, le Sénégal est déjà largement sous contrôle français : le fort de Saint-Louis existe depuis 1659 et Faidherbe a créé le corps des tirailleurs sénégalais en 1857.\n\n1) Calculer le nombre d'années entre le début de l'ère Meiji et la conférence de Berlin (1885).\n2) Citer trois réformes de l'ère Meiji qui renforcent le Japon.\n3) Expliquer pourquoi la puissance du Japon en 1905 contraste avec la situation des royaumes africains face à l'Europe.",
+      "corrige_etapes": [
+        "1) $1885 - 1868 = 17$ ans.",
+        "2) Le Japon met fin à la féodalité et centralise l'État, instaure le service militaire et modernise l'armée et la marine, construit des usines, des chemins de fer et un système scolaire moderne.",
+        "3) Le Japon dispose d'un État unifié, d'une industrie et d'une armée moderne qui lui permettent de vaincre la Chine (1895) puis la Russie (1905). Les royaumes d'Afrique de l'Ouest, comme ceux du Cayor, du Baol, du Sine et du Saloum, sont séparés, n'ont ni industrie lourde ni armes équivalentes à celles des Européens, qui s'appuient sur des canons, des fusils à répétition et des troupes coloniales. Leur résistance, courageuse, est vaincue par la supériorité militaire.",
+        "4) Nuance : le Japon a aussi subi des traités inégaux, mais il a su se réformer vite. La victoire de 1905 a eu un grand retentissement chez les peuples colonisés, qui y ont vu la preuve qu'un pays non européen pouvait vaincre une puissance européenne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -219,6 +219,20 @@
         "4) Plan de dissertation possible : Partie I — Les fondements de la puissance industrielle et financière de l’Europe au XIXe siècle ; Partie II — Les fractures sociales et l’essor du mouvement ouvrier (syndicalisme et socialisme)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Construire le plan d'une dissertation sur le Sénégal colonial",
+      "enonce": "Sujet : « Les Sénégalais face à la colonisation française au XIXe siècle : entre résistance et adaptation. »\n\nFaits à utiliser : la résistance armée de Lat Dior, damel du Cayor, mort à Dékhelé en 1886 ; l'existence des Quatre Communes (Saint-Louis, Gorée, Rufisque, Dakar) dont les habitants votent ; l'élection de Blaise Diagne comme député du Sénégal en 1914.\n\n1) Définir les termes du sujet et dégager la problématique.\n2) Proposer un plan en deux parties avec, pour chacune, deux arguments illustrés par un exemple précis.\n3) Rédiger une phrase de transition entre les deux parties.",
+      "corrige_etapes": [
+        "1) Termes : « face à la colonisation » renvoie aux réactions des populations ; « résistance » désigne le refus actif (armé, politique, culturel) ; « adaptation » désigne l'utilisation du cadre colonial pour obtenir des droits. Problématique : comment les Sénégalais ont-ils réagi à la domination française, en la combattant par les armes ou en cherchant à en tirer parti ?",
+        "2) Plan possible. I. Une résistance armée et politique : (a) la lutte de souverains comme Lat Dior contre la pénétration française, avec la bataille de Dékhelé en 1886 ; (b) le refus du chemin de fer et de la perte de l'indépendance des royaumes. II. Une adaptation par les droits : (a) les habitants des Quatre Communes exercent des droits politiques et élisent des représentants ; (b) Blaise Diagne, premier Africain député en 1914, défend les intérêts des Sénégalais dans le cadre français.",
+        "3) Transition : « Si certains ont choisi les armes pour défendre leur indépendance, d'autres ont préféré se servir des institutions coloniales pour obtenir des droits. »",
+        "4) Conseil de méthode : l'introduction doit annoncer la problématique et le plan ; chaque partie contient des arguments appuyés sur des dates, des noms et des lieux précis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
