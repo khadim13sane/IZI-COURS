@@ -44,6 +44,14 @@ import { ANNALES_PAPERS } from '../data/annales.js';
 import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 
 // Après un changement de section ou de rubrique la vue est redessinée : on rend le focus au bouton choisi.
+// Panneau « Aperçu élève » : replié sur mobile (il occupait la moitié du premier écran),
+// ouvert sur grand écran ; le choix de l'admin est gardé d'un rendu à l'autre.
+let adminToolsOpen = null;
+function isAdminToolsOpen() {
+  if (adminToolsOpen === null) adminToolsOpen = typeof window !== 'undefined' && window.matchMedia?.('(min-width: 900px)').matches === true;
+  return adminToolsOpen;
+}
+
 let pendingAdminFocus = null;
 let activeAdminTab = 'overview';
 let editingLessonId = '';
@@ -186,14 +194,17 @@ export function renderAdminView(store) {
                 <h1>${escapeHtml(section.label)}</h1>
                 <p class="muted">${escapeHtml(section.subtitle)}</p>
               </div>
+            </header>
+            <details class="adm-tools" ${isAdminToolsOpen() ? 'open' : ''}>
+              <summary>Aperçu élève</summary>
               <div class="cluster">
                 <button type="button" id="admin-dash-unlock-toggle" class="btn ${isAdminUnlockAll() ? 'btn-primary' : 'btn-outline'} btn-sm" aria-describedby="admin-unlock-help">
                   Tout débloquer : ${isAdminUnlockAll() ? 'ON' : 'OFF'}
                 </button>
                 <button type="button" id="admin-reset-btn" class="btn btn-danger btn-sm">Réinitialiser l’aperçu</button>
               </div>
-            </header>
-            <p class="muted adm-help" id="admin-unlock-help">« Tout débloquer » ouvre, dans ce navigateur seulement, tous les corrigés de TD, les annales de dissertation et les quotas IA (aperçu élève).</p>
+              <p class="muted adm-help" id="admin-unlock-help">« Tout débloquer » ouvre, dans ce navigateur seulement, tous les corrigés de TD, les annales de dissertation et les quotas IA (aperçu élève).</p>
+            </details>
 
             <div class="adm-statsbar" id="admin-cloud-stats-bar">
               <span class="badge badge-violet">Base en ligne</span>
@@ -1493,6 +1504,10 @@ export function bindAdminView(container, store, rerender) {
         cloudStatsEl.textContent = 'Mode hors ligne.';
       });
   }
+
+  container.querySelector('.adm-tools')?.addEventListener('toggle', (event) => {
+    adminToolsOpen = event.currentTarget.open;
+  });
 
   container.querySelector('#admin-dash-unlock-toggle')?.addEventListener('click', () => {
     const next = !isAdminUnlockAll();

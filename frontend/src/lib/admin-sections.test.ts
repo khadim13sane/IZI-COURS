@@ -119,4 +119,19 @@ describe('adminView.js garde toutes ses fonctions', () => {
     expect(view).toContain('id="admin-live"');
     expect(view).toContain('aria-describedby="admin-unlock-help"');
   });
+
+  it('mobile : « Tout débloquer » et son aide sont dans un panneau repliable, pas dans l’en-tête', () => {
+    const tools = view.slice(
+      view.indexOf('<details class="adm-tools"'),
+      view.indexOf('</details>', view.indexOf('<details class="adm-tools"')),
+    );
+    expect(tools).toContain('id="admin-dash-unlock-toggle"');
+    expect(tools).toContain('id="admin-reset-btn"');
+    expect(tools).toContain('id="admin-unlock-help"');
+    const head = view.slice(
+      view.indexOf('<header class="adm-head">'),
+      view.indexOf('</header>', view.indexOf('<header class="adm-head">')),
+    );
+    expect(head).not.toContain('admin-dash-unlock-toggle');
+  });
 });
