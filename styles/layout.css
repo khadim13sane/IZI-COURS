@@ -346,7 +346,15 @@
 }
 
 @media (min-width: 900px) and (max-width: 1180px) {
-  .header-actions .theme-toggle-label {
+  .header-actions .theme-toggle-label,
+  .header-actions .header-signout-label {
+    display: none;
+  }
+}
+
+/* Mobile : la déconnexion reste une icône seule, sans écraser la ligne de l'en-tête. */
+@media (max-width: 899px) {
+  .header-signout-label {
     display: none;
   }
 }

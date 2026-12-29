@@ -1,7 +1,7 @@
 import { displayFirstName } from '../utils/profileName.js';
 import { escapeHtml } from '../utils/dom.js';
 import { renderIcon } from './icons.js';
-import { getCurrentUser } from '../lib/cloud.js';
+import { getCurrentUser, signOutCloud } from '../lib/cloud.js';
 import { openAuthModal } from './authModal.js';
 import { renderBrandLogo } from './brandLogo.js';
 
@@ -123,6 +123,20 @@ export function renderHeader(store, currentRoute, isOnline) {
             <span>${displayName ? `${escapeHtml(displayName)} · ` : ''}${escapeHtml(profile.seriesLabel || store.getClassById(profile.classId)?.name || '3ème')}</span>
           </a>
           ${
+            getCurrentUser()
+              ? `<button
+                  type="button"
+                  id="header-signout-btn"
+                  class="btn btn-outline btn-sm header-signout-btn"
+                  aria-label="Se déconnecter de DaradjiSN"
+                  title="Se déconnecter"
+                >
+                  ${renderIcon('log-out', { size: 16 })}
+                  <span class="header-signout-label">Déconnexion</span>
+                </button>`
+              : ''
+          }
+          ${
             !getCurrentUser()
               ? `<button
                   type="button"
@@ -165,6 +179,18 @@ export function bindHeaderEvents(root, store, navigate) {
 
   root.querySelector('#header-auth-btn')?.addEventListener('click', () => {
     openAuthModal();
+  });
+
+  root.querySelector('#header-signout-btn')?.addEventListener('click', async (event) => {
+    const btn = event.currentTarget;
+    btn.disabled = true;
+    try {
+      await signOutCloud();
+    } catch {
+      // hors connexion : on recharge quand même, la session locale sera relue
+    }
+    window.location.hash = '#/';
+    window.location.reload();
   });
 
   const themeBtn = root.querySelector('#theme-toggle-btn');
