@@ -13,6 +13,7 @@ import { showToast } from './toast.js';
 import { hasActivePass, isAdminBypassActive } from '../lib/passAccess.js';
 import { openPassPaywallModal } from './passPaywallModal.js';
 import { openAuthModal } from './authModal.js';
+import { renderReportButton, bindReportButtons } from './reportButton.js';
 import { loadAnnaleCorrections, needsServerCorrections, getCachedCorrections, withCorrections } from '../lib/corriges.js';
 import { escapeHtml } from '../utils/dom.js';
 import { formatMathInline, formatExerciseContent } from '../utils/mathFormat.js';
@@ -884,6 +885,7 @@ export function renderAnnalesReader(rawPaperId) {
                   </div>`
             }
           </section>
+          ${renderReportButton({ kind: 'annale', targetId: paper.id, targetLabel: paper.title })}
         </article>
       </div>
     </div>
@@ -894,6 +896,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
   const root = container.querySelector('#ar-root');
   const sheet = container.querySelector('#ar-sheet');
   if (!root || !sheet) return;
+  bindReportButtons(container);
 
   const paper = ANNALES_PAPERS.find((p) => p.id === paperId);
   if (paper) {

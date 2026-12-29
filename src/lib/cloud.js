@@ -554,6 +554,29 @@ export async function setAdminUserRole(id, role) {
   );
 }
 
+/** Un élève signale une erreur de contenu. kind : lesson | td | annale | quiz | other. */
+export async function sendContentReport({ kind, targetId, targetLabel, message }) {
+  const res = await apiFetch('/api/daraji/reports', {
+    method: 'POST',
+    body: { kind, targetId, targetLabel: String(targetLabel || '').slice(0, 200), message }
+  });
+  if (res?.ok) return { ok: true };
+  if (res?.status === 429) return { ok: false, message: 'Tu as déjà envoyé beaucoup de signalements aujourd’hui. Réessaie demain.' };
+  if (res?.status === 401) return { ok: false, message: 'Connecte-toi pour signaler une erreur.' };
+  return { ok: false };
+}
+
+/** Signalements à traiter. status : NEW | IN_PROGRESS | FIXED (vide = tous). */
+export async function fetchAdminReports({ cursor, status } = {}) {
+  return adminResult(await apiFetch(`/api/admin/reports${adminQuery({ cursor, status })}`));
+}
+
+/** changes : { status?, priority? }. */
+export async function updateAdminReport(id, changes) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(await apiFetch(`/api/admin/reports/${encodeURIComponent(id)}`, { method: 'PATCH', body: changes }));
+}
+
 /** Paiements et revenus. status : PAID | PENDING | FAILED | CANCELED | ACTIVE | EXPIRED ; days : 7 | 30 | 90. */
 export async function fetchAdminPayments({ cursor, status, plan, days } = {}) {
   return adminResult(await apiFetch(`/api/admin/payments${adminQuery({ cursor, status, plan, days })}`));

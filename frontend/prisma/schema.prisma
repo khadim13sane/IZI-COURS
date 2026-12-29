@@ -59,6 +59,7 @@ model User {
   aiUsageDaily          AiUsageDaily[]
   teacherAssignments    TeacherAssignment[]
   assignmentSubmissions AssignmentSubmission[]
+  contentReports        ContentReport[]
 
   // Multi-tenancy is opt-in per project: by default no resource is org-scoped.
   // Apps that need it (marketplace, B2B SaaS, classifieds) wire owner relations
@@ -546,4 +547,24 @@ model PricingHistory {
   createdAt       DateTime    @default(now())
 
   @@index([planId, createdAt])
+}
+
+// Signalements d'erreurs dans les leçons, TD, annales et quiz, envoyés par les élèves
+// et traités par les administrateurs (Nouveau → En cours → Corrigé).
+model ContentReport {
+  id          String   @id @default(cuid())
+  userId      String?
+  user        User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  kind        String // lesson | td | annale | quiz | other
+  targetId    String // identifiant de la leçon, de l'annale…
+  targetLabel String // titre au moment du signalement
+  message     String
+  status      String   @default("NEW") // NEW | IN_PROGRESS | FIXED
+  priority    String   @default("NORMAL") // LOW | NORMAL | HIGH
+  handledById String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([status, createdAt])
+  @@index([userId, createdAt])
 }

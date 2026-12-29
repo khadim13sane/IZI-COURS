@@ -16,6 +16,7 @@ import { getCachedTdSolutions, loadTdCorrections } from '../lib/corriges.js';
 import { lessonExerciseKey } from '../data/tdBuild.js';
 import { openPassPaywallModal } from '../components/passPaywallModal.js';
 import { openAuthModal } from '../components/authModal.js';
+import { renderReportButton, bindReportButtons } from '../components/reportButton.js';
 
 const DEFAULT_EXERCISES_PER_PAGE = 10;
 const exerciseUiStateByLesson = new Map();
@@ -976,6 +977,7 @@ export function renderLessonView(store, lessonId) {
                   : ''
               }
             </section>
+            ${renderReportButton({ kind: 'lesson', targetId: lesson.id, targetLabel: `${lesson.title} (${lesson.classId || ''})` })}
           </article>
         </div>
       </div>
@@ -1283,5 +1285,6 @@ export function bindLessonView(container, store, lessonId) {
     });
   }
 
+  bindReportButtons(container);
   // Fin de bindLessonView
 }

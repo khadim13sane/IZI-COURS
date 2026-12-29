@@ -7,6 +7,8 @@ import {
   fetchAdminUsers,
   fetchAdminUser,
   fetchAdminPayments,
+  fetchAdminReports,
+  updateAdminReport,
   downloadAdminPaymentsCsv,
   setAdminUserStatus,
   setAdminUserRole,
@@ -21,12 +23,16 @@ import {
   saveCloudFeaturedItem
 } from '../lib/cloud.js';
 import { openAuthModal } from '../components/authModal.js';
+import { computeCatalogStats } from '../lib/catalogStats.js';
+import { INITIAL_LESSONS } from '../data/lessons.js';
+import { ANNALES_PAPERS } from '../data/annales.js';
+import { INITIAL_CLASSES, INITIAL_SUBJECTS } from '../data/curriculum.js';
 
 let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['students', 'passes', 'payments', 'pricing', 'emails']);
+const REMOTE_TABS = new Set(['catalog', 'reports', 'students', 'passes', 'payments', 'pricing', 'emails']);
 let adminUserQuery = '';
 let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
 const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
@@ -35,6 +41,12 @@ const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
 let adminPayFilters = { status: '', plan: '', days: '' };
 let adminPayKpis = null;
+let adminCatalogFilter = { classId: '', subjectId: '' };
+let adminReportStatus = '';
+let adminReportOpenCount = null;
+const REPORT_STATUS_LABELS = { NEW: 'Nouveau', IN_PROGRESS: 'En cours', FIXED: 'Corrigé' };
+const REPORT_PRIORITY_LABELS = { LOW: 'Basse', NORMAL: 'Normale', HIGH: 'Haute' };
+const REPORT_KIND_LABELS = { lesson: 'Leçon', td: 'TD', annale: 'Annale', quiz: 'Quiz', other: 'Autre' };
 const PAY_STATUS_FILTERS = [['PAID', 'Payé'], ['PENDING', 'En attente'], ['FAILED', 'Échoué'], ['CANCELED', 'Annulé ou remboursé']];
 const PAY_PLAN_FILTERS = [['MONTHLY', 'Mensuel'], ['QUARTERLY', 'Trimestriel'], ['ANNUAL', 'Annuel']];
 const PAY_DAYS_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours'], ['90', '90 derniers jours']];
@@ -164,6 +176,8 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'quiz' ? 'is-active' : ''}" data-admin-tab="quiz">Quiz</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'featured' ? 'is-active' : ''}" data-admin-tab="featured">À la une</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'catalog' ? 'is-active' : ''}" data-admin-tab="catalog">Catalogue</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'reports' ? 'is-active' : ''}" data-admin-tab="reports">Signalements</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'payments' ? 'is-active' : ''}" data-admin-tab="payments">Paiements</button>
@@ -527,6 +541,30 @@ function renderRemoteTabShell() {
         ${filterSelect('status', 'Compte', [['SUSPENDED', 'Suspendu'], ['ACTIVE', 'Actif']])}
         ${filterSelect('since', 'Inscription', SINCE_FILTERS)}
       </div>`;
+  } else if (activeAdminTab === 'catalog') {
+    const subjects = INITIAL_SUBJECTS.filter((sub) => !adminCatalogFilter.classId || (INITIAL_CLASSES.find((c) => c.id === adminCatalogFilter.classId)?.subjects || []).includes(sub.id));
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label>Classe
+          <select class="select" id="admin-catalog-class" style="max-width:190px;">
+            <option value="">Toutes</option>
+            ${INITIAL_CLASSES.map((c) => `<option value="${escapeHtml(c.id)}" ${adminCatalogFilter.classId === c.id ? 'selected' : ''}>${escapeHtml(c.name)}</option>`).join('')}
+          </select></label>
+        <label>Matière
+          <select class="select" id="admin-catalog-subject" style="max-width:220px;">
+            <option value="">Toutes</option>
+            ${subjects.map((sub) => `<option value="${escapeHtml(sub.id)}" ${adminCatalogFilter.subjectId === sub.id ? 'selected' : ''}>${escapeHtml(sub.name)}</option>`).join('')}
+          </select></label>
+      </div>`;
+  } else if (activeAdminTab === 'reports') {
+    toolbar = `
+      <div class="cluster" style="margin-bottom:0.75rem;">
+        <label for="admin-report-status">Statut</label>
+        <select id="admin-report-status" class="select" style="max-width:220px;">
+          <option value="">Tous</option>
+          ${Object.entries(REPORT_STATUS_LABELS).map(([value, label]) => `<option value="${value}" ${adminReportStatus === value ? 'selected' : ''}>${label}</option>`).join('')}
+        </select>
+      </div>`;
   } else if (activeAdminTab === 'payments') {
     const canExport = getCurrentUser()?.role === 'SUPERADMIN';
     const sel = (key, label, options) => `<label>${label}
@@ -635,6 +673,52 @@ function renderPaymentsPanel(items) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
+function renderCatalogPanel() {
+  const stats = computeCatalogStats(INITIAL_LESSONS, ANNALES_PAPERS, adminCatalogFilter);
+  const kpi = (label, value, hint = '') =>
+    `<div class="card" style="flex:1;min-width:150px;"><div class="muted" style="font-size:0.8rem;">${label}</div><strong style="font-size:1.25rem;">${Number(value).toLocaleString('fr-FR')}</strong>${hint ? `<div class="muted" style="font-size:0.75rem;">${hint}</div>` : ''}</div>`;
+  const open = adminCatalogFilter.classId
+    ? `<a class="btn btn-outline btn-sm" href="#/classe/${encodeURIComponent(adminCatalogFilter.classId)}${adminCatalogFilter.subjectId ? `/${encodeURIComponent(adminCatalogFilter.subjectId)}` : ''}">Ouvrir dans l’application</a>`
+    : '';
+  return `<div class="cluster" style="margin-bottom:0.75rem;align-items:stretch;">
+      ${kpi('Cours', stats.cours, 'chapitres hors démos')}
+      ${kpi('TD', stats.td, 'chapitres avec exercices')}
+      ${kpi('Exercices', stats.exercices)}
+      ${kpi('Questions de quiz', stats.questionsQuiz)}
+      ${kpi('Annales', stats.annales, `${stats.bfem} BFEM + ${stats.bac} Bac`)}
+    </div>
+    <p class="muted" style="font-size:0.85rem;">Compteurs calculés sur les contenus livrés avec l’application. Les schémas ne sont pas comptés.</p>
+    ${open}`;
+}
+
+function renderReportsPanel(items) {
+  const head = adminReportOpenCount === null ? '' : `<p><strong>${adminReportOpenCount}</strong> signalement(s) à traiter.</p>`;
+  if (!items.length) return `${head}<p class="muted">Aucun signalement pour ce filtre.</p>`;
+  const rows = items
+    .map((r) => {
+      const link =
+        r.kind === 'lesson' ? `#/lecon/${encodeURIComponent(r.targetId)}` : r.kind === 'annale' ? `#/annales/${encodeURIComponent(r.targetId)}` : '';
+      const actions = [];
+      if (link) actions.push(`<a class="btn btn-outline btn-sm" href="${link}">Ouvrir</a>`);
+      if (r.status === 'NEW') actions.push(`<button type="button" class="btn btn-outline btn-sm" data-report-set="IN_PROGRESS" data-report-id="${escapeHtml(r.id)}">Prendre en charge</button>`);
+      if (r.status !== 'FIXED') actions.push(`<button type="button" class="btn btn-primary btn-sm" data-report-set="FIXED" data-report-id="${escapeHtml(r.id)}">Marquer corrigé</button>`);
+      const tone = r.status === 'FIXED' ? 'badge-success' : r.status === 'NEW' ? 'badge-coral' : 'badge-indigo';
+      return `<tr>
+        <td>${escapeHtml(String(r.message || '').slice(0, 400))}</td>
+        <td>${escapeHtml(REPORT_KIND_LABELS[r.kind] || r.kind)} · ${escapeHtml(r.targetLabel || r.targetId)}</td>
+        <td>${escapeHtml(r.user?.email || '—')}</td>
+        <td><span class="badge ${tone}">${escapeHtml(REPORT_STATUS_LABELS[r.status] || r.status)}</span></td>
+        <td>${escapeHtml(REPORT_PRIORITY_LABELS[r.priority] || r.priority)}</td>
+        <td>${formatAdminDate(r.createdAt)}</td>
+        <td>${actions.join(' ') || '—'}</td>
+      </tr>`;
+    })
+    .join('');
+  return `${head}<div class="table-wrap"><table class="data-table">
+    <thead><tr><th>Signalement</th><th>Contenu</th><th>Signalé par</th><th>Statut</th><th>Priorité</th><th>Date</th><th>Actions</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+}
+
 function renderPassesTable(items) {
   if (!items.length) return '<p class="muted">Aucun Pass pour ce filtre.</p>';
   const isSuperAdmin = getCurrentUser()?.role === 'SUPERADMIN';
@@ -730,6 +814,7 @@ function renderEmailsTable(items) {
 
 function fetchRemotePage(cursor) {
   if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery, ...adminUserFilters });
+  if (activeAdminTab === 'reports') return fetchAdminReports({ cursor, status: adminReportStatus });
   if (activeAdminTab === 'payments') return fetchAdminPayments({ cursor, ...adminPayFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
   return fetchAdminEmailQueue({ cursor });
@@ -739,6 +824,8 @@ function paintRemotePanel(panel) {
   const table =
     activeAdminTab === 'students'
       ? renderUsersTable(remoteItems)
+      : activeAdminTab === 'reports'
+        ? renderReportsPanel(remoteItems)
       : activeAdminTab === 'payments'
         ? renderPaymentsPanel(remoteItems)
         : activeAdminTab === 'passes'
@@ -754,6 +841,10 @@ async function loadRemotePanel(container, { append = false } = {}) {
   if (!panel) return;
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  if (tab === 'catalog') {
+    panel.innerHTML = renderCatalogPanel();
+    return;
+  }
   if (tab === 'pricing') {
     const priced = await fetchAdminPricing();
     if (tab !== activeAdminTab || !panel.isConnected) return;
@@ -770,6 +861,7 @@ async function loadRemotePanel(container, { append = false } = {}) {
   remoteItems = append ? remoteItems.concat(items) : items;
   remoteCursor = result.data?.nextCursor || null;
   if (tab === 'payments' && result.data?.kpis) adminPayKpis = result.data.kpis;
+  if (tab === 'reports') adminReportOpenCount = Number.isFinite(result.data?.openCount) ? result.data.openCount : null;
   paintRemotePanel(panel);
 }
 
@@ -815,6 +907,20 @@ function bindRemoteAdminPanel(container) {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     showToast('Export téléchargé (journalisé).');
   });
+  container.querySelector('#admin-catalog-class')?.addEventListener('change', (e) => {
+    adminCatalogFilter = { classId: e.target.value, subjectId: '' };
+    container.querySelector('#admin-remote-card')?.replaceWith(Object.assign(document.createElement('div'), { innerHTML: renderRemoteTabShell() }).firstElementChild);
+    bindRemoteAdminPanel(container);
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-catalog-subject')?.addEventListener('change', (e) => {
+    adminCatalogFilter.subjectId = e.target.value;
+    loadRemotePanel(container);
+  });
+  container.querySelector('#admin-report-status')?.addEventListener('change', (e) => {
+    adminReportStatus = e.target.value;
+    loadRemotePanel(container);
+  });
   container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
     adminPassStatus = e.target.value;
     loadRemotePanel(container);
@@ -826,6 +932,14 @@ function bindRemoteAdminPanel(container) {
     if (target.closest('#admin-remote-more')) {
       target.closest('#admin-remote-more').disabled = true;
       loadRemotePanel(container, { append: true });
+      return;
+    }
+    const reportBtn = target.closest('[data-report-set]');
+    if (reportBtn) {
+      reportBtn.disabled = true;
+      const res = await updateAdminReport(reportBtn.dataset.reportId, { status: reportBtn.dataset.reportSet });
+      showToast(res.ok ? `Statut : ${REPORT_STATUS_LABELS[reportBtn.dataset.reportSet]}.` : adminErrorMessage(res));
+      loadRemotePanel(container);
       return;
     }
     const ficheBtn = target.closest('[data-user-fiche]');
