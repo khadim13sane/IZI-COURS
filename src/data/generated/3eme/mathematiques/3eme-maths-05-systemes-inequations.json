@@ -320,7 +320,7 @@
       "numero": 2,
       "type": "Application",
       "titre": "Représentation graphique d'une inéquation simple",
-      "enonce": "Dans un repère orthonormé $(O, I, J)$, représenter graphiquement l'ensemble des solutions de l'inéquation $x + 2y - 4 \\< 0$.",
+      "enonce": "Dans un repère orthonormé $(O, I, J)$, représenter graphiquement l'ensemble des solutions de l'inéquation $x + 2y - 4 < 0$.",
       "corrige_etapes": [
         "Tracer la droite frontière d'équation $x + 2y - 4 = 0$. Pour cela, on cherche deux points : si $x = 0$, $y = 2$ (point $(0 ; 2)$) ; si $y = 0$, $x = 4$ (point $(4 ; 0)$).",
         "Tracer cette droite en pointillés car l'inégalité est stricte ($<$), ce qui signifie que la frontière n'appartient pas à l'ensemble des solutions.",

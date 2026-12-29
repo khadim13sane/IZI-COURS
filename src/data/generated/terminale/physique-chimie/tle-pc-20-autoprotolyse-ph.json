@@ -6,10 +6,10 @@
   "partie": "Partie 6 : Acides-Bases & Biomolécules",
   "numero_chapitre": 20,
   "titre_chapitre": "Autoprotolyse de l’eau, pH et indicateurs colorés",
-  "resume_court": "Autoprotolyse de l’eau ($2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$), produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,^\\circ\\text{C}$, définition du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, solutions acides/neutres/basiques (et variation de la neutralité avec $T$), pH-mètre et choix d’un indicateur coloré.",
+  "resume_court": "Autoprotolyse de l’eau ($2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$), produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,{}^\\circ\\text{C}$, définition du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, solutions acides/neutres/basiques (et variation de la neutralité avec $T$), pH-mètre et choix d’un indicateur coloré.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Écrire l’équation d’autoprotolyse de l’eau et exploiter le produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ à $25\\,^\\circ\\text{C}$ et à d’autres températures.",
+    "Écrire l’équation d’autoprotolyse de l’eau et exploiter le produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ à $25\\,{}^\\circ\\text{C}$ et à d’autres températures.",
     "Calculer le $\\text{pH}$ à partir de $[\\text{H}_3\\text{O}^+]$ ou $[\\text{OH}^-]$, et réciproquement calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$.",
     "Définir les milieux acide, neutre et basique par comparaison de $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ (et non uniquement par rapport à $7$ !).",
     "Expliquer le fonctionnement d’un indicateur coloré acido-basique et choisir un indicateur adapté grâce à sa zone de virage."
@@ -32,7 +32,7 @@
       "explanation": "$\\text{pH} = -\\log(10^{-3}) = 3$."
     },
     {
-      "question": "À $25\\,^\\circ\\text{C}$, que vaut le produit ionique de l’eau $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ?",
+      "question": "À $25\\,{}^\\circ\\text{C}$, que vaut le produit ionique de l’eau $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ?",
       "options": [
         "$10^{-7}$",
         "$10^{-14}$",
@@ -40,10 +40,10 @@
         "$10^{14}$"
       ],
       "correctIndex": 1,
-      "explanation": "À $25\\,^\\circ\\text{C}$, $K_e = 1,0\\times 10^{-14}$ et $\\text{p}K_e = -\\log K_e = 14$."
+      "explanation": "À $25\\,{}^\\circ\\text{C}$, $K_e = 1,0\\times 10^{-14}$ et $\\text{p}K_e = -\\log K_e = 14$."
     },
     {
-      "question": "Si $\\text{pH} = 10$ à $25\\,^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
+      "question": "Si $\\text{pH} = 10$ à $25\\,{}^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
       "options": [
         "$10^{-10}\\text{ mol}\\cdot\\text{L}^{-1}$",
         "$10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$",
@@ -78,9 +78,9 @@
           "titre": "Influence de la température sur $K_e$ et le $\\text{pH}$ de l’eau pure",
           "contenu": [
             "L’autoprotolyse de l’eau est ENDOTHERMIQUE : lorsque la température $T$ augmente, $K_e$ AUGMENTE et $\\text{p}K_e$ DIMINUE !",
-            "Dans l’eau pure (neutre), $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = \\sqrt{K_e}$, donc $\\text{pH}_{\\text{neutre}} = \\frac{1}{2}\\text{p}K_e$. À $25\\,^\\circ\\text{C}$ ($\\text{p}K_e = 14$), $\\text{pH}_{\\text{neutre}} = 7,0$ ; à $60\\,^\\circ\\text{C}$ ($K_e = 10^{-13}$), $\\text{pH}_{\\text{neutre}} = 6,5$ (l’eau pure reste pourtant NEUTRE !)."
+            "Dans l’eau pure (neutre), $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = \\sqrt{K_e}$, donc $\\text{pH}_{\\text{neutre}} = \\frac{1}{2}\\text{p}K_e$. À $25\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 14$), $\\text{pH}_{\\text{neutre}} = 7,0$ ; à $60\\,{}^\\circ\\text{C}$ ($K_e = 10^{-13}$), $\\text{pH}_{\\text{neutre}} = 6,5$ (l’eau pure reste pourtant NEUTRE !)."
           ],
-          "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
+          "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
         }
       ],
       "schema_ids": [
@@ -98,7 +98,7 @@
           "titre": "Relations fondamentales entre $\\text{pH}$, $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$",
           "contenu": [
             "Pour les solutions aqueuses diluées ($[\\text{H}_3\\text{O}^+] \\le 0,1\\text{ mol}\\cdot\\text{L}^{-1}$) : $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$ (sans unité), et réciproquement $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$ (en $\\text{mol}\\cdot\\text{L}^{-1}$).",
-            "En utilisant $K_e = 10^{-\\text{p}K_e}$, on obtient immédiatement $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$ (soit $10^{\\text{pH} - 14}$ à $25\\,^\\circ\\text{C}$)."
+            "En utilisant $K_e = 10^{-\\text{p}K_e}$, on obtient immédiatement $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$ (soit $10^{\\text{pH} - 14}$ à $25\\,{}^\\circ\\text{C}$)."
           ],
           "formules": [
             "\\text{pH} = -\\log[\\text{H}_3\\text{O}^+], \\qquad [\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}, \\qquad [\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}"
@@ -108,9 +108,9 @@
           "numero": "2.2",
           "titre": "Milieux acide, neutre et basique + incertitude de mesure au pH-mètre",
           "contenu": [
-            "- Milieu ACIDE : $[\\text{H}_3\\text{O}^+] > [\\text{OH}^-] \\iff \\text{pH} < \\frac{1}{2}\\text{p}K_e$ ($< 7$ à $25\\,^\\circ\\text{C}$).",
-            "- Milieu NEUTRE : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($= 7$ à $25\\,^\\circ\\text{C}$).",
-            "- Milieu BASIQUE : $[\\text{H}_3\\text{O}^+] < [\\text{OH}^-] \\iff \\text{pH} > \\frac{1}{2}\\text{p}K_e$ ($> 7$ à $25\\,^\\circ\\text{C}$).",
+            "- Milieu ACIDE : $[\\text{H}_3\\text{O}^+] > [\\text{OH}^-] \\iff \\text{pH} < \\frac{1}{2}\\text{p}K_e$ ($< 7$ à $25\\,{}^\\circ\\text{C}$).",
+            "- Milieu NEUTRE : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($= 7$ à $25\\,{}^\\circ\\text{C}$).",
+            "- Milieu BASIQUE : $[\\text{H}_3\\text{O}^+] < [\\text{OH}^-] \\iff \\text{pH} > \\frac{1}{2}\\text{p}K_e$ ($> 7$ à $25\\,{}^\\circ\\text{C}$).",
             "Un pH-mètre (préalablement étalonné avec deux solutions tampons) mesure le $\\text{pH}$ à $\\pm 0,05$ unité près, ce qui entraîne une incertitude relative d’environ $10\\,\\%$ sur $[\\text{H}_3\\text{O}^+]$."
           ]
         }
@@ -165,8 +165,8 @@
             "Appliquons les relations du $\\text{pH}$ sur un jus de bissap (acide) et une eau savonneuse (basique)."
           ],
           "exemple_resolu": {
-            "titre": "Concentrations en ions dans une boisson acide à $25\\,^\\circ\\text{C}$",
-            "enonce": "Un jus de bissap a un $\\text{pH} = 2,7$ à $25\\,^\\circ\\text{C}$. Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$, puis indiquer la couleur prise par le BBT et l’hélianthine dans ce jus.",
+            "titre": "Concentrations en ions dans une boisson acide à $25\\,{}^\\circ\\text{C}$",
+            "enonce": "Un jus de bissap a un $\\text{pH} = 2,7$ à $25\\,{}^\\circ\\text{C}$. Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$, puis indiquer la couleur prise par le BBT et l’hélianthine dans ce jus.",
             "etapes": [
               "$[\\text{H}_3\\text{O}^+] = 10^{-2,7} \\approx 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
               "$[\\text{OH}^-] = 10^{2,7 - 14} = 10^{-11,3} \\approx 5,0\\times 10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$.",
@@ -207,7 +207,7 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calculs de pH et concentrations à $25\\,^\\circ\\text{C}$",
+      "titre": "Calculs de pH et concentrations à $25\\,{}^\\circ\\text{C}$",
       "enonce": "1) Calculer le $\\text{pH}$ d’une solution où $[\\text{H}_3\\text{O}^+] = 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Calculer le $\\text{pH}$ d’une solution où $[\\text{OH}^-] = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
       "corrige_etapes": [
         "1) $\\text{pH} = -\\log(4,0\\times 10^{-4}) = 4 - \\log 4 \\approx 3,40$.",
@@ -218,8 +218,8 @@
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Neutralité à $37\\,^\\circ\\text{C}$ (température du corps humain)",
-      "enonce": "À $37\\,^\\circ\\text{C}$, $K_e = 2,4\\times 10^{-14}$. Calculer le $\\text{pH}$ de l’eau pure à $37\\,^\\circ\\text{C}$. Le sang humain ($\\text{pH} = 7,4$ à $37\\,^\\circ\\text{C}$) est-il acide, neutre ou basique ?",
+      "titre": "Neutralité à $37\\,{}^\\circ\\text{C}$ (température du corps humain)",
+      "enonce": "À $37\\,{}^\\circ\\text{C}$, $K_e = 2,4\\times 10^{-14}$. Calculer le $\\text{pH}$ de l’eau pure à $37\\,{}^\\circ\\text{C}$. Le sang humain ($\\text{pH} = 7,4$ à $37\\,{}^\\circ\\text{C}$) est-il acide, neutre ou basique ?",
       "corrige_etapes": [
         "$\\text{p}K_e = -\\log(2,4\\times 10^{-14}) \\approx 13,62$, donc $\\text{pH}_{\\text{neutre}} = \\frac{13,62}{2} = 6,81$.",
         "Comme $7,4 > 6,81$, le sang humain est légèrement BASIQUE."
@@ -255,7 +255,7 @@
       "numero": 5,
       "type": "Sujet_Examen",
       "titre": "Variation du pH par dilution d’une solution d’acide fort (type BAC S2)",
-      "enonce": "On dilue $100$ fois une solution de $\\text{pH} = 2,0$ à $25\\,^\\circ\\text{C}$. De combien varie le $\\text{pH}$ et quel est le nouveau rapport $[\\text{H}_3\\text{O}^+]/[\\text{OH}^-]$ ?",
+      "enonce": "On dilue $100$ fois une solution de $\\text{pH} = 2,0$ à $25\\,{}^\\circ\\text{C}$. De combien varie le $\\text{pH}$ et quel est le nouveau rapport $[\\text{H}_3\\text{O}^+]/[\\text{OH}^-]$ ?",
       "corrige_etapes": [
         "$[\\text{H}_3\\text{O}^+]_1 = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\to [\\text{H}_3\\text{O}^+]_2 = \\frac{10^{-2}}{100} = 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$, donc $\\text{pH}_2 = 4,0$ (le $\\text{pH}$ augmente de $+2$).",
         "$[\\text{OH}^-]_2 = 10^{-10}\\text{ mol}\\cdot\\text{L}^{-1}$, d’où $\\frac{[\\text{H}_3\\text{O}^+]_2}{[\\text{OH}^-]_2} = 10^6$."
@@ -298,7 +298,7 @@
       "explanation": "L’autoprotolyse est endothermique : quand $T$ augmente, $K_e$ augmente (donc $\\text{p}K_e$ diminue)."
     },
     {
-      "question": "À $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$), une solution de $\\text{pH} = 6,5$ est :",
+      "question": "À $60\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 13$), une solution de $\\text{pH} = 6,5$ est :",
       "options": [
         "Acide",
         "Neutre",
@@ -320,7 +320,7 @@
       "explanation": "$\\text{pH} = -\\log(2\\times 10^{-5}) = 5 - 0,30 = 4,70$."
     },
     {
-      "question": "Si $\\text{pH} = 12$ à $25\\,^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
+      "question": "Si $\\text{pH} = 12$ à $25\\,{}^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
       "options": [
         "$10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$",
         "$10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$",
@@ -336,7 +336,7 @@
         "Parce qu’elle dissout les sels",
         "Parce qu’elle peut jouer à la fois le rôle d’acide et de base",
         "Parce qu’elle est neutre",
-        "Parce qu’elle bout à $100\\,^\\circ\\text{C}$"
+        "Parce qu’elle bout à $100\\,{}^\\circ\\text{C}$"
       ],
       "correctIndex": 1,
       "explanation": "Un ampholyte appartient à deux couples acide/base ($\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}$ et $\\text{H}_2\\text{O}/\\text{OH}^-$)."
@@ -397,7 +397,7 @@
       "explanation": "La zone de virage s’étend sur environ $2$ unités de $\\text{pH}$ : $[\\text{p}K_i - 1 ; \\text{p}K_i + 1]$."
     },
     {
-      "question": "Pour une solution de $\\text{pH} = 5$ à $25\\,^\\circ\\text{C}$, quel est le rapport $\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$ ?",
+      "question": "Pour une solution de $\\text{pH} = 5$ à $25\\,{}^\\circ\\text{C}$, quel est le rapport $\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$ ?",
       "options": [
         "$10^4$",
         "$10^5$",
@@ -409,9 +409,9 @@
     }
   ],
   "fiche_memo": [
-    "Autoprotolyse : $2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$ ; $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,^\\circ\\text{C}$ ($K_e$ croît avec $T$).",
+    "Autoprotolyse : $2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$ ; $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,{}^\\circ\\text{C}$ ($K_e$ croît avec $T$).",
     "Relations pH : $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$, $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$.",
-    "Neutralité : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($7$ à $25\\,^\\circ\\text{C}$).",
+    "Neutralité : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($7$ à $25\\,{}^\\circ\\text{C}$).",
     "Indicateurs : Hélianthine ($3,1\\text{–}4,4$ rouge/jaune), BBT ($6,0\\text{–}7,6$ jaune/bleu), Phénolphtaléine ($8,2\\text{–}10,0$ incolore/rose).",
     "Choix d’indicateur : sa zone de virage $[\\text{p}K_i - 1 ; \\text{p}K_i + 1]$ doit encadrer $\\text{pH}_E$.",
     "Électroneutralité : $\\sum |z_i|[\\text{Cation}_i] = \\sum |z_j|[\\text{Anion}_j]$."
@@ -423,7 +423,7 @@
     },
     {
       "terme": "Produit ionique $K_e$",
-      "definition": "Constante $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ne dépendant que de la température ($10^{-14}$ à $25\\,^\\circ\\text{C}$)."
+      "definition": "Constante $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ne dépendant que de la température ($10^{-14}$ à $25\\,{}^\\circ\\text{C}$)."
     },
     {
       "terme": "Ampholyte",
@@ -445,12 +445,12 @@
   "flashcards": [
     {
       "tag": "Formules pH",
-      "front": "Comment exprimer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$ à $25\\,^\\circ\\text{C}$ ?",
+      "front": "Comment exprimer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ ?",
       "back": "$[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$ et $[\\text{OH}^-] = 10^{\\text{pH} - 14}$."
     },
     {
       "tag": "Température",
-      "front": "Pourquoi le $\\text{pH}$ de l’eau pure passe-t-il de $7,0$ à $6,5$ quand on la chauffe à $60\\,^\\circ\\text{C}$ ?",
+      "front": "Pourquoi le $\\text{pH}$ de l’eau pure passe-t-il de $7,0$ à $6,5$ quand on la chauffe à $60\\,{}^\\circ\\text{C}$ ?",
       "back": "Parce que l’autoprotolyse est endothermique : $K_e$ augmente ($10^{-13}$), mais l’eau reste NEUTRE ($[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$)."
     },
     {

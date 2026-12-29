@@ -380,7 +380,7 @@
         "$AC = \\sqrt{(1 - (-1))^2 + (5 - 1)^2} = \\sqrt{2^2 + 4^2} = \\sqrt{4 + 16} = \\sqrt{20}$.",
         "$BC = \\sqrt{(1 - 3)^2 + (5 - (-1))^2} = \\sqrt{(-2)^2 + 6^2} = \\sqrt{4 + 36} = \\sqrt{40}$.",
         "2. On constate que $AB^2 = 20$, $AC^2 = 20$ et $BC^2 = 40$. Comme $AB^2 + AC^2 = 20 + 20 = 40 = BC^2$, d'après la réciproque du théorème de Pythagore, le triangle $ABC$ est rectangle et isocèle en $A$.",
-        "3. Utilisation des vecteurs : $\\vec{AB}(4 ; -2)$ et $\\vec{AC}(2 ; 4)$. Test d'orthogonalité : $(4 \\times 2) + ((-2) \\iv 4)$ attention $((-2) \\times 4) = 8 - 8 = 0$. Le produit scalaire est nul, donc $\\vec{AB} \\perp \\vec{AC}$, ce qui confirme que le triangle est rectangle en $A$."
+        "3. Utilisation des vecteurs : $\\vec{AB}(4 ; -2)$ et $\\vec{AC}(2 ; 4)$. Test d'orthogonalité : $(4 \\times 2) + ((-2) \\div 4)$ attention $((-2) \\times 4) = 8 - 8 = 0$. Le produit scalaire est nul, donc $\\vec{AB} \\perp \\vec{AC}$, ce qui confirme que le triangle est rectangle en $A$."
       ],
       "necessite_schema": true,
       "description_schema": "Représentation graphique d'un triangle rectangle isocèle dans un repère orthonormé avec les sommets A, B et C."
@@ -408,7 +408,7 @@
         "1. Coordonnées des vecteurs : $\\vec{AB}(2 - (-2) ; 3 - 1) = \\vec{AB}(4 ; 2)$ et $\\vec{BC}(4 - 2 ; -1 - 3) = \\vec{BC}(2 ; -4)$.",
         "2. Pour que $OABC$ soit un parallélogramme, il faudrait $\\vec{OA} = \\vec{CB}$. Or $\\vec{OA}(-2 ; 1)$ et $\\vec{CB}(4 - 2 ; -1 - 3) = (2 ; -4)$, ce qui est différent, donc $OABC$ n'est pas un parallélogramme. Calcul de $AB$ et $BC$ : $AB = \\sqrt{4^2 + 2^2} = \\sqrt{20}$ et $BC = \\sqrt{2^2 + (-4)^2} = \\sqrt{20}$, donc $AB = BC$.",
         "3. Équation de $(AB)$ : $m = \\frac{3 - 1}{2 - (-2)} = \\frac{2}{4} = \\frac{1}{2}$. L'équation est $y = \\frac{1}{2}x + p$. Avec $A(-2 ; 1)$, $1 = \\frac{1}{2}(-2) + p \\implies 1 = -1 + p \\implies p = 2$. L'équation est $y = \\frac{1}{2}x + 2$.",
-        "4. Coordonnées de $D(x_D ; y_D)$ tel que $ABCD$ soit un parallélogramme : on a $\\vec{AB} = \\dc{DC}$ ou $\\vec{AD} = \\vec{BC}$. Avec $\\vec{AD} = \\vec{BC}$, on a $x_D - (-2) = 2 \\implies x_D + 2 = 2 \\implies x_D = 0$ et $y_D - 1 = -4 \\implies y_D = -3$. Ainsi, $D(0 ; -3)$."
+        "4. Coordonnées de $D(x_D ; y_D)$ tel que $ABCD$ soit un parallélogramme : on a $\\vec{AB} = \\vec{DC}$ ou $\\vec{AD} = \\vec{BC}$. Avec $\\vec{AD} = \\vec{BC}$, on a $x_D - (-2) = 2 \\implies x_D + 2 = 2 \\implies x_D = 0$ et $y_D - 1 = -4 \\implies y_D = -3$. Ainsi, $D(0 ; -3)$."
       ],
       "necessite_schema": true,
       "description_schema": "Figure géométrique complète plaçant les points A, B, C et le point D pour former le parallélogramme **abcd**."

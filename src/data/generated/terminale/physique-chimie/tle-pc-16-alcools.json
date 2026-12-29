@@ -129,8 +129,8 @@
           "numero": "2.2",
           "titre": "Déshydratation des alcools et action du sodium",
           "contenu": [
-            "- Déshydratation intramoléculaire (alumine $\\text{Al}_2\\text{O}_3$ vers $350\\,^\\circ\\text{C}$) : élimination d’une molécule d’eau $\\to$ ALCÈNE (ex. $\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$).",
-            "- Déshydratation intermoléculaire (vers $140\\,^\\circ\\text{C}$) : $2\\,\\text{R—OH} \\to \\text{R—O—R} + \\text{H}_2\\text{O}$ (éther-oxyde).",
+            "- Déshydratation intramoléculaire (alumine $\\text{Al}_2\\text{O}_3$ vers $350\\,{}^\\circ\\text{C}$) : élimination d’une molécule d’eau $\\to$ ALCÈNE (ex. $\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$).",
+            "- Déshydratation intermoléculaire (vers $140\\,{}^\\circ\\text{C}$) : $2\\,\\text{R—OH} \\to \\text{R—O—R} + \\text{H}_2\\text{O}$ (éther-oxyde).",
             "- Réaction avec le sodium métallique $\\text{Na}$ : $\\text{R—OH} + \\text{Na} \\to (\\text{R—O}^- + \\text{Na}^+) + \\frac{1}{2}\\text{H}_2\\uparrow$ (dégagement de dihydrogène)."
           ]
         }
@@ -400,7 +400,7 @@
       "explanation": "$\\text{Cr}_2\\text{O}_7^{2-}$ (orangé) est réduit en $\\text{Cr}^{3+}$ (vert)."
     },
     {
-      "question": "La déshydratation intramoléculaire de l’éthanol à $350\\,^\\circ\\text{C}$ sur alumine produit :",
+      "question": "La déshydratation intramoléculaire de l’éthanol à $350\\,{}^\\circ\\text{C}$ sur alumine produit :",
       "options": [
         "De l’éthanal",
         "De l’éthène (éthylène) + eau",

@@ -102,14 +102,14 @@
           "titre": "Une transformation à l’état solide",
           "paragraphes": [
             "Le **métamorphisme** est l’ensemble des transformations **minéralogiques** (apparition de nouveaux minéraux par recristallisation) et **structurales** (orientation des minéraux en feuillets) que subit une roche préexistante (sédimentaire, magmatique ou déjà métamorphique) **à l’état solide**.",
-            "Il se situe entre deux limites : en surface, à faibles température et pression ($T < 200\\,^\\circ\\text{C}$), c’est la **diagenèse** (formation des roches sédimentaires) ; en grande profondeur, si la température dépasse environ $700\\text{ à }800\\,^\\circ\\text{C}$, la roche commence à fondre (**anatexie**) et l’on entre dans le domaine du **magmatisme**."
+            "Il se situe entre deux limites : en surface, à faibles température et pression ($T < 200\\,{}^\\circ\\text{C}$), c’est la **diagenèse** (formation des roches sédimentaires) ; en grande profondeur, si la température dépasse environ $700\\text{ à }800\\,{}^\\circ\\text{C}$, la roche commence à fondre (**anatexie**) et l’on entre dans le domaine du **magmatisme**."
           ]
         },
         {
           "lettre": "B",
           "titre": "Les deux facteurs : température et pression",
           "paragraphes": [
-            "1. **La température ($T$)** : elle augmente avec la profondeur selon le **gradient géothermique** (en moyenne $+30\\,^\\circ\\text{C}$ par kilomètre dans la croûte continentale) ou localement au contact d’une chambre magmatique. La chaleur favorise les réactions chimiques et la croissance de nouveaux cristaux.",
+            "1. **La température ($T$)** : elle augmente avec la profondeur selon le **gradient géothermique** (en moyenne $+30\\,{}^\\circ\\text{C}$ par kilomètre dans la croûte continentale) ou localement au contact d’une chambre magmatique. La chaleur favorise les réactions chimiques et la croissance de nouveaux cristaux.",
             "2. **La pression ($P$)** : elle comprend la **pression lithostatique** (due au poids des roches situées au-dessus) et la **pression orientée** (due aux forces de compression tectoniques lors de la collision des plaques). C’est cette pression orientée qui aplatit et aligne les minéraux en feuillets parallèles (**schistosité** et **foliation**)."
           ]
         }
@@ -291,8 +291,8 @@
       "numero": 3,
       "niveau": "Approfondissement",
       "titre": "Calcul de température par gradient géothermique",
-      "enonce": "Dans une chaîne de montagnes, le gradient géothermique moyen vaut $30\\,^\\circ\\text{C/km}$ et la température en surface est de $20\\,^\\circ\\text{C}$.\n1. Calculez la température à 10 km puis à 20 km de profondeur.\n2. En utilisant le diagramme Pression-Température, indiquez si une argile située à 20 km de profondeur se trouve dans le domaine de la diagenèse, du métamorphisme régional ou de la fusion totale.",
-      "corrige": "1. À 10 km : $T = 20 + 10 \\times 30 = 320\\,^\\circ\\text{C}$. À 20 km : $T = 20 + 20 \\times 30 = 620\\,^\\circ\\text{C}$.\n2. À $620\\,^\\circ\\text{C}$ et 20 km de profondeur (pression élevée), l’argile se trouve dans le domaine du **métamorphisme régional** intense (formation de micaschiste/gneiss), encore en dessous de la fusion totale.",
+      "enonce": "Dans une chaîne de montagnes, le gradient géothermique moyen vaut $30\\,{}^\\circ\\text{C/km}$ et la température en surface est de $20\\,{}^\\circ\\text{C}$.\n1. Calculez la température à 10 km puis à 20 km de profondeur.\n2. En utilisant le diagramme Pression-Température, indiquez si une argile située à 20 km de profondeur se trouve dans le domaine de la diagenèse, du métamorphisme régional ou de la fusion totale.",
+      "corrige": "1. À 10 km : $T = 20 + 10 \\times 30 = 320\\,{}^\\circ\\text{C}$. À 20 km : $T = 20 + 20 \\times 30 = 620\\,{}^\\circ\\text{C}$.\n2. À $620\\,{}^\\circ\\text{C}$ et 20 km de profondeur (pression élevée), l’argile se trouve dans le domaine du **métamorphisme régional** intense (formation de micaschiste/gneiss), encore en dessous de la fusion totale.",
       "necessite_schema": false
     },
     {
