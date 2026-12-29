@@ -58,6 +58,8 @@ Mots par leçon (moyenne) : philosophie 2 073, histoire 2 263, géographie 2 209
 
 **Décision (P7) : à surveiller, aucune modification.** Pilote sur `tle-pc-20-autoprotolyse-ph` (le plus court, 752 mots) avec `enrich-from-curriculum.mjs --force` : +11 % de mots seulement (4 439 → 4 944), 4 parties ramenées à 3, accents presque tous perdus (6 contre 240), formule erronée `0\,055`. Le chapitre existant a déjà 3 à 4 parties, 5 à 6 exercices et 12 quiz : sa brièveté vient de l'écriture par formules, pas d'un manque de structure. Version d'origine rétablie. Ne relancer l'enrichissement qu'avec un prompt qui exige les accents, après un nouveau pilote.
 
+**Second pilote (2026-12-29), sans suite.** Même chapitre, prompt renforcé (accents obligatoires, paragraphes d'au moins 60 mots, calculs à vérifier, ancrage Sénégal) et modèle `gemini-3.8-flash`, les modèles « pro » (`gemini-3.1-pro-preview`, `gemini-2.5-pro`) étant refusés pour ce compte. Trois essais, aucun chapitre exploitable : réponse tronquée à 16 384 jetons en un appel, erreur réseau (`fetch failed`) en deux temps, puis dérive en deux temps (partie « cours » coupée vers 140 000 caractères, soit 4 à 5 fois le chapitre actuel d'environ 30 000). Le chapitre existant est pourtant déjà complet (4 parties, 8 sous-sections, 6 exercices, 12 quiz, 197 formules toutes valides sous KaTeX, 74 accents pour 1 000 mots). **Décision : P7 reste « à surveiller », pas de génération en masse.** Piste plus sûre : ajouts ciblés écrits ou relus à la main (exemples ancrés au Sénégal) sur les chapitres de physique-chimie et de SVT les plus courts. Les sorties du pilote étaient écrites hors du dépôt : aucun chapitre n'a été modifié.
+
 ### P8. Détails de contenu
 - 7 exercices de Terminale ont un énoncé de moins de 12 mots (ex. `tle-philo-02` : « Sujet : Peut-on tout connaître par la seule raison ? », valable pour une dissertation ; `tle-maths-15` : une seule équation de congruence, valable aussi). Ce sont des énoncés courts légitimes, pas des défauts.
 - 8 leçons ont un `$` isolé (symbole du dollar dans un texte, par exemple « 87 000 $ » dans `3eme-geo-05`) : KaTeX peut interpréter la suite comme une formule. À écrire `\$`.
@@ -131,5 +133,5 @@ Il n'existe pas de TD rédigé à la main pour la 3ème ni la Terminale (les 3 T
 3. Décider la politique des corrigés d'exercices (P3) avant de communiquer sur le Pass.
 4. Retitrer les sujets d'entraînement (P5) et traiter les 35 imports PDF du Bac (P4).
 5. Normaliser le champ `series` (P6).
-6. Enrichir les leçons de SVT et de physique-chimie (P7).
+6. Enrichir les leçons de SVT et de physique-chimie (P7) : pas de génération automatique (second pilote sans suite) ; ajouts ciblés à la main si souhaité.
 7. Commiter et déployer les 2 187 pages SEO corrigées (P9).
