@@ -91,7 +91,7 @@ function buildFeaturedCardsForClass(store, classId, rawFeatured) {
   return cards.slice(0, 3);
 }
 
-function getExamCountdownInfo(classId) {
+export function getExamCountdownInfo(classId) {
   if (classId !== '3eme' && classId !== 'terminale') return null;
   const now = new Date();
   const isBfem = classId === '3eme';

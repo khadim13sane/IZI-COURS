@@ -31,6 +31,8 @@ function createDefaultState() {
     mockExams: [],
     teacherAssignments: [],
     xp: 0,
+    studyDays: [],
+    activityLog: [],
     dataSaver: false,
     classes: cloneData(INITIAL_CLASSES),
     subjects: cloneData(INITIAL_SUBJECTS),
@@ -258,11 +260,37 @@ class DarajiStore {
     };
   }
 
+  /** Note une activité d'étude (sans sauvegarder : l'appelant le fait) pour la série de jours et le fil d'activité. */
+  logActivity(entry) {
+    const now = new Date();
+    const day = now.toISOString().slice(0, 10);
+    if (!Array.isArray(this.state.studyDays)) this.state.studyDays = [];
+    if (!this.state.studyDays.includes(day)) this.state.studyDays.push(day);
+    this.state.studyDays = this.state.studyDays.slice(-400);
+    if (!Array.isArray(this.state.activityLog)) this.state.activityLog = [];
+    this.state.activityLog.unshift({ ...entry, at: now.toISOString() });
+    this.state.activityLog = this.state.activityLog.slice(0, 30);
+  }
+
+  /** Nombre de jours d'étude consécutifs jusqu'à aujourd'hui (hier compte encore : la série ne casse qu'après un jour sans étude). */
+  getStreak() {
+    const days = new Set(this.state.studyDays || []);
+    const cursor = new Date();
+    if (!days.has(cursor.toISOString().slice(0, 10))) cursor.setDate(cursor.getDate() - 1);
+    let streak = 0;
+    while (days.has(cursor.toISOString().slice(0, 10))) {
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    return streak;
+  }
+
   toggleCompleted(lessonId) {
     const idx = this.state.completedLessons.indexOf(lessonId);
     const added = idx === -1;
     if (added) {
       this.state.completedLessons.push(lessonId);
+      this.logActivity({ type: 'lesson', lessonId });
     } else {
       this.state.completedLessons.splice(idx, 1);
     }
@@ -339,6 +367,7 @@ class DarajiStore {
       updatedAt: new Date().toISOString()
     };
     this.state.quizScores[lessonId] = entry;
+    this.logActivity({ type: 'quiz', lessonId, score, total });
     this.save();
     return entry;
   }
@@ -358,6 +387,7 @@ class DarajiStore {
       this.state.mockExams[existingIdx] = record;
     } else {
       this.state.mockExams.unshift(record);
+      this.logActivity({ type: 'exam', title: record.paperTitle || 'Examen blanc', subjectLabel: record.subjectLabel || '', score: record.scoreOutOf20 });
       if (this.state.mockExams.length > 50) {
         this.state.mockExams = this.state.mockExams.slice(0, 50);
       }
