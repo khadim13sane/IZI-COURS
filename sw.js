@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v272';
+const CACHE_NAME = 'daraji-cache-v273';
 const IZIKIT_PAGES = new Set(['/login', '/signup', '/verify-email', '/forgot-password', '/reset-password']);
 const ASSETS = [
   './',
@@ -68,10 +68,8 @@ const ASSETS = [
   './src/data/annalesDissBfem.js',
   './src/data/annalesDissBac.js',
   './src/data/tdData.js',
-  './src/data/td/index.js',
-  './src/data/td/td-6eme-maths-01-nombres-decimaux.js',
-  './src/data/td/td-6eme-maths-02-addition-decimaux.js',
-  './src/data/td/td-6eme-maths-03-soustraction-decimaux.js',
+  './src/data/tdBuild.js',
+  './src/data/td-publics.generated.js',
   './src/data/lessons.js',
   './src/data/generated/adapter.js',
   './src/data/generated/index.js',

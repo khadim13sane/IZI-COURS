@@ -11,6 +11,7 @@
     { "source": "/src/data/annales/bfem-maths-2025.js", "destination": "/", "permanent": false },
     { "source": "/src/data/annales/bfem/:path*", "destination": "/", "permanent": false },
     { "source": "/src/data/annales/bac/:path*", "destination": "/", "permanent": false },
+    { "source": "/src/data/td-sources/:path*", "destination": "/", "permanent": false },
     { "source": "/src/data/annales-bfem.js", "destination": "/", "permanent": false },
     { "source": "/src/data/annales-bfem-pc.js", "destination": "/", "permanent": false },
     { "source": "/src/data/annales-bfem-fr.js", "destination": "/", "permanent": false },
