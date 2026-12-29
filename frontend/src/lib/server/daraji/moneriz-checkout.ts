@@ -202,6 +202,7 @@ export async function startMonerizCheckout(input: {
           status: 'PENDING',
           provider: 'moneriz',
           amountFcfa: plan.amountFcfa,
+          durationDays: plan.days,
           checkoutMode: mode,
           idempotencyKey: `daraji-${mode}-checkout-${id}`,
           checkoutRequest: request as unknown as Prisma.InputJsonValue,

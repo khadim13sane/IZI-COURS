@@ -9,3 +9,4 @@ backend/src/generated
 
 # Corrigés d'annales générés (scripts/split-annales-corriges.mjs)
 frontend/src/lib/server/corriges/annales/
+frontend/src/lib/server/corriges/td/

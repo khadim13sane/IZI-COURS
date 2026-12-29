@@ -49,7 +49,7 @@ function normalizeTitleKey(str) {
 
 async function loadExistingLessons() {
   try {
-    const mod = await import('../src/data/lessons.js');
+    const mod = await import('../src/data/lessons.source.js');
     return Array.isArray(mod.INITIAL_LESSONS)
       ? mod.INITIAL_LESSONS
       : Array.isArray(mod.LESSONS)

@@ -22,7 +22,7 @@
   ],
   "introduction": [
     "Les échanges gazeux observés au niveau des poumons ne constituent que la partie visible de la respiration. La véritable finalité de cette fonction se joue à l’échelle microscopique, à l’intérieur de chacune de nos cellules : c’est la **respiration cellulaire**.",
-    "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,^{\\circ}\\text{C}$."
+    "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,{}^{\\circ}\\text{C}$."
   ],
   "problematique": "Comment nos cellules utilisent-elles le dioxygène et le glucose pour produire l’énergie indispensable à leur fonctionnement, et comment l’organisme adapte-t-il cet approvisionnement lors d’un effort physique ?",
   "schemas": [
@@ -162,7 +162,7 @@
         {
           "type": "attention",
           "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
-          "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
+          "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,{}^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
         }
       ]
     },
@@ -183,7 +183,7 @@
           "lettre": "B",
           "titre": "L’énergie thermique : maintien de la température corporelle",
           "paragraphes": [
-            "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
+            "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,{}^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
             "Lors d’un effort physique intense, notamment sous le climat chaud du Sénégal, l’excès de chaleur produit par les muscles doit être évacué vers l’extérieur : les vaisseaux de la peau se dilatent et les glandes sudoripares sécrètent de la **sueur**, dont l’évaporation rafraîchit l’organisme (d’où la nécessité de bien s’hydrater)."
           ]
         }
@@ -192,7 +192,7 @@
         {
           "type": "synthese",
           "titre": "POURQUOI A-T-ON CHAUD ET SOIF PENDANT LE SPORT ?",
-          "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
+          "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,{}^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
         }
       ]
     },
@@ -260,7 +260,7 @@
       "niveau": "Application",
       "titre": "Écrire et équilibrer le bilan de la respiration cellulaire",
       "enonce": "1. Écrivez l’équation bilan équilibrée de la respiration cellulaire à partir du glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) et du dioxygène ($\\text{O}_2$).\n2. Précisez dans quel organite cellulaire elle se déroule et quelles sont les deux formes d’énergie libérées.",
-      "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,^{\\circ}\\text{C}$).",
+      "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,{}^{\\circ}\\text{C}$).",
       "necessite_schema": false
     },
     {
@@ -283,8 +283,8 @@
       "numero": 4,
       "niveau": "Approfondissement",
       "titre": "Thermorégulation pendant un match de football",
-      "enonce": "Après 45 minutes de football sous une température de $32\\,^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
-      "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,^{\\circ}\\text{C}$.",
+      "enonce": "Après 45 minutes de football sous une température de $32\\,{}^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,{}^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
+      "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,{}^{\\circ}\\text{C}$.",
       "necessite_schema": false
     },
     {
@@ -441,7 +441,7 @@
   "fiche_memo": [
     "La respiration cellulaire a lieu dans les **mitochondries** en présence de dioxygène (milieu aérobie).",
     "Équation bilan : $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$ ($\\approx 2\\,860\\text{ kJ/mol}$).",
-    "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,^{\\circ}\\text{C}$).",
+    "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,{}^{\\circ}\\text{C}$).",
     "Plus l’effort est intense, plus le muscle consomme de $\\text{O}_2$ et de glucose et rejette de $\\text{CO}_2$.",
     "Adaptations à l’effort : hausse de la fréquence respiratoire, de la fréquence cardiaque et de la transpiration.",
     "Réserves énergétiques : glucides lents stockés en glycogène (foie et muscles) + hydratation indispensable."

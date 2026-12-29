@@ -352,10 +352,10 @@
       "numero": 5,
       "type": "Sujet_Examen",
       "titre": "Refroidissement d’une boisson (loi de Newton, type BAC S2)",
-      "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
+      "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,{}^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,{}^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,{}^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
       "corrige_etapes": [
         "1) $T' = -0,1 T + 3 \\implies T(t) = C e^{-0,1 t} + 30$. $T(0) = 90 \\implies C + 30 = 90 \\implies C = 60$, donc $T(t) = 30 + 60e^{-0,1 t}$.",
-        "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,^\\circ\\text{C}$.",
+        "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,{}^\\circ\\text{C}$.",
         "3) $30 + 60e^{-0,1 t} = 50 \\iff e^{-0,1 t} = \\frac{20}{60} = \\frac{1}{3} \\iff -0,1 t = -\\ln 3 \\iff t = 10\\ln 3 \\approx 11\\text{ min}$."
       ],
       "necessite_schema": false

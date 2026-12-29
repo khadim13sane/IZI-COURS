@@ -1,5 +1,4 @@
-import { LESSONS_6EME_GEO_PART1 } from './lessons-6eme-geo-part1.js';
-import { LESSONS_6EME_GEO_PART2 } from './lessons-6eme-geo-part2.js';
+import { INITIAL_LESSONS } from './lessons.js';
 
 /**
  * Tableau de suivi complet des programmes (6ème → Terminale) pour Daraji.
@@ -200,7 +199,7 @@ export const LESSONS_6EME_HISTOIRE_PLAN = [
 /**
  * Progression détaillée des 39 leçons de Géographie 6ème (6 régions du Sénégal).
  */
-export const LESSONS_6EME_GEO_PLAN = [...LESSONS_6EME_GEO_PART1, ...LESSONS_6EME_GEO_PART2].map((l, idx) => ({
+export const LESSONS_6EME_GEO_PLAN = INITIAL_LESSONS.filter((l) => l.classId === '6eme' && l.subjectId === 'geographie').map((l, idx) => ({
   order: idx + 1,
   part: l.part,
   title: l.title,

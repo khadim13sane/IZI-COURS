@@ -22,7 +22,7 @@
   ],
   "diagnostic_quiz": [
     {
-      "question": "Sur l'échelle de pH (à $25\\,^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
+      "question": "Sur l'échelle de pH (à $25\\,{}^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
       "options": [
         "Entre $7$ et $14$",
         "Entre $0$ et $7$ (strictement inférieur à $7$)",
@@ -61,7 +61,7 @@
       "explication_complete": [
         "Toutes les solutions aqueuses contiennent des ions hydrogène $\\text{H}^+$ (également notés ions hydronium $\\text{H}_3\\text{O}^+$) et des ions hydroxyde $\\text{OH}^-$. C'est la proportion relative de ces deux ions qui détermine la nature acide, neutre ou basique de la solution.",
         "Une solution est acide lorsqu'elle contient plus d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$. Exemples courants : acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$), acide sulfurique ($2\\text{H}^+ + \\text{SO}_4^{2-}$), jus de citron, vinaigre, jus de bissap. Une solution est basique lorsqu'elle contient plus d'ions $\\text{OH}^-$ que d'ions $\\text{H}^+$. Exemples : soude ou hydroxyde de sodium ($\\text{Na}^+ + \\text{OH}^-$), potasse ($\\text{K}^+ + \\text{OH}^-$), eau de Javel, eau de chaux, eau savonneuse. Une solution est neutre lorsqu'elle contient autant d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$ (eau pure, eau salée $\\text{NaCl}$).",
-        "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
+        "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,{}^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
         "Au laboratoire, on mesure le pH de deux façons : à l'aide de papier pH (qui prend une couleur comparée à un nuancier, donnant une valeur approchée à l'unité près) ou à l'aide d'un pH-mètre électronique (qui donne une mesure précise au dixième ou au centième près). Les acides et bases concentrés sont corrosifs : il faut porter blouse, gants et lunettes de protection lors de leur manipulation."
       ],
       "encadres": [
@@ -168,7 +168,7 @@
       "numero": 1,
       "type": "Application",
       "titre": "Classement de solutions et teinte du BBT",
-      "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
+      "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,{}^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
       "corrige_etapes": [
         "1. Classement : solutions acides : A ($\\text{pH} = 3,2$) et D ($\\text{pH} = 1,0$) ; solution neutre : C ($\\text{pH} = 7,0$) ; solutions basiques : B ($\\text{pH} = 10,8$) et E ($\\text{pH} = 13,0$).",
         "2. La solution la plus acide est celle dont le pH est le plus petit : solution D ($\\text{pH} = 1,0$). La solution la plus basique est celle dont le pH est le plus grand : solution E ($\\text{pH} = 13,0$).",
@@ -379,7 +379,7 @@
     }
   ],
   "fiche_memo": [
-    "Échelle de pH (à $25\\,^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
+    "Échelle de pH (à $25\\,{}^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
     "Ions caractéristiques : les acides contiennent des ions $\\text{H}^+$ (ou $\\text{H}_3\\text{O}^+$) ; les bases contiennent des ions $\\text{OH}^-$.",
     "Couleurs du BBT : Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique.",
     "Effet de la dilution : le pH se rapproche toujours de $7$ sans jamais le traverser (il augmente pour un acide, il diminue pour une base).",
@@ -425,7 +425,7 @@
   "flashcards": [
     {
       "tag": "pH",
-      "front": "Comment classer une solution selon son pH à $25\\,^{\\circ}\\text{C}$ ?",
+      "front": "Comment classer une solution selon son pH à $25\\,{}^{\\circ}\\text{C}$ ?",
       "back": "Acide si $\\text{pH} < 7$, neutre si $\\text{pH} = 7$, basique si $\\text{pH} > 7$."
     },
     {

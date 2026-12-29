@@ -5,10 +5,14 @@ import {
   isCloudAdmin,
   getCurrentUser,
   fetchAdminUsers,
+  fetchAdminUser,
   setAdminUserStatus,
   setAdminUserRole,
   fetchAdminSubscriptions,
+  fetchAdminPricing,
+  updateAdminPricing,
   updateAdminSubscription,
+  reconcileAdminSubscription,
   fetchAdminEmailQueue,
   adminErrorMessage,
   fetchCloudAdminStats,
@@ -20,8 +24,12 @@ let activeAdminTab = 'lessons';
 let editingLessonId = '';
 
 // Onglets servis par izikit (données en ligne, pas dans le store local).
-const REMOTE_TABS = new Set(['students', 'passes', 'emails']);
+const REMOTE_TABS = new Set(['students', 'passes', 'pricing', 'emails']);
 let adminUserQuery = '';
+let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
+const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
+const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
+const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
 let remoteItems = [];
 let remoteCursor = null;
@@ -150,6 +158,7 @@ export function renderAdminView(store) {
           <button type="button" class="tab-btn ${activeAdminTab === 'classes' ? 'is-active' : ''}" data-admin-tab="classes">Classes &amp; Matières</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'students' ? 'is-active' : ''}" data-admin-tab="students">Élèves</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'passes' ? 'is-active' : ''}" data-admin-tab="passes">Pass</button>
+          <button type="button" class="tab-btn ${activeAdminTab === 'pricing' ? 'is-active' : ''}" data-admin-tab="pricing">Tarifs</button>
           <button type="button" class="tab-btn ${activeAdminTab === 'emails' ? 'is-active' : ''}" data-admin-tab="emails">Emails</button>
         </div>
 
@@ -417,9 +426,82 @@ function displayName(u) {
 }
 
 const USER_STATUS_LABELS = { ACTIVE: 'Actif', SUSPENDED: 'Suspendu' };
-const PASS_STATUS_LABELS = { PENDING: 'En attente', ACTIVE: 'Actif', CANCELED: 'Annulé', EXPIRED: 'Expiré' };
+const PASS_STATUS_LABELS = { PENDING: 'En attente', ACTIVE: 'Actif', CANCELED: 'Annulé', EXPIRED: 'Expiré', FAILED: 'Échoué' };
+const RECONCILE_MESSAGES = {
+  activated: 'Paiement confirmé chez Moneriz : Pass activé.',
+  open: 'Le paiement n’a pas encore été effectué chez Moneriz.',
+  processing: 'Paiement en cours de confirmation chez Moneriz. Réessaie dans quelques minutes.',
+  closed: 'La session de paiement est fermée (expirée, annulée ou échouée).',
+  invalid: 'La session ne correspond pas à ce Pass : rien n’a été activé.',
+  unknown: 'Moneriz ne répond pas. Réessaie dans un instant.'
+};
+const MIN_MANUAL_REASON = 10;
 const EMAIL_STATUS_LABELS = { PENDING: 'En attente', SENT: 'Envoyé', FAILED: 'Échec', DEAD: 'Abandonné' };
 const ROLE_LABELS = { USER: 'Élève', ADMIN: 'Admin', SUPERADMIN: 'Super-admin' };
+
+function filterSelect(key, label, options) {
+  return `<label>${label}
+    <select class="select" data-user-filter="${key}" style="max-width:170px;">
+      <option value="">Tous</option>
+      ${options.map(([value, text]) => `<option value="${value}" ${adminUserFilters[key] === value ? 'selected' : ''}>${text}</option>`).join('')}
+    </select></label>`;
+}
+
+function passStateCell(u) {
+  if (u.status === 'SUSPENDED') return '<span class="badge badge-coral">Suspendu</span>';
+  if (u.passState === 'active') return `<span class="badge badge-success">Pass actif</span><br><span class="muted" style="font-size:0.8rem;">jusqu’au ${formatAdminDate(u.passUntil)}</span>`;
+  if (u.passState === 'expired') return '<span class="badge badge-indigo">Expiré</span>';
+  return '<span class="badge">Gratuit</span>';
+}
+
+function renderStudentFiche(data) {
+  const { user, profile, activity, payments } = data;
+  const a = activity || {};
+  const line = (label, value) => `<li><strong>${escapeHtml(label)}</strong> : ${escapeHtml(String(value ?? '—'))}</li>`;
+  const pays = (payments || []).length
+    ? `<table class="data-table"><thead><tr><th>Formule</th><th>Montant</th><th>Statut</th><th>Date</th></tr></thead><tbody>${payments
+        .map((p) => `<tr><td>${escapeHtml(p.plan || '—')}</td><td>${Number(p.amountFcfa || 0).toLocaleString('fr-FR')} F</td><td>${escapeHtml(PASS_STATUS_LABELS[p.status] || p.status)}${p.paid ? '' : ' (hors paiement)'}</td><td>${formatAdminDate(p.createdAt)}</td></tr>`)
+        .join('')}</tbody></table>`
+    : '<p class="muted">Aucun paiement.</p>';
+  return `<div class="stack-sm">
+    <h3 id="admin-fiche-title" style="margin:0;">${escapeHtml(displayName(user))}</h3>
+    <p class="muted" style="margin:0;">${escapeHtml(user.email || '')}</p>
+    <ul style="list-style:none;padding:0;margin:0;" class="stack-sm">
+      ${line('Classe', profile?.classId)}${line('Série', profile?.seriesLabel)}${line('École', profile?.school || '—')}${line('Objectif', profile?.examGoal || '—')}${line('XP', profile?.xp ?? 0)}
+    </ul>
+    <h4 style="margin:0.5rem 0 0;">Activité</h4>
+    <ul style="list-style:none;padding:0;margin:0;" class="stack-sm">
+      ${line('Leçons terminées', a.lessonsCompleted ?? 0)}${line('TD commencés', a.tdStarted ?? 0)}${line('Exercices de TD faits', a.tdExercisesDone ?? 0)}${line('Annales débloquées', a.annalesUnlocked ?? 0)}${line('Examens blancs', a.mockExams ?? 0)}${line('Messages à l’assistant (30 jours)', a.aiMessages30d ?? 0)}
+    </ul>
+    <h4 style="margin:0.5rem 0 0;">Paiements</h4>
+    <div class="table-wrap">${pays}</div>
+    <div class="cluster"><button type="button" class="btn btn-outline btn-sm" data-fiche-close>Fermer</button></div>
+  </div>`;
+}
+
+async function openStudentFiche(container, id) {
+  container.querySelector('#admin-fiche')?.remove();
+  const overlay = document.createElement('div');
+  overlay.id = 'admin-fiche';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-labelledby', 'admin-fiche-title');
+  overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;justify-content:flex-end;z-index:60;';
+  overlay.innerHTML = '<div class="card" style="width:min(460px,100%);height:100%;overflow:auto;border-radius:0;" id="admin-fiche-body"><p class="muted" id="admin-fiche-title">Chargement...</p></div>';
+  const close = () => overlay.remove();
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay || (e.target instanceof Element && e.target.closest('[data-fiche-close]'))) close();
+  });
+  overlay.addEventListener('keydown', (e) => e.key === 'Escape' && close());
+  container.appendChild(overlay);
+  const res = await fetchAdminUser(id);
+  const body = overlay.querySelector('#admin-fiche-body');
+  if (!body) return;
+  body.innerHTML = res.ok
+    ? renderStudentFiche(res.data)
+    : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p><button type="button" class="btn btn-outline btn-sm" data-fiche-close>Fermer</button>`;
+  body.querySelector('[data-fiche-close]')?.focus();
+}
 
 function renderRemoteTabShell() {
   let toolbar = '';
@@ -428,7 +510,14 @@ function renderRemoteTabShell() {
       <form id="admin-users-search" class="cluster" role="search" style="margin-bottom:0.75rem;">
         <input id="admin-users-q" class="input" type="search" placeholder="Rechercher par email ou nom..." value="${escapeHtml(adminUserQuery)}" style="flex:1;min-width:200px;" />
         <button type="submit" class="btn btn-primary btn-sm">Rechercher</button>
-      </form>`;
+      </form>
+      <div class="cluster" id="admin-users-filters" style="margin-bottom:0.75rem;">
+        ${filterSelect('classId', 'Classe', CLASS_FILTERS)}
+        <label>Série <input class="input" data-user-filter="series" type="text" maxlength="100" placeholder="ex. Terminale S2" value="${escapeHtml(adminUserFilters.series)}" style="max-width:160px;" /></label>
+        ${filterSelect('pass', 'Pass', PASS_STATE_FILTERS)}
+        ${filterSelect('status', 'Compte', [['SUSPENDED', 'Suspendu'], ['ACTIVE', 'Actif']])}
+        ${filterSelect('since', 'Inscription', SINCE_FILTERS)}
+      </div>`;
   } else if (activeAdminTab === 'passes') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -470,25 +559,33 @@ function renderUsersTable(items) {
       return `<tr>
         <td>${escapeHtml(displayName(u))}</td>
         <td>${escapeHtml(u.email || '—')}</td>
+        <td>${escapeHtml(u.classId || '—')}</td>
+        <td>${escapeHtml(u.seriesLabel || '—')}</td>
         <td>${roleCell}</td>
-        <td><span class="badge ${u.status === 'SUSPENDED' ? 'badge-coral' : 'badge-success'}">${escapeHtml(USER_STATUS_LABELS[u.status] || u.status || '—')}</span></td>
+        <td>${passStateCell(u)}</td>
         <td>${formatAdminDate(u.createdAt)}</td>
-        <td>${statusBtn}</td>
+        <td><button type="button" class="btn btn-outline btn-sm" data-user-fiche="${escapeHtml(u.id)}">Fiche</button> ${statusBtn}</td>
       </tr>`;
     })
     .join('');
   return `<div class="table-wrap"><table class="data-table">
-    <thead><tr><th>Nom</th><th>Email</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Action</th></tr></thead>
+    <thead><tr><th>Nom</th><th>Email</th><th>Classe</th><th>Série</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Actions</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
 function renderPassesTable(items) {
   if (!items.length) return '<p class="muted">Aucun Pass pour ce filtre.</p>';
+  const isSuperAdmin = getCurrentUser()?.role === 'SUPERADMIN';
   const rows = items
     .map((sub) => {
       const actions = [];
-      if (sub.status !== 'ACTIVE') {
-        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="activate" data-pass-id="${escapeHtml(sub.id)}">Activer</button>`);
+      // Un paiement Moneriz en attente ou échoué se rapproche : izikit lit la session chez Moneriz.
+      if (sub.provider === 'moneriz' && sub.checkoutSessionId && (sub.status === 'PENDING' || sub.status === 'FAILED')) {
+        actions.push(`<button type="button" class="btn btn-primary btn-sm" data-pass-action="reconcile" data-pass-id="${escapeHtml(sub.id)}">Rapprocher avec Moneriz</button>`);
+      }
+      // Activation sans paiement confirmé : super-administrateur seulement, avec un motif.
+      if (isSuperAdmin && sub.status !== 'ACTIVE') {
+        actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="activate" data-pass-id="${escapeHtml(sub.id)}">Activer à la main</button>`);
       }
       if (sub.status === 'ACTIVE' || sub.status === 'PENDING') {
         actions.push(`<button type="button" class="btn btn-outline btn-sm" data-pass-action="cancel" data-pass-id="${escapeHtml(sub.id)}">Annuler</button>`);
@@ -506,6 +603,48 @@ function renderPassesTable(items) {
   return `<div class="table-wrap"><table class="data-table">
     <thead><tr><th>Élève</th><th>Formule</th><th>Statut</th><th>Créé le</th><th>Fin</th><th>Action</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
+}
+
+const PRICING_NAMES = { MONTHLY: 'Mensuel', QUARTERLY: 'Trimestriel', ANNUAL: 'Annuel' };
+
+/** Tarifs du Pass : lecture pour un admin, modification pour un super-admin. */
+function renderPricingPanel(data) {
+  const canEdit = getCurrentUser()?.role === 'SUPERADMIN';
+  const plans = Array.isArray(data?.plans) ? data.plans : [];
+  const history = Array.isArray(data?.history) ? data.history : [];
+  const rows = plans
+    .map((p) => {
+      const id = escapeHtml(p.id);
+      const dis = canEdit ? '' : ' disabled';
+      return `<tr data-pricing-row="${id}" data-version="${Number(p.version)}">
+        <td><strong>${escapeHtml(PRICING_NAMES[p.code] || p.code)}</strong></td>
+        <td><input class="input" type="number" min="100" max="1000000" step="1" inputmode="numeric" data-field="priceFcfa" data-initial="${Number(p.priceFcfa)}" value="${Number(p.priceFcfa)}" aria-label="Prix en francs CFA, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:7.5rem;"${dis} /> F</td>
+        <td><input class="input" type="number" min="1" max="730" step="1" inputmode="numeric" data-field="durationDays" data-initial="${Number(p.durationDays)}" value="${Number(p.durationDays)}" aria-label="Durée en jours, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:5.5rem;"${dis} /> j</td>
+        <td><input class="input" type="text" maxlength="30" data-field="badge" data-initial="${escapeHtml(p.badge || '')}" value="${escapeHtml(p.badge || '')}" aria-label="Étiquette, ${escapeHtml(PRICING_NAMES[p.code] || p.code)}" style="width:7rem;"${dis} /></td>
+        <td><label class="cluster" style="gap:0.35rem;"><input type="checkbox" data-field="active" data-initial="${p.active ? '1' : '0'}" ${p.active ? 'checked' : ''}${dis} /> Proposée</label></td>
+        <td>${canEdit ? `<button type="button" class="btn btn-primary btn-sm" data-pricing-save="${id}">Enregistrer</button>` : ''}</td>
+      </tr>`;
+    })
+    .join('');
+  const hist = history.length
+    ? `<h3 style="margin-top:1rem;">Derniers changements de prix</h3>
+       <div class="table-wrap"><table class="data-table">
+         <thead><tr><th>Formule</th><th>Avant</th><th>Après</th><th>Date</th></tr></thead>
+         <tbody>${history
+           .map(
+             (h) => `<tr><td>${escapeHtml(PRICING_NAMES[h.plan?.code] || h.plan?.code || '')}</td>
+               <td>${Number(h.oldPriceFcfa).toLocaleString('fr-FR')} F · ${Number(h.oldDurationDays)} j</td>
+               <td>${Number(h.newPriceFcfa).toLocaleString('fr-FR')} F · ${Number(h.newDurationDays)} j</td>
+               <td>${escapeHtml(new Date(h.createdAt).toLocaleString('fr-FR'))}</td></tr>`
+           )
+           .join('')}</tbody></table></div>`
+    : '';
+  return `<p class="muted">Le prix et la durée valent pour les paiements créés après l’enregistrement. Les Pass déjà payés ne changent pas.${
+    canEdit ? '' : ' Seul un super-administrateur peut modifier les tarifs.'
+  }</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>Formule</th><th>Prix</th><th>Durée</th><th>Étiquette</th><th>Statut</th><th></th></tr></thead>
+      <tbody>${rows}</tbody></table></div>${hist}`;
 }
 
 function renderEmailsTable(items) {
@@ -528,7 +667,7 @@ function renderEmailsTable(items) {
 }
 
 function fetchRemotePage(cursor) {
-  if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery });
+  if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery, ...adminUserFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
   return fetchAdminEmailQueue({ cursor });
 }
@@ -550,6 +689,12 @@ async function loadRemotePanel(container, { append = false } = {}) {
   if (!panel) return;
   const tab = activeAdminTab;
   if (!append) panel.innerHTML = '<p class="muted">Chargement...</p>';
+  if (tab === 'pricing') {
+    const priced = await fetchAdminPricing();
+    if (tab !== activeAdminTab || !panel.isConnected) return;
+    panel.innerHTML = priced.ok ? renderPricingPanel(priced.data) : `<p class="muted">${escapeHtml(adminErrorMessage(priced))}</p>`;
+    return;
+  }
   const result = await fetchRemotePage(append ? remoteCursor : null);
   if (tab !== activeAdminTab || !panel.isConnected) return;
   if (!result.ok) {
@@ -572,6 +717,12 @@ function bindRemoteAdminPanel(container) {
     adminUserQuery = String(container.querySelector('#admin-users-q')?.value || '').trim();
     loadRemotePanel(container);
   });
+  container.querySelectorAll('[data-user-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminUserFilters[el.dataset.userFilter] = String(el.value || '').trim();
+      loadRemotePanel(container);
+    });
+  });
   container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
     adminPassStatus = e.target.value;
     loadRemotePanel(container);
@@ -585,6 +736,11 @@ function bindRemoteAdminPanel(container) {
       loadRemotePanel(container, { append: true });
       return;
     }
+    const ficheBtn = target.closest('[data-user-fiche]');
+    if (ficheBtn) {
+      openStudentFiche(container, ficheBtn.dataset.userFiche);
+      return;
+    }
     const statusBtn = target.closest('[data-user-status]');
     if (statusBtn) {
       const next = statusBtn.dataset.userStatus;
@@ -595,14 +751,59 @@ function bindRemoteAdminPanel(container) {
       loadRemotePanel(container);
       return;
     }
+    const priceBtn = target.closest('[data-pricing-save]');
+    if (priceBtn) {
+      const row = priceBtn.closest('[data-pricing-row]');
+      if (!row) return;
+      const changes = {};
+      let priceText = '';
+      row.querySelectorAll('[data-field]').forEach((input) => {
+        const field = input.dataset.field;
+        if (field === 'active') {
+          if ((input.checked ? '1' : '0') !== input.dataset.initial) changes.active = input.checked;
+        } else if (field === 'badge') {
+          if (input.value.trim() !== input.dataset.initial) changes.badge = input.value.trim() || null;
+        } else if (input.value !== input.dataset.initial) {
+          changes[field] = Number(input.value);
+          if (field === 'priceFcfa') priceText = ` Nouveau prix : ${Number(input.value).toLocaleString('fr-FR')} F.`;
+        }
+      });
+      if (!Object.keys(changes).length) {
+        showToast('Aucun changement à enregistrer.');
+        return;
+      }
+      if (!window.confirm(`Enregistrer ce tarif ?${priceText} Il vaudra pour les prochains paiements ; les Pass déjà payés ne changent pas.`)) return;
+      priceBtn.disabled = true;
+      const res = await updateAdminPricing(row.dataset.pricingRow, Number(row.dataset.version), changes);
+      showToast(res.ok ? 'Tarif enregistré (journalisé).' : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
     const passBtn = target.closest('[data-pass-action]');
     if (passBtn) {
       const action = passBtn.dataset.passAction;
-      const question = action === 'cancel' ? 'Annuler ce Pass ? L’élève perd l’accès immédiatement.' : 'Activer ce Pass sans paiement confirmé ?';
-      if (!window.confirm(question)) return;
+      if (action === 'reconcile') {
+        passBtn.disabled = true;
+        const res = await reconcileAdminSubscription(passBtn.dataset.passId);
+        showToast(res.ok ? RECONCILE_MESSAGES[res.data?.outcome] || 'Rapprochement terminé.' : adminErrorMessage(res));
+        loadRemotePanel(container);
+        return;
+      }
+      let reason = '';
+      if (action === 'activate') {
+        const typed = window.prompt('Activer ce Pass SANS paiement confirmé par Moneriz.\nMotif obligatoire (il sera gardé dans le journal) :');
+        if (typed === null) return;
+        reason = typed.trim();
+        if (reason.length < MIN_MANUAL_REASON) {
+          showToast(`Motif trop court (${MIN_MANUAL_REASON} caractères minimum). Rien n’a été activé.`);
+          return;
+        }
+      } else if (!window.confirm('Annuler ce Pass ? L’élève perd l’accès immédiatement.')) {
+        return;
+      }
       passBtn.disabled = true;
-      const res = await updateAdminSubscription(passBtn.dataset.passId, action);
-      showToast(res.ok ? (action === 'cancel' ? 'Pass annulé.' : 'Pass activé.') : adminErrorMessage(res));
+      const res = await updateAdminSubscription(passBtn.dataset.passId, action, reason);
+      showToast(res.ok ? (action === 'cancel' ? 'Pass annulé.' : 'Pass activé (journalisé).') : adminErrorMessage(res));
       loadRemotePanel(container);
     }
   });

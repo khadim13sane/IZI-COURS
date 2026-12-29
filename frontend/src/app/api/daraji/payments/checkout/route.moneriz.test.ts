@@ -113,6 +113,7 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
       status: 'PENDING',
       provider: 'moneriz',
       amountFcfa: 5000,
+      durationDays: 90,
       checkoutMode: 'test',
     });
     expect(data.idempotencyKey).toBe(`daraji-test-checkout-${data.id}`);
@@ -133,6 +134,41 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
     expect(prismaMock.subscription.create.mock.invocationCallOrder[0]!).toBeLessThan(
       mockSession.mock.invocationCallOrder[0]!,
     );
+  });
+
+  it('facture le prix et la durée lus en base, figés sur la souscription', async () => {
+    prismaMock.pricingPlan.findUnique.mockResolvedValue({
+      code: 'QUARTERLY',
+      name: 'Pass trimestriel',
+      priceFcfa: 4500,
+      durationDays: 100,
+      badge: null,
+      benefits: [],
+      active: true,
+    } as never);
+    stubFindFirst(null, null);
+    await post({ plan: 'QUARTERLY', amountFcfa: 1 });
+    const data = createdData();
+    expect(data).toMatchObject({ amountFcfa: 4500, durationDays: 100 });
+    expect((data.checkoutRequest as { amount: number }).amount).toBe(4500);
+  });
+
+  it('refuse une formule désactivée sans rien enregistrer ni appeler Moneriz', async () => {
+    prismaMock.pricingPlan.findUnique.mockResolvedValue({
+      code: 'MONTHLY',
+      name: 'Pass mensuel',
+      priceFcfa: 2000,
+      durationDays: 30,
+      badge: null,
+      benefits: [],
+      active: false,
+    } as never);
+    stubFindFirst(null, null);
+    const res = await post({ plan: 'MONTHLY' });
+    expect(res.status).toBe(409);
+    expect((await res.json()).error).toBe('PLAN_UNAVAILABLE');
+    expect(prismaMock.subscription.create).not.toHaveBeenCalled();
+    expect(mockSession).not.toHaveBeenCalled();
   });
 
   it('saves the session without changing the subscription status', async () => {

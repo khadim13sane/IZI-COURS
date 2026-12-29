@@ -148,7 +148,7 @@
           ],
           "exemple_resolu": {
             "titre": "Détermination expérimentale du $\\text{p}K_a$ de l’acide éthanoïque",
-            "enonce": "Une solution d’acide éthanoïque ($C_a = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$) a un $\\text{pH} = 3,4$ à $25\\,^\\circ\\text{C}$. Faire l’inventaire des espèces et calculer $K_a$ et $\\text{p}K_a$.",
+            "enonce": "Une solution d’acide éthanoïque ($C_a = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$) a un $\\text{pH} = 3,4$ à $25\\,{}^\\circ\\text{C}$. Faire l’inventaire des espèces et calculer $K_a$ et $\\text{p}K_a$.",
             "etapes": [
               "$[\\text{H}_3\\text{O}^+] = 10^{-3,4} \\approx 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ; $[\\text{OH}^-] = 10^{-10,6} \\approx 2,5\\times 10^{-11}\\text{ mol}\\cdot\\text{L}^{-1}$ (négligeable).",
               "EEN : $[\\text{CH}_3\\text{COO}^-] = [\\text{H}_3\\text{O}^+] - [\\text{OH}^-] \\approx 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ($\\tau = 4,0\\,\\%$).",
@@ -203,7 +203,7 @@
       "numero": 2,
       "type": "Application",
       "titre": "Déterminer le $\\text{p}K_a$ d’une base faible à partir du $\\text{pH}$",
-      "enonce": "Une solution de méthylamine $\\text{CH}_3\\text{NH}_2$ de concentration $C_b = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,^\\circ\\text{C}$. Calculer $\\tau$, $K_a$ et $\\text{p}K_a$ du couple $\\text{CH}_3\\text{NH}_3^+ / \\text{CH}_3\\text{NH}_2$.",
+      "enonce": "Une solution de méthylamine $\\text{CH}_3\\text{NH}_2$ de concentration $C_b = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,{}^\\circ\\text{C}$. Calculer $\\tau$, $K_a$ et $\\text{p}K_a$ du couple $\\text{CH}_3\\text{NH}_3^+ / \\text{CH}_3\\text{NH}_2$.",
       "corrige_etapes": [
         "$[\\text{OH}^-] = 10^{11,3 - 14} = 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$, $[\\text{H}_3\\text{O}^+] = 5,0\\times 10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$.",
         "$[\\text{CH}_3\\text{NH}_3^+] \\approx [\\text{OH}^-] = 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ($\\tau = 20\\,\\%$ : ne pas utiliser la formule approchée !).",
@@ -333,7 +333,7 @@
         "$7 - \\frac{1}{2}(\\text{p}K_a + \\log C_b)$"
       ],
       "correctIndex": 1,
-      "explanation": "$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$ à $25\\,^\\circ\\text{C}$."
+      "explanation": "$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$ à $25\\,{}^\\circ\\text{C}$."
     },
     {
       "question": "Une solution d’éthanoate de sodium ($\\text{CH}_3\\text{COO}^- + \\text{Na}^+$) dans l’eau est :",

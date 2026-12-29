@@ -27,15 +27,21 @@ Les cours, fiches mémo et un quiz par chapitre sont gratuits. Le **Pass Daraji*
 
 ### Pipeline de données des leçons (à lire avant de toucher au contenu)
 
-`src/data/lessons.js` produit `INITIAL_LESSONS` en fusionnant deux sources :
+`src/data/lessons.source.js` (source complète, non servie) produit `INITIAL_LESSONS` en fusionnant deux sources :
 1. Leçons écrites à la main : `src/data/lessons-<niveau>-<matiere>-partN.js` (≈100 fichiers). `curriculum.js` décrit classes, matières et séries ; les leçons `isDemo: true` sont des démos.
 2. Chapitres « enrichis » générés : JSON dans `src/data/generated/<niveau>/<matiere>/`, **embarqués dans `src/data/generated/index.js`** (auto-généré, ne pas éditer à la main) puis convertis par `src/data/generated/adapter.js` (`adaptGeneratedChapterToLesson`). `mergeGeneratedLessons` associe un chapitre généré à une leçon de base par `id` ou par numéro de chapitre, et le généré remplace la leçon de base.
+
+**Corrections d'exercices (Pass)** : l'app ne lit pas `lessons.source.js` mais `lessons.js`, qui charge `publicLessons.generated.js` (mêmes leçons, sans `exercises[].solution`, avec `corrigesServeur: true`) puis équilibre la position des bonnes réponses des quiz (`quizBalance.js`). `lessons.source.js`, les `lessons-*.js` et `generated/` sont redirigés par `vercel.json` (jamais servis). **Après toute modification d'une leçon, relancer dans cet ordre** : `node scripts/split-td-corriges.mjs` (corrections → serveur) puis `node scripts/split-lessons-corriges.mjs` (leçons publiques ; `--check` pour vérifier). Les scripts d'écriture (`enrich-from-curriculum`, `batch-extract`) et `split-*` lisent la source ; l'app, `generate-seo.mjs` et les vues lisent `lessons.js`. Ne jamais importer `lessons.source.js` ni `lessons-*.js` depuis `src/` (hors `lessons.source.js`) : ce serait ré-exposer les corrections. Le test `frontend/src/lib/server/corriges/td.test.ts` vérifie qu'aucune correction n'est restée dans le fichier public.
 
 Piège : modifier un JSON de `generated/` ne change rien dans l'app tant que `index.js` n'est pas reconstruit. `enrich-from-curriculum.mjs` et `extract-chapitre.mjs` le reconstruisent à chaque exécution (même en cas d'échec), ce qui produit un énorme diff ; `normalize-existing-chapters.mjs` ne le reconstruit pas. Le rendu des champs enrichis passe par `adapter.js` → `lessonView.js` / `pedagogicalBox.js` ; un nouveau champ de schéma doit être ajouté aux trois.
 
 ### Annales : sources et corrigés payants
 
 Les sources complètes (corrigés compris) sont `src/data/annales.source.js` et `src/data/annales/{bfem,bac}/` ; `vercel.json` les redirige, elles ne sont pas servies. L'app importe `src/data/annales.js`, qui réexporte `annales-publiques.generated.js` : les épreuves gratuites (`isFree`) y sont entières, celles qui sont payantes n'ont plus leurs corrigés (`corrigesServeur: true`). Ces corrigés sont des JSON de `frontend/src/lib/server/corriges/annales/`, servis par `GET /api/daraji/corriges/annale/:id` après vérification du Pass ou du rôle admin (`src/lib/corriges.js` côté Daraji). **Après toute modification d'un fichier d'annales, relancer `node scripts/split-annales-corriges.mjs`** (`--check` pour vérifier). Les aides pures (`normalizeSubjectKey`…) sont dans `src/data/annales/helpers.js`.
+
+### TD : corrigés payants
+
+Les énoncés de TD restent dans l'app ; leurs corrigés non. `src/data/tdData.js` lit `td-publics.generated.js` (TD du dossier et TD rédigé à la main, sans corrigés) et retire le corrigé des TD construits à partir des leçons (`stripTdSolutions`). Les corrigés sont des JSON de `frontend/src/lib/server/corriges/td/` (un par classe et matière, clés `A1`, `B7`…), servis par `GET /api/daraji/corriges/td/:id` (id = leçon) après vérification du Pass ou du rôle admin ; `tdView.js` les charge via `src/lib/corriges.js`. Les sources complètes sont `src/data/td-sources/` (redirigées par `vercel.json`) et les exercices des leçons. **Après toute modification d'un exercice de leçon ou d'un fichier de `td-sources/`, relancer `node scripts/split-td-corriges.mjs`** (`--check` pour vérifier). Les corrections des exercices **dans les leçons** sont les mêmes que celles des TD et passent aussi par izikit : `lessonView.js` les charge via `loadTdCorrections` (clé `L<n>`, sinon `lessonExerciseKey`, voir `tdBuild.js`), compte et Pass exigés, comme `tdView.js`.
 
 ### Référencement (SEO)
 

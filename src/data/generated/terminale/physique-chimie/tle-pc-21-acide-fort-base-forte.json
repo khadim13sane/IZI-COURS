@@ -21,7 +21,7 @@
   ],
   "diagnostic_quiz": [
     {
-      "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "question": "Quel est le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
       "options": [
         "$12$",
         "$2$",
@@ -32,7 +32,7 @@
       "explanation": "$\\text{HCl}$ est un monoacide fort : $\\text{pH} = -\\log(10^{-2}) = 2,0$."
     },
     {
-      "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+      "question": "Quel est le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
       "options": [
         "$3$",
         "$11$",
@@ -43,7 +43,7 @@
       "explanation": "$\\text{NaOH}$ est une monobase forte : $\\text{pH} = 14 + \\log(10^{-3}) = 14 - 3 = 11,0$."
     },
     {
-      "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,^\\circ\\text{C}$ ?",
+      "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,{}^\\circ\\text{C}$ ?",
       "options": [
         "$\\text{pH}_E < 7$",
         "$\\text{pH}_E = 7,0$ (neutre)",
@@ -67,7 +67,7 @@
           "contenu": [
             "- Monoacide fort (ex. $\\text{HCl}$, $\\text{HNO}_3$) : $\\text{AH} + \\text{H}_2\\text{O} \\to \\text{A}^- + \\text{H}_3\\text{O}^+$ (totale). Pour $10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$, les ions $\\text{H}_3\\text{O}^+$ issus de l’eau sont négligeables : $[\\text{H}_3\\text{O}^+] = C_a \\implies \\text{pH} = -\\log C_a$.",
             "- Diacide fort (ex. acide sulfurique $\\text{H}_2\\text{SO}_4$) : libère $2$ ions $\\text{H}_3\\text{O}^+$ par molécule, donc $[\\text{H}_3\\text{O}^+] = 2 C_a \\implies \\text{pH} = -\\log(2 C_a)$.",
-            "- Monobase forte (ex. $\\text{NaOH}$, $\\text{KOH}$, alcoolate $\\text{C}_2\\text{H}_5\\text{O}^-$) : $[\\text{OH}^-] = C_b \\implies \\text{pH} = \\text{p}K_e + \\log C_b = 14 + \\log C_b$ à $25\\,^\\circ\\text{C}$ (pour $10^{-6} \\le C_b \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$)."
+            "- Monobase forte (ex. $\\text{NaOH}$, $\\text{KOH}$, alcoolate $\\text{C}_2\\text{H}_5\\text{O}^-$) : $[\\text{OH}^-] = C_b \\implies \\text{pH} = \\text{p}K_e + \\log C_b = 14 + \\log C_b$ à $25\\,{}^\\circ\\text{C}$ (pour $10^{-6} \\le C_b \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$)."
           ],
           "formules": [
             "\\text{Monoacide fort : } \\text{pH} = -\\log C_a, \\qquad \\text{Monobase forte : } \\text{pH} = 14 + \\log C_b \\quad (10^{-6} \\le C \\le 10^{-1})"
@@ -107,7 +107,7 @@
           "contenu": [
             "On compare les quantités de matière $n_a = C_a V_a$ et $n_b = C_b V_b$ dans le volume total $V_t = V_a + V_b$ :",
             "- Si $n_a > n_b$ (excès d’acide) : $[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b} \\implies \\text{pH} = -\\log\\left(\\frac{C_a V_a - C_b V_b}{V_a + V_b}\\right)$.",
-            "- Si $n_a = n_b$ (équivalence) : $\\text{pH} = 7,0$ à $25\\,^\\circ\\text{C}$.",
+            "- Si $n_a = n_b$ (équivalence) : $\\text{pH} = 7,0$ à $25\\,{}^\\circ\\text{C}$.",
             "- Si $n_b > n_a$ (excès de base) : $[\\text{OH}^-] = \\frac{n_b - n_a}{V_a + V_b} \\implies \\text{pH} = 14 + \\log\\left(\\frac{C_b V_b - C_a V_a}{V_a + V_b}\\right)$."
           ],
           "exemple_resolu": {
@@ -185,7 +185,7 @@
       "numero": 1,
       "type": "Application",
       "titre": "pH d’un diacide fort ($\\text{H}_2\\text{SO}_4$) et d’une dibase forte ($\\text{Ca(OH)}_2$)",
-      "enonce": "Calculer à $25\\,^\\circ\\text{C}$ le $\\text{pH}$ de :\n1) Une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ de concentration $C_1 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Une solution d’hydroxyde de calcium $\\text{Ca(OH)}_2$ de concentration $C_2 = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+      "enonce": "Calculer à $25\\,{}^\\circ\\text{C}$ le $\\text{pH}$ de :\n1) Une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ de concentration $C_1 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Une solution d’hydroxyde de calcium $\\text{Ca(OH)}_2$ de concentration $C_2 = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
       "corrige_etapes": [
         "1) $[\\text{H}_3\\text{O}^+] = 2 C_1 = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 2,0$.",
         "2) $[\\text{OH}^-] = 2 C_2 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 14 + \\log(5,0\\times 10^{-3}) \\approx 11,70$."
@@ -241,7 +241,7 @@
       "numero": 6,
       "type": "Sujet_Examen",
       "titre": "Solution très diluée de $\\text{HCl}$ à $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$ (type BAC S1)",
-      "enonce": "Calculer exactement le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de $\\text{HCl}$ de concentration $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+      "enonce": "Calculer exactement le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution de $\\text{HCl}$ de concentration $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
       "corrige_etapes": [
         "Électroneutralité : $[\\text{H}_3\\text{O}^+] = [\\text{Cl}^-] + [\\text{OH}^-] = C_a + \\frac{K_e}{[\\text{H}_3\\text{O}^+]}$.",
         "Posons $h = [\\text{H}_3\\text{O}^+] > 0$ : $h^2 - 10^{-7} h - 10^{-14} = 0 \\implies h = \\frac{10^{-7} + \\sqrt{5}\\times 10^{-7}}{2} \\approx 1,618\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
@@ -436,7 +436,7 @@
     },
     {
       "tag": "Dosage",
-      "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,^\\circ\\text{C}$ et quel indicateur choisir ?",
+      "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,{}^\\circ\\text{C}$ et quel indicateur choisir ?",
       "back": "$\\text{pH}_E = 7,0$ ; indicateur idéal : BBT ($6,0\\text{–}7,6$)."
     },
     {

@@ -185,7 +185,7 @@ export const BFEM_SVT_2020 = {
         { text: 'Identifier les deux facteurs physiques majeurs qui augmentent avec la profondeur dans le Document 1.', bareme: '2,5 pts' },
         { text: 'Définir le métamorphisme et expliquer pourquoi ces transformations se font à l’état solide.', bareme: '3,5 pts' },
         { text: 'Décrire l’évolution de la structure de la roche depuis l’argile jusqu’au gneiss.', bareme: '3 pts' },
-        { text: 'Que se passe-t-il si la température dépasse $750\\,^\\circ\\text{C}$ ? Quelle grande famille de roches obtient-on après refroidissement ?', bareme: '3 pts' }
+        { text: 'Que se passe-t-il si la température dépasse $750\\,{}^\\circ\\text{C}$ ? Quelle grande famille de roches obtient-on après refroidissement ?', bareme: '3 pts' }
       ],
       docInterpretation:
         'L’enfouissement soumet l’argile à une hausse simultanée de pression (liée à la profondeur) et de température (de 150 °C à 700 °C), provoquant une recristallisation à l’état solide et l’apparition d’une schistosité puis d’une foliation.',
@@ -193,7 +193,7 @@ export const BFEM_SVT_2020 = {
         '1. Les deux facteurs sont la pression (qui croît avec la profondeur) et la température.',
         '2. Le métamorphisme est l’ensemble des transformations minéralogiques et structurales subies par une roche préexistante à l’état solide sous l’effet d’une augmentation de pression et/ou de température.',
         '3. On passe d’une argile meuble à un schiste feuilleté (schistosité), puis au micaschiste et au gneiss à structure foliée (alternance de lits clairs de quartz/feldspath et de lits sombres de micas).',
-        '4. Au-delà de $750\\,^\\circ\\text{C}$, la roche entre en fusion partielle puis totale (anatexie) pour donner un magma : son refroidissement produira des roches magmatiques (comme le granite).'
+        '4. Au-delà de $750\\,{}^\\circ\\text{C}$, la roche entre en fusion partielle puis totale (anatexie) pour donner un magma : son refroidissement produira des roches magmatiques (comme le granite).'
       ],
       synthesisBox:
         'Cycle des roches : Argile (sédimentaire) —[P, T à l’état solide]→ Schiste → Micaschiste → Gneiss (métamorphiques) —[Fusion > 750 °C]→ Magma → Granite (magmatique).'

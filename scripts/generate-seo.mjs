@@ -66,7 +66,8 @@ const jsonLd = (obj) => `<script type="application/ld+json">${JSON.stringify(obj
 
 const subjectName = new Map(INITIAL_SUBJECTS.map((s) => [s.id, s]));
 const classes = INITIAL_CLASSES;
-const lessons = INITIAL_LESSONS.filter((l) => !l.isDemo && l.categoryId === 'cours' && l.title);
+// Sans categoryId, l'app (store.lessonHasCategory) traite la leçon comme un cours.
+const lessons = INITIAL_LESSONS.filter((l) => !l.isDemo && (l.categoryId || 'cours') === 'cours' && l.title);
 
 const absUrl = (...parts) => `${SITE_URL}/${parts.filter(Boolean).join('/')}/`;
 const urlOf = (...parts) => `${SITE_URL}/cours/${parts.filter(Boolean).join('/')}${parts.length ? '/' : ''}`;
@@ -255,7 +256,7 @@ for (const c of classes) {
       if (l.description) parts.push(`<p>${esc(plain(l.description))}</p>`);
       if (objectives.length) parts.push(`<h2>Objectifs du chapitre</h2><ul>${objectives.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>`);
       if (prereq.length) parts.push(`<h2>Pré-requis</h2><ul>${prereq.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>`);
-      if (sections.length) parts.push(`<h2>Plan du cours</h2><ol>${sections.map((o) => `<li>${esc(o.replace(/^\d+\s*[.)]\s*/, ''))}</li>`).join('')}</ol>`);
+      if (sections.length) parts.push(`<h2>Plan du cours</h2><ol>${sections.map((o) => `<li>${esc(o.replace(/^(?:\d+\s*[.)]\s*)+/, ''))}</li>`).join('')}</ol>`);
       const idx = list.indexOf(l);
       const prev = list[idx - 1];
       const next = list[idx + 1];
@@ -513,12 +514,17 @@ for (const e of ['bfem', 'bac']) {
         ['Coefficient', p.coefficient],
         ['Barème', p.totalPoints ? `${p.totalPoints} points` : '']
       ].filter(([, v]) => v);
-      const desc = clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : sujet d’examen en ${(p.exercises || []).length} exercices${p.durationLabel ? `, durée ${p.durationLabel}` : ''}. Corrigé détaillé dans l’application.`, 158);
+      const isPdf = p.format === 'official-pdf';
+      const hasCorr = Boolean(p.correctionPdfUrl);
+      const isTrain = !isPdf && /entraînement/i.test(`${p.sourceNotice || ''} ${p.statusLabel || ''}`);
+      const desc = isPdf
+        ? clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : sujet officiel de l’Office du Baccalauréat${hasCorr ? ' avec son corrigé officiel' : ''}, à consulter gratuitement dans l’application.`, 158)
+        : clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : ${isTrain ? 'sujet d’entraînement type, non officiel, rédigé par DaradjiSN, ' : 'sujet d’examen '}en ${(p.exercises || []).length} exercices${p.durationLabel ? `, durée ${p.durationLabel}` : ''}. Corrigé détaillé dans l’application.`, 158);
       await emitTop(
         ANN_OUT,
         [e, sl, p.id],
         page({
-          title: `${eName} ${sLabel} ${p.year}${paperSeries(p) ? ` ${paperSeries(p)}` : ''} : sujet et corrigé | ${SITE_NAME}`,
+          title: `${eName} ${sLabel} ${p.year}${paperSeries(p) ? ` ${paperSeries(p)}` : ''} : ${isPdf ? `sujet officiel${hasCorr ? ' et corrigé' : ''}` : isTrain ? 'sujet d’entraînement et corrigé' : 'sujet et corrigé'} | ${SITE_NAME}`,
           description: desc,
           canonical: canon,
           h1: title,
@@ -541,7 +547,7 @@ for (const e of ['bfem', 'bac']) {
           ],
           body: `<ul class="seo-facts">${facts.map(([k, v]) => `<li><strong>${esc(k)}</strong> : ${esc(v)}</li>`).join('')}</ul>
 ${(p.exercises || []).length ? `<h2>Plan de l’épreuve</h2><ol>${p.exercises.map((x) => `<li>${esc(plain(x.title))}${x.points ? ` <em>(${esc(x.points)} pts)</em>` : ''}</li>`).join('')}</ol>` : ''}
-<p>Le sujet complet s’ouvre dans l’application ; le corrigé détaillé est réservé aux détenteurs du Pass ${SITE_NAME}.</p>
+${isPdf ? `<p>Sujet officiel publié par l’Office du Baccalauréat (UCAD), consultable gratuitement dans l’application. ${hasCorr ? 'Le corrigé officiel est disponible avec le sujet.' : 'Aucun corrigé officiel n’est référencé pour cette épreuve.'}</p>` : `<p>Le sujet complet s’ouvre dans l’application ; le corrigé détaillé est réservé aux détenteurs du Pass ${SITE_NAME}.</p>`}
 <p><a class="seo-cta" href="${appUrl(`/annales/${p.id}`)}">Ouvrir ce sujet dans l’application</a></p>`
         })
       );

@@ -25,7 +25,19 @@ const USER_SELECT = {
   status: true,
   emailVerifiedAt: true,
   createdAt: true,
+  studentProfile: {
+    select: {
+      school: true,
+      classId: true,
+      seriesLabel: true,
+      examGoal: true,
+      xp: true,
+      kind: true,
+    },
+  },
 } as const satisfies Prisma.UserSelect;
+
+const AI_WINDOW_DAYS = 30;
 
 export async function GET(
   req: NextRequest,
@@ -50,6 +62,54 @@ export async function GET(
         { status: 404, headers: { 'x-request-id': reqCtx.requestId } },
       );
     }
-    return NextResponse.json({ user }, { headers: { 'x-request-id': reqCtx.requestId } });
+
+    // Fiche élève : ce que Daraji enregistre vraiment (pas de consultations, non suivies).
+    const since = new Date(Date.now() - AI_WINDOW_DAYS * 86_400_000);
+    const [lessonsCompleted, tdRows, annalesUnlocked, mockExams, ai, subs] = await Promise.all([
+      prisma.lessonProgress.count({ where: { userId: id, completed: true } }),
+      prisma.tdProgress.findMany({ where: { userId: id }, select: { completedExercises: true } }),
+      prisma.dissertationProgress.count({ where: { userId: id, unlocked: true } }),
+      prisma.mockExamResult.count({ where: { userId: id } }),
+      prisma.aiUsageDaily.aggregate({
+        where: { userId: id, usageDate: { gte: since } },
+        _sum: { messageCount: true },
+      }),
+      prisma.subscription.findMany({
+        where: { userId: id },
+        orderBy: { createdAt: 'desc' },
+        take: 20,
+        select: {
+          id: true,
+          plan: true,
+          status: true,
+          provider: true,
+          amountFcfa: true,
+          durationDays: true,
+          currentPeriodEnd: true,
+          createdAt: true,
+          externalRef: true,
+        },
+      }),
+    ]);
+
+    const { studentProfile, ...account } = user;
+    return NextResponse.json(
+      {
+        user: account,
+        profile: studentProfile ?? null,
+        activity: {
+          lessonsCompleted,
+          tdStarted: tdRows.length,
+          tdExercisesDone: tdRows.reduce((n, r) => n + r.completedExercises.length, 0),
+          annalesUnlocked,
+          mockExams,
+          aiMessages30d: ai._sum.messageCount ?? 0,
+        },
+        // `paid` : le prestataire a confirmé un paiement (référence enregistrée). La
+        // référence elle-même n'est pas exposée.
+        payments: subs.map(({ externalRef, ...sub }) => ({ ...sub, paid: externalRef !== null })),
+      },
+      { headers: { 'x-request-id': reqCtx.requestId } },
+    );
   });
 }

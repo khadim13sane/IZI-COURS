@@ -492,6 +492,14 @@ const ADMIN_ERROR_MESSAGES = {
   LAST_SUPERADMIN: 'Impossible de retirer le dernier super-administrateur.',
   USER_NOT_FOUND: 'Compte introuvable.',
   SUBSCRIPTION_NOT_FOUND: 'Pass introuvable.',
+  REASON_REQUIRED: 'Un motif d’au moins 10 caractères est obligatoire.',
+  NOT_MONERIZ: 'Ce Pass n’a pas été payé par Moneriz.',
+  NOT_RECONCILABLE: 'Ce Pass est annulé ou expiré : il ne peut pas être rouvert.',
+  NO_SESSION: 'Aucune session Moneriz n’existe pour cette tentative.',
+  PAYMENTS_DISABLED: 'Moneriz n’est pas configuré.',
+  PLAN_CHANGED: 'Un autre administrateur a modifié ce tarif. Recharge l’onglet puis recommence.',
+  VALIDATION_FAILED: 'Valeur refusée : prix de 100 à 1 000 000 F, durée de 1 à 730 jours.',
+  NOT_FOUND: 'Introuvable.',
   RATE_LIMITED: 'Trop de requêtes. Patiente quelques secondes.'
 };
 
@@ -519,8 +527,14 @@ function adminQuery(params) {
 }
 
 /** Comptes, du plus récent au plus ancien. `cursor` vient du `nextCursor` précédent. */
-export async function fetchAdminUsers({ cursor, q } = {}) {
-  return adminResult(await apiFetch(`/api/admin/users${adminQuery({ cursor, q: String(q || '').trim().slice(0, 100) })}`));
+export async function fetchAdminUsers({ cursor, q, classId, series, pass, since, status } = {}) {
+  const query = adminQuery({ cursor, q: String(q || '').trim().slice(0, 100), classId, series: String(series || '').trim().slice(0, 100), pass, since, status });
+  return adminResult(await apiFetch(`/api/admin/users${query}`));
+}
+
+/** Fiche d'un élève : profil, activité et paiements. */
+export async function fetchAdminUser(id) {
+  return adminResult(await apiFetch(`/api/admin/users/${encodeURIComponent(id)}`));
 }
 
 /** status : 'ACTIVE' | 'SUSPENDED'. */
@@ -544,12 +558,60 @@ export async function fetchAdminSubscriptions({ cursor, status } = {}) {
   return adminResult(await apiFetch(`/api/admin/subscriptions${adminQuery({ cursor, status })}`));
 }
 
-/** action : 'activate' | 'cancel'. */
-export async function updateAdminSubscription(id, action) {
+/** Tarifs du Pass (toutes les formules, actives ou non) et derniers changements de prix. */
+export async function fetchAdminPricing() {
+  return adminResult(await apiFetch('/api/admin/pricing'));
+}
+
+/**
+ * Modifie une formule (réservé super-administrateur). `version` est celle qu'on a lue :
+ * le serveur refuse si un autre admin a modifié la formule entre-temps.
+ */
+export async function updateAdminPricing(id, version, changes) {
+  if (!id || !Number.isInteger(version) || !changes || typeof changes !== 'object') {
+    return { ok: false, error: 'REQUEST_FAILED' };
+  }
+  return adminResult(
+    await apiFetch(`/api/admin/pricing/${encodeURIComponent(id)}`, {
+      method: 'PATCH',
+      body: { version, ...changes }
+    })
+  );
+}
+
+/**
+ * Formules du Pass affichées à l'élève (prix lus en base). Renvoie null si le serveur ne
+ * répond pas : la page garde alors ses prix par défaut.
+ * @returns {Promise<Array<{id:string,label:string,priceFcfa:number,days:number,badge:string|null}>|null>}
+ */
+export async function fetchPassPlans() {
+  const res = await apiFetch('/api/daraji/pricing');
+  if (!res.ok || !Array.isArray(res.data?.plans)) return null;
+  return res.data.plans;
+}
+
+/**
+ * action : 'activate' | 'cancel'. L'activation manuelle (sans paiement confirmé) est
+ * réservée au super-administrateur et exige un motif ; le serveur le revérifie.
+ */
+export async function updateAdminSubscription(id, action, reason = '') {
   const status = action === 'activate' ? 'ACTIVE' : action === 'cancel' ? 'CANCELED' : null;
   if (!id || !status) return { ok: false, error: 'REQUEST_FAILED' };
+  const body = status === 'ACTIVE' ? { status, reason: String(reason || '').trim() } : { status };
   return adminResult(
-    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}`, { method: 'PATCH', body: { status } })
+    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}`, { method: 'PATCH', body })
+  );
+}
+
+/**
+ * « Rapprocher avec Moneriz » : izikit lit la session de paiement chez Moneriz et active
+ * le Pass seulement si elle est payée. Résultat : data.outcome (activated, open, processing,
+ * closed, invalid, unknown).
+ */
+export async function reconcileAdminSubscription(id) {
+  if (!id) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch(`/api/admin/subscriptions/${encodeURIComponent(id)}/reconcile`, { method: 'POST', body: {} })
   );
 }
 
@@ -732,7 +794,8 @@ const CHECKOUT_ERROR_MESSAGES = {
   PAYMENT_INIT_FAILED: 'Le paiement n’a pas pu démarrer. Réessaie dans un instant.',
   CHECKOUT_RESULT_UNKNOWN: 'Le paiement met du temps à répondre. Réessaie dans un instant : tu retrouveras le même paiement.',
   PAYMENT_PROCESSING: 'Ton paiement précédent est en cours de confirmation. Patiente quelques minutes : tu ne paieras pas deux fois.',
-  INVALID_PLAN: 'Formule inconnue.'
+  INVALID_PLAN: 'Formule inconnue.',
+  PLAN_UNAVAILABLE: 'Cette formule n’est plus proposée. Recharge la page.'
 };
 
 /** Message en français pour un échec de startPassCheckout. */

@@ -180,7 +180,7 @@
           "titre": "Branchement en dérivation et économies d’énergie",
           "contenu": [
             "Tous les appareils domestiques sont branchés en DÉRIVATION (parallèle) afin qu’ils reçoivent tous $220\\text{ V}$ et fonctionnent indépendamment les uns des autres. Les puissances s’additionnent : $P_{\\text{tot}} = \\sum P_i$ et $I_{\\text{tot}} = \\sum I_i$.",
-            "Pour réduire sa facture : remplacer les lampes à incandescence ($60\\text{ W}$) par des ampoules LED ($7\\text{ W}$, près de $9\\times$ moins énergivores !), éviter les appareils en veille et régler les climatiseurs à $25\\,^\\circ\\text{C}$."
+            "Pour réduire sa facture : remplacer les lampes à incandescence ($60\\text{ W}$) par des ampoules LED ($7\\text{ W}$, près de $9\\times$ moins énergivores !), éviter les appareils en veille et régler les climatiseurs à $25\\,{}^\\circ\\text{C}$."
           ]
         }
       ]

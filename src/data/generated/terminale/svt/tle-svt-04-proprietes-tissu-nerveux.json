@@ -149,13 +149,13 @@
           "contenu": [
             "La **conductibilité** propage le potentiel d'action sans diminution d'amplitude (**conduction sans décrément**). Elle exige l'intégrité anatomique du nerf, une température physiologique, du dioxygène et l'absence d'anesthésiques locaux (comme la **lidocaïne** ou l'**éther** qui bloquent réversiblement les canaux $Na^+$).",
             "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques.",
-            "L’expérience de ligature, de refroidissement local ($0\\,^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
+            "L’expérience de ligature, de refroidissement local ($0\\,{}^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
           ],
           "encadres_svt": [
             {
               "type": "attention",
               "titre": "ANESTHÉSIE LOCALE ET CONDUCTION",
-              "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
+              "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,{}^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
             }
           ]
         }
@@ -209,11 +209,11 @@
       "numero": 4,
       "type": "Approfondissement",
       "titre": "Conditions de la conductibilité et action de l'éther",
-      "enonce": "Sur une préparation nerf sciatique – muscle gastrocnémien de grenouille, on dispose un coton imbibé d'éther au milieu du nerf, entre les électrodes stimulatrices $S$ (en amont) et le muscle $M$ (en aval).\n1. Après 2 minutes, la stimulation en $S$ ne déclenche plus la contraction du muscle $M$. En revanche, une stimulation portée entre le coton et le muscle déclenche la contraction. Interpréter.\n2. On retire le coton et on rince le nerf au liquide de Ringer. Après 5 minutes, la stimulation en $S$ provoque de nouveau la contraction. Que démontre cette observation ?\n3. Que se passerait-il si l'on remplaçait le coton d'éther par une goutte d'eau à $60\\,^\\circ\\text{C}$ ?",
+      "enonce": "Sur une préparation nerf sciatique – muscle gastrocnémien de grenouille, on dispose un coton imbibé d'éther au milieu du nerf, entre les électrodes stimulatrices $S$ (en amont) et le muscle $M$ (en aval).\n1. Après 2 minutes, la stimulation en $S$ ne déclenche plus la contraction du muscle $M$. En revanche, une stimulation portée entre le coton et le muscle déclenche la contraction. Interpréter.\n2. On retire le coton et on rince le nerf au liquide de Ringer. Après 5 minutes, la stimulation en $S$ provoque de nouveau la contraction. Que démontre cette observation ?\n3. Que se passerait-il si l'on remplaçait le coton d'éther par une goutte d'eau à $60\\,{}^\\circ\\text{C}$ ?",
       "corrige_etapes": [
         "1. L'éther bloque localement la conductibilité du nerf (fermeture des canaux $Na^+$) : le PA né en $S$ est arrêté au niveau du coton et n'atteint pas le muscle. La partie aval du nerf et le muscle restent excitables et intacts.",
         "2. La reprise complète de la conduction après rinçage prouve que l'action de l'éther est réversible (anesthésique local qui ne détruit pas la structure du nerf).",
-        "3. Une eau à $60\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires (canaux ioniques) : la perte de conductibilité serait définitive même après refroidissement."
+        "3. Une eau à $60\\,{}^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires (canaux ioniques) : la perte de conductibilité serait définitive même après refroidissement."
       ],
       "necessite_schema": false
     },

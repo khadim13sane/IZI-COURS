@@ -170,7 +170,7 @@
             "Un CATALYSEUR est une espèce chimique qui augmente la vitesse d’une réaction spontanée (en abaissant l’énergie d’activation) SANS apparaître dans l’équation bilan et SANS modifier l’état final (il est régénéré en fin de réaction).",
             "- Catalyse HOMOGÈNE : catalyseur et réactifs dans la même phase (ex. ions $\\text{Fe}^{2+}$ en solution pour $\\text{S}_2\\text{O}_8^{2-} + 2\\text{I}^-$).",
             "- Catalyse HÉTÉROGÈNE : catalyseur solide et réactifs liquides/gazeux (ex. platine $\\text{Pt}$ dans les pots catalytiques).",
-            "- Catalyse ENZYMATIQUE : catalyseur biologique protéique (enzyme, très sélective et active à $37\\,^\\circ\\text{C}$, ex. catalase du sang décomposant $\\text{H}_2\\text{O}_2$)."
+            "- Catalyse ENZYMATIQUE : catalyseur biologique protéique (enzyme, très sélective et active à $37\\,{}^\\circ\\text{C}$, ex. catalase du sang décomposant $\\text{H}_2\\text{O}_2$)."
           ]
         }
       ]
@@ -237,7 +237,7 @@
       "numero": 6,
       "type": "Sujet_Examen",
       "titre": "Influence de la température et d’un catalyseur sur deux courbes (type BAC S2)",
-      "enonce": "On réalise deux fois la même réaction totale ($x_{\\max} = 4,0\\text{ mmol}$) : expérience 1 à $20\\,^\\circ\\text{C}$ ($t_{1/2} = 12\\text{ min}$), expérience 2 à $50\\,^\\circ\\text{C}$ avec un catalyseur. Comment évoluent : a) la pente à l’origine ; b) $t_{1/2}$ ; c) l’asymptote finale $x_{\\max}$ ?",
+      "enonce": "On réalise deux fois la même réaction totale ($x_{\\max} = 4,0\\text{ mmol}$) : expérience 1 à $20\\,{}^\\circ\\text{C}$ ($t_{1/2} = 12\\text{ min}$), expérience 2 à $50\\,{}^\\circ\\text{C}$ avec un catalyseur. Comment évoluent : a) la pente à l’origine ; b) $t_{1/2}$ ; c) l’asymptote finale $x_{\\max}$ ?",
       "corrige_etapes": [
         "a) La pente à l’origine (vitesse initiale) est beaucoup plus GRANDE dans l’expérience 2.",
         "b) Le temps de demi-réaction $t_{1/2}$ est nettement plus PETIT dans l’expérience 2 ($< 12\\text{ min}$).",

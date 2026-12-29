@@ -5,9 +5,11 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, shareCurrentPage, validateImageFile } from '../utils/dom.js';
 import { formatExerciseContent, formatMathInline } from '../utils/mathFormat.js';
 import { isAdminBypassActive } from './adminView.js';
-import { scheduleCloudSync } from '../lib/cloud.js';
+import { getCurrentUser, scheduleCloudSync } from '../lib/cloud.js';
 import { hasActivePass } from '../lib/passAccess.js';
 import { openPassPaywallModal } from '../components/passPaywallModal.js';
+import { openAuthModal } from '../components/authModal.js';
+import { getCachedTdSolutions, loadTdCorrections } from '../lib/corriges.js';
 
 const TD_PROGRESS_STORAGE_KEY = 'daraji_td_progress_v1';
 const memoryTdProgress = new Map();
@@ -90,7 +92,22 @@ function cleanExerciseTheme(ex) {
   return stripped || raw;
 }
 
-function renderExerciseCard(ex, progress) {
+const SOLUTION_MISSING_TEXT = 'Corrigé non disponible pour cet exercice.';
+
+/**
+ * Corrigé d'un exercice. Les vrais corrigés ne sont pas dans les données de l'app : ils viennent
+ * du serveur (Pass vérifié côté izikit) et sont chargés après la validation de l'exercice.
+ * Tant qu'ils ne sont pas là, un emplacement « Chargement… » est rendu (rempli par bindTdView).
+ */
+function renderSolutionBody(ex, solutions) {
+  if (typeof ex.solution === 'string') return formatExerciseContent(ex.solution);
+  if (!solutions) {
+    return '<div class="td-sol-pending muted" data-td-sol-pending role="status" aria-live="polite">Chargement du corrigé…</div>';
+  }
+  return formatExerciseContent(solutions[ex.key] || SOLUTION_MISSING_TEXT);
+}
+
+function renderExerciseCard(ex, progress, solutions) {
   const adminBypass = isAdminBypassActive();
   const isDone = progress.completed.includes(Number(ex.num)) || adminBypass;
   const draft = progress.drafts?.[ex.num] || { text: '', onPaper: false, photoName: '' };
@@ -146,7 +163,7 @@ function renderExerciseCard(ex, progress) {
               <div class="td-inline-solution" id="td-inline-sol-${ex.num}" hidden>
                 <strong>Corrigé détaillé — Exercice ${ex.num} :</strong>
                 <div class="td-solution-body" style="margin-top:0.35rem;">
-                  ${formatExerciseContent(ex.solution)}
+                  ${renderSolutionBody(ex, solutions)}
                 </div>
               </div>`
             : `<div class="cluster">
@@ -212,7 +229,7 @@ function renderExerciseCard(ex, progress) {
   `;
 }
 
-function renderSolutionCard(ex, progress) {
+function renderSolutionCard(ex, progress, solutions) {
   const isUnlocked = progress.completed.includes(Number(ex.num)) || isAdminBypassActive();
 
   if (!isUnlocked) {
@@ -250,7 +267,7 @@ function renderSolutionCard(ex, progress) {
         </a>
       </div>
       <div class="td-solution-body">
-        ${formatExerciseContent(ex.solution)}
+        ${renderSolutionBody(ex, solutions)}
       </div>
     </article>
   `;
@@ -273,6 +290,7 @@ export function renderTdView(store, tdId) {
   const isOffline = state.offlineIds.includes(td.id);
   const tdKey = td.tdId || td.id;
   const progress = loadTdProgress(tdKey);
+  const solutions = getCachedTdSolutions(td.lessonId);
   const allExercises = [...(td.partAExercises || []), ...(td.partBExercises || [])];
   const totalCount = allExercises.length;
   const doneCount = allExercises.filter((ex) => progress.completed.includes(Number(ex.num))).length;
@@ -428,7 +446,7 @@ export function renderTdView(store, tdId) {
             <section class="td-section-wrap">
               ${renderPartHeader('A', td.subjectLabel, td.classLabel, td.partATitle, 'td-partie-a')}
               <div class="stack-md">
-                ${(td.partAExercises || []).map((ex) => renderExerciseCard(ex, progress)).join('')}
+                ${(td.partAExercises || []).map((ex) => renderExerciseCard(ex, progress, solutions)).join('')}
               </div>
             </section>
 
@@ -436,7 +454,7 @@ export function renderTdView(store, tdId) {
               ${renderPartHeader('B', td.subjectLabel, td.classLabel, td.partBTitle, 'td-partie-b')}
               <div class="stack-md">
                 ${(td.partBExercises || []).length
-                  ? td.partBExercises.map((ex) => renderExerciseCard(ex, progress)).join('')
+                  ? td.partBExercises.map((ex) => renderExerciseCard(ex, progress, solutions)).join('')
                   : '<p class="td-serif-body muted">Aucun problème de synthèse supplémentaire pour ce chapitre.</p>'}
               </div>
             </section>
@@ -447,7 +465,7 @@ export function renderTdView(store, tdId) {
               <section class="td-section-wrap td-solutions-half">
                 ${renderPartHeader('A', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série A', 'td-corriges-a')}
                 <div class="stack-md">
-                  ${(td.partAExercises || []).map((ex) => renderSolutionCard(ex, progress)).join('')}
+                  ${(td.partAExercises || []).map((ex) => renderSolutionCard(ex, progress, solutions)).join('')}
                 </div>
               </section>
 
@@ -455,7 +473,7 @@ export function renderTdView(store, tdId) {
                 ${renderPartHeader('B', td.subjectLabel, td.classLabel, 'Corrigés détaillés — Série B', 'td-corriges-b')}
                 <div class="stack-md">
                   ${(td.partBExercises || []).length
-                    ? td.partBExercises.map((ex) => renderSolutionCard(ex, progress)).join('')
+                    ? td.partBExercises.map((ex) => renderSolutionCard(ex, progress, solutions)).join('')
                     : '<p class="td-serif-body muted">Aucun corrigé Série B pour ce chapitre.</p>'}
                 </div>
               </section>
@@ -472,6 +490,46 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
   if (!td) return;
 
   const tdKey = td.tdId || td.id;
+
+  // Corrigés servis par izikit (Pass vérifié côté serveur) : chargés dès qu'un exercice est débloqué.
+  const pendingSolutions = [...container.querySelectorAll('[data-td-sol-pending]')];
+  if (td.corrigesServeur && pendingSolutions.length) {
+    const showAll = (html) => pendingSolutions.forEach((el) => (el.innerHTML = html));
+    const showOutcome = (outcome) => {
+      if (outcome === 'login') {
+        showAll(
+          '<p><strong>Connecte-toi pour voir le corrigé.</strong></p><button type="button" class="btn btn-primary btn-sm" data-td-sol-login>Se connecter</button>'
+        );
+        container.querySelectorAll('[data-td-sol-login]').forEach((b) => b.addEventListener('click', () => openAuthModal()));
+      } else if (outcome === 'pass') {
+        showAll(
+          '<p><strong>Ce corrigé est réservé au Pass Daraji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-td-sol-pass>Découvrir le Pass</button>'
+        );
+        container.querySelectorAll('[data-td-sol-pass]').forEach((b) =>
+          b.addEventListener('click', () => openPassPaywallModal({ feature: 'les corrigés détaillés de tous les TD' }))
+        );
+      } else if (outcome === 'missing') {
+        showAll('<p class="muted">Le corrigé de ce TD n’est pas disponible.</p>');
+      } else {
+        showAll(
+          '<p class="muted">Impossible de charger le corrigé (connexion requise).</p><button type="button" class="btn btn-outline btn-sm" data-td-sol-retry>Réessayer</button>'
+        );
+        container.querySelectorAll('[data-td-sol-retry]').forEach((b) => b.addEventListener('click', runLoad));
+      }
+    };
+    function runLoad() {
+      // Invité ou compte sans Pass : inutile d'interroger le serveur (il refuserait de toute façon).
+      if (!getCurrentUser()) return showOutcome('login');
+      if (!hasActivePass()) return showOutcome('pass');
+      showAll('Chargement du corrigé…');
+      loadTdCorrections(td.lessonId).then((outcome) => {
+        if (!pendingSolutions[0].isConnected) return;
+        if (outcome === 'ok') rerender();
+        else showOutcome(outcome);
+      });
+    }
+    runLoad();
+  }
 
   bindBreadcrumbShare(container, {
     title: `DaradjiSN — ${td.title}`,

@@ -16,7 +16,8 @@ import { initMonerooPayment } from '@/lib/server/payments/moneroo';
 import { monerizMode } from '@/lib/server/payments/moneriz';
 import { startMonerizCheckout } from '@/lib/server/daraji/moneriz-checkout';
 import { clientAppHome } from '@/lib/client-app';
-import { PLAN_IDS, PLANS } from '@/lib/subscription-plans';
+import { PLAN_IDS } from '@/lib/subscription-plans';
+import { getCheckoutPlan } from '@/lib/server/daraji/pricing';
 import { log } from '@/lib/server/observability/log';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 import { RENEW_WINDOW_MS } from '@/lib/server/daraji/pass-activation';
@@ -123,7 +124,14 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
     });
     if (!user) return NextResponse.json({ error: 'Account not found' }, { status: 401 });
 
-    const plan = PLANS[parsed.data.plan];
+    // Prix et durée relus en base : le navigateur n'envoie que le nom de la formule.
+    const plan = await getCheckoutPlan(parsed.data.plan);
+    if (!plan) {
+      return NextResponse.json(
+        { error: 'PLAN_UNAVAILABLE', message: 'Cette formule n’est plus proposée.' },
+        { status: 409 },
+      );
+    }
 
     if (mode) {
       const result = await startMonerizCheckout({
@@ -150,6 +158,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         status: 'PENDING',
         provider: 'moneroo',
         amountFcfa: plan.amountFcfa,
+        durationDays: plan.days,
         currentPeriodStart: now,
         currentPeriodEnd: now,
       },

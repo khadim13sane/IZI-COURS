@@ -240,7 +240,7 @@
       "numero": 4,
       "type": "Approfondissement",
       "titre": "pH et réaction basique de l’éthanamine",
-      "enonce": "Une solution d’éthanamine de concentration $C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,^\\circ\\text{C}$.\n1) Écrire son équation avec l’eau.\n2) Calculer $[\\text{OH}^-]$ et montrer que c’est une base faible.",
+      "enonce": "Une solution d’éthanamine de concentration $C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,{}^\\circ\\text{C}$.\n1) Écrire son équation avec l’eau.\n2) Calculer $[\\text{OH}^-]$ et montrer que c’est une base faible.",
       "corrige_etapes": [
         "1) $\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_2\\text{H}_5\\text{NH}_3^+ + \\text{OH}^-$.",
         "2) $[\\text{OH}^-] = 10^{\\text{pH} - 14} = 10^{-2,7} \\approx 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} < C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ : la réaction est limitée (taux d’avancement $20\\,\\%$), c’est donc une base faible."

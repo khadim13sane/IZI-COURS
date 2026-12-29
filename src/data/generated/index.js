@@ -15767,11 +15767,11 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Sujet type BFEM — Commentaire de tableau statistique",
-        "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 $ | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 $ | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 $ | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 $ | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
+        "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 USD | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 USD | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 USD | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 USD | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
         "corrige_etapes": [
           "1) Classement et catégories : 1er Norvège (IDH 0,966 : pays développé du Nord) ; 2e Brésil (IDH 0,760 : pays émergent) ; 3e Sénégal (IDH 0,517 : pays en développement en transition) ; 4e Niger (IDH 0,394 : Pays le Moins Avancé / PMA).",
           "2) Comparaison Norvège / Sénégal : Rapport du PIB/habitant = 87 000 / 1 700 = environ 51 fois plus élevé en Norvège qu'au Sénégal. Pour l'espérance de vie, l'écart est de 83 - 68 = 15 années de vie supplémentaires en moyenne en Norvège.",
-          "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 $) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
+          "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 USD) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
         ],
         "necessite_schema": false
       }
@@ -28590,7 +28590,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 2,
         "type": "Application",
         "titre": "Représentation graphique d'une inéquation simple",
-        "enonce": "Dans un repère orthonormé $(O, I, J)$, représenter graphiquement l'ensemble des solutions de l'inéquation $x + 2y - 4 \\< 0$.",
+        "enonce": "Dans un repère orthonormé $(O, I, J)$, représenter graphiquement l'ensemble des solutions de l'inéquation $x + 2y - 4 < 0$.",
         "corrige_etapes": [
           "Tracer la droite frontière d'équation $x + 2y - 4 = 0$. Pour cela, on cherche deux points : si $x = 0$, $y = 2$ (point $(0 ; 2)$) ; si $y = 0$, $x = 4$ (point $(4 ; 0)$).",
           "Tracer cette droite en pointillés car l'inégalité est stricte ($<$), ce qui signifie que la frontière n'appartient pas à l'ensemble des solutions.",
@@ -32414,7 +32414,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "$AC = \\sqrt{(1 - (-1))^2 + (5 - 1)^2} = \\sqrt{2^2 + 4^2} = \\sqrt{4 + 16} = \\sqrt{20}$.",
           "$BC = \\sqrt{(1 - 3)^2 + (5 - (-1))^2} = \\sqrt{(-2)^2 + 6^2} = \\sqrt{4 + 36} = \\sqrt{40}$.",
           "2. On constate que $AB^2 = 20$, $AC^2 = 20$ et $BC^2 = 40$. Comme $AB^2 + AC^2 = 20 + 20 = 40 = BC^2$, d'après la réciproque du théorème de Pythagore, le triangle $ABC$ est rectangle et isocèle en $A$.",
-          "3. Utilisation des vecteurs : $\\vec{AB}(4 ; -2)$ et $\\vec{AC}(2 ; 4)$. Test d'orthogonalité : $(4 \\times 2) + ((-2) \\iv 4)$ attention $((-2) \\times 4) = 8 - 8 = 0$. Le produit scalaire est nul, donc $\\vec{AB} \\perp \\vec{AC}$, ce qui confirme que le triangle est rectangle en $A$."
+          "3. Utilisation des vecteurs : $\\vec{AB}(4 ; -2)$ et $\\vec{AC}(2 ; 4)$. Test d'orthogonalité : $(4 \\times 2) + ((-2) \\div 4)$ attention $((-2) \\times 4) = 8 - 8 = 0$. Le produit scalaire est nul, donc $\\vec{AB} \\perp \\vec{AC}$, ce qui confirme que le triangle est rectangle en $A$."
         ],
         "necessite_schema": true,
         "description_schema": "Représentation graphique d'un triangle rectangle isocèle dans un repère orthonormé avec les sommets A, B et C."
@@ -32442,7 +32442,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Coordonnées des vecteurs : $\\vec{AB}(2 - (-2) ; 3 - 1) = \\vec{AB}(4 ; 2)$ et $\\vec{BC}(4 - 2 ; -1 - 3) = \\vec{BC}(2 ; -4)$.",
           "2. Pour que $OABC$ soit un parallélogramme, il faudrait $\\vec{OA} = \\vec{CB}$. Or $\\vec{OA}(-2 ; 1)$ et $\\vec{CB}(4 - 2 ; -1 - 3) = (2 ; -4)$, ce qui est différent, donc $OABC$ n'est pas un parallélogramme. Calcul de $AB$ et $BC$ : $AB = \\sqrt{4^2 + 2^2} = \\sqrt{20}$ et $BC = \\sqrt{2^2 + (-4)^2} = \\sqrt{20}$, donc $AB = BC$.",
           "3. Équation de $(AB)$ : $m = \\frac{3 - 1}{2 - (-2)} = \\frac{2}{4} = \\frac{1}{2}$. L'équation est $y = \\frac{1}{2}x + p$. Avec $A(-2 ; 1)$, $1 = \\frac{1}{2}(-2) + p \\implies 1 = -1 + p \\implies p = 2$. L'équation est $y = \\frac{1}{2}x + 2$.",
-          "4. Coordonnées de $D(x_D ; y_D)$ tel que $ABCD$ soit un parallélogramme : on a $\\vec{AB} = \\dc{DC}$ ou $\\vec{AD} = \\vec{BC}$. Avec $\\vec{AD} = \\vec{BC}$, on a $x_D - (-2) = 2 \\implies x_D + 2 = 2 \\implies x_D = 0$ et $y_D - 1 = -4 \\implies y_D = -3$. Ainsi, $D(0 ; -3)$."
+          "4. Coordonnées de $D(x_D ; y_D)$ tel que $ABCD$ soit un parallélogramme : on a $\\vec{AB} = \\vec{DC}$ ou $\\vec{AD} = \\vec{BC}$. Avec $\\vec{AD} = \\vec{BC}$, on a $x_D - (-2) = 2 \\implies x_D + 2 = 2 \\implies x_D = 0$ et $y_D - 1 = -4 \\implies y_D = -3$. Ainsi, $D(0 ; -3)$."
         ],
         "necessite_schema": true,
         "description_schema": "Figure géométrique complète plaçant les points A, B, C et le point D pour former le parallélogramme **abcd**."
@@ -36401,7 +36401,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "type": "Approfondissement",
         "titre": "Rendement d’une bouilloire électrique",
-        "enonce": "Pour préparer le thé (ataya) dans un atelier à Rufisque, on chauffe $1\\,\\text{L}$ d'eau (masse $m = 1\\,\\text{kg}$) de la température initiale $25\\,^{\\circ}\\text{C}$ à $100\\,^{\\circ}\\text{C}$ à l'aide d'une bouilloire électrique de puissance $P = 2000\\,\\text{W}$. On rappelle que l'énergie thermique utile nécessaire pour élever de $1\\,^{\\circ}\\text{C}$ la température de $1\\,\\text{kg}$ d'eau est $c = 4180\\,\\text{J/(kg}\\cdot^{\\circ}\\text{C)}$. Le chauffage dure $3\\,\\text{min}\\,15\\,\\text{s}$.\n1. Calculer l'énergie thermique utile $E_u = m \\cdot c \\cdot (\\theta_f - \\theta_i)$ reçue par l'eau.\n2. Calculer l'énergie électrique absorbée $E_a$ par la bouilloire pendant la durée du chauffage.\n3. En déduire le rendement $\\eta$ de la bouilloire en pourcentage et l'énergie perdue dans l'air et les parois.",
+        "enonce": "Pour préparer le thé (ataya) dans un atelier à Rufisque, on chauffe $1\\,\\text{L}$ d'eau (masse $m = 1\\,\\text{kg}$) de la température initiale $25\\,{}^{\\circ}\\text{C}$ à $100\\,{}^{\\circ}\\text{C}$ à l'aide d'une bouilloire électrique de puissance $P = 2000\\,\\text{W}$. On rappelle que l'énergie thermique utile nécessaire pour élever de $1\\,{}^{\\circ}\\text{C}$ la température de $1\\,\\text{kg}$ d'eau est $c = 4180\\,\\text{J/(kg}\\cdot^{\\circ}\\text{C)}$. Le chauffage dure $3\\,\\text{min}\\,15\\,\\text{s}$.\n1. Calculer l'énergie thermique utile $E_u = m \\cdot c \\cdot (\\theta_f - \\theta_i)$ reçue par l'eau.\n2. Calculer l'énergie électrique absorbée $E_a$ par la bouilloire pendant la durée du chauffage.\n3. En déduire le rendement $\\eta$ de la bouilloire en pourcentage et l'énergie perdue dans l'air et les parois.",
         "corrige_etapes": [
           "1. Énergie utile reçue par l'eau : $E_u = 1 \\times 4180 \\times (100 - 25) = 4180 \\times 75 = 313\\,500\\,\\text{J}$.",
           "2. Durée en secondes : $t = 3 \\times 60 + 15 = 195\\,\\text{s}$. Énergie électrique absorbée : $E_a = P \\cdot t = 2000 \\times 195 = 390\\,000\\,\\text{J}$.",
@@ -36735,7 +36735,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "Une solution est un mélange homogène obtenu en dissolvant une ou plusieurs espèces chimiques appelées solutés (solide comme le sel de cuisine $\\text{NaCl}$ ou le sucre, liquide comme l'alcool, ou gaz comme le chlorure d'hydrogène $\\text{HCl}$) dans un liquide majoritaire appelé solvant. Lorsque le solvant est l'eau, la solution obtenue est qualifiée de solution aqueuse.",
           "La dissolution peut être moléculaire (comme le saccharose $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$ qui reste sous forme de molécules dispersées dans l'eau : la solution ne conduit pas le courant électrique) ou ionique (comme le chlorure de sodium $\\text{NaCl}$ ou la soude $\\text{NaOH}$ qui se dissocient en ions $\\text{Na}^+$, $\\text{Cl}^-$, $\\text{OH}^-$ : la solution est un électrolyte qui conduit le courant électrique).",
           "À une température donnée, on ne peut pas dissoudre une quantité infinie de soluté dans un volume fixé d'eau. Lorsque l'eau ne peut plus dissoudre davantage de soluté et qu'un dépôt solide persiste au fond du récipient malgré l'agitation, on dit que la solution est saturée. La masse maximale de soluté que l'on peut dissoudre dans un litre d'eau à une température donnée s'appelle la solubilité $s$ (en $\\text{g/L}$).",
-          "Par exemple, à $20\\,^{\\circ}\\text{C}$, la solubilité du sel de cuisine ($\\text{NaCl}$) récolté au Lac Rose est d'environ $360\\,\\text{g/L}$. Si l'on verse $400\\,\\text{g}$ de sel dans $1\\,\\text{L}$ d'eau à $20\\,^{\\circ}\\text{C}$, seuls $360\\,\\text{g}$ se dissolvent et $40\\,\\text{g}$ restent au fond sous forme solide. En général, la solubilité d'un solide augmente avec la température de l'eau."
+          "Par exemple, à $20\\,{}^{\\circ}\\text{C}$, la solubilité du sel de cuisine ($\\text{NaCl}$) récolté au Lac Rose est d'environ $360\\,\\text{g/L}$. Si l'on verse $400\\,\\text{g}$ de sel dans $1\\,\\text{L}$ d'eau à $20\\,{}^{\\circ}\\text{C}$, seuls $360\\,\\text{g}$ se dissolvent et $40\\,\\text{g}$ restent au fond sous forme solide. En général, la solubilité d'un solide augmente avec la température de l'eau."
         ],
         "encadres": [
           {
@@ -36880,7 +36880,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "type": "Approfondissement",
         "titre": "Solubilité et saturation d’une eau salée",
-        "enonce": "À $20\\,^{\\circ}\\text{C}$, la solubilité du sulfate de cuivre anhydre ($\\text{CuSO}_4$) dans l'eau est $s = 200\\,\\text{g/L}$. On introduit $m = 60\\,\\text{g}$ de $\\text{CuSO}_4$ dans $V = 250\\,\\text{mL}$ d'eau distillée à $20\\,^{\\circ}\\text{C}$ et on agite longuement.\nDonnées : $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Quelle est la masse maximale $m_{\\max}$ de $\\text{CuSO}_4$ que l'on peut dissoudre dans $250\\,\\text{mL}$ d'eau ?\n2. La solution obtenue est-elle saturée ? Justifier et calculer la masse de solide non dissous restant au fond du bécher.\n3. Calculer la concentration massique et la concentration molaire de la solution filtrée.",
+        "enonce": "À $20\\,{}^{\\circ}\\text{C}$, la solubilité du sulfate de cuivre anhydre ($\\text{CuSO}_4$) dans l'eau est $s = 200\\,\\text{g/L}$. On introduit $m = 60\\,\\text{g}$ de $\\text{CuSO}_4$ dans $V = 250\\,\\text{mL}$ d'eau distillée à $20\\,{}^{\\circ}\\text{C}$ et on agite longuement.\nDonnées : $M(\\text{Cu}) = 63,5\\,\\text{g/mol}$ ; $M(\\text{S}) = 32\\,\\text{g/mol}$ ; $M(\\text{O}) = 16\\,\\text{g/mol}$.\n1. Quelle est la masse maximale $m_{\\max}$ de $\\text{CuSO}_4$ que l'on peut dissoudre dans $250\\,\\text{mL}$ d'eau ?\n2. La solution obtenue est-elle saturée ? Justifier et calculer la masse de solide non dissous restant au fond du bécher.\n3. Calculer la concentration massique et la concentration molaire de la solution filtrée.",
         "corrige_etapes": [
           "1. Volume en litres : $V = 250\\,\\text{mL} = 0,25\\,\\text{L}$. Masse maximale dissoluble : $m_{\\max} = s \\cdot V = 200 \\times 0,25 = 50\\,\\text{g}$.",
           "2. Comme on a introduit $60\\,\\text{g} > 50\\,\\text{g}$, la solution est saturée. Masse de solide non dissous : $m_{\\text{dépôt}} = 60 - 50 = 10\\,\\text{g}$.",
@@ -37177,7 +37177,7 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "diagnostic_quiz": [
       {
-        "question": "Sur l'échelle de pH (à $25\\,^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
+        "question": "Sur l'échelle de pH (à $25\\,{}^{\\circ}\\text{C}$), entre quelles valeurs se situe une solution acide ?",
         "options": [
           "Entre $7$ et $14$",
           "Entre $0$ et $7$ (strictement inférieur à $7$)",
@@ -37216,7 +37216,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explication_complete": [
           "Toutes les solutions aqueuses contiennent des ions hydrogène $\\text{H}^+$ (également notés ions hydronium $\\text{H}_3\\text{O}^+$) et des ions hydroxyde $\\text{OH}^-$. C'est la proportion relative de ces deux ions qui détermine la nature acide, neutre ou basique de la solution.",
           "Une solution est acide lorsqu'elle contient plus d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$. Exemples courants : acide chlorhydrique ($\\text{H}^+ + \\text{Cl}^-$), acide sulfurique ($2\\text{H}^+ + \\text{SO}_4^{2-}$), jus de citron, vinaigre, jus de bissap. Une solution est basique lorsqu'elle contient plus d'ions $\\text{OH}^-$ que d'ions $\\text{H}^+$. Exemples : soude ou hydroxyde de sodium ($\\text{Na}^+ + \\text{OH}^-$), potasse ($\\text{K}^+ + \\text{OH}^-$), eau de Javel, eau de chaux, eau savonneuse. Une solution est neutre lorsqu'elle contient autant d'ions $\\text{H}^+$ que d'ions $\\text{OH}^-$ (eau pure, eau salée $\\text{NaCl}$).",
-          "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
+          "Pour mesurer l'acidité ou la basicité d'une solution, on utilise une grandeur sans unité appelée pH (potentiel hydrogène), comprise entre $0$ et $14$ à $25\\,{}^{\\circ}\\text{C}$. Si $\\text{pH} < 7$, la solution est acide (plus le pH est proche de $0$, plus la solution est fortement acide). Si $\\text{pH} = 7$, la solution est neutre. Si $\\text{pH} > 7$, la solution est basique (plus le pH est proche de $14$, plus la solution est fortement basique).",
           "Au laboratoire, on mesure le pH de deux façons : à l'aide de papier pH (qui prend une couleur comparée à un nuancier, donnant une valeur approchée à l'unité près) ou à l'aide d'un pH-mètre électronique (qui donne une mesure précise au dixième ou au centième près). Les acides et bases concentrés sont corrosifs : il faut porter blouse, gants et lunettes de protection lors de leur manipulation."
         ],
         "encadres": [
@@ -37323,7 +37323,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 1,
         "type": "Application",
         "titre": "Classement de solutions et teinte du BBT",
-        "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
+        "enonce": "On mesure le pH de cinq solutions aqueuses à $25\\,{}^{\\circ}\\text{C}$ :\n- Solution A (jus de bissap) : $\\text{pH} = 3,2$ ;\n- Solution B (eau de Javel diluée) : $\\text{pH} = 10,8$ ;\n- Solution C (eau pure) : $\\text{pH} = 7,0$ ;\n- Solution D (acide de batterie) : $\\text{pH} = 1,0$ ;\n- Solution E (lessive de soude) : $\\text{pH} = 13,0$.\n1. Classer ces solutions en solutions acides, neutre et basiques.\n2. Quelle est la solution la plus acide ? Quelle est la solution la plus basique ?\n3. Quelle couleur prend le BBT dans chacune des solutions A, B et C ?\n4. On ajoute de l'eau distillée dans la solution D. Comment évolue son pH ?",
         "corrige_etapes": [
           "1. Classement : solutions acides : A ($\\text{pH} = 3,2$) et D ($\\text{pH} = 1,0$) ; solution neutre : C ($\\text{pH} = 7,0$) ; solutions basiques : B ($\\text{pH} = 10,8$) et E ($\\text{pH} = 13,0$).",
           "2. La solution la plus acide est celle dont le pH est le plus petit : solution D ($\\text{pH} = 1,0$). La solution la plus basique est celle dont le pH est le plus grand : solution E ($\\text{pH} = 13,0$).",
@@ -37534,7 +37534,7 @@ export const GENERATED_CHAPTERS_RAW = [
       }
     ],
     "fiche_memo": [
-      "Échelle de pH (à $25\\,^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
+      "Échelle de pH (à $25\\,{}^{\\circ}\\text{C}$) : acide ($0 \\le \\text{pH} < 7$), neutre ($\\text{pH} = 7$), basique ($7 < \\text{pH} \\le 14$).",
       "Ions caractéristiques : les acides contiennent des ions $\\text{H}^+$ (ou $\\text{H}_3\\text{O}^+$) ; les bases contiennent des ions $\\text{OH}^-$.",
       "Couleurs du BBT : Jaune en milieu acide, Vert en milieu neutre, Bleu en milieu basique.",
       "Effet de la dilution : le pH se rapproche toujours de $7$ sans jamais le traverser (il augmente pour un acide, il diminue pour une base).",
@@ -37580,7 +37580,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "flashcards": [
       {
         "tag": "pH",
-        "front": "Comment classer une solution selon son pH à $25\\,^{\\circ}\\text{C}$ ?",
+        "front": "Comment classer une solution selon son pH à $25\\,{}^{\\circ}\\text{C}$ ?",
         "back": "Acide si $\\text{pH} < 7$, neutre si $\\text{pH} = 7$, basique si $\\text{pH} > 7$."
       },
       {
@@ -40317,7 +40317,7 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "introduction": [
       "Les échanges gazeux observés au niveau des poumons ne constituent que la partie visible de la respiration. La véritable finalité de cette fonction se joue à l’échelle microscopique, à l’intérieur de chacune de nos cellules : c’est la **respiration cellulaire**.",
-      "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,^{\\circ}\\text{C}$."
+      "Apportés par la circulation sanguine, les **nutriments énergétiques** (en particulier le **glucose**) réagissent avec le **dioxygène** au sein de petites centrales énergétiques cellulaires appelées **mitochondries**. Cette réaction chimique d’**oxydation complète** libère l’énergie nécessaire à la vie, au mouvement musculaire et au maintien de notre température corporelle autour de $37\\,{}^{\\circ}\\text{C}$."
     ],
     "problematique": "Comment nos cellules utilisent-elles le dioxygène et le glucose pour produire l’énergie indispensable à leur fonctionnement, et comment l’organisme adapte-t-il cet approvisionnement lors d’un effort physique ?",
     "schemas": [
@@ -40457,7 +40457,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "attention",
             "titre": "MÉTHODE & PIÈGES FRÉQUENTS AU BFEM",
-            "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
+            "contenu": "Sache écrire sans erreur l’équation bilan équilibrée de la respiration cellulaire : $C_6H_{12}O_6 + 6\\,O_2 \\longrightarrow 6\\,CO_2 + 6\\,H_2O + \\text{Énergie}$. Précise toujours que l’énergie libérée se partage en deux formes : une partie **utilisable** pour le travail cellulaire et musculaire, et une partie dissipée sous forme de **chaleur** (maintien de la température corporelle autour de $37\\,{}^\\circ\\text{C}$). Au BFEM, pour exploiter un tableau de mesures, compare systématiquement **sang entrant** et **sang sortant** avec des valeurs chiffrées."
           }
         ]
       },
@@ -40478,7 +40478,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "lettre": "B",
             "titre": "L’énergie thermique : maintien de la température corporelle",
             "paragraphes": [
-              "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
+              "Environ $60\\,\\%$ de l’énergie libérée est dissipée sous forme de **chaleur**. Chez l’être humain (organisme **homéotherme**), cette chaleur est indispensable pour maintenir la température interne constante autour de **$37\\,{}^{\\circ}\\text{C}$**, condition nécessaire au bon fonctionnement des enzymes.",
               "Lors d’un effort physique intense, notamment sous le climat chaud du Sénégal, l’excès de chaleur produit par les muscles doit être évacué vers l’extérieur : les vaisseaux de la peau se dilatent et les glandes sudoripares sécrètent de la **sueur**, dont l’évaporation rafraîchit l’organisme (d’où la nécessité de bien s’hydrater)."
             ]
           }
@@ -40487,7 +40487,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "synthese",
             "titre": "POURQUOI A-T-ON CHAUD ET SOIF PENDANT LE SPORT ?",
-            "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
+            "contenu": "L’effort augmente la respiration cellulaire → plus de chaleur produite → transpiration accrue pour maintenir $37\\,{}^{\\circ}\\text{C}$ → perte d’eau et de sels minéraux → sensation de soif pour compenser."
           }
         ]
       },
@@ -40555,7 +40555,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "niveau": "Application",
         "titre": "Écrire et équilibrer le bilan de la respiration cellulaire",
         "enonce": "1. Écrivez l’équation bilan équilibrée de la respiration cellulaire à partir du glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) et du dioxygène ($\\text{O}_2$).\n2. Précisez dans quel organite cellulaire elle se déroule et quelles sont les deux formes d’énergie libérées.",
-        "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,^{\\circ}\\text{C}$).",
+        "corrige": "1. $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$.\n2. Elle se déroule dans les **mitochondries**. L’énergie est libérée sous forme d’**énergie utilisable** (travail musculaire, activité cellulaire) et d’**énergie thermique** (chaleur maintenant le corps à $37\\,{}^{\\circ}\\text{C}$).",
         "necessite_schema": false
       },
       {
@@ -40578,8 +40578,8 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "niveau": "Approfondissement",
         "titre": "Thermorégulation pendant un match de football",
-        "enonce": "Après 45 minutes de football sous une température de $32\\,^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
-        "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,^{\\circ}\\text{C}$.",
+        "enonce": "Après 45 minutes de football sous une température de $32\\,{}^{\\circ}\\text{C}$ à Ziguinchor, la peau d’Abdou est chaude, rouge et couverte de sueur, mais sa température interne reste proche de $37{,}5\\,{}^{\\circ}\\text{C}$.\nExpliquez l’origine de cet excès de chaleur interne et le rôle physiologique de la transpiration.",
+        "corrige": "Pendant le match, l’intensification de la **respiration cellulaire** dans les muscles libère une grande quantité de chaleur (environ $60\\,\\%$ de l’énergie chimique du glucose). Pour éviter une surchauffe dangereuse, les vaisseaux cutanés se dilatent (peau rouge et chaude) et la **sueur** s’évapore à la surface de la peau, ce qui absorbe de la chaleur et maintient la température interne proche de $37\\,{}^{\\circ}\\text{C}$.",
         "necessite_schema": false
       },
       {
@@ -40736,7 +40736,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "La respiration cellulaire a lieu dans les **mitochondries** en présence de dioxygène (milieu aérobie).",
       "Équation bilan : $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\,\\text{O}_2 \\longrightarrow 6\\,\\text{CO}_2 + 6\\,\\text{H}_2\\text{O} + \\text{Énergie}$ ($\\approx 2\\,860\\text{ kJ/mol}$).",
-      "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,^{\\circ}\\text{C}$).",
+      "Énergie libérée = ~40 % d’énergie utilisable (contraction musculaire, synthèses) + ~60 % de chaleur (maintien à $37\\,{}^{\\circ}\\text{C}$).",
       "Plus l’effort est intense, plus le muscle consomme de $\\text{O}_2$ et de glucose et rejette de $\\text{CO}_2$.",
       "Adaptations à l’effort : hausse de la fréquence respiratoire, de la fréquence cardiaque et de la transpiration.",
       "Réserves énergétiques : glucides lents stockés en glycogène (foie et muscles) + hydratation indispensable."
@@ -41076,14 +41076,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "niveau": "Application",
         "titre": "Pourquoi le pain ne contient-il pas d’alcool ?",
         "enonce": "Un élève s’étonne d’apprendre que la levée du pain utilise la fermentation alcoolique et se demande si manger du pain fait consommer de l’alcool.\nExpliquez-lui clairement pourquoi le pain cuit ne contient pas d’alcool et quel produit de la fermentation est réellement utile au boulanger.",
-        "corrige": "Lors de la levée de la pâte, les levures produisent du **$\\text{CO}_2$** (qui forme les bulles aérant la mie) et de faibles quantités d’éthanol. Mais lors de la **cuisson au four** (à plus de $200\\,^{\\circ}\\text{C}$), l’éthanol (qui bout dès $78\\,^{\\circ}\\text{C}$) **s’évapore totalement** et les levures sont détruites. Le pain cuit ne contient donc pas d’alcool.",
+        "corrige": "Lors de la levée de la pâte, les levures produisent du **$\\text{CO}_2$** (qui forme les bulles aérant la mie) et de faibles quantités d’éthanol. Mais lors de la **cuisson au four** (à plus de $200\\,{}^{\\circ}\\text{C}$), l’éthanol (qui bout dès $78\\,{}^{\\circ}\\text{C}$) **s’évapore totalement** et les levures sont détruites. Le pain cuit ne contient donc pas d’alcool.",
         "necessite_schema": false
       },
       {
         "numero": 3,
         "niveau": "Approfondissement",
         "titre": "Expérience sur des levures en milieu aérobie et anaérobie",
-        "enonce": "On cultive la même quantité de levures dans deux flacons contenant chacun $10\\text{ g}$ de glucose dissous dans de l’eau à $28\\,^{\\circ}\\text{C}$ :\n- Flacon A (ouvert et aéré en permanence) : tout le glucose est consommé ; masse de levures formées $= 2{,}0\\text{ g}$ ; pas d’alcool.\n- Flacon B (hermétiquement fermé, privé de $\\text{O}_2$) : tout le glucose est consommé ; masse de levures formées $= 0{,}1\\text{ g}$ ; présence d’alcool et dégagement de $\\text{CO}_2$.\n1. Identifiez le phénomène biologique réalisé dans chaque flacon.\n2. Expliquez pourquoi la masse de levures produites est $20$ fois plus élevée dans le flacon A que dans le flacon B.",
+        "enonce": "On cultive la même quantité de levures dans deux flacons contenant chacun $10\\text{ g}$ de glucose dissous dans de l’eau à $28\\,{}^{\\circ}\\text{C}$ :\n- Flacon A (ouvert et aéré en permanence) : tout le glucose est consommé ; masse de levures formées $= 2{,}0\\text{ g}$ ; pas d’alcool.\n- Flacon B (hermétiquement fermé, privé de $\\text{O}_2$) : tout le glucose est consommé ; masse de levures formées $= 0{,}1\\text{ g}$ ; présence d’alcool et dégagement de $\\text{CO}_2$.\n1. Identifiez le phénomène biologique réalisé dans chaque flacon.\n2. Expliquez pourquoi la masse de levures produites est $20$ fois plus élevée dans le flacon A que dans le flacon B.",
         "corrige": "1. **Flacon A** (présence de $\\text{O}_2$, pas d’alcool) : **respiration aérobie**. **Flacon B** (absence de $\\text{O}_2$, alcool + $\\text{CO}_2$) : **fermentation alcoolique**.\n2. Pour une même masse de glucose ($10\\text{ g}$), la respiration libère environ **20 fois plus d’énergie** ($\\approx 2\\,860\\text{ kJ/mol}$) que la fermentation ($\\approx 140\\text{ kJ/mol}$) car la dégradation y est complète. Disposant de 20 fois plus d’énergie, les levures du flacon A se multiplient 20 fois plus.",
         "necessite_schema": false
       },
@@ -41107,7 +41107,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "niveau": "Sujet_Examen",
         "titre": "Type BFEM Sénégal — Fermentation d’un jus de bissap oublié au soleil",
-        "enonce": "Une bouteille de jus de *bissap* sucré, préparée le matin à Thiès, est oubliée toute la journée hors du réfrigérateur à $34\\,^{\\circ}\\text{C}$. Le soir, la bouteille plastique est très gonflée et, à l’ouverture, le jus mousse, dégage une odeur piquante d’alcool et trouble l’eau de chaux.\n1. Quel phénomène biologique s’est produit dans la bouteille ? Nommez les micro-organismes probablement responsables.\n2. Expliquez pourquoi la bouteille a gonflé et pourquoi le gaz dégagé trouble l’eau de chaux.\n3. Proposez deux mesures simples d’hygiène et de conservation pour éviter cette altération.",
+        "enonce": "Une bouteille de jus de *bissap* sucré, préparée le matin à Thiès, est oubliée toute la journée hors du réfrigérateur à $34\\,{}^{\\circ}\\text{C}$. Le soir, la bouteille plastique est très gonflée et, à l’ouverture, le jus mousse, dégage une odeur piquante d’alcool et trouble l’eau de chaux.\n1. Quel phénomène biologique s’est produit dans la bouteille ? Nommez les micro-organismes probablement responsables.\n2. Expliquez pourquoi la bouteille a gonflé et pourquoi le gaz dégagé trouble l’eau de chaux.\n3. Proposez deux mesures simples d’hygiène et de conservation pour éviter cette altération.",
         "corrige": "1. Il s’est produit une **fermentation alcoolique** spontanée, réalisée par des **levures** naturellement présentes dans l’air ou sur les ustensiles, qui se sont multipliées à la chaleur en consommant le sucre du jus.\n2. En fermentant le sucre en milieu fermé (sans $\\text{O}_2$), les levures ont libéré du **dioxyde de carbone ($\\text{CO}_2$)** : l’accumulation de ce gaz a mis la bouteille sous pression (gonflement), et le $\\text{CO}_2$ trouble caractéristique l’eau de chaux.\n3. Mesures : conserver le jus au **froid** (réfrigérateur/glacière), bien **nettoyer/stériliser** les bouteilles avant remplissage, ou faire bouillir/pasteuriser le jus avant refroidissement rapide.",
         "necessite_schema": false
       }
@@ -45047,14 +45047,14 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Une transformation à l’état solide",
             "paragraphes": [
               "Le **métamorphisme** est l’ensemble des transformations **minéralogiques** (apparition de nouveaux minéraux par recristallisation) et **structurales** (orientation des minéraux en feuillets) que subit une roche préexistante (sédimentaire, magmatique ou déjà métamorphique) **à l’état solide**.",
-              "Il se situe entre deux limites : en surface, à faibles température et pression ($T < 200\\,^\\circ\\text{C}$), c’est la **diagenèse** (formation des roches sédimentaires) ; en grande profondeur, si la température dépasse environ $700\\text{ à }800\\,^\\circ\\text{C}$, la roche commence à fondre (**anatexie**) et l’on entre dans le domaine du **magmatisme**."
+              "Il se situe entre deux limites : en surface, à faibles température et pression ($T < 200\\,{}^\\circ\\text{C}$), c’est la **diagenèse** (formation des roches sédimentaires) ; en grande profondeur, si la température dépasse environ $700\\text{ à }800\\,{}^\\circ\\text{C}$, la roche commence à fondre (**anatexie**) et l’on entre dans le domaine du **magmatisme**."
             ]
           },
           {
             "lettre": "B",
             "titre": "Les deux facteurs : température et pression",
             "paragraphes": [
-              "1. **La température ($T$)** : elle augmente avec la profondeur selon le **gradient géothermique** (en moyenne $+30\\,^\\circ\\text{C}$ par kilomètre dans la croûte continentale) ou localement au contact d’une chambre magmatique. La chaleur favorise les réactions chimiques et la croissance de nouveaux cristaux.",
+              "1. **La température ($T$)** : elle augmente avec la profondeur selon le **gradient géothermique** (en moyenne $+30\\,{}^\\circ\\text{C}$ par kilomètre dans la croûte continentale) ou localement au contact d’une chambre magmatique. La chaleur favorise les réactions chimiques et la croissance de nouveaux cristaux.",
               "2. **La pression ($P$)** : elle comprend la **pression lithostatique** (due au poids des roches situées au-dessus) et la **pression orientée** (due aux forces de compression tectoniques lors de la collision des plaques). C’est cette pression orientée qui aplatit et aligne les minéraux en feuillets parallèles (**schistosité** et **foliation**)."
             ]
           }
@@ -45236,8 +45236,8 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 3,
         "niveau": "Approfondissement",
         "titre": "Calcul de température par gradient géothermique",
-        "enonce": "Dans une chaîne de montagnes, le gradient géothermique moyen vaut $30\\,^\\circ\\text{C/km}$ et la température en surface est de $20\\,^\\circ\\text{C}$.\n1. Calculez la température à 10 km puis à 20 km de profondeur.\n2. En utilisant le diagramme Pression-Température, indiquez si une argile située à 20 km de profondeur se trouve dans le domaine de la diagenèse, du métamorphisme régional ou de la fusion totale.",
-        "corrige": "1. À 10 km : $T = 20 + 10 \\times 30 = 320\\,^\\circ\\text{C}$. À 20 km : $T = 20 + 20 \\times 30 = 620\\,^\\circ\\text{C}$.\n2. À $620\\,^\\circ\\text{C}$ et 20 km de profondeur (pression élevée), l’argile se trouve dans le domaine du **métamorphisme régional** intense (formation de micaschiste/gneiss), encore en dessous de la fusion totale.",
+        "enonce": "Dans une chaîne de montagnes, le gradient géothermique moyen vaut $30\\,{}^\\circ\\text{C/km}$ et la température en surface est de $20\\,{}^\\circ\\text{C}$.\n1. Calculez la température à 10 km puis à 20 km de profondeur.\n2. En utilisant le diagramme Pression-Température, indiquez si une argile située à 20 km de profondeur se trouve dans le domaine de la diagenèse, du métamorphisme régional ou de la fusion totale.",
+        "corrige": "1. À 10 km : $T = 20 + 10 \\times 30 = 320\\,{}^\\circ\\text{C}$. À 20 km : $T = 20 + 20 \\times 30 = 620\\,{}^\\circ\\text{C}$.\n2. À $620\\,{}^\\circ\\text{C}$ et 20 km de profondeur (pression élevée), l’argile se trouve dans le domaine du **métamorphisme régional** intense (formation de micaschiste/gneiss), encore en dessous de la fusion totale.",
         "necessite_schema": false
       },
       {
@@ -72732,7 +72732,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment le système-monde parvient-il simultanément à unifier la planète par une mise en réseau sans précédent tout en renforçant la hiérarchisation des territoires et les fractures socio-économiques ?",
           "INTRODUCTION RÉDIGÉE : Depuis la fin du XXe siècle, l’accélération de la mondialisation a transformé la planète en un véritable système-monde où aucun territoire n’évolue plus en vase clos. Porté par la révolution des transports, du numérique et de la libéralisation financière, cet espace réticulaire multiplie les interdépendances entre les continents. Pourtant, loin d’instaurer une prospérité homogène, cette intégration planétaire s’accompagne d’une vive concurrence territoriale et d’écarts de développement persistants. Dès lors, comment le système-monde parvient-il à unifier les espaces par l’intensification des flux tout en produisant des hiérarchies profondes et des tensions majeures ? Nous analyserons d’abord les moteurs et les flux qui fondent l’interdépendance planétaire, avant d’étudier la hiérarchisation inégale des territoires entre centres et périphéries, puis les contestations et défis géopolitiques qui redessinent aujourd’hui ce système.",
-          "PLAN DÉTAILLÉ — I. Un système-monde unifié par l’intensification des flux et le jeu des acteurs : A. La révolution des transports (maritimisation, conteneurisation, façades maritimes) et des TIC (câbles sous-marins, instantanéité). B. L’explosion des flux matériels (marchandises > 24 000 Mds $) et immatériels (capitaux, IDE, données, mobilités humaines). C. Des acteurs moteurs qui connectent les territoires (stratégies de DIPP des FMN, politiques d’attractivité des États, régulation de l’OMC/FMI).",
+          "PLAN DÉTAILLÉ — I. Un système-monde unifié par l’intensification des flux et le jeu des acteurs : A. La révolution des transports (maritimisation, conteneurisation, façades maritimes) et des TIC (câbles sous-marins, instantanéité). B. L’explosion des flux matériels (marchandises > 24 000 Mds USD) et immatériels (capitaux, IDE, données, mobilités humaines). C. Des acteurs moteurs qui connectent les territoires (stratégies de DIPP des FMN, politiques d’attractivité des États, régulation de l’OMC/FMI).",
           "PLAN DÉTAILLÉ — II. Une intégration sélective qui hiérarchise les territoires : A. La domination persistante des centres d’impulsion traditionnels (Triade, villes mondiales, économie d’archipel). B. La recomposition portée par les puissances émergentes (Chine, Inde, Brésil, BRICS+) qui bousculent l’ordre ancien. C. La vulnérabilité des périphéries extraverties et la marginalisation relative des PMA, notamment en Afrique subsaharienne (~3 % du commerce mondial).",
           "PLAN DÉTAILLÉ — III. Des fractures et des contestations qui remettent en cause l’équilibre du système : A. Creusement des inégalités sociales internes et sentiment de déclassement. B. Retour des rivalités géopolitiques, protectionnisme et fragilité des chaînes logistiques (guerre commerciale sino-américaine, crises maritimes). C. Urgence climatique, injustice environnementale et quête d’une gouvernance mondiale plus équilibrée (réforme de l’ONU, intégrations régionales comme la ZLECAf).",
           "CONCLUSION RÉDIGÉE : En définitive, le système-monde présente un visage fondamentalement ambivalent. S’il a incontestablement raccourci les distances et intégré l’ensemble des continents dans un vaste réseau d’échanges matériels, financiers et culturels, il demeure un espace profondément sélectif qui concentre la richesse dans les métropoles centrales et les pôles émergents tout en exposant les périphéries les plus fragiles. Face aux tensions géopolitiques et à l’urgence climatique, l’avenir de la mondialisation dépendra moins d’un repli illusoire que de la capacité des États et des organisations internationales à bâtir une gouvernance multipolaire plus juste, dans laquelle l’Afrique entend désormais peser par son intégration continentale et la valorisation locale de ses ressources."
@@ -72890,7 +72890,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "Système-monde : espace planétaire unifié par des interdépendances économiques, politiques, financières et culturelles, mais fortement hiérarchisé.",
       "Flux matériels : plus de 80 % du volume des marchandises circulent par mer (maritimisation, conteneurisation, façades maritimes, détroits stratégiques).",
-      "Flux immatériels : explosion de la finance (Forex > 7 500 Mds $/jour) et des données numériques (98 % via câbles sous-marins en fibre optique).",
+      "Flux immatériels : explosion de la finance (Forex > 7 500 Mds USD/jour) et des données numériques (98 % via câbles sous-marins en fibre optique).",
       "Acteurs majeurs : FMN (stratégie de DIPP, > 2/3 du commerce mondial), États (souveraineté, aménagement, retour des politiques industrielles), organisations internationales (OMC, FMI, ONU, G20, BRICS+) et société civile (ONG, diasporas).",
       "Hiérarchisation spatiale : centres d’impulsion traditionnels (Triade, villes mondiales), puissances émergentes (Chine, Inde, Brésil), périphéries intégrées extraverties et périphéries marginalisées (PMA).",
       "Insertion paradoxale de l’Afrique : seulement ~3 % du commerce mondial de marchandises, mais un poids démographique croissant (~18 %), des minerais critiques stratégiques et l’ambition de la ZLECAf.",
@@ -73192,7 +73192,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "INTRODUCTION RÉDIGÉE : S’étendant sur près de 21,8 millions de km² entre trois océans, l’espace nord-américain (États-Unis, Canada, Mexique) impressionne par sa démesure géographique. Depuis la colonisation européenne jusqu’à l’affirmation de l’hyperpuissance américaine, la richesse de ses sols, de son sous-sol et de ses fleuves a largement alimenté son essor économique. Pourtant, des incendies géants du Canada aux ouragans du golfe du Mexique en passant par la menace sismique californienne, la nature nord-américaine se révèle également brutale et imprévisible. Dès lors, comment un milieu naturel aussi contrasté peut-il être à la fois le socle de la première puissance économique mondiale et un espace de vulnérabilités majeures ? Nous montrerons d’abord les atouts exceptionnels de ce cadre naturel, avant d’analyser ses contraintes et risques multiples, puis d’évaluer la maîtrise technique et les limites écologiques de sa mise en valeur.",
           "PLAN DÉTAILLÉ — I. Des atouts naturels d’une ampleur exceptionnelle au service de la puissance : A. Une immensité territoriale ouverte sur trois façades maritimes (Atlantique, Pacifique, Arctique) et structurée par de vastes plaines centrales fertiles. B. Un réseau hydrographique remarquable (Grands Lacs-Saint-Laurent, Mississippi-Missouri) favorisant le transport, l’irrigation et l’hydroélectricité. C. Un réservoir agricole, forestier, minier et énergétique de premier rang (pétrole/gaz de schiste américains, sables bitumineux et potasse canadiens, argent et pétrole mexicains).",
           "PLAN DÉTAILLÉ — II. Des contraintes sévères et des risques naturels majeurs : A. Des contraintes liées au relief méridien et aux latitudes extrêmes (barrière des Rocheuses, grand froid et pergélisol du Nord canadien, aridité à l’ouest du 100e méridien). B. Des risques géologiques permanents sur la façade pacifique (Ceinture de feu, faille de San Andreas, volcans mexicains). C. Des aléas climatiques violents amplifiés par le réchauffement (Tornado Alley, blizzards, ouragans comme Katrina ou Ian, mégasécheresses et mégafeux canadiens).",
-          "PLAN DÉTAILLÉ — III. Une maîtrise humaine remarquable mais confrontée à ses limites écologiques et sociales : A. Une longue tradition d’aménagement volontariste (voies transcontinentales, voie maritime du Saint-Laurent, grands barrages du Colorado, surveillance NOAA et normes parasismiques). B. Une surexploitation des ressources qui fragilise les équilibres (épuisement du Colorado et de la nappe de l’Ogallala, empreinte carbone très élevée). C. Des vulnérabilités socio-spatiales inégales face aux catastrophes (coûts dépassant 100 Mds $/an, populations modestes plus exposées) imposant une transition écologique urgente.",
+          "PLAN DÉTAILLÉ — III. Une maîtrise humaine remarquable mais confrontée à ses limites écologiques et sociales : A. Une longue tradition d’aménagement volontariste (voies transcontinentales, voie maritime du Saint-Laurent, grands barrages du Colorado, surveillance NOAA et normes parasismiques). B. Une surexploitation des ressources qui fragilise les équilibres (épuisement du Colorado et de la nappe de l’Ogallala, empreinte carbone très élevée). C. Des vulnérabilités socio-spatiales inégales face aux catastrophes (coûts dépassant 100 Mds USD/an, populations modestes plus exposées) imposant une transition écologique urgente.",
           "CONCLUSION RÉDIGÉE : Au terme de cette analyse, le milieu naturel nord-américain apparaît bien comme un espace de contrastes extrêmes, à la fois généreux et exigeant. Si ses plaines fertiles, ses grands axes fluviaux et ses immenses réserves énergétiques et minières ont fourni le socle matériel de la puissance nord-américaine, ses contraintes climatiques et ses risques géologiques demeurent redoutables. C’est en définitive la capacité d’aménagement, d’innovation et d’investissement des sociétés nord-américaines qui a transformé ces potentialités en puissance. Toutefois, face à l’intensification des catastrophes climatiques et au stress hydrique de l’Ouest, le défi du XXIe siècle n’est plus de dominer la nature par la technique, mais d’inventer un modèle de développement plus sobre et véritablement résilient."
         ],
         "necessite_schema": false
@@ -74025,7 +74025,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "titre": "IV. Frontières, tensions migratoires et incertitudes géopolitiques",
         "explication_complete": [
-          "La frontière entre les États-Unis et le Mexique — longue de 3 145 km entre San Diego/Tijuana et Brownsville/Matamoros — incarne le paradoxe fondamental de la construction nord-américaine : elle est à la fois la frontière la plus traversée au monde par les flux économiques (des dizaines de milliers de camions et plus d’un million de passages légaux quotidiens) et l’une des plus militarisées et des plus inégalitaires de la planète, séparant deux pays dont le PIB par habitant varie du simple au sextuple (~82 000 $ aux États-Unis contre ~14 000 $ au Mexique). Contrairement à l’espace Schengen européen, la libre circulation s’arrête strictement aux marchandises et aux capitaux : les personnes restent soumises à un contrôle sévère.",
+          "La frontière entre les États-Unis et le Mexique — longue de 3 145 km entre San Diego/Tijuana et Brownsville/Matamoros — incarne le paradoxe fondamental de la construction nord-américaine : elle est à la fois la frontière la plus traversée au monde par les flux économiques (des dizaines de milliers de camions et plus d’un million de passages légaux quotidiens) et l’une des plus militarisées et des plus inégalitaires de la planète, séparant deux pays dont le PIB par habitant varie du simple au sextuple (~82 000 USD aux États-Unis contre ~14 000 USD au Mexique). Contrairement à l’espace Schengen européen, la libre circulation s’arrête strictement aux marchandises et aux capitaux : les personnes restent soumises à un contrôle sévère.",
           "Cette « frontière-passoire » pour les biens mais « frontière-barrière » pour les hommes est matérialisée par des murs, des clôtures, des capteurs électroniques, des drones et des milliers d’agents de la Border Patrol. Malgré ce dispositif dissuasif, les flux migratoires irréguliers en provenance du Mexique, mais aujourd’hui majoritairement d’Amérique centrale (Guatemala, Honduras, Salvador), du Venezuela, d’Haïti et même d’Afrique et d’Asie, demeurent élevés et exposent les migrants aux dangers du désert de Sonora et à l’exploitation par les cartels criminels. Ces mêmes réseaux narcotrafiquants profitent de la densité du trafic commercial transfrontalier pour acheminer drogues (fentanyl) vers le nord et armes américaines vers le sud, nourrissant une insécurité chronique dans plusieurs régions mexicaines.",
           "Sur le plan commercial et politique, l’espace nord-américain est régulièrement secoué par des différends bilatéraux. Entre les États-Unis et le Canada, les litiges portent sur le bois d’œuvre, la gestion de l’offre laitière canadienne, les subventions vertes américaines (Inflation Reduction Act) ou les projets d’oléoducs contestés pour des raisons écologiques (annulation de Keystone XL). Entre les États-Unis et le Mexique, les tensions concernent la politique énergétique nationaliste mexicaine (favorisant les entreprises publiques Pemex et CFE), le maïs génétiquement modifié, le partage des eaux du Rio Grande et du Colorado, ainsi que la crainte américaine de voir des constructeurs automobiles chinois contourner les droits de douane américains en assemblant leurs véhicules au Mexique.",
           "À l’horizon de la révision obligatoire de l’ACEUM prévue en 2026 et face au retour d’un discours fortement protectionniste à Washington (menaces de droits de douane généralisés pour faire pression sur l’immigration et le déficit commercial), l’avenir de l’espace nord-américain est à la croisée des chemins. Néanmoins, le degré d’imbrication des chaînes productives, énergétiques et logistiques entre les trois pays est tel qu’une rupture brutale serait économiquement dévastatrice pour tous, y compris pour l’industrie et les consommateurs américains."
@@ -74053,7 +74053,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Présentez sous forme structurée (points communs et différences majeures) le passage de l’ALENA (1994) à l’ACEUM/USMCA (2020) en insistant sur les règles d’origine automobile et la clause de révision.",
         "corrige_etapes": [
           "Points communs : Les deux accords réunissent les trois mêmes pays (États-Unis, Canada, Mexique), maintiennent le principe d’une zone de libre-échange sans tarif extérieur commun ni libre circulation des travailleurs, et préservent la quasi-totalité des exemptions douanières sur les marchandises intra-zone.",
-          "Différence 1 (Règles d’origine automobile) : L’ACEUM relève de 62,5 % à 75 % la part des composants d’un véhicule devant être produits en Amérique du Nord pour circuler sans droits de douane, et impose que 40 à 45 % de la valeur soit produite par des salariés payés au moins 16 $/heure (mesure visant à limiter les délocalisations bas coûts).",
+          "Différence 1 (Règles d’origine automobile) : L’ACEUM relève de 62,5 % à 75 % la part des composants d’un véhicule devant être produits en Amérique du Nord pour circuler sans droits de douane, et impose que 40 à 45 % de la valeur soit produite par des salariés payés au moins 16 USD/heure (mesure visant à limiter les délocalisations bas coûts).",
           "Différence 2 (Modernisation et normes sociales) : L’ACEUM ajoute un chapitre sur le commerce numérique, renforce la propriété intellectuelle et crée un mécanisme de contrôle rapide des libertés syndicales au Mexique.",
           "Différence 3 (Durée et révision) : Contrairement à l’ALENA qui était sans échéance fixe, l’ACEUM est conclu pour 16 ans avec une clause de révision obligatoire tous les 6 ans (première révision en 2026)."
         ],
@@ -74104,7 +74104,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment l’intégration économique nord-américaine, passée de l’ALENA à l’ACEUM, parvient-elle à bâtir un espace productif d’une redoutable compétitivité malgré une profonde asymétrie de puissance et des limites sociales et frontalières persistantes ?",
           "INTRODUCTION RÉDIGÉE : Né officiellement le 1er janvier 1994 avec l’entrée en vigueur de l’ALENA, puis modernisé en juillet 2020 sous le nom d’ACEUM (USMCA), l’espace économique nord-américain rassemble les États-Unis, le Canada et le Mexique au sein d’un vaste marché de plus de 510 millions d’habitants générant près de 30 % du PIB mondial. Original par son association inédite entre deux pays développés du Nord et un pays émergent du Sud, cet espace a profondément transformé les échanges et les chaînes de production continentales. Pourtant, loin d’instaurer une intégration homogène, il demeure traversé par la domination écrasante de son pivot américain et par de vives crispations sociales et migratoires. Dès lors, comment ce bloc régional réussit-il à conjuguer une forte efficacité productive avec des asymétries structurelles aussi marquées ? Nous analyserons d’abord les fondements institutionnels et les complémentarités qui assurent le succès de cet espace, avant d’étudier les asymétries et dépendances qui le caractérisent, puis les tensions frontalières et géopolitiques qui interrogent son avenir.",
-          "PLAN DÉTAILLÉ — I. Un bloc commercial majeur fondé sur le libre-échange et la complémentarité productive : A. Une intégration pragmatique et souple, de l’ALENA (1994) à l’ACEUM (2020) : suppression des barrières douanières, règles d’origine renforcées (75 % dans l’automobile), commerce numérique. B. Des complémentarités factorielles remarquables (capitaux/tech américains, ressources naturelles canadiennes, main-d’œuvre compétitive mexicaine). C. L’essor des échanges intra-zone (> 1 500 Mds $), des chaînes de valeur transfrontalières (automobile, énergie), des maquiladoras et du nearshoring (Mexique devenu 1er fournisseur des États-Unis).",
+          "PLAN DÉTAILLÉ — I. Un bloc commercial majeur fondé sur le libre-échange et la complémentarité productive : A. Une intégration pragmatique et souple, de l’ALENA (1994) à l’ACEUM (2020) : suppression des barrières douanières, règles d’origine renforcées (75 % dans l’automobile), commerce numérique. B. Des complémentarités factorielles remarquables (capitaux/tech américains, ressources naturelles canadiennes, main-d’œuvre compétitive mexicaine). C. L’essor des échanges intra-zone (> 1 500 Mds USD), des chaînes de valeur transfrontalières (automobile, énergie), des maquiladoras et du nearshoring (Mexique devenu 1er fournisseur des États-Unis).",
           "PLAN DÉTAILLÉ — II. Une intégration fortement asymétrique et créatrice de déséquilibres : A. L’hégémonie écrasante des États-Unis (~86 % du PIB du bloc) organisant un commerce en étoile et une dépendance vitale du Canada (~75 % des exportations) et du Mexique (~80 %). B. Un bilan socio-territorial contrasté au Mexique : essor industriel du Nord/Centre mais marginalisation du Sud rural et fragilisation de la petite paysannerie face à l’agrobusiness américain. C. Des pertes d’emplois industriels dans la Rust Belt américaine et l’Ontario, nourrissant la contestation du libre-échange.",
           "PLAN DÉTAILLÉ — III. Les limites d’une simple zone de libre-échange face aux tensions frontalières et géopolitiques : A. Le paradoxe de la frontière américano-mexicaine (3 145 km) : hyper-ouverte aux marchandises mais militarisée contre les migrations humaines et marquée par les trafics. B. Des litiges commerciaux et politiques récurrents (bois, produits laitiers, énergie mexicaine, composants chinois) et l’absence de politiques de solidarité à la différence de l’UE. C. Les incertitudes liées à la montée du protectionnisme américain et à l’échéance de la révision de 2026.",
           "CONCLUSION RÉDIGÉE : En définitive, la construction de l’espace économique nord-américain offre un bilan contrasté mais stratégiquement décisif. Par sa souplesse institutionnelle et la mise en synergie de trois économies complémentaires, le passage de l’ALENA à l’ACEUM a consolidé un pôle productif et énergétique de premier rang, encore renforcé aujourd’hui par le nearshoring. Toutefois, en choisissant de limiter l’intégration à une simple zone de libre-échange dépourvue de solidarité budgétaire et de libre circulation humaine, cet espace perpétue une asymétrie profonde au profit des États-Unis et cristallise de vives tensions le long du Rio Grande. Alors que se profile la révision de 2026 dans un contexte de rivalité mondiale accrue avec la Chine, la pérennité de l’ACEUM dépendra de la capacité de ses trois membres à équilibrer protection industrielle et coopération régionale, une leçon précieuse pour d’autres projets d’intégration comme la ZLECAf en Afrique."
@@ -74115,12 +74115,12 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC : Poids économiques et dépendances au sein de l’ACEUM",
-        "enonce": "Document — Indicateurs économiques et commerciaux des pays de l’ACEUM (estimations 2023-2024, FMI / OMC / US Census Bureau) :\n- États-Unis : PIB 28 000 Mds $ | PIB/hab. 82 800 $ | Part des exportations vers l’ACEUM : 33 %\n- Canada : PIB 2 200 Mds $ | PIB/hab. 53 600 $ | Part des exportations vers l’ACEUM : 77 %\n- Mexique : PIB 1 800 Mds $ | PIB/hab. 13 800 $ | Part des exportations vers l’ACEUM : 82 %\n\nConsignes :\n1. Calculez le PIB total de l’espace ACEUM et la part (en %) de chacun des trois pays.\n2. Montrez à l’aide de deux indicateurs précis du tableau que l’espace nord-américain repose sur une profonde asymétrie.\n3. Expliquez les conséquences économiques et spatiales de l’écart de PIB par habitant entre les États-Unis et le Mexique.",
+        "enonce": "Document — Indicateurs économiques et commerciaux des pays de l’ACEUM (estimations 2023-2024, FMI / OMC / US Census Bureau) :\n- États-Unis : PIB 28 000 Mds USD | PIB/hab. 82 800 USD | Part des exportations vers l’ACEUM : 33 %\n- Canada : PIB 2 200 Mds USD | PIB/hab. 53 600 USD | Part des exportations vers l’ACEUM : 77 %\n- Mexique : PIB 1 800 Mds USD | PIB/hab. 13 800 USD | Part des exportations vers l’ACEUM : 82 %\n\nConsignes :\n1. Calculez le PIB total de l’espace ACEUM et la part (en %) de chacun des trois pays.\n2. Montrez à l’aide de deux indicateurs précis du tableau que l’espace nord-américain repose sur une profonde asymétrie.\n3. Expliquez les conséquences économiques et spatiales de l’écart de PIB par habitant entre les États-Unis et le Mexique.",
         "corrige_etapes": [
           "Étape 1 (Calculs) : PIB total de l’ACEUM = 28 000 + 2 200 + 1 800 = 32 000 milliards de dollars. Parts respectives : États-Unis = (28 000 / 32 000) × 100 = 87,5 % ; Canada = (2 200 / 32 000) × 100 ≈ 6,9 % ; Mexique = (1 800 / 32 000) × 100 ≈ 5,6 %.",
           "Étape 2 (Démonstration de l’asymétrie) : Deux indicateurs majeurs prouvent cette asymétrie : 1) le poids du PIB, où les États-Unis concentrent à eux seuls 87,5 % de la richesse du bloc (près de 13 fois le Canada et 15 fois le Mexique) ; 2) la dépendance commerciale, car 82 % des exportations mexicaines et 77 % des exportations canadiennes partent vers le marché régional (essentiellement les États-Unis), alors que les États-Unis n’y destinent que 33 % de leurs exportations, disposant de débouchés mondiaux bien plus diversifiés.",
-          "Étape 3 (Conséquences de l’écart de PIB/habitant USA–Mexique) : Le PIB par habitant américain (82 800 $) est exactement 6 fois supérieur à celui du Mexique (13 800 $). Sur le plan économique, ce différentiel de coûts salariaux explique l’implantation des maquiladoras et le boom actuel du nearshoring au nord du Mexique (complémentarité productive). Sur le plan spatial et humain, cette discontinuité brutale alimente des flux migratoires persistants du Sud vers le Nord, entraînant en réponse la militarisation et la construction de murs le long des 3 145 km de frontière.",
-          "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds $), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
+          "Étape 3 (Conséquences de l’écart de PIB/habitant USA–Mexique) : Le PIB par habitant américain (82 800 USD) est exactement 6 fois supérieur à celui du Mexique (13 800 USD). Sur le plan économique, ce différentiel de coûts salariaux explique l’implantation des maquiladoras et le boom actuel du nearshoring au nord du Mexique (complémentarité productive). Sur le plan spatial et humain, cette discontinuité brutale alimente des flux migratoires persistants du Sud vers le Nord, entraînant en réponse la militarisation et la construction de murs le long des 3 145 km de frontière.",
+          "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds USD), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
         ],
         "necessite_schema": false
       }
@@ -74262,7 +74262,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "De l’ALENA (1er janvier 1994) à l’ACEUM/USMCA (1er juillet 2020) : création d’une vaste zone de libre-échange de ~510 millions d’habitants et ~30 % du PIB mondial (États-Unis, Canada, Mexique).",
       "Nature institutionnelle : simple zone de libre-échange (pas de tarif extérieur commun, pas de monnaie unique, pas de libre circulation des travailleurs, pas de fonds de solidarité, à la différence de l’UE).",
-      "Apports de l’ACEUM (2020) : règles d’origine automobile durcies (75 % de contenu régional + seuil salarial de 16 $/h), commerce numérique, droits syndicaux au Mexique et clause de révision tous les 6 ans (2026).",
+      "Apports de l’ACEUM (2020) : règles d’origine automobile durcies (75 % de contenu régional + seuil salarial de 16 USD/h), commerce numérique, droits syndicaux au Mexique et clause de révision tous les 6 ans (2026).",
       "Complémentarités productives : capitaux et technologie américains, ressources naturelles et énergie canadiennes, main-d’œuvre compétitive mexicaine ; échanges intra-zone > 1 500 milliards de dollars.",
       "Chaînes de valeur et nearshoring : essor des maquiladoras au nord du Mexique (Tijuana, Ciudad Juárez, Monterrey) ; le Mexique a dépassé la Chine en 2023 comme 1er fournisseur des États-Unis.",
       "Forte asymétrie : les États-Unis pèsent ~86-87 % du PIB du bloc ; ~80 % des exportations mexicaines et ~75 % des exportations canadiennes dépendent du marché américain.",
@@ -74316,7 +74316,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Industrie",
         "front": "Quelles sont les deux grandes nouveautés de l’ACEUM dans le secteur automobile ?",
-        "back": "75 % des composants doivent être produits en Amérique du Nord (contre 62,5 % sous l’ALENA) et 40 à 45 % de la valeur doit être fabriquée par des ouvriers payés au moins 16 $/heure."
+        "back": "75 % des composants doivent être produits en Amérique du Nord (contre 62,5 % sous l’ALENA) et 40 à 45 % de la valeur doit être fabriquée par des ouvriers payés au moins 16 USD/heure."
       },
       {
         "tag": "Géographie",
@@ -74421,7 +74421,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "ATTENTION",
             "titre": "Ne pas caricaturer le libéralisme américain",
-            "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards $/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
+            "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards USD/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
           }
         ],
         "formules": [],
@@ -74441,7 +74441,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "EXEMPLE_RESOLU",
             "titre": "Nvidia et la révolution de l’Intelligence Artificielle (2023-2025)",
-            "contenu": "L’ascension fulgurante de l’entreprise californienne Nvidia — conceptrice des processeurs graphiques (GPU) indispensables à l’entraînement des modèles d’intelligence artificielle et devenue l’une des premières capitalisations boursières mondiales (> 3 000 Mds $) — illustre la capacité unique du modèle américain à capter les grandes vagues d’innovation de rupture, tout en révélant sa dépendance envers Taïwan (TSMC) pour la gravure physique des puces."
+            "contenu": "L’ascension fulgurante de l’entreprise californienne Nvidia — conceptrice des processeurs graphiques (GPU) indispensables à l’entraînement des modèles d’intelligence artificielle et devenue l’une des premières capitalisations boursières mondiales (> 3 000 Mds USD) — illustre la capacité unique du modèle américain à capter les grandes vagues d’innovation de rupture, tout en révélant sa dépendance envers Taïwan (TSMC) pour la gravure physique des puces."
           },
           {
             "type": "METHODE",
@@ -74476,7 +74476,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "titre": "IV. Une hyperpuissance contestée dans un monde multipolaire",
         "explication_complete": [
-          "Sur la scène internationale, la suprématie économique américaine n’est plus sans partage. Le défi stratégique majeur du XXIe siècle est la montée en puissance de la Chine, deuxième économie mondiale en dollars courants (~18 000 milliards $) et première en parité de pouvoir d’achat (PPA). Pékin ne se contente plus d’être un atelier à bas coût : la Chine est devenue le premier exportateur mondial de marchandises, le leader mondial des véhicules électriques (BYD), des panneaux solaires, des batteries et des infrastructures 5G, et investit massivement dans l’intelligence artificielle et le spatial. Face à ce rival systémique, les États-Unis ont abandonné le dogme du libre-échange intégral pour engager une guerre commerciale et technologique durable : hausse brutale des droits de douane sur les produits chinois, restrictions d’exportation de puces électroniques avancées vers la Chine et politique de « de-risking » (réduction des dépendances stratégiques).",
+          "Sur la scène internationale, la suprématie économique américaine n’est plus sans partage. Le défi stratégique majeur du XXIe siècle est la montée en puissance de la Chine, deuxième économie mondiale en dollars courants (~18 000 milliards USD) et première en parité de pouvoir d’achat (PPA). Pékin ne se contente plus d’être un atelier à bas coût : la Chine est devenue le premier exportateur mondial de marchandises, le leader mondial des véhicules électriques (BYD), des panneaux solaires, des batteries et des infrastructures 5G, et investit massivement dans l’intelligence artificielle et le spatial. Face à ce rival systémique, les États-Unis ont abandonné le dogme du libre-échange intégral pour engager une guerre commerciale et technologique durable : hausse brutale des droits de douane sur les produits chinois, restrictions d’exportation de puces électroniques avancées vers la Chine et politique de « de-risking » (réduction des dépendances stratégiques).",
           "L’hégémonie du dollar fait également l’objet de tentatives progressives de contournement. L’utilisation intensive des sanctions financières américaines (gel des avoirs russes en 2022, embargos extraterritoriaux) a incité plusieurs puissances émergentes — notamment au sein des BRICS+ élargis (Chine, Russie, Inde, Brésil, Émirats arabes unis, etc.) — à accroître le règlement de leurs échanges bilatéraux en monnaies nationales (yuan, roupie, dirham) et à diversifier les réserves de leurs banques centrales vers l’or. Si aucune monnaie ne semble en mesure de remplacer le dollar à court terme (le yuan reste non pleinement convertible et l’euro manque d’un marché obligataire unifié comparable), cette érosion lente annonce un système monétaire plus multipolaire.",
           "La concurrence commerciale s’exerce aussi vis-à-vis des alliés traditionnels (Union européenne, Japon, Corée du Sud), parfois irrités par le caractère unilatéral des subventions industrielles américaines (IRA) ou par les menaces de droits de douane généralisés. Par ailleurs, dans les pays du Sud global — et particulièrement en Afrique —, l’influence économique américaine est fortement concurrencée par les investissements massifs chinois (Nouvelles Routes de la Soie / BRI), européens, turcs et des pays du Golfe, poussant Washington à relancer sa diplomatie économique africaine (programme AGOA, partenariat pour le corridor ferroviaire de Lobito en Afrique australe).",
           "En définitive, loin de connaître un déclin linéaire, le modèle économique américain démontre une capacité de rebond remarquable (croissance nettement supérieure à celle de la zone euro et du Japon après la pandémie de Covid-19, leadership sur l’IA et l’énergie). Son avenir dépendra de sa capacité à maîtriser sa trajectoire budgétaire, à réparer ses fractures sociales et politiques internes, et à s’adapter à un monde où les États-Unis demeurent la première puissance, mais ne sont plus la seule."
@@ -74485,7 +74485,7 @@ export const GENERATED_CHAPTERS_RAW = [
           {
             "type": "EXEMPLE_RESOLU",
             "titre": "La bataille des semi-conducteurs entre les États-Unis et la Chine",
-            "contenu": "Les puces électroniques de pointe sont le « pétrole du XXIe siècle ». Les États-Unis conçoivent les architectures (Nvidia, Apple) et contrôlent les logiciels de conception, mais dépendent de Taïwan (TSMC) pour la fabrication. Pour freiner la Chine et sécuriser leur sol, Washington a voté le CHIPS Act (52 Mds $) afin d’attirer des usines de gravure en Arizona et en Ohio tout en interdisant l’exportation des puces les plus avancées vers Pékin."
+            "contenu": "Les puces électroniques de pointe sont le « pétrole du XXIe siècle ». Les États-Unis conçoivent les architectures (Nvidia, Apple) et contrôlent les logiciels de conception, mais dépendent de Taïwan (TSMC) pour la fabrication. Pour freiner la Chine et sécuriser leur sol, Washington a voté le CHIPS Act (52 Mds USD) afin d’attirer des usines de gravure en Arizona et en Ohio tout en interdisant l’exportation des puces les plus avancées vers Pékin."
           },
           {
             "type": "METHODE",
@@ -74518,7 +74518,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Citez et expliquez brièvement quatre fragilités internes majeures qui tempèrent l’image de l’hyperpuissance économique américaine.",
         "corrige_etapes": [
           "1. La dette publique et les déficits jumeaux : une dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB) et un déficit commercial annuel sur les marchandises supérieur à 1 000 milliards de dollars.",
-          "2. Les inégalités sociales et la précarité : fort coefficient de Gini (~0,41), coût très élevé de la santé et des études supérieures (dette étudiante > 1 700 Mds $), working poors et crise des opioïdes pesant sur l’espérance de vie.",
+          "2. Les inégalités sociales et la précarité : fort coefficient de Gini (~0,41), coût très élevé de la santé et des études supérieures (dette étudiante > 1 700 Mds USD), working poors et crise des opioïdes pesant sur l’espérance de vie.",
           "3. Le vieillissement des infrastructures : retard d’entretien des ponts, routes, réseaux électriques et ferroviaires, aggravé par le coût croissant des catastrophes climatiques.",
           "4. La polarisation politique et le défi climatique : divisions profondes entre métropoles et Amérique périphérique, blocages au Congrès et empreinte carbone par habitant très élevée."
         ],
@@ -74544,7 +74544,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "À partir des exemples du CHIPS Act (2022), de l’Inflation Reduction Act (2022) et des droits de douane face à la Chine, montrez comment le modèle économique américain s’est éloigné du libre-échange orthodoxe.",
         "corrige_etapes": [
           "Constat de rupture : Longtemps champions du libre-échange mondialisé, les États-Unis assument désormais une politique industrielle volontariste et protectionniste pour contrer la Chine et réindustrialiser leur territoire.",
-          "Outils offensifs (subventions massives) : Le CHIPS Act (52 Mds $) subventionne la construction d’usines de semi-conducteurs sur le sol américain ; l’IRA (370 Mds $) conditionne ses crédits d’impôt verts (véhicules électriques, batteries) à une fabrication en Amérique du Nord.",
+          "Outils offensifs (subventions massives) : Le CHIPS Act (52 Mds USD) subventionne la construction d’usines de semi-conducteurs sur le sol américain ; l’IRA (370 Mds USD) conditionne ses crédits d’impôt verts (véhicules électriques, batteries) à une fabrication en Amérique du Nord.",
           "Outils défensifs (droits de douane et restrictions) : Tarifs douaniers élevés sur l’acier, l’aluminium, les panneaux solaires et les véhicules électriques chinois, et embargo technologique sur les puces d’IA de pointe.",
           "Conséquences : Relance des investissements industriels aux États-Unis et près de la frontière mexicaine (nearshoring), mais vives tensions avec Pékin et frictions avec les alliés européens."
         ],
@@ -74558,8 +74558,8 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment le modèle économique américain parvient-il à maintenir son hégémonie mondiale malgré l’ampleur de ses déséquilibres internes et l’affirmation de concurrents redoutables comme la Chine ?",
           "INTRODUCTION RÉDIGÉE : Avec un PIB d’environ 28 500 milliards de dollars, soit plus du quart de la richesse planétaire, les États-Unis demeurent au XXIe siècle le cœur battant du système-monde. Porté par le dollar, la puissance de Wall Street, l’innovation de la Silicon Valley et une autonomie énergétique retrouvée, le modèle économique américain fascine par sa capacité d’adaptation. Pourtant, l’explosion de la dette publique, la persistance de fractures sociales aiguës et l’essor fulgurant de la Chine et des BRICS+ alimentent régulièrement la thèse d’un déclin américain. Dès lors, les fragilités internes et les défis géopolitiques menacent-ils réellement la suprématie du modèle économique américain ? Nous étudierons d’abord les fondements structurels et sectoriels de cette hyperpuissance, puis ses vulnérabilités internes préoccupantes, avant d’analyser les défis d’un monde multipolaire et la résilience stratégique des États-Unis.",
-          "PLAN DÉTAILLÉ — I. Un modèle économique d’une puissance complète et profondément renouvelée : A. Les piliers systémiques : capitalisme libéral agile, primauté du dollar (~58 % des réserves mondiales), marchés financiers profonds (Wall Street) et soutien décisif de l’État-stratège (défense, DARPA, CHIPS Act, IRA). B. Le leadership mondial dans l’innovation et les services supérieurs : R&D (> 800 Mds $/an), universités d’élite, GAFAM, Nvidia, cloud et intelligence artificielle, renforcés par le soft power. C. Une base matérielle solide : premier exportateur mondial d’agrobusiness, 1er producteur mondial de pétrole et gaz (schiste) et industrie de pointe (aéronautique, spatial, pharmacie).",
-          "PLAN DÉTAILLÉ — II. Des fragilités internes structurelles qui pèsent sur le modèle : A. Des déséquilibres macroéconomiques massifs : déficits jumeaux, déficit commercial sur les marchandises (> 1 000 Mds $/an) et dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB). B. Un modèle social très inégalitaire : coefficient de Gini élevé (~0,41), coût prohibitif de la santé et des études (dette étudiante), working poors, crise des opioïdes et espérance de vie en retrait par rapport à l’Europe. C. Des infrastructures physiques vieillissantes, une forte empreinte carbone et une polarisation politique qui freine parfois la gouvernance fédérale.",
+          "PLAN DÉTAILLÉ — I. Un modèle économique d’une puissance complète et profondément renouvelée : A. Les piliers systémiques : capitalisme libéral agile, primauté du dollar (~58 % des réserves mondiales), marchés financiers profonds (Wall Street) et soutien décisif de l’État-stratège (défense, DARPA, CHIPS Act, IRA). B. Le leadership mondial dans l’innovation et les services supérieurs : R&D (> 800 Mds USD/an), universités d’élite, GAFAM, Nvidia, cloud et intelligence artificielle, renforcés par le soft power. C. Une base matérielle solide : premier exportateur mondial d’agrobusiness, 1er producteur mondial de pétrole et gaz (schiste) et industrie de pointe (aéronautique, spatial, pharmacie).",
+          "PLAN DÉTAILLÉ — II. Des fragilités internes structurelles qui pèsent sur le modèle : A. Des déséquilibres macroéconomiques massifs : déficits jumeaux, déficit commercial sur les marchandises (> 1 000 Mds USD/an) et dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB). B. Un modèle social très inégalitaire : coefficient de Gini élevé (~0,41), coût prohibitif de la santé et des études (dette étudiante), working poors, crise des opioïdes et espérance de vie en retrait par rapport à l’Europe. C. Des infrastructures physiques vieillissantes, une forte empreinte carbone et une polarisation politique qui freine parfois la gouvernance fédérale.",
           "PLAN DÉTAILLÉ — III. Une hégémonie contestée dans un monde multipolaire, mais loin d’un déclin absolu : A. La rivalité frontale avec la Chine (1re industrie mondiale, leadership sur les véhicules électriques et le solaire) et l’affirmation du Sud global (BRICS+, tentatives de dédollarisation progressive). B. La riposte stratégique américaine : abandon du libre-échange naïf, guerre technologique sur les semi-conducteurs, protectionnisme douanier et réindustrialisation subventionnée. C. Un bilan nuancé : déclin relatif de la part américaine dans le PIB mondial, mais résilience supérieure à l’Europe et au Japon et maintien d’une avance décisive sur l’IA, la finance et la monnaie.",
           "CONCLUSION RÉDIGÉE : En définitive, le modèle économique américain ne s’effondre pas ; il se transforme sous la pression de ses propres contradictions et de la compétition mondiale. Si la dette colossale, les fractures sociales et le défi industriel chinois constituent des fragilités indéniables, les États-Unis conservent des atouts qu’aucune autre puissance ne réunit simultanément : une monnaie universelle, un leadership technologique écrasant dans le numérique et l’intelligence artificielle, l’autosuffisance énergétique et agricole, ainsi qu’une remarquable capacité de rebond. Plutôt que d’un déclin, il convient donc de parler d’une recomposition vers un monde multipolaire où les États-Unis restent la première puissance, contraints désormais de concilier compétitivité, cohésion sociale interne et transition écologique."
         ],
@@ -74569,10 +74569,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC : Les États-Unis face aux autres grands pôles économiques mondiaux",
-        "enonce": "Document — Indicateurs comparés de quatre grands pôles économiques (estimations 2024, FMI / Banque mondiale / OMC) :\n- États-Unis : PIB 28 700 Mds $ | PIB/hab. 85 000 $ | Dépenses R&D (% PIB) : 3,5 % | Dette publique (% PIB) : 122 % | Balance commerciale biens : -1 060 Mds $\n- Union européenne (27) : PIB 19 400 Mds $ | PIB/hab. 43 200 $ | Dépenses R&D (% PIB) : 2,2 % | Dette publique (% PIB) : 82 % | Balance commerciale biens : +40 Mds $\n- Chine : PIB 18 500 Mds $ | PIB/hab. 13 100 $ | Dépenses R&D (% PIB) : 2,6 % | Dette publique (% PIB) : 88 % | Balance commerciale biens : +820 Mds $\n- Japon : PIB 4 100 Mds $ | PIB/hab. 33 100 $ | Dépenses R&D (% PIB) : 3,4 % | Dette publique (% PIB) : 255 % | Balance commerciale biens : -45 Mds $\n\nConsignes :\n1. Calculez le rapport entre le PIB américain et celui de la Chine, puis entre le PIB par habitant américain et celui de l’Union européenne.\n2. Analysez les indicateurs qui démontrent la suprématie économique et technologique des États-Unis.\n3. À partir de la dette publique et de la balance commerciale, mettez en évidence les fragilités américaines et expliquez l’origine de la rivalité commerciale sino-américaine.",
+        "enonce": "Document — Indicateurs comparés de quatre grands pôles économiques (estimations 2024, FMI / Banque mondiale / OMC) :\n- États-Unis : PIB 28 700 Mds USD | PIB/hab. 85 000 USD | Dépenses R&D (% PIB) : 3,5 % | Dette publique (% PIB) : 122 % | Balance commerciale biens : -1 060 Mds USD\n- Union européenne (27) : PIB 19 400 Mds USD | PIB/hab. 43 200 USD | Dépenses R&D (% PIB) : 2,2 % | Dette publique (% PIB) : 82 % | Balance commerciale biens : +40 Mds USD\n- Chine : PIB 18 500 Mds USD | PIB/hab. 13 100 USD | Dépenses R&D (% PIB) : 2,6 % | Dette publique (% PIB) : 88 % | Balance commerciale biens : +820 Mds USD\n- Japon : PIB 4 100 Mds USD | PIB/hab. 33 100 USD | Dépenses R&D (% PIB) : 3,4 % | Dette publique (% PIB) : 255 % | Balance commerciale biens : -45 Mds USD\n\nConsignes :\n1. Calculez le rapport entre le PIB américain et celui de la Chine, puis entre le PIB par habitant américain et celui de l’Union européenne.\n2. Analysez les indicateurs qui démontrent la suprématie économique et technologique des États-Unis.\n3. À partir de la dette publique et de la balance commerciale, mettez en évidence les fragilités américaines et expliquez l’origine de la rivalité commerciale sino-américaine.",
         "corrige_etapes": [
           "Étape 1 (Calculs) : Rapport PIB USA / Chine = 28 700 / 18 500 ≈ 1,55 (le PIB nominal américain est 1,55 fois supérieur à celui de la Chine). Rapport PIB/hab. USA / UE = 85 000 / 43 200 ≈ 1,97 (le PIB par habitant américain est près du double de la moyenne européenne).",
-          "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds $, loin devant l’UE à 19 400 Mds $ et la Chine à 18 500 Mds $) et par le niveau de richesse par habitant (85 000 $). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
+          "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds USD, loin devant l’UE à 19 400 Mds USD et la Chine à 18 500 Mds USD) et par le niveau de richesse par habitant (85 000 USD). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
           "Étape 3 (Fragilités et rivalité sino-américaine) : Deux clignotants rouges ressortent pour les États-Unis : une dette publique très élevée (122 % du PIB, supérieure à l’UE et à la Chine, bien qu’inférieure au Japon à 255 %) et surtout un déficit commercial colossal sur les marchandises (-1 060 milliards de dollars). Ce déficit contraste directement avec l’immense excédent commercial chinois (+820 milliards de dollars). Cette asymétrie commerciale, couplée à la montée technologique rapide de Pékin (2,6 % en R&D), explique la guerre commerciale et technologique engagée par Washington (droits de douane, CHIPS Act, embargo sur les puces avancées).",
           "Étape 4 (Conclusion) : Le tableau confirme que les États-Unis restent la première puissance économique et technologique mondiale, mais que leur modèle fondé sur une forte consommation financée à crédit et par le privilège du dollar est directement défié par la puissance industrielle et exportatrice chinoise."
         ],
@@ -74718,7 +74718,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Piliers financiers et monétaires : Wall Street (> 45 % de la capitalisation boursière mondiale), statut du dollar (~58 % des réserves mondiales, « privilège exorbitant ») et extraterritorialité du droit.",
       "Leadership technologique et État-stratège : R&D (~3,5 % du PIB), universités d’élite, GAFAM, Nvidia et IA ; soutien fédéral massif via le complexe militaro-industriel, le CHIPS Act (2022) et l’IRA (2022).",
       "Performance des trois secteurs : agrobusiness (1er exportateur mondial, Bourse de Chicago), industrie de pointe et 1er producteur d’hydrocarbures (schiste), tertiaire dominant (~78 % du PIB : finance, cloud, soft power).",
-      "Fragilités macroéconomiques : déficits jumeaux (déficit commercial biens > 1 000 Mds $/an et déficit budgétaire ~6 % du PIB) et dette publique fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB).",
+      "Fragilités macroéconomiques : déficits jumeaux (déficit commercial biens > 1 000 Mds USD/an et déficit budgétaire ~6 % du PIB) et dette publique fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB).",
       "Fractures internes : fortes inégalités sociales (Gini ~0,41), coût élevé de la santé et des universités, crise des opioïdes, vieillissement des infrastructures physiques et forte empreinte carbone.",
       "Défi multipolaire : rivalité commerciale et technologique frontale avec la Chine, tentatives progressives de dédollarisation des BRICS+, retour du protectionnisme américain, mais maintien d’une avance absolue décisive."
     ],
@@ -74769,7 +74769,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Industrie",
         "front": "Que montrent les lois CHIPS Act et Inflation Reduction Act (2022) sur le modèle américain ?",
-        "back": "Elles prouvent le retour assumé d’un État-stratège protectionniste qui subventionne massivement les semi-conducteurs (52 Mds $) et les technologies vertes (370 Mds $) face à la Chine."
+        "back": "Elles prouvent le retour assumé d’un État-stratège protectionniste qui subventionne massivement les semi-conducteurs (52 Mds USD) et les technologies vertes (370 Mds USD) face à la Chine."
       },
       {
         "tag": "Secteurs",
@@ -75633,7 +75633,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Jalons institutionnels : 1951 CECA (Paris), 1957 CEE (Rome), 1986 Acte unique, 1992 UE et euro (Maastricht), 2007 traité de Lisbonne.",
       "Élargissements : de 6 membres (1951) à 15 (1995), 25 (2004, grand élargissement à l’Est), 28 (2013), puis 27 depuis le Brexit effectif en 2020.",
       "Géométrie variable : UE (27 États), zone euro (20 États membres de l’UE gérés par la BCE), espace Schengen (29 pays dont 4 hors UE).",
-      "Puissance économique : ~449 M d’habitants, PIB > 18 000 Md$, 1er pôle commercial mondial (biens + services), > 60 % d’échanges intracommunautaires, puissance normative (« effet Bruxelles »).",
+      "Puissance économique : ~449 M d’habitants, PIB > 18 000 Md USD, 1er pôle commercial mondial (biens + services), > 60 % d’échanges intracommunautaires, puissance normative (« effet Bruxelles »).",
       "Organisation spatiale : polarisation autour de la dorsale européenne (Londres-Milan) et de la Northern Range (Rotterdam, Anvers-Bruges, Hambourg), face à des périphéries en rattrapage à l’Est et au Sud.",
       "Solidarité financière : budget ordinaire ~1 % du RNB (PAC + Politique de cohésion FEDER/FSE+) complété par le plan d’emprunt commun NextGenerationEU (2020).",
       "Défis majeurs : vieillissement démographique (ISF ~1,45), retard technologique face aux USA et à la Chine, guerre en Ukraine (énergie et défense), montée des euroscepticismes.",
@@ -75945,9 +75945,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : France et Allemagne en chiffres",
-        "enonce": "Document : Indicateurs économiques comparés de l’Allemagne et de la France (ordres de grandeur récents, FMI / Eurostat / Banque mondiale).\n- PIB nominal : Allemagne 4 500 Md$ | France 3 100 Md$\n- Population : Allemagne 84,4 M | France 68,4 M\n- Part de l’industrie manufacturière dans le PIB : Allemagne 19,5 % | France 10,5 %\n- Solde commercial des biens : Allemagne +210 Md€ | France -90 Md€\n- Dette publique (% du PIB) : Allemagne 63 % | France 112 %\n- Dépenses de R&D (% du PIB) : Allemagne 3,1 % | France 2,2 %\n- Indice de fécondité (enfants/femme) : Allemagne 1,38 | France 1,66\n\nConsignes : 1) Présentez le document et calculez le PIB nominal par habitant approximatif de chaque pays. 2) Analysez les écarts industriels, commerciaux et budgétaires entre les deux pays. 3) En mobilisant le tableau et vos connaissances, nuancez l’idée d’une supériorité absolue du modèle allemand.",
+        "enonce": "Document : Indicateurs économiques comparés de l’Allemagne et de la France (ordres de grandeur récents, FMI / Eurostat / Banque mondiale).\n- PIB nominal : Allemagne 4 500 Md USD | France 3 100 Md USD\n- Population : Allemagne 84,4 M | France 68,4 M\n- Part de l’industrie manufacturière dans le PIB : Allemagne 19,5 % | France 10,5 %\n- Solde commercial des biens : Allemagne +210 Md€ | France -90 Md€\n- Dette publique (% du PIB) : Allemagne 63 % | France 112 %\n- Dépenses de R&D (% du PIB) : Allemagne 3,1 % | France 2,2 %\n- Indice de fécondité (enfants/femme) : Allemagne 1,38 | France 1,66\n\nConsignes : 1) Présentez le document et calculez le PIB nominal par habitant approximatif de chaque pays. 2) Analysez les écarts industriels, commerciaux et budgétaires entre les deux pays. 3) En mobilisant le tableau et vos connaissances, nuancez l’idée d’une supériorité absolue du modèle allemand.",
         "corrige_etapes": [
-          "1. Présentation et calculs : Tableau statistique comparatif (FMI, Eurostat, Banque mondiale) présentant sept indicateurs démographiques, économiques et financiers de l’Allemagne et de la France. PIB nominal par habitant approximatif : Allemagne = 4 500 000 M$ / 84,4 M ≈ 53 318 $/hab. ; France = 3 100 000 M$ / 68,4 M ≈ 45 322 $/hab. L’Allemagne devance la France tant en volume global de richesse qu’en PIB par habitant.",
+          "1. Présentation et calculs : Tableau statistique comparatif (FMI, Eurostat, Banque mondiale) présentant sept indicateurs démographiques, économiques et financiers de l’Allemagne et de la France. PIB nominal par habitant approximatif : Allemagne = 4 500 000 M USD / 84,4 M ≈ 53 318 USD/hab. ; France = 3 100 000 M USD / 68,4 M ≈ 45 322 USD/hab. L’Allemagne devance la France tant en volume global de richesse qu’en PIB par habitant.",
           "2. Analyse des écarts industriels, commerciaux et budgétaires : L’industrie manufacturière pèse presque deux fois plus dans le PIB allemand (19,5 %) que dans le PIB français (10,5 %), ce qui s’accompagne d’un effort de R&D nettement supérieur (3,1 % contre 2,2 %) et du dynamisme du Mittelstand. Cette spécialisation industrielle explique directement l’opposition des balances commerciales : +210 Md€ d’excédent pour l’Allemagne contre -90 Md€ de déficit pour la France. Sur le plan financier, l’Allemagne maintient une dette publique contenue (63 % du PIB, proche du critère de Maastricht de 60 %), alors que celle de la France atteint 112 % du PIB.",
           "3. Nuances sur la supériorité allemande : Le tableau révèle d’abord un avantage démographique français (fécondité de 1,66 contre 1,38), gage d’un vieillissement moins brutal de la population active. De plus, nos connaissances montrent que le solde commercial des biens ne reflète pas les excédents français dans les services (tourisme, luxe, finance) ni l’atout énergétique décisif du nucléaire français face à la vulnérabilité gazière allemande depuis 2022. Enfin, la forte dépendance allemande aux exportations vers la Chine fragilise aujourd’hui son industrie automobile.",
           "Conclusion : Le tableau confirme l’opposition entre un modèle industriel exportateur allemand et une économie tertiarisée française, tout en invitant à une lecture nuancée qui montre l’intérêt d’une convergence franco-allemande."
@@ -76090,7 +76090,7 @@ export const GENERATED_CHAPTERS_RAW = [
       }
     ],
     "fiche_memo": [
-      "Poids dans l’UE : Allemagne (~4 500 Md$, 84,4 M hab.) et France (~3 100 Md$, 68,4 M hab.) génèrent ensemble plus de 40 % du PIB de l’UE à 27.",
+      "Poids dans l’UE : Allemagne (~4 500 Md USD, 84,4 M hab.) et France (~3 100 Md USD, 68,4 M hab.) génèrent ensemble plus de 40 % du PIB de l’UE à 27.",
       "Territoires : fédéralisme polycentrique en Allemagne (Francfort, Munich, Hambourg, Berlin, Stuttgart) vs centralisation autour de Paris en France (> 30 % du PIB).",
       "Modèle allemand : capitalisme rhénan (cogestion, apprentissage dual), industrie manufacturière (~20 % du PIB), Mittelstand (PME/ETI familiales leaders de niches), R&D > 3 % du PIB, excédents commerciaux et dette contenue (~63 %).",
       "Modèle français : économie tertiarisée (~80 % du PIB), État stratège, champions mondiaux (Airbus, LVMH, L’Oréal, Sanofi), 1re puissance agricole de l’UE, 1re destination touristique mondiale, parc nucléaire décarboné.",
@@ -76403,7 +76403,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : Les visages contrastés de l’Asie-Pacifique",
-        "enonce": "Document : Indicateurs démographiques et économiques de six pays d’Asie-Pacifique (ordres de grandeur récents, Banque mondiale / PNUD / FMI).\n- Japon : Population 124 M | PIB/hab. nominal : 33 800 $ | IDH : 0,920 | Fécondité : 1,20\n- Corée du Sud : Population 51,7 M | PIB/hab. nominal : 33 100 $ | IDH : 0,929 | Fécondité : 0,72\n- Singapour : Population 6,0 M | PIB/hab. nominal : 84 700 $ | IDH : 0,949 | Fécondité : 0,97\n- Chine : Population 1 409 M | PIB/hab. nominal : 12 600 $ | IDH : 0,788 | Fécondité : 1,00\n- Vietnam : Population 100 M | PIB/hab. nominal : 4 300 $ | IDH : 0,726 | Fécondité : 1,91\n- Cambodge : Population 17 M | PIB/hab. nominal : 1 900 $ | IDH : 0,600 | Fécondité : 2,30\n\nConsignes : 1) Présentez le document et classez ces six pays en grands groupes de développement. 2) Calculez le rapport entre le PIB/hab. de Singapour et celui du Cambodge, puis commentez l’ampleur des contrastes régionaux. 3) Analysez la relation entre niveau de développement et fécondité visible dans le tableau et expliquez-en les conséquences pour l’avenir de l’Asie-Pacifique.",
+        "enonce": "Document : Indicateurs démographiques et économiques de six pays d’Asie-Pacifique (ordres de grandeur récents, Banque mondiale / PNUD / FMI).\n- Japon : Population 124 M | PIB/hab. nominal : 33 800 USD | IDH : 0,920 | Fécondité : 1,20\n- Corée du Sud : Population 51,7 M | PIB/hab. nominal : 33 100 USD | IDH : 0,929 | Fécondité : 0,72\n- Singapour : Population 6,0 M | PIB/hab. nominal : 84 700 USD | IDH : 0,949 | Fécondité : 0,97\n- Chine : Population 1 409 M | PIB/hab. nominal : 12 600 USD | IDH : 0,788 | Fécondité : 1,00\n- Vietnam : Population 100 M | PIB/hab. nominal : 4 300 USD | IDH : 0,726 | Fécondité : 1,91\n- Cambodge : Population 17 M | PIB/hab. nominal : 1 900 USD | IDH : 0,600 | Fécondité : 2,30\n\nConsignes : 1) Présentez le document et classez ces six pays en grands groupes de développement. 2) Calculez le rapport entre le PIB/hab. de Singapour et celui du Cambodge, puis commentez l’ampleur des contrastes régionaux. 3) Analysez la relation entre niveau de développement et fécondité visible dans le tableau et expliquez-en les conséquences pour l’avenir de l’Asie-Pacifique.",
         "corrige_etapes": [
           "1. Présentation et typologie : Tableau statistique (Banque mondiale, PNUD, FMI) comparant six États d’Asie-Pacifique selon leur population, leur PIB/hab., leur IDH et leur indice de fécondité. On distingue trois groupes : les pays très développés à IDH > 0,90 (Singapour, Corée du Sud, Japon, correspondant aux 1re et 2e vagues), les grands pays émergents à IDH élevé (Chine, 0,788, et Vietnam, 0,726, en forte industrialisation), et un pays moins avancé en rattrapage progressif (Cambodge, IDH 0,600).",
           "2. Calcul et commentaire des écarts : Rapport Singapour / Cambodge = 84 700 / 1 900 ≈ 44,6. Un habitant de Singapour dispose en moyenne d’un PIB par habitant près de 45 fois supérieur à celui d’un habitant du Cambodge. Cet écart considérable illustre l’hétérogénéité extrême de l’Asie-Pacifique : Singapour est une cité-État hyper-connectée, hub financier et portuaire mondial, alors que le Cambodge reste largement agricole et dépendant d’industries légères (textile).",
@@ -76552,7 +76552,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Modèle du « vol d’oies sauvages » (Akamatsu) : industrialisation par vagues successives et remontée de filière : Japon -> 4 Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour) -> Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam) -> Chine.",
       "Facteurs clés de l’émergence : État stratège (chaebols, keiretsu, infrastructures), stratégie extravertie (IPE), investissement massif dans l’éducation, forte épargne et ouverture maritime (détroit de Malacca).",
       "Intégration régionale : ASEAN (10 pays, 1967), APEC, réseaux de la diaspora chinoise, commerce intrarégional > 55 %, et RCEP (2022, plus vaste zone de libre-échange au monde à 15 pays).",
-      "Limites socio-spatiales : forts écarts de richesse (Singapour ~84 700 $/hab. vs Cambodge ~1 900 $/hab.), littoralisation excessive, congestion des mégapoles et risque du piège du revenu intermédiaire.",
+      "Limites socio-spatiales : forts écarts de richesse (Singapour ~84 700 USD/hab. vs Cambodge ~1 900 USD/hab.), littoralisation excessive, congestion des mégapoles et risque du piège du revenu intermédiaire.",
       "Limites écologiques : 1re région émettrice de CO2 (charbon), pollution urbaine, déforestation en Asie du Sud-Est, vulnérabilité aux typhons et à la montée des eaux (transfert de Jakarta vers Nusantara).",
       "Retournement démographique : vieillissement ultrarapide en Asie du Nord-Est (Corée du Sud ~0,72 enfant/femme, Japon et Chine en déclin démographique) face à une ASEAN plus jeune.",
       "Tensions géopolitiques : absence d’intégration politique, rivalité Chine/USA (AUKUS, Quad, stratégie « China + 1 »), détroit de Taïwan (semi-conducteurs TSMC), mer de Chine méridionale et Corée du Nord."
@@ -76862,7 +76862,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de document statistique type BAC Sénégal : Le défi démographique et économique du Japon",
-        "enonce": "Document : Évolution de quelques indicateurs démographiques et économiques du Japon (1990-2024, ordres de grandeur Banque mondiale / FMI / Bureau des statistiques du Japon).\n- 1990 : Population 123,5 M | Part des 65 ans et + : 12,1 % | PIB nominal : 3 130 Md$ | Dette publique (% PIB) : 67 %\n- 2005 : Population 127,8 M | Part des 65 ans et + : 20,2 % | PIB nominal : 4 760 Md$ | Dette publique (% PIB) : 175 %\n- 2015 : Population 127,1 M | Part des 65 ans et + : 26,6 % | PIB nominal : 4 445 Md$ | Dette publique (% PIB) : 228 %\n- 2024 : Population 123,8 M | Part des 65 ans et + : 29,3 % | PIB nominal : 4 070 Md$ | Dette publique (% PIB) : 255 %\n\nConsignes : 1) Présentez le document et dégagez les deux grandes tendances qui s’en dégagent. 2) Calculez l’évolution en pourcentage de la population japonaise entre 2005 et 2024, ainsi que l’augmentation en points de pourcentage de la part des 65 ans et plus entre 1990 et 2024. 3) Expliquez les liens entre le vieillissement démographique, la stagnation du PIB nominal et l’envolée de la dette publique, puis indiquez comment le Japon tente d’y répondre.",
+        "enonce": "Document : Évolution de quelques indicateurs démographiques et économiques du Japon (1990-2024, ordres de grandeur Banque mondiale / FMI / Bureau des statistiques du Japon).\n- 1990 : Population 123,5 M | Part des 65 ans et + : 12,1 % | PIB nominal : 3 130 Md USD | Dette publique (% PIB) : 67 %\n- 2005 : Population 127,8 M | Part des 65 ans et + : 20,2 % | PIB nominal : 4 760 Md USD | Dette publique (% PIB) : 175 %\n- 2015 : Population 127,1 M | Part des 65 ans et + : 26,6 % | PIB nominal : 4 445 Md USD | Dette publique (% PIB) : 228 %\n- 2024 : Population 123,8 M | Part des 65 ans et + : 29,3 % | PIB nominal : 4 070 Md USD | Dette publique (% PIB) : 255 %\n\nConsignes : 1) Présentez le document et dégagez les deux grandes tendances qui s’en dégagent. 2) Calculez l’évolution en pourcentage de la population japonaise entre 2005 et 2024, ainsi que l’augmentation en points de pourcentage de la part des 65 ans et plus entre 1990 et 2024. 3) Expliquez les liens entre le vieillissement démographique, la stagnation du PIB nominal et l’envolée de la dette publique, puis indiquez comment le Japon tente d’y répondre.",
         "corrige_etapes": [
           "1. Présentation et tendances générales : Tableau chronologique (1990-2024) issu des données de la Banque mondiale, du FMI et du Bureau des statistiques du Japon. Deux grandes tendances ressortent : d’une part, un retournement et un vieillissement démographique spectaculaires après le pic de population de 2005-2010 ; d’autre part, une stagnation du PIB nominal en dollars accompagnée d’une explosion de la dette publique.",
           "2. Calculs précis : Évolution de la population entre 2005 et 2024 = ((123,8 - 127,8) / 127,8) × 100 = (-4,0 / 127,8) × 100 ≈ -3,13 % (perte de 4 millions d’habitants en moins de vingt ans). Hausse de la part des 65 ans et plus entre 1990 et 2024 = 29,3 - 12,1 = +17,2 points de pourcentage (elle a plus que doublé en 34 ans pour approcher un tiers de la population).",
@@ -77010,7 +77010,7 @@ export const GENERATED_CHAPTERS_RAW = [
       "Milieu très contraignant : archipel de 377 975 km² montagneux à > 70 %, ceinture de feu du Pacifique (séismes, tsunamis, typhons), quasi-absence de matières premières et d’énergie fossile (~90 % d’énergie importée).",
       "Organisation spatiale dissymétrique : mégalopole Tokyo-Nagoya-Osaka-Fukuoka (1 200 km, > 80 % de la population, ~85 % du PIB, Shinkansen, terre-pleins/polders) vs « Japon de l’envers » rural et vieillissant.",
       "Piliers du modèle nippon : État stratège (MITI/METI), keiretsu (Mitsubishi, Mitsui), toyotisme et kaizen (« 5 zéros », juste-à-temps), effort de R&D élevé (~3,3 % du PIB).",
-      "Secteurs de puissance : 4e PIB mondial (~4 000-4 200 Md$), automobile (Toyota), robotique industrielle (Fanuc, ~50 % du marché mondial), composants de précision, 1er créancier net mondial et soft power (« Cool Japan »).",
+      "Secteurs de puissance : 4e PIB mondial (~4 000-4 200 Md USD), automobile (Toyota), robotique industrielle (Fanuc, ~50 % du marché mondial), composants de précision, 1er créancier net mondial et soft power (« Cool Japan »).",
       "Choc démographique : ~124 M d’habitants, espérance de vie ~84,5 ans, fécondité ~1,20, près de 30 % de 65 ans et +, perte de 700 000 à 800 000 hab./an, pénuries de main-d’œuvre et maisons abandonnées (akiya).",
       "Fragilités financières et énergétiques : croissance faible depuis 1990, dette publique > 250 % du PIB (détenue surtout en interne), dépendance énergétique accrue depuis Fukushima (2011).",
       "Concurrence et géopolitique : pression sud-coréenne et chinoise (électronique, voiture électrique), réarmement défensif (objectif 2 % du PIB), alliance américaine/Quad et diplomatie économique (TICAD en Afrique)."
@@ -77282,7 +77282,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Expliquez le sens de cette expression en analysant les causes du vieillissement chinois et ses conséquences économiques et sociales.",
         "corrige_etapes": [
           "Causes du vieillissement accéléré : effet cumulé de 36 ans de politique de l’enfant unique (chute brutale de la natalité) et de l’allongement de l’espérance de vie (~78 ans), amplifié aujourd’hui par le coût élevé de la vie et de l’éducation qui maintient la fécondité autour de 1,0.",
-          "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 $) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
+          "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 USD) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
           "Conséquences économiques : baisse de la population en âge de travailler, hausse des coûts salariaux réduisant la compétitivité dans les industries de main-d’œuvre, ralentissement de la consommation et nécessité d’investir massivement dans la robotisation.",
           "Conséquences sociales : pression énorme sur des systèmes de retraite et de santé encore inégaux entre villes et campagnes, et charge familiale lourde du modèle « 4-2-1 »."
         ],
@@ -77456,7 +77456,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "question": "Pourquoi dit-on que la Chine risque de « devenir vieille avant d’être riche » ?",
         "options": [
           "Parce que son espérance de vie diminue chaque année",
-          "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 $) reste nettement inférieur à celui des pays développés",
+          "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 USD) reste nettement inférieur à celui des pays développés",
           "Parce qu’elle refuse toute industrie de haute technologie",
           "Parce qu’elle n’a plus aucune ville dynamique"
         ],
@@ -77521,7 +77521,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Vieillissement",
         "front": "Que signifie « devenir vieux avant d’être riche » pour la Chine ?",
-        "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 $) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
+        "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 USD) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
       },
       {
         "tag": "Société",
@@ -77768,7 +77768,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "PROBLÉMATIQUE : Comment l’« économie socialiste de marché » a-t-elle permis à la Chine de devenir en moins d’un demi-siècle une superpuissance économique et technologique mondiale, et dans quelle mesure ses déséquilibres internes et les tensions internationales remettent-ils aujourd’hui en cause ce modèle ?",
           "INTRODUCTION RÉDIGÉE : En moins d’un demi-siècle, la Chine a opéré l’une des transformations économiques et sociales les plus foudroyantes de l’histoire mondiale. Pays rural et pauvre au sortir de l’ère maoïste en 1976, la République populaire s’est hissée au rang de deuxième économie mondiale, de premier exportateur de marchandises et de leader incontournable des technologies de la transition énergétique. Ce succès repose sur un modèle hybride original, l’« économie socialiste de marché », lancé par Deng Xiaoping en 1978. Pourtant, le ralentissement de la croissance, la crise immobilière, les fractures socio-spatiales, le coût environnemental, le déclin démographique et la rivalité sino-américaine révèlent aujourd’hui les limites de ce modèle. Dès lors, comment expliquer la réussite spectaculaire du développement chinois et quels défis majeurs menacent désormais sa poursuite ? Nous analyserons d’abord les ressorts et les acquis du modèle chinois depuis 1978, avant d’étudier sa montée en gamme technologique et sa projection mondiale, puis les fragilités internes et externes qui l’obligent à se réinventer.",
-          "I. L’ÉCONOMIE SOCIALISTE DE MARCHÉ : LES RESSORTS D’UN DÉCOLLAGE SPECTACULAIRE — A. Une stratégie progressive pilotée par l’État-parti : réformes de 1978 (décollectivisation agricole), création des ZES littorales (Shenzhen, 1980) pour capter les IDE, puis adhésion à l’OMC (2001) faisant de la Chine l’« atelier du monde ». B. Des résultats économiques et sociaux historiques : croissance proche de 9-10 %/an pendant trois décennies, 2e PIB nominal (~18 000 Md$, 1er en PPA), ~30 % de la production manufacturière mondiale, sortie de l’extrême pauvreté de près de 800 millions d’habitants et naissance d’une classe moyenne urbaine (> 400 millions). Transition : Loin de se limiter aux industries à bas coûts, la Chine a ensuite accéléré sa montée en gamme et son rayonnement mondial.",
+          "I. L’ÉCONOMIE SOCIALISTE DE MARCHÉ : LES RESSORTS D’UN DÉCOLLAGE SPECTACULAIRE — A. Une stratégie progressive pilotée par l’État-parti : réformes de 1978 (décollectivisation agricole), création des ZES littorales (Shenzhen, 1980) pour capter les IDE, puis adhésion à l’OMC (2001) faisant de la Chine l’« atelier du monde ». B. Des résultats économiques et sociaux historiques : croissance proche de 9-10 %/an pendant trois décennies, 2e PIB nominal (~18 000 Md USD, 1er en PPA), ~30 % de la production manufacturière mondiale, sortie de l’extrême pauvreté de près de 800 millions d’habitants et naissance d’une classe moyenne urbaine (> 400 millions). Transition : Loin de se limiter aux industries à bas coûts, la Chine a ensuite accéléré sa montée en gamme et son rayonnement mondial.",
           "II. MONTÉE EN GAMME TECHNOLOGIQUE ET PROJECTION GÉOÉCONOMIQUE MONDIALE — A. Une nouvelle superpuissance technologique et verte : plan « Made in China 2025 », R&D > 2,6 % du PIB, domination des « trois nouveaux piliers » (véhicules électriques BYD, batteries CATL, > 80 % des panneaux solaires mondiaux), écosystème numérique (BATX, Huawei 5G, TikTok), > 45 000 km de trains à grande vitesse et programme spatial (Tiangong). B. Le déploiement mondial par les Nouvelles Routes de la Soie (BRI, 2013) : corridors terrestres et maritimes dans plus de 140 pays, 1er partenaire commercial de plus de 120 États et de l’Afrique (FOCAC), illustré au Sénégal par l’autoroute Ila Touba, le Musée des Civilisations noires et le parc industriel de Diamniadio. Transition : Néanmoins, cette ascension fulgurante s’accompagne de contradictions internes et externes de plus en plus aiguës.",
           "III. DES LIMITES STRUCTURELLES INTERNES ET DES TENSIONS EXTÉRIEURES CROISSANTES — A. Essoufflement économique, fractures sociales et crise écologique : crise immobilière depuis 2021 (Evergrande), dette locale, consommation intérieure trop faible (~38-40 % du PIB), chômage des jeunes diplômés, fractures Est/Ouest (ligne Hu) et inégalités sociales (Gini ~0,46, hukou des mingong), coût écologique majeur (1er émetteur de CO2 ~30 %, charbon) malgré les investissements verts. B. Choc démographique et rivalité géopolitique : vieillissement rapide et déclin démographique dès 2022, dépendance résiduelle aux puces de pointe, guerre commerciale et technologique avec les États-Unis et droits de douane occidentaux (« dérisquage »).",
           "CONCLUSION RÉDIGÉE : Au terme de cette étude, le modèle de développement chinois apparaît comme une réussite économique et sociale sans précédent par sa rapidité et son ampleur, ayant transformé un géant pauvre en une superpuissance industrielle, technologique et commerciale de premier plan. Toutefois, les ressorts anciens de cette croissance — main-d’œuvre abondante, immobilier, exportations massives et énergie bon marché au charbon — atteignent aujourd’hui leurs limites face au vieillissement démographique, aux inégalités socio-spatiales, à l’urgence climatique et à la rivalité occidentale. L’avenir du modèle chinois dépendra donc de sa capacité à rééquilibrer sa croissance vers la consommation intérieure, la protection sociale et la transition écologique — une évolution cruciale pour l’économie mondiale et pour ses partenaires africains, au premier rang desquels le Sénégal."
@@ -77779,7 +77779,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Commentaire de tableau statistique type BAC Sénégal : L’ascension économique de la Chine et ses paradoxes",
-        "enonce": "Document : Indicateurs économiques, sociaux et environnementaux de la Chine (1980-2024, ordres de grandeur Banque mondiale / FMI / AIE).\n- 1980 : PIB nominal 191 Md$ | Part des exportations mondiales de biens : 0,9 % | Extrême pauvreté : 88 % | Part dans les émissions mondiales de CO2 : 7,5 %\n- 2001 : PIB nominal 1 340 Md$ | Part des exportations mondiales de biens : 4,3 % | Extrême pauvreté : 32 % | Part dans les émissions mondiales de CO2 : 14,0 %\n- 2010 : PIB nominal 6 087 Md$ | Part des exportations mondiales de biens : 10,4 % | Extrême pauvreté : 11 % | Part dans les émissions mondiales de CO2 : 25,5 %\n- 2024 : PIB nominal 18 200 Md$ | Part des exportations mondiales de biens : 14,2 % | Extrême pauvreté : < 1 % | Part dans les émissions mondiales de CO2 : 30,5 %\n\nConsignes : 1) Présentez le document et dégagez-en l’idée directrice. 2) Calculez par combien le PIB nominal chinois a été multiplié entre 1980 et 2024, puis entre 2001 et 2024, et expliquez le rôle de l’année 2001. 3) Montrez le double visage (progrès social remarquable et coût écologique majeur) révélé par ce tableau, puis complétez par les limites contemporaines non visibles dans ces chiffres.",
+        "enonce": "Document : Indicateurs économiques, sociaux et environnementaux de la Chine (1980-2024, ordres de grandeur Banque mondiale / FMI / AIE).\n- 1980 : PIB nominal 191 Md USD | Part des exportations mondiales de biens : 0,9 % | Extrême pauvreté : 88 % | Part dans les émissions mondiales de CO2 : 7,5 %\n- 2001 : PIB nominal 1 340 Md USD | Part des exportations mondiales de biens : 4,3 % | Extrême pauvreté : 32 % | Part dans les émissions mondiales de CO2 : 14,0 %\n- 2010 : PIB nominal 6 087 Md USD | Part des exportations mondiales de biens : 10,4 % | Extrême pauvreté : 11 % | Part dans les émissions mondiales de CO2 : 25,5 %\n- 2024 : PIB nominal 18 200 Md USD | Part des exportations mondiales de biens : 14,2 % | Extrême pauvreté : < 1 % | Part dans les émissions mondiales de CO2 : 30,5 %\n\nConsignes : 1) Présentez le document et dégagez-en l’idée directrice. 2) Calculez par combien le PIB nominal chinois a été multiplié entre 1980 et 2024, puis entre 2001 et 2024, et expliquez le rôle de l’année 2001. 3) Montrez le double visage (progrès social remarquable et coût écologique majeur) révélé par ce tableau, puis complétez par les limites contemporaines non visibles dans ces chiffres.",
         "corrige_etapes": [
           "1. Présentation et idée directrice : Tableau statistique chronologique (1980-2024) issu de la Banque mondiale, du FMI et de l’Agence internationale de l’énergie (AIE). Il met en évidence l’ascension économique et commerciale fulgurante de la Chine depuis les réformes d’ouverture, accompagnée d’un recul historique de l’extrême pauvreté mais aussi d’une explosion de son empreinte carbone.",
           "2. Calculs et rôle de 2001 : Entre 1980 et 2024, le PIB nominal a été multiplié par 18 200 / 191 ≈ 95,3 (près de 95 fois en 44 ans !). Entre 2001 et 2024, il a été multiplié par 18 200 / 1 340 ≈ 13,6. L’année 2001 constitue une rupture majeure : c’est l’entrée de la Chine à l’OMC, qui fait bondir sa part dans les exportations mondiales de 4,3 % en 2001 à 10,4 % en 2010 puis 14,2 % en 2024, consacrant son rang de 1er exportateur mondial.",
@@ -77821,7 +77821,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "5e économie mondiale"
         ],
         "correctIndex": 1,
-        "explanation": "Avec un PIB nominal autour de 18 000 Md$, la Chine est la 2e économie mondiale (et la 1re en parité de pouvoir d’achat)."
+        "explanation": "Avec un PIB nominal autour de 18 000 Md USD, la Chine est la 2e économie mondiale (et la 1re en parité de pouvoir d’achat)."
       },
       {
         "question": "Combien de Chinois environ sont sortis de l’extrême pauvreté depuis 1978 selon la Banque mondiale ?",
@@ -77926,7 +77926,7 @@ export const GENERATED_CHAPTERS_RAW = [
     "fiche_memo": [
       "Modèle original : « économie socialiste de marché » lancée en 1978 par Deng Xiaoping (capitalisme + contrôle politique et stratégique du PCC).",
       "Étapes clés : décollectivisation agricole (1978) -> ZES littorales (Shenzhen, 1980) -> entrée à l’OMC (2001) -> montée en gamme (« Made in China 2025 ») et Nouvelles Routes de la Soie (2013).",
-      "Puissance économique et sociale : 2e PIB nominal (~18 000 Md$, 1er en PPA), 1er exportateur mondial (~14 % des biens), ~30 % de la production manufacturière mondiale, ~800 millions de personnes sorties de l’extrême pauvreté.",
+      "Puissance économique et sociale : 2e PIB nominal (~18 000 Md USD, 1er en PPA), 1er exportateur mondial (~14 % des biens), ~30 % de la production manufacturière mondiale, ~800 millions de personnes sorties de l’extrême pauvreté.",
       "Superpuissance technologique et verte : leadership mondial dans le solaire (> 80 %), les batteries (CATL), les voitures électriques (BYD, 1er exportateur auto depuis 2023), la 5G (Huawei), les BATX, le TGV (> 45 000 km) et le spatial.",
       "Projection mondiale : Nouvelles Routes de la Soie (BRI, > 140 pays, corridors terrestres et ports maritimes), 1er partenaire commercial de l’Afrique (FOCAC ; exemples au Sénégal : autoroute Ila Touba, Musée des Civilisations noires, Diamniadio).",
       "Fragilités économiques et sociales : ralentissement (~5 %), crise immobilière depuis 2021 (Evergrande), consommation intérieure trop faible (~38-40 % du PIB), inégalités Est/Ouest et sociales (Gini ~0,46), chômage des jeunes diplômés.",
@@ -81184,7 +81184,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "tag": "Économie",
         "front": "Que décident les accords de Bretton Woods (juillet 1944) ?",
-        "back": "Ils font du dollar la monnaie de référence internationale convertible en or (35 $/once) et créent le FMI et la BIRD (Banque mondiale)."
+        "back": "Ils font du dollar la monnaie de référence internationale convertible en or (35 USD/once) et créent le FMI et la BIRD (Banque mondiale)."
       },
       {
         "tag": "ONU",
@@ -93992,10 +93992,10 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 5,
         "type": "Sujet_Examen",
         "titre": "Refroidissement d’une boisson (loi de Newton, type BAC S2)",
-        "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
+        "enonce": "Dans une salle de Dakar à température ambiante $T_a = 30\\,{}^\\circ\\text{C}$, on laisse refroidir un café chaud. Sa température $T(t)$ (en $^\\circ\\text{C}$, $t$ en minutes) vérifie $T'(t) = -0,1(T(t) - 30)$ avec $T(0) = 90\\,{}^\\circ\\text{C}$.\n1) Résoudre cette équation différentielle et exprimer $T(t)$.\n2) Calculer la température du café au bout de $10\\text{ min}$ (on donne $e^{-1} \\approx 0,368$).\n3) Au bout de combien de temps la température atteint-elle $50\\,{}^\\circ\\text{C}$ ? (On donne $\\ln 3 \\approx 1,099$)",
         "corrige_etapes": [
           "1) $T' = -0,1 T + 3 \\implies T(t) = C e^{-0,1 t} + 30$. $T(0) = 90 \\implies C + 30 = 90 \\implies C = 60$, donc $T(t) = 30 + 60e^{-0,1 t}$.",
-          "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,^\\circ\\text{C}$.",
+          "2) $T(10) = 30 + 60e^{-1} \\approx 30 + 60(0,368) = 52,08\\,{}^\\circ\\text{C}$.",
           "3) $30 + 60e^{-0,1 t} = 50 \\iff e^{-0,1 t} = \\frac{20}{60} = \\frac{1}{3} \\iff -0,1 t = -\\ln 3 \\iff t = 10\\ln 3 \\approx 11\\text{ min}$."
         ],
         "necessite_schema": false
@@ -108298,8 +108298,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "2.2",
             "titre": "Déshydratation des alcools et action du sodium",
             "contenu": [
-              "- Déshydratation intramoléculaire (alumine $\\text{Al}_2\\text{O}_3$ vers $350\\,^\\circ\\text{C}$) : élimination d’une molécule d’eau $\\to$ ALCÈNE (ex. $\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$).",
-              "- Déshydratation intermoléculaire (vers $140\\,^\\circ\\text{C}$) : $2\\,\\text{R—OH} \\to \\text{R—O—R} + \\text{H}_2\\text{O}$ (éther-oxyde).",
+              "- Déshydratation intramoléculaire (alumine $\\text{Al}_2\\text{O}_3$ vers $350\\,{}^\\circ\\text{C}$) : élimination d’une molécule d’eau $\\to$ ALCÈNE (ex. $\\text{CH}_3\\text{CH}_2\\text{OH} \\to \\text{CH}_2\\text{=CH}_2 + \\text{H}_2\\text{O}$).",
+              "- Déshydratation intermoléculaire (vers $140\\,{}^\\circ\\text{C}$) : $2\\,\\text{R—OH} \\to \\text{R—O—R} + \\text{H}_2\\text{O}$ (éther-oxyde).",
               "- Réaction avec le sodium métallique $\\text{Na}$ : $\\text{R—OH} + \\text{Na} \\to (\\text{R—O}^- + \\text{Na}^+) + \\frac{1}{2}\\text{H}_2\\uparrow$ (dégagement de dihydrogène)."
             ]
           }
@@ -108569,7 +108569,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "$\\text{Cr}_2\\text{O}_7^{2-}$ (orangé) est réduit en $\\text{Cr}^{3+}$ (vert)."
       },
       {
-        "question": "La déshydratation intramoléculaire de l’éthanol à $350\\,^\\circ\\text{C}$ sur alumine produit :",
+        "question": "La déshydratation intramoléculaire de l’éthanol à $350\\,{}^\\circ\\text{C}$ sur alumine produit :",
         "options": [
           "De l’éthanal",
           "De l’éthène (éthylène) + eau",
@@ -108943,7 +108943,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "type": "Approfondissement",
         "titre": "pH et réaction basique de l’éthanamine",
-        "enonce": "Une solution d’éthanamine de concentration $C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,^\\circ\\text{C}$.\n1) Écrire son équation avec l’eau.\n2) Calculer $[\\text{OH}^-]$ et montrer que c’est une base faible.",
+        "enonce": "Une solution d’éthanamine de concentration $C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,{}^\\circ\\text{C}$.\n1) Écrire son équation avec l’eau.\n2) Calculer $[\\text{OH}^-]$ et montrer que c’est une base faible.",
         "corrige_etapes": [
           "1) $\\text{C}_2\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_2\\text{H}_5\\text{NH}_3^+ + \\text{OH}^-$.",
           "2) $[\\text{OH}^-] = 10^{\\text{pH} - 14} = 10^{-2,7} \\approx 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} < C = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ : la réaction est limitée (taux d’avancement $20\\,\\%$), c’est donc une base faible."
@@ -109875,7 +109875,7 @@ export const GENERATED_CHAPTERS_RAW = [
               "Un CATALYSEUR est une espèce chimique qui augmente la vitesse d’une réaction spontanée (en abaissant l’énergie d’activation) SANS apparaître dans l’équation bilan et SANS modifier l’état final (il est régénéré en fin de réaction).",
               "- Catalyse HOMOGÈNE : catalyseur et réactifs dans la même phase (ex. ions $\\text{Fe}^{2+}$ en solution pour $\\text{S}_2\\text{O}_8^{2-} + 2\\text{I}^-$).",
               "- Catalyse HÉTÉROGÈNE : catalyseur solide et réactifs liquides/gazeux (ex. platine $\\text{Pt}$ dans les pots catalytiques).",
-              "- Catalyse ENZYMATIQUE : catalyseur biologique protéique (enzyme, très sélective et active à $37\\,^\\circ\\text{C}$, ex. catalase du sang décomposant $\\text{H}_2\\text{O}_2$)."
+              "- Catalyse ENZYMATIQUE : catalyseur biologique protéique (enzyme, très sélective et active à $37\\,{}^\\circ\\text{C}$, ex. catalase du sang décomposant $\\text{H}_2\\text{O}_2$)."
             ]
           }
         ]
@@ -109942,7 +109942,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Influence de la température et d’un catalyseur sur deux courbes (type BAC S2)",
-        "enonce": "On réalise deux fois la même réaction totale ($x_{\\max} = 4,0\\text{ mmol}$) : expérience 1 à $20\\,^\\circ\\text{C}$ ($t_{1/2} = 12\\text{ min}$), expérience 2 à $50\\,^\\circ\\text{C}$ avec un catalyseur. Comment évoluent : a) la pente à l’origine ; b) $t_{1/2}$ ; c) l’asymptote finale $x_{\\max}$ ?",
+        "enonce": "On réalise deux fois la même réaction totale ($x_{\\max} = 4,0\\text{ mmol}$) : expérience 1 à $20\\,{}^\\circ\\text{C}$ ($t_{1/2} = 12\\text{ min}$), expérience 2 à $50\\,{}^\\circ\\text{C}$ avec un catalyseur. Comment évoluent : a) la pente à l’origine ; b) $t_{1/2}$ ; c) l’asymptote finale $x_{\\max}$ ?",
         "corrige_etapes": [
           "a) La pente à l’origine (vitesse initiale) est beaucoup plus GRANDE dans l’expérience 2.",
           "b) Le temps de demi-réaction $t_{1/2}$ est nettement plus PETIT dans l’expérience 2 ($< 12\\text{ min}$).",
@@ -110182,10 +110182,10 @@ export const GENERATED_CHAPTERS_RAW = [
     "partie": "Partie 6 : Acides-Bases & Biomolécules",
     "numero_chapitre": 20,
     "titre_chapitre": "Autoprotolyse de l’eau, pH et indicateurs colorés",
-    "resume_court": "Autoprotolyse de l’eau ($2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$), produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,^\\circ\\text{C}$, définition du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, solutions acides/neutres/basiques (et variation de la neutralité avec $T$), pH-mètre et choix d’un indicateur coloré.",
+    "resume_court": "Autoprotolyse de l’eau ($2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$), produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,{}^\\circ\\text{C}$, définition du $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, solutions acides/neutres/basiques (et variation de la neutralité avec $T$), pH-mètre et choix d’un indicateur coloré.",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Écrire l’équation d’autoprotolyse de l’eau et exploiter le produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ à $25\\,^\\circ\\text{C}$ et à d’autres températures.",
+      "Écrire l’équation d’autoprotolyse de l’eau et exploiter le produit ionique $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ à $25\\,{}^\\circ\\text{C}$ et à d’autres températures.",
       "Calculer le $\\text{pH}$ à partir de $[\\text{H}_3\\text{O}^+]$ ou $[\\text{OH}^-]$, et réciproquement calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$.",
       "Définir les milieux acide, neutre et basique par comparaison de $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ (et non uniquement par rapport à $7$ !).",
       "Expliquer le fonctionnement d’un indicateur coloré acido-basique et choisir un indicateur adapté grâce à sa zone de virage."
@@ -110208,7 +110208,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "$\\text{pH} = -\\log(10^{-3}) = 3$."
       },
       {
-        "question": "À $25\\,^\\circ\\text{C}$, que vaut le produit ionique de l’eau $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ?",
+        "question": "À $25\\,{}^\\circ\\text{C}$, que vaut le produit ionique de l’eau $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ?",
         "options": [
           "$10^{-7}$",
           "$10^{-14}$",
@@ -110216,10 +110216,10 @@ export const GENERATED_CHAPTERS_RAW = [
           "$10^{14}$"
         ],
         "correctIndex": 1,
-        "explanation": "À $25\\,^\\circ\\text{C}$, $K_e = 1,0\\times 10^{-14}$ et $\\text{p}K_e = -\\log K_e = 14$."
+        "explanation": "À $25\\,{}^\\circ\\text{C}$, $K_e = 1,0\\times 10^{-14}$ et $\\text{p}K_e = -\\log K_e = 14$."
       },
       {
-        "question": "Si $\\text{pH} = 10$ à $25\\,^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
+        "question": "Si $\\text{pH} = 10$ à $25\\,{}^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
         "options": [
           "$10^{-10}\\text{ mol}\\cdot\\text{L}^{-1}$",
           "$10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$",
@@ -110254,9 +110254,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Influence de la température sur $K_e$ et le $\\text{pH}$ de l’eau pure",
             "contenu": [
               "L’autoprotolyse de l’eau est ENDOTHERMIQUE : lorsque la température $T$ augmente, $K_e$ AUGMENTE et $\\text{p}K_e$ DIMINUE !",
-              "Dans l’eau pure (neutre), $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = \\sqrt{K_e}$, donc $\\text{pH}_{\\text{neutre}} = \\frac{1}{2}\\text{p}K_e$. À $25\\,^\\circ\\text{C}$ ($\\text{p}K_e = 14$), $\\text{pH}_{\\text{neutre}} = 7,0$ ; à $60\\,^\\circ\\text{C}$ ($K_e = 10^{-13}$), $\\text{pH}_{\\text{neutre}} = 6,5$ (l’eau pure reste pourtant NEUTRE !)."
+              "Dans l’eau pure (neutre), $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = \\sqrt{K_e}$, donc $\\text{pH}_{\\text{neutre}} = \\frac{1}{2}\\text{p}K_e$. À $25\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 14$), $\\text{pH}_{\\text{neutre}} = 7,0$ ; à $60\\,{}^\\circ\\text{C}$ ($K_e = 10^{-13}$), $\\text{pH}_{\\text{neutre}} = 6,5$ (l’eau pure reste pourtant NEUTRE !)."
             ],
-            "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
+            "attention": "Une solution de $\\text{pH} = 6,7$ à $60\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 13$) est BASIQUE (car $6,7 > 6,5 = \\frac{1}{2}\\text{p}K_e$) ! La définition universelle de la neutralité est toujours $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$."
           }
         ],
         "schema_ids": [
@@ -110274,7 +110274,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Relations fondamentales entre $\\text{pH}$, $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$",
             "contenu": [
               "Pour les solutions aqueuses diluées ($[\\text{H}_3\\text{O}^+] \\le 0,1\\text{ mol}\\cdot\\text{L}^{-1}$) : $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$ (sans unité), et réciproquement $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$ (en $\\text{mol}\\cdot\\text{L}^{-1}$).",
-              "En utilisant $K_e = 10^{-\\text{p}K_e}$, on obtient immédiatement $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$ (soit $10^{\\text{pH} - 14}$ à $25\\,^\\circ\\text{C}$)."
+              "En utilisant $K_e = 10^{-\\text{p}K_e}$, on obtient immédiatement $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$ (soit $10^{\\text{pH} - 14}$ à $25\\,{}^\\circ\\text{C}$)."
             ],
             "formules": [
               "\\text{pH} = -\\log[\\text{H}_3\\text{O}^+], \\qquad [\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}, \\qquad [\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}"
@@ -110284,9 +110284,9 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "2.2",
             "titre": "Milieux acide, neutre et basique + incertitude de mesure au pH-mètre",
             "contenu": [
-              "- Milieu ACIDE : $[\\text{H}_3\\text{O}^+] > [\\text{OH}^-] \\iff \\text{pH} < \\frac{1}{2}\\text{p}K_e$ ($< 7$ à $25\\,^\\circ\\text{C}$).",
-              "- Milieu NEUTRE : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($= 7$ à $25\\,^\\circ\\text{C}$).",
-              "- Milieu BASIQUE : $[\\text{H}_3\\text{O}^+] < [\\text{OH}^-] \\iff \\text{pH} > \\frac{1}{2}\\text{p}K_e$ ($> 7$ à $25\\,^\\circ\\text{C}$).",
+              "- Milieu ACIDE : $[\\text{H}_3\\text{O}^+] > [\\text{OH}^-] \\iff \\text{pH} < \\frac{1}{2}\\text{p}K_e$ ($< 7$ à $25\\,{}^\\circ\\text{C}$).",
+              "- Milieu NEUTRE : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($= 7$ à $25\\,{}^\\circ\\text{C}$).",
+              "- Milieu BASIQUE : $[\\text{H}_3\\text{O}^+] < [\\text{OH}^-] \\iff \\text{pH} > \\frac{1}{2}\\text{p}K_e$ ($> 7$ à $25\\,{}^\\circ\\text{C}$).",
               "Un pH-mètre (préalablement étalonné avec deux solutions tampons) mesure le $\\text{pH}$ à $\\pm 0,05$ unité près, ce qui entraîne une incertitude relative d’environ $10\\,\\%$ sur $[\\text{H}_3\\text{O}^+]$."
             ]
           }
@@ -110341,8 +110341,8 @@ export const GENERATED_CHAPTERS_RAW = [
               "Appliquons les relations du $\\text{pH}$ sur un jus de bissap (acide) et une eau savonneuse (basique)."
             ],
             "exemple_resolu": {
-              "titre": "Concentrations en ions dans une boisson acide à $25\\,^\\circ\\text{C}$",
-              "enonce": "Un jus de bissap a un $\\text{pH} = 2,7$ à $25\\,^\\circ\\text{C}$. Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$, puis indiquer la couleur prise par le BBT et l’hélianthine dans ce jus.",
+              "titre": "Concentrations en ions dans une boisson acide à $25\\,{}^\\circ\\text{C}$",
+              "enonce": "Un jus de bissap a un $\\text{pH} = 2,7$ à $25\\,{}^\\circ\\text{C}$. Calculer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$, puis indiquer la couleur prise par le BBT et l’hélianthine dans ce jus.",
               "etapes": [
                 "$[\\text{H}_3\\text{O}^+] = 10^{-2,7} \\approx 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
                 "$[\\text{OH}^-] = 10^{2,7 - 14} = 10^{-11,3} \\approx 5,0\\times 10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$.",
@@ -110383,7 +110383,7 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calculs de pH et concentrations à $25\\,^\\circ\\text{C}$",
+        "titre": "Calculs de pH et concentrations à $25\\,{}^\\circ\\text{C}$",
         "enonce": "1) Calculer le $\\text{pH}$ d’une solution où $[\\text{H}_3\\text{O}^+] = 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Calculer le $\\text{pH}$ d’une solution où $[\\text{OH}^-] = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
         "corrige_etapes": [
           "1) $\\text{pH} = -\\log(4,0\\times 10^{-4}) = 4 - \\log 4 \\approx 3,40$.",
@@ -110394,8 +110394,8 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Neutralité à $37\\,^\\circ\\text{C}$ (température du corps humain)",
-        "enonce": "À $37\\,^\\circ\\text{C}$, $K_e = 2,4\\times 10^{-14}$. Calculer le $\\text{pH}$ de l’eau pure à $37\\,^\\circ\\text{C}$. Le sang humain ($\\text{pH} = 7,4$ à $37\\,^\\circ\\text{C}$) est-il acide, neutre ou basique ?",
+        "titre": "Neutralité à $37\\,{}^\\circ\\text{C}$ (température du corps humain)",
+        "enonce": "À $37\\,{}^\\circ\\text{C}$, $K_e = 2,4\\times 10^{-14}$. Calculer le $\\text{pH}$ de l’eau pure à $37\\,{}^\\circ\\text{C}$. Le sang humain ($\\text{pH} = 7,4$ à $37\\,{}^\\circ\\text{C}$) est-il acide, neutre ou basique ?",
         "corrige_etapes": [
           "$\\text{p}K_e = -\\log(2,4\\times 10^{-14}) \\approx 13,62$, donc $\\text{pH}_{\\text{neutre}} = \\frac{13,62}{2} = 6,81$.",
           "Comme $7,4 > 6,81$, le sang humain est légèrement BASIQUE."
@@ -110431,7 +110431,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 5,
         "type": "Sujet_Examen",
         "titre": "Variation du pH par dilution d’une solution d’acide fort (type BAC S2)",
-        "enonce": "On dilue $100$ fois une solution de $\\text{pH} = 2,0$ à $25\\,^\\circ\\text{C}$. De combien varie le $\\text{pH}$ et quel est le nouveau rapport $[\\text{H}_3\\text{O}^+]/[\\text{OH}^-]$ ?",
+        "enonce": "On dilue $100$ fois une solution de $\\text{pH} = 2,0$ à $25\\,{}^\\circ\\text{C}$. De combien varie le $\\text{pH}$ et quel est le nouveau rapport $[\\text{H}_3\\text{O}^+]/[\\text{OH}^-]$ ?",
         "corrige_etapes": [
           "$[\\text{H}_3\\text{O}^+]_1 = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\to [\\text{H}_3\\text{O}^+]_2 = \\frac{10^{-2}}{100} = 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$, donc $\\text{pH}_2 = 4,0$ (le $\\text{pH}$ augmente de $+2$).",
           "$[\\text{OH}^-]_2 = 10^{-10}\\text{ mol}\\cdot\\text{L}^{-1}$, d’où $\\frac{[\\text{H}_3\\text{O}^+]_2}{[\\text{OH}^-]_2} = 10^6$."
@@ -110474,7 +110474,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "L’autoprotolyse est endothermique : quand $T$ augmente, $K_e$ augmente (donc $\\text{p}K_e$ diminue)."
       },
       {
-        "question": "À $60\\,^\\circ\\text{C}$ ($\\text{p}K_e = 13$), une solution de $\\text{pH} = 6,5$ est :",
+        "question": "À $60\\,{}^\\circ\\text{C}$ ($\\text{p}K_e = 13$), une solution de $\\text{pH} = 6,5$ est :",
         "options": [
           "Acide",
           "Neutre",
@@ -110496,7 +110496,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "$\\text{pH} = -\\log(2\\times 10^{-5}) = 5 - 0,30 = 4,70$."
       },
       {
-        "question": "Si $\\text{pH} = 12$ à $25\\,^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
+        "question": "Si $\\text{pH} = 12$ à $25\\,{}^\\circ\\text{C}$, que vaut $[\\text{OH}^-]$ ?",
         "options": [
           "$10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$",
           "$10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$",
@@ -110512,7 +110512,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "Parce qu’elle dissout les sels",
           "Parce qu’elle peut jouer à la fois le rôle d’acide et de base",
           "Parce qu’elle est neutre",
-          "Parce qu’elle bout à $100\\,^\\circ\\text{C}$"
+          "Parce qu’elle bout à $100\\,{}^\\circ\\text{C}$"
         ],
         "correctIndex": 1,
         "explanation": "Un ampholyte appartient à deux couples acide/base ($\\text{H}_3\\text{O}^+/\\text{H}_2\\text{O}$ et $\\text{H}_2\\text{O}/\\text{OH}^-$)."
@@ -110573,7 +110573,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "La zone de virage s’étend sur environ $2$ unités de $\\text{pH}$ : $[\\text{p}K_i - 1 ; \\text{p}K_i + 1]$."
       },
       {
-        "question": "Pour une solution de $\\text{pH} = 5$ à $25\\,^\\circ\\text{C}$, quel est le rapport $\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$ ?",
+        "question": "Pour une solution de $\\text{pH} = 5$ à $25\\,{}^\\circ\\text{C}$, quel est le rapport $\\frac{[\\text{H}_3\\text{O}^+]}{[\\text{OH}^-]}$ ?",
         "options": [
           "$10^4$",
           "$10^5$",
@@ -110585,9 +110585,9 @@ export const GENERATED_CHAPTERS_RAW = [
       }
     ],
     "fiche_memo": [
-      "Autoprotolyse : $2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$ ; $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,^\\circ\\text{C}$ ($K_e$ croît avec $T$).",
+      "Autoprotolyse : $2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-$ ; $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ à $25\\,{}^\\circ\\text{C}$ ($K_e$ croît avec $T$).",
       "Relations pH : $\\text{pH} = -\\log[\\text{H}_3\\text{O}^+]$, $[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$, $[\\text{OH}^-] = 10^{\\text{pH} - \\text{p}K_e}$.",
-      "Neutralité : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($7$ à $25\\,^\\circ\\text{C}$).",
+      "Neutralité : $[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] \\iff \\text{pH} = \\frac{1}{2}\\text{p}K_e$ ($7$ à $25\\,{}^\\circ\\text{C}$).",
       "Indicateurs : Hélianthine ($3,1\\text{–}4,4$ rouge/jaune), BBT ($6,0\\text{–}7,6$ jaune/bleu), Phénolphtaléine ($8,2\\text{–}10,0$ incolore/rose).",
       "Choix d’indicateur : sa zone de virage $[\\text{p}K_i - 1 ; \\text{p}K_i + 1]$ doit encadrer $\\text{pH}_E$.",
       "Électroneutralité : $\\sum |z_i|[\\text{Cation}_i] = \\sum |z_j|[\\text{Anion}_j]$."
@@ -110599,7 +110599,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "terme": "Produit ionique $K_e$",
-        "definition": "Constante $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ne dépendant que de la température ($10^{-14}$ à $25\\,^\\circ\\text{C}$)."
+        "definition": "Constante $K_e = [\\text{H}_3\\text{O}^+][\\text{OH}^-]$ ne dépendant que de la température ($10^{-14}$ à $25\\,{}^\\circ\\text{C}$)."
       },
       {
         "terme": "Ampholyte",
@@ -110621,12 +110621,12 @@ export const GENERATED_CHAPTERS_RAW = [
     "flashcards": [
       {
         "tag": "Formules pH",
-        "front": "Comment exprimer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$ à $25\\,^\\circ\\text{C}$ ?",
+        "front": "Comment exprimer $[\\text{H}_3\\text{O}^+]$ et $[\\text{OH}^-]$ à partir du $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ ?",
         "back": "$[\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}$ et $[\\text{OH}^-] = 10^{\\text{pH} - 14}$."
       },
       {
         "tag": "Température",
-        "front": "Pourquoi le $\\text{pH}$ de l’eau pure passe-t-il de $7,0$ à $6,5$ quand on la chauffe à $60\\,^\\circ\\text{C}$ ?",
+        "front": "Pourquoi le $\\text{pH}$ de l’eau pure passe-t-il de $7,0$ à $6,5$ quand on la chauffe à $60\\,{}^\\circ\\text{C}$ ?",
         "back": "Parce que l’autoprotolyse est endothermique : $K_e$ augmente ($10^{-13}$), mais l’eau reste NEUTRE ($[\\text{H}_3\\text{O}^+] = [\\text{OH}^-]$)."
       },
       {
@@ -110695,7 +110695,7 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "diagnostic_quiz": [
       {
-        "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+        "question": "Quel est le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution d’acide chlorhydrique $\\text{HCl}$ de concentration $C_a = 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
         "options": [
           "$12$",
           "$2$",
@@ -110706,7 +110706,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "$\\text{HCl}$ est un monoacide fort : $\\text{pH} = -\\log(10^{-2}) = 2,0$."
       },
       {
-        "question": "Quel est le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
+        "question": "Quel est le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution de soude $\\text{NaOH}$ de concentration $C_b = 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ?",
         "options": [
           "$3$",
           "$11$",
@@ -110717,7 +110717,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "explanation": "$\\text{NaOH}$ est une monobase forte : $\\text{pH} = 14 + \\log(10^{-3}) = 14 - 3 = 11,0$."
       },
       {
-        "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,^\\circ\\text{C}$ ?",
+        "question": "Quel est le $\\text{pH}$ à l’équivalence du dosage d’un acide fort par une base forte à $25\\,{}^\\circ\\text{C}$ ?",
         "options": [
           "$\\text{pH}_E < 7$",
           "$\\text{pH}_E = 7,0$ (neutre)",
@@ -110741,7 +110741,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "- Monoacide fort (ex. $\\text{HCl}$, $\\text{HNO}_3$) : $\\text{AH} + \\text{H}_2\\text{O} \\to \\text{A}^- + \\text{H}_3\\text{O}^+$ (totale). Pour $10^{-6} \\le C_a \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$, les ions $\\text{H}_3\\text{O}^+$ issus de l’eau sont négligeables : $[\\text{H}_3\\text{O}^+] = C_a \\implies \\text{pH} = -\\log C_a$.",
               "- Diacide fort (ex. acide sulfurique $\\text{H}_2\\text{SO}_4$) : libère $2$ ions $\\text{H}_3\\text{O}^+$ par molécule, donc $[\\text{H}_3\\text{O}^+] = 2 C_a \\implies \\text{pH} = -\\log(2 C_a)$.",
-              "- Monobase forte (ex. $\\text{NaOH}$, $\\text{KOH}$, alcoolate $\\text{C}_2\\text{H}_5\\text{O}^-$) : $[\\text{OH}^-] = C_b \\implies \\text{pH} = \\text{p}K_e + \\log C_b = 14 + \\log C_b$ à $25\\,^\\circ\\text{C}$ (pour $10^{-6} \\le C_b \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$)."
+              "- Monobase forte (ex. $\\text{NaOH}$, $\\text{KOH}$, alcoolate $\\text{C}_2\\text{H}_5\\text{O}^-$) : $[\\text{OH}^-] = C_b \\implies \\text{pH} = \\text{p}K_e + \\log C_b = 14 + \\log C_b$ à $25\\,{}^\\circ\\text{C}$ (pour $10^{-6} \\le C_b \\le 10^{-1}\\text{ mol}\\cdot\\text{L}^{-1}$)."
             ],
             "formules": [
               "\\text{Monoacide fort : } \\text{pH} = -\\log C_a, \\qquad \\text{Monobase forte : } \\text{pH} = 14 + \\log C_b \\quad (10^{-6} \\le C \\le 10^{-1})"
@@ -110781,7 +110781,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "On compare les quantités de matière $n_a = C_a V_a$ et $n_b = C_b V_b$ dans le volume total $V_t = V_a + V_b$ :",
               "- Si $n_a > n_b$ (excès d’acide) : $[\\text{H}_3\\text{O}^+] = \\frac{n_a - n_b}{V_a + V_b} \\implies \\text{pH} = -\\log\\left(\\frac{C_a V_a - C_b V_b}{V_a + V_b}\\right)$.",
-              "- Si $n_a = n_b$ (équivalence) : $\\text{pH} = 7,0$ à $25\\,^\\circ\\text{C}$.",
+              "- Si $n_a = n_b$ (équivalence) : $\\text{pH} = 7,0$ à $25\\,{}^\\circ\\text{C}$.",
               "- Si $n_b > n_a$ (excès de base) : $[\\text{OH}^-] = \\frac{n_b - n_a}{V_a + V_b} \\implies \\text{pH} = 14 + \\log\\left(\\frac{C_b V_b - C_a V_a}{V_a + V_b}\\right)$."
             ],
             "exemple_resolu": {
@@ -110859,7 +110859,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 1,
         "type": "Application",
         "titre": "pH d’un diacide fort ($\\text{H}_2\\text{SO}_4$) et d’une dibase forte ($\\text{Ca(OH)}_2$)",
-        "enonce": "Calculer à $25\\,^\\circ\\text{C}$ le $\\text{pH}$ de :\n1) Une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ de concentration $C_1 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Une solution d’hydroxyde de calcium $\\text{Ca(OH)}_2$ de concentration $C_2 = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "enonce": "Calculer à $25\\,{}^\\circ\\text{C}$ le $\\text{pH}$ de :\n1) Une solution d’acide sulfurique $\\text{H}_2\\text{SO}_4$ de concentration $C_1 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.\n2) Une solution d’hydroxyde de calcium $\\text{Ca(OH)}_2$ de concentration $C_2 = 2,5\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$.",
         "corrige_etapes": [
           "1) $[\\text{H}_3\\text{O}^+] = 2 C_1 = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 2,0$.",
           "2) $[\\text{OH}^-] = 2 C_2 = 5,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1} \\implies \\text{pH} = 14 + \\log(5,0\\times 10^{-3}) \\approx 11,70$."
@@ -110915,7 +110915,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Solution très diluée de $\\text{HCl}$ à $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$ (type BAC S1)",
-        "enonce": "Calculer exactement le $\\text{pH}$ à $25\\,^\\circ\\text{C}$ d’une solution de $\\text{HCl}$ de concentration $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
+        "enonce": "Calculer exactement le $\\text{pH}$ à $25\\,{}^\\circ\\text{C}$ d’une solution de $\\text{HCl}$ de concentration $C_a = 1,0\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
         "corrige_etapes": [
           "Électroneutralité : $[\\text{H}_3\\text{O}^+] = [\\text{Cl}^-] + [\\text{OH}^-] = C_a + \\frac{K_e}{[\\text{H}_3\\text{O}^+]}$.",
           "Posons $h = [\\text{H}_3\\text{O}^+] > 0$ : $h^2 - 10^{-7} h - 10^{-14} = 0 \\implies h = \\frac{10^{-7} + \\sqrt{5}\\times 10^{-7}}{2} \\approx 1,618\\times 10^{-7}\\text{ mol}\\cdot\\text{L}^{-1}$.",
@@ -111110,7 +111110,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "tag": "Dosage",
-        "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,^\\circ\\text{C}$ et quel indicateur choisir ?",
+        "front": "Quel est le $\\text{pH}_E$ d’un dosage acide fort / base forte à $25\\,{}^\\circ\\text{C}$ et quel indicateur choisir ?",
         "back": "$\\text{pH}_E = 7,0$ ; indicateur idéal : BBT ($6,0\\text{–}7,6$)."
       },
       {
@@ -111296,7 +111296,7 @@ export const GENERATED_CHAPTERS_RAW = [
             ],
             "exemple_resolu": {
               "titre": "Détermination expérimentale du $\\text{p}K_a$ de l’acide éthanoïque",
-              "enonce": "Une solution d’acide éthanoïque ($C_a = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$) a un $\\text{pH} = 3,4$ à $25\\,^\\circ\\text{C}$. Faire l’inventaire des espèces et calculer $K_a$ et $\\text{p}K_a$.",
+              "enonce": "Une solution d’acide éthanoïque ($C_a = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$) a un $\\text{pH} = 3,4$ à $25\\,{}^\\circ\\text{C}$. Faire l’inventaire des espèces et calculer $K_a$ et $\\text{p}K_a$.",
               "etapes": [
                 "$[\\text{H}_3\\text{O}^+] = 10^{-3,4} \\approx 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ; $[\\text{OH}^-] = 10^{-10,6} \\approx 2,5\\times 10^{-11}\\text{ mol}\\cdot\\text{L}^{-1}$ (négligeable).",
                 "EEN : $[\\text{CH}_3\\text{COO}^-] = [\\text{H}_3\\text{O}^+] - [\\text{OH}^-] \\approx 4,0\\times 10^{-4}\\text{ mol}\\cdot\\text{L}^{-1}$ ($\\tau = 4,0\\,\\%$).",
@@ -111351,7 +111351,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 2,
         "type": "Application",
         "titre": "Déterminer le $\\text{p}K_a$ d’une base faible à partir du $\\text{pH}$",
-        "enonce": "Une solution de méthylamine $\\text{CH}_3\\text{NH}_2$ de concentration $C_b = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,^\\circ\\text{C}$. Calculer $\\tau$, $K_a$ et $\\text{p}K_a$ du couple $\\text{CH}_3\\text{NH}_3^+ / \\text{CH}_3\\text{NH}_2$.",
+        "enonce": "Une solution de méthylamine $\\text{CH}_3\\text{NH}_2$ de concentration $C_b = 1,0\\times 10^{-2}\\text{ mol}\\cdot\\text{L}^{-1}$ a un $\\text{pH} = 11,3$ à $25\\,{}^\\circ\\text{C}$. Calculer $\\tau$, $K_a$ et $\\text{p}K_a$ du couple $\\text{CH}_3\\text{NH}_3^+ / \\text{CH}_3\\text{NH}_2$.",
         "corrige_etapes": [
           "$[\\text{OH}^-] = 10^{11,3 - 14} = 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$, $[\\text{H}_3\\text{O}^+] = 5,0\\times 10^{-12}\\text{ mol}\\cdot\\text{L}^{-1}$.",
           "$[\\text{CH}_3\\text{NH}_3^+] \\approx [\\text{OH}^-] = 2,0\\times 10^{-3}\\text{ mol}\\cdot\\text{L}^{-1}$ ($\\tau = 20\\,\\%$ : ne pas utiliser la formule approchée !).",
@@ -111481,7 +111481,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "$7 - \\frac{1}{2}(\\text{p}K_a + \\log C_b)$"
         ],
         "correctIndex": 1,
-        "explanation": "$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$ à $25\\,^\\circ\\text{C}$."
+        "explanation": "$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C_b)$ à $25\\,{}^\\circ\\text{C}$."
       },
       {
         "question": "Une solution d’éthanoate de sodium ($\\text{CH}_3\\text{COO}^- + \\text{Na}^+$) dans l’eau est :",
@@ -111650,7 +111650,7 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "diagnostic_quiz": [
       {
-        "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
+        "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,{}^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
         "options": [
           "Inférieur à $7$",
           "Égal à $7$",
@@ -111740,7 +111740,7 @@ export const GENERATED_CHAPTERS_RAW = [
               "headers": [
                 "Type de dosage",
                 "Points d’inflexion",
-                "$\\text{pH}_E$ à $25\\,^\\circ\\text{C}$",
+                "$\\text{pH}_E$ à $25\\,{}^\\circ\\text{C}$",
                 "Indicateur coloré adapté"
               ],
               "rows": [
@@ -112036,7 +112036,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "options": [
           "Oui",
           "Non, jamais (il faut obligatoirement un couple acide/base FAIBLE)",
-          "Seulement à $0\\,^\\circ\\text{C}$",
+          "Seulement à $0\\,{}^\\circ\\text{C}$",
           "Seulement si $V_a = 2 V_b$"
         ],
         "correctIndex": 1,
@@ -112818,7 +112818,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "titre": "Branchement en dérivation et économies d’énergie",
             "contenu": [
               "Tous les appareils domestiques sont branchés en DÉRIVATION (parallèle) afin qu’ils reçoivent tous $220\\text{ V}$ et fonctionnent indépendamment les uns des autres. Les puissances s’additionnent : $P_{\\text{tot}} = \\sum P_i$ et $I_{\\text{tot}} = \\sum I_i$.",
-              "Pour réduire sa facture : remplacer les lampes à incandescence ($60\\text{ W}$) par des ampoules LED ($7\\text{ W}$, près de $9\\times$ moins énergivores !), éviter les appareils en veille et régler les climatiseurs à $25\\,^\\circ\\text{C}$."
+              "Pour réduire sa facture : remplacer les lampes à incandescence ($60\\text{ W}$) par des ampoules LED ($7\\text{ W}$, près de $9\\times$ moins énergivores !), éviter les appareils en veille et régler les climatiseurs à $25\\,{}^\\circ\\text{C}$."
             ]
           }
         ]
@@ -114395,7 +114395,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "question": "Quel rôle joue l’effet de serre NATUREL sur Terre ?",
         "options": [
           "Il est entièrement néfaste",
-          "Il maintient une température moyenne vivable ($+15\\,^\\circ\\text{C}$ au lieu de $-18\\,^\\circ\\text{C}$)",
+          "Il maintient une température moyenne vivable ($+15\\,{}^\\circ\\text{C}$ au lieu de $-18\\,{}^\\circ\\text{C}$)",
           "Il détruit la couche d’ozone",
           "Il provoque les pluies acides"
         ],
@@ -122572,7 +122572,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 6,
         "type": "Sujet_Examen",
         "titre": "Type BAC S2 — Exploitation de documents : analyse de LCR et IRMf",
-        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nDurant la saison sèche au Sénégal, un lycéen présente fièvre à $39{,}8\\,^\\circ\\text{C}$, maux de tête violents et raideur de la nuque. La ponction lombaire révèle un LCR trouble contenant $1800\\text{ polynucléaires/mm}^3$ (normale $< 5$), une glycorachie à $0{,}15\\text{ g/L}$ (normale $0{,}6\\text{ g/L}$) et une protéinorachie à $2{,}1\\text{ g/L}$ (normale $0{,}3\\text{ g/L}$).\n1. Identifier la pathologie et justifier chacune des trois anomalies biologiques du LCR.\n2. Rappeler par quel moyen de santé publique on prévient les épidémies de cette maladie en Afrique de l'Ouest.",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nDurant la saison sèche au Sénégal, un lycéen présente fièvre à $39{,}8\\,{}^\\circ\\text{C}$, maux de tête violents et raideur de la nuque. La ponction lombaire révèle un LCR trouble contenant $1800\\text{ polynucléaires/mm}^3$ (normale $< 5$), une glycorachie à $0{,}15\\text{ g/L}$ (normale $0{,}6\\text{ g/L}$) et une protéinorachie à $2{,}1\\text{ g/L}$ (normale $0{,}3\\text{ g/L}$).\n1. Identifier la pathologie et justifier chacune des trois anomalies biologiques du LCR.\n2. Rappeler par quel moyen de santé publique on prévient les épidémies de cette maladie en Afrique de l'Ouest.",
         "corrige_etapes": [
           "1. Il s'agit d'une méningite bactérienne aiguë. L'aspect trouble et les $1800\\text{ polynucléaires/mm}^3$ traduisent une réaction inflammatoire immunitaire intense dans les méninges ; la chute du glucose ($0{,}15\\text{ g/L}$) résulte de sa consommation par les bactéries et leucocytes ; la hausse des protéines ($2{,}1\\text{ g/L}$) traduit l'altération inflammatoire de la barrière hémato-encéphalique.",
           "2. La prévention repose sur la vaccination contre les méningocoques et pneumocoques, complétée par le diagnostic précoce et l'antibiothérapie d'urgence."
@@ -124036,13 +124036,13 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "La **conductibilité** propage le potentiel d'action sans diminution d'amplitude (**conduction sans décrément**). Elle exige l'intégrité anatomique du nerf, une température physiologique, du dioxygène et l'absence d'anesthésiques locaux (comme la **lidocaïne** ou l'**éther** qui bloquent réversiblement les canaux $Na^+$).",
               "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques.",
-              "L’expérience de ligature, de refroidissement local ($0\\,^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
+              "L’expérience de ligature, de refroidissement local ($0\\,{}^\\circ\\text{C}$) ou d’application d’éther/chloroforme sur un nerf sciatique de grenouille bloque immédiatement la conduction : elle démontre que la conductibilité est un **phénomène physiologique actif** exigeant l’intégrité anatomique de la fibre, une oxygénation suffisante et une température optimale. In vitro, une stimulation portée au milieu d’un axone déclenche une propagation dans les **deux sens** (**conductibilité indifférente**), alors que dans l’organisme entier le sens est imposé par les récepteurs et la **polarisation unidirectionnelle des synapses**."
             ],
             "encadres_svt": [
               {
                 "type": "attention",
                 "titre": "ANESTHÉSIE LOCALE ET CONDUCTION",
-                "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
+                "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,{}^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
               }
             ]
           }
@@ -124096,11 +124096,11 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 4,
         "type": "Approfondissement",
         "titre": "Conditions de la conductibilité et action de l'éther",
-        "enonce": "Sur une préparation nerf sciatique – muscle gastrocnémien de grenouille, on dispose un coton imbibé d'éther au milieu du nerf, entre les électrodes stimulatrices $S$ (en amont) et le muscle $M$ (en aval).\n1. Après 2 minutes, la stimulation en $S$ ne déclenche plus la contraction du muscle $M$. En revanche, une stimulation portée entre le coton et le muscle déclenche la contraction. Interpréter.\n2. On retire le coton et on rince le nerf au liquide de Ringer. Après 5 minutes, la stimulation en $S$ provoque de nouveau la contraction. Que démontre cette observation ?\n3. Que se passerait-il si l'on remplaçait le coton d'éther par une goutte d'eau à $60\\,^\\circ\\text{C}$ ?",
+        "enonce": "Sur une préparation nerf sciatique – muscle gastrocnémien de grenouille, on dispose un coton imbibé d'éther au milieu du nerf, entre les électrodes stimulatrices $S$ (en amont) et le muscle $M$ (en aval).\n1. Après 2 minutes, la stimulation en $S$ ne déclenche plus la contraction du muscle $M$. En revanche, une stimulation portée entre le coton et le muscle déclenche la contraction. Interpréter.\n2. On retire le coton et on rince le nerf au liquide de Ringer. Après 5 minutes, la stimulation en $S$ provoque de nouveau la contraction. Que démontre cette observation ?\n3. Que se passerait-il si l'on remplaçait le coton d'éther par une goutte d'eau à $60\\,{}^\\circ\\text{C}$ ?",
         "corrige_etapes": [
           "1. L'éther bloque localement la conductibilité du nerf (fermeture des canaux $Na^+$) : le PA né en $S$ est arrêté au niveau du coton et n'atteint pas le muscle. La partie aval du nerf et le muscle restent excitables et intacts.",
           "2. La reprise complète de la conduction après rinçage prouve que l'action de l'éther est réversible (anesthésique local qui ne détruit pas la structure du nerf).",
-          "3. Une eau à $60\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires (canaux ioniques) : la perte de conductibilité serait définitive même après refroidissement."
+          "3. Une eau à $60\\,{}^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires (canaux ioniques) : la perte de conductibilité serait définitive même après refroidissement."
         ],
         "necessite_schema": false
       },
@@ -125076,8 +125076,8 @@ export const GENERATED_CHAPTERS_RAW = [
             "numero": "A",
             "titre": "Myéline, diamètre axonal et température",
             "contenu": [
-              "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,^\\circ\\text{C}$).",
-              "Trois facteurs principaux conditionnent la vitesse de conduction d’une fibre nerveuse : (1) la **myélinisation** (à diamètre égal, une fibre myélinisée conduit beaucoup plus vite qu’une fibre amyélinique) ; (2) le **diamètre de l’axone** (plus le diamètre est grand, plus la résistance interne au passage des courants locaux est faible et plus la vitesse augmente — exemple célèbre de l’axone géant du calmar de $500\\,\\mu\\text{m}$) ; (3) la **température** (chez les mammifères homéothermes à $37\\,^\\circ\\text{C}$, les réactions enzymatiques et l’ouverture des canaux ioniques sont beaucoup plus rapides que chez une grenouille à $20\\,^\\circ\\text{C}$)."
+              "Trois facteurs majeurs augmentent la vitesse de conduction ($v = \\frac{\\Delta d}{\\Delta t}$) : la **présence de myéline** (conduction saltatoire), l'augmentation du **diamètre** de la fibre (diminution de la résistance électrique interne de l'axoplasme : chez les Mammifères myélinisés, $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$) et l'élévation physiologique de la **température** (les homéothermes à $37\\,{}^\\circ\\text{C}$ conduisent plus vite que les poïkilothermes à $20\\,{}^\\circ\\text{C}$).",
+              "Trois facteurs principaux conditionnent la vitesse de conduction d’une fibre nerveuse : (1) la **myélinisation** (à diamètre égal, une fibre myélinisée conduit beaucoup plus vite qu’une fibre amyélinique) ; (2) le **diamètre de l’axone** (plus le diamètre est grand, plus la résistance interne au passage des courants locaux est faible et plus la vitesse augmente — exemple célèbre de l’axone géant du calmar de $500\\,\\mu\\text{m}$) ; (3) la **température** (chez les mammifères homéothermes à $37\\,{}^\\circ\\text{C}$, les réactions enzymatiques et l’ouverture des canaux ioniques sont beaucoup plus rapides que chez une grenouille à $20\\,{}^\\circ\\text{C}$)."
             ],
             "encadres_svt": [
               {
@@ -125125,7 +125125,7 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 1,
         "type": "Application",
         "titre": "Comparaison conduction continue vs conduction saltatoire",
-        "enonce": "On considère deux fibres nerveuses d'un Mammifère à $37\\,^\\circ\\text{C}$ : la fibre A est amyélinique ($D = 1\\,\\mu\\text{m}$, $v = 1\\text{ m/s}$) et la fibre B est myélinisée ($D = 15\\,\\mu\\text{m}$, $v = 90\\text{ m/s}$).\n1. Nommer le mode de conduction de chaque fibre et schématiser le mécanisme des courants locaux dans chaque cas.\n2. Calculer le temps mis par l'influx nerveux pour parcourir $90\\text{ cm}$ sur la fibre A puis sur la fibre B.\n3. Citer deux avantages biologiques de la myélinisation.",
+        "enonce": "On considère deux fibres nerveuses d'un Mammifère à $37\\,{}^\\circ\\text{C}$ : la fibre A est amyélinique ($D = 1\\,\\mu\\text{m}$, $v = 1\\text{ m/s}$) et la fibre B est myélinisée ($D = 15\\,\\mu\\text{m}$, $v = 90\\text{ m/s}$).\n1. Nommer le mode de conduction de chaque fibre et schématiser le mécanisme des courants locaux dans chaque cas.\n2. Calculer le temps mis par l'influx nerveux pour parcourir $90\\text{ cm}$ sur la fibre A puis sur la fibre B.\n3. Citer deux avantages biologiques de la myélinisation.",
         "corrige_etapes": [
           "1. Fibre A : conduction continue (de proche en proche par courants locaux sur toute la membrane). Fibre B : conduction saltatoire (les courants locaux sautent d'un nœud de Ranvier au suivant grâce à l'isolation lipidique de la myéline).",
           "2. Distance $d = 90\\text{ cm} = 0{,}90\\text{ m}$. Fibre A : $t_A = \\frac{0{,}90}{1} = 0{,}90\\text{ s} = 900\\text{ ms}$. Fibre B : $t_B = \\frac{0{,}90}{90} = 0{,}010\\text{ s} = 10\\text{ ms}$.",
@@ -125149,9 +125149,9 @@ export const GENERATED_CHAPTERS_RAW = [
         "numero": 3,
         "type": "Approfondissement",
         "titre": "Influence de la température, du diamètre et de la myéline",
-        "enonce": "Le tableau suivant donne les vitesses de conduction de quatre fibres nerveuses :\n- Fibre 1 (calmar) : amyélinique, $D = 500\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 25\\text{ m/s}$.\n- Fibre 2 (calmar) : amyélinique, $D = 125\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 12{,}5\\text{ m/s}$.\n- Fibre 3 (grenouille) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 30\\text{ m/s}$.\n- Fibre 4 (chat) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 37\\,^\\circ\\text{C}$, $v = 72\\text{ m/s}$.\n1. Par des comparaisons deux à deux judicieusement choisies, mettre en évidence l'influence du diamètre, de la myéline et de la température sur la vitesse de conduction.\n2. Expliquer physiquement pourquoi un grand diamètre accélère la conduction.",
+        "enonce": "Le tableau suivant donne les vitesses de conduction de quatre fibres nerveuses :\n- Fibre 1 (calmar) : amyélinique, $D = 500\\,\\mu\\text{m}$, $T = 20\\,{}^\\circ\\text{C}$, $v = 25\\text{ m/s}$.\n- Fibre 2 (calmar) : amyélinique, $D = 125\\,\\mu\\text{m}$, $T = 20\\,{}^\\circ\\text{C}$, $v = 12{,}5\\text{ m/s}$.\n- Fibre 3 (grenouille) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 20\\,{}^\\circ\\text{C}$, $v = 30\\text{ m/s}$.\n- Fibre 4 (chat) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 37\\,{}^\\circ\\text{C}$, $v = 72\\text{ m/s}$.\n1. Par des comparaisons deux à deux judicieusement choisies, mettre en évidence l'influence du diamètre, de la myéline et de la température sur la vitesse de conduction.\n2. Expliquer physiquement pourquoi un grand diamètre accélère la conduction.",
         "corrige_etapes": [
-          "1. Effet du diamètre : comparaison Fibre 1 vs Fibre 2 (toutes deux amyéliniques à $20\\,^\\circ\\text{C}$) → quand $D$ passe de $125$ à $500\\,\\mu\\text{m}$, $v$ double ($12{,}5 \\to 25\\text{ m/s}$). Effet de la myéline : comparaison Fibre 1 vs Fibre 3 (même température $20\\,^\\circ\\text{C}$) → la fibre myélinisée de $12\\,\\mu\\text{m}$ conduit plus vite ($30\\text{ m/s}$) que la fibre amyélinique 40 fois plus grosse ($25\\text{ m/s}$). Effet de la température : comparaison Fibre 3 vs Fibre 4 (toutes deux myélinisées de $12\\,\\mu\\text{m}$) → de $20\\,^\\circ\\text{C}$ à $37\\,^\\circ\\text{C}$, $v$ passe de $30$ à $72\\text{ m/s}$.",
+          "1. Effet du diamètre : comparaison Fibre 1 vs Fibre 2 (toutes deux amyéliniques à $20\\,{}^\\circ\\text{C}$) → quand $D$ passe de $125$ à $500\\,\\mu\\text{m}$, $v$ double ($12{,}5 \\to 25\\text{ m/s}$). Effet de la myéline : comparaison Fibre 1 vs Fibre 3 (même température $20\\,{}^\\circ\\text{C}$) → la fibre myélinisée de $12\\,\\mu\\text{m}$ conduit plus vite ($30\\text{ m/s}$) que la fibre amyélinique 40 fois plus grosse ($25\\text{ m/s}$). Effet de la température : comparaison Fibre 3 vs Fibre 4 (toutes deux myélinisées de $12\\,\\mu\\text{m}$) → de $20\\,{}^\\circ\\text{C}$ à $37\\,{}^\\circ\\text{C}$, $v$ passe de $30$ à $72\\text{ m/s}$.",
           "2. Un diamètre axonal plus grand diminue la résistance électrique interne de l'axoplasme, ce qui facilite la propagation à plus grande distance des courants locaux et accélère la dépolarisation des zones aval."
         ],
         "necessite_schema": false
@@ -125249,7 +125249,7 @@ export const GENERATED_CHAPTERS_RAW = [
           "Aucune ne conduit"
         ],
         "correctIndex": 1,
-        "explanation": "Une température de $37\\,^\\circ\\text{C}$ accélère l'ouverture des canaux voltage-dépendants par rapport à $20\\,^\\circ\\text{C}$."
+        "explanation": "Une température de $37\\,{}^\\circ\\text{C}$ accélère l'ouverture des canaux voltage-dépendants par rapport à $20\\,{}^\\circ\\text{C}$."
       },
       {
         "question": "Un PA est enregistré à d1 = 2 cm (t1 = 1,0 ms) puis à d2 = 10 cm (t2 = 3,0 ms). Quelle est sa vitesse de conduction ?",
@@ -128235,7 +128235,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "Un cœur de grenouille ou de Mammifère isolé de tout nerf et perfusé avec un liquide physiologique oxygéné à bonne température continue de battre spontanément : l'automatisme cardiaque est **myogénique** (il naît dans le cœur lui-même, sans besoin du système nerveux).",
               "Les **ligatures de Stannius** chez la grenouille (ou la destruction sélective chez les Mammifères) localisent l'origine de ce rythme : en séparant le sinus veineux (équivalent du **nœud sinusal**) du reste du cœur, le sinus continue de battre à sa fréquence rapide normale, tandis que les oreillettes et le ventricule s'arrêtent puis reprennent à un rythme nettement plus lent.",
-              "Les expériences classiques des **ligatures de Stannius** chez la grenouille localisent précisément le centre de l’automatisme cardiaque : la **1re ligature** (entre le sinus veineux et l’oreillette droite) arrête les oreillettes et le ventricule tandis que le sinus veineux continue de battre normalement ; la **2e ligature** (entre oreillettes et ventricule) réveille le ventricule qui reprend un rythme plus lent (automatisme ventriculaire secondaire). Chez les mammifères, un cœur isolé perfusé par du liquide de Ringer oxygéné à $37\\,^\\circ\\text{C}$ continue de battre spontanément pendant des heures, démontrant le caractère **myogénique** de l’automatisme."
+              "Les expériences classiques des **ligatures de Stannius** chez la grenouille localisent précisément le centre de l’automatisme cardiaque : la **1re ligature** (entre le sinus veineux et l’oreillette droite) arrête les oreillettes et le ventricule tandis que le sinus veineux continue de battre normalement ; la **2e ligature** (entre oreillettes et ventricule) réveille le ventricule qui reprend un rythme plus lent (automatisme ventriculaire secondaire). Chez les mammifères, un cœur isolé perfusé par du liquide de Ringer oxygéné à $37\\,{}^\\circ\\text{C}$ continue de battre spontanément pendant des heures, démontrant le caractère **myogénique** de l’automatisme."
             ]
           }
         ]
@@ -129739,7 +129739,7 @@ export const GENERATED_CHAPTERS_RAW = [
             "contenu": [
               "Toute régulation homéostasique fonctionne par **rétrocontrôle négatif** : un **capteur** détecte un écart par rapport à la valeur consigne, un **centre intégrateur** émet un message nerveux ou hormonal vers des **effecteurs** qui corrigent l'écart en sens inverse.",
               "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin).",
-              "L’**homéostasie** (terme introduit par Walter Cannon) désigne la capacité de l’organisme à maintenir constantes les grandeurs physico-chimiques de son milieu intérieur (pH $\\approx 7{,}4$, glycémie $\\approx 1\\,\\text{g/L}$, pression osmotique $\\approx 300\\,\\text{mOsm/L}$, natrémie, température $37\\,^\\circ\\text{C}$) malgré les fluctuations du milieu extérieur. Toute régulation homéostatique fonctionne selon une **boucle de rétrocontrôle négatif** comportant quatre maillons : un **détecteur** (capteur de l’écart par rapport à la valeur de consigne), un **centre intégrateur**, une **voie de commande** (nerveuse ou hormonale) et un **effecteur** qui corrige la perturbation.",
+              "L’**homéostasie** (terme introduit par Walter Cannon) désigne la capacité de l’organisme à maintenir constantes les grandeurs physico-chimiques de son milieu intérieur (pH $\\approx 7{,}4$, glycémie $\\approx 1\\,\\text{g/L}$, pression osmotique $\\approx 300\\,\\text{mOsm/L}$, natrémie, température $37\\,{}^\\circ\\text{C}$) malgré les fluctuations du milieu extérieur. Toute régulation homéostatique fonctionne selon une **boucle de rétrocontrôle négatif** comportant quatre maillons : un **détecteur** (capteur de l’écart par rapport à la valeur de consigne), un **centre intégrateur**, une **voie de commande** (nerveuse ou hormonale) et un **effecteur** qui corrige la perturbation.",
               "Le **rein** (environ $1$ million de **néphrons** par rein) est l’effecteur principal de l’équilibre hydrominéral et de l’excrétion des déchets azotés. La formation de l’urine définitive s’effectue en trois temps : (1) la **filtration glomérulaire** (ultrafiltration non sélective du plasma sauf grosses protéines, formant $\\approx 180\\,\\text{L/jour}$ d’urine primitive) ; (2) la **réabsorption tubulaire** ($99\\,\\%$ de l’eau, $100\\,\\%$ du glucose sous le seuil de $1{,}8\\,\\text{g/L}$, et réabsorption modulée des ions $Na^+$) ; (3) la **sécrétion tubulaire** active de substances toxiques ($NH_4^+$, $H^+$, médicaments), produisant environ $1{,}5\\,\\text{L/jour}$ d’urine définitive."
             ],
             "schema_ids": [

@@ -40,4 +40,34 @@ describe('activateMonerizPass', () => {
     expect(data.currentPeriodStart).toEqual(currentEnd);
     expect(data.currentPeriodEnd.getTime()).toBe(currentEnd.getTime() + 30 * DAY_MS);
   });
+
+  it('uses the duration frozen on the subscription, not the current plan table', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({ durationDays: 45 } as never);
+    await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(45 * DAY_MS);
+  });
+
+  it('falls back to the plan duration for an old row without a frozen duration', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({ durationDays: null } as never);
+    await activateMonerizPass(prismaMock as never, { ...SUB, plan: 'QUARTERLY' }, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(90 * DAY_MS);
+  });
+
+  it('ignores an invalid frozen duration (zero or negative)', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({ durationDays: 0 } as never);
+    await activateMonerizPass(prismaMock as never, SUB, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(30 * DAY_MS);
+  });
 });

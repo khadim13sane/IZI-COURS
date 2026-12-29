@@ -9,6 +9,7 @@ import {
   getPassRenewalInfo,
   formatPassDate,
   startPassCheckout,
+  fetchPassPlans,
   passCheckoutMessage,
   refreshActiveSubscription
 } from '../lib/cloud.js';
@@ -122,11 +123,13 @@ export function bindPassView(container) {
   const unitEl = container.querySelector('#pass-price-unit');
   const feedback = container.querySelector('#pass-feedback');
   const payBtn = container.querySelector('#pass-pay-btn');
-  let selected = PASS_PLANS[0];
+  // Copie locale : les prix lus sur le serveur la mettent à jour sans toucher aux valeurs par défaut.
+  const plans = PASS_PLANS.map((p) => ({ ...p }));
+  let selected = plans[0];
 
   container.querySelectorAll('.pass-period').forEach((btn) => {
     btn.addEventListener('click', () => {
-      selected = PASS_PLANS.find((p) => p.id === btn.dataset.plan) || PASS_PLANS[0];
+      selected = plans.find((p) => p.id === btn.dataset.plan) || plans[0];
       if (priceEl) priceEl.textContent = `${selected.price} F`;
       if (unitEl) unitEl.textContent = `/ ${selected.unit}`;
       container.querySelectorAll('.pass-period').forEach((b) => {
@@ -136,6 +139,48 @@ export function bindPassView(container) {
       });
     });
   });
+
+  // Les prix affichés viennent du serveur (celui-ci refacture toujours le prix en base).
+  fetchPassPlans()
+    .then((served) => {
+      if (!served || !container.isConnected) return;
+      const byId = new Map(served.map((p) => [String(p.id).toLowerCase(), p]));
+      container.querySelectorAll('.pass-period').forEach((btn) => {
+        const plan = plans.find((p) => p.id === btn.dataset.plan);
+        const live = byId.get(btn.dataset.plan);
+        if (!plan) return;
+        if (!live) {
+          btn.hidden = true;
+          plan.unavailable = true;
+          return;
+        }
+        plan.price = Number(live.priceFcfa).toLocaleString('fr-FR').replace(/[\u202f\u00a0]/g, ' ');
+        plan.tag = live.badge || '';
+        btn.dataset.price = plan.price;
+        const priceSpan = btn.querySelector('.pass-period-price');
+        if (priceSpan) priceSpan.textContent = `${plan.price} F`;
+        let tagSpan = btn.querySelector('.pass-period-tag');
+        if (plan.tag && !tagSpan) {
+          tagSpan = document.createElement('span');
+          tagSpan.className = 'pass-period-tag';
+          btn.appendChild(tagSpan);
+        }
+        if (tagSpan) {
+          tagSpan.textContent = plan.tag;
+          tagSpan.hidden = !plan.tag;
+        }
+      });
+      if (selected.unavailable) {
+        selected = plans.find((p) => !p.unavailable) || selected;
+        container.querySelectorAll('.pass-period').forEach((b) => {
+          const on = b.dataset.plan === selected.id;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      if (priceEl) priceEl.textContent = `${selected.price} F`;
+    })
+    .catch(() => null);
 
   payBtn?.addEventListener('click', async () => {
     if (!getCurrentUser()) {

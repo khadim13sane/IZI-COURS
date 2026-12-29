@@ -21,7 +21,7 @@
   ],
   "diagnostic_quiz": [
     {
-      "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
+      "question": "Lors du dosage d’un acide FAIBLE par une base FORTE à $25\\,{}^\\circ\\text{C}$, le $\\text{pH}$ à l’équivalence $\\text{pH}_E$ est :",
       "options": [
         "Inférieur à $7$",
         "Égal à $7$",
@@ -111,7 +111,7 @@
             "headers": [
               "Type de dosage",
               "Points d’inflexion",
-              "$\\text{pH}_E$ à $25\\,^\\circ\\text{C}$",
+              "$\\text{pH}_E$ à $25\\,{}^\\circ\\text{C}$",
               "Indicateur coloré adapté"
             ],
             "rows": [
@@ -407,7 +407,7 @@
       "options": [
         "Oui",
         "Non, jamais (il faut obligatoirement un couple acide/base FAIBLE)",
-        "Seulement à $0\\,^\\circ\\text{C}$",
+        "Seulement à $0\\,{}^\\circ\\text{C}$",
         "Seulement si $V_a = 2 V_b$"
       ],
       "correctIndex": 1,
