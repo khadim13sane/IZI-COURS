@@ -527,8 +527,14 @@ function adminQuery(params) {
 }
 
 /** Comptes, du plus récent au plus ancien. `cursor` vient du `nextCursor` précédent. */
-export async function fetchAdminUsers({ cursor, q } = {}) {
-  return adminResult(await apiFetch(`/api/admin/users${adminQuery({ cursor, q: String(q || '').trim().slice(0, 100) })}`));
+export async function fetchAdminUsers({ cursor, q, classId, series, pass, since, status } = {}) {
+  const query = adminQuery({ cursor, q: String(q || '').trim().slice(0, 100), classId, series: String(series || '').trim().slice(0, 100), pass, since, status });
+  return adminResult(await apiFetch(`/api/admin/users${query}`));
+}
+
+/** Fiche d'un élève : profil, activité et paiements. */
+export async function fetchAdminUser(id) {
+  return adminResult(await apiFetch(`/api/admin/users/${encodeURIComponent(id)}`));
 }
 
 /** status : 'ACTIVE' | 'SUSPENDED'. */

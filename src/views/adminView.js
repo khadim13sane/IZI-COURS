@@ -5,6 +5,7 @@ import {
   isCloudAdmin,
   getCurrentUser,
   fetchAdminUsers,
+  fetchAdminUser,
   setAdminUserStatus,
   setAdminUserRole,
   fetchAdminSubscriptions,
@@ -25,6 +26,10 @@ let editingLessonId = '';
 // Onglets servis par izikit (données en ligne, pas dans le store local).
 const REMOTE_TABS = new Set(['students', 'passes', 'pricing', 'emails']);
 let adminUserQuery = '';
+let adminUserFilters = { classId: '', series: '', pass: '', since: '', status: '' };
+const CLASS_FILTERS = [['6eme', '6ème'], ['5eme', '5ème'], ['4eme', '4ème'], ['3eme', '3ème'], ['seconde', 'Seconde'], ['premiere', 'Première'], ['terminale', 'Terminale']];
+const PASS_STATE_FILTERS = [['active', 'Pass actif'], ['free', 'Gratuit'], ['expired', 'Expiré']];
+const SINCE_FILTERS = [['7', '7 derniers jours'], ['30', '30 derniers jours']];
 let adminPassStatus = '';
 let remoteItems = [];
 let remoteCursor = null;
@@ -434,6 +439,70 @@ const MIN_MANUAL_REASON = 10;
 const EMAIL_STATUS_LABELS = { PENDING: 'En attente', SENT: 'Envoyé', FAILED: 'Échec', DEAD: 'Abandonné' };
 const ROLE_LABELS = { USER: 'Élève', ADMIN: 'Admin', SUPERADMIN: 'Super-admin' };
 
+function filterSelect(key, label, options) {
+  return `<label>${label}
+    <select class="select" data-user-filter="${key}" style="max-width:170px;">
+      <option value="">Tous</option>
+      ${options.map(([value, text]) => `<option value="${value}" ${adminUserFilters[key] === value ? 'selected' : ''}>${text}</option>`).join('')}
+    </select></label>`;
+}
+
+function passStateCell(u) {
+  if (u.status === 'SUSPENDED') return '<span class="badge badge-coral">Suspendu</span>';
+  if (u.passState === 'active') return `<span class="badge badge-success">Pass actif</span><br><span class="muted" style="font-size:0.8rem;">jusqu’au ${formatAdminDate(u.passUntil)}</span>`;
+  if (u.passState === 'expired') return '<span class="badge badge-indigo">Expiré</span>';
+  return '<span class="badge">Gratuit</span>';
+}
+
+function renderStudentFiche(data) {
+  const { user, profile, activity, payments } = data;
+  const a = activity || {};
+  const line = (label, value) => `<li><strong>${escapeHtml(label)}</strong> : ${escapeHtml(String(value ?? '—'))}</li>`;
+  const pays = (payments || []).length
+    ? `<table class="data-table"><thead><tr><th>Formule</th><th>Montant</th><th>Statut</th><th>Date</th></tr></thead><tbody>${payments
+        .map((p) => `<tr><td>${escapeHtml(p.plan || '—')}</td><td>${Number(p.amountFcfa || 0).toLocaleString('fr-FR')} F</td><td>${escapeHtml(PASS_STATUS_LABELS[p.status] || p.status)}${p.paid ? '' : ' (hors paiement)'}</td><td>${formatAdminDate(p.createdAt)}</td></tr>`)
+        .join('')}</tbody></table>`
+    : '<p class="muted">Aucun paiement.</p>';
+  return `<div class="stack-sm">
+    <h3 id="admin-fiche-title" style="margin:0;">${escapeHtml(displayName(user))}</h3>
+    <p class="muted" style="margin:0;">${escapeHtml(user.email || '')}</p>
+    <ul style="list-style:none;padding:0;margin:0;" class="stack-sm">
+      ${line('Classe', profile?.classId)}${line('Série', profile?.seriesLabel)}${line('École', profile?.school || '—')}${line('Objectif', profile?.examGoal || '—')}${line('XP', profile?.xp ?? 0)}
+    </ul>
+    <h4 style="margin:0.5rem 0 0;">Activité</h4>
+    <ul style="list-style:none;padding:0;margin:0;" class="stack-sm">
+      ${line('Leçons terminées', a.lessonsCompleted ?? 0)}${line('TD commencés', a.tdStarted ?? 0)}${line('Exercices de TD faits', a.tdExercisesDone ?? 0)}${line('Annales débloquées', a.annalesUnlocked ?? 0)}${line('Examens blancs', a.mockExams ?? 0)}${line('Messages à l’assistant (30 jours)', a.aiMessages30d ?? 0)}
+    </ul>
+    <h4 style="margin:0.5rem 0 0;">Paiements</h4>
+    <div class="table-wrap">${pays}</div>
+    <div class="cluster"><button type="button" class="btn btn-outline btn-sm" data-fiche-close>Fermer</button></div>
+  </div>`;
+}
+
+async function openStudentFiche(container, id) {
+  container.querySelector('#admin-fiche')?.remove();
+  const overlay = document.createElement('div');
+  overlay.id = 'admin-fiche';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-labelledby', 'admin-fiche-title');
+  overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;justify-content:flex-end;z-index:60;';
+  overlay.innerHTML = '<div class="card" style="width:min(460px,100%);height:100%;overflow:auto;border-radius:0;" id="admin-fiche-body"><p class="muted" id="admin-fiche-title">Chargement...</p></div>';
+  const close = () => overlay.remove();
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay || (e.target instanceof Element && e.target.closest('[data-fiche-close]'))) close();
+  });
+  overlay.addEventListener('keydown', (e) => e.key === 'Escape' && close());
+  container.appendChild(overlay);
+  const res = await fetchAdminUser(id);
+  const body = overlay.querySelector('#admin-fiche-body');
+  if (!body) return;
+  body.innerHTML = res.ok
+    ? renderStudentFiche(res.data)
+    : `<p class="muted">${escapeHtml(adminErrorMessage(res))}</p><button type="button" class="btn btn-outline btn-sm" data-fiche-close>Fermer</button>`;
+  body.querySelector('[data-fiche-close]')?.focus();
+}
+
 function renderRemoteTabShell() {
   let toolbar = '';
   if (activeAdminTab === 'students') {
@@ -441,7 +510,14 @@ function renderRemoteTabShell() {
       <form id="admin-users-search" class="cluster" role="search" style="margin-bottom:0.75rem;">
         <input id="admin-users-q" class="input" type="search" placeholder="Rechercher par email ou nom..." value="${escapeHtml(adminUserQuery)}" style="flex:1;min-width:200px;" />
         <button type="submit" class="btn btn-primary btn-sm">Rechercher</button>
-      </form>`;
+      </form>
+      <div class="cluster" id="admin-users-filters" style="margin-bottom:0.75rem;">
+        ${filterSelect('classId', 'Classe', CLASS_FILTERS)}
+        <label>Série <input class="input" data-user-filter="series" type="text" maxlength="100" placeholder="ex. Terminale S2" value="${escapeHtml(adminUserFilters.series)}" style="max-width:160px;" /></label>
+        ${filterSelect('pass', 'Pass', PASS_STATE_FILTERS)}
+        ${filterSelect('status', 'Compte', [['SUSPENDED', 'Suspendu'], ['ACTIVE', 'Actif']])}
+        ${filterSelect('since', 'Inscription', SINCE_FILTERS)}
+      </div>`;
   } else if (activeAdminTab === 'passes') {
     toolbar = `
       <div class="cluster" style="margin-bottom:0.75rem;">
@@ -483,15 +559,17 @@ function renderUsersTable(items) {
       return `<tr>
         <td>${escapeHtml(displayName(u))}</td>
         <td>${escapeHtml(u.email || '—')}</td>
+        <td>${escapeHtml(u.classId || '—')}</td>
+        <td>${escapeHtml(u.seriesLabel || '—')}</td>
         <td>${roleCell}</td>
-        <td><span class="badge ${u.status === 'SUSPENDED' ? 'badge-coral' : 'badge-success'}">${escapeHtml(USER_STATUS_LABELS[u.status] || u.status || '—')}</span></td>
+        <td>${passStateCell(u)}</td>
         <td>${formatAdminDate(u.createdAt)}</td>
-        <td>${statusBtn}</td>
+        <td><button type="button" class="btn btn-outline btn-sm" data-user-fiche="${escapeHtml(u.id)}">Fiche</button> ${statusBtn}</td>
       </tr>`;
     })
     .join('');
   return `<div class="table-wrap"><table class="data-table">
-    <thead><tr><th>Nom</th><th>Email</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Action</th></tr></thead>
+    <thead><tr><th>Nom</th><th>Email</th><th>Classe</th><th>Série</th><th>Rôle</th><th>Statut</th><th>Inscrit le</th><th>Actions</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
@@ -589,7 +667,7 @@ function renderEmailsTable(items) {
 }
 
 function fetchRemotePage(cursor) {
-  if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery });
+  if (activeAdminTab === 'students') return fetchAdminUsers({ cursor, q: adminUserQuery, ...adminUserFilters });
   if (activeAdminTab === 'passes') return fetchAdminSubscriptions({ cursor, status: adminPassStatus });
   return fetchAdminEmailQueue({ cursor });
 }
@@ -639,6 +717,12 @@ function bindRemoteAdminPanel(container) {
     adminUserQuery = String(container.querySelector('#admin-users-q')?.value || '').trim();
     loadRemotePanel(container);
   });
+  container.querySelectorAll('[data-user-filter]').forEach((el) => {
+    el.addEventListener('change', () => {
+      adminUserFilters[el.dataset.userFilter] = String(el.value || '').trim();
+      loadRemotePanel(container);
+    });
+  });
   container.querySelector('#admin-pass-status')?.addEventListener('change', (e) => {
     adminPassStatus = e.target.value;
     loadRemotePanel(container);
@@ -650,6 +734,11 @@ function bindRemoteAdminPanel(container) {
     if (target.closest('#admin-remote-more')) {
       target.closest('#admin-remote-more').disabled = true;
       loadRemotePanel(container, { append: true });
+      return;
+    }
+    const ficheBtn = target.closest('[data-user-fiche]');
+    if (ficheBtn) {
+      openStudentFiche(container, ficheBtn.dataset.userFiche);
       return;
     }
     const statusBtn = target.closest('[data-user-status]');
