@@ -27,7 +27,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_URL = (process.env.SITE_URL || 'https://daradjisn.com').replace(/\/$/, '');
 const OUT = path.join(ROOT, 'cours');
 const SITE_NAME = 'DaradjiSN';
-const OG_IMAGE = `${SITE_URL}/assets/icone-512.png`;
+const OG_IMAGE = `${SITE_URL}/assets/og-image.png`; // 1200x630
 
 const { INITIAL_CLASSES, INITIAL_SUBJECTS } = await import(pathToFileURL(path.join(ROOT, 'src/data/curriculum.js')));
 const { INITIAL_LESSONS } = await import(pathToFileURL(path.join(ROOT, 'src/data/lessons.js')));
@@ -107,7 +107,10 @@ function page({ title, description, canonical, h1, lead, body, breadcrumb, extra
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${esc(canonical)}" />
 <meta property="og:image" content="${OG_IMAGE}" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="DaradjiSN : réussis ton BFEM et ton Bac au Sénégal" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${esc(title)}" />
 <meta name="twitter:description" content="${esc(description)}" />
 <meta name="twitter:image" content="${OG_IMAGE}" />
