@@ -118,6 +118,7 @@ export function renderDashboardView(store) {
   const mission = pickMission(store, cls.id, subjects);
   const weakest = [...subjectStats].sort((a, b) => a.percent - b.percent)[0];
   const rows = activityRows(store);
+  const fullName = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || firstName;
 
   const examName = countdown?.examName === 'BAC' ? 'Baccalauréat' : 'BFEM';
   const years = ANNALES_PAPERS.filter((p) => p.exam === examName)
@@ -215,9 +216,17 @@ export function renderDashboardView(store) {
                 ? `<section class="dash-pass dash-pass--on"><h3>Pass Daradji actif</h3><p>${renewal.expiresAt ? `Valable jusqu’au ${escapeHtml(formatPassDate(renewal.expiresAt))}.` : 'Tous les corrigés sont débloqués.'}</p></section>`
                 : `<section class="dash-pass"><h3>Débloque tous les corrigés</h3><p>Annales, corrections pas à pas, assistant IA.</p><a class="dash-btn dash-btn--primary dash-btn--block" href="#/tarifs">Voir le Pass Daradji</a></section>`
             }
+            ${
+              countdown
+                ? `<section class="dash-exam"><span>Examen visé</span><strong>${escapeHtml(countdown.examName)}</strong><b>${countdown.daysLeft}</b><span>jours restants</span></section>`
+                : ''
+            }
+            <div class="dash-profile">
+              <span class="dash-avatar" aria-hidden="true">${escapeHtml((firstName || '?').charAt(0).toUpperCase())}</span>
+              <span><strong>${escapeHtml(fullName)}</strong><small>${escapeHtml(cls.name)}</small></span>
+            </div>
           </aside>
         </div>
-        <p class="dash-foot"><a href="#/compte?vue=parametres">Réglages du compte</a></p>
       </div>
     </div>`;
 }
