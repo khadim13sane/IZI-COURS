@@ -570,6 +570,25 @@
   height: 20px;
 }
 
+/* Paysage sur téléphone (écran bas) : barre du bas compacte, icône à côté du libellé,
+   pour laisser plus de place au contenu. */
+@media (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --bottom-nav-height: 48px;
+  }
+
+  .mobile-nav-item {
+    flex-direction: row;
+    gap: 0.4rem;
+    min-height: 44px;
+    padding: 0 0.25rem;
+  }
+
+  .mobile-nav-item.is-active::before {
+    width: 24px;
+  }
+}
+
 /* Logo officiel DaradjiSN (« Les paliers ») — 4 barres SVG formant un D + Texte HTML/CSS net & contrasté */
 .brand-logo-lockup {
   display: inline-flex;

@@ -18,3 +18,12 @@ describe('cibles tactiles (écrans tactiles)', () => {
     expect((view.match(/class="table-link"/g) ?? []).length).toBe(2);
   });
 });
+
+describe('paysage sur téléphone', () => {
+  it('la barre du bas se compacte quand l’écran est bas', () => {
+    const css = read('styles/layout.css');
+    const block = css.split('@media (orientation: landscape) and (max-height: 500px)')[1] ?? '';
+    expect(block).toMatch(/--bottom-nav-height:\s*48px/);
+    expect(block).toMatch(/\.mobile-nav-item\s*\{[^}]*flex-direction:\s*row/);
+  });
+});
