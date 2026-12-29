@@ -23,3 +23,6 @@ next-env.d.ts
 .claude/worktrees/
 .claude/skills/ui-ux-pro-max/scripts/__pycache__/
 node-compile-cache/
+
+# Brouillons des plans et journaux d'exécution de Claude (superpowers)
+.superpowers/
