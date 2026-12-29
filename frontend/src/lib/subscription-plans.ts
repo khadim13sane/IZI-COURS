@@ -45,3 +45,13 @@ export function isPlanId(value: string): value is PlanId {
 export function planDays(plan: string): number {
   return isPlanId(plan) ? PLANS[plan].days : 30;
 }
+
+/**
+ * Durée à appliquer à l'activation : celle figée sur la souscription quand elle existe
+ * (entier positif), sinon celle de la formule (anciennes lignes).
+ */
+export function frozenDays(durationDays: number | null | undefined, plan: string): number {
+  return Number.isInteger(durationDays) && (durationDays as number) > 0
+    ? (durationDays as number)
+    : planDays(plan);
+}

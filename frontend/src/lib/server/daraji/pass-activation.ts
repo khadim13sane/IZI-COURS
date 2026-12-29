@@ -4,7 +4,7 @@
 import 'server-only';
 import type { Prisma, PrismaClient } from '@prisma/client';
 import { createNotification } from '@/lib/server/notifications';
-import { PLANS, isPlanId, planDays } from '@/lib/subscription-plans';
+import { PLANS, frozenDays, isPlanId } from '@/lib/subscription-plans';
 import { log } from '@/lib/server/observability/log';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -39,7 +39,15 @@ export async function passPeriod(
     select: { currentPeriodEnd: true },
   });
   const start = current ? current.currentPeriodEnd : now;
-  return { start, end: new Date(start.getTime() + planDays(sub.plan) * DAY_MS) };
+  // Durée figée à la création du paiement (null pour une ancienne ligne : durée de la formule).
+  const frozen = await tx.subscription.findUnique({
+    where: { id: sub.id },
+    select: { durationDays: true },
+  });
+  return {
+    start,
+    end: new Date(start.getTime() + frozenDays(frozen?.durationDays, sub.plan) * DAY_MS),
+  };
 }
 
 /** Passe la souscription en ACTIVE. Renvoie la fin de période, ou null si elle ne pouvait pas l'être. */

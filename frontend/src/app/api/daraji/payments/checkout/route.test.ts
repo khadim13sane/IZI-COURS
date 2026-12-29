@@ -121,6 +121,7 @@ describe('POST /api/daraji/payments/checkout', () => {
       status: 'PENDING',
       provider: 'moneroo',
       amountFcfa: 2000,
+      durationDays: 30,
     });
     const init = mockInit.mock.calls[0]![0];
     expect(init).toMatchObject({

@@ -150,6 +150,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         status: 'PENDING',
         provider: 'moneroo',
         amountFcfa: plan.amountFcfa,
+        durationDays: plan.days,
         currentPeriodStart: now,
         currentPeriodEnd: now,
       },

@@ -360,6 +360,9 @@ model Subscription {
   status             String    @default("PENDING") // PENDING (paiement attendu) | ACTIVE | CANCELED | EXPIRED | FAILED
   provider           String    @default("moneroo")
   amountFcfa         Int
+  // Durée du Pass en jours, figée à la création du paiement : un changement de tarif
+  // ou de formule ensuite ne modifie pas ce qui a été acheté. Null = ancienne ligne (durée de la formule).
+  durationDays       Int?
   externalRef        String?   @unique // identifiant du paiement chez le prestataire
   // Moneriz : session de paiement préparée avant l'appel API (reprise idempotente).
   // Index partiel en SQL (migration 9) : une seule souscription PENDING Moneriz par élève.

@@ -113,6 +113,7 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
       status: 'PENDING',
       provider: 'moneriz',
       amountFcfa: 5000,
+      durationDays: 90,
       checkoutMode: 'test',
     });
     expect(data.idempotencyKey).toBe(`daraji-test-checkout-${data.id}`);

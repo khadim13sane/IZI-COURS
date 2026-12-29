@@ -62,6 +62,21 @@ describe('PATCH /api/admin/subscriptions/[id]', () => {
     expect(data.currentPeriodStart.getTime()).toBeGreaterThanOrEqual(before);
   });
 
+  it('activates with the duration frozen on the subscription, not the plan table', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      id: 's1',
+      plan: 'MONTHLY',
+      durationDays: 45,
+      status: 'PENDING',
+    } as never);
+    await patch('ACTIVE');
+    const data = prismaMock.subscription.update.mock.calls[0]![0].data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect((data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()) / DAY).toBe(45);
+  });
+
   it('activates an ANNUAL Pass for 365 days', async () => {
     prismaMock.subscription.findUnique.mockResolvedValue({
       id: 's1',
