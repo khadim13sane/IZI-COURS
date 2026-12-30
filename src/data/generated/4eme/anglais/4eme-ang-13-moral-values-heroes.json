@@ -1,0 +1,510 @@
+{
+  "id": "4eme-ang-13-moral-values-heroes",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Valeurs morales et grandes figures de l’histoire (Moral values and heroes)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Nommer les valeurs morales et en donner un exemple.",
+    "Raconter la vie d’une personnalité au simple past.",
+    "Employer les verbes irréguliers fréquents des biographies.",
+    "Exprimer son admiration et justifier son choix d’un héros."
+  ],
+  "prerequis": [
+    "Le simple past, réguliers et irréguliers (leçon 9).",
+    "Les expressions de dates (in 1960, from … to …).",
+    "Les connecteurs because, so, but."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "What is the simple past of « fight » ?",
+      "options": [
+        "fighted",
+        "fought",
+        "fighten",
+        "fit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fight, fought, fought."
+    },
+    {
+      "question": "Which word means « honnêteté » ?",
+      "options": [
+        "honesty",
+        "honour",
+        "hunger",
+        "humour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Honesty = honnêteté."
+    },
+    {
+      "question": "Complete: « Mandela ... born in 1918. »",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "Was born : toujours au passé."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les valeurs morales",
+      "introduction": [
+        "Une société juste repose sur des valeurs partagées : dire la vérité, protéger les plus faibles, respecter les autres. L’école, la famille et les grandes figures de l’histoire contribuent à les transmettre.",
+        "Cette leçon permet de nommer ces valeurs en anglais, de présenter quelques héros du Sénégal et d’Afrique, puis de rédiger une courte biographie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le vocabulaire des valeurs",
+          "contenu": [
+            "Les valeurs principales sont : **honesty** (honnêteté), **courage** ou **bravery** (courage), **solidarity** (solidarité), **respect**, **justice**, **tolerance** (tolérance), **loyalty** (loyauté), **hard work** (goût du travail), **generosity** (générosité), **forgiveness** (pardon) et **patience**. Les adjectifs correspondants sont : honest, brave, generous, fair, loyal, patient.",
+            "Pour parler d’une valeur : « Honesty is important because it builds trust. » On emploie le present simple pour une vérité générale. Pour la mettre en pratique : « A good citizen helps others, respects the law and tells the truth. »"
+          ],
+          "tableau": {
+            "titre": "Valeurs morales",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "honesty",
+                "honnêteté",
+                "She returned the money she had found."
+              ],
+              [
+                "courage",
+                "courage",
+                "He defended his village bravely."
+              ],
+              [
+                "solidarity",
+                "solidarité",
+                "Neighbours help each other during floods."
+              ],
+              [
+                "tolerance",
+                "tolérance",
+                "People of different religions live together."
+              ],
+              [
+                "justice",
+                "justice",
+                "Everybody should be treated fairly."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Donner un conseil ou une règle",
+          "contenu": [
+            "Pour dire ce qu’il faut faire : « We should respect our elders. », « You must tell the truth. », « Students ought to help each other. » Pour dire ce qu’il ne faut pas faire : « We mustn’t cheat in exams. » On peut conseiller avec « If you … , you will … » : « If you work hard, you will succeed. »",
+            "Cette dernière structure est la **condition possible** : « if » + present simple, puis « will » + base verbale. Elle sert à promettre ou à avertir : « If you lie, nobody will trust you. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Admirer une personne",
+          "contenu": [
+            "Pour dire que l’on admire quelqu’un : « I admire Mandela because he was brave and forgiving. » « He is my hero because he never gave up. » Les adjectifs positifs sont : inspiring, determined, generous, wise, fair. On justifie toujours avec « because »."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-13-heroes-values"
+      ]
+    },
+    {
+      "titre": "Quelques figures de l’histoire",
+      "introduction": [
+        "L’histoire du Sénégal et de l’Afrique compte des personnalités qui ont défendu leur peuple, leur culture ou la liberté. Voici quatre exemples, présentés en anglais simple."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Lat Dior et Aline Sitoé Diatta",
+          "contenu": [
+            "**Lat Dior Ngoné Latyr Diop** was born around 1842. He was the Damel (king) of Cayor. He fought against the French colonial army, because he refused the construction of the railway on his land. He was killed in battle at Dékhélé in 1886 and he remains a symbol of courage and resistance. ",
+            "**Aline Sitoé Diatta** was born around 1920 in Kabrousse, in Casamance. During the Second World War, she asked the Diola people to refuse the demands of the colonial administration, especially the requisition of rice and men. The French arrested her in 1943 and sent her far from her land, to Mali, where she died around 1944. Her exact dates are not certain, but her courage is remembered by the people of Casamance."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Senghor et Mandela",
+          "contenu": [
+            "**Léopold Sédar Senghor** was born in Joal in 1906. He was a poet and a teacher before becoming a politician. In 1960, he became the first President of Senegal and he led the country until 1980. He wrote poems about Africa and he was elected to the Académie française in 1983. He died in 2001.",
+            "**Nelson Mandela** was born in South Africa in 1918. He fought against apartheid, a system that separated people by race. The government put him in prison for 27 years. He was released in 1990, won the Nobel Peace Prize in 1993 and became the first Black President of South Africa in 1994. He asked people to forgive and to build a united country. He died in 2013."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Ce que ces personnes ont en commun",
+          "contenu": [
+            "Ces personnalités partagent le courage, le sens de la justice et l’amour de leur peuple. On peut les comparer : « Lat Dior and Aline Sitoé Diatta resisted colonial power, whereas Senghor and Mandela became presidents. » Pour comparer deux héros, on emploie « both » (les deux) et « neither » (ni l’un ni l’autre) : « Both Senghor and Mandela became presidents. »"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Écrire une biographie",
+      "introduction": [
+        "Une biographie raconte la vie de quelqu’un dans l’ordre chronologique, au simple past, avec des dates précises. Elle comprend la naissance, les actions importantes, les épreuves, la réussite ou l’héritage."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les verbes irréguliers fréquents",
+          "contenu": [
+            "Dans les biographies, on rencontre souvent : be → was / were, fight → fought, lead → led, become → became, win → won, write → wrote, leave → left, go → went, take → took, give → gave, begin → began, build → built, die (régulier) → died. Les verbes réguliers ajoutent -ed : defend → defended, refuse → refused, arrest → arrested.",
+            "On emploie « was born » (et non *is born) et « died in » : « She was born in 1920 and died in 1944. » Pour la durée : « He was in prison for 27 years » (for + durée) ou « from 1962 to 1990 » (from … to)."
+          ],
+          "attention": "Méthode et pièges fréquents : « was born » est toujours au passé, même pour quelqu’un de vivant : « I was born in 2011 ». Ne mettez pas -ed aux verbes irréguliers : *fighted, *becomed sont faux (fought, became). Après « didn’t », le verbe reste à la base verbale : « He didn’t give up », et non *he didn’t gave up. Enfin, on écrit « in » devant une année (in 1960), « on » devant une date complète (on 4 April 1960)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le plan d’une biographie",
+          "contenu": [
+            "Une biographie claire suit quatre étapes : la naissance et l’origine (« He was born in… »), les débuts (« He studied… »), les actions importantes (« He fought for… », « She led… »), et l’héritage (« He is remembered as… »). Les connecteurs temporels organisent le texte : first, then, later, in 1960, after that, finally."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Transformer des notes en phrases",
+              "enonce": "Rédigez en trois phrases à partir de ces notes : Senghor – né à Joal – 1906 – poète – président du Sénégal – 1960.",
+              "etapes": [
+                "On met chaque information au simple past : « was born », « was », « became ».",
+                "On ajoute les dates avec in, puis on relie avec and ou then."
+              ],
+              "conclusion": "« Léopold Sédar Senghor was born in Joal in 1906. He was a poet and a teacher. In 1960, he became the first President of Senegal. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Écrire sur son héros",
+          "contenu": [
+            "Pour présenter un héros personnel, on peut choisir un membre de la famille ou un enseignant : « My grandmother is my hero. She was born in a village near Kaolack. She worked hard and she raised eight children. I admire her because she never gave up. » Le texte mêle simple past pour la vie et present simple pour l’admiration."
+          ],
+          "methode": {
+            "titre": "Rédiger une courte biographie",
+            "etapes": [
+              "Noter le nom, la date et le lieu de naissance.",
+              "Lister trois actions importantes avec leur date.",
+              "Mettre chaque verbe au simple past, en vérifiant les irréguliers.",
+              "Ajouter une phrase d’admiration avec because.",
+              "Relire : was born, in + année, pas de -ed sur les irréguliers."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Verbes irréguliers",
+      "enonce": "Donnez le simple past de : fight, lead, become, win, write, leave, give, build.",
+      "corrige_etapes": [
+        "fight : fought ; lead : led ; become : became ; win : won.",
+        "write : wrote ; leave : left ; give : gave ; build : built.",
+        "Ces verbes sont irréguliers : on ne leur ajoute pas -ed."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Valeurs et définitions",
+      "enonce": "Associez honesty, courage, solidarity, justice avec : helping others in need, treating everybody fairly, telling the truth, facing danger bravely.",
+      "corrige_etapes": [
+        "honesty : telling the truth ; courage : facing danger bravely.",
+        "solidarity : helping others in need ; justice : treating everybody fairly.",
+        "On peut former une phrase : « Honesty means telling the truth. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Une biographie à partir de notes",
+      "enonce": "Rédigez trois phrases au simple past à partir de : Mandela – né en 1918 – prison 27 ans – libéré en 1990 – président en 1994.",
+      "corrige_etapes": [
+        "« Nelson Mandela was born in 1918. He was in prison for 27 years and he was released in 1990. In 1994, he became the President of South Africa. »",
+        "Contrôle : was born, was released, became, in + année, for + durée.",
+        "Toute version équivalente avec le simple past est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) Senghor is born in 1906. b) Lat Dior fighted against the French. c) She didn’t gave up. d) He became president at 1960.",
+      "corrige_etapes": [
+        "a) Senghor was born in 1906 : was born est toujours au passé. b) Lat Dior fought against the French.",
+        "c) She didn’t give up : base verbale après didn’t. d) He became president in 1960 : in devant une année.",
+        "On relit en vérifiant les irréguliers et les prépositions de date."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Mon héros",
+      "enonce": "Écrivez cinq phrases sur une personne que vous admirez : naissance, deux actions au simple past, une valeur et une phrase d’admiration avec because.",
+      "corrige_etapes": [
+        "Proposition : « My grandmother was born in a village near Kaolack in 1950. She worked in the fields and she raised eight children. She taught me honesty and patience. I admire her because she never gave up. »",
+        "Contrôle : was born, simple past, une valeur, because.",
+        "Tout texte cohérent qui respecte ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter un héros",
+      "enonce": "Sujet : vous présentez à un correspondant un héros de l’histoire du Sénégal ou d’Afrique. Rédigez une biographie d’une dizaine de lignes : naissance, deux actions importantes, la valeur qu’il incarne et une phrase d’admiration avec because. Les verbes de la vie sont au simple past.",
+      "corrige_etapes": [
+        "Proposition : « Léopold Sédar Senghor was born in Joal in 1906. He studied in Dakar and in Paris and he became a poet and a teacher. In 1960, he became the first President of Senegal and he led the country until 1980. He wrote many poems about Africa. He is an example of hard work and love of culture. I admire him because he used words to unite people. »",
+        "Contrôle : was born, became, led, wrote (irréguliers corrects), dates avec in, valeur citée, because.",
+        "Tout texte qui respecte ces consignes, sur un autre héros, est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le simple past de « fight » ?",
+      "options": [
+        "fighted",
+        "fought",
+        "fighten",
+        "fit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fight, fought."
+    },
+    {
+      "question": "Quel mot signifie « honnêteté » ?",
+      "options": [
+        "honesty",
+        "honour",
+        "hunger",
+        "humour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Honesty."
+    },
+    {
+      "question": "Complétez : « Mandela ... born in 1918. »",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "Was born."
+    },
+    {
+      "question": "Quel est le simple past de « become » ?",
+      "options": [
+        "becomed",
+        "became",
+        "become",
+        "becoming"
+      ],
+      "correctIndex": 1,
+      "explanation": "Become, became."
+    },
+    {
+      "question": "Complétez : « He was in prison ... 27 years. »",
+      "options": [
+        "for",
+        "since",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "For + durée."
+    },
+    {
+      "question": "Que signifie « solidarity » ?",
+      "options": [
+        "Solidarité",
+        "Solitude",
+        "Solidité",
+        "Solde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Solidarity = solidarité."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She didn’t gave up.",
+        "She didn’t give up.",
+        "She not give up.",
+        "She didn’t giving up."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn’t + base verbale."
+    },
+    {
+      "question": "Complétez : « Senghor became president ... 1960. »",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "In + année."
+    },
+    {
+      "question": "Quel est le simple past de « write » ?",
+      "options": [
+        "writed",
+        "wrote",
+        "written",
+        "writes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Write, wrote, written."
+    },
+    {
+      "question": "« If you work hard, you ... succeed. »",
+      "options": [
+        "will",
+        "would",
+        "did",
+        "are"
+      ],
+      "correctIndex": 0,
+      "explanation": "If + present, will + base."
+    },
+    {
+      "question": "Que signifie « tolerance » ?",
+      "options": [
+        "Tolérance",
+        "Talent",
+        "Tristesse",
+        "Timidité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tolerance = tolérance."
+    }
+  ],
+  "fiche_memo": [
+    "Biographie : simple past avec was born, fought, became, led, died.",
+    "Verbes irréguliers : fight-fought, lead-led, become-became, win-won, write-wrote.",
+    "In + année ; on + date complète ; for + durée ; from … to.",
+    "Valeurs : honesty, courage, solidarity, tolerance, justice, loyalty.",
+    "If + present simple, will + base verbale : condition possible.",
+    "Justifier son admiration avec because."
+  ],
+  "lexique": [
+    {
+      "terme": "Hero",
+      "definition": "Héros."
+    },
+    {
+      "terme": "Courage",
+      "definition": "Courage."
+    },
+    {
+      "terme": "Resistance",
+      "definition": "Résistance."
+    },
+    {
+      "terme": "Biography",
+      "definition": "Biographie : récit de la vie de quelqu’un."
+    },
+    {
+      "terme": "Apartheid",
+      "definition": "Système de séparation raciale en Afrique du Sud."
+    },
+    {
+      "terme": "Forgive",
+      "definition": "Pardonner."
+    },
+    {
+      "terme": "Symbol",
+      "definition": "Symbole."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment dire « il est né en 1906 » ?",
+      "back": "He was born in 1906."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Fighted : correct ?",
+      "back": "Non : fought."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Prépositions : année, durée ?",
+      "back": "In + année ; for + durée."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie honesty ?",
+      "back": "Honnêteté."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment exprimer une condition possible ?",
+      "back": "If + present simple, will + base verbale."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment justifier son admiration ?",
+      "back": "I admire him because..."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+  "resume_court": "Nommer et illustrer les valeurs morales (honesty, courage, solidarity, respect, justice), présenter des figures de l’histoire du Sénégal et d’Afrique (Lat Dior, Aline Sitoé Diatta, Léopold Sédar Senghor, Nelson Mandela) et rédiger une courte biographie au simple past avec les verbes irréguliers fréquents.",
+  "schemas": [
+    {
+      "id": "4e-ang-13-heroes-values",
+      "titre": "Héros, biographie et valeurs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de biographies : Lat Dior vers 1842 à 1886, Aline Sitoé Diatta vers 1920 à 1944, Léopold Sédar Senghor 1906 à 2001, Nelson Mandela 1918 à 2013, avec le plan d’une biographie au simple past : was born, fought, became, died\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Heroes : writing a short biography</text>\n  <line x1=\"40\" y1=\"90\" x2=\"680\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"100\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><text x=\"100\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1842</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lat Dior</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(approx.)</text><circle cx=\"250\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><text x=\"250\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1906</text><text x=\"250\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">L. S. Senghor</text><text x=\"250\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\"></text><circle cx=\"400\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><text x=\"400\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1918</text><text x=\"400\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">N. Mandela</text><text x=\"400\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\"></text><circle cx=\"550\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><text x=\"550\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1920</text><text x=\"550\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Aline Sitoé Diatta</text><text x=\"550\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(approx.)</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">BIOGRAPHY = simple past</text>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">He / She was born in ... He / She fought for ... He / She became ... He / She died in ...</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">irregular : fight - fought, lead - led, become - became, win - won, write - wrote</text>\n  <rect x=\"20\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">honesty</text><text x=\"100\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">courage</text>\n  <rect x=\"194\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"274\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">solidarity</text><text x=\"274\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">respect</text>\n  <rect x=\"368\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"448\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">justice</text><text x=\"448\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">tolerance</text>\n  <rect x=\"542\" y=\"240\" width=\"158\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"621\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">loyalty</text><text x=\"621\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">hard work</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les naissances de quatre figures : Lat Dior (vers 1842), Senghor (1906), Mandela (1918), Aline Sitoé Diatta (vers 1920)."
+        },
+        {
+          "num": 2,
+          "label": "Une biographie s’écrit au simple past, avec was born, fought, became, died."
+        },
+        {
+          "num": 3,
+          "label": "Les valeurs morales s’illustrent par des exemples de la vie."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "id": "4eme-ang-10-careers-employment",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les métiers et l’entretien d’embauche (Careers and employment)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Nommer des métiers modernes et traditionnels et dire ce que font ceux qui les exercent.",
+    "Décrire ses qualités et ses compétences.",
+    "Parler de son projet professionnel avec would like to et want to.",
+    "Répondre à un entretien d’embauche avec politesse."
+  ],
+  "prerequis": [
+    "Le present simple pour décrire une activité.",
+    "Les adjectifs de caractère vus dans la leçon 1.",
+    "Le modal can pour la capacité (leçon 8)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « I would like ... an engineer. »",
+      "options": [
+        "become",
+        "to become",
+        "becoming",
+        "becomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Would like + to + base verbale."
+    },
+    {
+      "question": "What does « reliable » mean ?",
+      "options": [
+        "en retard",
+        "fiable",
+        "timide",
+        "riche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reliable = fiable, digne de confiance."
+    },
+    {
+      "question": "Which job treats sick people ?",
+      "options": [
+        "a carpenter",
+        "a doctor",
+        "a lawyer",
+        "a farmer"
+      ],
+      "correctIndex": 1,
+      "explanation": "A doctor soigne les malades."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les métiers",
+      "introduction": [
+        "Que voulez-vous faire plus tard ? Médecin, enseignant, ingénieur, menuisier, agriculteur ? Au Sénégal, les métiers traditionnels côtoient les métiers modernes, de l’agriculture à l’informatique en passant par le commerce et la santé.",
+        "Cette leçon permet de parler de métiers en anglais, de décrire ses qualités et de se préparer à un premier entretien."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Métiers modernes et traditionnels",
+          "contenu": [
+            "Les métiers modernes sont : **engineer** (ingénieur), **computer programmer** (informaticien), **nurse** (infirmier ou infirmière), **doctor**, **lawyer** (avocat), **journalist**, **accountant** (comptable), **teacher**, **pilot**, **entrepreneur** (chef d’entreprise). Les métiers traditionnels sont : **farmer** (agriculteur), **fisherman** (pêcheur), **carpenter** (menuisier), **blacksmith** (forgeron), **tailor** (tailleur), **weaver** (tisserand), **potter** (potier), **butcher** (boucher) et **trader** (commerçant).",
+            "Devant un métier, on emploie l’article « a » ou « an » : « My father is a carpenter », « She is an engineer. » On dit « an » devant une voyelle. Pour demander le métier : « What does your mother do ? — She is a nurse. » ou « What is your job ? »"
+          ],
+          "tableau": {
+            "titre": "Métiers",
+            "headers": [
+              "Job",
+              "Français",
+              "Ce qu’il ou elle fait"
+            ],
+            "rows": [
+              [
+                "nurse",
+                "infirmier, infirmière",
+                "She looks after sick people."
+              ],
+              [
+                "carpenter",
+                "menuisier",
+                "He makes tables and doors."
+              ],
+              [
+                "accountant",
+                "comptable",
+                "He keeps the accounts of a company."
+              ],
+              [
+                "journalist",
+                "journaliste",
+                "She writes articles and reports the news."
+              ],
+              [
+                "farmer",
+                "agriculteur",
+                "He grows millet and peanuts."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Décrire ce que fait un métier",
+          "contenu": [
+            "Pour décrire une activité, on emploie le **present simple** à la troisième personne, avec un s : « A teacher teaches students », « A nurse helps patients », « A driver takes passengers to Thiès. » Les verbes en -y précédés d’une consonne changent en -ies : study → studies, carry → carries. Attention : « work as » signifie « travailler comme » : « He works as a mechanic. »",
+            "Pour parler d’un lieu de travail : « She works in a hospital / at a bank / for a company. » On emploie **in** devant une ville ou un grand lieu, **at** devant un endroit précis, **for** devant un employeur."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Parler de son projet professionnel",
+          "contenu": [
+            "Pour exprimer un souhait : « I want to be a doctor » (je veux être médecin), « I would like to become an engineer » (j’aimerais devenir ingénieur). **Would like** est plus poli que **want**. On donne une raison avec « because » : « I would like to be a teacher because I love helping children. » Pour demander : « What would you like to be ? » Après « would like » et « want », on met toujours « **to** » + base verbale."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-10-job-interview"
+      ]
+    },
+    {
+      "titre": "Qualités et compétences",
+      "introduction": [
+        "Un employeur cherche des qualités humaines autant que des diplômes. Savoir les nommer et les illustrer par un exemple est essentiel."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les qualités recherchées",
+          "contenu": [
+            "Les qualités les plus recherchées sont : **punctual** (ponctuel), **reliable** (fiable), **hardworking** (travailleur), **polite** (poli), **creative** (créatif), **honest** (honnête), **patient**, **organised** (organisé), **motivated** (motivé) et **good at teamwork** (efficace en équipe). Pour les compétences : **I speak French, Wolof and English**, **I can use a computer**, **I am good at maths**.",
+            "La structure « **good at** + nom ou verbe en -ing » exprime une compétence : « I am good at drawing », « She is good at maths. » On ne dit pas *good in. Pour une faiblesse : « I am not very good at cooking. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Illustrer une qualité par un exemple",
+          "contenu": [
+            "Dire « I am reliable » ne suffit pas : on donne un exemple au passé ou au présent. « I am reliable : I have never missed a day at school. » « I am hardworking : I help my father at the shop every weekend. » L’exemple rend l’affirmation crédible."
+          ],
+          "attention": "Méthode et pièges fréquents : après « would like » et « want », on met « to » + base verbale : « I would like to become an engineer », jamais *I would like become. Ne confondez pas « work » (travailler : « I work in Dakar ») et « job » (le métier : « It is a good job »). Enfin, on dit « a nurse » avec un article : *She is nurse est faux. Pour « good », on dit « good at » et non *good in."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Comparer deux métiers",
+          "contenu": [
+            "Pour comparer, on réutilise les comparatifs : « A doctor earns more than a teacher, but a teacher has more holidays. » « Being a farmer is harder than being a clerk. » On peut aussi exprimer une préférence : « I prefer working outdoors to working in an office. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Se présenter pour un poste",
+              "enonce": "Présentez-vous en quatre phrases pour un poste de vendeur dans une boutique : qualités, langues et projet.",
+              "etapes": [
+                "On commence par la présentation : « My name is Ibrahima Sy and I am sixteen. »",
+                "On ajoute deux qualités et une compétence avec un exemple, puis le projet avec would like to."
+              ],
+              "conclusion": "« My name is Ibrahima Sy and I am sixteen. I am reliable and punctual. I speak French, Wolof and English. I would like to work in your shop because I enjoy talking to people. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L’entretien d’embauche",
+      "introduction": [
+        "L’entretien est la première rencontre avec un employeur. Il suit un déroulement assez stable, que l’on peut préparer à l’avance."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les questions les plus fréquentes",
+          "contenu": [
+            "Les questions habituelles sont : « Tell me about yourself. », « Why do you want this job ? », « What are your main skills ? », « What are your strengths ? », « Can you work in a team ? », « When can you start ? ». Les réponses sont courtes et précises : « I want this job because I like working with people. I am hardworking and I can use a computer. I can start next Monday. » Pour demander de répéter : « Could you repeat that, please ? » Pour gagner du temps : « Let me think for a moment. » Ces formules évitent le silence et restent polies."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Poser une question et conclure",
+          "contenu": [
+            "À la fin, le candidat pose lui-même une question polie : « Could you tell me what the working hours are ? » ou « What is the salary ? » Il conclut : « Thank you very much for your time. I look forward to hearing from you. » Il serre la main, sourit et regarde son interlocuteur."
+          ],
+          "methode": {
+            "titre": "Préparer un entretien",
+            "etapes": [
+              "Se présenter : name, age, studies.",
+              "Choisir trois qualités avec un exemple chacune.",
+              "Préparer une réponse à « Why do you want this job ? » avec would like to et because.",
+              "Préparer une question polie à poser.",
+              "Conclure en remerciant : Thank you for your time."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un dialogue modèle",
+          "contenu": [
+            "« Good morning, Miss Fall. Please sit down. — Thank you. — Why do you want this job ? — Because I would like to work as a nurse and help people. — What are your strengths ? — I am reliable and patient. I can also speak three languages. — Excellent. When can you start ? — I can start on Monday. — Thank you for coming. — Thank you very much. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer métier et activité",
+      "enonce": "Associez : nurse, carpenter, accountant, journalist, farmer avec : keeps the accounts, makes doors, grows millet, looks after patients, reports the news.",
+      "corrige_etapes": [
+        "nurse : looks after patients ; carpenter : makes doors ; accountant : keeps the accounts.",
+        "journalist : reports the news ; farmer : grows millet.",
+        "On écrit une phrase complète : « A nurse looks after patients. » avec le s de la troisième personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Would like to",
+      "enonce": "Complétez avec la forme correcte. a) I would like ... a doctor. b) She wants ... in Dakar. c) What would you like ... ?",
+      "corrige_etapes": [
+        "a) I would like to be a doctor. b) She wants to work in Dakar.",
+        "c) What would you like to be ? Après would like et want, on emploie to + base verbale.",
+        "Jamais *I would like become ni *she wants to works."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Qualités",
+      "enonce": "Traduisez : ponctuel, fiable, travailleur, créatif, poli. Puis écrivez une phrase avec « good at ».",
+      "corrige_etapes": [
+        "punctual, reliable, hardworking, creative, polite.",
+        "Exemple : « I am good at maths and I am good at working in a team. »",
+        "Good at est suivi d’un nom ou d’un verbe en -ing, jamais good in."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) She is nurse. b) I would like become a pilot. c) He works as an carpenter. d) I am good in maths.",
+      "corrige_etapes": [
+        "a) She is a nurse : article devant un métier. b) I would like to become a pilot.",
+        "c) He works as a carpenter : a devant une consonne. d) I am good at maths.",
+        "On vérifie l’article, le to après would like et la préposition après good."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un dialogue d’entretien",
+      "enonce": "Écrivez un dialogue de six répliques entre un recruteur et un candidat pour un poste de vendeur.",
+      "corrige_etapes": [
+        "« Good morning. Please sit down. — Thank you. — Why do you want this job ? — I would like to work here because I enjoy talking to customers. — What are your strengths ? — I am punctual and hardworking. I can speak French, Wolof and English. — When can you start ? — Next Monday. Thank you very much. »",
+        "Contrôle : formules de politesse, would like to, deux qualités, une question sur la date.",
+        "Tout dialogue cohérent qui utilise ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Se présenter pour un emploi",
+      "enonce": "Sujet : vous postulez à un emploi de vacances dans un centre de santé. Rédigez un texte d’une dizaine de lignes où vous vous présentez, nommez deux qualités avec exemple, dites ce que vous voulez devenir plus tard avec would like to et because, et posez une question polie.",
+      "corrige_etapes": [
+        "Proposition : « My name is Khady Ba and I am fifteen. I live in Pikine and I am a student. I am punctual : I have never been late to school this year. I am also patient : I help my little brother with his homework every evening. I would like to become a nurse because I enjoy helping people. Could you tell me what the working hours are ? Thank you very much for your time. »",
+        "Contrôle : deux qualités illustrées, would like to become, because, article devant le métier, question polie.",
+        "Tout texte qui respecte ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « I would like ... an engineer. »",
+      "options": [
+        "become",
+        "to become",
+        "becoming",
+        "becomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Would like + to + base verbale."
+    },
+    {
+      "question": "Que signifie « reliable » ?",
+      "options": [
+        "En retard",
+        "Fiable",
+        "Timide",
+        "Riche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reliable = fiable."
+    },
+    {
+      "question": "Quel métier soigne les malades ?",
+      "options": [
+        "A carpenter",
+        "A doctor",
+        "A lawyer",
+        "A farmer"
+      ],
+      "correctIndex": 1,
+      "explanation": "A doctor soigne."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She is nurse.",
+        "She is a nurse.",
+        "She is the nurse job.",
+        "She nurse."
+      ],
+      "correctIndex": 1,
+      "explanation": "Article devant le métier."
+    },
+    {
+      "question": "« I am good ... maths. »",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Good at."
+    },
+    {
+      "question": "Que signifie « punctual » ?",
+      "options": [
+        "Ponctuel",
+        "Poli",
+        "Pauvre",
+        "Puissant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Punctual = ponctuel."
+    },
+    {
+      "question": "Quelle formule est la plus polie pour exprimer un souhait ?",
+      "options": [
+        "I want a job.",
+        "I would like a job.",
+        "Give me a job.",
+        "I need job."
+      ],
+      "correctIndex": 1,
+      "explanation": "Would like est plus poli."
+    },
+    {
+      "question": "« Tell me about yourself » signifie :",
+      "options": [
+        "Parlez-moi de vous",
+        "Dites-moi où vous habitez",
+        "Quittez la salle",
+        "Répétez"
+      ],
+      "correctIndex": 0,
+      "explanation": "Question d’ouverture d’un entretien."
+    },
+    {
+      "question": "Complétez : « A teacher ... students. »",
+      "options": [
+        "teach",
+        "teaches",
+        "teaching",
+        "teached"
+      ],
+      "correctIndex": 1,
+      "explanation": "Troisième personne : teaches."
+    },
+    {
+      "question": "Quel mot désigne un menuisier ?",
+      "options": [
+        "Carpenter",
+        "Tailor",
+        "Butcher",
+        "Potter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Carpenter = menuisier."
+    },
+    {
+      "question": "« He works ... a mechanic. »",
+      "options": [
+        "as",
+        "like in",
+        "for as",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work as = travailler comme."
+    }
+  ],
+  "fiche_memo": [
+    "Un métier prend un article : a nurse, an engineer.",
+    "Would like to / want to + base verbale.",
+    "Good at + nom ou verbe en -ing.",
+    "Qualités : punctual, reliable, hardworking, polite, creative.",
+    "Present simple pour décrire un métier : a teacher teaches students.",
+    "Entretien : saluer, présenter ses qualités, dire son projet, remercier."
+  ],
+  "lexique": [
+    {
+      "terme": "Employer",
+      "definition": "Employeur : celui qui donne du travail."
+    },
+    {
+      "terme": "Skill",
+      "definition": "Compétence."
+    },
+    {
+      "terme": "Punctual",
+      "definition": "Ponctuel."
+    },
+    {
+      "terme": "Reliable",
+      "definition": "Fiable, digne de confiance."
+    },
+    {
+      "terme": "Job interview",
+      "definition": "Entretien d’embauche."
+    },
+    {
+      "terme": "Strength",
+      "definition": "Point fort."
+    },
+    {
+      "terme": "Salary",
+      "definition": "Salaire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment dire « j’aimerais devenir médecin » ?",
+      "back": "I would like to become a doctor."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Good in ou good at ?",
+      "back": "Good at."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Article devant un métier ?",
+      "back": "A ou an : she is a nurse."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie reliable ?",
+      "back": "Fiable."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment terminer un entretien ?",
+      "back": "Thank you very much for your time."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décrire un métier ?",
+      "back": "Present simple, troisième personne avec s."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Métiers et emploi",
+  "resume_court": "Nommer les métiers modernes et traditionnels du Sénégal, décrire ses qualités et ses compétences (reliable, punctual, good at), parler de son projet professionnel avec would like to et want to, et préparer un entretien d’embauche avec les questions et réponses usuelles.",
+  "schemas": [
+    {
+      "id": "4e-ang-10-job-interview",
+      "titre": "Un entretien en quatre étapes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Préparer un entretien d’embauche en anglais : quatre étapes, se présenter, parler de ses qualités, parler de ses projets avec would like to, poser une question et remercier\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">A job interview in four steps</text>\n  <rect x=\"20\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">1. GREET</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Good morning,</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mr Diop.</text><text x=\"95\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thank you for</text><text x=\"95\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">seeing me.</text>\n  <line x1=\"172\" y1=\"109\" x2=\"182\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"182,101 196,109 182,117\" fill=\"#0F172A\"/>\n  <rect x=\"198\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"273\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">2. SKILLS</text><text x=\"273\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am reliable</text><text x=\"273\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">and punctual.</text><text x=\"273\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can use a</text><text x=\"273\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">computer.</text>\n  <line x1=\"350\" y1=\"109\" x2=\"360\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"360,101 374,109 360,117\" fill=\"#0F172A\"/>\n  <rect x=\"376\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"451\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">3. PROJECT</text><text x=\"451\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I would like</text><text x=\"451\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">to work as</text><text x=\"451\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">a nurse because</text><text x=\"451\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I like helping.</text>\n  <line x1=\"528\" y1=\"109\" x2=\"538\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,101 552,109 538,117\" fill=\"#0F172A\"/>\n  <rect x=\"554\" y=\"44\" width=\"146\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"627\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">4. CLOSE</text><text x=\"627\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">What is the</text><text x=\"627\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">salary ?</text><text x=\"627\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thank you very</text><text x=\"627\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">much. Goodbye.</text>\n  <text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Never say *I would like become : always would like TO + base verb</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am good at + noun / verb-ing : I am good at teamwork. I am good at cooking.</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I want to be / I would like to be + job : I would like to be an engineer.</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Use a / an before a job : a nurse, an engineer</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On salue et on remercie avant de se présenter."
+        },
+        {
+          "num": 2,
+          "label": "On présente ses qualités avec un exemple."
+        },
+        {
+          "num": 3,
+          "label": "On dit son projet avec would like to puis on conclut poliment."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "id": "4eme-ang-14-education-traditional-modern",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "L’éducation traditionnelle et moderne (Education: traditional and modern)",
+  "duree_heures": 9,
+  "objectifs_pedagogiques": [
+    "Décrire l’éducation traditionnelle et l’école moderne.",
+    "Comparer avec whereas, while, however, both … and.",
+    "Exprimer l’obligation et le conseil à l’école (must, have to, should).",
+    "Expliquer l’importance de l’éducation des filles."
+  ],
+  "prerequis": [
+    "Le vocabulaire de l’école vu en cinquième.",
+    "Les modaux should, must, mustn’t (leçon 6).",
+    "Le used to du patrimoine (leçon 12)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « Traditional education is oral, ... modern education is written. »",
+      "options": [
+        "whereas",
+        "because",
+        "so",
+        "if"
+      ],
+      "correctIndex": 0,
+      "explanation": "Whereas oppose deux idées."
+    },
+    {
+      "question": "What does « literacy » mean ?",
+      "options": [
+        "lire et écrire",
+        "littérature",
+        "bibliothèque",
+        "leçon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Literacy = savoir lire et écrire."
+    },
+    {
+      "question": "Which modal expresses an obligation ?",
+      "options": [
+        "might",
+        "must",
+        "could",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanation": "Must = obligation."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’éducation traditionnelle",
+      "introduction": [
+        "Avant l’arrivée de l’école moderne, les enfants apprenaient auprès de leurs parents, de leurs grands-parents et de leur communauté. Aujourd’hui, l’éducation traditionnelle et l’école moderne coexistent, et chacune a quelque chose à apporter.",
+        "Cette leçon propose de décrire ces deux formes d’éducation en anglais, de les comparer avec précision et de débattre de leur complémentarité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Ce que l’on apprenait",
+          "contenu": [
+            "Dans l’éducation traditionnelle, les enfants **learnt** (apprenaient) les valeurs morales, le respect des aînés, les proverbes, les contes et les gestes d’un métier : cultiver, tisser, cuisiner, pêcher, travailler le fer. L’apprentissage se faisait **by watching and doing** (en regardant et en faisant), au sein de la famille et de la communauté, et la **wisdom of the elders** (sagesse des anciens) se transmettait par la parole.",
+            "Dans plusieurs régions, les enfants fréquentent aussi l’école coranique (**Koranic school**, « daara »), où ils apprennent le Coran et les valeurs religieuses. On emploie used to pour parler du passé : « Children used to learn farming from their parents. »"
+          ],
+          "tableau": {
+            "titre": "Éducation traditionnelle",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "elder",
+                "ancien",
+                "Elders teach respect and patience."
+              ],
+              [
+                "proverb",
+                "proverbe",
+                "Children learn proverbs from their grandparents."
+              ],
+              [
+                "skill",
+                "savoir-faire",
+                "He learnt a skill from his father."
+              ],
+              [
+                "apprentice",
+                "apprenti",
+                "The apprentice watches the carpenter."
+              ],
+              [
+                "Koranic school",
+                "école coranique",
+                "He studies at a Koranic school."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les forces et les limites",
+          "contenu": [
+            "L’éducation traditionnelle transmet des valeurs fortes, l’esprit de solidarité et des savoir-faire utiles. Mais elle peut laisser peu de place à l’écrit, aux sciences et aux langues étrangères, qui sont nécessaires aujourd’hui. Pour exprimer cela : « Traditional education teaches respect and practical skills, but it doesn’t teach science. » On nuance avec « however » : « It is valuable. However, it is not enough in the modern world. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Parler d’un apprentissage au passé",
+          "contenu": [
+            "On raconte son apprentissage avec le simple past : « I learnt to cook from my grandmother. She taught me how to prepare thieboudienne. » Les verbes de l’apprentissage sont : learn → learnt, teach → taught, show → showed, practise (verbe) et practice (nom). Attention : « teach » (enseigner) est suivi de la personne, « learn » (apprendre) de la matière : « She taught me » et « I learnt cooking »."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-14-education"
+      ]
+    },
+    {
+      "titre": "L’école moderne",
+      "introduction": [
+        "L’école moderne apporte la lecture, l’écriture, les sciences, les langues et l’informatique. Elle ouvre sur de nombreux métiers et prépare à la vie professionnelle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ce que l’école enseigne",
+          "contenu": [
+            "À l’école, les élèves étudient la **literacy** (lire et écrire), les **mathematics**, les **sciences**, les **foreign languages**, l’**history and geography** et l’**ICT** (information and communication technology, c’est-à-dire l’informatique). Ils passent des examens (**exams**) et obtiennent des diplômes (**diplomas**), comme le BFEM à la fin du collège et le baccalauréat à la fin du lycée. Pour parler de l’emploi du temps : « We have English on Tuesday morning. »",
+            "Les verbes à connaître sont : **attend** (fréquenter), **study** (étudier), **pass** (réussir) et **fail** (échouer) un examen, **revise** (réviser). On dit « I pass an exam » pour « je réussis un examen » : attention, « pass » ne veut pas dire « passer un examen », qui se dit « take an exam »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Obligation et règles",
+          "contenu": [
+            "Pour exprimer une obligation à l’école : « Students must wear a uniform. » (règle) ou « I have to do my homework. » (obligation personnelle). Pour une interdiction : « You mustn’t use your phone in class. » Pour un conseil : « You should revise every evening. » Pour l’absence d’obligation : « You don’t have to wear a uniform on Friday. »",
+            "Au passé, « must » devient « had to » : « Yesterday I had to stay late. » Au futur : « I will have to study hard. » Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas obligé)."
+          ],
+          "attention": "Méthode et pièges fréquents : « must » n’a pas de passé ni de futur : on emploie « had to » et « will have to ». Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas nécessaire). Distinguez « teach » (enseigner, quelqu’un) et « learn » (apprendre, quelque chose) : *The teacher learns us est faux, on dit « teaches us ». Enfin, « take an exam » signifie passer un examen et « pass an exam » signifie le réussir."
+        },
+        {
+          "numero": "2.3",
+          "titre": "L’éducation des filles",
+          "contenu": [
+            "Éduquer les filles est un enjeu majeur : une fille instruite se marie plus tard, trouve plus facilement un emploi, soigne mieux ses enfants et participe à la vie de la cité. On dit : « Educate a girl, educate a family. » Les arguments : « Girls should go to school because they will have better jobs. » « Educated mothers can protect the health of their children. » « Everybody has the right to education. » Au Sénégal, de nombreuses organisations encouragent la scolarisation des filles."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Comparer et débattre",
+      "introduction": [
+        "Pour comparer deux formes d’éducation, il faut des connecteurs d’opposition et de complémentarité, puis une conclusion personnelle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Whereas, while, however, both … and",
+          "contenu": [
+            "**Whereas** et **while** opposent deux idées dans une même phrase : « Traditional education focuses on oral wisdom, whereas modern education emphasises scientific knowledge. » **However** (cependant) s’emploie au début d’une nouvelle phrase, suivi d’une virgule : « Traditional education is valuable. However, it must be completed by modern knowledge. » **Both … and** (à la fois … et) rapproche : « Both traditional and modern education are important. »",
+            "**On the one hand … on the other hand** présente les deux côtés : « On the one hand, the daara teaches moral values ; on the other hand, the school teaches science. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Relier deux phrases avec whereas",
+              "enonce": "Reliez avec whereas : « Traditional education is oral. Modern education is written. »",
+              "etapes": [
+                "On repère l’opposition : oral contre écrit.",
+                "On place whereas entre les deux propositions, avec une virgule avant."
+              ],
+              "conclusion": "« Traditional education is oral, whereas modern education is written. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Exprimer sa préférence et conclure",
+          "contenu": [
+            "Pour dire ce que l’on pense : « In my opinion, the two systems are complementary. » « I believe that modern knowledge combined with traditional values forms responsible citizens. » On peut ajouter un exemple : « For instance, a student who learns science at school and respect at home will be a good doctor. » On conclut avec « In conclusion » ou « To sum up »."
+          ],
+          "methode": {
+            "titre": "Rédiger une comparaison",
+            "etapes": [
+              "Annoncer les deux sujets à comparer.",
+              "Décrire le premier avec trois idées.",
+              "Décrire le second et opposer avec whereas ou however.",
+              "Donner son opinion avec In my opinion.",
+              "Conclure avec In conclusion."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un texte modèle",
+          "contenu": [
+            "« Traditional and modern education are very different. Traditional education takes place in the family and the community, whereas modern education takes place at school. Children used to learn proverbs and practical skills from the elders, while today they learn science and languages. However, both systems teach important things. In my opinion, they are complementary. In conclusion, we need modern knowledge and traditional values to build a better country. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Relier avec whereas",
+      "enonce": "Reliez avec whereas ou while. a) Traditional education is oral. Modern education is written. b) Elders teach proverbs. Teachers teach science.",
+      "corrige_etapes": [
+        "a) Traditional education is oral, whereas modern education is written.",
+        "b) Elders teach proverbs, while teachers teach science.",
+        "On place le connecteur entre les deux propositions, avec une virgule avant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Must, have to, mustn’t",
+      "enonce": "Complétez avec must, mustn’t, have to ou don’t have to. a) Students ... wear a uniform. b) You ... use your phone in class. c) We ... come on Sunday : there is no lesson.",
+      "corrige_etapes": [
+        "a) must (règle) ou have to. b) mustn’t : interdiction.",
+        "c) don’t have to : ce n’est pas obligatoire.",
+        "Au passé, must devient had to : « Yesterday I had to stay late. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Teach ou learn ?",
+      "enonce": "Complétez avec teach(es), taught, learn ou learnt. a) My grandmother ... me a proverb. b) I ... cooking from her. c) The teacher ... us English.",
+      "corrige_etapes": [
+        "a) taught : elle m’a enseigné. b) learnt : j’ai appris la cuisine.",
+        "c) teaches : enseigne à nous.",
+        "Teach est suivi de la personne ; learn de la matière apprise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger",
+      "enonce": "Corrigez. a) The teacher learns us English. b) You must to wear a uniform. c) Yesterday I must stay late. d) He passed the exam but he didn’t revise.",
+      "corrige_etapes": [
+        "a) The teacher teaches us English. b) You must wear a uniform : pas de to.",
+        "c) Yesterday I had to stay late : must n’a pas de passé. d) La phrase est correcte : passed = réussi.",
+        "On vérifie le verbe teach / learn, le modal et son passé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pour l’éducation des filles",
+      "enonce": "Écrivez trois arguments en faveur de l’éducation des filles, avec because ou so.",
+      "corrige_etapes": [
+        "« Girls should go to school because they will have better jobs. »",
+        "« Educated mothers know how to protect the health of their children, so families are healthier. » « Every child has the right to education because it is a human right. »",
+        "On vérifie la présence de because ou so, et should + base verbale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Éducation d’hier et d’aujourd’hui",
+      "enonce": "Sujet : un correspondant demande comment les enfants apprennent au Sénégal. Rédigez un texte d’une dizaine de lignes : l’éducation traditionnelle avec used to, l’école moderne, une comparaison avec whereas, une obligation scolaire avec must, une phrase sur les filles et votre opinion.",
+      "corrige_etapes": [
+        "Proposition : « In the past, children used to learn proverbs and practical skills from their families, whereas today they learn science, languages and computing at school. Students must attend lessons and they must respect the rules. However, traditional education is still valuable because it teaches respect. Girls should go to school because educated girls will have better jobs and healthier families. In my opinion, traditional and modern education are complementary. »",
+        "Contrôle : used to, whereas, must, however, should (filles), In my opinion.",
+        "Tout texte qui respecte ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « Traditional education is oral, ... modern education is written. »",
+      "options": [
+        "whereas",
+        "because",
+        "so",
+        "if"
+      ],
+      "correctIndex": 0,
+      "explanation": "Whereas oppose deux idées."
+    },
+    {
+      "question": "Que signifie « literacy » ?",
+      "options": [
+        "Lire et écrire",
+        "Littérature",
+        "Bibliothèque",
+        "Leçon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Literacy = savoir lire et écrire."
+    },
+    {
+      "question": "Quel modal exprime une obligation ?",
+      "options": [
+        "might",
+        "must",
+        "could",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanation": "Must."
+    },
+    {
+      "question": "Complétez : « Yesterday I ... stay late. »",
+      "options": [
+        "must",
+        "had to",
+        "have to",
+        "musted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Passé de must : had to."
+    },
+    {
+      "question": "« You mustn’t use your phone » signifie :",
+      "options": [
+        "C’est interdit",
+        "Ce n’est pas nécessaire",
+        "C’est obligatoire",
+        "C’est possible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mustn’t = interdit."
+    },
+    {
+      "question": "« Don’t have to » signifie :",
+      "options": [
+        "Pas obligé",
+        "Interdit",
+        "Obligatoire",
+        "Impossible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Absence d’obligation."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She learns us English.",
+        "She teaches us English.",
+        "She learn English us.",
+        "She teachs us English."
+      ],
+      "correctIndex": 1,
+      "explanation": "Teach + personne."
+    },
+    {
+      "question": "« Take an exam » signifie :",
+      "options": [
+        "Réussir un examen",
+        "Passer un examen",
+        "Corriger un examen",
+        "Réviser"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take an exam = passer un examen."
+    },
+    {
+      "question": "« However » s’emploie :",
+      "options": [
+        "Au début d’une nouvelle phrase, suivi d’une virgule",
+        "Toujours à la fin d’une phrase",
+        "Devant un nom, sans virgule",
+        "Entre l’article et le nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "However, + phrase."
+    },
+    {
+      "question": "Que signifie « elder » ?",
+      "options": [
+        "Un ancien, une personne âgée respectée",
+        "Un enfant",
+        "Un élève",
+        "Un commerçant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elder = ancien."
+    },
+    {
+      "question": "Complétez : « ... traditional and modern education are important. »",
+      "options": [
+        "Both",
+        "Either",
+        "Neither",
+        "None"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both … and."
+    }
+  ],
+  "fiche_memo": [
+    "Whereas / while : opposer deux idées ; however + virgule en début de phrase.",
+    "Both … and : à la fois … et.",
+    "Must (obligation, règle) ; have to ; mustn’t = interdit ; don’t have to = pas obligé.",
+    "Had to : passé de must ; will have to : futur.",
+    "Teach + personne ; learn + matière.",
+    "Educate a girl, educate a family."
+  ],
+  "lexique": [
+    {
+      "terme": "Literacy",
+      "definition": "Savoir lire et écrire."
+    },
+    {
+      "terme": "Elder",
+      "definition": "Ancien, personne âgée."
+    },
+    {
+      "terme": "Whereas",
+      "definition": "Alors que."
+    },
+    {
+      "terme": "Diploma",
+      "definition": "Diplôme."
+    },
+    {
+      "terme": "Daara",
+      "definition": "École coranique traditionnelle."
+    },
+    {
+      "terme": "Apprentice",
+      "definition": "Apprenti."
+    },
+    {
+      "terme": "Complementary",
+      "definition": "Complémentaire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment opposer deux idées dans une phrase ?",
+      "back": "Avec whereas ou while."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Passé de must ?",
+      "back": "Had to."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Mustn’t ou don’t have to ?",
+      "back": "Mustn’t : interdit ; don’t have to : pas obligé."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Teach ou learn avec une personne ?",
+      "back": "Teach : she teaches us."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie literacy ?",
+      "back": "Savoir lire et écrire."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie complementary ?",
+      "back": "Qui se complètent."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+  "resume_court": "Décrire l’éducation traditionnelle (famille, communauté, sagesse orale, métiers) et l’école moderne (sciences, langues, informatique), les comparer avec whereas, while, however et both … and, parler de l’importance de l’éducation des filles et exprimer des obligations scolaires avec must, have to et should.",
+  "schemas": [
+    {
+      "id": "4e-ang-14-education",
+      "titre": "Éducation traditionnelle et moderne",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparer l’éducation traditionnelle et l’éducation moderne : à gauche la famille, la communauté, la sagesse orale et les métiers appris ; à droite l’école, les sciences, les langues et l’informatique ; au centre les connecteurs whereas, while, however, both, et l’importance de l’éducation des filles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Traditional and modern education</text>\n  <rect x=\"20\" y=\"40\" width=\"270\" height=\"190\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">TRADITIONAL</text>\n  <text x=\"155\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taught by family and elders</text><text x=\"155\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">proverbs, tales, respect</text><text x=\"155\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">farming, weaving, cooking</text><text x=\"155\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">learning by watching</text><text x=\"155\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moral values, community</text><text x=\"155\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">oral wisdom</text>\n  <rect x=\"430\" y=\"40\" width=\"270\" height=\"190\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">MODERN</text>\n  <text x=\"565\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taught by teachers at school</text><text x=\"565\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">reading, writing, maths</text><text x=\"565\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sciences and languages</text><text x=\"565\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">computers and the internet</text><text x=\"565\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">exams and diplomas</text><text x=\"565\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">written knowledge</text>\n  <rect x=\"300\" y=\"80\" width=\"120\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">whereas</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">while</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">however</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">both ... and</text>\n  <rect x=\"20\" y=\"246\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Educate a girl, educate a family.</text><text x=\"360\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Girls should go to school : they will have better jobs and healthier families.</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’éducation traditionnelle repose sur la famille, les anciens et la parole."
+        },
+        {
+          "num": 2,
+          "label": "L’école moderne enseigne les sciences, les langues et l’informatique et délivre des diplômes."
+        },
+        {
+          "num": 3,
+          "label": "Les connecteurs whereas, while, however et both … and servent à comparer."
+        }
+      ]
+    }
+  ]
+}

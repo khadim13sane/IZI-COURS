@@ -1,0 +1,509 @@
+{
+  "id": "4eme-ang-11-letters-ads-charts",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Annonces, lettres et graphiques (Letters, ads and charts)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Lire et comprendre une annonce d’emploi.",
+    "Rédiger une lettre de motivation formelle avec les bonnes formules.",
+    "Décrire l’évolution de chiffres avec rise, fall, remain stable.",
+    "Comparer des données avec more than, less than, the highest, the lowest."
+  ],
+  "prerequis": [
+    "Le vocabulaire des métiers et des qualités (leçon 10).",
+    "Le simple past et le present perfect.",
+    "Les comparatifs et superlatifs des adjectifs."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which ending matches « Dear Sir or Madam, » ?",
+      "options": [
+        "Love,",
+        "Yours sincerely,",
+        "Yours faithfully,",
+        "See you,"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dear Sir or Madam se termine par Yours faithfully."
+    },
+    {
+      "question": "What does « deadline » mean ?",
+      "options": [
+        "salaire",
+        "date limite",
+        "diplôme",
+        "adresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deadline = date limite."
+    },
+    {
+      "question": "Which verb means « augmenter » ?",
+      "options": [
+        "to fall",
+        "to rise",
+        "to drop",
+        "to stay"
+      ],
+      "correctIndex": 1,
+      "explanation": "To rise = augmenter."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Lire une annonce d’emploi",
+      "introduction": [
+        "Pour trouver un travail ou un stage, il faut savoir lire une annonce, puis y répondre par une lettre. Les journaux sénégalais, les affiches et les sites d’emploi publient chaque jour des offres, de plus en plus en anglais dans les entreprises internationales installées à Dakar.",
+        "Cette leçon enseigne à lire une annonce, à écrire une lettre de candidature et à commenter un graphique, trois tâches très présentes dans les examens d’anglais."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les rubriques d’une annonce",
+          "contenu": [
+            "Une annonce d’emploi comporte des rubriques fixes : **Job title** (intitulé du poste), **Company** (entreprise), **Location** (lieu), **Requirements** (exigences : diplôme, expérience, langues), **Duties** (tâches), **Salary** (salaire), **Deadline** (date limite de candidature) et **Contact** (à qui écrire). Les phrases sont courtes et sans verbe conjugué : « Experience required », « Apply before 30 June ».",
+            "Voici un exemple : « Wanted : Sales assistant. Dakar shop. Requirements : good French and English, polite and reliable. Salary : 120 000 CFA francs a month. Apply before 30 June. Send your letter to the manager. »"
+          ],
+          "tableau": {
+            "titre": "Vocabulaire des annonces",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "wanted",
+                "recherché",
+                "Wanted : a driver."
+              ],
+              [
+                "requirements",
+                "exigences",
+                "Requirements : a diploma and two years’ experience."
+              ],
+              [
+                "salary",
+                "salaire",
+                "Salary : 150 000 CFA francs."
+              ],
+              [
+                "deadline",
+                "date limite",
+                "The deadline is 30 June."
+              ],
+              [
+                "apply for",
+                "postuler à",
+                "I apply for the job."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Comprendre les exigences",
+          "contenu": [
+            "Pour savoir si l’on peut postuler, on compare ses qualités aux exigences : « The job requires good English, and I speak English very well. » Les expressions utiles sont : **be required to** (devoir), **be experienced in** (avoir de l’expérience en), **be able to** (être capable de), **full-time** (à plein temps), **part-time** (à temps partiel), **temporary** (temporaire).",
+            "On dit « apply **for** a job » (postuler à un emploi) et « apply **to** a company » (postuler auprès d’une entreprise). La préposition « for » est la plus fréquente : « I am writing to apply for the post of sales assistant. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Répondre à une annonce par écrit",
+          "contenu": [
+            "La réponse à une annonce est une lettre formelle. Elle doit mentionner le poste, la date et le support de l’annonce, les qualités du candidat et une demande d’entretien. Un ton poli et un style simple sont plus efficaces qu’un style compliqué. On évite les abréviations familières : « I’m » devient « I am » et « can’t » devient « cannot » dans une lettre très formelle."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-11-letter-chart"
+      ]
+    },
+    {
+      "titre": "Écrire une lettre formelle",
+      "introduction": [
+        "Une lettre de candidature suit une mise en page et des formules très codifiées. Les respecter montre le sérieux du candidat."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La mise en page",
+          "contenu": [
+            "En haut, à droite ou à gauche, on écrit son adresse puis la date : « 12 Rue Carnot, Dakar. 10 June 2025. » Vient ensuite l’adresse du destinataire. L’**appel** s’écrit sur une ligne : « Dear Sir or Madam, » si l’on ne connaît pas le nom, « Dear Mr Diop, » ou « Dear Mrs Fall, » si on le connaît. Le corps de la lettre contient trois paragraphes : le motif, les qualités, la demande d’entretien. La formule finale précède la signature.",
+            "Règle essentielle : « Dear Sir or Madam » se termine par « **Yours faithfully** », alors que « Dear Mr Diop » se termine par « **Yours sincerely** ». On met une virgule après la formule finale, puis son nom en dessous."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les formules utiles",
+          "contenu": [
+            "Pour ouvrir : « I am writing to apply for the post of... », « I am writing in reply to your advertisement in... ». Pour présenter ses qualités : « I am hardworking and reliable. », « I have experience in... ». Pour demander un entretien : « I would be grateful if you could invite me for an interview. » Pour conclure : « I look forward to hearing from you. », « Thank you for your time and consideration. »"
+          ],
+          "attention": "Méthode et pièges fréquents : n’associez pas « Dear Sir or Madam » avec « Yours sincerely » : c’est Yours faithfully. Inversement, « Dear Mr Diop » demande Yours sincerely. Ne terminez jamais une lettre formelle par *Love ou *See you. On écrit « apply for a job » et non *apply a job. Enfin, « look forward to » est suivi d’un nom ou d’un verbe en -ing : « I look forward to hearing from you », jamais *to hear."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Un exemple de lettre",
+          "contenu": [
+            "« Dear Sir or Madam, I am writing to apply for the job of sales assistant advertised in Le Soleil on 5 June. I am sixteen and I am a student in Dakar. I am hardworking and I speak French, Wolof and English. I would be grateful if you could invite me for an interview. I look forward to hearing from you. Yours faithfully, Awa Sarr. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir la bonne formule finale",
+              "enonce": "Quelle formule finale pour : a) Dear Sir or Madam ; b) Dear Mrs Fall ?",
+              "etapes": [
+                "On regarde si le nom du destinataire est connu : en a), il est inconnu ; en b), il est connu.",
+                "Inconnu : Yours faithfully. Connu : Yours sincerely."
+              ],
+              "conclusion": "a) Yours faithfully ; b) Yours sincerely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Décrire un graphique",
+      "introduction": [
+        "Les sujets d’examen proposent souvent un tableau ou un graphique à commenter. On décrit alors l’évolution, on compare les valeurs, puis on conclut."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les verbes d’évolution",
+          "contenu": [
+            "Pour une hausse : **to rise**, **to increase**, **to go up**, **to grow**. Pour une baisse : **to fall**, **to decrease**, **to go down**, **to drop**. Pour une stabilité : **to remain stable**, **to stay the same**. Au passé, on emploie le simple past avec une date : « The number of visitors rose from 90 to 120 between 2020 and 2021. » Avec « from … to », on donne le début et la fin. Les participes irréguliers sont : rise → rose → risen, fall → fell → fallen.",
+            "On peut ajouter un adverbe pour nuancer : **slightly** (légèrement), **sharply** (fortement), **steadily** (régulièrement), **suddenly**. « The number of visitors rose steadily until 2024. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Comparer et conclure",
+          "contenu": [
+            "Pour comparer, on emploie les comparatifs et les superlatifs : « There were more visitors in 2022 than in 2021. » « 2024 was the year with the highest number of visitors. » « 2020 had the lowest figure. » Pour conclure : « In conclusion, the number of visitors increased over the five years. » Avec « the number of », le verbe est au singulier : « The number of visitors is high. »"
+          ],
+          "methode": {
+            "titre": "Commenter un graphique",
+            "etapes": [
+              "Lire le titre et les unités (hundreds, percent, CFA francs).",
+              "Décrire la tendance générale avec rise, fall ou remain stable.",
+              "Citer deux chiffres précis avec from … to.",
+              "Comparer le plus haut (highest) et le plus bas (lowest).",
+              "Conclure en une phrase avec In conclusion."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un exemple de commentaire",
+          "contenu": [
+            "Le diagramme de la leçon montre le nombre de visiteurs d’un centre numérique, en centaines. « The chart shows the number of visitors to a digital centre between 2020 and 2024. The number rose from 90 in 2020 to 150 in 2022. It fell slightly to 135 in 2023, but it reached its highest level in 2024, with 175 visitors. In conclusion, the number of visitors increased over the period. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Lire une annonce",
+      "enonce": "À partir de l’annonce « Wanted : sales assistant. Requirements : French and English. Salary : 120 000 CFA francs. Apply before 30 June », répondez : a) Quel est le poste ? b) Quelles langues ? c) Quel est le salaire ? d) Quelle est la date limite ?",
+      "corrige_etapes": [
+        "a) sales assistant (vendeur). b) French and English. c) 120 000 CFA francs a month.",
+        "d) 30 June : c’est la date limite (deadline).",
+        "On repère les rubriques : job title, requirements, salary, deadline."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les formules",
+      "enonce": "Choisissez la formule finale. a) Dear Sir or Madam, ... b) Dear Mr Sow, ... c) Dear Mrs Fall, ...",
+      "corrige_etapes": [
+        "a) Yours faithfully : destinataire inconnu. b) Yours sincerely : nom connu.",
+        "c) Yours sincerely : nom connu.",
+        "La règle : nom inconnu, Yours faithfully ; nom connu, Yours sincerely."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Verbes d’évolution",
+      "enonce": "Complétez avec rose, fell ou remained stable. a) The number of students ... from 200 to 260. b) The price ... from 500 to 450 CFA francs. c) The temperature ... at 30 degrees all week.",
+      "corrige_etapes": [
+        "a) rose : hausse de 200 à 260. b) fell : baisse de 500 à 450.",
+        "c) remained stable : aucun changement.",
+        "On compare le chiffre de départ et le chiffre d’arrivée pour choisir le verbe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger la lettre",
+      "enonce": "Corrigez : a) Dear Sir or Madam, ... Yours sincerely. b) I am writing for apply the job. c) I look forward to hear from you. d) Dear Mr Diop, ... Love, Awa.",
+      "corrige_etapes": [
+        "a) Yours faithfully. b) I am writing to apply for the job.",
+        "c) I look forward to hearing from you. d) Yours sincerely, Awa Sarr.",
+        "On vérifie l’appel et la formule finale, puis les structures to apply for et look forward to + -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire un tableau",
+      "enonce": "Décrivez le tableau : Ventes de bissap (en bouteilles) : lundi 40, mardi 60, mercredi 90, jeudi 70, vendredi 100.",
+      "corrige_etapes": [
+        "« The sales of bissap rose from 40 bottles on Monday to 90 on Wednesday. They fell to 70 on Thursday, then reached the highest figure on Friday, with 100 bottles. »",
+        "Contrôle : rose, fell, from … to, the highest.",
+        "On peut conclure : In conclusion, the sales increased during the week."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Répondre à une annonce",
+      "enonce": "Sujet : vous lisez l’annonce « Wanted : receptionist for a Dakar hotel. Good English required. Apply to the manager before 15 July ». Rédigez une lettre de candidature d’une dizaine de lignes avec l’appel, le motif, deux qualités, la demande d’entretien et la formule finale.",
+      "corrige_etapes": [
+        "Proposition : « Dear Sir or Madam, I am writing to apply for the post of receptionist advertised in your hotel. I am sixteen and I study English at school. I am polite and punctual, and I speak French, Wolof and English. I would be grateful if you could invite me for an interview. I look forward to hearing from you. Yours faithfully, Seynabou Gueye. »",
+        "Contrôle : Dear Sir or Madam avec Yours faithfully, I am writing to apply for, deux qualités, look forward to hearing.",
+        "Toute lettre qui respecte ces consignes est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle formule finale correspond à « Dear Sir or Madam, » ?",
+      "options": [
+        "Love,",
+        "Yours sincerely,",
+        "Yours faithfully,",
+        "See you,"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nom inconnu : Yours faithfully."
+    },
+    {
+      "question": "Que signifie « deadline » ?",
+      "options": [
+        "Salaire",
+        "Date limite",
+        "Diplôme",
+        "Adresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deadline = date limite."
+    },
+    {
+      "question": "Quel verbe signifie « augmenter » ?",
+      "options": [
+        "to fall",
+        "to rise",
+        "to drop",
+        "to stay"
+      ],
+      "correctIndex": 1,
+      "explanation": "To rise."
+    },
+    {
+      "question": "Complétez : « I am writing to apply ... the job. »",
+      "options": [
+        "for",
+        "to",
+        "at",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply for."
+    },
+    {
+      "question": "« I look forward to ... from you. »",
+      "options": [
+        "hear",
+        "hearing",
+        "heard",
+        "hears"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look forward to + -ing."
+    },
+    {
+      "question": "Que signifie « requirements » ?",
+      "options": [
+        "Exigences",
+        "Salaire",
+        "Lieu",
+        "Adresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Requirements = exigences."
+    },
+    {
+      "question": "« The number of visitors ... slightly. » (baisse, passé)",
+      "options": [
+        "fell",
+        "rose",
+        "raised",
+        "falls"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fell = baissa."
+    },
+    {
+      "question": "Quel est le superlatif de « high » ?",
+      "options": [
+        "higher",
+        "the highest",
+        "more high",
+        "the most high"
+      ],
+      "correctIndex": 1,
+      "explanation": "The highest."
+    },
+    {
+      "question": "« Remain stable » signifie :",
+      "options": [
+        "Rester stable",
+        "Augmenter",
+        "Diminuer",
+        "Disparaître"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stable = ne change pas."
+    },
+    {
+      "question": "Quel est le participe passé de « rise » ?",
+      "options": [
+        "rose",
+        "risen",
+        "rised",
+        "rising"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rise, rose, risen."
+    },
+    {
+      "question": "Pour conclure un commentaire, on écrit :",
+      "options": [
+        "In conclusion",
+        "First of all",
+        "Dear Sir",
+        "Wanted"
+      ],
+      "correctIndex": 0,
+      "explanation": "In conclusion = pour conclure."
+    }
+  ],
+  "fiche_memo": [
+    "Annonce : job title, requirements, salary, deadline, contact.",
+    "Dear Sir or Madam, Yours faithfully ; Dear Mr Diop, Yours sincerely.",
+    "Apply for a job ; look forward to + -ing.",
+    "Hausse : rise, increase, go up ; baisse : fall, decrease, go down ; stable : remain stable.",
+    "From … to donne le début et la fin d’une évolution.",
+    "The highest, the lowest, more … than pour comparer."
+  ],
+  "lexique": [
+    {
+      "terme": "Advertisement",
+      "definition": "Annonce, publicité."
+    },
+    {
+      "terme": "Application letter",
+      "definition": "Lettre de candidature."
+    },
+    {
+      "terme": "Deadline",
+      "definition": "Date limite."
+    },
+    {
+      "terme": "Requirement",
+      "definition": "Exigence, condition demandée."
+    },
+    {
+      "terme": "Chart",
+      "definition": "Graphique."
+    },
+    {
+      "terme": "Increase",
+      "definition": "Augmentation ; augmenter."
+    },
+    {
+      "terme": "Decrease",
+      "definition": "Baisse ; diminuer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Dear Sir or Madam : quelle formule finale ?",
+      "back": "Yours faithfully."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Dear Mr Diop : quelle formule finale ?",
+      "back": "Yours sincerely."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment dire qu’un chiffre augmente ?",
+      "back": "It rises, increases or goes up."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie deadline ?",
+      "back": "La date limite."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Look forward to : quelle forme après ?",
+      "back": "Un verbe en -ing : hearing."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment conclure un commentaire de graphique ?",
+      "back": "In conclusion, + une phrase."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Métiers et emploi",
+  "resume_court": "Lire une petite annonce d’emploi (job title, requirements, salary, deadline), rédiger une lettre de motivation formelle avec les formules d’appel et de politesse (Dear Sir or Madam, Yours faithfully), et décrire un graphique ou un tableau avec les verbes d’évolution (rise, fall, remain stable) et les comparatifs.",
+  "schemas": [
+    {
+      "id": "4e-ang-11-letter-chart",
+      "titre": "Une lettre formelle et un diagramme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Une lettre formelle en anglais, avec Dear Sir or Madam et Yours faithfully, Dear Mr Diop et Yours sincerely, et un diagramme en bâtons de la fréquentation d’un centre numérique avec les verbes pour décrire une augmentation, une baisse ou une stabilité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">A formal letter</text>\n  <rect x=\"20\" y=\"36\" width=\"320\" height=\"276\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">12 Rue Carnot, Dakar</text><text x=\"180\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">10 June 2025</text>\n  <text x=\"180\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dear Sir or Madam,</text>\n  <text x=\"180\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I am writing to apply for the job</text><text x=\"180\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">of sales assistant advertised</text><text x=\"180\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">on 5 June. I am hardworking and</text><text x=\"180\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I speak French and English.</text>\n  <text x=\"180\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I would be grateful if you could</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">invite me for an interview.</text>\n  <text x=\"180\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I look forward to hearing from you.</text>\n  <text x=\"180\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Yours faithfully,</text>\n  <text x=\"180\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Awa Sarr</text>\n  <text x=\"180\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#3B82F6\" font-weight=\"700\">Dear Mr Diop... Yours sincerely</text>\n  <text x=\"530\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Visitors to a digital centre (hundreds)</text>\n  <line x1=\"370\" y1=\"260\" x2=\"700\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"385\" y=\"170\" width=\"44\" height=\"90\" fill=\"#3B82F6\"/><text x=\"407\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">90</text><text x=\"407\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2020</text><rect x=\"447\" y=\"140\" width=\"44\" height=\"120\" fill=\"#3B82F6\"/><text x=\"469\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">120</text><text x=\"469\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2021</text><rect x=\"509\" y=\"110\" width=\"44\" height=\"150\" fill=\"#3B82F6\"/><text x=\"531\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">150</text><text x=\"531\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2022</text><rect x=\"571\" y=\"125\" width=\"44\" height=\"135\" fill=\"#3B82F6\"/><text x=\"593\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">135</text><text x=\"593\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2023</text><rect x=\"633\" y=\"85\" width=\"44\" height=\"175\" fill=\"#E85D3F\"/><text x=\"655\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">175</text><text x=\"655\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2024</text>\n  <text x=\"530\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">rise, increase, go up | fall, decrease, go down | remain stable</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dear Sir or Madam se termine par Yours faithfully ; Dear Mr Diop se termine par Yours sincerely."
+        },
+        {
+          "num": 2,
+          "label": "Le diagramme montre une hausse de 2020 à 2022, une légère baisse en 2023, puis un maximum en 2024."
+        },
+        {
+          "num": 3,
+          "label": "Les verbes rise, fall et remain stable décrivent l’évolution des chiffres."
+        }
+      ]
+    }
+  ]
+}

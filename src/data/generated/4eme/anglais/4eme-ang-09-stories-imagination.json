@@ -1,0 +1,503 @@
+{
+  "id": "4eme-ang-09-stories-imagination",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Raconter une histoire au passé (Stories of imagination)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Employer le simple past pour les étapes du récit et le past continuous pour le décor.",
+    "Employer le past perfect pour ce qui s’est passé avant le récit.",
+    "Ordonner un récit avec des connecteurs chronologiques.",
+    "Rédiger un court conte avec un début, un événement, des péripéties et une fin."
+  ],
+  "prerequis": [
+    "Le simple past, réguliers et irréguliers (went, saw, took).",
+    "Le past continuous (was / were + verbe en -ing).",
+    "Les connecteurs and, but, because, so."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « When I arrived, the film ... already started. »",
+      "options": [
+        "has",
+        "had",
+        "was",
+        "did"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action antérieure à « arrived » : past perfect, had started."
+    },
+    {
+      "question": "Which expression opens a tale ?",
+      "options": [
+        "Once upon a time...",
+        "In conclusion...",
+        "Dear Sir...",
+        "For example..."
+      ],
+      "correctIndex": 0,
+      "explanation": "Once upon a time = il était une fois."
+    },
+    {
+      "question": "Complete: « While she ... , the lights went out. »",
+      "options": [
+        "was reading",
+        "read",
+        "has read",
+        "reads"
+      ],
+      "correctIndex": 0,
+      "explanation": "Action en cours interrompue : past continuous."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les temps du récit",
+      "introduction": [
+        "Les contes occupent une grande place dans la culture sénégalaise : on les raconte le soir, en famille, avec la hyène Bouki et le lièvre Leuk. Raconter une histoire en anglais demande de maîtriser trois temps du passé qui jouent chacun un rôle différent.",
+        "Cette leçon vous apprend à choisir le bon temps, à ordonner les événements et à construire un petit conte complet."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le simple past : les étapes de l’histoire",
+          "contenu": [
+            "Le **simple past** raconte les événements qui font avancer l’histoire, l’un après l’autre : « The hare ran to the river, drank some water and fell asleep. » Les verbes réguliers prennent **-ed** (walked, opened) ; les verbes irréguliers changent de forme : go → went, see → saw, take → took, come → came, say → said, find → found, make → made, give → gave.",
+            "À la forme négative, on emploie **didn’t + base verbale** : « The hyena didn’t see the trap. » Pour la question : « Did the hare win the race ? — Yes, he did. » Après didn’t et did, le verbe reste à l’infinitif sans -ed : jamais *he didn’t saw."
+          ],
+          "tableau": {
+            "titre": "Verbes irréguliers du récit",
+            "headers": [
+              "Base",
+              "Simple past",
+              "Participe passé"
+            ],
+            "rows": [
+              [
+                "go",
+                "went",
+                "gone"
+              ],
+              [
+                "see",
+                "saw",
+                "seen"
+              ],
+              [
+                "take",
+                "took",
+                "taken"
+              ],
+              [
+                "find",
+                "found",
+                "found"
+              ],
+              [
+                "lose",
+                "lost",
+                "lost"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le past continuous : le décor et l’action en cours",
+          "contenu": [
+            "Le **past continuous** (was / were + verbe en -ing) décrit le décor ou une action en cours au moment où autre chose se passe : « The villagers were sleeping peacefully when a bright star fell from the sky. » L’action longue est au past continuous, l’action courte qui l’interrompt est au simple past.",
+            "On relie les deux avec **when** (devant l’action courte) ou **while** (devant l’action longue) : « While the girl was walking to the well, she met an old woman. » Deux actions longues simultanées sont toutes les deux au past continuous : « The children were playing while their mother was cooking. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le past perfect : ce qui s’est passé avant",
+          "contenu": [
+            "Le **past perfect** se forme avec **had + participe passé**. Il exprime une action antérieure à un autre moment du passé : « When the prince arrived, the dragon had already disappeared. » « Fatou couldn’t enter because she had lost her key. » Il explique le contexte : on raconte d’abord ce qui s’est passé, puis on revient en arrière pour donner la raison.",
+            "Les marqueurs fréquents sont **already** (déjà), **never… before** (jamais auparavant), **by the time** (au moment où) et **after** : « Nobody had ever seen such a wonderful light before. » La négation est « hadn’t » : « He hadn’t eaten since the morning. »"
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le simple past, qui fait avancer le récit, et le past perfect, qui revient en arrière. On dit « When I arrived, he had left » (il est parti avant) et non *When I arrived, he left, qui signifierait qu’il est parti après. N’utilisez pas have au lieu de had : *She have lost est faux. Après had, on emploie le participe passé : « had seen », pas *had saw."
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-09-story-tenses"
+      ]
+    },
+    {
+      "titre": "Construire le récit",
+      "introduction": [
+        "Un bon récit suit un plan : on présente la situation, on introduit un événement, on raconte les péripéties, puis on termine. Les connecteurs chronologiques guident le lecteur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les connecteurs chronologiques",
+          "contenu": [
+            "Pour ouvrir un conte : **Once upon a time** (il était une fois), **Long ago** (il y a bien longtemps). Pour enchaîner : **One day** (un jour), **First** (d’abord), **Then** (puis), **Next** (ensuite), **After that** (après cela), **Suddenly** (tout à coup), **Meanwhile** (pendant ce temps), **At that moment** (à ce moment-là). Pour conclure : **Finally** (enfin), **In the end** (à la fin), **From that day on** (depuis ce jour).",
+            "Une virgule suit le plus souvent le connecteur en début de phrase : « Suddenly, a loud noise came from the forest. » Évitez de répéter « then » à chaque phrase : variez avec next, after that, soon."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le plan d’un conte",
+          "contenu": [
+            "Un conte comprend cinq moments : la **situation initiale** (qui, où, quand), l’**événement déclencheur** (« One day, a stranger arrived »), les **péripéties** (les épreuves), le **dénouement** (la solution) et la **situation finale** avec souvent une **morale** : « Slow and steady wins the race. »",
+            "Pour décrire les personnages, on emploie des adjectifs : clever (rusé), greedy (gourmand), brave, lazy, kind, cruel. Exemple : « Leuk the hare was clever, but Bouki the hyena was greedy. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mettre un récit au passé avec les trois temps",
+              "enonce": "Complétez avec le temps qui convient : « The villagers (sleep) when a star (fall). Nobody (see) such a light before. »",
+              "etapes": [
+                "« Sleep » est le décor, une action en cours : past continuous, « were sleeping ». « Fall » est l’action courte qui interrompt : simple past, « fell ».",
+                "« Before » indique une action antérieure : past perfect, « had ever seen », avec le participe passé de see : seen."
+              ],
+              "conclusion": "« The villagers were sleeping when a star fell. Nobody had ever seen such a light before. »"
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les dialogues dans le récit",
+          "contenu": [
+            "On rapporte les paroles avec des guillemets et un verbe de parole : said, asked, shouted, whispered, answered. « Where are you going ? » asked the hare. « To the river », answered the hyena. Le dialogue donne de la vie au récit, mais il doit rester court dans un texte de dix lignes. À la fin d’un conte, on formule souvent la morale avec un proverbe : « Honesty is the best policy » (l’honnêteté est la meilleure politique) ou « Slow and steady wins the race » (rien ne sert de courir)."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Écrire son conte",
+      "introduction": [
+        "Pour écrire un conte en anglais, on suit une méthode simple et on relit en vérifiant les temps du passé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un conte modèle",
+          "contenu": [
+            "Voici un court modèle : « Once upon a time, a clever hare lived near a river. One day, while he was drinking, a hungry hyena arrived. The hyena had not eaten for three days. Suddenly, the hare said : \"Follow me, I know a place with plenty of food.\" The hyena followed him, but the hare had prepared a deep hole. The hyena fell into it and the hare ran away. From that day on, the hyena was more careful. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Méthode de rédaction",
+          "contenu": [
+            "Avant d’écrire, on prépare les personnages, le lieu et la morale. Puis on rédige en séquence, avec un connecteur par étape, en réservant le past perfect aux explications et le past continuous au décor."
+          ],
+          "methode": {
+            "titre": "Rédiger un conte au passé",
+            "etapes": [
+              "Choisir les personnages et la morale.",
+              "Ouvrir avec Once upon a time et le décor au past continuous.",
+              "Enchaîner les étapes au simple past avec One day, Then, Suddenly.",
+              "Expliquer une cause avec le past perfect (had + participe passé).",
+              "Conclure avec Finally ou From that day on et relire les verbes."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choisir le bon temps",
+      "enonce": "Mettez le verbe au temps qui convient. a) The hare (run) to the river. b) While the girl (walk) to school, she (meet) an old man. c) When I (arrive), the story (already begin).",
+      "corrige_etapes": [
+        "a) ran : simple past irrégulier. b) was walking, met : action longue interrompue par une action courte.",
+        "c) arrived, had already begun : l’histoire a commencé avant l’arrivée, donc past perfect.",
+        "On cherche l’ordre des événements : le plus ancien se met au past perfect."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les connecteurs",
+      "enonce": "Ordonnez les phrases avec les connecteurs : Finally / Once upon a time / Suddenly / One day. Écrivez ensuite une phrase pour chaque connecteur.",
+      "corrige_etapes": [
+        "Ordre : Once upon a time, One day, Suddenly, Finally.",
+        "Exemple : « Once upon a time, a poor farmer lived in a village near Kolda. One day, he found a golden seed. Suddenly, it began to grow. Finally, the farmer became rich. »",
+        "Chaque connecteur ouvre la phrase et est suivi d’une virgule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Verbes irréguliers",
+      "enonce": "Donnez le simple past et le participe passé de : go, see, take, find, lose, say.",
+      "corrige_etapes": [
+        "go : went, gone ; see : saw, seen ; take : took, taken.",
+        "find : found, found ; lose : lost, lost ; say : said, said.",
+        "Ces formes se mémorisent par listes ; le participe passé sert au past perfect (had + participe)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) When he arrived, we already ate. b) She didn’t saw the lion. c) They was playing in the yard. d) The prince had went home.",
+      "corrige_etapes": [
+        "a) When he arrived, we had already eaten : action antérieure, past perfect. b) She didn’t see the lion : after didn’t, base verbale.",
+        "c) They were playing in the yard : sujet pluriel. d) The prince had gone home : participe passé de go.",
+        "On vérifie l’auxiliaire (was / were, had) et la forme du verbe après l’auxiliaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Compléter un conte",
+      "enonce": "Complétez le début du conte avec les verbes entre parenthèses : « One evening, the villagers (sit) around the fire while the grandmother (tell) a story. Suddenly, a strange noise (come) from the forest. Nobody (hear) it before. »",
+      "corrige_etapes": [
+        "« were sitting » (décor), « was telling » (action en cours), « came » (action qui interrompt).",
+        "« had ever heard » ou « had heard » : l’antériorité exprimée par « before » demande le past perfect.",
+        "Le texte complet est cohérent : décor au past continuous, événement au simple past, antériorité au past perfect."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un conte",
+      "enonce": "Sujet : écrivez un conte d’une dizaine de lignes qui commence par « Once upon a time ». Il doit contenir un décor au past continuous, trois événements au simple past, une explication au past perfect, au moins quatre connecteurs et une morale.",
+      "corrige_etapes": [
+        "Proposition : « Once upon a time, a poor girl lived in a village near Thiès. One morning, while she was fetching water, she found a golden coin. She had never seen so much money before. First, she took the coin to the chief. Then, the chief said : \"You are honest, so I will help you.\" Finally, he gave her a place at school. Moral : honesty is a treasure. »",
+        "Contrôle : was fetching (décor), found, took, said, gave (simple past), had never seen (past perfect), connecteurs (Once upon a time, One morning, First, Then, Finally), morale.",
+        "Tout conte qui respecte ces consignes et la grammaire des temps est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « When I arrived, the film ... already started. »",
+      "options": [
+        "has",
+        "had",
+        "was",
+        "did"
+      ],
+      "correctIndex": 1,
+      "explanation": "Past perfect : had started."
+    },
+    {
+      "question": "Quelle expression ouvre un conte ?",
+      "options": [
+        "Once upon a time",
+        "In conclusion",
+        "Dear Sir",
+        "For example"
+      ],
+      "correctIndex": 0,
+      "explanation": "Once upon a time = il était une fois."
+    },
+    {
+      "question": "Complétez : « While she ... , the lights went out. »",
+      "options": [
+        "was reading",
+        "read",
+        "has read",
+        "reads"
+      ],
+      "correctIndex": 0,
+      "explanation": "Action longue : past continuous."
+    },
+    {
+      "question": "Quel est le simple past de « see » ?",
+      "options": [
+        "seed",
+        "saw",
+        "seen",
+        "sawed"
+      ],
+      "correctIndex": 1,
+      "explanation": "See, saw, seen."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She didn’t saw it.",
+        "She didn’t see it.",
+        "She not saw it.",
+        "She didn’t seen it."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn’t + base verbale."
+    },
+    {
+      "question": "« Suddenly » signifie :",
+      "options": [
+        "Tout à coup",
+        "Enfin",
+        "Pendant ce temps",
+        "Ensuite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Suddenly = tout à coup."
+    },
+    {
+      "question": "Quel temps exprime une action antérieure à un moment du passé ?",
+      "options": [
+        "Past perfect",
+        "Simple past",
+        "Present perfect",
+        "Future"
+      ],
+      "correctIndex": 0,
+      "explanation": "Had + participe passé."
+    },
+    {
+      "question": "Complétez : « The children ... when the rain started. »",
+      "options": [
+        "played",
+        "were playing",
+        "have played",
+        "play"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action en cours interrompue."
+    },
+    {
+      "question": "« Meanwhile » signifie :",
+      "options": [
+        "Pendant ce temps",
+        "Jamais",
+        "Parce que",
+        "Donc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meanwhile = pendant ce temps."
+    },
+    {
+      "question": "Quel est le participe passé de « take » ?",
+      "options": [
+        "took",
+        "taken",
+        "taked",
+        "takes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take, took, taken."
+    },
+    {
+      "question": "« Had + participe passé » forme :",
+      "options": [
+        "Le past perfect",
+        "Le present perfect",
+        "Le futur",
+        "L’impératif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Had + participe passé = past perfect."
+    }
+  ],
+  "fiche_memo": [
+    "Simple past : les événements qui font avancer le récit.",
+    "Past continuous : le décor et l’action en cours (was / were + -ing).",
+    "Past perfect : had + participe passé, pour ce qui s’est passé avant.",
+    "When + action courte ; while + action longue.",
+    "Connecteurs : once upon a time, one day, suddenly, meanwhile, finally.",
+    "Après didn’t, le verbe est à la base verbale."
+  ],
+  "lexique": [
+    {
+      "terme": "Once upon a time",
+      "definition": "Il était une fois."
+    },
+    {
+      "terme": "Suddenly",
+      "definition": "Tout à coup."
+    },
+    {
+      "terme": "Meanwhile",
+      "definition": "Pendant ce temps."
+    },
+    {
+      "terme": "Plot",
+      "definition": "Intrigue, enchaînement des événements d’une histoire."
+    },
+    {
+      "terme": "Moral",
+      "definition": "Leçon tirée d’un conte."
+    },
+    {
+      "terme": "Hare",
+      "definition": "Lièvre (Leuk dans les contes wolofs)."
+    },
+    {
+      "terme": "Hyena",
+      "definition": "Hyène (Bouki dans les contes wolofs)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quel temps pour faire avancer le récit ?",
+      "back": "Le simple past."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment former le past perfect ?",
+      "back": "Had + participe passé."
+    },
+    {
+      "tag": "Propriété",
+      "front": "When ou while devant l’action longue ?",
+      "back": "While devant l’action longue ; when devant l’action courte."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie once upon a time ?",
+      "back": "Il était une fois."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Participe passé de go et see ?",
+      "back": "Gone et seen."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel temps pour le décor ?",
+      "back": "Le past continuous."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Voyager, communiquer et raconter",
+  "resume_court": "Raconter un conte ou une histoire imaginaire en combinant simple past, past continuous et past perfect, ordonner le récit avec des connecteurs chronologiques (once upon a time, suddenly, meanwhile, finally) et construire un conte avec situation initiale, événement déclencheur, péripéties et fin.",
+  "schemas": [
+    {
+      "id": "4e-ang-09-story-tenses",
+      "titre": "Les trois temps du récit",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des temps du récit : le past perfect pour ce qui s’est passé avant, le past continuous pour le décor et l’action en cours, le simple past pour les événements qui font avancer l’histoire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Telling a story : three past tenses</text>\n  <line x1=\"40\" y1=\"84\" x2=\"680\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"130\" cy=\"84\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"360\" cy=\"84\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"590\" cy=\"84\" r=\"8\" fill=\"#10B981\"/>\n  <text x=\"130\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">BEFORE</text><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">BACKGROUND</text><text x=\"590\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">MAIN EVENTS</text>\n  <rect x=\"30\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">past perfect</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">had + past participle</text><text x=\"130\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">She had lost her key.</text><text x=\"130\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">earlier than the story</text>\n  <rect x=\"260\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">past continuous</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">was / were + verb-ing</text><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">The villagers were sleeping.</text><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">scene, action in progress</text>\n  <rect x=\"490\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">simple past</text><text x=\"590\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">verb + ed / irregular</text><text x=\"590\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A star fell from the sky.</text><text x=\"590\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">each step of the plot</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Once upon a time... One day... Suddenly... Meanwhile... Finally...</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">When + simple past, while + past continuous : While I was walking, I saw a hare.</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le past perfect revient en arrière : il donne la cause ou le contexte."
+        },
+        {
+          "num": 2,
+          "label": "Le past continuous décrit le décor et l’action en cours."
+        },
+        {
+          "num": 3,
+          "label": "Le simple past fait avancer le récit étape par étape."
+        }
+      ]
+    }
+  ]
+}

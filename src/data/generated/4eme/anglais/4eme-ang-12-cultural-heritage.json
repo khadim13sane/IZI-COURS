@@ -1,0 +1,508 @@
+{
+  "id": "4eme-ang-12-cultural-heritage",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Le patrimoine culturel : fêtes, coutumes et used to (Cultural heritage)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Nommer et décrire les grandes fêtes et cérémonies du Sénégal.",
+    "Exprimer une habitude passée avec used to, didn’t use to et did … use to.",
+    "Comparer autrefois et aujourd’hui.",
+    "Parler de la protection du patrimoine."
+  ],
+  "prerequis": [
+    "Le simple past (leçon 9).",
+    "Le present simple pour les habitudes.",
+    "Le vocabulaire de la famille (leçon 3)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « People ... tell stories around the fire. »",
+      "options": [
+        "use to",
+        "used to",
+        "uses to",
+        "using to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Habitude passée : used to + base verbale."
+    },
+    {
+      "question": "Which festival marks the end of Ramadan ?",
+      "options": [
+        "Tabaski",
+        "Korité",
+        "Magal",
+        "Gamou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Korité marque la fin du Ramadan."
+    },
+    {
+      "question": "Which sentence is correct ?",
+      "options": [
+        "They didn’t used to have phones.",
+        "They didn’t use to have phones.",
+        "They not used to have phones.",
+        "They weren’t use to have phones."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn’t use to : pas de d après didn’t."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Fêtes et cérémonies",
+      "introduction": [
+        "Le Sénégal est connu pour sa teranga et pour la richesse de ses fêtes. Au fil de l’année, familles et communautés se retrouvent pour prier, partager, pardonner et célébrer. Ces moments forment un patrimoine vivant qu’il est important de savoir présenter.",
+        "Cette leçon permet de décrire les principales fêtes en anglais, de comparer les coutumes d’autrefois et d’aujourd’hui, et de parler de la protection du patrimoine."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les grandes fêtes religieuses",
+          "contenu": [
+            "La **Korité** (Eid al-Fitr) marque la fin du mois de Ramadan, pendant lequel les musulmans jeûnent. Les familles s’habillent de vêtements neufs, prient ensemble, partagent un repas et demandent pardon. La **Tabaski** (Eid al-Adha) commémore le sacrifice d’Abraham : chaque famille qui le peut sacrifie un mouton et en partage la viande avec les voisins et les plus pauvres. Le **Magal de Touba** est un grand pèlerinage organisé par la confrérie mouride, et le **Gamou de Tivaouane** célèbre la naissance du Prophète. Les chrétiens fêtent **Christmas** (Noël) et **Easter** (Pâques), et la Toussaint rassemble les familles dans les cimetières.",
+            "Pour présenter une fête : « Korité is a religious festival. It takes place after Ramadan. People wear new clothes, pray at the mosque and share a meal. » On emploie le present simple pour décrire une fête qui revient chaque année."
+          ],
+          "tableau": {
+            "titre": "Fêtes du Sénégal",
+            "headers": [
+              "Festival",
+              "Signification",
+              "Ce que l’on fait"
+            ],
+            "rows": [
+              [
+                "Korité",
+                "End of Ramadan",
+                "People pray, share meals and ask for forgiveness."
+              ],
+              [
+                "Tabaski",
+                "Feast of sacrifice",
+                "Families sacrifice a sheep and share the meat."
+              ],
+              [
+                "Magal",
+                "Pilgrimage to Touba",
+                "Pilgrims come from all over the country."
+              ],
+              [
+                "Gamou",
+                "Birth of the Prophet",
+                "People gather to sing and pray in Tivaouane."
+              ],
+              [
+                "Christmas",
+                "Birth of Jesus",
+                "Christians go to church and share a meal."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les cérémonies familiales",
+          "contenu": [
+            "Dans la vie d’une famille, de nombreuses cérémonies jalonnent le temps : le baptême ou la cérémonie du nom (**naming ceremony**), le mariage (**wedding**), les funérailles (**funeral**) et la lutte traditionnelle (**traditional wrestling**, « laamb »), qui rassemble des foules dans les arènes. On y partage des repas, des chants et des danses. Les griots (**griots**, conteurs et musiciens) transmettent l’histoire des familles et du pays.",
+            "Pour inviter à une cérémonie : « We are having a naming ceremony for my baby cousin on Sunday. Would you like to come ? » Pour remercier : « Thank you for inviting me. It was a wonderful celebration. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "L’hospitalité et le partage",
+          "contenu": [
+            "Pendant les fêtes, le partage est essentiel : on rend visite aux voisins, on offre de la nourriture, on aide ceux qui sont dans le besoin. La **teranga**, l’hospitalité sénégalaise, s’exprime par un accueil chaleureux : « Welcome ! Please come in and have a seat. » On dit aussi « Happy Tabaski ! » ou « Happy Korité ! » pour souhaiter une bonne fête, et on répond « Same to you ! »."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-12-used-to"
+      ]
+    },
+    {
+      "titre": "Les habitudes d’autrefois : used to",
+      "introduction": [
+        "Les modes de vie évoluent. Pour dire ce que l’on avait l’habitude de faire autrefois et qui a changé, l’anglais emploie la structure « used to »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Former used to",
+          "contenu": [
+            "**Used to + base verbale** exprime une habitude ou un état passés, aujourd’hui terminés : « People used to tell stories around the fire in the evening. » « My grandmother used to live in a small village. » Il n’existe qu’au passé, et il ne s’emploie pas pour une action unique : on ne dit pas *I used to go there yesterday.",
+            "La forme négative est **didn’t use to** (sans d) : « They didn’t use to have smartphones. » La question est **Did … use to ?** : « Did you use to play in the street when you were small ? — Yes, I did. » Après did et didn’t, on écrit « use to » et non « used to »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Used to ou simple past ?",
+          "contenu": [
+            "Le simple past sert aussi à parler du passé, mais used to insiste sur la répétition et sur le fait que l’habitude a disparu : « I played football every day » est possible, tandis que « I used to play football every day » suggère que ce n’est plus le cas. Pour un événement précis et daté, seul le simple past convient : « I visited Gorée in 2022 »."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « used to + verbe » (habitude passée) et « be used to + -ing » (être habitué à) : « I used to get up late » (avant, je me levais tard) et « I am used to getting up early » (j’ai l’habitude de me lever tôt). À la forme négative et interrogative, il n’y a pas de d : « I didn’t use to », jamais *I didn’t used to. Enfin, « used to » ne se combine pas avec une date précise."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Comparer autrefois et aujourd’hui",
+          "contenu": [
+            "Pour comparer, on associe used to et le present simple : « In the past, people used to travel by horse cart, but today they travel by bus. » « Elders used to teach children proverbs, whereas children now often watch videos. » Les mots utiles sont : **in the past** (autrefois), **nowadays** et **today** (aujourd’hui), **whereas** et **but** (alors que, mais)."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Dire ce qui a changé",
+              "enonce": "Écrivez deux phrases : une sur le passé (raconter des histoires autour du feu) et une sur le présent (regarder la télévision).",
+              "etapes": [
+                "Pour l’habitude passée, on emploie used to + base verbale : « used to tell stories ».",
+                "Pour le présent, on emploie le present simple avec nowadays, puis on relie avec but."
+              ],
+              "conclusion": "« Families used to tell stories around the fire, but nowadays they often watch television. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Préserver le patrimoine",
+      "introduction": [
+        "Un patrimoine se transmet : sites historiques, langues, chants, contes et savoir-faire doivent être protégés pour les générations futures."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le patrimoine du Sénégal",
+          "contenu": [
+            "Le Sénégal compte des sites inscrits au patrimoine mondial de l’UNESCO, comme l’île de Gorée, la ville de Saint-Louis, le Delta du Saloum et les cercles mégalithiques de Sénégambie. On peut aussi citer la musique des griots, la poterie, le tissage, les langues nationales et les contes oraux. Pour décrire un site : « Gorée Island is a historical site near Dakar. It used to be a place where enslaved people were sent. Today, it is a place of memory. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Comment protéger la tradition",
+          "contenu": [
+            "Pour protéger le patrimoine, il faut respecter les anciens (**respect elders**), garder les traditions orales vivantes (**keep oral traditions alive**), visiter les sites historiques, apprendre les langues nationales et enseigner les métiers traditionnels aux plus jeunes. On exprime l’obligation avec « should » : « We should respect our elders and we should visit museums. »"
+          ],
+          "methode": {
+            "titre": "Présenter une fête ou une coutume",
+            "etapes": [
+              "Nommer la fête et dire de quoi il s’agit.",
+              "Indiquer quand elle a lieu : in June, after Ramadan.",
+              "Décrire ce que l’on fait : wear new clothes, share meals, pray.",
+              "Comparer avec used to : people used to... but today...",
+              "Conclure sur l’importance de la tradition avec should."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un petit texte modèle",
+          "contenu": [
+            "« Tabaski is a very important festival in Senegal. Every family who can buys a sheep and sacrifices it. People share the meat with their neighbours and with poor families. In the past, children used to help the elders prepare the meal, and they still do it in many villages. I think we should keep this tradition alive because it teaches us to share. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Used to",
+      "enonce": "Complétez avec used to, didn’t use to ou did … use to. a) People ... tell stories around the fire. b) They ... have phones. c) ... you ... play in the street ?",
+      "corrige_etapes": [
+        "a) used to tell. b) didn’t use to have.",
+        "c) Did you use to play in the street ? Après did et didn’t, on écrit use to sans d.",
+        "Les trois phrases expriment une habitude passée aujourd’hui terminée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer fête et description",
+      "enonce": "Associez Korité, Tabaski, Magal, Gamou avec : end of Ramadan, sacrifice of a sheep, pilgrimage to Touba, birth of the Prophet in Tivaouane.",
+      "corrige_etapes": [
+        "Korité : end of Ramadan ; Tabaski : sacrifice of a sheep.",
+        "Magal : pilgrimage to Touba ; Gamou : birth of the Prophet in Tivaouane.",
+        "On peut former une phrase : « Korité marks the end of Ramadan. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Autrefois et aujourd’hui",
+      "enonce": "Écrivez trois phrases qui comparent la vie d’autrefois et la vie d’aujourd’hui avec used to et nowadays.",
+      "corrige_etapes": [
+        "« People used to write letters, but nowadays they send text messages. »",
+        "« Children used to play in the street, but today many of them play on phones. » « Families used to eat from one bowl, but nowadays many use plates. »",
+        "Chaque phrase associe used to + base verbale et un present simple avec nowadays ou today."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger",
+      "enonce": "Corrigez. a) She didn’t used to eat meat. b) I used to visit Gorée last year. c) Did they used to live in Saint-Louis ? d) We used play football.",
+      "corrige_etapes": [
+        "a) She didn’t use to eat meat. b) I visited Gorée last year : événement daté, simple past.",
+        "c) Did they use to live in Saint-Louis ? d) We used to play football.",
+        "On vérifie : pas de d après didn’t et did ; pas de used to avec une date précise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Présenter une fête",
+      "enonce": "Présentez une fête sénégalaise de votre choix en cinq phrases : nom, date, activités, une comparaison avec used to et une phrase avec should.",
+      "corrige_etapes": [
+        "Proposition : « Tabaski is an important festival. It takes place two months after Korité, approximately. Families sacrifice a sheep and share the meat. Children used to help their parents prepare the meal, and many still do. We should keep this tradition alive. »",
+        "Contrôle : present simple pour la fête, used to + base verbale, should + infinitif.",
+        "Toute présentation cohérente qui respecte ces structures est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les traditions d’hier et d’aujourd’hui",
+      "enonce": "Sujet : un correspondant vous demande comment on fête Korité ou Tabaski au Sénégal. Rédigez un paragraphe d’une dizaine de lignes : la fête, deux activités, deux habitudes d’autrefois avec used to, un changement actuel et une phrase sur la protection de la tradition.",
+      "corrige_etapes": [
+        "Proposition : « Korité is the festival that follows Ramadan. On that day, people wear new clothes, go to the mosque and share a big meal. In the past, women used to prepare the meal together in the courtyard, and children used to visit every neighbour to receive small gifts. Nowadays, some families send messages by phone, but many still visit each other. I think we should keep these traditions alive because they teach us to share. »",
+        "Contrôle : present simple, used to (deux fois), nowadays, should, vocabulaire de la fête.",
+        "Tout paragraphe qui respecte ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « People ... tell stories around the fire. »",
+      "options": [
+        "use to",
+        "used to",
+        "uses to",
+        "using to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Used to + base verbale."
+    },
+    {
+      "question": "Quelle fête marque la fin du Ramadan ?",
+      "options": [
+        "Tabaski",
+        "Korité",
+        "Magal",
+        "Gamou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Korité."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "They didn’t used to have phones.",
+        "They didn’t use to have phones.",
+        "They not used to have phones.",
+        "They weren’t use to have phones."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn’t use to."
+    },
+    {
+      "question": "« Did you ... play football ? »",
+      "options": [
+        "used to",
+        "use to",
+        "using to",
+        "uses to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Did you use to."
+    },
+    {
+      "question": "Quelle fête célèbre le sacrifice d’Abraham ?",
+      "options": [
+        "Korité",
+        "Tabaski",
+        "Christmas",
+        "Gamou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tabaski."
+    },
+    {
+      "question": "Que signifie « nowadays » ?",
+      "options": [
+        "Autrefois",
+        "Aujourd’hui",
+        "Jamais",
+        "Demain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nowadays = de nos jours."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I used to visit Gorée in 2022.",
+        "I visited Gorée in 2022.",
+        "I use to visit Gorée in 2022.",
+        "I used visiting Gorée in 2022."
+      ],
+      "correctIndex": 1,
+      "explanation": "Événement daté : simple past."
+    },
+    {
+      "question": "Qui sont les griots ?",
+      "options": [
+        "Des conteurs et musiciens traditionnels",
+        "Des commerçants",
+        "Des pêcheurs",
+        "Des enseignants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Griots = conteurs, musiciens et gardiens de la mémoire."
+    },
+    {
+      "question": "Que signifie « naming ceremony » ?",
+      "options": [
+        "Un mariage",
+        "Un baptême, cérémonie du nom",
+        "Un enterrement",
+        "Un concours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Naming ceremony = cérémonie du nom."
+    },
+    {
+      "question": "« Happy Tabaski ! » : on répond :",
+      "options": [
+        "Same to you !",
+        "Goodbye !",
+        "No problem.",
+        "I don’t know."
+      ],
+      "correctIndex": 0,
+      "explanation": "Same to you = à vous aussi."
+    },
+    {
+      "question": "Quel site sénégalais est classé par l’UNESCO ?",
+      "options": [
+        "L’île de Gorée",
+        "Le stade Léopold Sédar Senghor",
+        "Le marché Sandaga",
+        "Le port de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’île de Gorée est classée."
+    }
+  ],
+  "fiche_memo": [
+    "Used to + base verbale : habitude passée terminée.",
+    "Didn’t use to ; Did … use to ? : sans d.",
+    "Pas de used to avec une date précise : simple past.",
+    "Korité = fin du Ramadan ; Tabaski = sacrifice d’un mouton ; Magal = pèlerinage à Touba ; Gamou = Tivaouane.",
+    "In the past, nowadays, today pour comparer.",
+    "Patrimoine : respect elders, keep oral traditions alive, visit historical sites."
+  ],
+  "lexique": [
+    {
+      "terme": "Festival",
+      "definition": "Fête, festival."
+    },
+    {
+      "terme": "Heritage",
+      "definition": "Patrimoine."
+    },
+    {
+      "terme": "Naming ceremony",
+      "definition": "Cérémonie du nom, baptême."
+    },
+    {
+      "terme": "Griot",
+      "definition": "Conteur et musicien traditionnel."
+    },
+    {
+      "terme": "Nowadays",
+      "definition": "De nos jours."
+    },
+    {
+      "terme": "Elder",
+      "definition": "Ancien, personne âgée respectée."
+    },
+    {
+      "terme": "Custom",
+      "definition": "Coutume."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment dire « avant, on avait l’habitude de » ?",
+      "back": "Used to + base verbale."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Didn’t used to : correct ?",
+      "back": "Non : didn’t use to, sans d."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie Korité ?",
+      "back": "La fête de la fin du Ramadan."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie Tabaski ?",
+      "back": "La fête du sacrifice du mouton."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Used to avec une date précise ?",
+      "back": "Non : on emploie le simple past."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie nowadays ?",
+      "back": "De nos jours."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+  "resume_court": "Présenter les fêtes religieuses et culturelles du Sénégal (Korité, Tabaski, Magal, Gamou, Noël), les cérémonies familiales, exprimer les habitudes passées avec used to et protéger le patrimoine (sites, langues, traditions orales).",
+  "schemas": [
+    {
+      "id": "4e-ang-12-used-to",
+      "titre": "Used to et les grandes fêtes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Used to pour les habitudes passées : autrefois, on avait l’habitude de faire une chose qui a changé aujourd’hui ; la forme affirmative used to, la forme négative didn’t use to, la question Did you use to ; et les grandes fêtes du calendrier sénégalais\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Used to : then and now</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">THEN (the past)</text>\n  <text x=\"180\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">People used to tell stories</text><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">around the fire.</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">They didn’t use to have phones.</text>\n  <line x1=\"342\" y1=\"95\" x2=\"364\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"364,87 378,95 364,103\" fill=\"#0F172A\"/>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">NOW (the present)</text>\n  <text x=\"540\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Today, children watch</text><text x=\"540\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">videos on a phone.</text><text x=\"540\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Some elders still tell tales.</text>\n  <rect x=\"20\" y=\"168\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">+  subject + used to + base verb</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-  subject + didn’t use to + base verb      ?  Did + subject + use to + base verb ?</text>\n  <rect x=\"20\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Korité</text><text x=\"100\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">end of Ramadan</text>\n  <rect x=\"194\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"274\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Tabaski</text><text x=\"274\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sheep, sharing</text>\n  <rect x=\"368\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"448\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Magal of Touba</text><text x=\"448\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pilgrimage</text>\n  <rect x=\"542\" y=\"240\" width=\"158\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"621\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Gamou</text><text x=\"621\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tivaouane, songs</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Used to + base verbale décrit une habitude passée aujourd’hui disparue."
+        },
+        {
+          "num": 2,
+          "label": "Dans la négation et la question, on écrit use to, sans d."
+        },
+        {
+          "num": 3,
+          "label": "Korité, Tabaski, Magal et Gamou sont les grandes fêtes religieuses du calendrier sénégalais."
+        }
+      ]
+    }
+  ]
+}

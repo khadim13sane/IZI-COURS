@@ -1,0 +1,510 @@
+{
+  "id": "4eme-ang-15-health-diseases",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 15,
+  "titre_chapitre": "La santé et la prévention : paludisme, tuberculose, VIH (Health and prevention)",
+  "duree_heures": 9,
+  "objectifs_pedagogiques": [
+    "Nommer le corps, les symptômes et les soins courants.",
+    "Décrire la cause, les symptômes et la prévention du paludisme, de la tuberculose et du VIH.",
+    "Donner des conseils de santé avec should, must et had better.",
+    "Tenir un dialogue chez le médecin et parler des malades avec respect."
+  ],
+  "prerequis": [
+    "Les modaux should et must (leçons 6 et 14).",
+    "Le present simple et la voix passive (leçon 6).",
+    "Le vocabulaire de la ville et de la maison."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which disease is spread by a mosquito ?",
+      "options": [
+        "Tuberculosis",
+        "Malaria",
+        "AIDS",
+        "Flu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malaria est transmise par le moustique Anopheles."
+    },
+    {
+      "question": "What does « You should see a doctor » express ?",
+      "options": [
+        "Un conseil",
+        "Une interdiction",
+        "Un souvenir",
+        "Une question"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should = conseil."
+    },
+    {
+      "question": "What does « fever » mean ?",
+      "options": [
+        "toux",
+        "fièvre",
+        "faim",
+        "froid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fever = fièvre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Parler de sa santé",
+      "introduction": [
+        "La santé est un bien précieux. Savoir décrire ce que l’on ressent et comprendre les conseils d’un médecin est utile, au Sénégal comme à l’étranger. Trois maladies sont particulièrement importantes en Afrique de l’Ouest : le paludisme, la tuberculose et le VIH/sida.",
+        "Cette leçon enseigne le vocabulaire de la santé, la description de ces trois maladies, les conseils de prévention, et le respect dû aux malades."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le corps et les symptômes",
+          "contenu": [
+            "Les parties du corps à connaître : **head** (tête), **throat** (gorge), **chest** (poitrine), **stomach** (ventre), **back** (dos), **arm**, **leg**, **hand**, **foot** (pied, au pluriel feet). Les symptômes courants sont : **fever** (fièvre), **headache** (mal de tête), **cough** (toux), **sore throat** (mal de gorge), **stomachache** (mal de ventre), **chills** (frissons), **tiredness** (fatigue).",
+            "Pour dire où l’on a mal : « I have a headache », « My stomach hurts », « I have got a sore throat ». Pour dire qu’on est malade : « I feel sick », « I don’t feel well ». On emploie « have » avec un mal : « I have a fever » et non *I am fever."
+          ],
+          "tableau": {
+            "titre": "Santé : vocabulaire",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "fever",
+                "fièvre",
+                "The child has a high fever."
+              ],
+              [
+                "cough",
+                "toux",
+                "He has had a cough for two weeks."
+              ],
+              [
+                "headache",
+                "mal de tête",
+                "I have a headache."
+              ],
+              [
+                "medicine",
+                "médicament",
+                "Take this medicine twice a day."
+              ],
+              [
+                "clinic",
+                "clinique, dispensaire",
+                "She went to the clinic."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Chez le médecin",
+          "contenu": [
+            "Un dialogue type : « Good morning. What seems to be the problem ? — I have a high fever and a headache. — How long have you felt like this ? — For three days. — I will examine you. You should rest, drink plenty of water and take this medicine twice a day. — Thank you, doctor. » Pour décrire la durée, on emploie le present perfect avec **for** et **since** : « I have had a fever since Monday. »",
+            "On donne des conseils avec **should** (il faudrait), **must** (il faut), **had better** (vaudrait mieux) : « You had better go to the clinic. » On interdit avec **mustn’t** : « You mustn’t stop the treatment. » Au Sénégal, on se soigne dans un **health post** (poste de santé), un **health hut** (case de santé) dans les villages, un **clinic** ou un **hospital** comme l’hôpital Principal de Dakar. À Touba, à Kolda ou à Ziguinchor, des campagnes nationales distribuent régulièrement des moustiquaires aux familles : « Mosquito nets are given to families free of charge. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les gestes d’hygiène",
+          "contenu": [
+            "Pour rester en bonne santé : **wash your hands** with soap, **drink clean water**, **eat balanced meals**, **sleep enough**, **do exercise**, **go to the clinic** quand on est malade, **get vaccinated** (se faire vacciner). On formule les conseils à l’impératif : « Wash your hands before eating. » ou avec should : « You should drink boiled or treated water. »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-15-diseases"
+      ]
+    },
+    {
+      "titre": "Trois maladies à connaître",
+      "introduction": [
+        "Comprendre comment une maladie se transmet permet de s’en protéger sans stigmatiser les malades. Voici trois maladies, présentées avec la cause, les symptômes et la prévention."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le paludisme (malaria)",
+          "contenu": [
+            "Le paludisme est transmis par la piqûre d’un moustique, l’**Anopheles** femelle. On dit : « Malaria is transmitted by the bite of an infected mosquito. » Les symptômes sont la forte fièvre, les frissons et les maux de tête. La prévention : dormir sous une moustiquaire imprégnée (**treated mosquito net**), supprimer les eaux stagnantes où vivent les moustiques (**drain stagnant water**) et consulter rapidement un médecin en cas de fièvre. Le paludisme peut être grave, surtout pour les enfants et les femmes enceintes, mais il se soigne s’il est traité à temps.",
+            "Le passif est fréquent dans ces descriptions : « Malaria is caused by a parasite and is transmitted by mosquitoes. » Il se forme avec is / are + participe passé (leçon 6)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La tuberculose (tuberculosis)",
+          "contenu": [
+            "La tuberculose est une maladie des poumons causée par une bactérie. Elle se transmet par l’air quand une personne malade tousse : « Tuberculosis is spread through coughing in the air. » Les symptômes sont une toux qui dure plusieurs semaines, la fatigue et la perte de poids. Elle se soigne avec un traitement antibiotique qui dure plusieurs mois et qu’il faut suivre jusqu’au bout. La prévention : aérer les pièces, se couvrir la bouche en toussant, se faire dépister et terminer le traitement."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la cause d’une maladie et son mode de transmission : le paludisme est causé par un parasite mais transmis par le moustique. Pour la grammaire : on dit « I have a fever » avec have, jamais *I am fever. « Advice » est indénombrable : « a piece of advice » ou « some advice », jamais *advices. Après « should », le verbe reste à la base verbale sans to : « You should rest ». Enfin, au passif, on emploie le participe passé : « is transmitted », jamais *is transmit."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Le VIH et le sida (HIV / AIDS)",
+          "contenu": [
+            "Le VIH est un virus qui affaiblit le système immunitaire (**immune system**). Il se transmet par le sang et par des rapports sexuels non protégés, et de la mère à l’enfant. Il ne se transmet **jamais** par une poignée de main, un baiser, un repas partagé ou un moustique : « You cannot catch HIV by shaking hands or sharing a meal. » Un dépistage (**test**) permet de connaître son statut, et les traitements actuels permettent aux malades de vivre longtemps et en bonne santé. La prévention : se protéger, se faire dépister, ne pas partager d’objets coupants.",
+            "Pour parler des malades, on emploie des mots respectueux : « a person living with HIV », « patients », et jamais des mots blessants. On combat la **stigma** (stigmatisation) par l’information et la gentillesse : « We must support sick people with kindness. »"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Prévenir et conseiller",
+      "introduction": [
+        "Savoir expliquer comment se protéger est une compétence utile : on conseille un ami, on rédige une affiche ou on explique une campagne de santé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Donner des conseils de prévention",
+          "contenu": [
+            "Pour un conseil : « You should sleep under a mosquito net. » Pour une obligation : « Patients must finish their treatment. » Pour un conseil fort : « You had better see a doctor today. » Pour une consigne : « Don’t leave water standing. » Le proverbe « **Prevention is better than cure** » (mieux vaut prévenir que guérir) résume le message.",
+            "Pour structurer un conseil : le problème, la cause, puis la solution. « Malaria is a serious disease because it is transmitted by mosquitoes. So we should sleep under a net and drain stagnant water. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire trois conseils contre le paludisme",
+              "enonce": "Écrivez trois conseils pour éviter le paludisme dans votre quartier.",
+              "etapes": [
+                "On repère les gestes : moustiquaire, eaux stagnantes, consultation rapide.",
+                "On les formule avec should ou must, à l’infinitif sans to."
+              ],
+              "conclusion": "« You should sleep under a treated mosquito net. We must drain stagnant water. You should see a doctor quickly if you have a fever. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Rédiger une affiche de prévention",
+          "contenu": [
+            "Une affiche est courte : un titre accrocheur, trois conseils à l’impératif, un slogan. Exemple : « Stop malaria ! Sleep under a net. Clean your yard. See a doctor. Prevention is better than cure. » On emploie des phrases courtes et des verbes d’action."
+          ],
+          "methode": {
+            "titre": "Rédiger un texte de prévention",
+            "etapes": [
+              "Nommer la maladie et la cause.",
+              "Décrire deux symptômes.",
+              "Donner trois conseils avec should ou à l’impératif.",
+              "Ajouter une phrase contre la stigmatisation.",
+              "Terminer par un slogan : Prevention is better than cure."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un texte modèle",
+          "contenu": [
+            "« Malaria is a serious disease. It is transmitted by the bite of an infected mosquito. The main symptoms are a high fever, chills and headaches. To protect ourselves, we should sleep under a treated net and drain stagnant water near our houses. If you have a fever, you must see a doctor quickly. Prevention is better than cure. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Symptômes",
+      "enonce": "Traduisez : fièvre, toux, mal de tête, mal de gorge, frissons, fatigue.",
+      "corrige_etapes": [
+        "fever, cough, headache, sore throat, chills, tiredness.",
+        "On écrit une phrase : « I have a headache and a sore throat. »",
+        "Avec un symptôme, on emploie have : jamais *I am fever."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Should, must ou mustn’t",
+      "enonce": "Complétez. a) You ... sleep under a mosquito net. b) Patients ... stop the treatment. c) We ... drain stagnant water.",
+      "corrige_etapes": [
+        "a) should : conseil. b) mustn’t : on ne doit pas arrêter le traitement.",
+        "c) must ou should : il faut vider les eaux stagnantes.",
+        "Après un modal, la base verbale est sans to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Chez le médecin",
+      "enonce": "Écrivez un dialogue de six répliques chez le médecin : fièvre depuis trois jours, conseils et remerciements.",
+      "corrige_etapes": [
+        "« Good morning. What seems to be the problem ? — I have a high fever and a headache. — How long have you had them ? — For three days. — You should rest, drink plenty of water and take this medicine twice a day. — Thank you, doctor. »",
+        "Contrôle : have a fever, for + durée (present perfect), should + base verbale, remerciements.",
+        "Tout dialogue cohérent qui emploie ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Vrai ou faux ?",
+      "enonce": "Dites si c’est vrai ou faux et corrigez : a) You can catch HIV by shaking hands. b) Malaria is transmitted by a mosquito. c) Tuberculosis is spread through the air.",
+      "corrige_etapes": [
+        "a) Faux : « You cannot catch HIV by shaking hands. » b) Vrai.",
+        "c) Vrai : la tuberculose se transmet quand une personne malade tousse.",
+        "La phrase a) est un message important contre la stigmatisation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) I am fever. b) You should to rest. c) He gave me many advices. d) Malaria is transmit by mosquitoes.",
+      "corrige_etapes": [
+        "a) I have a fever. b) You should rest : pas de to après should.",
+        "c) He gave me a lot of advice : advice est indénombrable. d) Malaria is transmitted by mosquitoes : participe passé au passif.",
+        "On vérifie l’auxiliaire, le modal et le caractère indénombrable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une campagne de prévention",
+      "enonce": "Sujet : le club santé de votre collège prépare une affiche et un court texte sur le paludisme. Rédigez un texte d’une dizaine de lignes : la maladie, sa cause avec un passif, deux symptômes, trois conseils avec should ou must, une phrase pour respecter les malades et un slogan.",
+      "corrige_etapes": [
+        "Proposition : « Malaria is a serious disease. It is transmitted by the bite of an infected mosquito. The main symptoms are a high fever and chills. We should sleep under a treated net, we should drain stagnant water and we must see a doctor quickly if we have a fever. We should also respect sick people and support them with kindness. Prevention is better than cure. »",
+        "Contrôle : passif (is transmitted), symptômes, should et must avec base verbale, respect des malades, slogan.",
+        "Tout texte qui respecte ces consignes et ne contient aucune information médicale fausse est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle maladie est transmise par un moustique ?",
+      "options": [
+        "Tuberculosis",
+        "Malaria",
+        "AIDS",
+        "Flu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malaria."
+    },
+    {
+      "question": "« You should see a doctor » exprime :",
+      "options": [
+        "Un conseil",
+        "Une interdiction",
+        "Un souvenir",
+        "Une question"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should = conseil."
+    },
+    {
+      "question": "Que signifie « fever » ?",
+      "options": [
+        "Toux",
+        "Fièvre",
+        "Faim",
+        "Froid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fever = fièvre."
+    },
+    {
+      "question": "Complétez : « I ... a headache. »",
+      "options": [
+        "am",
+        "have",
+        "do",
+        "make"
+      ],
+      "correctIndex": 1,
+      "explanation": "I have a headache."
+    },
+    {
+      "question": "Complétez : « Malaria is ... by mosquitoes. »",
+      "options": [
+        "transmit",
+        "transmitted",
+        "transmitting",
+        "transmits"
+      ],
+      "correctIndex": 1,
+      "explanation": "Passif : is transmitted."
+    },
+    {
+      "question": "Peut-on attraper le VIH en serrant la main ?",
+      "options": [
+        "Oui",
+        "Non",
+        "Seulement en été",
+        "Seulement à l’école"
+      ],
+      "correctIndex": 1,
+      "explanation": "Non : le VIH ne se transmet pas par une poignée de main."
+    },
+    {
+      "question": "Que signifie « prevention is better than cure » ?",
+      "options": [
+        "Mieux vaut prévenir que guérir",
+        "Il faut guérir vite",
+        "Soigner coûte cher",
+        "La maladie est grave"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prevention = prévention."
+    },
+    {
+      "question": "« Advice » est :",
+      "options": [
+        "dénombrable",
+        "indénombrable",
+        "toujours pluriel",
+        "un verbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Advice est indénombrable."
+    },
+    {
+      "question": "Que signifie « treated mosquito net » ?",
+      "options": [
+        "Moustiquaire imprégnée",
+        "Moustique traité",
+        "Filet de pêche",
+        "Voile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Treated net = moustiquaire imprégnée."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "You should to rest.",
+        "You should rest.",
+        "You shoulds rest.",
+        "You should resting."
+      ],
+      "correctIndex": 1,
+      "explanation": "Should + base verbale."
+    },
+    {
+      "question": "« Stigma » désigne :",
+      "options": [
+        "Le rejet injuste d’une personne",
+        "Un médicament",
+        "Une fièvre",
+        "Un hôpital"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stigma = stigmatisation."
+    }
+  ],
+  "fiche_memo": [
+    "Symptôme : have a fever, a cough, a headache (jamais am).",
+    "Paludisme : moustique Anopheles, moustiquaire imprégnée, eaux stagnantes.",
+    "Tuberculose : transmise par l’air, traitement complet jusqu’au bout.",
+    "VIH : jamais transmis par une poignée de main ni un repas partagé.",
+    "Should, must, had better + base verbale ; mustn’t = interdit.",
+    "Advice est indénombrable ; prevention is better than cure."
+  ],
+  "lexique": [
+    {
+      "terme": "Fever",
+      "definition": "Fièvre."
+    },
+    {
+      "terme": "Symptom",
+      "definition": "Symptôme."
+    },
+    {
+      "terme": "Mosquito net",
+      "definition": "Moustiquaire."
+    },
+    {
+      "terme": "Prevention",
+      "definition": "Prévention."
+    },
+    {
+      "terme": "Treatment",
+      "definition": "Traitement."
+    },
+    {
+      "terme": "Immune system",
+      "definition": "Système immunitaire."
+    },
+    {
+      "terme": "Stigma",
+      "definition": "Stigmatisation, rejet injuste d’une personne malade."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Comment le paludisme se transmet-il ?",
+      "back": "Par la piqûre d’un moustique Anopheles."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Peut-on attraper le VIH en serrant la main ?",
+      "back": "Non, jamais."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment dire « j’ai de la fièvre » ?",
+      "back": "I have a fever."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment donner un conseil de santé ?",
+      "back": "You should + base verbale."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie prevention is better than cure ?",
+      "back": "Mieux vaut prévenir que guérir."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Advice : dénombrable ?",
+      "back": "Non : a piece of advice."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+  "resume_court": "Nommer les parties du corps et les symptômes courants, décrire le paludisme, la tuberculose et le VIH/sida (cause, symptômes, prévention), donner des conseils avec should, must et had better, dialoguer chez le médecin et lutter contre la stigmatisation avec respect.",
+  "schemas": [
+    {
+      "id": "4e-ang-15-diseases",
+      "titre": "Trois maladies : cause, symptômes, prévention",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois maladies, trois modes de transmission, trois préventions : le paludisme se transmet par la piqûre d’un moustique et se prévient avec une moustiquaire ; la tuberculose se transmet par l’air quand on tousse et se soigne avec un traitement complet ; le VIH se transmet par le sang et les rapports non protégés, jamais par une poignée de main\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Three diseases : cause, symptoms, prevention</text>\n  <rect x=\"20\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">MALARIA</text>\n  <text x=\"130\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"130\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bite of the Anopheles</text><text x=\"130\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mosquito</text>\n  <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">high fever, chills,</text><text x=\"130\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">headache</text>\n  <text x=\"130\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"130\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">treated mosquito net,</text><text x=\"130\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">no stagnant water,</text><text x=\"130\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">see a doctor quickly</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">TUBERCULOSIS</text>\n  <text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bacteria spread in the air</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">when a sick person coughs</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">long cough, tiredness,</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">weight loss</text>\n  <text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ventilate rooms, cover</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">your mouth when coughing,</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">finish the treatment</text>\n  <rect x=\"480\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">HIV / AIDS</text>\n  <text x=\"590\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"590\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">virus spread by blood and</text><text x=\"590\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">unprotected sexual contact</text>\n  <text x=\"590\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"590\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">weak immune system,</text><text x=\"590\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">repeated infections</text>\n  <text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"590\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protection, testing,</text><text x=\"590\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">no sharing of needles,</text><text x=\"590\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">treatment for patients</text>\n  <rect x=\"20\" y=\"282\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">You cannot catch HIV by shaking hands, sharing a meal or hugging. Prevention is better than cure.</text></svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le paludisme se transmet par le moustique et se prévient avec une moustiquaire."
+        },
+        {
+          "num": 2,
+          "label": "La tuberculose se transmet par l’air et se soigne avec un traitement suivi jusqu’au bout."
+        },
+        {
+          "num": 3,
+          "label": "Le VIH ne se transmet pas par une poignée de main ni par un repas partagé."
+        }
+      ]
+    }
+  ]
+}

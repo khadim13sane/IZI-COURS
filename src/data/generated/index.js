@@ -51318,6 +51318,3563 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-ang-09-stories-imagination",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Raconter une histoire au passé (Stories of imagination)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Employer le simple past pour les étapes du récit et le past continuous pour le décor.",
+      "Employer le past perfect pour ce qui s’est passé avant le récit.",
+      "Ordonner un récit avec des connecteurs chronologiques.",
+      "Rédiger un court conte avec un début, un événement, des péripéties et une fin."
+    ],
+    "prerequis": [
+      "Le simple past, réguliers et irréguliers (went, saw, took).",
+      "Le past continuous (was / were + verbe en -ing).",
+      "Les connecteurs and, but, because, so."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « When I arrived, the film ... already started. »",
+        "options": [
+          "has",
+          "had",
+          "was",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action antérieure à « arrived » : past perfect, had started."
+      },
+      {
+        "question": "Which expression opens a tale ?",
+        "options": [
+          "Once upon a time...",
+          "In conclusion...",
+          "Dear Sir...",
+          "For example..."
+        ],
+        "correctIndex": 0,
+        "explanation": "Once upon a time = il était une fois."
+      },
+      {
+        "question": "Complete: « While she ... , the lights went out. »",
+        "options": [
+          "was reading",
+          "read",
+          "has read",
+          "reads"
+        ],
+        "correctIndex": 0,
+        "explanation": "Action en cours interrompue : past continuous."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les temps du récit",
+        "introduction": [
+          "Les contes occupent une grande place dans la culture sénégalaise : on les raconte le soir, en famille, avec la hyène Bouki et le lièvre Leuk. Raconter une histoire en anglais demande de maîtriser trois temps du passé qui jouent chacun un rôle différent.",
+          "Cette leçon vous apprend à choisir le bon temps, à ordonner les événements et à construire un petit conte complet."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le simple past : les étapes de l’histoire",
+            "contenu": [
+              "Le **simple past** raconte les événements qui font avancer l’histoire, l’un après l’autre : « The hare ran to the river, drank some water and fell asleep. » Les verbes réguliers prennent **-ed** (walked, opened) ; les verbes irréguliers changent de forme : go → went, see → saw, take → took, come → came, say → said, find → found, make → made, give → gave.",
+              "À la forme négative, on emploie **didn’t + base verbale** : « The hyena didn’t see the trap. » Pour la question : « Did the hare win the race ? — Yes, he did. » Après didn’t et did, le verbe reste à l’infinitif sans -ed : jamais *he didn’t saw."
+            ],
+            "tableau": {
+              "titre": "Verbes irréguliers du récit",
+              "headers": [
+                "Base",
+                "Simple past",
+                "Participe passé"
+              ],
+              "rows": [
+                [
+                  "go",
+                  "went",
+                  "gone"
+                ],
+                [
+                  "see",
+                  "saw",
+                  "seen"
+                ],
+                [
+                  "take",
+                  "took",
+                  "taken"
+                ],
+                [
+                  "find",
+                  "found",
+                  "found"
+                ],
+                [
+                  "lose",
+                  "lost",
+                  "lost"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le past continuous : le décor et l’action en cours",
+            "contenu": [
+              "Le **past continuous** (was / were + verbe en -ing) décrit le décor ou une action en cours au moment où autre chose se passe : « The villagers were sleeping peacefully when a bright star fell from the sky. » L’action longue est au past continuous, l’action courte qui l’interrompt est au simple past.",
+              "On relie les deux avec **when** (devant l’action courte) ou **while** (devant l’action longue) : « While the girl was walking to the well, she met an old woman. » Deux actions longues simultanées sont toutes les deux au past continuous : « The children were playing while their mother was cooking. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le past perfect : ce qui s’est passé avant",
+            "contenu": [
+              "Le **past perfect** se forme avec **had + participe passé**. Il exprime une action antérieure à un autre moment du passé : « When the prince arrived, the dragon had already disappeared. » « Fatou couldn’t enter because she had lost her key. » Il explique le contexte : on raconte d’abord ce qui s’est passé, puis on revient en arrière pour donner la raison.",
+              "Les marqueurs fréquents sont **already** (déjà), **never… before** (jamais auparavant), **by the time** (au moment où) et **after** : « Nobody had ever seen such a wonderful light before. » La négation est « hadn’t » : « He hadn’t eaten since the morning. »"
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas le simple past, qui fait avancer le récit, et le past perfect, qui revient en arrière. On dit « When I arrived, he had left » (il est parti avant) et non *When I arrived, he left, qui signifierait qu’il est parti après. N’utilisez pas have au lieu de had : *She have lost est faux. Après had, on emploie le participe passé : « had seen », pas *had saw."
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-09-story-tenses"
+        ]
+      },
+      {
+        "titre": "Construire le récit",
+        "introduction": [
+          "Un bon récit suit un plan : on présente la situation, on introduit un événement, on raconte les péripéties, puis on termine. Les connecteurs chronologiques guident le lecteur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les connecteurs chronologiques",
+            "contenu": [
+              "Pour ouvrir un conte : **Once upon a time** (il était une fois), **Long ago** (il y a bien longtemps). Pour enchaîner : **One day** (un jour), **First** (d’abord), **Then** (puis), **Next** (ensuite), **After that** (après cela), **Suddenly** (tout à coup), **Meanwhile** (pendant ce temps), **At that moment** (à ce moment-là). Pour conclure : **Finally** (enfin), **In the end** (à la fin), **From that day on** (depuis ce jour).",
+              "Une virgule suit le plus souvent le connecteur en début de phrase : « Suddenly, a loud noise came from the forest. » Évitez de répéter « then » à chaque phrase : variez avec next, after that, soon."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le plan d’un conte",
+            "contenu": [
+              "Un conte comprend cinq moments : la **situation initiale** (qui, où, quand), l’**événement déclencheur** (« One day, a stranger arrived »), les **péripéties** (les épreuves), le **dénouement** (la solution) et la **situation finale** avec souvent une **morale** : « Slow and steady wins the race. »",
+              "Pour décrire les personnages, on emploie des adjectifs : clever (rusé), greedy (gourmand), brave, lazy, kind, cruel. Exemple : « Leuk the hare was clever, but Bouki the hyena was greedy. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mettre un récit au passé avec les trois temps",
+                "enonce": "Complétez avec le temps qui convient : « The villagers (sleep) when a star (fall). Nobody (see) such a light before. »",
+                "etapes": [
+                  "« Sleep » est le décor, une action en cours : past continuous, « were sleeping ». « Fall » est l’action courte qui interrompt : simple past, « fell ».",
+                  "« Before » indique une action antérieure : past perfect, « had ever seen », avec le participe passé de see : seen."
+                ],
+                "conclusion": "« The villagers were sleeping when a star fell. Nobody had ever seen such a light before. »"
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les dialogues dans le récit",
+            "contenu": [
+              "On rapporte les paroles avec des guillemets et un verbe de parole : said, asked, shouted, whispered, answered. « Where are you going ? » asked the hare. « To the river », answered the hyena. Le dialogue donne de la vie au récit, mais il doit rester court dans un texte de dix lignes. À la fin d’un conte, on formule souvent la morale avec un proverbe : « Honesty is the best policy » (l’honnêteté est la meilleure politique) ou « Slow and steady wins the race » (rien ne sert de courir)."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Écrire son conte",
+        "introduction": [
+          "Pour écrire un conte en anglais, on suit une méthode simple et on relit en vérifiant les temps du passé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un conte modèle",
+            "contenu": [
+              "Voici un court modèle : « Once upon a time, a clever hare lived near a river. One day, while he was drinking, a hungry hyena arrived. The hyena had not eaten for three days. Suddenly, the hare said : \"Follow me, I know a place with plenty of food.\" The hyena followed him, but the hare had prepared a deep hole. The hyena fell into it and the hare ran away. From that day on, the hyena was more careful. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Méthode de rédaction",
+            "contenu": [
+              "Avant d’écrire, on prépare les personnages, le lieu et la morale. Puis on rédige en séquence, avec un connecteur par étape, en réservant le past perfect aux explications et le past continuous au décor."
+            ],
+            "methode": {
+              "titre": "Rédiger un conte au passé",
+              "etapes": [
+                "Choisir les personnages et la morale.",
+                "Ouvrir avec Once upon a time et le décor au past continuous.",
+                "Enchaîner les étapes au simple past avec One day, Then, Suddenly.",
+                "Expliquer une cause avec le past perfect (had + participe passé).",
+                "Conclure avec Finally ou From that day on et relire les verbes."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Choisir le bon temps",
+        "enonce": "Mettez le verbe au temps qui convient. a) The hare (run) to the river. b) While the girl (walk) to school, she (meet) an old man. c) When I (arrive), the story (already begin).",
+        "corrige_etapes": [
+          "a) ran : simple past irrégulier. b) was walking, met : action longue interrompue par une action courte.",
+          "c) arrived, had already begun : l’histoire a commencé avant l’arrivée, donc past perfect.",
+          "On cherche l’ordre des événements : le plus ancien se met au past perfect."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les connecteurs",
+        "enonce": "Ordonnez les phrases avec les connecteurs : Finally / Once upon a time / Suddenly / One day. Écrivez ensuite une phrase pour chaque connecteur.",
+        "corrige_etapes": [
+          "Ordre : Once upon a time, One day, Suddenly, Finally.",
+          "Exemple : « Once upon a time, a poor farmer lived in a village near Kolda. One day, he found a golden seed. Suddenly, it began to grow. Finally, the farmer became rich. »",
+          "Chaque connecteur ouvre la phrase et est suivi d’une virgule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Verbes irréguliers",
+        "enonce": "Donnez le simple past et le participe passé de : go, see, take, find, lose, say.",
+        "corrige_etapes": [
+          "go : went, gone ; see : saw, seen ; take : took, taken.",
+          "find : found, found ; lose : lost, lost ; say : said, said.",
+          "Ces formes se mémorisent par listes ; le participe passé sert au past perfect (had + participe)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) When he arrived, we already ate. b) She didn’t saw the lion. c) They was playing in the yard. d) The prince had went home.",
+        "corrige_etapes": [
+          "a) When he arrived, we had already eaten : action antérieure, past perfect. b) She didn’t see the lion : after didn’t, base verbale.",
+          "c) They were playing in the yard : sujet pluriel. d) The prince had gone home : participe passé de go.",
+          "On vérifie l’auxiliaire (was / were, had) et la forme du verbe après l’auxiliaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Compléter un conte",
+        "enonce": "Complétez le début du conte avec les verbes entre parenthèses : « One evening, the villagers (sit) around the fire while the grandmother (tell) a story. Suddenly, a strange noise (come) from the forest. Nobody (hear) it before. »",
+        "corrige_etapes": [
+          "« were sitting » (décor), « was telling » (action en cours), « came » (action qui interrompt).",
+          "« had ever heard » ou « had heard » : l’antériorité exprimée par « before » demande le past perfect.",
+          "Le texte complet est cohérent : décor au past continuous, événement au simple past, antériorité au past perfect."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un conte",
+        "enonce": "Sujet : écrivez un conte d’une dizaine de lignes qui commence par « Once upon a time ». Il doit contenir un décor au past continuous, trois événements au simple past, une explication au past perfect, au moins quatre connecteurs et une morale.",
+        "corrige_etapes": [
+          "Proposition : « Once upon a time, a poor girl lived in a village near Thiès. One morning, while she was fetching water, she found a golden coin. She had never seen so much money before. First, she took the coin to the chief. Then, the chief said : \"You are honest, so I will help you.\" Finally, he gave her a place at school. Moral : honesty is a treasure. »",
+          "Contrôle : was fetching (décor), found, took, said, gave (simple past), had never seen (past perfect), connecteurs (Once upon a time, One morning, First, Then, Finally), morale.",
+          "Tout conte qui respecte ces consignes et la grammaire des temps est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « When I arrived, the film ... already started. »",
+        "options": [
+          "has",
+          "had",
+          "was",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past perfect : had started."
+      },
+      {
+        "question": "Quelle expression ouvre un conte ?",
+        "options": [
+          "Once upon a time",
+          "In conclusion",
+          "Dear Sir",
+          "For example"
+        ],
+        "correctIndex": 0,
+        "explanation": "Once upon a time = il était une fois."
+      },
+      {
+        "question": "Complétez : « While she ... , the lights went out. »",
+        "options": [
+          "was reading",
+          "read",
+          "has read",
+          "reads"
+        ],
+        "correctIndex": 0,
+        "explanation": "Action longue : past continuous."
+      },
+      {
+        "question": "Quel est le simple past de « see » ?",
+        "options": [
+          "seed",
+          "saw",
+          "seen",
+          "sawed"
+        ],
+        "correctIndex": 1,
+        "explanation": "See, saw, seen."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She didn’t saw it.",
+          "She didn’t see it.",
+          "She not saw it.",
+          "She didn’t seen it."
+        ],
+        "correctIndex": 1,
+        "explanation": "Didn’t + base verbale."
+      },
+      {
+        "question": "« Suddenly » signifie :",
+        "options": [
+          "Tout à coup",
+          "Enfin",
+          "Pendant ce temps",
+          "Ensuite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Suddenly = tout à coup."
+      },
+      {
+        "question": "Quel temps exprime une action antérieure à un moment du passé ?",
+        "options": [
+          "Past perfect",
+          "Simple past",
+          "Present perfect",
+          "Future"
+        ],
+        "correctIndex": 0,
+        "explanation": "Had + participe passé."
+      },
+      {
+        "question": "Complétez : « The children ... when the rain started. »",
+        "options": [
+          "played",
+          "were playing",
+          "have played",
+          "play"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action en cours interrompue."
+      },
+      {
+        "question": "« Meanwhile » signifie :",
+        "options": [
+          "Pendant ce temps",
+          "Jamais",
+          "Parce que",
+          "Donc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meanwhile = pendant ce temps."
+      },
+      {
+        "question": "Quel est le participe passé de « take » ?",
+        "options": [
+          "took",
+          "taken",
+          "taked",
+          "takes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Take, took, taken."
+      },
+      {
+        "question": "« Had + participe passé » forme :",
+        "options": [
+          "Le past perfect",
+          "Le present perfect",
+          "Le futur",
+          "L’impératif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Had + participe passé = past perfect."
+      }
+    ],
+    "fiche_memo": [
+      "Simple past : les événements qui font avancer le récit.",
+      "Past continuous : le décor et l’action en cours (was / were + -ing).",
+      "Past perfect : had + participe passé, pour ce qui s’est passé avant.",
+      "When + action courte ; while + action longue.",
+      "Connecteurs : once upon a time, one day, suddenly, meanwhile, finally.",
+      "Après didn’t, le verbe est à la base verbale."
+    ],
+    "lexique": [
+      {
+        "terme": "Once upon a time",
+        "definition": "Il était une fois."
+      },
+      {
+        "terme": "Suddenly",
+        "definition": "Tout à coup."
+      },
+      {
+        "terme": "Meanwhile",
+        "definition": "Pendant ce temps."
+      },
+      {
+        "terme": "Plot",
+        "definition": "Intrigue, enchaînement des événements d’une histoire."
+      },
+      {
+        "terme": "Moral",
+        "definition": "Leçon tirée d’un conte."
+      },
+      {
+        "terme": "Hare",
+        "definition": "Lièvre (Leuk dans les contes wolofs)."
+      },
+      {
+        "terme": "Hyena",
+        "definition": "Hyène (Bouki dans les contes wolofs)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quel temps pour faire avancer le récit ?",
+        "back": "Le simple past."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment former le past perfect ?",
+        "back": "Had + participe passé."
+      },
+      {
+        "tag": "Propriété",
+        "front": "When ou while devant l’action longue ?",
+        "back": "While devant l’action longue ; when devant l’action courte."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie once upon a time ?",
+        "back": "Il était une fois."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Participe passé de go et see ?",
+        "back": "Gone et seen."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel temps pour le décor ?",
+        "back": "Le past continuous."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Voyager, communiquer et raconter",
+    "resume_court": "Raconter un conte ou une histoire imaginaire en combinant simple past, past continuous et past perfect, ordonner le récit avec des connecteurs chronologiques (once upon a time, suddenly, meanwhile, finally) et construire un conte avec situation initiale, événement déclencheur, péripéties et fin.",
+    "schemas": [
+      {
+        "id": "4e-ang-09-story-tenses",
+        "titre": "Les trois temps du récit",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des temps du récit : le past perfect pour ce qui s’est passé avant, le past continuous pour le décor et l’action en cours, le simple past pour les événements qui font avancer l’histoire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Telling a story : three past tenses</text>\n  <line x1=\"40\" y1=\"84\" x2=\"680\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"130\" cy=\"84\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"360\" cy=\"84\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"590\" cy=\"84\" r=\"8\" fill=\"#10B981\"/>\n  <text x=\"130\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">BEFORE</text><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">BACKGROUND</text><text x=\"590\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">MAIN EVENTS</text>\n  <rect x=\"30\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">past perfect</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">had + past participle</text><text x=\"130\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">She had lost her key.</text><text x=\"130\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">earlier than the story</text>\n  <rect x=\"260\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">past continuous</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">was / were + verb-ing</text><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">The villagers were sleeping.</text><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">scene, action in progress</text>\n  <rect x=\"490\" y=\"108\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">simple past</text><text x=\"590\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">verb + ed / irregular</text><text x=\"590\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A star fell from the sky.</text><text x=\"590\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">each step of the plot</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Once upon a time... One day... Suddenly... Meanwhile... Finally...</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">When + simple past, while + past continuous : While I was walking, I saw a hare.</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le past perfect revient en arrière : il donne la cause ou le contexte."
+          },
+          {
+            "num": 2,
+            "label": "Le past continuous décrit le décor et l’action en cours."
+          },
+          {
+            "num": 3,
+            "label": "Le simple past fait avancer le récit étape par étape."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-10-careers-employment",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Les métiers et l’entretien d’embauche (Careers and employment)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Nommer des métiers modernes et traditionnels et dire ce que font ceux qui les exercent.",
+      "Décrire ses qualités et ses compétences.",
+      "Parler de son projet professionnel avec would like to et want to.",
+      "Répondre à un entretien d’embauche avec politesse."
+    ],
+    "prerequis": [
+      "Le present simple pour décrire une activité.",
+      "Les adjectifs de caractère vus dans la leçon 1.",
+      "Le modal can pour la capacité (leçon 8)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « I would like ... an engineer. »",
+        "options": [
+          "become",
+          "to become",
+          "becoming",
+          "becomes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Would like + to + base verbale."
+      },
+      {
+        "question": "What does « reliable » mean ?",
+        "options": [
+          "en retard",
+          "fiable",
+          "timide",
+          "riche"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reliable = fiable, digne de confiance."
+      },
+      {
+        "question": "Which job treats sick people ?",
+        "options": [
+          "a carpenter",
+          "a doctor",
+          "a lawyer",
+          "a farmer"
+        ],
+        "correctIndex": 1,
+        "explanation": "A doctor soigne les malades."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les métiers",
+        "introduction": [
+          "Que voulez-vous faire plus tard ? Médecin, enseignant, ingénieur, menuisier, agriculteur ? Au Sénégal, les métiers traditionnels côtoient les métiers modernes, de l’agriculture à l’informatique en passant par le commerce et la santé.",
+          "Cette leçon permet de parler de métiers en anglais, de décrire ses qualités et de se préparer à un premier entretien."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Métiers modernes et traditionnels",
+            "contenu": [
+              "Les métiers modernes sont : **engineer** (ingénieur), **computer programmer** (informaticien), **nurse** (infirmier ou infirmière), **doctor**, **lawyer** (avocat), **journalist**, **accountant** (comptable), **teacher**, **pilot**, **entrepreneur** (chef d’entreprise). Les métiers traditionnels sont : **farmer** (agriculteur), **fisherman** (pêcheur), **carpenter** (menuisier), **blacksmith** (forgeron), **tailor** (tailleur), **weaver** (tisserand), **potter** (potier), **butcher** (boucher) et **trader** (commerçant).",
+              "Devant un métier, on emploie l’article « a » ou « an » : « My father is a carpenter », « She is an engineer. » On dit « an » devant une voyelle. Pour demander le métier : « What does your mother do ? — She is a nurse. » ou « What is your job ? »"
+            ],
+            "tableau": {
+              "titre": "Métiers",
+              "headers": [
+                "Job",
+                "Français",
+                "Ce qu’il ou elle fait"
+              ],
+              "rows": [
+                [
+                  "nurse",
+                  "infirmier, infirmière",
+                  "She looks after sick people."
+                ],
+                [
+                  "carpenter",
+                  "menuisier",
+                  "He makes tables and doors."
+                ],
+                [
+                  "accountant",
+                  "comptable",
+                  "He keeps the accounts of a company."
+                ],
+                [
+                  "journalist",
+                  "journaliste",
+                  "She writes articles and reports the news."
+                ],
+                [
+                  "farmer",
+                  "agriculteur",
+                  "He grows millet and peanuts."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Décrire ce que fait un métier",
+            "contenu": [
+              "Pour décrire une activité, on emploie le **present simple** à la troisième personne, avec un s : « A teacher teaches students », « A nurse helps patients », « A driver takes passengers to Thiès. » Les verbes en -y précédés d’une consonne changent en -ies : study → studies, carry → carries. Attention : « work as » signifie « travailler comme » : « He works as a mechanic. »",
+              "Pour parler d’un lieu de travail : « She works in a hospital / at a bank / for a company. » On emploie **in** devant une ville ou un grand lieu, **at** devant un endroit précis, **for** devant un employeur."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Parler de son projet professionnel",
+            "contenu": [
+              "Pour exprimer un souhait : « I want to be a doctor » (je veux être médecin), « I would like to become an engineer » (j’aimerais devenir ingénieur). **Would like** est plus poli que **want**. On donne une raison avec « because » : « I would like to be a teacher because I love helping children. » Pour demander : « What would you like to be ? » Après « would like » et « want », on met toujours « **to** » + base verbale."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-10-job-interview"
+        ]
+      },
+      {
+        "titre": "Qualités et compétences",
+        "introduction": [
+          "Un employeur cherche des qualités humaines autant que des diplômes. Savoir les nommer et les illustrer par un exemple est essentiel."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les qualités recherchées",
+            "contenu": [
+              "Les qualités les plus recherchées sont : **punctual** (ponctuel), **reliable** (fiable), **hardworking** (travailleur), **polite** (poli), **creative** (créatif), **honest** (honnête), **patient**, **organised** (organisé), **motivated** (motivé) et **good at teamwork** (efficace en équipe). Pour les compétences : **I speak French, Wolof and English**, **I can use a computer**, **I am good at maths**.",
+              "La structure « **good at** + nom ou verbe en -ing » exprime une compétence : « I am good at drawing », « She is good at maths. » On ne dit pas *good in. Pour une faiblesse : « I am not very good at cooking. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Illustrer une qualité par un exemple",
+            "contenu": [
+              "Dire « I am reliable » ne suffit pas : on donne un exemple au passé ou au présent. « I am reliable : I have never missed a day at school. » « I am hardworking : I help my father at the shop every weekend. » L’exemple rend l’affirmation crédible."
+            ],
+            "attention": "Méthode et pièges fréquents : après « would like » et « want », on met « to » + base verbale : « I would like to become an engineer », jamais *I would like become. Ne confondez pas « work » (travailler : « I work in Dakar ») et « job » (le métier : « It is a good job »). Enfin, on dit « a nurse » avec un article : *She is nurse est faux. Pour « good », on dit « good at » et non *good in."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Comparer deux métiers",
+            "contenu": [
+              "Pour comparer, on réutilise les comparatifs : « A doctor earns more than a teacher, but a teacher has more holidays. » « Being a farmer is harder than being a clerk. » On peut aussi exprimer une préférence : « I prefer working outdoors to working in an office. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Se présenter pour un poste",
+                "enonce": "Présentez-vous en quatre phrases pour un poste de vendeur dans une boutique : qualités, langues et projet.",
+                "etapes": [
+                  "On commence par la présentation : « My name is Ibrahima Sy and I am sixteen. »",
+                  "On ajoute deux qualités et une compétence avec un exemple, puis le projet avec would like to."
+                ],
+                "conclusion": "« My name is Ibrahima Sy and I am sixteen. I am reliable and punctual. I speak French, Wolof and English. I would like to work in your shop because I enjoy talking to people. »"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "L’entretien d’embauche",
+        "introduction": [
+          "L’entretien est la première rencontre avec un employeur. Il suit un déroulement assez stable, que l’on peut préparer à l’avance."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les questions les plus fréquentes",
+            "contenu": [
+              "Les questions habituelles sont : « Tell me about yourself. », « Why do you want this job ? », « What are your main skills ? », « What are your strengths ? », « Can you work in a team ? », « When can you start ? ». Les réponses sont courtes et précises : « I want this job because I like working with people. I am hardworking and I can use a computer. I can start next Monday. » Pour demander de répéter : « Could you repeat that, please ? » Pour gagner du temps : « Let me think for a moment. » Ces formules évitent le silence et restent polies."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Poser une question et conclure",
+            "contenu": [
+              "À la fin, le candidat pose lui-même une question polie : « Could you tell me what the working hours are ? » ou « What is the salary ? » Il conclut : « Thank you very much for your time. I look forward to hearing from you. » Il serre la main, sourit et regarde son interlocuteur."
+            ],
+            "methode": {
+              "titre": "Préparer un entretien",
+              "etapes": [
+                "Se présenter : name, age, studies.",
+                "Choisir trois qualités avec un exemple chacune.",
+                "Préparer une réponse à « Why do you want this job ? » avec would like to et because.",
+                "Préparer une question polie à poser.",
+                "Conclure en remerciant : Thank you for your time."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un dialogue modèle",
+            "contenu": [
+              "« Good morning, Miss Fall. Please sit down. — Thank you. — Why do you want this job ? — Because I would like to work as a nurse and help people. — What are your strengths ? — I am reliable and patient. I can also speak three languages. — Excellent. When can you start ? — I can start on Monday. — Thank you for coming. — Thank you very much. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer métier et activité",
+        "enonce": "Associez : nurse, carpenter, accountant, journalist, farmer avec : keeps the accounts, makes doors, grows millet, looks after patients, reports the news.",
+        "corrige_etapes": [
+          "nurse : looks after patients ; carpenter : makes doors ; accountant : keeps the accounts.",
+          "journalist : reports the news ; farmer : grows millet.",
+          "On écrit une phrase complète : « A nurse looks after patients. » avec le s de la troisième personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Would like to",
+        "enonce": "Complétez avec la forme correcte. a) I would like ... a doctor. b) She wants ... in Dakar. c) What would you like ... ?",
+        "corrige_etapes": [
+          "a) I would like to be a doctor. b) She wants to work in Dakar.",
+          "c) What would you like to be ? Après would like et want, on emploie to + base verbale.",
+          "Jamais *I would like become ni *she wants to works."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Qualités",
+        "enonce": "Traduisez : ponctuel, fiable, travailleur, créatif, poli. Puis écrivez une phrase avec « good at ».",
+        "corrige_etapes": [
+          "punctual, reliable, hardworking, creative, polite.",
+          "Exemple : « I am good at maths and I am good at working in a team. »",
+          "Good at est suivi d’un nom ou d’un verbe en -ing, jamais good in."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) She is nurse. b) I would like become a pilot. c) He works as an carpenter. d) I am good in maths.",
+        "corrige_etapes": [
+          "a) She is a nurse : article devant un métier. b) I would like to become a pilot.",
+          "c) He works as a carpenter : a devant une consonne. d) I am good at maths.",
+          "On vérifie l’article, le to après would like et la préposition après good."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un dialogue d’entretien",
+        "enonce": "Écrivez un dialogue de six répliques entre un recruteur et un candidat pour un poste de vendeur.",
+        "corrige_etapes": [
+          "« Good morning. Please sit down. — Thank you. — Why do you want this job ? — I would like to work here because I enjoy talking to customers. — What are your strengths ? — I am punctual and hardworking. I can speak French, Wolof and English. — When can you start ? — Next Monday. Thank you very much. »",
+          "Contrôle : formules de politesse, would like to, deux qualités, une question sur la date.",
+          "Tout dialogue cohérent qui utilise ces structures est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Se présenter pour un emploi",
+        "enonce": "Sujet : vous postulez à un emploi de vacances dans un centre de santé. Rédigez un texte d’une dizaine de lignes où vous vous présentez, nommez deux qualités avec exemple, dites ce que vous voulez devenir plus tard avec would like to et because, et posez une question polie.",
+        "corrige_etapes": [
+          "Proposition : « My name is Khady Ba and I am fifteen. I live in Pikine and I am a student. I am punctual : I have never been late to school this year. I am also patient : I help my little brother with his homework every evening. I would like to become a nurse because I enjoy helping people. Could you tell me what the working hours are ? Thank you very much for your time. »",
+          "Contrôle : deux qualités illustrées, would like to become, because, article devant le métier, question polie.",
+          "Tout texte qui respecte ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « I would like ... an engineer. »",
+        "options": [
+          "become",
+          "to become",
+          "becoming",
+          "becomes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Would like + to + base verbale."
+      },
+      {
+        "question": "Que signifie « reliable » ?",
+        "options": [
+          "En retard",
+          "Fiable",
+          "Timide",
+          "Riche"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reliable = fiable."
+      },
+      {
+        "question": "Quel métier soigne les malades ?",
+        "options": [
+          "A carpenter",
+          "A doctor",
+          "A lawyer",
+          "A farmer"
+        ],
+        "correctIndex": 1,
+        "explanation": "A doctor soigne."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She is nurse.",
+          "She is a nurse.",
+          "She is the nurse job.",
+          "She nurse."
+        ],
+        "correctIndex": 1,
+        "explanation": "Article devant le métier."
+      },
+      {
+        "question": "« I am good ... maths. »",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "of"
+        ],
+        "correctIndex": 1,
+        "explanation": "Good at."
+      },
+      {
+        "question": "Que signifie « punctual » ?",
+        "options": [
+          "Ponctuel",
+          "Poli",
+          "Pauvre",
+          "Puissant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Punctual = ponctuel."
+      },
+      {
+        "question": "Quelle formule est la plus polie pour exprimer un souhait ?",
+        "options": [
+          "I want a job.",
+          "I would like a job.",
+          "Give me a job.",
+          "I need job."
+        ],
+        "correctIndex": 1,
+        "explanation": "Would like est plus poli."
+      },
+      {
+        "question": "« Tell me about yourself » signifie :",
+        "options": [
+          "Parlez-moi de vous",
+          "Dites-moi où vous habitez",
+          "Quittez la salle",
+          "Répétez"
+        ],
+        "correctIndex": 0,
+        "explanation": "Question d’ouverture d’un entretien."
+      },
+      {
+        "question": "Complétez : « A teacher ... students. »",
+        "options": [
+          "teach",
+          "teaches",
+          "teaching",
+          "teached"
+        ],
+        "correctIndex": 1,
+        "explanation": "Troisième personne : teaches."
+      },
+      {
+        "question": "Quel mot désigne un menuisier ?",
+        "options": [
+          "Carpenter",
+          "Tailor",
+          "Butcher",
+          "Potter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Carpenter = menuisier."
+      },
+      {
+        "question": "« He works ... a mechanic. »",
+        "options": [
+          "as",
+          "like in",
+          "for as",
+          "at"
+        ],
+        "correctIndex": 0,
+        "explanation": "Work as = travailler comme."
+      }
+    ],
+    "fiche_memo": [
+      "Un métier prend un article : a nurse, an engineer.",
+      "Would like to / want to + base verbale.",
+      "Good at + nom ou verbe en -ing.",
+      "Qualités : punctual, reliable, hardworking, polite, creative.",
+      "Present simple pour décrire un métier : a teacher teaches students.",
+      "Entretien : saluer, présenter ses qualités, dire son projet, remercier."
+    ],
+    "lexique": [
+      {
+        "terme": "Employer",
+        "definition": "Employeur : celui qui donne du travail."
+      },
+      {
+        "terme": "Skill",
+        "definition": "Compétence."
+      },
+      {
+        "terme": "Punctual",
+        "definition": "Ponctuel."
+      },
+      {
+        "terme": "Reliable",
+        "definition": "Fiable, digne de confiance."
+      },
+      {
+        "terme": "Job interview",
+        "definition": "Entretien d’embauche."
+      },
+      {
+        "terme": "Strength",
+        "definition": "Point fort."
+      },
+      {
+        "terme": "Salary",
+        "definition": "Salaire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment dire « j’aimerais devenir médecin » ?",
+        "back": "I would like to become a doctor."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Good in ou good at ?",
+        "back": "Good at."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Article devant un métier ?",
+        "back": "A ou an : she is a nurse."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie reliable ?",
+        "back": "Fiable."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment terminer un entretien ?",
+        "back": "Thank you very much for your time."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment décrire un métier ?",
+        "back": "Present simple, troisième personne avec s."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Métiers et emploi",
+    "resume_court": "Nommer les métiers modernes et traditionnels du Sénégal, décrire ses qualités et ses compétences (reliable, punctual, good at), parler de son projet professionnel avec would like to et want to, et préparer un entretien d’embauche avec les questions et réponses usuelles.",
+    "schemas": [
+      {
+        "id": "4e-ang-10-job-interview",
+        "titre": "Un entretien en quatre étapes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Préparer un entretien d’embauche en anglais : quatre étapes, se présenter, parler de ses qualités, parler de ses projets avec would like to, poser une question et remercier\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">A job interview in four steps</text>\n  <rect x=\"20\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">1. GREET</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Good morning,</text><text x=\"95\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mr Diop.</text><text x=\"95\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thank you for</text><text x=\"95\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">seeing me.</text>\n  <line x1=\"172\" y1=\"109\" x2=\"182\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"182,101 196,109 182,117\" fill=\"#0F172A\"/>\n  <rect x=\"198\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"273\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">2. SKILLS</text><text x=\"273\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am reliable</text><text x=\"273\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">and punctual.</text><text x=\"273\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can use a</text><text x=\"273\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">computer.</text>\n  <line x1=\"350\" y1=\"109\" x2=\"360\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"360,101 374,109 360,117\" fill=\"#0F172A\"/>\n  <rect x=\"376\" y=\"44\" width=\"150\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"451\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">3. PROJECT</text><text x=\"451\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I would like</text><text x=\"451\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">to work as</text><text x=\"451\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">a nurse because</text><text x=\"451\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I like helping.</text>\n  <line x1=\"528\" y1=\"109\" x2=\"538\" y2=\"109\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,101 552,109 538,117\" fill=\"#0F172A\"/>\n  <rect x=\"554\" y=\"44\" width=\"146\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"627\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">4. CLOSE</text><text x=\"627\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">What is the</text><text x=\"627\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">salary ?</text><text x=\"627\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Thank you very</text><text x=\"627\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">much. Goodbye.</text>\n  <text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Never say *I would like become : always would like TO + base verb</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am good at + noun / verb-ing : I am good at teamwork. I am good at cooking.</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I want to be / I would like to be + job : I would like to be an engineer.</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Use a / an before a job : a nurse, an engineer</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On salue et on remercie avant de se présenter."
+          },
+          {
+            "num": 2,
+            "label": "On présente ses qualités avec un exemple."
+          },
+          {
+            "num": 3,
+            "label": "On dit son projet avec would like to puis on conclut poliment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-11-letters-ads-charts",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Annonces, lettres et graphiques (Letters, ads and charts)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Lire et comprendre une annonce d’emploi.",
+      "Rédiger une lettre de motivation formelle avec les bonnes formules.",
+      "Décrire l’évolution de chiffres avec rise, fall, remain stable.",
+      "Comparer des données avec more than, less than, the highest, the lowest."
+    ],
+    "prerequis": [
+      "Le vocabulaire des métiers et des qualités (leçon 10).",
+      "Le simple past et le present perfect.",
+      "Les comparatifs et superlatifs des adjectifs."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which ending matches « Dear Sir or Madam, » ?",
+        "options": [
+          "Love,",
+          "Yours sincerely,",
+          "Yours faithfully,",
+          "See you,"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dear Sir or Madam se termine par Yours faithfully."
+      },
+      {
+        "question": "What does « deadline » mean ?",
+        "options": [
+          "salaire",
+          "date limite",
+          "diplôme",
+          "adresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deadline = date limite."
+      },
+      {
+        "question": "Which verb means « augmenter » ?",
+        "options": [
+          "to fall",
+          "to rise",
+          "to drop",
+          "to stay"
+        ],
+        "correctIndex": 1,
+        "explanation": "To rise = augmenter."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Lire une annonce d’emploi",
+        "introduction": [
+          "Pour trouver un travail ou un stage, il faut savoir lire une annonce, puis y répondre par une lettre. Les journaux sénégalais, les affiches et les sites d’emploi publient chaque jour des offres, de plus en plus en anglais dans les entreprises internationales installées à Dakar.",
+          "Cette leçon enseigne à lire une annonce, à écrire une lettre de candidature et à commenter un graphique, trois tâches très présentes dans les examens d’anglais."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les rubriques d’une annonce",
+            "contenu": [
+              "Une annonce d’emploi comporte des rubriques fixes : **Job title** (intitulé du poste), **Company** (entreprise), **Location** (lieu), **Requirements** (exigences : diplôme, expérience, langues), **Duties** (tâches), **Salary** (salaire), **Deadline** (date limite de candidature) et **Contact** (à qui écrire). Les phrases sont courtes et sans verbe conjugué : « Experience required », « Apply before 30 June ».",
+              "Voici un exemple : « Wanted : Sales assistant. Dakar shop. Requirements : good French and English, polite and reliable. Salary : 120 000 CFA francs a month. Apply before 30 June. Send your letter to the manager. »"
+            ],
+            "tableau": {
+              "titre": "Vocabulaire des annonces",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "wanted",
+                  "recherché",
+                  "Wanted : a driver."
+                ],
+                [
+                  "requirements",
+                  "exigences",
+                  "Requirements : a diploma and two years’ experience."
+                ],
+                [
+                  "salary",
+                  "salaire",
+                  "Salary : 150 000 CFA francs."
+                ],
+                [
+                  "deadline",
+                  "date limite",
+                  "The deadline is 30 June."
+                ],
+                [
+                  "apply for",
+                  "postuler à",
+                  "I apply for the job."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Comprendre les exigences",
+            "contenu": [
+              "Pour savoir si l’on peut postuler, on compare ses qualités aux exigences : « The job requires good English, and I speak English very well. » Les expressions utiles sont : **be required to** (devoir), **be experienced in** (avoir de l’expérience en), **be able to** (être capable de), **full-time** (à plein temps), **part-time** (à temps partiel), **temporary** (temporaire).",
+              "On dit « apply **for** a job » (postuler à un emploi) et « apply **to** a company » (postuler auprès d’une entreprise). La préposition « for » est la plus fréquente : « I am writing to apply for the post of sales assistant. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Répondre à une annonce par écrit",
+            "contenu": [
+              "La réponse à une annonce est une lettre formelle. Elle doit mentionner le poste, la date et le support de l’annonce, les qualités du candidat et une demande d’entretien. Un ton poli et un style simple sont plus efficaces qu’un style compliqué. On évite les abréviations familières : « I’m » devient « I am » et « can’t » devient « cannot » dans une lettre très formelle."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-11-letter-chart"
+        ]
+      },
+      {
+        "titre": "Écrire une lettre formelle",
+        "introduction": [
+          "Une lettre de candidature suit une mise en page et des formules très codifiées. Les respecter montre le sérieux du candidat."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La mise en page",
+            "contenu": [
+              "En haut, à droite ou à gauche, on écrit son adresse puis la date : « 12 Rue Carnot, Dakar. 10 June 2025. » Vient ensuite l’adresse du destinataire. L’**appel** s’écrit sur une ligne : « Dear Sir or Madam, » si l’on ne connaît pas le nom, « Dear Mr Diop, » ou « Dear Mrs Fall, » si on le connaît. Le corps de la lettre contient trois paragraphes : le motif, les qualités, la demande d’entretien. La formule finale précède la signature.",
+              "Règle essentielle : « Dear Sir or Madam » se termine par « **Yours faithfully** », alors que « Dear Mr Diop » se termine par « **Yours sincerely** ». On met une virgule après la formule finale, puis son nom en dessous."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les formules utiles",
+            "contenu": [
+              "Pour ouvrir : « I am writing to apply for the post of... », « I am writing in reply to your advertisement in... ». Pour présenter ses qualités : « I am hardworking and reliable. », « I have experience in... ». Pour demander un entretien : « I would be grateful if you could invite me for an interview. » Pour conclure : « I look forward to hearing from you. », « Thank you for your time and consideration. »"
+            ],
+            "attention": "Méthode et pièges fréquents : n’associez pas « Dear Sir or Madam » avec « Yours sincerely » : c’est Yours faithfully. Inversement, « Dear Mr Diop » demande Yours sincerely. Ne terminez jamais une lettre formelle par *Love ou *See you. On écrit « apply for a job » et non *apply a job. Enfin, « look forward to » est suivi d’un nom ou d’un verbe en -ing : « I look forward to hearing from you », jamais *to hear."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Un exemple de lettre",
+            "contenu": [
+              "« Dear Sir or Madam, I am writing to apply for the job of sales assistant advertised in Le Soleil on 5 June. I am sixteen and I am a student in Dakar. I am hardworking and I speak French, Wolof and English. I would be grateful if you could invite me for an interview. I look forward to hearing from you. Yours faithfully, Awa Sarr. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir la bonne formule finale",
+                "enonce": "Quelle formule finale pour : a) Dear Sir or Madam ; b) Dear Mrs Fall ?",
+                "etapes": [
+                  "On regarde si le nom du destinataire est connu : en a), il est inconnu ; en b), il est connu.",
+                  "Inconnu : Yours faithfully. Connu : Yours sincerely."
+                ],
+                "conclusion": "a) Yours faithfully ; b) Yours sincerely."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Décrire un graphique",
+        "introduction": [
+          "Les sujets d’examen proposent souvent un tableau ou un graphique à commenter. On décrit alors l’évolution, on compare les valeurs, puis on conclut."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les verbes d’évolution",
+            "contenu": [
+              "Pour une hausse : **to rise**, **to increase**, **to go up**, **to grow**. Pour une baisse : **to fall**, **to decrease**, **to go down**, **to drop**. Pour une stabilité : **to remain stable**, **to stay the same**. Au passé, on emploie le simple past avec une date : « The number of visitors rose from 90 to 120 between 2020 and 2021. » Avec « from … to », on donne le début et la fin. Les participes irréguliers sont : rise → rose → risen, fall → fell → fallen.",
+              "On peut ajouter un adverbe pour nuancer : **slightly** (légèrement), **sharply** (fortement), **steadily** (régulièrement), **suddenly**. « The number of visitors rose steadily until 2024. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Comparer et conclure",
+            "contenu": [
+              "Pour comparer, on emploie les comparatifs et les superlatifs : « There were more visitors in 2022 than in 2021. » « 2024 was the year with the highest number of visitors. » « 2020 had the lowest figure. » Pour conclure : « In conclusion, the number of visitors increased over the five years. » Avec « the number of », le verbe est au singulier : « The number of visitors is high. »"
+            ],
+            "methode": {
+              "titre": "Commenter un graphique",
+              "etapes": [
+                "Lire le titre et les unités (hundreds, percent, CFA francs).",
+                "Décrire la tendance générale avec rise, fall ou remain stable.",
+                "Citer deux chiffres précis avec from … to.",
+                "Comparer le plus haut (highest) et le plus bas (lowest).",
+                "Conclure en une phrase avec In conclusion."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un exemple de commentaire",
+            "contenu": [
+              "Le diagramme de la leçon montre le nombre de visiteurs d’un centre numérique, en centaines. « The chart shows the number of visitors to a digital centre between 2020 and 2024. The number rose from 90 in 2020 to 150 in 2022. It fell slightly to 135 in 2023, but it reached its highest level in 2024, with 175 visitors. In conclusion, the number of visitors increased over the period. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Lire une annonce",
+        "enonce": "À partir de l’annonce « Wanted : sales assistant. Requirements : French and English. Salary : 120 000 CFA francs. Apply before 30 June », répondez : a) Quel est le poste ? b) Quelles langues ? c) Quel est le salaire ? d) Quelle est la date limite ?",
+        "corrige_etapes": [
+          "a) sales assistant (vendeur). b) French and English. c) 120 000 CFA francs a month.",
+          "d) 30 June : c’est la date limite (deadline).",
+          "On repère les rubriques : job title, requirements, salary, deadline."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les formules",
+        "enonce": "Choisissez la formule finale. a) Dear Sir or Madam, ... b) Dear Mr Sow, ... c) Dear Mrs Fall, ...",
+        "corrige_etapes": [
+          "a) Yours faithfully : destinataire inconnu. b) Yours sincerely : nom connu.",
+          "c) Yours sincerely : nom connu.",
+          "La règle : nom inconnu, Yours faithfully ; nom connu, Yours sincerely."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Verbes d’évolution",
+        "enonce": "Complétez avec rose, fell ou remained stable. a) The number of students ... from 200 to 260. b) The price ... from 500 to 450 CFA francs. c) The temperature ... at 30 degrees all week.",
+        "corrige_etapes": [
+          "a) rose : hausse de 200 à 260. b) fell : baisse de 500 à 450.",
+          "c) remained stable : aucun changement.",
+          "On compare le chiffre de départ et le chiffre d’arrivée pour choisir le verbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger la lettre",
+        "enonce": "Corrigez : a) Dear Sir or Madam, ... Yours sincerely. b) I am writing for apply the job. c) I look forward to hear from you. d) Dear Mr Diop, ... Love, Awa.",
+        "corrige_etapes": [
+          "a) Yours faithfully. b) I am writing to apply for the job.",
+          "c) I look forward to hearing from you. d) Yours sincerely, Awa Sarr.",
+          "On vérifie l’appel et la formule finale, puis les structures to apply for et look forward to + -ing."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire un tableau",
+        "enonce": "Décrivez le tableau : Ventes de bissap (en bouteilles) : lundi 40, mardi 60, mercredi 90, jeudi 70, vendredi 100.",
+        "corrige_etapes": [
+          "« The sales of bissap rose from 40 bottles on Monday to 90 on Wednesday. They fell to 70 on Thursday, then reached the highest figure on Friday, with 100 bottles. »",
+          "Contrôle : rose, fell, from … to, the highest.",
+          "On peut conclure : In conclusion, the sales increased during the week."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Répondre à une annonce",
+        "enonce": "Sujet : vous lisez l’annonce « Wanted : receptionist for a Dakar hotel. Good English required. Apply to the manager before 15 July ». Rédigez une lettre de candidature d’une dizaine de lignes avec l’appel, le motif, deux qualités, la demande d’entretien et la formule finale.",
+        "corrige_etapes": [
+          "Proposition : « Dear Sir or Madam, I am writing to apply for the post of receptionist advertised in your hotel. I am sixteen and I study English at school. I am polite and punctual, and I speak French, Wolof and English. I would be grateful if you could invite me for an interview. I look forward to hearing from you. Yours faithfully, Seynabou Gueye. »",
+          "Contrôle : Dear Sir or Madam avec Yours faithfully, I am writing to apply for, deux qualités, look forward to hearing.",
+          "Toute lettre qui respecte ces consignes est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle formule finale correspond à « Dear Sir or Madam, » ?",
+        "options": [
+          "Love,",
+          "Yours sincerely,",
+          "Yours faithfully,",
+          "See you,"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nom inconnu : Yours faithfully."
+      },
+      {
+        "question": "Que signifie « deadline » ?",
+        "options": [
+          "Salaire",
+          "Date limite",
+          "Diplôme",
+          "Adresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deadline = date limite."
+      },
+      {
+        "question": "Quel verbe signifie « augmenter » ?",
+        "options": [
+          "to fall",
+          "to rise",
+          "to drop",
+          "to stay"
+        ],
+        "correctIndex": 1,
+        "explanation": "To rise."
+      },
+      {
+        "question": "Complétez : « I am writing to apply ... the job. »",
+        "options": [
+          "for",
+          "to",
+          "at",
+          "in"
+        ],
+        "correctIndex": 0,
+        "explanation": "Apply for."
+      },
+      {
+        "question": "« I look forward to ... from you. »",
+        "options": [
+          "hear",
+          "hearing",
+          "heard",
+          "hears"
+        ],
+        "correctIndex": 1,
+        "explanation": "Look forward to + -ing."
+      },
+      {
+        "question": "Que signifie « requirements » ?",
+        "options": [
+          "Exigences",
+          "Salaire",
+          "Lieu",
+          "Adresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Requirements = exigences."
+      },
+      {
+        "question": "« The number of visitors ... slightly. » (baisse, passé)",
+        "options": [
+          "fell",
+          "rose",
+          "raised",
+          "falls"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fell = baissa."
+      },
+      {
+        "question": "Quel est le superlatif de « high » ?",
+        "options": [
+          "higher",
+          "the highest",
+          "more high",
+          "the most high"
+        ],
+        "correctIndex": 1,
+        "explanation": "The highest."
+      },
+      {
+        "question": "« Remain stable » signifie :",
+        "options": [
+          "Rester stable",
+          "Augmenter",
+          "Diminuer",
+          "Disparaître"
+        ],
+        "correctIndex": 0,
+        "explanation": "Stable = ne change pas."
+      },
+      {
+        "question": "Quel est le participe passé de « rise » ?",
+        "options": [
+          "rose",
+          "risen",
+          "rised",
+          "rising"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rise, rose, risen."
+      },
+      {
+        "question": "Pour conclure un commentaire, on écrit :",
+        "options": [
+          "In conclusion",
+          "First of all",
+          "Dear Sir",
+          "Wanted"
+        ],
+        "correctIndex": 0,
+        "explanation": "In conclusion = pour conclure."
+      }
+    ],
+    "fiche_memo": [
+      "Annonce : job title, requirements, salary, deadline, contact.",
+      "Dear Sir or Madam, Yours faithfully ; Dear Mr Diop, Yours sincerely.",
+      "Apply for a job ; look forward to + -ing.",
+      "Hausse : rise, increase, go up ; baisse : fall, decrease, go down ; stable : remain stable.",
+      "From … to donne le début et la fin d’une évolution.",
+      "The highest, the lowest, more … than pour comparer."
+    ],
+    "lexique": [
+      {
+        "terme": "Advertisement",
+        "definition": "Annonce, publicité."
+      },
+      {
+        "terme": "Application letter",
+        "definition": "Lettre de candidature."
+      },
+      {
+        "terme": "Deadline",
+        "definition": "Date limite."
+      },
+      {
+        "terme": "Requirement",
+        "definition": "Exigence, condition demandée."
+      },
+      {
+        "terme": "Chart",
+        "definition": "Graphique."
+      },
+      {
+        "terme": "Increase",
+        "definition": "Augmentation ; augmenter."
+      },
+      {
+        "terme": "Decrease",
+        "definition": "Baisse ; diminuer."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Dear Sir or Madam : quelle formule finale ?",
+        "back": "Yours faithfully."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Dear Mr Diop : quelle formule finale ?",
+        "back": "Yours sincerely."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment dire qu’un chiffre augmente ?",
+        "back": "It rises, increases or goes up."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie deadline ?",
+        "back": "La date limite."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Look forward to : quelle forme après ?",
+        "back": "Un verbe en -ing : hearing."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment conclure un commentaire de graphique ?",
+        "back": "In conclusion, + une phrase."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Métiers et emploi",
+    "resume_court": "Lire une petite annonce d’emploi (job title, requirements, salary, deadline), rédiger une lettre de motivation formelle avec les formules d’appel et de politesse (Dear Sir or Madam, Yours faithfully), et décrire un graphique ou un tableau avec les verbes d’évolution (rise, fall, remain stable) et les comparatifs.",
+    "schemas": [
+      {
+        "id": "4e-ang-11-letter-chart",
+        "titre": "Une lettre formelle et un diagramme",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Une lettre formelle en anglais, avec Dear Sir or Madam et Yours faithfully, Dear Mr Diop et Yours sincerely, et un diagramme en bâtons de la fréquentation d’un centre numérique avec les verbes pour décrire une augmentation, une baisse ou une stabilité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">A formal letter</text>\n  <rect x=\"20\" y=\"36\" width=\"320\" height=\"276\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">12 Rue Carnot, Dakar</text><text x=\"180\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">10 June 2025</text>\n  <text x=\"180\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dear Sir or Madam,</text>\n  <text x=\"180\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I am writing to apply for the job</text><text x=\"180\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">of sales assistant advertised</text><text x=\"180\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">on 5 June. I am hardworking and</text><text x=\"180\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I speak French and English.</text>\n  <text x=\"180\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I would be grateful if you could</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">invite me for an interview.</text>\n  <text x=\"180\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">I look forward to hearing from you.</text>\n  <text x=\"180\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Yours faithfully,</text>\n  <text x=\"180\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Awa Sarr</text>\n  <text x=\"180\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#3B82F6\" font-weight=\"700\">Dear Mr Diop... Yours sincerely</text>\n  <text x=\"530\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Visitors to a digital centre (hundreds)</text>\n  <line x1=\"370\" y1=\"260\" x2=\"700\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"385\" y=\"170\" width=\"44\" height=\"90\" fill=\"#3B82F6\"/><text x=\"407\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">90</text><text x=\"407\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2020</text><rect x=\"447\" y=\"140\" width=\"44\" height=\"120\" fill=\"#3B82F6\"/><text x=\"469\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">120</text><text x=\"469\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2021</text><rect x=\"509\" y=\"110\" width=\"44\" height=\"150\" fill=\"#3B82F6\"/><text x=\"531\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">150</text><text x=\"531\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2022</text><rect x=\"571\" y=\"125\" width=\"44\" height=\"135\" fill=\"#3B82F6\"/><text x=\"593\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">135</text><text x=\"593\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2023</text><rect x=\"633\" y=\"85\" width=\"44\" height=\"175\" fill=\"#E85D3F\"/><text x=\"655\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">175</text><text x=\"655\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">2024</text>\n  <text x=\"530\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">rise, increase, go up | fall, decrease, go down | remain stable</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dear Sir or Madam se termine par Yours faithfully ; Dear Mr Diop se termine par Yours sincerely."
+          },
+          {
+            "num": 2,
+            "label": "Le diagramme montre une hausse de 2020 à 2022, une légère baisse en 2023, puis un maximum en 2024."
+          },
+          {
+            "num": 3,
+            "label": "Les verbes rise, fall et remain stable décrivent l’évolution des chiffres."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-12-cultural-heritage",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Le patrimoine culturel : fêtes, coutumes et used to (Cultural heritage)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Nommer et décrire les grandes fêtes et cérémonies du Sénégal.",
+      "Exprimer une habitude passée avec used to, didn’t use to et did … use to.",
+      "Comparer autrefois et aujourd’hui.",
+      "Parler de la protection du patrimoine."
+    ],
+    "prerequis": [
+      "Le simple past (leçon 9).",
+      "Le present simple pour les habitudes.",
+      "Le vocabulaire de la famille (leçon 3)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « People ... tell stories around the fire. »",
+        "options": [
+          "use to",
+          "used to",
+          "uses to",
+          "using to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Habitude passée : used to + base verbale."
+      },
+      {
+        "question": "Which festival marks the end of Ramadan ?",
+        "options": [
+          "Tabaski",
+          "Korité",
+          "Magal",
+          "Gamou"
+        ],
+        "correctIndex": 1,
+        "explanation": "Korité marque la fin du Ramadan."
+      },
+      {
+        "question": "Which sentence is correct ?",
+        "options": [
+          "They didn’t used to have phones.",
+          "They didn’t use to have phones.",
+          "They not used to have phones.",
+          "They weren’t use to have phones."
+        ],
+        "correctIndex": 1,
+        "explanation": "Didn’t use to : pas de d après didn’t."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Fêtes et cérémonies",
+        "introduction": [
+          "Le Sénégal est connu pour sa teranga et pour la richesse de ses fêtes. Au fil de l’année, familles et communautés se retrouvent pour prier, partager, pardonner et célébrer. Ces moments forment un patrimoine vivant qu’il est important de savoir présenter.",
+          "Cette leçon permet de décrire les principales fêtes en anglais, de comparer les coutumes d’autrefois et d’aujourd’hui, et de parler de la protection du patrimoine."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les grandes fêtes religieuses",
+            "contenu": [
+              "La **Korité** (Eid al-Fitr) marque la fin du mois de Ramadan, pendant lequel les musulmans jeûnent. Les familles s’habillent de vêtements neufs, prient ensemble, partagent un repas et demandent pardon. La **Tabaski** (Eid al-Adha) commémore le sacrifice d’Abraham : chaque famille qui le peut sacrifie un mouton et en partage la viande avec les voisins et les plus pauvres. Le **Magal de Touba** est un grand pèlerinage organisé par la confrérie mouride, et le **Gamou de Tivaouane** célèbre la naissance du Prophète. Les chrétiens fêtent **Christmas** (Noël) et **Easter** (Pâques), et la Toussaint rassemble les familles dans les cimetières.",
+              "Pour présenter une fête : « Korité is a religious festival. It takes place after Ramadan. People wear new clothes, pray at the mosque and share a meal. » On emploie le present simple pour décrire une fête qui revient chaque année."
+            ],
+            "tableau": {
+              "titre": "Fêtes du Sénégal",
+              "headers": [
+                "Festival",
+                "Signification",
+                "Ce que l’on fait"
+              ],
+              "rows": [
+                [
+                  "Korité",
+                  "End of Ramadan",
+                  "People pray, share meals and ask for forgiveness."
+                ],
+                [
+                  "Tabaski",
+                  "Feast of sacrifice",
+                  "Families sacrifice a sheep and share the meat."
+                ],
+                [
+                  "Magal",
+                  "Pilgrimage to Touba",
+                  "Pilgrims come from all over the country."
+                ],
+                [
+                  "Gamou",
+                  "Birth of the Prophet",
+                  "People gather to sing and pray in Tivaouane."
+                ],
+                [
+                  "Christmas",
+                  "Birth of Jesus",
+                  "Christians go to church and share a meal."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les cérémonies familiales",
+            "contenu": [
+              "Dans la vie d’une famille, de nombreuses cérémonies jalonnent le temps : le baptême ou la cérémonie du nom (**naming ceremony**), le mariage (**wedding**), les funérailles (**funeral**) et la lutte traditionnelle (**traditional wrestling**, « laamb »), qui rassemble des foules dans les arènes. On y partage des repas, des chants et des danses. Les griots (**griots**, conteurs et musiciens) transmettent l’histoire des familles et du pays.",
+              "Pour inviter à une cérémonie : « We are having a naming ceremony for my baby cousin on Sunday. Would you like to come ? » Pour remercier : « Thank you for inviting me. It was a wonderful celebration. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "L’hospitalité et le partage",
+            "contenu": [
+              "Pendant les fêtes, le partage est essentiel : on rend visite aux voisins, on offre de la nourriture, on aide ceux qui sont dans le besoin. La **teranga**, l’hospitalité sénégalaise, s’exprime par un accueil chaleureux : « Welcome ! Please come in and have a seat. » On dit aussi « Happy Tabaski ! » ou « Happy Korité ! » pour souhaiter une bonne fête, et on répond « Same to you ! »."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-12-used-to"
+        ]
+      },
+      {
+        "titre": "Les habitudes d’autrefois : used to",
+        "introduction": [
+          "Les modes de vie évoluent. Pour dire ce que l’on avait l’habitude de faire autrefois et qui a changé, l’anglais emploie la structure « used to »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Former used to",
+            "contenu": [
+              "**Used to + base verbale** exprime une habitude ou un état passés, aujourd’hui terminés : « People used to tell stories around the fire in the evening. » « My grandmother used to live in a small village. » Il n’existe qu’au passé, et il ne s’emploie pas pour une action unique : on ne dit pas *I used to go there yesterday.",
+              "La forme négative est **didn’t use to** (sans d) : « They didn’t use to have smartphones. » La question est **Did … use to ?** : « Did you use to play in the street when you were small ? — Yes, I did. » Après did et didn’t, on écrit « use to » et non « used to »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Used to ou simple past ?",
+            "contenu": [
+              "Le simple past sert aussi à parler du passé, mais used to insiste sur la répétition et sur le fait que l’habitude a disparu : « I played football every day » est possible, tandis que « I used to play football every day » suggère que ce n’est plus le cas. Pour un événement précis et daté, seul le simple past convient : « I visited Gorée in 2022 »."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « used to + verbe » (habitude passée) et « be used to + -ing » (être habitué à) : « I used to get up late » (avant, je me levais tard) et « I am used to getting up early » (j’ai l’habitude de me lever tôt). À la forme négative et interrogative, il n’y a pas de d : « I didn’t use to », jamais *I didn’t used to. Enfin, « used to » ne se combine pas avec une date précise."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Comparer autrefois et aujourd’hui",
+            "contenu": [
+              "Pour comparer, on associe used to et le present simple : « In the past, people used to travel by horse cart, but today they travel by bus. » « Elders used to teach children proverbs, whereas children now often watch videos. » Les mots utiles sont : **in the past** (autrefois), **nowadays** et **today** (aujourd’hui), **whereas** et **but** (alors que, mais)."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Dire ce qui a changé",
+                "enonce": "Écrivez deux phrases : une sur le passé (raconter des histoires autour du feu) et une sur le présent (regarder la télévision).",
+                "etapes": [
+                  "Pour l’habitude passée, on emploie used to + base verbale : « used to tell stories ».",
+                  "Pour le présent, on emploie le present simple avec nowadays, puis on relie avec but."
+                ],
+                "conclusion": "« Families used to tell stories around the fire, but nowadays they often watch television. »"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Préserver le patrimoine",
+        "introduction": [
+          "Un patrimoine se transmet : sites historiques, langues, chants, contes et savoir-faire doivent être protégés pour les générations futures."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le patrimoine du Sénégal",
+            "contenu": [
+              "Le Sénégal compte des sites inscrits au patrimoine mondial de l’UNESCO, comme l’île de Gorée, la ville de Saint-Louis, le Delta du Saloum et les cercles mégalithiques de Sénégambie. On peut aussi citer la musique des griots, la poterie, le tissage, les langues nationales et les contes oraux. Pour décrire un site : « Gorée Island is a historical site near Dakar. It used to be a place where enslaved people were sent. Today, it is a place of memory. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Comment protéger la tradition",
+            "contenu": [
+              "Pour protéger le patrimoine, il faut respecter les anciens (**respect elders**), garder les traditions orales vivantes (**keep oral traditions alive**), visiter les sites historiques, apprendre les langues nationales et enseigner les métiers traditionnels aux plus jeunes. On exprime l’obligation avec « should » : « We should respect our elders and we should visit museums. »"
+            ],
+            "methode": {
+              "titre": "Présenter une fête ou une coutume",
+              "etapes": [
+                "Nommer la fête et dire de quoi il s’agit.",
+                "Indiquer quand elle a lieu : in June, after Ramadan.",
+                "Décrire ce que l’on fait : wear new clothes, share meals, pray.",
+                "Comparer avec used to : people used to... but today...",
+                "Conclure sur l’importance de la tradition avec should."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un petit texte modèle",
+            "contenu": [
+              "« Tabaski is a very important festival in Senegal. Every family who can buys a sheep and sacrifices it. People share the meat with their neighbours and with poor families. In the past, children used to help the elders prepare the meal, and they still do it in many villages. I think we should keep this tradition alive because it teaches us to share. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Used to",
+        "enonce": "Complétez avec used to, didn’t use to ou did … use to. a) People ... tell stories around the fire. b) They ... have phones. c) ... you ... play in the street ?",
+        "corrige_etapes": [
+          "a) used to tell. b) didn’t use to have.",
+          "c) Did you use to play in the street ? Après did et didn’t, on écrit use to sans d.",
+          "Les trois phrases expriment une habitude passée aujourd’hui terminée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer fête et description",
+        "enonce": "Associez Korité, Tabaski, Magal, Gamou avec : end of Ramadan, sacrifice of a sheep, pilgrimage to Touba, birth of the Prophet in Tivaouane.",
+        "corrige_etapes": [
+          "Korité : end of Ramadan ; Tabaski : sacrifice of a sheep.",
+          "Magal : pilgrimage to Touba ; Gamou : birth of the Prophet in Tivaouane.",
+          "On peut former une phrase : « Korité marks the end of Ramadan. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Autrefois et aujourd’hui",
+        "enonce": "Écrivez trois phrases qui comparent la vie d’autrefois et la vie d’aujourd’hui avec used to et nowadays.",
+        "corrige_etapes": [
+          "« People used to write letters, but nowadays they send text messages. »",
+          "« Children used to play in the street, but today many of them play on phones. » « Families used to eat from one bowl, but nowadays many use plates. »",
+          "Chaque phrase associe used to + base verbale et un present simple avec nowadays ou today."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger",
+        "enonce": "Corrigez. a) She didn’t used to eat meat. b) I used to visit Gorée last year. c) Did they used to live in Saint-Louis ? d) We used play football.",
+        "corrige_etapes": [
+          "a) She didn’t use to eat meat. b) I visited Gorée last year : événement daté, simple past.",
+          "c) Did they use to live in Saint-Louis ? d) We used to play football.",
+          "On vérifie : pas de d après didn’t et did ; pas de used to avec une date précise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Présenter une fête",
+        "enonce": "Présentez une fête sénégalaise de votre choix en cinq phrases : nom, date, activités, une comparaison avec used to et une phrase avec should.",
+        "corrige_etapes": [
+          "Proposition : « Tabaski is an important festival. It takes place two months after Korité, approximately. Families sacrifice a sheep and share the meat. Children used to help their parents prepare the meal, and many still do. We should keep this tradition alive. »",
+          "Contrôle : present simple pour la fête, used to + base verbale, should + infinitif.",
+          "Toute présentation cohérente qui respecte ces structures est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les traditions d’hier et d’aujourd’hui",
+        "enonce": "Sujet : un correspondant vous demande comment on fête Korité ou Tabaski au Sénégal. Rédigez un paragraphe d’une dizaine de lignes : la fête, deux activités, deux habitudes d’autrefois avec used to, un changement actuel et une phrase sur la protection de la tradition.",
+        "corrige_etapes": [
+          "Proposition : « Korité is the festival that follows Ramadan. On that day, people wear new clothes, go to the mosque and share a big meal. In the past, women used to prepare the meal together in the courtyard, and children used to visit every neighbour to receive small gifts. Nowadays, some families send messages by phone, but many still visit each other. I think we should keep these traditions alive because they teach us to share. »",
+          "Contrôle : present simple, used to (deux fois), nowadays, should, vocabulaire de la fête.",
+          "Tout paragraphe qui respecte ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « People ... tell stories around the fire. »",
+        "options": [
+          "use to",
+          "used to",
+          "uses to",
+          "using to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Used to + base verbale."
+      },
+      {
+        "question": "Quelle fête marque la fin du Ramadan ?",
+        "options": [
+          "Tabaski",
+          "Korité",
+          "Magal",
+          "Gamou"
+        ],
+        "correctIndex": 1,
+        "explanation": "Korité."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "They didn’t used to have phones.",
+          "They didn’t use to have phones.",
+          "They not used to have phones.",
+          "They weren’t use to have phones."
+        ],
+        "correctIndex": 1,
+        "explanation": "Didn’t use to."
+      },
+      {
+        "question": "« Did you ... play football ? »",
+        "options": [
+          "used to",
+          "use to",
+          "using to",
+          "uses to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Did you use to."
+      },
+      {
+        "question": "Quelle fête célèbre le sacrifice d’Abraham ?",
+        "options": [
+          "Korité",
+          "Tabaski",
+          "Christmas",
+          "Gamou"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tabaski."
+      },
+      {
+        "question": "Que signifie « nowadays » ?",
+        "options": [
+          "Autrefois",
+          "Aujourd’hui",
+          "Jamais",
+          "Demain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nowadays = de nos jours."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "I used to visit Gorée in 2022.",
+          "I visited Gorée in 2022.",
+          "I use to visit Gorée in 2022.",
+          "I used visiting Gorée in 2022."
+        ],
+        "correctIndex": 1,
+        "explanation": "Événement daté : simple past."
+      },
+      {
+        "question": "Qui sont les griots ?",
+        "options": [
+          "Des conteurs et musiciens traditionnels",
+          "Des commerçants",
+          "Des pêcheurs",
+          "Des enseignants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Griots = conteurs, musiciens et gardiens de la mémoire."
+      },
+      {
+        "question": "Que signifie « naming ceremony » ?",
+        "options": [
+          "Un mariage",
+          "Un baptême, cérémonie du nom",
+          "Un enterrement",
+          "Un concours"
+        ],
+        "correctIndex": 1,
+        "explanation": "Naming ceremony = cérémonie du nom."
+      },
+      {
+        "question": "« Happy Tabaski ! » : on répond :",
+        "options": [
+          "Same to you !",
+          "Goodbye !",
+          "No problem.",
+          "I don’t know."
+        ],
+        "correctIndex": 0,
+        "explanation": "Same to you = à vous aussi."
+      },
+      {
+        "question": "Quel site sénégalais est classé par l’UNESCO ?",
+        "options": [
+          "L’île de Gorée",
+          "Le stade Léopold Sédar Senghor",
+          "Le marché Sandaga",
+          "Le port de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’île de Gorée est classée."
+      }
+    ],
+    "fiche_memo": [
+      "Used to + base verbale : habitude passée terminée.",
+      "Didn’t use to ; Did … use to ? : sans d.",
+      "Pas de used to avec une date précise : simple past.",
+      "Korité = fin du Ramadan ; Tabaski = sacrifice d’un mouton ; Magal = pèlerinage à Touba ; Gamou = Tivaouane.",
+      "In the past, nowadays, today pour comparer.",
+      "Patrimoine : respect elders, keep oral traditions alive, visit historical sites."
+    ],
+    "lexique": [
+      {
+        "terme": "Festival",
+        "definition": "Fête, festival."
+      },
+      {
+        "terme": "Heritage",
+        "definition": "Patrimoine."
+      },
+      {
+        "terme": "Naming ceremony",
+        "definition": "Cérémonie du nom, baptême."
+      },
+      {
+        "terme": "Griot",
+        "definition": "Conteur et musicien traditionnel."
+      },
+      {
+        "terme": "Nowadays",
+        "definition": "De nos jours."
+      },
+      {
+        "terme": "Elder",
+        "definition": "Ancien, personne âgée respectée."
+      },
+      {
+        "terme": "Custom",
+        "definition": "Coutume."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment dire « avant, on avait l’habitude de » ?",
+        "back": "Used to + base verbale."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Didn’t used to : correct ?",
+        "back": "Non : didn’t use to, sans d."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie Korité ?",
+        "back": "La fête de la fin du Ramadan."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie Tabaski ?",
+        "back": "La fête du sacrifice du mouton."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Used to avec une date précise ?",
+        "back": "Non : on emploie le simple past."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie nowadays ?",
+        "back": "De nos jours."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+    "resume_court": "Présenter les fêtes religieuses et culturelles du Sénégal (Korité, Tabaski, Magal, Gamou, Noël), les cérémonies familiales, exprimer les habitudes passées avec used to et protéger le patrimoine (sites, langues, traditions orales).",
+    "schemas": [
+      {
+        "id": "4e-ang-12-used-to",
+        "titre": "Used to et les grandes fêtes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Used to pour les habitudes passées : autrefois, on avait l’habitude de faire une chose qui a changé aujourd’hui ; la forme affirmative used to, la forme négative didn’t use to, la question Did you use to ; et les grandes fêtes du calendrier sénégalais\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Used to : then and now</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">THEN (the past)</text>\n  <text x=\"180\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">People used to tell stories</text><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">around the fire.</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">They didn’t use to have phones.</text>\n  <line x1=\"342\" y1=\"95\" x2=\"364\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"364,87 378,95 364,103\" fill=\"#0F172A\"/>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">NOW (the present)</text>\n  <text x=\"540\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Today, children watch</text><text x=\"540\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">videos on a phone.</text><text x=\"540\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Some elders still tell tales.</text>\n  <rect x=\"20\" y=\"168\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">+  subject + used to + base verb</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-  subject + didn’t use to + base verb      ?  Did + subject + use to + base verb ?</text>\n  <rect x=\"20\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Korité</text><text x=\"100\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">end of Ramadan</text>\n  <rect x=\"194\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"274\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Tabaski</text><text x=\"274\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sheep, sharing</text>\n  <rect x=\"368\" y=\"240\" width=\"160\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"448\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Magal of Touba</text><text x=\"448\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pilgrimage</text>\n  <rect x=\"542\" y=\"240\" width=\"158\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"621\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Gamou</text><text x=\"621\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tivaouane, songs</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Used to + base verbale décrit une habitude passée aujourd’hui disparue."
+          },
+          {
+            "num": 2,
+            "label": "Dans la négation et la question, on écrit use to, sans d."
+          },
+          {
+            "num": 3,
+            "label": "Korité, Tabaski, Magal et Gamou sont les grandes fêtes religieuses du calendrier sénégalais."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-13-moral-values-heroes",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Valeurs morales et grandes figures de l’histoire (Moral values and heroes)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Nommer les valeurs morales et en donner un exemple.",
+      "Raconter la vie d’une personnalité au simple past.",
+      "Employer les verbes irréguliers fréquents des biographies.",
+      "Exprimer son admiration et justifier son choix d’un héros."
+    ],
+    "prerequis": [
+      "Le simple past, réguliers et irréguliers (leçon 9).",
+      "Les expressions de dates (in 1960, from … to …).",
+      "Les connecteurs because, so, but."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "What is the simple past of « fight » ?",
+        "options": [
+          "fighted",
+          "fought",
+          "fighten",
+          "fit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fight, fought, fought."
+      },
+      {
+        "question": "Which word means « honnêteté » ?",
+        "options": [
+          "honesty",
+          "honour",
+          "hunger",
+          "humour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Honesty = honnêteté."
+      },
+      {
+        "question": "Complete: « Mandela ... born in 1918. »",
+        "options": [
+          "is",
+          "was",
+          "were",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "Was born : toujours au passé."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les valeurs morales",
+        "introduction": [
+          "Une société juste repose sur des valeurs partagées : dire la vérité, protéger les plus faibles, respecter les autres. L’école, la famille et les grandes figures de l’histoire contribuent à les transmettre.",
+          "Cette leçon permet de nommer ces valeurs en anglais, de présenter quelques héros du Sénégal et d’Afrique, puis de rédiger une courte biographie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le vocabulaire des valeurs",
+            "contenu": [
+              "Les valeurs principales sont : **honesty** (honnêteté), **courage** ou **bravery** (courage), **solidarity** (solidarité), **respect**, **justice**, **tolerance** (tolérance), **loyalty** (loyauté), **hard work** (goût du travail), **generosity** (générosité), **forgiveness** (pardon) et **patience**. Les adjectifs correspondants sont : honest, brave, generous, fair, loyal, patient.",
+              "Pour parler d’une valeur : « Honesty is important because it builds trust. » On emploie le present simple pour une vérité générale. Pour la mettre en pratique : « A good citizen helps others, respects the law and tells the truth. »"
+            ],
+            "tableau": {
+              "titre": "Valeurs morales",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "honesty",
+                  "honnêteté",
+                  "She returned the money she had found."
+                ],
+                [
+                  "courage",
+                  "courage",
+                  "He defended his village bravely."
+                ],
+                [
+                  "solidarity",
+                  "solidarité",
+                  "Neighbours help each other during floods."
+                ],
+                [
+                  "tolerance",
+                  "tolérance",
+                  "People of different religions live together."
+                ],
+                [
+                  "justice",
+                  "justice",
+                  "Everybody should be treated fairly."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Donner un conseil ou une règle",
+            "contenu": [
+              "Pour dire ce qu’il faut faire : « We should respect our elders. », « You must tell the truth. », « Students ought to help each other. » Pour dire ce qu’il ne faut pas faire : « We mustn’t cheat in exams. » On peut conseiller avec « If you … , you will … » : « If you work hard, you will succeed. »",
+              "Cette dernière structure est la **condition possible** : « if » + present simple, puis « will » + base verbale. Elle sert à promettre ou à avertir : « If you lie, nobody will trust you. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Admirer une personne",
+            "contenu": [
+              "Pour dire que l’on admire quelqu’un : « I admire Mandela because he was brave and forgiving. » « He is my hero because he never gave up. » Les adjectifs positifs sont : inspiring, determined, generous, wise, fair. On justifie toujours avec « because »."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-13-heroes-values"
+        ]
+      },
+      {
+        "titre": "Quelques figures de l’histoire",
+        "introduction": [
+          "L’histoire du Sénégal et de l’Afrique compte des personnalités qui ont défendu leur peuple, leur culture ou la liberté. Voici quatre exemples, présentés en anglais simple."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Lat Dior et Aline Sitoé Diatta",
+            "contenu": [
+              "**Lat Dior Ngoné Latyr Diop** was born around 1842. He was the Damel (king) of Cayor. He fought against the French colonial army, because he refused the construction of the railway on his land. He was killed in battle at Dékhélé in 1886 and he remains a symbol of courage and resistance. ",
+              "**Aline Sitoé Diatta** was born around 1920 in Kabrousse, in Casamance. During the Second World War, she asked the Diola people to refuse the demands of the colonial administration, especially the requisition of rice and men. The French arrested her in 1943 and sent her far from her land, to Mali, where she died around 1944. Her exact dates are not certain, but her courage is remembered by the people of Casamance."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Senghor et Mandela",
+            "contenu": [
+              "**Léopold Sédar Senghor** was born in Joal in 1906. He was a poet and a teacher before becoming a politician. In 1960, he became the first President of Senegal and he led the country until 1980. He wrote poems about Africa and he was elected to the Académie française in 1983. He died in 2001.",
+              "**Nelson Mandela** was born in South Africa in 1918. He fought against apartheid, a system that separated people by race. The government put him in prison for 27 years. He was released in 1990, won the Nobel Peace Prize in 1993 and became the first Black President of South Africa in 1994. He asked people to forgive and to build a united country. He died in 2013."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Ce que ces personnes ont en commun",
+            "contenu": [
+              "Ces personnalités partagent le courage, le sens de la justice et l’amour de leur peuple. On peut les comparer : « Lat Dior and Aline Sitoé Diatta resisted colonial power, whereas Senghor and Mandela became presidents. » Pour comparer deux héros, on emploie « both » (les deux) et « neither » (ni l’un ni l’autre) : « Both Senghor and Mandela became presidents. »"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Écrire une biographie",
+        "introduction": [
+          "Une biographie raconte la vie de quelqu’un dans l’ordre chronologique, au simple past, avec des dates précises. Elle comprend la naissance, les actions importantes, les épreuves, la réussite ou l’héritage."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les verbes irréguliers fréquents",
+            "contenu": [
+              "Dans les biographies, on rencontre souvent : be → was / were, fight → fought, lead → led, become → became, win → won, write → wrote, leave → left, go → went, take → took, give → gave, begin → began, build → built, die (régulier) → died. Les verbes réguliers ajoutent -ed : defend → defended, refuse → refused, arrest → arrested.",
+              "On emploie « was born » (et non *is born) et « died in » : « She was born in 1920 and died in 1944. » Pour la durée : « He was in prison for 27 years » (for + durée) ou « from 1962 to 1990 » (from … to)."
+            ],
+            "attention": "Méthode et pièges fréquents : « was born » est toujours au passé, même pour quelqu’un de vivant : « I was born in 2011 ». Ne mettez pas -ed aux verbes irréguliers : *fighted, *becomed sont faux (fought, became). Après « didn’t », le verbe reste à la base verbale : « He didn’t give up », et non *he didn’t gave up. Enfin, on écrit « in » devant une année (in 1960), « on » devant une date complète (on 4 April 1960)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le plan d’une biographie",
+            "contenu": [
+              "Une biographie claire suit quatre étapes : la naissance et l’origine (« He was born in… »), les débuts (« He studied… »), les actions importantes (« He fought for… », « She led… »), et l’héritage (« He is remembered as… »). Les connecteurs temporels organisent le texte : first, then, later, in 1960, after that, finally."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Transformer des notes en phrases",
+                "enonce": "Rédigez en trois phrases à partir de ces notes : Senghor – né à Joal – 1906 – poète – président du Sénégal – 1960.",
+                "etapes": [
+                  "On met chaque information au simple past : « was born », « was », « became ».",
+                  "On ajoute les dates avec in, puis on relie avec and ou then."
+                ],
+                "conclusion": "« Léopold Sédar Senghor was born in Joal in 1906. He was a poet and a teacher. In 1960, he became the first President of Senegal. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Écrire sur son héros",
+            "contenu": [
+              "Pour présenter un héros personnel, on peut choisir un membre de la famille ou un enseignant : « My grandmother is my hero. She was born in a village near Kaolack. She worked hard and she raised eight children. I admire her because she never gave up. » Le texte mêle simple past pour la vie et present simple pour l’admiration."
+            ],
+            "methode": {
+              "titre": "Rédiger une courte biographie",
+              "etapes": [
+                "Noter le nom, la date et le lieu de naissance.",
+                "Lister trois actions importantes avec leur date.",
+                "Mettre chaque verbe au simple past, en vérifiant les irréguliers.",
+                "Ajouter une phrase d’admiration avec because.",
+                "Relire : was born, in + année, pas de -ed sur les irréguliers."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Verbes irréguliers",
+        "enonce": "Donnez le simple past de : fight, lead, become, win, write, leave, give, build.",
+        "corrige_etapes": [
+          "fight : fought ; lead : led ; become : became ; win : won.",
+          "write : wrote ; leave : left ; give : gave ; build : built.",
+          "Ces verbes sont irréguliers : on ne leur ajoute pas -ed."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Valeurs et définitions",
+        "enonce": "Associez honesty, courage, solidarity, justice avec : helping others in need, treating everybody fairly, telling the truth, facing danger bravely.",
+        "corrige_etapes": [
+          "honesty : telling the truth ; courage : facing danger bravely.",
+          "solidarity : helping others in need ; justice : treating everybody fairly.",
+          "On peut former une phrase : « Honesty means telling the truth. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Une biographie à partir de notes",
+        "enonce": "Rédigez trois phrases au simple past à partir de : Mandela – né en 1918 – prison 27 ans – libéré en 1990 – président en 1994.",
+        "corrige_etapes": [
+          "« Nelson Mandela was born in 1918. He was in prison for 27 years and he was released in 1990. In 1994, he became the President of South Africa. »",
+          "Contrôle : was born, was released, became, in + année, for + durée.",
+          "Toute version équivalente avec le simple past est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) Senghor is born in 1906. b) Lat Dior fighted against the French. c) She didn’t gave up. d) He became president at 1960.",
+        "corrige_etapes": [
+          "a) Senghor was born in 1906 : was born est toujours au passé. b) Lat Dior fought against the French.",
+          "c) She didn’t give up : base verbale après didn’t. d) He became president in 1960 : in devant une année.",
+          "On relit en vérifiant les irréguliers et les prépositions de date."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Mon héros",
+        "enonce": "Écrivez cinq phrases sur une personne que vous admirez : naissance, deux actions au simple past, une valeur et une phrase d’admiration avec because.",
+        "corrige_etapes": [
+          "Proposition : « My grandmother was born in a village near Kaolack in 1950. She worked in the fields and she raised eight children. She taught me honesty and patience. I admire her because she never gave up. »",
+          "Contrôle : was born, simple past, une valeur, because.",
+          "Tout texte cohérent qui respecte ces structures est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter un héros",
+        "enonce": "Sujet : vous présentez à un correspondant un héros de l’histoire du Sénégal ou d’Afrique. Rédigez une biographie d’une dizaine de lignes : naissance, deux actions importantes, la valeur qu’il incarne et une phrase d’admiration avec because. Les verbes de la vie sont au simple past.",
+        "corrige_etapes": [
+          "Proposition : « Léopold Sédar Senghor was born in Joal in 1906. He studied in Dakar and in Paris and he became a poet and a teacher. In 1960, he became the first President of Senegal and he led the country until 1980. He wrote many poems about Africa. He is an example of hard work and love of culture. I admire him because he used words to unite people. »",
+          "Contrôle : was born, became, led, wrote (irréguliers corrects), dates avec in, valeur citée, because.",
+          "Tout texte qui respecte ces consignes, sur un autre héros, est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel est le simple past de « fight » ?",
+        "options": [
+          "fighted",
+          "fought",
+          "fighten",
+          "fit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fight, fought."
+      },
+      {
+        "question": "Quel mot signifie « honnêteté » ?",
+        "options": [
+          "honesty",
+          "honour",
+          "hunger",
+          "humour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Honesty."
+      },
+      {
+        "question": "Complétez : « Mandela ... born in 1918. »",
+        "options": [
+          "is",
+          "was",
+          "were",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "Was born."
+      },
+      {
+        "question": "Quel est le simple past de « become » ?",
+        "options": [
+          "becomed",
+          "became",
+          "become",
+          "becoming"
+        ],
+        "correctIndex": 1,
+        "explanation": "Become, became."
+      },
+      {
+        "question": "Complétez : « He was in prison ... 27 years. »",
+        "options": [
+          "for",
+          "since",
+          "in",
+          "at"
+        ],
+        "correctIndex": 0,
+        "explanation": "For + durée."
+      },
+      {
+        "question": "Que signifie « solidarity » ?",
+        "options": [
+          "Solidarité",
+          "Solitude",
+          "Solidité",
+          "Solde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Solidarity = solidarité."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She didn’t gave up.",
+          "She didn’t give up.",
+          "She not give up.",
+          "She didn’t giving up."
+        ],
+        "correctIndex": 1,
+        "explanation": "Didn’t + base verbale."
+      },
+      {
+        "question": "Complétez : « Senghor became president ... 1960. »",
+        "options": [
+          "at",
+          "in",
+          "on",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanation": "In + année."
+      },
+      {
+        "question": "Quel est le simple past de « write » ?",
+        "options": [
+          "writed",
+          "wrote",
+          "written",
+          "writes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Write, wrote, written."
+      },
+      {
+        "question": "« If you work hard, you ... succeed. »",
+        "options": [
+          "will",
+          "would",
+          "did",
+          "are"
+        ],
+        "correctIndex": 0,
+        "explanation": "If + present, will + base."
+      },
+      {
+        "question": "Que signifie « tolerance » ?",
+        "options": [
+          "Tolérance",
+          "Talent",
+          "Tristesse",
+          "Timidité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tolerance = tolérance."
+      }
+    ],
+    "fiche_memo": [
+      "Biographie : simple past avec was born, fought, became, led, died.",
+      "Verbes irréguliers : fight-fought, lead-led, become-became, win-won, write-wrote.",
+      "In + année ; on + date complète ; for + durée ; from … to.",
+      "Valeurs : honesty, courage, solidarity, tolerance, justice, loyalty.",
+      "If + present simple, will + base verbale : condition possible.",
+      "Justifier son admiration avec because."
+    ],
+    "lexique": [
+      {
+        "terme": "Hero",
+        "definition": "Héros."
+      },
+      {
+        "terme": "Courage",
+        "definition": "Courage."
+      },
+      {
+        "terme": "Resistance",
+        "definition": "Résistance."
+      },
+      {
+        "terme": "Biography",
+        "definition": "Biographie : récit de la vie de quelqu’un."
+      },
+      {
+        "terme": "Apartheid",
+        "definition": "Système de séparation raciale en Afrique du Sud."
+      },
+      {
+        "terme": "Forgive",
+        "definition": "Pardonner."
+      },
+      {
+        "terme": "Symbol",
+        "definition": "Symbole."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment dire « il est né en 1906 » ?",
+        "back": "He was born in 1906."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Fighted : correct ?",
+        "back": "Non : fought."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Prépositions : année, durée ?",
+        "back": "In + année ; for + durée."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie honesty ?",
+        "back": "Honnêteté."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment exprimer une condition possible ?",
+        "back": "If + present simple, will + base verbale."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment justifier son admiration ?",
+        "back": "I admire him because..."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+    "resume_court": "Nommer et illustrer les valeurs morales (honesty, courage, solidarity, respect, justice), présenter des figures de l’histoire du Sénégal et d’Afrique (Lat Dior, Aline Sitoé Diatta, Léopold Sédar Senghor, Nelson Mandela) et rédiger une courte biographie au simple past avec les verbes irréguliers fréquents.",
+    "schemas": [
+      {
+        "id": "4e-ang-13-heroes-values",
+        "titre": "Héros, biographie et valeurs",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de biographies : Lat Dior vers 1842 à 1886, Aline Sitoé Diatta vers 1920 à 1944, Léopold Sédar Senghor 1906 à 2001, Nelson Mandela 1918 à 2013, avec le plan d’une biographie au simple past : was born, fought, became, died\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Heroes : writing a short biography</text>\n  <line x1=\"40\" y1=\"90\" x2=\"680\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"100\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><text x=\"100\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1842</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lat Dior</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(approx.)</text><circle cx=\"250\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><text x=\"250\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1906</text><text x=\"250\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">L. S. Senghor</text><text x=\"250\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\"></text><circle cx=\"400\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><text x=\"400\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1918</text><text x=\"400\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">N. Mandela</text><text x=\"400\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\"></text><circle cx=\"550\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><text x=\"550\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">1920</text><text x=\"550\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Aline Sitoé Diatta</text><text x=\"550\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(approx.)</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">BIOGRAPHY = simple past</text>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">He / She was born in ... He / She fought for ... He / She became ... He / She died in ...</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">irregular : fight - fought, lead - led, become - became, win - won, write - wrote</text>\n  <rect x=\"20\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">honesty</text><text x=\"100\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">courage</text>\n  <rect x=\"194\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"274\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">solidarity</text><text x=\"274\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">respect</text>\n  <rect x=\"368\" y=\"240\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"448\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">justice</text><text x=\"448\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">tolerance</text>\n  <rect x=\"542\" y=\"240\" width=\"158\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"621\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">loyalty</text><text x=\"621\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">hard work</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les naissances de quatre figures : Lat Dior (vers 1842), Senghor (1906), Mandela (1918), Aline Sitoé Diatta (vers 1920)."
+          },
+          {
+            "num": 2,
+            "label": "Une biographie s’écrit au simple past, avec was born, fought, became, died."
+          },
+          {
+            "num": 3,
+            "label": "Les valeurs morales s’illustrent par des exemples de la vie."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-14-education-traditional-modern",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 14,
+    "titre_chapitre": "L’éducation traditionnelle et moderne (Education: traditional and modern)",
+    "duree_heures": 9,
+    "objectifs_pedagogiques": [
+      "Décrire l’éducation traditionnelle et l’école moderne.",
+      "Comparer avec whereas, while, however, both … and.",
+      "Exprimer l’obligation et le conseil à l’école (must, have to, should).",
+      "Expliquer l’importance de l’éducation des filles."
+    ],
+    "prerequis": [
+      "Le vocabulaire de l’école vu en cinquième.",
+      "Les modaux should, must, mustn’t (leçon 6).",
+      "Le used to du patrimoine (leçon 12)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « Traditional education is oral, ... modern education is written. »",
+        "options": [
+          "whereas",
+          "because",
+          "so",
+          "if"
+        ],
+        "correctIndex": 0,
+        "explanation": "Whereas oppose deux idées."
+      },
+      {
+        "question": "What does « literacy » mean ?",
+        "options": [
+          "lire et écrire",
+          "littérature",
+          "bibliothèque",
+          "leçon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Literacy = savoir lire et écrire."
+      },
+      {
+        "question": "Which modal expresses an obligation ?",
+        "options": [
+          "might",
+          "must",
+          "could",
+          "may"
+        ],
+        "correctIndex": 1,
+        "explanation": "Must = obligation."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’éducation traditionnelle",
+        "introduction": [
+          "Avant l’arrivée de l’école moderne, les enfants apprenaient auprès de leurs parents, de leurs grands-parents et de leur communauté. Aujourd’hui, l’éducation traditionnelle et l’école moderne coexistent, et chacune a quelque chose à apporter.",
+          "Cette leçon propose de décrire ces deux formes d’éducation en anglais, de les comparer avec précision et de débattre de leur complémentarité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Ce que l’on apprenait",
+            "contenu": [
+              "Dans l’éducation traditionnelle, les enfants **learnt** (apprenaient) les valeurs morales, le respect des aînés, les proverbes, les contes et les gestes d’un métier : cultiver, tisser, cuisiner, pêcher, travailler le fer. L’apprentissage se faisait **by watching and doing** (en regardant et en faisant), au sein de la famille et de la communauté, et la **wisdom of the elders** (sagesse des anciens) se transmettait par la parole.",
+              "Dans plusieurs régions, les enfants fréquentent aussi l’école coranique (**Koranic school**, « daara »), où ils apprennent le Coran et les valeurs religieuses. On emploie used to pour parler du passé : « Children used to learn farming from their parents. »"
+            ],
+            "tableau": {
+              "titre": "Éducation traditionnelle",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "elder",
+                  "ancien",
+                  "Elders teach respect and patience."
+                ],
+                [
+                  "proverb",
+                  "proverbe",
+                  "Children learn proverbs from their grandparents."
+                ],
+                [
+                  "skill",
+                  "savoir-faire",
+                  "He learnt a skill from his father."
+                ],
+                [
+                  "apprentice",
+                  "apprenti",
+                  "The apprentice watches the carpenter."
+                ],
+                [
+                  "Koranic school",
+                  "école coranique",
+                  "He studies at a Koranic school."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les forces et les limites",
+            "contenu": [
+              "L’éducation traditionnelle transmet des valeurs fortes, l’esprit de solidarité et des savoir-faire utiles. Mais elle peut laisser peu de place à l’écrit, aux sciences et aux langues étrangères, qui sont nécessaires aujourd’hui. Pour exprimer cela : « Traditional education teaches respect and practical skills, but it doesn’t teach science. » On nuance avec « however » : « It is valuable. However, it is not enough in the modern world. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Parler d’un apprentissage au passé",
+            "contenu": [
+              "On raconte son apprentissage avec le simple past : « I learnt to cook from my grandmother. She taught me how to prepare thieboudienne. » Les verbes de l’apprentissage sont : learn → learnt, teach → taught, show → showed, practise (verbe) et practice (nom). Attention : « teach » (enseigner) est suivi de la personne, « learn » (apprendre) de la matière : « She taught me » et « I learnt cooking »."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-14-education"
+        ]
+      },
+      {
+        "titre": "L’école moderne",
+        "introduction": [
+          "L’école moderne apporte la lecture, l’écriture, les sciences, les langues et l’informatique. Elle ouvre sur de nombreux métiers et prépare à la vie professionnelle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ce que l’école enseigne",
+            "contenu": [
+              "À l’école, les élèves étudient la **literacy** (lire et écrire), les **mathematics**, les **sciences**, les **foreign languages**, l’**history and geography** et l’**ICT** (information and communication technology, c’est-à-dire l’informatique). Ils passent des examens (**exams**) et obtiennent des diplômes (**diplomas**), comme le BFEM à la fin du collège et le baccalauréat à la fin du lycée. Pour parler de l’emploi du temps : « We have English on Tuesday morning. »",
+              "Les verbes à connaître sont : **attend** (fréquenter), **study** (étudier), **pass** (réussir) et **fail** (échouer) un examen, **revise** (réviser). On dit « I pass an exam » pour « je réussis un examen » : attention, « pass » ne veut pas dire « passer un examen », qui se dit « take an exam »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Obligation et règles",
+            "contenu": [
+              "Pour exprimer une obligation à l’école : « Students must wear a uniform. » (règle) ou « I have to do my homework. » (obligation personnelle). Pour une interdiction : « You mustn’t use your phone in class. » Pour un conseil : « You should revise every evening. » Pour l’absence d’obligation : « You don’t have to wear a uniform on Friday. »",
+              "Au passé, « must » devient « had to » : « Yesterday I had to stay late. » Au futur : « I will have to study hard. » Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas obligé)."
+            ],
+            "attention": "Méthode et pièges fréquents : « must » n’a pas de passé ni de futur : on emploie « had to » et « will have to ». Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas nécessaire). Distinguez « teach » (enseigner, quelqu’un) et « learn » (apprendre, quelque chose) : *The teacher learns us est faux, on dit « teaches us ». Enfin, « take an exam » signifie passer un examen et « pass an exam » signifie le réussir."
+          },
+          {
+            "numero": "2.3",
+            "titre": "L’éducation des filles",
+            "contenu": [
+              "Éduquer les filles est un enjeu majeur : une fille instruite se marie plus tard, trouve plus facilement un emploi, soigne mieux ses enfants et participe à la vie de la cité. On dit : « Educate a girl, educate a family. » Les arguments : « Girls should go to school because they will have better jobs. » « Educated mothers can protect the health of their children. » « Everybody has the right to education. » Au Sénégal, de nombreuses organisations encouragent la scolarisation des filles."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Comparer et débattre",
+        "introduction": [
+          "Pour comparer deux formes d’éducation, il faut des connecteurs d’opposition et de complémentarité, puis une conclusion personnelle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Whereas, while, however, both … and",
+            "contenu": [
+              "**Whereas** et **while** opposent deux idées dans une même phrase : « Traditional education focuses on oral wisdom, whereas modern education emphasises scientific knowledge. » **However** (cependant) s’emploie au début d’une nouvelle phrase, suivi d’une virgule : « Traditional education is valuable. However, it must be completed by modern knowledge. » **Both … and** (à la fois … et) rapproche : « Both traditional and modern education are important. »",
+              "**On the one hand … on the other hand** présente les deux côtés : « On the one hand, the daara teaches moral values ; on the other hand, the school teaches science. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Relier deux phrases avec whereas",
+                "enonce": "Reliez avec whereas : « Traditional education is oral. Modern education is written. »",
+                "etapes": [
+                  "On repère l’opposition : oral contre écrit.",
+                  "On place whereas entre les deux propositions, avec une virgule avant."
+                ],
+                "conclusion": "« Traditional education is oral, whereas modern education is written. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Exprimer sa préférence et conclure",
+            "contenu": [
+              "Pour dire ce que l’on pense : « In my opinion, the two systems are complementary. » « I believe that modern knowledge combined with traditional values forms responsible citizens. » On peut ajouter un exemple : « For instance, a student who learns science at school and respect at home will be a good doctor. » On conclut avec « In conclusion » ou « To sum up »."
+            ],
+            "methode": {
+              "titre": "Rédiger une comparaison",
+              "etapes": [
+                "Annoncer les deux sujets à comparer.",
+                "Décrire le premier avec trois idées.",
+                "Décrire le second et opposer avec whereas ou however.",
+                "Donner son opinion avec In my opinion.",
+                "Conclure avec In conclusion."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un texte modèle",
+            "contenu": [
+              "« Traditional and modern education are very different. Traditional education takes place in the family and the community, whereas modern education takes place at school. Children used to learn proverbs and practical skills from the elders, while today they learn science and languages. However, both systems teach important things. In my opinion, they are complementary. In conclusion, we need modern knowledge and traditional values to build a better country. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Relier avec whereas",
+        "enonce": "Reliez avec whereas ou while. a) Traditional education is oral. Modern education is written. b) Elders teach proverbs. Teachers teach science.",
+        "corrige_etapes": [
+          "a) Traditional education is oral, whereas modern education is written.",
+          "b) Elders teach proverbs, while teachers teach science.",
+          "On place le connecteur entre les deux propositions, avec une virgule avant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Must, have to, mustn’t",
+        "enonce": "Complétez avec must, mustn’t, have to ou don’t have to. a) Students ... wear a uniform. b) You ... use your phone in class. c) We ... come on Sunday : there is no lesson.",
+        "corrige_etapes": [
+          "a) must (règle) ou have to. b) mustn’t : interdiction.",
+          "c) don’t have to : ce n’est pas obligatoire.",
+          "Au passé, must devient had to : « Yesterday I had to stay late. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Teach ou learn ?",
+        "enonce": "Complétez avec teach(es), taught, learn ou learnt. a) My grandmother ... me a proverb. b) I ... cooking from her. c) The teacher ... us English.",
+        "corrige_etapes": [
+          "a) taught : elle m’a enseigné. b) learnt : j’ai appris la cuisine.",
+          "c) teaches : enseigne à nous.",
+          "Teach est suivi de la personne ; learn de la matière apprise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger",
+        "enonce": "Corrigez. a) The teacher learns us English. b) You must to wear a uniform. c) Yesterday I must stay late. d) He passed the exam but he didn’t revise.",
+        "corrige_etapes": [
+          "a) The teacher teaches us English. b) You must wear a uniform : pas de to.",
+          "c) Yesterday I had to stay late : must n’a pas de passé. d) La phrase est correcte : passed = réussi.",
+          "On vérifie le verbe teach / learn, le modal et son passé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pour l’éducation des filles",
+        "enonce": "Écrivez trois arguments en faveur de l’éducation des filles, avec because ou so.",
+        "corrige_etapes": [
+          "« Girls should go to school because they will have better jobs. »",
+          "« Educated mothers know how to protect the health of their children, so families are healthier. » « Every child has the right to education because it is a human right. »",
+          "On vérifie la présence de because ou so, et should + base verbale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Éducation d’hier et d’aujourd’hui",
+        "enonce": "Sujet : un correspondant demande comment les enfants apprennent au Sénégal. Rédigez un texte d’une dizaine de lignes : l’éducation traditionnelle avec used to, l’école moderne, une comparaison avec whereas, une obligation scolaire avec must, une phrase sur les filles et votre opinion.",
+        "corrige_etapes": [
+          "Proposition : « In the past, children used to learn proverbs and practical skills from their families, whereas today they learn science, languages and computing at school. Students must attend lessons and they must respect the rules. However, traditional education is still valuable because it teaches respect. Girls should go to school because educated girls will have better jobs and healthier families. In my opinion, traditional and modern education are complementary. »",
+          "Contrôle : used to, whereas, must, however, should (filles), In my opinion.",
+          "Tout texte qui respecte ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « Traditional education is oral, ... modern education is written. »",
+        "options": [
+          "whereas",
+          "because",
+          "so",
+          "if"
+        ],
+        "correctIndex": 0,
+        "explanation": "Whereas oppose deux idées."
+      },
+      {
+        "question": "Que signifie « literacy » ?",
+        "options": [
+          "Lire et écrire",
+          "Littérature",
+          "Bibliothèque",
+          "Leçon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Literacy = savoir lire et écrire."
+      },
+      {
+        "question": "Quel modal exprime une obligation ?",
+        "options": [
+          "might",
+          "must",
+          "could",
+          "may"
+        ],
+        "correctIndex": 1,
+        "explanation": "Must."
+      },
+      {
+        "question": "Complétez : « Yesterday I ... stay late. »",
+        "options": [
+          "must",
+          "had to",
+          "have to",
+          "musted"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passé de must : had to."
+      },
+      {
+        "question": "« You mustn’t use your phone » signifie :",
+        "options": [
+          "C’est interdit",
+          "Ce n’est pas nécessaire",
+          "C’est obligatoire",
+          "C’est possible"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mustn’t = interdit."
+      },
+      {
+        "question": "« Don’t have to » signifie :",
+        "options": [
+          "Pas obligé",
+          "Interdit",
+          "Obligatoire",
+          "Impossible"
+        ],
+        "correctIndex": 0,
+        "explanation": "Absence d’obligation."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She learns us English.",
+          "She teaches us English.",
+          "She learn English us.",
+          "She teachs us English."
+        ],
+        "correctIndex": 1,
+        "explanation": "Teach + personne."
+      },
+      {
+        "question": "« Take an exam » signifie :",
+        "options": [
+          "Réussir un examen",
+          "Passer un examen",
+          "Corriger un examen",
+          "Réviser"
+        ],
+        "correctIndex": 1,
+        "explanation": "Take an exam = passer un examen."
+      },
+      {
+        "question": "« However » s’emploie :",
+        "options": [
+          "Au début d’une nouvelle phrase, suivi d’une virgule",
+          "Toujours à la fin d’une phrase",
+          "Devant un nom, sans virgule",
+          "Entre l’article et le nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "However, + phrase."
+      },
+      {
+        "question": "Que signifie « elder » ?",
+        "options": [
+          "Un ancien, une personne âgée respectée",
+          "Un enfant",
+          "Un élève",
+          "Un commerçant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elder = ancien."
+      },
+      {
+        "question": "Complétez : « ... traditional and modern education are important. »",
+        "options": [
+          "Both",
+          "Either",
+          "Neither",
+          "None"
+        ],
+        "correctIndex": 0,
+        "explanation": "Both … and."
+      }
+    ],
+    "fiche_memo": [
+      "Whereas / while : opposer deux idées ; however + virgule en début de phrase.",
+      "Both … and : à la fois … et.",
+      "Must (obligation, règle) ; have to ; mustn’t = interdit ; don’t have to = pas obligé.",
+      "Had to : passé de must ; will have to : futur.",
+      "Teach + personne ; learn + matière.",
+      "Educate a girl, educate a family."
+    ],
+    "lexique": [
+      {
+        "terme": "Literacy",
+        "definition": "Savoir lire et écrire."
+      },
+      {
+        "terme": "Elder",
+        "definition": "Ancien, personne âgée."
+      },
+      {
+        "terme": "Whereas",
+        "definition": "Alors que."
+      },
+      {
+        "terme": "Diploma",
+        "definition": "Diplôme."
+      },
+      {
+        "terme": "Daara",
+        "definition": "École coranique traditionnelle."
+      },
+      {
+        "terme": "Apprentice",
+        "definition": "Apprenti."
+      },
+      {
+        "terme": "Complementary",
+        "definition": "Complémentaire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment opposer deux idées dans une phrase ?",
+        "back": "Avec whereas ou while."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Passé de must ?",
+        "back": "Had to."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Mustn’t ou don’t have to ?",
+        "back": "Mustn’t : interdit ; don’t have to : pas obligé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Teach ou learn avec une personne ?",
+        "back": "Teach : she teaches us."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie literacy ?",
+        "back": "Savoir lire et écrire."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie complementary ?",
+        "back": "Qui se complètent."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+    "resume_court": "Décrire l’éducation traditionnelle (famille, communauté, sagesse orale, métiers) et l’école moderne (sciences, langues, informatique), les comparer avec whereas, while, however et both … and, parler de l’importance de l’éducation des filles et exprimer des obligations scolaires avec must, have to et should.",
+    "schemas": [
+      {
+        "id": "4e-ang-14-education",
+        "titre": "Éducation traditionnelle et moderne",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparer l’éducation traditionnelle et l’éducation moderne : à gauche la famille, la communauté, la sagesse orale et les métiers appris ; à droite l’école, les sciences, les langues et l’informatique ; au centre les connecteurs whereas, while, however, both, et l’importance de l’éducation des filles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Traditional and modern education</text>\n  <rect x=\"20\" y=\"40\" width=\"270\" height=\"190\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"155\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">TRADITIONAL</text>\n  <text x=\"155\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taught by family and elders</text><text x=\"155\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">proverbs, tales, respect</text><text x=\"155\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">farming, weaving, cooking</text><text x=\"155\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">learning by watching</text><text x=\"155\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moral values, community</text><text x=\"155\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">oral wisdom</text>\n  <rect x=\"430\" y=\"40\" width=\"270\" height=\"190\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">MODERN</text>\n  <text x=\"565\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taught by teachers at school</text><text x=\"565\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">reading, writing, maths</text><text x=\"565\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sciences and languages</text><text x=\"565\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">computers and the internet</text><text x=\"565\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">exams and diplomas</text><text x=\"565\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">written knowledge</text>\n  <rect x=\"300\" y=\"80\" width=\"120\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">whereas</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">while</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">however</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">both ... and</text>\n  <rect x=\"20\" y=\"246\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Educate a girl, educate a family.</text><text x=\"360\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Girls should go to school : they will have better jobs and healthier families.</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’éducation traditionnelle repose sur la famille, les anciens et la parole."
+          },
+          {
+            "num": 2,
+            "label": "L’école moderne enseigne les sciences, les langues et l’informatique et délivre des diplômes."
+          },
+          {
+            "num": 3,
+            "label": "Les connecteurs whereas, while, however et both … and servent à comparer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-15-health-diseases",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 15,
+    "titre_chapitre": "La santé et la prévention : paludisme, tuberculose, VIH (Health and prevention)",
+    "duree_heures": 9,
+    "objectifs_pedagogiques": [
+      "Nommer le corps, les symptômes et les soins courants.",
+      "Décrire la cause, les symptômes et la prévention du paludisme, de la tuberculose et du VIH.",
+      "Donner des conseils de santé avec should, must et had better.",
+      "Tenir un dialogue chez le médecin et parler des malades avec respect."
+    ],
+    "prerequis": [
+      "Les modaux should et must (leçons 6 et 14).",
+      "Le present simple et la voix passive (leçon 6).",
+      "Le vocabulaire de la ville et de la maison."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which disease is spread by a mosquito ?",
+        "options": [
+          "Tuberculosis",
+          "Malaria",
+          "AIDS",
+          "Flu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Malaria est transmise par le moustique Anopheles."
+      },
+      {
+        "question": "What does « You should see a doctor » express ?",
+        "options": [
+          "Un conseil",
+          "Une interdiction",
+          "Un souvenir",
+          "Une question"
+        ],
+        "correctIndex": 0,
+        "explanation": "Should = conseil."
+      },
+      {
+        "question": "What does « fever » mean ?",
+        "options": [
+          "toux",
+          "fièvre",
+          "faim",
+          "froid"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fever = fièvre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Parler de sa santé",
+        "introduction": [
+          "La santé est un bien précieux. Savoir décrire ce que l’on ressent et comprendre les conseils d’un médecin est utile, au Sénégal comme à l’étranger. Trois maladies sont particulièrement importantes en Afrique de l’Ouest : le paludisme, la tuberculose et le VIH/sida.",
+          "Cette leçon enseigne le vocabulaire de la santé, la description de ces trois maladies, les conseils de prévention, et le respect dû aux malades."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le corps et les symptômes",
+            "contenu": [
+              "Les parties du corps à connaître : **head** (tête), **throat** (gorge), **chest** (poitrine), **stomach** (ventre), **back** (dos), **arm**, **leg**, **hand**, **foot** (pied, au pluriel feet). Les symptômes courants sont : **fever** (fièvre), **headache** (mal de tête), **cough** (toux), **sore throat** (mal de gorge), **stomachache** (mal de ventre), **chills** (frissons), **tiredness** (fatigue).",
+              "Pour dire où l’on a mal : « I have a headache », « My stomach hurts », « I have got a sore throat ». Pour dire qu’on est malade : « I feel sick », « I don’t feel well ». On emploie « have » avec un mal : « I have a fever » et non *I am fever."
+            ],
+            "tableau": {
+              "titre": "Santé : vocabulaire",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "fever",
+                  "fièvre",
+                  "The child has a high fever."
+                ],
+                [
+                  "cough",
+                  "toux",
+                  "He has had a cough for two weeks."
+                ],
+                [
+                  "headache",
+                  "mal de tête",
+                  "I have a headache."
+                ],
+                [
+                  "medicine",
+                  "médicament",
+                  "Take this medicine twice a day."
+                ],
+                [
+                  "clinic",
+                  "clinique, dispensaire",
+                  "She went to the clinic."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Chez le médecin",
+            "contenu": [
+              "Un dialogue type : « Good morning. What seems to be the problem ? — I have a high fever and a headache. — How long have you felt like this ? — For three days. — I will examine you. You should rest, drink plenty of water and take this medicine twice a day. — Thank you, doctor. » Pour décrire la durée, on emploie le present perfect avec **for** et **since** : « I have had a fever since Monday. »",
+              "On donne des conseils avec **should** (il faudrait), **must** (il faut), **had better** (vaudrait mieux) : « You had better go to the clinic. » On interdit avec **mustn’t** : « You mustn’t stop the treatment. » Au Sénégal, on se soigne dans un **health post** (poste de santé), un **health hut** (case de santé) dans les villages, un **clinic** ou un **hospital** comme l’hôpital Principal de Dakar. À Touba, à Kolda ou à Ziguinchor, des campagnes nationales distribuent régulièrement des moustiquaires aux familles : « Mosquito nets are given to families free of charge. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les gestes d’hygiène",
+            "contenu": [
+              "Pour rester en bonne santé : **wash your hands** with soap, **drink clean water**, **eat balanced meals**, **sleep enough**, **do exercise**, **go to the clinic** quand on est malade, **get vaccinated** (se faire vacciner). On formule les conseils à l’impératif : « Wash your hands before eating. » ou avec should : « You should drink boiled or treated water. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-15-diseases"
+        ]
+      },
+      {
+        "titre": "Trois maladies à connaître",
+        "introduction": [
+          "Comprendre comment une maladie se transmet permet de s’en protéger sans stigmatiser les malades. Voici trois maladies, présentées avec la cause, les symptômes et la prévention."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le paludisme (malaria)",
+            "contenu": [
+              "Le paludisme est transmis par la piqûre d’un moustique, l’**Anopheles** femelle. On dit : « Malaria is transmitted by the bite of an infected mosquito. » Les symptômes sont la forte fièvre, les frissons et les maux de tête. La prévention : dormir sous une moustiquaire imprégnée (**treated mosquito net**), supprimer les eaux stagnantes où vivent les moustiques (**drain stagnant water**) et consulter rapidement un médecin en cas de fièvre. Le paludisme peut être grave, surtout pour les enfants et les femmes enceintes, mais il se soigne s’il est traité à temps.",
+              "Le passif est fréquent dans ces descriptions : « Malaria is caused by a parasite and is transmitted by mosquitoes. » Il se forme avec is / are + participe passé (leçon 6)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La tuberculose (tuberculosis)",
+            "contenu": [
+              "La tuberculose est une maladie des poumons causée par une bactérie. Elle se transmet par l’air quand une personne malade tousse : « Tuberculosis is spread through coughing in the air. » Les symptômes sont une toux qui dure plusieurs semaines, la fatigue et la perte de poids. Elle se soigne avec un traitement antibiotique qui dure plusieurs mois et qu’il faut suivre jusqu’au bout. La prévention : aérer les pièces, se couvrir la bouche en toussant, se faire dépister et terminer le traitement."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la cause d’une maladie et son mode de transmission : le paludisme est causé par un parasite mais transmis par le moustique. Pour la grammaire : on dit « I have a fever » avec have, jamais *I am fever. « Advice » est indénombrable : « a piece of advice » ou « some advice », jamais *advices. Après « should », le verbe reste à la base verbale sans to : « You should rest ». Enfin, au passif, on emploie le participe passé : « is transmitted », jamais *is transmit."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Le VIH et le sida (HIV / AIDS)",
+            "contenu": [
+              "Le VIH est un virus qui affaiblit le système immunitaire (**immune system**). Il se transmet par le sang et par des rapports sexuels non protégés, et de la mère à l’enfant. Il ne se transmet **jamais** par une poignée de main, un baiser, un repas partagé ou un moustique : « You cannot catch HIV by shaking hands or sharing a meal. » Un dépistage (**test**) permet de connaître son statut, et les traitements actuels permettent aux malades de vivre longtemps et en bonne santé. La prévention : se protéger, se faire dépister, ne pas partager d’objets coupants.",
+              "Pour parler des malades, on emploie des mots respectueux : « a person living with HIV », « patients », et jamais des mots blessants. On combat la **stigma** (stigmatisation) par l’information et la gentillesse : « We must support sick people with kindness. »"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Prévenir et conseiller",
+        "introduction": [
+          "Savoir expliquer comment se protéger est une compétence utile : on conseille un ami, on rédige une affiche ou on explique une campagne de santé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Donner des conseils de prévention",
+            "contenu": [
+              "Pour un conseil : « You should sleep under a mosquito net. » Pour une obligation : « Patients must finish their treatment. » Pour un conseil fort : « You had better see a doctor today. » Pour une consigne : « Don’t leave water standing. » Le proverbe « **Prevention is better than cure** » (mieux vaut prévenir que guérir) résume le message.",
+              "Pour structurer un conseil : le problème, la cause, puis la solution. « Malaria is a serious disease because it is transmitted by mosquitoes. So we should sleep under a net and drain stagnant water. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire trois conseils contre le paludisme",
+                "enonce": "Écrivez trois conseils pour éviter le paludisme dans votre quartier.",
+                "etapes": [
+                  "On repère les gestes : moustiquaire, eaux stagnantes, consultation rapide.",
+                  "On les formule avec should ou must, à l’infinitif sans to."
+                ],
+                "conclusion": "« You should sleep under a treated mosquito net. We must drain stagnant water. You should see a doctor quickly if you have a fever. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rédiger une affiche de prévention",
+            "contenu": [
+              "Une affiche est courte : un titre accrocheur, trois conseils à l’impératif, un slogan. Exemple : « Stop malaria ! Sleep under a net. Clean your yard. See a doctor. Prevention is better than cure. » On emploie des phrases courtes et des verbes d’action."
+            ],
+            "methode": {
+              "titre": "Rédiger un texte de prévention",
+              "etapes": [
+                "Nommer la maladie et la cause.",
+                "Décrire deux symptômes.",
+                "Donner trois conseils avec should ou à l’impératif.",
+                "Ajouter une phrase contre la stigmatisation.",
+                "Terminer par un slogan : Prevention is better than cure."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un texte modèle",
+            "contenu": [
+              "« Malaria is a serious disease. It is transmitted by the bite of an infected mosquito. The main symptoms are a high fever, chills and headaches. To protect ourselves, we should sleep under a treated net and drain stagnant water near our houses. If you have a fever, you must see a doctor quickly. Prevention is better than cure. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Symptômes",
+        "enonce": "Traduisez : fièvre, toux, mal de tête, mal de gorge, frissons, fatigue.",
+        "corrige_etapes": [
+          "fever, cough, headache, sore throat, chills, tiredness.",
+          "On écrit une phrase : « I have a headache and a sore throat. »",
+          "Avec un symptôme, on emploie have : jamais *I am fever."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Should, must ou mustn’t",
+        "enonce": "Complétez. a) You ... sleep under a mosquito net. b) Patients ... stop the treatment. c) We ... drain stagnant water.",
+        "corrige_etapes": [
+          "a) should : conseil. b) mustn’t : on ne doit pas arrêter le traitement.",
+          "c) must ou should : il faut vider les eaux stagnantes.",
+          "Après un modal, la base verbale est sans to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Chez le médecin",
+        "enonce": "Écrivez un dialogue de six répliques chez le médecin : fièvre depuis trois jours, conseils et remerciements.",
+        "corrige_etapes": [
+          "« Good morning. What seems to be the problem ? — I have a high fever and a headache. — How long have you had them ? — For three days. — You should rest, drink plenty of water and take this medicine twice a day. — Thank you, doctor. »",
+          "Contrôle : have a fever, for + durée (present perfect), should + base verbale, remerciements.",
+          "Tout dialogue cohérent qui emploie ces structures est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Vrai ou faux ?",
+        "enonce": "Dites si c’est vrai ou faux et corrigez : a) You can catch HIV by shaking hands. b) Malaria is transmitted by a mosquito. c) Tuberculosis is spread through the air.",
+        "corrige_etapes": [
+          "a) Faux : « You cannot catch HIV by shaking hands. » b) Vrai.",
+          "c) Vrai : la tuberculose se transmet quand une personne malade tousse.",
+          "La phrase a) est un message important contre la stigmatisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) I am fever. b) You should to rest. c) He gave me many advices. d) Malaria is transmit by mosquitoes.",
+        "corrige_etapes": [
+          "a) I have a fever. b) You should rest : pas de to après should.",
+          "c) He gave me a lot of advice : advice est indénombrable. d) Malaria is transmitted by mosquitoes : participe passé au passif.",
+          "On vérifie l’auxiliaire, le modal et le caractère indénombrable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une campagne de prévention",
+        "enonce": "Sujet : le club santé de votre collège prépare une affiche et un court texte sur le paludisme. Rédigez un texte d’une dizaine de lignes : la maladie, sa cause avec un passif, deux symptômes, trois conseils avec should ou must, une phrase pour respecter les malades et un slogan.",
+        "corrige_etapes": [
+          "Proposition : « Malaria is a serious disease. It is transmitted by the bite of an infected mosquito. The main symptoms are a high fever and chills. We should sleep under a treated net, we should drain stagnant water and we must see a doctor quickly if we have a fever. We should also respect sick people and support them with kindness. Prevention is better than cure. »",
+          "Contrôle : passif (is transmitted), symptômes, should et must avec base verbale, respect des malades, slogan.",
+          "Tout texte qui respecte ces consignes et ne contient aucune information médicale fausse est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle maladie est transmise par un moustique ?",
+        "options": [
+          "Tuberculosis",
+          "Malaria",
+          "AIDS",
+          "Flu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Malaria."
+      },
+      {
+        "question": "« You should see a doctor » exprime :",
+        "options": [
+          "Un conseil",
+          "Une interdiction",
+          "Un souvenir",
+          "Une question"
+        ],
+        "correctIndex": 0,
+        "explanation": "Should = conseil."
+      },
+      {
+        "question": "Que signifie « fever » ?",
+        "options": [
+          "Toux",
+          "Fièvre",
+          "Faim",
+          "Froid"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fever = fièvre."
+      },
+      {
+        "question": "Complétez : « I ... a headache. »",
+        "options": [
+          "am",
+          "have",
+          "do",
+          "make"
+        ],
+        "correctIndex": 1,
+        "explanation": "I have a headache."
+      },
+      {
+        "question": "Complétez : « Malaria is ... by mosquitoes. »",
+        "options": [
+          "transmit",
+          "transmitted",
+          "transmitting",
+          "transmits"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passif : is transmitted."
+      },
+      {
+        "question": "Peut-on attraper le VIH en serrant la main ?",
+        "options": [
+          "Oui",
+          "Non",
+          "Seulement en été",
+          "Seulement à l’école"
+        ],
+        "correctIndex": 1,
+        "explanation": "Non : le VIH ne se transmet pas par une poignée de main."
+      },
+      {
+        "question": "Que signifie « prevention is better than cure » ?",
+        "options": [
+          "Mieux vaut prévenir que guérir",
+          "Il faut guérir vite",
+          "Soigner coûte cher",
+          "La maladie est grave"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prevention = prévention."
+      },
+      {
+        "question": "« Advice » est :",
+        "options": [
+          "dénombrable",
+          "indénombrable",
+          "toujours pluriel",
+          "un verbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Advice est indénombrable."
+      },
+      {
+        "question": "Que signifie « treated mosquito net » ?",
+        "options": [
+          "Moustiquaire imprégnée",
+          "Moustique traité",
+          "Filet de pêche",
+          "Voile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Treated net = moustiquaire imprégnée."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "You should to rest.",
+          "You should rest.",
+          "You shoulds rest.",
+          "You should resting."
+        ],
+        "correctIndex": 1,
+        "explanation": "Should + base verbale."
+      },
+      {
+        "question": "« Stigma » désigne :",
+        "options": [
+          "Le rejet injuste d’une personne",
+          "Un médicament",
+          "Une fièvre",
+          "Un hôpital"
+        ],
+        "correctIndex": 0,
+        "explanation": "Stigma = stigmatisation."
+      }
+    ],
+    "fiche_memo": [
+      "Symptôme : have a fever, a cough, a headache (jamais am).",
+      "Paludisme : moustique Anopheles, moustiquaire imprégnée, eaux stagnantes.",
+      "Tuberculose : transmise par l’air, traitement complet jusqu’au bout.",
+      "VIH : jamais transmis par une poignée de main ni un repas partagé.",
+      "Should, must, had better + base verbale ; mustn’t = interdit.",
+      "Advice est indénombrable ; prevention is better than cure."
+    ],
+    "lexique": [
+      {
+        "terme": "Fever",
+        "definition": "Fièvre."
+      },
+      {
+        "terme": "Symptom",
+        "definition": "Symptôme."
+      },
+      {
+        "terme": "Mosquito net",
+        "definition": "Moustiquaire."
+      },
+      {
+        "terme": "Prevention",
+        "definition": "Prévention."
+      },
+      {
+        "terme": "Treatment",
+        "definition": "Traitement."
+      },
+      {
+        "terme": "Immune system",
+        "definition": "Système immunitaire."
+      },
+      {
+        "terme": "Stigma",
+        "definition": "Stigmatisation, rejet injuste d’une personne malade."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Comment le paludisme se transmet-il ?",
+        "back": "Par la piqûre d’un moustique Anopheles."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Peut-on attraper le VIH en serrant la main ?",
+        "back": "Non, jamais."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment dire « j’ai de la fièvre » ?",
+        "back": "I have a fever."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment donner un conseil de santé ?",
+        "back": "You should + base verbale."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie prevention is better than cure ?",
+        "back": "Mieux vaut prévenir que guérir."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Advice : dénombrable ?",
+        "back": "Non : a piece of advice."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Patrimoine, valeurs, école et santé",
+    "resume_court": "Nommer les parties du corps et les symptômes courants, décrire le paludisme, la tuberculose et le VIH/sida (cause, symptômes, prévention), donner des conseils avec should, must et had better, dialoguer chez le médecin et lutter contre la stigmatisation avec respect.",
+    "schemas": [
+      {
+        "id": "4e-ang-15-diseases",
+        "titre": "Trois maladies : cause, symptômes, prévention",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois maladies, trois modes de transmission, trois préventions : le paludisme se transmet par la piqûre d’un moustique et se prévient avec une moustiquaire ; la tuberculose se transmet par l’air quand on tousse et se soigne avec un traitement complet ; le VIH se transmet par le sang et les rapports non protégés, jamais par une poignée de main\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Three diseases : cause, symptoms, prevention</text>\n  <rect x=\"20\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">MALARIA</text>\n  <text x=\"130\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"130\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bite of the Anopheles</text><text x=\"130\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mosquito</text>\n  <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">high fever, chills,</text><text x=\"130\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">headache</text>\n  <text x=\"130\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"130\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">treated mosquito net,</text><text x=\"130\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">no stagnant water,</text><text x=\"130\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">see a doctor quickly</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">TUBERCULOSIS</text>\n  <text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bacteria spread in the air</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">when a sick person coughs</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">long cough, tiredness,</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">weight loss</text>\n  <text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ventilate rooms, cover</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">your mouth when coughing,</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">finish the treatment</text>\n  <rect x=\"480\" y=\"38\" width=\"220\" height=\"230\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">HIV / AIDS</text>\n  <text x=\"590\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">CAUSE</text><text x=\"590\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">virus spread by blood and</text><text x=\"590\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">unprotected sexual contact</text>\n  <text x=\"590\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">SYMPTOMS</text><text x=\"590\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">weak immune system,</text><text x=\"590\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">repeated infections</text>\n  <text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">PREVENTION</text><text x=\"590\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protection, testing,</text><text x=\"590\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">no sharing of needles,</text><text x=\"590\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">treatment for patients</text>\n  <rect x=\"20\" y=\"282\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">You cannot catch HIV by shaking hands, sharing a meal or hugging. Prevention is better than cure.</text></svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le paludisme se transmet par le moustique et se prévient avec une moustiquaire."
+          },
+          {
+            "num": 2,
+            "label": "La tuberculose se transmet par l’air et se soigne avec un traitement suivi jusqu’au bout."
+          },
+          {
+            "num": 3,
+            "label": "Le VIH ne se transmet pas par une poignée de main ni par un repas partagé."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-fr-01-nouvelle-fantastique",
     "niveau": "4eme",
     "serie": "Tronc Commun",
