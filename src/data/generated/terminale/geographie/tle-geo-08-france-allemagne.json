@@ -230,6 +230,19 @@
         "Conclusion : Le tableau confirme l’opposition entre un modèle industriel exportateur allemand et une économie tertiarisée française, tout en invitant à une lecture nuancée qui montre l’intérêt d’une convergence franco-allemande."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'industrie allemande, un modèle pour la transformation au Sénégal ?",
+      "enonce": "L'Allemagne, première puissance économique de l'Union européenne, est un grand exportateur de produits industriels transformés. Le Sénégal exporte surtout des produits de base (produits de la pêche, phosphates et engrais, arachide) et crée des zones industrielles, comme le parc industriel intégré de Diamniadio.\nDonnées fictives pour l'exercice : une tonne de graines d'arachide vendue brute rapporte $350\\,000\\text{ FCFA}$ ; transformée en huile et en tourteaux, elle rapporte $700\\,000\\text{ FCFA}$, avec $100\\,000\\text{ FCFA}$ de coûts d'énergie et d'emballage.\n1) Calculez la valeur ajoutée par tonne de graines transformée.\n2) Citez trois facteurs de la puissance industrielle allemande.\n3) Dites ce que le Sénégal pourrait en retenir.",
+      "corrige_etapes": [
+        "1) Valeur ajoutée $= 700\\,000 - (350\\,000 + 100\\,000) = 250\\,000\\text{ FCFA}$ par tonne. En exportant la graine brute, le pays ne gagne rien de cette valeur.",
+        "2) Facteurs : main-d'œuvre très qualifiée et formation professionnelle en alternance, tissu de PME exportatrices (le Mittelstand), recherche et innovation, régions industrielles comme la Ruhr et la Bavière, infrastructures de transport performantes.",
+        "3) Le Sénégal peut en retenir l'importance de la formation technique, de la transformation sur place des matières premières, d'une énergie fiable et abordable, et d'infrastructures de transport reliées aux ports.",
+        "4) Conclusion : l'exemple allemand montre que la puissance repose moins sur les ressources que sur le savoir-faire et l'organisation ; il ne se copie pas, mais il inspire."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

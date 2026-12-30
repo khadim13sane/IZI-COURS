@@ -229,6 +229,19 @@
         "4. Limites complémentaires (hors tableau) : Au-delà du CO2, nos connaissances permettent de nuancer cette réussite en rappelant la crise immobilière depuis 2021, les fortes inégalités sociales (Gini ~0,46) et territoriales (littoral vs Ouest), le déclin démographique amorcé en 2022 et les tensions commerciales avec les États-Unis et l’UE."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "La Chine en Afrique : le cas du Sénégal",
+      "enonce": "Sujet : « Les relations entre la Chine et le Sénégal : partenariat ou dépendance ? » Rédigez une composition d'une vingtaine de lignes. Aide : la Chine finance et construit des infrastructures en Afrique (le Grand Théâtre national à Dakar, ouvert en 2011, et le Musée des Civilisations noires, ouvert en 2018, ont été réalisés avec une coopération chinoise) ; les produits manufacturés chinois (textiles, motos, électronique) sont très présents sur les marchés sénégalais.\nConsignes :\n1. Expliquez les motivations de la Chine en Afrique.\n2. Présentez les apports pour le Sénégal.\n3. Discutez les risques : balance commerciale, endettement, concurrence de l'artisanat local.",
+      "corrige_etapes": [
+        "Étape 1 (Motivations de la Chine) : accès aux matières premières et aux marchés, débouchés pour ses entreprises, influence diplomatique et nouvelles routes de la soie.",
+        "Étape 2 (Apports) : infrastructures (routes, équipements culturels et sportifs, ports), produits abordables pour les ménages, formations et bourses d'études.",
+        "Étape 3 (Risques) : déficit commercial important (le Sénégal exporte peu vers la Chine), endettement et conditions des prêts, concurrence des produits importés pour les artisans et les petites entreprises locales, peu de transferts de technologie.",
+        "Étape 4 (Conclusion) : la coopération est utile quand elle est négociée avec des objectifs précis ; elle devient une dépendance si le pays ne diversifie pas ses partenaires."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

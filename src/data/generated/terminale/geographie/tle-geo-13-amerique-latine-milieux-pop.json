@@ -226,6 +226,19 @@
         "3. Analyse du paradoxe densité / urbanisation : En Argentine (17 hab./km² pour 92 % d’urbains), au Brésil (25 hab./km² pour 88 %) et en Bolivie (11 hab./km² pour 71 %), la très faible densité moyenne coexiste avec une hyper-urbanisation. Cela traduit un peuplement en archipel : les populations se concentrent dans quelques grandes métropoles littorales ou andines (Buenos Aires, São Paulo, Santa Cruz, La Paz), laissant d’immenses territoires intérieurs (Amazonie, Patagonie, Chaco) presque vides. À l’inverse, Haïti combine un territoire insulaire exigu (27 750 km²), une pression démographique élevée (425 hab./km²) et une urbanisation moins avancée (60 %), ce qui accroît la pression sur les terres agricoles et la vulnérabilité environnementale."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Forêt amazonienne et mangroves du Saloum",
+      "enonce": "Le delta du Saloum, classé au patrimoine mondial de l'UNESCO en 2011, est un milieu de mangroves, de bolongs et d'îles où vivent des pêcheurs et des collecteurs de coquillages. L'Amazonie est la plus grande forêt tropicale de la planète (environ $5{,}5$ millions de $\\text{km}^2$), menacée par la déforestation.\n1) Définissez mangrove et forêt équatoriale ; indiquez leur climat.\n2) Citez les services rendus par ces écosystèmes aux sociétés.\n3) Identifiez, pour chacun, une menace et une mesure de protection.",
+      "corrige_etapes": [
+        "1) La forêt équatoriale est une forêt dense, toujours verte, sous un climat chaud et très humide toute l'année. La mangrove est une forêt de palétuviers qui pousse dans les estuaires, à l'interface entre eau douce et eau salée, sous climat tropical.",
+        "2) Services : habitat de la biodiversité, réserve de poissons et de crustacés (zone de reproduction), protection des côtes contre l'érosion, stockage du carbone, ressources pour les populations (pêche, bois, miel, huîtres).",
+        "3) Menaces : en Amazonie, l'élevage, le soja, l'orpaillage et l'exploitation du bois ; dans le Saloum, la salinisation des terres, la déforestation de la mangrove pour le bois de chauffe et la hausse du niveau de la mer. Mesures : parcs et réserves, reboisement de la mangrove par les communautés, surveillance et réglementation, tourisme durable.",
+        "4) Conclusion : dans les deux cas, la protection du milieu repose sur l'implication des populations locales."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

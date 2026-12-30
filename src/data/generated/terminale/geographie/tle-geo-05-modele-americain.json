@@ -229,6 +229,19 @@
         "Étape 4 (Conclusion) : Le tableau confirme que les États-Unis restent la première puissance économique et technologique mondiale, mais que leur modèle fondé sur une forte consommation financée à crédit et par le privilège du dollar est directement défié par la puissance industrielle et exportatrice chinoise."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "Les subventions américaines au coton et les producteurs de Kolda",
+      "enonce": "Document : les États-Unis, premier exportateur mondial de coton, soutiennent leurs producteurs par des subventions. En 2003, quatre pays africains (le Bénin, le Burkina Faso, le Mali et le Tchad), le « Coton-4 », ont porté la question devant l'OMC. Le Sénégal cultive aussi du coton, surtout dans les régions de Kolda et de Tambacounda.\nDonnées fictives pour l'exercice : un producteur écoule $1\\,000$ tonnes de fibre à $700\\,000\\text{ FCFA}$ la tonne ; le cours mondial baisse de $10\\text{ \\%}$.\nConsignes :\n1. Calculez la perte de recettes.\n2. Expliquez comment les subventions agricoles faussent la concurrence.\n3. Que montre ce cas sur le modèle agricole américain et sur ses effets sur les pays du Sud ?",
+      "corrige_etapes": [
+        "Étape 1 (Calcul) : recettes initiales $= 1\\,000 \\times 700\\,000 = 700$ millions de FCFA ; après baisse de $10\\text{ \\%}$, $630$ millions ; la perte est de $70$ millions de FCFA.",
+        "Étape 2 (Concurrence faussée) : les subventions permettent aux producteurs américains de vendre à bas prix, même sous le coût de production ; ils continuent de produire et font baisser les cours mondiaux ; les paysans africains, non subventionnés et qui ont des coûts plus faibles, sont éliminés du marché.",
+        "Étape 3 (Le modèle américain) : agriculture hyper productive, très mécanisée, soutenue par l'État et tournée vers l'exportation (agrobusiness). Elle sert la puissance des États-Unis mais fragilise les agricultures familiales du Sud, d'où la protestation du Coton-4 à l'OMC.",
+        "Étape 4 (Conclusion) : la puissance agricole américaine repose en partie sur une politique de soutien qui contredit le libre-échange qu'elle défend."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

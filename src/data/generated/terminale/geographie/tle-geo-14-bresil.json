@@ -224,6 +224,19 @@
         "3. Explications géographiques et historiques : Le dynamisme remarquable du Centre-Ouest s’explique par le poids administratif de Brasília (revenus publics élevés) et surtout par l’agrobusiness très productif du Cerrado (soja, viande, maïs) avec une population encore peu nombreuse. À l’inverse, le Nordeste cumule l’héritage d’une économie de plantation sucrière déclinante, une forte concentration foncière et l’aridité du Sertão. Quant au Nord (45,2 % du territoire pour 6,3 % du PIB), son immense couverture forestière amazonienne, son enclavement relatif et la faible densité de population expliquent son poids économique modeste malgré la zone franche de Manaus et les mines de Carajás."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le Brésil et le Sénégal : des échelles différentes",
+      "enonce": "Valeurs approximatives choisies pour l'exercice. Brésil : $8{,}5$ millions de $\\text{km}^2$, $215$ millions d'habitants, premier exportateur mondial de soja. Sénégal : $196\\,722\\text{ km}^2$, $18$ millions d'habitants, arachide et mil cultivés par de petites exploitations familiales.\n1) Calculez le rapport des superficies et celui des populations.\n2) Définissez l'agrobusiness et comparez-le à l'agriculture familiale sénégalaise.\n3) Quels enjeux environnementaux et sociaux accompagnent le modèle brésilien ?",
+      "corrige_etapes": [
+        "1) Superficies : $\\frac{8\\,500\\,000}{196\\,722} \\approx 43$. Populations : $\\frac{215}{18} \\approx 12$. Le Brésil est 43 fois plus vaste et 12 fois plus peuplé : une grande partie de sa puissance vient de l'espace.",
+        "2) L'agrobusiness est une agriculture industrielle, très mécanisée, de grandes exploitations tournées vers l'exportation (soja, canne à sucre, viande). L'agriculture familiale sénégalaise cultive de petites parcelles, avec peu de mécanisation, surtout pour l'autoconsommation et les marchés locaux, et dépend de la pluie.",
+        "3) Brésil : déforestation de l'Amazonie et du Cerrado, concentration des terres, conflits fonciers avec les petits paysans et les peuples autochtones. Ces effets montrent le coût social et écologique d'un modèle exportateur.",
+        "4) Conclusion : le Brésil est une puissance agricole émergente mais inégalitaire ; son exemple invite le Sénégal à réfléchir à un équilibre entre productivité et préservation de l'agriculture familiale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

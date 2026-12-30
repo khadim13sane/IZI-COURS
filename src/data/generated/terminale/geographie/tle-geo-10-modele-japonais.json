@@ -229,6 +229,19 @@
         "4. Réponses japonaises et nuances : Malgré cette dette record (soutenue par l’épargne intérieure), le Japon réagit par la robotisation massive, le travail prolongé des seniors, l’ouverture progressive à des travailleurs étrangers asiatiques et la valorisation de ses investissements à l’étranger qui en font le 1er créancier net mondial."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Densité du Japon et densité de la région de Dakar",
+      "enonce": "Valeurs approximatives choisies pour l'exercice. Japon : $125$ millions d'habitants sur $378\\,000\\text{ km}^2$, dont seulement un quart environ de plaines habitables. Sénégal : $18$ millions d'habitants sur $196\\,722\\text{ km}^2$. Région de Dakar : environ $4$ millions d'habitants sur $550\\text{ km}^2$.\n1) Calculez la densité moyenne du Japon et du Sénégal.\n2) Calculez la densité du Japon rapportée aux plaines, puis celle de la région de Dakar.\n3) Expliquez comment le Japon a surmonté le manque d'espace et de ressources, et ce que cela montre pour le littoral sénégalais.",
+      "corrige_etapes": [
+        "1) Japon : $\\frac{125\\,000\\,000}{378\\,000} \\approx 331\\text{ hab/km}^2$. Sénégal : $\\frac{18\\,000\\,000}{196\\,722} \\approx 91{,}5\\text{ hab/km}^2$.",
+        "2) Plaines du Japon : $0{,}25 \\times 378\\,000 \\approx 94\\,500\\text{ km}^2$, donc $\\frac{125\\,000\\,000}{94\\,500} \\approx 1\\,320\\text{ hab/km}^2$. Région de Dakar : $\\frac{4\\,000\\,000}{550} \\approx 7\\,270\\text{ hab/km}^2$. Dakar concentre environ $22\\text{ \\%}$ de la population sur moins de $0{,}3\\text{ \\%}$ du territoire.",
+        "3) Le Japon, pauvre en matières premières, a construit sa puissance sur l'importation de ressources, la transformation industrielle, l'innovation, des ports et des villes-usines sur la côte, et une main-d'œuvre disciplinée et formée ; il a aussi gagné de l'espace sur la mer.",
+        "4) Pour le Sénégal, la comparaison montre que les littoraux concentrent les hommes et les activités : cela fait de Dakar un pôle économique mais aussi un territoire saturé (circulation, logement, inondations), d'où l'intérêt de villes nouvelles comme Diamniadio."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

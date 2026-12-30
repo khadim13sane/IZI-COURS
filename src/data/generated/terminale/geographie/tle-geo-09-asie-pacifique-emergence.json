@@ -229,6 +229,19 @@
         "Conclusion : Ce document confirme à la fois la réussite remarquable de l’émergence asiatique (illustrée par la Corée du Sud et Singapour) et ses deux grandes limites structurelles : les inégalités de développement et l’hiver démographique de l’Asie du Nord-Est."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "Plan Sénégal Émergent et modèles d'émergence asiatiques",
+      "enonce": "Sujet : « Peut-on appliquer au Sénégal les facteurs d'émergence des pays d'Asie-Pacifique ? » Rédigez une composition d'une vingtaine de lignes. Aide : le Plan Sénégal Émergent (PSE), lancé en 2014, vise l'émergence à l'horizon 2035 ; ses axes sont la transformation structurelle de l'économie et la croissance, le capital humain, la protection sociale et le développement durable, la gouvernance, les institutions, la paix et la sécurité.\nConsignes :\n1. Rappelez les facteurs d'émergence des « dragons » et des « tigres » asiatiques.\n2. Comparez-les avec les axes du PSE.\n3. Identifiez les obstacles propres au Sénégal.",
+      "corrige_etapes": [
+        "Étape 1 (Facteurs asiatiques) : État stratège qui oriente l'économie, investissement dans l'éducation, épargne élevée, industrialisation orientée vers l'exportation, intégration dans les chaînes de valeur mondiales, capitaux étrangers et politique agricole préalable.",
+        "Étape 2 (Comparaison) : le PSE reprend plusieurs de ces leviers (infrastructures, industrialisation, capital humain, zones économiques), ce qui rapproche sa logique de celle des pays d'Asie.",
+        "Étape 3 (Obstacles) : marché intérieur étroit, dépendance énergétique et alimentaire, faible part de l'industrie, informalité de l'économie, dette, vulnérabilité aux chocs climatiques et aux prix mondiaux.",
+        "Étape 4 (Conclusion) : le modèle asiatique n'est pas reproductible tel quel, car il est né dans un contexte mondial différent ; le Sénégal peut en adapter les principes en tirant parti de sa position atlantique, de sa jeunesse et de ses ressources nouvelles."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -226,6 +226,19 @@
         "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds USD), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "ALENA et UEMOA : deux formes d'intégration régionale",
+      "enonce": "L'ALENA (1994, États-Unis, Canada, Mexique) est une zone de libre-échange, remplacée en 2020 par l'ACEUM. L'UEMOA (1994) réunit huit pays d'Afrique de l'Ouest dont le Sénégal ; elle est une union économique et monétaire, avec un tarif extérieur commun et une monnaie commune, le franc CFA.\nConsignes :\n1. Définissez zone de libre-échange et union douanière.\n2. Comparez l'ALENA et l'UEMOA : membres, niveau de développement, résultats.\n3. Citez deux difficultés rencontrées par l'intégration régionale en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "Étape 1 (Définitions) : une zone de libre-échange supprime les droits de douane entre ses membres, chacun gardant ses propres tarifs vis-à-vis des pays tiers ; une union douanière ajoute un tarif extérieur commun.",
+        "Étape 2 (Comparaison) : l'ALENA associe deux pays très riches et un pays émergent, avec une forte complémentarité (main-d'œuvre mexicaine, capitaux et technologies américains et canadiens) ; les échanges internes ont fortement augmenté, au prix de délocalisations industrielles. L'UEMOA réunit des économies de niveau comparable et peu diversifiées, qui échangent surtout des produits agricoles et des produits de base ; son atout est la monnaie commune.",
+        "Étape 3 (Difficultés en Afrique de l'Ouest) : faible complémentarité des économies, infrastructures de transport insuffisantes, barrages informels et lenteurs aux frontières, dépendance à l'égard des partenaires extérieurs.",
+        "Étape 4 (Conclusion) : le succès d'une intégration dépend moins du traité que des infrastructures, de la diversification et de la volonté politique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

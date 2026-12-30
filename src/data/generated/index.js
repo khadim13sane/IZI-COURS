@@ -122999,6 +122999,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 4 (Leviers stratégiques et ouverture) : Pour inverser cette tendance, deux leviers majeurs s’imposent : 1) l’industrialisation et la transformation locale des matières premières (agro-industrie, raffinage, filières des minerais critiques pour batteries) afin d’exporter des produits finis à forte valeur ajoutée ; 2) l’accélération de l’intégration régionale via la ZLECAf (suppression progressive des barrières douanières, interconnexion ferroviaire, portuaire et énergétique) pour créer un vaste marché continental attractif."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation : Dakar, un point d'ancrage du Sénégal dans la mondialisation",
+        "enonce": "Sujet : « Dakar, interface entre le Sénégal et le système-monde. » Rédigez une composition d'une vingtaine de lignes. Aide : port autonome de Dakar, aéroport international Blaise Diagne (ouvert en 2017), câbles sous-marins de télécommunications, sièges d'institutions internationales et d'entreprises.\nConsignes :\n1. Présentez les flux (marchandises, personnes, information, capitaux) qui passent par Dakar.\n2. Expliquez en quoi Dakar est un nœud de la mondialisation à l'échelle de l'Afrique de l'Ouest.\n3. Montrez les limites de cette intégration : inégalités à l'intérieur du territoire et dépendance à l'égard de l'extérieur.",
+        "corrige_etapes": [
+          "Étape 1 (Les flux) : marchandises par le port (importations de produits pétroliers, de riz, de biens d'équipement ; exportations de produits de la pêche, de phosphates, d'arachide), personnes par l'aéroport, information par les câbles sous-marins qui relient Dakar à l'Europe et aux autres côtes, capitaux par les investissements étrangers et les transferts de la diaspora.",
+          "Étape 2 (Un nœud régional) : position avancée sur l'Atlantique, port en eau profonde servant de débouché à des pays enclavés comme le Mali, présence de sièges d'organisations internationales, de banques et d'entreprises multinationales. Dakar joue le rôle d'une métropole d'interface : elle capte et redistribue des flux vers l'Afrique de l'Ouest.",
+          "Étape 3 (Les limites) : forte concentration à Dakar (centralisation des activités et de la population dans la presqu'île), contraste avec les régions de l'intérieur moins connectées, dépendance aux importations alimentaires et énergétiques, vulnérabilité aux variations des prix mondiaux.",
+          "Étape 4 (Conclusion) : Dakar illustre la hiérarchie du système-monde. Elle est bien reliée aux grands flux, mais elle reste une périphérie qui exporte des matières premières et importe des produits transformés ; l'enjeu est de remonter dans la chaîne de valeur."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123457,6 +123470,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 4 (Enjeu environnemental) : Ce tableau révèle le paradoxe nord-américain : l’abondance énergétique est un levier de puissance économique mais pèse lourdement sur le réchauffement climatique, qui frappe en retour le sous-continent (mégafeux canadiens, ouragans, sécheresses de l’Ouest). La décarbonation du mix énergétique et la sobriété constituent donc un impératif majeur."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Comparer le Mississippi et le fleuve Sénégal",
+        "enonce": "Les ordres de grandeur ci-dessous sont approximatifs et choisis pour l'exercice. Mississippi : longueur environ $3\\,700\\text{ km}$, bassin environ $3{,}2$ millions de $\\text{km}^2$, débit moyen environ $16\\,000\\text{ m}^3\\text{.s}^{-1}$. Fleuve Sénégal : longueur environ $1\\,790\\text{ km}$, bassin environ $0{,}3$ million de $\\text{km}^2$, débit moyen à Bakel environ $700\\text{ m}^3\\text{.s}^{-1}$.\n1) Calculez le rapport entre les longueurs, entre les bassins et entre les débits des deux fleuves.\n2) Expliquez l'importance du Mississippi pour l'économie de l'Amérique du Nord.\n3) Rappelez le rôle de l'OMVS (créée en 1972) et des barrages de Diama et de Manantali pour les riverains du fleuve Sénégal.",
+        "corrige_etapes": [
+          "1) Longueurs : $\\frac{3\\,700}{1\\,790} \\approx 2{,}1$. Bassins : $\\frac{3{,}2}{0{,}3} \\approx 10{,}7$. Débits : $\\frac{16\\,000}{700} \\approx 23$. Le Mississippi n'est que deux fois plus long, mais son bassin est dix fois plus vaste et son débit plus de vingt fois supérieur : le climat humide de l'est de l'Amérique du Nord alimente un fleuve bien plus puissant que celui d'un bassin sahélien.",
+          "2) Le Mississippi est un axe de transport par barges (céréales, pétrole, charbon) qui relie les Grandes Plaines au golfe du Mexique ; sa vallée porte une agriculture intensive (maïs, soja) et des ports comme La Nouvelle-Orléans.",
+          "3) L'OMVS (Mali, Mauritanie, Sénégal, puis Guinée) gère le fleuve en commun. Diama (près de l'embouchure) empêche la remontée de l'eau salée et permet l'irrigation de la vallée ; Manantali (au Mali) régularise le débit, produit de l'électricité et permet la navigation et l'irrigation. La vallée du fleuve est ainsi une région de riziculture et de cultures de contre-saison.",
+          "4) Conclusion : même si l'échelle est très différente, dans les deux cas le fleuve structure l'économie et le peuplement ; mais le Mississippi sert un pays développé, alors que le fleuve Sénégal est un enjeu de sécurité alimentaire partagé par plusieurs États."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -123910,6 +123936,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 2 (Analyse démographique et complémentarité) : Les trois pays ont désormais une fécondité inférieure au seuil de renouvellement (2,1 enfants/femme), signe que même le Mexique (1,82) a achevé sa transition démographique. Toutefois, un fort contraste d’âge persiste : le Canada (19,5 % de 65 ans et +) et les États-Unis (17,6 %) connaissent un vieillissement avancé qui explique leur recours massif à l’immigration, tandis que le Mexique reste beaucoup plus jeune (seulement 8,6 % de 65 ans et +), fournissant une main-d’œuvre abondante au marché continental.",
           "Étape 3 (Urbanisation et modèles sociaux) : Les trois pays présentent un niveau d’urbanisation quasi identique et très élevé (81 à 83 %), confirmant la domination du fait métropolitain sur l’ensemble du sous-continent (New York, Los Angeles, Toronto, Mexico). En revanche, le coefficient de Gini (qui mesure les inégalités de revenus de 0 à 1) oppose nettement le modèle social canadien plus redistributif (0,32, proche des standards européens) aux sociétés très inégalitaires des États-Unis (0,41, modèle libéral) et surtout du Mexique (0,45, pays émergent aux fortes fractures régionales).",
           "Étape 4 (Synthèse) : Ce document illustre à la fois la convergence urbaine et démographique progressive de l’Amérique du Nord et la persistance de modèles sociaux contrastés qui alimentent les flux migratoires et les tensions politiques."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Migrations et diaspora : des Sénégalais aux États-Unis",
+        "enonce": "Document : les États-Unis comptent environ $335$ millions d'habitants, dont une part importante est issue de l'immigration. À New York, le quartier de Harlem abrite un « Little Senegal » (« Petit Sénégal ») où vivent des commerçants, des restaurateurs et des étudiants sénégalais. Les transferts d'argent des Sénégalais de l'extérieur représentent de l'ordre de $10\\text{ \\%}$ du PIB du Sénégal (ordre de grandeur approximatif).\nConsignes :\n1. Expliquez pourquoi les États-Unis attirent des migrants, en citant au moins trois facteurs.\n2. Identifiez les effets des migrations sur les pays de départ comme le Sénégal.\n3. Montrez que la diaspora contribue à relier le Sénégal à la mondialisation.",
+        "corrige_etapes": [
+          "Étape 1 (Facteurs d'attraction) : niveau de vie élevé, offre d'emplois et d'études supérieures, liens familiaux et communautaires déjà établis, histoire d'un pays construit par l'immigration. Du côté du départ s'ajoutent le chômage des jeunes et l'espoir d'une réussite sociale.",
+          "Étape 2 (Effets sur le pays de départ) : effets positifs, avec les transferts d'argent qui financent la consommation, le logement, la santé et l'éducation des familles, et des investissements ; effets négatifs, avec la fuite des cerveaux et le départ de jeunes actifs.",
+          "Étape 3 (Diaspora et mondialisation) : commerce transnational, circulation d'idées, de savoir-faire et de pratiques religieuses (confréries comme les mourides), réseaux associatifs qui financent des projets au village. La diaspora est un acteur qui rattache le territoire sénégalais aux flux mondiaux.",
+          "Étape 4 (Conclusion) : les migrations sont un moteur de la mondialisation, avec des gains et des coûts pour les pays de départ comme pour les pays d'accueil."
         ],
         "necessite_schema": false
       }
@@ -124371,6 +124410,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds USD), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "ALENA et UEMOA : deux formes d'intégration régionale",
+        "enonce": "L'ALENA (1994, États-Unis, Canada, Mexique) est une zone de libre-échange, remplacée en 2020 par l'ACEUM. L'UEMOA (1994) réunit huit pays d'Afrique de l'Ouest dont le Sénégal ; elle est une union économique et monétaire, avec un tarif extérieur commun et une monnaie commune, le franc CFA.\nConsignes :\n1. Définissez zone de libre-échange et union douanière.\n2. Comparez l'ALENA et l'UEMOA : membres, niveau de développement, résultats.\n3. Citez deux difficultés rencontrées par l'intégration régionale en Afrique de l'Ouest.",
+        "corrige_etapes": [
+          "Étape 1 (Définitions) : une zone de libre-échange supprime les droits de douane entre ses membres, chacun gardant ses propres tarifs vis-à-vis des pays tiers ; une union douanière ajoute un tarif extérieur commun.",
+          "Étape 2 (Comparaison) : l'ALENA associe deux pays très riches et un pays émergent, avec une forte complémentarité (main-d'œuvre mexicaine, capitaux et technologies américains et canadiens) ; les échanges internes ont fortement augmenté, au prix de délocalisations industrielles. L'UEMOA réunit des économies de niveau comparable et peu diversifiées, qui échangent surtout des produits agricoles et des produits de base ; son atout est la monnaie commune.",
+          "Étape 3 (Difficultés en Afrique de l'Ouest) : faible complémentarité des économies, infrastructures de transport insuffisantes, barrages informels et lenteurs aux frontières, dépendance à l'égard des partenaires extérieurs.",
+          "Étape 4 (Conclusion) : le succès d'une intégration dépend moins du traité que des infrastructures, de la diversification et de la volonté politique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -124823,6 +124875,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds USD, loin devant l’UE à 19 400 Mds USD et la Chine à 18 500 Mds USD) et par le niveau de richesse par habitant (85 000 USD). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
           "Étape 3 (Fragilités et rivalité sino-américaine) : Deux clignotants rouges ressortent pour les États-Unis : une dette publique très élevée (122 % du PIB, supérieure à l’UE et à la Chine, bien qu’inférieure au Japon à 255 %) et surtout un déficit commercial colossal sur les marchandises (-1 060 milliards de dollars). Ce déficit contraste directement avec l’immense excédent commercial chinois (+820 milliards de dollars). Cette asymétrie commerciale, couplée à la montée technologique rapide de Pékin (2,6 % en R&D), explique la guerre commerciale et technologique engagée par Washington (droits de douane, CHIPS Act, embargo sur les puces avancées).",
           "Étape 4 (Conclusion) : Le tableau confirme que les États-Unis restent la première puissance économique et technologique mondiale, mais que leur modèle fondé sur une forte consommation financée à crédit et par le privilège du dollar est directement défié par la puissance industrielle et exportatrice chinoise."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Les subventions américaines au coton et les producteurs de Kolda",
+        "enonce": "Document : les États-Unis, premier exportateur mondial de coton, soutiennent leurs producteurs par des subventions. En 2003, quatre pays africains (le Bénin, le Burkina Faso, le Mali et le Tchad), le « Coton-4 », ont porté la question devant l'OMC. Le Sénégal cultive aussi du coton, surtout dans les régions de Kolda et de Tambacounda.\nDonnées fictives pour l'exercice : un producteur écoule $1\\,000$ tonnes de fibre à $700\\,000\\text{ FCFA}$ la tonne ; le cours mondial baisse de $10\\text{ \\%}$.\nConsignes :\n1. Calculez la perte de recettes.\n2. Expliquez comment les subventions agricoles faussent la concurrence.\n3. Que montre ce cas sur le modèle agricole américain et sur ses effets sur les pays du Sud ?",
+        "corrige_etapes": [
+          "Étape 1 (Calcul) : recettes initiales $= 1\\,000 \\times 700\\,000 = 700$ millions de FCFA ; après baisse de $10\\text{ \\%}$, $630$ millions ; la perte est de $70$ millions de FCFA.",
+          "Étape 2 (Concurrence faussée) : les subventions permettent aux producteurs américains de vendre à bas prix, même sous le coût de production ; ils continuent de produire et font baisser les cours mondiaux ; les paysans africains, non subventionnés et qui ont des coûts plus faibles, sont éliminés du marché.",
+          "Étape 3 (Le modèle américain) : agriculture hyper productive, très mécanisée, soutenue par l'État et tournée vers l'exportation (agrobusiness). Elle sert la puissance des États-Unis mais fragilise les agricultures familiales du Sud, d'où la protestation du Coton-4 à l'OMC.",
+          "Étape 4 (Conclusion) : la puissance agricole américaine repose en partie sur une politique de soutien qui contredit le libre-échange qu'elle défend."
         ],
         "necessite_schema": false
       }
@@ -125278,6 +125343,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 2 (Analyse de la fécondité et du vieillissement) : Aucun pays du tableau n’atteint le seuil de renouvellement des générations (2,1 enfants/femme), confirmant l’« hiver démographique » européen (moyenne UE à 1,46). Le vieillissement est partout très avancé (> 20 % de 65 ans et +), atteignant un sommet en Europe du Sud (Italie : 24,3 % de seniors et seulement 1,20 enfant/femme ; Espagne : 1,16) et en Europe de l’Est (Bulgarie : 23,8 % après des décennies d’émigration des jeunes). La France conserve un profil légèrement plus favorable grâce à ses politiques familiales : c’est le seul grand pays du tableau à garder un solde naturel positif (+47 000), bien que sa fécondité ait reculé à 1,66.",
           "Étape 3 (Rôle décisif du solde migratoire) : Sans immigration, l’Union européenne perdrait 1,1 million d’habitants par an. C’est uniquement grâce au solde migratoire (+2,8 millions dans l’UE, dont +660 000 en Allemagne et +640 000 en Espagne) que la population européenne continue d’augmenter légèrement et que l’Allemagne ou l’Espagne évitent un recul démographique immédiat. En Italie, le solde migratoire (+270 000) ne suffit même plus tout à fait à compenser le déficit naturel (-280 000).",
           "Étape 4 (Implications politiques et synthèse) : Ce tableau révèle le paradoxe européen : économiquement et démographiquement, l’Europe a besoin de l’immigration pour maintenir sa population active et financer ses retraites, mais cette dépendance nourrit de vifs débats politiques internes et conduit au durcissement des frontières extérieures (Frontex, Pacte sur la migration et l’asile de 2024)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Pyramides des âges : Union européenne et Sénégal",
+        "enonce": "Valeurs approximatives choisies pour l'exercice. Union européenne : moins de $15$ ans : $15\\text{ \\%}$ ; $15$ à $64$ ans : $64\\text{ \\%}$ ; $65$ ans et plus : $21\\text{ \\%}$. Sénégal : moins de $15$ ans : $42\\text{ \\%}$ ; $15$ à $64$ ans : $55\\text{ \\%}$ ; $65$ ans et plus : $3\\text{ \\%}$.\n1) Calculez le rapport de dépendance (jeunes et personnes âgées pour $100$ adultes de $15$ à $64$ ans) dans chaque cas.\n2) Décrivez la forme de chacune des deux pyramides.\n3) Quels défis en découlent pour l'Europe et pour le Sénégal ?",
+        "corrige_etapes": [
+          "1) Union européenne : $\\frac{15 + 21}{64} \\times 100 \\approx 56$. Sénégal : $\\frac{42 + 3}{55} \\times 100 \\approx 82$. Le Sénégal compte donc plus de personnes à charge par actif, mais ce sont surtout des enfants.",
+          "2) L'Europe a une pyramide en forme de toupie, étroite à la base et large au sommet : faible natalité, forte espérance de vie, vieillissement. Le Sénégal a une pyramide à base très large, en forme de triangle : forte natalité et population très jeune.",
+          "3) Europe : financement des retraites et de la santé, manque de main-d'œuvre, recours à l'immigration. Sénégal : scolarisation, santé et emplois pour des centaines de milliers de jeunes qui arrivent chaque année sur le marché du travail ; si ces défis sont relevés, cette jeunesse peut devenir un dividende démographique.",
+          "4) Les deux structures expliquent en partie les flux migratoires entre l'Afrique et l'Europe."
         ],
         "necessite_schema": false
       }
@@ -125741,6 +125819,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. Illustration de la géométrie variable et ouverture : Seules l’Allemagne et la France cumulent appartenance à l’UE, à la zone euro et à Schengen. L’Irlande utilise l’euro mais reste hors de Schengen, tandis que la Pologne et la Bulgarie conservent leur monnaie nationale tout en participant à la libre circulation. Ce tableau confirme donc que l’UE est un espace à la fois très intégré et profondément différencié, nécessitant des mécanismes de solidarité (politique de cohésion) pour préserver son unité."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'euro et le franc CFA : une parité fixe",
+        "enonce": "Depuis 1999, le franc CFA (zone UEMOA) est rattaché à l'euro à parité fixe : $1\\text{ euro} = 655{,}957\\text{ FCFA}$. L'euro a été mis en circulation sous forme de pièces et de billets en 2002, à la suite du traité de Maastricht (1992).\n1) Convertissez $1\\,000$ euros en FCFA, puis $2\\,000\\,000$ FCFA en euros.\n2) Rappelez les grandes étapes de la construction européenne depuis la CECA (1951).\n3) Quels avantages et quelles limites présente cette parité fixe pour le Sénégal ?",
+        "corrige_etapes": [
+          "1) $1\\,000 \\times 655{,}957 \\approx 655\\,957\\text{ FCFA}$. $\\frac{2\\,000\\,000}{655{,}957} \\approx 3\\,049$ euros.",
+          "2) CECA (1951), traité de Rome et naissance de la CEE (1957), Acte unique et marché unique, traité de Maastricht (1992) qui crée l'Union européenne et prévoit la monnaie unique, euro en 2002, puis élargissements successifs vers l'Est.",
+          "3) Avantages : stabilité monétaire, faible inflation, facilité des échanges avec la zone euro, garantie de convertibilité. Limites : le Sénégal ne contrôle pas sa politique monétaire, la parité peut pénaliser les exportations quand l'euro est fort, et la monnaie reste associée à l'ancien lien colonial.",
+          "4) Conclusion : la construction européenne a des effets au-delà de ses frontières ; l'Afrique de l'Ouest en subit les conséquences monétaires, d'où les débats sur une monnaie commune de la CEDEAO."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -126201,6 +126292,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : Le tableau confirme l’opposition entre un modèle industriel exportateur allemand et une économie tertiarisée française, tout en invitant à une lecture nuancée qui montre l’intérêt d’une convergence franco-allemande."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'industrie allemande, un modèle pour la transformation au Sénégal ?",
+        "enonce": "L'Allemagne, première puissance économique de l'Union européenne, est un grand exportateur de produits industriels transformés. Le Sénégal exporte surtout des produits de base (produits de la pêche, phosphates et engrais, arachide) et crée des zones industrielles, comme le parc industriel intégré de Diamniadio.\nDonnées fictives pour l'exercice : une tonne de graines d'arachide vendue brute rapporte $350\\,000\\text{ FCFA}$ ; transformée en huile et en tourteaux, elle rapporte $700\\,000\\text{ FCFA}$, avec $100\\,000\\text{ FCFA}$ de coûts d'énergie et d'emballage.\n1) Calculez la valeur ajoutée par tonne de graines transformée.\n2) Citez trois facteurs de la puissance industrielle allemande.\n3) Dites ce que le Sénégal pourrait en retenir.",
+        "corrige_etapes": [
+          "1) Valeur ajoutée $= 700\\,000 - (350\\,000 + 100\\,000) = 250\\,000\\text{ FCFA}$ par tonne. En exportant la graine brute, le pays ne gagne rien de cette valeur.",
+          "2) Facteurs : main-d'œuvre très qualifiée et formation professionnelle en alternance, tissu de PME exportatrices (le Mittelstand), recherche et innovation, régions industrielles comme la Ruhr et la Bavière, infrastructures de transport performantes.",
+          "3) Le Sénégal peut en retenir l'importance de la formation technique, de la transformation sur place des matières premières, d'une énergie fiable et abordable, et d'infrastructures de transport reliées aux ports.",
+          "4) Conclusion : l'exemple allemand montre que la puissance repose moins sur les ressources que sur le savoir-faire et l'organisation ; il ne se copie pas, mais il inspire."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -126657,6 +126761,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2. Calcul et commentaire des écarts : Rapport Singapour / Cambodge = 84 700 / 1 900 ≈ 44,6. Un habitant de Singapour dispose en moyenne d’un PIB par habitant près de 45 fois supérieur à celui d’un habitant du Cambodge. Cet écart considérable illustre l’hétérogénéité extrême de l’Asie-Pacifique : Singapour est une cité-État hyper-connectée, hub financier et portuaire mondial, alors que le Cambodge reste largement agricole et dépendant d’industries légères (textile).",
           "3. Relation développement / fécondité et enjeux futurs : Le tableau montre une corrélation inverse très nette entre niveau de développement et fécondité. Les pays les plus développés (Corée du Sud 0,72 ; Singapour 0,97 ; Japon 1,20) et déjà la Chine (1,00) affichent des taux très inférieurs au seuil de renouvellement des générations (2,1), annonçant un vieillissement rapide et une contraction de la main-d’œuvre. À l’inverse, le Vietnam (1,91) et le Cambodge (2,30) conservent une population plus jeune, ce qui explique pourquoi les usines et les investissements étrangers se déplacent progressivement de la Chine vers l’Asie du Sud-Est.",
           "Conclusion : Ce document confirme à la fois la réussite remarquable de l’émergence asiatique (illustrée par la Corée du Sud et Singapour) et ses deux grandes limites structurelles : les inégalités de développement et l’hiver démographique de l’Asie du Nord-Est."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Plan Sénégal Émergent et modèles d'émergence asiatiques",
+        "enonce": "Sujet : « Peut-on appliquer au Sénégal les facteurs d'émergence des pays d'Asie-Pacifique ? » Rédigez une composition d'une vingtaine de lignes. Aide : le Plan Sénégal Émergent (PSE), lancé en 2014, vise l'émergence à l'horizon 2035 ; ses axes sont la transformation structurelle de l'économie et la croissance, le capital humain, la protection sociale et le développement durable, la gouvernance, les institutions, la paix et la sécurité.\nConsignes :\n1. Rappelez les facteurs d'émergence des « dragons » et des « tigres » asiatiques.\n2. Comparez-les avec les axes du PSE.\n3. Identifiez les obstacles propres au Sénégal.",
+        "corrige_etapes": [
+          "Étape 1 (Facteurs asiatiques) : État stratège qui oriente l'économie, investissement dans l'éducation, épargne élevée, industrialisation orientée vers l'exportation, intégration dans les chaînes de valeur mondiales, capitaux étrangers et politique agricole préalable.",
+          "Étape 2 (Comparaison) : le PSE reprend plusieurs de ces leviers (infrastructures, industrialisation, capital humain, zones économiques), ce qui rapproche sa logique de celle des pays d'Asie.",
+          "Étape 3 (Obstacles) : marché intérieur étroit, dépendance énergétique et alimentaire, faible part de l'industrie, informalité de l'économie, dette, vulnérabilité aux chocs climatiques et aux prix mondiaux.",
+          "Étape 4 (Conclusion) : le modèle asiatique n'est pas reproductible tel quel, car il est né dans un contexte mondial différent ; le Sénégal peut en adapter les principes en tirant parti de sa position atlantique, de sa jeunesse et de ses ressources nouvelles."
         ],
         "necessite_schema": false
       }
@@ -127118,6 +127235,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. Réponses japonaises et nuances : Malgré cette dette record (soutenue par l’épargne intérieure), le Japon réagit par la robotisation massive, le travail prolongé des seniors, l’ouverture progressive à des travailleurs étrangers asiatiques et la valorisation de ses investissements à l’étranger qui en font le 1er créancier net mondial."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Densité du Japon et densité de la région de Dakar",
+        "enonce": "Valeurs approximatives choisies pour l'exercice. Japon : $125$ millions d'habitants sur $378\\,000\\text{ km}^2$, dont seulement un quart environ de plaines habitables. Sénégal : $18$ millions d'habitants sur $196\\,722\\text{ km}^2$. Région de Dakar : environ $4$ millions d'habitants sur $550\\text{ km}^2$.\n1) Calculez la densité moyenne du Japon et du Sénégal.\n2) Calculez la densité du Japon rapportée aux plaines, puis celle de la région de Dakar.\n3) Expliquez comment le Japon a surmonté le manque d'espace et de ressources, et ce que cela montre pour le littoral sénégalais.",
+        "corrige_etapes": [
+          "1) Japon : $\\frac{125\\,000\\,000}{378\\,000} \\approx 331\\text{ hab/km}^2$. Sénégal : $\\frac{18\\,000\\,000}{196\\,722} \\approx 91{,}5\\text{ hab/km}^2$.",
+          "2) Plaines du Japon : $0{,}25 \\times 378\\,000 \\approx 94\\,500\\text{ km}^2$, donc $\\frac{125\\,000\\,000}{94\\,500} \\approx 1\\,320\\text{ hab/km}^2$. Région de Dakar : $\\frac{4\\,000\\,000}{550} \\approx 7\\,270\\text{ hab/km}^2$. Dakar concentre environ $22\\text{ \\%}$ de la population sur moins de $0{,}3\\text{ \\%}$ du territoire.",
+          "3) Le Japon, pauvre en matières premières, a construit sa puissance sur l'importation de ressources, la transformation industrielle, l'innovation, des ports et des villes-usines sur la côte, et une main-d'œuvre disciplinée et formée ; il a aussi gagné de l'espace sur la mer.",
+          "4) Pour le Sénégal, la comparaison montre que les littoraux concentrent les hommes et les activités : cela fait de Dakar un pôle économique mais aussi un territoire saturé (circulation, logement, inondations), d'où l'intérêt de villes nouvelles comme Diamniadio."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -127574,6 +127704,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2. Calculs précis : Croissance 1950-2023 = ((1 410 - 554) / 554) × 100 = (856 / 554) × 100 ≈ +154,5 % (la population a été multipliée par 2,55 en 73 ans). Baisse projetée 2023-2050 = ((1 260 - 1 410) / 1 410) × 100 = (-150 / 1 410) × 100 ≈ -10,6 % (perte attendue d’environ 150 millions d’habitants en 27 ans).",
           "3. Explication des trois dynamiques croisées : L’effondrement de la fécondité (de 5,8 en 1950 à 1,0 en 2023) s’explique d’abord par le contrôle autoritaire des naissances (politique de l’enfant unique de 1979 à 2015), puis par la modernisation socio-économique (coût du logement et de l’éducation en ville) qui empêche tout rebond malgré l’autorisation de 2 puis 3 enfants. L’explosion urbaine (de 19 % en 1980 à 66 % en 2023) résulte de l’ouverture économique de 1978 et de l’exode rural massif des mingong vers les métropoles côtières. Enfin, la combinaison d’une fécondité très basse et d’une espérance de vie en hausse fait bondir la part des 60 ans et plus de 7,5 % en 1950 à 21,1 % en 2023 et 38 % prévus en 2050.",
           "Conclusion : Le tableau met en lumière le défi majeur de la Chine au XXIe siècle : gérer simultanément une urbanisation encore inachevée (réforme du hukou) et un vieillissement ultrarapide menaçant son dynamisme économique."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Transition démographique : la Chine et le Sénégal",
+        "enonce": "Valeurs approximatives choisies pour l'exercice. Chine : natalité $7\\text{ ‰}$, mortalité $8\\text{ ‰}$ ; politique de l'enfant unique de 1979 à 2015. Sénégal : natalité $34\\text{ ‰}$, mortalité $6\\text{ ‰}$.\n1) Calculez le taux d'accroissement naturel de chaque pays en $\\text{‰}$ puis en $\\text{\\%}$.\n2) Estimez le temps de doublement de la population du Sénégal par la règle des 70 (durée $\\approx \\frac{70}{\\text{taux en \\%}}$).\n3) Situez chaque pays dans le modèle de la transition démographique et montrez les conséquences de la politique de l'enfant unique.",
+        "corrige_etapes": [
+          "1) Chine : $7 - 8 = -1\\text{ ‰}$, soit $-0{,}1\\text{ \\%}$. Sénégal : $34 - 6 = 28\\text{ ‰}$, soit $2{,}8\\text{ \\%}$.",
+          "2) Pour le Sénégal : $\\frac{70}{2{,}8} = 25$ ans. À ce rythme, la population doublerait en vingt-cinq ans environ.",
+          "3) La Chine est en fin de transition (natalité et mortalité basses, population qui commence à diminuer) ; le Sénégal est en pleine transition (mortalité en baisse, natalité encore élevée). La politique de l'enfant unique a accéléré la baisse de la natalité, mais elle a entraîné un vieillissement rapide, un déséquilibre entre garçons et filles et un manque futur d'actifs.",
+          "4) Conclusion : la Chine a fait la transition en quelques décennies par la contrainte ; le Sénégal la mène plus progressivement, par l'éducation des filles et la planification familiale."
         ],
         "necessite_schema": false
       }
@@ -128035,6 +128178,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. Limites complémentaires (hors tableau) : Au-delà du CO2, nos connaissances permettent de nuancer cette réussite en rappelant la crise immobilière depuis 2021, les fortes inégalités sociales (Gini ~0,46) et territoriales (littoral vs Ouest), le déclin démographique amorcé en 2022 et les tensions commerciales avec les États-Unis et l’UE."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "La Chine en Afrique : le cas du Sénégal",
+        "enonce": "Sujet : « Les relations entre la Chine et le Sénégal : partenariat ou dépendance ? » Rédigez une composition d'une vingtaine de lignes. Aide : la Chine finance et construit des infrastructures en Afrique (le Grand Théâtre national à Dakar, ouvert en 2011, et le Musée des Civilisations noires, ouvert en 2018, ont été réalisés avec une coopération chinoise) ; les produits manufacturés chinois (textiles, motos, électronique) sont très présents sur les marchés sénégalais.\nConsignes :\n1. Expliquez les motivations de la Chine en Afrique.\n2. Présentez les apports pour le Sénégal.\n3. Discutez les risques : balance commerciale, endettement, concurrence de l'artisanat local.",
+        "corrige_etapes": [
+          "Étape 1 (Motivations de la Chine) : accès aux matières premières et aux marchés, débouchés pour ses entreprises, influence diplomatique et nouvelles routes de la soie.",
+          "Étape 2 (Apports) : infrastructures (routes, équipements culturels et sportifs, ports), produits abordables pour les ménages, formations et bourses d'études.",
+          "Étape 3 (Risques) : déficit commercial important (le Sénégal exporte peu vers la Chine), endettement et conditions des prêts, concurrence des produits importés pour les artisans et les petites entreprises locales, peu de transferts de technologie.",
+          "Étape 4 (Conclusion) : la coopération est utile quand elle est négociée avec des objectifs précis ; elle devient une dépendance si le pays ne diversifie pas ses partenaires."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -128491,6 +128647,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Analyse du paradoxe densité / urbanisation : En Argentine (17 hab./km² pour 92 % d’urbains), au Brésil (25 hab./km² pour 88 %) et en Bolivie (11 hab./km² pour 71 %), la très faible densité moyenne coexiste avec une hyper-urbanisation. Cela traduit un peuplement en archipel : les populations se concentrent dans quelques grandes métropoles littorales ou andines (Buenos Aires, São Paulo, Santa Cruz, La Paz), laissant d’immenses territoires intérieurs (Amazonie, Patagonie, Chaco) presque vides. À l’inverse, Haïti combine un territoire insulaire exigu (27 750 km²), une pression démographique élevée (425 hab./km²) et une urbanisation moins avancée (60 %), ce qui accroît la pression sur les terres agricoles et la vulnérabilité environnementale."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Forêt amazonienne et mangroves du Saloum",
+        "enonce": "Le delta du Saloum, classé au patrimoine mondial de l'UNESCO en 2011, est un milieu de mangroves, de bolongs et d'îles où vivent des pêcheurs et des collecteurs de coquillages. L'Amazonie est la plus grande forêt tropicale de la planète (environ $5{,}5$ millions de $\\text{km}^2$), menacée par la déforestation.\n1) Définissez mangrove et forêt équatoriale ; indiquez leur climat.\n2) Citez les services rendus par ces écosystèmes aux sociétés.\n3) Identifiez, pour chacun, une menace et une mesure de protection.",
+        "corrige_etapes": [
+          "1) La forêt équatoriale est une forêt dense, toujours verte, sous un climat chaud et très humide toute l'année. La mangrove est une forêt de palétuviers qui pousse dans les estuaires, à l'interface entre eau douce et eau salée, sous climat tropical.",
+          "2) Services : habitat de la biodiversité, réserve de poissons et de crustacés (zone de reproduction), protection des côtes contre l'érosion, stockage du carbone, ressources pour les populations (pêche, bois, miel, huîtres).",
+          "3) Menaces : en Amazonie, l'élevage, le soja, l'orpaillage et l'exploitation du bois ; dans le Saloum, la salinisation des terres, la déforestation de la mangrove pour le bois de chauffe et la hausse du niveau de la mer. Mesures : parcs et réserves, reboisement de la mangrove par les communautés, surveillance et réglementation, tourisme durable.",
+          "4) Conclusion : dans les deux cas, la protection du milieu repose sur l'implication des populations locales."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -128943,6 +129112,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Présentation et calculs cumulés : Le tableau, issu des données de l’Institut brésilien de géographie et de statistique (IBGE), compare la répartition spatiale de la superficie, de la population et de la richesse (PIB) entre les cinq grandes régions officielles du Brésil. Cumul Sudeste + Sud : 10,9 + 6,8 = 17,7 % de la superficie ; 41,8 + 14,7 = 56,5 % de la population ; 52,5 + 17,2 = 69,7 % du PIB. Moins d’un cinquième du territoire génère près de 70 % de la richesse nationale.",
           "2. Indice de richesse relative par habitant (part du PIB / part de la population ; moyenne nationale = 1,00) : Sudeste = 52,5 / 41,8 = 1,26 ; Centre-Ouest = 10,2 / 8,0 = 1,28 ; Nordeste = 13,8 / 26,9 = 0,51. Le Centre-Ouest et le Sudeste affichent un PIB par habitant supérieur de plus de 25 % à la moyenne brésilienne, tandis que celui du Nordeste est deux fois inférieur à la moyenne nationale (et 2,5 fois inférieur à celui du Centre-Ouest).",
           "3. Explications géographiques et historiques : Le dynamisme remarquable du Centre-Ouest s’explique par le poids administratif de Brasília (revenus publics élevés) et surtout par l’agrobusiness très productif du Cerrado (soja, viande, maïs) avec une population encore peu nombreuse. À l’inverse, le Nordeste cumule l’héritage d’une économie de plantation sucrière déclinante, une forte concentration foncière et l’aridité du Sertão. Quant au Nord (45,2 % du territoire pour 6,3 % du PIB), son immense couverture forestière amazonienne, son enclavement relatif et la faible densité de population expliquent son poids économique modeste malgré la zone franche de Manaus et les mines de Carajás."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le Brésil et le Sénégal : des échelles différentes",
+        "enonce": "Valeurs approximatives choisies pour l'exercice. Brésil : $8{,}5$ millions de $\\text{km}^2$, $215$ millions d'habitants, premier exportateur mondial de soja. Sénégal : $196\\,722\\text{ km}^2$, $18$ millions d'habitants, arachide et mil cultivés par de petites exploitations familiales.\n1) Calculez le rapport des superficies et celui des populations.\n2) Définissez l'agrobusiness et comparez-le à l'agriculture familiale sénégalaise.\n3) Quels enjeux environnementaux et sociaux accompagnent le modèle brésilien ?",
+        "corrige_etapes": [
+          "1) Superficies : $\\frac{8\\,500\\,000}{196\\,722} \\approx 43$. Populations : $\\frac{215}{18} \\approx 12$. Le Brésil est 43 fois plus vaste et 12 fois plus peuplé : une grande partie de sa puissance vient de l'espace.",
+          "2) L'agrobusiness est une agriculture industrielle, très mécanisée, de grandes exploitations tournées vers l'exportation (soja, canne à sucre, viande). L'agriculture familiale sénégalaise cultive de petites parcelles, avec peu de mécanisation, surtout pour l'autoconsommation et les marchés locaux, et dépend de la pluie.",
+          "3) Brésil : déforestation de l'Amazonie et du Cerrado, concentration des terres, conflits fonciers avec les petits paysans et les peuples autochtones. Ces effets montrent le coût social et écologique d'un modèle exportateur.",
+          "4) Conclusion : le Brésil est une puissance agricole émergente mais inégalitaire ; son exemple invite le Sénégal à réfléchir à un équilibre entre productivité et préservation de l'agriculture familiale."
         ],
         "necessite_schema": false
       }
@@ -129399,6 +129581,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Présentation et paradoxe central : Le document est un tableau statistique synthétique issu de sources internationales (ONU, Banque mondiale, CNUCED, 2024) comparant le poids démographique, économique, commercial et énergétique de l’Afrique à celui de l’Europe et de l’Asie. Le paradoxe majeur réside dans le contraste entre le poids démographique considérable et croissant de l’Afrique (18,5 % de l’humanité aujourd’hui, 25 % en 2050) et son poids économique très faible (seulement 3 % du PIB mondial, soit plus de 7 fois moins que l’Europe qui compte pourtant deux fois moins d’habitants).",
           "2. Analyse du commerce intra-régional : L’Afrique n’échange avec elle-même que 16 % de son commerce total, contre 58 % en Asie et 68 % en Europe (plus de quatre fois plus). Cet écart s’explique par l’extraversion coloniale (exportation de produits bruts vers l’Europe, la Chine ou l’Amérique), la faible diversification industrielle, le manque d’infrastructures transfrontalières (routes, rails) et les barrières douanières que la ZLECAf vise précisément à démanteler.",
           "3. Contrastes internes et priorités : Le tableau révèle d’abord une Afrique plurielle : l’Afrique du Nord affiche un accès quasi universel à l’électricité (99 %) tandis que l’Afrique subsaharienne plafonne à 51 %, freinant gravement son industrialisation. Ensuite, l’âge médian de 19 ans (contre 44 ans en Europe) représente un atout décisif (dividende démographique) à condition de lever en priorité le goulet d’étranglement énergétique (déploiement massif du solaire et de l’hydroélectricité) et d’investir dans la formation et la transformation industrielle locale pour créer des emplois."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Le corridor Dakar–Bamako et la ZLECAf",
+        "enonce": "Document : le Mali est enclavé et dépend du port de Dakar. Le corridor Dakar–Bamako, long d'environ $1\\,400\\text{ km}$ par la route, est aussi desservi par une voie ferrée ancienne. La Zone de libre-échange continentale africaine (ZLECAf), signée en 2018, est entrée en application en 2021.\nDonnées fictives pour l'exercice : un camion roule en moyenne à $35\\text{ km.h}^{-1}$, arrêts aux frontières, contrôles et pannes compris.\nConsignes :\n1. Calculez la durée du trajet.\n2. Identifiez les obstacles aux échanges le long du corridor.\n3. Expliquez ce que la ZLECAf pourrait changer et ses limites.",
+        "corrige_etapes": [
+          "Étape 1 (Calcul) : $\\frac{1\\,400}{35} = 40$ heures, soit près de deux jours pour un trajet qu'un véhicule rapide parcourrait en une vingtaine d'heures.",
+          "Étape 2 (Obstacles) : état dégradé de certains tronçons, voie ferrée peu performante, multiplication des contrôles et des barrages, lenteur des formalités douanières, coûts de transport élevés qui renchérissent les produits.",
+          "Étape 3 (La ZLECAf) : elle vise à supprimer progressivement les droits de douane sur la plupart des produits entre pays africains et à créer un marché de plus d'un milliard de consommateurs ; elle pourrait stimuler le commerce intra-africain et l'industrialisation. Limites : économies peu complémentaires, infrastructures insuffisantes, barrières non tarifaires, inégalités entre pays.",
+          "Étape 4 (Conclusion) : l'intégration africaine suppose de moderniser les corridors comme celui de Dakar à Bamako autant que de signer des accords."
         ],
         "necessite_schema": false
       }

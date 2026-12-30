@@ -232,6 +232,19 @@
         "4. Illustration de la géométrie variable et ouverture : Seules l’Allemagne et la France cumulent appartenance à l’UE, à la zone euro et à Schengen. L’Irlande utilise l’euro mais reste hors de Schengen, tandis que la Pologne et la Bulgarie conservent leur monnaie nationale tout en participant à la libre circulation. Ce tableau confirme donc que l’UE est un espace à la fois très intégré et profondément différencié, nécessitant des mécanismes de solidarité (politique de cohésion) pour préserver son unité."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'euro et le franc CFA : une parité fixe",
+      "enonce": "Depuis 1999, le franc CFA (zone UEMOA) est rattaché à l'euro à parité fixe : $1\\text{ euro} = 655{,}957\\text{ FCFA}$. L'euro a été mis en circulation sous forme de pièces et de billets en 2002, à la suite du traité de Maastricht (1992).\n1) Convertissez $1\\,000$ euros en FCFA, puis $2\\,000\\,000$ FCFA en euros.\n2) Rappelez les grandes étapes de la construction européenne depuis la CECA (1951).\n3) Quels avantages et quelles limites présente cette parité fixe pour le Sénégal ?",
+      "corrige_etapes": [
+        "1) $1\\,000 \\times 655{,}957 \\approx 655\\,957\\text{ FCFA}$. $\\frac{2\\,000\\,000}{655{,}957} \\approx 3\\,049$ euros.",
+        "2) CECA (1951), traité de Rome et naissance de la CEE (1957), Acte unique et marché unique, traité de Maastricht (1992) qui crée l'Union européenne et prévoit la monnaie unique, euro en 2002, puis élargissements successifs vers l'Est.",
+        "3) Avantages : stabilité monétaire, faible inflation, facilité des échanges avec la zone euro, garantie de convertibilité. Limites : le Sénégal ne contrôle pas sa politique monétaire, la parité peut pénaliser les exportations quand l'euro est fort, et la monnaie reste associée à l'ancien lien colonial.",
+        "4) Conclusion : la construction européenne a des effets au-delà de ses frontières ; l'Afrique de l'Ouest en subit les conséquences monétaires, d'où les débats sur une monnaie commune de la CEDEAO."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

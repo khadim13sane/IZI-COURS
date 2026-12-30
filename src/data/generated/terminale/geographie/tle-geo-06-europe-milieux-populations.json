@@ -226,6 +226,19 @@
         "Étape 4 (Implications politiques et synthèse) : Ce tableau révèle le paradoxe européen : économiquement et démographiquement, l’Europe a besoin de l’immigration pour maintenir sa population active et financer ses retraites, mais cette dépendance nourrit de vifs débats politiques internes et conduit au durcissement des frontières extérieures (Frontex, Pacte sur la migration et l’asile de 2024)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Pyramides des âges : Union européenne et Sénégal",
+      "enonce": "Valeurs approximatives choisies pour l'exercice. Union européenne : moins de $15$ ans : $15\\text{ \\%}$ ; $15$ à $64$ ans : $64\\text{ \\%}$ ; $65$ ans et plus : $21\\text{ \\%}$. Sénégal : moins de $15$ ans : $42\\text{ \\%}$ ; $15$ à $64$ ans : $55\\text{ \\%}$ ; $65$ ans et plus : $3\\text{ \\%}$.\n1) Calculez le rapport de dépendance (jeunes et personnes âgées pour $100$ adultes de $15$ à $64$ ans) dans chaque cas.\n2) Décrivez la forme de chacune des deux pyramides.\n3) Quels défis en découlent pour l'Europe et pour le Sénégal ?",
+      "corrige_etapes": [
+        "1) Union européenne : $\\frac{15 + 21}{64} \\times 100 \\approx 56$. Sénégal : $\\frac{42 + 3}{55} \\times 100 \\approx 82$. Le Sénégal compte donc plus de personnes à charge par actif, mais ce sont surtout des enfants.",
+        "2) L'Europe a une pyramide en forme de toupie, étroite à la base et large au sommet : faible natalité, forte espérance de vie, vieillissement. Le Sénégal a une pyramide à base très large, en forme de triangle : forte natalité et population très jeune.",
+        "3) Europe : financement des retraites et de la santé, manque de main-d'œuvre, recours à l'immigration. Sénégal : scolarisation, santé et emplois pour des centaines de milliers de jeunes qui arrivent chaque année sur le marché du travail ; si ces défis sont relevés, cette jeunesse peut devenir un dividende démographique.",
+        "4) Les deux structures expliquent en partie les flux migratoires entre l'Afrique et l'Europe."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

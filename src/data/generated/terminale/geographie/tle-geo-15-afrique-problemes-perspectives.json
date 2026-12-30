@@ -226,6 +226,19 @@
         "3. Contrastes internes et priorités : Le tableau révèle d’abord une Afrique plurielle : l’Afrique du Nord affiche un accès quasi universel à l’électricité (99 %) tandis que l’Afrique subsaharienne plafonne à 51 %, freinant gravement son industrialisation. Ensuite, l’âge médian de 19 ans (contre 44 ans en Europe) représente un atout décisif (dividende démographique) à condition de lever en priorité le goulet d’étranglement énergétique (déploiement massif du solaire et de l’hydroélectricité) et d’investir dans la formation et la transformation industrielle locale pour créer des emplois."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "Le corridor Dakar–Bamako et la ZLECAf",
+      "enonce": "Document : le Mali est enclavé et dépend du port de Dakar. Le corridor Dakar–Bamako, long d'environ $1\\,400\\text{ km}$ par la route, est aussi desservi par une voie ferrée ancienne. La Zone de libre-échange continentale africaine (ZLECAf), signée en 2018, est entrée en application en 2021.\nDonnées fictives pour l'exercice : un camion roule en moyenne à $35\\text{ km.h}^{-1}$, arrêts aux frontières, contrôles et pannes compris.\nConsignes :\n1. Calculez la durée du trajet.\n2. Identifiez les obstacles aux échanges le long du corridor.\n3. Expliquez ce que la ZLECAf pourrait changer et ses limites.",
+      "corrige_etapes": [
+        "Étape 1 (Calcul) : $\\frac{1\\,400}{35} = 40$ heures, soit près de deux jours pour un trajet qu'un véhicule rapide parcourrait en une vingtaine d'heures.",
+        "Étape 2 (Obstacles) : état dégradé de certains tronçons, voie ferrée peu performante, multiplication des contrôles et des barrages, lenteur des formalités douanières, coûts de transport élevés qui renchérissent les produits.",
+        "Étape 3 (La ZLECAf) : elle vise à supprimer progressivement les droits de douane sur la plupart des produits entre pays africains et à créer un marché de plus d'un milliard de consommateurs ; elle pourrait stimuler le commerce intra-africain et l'industrialisation. Limites : économies peu complémentaires, infrastructures insuffisantes, barrières non tarifaires, inégalités entre pays.",
+        "Étape 4 (Conclusion) : l'intégration africaine suppose de moderniser les corridors comme celui de Dakar à Bamako autant que de signer des accords."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

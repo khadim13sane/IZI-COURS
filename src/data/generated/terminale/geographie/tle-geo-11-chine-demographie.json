@@ -229,6 +229,19 @@
         "Conclusion : Le tableau met en lumière le défi majeur de la Chine au XXIe siècle : gérer simultanément une urbanisation encore inachevée (réforme du hukou) et un vieillissement ultrarapide menaçant son dynamisme économique."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Transition démographique : la Chine et le Sénégal",
+      "enonce": "Valeurs approximatives choisies pour l'exercice. Chine : natalité $7\\text{ ‰}$, mortalité $8\\text{ ‰}$ ; politique de l'enfant unique de 1979 à 2015. Sénégal : natalité $34\\text{ ‰}$, mortalité $6\\text{ ‰}$.\n1) Calculez le taux d'accroissement naturel de chaque pays en $\\text{‰}$ puis en $\\text{\\%}$.\n2) Estimez le temps de doublement de la population du Sénégal par la règle des 70 (durée $\\approx \\frac{70}{\\text{taux en \\%}}$).\n3) Situez chaque pays dans le modèle de la transition démographique et montrez les conséquences de la politique de l'enfant unique.",
+      "corrige_etapes": [
+        "1) Chine : $7 - 8 = -1\\text{ ‰}$, soit $-0{,}1\\text{ \\%}$. Sénégal : $34 - 6 = 28\\text{ ‰}$, soit $2{,}8\\text{ \\%}$.",
+        "2) Pour le Sénégal : $\\frac{70}{2{,}8} = 25$ ans. À ce rythme, la population doublerait en vingt-cinq ans environ.",
+        "3) La Chine est en fin de transition (natalité et mortalité basses, population qui commence à diminuer) ; le Sénégal est en pleine transition (mortalité en baisse, natalité encore élevée). La politique de l'enfant unique a accéléré la baisse de la natalité, mais elle a entraîné un vieillissement rapide, un déséquilibre entre garçons et filles et un manque futur d'actifs.",
+        "4) Conclusion : la Chine a fait la transition en quelques décennies par la contrainte ; le Sénégal la mène plus progressivement, par l'éducation des filles et la planification familiale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

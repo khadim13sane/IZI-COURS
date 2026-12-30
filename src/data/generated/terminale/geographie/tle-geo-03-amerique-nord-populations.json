@@ -226,6 +226,19 @@
         "Étape 4 (Synthèse) : Ce document illustre à la fois la convergence urbaine et démographique progressive de l’Amérique du Nord et la persistance de modèles sociaux contrastés qui alimentent les flux migratoires et les tensions politiques."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Migrations et diaspora : des Sénégalais aux États-Unis",
+      "enonce": "Document : les États-Unis comptent environ $335$ millions d'habitants, dont une part importante est issue de l'immigration. À New York, le quartier de Harlem abrite un « Little Senegal » (« Petit Sénégal ») où vivent des commerçants, des restaurateurs et des étudiants sénégalais. Les transferts d'argent des Sénégalais de l'extérieur représentent de l'ordre de $10\\text{ \\%}$ du PIB du Sénégal (ordre de grandeur approximatif).\nConsignes :\n1. Expliquez pourquoi les États-Unis attirent des migrants, en citant au moins trois facteurs.\n2. Identifiez les effets des migrations sur les pays de départ comme le Sénégal.\n3. Montrez que la diaspora contribue à relier le Sénégal à la mondialisation.",
+      "corrige_etapes": [
+        "Étape 1 (Facteurs d'attraction) : niveau de vie élevé, offre d'emplois et d'études supérieures, liens familiaux et communautaires déjà établis, histoire d'un pays construit par l'immigration. Du côté du départ s'ajoutent le chômage des jeunes et l'espoir d'une réussite sociale.",
+        "Étape 2 (Effets sur le pays de départ) : effets positifs, avec les transferts d'argent qui financent la consommation, le logement, la santé et l'éducation des familles, et des investissements ; effets négatifs, avec la fuite des cerveaux et le départ de jeunes actifs.",
+        "Étape 3 (Diaspora et mondialisation) : commerce transnational, circulation d'idées, de savoir-faire et de pratiques religieuses (confréries comme les mourides), réseaux associatifs qui financent des projets au village. La diaspora est un acteur qui rattache le territoire sénégalais aux flux mondiaux.",
+        "Étape 4 (Conclusion) : les migrations sont un moteur de la mondialisation, avec des gains et des coûts pour les pays de départ comme pour les pays d'accueil."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -229,6 +229,19 @@
         "Étape 4 (Enjeu environnemental) : Ce tableau révèle le paradoxe nord-américain : l’abondance énergétique est un levier de puissance économique mais pèse lourdement sur le réchauffement climatique, qui frappe en retour le sous-continent (mégafeux canadiens, ouragans, sécheresses de l’Ouest). La décarbonation du mix énergétique et la sobriété constituent donc un impératif majeur."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Comparer le Mississippi et le fleuve Sénégal",
+      "enonce": "Les ordres de grandeur ci-dessous sont approximatifs et choisis pour l'exercice. Mississippi : longueur environ $3\\,700\\text{ km}$, bassin environ $3{,}2$ millions de $\\text{km}^2$, débit moyen environ $16\\,000\\text{ m}^3\\text{.s}^{-1}$. Fleuve Sénégal : longueur environ $1\\,790\\text{ km}$, bassin environ $0{,}3$ million de $\\text{km}^2$, débit moyen à Bakel environ $700\\text{ m}^3\\text{.s}^{-1}$.\n1) Calculez le rapport entre les longueurs, entre les bassins et entre les débits des deux fleuves.\n2) Expliquez l'importance du Mississippi pour l'économie de l'Amérique du Nord.\n3) Rappelez le rôle de l'OMVS (créée en 1972) et des barrages de Diama et de Manantali pour les riverains du fleuve Sénégal.",
+      "corrige_etapes": [
+        "1) Longueurs : $\\frac{3\\,700}{1\\,790} \\approx 2{,}1$. Bassins : $\\frac{3{,}2}{0{,}3} \\approx 10{,}7$. Débits : $\\frac{16\\,000}{700} \\approx 23$. Le Mississippi n'est que deux fois plus long, mais son bassin est dix fois plus vaste et son débit plus de vingt fois supérieur : le climat humide de l'est de l'Amérique du Nord alimente un fleuve bien plus puissant que celui d'un bassin sahélien.",
+        "2) Le Mississippi est un axe de transport par barges (céréales, pétrole, charbon) qui relie les Grandes Plaines au golfe du Mexique ; sa vallée porte une agriculture intensive (maïs, soja) et des ports comme La Nouvelle-Orléans.",
+        "3) L'OMVS (Mali, Mauritanie, Sénégal, puis Guinée) gère le fleuve en commun. Diama (près de l'embouchure) empêche la remontée de l'eau salée et permet l'irrigation de la vallée ; Manantali (au Mali) régularise le débit, produit de l'électricité et permet la navigation et l'irrigation. La vallée du fleuve est ainsi une région de riziculture et de cultures de contre-saison.",
+        "4) Conclusion : même si l'échelle est très différente, dans les deux cas le fleuve structure l'économie et le peuplement ; mais le Mississippi sert un pays développé, alors que le fleuve Sénégal est un enjeu de sécurité alimentaire partagé par plusieurs États."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
