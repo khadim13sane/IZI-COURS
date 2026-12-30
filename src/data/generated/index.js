@@ -47185,6 +47185,2053 @@ export const GENERATED_CHAPTERS_RAW = [
     }
   },
   {
+    "id": "4eme-fr-01-nouvelle-fantastique",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 1,
+    "titre_chapitre": "La nouvelle et le conte fantastique",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Reconnaître les caractéristiques d’une nouvelle : brièveté, unité d’action, petit nombre de personnages et chute.",
+      "Distinguer un récit réaliste, merveilleux et fantastique à partir de l’attitude du personnage et du lecteur face à l’étrange.",
+      "Relever les procédés qui installent l’atmosphère d’angoisse et entretiennent le doute : cadre, point de vue, champ lexical, ponctuation.",
+      "Rédiger la chute d’une nouvelle en respectant la logique du récit."
+    ],
+    "prerequis": [
+      "Le schéma narratif : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+      "Les temps du récit : passé simple et imparfait.",
+      "La différence entre l’auteur, le narrateur et les personnages."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un conte merveilleux, la magie est :",
+        "options": [
+          "une source de doute pour le héros",
+          "acceptée comme normale dès le début",
+          "toujours expliquée à la fin",
+          "absente du récit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans le merveilleux, personne ne s’étonne : le monde magique est admis dès « Il était une fois »."
+      },
+      {
+        "question": "La fin d’un récit que l’on ne voit pas venir s’appelle :",
+        "options": [
+          "l’exposition",
+          "la chute",
+          "la strophe",
+          "la rime"
+        ],
+        "correctIndex": 1,
+        "explanation": "La chute est le dénouement surprenant qui termine une nouvelle."
+      },
+      {
+        "question": "Qui raconte l’histoire dans un récit écrit à la première personne ?",
+        "options": [
+          "l’auteur réel",
+          "un narrateur-personnage",
+          "le lecteur",
+          "l’éditeur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le « je » est un narrateur, qui n’est pas forcément l’auteur."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La nouvelle : un récit bref tendu vers sa chute",
+        "introduction": [
+          "Au marché de Kaolack, une vendeuse qui raconte une histoire à ses voisines ne perd pas de temps : elle plante le décor en deux phrases, annonce un événement inattendu et garde pour la fin la phrase qui fait rire ou frissonner. La nouvelle littéraire fonctionne de la même manière : elle va droit au but et mise tout sur son dénouement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un récit bref et concentré",
+            "contenu": [
+              "La **nouvelle** est un récit en prose assez court pour être lu d’une seule traite. Elle se concentre sur **une seule action**, un nombre réduit de personnages (souvent deux ou trois) et un laps de temps limité : une nuit, une rencontre, un voyage. Là où un roman prend le temps de suivre une vie entière, la nouvelle isole un moment décisif.",
+              "Cette brièveté oblige l’auteur à choisir chaque détail : un objet décrit, un geste, une phrase de dialogue ont presque toujours un rôle dans la suite. Un lecteur attentif repère ces indices posés dès les premières lignes et comprend, à la fin, comment tout s’emboîte."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le schéma narratif de la nouvelle",
+            "contenu": [
+              "Comme tout récit, la nouvelle suit le schéma narratif : une **situation initiale** (qui, où, quand), un **élément perturbateur** qui rompt l’équilibre, des **péripéties** qui compliquent l’action, un **dénouement** puis une **situation finale**. Dans une nouvelle, la situation initiale est très courte et les péripéties s’enchaînent vite, ce qui donne un rythme serré.",
+              "Le schéma ci-dessous montre le cas d’une nouvelle fantastique : le doute monte à chaque étape, puis la chute vient trancher."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "La chute : la dernière surprise",
+            "contenu": [
+              "La **chute** est la fin brève et inattendue qui donne un sens nouveau à tout ce qui précède. Elle peut révéler une explication rationnelle (le « fantôme » était un drap oublié sur une corde), confirmer le surnaturel (le personnage disparaît vraiment), ou laisser planer le doute.",
+              "Une bonne chute reste **logique** : elle doit pouvoir s’expliquer par des indices semés plus haut dans le récit. Une fin qui n’a aucun rapport avec l’histoire (« et il se réveilla : ce n’était qu’un rêve ») déçoit le lecteur parce qu’elle annule tout ce qui a été raconté."
+            ],
+            "attention": "Méthode et pièges fréquents : pour trouver la chute d’une nouvelle, relisez la dernière phrase puis revenez au début. Demandez-vous quel détail, au départ, annonçait déjà cette fin. Ne confondez pas la chute (la fin surprenante) avec le simple dénouement (la fin de l’action), et ne la racontez jamais dans l’introduction d’un résumé."
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-01-chemin-doute"
+        ]
+      },
+      {
+        "titre": "Réalisme, merveilleux et fantastique",
+        "introduction": [
+          "Un récit peut raconter des événements étranges de trois manières très différentes. Tout dépend de la façon dont les personnages et le lecteur réagissent à l’étrange : ils le refusent, l’acceptent, ou hésitent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Trois façons de raconter l’impossible",
+            "contenu": [
+              "Dans un récit **réaliste**, tout s’explique par les lois du monde réel. Dans un récit **merveilleux** (le conte), la magie est admise dès le début : fées, animaux qui parlent et objets enchantés ne surprennent personne. Dans un récit **fantastique**, le décor est réel et familier, puis un événement inexplicable y fait irruption ; le héros et le lecteur ne savent plus que penser."
+            ],
+            "tableau": {
+              "titre": "Comparer réalisme, merveilleux et fantastique",
+              "headers": [
+                "Genre",
+                "Cadre",
+                "Réaction face à l’étrange",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Réaliste",
+                  "Le monde réel",
+                  "Aucun événement impossible",
+                  "Un élève de Thiès prend le train pour Dakar"
+                ],
+                [
+                  "Merveilleux",
+                  "Un monde où la magie est normale",
+                  "Personne ne s’étonne",
+                  "Une fée change une calebasse en carrosse"
+                ],
+                [
+                  "Fantastique",
+                  "Un cadre réel et quotidien",
+                  "Étonnement, peur et hésitation",
+                  "Des pas résonnent dans une pièce fermée à clé"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le doute : cœur du fantastique",
+            "contenu": [
+              "Ce qui définit le fantastique, c’est l’**hésitation** : devant un phénomène étrange, on peut penser à un rêve, à une illusion, à un trouble de l’esprit, ou bien croire à une intervention surnaturelle. Tant que le récit ne tranche pas, le doute dure et l’angoisse monte.",
+              "Quand la chute apporte une explication rationnelle, on dit que l’étrange est expliqué. Quand elle confirme le surnaturel, le récit bascule dans le merveilleux ou l’horrible. Quand elle ne tranche pas, le fantastique reste pur : le lecteur ferme le livre sans savoir."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les deux explications possibles",
+            "contenu": [
+              "Pour analyser un récit fantastique, on cherche deux séries d’indices. Les indices **rationnels** soutiennent une explication naturelle : fatigue du personnage, obscurité, bruit du vent, fièvre. Les indices **surnaturels** soutiennent l’explication magique : une apparition que plusieurs témoins confirment, un objet qui bouge seul. L’art de l’auteur consiste à garder les deux séries en équilibre."
+            ],
+            "methode": {
+              "titre": "Montrer qu’un texte est fantastique",
+              "etapes": [
+                "Dire dans quel cadre réaliste l’histoire commence (lieu, époque, personnage ordinaire).",
+                "Relever l’événement étrange et citer le passage exact.",
+                "Relever au moins un indice qui pousse vers une explication naturelle et un indice qui pousse vers le surnaturel.",
+                "Conclure : le personnage et le lecteur hésitent, donc le récit est fantastique."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les procédés de l’étrange et de l’angoisse",
+        "introduction": [
+          "Un récit fantastique ne se contente pas de raconter un événement étrange : il construit une atmosphère. Cadre, point de vue, vocabulaire et ponctuation s’associent pour faire monter la peur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un cadre propice",
+            "contenu": [
+              "L’étrange surgit de préférence la **nuit**, dans le **brouillard**, une maison isolée, une route déserte, un puits ou un vieux baobab au bord d’un village. Ces lieux limitent la vue, étouffent les bruits et rendent crédible l’erreur des sens. Le décor réaliste rassure d’abord le lecteur, puis le piège : plus le cadre est banal, plus l’irruption de l’étrange est troublante."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le point de vue du personnage",
+            "contenu": [
+              "Le **point de vue interne** est le plus efficace : le récit à la première personne (« je ») ne nous montre que ce que voit, entend et ressent le narrateur. Comme lui, nous n’avons que des informations partielles et nous partageons son trouble. Le récit peut aussi être mené à la troisième personne en restant dans l’esprit d’un seul personnage.",
+              "Dans les deux cas, le narrateur peut paraître fiable (il décrit calmement) ou fragile (il a peur, il est fatigué), ce qui entretient l’incertitude sur la réalité de ce qu’il rapporte."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "La langue de la peur",
+            "contenu": [
+              "Le **champ lexical** de la peur (ombre, frisson, trembler, glacé, silence) installe le malaise. Les **phrases interrogatives et exclamatives** traduisent le trouble du narrateur : « Était-ce le vent ? » La **ponctuation** (points de suspension, tirets) imite le souffle coupé. Les phrases deviennent plus courtes quand l’action s’accélère.",
+              "Les **temps verbaux** jouent aussi un rôle : l’imparfait installe un décor calme et durable, le passé simple fait surgir l’événement brusque. Le contraste entre les deux crée la rupture entre le monde ordinaire et l’étrange."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Relever les procédés dans un extrait",
+                "enonce": "Extrait : « Le village de Mbour dormait. Je marchais seul sur la plage quand je vis une silhouette immobile devant les pirogues. Était-ce un pêcheur ? Un frisson me parcourut ; la silhouette disparut. » Relever trois procédés qui créent l’angoisse.",
+                "etapes": [
+                  "Le cadre : un village endormi et une plage désertes, donc un lieu isolé.",
+                  "Le point de vue : le « je » du narrateur limite l’information à ce qu’il perçoit.",
+                  "L’hésitation : la question « Était-ce un pêcheur ? » montre qu’il ne sait pas expliquer ce qu’il voit.",
+                  "Les temps : l’imparfait « dormait », « marchais » installe le calme, puis le passé simple « vis », « parcourut », « disparut » fait surgir l’étrange."
+                ],
+                "conclusion": "Cadre isolé, point de vue interne avec question, contraste imparfait et passé simple : l’atmosphère fantastique est installée."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Merveilleux ou fantastique ?",
+        "enonce": "Classez chaque phrase dans le merveilleux ou le fantastique et justifiez en une phrase. 1) « La princesse frappa le sol de sa baguette : le palais d’or surgit en un instant. » 2) « Dans ma chambre fermée à clé, j’entendis des pas lourds approcher ; je crus que je devenais fou. » 3) « Le lièvre dit à la hyène : montre-moi le chemin du puits. »",
+        "corrige_etapes": [
+          "1) Merveilleux : la magie (baguette, palais d’or) est présentée comme normale, sans étonnement ni doute.",
+          "2) Fantastique : le cadre est réel (une chambre fermée à clé), l’événement est inexplicable et le narrateur hésite (« je crus que je devenais fou »).",
+          "3) Merveilleux : les animaux parlent comme dans un conte, sans que personne s’en étonne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Relever les indices de peur",
+        "enonce": "Dans l’extrait suivant, relevez deux éléments du champ lexical de la peur, une question qui traduit le doute et un détail du cadre. « La nuit était tombée sur Louga. L’ombre du manguier grandissait sur le mur ; mon cœur battait à tout rompre. Était-ce le vent ou quelqu’un ? »",
+        "corrige_etapes": [
+          "Champ lexical de la peur : « l’ombre » et « mon cœur battait à tout rompre » traduisent l’inquiétude du narrateur.",
+          "Question qui traduit le doute : « Était-ce le vent ou quelqu’un ? » : le narrateur propose deux explications sans pouvoir choisir.",
+          "Détail du cadre : la nuit tombée et l’ombre du manguier sur le mur créent une atmosphère propice à l’illusion d’optique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compléter une fiche de nouvelle",
+        "enonce": "Voici le résumé d’une nouvelle : « Mariama rentre à pied de Ziguinchor un soir de brume. Elle croise une vieille femme qui lui demande de porter un panier jusqu’au village. Mariama accepte. À l’arrivée, le panier est vide et la vieille femme a disparu. Les villageois lui apprennent que la vieille femme est morte depuis dix ans. » Complétez : situation initiale, élément perturbateur, chute.",
+        "corrige_etapes": [
+          "Situation initiale : Mariama rentre à pied de Ziguinchor un soir de brume, dans un cadre réaliste.",
+          "Élément perturbateur : la rencontre avec la vieille femme qui demande de porter le panier.",
+          "Chute : les villageois révèlent que la vieille femme est morte depuis dix ans, ce qui donne un sens nouveau à la rencontre et laisse le doute sur ce que Mariama a vraiment vu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Reconstituer les deux explications",
+        "enonce": "Un narrateur rapporte : « Chaque soir à vingt heures, la lampe de la cour s’éteint seule, puis une voix appelle mon prénom. La coupure d’électricité à Pikine est fréquente en cette saison. » Distinguez l’indice rationnel de l’indice surnaturel et dites pourquoi ce passage est fantastique.",
+        "corrige_etapes": [
+          "Indice surnaturel : la voix qui appelle le prénom du narrateur, sans personne visible.",
+          "Indice rationnel : les coupures d’électricité fréquentes à Pikine peuvent expliquer l’extinction de la lampe.",
+          "Le passage est fantastique parce que les deux explications restent possibles : le texte ne tranche pas et le lecteur hésite, comme le narrateur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Imaginer une chute rationnelle",
+        "enonce": "Un marcheur croit voir un fantôme immobile au bord de la route déserte toute la nuit. Écrivez, en deux ou trois phrases, une chute qui donne une explication rationnelle. Précisez quel indice du début annonçait cette fin.",
+        "corrige_etapes": [
+          "Exemple de chute : « Au lever du jour, il s’approcha en tremblant et éclata de rire : ce n’était qu’un vieux drap blanc accroché à un poteau et gonflé par le vent. »",
+          "L’indice du début : la silhouette est restée immobile toute la nuit alors qu’un fantôme est censé apparaître et disparaître. Le vent dans le tissu explique les mouvements aperçus.",
+          "La chute est logique : elle s’appuie sur un détail posé plus haut et donne une explication naturelle à l’étrange."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire le début d’un récit fantastique",
+        "enonce": "Sujet d’écriture : rédigez une dizaine de lignes qui commencent une nouvelle fantastique. L’histoire se passe à Saint-Louis, un soir d’orage. Vous devez : 1) installer un cadre réaliste ; 2) faire surgir un événement étrange ; 3) utiliser le point de vue interne (« je ») ; 4) employer au moins trois mots du champ lexical de la peur et une question qui traduit le doute.",
+        "corrige_etapes": [
+          "Proposition : « Ce soir-là, l’orage grondait sur Saint-Louis et je rentrais seul par le pont Faidherbe, un cartable sur l’épaule. Les rues étaient vides. Soudain, au milieu du brouillard, une lampe s’alluma sans bruit sur un balcon que je savais abandonné. Un frisson glacé me parcourut. Était-ce un reflet de l’éclair ou quelqu’un m’attendait là-haut ? »",
+          "Vérification du cadre : lieu réel et précis (Saint-Louis, le pont), moment précis (un soir d’orage), personnage ordinaire.",
+          "Vérification des consignes : le « je » donne le point de vue interne ; « frisson », « glacé », « brouillard » forment le champ lexical de la peur ; la question « Était-ce un reflet... ? » exprime le doute. L’imparfait installe le décor et le passé simple fait surgir l’événement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une nouvelle se caractérise par :",
+        "options": [
+          "un récit très long avec beaucoup de personnages",
+          "un récit bref centré sur une seule action",
+          "un texte écrit uniquement en vers",
+          "un dialogue sans narrateur"
+        ],
+        "correctIndex": 1,
+        "explanation": "La nouvelle est brève et concentre l’action sur un moment décisif."
+      },
+      {
+        "question": "Comment appelle-t-on la fin inattendue d’une nouvelle ?",
+        "options": [
+          "la chute",
+          "l’exposition",
+          "le refrain",
+          "la strophe"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chute est le dénouement surprenant."
+      },
+      {
+        "question": "Dans un conte merveilleux, la magie est :",
+        "options": [
+          "mise en doute",
+          "admise comme normale",
+          "toujours niée",
+          "toujours expliquée par la science"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le merveilleux accepte la magie sans étonnement."
+      },
+      {
+        "question": "Le fantastique repose sur :",
+        "options": [
+          "la certitude que le surnaturel existe",
+          "l’hésitation entre explication naturelle et surnaturelle",
+          "l’absence de tout événement étrange",
+          "la description scientifique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le doute face à l’inexplicable définit le fantastique."
+      },
+      {
+        "question": "Le cadre le plus propice à un récit fantastique est :",
+        "options": [
+          "un stade en plein midi",
+          "une route déserte dans le brouillard",
+          "une salle de classe pleine",
+          "un marché animé"
+        ],
+        "correctIndex": 1,
+        "explanation": "La nuit, le brouillard et l’isolement favorisent l’illusion et la peur."
+      },
+      {
+        "question": "Quel point de vue entretient le mieux le doute ?",
+        "options": [
+          "le point de vue interne",
+          "un résumé neutre",
+          "une liste",
+          "un dictionnaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le « je » partage ses perceptions limitées avec le lecteur."
+      },
+      {
+        "question": "« Était-ce le vent ou quelqu’un ? » est :",
+        "options": [
+          "une phrase déclarative",
+          "une phrase interrogative qui traduit le doute",
+          "un ordre",
+          "une description"
+        ],
+        "correctIndex": 1,
+        "explanation": "La question exprime l’hésitation du narrateur."
+      },
+      {
+        "question": "Dans un récit, l’imparfait sert surtout à :",
+        "options": [
+          "faire surgir un événement brusque",
+          "décrire un décor ou une situation durable",
+          "poser une question",
+          "conclure le récit"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’imparfait installe le décor ; le passé simple fait surgir l’action."
+      },
+      {
+        "question": "Une bonne chute doit être :",
+        "options": [
+          "sans aucun rapport avec l’histoire",
+          "logique et préparée par des indices",
+          "toujours « c’était un rêve »",
+          "absente"
+        ],
+        "correctIndex": 1,
+        "explanation": "La chute s’appuie sur des indices semés plus haut."
+      },
+      {
+        "question": "Une chute qui donne une explication rationnelle à l’étrange :",
+        "options": [
+          "confirme le surnaturel",
+          "met fin au doute",
+          "supprime le cadre",
+          "change le narrateur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elle tranche en faveur de l’explication naturelle."
+      },
+      {
+        "question": "Parmi ces phrases, laquelle est fantastique ?",
+        "options": [
+          "Le lièvre parla à la hyène devant tout le village",
+          "Dans la pièce fermée à clé, des pas approchèrent et je crus rêver",
+          "Un élève prit le car rapide pour Dakar",
+          "La fée transforma la citrouille en carrosse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cadre réel, événement inexplicable et hésitation : c’est le fantastique."
+      }
+    ],
+    "fiche_memo": [
+      "Nouvelle = récit bref, une seule action, peu de personnages, et une chute qui surprend.",
+      "Réalisme : tout s’explique ; merveilleux : la magie est normale ; fantastique : cadre réel, événement inexplicable et hésitation.",
+      "Le doute est le cœur du fantastique : explication naturelle ou surnaturelle, le récit hésite.",
+      "Procédés de l’étrange : cadre isolé (nuit, brouillard), point de vue interne, champ lexical de la peur, phrases interrogatives et exclamatives.",
+      "Imparfait pour le décor durable, passé simple pour l’événement qui surgit.",
+      "Une bonne chute est logique : elle s’appuie sur des indices semés dans le récit."
+    ],
+    "lexique": [
+      {
+        "terme": "Nouvelle",
+        "definition": "Récit bref en prose, centré sur une action unique et terminé par une chute."
+      },
+      {
+        "terme": "Chute",
+        "definition": "Fin brève et inattendue d’une nouvelle qui donne un sens nouveau au récit."
+      },
+      {
+        "terme": "Merveilleux",
+        "definition": "Genre où la magie est acceptée comme normale, comme dans les contes."
+      },
+      {
+        "terme": "Fantastique",
+        "definition": "Genre où un événement inexplicable surgit dans un cadre réel et provoque l’hésitation."
+      },
+      {
+        "terme": "Point de vue interne",
+        "definition": "Récit raconté à travers les perceptions et les pensées d’un seul personnage."
+      },
+      {
+        "terme": "Champ lexical",
+        "definition": "Ensemble de mots du texte qui se rapportent à une même idée, comme la peur."
+      },
+      {
+        "terme": "Élément perturbateur",
+        "definition": "Événement qui rompt la situation initiale et lance l’action."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une nouvelle ?",
+        "back": "Un récit bref en prose, centré sur une seule action et terminé par une chute."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la chute ?",
+        "back": "La fin inattendue qui donne un sens nouveau à tout le récit."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qui définit le fantastique ?",
+        "back": "Un événement inexplicable dans un cadre réel, et l’hésitation entre explication naturelle et surnaturelle."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que se passe-t-il dans le merveilleux ?",
+        "back": "La magie est acceptée comme normale dès le début, sans étonnement."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quels procédés créent l’angoisse ?",
+        "back": "Cadre isolé, point de vue interne, champ lexical de la peur, questions et exclamations."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment réussir une chute ?",
+        "back": "Elle doit être logique et préparée par des indices posés dans le récit."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture",
+    "resume_court": "La nouvelle et le récit fantastique en classe de quatrième : un récit bref construit vers une chute, la différence entre le réalisme, le merveilleux et le fantastique, le doute du lecteur et les procédés qui créent l’étrange et l’angoisse (cadre, point de vue, vocabulaire, ponctuation).",
+    "schemas": [
+      {
+        "id": "4e-fr-01-chemin-doute",
+        "titre": "Le chemin du doute dans une nouvelle fantastique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la nouvelle fantastique : situation réaliste, événement étrange, doute croissant, chute qui tranche\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <defs>\n    <marker id=\"af1\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le chemin d’une nouvelle fantastique : le doute monte jusqu’à la chute</text>\n  <line x1=\"40\" y1=\"250\" x2=\"690\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af1)\"/>\n  <line x1=\"40\" y1=\"250\" x2=\"40\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af1)\"/>\n  <text x=\"48\" y=\"62\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">intensité du doute</text>\n  <text x=\"690\" y=\"270\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">déroulement du récit</text>\n  <polyline points=\"60,230 190,225 300,170 420,110 540,70\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"4\"/>\n  <line x1=\"540\" y1=\"70\" x2=\"640\" y2=\"215\" stroke=\"#3B82F6\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/>\n  <g fill=\"#0F172A\"><circle cx=\"60\" cy=\"230\" r=\"6\"/><circle cx=\"190\" cy=\"225\" r=\"6\"/><circle cx=\"300\" cy=\"170\" r=\"6\"/><circle cx=\"420\" cy=\"110\" r=\"6\"/></g>\n  <circle cx=\"540\" cy=\"70\" r=\"8\" fill=\"#E85D3F\"/>\n  <circle cx=\"640\" cy=\"215\" r=\"8\" fill=\"#10B981\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"80\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\">1. Cadre réaliste</text>\n    <text x=\"190\" y=\"205\" text-anchor=\"middle\" font-weight=\"700\">2. Signe bizarre</text>\n    <text x=\"300\" y=\"150\" text-anchor=\"middle\" font-weight=\"700\">3. L’étrange surgit</text>\n    <text x=\"420\" y=\"92\" text-anchor=\"middle\" font-weight=\"700\">4. Hésitation</text>\n    <text x=\"540\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#E85D3F\">Sommet du doute</text>\n    <text x=\"640\" y=\"196\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#10B981\">5. Chute</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">\n    <text x=\"450\" y=\"140\">rêve ? hallucination ?</text>\n    <text x=\"450\" y=\"156\">phénomène surnaturel ?</text>\n    <text x=\"640\" y=\"236\" text-anchor=\"middle\">le récit tranche</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le récit commence dans un cadre réaliste : le doute est faible."
+          },
+          {
+            "num": 2,
+            "label": "Chaque indice étrange fait monter l’hésitation entre explication naturelle et surnaturelle."
+          },
+          {
+            "num": 3,
+            "label": "La chute, en bleu pointillé, tranche : le doute retombe d’un coup."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-02-roman-oeuvre-integrale",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Le roman : lire une œuvre intégrale",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Décrire la construction d’un roman : chapitres, intrigue principale et secondaires, personnages principaux et secondaires.",
+      "Distinguer l’auteur, le narrateur et le personnage, puis identifier le point de vue omniscient, interne ou externe.",
+      "Analyser le portrait d’un personnage et son évolution.",
+      "Tenir une fiche de lecture et en tirer les grands thèmes d’une œuvre intégrale."
+    ],
+    "prerequis": [
+      "La différence entre auteur et narrateur.",
+      "Le schéma narratif.",
+      "Les types de phrases et les temps du récit."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui est le narrateur d’un roman ?",
+        "options": [
+          "la personne qui a imprimé le livre",
+          "la voix qui raconte l’histoire dans le livre",
+          "le lecteur",
+          "le héros obligatoirement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le narrateur est la voix créée par l’auteur pour raconter."
+      },
+      {
+        "question": "Un roman est le plus souvent :",
+        "options": [
+          "un récit long divisé en chapitres",
+          "un poème de quatre vers",
+          "un dialogue de théâtre",
+          "un article de journal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le roman est un récit en prose assez long, organisé en chapitres."
+      },
+      {
+        "question": "Quelle phrase est écrite à la première personne ?",
+        "options": [
+          "Il ouvrit la porte.",
+          "J’ouvris la porte.",
+          "Ils ouvrirent la porte.",
+          "Ouvre la porte !"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le « je » est la marque de la première personne."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le roman et sa construction",
+        "introduction": [
+          "Quand on lit un roman, on entre dans un monde qui dure plusieurs jours, plusieurs semaines parfois. Contrairement à la nouvelle, il prend le temps de développer des personnages, des lieux et plusieurs histoires qui se croisent. Pour ne pas se perdre, il faut savoir comment il est construit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un récit long en prose",
+            "contenu": [
+              "Le **roman** est un récit de fiction en prose, long, généralement découpé en **chapitres**. Il raconte une **intrigue principale**, qui occupe tout le livre, et souvent des **intrigues secondaires**, qui enrichissent l’histoire sans en être le centre. Il couvre une durée variable : une journée, quelques mois ou la vie entière d’un personnage.",
+              "Contrairement à la nouvelle, qui isole un moment, le roman montre une **évolution** : le héros change, ses relations se transforment, la situation finale n’est plus la situation du début."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les personnages du roman",
+            "contenu": [
+              "Le **personnage principal** (le héros) porte l’intrigue : on suit ses désirs, ses obstacles et ses choix. Les **personnages secondaires** l’aident ou s’opposent à lui, et font avancer l’action. On les repère par leur nom, leurs paroles, leurs actions et le regard que les autres portent sur eux.",
+              "Un personnage se définit par son **portrait physique** (apparence, vêtements), son **portrait moral** (qualités, défauts, valeurs) et son **rôle** dans l’histoire. Dans un roman africain, la famille, le village et les anciens jouent souvent un rôle aussi important que le héros lui-même."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les romans africains d’œuvre intégrale",
+            "contenu": [
+              "Au programme de la quatrième, on lit une **œuvre intégrale** : un livre entier, lu chapitre après chapitre. Les romans africains de langue française comme « L’Enfant noir » de Camara Laye, qui raconte l’enfance d’un garçon et son départ pour la ville, ou « Sous l’orage » de Seydou Badian, qui oppose tradition et modernité autour d’une jeune fille et de sa famille, sont souvent choisis.",
+              "Lire une œuvre intégrale, c’est lire régulièrement, noter ce que l’on comprend et se préparer à en parler en classe, à l’oral comme à l’écrit."
+            ],
+            "attention": "Méthode et pièges fréquents : ne résumez pas un roman en recopiant des phrases du texte ; reformulez avec vos mots. Ne confondez pas l’histoire (ce qui arrive aux personnages) avec le récit (la façon dont le narrateur la raconte) : l’ordre des chapitres n’est pas toujours l’ordre chronologique des faits."
+          }
+        ]
+      },
+      {
+        "titre": "Auteur, narrateur et points de vue",
+        "introduction": [
+          "Raconter, c’est toujours choisir qui parle et ce qu’il sait. Le même événement ne se lit pas de la même façon selon qu’il est raconté par un témoin, par le héros ou par un narrateur qui connaît tout."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ne pas confondre auteur et narrateur",
+            "contenu": [
+              "L’**auteur** est la personne réelle qui écrit le livre. Le **narrateur** est la voix qui raconte l’histoire dans le livre ; l’auteur l’invente. Même quand le récit est à la première personne et ressemble à une confidence, il faut dire « le narrateur » et non « l’auteur ».",
+              "Le narrateur peut être **un personnage de l’histoire** (récit à la première personne, « je ») ou **extérieur** à l’histoire (récit à la troisième personne, « il », « elle »)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les trois points de vue",
+            "contenu": [
+              "Le **point de vue** (ou focalisation) décrit ce que le narrateur sait et montre. Il peut être **omniscient** quand il connaît les pensées de tous, **interne** quand il se limite à ce que perçoit un personnage, et **externe** quand il décrit seulement de dehors les gestes et les paroles."
+            ],
+            "tableau": {
+              "titre": "Reconnaître le point de vue",
+              "headers": [
+                "Point de vue",
+                "Ce que sait le narrateur",
+                "Indice dans le texte"
+              ],
+              "rows": [
+                [
+                  "Omniscient",
+                  "Tout : pensées de plusieurs personnages, passé et avenir",
+                  "Phrases comme « Il ignorait que... » ou « Elle ne savait pas encore »"
+                ],
+                [
+                  "Interne",
+                  "Seulement ce que perçoit et pense un personnage",
+                  "Verbes de perception et de pensée (voir, sentir, croire), souvent « je »"
+                ],
+                [
+                  "Externe",
+                  "Seulement ce que voit un observateur",
+                  "Description neutre des gestes et des paroles, aucune pensée"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Identifier le point de vue",
+                "enonce": "Quel est le point de vue dans : « Moussa ne savait pas que son frère arrivait le soir même, mais Fatou, elle, préparait déjà le repas en souriant » ?",
+                "etapes": [
+                  "Le narrateur sait ce que Moussa ne sait pas (« ne savait pas que »).",
+                  "Il connaît aussi l’intention de Fatou, qui prépare le repas en souriant.",
+                  "Il est donc dans la tête de plusieurs personnages à la fois."
+                ],
+                "conclusion": "Point de vue omniscient."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Pourquoi changer de point de vue ?",
+            "contenu": [
+              "Le point de vue **omniscient** donne une vue d’ensemble et permet d’expliquer les motivations de chacun. Le point de vue **interne** crée de la proximité, du suspense et de l’émotion, car on découvre les événements en même temps que le personnage. Le point de vue **externe** crée du mystère : on voit ce que font les personnages sans savoir pourquoi.",
+              "Un roman peut combiner plusieurs points de vue selon les chapitres. Identifier le point de vue d’un passage aide à comprendre l’effet que l’auteur recherche."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-02-points-de-vue"
+        ]
+      },
+      {
+        "titre": "Étudier une œuvre intégrale",
+        "introduction": [
+          "Une œuvre intégrale se lit sur plusieurs semaines. Pour ne rien oublier, on garde une trace de sa lecture : fiche, résumé par chapitre, citations, thèmes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Lire un portrait de personnage",
+            "contenu": [
+              "Pour étudier un portrait, on relève d’abord le **physique** (corps, visage, vêtements), puis le **moral** (caractère, qualités, défauts), puis ce que le portrait révèle : un statut social, une origine, un rôle. On repère les adjectifs, les comparaisons et les verbes d’action qui construisent l’image du personnage."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La fiche de lecture",
+            "contenu": [
+              "La **fiche de lecture** rassemble les informations essentielles : titre, auteur, date de parution, genre et époque ; la liste des personnages avec leurs relations ; le résumé de l’intrigue, chapitre par chapitre ; les lieux et les moments importants ; les thèmes ; quelques citations marquantes avec le numéro de page ; enfin votre avis personnel argumenté."
+            ],
+            "methode": {
+              "titre": "Construire sa fiche de lecture",
+              "etapes": [
+                "Noter les informations du livre : titre, auteur, date, genre.",
+                "Établir au fur et à mesure la liste des personnages et les liens entre eux.",
+                "Résumer chaque chapitre en deux ou trois phrases avec ses propres mots.",
+                "Relever les thèmes et copier deux ou trois citations avec leur page.",
+                "Terminer par un avis personnel justifié : ce que l’on a aimé ou non, et pourquoi."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Dégager les grands thèmes",
+            "contenu": [
+              "Un **thème** est une grande idée qui traverse le livre. Dans le roman africain, on rencontre souvent la **tradition** face à la **modernité**, l’**éducation** et le passage à l’âge adulte, l’**exil** et le retour, la **famille** et la solidarité, la **justice**. Pour trouver un thème, on cherche ce qui revient dans plusieurs chapitres : un conflit, un objet, une valeur.",
+              "Un thème n’est pas un résumé : « le conflit entre la parole des anciens et les choix d’une jeune génération à Dakar » est une idée, alors que « le héros part en ville » est un simple événement."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Identifier le point de vue",
+        "enonce": "Indiquez le point de vue (omniscient, interne ou externe) de chaque extrait et justifiez. 1) « Ibrahima poussa la porte du magasin, regarda les étagères vides et se tut. » 2) « Je sentais la poussière me piquer la gorge et je me demandais pourquoi personne ne répondait. » 3) « Aïssatou ignorait que son père avait déjà vendu la barque, et lui-même redoutait sa réaction. »",
+        "corrige_etapes": [
+          "1) Externe : le narrateur décrit seulement des gestes visibles (pousser, regarder, se taire), sans donner de pensée.",
+          "2) Interne : le « je » rapporte ses sensations (« je sentais ») et ses questions (« je me demandais »).",
+          "3) Omniscient : le narrateur connaît ce qu’Aïssatou ignore et la crainte de son père, donc plusieurs consciences à la fois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distinguer auteur et narrateur",
+        "enonce": "Dans un roman, le récit commence ainsi : « Je m’appelle Cheikh et j’ai grandi à Rufisque, près de la mer. » L’auteur du livre est une romancière née à Dakar. Répondez : 1) Qui est « je » ? 2) Peut-on dire que la romancière raconte sa propre vie ? 3) Le narrateur est-il un personnage de l’histoire ?",
+        "corrige_etapes": [
+          "1) « Je » est le narrateur, un personnage nommé Cheikh créé par l’auteur.",
+          "2) Non, on ne peut pas l’affirmer : l’auteur est la romancière, personne réelle, et Cheikh est un personnage de fiction, sauf si le livre est une autobiographie annoncée comme telle.",
+          "3) Oui, le narrateur est un personnage de l’histoire puisqu’il raconte à la première personne ce qu’il a vécu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Structurer une fiche de lecture",
+        "enonce": "Citez cinq rubriques indispensables d’une fiche de lecture sur un roman et dites ce que l’on écrit dans chacune.",
+        "corrige_etapes": [
+          "1) Présentation : titre, auteur, date de parution, genre.",
+          "2) Personnages : principaux et secondaires, avec leurs liens (famille, amitié, conflit).",
+          "3) Résumé : l’intrigue chapitre par chapitre, avec ses propres mots.",
+          "4) Thèmes et citations : grandes idées du livre et passages marquants avec leur page.",
+          "5) Avis personnel : ce que l’on a aimé ou non, avec une justification."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser un portrait",
+        "enonce": "Lisez : « Le vieux Samba, maigre et voûté, serrait contre lui un boubou rapiécé. Son regard doux s’animait dès qu’on lui demandait un conseil, et tout le quartier de Médina venait s’asseoir sous son arbre. » 1) Relevez le portrait physique. 2) Relevez le portrait moral. 3) Quel rôle Samba semble-t-il jouer dans le quartier ?",
+        "corrige_etapes": [
+          "1) Portrait physique : « maigre et voûté », un « boubou rapiécé » (apparence et vêtement modestes).",
+          "2) Portrait moral : « regard doux » et le fait de donner des conseils révèlent la bienveillance et la sagesse.",
+          "3) Samba joue un rôle de conseiller respecté : « tout le quartier de Médina venait s’asseoir sous son arbre ». Il est un personnage secondaire qui incarne la sagesse des anciens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Changer de point de vue",
+        "enonce": "Réécrivez en point de vue interne (à la première personne, du point de vue de Fatou) cette phrase au point de vue externe : « Fatou serra la lettre, regarda la porte et sortit sans un mot. » Ajoutez une pensée ou une sensation. Dites ensuite ce qui change pour le lecteur.",
+        "corrige_etapes": [
+          "Proposition : « Je serrai la lettre contre moi, mon cœur battait fort ; je regardai la porte et je sortis sans dire un mot. »",
+          "On a ajouté une sensation (« mon cœur battait fort ») et on est passé de « Fatou » à « je ».",
+          "Ce qui change pour le lecteur : en externe, il observe de dehors et ignore ce que Fatou ressent ; en interne, il partage ses émotions et comprend mieux sa réaction."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter une œuvre lue",
+        "enonce": "Sujet : vous venez de lire un roman africain étudié en classe. Rédigez une présentation de dix lignes pour vos camarades. Elle doit comporter : 1) le titre, l’auteur et le genre ; 2) un résumé de l’intrigue en trois phrases sans en dévoiler la fin ; 3) le personnage principal et un trait de son caractère ; 4) un thème principal avec une justification ; 5) votre avis argumenté.",
+        "corrige_etapes": [
+          "Structure attendue : une phrase de présentation (titre, auteur, genre roman), puis un résumé en trois phrases au présent, qui annonce le héros, l’élément qui bouleverse sa vie et l’obstacle, sans révéler le dénouement.",
+          "Le personnage principal est décrit par un trait moral justifié par une action (par exemple : courageux, car il quitte son village pour étudier à Dakar). Le thème est formulé comme une idée (par exemple : l’éducation et le passage à l’âge adulte) et illustré par un épisode du livre.",
+          "L’avis personnel est argumenté (« j’ai aimé ce roman parce que... ») et le texte reste clair, au présent de narration, sans recopier de phrases du livre. Un texte respectant ces cinq rubriques est complet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un roman est :",
+        "options": [
+          "un récit bref avec une seule action",
+          "un récit long en prose, découpé en chapitres",
+          "un poème en alexandrins",
+          "un texte de théâtre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le roman est un récit long, organisé en chapitres."
+      },
+      {
+        "question": "L’auteur d’un livre est :",
+        "options": [
+          "la voix qui raconte",
+          "la personne réelle qui écrit",
+          "le héros",
+          "le lecteur"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’auteur est une personne réelle ; le narrateur est une voix du livre."
+      },
+      {
+        "question": "Le narrateur qui connaît les pensées de tous les personnages est :",
+        "options": [
+          "externe",
+          "interne",
+          "omniscient",
+          "absent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Omniscient signifie qui sait tout."
+      },
+      {
+        "question": "Dans le point de vue interne, le lecteur découvre l’histoire :",
+        "options": [
+          "par les yeux d’un personnage",
+          "sans aucun personnage",
+          "uniquement par des dialogues",
+          "par la préface"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne connaît que ce que perçoit un personnage."
+      },
+      {
+        "question": "Dans le point de vue externe, le narrateur décrit :",
+        "options": [
+          "les pensées de tous",
+          "les gestes et les paroles vus de l’extérieur",
+          "ses propres rêves",
+          "l’avenir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il observe comme une caméra, sans entrer dans les pensées."
+      },
+      {
+        "question": "Un personnage secondaire :",
+        "options": [
+          "n’existe jamais dans un roman",
+          "aide ou s’oppose au héros",
+          "est toujours le narrateur",
+          "ne parle jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les personnages secondaires font avancer l’action autour du héros."
+      },
+      {
+        "question": "Une fiche de lecture sert à :",
+        "options": [
+          "recopier tout le roman",
+          "garder la trace de sa lecture : personnages, résumé, thèmes",
+          "remplacer la lecture",
+          "compter les pages"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elle organise ce que l’on retient d’une œuvre."
+      },
+      {
+        "question": "« Tradition et modernité » est :",
+        "options": [
+          "un personnage",
+          "un thème",
+          "un chapitre",
+          "un narrateur"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est une grande idée qui traverse plusieurs romans africains."
+      },
+      {
+        "question": "Dans « Je sentais la peur monter », le récit est à :",
+        "options": [
+          "la première personne",
+          "la deuxième personne",
+          "la troisième personne",
+          "l’impératif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le « je » marque la première personne."
+      },
+      {
+        "question": "Un portrait moral décrit :",
+        "options": [
+          "les vêtements",
+          "les qualités et les défauts",
+          "la taille",
+          "la couleur des yeux"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le moral concerne le caractère et les valeurs."
+      },
+      {
+        "question": "Pour résumer un chapitre, il faut :",
+        "options": [
+          "recopier les phrases du texte",
+          "reformuler avec ses propres mots",
+          "ne rien écrire",
+          "ne garder que le titre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un résumé est une reformulation personnelle et brève."
+      }
+    ],
+    "fiche_memo": [
+      "Roman = récit long en prose, découpé en chapitres, avec une intrigue principale et des intrigues secondaires.",
+      "Auteur (personne réelle) et narrateur (voix du livre) ne sont jamais à confondre.",
+      "Trois points de vue : omniscient (sait tout), interne (un seul personnage), externe (vu de dehors).",
+      "Un portrait comprend le physique, le moral et le rôle du personnage.",
+      "Fiche de lecture : présentation, personnages, résumé, thèmes et citations, avis personnel.",
+      "Thèmes fréquents du roman africain : tradition et modernité, éducation, exil, famille, justice."
+    ],
+    "lexique": [
+      {
+        "terme": "Roman",
+        "definition": "Récit de fiction en prose, long, divisé en chapitres."
+      },
+      {
+        "terme": "Intrigue",
+        "definition": "Enchaînement des événements qui forment l’histoire du récit."
+      },
+      {
+        "terme": "Narrateur",
+        "definition": "Voix qui raconte l’histoire dans le livre, distincte de l’auteur."
+      },
+      {
+        "terme": "Point de vue omniscient",
+        "definition": "Le narrateur connaît les pensées de tous les personnages."
+      },
+      {
+        "terme": "Point de vue interne",
+        "definition": "Le récit suit les perceptions et les pensées d’un seul personnage."
+      },
+      {
+        "terme": "Point de vue externe",
+        "definition": "Le narrateur décrit seulement ce qui se voit et s’entend de l’extérieur."
+      },
+      {
+        "terme": "Œuvre intégrale",
+        "definition": "Livre lu en entier, par opposition à un simple extrait."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un roman ?",
+        "back": "Un récit de fiction en prose, long, découpé en chapitres, avec plusieurs personnages et une intrigue développée."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre auteur et narrateur ?",
+        "back": "L’auteur est la personne réelle qui écrit ; le narrateur est la voix qui raconte dans le livre."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que sait le narrateur omniscient ?",
+        "back": "Tout : les pensées de chaque personnage, le passé et l’avenir."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que montre le point de vue externe ?",
+        "back": "Seulement les gestes et les paroles, comme une caméra, sans les pensées."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que contient une fiche de lecture ?",
+        "back": "Présentation, personnages, résumé par chapitre, thèmes et citations, avis personnel."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver un thème ?",
+        "back": "On cherche une idée qui revient dans plusieurs chapitres : un conflit, une valeur ou un objet."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture",
+    "resume_court": "Le roman en classe de quatrième : un récit long en chapitres, l’intrigue et les personnages, la différence entre auteur et narrateur, les trois points de vue (omniscient, interne, externe), le portrait et la fiche de lecture pour étudier une œuvre intégrale, notamment un roman africain.",
+    "schemas": [
+      {
+        "id": "4e-fr-02-points-de-vue",
+        "titre": "Les trois points de vue du narrateur",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois points de vue du narrateur : omniscient qui voit dans toutes les têtes, interne qui voit dans une seule, externe qui regarde de dehors\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Trois points de vue : ce que le narrateur peut savoir</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"30\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Omniscient</text>\n    <circle cx=\"80\" cy=\"130\" r=\"22\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <circle cx=\"180\" cy=\"130\" r=\"22\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"80\" y=\"135\">Moussa</text><text x=\"180\" y=\"135\">Fatou</text>\n    <line x1=\"130\" y1=\"95\" x2=\"86\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <line x1=\"130\" y1=\"95\" x2=\"174\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"190\">Le narrateur entre dans</text>\n    <text x=\"130\" y=\"206\">toutes les pensées.</text>\n    <text x=\"130\" y=\"240\" font-weight=\"700\">« Il ignorait que... »</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"260\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"360\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Interne</text>\n    <circle cx=\"310\" cy=\"130\" r=\"22\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <circle cx=\"410\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <text x=\"310\" y=\"135\">Moussa</text><text x=\"410\" y=\"135\" fill=\"#64748B\">Fatou</text>\n    <line x1=\"360\" y1=\"95\" x2=\"316\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"360\" y=\"190\">Le récit suit un seul</text>\n    <text x=\"360\" y=\"206\">personnage : on ne sait</text>\n    <text x=\"360\" y=\"222\">que ce qu’il perçoit.</text>\n    <text x=\"360\" y=\"244\" font-weight=\"700\">« Je vis, je pensai... »</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"490\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"590\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Externe</text>\n    <circle cx=\"540\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <circle cx=\"640\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <text x=\"540\" y=\"135\" fill=\"#64748B\">Moussa</text><text x=\"640\" y=\"135\" fill=\"#64748B\">Fatou</text>\n    <rect x=\"570\" y=\"86\" width=\"40\" height=\"14\" rx=\"3\" fill=\"#0F172A\"/>\n    <text x=\"590\" y=\"190\">Le narrateur filme de</text>\n    <text x=\"590\" y=\"206\">dehors : gestes et paroles,</text>\n    <text x=\"590\" y=\"222\">jamais les pensées.</text>\n    <text x=\"590\" y=\"244\" font-weight=\"700\">« Il se leva et sortit. »</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Omniscient : le narrateur connaît les pensées de Moussa et de Fatou."
+          },
+          {
+            "num": 2,
+            "label": "Interne : seule la tête de Moussa est éclairée ; Fatou reste en pointillés."
+          },
+          {
+            "num": 3,
+            "label": "Externe : les deux personnages sont vus du dehors, sans accès à leurs pensées."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-03-poesie",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 3,
+    "titre_chapitre": "La poésie : lire, dire et écrire un poème",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Compter les syllabes d’un vers en appliquant la règle du e muet et nommer le mètre.",
+      "Identifier le type de strophe et la disposition des rimes (plates, croisées, embrassées).",
+      "Repérer les jeux sonores (allitération, assonance) et les images (comparaison, métaphore).",
+      "Reconnaître le vers libre et dire ou écrire un court poème."
+    ],
+    "prerequis": [
+      "Identifier un vers, une strophe et une rime.",
+      "Reconnaître une comparaison dans une phrase.",
+      "Distinguer voyelles et consonnes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un groupe de quatre vers s’appelle :",
+        "options": [
+          "un tercet",
+          "un quatrain",
+          "un distique",
+          "un sizain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quatre vers forment un quatrain."
+      },
+      {
+        "question": "Deux mots riment quand ils ont :",
+        "options": [
+          "le même sens",
+          "le même son final",
+          "la même longueur",
+          "la même initiale"
+        ],
+        "correctIndex": 1,
+        "explanation": "La rime est la répétition d’un même son à la fin des vers."
+      },
+      {
+        "question": "« Pâle comme la lune » est :",
+        "options": [
+          "une comparaison",
+          "une rime",
+          "un quatrain",
+          "une chute"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mot « comme » introduit la comparaison."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le vers, la strophe et les syllabes",
+        "introduction": [
+          "Le poème se reconnaît d’abord à sa forme : il est écrit en lignes courtes, les vers, qui se regroupent en strophes. Cette forme est faite pour être entendue. Pour la mesurer, on compte les syllabes, comme un griot compte le rythme de la kora avant de chanter."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Vers et strophes",
+            "contenu": [
+              "Un **vers** est une ligne de poème, qui commence par une majuscule dans la poésie classique. Plusieurs vers forment une **strophe**, séparée de la suivante par un blanc. On nomme les strophes d’après leur nombre de vers : le **distique** (2), le **tercet** (3), le **quatrain** (4), le **quintil** (5), le **sizain** (6).",
+              "Le poème peut être régulier (même nombre de vers dans chaque strophe, mêmes rimes) ou libre. La disposition sur la page fait déjà partie du sens.",
+              "Un poème a aussi un **titre**, un **thème** (la mer, l’exil, l’amour du pays) et un **registre** : lyrique quand il exprime des sentiments, épique quand il chante des exploits, satirique quand il se moque. On lit le poème en cherchant d’abord ce qu’il dit, puis comment il le dit."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Compter les syllabes et le e muet",
+            "contenu": [
+              "Dans un poème, on compte les **syllabes prononcées**. Le « e » muet obéit à trois règles : à la fin d’un mot devant une consonne, il se prononce et il compte (« plage déserte » : pla-ge dé-ser-te) ; devant une voyelle ou un « h » muet, il disparaît (« souffle encore » se lit souf-flen-co-re) ; à la fin du vers, il ne compte jamais.",
+              "Pour vérifier un décompte, on lit le vers à voix haute en frappant une syllabe à chaque frappe : le total doit correspondre au mètre attendu."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compter les syllabes d’un vers",
+                "enonce": "Combien de syllabes compte le vers : « La brise du matin caresse le rivage » ?",
+                "etapes": [
+                  "On découpe en syllabes prononcées : La (1) bri (2) se (3) du (4) ma (5) tin (6) ca (7) res (8) se (9) le (10) ri (11) va (12) ge.",
+                  "Les « e » de « brise » et « caresse » sont suivis d’une consonne : ils se prononcent et comptent.",
+                  "Le « e » final de « rivage » est en fin de vers : il ne compte pas."
+                ],
+                "conclusion": "Le vers compte 12 syllabes : c’est un alexandrin."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les mètres usuels",
+            "contenu": [
+              "Le **mètre** est le nombre de syllabes du vers. Les plus courants sont l’**octosyllabe** (8 syllabes), le **décasyllabe** (10) et l’**alexandrin** (12). L’alexandrin se coupe en deux hémistiches de six syllabes par une **césure**, comme on le voit sur le schéma."
+            ],
+            "attention": "Méthode et pièges fréquents : comptez toujours à voix haute, syllabe après syllabe, en frappant dans les mains. N’additionnez pas les lettres, mais les sons prononcés. Rappelez-vous que le « e » muet de la dernière syllabe du vers ne compte pas, mais qu’un « e » devant une consonne compte à l’intérieur du vers.",
+            "tableau": {
+              "titre": "Les mètres usuels",
+              "headers": [
+                "Vers",
+                "Nombre de syllabes",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Octosyllabe",
+                  "8",
+                  "La mer chante sur le grand sable"
+                ],
+                [
+                  "Décasyllabe",
+                  "10",
+                  "Le pêcheur lance son filet sur l’eau"
+                ],
+                [
+                  "Alexandrin",
+                  "12",
+                  "Le vent souffle encore sur la plage déserte"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-03-alexandrin"
+        ]
+      },
+      {
+        "titre": "Rimes et musicalité",
+        "introduction": [
+          "Dans un poème, le sens passe aussi par le son. Les rimes, les répétitions de voyelles ou de consonnes et le rythme du vers créent une musique que l’on entend à la lecture à voix haute."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les dispositions de rimes",
+            "contenu": [
+              "Une **rime** est la répétition d’un même son à la fin de deux vers. On désigne chaque son par une lettre pour obtenir le **schéma de rimes**. Dans le quatrain « Le baobab veille sur le village / Les enfants chantent sous le ciel bleu / La lune éclaire le vieux rivage / Et le tam-tam bat un rythme joyeux », les vers 1 et 3 riment (village, rivage) et les vers 2 et 4 riment (bleu, joyeux) : le schéma est ABAB."
+            ],
+            "tableau": {
+              "titre": "Les dispositions de rimes",
+              "headers": [
+                "Disposition",
+                "Schéma",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Rimes plates (suivies)",
+                  "AABB",
+                  "Rythme régulier, souvent narratif"
+                ],
+                [
+                  "Rimes croisées",
+                  "ABAB",
+                  "Alternance souple et chantante"
+                ],
+                [
+                  "Rimes embrassées",
+                  "ABBA",
+                  "Effet d’enveloppement, comme une berceuse"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Allitération et assonance",
+            "contenu": [
+              "L’**allitération** est la répétition d’un même son consonne : « Le vent vif siffle sur les sables silencieux » répète le son [s] et imite le souffle. L’**assonance** est la répétition d’un même son voyelle : « Le vent dans le sable chante » répète le son [ɑ̃] (vent, dans, chante) et crée une résonance douce.",
+              "Ces jeux sonores ne sont jamais gratuits : ils imitent un bruit (le vent, la vague), créent une ambiance ou donnent du poids à une idée.",
+              "Pour les analyser, on relève le son répété, on le compte, puis on dit ce qu’il suggère. Trois [s] dans un vers évoquent un souffle ; plusieurs [r] ou [t] évoquent un roulement ou un choc, comme le tam-tam qui bat à Joal un soir de fête."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Le rythme et la lecture à voix haute",
+            "contenu": [
+              "Pour **dire** un poème, on respecte la ponctuation, on marque la césure dans l’alexandrin et on prononce les « e » qui comptent. Le rythme change selon la longueur des phrases : un vers qui se termine par une phrase courte sonne comme une affirmation ; une phrase qui déborde sur le vers suivant (l’**enjambement**) crée une impression de mouvement."
+            ],
+            "methode": {
+              "titre": "Préparer la lecture expressive d’un poème",
+              "etapes": [
+                "Lire le poème en silence pour en comprendre le sens et le ton.",
+                "Repérer les vers, les rimes et les passages à mettre en valeur.",
+                "Marquer les pauses (ponctuation, césure) et les mots à accentuer.",
+                "S’entraîner à voix haute en faisant entendre le rythme et les sonorités."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Vers libre, images et poésie sénégalaise",
+        "introduction": [
+          "Tous les poèmes n’obéissent pas à un mètre ni à des rimes. Au XXe siècle, de nombreux poètes d’Afrique, dont le Sénégalais Léopold Sédar Senghor, ont choisi le vers libre pour que le poème suive le rythme de la voix et du tam-tam."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le vers libre et ses répétitions",
+            "contenu": [
+              "Le **vers libre** n’a ni mètre ni schéma de rimes imposé. Il garde pourtant un rythme fort grâce à des procédés comme l’**anaphore** (la répétition d’un même mot en début de vers), le refrain, les parallélismes et les répétitions de sons. À la lecture, on entend un chant plus qu’un calcul de syllabes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les images poétiques",
+            "contenu": [
+              "Le poète dit le monde avec des **images**. La **comparaison** relie deux éléments par un mot comme « comme » ou « semblable à » : « La lune est ronde comme un plat de riz. » La **métaphore** les identifie sans mot de comparaison : « La lune, plat de riz du ciel. » On cherche ce que l’image fait voir ou sentir : la forme, la couleur, le mouvement, une émotion.",
+              "Les poètes sénégalais, comme Senghor, Birago Diop ou David Diop, puisent leurs images dans la nature africaine, les ancêtres, la mer et la mémoire du pays."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Écrire un court poème",
+            "contenu": [
+              "Pour écrire un poème, on choisit un thème précis (la mer à Saly, le marché de Sandaga), on dresse la liste des images et des sons que l’on veut utiliser, puis on rédige quatre à six vers. On peut choisir un poème régulier (rimes ABAB, vers de 8 syllabes) ou libre (anaphore, comparaison). On relit à voix haute pour corriger le rythme."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compter les syllabes",
+        "enonce": "Comptez les syllabes de chaque vers et nommez le mètre. a) « La mer chante sur le grand sable » b) « Le vent souffle encore sur la plage déserte »",
+        "corrige_etapes": [
+          "a) La (1) mer (2) chan (3) te (4) sur (5) le (6) grand (7) sa (8) ble : le « e » de « chante » compte devant « sur », celui de « le » compte devant « grand », le « e » de « sable » est final et ne compte pas. Total : 8 syllabes, c’est un octosyllabe.",
+          "b) Le (1) vent (2) souf (3) flen (4) co (5) re (6) sur (7) la (8) pla (9) ge (10) dé (11) ser (12) te : le « e » de « souffle » s’élide devant « encore », le « e » de « plage » compte devant « déserte », celui de « déserte » est final. Total : 12 syllabes, c’est un alexandrin."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Identifier les rimes",
+        "enonce": "Donnez le schéma des rimes de chaque série de vers (dernier mot de chacun) et nommez la disposition. a) soir / calme / palme / espoir b) mer / terre / lumière / pierre c) nuit / jour / bruit / amour",
+        "corrige_etapes": [
+          "a) soir (A), calme (B), palme (B), espoir (A) : schéma ABBA, rimes embrassées.",
+          "b) mer (A), terre (A), lumière (B), pierre (B) : « mer » et « terre » riment ensemble, « lumière » et « pierre » aussi ; schéma AABB, rimes plates.",
+          "c) nuit (A), jour (B), bruit (A), amour (B) : schéma ABAB, rimes croisées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Repérer allitération et assonance",
+        "enonce": "Pour chaque vers, indiquez s’il contient une allitération ou une assonance et précisez le son répété. a) « Le vent vif siffle sur les sables silencieux. » b) « Le vent dans le sable chante. » c) « Pour qui sont ces serpents qui sifflent sur vos têtes ? »",
+        "corrige_etapes": [
+          "a) Allitération en [s] (siffle, sur, sables, silencieux) et en [v] (vent, vif) : répétition de consonnes qui imite le souffle du vent.",
+          "b) Assonance en [ɑ̃] (vent, dans, chante) : répétition d’une voyelle qui crée une résonance douce.",
+          "c) Allitération en [s] (serpents, sifflent) : le son imite le sifflement des serpents."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser un quatrain",
+        "enonce": "Voici un quatrain : « Le baobab veille sur le village / Les enfants chantent sous le ciel bleu / La lune éclaire le vieux rivage / Et le tam-tam bat un rythme joyeux. » 1) Donnez le schéma de rimes. 2) Relevez une personnification. 3) Quelle ambiance le poème crée-t-il ?",
+        "corrige_etapes": [
+          "1) Vers 1 et 3 : village / rivage ; vers 2 et 4 : bleu / joyeux. Le schéma est ABAB : rimes croisées.",
+          "2) « Le baobab veille » : l’arbre agit comme un gardien, c’est une personnification.",
+          "3) Le poème crée une ambiance paisible et joyeuse, celle d’un soir au village, grâce au chant des enfants, à la lune et au tam-tam."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Transformer une comparaison en métaphore",
+        "enonce": "Transformez en métaphore chaque comparaison, puis dites ce que l’image fait voir. a) « La lune est ronde comme un plat de riz. » b) « Les vagues, comme des chevaux blancs, courent vers la plage. »",
+        "corrige_etapes": [
+          "a) Métaphore : « La lune est un plat de riz posé sur le ciel. » L’image fait voir la forme ronde et pleine de la lune et évoque un repas partagé.",
+          "b) Métaphore : « Les chevaux blancs des vagues courent vers la plage. » L’image fait voir l’écume blanche et la vitesse du mouvement.",
+          "Dans les deux cas on supprime « comme » : l’élément comparé devient directement l’image, ce qui rend le style plus condensé et plus frappant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un poème sur la mer",
+        "enonce": "Sujet d’écriture : rédigez un poème de quatre vers sur la mer à Saly ou à Joal. Contraintes : 1) rimes croisées ABAB ; 2) une allitération ; 3) une comparaison ou une métaphore. Ensuite, soulignez les rimes et indiquez le procédé utilisé.",
+        "corrige_etapes": [
+          "Proposition : « La mer chante sur la plage (A) / Le vent vif souffle sur le sable (B) / Les vagues, chevaux sans bagage (A) / Rient d’un rire interminable (B). »",
+          "Vérification des rimes : plage / bagage en A (même son /aʒ/), sable / interminable en B (même son /abl/) ; le schéma est ABAB.",
+          "Procédés : allitération en [v] (vent vif, vagues) ; métaphore « vagues, chevaux sans bagage » qui assimile les vagues à des chevaux libres. Tout poème respectant les trois consignes avec des justifications claires est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Combien de syllabes compte un alexandrin ?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "14"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’alexandrin est un vers de douze syllabes."
+      },
+      {
+        "question": "Un octosyllabe compte :",
+        "options": [
+          "6 syllabes",
+          "8 syllabes",
+          "10 syllabes",
+          "12 syllabes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Octo signifie huit."
+      },
+      {
+        "question": "Un quatrain est une strophe de :",
+        "options": [
+          "2 vers",
+          "3 vers",
+          "4 vers",
+          "6 vers"
+        ],
+        "correctIndex": 2,
+        "explanation": "Quatre vers forment un quatrain."
+      },
+      {
+        "question": "Quel schéma correspond aux rimes embrassées ?",
+        "options": [
+          "AABB",
+          "ABAB",
+          "ABBA",
+          "AAAA"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les rimes A entourent les rimes B."
+      },
+      {
+        "question": "Quel schéma correspond aux rimes croisées ?",
+        "options": [
+          "AABB",
+          "ABAB",
+          "ABBA",
+          "ABCD"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les rimes alternent : A, B, A, B."
+      },
+      {
+        "question": "La répétition d’un même son consonne s’appelle :",
+        "options": [
+          "une assonance",
+          "une allitération",
+          "une anaphore",
+          "une strophe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Allitération : consonnes ; assonance : voyelles."
+      },
+      {
+        "question": "Le « e » muet à la fin du vers :",
+        "options": [
+          "compte toujours",
+          "ne compte pas",
+          "compte seulement devant une voyelle",
+          "est supprimé du poème"
+        ],
+        "correctIndex": 1,
+        "explanation": "À la fin du vers, le e muet ne se compte pas."
+      },
+      {
+        "question": "Le vers libre est un vers sans :",
+        "options": [
+          "sens",
+          "mètre ni schéma de rimes imposés",
+          "mots",
+          "ponctuation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il ne suit pas de règle de mètre ni de rime fixe."
+      },
+      {
+        "question": "« Les vagues, chevaux blancs » est :",
+        "options": [
+          "une métaphore",
+          "une comparaison avec « comme »",
+          "une rime",
+          "un quatrain"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aucun mot de comparaison : c’est une métaphore."
+      },
+      {
+        "question": "La répétition d’un même mot en début de vers s’appelle :",
+        "options": [
+          "l’anaphore",
+          "la césure",
+          "la strophe",
+          "la chute"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’anaphore est une répétition en début de vers."
+      },
+      {
+        "question": "Léopold Sédar Senghor est :",
+        "options": [
+          "un poète sénégalais",
+          "un navigateur portugais",
+          "un peintre belge",
+          "un roi du Cayor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Senghor est un poète sénégalais du XXe siècle."
+      }
+    ],
+    "fiche_memo": [
+      "Vers et strophes : distique (2), tercet (3), quatrain (4), quintil (5), sizain (6).",
+      "Mètres : octosyllabe (8), décasyllabe (10), alexandrin (12 avec césure après la 6e).",
+      "Règle du e muet : il compte devant une consonne, il disparaît devant une voyelle, il ne compte jamais en fin de vers.",
+      "Rimes : plates (AABB), croisées (ABAB), embrassées (ABBA).",
+      "Allitération : répétition de consonnes ; assonance : répétition de voyelles.",
+      "Vers libre : pas de mètre ni de rimes imposés, mais anaphores, images et rythme de la voix."
+    ],
+    "lexique": [
+      {
+        "terme": "Vers",
+        "definition": "Ligne d’un poème."
+      },
+      {
+        "terme": "Strophe",
+        "definition": "Groupe de vers séparé des autres par un blanc."
+      },
+      {
+        "terme": "Alexandrin",
+        "definition": "Vers de douze syllabes, coupé par une césure après la sixième."
+      },
+      {
+        "terme": "Césure",
+        "definition": "Pause à l’intérieur du vers, après la sixième syllabe dans l’alexandrin."
+      },
+      {
+        "terme": "Rime",
+        "definition": "Répétition d’un même son à la fin de deux vers."
+      },
+      {
+        "terme": "Allitération",
+        "definition": "Répétition d’un même son consonne dans un vers."
+      },
+      {
+        "terme": "Assonance",
+        "definition": "Répétition d’un même son voyelle dans un vers."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment compter les syllabes d’un vers ?",
+        "back": "On compte les sons prononcés à voix haute ; le e muet compte devant une consonne, disparaît devant une voyelle et ne compte pas en fin de vers."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont l’octosyllabe, le décasyllabe et l’alexandrin ?",
+        "back": "Des vers de 8, 10 et 12 syllabes."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels sont les trois schémas de rimes ?",
+        "back": "Plates AABB, croisées ABAB, embrassées ABBA."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre allitération et assonance ?",
+        "back": "L’allitération répète une consonne, l’assonance répète une voyelle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un vers libre ?",
+        "back": "Un vers sans mètre ni schéma de rimes imposé, rythmé par les répétitions et les images."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment passer d’une comparaison à une métaphore ?",
+        "back": "On supprime le mot de comparaison : « la lune est comme un plat » devient « la lune, plat de riz du ciel »."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture",
+    "resume_court": "La poésie en classe de quatrième : vers, strophes et décompte des syllabes avec la règle du e muet, mètres (octosyllabe, décasyllabe, alexandrin), rimes plates, croisées et embrassées, allitération et assonance, vers libre et poésie sénégalaise, images poétiques, dire et écrire un poème.",
+    "schemas": [
+      {
+        "id": "4e-fr-03-alexandrin",
+        "titre": "Décompte d’un alexandrin et césure",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Décompte des douze syllabes d'un alexandrin avec la césure après la sixième syllabe et le e muet final qui ne compte pas\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Un alexandrin : douze syllabes et une césure au milieu</text>\n  <text x=\"360\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">« Le vent souffle encore sur la plage déserte »</text>\n  <rect x=\"30\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"55\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">Le</text>\n  <text x=\"55\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">1</text>\n  <rect x=\"84\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"109\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">vent</text>\n  <text x=\"109\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">2</text>\n  <rect x=\"138\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"163\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">souf</text>\n  <text x=\"163\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">3</text>\n  <rect x=\"192\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"217\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">flen</text>\n  <text x=\"217\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">4</text>\n  <rect x=\"246\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"271\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">co</text>\n  <text x=\"271\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">5</text>\n  <rect x=\"300\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"325\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">re</text>\n  <text x=\"325\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">6</text>\n  <rect x=\"354\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"379\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">sur</text>\n  <text x=\"379\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">7</text>\n  <rect x=\"408\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"433\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">la</text>\n  <text x=\"433\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">8</text>\n  <rect x=\"462\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"487\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">pla</text>\n  <text x=\"487\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">9</text>\n  <rect x=\"516\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"541\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">ge</text>\n  <text x=\"541\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">10</text>\n  <rect x=\"570\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"595\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">dé</text>\n  <text x=\"595\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">11</text>\n  <rect x=\"624\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"649\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">ser</text>\n  <text x=\"649\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">12</text>\n  <rect x=\"678\" y=\"110\" width=\"30\" height=\"46\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n  <text x=\"693\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" fill=\"#64748B\">te</text>\n  <line x1=\"354\" y1=\"92\" x2=\"354\" y2=\"196\" stroke=\"#E85D3F\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n  <text x=\"354\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">césure</text>\n  <text x=\"192\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">1er hémistiche : 6 syllabes</text>\n  <text x=\"516\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">2e hémistiche : 6 syllabes</text>\n  <text x=\"693\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#64748B\">e muet</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">« souffle encore » se lit souf-flen-co-re : le e de « souffle » disparaît devant la voyelle de « encore ».</text>\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Le e final de « déserte » ne compte pas en fin de vers.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les douze syllabes prononcées sont numérotées ; le « e » final de « déserte » n’est pas compté."
+          },
+          {
+            "num": 2,
+            "label": "La césure sépare le vers en deux hémistiches de six syllabes."
+          },
+          {
+            "num": 3,
+            "label": "Le « e » de « souffle » s’élide devant la voyelle de « encore » : on lit souf-flen-co-re."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-04-informer-fait-divers",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Informer : le fait divers, le journal et le compte rendu",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Structurer un article avec un titre, un chapeau et un corps ordonné selon la pyramide inversée.",
+      "Répondre aux six questions QQOQCP pour rédiger un fait divers complet.",
+      "Employer les temps adaptés (passé composé, imparfait) et le conditionnel pour une information non confirmée.",
+      "Rédiger un compte rendu fidèle, ordonné et objectif."
+    ],
+    "prerequis": [
+      "Distinguer un fait et une opinion.",
+      "Conjuguer au passé composé, à l’imparfait et au conditionnel.",
+      "Construire une phrase simple et une phrase complexe."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un fait divers raconte :",
+        "options": [
+          "un événement réel, court et frappant",
+          "un conte merveilleux",
+          "une opinion personnelle",
+          "un poème"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fait divers relate un événement réel de l’actualité."
+      },
+      {
+        "question": "Quel mot interroge sur le lieu ?",
+        "options": [
+          "Quand",
+          "Où",
+          "Qui",
+          "Pourquoi"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Où » demande le lieu."
+      },
+      {
+        "question": "Quel temps exprime l’hypothèse ou la prudence ?",
+        "options": [
+          "le futur simple",
+          "le conditionnel",
+          "l’impératif",
+          "le passé simple"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le conditionnel marque l’incertitude."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Structurer un article de presse",
+        "introduction": [
+          "Un lecteur de journal à Dakar, pressé dans un car rapide, ne lit pas tout l’article : il lit le titre, puis le début, puis s’arrête quand il en sait assez. Les journalistes écrivent donc pour que l’essentiel se trouve toujours en premier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Titre, chapeau et corps",
+            "contenu": [
+              "Un article comporte trois parties. Le **titre** est court, frappant, souvent sans verbe ou avec un verbe au présent. Le **chapeau** est un résumé de deux ou trois lignes placé sous le titre : il donne l’essentiel. Le **corps** développe les informations en paragraphes ordonnés.",
+              "Le titre doit être exact : il ne promet rien que l’article ne raconte pas. Il donne envie de lire, mais ne ment jamais.",
+              "Tous les textes de presse ne se ressemblent pas. La **brève** donne un fait en deux lignes ; le **fait divers** raconte un événement en un paragraphe ; le **reportage** décrit une situation vue sur place ; l’**interview** rapporte la parole d’une personne ; l’**éditorial** exprime l’opinion du journal. Seuls les trois premiers se contentent d’informer."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La règle du QQOQCP",
+            "contenu": [
+              "Pour qu’un article soit complet, il répond à six questions : **Qui** est concerné ? **Quoi** : que s’est-il passé ? **Où** ? **Quand** ? **Comment** ? **Pourquoi** ? Les quatre premières sont les faits ; les deux dernières donnent les circonstances et les causes.",
+              "Si une réponse manque ou n’est pas confirmée, on le dit honnêtement : « les causes de l’incendie restent à déterminer »."
+            ],
+            "tableau": {
+              "titre": "Les six questions du journaliste",
+              "headers": [
+                "Question",
+                "Ce que l’on cherche",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Qui ?",
+                  "Les personnes concernées",
+                  "Un pêcheur de Kayar"
+                ],
+                [
+                  "Quoi ?",
+                  "L’événement",
+                  "A ramené une tortue blessée"
+                ],
+                [
+                  "Où ?",
+                  "Le lieu",
+                  "Sur la plage de Kayar"
+                ],
+                [
+                  "Quand ?",
+                  "Le moment",
+                  "Hier matin vers 9 heures"
+                ],
+                [
+                  "Comment ?",
+                  "Les circonstances",
+                  "Dans ses filets, au large"
+                ],
+                [
+                  "Pourquoi ?",
+                  "La cause ou le but",
+                  "Pour la confier aux gardes du littoral"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "La pyramide inversée",
+            "contenu": [
+              "Le journaliste classe l’information de la plus importante à la moins importante : c’est la **pyramide inversée**. Le sommet, en haut, contient l’essentiel (titre et chapeau) ; plus on descend, plus les détails sont secondaires. Ainsi, si le rédacteur en chef doit couper la fin faute de place, l’article reste compréhensible."
+            ],
+            "attention": "Méthode et pièges fréquents : ne commencez pas un fait divers par « Hier, il faisait beau » si ce détail n’a aucun lien avec l’événement. Mettez d’abord le fait principal. Évitez aussi les jugements (« malheureusement », « un affreux accident ») : un article d’information rapporte les faits sans prendre parti."
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-04-pyramide"
+        ]
+      },
+      {
+        "titre": "Rédiger un fait divers",
+        "introduction": [
+          "Le fait divers est le plus court des articles d’information. Il raconte un événement réel, inattendu ou frappant, comme un sauvetage, un incendie maîtrisé, une découverte insolite ou une arrivée de pirogues."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Raconter un événement réel",
+            "contenu": [
+              "Un fait divers se rédige à la **troisième personne**, dans une langue claire et précise. On donne des noms, des lieux, des heures et des chiffres exacts. Les phrases sont courtes : sujet, verbe, complément. L’auteur s’efface et laisse parler les faits.",
+              "Le premier paragraphe répond aux questions essentielles. Les suivants ajoutent des détails : une citation d’un témoin (« j’ai vu la fumée monter vers dix heures », a raconté une commerçante de Thiès), un chiffre, une réaction des autorités. Chaque phrase apporte une information nouvelle, sans répétition ni remplissage."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les temps du fait divers",
+            "contenu": [
+              "On emploie le **passé composé** pour les actions principales (« Un pêcheur a ramené une tortue »), l’**imparfait** pour les circonstances (« La mer était agitée »), et le **présent** dans le titre. Quand l’information n’est pas confirmée, on utilise le **conditionnel journalistique** : « Le feu serait parti d’un court-circuit ». Il signale que l’on rapporte une version sans la garantir."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rédiger un fait divers à partir de notes",
+                "enonce": "Notes : hier matin vers 9 h ; pêcheur de Kayar ; tortue géante blessée prise dans ses filets ; confiée aux gardes du littoral ; elle sera soignée. Rédigez un titre, un chapeau et deux phrases du corps.",
+                "etapes": [
+                  "Titre court au présent : « Une tortue géante sauvée à Kayar ».",
+                  "Chapeau qui résume le fait : « Hier matin, un pêcheur de Kayar a ramené une tortue géante blessée dans ses filets et l’a confiée aux gardes du littoral. »",
+                  "Corps : « Vers 9 heures, Moussa Diop remontait ses filets quand il a aperçu l’animal, qui était blessé à une nageoire. Les gardes du littoral l’ont aussitôt pris en charge ; elle serait soignée dans les prochains jours. »"
+                ],
+                "conclusion": "Les six questions QQOQCP sont couvertes : qui, quoi, où, quand, comment, pourquoi, avec le conditionnel pour l’information non confirmée."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Objectivité et prudence",
+            "contenu": [
+              "L’information est **objective** quand elle rapporte les faits sans émotion ni jugement. On évite les adjectifs de valeur (« terrible », « merveilleux ») et les marques de la première personne. On cite ses sources (« selon les gardes du littoral ») et on distingue clairement ce qui est confirmé de ce qui est supposé.",
+              "Un fait est vérifiable (« la tortue pesait 80 kilos ») ; une opinion ne l’est pas (« cette tortue est magnifique »). Dans un article, l’opinion est réservée à l’éditorial."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Rédiger un compte rendu",
+        "introduction": [
+          "Le compte rendu rapporte fidèlement ce qui s’est dit, vu ou décidé lors d’une réunion, d’une visite ou d’une sortie pédagogique. Il sert à informer ceux qui n’étaient pas là et à garder une trace de l’événement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "L’en-tête et le plan du compte rendu",
+            "contenu": [
+              "Un compte rendu commence par un **en-tête** : nature de la réunion ou de la sortie, date et heure, lieu, noms et fonctions des participants, et ordre du jour. Le corps suit l’ordre réel du déroulement, point après point. La **conclusion** rappelle les décisions prises et les tâches confiées."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Écrire de façon fidèle et objective",
+            "contenu": [
+              "On écrit au **présent** ou au **passé composé** de façon cohérente, avec des verbes qui rapportent la parole : « le président a proposé », « les membres ont décidé », « il a été convenu ». On ne mélange pas son avis avec ce qui a été dit. On résume les échanges sans les recopier, et on conserve les chiffres exacts."
+            ],
+            "methode": {
+              "titre": "Rédiger un compte rendu en quatre temps",
+              "etapes": [
+                "Prendre des notes pendant la réunion ou la visite : dates, noms, chiffres, décisions.",
+                "Rédiger l’en-tête avec la date, le lieu, les participants et l’ordre du jour.",
+                "Résumer chaque point dans l’ordre du déroulement, avec des phrases courtes et neutres.",
+                "Conclure par les décisions prises et les tâches confiées, avec les noms et les dates."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Compte rendu d’une sortie pédagogique",
+            "contenu": [
+              "Pour une visite, par exemple celle de l’île de Gorée ou d’un marché de Kaolack, on précise le lieu, la date, le groupe, le programme heure par heure, ce que l’on a observé et ce que l’on a appris. On peut ajouter un court bilan : ce qui a été utile ou ce qu’il faudrait améliorer, en le distinguant des faits.",
+              "On peut aussi structurer le compte rendu avec des intertitres (« Le matin », « La visite », « Le bilan ») et des connecteurs de temps (d’abord, ensuite, enfin) qui rendent l’ordre des événements immédiatement lisible."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Analyser un fait divers avec le QQOQCP",
+        "enonce": "Lisez : « Hier matin à 9 h, un pêcheur de Kayar a ramené dans ses filets une tortue géante blessée. Il l’a aussitôt confiée aux gardes du littoral pour qu’elle soit soignée. » Relevez les réponses aux questions Qui, Quoi, Où, Quand, Comment, Pourquoi.",
+        "corrige_etapes": [
+          "Qui : un pêcheur de Kayar. Quoi : il a ramené une tortue géante blessée. Où : à Kayar, en mer puis sur la plage.",
+          "Quand : hier matin à 9 heures. Comment : dans ses filets.",
+          "Pourquoi : pour que la tortue soit soignée, c’est pourquoi il l’a confiée aux gardes du littoral."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Trouver un titre et un chapeau",
+        "enonce": "Pour le fait divers de l’exercice précédent, proposez un titre court au présent et un chapeau de deux lignes. Dites pourquoi le titre « Ce pêcheur courageux est un véritable héros ! » ne convient pas.",
+        "corrige_etapes": [
+          "Titre : « Une tortue géante sauvée à Kayar ». Chapeau : « Un pêcheur de Kayar a ramené hier matin dans ses filets une tortue blessée. Les gardes du littoral l’ont prise en charge pour la soigner. »",
+          "Le titre « courageux » et « véritable héros » ne convient pas : il exprime un jugement personnel, alors que l’information doit rester objective.",
+          "De plus, le titre est trop vague : il ne dit rien du fait principal (la tortue sauvée) et ne répond à aucune question QQOQCP."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Utiliser le conditionnel journalistique",
+        "enonce": "Réécrivez chaque phrase avec le conditionnel journalistique parce que l’information n’est pas confirmée. a) « Le feu part d’un court-circuit. » b) « Deux personnes sont blessées. » c) « Le marché ouvrira lundi. »",
+        "corrige_etapes": [
+          "a) « Le feu serait parti d’un court-circuit. » On passe au conditionnel passé parce que l’action est antérieure et non confirmée.",
+          "b) « Deux personnes seraient blessées. » L’état des victimes reste à confirmer.",
+          "c) « Le marché ouvrirait lundi. » Le conditionnel présent signale une annonce non encore officielle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Distinguer fait et opinion",
+        "enonce": "Dans chaque phrase, dites s’il s’agit d’un fait ou d’une opinion et proposez une version objective si nécessaire. a) « Le bac a quitté Saint-Louis à 7 h 30. » b) « La traversée a été horrible. » c) « Il y avait quarante passagers à bord. »",
+        "corrige_etapes": [
+          "a) Fait : l’heure de départ est vérifiable.",
+          "b) Opinion : « horrible » exprime un jugement. Version objective : « La traversée a duré deux heures et la mer était agitée. »",
+          "c) Fait : le nombre de passagers est un chiffre vérifiable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Mettre en ordre un article",
+        "enonce": "Voici quatre phrases mélangées : (1) « Les pompiers ont éteint le feu en une heure. » (2) « Un incendie s’est déclaré hier soir au marché de Thiès. » (3) « Selon les commerçants, le feu serait parti d’un étal de tissus. » (4) « Aucune victime n’est à déplorer. » Classez-les selon la pyramide inversée et justifiez.",
+        "corrige_etapes": [
+          "Ordre proposé : 2, 4, 1, 3.",
+          "La phrase 2 donne le fait principal (quoi, où, quand). La phrase 4 est une information capitale pour le lecteur : pas de victime.",
+          "La phrase 1 précise l’intervention des pompiers, et la phrase 3, la plus incertaine (conditionnel) et la plus détaillée, se place en dernier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un compte rendu de réunion",
+        "enonce": "Sujet : le club de lecture du collège s’est réuni le jeudi 12 octobre de 15 h à 16 h 30 en salle polyvalente, à Ziguinchor. Étaient présents : la professeure principale, le président du club Ibrahima, la secrétaire Awa et douze élèves. Ordre du jour : choix du prochain livre, organisation d’une exposition. Décisions : le livre choisi est un roman africain ; l’exposition aura lieu fin novembre. Rédigez le compte rendu en une quinzaine de lignes.",
+        "corrige_etapes": [
+          "En-tête attendu : « Compte rendu de la réunion du club de lecture, jeudi 12 octobre, de 15 h à 16 h 30, salle polyvalente, Ziguinchor. Présents : la professeure principale, Ibrahima (président), Awa (secrétaire) et douze élèves. Ordre du jour : 1) choix du livre ; 2) exposition. »",
+          "Corps : « Premier point : après discussion, les membres ont choisi un roman africain pour le prochain trimestre. Deuxième point : le club a décidé d’organiser une exposition à la fin du mois de novembre. » Les verbes rapportent la parole (« ont choisi », « a décidé ») sans jugement.",
+          "Conclusion : rappel des décisions (livre, exposition) avec les tâches confiées (par exemple, Awa prépare l’affiche). Le compte rendu est objectif, ordonné selon l’ordre du jour et contient la date, le lieu, les participants et les décisions."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie QQOQCP ?",
+        "options": [
+          "Qui, Quoi, Où, Quand, Comment, Pourquoi",
+          "Quel, Quelle, Où, Quand, Combien, Prix",
+          "Question, Quête, Ordre, Quartier",
+          "Quatre Quartiers de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont les six questions du journaliste."
+      },
+      {
+        "question": "Le chapeau d’un article est :",
+        "options": [
+          "la conclusion",
+          "le court résumé placé sous le titre",
+          "la signature",
+          "la photo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le chapeau résume l’essentiel."
+      },
+      {
+        "question": "Dans une pyramide inversée, l’essentiel se trouve :",
+        "options": [
+          "à la fin",
+          "au début",
+          "au milieu",
+          "nulle part"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’information principale est placée en premier."
+      },
+      {
+        "question": "Le conditionnel journalistique sert à :",
+        "options": [
+          "donner un ordre",
+          "signaler une information non confirmée",
+          "poser une question",
+          "décrire un lieu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il marque la prudence du journaliste."
+      },
+      {
+        "question": "Un titre de fait divers est généralement :",
+        "options": [
+          "très long et rempli de détails",
+          "court, précis et sans jugement",
+          "une question sans réponse",
+          "un proverbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le titre est court et exact."
+      },
+      {
+        "question": "Quel temps raconte les actions principales d’un fait divers ?",
+        "options": [
+          "le passé composé",
+          "le futur",
+          "l’impératif",
+          "le plus-que-parfait uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le passé composé exprime les actions principales."
+      },
+      {
+        "question": "Un compte rendu doit être :",
+        "options": [
+          "humoristique",
+          "objectif et fidèle",
+          "inventé",
+          "écrit à la première personne uniquement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il rapporte exactement ce qui a été dit ou décidé."
+      },
+      {
+        "question": "L’en-tête d’un compte rendu contient :",
+        "options": [
+          "la date, le lieu et les participants",
+          "une blague",
+          "un poème",
+          "rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Date, lieu, participants et ordre du jour ouvrent le compte rendu."
+      },
+      {
+        "question": "Quelle phrase est une opinion ?",
+        "options": [
+          "Le bac a quitté Saint-Louis à 7 h.",
+          "La traversée était magnifique.",
+          "Quarante passagers étaient à bord.",
+          "La mer était agitée."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le mot « magnifique » exprime un jugement."
+      },
+      {
+        "question": "« Les pompiers ont éteint le feu » répond surtout à :",
+        "options": [
+          "la question Qui et Quoi",
+          "la question Pourquoi seulement",
+          "aucune question",
+          "la question Combien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle précise qui a fait quoi."
+      },
+      {
+        "question": "À la fin d’un compte rendu, on rappelle :",
+        "options": [
+          "les décisions prises",
+          "ses souvenirs d’enfance",
+          "une devinette",
+          "le menu du repas"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conclusion résume les décisions et les tâches."
+      }
+    ],
+    "fiche_memo": [
+      "Un article comprend un titre, un chapeau et un corps organisé en pyramide inversée.",
+      "QQOQCP : Qui, Quoi, Où, Quand, Comment, Pourquoi ; ces six questions garantissent un article complet.",
+      "Fait divers : troisième personne, phrases courtes, passé composé pour les actions et imparfait pour les circonstances.",
+      "Le conditionnel journalistique signale une information non confirmée.",
+      "Information objective : des faits vérifiables, des sources citées, aucun jugement personnel.",
+      "Compte rendu : en-tête (date, lieu, participants, ordre du jour), déroulement fidèle, décisions finales."
+    ],
+    "lexique": [
+      {
+        "terme": "Fait divers",
+        "definition": "Article court qui raconte un événement réel, inattendu ou frappant."
+      },
+      {
+        "terme": "Chapeau",
+        "definition": "Court texte d’introduction placé entre le titre et le corps d’un article."
+      },
+      {
+        "terme": "Pyramide inversée",
+        "definition": "Organisation d’un article qui place l’essentiel en premier."
+      },
+      {
+        "terme": "QQOQCP",
+        "definition": "Sigle des six questions du journaliste : qui, quoi, où, quand, comment, pourquoi."
+      },
+      {
+        "terme": "Conditionnel journalistique",
+        "definition": "Emploi du conditionnel pour une information non confirmée."
+      },
+      {
+        "terme": "Objectivité",
+        "definition": "Qualité d’un texte qui rapporte les faits sans jugement personnel."
+      },
+      {
+        "terme": "Compte rendu",
+        "definition": "Texte qui rapporte fidèlement le déroulement d’une réunion, d’une visite ou d’un événement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un fait divers ?",
+        "back": "Un article court qui raconte un événement réel, inattendu ou frappant."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le chapeau ?",
+        "back": "Un court résumé de l’essentiel placé sous le titre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelles questions pose-t-on pour rédiger un article ?",
+        "back": "Qui, Quoi, Où, Quand, Comment, Pourquoi (QQOQCP)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Qu’est-ce que la pyramide inversée ?",
+        "back": "L’organisation de l’article de l’information la plus importante à la plus secondaire."
+      },
+      {
+        "tag": "Propriété",
+        "front": "À quoi sert le conditionnel journalistique ?",
+        "back": "À signaler une information non confirmée, par prudence."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que contient l’en-tête d’un compte rendu ?",
+        "back": "La nature de la réunion, la date, le lieu, les participants et l’ordre du jour."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Expression écrite",
+    "resume_court": "Informer en classe de quatrième : structure d’un article de presse (titre, chapeau, corps, pyramide inversée), règle du QQOQCP, rédaction d’un fait divers avec les temps adaptés et le conditionnel journalistique, et rédaction d’un compte rendu objectif de réunion ou de sortie.",
+    "schemas": [
+      {
+        "id": "4e-fr-04-pyramide",
+        "titre": "La pyramide inversée de l’article",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide inversée d'un article : titre et chapeau en haut avec l'essentiel, puis les détails, puis les informations secondaires\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">La pyramide inversée : l’essentiel d’abord, les détails ensuite</text>\n  <polygon points=\"40,44 400,44 340,92 100,92\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"100,92 340,92 300,150 140,150\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"140,150 300,150 270,208 170,208\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"170,208 270,208 220,260\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">\n    <text x=\"220\" y=\"72\">Titre et chapeau</text>\n    <text x=\"220\" y=\"126\">Qui ? Quoi ? Où ? Quand ?</text>\n    <text x=\"220\" y=\"184\">Comment ? Pourquoi ?</text>\n    <text x=\"220\" y=\"230\" font-size=\"11\">détails</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"68\" font-weight=\"700\">1. Titre et chapeau</text>\n    <text x=\"430\" y=\"86\">L’essentiel en deux ou trois lignes.</text>\n    <text x=\"430\" y=\"124\" font-weight=\"700\">2. Début du corps</text>\n    <text x=\"430\" y=\"142\">Les faits : qui, quoi, où, quand.</text>\n    <text x=\"430\" y=\"180\" font-weight=\"700\">3. Suite du corps</text>\n    <text x=\"430\" y=\"198\">Les causes et les circonstances.</text>\n    <text x=\"430\" y=\"236\" font-weight=\"700\">4. Fin de l’article</text>\n    <text x=\"430\" y=\"254\">Les précisions que l’on peut couper.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En haut, le titre et le chapeau donnent l’essentiel de l’information."
+          },
+          {
+            "num": 2,
+            "label": "Le début du corps répond aux questions qui, quoi, où, quand."
+          },
+          {
+            "num": 3,
+            "label": "Plus on descend, plus les détails sont secondaires et peuvent être coupés."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

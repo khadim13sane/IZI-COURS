@@ -1,0 +1,524 @@
+{
+  "id": "4eme-fr-03-poesie",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "La poésie : lire, dire et écrire un poème",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Compter les syllabes d’un vers en appliquant la règle du e muet et nommer le mètre.",
+    "Identifier le type de strophe et la disposition des rimes (plates, croisées, embrassées).",
+    "Repérer les jeux sonores (allitération, assonance) et les images (comparaison, métaphore).",
+    "Reconnaître le vers libre et dire ou écrire un court poème."
+  ],
+  "prerequis": [
+    "Identifier un vers, une strophe et une rime.",
+    "Reconnaître une comparaison dans une phrase.",
+    "Distinguer voyelles et consonnes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un groupe de quatre vers s’appelle :",
+      "options": [
+        "un tercet",
+        "un quatrain",
+        "un distique",
+        "un sizain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quatre vers forment un quatrain."
+    },
+    {
+      "question": "Deux mots riment quand ils ont :",
+      "options": [
+        "le même sens",
+        "le même son final",
+        "la même longueur",
+        "la même initiale"
+      ],
+      "correctIndex": 1,
+      "explanation": "La rime est la répétition d’un même son à la fin des vers."
+    },
+    {
+      "question": "« Pâle comme la lune » est :",
+      "options": [
+        "une comparaison",
+        "une rime",
+        "un quatrain",
+        "une chute"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mot « comme » introduit la comparaison."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le vers, la strophe et les syllabes",
+      "introduction": [
+        "Le poème se reconnaît d’abord à sa forme : il est écrit en lignes courtes, les vers, qui se regroupent en strophes. Cette forme est faite pour être entendue. Pour la mesurer, on compte les syllabes, comme un griot compte le rythme de la kora avant de chanter."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Vers et strophes",
+          "contenu": [
+            "Un **vers** est une ligne de poème, qui commence par une majuscule dans la poésie classique. Plusieurs vers forment une **strophe**, séparée de la suivante par un blanc. On nomme les strophes d’après leur nombre de vers : le **distique** (2), le **tercet** (3), le **quatrain** (4), le **quintil** (5), le **sizain** (6).",
+            "Le poème peut être régulier (même nombre de vers dans chaque strophe, mêmes rimes) ou libre. La disposition sur la page fait déjà partie du sens.",
+            "Un poème a aussi un **titre**, un **thème** (la mer, l’exil, l’amour du pays) et un **registre** : lyrique quand il exprime des sentiments, épique quand il chante des exploits, satirique quand il se moque. On lit le poème en cherchant d’abord ce qu’il dit, puis comment il le dit."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Compter les syllabes et le e muet",
+          "contenu": [
+            "Dans un poème, on compte les **syllabes prononcées**. Le « e » muet obéit à trois règles : à la fin d’un mot devant une consonne, il se prononce et il compte (« plage déserte » : pla-ge dé-ser-te) ; devant une voyelle ou un « h » muet, il disparaît (« souffle encore » se lit souf-flen-co-re) ; à la fin du vers, il ne compte jamais.",
+            "Pour vérifier un décompte, on lit le vers à voix haute en frappant une syllabe à chaque frappe : le total doit correspondre au mètre attendu."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compter les syllabes d’un vers",
+              "enonce": "Combien de syllabes compte le vers : « La brise du matin caresse le rivage » ?",
+              "etapes": [
+                "On découpe en syllabes prononcées : La (1) bri (2) se (3) du (4) ma (5) tin (6) ca (7) res (8) se (9) le (10) ri (11) va (12) ge.",
+                "Les « e » de « brise » et « caresse » sont suivis d’une consonne : ils se prononcent et comptent.",
+                "Le « e » final de « rivage » est en fin de vers : il ne compte pas."
+              ],
+              "conclusion": "Le vers compte 12 syllabes : c’est un alexandrin."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les mètres usuels",
+          "contenu": [
+            "Le **mètre** est le nombre de syllabes du vers. Les plus courants sont l’**octosyllabe** (8 syllabes), le **décasyllabe** (10) et l’**alexandrin** (12). L’alexandrin se coupe en deux hémistiches de six syllabes par une **césure**, comme on le voit sur le schéma."
+          ],
+          "attention": "Méthode et pièges fréquents : comptez toujours à voix haute, syllabe après syllabe, en frappant dans les mains. N’additionnez pas les lettres, mais les sons prononcés. Rappelez-vous que le « e » muet de la dernière syllabe du vers ne compte pas, mais qu’un « e » devant une consonne compte à l’intérieur du vers.",
+          "tableau": {
+            "titre": "Les mètres usuels",
+            "headers": [
+              "Vers",
+              "Nombre de syllabes",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Octosyllabe",
+                "8",
+                "La mer chante sur le grand sable"
+              ],
+              [
+                "Décasyllabe",
+                "10",
+                "Le pêcheur lance son filet sur l’eau"
+              ],
+              [
+                "Alexandrin",
+                "12",
+                "Le vent souffle encore sur la plage déserte"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-03-alexandrin"
+      ]
+    },
+    {
+      "titre": "Rimes et musicalité",
+      "introduction": [
+        "Dans un poème, le sens passe aussi par le son. Les rimes, les répétitions de voyelles ou de consonnes et le rythme du vers créent une musique que l’on entend à la lecture à voix haute."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les dispositions de rimes",
+          "contenu": [
+            "Une **rime** est la répétition d’un même son à la fin de deux vers. On désigne chaque son par une lettre pour obtenir le **schéma de rimes**. Dans le quatrain « Le baobab veille sur le village / Les enfants chantent sous le ciel bleu / La lune éclaire le vieux rivage / Et le tam-tam bat un rythme joyeux », les vers 1 et 3 riment (village, rivage) et les vers 2 et 4 riment (bleu, joyeux) : le schéma est ABAB."
+          ],
+          "tableau": {
+            "titre": "Les dispositions de rimes",
+            "headers": [
+              "Disposition",
+              "Schéma",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Rimes plates (suivies)",
+                "AABB",
+                "Rythme régulier, souvent narratif"
+              ],
+              [
+                "Rimes croisées",
+                "ABAB",
+                "Alternance souple et chantante"
+              ],
+              [
+                "Rimes embrassées",
+                "ABBA",
+                "Effet d’enveloppement, comme une berceuse"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Allitération et assonance",
+          "contenu": [
+            "L’**allitération** est la répétition d’un même son consonne : « Le vent vif siffle sur les sables silencieux » répète le son [s] et imite le souffle. L’**assonance** est la répétition d’un même son voyelle : « Le vent dans le sable chante » répète le son [ɑ̃] (vent, dans, chante) et crée une résonance douce.",
+            "Ces jeux sonores ne sont jamais gratuits : ils imitent un bruit (le vent, la vague), créent une ambiance ou donnent du poids à une idée.",
+            "Pour les analyser, on relève le son répété, on le compte, puis on dit ce qu’il suggère. Trois [s] dans un vers évoquent un souffle ; plusieurs [r] ou [t] évoquent un roulement ou un choc, comme le tam-tam qui bat à Joal un soir de fête."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Le rythme et la lecture à voix haute",
+          "contenu": [
+            "Pour **dire** un poème, on respecte la ponctuation, on marque la césure dans l’alexandrin et on prononce les « e » qui comptent. Le rythme change selon la longueur des phrases : un vers qui se termine par une phrase courte sonne comme une affirmation ; une phrase qui déborde sur le vers suivant (l’**enjambement**) crée une impression de mouvement."
+          ],
+          "methode": {
+            "titre": "Préparer la lecture expressive d’un poème",
+            "etapes": [
+              "Lire le poème en silence pour en comprendre le sens et le ton.",
+              "Repérer les vers, les rimes et les passages à mettre en valeur.",
+              "Marquer les pauses (ponctuation, césure) et les mots à accentuer.",
+              "S’entraîner à voix haute en faisant entendre le rythme et les sonorités."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Vers libre, images et poésie sénégalaise",
+      "introduction": [
+        "Tous les poèmes n’obéissent pas à un mètre ni à des rimes. Au XXe siècle, de nombreux poètes d’Afrique, dont le Sénégalais Léopold Sédar Senghor, ont choisi le vers libre pour que le poème suive le rythme de la voix et du tam-tam."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le vers libre et ses répétitions",
+          "contenu": [
+            "Le **vers libre** n’a ni mètre ni schéma de rimes imposé. Il garde pourtant un rythme fort grâce à des procédés comme l’**anaphore** (la répétition d’un même mot en début de vers), le refrain, les parallélismes et les répétitions de sons. À la lecture, on entend un chant plus qu’un calcul de syllabes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les images poétiques",
+          "contenu": [
+            "Le poète dit le monde avec des **images**. La **comparaison** relie deux éléments par un mot comme « comme » ou « semblable à » : « La lune est ronde comme un plat de riz. » La **métaphore** les identifie sans mot de comparaison : « La lune, plat de riz du ciel. » On cherche ce que l’image fait voir ou sentir : la forme, la couleur, le mouvement, une émotion.",
+            "Les poètes sénégalais, comme Senghor, Birago Diop ou David Diop, puisent leurs images dans la nature africaine, les ancêtres, la mer et la mémoire du pays."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Écrire un court poème",
+          "contenu": [
+            "Pour écrire un poème, on choisit un thème précis (la mer à Saly, le marché de Sandaga), on dresse la liste des images et des sons que l’on veut utiliser, puis on rédige quatre à six vers. On peut choisir un poème régulier (rimes ABAB, vers de 8 syllabes) ou libre (anaphore, comparaison). On relit à voix haute pour corriger le rythme."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compter les syllabes",
+      "enonce": "Comptez les syllabes de chaque vers et nommez le mètre. a) « La mer chante sur le grand sable » b) « Le vent souffle encore sur la plage déserte »",
+      "corrige_etapes": [
+        "a) La (1) mer (2) chan (3) te (4) sur (5) le (6) grand (7) sa (8) ble : le « e » de « chante » compte devant « sur », celui de « le » compte devant « grand », le « e » de « sable » est final et ne compte pas. Total : 8 syllabes, c’est un octosyllabe.",
+        "b) Le (1) vent (2) souf (3) flen (4) co (5) re (6) sur (7) la (8) pla (9) ge (10) dé (11) ser (12) te : le « e » de « souffle » s’élide devant « encore », le « e » de « plage » compte devant « déserte », celui de « déserte » est final. Total : 12 syllabes, c’est un alexandrin."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Identifier les rimes",
+      "enonce": "Donnez le schéma des rimes de chaque série de vers (dernier mot de chacun) et nommez la disposition. a) soir / calme / palme / espoir b) mer / terre / lumière / pierre c) nuit / jour / bruit / amour",
+      "corrige_etapes": [
+        "a) soir (A), calme (B), palme (B), espoir (A) : schéma ABBA, rimes embrassées.",
+        "b) mer (A), terre (A), lumière (B), pierre (B) : « mer » et « terre » riment ensemble, « lumière » et « pierre » aussi ; schéma AABB, rimes plates.",
+        "c) nuit (A), jour (B), bruit (A), amour (B) : schéma ABAB, rimes croisées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Repérer allitération et assonance",
+      "enonce": "Pour chaque vers, indiquez s’il contient une allitération ou une assonance et précisez le son répété. a) « Le vent vif siffle sur les sables silencieux. » b) « Le vent dans le sable chante. » c) « Pour qui sont ces serpents qui sifflent sur vos têtes ? »",
+      "corrige_etapes": [
+        "a) Allitération en [s] (siffle, sur, sables, silencieux) et en [v] (vent, vif) : répétition de consonnes qui imite le souffle du vent.",
+        "b) Assonance en [ɑ̃] (vent, dans, chante) : répétition d’une voyelle qui crée une résonance douce.",
+        "c) Allitération en [s] (serpents, sifflent) : le son imite le sifflement des serpents."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser un quatrain",
+      "enonce": "Voici un quatrain : « Le baobab veille sur le village / Les enfants chantent sous le ciel bleu / La lune éclaire le vieux rivage / Et le tam-tam bat un rythme joyeux. » 1) Donnez le schéma de rimes. 2) Relevez une personnification. 3) Quelle ambiance le poème crée-t-il ?",
+      "corrige_etapes": [
+        "1) Vers 1 et 3 : village / rivage ; vers 2 et 4 : bleu / joyeux. Le schéma est ABAB : rimes croisées.",
+        "2) « Le baobab veille » : l’arbre agit comme un gardien, c’est une personnification.",
+        "3) Le poème crée une ambiance paisible et joyeuse, celle d’un soir au village, grâce au chant des enfants, à la lune et au tam-tam."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Transformer une comparaison en métaphore",
+      "enonce": "Transformez en métaphore chaque comparaison, puis dites ce que l’image fait voir. a) « La lune est ronde comme un plat de riz. » b) « Les vagues, comme des chevaux blancs, courent vers la plage. »",
+      "corrige_etapes": [
+        "a) Métaphore : « La lune est un plat de riz posé sur le ciel. » L’image fait voir la forme ronde et pleine de la lune et évoque un repas partagé.",
+        "b) Métaphore : « Les chevaux blancs des vagues courent vers la plage. » L’image fait voir l’écume blanche et la vitesse du mouvement.",
+        "Dans les deux cas on supprime « comme » : l’élément comparé devient directement l’image, ce qui rend le style plus condensé et plus frappant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un poème sur la mer",
+      "enonce": "Sujet d’écriture : rédigez un poème de quatre vers sur la mer à Saly ou à Joal. Contraintes : 1) rimes croisées ABAB ; 2) une allitération ; 3) une comparaison ou une métaphore. Ensuite, soulignez les rimes et indiquez le procédé utilisé.",
+      "corrige_etapes": [
+        "Proposition : « La mer chante sur la plage (A) / Le vent vif souffle sur le sable (B) / Les vagues, chevaux sans bagage (A) / Rient d’un rire interminable (B). »",
+        "Vérification des rimes : plage / bagage en A (même son /aʒ/), sable / interminable en B (même son /abl/) ; le schéma est ABAB.",
+        "Procédés : allitération en [v] (vent vif, vagues) ; métaphore « vagues, chevaux sans bagage » qui assimile les vagues à des chevaux libres. Tout poème respectant les trois consignes avec des justifications claires est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien de syllabes compte un alexandrin ?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’alexandrin est un vers de douze syllabes."
+    },
+    {
+      "question": "Un octosyllabe compte :",
+      "options": [
+        "6 syllabes",
+        "8 syllabes",
+        "10 syllabes",
+        "12 syllabes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Octo signifie huit."
+    },
+    {
+      "question": "Un quatrain est une strophe de :",
+      "options": [
+        "2 vers",
+        "3 vers",
+        "4 vers",
+        "6 vers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Quatre vers forment un quatrain."
+    },
+    {
+      "question": "Quel schéma correspond aux rimes embrassées ?",
+      "options": [
+        "AABB",
+        "ABAB",
+        "ABBA",
+        "AAAA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les rimes A entourent les rimes B."
+    },
+    {
+      "question": "Quel schéma correspond aux rimes croisées ?",
+      "options": [
+        "AABB",
+        "ABAB",
+        "ABBA",
+        "ABCD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les rimes alternent : A, B, A, B."
+    },
+    {
+      "question": "La répétition d’un même son consonne s’appelle :",
+      "options": [
+        "une assonance",
+        "une allitération",
+        "une anaphore",
+        "une strophe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Allitération : consonnes ; assonance : voyelles."
+    },
+    {
+      "question": "Le « e » muet à la fin du vers :",
+      "options": [
+        "compte toujours",
+        "ne compte pas",
+        "compte seulement devant une voyelle",
+        "est supprimé du poème"
+      ],
+      "correctIndex": 1,
+      "explanation": "À la fin du vers, le e muet ne se compte pas."
+    },
+    {
+      "question": "Le vers libre est un vers sans :",
+      "options": [
+        "sens",
+        "mètre ni schéma de rimes imposés",
+        "mots",
+        "ponctuation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il ne suit pas de règle de mètre ni de rime fixe."
+    },
+    {
+      "question": "« Les vagues, chevaux blancs » est :",
+      "options": [
+        "une métaphore",
+        "une comparaison avec « comme »",
+        "une rime",
+        "un quatrain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aucun mot de comparaison : c’est une métaphore."
+    },
+    {
+      "question": "La répétition d’un même mot en début de vers s’appelle :",
+      "options": [
+        "l’anaphore",
+        "la césure",
+        "la strophe",
+        "la chute"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’anaphore est une répétition en début de vers."
+    },
+    {
+      "question": "Léopold Sédar Senghor est :",
+      "options": [
+        "un poète sénégalais",
+        "un navigateur portugais",
+        "un peintre belge",
+        "un roi du Cayor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Senghor est un poète sénégalais du XXe siècle."
+    }
+  ],
+  "fiche_memo": [
+    "Vers et strophes : distique (2), tercet (3), quatrain (4), quintil (5), sizain (6).",
+    "Mètres : octosyllabe (8), décasyllabe (10), alexandrin (12 avec césure après la 6e).",
+    "Règle du e muet : il compte devant une consonne, il disparaît devant une voyelle, il ne compte jamais en fin de vers.",
+    "Rimes : plates (AABB), croisées (ABAB), embrassées (ABBA).",
+    "Allitération : répétition de consonnes ; assonance : répétition de voyelles.",
+    "Vers libre : pas de mètre ni de rimes imposés, mais anaphores, images et rythme de la voix."
+  ],
+  "lexique": [
+    {
+      "terme": "Vers",
+      "definition": "Ligne d’un poème."
+    },
+    {
+      "terme": "Strophe",
+      "definition": "Groupe de vers séparé des autres par un blanc."
+    },
+    {
+      "terme": "Alexandrin",
+      "definition": "Vers de douze syllabes, coupé par une césure après la sixième."
+    },
+    {
+      "terme": "Césure",
+      "definition": "Pause à l’intérieur du vers, après la sixième syllabe dans l’alexandrin."
+    },
+    {
+      "terme": "Rime",
+      "definition": "Répétition d’un même son à la fin de deux vers."
+    },
+    {
+      "terme": "Allitération",
+      "definition": "Répétition d’un même son consonne dans un vers."
+    },
+    {
+      "terme": "Assonance",
+      "definition": "Répétition d’un même son voyelle dans un vers."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Comment compter les syllabes d’un vers ?",
+      "back": "On compte les sons prononcés à voix haute ; le e muet compte devant une consonne, disparaît devant une voyelle et ne compte pas en fin de vers."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont l’octosyllabe, le décasyllabe et l’alexandrin ?",
+      "back": "Des vers de 8, 10 et 12 syllabes."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels sont les trois schémas de rimes ?",
+      "back": "Plates AABB, croisées ABAB, embrassées ABBA."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence entre allitération et assonance ?",
+      "back": "L’allitération répète une consonne, l’assonance répète une voyelle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un vers libre ?",
+      "back": "Un vers sans mètre ni schéma de rimes imposé, rythmé par les répétitions et les images."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment passer d’une comparaison à une métaphore ?",
+      "back": "On supprime le mot de comparaison : « la lune est comme un plat » devient « la lune, plat de riz du ciel »."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture",
+  "resume_court": "La poésie en classe de quatrième : vers, strophes et décompte des syllabes avec la règle du e muet, mètres (octosyllabe, décasyllabe, alexandrin), rimes plates, croisées et embrassées, allitération et assonance, vers libre et poésie sénégalaise, images poétiques, dire et écrire un poème.",
+  "schemas": [
+    {
+      "id": "4e-fr-03-alexandrin",
+      "titre": "Décompte d’un alexandrin et césure",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Décompte des douze syllabes d'un alexandrin avec la césure après la sixième syllabe et le e muet final qui ne compte pas\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Un alexandrin : douze syllabes et une césure au milieu</text>\n  <text x=\"360\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">« Le vent souffle encore sur la plage déserte »</text>\n  <rect x=\"30\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"55\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">Le</text>\n  <text x=\"55\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">1</text>\n  <rect x=\"84\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"109\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">vent</text>\n  <text x=\"109\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">2</text>\n  <rect x=\"138\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"163\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">souf</text>\n  <text x=\"163\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">3</text>\n  <rect x=\"192\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"217\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">flen</text>\n  <text x=\"217\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">4</text>\n  <rect x=\"246\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"271\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">co</text>\n  <text x=\"271\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">5</text>\n  <rect x=\"300\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"325\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">re</text>\n  <text x=\"325\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">6</text>\n  <rect x=\"354\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"379\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">sur</text>\n  <text x=\"379\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">7</text>\n  <rect x=\"408\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"433\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">la</text>\n  <text x=\"433\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">8</text>\n  <rect x=\"462\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"487\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">pla</text>\n  <text x=\"487\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">9</text>\n  <rect x=\"516\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"541\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">ge</text>\n  <text x=\"541\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">10</text>\n  <rect x=\"570\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"595\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">dé</text>\n  <text x=\"595\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">11</text>\n  <rect x=\"624\" y=\"110\" width=\"50\" height=\"46\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"649\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0F172A\">ser</text>\n  <text x=\"649\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">12</text>\n  <rect x=\"678\" y=\"110\" width=\"30\" height=\"46\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n  <text x=\"693\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" fill=\"#64748B\">te</text>\n  <line x1=\"354\" y1=\"92\" x2=\"354\" y2=\"196\" stroke=\"#E85D3F\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n  <text x=\"354\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">césure</text>\n  <text x=\"192\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">1er hémistiche : 6 syllabes</text>\n  <text x=\"516\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">2e hémistiche : 6 syllabes</text>\n  <text x=\"693\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#64748B\">e muet</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">« souffle encore » se lit souf-flen-co-re : le e de « souffle » disparaît devant la voyelle de « encore ».</text>\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Le e final de « déserte » ne compte pas en fin de vers.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les douze syllabes prononcées sont numérotées ; le « e » final de « déserte » n’est pas compté."
+        },
+        {
+          "num": 2,
+          "label": "La césure sépare le vers en deux hémistiches de six syllabes."
+        },
+        {
+          "num": 3,
+          "label": "Le « e » de « souffle » s’élide devant la voyelle de « encore » : on lit souf-flen-co-re."
+        }
+      ]
+    }
+  ]
+}

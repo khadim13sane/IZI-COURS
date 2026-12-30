@@ -1,0 +1,503 @@
+{
+  "id": "4eme-fr-02-roman-oeuvre-integrale",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Le roman : lire une œuvre intégrale",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Décrire la construction d’un roman : chapitres, intrigue principale et secondaires, personnages principaux et secondaires.",
+    "Distinguer l’auteur, le narrateur et le personnage, puis identifier le point de vue omniscient, interne ou externe.",
+    "Analyser le portrait d’un personnage et son évolution.",
+    "Tenir une fiche de lecture et en tirer les grands thèmes d’une œuvre intégrale."
+  ],
+  "prerequis": [
+    "La différence entre auteur et narrateur.",
+    "Le schéma narratif.",
+    "Les types de phrases et les temps du récit."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui est le narrateur d’un roman ?",
+      "options": [
+        "la personne qui a imprimé le livre",
+        "la voix qui raconte l’histoire dans le livre",
+        "le lecteur",
+        "le héros obligatoirement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le narrateur est la voix créée par l’auteur pour raconter."
+    },
+    {
+      "question": "Un roman est le plus souvent :",
+      "options": [
+        "un récit long divisé en chapitres",
+        "un poème de quatre vers",
+        "un dialogue de théâtre",
+        "un article de journal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le roman est un récit en prose assez long, organisé en chapitres."
+    },
+    {
+      "question": "Quelle phrase est écrite à la première personne ?",
+      "options": [
+        "Il ouvrit la porte.",
+        "J’ouvris la porte.",
+        "Ils ouvrirent la porte.",
+        "Ouvre la porte !"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « je » est la marque de la première personne."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le roman et sa construction",
+      "introduction": [
+        "Quand on lit un roman, on entre dans un monde qui dure plusieurs jours, plusieurs semaines parfois. Contrairement à la nouvelle, il prend le temps de développer des personnages, des lieux et plusieurs histoires qui se croisent. Pour ne pas se perdre, il faut savoir comment il est construit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un récit long en prose",
+          "contenu": [
+            "Le **roman** est un récit de fiction en prose, long, généralement découpé en **chapitres**. Il raconte une **intrigue principale**, qui occupe tout le livre, et souvent des **intrigues secondaires**, qui enrichissent l’histoire sans en être le centre. Il couvre une durée variable : une journée, quelques mois ou la vie entière d’un personnage.",
+            "Contrairement à la nouvelle, qui isole un moment, le roman montre une **évolution** : le héros change, ses relations se transforment, la situation finale n’est plus la situation du début."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les personnages du roman",
+          "contenu": [
+            "Le **personnage principal** (le héros) porte l’intrigue : on suit ses désirs, ses obstacles et ses choix. Les **personnages secondaires** l’aident ou s’opposent à lui, et font avancer l’action. On les repère par leur nom, leurs paroles, leurs actions et le regard que les autres portent sur eux.",
+            "Un personnage se définit par son **portrait physique** (apparence, vêtements), son **portrait moral** (qualités, défauts, valeurs) et son **rôle** dans l’histoire. Dans un roman africain, la famille, le village et les anciens jouent souvent un rôle aussi important que le héros lui-même."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les romans africains d’œuvre intégrale",
+          "contenu": [
+            "Au programme de la quatrième, on lit une **œuvre intégrale** : un livre entier, lu chapitre après chapitre. Les romans africains de langue française comme « L’Enfant noir » de Camara Laye, qui raconte l’enfance d’un garçon et son départ pour la ville, ou « Sous l’orage » de Seydou Badian, qui oppose tradition et modernité autour d’une jeune fille et de sa famille, sont souvent choisis.",
+            "Lire une œuvre intégrale, c’est lire régulièrement, noter ce que l’on comprend et se préparer à en parler en classe, à l’oral comme à l’écrit."
+          ],
+          "attention": "Méthode et pièges fréquents : ne résumez pas un roman en recopiant des phrases du texte ; reformulez avec vos mots. Ne confondez pas l’histoire (ce qui arrive aux personnages) avec le récit (la façon dont le narrateur la raconte) : l’ordre des chapitres n’est pas toujours l’ordre chronologique des faits."
+        }
+      ]
+    },
+    {
+      "titre": "Auteur, narrateur et points de vue",
+      "introduction": [
+        "Raconter, c’est toujours choisir qui parle et ce qu’il sait. Le même événement ne se lit pas de la même façon selon qu’il est raconté par un témoin, par le héros ou par un narrateur qui connaît tout."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ne pas confondre auteur et narrateur",
+          "contenu": [
+            "L’**auteur** est la personne réelle qui écrit le livre. Le **narrateur** est la voix qui raconte l’histoire dans le livre ; l’auteur l’invente. Même quand le récit est à la première personne et ressemble à une confidence, il faut dire « le narrateur » et non « l’auteur ».",
+            "Le narrateur peut être **un personnage de l’histoire** (récit à la première personne, « je ») ou **extérieur** à l’histoire (récit à la troisième personne, « il », « elle »)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les trois points de vue",
+          "contenu": [
+            "Le **point de vue** (ou focalisation) décrit ce que le narrateur sait et montre. Il peut être **omniscient** quand il connaît les pensées de tous, **interne** quand il se limite à ce que perçoit un personnage, et **externe** quand il décrit seulement de dehors les gestes et les paroles."
+          ],
+          "tableau": {
+            "titre": "Reconnaître le point de vue",
+            "headers": [
+              "Point de vue",
+              "Ce que sait le narrateur",
+              "Indice dans le texte"
+            ],
+            "rows": [
+              [
+                "Omniscient",
+                "Tout : pensées de plusieurs personnages, passé et avenir",
+                "Phrases comme « Il ignorait que... » ou « Elle ne savait pas encore »"
+              ],
+              [
+                "Interne",
+                "Seulement ce que perçoit et pense un personnage",
+                "Verbes de perception et de pensée (voir, sentir, croire), souvent « je »"
+              ],
+              [
+                "Externe",
+                "Seulement ce que voit un observateur",
+                "Description neutre des gestes et des paroles, aucune pensée"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Identifier le point de vue",
+              "enonce": "Quel est le point de vue dans : « Moussa ne savait pas que son frère arrivait le soir même, mais Fatou, elle, préparait déjà le repas en souriant » ?",
+              "etapes": [
+                "Le narrateur sait ce que Moussa ne sait pas (« ne savait pas que »).",
+                "Il connaît aussi l’intention de Fatou, qui prépare le repas en souriant.",
+                "Il est donc dans la tête de plusieurs personnages à la fois."
+              ],
+              "conclusion": "Point de vue omniscient."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Pourquoi changer de point de vue ?",
+          "contenu": [
+            "Le point de vue **omniscient** donne une vue d’ensemble et permet d’expliquer les motivations de chacun. Le point de vue **interne** crée de la proximité, du suspense et de l’émotion, car on découvre les événements en même temps que le personnage. Le point de vue **externe** crée du mystère : on voit ce que font les personnages sans savoir pourquoi.",
+            "Un roman peut combiner plusieurs points de vue selon les chapitres. Identifier le point de vue d’un passage aide à comprendre l’effet que l’auteur recherche."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-02-points-de-vue"
+      ]
+    },
+    {
+      "titre": "Étudier une œuvre intégrale",
+      "introduction": [
+        "Une œuvre intégrale se lit sur plusieurs semaines. Pour ne rien oublier, on garde une trace de sa lecture : fiche, résumé par chapitre, citations, thèmes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Lire un portrait de personnage",
+          "contenu": [
+            "Pour étudier un portrait, on relève d’abord le **physique** (corps, visage, vêtements), puis le **moral** (caractère, qualités, défauts), puis ce que le portrait révèle : un statut social, une origine, un rôle. On repère les adjectifs, les comparaisons et les verbes d’action qui construisent l’image du personnage."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La fiche de lecture",
+          "contenu": [
+            "La **fiche de lecture** rassemble les informations essentielles : titre, auteur, date de parution, genre et époque ; la liste des personnages avec leurs relations ; le résumé de l’intrigue, chapitre par chapitre ; les lieux et les moments importants ; les thèmes ; quelques citations marquantes avec le numéro de page ; enfin votre avis personnel argumenté."
+          ],
+          "methode": {
+            "titre": "Construire sa fiche de lecture",
+            "etapes": [
+              "Noter les informations du livre : titre, auteur, date, genre.",
+              "Établir au fur et à mesure la liste des personnages et les liens entre eux.",
+              "Résumer chaque chapitre en deux ou trois phrases avec ses propres mots.",
+              "Relever les thèmes et copier deux ou trois citations avec leur page.",
+              "Terminer par un avis personnel justifié : ce que l’on a aimé ou non, et pourquoi."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Dégager les grands thèmes",
+          "contenu": [
+            "Un **thème** est une grande idée qui traverse le livre. Dans le roman africain, on rencontre souvent la **tradition** face à la **modernité**, l’**éducation** et le passage à l’âge adulte, l’**exil** et le retour, la **famille** et la solidarité, la **justice**. Pour trouver un thème, on cherche ce qui revient dans plusieurs chapitres : un conflit, un objet, une valeur.",
+            "Un thème n’est pas un résumé : « le conflit entre la parole des anciens et les choix d’une jeune génération à Dakar » est une idée, alors que « le héros part en ville » est un simple événement."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identifier le point de vue",
+      "enonce": "Indiquez le point de vue (omniscient, interne ou externe) de chaque extrait et justifiez. 1) « Ibrahima poussa la porte du magasin, regarda les étagères vides et se tut. » 2) « Je sentais la poussière me piquer la gorge et je me demandais pourquoi personne ne répondait. » 3) « Aïssatou ignorait que son père avait déjà vendu la barque, et lui-même redoutait sa réaction. »",
+      "corrige_etapes": [
+        "1) Externe : le narrateur décrit seulement des gestes visibles (pousser, regarder, se taire), sans donner de pensée.",
+        "2) Interne : le « je » rapporte ses sensations (« je sentais ») et ses questions (« je me demandais »).",
+        "3) Omniscient : le narrateur connaît ce qu’Aïssatou ignore et la crainte de son père, donc plusieurs consciences à la fois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distinguer auteur et narrateur",
+      "enonce": "Dans un roman, le récit commence ainsi : « Je m’appelle Cheikh et j’ai grandi à Rufisque, près de la mer. » L’auteur du livre est une romancière née à Dakar. Répondez : 1) Qui est « je » ? 2) Peut-on dire que la romancière raconte sa propre vie ? 3) Le narrateur est-il un personnage de l’histoire ?",
+      "corrige_etapes": [
+        "1) « Je » est le narrateur, un personnage nommé Cheikh créé par l’auteur.",
+        "2) Non, on ne peut pas l’affirmer : l’auteur est la romancière, personne réelle, et Cheikh est un personnage de fiction, sauf si le livre est une autobiographie annoncée comme telle.",
+        "3) Oui, le narrateur est un personnage de l’histoire puisqu’il raconte à la première personne ce qu’il a vécu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Structurer une fiche de lecture",
+      "enonce": "Citez cinq rubriques indispensables d’une fiche de lecture sur un roman et dites ce que l’on écrit dans chacune.",
+      "corrige_etapes": [
+        "1) Présentation : titre, auteur, date de parution, genre.",
+        "2) Personnages : principaux et secondaires, avec leurs liens (famille, amitié, conflit).",
+        "3) Résumé : l’intrigue chapitre par chapitre, avec ses propres mots.",
+        "4) Thèmes et citations : grandes idées du livre et passages marquants avec leur page.",
+        "5) Avis personnel : ce que l’on a aimé ou non, avec une justification."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser un portrait",
+      "enonce": "Lisez : « Le vieux Samba, maigre et voûté, serrait contre lui un boubou rapiécé. Son regard doux s’animait dès qu’on lui demandait un conseil, et tout le quartier de Médina venait s’asseoir sous son arbre. » 1) Relevez le portrait physique. 2) Relevez le portrait moral. 3) Quel rôle Samba semble-t-il jouer dans le quartier ?",
+      "corrige_etapes": [
+        "1) Portrait physique : « maigre et voûté », un « boubou rapiécé » (apparence et vêtement modestes).",
+        "2) Portrait moral : « regard doux » et le fait de donner des conseils révèlent la bienveillance et la sagesse.",
+        "3) Samba joue un rôle de conseiller respecté : « tout le quartier de Médina venait s’asseoir sous son arbre ». Il est un personnage secondaire qui incarne la sagesse des anciens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Changer de point de vue",
+      "enonce": "Réécrivez en point de vue interne (à la première personne, du point de vue de Fatou) cette phrase au point de vue externe : « Fatou serra la lettre, regarda la porte et sortit sans un mot. » Ajoutez une pensée ou une sensation. Dites ensuite ce qui change pour le lecteur.",
+      "corrige_etapes": [
+        "Proposition : « Je serrai la lettre contre moi, mon cœur battait fort ; je regardai la porte et je sortis sans dire un mot. »",
+        "On a ajouté une sensation (« mon cœur battait fort ») et on est passé de « Fatou » à « je ».",
+        "Ce qui change pour le lecteur : en externe, il observe de dehors et ignore ce que Fatou ressent ; en interne, il partage ses émotions et comprend mieux sa réaction."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter une œuvre lue",
+      "enonce": "Sujet : vous venez de lire un roman africain étudié en classe. Rédigez une présentation de dix lignes pour vos camarades. Elle doit comporter : 1) le titre, l’auteur et le genre ; 2) un résumé de l’intrigue en trois phrases sans en dévoiler la fin ; 3) le personnage principal et un trait de son caractère ; 4) un thème principal avec une justification ; 5) votre avis argumenté.",
+      "corrige_etapes": [
+        "Structure attendue : une phrase de présentation (titre, auteur, genre roman), puis un résumé en trois phrases au présent, qui annonce le héros, l’élément qui bouleverse sa vie et l’obstacle, sans révéler le dénouement.",
+        "Le personnage principal est décrit par un trait moral justifié par une action (par exemple : courageux, car il quitte son village pour étudier à Dakar). Le thème est formulé comme une idée (par exemple : l’éducation et le passage à l’âge adulte) et illustré par un épisode du livre.",
+        "L’avis personnel est argumenté (« j’ai aimé ce roman parce que... ») et le texte reste clair, au présent de narration, sans recopier de phrases du livre. Un texte respectant ces cinq rubriques est complet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un roman est :",
+      "options": [
+        "un récit bref avec une seule action",
+        "un récit long en prose, découpé en chapitres",
+        "un poème en alexandrins",
+        "un texte de théâtre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le roman est un récit long, organisé en chapitres."
+    },
+    {
+      "question": "L’auteur d’un livre est :",
+      "options": [
+        "la voix qui raconte",
+        "la personne réelle qui écrit",
+        "le héros",
+        "le lecteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’auteur est une personne réelle ; le narrateur est une voix du livre."
+    },
+    {
+      "question": "Le narrateur qui connaît les pensées de tous les personnages est :",
+      "options": [
+        "externe",
+        "interne",
+        "omniscient",
+        "absent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Omniscient signifie qui sait tout."
+    },
+    {
+      "question": "Dans le point de vue interne, le lecteur découvre l’histoire :",
+      "options": [
+        "par les yeux d’un personnage",
+        "sans aucun personnage",
+        "uniquement par des dialogues",
+        "par la préface"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ne connaît que ce que perçoit un personnage."
+    },
+    {
+      "question": "Dans le point de vue externe, le narrateur décrit :",
+      "options": [
+        "les pensées de tous",
+        "les gestes et les paroles vus de l’extérieur",
+        "ses propres rêves",
+        "l’avenir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il observe comme une caméra, sans entrer dans les pensées."
+    },
+    {
+      "question": "Un personnage secondaire :",
+      "options": [
+        "n’existe jamais dans un roman",
+        "aide ou s’oppose au héros",
+        "est toujours le narrateur",
+        "ne parle jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les personnages secondaires font avancer l’action autour du héros."
+    },
+    {
+      "question": "Une fiche de lecture sert à :",
+      "options": [
+        "recopier tout le roman",
+        "garder la trace de sa lecture : personnages, résumé, thèmes",
+        "remplacer la lecture",
+        "compter les pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle organise ce que l’on retient d’une œuvre."
+    },
+    {
+      "question": "« Tradition et modernité » est :",
+      "options": [
+        "un personnage",
+        "un thème",
+        "un chapitre",
+        "un narrateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est une grande idée qui traverse plusieurs romans africains."
+    },
+    {
+      "question": "Dans « Je sentais la peur monter », le récit est à :",
+      "options": [
+        "la première personne",
+        "la deuxième personne",
+        "la troisième personne",
+        "l’impératif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le « je » marque la première personne."
+    },
+    {
+      "question": "Un portrait moral décrit :",
+      "options": [
+        "les vêtements",
+        "les qualités et les défauts",
+        "la taille",
+        "la couleur des yeux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le moral concerne le caractère et les valeurs."
+    },
+    {
+      "question": "Pour résumer un chapitre, il faut :",
+      "options": [
+        "recopier les phrases du texte",
+        "reformuler avec ses propres mots",
+        "ne rien écrire",
+        "ne garder que le titre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un résumé est une reformulation personnelle et brève."
+    }
+  ],
+  "fiche_memo": [
+    "Roman = récit long en prose, découpé en chapitres, avec une intrigue principale et des intrigues secondaires.",
+    "Auteur (personne réelle) et narrateur (voix du livre) ne sont jamais à confondre.",
+    "Trois points de vue : omniscient (sait tout), interne (un seul personnage), externe (vu de dehors).",
+    "Un portrait comprend le physique, le moral et le rôle du personnage.",
+    "Fiche de lecture : présentation, personnages, résumé, thèmes et citations, avis personnel.",
+    "Thèmes fréquents du roman africain : tradition et modernité, éducation, exil, famille, justice."
+  ],
+  "lexique": [
+    {
+      "terme": "Roman",
+      "definition": "Récit de fiction en prose, long, divisé en chapitres."
+    },
+    {
+      "terme": "Intrigue",
+      "definition": "Enchaînement des événements qui forment l’histoire du récit."
+    },
+    {
+      "terme": "Narrateur",
+      "definition": "Voix qui raconte l’histoire dans le livre, distincte de l’auteur."
+    },
+    {
+      "terme": "Point de vue omniscient",
+      "definition": "Le narrateur connaît les pensées de tous les personnages."
+    },
+    {
+      "terme": "Point de vue interne",
+      "definition": "Le récit suit les perceptions et les pensées d’un seul personnage."
+    },
+    {
+      "terme": "Point de vue externe",
+      "definition": "Le narrateur décrit seulement ce qui se voit et s’entend de l’extérieur."
+    },
+    {
+      "terme": "Œuvre intégrale",
+      "definition": "Livre lu en entier, par opposition à un simple extrait."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un roman ?",
+      "back": "Un récit de fiction en prose, long, découpé en chapitres, avec plusieurs personnages et une intrigue développée."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence entre auteur et narrateur ?",
+      "back": "L’auteur est la personne réelle qui écrit ; le narrateur est la voix qui raconte dans le livre."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que sait le narrateur omniscient ?",
+      "back": "Tout : les pensées de chaque personnage, le passé et l’avenir."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que montre le point de vue externe ?",
+      "back": "Seulement les gestes et les paroles, comme une caméra, sans les pensées."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que contient une fiche de lecture ?",
+      "back": "Présentation, personnages, résumé par chapitre, thèmes et citations, avis personnel."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver un thème ?",
+      "back": "On cherche une idée qui revient dans plusieurs chapitres : un conflit, une valeur ou un objet."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture",
+  "resume_court": "Le roman en classe de quatrième : un récit long en chapitres, l’intrigue et les personnages, la différence entre auteur et narrateur, les trois points de vue (omniscient, interne, externe), le portrait et la fiche de lecture pour étudier une œuvre intégrale, notamment un roman africain.",
+  "schemas": [
+    {
+      "id": "4e-fr-02-points-de-vue",
+      "titre": "Les trois points de vue du narrateur",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois points de vue du narrateur : omniscient qui voit dans toutes les têtes, interne qui voit dans une seule, externe qui regarde de dehors\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Trois points de vue : ce que le narrateur peut savoir</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"30\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Omniscient</text>\n    <circle cx=\"80\" cy=\"130\" r=\"22\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <circle cx=\"180\" cy=\"130\" r=\"22\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"80\" y=\"135\">Moussa</text><text x=\"180\" y=\"135\">Fatou</text>\n    <line x1=\"130\" y1=\"95\" x2=\"86\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <line x1=\"130\" y1=\"95\" x2=\"174\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"130\" y=\"190\">Le narrateur entre dans</text>\n    <text x=\"130\" y=\"206\">toutes les pensées.</text>\n    <text x=\"130\" y=\"240\" font-weight=\"700\">« Il ignorait que... »</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"260\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"360\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Interne</text>\n    <circle cx=\"310\" cy=\"130\" r=\"22\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <circle cx=\"410\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <text x=\"310\" y=\"135\">Moussa</text><text x=\"410\" y=\"135\" fill=\"#64748B\">Fatou</text>\n    <line x1=\"360\" y1=\"95\" x2=\"316\" y2=\"110\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"360\" y=\"190\">Le récit suit un seul</text>\n    <text x=\"360\" y=\"206\">personnage : on ne sait</text>\n    <text x=\"360\" y=\"222\">que ce qu’il perçoit.</text>\n    <text x=\"360\" y=\"244\" font-weight=\"700\">« Je vis, je pensai... »</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"490\" y=\"50\" width=\"200\" height=\"210\" rx=\"10\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n    <text x=\"590\" y=\"76\" font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">Externe</text>\n    <circle cx=\"540\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <circle cx=\"640\" cy=\"130\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n    <text x=\"540\" y=\"135\" fill=\"#64748B\">Moussa</text><text x=\"640\" y=\"135\" fill=\"#64748B\">Fatou</text>\n    <rect x=\"570\" y=\"86\" width=\"40\" height=\"14\" rx=\"3\" fill=\"#0F172A\"/>\n    <text x=\"590\" y=\"190\">Le narrateur filme de</text>\n    <text x=\"590\" y=\"206\">dehors : gestes et paroles,</text>\n    <text x=\"590\" y=\"222\">jamais les pensées.</text>\n    <text x=\"590\" y=\"244\" font-weight=\"700\">« Il se leva et sortit. »</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Omniscient : le narrateur connaît les pensées de Moussa et de Fatou."
+        },
+        {
+          "num": 2,
+          "label": "Interne : seule la tête de Moussa est éclairée ; Fatou reste en pointillés."
+        },
+        {
+          "num": 3,
+          "label": "Externe : les deux personnages sont vus du dehors, sans accès à leurs pensées."
+        }
+      ]
+    }
+  ]
+}

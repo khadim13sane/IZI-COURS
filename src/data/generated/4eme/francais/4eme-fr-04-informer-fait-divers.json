@@ -1,0 +1,515 @@
+{
+  "id": "4eme-fr-04-informer-fait-divers",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Informer : le fait divers, le journal et le compte rendu",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Structurer un article avec un titre, un chapeau et un corps ordonné selon la pyramide inversée.",
+    "Répondre aux six questions QQOQCP pour rédiger un fait divers complet.",
+    "Employer les temps adaptés (passé composé, imparfait) et le conditionnel pour une information non confirmée.",
+    "Rédiger un compte rendu fidèle, ordonné et objectif."
+  ],
+  "prerequis": [
+    "Distinguer un fait et une opinion.",
+    "Conjuguer au passé composé, à l’imparfait et au conditionnel.",
+    "Construire une phrase simple et une phrase complexe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un fait divers raconte :",
+      "options": [
+        "un événement réel, court et frappant",
+        "un conte merveilleux",
+        "une opinion personnelle",
+        "un poème"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fait divers relate un événement réel de l’actualité."
+    },
+    {
+      "question": "Quel mot interroge sur le lieu ?",
+      "options": [
+        "Quand",
+        "Où",
+        "Qui",
+        "Pourquoi"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Où » demande le lieu."
+    },
+    {
+      "question": "Quel temps exprime l’hypothèse ou la prudence ?",
+      "options": [
+        "le futur simple",
+        "le conditionnel",
+        "l’impératif",
+        "le passé simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le conditionnel marque l’incertitude."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Structurer un article de presse",
+      "introduction": [
+        "Un lecteur de journal à Dakar, pressé dans un car rapide, ne lit pas tout l’article : il lit le titre, puis le début, puis s’arrête quand il en sait assez. Les journalistes écrivent donc pour que l’essentiel se trouve toujours en premier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Titre, chapeau et corps",
+          "contenu": [
+            "Un article comporte trois parties. Le **titre** est court, frappant, souvent sans verbe ou avec un verbe au présent. Le **chapeau** est un résumé de deux ou trois lignes placé sous le titre : il donne l’essentiel. Le **corps** développe les informations en paragraphes ordonnés.",
+            "Le titre doit être exact : il ne promet rien que l’article ne raconte pas. Il donne envie de lire, mais ne ment jamais.",
+            "Tous les textes de presse ne se ressemblent pas. La **brève** donne un fait en deux lignes ; le **fait divers** raconte un événement en un paragraphe ; le **reportage** décrit une situation vue sur place ; l’**interview** rapporte la parole d’une personne ; l’**éditorial** exprime l’opinion du journal. Seuls les trois premiers se contentent d’informer."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La règle du QQOQCP",
+          "contenu": [
+            "Pour qu’un article soit complet, il répond à six questions : **Qui** est concerné ? **Quoi** : que s’est-il passé ? **Où** ? **Quand** ? **Comment** ? **Pourquoi** ? Les quatre premières sont les faits ; les deux dernières donnent les circonstances et les causes.",
+            "Si une réponse manque ou n’est pas confirmée, on le dit honnêtement : « les causes de l’incendie restent à déterminer »."
+          ],
+          "tableau": {
+            "titre": "Les six questions du journaliste",
+            "headers": [
+              "Question",
+              "Ce que l’on cherche",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Qui ?",
+                "Les personnes concernées",
+                "Un pêcheur de Kayar"
+              ],
+              [
+                "Quoi ?",
+                "L’événement",
+                "A ramené une tortue blessée"
+              ],
+              [
+                "Où ?",
+                "Le lieu",
+                "Sur la plage de Kayar"
+              ],
+              [
+                "Quand ?",
+                "Le moment",
+                "Hier matin vers 9 heures"
+              ],
+              [
+                "Comment ?",
+                "Les circonstances",
+                "Dans ses filets, au large"
+              ],
+              [
+                "Pourquoi ?",
+                "La cause ou le but",
+                "Pour la confier aux gardes du littoral"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "La pyramide inversée",
+          "contenu": [
+            "Le journaliste classe l’information de la plus importante à la moins importante : c’est la **pyramide inversée**. Le sommet, en haut, contient l’essentiel (titre et chapeau) ; plus on descend, plus les détails sont secondaires. Ainsi, si le rédacteur en chef doit couper la fin faute de place, l’article reste compréhensible."
+          ],
+          "attention": "Méthode et pièges fréquents : ne commencez pas un fait divers par « Hier, il faisait beau » si ce détail n’a aucun lien avec l’événement. Mettez d’abord le fait principal. Évitez aussi les jugements (« malheureusement », « un affreux accident ») : un article d’information rapporte les faits sans prendre parti."
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-04-pyramide"
+      ]
+    },
+    {
+      "titre": "Rédiger un fait divers",
+      "introduction": [
+        "Le fait divers est le plus court des articles d’information. Il raconte un événement réel, inattendu ou frappant, comme un sauvetage, un incendie maîtrisé, une découverte insolite ou une arrivée de pirogues."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Raconter un événement réel",
+          "contenu": [
+            "Un fait divers se rédige à la **troisième personne**, dans une langue claire et précise. On donne des noms, des lieux, des heures et des chiffres exacts. Les phrases sont courtes : sujet, verbe, complément. L’auteur s’efface et laisse parler les faits.",
+            "Le premier paragraphe répond aux questions essentielles. Les suivants ajoutent des détails : une citation d’un témoin (« j’ai vu la fumée monter vers dix heures », a raconté une commerçante de Thiès), un chiffre, une réaction des autorités. Chaque phrase apporte une information nouvelle, sans répétition ni remplissage."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les temps du fait divers",
+          "contenu": [
+            "On emploie le **passé composé** pour les actions principales (« Un pêcheur a ramené une tortue »), l’**imparfait** pour les circonstances (« La mer était agitée »), et le **présent** dans le titre. Quand l’information n’est pas confirmée, on utilise le **conditionnel journalistique** : « Le feu serait parti d’un court-circuit ». Il signale que l’on rapporte une version sans la garantir."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Rédiger un fait divers à partir de notes",
+              "enonce": "Notes : hier matin vers 9 h ; pêcheur de Kayar ; tortue géante blessée prise dans ses filets ; confiée aux gardes du littoral ; elle sera soignée. Rédigez un titre, un chapeau et deux phrases du corps.",
+              "etapes": [
+                "Titre court au présent : « Une tortue géante sauvée à Kayar ».",
+                "Chapeau qui résume le fait : « Hier matin, un pêcheur de Kayar a ramené une tortue géante blessée dans ses filets et l’a confiée aux gardes du littoral. »",
+                "Corps : « Vers 9 heures, Moussa Diop remontait ses filets quand il a aperçu l’animal, qui était blessé à une nageoire. Les gardes du littoral l’ont aussitôt pris en charge ; elle serait soignée dans les prochains jours. »"
+              ],
+              "conclusion": "Les six questions QQOQCP sont couvertes : qui, quoi, où, quand, comment, pourquoi, avec le conditionnel pour l’information non confirmée."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Objectivité et prudence",
+          "contenu": [
+            "L’information est **objective** quand elle rapporte les faits sans émotion ni jugement. On évite les adjectifs de valeur (« terrible », « merveilleux ») et les marques de la première personne. On cite ses sources (« selon les gardes du littoral ») et on distingue clairement ce qui est confirmé de ce qui est supposé.",
+            "Un fait est vérifiable (« la tortue pesait 80 kilos ») ; une opinion ne l’est pas (« cette tortue est magnifique »). Dans un article, l’opinion est réservée à l’éditorial."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Rédiger un compte rendu",
+      "introduction": [
+        "Le compte rendu rapporte fidèlement ce qui s’est dit, vu ou décidé lors d’une réunion, d’une visite ou d’une sortie pédagogique. Il sert à informer ceux qui n’étaient pas là et à garder une trace de l’événement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "L’en-tête et le plan du compte rendu",
+          "contenu": [
+            "Un compte rendu commence par un **en-tête** : nature de la réunion ou de la sortie, date et heure, lieu, noms et fonctions des participants, et ordre du jour. Le corps suit l’ordre réel du déroulement, point après point. La **conclusion** rappelle les décisions prises et les tâches confiées."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Écrire de façon fidèle et objective",
+          "contenu": [
+            "On écrit au **présent** ou au **passé composé** de façon cohérente, avec des verbes qui rapportent la parole : « le président a proposé », « les membres ont décidé », « il a été convenu ». On ne mélange pas son avis avec ce qui a été dit. On résume les échanges sans les recopier, et on conserve les chiffres exacts."
+          ],
+          "methode": {
+            "titre": "Rédiger un compte rendu en quatre temps",
+            "etapes": [
+              "Prendre des notes pendant la réunion ou la visite : dates, noms, chiffres, décisions.",
+              "Rédiger l’en-tête avec la date, le lieu, les participants et l’ordre du jour.",
+              "Résumer chaque point dans l’ordre du déroulement, avec des phrases courtes et neutres.",
+              "Conclure par les décisions prises et les tâches confiées, avec les noms et les dates."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Compte rendu d’une sortie pédagogique",
+          "contenu": [
+            "Pour une visite, par exemple celle de l’île de Gorée ou d’un marché de Kaolack, on précise le lieu, la date, le groupe, le programme heure par heure, ce que l’on a observé et ce que l’on a appris. On peut ajouter un court bilan : ce qui a été utile ou ce qu’il faudrait améliorer, en le distinguant des faits.",
+            "On peut aussi structurer le compte rendu avec des intertitres (« Le matin », « La visite », « Le bilan ») et des connecteurs de temps (d’abord, ensuite, enfin) qui rendent l’ordre des événements immédiatement lisible."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyser un fait divers avec le QQOQCP",
+      "enonce": "Lisez : « Hier matin à 9 h, un pêcheur de Kayar a ramené dans ses filets une tortue géante blessée. Il l’a aussitôt confiée aux gardes du littoral pour qu’elle soit soignée. » Relevez les réponses aux questions Qui, Quoi, Où, Quand, Comment, Pourquoi.",
+      "corrige_etapes": [
+        "Qui : un pêcheur de Kayar. Quoi : il a ramené une tortue géante blessée. Où : à Kayar, en mer puis sur la plage.",
+        "Quand : hier matin à 9 heures. Comment : dans ses filets.",
+        "Pourquoi : pour que la tortue soit soignée, c’est pourquoi il l’a confiée aux gardes du littoral."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Trouver un titre et un chapeau",
+      "enonce": "Pour le fait divers de l’exercice précédent, proposez un titre court au présent et un chapeau de deux lignes. Dites pourquoi le titre « Ce pêcheur courageux est un véritable héros ! » ne convient pas.",
+      "corrige_etapes": [
+        "Titre : « Une tortue géante sauvée à Kayar ». Chapeau : « Un pêcheur de Kayar a ramené hier matin dans ses filets une tortue blessée. Les gardes du littoral l’ont prise en charge pour la soigner. »",
+        "Le titre « courageux » et « véritable héros » ne convient pas : il exprime un jugement personnel, alors que l’information doit rester objective.",
+        "De plus, le titre est trop vague : il ne dit rien du fait principal (la tortue sauvée) et ne répond à aucune question QQOQCP."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Utiliser le conditionnel journalistique",
+      "enonce": "Réécrivez chaque phrase avec le conditionnel journalistique parce que l’information n’est pas confirmée. a) « Le feu part d’un court-circuit. » b) « Deux personnes sont blessées. » c) « Le marché ouvrira lundi. »",
+      "corrige_etapes": [
+        "a) « Le feu serait parti d’un court-circuit. » On passe au conditionnel passé parce que l’action est antérieure et non confirmée.",
+        "b) « Deux personnes seraient blessées. » L’état des victimes reste à confirmer.",
+        "c) « Le marché ouvrirait lundi. » Le conditionnel présent signale une annonce non encore officielle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distinguer fait et opinion",
+      "enonce": "Dans chaque phrase, dites s’il s’agit d’un fait ou d’une opinion et proposez une version objective si nécessaire. a) « Le bac a quitté Saint-Louis à 7 h 30. » b) « La traversée a été horrible. » c) « Il y avait quarante passagers à bord. »",
+      "corrige_etapes": [
+        "a) Fait : l’heure de départ est vérifiable.",
+        "b) Opinion : « horrible » exprime un jugement. Version objective : « La traversée a duré deux heures et la mer était agitée. »",
+        "c) Fait : le nombre de passagers est un chiffre vérifiable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Mettre en ordre un article",
+      "enonce": "Voici quatre phrases mélangées : (1) « Les pompiers ont éteint le feu en une heure. » (2) « Un incendie s’est déclaré hier soir au marché de Thiès. » (3) « Selon les commerçants, le feu serait parti d’un étal de tissus. » (4) « Aucune victime n’est à déplorer. » Classez-les selon la pyramide inversée et justifiez.",
+      "corrige_etapes": [
+        "Ordre proposé : 2, 4, 1, 3.",
+        "La phrase 2 donne le fait principal (quoi, où, quand). La phrase 4 est une information capitale pour le lecteur : pas de victime.",
+        "La phrase 1 précise l’intervention des pompiers, et la phrase 3, la plus incertaine (conditionnel) et la plus détaillée, se place en dernier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un compte rendu de réunion",
+      "enonce": "Sujet : le club de lecture du collège s’est réuni le jeudi 12 octobre de 15 h à 16 h 30 en salle polyvalente, à Ziguinchor. Étaient présents : la professeure principale, le président du club Ibrahima, la secrétaire Awa et douze élèves. Ordre du jour : choix du prochain livre, organisation d’une exposition. Décisions : le livre choisi est un roman africain ; l’exposition aura lieu fin novembre. Rédigez le compte rendu en une quinzaine de lignes.",
+      "corrige_etapes": [
+        "En-tête attendu : « Compte rendu de la réunion du club de lecture, jeudi 12 octobre, de 15 h à 16 h 30, salle polyvalente, Ziguinchor. Présents : la professeure principale, Ibrahima (président), Awa (secrétaire) et douze élèves. Ordre du jour : 1) choix du livre ; 2) exposition. »",
+        "Corps : « Premier point : après discussion, les membres ont choisi un roman africain pour le prochain trimestre. Deuxième point : le club a décidé d’organiser une exposition à la fin du mois de novembre. » Les verbes rapportent la parole (« ont choisi », « a décidé ») sans jugement.",
+        "Conclusion : rappel des décisions (livre, exposition) avec les tâches confiées (par exemple, Awa prépare l’affiche). Le compte rendu est objectif, ordonné selon l’ordre du jour et contient la date, le lieu, les participants et les décisions."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie QQOQCP ?",
+      "options": [
+        "Qui, Quoi, Où, Quand, Comment, Pourquoi",
+        "Quel, Quelle, Où, Quand, Combien, Prix",
+        "Question, Quête, Ordre, Quartier",
+        "Quatre Quartiers de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont les six questions du journaliste."
+    },
+    {
+      "question": "Le chapeau d’un article est :",
+      "options": [
+        "la conclusion",
+        "le court résumé placé sous le titre",
+        "la signature",
+        "la photo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le chapeau résume l’essentiel."
+    },
+    {
+      "question": "Dans une pyramide inversée, l’essentiel se trouve :",
+      "options": [
+        "à la fin",
+        "au début",
+        "au milieu",
+        "nulle part"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’information principale est placée en premier."
+    },
+    {
+      "question": "Le conditionnel journalistique sert à :",
+      "options": [
+        "donner un ordre",
+        "signaler une information non confirmée",
+        "poser une question",
+        "décrire un lieu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il marque la prudence du journaliste."
+    },
+    {
+      "question": "Un titre de fait divers est généralement :",
+      "options": [
+        "très long et rempli de détails",
+        "court, précis et sans jugement",
+        "une question sans réponse",
+        "un proverbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le titre est court et exact."
+    },
+    {
+      "question": "Quel temps raconte les actions principales d’un fait divers ?",
+      "options": [
+        "le passé composé",
+        "le futur",
+        "l’impératif",
+        "le plus-que-parfait uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le passé composé exprime les actions principales."
+    },
+    {
+      "question": "Un compte rendu doit être :",
+      "options": [
+        "humoristique",
+        "objectif et fidèle",
+        "inventé",
+        "écrit à la première personne uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il rapporte exactement ce qui a été dit ou décidé."
+    },
+    {
+      "question": "L’en-tête d’un compte rendu contient :",
+      "options": [
+        "la date, le lieu et les participants",
+        "une blague",
+        "un poème",
+        "rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Date, lieu, participants et ordre du jour ouvrent le compte rendu."
+    },
+    {
+      "question": "Quelle phrase est une opinion ?",
+      "options": [
+        "Le bac a quitté Saint-Louis à 7 h.",
+        "La traversée était magnifique.",
+        "Quarante passagers étaient à bord.",
+        "La mer était agitée."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le mot « magnifique » exprime un jugement."
+    },
+    {
+      "question": "« Les pompiers ont éteint le feu » répond surtout à :",
+      "options": [
+        "la question Qui et Quoi",
+        "la question Pourquoi seulement",
+        "aucune question",
+        "la question Combien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle précise qui a fait quoi."
+    },
+    {
+      "question": "À la fin d’un compte rendu, on rappelle :",
+      "options": [
+        "les décisions prises",
+        "ses souvenirs d’enfance",
+        "une devinette",
+        "le menu du repas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La conclusion résume les décisions et les tâches."
+    }
+  ],
+  "fiche_memo": [
+    "Un article comprend un titre, un chapeau et un corps organisé en pyramide inversée.",
+    "QQOQCP : Qui, Quoi, Où, Quand, Comment, Pourquoi ; ces six questions garantissent un article complet.",
+    "Fait divers : troisième personne, phrases courtes, passé composé pour les actions et imparfait pour les circonstances.",
+    "Le conditionnel journalistique signale une information non confirmée.",
+    "Information objective : des faits vérifiables, des sources citées, aucun jugement personnel.",
+    "Compte rendu : en-tête (date, lieu, participants, ordre du jour), déroulement fidèle, décisions finales."
+  ],
+  "lexique": [
+    {
+      "terme": "Fait divers",
+      "definition": "Article court qui raconte un événement réel, inattendu ou frappant."
+    },
+    {
+      "terme": "Chapeau",
+      "definition": "Court texte d’introduction placé entre le titre et le corps d’un article."
+    },
+    {
+      "terme": "Pyramide inversée",
+      "definition": "Organisation d’un article qui place l’essentiel en premier."
+    },
+    {
+      "terme": "QQOQCP",
+      "definition": "Sigle des six questions du journaliste : qui, quoi, où, quand, comment, pourquoi."
+    },
+    {
+      "terme": "Conditionnel journalistique",
+      "definition": "Emploi du conditionnel pour une information non confirmée."
+    },
+    {
+      "terme": "Objectivité",
+      "definition": "Qualité d’un texte qui rapporte les faits sans jugement personnel."
+    },
+    {
+      "terme": "Compte rendu",
+      "definition": "Texte qui rapporte fidèlement le déroulement d’une réunion, d’une visite ou d’un événement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un fait divers ?",
+      "back": "Un article court qui raconte un événement réel, inattendu ou frappant."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le chapeau ?",
+      "back": "Un court résumé de l’essentiel placé sous le titre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelles questions pose-t-on pour rédiger un article ?",
+      "back": "Qui, Quoi, Où, Quand, Comment, Pourquoi (QQOQCP)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Qu’est-ce que la pyramide inversée ?",
+      "back": "L’organisation de l’article de l’information la plus importante à la plus secondaire."
+    },
+    {
+      "tag": "Propriété",
+      "front": "À quoi sert le conditionnel journalistique ?",
+      "back": "À signaler une information non confirmée, par prudence."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que contient l’en-tête d’un compte rendu ?",
+      "back": "La nature de la réunion, la date, le lieu, les participants et l’ordre du jour."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Expression écrite",
+  "resume_court": "Informer en classe de quatrième : structure d’un article de presse (titre, chapeau, corps, pyramide inversée), règle du QQOQCP, rédaction d’un fait divers avec les temps adaptés et le conditionnel journalistique, et rédaction d’un compte rendu objectif de réunion ou de sortie.",
+  "schemas": [
+    {
+      "id": "4e-fr-04-pyramide",
+      "titre": "La pyramide inversée de l’article",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide inversée d'un article : titre et chapeau en haut avec l'essentiel, puis les détails, puis les informations secondaires\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">La pyramide inversée : l’essentiel d’abord, les détails ensuite</text>\n  <polygon points=\"40,44 400,44 340,92 100,92\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"100,92 340,92 300,150 140,150\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"140,150 300,150 270,208 170,208\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"170,208 270,208 220,260\" fill=\"#0F172A\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#FFFFFF\" text-anchor=\"middle\">\n    <text x=\"220\" y=\"72\">Titre et chapeau</text>\n    <text x=\"220\" y=\"126\">Qui ? Quoi ? Où ? Quand ?</text>\n    <text x=\"220\" y=\"184\">Comment ? Pourquoi ?</text>\n    <text x=\"220\" y=\"230\" font-size=\"11\">détails</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"68\" font-weight=\"700\">1. Titre et chapeau</text>\n    <text x=\"430\" y=\"86\">L’essentiel en deux ou trois lignes.</text>\n    <text x=\"430\" y=\"124\" font-weight=\"700\">2. Début du corps</text>\n    <text x=\"430\" y=\"142\">Les faits : qui, quoi, où, quand.</text>\n    <text x=\"430\" y=\"180\" font-weight=\"700\">3. Suite du corps</text>\n    <text x=\"430\" y=\"198\">Les causes et les circonstances.</text>\n    <text x=\"430\" y=\"236\" font-weight=\"700\">4. Fin de l’article</text>\n    <text x=\"430\" y=\"254\">Les précisions que l’on peut couper.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En haut, le titre et le chapeau donnent l’essentiel de l’information."
+        },
+        {
+          "num": 2,
+          "label": "Le début du corps répond aux questions qui, quoi, où, quand."
+        },
+        {
+          "num": 3,
+          "label": "Plus on descend, plus les détails sont secondaires et peuvent être coupés."
+        }
+      ]
+    }
+  ]
+}

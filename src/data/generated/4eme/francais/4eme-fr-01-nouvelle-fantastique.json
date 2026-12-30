@@ -1,0 +1,505 @@
+{
+  "id": "4eme-fr-01-nouvelle-fantastique",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "La nouvelle et le conte fantastique",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Reconnaître les caractéristiques d’une nouvelle : brièveté, unité d’action, petit nombre de personnages et chute.",
+    "Distinguer un récit réaliste, merveilleux et fantastique à partir de l’attitude du personnage et du lecteur face à l’étrange.",
+    "Relever les procédés qui installent l’atmosphère d’angoisse et entretiennent le doute : cadre, point de vue, champ lexical, ponctuation.",
+    "Rédiger la chute d’une nouvelle en respectant la logique du récit."
+  ],
+  "prerequis": [
+    "Le schéma narratif : situation initiale, élément perturbateur, péripéties, dénouement, situation finale.",
+    "Les temps du récit : passé simple et imparfait.",
+    "La différence entre l’auteur, le narrateur et les personnages."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un conte merveilleux, la magie est :",
+      "options": [
+        "une source de doute pour le héros",
+        "acceptée comme normale dès le début",
+        "toujours expliquée à la fin",
+        "absente du récit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans le merveilleux, personne ne s’étonne : le monde magique est admis dès « Il était une fois »."
+    },
+    {
+      "question": "La fin d’un récit que l’on ne voit pas venir s’appelle :",
+      "options": [
+        "l’exposition",
+        "la chute",
+        "la strophe",
+        "la rime"
+      ],
+      "correctIndex": 1,
+      "explanation": "La chute est le dénouement surprenant qui termine une nouvelle."
+    },
+    {
+      "question": "Qui raconte l’histoire dans un récit écrit à la première personne ?",
+      "options": [
+        "l’auteur réel",
+        "un narrateur-personnage",
+        "le lecteur",
+        "l’éditeur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « je » est un narrateur, qui n’est pas forcément l’auteur."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La nouvelle : un récit bref tendu vers sa chute",
+      "introduction": [
+        "Au marché de Kaolack, une vendeuse qui raconte une histoire à ses voisines ne perd pas de temps : elle plante le décor en deux phrases, annonce un événement inattendu et garde pour la fin la phrase qui fait rire ou frissonner. La nouvelle littéraire fonctionne de la même manière : elle va droit au but et mise tout sur son dénouement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un récit bref et concentré",
+          "contenu": [
+            "La **nouvelle** est un récit en prose assez court pour être lu d’une seule traite. Elle se concentre sur **une seule action**, un nombre réduit de personnages (souvent deux ou trois) et un laps de temps limité : une nuit, une rencontre, un voyage. Là où un roman prend le temps de suivre une vie entière, la nouvelle isole un moment décisif.",
+            "Cette brièveté oblige l’auteur à choisir chaque détail : un objet décrit, un geste, une phrase de dialogue ont presque toujours un rôle dans la suite. Un lecteur attentif repère ces indices posés dès les premières lignes et comprend, à la fin, comment tout s’emboîte."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le schéma narratif de la nouvelle",
+          "contenu": [
+            "Comme tout récit, la nouvelle suit le schéma narratif : une **situation initiale** (qui, où, quand), un **élément perturbateur** qui rompt l’équilibre, des **péripéties** qui compliquent l’action, un **dénouement** puis une **situation finale**. Dans une nouvelle, la situation initiale est très courte et les péripéties s’enchaînent vite, ce qui donne un rythme serré.",
+            "Le schéma ci-dessous montre le cas d’une nouvelle fantastique : le doute monte à chaque étape, puis la chute vient trancher."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "La chute : la dernière surprise",
+          "contenu": [
+            "La **chute** est la fin brève et inattendue qui donne un sens nouveau à tout ce qui précède. Elle peut révéler une explication rationnelle (le « fantôme » était un drap oublié sur une corde), confirmer le surnaturel (le personnage disparaît vraiment), ou laisser planer le doute.",
+            "Une bonne chute reste **logique** : elle doit pouvoir s’expliquer par des indices semés plus haut dans le récit. Une fin qui n’a aucun rapport avec l’histoire (« et il se réveilla : ce n’était qu’un rêve ») déçoit le lecteur parce qu’elle annule tout ce qui a été raconté."
+          ],
+          "attention": "Méthode et pièges fréquents : pour trouver la chute d’une nouvelle, relisez la dernière phrase puis revenez au début. Demandez-vous quel détail, au départ, annonçait déjà cette fin. Ne confondez pas la chute (la fin surprenante) avec le simple dénouement (la fin de l’action), et ne la racontez jamais dans l’introduction d’un résumé."
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-01-chemin-doute"
+      ]
+    },
+    {
+      "titre": "Réalisme, merveilleux et fantastique",
+      "introduction": [
+        "Un récit peut raconter des événements étranges de trois manières très différentes. Tout dépend de la façon dont les personnages et le lecteur réagissent à l’étrange : ils le refusent, l’acceptent, ou hésitent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Trois façons de raconter l’impossible",
+          "contenu": [
+            "Dans un récit **réaliste**, tout s’explique par les lois du monde réel. Dans un récit **merveilleux** (le conte), la magie est admise dès le début : fées, animaux qui parlent et objets enchantés ne surprennent personne. Dans un récit **fantastique**, le décor est réel et familier, puis un événement inexplicable y fait irruption ; le héros et le lecteur ne savent plus que penser."
+          ],
+          "tableau": {
+            "titre": "Comparer réalisme, merveilleux et fantastique",
+            "headers": [
+              "Genre",
+              "Cadre",
+              "Réaction face à l’étrange",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Réaliste",
+                "Le monde réel",
+                "Aucun événement impossible",
+                "Un élève de Thiès prend le train pour Dakar"
+              ],
+              [
+                "Merveilleux",
+                "Un monde où la magie est normale",
+                "Personne ne s’étonne",
+                "Une fée change une calebasse en carrosse"
+              ],
+              [
+                "Fantastique",
+                "Un cadre réel et quotidien",
+                "Étonnement, peur et hésitation",
+                "Des pas résonnent dans une pièce fermée à clé"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le doute : cœur du fantastique",
+          "contenu": [
+            "Ce qui définit le fantastique, c’est l’**hésitation** : devant un phénomène étrange, on peut penser à un rêve, à une illusion, à un trouble de l’esprit, ou bien croire à une intervention surnaturelle. Tant que le récit ne tranche pas, le doute dure et l’angoisse monte.",
+            "Quand la chute apporte une explication rationnelle, on dit que l’étrange est expliqué. Quand elle confirme le surnaturel, le récit bascule dans le merveilleux ou l’horrible. Quand elle ne tranche pas, le fantastique reste pur : le lecteur ferme le livre sans savoir."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les deux explications possibles",
+          "contenu": [
+            "Pour analyser un récit fantastique, on cherche deux séries d’indices. Les indices **rationnels** soutiennent une explication naturelle : fatigue du personnage, obscurité, bruit du vent, fièvre. Les indices **surnaturels** soutiennent l’explication magique : une apparition que plusieurs témoins confirment, un objet qui bouge seul. L’art de l’auteur consiste à garder les deux séries en équilibre."
+          ],
+          "methode": {
+            "titre": "Montrer qu’un texte est fantastique",
+            "etapes": [
+              "Dire dans quel cadre réaliste l’histoire commence (lieu, époque, personnage ordinaire).",
+              "Relever l’événement étrange et citer le passage exact.",
+              "Relever au moins un indice qui pousse vers une explication naturelle et un indice qui pousse vers le surnaturel.",
+              "Conclure : le personnage et le lecteur hésitent, donc le récit est fantastique."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les procédés de l’étrange et de l’angoisse",
+      "introduction": [
+        "Un récit fantastique ne se contente pas de raconter un événement étrange : il construit une atmosphère. Cadre, point de vue, vocabulaire et ponctuation s’associent pour faire monter la peur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un cadre propice",
+          "contenu": [
+            "L’étrange surgit de préférence la **nuit**, dans le **brouillard**, une maison isolée, une route déserte, un puits ou un vieux baobab au bord d’un village. Ces lieux limitent la vue, étouffent les bruits et rendent crédible l’erreur des sens. Le décor réaliste rassure d’abord le lecteur, puis le piège : plus le cadre est banal, plus l’irruption de l’étrange est troublante."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le point de vue du personnage",
+          "contenu": [
+            "Le **point de vue interne** est le plus efficace : le récit à la première personne (« je ») ne nous montre que ce que voit, entend et ressent le narrateur. Comme lui, nous n’avons que des informations partielles et nous partageons son trouble. Le récit peut aussi être mené à la troisième personne en restant dans l’esprit d’un seul personnage.",
+            "Dans les deux cas, le narrateur peut paraître fiable (il décrit calmement) ou fragile (il a peur, il est fatigué), ce qui entretient l’incertitude sur la réalité de ce qu’il rapporte."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "La langue de la peur",
+          "contenu": [
+            "Le **champ lexical** de la peur (ombre, frisson, trembler, glacé, silence) installe le malaise. Les **phrases interrogatives et exclamatives** traduisent le trouble du narrateur : « Était-ce le vent ? » La **ponctuation** (points de suspension, tirets) imite le souffle coupé. Les phrases deviennent plus courtes quand l’action s’accélère.",
+            "Les **temps verbaux** jouent aussi un rôle : l’imparfait installe un décor calme et durable, le passé simple fait surgir l’événement brusque. Le contraste entre les deux crée la rupture entre le monde ordinaire et l’étrange."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Relever les procédés dans un extrait",
+              "enonce": "Extrait : « Le village de Mbour dormait. Je marchais seul sur la plage quand je vis une silhouette immobile devant les pirogues. Était-ce un pêcheur ? Un frisson me parcourut ; la silhouette disparut. » Relever trois procédés qui créent l’angoisse.",
+              "etapes": [
+                "Le cadre : un village endormi et une plage désertes, donc un lieu isolé.",
+                "Le point de vue : le « je » du narrateur limite l’information à ce qu’il perçoit.",
+                "L’hésitation : la question « Était-ce un pêcheur ? » montre qu’il ne sait pas expliquer ce qu’il voit.",
+                "Les temps : l’imparfait « dormait », « marchais » installe le calme, puis le passé simple « vis », « parcourut », « disparut » fait surgir l’étrange."
+              ],
+              "conclusion": "Cadre isolé, point de vue interne avec question, contraste imparfait et passé simple : l’atmosphère fantastique est installée."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Merveilleux ou fantastique ?",
+      "enonce": "Classez chaque phrase dans le merveilleux ou le fantastique et justifiez en une phrase. 1) « La princesse frappa le sol de sa baguette : le palais d’or surgit en un instant. » 2) « Dans ma chambre fermée à clé, j’entendis des pas lourds approcher ; je crus que je devenais fou. » 3) « Le lièvre dit à la hyène : montre-moi le chemin du puits. »",
+      "corrige_etapes": [
+        "1) Merveilleux : la magie (baguette, palais d’or) est présentée comme normale, sans étonnement ni doute.",
+        "2) Fantastique : le cadre est réel (une chambre fermée à clé), l’événement est inexplicable et le narrateur hésite (« je crus que je devenais fou »).",
+        "3) Merveilleux : les animaux parlent comme dans un conte, sans que personne s’en étonne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Relever les indices de peur",
+      "enonce": "Dans l’extrait suivant, relevez deux éléments du champ lexical de la peur, une question qui traduit le doute et un détail du cadre. « La nuit était tombée sur Louga. L’ombre du manguier grandissait sur le mur ; mon cœur battait à tout rompre. Était-ce le vent ou quelqu’un ? »",
+      "corrige_etapes": [
+        "Champ lexical de la peur : « l’ombre » et « mon cœur battait à tout rompre » traduisent l’inquiétude du narrateur.",
+        "Question qui traduit le doute : « Était-ce le vent ou quelqu’un ? » : le narrateur propose deux explications sans pouvoir choisir.",
+        "Détail du cadre : la nuit tombée et l’ombre du manguier sur le mur créent une atmosphère propice à l’illusion d’optique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compléter une fiche de nouvelle",
+      "enonce": "Voici le résumé d’une nouvelle : « Mariama rentre à pied de Ziguinchor un soir de brume. Elle croise une vieille femme qui lui demande de porter un panier jusqu’au village. Mariama accepte. À l’arrivée, le panier est vide et la vieille femme a disparu. Les villageois lui apprennent que la vieille femme est morte depuis dix ans. » Complétez : situation initiale, élément perturbateur, chute.",
+      "corrige_etapes": [
+        "Situation initiale : Mariama rentre à pied de Ziguinchor un soir de brume, dans un cadre réaliste.",
+        "Élément perturbateur : la rencontre avec la vieille femme qui demande de porter le panier.",
+        "Chute : les villageois révèlent que la vieille femme est morte depuis dix ans, ce qui donne un sens nouveau à la rencontre et laisse le doute sur ce que Mariama a vraiment vu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Reconstituer les deux explications",
+      "enonce": "Un narrateur rapporte : « Chaque soir à vingt heures, la lampe de la cour s’éteint seule, puis une voix appelle mon prénom. La coupure d’électricité à Pikine est fréquente en cette saison. » Distinguez l’indice rationnel de l’indice surnaturel et dites pourquoi ce passage est fantastique.",
+      "corrige_etapes": [
+        "Indice surnaturel : la voix qui appelle le prénom du narrateur, sans personne visible.",
+        "Indice rationnel : les coupures d’électricité fréquentes à Pikine peuvent expliquer l’extinction de la lampe.",
+        "Le passage est fantastique parce que les deux explications restent possibles : le texte ne tranche pas et le lecteur hésite, comme le narrateur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Imaginer une chute rationnelle",
+      "enonce": "Un marcheur croit voir un fantôme immobile au bord de la route déserte toute la nuit. Écrivez, en deux ou trois phrases, une chute qui donne une explication rationnelle. Précisez quel indice du début annonçait cette fin.",
+      "corrige_etapes": [
+        "Exemple de chute : « Au lever du jour, il s’approcha en tremblant et éclata de rire : ce n’était qu’un vieux drap blanc accroché à un poteau et gonflé par le vent. »",
+        "L’indice du début : la silhouette est restée immobile toute la nuit alors qu’un fantôme est censé apparaître et disparaître. Le vent dans le tissu explique les mouvements aperçus.",
+        "La chute est logique : elle s’appuie sur un détail posé plus haut et donne une explication naturelle à l’étrange."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire le début d’un récit fantastique",
+      "enonce": "Sujet d’écriture : rédigez une dizaine de lignes qui commencent une nouvelle fantastique. L’histoire se passe à Saint-Louis, un soir d’orage. Vous devez : 1) installer un cadre réaliste ; 2) faire surgir un événement étrange ; 3) utiliser le point de vue interne (« je ») ; 4) employer au moins trois mots du champ lexical de la peur et une question qui traduit le doute.",
+      "corrige_etapes": [
+        "Proposition : « Ce soir-là, l’orage grondait sur Saint-Louis et je rentrais seul par le pont Faidherbe, un cartable sur l’épaule. Les rues étaient vides. Soudain, au milieu du brouillard, une lampe s’alluma sans bruit sur un balcon que je savais abandonné. Un frisson glacé me parcourut. Était-ce un reflet de l’éclair ou quelqu’un m’attendait là-haut ? »",
+        "Vérification du cadre : lieu réel et précis (Saint-Louis, le pont), moment précis (un soir d’orage), personnage ordinaire.",
+        "Vérification des consignes : le « je » donne le point de vue interne ; « frisson », « glacé », « brouillard » forment le champ lexical de la peur ; la question « Était-ce un reflet... ? » exprime le doute. L’imparfait installe le décor et le passé simple fait surgir l’événement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une nouvelle se caractérise par :",
+      "options": [
+        "un récit très long avec beaucoup de personnages",
+        "un récit bref centré sur une seule action",
+        "un texte écrit uniquement en vers",
+        "un dialogue sans narrateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "La nouvelle est brève et concentre l’action sur un moment décisif."
+    },
+    {
+      "question": "Comment appelle-t-on la fin inattendue d’une nouvelle ?",
+      "options": [
+        "la chute",
+        "l’exposition",
+        "le refrain",
+        "la strophe"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chute est le dénouement surprenant."
+    },
+    {
+      "question": "Dans un conte merveilleux, la magie est :",
+      "options": [
+        "mise en doute",
+        "admise comme normale",
+        "toujours niée",
+        "toujours expliquée par la science"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le merveilleux accepte la magie sans étonnement."
+    },
+    {
+      "question": "Le fantastique repose sur :",
+      "options": [
+        "la certitude que le surnaturel existe",
+        "l’hésitation entre explication naturelle et surnaturelle",
+        "l’absence de tout événement étrange",
+        "la description scientifique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le doute face à l’inexplicable définit le fantastique."
+    },
+    {
+      "question": "Le cadre le plus propice à un récit fantastique est :",
+      "options": [
+        "un stade en plein midi",
+        "une route déserte dans le brouillard",
+        "une salle de classe pleine",
+        "un marché animé"
+      ],
+      "correctIndex": 1,
+      "explanation": "La nuit, le brouillard et l’isolement favorisent l’illusion et la peur."
+    },
+    {
+      "question": "Quel point de vue entretient le mieux le doute ?",
+      "options": [
+        "le point de vue interne",
+        "un résumé neutre",
+        "une liste",
+        "un dictionnaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le « je » partage ses perceptions limitées avec le lecteur."
+    },
+    {
+      "question": "« Était-ce le vent ou quelqu’un ? » est :",
+      "options": [
+        "une phrase déclarative",
+        "une phrase interrogative qui traduit le doute",
+        "un ordre",
+        "une description"
+      ],
+      "correctIndex": 1,
+      "explanation": "La question exprime l’hésitation du narrateur."
+    },
+    {
+      "question": "Dans un récit, l’imparfait sert surtout à :",
+      "options": [
+        "faire surgir un événement brusque",
+        "décrire un décor ou une situation durable",
+        "poser une question",
+        "conclure le récit"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’imparfait installe le décor ; le passé simple fait surgir l’action."
+    },
+    {
+      "question": "Une bonne chute doit être :",
+      "options": [
+        "sans aucun rapport avec l’histoire",
+        "logique et préparée par des indices",
+        "toujours « c’était un rêve »",
+        "absente"
+      ],
+      "correctIndex": 1,
+      "explanation": "La chute s’appuie sur des indices semés plus haut."
+    },
+    {
+      "question": "Une chute qui donne une explication rationnelle à l’étrange :",
+      "options": [
+        "confirme le surnaturel",
+        "met fin au doute",
+        "supprime le cadre",
+        "change le narrateur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle tranche en faveur de l’explication naturelle."
+    },
+    {
+      "question": "Parmi ces phrases, laquelle est fantastique ?",
+      "options": [
+        "Le lièvre parla à la hyène devant tout le village",
+        "Dans la pièce fermée à clé, des pas approchèrent et je crus rêver",
+        "Un élève prit le car rapide pour Dakar",
+        "La fée transforma la citrouille en carrosse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cadre réel, événement inexplicable et hésitation : c’est le fantastique."
+    }
+  ],
+  "fiche_memo": [
+    "Nouvelle = récit bref, une seule action, peu de personnages, et une chute qui surprend.",
+    "Réalisme : tout s’explique ; merveilleux : la magie est normale ; fantastique : cadre réel, événement inexplicable et hésitation.",
+    "Le doute est le cœur du fantastique : explication naturelle ou surnaturelle, le récit hésite.",
+    "Procédés de l’étrange : cadre isolé (nuit, brouillard), point de vue interne, champ lexical de la peur, phrases interrogatives et exclamatives.",
+    "Imparfait pour le décor durable, passé simple pour l’événement qui surgit.",
+    "Une bonne chute est logique : elle s’appuie sur des indices semés dans le récit."
+  ],
+  "lexique": [
+    {
+      "terme": "Nouvelle",
+      "definition": "Récit bref en prose, centré sur une action unique et terminé par une chute."
+    },
+    {
+      "terme": "Chute",
+      "definition": "Fin brève et inattendue d’une nouvelle qui donne un sens nouveau au récit."
+    },
+    {
+      "terme": "Merveilleux",
+      "definition": "Genre où la magie est acceptée comme normale, comme dans les contes."
+    },
+    {
+      "terme": "Fantastique",
+      "definition": "Genre où un événement inexplicable surgit dans un cadre réel et provoque l’hésitation."
+    },
+    {
+      "terme": "Point de vue interne",
+      "definition": "Récit raconté à travers les perceptions et les pensées d’un seul personnage."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble de mots du texte qui se rapportent à une même idée, comme la peur."
+    },
+    {
+      "terme": "Élément perturbateur",
+      "definition": "Événement qui rompt la situation initiale et lance l’action."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une nouvelle ?",
+      "back": "Un récit bref en prose, centré sur une seule action et terminé par une chute."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la chute ?",
+      "back": "La fin inattendue qui donne un sens nouveau à tout le récit."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qui définit le fantastique ?",
+      "back": "Un événement inexplicable dans un cadre réel, et l’hésitation entre explication naturelle et surnaturelle."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que se passe-t-il dans le merveilleux ?",
+      "back": "La magie est acceptée comme normale dès le début, sans étonnement."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quels procédés créent l’angoisse ?",
+      "back": "Cadre isolé, point de vue interne, champ lexical de la peur, questions et exclamations."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment réussir une chute ?",
+      "back": "Elle doit être logique et préparée par des indices posés dans le récit."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture",
+  "resume_court": "La nouvelle et le récit fantastique en classe de quatrième : un récit bref construit vers une chute, la différence entre le réalisme, le merveilleux et le fantastique, le doute du lecteur et les procédés qui créent l’étrange et l’angoisse (cadre, point de vue, vocabulaire, ponctuation).",
+  "schemas": [
+    {
+      "id": "4e-fr-01-chemin-doute",
+      "titre": "Le chemin du doute dans une nouvelle fantastique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la nouvelle fantastique : situation réaliste, événement étrange, doute croissant, chute qui tranche\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <defs>\n    <marker id=\"af1\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#0F172A\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Le chemin d’une nouvelle fantastique : le doute monte jusqu’à la chute</text>\n  <line x1=\"40\" y1=\"250\" x2=\"690\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af1)\"/>\n  <line x1=\"40\" y1=\"250\" x2=\"40\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af1)\"/>\n  <text x=\"48\" y=\"62\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">intensité du doute</text>\n  <text x=\"690\" y=\"270\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">déroulement du récit</text>\n  <polyline points=\"60,230 190,225 300,170 420,110 540,70\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"4\"/>\n  <line x1=\"540\" y1=\"70\" x2=\"640\" y2=\"215\" stroke=\"#3B82F6\" stroke-width=\"4\" stroke-dasharray=\"8 6\"/>\n  <g fill=\"#0F172A\"><circle cx=\"60\" cy=\"230\" r=\"6\"/><circle cx=\"190\" cy=\"225\" r=\"6\"/><circle cx=\"300\" cy=\"170\" r=\"6\"/><circle cx=\"420\" cy=\"110\" r=\"6\"/></g>\n  <circle cx=\"540\" cy=\"70\" r=\"8\" fill=\"#E85D3F\"/>\n  <circle cx=\"640\" cy=\"215\" r=\"8\" fill=\"#10B981\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"80\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\">1. Cadre réaliste</text>\n    <text x=\"190\" y=\"205\" text-anchor=\"middle\" font-weight=\"700\">2. Signe bizarre</text>\n    <text x=\"300\" y=\"150\" text-anchor=\"middle\" font-weight=\"700\">3. L’étrange surgit</text>\n    <text x=\"420\" y=\"92\" text-anchor=\"middle\" font-weight=\"700\">4. Hésitation</text>\n    <text x=\"540\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#E85D3F\">Sommet du doute</text>\n    <text x=\"640\" y=\"196\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#10B981\">5. Chute</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">\n    <text x=\"450\" y=\"140\">rêve ? hallucination ?</text>\n    <text x=\"450\" y=\"156\">phénomène surnaturel ?</text>\n    <text x=\"640\" y=\"236\" text-anchor=\"middle\">le récit tranche</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le récit commence dans un cadre réaliste : le doute est faible."
+        },
+        {
+          "num": 2,
+          "label": "Chaque indice étrange fait monter l’hésitation entre explication naturelle et surnaturelle."
+        },
+        {
+          "num": 3,
+          "label": "La chute, en bleu pointillé, tranche : le doute retombe d’un coup."
+        }
+      ]
+    }
+  ]
+}
