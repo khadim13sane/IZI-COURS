@@ -1,0 +1,524 @@
+{
+  "id": "4eme-maths-07-distances",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Distances",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Construire et calculer la distance d’un point à une droite et la distance entre deux droites parallèles.",
+    "Déterminer la position relative d’une droite et d’un cercle en comparant $d$ et $r$.",
+    "Construire la tangente à un cercle en l’un de ses points.",
+    "Utiliser la médiatrice d’un segment pour comparer des distances et partager le plan en régions."
+  ],
+  "prerequis": [
+    "Droites perpendiculaires et droites parallèles ; utilisation de l’équerre.",
+    "Cercle, centre, rayon et diamètre ; utilisation du compas.",
+    "Milieu d’un segment et médiatrice d’un segment."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment appelle-t-on deux droites qui forment un angle droit ?",
+      "options": [
+        "parallèles",
+        "perpendiculaires",
+        "sécantes seulement",
+        "confondues"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux droites qui forment un angle droit sont perpendiculaires."
+    },
+    {
+      "question": "Un cercle a un diamètre de $10$ cm. Quel est son rayon ?",
+      "options": [
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm",
+        "$2$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rayon est la moitié du diamètre : $10 \\div 2 = 5$ cm."
+    },
+    {
+      "question": "Quel instrument permet de tracer une perpendiculaire à une droite ?",
+      "options": [
+        "le compas seul",
+        "l’équerre",
+        "le rapporteur seul",
+        "la calculatrice"
+      ],
+      "correctIndex": 1,
+      "explanation": "On trace une perpendiculaire avec l’équerre (ou avec le compas et la règle)."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Distance d’un point à une droite",
+      "introduction": [
+        "Un élève de Thiès veut rejoindre la route nationale en marchant le moins possible depuis un champ. Quel chemin doit-il suivre ? Cette question très concrète est celle de la distance d'un point à une droite, qui permet ensuite de comparer un cercle et une droite."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le plus court chemin vers une droite",
+          "contenu": [
+            "Soit $(d)$ une droite et $A$ un point qui n'est pas sur $(d)$. On note $H$ le **pied de la perpendiculaire** à $(d)$ passant par $A$. Pour tout autre point $M$ de $(d)$, on a $AH < AM$ : le chemin le plus court de $A$ à la droite est le segment perpendiculaire. La longueur $AH$ est appelée la **distance du point $A$ à la droite $(d)$**.",
+            "Si $A$ appartient à $(d)$, sa distance à la droite est $0$. Dans tous les autres cas, la distance est un nombre strictement positif, et elle se mesure toujours le long de la perpendiculaire. Un segment oblique est toujours plus long."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Distance entre deux droites parallèles",
+          "contenu": [
+            "Soit $(d_1)$ et $(d_2)$ deux droites parallèles. Tous les points de $(d_1)$ sont à la même distance de $(d_2)$. Cette distance constante est la **distance entre les deux droites** : c'est la longueur d'un segment perpendiculaire aux deux droites, comme l'écartement entre les deux rails d'une voie ferrée.",
+            "Cette propriété permet de décrire l'ensemble des points situés à une distance donnée $k$ d'une droite $(d)$ : ce sont deux droites parallèles à $(d)$, une de chaque côté, à la distance $k$ de $(d)$. Par exemple, les points situés à $2$ cm de $(d)$ forment deux parallèles à $(d)$, situées à $2$ cm de part et d'autre."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Construire et mesurer la distance",
+          "contenu": [
+            "Pour construire la distance de $A$ à $(d)$, on place l'équerre contre la droite $(d)$, on la fait glisser jusqu'à ce que son second côté passe par $A$, puis on trace la perpendiculaire. Elle coupe $(d)$ en $H$, et on mesure $AH$ à la règle.",
+            "Ce tracé sert aussi à vérifier un calcul : si l'on mesure $AM$ pour plusieurs points $M$ de la droite, on constate que la plus petite valeur est obtenue pour $M = H$."
+          ],
+          "methode": {
+            "titre": "Construire la distance d’un point à une droite",
+            "etapes": [
+              "On place le point $A$ et la droite $(d)$.",
+              "On trace avec l’équerre la perpendiculaire à $(d)$ passant par $A$.",
+              "On note $H$ le point d’intersection avec $(d)$ et on code l’angle droit.",
+              "On mesure le segment $[AH]$ : sa longueur est la distance cherchée."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Droite et cercle",
+      "introduction": [
+        "Une route peut traverser un rond-point, le frôler ou passer à côté sans le toucher. En géométrie, ces trois situations correspondent aux trois positions d'une droite par rapport à un cercle, et elles se lisent sur une seule comparaison de longueurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les trois positions relatives",
+          "contenu": [
+            "Soit $\\mathcal{C}(O\\ ;\\ r)$ un cercle de centre $O$ et de rayon $r$, et $(d)$ une droite. On note $d$ la distance de $O$ à $(d)$. Pour connaître le nombre de points communs, on compare $d$ et $r$, comme le montre le schéma où les trois droites sont à des distances différentes du centre.",
+            "Si $d < r$, la droite est **sécante** au cercle : elle le coupe en deux points. Si $d = r$, la droite est **tangente** : elle touche le cercle en un seul point. Si $d > r$, la droite est **extérieure** : elle n'a aucun point commun avec le cercle."
+          ],
+          "tableau": {
+            "titre": "Position d’une droite par rapport à un cercle",
+            "headers": [
+              "Condition",
+              "Position",
+              "Points communs"
+            ],
+            "rows": [
+              [
+                "$d < r$",
+                "La droite est sécante au cercle",
+                "$2$ points"
+              ],
+              [
+                "$d = r$",
+                "La droite est tangente au cercle",
+                "$1$ point"
+              ],
+              [
+                "$d > r$",
+                "La droite est extérieure au cercle",
+                "$0$ point"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "La tangente en un point du cercle",
+          "contenu": [
+            "Une droite est **tangente** au cercle en $T$ si elle a avec lui un seul point commun, $T$. La tangente en $T$ est la droite perpendiculaire au rayon $[OT]$ en son extrémité $T$. Dans ce cas, la distance de $O$ à la tangente est $OT = r$, ce qui retrouve la condition $d = r$.",
+            "Réciproquement, si une droite passe par $T$, point du cercle, et est perpendiculaire à $(OT)$, alors elle est tangente au cercle. C'est la propriété qui sert à construire une tangente : on trace le rayon, puis la perpendiculaire en son extrémité."
+          ],
+          "formules": [
+            "d < r \\ \\text{(sécante)} \\quad d = r \\ \\text{(tangente)} \\quad d > r \\ \\text{(extérieure)}"
+          ],
+          "methode": {
+            "titre": "Construire la tangente au cercle en un point T",
+            "etapes": [
+              "On trace le cercle de centre $O$ et on place un point $T$ sur le cercle.",
+              "On trace le rayon $[OT]$, puis la droite $(OT)$.",
+              "On trace avec l’équerre la perpendiculaire à $(OT)$ passant par $T$.",
+              "Cette perpendiculaire est la tangente en $T$ : on code l’angle droit en $T$."
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Exemple de raisonnement",
+          "contenu": [
+            "Un cercle a pour rayon $r = 4$ cm. Une droite $(d)$ passe à $2{,}5$ cm de son centre. Comme $2{,}5 < 4$, la droite est sécante. Si elle passe à $4$ cm du centre, elle est tangente. Si elle passe à $6$ cm, elle est extérieure. On ne mesure jamais la distance à une seule extrémité d'un segment oblique : on mesure toujours la perpendiculaire issue du centre.",
+            "À Dakar, le plan d'un rond-point permet de s'entraîner : une avenue qui passe à moins d'un rayon du centre traverse le rond-point, une avenue qui passe exactement à un rayon le longe sans le traverser."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-07-positions"
+      ]
+    },
+    {
+      "titre": "Médiatrice et régionnement du plan",
+      "introduction": [
+        "Deux boutiques sont situées à deux endroits différents d'un quartier. À quelle boutique un client doit-il aller s'il veut parcourir la plus courte distance ? La médiatrice du segment qui joint les deux boutiques sépare les clients en deux groupes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La médiatrice : l’ensemble des points équidistants",
+          "contenu": [
+            "La **médiatrice** d'un segment $[AB]$ est la droite perpendiculaire à $(AB)$ qui passe par son milieu. Un point $M$ est sur la médiatrice si et seulement s'il est à égale distance de $A$ et de $B$ : $MA = MB$. C'est ce qui permet de la tracer au compas : on trace deux arcs de même rayon centrés en $A$ et en $B$, et la médiatrice passe par leurs deux points d'intersection."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Partager le plan en deux régions",
+          "contenu": [
+            "La médiatrice $(\\Delta)$ de $[AB]$ partage le plan en deux demi-plans. Tout point $M$ du demi-plan qui contient $A$ vérifie $MA < MB$ : il est plus proche de $A$ que de $B$. Tout point du demi-plan qui contient $B$ vérifie $MB < MA$. Les points de $(\\Delta)$ sont à égale distance des deux.",
+            "Si deux marchés $A$ et $B$ sont distants de $600$ m, un habitant situé à $200$ m de $A$ est forcément plus proche de $A$. Un habitant situé à $300$ m de chacun est sur la médiatrice. Le milieu $I$ de $[AB]$ est le seul point de la médiatrice situé sur le segment lui-même, et $IA = IB = 300$ m."
+          ],
+          "tableau": {
+            "titre": "Régionnement du plan par la médiatrice de [AB]",
+            "headers": [
+              "Position du point $M$",
+              "Comparaison des distances"
+            ],
+            "rows": [
+              [
+                "Du côté de $A$",
+                "$MA < MB$"
+              ],
+              [
+                "Sur la médiatrice",
+                "$MA = MB$"
+              ],
+              [
+                "Du côté de $B$",
+                "$MB < MA$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Les erreurs à éviter",
+          "contenu": [
+            "La distance d'un point à une droite n'est pas la longueur d'un segment oblique quelconque : c'est la longueur du segment perpendiculaire. La tangente n'est pas une droite qui « passe près » du cercle : elle a un seul point commun avec lui et elle est perpendiculaire au rayon en ce point."
+          ],
+          "attention": "Méthode et pièges fréquents : avant de conclure sur la position d'une droite et d'un cercle, calcule d'abord la distance $d$ du centre à la droite, puis compare-la au rayon $r$. Ne compare jamais le rayon à une distance oblique. Pour la médiatrice, retiens qu'elle est perpendiculaire à $[AB]$ ET qu'elle passe par le milieu : une seule de ces deux conditions ne suffit pas."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Position d’une droite et d’un cercle",
+      "enonce": "Un cercle $\\mathcal{C}$ a pour centre $O$ et pour rayon $4$ cm. Pour chaque droite, donner la position relative et le nombre de points communs : 1) $(d_1)$ est à $2$ cm de $O$ ; 2) $(d_2)$ est à $4$ cm de $O$ ; 3) $(d_3)$ est à $6$ cm de $O$.",
+      "corrige_etapes": [
+        "1) $d = 2 < r = 4$ : la droite $(d_1)$ est sécante au cercle, avec $2$ points communs.",
+        "2) $d = 4 = r$ : la droite $(d_2)$ est tangente au cercle, avec $1$ seul point commun, et elle est perpendiculaire au rayon en ce point.",
+        "3) $d = 6 > r = 4$ : la droite $(d_3)$ est extérieure au cercle, sans aucun point commun."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le plus court chemin vers une droite",
+      "enonce": "Un point $A$ est à $3$ cm d'une droite $(d)$, le pied de la perpendiculaire étant $H$. 1) Que vaut $AH$ ? 2) Un point $M$ de $(d)$ peut-il vérifier $AM = 2{,}5$ cm ? 3) On trouve un point $N$ de $(d)$ tel que $AN = 3{,}4$ cm : $N$ est-il le point $H$ ? Justifier.",
+      "corrige_etapes": [
+        "1) Par définition, $AH$ est la distance de $A$ à $(d)$ : $AH = 3$ cm.",
+        "2) Non : pour tout point $M$ de $(d)$, on a $AM \\ge AH = 3$ cm, car le chemin le plus court est la perpendiculaire. Une longueur de $2{,}5$ cm est donc impossible.",
+        "3) Non : $N$ n'est pas le point $H$, puisque $AN = 3{,}4 > 3 = AH$. Le segment $[AN]$ est oblique, donc plus long que la perpendiculaire $[AH]$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Points à une distance donnée d’une droite",
+      "enonce": "Soit $(d)$ une droite. 1) Quel est l'ensemble des points situés à $2$ cm de $(d)$ ? 2) Deux droites parallèles $(d_1)$ et $(d_2)$ sont distantes de $4$ cm. Un point $A$ est sur $(d_1)$ : à quelle distance de $(d_2)$ est-il ? 3) Un autre point $B$ de $(d_1)$ est-il à la même distance de $(d_2)$ ?",
+      "corrige_etapes": [
+        "1) L'ensemble des points situés à $2$ cm de $(d)$ est formé de deux droites parallèles à $(d)$, situées de part et d'autre de $(d)$, chacune à $2$ cm de $(d)$.",
+        "2) Comme $(d_1) \\parallel (d_2)$, tous les points de $(d_1)$ sont à la même distance de $(d_2)$ : le point $A$ est à $4$ cm de $(d_2)$.",
+        "3) Oui : le point $B$ est aussi à $4$ cm de $(d_2)$. La distance entre deux droites parallèles est constante, quel que soit le point choisi sur l'une d'elles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Construire une tangente",
+      "enonce": "On trace un cercle $\\mathcal{C}$ de centre $O$ et de rayon $3$ cm, et on place un point $T$ sur $\\mathcal{C}$. 1) Décrire la construction de la tangente $(t)$ au cercle en $T$. 2) Quelle est la distance de $O$ à $(t)$ ? 3) Justifier que $(t)$ n'a qu'un seul point commun avec $\\mathcal{C}$.",
+      "corrige_etapes": [
+        "1) On trace le rayon $[OT]$ puis la droite $(OT)$ ; avec l'équerre, on trace la perpendiculaire à $(OT)$ passant par $T$. Cette perpendiculaire est la tangente $(t)$ en $T$.",
+        "2) La distance de $O$ à $(t)$ est la longueur de la perpendiculaire issue de $O$, c'est-à-dire $OT = 3$ cm, égale au rayon.",
+        "3) Comme la distance de $O$ à $(t)$ vaut exactement le rayon, on a $d = r$ : la droite est tangente. Tout autre point $M$ de $(t)$ vérifie $OM > OT = 3$ cm, donc $M$ est à l'extérieur du cercle ; seul $T$ est sur le cercle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Deux marchés et la médiatrice",
+      "enonce": "Deux marchés $A$ et $B$ sont distants de $600$ m. On note $(\\Delta)$ la médiatrice de $[AB]$ et $I$ le milieu de $[AB]$. 1) Que vaut $IA$ ? 2) Un client $M_1$ vérifie $M_1A = 120$ m et $M_1B = 480$ m : vers quel marché est-il le plus proche ? 3) Un client $M_2$ vérifie $M_2A = M_2B = 400$ m : où se trouve-t-il ? 4) Un client $M_3$ vérifie $M_3A = 350$ m et $M_3B = 300$ m : de quel côté de $(\\Delta)$ est-il ?",
+      "corrige_etapes": [
+        "1) Le point $I$ est le milieu de $[AB]$, donc $IA = \\frac{600}{2} = 300$ m.",
+        "2) On a $M_1A = 120 < M_1B = 480$ : le client $M_1$ est plus proche de $A$, donc du côté de $A$ par rapport à $(\\Delta)$.",
+        "3) On a $M_2A = M_2B = 400$ m : le client $M_2$ est à égale distance des deux marchés, donc il est sur la médiatrice $(\\Delta)$.",
+        "4) On a $M_3B = 300 < M_3A = 350$ : le client $M_3$ est plus proche de $B$, donc du côté de $B$ par rapport à $(\\Delta)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un cercle et une droite à distance variable",
+      "enonce": "Soit $O$ un point situé à $6$ cm d'une droite $(d)$, et $H$ le pied de la perpendiculaire à $(d)$ passant par $O$. 1) Donner la position de $(d)$ par rapport aux cercles de centre $O$ et de rayons $4$ cm, $6$ cm et $8$ cm. 2) Pour quelles valeurs du rayon $r$ la droite $(d)$ est-elle sécante, tangente, extérieure ? 3) On choisit $r = 6$ cm. Quel est le point de contact ? Un point $M \\ne H$ de $(d)$ peut-il être sur le cercle ? Justifier.",
+      "corrige_etapes": [
+        "1) La distance de $O$ à $(d)$ est $d = OH = 6$ cm. Pour $r = 4$ cm, on a $d > r$ : la droite est extérieure. Pour $r = 6$ cm, $d = r$ : elle est tangente. Pour $r = 8$ cm, $d < r$ : elle est sécante.",
+        "2) La droite est sécante si $r > 6$ cm, tangente si $r = 6$ cm et extérieure si $r < 6$ cm.",
+        "3) Pour $r = 6$ cm, la droite est tangente en $H$, qui est le point de contact, et $(d)$ est perpendiculaire au rayon $[OH]$.",
+        "Un point $M \\ne H$ de $(d)$ vérifie $OM > OH = 6$ cm, car $H$ est le pied de la perpendiculaire, donc le point de $(d)$ le plus proche de $O$. Ce point $M$ est à plus de $6$ cm du centre, donc il n'est pas sur le cercle de rayon $6$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La distance d'un point $A$ à une droite $(d)$ est la longueur :",
+      "options": [
+        "d’un segment oblique quelconque",
+        "du segment perpendiculaire à $(d)$ issu de $A$",
+        "du plus long segment de $A$ à $(d)$",
+        "du segment parallèle à $(d)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La distance se mesure le long de la perpendiculaire à la droite, qui est le chemin le plus court."
+    },
+    {
+      "question": "Si $H$ est le pied de la perpendiculaire à $(d)$ issue de $A$, alors pour tout $M$ de $(d)$ :",
+      "options": [
+        "$AM < AH$",
+        "$AM \\le AH$",
+        "$AM \\ge AH$",
+        "$AM = 2\\,AH$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le segment perpendiculaire est le plus court : $AM \\ge AH$."
+    },
+    {
+      "question": "La distance entre deux droites parallèles est :",
+      "options": [
+        "nulle",
+        "variable selon le point choisi",
+        "constante",
+        "infinie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tous les points d’une des deux droites sont à la même distance de l’autre."
+    },
+    {
+      "question": "Les points situés à $3$ cm d'une droite $(d)$ forment :",
+      "options": [
+        "une seule droite",
+        "deux droites parallèles à $(d)$",
+        "un cercle",
+        "un segment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il y a une parallèle de chaque côté de $(d)$, à $3$ cm."
+    },
+    {
+      "question": "Une droite est tangente à un cercle de rayon $r$ lorsque la distance $d$ du centre à la droite vérifie :",
+      "options": [
+        "$d < r$",
+        "$d = r$",
+        "$d > r$",
+        "$d = 0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La droite est tangente quand $d = r$."
+    },
+    {
+      "question": "Si $d < r$, la droite et le cercle ont :",
+      "options": [
+        "aucun point commun",
+        "un point commun",
+        "deux points communs",
+        "une infinité de points communs"
+      ],
+      "correctIndex": 2,
+      "explanation": "La droite est sécante : elle coupe le cercle en deux points."
+    },
+    {
+      "question": "Si $d > r$, la droite est :",
+      "options": [
+        "sécante",
+        "tangente",
+        "extérieure",
+        "diamètre"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elle n’a aucun point commun avec le cercle."
+    },
+    {
+      "question": "La tangente en $T$ à un cercle de centre $O$ est :",
+      "options": [
+        "parallèle à $(OT)$",
+        "perpendiculaire à $(OT)$ en $T$",
+        "confondue avec $(OT)$",
+        "perpendiculaire à $(OT)$ en $O$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tangente est perpendiculaire au rayon $[OT]$ au point $T$."
+    },
+    {
+      "question": "Un point $M$ de la médiatrice de $[AB]$ vérifie :",
+      "options": [
+        "$MA < MB$",
+        "$MA > MB$",
+        "$MA = MB$",
+        "$MA = 2\\,MB$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les points de la médiatrice sont à égale distance de $A$ et de $B$."
+    },
+    {
+      "question": "Un point $M$ du côté de $A$ par rapport à la médiatrice de $[AB]$ vérifie :",
+      "options": [
+        "$MA < MB$",
+        "$MA = MB$",
+        "$MA > MB$",
+        "$MA + MB = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est plus proche de $A$ que de $B$."
+    },
+    {
+      "question": "Un cercle de rayon $5$ cm et une droite située à $5$ cm de son centre ont :",
+      "options": [
+        "aucun point commun",
+        "un seul point commun",
+        "deux points communs",
+        "trois points communs"
+      ],
+      "correctIndex": 1,
+      "explanation": "$d = r$ : la droite est tangente, avec un seul point commun."
+    }
+  ],
+  "fiche_memo": [
+    "La distance d'un point $A$ à une droite $(d)$ est la longueur $AH$ de la perpendiculaire ; pour tout $M$ de $(d)$, $AM \\ge AH$.",
+    "La distance entre deux droites parallèles est constante : c’est la longueur d’un segment perpendiculaire aux deux droites.",
+    "Droite et cercle : $d < r$ sécante (2 points), $d = r$ tangente (1 point), $d > r$ extérieure (0 point).",
+    "La tangente en $T$ est la perpendiculaire à $(OT)$ passant par $T$ ; la distance de $O$ à la tangente est $OT = r$.",
+    "Un point est sur la médiatrice de $[AB]$ si et seulement si $MA = MB$.",
+    "La médiatrice partage le plan : du côté de $A$, $MA < MB$ ; du côté de $B$, $MB < MA$."
+  ],
+  "lexique": [
+    {
+      "terme": "Distance à une droite",
+      "definition": "Longueur du segment perpendiculaire issu du point jusqu’à la droite."
+    },
+    {
+      "terme": "Pied de la perpendiculaire",
+      "definition": "Point où la perpendiculaire issue d’un point coupe la droite."
+    },
+    {
+      "terme": "Sécante",
+      "definition": "Droite qui coupe un cercle en deux points."
+    },
+    {
+      "terme": "Tangente",
+      "definition": "Droite qui touche un cercle en un seul point ; elle est perpendiculaire au rayon en ce point."
+    },
+    {
+      "terme": "Médiatrice",
+      "definition": "Droite perpendiculaire à un segment en son milieu, formée des points équidistants des extrémités."
+    },
+    {
+      "terme": "Équidistant",
+      "definition": "À égale distance de deux points ou de deux droites."
+    },
+    {
+      "terme": "Demi-plan",
+      "definition": "Chacune des deux régions du plan séparées par une droite."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la distance d’un point à une droite ?",
+      "back": "La longueur du segment perpendiculaire à la droite issu du point."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Pourquoi la perpendiculaire est-elle le plus court chemin ?",
+      "back": "Pour tout $M$ de $(d)$, on a $AM \\ge AH$ : un segment oblique est plus long."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quand une droite est-elle tangente à un cercle ?",
+      "back": "Quand la distance $d$ du centre à la droite est égale au rayon $r$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment construire la tangente en un point $T$ du cercle ?",
+      "back": "On trace la perpendiculaire à $(OT)$ passant par $T$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dit-on d’un point de la médiatrice de $[AB]$ ?",
+      "back": "Il vérifie $MA = MB$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que vaut la distance entre deux parallèles ?",
+      "back": "Une valeur constante : elle ne dépend pas du point choisi."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Les distances en classe de quatrième : distance d'un point à une droite, distance entre deux droites parallèles, position relative d'une droite et d'un cercle, tangente, médiatrice et régionnement du plan.",
+  "schemas": [
+    {
+      "id": "4e-maths-07-positions",
+      "titre": "Positions relatives d’une droite et d’un cercle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Un cercle de rayon 3 cm et trois droites : une sécante, une tangente et une extérieure, selon leur distance au centre\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Cercle C(O ; 3 cm) et position d'une droite : on compare d et r</text>\n  <circle cx=\"190\" cy=\"150\" r=\"75\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"190\" cy=\"150\" r=\"3\" fill=\"#0F172A\"/>\n  <text x=\"178\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <line x1=\"190\" y1=\"150\" x2=\"190\" y2=\"225\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <line x1=\"40\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"225\" x2=\"340\" y2=\"225\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"265\" x2=\"340\" y2=\"265\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"126.6\" cy=\"190\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"253.4\" cy=\"190\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"190\" cy=\"225\" r=\"5\" fill=\"#10B981\"/>\n  <rect x=\"190\" y=\"215\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"272\" y=\"184\" fill=\"#3B82F6\">(d1)</text>\n    <text x=\"272\" y=\"219\" fill=\"#10B981\">(d2)</text>\n    <text x=\"272\" y=\"259\" fill=\"#E85D3F\">(d3)</text>\n    <text x=\"198\" y=\"242\" fill=\"#10B981\">H</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"400\" y=\"70\" font-weight=\"700\" fill=\"#3B82F6\">(d1) : d = 1,6 cm &lt; r = 3 cm</text>\n    <text x=\"400\" y=\"90\">La droite est sécante : 2 points communs.</text>\n    <text x=\"400\" y=\"140\" font-weight=\"700\" fill=\"#10B981\">(d2) : d = OH = 3 cm = r</text>\n    <text x=\"400\" y=\"160\">La droite est tangente en H : 1 point commun,</text>\n    <text x=\"400\" y=\"178\">et (d2) est perpendiculaire au rayon [OH].</text>\n    <text x=\"400\" y=\"228\" font-weight=\"700\" fill=\"#E85D3F\">(d3) : d = 4,6 cm &gt; r = 3 cm</text>\n    <text x=\"400\" y=\"248\">La droite est extérieure : aucun point commun.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La droite $(d_1)$, à $1{,}6$ cm du centre, est sécante : $d < r$."
+        },
+        {
+          "num": 2,
+          "label": "La droite $(d_2)$ est tangente en $H$ : $d = OH = r$, et $(d_2) \\perp [OH]$."
+        },
+        {
+          "num": 3,
+          "label": "La droite $(d_3)$, à $4{,}6$ cm du centre, est extérieure : $d > r$."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "id": "4eme-maths-09-droites-remarquables",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Droites remarquables dans un triangle ; bissectrices et médianes",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Construire la bissectrice d’un angle et utiliser l’équidistance de ses points aux deux côtés.",
+    "Construire le cercle inscrit dans un triangle à partir de ses trois bissectrices.",
+    "Construire les médianes d’un triangle et utiliser la propriété du centre de gravité $AG = \\frac{2}{3}AA'$.",
+    "Distinguer médiatrices, hauteurs, bissectrices et médianes et leurs points de concours."
+  ],
+  "prerequis": [
+    "Milieu d’un segment, médiatrice, droites perpendiculaires.",
+    "Mesure et construction d’un angle au rapporteur.",
+    "Triangle isocèle et somme des angles d’un triangle ($180°$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La somme des angles d’un triangle vaut :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans tout triangle, la somme des trois angles est $180°$."
+    },
+    {
+      "question": "Si un angle de $80°$ est partagé en deux angles égaux, chacun mesure :",
+      "options": [
+        "$20°$",
+        "$40°$",
+        "$80°$",
+        "$160°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$80° \\div 2 = 40°$."
+    },
+    {
+      "question": "Quelle fraction de $9$ cm représentent les deux tiers ?",
+      "options": [
+        "$3$ cm",
+        "$4{,}5$ cm",
+        "$6$ cm",
+        "$7$ cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{2}{3} \\times 9 = 6$ cm."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Bissectrices et cercle inscrit",
+      "introduction": [
+        "Un menuisier de Dakar doit tailler le plus grand disque possible dans une planche triangulaire. Où doit-il placer le centre du disque ? La réponse se trouve à l'intersection des bissectrices du triangle, droites qui partagent chaque angle en deux angles égaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La bissectrice d’un angle",
+          "contenu": [
+            "La **bissectrice** d'un angle $\\widehat{xOy}$ est la demi-droite $[Oz)$ qui partage cet angle en deux angles de même mesure : $\\widehat{xOz} = \\widehat{zOy} = \\frac{\\widehat{xOy}}{2}$. Pour un angle de $80°$, la bissectrice forme avec chaque côté un angle de $40°$.",
+            "Pour la construire au compas, on trace un arc de cercle de centre $O$ qui coupe les deux côtés en $M$ et $N$, puis deux arcs de même rayon centrés en $M$ et en $N$. Ils se coupent en un point $P$, et la demi-droite $[OP)$ est la bissectrice.",
+            "**Propriété.** Tout point de la bissectrice d'un angle est équidistant des deux côtés de cet angle. Réciproquement, tout point situé à égale distance des deux côtés, à l'intérieur de l'angle, appartient à la bissectrice."
+          ],
+          "formules": [
+            "\\widehat{xOz} = \\widehat{zOy} = \\frac{\\widehat{xOy}}{2}"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les trois bissectrices et le cercle inscrit",
+          "contenu": [
+            "Dans un triangle $ABC$, les trois bissectrices des angles sont **concourantes** : elles se coupent en un même point $I$. Ce point est à égale distance des trois côtés, puisqu'il appartient aux trois bissectrices.",
+            "Le cercle de centre $I$ dont le rayon est la distance de $I$ à un côté est tangent aux trois côtés : c'est le **cercle inscrit** dans le triangle. Il touche chaque côté en un seul point. Le point $I$ est toujours à l'intérieur du triangle. C'est ce point que le menuisier cherche pour tailler le plus grand disque."
+          ],
+          "methode": {
+            "titre": "Construire le cercle inscrit d’un triangle",
+            "etapes": [
+              "On construit la bissectrice de deux angles du triangle.",
+              "Ces deux bissectrices se coupent en $I$, centre du cercle inscrit.",
+              "On trace la perpendiculaire à un côté passant par $I$ : son pied donne le point de contact.",
+              "Le rayon est la distance de $I$ à ce côté ; on trace le cercle au compas."
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Rappel : médiatrices et hauteurs",
+          "contenu": [
+            "Les trois **médiatrices** des côtés d'un triangle se coupent en un point $O$ équidistant des trois sommets : c'est le centre du cercle circonscrit. Les trois **hauteurs**, qui passent chacune par un sommet et sont perpendiculaires au côté opposé, se coupent en un point $H$ appelé orthocentre."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Médianes et centre de gravité",
+      "introduction": [
+        "Une plaque métallique triangulaire peut tenir en équilibre sur la pointe d'un crayon si on la pose au bon endroit. Ce point d'équilibre est le centre de gravité du triangle, et il se construit avec les médianes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La médiane d’un triangle",
+          "contenu": [
+            "Une **médiane** d'un triangle est le segment qui joint un sommet au milieu du côté opposé. Un triangle a trois médianes : $[AA']$, $[BB']$ et $[CC']$, où $A'$, $B'$ et $C'$ sont les milieux de $[BC]$, $[AC]$ et $[AB]$. Une médiane partage le triangle en deux triangles de même aire."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le centre de gravité",
+          "contenu": [
+            "Les trois médianes d'un triangle sont **concourantes** en un point $G$ appelé **centre de gravité** du triangle. Ce point est situé aux **deux tiers** de chaque médiane en partant du sommet : $AG = \\frac{2}{3} AA'$ et $GA' = \\frac{1}{3} AA'$, et de même pour les deux autres médianes.",
+            "Exemple : si $AA' = 9$ cm, alors $AG = \\frac{2}{3} \\times 9 = 6$ cm et $GA' = 3$ cm. On remarque que $AG = 2 \\times GA'$ : le point $G$ est deux fois plus proche du milieu du côté que du sommet. Comme les trois médianes jouent le même rôle, deux médianes suffisent à placer $G$."
+          ],
+          "formules": [
+            "AG = \\frac{2}{3}\\,AA' \\qquad GA' = \\frac{1}{3}\\,AA' \\qquad AG = 2\\,GA'"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer avec le centre de gravité",
+              "enonce": "Dans un triangle $ABC$, $G$ est le centre de gravité et $BB' = 12$ cm, où $B'$ est le milieu de $[AC]$. Calculer $BG$ et $GB'$.",
+              "etapes": [
+                "$G$ est le centre de gravité du triangle $ABC$, donc il est situé aux deux tiers de la médiane $[BB']$ en partant de $B$.",
+                "On calcule : $BG = \\frac{2}{3} \\times BB' = \\frac{2}{3} \\times 12 = 8$ cm.",
+                "Puis : $GB' = BB' - BG = 12 - 8 = 4$ cm, soit le tiers de la médiane."
+              ],
+              "conclusion": "$BG = 8$ cm et $GB' = 4$ cm."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Interprétation : le point d’équilibre",
+          "contenu": [
+            "Une plaque homogène de forme triangulaire reste en équilibre quand on la soutient en son centre de gravité. Les enseignes triangulaires des boutiques sont suspendues par ce point pour rester droites. Il se trouve toujours à l'intérieur du triangle, quelle que soit sa forme.",
+            "Un forgeron de Saint-Louis qui découpe une plaque de tôle triangulaire pour fabriquer un fanion sait que la plaque tiendra à plat sur un doigt posé en $G$. Pour le trouver, il lui suffit de tracer deux médianes avec une règle : leur intersection donne le point d'équilibre, sans aucune mesure compliquée. Le troisième tracé sert seulement à vérifier."
+          ],
+          "attention": "Méthode et pièges fréquents : les deux tiers se mesurent à partir du **sommet**, pas à partir du milieu du côté. Si $AA' = 9$ cm, $AG = 6$ cm (et non $3$ cm). Ne confonds pas la médiane, qui passe par le milieu du côté, avec la hauteur, qui est perpendiculaire au côté : elles ne coïncident que dans certains triangles."
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-09-medianes"
+      ]
+    },
+    {
+      "titre": "Synthèse : les quatre droites remarquables",
+      "introduction": [
+        "Un triangle possède quatre familles de droites remarquables. Chacune a une définition précise et un point de concours qui joue un rôle particulier. Le tableau suivant les regroupe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Tableau de synthèse",
+          "contenu": [
+            "Chaque famille contient trois droites qui se coupent en un même point. Pour ne pas les confondre, on retient pour chacune ce qu'elle a de caractéristique : un angle droit pour la hauteur, un milieu pour la médiane, un demi-angle pour la bissectrice, et les deux ensemble (angle droit et milieu) pour la médiatrice."
+          ],
+          "tableau": {
+            "titre": "Les quatre droites remarquables d’un triangle",
+            "headers": [
+              "Droite",
+              "Définition",
+              "Point de concours"
+            ],
+            "rows": [
+              [
+                "Médiatrice",
+                "Perpendiculaire à un côté en son milieu",
+                "Centre du cercle circonscrit"
+              ],
+              [
+                "Hauteur",
+                "Passe par un sommet, perpendiculaire au côté opposé",
+                "Orthocentre"
+              ],
+              [
+                "Bissectrice",
+                "Partage un angle en deux angles égaux",
+                "Centre du cercle inscrit"
+              ],
+              [
+                "Médiane",
+                "Joint un sommet au milieu du côté opposé",
+                "Centre de gravité"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le triangle isocèle",
+          "contenu": [
+            "Dans un triangle $ABC$ isocèle en $A$, avec $AB = AC$, quatre droites sont confondues : la médiatrice de $[BC]$, la hauteur issue de $A$, la bissectrice de l'angle $\\widehat{A}$ et la médiane issue de $A$. On dit que la droite $(AA')$, où $A'$ est le milieu de $[BC]$, est un **axe de symétrie** du triangle.",
+            "Conséquence : si $\\widehat{BAC} = 40°$, alors $\\widehat{BAA'} = 20°$, et comme la somme des angles vaut $180°$, $\\widehat{ABC} = \\widehat{ACB} = \\frac{180° - 40°}{2} = 70°$. Dans le triangle équilatéral, ces quatre droites sont confondues pour chacun des trois sommets."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Comment ne pas se tromper",
+          "contenu": [
+            "Pour savoir quelle droite utiliser, on lit l'énoncé avec soin : « à égale distance des sommets » conduit aux médiatrices, « à égale distance des côtés » aux bissectrices, « milieu » aux médianes, « perpendiculaire » aux hauteurs. Une figure bien codée avec des marques d'angles et de longueurs égales évite la plupart des confusions."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculs avec le centre de gravité",
+      "enonce": "Dans un triangle $ABC$, $G$ est le centre de gravité. $A'$, $B'$, $C'$ sont les milieux de $[BC]$, $[AC]$, $[AB]$. 1) On donne $AA' = 9$ cm : calculer $AG$ et $GA'$. 2) On donne $BB' = 12$ cm : calculer $BG$ et $GB'$. 3) On donne $CG = 5$ cm : calculer $CC'$.",
+      "corrige_etapes": [
+        "1) $G$ est aux deux tiers de la médiane $[AA']$ : $AG = \\frac{2}{3} \\times 9 = 6$ cm et $GA' = 9 - 6 = 3$ cm.",
+        "2) De même : $BG = \\frac{2}{3} \\times 12 = 8$ cm et $GB' = 12 - 8 = 4$ cm.",
+        "3) Comme $CG = \\frac{2}{3} \\times CC'$, on a $CC' = \\frac{3}{2} \\times CG = \\frac{3}{2} \\times 5 = 7{,}5$ cm, et $GC' = 7{,}5 - 5 = 2{,}5$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Bissectrices et cercle inscrit",
+      "enonce": "Un artisan de Ziguinchor veut découper le plus grand disque possible dans une plaque triangulaire $ABC$. On donne $\\widehat{A} = 70°$, $\\widehat{B} = 50°$ et $\\widehat{C} = 60°$. Les bissectrices se coupent en $I$. 1) Donner les mesures des angles formés par chaque bissectrice avec les côtés. 2) Le point $I$ est à $2$ cm de $(AB)$ : à quelle distance est-il de $(BC)$ et de $(AC)$ ? 3) Quel est le rayon du cercle inscrit et son diamètre ?",
+      "corrige_etapes": [
+        "1) Chaque bissectrice partage l'angle en deux : $\\frac{70°}{2} = 35°$ en $A$, $\\frac{50°}{2} = 25°$ en $B$ et $\\frac{60°}{2} = 30°$ en $C$.",
+        "2) Le point $I$ appartient aux trois bissectrices, donc il est équidistant des trois côtés : il est aussi à $2$ cm de $(BC)$ et de $(AC)$.",
+        "3) Le rayon du cercle inscrit est la distance de $I$ aux côtés, soit $2$ cm, et son diamètre est $2 \\times 2 = 4$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le triangle isocèle",
+      "enonce": "Le triangle $ABC$ est isocèle en $A$ avec $AB = AC = 10$ cm, $BC = 12$ cm et $\\widehat{BAC} = 40°$. $A'$ est le milieu de $[BC]$. 1) Calculer $BA'$. 2) Quelle est la nature de la droite $(AA')$ ? 3) Calculer $\\widehat{BAA'}$, $\\widehat{ABC}$ et $\\widehat{AA'B}$.",
+      "corrige_etapes": [
+        "1) $A'$ est le milieu de $[BC]$ : $BA' = \\frac{12}{2} = 6$ cm.",
+        "2) Le triangle est isocèle en $A$ : la droite $(AA')$ est à la fois médiane, hauteur, bissectrice de l'angle $\\widehat{A}$ et médiatrice de $[BC]$. C'est un axe de symétrie du triangle.",
+        "3) $(AA')$ est la bissectrice : $\\widehat{BAA'} = \\frac{40°}{2} = 20°$. La somme des angles donne $\\widehat{ABC} = \\frac{180° - 40°}{2} = 70°$. Comme $(AA')$ est aussi une hauteur, $\\widehat{AA'B} = 90°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Reconnaître la droite remarquable",
+      "enonce": "Pour chaque description, donner le nom de la droite remarquable et le point de concours des trois droites de cette famille : a) la droite perpendiculaire à $(BC)$ qui passe par $A$ ; b) la droite qui passe par $A$ et par le milieu de $[BC]$ ; c) la droite qui partage l'angle $\\widehat{A}$ en deux angles égaux ; d) la droite perpendiculaire à $[BC]$ en son milieu.",
+      "corrige_etapes": [
+        "a) C'est la hauteur issue de $A$ ; les trois hauteurs se coupent en l'orthocentre $H$.",
+        "b) C'est la médiane issue de $A$ ; les trois médianes se coupent au centre de gravité $G$, situé aux deux tiers de chaque médiane.",
+        "c) C'est la bissectrice de l'angle $\\widehat{A}$ ; les trois bissectrices se coupent au centre $I$ du cercle inscrit.",
+        "d) C'est la médiatrice de $[BC]$ ; les trois médiatrices se coupent au centre $O$ du cercle circonscrit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une enseigne triangulaire à Dakar",
+      "enonce": "Une enseigne triangulaire est suspendue à son centre de gravité $G$. Ses médianes mesurent $AA' = 15$ cm, $BB' = 18$ cm et $CC' = 12$ cm. 1) Calculer $AG$, $BG$ et $CG$. 2) Calculer $GA'$, $GB'$ et $GC'$. 3) Vérifier que, pour chaque médiane, $AG = 2 \\times GA'$ (et de même pour les deux autres).",
+      "corrige_etapes": [
+        "1) $AG = \\frac{2}{3} \\times 15 = 10$ cm ; $BG = \\frac{2}{3} \\times 18 = 12$ cm ; $CG = \\frac{2}{3} \\times 12 = 8$ cm.",
+        "2) $GA' = 15 - 10 = 5$ cm ; $GB' = 18 - 12 = 6$ cm ; $GC' = 12 - 8 = 4$ cm.",
+        "3) On vérifie : $2 \\times GA' = 10 = AG$ ; $2 \\times GB' = 12 = BG$ ; $2 \\times GC' = 8 = CG$. Le point $G$ est bien deux fois plus loin du sommet que du milieu du côté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : triangle isocèle et droites remarquables",
+      "enonce": "Soit $ABC$ un triangle isocèle en $A$, $A'$ le milieu de $[BC]$ et $AA' = 12$ cm. On note $G$ son centre de gravité, $I$ le centre de son cercle inscrit et $O$ le centre de son cercle circonscrit. 1) Montrer que $(AA')$ est à la fois médiane, hauteur, bissectrice et médiatrice. 2) Calculer $AG$ et $GA'$. 3) Montrer que $G$, $I$ et $O$ sont sur la droite $(AA')$. 4) On donne $\\widehat{BAC} = 50°$ : calculer $\\widehat{ABC}$ et l'angle formé par la bissectrice de $\\widehat{B}$ avec $(BC)$.",
+      "corrige_etapes": [
+        "1) Le triangle est isocèle en $A$ et $A'$ est le milieu de $[BC]$ : $(AA')$ est la médiane issue de $A$. Dans un triangle isocèle, la médiane issue du sommet principal est aussi hauteur, bissectrice et médiatrice de la base : c'est l'axe de symétrie du triangle.",
+        "2) $G$ est aux deux tiers de la médiane : $AG = \\frac{2}{3} \\times 12 = 8$ cm et $GA' = 12 - 8 = 4$ cm.",
+        "3) $G$ est sur la médiane $(AA')$. $I$ est sur la bissectrice de $\\widehat{A}$, qui est la droite $(AA')$. $O$ est sur la médiatrice de $[BC]$, qui est aussi la droite $(AA')$. Les trois points $G$, $I$ et $O$ sont donc alignés sur $(AA')$.",
+        "4) $\\widehat{ABC} = \\frac{180° - 50°}{2} = 65°$. La bissectrice de $\\widehat{B}$ forme avec $(BC)$ un angle de $\\frac{65°}{2} = 32{,}5°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La bissectrice d'un angle de $90°$ forme avec chaque côté un angle de :",
+      "options": [
+        "$30°$",
+        "$45°$",
+        "$60°$",
+        "$90°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$90° \\div 2 = 45°$."
+    },
+    {
+      "question": "Les points de la bissectrice d'un angle sont :",
+      "options": [
+        "équidistants des deux côtés",
+        "sur la médiatrice d’un côté",
+        "à la distance $0$ des deux côtés",
+        "tous à $1$ cm de l’angle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tout point de la bissectrice est à égale distance des deux côtés de l’angle."
+    },
+    {
+      "question": "Les trois bissectrices d'un triangle se coupent au centre :",
+      "options": [
+        "du cercle circonscrit",
+        "du cercle inscrit",
+        "de gravité",
+        "de l’orthocentre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le point de concours des bissectrices est le centre du cercle inscrit."
+    },
+    {
+      "question": "Le cercle inscrit dans un triangle est :",
+      "options": [
+        "tangent aux trois côtés",
+        "passant par les trois sommets",
+        "centré sur un sommet",
+        "extérieur au triangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il touche chaque côté en un seul point."
+    },
+    {
+      "question": "Une médiane joint un sommet :",
+      "options": [
+        "au milieu du côté opposé",
+        "au pied de la hauteur",
+        "au centre du cercle inscrit",
+        "à un autre sommet"
+      ],
+      "correctIndex": 0,
+      "explanation": "La médiane passe par le milieu du côté opposé."
+    },
+    {
+      "question": "Le centre de gravité $G$ est situé sur la médiane $[AA']$ à :",
+      "options": [
+        "la moitié de $[AA']$",
+        "un tiers de $A$",
+        "deux tiers de $A$",
+        "en $A'$ exactement"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a $AG = \\frac{2}{3}AA'$."
+    },
+    {
+      "question": "Si $AA' = 15$ cm, alors $AG$ vaut :",
+      "options": [
+        "$5$ cm",
+        "$7{,}5$ cm",
+        "$10$ cm",
+        "$12$ cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "$AG = \\frac{2}{3} \\times 15 = 10$ cm."
+    },
+    {
+      "question": "Si $AG = 8$ cm, alors $GA'$ vaut :",
+      "options": [
+        "$2$ cm",
+        "$4$ cm",
+        "$8$ cm",
+        "$16$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "$AG = 2 \\times GA'$, donc $GA' = 4$ cm."
+    },
+    {
+      "question": "Le point de concours des hauteurs s'appelle :",
+      "options": [
+        "le centre de gravité",
+        "l’orthocentre",
+        "le centre inscrit",
+        "le milieu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les trois hauteurs se coupent en l’orthocentre."
+    },
+    {
+      "question": "Dans un triangle isocèle en $A$, la médiane issue de $A$ est aussi :",
+      "options": [
+        "une hauteur seulement",
+        "une bissectrice seulement",
+        "une hauteur, une bissectrice et une médiatrice",
+        "aucune autre droite remarquable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les quatre droites sont confondues : c’est l’axe de symétrie du triangle."
+    },
+    {
+      "question": "Le centre du cercle circonscrit est le point de concours des :",
+      "options": [
+        "médiatrices",
+        "médianes",
+        "bissectrices",
+        "hauteurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les médiatrices se coupent au centre du cercle circonscrit."
+    }
+  ],
+  "fiche_memo": [
+    "La bissectrice d'un angle le partage en deux angles égaux ; ses points sont équidistants des deux côtés.",
+    "Les trois bissectrices se coupent au centre $I$ du cercle inscrit, tangent aux trois côtés.",
+    "Une médiane joint un sommet au milieu du côté opposé ; les trois médianes se coupent au centre de gravité $G$.",
+    "$G$ est aux deux tiers de chaque médiane à partir du sommet : $AG = \\frac{2}{3}AA'$ et $AG = 2\\,GA'$.",
+    "Médiatrices : cercle circonscrit ; hauteurs : orthocentre ; bissectrices : cercle inscrit ; médianes : centre de gravité.",
+    "Dans un triangle isocèle en $A$, médiatrice de la base, hauteur, bissectrice et médiane issues de $A$ sont confondues."
+  ],
+  "lexique": [
+    {
+      "terme": "Bissectrice",
+      "definition": "Demi-droite qui partage un angle en deux angles égaux."
+    },
+    {
+      "terme": "Cercle inscrit",
+      "definition": "Cercle tangent aux trois côtés d’un triangle ; son centre est le point de concours des bissectrices."
+    },
+    {
+      "terme": "Médiane",
+      "definition": "Segment qui joint un sommet d’un triangle au milieu du côté opposé."
+    },
+    {
+      "terme": "Centre de gravité",
+      "definition": "Point de concours des trois médianes, situé aux deux tiers de chacune à partir du sommet."
+    },
+    {
+      "terme": "Orthocentre",
+      "definition": "Point de concours des trois hauteurs d’un triangle."
+    },
+    {
+      "terme": "Concourantes",
+      "definition": "Se dit de droites qui passent par un même point."
+    },
+    {
+      "terme": "Équidistant",
+      "definition": "À égale distance de deux ou plusieurs éléments."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la bissectrice d’un angle ?",
+      "back": "La demi-droite qui le partage en deux angles égaux."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où se coupent les trois bissectrices d’un triangle ?",
+      "back": "Au centre du cercle inscrit, équidistant des trois côtés."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une médiane ?",
+      "back": "Le segment qui joint un sommet au milieu du côté opposé."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où est situé le centre de gravité sur une médiane ?",
+      "back": "Aux deux tiers à partir du sommet : $AG = \\frac{2}{3}AA'$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que représente le point de concours des médiatrices ?",
+      "back": "Le centre du cercle circonscrit au triangle."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que se passe-t-il dans un triangle isocèle en $A$ ?",
+      "back": "La médiane, la hauteur, la bissectrice et la médiatrice issues de $A$ sont confondues."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Les droites remarquables d'un triangle en classe de quatrième : bissectrices et cercle inscrit, médianes et centre de gravité situé aux deux tiers, rappel des médiatrices et des hauteurs, et cas du triangle isocèle.",
+  "schemas": [
+    {
+      "id": "4e-maths-09-medianes",
+      "titre": "Médianes et centre de gravité d’un triangle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec ses trois médianes qui se coupent au centre de gravité G, situé aux deux tiers de chaque médiane à partir du sommet\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Les trois médianes se coupent au centre de gravité G</text>\n  <polygon points=\"250,45 70,250 400,250\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"250\" y1=\"45\" x2=\"235.0\" y2=\"250.0\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"70\" y1=\"250\" x2=\"325.0\" y2=\"147.5\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"400\" y1=\"250\" x2=\"160.0\" y2=\"147.5\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <circle cx=\"240.0\" cy=\"181.7\" r=\"6\" fill=\"#0F172A\"/>\n  <circle cx=\"235.0\" cy=\"250.0\" r=\"4\" fill=\"#E85D3F\"/>\n  <circle cx=\"325.0\" cy=\"147.5\" r=\"4\" fill=\"#3B82F6\"/>\n  <circle cx=\"160.0\" cy=\"147.5\" r=\"4\" fill=\"#10B981\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"244\" y=\"36\">A</text><text x=\"52\" y=\"262\">B</text><text x=\"408\" y=\"262\">C</text>\n    <text x=\"249.0\" y=\"175.7\">G</text>\n    <text x=\"227.0\" y=\"274\">A'</text>\n    <text x=\"333.0\" y=\"145.5\">B'</text>\n    <text x=\"136.0\" y=\"145.5\">C'</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"470\" y=\"70\" font-weight=\"700\" fill=\"#E85D3F\">Une médiane</text>\n    <text x=\"470\" y=\"90\">joint un sommet au milieu</text>\n    <text x=\"470\" y=\"108\">du côté opposé : [AA'], [BB'], [CC'].</text>\n    <text x=\"470\" y=\"150\" font-weight=\"700\">Centre de gravité G</text>\n    <text x=\"470\" y=\"170\">Les trois médianes sont concourantes en G.</text>\n    <text x=\"470\" y=\"210\" font-weight=\"700\" fill=\"#3B82F6\">AG = 2/3 AA'</text>\n    <text x=\"470\" y=\"230\" font-weight=\"700\" fill=\"#10B981\">GA' = 1/3 AA'</text>\n    <text x=\"470\" y=\"256\">Ici AA' = 9 cm : AG = 6 cm et GA' = 3 cm.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$A'$, $B'$ et $C'$ sont les milieux de $[BC]$, $[AC]$ et $[AB]$ ; les trois médianes sont concourantes en $G$."
+        },
+        {
+          "num": 2,
+          "label": "Le point $G$ est aux deux tiers de chaque médiane en partant du sommet : $AG = \\frac{2}{3}AA'$ et $GA' = \\frac{1}{3}AA'$."
+        }
+      ]
+    }
+  ]
+}

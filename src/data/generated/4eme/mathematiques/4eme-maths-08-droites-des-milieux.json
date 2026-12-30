@@ -1,0 +1,513 @@
+{
+  "id": "4eme-maths-08-droites-des-milieux",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Droites des milieux",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Énoncer et utiliser le théorème de la droite des milieux pour calculer une longueur et prouver un parallélisme.",
+    "Utiliser la réciproque pour démontrer qu’un point est le milieu d’un segment.",
+    "Calculer le périmètre du triangle formé par les milieux des côtés d’un triangle.",
+    "Démontrer que les milieux des côtés d’un quadrilatère forment un parallélogramme."
+  ],
+  "prerequis": [
+    "Milieu d’un segment ; droites parallèles et perpendiculaires.",
+    "Propriétés du parallélogramme : côtés opposés parallèles et de même longueur.",
+    "Rédaction d’une démonstration : hypothèse, propriété, conclusion."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 10$ cm, que vaut $AI$ ?",
+      "options": [
+        "$2$ cm",
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le milieu partage le segment en deux parties égales : $AI = 10 \\div 2 = 5$ cm."
+    },
+    {
+      "question": "Dans un parallélogramme, les côtés opposés sont :",
+      "options": [
+        "perpendiculaires",
+        "parallèles et de même longueur",
+        "seulement de même longueur",
+        "toujours égaux aux diagonales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les côtés opposés d’un parallélogramme sont parallèles et ont la même longueur."
+    },
+    {
+      "question": "La moitié de $14$ est :",
+      "options": [
+        "$28$",
+        "$12$",
+        "$7$",
+        "$4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$14 \\div 2 = 7$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le théorème de la droite des milieux",
+      "introduction": [
+        "Deux piquets sont plantés aux milieux de deux côtés d'un champ triangulaire à Mbour. En tendant une corde entre eux, on obtient une droite qui ne passe par aucun sommet, et pourtant ses propriétés sont très précises : elle est parallèle au troisième côté et deux fois plus courte. C'est le théorème de la droite des milieux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’énoncé du théorème",
+          "contenu": [
+            "**Théorème.** Dans un triangle $ABC$, si $I$ est le milieu de $[AB]$ et si $J$ est le milieu de $[AC]$, alors la droite $(IJ)$ est parallèle à la droite $(BC)$ et $IJ = \\frac{BC}{2}$. On dit que $(IJ)$ est la **droite des milieux** relative au côté $[BC]$.",
+            "Ce théorème contient deux informations : un parallélisme et une relation entre deux longueurs. Sur le schéma, avec $BC = 8$ cm, on lit $IJ = 4$ cm. Les petits traits codent les segments de même longueur : $AI = IB$ et $AJ = JC$."
+          ],
+          "formules": [
+            "I \\in [AB],\\ J \\in [AC] \\text{ milieux} \\Rightarrow (IJ) \\parallel (BC) \\text{ et } IJ = \\frac{BC}{2}"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Utiliser le théorème dans un calcul",
+          "contenu": [
+            "Pour calculer une longueur, on rédige en trois temps : on cite l'hypothèse, on applique le théorème, on conclut. Exemple : dans le triangle $ABC$ avec $BC = 10$ cm, $I$ milieu de $[AB]$ et $J$ milieu de $[AC]$. On a $IJ = \\frac{BC}{2} = \\frac{10}{2} = 5$ cm. Inversement, si $IJ = 3{,}5$ cm, alors $BC = 2 \\times IJ = 7$ cm.",
+            "Le parallélisme donne aussi des angles : comme $(IJ) \\parallel (BC)$, les angles $\\widehat{AIJ}$ et $\\widehat{ABC}$ sont **correspondants**, donc égaux. Si $\\widehat{ABC} = 62°$, alors $\\widehat{AIJ} = 62°$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une longueur avec la droite des milieux",
+              "enonce": "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ celui de $[AC]$. On donne $BC = 9$ cm. Calculer $IJ$ et indiquer la position de $(IJ)$ par rapport à $(BC)$.",
+              "etapes": [
+                "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ est le milieu de $[AC]$.",
+                "D'après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$.",
+                "On calcule : $IJ = \\frac{9}{2} = 4{,}5$ cm."
+              ],
+              "conclusion": "$IJ = 4{,}5$ cm et $(IJ)$ est parallèle à $(BC)$."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le triangle des milieux",
+          "contenu": [
+            "Si $I$, $J$ et $K$ sont les milieux de $[AB]$, $[AC]$ et $[BC]$, on obtient le **triangle des milieux** $IJK$. En appliquant le théorème à chaque côté, on trouve $IJ = \\frac{BC}{2}$, $IK = \\frac{AC}{2}$ et $JK = \\frac{AB}{2}$.",
+            "Le périmètre du triangle $IJK$ est donc $\\frac{BC + AC + AB}{2}$, c'est-à-dire la **moitié du périmètre** de $ABC$. Ce triangle partage de plus le triangle $ABC$ en quatre petits triangles de même forme et de mêmes dimensions."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-08-triangle-milieux"
+      ]
+    },
+    {
+      "titre": "La réciproque : prouver qu’un point est un milieu",
+      "introduction": [
+        "Le théorème direct part de deux milieux pour obtenir un parallélisme. La réciproque fait le chemin inverse : elle part d'un milieu et d'un parallélisme pour prouver qu'un second point est aussi un milieu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’énoncé de la réciproque",
+          "contenu": [
+            "**Réciproque.** Dans un triangle $ABC$, si $I$ est le milieu de $[AB]$ et si la droite passant par $I$ et parallèle à $(BC)$ coupe $[AC]$ en $J$, alors $J$ est le milieu de $[AC]$.",
+            "Cette propriété sert à démontrer qu'un point est un milieu, ce que le théorème direct ne permet pas. Les deux hypothèses sont indispensables : le milieu $I$ **et** le parallélisme avec le troisième côté."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Démontrer qu’un point est un milieu",
+              "enonce": "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$. La parallèle à $(BC)$ passant par $I$ coupe $[AC]$ en $J$. On donne $AC = 9$ cm. Montrer que $J$ est le milieu de $[AC]$ et calculer $AJ$.",
+              "etapes": [
+                "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et la droite $(IJ)$ est parallèle à $(BC)$ avec $J \\in [AC]$.",
+                "D'après la réciproque du théorème de la droite des milieux, $J$ est le milieu de $[AC]$.",
+                "On calcule : $AJ = \\frac{AC}{2} = \\frac{9}{2} = 4{,}5$ cm."
+              ],
+              "conclusion": "$J$ est le milieu de $[AC]$ et $AJ = 4{,}5$ cm."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Direct ou réciproque : que choisir ?",
+          "contenu": [
+            "On choisit le théorème selon ce que l'on connaît. Si l'on connaît deux milieux et que l'on veut un parallélisme ou une longueur, on utilise le théorème direct. Si l'on connaît un milieu et un parallélisme et que l'on veut prouver un second milieu, on utilise la réciproque. Le tableau ci-dessous résume les deux situations."
+          ],
+          "tableau": {
+            "titre": "Direct et réciproque",
+            "headers": [
+              "",
+              "Théorème direct",
+              "Réciproque"
+            ],
+            "rows": [
+              [
+                "On connaît",
+                "deux milieux $I$ et $J$",
+                "un milieu $I$ et un parallélisme"
+              ],
+              [
+                "On obtient",
+                "un parallélisme et une longueur",
+                "un second milieu $J$"
+              ],
+              [
+                "Exemple",
+                "$IJ = \\frac{BC}{2}$",
+                "$AJ = JC$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Rédiger correctement",
+          "contenu": [
+            "Une démonstration de géométrie comporte toujours trois parties : les **données** de l'énoncé, la **propriété** utilisée (citée par son nom) et la **conclusion**. Il faut vérifier que toutes les hypothèses de la propriété sont bien présentes avant de l'appliquer. Une figure codée aide à voir quel triangle on considère."
+          ],
+          "methode": {
+            "titre": "Choisir et rédiger avec la droite des milieux",
+            "etapes": [
+              "On repère le triangle et les points : sont-ils des milieux ? y a-t-il un parallélisme ?",
+              "On choisit le théorème direct (deux milieux) ou la réciproque (un milieu et un parallélisme).",
+              "On écrit les hypothèses, la propriété citée, puis la conclusion avec un calcul si besoin.",
+              "On vérifie la cohérence : $IJ$ doit valoir la moitié de $BC$."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Application au quadrilatère : le théorème de Varignon",
+      "introduction": [
+        "Si l'on relie les milieux des quatre côtés d'un quadrilatère quelconque, la figure obtenue a toujours la même forme, quel que soit le quadrilatère de départ. C'est une jolie application de la droite des milieux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le théorème de Varignon",
+          "contenu": [
+            "Soit $ABCD$ un quadrilatère, et $I$, $J$, $K$, $L$ les milieux de $[AB]$, $[BC]$, $[CD]$ et $[DA]$. **Le quadrilatère $IJKL$ est un parallélogramme.** Pour le démontrer, on trace la diagonale $[AC]$ et on utilise la droite des milieux deux fois.",
+            "Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[BC]$ : donc $(IJ) \\parallel (AC)$ et $IJ = \\frac{AC}{2}$. Dans le triangle $ADC$, $L$ et $K$ sont les milieux de $[AD]$ et $[DC]$ : donc $(LK) \\parallel (AC)$ et $LK = \\frac{AC}{2}$. Ainsi $(IJ) \\parallel (LK)$ et $IJ = LK$ : deux côtés opposés de $IJKL$ sont parallèles et de même longueur, donc $IJKL$ est un parallélogramme."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Longueurs des côtés et cas particuliers",
+          "contenu": [
+            "Le même raisonnement avec la diagonale $[BD]$ donne $IL = JK = \\frac{BD}{2}$. Les côtés du parallélogramme $IJKL$ valent donc la moitié des diagonales du quadrilatère de départ : $IJ = KL = \\frac{AC}{2}$ et $IL = JK = \\frac{BD}{2}$.",
+            "Si les diagonales $[AC]$ et $[BD]$ ont la même longueur, alors $IJ = IL$ et $IJKL$ est un **losange**. Dans un rectangle, les diagonales sont égales : en reliant les milieux des côtés d'un terrain rectangulaire, on dessine donc un losange. Si les diagonales sont perpendiculaires, $IJKL$ est un **rectangle**."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Les erreurs à éviter",
+          "contenu": [
+            "Les points $I$ et $J$ doivent être les milieux de **deux côtés du même triangle**. On ne peut pas appliquer le théorème avec deux milieux pris dans deux triangles différents. Il faut aussi citer le troisième côté : $IJ = \\frac{BC}{2}$ lie la droite des milieux au côté qui lui est parallèle, et non à un autre côté."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le théorème direct (deux milieux donnent un parallélisme) avec sa réciproque (un milieu et un parallélisme donnent un second milieu). Ne dis pas « $IJ = BC$ » : la droite des milieux mesure la **moitié** du côté parallèle. Et si l'énoncé ne dit pas que $J$ est un milieu, tu dois d'abord le démontrer avec la réciproque."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calcul et parallélisme",
+      "enonce": "Dans un triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ le milieu de $[AC]$. 1) On donne $BC = 10$ cm : calculer $IJ$. 2) On donne $IJ = 3{,}5$ cm : calculer $BC$. 3) On donne $\\widehat{ABC} = 62°$ : donner la mesure de $\\widehat{AIJ}$ et justifier.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. D'après le théorème de la droite des milieux, $IJ = \\frac{BC}{2} = \\frac{10}{2} = 5$ cm.",
+        "2) Toujours d'après le théorème, $BC = 2 \\times IJ = 2 \\times 3{,}5 = 7$ cm.",
+        "3) On a $(IJ) \\parallel (BC)$, donc les angles $\\widehat{AIJ}$ et $\\widehat{ABC}$ sont correspondants et égaux : $\\widehat{AIJ} = 62°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "La réciproque",
+      "enonce": "Dans un triangle $ABC$, $I$ est le milieu de $[AB]$. La parallèle à $(BC)$ passant par $I$ coupe $[AC]$ en $J$. On donne $AC = 9$ cm. 1) Montrer que $J$ est le milieu de $[AC]$. 2) Calculer $AJ$ et $JC$. 3) Si $BC = 12$ cm, calculer $IJ$.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $(IJ) \\parallel (BC)$ avec $J \\in [AC]$. D'après la réciproque de la droite des milieux, $J$ est le milieu de $[AC]$.",
+        "2) Comme $J$ est le milieu de $[AC]$, $AJ = JC = \\frac{9}{2} = 4{,}5$ cm.",
+        "3) D'après le théorème direct, $IJ = \\frac{BC}{2} = \\frac{12}{2} = 6$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le triangle des milieux",
+      "enonce": "Un triangle $ABC$ vérifie $AB = 6$ cm, $AC = 8$ cm et $BC = 10$ cm. On note $I$, $J$, $K$ les milieux de $[AB]$, $[AC]$ et $[BC]$. 1) Calculer $IJ$, $IK$ et $JK$. 2) Calculer le périmètre de $IJK$ et le comparer à celui de $ABC$.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, on applique le théorème de la droite des milieux à chaque côté : $IJ = \\frac{BC}{2} = 5$ cm ; $IK = \\frac{AC}{2} = 4$ cm ; $JK = \\frac{AB}{2} = 3$ cm.",
+        "2) Le périmètre de $IJK$ est $5 + 4 + 3 = 12$ cm. Celui de $ABC$ est $6 + 8 + 10 = 24$ cm.",
+        "Le périmètre de $IJK$ est donc la moitié de celui de $ABC$ : $12 = \\frac{24}{2}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Théorème de Varignon",
+      "enonce": "$ABCD$ est un quadrilatère avec $AC = 10$ cm et $BD = 6$ cm. $I$, $J$, $K$, $L$ sont les milieux de $[AB]$, $[BC]$, $[CD]$, $[DA]$. 1) Dans le triangle $ABC$, que peut-on dire de $(IJ)$ ? 2) Dans le triangle $ADC$, que peut-on dire de $(LK)$ ? 3) En déduire la nature de $IJKL$. 4) Calculer son périmètre.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[BC]$ : $(IJ) \\parallel (AC)$ et $IJ = \\frac{AC}{2} = 5$ cm.",
+        "2) Dans le triangle $ADC$, $L$ et $K$ sont les milieux de $[AD]$ et $[DC]$ : $(LK) \\parallel (AC)$ et $LK = \\frac{AC}{2} = 5$ cm.",
+        "3) Les droites $(IJ)$ et $(LK)$ sont parallèles à $(AC)$ et $IJ = LK = 5$ cm. Deux côtés opposés sont parallèles et de même longueur : $IJKL$ est un parallélogramme.",
+        "4) De même, avec la diagonale $[BD]$, $IL = JK = \\frac{BD}{2} = 3$ cm. Le périmètre est $2 \\times (5 + 3) = 16$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un terrain rectangulaire à Dakar",
+      "enonce": "Un terrain rectangulaire $ABCD$ à Dakar a des diagonales $AC = BD = 20$ m. On relie les milieux $I$, $J$, $K$, $L$ des quatre côtés par une clôture. 1) Quelle est la nature de $IJKL$ ? 2) Calculer la longueur de chaque côté de la clôture. 3) Calculer la longueur totale de la clôture et son coût à $2\\,500$ FCFA le mètre.",
+      "corrige_etapes": [
+        "1) Dans le quadrilatère $ABCD$, $IJKL$ est un parallélogramme (théorème de Varignon). Les diagonales d'un rectangle sont égales, donc $IJ = \\frac{AC}{2} = \\frac{BD}{2} = IL$ : le parallélogramme a deux côtés consécutifs égaux, c'est un losange.",
+        "2) Chaque côté mesure $\\frac{20}{2} = 10$ m.",
+        "3) La longueur de la clôture est $4 \\times 10 = 40$ m. Son coût est $40 \\times 2\\,500 = 100\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un parallélogramme dans le triangle",
+      "enonce": "Soit $ABC$ un triangle avec $AB = 8$ cm et $BC = 12$ cm. $I$ est le milieu de $[AB]$ et $J$ le milieu de $[AC]$. La parallèle à $(AB)$ passant par $J$ coupe $[BC]$ en $K$. 1) Calculer $IJ$ et justifier $(IJ) \\parallel (BC)$. 2) Montrer que $K$ est le milieu de $[BC]$. 3) Montrer que $IJKB$ est un parallélogramme. 4) Calculer son périmètre.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. D'après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2} = 6$ cm.",
+        "2) Dans le triangle $ABC$, $J$ est le milieu de $[AC]$ et $(JK) \\parallel (AB)$ avec $K \\in [BC]$. D'après la réciproque, $K$ est le milieu de $[BC]$, donc $BK = 6$ cm.",
+        "3) On a $(IJ) \\parallel (BK)$, car $(BK)$ est la droite $(BC)$, et $(JK) \\parallel (IB)$, car $(IB)$ est la droite $(AB)$. Les côtés opposés de $IJKB$ sont parallèles deux à deux : c'est un parallélogramme.",
+        "4) Dans le parallélogramme, $IB = JK = \\frac{AB}{2} = 4$ cm et $IJ = BK = 6$ cm. Le périmètre est $2 \\times (6 + 4) = 20$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans un triangle $ABC$, si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ)$ est :",
+      "options": [
+        "perpendiculaire à $(BC)$",
+        "parallèle à $(BC)$",
+        "confondue avec $(BC)$",
+        "parallèle à $(AB)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "D’après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$."
+    },
+    {
+      "question": "Avec les mêmes hypothèses, $IJ$ vaut :",
+      "options": [
+        "$BC$",
+        "$2\\,BC$",
+        "$\\frac{BC}{2}$",
+        "$\\frac{BC}{4}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La droite des milieux mesure la moitié du côté parallèle : $IJ = \\frac{BC}{2}$."
+    },
+    {
+      "question": "Si $BC = 14$ cm, alors $IJ$ vaut :",
+      "options": [
+        "$7$ cm",
+        "$14$ cm",
+        "$28$ cm",
+        "$21$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$IJ = \\frac{14}{2} = 7$ cm."
+    },
+    {
+      "question": "Si $IJ = 5$ cm, alors $BC$ vaut :",
+      "options": [
+        "$2{,}5$ cm",
+        "$5$ cm",
+        "$10$ cm",
+        "$15$ cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "$BC = 2 \\times IJ = 10$ cm."
+    },
+    {
+      "question": "La réciproque permet de démontrer :",
+      "options": [
+        "qu’un angle est droit",
+        "qu’un point est le milieu d’un segment",
+        "que deux droites sont perpendiculaires",
+        "qu’un triangle est isocèle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un milieu et un parallélisme, on prouve qu’un second point est un milieu."
+    },
+    {
+      "question": "Pour utiliser la réciproque, on doit connaître :",
+      "options": [
+        "deux milieux",
+        "un milieu et un parallélisme",
+        "deux angles droits",
+        "deux longueurs égales"
+      ],
+      "correctIndex": 1,
+      "explanation": "On part d’un milieu $I$ et d’une parallèle au troisième côté passant par $I$."
+    },
+    {
+      "question": "Le périmètre du triangle des milieux est égal à :",
+      "options": [
+        "au périmètre du triangle",
+        "au double du périmètre",
+        "à la moitié du périmètre",
+        "au quart du périmètre"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chaque côté du triangle des milieux vaut la moitié du côté parallèle."
+    },
+    {
+      "question": "Les milieux des côtés d'un quadrilatère quelconque forment toujours :",
+      "options": [
+        "un carré",
+        "un rectangle",
+        "un parallélogramme",
+        "un trapèze"
+      ],
+      "correctIndex": 2,
+      "explanation": "C’est le théorème de Varignon."
+    },
+    {
+      "question": "Dans le théorème de Varignon, les côtés de $IJKL$ sont parallèles :",
+      "options": [
+        "aux côtés de $ABCD$",
+        "aux diagonales de $ABCD$",
+        "aux hauteurs de $ABCD$",
+        "à aucune droite particulière"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(IJ)$ est parallèle à $(AC)$ et $(IL)$ est parallèle à $(BD)$."
+    },
+    {
+      "question": "Si les diagonales de $ABCD$ sont égales, $IJKL$ est :",
+      "options": [
+        "un losange",
+        "un trapèze",
+        "un triangle",
+        "un cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux côtés consécutifs valent $\\frac{AC}{2}$ et $\\frac{BD}{2}$, donc ils sont égaux."
+    },
+    {
+      "question": "Si $I$ est le milieu de $[AB]$ et si $(IJ) \\parallel (BC)$ avec $J \\in [AC]$, alors :",
+      "options": [
+        "$J$ est le milieu de $[AC]$",
+        "$IJ = BC$",
+        "$(IJ) \\perp (AB)$",
+        "$AJ = AB$"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la réciproque du théorème de la droite des milieux."
+    }
+  ],
+  "fiche_memo": [
+    "Si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$.",
+    "Réciproque : un milieu et une parallèle au troisième côté suffisent pour prouver que le second point est un milieu.",
+    "Direct : deux milieux donnent un parallélisme et une longueur ; réciproque : un milieu et un parallélisme donnent un milieu.",
+    "Le triangle des milieux a un périmètre égal à la moitié de celui du triangle de départ.",
+    "Théorème de Varignon : les milieux des côtés d'un quadrilatère forment un parallélogramme de côtés $\\frac{AC}{2}$ et $\\frac{BD}{2}$.",
+    "Une démonstration se rédige en trois temps : données, propriété citée, conclusion."
+  ],
+  "lexique": [
+    {
+      "terme": "Milieu",
+      "definition": "Point d’un segment situé à égale distance de ses deux extrémités."
+    },
+    {
+      "terme": "Droite des milieux",
+      "definition": "Droite qui joint les milieux de deux côtés d’un triangle."
+    },
+    {
+      "terme": "Réciproque",
+      "definition": "Propriété obtenue en échangeant l’hypothèse et la conclusion d’un théorème."
+    },
+    {
+      "terme": "Triangle des milieux",
+      "definition": "Triangle dont les sommets sont les milieux des trois côtés d’un triangle."
+    },
+    {
+      "terme": "Parallélogramme",
+      "definition": "Quadrilatère dont les côtés opposés sont parallèles deux à deux."
+    },
+    {
+      "terme": "Losange",
+      "definition": "Parallélogramme dont les quatre côtés ont la même longueur."
+    },
+    {
+      "terme": "Angles correspondants",
+      "definition": "Angles situés du même côté de la sécante, qui sont égaux quand les droites sont parallèles."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Théorème",
+      "front": "Que dit le théorème de la droite des milieux ?",
+      "back": "Si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$."
+    },
+    {
+      "tag": "Réciproque",
+      "front": "Que dit la réciproque ?",
+      "back": "Si $I$ est le milieu de $[AB]$ et $(IJ) \\parallel (BC)$ avec $J \\in [AC]$, alors $J$ est le milieu de $[AC]$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quand utilise-t-on la réciproque ?",
+      "back": "Quand on connaît un milieu et un parallélisme et que l’on veut prouver un second milieu."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le périmètre du triangle des milieux ?",
+      "back": "La moitié du périmètre du triangle de départ."
+    },
+    {
+      "tag": "Théorème",
+      "front": "Que dit le théorème de Varignon ?",
+      "back": "Les milieux des côtés d’un quadrilatère forment un parallélogramme."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quand $IJKL$ est-il un losange ?",
+      "back": "Quand les diagonales de $ABCD$ ont la même longueur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "La droite des milieux en classe de quatrième : théorème direct (parallélisme et longueur), théorème réciproque pour démontrer qu'un point est le milieu d'un segment, périmètre du triangle des milieux et théorème de Varignon sur le quadrilatère.",
+  "schemas": [
+    {
+      "id": "4e-maths-08-triangle-milieux",
+      "titre": "Droite des milieux dans le triangle ABC",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec I milieu de AB et J milieu de AC : la droite IJ est parallèle à BC et IJ vaut la moitié de BC\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Droite des milieux : (IJ) // (BC) et IJ = BC / 2</text>\n  <polygon points=\"220,40 80,240 380,240\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"150\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"189.9\" y1=\"93.4\" x2=\"180.1\" y2=\"86.6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"119.9\" y1=\"193.4\" x2=\"110.1\" y2=\"186.6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"264.7\" y1=\"86.3\" x2=\"255.3\" y2=\"93.7\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"344.7\" y1=\"186.3\" x2=\"335.3\" y2=\"193.7\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"150\" cy=\"140\" r=\"4\" fill=\"#E85D3F\"/>\n  <circle cx=\"300\" cy=\"140\" r=\"4\" fill=\"#E85D3F\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"214\" y=\"32\">A</text><text x=\"62\" y=\"252\">B</text><text x=\"386\" y=\"252\">C</text>\n    <text x=\"126\" y=\"140\">I</text><text x=\"308\" y=\"140\">J</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"225\" y=\"132\" fill=\"#E85D3F\">IJ = 4 cm</text>\n    <text x=\"205\" y=\"262\" fill=\"#3B82F6\">BC = 8 cm</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"440\" y=\"80\" font-weight=\"700\" fill=\"#E85D3F\">Hypothèse</text>\n    <text x=\"440\" y=\"100\">I milieu de [AB] et J milieu de [AC].</text>\n    <text x=\"440\" y=\"150\" font-weight=\"700\" fill=\"#10B981\">Conclusion</text>\n    <text x=\"440\" y=\"170\">1) (IJ) est parallèle à (BC).</text>\n    <text x=\"440\" y=\"190\">2) IJ = BC / 2.</text>\n    <text x=\"440\" y=\"240\" font-weight=\"700\">Les traits sur les côtés codent</text>\n    <text x=\"440\" y=\"258\">les segments de même longueur.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$I$ et $J$ sont les milieux de $[AB]$ et de $[AC]$ : les traits codent $AI = IB$ et $AJ = JC$."
+        },
+        {
+          "num": 2,
+          "label": "La droite $(IJ)$ est parallèle à $(BC)$ et $IJ = \\frac{BC}{2}$ : ici $BC = 8$ cm et $IJ = 4$ cm."
+        }
+      ]
+    }
+  ]
+}

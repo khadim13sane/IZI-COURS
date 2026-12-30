@@ -1,0 +1,523 @@
+{
+  "id": "4eme-maths-10-triangle-rectangle",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Triangle rectangle",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Reconnaître l’hypoténuse et utiliser le cercle circonscrit à un triangle rectangle.",
+    "Utiliser le théorème de Pythagore pour calculer la longueur d’un côté.",
+    "Utiliser la réciproque pour démontrer qu’un triangle est rectangle ou qu’il ne l’est pas.",
+    "Résoudre un problème concret qui se ramène à un triangle rectangle."
+  ],
+  "prerequis": [
+    "Carré d’un nombre et nombres dont on connaît le carré ($4$, $9$, $16$, $25$, $36$…).",
+    "Équations du premier degré simples.",
+    "Cercle, diamètre, milieu d’un segment et médiane d’un triangle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien vaut $12^2$ ?",
+      "options": [
+        "$24$",
+        "$122$",
+        "$144$",
+        "$1\\,212$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$12^2 = 12 \\times 12 = 144$."
+    },
+    {
+      "question": "Quel nombre positif a pour carré $49$ ?",
+      "options": [
+        "$7$",
+        "$9$",
+        "$24{,}5$",
+        "$98$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$7 \\times 7 = 49$."
+    },
+    {
+      "question": "Dans un triangle rectangle, le plus grand côté est celui qui est :",
+      "options": [
+        "adjacent à l’angle droit",
+        "opposé à l’angle droit",
+        "le plus proche du milieu",
+        "le plus court"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le plus grand côté est le côté opposé à l’angle droit : l’hypoténuse."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Triangle rectangle et cercle circonscrit",
+      "introduction": [
+        "Pour tracer un angle droit sur le terrain, un maçon de Kaolack n'a besoin ni d'équerre ni de rapporteur : il utilise une corde et des piquets. Derrière ce geste se cache un des résultats les plus utiles de la géométrie, le théorème de Pythagore. Avant de l'établir, on précise le vocabulaire du triangle rectangle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Vocabulaire du triangle rectangle",
+          "contenu": [
+            "Un triangle est **rectangle** s'il possède un angle droit. Dans le triangle $ABC$ rectangle en $A$, les côtés $[AB]$ et $[AC]$ qui forment l'angle droit sont les **côtés de l'angle droit**. Le côté $[BC]$, opposé à l'angle droit, est l'**hypoténuse**. C'est toujours le plus long côté du triangle.",
+            "Les deux autres angles, $\\widehat{B}$ et $\\widehat{C}$, sont aigus et complémentaires : leur somme vaut $90°$, puisque la somme des trois angles est $180°$. Si $\\widehat{B} = 35°$, alors $\\widehat{C} = 90° - 35° = 55°$."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Cercle circonscrit et médiane",
+          "contenu": [
+            "**Propriété.** Si le triangle $ABC$ est rectangle en $A$, alors le centre de son cercle circonscrit est le milieu $O$ de l'hypoténuse $[BC]$. Le cercle circonscrit est donc le cercle de diamètre $[BC]$, et ses rayons $OA$, $OB$ et $OC$ sont égaux.",
+            "Il en résulte que la **médiane** issue de l'angle droit mesure la moitié de l'hypoténuse : $OA = \\frac{BC}{2}$. Exemple : si $BC = 14$ cm, alors $OA = OB = OC = 7$ cm, et le cercle circonscrit a pour rayon $7$ cm."
+          ],
+          "formules": [
+            "ABC \\text{ rectangle en } A \\Rightarrow OA = OB = OC = \\frac{BC}{2}"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "La réciproque : le cercle de diamètre [BC]",
+          "contenu": [
+            "**Réciproque.** Si un point $A$, distinct de $B$ et de $C$, appartient au cercle de diamètre $[BC]$, alors le triangle $ABC$ est rectangle en $A$. De même, si la médiane $[AO]$ d'un triangle mesure la moitié du côté $[BC]$ auquel elle aboutit, alors le triangle est rectangle en $A$.",
+            "Cette réciproque permet de **prouver** qu'un angle est droit sans l'équerre : il suffit de montrer que $A$ est sur le cercle de diamètre $[BC]$, ou que $AO = \\frac{BC}{2}$. Par exemple, si $O$ est le milieu de $[BC]$ avec $BC = 8$ cm et $AO = 4$ cm, le triangle $ABC$ est rectangle en $A$."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le théorème de Pythagore",
+      "introduction": [
+        "Le théorème de Pythagore relie les trois côtés d'un triangle rectangle. Il permet de calculer une longueur inconnue quand on en connaît deux, ce qui est très utile pour mesurer une hauteur ou une distance sans la mesurer directement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’énoncé du théorème",
+          "contenu": [
+            "**Théorème de Pythagore.** Dans un triangle $ABC$ rectangle en $A$, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : $BC^2 = AB^2 + AC^2$.",
+            "Le schéma l'illustre avec le triangle de côtés $3$, $4$ et $5$ : l'aire du carré construit sur l'hypoténuse, $5^2 = 25$, est égale à la somme des aires des carrés construits sur les côtés de l'angle droit, $3^2 + 4^2 = 9 + 16 = 25$."
+          ],
+          "formules": [
+            "BC^2 = AB^2 + AC^2"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Calculer une longueur",
+          "contenu": [
+            "**Calculer l'hypoténuse.** Si $AB = 6$ cm et $AC = 8$ cm, alors $BC^2 = 6^2 + 8^2 = 36 + 64 = 100$. Comme $10 \\times 10 = 100$ et que $BC$ est positif, $BC = 10$ cm.",
+            "**Calculer un côté de l'angle droit.** Si $BC = 13$ cm et $AB = 5$ cm, alors $AC^2 = BC^2 - AB^2 = 169 - 25 = 144$, donc $AC = 12$ cm. On **soustrait** les carrés quand on cherche un côté de l'angle droit, et on les **additionne** quand on cherche l'hypoténuse."
+          ],
+          "methode": {
+            "titre": "Appliquer le théorème de Pythagore",
+            "etapes": [
+              "On repère le triangle rectangle, l’angle droit et l’hypoténuse (côté opposé).",
+              "On écrit l’égalité de Pythagore avec les lettres de la figure.",
+              "On remplace par les valeurs connues et on calcule le carré cherché.",
+              "On cherche le nombre positif qui a ce carré, puis on écrit la phrase de réponse avec l’unité."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer l’hypoténuse",
+              "enonce": "Le triangle $ABC$ est rectangle en $A$, avec $AB = 9$ cm et $AC = 12$ cm. Calculer $BC$.",
+              "etapes": [
+                "Le triangle $ABC$ est rectangle en $A$ : d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2$.",
+                "On remplace : $BC^2 = 9^2 + 12^2 = 81 + 144 = 225$.",
+                "Comme $15 \\times 15 = 225$ et que $BC > 0$, on obtient $BC = 15$ cm."
+              ],
+              "conclusion": "$BC = 15$ cm."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les triplets pythagoriciens",
+          "contenu": [
+            "Trois nombres entiers qui vérifient $a^2 + b^2 = c^2$ forment un **triplet pythagoricien**. Les plus connus sont $(3\\ ;\\ 4\\ ;\\ 5)$ et ses multiples. Les connaître permet de reconnaître très vite un triangle rectangle ou de deviner un résultat avant de calculer."
+          ],
+          "tableau": {
+            "titre": "Quelques triplets pythagoriciens",
+            "headers": [
+              "Côtés de l’angle droit",
+              "Hypoténuse",
+              "Vérification"
+            ],
+            "rows": [
+              [
+                "$3$ et $4$",
+                "$5$",
+                "$9 + 16 = 25$"
+              ],
+              [
+                "$6$ et $8$",
+                "$10$",
+                "$36 + 64 = 100$"
+              ],
+              [
+                "$5$ et $12$",
+                "$13$",
+                "$25 + 144 = 169$"
+              ],
+              [
+                "$8$ et $15$",
+                "$17$",
+                "$64 + 225 = 289$"
+              ],
+              [
+                "$7$ et $24$",
+                "$25$",
+                "$49 + 576 = 625$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-10-pythagore"
+      ]
+    },
+    {
+      "titre": "La réciproque du théorème de Pythagore",
+      "introduction": [
+        "Le théorème de Pythagore part d'un angle droit pour calculer une longueur. Sa réciproque part des trois longueurs pour décider s'il y a un angle droit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "L’énoncé de la réciproque",
+          "contenu": [
+            "**Réciproque.** Si, dans un triangle $ABC$, le carré du plus grand côté est égal à la somme des carrés des deux autres côtés, alors ce triangle est rectangle, et l'angle droit est opposé au plus grand côté. Par exemple, si $BC^2 = AB^2 + AC^2$, alors $ABC$ est rectangle en $A$.",
+            "Si l'égalité n'est pas vérifiée, le triangle n'est **pas** rectangle. On utilise alors le théorème de Pythagore « à l'envers » : s'il était rectangle, l'égalité serait vraie. Comme elle est fausse, il ne l'est pas."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Démontrer qu’un triangle est rectangle",
+          "contenu": [
+            "On calcule séparément les deux membres de l'égalité, puis on les compare. Pour un triangle de côtés $AB = 9$ cm, $AC = 12$ cm et $BC = 15$ cm : $BC^2 = 225$ et $AB^2 + AC^2 = 81 + 144 = 225$. Les deux nombres sont égaux : le triangle $ABC$ est rectangle en $A$.",
+            "Pour un triangle de côtés $6$, $7$ et $10$ cm : le plus grand côté est $10$ et $10^2 = 100$, alors que $6^2 + 7^2 = 36 + 49 = 85$. Comme $100 \\ne 85$, le triangle n'est pas rectangle."
+          ],
+          "methode": {
+            "titre": "Tester si un triangle est rectangle",
+            "etapes": [
+              "On repère le plus grand côté : c’est le seul candidat pour l’hypoténuse.",
+              "On calcule le carré du plus grand côté.",
+              "On calcule la somme des carrés des deux autres côtés.",
+              "Si les deux résultats sont égaux, le triangle est rectangle ; sinon, il ne l’est pas."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Applications et pièges",
+          "contenu": [
+            "Les maçons utilisent depuis toujours le triplet $(3\\ ;\\ 4\\ ;\\ 5)$ : avec une corde de $12$ mètres, nouée à $3$ m puis $7$ m d'une extrémité, on forme un triangle de côtés $3$, $4$ et $5$ mètres. Il est rectangle, et l'on obtient ainsi un angle droit parfait pour implanter les murs d'une maison."
+          ],
+          "attention": "Méthode et pièges fréquents : l'hypoténuse est toujours le côté **opposé** à l'angle droit, pas forcément celui du bas de la figure. Pour la réciproque, on compare toujours le carré du **plus grand** côté à la somme des deux autres. Ne confonds pas $BC^2 = AB^2 + AC^2$ avec $BC = AB + AC$ : on additionne les carrés, pas les longueurs, et on n'oublie pas de chercher le nombre positif dont le carré est obtenu."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer un côté d’un triangle rectangle",
+      "enonce": "Dans chaque cas, le triangle $ABC$ est rectangle en $A$. Calculer le côté demandé : a) $AB = 6$ cm, $AC = 8$ cm, calculer $BC$ ; b) $BC = 13$ cm, $AB = 5$ cm, calculer $AC$ ; c) $BC = 25$ cm, $AC = 24$ cm, calculer $AB$.",
+      "corrige_etapes": [
+        "a) D'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$, donc $BC = 10$ cm.",
+        "b) $AC^2 = BC^2 - AB^2 = 169 - 25 = 144$, donc $AC = 12$ cm, car $12 \\times 12 = 144$.",
+        "c) $AB^2 = BC^2 - AC^2 = 625 - 576 = 49$, donc $AB = 7$ cm, car $7 \\times 7 = 49$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Tester un angle droit",
+      "enonce": "Les triangles suivants sont-ils rectangles ? Justifier. a) $9$ cm, $12$ cm, $15$ cm ; b) $6$ cm, $7$ cm, $10$ cm ; c) $20$ cm, $21$ cm, $29$ cm.",
+      "corrige_etapes": [
+        "a) Le plus grand côté est $15$ cm : $15^2 = 225$ et $9^2 + 12^2 = 81 + 144 = 225$. Les deux nombres sont égaux : d'après la réciproque de Pythagore, le triangle est rectangle.",
+        "b) Le plus grand côté est $10$ cm : $10^2 = 100$ et $6^2 + 7^2 = 36 + 49 = 85$. Comme $100 \\ne 85$, le triangle n'est pas rectangle.",
+        "c) Le plus grand côté est $29$ cm : $29^2 = 841$ et $20^2 + 21^2 = 400 + 441 = 841$. Le triangle est rectangle (l'angle droit est opposé au côté de $29$ cm)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Médiane et hypoténuse",
+      "enonce": "Le triangle $ABC$ est rectangle en $A$, avec $BC = 14$ cm. $O$ est le milieu de $[BC]$. 1) Calculer $OA$, $OB$ et $OC$. 2) Quel est le rayon du cercle circonscrit à $ABC$ ? 3) Un triangle $MNP$ a pour milieu $I$ du côté $[NP]$, avec $NP = 8$ cm et $MI = 4$ cm : que peut-on dire de $MNP$ ?",
+      "corrige_etapes": [
+        "1) Dans un triangle rectangle, le centre du cercle circonscrit est le milieu de l'hypoténuse. Donc $OB = OC = \\frac{14}{2} = 7$ cm et $OA = 7$ cm, puisque $A$ est sur le cercle.",
+        "2) Le cercle circonscrit est le cercle de diamètre $[BC]$ : son rayon est $7$ cm.",
+        "3) On a $MI = 4 = \\frac{NP}{2}$ : la médiane $[MI]$ mesure la moitié du côté $[NP]$. D'après la réciproque, le triangle $MNP$ est rectangle en $M$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une échelle contre un mur",
+      "enonce": "Un peintre de Dakar appuie une échelle de $5$ m contre un mur vertical. Le pied de l'échelle est à $3$ m du mur sur un sol horizontal. 1) Faire un schéma et identifier le triangle rectangle. 2) À quelle hauteur l'échelle touche-t-elle le mur ? 3) Une autre échelle de $13$ m touche le mur à $12$ m de hauteur : à quelle distance du mur est son pied ?",
+      "corrige_etapes": [
+        "1) Le mur et le sol forment un angle droit. Le triangle rectangle a pour hypoténuse l'échelle ($5$ m) et pour côtés de l'angle droit la distance au mur ($3$ m) et la hauteur cherchée.",
+        "2) $h^2 = 5^2 - 3^2 = 25 - 9 = 16$, donc $h = 4$ m : l'échelle touche le mur à $4$ m de hauteur.",
+        "3) $d^2 = 13^2 - 12^2 = 169 - 144 = 25$, donc $d = 5$ m : le pied de la grande échelle est à $5$ m du mur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un terrain rectangulaire à Thiès",
+      "enonce": "Un terrain rectangulaire de Thiès mesure $24$ m de long et $7$ m de large. 1) Calculer la longueur de sa diagonale. 2) Un habitant coupe en diagonale au lieu de longer deux côtés : combien de mètres économise-t-il ? 3) Une clôture de séparation sur la diagonale coûte $2\\,000$ FCFA le mètre : quel est son prix ?",
+      "corrige_etapes": [
+        "1) La diagonale est l'hypoténuse d'un triangle rectangle de côtés $24$ m et $7$ m : $d^2 = 24^2 + 7^2 = 576 + 49 = 625$, donc $d = 25$ m, car $25 \\times 25 = 625$.",
+        "2) En longeant deux côtés, on parcourt $24 + 7 = 31$ m. En coupant en diagonale, on parcourt $25$ m : on économise $31 - 25 = 6$ m.",
+        "3) Le prix de la clôture est $25 \\times 2\\,000 = 50\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un triangle et sa hauteur",
+      "enonce": "Soit $ABC$ un triangle tel que $AB = 9$ cm, $AC = 12$ cm et $BC = 15$ cm. 1) Montrer que $ABC$ est rectangle en $A$. 2) Soit $M$ le milieu de $[BC]$ : calculer $AM$ et préciser le cercle circonscrit à $ABC$. 3) Calculer l'aire de $ABC$. 4) En déduire la hauteur $AH$ issue de $A$, où $H$ est sur $[BC]$.",
+      "corrige_etapes": [
+        "1) Le plus grand côté est $BC = 15$ cm. $BC^2 = 225$ et $AB^2 + AC^2 = 81 + 144 = 225$. Les deux nombres sont égaux : d'après la réciproque de Pythagore, $ABC$ est rectangle en $A$.",
+        "2) Dans un triangle rectangle, la médiane issue de l'angle droit vaut la moitié de l'hypoténuse : $AM = \\frac{15}{2} = 7{,}5$ cm. Le cercle circonscrit a pour centre $M$ et pour rayon $7{,}5$ cm.",
+        "3) Comme $ABC$ est rectangle en $A$, son aire vaut $\\frac{AB \\times AC}{2} = \\frac{9 \\times 12}{2} = 54$ cm$^2$.",
+        "4) On calcule l'aire avec la base $BC$ et la hauteur $AH$ : $\\frac{BC \\times AH}{2} = 54$, donc $15 \\times AH = 108$ et $AH = \\frac{108}{15} = 7{,}2$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans un triangle rectangle, l'hypoténuse est :",
+      "options": [
+        "un côté de l’angle droit",
+        "le côté opposé à l’angle droit",
+        "la hauteur",
+        "la médiane quelconque"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long côté."
+    },
+    {
+      "question": "Le centre du cercle circonscrit à un triangle rectangle est :",
+      "options": [
+        "le sommet de l’angle droit",
+        "le milieu de l’hypoténuse",
+        "le milieu d’un côté de l’angle droit",
+        "le centre de gravité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cercle circonscrit a pour diamètre l’hypoténuse."
+    },
+    {
+      "question": "Si $ABC$ est rectangle en $A$ et $O$ milieu de $[BC]$ avec $BC = 10$ cm, alors $OA$ vaut :",
+      "options": [
+        "$2{,}5$ cm",
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "$OA = \\frac{BC}{2} = 5$ cm."
+    },
+    {
+      "question": "Dans $ABC$ rectangle en $A$, le théorème de Pythagore s'écrit :",
+      "options": [
+        "$AB^2 = BC^2 + AC^2$",
+        "$AC^2 = AB^2 + BC^2$",
+        "$BC^2 = AB^2 + AC^2$",
+        "$BC = AB + AC$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés."
+    },
+    {
+      "question": "Si $AB = 3$ cm et $AC = 4$ cm (angle droit en $A$), alors $BC$ vaut :",
+      "options": [
+        "$5$ cm",
+        "$7$ cm",
+        "$12$ cm",
+        "$25$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$BC^2 = 9 + 16 = 25$, donc $BC = 5$ cm."
+    },
+    {
+      "question": "Si $BC = 13$ cm et $AB = 5$ cm (angle droit en $A$), alors $AC$ vaut :",
+      "options": [
+        "$8$ cm",
+        "$12$ cm",
+        "$18$ cm",
+        "$144$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "$AC^2 = 169 - 25 = 144$, donc $AC = 12$ cm."
+    },
+    {
+      "question": "Pour calculer un côté de l'angle droit, on :",
+      "options": [
+        "additionne les carrés",
+        "soustrait les carrés",
+        "additionne les longueurs",
+        "multiplie les longueurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "On soustrait le carré du côté connu au carré de l’hypoténuse."
+    },
+    {
+      "question": "Un triangle de côtés $5$, $12$ et $13$ est :",
+      "options": [
+        "rectangle",
+        "équilatéral",
+        "jamais rectangle",
+        "isocèle"
+      ],
+      "correctIndex": 0,
+      "explanation": "$13^2 = 169 = 25 + 144$."
+    },
+    {
+      "question": "Un triangle de côtés $4$, $5$ et $7$ est-il rectangle ?",
+      "options": [
+        "oui, car $7^2 = 4^2 + 5^2$",
+        "non, car $49 \\ne 41$",
+        "oui, car $5^2 = 4^2 + 7^2$",
+        "on ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "$7^2 = 49$ alors que $4^2 + 5^2 = 16 + 25 = 41$."
+    },
+    {
+      "question": "Pour la réciproque de Pythagore, on compare le carré :",
+      "options": [
+        "du plus petit côté à la somme des deux autres",
+        "du plus grand côté à la somme des carrés des deux autres",
+        "de n’importe quel côté",
+        "du périmètre"
+      ],
+      "correctIndex": 1,
+      "explanation": "On compare le carré du plus grand côté à la somme des carrés des deux autres."
+    },
+    {
+      "question": "Un point $A$ du cercle de diamètre $[BC]$ (distinct de $B$ et $C$) :",
+      "options": [
+        "forme avec $B$ et $C$ un triangle rectangle en $A$",
+        "est toujours le milieu de $[BC]$",
+        "est le centre du cercle",
+        "forme un triangle équilatéral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Réciproque du cercle circonscrit : le triangle $ABC$ est rectangle en $A$."
+    }
+  ],
+  "fiche_memo": [
+    "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long côté du triangle rectangle.",
+    "Dans un triangle rectangle en $A$, le milieu $O$ de $[BC]$ est le centre du cercle circonscrit et $OA = \\frac{BC}{2}$.",
+    "Pythagore : si $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$.",
+    "Pour l’hypoténuse, on additionne les carrés ; pour un côté de l’angle droit, on soustrait les carrés.",
+    "Réciproque : si le carré du plus grand côté est égal à la somme des carrés des deux autres, le triangle est rectangle.",
+    "Triplets à connaître : $(3\\ ;\\ 4\\ ;\\ 5)$, $(5\\ ;\\ 12\\ ;\\ 13)$, $(8\\ ;\\ 15\\ ;\\ 17)$ et leurs multiples."
+  ],
+  "lexique": [
+    {
+      "terme": "Hypoténuse",
+      "definition": "Côté d’un triangle rectangle opposé à l’angle droit ; c’est le plus long."
+    },
+    {
+      "terme": "Côtés de l’angle droit",
+      "definition": "Les deux côtés d’un triangle rectangle qui forment l’angle droit."
+    },
+    {
+      "terme": "Théorème de Pythagore",
+      "definition": "Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés."
+    },
+    {
+      "terme": "Réciproque",
+      "definition": "Propriété qui permet de démontrer qu’un triangle est rectangle à partir de ses longueurs."
+    },
+    {
+      "terme": "Triplet pythagoricien",
+      "definition": "Trois entiers $a$, $b$, $c$ tels que $a^2 + b^2 = c^2$, comme $3$, $4$ et $5$."
+    },
+    {
+      "terme": "Cercle circonscrit",
+      "definition": "Cercle qui passe par les trois sommets d’un triangle."
+    },
+    {
+      "terme": "Angles complémentaires",
+      "definition": "Deux angles dont la somme vaut $90°$."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Théorème",
+      "front": "Que dit le théorème de Pythagore ?",
+      "back": "Si $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer l’hypoténuse ?",
+      "back": "On additionne les carrés des côtés de l’angle droit, puis on cherche le nombre positif de ce carré."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer un côté de l’angle droit ?",
+      "back": "On soustrait le carré du côté connu au carré de l’hypoténuse."
+    },
+    {
+      "tag": "Réciproque",
+      "front": "Comment prouver qu’un triangle est rectangle ?",
+      "back": "On vérifie que le carré du plus grand côté est égal à la somme des carrés des deux autres."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où est le centre du cercle circonscrit à un triangle rectangle ?",
+      "back": "Au milieu de l’hypoténuse."
+    },
+    {
+      "tag": "Repère",
+      "front": "Quel est le triplet pythagoricien le plus connu ?",
+      "back": "$(3\\ ;\\ 4\\ ;\\ 5)$, car $9 + 16 = 25$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Le triangle rectangle en classe de quatrième : hypoténuse, cercle circonscrit et médiane, théorème de Pythagore pour calculer une longueur, et réciproque pour démontrer qu'un triangle est rectangle.",
+  "schemas": [
+    {
+      "id": "4e-maths-10-pythagore",
+      "titre": "Théorème de Pythagore avec le triangle 3, 4, 5",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle rectangle de côtés 3, 4 et 5 avec un carré construit sur chaque côté : les aires 9 et 16 ont pour somme l'aire 25\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Théorème de Pythagore : 3² + 4² = 5²</text>\n  <rect x=\"140\" y=\"130\" width=\"60\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"200\" y=\"190\" width=\"80\" height=\"80\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"200,130 280,190 340,110 260,50\" fill=\"#FFEDD5\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <polygon points=\"200,190 200,130 280,190\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polyline points=\"200,178 212,178 212,190\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"188\" y=\"206\">A</text><text x=\"188\" y=\"126\">B</text><text x=\"286\" y=\"198\">C</text>\n    <text x=\"160\" y=\"164\" fill=\"#3B82F6\">9</text>\n    <text x=\"236\" y=\"236\" fill=\"#10B981\">16</text>\n    <text x=\"262\" y=\"124\" fill=\"#E85D3F\">25</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"96\" y=\"162\">AB = 3</text>\n    <text x=\"226\" y=\"286\">AC = 4</text>\n    <text x=\"300\" y=\"86\">BC = 5</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"410\" y=\"80\" font-weight=\"700\">Triangle ABC rectangle en A</text>\n    <text x=\"410\" y=\"100\">L'hypoténuse [BC] est le côté opposé</text>\n    <text x=\"410\" y=\"118\">à l'angle droit : c'est le plus long.</text>\n    <text x=\"410\" y=\"160\" font-weight=\"700\" fill=\"#3B82F6\">Carré sur [AB] : 3 × 3 = 9</text>\n    <text x=\"410\" y=\"180\" font-weight=\"700\" fill=\"#10B981\">Carré sur [AC] : 4 × 4 = 16</text>\n    <text x=\"410\" y=\"200\" font-weight=\"700\" fill=\"#E85D3F\">Carré sur [BC] : 5 × 5 = 25</text>\n    <text x=\"410\" y=\"240\" font-weight=\"700\">BC² = AB² + AC²  car  25 = 9 + 16</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le triangle $ABC$ est rectangle en $A$ : $[BC]$ est l'hypoténuse, côté opposé à l'angle droit."
+        },
+        {
+          "num": 2,
+          "label": "Les aires des carrés sur les côtés de l'angle droit, $9$ et $16$, ont pour somme l'aire du carré sur l'hypoténuse : $9 + 16 = 25$."
+        }
+      ]
+    }
+  ]
+}

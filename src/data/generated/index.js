@@ -49705,6 +49705,2585 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-maths-06-statistiques",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Statistiques",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Dresser un tableau d’effectifs et calculer l’effectif total et les fréquences.",
+      "Déterminer le mode et calculer la moyenne d’une série statistique.",
+      "Regrouper des données en classes et utiliser le centre de classe.",
+      "Lire et construire un diagramme en bâtons, circulaire ou semi-circulaire."
+    ],
+    "prerequis": [
+      "Pourcentages et proportionnalité.",
+      "Calcul sur les nombres décimaux et les fractions.",
+      "Mesure d’un angle et utilisation du rapporteur."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pourcentage représente la fraction $\\frac{1}{4}$ ?",
+        "options": [
+          "$14\\ \\%$",
+          "$20\\ \\%$",
+          "$25\\ \\%$",
+          "$40\\ \\%$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On calcule $\\frac{1}{4} = 0{,}25 = 25\\ \\%$."
+      },
+      {
+        "question": "Combien vaut $2 \\times 3 + 4 \\times 5$ ?",
+        "options": [
+          "$26$",
+          "$29$",
+          "$45$",
+          "$60$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On effectue d’abord les produits : $6 + 20 = 26$."
+      },
+      {
+        "question": "Combien mesure un angle plein (un tour complet) ?",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 3,
+        "explanation": "Un tour complet mesure $360°$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Vocabulaire, effectifs et fréquences",
+        "introduction": [
+          "Dans une classe de quatrième d'un collège de Dakar, le professeur relève les notes d'un contrôle. Au lieu de lire vingt nombres en désordre, il les range dans un tableau : c'est le début d'une étude statistique. Cette partie apprend à organiser des données et à les résumer par des nombres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Population, caractère et effectif",
+            "contenu": [
+              "Une **étude statistique** porte sur un ensemble d'individus, la **population** : les élèves d'une classe, les commerçants d'un marché, les jours d'un mois. On observe sur chacun un **caractère**. Un caractère est **quantitatif** quand il se mesure par un nombre (une note, une taille, un prix) et **qualitatif** quand il se décrit par un mot (un moyen de transport, une couleur). Les valeurs possibles du caractère s'appellent les **modalités**.",
+              "L'**effectif** d'une modalité est le nombre d'individus qui la présentent. L'**effectif total** $N$ est la somme de tous les effectifs : c'est la taille de la population. Les notes de $20$ élèves au contrôle sont : $6$ (2 élèves), $8$ (3 élèves), $10$ (6 élèves), $12$ (5 élèves), $14$ (3 élèves) et $16$ (1 élève). L'effectif total est $2 + 3 + 6 + 5 + 3 + 1 = 20$.",
+              "Un tableau d'effectifs se construit en comptant, modalité par modalité, les individus. Pour ne rien oublier, on contrôle toujours que la somme des effectifs est égale au nombre d'individus de départ."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Fréquence et pourcentage",
+            "contenu": [
+              "La **fréquence** d'une modalité est le quotient de son effectif $n$ par l'effectif total $N$ : $f = \\frac{n}{N}$. C'est un nombre compris entre $0$ et $1$, que l'on exprime souvent en pourcentage en le multipliant par $100$. Pour la note $10$ : $f = \\frac{6}{20} = 0{,}3$, soit $30\\ \\%$ de la classe.",
+              "La somme de toutes les fréquences vaut toujours $1$, c'est-à-dire $100\\ \\%$. Cette propriété sert de contrôle : si l'on trouve $98\\ \\%$ ou $103\\ \\%$, une erreur s'est glissée dans les calculs. Dans le tableau ci-dessous, on lit directement les effectifs et les fréquences de la série des notes."
+            ],
+            "formules": [
+              "f = \\frac{n}{N}",
+              "f_1 + f_2 + \\dots + f_k = 1"
+            ],
+            "tableau": {
+              "titre": "Effectifs et fréquences des notes",
+              "headers": [
+                "Note",
+                "6",
+                "8",
+                "10",
+                "12",
+                "14",
+                "16",
+                "Total"
+              ],
+              "rows": [
+                [
+                  "Effectif",
+                  "2",
+                  "3",
+                  "6",
+                  "5",
+                  "3",
+                  "1",
+                  "20"
+                ],
+                [
+                  "Fréquence",
+                  "10 %",
+                  "15 %",
+                  "30 %",
+                  "25 %",
+                  "15 %",
+                  "5 %",
+                  "100 %"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Regrouper les données en classes",
+            "contenu": [
+              "Quand les valeurs sont très nombreuses ou très différentes, comme des tailles ou des salaires, on les regroupe en **classes**. Une classe est un intervalle, par exemple $[150\\ ;\\ 160[$ : elle contient les nombres supérieurs ou égaux à $150$ et strictement inférieurs à $160$. Les classes ont en général la même amplitude (ici $10$) et ne se chevauchent pas.",
+              "Le **centre** d'une classe est le milieu de l'intervalle : pour $[150\\ ;\\ 160[$, c'est $\\frac{150 + 160}{2} = 155$. Pour les calculs, on remplace chaque valeur de la classe par son centre, ce qui donne une valeur approchée de la moyenne."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Mode et moyenne",
+        "introduction": [
+          "Un tableau complet est précis, mais il est long à lire. Pour résumer une série en un seul nombre, on utilise le mode, qui indique la valeur la plus fréquente, et la moyenne, qui indique la valeur « au centre » de la série."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le mode",
+            "contenu": [
+              "Le **mode** d'une série est la modalité qui a le plus grand effectif. Dans la série des notes, l'effectif maximal est $6$ : le mode est la note $10$. Pour une série en classes, on parle de **classe modale**, celle d'effectif maximal.",
+              "Une série peut avoir deux modes, ou davantage, si plusieurs modalités ont le même effectif maximal. Le mode est le seul résumé possible pour un caractère qualitatif : on peut parler du moyen de transport le plus utilisé, mais pas de moyen de transport « moyen »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La moyenne d’une série",
+            "contenu": [
+              "Pour une série de $N$ valeurs, la **moyenne** est la somme des valeurs divisée par $N$. Quand une valeur est répétée, on la multiplie par son effectif : c'est la **moyenne pondérée**, où l'effectif joue le rôle de coefficient. Si les valeurs $x_1, x_2, \\dots, x_k$ ont pour effectifs $n_1, n_2, \\dots, n_k$, la moyenne est $\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{N}$.",
+              "Pour la série des notes : $\\bar{x} = \\frac{2 \\times 6 + 3 \\times 8 + 6 \\times 10 + 5 \\times 12 + 3 \\times 14 + 1 \\times 16}{20} = \\frac{12 + 24 + 60 + 60 + 42 + 16}{20} = \\frac{214}{20} = 10{,}7$. La moyenne de la classe est donc $10{,}7$ sur $20$.",
+              "Pour une série en classes, on remplace chaque classe par son centre. Si $12$ commerçantes vendent entre $0$ et $10$ sacs, et $8$ entre $10$ et $20$ sacs, les centres sont $5$ et $15$ et la moyenne approchée est $\\frac{12 \\times 5 + 8 \\times 15}{20} = \\frac{180}{20} = 9$ sacs."
+            ],
+            "formules": [
+              "\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{N}"
+            ],
+            "methode": {
+              "titre": "Calculer une moyenne pondérée",
+              "etapes": [
+                "On calcule l’effectif total $N$ en additionnant les effectifs.",
+                "On multiplie chaque valeur (ou chaque centre de classe) par son effectif.",
+                "On additionne tous ces produits.",
+                "On divise cette somme par $N$ et on arrondit si l’énoncé le demande."
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Interpréter et éviter les pièges",
+            "contenu": [
+              "La moyenne n'est pas forcément l'une des valeurs de la série : $10{,}7$ n'est la note d'aucun élève. Elle est sensible aux valeurs extrêmes. Si un élève avait eu $0$ au lieu de $16$, la moyenne descendrait à $\\frac{198}{20} = 9{,}9$, alors que le mode ne bougerait pas.",
+              "Si l'on ajoute le même nombre à toutes les valeurs, la moyenne augmente de ce nombre : avec un point de plus à chaque note, la moyenne passe de $10{,}7$ à $11{,}7$. Si l'on multiplie toutes les valeurs par un même nombre, la moyenne est multipliée par ce nombre."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne calcule pas la moyenne en additionnant seulement les modalités ($6 + 8 + 10 + 12 + 14 + 16$), car il faut tenir compte des effectifs. Ne confonds pas non plus l'effectif d'une valeur (combien d'élèves) avec la valeur elle-même (quelle note). Vérifie toujours que la moyenne se situe entre la plus petite et la plus grande valeur."
+          }
+        ]
+      },
+      {
+        "titre": "Représenter une série par un diagramme",
+        "introduction": [
+          "Un bon diagramme se lit en quelques secondes. Le choix du diagramme dépend de la nature des données : bâtons pour comparer des effectifs, secteurs pour montrer la part de chaque modalité dans le total."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Diagramme en bâtons et histogramme",
+            "contenu": [
+              "Dans un **diagramme en bâtons**, on place les modalités sur l'axe horizontal et on dresse au-dessus de chacune un bâton dont la hauteur est proportionnelle à son effectif (ou à sa fréquence). Le bâton le plus haut indique le mode, comme on le voit sur le schéma des notes de la classe.",
+              "Pour une série groupée en classes de même amplitude, on construit un **histogramme** : les rectangles sont accolés, car les classes se suivent sans interruption, et la hauteur de chaque rectangle est proportionnelle à l'effectif de la classe. Les deux axes portent une graduation régulière et un titre."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Diagrammes circulaire et semi-circulaire",
+            "contenu": [
+              "Dans un **diagramme circulaire**, le disque entier représente l'effectif total et chaque modalité occupe un secteur dont l'angle est proportionnel à sa fréquence : $\\alpha = f \\times 360°$. Une modalité qui représente $25\\ \\%$ de la population occupe un angle de $0{,}25 \\times 360° = 90°$.",
+              "Dans un **diagramme semi-circulaire**, on utilise un demi-disque, et l'angle total est $180°$ : $\\alpha = f \\times 180°$. La somme des angles des secteurs est toujours égale à l'angle total, ce qui permet de contrôler le tracé. On colorie chaque secteur et on écrit sa légende."
+            ],
+            "formules": [
+              "\\alpha = f \\times 360° \\quad \\text{(circulaire)}",
+              "\\alpha = f \\times 180° \\quad \\text{(semi-circulaire)}"
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Quel diagramme choisir ?",
+            "contenu": [
+              "Pour comparer des effectifs ou repérer le mode, on choisit les bâtons. Pour comparer des parts d'un tout, on choisit le diagramme circulaire. Pour une grandeur groupée en classes, on choisit l'histogramme. Quel que soit le diagramme, on donne un titre, on précise l'unité et on indique la légende : un diagramme sans titre ni légende n'informe personne."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-06-batons"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Effectifs et fréquences : le transport des élèves",
+        "enonce": "Dans une classe de quatrième de Thiès, on demande aux $30$ élèves leur moyen de transport : à pied $12$, en bus $9$, en taxi $6$, à vélo $3$. 1) Quelle est la population et quel est le caractère étudié ? 2) Calculer la fréquence de chaque modalité en pourcentage. 3) Vérifier que la somme des fréquences est $100\\ \\%$.",
+        "corrige_etapes": [
+          "1) La population est l'ensemble des $30$ élèves de la classe ; le caractère est le moyen de transport, un caractère qualitatif.",
+          "2) Les fréquences sont : à pied $\\frac{12}{30} = 0{,}4$, soit $40\\ \\%$ ; en bus $\\frac{9}{30} = 0{,}3$, soit $30\\ \\%$ ; en taxi $\\frac{6}{30} = 0{,}2$, soit $20\\ \\%$ ; à vélo $\\frac{3}{30} = 0{,}1$, soit $10\\ \\%$.",
+          "3) On vérifie : $40 + 30 + 20 + 10 = 100\\ \\%$. Le mode est « à pied », car c'est la modalité d'effectif maximal ($12$)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mode et moyenne d’une série de notes",
+        "enonce": "Les notes de $20$ élèves à un devoir sont : $5$ (1 élève), $7$ (2 élèves), $9$ (4 élèves), $11$ (5 élèves), $13$ (4 élèves), $15$ (3 élèves) et $17$ (1 élève). 1) Vérifier que l'effectif total est $20$. 2) Donner le mode. 3) Calculer la moyenne de la classe.",
+        "corrige_etapes": [
+          "1) L'effectif total est $1 + 2 + 4 + 5 + 4 + 3 + 1 = 20$.",
+          "2) L'effectif maximal est $5$, atteint par la note $11$. Le mode est donc $11$.",
+          "3) $\\bar{x} = \\frac{1 \\times 5 + 2 \\times 7 + 4 \\times 9 + 5 \\times 11 + 4 \\times 13 + 3 \\times 15 + 1 \\times 17}{20} = \\frac{5 + 14 + 36 + 55 + 52 + 45 + 17}{20} = \\frac{224}{20} = 11{,}2$. La moyenne de la classe est $11{,}2$ sur $20$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les sacs de riz d’une commerçante de Kaolack",
+        "enonce": "Pendant $12$ jours, une commerçante de Kaolack note le nombre de sacs de riz vendus : $4$ ; $6$ ; $5$ ; $6$ ; $7$ ; $5$ ; $6$ ; $8$ ; $5$ ; $6$ ; $7$ ; $6$. 1) Dresser le tableau des effectifs. 2) Donner le mode. 3) Calculer la moyenne, arrondie au dixième.",
+        "corrige_etapes": [
+          "1) En comptant : $4$ sacs un jour, $5$ sacs trois jours, $6$ sacs cinq jours, $7$ sacs deux jours, $8$ sacs un jour. Contrôle : $1 + 3 + 5 + 2 + 1 = 12$ jours.",
+          "2) L'effectif maximal est $5$, atteint pour $6$ sacs : le mode est $6$ sacs.",
+          "3) $\\bar{x} = \\frac{4 + 3 \\times 5 + 5 \\times 6 + 2 \\times 7 + 8}{12} = \\frac{4 + 15 + 30 + 14 + 8}{12} = \\frac{71}{12} \\approx 5{,}9$. La commerçante vend en moyenne environ $5{,}9$ sacs par jour."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Diagrammes circulaire et semi-circulaire",
+        "enonce": "On reprend l'enquête de la classe de Thiès sur le moyen de transport ($30$ élèves, fréquences $40\\ \\%$, $30\\ \\%$, $20\\ \\%$, $10\\ \\%$). 1) Calculer l'angle de chaque secteur d'un diagramme circulaire. 2) Calculer ceux d'un diagramme semi-circulaire. 3) Vérifier les sommes.",
+        "corrige_etapes": [
+          "1) Diagramme circulaire, avec $\\alpha = f \\times 360°$ : à pied $0{,}4 \\times 360 = 144°$ ; en bus $0{,}3 \\times 360 = 108°$ ; en taxi $0{,}2 \\times 360 = 72°$ ; à vélo $0{,}1 \\times 360 = 36°$.",
+          "2) Diagramme semi-circulaire, avec $\\alpha = f \\times 180°$ : à pied $72°$ ; en bus $54°$ ; en taxi $36°$ ; à vélo $18°$.",
+          "3) Vérification : $144 + 108 + 72 + 36 = 360°$ et $72 + 54 + 36 + 18 = 180°$. Les angles du demi-disque sont la moitié de ceux du disque."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La taille des élèves : série en classes",
+        "enonce": "On a mesuré la taille de $20$ élèves, en centimètres : $[140\\ ;\\ 150[$ : $4$ élèves ; $[150\\ ;\\ 160[$ : $8$ élèves ; $[160\\ ;\\ 170[$ : $6$ élèves ; $[170\\ ;\\ 180[$ : $2$ élèves. 1) Donner le centre de chaque classe et la classe modale. 2) Calculer la fréquence de chaque classe. 3) Calculer la taille moyenne approchée.",
+        "corrige_etapes": [
+          "1) Les centres sont $145$, $155$, $165$ et $175$ cm. L'effectif maximal est $8$ : la classe modale est $[150\\ ;\\ 160[$.",
+          "2) Les fréquences sont $\\frac{4}{20} = 20\\ \\%$, $\\frac{8}{20} = 40\\ \\%$, $\\frac{6}{20} = 30\\ \\%$ et $\\frac{2}{20} = 10\\ \\%$, de somme $100\\ \\%$.",
+          "3) $\\bar{x} \\approx \\frac{4 \\times 145 + 8 \\times 155 + 6 \\times 165 + 2 \\times 175}{20} = \\frac{580 + 1\\,240 + 990 + 350}{20} = \\frac{3\\,160}{20} = 158$. La taille moyenne est environ $158$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : les notes d’une classe de 25 élèves",
+        "enonce": "Dans une classe de $25$ élèves, les notes sont : $6$ (4 élèves), $8$ ($x$ élèves), $10$ (6 élèves), $12$ (5 élèves) et $14$ (3 élèves). 1) Calculer $x$. 2) Calculer la moyenne de la classe. 3) Quel pourcentage d'élèves a obtenu au moins $10$ ? 4) Le professeur ajoute un point à chaque note : quelle est la nouvelle moyenne ?",
+        "corrige_etapes": [
+          "1) L'effectif total est $25$, donc $4 + x + 6 + 5 + 3 = 25$, soit $x + 18 = 25$ et $x = 7$. Sept élèves ont eu $8$.",
+          "2) $\\bar{x} = \\frac{4 \\times 6 + 7 \\times 8 + 6 \\times 10 + 5 \\times 12 + 3 \\times 14}{25} = \\frac{24 + 56 + 60 + 60 + 42}{25} = \\frac{242}{25} = 9{,}68$.",
+          "3) Les élèves qui ont au moins $10$ sont $6 + 5 + 3 = 14$. Leur fréquence est $\\frac{14}{25} = 0{,}56$, soit $56\\ \\%$ de la classe.",
+          "4) Quand on ajoute $1$ à chaque note, la moyenne augmente de $1$ : la nouvelle moyenne est $9{,}68 + 1 = 10{,}68$. On peut le vérifier : la somme des notes augmente de $25$, et $\\frac{242 + 25}{25} = \\frac{267}{25} = 10{,}68$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'effectif total d'une série est :",
+        "options": [
+          "la plus grande valeur",
+          "la somme de tous les effectifs",
+          "la moyenne des valeurs",
+          "le nombre de modalités"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’effectif total $N$ est la somme des effectifs de toutes les modalités."
+      },
+      {
+        "question": "Une modalité d'effectif $6$ dans une population de $20$ a pour fréquence :",
+        "options": [
+          "$6\\ \\%$",
+          "$20\\ \\%$",
+          "$30\\ \\%$",
+          "$60\\ \\%$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\frac{6}{20} = 0{,}3$, soit $30\\ \\%$."
+      },
+      {
+        "question": "La somme de toutes les fréquences d'une série est égale à :",
+        "options": [
+          "$0$",
+          "$1$",
+          "$10$",
+          "l’effectif total"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les fréquences se complètent pour faire $1$, soit $100\\ \\%$."
+      },
+      {
+        "question": "Le mode d'une série est :",
+        "options": [
+          "la valeur au milieu",
+          "la moyenne des valeurs",
+          "la modalité de plus grand effectif",
+          "la plus grande valeur"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le mode est la modalité qui a le plus grand effectif."
+      },
+      {
+        "question": "La moyenne de la série $2$ ; $4$ ; $6$ est :",
+        "options": [
+          "$3$",
+          "$4$",
+          "$6$",
+          "$12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{2 + 4 + 6}{3} = \\frac{12}{3} = 4$."
+      },
+      {
+        "question": "Pour la série « $10$ (effectif 2) et $14$ (effectif 3) », la moyenne est :",
+        "options": [
+          "$12$",
+          "$12{,}4$",
+          "$24$",
+          "$12{,}5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{2 \\times 10 + 3 \\times 14}{5} = \\frac{62}{5} = 12{,}4$."
+      },
+      {
+        "question": "Le centre de la classe $[20\\ ;\\ 30[$ est :",
+        "options": [
+          "$20$",
+          "$25$",
+          "$30$",
+          "$50$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le centre est le milieu : $\\frac{20 + 30}{2} = 25$."
+      },
+      {
+        "question": "Un secteur qui représente $25\\ \\%$ d'un diagramme circulaire mesure :",
+        "options": [
+          "$25°$",
+          "$45°$",
+          "$90°$",
+          "$180°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$0{,}25 \\times 360° = 90°$."
+      },
+      {
+        "question": "L'angle total d'un diagramme semi-circulaire est :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un demi-disque correspond à un angle de $180°$."
+      },
+      {
+        "question": "Si l'on ajoute $2$ points à toutes les notes, la moyenne :",
+        "options": [
+          "ne change pas",
+          "augmente de $2$",
+          "est multipliée par $2$",
+          "diminue de $2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ajouter un même nombre à toutes les valeurs ajoute ce nombre à la moyenne."
+      },
+      {
+        "question": "Pour comparer les parts de chaque modalité dans un tout, on choisit :",
+        "options": [
+          "un diagramme circulaire",
+          "un graphique de fonction",
+          "un schéma de géométrie",
+          "une équation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le diagramme circulaire montre la part de chaque modalité dans le total."
+      }
+    ],
+    "fiche_memo": [
+      "L'effectif total $N$ est la somme des effectifs ; la fréquence d'une modalité est $f = \\frac{n}{N}$ et la somme des fréquences vaut $1$ ($100\\ \\%$).",
+      "Le mode est la modalité d’effectif maximal ; une série peut avoir plusieurs modes.",
+      "La moyenne pondérée est $\\bar{x} = \\frac{n_1 x_1 + \\dots + n_k x_k}{N}$ ; pour des classes, on utilise les centres.",
+      "La moyenne n’est pas forcément une valeur de la série et elle est sensible aux valeurs extrêmes.",
+      "Diagramme circulaire : angle $= f \\times 360°$ ; semi-circulaire : angle $= f \\times 180°$.",
+      "Bâtons pour comparer des effectifs, secteurs pour des parts d’un tout, histogramme pour des classes."
+    ],
+    "lexique": [
+      {
+        "terme": "Population",
+        "definition": "Ensemble des individus sur lesquels porte une étude statistique."
+      },
+      {
+        "terme": "Caractère",
+        "definition": "Propriété observée sur chaque individu : quantitatif (un nombre) ou qualitatif (un mot)."
+      },
+      {
+        "terme": "Effectif",
+        "definition": "Nombre d’individus qui présentent une modalité donnée."
+      },
+      {
+        "terme": "Fréquence",
+        "definition": "Quotient de l'effectif d'une modalité par l'effectif total, souvent donné en pourcentage."
+      },
+      {
+        "terme": "Mode",
+        "definition": "Modalité qui a le plus grand effectif."
+      },
+      {
+        "terme": "Moyenne",
+        "definition": "Somme des valeurs (chacune comptée avec son effectif) divisée par l’effectif total."
+      },
+      {
+        "terme": "Classe",
+        "definition": "Intervalle de valeurs, comme $[150\\ ;\\ 160[$, utilisé pour regrouper des données."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment calcule-t-on la fréquence d’une modalité ?",
+        "back": "On divise son effectif $n$ par l'effectif total $N$ : $f = \\frac{n}{N}$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que vaut la somme des fréquences ?",
+        "back": "Toujours $1$, c'est-à-dire $100\\ \\%$."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le mode ?",
+        "back": "La modalité qui a le plus grand effectif."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer une moyenne pondérée ?",
+        "back": "On multiplie chaque valeur par son effectif, on additionne, puis on divise par l’effectif total."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le centre d’une classe ?",
+        "back": "On calcule le milieu : pour $[a\\ ;\\ b[$, c'est $\\frac{a + b}{2}$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer l’angle d’un secteur circulaire ?",
+        "back": "On multiplie la fréquence par $360°$ : $\\alpha = f \\times 360°$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Les statistiques en classe de quatrième : vocabulaire, effectifs et fréquences, regroupement en classes, mode, moyenne pondérée et lecture ou construction des diagrammes en bâtons, circulaires et semi-circulaires.",
+    "schemas": [
+      {
+        "id": "4e-maths-06-batons",
+        "titre": "Diagramme en bâtons des notes de 20 élèves",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagramme en bâtons des notes de 20 élèves : le mode est 10, d'effectif 6\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Notes de 20 élèves : diagramme en bâtons</text>\n  <g stroke=\"#E2E8F0\" stroke-width=\"1\">\n    <line x1=\"60\" y1=\"225\" x2=\"430\" y2=\"225\"/><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\"/><line x1=\"60\" y1=\"175\" x2=\"430\" y2=\"175\"/>\n    <line x1=\"60\" y1=\"150\" x2=\"430\" y2=\"150\"/><line x1=\"60\" y1=\"125\" x2=\"430\" y2=\"125\"/><line x1=\"60\" y1=\"100\" x2=\"430\" y2=\"100\"/>\n  </g>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"60\" y1=\"250\" x2=\"430\" y2=\"250\"/>\n    <line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"85\"/>\n  </g>\n  <rect x=\"72\" y=\"200\" width=\"36\" height=\"50\" fill=\"#3B82F6\"/>\n  <text x=\"90\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">2</text>\n  <text x=\"90\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">6</text>\n  <rect x=\"132\" y=\"175\" width=\"36\" height=\"75\" fill=\"#3B82F6\"/>\n  <text x=\"150\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">3</text>\n  <text x=\"150\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">8</text>\n  <rect x=\"192\" y=\"100\" width=\"36\" height=\"150\" fill=\"#E85D3F\"/>\n  <text x=\"210\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">6</text>\n  <text x=\"210\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">10</text>\n  <rect x=\"252\" y=\"125\" width=\"36\" height=\"125\" fill=\"#3B82F6\"/>\n  <text x=\"270\" y=\"119\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">5</text>\n  <text x=\"270\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">12</text>\n  <rect x=\"312\" y=\"175\" width=\"36\" height=\"75\" fill=\"#3B82F6\"/>\n  <text x=\"330\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">3</text>\n  <text x=\"330\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">14</text>\n  <rect x=\"372\" y=\"225\" width=\"36\" height=\"25\" fill=\"#3B82F6\"/>\n  <text x=\"390\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">1</text>\n  <text x=\"390\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">16</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"30\" y=\"254\">0</text><text x=\"30\" y=\"204\">2</text><text x=\"30\" y=\"154\">4</text><text x=\"30\" y=\"104\">6</text>\n    <text x=\"245\" y=\"290\" text-anchor=\"middle\">Note sur 20</text>\n    <text x=\"20\" y=\"78\">Effectif</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"470\" y=\"90\" font-weight=\"700\" fill=\"#E85D3F\">Mode : la note 10</text>\n    <text x=\"470\" y=\"110\">C'est le bâton le plus haut (effectif 6).</text>\n    <text x=\"470\" y=\"150\" font-weight=\"700\" fill=\"#3B82F6\">Effectif total : 20</text>\n    <text x=\"470\" y=\"170\">2 + 3 + 6 + 5 + 3 + 1 = 20.</text>\n    <text x=\"470\" y=\"210\" font-weight=\"700\">Moyenne : 214 ÷ 20 = 10,7</text>\n    <text x=\"470\" y=\"230\">Chaque note compte autant de fois</text>\n    <text x=\"470\" y=\"248\">que son effectif.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque bâton a une hauteur égale à l'effectif de la note ; le bâton orange, le plus haut, indique le mode $10$."
+          },
+          {
+            "num": 2,
+            "label": "La somme des hauteurs des bâtons est l'effectif total $N = 20$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-07-distances",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Distances",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Construire et calculer la distance d’un point à une droite et la distance entre deux droites parallèles.",
+      "Déterminer la position relative d’une droite et d’un cercle en comparant $d$ et $r$.",
+      "Construire la tangente à un cercle en l’un de ses points.",
+      "Utiliser la médiatrice d’un segment pour comparer des distances et partager le plan en régions."
+    ],
+    "prerequis": [
+      "Droites perpendiculaires et droites parallèles ; utilisation de l’équerre.",
+      "Cercle, centre, rayon et diamètre ; utilisation du compas.",
+      "Milieu d’un segment et médiatrice d’un segment."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment appelle-t-on deux droites qui forment un angle droit ?",
+        "options": [
+          "parallèles",
+          "perpendiculaires",
+          "sécantes seulement",
+          "confondues"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux droites qui forment un angle droit sont perpendiculaires."
+      },
+      {
+        "question": "Un cercle a un diamètre de $10$ cm. Quel est son rayon ?",
+        "options": [
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm",
+          "$2$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le rayon est la moitié du diamètre : $10 \\div 2 = 5$ cm."
+      },
+      {
+        "question": "Quel instrument permet de tracer une perpendiculaire à une droite ?",
+        "options": [
+          "le compas seul",
+          "l’équerre",
+          "le rapporteur seul",
+          "la calculatrice"
+        ],
+        "correctIndex": 1,
+        "explanation": "On trace une perpendiculaire avec l’équerre (ou avec le compas et la règle)."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Distance d’un point à une droite",
+        "introduction": [
+          "Un élève de Thiès veut rejoindre la route nationale en marchant le moins possible depuis un champ. Quel chemin doit-il suivre ? Cette question très concrète est celle de la distance d'un point à une droite, qui permet ensuite de comparer un cercle et une droite."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le plus court chemin vers une droite",
+            "contenu": [
+              "Soit $(d)$ une droite et $A$ un point qui n'est pas sur $(d)$. On note $H$ le **pied de la perpendiculaire** à $(d)$ passant par $A$. Pour tout autre point $M$ de $(d)$, on a $AH < AM$ : le chemin le plus court de $A$ à la droite est le segment perpendiculaire. La longueur $AH$ est appelée la **distance du point $A$ à la droite $(d)$**.",
+              "Si $A$ appartient à $(d)$, sa distance à la droite est $0$. Dans tous les autres cas, la distance est un nombre strictement positif, et elle se mesure toujours le long de la perpendiculaire. Un segment oblique est toujours plus long."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Distance entre deux droites parallèles",
+            "contenu": [
+              "Soit $(d_1)$ et $(d_2)$ deux droites parallèles. Tous les points de $(d_1)$ sont à la même distance de $(d_2)$. Cette distance constante est la **distance entre les deux droites** : c'est la longueur d'un segment perpendiculaire aux deux droites, comme l'écartement entre les deux rails d'une voie ferrée.",
+              "Cette propriété permet de décrire l'ensemble des points situés à une distance donnée $k$ d'une droite $(d)$ : ce sont deux droites parallèles à $(d)$, une de chaque côté, à la distance $k$ de $(d)$. Par exemple, les points situés à $2$ cm de $(d)$ forment deux parallèles à $(d)$, situées à $2$ cm de part et d'autre."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Construire et mesurer la distance",
+            "contenu": [
+              "Pour construire la distance de $A$ à $(d)$, on place l'équerre contre la droite $(d)$, on la fait glisser jusqu'à ce que son second côté passe par $A$, puis on trace la perpendiculaire. Elle coupe $(d)$ en $H$, et on mesure $AH$ à la règle.",
+              "Ce tracé sert aussi à vérifier un calcul : si l'on mesure $AM$ pour plusieurs points $M$ de la droite, on constate que la plus petite valeur est obtenue pour $M = H$."
+            ],
+            "methode": {
+              "titre": "Construire la distance d’un point à une droite",
+              "etapes": [
+                "On place le point $A$ et la droite $(d)$.",
+                "On trace avec l’équerre la perpendiculaire à $(d)$ passant par $A$.",
+                "On note $H$ le point d’intersection avec $(d)$ et on code l’angle droit.",
+                "On mesure le segment $[AH]$ : sa longueur est la distance cherchée."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Droite et cercle",
+        "introduction": [
+          "Une route peut traverser un rond-point, le frôler ou passer à côté sans le toucher. En géométrie, ces trois situations correspondent aux trois positions d'une droite par rapport à un cercle, et elles se lisent sur une seule comparaison de longueurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les trois positions relatives",
+            "contenu": [
+              "Soit $\\mathcal{C}(O\\ ;\\ r)$ un cercle de centre $O$ et de rayon $r$, et $(d)$ une droite. On note $d$ la distance de $O$ à $(d)$. Pour connaître le nombre de points communs, on compare $d$ et $r$, comme le montre le schéma où les trois droites sont à des distances différentes du centre.",
+              "Si $d < r$, la droite est **sécante** au cercle : elle le coupe en deux points. Si $d = r$, la droite est **tangente** : elle touche le cercle en un seul point. Si $d > r$, la droite est **extérieure** : elle n'a aucun point commun avec le cercle."
+            ],
+            "tableau": {
+              "titre": "Position d’une droite par rapport à un cercle",
+              "headers": [
+                "Condition",
+                "Position",
+                "Points communs"
+              ],
+              "rows": [
+                [
+                  "$d < r$",
+                  "La droite est sécante au cercle",
+                  "$2$ points"
+                ],
+                [
+                  "$d = r$",
+                  "La droite est tangente au cercle",
+                  "$1$ point"
+                ],
+                [
+                  "$d > r$",
+                  "La droite est extérieure au cercle",
+                  "$0$ point"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La tangente en un point du cercle",
+            "contenu": [
+              "Une droite est **tangente** au cercle en $T$ si elle a avec lui un seul point commun, $T$. La tangente en $T$ est la droite perpendiculaire au rayon $[OT]$ en son extrémité $T$. Dans ce cas, la distance de $O$ à la tangente est $OT = r$, ce qui retrouve la condition $d = r$.",
+              "Réciproquement, si une droite passe par $T$, point du cercle, et est perpendiculaire à $(OT)$, alors elle est tangente au cercle. C'est la propriété qui sert à construire une tangente : on trace le rayon, puis la perpendiculaire en son extrémité."
+            ],
+            "formules": [
+              "d < r \\ \\text{(sécante)} \\quad d = r \\ \\text{(tangente)} \\quad d > r \\ \\text{(extérieure)}"
+            ],
+            "methode": {
+              "titre": "Construire la tangente au cercle en un point T",
+              "etapes": [
+                "On trace le cercle de centre $O$ et on place un point $T$ sur le cercle.",
+                "On trace le rayon $[OT]$, puis la droite $(OT)$.",
+                "On trace avec l’équerre la perpendiculaire à $(OT)$ passant par $T$.",
+                "Cette perpendiculaire est la tangente en $T$ : on code l’angle droit en $T$."
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Exemple de raisonnement",
+            "contenu": [
+              "Un cercle a pour rayon $r = 4$ cm. Une droite $(d)$ passe à $2{,}5$ cm de son centre. Comme $2{,}5 < 4$, la droite est sécante. Si elle passe à $4$ cm du centre, elle est tangente. Si elle passe à $6$ cm, elle est extérieure. On ne mesure jamais la distance à une seule extrémité d'un segment oblique : on mesure toujours la perpendiculaire issue du centre.",
+              "À Dakar, le plan d'un rond-point permet de s'entraîner : une avenue qui passe à moins d'un rayon du centre traverse le rond-point, une avenue qui passe exactement à un rayon le longe sans le traverser."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-07-positions"
+        ]
+      },
+      {
+        "titre": "Médiatrice et régionnement du plan",
+        "introduction": [
+          "Deux boutiques sont situées à deux endroits différents d'un quartier. À quelle boutique un client doit-il aller s'il veut parcourir la plus courte distance ? La médiatrice du segment qui joint les deux boutiques sépare les clients en deux groupes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La médiatrice : l’ensemble des points équidistants",
+            "contenu": [
+              "La **médiatrice** d'un segment $[AB]$ est la droite perpendiculaire à $(AB)$ qui passe par son milieu. Un point $M$ est sur la médiatrice si et seulement s'il est à égale distance de $A$ et de $B$ : $MA = MB$. C'est ce qui permet de la tracer au compas : on trace deux arcs de même rayon centrés en $A$ et en $B$, et la médiatrice passe par leurs deux points d'intersection."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Partager le plan en deux régions",
+            "contenu": [
+              "La médiatrice $(\\Delta)$ de $[AB]$ partage le plan en deux demi-plans. Tout point $M$ du demi-plan qui contient $A$ vérifie $MA < MB$ : il est plus proche de $A$ que de $B$. Tout point du demi-plan qui contient $B$ vérifie $MB < MA$. Les points de $(\\Delta)$ sont à égale distance des deux.",
+              "Si deux marchés $A$ et $B$ sont distants de $600$ m, un habitant situé à $200$ m de $A$ est forcément plus proche de $A$. Un habitant situé à $300$ m de chacun est sur la médiatrice. Le milieu $I$ de $[AB]$ est le seul point de la médiatrice situé sur le segment lui-même, et $IA = IB = 300$ m."
+            ],
+            "tableau": {
+              "titre": "Régionnement du plan par la médiatrice de [AB]",
+              "headers": [
+                "Position du point $M$",
+                "Comparaison des distances"
+              ],
+              "rows": [
+                [
+                  "Du côté de $A$",
+                  "$MA < MB$"
+                ],
+                [
+                  "Sur la médiatrice",
+                  "$MA = MB$"
+                ],
+                [
+                  "Du côté de $B$",
+                  "$MB < MA$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Les erreurs à éviter",
+            "contenu": [
+              "La distance d'un point à une droite n'est pas la longueur d'un segment oblique quelconque : c'est la longueur du segment perpendiculaire. La tangente n'est pas une droite qui « passe près » du cercle : elle a un seul point commun avec lui et elle est perpendiculaire au rayon en ce point."
+            ],
+            "attention": "Méthode et pièges fréquents : avant de conclure sur la position d'une droite et d'un cercle, calcule d'abord la distance $d$ du centre à la droite, puis compare-la au rayon $r$. Ne compare jamais le rayon à une distance oblique. Pour la médiatrice, retiens qu'elle est perpendiculaire à $[AB]$ ET qu'elle passe par le milieu : une seule de ces deux conditions ne suffit pas."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Position d’une droite et d’un cercle",
+        "enonce": "Un cercle $\\mathcal{C}$ a pour centre $O$ et pour rayon $4$ cm. Pour chaque droite, donner la position relative et le nombre de points communs : 1) $(d_1)$ est à $2$ cm de $O$ ; 2) $(d_2)$ est à $4$ cm de $O$ ; 3) $(d_3)$ est à $6$ cm de $O$.",
+        "corrige_etapes": [
+          "1) $d = 2 < r = 4$ : la droite $(d_1)$ est sécante au cercle, avec $2$ points communs.",
+          "2) $d = 4 = r$ : la droite $(d_2)$ est tangente au cercle, avec $1$ seul point commun, et elle est perpendiculaire au rayon en ce point.",
+          "3) $d = 6 > r = 4$ : la droite $(d_3)$ est extérieure au cercle, sans aucun point commun."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le plus court chemin vers une droite",
+        "enonce": "Un point $A$ est à $3$ cm d'une droite $(d)$, le pied de la perpendiculaire étant $H$. 1) Que vaut $AH$ ? 2) Un point $M$ de $(d)$ peut-il vérifier $AM = 2{,}5$ cm ? 3) On trouve un point $N$ de $(d)$ tel que $AN = 3{,}4$ cm : $N$ est-il le point $H$ ? Justifier.",
+        "corrige_etapes": [
+          "1) Par définition, $AH$ est la distance de $A$ à $(d)$ : $AH = 3$ cm.",
+          "2) Non : pour tout point $M$ de $(d)$, on a $AM \\ge AH = 3$ cm, car le chemin le plus court est la perpendiculaire. Une longueur de $2{,}5$ cm est donc impossible.",
+          "3) Non : $N$ n'est pas le point $H$, puisque $AN = 3{,}4 > 3 = AH$. Le segment $[AN]$ est oblique, donc plus long que la perpendiculaire $[AH]$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Points à une distance donnée d’une droite",
+        "enonce": "Soit $(d)$ une droite. 1) Quel est l'ensemble des points situés à $2$ cm de $(d)$ ? 2) Deux droites parallèles $(d_1)$ et $(d_2)$ sont distantes de $4$ cm. Un point $A$ est sur $(d_1)$ : à quelle distance de $(d_2)$ est-il ? 3) Un autre point $B$ de $(d_1)$ est-il à la même distance de $(d_2)$ ?",
+        "corrige_etapes": [
+          "1) L'ensemble des points situés à $2$ cm de $(d)$ est formé de deux droites parallèles à $(d)$, situées de part et d'autre de $(d)$, chacune à $2$ cm de $(d)$.",
+          "2) Comme $(d_1) \\parallel (d_2)$, tous les points de $(d_1)$ sont à la même distance de $(d_2)$ : le point $A$ est à $4$ cm de $(d_2)$.",
+          "3) Oui : le point $B$ est aussi à $4$ cm de $(d_2)$. La distance entre deux droites parallèles est constante, quel que soit le point choisi sur l'une d'elles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Construire une tangente",
+        "enonce": "On trace un cercle $\\mathcal{C}$ de centre $O$ et de rayon $3$ cm, et on place un point $T$ sur $\\mathcal{C}$. 1) Décrire la construction de la tangente $(t)$ au cercle en $T$. 2) Quelle est la distance de $O$ à $(t)$ ? 3) Justifier que $(t)$ n'a qu'un seul point commun avec $\\mathcal{C}$.",
+        "corrige_etapes": [
+          "1) On trace le rayon $[OT]$ puis la droite $(OT)$ ; avec l'équerre, on trace la perpendiculaire à $(OT)$ passant par $T$. Cette perpendiculaire est la tangente $(t)$ en $T$.",
+          "2) La distance de $O$ à $(t)$ est la longueur de la perpendiculaire issue de $O$, c'est-à-dire $OT = 3$ cm, égale au rayon.",
+          "3) Comme la distance de $O$ à $(t)$ vaut exactement le rayon, on a $d = r$ : la droite est tangente. Tout autre point $M$ de $(t)$ vérifie $OM > OT = 3$ cm, donc $M$ est à l'extérieur du cercle ; seul $T$ est sur le cercle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Deux marchés et la médiatrice",
+        "enonce": "Deux marchés $A$ et $B$ sont distants de $600$ m. On note $(\\Delta)$ la médiatrice de $[AB]$ et $I$ le milieu de $[AB]$. 1) Que vaut $IA$ ? 2) Un client $M_1$ vérifie $M_1A = 120$ m et $M_1B = 480$ m : vers quel marché est-il le plus proche ? 3) Un client $M_2$ vérifie $M_2A = M_2B = 400$ m : où se trouve-t-il ? 4) Un client $M_3$ vérifie $M_3A = 350$ m et $M_3B = 300$ m : de quel côté de $(\\Delta)$ est-il ?",
+        "corrige_etapes": [
+          "1) Le point $I$ est le milieu de $[AB]$, donc $IA = \\frac{600}{2} = 300$ m.",
+          "2) On a $M_1A = 120 < M_1B = 480$ : le client $M_1$ est plus proche de $A$, donc du côté de $A$ par rapport à $(\\Delta)$.",
+          "3) On a $M_2A = M_2B = 400$ m : le client $M_2$ est à égale distance des deux marchés, donc il est sur la médiatrice $(\\Delta)$.",
+          "4) On a $M_3B = 300 < M_3A = 350$ : le client $M_3$ est plus proche de $B$, donc du côté de $B$ par rapport à $(\\Delta)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un cercle et une droite à distance variable",
+        "enonce": "Soit $O$ un point situé à $6$ cm d'une droite $(d)$, et $H$ le pied de la perpendiculaire à $(d)$ passant par $O$. 1) Donner la position de $(d)$ par rapport aux cercles de centre $O$ et de rayons $4$ cm, $6$ cm et $8$ cm. 2) Pour quelles valeurs du rayon $r$ la droite $(d)$ est-elle sécante, tangente, extérieure ? 3) On choisit $r = 6$ cm. Quel est le point de contact ? Un point $M \\ne H$ de $(d)$ peut-il être sur le cercle ? Justifier.",
+        "corrige_etapes": [
+          "1) La distance de $O$ à $(d)$ est $d = OH = 6$ cm. Pour $r = 4$ cm, on a $d > r$ : la droite est extérieure. Pour $r = 6$ cm, $d = r$ : elle est tangente. Pour $r = 8$ cm, $d < r$ : elle est sécante.",
+          "2) La droite est sécante si $r > 6$ cm, tangente si $r = 6$ cm et extérieure si $r < 6$ cm.",
+          "3) Pour $r = 6$ cm, la droite est tangente en $H$, qui est le point de contact, et $(d)$ est perpendiculaire au rayon $[OH]$.",
+          "Un point $M \\ne H$ de $(d)$ vérifie $OM > OH = 6$ cm, car $H$ est le pied de la perpendiculaire, donc le point de $(d)$ le plus proche de $O$. Ce point $M$ est à plus de $6$ cm du centre, donc il n'est pas sur le cercle de rayon $6$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La distance d'un point $A$ à une droite $(d)$ est la longueur :",
+        "options": [
+          "d’un segment oblique quelconque",
+          "du segment perpendiculaire à $(d)$ issu de $A$",
+          "du plus long segment de $A$ à $(d)$",
+          "du segment parallèle à $(d)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La distance se mesure le long de la perpendiculaire à la droite, qui est le chemin le plus court."
+      },
+      {
+        "question": "Si $H$ est le pied de la perpendiculaire à $(d)$ issue de $A$, alors pour tout $M$ de $(d)$ :",
+        "options": [
+          "$AM < AH$",
+          "$AM \\le AH$",
+          "$AM \\ge AH$",
+          "$AM = 2\\,AH$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le segment perpendiculaire est le plus court : $AM \\ge AH$."
+      },
+      {
+        "question": "La distance entre deux droites parallèles est :",
+        "options": [
+          "nulle",
+          "variable selon le point choisi",
+          "constante",
+          "infinie"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tous les points d’une des deux droites sont à la même distance de l’autre."
+      },
+      {
+        "question": "Les points situés à $3$ cm d'une droite $(d)$ forment :",
+        "options": [
+          "une seule droite",
+          "deux droites parallèles à $(d)$",
+          "un cercle",
+          "un segment"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a une parallèle de chaque côté de $(d)$, à $3$ cm."
+      },
+      {
+        "question": "Une droite est tangente à un cercle de rayon $r$ lorsque la distance $d$ du centre à la droite vérifie :",
+        "options": [
+          "$d < r$",
+          "$d = r$",
+          "$d > r$",
+          "$d = 0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La droite est tangente quand $d = r$."
+      },
+      {
+        "question": "Si $d < r$, la droite et le cercle ont :",
+        "options": [
+          "aucun point commun",
+          "un point commun",
+          "deux points communs",
+          "une infinité de points communs"
+        ],
+        "correctIndex": 2,
+        "explanation": "La droite est sécante : elle coupe le cercle en deux points."
+      },
+      {
+        "question": "Si $d > r$, la droite est :",
+        "options": [
+          "sécante",
+          "tangente",
+          "extérieure",
+          "diamètre"
+        ],
+        "correctIndex": 2,
+        "explanation": "Elle n’a aucun point commun avec le cercle."
+      },
+      {
+        "question": "La tangente en $T$ à un cercle de centre $O$ est :",
+        "options": [
+          "parallèle à $(OT)$",
+          "perpendiculaire à $(OT)$ en $T$",
+          "confondue avec $(OT)$",
+          "perpendiculaire à $(OT)$ en $O$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La tangente est perpendiculaire au rayon $[OT]$ au point $T$."
+      },
+      {
+        "question": "Un point $M$ de la médiatrice de $[AB]$ vérifie :",
+        "options": [
+          "$MA < MB$",
+          "$MA > MB$",
+          "$MA = MB$",
+          "$MA = 2\\,MB$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les points de la médiatrice sont à égale distance de $A$ et de $B$."
+      },
+      {
+        "question": "Un point $M$ du côté de $A$ par rapport à la médiatrice de $[AB]$ vérifie :",
+        "options": [
+          "$MA < MB$",
+          "$MA = MB$",
+          "$MA > MB$",
+          "$MA + MB = 0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est plus proche de $A$ que de $B$."
+      },
+      {
+        "question": "Un cercle de rayon $5$ cm et une droite située à $5$ cm de son centre ont :",
+        "options": [
+          "aucun point commun",
+          "un seul point commun",
+          "deux points communs",
+          "trois points communs"
+        ],
+        "correctIndex": 1,
+        "explanation": "$d = r$ : la droite est tangente, avec un seul point commun."
+      }
+    ],
+    "fiche_memo": [
+      "La distance d'un point $A$ à une droite $(d)$ est la longueur $AH$ de la perpendiculaire ; pour tout $M$ de $(d)$, $AM \\ge AH$.",
+      "La distance entre deux droites parallèles est constante : c’est la longueur d’un segment perpendiculaire aux deux droites.",
+      "Droite et cercle : $d < r$ sécante (2 points), $d = r$ tangente (1 point), $d > r$ extérieure (0 point).",
+      "La tangente en $T$ est la perpendiculaire à $(OT)$ passant par $T$ ; la distance de $O$ à la tangente est $OT = r$.",
+      "Un point est sur la médiatrice de $[AB]$ si et seulement si $MA = MB$.",
+      "La médiatrice partage le plan : du côté de $A$, $MA < MB$ ; du côté de $B$, $MB < MA$."
+    ],
+    "lexique": [
+      {
+        "terme": "Distance à une droite",
+        "definition": "Longueur du segment perpendiculaire issu du point jusqu’à la droite."
+      },
+      {
+        "terme": "Pied de la perpendiculaire",
+        "definition": "Point où la perpendiculaire issue d’un point coupe la droite."
+      },
+      {
+        "terme": "Sécante",
+        "definition": "Droite qui coupe un cercle en deux points."
+      },
+      {
+        "terme": "Tangente",
+        "definition": "Droite qui touche un cercle en un seul point ; elle est perpendiculaire au rayon en ce point."
+      },
+      {
+        "terme": "Médiatrice",
+        "definition": "Droite perpendiculaire à un segment en son milieu, formée des points équidistants des extrémités."
+      },
+      {
+        "terme": "Équidistant",
+        "definition": "À égale distance de deux points ou de deux droites."
+      },
+      {
+        "terme": "Demi-plan",
+        "definition": "Chacune des deux régions du plan séparées par une droite."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la distance d’un point à une droite ?",
+        "back": "La longueur du segment perpendiculaire à la droite issu du point."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Pourquoi la perpendiculaire est-elle le plus court chemin ?",
+        "back": "Pour tout $M$ de $(d)$, on a $AM \\ge AH$ : un segment oblique est plus long."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quand une droite est-elle tangente à un cercle ?",
+        "back": "Quand la distance $d$ du centre à la droite est égale au rayon $r$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment construire la tangente en un point $T$ du cercle ?",
+        "back": "On trace la perpendiculaire à $(OT)$ passant par $T$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dit-on d’un point de la médiatrice de $[AB]$ ?",
+        "back": "Il vérifie $MA = MB$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que vaut la distance entre deux parallèles ?",
+        "back": "Une valeur constante : elle ne dépend pas du point choisi."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Les distances en classe de quatrième : distance d'un point à une droite, distance entre deux droites parallèles, position relative d'une droite et d'un cercle, tangente, médiatrice et régionnement du plan.",
+    "schemas": [
+      {
+        "id": "4e-maths-07-positions",
+        "titre": "Positions relatives d’une droite et d’un cercle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Un cercle de rayon 3 cm et trois droites : une sécante, une tangente et une extérieure, selon leur distance au centre\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Cercle C(O ; 3 cm) et position d'une droite : on compare d et r</text>\n  <circle cx=\"190\" cy=\"150\" r=\"75\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"190\" cy=\"150\" r=\"3\" fill=\"#0F172A\"/>\n  <text x=\"178\" y=\"144\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">O</text>\n  <line x1=\"190\" y1=\"150\" x2=\"190\" y2=\"225\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <line x1=\"40\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"225\" x2=\"340\" y2=\"225\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"265\" x2=\"340\" y2=\"265\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"126.6\" cy=\"190\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"253.4\" cy=\"190\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"190\" cy=\"225\" r=\"5\" fill=\"#10B981\"/>\n  <rect x=\"190\" y=\"215\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"1.5\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"272\" y=\"184\" fill=\"#3B82F6\">(d1)</text>\n    <text x=\"272\" y=\"219\" fill=\"#10B981\">(d2)</text>\n    <text x=\"272\" y=\"259\" fill=\"#E85D3F\">(d3)</text>\n    <text x=\"198\" y=\"242\" fill=\"#10B981\">H</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"400\" y=\"70\" font-weight=\"700\" fill=\"#3B82F6\">(d1) : d = 1,6 cm &lt; r = 3 cm</text>\n    <text x=\"400\" y=\"90\">La droite est sécante : 2 points communs.</text>\n    <text x=\"400\" y=\"140\" font-weight=\"700\" fill=\"#10B981\">(d2) : d = OH = 3 cm = r</text>\n    <text x=\"400\" y=\"160\">La droite est tangente en H : 1 point commun,</text>\n    <text x=\"400\" y=\"178\">et (d2) est perpendiculaire au rayon [OH].</text>\n    <text x=\"400\" y=\"228\" font-weight=\"700\" fill=\"#E85D3F\">(d3) : d = 4,6 cm &gt; r = 3 cm</text>\n    <text x=\"400\" y=\"248\">La droite est extérieure : aucun point commun.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La droite $(d_1)$, à $1{,}6$ cm du centre, est sécante : $d < r$."
+          },
+          {
+            "num": 2,
+            "label": "La droite $(d_2)$ est tangente en $H$ : $d = OH = r$, et $(d_2) \\perp [OH]$."
+          },
+          {
+            "num": 3,
+            "label": "La droite $(d_3)$, à $4{,}6$ cm du centre, est extérieure : $d > r$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-08-droites-des-milieux",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Droites des milieux",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Énoncer et utiliser le théorème de la droite des milieux pour calculer une longueur et prouver un parallélisme.",
+      "Utiliser la réciproque pour démontrer qu’un point est le milieu d’un segment.",
+      "Calculer le périmètre du triangle formé par les milieux des côtés d’un triangle.",
+      "Démontrer que les milieux des côtés d’un quadrilatère forment un parallélogramme."
+    ],
+    "prerequis": [
+      "Milieu d’un segment ; droites parallèles et perpendiculaires.",
+      "Propriétés du parallélogramme : côtés opposés parallèles et de même longueur.",
+      "Rédaction d’une démonstration : hypothèse, propriété, conclusion."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 10$ cm, que vaut $AI$ ?",
+        "options": [
+          "$2$ cm",
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le milieu partage le segment en deux parties égales : $AI = 10 \\div 2 = 5$ cm."
+      },
+      {
+        "question": "Dans un parallélogramme, les côtés opposés sont :",
+        "options": [
+          "perpendiculaires",
+          "parallèles et de même longueur",
+          "seulement de même longueur",
+          "toujours égaux aux diagonales"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les côtés opposés d’un parallélogramme sont parallèles et ont la même longueur."
+      },
+      {
+        "question": "La moitié de $14$ est :",
+        "options": [
+          "$28$",
+          "$12$",
+          "$7$",
+          "$4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$14 \\div 2 = 7$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le théorème de la droite des milieux",
+        "introduction": [
+          "Deux piquets sont plantés aux milieux de deux côtés d'un champ triangulaire à Mbour. En tendant une corde entre eux, on obtient une droite qui ne passe par aucun sommet, et pourtant ses propriétés sont très précises : elle est parallèle au troisième côté et deux fois plus courte. C'est le théorème de la droite des milieux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’énoncé du théorème",
+            "contenu": [
+              "**Théorème.** Dans un triangle $ABC$, si $I$ est le milieu de $[AB]$ et si $J$ est le milieu de $[AC]$, alors la droite $(IJ)$ est parallèle à la droite $(BC)$ et $IJ = \\frac{BC}{2}$. On dit que $(IJ)$ est la **droite des milieux** relative au côté $[BC]$.",
+              "Ce théorème contient deux informations : un parallélisme et une relation entre deux longueurs. Sur le schéma, avec $BC = 8$ cm, on lit $IJ = 4$ cm. Les petits traits codent les segments de même longueur : $AI = IB$ et $AJ = JC$."
+            ],
+            "formules": [
+              "I \\in [AB],\\ J \\in [AC] \\text{ milieux} \\Rightarrow (IJ) \\parallel (BC) \\text{ et } IJ = \\frac{BC}{2}"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Utiliser le théorème dans un calcul",
+            "contenu": [
+              "Pour calculer une longueur, on rédige en trois temps : on cite l'hypothèse, on applique le théorème, on conclut. Exemple : dans le triangle $ABC$ avec $BC = 10$ cm, $I$ milieu de $[AB]$ et $J$ milieu de $[AC]$. On a $IJ = \\frac{BC}{2} = \\frac{10}{2} = 5$ cm. Inversement, si $IJ = 3{,}5$ cm, alors $BC = 2 \\times IJ = 7$ cm.",
+              "Le parallélisme donne aussi des angles : comme $(IJ) \\parallel (BC)$, les angles $\\widehat{AIJ}$ et $\\widehat{ABC}$ sont **correspondants**, donc égaux. Si $\\widehat{ABC} = 62°$, alors $\\widehat{AIJ} = 62°$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une longueur avec la droite des milieux",
+                "enonce": "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ celui de $[AC]$. On donne $BC = 9$ cm. Calculer $IJ$ et indiquer la position de $(IJ)$ par rapport à $(BC)$.",
+                "etapes": [
+                  "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ est le milieu de $[AC]$.",
+                  "D'après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$.",
+                  "On calcule : $IJ = \\frac{9}{2} = 4{,}5$ cm."
+                ],
+                "conclusion": "$IJ = 4{,}5$ cm et $(IJ)$ est parallèle à $(BC)$."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le triangle des milieux",
+            "contenu": [
+              "Si $I$, $J$ et $K$ sont les milieux de $[AB]$, $[AC]$ et $[BC]$, on obtient le **triangle des milieux** $IJK$. En appliquant le théorème à chaque côté, on trouve $IJ = \\frac{BC}{2}$, $IK = \\frac{AC}{2}$ et $JK = \\frac{AB}{2}$.",
+              "Le périmètre du triangle $IJK$ est donc $\\frac{BC + AC + AB}{2}$, c'est-à-dire la **moitié du périmètre** de $ABC$. Ce triangle partage de plus le triangle $ABC$ en quatre petits triangles de même forme et de mêmes dimensions."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-08-triangle-milieux"
+        ]
+      },
+      {
+        "titre": "La réciproque : prouver qu’un point est un milieu",
+        "introduction": [
+          "Le théorème direct part de deux milieux pour obtenir un parallélisme. La réciproque fait le chemin inverse : elle part d'un milieu et d'un parallélisme pour prouver qu'un second point est aussi un milieu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’énoncé de la réciproque",
+            "contenu": [
+              "**Réciproque.** Dans un triangle $ABC$, si $I$ est le milieu de $[AB]$ et si la droite passant par $I$ et parallèle à $(BC)$ coupe $[AC]$ en $J$, alors $J$ est le milieu de $[AC]$.",
+              "Cette propriété sert à démontrer qu'un point est un milieu, ce que le théorème direct ne permet pas. Les deux hypothèses sont indispensables : le milieu $I$ **et** le parallélisme avec le troisième côté."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Démontrer qu’un point est un milieu",
+                "enonce": "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$. La parallèle à $(BC)$ passant par $I$ coupe $[AC]$ en $J$. On donne $AC = 9$ cm. Montrer que $J$ est le milieu de $[AC]$ et calculer $AJ$.",
+                "etapes": [
+                  "Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et la droite $(IJ)$ est parallèle à $(BC)$ avec $J \\in [AC]$.",
+                  "D'après la réciproque du théorème de la droite des milieux, $J$ est le milieu de $[AC]$.",
+                  "On calcule : $AJ = \\frac{AC}{2} = \\frac{9}{2} = 4{,}5$ cm."
+                ],
+                "conclusion": "$J$ est le milieu de $[AC]$ et $AJ = 4{,}5$ cm."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Direct ou réciproque : que choisir ?",
+            "contenu": [
+              "On choisit le théorème selon ce que l'on connaît. Si l'on connaît deux milieux et que l'on veut un parallélisme ou une longueur, on utilise le théorème direct. Si l'on connaît un milieu et un parallélisme et que l'on veut prouver un second milieu, on utilise la réciproque. Le tableau ci-dessous résume les deux situations."
+            ],
+            "tableau": {
+              "titre": "Direct et réciproque",
+              "headers": [
+                "",
+                "Théorème direct",
+                "Réciproque"
+              ],
+              "rows": [
+                [
+                  "On connaît",
+                  "deux milieux $I$ et $J$",
+                  "un milieu $I$ et un parallélisme"
+                ],
+                [
+                  "On obtient",
+                  "un parallélisme et une longueur",
+                  "un second milieu $J$"
+                ],
+                [
+                  "Exemple",
+                  "$IJ = \\frac{BC}{2}$",
+                  "$AJ = JC$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Rédiger correctement",
+            "contenu": [
+              "Une démonstration de géométrie comporte toujours trois parties : les **données** de l'énoncé, la **propriété** utilisée (citée par son nom) et la **conclusion**. Il faut vérifier que toutes les hypothèses de la propriété sont bien présentes avant de l'appliquer. Une figure codée aide à voir quel triangle on considère."
+            ],
+            "methode": {
+              "titre": "Choisir et rédiger avec la droite des milieux",
+              "etapes": [
+                "On repère le triangle et les points : sont-ils des milieux ? y a-t-il un parallélisme ?",
+                "On choisit le théorème direct (deux milieux) ou la réciproque (un milieu et un parallélisme).",
+                "On écrit les hypothèses, la propriété citée, puis la conclusion avec un calcul si besoin.",
+                "On vérifie la cohérence : $IJ$ doit valoir la moitié de $BC$."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Application au quadrilatère : le théorème de Varignon",
+        "introduction": [
+          "Si l'on relie les milieux des quatre côtés d'un quadrilatère quelconque, la figure obtenue a toujours la même forme, quel que soit le quadrilatère de départ. C'est une jolie application de la droite des milieux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le théorème de Varignon",
+            "contenu": [
+              "Soit $ABCD$ un quadrilatère, et $I$, $J$, $K$, $L$ les milieux de $[AB]$, $[BC]$, $[CD]$ et $[DA]$. **Le quadrilatère $IJKL$ est un parallélogramme.** Pour le démontrer, on trace la diagonale $[AC]$ et on utilise la droite des milieux deux fois.",
+              "Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[BC]$ : donc $(IJ) \\parallel (AC)$ et $IJ = \\frac{AC}{2}$. Dans le triangle $ADC$, $L$ et $K$ sont les milieux de $[AD]$ et $[DC]$ : donc $(LK) \\parallel (AC)$ et $LK = \\frac{AC}{2}$. Ainsi $(IJ) \\parallel (LK)$ et $IJ = LK$ : deux côtés opposés de $IJKL$ sont parallèles et de même longueur, donc $IJKL$ est un parallélogramme."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Longueurs des côtés et cas particuliers",
+            "contenu": [
+              "Le même raisonnement avec la diagonale $[BD]$ donne $IL = JK = \\frac{BD}{2}$. Les côtés du parallélogramme $IJKL$ valent donc la moitié des diagonales du quadrilatère de départ : $IJ = KL = \\frac{AC}{2}$ et $IL = JK = \\frac{BD}{2}$.",
+              "Si les diagonales $[AC]$ et $[BD]$ ont la même longueur, alors $IJ = IL$ et $IJKL$ est un **losange**. Dans un rectangle, les diagonales sont égales : en reliant les milieux des côtés d'un terrain rectangulaire, on dessine donc un losange. Si les diagonales sont perpendiculaires, $IJKL$ est un **rectangle**."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Les erreurs à éviter",
+            "contenu": [
+              "Les points $I$ et $J$ doivent être les milieux de **deux côtés du même triangle**. On ne peut pas appliquer le théorème avec deux milieux pris dans deux triangles différents. Il faut aussi citer le troisième côté : $IJ = \\frac{BC}{2}$ lie la droite des milieux au côté qui lui est parallèle, et non à un autre côté."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le théorème direct (deux milieux donnent un parallélisme) avec sa réciproque (un milieu et un parallélisme donnent un second milieu). Ne dis pas « $IJ = BC$ » : la droite des milieux mesure la **moitié** du côté parallèle. Et si l'énoncé ne dit pas que $J$ est un milieu, tu dois d'abord le démontrer avec la réciproque."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calcul et parallélisme",
+        "enonce": "Dans un triangle $ABC$, $I$ est le milieu de $[AB]$ et $J$ le milieu de $[AC]$. 1) On donne $BC = 10$ cm : calculer $IJ$. 2) On donne $IJ = 3{,}5$ cm : calculer $BC$. 3) On donne $\\widehat{ABC} = 62°$ : donner la mesure de $\\widehat{AIJ}$ et justifier.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. D'après le théorème de la droite des milieux, $IJ = \\frac{BC}{2} = \\frac{10}{2} = 5$ cm.",
+          "2) Toujours d'après le théorème, $BC = 2 \\times IJ = 2 \\times 3{,}5 = 7$ cm.",
+          "3) On a $(IJ) \\parallel (BC)$, donc les angles $\\widehat{AIJ}$ et $\\widehat{ABC}$ sont correspondants et égaux : $\\widehat{AIJ} = 62°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "La réciproque",
+        "enonce": "Dans un triangle $ABC$, $I$ est le milieu de $[AB]$. La parallèle à $(BC)$ passant par $I$ coupe $[AC]$ en $J$. On donne $AC = 9$ cm. 1) Montrer que $J$ est le milieu de $[AC]$. 2) Calculer $AJ$ et $JC$. 3) Si $BC = 12$ cm, calculer $IJ$.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, $I$ est le milieu de $[AB]$ et $(IJ) \\parallel (BC)$ avec $J \\in [AC]$. D'après la réciproque de la droite des milieux, $J$ est le milieu de $[AC]$.",
+          "2) Comme $J$ est le milieu de $[AC]$, $AJ = JC = \\frac{9}{2} = 4{,}5$ cm.",
+          "3) D'après le théorème direct, $IJ = \\frac{BC}{2} = \\frac{12}{2} = 6$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le triangle des milieux",
+        "enonce": "Un triangle $ABC$ vérifie $AB = 6$ cm, $AC = 8$ cm et $BC = 10$ cm. On note $I$, $J$, $K$ les milieux de $[AB]$, $[AC]$ et $[BC]$. 1) Calculer $IJ$, $IK$ et $JK$. 2) Calculer le périmètre de $IJK$ et le comparer à celui de $ABC$.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, on applique le théorème de la droite des milieux à chaque côté : $IJ = \\frac{BC}{2} = 5$ cm ; $IK = \\frac{AC}{2} = 4$ cm ; $JK = \\frac{AB}{2} = 3$ cm.",
+          "2) Le périmètre de $IJK$ est $5 + 4 + 3 = 12$ cm. Celui de $ABC$ est $6 + 8 + 10 = 24$ cm.",
+          "Le périmètre de $IJK$ est donc la moitié de celui de $ABC$ : $12 = \\frac{24}{2}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Théorème de Varignon",
+        "enonce": "$ABCD$ est un quadrilatère avec $AC = 10$ cm et $BD = 6$ cm. $I$, $J$, $K$, $L$ sont les milieux de $[AB]$, $[BC]$, $[CD]$, $[DA]$. 1) Dans le triangle $ABC$, que peut-on dire de $(IJ)$ ? 2) Dans le triangle $ADC$, que peut-on dire de $(LK)$ ? 3) En déduire la nature de $IJKL$. 4) Calculer son périmètre.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[BC]$ : $(IJ) \\parallel (AC)$ et $IJ = \\frac{AC}{2} = 5$ cm.",
+          "2) Dans le triangle $ADC$, $L$ et $K$ sont les milieux de $[AD]$ et $[DC]$ : $(LK) \\parallel (AC)$ et $LK = \\frac{AC}{2} = 5$ cm.",
+          "3) Les droites $(IJ)$ et $(LK)$ sont parallèles à $(AC)$ et $IJ = LK = 5$ cm. Deux côtés opposés sont parallèles et de même longueur : $IJKL$ est un parallélogramme.",
+          "4) De même, avec la diagonale $[BD]$, $IL = JK = \\frac{BD}{2} = 3$ cm. Le périmètre est $2 \\times (5 + 3) = 16$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un terrain rectangulaire à Dakar",
+        "enonce": "Un terrain rectangulaire $ABCD$ à Dakar a des diagonales $AC = BD = 20$ m. On relie les milieux $I$, $J$, $K$, $L$ des quatre côtés par une clôture. 1) Quelle est la nature de $IJKL$ ? 2) Calculer la longueur de chaque côté de la clôture. 3) Calculer la longueur totale de la clôture et son coût à $2\\,500$ FCFA le mètre.",
+        "corrige_etapes": [
+          "1) Dans le quadrilatère $ABCD$, $IJKL$ est un parallélogramme (théorème de Varignon). Les diagonales d'un rectangle sont égales, donc $IJ = \\frac{AC}{2} = \\frac{BD}{2} = IL$ : le parallélogramme a deux côtés consécutifs égaux, c'est un losange.",
+          "2) Chaque côté mesure $\\frac{20}{2} = 10$ m.",
+          "3) La longueur de la clôture est $4 \\times 10 = 40$ m. Son coût est $40 \\times 2\\,500 = 100\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un parallélogramme dans le triangle",
+        "enonce": "Soit $ABC$ un triangle avec $AB = 8$ cm et $BC = 12$ cm. $I$ est le milieu de $[AB]$ et $J$ le milieu de $[AC]$. La parallèle à $(AB)$ passant par $J$ coupe $[BC]$ en $K$. 1) Calculer $IJ$ et justifier $(IJ) \\parallel (BC)$. 2) Montrer que $K$ est le milieu de $[BC]$. 3) Montrer que $IJKB$ est un parallélogramme. 4) Calculer son périmètre.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. D'après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2} = 6$ cm.",
+          "2) Dans le triangle $ABC$, $J$ est le milieu de $[AC]$ et $(JK) \\parallel (AB)$ avec $K \\in [BC]$. D'après la réciproque, $K$ est le milieu de $[BC]$, donc $BK = 6$ cm.",
+          "3) On a $(IJ) \\parallel (BK)$, car $(BK)$ est la droite $(BC)$, et $(JK) \\parallel (IB)$, car $(IB)$ est la droite $(AB)$. Les côtés opposés de $IJKB$ sont parallèles deux à deux : c'est un parallélogramme.",
+          "4) Dans le parallélogramme, $IB = JK = \\frac{AB}{2} = 4$ cm et $IJ = BK = 6$ cm. Le périmètre est $2 \\times (6 + 4) = 20$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans un triangle $ABC$, si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ)$ est :",
+        "options": [
+          "perpendiculaire à $(BC)$",
+          "parallèle à $(BC)$",
+          "confondue avec $(BC)$",
+          "parallèle à $(AB)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "D’après le théorème de la droite des milieux, $(IJ) \\parallel (BC)$."
+      },
+      {
+        "question": "Avec les mêmes hypothèses, $IJ$ vaut :",
+        "options": [
+          "$BC$",
+          "$2\\,BC$",
+          "$\\frac{BC}{2}$",
+          "$\\frac{BC}{4}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "La droite des milieux mesure la moitié du côté parallèle : $IJ = \\frac{BC}{2}$."
+      },
+      {
+        "question": "Si $BC = 14$ cm, alors $IJ$ vaut :",
+        "options": [
+          "$7$ cm",
+          "$14$ cm",
+          "$28$ cm",
+          "$21$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$IJ = \\frac{14}{2} = 7$ cm."
+      },
+      {
+        "question": "Si $IJ = 5$ cm, alors $BC$ vaut :",
+        "options": [
+          "$2{,}5$ cm",
+          "$5$ cm",
+          "$10$ cm",
+          "$15$ cm"
+        ],
+        "correctIndex": 2,
+        "explanation": "$BC = 2 \\times IJ = 10$ cm."
+      },
+      {
+        "question": "La réciproque permet de démontrer :",
+        "options": [
+          "qu’un angle est droit",
+          "qu’un point est le milieu d’un segment",
+          "que deux droites sont perpendiculaires",
+          "qu’un triangle est isocèle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avec un milieu et un parallélisme, on prouve qu’un second point est un milieu."
+      },
+      {
+        "question": "Pour utiliser la réciproque, on doit connaître :",
+        "options": [
+          "deux milieux",
+          "un milieu et un parallélisme",
+          "deux angles droits",
+          "deux longueurs égales"
+        ],
+        "correctIndex": 1,
+        "explanation": "On part d’un milieu $I$ et d’une parallèle au troisième côté passant par $I$."
+      },
+      {
+        "question": "Le périmètre du triangle des milieux est égal à :",
+        "options": [
+          "au périmètre du triangle",
+          "au double du périmètre",
+          "à la moitié du périmètre",
+          "au quart du périmètre"
+        ],
+        "correctIndex": 2,
+        "explanation": "Chaque côté du triangle des milieux vaut la moitié du côté parallèle."
+      },
+      {
+        "question": "Les milieux des côtés d'un quadrilatère quelconque forment toujours :",
+        "options": [
+          "un carré",
+          "un rectangle",
+          "un parallélogramme",
+          "un trapèze"
+        ],
+        "correctIndex": 2,
+        "explanation": "C’est le théorème de Varignon."
+      },
+      {
+        "question": "Dans le théorème de Varignon, les côtés de $IJKL$ sont parallèles :",
+        "options": [
+          "aux côtés de $ABCD$",
+          "aux diagonales de $ABCD$",
+          "aux hauteurs de $ABCD$",
+          "à aucune droite particulière"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(IJ)$ est parallèle à $(AC)$ et $(IL)$ est parallèle à $(BD)$."
+      },
+      {
+        "question": "Si les diagonales de $ABCD$ sont égales, $IJKL$ est :",
+        "options": [
+          "un losange",
+          "un trapèze",
+          "un triangle",
+          "un cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux côtés consécutifs valent $\\frac{AC}{2}$ et $\\frac{BD}{2}$, donc ils sont égaux."
+      },
+      {
+        "question": "Si $I$ est le milieu de $[AB]$ et si $(IJ) \\parallel (BC)$ avec $J \\in [AC]$, alors :",
+        "options": [
+          "$J$ est le milieu de $[AC]$",
+          "$IJ = BC$",
+          "$(IJ) \\perp (AB)$",
+          "$AJ = AB$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la réciproque du théorème de la droite des milieux."
+      }
+    ],
+    "fiche_memo": [
+      "Si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$.",
+      "Réciproque : un milieu et une parallèle au troisième côté suffisent pour prouver que le second point est un milieu.",
+      "Direct : deux milieux donnent un parallélisme et une longueur ; réciproque : un milieu et un parallélisme donnent un milieu.",
+      "Le triangle des milieux a un périmètre égal à la moitié de celui du triangle de départ.",
+      "Théorème de Varignon : les milieux des côtés d'un quadrilatère forment un parallélogramme de côtés $\\frac{AC}{2}$ et $\\frac{BD}{2}$.",
+      "Une démonstration se rédige en trois temps : données, propriété citée, conclusion."
+    ],
+    "lexique": [
+      {
+        "terme": "Milieu",
+        "definition": "Point d’un segment situé à égale distance de ses deux extrémités."
+      },
+      {
+        "terme": "Droite des milieux",
+        "definition": "Droite qui joint les milieux de deux côtés d’un triangle."
+      },
+      {
+        "terme": "Réciproque",
+        "definition": "Propriété obtenue en échangeant l’hypothèse et la conclusion d’un théorème."
+      },
+      {
+        "terme": "Triangle des milieux",
+        "definition": "Triangle dont les sommets sont les milieux des trois côtés d’un triangle."
+      },
+      {
+        "terme": "Parallélogramme",
+        "definition": "Quadrilatère dont les côtés opposés sont parallèles deux à deux."
+      },
+      {
+        "terme": "Losange",
+        "definition": "Parallélogramme dont les quatre côtés ont la même longueur."
+      },
+      {
+        "terme": "Angles correspondants",
+        "definition": "Angles situés du même côté de la sécante, qui sont égaux quand les droites sont parallèles."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Théorème",
+        "front": "Que dit le théorème de la droite des milieux ?",
+        "back": "Si $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$, alors $(IJ) \\parallel (BC)$ et $IJ = \\frac{BC}{2}$."
+      },
+      {
+        "tag": "Réciproque",
+        "front": "Que dit la réciproque ?",
+        "back": "Si $I$ est le milieu de $[AB]$ et $(IJ) \\parallel (BC)$ avec $J \\in [AC]$, alors $J$ est le milieu de $[AC]$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quand utilise-t-on la réciproque ?",
+        "back": "Quand on connaît un milieu et un parallélisme et que l’on veut prouver un second milieu."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel est le périmètre du triangle des milieux ?",
+        "back": "La moitié du périmètre du triangle de départ."
+      },
+      {
+        "tag": "Théorème",
+        "front": "Que dit le théorème de Varignon ?",
+        "back": "Les milieux des côtés d’un quadrilatère forment un parallélogramme."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quand $IJKL$ est-il un losange ?",
+        "back": "Quand les diagonales de $ABCD$ ont la même longueur."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "La droite des milieux en classe de quatrième : théorème direct (parallélisme et longueur), théorème réciproque pour démontrer qu'un point est le milieu d'un segment, périmètre du triangle des milieux et théorème de Varignon sur le quadrilatère.",
+    "schemas": [
+      {
+        "id": "4e-maths-08-triangle-milieux",
+        "titre": "Droite des milieux dans le triangle ABC",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec I milieu de AB et J milieu de AC : la droite IJ est parallèle à BC et IJ vaut la moitié de BC\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Droite des milieux : (IJ) // (BC) et IJ = BC / 2</text>\n  <polygon points=\"220,40 80,240 380,240\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"150\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"189.9\" y1=\"93.4\" x2=\"180.1\" y2=\"86.6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"119.9\" y1=\"193.4\" x2=\"110.1\" y2=\"186.6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"264.7\" y1=\"86.3\" x2=\"255.3\" y2=\"93.7\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"344.7\" y1=\"186.3\" x2=\"335.3\" y2=\"193.7\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"150\" cy=\"140\" r=\"4\" fill=\"#E85D3F\"/>\n  <circle cx=\"300\" cy=\"140\" r=\"4\" fill=\"#E85D3F\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"214\" y=\"32\">A</text><text x=\"62\" y=\"252\">B</text><text x=\"386\" y=\"252\">C</text>\n    <text x=\"126\" y=\"140\">I</text><text x=\"308\" y=\"140\">J</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"225\" y=\"132\" fill=\"#E85D3F\">IJ = 4 cm</text>\n    <text x=\"205\" y=\"262\" fill=\"#3B82F6\">BC = 8 cm</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"440\" y=\"80\" font-weight=\"700\" fill=\"#E85D3F\">Hypothèse</text>\n    <text x=\"440\" y=\"100\">I milieu de [AB] et J milieu de [AC].</text>\n    <text x=\"440\" y=\"150\" font-weight=\"700\" fill=\"#10B981\">Conclusion</text>\n    <text x=\"440\" y=\"170\">1) (IJ) est parallèle à (BC).</text>\n    <text x=\"440\" y=\"190\">2) IJ = BC / 2.</text>\n    <text x=\"440\" y=\"240\" font-weight=\"700\">Les traits sur les côtés codent</text>\n    <text x=\"440\" y=\"258\">les segments de même longueur.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$I$ et $J$ sont les milieux de $[AB]$ et de $[AC]$ : les traits codent $AI = IB$ et $AJ = JC$."
+          },
+          {
+            "num": 2,
+            "label": "La droite $(IJ)$ est parallèle à $(BC)$ et $IJ = \\frac{BC}{2}$ : ici $BC = 8$ cm et $IJ = 4$ cm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-09-droites-remarquables",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Droites remarquables dans un triangle ; bissectrices et médianes",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Construire la bissectrice d’un angle et utiliser l’équidistance de ses points aux deux côtés.",
+      "Construire le cercle inscrit dans un triangle à partir de ses trois bissectrices.",
+      "Construire les médianes d’un triangle et utiliser la propriété du centre de gravité $AG = \\frac{2}{3}AA'$.",
+      "Distinguer médiatrices, hauteurs, bissectrices et médianes et leurs points de concours."
+    ],
+    "prerequis": [
+      "Milieu d’un segment, médiatrice, droites perpendiculaires.",
+      "Mesure et construction d’un angle au rapporteur.",
+      "Triangle isocèle et somme des angles d’un triangle ($180°$)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La somme des angles d’un triangle vaut :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans tout triangle, la somme des trois angles est $180°$."
+      },
+      {
+        "question": "Si un angle de $80°$ est partagé en deux angles égaux, chacun mesure :",
+        "options": [
+          "$20°$",
+          "$40°$",
+          "$80°$",
+          "$160°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$80° \\div 2 = 40°$."
+      },
+      {
+        "question": "Quelle fraction de $9$ cm représentent les deux tiers ?",
+        "options": [
+          "$3$ cm",
+          "$4{,}5$ cm",
+          "$6$ cm",
+          "$7$ cm"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\frac{2}{3} \\times 9 = 6$ cm."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Bissectrices et cercle inscrit",
+        "introduction": [
+          "Un menuisier de Dakar doit tailler le plus grand disque possible dans une planche triangulaire. Où doit-il placer le centre du disque ? La réponse se trouve à l'intersection des bissectrices du triangle, droites qui partagent chaque angle en deux angles égaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La bissectrice d’un angle",
+            "contenu": [
+              "La **bissectrice** d'un angle $\\widehat{xOy}$ est la demi-droite $[Oz)$ qui partage cet angle en deux angles de même mesure : $\\widehat{xOz} = \\widehat{zOy} = \\frac{\\widehat{xOy}}{2}$. Pour un angle de $80°$, la bissectrice forme avec chaque côté un angle de $40°$.",
+              "Pour la construire au compas, on trace un arc de cercle de centre $O$ qui coupe les deux côtés en $M$ et $N$, puis deux arcs de même rayon centrés en $M$ et en $N$. Ils se coupent en un point $P$, et la demi-droite $[OP)$ est la bissectrice.",
+              "**Propriété.** Tout point de la bissectrice d'un angle est équidistant des deux côtés de cet angle. Réciproquement, tout point situé à égale distance des deux côtés, à l'intérieur de l'angle, appartient à la bissectrice."
+            ],
+            "formules": [
+              "\\widehat{xOz} = \\widehat{zOy} = \\frac{\\widehat{xOy}}{2}"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les trois bissectrices et le cercle inscrit",
+            "contenu": [
+              "Dans un triangle $ABC$, les trois bissectrices des angles sont **concourantes** : elles se coupent en un même point $I$. Ce point est à égale distance des trois côtés, puisqu'il appartient aux trois bissectrices.",
+              "Le cercle de centre $I$ dont le rayon est la distance de $I$ à un côté est tangent aux trois côtés : c'est le **cercle inscrit** dans le triangle. Il touche chaque côté en un seul point. Le point $I$ est toujours à l'intérieur du triangle. C'est ce point que le menuisier cherche pour tailler le plus grand disque."
+            ],
+            "methode": {
+              "titre": "Construire le cercle inscrit d’un triangle",
+              "etapes": [
+                "On construit la bissectrice de deux angles du triangle.",
+                "Ces deux bissectrices se coupent en $I$, centre du cercle inscrit.",
+                "On trace la perpendiculaire à un côté passant par $I$ : son pied donne le point de contact.",
+                "Le rayon est la distance de $I$ à ce côté ; on trace le cercle au compas."
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Rappel : médiatrices et hauteurs",
+            "contenu": [
+              "Les trois **médiatrices** des côtés d'un triangle se coupent en un point $O$ équidistant des trois sommets : c'est le centre du cercle circonscrit. Les trois **hauteurs**, qui passent chacune par un sommet et sont perpendiculaires au côté opposé, se coupent en un point $H$ appelé orthocentre."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Médianes et centre de gravité",
+        "introduction": [
+          "Une plaque métallique triangulaire peut tenir en équilibre sur la pointe d'un crayon si on la pose au bon endroit. Ce point d'équilibre est le centre de gravité du triangle, et il se construit avec les médianes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La médiane d’un triangle",
+            "contenu": [
+              "Une **médiane** d'un triangle est le segment qui joint un sommet au milieu du côté opposé. Un triangle a trois médianes : $[AA']$, $[BB']$ et $[CC']$, où $A'$, $B'$ et $C'$ sont les milieux de $[BC]$, $[AC]$ et $[AB]$. Une médiane partage le triangle en deux triangles de même aire."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le centre de gravité",
+            "contenu": [
+              "Les trois médianes d'un triangle sont **concourantes** en un point $G$ appelé **centre de gravité** du triangle. Ce point est situé aux **deux tiers** de chaque médiane en partant du sommet : $AG = \\frac{2}{3} AA'$ et $GA' = \\frac{1}{3} AA'$, et de même pour les deux autres médianes.",
+              "Exemple : si $AA' = 9$ cm, alors $AG = \\frac{2}{3} \\times 9 = 6$ cm et $GA' = 3$ cm. On remarque que $AG = 2 \\times GA'$ : le point $G$ est deux fois plus proche du milieu du côté que du sommet. Comme les trois médianes jouent le même rôle, deux médianes suffisent à placer $G$."
+            ],
+            "formules": [
+              "AG = \\frac{2}{3}\\,AA' \\qquad GA' = \\frac{1}{3}\\,AA' \\qquad AG = 2\\,GA'"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer avec le centre de gravité",
+                "enonce": "Dans un triangle $ABC$, $G$ est le centre de gravité et $BB' = 12$ cm, où $B'$ est le milieu de $[AC]$. Calculer $BG$ et $GB'$.",
+                "etapes": [
+                  "$G$ est le centre de gravité du triangle $ABC$, donc il est situé aux deux tiers de la médiane $[BB']$ en partant de $B$.",
+                  "On calcule : $BG = \\frac{2}{3} \\times BB' = \\frac{2}{3} \\times 12 = 8$ cm.",
+                  "Puis : $GB' = BB' - BG = 12 - 8 = 4$ cm, soit le tiers de la médiane."
+                ],
+                "conclusion": "$BG = 8$ cm et $GB' = 4$ cm."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Interprétation : le point d’équilibre",
+            "contenu": [
+              "Une plaque homogène de forme triangulaire reste en équilibre quand on la soutient en son centre de gravité. Les enseignes triangulaires des boutiques sont suspendues par ce point pour rester droites. Il se trouve toujours à l'intérieur du triangle, quelle que soit sa forme.",
+              "Un forgeron de Saint-Louis qui découpe une plaque de tôle triangulaire pour fabriquer un fanion sait que la plaque tiendra à plat sur un doigt posé en $G$. Pour le trouver, il lui suffit de tracer deux médianes avec une règle : leur intersection donne le point d'équilibre, sans aucune mesure compliquée. Le troisième tracé sert seulement à vérifier."
+            ],
+            "attention": "Méthode et pièges fréquents : les deux tiers se mesurent à partir du **sommet**, pas à partir du milieu du côté. Si $AA' = 9$ cm, $AG = 6$ cm (et non $3$ cm). Ne confonds pas la médiane, qui passe par le milieu du côté, avec la hauteur, qui est perpendiculaire au côté : elles ne coïncident que dans certains triangles."
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-09-medianes"
+        ]
+      },
+      {
+        "titre": "Synthèse : les quatre droites remarquables",
+        "introduction": [
+          "Un triangle possède quatre familles de droites remarquables. Chacune a une définition précise et un point de concours qui joue un rôle particulier. Le tableau suivant les regroupe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Tableau de synthèse",
+            "contenu": [
+              "Chaque famille contient trois droites qui se coupent en un même point. Pour ne pas les confondre, on retient pour chacune ce qu'elle a de caractéristique : un angle droit pour la hauteur, un milieu pour la médiane, un demi-angle pour la bissectrice, et les deux ensemble (angle droit et milieu) pour la médiatrice."
+            ],
+            "tableau": {
+              "titre": "Les quatre droites remarquables d’un triangle",
+              "headers": [
+                "Droite",
+                "Définition",
+                "Point de concours"
+              ],
+              "rows": [
+                [
+                  "Médiatrice",
+                  "Perpendiculaire à un côté en son milieu",
+                  "Centre du cercle circonscrit"
+                ],
+                [
+                  "Hauteur",
+                  "Passe par un sommet, perpendiculaire au côté opposé",
+                  "Orthocentre"
+                ],
+                [
+                  "Bissectrice",
+                  "Partage un angle en deux angles égaux",
+                  "Centre du cercle inscrit"
+                ],
+                [
+                  "Médiane",
+                  "Joint un sommet au milieu du côté opposé",
+                  "Centre de gravité"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le triangle isocèle",
+            "contenu": [
+              "Dans un triangle $ABC$ isocèle en $A$, avec $AB = AC$, quatre droites sont confondues : la médiatrice de $[BC]$, la hauteur issue de $A$, la bissectrice de l'angle $\\widehat{A}$ et la médiane issue de $A$. On dit que la droite $(AA')$, où $A'$ est le milieu de $[BC]$, est un **axe de symétrie** du triangle.",
+              "Conséquence : si $\\widehat{BAC} = 40°$, alors $\\widehat{BAA'} = 20°$, et comme la somme des angles vaut $180°$, $\\widehat{ABC} = \\widehat{ACB} = \\frac{180° - 40°}{2} = 70°$. Dans le triangle équilatéral, ces quatre droites sont confondues pour chacun des trois sommets."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Comment ne pas se tromper",
+            "contenu": [
+              "Pour savoir quelle droite utiliser, on lit l'énoncé avec soin : « à égale distance des sommets » conduit aux médiatrices, « à égale distance des côtés » aux bissectrices, « milieu » aux médianes, « perpendiculaire » aux hauteurs. Une figure bien codée avec des marques d'angles et de longueurs égales évite la plupart des confusions."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculs avec le centre de gravité",
+        "enonce": "Dans un triangle $ABC$, $G$ est le centre de gravité. $A'$, $B'$, $C'$ sont les milieux de $[BC]$, $[AC]$, $[AB]$. 1) On donne $AA' = 9$ cm : calculer $AG$ et $GA'$. 2) On donne $BB' = 12$ cm : calculer $BG$ et $GB'$. 3) On donne $CG = 5$ cm : calculer $CC'$.",
+        "corrige_etapes": [
+          "1) $G$ est aux deux tiers de la médiane $[AA']$ : $AG = \\frac{2}{3} \\times 9 = 6$ cm et $GA' = 9 - 6 = 3$ cm.",
+          "2) De même : $BG = \\frac{2}{3} \\times 12 = 8$ cm et $GB' = 12 - 8 = 4$ cm.",
+          "3) Comme $CG = \\frac{2}{3} \\times CC'$, on a $CC' = \\frac{3}{2} \\times CG = \\frac{3}{2} \\times 5 = 7{,}5$ cm, et $GC' = 7{,}5 - 5 = 2{,}5$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Bissectrices et cercle inscrit",
+        "enonce": "Un artisan de Ziguinchor veut découper le plus grand disque possible dans une plaque triangulaire $ABC$. On donne $\\widehat{A} = 70°$, $\\widehat{B} = 50°$ et $\\widehat{C} = 60°$. Les bissectrices se coupent en $I$. 1) Donner les mesures des angles formés par chaque bissectrice avec les côtés. 2) Le point $I$ est à $2$ cm de $(AB)$ : à quelle distance est-il de $(BC)$ et de $(AC)$ ? 3) Quel est le rayon du cercle inscrit et son diamètre ?",
+        "corrige_etapes": [
+          "1) Chaque bissectrice partage l'angle en deux : $\\frac{70°}{2} = 35°$ en $A$, $\\frac{50°}{2} = 25°$ en $B$ et $\\frac{60°}{2} = 30°$ en $C$.",
+          "2) Le point $I$ appartient aux trois bissectrices, donc il est équidistant des trois côtés : il est aussi à $2$ cm de $(BC)$ et de $(AC)$.",
+          "3) Le rayon du cercle inscrit est la distance de $I$ aux côtés, soit $2$ cm, et son diamètre est $2 \\times 2 = 4$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le triangle isocèle",
+        "enonce": "Le triangle $ABC$ est isocèle en $A$ avec $AB = AC = 10$ cm, $BC = 12$ cm et $\\widehat{BAC} = 40°$. $A'$ est le milieu de $[BC]$. 1) Calculer $BA'$. 2) Quelle est la nature de la droite $(AA')$ ? 3) Calculer $\\widehat{BAA'}$, $\\widehat{ABC}$ et $\\widehat{AA'B}$.",
+        "corrige_etapes": [
+          "1) $A'$ est le milieu de $[BC]$ : $BA' = \\frac{12}{2} = 6$ cm.",
+          "2) Le triangle est isocèle en $A$ : la droite $(AA')$ est à la fois médiane, hauteur, bissectrice de l'angle $\\widehat{A}$ et médiatrice de $[BC]$. C'est un axe de symétrie du triangle.",
+          "3) $(AA')$ est la bissectrice : $\\widehat{BAA'} = \\frac{40°}{2} = 20°$. La somme des angles donne $\\widehat{ABC} = \\frac{180° - 40°}{2} = 70°$. Comme $(AA')$ est aussi une hauteur, $\\widehat{AA'B} = 90°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Reconnaître la droite remarquable",
+        "enonce": "Pour chaque description, donner le nom de la droite remarquable et le point de concours des trois droites de cette famille : a) la droite perpendiculaire à $(BC)$ qui passe par $A$ ; b) la droite qui passe par $A$ et par le milieu de $[BC]$ ; c) la droite qui partage l'angle $\\widehat{A}$ en deux angles égaux ; d) la droite perpendiculaire à $[BC]$ en son milieu.",
+        "corrige_etapes": [
+          "a) C'est la hauteur issue de $A$ ; les trois hauteurs se coupent en l'orthocentre $H$.",
+          "b) C'est la médiane issue de $A$ ; les trois médianes se coupent au centre de gravité $G$, situé aux deux tiers de chaque médiane.",
+          "c) C'est la bissectrice de l'angle $\\widehat{A}$ ; les trois bissectrices se coupent au centre $I$ du cercle inscrit.",
+          "d) C'est la médiatrice de $[BC]$ ; les trois médiatrices se coupent au centre $O$ du cercle circonscrit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une enseigne triangulaire à Dakar",
+        "enonce": "Une enseigne triangulaire est suspendue à son centre de gravité $G$. Ses médianes mesurent $AA' = 15$ cm, $BB' = 18$ cm et $CC' = 12$ cm. 1) Calculer $AG$, $BG$ et $CG$. 2) Calculer $GA'$, $GB'$ et $GC'$. 3) Vérifier que, pour chaque médiane, $AG = 2 \\times GA'$ (et de même pour les deux autres).",
+        "corrige_etapes": [
+          "1) $AG = \\frac{2}{3} \\times 15 = 10$ cm ; $BG = \\frac{2}{3} \\times 18 = 12$ cm ; $CG = \\frac{2}{3} \\times 12 = 8$ cm.",
+          "2) $GA' = 15 - 10 = 5$ cm ; $GB' = 18 - 12 = 6$ cm ; $GC' = 12 - 8 = 4$ cm.",
+          "3) On vérifie : $2 \\times GA' = 10 = AG$ ; $2 \\times GB' = 12 = BG$ ; $2 \\times GC' = 8 = CG$. Le point $G$ est bien deux fois plus loin du sommet que du milieu du côté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : triangle isocèle et droites remarquables",
+        "enonce": "Soit $ABC$ un triangle isocèle en $A$, $A'$ le milieu de $[BC]$ et $AA' = 12$ cm. On note $G$ son centre de gravité, $I$ le centre de son cercle inscrit et $O$ le centre de son cercle circonscrit. 1) Montrer que $(AA')$ est à la fois médiane, hauteur, bissectrice et médiatrice. 2) Calculer $AG$ et $GA'$. 3) Montrer que $G$, $I$ et $O$ sont sur la droite $(AA')$. 4) On donne $\\widehat{BAC} = 50°$ : calculer $\\widehat{ABC}$ et l'angle formé par la bissectrice de $\\widehat{B}$ avec $(BC)$.",
+        "corrige_etapes": [
+          "1) Le triangle est isocèle en $A$ et $A'$ est le milieu de $[BC]$ : $(AA')$ est la médiane issue de $A$. Dans un triangle isocèle, la médiane issue du sommet principal est aussi hauteur, bissectrice et médiatrice de la base : c'est l'axe de symétrie du triangle.",
+          "2) $G$ est aux deux tiers de la médiane : $AG = \\frac{2}{3} \\times 12 = 8$ cm et $GA' = 12 - 8 = 4$ cm.",
+          "3) $G$ est sur la médiane $(AA')$. $I$ est sur la bissectrice de $\\widehat{A}$, qui est la droite $(AA')$. $O$ est sur la médiatrice de $[BC]$, qui est aussi la droite $(AA')$. Les trois points $G$, $I$ et $O$ sont donc alignés sur $(AA')$.",
+          "4) $\\widehat{ABC} = \\frac{180° - 50°}{2} = 65°$. La bissectrice de $\\widehat{B}$ forme avec $(BC)$ un angle de $\\frac{65°}{2} = 32{,}5°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La bissectrice d'un angle de $90°$ forme avec chaque côté un angle de :",
+        "options": [
+          "$30°$",
+          "$45°$",
+          "$60°$",
+          "$90°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$90° \\div 2 = 45°$."
+      },
+      {
+        "question": "Les points de la bissectrice d'un angle sont :",
+        "options": [
+          "équidistants des deux côtés",
+          "sur la médiatrice d’un côté",
+          "à la distance $0$ des deux côtés",
+          "tous à $1$ cm de l’angle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tout point de la bissectrice est à égale distance des deux côtés de l’angle."
+      },
+      {
+        "question": "Les trois bissectrices d'un triangle se coupent au centre :",
+        "options": [
+          "du cercle circonscrit",
+          "du cercle inscrit",
+          "de gravité",
+          "de l’orthocentre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le point de concours des bissectrices est le centre du cercle inscrit."
+      },
+      {
+        "question": "Le cercle inscrit dans un triangle est :",
+        "options": [
+          "tangent aux trois côtés",
+          "passant par les trois sommets",
+          "centré sur un sommet",
+          "extérieur au triangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il touche chaque côté en un seul point."
+      },
+      {
+        "question": "Une médiane joint un sommet :",
+        "options": [
+          "au milieu du côté opposé",
+          "au pied de la hauteur",
+          "au centre du cercle inscrit",
+          "à un autre sommet"
+        ],
+        "correctIndex": 0,
+        "explanation": "La médiane passe par le milieu du côté opposé."
+      },
+      {
+        "question": "Le centre de gravité $G$ est situé sur la médiane $[AA']$ à :",
+        "options": [
+          "la moitié de $[AA']$",
+          "un tiers de $A$",
+          "deux tiers de $A$",
+          "en $A'$ exactement"
+        ],
+        "correctIndex": 2,
+        "explanation": "On a $AG = \\frac{2}{3}AA'$."
+      },
+      {
+        "question": "Si $AA' = 15$ cm, alors $AG$ vaut :",
+        "options": [
+          "$5$ cm",
+          "$7{,}5$ cm",
+          "$10$ cm",
+          "$12$ cm"
+        ],
+        "correctIndex": 2,
+        "explanation": "$AG = \\frac{2}{3} \\times 15 = 10$ cm."
+      },
+      {
+        "question": "Si $AG = 8$ cm, alors $GA'$ vaut :",
+        "options": [
+          "$2$ cm",
+          "$4$ cm",
+          "$8$ cm",
+          "$16$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "$AG = 2 \\times GA'$, donc $GA' = 4$ cm."
+      },
+      {
+        "question": "Le point de concours des hauteurs s'appelle :",
+        "options": [
+          "le centre de gravité",
+          "l’orthocentre",
+          "le centre inscrit",
+          "le milieu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les trois hauteurs se coupent en l’orthocentre."
+      },
+      {
+        "question": "Dans un triangle isocèle en $A$, la médiane issue de $A$ est aussi :",
+        "options": [
+          "une hauteur seulement",
+          "une bissectrice seulement",
+          "une hauteur, une bissectrice et une médiatrice",
+          "aucune autre droite remarquable"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les quatre droites sont confondues : c’est l’axe de symétrie du triangle."
+      },
+      {
+        "question": "Le centre du cercle circonscrit est le point de concours des :",
+        "options": [
+          "médiatrices",
+          "médianes",
+          "bissectrices",
+          "hauteurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les médiatrices se coupent au centre du cercle circonscrit."
+      }
+    ],
+    "fiche_memo": [
+      "La bissectrice d'un angle le partage en deux angles égaux ; ses points sont équidistants des deux côtés.",
+      "Les trois bissectrices se coupent au centre $I$ du cercle inscrit, tangent aux trois côtés.",
+      "Une médiane joint un sommet au milieu du côté opposé ; les trois médianes se coupent au centre de gravité $G$.",
+      "$G$ est aux deux tiers de chaque médiane à partir du sommet : $AG = \\frac{2}{3}AA'$ et $AG = 2\\,GA'$.",
+      "Médiatrices : cercle circonscrit ; hauteurs : orthocentre ; bissectrices : cercle inscrit ; médianes : centre de gravité.",
+      "Dans un triangle isocèle en $A$, médiatrice de la base, hauteur, bissectrice et médiane issues de $A$ sont confondues."
+    ],
+    "lexique": [
+      {
+        "terme": "Bissectrice",
+        "definition": "Demi-droite qui partage un angle en deux angles égaux."
+      },
+      {
+        "terme": "Cercle inscrit",
+        "definition": "Cercle tangent aux trois côtés d’un triangle ; son centre est le point de concours des bissectrices."
+      },
+      {
+        "terme": "Médiane",
+        "definition": "Segment qui joint un sommet d’un triangle au milieu du côté opposé."
+      },
+      {
+        "terme": "Centre de gravité",
+        "definition": "Point de concours des trois médianes, situé aux deux tiers de chacune à partir du sommet."
+      },
+      {
+        "terme": "Orthocentre",
+        "definition": "Point de concours des trois hauteurs d’un triangle."
+      },
+      {
+        "terme": "Concourantes",
+        "definition": "Se dit de droites qui passent par un même point."
+      },
+      {
+        "terme": "Équidistant",
+        "definition": "À égale distance de deux ou plusieurs éléments."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la bissectrice d’un angle ?",
+        "back": "La demi-droite qui le partage en deux angles égaux."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où se coupent les trois bissectrices d’un triangle ?",
+        "back": "Au centre du cercle inscrit, équidistant des trois côtés."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une médiane ?",
+        "back": "Le segment qui joint un sommet au milieu du côté opposé."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où est situé le centre de gravité sur une médiane ?",
+        "back": "Aux deux tiers à partir du sommet : $AG = \\frac{2}{3}AA'$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que représente le point de concours des médiatrices ?",
+        "back": "Le centre du cercle circonscrit au triangle."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que se passe-t-il dans un triangle isocèle en $A$ ?",
+        "back": "La médiane, la hauteur, la bissectrice et la médiatrice issues de $A$ sont confondues."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Les droites remarquables d'un triangle en classe de quatrième : bissectrices et cercle inscrit, médianes et centre de gravité situé aux deux tiers, rappel des médiatrices et des hauteurs, et cas du triangle isocèle.",
+    "schemas": [
+      {
+        "id": "4e-maths-09-medianes",
+        "titre": "Médianes et centre de gravité d’un triangle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec ses trois médianes qui se coupent au centre de gravité G, situé aux deux tiers de chaque médiane à partir du sommet\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Les trois médianes se coupent au centre de gravité G</text>\n  <polygon points=\"250,45 70,250 400,250\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"250\" y1=\"45\" x2=\"235.0\" y2=\"250.0\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <line x1=\"70\" y1=\"250\" x2=\"325.0\" y2=\"147.5\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"400\" y1=\"250\" x2=\"160.0\" y2=\"147.5\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <circle cx=\"240.0\" cy=\"181.7\" r=\"6\" fill=\"#0F172A\"/>\n  <circle cx=\"235.0\" cy=\"250.0\" r=\"4\" fill=\"#E85D3F\"/>\n  <circle cx=\"325.0\" cy=\"147.5\" r=\"4\" fill=\"#3B82F6\"/>\n  <circle cx=\"160.0\" cy=\"147.5\" r=\"4\" fill=\"#10B981\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"244\" y=\"36\">A</text><text x=\"52\" y=\"262\">B</text><text x=\"408\" y=\"262\">C</text>\n    <text x=\"249.0\" y=\"175.7\">G</text>\n    <text x=\"227.0\" y=\"274\">A'</text>\n    <text x=\"333.0\" y=\"145.5\">B'</text>\n    <text x=\"136.0\" y=\"145.5\">C'</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"470\" y=\"70\" font-weight=\"700\" fill=\"#E85D3F\">Une médiane</text>\n    <text x=\"470\" y=\"90\">joint un sommet au milieu</text>\n    <text x=\"470\" y=\"108\">du côté opposé : [AA'], [BB'], [CC'].</text>\n    <text x=\"470\" y=\"150\" font-weight=\"700\">Centre de gravité G</text>\n    <text x=\"470\" y=\"170\">Les trois médianes sont concourantes en G.</text>\n    <text x=\"470\" y=\"210\" font-weight=\"700\" fill=\"#3B82F6\">AG = 2/3 AA'</text>\n    <text x=\"470\" y=\"230\" font-weight=\"700\" fill=\"#10B981\">GA' = 1/3 AA'</text>\n    <text x=\"470\" y=\"256\">Ici AA' = 9 cm : AG = 6 cm et GA' = 3 cm.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$A'$, $B'$ et $C'$ sont les milieux de $[BC]$, $[AC]$ et $[AB]$ ; les trois médianes sont concourantes en $G$."
+          },
+          {
+            "num": 2,
+            "label": "Le point $G$ est aux deux tiers de chaque médiane en partant du sommet : $AG = \\frac{2}{3}AA'$ et $GA' = \\frac{1}{3}AA'$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-10-triangle-rectangle",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Triangle rectangle",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Reconnaître l’hypoténuse et utiliser le cercle circonscrit à un triangle rectangle.",
+      "Utiliser le théorème de Pythagore pour calculer la longueur d’un côté.",
+      "Utiliser la réciproque pour démontrer qu’un triangle est rectangle ou qu’il ne l’est pas.",
+      "Résoudre un problème concret qui se ramène à un triangle rectangle."
+    ],
+    "prerequis": [
+      "Carré d’un nombre et nombres dont on connaît le carré ($4$, $9$, $16$, $25$, $36$…).",
+      "Équations du premier degré simples.",
+      "Cercle, diamètre, milieu d’un segment et médiane d’un triangle."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien vaut $12^2$ ?",
+        "options": [
+          "$24$",
+          "$122$",
+          "$144$",
+          "$1\\,212$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$12^2 = 12 \\times 12 = 144$."
+      },
+      {
+        "question": "Quel nombre positif a pour carré $49$ ?",
+        "options": [
+          "$7$",
+          "$9$",
+          "$24{,}5$",
+          "$98$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$7 \\times 7 = 49$."
+      },
+      {
+        "question": "Dans un triangle rectangle, le plus grand côté est celui qui est :",
+        "options": [
+          "adjacent à l’angle droit",
+          "opposé à l’angle droit",
+          "le plus proche du milieu",
+          "le plus court"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le plus grand côté est le côté opposé à l’angle droit : l’hypoténuse."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Triangle rectangle et cercle circonscrit",
+        "introduction": [
+          "Pour tracer un angle droit sur le terrain, un maçon de Kaolack n'a besoin ni d'équerre ni de rapporteur : il utilise une corde et des piquets. Derrière ce geste se cache un des résultats les plus utiles de la géométrie, le théorème de Pythagore. Avant de l'établir, on précise le vocabulaire du triangle rectangle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Vocabulaire du triangle rectangle",
+            "contenu": [
+              "Un triangle est **rectangle** s'il possède un angle droit. Dans le triangle $ABC$ rectangle en $A$, les côtés $[AB]$ et $[AC]$ qui forment l'angle droit sont les **côtés de l'angle droit**. Le côté $[BC]$, opposé à l'angle droit, est l'**hypoténuse**. C'est toujours le plus long côté du triangle.",
+              "Les deux autres angles, $\\widehat{B}$ et $\\widehat{C}$, sont aigus et complémentaires : leur somme vaut $90°$, puisque la somme des trois angles est $180°$. Si $\\widehat{B} = 35°$, alors $\\widehat{C} = 90° - 35° = 55°$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Cercle circonscrit et médiane",
+            "contenu": [
+              "**Propriété.** Si le triangle $ABC$ est rectangle en $A$, alors le centre de son cercle circonscrit est le milieu $O$ de l'hypoténuse $[BC]$. Le cercle circonscrit est donc le cercle de diamètre $[BC]$, et ses rayons $OA$, $OB$ et $OC$ sont égaux.",
+              "Il en résulte que la **médiane** issue de l'angle droit mesure la moitié de l'hypoténuse : $OA = \\frac{BC}{2}$. Exemple : si $BC = 14$ cm, alors $OA = OB = OC = 7$ cm, et le cercle circonscrit a pour rayon $7$ cm."
+            ],
+            "formules": [
+              "ABC \\text{ rectangle en } A \\Rightarrow OA = OB = OC = \\frac{BC}{2}"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "La réciproque : le cercle de diamètre [BC]",
+            "contenu": [
+              "**Réciproque.** Si un point $A$, distinct de $B$ et de $C$, appartient au cercle de diamètre $[BC]$, alors le triangle $ABC$ est rectangle en $A$. De même, si la médiane $[AO]$ d'un triangle mesure la moitié du côté $[BC]$ auquel elle aboutit, alors le triangle est rectangle en $A$.",
+              "Cette réciproque permet de **prouver** qu'un angle est droit sans l'équerre : il suffit de montrer que $A$ est sur le cercle de diamètre $[BC]$, ou que $AO = \\frac{BC}{2}$. Par exemple, si $O$ est le milieu de $[BC]$ avec $BC = 8$ cm et $AO = 4$ cm, le triangle $ABC$ est rectangle en $A$."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le théorème de Pythagore",
+        "introduction": [
+          "Le théorème de Pythagore relie les trois côtés d'un triangle rectangle. Il permet de calculer une longueur inconnue quand on en connaît deux, ce qui est très utile pour mesurer une hauteur ou une distance sans la mesurer directement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’énoncé du théorème",
+            "contenu": [
+              "**Théorème de Pythagore.** Dans un triangle $ABC$ rectangle en $A$, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : $BC^2 = AB^2 + AC^2$.",
+              "Le schéma l'illustre avec le triangle de côtés $3$, $4$ et $5$ : l'aire du carré construit sur l'hypoténuse, $5^2 = 25$, est égale à la somme des aires des carrés construits sur les côtés de l'angle droit, $3^2 + 4^2 = 9 + 16 = 25$."
+            ],
+            "formules": [
+              "BC^2 = AB^2 + AC^2"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Calculer une longueur",
+            "contenu": [
+              "**Calculer l'hypoténuse.** Si $AB = 6$ cm et $AC = 8$ cm, alors $BC^2 = 6^2 + 8^2 = 36 + 64 = 100$. Comme $10 \\times 10 = 100$ et que $BC$ est positif, $BC = 10$ cm.",
+              "**Calculer un côté de l'angle droit.** Si $BC = 13$ cm et $AB = 5$ cm, alors $AC^2 = BC^2 - AB^2 = 169 - 25 = 144$, donc $AC = 12$ cm. On **soustrait** les carrés quand on cherche un côté de l'angle droit, et on les **additionne** quand on cherche l'hypoténuse."
+            ],
+            "methode": {
+              "titre": "Appliquer le théorème de Pythagore",
+              "etapes": [
+                "On repère le triangle rectangle, l’angle droit et l’hypoténuse (côté opposé).",
+                "On écrit l’égalité de Pythagore avec les lettres de la figure.",
+                "On remplace par les valeurs connues et on calcule le carré cherché.",
+                "On cherche le nombre positif qui a ce carré, puis on écrit la phrase de réponse avec l’unité."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Calculer l’hypoténuse",
+                "enonce": "Le triangle $ABC$ est rectangle en $A$, avec $AB = 9$ cm et $AC = 12$ cm. Calculer $BC$.",
+                "etapes": [
+                  "Le triangle $ABC$ est rectangle en $A$ : d'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2$.",
+                  "On remplace : $BC^2 = 9^2 + 12^2 = 81 + 144 = 225$.",
+                  "Comme $15 \\times 15 = 225$ et que $BC > 0$, on obtient $BC = 15$ cm."
+                ],
+                "conclusion": "$BC = 15$ cm."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les triplets pythagoriciens",
+            "contenu": [
+              "Trois nombres entiers qui vérifient $a^2 + b^2 = c^2$ forment un **triplet pythagoricien**. Les plus connus sont $(3\\ ;\\ 4\\ ;\\ 5)$ et ses multiples. Les connaître permet de reconnaître très vite un triangle rectangle ou de deviner un résultat avant de calculer."
+            ],
+            "tableau": {
+              "titre": "Quelques triplets pythagoriciens",
+              "headers": [
+                "Côtés de l’angle droit",
+                "Hypoténuse",
+                "Vérification"
+              ],
+              "rows": [
+                [
+                  "$3$ et $4$",
+                  "$5$",
+                  "$9 + 16 = 25$"
+                ],
+                [
+                  "$6$ et $8$",
+                  "$10$",
+                  "$36 + 64 = 100$"
+                ],
+                [
+                  "$5$ et $12$",
+                  "$13$",
+                  "$25 + 144 = 169$"
+                ],
+                [
+                  "$8$ et $15$",
+                  "$17$",
+                  "$64 + 225 = 289$"
+                ],
+                [
+                  "$7$ et $24$",
+                  "$25$",
+                  "$49 + 576 = 625$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-10-pythagore"
+        ]
+      },
+      {
+        "titre": "La réciproque du théorème de Pythagore",
+        "introduction": [
+          "Le théorème de Pythagore part d'un angle droit pour calculer une longueur. Sa réciproque part des trois longueurs pour décider s'il y a un angle droit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "L’énoncé de la réciproque",
+            "contenu": [
+              "**Réciproque.** Si, dans un triangle $ABC$, le carré du plus grand côté est égal à la somme des carrés des deux autres côtés, alors ce triangle est rectangle, et l'angle droit est opposé au plus grand côté. Par exemple, si $BC^2 = AB^2 + AC^2$, alors $ABC$ est rectangle en $A$.",
+              "Si l'égalité n'est pas vérifiée, le triangle n'est **pas** rectangle. On utilise alors le théorème de Pythagore « à l'envers » : s'il était rectangle, l'égalité serait vraie. Comme elle est fausse, il ne l'est pas."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Démontrer qu’un triangle est rectangle",
+            "contenu": [
+              "On calcule séparément les deux membres de l'égalité, puis on les compare. Pour un triangle de côtés $AB = 9$ cm, $AC = 12$ cm et $BC = 15$ cm : $BC^2 = 225$ et $AB^2 + AC^2 = 81 + 144 = 225$. Les deux nombres sont égaux : le triangle $ABC$ est rectangle en $A$.",
+              "Pour un triangle de côtés $6$, $7$ et $10$ cm : le plus grand côté est $10$ et $10^2 = 100$, alors que $6^2 + 7^2 = 36 + 49 = 85$. Comme $100 \\ne 85$, le triangle n'est pas rectangle."
+            ],
+            "methode": {
+              "titre": "Tester si un triangle est rectangle",
+              "etapes": [
+                "On repère le plus grand côté : c’est le seul candidat pour l’hypoténuse.",
+                "On calcule le carré du plus grand côté.",
+                "On calcule la somme des carrés des deux autres côtés.",
+                "Si les deux résultats sont égaux, le triangle est rectangle ; sinon, il ne l’est pas."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Applications et pièges",
+            "contenu": [
+              "Les maçons utilisent depuis toujours le triplet $(3\\ ;\\ 4\\ ;\\ 5)$ : avec une corde de $12$ mètres, nouée à $3$ m puis $7$ m d'une extrémité, on forme un triangle de côtés $3$, $4$ et $5$ mètres. Il est rectangle, et l'on obtient ainsi un angle droit parfait pour implanter les murs d'une maison."
+            ],
+            "attention": "Méthode et pièges fréquents : l'hypoténuse est toujours le côté **opposé** à l'angle droit, pas forcément celui du bas de la figure. Pour la réciproque, on compare toujours le carré du **plus grand** côté à la somme des deux autres. Ne confonds pas $BC^2 = AB^2 + AC^2$ avec $BC = AB + AC$ : on additionne les carrés, pas les longueurs, et on n'oublie pas de chercher le nombre positif dont le carré est obtenu."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculer un côté d’un triangle rectangle",
+        "enonce": "Dans chaque cas, le triangle $ABC$ est rectangle en $A$. Calculer le côté demandé : a) $AB = 6$ cm, $AC = 8$ cm, calculer $BC$ ; b) $BC = 13$ cm, $AB = 5$ cm, calculer $AC$ ; c) $BC = 25$ cm, $AC = 24$ cm, calculer $AB$.",
+        "corrige_etapes": [
+          "a) D'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$, donc $BC = 10$ cm.",
+          "b) $AC^2 = BC^2 - AB^2 = 169 - 25 = 144$, donc $AC = 12$ cm, car $12 \\times 12 = 144$.",
+          "c) $AB^2 = BC^2 - AC^2 = 625 - 576 = 49$, donc $AB = 7$ cm, car $7 \\times 7 = 49$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Tester un angle droit",
+        "enonce": "Les triangles suivants sont-ils rectangles ? Justifier. a) $9$ cm, $12$ cm, $15$ cm ; b) $6$ cm, $7$ cm, $10$ cm ; c) $20$ cm, $21$ cm, $29$ cm.",
+        "corrige_etapes": [
+          "a) Le plus grand côté est $15$ cm : $15^2 = 225$ et $9^2 + 12^2 = 81 + 144 = 225$. Les deux nombres sont égaux : d'après la réciproque de Pythagore, le triangle est rectangle.",
+          "b) Le plus grand côté est $10$ cm : $10^2 = 100$ et $6^2 + 7^2 = 36 + 49 = 85$. Comme $100 \\ne 85$, le triangle n'est pas rectangle.",
+          "c) Le plus grand côté est $29$ cm : $29^2 = 841$ et $20^2 + 21^2 = 400 + 441 = 841$. Le triangle est rectangle (l'angle droit est opposé au côté de $29$ cm)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Médiane et hypoténuse",
+        "enonce": "Le triangle $ABC$ est rectangle en $A$, avec $BC = 14$ cm. $O$ est le milieu de $[BC]$. 1) Calculer $OA$, $OB$ et $OC$. 2) Quel est le rayon du cercle circonscrit à $ABC$ ? 3) Un triangle $MNP$ a pour milieu $I$ du côté $[NP]$, avec $NP = 8$ cm et $MI = 4$ cm : que peut-on dire de $MNP$ ?",
+        "corrige_etapes": [
+          "1) Dans un triangle rectangle, le centre du cercle circonscrit est le milieu de l'hypoténuse. Donc $OB = OC = \\frac{14}{2} = 7$ cm et $OA = 7$ cm, puisque $A$ est sur le cercle.",
+          "2) Le cercle circonscrit est le cercle de diamètre $[BC]$ : son rayon est $7$ cm.",
+          "3) On a $MI = 4 = \\frac{NP}{2}$ : la médiane $[MI]$ mesure la moitié du côté $[NP]$. D'après la réciproque, le triangle $MNP$ est rectangle en $M$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une échelle contre un mur",
+        "enonce": "Un peintre de Dakar appuie une échelle de $5$ m contre un mur vertical. Le pied de l'échelle est à $3$ m du mur sur un sol horizontal. 1) Faire un schéma et identifier le triangle rectangle. 2) À quelle hauteur l'échelle touche-t-elle le mur ? 3) Une autre échelle de $13$ m touche le mur à $12$ m de hauteur : à quelle distance du mur est son pied ?",
+        "corrige_etapes": [
+          "1) Le mur et le sol forment un angle droit. Le triangle rectangle a pour hypoténuse l'échelle ($5$ m) et pour côtés de l'angle droit la distance au mur ($3$ m) et la hauteur cherchée.",
+          "2) $h^2 = 5^2 - 3^2 = 25 - 9 = 16$, donc $h = 4$ m : l'échelle touche le mur à $4$ m de hauteur.",
+          "3) $d^2 = 13^2 - 12^2 = 169 - 144 = 25$, donc $d = 5$ m : le pied de la grande échelle est à $5$ m du mur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un terrain rectangulaire à Thiès",
+        "enonce": "Un terrain rectangulaire de Thiès mesure $24$ m de long et $7$ m de large. 1) Calculer la longueur de sa diagonale. 2) Un habitant coupe en diagonale au lieu de longer deux côtés : combien de mètres économise-t-il ? 3) Une clôture de séparation sur la diagonale coûte $2\\,000$ FCFA le mètre : quel est son prix ?",
+        "corrige_etapes": [
+          "1) La diagonale est l'hypoténuse d'un triangle rectangle de côtés $24$ m et $7$ m : $d^2 = 24^2 + 7^2 = 576 + 49 = 625$, donc $d = 25$ m, car $25 \\times 25 = 625$.",
+          "2) En longeant deux côtés, on parcourt $24 + 7 = 31$ m. En coupant en diagonale, on parcourt $25$ m : on économise $31 - 25 = 6$ m.",
+          "3) Le prix de la clôture est $25 \\times 2\\,000 = 50\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un triangle et sa hauteur",
+        "enonce": "Soit $ABC$ un triangle tel que $AB = 9$ cm, $AC = 12$ cm et $BC = 15$ cm. 1) Montrer que $ABC$ est rectangle en $A$. 2) Soit $M$ le milieu de $[BC]$ : calculer $AM$ et préciser le cercle circonscrit à $ABC$. 3) Calculer l'aire de $ABC$. 4) En déduire la hauteur $AH$ issue de $A$, où $H$ est sur $[BC]$.",
+        "corrige_etapes": [
+          "1) Le plus grand côté est $BC = 15$ cm. $BC^2 = 225$ et $AB^2 + AC^2 = 81 + 144 = 225$. Les deux nombres sont égaux : d'après la réciproque de Pythagore, $ABC$ est rectangle en $A$.",
+          "2) Dans un triangle rectangle, la médiane issue de l'angle droit vaut la moitié de l'hypoténuse : $AM = \\frac{15}{2} = 7{,}5$ cm. Le cercle circonscrit a pour centre $M$ et pour rayon $7{,}5$ cm.",
+          "3) Comme $ABC$ est rectangle en $A$, son aire vaut $\\frac{AB \\times AC}{2} = \\frac{9 \\times 12}{2} = 54$ cm$^2$.",
+          "4) On calcule l'aire avec la base $BC$ et la hauteur $AH$ : $\\frac{BC \\times AH}{2} = 54$, donc $15 \\times AH = 108$ et $AH = \\frac{108}{15} = 7{,}2$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans un triangle rectangle, l'hypoténuse est :",
+        "options": [
+          "un côté de l’angle droit",
+          "le côté opposé à l’angle droit",
+          "la hauteur",
+          "la médiane quelconque"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long côté."
+      },
+      {
+        "question": "Le centre du cercle circonscrit à un triangle rectangle est :",
+        "options": [
+          "le sommet de l’angle droit",
+          "le milieu de l’hypoténuse",
+          "le milieu d’un côté de l’angle droit",
+          "le centre de gravité"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le cercle circonscrit a pour diamètre l’hypoténuse."
+      },
+      {
+        "question": "Si $ABC$ est rectangle en $A$ et $O$ milieu de $[BC]$ avec $BC = 10$ cm, alors $OA$ vaut :",
+        "options": [
+          "$2{,}5$ cm",
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "$OA = \\frac{BC}{2} = 5$ cm."
+      },
+      {
+        "question": "Dans $ABC$ rectangle en $A$, le théorème de Pythagore s'écrit :",
+        "options": [
+          "$AB^2 = BC^2 + AC^2$",
+          "$AC^2 = AB^2 + BC^2$",
+          "$BC^2 = AB^2 + AC^2$",
+          "$BC = AB + AC$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés."
+      },
+      {
+        "question": "Si $AB = 3$ cm et $AC = 4$ cm (angle droit en $A$), alors $BC$ vaut :",
+        "options": [
+          "$5$ cm",
+          "$7$ cm",
+          "$12$ cm",
+          "$25$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$BC^2 = 9 + 16 = 25$, donc $BC = 5$ cm."
+      },
+      {
+        "question": "Si $BC = 13$ cm et $AB = 5$ cm (angle droit en $A$), alors $AC$ vaut :",
+        "options": [
+          "$8$ cm",
+          "$12$ cm",
+          "$18$ cm",
+          "$144$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "$AC^2 = 169 - 25 = 144$, donc $AC = 12$ cm."
+      },
+      {
+        "question": "Pour calculer un côté de l'angle droit, on :",
+        "options": [
+          "additionne les carrés",
+          "soustrait les carrés",
+          "additionne les longueurs",
+          "multiplie les longueurs"
+        ],
+        "correctIndex": 1,
+        "explanation": "On soustrait le carré du côté connu au carré de l’hypoténuse."
+      },
+      {
+        "question": "Un triangle de côtés $5$, $12$ et $13$ est :",
+        "options": [
+          "rectangle",
+          "équilatéral",
+          "jamais rectangle",
+          "isocèle"
+        ],
+        "correctIndex": 0,
+        "explanation": "$13^2 = 169 = 25 + 144$."
+      },
+      {
+        "question": "Un triangle de côtés $4$, $5$ et $7$ est-il rectangle ?",
+        "options": [
+          "oui, car $7^2 = 4^2 + 5^2$",
+          "non, car $49 \\ne 41$",
+          "oui, car $5^2 = 4^2 + 7^2$",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "$7^2 = 49$ alors que $4^2 + 5^2 = 16 + 25 = 41$."
+      },
+      {
+        "question": "Pour la réciproque de Pythagore, on compare le carré :",
+        "options": [
+          "du plus petit côté à la somme des deux autres",
+          "du plus grand côté à la somme des carrés des deux autres",
+          "de n’importe quel côté",
+          "du périmètre"
+        ],
+        "correctIndex": 1,
+        "explanation": "On compare le carré du plus grand côté à la somme des carrés des deux autres."
+      },
+      {
+        "question": "Un point $A$ du cercle de diamètre $[BC]$ (distinct de $B$ et $C$) :",
+        "options": [
+          "forme avec $B$ et $C$ un triangle rectangle en $A$",
+          "est toujours le milieu de $[BC]$",
+          "est le centre du cercle",
+          "forme un triangle équilatéral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Réciproque du cercle circonscrit : le triangle $ABC$ est rectangle en $A$."
+      }
+    ],
+    "fiche_memo": [
+      "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long côté du triangle rectangle.",
+      "Dans un triangle rectangle en $A$, le milieu $O$ de $[BC]$ est le centre du cercle circonscrit et $OA = \\frac{BC}{2}$.",
+      "Pythagore : si $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$.",
+      "Pour l’hypoténuse, on additionne les carrés ; pour un côté de l’angle droit, on soustrait les carrés.",
+      "Réciproque : si le carré du plus grand côté est égal à la somme des carrés des deux autres, le triangle est rectangle.",
+      "Triplets à connaître : $(3\\ ;\\ 4\\ ;\\ 5)$, $(5\\ ;\\ 12\\ ;\\ 13)$, $(8\\ ;\\ 15\\ ;\\ 17)$ et leurs multiples."
+    ],
+    "lexique": [
+      {
+        "terme": "Hypoténuse",
+        "definition": "Côté d’un triangle rectangle opposé à l’angle droit ; c’est le plus long."
+      },
+      {
+        "terme": "Côtés de l’angle droit",
+        "definition": "Les deux côtés d’un triangle rectangle qui forment l’angle droit."
+      },
+      {
+        "terme": "Théorème de Pythagore",
+        "definition": "Dans un triangle rectangle, le carré de l’hypoténuse est égal à la somme des carrés des deux autres côtés."
+      },
+      {
+        "terme": "Réciproque",
+        "definition": "Propriété qui permet de démontrer qu’un triangle est rectangle à partir de ses longueurs."
+      },
+      {
+        "terme": "Triplet pythagoricien",
+        "definition": "Trois entiers $a$, $b$, $c$ tels que $a^2 + b^2 = c^2$, comme $3$, $4$ et $5$."
+      },
+      {
+        "terme": "Cercle circonscrit",
+        "definition": "Cercle qui passe par les trois sommets d’un triangle."
+      },
+      {
+        "terme": "Angles complémentaires",
+        "definition": "Deux angles dont la somme vaut $90°$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Théorème",
+        "front": "Que dit le théorème de Pythagore ?",
+        "back": "Si $ABC$ est rectangle en $A$, alors $BC^2 = AB^2 + AC^2$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer l’hypoténuse ?",
+        "back": "On additionne les carrés des côtés de l’angle droit, puis on cherche le nombre positif de ce carré."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer un côté de l’angle droit ?",
+        "back": "On soustrait le carré du côté connu au carré de l’hypoténuse."
+      },
+      {
+        "tag": "Réciproque",
+        "front": "Comment prouver qu’un triangle est rectangle ?",
+        "back": "On vérifie que le carré du plus grand côté est égal à la somme des carrés des deux autres."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où est le centre du cercle circonscrit à un triangle rectangle ?",
+        "back": "Au milieu de l’hypoténuse."
+      },
+      {
+        "tag": "Repère",
+        "front": "Quel est le triplet pythagoricien le plus connu ?",
+        "back": "$(3\\ ;\\ 4\\ ;\\ 5)$, car $9 + 16 = 25$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Le triangle rectangle en classe de quatrième : hypoténuse, cercle circonscrit et médiane, théorème de Pythagore pour calculer une longueur, et réciproque pour démontrer qu'un triangle est rectangle.",
+    "schemas": [
+      {
+        "id": "4e-maths-10-pythagore",
+        "titre": "Théorème de Pythagore avec le triangle 3, 4, 5",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle rectangle de côtés 3, 4 et 5 avec un carré construit sur chaque côté : les aires 9 et 16 ont pour somme l'aire 25\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Théorème de Pythagore : 3² + 4² = 5²</text>\n  <rect x=\"140\" y=\"130\" width=\"60\" height=\"60\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"200\" y=\"190\" width=\"80\" height=\"80\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"200,130 280,190 340,110 260,50\" fill=\"#FFEDD5\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <polygon points=\"200,190 200,130 280,190\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polyline points=\"200,178 212,178 212,190\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"188\" y=\"206\">A</text><text x=\"188\" y=\"126\">B</text><text x=\"286\" y=\"198\">C</text>\n    <text x=\"160\" y=\"164\" fill=\"#3B82F6\">9</text>\n    <text x=\"236\" y=\"236\" fill=\"#10B981\">16</text>\n    <text x=\"262\" y=\"124\" fill=\"#E85D3F\">25</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"96\" y=\"162\">AB = 3</text>\n    <text x=\"226\" y=\"286\">AC = 4</text>\n    <text x=\"300\" y=\"86\">BC = 5</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"410\" y=\"80\" font-weight=\"700\">Triangle ABC rectangle en A</text>\n    <text x=\"410\" y=\"100\">L'hypoténuse [BC] est le côté opposé</text>\n    <text x=\"410\" y=\"118\">à l'angle droit : c'est le plus long.</text>\n    <text x=\"410\" y=\"160\" font-weight=\"700\" fill=\"#3B82F6\">Carré sur [AB] : 3 × 3 = 9</text>\n    <text x=\"410\" y=\"180\" font-weight=\"700\" fill=\"#10B981\">Carré sur [AC] : 4 × 4 = 16</text>\n    <text x=\"410\" y=\"200\" font-weight=\"700\" fill=\"#E85D3F\">Carré sur [BC] : 5 × 5 = 25</text>\n    <text x=\"410\" y=\"240\" font-weight=\"700\">BC² = AB² + AC²  car  25 = 9 + 16</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le triangle $ABC$ est rectangle en $A$ : $[BC]$ est l'hypoténuse, côté opposé à l'angle droit."
+          },
+          {
+            "num": 2,
+            "label": "Les aires des carrés sur les côtés de l'angle droit, $9$ et $16$, ont pour somme l'aire du carré sur l'hypoténuse : $9 + 16 = 25$."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-physique-chimie-01-introduction-aux-sciences-physiques",
     "niveau": "4eme",
     "serie": "Tronc Commun",
