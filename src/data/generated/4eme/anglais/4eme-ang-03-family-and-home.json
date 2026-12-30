@@ -1,0 +1,544 @@
+{
+  "id": "4eme-ang-03-family-and-home",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "La famille et la maison : conversation polie (Family and home)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Nommer les membres de la famille élargie et décrire les liens familiaux.",
+    "Parler des tâches ménagères et de la vie à la maison au présent simple, avec les adverbes de fréquence.",
+    "Accueillir un invité, offrir, accepter et refuser poliment.",
+    "Demander un service, remercier et s’excuser avec les formules adaptées."
+  ],
+  "prerequis": [
+    "Le vocabulaire de base de la famille (sixième).",
+    "Le présent simple et les adverbes de fréquence.",
+    "Les verbes modaux can et could."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "How do you politely offer a drink to a guest ?",
+      "options": [
+        "Drink this !",
+        "Would you like something to drink ?",
+        "You must drink.",
+        "What do you want ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Would you like… ? » est la formule polie."
+    },
+    {
+      "question": "What does « Have a seat » mean ?",
+      "options": [
+        "Sortez",
+        "Asseyez-vous",
+        "Fermez la porte",
+        "À bientôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Have a seat = asseyez-vous."
+    },
+    {
+      "question": "What is the English word for « neveu » ?",
+      "options": [
+        "niece",
+        "nephew",
+        "cousin",
+        "uncle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nephew = neveu ; niece = nièce."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La famille et la maison",
+      "introduction": [
+        "Au Sénégal, la famille est élargie : on vit souvent avec les grands-parents, les oncles, les tantes et les cousins, et les liens sont très forts. Pour parler de sa famille en anglais, il faut connaître les noms de parenté et savoir décrire la vie à la maison.",
+        "Cette leçon enseigne le vocabulaire de la famille et des tâches ménagères, puis les formules de politesse qui permettent d’accueillir un invité, de demander un service et de remercier : la fameuse teranga sénégalaise, dite en anglais."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les membres de la famille élargie",
+          "contenu": [
+            "La famille proche comprend father (père), mother (mère), brother (frère), sister (sœur). La famille élargie (extended family) comprend grandfather (grand-père), grandmother (grand-mère), uncle (oncle), aunt (tante), cousin (cousin ou cousine : le mot est le même au masculin et au féminin), nephew (neveu) et niece (nièce). Les beaux-parents s’appellent parents-in-law, et on dit mother-in-law ou father-in-law.",
+            "Pour parler de lien familial, on emploie le génitif « ’s » : « This is my uncle’s house », « Fatou is Moussa’s cousin ». Pour une famille entière, on dit « the Diallo family » ou « the Ndiayes » (le nom prend un -s sans apostrophe : « The Ndiayes live in Thiès »)."
+          ],
+          "tableau": {
+            "titre": "Vocabulaire de la famille",
+            "headers": [
+              "Français",
+              "English",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "grand-père, grand-mère",
+                "grandfather, grandmother",
+                "My grandmother lives in Kaolack."
+              ],
+              [
+                "oncle, tante",
+                "uncle, aunt",
+                "My aunt is a teacher."
+              ],
+              [
+                "cousin, cousine",
+                "cousin",
+                "I play with my cousins."
+              ],
+              [
+                "neveu, nièce",
+                "nephew, niece",
+                "My niece is five."
+              ],
+              [
+                "beau-père, belle-mère",
+                "father-in-law, mother-in-law",
+                "My mother-in-law is kind."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les tâches ménagères",
+          "contenu": [
+            "À la maison, chacun participe aux tâches ménagères (household chores) : sweeping the courtyard (balayer la cour), washing the dishes (faire la vaisselle), fetching water (puiser l’eau), cooking dinner (préparer le dîner), tidying my room (ranger ma chambre), doing the shopping (faire les courses). Après « like », « love », « hate », on emploie le verbe en -ing : « I hate washing the dishes. »",
+            "On exprime la fréquence avec les adverbes always, usually, often, sometimes, never. L’adverbe se place **avant** le verbe principal et **après** le verbe be : « I always sweep my room », « She is never late », « We sometimes cook rice and fish. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Décrire sa maison",
+          "contenu": [
+            "Pour décrire sa maison, on emploie « there is / there are » : « There is a living room, two bedrooms, a kitchen and a courtyard. » Les pièces se nomment living room (salon), bedroom (chambre), kitchen (cuisine), bathroom (salle de bains), courtyard (cour), roof (toit). Pour situer un objet : on the table (sur la table), under the bed (sous le lit), next to the window (à côté de la fenêtre)."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Parler de ses habitudes à la maison",
+              "enonce": "Écrivez trois phrases sur ce que vous faites à la maison avec les adverbes always, sometimes et never.",
+              "etapes": [
+                "On choisit un verbe de tâche ménagère et on place l’adverbe avant lui : « I always sweep the courtyard. »",
+                "Avec « be », l’adverbe suit le verbe : « I am never late for dinner. » Après « like », on emploie -ing : « I sometimes help my mother cooking dinner. »"
+              ],
+              "conclusion": "« I always sweep the courtyard. I sometimes wash the dishes. I never fetch water. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-03-family-tree"
+      ]
+    },
+    {
+      "titre": "La politesse : accueillir, offrir, demander",
+      "introduction": [
+        "En anglais, la politesse passe surtout par le choix des modaux et des formules. Un simple « Do you want…? » peut paraître brusque à un invité ; on lui préfère « Would you like…? »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Accueillir un invité (Teranga)",
+          "contenu": [
+            "Pour accueillir un invité avec chaleur, on dit : « Welcome ! Please come in. » « Have a seat. » « Make yourself at home. » « Help yourself ! » (servez-vous). Pour offrir à boire ou à manger : « Would you like some water or some bissap ? » On peut accepter : « Yes, please, that’s very kind of you. » Ou refuser avec politesse : « No, thank you, I’m fine. »",
+            "La réponse « Yes, please » est plus polie que « Yes » seul, et « No, thank you » plus polie que « No ». On n’oublie jamais « please » et « thank you »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Demander poliment : can, could, may",
+          "contenu": [
+            "Pour demander un service, on emploie un modal : **can** (familier), **could** (poli), **may** (très poli). « Can you open the window ? » est correct entre amis. « Could you pass the salt, please ? » est poli. « May I come in ? » est très poli, notamment pour demander la permission. On ajoute « please » à la fin ou après le sujet.",
+            "Pour refuser un service, on s’excuse : « I’m sorry, I can’t. » Pour répondre à une demande : « Of course », « Sure », « Certainly », « No problem »."
+          ],
+          "attention": "Méthode et pièges fréquents : à un invité ou à un adulte, ne dites pas « Do you want a drink ? » mais « Would you like a drink ? ». Ne répondez pas « Yes » tout court à une offre : dites « Yes, please ». Après « would like », on emploie « to » et le verbe : « I would like to go to Saint-Louis », mais « Would you like some tea ? » suit un nom.",
+          "tableau": {
+            "titre": "Formules de politesse",
+            "headers": [
+              "Situation",
+              "Formule",
+              "Réponse possible"
+            ],
+            "rows": [
+              [
+                "Offrir à boire",
+                "Would you like some tea ?",
+                "Yes, please. / No, thank you."
+              ],
+              [
+                "Demander un objet",
+                "Could you pass the salt, please ?",
+                "Of course. Here you are."
+              ],
+              [
+                "Demander la permission",
+                "May I come in ?",
+                "Yes, of course. Please do."
+              ],
+              [
+                "Remercier",
+                "Thank you very much.",
+                "You’re welcome. / No problem."
+              ],
+              [
+                "S’excuser",
+                "I’m sorry I’m late.",
+                "That’s all right. / Never mind."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Remercier et s’excuser",
+          "contenu": [
+            "Pour remercier : « Thank you », « Thanks a lot », « Thank you so much ». Pour répondre : « You’re welcome », « Not at all », « My pleasure ». Pour s’excuser : « Sorry », « I’m sorry », « Excuse me » (pour attirer l’attention ou passer devant quelqu’un), « I apologize » (très soutenu). On répond : « That’s all right », « It doesn’t matter », « Never mind »."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Mener une conversation à la maison",
+      "introduction": [
+        "Pour finir, on assemble les formules dans un dialogue. Un dialogue d’accueil suit toujours le même schéma : salutation, invitation à entrer, offre, remerciement, conversation, départ."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un dialogue d’accueil",
+          "contenu": [
+            "Voici un dialogue modèle : « Host : Good afternoon, Mr Ba ! Welcome ! Please come in. — Guest : Thank you very much. — Host : Have a seat. Would you like some cold water or some bissap ? — Guest : Some water, please. — Host : Here you are. — Guest : Thank you. That’s very kind of you. » Chaque réplique est courte, polie et claire."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les phrases de départ",
+          "contenu": [
+            "Pour prendre congé : « I have to go now », « It was very nice to meet you », « Thank you for your hospitality », « Say hello to your parents ». Pour souhaiter bon voyage : « Have a safe trip ! » ; pour répondre : « Same to you ! » La conversation s’achève toujours par une formule de remerciement."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Écrire un court dialogue",
+          "contenu": [
+            "Pour rédiger un dialogue à l’écrit, on indique le nom du locuteur suivi de deux points, on emploie des phrases courtes, on varie les formules (would you like, could you, may I) et on utilise les mots de politesse. On vérifie les contractions (I’m, you’re, don’t) et la ponctuation."
+          ],
+          "methode": {
+            "titre": "Rédiger un dialogue poli",
+            "etapes": [
+              "Choisir la situation (arrivée d’un invité, demande d’un service) et les deux personnages.",
+              "Commencer par une salutation et une invitation à entrer ou à s’asseoir.",
+              "Faire une offre avec Would you like… ? et une réponse avec Yes, please ou No, thank you.",
+              "Ajouter une demande avec Could you… ? ou May I… ? et une réponse polie.",
+              "Terminer par un remerciement et une formule de départ."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dialogue d’accueil",
+      "enonce": "Complétez le dialogue. Host : « Welcome ! ... in ! » Guest : « ... very much. » Host : « ... you like some tea ? » Guest : « Yes, ... »",
+      "corrige_etapes": [
+        "Host : « Welcome ! Please come in ! » Guest : « Thank you very much. »",
+        "Host : « Would you like some tea ? » Guest : « Yes, please. » La formule « Would you like… ? » est la formule polie pour offrir.",
+        "On vérifie la présence de please et de thank you, qui rendent le dialogue poli."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire familial",
+      "enonce": "Traduisez en anglais : a) ma tante ; b) mon neveu ; c) ma cousine ; d) mes grands-parents ; e) mon beau-père.",
+      "corrige_etapes": [
+        "a) my aunt ; b) my nephew ; c) my cousin (le mot est le même au féminin) ; d) my grandparents.",
+        "e) my father-in-law. Les mots « grandparents » et « parents-in-law » s’emploient au pluriel pour les deux personnes.",
+        "Le possessif « my » reste le même pour le masculin et le féminin."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Adverbes de fréquence",
+      "enonce": "Placez l’adverbe au bon endroit. a) I sweep the courtyard. (always) b) She is late. (never) c) We cook rice and fish. (sometimes) d) He helps his mother. (often)",
+      "corrige_etapes": [
+        "a) I always sweep the courtyard : l’adverbe se place avant le verbe principal. b) She is never late : l’adverbe se place après le verbe be.",
+        "c) We sometimes cook rice and fish. d) He often helps his mother. L’adverbe précède le verbe conjugué.",
+        "Règle : avant le verbe, mais après be."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Choisir la bonne formule",
+      "enonce": "Choisissez la formule la plus polie. a) Do you want a drink ? / Would you like a drink ? b) Give me the salt. / Could you pass the salt, please ? c) Yes. / Yes, please. d) No. / No, thank you, I’m fine.",
+      "corrige_etapes": [
+        "a) Would you like a drink ? « Would you like » est la formule polie pour offrir. b) Could you pass the salt, please ? Le modal could adoucit la demande.",
+        "c) Yes, please. d) No, thank you, I’m fine. Ajouter please et thank you rend la réponse polie.",
+        "On évite les phrases à l’impératif sans formule de politesse avec un invité ou un adulte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire sa maison",
+      "enonce": "Écrivez quatre phrases pour décrire la maison de votre grand-mère à Kaolack : pièces, objets et place de chaque élément avec there is / there are et une préposition.",
+      "corrige_etapes": [
+        "Proposition : « There is a big courtyard in front of the house. There are three bedrooms and a living room. There is a mango tree next to the kitchen. The table is under the window. »",
+        "On emploie « there is » devant un nom singulier et « there are » devant un pluriel. Les prépositions (in front of, next to, under) situent chaque élément.",
+        "On vérifie l’accord et l’orthographe des pièces (courtyard, bedroom, living room, kitchen)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un dialogue",
+      "enonce": "Sujet : le directeur de l’école de Ziguinchor, M. Sané, rend visite à la famille de votre ami Moussa. Rédigez un dialogue d’une douzaine de répliques entre le père de Moussa et M. Sané. Il doit contenir : un accueil, une offre avec Would you like, un service demandé avec Could you ou May I, un remerciement et une excuse.",
+      "corrige_etapes": [
+        "Proposition : « Mr Ndiaye : Good evening, Mr Sané ! Welcome ! Please come in and have a seat. — Mr Sané : Thank you very much. — Mr Ndiaye : Would you like some cold water or some bissap ? — Mr Sané : Some water, please. That’s very kind of you. — Mr Ndiaye : Here you are. — Mr Sané : May I open the window, please ? It’s very hot. — Mr Ndiaye : Of course. — Mr Sané : I’m sorry I’m late. — Mr Ndiaye : That’s all right. Thank you for your visit. »",
+        "Formules présentes : accueil (Welcome, Please come in), offre (Would you like), demande (May I), remerciement (Thank you), excuse (I’m sorry, That’s all right).",
+        "Tout dialogue poli, cohérent et correctement ponctué qui contient ces cinq éléments est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment proposer poliment à boire à un invité ?",
+      "options": [
+        "Drink this !",
+        "Would you like something to drink ?",
+        "You must drink.",
+        "What do you want ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Would you like… ? » est la formule polie par excellence."
+    },
+    {
+      "question": "Que signifie « Have a seat » ?",
+      "options": [
+        "Sortez",
+        "Asseyez-vous",
+        "Fermez la porte",
+        "À bientôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Have a seat = asseyez-vous."
+    },
+    {
+      "question": "Comment répondre à « Thank you very much ! » ?",
+      "options": [
+        "You’re welcome",
+        "Goodbye",
+        "I don’t know",
+        "Yes, please"
+      ],
+      "correctIndex": 0,
+      "explanation": "You’re welcome = je vous en prie."
+    },
+    {
+      "question": "Que signifie « sweeping the courtyard » ?",
+      "options": [
+        "Balayer la cour",
+        "Faire la cuisine",
+        "Dormir",
+        "Lire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sweep = balayer ; courtyard = cour."
+    },
+    {
+      "question": "Où place-t-on « always » ?",
+      "options": [
+        "Avant le verbe principal",
+        "Après le verbe principal",
+        "À la fin de la phrase",
+        "Au début de tous les mots"
+      ],
+      "correctIndex": 0,
+      "explanation": "I always sweep the courtyard."
+    },
+    {
+      "question": "Quelle formule est très polie pour demander la permission ?",
+      "options": [
+        "Can I ?",
+        "May I ?",
+        "Do I ?",
+        "Must I ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "« May I… ? » est très poli."
+    },
+    {
+      "question": "Comment dit-on « neveu » ?",
+      "options": [
+        "nephew",
+        "niece",
+        "cousin",
+        "uncle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nephew = neveu."
+    },
+    {
+      "question": "Que répondre à « I’m sorry I’m late » ?",
+      "options": [
+        "That’s all right",
+        "You’re welcome",
+        "Goodbye",
+        "Yes, please"
+      ],
+      "correctIndex": 0,
+      "explanation": "« That’s all right » répond à une excuse."
+    },
+    {
+      "question": "« Help yourself ! » signifie :",
+      "options": [
+        "Servez-vous !",
+        "Aidez-moi !",
+        "Partez !",
+        "Taisez-vous !"
+      ],
+      "correctIndex": 0,
+      "explanation": "Help yourself = servez-vous."
+    },
+    {
+      "question": "Que dit-on pour refuser poliment une offre ?",
+      "options": [
+        "No.",
+        "No, thank you, I’m fine.",
+        "Never.",
+        "You can’t."
+      ],
+      "correctIndex": 1,
+      "explanation": "No, thank you, I’m fine."
+    },
+    {
+      "question": "Comment forme-t-on le pluriel d’une famille ?",
+      "options": [
+        "The Ndiayes",
+        "The Ndiaye’s",
+        "The Ndiayes’s",
+        "The Ndiayies"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un -s sans apostrophe : the Ndiayes."
+    }
+  ],
+  "fiche_memo": [
+    "Famille : grandfather, grandmother, uncle, aunt, cousin, nephew, niece.",
+    "Would you like… ? pour offrir ; Yes, please / No, thank you pour répondre.",
+    "Demande poliment : can (familier), could (poli), may (très poli).",
+    "You’re welcome ; Excuse me ; I’m sorry ; That’s all right.",
+    "Adverbe de fréquence : avant le verbe, après be (always, usually, often, sometimes, never).",
+    "There is + singulier ; there are + pluriel pour décrire une maison."
+  ],
+  "lexique": [
+    {
+      "terme": "Household chores",
+      "definition": "Tâches ménagères."
+    },
+    {
+      "terme": "Guest",
+      "definition": "Invité(e)."
+    },
+    {
+      "terme": "Host",
+      "definition": "Hôte, celui qui reçoit."
+    },
+    {
+      "terme": "Hospitality",
+      "definition": "Hospitalité (teranga)."
+    },
+    {
+      "terme": "Courtyard",
+      "definition": "Cour intérieure d’une maison."
+    },
+    {
+      "terme": "Help yourself",
+      "definition": "Servez-vous."
+    },
+    {
+      "terme": "Never mind",
+      "definition": "Ce n’est pas grave."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment offrir poliment une boisson ?",
+      "back": "Would you like some water ?"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment demander poliment un objet ?",
+      "back": "Could you pass the salt, please ?"
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où place-t-on les adverbes de fréquence ?",
+      "back": "Avant le verbe principal, après be."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie nephew ?",
+      "back": "Neveu (niece = nièce)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que répond-on à Thank you ?",
+      "back": "You’re welcome / No problem / My pleasure."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment refuser une offre poliment ?",
+      "back": "No, thank you, I’m fine."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Moi, ma famille et mon foyer",
+  "resume_court": "Parler de la famille élargie et des tâches ménagères, décrire sa maison, accueillir et recevoir un invité avec la politesse (Would you like…? Help yourself), demander poliment avec could / can / may, remercier, s’excuser et répondre aux remerciements.",
+  "schemas": [
+    {
+      "id": "4e-ang-03-family-tree",
+      "titre": "La famille élargie et les formules d’accueil",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de la famille élargie en anglais : grandparents, parents, uncle et aunt, moi, brother, sister et cousins\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">The extended family</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"34\" rx=\"7\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">grandparents</text>\n  <line x1=\"360\" y1=\"74\" x2=\"360\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"130\" y1=\"92\" x2=\"590\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"130\" y1=\"92\" x2=\"130\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"92\" x2=\"360\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"590\" y1=\"92\" x2=\"590\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"130\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">uncle / aunt</text>\n  <rect x=\"280\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">father / mother</text>\n  <rect x=\"510\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">uncle / aunt</text>\n  <line x1=\"130\" y1=\"146\" x2=\"130\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"146\" x2=\"360\" y2=\"168\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"168\" x2=\"460\" y2=\"168\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"168\" x2=\"260\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"460\" y1=\"168\" x2=\"460\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"590\" y1=\"146\" x2=\"590\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"130\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">cousins</text>\n  <rect x=\"190\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"260\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">me</text>\n  <rect x=\"390\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">brother / sister</text>\n  <rect x=\"520\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">cousins</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nephew = neveu ; niece = nièce ; in-laws = belle-famille</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Would you like some water ?  Yes, please.  No, thank you, I’m fine.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les grands-parents, les oncles, les tantes et les cousins forment la famille élargie."
+        },
+        {
+          "num": 2,
+          "label": "Cousin est invariable : c’est le même mot pour un garçon et pour une fille."
+        },
+        {
+          "num": 3,
+          "label": "Pour offrir, on emploie Would you like… ? ; pour répondre : Yes, please ou No, thank you."
+        }
+      ]
+    }
+  ]
+}

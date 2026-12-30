@@ -47185,6 +47185,2114 @@ export const GENERATED_CHAPTERS_RAW = [
     }
   },
   {
+    "id": "4eme-ang-01-personal-identification",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Identité et présentation (Personal identification)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Présenter son identité complète : nom, âge, lieu de naissance, nationalité, adresse.",
+      "Décrire son caractère et son physique avec le vocabulaire adapté.",
+      "Poser des questions variées pour faire connaissance avec un camarade ou un correspondant.",
+      "Remplir une fiche d’identité en anglais et rédiger un court paragraphe de présentation."
+    ],
+    "prerequis": [
+      "Les verbes be et have got au présent (cinquième).",
+      "Le présent simple et les mots interrogatifs de base.",
+      "Le vocabulaire des nombres, des mois et des pays."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "I am born in Dakar.",
+          "I was born in Dakar.",
+          "I born in Dakar.",
+          "I have born in Dakar."
+        ],
+        "correctIndex": 1,
+        "explanation": "On dit toujours « I was born » : le verbe naître se met au prétérit passif."
+      },
+      {
+        "question": "« What is your sister like? » asks about her :",
+        "options": [
+          "look",
+          "personality",
+          "address",
+          "age"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Be like » interroge sur le caractère, « look like » sur le physique."
+      },
+      {
+        "question": "What is the French word for « surname » ?",
+        "options": [
+          "prénom",
+          "surnom",
+          "nom de famille",
+          "adresse"
+        ],
+        "correctIndex": 2,
+        "explanation": "Surname = nom de famille (last name)."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Se présenter et donner son état civil",
+        "introduction": [
+          "Se présenter est la première compétence d’une langue vivante : à l’école, lors d’un échange avec un correspondant ou devant un touriste à Gorée, on commence toujours par dire qui l’on est. En quatrième, la présentation devient plus complète : on ajoute le lieu de naissance, la famille, les goûts et les projets, avec des phrases plus riches qu’en cinquième.",
+          "Cette leçon enseigne les formules pour donner son identité, décrire sa personnalité et son physique, poser des questions et remplir une fiche officielle en anglais."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Donner son nom, son âge et son origine",
+            "contenu": [
+              "Pour dire son nom, on emploie « My name is… » ou « I am… » : « My name is Mariama Diallo. » Pour l’âge, on utilise le verbe **be** et non « have » comme en français : « I am fourteen years old » (et non *I have fourteen years). Le mot « years old » peut disparaître : « I am fourteen. »",
+              "Pour l’origine, on distingue le **pays** (Senegal) et la **nationalité** (Senegalese). « I come from Senegal » et « I am Senegalese » ont le même sens. Pour le lieu de naissance : « I was born in Kaolack on 12th March 2012. » Le verbe « was born » est toujours au prétérit : on ne dit jamais *I am born.",
+              "Pour l’adresse, on dit « I live in Dakar » (ville) ou « I live at 15 Rue Carnot » (adresse précise) : « in » devant une ville ou un pays, « at » devant une adresse précise."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Parler de ses goûts et de ses projets",
+            "contenu": [
+              "Pour parler de ses goûts, on emploie « I like / I love / I enjoy » suivi d’un nom ou d’un verbe en -ing : « I love music », « I enjoy playing football with my friends. » Pour exprimer ce que l’on n’aime pas : « I don’t like… », « I hate… ». Pour un projet d’avenir : « I want to be a doctor », « I would like to travel to Ziguinchor. »",
+              "On peut enchaîner plusieurs informations avec « and », « but » et « because » : « I like maths because it is logical, but I don’t like history because it is too long. » Ces mots de liaison rendent la présentation plus fluide."
+            ],
+            "tableau": {
+              "titre": "Phrases utiles pour se présenter",
+              "headers": [
+                "Information",
+                "Phrase modèle",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Nom",
+                  "My name is Mariama Diallo.",
+                  "Prénom (first name) puis nom (surname)"
+                ],
+                [
+                  "Âge",
+                  "I am fourteen (years old).",
+                  "Verbe be, jamais have"
+                ],
+                [
+                  "Naissance",
+                  "I was born in Kaolack in 2012.",
+                  "was born, jamais am born"
+                ],
+                [
+                  "Nationalité",
+                  "I am Senegalese.",
+                  "Majuscule à la nationalité"
+                ],
+                [
+                  "Adresse",
+                  "I live in Dakar.",
+                  "in + ville, at + adresse précise"
+                ],
+                [
+                  "Goûts",
+                  "I enjoy playing football.",
+                  "enjoy + verbe en -ing"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Remplir une fiche d’identité",
+            "contenu": [
+              "Sur un formulaire officiel (carte d’identité, inscription à un concours, passeport), les mots sont souvent différents du français : **First name** (prénom), **Surname** ou **Last name** (nom de famille), **Date of birth** (date de naissance), **Place of birth** (lieu de naissance), **Nationality** (nationalité), **Address** (adresse), **Occupation** (profession, ici « Student »). On écrit les noms propres avec une majuscule."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compléter une fiche d’identité",
+                "enonce": "Complétez la fiche avec les informations : Mariama Diallo, née à Kaolack le 12 mars 2012, sénégalaise, habite à Dakar, élève.",
+                "etapes": [
+                  "On associe chaque information au bon champ : « Mariama » est le prénom (First name), « Diallo » le nom de famille (Surname).",
+                  "Le lieu de naissance est « Kaolack » ; la date s’écrit « 12 March 2012 » ; la nationalité est « Senegalese » ; l’adresse est « Dakar » ; la profession est « Student »."
+                ],
+                "conclusion": "First name: Mariama / Surname: Diallo / Date of birth: 12 March 2012 / Place of birth: Kaolack / Nationality: Senegalese / Address: Dakar / Occupation: Student."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-01-id-card"
+        ]
+      },
+      {
+        "titre": "Décrire une personne et poser des questions",
+        "introduction": [
+          "Pour faire connaissance, on ne se contente pas de donner son nom : on décrit son caractère, son physique, et on pose des questions à l’autre. La grande difficulté est de ne pas confondre « be like » et « look like »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le caractère : What are you like ?",
+            "contenu": [
+              "La question « What is your brother like? » demande **comment il est de caractère**. On répond avec des adjectifs de personnalité : cheerful (joyeux), shy (timide), hardworking (travailleur), generous (généreux), patient, friendly (sympathique), honest (honnête), lazy (paresseux), polite (poli), brave (courageux). « He is generous and friendly. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le physique : What do you look like ?",
+            "contenu": [
+              "La question « What does she look like? » demande **à quoi elle ressemble physiquement**. On répond avec la taille (tall, short), la corpulence (slim, strong), les cheveux (short, long, curly, black hair) et les yeux (brown eyes) : « She is tall and slim, with long black hair and brown eyes. » Le verbe « have got » sert aussi : « She has got a round face. »",
+              "Attention à l’ordre des mots : en anglais, l’adjectif se place **avant** le nom et reste **invariable** : « a tall boy », « two tall girls » (et non *talls)."
+            ],
+            "attention": "Méthode et pièges fréquents : « What is he like? » ne veut pas dire « Qu’est-ce qu’il aime ? ». Pour les goûts, on demande « What does he like? ». De même, on ne dit pas « I have 14 years » : en anglais l’âge se dit avec « be ». Enfin, « was born » ne se traduit jamais par *am born."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Poser des questions pour faire connaissance",
+            "contenu": [
+              "Pour interroger un camarade, on utilise les mots interrogatifs : **Where** (lieu), **When** (moment), **What** (quoi), **Who** (qui), **Why** (pourquoi), **How old** (âge), **How many** (nombre). On respecte l’ordre : mot interrogatif + auxiliaire + sujet + verbe. « Where do you live? », « How old is your cousin? », « What are your hobbies? », « Where were you born? »",
+              "Au présent simple, on emploie l’auxiliaire **do / does** : « Where does she live? » (et non *Where lives she?). Le verbe principal reste alors à l’infinitif sans « s » : « Where does she live? — She lives in Ziguinchor. » Avec « be », pas d’auxiliaire : « Where is she from? »"
+            ],
+            "methode": {
+              "titre": "Construire une question avec un mot interrogatif",
+              "etapes": [
+                "Choisir le mot interrogatif qui correspond à l’information cherchée (where, when, what, who, how old).",
+                "Ajouter l’auxiliaire : do ou does au présent simple, did au prétérit, ou le verbe be s’il y en a un.",
+                "Placer le sujet après l’auxiliaire.",
+                "Mettre le verbe à l’infinitif sans to, puis le point d’interrogation."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Écrire un paragraphe de présentation",
+        "introduction": [
+          "Une présentation écrite suit un plan simple : l’identité, la description, les goûts, le projet. Chaque idée forme une ou deux phrases, reliées par des mots de liaison."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Organiser son paragraphe",
+            "contenu": [
+              "On commence par l’identité (« My name is… I am… I was born in… »), puis la famille et le lieu de vie (« I live in Thiès with my parents and my two sisters »), puis le caractère (« I am cheerful and hardworking »), puis les goûts (« I love reading and playing football ») et enfin le projet (« I want to become a doctor »). On termine par une phrase de conclusion : « I am happy to meet you! »",
+              "Modèle complet : « My name is Mariama Diallo. I am fourteen and I was born in Kaolack. I live in Dakar with my parents. I am cheerful and hardworking. I love reading novels and I enjoy playing football with my friends because it is fun. In the future, I want to be a doctor. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les erreurs à éviter à l’écrit",
+            "contenu": [
+              "Les erreurs fréquentes en présentation sont les suivantes : oublier la majuscule aux noms de pays, de nationalités et de langues (Senegal, Senegalese, English, Wolof), employer « have » à la place de « be » pour l’âge, oublier le « s » de la troisième personne au présent simple (« She likes… »), et oublier l’article ou le pronom sujet (« I am a student », et non *am student)."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Présenter quelqu’un d’autre",
+            "contenu": [
+              "On peut aussi présenter une autre personne : « This is my friend Moussa. He is thirteen. He comes from Thiès. He is shy but very friendly. » À la troisième personne, le verbe prend un « s » (« he likes ») et l’auxiliaire devient « does » dans les questions et les négations (« He doesn’t like fish »)."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compléter une fiche d’identité",
+        "enonce": "Complétez la fiche avec vos propres informations ou avec celles de Moussa Ndiaye, né à Thiès le 5 juin 2011, sénégalais, élève, habitant à Dakar : First name / Surname / Date of birth / Place of birth / Nationality / Address / Occupation.",
+        "corrige_etapes": [
+          "First name: Moussa / Surname: Ndiaye / Date of birth: 5 June 2011 / Place of birth: Thiès.",
+          "Nationality: Senegalese / Address: Dakar / Occupation: Student.",
+          "On vérifie les majuscules (Moussa, Thiès, Senegalese, June) et on n’écrit pas « Sénégalais » en français."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Poser les bonnes questions",
+        "enonce": "Écrivez la question qui permet d’obtenir chaque réponse. a) « I am fourteen. » b) « She lives in Ziguinchor. » c) « He is generous and patient. » d) « I was born in Kaolack. »",
+        "corrige_etapes": [
+          "a) How old are you? b) Where does she live? Le présent simple à la troisième personne demande l’auxiliaire « does » et le verbe à l’infinitif.",
+          "c) What is he like? La question « be like » interroge sur le caractère. d) Where were you born? On garde « were born » au prétérit.",
+          "On repère le type d’information donnée (âge, lieu, caractère, naissance) pour choisir le mot interrogatif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Be like ou look like ?",
+        "enonce": "Écrivez la question : a) pour connaître la taille et les cheveux de votre correspondante ; b) pour connaître le caractère de votre correspondante. Puis répondez à chacune avec deux adjectifs.",
+        "corrige_etapes": [
+          "a) What does she look like? Réponse possible : « She is tall and she has long black hair. »",
+          "b) What is she like? Réponse possible : « She is cheerful and generous. »",
+          "« Look like » concerne l’apparence physique, « be like » concerne la personnalité ; on ne les inverse jamais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez les erreurs : a) « I have fourteen years. » b) « I am born in Dakar in 2012. » c) « She like football. » d) « I am student. » e) « he is senegalese. »",
+        "corrige_etapes": [
+          "a) « I am fourteen (years old). » En anglais l’âge se dit avec « be ». b) « I was born in Dakar in 2012. » Le verbe est au prétérit.",
+          "c) « She likes football. » La troisième personne du singulier prend un « s ». d) « I am a student. » L’article est obligatoire devant une profession.",
+          "e) « He is Senegalese. » Le pronom « he » en début de phrase et la nationalité prennent une majuscule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire une personne",
+        "enonce": "À partir de la liste suivante, rédigez deux phrases sur Aïssatou : 14 ans, grande, mince, cheveux longs et noirs, joyeuse, travailleuse, aime la musique, habite à Louga.",
+        "corrige_etapes": [
+          "« Aïssatou is fourteen. She is tall and slim with long black hair. She is cheerful and hardworking. »",
+          "« She lives in Louga and she loves listening to music. » On emploie « loves + verbe en -ing » ou « loves music ».",
+          "Les adjectifs sont avant le nom (long black hair) et invariables ; le verbe « lives » prend un « s » à la troisième personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Se présenter par écrit",
+        "enonce": "Sujet : vous écrivez à un correspondant britannique pour la première fois. Rédigez un paragraphe d’une dizaine de lignes où vous vous présentez : identité et lieu de naissance, famille et ville, caractère et physique, deux goûts et un projet d’avenir. Utilisez au moins trois mots de liaison (and, but, because).",
+        "corrige_etapes": [
+          "Proposition : « Dear Tom, my name is Fatou Sow. I am fourteen and I was born in Thiès, but I live in Dakar with my parents and my two brothers. I am tall and slim, with short black hair. I am cheerful and hardworking, but sometimes I am shy. I love reading novels because they are exciting, and I enjoy playing basketball with my friends. In the future, I want to be a doctor because I like helping people. Write to me soon! Fatou »",
+          "Contrôle : « was born », « am fourteen », verbes à la troisième personne avec « s » ; adjectifs avant le nom ; liaison avec and, but, because ; goûts avec love / enjoy + -ing.",
+          "Tout paragraphe cohérent qui contient ces éléments est accepté ; on vérifie l’orthographe, les majuscules et la ponctuation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que demande la question « What is your brother like? » ?",
+        "options": [
+          "Son physique",
+          "Son caractère",
+          "Ce qu’il mange",
+          "Son adresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Be like » interroge sur la personnalité."
+      },
+      {
+        "question": "Complétez : « I ... born in Dakar in 2012. »",
+        "options": [
+          "am",
+          "was",
+          "have",
+          "did"
+        ],
+        "correctIndex": 1,
+        "explanation": "On dit « I was born » au prétérit."
+      },
+      {
+        "question": "Que signifie « surname » sur un formulaire ?",
+        "options": [
+          "Surnom",
+          "Nom de famille",
+          "Prénom",
+          "Adresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Surname = nom de famille."
+      },
+      {
+        "question": "Complétez : « ... does she live? — In Ziguinchor. »",
+        "options": [
+          "Who",
+          "Where",
+          "When",
+          "Why"
+        ],
+        "correctIndex": 1,
+        "explanation": "Where pour le lieu."
+      },
+      {
+        "question": "Comment dit-on « J’ai quatorze ans » ?",
+        "options": [
+          "I have fourteen years.",
+          "I am fourteen.",
+          "I has fourteen.",
+          "I do fourteen."
+        ],
+        "correctIndex": 1,
+        "explanation": "L’âge se dit avec be."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She like football.",
+          "She likes football.",
+          "She liking football.",
+          "She do like football."
+        ],
+        "correctIndex": 1,
+        "explanation": "La troisième personne du présent simple prend un s."
+      },
+      {
+        "question": "« What does he look like? » demande :",
+        "options": [
+          "son caractère",
+          "son physique",
+          "son âge",
+          "sa nationalité"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Look like » interroge sur l’apparence."
+      },
+      {
+        "question": "Quelle est la nationalité correspondant à « Senegal » ?",
+        "options": [
+          "Senegalese",
+          "Senegal",
+          "Senegalais",
+          "Senegali"
+        ],
+        "correctIndex": 0,
+        "explanation": "Senegalese est le mot anglais."
+      },
+      {
+        "question": "Choisissez la bonne phrase :",
+        "options": [
+          "I live at Dakar.",
+          "I live in Dakar.",
+          "I live on Dakar.",
+          "I live to Dakar."
+        ],
+        "correctIndex": 1,
+        "explanation": "In + ville."
+      },
+      {
+        "question": "Que signifie « hardworking » ?",
+        "options": [
+          "Paresseux",
+          "Travailleur",
+          "Timide",
+          "Généreux"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hardworking = qui travaille dur."
+      },
+      {
+        "question": "Où place-t-on l’adjectif en anglais ?",
+        "options": [
+          "Après le nom",
+          "Avant le nom, invariable",
+          "Avant le nom, variable",
+          "Au début de la phrase"
+        ],
+        "correctIndex": 1,
+        "explanation": "a tall girl, two tall girls."
+      }
+    ],
+    "fiche_memo": [
+      "L’âge se dit avec be : I am fourteen. On dit I was born, jamais I am born.",
+      "Pays : Senegal ; nationalité : Senegalese ; majuscule obligatoire.",
+      "What are you like ? (caractère) ≠ What do you look like ? (physique).",
+      "Question : mot interrogatif + do / does / did + sujet + verbe à l’infinitif.",
+      "L’adjectif se place avant le nom et reste invariable.",
+      "Fiche d’identité : first name, surname, date and place of birth, nationality, address, occupation."
+    ],
+    "lexique": [
+      {
+        "terme": "Surname",
+        "definition": "Nom de famille (last name)."
+      },
+      {
+        "terme": "First name",
+        "definition": "Prénom."
+      },
+      {
+        "terme": "Place of birth",
+        "definition": "Lieu de naissance."
+      },
+      {
+        "terme": "Nationality",
+        "definition": "Nationalité : Senegalese, French, Ghanaian."
+      },
+      {
+        "terme": "Hardworking",
+        "definition": "Travailleur, sérieux."
+      },
+      {
+        "terme": "Cheerful",
+        "definition": "Joyeux, de bonne humeur."
+      },
+      {
+        "terme": "Occupation",
+        "definition": "Profession, activité : student, teacher, farmer."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment dit-on son âge en anglais ?",
+        "back": "Avec be : I am fourteen (years old)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment dit-on « je suis né(e) à Kaolack » ?",
+        "back": "I was born in Kaolack (prétérit, jamais am born)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quelle différence entre « be like » et « look like » ?",
+        "back": "What is he like ? : caractère ; What does he look like ? : physique."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifient first name et surname ?",
+        "back": "First name = prénom ; surname = nom de famille."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment poser une question avec where au présent simple ?",
+        "back": "Where + do / does + sujet + verbe : Where does she live ?"
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où place-t-on l’adjectif ?",
+        "back": "Avant le nom, invariable : a tall boy, two tall girls."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Moi, ma famille et mon foyer",
+    "resume_court": "Se présenter de façon détaillée en anglais : état civil (name, age, date and place of birth, nationality, address), caractère et physique (What are you like? / What do you look like?), goûts et projets, questions pour faire connaissance et remplissage d’une fiche d’identité.",
+    "schemas": [
+      {
+        "id": "4e-ang-01-id-card",
+        "titre": "Une fiche d’identité en anglais",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fiche d'identité en anglais : First name, Surname, Date of birth, Place of birth, Nationality, Address, Occupation, avec l'exemple de Mariama Diallo\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <rect x=\"150\" y=\"14\" width=\"450\" height=\"298\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <rect x=\"150\" y=\"14\" width=\"450\" height=\"36\" rx=\"14\" fill=\"#0F172A\"/>\n  <text x=\"375\" y=\"38\" font-family=\"system-ui,sans-serif\"   text-anchor=\"middle\" fill=\"#FFFFFF\" font-weight=\"700\" font-size=\"14\">IDENTITY CARD - SENEGAL</text>\n  <rect x=\"170\" y=\"62\" width=\"0\" height=\"0\"/>\n  <rect x=\"190\" y=\"78\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"95\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">First name</text>\n  <rect x=\"346\" y=\"78\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"95\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Mariama</text><rect x=\"190\" y=\"106\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"123\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Surname</text>\n  <rect x=\"346\" y=\"106\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"123\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Diallo</text><rect x=\"190\" y=\"134\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"151\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Date of birth</text>\n  <rect x=\"346\" y=\"134\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"151\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">12 March 2012</text><rect x=\"190\" y=\"162\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"179\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Place of birth</text>\n  <rect x=\"346\" y=\"162\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"179\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Kaolack</text><rect x=\"190\" y=\"190\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"207\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Nationality</text>\n  <rect x=\"346\" y=\"190\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"207\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Senegalese</text><rect x=\"190\" y=\"218\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"235\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Address</text>\n  <rect x=\"346\" y=\"218\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"235\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Medina, Dakar</text><rect x=\"190\" y=\"246\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"263\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Occupation</text>\n  <rect x=\"346\" y=\"246\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"263\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Student</text>\n  <rect x=\"30\" y=\"96\" width=\"110\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"85\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"13\"  text-anchor=\"middle\" font-weight=\"700\" fill=\"#E85D3F\">Photo</text>\n  <text x=\"375\" y=\"304\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" text-anchor=\"middle\" font-size=\"11\">Use capital letters for names and places : Mariama, Dakar, Senegalese</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les champs de la fiche : First name, Surname, Date of birth, Place of birth."
+          },
+          {
+            "num": 2,
+            "label": "Les champs de la fiche : Nationality, Address, Occupation."
+          },
+          {
+            "num": 3,
+            "label": "Les noms propres, les pays et les nationalités prennent toujours une majuscule."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-02-tenses-revision",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Révision des temps : présent, prétérit et present perfect (Revision of tenses)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Choisir entre present simple et present continuous selon le sens et les marqueurs.",
+      "Former et employer le simple past, réguliers et irréguliers, avec did pour la négation et la question.",
+      "Employer le present perfect avec for, since, ever, never, already, yet et just.",
+      "Distinguer le simple past et le present perfect dans une même situation."
+    ],
+    "prerequis": [
+      "Le present simple, le present continuous et le simple past vus en sixième et en cinquième.",
+      "Les principaux verbes irréguliers (go, see, do, have, make).",
+      "Les marqueurs de temps de base (yesterday, now, every day)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « Look ! The bus ... »",
+        "options": [
+          "comes",
+          "is coming",
+          "came",
+          "has come"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une action visible en ce moment demande le present continuous."
+      },
+      {
+        "question": "Complete: « We ... to Saint-Louis two years ago. »",
+        "options": [
+          "have gone",
+          "went",
+          "go",
+          "are going"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Two years ago » date l’action : simple past."
+      },
+      {
+        "question": "Complete: « I have known Ali ... 2020. »",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "during"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Since » s’emploie avec un point de départ."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le présent : habitude ou action en cours",
+        "introduction": [
+          "Un élève de quatrième doit savoir choisir parmi quatre temps de base : le present simple, le present continuous, le simple past et le present perfect. Le choix du temps dépend de la façon dont on voit l’action : habitude ou action en train de se faire, passé terminé ou passé qui garde un lien avec le présent.",
+          "Cette leçon révise ces quatre temps, leurs formes affirmative, négative et interrogative, et les marqueurs de temps qui aident à choisir."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le present simple",
+            "contenu": [
+              "Le **present simple** exprime les habitudes, les vérités générales et les emplois du temps. On le forme avec l’infinitif sans « to », et on ajoute « s » à la troisième personne du singulier : « Awa takes the bus every morning. » La négation et la question se forment avec l’auxiliaire **do / does** : « She doesn’t take the bus », « Does she take the bus? »",
+              "Les marqueurs habituels sont : always, usually, often, sometimes, never, every day, on Mondays. « The sun rises in the east » est une vérité générale. Après « does », le verbe reste sans « s » : « Does she like tea? » (et non *Does she likes)."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le present continuous",
+            "contenu": [
+              "Le **present continuous** (am / is / are + verbe en -ing) exprime une action en train de se dérouler au moment où l’on parle ou une action prévue dans un futur proche : « Look ! The children are playing football. », « I am travelling to Ziguinchor tomorrow. » La négation se forme avec « not » après be, la question par l’inversion : « Are they playing? »",
+              "Les marqueurs habituels sont : now, at the moment, today, Look !, Listen !. Certains verbes d’état (know, like, love, want, understand) ne s’emploient presque jamais au continuous : on dit « I know the answer » et non *I am knowing."
+            ],
+            "tableau": {
+              "titre": "Present simple et present continuous",
+              "headers": [
+                "Temps",
+                "Forme",
+                "Marqueurs",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Present simple",
+                  "verbe (+ s)",
+                  "always, every day, never",
+                  "Moussa plays football on Saturdays."
+                ],
+                [
+                  "Present continuous",
+                  "am / is / are + -ing",
+                  "now, Look !, at the moment",
+                  "Moussa is playing football now."
+                ],
+                [
+                  "Négation simple",
+                  "do / does + not + verbe",
+                  "",
+                  "He doesn’t play on Sundays."
+                ],
+                [
+                  "Négation continuous",
+                  "be + not + -ing",
+                  "",
+                  "He isn’t playing today."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Choisir entre les deux",
+            "contenu": [
+              "On se pose la question : est-ce une habitude (simple) ou une action en cours (continuous) ? « I read in the evening » (habitude) et « I am reading now » (en cours) n’ont pas le même sens. Une action temporaire se met aussi au continuous : « This month, I am staying with my uncle in Thiès. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-02-timeline"
+        ]
+      },
+      {
+        "titre": "Le passé : simple past et present perfect",
+        "introduction": [
+          "Le français emploie le passé composé pour toutes les actions passées. L’anglais distingue deux temps : le simple past pour un passé daté et terminé, le present perfect pour un passé relié au présent. C’est la principale difficulté de la leçon."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le simple past",
+            "contenu": [
+              "Le **simple past** exprime une action passée, terminée et située dans le temps : « We went to Saint-Louis two years ago. » Les verbes réguliers prennent -ed (play → played, visit → visited), les verbes irréguliers ont une forme propre (go → went, see → saw, do → did, have → had, make → made, buy → bought, eat → ate).",
+              "Pour la négation et la question, on emploie l’auxiliaire **did** suivi du verbe à l’infinitif : « They didn’t visit Gorée », « Did they visit Gorée? » Le verbe ne prend plus la marque du passé après did : « Did you see him? » (et non *Did you saw)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le present perfect",
+            "contenu": [
+              "Le **present perfect** (have / has + participe passé) relie le passé au présent. Il exprime une expérience de vie (« I have visited Gorée »), un résultat présent (« I have lost my book ») ou une action commencée dans le passé et qui continue (« She has lived in Dakar since 2019 »). Il ne se combine pas avec un moment daté comme « yesterday » ou « in 2020 ».",
+              "Les marqueurs sont : **ever** (déjà, en question), **never**, **just**, **already**, **yet** (dans les négations et les questions), **for** (suivi d’une durée : for three months) et **since** (suivi d’un point de départ : since 2019). « Have you ever eaten mangoes from Casamance? — Yes, I have. »"
+            ],
+            "attention": "Méthode et pièges fréquents : on ne dit jamais *I have seen him yesterday ; avec un moment daté, on emploie le simple past : « I saw him yesterday. » Ne confondez pas « for » (durée) et « since » (départ). Attention aussi à « been » et « gone » : « She has been to Dakar » signifie qu’elle y est allée et revenue, alors que « She has gone to Dakar » signifie qu’elle y est encore.",
+            "tableau": {
+              "titre": "Simple past ou present perfect ?",
+              "headers": [
+                "Temps",
+                "Indices",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Simple past",
+                  "yesterday, last week, in 2022, two days ago",
+                  "I visited Gorée last year."
+                ],
+                [
+                  "Present perfect",
+                  "ever, never, just, already, yet",
+                  "I have already visited Gorée."
+                ],
+                [
+                  "Present perfect + for",
+                  "durée : for three years",
+                  "She has lived here for three years."
+                ],
+                [
+                  "Present perfect + since",
+                  "point de départ : since 2019",
+                  "She has lived here since 2019."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Formes négative et interrogative",
+            "contenu": [
+              "Au present perfect, la négation se forme avec « haven’t / hasn’t » et la question par l’inversion : « I haven’t finished », « Have you finished? — Not yet. » Pour le simple past, on emploie didn’t / did. Pour le present perfect, jamais did : « Did you have finished? » est une faute."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir simple past ou present perfect",
+                "enonce": "Complétez : « 1) I (see) Fatou yesterday. 2) She (live) in Thiès since 2019. »",
+                "etapes": [
+                  "La phrase 1 contient « yesterday », un moment daté et terminé : on emploie le simple past, « saw ».",
+                  "La phrase 2 contient « since 2019 », un point de départ : l’action continue, donc present perfect, « has lived »."
+                ],
+                "conclusion": "1) I saw Fatou yesterday. 2) She has lived in Thiès since 2019."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Utiliser les temps dans un récit court",
+        "introduction": [
+          "Dans un texte, on passe souvent d’un temps à l’autre : on pose le décor au present perfect, on raconte les événements au simple past. Savoir enchaîner les temps rend l’expression plus précise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Raconter une expérience",
+            "contenu": [
+              "Pour raconter une expérience, on commence par une question ou une phrase au present perfect : « I have visited Gorée Island. » Puis on donne les détails au simple past : « I went there last summer with my class. We saw the House of Slaves and we took photos. » Le present perfect annonce l’expérience, le simple past la raconte.",
+              "Exemple : « Have you ever been to Saint-Louis? — Yes, I have. I went there in 2022. It was beautiful. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les participes passés irréguliers à connaître",
+            "contenu": [
+              "Le participe passé des verbes réguliers se termine par -ed, comme le simple past. Pour les verbes irréguliers, il faut apprendre trois formes : go – went – gone, see – saw – seen, do – did – done, eat – ate – eaten, write – wrote – written, take – took – taken, give – gave – given, be – was / were – been. Un classement par ressemblance aide à les retenir : begin – began – begun, drink – drank – drunk."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Vérifier un texte au passé",
+            "contenu": [
+              "Avant de rendre une rédaction, on vérifie que chaque verbe est au bon temps : on souligne les marqueurs de temps (yesterday, since, ever), on vérifie la forme du verbe après did (infinitif) et après have / has (participe passé), et on relit la troisième personne du singulier du present simple (« he plays »)."
+            ],
+            "methode": {
+              "titre": "Choisir le bon temps",
+              "etapes": [
+                "Chercher le marqueur de temps : yesterday, ago, last (simple past) ; for, since, ever, never, yet (present perfect) ; now, Look ! (continuous) ; always, every day (simple).",
+                "S’il n’y a pas de marqueur, se demander si l’action est terminée et datée, en cours ou reliée au présent.",
+                "Former le verbe : did + infinitif, have / has + participe passé, be + -ing.",
+                "Relire en vérifiant le s de la troisième personne et la forme des irréguliers."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Choisir le bon temps",
+        "enonce": "Mettez les verbes au temps qui convient. a) Yesterday, I (see) my cousin. b) She (live) in Dakar since 2019. c) He (play) football every Saturday. d) Look ! They (run) to the bus.",
+        "corrige_etapes": [
+          "a) saw : « yesterday » date l’action, donc simple past. b) has lived : « since 2019 » demande le present perfect.",
+          "c) plays : « every Saturday » exprime une habitude, donc present simple avec « s ». d) are running : « Look ! » annonce une action en cours, donc present continuous.",
+          "On repère toujours le marqueur de temps avant de choisir le temps."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "For ou since ?",
+        "enonce": "Complétez avec for ou since. a) ... three months. b) ... last Monday. c) ... 2018. d) ... two hours. e) ... I was ten.",
+        "corrige_etapes": [
+          "a) for : « three months » est une durée. b) since : « last Monday » est un point de départ.",
+          "c) since : 2018 est une date de départ. d) for : « two hours » est une durée. e) since : « I was ten » indique le moment où l’action a commencé.",
+          "Règle : for + durée, since + point de départ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Mettez à la forme négative puis interrogative. a) They visited Gorée last week. b) She has finished her homework. c) He plays football.",
+        "corrige_etapes": [
+          "a) They didn’t visit Gorée last week. / Did they visit Gorée last week ? Le verbe revient à l’infinitif après did.",
+          "b) She hasn’t finished her homework. / Has she finished her homework ? On garde le participe passé avec have / has.",
+          "c) He doesn’t play football. / Does he play football ? Avec does, le verbe n’a plus de « s »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : a) I have seen him yesterday. b) She don’t like fish. c) Did you saw the match ? d) We are knowing the answer. e) He has lived here since three years.",
+        "corrige_etapes": [
+          "a) I saw him yesterday : avec un moment daté, on emploie le simple past. b) She doesn’t like fish : à la troisième personne, on emploie doesn’t.",
+          "c) Did you see the match ? : après did, le verbe est à l’infinitif. d) We know the answer : know est un verbe d’état qui ne s’emploie pas au continuous.",
+          "e) He has lived here for three years : « three years » est une durée, donc « for » et non « since »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Raconter une expérience",
+        "enonce": "Écrivez un petit dialogue de quatre répliques entre deux élèves de Dakar : le premier demande à l’autre s’il a déjà visité Gorée (present perfect avec ever), le second répond et donne deux détails au simple past.",
+        "corrige_etapes": [
+          "« Have you ever visited Gorée Island ? — Yes, I have. I went there last summer with my class. We saw the House of Slaves and we took a lot of photos. »",
+          "La question utilise le present perfect avec « ever » ; la réponse commence par « Yes, I have » puis passe au simple past car l’action est datée (last summer).",
+          "On vérifie l’emploi de « went », « saw », « took » : les trois verbes sont irréguliers."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un court texte",
+        "enonce": "Sujet : Moussa écrit à son correspondant. Rédigez ce message d’une dizaine de lignes en employant : le present simple pour parler de ses habitudes, le present continuous pour dire ce qu’il fait en ce moment, le simple past pour raconter un voyage à Saint-Louis le mois dernier et le present perfect avec for ou since.",
+        "corrige_etapes": [
+          "Proposition : « Dear Tom, I live in Thiès and I go to school every day. At the moment, I am writing to you in my room. Last month, I visited Saint-Louis with my family. We took the bus and we saw the old bridge. I have lived in Thiès since 2015 and I have never been to London. »",
+          "Formes : « live », « go » (present simple) ; « am writing » (continuous) ; « visited », « took », « saw » (simple past) ; « have lived since 2015 », « have never been » (present perfect).",
+          "Contrôle : chaque temps est employé avec son marqueur (every day, at the moment, last month, since 2015), et la troisième personne prend un s."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « We ... to Saint-Louis two years ago. »",
+        "options": [
+          "have gone",
+          "went",
+          "go",
+          "are going"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Two years ago » date l’action : simple past."
+      },
+      {
+        "question": "Complétez : « I have known Ali ... 2020. »",
+        "options": [
+          "for",
+          "since",
+          "ago",
+          "during"
+        ],
+        "correctIndex": 1,
+        "explanation": "Since + point de départ."
+      },
+      {
+        "question": "Complétez : « Look ! The bus ... ! »",
+        "options": [
+          "comes",
+          "is coming",
+          "came",
+          "has come"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action visible en ce moment : present continuous."
+      },
+      {
+        "question": "Complétez : « Have you ... eaten mangoes from Casamance ? »",
+        "options": [
+          "ago",
+          "yesterday",
+          "ever",
+          "last"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Ever » s’emploie dans une question d’expérience."
+      },
+      {
+        "question": "Quelle est la forme correcte ?",
+        "options": [
+          "Did she went ?",
+          "Did she go ?",
+          "Does she went ?",
+          "Did she goes ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après did, on emploie l’infinitif."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She don’t like tea.",
+          "She doesn’t like tea.",
+          "She doesn’t likes tea.",
+          "She not like tea."
+        ],
+        "correctIndex": 1,
+        "explanation": "Doesn’t + infinitif sans s."
+      },
+      {
+        "question": "Quel est le participe passé de « go » ?",
+        "options": [
+          "went",
+          "goed",
+          "gone",
+          "going"
+        ],
+        "correctIndex": 2,
+        "explanation": "Go – went – gone."
+      },
+      {
+        "question": "Que signifie « I have never been to Dakar » ?",
+        "options": [
+          "Je ne suis jamais allé à Dakar.",
+          "Je suis à Dakar.",
+          "Je vais à Dakar.",
+          "J’habite à Dakar."
+        ],
+        "correctIndex": 0,
+        "explanation": "Present perfect avec never."
+      },
+      {
+        "question": "Complétez : « I ... my keys. I can’t open the door. »",
+        "options": [
+          "lose",
+          "have lost",
+          "lost yesterday",
+          "am losing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Résultat présent : present perfect."
+      },
+      {
+        "question": "Quel temps emploie-t-on avec « yesterday » ?",
+        "options": [
+          "present perfect",
+          "simple past",
+          "present simple",
+          "future"
+        ],
+        "correctIndex": 1,
+        "explanation": "Moment daté : simple past."
+      },
+      {
+        "question": "« Look ! It ... » (rain)",
+        "options": [
+          "rains",
+          "is raining",
+          "rained",
+          "has rain"
+        ],
+        "correctIndex": 1,
+        "explanation": "Look ! annonce une action en cours."
+      }
+    ],
+    "fiche_memo": [
+      "Present simple : habitudes ; present continuous : action en cours ; verbes d’état sans -ing.",
+      "Simple past : passé daté et terminé ; négation et question avec did + infinitif.",
+      "Present perfect : have / has + participe passé ; lien avec le présent.",
+      "For + durée ; since + point de départ ; ever, never, just, already, yet.",
+      "Jamais de present perfect avec yesterday, ago, last week, in 2022.",
+      "Irréguliers : go – went – gone, see – saw – seen, do – did – done, eat – ate – eaten."
+    ],
+    "lexique": [
+      {
+        "terme": "Simple past",
+        "definition": "Temps du passé pour une action terminée et datée."
+      },
+      {
+        "terme": "Present perfect",
+        "definition": "Temps formé de have / has et du participe passé, qui relie le passé au présent."
+      },
+      {
+        "terme": "Participle",
+        "definition": "Participe passé : forme du verbe utilisée avec have (gone, seen, done)."
+      },
+      {
+        "terme": "Since",
+        "definition": "Depuis, suivi d’un point de départ (since 2019)."
+      },
+      {
+        "terme": "For",
+        "definition": "Pendant, suivi d’une durée (for three months)."
+      },
+      {
+        "terme": "Ever",
+        "definition": "Déjà, jamais dans une question d’expérience : Have you ever…?"
+      },
+      {
+        "terme": "Irregular verb",
+        "definition": "Verbe dont les formes du passé ne se terminent pas par -ed."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quel temps avec « yesterday » ?",
+        "back": "Le simple past : I saw him yesterday."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel temps avec « since 2019 » ?",
+        "back": "Le present perfect : I have lived here since 2019."
+      },
+      {
+        "tag": "Propriété",
+        "front": "For ou since ?",
+        "back": "For + durée ; since + point de départ."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment forme-t-on la question au simple past ?",
+        "back": "Did + sujet + infinitif : Did you see him ?"
+      },
+      {
+        "tag": "Définition",
+        "front": "Quand emploie-t-on le present continuous ?",
+        "back": "Pour une action en train de se faire : Look ! They are playing."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels verbes ne s’emploient pas au continuous ?",
+        "back": "Les verbes d’état : know, like, love, want, understand."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Moi, ma famille et mon foyer",
+    "resume_court": "Consolider les temps du présent et du passé : present simple et present continuous, simple past (formes régulières et irrégulières), present perfect (have / has + participe passé) avec for, since, ever, never, already, yet et just, forme négative et interrogative de chaque temps.",
+    "schemas": [
+      {
+        "id": "4e-ang-02-timeline",
+        "titre": "Choisir le bon temps sur la frise",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des temps : simple past pour le passé daté et terminé, present perfect pour le passé relié au présent, present simple et present continuous pour le présent\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Choosing the right tense</text>\n  <line x1=\"40\" y1=\"130\" x2=\"680\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"680,122 696,130 680,138\" fill=\"#0F172A\"/>\n  <line x1=\"470\" y1=\"112\" x2=\"470\" y2=\"148\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"470\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NOW</text>\n  <rect x=\"40\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Simple past</text>\n  <text x=\"140\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">finished, dated action</text>\n  <text x=\"140\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">yesterday, ago, in 2022</text>\n  <rect x=\"250\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"350\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Present perfect</text>\n  <text x=\"350\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">past linked to the present</text>\n  <text x=\"350\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">for, since, ever, never, yet</text>\n  <rect x=\"480\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"580\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Present simple / continuous</text>\n  <text x=\"580\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">habits / action in progress</text>\n  <text x=\"580\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">always, every day / now, look !</text>\n  <path d=\"M 140 118 L 140 130\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <path d=\"M 120 190 Q 300 240 470 190\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <polygon points=\"470,190 458,186 460,198\" fill=\"#10B981\"/>\n  <text x=\"295\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#10B981\" font-weight=\"700\">since 2019 : the action started in the past and continues now</text>\n  <text x=\"140\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I saw him yesterday.</text>\n  <text x=\"580\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am reading now.</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ask : is the time finished and dated ? yes = simple past ; no link with now = present perfect</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le simple past exprime un passé terminé et daté (yesterday, ago, in 2022)."
+          },
+          {
+            "num": 2,
+            "label": "Le present perfect relie le passé au présent (for, since, ever, never, yet)."
+          },
+          {
+            "num": 3,
+            "label": "Le present simple exprime l’habitude, le present continuous l’action en cours."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-03-family-and-home",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 3,
+    "titre_chapitre": "La famille et la maison : conversation polie (Family and home)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Nommer les membres de la famille élargie et décrire les liens familiaux.",
+      "Parler des tâches ménagères et de la vie à la maison au présent simple, avec les adverbes de fréquence.",
+      "Accueillir un invité, offrir, accepter et refuser poliment.",
+      "Demander un service, remercier et s’excuser avec les formules adaptées."
+    ],
+    "prerequis": [
+      "Le vocabulaire de base de la famille (sixième).",
+      "Le présent simple et les adverbes de fréquence.",
+      "Les verbes modaux can et could."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "How do you politely offer a drink to a guest ?",
+        "options": [
+          "Drink this !",
+          "Would you like something to drink ?",
+          "You must drink.",
+          "What do you want ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Would you like… ? » est la formule polie."
+      },
+      {
+        "question": "What does « Have a seat » mean ?",
+        "options": [
+          "Sortez",
+          "Asseyez-vous",
+          "Fermez la porte",
+          "À bientôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Have a seat = asseyez-vous."
+      },
+      {
+        "question": "What is the English word for « neveu » ?",
+        "options": [
+          "niece",
+          "nephew",
+          "cousin",
+          "uncle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nephew = neveu ; niece = nièce."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La famille et la maison",
+        "introduction": [
+          "Au Sénégal, la famille est élargie : on vit souvent avec les grands-parents, les oncles, les tantes et les cousins, et les liens sont très forts. Pour parler de sa famille en anglais, il faut connaître les noms de parenté et savoir décrire la vie à la maison.",
+          "Cette leçon enseigne le vocabulaire de la famille et des tâches ménagères, puis les formules de politesse qui permettent d’accueillir un invité, de demander un service et de remercier : la fameuse teranga sénégalaise, dite en anglais."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les membres de la famille élargie",
+            "contenu": [
+              "La famille proche comprend father (père), mother (mère), brother (frère), sister (sœur). La famille élargie (extended family) comprend grandfather (grand-père), grandmother (grand-mère), uncle (oncle), aunt (tante), cousin (cousin ou cousine : le mot est le même au masculin et au féminin), nephew (neveu) et niece (nièce). Les beaux-parents s’appellent parents-in-law, et on dit mother-in-law ou father-in-law.",
+              "Pour parler de lien familial, on emploie le génitif « ’s » : « This is my uncle’s house », « Fatou is Moussa’s cousin ». Pour une famille entière, on dit « the Diallo family » ou « the Ndiayes » (le nom prend un -s sans apostrophe : « The Ndiayes live in Thiès »)."
+            ],
+            "tableau": {
+              "titre": "Vocabulaire de la famille",
+              "headers": [
+                "Français",
+                "English",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "grand-père, grand-mère",
+                  "grandfather, grandmother",
+                  "My grandmother lives in Kaolack."
+                ],
+                [
+                  "oncle, tante",
+                  "uncle, aunt",
+                  "My aunt is a teacher."
+                ],
+                [
+                  "cousin, cousine",
+                  "cousin",
+                  "I play with my cousins."
+                ],
+                [
+                  "neveu, nièce",
+                  "nephew, niece",
+                  "My niece is five."
+                ],
+                [
+                  "beau-père, belle-mère",
+                  "father-in-law, mother-in-law",
+                  "My mother-in-law is kind."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les tâches ménagères",
+            "contenu": [
+              "À la maison, chacun participe aux tâches ménagères (household chores) : sweeping the courtyard (balayer la cour), washing the dishes (faire la vaisselle), fetching water (puiser l’eau), cooking dinner (préparer le dîner), tidying my room (ranger ma chambre), doing the shopping (faire les courses). Après « like », « love », « hate », on emploie le verbe en -ing : « I hate washing the dishes. »",
+              "On exprime la fréquence avec les adverbes always, usually, often, sometimes, never. L’adverbe se place **avant** le verbe principal et **après** le verbe be : « I always sweep my room », « She is never late », « We sometimes cook rice and fish. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Décrire sa maison",
+            "contenu": [
+              "Pour décrire sa maison, on emploie « there is / there are » : « There is a living room, two bedrooms, a kitchen and a courtyard. » Les pièces se nomment living room (salon), bedroom (chambre), kitchen (cuisine), bathroom (salle de bains), courtyard (cour), roof (toit). Pour situer un objet : on the table (sur la table), under the bed (sous le lit), next to the window (à côté de la fenêtre)."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Parler de ses habitudes à la maison",
+                "enonce": "Écrivez trois phrases sur ce que vous faites à la maison avec les adverbes always, sometimes et never.",
+                "etapes": [
+                  "On choisit un verbe de tâche ménagère et on place l’adverbe avant lui : « I always sweep the courtyard. »",
+                  "Avec « be », l’adverbe suit le verbe : « I am never late for dinner. » Après « like », on emploie -ing : « I sometimes help my mother cooking dinner. »"
+                ],
+                "conclusion": "« I always sweep the courtyard. I sometimes wash the dishes. I never fetch water. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-03-family-tree"
+        ]
+      },
+      {
+        "titre": "La politesse : accueillir, offrir, demander",
+        "introduction": [
+          "En anglais, la politesse passe surtout par le choix des modaux et des formules. Un simple « Do you want…? » peut paraître brusque à un invité ; on lui préfère « Would you like…? »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Accueillir un invité (Teranga)",
+            "contenu": [
+              "Pour accueillir un invité avec chaleur, on dit : « Welcome ! Please come in. » « Have a seat. » « Make yourself at home. » « Help yourself ! » (servez-vous). Pour offrir à boire ou à manger : « Would you like some water or some bissap ? » On peut accepter : « Yes, please, that’s very kind of you. » Ou refuser avec politesse : « No, thank you, I’m fine. »",
+              "La réponse « Yes, please » est plus polie que « Yes » seul, et « No, thank you » plus polie que « No ». On n’oublie jamais « please » et « thank you »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Demander poliment : can, could, may",
+            "contenu": [
+              "Pour demander un service, on emploie un modal : **can** (familier), **could** (poli), **may** (très poli). « Can you open the window ? » est correct entre amis. « Could you pass the salt, please ? » est poli. « May I come in ? » est très poli, notamment pour demander la permission. On ajoute « please » à la fin ou après le sujet.",
+              "Pour refuser un service, on s’excuse : « I’m sorry, I can’t. » Pour répondre à une demande : « Of course », « Sure », « Certainly », « No problem »."
+            ],
+            "attention": "Méthode et pièges fréquents : à un invité ou à un adulte, ne dites pas « Do you want a drink ? » mais « Would you like a drink ? ». Ne répondez pas « Yes » tout court à une offre : dites « Yes, please ». Après « would like », on emploie « to » et le verbe : « I would like to go to Saint-Louis », mais « Would you like some tea ? » suit un nom.",
+            "tableau": {
+              "titre": "Formules de politesse",
+              "headers": [
+                "Situation",
+                "Formule",
+                "Réponse possible"
+              ],
+              "rows": [
+                [
+                  "Offrir à boire",
+                  "Would you like some tea ?",
+                  "Yes, please. / No, thank you."
+                ],
+                [
+                  "Demander un objet",
+                  "Could you pass the salt, please ?",
+                  "Of course. Here you are."
+                ],
+                [
+                  "Demander la permission",
+                  "May I come in ?",
+                  "Yes, of course. Please do."
+                ],
+                [
+                  "Remercier",
+                  "Thank you very much.",
+                  "You’re welcome. / No problem."
+                ],
+                [
+                  "S’excuser",
+                  "I’m sorry I’m late.",
+                  "That’s all right. / Never mind."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Remercier et s’excuser",
+            "contenu": [
+              "Pour remercier : « Thank you », « Thanks a lot », « Thank you so much ». Pour répondre : « You’re welcome », « Not at all », « My pleasure ». Pour s’excuser : « Sorry », « I’m sorry », « Excuse me » (pour attirer l’attention ou passer devant quelqu’un), « I apologize » (très soutenu). On répond : « That’s all right », « It doesn’t matter », « Never mind »."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Mener une conversation à la maison",
+        "introduction": [
+          "Pour finir, on assemble les formules dans un dialogue. Un dialogue d’accueil suit toujours le même schéma : salutation, invitation à entrer, offre, remerciement, conversation, départ."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un dialogue d’accueil",
+            "contenu": [
+              "Voici un dialogue modèle : « Host : Good afternoon, Mr Ba ! Welcome ! Please come in. — Guest : Thank you very much. — Host : Have a seat. Would you like some cold water or some bissap ? — Guest : Some water, please. — Host : Here you are. — Guest : Thank you. That’s very kind of you. » Chaque réplique est courte, polie et claire."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les phrases de départ",
+            "contenu": [
+              "Pour prendre congé : « I have to go now », « It was very nice to meet you », « Thank you for your hospitality », « Say hello to your parents ». Pour souhaiter bon voyage : « Have a safe trip ! » ; pour répondre : « Same to you ! » La conversation s’achève toujours par une formule de remerciement."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Écrire un court dialogue",
+            "contenu": [
+              "Pour rédiger un dialogue à l’écrit, on indique le nom du locuteur suivi de deux points, on emploie des phrases courtes, on varie les formules (would you like, could you, may I) et on utilise les mots de politesse. On vérifie les contractions (I’m, you’re, don’t) et la ponctuation."
+            ],
+            "methode": {
+              "titre": "Rédiger un dialogue poli",
+              "etapes": [
+                "Choisir la situation (arrivée d’un invité, demande d’un service) et les deux personnages.",
+                "Commencer par une salutation et une invitation à entrer ou à s’asseoir.",
+                "Faire une offre avec Would you like… ? et une réponse avec Yes, please ou No, thank you.",
+                "Ajouter une demande avec Could you… ? ou May I… ? et une réponse polie.",
+                "Terminer par un remerciement et une formule de départ."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dialogue d’accueil",
+        "enonce": "Complétez le dialogue. Host : « Welcome ! ... in ! » Guest : « ... very much. » Host : « ... you like some tea ? » Guest : « Yes, ... »",
+        "corrige_etapes": [
+          "Host : « Welcome ! Please come in ! » Guest : « Thank you very much. »",
+          "Host : « Would you like some tea ? » Guest : « Yes, please. » La formule « Would you like… ? » est la formule polie pour offrir.",
+          "On vérifie la présence de please et de thank you, qui rendent le dialogue poli."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire familial",
+        "enonce": "Traduisez en anglais : a) ma tante ; b) mon neveu ; c) ma cousine ; d) mes grands-parents ; e) mon beau-père.",
+        "corrige_etapes": [
+          "a) my aunt ; b) my nephew ; c) my cousin (le mot est le même au féminin) ; d) my grandparents.",
+          "e) my father-in-law. Les mots « grandparents » et « parents-in-law » s’emploient au pluriel pour les deux personnes.",
+          "Le possessif « my » reste le même pour le masculin et le féminin."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Adverbes de fréquence",
+        "enonce": "Placez l’adverbe au bon endroit. a) I sweep the courtyard. (always) b) She is late. (never) c) We cook rice and fish. (sometimes) d) He helps his mother. (often)",
+        "corrige_etapes": [
+          "a) I always sweep the courtyard : l’adverbe se place avant le verbe principal. b) She is never late : l’adverbe se place après le verbe be.",
+          "c) We sometimes cook rice and fish. d) He often helps his mother. L’adverbe précède le verbe conjugué.",
+          "Règle : avant le verbe, mais après be."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Choisir la bonne formule",
+        "enonce": "Choisissez la formule la plus polie. a) Do you want a drink ? / Would you like a drink ? b) Give me the salt. / Could you pass the salt, please ? c) Yes. / Yes, please. d) No. / No, thank you, I’m fine.",
+        "corrige_etapes": [
+          "a) Would you like a drink ? « Would you like » est la formule polie pour offrir. b) Could you pass the salt, please ? Le modal could adoucit la demande.",
+          "c) Yes, please. d) No, thank you, I’m fine. Ajouter please et thank you rend la réponse polie.",
+          "On évite les phrases à l’impératif sans formule de politesse avec un invité ou un adulte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire sa maison",
+        "enonce": "Écrivez quatre phrases pour décrire la maison de votre grand-mère à Kaolack : pièces, objets et place de chaque élément avec there is / there are et une préposition.",
+        "corrige_etapes": [
+          "Proposition : « There is a big courtyard in front of the house. There are three bedrooms and a living room. There is a mango tree next to the kitchen. The table is under the window. »",
+          "On emploie « there is » devant un nom singulier et « there are » devant un pluriel. Les prépositions (in front of, next to, under) situent chaque élément.",
+          "On vérifie l’accord et l’orthographe des pièces (courtyard, bedroom, living room, kitchen)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un dialogue",
+        "enonce": "Sujet : le directeur de l’école de Ziguinchor, M. Sané, rend visite à la famille de votre ami Moussa. Rédigez un dialogue d’une douzaine de répliques entre le père de Moussa et M. Sané. Il doit contenir : un accueil, une offre avec Would you like, un service demandé avec Could you ou May I, un remerciement et une excuse.",
+        "corrige_etapes": [
+          "Proposition : « Mr Ndiaye : Good evening, Mr Sané ! Welcome ! Please come in and have a seat. — Mr Sané : Thank you very much. — Mr Ndiaye : Would you like some cold water or some bissap ? — Mr Sané : Some water, please. That’s very kind of you. — Mr Ndiaye : Here you are. — Mr Sané : May I open the window, please ? It’s very hot. — Mr Ndiaye : Of course. — Mr Sané : I’m sorry I’m late. — Mr Ndiaye : That’s all right. Thank you for your visit. »",
+          "Formules présentes : accueil (Welcome, Please come in), offre (Would you like), demande (May I), remerciement (Thank you), excuse (I’m sorry, That’s all right).",
+          "Tout dialogue poli, cohérent et correctement ponctué qui contient ces cinq éléments est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Comment proposer poliment à boire à un invité ?",
+        "options": [
+          "Drink this !",
+          "Would you like something to drink ?",
+          "You must drink.",
+          "What do you want ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Would you like… ? » est la formule polie par excellence."
+      },
+      {
+        "question": "Que signifie « Have a seat » ?",
+        "options": [
+          "Sortez",
+          "Asseyez-vous",
+          "Fermez la porte",
+          "À bientôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Have a seat = asseyez-vous."
+      },
+      {
+        "question": "Comment répondre à « Thank you very much ! » ?",
+        "options": [
+          "You’re welcome",
+          "Goodbye",
+          "I don’t know",
+          "Yes, please"
+        ],
+        "correctIndex": 0,
+        "explanation": "You’re welcome = je vous en prie."
+      },
+      {
+        "question": "Que signifie « sweeping the courtyard » ?",
+        "options": [
+          "Balayer la cour",
+          "Faire la cuisine",
+          "Dormir",
+          "Lire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sweep = balayer ; courtyard = cour."
+      },
+      {
+        "question": "Où place-t-on « always » ?",
+        "options": [
+          "Avant le verbe principal",
+          "Après le verbe principal",
+          "À la fin de la phrase",
+          "Au début de tous les mots"
+        ],
+        "correctIndex": 0,
+        "explanation": "I always sweep the courtyard."
+      },
+      {
+        "question": "Quelle formule est très polie pour demander la permission ?",
+        "options": [
+          "Can I ?",
+          "May I ?",
+          "Do I ?",
+          "Must I ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "« May I… ? » est très poli."
+      },
+      {
+        "question": "Comment dit-on « neveu » ?",
+        "options": [
+          "nephew",
+          "niece",
+          "cousin",
+          "uncle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nephew = neveu."
+      },
+      {
+        "question": "Que répondre à « I’m sorry I’m late » ?",
+        "options": [
+          "That’s all right",
+          "You’re welcome",
+          "Goodbye",
+          "Yes, please"
+        ],
+        "correctIndex": 0,
+        "explanation": "« That’s all right » répond à une excuse."
+      },
+      {
+        "question": "« Help yourself ! » signifie :",
+        "options": [
+          "Servez-vous !",
+          "Aidez-moi !",
+          "Partez !",
+          "Taisez-vous !"
+        ],
+        "correctIndex": 0,
+        "explanation": "Help yourself = servez-vous."
+      },
+      {
+        "question": "Que dit-on pour refuser poliment une offre ?",
+        "options": [
+          "No.",
+          "No, thank you, I’m fine.",
+          "Never.",
+          "You can’t."
+        ],
+        "correctIndex": 1,
+        "explanation": "No, thank you, I’m fine."
+      },
+      {
+        "question": "Comment forme-t-on le pluriel d’une famille ?",
+        "options": [
+          "The Ndiayes",
+          "The Ndiaye’s",
+          "The Ndiayes’s",
+          "The Ndiayies"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un -s sans apostrophe : the Ndiayes."
+      }
+    ],
+    "fiche_memo": [
+      "Famille : grandfather, grandmother, uncle, aunt, cousin, nephew, niece.",
+      "Would you like… ? pour offrir ; Yes, please / No, thank you pour répondre.",
+      "Demande poliment : can (familier), could (poli), may (très poli).",
+      "You’re welcome ; Excuse me ; I’m sorry ; That’s all right.",
+      "Adverbe de fréquence : avant le verbe, après be (always, usually, often, sometimes, never).",
+      "There is + singulier ; there are + pluriel pour décrire une maison."
+    ],
+    "lexique": [
+      {
+        "terme": "Household chores",
+        "definition": "Tâches ménagères."
+      },
+      {
+        "terme": "Guest",
+        "definition": "Invité(e)."
+      },
+      {
+        "terme": "Host",
+        "definition": "Hôte, celui qui reçoit."
+      },
+      {
+        "terme": "Hospitality",
+        "definition": "Hospitalité (teranga)."
+      },
+      {
+        "terme": "Courtyard",
+        "definition": "Cour intérieure d’une maison."
+      },
+      {
+        "terme": "Help yourself",
+        "definition": "Servez-vous."
+      },
+      {
+        "terme": "Never mind",
+        "definition": "Ce n’est pas grave."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment offrir poliment une boisson ?",
+        "back": "Would you like some water ?"
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment demander poliment un objet ?",
+        "back": "Could you pass the salt, please ?"
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où place-t-on les adverbes de fréquence ?",
+        "back": "Avant le verbe principal, après be."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie nephew ?",
+        "back": "Neveu (niece = nièce)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que répond-on à Thank you ?",
+        "back": "You’re welcome / No problem / My pleasure."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment refuser une offre poliment ?",
+        "back": "No, thank you, I’m fine."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Moi, ma famille et mon foyer",
+    "resume_court": "Parler de la famille élargie et des tâches ménagères, décrire sa maison, accueillir et recevoir un invité avec la politesse (Would you like…? Help yourself), demander poliment avec could / can / may, remercier, s’excuser et répondre aux remerciements.",
+    "schemas": [
+      {
+        "id": "4e-ang-03-family-tree",
+        "titre": "La famille élargie et les formules d’accueil",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de la famille élargie en anglais : grandparents, parents, uncle et aunt, moi, brother, sister et cousins\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">The extended family</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"34\" rx=\"7\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">grandparents</text>\n  <line x1=\"360\" y1=\"74\" x2=\"360\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"130\" y1=\"92\" x2=\"590\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"130\" y1=\"92\" x2=\"130\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"92\" x2=\"360\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"590\" y1=\"92\" x2=\"590\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"130\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">uncle / aunt</text>\n  <rect x=\"280\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">father / mother</text>\n  <rect x=\"510\" y=\"112\" width=\"160\" height=\"34\" rx=\"7\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">uncle / aunt</text>\n  <line x1=\"130\" y1=\"146\" x2=\"130\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"146\" x2=\"360\" y2=\"168\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"168\" x2=\"460\" y2=\"168\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"168\" x2=\"260\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"460\" y1=\"168\" x2=\"460\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"590\" y1=\"146\" x2=\"590\" y2=\"186\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"130\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">cousins</text>\n  <rect x=\"190\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"260\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">me</text>\n  <rect x=\"390\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">brother / sister</text>\n  <rect x=\"520\" y=\"186\" width=\"140\" height=\"34\" rx=\"7\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">cousins</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nephew = neveu ; niece = nièce ; in-laws = belle-famille</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Would you like some water ?  Yes, please.  No, thank you, I’m fine.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les grands-parents, les oncles, les tantes et les cousins forment la famille élargie."
+          },
+          {
+            "num": 2,
+            "label": "Cousin est invariable : c’est le même mot pour un garçon et pour une fille."
+          },
+          {
+            "num": 3,
+            "label": "Pour offrir, on emploie Would you like… ? ; pour répondre : Yes, please ou No, thank you."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-04-city-problems",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 4,
+    "titre_chapitre": "La vie en ville : les problèmes urbains (City problems)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Nommer les principaux problèmes d’une grande ville.",
+      "Employer too many, too much et (not) enough avec le bon type de nom.",
+      "Distinguer noms dénombrables et indénombrables.",
+      "Proposer des solutions avec should, could et let’s."
+    ],
+    "prerequis": [
+      "Les noms dénombrables et indénombrables (cinquième).",
+      "There is / there are et les quantifieurs some, any, a lot of.",
+      "Le modal can et les verbes à l’infinitif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « There are ... cars in the city centre. »",
+        "options": [
+          "too much",
+          "too many",
+          "enough many",
+          "much"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Cars » est dénombrable pluriel : too many."
+      },
+      {
+        "question": "Complete: « There is ... noise near the highway. »",
+        "options": [
+          "too many",
+          "too much",
+          "many",
+          "a few"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Noise » est indénombrable : too much."
+      },
+      {
+        "question": "What does « traffic jam » mean ?",
+        "options": [
+          "confiture",
+          "embouteillage",
+          "feu vert",
+          "trottoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Traffic jam = embouteillage."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes de la ville",
+        "introduction": [
+          "Dakar, Pikine, Thiès ou Touba grandissent très vite. Chaque année, des milliers de personnes quittent les villages pour s’y installer, et les villes doivent faire face à des difficultés nouvelles : circulation, bruit, pollution, déchets, chômage.",
+          "Cette leçon enseigne à nommer ces problèmes en anglais, à exprimer l’excès ou le manque avec « too many », « too much » et « enough », et à proposer des solutions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le vocabulaire des problèmes urbains",
+            "contenu": [
+              "Les principaux problèmes sont : **traffic jams** (embouteillages), **air pollution** et **noise pollution** (pollution de l’air et sonore), **overcrowding** (surpeuplement), **rubbish** ou **waste** (ordures, déchets), **unemployment** (chômage), **high rents** (loyers élevés), **crime** (délinquance), **flooding** (inondations pendant l’hivernage), **lack of water** (manque d’eau).",
+              "Pour décrire la situation : « In big cities like Dakar, people often face traffic jams and air pollution. » On emploie le present simple pour une généralité et le present continuous pour une évolution : « Cities are growing very fast. »"
+            ],
+            "tableau": {
+              "titre": "Problèmes urbains",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "traffic jam",
+                  "embouteillage",
+                  "There are traffic jams at rush hour."
+                ],
+                [
+                  "overcrowding",
+                  "surpeuplement",
+                  "Overcrowding is a problem in Pikine."
+                ],
+                [
+                  "rubbish / waste",
+                  "déchets, ordures",
+                  "There is rubbish in the streets."
+                ],
+                [
+                  "unemployment",
+                  "chômage",
+                  "Unemployment is high among young people."
+                ],
+                [
+                  "flooding",
+                  "inondations",
+                  "Flooding is a problem in the rainy season."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les noms dénombrables et indénombrables",
+            "contenu": [
+              "Un nom **dénombrable** se compte (one car, two cars) et a un pluriel : cars, buses, people, houses. Un nom **indénombrable** ne se compte pas et n’a pas de pluriel : traffic, noise, pollution, rubbish, water, rice, information, advice. On ne dit jamais *a traffic ou *two rubbishes.",
+              "Pour compter un nom indénombrable, on emploie une unité : a bag of rice, a glass of water, a piece of advice. Attention : « people » est dénombrable pluriel (« many people »), alors que « traffic » est indénombrable (« much traffic »)."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Parler de la ville au présent",
+            "contenu": [
+              "Pour décrire un lieu, on emploie « there is / there are » : « There is too much noise in the market, and there are not enough parks for children. » On peut comparer le village et la ville avec « but » : « The village is quiet, but the city is noisy. » Pour donner son avis, on ajoute « I think » ou « In my opinion » : « In my opinion, there are too many cars in Dakar. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-04-quantifiers"
+        ]
+      },
+      {
+        "titre": "Exprimer l’excès et le manque",
+        "introduction": [
+          "L’anglais possède trois expressions pour l’excès et le manque. Le choix dépend de la nature du nom qui suit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Too many et too much",
+            "contenu": [
+              "**Too many** s’emploie devant un nom dénombrable pluriel : « There are too many cars in the city centre. » **Too much** s’emploie devant un nom indénombrable : « There is too much traffic », « There is too much noise ». Les deux expriment un excès jugé négatif.",
+              "On peut aussi employer « too » devant un adjectif : « The streets are too narrow », « The bus is too crowded. » Ne confondez pas « too much » (excès) avec « very much » (beaucoup) : « I like Dakar very much » (et non *too much, qui signifierait trop)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Enough et not enough",
+            "contenu": [
+              "**Enough** signifie « assez de » et se place **avant** un nom : « There are enough buses » ; après un adjectif, il se place **après** : « The road is wide enough. » **Not enough** exprime le manque : « There aren’t enough parks for children », « There isn’t enough water. »",
+              "Pour comparer les deux : « too many cars » (trop de voitures) et « not enough buses » (pas assez de bus). Les deux phrases décrivent un déséquilibre, l’une par excès, l’autre par manque."
+            ],
+            "attention": "Méthode et pièges fréquents : « traffic », « pollution », « noise » et « rubbish » sont indénombrables : on dit « too much traffic » et jamais *too many traffics. Autre piège : « people » est un pluriel sans « s » (« too many people ») et « information » est indénombrable (« too much information »). Enfin, « enough » se place avant le nom mais après l’adjectif."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Choisir la bonne expression",
+            "contenu": [
+              "On se pose deux questions : y a-t-il un excès ou un manque ? Le nom est-il dénombrable ? Si le nom est dénombrable pluriel : « too many » ou « not enough ». S’il est indénombrable : « too much » ou « not enough ». On vérifie ensuite l’accord du verbe : « There is too much rubbish », « There are too many cars »."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compléter avec too many, too much ou not enough",
+                "enonce": "Complétez : « 1) There are ... buses at rush hour. (pas assez) 2) There is ... noise near the market. (excès) 3) There are ... street lamps. (excès) »",
+                "etapes": [
+                  "La phrase 1 exprime un manque et le nom « buses » est dénombrable pluriel : « not enough ».",
+                  "La phrase 2 exprime un excès devant le nom indénombrable « noise » : « too much ». La phrase 3 exprime un excès devant le dénombrable « lamps » : « too many »."
+                ],
+                "conclusion": "1) not enough ; 2) too much ; 3) too many."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Proposer des solutions",
+        "introduction": [
+          "Décrire un problème ne suffit pas : en anglais comme en français, on termine un texte sur la ville en proposant des solutions concrètes avec des modaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Should, could et let’s",
+            "contenu": [
+              "Pour donner un conseil ou une solution, on emploie **should** (il faudrait) : « We should plant more trees. » Pour une possibilité, on emploie **could** : « The city could build more parks. » Pour une proposition à plusieurs, on emploie « Let’s » : « Let’s recycle plastic bottles ! » Après un modal, le verbe reste à l’infinitif sans « to » et sans « s » : « She should use public transport. »",
+              "Pour la négation, on emploie « shouldn’t » : « We shouldn’t throw rubbish in the street. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Des solutions concrètes",
+            "contenu": [
+              "Parmi les solutions possibles : use public transport (the TER, the BRT, buses), recycle plastic waste, plant more trees, build wider roads and new parks, create jobs for young people, clean the drains before the rainy season, collect rubbish every day. Pour relier le problème à la solution : « There is too much traffic, so we should use public transport. »"
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Rédiger un court paragraphe",
+            "contenu": [
+              "Un paragraphe sur la ville suit un plan simple : une phrase pour présenter la ville, deux ou trois phrases pour décrire les problèmes avec too many / too much / not enough, deux phrases pour proposer des solutions avec should, une phrase de conclusion. Les mots de liaison sont : and, but, so, because, however."
+            ],
+            "methode": {
+              "titre": "Rédiger un paragraphe sur les problèmes de la ville",
+              "etapes": [
+                "Présenter la ville : Dakar is a big city with many inhabitants.",
+                "Décrire deux ou trois problèmes avec too many, too much, not enough.",
+                "Donner deux solutions avec should ou could.",
+                "Conclure avec so ou I think que.",
+                "Relire en vérifiant dénombrable ou indénombrable et l’accord du verbe."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Too much ou too many ?",
+        "enonce": "Complétez avec too much ou too many. a) ... pollution. b) ... people. c) ... plastic bags. d) ... traffic. e) ... rubbish. f) ... cars.",
+        "corrige_etapes": [
+          "a) too much (pollution est indénombrable). b) too many (people est un pluriel dénombrable). c) too many (bags est dénombrable).",
+          "d) too much (traffic est indénombrable). e) too much (rubbish est indénombrable). f) too many (cars est dénombrable).",
+          "On repère d’abord si le nom se compte : si on peut dire « two ... », le nom est dénombrable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Not enough",
+        "enonce": "Exprimez le manque avec not enough. a) Il n’y a pas assez de poubelles dans cette rue. b) Il n’y a pas assez d’eau. c) Il n’y a pas assez de parcs pour les enfants.",
+        "corrige_etapes": [
+          "a) There are not enough rubbish bins in this street. b) There isn’t enough water.",
+          "c) There aren’t enough parks for the children. On emploie « are » avec un pluriel et « is » avec un indénombrable.",
+          "« Enough » se place avant le nom ; la négation se fait avec not ou n’t."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Proposer des solutions",
+        "enonce": "Proposez deux solutions avec should et une solution avec Let’s contre la pollution à Dakar.",
+        "corrige_etapes": [
+          "« We should use public transport like the TER and the BRT. We should plant more trees along the streets. »",
+          "« Let’s recycle plastic bottles ! » La structure « Let’s + infinitif » propose une action à plusieurs.",
+          "Après should et let’s, le verbe est à l’infinitif sans « to » ni « s »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : a) There are too much cars in the city. b) There is too many noise. c) We have not enough water. d) The street is enough wide. e) There are too many traffics.",
+        "corrige_etapes": [
+          "a) There are too many cars : « cars » est dénombrable. b) There is too much noise : « noise » est indénombrable.",
+          "c) We don’t have enough water. d) The street is wide enough : « enough » se place après l’adjectif.",
+          "e) There is too much traffic : « traffic » est indénombrable et n’a pas de pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Traduire",
+        "enonce": "Traduisez en anglais : a) Il y a trop de circulation dans le centre de Dakar. b) Les rues sont trop étroites. c) Il faudrait construire plus de parcs. d) Il n’y a pas assez d’emplois pour les jeunes.",
+        "corrige_etapes": [
+          "a) There is too much traffic in the centre of Dakar. b) The streets are too narrow.",
+          "c) We should build more parks. d) There aren’t enough jobs for young people.",
+          "On vérifie « too much » devant traffic, « too » devant un adjectif et « should » suivi d’un infinitif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un paragraphe sur la ville",
+        "enonce": "Sujet : vous écrivez à un correspondant pour décrire les problèmes de la ville où vous vivez (Dakar, Pikine, Thiès ou une autre). Rédigez un paragraphe d’une dizaine de lignes : deux problèmes avec too many / too much, un manque avec not enough, deux solutions avec should.",
+        "corrige_etapes": [
+          "Proposition : « I live in Dakar. It is a big and exciting city, but it has many problems. There are too many cars in the streets, so there are traffic jams every morning. There is too much noise near the market and there is too much rubbish in some districts. There aren’t enough parks for children. We should use public transport like the TER and the BRT. We should also recycle plastic waste and plant more trees. I think life in Dakar could be better. »",
+          "Contrôle : too many cars (dénombrable), too much noise et rubbish (indénombrables), not enough parks, deux phrases avec should, mots de liaison (but, so, also).",
+          "Tout paragraphe qui respecte ces consignes et la grammaire des quantifieurs est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « There are ... cars in the city centre. »",
+        "options": [
+          "too much",
+          "too many",
+          "enough many",
+          "much"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cars est dénombrable pluriel."
+      },
+      {
+        "question": "Complétez : « There is ... noise near the highway. »",
+        "options": [
+          "too many",
+          "too much",
+          "many",
+          "a few"
+        ],
+        "correctIndex": 1,
+        "explanation": "Noise est indénombrable."
+      },
+      {
+        "question": "Que signifie « traffic jam » ?",
+        "options": [
+          "Confiture",
+          "Embouteillage",
+          "Feu vert",
+          "Trottoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Traffic jam = embouteillage."
+      },
+      {
+        "question": "Complétez : « There are ... green spaces for children. » (pas assez)",
+        "options": [
+          "not enough",
+          "too much",
+          "too many",
+          "a lot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Not enough = pas assez de."
+      },
+      {
+        "question": "Quel nom est indénombrable ?",
+        "options": [
+          "car",
+          "traffic",
+          "bus",
+          "house"
+        ],
+        "correctIndex": 1,
+        "explanation": "Traffic n’a pas de pluriel."
+      },
+      {
+        "question": "Complétez : « The road is wide ... »",
+        "options": [
+          "enough",
+          "too",
+          "much",
+          "many"
+        ],
+        "correctIndex": 0,
+        "explanation": "Enough se place après l’adjectif."
+      },
+      {
+        "question": "Que signifie « overcrowding » ?",
+        "options": [
+          "Surpeuplement",
+          "Chômage",
+          "Pollution",
+          "Inondation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Overcrowding = surpeuplement."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "We should to plant trees.",
+          "We should plant trees.",
+          "We should planting trees.",
+          "We shoulds plant trees."
+        ],
+        "correctIndex": 1,
+        "explanation": "Should + infinitif sans to."
+      },
+      {
+        "question": "« Let’s recycle plastic bottles ! » est :",
+        "options": [
+          "une proposition",
+          "une question",
+          "un refus",
+          "une description"
+        ],
+        "correctIndex": 0,
+        "explanation": "Let’s propose une action à plusieurs."
+      },
+      {
+        "question": "Complétez : « There ... too many people in the market. »",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "People est un pluriel : there are."
+      },
+      {
+        "question": "Que signifie « unemployment » ?",
+        "options": [
+          "Chômage",
+          "Emploi",
+          "Travail",
+          "École"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unemployment = chômage."
+      }
+    ],
+    "fiche_memo": [
+      "Too many + nom dénombrable pluriel ; too much + nom indénombrable.",
+      "Not enough + nom (dénombrable ou non) ; adjectif + enough.",
+      "Traffic, noise, pollution, rubbish, water, information : indénombrables, pas de s.",
+      "People est un pluriel sans s : too many people.",
+      "Should / could / let’s + infinitif sans to pour proposer des solutions.",
+      "Vocabulaire : traffic jam, overcrowding, unemployment, flooding, rubbish."
+    ],
+    "lexique": [
+      {
+        "terme": "Overcrowding",
+        "definition": "Surpeuplement."
+      },
+      {
+        "terme": "Rubbish",
+        "definition": "Déchets, ordures."
+      },
+      {
+        "terme": "Unemployment",
+        "definition": "Chômage."
+      },
+      {
+        "terme": "Noise pollution",
+        "definition": "Pollution sonore."
+      },
+      {
+        "terme": "Public transport",
+        "definition": "Transports en commun."
+      },
+      {
+        "terme": "Recycle",
+        "definition": "Recycler."
+      },
+      {
+        "terme": "Uncountable noun",
+        "definition": "Nom indénombrable : on ne peut pas le compter (water, rice)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Too many ou too much ?",
+        "back": "Too many + dénombrable pluriel ; too much + indénombrable."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment dire « pas assez de bus » ?",
+        "back": "Not enough buses."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où place-t-on enough avec un adjectif ?",
+        "back": "Après l’adjectif : wide enough."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un nom indénombrable ?",
+        "back": "Un nom qui ne se compte pas et n’a pas de pluriel : traffic, noise."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment proposer une solution ?",
+        "back": "We should + infinitif ; Let’s + infinitif."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie overcrowding ?",
+        "back": "Le surpeuplement d’un lieu."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La ville et le village",
+    "resume_court": "Décrire les problèmes des grandes villes (traffic jams, pollution, overcrowding, noise, rubbish, unemployment), exprimer l’excès ou le manque avec too many, too much, (not) enough, distinguer les noms dénombrables et indénombrables et proposer des solutions avec should et we could.",
+    "schemas": [
+      {
+        "id": "4e-ang-04-quantifiers",
+        "titre": "Choisir too many, too much ou not enough",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Choisir entre too many, too much et not enough : si le nom est dénombrable pluriel on emploie too many, s'il est indénombrable on emploie too much, pour un manque on emploie not enough\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Too many, too much or not enough ?</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">Is there an excess or a lack ?</text>\n  <line x1=\"300\" y1=\"80\" x2=\"170\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"420\" y1=\"80\" x2=\"560\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"215\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">excess</text>\n  <text x=\"520\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">lack</text>\n  <rect x=\"60\" y=\"120\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"170\" y=\"145\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Is the noun countable ?</text>\n  <line x1=\"120\" y1=\"160\" x2=\"90\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"220\" y1=\"160\" x2=\"250\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"78\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">yes</text>\n  <text x=\"262\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">no</text>\n  <rect x=\"20\" y=\"196\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"105\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">too many</text>\n  <text x=\"105\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cars, people, buses</text>\n  <text x=\"105\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">too many cars</text>\n  <rect x=\"200\" y=\"196\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"285\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">too much</text>\n  <text x=\"285\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noise, traffic, rubbish</text>\n  <text x=\"285\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">too much noise</text>\n  <rect x=\"440\" y=\"120\" width=\"240\" height=\"140\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#3B82F6\">not enough</text>\n  <text x=\"560\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ countable plural :</text>\n  <text x=\"560\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">not enough buses</text>\n  <text x=\"560\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ uncountable :</text>\n  <text x=\"560\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">not enough water</text>\n  <text x=\"560\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">enough = assez de</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">Traffic, noise, pollution and rubbish are uncountable : never *too many traffics</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pour un excès devant un nom dénombrable pluriel : too many."
+          },
+          {
+            "num": 2,
+            "label": "Pour un excès devant un nom indénombrable : too much."
+          },
+          {
+            "num": 3,
+            "label": "Pour un manque : not enough, avec les deux types de noms."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-fr-01-nouvelle-fantastique",
     "niveau": "4eme",
     "serie": "Tronc Commun",

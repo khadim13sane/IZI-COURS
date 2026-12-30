@@ -1,0 +1,510 @@
+{
+  "id": "4eme-ang-04-city-problems",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La vie en ville : les problèmes urbains (City problems)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Nommer les principaux problèmes d’une grande ville.",
+    "Employer too many, too much et (not) enough avec le bon type de nom.",
+    "Distinguer noms dénombrables et indénombrables.",
+    "Proposer des solutions avec should, could et let’s."
+  ],
+  "prerequis": [
+    "Les noms dénombrables et indénombrables (cinquième).",
+    "There is / there are et les quantifieurs some, any, a lot of.",
+    "Le modal can et les verbes à l’infinitif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « There are ... cars in the city centre. »",
+      "options": [
+        "too much",
+        "too many",
+        "enough many",
+        "much"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Cars » est dénombrable pluriel : too many."
+    },
+    {
+      "question": "Complete: « There is ... noise near the highway. »",
+      "options": [
+        "too many",
+        "too much",
+        "many",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Noise » est indénombrable : too much."
+    },
+    {
+      "question": "What does « traffic jam » mean ?",
+      "options": [
+        "confiture",
+        "embouteillage",
+        "feu vert",
+        "trottoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traffic jam = embouteillage."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes de la ville",
+      "introduction": [
+        "Dakar, Pikine, Thiès ou Touba grandissent très vite. Chaque année, des milliers de personnes quittent les villages pour s’y installer, et les villes doivent faire face à des difficultés nouvelles : circulation, bruit, pollution, déchets, chômage.",
+        "Cette leçon enseigne à nommer ces problèmes en anglais, à exprimer l’excès ou le manque avec « too many », « too much » et « enough », et à proposer des solutions."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le vocabulaire des problèmes urbains",
+          "contenu": [
+            "Les principaux problèmes sont : **traffic jams** (embouteillages), **air pollution** et **noise pollution** (pollution de l’air et sonore), **overcrowding** (surpeuplement), **rubbish** ou **waste** (ordures, déchets), **unemployment** (chômage), **high rents** (loyers élevés), **crime** (délinquance), **flooding** (inondations pendant l’hivernage), **lack of water** (manque d’eau).",
+            "Pour décrire la situation : « In big cities like Dakar, people often face traffic jams and air pollution. » On emploie le present simple pour une généralité et le present continuous pour une évolution : « Cities are growing very fast. »"
+          ],
+          "tableau": {
+            "titre": "Problèmes urbains",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "traffic jam",
+                "embouteillage",
+                "There are traffic jams at rush hour."
+              ],
+              [
+                "overcrowding",
+                "surpeuplement",
+                "Overcrowding is a problem in Pikine."
+              ],
+              [
+                "rubbish / waste",
+                "déchets, ordures",
+                "There is rubbish in the streets."
+              ],
+              [
+                "unemployment",
+                "chômage",
+                "Unemployment is high among young people."
+              ],
+              [
+                "flooding",
+                "inondations",
+                "Flooding is a problem in the rainy season."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les noms dénombrables et indénombrables",
+          "contenu": [
+            "Un nom **dénombrable** se compte (one car, two cars) et a un pluriel : cars, buses, people, houses. Un nom **indénombrable** ne se compte pas et n’a pas de pluriel : traffic, noise, pollution, rubbish, water, rice, information, advice. On ne dit jamais *a traffic ou *two rubbishes.",
+            "Pour compter un nom indénombrable, on emploie une unité : a bag of rice, a glass of water, a piece of advice. Attention : « people » est dénombrable pluriel (« many people »), alors que « traffic » est indénombrable (« much traffic »)."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Parler de la ville au présent",
+          "contenu": [
+            "Pour décrire un lieu, on emploie « there is / there are » : « There is too much noise in the market, and there are not enough parks for children. » On peut comparer le village et la ville avec « but » : « The village is quiet, but the city is noisy. » Pour donner son avis, on ajoute « I think » ou « In my opinion » : « In my opinion, there are too many cars in Dakar. »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-04-quantifiers"
+      ]
+    },
+    {
+      "titre": "Exprimer l’excès et le manque",
+      "introduction": [
+        "L’anglais possède trois expressions pour l’excès et le manque. Le choix dépend de la nature du nom qui suit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Too many et too much",
+          "contenu": [
+            "**Too many** s’emploie devant un nom dénombrable pluriel : « There are too many cars in the city centre. » **Too much** s’emploie devant un nom indénombrable : « There is too much traffic », « There is too much noise ». Les deux expriment un excès jugé négatif.",
+            "On peut aussi employer « too » devant un adjectif : « The streets are too narrow », « The bus is too crowded. » Ne confondez pas « too much » (excès) avec « very much » (beaucoup) : « I like Dakar very much » (et non *too much, qui signifierait trop)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Enough et not enough",
+          "contenu": [
+            "**Enough** signifie « assez de » et se place **avant** un nom : « There are enough buses » ; après un adjectif, il se place **après** : « The road is wide enough. » **Not enough** exprime le manque : « There aren’t enough parks for children », « There isn’t enough water. »",
+            "Pour comparer les deux : « too many cars » (trop de voitures) et « not enough buses » (pas assez de bus). Les deux phrases décrivent un déséquilibre, l’une par excès, l’autre par manque."
+          ],
+          "attention": "Méthode et pièges fréquents : « traffic », « pollution », « noise » et « rubbish » sont indénombrables : on dit « too much traffic » et jamais *too many traffics. Autre piège : « people » est un pluriel sans « s » (« too many people ») et « information » est indénombrable (« too much information »). Enfin, « enough » se place avant le nom mais après l’adjectif."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Choisir la bonne expression",
+          "contenu": [
+            "On se pose deux questions : y a-t-il un excès ou un manque ? Le nom est-il dénombrable ? Si le nom est dénombrable pluriel : « too many » ou « not enough ». S’il est indénombrable : « too much » ou « not enough ». On vérifie ensuite l’accord du verbe : « There is too much rubbish », « There are too many cars »."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compléter avec too many, too much ou not enough",
+              "enonce": "Complétez : « 1) There are ... buses at rush hour. (pas assez) 2) There is ... noise near the market. (excès) 3) There are ... street lamps. (excès) »",
+              "etapes": [
+                "La phrase 1 exprime un manque et le nom « buses » est dénombrable pluriel : « not enough ».",
+                "La phrase 2 exprime un excès devant le nom indénombrable « noise » : « too much ». La phrase 3 exprime un excès devant le dénombrable « lamps » : « too many »."
+              ],
+              "conclusion": "1) not enough ; 2) too much ; 3) too many."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Proposer des solutions",
+      "introduction": [
+        "Décrire un problème ne suffit pas : en anglais comme en français, on termine un texte sur la ville en proposant des solutions concrètes avec des modaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Should, could et let’s",
+          "contenu": [
+            "Pour donner un conseil ou une solution, on emploie **should** (il faudrait) : « We should plant more trees. » Pour une possibilité, on emploie **could** : « The city could build more parks. » Pour une proposition à plusieurs, on emploie « Let’s » : « Let’s recycle plastic bottles ! » Après un modal, le verbe reste à l’infinitif sans « to » et sans « s » : « She should use public transport. »",
+            "Pour la négation, on emploie « shouldn’t » : « We shouldn’t throw rubbish in the street. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Des solutions concrètes",
+          "contenu": [
+            "Parmi les solutions possibles : use public transport (the TER, the BRT, buses), recycle plastic waste, plant more trees, build wider roads and new parks, create jobs for young people, clean the drains before the rainy season, collect rubbish every day. Pour relier le problème à la solution : « There is too much traffic, so we should use public transport. »"
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Rédiger un court paragraphe",
+          "contenu": [
+            "Un paragraphe sur la ville suit un plan simple : une phrase pour présenter la ville, deux ou trois phrases pour décrire les problèmes avec too many / too much / not enough, deux phrases pour proposer des solutions avec should, une phrase de conclusion. Les mots de liaison sont : and, but, so, because, however."
+          ],
+          "methode": {
+            "titre": "Rédiger un paragraphe sur les problèmes de la ville",
+            "etapes": [
+              "Présenter la ville : Dakar is a big city with many inhabitants.",
+              "Décrire deux ou trois problèmes avec too many, too much, not enough.",
+              "Donner deux solutions avec should ou could.",
+              "Conclure avec so ou I think que.",
+              "Relire en vérifiant dénombrable ou indénombrable et l’accord du verbe."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Too much ou too many ?",
+      "enonce": "Complétez avec too much ou too many. a) ... pollution. b) ... people. c) ... plastic bags. d) ... traffic. e) ... rubbish. f) ... cars.",
+      "corrige_etapes": [
+        "a) too much (pollution est indénombrable). b) too many (people est un pluriel dénombrable). c) too many (bags est dénombrable).",
+        "d) too much (traffic est indénombrable). e) too much (rubbish est indénombrable). f) too many (cars est dénombrable).",
+        "On repère d’abord si le nom se compte : si on peut dire « two ... », le nom est dénombrable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Not enough",
+      "enonce": "Exprimez le manque avec not enough. a) Il n’y a pas assez de poubelles dans cette rue. b) Il n’y a pas assez d’eau. c) Il n’y a pas assez de parcs pour les enfants.",
+      "corrige_etapes": [
+        "a) There are not enough rubbish bins in this street. b) There isn’t enough water.",
+        "c) There aren’t enough parks for the children. On emploie « are » avec un pluriel et « is » avec un indénombrable.",
+        "« Enough » se place avant le nom ; la négation se fait avec not ou n’t."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Proposer des solutions",
+      "enonce": "Proposez deux solutions avec should et une solution avec Let’s contre la pollution à Dakar.",
+      "corrige_etapes": [
+        "« We should use public transport like the TER and the BRT. We should plant more trees along the streets. »",
+        "« Let’s recycle plastic bottles ! » La structure « Let’s + infinitif » propose une action à plusieurs.",
+        "Après should et let’s, le verbe est à l’infinitif sans « to » ni « s »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : a) There are too much cars in the city. b) There is too many noise. c) We have not enough water. d) The street is enough wide. e) There are too many traffics.",
+      "corrige_etapes": [
+        "a) There are too many cars : « cars » est dénombrable. b) There is too much noise : « noise » est indénombrable.",
+        "c) We don’t have enough water. d) The street is wide enough : « enough » se place après l’adjectif.",
+        "e) There is too much traffic : « traffic » est indénombrable et n’a pas de pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Traduire",
+      "enonce": "Traduisez en anglais : a) Il y a trop de circulation dans le centre de Dakar. b) Les rues sont trop étroites. c) Il faudrait construire plus de parcs. d) Il n’y a pas assez d’emplois pour les jeunes.",
+      "corrige_etapes": [
+        "a) There is too much traffic in the centre of Dakar. b) The streets are too narrow.",
+        "c) We should build more parks. d) There aren’t enough jobs for young people.",
+        "On vérifie « too much » devant traffic, « too » devant un adjectif et « should » suivi d’un infinitif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un paragraphe sur la ville",
+      "enonce": "Sujet : vous écrivez à un correspondant pour décrire les problèmes de la ville où vous vivez (Dakar, Pikine, Thiès ou une autre). Rédigez un paragraphe d’une dizaine de lignes : deux problèmes avec too many / too much, un manque avec not enough, deux solutions avec should.",
+      "corrige_etapes": [
+        "Proposition : « I live in Dakar. It is a big and exciting city, but it has many problems. There are too many cars in the streets, so there are traffic jams every morning. There is too much noise near the market and there is too much rubbish in some districts. There aren’t enough parks for children. We should use public transport like the TER and the BRT. We should also recycle plastic waste and plant more trees. I think life in Dakar could be better. »",
+        "Contrôle : too many cars (dénombrable), too much noise et rubbish (indénombrables), not enough parks, deux phrases avec should, mots de liaison (but, so, also).",
+        "Tout paragraphe qui respecte ces consignes et la grammaire des quantifieurs est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « There are ... cars in the city centre. »",
+      "options": [
+        "too much",
+        "too many",
+        "enough many",
+        "much"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cars est dénombrable pluriel."
+    },
+    {
+      "question": "Complétez : « There is ... noise near the highway. »",
+      "options": [
+        "too many",
+        "too much",
+        "many",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Noise est indénombrable."
+    },
+    {
+      "question": "Que signifie « traffic jam » ?",
+      "options": [
+        "Confiture",
+        "Embouteillage",
+        "Feu vert",
+        "Trottoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traffic jam = embouteillage."
+    },
+    {
+      "question": "Complétez : « There are ... green spaces for children. » (pas assez)",
+      "options": [
+        "not enough",
+        "too much",
+        "too many",
+        "a lot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Not enough = pas assez de."
+    },
+    {
+      "question": "Quel nom est indénombrable ?",
+      "options": [
+        "car",
+        "traffic",
+        "bus",
+        "house"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traffic n’a pas de pluriel."
+    },
+    {
+      "question": "Complétez : « The road is wide ... »",
+      "options": [
+        "enough",
+        "too",
+        "much",
+        "many"
+      ],
+      "correctIndex": 0,
+      "explanation": "Enough se place après l’adjectif."
+    },
+    {
+      "question": "Que signifie « overcrowding » ?",
+      "options": [
+        "Surpeuplement",
+        "Chômage",
+        "Pollution",
+        "Inondation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Overcrowding = surpeuplement."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "We should to plant trees.",
+        "We should plant trees.",
+        "We should planting trees.",
+        "We shoulds plant trees."
+      ],
+      "correctIndex": 1,
+      "explanation": "Should + infinitif sans to."
+    },
+    {
+      "question": "« Let’s recycle plastic bottles ! » est :",
+      "options": [
+        "une proposition",
+        "une question",
+        "un refus",
+        "une description"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let’s propose une action à plusieurs."
+    },
+    {
+      "question": "Complétez : « There ... too many people in the market. »",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "People est un pluriel : there are."
+    },
+    {
+      "question": "Que signifie « unemployment » ?",
+      "options": [
+        "Chômage",
+        "Emploi",
+        "Travail",
+        "École"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unemployment = chômage."
+    }
+  ],
+  "fiche_memo": [
+    "Too many + nom dénombrable pluriel ; too much + nom indénombrable.",
+    "Not enough + nom (dénombrable ou non) ; adjectif + enough.",
+    "Traffic, noise, pollution, rubbish, water, information : indénombrables, pas de s.",
+    "People est un pluriel sans s : too many people.",
+    "Should / could / let’s + infinitif sans to pour proposer des solutions.",
+    "Vocabulaire : traffic jam, overcrowding, unemployment, flooding, rubbish."
+  ],
+  "lexique": [
+    {
+      "terme": "Overcrowding",
+      "definition": "Surpeuplement."
+    },
+    {
+      "terme": "Rubbish",
+      "definition": "Déchets, ordures."
+    },
+    {
+      "terme": "Unemployment",
+      "definition": "Chômage."
+    },
+    {
+      "terme": "Noise pollution",
+      "definition": "Pollution sonore."
+    },
+    {
+      "terme": "Public transport",
+      "definition": "Transports en commun."
+    },
+    {
+      "terme": "Recycle",
+      "definition": "Recycler."
+    },
+    {
+      "terme": "Uncountable noun",
+      "definition": "Nom indénombrable : on ne peut pas le compter (water, rice)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Too many ou too much ?",
+      "back": "Too many + dénombrable pluriel ; too much + indénombrable."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment dire « pas assez de bus » ?",
+      "back": "Not enough buses."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où place-t-on enough avec un adjectif ?",
+      "back": "Après l’adjectif : wide enough."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un nom indénombrable ?",
+      "back": "Un nom qui ne se compte pas et n’a pas de pluriel : traffic, noise."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment proposer une solution ?",
+      "back": "We should + infinitif ; Let’s + infinitif."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie overcrowding ?",
+      "back": "Le surpeuplement d’un lieu."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La ville et le village",
+  "resume_court": "Décrire les problèmes des grandes villes (traffic jams, pollution, overcrowding, noise, rubbish, unemployment), exprimer l’excès ou le manque avec too many, too much, (not) enough, distinguer les noms dénombrables et indénombrables et proposer des solutions avec should et we could.",
+  "schemas": [
+    {
+      "id": "4e-ang-04-quantifiers",
+      "titre": "Choisir too many, too much ou not enough",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Choisir entre too many, too much et not enough : si le nom est dénombrable pluriel on emploie too many, s'il est indénombrable on emploie too much, pour un manque on emploie not enough\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Too many, too much or not enough ?</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">Is there an excess or a lack ?</text>\n  <line x1=\"300\" y1=\"80\" x2=\"170\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"420\" y1=\"80\" x2=\"560\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"215\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">excess</text>\n  <text x=\"520\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">lack</text>\n  <rect x=\"60\" y=\"120\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"170\" y=\"145\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Is the noun countable ?</text>\n  <line x1=\"120\" y1=\"160\" x2=\"90\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"220\" y1=\"160\" x2=\"250\" y2=\"196\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"78\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">yes</text>\n  <text x=\"262\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">no</text>\n  <rect x=\"20\" y=\"196\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"105\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">too many</text>\n  <text x=\"105\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cars, people, buses</text>\n  <text x=\"105\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">too many cars</text>\n  <rect x=\"200\" y=\"196\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"285\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">too much</text>\n  <text x=\"285\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noise, traffic, rubbish</text>\n  <text x=\"285\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">too much noise</text>\n  <rect x=\"440\" y=\"120\" width=\"240\" height=\"140\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"560\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#3B82F6\">not enough</text>\n  <text x=\"560\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ countable plural :</text>\n  <text x=\"560\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">not enough buses</text>\n  <text x=\"560\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">+ uncountable :</text>\n  <text x=\"560\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">not enough water</text>\n  <text x=\"560\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">enough = assez de</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">Traffic, noise, pollution and rubbish are uncountable : never *too many traffics</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pour un excès devant un nom dénombrable pluriel : too many."
+        },
+        {
+          "num": 2,
+          "label": "Pour un excès devant un nom indénombrable : too much."
+        },
+        {
+          "num": 3,
+          "label": "Pour un manque : not enough, avec les deux types de noms."
+        }
+      ]
+    }
+  ]
+}

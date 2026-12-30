@@ -1,0 +1,515 @@
+{
+  "id": "4eme-ang-01-personal-identification",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Identité et présentation (Personal identification)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Présenter son identité complète : nom, âge, lieu de naissance, nationalité, adresse.",
+    "Décrire son caractère et son physique avec le vocabulaire adapté.",
+    "Poser des questions variées pour faire connaissance avec un camarade ou un correspondant.",
+    "Remplir une fiche d’identité en anglais et rédiger un court paragraphe de présentation."
+  ],
+  "prerequis": [
+    "Les verbes be et have got au présent (cinquième).",
+    "Le présent simple et les mots interrogatifs de base.",
+    "Le vocabulaire des nombres, des mois et des pays."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I am born in Dakar.",
+        "I was born in Dakar.",
+        "I born in Dakar.",
+        "I have born in Dakar."
+      ],
+      "correctIndex": 1,
+      "explanation": "On dit toujours « I was born » : le verbe naître se met au prétérit passif."
+    },
+    {
+      "question": "« What is your sister like? » asks about her :",
+      "options": [
+        "look",
+        "personality",
+        "address",
+        "age"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Be like » interroge sur le caractère, « look like » sur le physique."
+    },
+    {
+      "question": "What is the French word for « surname » ?",
+      "options": [
+        "prénom",
+        "surnom",
+        "nom de famille",
+        "adresse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Surname = nom de famille (last name)."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Se présenter et donner son état civil",
+      "introduction": [
+        "Se présenter est la première compétence d’une langue vivante : à l’école, lors d’un échange avec un correspondant ou devant un touriste à Gorée, on commence toujours par dire qui l’on est. En quatrième, la présentation devient plus complète : on ajoute le lieu de naissance, la famille, les goûts et les projets, avec des phrases plus riches qu’en cinquième.",
+        "Cette leçon enseigne les formules pour donner son identité, décrire sa personnalité et son physique, poser des questions et remplir une fiche officielle en anglais."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Donner son nom, son âge et son origine",
+          "contenu": [
+            "Pour dire son nom, on emploie « My name is… » ou « I am… » : « My name is Mariama Diallo. » Pour l’âge, on utilise le verbe **be** et non « have » comme en français : « I am fourteen years old » (et non *I have fourteen years). Le mot « years old » peut disparaître : « I am fourteen. »",
+            "Pour l’origine, on distingue le **pays** (Senegal) et la **nationalité** (Senegalese). « I come from Senegal » et « I am Senegalese » ont le même sens. Pour le lieu de naissance : « I was born in Kaolack on 12th March 2012. » Le verbe « was born » est toujours au prétérit : on ne dit jamais *I am born.",
+            "Pour l’adresse, on dit « I live in Dakar » (ville) ou « I live at 15 Rue Carnot » (adresse précise) : « in » devant une ville ou un pays, « at » devant une adresse précise."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Parler de ses goûts et de ses projets",
+          "contenu": [
+            "Pour parler de ses goûts, on emploie « I like / I love / I enjoy » suivi d’un nom ou d’un verbe en -ing : « I love music », « I enjoy playing football with my friends. » Pour exprimer ce que l’on n’aime pas : « I don’t like… », « I hate… ». Pour un projet d’avenir : « I want to be a doctor », « I would like to travel to Ziguinchor. »",
+            "On peut enchaîner plusieurs informations avec « and », « but » et « because » : « I like maths because it is logical, but I don’t like history because it is too long. » Ces mots de liaison rendent la présentation plus fluide."
+          ],
+          "tableau": {
+            "titre": "Phrases utiles pour se présenter",
+            "headers": [
+              "Information",
+              "Phrase modèle",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Nom",
+                "My name is Mariama Diallo.",
+                "Prénom (first name) puis nom (surname)"
+              ],
+              [
+                "Âge",
+                "I am fourteen (years old).",
+                "Verbe be, jamais have"
+              ],
+              [
+                "Naissance",
+                "I was born in Kaolack in 2012.",
+                "was born, jamais am born"
+              ],
+              [
+                "Nationalité",
+                "I am Senegalese.",
+                "Majuscule à la nationalité"
+              ],
+              [
+                "Adresse",
+                "I live in Dakar.",
+                "in + ville, at + adresse précise"
+              ],
+              [
+                "Goûts",
+                "I enjoy playing football.",
+                "enjoy + verbe en -ing"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Remplir une fiche d’identité",
+          "contenu": [
+            "Sur un formulaire officiel (carte d’identité, inscription à un concours, passeport), les mots sont souvent différents du français : **First name** (prénom), **Surname** ou **Last name** (nom de famille), **Date of birth** (date de naissance), **Place of birth** (lieu de naissance), **Nationality** (nationalité), **Address** (adresse), **Occupation** (profession, ici « Student »). On écrit les noms propres avec une majuscule."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compléter une fiche d’identité",
+              "enonce": "Complétez la fiche avec les informations : Mariama Diallo, née à Kaolack le 12 mars 2012, sénégalaise, habite à Dakar, élève.",
+              "etapes": [
+                "On associe chaque information au bon champ : « Mariama » est le prénom (First name), « Diallo » le nom de famille (Surname).",
+                "Le lieu de naissance est « Kaolack » ; la date s’écrit « 12 March 2012 » ; la nationalité est « Senegalese » ; l’adresse est « Dakar » ; la profession est « Student »."
+              ],
+              "conclusion": "First name: Mariama / Surname: Diallo / Date of birth: 12 March 2012 / Place of birth: Kaolack / Nationality: Senegalese / Address: Dakar / Occupation: Student."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-01-id-card"
+      ]
+    },
+    {
+      "titre": "Décrire une personne et poser des questions",
+      "introduction": [
+        "Pour faire connaissance, on ne se contente pas de donner son nom : on décrit son caractère, son physique, et on pose des questions à l’autre. La grande difficulté est de ne pas confondre « be like » et « look like »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le caractère : What are you like ?",
+          "contenu": [
+            "La question « What is your brother like? » demande **comment il est de caractère**. On répond avec des adjectifs de personnalité : cheerful (joyeux), shy (timide), hardworking (travailleur), generous (généreux), patient, friendly (sympathique), honest (honnête), lazy (paresseux), polite (poli), brave (courageux). « He is generous and friendly. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le physique : What do you look like ?",
+          "contenu": [
+            "La question « What does she look like? » demande **à quoi elle ressemble physiquement**. On répond avec la taille (tall, short), la corpulence (slim, strong), les cheveux (short, long, curly, black hair) et les yeux (brown eyes) : « She is tall and slim, with long black hair and brown eyes. » Le verbe « have got » sert aussi : « She has got a round face. »",
+            "Attention à l’ordre des mots : en anglais, l’adjectif se place **avant** le nom et reste **invariable** : « a tall boy », « two tall girls » (et non *talls)."
+          ],
+          "attention": "Méthode et pièges fréquents : « What is he like? » ne veut pas dire « Qu’est-ce qu’il aime ? ». Pour les goûts, on demande « What does he like? ». De même, on ne dit pas « I have 14 years » : en anglais l’âge se dit avec « be ». Enfin, « was born » ne se traduit jamais par *am born."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Poser des questions pour faire connaissance",
+          "contenu": [
+            "Pour interroger un camarade, on utilise les mots interrogatifs : **Where** (lieu), **When** (moment), **What** (quoi), **Who** (qui), **Why** (pourquoi), **How old** (âge), **How many** (nombre). On respecte l’ordre : mot interrogatif + auxiliaire + sujet + verbe. « Where do you live? », « How old is your cousin? », « What are your hobbies? », « Where were you born? »",
+            "Au présent simple, on emploie l’auxiliaire **do / does** : « Where does she live? » (et non *Where lives she?). Le verbe principal reste alors à l’infinitif sans « s » : « Where does she live? — She lives in Ziguinchor. » Avec « be », pas d’auxiliaire : « Where is she from? »"
+          ],
+          "methode": {
+            "titre": "Construire une question avec un mot interrogatif",
+            "etapes": [
+              "Choisir le mot interrogatif qui correspond à l’information cherchée (where, when, what, who, how old).",
+              "Ajouter l’auxiliaire : do ou does au présent simple, did au prétérit, ou le verbe be s’il y en a un.",
+              "Placer le sujet après l’auxiliaire.",
+              "Mettre le verbe à l’infinitif sans to, puis le point d’interrogation."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Écrire un paragraphe de présentation",
+      "introduction": [
+        "Une présentation écrite suit un plan simple : l’identité, la description, les goûts, le projet. Chaque idée forme une ou deux phrases, reliées par des mots de liaison."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Organiser son paragraphe",
+          "contenu": [
+            "On commence par l’identité (« My name is… I am… I was born in… »), puis la famille et le lieu de vie (« I live in Thiès with my parents and my two sisters »), puis le caractère (« I am cheerful and hardworking »), puis les goûts (« I love reading and playing football ») et enfin le projet (« I want to become a doctor »). On termine par une phrase de conclusion : « I am happy to meet you! »",
+            "Modèle complet : « My name is Mariama Diallo. I am fourteen and I was born in Kaolack. I live in Dakar with my parents. I am cheerful and hardworking. I love reading novels and I enjoy playing football with my friends because it is fun. In the future, I want to be a doctor. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les erreurs à éviter à l’écrit",
+          "contenu": [
+            "Les erreurs fréquentes en présentation sont les suivantes : oublier la majuscule aux noms de pays, de nationalités et de langues (Senegal, Senegalese, English, Wolof), employer « have » à la place de « be » pour l’âge, oublier le « s » de la troisième personne au présent simple (« She likes… »), et oublier l’article ou le pronom sujet (« I am a student », et non *am student)."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Présenter quelqu’un d’autre",
+          "contenu": [
+            "On peut aussi présenter une autre personne : « This is my friend Moussa. He is thirteen. He comes from Thiès. He is shy but very friendly. » À la troisième personne, le verbe prend un « s » (« he likes ») et l’auxiliaire devient « does » dans les questions et les négations (« He doesn’t like fish »)."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compléter une fiche d’identité",
+      "enonce": "Complétez la fiche avec vos propres informations ou avec celles de Moussa Ndiaye, né à Thiès le 5 juin 2011, sénégalais, élève, habitant à Dakar : First name / Surname / Date of birth / Place of birth / Nationality / Address / Occupation.",
+      "corrige_etapes": [
+        "First name: Moussa / Surname: Ndiaye / Date of birth: 5 June 2011 / Place of birth: Thiès.",
+        "Nationality: Senegalese / Address: Dakar / Occupation: Student.",
+        "On vérifie les majuscules (Moussa, Thiès, Senegalese, June) et on n’écrit pas « Sénégalais » en français."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Poser les bonnes questions",
+      "enonce": "Écrivez la question qui permet d’obtenir chaque réponse. a) « I am fourteen. » b) « She lives in Ziguinchor. » c) « He is generous and patient. » d) « I was born in Kaolack. »",
+      "corrige_etapes": [
+        "a) How old are you? b) Where does she live? Le présent simple à la troisième personne demande l’auxiliaire « does » et le verbe à l’infinitif.",
+        "c) What is he like? La question « be like » interroge sur le caractère. d) Where were you born? On garde « were born » au prétérit.",
+        "On repère le type d’information donnée (âge, lieu, caractère, naissance) pour choisir le mot interrogatif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Be like ou look like ?",
+      "enonce": "Écrivez la question : a) pour connaître la taille et les cheveux de votre correspondante ; b) pour connaître le caractère de votre correspondante. Puis répondez à chacune avec deux adjectifs.",
+      "corrige_etapes": [
+        "a) What does she look like? Réponse possible : « She is tall and she has long black hair. »",
+        "b) What is she like? Réponse possible : « She is cheerful and generous. »",
+        "« Look like » concerne l’apparence physique, « be like » concerne la personnalité ; on ne les inverse jamais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez les erreurs : a) « I have fourteen years. » b) « I am born in Dakar in 2012. » c) « She like football. » d) « I am student. » e) « he is senegalese. »",
+      "corrige_etapes": [
+        "a) « I am fourteen (years old). » En anglais l’âge se dit avec « be ». b) « I was born in Dakar in 2012. » Le verbe est au prétérit.",
+        "c) « She likes football. » La troisième personne du singulier prend un « s ». d) « I am a student. » L’article est obligatoire devant une profession.",
+        "e) « He is Senegalese. » Le pronom « he » en début de phrase et la nationalité prennent une majuscule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire une personne",
+      "enonce": "À partir de la liste suivante, rédigez deux phrases sur Aïssatou : 14 ans, grande, mince, cheveux longs et noirs, joyeuse, travailleuse, aime la musique, habite à Louga.",
+      "corrige_etapes": [
+        "« Aïssatou is fourteen. She is tall and slim with long black hair. She is cheerful and hardworking. »",
+        "« She lives in Louga and she loves listening to music. » On emploie « loves + verbe en -ing » ou « loves music ».",
+        "Les adjectifs sont avant le nom (long black hair) et invariables ; le verbe « lives » prend un « s » à la troisième personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Se présenter par écrit",
+      "enonce": "Sujet : vous écrivez à un correspondant britannique pour la première fois. Rédigez un paragraphe d’une dizaine de lignes où vous vous présentez : identité et lieu de naissance, famille et ville, caractère et physique, deux goûts et un projet d’avenir. Utilisez au moins trois mots de liaison (and, but, because).",
+      "corrige_etapes": [
+        "Proposition : « Dear Tom, my name is Fatou Sow. I am fourteen and I was born in Thiès, but I live in Dakar with my parents and my two brothers. I am tall and slim, with short black hair. I am cheerful and hardworking, but sometimes I am shy. I love reading novels because they are exciting, and I enjoy playing basketball with my friends. In the future, I want to be a doctor because I like helping people. Write to me soon! Fatou »",
+        "Contrôle : « was born », « am fourteen », verbes à la troisième personne avec « s » ; adjectifs avant le nom ; liaison avec and, but, because ; goûts avec love / enjoy + -ing.",
+        "Tout paragraphe cohérent qui contient ces éléments est accepté ; on vérifie l’orthographe, les majuscules et la ponctuation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que demande la question « What is your brother like? » ?",
+      "options": [
+        "Son physique",
+        "Son caractère",
+        "Ce qu’il mange",
+        "Son adresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Be like » interroge sur la personnalité."
+    },
+    {
+      "question": "Complétez : « I ... born in Dakar in 2012. »",
+      "options": [
+        "am",
+        "was",
+        "have",
+        "did"
+      ],
+      "correctIndex": 1,
+      "explanation": "On dit « I was born » au prétérit."
+    },
+    {
+      "question": "Que signifie « surname » sur un formulaire ?",
+      "options": [
+        "Surnom",
+        "Nom de famille",
+        "Prénom",
+        "Adresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Surname = nom de famille."
+    },
+    {
+      "question": "Complétez : « ... does she live? — In Ziguinchor. »",
+      "options": [
+        "Who",
+        "Where",
+        "When",
+        "Why"
+      ],
+      "correctIndex": 1,
+      "explanation": "Where pour le lieu."
+    },
+    {
+      "question": "Comment dit-on « J’ai quatorze ans » ?",
+      "options": [
+        "I have fourteen years.",
+        "I am fourteen.",
+        "I has fourteen.",
+        "I do fourteen."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’âge se dit avec be."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She like football.",
+        "She likes football.",
+        "She liking football.",
+        "She do like football."
+      ],
+      "correctIndex": 1,
+      "explanation": "La troisième personne du présent simple prend un s."
+    },
+    {
+      "question": "« What does he look like? » demande :",
+      "options": [
+        "son caractère",
+        "son physique",
+        "son âge",
+        "sa nationalité"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Look like » interroge sur l’apparence."
+    },
+    {
+      "question": "Quelle est la nationalité correspondant à « Senegal » ?",
+      "options": [
+        "Senegalese",
+        "Senegal",
+        "Senegalais",
+        "Senegali"
+      ],
+      "correctIndex": 0,
+      "explanation": "Senegalese est le mot anglais."
+    },
+    {
+      "question": "Choisissez la bonne phrase :",
+      "options": [
+        "I live at Dakar.",
+        "I live in Dakar.",
+        "I live on Dakar.",
+        "I live to Dakar."
+      ],
+      "correctIndex": 1,
+      "explanation": "In + ville."
+    },
+    {
+      "question": "Que signifie « hardworking » ?",
+      "options": [
+        "Paresseux",
+        "Travailleur",
+        "Timide",
+        "Généreux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hardworking = qui travaille dur."
+    },
+    {
+      "question": "Où place-t-on l’adjectif en anglais ?",
+      "options": [
+        "Après le nom",
+        "Avant le nom, invariable",
+        "Avant le nom, variable",
+        "Au début de la phrase"
+      ],
+      "correctIndex": 1,
+      "explanation": "a tall girl, two tall girls."
+    }
+  ],
+  "fiche_memo": [
+    "L’âge se dit avec be : I am fourteen. On dit I was born, jamais I am born.",
+    "Pays : Senegal ; nationalité : Senegalese ; majuscule obligatoire.",
+    "What are you like ? (caractère) ≠ What do you look like ? (physique).",
+    "Question : mot interrogatif + do / does / did + sujet + verbe à l’infinitif.",
+    "L’adjectif se place avant le nom et reste invariable.",
+    "Fiche d’identité : first name, surname, date and place of birth, nationality, address, occupation."
+  ],
+  "lexique": [
+    {
+      "terme": "Surname",
+      "definition": "Nom de famille (last name)."
+    },
+    {
+      "terme": "First name",
+      "definition": "Prénom."
+    },
+    {
+      "terme": "Place of birth",
+      "definition": "Lieu de naissance."
+    },
+    {
+      "terme": "Nationality",
+      "definition": "Nationalité : Senegalese, French, Ghanaian."
+    },
+    {
+      "terme": "Hardworking",
+      "definition": "Travailleur, sérieux."
+    },
+    {
+      "terme": "Cheerful",
+      "definition": "Joyeux, de bonne humeur."
+    },
+    {
+      "terme": "Occupation",
+      "definition": "Profession, activité : student, teacher, farmer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment dit-on son âge en anglais ?",
+      "back": "Avec be : I am fourteen (years old)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment dit-on « je suis né(e) à Kaolack » ?",
+      "back": "I was born in Kaolack (prétérit, jamais am born)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle différence entre « be like » et « look like » ?",
+      "back": "What is he like ? : caractère ; What does he look like ? : physique."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifient first name et surname ?",
+      "back": "First name = prénom ; surname = nom de famille."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment poser une question avec where au présent simple ?",
+      "back": "Where + do / does + sujet + verbe : Where does she live ?"
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où place-t-on l’adjectif ?",
+      "back": "Avant le nom, invariable : a tall boy, two tall girls."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Moi, ma famille et mon foyer",
+  "resume_court": "Se présenter de façon détaillée en anglais : état civil (name, age, date and place of birth, nationality, address), caractère et physique (What are you like? / What do you look like?), goûts et projets, questions pour faire connaissance et remplissage d’une fiche d’identité.",
+  "schemas": [
+    {
+      "id": "4e-ang-01-id-card",
+      "titre": "Une fiche d’identité en anglais",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fiche d'identité en anglais : First name, Surname, Date of birth, Place of birth, Nationality, Address, Occupation, avec l'exemple de Mariama Diallo\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <rect x=\"150\" y=\"14\" width=\"450\" height=\"298\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <rect x=\"150\" y=\"14\" width=\"450\" height=\"36\" rx=\"14\" fill=\"#0F172A\"/>\n  <text x=\"375\" y=\"38\" font-family=\"system-ui,sans-serif\"   text-anchor=\"middle\" fill=\"#FFFFFF\" font-weight=\"700\" font-size=\"14\">IDENTITY CARD - SENEGAL</text>\n  <rect x=\"170\" y=\"62\" width=\"0\" height=\"0\"/>\n  <rect x=\"190\" y=\"78\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"95\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">First name</text>\n  <rect x=\"346\" y=\"78\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"95\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Mariama</text><rect x=\"190\" y=\"106\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"123\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Surname</text>\n  <rect x=\"346\" y=\"106\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"123\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Diallo</text><rect x=\"190\" y=\"134\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"151\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Date of birth</text>\n  <rect x=\"346\" y=\"134\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"151\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">12 March 2012</text><rect x=\"190\" y=\"162\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"179\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Place of birth</text>\n  <rect x=\"346\" y=\"162\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"179\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Kaolack</text><rect x=\"190\" y=\"190\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"207\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Nationality</text>\n  <rect x=\"346\" y=\"190\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"207\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Senegalese</text><rect x=\"190\" y=\"218\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"235\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Address</text>\n  <rect x=\"346\" y=\"218\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"235\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Medina, Dakar</text><rect x=\"190\" y=\"246\" width=\"150\" height=\"24\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"263\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-weight=\"700\" font-size=\"12\">Occupation</text>\n  <rect x=\"346\" y=\"246\" width=\"230\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"354\" y=\"263\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Student</text>\n  <rect x=\"30\" y=\"96\" width=\"110\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"85\" y=\"166\" font-family=\"system-ui,sans-serif\" font-size=\"13\"  text-anchor=\"middle\" font-weight=\"700\" fill=\"#E85D3F\">Photo</text>\n  <text x=\"375\" y=\"304\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" text-anchor=\"middle\" font-size=\"11\">Use capital letters for names and places : Mariama, Dakar, Senegalese</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les champs de la fiche : First name, Surname, Date of birth, Place of birth."
+        },
+        {
+          "num": 2,
+          "label": "Les champs de la fiche : Nationality, Address, Occupation."
+        },
+        {
+          "num": 3,
+          "label": "Les noms propres, les pays et les nationalités prennent toujours une majuscule."
+        }
+      ]
+    }
+  ]
+}

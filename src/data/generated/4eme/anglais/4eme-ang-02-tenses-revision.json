@@ -1,0 +1,539 @@
+{
+  "id": "4eme-ang-02-tenses-revision",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Révision des temps : présent, prétérit et present perfect (Revision of tenses)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Choisir entre present simple et present continuous selon le sens et les marqueurs.",
+    "Former et employer le simple past, réguliers et irréguliers, avec did pour la négation et la question.",
+    "Employer le present perfect avec for, since, ever, never, already, yet et just.",
+    "Distinguer le simple past et le present perfect dans une même situation."
+  ],
+  "prerequis": [
+    "Le present simple, le present continuous et le simple past vus en sixième et en cinquième.",
+    "Les principaux verbes irréguliers (go, see, do, have, make).",
+    "Les marqueurs de temps de base (yesterday, now, every day)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « Look ! The bus ... »",
+      "options": [
+        "comes",
+        "is coming",
+        "came",
+        "has come"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une action visible en ce moment demande le present continuous."
+    },
+    {
+      "question": "Complete: « We ... to Saint-Louis two years ago. »",
+      "options": [
+        "have gone",
+        "went",
+        "go",
+        "are going"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Two years ago » date l’action : simple past."
+    },
+    {
+      "question": "Complete: « I have known Ali ... 2020. »",
+      "options": [
+        "for",
+        "since",
+        "ago",
+        "during"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Since » s’emploie avec un point de départ."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le présent : habitude ou action en cours",
+      "introduction": [
+        "Un élève de quatrième doit savoir choisir parmi quatre temps de base : le present simple, le present continuous, le simple past et le present perfect. Le choix du temps dépend de la façon dont on voit l’action : habitude ou action en train de se faire, passé terminé ou passé qui garde un lien avec le présent.",
+        "Cette leçon révise ces quatre temps, leurs formes affirmative, négative et interrogative, et les marqueurs de temps qui aident à choisir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le present simple",
+          "contenu": [
+            "Le **present simple** exprime les habitudes, les vérités générales et les emplois du temps. On le forme avec l’infinitif sans « to », et on ajoute « s » à la troisième personne du singulier : « Awa takes the bus every morning. » La négation et la question se forment avec l’auxiliaire **do / does** : « She doesn’t take the bus », « Does she take the bus? »",
+            "Les marqueurs habituels sont : always, usually, often, sometimes, never, every day, on Mondays. « The sun rises in the east » est une vérité générale. Après « does », le verbe reste sans « s » : « Does she like tea? » (et non *Does she likes)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le present continuous",
+          "contenu": [
+            "Le **present continuous** (am / is / are + verbe en -ing) exprime une action en train de se dérouler au moment où l’on parle ou une action prévue dans un futur proche : « Look ! The children are playing football. », « I am travelling to Ziguinchor tomorrow. » La négation se forme avec « not » après be, la question par l’inversion : « Are they playing? »",
+            "Les marqueurs habituels sont : now, at the moment, today, Look !, Listen !. Certains verbes d’état (know, like, love, want, understand) ne s’emploient presque jamais au continuous : on dit « I know the answer » et non *I am knowing."
+          ],
+          "tableau": {
+            "titre": "Present simple et present continuous",
+            "headers": [
+              "Temps",
+              "Forme",
+              "Marqueurs",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Present simple",
+                "verbe (+ s)",
+                "always, every day, never",
+                "Moussa plays football on Saturdays."
+              ],
+              [
+                "Present continuous",
+                "am / is / are + -ing",
+                "now, Look !, at the moment",
+                "Moussa is playing football now."
+              ],
+              [
+                "Négation simple",
+                "do / does + not + verbe",
+                "",
+                "He doesn’t play on Sundays."
+              ],
+              [
+                "Négation continuous",
+                "be + not + -ing",
+                "",
+                "He isn’t playing today."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Choisir entre les deux",
+          "contenu": [
+            "On se pose la question : est-ce une habitude (simple) ou une action en cours (continuous) ? « I read in the evening » (habitude) et « I am reading now » (en cours) n’ont pas le même sens. Une action temporaire se met aussi au continuous : « This month, I am staying with my uncle in Thiès. »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-02-timeline"
+      ]
+    },
+    {
+      "titre": "Le passé : simple past et present perfect",
+      "introduction": [
+        "Le français emploie le passé composé pour toutes les actions passées. L’anglais distingue deux temps : le simple past pour un passé daté et terminé, le present perfect pour un passé relié au présent. C’est la principale difficulté de la leçon."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le simple past",
+          "contenu": [
+            "Le **simple past** exprime une action passée, terminée et située dans le temps : « We went to Saint-Louis two years ago. » Les verbes réguliers prennent -ed (play → played, visit → visited), les verbes irréguliers ont une forme propre (go → went, see → saw, do → did, have → had, make → made, buy → bought, eat → ate).",
+            "Pour la négation et la question, on emploie l’auxiliaire **did** suivi du verbe à l’infinitif : « They didn’t visit Gorée », « Did they visit Gorée? » Le verbe ne prend plus la marque du passé après did : « Did you see him? » (et non *Did you saw)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le present perfect",
+          "contenu": [
+            "Le **present perfect** (have / has + participe passé) relie le passé au présent. Il exprime une expérience de vie (« I have visited Gorée »), un résultat présent (« I have lost my book ») ou une action commencée dans le passé et qui continue (« She has lived in Dakar since 2019 »). Il ne se combine pas avec un moment daté comme « yesterday » ou « in 2020 ».",
+            "Les marqueurs sont : **ever** (déjà, en question), **never**, **just**, **already**, **yet** (dans les négations et les questions), **for** (suivi d’une durée : for three months) et **since** (suivi d’un point de départ : since 2019). « Have you ever eaten mangoes from Casamance? — Yes, I have. »"
+          ],
+          "attention": "Méthode et pièges fréquents : on ne dit jamais *I have seen him yesterday ; avec un moment daté, on emploie le simple past : « I saw him yesterday. » Ne confondez pas « for » (durée) et « since » (départ). Attention aussi à « been » et « gone » : « She has been to Dakar » signifie qu’elle y est allée et revenue, alors que « She has gone to Dakar » signifie qu’elle y est encore.",
+          "tableau": {
+            "titre": "Simple past ou present perfect ?",
+            "headers": [
+              "Temps",
+              "Indices",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Simple past",
+                "yesterday, last week, in 2022, two days ago",
+                "I visited Gorée last year."
+              ],
+              [
+                "Present perfect",
+                "ever, never, just, already, yet",
+                "I have already visited Gorée."
+              ],
+              [
+                "Present perfect + for",
+                "durée : for three years",
+                "She has lived here for three years."
+              ],
+              [
+                "Present perfect + since",
+                "point de départ : since 2019",
+                "She has lived here since 2019."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Formes négative et interrogative",
+          "contenu": [
+            "Au present perfect, la négation se forme avec « haven’t / hasn’t » et la question par l’inversion : « I haven’t finished », « Have you finished? — Not yet. » Pour le simple past, on emploie didn’t / did. Pour le present perfect, jamais did : « Did you have finished? » est une faute."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir simple past ou present perfect",
+              "enonce": "Complétez : « 1) I (see) Fatou yesterday. 2) She (live) in Thiès since 2019. »",
+              "etapes": [
+                "La phrase 1 contient « yesterday », un moment daté et terminé : on emploie le simple past, « saw ».",
+                "La phrase 2 contient « since 2019 », un point de départ : l’action continue, donc present perfect, « has lived »."
+              ],
+              "conclusion": "1) I saw Fatou yesterday. 2) She has lived in Thiès since 2019."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Utiliser les temps dans un récit court",
+      "introduction": [
+        "Dans un texte, on passe souvent d’un temps à l’autre : on pose le décor au present perfect, on raconte les événements au simple past. Savoir enchaîner les temps rend l’expression plus précise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Raconter une expérience",
+          "contenu": [
+            "Pour raconter une expérience, on commence par une question ou une phrase au present perfect : « I have visited Gorée Island. » Puis on donne les détails au simple past : « I went there last summer with my class. We saw the House of Slaves and we took photos. » Le present perfect annonce l’expérience, le simple past la raconte.",
+            "Exemple : « Have you ever been to Saint-Louis? — Yes, I have. I went there in 2022. It was beautiful. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les participes passés irréguliers à connaître",
+          "contenu": [
+            "Le participe passé des verbes réguliers se termine par -ed, comme le simple past. Pour les verbes irréguliers, il faut apprendre trois formes : go – went – gone, see – saw – seen, do – did – done, eat – ate – eaten, write – wrote – written, take – took – taken, give – gave – given, be – was / were – been. Un classement par ressemblance aide à les retenir : begin – began – begun, drink – drank – drunk."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Vérifier un texte au passé",
+          "contenu": [
+            "Avant de rendre une rédaction, on vérifie que chaque verbe est au bon temps : on souligne les marqueurs de temps (yesterday, since, ever), on vérifie la forme du verbe après did (infinitif) et après have / has (participe passé), et on relit la troisième personne du singulier du present simple (« he plays »)."
+          ],
+          "methode": {
+            "titre": "Choisir le bon temps",
+            "etapes": [
+              "Chercher le marqueur de temps : yesterday, ago, last (simple past) ; for, since, ever, never, yet (present perfect) ; now, Look ! (continuous) ; always, every day (simple).",
+              "S’il n’y a pas de marqueur, se demander si l’action est terminée et datée, en cours ou reliée au présent.",
+              "Former le verbe : did + infinitif, have / has + participe passé, be + -ing.",
+              "Relire en vérifiant le s de la troisième personne et la forme des irréguliers."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choisir le bon temps",
+      "enonce": "Mettez les verbes au temps qui convient. a) Yesterday, I (see) my cousin. b) She (live) in Dakar since 2019. c) He (play) football every Saturday. d) Look ! They (run) to the bus.",
+      "corrige_etapes": [
+        "a) saw : « yesterday » date l’action, donc simple past. b) has lived : « since 2019 » demande le present perfect.",
+        "c) plays : « every Saturday » exprime une habitude, donc present simple avec « s ». d) are running : « Look ! » annonce une action en cours, donc present continuous.",
+        "On repère toujours le marqueur de temps avant de choisir le temps."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "For ou since ?",
+      "enonce": "Complétez avec for ou since. a) ... three months. b) ... last Monday. c) ... 2018. d) ... two hours. e) ... I was ten.",
+      "corrige_etapes": [
+        "a) for : « three months » est une durée. b) since : « last Monday » est un point de départ.",
+        "c) since : 2018 est une date de départ. d) for : « two hours » est une durée. e) since : « I was ten » indique le moment où l’action a commencé.",
+        "Règle : for + durée, since + point de départ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Mettez à la forme négative puis interrogative. a) They visited Gorée last week. b) She has finished her homework. c) He plays football.",
+      "corrige_etapes": [
+        "a) They didn’t visit Gorée last week. / Did they visit Gorée last week ? Le verbe revient à l’infinitif après did.",
+        "b) She hasn’t finished her homework. / Has she finished her homework ? On garde le participe passé avec have / has.",
+        "c) He doesn’t play football. / Does he play football ? Avec does, le verbe n’a plus de « s »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : a) I have seen him yesterday. b) She don’t like fish. c) Did you saw the match ? d) We are knowing the answer. e) He has lived here since three years.",
+      "corrige_etapes": [
+        "a) I saw him yesterday : avec un moment daté, on emploie le simple past. b) She doesn’t like fish : à la troisième personne, on emploie doesn’t.",
+        "c) Did you see the match ? : après did, le verbe est à l’infinitif. d) We know the answer : know est un verbe d’état qui ne s’emploie pas au continuous.",
+        "e) He has lived here for three years : « three years » est une durée, donc « for » et non « since »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Raconter une expérience",
+      "enonce": "Écrivez un petit dialogue de quatre répliques entre deux élèves de Dakar : le premier demande à l’autre s’il a déjà visité Gorée (present perfect avec ever), le second répond et donne deux détails au simple past.",
+      "corrige_etapes": [
+        "« Have you ever visited Gorée Island ? — Yes, I have. I went there last summer with my class. We saw the House of Slaves and we took a lot of photos. »",
+        "La question utilise le present perfect avec « ever » ; la réponse commence par « Yes, I have » puis passe au simple past car l’action est datée (last summer).",
+        "On vérifie l’emploi de « went », « saw », « took » : les trois verbes sont irréguliers."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un court texte",
+      "enonce": "Sujet : Moussa écrit à son correspondant. Rédigez ce message d’une dizaine de lignes en employant : le present simple pour parler de ses habitudes, le present continuous pour dire ce qu’il fait en ce moment, le simple past pour raconter un voyage à Saint-Louis le mois dernier et le present perfect avec for ou since.",
+      "corrige_etapes": [
+        "Proposition : « Dear Tom, I live in Thiès and I go to school every day. At the moment, I am writing to you in my room. Last month, I visited Saint-Louis with my family. We took the bus and we saw the old bridge. I have lived in Thiès since 2015 and I have never been to London. »",
+        "Formes : « live », « go » (present simple) ; « am writing » (continuous) ; « visited », « took », « saw » (simple past) ; « have lived since 2015 », « have never been » (present perfect).",
+        "Contrôle : chaque temps est employé avec son marqueur (every day, at the moment, last month, since 2015), et la troisième personne prend un s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « We ... to Saint-Louis two years ago. »",
+      "options": [
+        "have gone",
+        "went",
+        "go",
+        "are going"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Two years ago » date l’action : simple past."
+    },
+    {
+      "question": "Complétez : « I have known Ali ... 2020. »",
+      "options": [
+        "for",
+        "since",
+        "ago",
+        "during"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since + point de départ."
+    },
+    {
+      "question": "Complétez : « Look ! The bus ... ! »",
+      "options": [
+        "comes",
+        "is coming",
+        "came",
+        "has come"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action visible en ce moment : present continuous."
+    },
+    {
+      "question": "Complétez : « Have you ... eaten mangoes from Casamance ? »",
+      "options": [
+        "ago",
+        "yesterday",
+        "ever",
+        "last"
+      ],
+      "correctIndex": 2,
+      "explanation": "« Ever » s’emploie dans une question d’expérience."
+    },
+    {
+      "question": "Quelle est la forme correcte ?",
+      "options": [
+        "Did she went ?",
+        "Did she go ?",
+        "Does she went ?",
+        "Did she goes ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après did, on emploie l’infinitif."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She don’t like tea.",
+        "She doesn’t like tea.",
+        "She doesn’t likes tea.",
+        "She not like tea."
+      ],
+      "correctIndex": 1,
+      "explanation": "Doesn’t + infinitif sans s."
+    },
+    {
+      "question": "Quel est le participe passé de « go » ?",
+      "options": [
+        "went",
+        "goed",
+        "gone",
+        "going"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go – went – gone."
+    },
+    {
+      "question": "Que signifie « I have never been to Dakar » ?",
+      "options": [
+        "Je ne suis jamais allé à Dakar.",
+        "Je suis à Dakar.",
+        "Je vais à Dakar.",
+        "J’habite à Dakar."
+      ],
+      "correctIndex": 0,
+      "explanation": "Present perfect avec never."
+    },
+    {
+      "question": "Complétez : « I ... my keys. I can’t open the door. »",
+      "options": [
+        "lose",
+        "have lost",
+        "lost yesterday",
+        "am losing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Résultat présent : present perfect."
+    },
+    {
+      "question": "Quel temps emploie-t-on avec « yesterday » ?",
+      "options": [
+        "present perfect",
+        "simple past",
+        "present simple",
+        "future"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moment daté : simple past."
+    },
+    {
+      "question": "« Look ! It ... » (rain)",
+      "options": [
+        "rains",
+        "is raining",
+        "rained",
+        "has rain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look ! annonce une action en cours."
+    }
+  ],
+  "fiche_memo": [
+    "Present simple : habitudes ; present continuous : action en cours ; verbes d’état sans -ing.",
+    "Simple past : passé daté et terminé ; négation et question avec did + infinitif.",
+    "Present perfect : have / has + participe passé ; lien avec le présent.",
+    "For + durée ; since + point de départ ; ever, never, just, already, yet.",
+    "Jamais de present perfect avec yesterday, ago, last week, in 2022.",
+    "Irréguliers : go – went – gone, see – saw – seen, do – did – done, eat – ate – eaten."
+  ],
+  "lexique": [
+    {
+      "terme": "Simple past",
+      "definition": "Temps du passé pour une action terminée et datée."
+    },
+    {
+      "terme": "Present perfect",
+      "definition": "Temps formé de have / has et du participe passé, qui relie le passé au présent."
+    },
+    {
+      "terme": "Participle",
+      "definition": "Participe passé : forme du verbe utilisée avec have (gone, seen, done)."
+    },
+    {
+      "terme": "Since",
+      "definition": "Depuis, suivi d’un point de départ (since 2019)."
+    },
+    {
+      "terme": "For",
+      "definition": "Pendant, suivi d’une durée (for three months)."
+    },
+    {
+      "terme": "Ever",
+      "definition": "Déjà, jamais dans une question d’expérience : Have you ever…?"
+    },
+    {
+      "terme": "Irregular verb",
+      "definition": "Verbe dont les formes du passé ne se terminent pas par -ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quel temps avec « yesterday » ?",
+      "back": "Le simple past : I saw him yesterday."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel temps avec « since 2019 » ?",
+      "back": "Le present perfect : I have lived here since 2019."
+    },
+    {
+      "tag": "Propriété",
+      "front": "For ou since ?",
+      "back": "For + durée ; since + point de départ."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment forme-t-on la question au simple past ?",
+      "back": "Did + sujet + infinitif : Did you see him ?"
+    },
+    {
+      "tag": "Définition",
+      "front": "Quand emploie-t-on le present continuous ?",
+      "back": "Pour une action en train de se faire : Look ! They are playing."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels verbes ne s’emploient pas au continuous ?",
+      "back": "Les verbes d’état : know, like, love, want, understand."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Moi, ma famille et mon foyer",
+  "resume_court": "Consolider les temps du présent et du passé : present simple et present continuous, simple past (formes régulières et irrégulières), present perfect (have / has + participe passé) avec for, since, ever, never, already, yet et just, forme négative et interrogative de chaque temps.",
+  "schemas": [
+    {
+      "id": "4e-ang-02-timeline",
+      "titre": "Choisir le bon temps sur la frise",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des temps : simple past pour le passé daté et terminé, present perfect pour le passé relié au présent, present simple et present continuous pour le présent\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Choosing the right tense</text>\n  <line x1=\"40\" y1=\"130\" x2=\"680\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"680,122 696,130 680,138\" fill=\"#0F172A\"/>\n  <line x1=\"470\" y1=\"112\" x2=\"470\" y2=\"148\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"470\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NOW</text>\n  <rect x=\"40\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Simple past</text>\n  <text x=\"140\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">finished, dated action</text>\n  <text x=\"140\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">yesterday, ago, in 2022</text>\n  <rect x=\"250\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"350\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Present perfect</text>\n  <text x=\"350\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">past linked to the present</text>\n  <text x=\"350\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">for, since, ever, never, yet</text>\n  <rect x=\"480\" y=\"48\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"580\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Present simple / continuous</text>\n  <text x=\"580\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">habits / action in progress</text>\n  <text x=\"580\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">always, every day / now, look !</text>\n  <path d=\"M 140 118 L 140 130\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <path d=\"M 120 190 Q 300 240 470 190\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"3\"/>\n  <polygon points=\"470,190 458,186 460,198\" fill=\"#10B981\"/>\n  <text x=\"295\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#10B981\" font-weight=\"700\">since 2019 : the action started in the past and continues now</text>\n  <text x=\"140\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I saw him yesterday.</text>\n  <text x=\"580\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I am reading now.</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ask : is the time finished and dated ? yes = simple past ; no link with now = present perfect</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le simple past exprime un passé terminé et daté (yesterday, ago, in 2022)."
+        },
+        {
+          "num": 2,
+          "label": "Le present perfect relie le passé au présent (for, since, ever, never, yet)."
+        },
+        {
+          "num": 3,
+          "label": "Le present simple exprime l’habitude, le present continuous l’action en cours."
+        }
+      ]
+    }
+  ]
+}
