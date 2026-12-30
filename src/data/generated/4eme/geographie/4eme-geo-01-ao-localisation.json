@@ -1,0 +1,490 @@
+{
+  "id": "4eme-geo-01-ao-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "L’Afrique de l’Ouest : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Localiser l’Afrique de l’Ouest et citer ses États par catégorie (enclavés, côtiers, insulaire).",
+    "Identifier ses grands fleuves (Niger, Sénégal, Gambie, Volta) et le rôle du Fouta-Djalon.",
+    "Décrire la succession des milieux naturels du Nord au Sud.",
+    "Lire une carte : titre, légende, échelle, orientation."
+  ],
+  "prerequis": [
+    "Connaître la carte du Sénégal et ses régions (5ème).",
+    "Savoir ce que sont l’équateur, les tropiques et les points cardinaux (6ème).",
+    "Distinguer un pays côtier d’un pays enclavé."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Lequel de ces pays n’a pas d’accès à la mer ?",
+      "options": [
+        "Le Sénégal",
+        "Le Mali",
+        "Le Ghana",
+        "La Côte d’Ivoire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Mali, le Burkina Faso et le Niger sont enclavés."
+    },
+    {
+      "question": "Dans quel sens la pluie augmente-t-elle en Afrique de l’Ouest ?",
+      "options": [
+        "Du Sud vers le Nord",
+        "Du Nord vers le Sud",
+        "D’Est en Ouest uniquement",
+        "Elle est partout identique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les pluies augmentent quand on s’éloigne du Sahara vers le golfe de Guinée."
+    },
+    {
+      "question": "Quel océan borde l’Afrique de l’Ouest à l’Ouest et au Sud ?",
+      "options": [
+        "L’océan Indien",
+        "L’océan Pacifique",
+        "L’océan Atlantique",
+        "L’océan Arctique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dakar, Abidjan et Lagos sont des villes de la façade atlantique."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Situer l’Afrique de l’Ouest",
+      "introduction": [
+        "Quand on part de Dakar vers l’Est, on traverse d’abord la savane, puis le Sahel, et l’on arrive à Bamako, au bord du fleuve Niger. En allant vers le Sud, on rejoint la forêt de Guinée. Ces voyages montrent qu’une même région peut contenir des paysages très différents. Ce chapitre apprend à situer l’Afrique de l’Ouest sur une carte et à comprendre comment elle est organisée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une région à l’extrémité occidentale du continent",
+          "contenu": [
+            "L’Afrique de l’Ouest est la partie occidentale du continent africain. Elle est limitée **au Nord par le Sahara**, **à l’Ouest et au Sud par l’océan Atlantique** (le golfe de Guinée forme sa côte méridionale) et **à l’Est** par une limite conventionnelle proche du Tchad et du Cameroun. Elle couvre environ **6 millions de km²**, soit un cinquième de l’Afrique. Dakar, point le plus occidental du continent, se trouve à son extrémité.",
+            "La région est située au Nord de l’équateur, entre le tropique du Cancer et le golfe de Guinée. Elle appartient donc à la zone intertropicale : il y fait chaud toute l’année, et la différence entre les saisons vient surtout de la pluie, non de la température. On distingue la **saison sèche** (novembre à mai au Sénégal) et la **saison des pluies**, appelée hivernage (juin à octobre)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les États de la région",
+          "contenu": [
+            "On compte généralement **16 États** en Afrique de l’Ouest. On les classe en trois groupes selon leur situation. Les **États enclavés** n’ont aucun accès à la mer : le Mali, le Burkina Faso et le Niger. Les **États côtiers** touchent l’océan : la Mauritanie, le Sénégal, la Gambie, la Guinée-Bissau, la Guinée, la Sierra Leone, le Liberia, la Côte d’Ivoire, le Ghana, le Togo, le Bénin et le Nigeria. Le **Cap-Vert** est un État insulaire : un archipel de dix îles situé dans l’Atlantique, à environ 600 km au large de Dakar.",
+            "Situation particulière du Sénégal : le territoire de la **Gambie** est enclavé à l’intérieur du Sénégal, le long du fleuve Gambie, et sépare la Casamance du reste du pays. Cette configuration est un héritage du partage colonial entre la France et la Grande-Bretagne."
+          ],
+          "tableau": {
+            "titre": "Les États d’Afrique de l’Ouest selon leur situation",
+            "headers": [
+              "Catégorie",
+              "États",
+              "Conséquence principale"
+            ],
+            "rows": [
+              [
+                "Enclavés (3)",
+                "Mali, Burkina Faso, Niger",
+                "Les marchandises passent par les ports voisins (Dakar, Abidjan, Lomé, Cotonou)."
+              ],
+              [
+                "Côtiers (12)",
+                "Mauritanie, Sénégal, Gambie, Guinée-Bissau, Guinée, Sierra Leone, Liberia, Côte d’Ivoire, Ghana, Togo, Bénin, Nigeria",
+                "Ports, pêche, commerce maritime, mais côtes parfois menacées par l’érosion."
+              ],
+              [
+                "Insulaire (1)",
+                "Cap-Vert",
+                "Dépendance aux liaisons maritimes et aériennes, tourisme."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-01-zonation"
+      ]
+    },
+    {
+      "titre": "Un relief modeste, de grands fleuves et des milieux en bandes",
+      "introduction": [
+        "L’Afrique de l’Ouest n’a pas de très hautes montagnes. Son relief est surtout fait de plaines et de plateaux, mais quelques massifs jouent un rôle essentiel pour l’eau. Le climat, lui, change de façon régulière du Nord au Sud : c’est ce qu’on appelle la zonation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Plaines, plateaux et Fouta-Djalon",
+          "contenu": [
+            "La plus grande partie de la région est occupée par de vastes plaines et par des plateaux de faible altitude. Le Sénégal en est un bon exemple : la plupart du pays est une plaine, et son point culminant ne dépasse pas quelques centaines de mètres. Les reliefs les plus marquants sont le **Fouta-Djalon** en Guinée (environ 1 500 m), le massif de l’**Aïr** au Niger, les monts Nimba à la frontière de la Guinée, du Liberia et de la Côte d’Ivoire, et le mont Cameroun à l’Est, volcan qui dépasse 4 000 m.",
+            "Le Fouta-Djalon est surnommé le **château d’eau de l’Afrique de l’Ouest** : abondamment arrosé, il donne naissance à plusieurs grands cours d’eau, dont le Niger, le Sénégal et la Gambie. Un massif qui capte les pluies et les redistribue vers les plaines voisines joue le rôle d’un réservoir naturel."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les grands fleuves",
+          "contenu": [
+            "Le **Niger** (environ 4 200 km) est le plus long fleuve de la région. Il naît en Guinée, remonte vers le Nord-Est en forme d’arc à travers le Mali et le Niger, puis redescend vers le Sud à travers le Nigeria pour se jeter dans le golfe de Guinée par un vaste delta. Le **fleuve Sénégal** (environ 1 750 km) suit la frontière entre le Sénégal et la Mauritanie ; il arrose Saint-Louis. La **Gambie** (environ 1 100 km) traverse le pays qui porte son nom. La **Volta** draine le Burkina Faso et le Ghana, où le barrage d’Akosombo a créé un grand lac artificiel.",
+            "Ces fleuves apportent l’eau pour l’irrigation, la pêche, le transport et l’électricité. Sur le fleuve Sénégal, les barrages de Diama et de Manantali, construits dans le cadre de l’OMVS, servent à la fois à irriguer la vallée et à produire de l’énergie."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "La zonation climatique du Nord au Sud",
+          "contenu": [
+            "Quand on descend du Sahara vers le golfe de Guinée, la quantité de pluie augmente régulièrement, et la végétation change avec elle. On rencontre successivement quatre bandes : le **désert** (moins de 100 mm par an), le **Sahel** (steppe à épineux, 200 à 600 mm), la **savane** ou région soudanienne (600 à 1 200 mm, arbres espacés et herbe haute) et la **forêt dense** du littoral guinéen (plus de 1 500 mm).",
+            "Les populations adaptent leurs activités à ces bandes : élevage nomade dans le Sahel, culture du mil, du coton et de l’arachide dans la savane, plantations de cacao, de café et de palmiers à huile dans la zone forestière. Cette complémentarité explique en partie les échanges entre le Nord et le Sud de la région."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le Sahara (désert, moins de 100 mm de pluie) et le Sahel (bande de steppe qui borde le désert au Sud, son nom signifie « rivage » en arabe). Pour décrire la zonation, partez toujours du Nord et descendez vers le Sud en citant à chaque fois le milieu, la pluie et une activité humaine. Enfin, un État peut appartenir à plusieurs bandes : le Sénégal va du Sahel (Nord) à la savane et à la forêt (Casamance)."
+        }
+      ]
+    },
+    {
+      "titre": "Une région très peuplée, à lire sur une carte",
+      "introduction": [
+        "L’Afrique de l’Ouest est la région la plus peuplée du continent. Pour la présenter à d’autres, il faut aussi savoir lire et commenter une carte avec méthode."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La population",
+          "contenu": [
+            "La région compte plus de **400 millions d’habitants**, dont plus de 220 millions pour le seul **Nigeria**, le pays le plus peuplé d’Afrique. Les populations se concentrent sur le littoral et dans les zones de savane, où l’eau et les terres cultivables sont les plus abondantes. Les grandes villes comme Lagos, Abidjan, Accra, Kano et Dakar attirent un nombre croissant d’habitants, et le Sénégal a une densité qui dépasse 90 habitants au km² avec une très forte concentration autour de la presqu’île du Cap-Vert.",
+            "Cette population est très jeune : une grande partie des habitants a moins de 25 ans. C’est à la fois une chance, car elle fournit des bras et des idées, et un défi, car il faut des écoles, des soins et des emplois."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Lire et commenter une carte",
+          "contenu": [
+            "Une carte contient toujours quatre éléments à repérer : le **titre** (que représente-t-elle ?), la **légende** (que signifient les couleurs et les signes ?), l’**échelle** (combien de kilomètres représente un centimètre ?) et l’**orientation** (où est le Nord ?). Pour calculer une distance, on mesure sur la carte puis on multiplie par l’échelle. Sur une carte au 1/10 000 000, un centimètre représente 100 km, donc 5 cm représentent 500 km.",
+            "Pour commenter une carte, on procède en trois temps : on **repère** (titre, légende, échelle), on **décrit** (ce que l’on voit, avec des noms de lieux), puis on **explique** (pourquoi la situation est ainsi)."
+          ],
+          "methode": {
+            "titre": "Commenter une carte de l’Afrique de l’Ouest",
+            "etapes": [
+              "Lire le titre, la légende, l’échelle et repérer le Nord.",
+              "Situer la région : limites, océan, pays voisins.",
+              "Décrire par ensembles : États, fleuves, bandes de climat.",
+              "Expliquer un fait en reliant deux informations (pluie et végétation, par exemple).",
+              "Conclure par une phrase de synthèse."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance sur une carte",
+              "enonce": "Sur une carte au 1/10 000 000, la distance entre Dakar et Bamako mesure 12 cm. Quelle est la distance réelle à vol d’oiseau ?",
+              "etapes": [
+                "L’échelle 1/10 000 000 signifie que 1 cm sur la carte représente 10 000 000 cm sur le terrain, soit 100 km.",
+                "On multiplie : $12 \\times 100 = 1\\,200$ km."
+              ],
+              "conclusion": "Dakar et Bamako sont distantes d’environ 1 200 km à vol d’oiseau."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les États",
+      "enonce": "Classez ces États en trois colonnes (enclavés, côtiers, insulaire) : Mali, Sénégal, Cap-Vert, Burkina Faso, Ghana, Niger, Côte d’Ivoire.",
+      "corrige_etapes": [
+        "Enclavés : Mali, Burkina Faso, Niger, car aucun n’a de façade maritime.",
+        "Côtiers : Sénégal, Ghana, Côte d’Ivoire, qui touchent l’océan Atlantique.",
+        "Insulaire : Cap-Vert, archipel situé dans l’Atlantique au large de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le château d’eau",
+      "enonce": "Pourquoi appelle-t-on le Fouta-Djalon le « château d’eau » de l’Afrique de l’Ouest ? Citez trois fleuves concernés.",
+      "corrige_etapes": [
+        "Le Fouta-Djalon est un massif très arrosé : il reçoit beaucoup de pluie et la redistribue vers les plaines voisines.",
+        "Plusieurs grands cours d’eau y prennent leur source : le Niger, le Sénégal et la Gambie.",
+        "Le surnom rappelle un réservoir qui alimente en eau toute la région, jusqu’à Saint-Louis et Banjul."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Distance sur une carte",
+      "enonce": "Sur une carte à l’échelle 1/5 000 000, Dakar et Abidjan sont séparées de 22 cm à vol d’oiseau. Calculez la distance réelle.",
+      "corrige_etapes": [
+        "L’échelle 1/5 000 000 signifie que 1 cm représente 5 000 000 cm, soit 50 km.",
+        "Distance réelle : $22 \\times 50 = 1\\,100$ km.",
+        "Par la route, la distance réelle serait plus grande, car les routes ne suivent pas la ligne droite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Décrire un gradient",
+      "enonce": "Décrivez en cinq lignes le changement de milieux et d’activités quand on va de Tombouctou, au Mali, vers Abidjan, en Côte d’Ivoire.",
+      "corrige_etapes": [
+        "Au départ, à Tombouctou, on est dans le Sahara et le Sahel : pluie très faible, steppe et élevage nomade.",
+        "Vers le Sud, on entre dans la savane (Sikasso) : plus de pluie, culture du mil, du coton et de l’arachide.",
+        "Près d’Abidjan, la forêt dense reçoit plus de 1 500 mm de pluie et permet les plantations de cacao, de café et de palmiers.",
+        "Les pluies augmentent donc régulièrement du Nord vers le Sud et la végétation devient plus dense."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avantages et handicaps de l’enclavement",
+      "enonce": "Pourquoi un pays enclavé comme le Mali dépend-il des ports voisins ? Citez deux conséquences économiques.",
+      "corrige_etapes": [
+        "Le Mali n’a pas de port : ses exportations (coton, or) et ses importations passent par Dakar, Abidjan ou d’autres ports voisins.",
+        "Conséquence 1 : les frais de transport par route ou par rail augmentent le prix des produits importés.",
+        "Conséquence 2 : le pays dépend de la sécurité, des routes et des accords avec ses voisins. D’où l’intérêt du corridor Dakar–Bamako."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Afrique de l’Ouest",
+      "enonce": "Sujet : sans carte, présentez l’Afrique de l’Ouest en un paragraphe d’une dizaine de lignes. Vous préciserez sa situation, ses trois catégories d’États, ses grands fleuves et la succession de ses milieux du Nord au Sud.",
+      "corrige_etapes": [
+        "Situation : l’Afrique de l’Ouest se trouve à l’extrémité occidentale du continent, entre le Sahara au Nord et l’Atlantique à l’Ouest et au Sud, sur environ 6 millions de km².",
+        "États : 16 États dont trois enclavés (Mali, Burkina Faso, Niger), douze côtiers et un insulaire (Cap-Vert).",
+        "Fleuves : le Niger, le Sénégal, la Gambie et la Volta, dont les trois premiers naissent au Fouta-Djalon.",
+        "Milieux : du Nord au Sud, désert, Sahel, savane puis forêt, la pluie augmentant de moins de 100 mm à plus de 1 500 mm par an.",
+        "Contrôle : situation, catégories, fleuves, zonation, au moins un chiffre exact."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel État d’Afrique de l’Ouest est enclavé ?",
+      "options": [
+        "Le Sénégal",
+        "Le Burkina Faso",
+        "Le Ghana",
+        "Le Bénin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Burkina Faso n’a aucun accès à la mer."
+    },
+    {
+      "question": "Combien d’États compte l’Afrique de l’Ouest dans ce chapitre ?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "54"
+      ],
+      "correctIndex": 2,
+      "explanation": "On en compte 16 : 3 enclavés, 12 côtiers, 1 insulaire."
+    },
+    {
+      "question": "Quel État est un archipel de l’Atlantique ?",
+      "options": [
+        "Le Togo",
+        "Le Cap-Vert",
+        "La Gambie",
+        "La Guinée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Cap-Vert, au large de Dakar."
+    },
+    {
+      "question": "Quel est le plus long fleuve de la région ?",
+      "options": [
+        "Le Niger",
+        "Le Sénégal",
+        "La Gambie",
+        "La Volta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Niger mesure environ 4 200 km."
+    },
+    {
+      "question": "Quel massif est le « château d’eau » de la région ?",
+      "options": [
+        "L’Aïr",
+        "Le Fouta-Djalon",
+        "Le mont Cameroun",
+        "L’Atlas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Fouta-Djalon donne naissance au Niger, au Sénégal et à la Gambie."
+    },
+    {
+      "question": "Quelle est la succession des milieux du Nord au Sud ?",
+      "options": [
+        "Forêt, savane, Sahel, désert",
+        "Désert, Sahel, savane, forêt",
+        "Savane, désert, forêt, Sahel",
+        "Sahel, forêt, désert, savane"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pluie augmente du Sahara vers le golfe de Guinée."
+    },
+    {
+      "question": "Que signifie le mot Sahel ?",
+      "options": [
+        "La forêt",
+        "Le rivage",
+        "Le fleuve",
+        "La montagne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Du mot arabe qui signifie « rivage » du désert."
+    },
+    {
+      "question": "Quel pays est le plus peuplé de la région ?",
+      "options": [
+        "Le Ghana",
+        "Le Niger",
+        "Le Nigeria",
+        "La Guinée"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus de 220 millions d’habitants."
+    },
+    {
+      "question": "Sur une carte au 1/10 000 000, 3 cm représentent :",
+      "options": [
+        "30 km",
+        "300 km",
+        "3 000 km",
+        "3 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 cm représente 100 km, donc 3 cm représentent 300 km."
+    },
+    {
+      "question": "Quel élément d’une carte explique la signification des couleurs ?",
+      "options": [
+        "Le titre",
+        "La légende",
+        "L’échelle",
+        "L’orientation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La légende donne le sens des signes et des couleurs."
+    },
+    {
+      "question": "Quel pays est enclavé à l’intérieur du Sénégal ?",
+      "options": [
+        "La Guinée-Bissau",
+        "La Gambie",
+        "Le Mali",
+        "La Mauritanie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Gambie longe le fleuve du même nom et sépare la Casamance du reste du Sénégal."
+    }
+  ],
+  "fiche_memo": [
+    "L’Afrique de l’Ouest : environ 6 millions de km², 16 États, plus de 400 millions d’habitants.",
+    "Enclavés : Mali, Burkina Faso, Niger ; insulaire : Cap-Vert ; les autres sont côtiers.",
+    "Fouta-Djalon : château d’eau (Niger, Sénégal, Gambie).",
+    "Zonation du Nord au Sud : désert, Sahel, savane, forêt ; la pluie augmente.",
+    "Fleuves : Niger (4 200 km), Sénégal, Gambie, Volta.",
+    "Lire une carte : titre, légende, échelle, orientation."
+  ],
+  "lexique": [
+    {
+      "terme": "Pays enclavé",
+      "definition": "État sans aucun accès direct à la mer."
+    },
+    {
+      "terme": "Archipel",
+      "definition": "Ensemble d’îles proches les unes des autres."
+    },
+    {
+      "terme": "Sahel",
+      "definition": "Bande de steppe qui borde le Sahara au Sud, entre désert et savane."
+    },
+    {
+      "terme": "Zonation",
+      "definition": "Succession de bandes de climats et de végétations selon la latitude."
+    },
+    {
+      "terme": "Château d’eau",
+      "definition": "Massif très arrosé d’où partent plusieurs grands fleuves."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et la distance réelle."
+    },
+    {
+      "terme": "Hivernage",
+      "definition": "Saison des pluies au Sénégal, de juin à octobre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un pays enclavé ?",
+      "back": "Un État sans accès direct à la mer : Mali, Burkina Faso, Niger."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels fleuves naissent au Fouta-Djalon ?",
+      "back": "Le Niger, le Sénégal et la Gambie."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décrire la zonation ?",
+      "back": "Du Nord au Sud : désert, Sahel, savane, forêt, avec la pluie et une activité."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie Sahel ?",
+      "back": "Le rivage du désert : bande de steppe entre Sahara et savane."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer une distance sur une carte ?",
+      "back": "Mesurer en cm puis multiplier par l’échelle."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le pays le plus peuplé d’Afrique de l’Ouest ?",
+      "back": "Le Nigeria, plus de 220 millions d’habitants."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique de l’Ouest",
+  "resume_court": "Situer l’Afrique de l’Ouest sur le planisphère, nommer ses États (sahéliens enclavés, côtiers, insulaire), décrire son relief, ses fleuves, sa zonation climatique du Nord au Sud et sa population, et apprendre à lire une carte régionale.",
+  "schemas": [
+    {
+      "id": "4e-geo-01-zonation",
+      "titre": "La zonation de l’Afrique de l’Ouest et ses fleuves",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Afrique de l’Ouest : du Nord au Sud, quatre bandes de milieux naturels (désert, Sahel, savane, forêt) et les grands fleuves qui naissent au Fouta-Djalon\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Afrique de l’Ouest : quatre bandes du Nord au Sud</text>\n  <rect x=\"20\" y=\"40\" width=\"440\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Désert (Sahara) : moins de 100 mm de pluie</text><text x=\"240\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Nord du Mali, du Niger, de la Mauritanie</text>\n  <rect x=\"20\" y=\"104\" width=\"440\" height=\"60\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sahel : 200 à 600 mm de pluie</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Steppe, élevage : Louga, Linguère, Tombouctou, Agadez</text>\n  <rect x=\"20\" y=\"168\" width=\"440\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Savane (Soudan) : 600 à 1 200 mm de pluie</text><text x=\"240\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Coton, arachide, mil : Kaolack, Bobo-Dioulasso, Sikasso</text>\n  <rect x=\"20\" y=\"232\" width=\"440\" height=\"60\" rx=\"8\" fill=\"#BBF7D0\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Forêt dense : plus de 1 500 mm de pluie</text><text x=\"240\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cacao, café, palmier : Abidjan, Kumasi, Conakry</text>\n  <path d=\"M 482 40 L 482 292\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"474,284 482,300 490,284\" fill=\"#0F172A\"/>\n  <text x=\"482\" y=\"316\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus de pluie, plus de verdure</text>\n  <rect x=\"520\" y=\"40\" width=\"180\" height=\"252\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"610\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">Grands fleuves</text>\n  <text x=\"610\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Niger : 4 200 km</text><text x=\"610\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Guinée, Mali, Niger, Nigeria</text>\n  <text x=\"610\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Sénégal : 1 750 km</text><text x=\"610\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Guinée, Mali, Mauritanie, Sénégal</text>\n  <text x=\"610\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Gambie : 1 100 km</text><text x=\"610\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Guinée, Sénégal, Gambie</text>\n  <text x=\"610\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Volta : Burkina, Ghana</text>\n  <text x=\"610\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Source commune :</text><text x=\"610\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">le Fouta-Djalon</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Du Nord au Sud, le désert, le Sahel, la savane et la forêt se succèdent à mesure que la pluie augmente."
+        },
+        {
+          "num": 2,
+          "label": "Les fleuves Niger, Sénégal et Gambie naissent tous au Fouta-Djalon, en Guinée."
+        },
+        {
+          "num": 3,
+          "label": "Chaque bande de milieu correspond à des activités agricoles et à des villes caractéristiques."
+        }
+      ]
+    }
+  ]
+}

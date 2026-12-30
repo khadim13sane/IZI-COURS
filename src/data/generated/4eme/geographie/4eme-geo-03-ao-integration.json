@@ -1,0 +1,497 @@
+{
+  "id": "4eme-geo-03-ao-integration",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les problèmes d’intégration en Afrique de l’Ouest",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir l’intégration régionale et expliquer pourquoi elle est nécessaire.",
+    "Présenter les objectifs et réalisations de la CEDEAO, de l’UEMOA et des organisations techniques.",
+    "Expliquer les obstacles économiques, politiques et matériels.",
+    "Distinguer CEDEAO et UEMOA."
+  ],
+  "prerequis": [
+    "Connaître la localisation et les États de l’Afrique de l’Ouest (chapitre 1).",
+    "Connaître les problèmes de développement (chapitre 2).",
+    "Savoir ce qu’est une frontière et une monnaie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce qu’une monnaie commune ?",
+      "options": [
+        "Une monnaie utilisée par plusieurs États",
+        "Une pièce rare",
+        "Une monnaie ancienne",
+        "Un impôt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le franc CFA est utilisé par huit États de l’UEMOA."
+    },
+    {
+      "question": "Dans quelle ville se trouve le siège de la BCEAO ?",
+      "options": [
+        "Abidjan",
+        "Dakar",
+        "Lomé",
+        "Bamako"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Banque centrale des États de l’Afrique de l’Ouest est installée à Dakar."
+    },
+    {
+      "question": "Que signifie intégrer des pays ?",
+      "options": [
+        "Les séparer",
+        "Les rapprocher et les faire coopérer",
+        "Les mettre en guerre",
+        "Fermer les frontières"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’intégration rapproche les économies et les politiques."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi s’unir ?",
+      "introduction": [
+        "Un camion qui part de Dakar pour Bamako traverse au moins une frontière, plusieurs postes de contrôle et deux réseaux routiers. Chaque arrêt coûte du temps et de l’argent. Si les États voisins avaient une réglementation commune, le voyage serait plus simple et les produits moins chers. C’est l’idée de l’intégration régionale : rapprocher les États pour qu’ils échangent, produisent et se défendent ensemble."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des frontières héritées de la colonisation",
+          "contenu": [
+            "Les frontières actuelles ont été tracées à la fin du XIXe siècle par les puissances coloniales, sans tenir compte des peuples. Elles ont découpé des ensembles humains et économiques : le Sénégal et la Gambie, par exemple, forment un territoire historique unique coupé en deux. Après les indépendances des années 1960, les États sont restés petits : beaucoup ont moins de 20 millions d’habitants et des marchés nationaux étroits, peu attractifs pour les usines.",
+            "S’unir permet de créer un **grand marché**, de partager des infrastructures coûteuses (barrages, routes, ports), de négocier ensemble avec les partenaires étrangers et de lutter ensemble contre les crises (sécheresse, insécurité, épidémies)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Qu’est-ce que l’intégration régionale ?",
+          "contenu": [
+            "L’**intégration régionale** est le rapprochement progressif d’États voisins qui décident d’unifier leurs règles. Elle peut avoir plusieurs niveaux : une **zone de libre-échange** (suppression des droits de douane entre membres), une **union douanière** (tarif commun vis-à-vis de l’extérieur), un **marché commun** (circulation libre des marchandises, des personnes et des capitaux) et une **union monétaire** (monnaie unique). Plus le niveau est élevé, plus l’intégration est profonde, mais plus elle demande de confiance entre les États."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-03-organisations"
+      ]
+    },
+    {
+      "titre": "Les organisations de la région",
+      "introduction": [
+        "La région compte de nombreuses organisations, les unes à vocation générale, les autres spécialisées dans un domaine précis."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La CEDEAO",
+          "contenu": [
+            "La **Communauté économique des États de l’Afrique de l’Ouest (CEDEAO)** a été créée en **1975** par le **traité de Lagos**, avec quinze États au départ. Son siège est à Abuja, au Nigeria. Elle vise à créer un marché commun, à favoriser la libre circulation des personnes (passeport et carte d’identité CEDEAO, séjour sans visa de 90 jours), à développer les échanges, et aussi à maintenir la paix : elle a envoyé des forces d’interposition au Liberia, en Sierra Leone et en Gambie.",
+            "La composition de la CEDEAO a évolué : début 2025, le Mali, le Burkina Faso et le Niger, réunis dans l’Alliance des États du Sahel, ont annoncé leur retrait. Cette situation récente rappelle que l’intégration dépend aussi de la politique. L’organisation compte aujourd’hui douze États membres, et les discussions se poursuivent sur les relations futures."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’UEMOA et le franc CFA",
+          "contenu": [
+            "L’**Union économique et monétaire ouest-africaine (UEMOA)** a été créée en **1994**, avec un traité signé à Dakar. Elle regroupe huit États : Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal et Togo. Ses membres partagent une **monnaie commune**, le **franc CFA**, émis par la **Banque centrale des États de l’Afrique de l’Ouest (BCEAO)**, dont le siège est à Dakar. Ils appliquent aussi un **tarif extérieur commun** : un même droit de douane pour les produits venus de l’extérieur.",
+            "L’UEMOA a facilité les paiements et la stabilité des prix. La monnaie unique est critiquée par certains, qui y voient un reste de la période coloniale, et des réformes sont discutées, avec le projet d’une monnaie commune CEDEAO appelée Eco."
+          ],
+          "tableau": {
+            "titre": "CEDEAO et UEMOA",
+            "headers": [
+              "Critère",
+              "CEDEAO",
+              "UEMOA"
+            ],
+            "rows": [
+              [
+                "Création",
+                "1975 (traité de Lagos)",
+                "1994 (traité de Dakar)"
+              ],
+              [
+                "Nombre d’États",
+                "15 au départ, 12 aujourd’hui",
+                "8"
+              ],
+              [
+                "Monnaie",
+                "Plusieurs : franc CFA, naira, cedi",
+                "Une seule : franc CFA"
+              ],
+              [
+                "Objectifs",
+                "Marché commun, libre circulation, paix",
+                "Union économique et monétaire, tarif commun"
+              ],
+              [
+                "Siège",
+                "Abuja (Nigeria)",
+                "Ouagadougou (Burkina Faso)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les organisations techniques",
+          "contenu": [
+            "Plusieurs organisations s’occupent d’un domaine précis. L’**OMVS** (Organisation pour la mise en valeur du fleuve Sénégal, 1972), qui réunit le Sénégal, le Mali, la Mauritanie et la Guinée, gère les barrages de Diama (qui empêche la remontée de l’eau salée) et de Manantali (électricité et irrigation). L’**OMVG** (1978) gère le bassin du fleuve Gambie. Le **CILSS** (Comité permanent inter-États de lutte contre la sécheresse dans le Sahel, 1973) coordonne la recherche et les alertes contre la sécheresse et la faim.",
+            "Ces organisations montrent que la coopération fonctionne bien quand l’intérêt est clair et précis : partager l’eau et l’électricité d’un fleuve profite à tous les riverains."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Des obstacles à l’intégration",
+      "introduction": [
+        "Malgré cinquante ans d’efforts, les échanges entre pays ouest-africains restent faibles : environ 10 à 15 % du commerce total de la région, contre plus de 60 % entre pays européens. Plusieurs obstacles l’expliquent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les obstacles matériels et économiques",
+          "contenu": [
+            "Les **routes et les voies ferrées** ont été construites à l’époque coloniale pour relier l’intérieur aux ports (Dakar, Abidjan, Lagos) et non les pays entre eux. Le chemin de fer Dakar–Bamako, ouvert en 1923, est aujourd’hui très dégradé. Les **tracasseries routières** (contrôles multiples, paiements informels, lenteurs aux frontières) coûtent cher aux transporteurs. Les **monnaies multiples** (franc CFA, naira, cedi, dalasi) compliquent les paiements.",
+            "Les économies sont aussi peu **complémentaires** : beaucoup de pays produisent les mêmes matières premières (arachide, coton, cacao) et se concurrencent, plutôt que de se vendre des produits fabriqués. Enfin, les écarts de taille sont immenses : le Nigeria pèse à lui seul plus de la moitié de la richesse de la CEDEAO."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas CEDEAO (15 États au départ, 1975, plusieurs monnaies) et UEMOA (8 États, 1994, une monnaie). Ne confondez pas non plus le droit de circuler, souvent respecté sur le papier, et la libre circulation réelle, freinée par les contrôles. Quand on demande des obstacles, classez-les : matériels (transport), économiques (monnaies, concurrence) et politiques (crises, méfiance)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les obstacles politiques et sécuritaires",
+          "contenu": [
+            "Les **coups d’État**, les conflits armés, le terrorisme dans le Sahel et les tensions entre voisins ralentissent la coopération. Les États hésitent à abandonner une part de leur **souveraineté** au profit d’institutions communes. Le retrait récent de trois États de la CEDEAO montre que l’intégration reste fragile. La faiblesse des moyens des organisations, qui dépendent beaucoup des contributions de leurs membres, limite aussi leurs actions."
+          ],
+          "methode": {
+            "titre": "Répondre à une question sur l’intégration",
+            "etapes": [
+              "Définir l’intégration et dire pourquoi elle est utile.",
+              "Citer les organisations avec leur date et leurs membres.",
+              "Donner les réalisations (monnaie, circulation, barrages).",
+              "Classer les obstacles : matériels, économiques, politiques.",
+              "Proposer une piste : routes régionales, simplification des contrôles."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la part du commerce régional",
+              "enonce": "Un pays échange pour 1 000 milliards de FCFA avec le monde, dont 120 milliards avec ses voisins de la région. Quelle est la part du commerce régional ?",
+              "etapes": [
+                "On divise la part régionale par le total : $120 \\div 1\\,000 = 0{,}12$.",
+                "On convertit en pourcentage : $0{,}12 \\times 100 = 12\\ \\%$."
+              ],
+              "conclusion": "Le commerce régional représente 12 % du total, un niveau typique de l’Afrique de l’Ouest, très inférieur à celui de l’Europe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "CEDEAO ou UEMOA ?",
+      "enonce": "Pour chaque phrase, dites s’il s’agit de la CEDEAO ou de l’UEMOA : a) elle a créé le franc CFA commun à huit États ; b) elle a été fondée en 1975 à Lagos ; c) son siège est à Abuja.",
+      "corrige_etapes": [
+        "a) UEMOA : huit États, une monnaie commune, le franc CFA, émis par la BCEAO.",
+        "b) CEDEAO : fondée par le traité de Lagos en 1975.",
+        "c) CEDEAO : son siège est à Abuja, au Nigeria. Le siège de l’UEMOA est à Ouagadougou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Un fleuve, une organisation",
+      "enonce": "Citez l’organisation qui gère le fleuve Sénégal, ses membres et deux ouvrages qu’elle a réalisés.",
+      "corrige_etapes": [
+        "L’OMVS, créée en 1972, réunit le Sénégal, le Mali, la Mauritanie et la Guinée.",
+        "Elle a construit le barrage de Diama, qui bloque la remontée de l’eau salée, et celui de Manantali, qui produit de l’électricité et régule le débit.",
+        "Ces ouvrages profitent aux quatre pays : irrigation, énergie et navigation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Part du commerce régional",
+      "enonce": "Un pays exporte pour 800 milliards de FCFA, dont 96 milliards vers ses voisins de la CEDEAO. Calculez la part du commerce régional.",
+      "corrige_etapes": [
+        "On divise : $96 \\div 800 = 0{,}12$.",
+        "Cela fait $12\\ \\%$ des exportations.",
+        "Ce résultat est comparable à la moyenne régionale (10 à 15 %) et très faible face aux échanges entre pays européens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Trois obstacles à la circulation",
+      "enonce": "Un transporteur de Dakar vers Bamako signale des retards. Citez trois obstacles qu’il peut rencontrer et dites à quelle catégorie ils appartiennent.",
+      "corrige_etapes": [
+        "Matériel : l’état dégradé de certaines routes et l’abandon du chemin de fer Dakar–Bamako.",
+        "Économique : les frais liés aux contrôles multiples et aux changes de monnaies hors UEMOA.",
+        "Politique et sécuritaire : l’insécurité dans certaines zones sahéliennes et les tensions entre États."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pour ou contre une monnaie unique",
+      "enonce": "Donnez un avantage et un risque d’une monnaie commune pour toute la CEDEAO.",
+      "corrige_etapes": [
+        "Avantage : plus besoin de changer d’argent, donc des échanges plus simples et moins chers entre voisins.",
+        "Risque : des économies très différentes (le Nigeria est beaucoup plus grand) peuvent avoir du mal à suivre une même politique monétaire.",
+        "Il faut donc des règles communes sur la dette et l’inflation avant d’adopter une monnaie unique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les problèmes d’intégration",
+      "enonce": "Sujet : malgré l’existence de la CEDEAO et de l’UEMOA, l’intégration ouest-africaine progresse lentement. Présentez les deux organisations puis expliquez trois obstacles et proposez une solution, en une dizaine de lignes.",
+      "corrige_etapes": [
+        "Organisations : la CEDEAO, créée en 1975, vise un marché commun et la libre circulation ; l’UEMOA, créée en 1994, réunit huit États qui partagent le franc CFA.",
+        "Obstacles : transports insuffisants entre pays, contrôles et tracasseries aux frontières, monnaies multiples, économies concurrentes et crises politiques.",
+        "Conséquence : les échanges régionaux ne représentent que 10 à 15 % du commerce total.",
+        "Solution : construire des routes et voies ferrées régionales, simplifier les contrôles aux frontières, et harmoniser les règles.",
+        "Contrôle : deux organisations avec dates, trois obstacles classés, une solution."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année a été créée la CEDEAO ?",
+      "options": [
+        "1960",
+        "1975",
+        "1994",
+        "2002"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par le traité de Lagos en 1975."
+    },
+    {
+      "question": "Combien d’États composent l’UEMOA ?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "54"
+      ],
+      "correctIndex": 0,
+      "explanation": "Huit États : Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo."
+    },
+    {
+      "question": "Quelle monnaie est commune aux huit États de l’UEMOA ?",
+      "options": [
+        "Le naira",
+        "Le cedi",
+        "Le franc CFA",
+        "L’euro"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le franc CFA, émis par la BCEAO."
+    },
+    {
+      "question": "Où se trouve le siège de la BCEAO ?",
+      "options": [
+        "Abuja",
+        "Dakar",
+        "Accra",
+        "Bamako"
+      ],
+      "correctIndex": 1,
+      "explanation": "À Dakar."
+    },
+    {
+      "question": "Quel organisme lutte contre la sécheresse au Sahel ?",
+      "options": [
+        "Le CILSS",
+        "L’OMVG",
+        "L’UEMOA",
+        "La BAD"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Comité permanent inter-États de lutte contre la sécheresse dans le Sahel."
+    },
+    {
+      "question": "Quel barrage régule le fleuve Sénégal et produit de l’électricité ?",
+      "options": [
+        "Akosombo",
+        "Manantali",
+        "Kainji",
+        "Assouan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Manantali, géré dans le cadre de l’OMVS."
+    },
+    {
+      "question": "Quelle part du commerce ouest-africain se fait entre voisins ?",
+      "options": [
+        "10 à 15 %",
+        "60 %",
+        "90 %",
+        "100 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 10 à 15 %, ce qui est faible."
+    },
+    {
+      "question": "Quel est un obstacle matériel à l’intégration ?",
+      "options": [
+        "Des routes insuffisantes entre pays voisins",
+        "Trop d’autoroutes",
+        "Une seule monnaie mondiale",
+        "L’absence de marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les réseaux ont été conçus pour relier les ports, non les voisins entre eux."
+    },
+    {
+      "question": "Qu’est-ce qu’un marché commun ?",
+      "options": [
+        "Un marché de quartier",
+        "Un espace où marchandises, capitaux et personnes circulent librement",
+        "Un port",
+        "Un pays"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est un espace économique sans barrière entre membres."
+    },
+    {
+      "question": "Quel pays pèse plus de la moitié de la richesse de la CEDEAO ?",
+      "options": [
+        "Le Nigeria",
+        "Le Togo",
+        "La Gambie",
+        "Le Cap-Vert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Nigeria est de loin la plus grande économie de la région."
+    },
+    {
+      "question": "Pourquoi les frontières héritées de la colonisation posent-elles problème ?",
+      "options": [
+        "Elles ont découpé des ensembles humains et économiques",
+        "Elles sont trop droites",
+        "Elles n’existent plus",
+        "Elles sont toutes maritimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont créé de petits États aux marchés étroits."
+    }
+  ],
+  "fiche_memo": [
+    "Intégration régionale : rapprocher des États voisins pour créer un grand marché.",
+    "CEDEAO : 1975, traité de Lagos, siège à Abuja ; UEMOA : 1994, 8 États, franc CFA, BCEAO à Dakar.",
+    "OMVS (1972) : fleuve Sénégal, barrages de Diama et Manantali ; OMVG : fleuve Gambie ; CILSS : sécheresse.",
+    "Échanges entre voisins : seulement 10 à 15 % du commerce total.",
+    "Obstacles : transports, tracasseries, monnaies multiples, concurrence, crises politiques.",
+    "Début 2025 : le Mali, le Burkina Faso et le Niger ont annoncé leur retrait de la CEDEAO."
+  ],
+  "lexique": [
+    {
+      "terme": "Intégration régionale",
+      "definition": "Rapprochement d’États voisins qui unifient progressivement leurs règles."
+    },
+    {
+      "terme": "Marché commun",
+      "definition": "Espace où marchandises, capitaux et personnes circulent librement."
+    },
+    {
+      "terme": "Union monétaire",
+      "definition": "Ensemble d’États qui partagent la même monnaie."
+    },
+    {
+      "terme": "Tarif extérieur commun",
+      "definition": "Droit de douane identique appliqué par tous les membres aux produits venus de l’extérieur."
+    },
+    {
+      "terme": "Souveraineté",
+      "definition": "Pouvoir d’un État de décider seul sur son territoire."
+    },
+    {
+      "terme": "Franc CFA",
+      "definition": "Monnaie commune des huit États de l’UEMOA, émise par la BCEAO."
+    },
+    {
+      "terme": "Tracasseries",
+      "definition": "Contrôles et formalités excessifs qui retardent la circulation des marchandises."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’intégration régionale ?",
+      "back": "Le rapprochement progressif d’États voisins qui unifient leurs règles."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Date et lieu de création de la CEDEAO ?",
+      "back": "1975, traité de Lagos."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien d’États dans l’UEMOA et quelle monnaie ?",
+      "back": "Huit États, le franc CFA."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment classer les obstacles à l’intégration ?",
+      "back": "Matériels, économiques et politiques."
+    },
+    {
+      "tag": "Définition",
+      "front": "À quoi servent les barrages de Diama et de Manantali ?",
+      "back": "Diama bloque l’eau salée ; Manantali produit l’électricité et régule le fleuve."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle part du commerce se fait entre voisins ?",
+      "back": "Environ 10 à 15 %."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique de l’Ouest",
+  "resume_court": "Pourquoi les États ouest-africains cherchent à s’unir, les organisations d’intégration (CEDEAO, UEMOA, OMVS, OMVG, CILSS), leurs réalisations (libre circulation, monnaie commune, aménagement des fleuves) et les obstacles qui freinent encore l’intégration.",
+  "schemas": [
+    {
+      "id": "4e-geo-03-organisations",
+      "titre": "Les organisations d’intégration en Afrique de l’Ouest",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des organisations d’intégration en Afrique de l’Ouest : la CEDEAO au centre, l’UEMOA à l’intérieur avec le franc CFA, et les organisations techniques OMVS, OMVG et CILSS\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les organisations d’intégration ouest-africaines</text>\n  <rect x=\"20\" y=\"40\" width=\"440\" height=\"260\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">CEDEAO : 1975, traité de Lagos</text>\n  <text x=\"240\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marché commun, libre circulation, 15 États au départ</text>\n  <rect x=\"50\" y=\"104\" width=\"380\" height=\"120\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">UEMOA : 1994, traité de Dakar</text>\n  <text x=\"240\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">8 États, une monnaie : le franc CFA</text>\n  <text x=\"240\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sénégal, Mali, Burkina Faso, Niger, Côte d’Ivoire,</text><text x=\"240\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bénin, Togo, Guinée-Bissau</text>\n  <text x=\"240\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Banque centrale : BCEAO, siège à Dakar</text>\n  <text x=\"240\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hors UEMOA : Nigeria (naira), Ghana (cedi), Guinée</text><text x=\"240\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gambie, Sierra Leone, Liberia, Cap-Vert</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">OMVS : 1972</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuve Sénégal</text><text x=\"595\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diama, Manantali</text>\n  <rect x=\"490\" y=\"132\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">OMVG : 1978</text><text x=\"595\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuve Gambie</text><text x=\"595\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et fleuve Kaba</text>\n  <rect x=\"490\" y=\"224\" width=\"210\" height=\"76\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">CILSS : 1973</text><text x=\"595\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lutte contre la sécheresse</text><text x=\"595\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">au Sahel, siège à Ouagadougou</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La CEDEAO (1975) est la grande organisation régionale, à vocation économique et politique."
+        },
+        {
+          "num": 2,
+          "label": "L’UEMOA (1994) regroupe huit États qui partagent le franc CFA et une banque centrale à Dakar."
+        },
+        {
+          "num": 3,
+          "label": "OMVS, OMVG et CILSS sont des organisations techniques : fleuves et lutte contre la sécheresse."
+        }
+      ]
+    }
+  ]
+}

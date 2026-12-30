@@ -1,0 +1,481 @@
+{
+  "id": "4eme-geo-04-afrique-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "L’Afrique : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner les dimensions et le nombre d’États de l’Afrique.",
+    "Expliquer pourquoi l’Afrique est un continent chaud.",
+    "Nommer les mers, océans, détroits et canaux qui l’entourent.",
+    "Situer les cinq sous-régions et quelques pays de chacune."
+  ],
+  "prerequis": [
+    "Connaître l’équateur, les tropiques et les points cardinaux (6ème).",
+    "Connaître la localisation de l’Afrique de l’Ouest (chapitre 1).",
+    "Savoir lire une carte (titre, légende, échelle)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de continents sont traversés à la fois par l’équateur et les deux tropiques ?",
+      "options": [
+        "Aucun",
+        "Un seul",
+        "Deux",
+        "Tous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seule l’Afrique est dans ce cas."
+    },
+    {
+      "question": "Quel océan borde l’Afrique à l’Ouest ?",
+      "options": [
+        "L’océan Indien",
+        "L’océan Atlantique",
+        "L’océan Pacifique",
+        "L’océan Arctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dakar se trouve sur l’Atlantique."
+    },
+    {
+      "question": "Quel pays africain est célèbre pour le canal de Suez ?",
+      "options": [
+        "Le Maroc",
+        "L’Égypte",
+        "Le Kenya",
+        "L’Afrique du Sud"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canal de Suez traverse l’Égypte."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un continent immense au cœur de la zone chaude",
+      "introduction": [
+        "Quand on regarde un planisphère, l’Afrique apparaît comme un continent massif, presque centré sur le méridien de Greenwich et sur l’équateur. Du Nord au Sud, un avion mettrait plus de dix heures à la traverser. Comprendre sa position permet de comprendre ses climats, ses paysages et ses échanges avec le reste du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dimensions et États",
+          "contenu": [
+            "L’Afrique couvre environ **30,3 millions de km²**, soit près de **20 % des terres émergées** du globe. C’est le **deuxième plus grand continent** après l’Asie. Elle s’étend sur environ 8 000 km du Nord au Sud, de la Tunisie à l’Afrique du Sud, et sur environ 7 500 km d’Est en Ouest. Elle compte **54 États** reconnus et plus de **1,4 milliard d’habitants**. Le plus grand État par la superficie est l’Algérie, le plus peuplé est le Nigeria.",
+            "Le Sahara occidental est un territoire dont le statut reste discuté ; on parle donc de 54 États reconnus plus ce territoire. Le Sénégal, avec environ 197 000 km², est un État de taille moyenne.",
+            "Pour se représenter cette immensité, on peut comparer : la superficie de l’Afrique représente près de trois fois celle de l’Europe. Le trajet aérien entre Dakar et Nairobi dépasse 6 000 km, soit plus de sept heures de vol, alors que Dakar et Bamako ne sont séparées que d’environ 1 200 km. Cette taille explique la grande variété des paysages, des peuples et des situations économiques."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une position intertropicale unique",
+          "contenu": [
+            "L’Afrique est le **seul continent traversé à la fois par l’équateur** (latitude 0°), **le tropique du Cancer** (23° 26’ Nord) et **le tropique du Capricorne** (23° 26’ Sud). Elle est donc située presque entièrement entre les deux tropiques, dans la **zone intertropicale** où le soleil est haut dans le ciel toute l’année. C’est ce qui explique sa chaleur générale et l’importance des déserts et des savanes.",
+            "Les extrémités du continent sont : au Nord le cap Blanc en Tunisie ; au Sud le cap des Aiguilles en Afrique du Sud ; à l’Ouest la pointe des Almadies, près de Dakar ; à l’Est le cap Hafun en Somalie. Le Sénégal possède donc le point le plus occidental du continent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas l’équateur (ligne à 0° de latitude, qui traverse le Gabon, la République démocratique du Congo, l’Ouganda et le Kenya) et le tropique du Cancer (23° Nord, qui traverse l’Algérie, la Libye et l’Égypte). Pour situer une ligne sur un schéma, cherchez les pays qu’elle traverse. Attention enfin à ne pas écrire que l’Afrique est « un pays » : c’est un continent de 54 États."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-04-situation"
+      ]
+    },
+    {
+      "titre": "Les limites maritimes et les passages stratégiques",
+      "introduction": [
+        "L’Afrique est entourée d’eau presque de tous les côtés, et ses côtes ont peu de découpures. Quelques passages étroits ont une importance mondiale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Mers et océans bordiers",
+          "contenu": [
+            "Au Nord, la **mer Méditerranée** sépare l’Afrique de l’Europe. Au Nord-Est, la **mer Rouge** la sépare de l’Asie (péninsule Arabique). À l’Est et au Sud-Est s’étend l’**océan Indien**, avec la grande île de Madagascar. À l’Ouest et au Sud-Ouest, l’**océan Atlantique** borde le continent, de Dakar au cap de Bonne-Espérance. Ces façades maritimes ont toujours permis des échanges : routes de l’or, des épices et du commerce atlantique.",
+            "Les côtes africaines sont relativement rectilignes : peu de golfes profonds (hormis le golfe de Guinée) et peu de péninsules (seule la corne de l’Afrique en forme une). Ce relief côtier explique que les bons ports naturels soient rares.",
+            "Dakar fait exception : située à l’extrémité de la presqu’île du Cap-Vert, elle bénéficie d’une rade abritée et d’une position avancée dans l’Atlantique, sur la route maritime entre l’Europe, l’Amérique et l’Afrique du Sud. C’est une des raisons pour lesquelles son port est l’un des plus importants de l’Afrique de l’Ouest."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Détroits et canaux",
+          "contenu": [
+            "Le **détroit de Gibraltar** (14 km de large environ) relie la Méditerranée à l’Atlantique, entre le Maroc et l’Espagne. Le **canal de Suez**, creusé en Égypte et ouvert en 1869, relie la Méditerranée à la mer Rouge, évitant de contourner l’Afrique par le cap de Bonne-Espérance. Le **détroit de Bab el-Mandeb** relie la mer Rouge à l’océan Indien. Le **canal du Mozambique** sépare Madagascar du continent.",
+            "Le canal de Suez est l’une des routes maritimes les plus fréquentées du monde : une part importante du commerce entre l’Europe et l’Asie y transite. Il rapporte des revenus importants à l’Égypte."
+          ],
+          "tableau": {
+            "titre": "Passages stratégiques autour de l’Afrique",
+            "headers": [
+              "Passage",
+              "Ce qu’il relie",
+              "Pays concernés"
+            ],
+            "rows": [
+              [
+                "Détroit de Gibraltar",
+                "Méditerranée et Atlantique",
+                "Maroc, Espagne"
+              ],
+              [
+                "Canal de Suez",
+                "Méditerranée et mer Rouge",
+                "Égypte"
+              ],
+              [
+                "Bab el-Mandeb",
+                "Mer Rouge et océan Indien",
+                "Djibouti, Érythrée, Yémen"
+              ],
+              [
+                "Canal du Mozambique",
+                "Océan Indien (entre le continent et Madagascar)",
+                "Mozambique, Madagascar"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les grandes sous-régions",
+      "introduction": [
+        "Pour étudier un continent aussi vaste, on le découpe en grandes régions qui partagent des caractères communs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Cinq sous-régions",
+          "contenu": [
+            "On distingue classiquement cinq sous-régions : l’**Afrique du Nord** (Maroc, Algérie, Tunisie, Libye, Égypte), l’**Afrique de l’Ouest** (Sénégal, Mali, Nigeria, Côte d’Ivoire…), l’**Afrique centrale** (République démocratique du Congo, Cameroun, Gabon, Tchad…), l’**Afrique de l’Est** (Éthiopie, Kenya, Tanzanie, Ouganda…) et l’**Afrique australe** (Afrique du Sud, Angola, Zimbabwe, Namibie…). On parle aussi de l’Afrique subsaharienne pour désigner tout ce qui se trouve au Sud du Sahara, et de l’Afrique du Nord ou arabe au Nord.",
+            "Les Nations unies et l’Union africaine utilisent des découpages qui diffèrent légèrement. L’important est de savoir situer les États par rapport aux grandes sous-régions."
+          ],
+          "methode": {
+            "titre": "Situer un pays africain",
+            "etapes": [
+              "Nommer le continent et la sous-région.",
+              "Donner sa position par rapport à l’équateur ou aux tropiques.",
+              "Citer ses voisins et ses limites maritimes ou terrestres.",
+              "Dire s’il est côtier ou enclavé."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Situer l’Éthiopie",
+              "enonce": "Situez l’Éthiopie en suivant la méthode.",
+              "etapes": [
+                "Continent africain, sous-région Afrique de l’Est.",
+                "Elle est située au Nord de l’équateur, entre l’équateur et le tropique du Cancer.",
+                "Ses voisins sont l’Érythrée, Djibouti, la Somalie, le Kenya, le Soudan du Sud et le Soudan ; elle n’a pas d’accès à la mer."
+              ],
+              "conclusion": "L’Éthiopie est un État enclavé d’Afrique de l’Est qui passe par les ports de Djibouti pour son commerce."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les limites maritimes",
+      "enonce": "Nommez les mers et océans qui entourent l’Afrique au Nord, au Nord-Est, à l’Est et à l’Ouest.",
+      "corrige_etapes": [
+        "Au Nord : la mer Méditerranée, qui sépare l’Afrique de l’Europe.",
+        "Au Nord-Est : la mer Rouge, qui sépare l’Afrique de la péninsule Arabique.",
+        "À l’Est : l’océan Indien ; à l’Ouest : l’océan Atlantique, sur lequel se trouve Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les lignes imaginaires",
+      "enonce": "Quelles lignes traversent l’Afrique ? Citez pour chacune un pays traversé.",
+      "corrige_etapes": [
+        "Le tropique du Cancer traverse l’Algérie, la Libye et l’Égypte.",
+        "L’équateur traverse le Gabon, la République démocratique du Congo, l’Ouganda et le Kenya.",
+        "Le tropique du Capricorne traverse la Namibie, le Botswana et l’Afrique du Sud, ainsi que Madagascar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de proportion",
+      "enonce": "L’Afrique couvre 30,3 millions de km² et les terres émergées du globe environ 149 millions de km². Quelle part de ces terres représente l’Afrique ?",
+      "corrige_etapes": [
+        "On divise : $30{,}3 \\div 149 \\approx 0{,}203$.",
+        "Cela fait environ $20\\ \\%$ des terres émergées.",
+        "L’Afrique est donc le deuxième continent par la taille, après l’Asie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l’Afrique est-elle chaude ?",
+      "enonce": "Expliquez en quatre phrases pourquoi l’Afrique est un continent chaud et pourquoi cela explique l’existence de grands déserts.",
+      "corrige_etapes": [
+        "L’Afrique est traversée par l’équateur et se trouve presque entièrement entre les deux tropiques, dans la zone intertropicale.",
+        "Dans cette zone, le soleil est haut dans le ciel toute l’année, donc les températures sont élevées.",
+        "Aux abords des tropiques, l’air est sec et les pluies sont rares : c’est là que se trouvent le Sahara au Nord et le Kalahari et le Namib au Sud.",
+        "La chaleur dépend donc de la latitude, et la sécheresse de la circulation de l’air."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L’importance du canal de Suez",
+      "enonce": "Pourquoi le canal de Suez est-il important pour le commerce mondial ? Quel chemin les bateaux devraient-ils prendre sans lui ?",
+      "corrige_etapes": [
+        "Le canal relie la Méditerranée à la mer Rouge : il raccourcit fortement le trajet entre l’Europe et l’Asie.",
+        "Sans lui, les bateaux devraient contourner toute l’Afrique en passant par le cap de Bonne-Espérance, ce qui ajoute plusieurs milliers de kilomètres et plusieurs jours.",
+        "Il rapporte aussi des revenus importants à l’Égypte, qui perçoit un droit de passage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Afrique",
+      "enonce": "Sujet : présentez la situation de l’Afrique en une dizaine de lignes : dimensions, nombre d’États, position par rapport à l’équateur et aux tropiques, limites maritimes et sous-régions. Citez deux passages stratégiques.",
+      "corrige_etapes": [
+        "L’Afrique couvre environ 30,3 millions de km² et compte 54 États reconnus et plus de 1,4 milliard d’habitants. C’est le deuxième continent par la taille.",
+        "Elle est traversée par l’équateur et les deux tropiques, ce qui en fait un continent chaud, surtout situé dans la zone intertropicale.",
+        "Elle est entourée par la Méditerranée, la mer Rouge, l’océan Indien et l’océan Atlantique.",
+        "On y distingue cinq sous-régions : Nord, Ouest, Centre, Est et Australe. Les passages stratégiques sont le détroit de Gibraltar et le canal de Suez.",
+        "Contrôle : chiffres exacts, lignes imaginaires, quatre étendues d’eau, cinq sous-régions, deux passages."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie approximative de l’Afrique ?",
+      "options": [
+        "10 millions de km²",
+        "30,3 millions de km²",
+        "44 millions de km²",
+        "5 millions de km²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 30,3 millions de km²."
+    },
+    {
+      "question": "Combien d’États l’Afrique compte-t-elle ?",
+      "options": [
+        "16",
+        "28",
+        "54",
+        "102"
+      ],
+      "correctIndex": 2,
+      "explanation": "54 États reconnus."
+    },
+    {
+      "question": "Quel continent est plus grand que l’Afrique ?",
+      "options": [
+        "L’Europe",
+        "L’Asie",
+        "L’Océanie",
+        "L’Amérique du Sud"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Asie est le premier ; l’Afrique est la deuxième."
+    },
+    {
+      "question": "Quel passage relie la Méditerranée à la mer Rouge ?",
+      "options": [
+        "Gibraltar",
+        "Le canal de Suez",
+        "Bab el-Mandeb",
+        "Le canal de Panama"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canal de Suez, en Égypte."
+    },
+    {
+      "question": "Quel détroit sépare le Maroc de l’Espagne ?",
+      "options": [
+        "Gibraltar",
+        "Suez",
+        "Bab el-Mandeb",
+        "Le Bosphore"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le détroit de Gibraltar relie Méditerranée et Atlantique."
+    },
+    {
+      "question": "Pourquoi l’Afrique est-elle un continent chaud ?",
+      "options": [
+        "Elle est près du pôle",
+        "Elle est surtout entre les deux tropiques",
+        "Elle n’a pas d’océan",
+        "Elle est sous la mer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle se situe dans la zone intertropicale."
+    },
+    {
+      "question": "Quel océan borde l’Afrique à l’Est ?",
+      "options": [
+        "Atlantique",
+        "Indien",
+        "Pacifique",
+        "Arctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’océan Indien."
+    },
+    {
+      "question": "Dans quelle sous-région se trouve le Sénégal ?",
+      "options": [
+        "Afrique du Nord",
+        "Afrique de l’Ouest",
+        "Afrique australe",
+        "Afrique de l’Est"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Sénégal est en Afrique de l’Ouest."
+    },
+    {
+      "question": "Quel est le point le plus occidental du continent ?",
+      "options": [
+        "Le cap Blanc",
+        "La pointe des Almadies, près de Dakar",
+        "Le cap des Aiguilles",
+        "Le cap Hafun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Almadies, près de Dakar."
+    },
+    {
+      "question": "Quel pays africain est le plus peuplé ?",
+      "options": [
+        "L’Égypte",
+        "Le Nigeria",
+        "L’Algérie",
+        "Le Kenya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Nigeria compte plus de 220 millions d’habitants."
+    },
+    {
+      "question": "Quelle île est située dans l’océan Indien, à l’Est du continent ?",
+      "options": [
+        "Madagascar",
+        "Cap-Vert",
+        "Gorée",
+        "Sicile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Madagascar est séparée du continent par le canal du Mozambique."
+    }
+  ],
+  "fiche_memo": [
+    "Afrique : environ 30,3 millions de km², 54 États, plus de 1,4 milliard d’habitants.",
+    "Seul continent traversé par l’équateur, le tropique du Cancer et le tropique du Capricorne.",
+    "Mers et océans : Méditerranée, mer Rouge, océan Indien, océan Atlantique.",
+    "Passages : Gibraltar, canal de Suez, Bab el-Mandeb, canal du Mozambique.",
+    "Cinq sous-régions : Nord, Ouest, Centre, Est, Australe.",
+    "Les Almadies, à Dakar, sont le point le plus occidental du continent."
+  ],
+  "lexique": [
+    {
+      "terme": "Zone intertropicale",
+      "definition": "Zone comprise entre le tropique du Cancer et le tropique du Capricorne."
+    },
+    {
+      "terme": "Équateur",
+      "definition": "Ligne imaginaire à 0° de latitude qui partage la Terre en deux hémisphères."
+    },
+    {
+      "terme": "Tropique",
+      "definition": "Ligne imaginaire à environ 23° 26’ de latitude Nord (Cancer) ou Sud (Capricorne)."
+    },
+    {
+      "terme": "Détroit",
+      "definition": "Bras de mer étroit entre deux terres, qui relie deux mers ou océans."
+    },
+    {
+      "terme": "Canal",
+      "definition": "Voie d’eau creusée par l’homme pour relier deux mers."
+    },
+    {
+      "terme": "Sous-région",
+      "definition": "Grand ensemble d’États voisins à l’intérieur d’un continent."
+    },
+    {
+      "terme": "Terres émergées",
+      "definition": "Parties de la surface du globe qui ne sont pas recouvertes par les océans."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quelles lignes traversent l’Afrique ?",
+      "back": "L’équateur, le tropique du Cancer et le tropique du Capricorne."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien d’États et quelle superficie ?",
+      "back": "54 États, environ 30,3 millions de km²."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la zone intertropicale ?",
+      "back": "La zone entre les deux tropiques, où il fait chaud toute l’année."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que relie le canal de Suez ?",
+      "back": "La Méditerranée et la mer Rouge."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment situer un pays africain ?",
+      "back": "Continent et sous-région, ligne imaginaire, voisins, accès à la mer."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelles sont les cinq sous-régions ?",
+      "back": "Nord, Ouest, Centre, Est et Australe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : L’Afrique",
+  "resume_court": "Situer l’Afrique sur le planisphère : dimensions, position par rapport à l’équateur et aux tropiques, mers, océans, détroits et canaux qui l’entourent, extrémités du continent et cinq grandes sous-régions.",
+  "schemas": [
+    {
+      "id": "4e-geo-04-situation",
+      "titre": "Situation de l’Afrique : lignes, mers et passages",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du continent africain : contour simplifié traversé par le tropique du Cancer, l’équateur et le tropique du Capricorne, entouré de la Méditerranée, de la mer Rouge, de l’océan Indien et de l’océan Atlantique, avec les détroits et canaux principaux\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">L’Afrique : un continent traversé par l’équateur et les deux tropiques</text>\n  <rect x=\"20\" y=\"30\" width=\"400\" height=\"280\" rx=\"8\" fill=\"#DBEAFE\" opacity=\"0.5\"/>\n  <polygon points=\"90,60 160,48 215,62 262,92 300,86 296,150 336,196 288,238 262,288 232,292 212,254 200,196 150,176 98,150 70,104\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"104\" x2=\"400\" y2=\"104\" stroke=\"#E85D3F\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"40\" y1=\"176\" x2=\"400\" y2=\"176\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"40\" y1=\"248\" x2=\"400\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"78\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#E85D3F\" font-weight=\"700\">Cancer</text><text x=\"78\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Équateur</text><text x=\"88\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#E85D3F\" font-weight=\"700\">Capricorne</text>\n  <text x=\"190\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">Méditerranée</text>\n  <text x=\"300\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#3B82F6\">Mer Rouge</text>\n  <text x=\"382\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">Océan Indien</text>\n  <text x=\"48\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">Océan</text><text x=\"48\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">Atlantique</text>\n  <text x=\"230\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Sahara</text><text x=\"180\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Afrique centrale</text>\n  <circle cx=\"82\" cy=\"132\" r=\"4\" fill=\"#E85D3F\"/><text x=\"104\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Dakar</text>\n  <text x=\"188\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Gibraltar</text>\n  <rect x=\"440\" y=\"40\" width=\"260\" height=\"266\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"570\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Repères</text>\n  <text x=\"570\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">30,3 millions de km²</text><text x=\"570\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 20 % des terres émergées</text>\n  <text x=\"570\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">54 États reconnus</text>\n  <text x=\"570\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Plus de 1,4 milliard d’habitants</text>\n  <text x=\"570\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Passages : Gibraltar, canal de Suez,</text><text x=\"570\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bab el-Mandeb, canal du Mozambique</text>\n  <text x=\"570\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Cinq sous-régions :</text><text x=\"570\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Nord, Ouest, Centre, Est, Australe</text>\n  <text x=\"570\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Seul continent traversé par</text><text x=\"570\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les deux tropiques et l’équateur</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le tropique du Cancer, l’équateur et le tropique du Capricorne traversent l’Afrique."
+        },
+        {
+          "num": 2,
+          "label": "La Méditerranée, la mer Rouge, l’océan Indien et l’océan Atlantique entourent le continent."
+        },
+        {
+          "num": 3,
+          "label": "Dakar se trouve sur la pointe occidentale, face à l’Atlantique."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "id": "4eme-geo-07-afrique-cooperation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La coopération internationale et l’aide au développement",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Distinguer coopération bilatérale, multilatérale, décentralisée et Sud-Sud.",
+    "Citer les principaux acteurs de l’aide en Afrique et des exemples de projets.",
+    "Analyser les avantages et les limites de l’aide internationale.",
+    "Expliquer ce qu’est un partenariat équitable."
+  ],
+  "prerequis": [
+    "La pauvreté et la dépendance de l’Afrique (chapitre 6).",
+    "Les organisations régionales d’Afrique de l’Ouest (chapitre 3).",
+    "Notions de dette, de don et de prêt."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une aide donnée directement par un pays à un autre est :",
+      "options": [
+        "Multilatérale",
+        "Bilatérale",
+        "Privée",
+        "Locale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bilatérale : entre deux États."
+    },
+    {
+      "question": "Que signifie ONG ?",
+      "options": [
+        "Organisation non gouvernementale",
+        "Office national de gestion",
+        "Organisation nationale générale",
+        "Ordre des nations géantes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une ONG est une association indépendante des États."
+    },
+    {
+      "question": "Quel est le siège de la Banque africaine de développement ?",
+      "options": [
+        "Dakar",
+        "Abidjan",
+        "Addis-Abeba",
+        "Nairobi"
+      ],
+      "correctIndex": 1,
+      "explanation": "La BAD a son siège à Abidjan."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi et comment coopérer ?",
+      "introduction": [
+        "Pour construire une route, un hôpital ou un barrage, un État africain a besoin d’argent, de techniciens et de machines que son budget ne peut pas toujours fournir. Il fait alors appel à la coopération internationale : des partenaires étrangers financent ou réalisent des projets avec lui. Le Grand Théâtre national de Dakar, le Musée des civilisations noires ou le Train express régional sont des exemples de projets réalisés avec des partenaires étrangers."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les besoins de financement",
+          "contenu": [
+            "Les États africains doivent financer des **infrastructures** (routes, ports, aéroports, électricité), des **services sociaux** (écoles, hôpitaux, eau potable) et lutter contre des fléaux (paludisme, sida, famine). Leurs ressources fiscales sont limitées, car beaucoup d’activités sont informelles et la dette absorbe une partie du budget. L’**aide publique au développement (APD)** désigne l’ensemble des dons et prêts à taux avantageux accordés par des États ou des institutions aux pays en développement.",
+            "Un **don** n’a pas à être remboursé ; un **prêt** doit l’être avec des intérêts, même si ceux-ci sont plus faibles que sur le marché. Les prêts augmentent la dette du pays."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les trois formes principales de coopération",
+          "contenu": [
+            "La coopération **bilatérale** unit deux États : le Sénégal et le Japon (agence JICA, qui a financé des écoles et des centres de pêche), le Sénégal et la France (Agence française de développement), le Sénégal et la Chine, les États-Unis ou la Turquie. La coopération **multilatérale** passe par des organisations internationales financées par plusieurs États : l’ONU et ses agences (PNUD, UNICEF pour l’enfance, UNESCO pour l’éducation et la culture, OMS pour la santé, PAM pour l’alimentation), la Banque mondiale, le Fonds monétaire international, l’Union européenne et la Banque africaine de développement (BAD). La coopération **décentralisée** associe des collectivités locales, par exemple des jumelages entre communes sénégalaises et villes étrangères, et des **ONG** (Croix-Rouge, Médecins sans frontières, associations locales)."
+          ],
+          "tableau": {
+            "titre": "Les formes de coopération",
+            "headers": [
+              "Forme",
+              "Acteurs",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Bilatérale",
+                "Deux États",
+                "Sénégal et Japon (JICA), Sénégal et France (AFD)"
+              ],
+              [
+                "Multilatérale",
+                "Organisations internationales",
+                "ONU (UNICEF, OMS, PAM), Banque mondiale, BAD, Union européenne"
+              ],
+              [
+                "Décentralisée",
+                "Communes, régions, associations",
+                "Jumelages de villes, projets d’eau et d’école"
+              ],
+              [
+                "ONG",
+                "Associations indépendantes des États",
+                "Croix-Rouge, Médecins sans frontières"
+              ],
+              [
+                "Sud-Sud",
+                "Pays en développement entre eux",
+                "Maroc, Inde, Brésil, Chine, Turquie avec l’Afrique"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-07-formes"
+      ]
+    },
+    {
+      "titre": "Les acteurs africains et la coopération Sud-Sud",
+      "introduction": [
+        "Les Africains ne sont pas seulement bénéficiaires : ils organisent eux-mêmes leur coopération et nouent de nouveaux partenariats."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’Union africaine et la BAD",
+          "contenu": [
+            "L’**Union africaine (UA)**, créée en 2002 à Durban en remplacement de l’Organisation de l’unité africaine (1963), a son siège à Addis-Abeba, en Éthiopie. Elle compte 55 membres, dont les 54 États et le Sahara occidental, et vise la paix, la coopération et l’intégration. Elle a lancé le **NEPAD** (Nouveau partenariat pour le développement de l’Afrique) en 2001 et l’**Agenda 2063**. La **Banque africaine de développement (BAD)**, fondée en 1964 et installée à Abidjan, finance des routes, des barrages, des écoles et des projets agricoles dans les pays africains."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La coopération Sud-Sud",
+          "contenu": [
+            "La coopération **Sud-Sud** rapproche des pays en développement ou émergents : Chine, Inde, Brésil, Turquie, Maroc, Afrique du Sud. La Chine construit des routes, des stades et des hôpitaux et achète des matières premières ; l’Inde propose des formations et des crédits ; le Maroc investit dans les banques et les télécommunications en Afrique de l’Ouest. Ces partenariats diversifient les possibilités, mais posent aussi des questions : endettement, achat des matières premières sans transformation, faible emploi de la main-d’œuvre locale.",
+            "La diaspora africaine, c’est-à-dire les Africains installés à l’étranger, joue aussi un rôle : les envois d’argent des migrants vers leurs familles sont parfois plus importants que l’aide publique. Au Sénégal, ces transferts représentent environ 10 % de la richesse nationale et soutiennent la consommation, le logement et l’éducation."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas bilatérale (entre deux États, par exemple Sénégal–Japon) et multilatérale (par une organisation de plusieurs États, par exemple UNICEF ou BAD). Une ONG n’est ni un État ni une organisation internationale : c’est une association indépendante. Enfin, ne dites pas que toute aide est un don : beaucoup de financements sont des prêts, qui augmentent la dette."
+        }
+      ]
+    },
+    {
+      "titre": "Limites de l’aide et partenariat équitable",
+      "introduction": [
+        "L’aide permet de réaliser des projets utiles, mais elle n’est pas une solution miracle. Elle a des avantages et des limites qu’il faut savoir présenter."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Avantages et limites",
+          "contenu": [
+            "L’aide finance des équipements essentiels, des campagnes de vaccination, des programmes de nutrition et des formations. Elle permet de répondre rapidement aux urgences (inondations, famines, épidémies). Mais elle a aussi des limites : elle peut créer une **dépendance** si elle remplace les efforts locaux ; les **prêts** alourdissent la dette ; certaines aides sont **liées** (le pays doit acheter des produits ou employer des entreprises du pays donateur) ; elle est parfois soumise à des **conditions** politiques ou économiques ; les projets sont parfois mal adaptés aux besoins locaux ou mal entretenus après le départ des partenaires."
+          ],
+          "methode": {
+            "titre": "Évaluer un projet de coopération",
+            "etapes": [
+              "Identifier le type de coopération et les acteurs.",
+              "Dire quel besoin le projet satisfait et pour qui.",
+              "Relever les avantages (emplois, services) et les limites (dette, dépendance, entretien).",
+              "Conclure : le projet est-il durable et profite-t-il vraiment à la population ?"
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Classer un projet",
+              "enonce": "L’UNICEF organise une campagne de vaccination dans la région de Kolda, financée par plusieurs États. De quel type de coopération s’agit-il ? Quel est le risque à long terme ?",
+              "etapes": [
+                "L’UNICEF est une agence de l’ONU, donc une organisation internationale financée par plusieurs États : c’est une coopération multilatérale.",
+                "Le risque est la dépendance : si le pays ne forme pas lui-même son personnel de santé et ne finance pas ses stocks de vaccins, le programme s’arrête quand l’aide s’arrête."
+              ],
+              "conclusion": "Il s’agit d’une coopération multilatérale utile, à compléter par la formation locale et le financement national."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Vers un partenariat gagnant-gagnant",
+          "contenu": [
+            "De plus en plus, les Africains demandent de passer de l’aide à un **partenariat équitable** : investissements productifs, transferts de technologie, formation de cadres africains, transformation sur place des matières premières, respect des priorités nationales. Le Sénégal s’appuie sur le Plan Sénégal émergent, lancé en 2014, pour orienter les partenaires vers les secteurs prioritaires. L’idée est que chaque partie en tire un avantage, d’où l’expression **gagnant-gagnant**. La réussite dépend aussi de la transparence dans l’usage des fonds et de la capacité des États à négocier de bons contrats."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Bilatérale ou multilatérale ?",
+      "enonce": "Classez : a) un pont construit grâce à un accord entre le Sénégal et la Chine ; b) un programme d’alimentation scolaire du PAM ; c) un prêt de la BAD pour une route ; d) un jumelage entre la commune de Saint-Louis et une ville étrangère.",
+      "corrige_etapes": [
+        "a) Bilatérale : accord entre deux États.",
+        "b) et c) Multilatérales : le PAM est une agence de l’ONU et la BAD est une banque régionale financée par plusieurs États.",
+        "d) Décentralisée : elle associe deux collectivités locales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Don ou prêt ?",
+      "enonce": "Un pays reçoit 40 milliards de FCFA sous forme de don et 60 milliards sous forme de prêt remboursable avec 2 % d’intérêt par an. Quel montant d’intérêt annuel doit-il payer ? Quelle forme alourdit la dette ?",
+      "corrige_etapes": [
+        "Les intérêts annuels portent sur le prêt : $60 \\times 0{,}02 = 1{,}2$ milliard de FCFA.",
+        "Le don de 40 milliards n’a pas à être remboursé.",
+        "Le prêt alourdit la dette : il faut rembourser 60 milliards plus les intérêts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les acteurs de l’Union africaine",
+      "enonce": "Où se trouvent les sièges de l’Union africaine et de la Banque africaine de développement ? En quelle année l’Union africaine a-t-elle remplacé l’Organisation de l’unité africaine ?",
+      "corrige_etapes": [
+        "Le siège de l’Union africaine est à Addis-Abeba, en Éthiopie.",
+        "Le siège de la BAD est à Abidjan, en Côte d’Ivoire.",
+        "L’Union africaine a été créée en 2002 en remplacement de l’Organisation de l’unité africaine, fondée en 1963."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Limites de l’aide",
+      "enonce": "Expliquez pourquoi une aide peut parfois créer une dépendance. Donnez deux limites de l’aide.",
+      "corrige_etapes": [
+        "Si l’aide remplace l’effort local, le pays ne développe pas ses propres capacités et se retrouve en difficulté quand l’aide s’arrête.",
+        "Limite 1 : les prêts augmentent la dette et pèsent sur le budget.",
+        "Limite 2 : certaines aides sont liées à l’achat de produits ou à l’emploi d’entreprises du pays donateur, ce qui réduit les bénéfices locaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un partenariat équitable",
+      "enonce": "Proposez trois règles pour qu’un projet de coopération soit réellement gagnant-gagnant pour le Sénégal et son partenaire.",
+      "corrige_etapes": [
+        "Règle 1 : employer et former des techniciens sénégalais pour assurer le transfert de compétences.",
+        "Règle 2 : transformer sur place une partie des ressources pour créer de la valeur ajoutée et des emplois.",
+        "Règle 3 : prévoir l’entretien et le financement après le projet, et publier les contrats pour assurer la transparence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Coopération et aide au développement",
+      "enonce": "Sujet : présentez en une dizaine de lignes les formes de coopération internationale dont bénéficie l’Afrique, puis montrez les limites de l’aide et ce qu’est un partenariat équitable.",
+      "corrige_etapes": [
+        "Formes : bilatérale (entre deux États comme le Sénégal et le Japon), multilatérale (ONU, Banque mondiale, BAD, Union européenne), décentralisée et ONG (jumelages, Croix-Rouge) et Sud-Sud (Chine, Inde, Maroc).",
+        "Avantages : financement d’infrastructures, de santé, d’éducation et réponse aux urgences.",
+        "Limites : dette si l’aide est un prêt, dépendance, aides liées, conditions et projets mal entretenus.",
+        "Partenariat équitable : investissement productif, transfert de technologie, formation des cadres africains, transparence.",
+        "Contrôle : quatre formes, deux avantages, deux limites, la notion de gagnant-gagnant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une aide du Japon au Sénégal est :",
+      "options": [
+        "Bilatérale",
+        "Multilatérale",
+        "Décentralisée uniquement",
+        "Familiale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre deux États."
+    },
+    {
+      "question": "L’UNICEF est une agence de :",
+      "options": [
+        "L’ONU",
+        "L’Union européenne",
+        "La Chine",
+        "Le Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle s’occupe de l’enfance."
+    },
+    {
+      "question": "Où se trouve le siège de la BAD ?",
+      "options": [
+        "Dakar",
+        "Abidjan",
+        "Accra",
+        "Nairobi"
+      ],
+      "correctIndex": 1,
+      "explanation": "À Abidjan."
+    },
+    {
+      "question": "Où se trouve le siège de l’Union africaine ?",
+      "options": [
+        "Addis-Abeba",
+        "Dakar",
+        "Le Caire",
+        "Lagos"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Éthiopie."
+    },
+    {
+      "question": "Que signifie coopération Sud-Sud ?",
+      "options": [
+        "Entre pays en développement ou émergents",
+        "Entre deux pôles",
+        "Entre pays européens",
+        "Une guerre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chine, Inde, Brésil et pays africains."
+    },
+    {
+      "question": "Qu’est-ce qu’un don ?",
+      "options": [
+        "Un financement non remboursable",
+        "Un prêt",
+        "Un impôt",
+        "Une dette"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n’a pas à être remboursé."
+    },
+    {
+      "question": "Quel est le risque d’un prêt ?",
+      "options": [
+        "Il augmente la dette",
+        "Il supprime les routes",
+        "Il fait baisser les prix",
+        "Il ferme les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut rembourser avec les intérêts."
+    },
+    {
+      "question": "Que signifie ONG ?",
+      "options": [
+        "Organisation non gouvernementale",
+        "Organisme national des gares",
+        "Office des nations générales",
+        "Ordre national géographique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Association indépendante des États."
+    },
+    {
+      "question": "Que désigne l’APD ?",
+      "options": [
+        "Aide publique au développement",
+        "Assemblée du peuple de Dakar",
+        "Association des pays en difficulté",
+        "Agence de promotion du désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dons et prêts avantageux aux pays en développement."
+    },
+    {
+      "question": "Que veut dire « gagnant-gagnant » ?",
+      "options": [
+        "Chaque partenaire en tire un avantage",
+        "Un seul gagne",
+        "Personne ne gagne",
+        "Les deux perdent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Partenariat équitable."
+    },
+    {
+      "question": "Qu’est-ce qu’un jumelage ?",
+      "options": [
+        "Un lien entre deux collectivités locales de pays différents",
+        "Un type de prêt",
+        "Un impôt",
+        "Une route"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une coopération décentralisée."
+    }
+  ],
+  "fiche_memo": [
+    "Formes : bilatérale (2 États), multilatérale (ONU, Banque mondiale, BAD, UE), décentralisée et ONG, Sud-Sud.",
+    "APD : dons et prêts avantageux aux pays en développement.",
+    "Union africaine : 2002, siège à Addis-Abeba, Agenda 2063 ; BAD : 1964, siège à Abidjan.",
+    "Limites : dette, dépendance, aides liées, conditions, projets mal entretenus.",
+    "Don = non remboursable ; prêt = à rembourser avec intérêts.",
+    "Objectif : un partenariat équitable et gagnant-gagnant."
+  ],
+  "lexique": [
+    {
+      "terme": "Coopération bilatérale",
+      "definition": "Coopération entre deux États."
+    },
+    {
+      "terme": "Coopération multilatérale",
+      "definition": "Coopération menée par une organisation internationale qui regroupe plusieurs États."
+    },
+    {
+      "terme": "ONG",
+      "definition": "Organisation non gouvernementale : association indépendante des États."
+    },
+    {
+      "terme": "Aide publique au développement",
+      "definition": "Dons et prêts avantageux accordés aux pays en développement."
+    },
+    {
+      "terme": "Aide liée",
+      "definition": "Aide qui oblige le pays bénéficiaire à acheter dans le pays donateur."
+    },
+    {
+      "terme": "Diaspora",
+      "definition": "Ensemble des personnes originaires d’un pays et installées à l’étranger."
+    },
+    {
+      "terme": "Partenariat gagnant-gagnant",
+      "definition": "Accord dont chaque partie tire un avantage réel."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la coopération bilatérale ?",
+      "back": "Une coopération entre deux États."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la coopération multilatérale ?",
+      "back": "Une coopération par une organisation internationale de plusieurs États."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Citer deux limites de l’aide.",
+      "back": "Dette (prêts) et dépendance ; aides liées ou conditions."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où sont les sièges de l’UA et de la BAD ?",
+      "back": "Addis-Abeba et Abidjan."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la coopération Sud-Sud ?",
+      "back": "Une coopération entre pays en développement ou émergents."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment évaluer un projet de coopération ?",
+      "back": "Acteurs, besoin satisfait, avantages et limites, durabilité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : L’Afrique",
+  "resume_court": "Les formes de la coopération internationale en Afrique (bilatérale, multilatérale, décentralisée et ONG, Sud-Sud), les acteurs (ONU, Banque mondiale, BAD, Union africaine), les réalisations, les limites de l’aide et le passage à un partenariat équitable.",
+  "schemas": [
+    {
+      "id": "4e-geo-07-formes",
+      "titre": "Les formes de coopération autour d’un État africain",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les formes de coopération internationale : bilatérale entre deux États, multilatérale par des organisations, décentralisée et ONG, et coopération Sud-Sud, autour de l’Afrique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les formes de coopération autour d’un État africain</text>\n  <circle cx=\"360\" cy=\"165\" r=\"52\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">État africain</text><text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ex. Sénégal</text>\n  <rect x=\"20\" y=\"44\" width=\"230\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"135\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Bilatérale : deux États</text>\n  <text x=\"135\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Japon (JICA), Chine, France,</text><text x=\"135\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">États-Unis, Turquie</text><text x=\"135\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">accords entre gouvernements</text>\n  <rect x=\"470\" y=\"44\" width=\"230\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"585\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Multilatérale : organisations</text>\n  <text x=\"585\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ONU : PNUD, UNICEF, OMS, PAM</text><text x=\"585\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Banque mondiale, FMI, BAD, UE</text><text x=\"585\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plusieurs États financent</text>\n  <rect x=\"20\" y=\"196\" width=\"230\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"135\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Décentralisée et ONG</text>\n  <text x=\"135\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Jumelages de communes</text><text x=\"135\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Croix-Rouge, ONG locales</text><text x=\"135\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">projets de proximité</text>\n  <rect x=\"470\" y=\"196\" width=\"230\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"585\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud-Sud</text>\n  <text x=\"585\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Entre pays en développement</text><text x=\"585\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Inde, Brésil, Maroc, Chine</text><text x=\"585\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Union africaine</text>\n  <line x1=\"252\" y1=\"110\" x2=\"312\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"468\" y1=\"110\" x2=\"408\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"252\" y1=\"220\" x2=\"312\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"468\" y1=\"220\" x2=\"408\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dons, prêts, expertise, formation</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Coopération bilatérale : entre deux États, par exemple Sénégal et Japon."
+        },
+        {
+          "num": 2,
+          "label": "Coopération multilatérale : par une organisation de plusieurs États, comme l’ONU ou la BAD."
+        },
+        {
+          "num": 3,
+          "label": "Coopération décentralisée, ONG et Sud-Sud complètent ces formes."
+        }
+      ]
+    }
+  ]
+}

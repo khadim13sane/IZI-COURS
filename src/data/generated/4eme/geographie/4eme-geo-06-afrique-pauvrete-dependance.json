@@ -1,0 +1,495 @@
+{
+  "id": "4eme-geo-06-afrique-pauvrete-dependance",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La pauvreté et la dépendance de l’Afrique : facteurs, manifestations et conséquences",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer les facteurs historiques et structurels de la dépendance africaine.",
+    "Mesurer la pauvreté avec le PIB par habitant et l’IDH.",
+    "Décrire les manifestations et les conséquences sociales de la pauvreté.",
+    "Proposer des pistes réalistes pour en sortir."
+  ],
+  "prerequis": [
+    "Les problèmes de développement de l’Afrique de l’Ouest (chapitre 2).",
+    "Les organisations d’intégration (chapitre 3).",
+    "Notions de matière première, de dette et de valeur ajoutée."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que mesure le PIB par habitant ?",
+      "options": [
+        "La richesse produite par personne en moyenne",
+        "La superficie d’un pays",
+        "La température",
+        "La dette"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il divise la richesse produite par le nombre d’habitants."
+    },
+    {
+      "question": "Que signifie IDH ?",
+      "options": [
+        "Indice de Développement Humain",
+        "Indice de Densité Habitée",
+        "Impôt sur le Développement",
+        "Institut du Développement"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’IDH combine santé, éducation et niveau de vie."
+    },
+    {
+      "question": "Quel est l’effet d’une exportation de produits bruts ?",
+      "options": [
+        "Beaucoup de valeur ajoutée locale",
+        "Peu de valeur ajoutée locale",
+        "Aucune importation",
+        "Plus d’usines"
+      ],
+      "correctIndex": 1,
+      "explanation": "La valeur ajoutée est captée par le pays qui transforme."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les facteurs de la pauvreté et de la dépendance",
+      "introduction": [
+        "L’Afrique est souvent décrite comme un continent riche habité par des populations pauvres. Son sous-sol contient une grande partie des réserves mondiales de certains minerais, ses terres arables sont immenses et sa population est jeune. Pourtant, elle compte beaucoup des pays les moins avancés du monde. Pour comprendre ce paradoxe, il faut distinguer plusieurs facteurs, historiques, économiques, naturels et politiques, qui se combinent et s’entretiennent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les facteurs historiques",
+          "contenu": [
+            "La **traite négrière** (du XVe au XIXe siècle) a arraché au continent des millions de personnes, parmi les plus jeunes et les plus actives, et a désorganisé des sociétés entières. L’île de Gorée, au large de Dakar, en rappelle la mémoire. La **colonisation** (surtout de la fin du XIXe siècle aux années 1960) a ensuite organisé les territoires pour servir les besoins des métropoles : on a développé des **cultures de rente** (arachide au Sénégal, cacao en Côte d’Ivoire, coton au Mali) et des mines destinées à l’exportation, et construit des routes et des chemins de fer reliant l’intérieur aux ports, comme la ligne Dakar–Niger.",
+            "Cette organisation a créé une **économie extravertie** : une économie tournée vers l’extérieur, qui exporte des produits bruts et importe des produits fabriqués. Les indépendances (autour de 1960) n’ont pas suffi à la transformer rapidement, car les infrastructures, les habitudes de commerce et les circuits financiers étaient déjà en place."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les facteurs économiques et financiers",
+          "contenu": [
+            "Aujourd’hui encore, beaucoup d’États africains dépendent d’un ou deux produits pour la plus grande part de leurs recettes d’exportation : le pétrole pour l’Angola et le Nigeria, le cuivre pour la Zambie, le cacao pour la Côte d’Ivoire, l’arachide, le phosphate et la pêche pour le Sénégal. Quand les prix mondiaux baissent, les revenus de l’État diminuent, et avec eux les investissements dans les écoles et les hôpitaux.",
+            "La **dette extérieure** aggrave la situation : une partie importante du budget sert à rembourser les prêts et leurs intérêts. Les capitaux étrangers jouent aussi un rôle dans l’économie, parfois sans transfert de technologie. À cela s’ajoute la dépendance **technologique** (les machines et les médicaments sont importés) et **alimentaire** (le Sénégal importe une grande partie de son riz)."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les facteurs naturels, politiques et sociaux",
+          "contenu": [
+            "Parmi les facteurs naturels, on compte les **sécheresses** du Sahel, l’avancée du désert, les inondations et la fragilité des sols. Parmi les facteurs politiques, des **conflits armés** (Sahel, République démocratique du Congo, Soudan, Somalie), des coups d’État, des problèmes de **gouvernance** et de corruption, qui détournent des ressources et découragent les investisseurs. Parmi les facteurs sociaux, la **croissance démographique rapide**, le manque de formation et les inégalités, notamment pour les filles, freinent la productivité."
+          ],
+          "attention": "Méthode et pièges fréquents : n’expliquez pas la pauvreté par un seul facteur, ni en accusant uniquement l’extérieur, ni en accusant uniquement les Africains. Classez les causes en quatre familles (historiques, économiques, naturelles, politiques et sociales) et montrez comment elles se renforcent. Ne confondez pas pauvreté (manque de revenus et de services) et dépendance (besoin de l’étranger pour vendre, acheter et financer)."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-06-cercle"
+      ]
+    },
+    {
+      "titre": "Les manifestations et les conséquences",
+      "introduction": [
+        "La pauvreté se mesure avec des indicateurs, mais elle se vit aussi au quotidien : manque d’eau, de soins, d’école, d’électricité et d’emploi."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Mesurer la pauvreté : PIB par habitant et IDH",
+          "contenu": [
+            "Le **PIB** (produit intérieur brut) est la valeur de tout ce qu’un pays produit en un an. Le **PIB par habitant** s’obtient en le divisant par la population : $\\text{PIB par habitant} = \\dfrac{\\text{PIB}}{\\text{nombre d’habitants}}$. Il donne une moyenne qui cache les inégalités entre riches et pauvres.",
+            "L’**Indice de développement humain (IDH)** est plus complet : il combine trois dimensions, la **santé** (espérance de vie à la naissance), l’**éducation** (durée de scolarisation) et le **niveau de vie** (revenu par habitant). Il est compris entre 0 et 1 : plus il est proche de 1, plus le développement humain est élevé. Une grande partie des pays à IDH faible se trouvent en Afrique subsaharienne, mais d’autres, comme l’île Maurice, les Seychelles ou l’Algérie, ont un IDH élevé : l’Afrique n’est pas homogène."
+          ],
+          "tableau": {
+            "titre": "Les indicateurs de pauvreté",
+            "headers": [
+              "Indicateur",
+              "Ce qu’il mesure",
+              "Limite"
+            ],
+            "rows": [
+              [
+                "PIB par habitant",
+                "Richesse produite par personne, en moyenne",
+                "Cache les inégalités"
+              ],
+              [
+                "IDH",
+                "Santé, éducation, niveau de vie, de 0 à 1",
+                "Ne mesure pas la qualité de la vie ni l’environnement"
+              ],
+              [
+                "Espérance de vie",
+                "Durée moyenne de vie à la naissance",
+                "Moyenne nationale"
+              ],
+              [
+                "Taux d’alphabétisation",
+                "Part des adultes qui savent lire et écrire",
+                "Varie beaucoup entre villes et campagnes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les manifestations dans la vie quotidienne",
+          "contenu": [
+            "Une grande partie de la population vit avec moins de 3 dollars par jour. Beaucoup n’ont pas accès à l’**eau potable**, à l’**électricité** ou à des **soins** de qualité : dans plusieurs pays, il n’y a qu’un médecin pour plus de 5 000 habitants. La **malnutrition** touche de nombreux enfants, et l’insécurité alimentaire s’aggrave quand une sécheresse ou un conflit détruit les récoltes. L’**analphabétisme** reste élevé, surtout chez les femmes en milieu rural. Les logements précaires, les bidonvilles et le secteur informel se multiplient dans les grandes villes, comme à Pikine, Guédiawaye ou Lagos."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les conséquences",
+          "contenu": [
+            "Le manque d’emplois pousse les jeunes vers le **secteur informel** (petits commerces, transport, artisanat), vers l’**exode rural** (départ des campagnes vers les villes) et vers l’**émigration**, parfois dangereuse (pirogues, traversée du désert). Les villes grossissent plus vite que leurs équipements. Les conflits et les crises alimentaires provoquent des **déplacements de populations** et des réfugiés. Enfin, la dépendance limite la capacité des États à décider seuls de leur politique économique."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un PIB par habitant",
+              "enonce": "Un pays produit un PIB de 18 000 milliards de FCFA et compte 20 millions d’habitants. Calculez son PIB par habitant.",
+              "etapes": [
+                "On convertit : 18 000 milliards de FCFA = $18\\,000 \\times 10^{9}$ FCFA $= 1{,}8 \\times 10^{13}$ FCFA.",
+                "On divise par la population : $\\dfrac{1{,}8 \\times 10^{13}}{2 \\times 10^{7}} = 900\\,000$ FCFA."
+              ],
+              "conclusion": "Le PIB par habitant est de 900 000 FCFA par an, soit 75 000 FCFA par mois en moyenne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Comment réduire la dépendance ?",
+      "introduction": [
+        "Plusieurs pistes sont avancées par les États, l’Union africaine et les chercheurs. Aucune n’est suffisante seule, mais leur combinaison peut inverser le cercle de la pauvreté."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Diversifier, transformer, commercer",
+          "contenu": [
+            "La première piste est de **diversifier l’économie** : ne pas dépendre d’un seul produit, développer l’industrie, les services, le numérique et le tourisme. La deuxième est de **transformer sur place** : usines de transformation, de l’arachide, des phosphates, du coton. La troisième est de **commercer davantage entre pays africains** : c’est l’objet de la **ZLECAf**, la Zone de libre-échange continentale africaine, lancée en 2019, qui vise à créer le plus grand marché du monde par le nombre de pays (54 États, plus de 1,3 milliard de consommateurs)."
+          ],
+          "methode": {
+            "titre": "Construire une argumentation sur la dépendance",
+            "etapes": [
+              "Définir la dépendance avec un exemple chiffré ou localisé.",
+              "Donner deux causes de familles différentes (histoire, économie, politique, nature).",
+              "Donner deux conséquences sur la vie des habitants.",
+              "Proposer deux solutions et dire qui peut agir : États, jeunes, partenaires."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Former, gouverner, cultiver",
+          "contenu": [
+            "Former les jeunes, en particulier les filles, est la clé : écoles, formations professionnelles et universités. La **bonne gouvernance** (transparence, lutte contre la corruption, justice) rassure les investisseurs et protège les ressources. La **modernisation agricole** (irrigation, semences, stockage) permet de nourrir la population sans importer autant, comme dans la vallée du fleuve Sénégal où l’on produit du riz. L’**Union africaine** a adopté l’**Agenda 2063**, un plan à cinquante ans pour une Afrique intégrée, prospère et en paix. Des succès existent : le Rwanda, le Botswana, l’île Maurice et le Sénégal ont obtenu des progrès notables en éducation, en santé ou en croissance."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois dimensions de l’IDH",
+      "enonce": "Citez les trois dimensions de l’IDH et dites dans quel intervalle se situe sa valeur.",
+      "corrige_etapes": [
+        "La santé, mesurée par l’espérance de vie à la naissance ; l’éducation, mesurée par la durée de scolarisation ; le niveau de vie, mesuré par le revenu par habitant.",
+        "La valeur de l’IDH est comprise entre 0 et 1.",
+        "Plus l’indice est proche de 1, plus le développement humain est élevé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calcul du PIB par habitant",
+      "enonce": "Un pays produit 9 000 milliards de FCFA et compte 15 millions d’habitants. Calculez son PIB par habitant en FCFA.",
+      "corrige_etapes": [
+        "$9\\,000$ milliards $= 9 \\times 10^{12}$ FCFA et $15$ millions $= 1{,}5 \\times 10^{7}$ habitants.",
+        "$\\dfrac{9 \\times 10^{12}}{1{,}5 \\times 10^{7}} = 6 \\times 10^{5} = 600\\,000$ FCFA par habitant et par an.",
+        "C’est une moyenne : elle ne dit rien sur les inégalités entre les habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Distinguer cause et conséquence",
+      "enonce": "Classez en causes ou en conséquences : a) la traite négrière ; b) le chômage des jeunes ; c) les cultures de rente ; d) l’exode rural ; e) la dette.",
+      "corrige_etapes": [
+        "Causes : a) la traite négrière, c) les cultures de rente, e) la dette, qui entretient la dépendance.",
+        "Conséquences : b) le chômage des jeunes et d) l’exode rural.",
+        "Certains faits sont à la fois cause et conséquence, comme la dette, qui freine l’investissement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le paradoxe africain",
+      "enonce": "Pourquoi dit-on que l’Afrique est un continent riche habité par des populations pauvres ? Appuyez-vous sur deux exemples.",
+      "corrige_etapes": [
+        "Son sous-sol contient de l’or, de la bauxite, du pétrole, du gaz, des phosphates et des terres agricoles immenses.",
+        "Mais ces ressources sont souvent exportées brutes : la valeur ajoutée et les emplois se créent ailleurs, et les revenus sont inégalement répartis.",
+        "Exemples : le cacao ivoirien est exporté en fèves et transformé en chocolat à l’étranger ; les phosphates sénégalais peuvent être transformés en engrais sur place pour créer plus de valeur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La ZLECAf",
+      "enonce": "Qu’est-ce que la ZLECAf ? Pourquoi peut-elle réduire la dépendance de l’Afrique ?",
+      "corrige_etapes": [
+        "La Zone de libre-échange continentale africaine, lancée en 2019, vise à supprimer progressivement les droits de douane entre les États africains.",
+        "Elle crée un grand marché de plus de 1,3 milliard de consommateurs, ce qui encourage les entreprises à produire en Afrique pour l’Afrique.",
+        "Cela réduit la dépendance aux exportations brutes et aux produits importés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Pauvreté et dépendance",
+      "enonce": "Sujet : expliquez en une dizaine de lignes pourquoi l’Afrique reste dépendante de l’extérieur. Vous présenterez deux causes, deux manifestations et deux solutions.",
+      "corrige_etapes": [
+        "Causes : l’héritage de la traite et de la colonisation, qui ont orienté l’économie vers l’exportation de produits bruts ; la dépendance à quelques produits dont les prix varient, et la dette.",
+        "Manifestations : un IDH faible dans beaucoup de pays, un accès insuffisant à l’eau, aux soins et à l’école, le chômage des jeunes et le secteur informel.",
+        "Solutions : transformer sur place les matières premières et développer le commerce entre pays africains grâce à la ZLECAf ; investir dans l’éducation, la santé et la bonne gouvernance.",
+        "Contrôle : deux causes, deux manifestations, deux solutions, un indicateur (PIB par habitant ou IDH) et du vocabulaire (économie extravertie, valeur ajoutée)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que mesure l’IDH ?",
+      "options": [
+        "La santé, l’éducation et le niveau de vie",
+        "La densité",
+        "La température",
+        "La dette"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trois dimensions : santé, éducation, revenu."
+    },
+    {
+      "question": "Quelle valeur l’IDH peut-il prendre ?",
+      "options": [
+        "Entre 0 et 1",
+        "Entre 0 et 100",
+        "Entre -1 et 1",
+        "Entre 1 et 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est compris entre 0 et 1."
+    },
+    {
+      "question": "Qu’est-ce qu’une économie extravertie ?",
+      "options": [
+        "Une économie tournée vers l’exportation de produits bruts",
+        "Une économie fermée",
+        "Une économie sans ports",
+        "Une économie sans agriculture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle dépend de la demande extérieure."
+    },
+    {
+      "question": "Que sont les cultures de rente ?",
+      "options": [
+        "Des cultures destinées à l’exportation",
+        "Des cultures pour la famille",
+        "Des cultures sans eau",
+        "Des cultures interdites"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arachide, cacao, coton."
+    },
+    {
+      "question": "Que signifie ZLECAf ?",
+      "options": [
+        "Zone de libre-échange continentale africaine",
+        "Zone des États du Sahel",
+        "Zone économique du Congo",
+        "Zone de lutte contre la faim"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lancée en 2019."
+    },
+    {
+      "question": "Quel est le PIB par habitant ?",
+      "options": [
+        "PIB divisé par la population",
+        "Population divisée par PIB",
+        "PIB plus population",
+        "PIB multiplié par la superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la richesse produite par personne en moyenne."
+    },
+    {
+      "question": "Quel facteur historique a désorganisé les sociétés africaines ?",
+      "options": [
+        "La traite négrière",
+        "Le tourisme",
+        "L’invention du téléphone",
+        "Les Jeux olympiques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a arraché des millions de personnes au continent."
+    },
+    {
+      "question": "Quelle conséquence a le manque d’emplois pour les jeunes ?",
+      "options": [
+        "Secteur informel, exode rural, émigration",
+        "Moins de villes",
+        "Plus d’usines",
+        "Moins d’habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les jeunes cherchent du travail ailleurs."
+    },
+    {
+      "question": "Que prévoit l’Agenda 2063 ?",
+      "options": [
+        "Un plan de l’Union africaine pour une Afrique intégrée et prospère",
+        "Un plan de l’Europe",
+        "Un traité de pêche",
+        "Un plan de chemin de fer à Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un projet de l’Union africaine sur cinquante ans."
+    },
+    {
+      "question": "Pourquoi le PIB par habitant est-il limité comme indicateur ?",
+      "options": [
+        "Il cache les inégalités",
+        "Il est toujours faux",
+        "Il mesure la température",
+        "Il est interdit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une moyenne ne montre pas la répartition."
+    },
+    {
+      "question": "Quel pays africain a un IDH élevé ?",
+      "options": [
+        "L’île Maurice",
+        "Le Niger",
+        "La Somalie",
+        "Le Soudan du Sud"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’île Maurice figure parmi les IDH les plus élevés d’Afrique."
+    }
+  ],
+  "fiche_memo": [
+    "Facteurs : historiques (traite, colonisation), économiques (exportations brutes, dette), naturels, politiques et sociaux.",
+    "Économie extravertie : tournée vers l’exportation de produits bruts et l’importation de produits finis.",
+    "PIB par habitant = PIB ÷ population ; IDH = santé + éducation + niveau de vie, entre 0 et 1.",
+    "Manifestations : eau, soins, école, emploi insuffisants ; secteur informel, exode, émigration.",
+    "Solutions : diversifier, transformer sur place, ZLECAf, éducation, bonne gouvernance.",
+    "Agenda 2063 : projet de l’Union africaine pour une Afrique intégrée et prospère."
+  ],
+  "lexique": [
+    {
+      "terme": "IDH",
+      "definition": "Indice de développement humain, de 0 à 1, qui combine santé, éducation et niveau de vie."
+    },
+    {
+      "terme": "PIB",
+      "definition": "Valeur de tout ce qu’un pays produit en un an."
+    },
+    {
+      "terme": "Culture de rente",
+      "definition": "Culture destinée surtout à l’exportation (arachide, cacao, coton)."
+    },
+    {
+      "terme": "Économie extravertie",
+      "definition": "Économie tournée vers l’extérieur, qui exporte des produits bruts."
+    },
+    {
+      "terme": "Gouvernance",
+      "definition": "Manière de diriger un État et de gérer ses ressources."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de libre-échange continentale africaine, lancée en 2019."
+    },
+    {
+      "terme": "Insécurité alimentaire",
+      "definition": "Situation d’une population qui n’a pas accès à une nourriture suffisante et saine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que mesure l’IDH ?",
+      "back": "La santé, l’éducation et le niveau de vie, entre 0 et 1."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une économie extravertie ?",
+      "back": "Une économie qui exporte des produits bruts et importe des produits finis."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer le PIB par habitant ?",
+      "back": "Diviser le PIB par le nombre d’habitants."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Citer trois conséquences de la pauvreté.",
+      "back": "Chômage, exode rural, émigration, secteur informel."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Qu’est-ce que la ZLECAf ?",
+      "back": "Un marché commun africain lancé en 2019."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment expliquer la dépendance ?",
+      "back": "Par plusieurs familles de causes qui se renforcent."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : L’Afrique",
+  "resume_court": "Les facteurs historiques, économiques, naturels et politiques de la pauvreté et de la dépendance de l’Afrique, ses manifestations (IDH, accès à l’eau, à la santé, à l’éducation, insécurité alimentaire), ses conséquences (chômage, exode, migrations) et les pistes pour en sortir.",
+  "schemas": [
+    {
+      "id": "4e-geo-06-cercle",
+      "titre": "Le cercle de la pauvreté et de la dépendance",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cercle de la pauvreté et de la dépendance : faibles revenus, faible épargne et investissement, faible productivité, exportation de produits bruts, dette, retour à de faibles revenus ; avec les pistes pour en sortir au centre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le cercle de la pauvreté et de la dépendance</text>\n  <rect x=\"250\" y=\"44\" width=\"220\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Faibles revenus</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de l’État et des familles</text>\n  <line x1=\"472\" y1=\"69\" x2=\"526\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"526,61 540,69 526,77\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"44\" width=\"160\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Peu d’épargne</text><text x=\"625\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et d’investissement</text>\n  <path d=\"M 625 96 L 625 150\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"617,142 625,158 633,142\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"160\" width=\"160\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Faible formation,</text><text x=\"625\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peu de machines</text>\n  <path d=\"M 625 222 L 625 250\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"617,242 625,258 633,242\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"260\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Produits bruts</text><text x=\"625\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">exportés, dette</text>\n  <path d=\"M 543 288 L 360 288\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"376,280 360,288 376,296\" fill=\"#0F172A\"/>\n  <rect x=\"250\" y=\"260\" width=\"220\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prix mondiaux instables</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">recettes irrégulières</text>\n  <path d=\"M 248 288 L 80 288 L 80 72 L 248 72\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><polygon points=\"234,64 250,72 234,80\" fill=\"#0F172A\"/>\n  <rect x=\"130\" y=\"130\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"280\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">Pour en sortir</text>\n  <text x=\"280\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Éducation et formation</text><text x=\"280\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Transformation locale, énergie</text><text x=\"280\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">ZLECAf, bonne gouvernance</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "De faibles revenus limitent l’épargne et l’investissement, donc la formation et les machines."
+        },
+        {
+          "num": 2,
+          "label": "Faute de transformation, le pays exporte brut, dépend des prix mondiaux et s’endette."
+        },
+        {
+          "num": 3,
+          "label": "Éducation, transformation locale, énergie, ZLECAf et bonne gouvernance permettent de rompre le cercle."
+        }
+      ]
+    }
+  ]
+}

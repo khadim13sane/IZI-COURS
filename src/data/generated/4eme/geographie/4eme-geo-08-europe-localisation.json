@@ -1,0 +1,496 @@
+{
+  "id": "4eme-geo-08-europe-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "L’Europe : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner les dimensions de l’Europe et sa position sur le globe.",
+    "Tracer ses limites naturelles avec l’Asie et l’Afrique.",
+    "Nommer ses mers, péninsules et grandes îles.",
+    "Situer les quatre grandes régions et quelques États et capitales."
+  ],
+  "prerequis": [
+    "Localisation de l’Afrique (chapitre 4).",
+    "Connaître les continents et les océans (6ème).",
+    "Savoir lire une carte (titre, légende, échelle)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel hémisphère se situe l’Europe ?",
+      "options": [
+        "Hémisphère Sud",
+        "Hémisphère Nord",
+        "Les deux",
+        "Aucun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toute l’Europe est au Nord de l’équateur."
+    },
+    {
+      "question": "Quelle mer sépare l’Europe de l’Afrique ?",
+      "options": [
+        "La mer Baltique",
+        "La mer Méditerranée",
+        "La mer Rouge",
+        "La mer du Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Méditerranée sépare l’Europe de l’Afrique."
+    },
+    {
+      "question": "Quelle est la capitale de la France ?",
+      "options": [
+        "Madrid",
+        "Paris",
+        "Rome",
+        "Berlin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paris est la capitale de la France."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un petit continent au Nord de l’équateur",
+      "introduction": [
+        "Depuis Dakar, il suffit de quelques heures d’avion pour atteindre l’Europe : environ 3 200 km jusqu’à Madrid et 4 200 km jusqu’à Paris. Le détroit de Gibraltar, qui sépare l’Espagne du Maroc, ne mesure qu’une quinzaine de kilomètres de largeur. L’Europe est donc le continent voisin de l’Afrique, et les liens entre les deux sont anciens, par le commerce, l’histoire et les migrations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dimensions et position",
+          "contenu": [
+            "L’Europe couvre environ **10,2 millions de km²**, soit un peu plus du tiers de la superficie de l’Afrique. Elle compte près de **45 États** (selon que l’on inclut la Russie, la Turquie et le Caucase) et environ 745 millions d’habitants. C’est donc un petit continent, mais très densément peuplé.",
+            "Elle se situe entièrement dans l’**hémisphère Nord**, entre environ 36° et 71° de latitude Nord. Le **cercle polaire arctique** traverse l’extrême nord de la Scandinavie, où l’on observe le soleil de minuit en été et la nuit polaire en hiver. Le **méridien de Greenwich** (0° de longitude) passe par le Royaume-Uni, la France et l’Espagne. L’Europe est dans la zone tempérée, loin de l’équateur et des tropiques, ce qui explique ses climats plus frais que ceux de l’Afrique."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les limites naturelles",
+          "contenu": [
+            "L’Europe est la partie occidentale d’une immense masse continentale appelée l’**Eurasie**. Sa limite avec l’Asie n’est donc pas une mer, mais une ligne conventionnelle : les **monts Oural**, le fleuve Oural, la **mer Caspienne** et la chaîne du **Caucase**. Au Nord, elle est bordée par l’**océan Arctique** ; à l’Ouest par l’**océan Atlantique** ; au Sud par la **mer Méditerranée**, qui la sépare de l’Afrique, et par la **mer Noire** au Sud-Est. Le **Bosphore** et les **Dardanelles** relient la mer Noire à la Méditerranée."
+          ],
+          "attention": "Méthode et pièges fréquents : l’Europe est un continent sans frontière maritime avec l’Asie. On la sépare de l’Asie par une limite conventionnelle (Oural, Caucase) et non par une mer. Ne confondez pas non plus superficie (10,2 millions de km², petite) et population (745 millions d’habitants, nombreuse). Enfin, la Russie est à cheval sur l’Europe et l’Asie : sa capitale, Moscou, est en Europe, mais l’essentiel de son territoire (la Sibérie) est en Asie."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-08-limites"
+      ]
+    },
+    {
+      "titre": "Des côtes découpées et de grandes régions",
+      "introduction": [
+        "Contrairement à l’Afrique, dont les côtes sont rectilignes, l’Europe a un littoral très découpé, avec de nombreuses mers, péninsules et îles. C’est un atout pour la pêche, le commerce maritime et les ports."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Mers, péninsules et îles",
+          "contenu": [
+            "Les principales mers bordières sont la **mer du Nord**, la **mer Baltique**, la **Manche**, la **Méditerranée** et la **mer Noire**. Les grandes **péninsules** sont la péninsule Scandinave (Norvège, Suède), la péninsule Ibérique (Espagne, Portugal), la péninsule Italique (Italie) et la péninsule Balkanique (Grèce, Bulgarie, Serbie…). Parmi les grandes **îles** : la Grande-Bretagne, l’Irlande, l’Islande, la Sicile, la Sardaigne et la Crète.",
+            "Ces côtes découpées ont permis de grands ports : Rotterdam (Pays-Bas), le plus grand port d’Europe, Anvers, Hambourg, Marseille, Barcelone. Beaucoup de navires qui partent de Dakar pour l’Europe y accostent.",
+            "Cette façade maritime explique aussi la densité des échanges : presque aucun point de l’Europe n’est à plus de 500 km d’une mer. Les fleuves navigables, comme le Rhin, le Danube ou la Seine, prolongent les ports vers l’intérieur des terres et relient les grandes villes industrielles à la mer. Pour un élève de Dakar, retenir que l’Europe est un continent « tourné vers la mer » aide à comprendre pourquoi le commerce maritime avec l’Afrique de l’Ouest y a toujours tenu une grande place."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les quatre grandes régions",
+          "contenu": [
+            "On divise l’Europe en quatre ensembles : l’**Europe du Nord** (Scandinavie, pays baltes, Islande), l’**Europe de l’Ouest** (France, Royaume-Uni, Belgique, Pays-Bas, Allemagne, Irlande), l’**Europe du Sud** ou méditerranéenne (Espagne, Portugal, Italie, Grèce) et l’**Europe de l’Est et centrale** (Pologne, Ukraine, Roumanie, Russie…). Chaque région a ses caractères : le Nord est riche et froid, l’Ouest est le cœur industriel et urbain, le Sud est ensoleillé et touristique, l’Est connaît de grandes transformations depuis les années 1990."
+          ],
+          "tableau": {
+            "titre": "Quelques États et capitales d’Europe",
+            "headers": [
+              "Région",
+              "État",
+              "Capitale"
+            ],
+            "rows": [
+              [
+                "Ouest",
+                "France",
+                "Paris"
+              ],
+              [
+                "Ouest",
+                "Royaume-Uni",
+                "Londres"
+              ],
+              [
+                "Ouest",
+                "Allemagne",
+                "Berlin"
+              ],
+              [
+                "Sud",
+                "Espagne",
+                "Madrid"
+              ],
+              [
+                "Sud",
+                "Italie",
+                "Rome"
+              ],
+              [
+                "Nord",
+                "Norvège",
+                "Oslo"
+              ],
+              [
+                "Est",
+                "Pologne",
+                "Varsovie"
+              ],
+              [
+                "Est",
+                "Russie",
+                "Moscou"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’Europe, voisine de l’Afrique",
+      "introduction": [
+        "L’Europe et l’Afrique, séparées par la Méditerranée, sont étroitement liées. Ces liens se lisent sur la carte."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Liens avec le Sénégal",
+          "contenu": [
+            "Depuis Dakar, les avions rejoignent Paris, Madrid ou Lisbonne en quelques heures. Une importante **diaspora sénégalaise** vit en France, en Italie et en Espagne. Les échanges commerciaux sont anciens : l’Union européenne est l’un des principaux partenaires économiques du Sénégal, et beaucoup de produits manufacturés viennent d’Europe, tandis que le Sénégal y exporte des produits de la pêche, des fruits et des légumes. Les deux continents partagent aussi des enjeux communs : migrations, sécurité, climat.",
+            "Le Port autonome de Dakar reçoit chaque semaine des navires venus de Rotterdam, d’Anvers, du Havre ou de Barcelone, qui apportent machines, médicaments, véhicules et produits alimentaires. À l’inverse, des cargaisons de poissons, d’arachide transformée, de produits horticoles et de phosphates quittent le Sénégal vers les ports européens. Étudier l’Europe, c’est donc aussi comprendre un partenaire proche, dont la population, les marchés et les décisions politiques ont des effets directs sur l’économie sénégalaise."
+          ],
+          "methode": {
+            "titre": "Situer un pays européen",
+            "etapes": [
+              "Nommer sa région (Nord, Ouest, Sud, Est) et sa capitale.",
+              "Citer ses voisins et ses mers ou océans.",
+              "Dire s’il est côtier, insulaire ou enclavé.",
+              "Donner une distance approximative par rapport à Dakar si on le demande."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance sur une carte",
+              "enonce": "Sur une carte au 1/20 000 000, la distance entre Dakar et Madrid mesure 16 cm. Quelle est la distance réelle à vol d’oiseau ?",
+              "etapes": [
+                "L’échelle 1/20 000 000 signifie que 1 cm représente 20 000 000 cm, soit 200 km.",
+                "On multiplie : $16 \\times 200 = 3\\,200$ km."
+              ],
+              "conclusion": "Dakar et Madrid sont distantes d’environ 3 200 km à vol d’oiseau."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les limites de l’Europe",
+      "enonce": "Citez les limites de l’Europe au Nord, à l’Ouest, au Sud et à l’Est.",
+      "corrige_etapes": [
+        "Au Nord : l’océan Arctique ; à l’Ouest : l’océan Atlantique.",
+        "Au Sud : la mer Méditerranée, qui la sépare de l’Afrique, et la mer Noire au Sud-Est.",
+        "À l’Est : une limite conventionnelle avec l’Asie formée par les monts Oural, le fleuve Oural, la mer Caspienne et le Caucase."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "États et capitales",
+      "enonce": "Associez chaque capitale à son État : Madrid, Rome, Berlin, Londres, Paris.",
+      "corrige_etapes": [
+        "Madrid : Espagne ; Rome : Italie ; Berlin : Allemagne.",
+        "Londres : Royaume-Uni ; Paris : France.",
+        "Madrid et Rome appartiennent à l’Europe du Sud ; Paris, Londres et Berlin à l’Europe de l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Distance sur une carte",
+      "enonce": "Sur une carte au 1/10 000 000, Dakar et Paris sont séparées de 42 cm. Calculez la distance réelle.",
+      "corrige_etapes": [
+        "L’échelle 1/10 000 000 signifie que 1 cm représente 100 km.",
+        "Distance réelle : $42 \\times 100 = 4\\,200$ km.",
+        "Cette distance à vol d’oiseau correspond à environ six heures d’avion entre Dakar et Paris."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un continent sans mer vers l’Asie",
+      "enonce": "Pourquoi dit-on que la limite entre l’Europe et l’Asie est conventionnelle ? Quel nom donne-t-on à l’ensemble des deux ?",
+      "corrige_etapes": [
+        "L’Europe et l’Asie forment une seule masse de terre continue : il n’existe pas de mer qui les sépare.",
+        "Les géographes ont choisi comme limite les monts Oural, le fleuve Oural, la mer Caspienne et le Caucase.",
+        "On appelle l’ensemble Eurasie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les avantages d’une côte découpée",
+      "enonce": "Citez deux avantages pour l’Europe d’avoir un littoral très découpé, avec de nombreuses péninsules et îles.",
+      "corrige_etapes": [
+        "Avantage 1 : de nombreux ports naturels, comme Rotterdam, Anvers, Hambourg ou Marseille, favorisent le commerce maritime.",
+        "Avantage 2 : la proximité de la mer facilite la pêche, les échanges, le tourisme et modère le climat.",
+        "Presque tous les États européens ont accès à la mer à moins de 500 km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Europe",
+      "enonce": "Sujet : présentez l’Europe en une dizaine de lignes : dimensions, position, limites, côtes, régions, et liens avec le Sénégal.",
+      "corrige_etapes": [
+        "L’Europe couvre environ 10,2 millions de km² et compte près de 45 États et environ 745 millions d’habitants. Elle est entièrement dans l’hémisphère Nord.",
+        "Elle est limitée par l’océan Arctique, l’océan Atlantique, la Méditerranée et la mer Noire, et par les monts Oural et le Caucase à l’Est.",
+        "Ses côtes sont très découpées, avec de grandes péninsules et des îles. On y distingue les régions Nord, Ouest, Sud et Est.",
+        "Elle est voisine de l’Afrique : Dakar est à 3 200 km de Madrid et à 4 200 km de Paris, et une diaspora sénégalaise y vit.",
+        "Contrôle : chiffres, limites, quatre régions, un lien avec le Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie de l’Europe ?",
+      "options": [
+        "3 millions de km²",
+        "10,2 millions de km²",
+        "30 millions de km²",
+        "44 millions de km²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 10,2 millions de km²."
+    },
+    {
+      "question": "Dans quel hémisphère se trouve l’Europe ?",
+      "options": [
+        "Sud",
+        "Nord",
+        "Équatorial",
+        "Antarctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entièrement dans l’hémisphère Nord."
+    },
+    {
+      "question": "Quelle mer sépare l’Europe de l’Afrique ?",
+      "options": [
+        "Baltique",
+        "Méditerranée",
+        "Rouge",
+        "Noire"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Méditerranée."
+    },
+    {
+      "question": "Quelle chaîne marque la limite entre l’Europe et l’Asie ?",
+      "options": [
+        "Les Alpes",
+        "L’Oural",
+        "Les Pyrénées",
+        "L’Atlas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les monts Oural."
+    },
+    {
+      "question": "Comment appelle-t-on l’ensemble Europe et Asie ?",
+      "options": [
+        "L’Eurasie",
+        "L’Océanie",
+        "La Méditerranée",
+        "La Scandinavie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une seule masse continentale."
+    },
+    {
+      "question": "Quelle est la capitale de l’Espagne ?",
+      "options": [
+        "Madrid",
+        "Lisbonne",
+        "Rome",
+        "Paris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Madrid."
+    },
+    {
+      "question": "Quelle péninsule comprend l’Espagne et le Portugal ?",
+      "options": [
+        "Scandinave",
+        "Ibérique",
+        "Balkanique",
+        "Italique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La péninsule Ibérique."
+    },
+    {
+      "question": "Quel est le plus grand port d’Europe ?",
+      "options": [
+        "Rotterdam",
+        "Dakar",
+        "Marseille",
+        "Londres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rotterdam, aux Pays-Bas."
+    },
+    {
+      "question": "Quelle distance à vol d’oiseau sépare Dakar de Paris ?",
+      "options": [
+        "Environ 420 km",
+        "Environ 4 200 km",
+        "Environ 42 000 km",
+        "Environ 42 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 4 200 km."
+    },
+    {
+      "question": "Quel détroit sépare l’Espagne du Maroc ?",
+      "options": [
+        "Gibraltar",
+        "Suez",
+        "Bosphore",
+        "Dover"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 14 km de large."
+    },
+    {
+      "question": "Combien de grandes régions distingue-t-on en Europe ici ?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nord, Ouest, Sud et Est."
+    }
+  ],
+  "fiche_memo": [
+    "Europe : 10,2 millions de km², près de 45 États, environ 745 millions d’habitants.",
+    "Entièrement dans l’hémisphère Nord, entre environ 36° et 71° de latitude Nord.",
+    "Limites : Arctique (Nord), Atlantique (Ouest), Méditerranée (Sud), Oural et Caucase (Est).",
+    "Péninsules : Scandinave, Ibérique, Italique, Balkanique ; îles : Grande-Bretagne, Irlande, Islande.",
+    "Quatre régions : Nord, Ouest, Sud, Est.",
+    "Dakar est à environ 3 200 km de Madrid et 4 200 km de Paris."
+  ],
+  "lexique": [
+    {
+      "terme": "Eurasie",
+      "definition": "Immense masse continentale formée par l’Europe et l’Asie."
+    },
+    {
+      "terme": "Péninsule",
+      "definition": "Terre entourée d’eau de trois côtés et reliée au continent par un isthme."
+    },
+    {
+      "terme": "Cercle polaire arctique",
+      "definition": "Ligne de latitude 66° 34’ Nord, au Nord de laquelle on observe le jour polaire et la nuit polaire."
+    },
+    {
+      "terme": "Méridien de Greenwich",
+      "definition": "Méridien 0°, origine des longitudes."
+    },
+    {
+      "terme": "Détroit",
+      "definition": "Bras de mer étroit entre deux terres."
+    },
+    {
+      "terme": "Littoral découpé",
+      "definition": "Côte très irrégulière avec golfes, caps et péninsules."
+    },
+    {
+      "terme": "Capitale",
+      "definition": "Ville où siègent le gouvernement et les principales institutions d’un État."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quelle est la superficie de l’Europe ?",
+      "back": "Environ 10,2 millions de km²."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle est la limite entre l’Europe et l’Asie ?",
+      "back": "Les monts Oural, la Caspienne et le Caucase."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’Eurasie ?",
+      "back": "La masse continentale formée par l’Europe et l’Asie."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelles sont les quatre régions de l’Europe ?",
+      "back": "Nord, Ouest, Sud et Est."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelles mers bordent l’Europe ?",
+      "back": "Arctique, Atlantique, Méditerranée, mer Noire."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment situer un pays européen ?",
+      "back": "Région, capitale, voisins, mers, accès à la mer."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : L’Europe",
+  "resume_court": "Situer l’Europe : dimensions, position dans l’hémisphère Nord, limites naturelles avec l’Asie et l’Afrique, mers et océans, péninsules et îles, quatre grandes régions, et distances avec le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-geo-08-limites",
+      "titre": "Limites et grandes régions de l’Europe",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Europe : limites naturelles (océan Arctique, océan Atlantique, Méditerranée, mer Noire, Oural, Caucase) et quatre grandes régions, avec les distances depuis Dakar\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Europe : limites et grandes régions</text>\n  <rect x=\"150\" y=\"30\" width=\"420\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"55\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan Arctique : cercle polaire, cap Nord</text>\n  <rect x=\"20\" y=\"82\" width=\"110\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"75\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"75\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"75\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gulf Stream</text>\n  <rect x=\"590\" y=\"82\" width=\"110\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"645\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Limite Est :</text><text x=\"645\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">monts Oural,</text><text x=\"645\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuve Oural,</text><text x=\"645\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caspienne,</text><text x=\"645\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caucase</text>\n  <rect x=\"150\" y=\"82\" width=\"420\" height=\"170\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"166\" y=\"96\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"261\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe du Nord</text><text x=\"261\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Scandinavie, Islande</text>\n  <rect x=\"364\" y=\"96\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"459\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe de l’Est</text><text x=\"459\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pologne, Ukraine, Russie</text>\n  <rect x=\"166\" y=\"168\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"261\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe de l’Ouest</text><text x=\"261\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">France, Allemagne, Royaume-Uni</text>\n  <rect x=\"364\" y=\"168\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"459\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe du Sud</text><text x=\"459\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Espagne, Italie, Grèce</text>\n  <rect x=\"150\" y=\"264\" width=\"420\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"289\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Méditerranée et mer Noire, séparent l’Europe de l’Afrique</text>\n  <text x=\"75\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar - Madrid : 3 200 km</text><text x=\"75\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar - Paris : 4 200 km</text>\n  <text x=\"645\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">10,2 millions de km²</text><text x=\"645\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 45 États</text>\n  <text x=\"360\" y=\"322\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hémisphère Nord : de 36° à 71° de latitude Nord</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’océan Arctique, l’Atlantique, la Méditerranée et la mer Noire bordent l’Europe."
+        },
+        {
+          "num": 2,
+          "label": "À l’Est, la limite avec l’Asie est conventionnelle : Oural, Caspienne, Caucase."
+        },
+        {
+          "num": 3,
+          "label": "Quatre régions : Nord, Ouest, Sud et Est."
+        }
+      ]
+    }
+  ]
+}

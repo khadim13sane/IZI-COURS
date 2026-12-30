@@ -1,0 +1,482 @@
+{
+  "id": "4eme-geo-10-europe-population",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 10,
+  "titre_chapitre": "La population de l’Europe",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner l’effectif et la répartition de la population européenne.",
+    "Expliquer la forte urbanisation et la dorsale européenne.",
+    "Expliquer le vieillissement par la baisse de la natalité.",
+    "Comparer une pyramide des âges européenne et sénégalaise."
+  ],
+  "prerequis": [
+    "Localisation de l’Europe (chapitre 8).",
+    "Calculer une densité de population (chapitre 5).",
+    "Lire une pyramide des âges (6ème)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie densité de population ?",
+      "options": [
+        "Nombre d’habitants par km²",
+        "Nombre de villes",
+        "Âge moyen",
+        "Nombre de naissances"
+      ],
+      "correctIndex": 0,
+      "explanation": "Densité = population ÷ superficie."
+    },
+    {
+      "question": "Une population vieillissante a…",
+      "options": [
+        "Beaucoup de jeunes",
+        "Beaucoup de personnes âgées",
+        "Aucun enfant",
+        "Une natalité très forte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les personnes âgées y sont nombreuses."
+    },
+    {
+      "question": "Dakar est…",
+      "options": [
+        "Un village",
+        "Une grande ville",
+        "Un fleuve",
+        "Une île déserte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dakar est la capitale et la plus grande ville du Sénégal."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une population nombreuse, urbaine et inégalement répartie",
+      "introduction": [
+        "L’Europe compte environ 745 millions d’habitants sur 10,2 millions de km², soit une densité moyenne proche de 70 habitants au km². Mais cette moyenne cache de fortes différences : certains espaces sont presque vides, d’autres comptent parmi les plus peuplés du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Effectif et répartition",
+          "contenu": [
+            "La population européenne représente environ **9 à 10 %** de la population mondiale, alors que l’Europe occupe moins de 8 % des terres émergées. Cette population est inégalement répartie. Les régions les plus denses sont les **Pays-Bas**, la **Belgique**, l’Allemagne de l’Ouest et le Nord de l’Italie, avec plus de 300 habitants au km² par endroits. À l’inverse, le **Nord de la Scandinavie**, l’Islande et le Nord de la Russie ont moins de 10 habitants au km² : le froid et le relief y rendent la vie difficile.",
+            "Pour calculer une densité, on divise le nombre d’habitants par la superficie : $d = \\dfrac{P}{S}$. Les Pays-Bas, avec environ 18 millions d’habitants sur 41 500 km², ont une densité d’environ 430 habitants au km², plus de vingt fois celle du Sénégal (environ 90 habitants au km² en moyenne, mais 5 000 à Dakar)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La dorsale européenne et l’urbanisation",
+          "contenu": [
+            "Les plus fortes concentrations d’habitants forment un grand axe appelé **dorsale européenne** (ou « banane bleue »). Elle part du Sud de l’Angleterre, passe par Londres, les Pays-Bas, la vallée du Rhin, la Suisse et descend jusqu’au Nord de l’Italie, autour de Milan. Cet axe réunit de grandes villes, des industries, des universités, des ports et des réseaux de transports très denses.",
+            "L’Europe est un continent très **urbanisé** : plus de 75 % des habitants vivent en ville, contre environ la moitié au Sénégal. Londres, Paris, Moscou, Madrid ou Berlin sont des **métropoles** de plusieurs millions d’habitants. L’urbanisation est ancienne : elle date de la révolution industrielle du XIXe siècle, quand les paysans sont venus travailler dans les usines. Aujourd’hui, la plupart des Européens travaillent dans les services, et non plus dans l’agriculture.",
+            "On retrouve cette concentration autour des grands ports et des vallées fluviales, là où l’industrie, le commerce et les universités se sont installés depuis des siècles. À l’inverse, les montagnes (Alpes, Pyrénées, Carpates) et le Grand Nord sont peu peuplés. Au Sénégal, on observe un déséquilibre comparable : la région de Dakar, qui ne représente qu’une très petite part du territoire, concentre à elle seule environ un cinquième des habitants, alors que l’Est du pays reste très peu dense."
+          ],
+          "attention": "Méthode et pièges fréquents : une densité moyenne ne dit rien sur la répartition réelle. Pour décrire une population, on donne toujours l’effectif, la densité, la répartition et l’évolution. Attention : « beaucoup d’habitants » ne veut pas dire « forte densité », car la Russie est très peuplée mais très vaste. Enfin, ne confondez pas une population qui vieillit (la part des personnes âgées augmente) et une population qui diminue (le nombre total baisse).",
+          "tableau": {
+            "titre": "Population de quelques États européens (ordres de grandeur)",
+            "headers": [
+              "État",
+              "Population (millions)",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Russie (partie européenne et asiatique)",
+                "environ 145",
+                "Le plus peuplé, mais très vaste"
+              ],
+              [
+                "Allemagne",
+                "environ 84",
+                "Premier État de l’Union européenne"
+              ],
+              [
+                "France",
+                "environ 68",
+                "Paris, la plus grande agglomération"
+              ],
+              [
+                "Italie",
+                "environ 59",
+                "Fort vieillissement"
+              ],
+              [
+                "Pays-Bas",
+                "environ 18",
+                "Très forte densité"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-10-pyramides"
+      ]
+    },
+    {
+      "titre": "Une population qui vieillit",
+      "introduction": [
+        "Au XIXe siècle, la population européenne a fortement augmenté. Depuis la seconde moitié du XXe siècle, la croissance s’est presque arrêtée et plusieurs pays voient même leur population diminuer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Natalité faible et espérance de vie élevée",
+          "contenu": [
+            "Le nombre moyen d’enfants par femme, appelé **indice de fécondité**, est d’environ **1,5** en Europe, alors qu’il faut environ 2,1 enfants par femme pour renouveler les générations. Il est encore plus bas en Italie, en Espagne et dans plusieurs pays d’Europe de l’Est. Au Sénégal, il reste de l’ordre de 4 à 5 enfants par femme.",
+            "Dans le même temps, l’**espérance de vie** dépasse **80 ans** dans la plupart des pays, grâce à la médecine, à l’hygiène, à l’alimentation et aux systèmes de protection sociale. Moins de naissances et plus de personnes âgées : la pyramide des âges a une base étroite et un sommet large. On dit que la population **vieillit**. Au Sénégal, c’est l’inverse : la base est très large car la population est jeune.",
+            "Cette différence a des effets très concrets : en Europe, les maternités ferment dans certaines régions rurales tandis que les maisons de retraite se multiplient ; au Sénégal, il faut au contraire construire sans cesse des écoles, des lycées, des centres de santé et créer des emplois pour de nombreux jeunes qui arrivent chaque année sur le marché du travail."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les conséquences du vieillissement",
+          "contenu": [
+            "Le vieillissement pose de nombreux problèmes : il y a moins d’actifs pour financer les **retraites** et la santé d’un nombre croissant de retraités ; certains secteurs manquent de main-d’œuvre ; des villages se vident et des écoles ferment. Les États tentent d’y répondre en encourageant les naissances (allocations familiales, crèches), en repoussant l’âge de départ à la retraite ou en accueillant des travailleurs étrangers."
+          ],
+          "methode": {
+            "titre": "Comparer deux pyramides des âges",
+            "etapes": [
+              "Observer la base : large (beaucoup de naissances) ou étroite (peu de naissances).",
+              "Observer le sommet : large (beaucoup de personnes âgées) ou étroit.",
+              "Conclure : population jeune ou vieillissante.",
+              "Relier à la natalité, à l’espérance de vie et aux conséquences."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’immigration et les liens avec l’Afrique",
+      "introduction": [
+        "Comme sa propre croissance naturelle est faible, l’Europe attire des migrants, venus d’Afrique, d’Asie ou de l’Europe de l’Est, qui cherchent du travail, une protection ou des études."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Une terre d’immigration",
+          "contenu": [
+            "Plusieurs dizaines de millions de personnes nées à l’étranger vivent en Europe, surtout en Allemagne, en France, au Royaume-Uni, en Espagne et en Italie. Une partie de la **diaspora sénégalaise** vit en France, en Italie et en Espagne : les travailleurs et étudiants sénégalais y exercent des métiers variés, du commerce à la santé, et envoient de l’argent à leurs familles. Ces **transferts de la diaspora** font vivre de nombreux foyers à Touba, Louga, Matam ou Dakar.",
+            "L’immigration a des avantages pour l’Europe (main-d’œuvre, rajeunissement de la population) et pour les pays d’origine (revenus envoyés), mais elle pose aussi des défis : intégration, logement, emploi, et pour l’Afrique le départ de jeunes diplômés, qu’on appelle la fuite des cerveaux."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "La Belgique compte environ 11,7 millions d’habitants pour 30 500 km². Calculez sa densité arrondie à l’unité.",
+              "etapes": [
+                "On applique $d = \\dfrac{P}{S}$ avec $P = 11\\,700\\,000$ et $S = 30\\,500$.",
+                "$d = \\dfrac{11\\,700\\,000}{30\\,500} \\approx 384$ habitants au km²."
+              ],
+              "conclusion": "La Belgique a une densité d’environ 384 habitants au km², l’une des plus fortes d’Europe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Les Pays-Bas comptent environ 18 millions d’habitants pour 41 500 km². Calculez leur densité arrondie à l’unité.",
+      "corrige_etapes": [
+        "On applique $d = \\dfrac{P}{S}$ avec $P = 18\\,000\\,000$ et $S = 41\\,500$.",
+        "$d = \\dfrac{18\\,000\\,000}{41\\,500} \\approx 434$ habitants au km².",
+        "Les Pays-Bas ont une densité d’environ 434 habitants au km², très supérieure à celle du Sénégal (environ 90)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "La dorsale européenne",
+      "enonce": "Qu’appelle-t-on dorsale européenne ? Citez trois villes ou régions qui en font partie.",
+      "corrige_etapes": [
+        "C’est un axe de très forte concentration de population, d’industries et de villes, du Sud de l’Angleterre au Nord de l’Italie.",
+        "Elle comprend notamment Londres, les Pays-Bas, la vallée du Rhin et la région de Milan.",
+        "On l’appelle aussi « banane bleue » à cause de sa forme sur la carte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Lire une pyramide des âges",
+      "enonce": "Une pyramide des âges a une base étroite et un sommet large. Que peut-on dire de la population ? Citez un exemple de continent.",
+      "corrige_etapes": [
+        "La natalité est faible et les personnes âgées sont nombreuses : la population vieillit.",
+        "C’est le cas de l’Europe, où l’indice de fécondité est d’environ 1,5 enfant par femme.",
+        "À l’inverse, une base large, comme au Sénégal, révèle une population jeune."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes du vieillissement",
+      "enonce": "Expliquez pourquoi la population européenne vieillit. Donnez deux causes.",
+      "corrige_etapes": [
+        "Cause 1 : la natalité est faible, avec environ 1,5 enfant par femme, moins que les 2,1 nécessaires au renouvellement des générations.",
+        "Cause 2 : l’espérance de vie est très élevée, supérieure à 80 ans, grâce aux progrès de la médecine et de l’hygiène.",
+        "Il y a donc moins de jeunes et plus de personnes âgées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Conséquences du vieillissement",
+      "enonce": "Citez deux conséquences du vieillissement pour une société européenne et deux solutions possibles.",
+      "corrige_etapes": [
+        "Conséquences : moins d’actifs pour financer les retraites et la santé ; manque de main-d’œuvre dans certains métiers.",
+        "Solutions : encourager les naissances (allocations, crèches) ; repousser l’âge de la retraite ; accueillir des travailleurs étrangers.",
+        "Aucune solution n’est suffisante seule : les États combinent plusieurs mesures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Comparer Europe et Sénégal",
+      "enonce": "Sujet : comparez la population de l’Europe et celle du Sénégal (répartition, urbanisation, natalité, pyramide des âges).",
+      "corrige_etapes": [
+        "L’Europe compte environ 745 millions d’habitants, très concentrés sur la dorsale européenne ; plus de 75 % vivent en ville.",
+        "Sa natalité est faible (environ 1,5 enfant par femme) et son espérance de vie élevée : sa pyramide a une base étroite, la population vieillit.",
+        "Le Sénégal a une population plus jeune, avec 4 à 5 enfants par femme et une pyramide à base large ; environ la moitié des habitants vit en ville, surtout à Dakar.",
+        "Contrôle : effectif, répartition, urbanisation, natalité, conséquence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la population approximative de l’Europe ?",
+      "options": [
+        "75 millions",
+        "745 millions",
+        "7 milliards",
+        "2 millions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 745 millions d’habitants."
+    },
+    {
+      "question": "Comment appelle-t-on l’axe très peuplé de Londres à Milan ?",
+      "options": [
+        "La dorsale européenne",
+        "Le rift",
+        "La savane",
+        "L’isthme"
+      ],
+      "correctIndex": 0,
+      "explanation": "La dorsale européenne, ou banane bleue."
+    },
+    {
+      "question": "Quelle part des Européens vit en ville ?",
+      "options": [
+        "Moins de 20 %",
+        "Environ 40 %",
+        "Plus de 75 %",
+        "100 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus des trois quarts."
+    },
+    {
+      "question": "Quel est l’indice de fécondité approximatif de l’Europe ?",
+      "options": [
+        "1,5",
+        "4,5",
+        "7",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 1,5 enfant par femme."
+    },
+    {
+      "question": "Quel seuil assure le renouvellement des générations ?",
+      "options": [
+        "0,5",
+        "1",
+        "2,1",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Environ 2,1 enfants par femme."
+    },
+    {
+      "question": "L’espérance de vie en Europe dépasse…",
+      "options": [
+        "40 ans",
+        "50 ans",
+        "60 ans",
+        "80 ans"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plus de 80 ans dans la plupart des pays."
+    },
+    {
+      "question": "Une pyramide à base étroite montre…",
+      "options": [
+        "Une population jeune",
+        "Une population vieillissante",
+        "Une population nulle",
+        "Une forte natalité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Peu de naissances."
+    },
+    {
+      "question": "Quel pays européen est très dense ?",
+      "options": [
+        "Pays-Bas",
+        "Islande",
+        "Norvège du Nord",
+        "Laponie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de 400 habitants au km²."
+    },
+    {
+      "question": "Où vit une grande partie de la diaspora sénégalaise en Europe ?",
+      "options": [
+        "En Islande",
+        "En France, Italie, Espagne",
+        "En Laponie",
+        "En Sibérie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Surtout France, Italie et Espagne."
+    },
+    {
+      "question": "Une conséquence du vieillissement est…",
+      "options": [
+        "Moins de retraités",
+        "Un besoin accru de financement des retraites",
+        "Un excès d’enfants",
+        "Aucune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moins d’actifs pour financer les retraites."
+    },
+    {
+      "question": "Comment calcule-t-on la densité ?",
+      "options": [
+        "Population ÷ superficie",
+        "Superficie ÷ population",
+        "Population × superficie",
+        "Population − superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habitants par km²."
+    }
+  ],
+  "fiche_memo": [
+    "Europe : environ 745 millions d’habitants, densité moyenne proche de 70 hab./km².",
+    "Dorsale européenne : de Londres à Milan, très forte concentration de population et d’activités.",
+    "Plus de 75 % des Européens vivent en ville.",
+    "Fécondité d’environ 1,5 enfant par femme ; espérance de vie supérieure à 80 ans.",
+    "Population vieillissante : base étroite, sommet large.",
+    "Immigration : l’Europe attire des travailleurs ; la diaspora sénégalaise y vit surtout en France, Italie, Espagne."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre moyen d’habitants au kilomètre carré."
+    },
+    {
+      "terme": "Indice de fécondité",
+      "definition": "Nombre moyen d’enfants par femme."
+    },
+    {
+      "terme": "Espérance de vie",
+      "definition": "Âge moyen auquel on peut s’attendre à vivre à la naissance."
+    },
+    {
+      "terme": "Vieillissement",
+      "definition": "Augmentation de la part des personnes âgées dans la population."
+    },
+    {
+      "terme": "Pyramide des âges",
+      "definition": "Graphique montrant la répartition d’une population par âge et par sexe."
+    },
+    {
+      "terme": "Dorsale européenne",
+      "definition": "Axe de forte densité allant du Sud de l’Angleterre au Nord de l’Italie."
+    },
+    {
+      "terme": "Immigration",
+      "definition": "Arrivée dans un pays de personnes venues d’un autre pays pour s’y installer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quelle est la population de l’Europe ?",
+      "back": "Environ 745 millions d’habitants."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la dorsale européenne ?",
+      "back": "Un axe très peuplé de Londres à Milan."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est l’indice de fécondité en Europe ?",
+      "back": "Environ 1,5 enfant par femme."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle est l’espérance de vie ?",
+      "back": "Plus de 80 ans dans la plupart des pays."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que montre une base étroite ?",
+      "back": "Une population vieillissante, avec peu de naissances."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer une densité ?",
+      "back": "Population divisée par superficie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : L’Europe",
+  "resume_court": "Étudier la population européenne : effectif, répartition inégale, forte urbanisation, dorsale européenne, vieillissement, faible natalité et immigration, en comparaison avec le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-geo-10-pyramides",
+      "titre": "Pyramides des âges : Europe et Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant la population de l’Europe et celle du Sénégal : pyramide des âges rétrécie à la base pour l’Europe, large à la base pour le Sénégal\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux pyramides des âges : vieillissement et jeunesse</text>\n  <text x=\"180\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe : population vieillissante</text>\n  <polygon points=\"180,60 215,100 225,150 235,200 225,250 135,250 125,200 135,150 145,100\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Base étroite : peu de naissances</text>\n  <text x=\"180\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sommet large :</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup de 65 ans et plus</text>\n  <text x=\"180\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Fécondité : environ 1,5 enfant par femme</text>\n  <text x=\"540\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sénégal : population jeune</text>\n  <polygon points=\"540,60 555,100 580,150 610,200 640,250 440,250 470,200 500,150 525,100\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Base large : beaucoup de naissances</text>\n  <text x=\"540\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sommet étroit</text><text x=\"540\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de personnes âgées</text>\n  <text x=\"540\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Fécondité : environ 4 à 5 enfants par femme</text>\n  <line x1=\"360\" y1=\"52\" x2=\"360\" y2=\"262\" stroke=\"#0F172A\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus de 75 % des Européens vivent en ville ; espérance de vie supérieure à 80 ans</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’Europe a une base étroite et un sommet large : population vieillissante."
+        },
+        {
+          "num": 2,
+          "label": "Le Sénégal a une base large et un sommet étroit : population jeune."
+        },
+        {
+          "num": 3,
+          "label": "Plus de 75 % des Européens vivent en ville ; l’espérance de vie dépasse 80 ans."
+        }
+      ]
+    }
+  ]
+}

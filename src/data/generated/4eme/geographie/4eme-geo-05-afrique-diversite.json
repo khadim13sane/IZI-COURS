@@ -1,0 +1,490 @@
+{
+  "id": "4eme-geo-05-afrique-diversite",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "La diversité physique et humaine de l’Afrique",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire les grands ensembles de relief et les principaux fleuves africains.",
+    "Expliquer la symétrie des climats et des milieux naturels autour de l’équateur.",
+    "Présenter la population africaine : nombre, jeunesse, répartition.",
+    "Montrer la diversité culturelle, linguistique et religieuse."
+  ],
+  "prerequis": [
+    "Localisation de l’Afrique (chapitre 4).",
+    "Notions de climat et de zones climatiques (6ème et 5ème).",
+    "Zonation de l’Afrique de l’Ouest (chapitre 1)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus long fleuve d’Afrique ?",
+      "options": [
+        "Le Nil",
+        "Le Congo",
+        "Le Sénégal",
+        "Le Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Nil mesure environ 6 650 km."
+    },
+    {
+      "question": "Quel désert se trouve au Nord de l’Afrique ?",
+      "options": [
+        "Le Kalahari",
+        "Le Sahara",
+        "Le Namib",
+        "Le Gobi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Sahara est le plus grand désert chaud du monde."
+    },
+    {
+      "question": "Combien d’habitants compte l’Afrique ?",
+      "options": [
+        "Environ 140 millions",
+        "Plus de 1,4 milliard",
+        "Environ 14 millions",
+        "Plus de 14 milliards"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plus de 1,4 milliard d’habitants."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief de plateaux et de grands fleuves",
+      "introduction": [
+        "Un voyageur qui traverserait l’Afrique d’Ouest en Est passerait de la plaine sénégalaise aux plateaux du Mali, puis aux grandes cuvettes du Tchad et du Congo, avant de grimper vers les hauts plateaux éthiopiens et les volcans du Kenya. Ce voyage résume la diversité des reliefs africains, qui sont en général plus élevés à l’Est qu’à l’Ouest."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Plateaux, cuvettes et chaînes de montagnes",
+          "contenu": [
+            "Le socle de l’Afrique est très ancien. Il forme de vastes **plateaux** (Afrique australe et orientale) entre lesquels se creusent de grandes **cuvettes** : cuvette du Congo, cuvette du Tchad, désert du Kalahari. Les côtes sont souvent bordées d’étroites plaines littorales. Les **chaînes plissées** sont rares et situées aux extrémités : l’**Atlas** au Nord-Ouest (Maroc, Algérie, Tunisie) et le **Drakensberg** au Sud-Est.",
+            "À l’Est, la grande fracture du **Rift est-africain** s’étend sur plusieurs milliers de kilomètres. Cette cassure de l’écorce terrestre est jalonnée de grands lacs (Tanganyika, Malawi) et de volcans, dont le **Kilimandjaro** (5 895 m), plus haut sommet d’Afrique, situé en Tanzanie. Le mont Kenya et le Ruwenzori sont d’autres hauts reliefs de cette région."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les grands fleuves",
+          "contenu": [
+            "Le **Nil** (environ 6 650 km) est le plus long fleuve du continent : il traverse le désert pour rejoindre la Méditerranée en formant un delta, et sa crue annuelle a permis l’agriculture en Égypte depuis l’Antiquité. Le **Congo** est le plus puissant par son débit, car il coule dans une région très arrosée. Le **Niger** dessine un arc à travers l’Afrique de l’Ouest. Le **Zambèze** est connu pour les chutes Victoria et le barrage de Kariba.",
+            "Le **Sénégal**, dont l’eau fait vivre Saint-Louis et la vallée de Podor, est un fleuve de taille moyenne mais essentiel pour l’agriculture irriguée. Les lacs (Victoria, Tanganyika, Tchad) complètent l’hydrographie africaine. Le lac Tchad a fortement diminué depuis les années 1960, ce qui menace les populations de ses rives."
+          ],
+          "tableau": {
+            "titre": "Repères de relief et de fleuves",
+            "headers": [
+              "Élément",
+              "Nom",
+              "Repère"
+            ],
+            "rows": [
+              [
+                "Plus haut sommet",
+                "Kilimandjaro (Tanzanie)",
+                "5 895 m"
+              ],
+              [
+                "Plus long fleuve",
+                "Nil",
+                "Environ 6 650 km"
+              ],
+              [
+                "Fleuve le plus puissant",
+                "Congo",
+                "Très gros débit, forêt équatoriale"
+              ],
+              [
+                "Grande fracture",
+                "Rift est-africain",
+                "Lacs et volcans"
+              ],
+              [
+                "Chaîne du Nord",
+                "Atlas",
+                "Maroc, Algérie, Tunisie"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-05-miroir"
+      ]
+    },
+    {
+      "titre": "Des climats symétriques autour de l’équateur",
+      "introduction": [
+        "La forme de l’Afrique, presque symétrique de part et d’autre de l’équateur, entraîne une succession de climats qui se répètent en miroir du Nord au Sud."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La succession des climats",
+          "contenu": [
+            "Au centre, près de l’équateur, règne le **climat équatorial** : chaud et très humide toute l’année, avec plus de 1 500 mm de pluie. Il porte la forêt dense du bassin du Congo. De chaque côté, le **climat tropical** alterne une saison des pluies et une saison sèche et donne la savane (Sénégal, Mali, Zambie, Mozambique). Plus loin vers les tropiques, le **climat désertique** est très sec : Sahara au Nord, Kalahari et Namib au Sud. Enfin, aux deux extrémités, le **climat méditerranéen** est doux et pluvieux l’hiver, chaud et sec l’été : Maghreb au Nord et région du Cap au Sud.",
+            "Cette organisation est due à la circulation de l’air : près de l’équateur, l’air chaud monte et donne de la pluie ; vers les tropiques, l’air descend et reste sec. Le relief introduit des exceptions, comme le climat froid des hauts sommets, qui conservent de la neige au Kilimandjaro malgré l’équateur proche."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire la symétrie, partez de l’équateur et allez dans les deux sens en nommant à chaque fois le climat, sa végétation et un lieu. Ne dites pas que tout l’Afrique est un désert : le désert ne couvre que des bandes au Nord et au Sud, et la forêt équatoriale du Congo est l’une des plus grandes du monde. Ne confondez pas le climat méditerranéen africain (Maghreb, Le Cap) avec le climat de la savane."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les milieux naturels et leurs enjeux",
+          "contenu": [
+            "À chaque climat correspond un milieu : **forêt dense** (Congo, golfe de Guinée), **savane** (grandes plaines herbeuses avec arbres espacés, riches en animaux sauvages), **steppe sahélienne**, **désert** et **végétation méditerranéenne**. Ces milieux sont fragiles : la forêt recule à cause de l’exploitation du bois et de l’agriculture ; le Sahel souffre de la sécheresse ; le désert avance. La protection des parcs nationaux, comme ceux du Niokolo-Koba au Sénégal ou du Serengeti en Tanzanie, est un enjeu important."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Une population nombreuse, jeune et diverse",
+      "introduction": [
+        "L’Afrique est le continent dont la population croît le plus vite. Cette population est aussi l’une des plus variées du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Nombre, répartition et jeunesse",
+          "contenu": [
+            "Avec plus de **1,4 milliard d’habitants**, l’Afrique abrite environ 18 % de l’humanité. Sa population est **très jeune** : plus de 40 % des habitants ont moins de 15 ans, et l’âge médian est d’environ 19 ans, contre plus de 40 ans en Europe. La croissance démographique est forte (plus de 2 % par an). On prévoit que le continent comptera environ 2,5 milliards d’habitants vers 2050.",
+            "La répartition est très inégale : de fortes **densités** se trouvent dans la vallée du Nil, sur le golfe de Guinée, sur les hauts plateaux d’Éthiopie et d’Afrique de l’Est, et autour des grandes villes ; de très faibles densités dans le Sahara et dans le Kalahari. La **densité** se calcule en divisant le nombre d’habitants par la superficie : $d = \\dfrac{\\text{population}}{\\text{superficie}}$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "Un pays de 200 000 km² compte 18 millions d’habitants. Quelle est sa densité ?",
+              "etapes": [
+                "On applique la formule : $d = \\dfrac{18\\,000\\,000}{200\\,000}$.",
+                "On calcule : $d = 90$ habitants par km²."
+              ],
+              "conclusion": "La densité est de 90 habitants au km², ce qui est proche de celle du Sénégal."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Une grande diversité culturelle",
+          "contenu": [
+            "L’Afrique compte plus de **2 000 langues** et des centaines de peuples. En Afrique de l’Ouest on parle par exemple le wolof, le pulaar, le sérère, le diola et le mandingue au Sénégal, le haoussa et le yoruba au Nigeria, le dioula en Côte d’Ivoire. Les langues officielles sont souvent héritées de la colonisation (français, anglais, portugais) ou liées à l’histoire (arabe, swahili). Les religions pratiquées sont l’**islam**, le **christianisme** et les religions traditionnelles, souvent vécues dans le respect mutuel, comme au Sénégal.",
+            "Cette diversité est une richesse : musiques, danses, arts, cuisines, mais elle pose aussi des défis pour construire l’unité nationale. Le Sénégal est connu pour la cohabitation pacifique de ses groupes et pour la **parenté à plaisanterie** (cousinage à plaisanterie), qui apaise les tensions."
+          ],
+          "methode": {
+            "titre": "Présenter la diversité de l’Afrique",
+            "etapes": [
+              "Distinguer diversité physique (relief, fleuves, climats) et diversité humaine (langues, cultures, religions).",
+              "Donner un chiffre pour chaque idée.",
+              "Citer un exemple concret par grande région.",
+              "Conclure sur un atout ou un défi."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les fleuves d’Afrique",
+      "enonce": "Citez quatre grands fleuves africains et dites lequel est le plus long.",
+      "corrige_etapes": [
+        "Le Nil, le Congo, le Niger et le Zambèze. On peut citer aussi le Sénégal.",
+        "Le plus long est le Nil, avec environ 6 650 km.",
+        "Le Congo est le plus puissant par son débit, car il traverse une région très arrosée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les climats en miroir",
+      "enonce": "Citez un désert de l’hémisphère Nord et deux déserts de l’hémisphère Sud en Afrique. Quel climat se trouve aux deux extrémités du continent ?",
+      "corrige_etapes": [
+        "Hémisphère Nord : le Sahara. Hémisphère Sud : le Kalahari et le Namib.",
+        "Aux deux extrémités, on trouve le climat méditerranéen : Maghreb au Nord, région du Cap au Sud.",
+        "Cela illustre la symétrie des climats de part et d’autre de l’équateur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de densité",
+      "enonce": "Un pays de 300 000 km² compte 45 millions d’habitants. Calculez sa densité. Est-il plus ou moins dense qu’un pays de 80 habitants par km² ?",
+      "corrige_etapes": [
+        "$d = \\dfrac{45\\,000\\,000}{300\\,000} = 150$ habitants par km².",
+        "150 est supérieur à 80 : ce pays est plus dense.",
+        "La densité moyenne cache des différences : la population peut être concentrée dans quelques régions fertiles ou autour des villes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Expliquer la symétrie des climats",
+      "enonce": "Pourquoi trouve-t-on la forêt près de l’équateur et les déserts près des tropiques ? Répondez en cinq lignes.",
+      "corrige_etapes": [
+        "Près de l’équateur, le soleil chauffe fortement : l’air chaud et humide monte, se refroidit et donne des pluies abondantes, d’où la forêt dense.",
+        "Cet air, devenu sec, redescend vers les tropiques : en descendant, il empêche la formation de nuages et la pluie.",
+        "C’est pourquoi on trouve les déserts (Sahara, Kalahari, Namib) vers les tropiques.",
+        "Entre les deux, les climats tropicaux alternent saison des pluies et saison sèche, ce qui donne la savane."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une population jeune",
+      "enonce": "Donnez deux avantages et deux défis d’une population très jeune pour un pays africain.",
+      "corrige_etapes": [
+        "Avantages : une main-d’œuvre nombreuse et un grand marché de consommateurs, et un potentiel d’inventions et d’initiatives.",
+        "Défis : construire assez d’écoles et d’hôpitaux, et créer des emplois pour les jeunes qui arrivent sur le marché du travail.",
+        "Un pays qui forme bien ses jeunes transforme cette jeunesse en moteur de développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La diversité de l’Afrique",
+      "enonce": "Sujet : l’Afrique est un continent de contrastes. Montrez en une dizaine de lignes la diversité de son relief, de ses climats et de sa population, avec au moins trois chiffres exacts.",
+      "corrige_etapes": [
+        "Relief : plateaux anciens, cuvettes du Congo et du Tchad, Atlas au Nord, Rift est-africain avec le Kilimandjaro, qui culmine à 5 895 m.",
+        "Fleuves : le Nil (environ 6 650 km), le Congo, le Niger, le Zambèze.",
+        "Climats : symétriques de part et d’autre de l’équateur, de l’équatorial au méditerranéen en passant par le tropical et le désertique.",
+        "Population : plus de 1,4 milliard d’habitants, très jeune, plus de 2 000 langues, trois grandes religions.",
+        "Contrôle : trois chiffres, symétrie des climats, un exemple de diversité culturelle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le sommet le plus élevé d’Afrique ?",
+      "options": [
+        "Le mont Cameroun",
+        "Le Kilimandjaro",
+        "Le Toubkal",
+        "Le mont Kenya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Kilimandjaro, 5 895 m, en Tanzanie."
+    },
+    {
+      "question": "Quel fleuve est le plus long d’Afrique ?",
+      "options": [
+        "Le Congo",
+        "Le Nil",
+        "Le Niger",
+        "Le Zambèze"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 6 650 km."
+    },
+    {
+      "question": "Quelle fracture traverse l’Afrique de l’Est ?",
+      "options": [
+        "Le Rift",
+        "L’Atlas",
+        "Le Drakensberg",
+        "Le Sahel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Rift est jalonné de lacs et de volcans."
+    },
+    {
+      "question": "Quel climat règne près de l’équateur ?",
+      "options": [
+        "Désertique",
+        "Équatorial",
+        "Méditerranéen",
+        "Polaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaud et humide toute l’année."
+    },
+    {
+      "question": "Quel désert se trouve dans le Sud de l’Afrique ?",
+      "options": [
+        "Le Sahara",
+        "Le Kalahari",
+        "Le Gobi",
+        "Le Thar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Kalahari et le Namib."
+    },
+    {
+      "question": "Où trouve-t-on le climat méditerranéen en Afrique ?",
+      "options": [
+        "Au Maghreb et au Cap",
+        "Au Congo",
+        "Au Sahel",
+        "Au Kenya"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aux deux extrémités du continent."
+    },
+    {
+      "question": "Que signifie la symétrie des climats ?",
+      "options": [
+        "Les climats se répètent de part et d’autre de l’équateur",
+        "Il n’y a qu’un climat",
+        "Il fait toujours froid",
+        "Les climats ne changent pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Équatorial, tropical, désertique, méditerranéen."
+    },
+    {
+      "question": "Combien de langues parle-t-on en Afrique ?",
+      "options": [
+        "Une cinquantaine",
+        "Plus de 2 000",
+        "Moins de 10",
+        "Exactement 54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plus de 2 000 langues."
+    },
+    {
+      "question": "Quelle est l’âge médian approximatif en Afrique ?",
+      "options": [
+        "Environ 19 ans",
+        "Environ 45 ans",
+        "Environ 60 ans",
+        "Environ 8 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 19 ans : une population très jeune."
+    },
+    {
+      "question": "Quelle est la formule de la densité ?",
+      "options": [
+        "Population divisée par superficie",
+        "Superficie divisée par population",
+        "Population multipliée par superficie",
+        "Superficie moins population"
+      ],
+      "correctIndex": 0,
+      "explanation": "On exprime en habitants par km²."
+    },
+    {
+      "question": "Quel fleuve forme un grand arc en Afrique de l’Ouest ?",
+      "options": [
+        "Le Niger",
+        "Le Nil",
+        "Le Zambèze",
+        "Le Congo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Niger remonte vers le Nord puis redescend vers le golfe de Guinée."
+    }
+  ],
+  "fiche_memo": [
+    "Kilimandjaro : 5 895 m, point culminant. Nil : environ 6 650 km, le plus long fleuve.",
+    "Relief : plateaux anciens, cuvettes (Congo, Tchad), Atlas au Nord, Rift à l’Est.",
+    "Climats symétriques : équatorial, tropical, désertique, méditerranéen.",
+    "Population : plus de 1,4 milliard, très jeune, plus de 2 000 langues.",
+    "Densité = population ÷ superficie, en habitants par km².",
+    "Religions : islam, christianisme, religions traditionnelles."
+  ],
+  "lexique": [
+    {
+      "terme": "Rift",
+      "definition": "Grand fossé d’effondrement de l’écorce terrestre, avec lacs et volcans."
+    },
+    {
+      "terme": "Cuvette",
+      "definition": "Vaste dépression entourée de plateaux ou de montagnes."
+    },
+    {
+      "terme": "Savane",
+      "definition": "Milieu de grandes herbes avec des arbres espacés, en climat tropical."
+    },
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par km²."
+    },
+    {
+      "terme": "Âge médian",
+      "definition": "Âge qui partage la population en deux moitiés égales."
+    },
+    {
+      "terme": "Delta",
+      "definition": "Zone d’embouchure d’un fleuve qui se divise en plusieurs bras."
+    },
+    {
+      "terme": "Cousinage à plaisanterie",
+      "definition": "Tradition sénégalaise qui permet à certaines familles de se plaisanter pour apaiser les tensions."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Rift est-africain ?",
+      "back": "Une grande fracture de l’écorce terrestre à l’Est, avec lacs et volcans."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le plus long fleuve d’Afrique ?",
+      "back": "Le Nil, environ 6 650 km."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que veut dire symétrie des climats ?",
+      "back": "Les climats se répètent de part et d’autre de l’équateur."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer une densité ?",
+      "back": "Diviser la population par la superficie."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien d’habitants en Afrique ?",
+      "back": "Plus de 1,4 milliard, population très jeune."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien de langues parle-t-on en Afrique ?",
+      "back": "Plus de 2 000."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : L’Afrique",
+  "resume_court": "Le relief de l’Afrique (plateaux, cuvettes, Rift est-africain, Kilimandjaro), ses grands fleuves (Nil, Congo, Niger, Zambèze), la symétrie de ses climats autour de l’équateur, et sa population jeune, nombreuse et très diversifiée par ses langues, cultures et religions.",
+  "schemas": [
+    {
+      "id": "4e-geo-05-miroir",
+      "titre": "La symétrie des climats africains autour de l’équateur",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe symétrique des climats africains de part et d’autre de l’équateur : méditerranéen, désertique, tropical, équatorial puis de nouveau tropical, désertique et méditerranéen, avec les formes de relief associées\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les climats africains se répètent en miroir autour de l’équateur</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"34\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">du Nord (Maghreb) au Sud (Cap) : 7 bandes</text>\n  <rect x=\"20\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#FEF3C7\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"112\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"204\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"296\" y=\"86\" width=\"128\" height=\"130\" rx=\"6\" fill=\"#BBF7D0\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"430\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"522\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"614\" y=\"86\" width=\"86\" height=\"130\" rx=\"6\" fill=\"#FEF3C7\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"63\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Méditerranéen</text><text x=\"63\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Maghreb</text><text x=\"63\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Atlas</text>\n  <text x=\"155\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Désertique</text><text x=\"155\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahara</text>\n  <text x=\"247\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tropical</text><text x=\"247\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Savane</text><text x=\"247\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Sahel au Nord</text>\n  <text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Équatorial</text><text x=\"360\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Forêt dense</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Congo</text>\n  <text x=\"473\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tropical</text><text x=\"473\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Savane</text><text x=\"473\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Zambèze</text>\n  <text x=\"565\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Désertique</text><text x=\"565\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Kalahari, Namib</text>\n  <text x=\"657\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Méditerranéen</text><text x=\"657\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le Cap</text>\n  <line x1=\"360\" y1=\"80\" x2=\"360\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Équateur</text>\n  <rect x=\"20\" y=\"264\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Relief : plateaux, cuvettes, Atlas</text><text x=\"185\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rift est-africain, Kilimandjaro 5 895 m</text>\n  <rect x=\"370\" y=\"264\" width=\"330\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Fleuves : Nil 6 650 km, Congo</text><text x=\"535\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Niger, Zambèze, Sénégal</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au centre, le climat équatorial et la forêt dense du Congo."
+        },
+        {
+          "num": 2,
+          "label": "De chaque côté, savane puis désert (Sahara au Nord, Kalahari et Namib au Sud)."
+        },
+        {
+          "num": 3,
+          "label": "Aux extrémités, le climat méditerranéen du Maghreb et du Cap."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "id": "4eme-geo-02-ao-developpement",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Les problèmes de développement de l’Afrique de l’Ouest",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Identifier les atouts agricoles, miniers, énergétiques et humains de la région.",
+    "Expliquer les freins économiques, naturels et sociaux au développement.",
+    "Définir termes de l’échange, valeur ajoutée et transformation locale.",
+    "Proposer des pistes réalistes pour accélérer le développement."
+  ],
+  "prerequis": [
+    "Connaître la localisation et les milieux de l’Afrique de l’Ouest (chapitre 1).",
+    "Connaître les problèmes de développement du Sénégal (5ème).",
+    "Savoir ce qu’est une matière première."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que produit surtout la Côte d’Ivoire pour l’exportation ?",
+      "options": [
+        "Du blé",
+        "Du cacao",
+        "Du riz",
+        "Du pétrole"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Côte d’Ivoire est un des premiers producteurs mondiaux de cacao."
+    },
+    {
+      "question": "Une matière première est :",
+      "options": [
+        "Un produit fini",
+        "Une ressource brute destinée à être transformée",
+        "Un service",
+        "Une monnaie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Minerai, coton, fèves de cacao : ce sont des produits bruts."
+    },
+    {
+      "question": "Qu’est-ce que l’enclavement ?",
+      "options": [
+        "L’absence d’accès à la mer",
+        "Une forte pluie",
+        "Une monnaie unique",
+        "Un grand fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un pays enclavé n’a pas de littoral."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "D’importantes potentialités",
+      "introduction": [
+        "Chaque année, des milliers de tonnes d’arachides, de coton, de fèves de cacao, d’or et de phosphates quittent l’Afrique de l’Ouest par les ports de Dakar, d’Abidjan ou de Tema. Pourtant, malgré ces richesses, une grande partie des habitants reste pauvre. Ce chapitre cherche à comprendre ce paradoxe : quels sont les atouts de la région, et pourquoi n’ont-ils pas encore produit tout leur effet ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des ressources agricoles variées",
+          "contenu": [
+            "Grâce à la diversité de ses milieux, l’Afrique de l’Ouest cultive des produits très variés. La **zone forestière** fournit le cacao et le café (Côte d’Ivoire et Ghana assurent à eux deux plus de la moitié de la production mondiale de cacao), le palmier à huile et l’hévéa. La **savane** produit le coton (Mali, Burkina Faso, Bénin), le mil, le sorgho, le maïs et l’arachide, cultivée dans le bassin arachidier sénégalais autour de Kaolack, Diourbel et Fatick. Le **Sahel** nourrit de grands troupeaux de bovins, d’ovins et de caprins. Enfin, la pêche est très importante sur les côtes du Sénégal, de la Mauritanie et du Ghana.",
+            "Dans la vallée du fleuve Sénégal, l’irrigation permet de cultiver du riz et de la tomate, en particulier autour de Richard-Toll et de Podor. Ces exemples montrent que l’eau est la clé de l’agriculture ouest-africaine."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des richesses minières et énergétiques",
+          "contenu": [
+            "Le sous-sol contient de l’**or** (Mali, Burkina Faso, Ghana, Guinée, avec la mine de Sabodala au Sénégal), de la **bauxite** (Guinée, l’un des plus grands gisements mondiaux), du **fer** (Guinée, Mauritanie), des **phosphates** (Sénégal à Taïba et Matam, Togo), de l’**uranium** (Niger) et du **pétrole** (Nigeria, premier producteur d’Afrique avec l’Angola). Le **gaz naturel** du champ transfrontalier Grand Tortue Ahmeyim, partagé par le Sénégal et la Mauritanie, ouvre de nouvelles perspectives.",
+            "L’énergie hydroélectrique est aussi un atout : le barrage d’Akosombo sur la Volta (Ghana), celui de Manantali (Mali), celui de Kainji sur le Niger (Nigeria) produisent de l’électricité."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Un atout humain : une population jeune",
+          "contenu": [
+            "Plus de la moitié des habitants de la région a moins de 25 ans. Cette jeunesse représente une main-d’œuvre abondante, un marché de consommateurs en croissance et un réservoir d’initiatives et d’inventions. La condition est de lui offrir une bonne formation et des emplois : sans cela, une population jeune peut devenir un fardeau plutôt qu’un atout."
+          ],
+          "tableau": {
+            "titre": "Ressources et pays producteurs",
+            "headers": [
+              "Type de ressource",
+              "Exemples de produits",
+              "Pays principaux"
+            ],
+            "rows": [
+              [
+                "Agricole (forêt)",
+                "Cacao, café, huile de palme",
+                "Côte d’Ivoire, Ghana, Nigeria"
+              ],
+              [
+                "Agricole (savane)",
+                "Coton, arachide, mil",
+                "Mali, Burkina Faso, Sénégal"
+              ],
+              [
+                "Minière",
+                "Or, bauxite, fer, phosphates, uranium",
+                "Mali, Guinée, Sénégal, Niger"
+              ],
+              [
+                "Énergétique",
+                "Pétrole, gaz, hydroélectricité",
+                "Nigeria, Sénégal, Mauritanie, Ghana"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-02-atouts-freins"
+      ]
+    },
+    {
+      "titre": "Des freins au développement",
+      "introduction": [
+        "Malgré leurs atouts, les États ouest-africains font face à de nombreux obstacles. On peut les classer en freins économiques, naturels et sociaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une économie tournée vers les produits bruts",
+          "contenu": [
+            "La plupart des pays exportent leurs richesses sous forme de **matières premières brutes** : fèves de cacao, coton non filé, minerais, arachides. La transformation (chocolat, tissu, métal) se fait surtout à l’étranger, qui garde la plus grande partie de la **valeur ajoutée** et des emplois industriels. Les pays achètent ensuite à prix élevé des produits fabriqués : machines, médicaments, véhicules.",
+            "Comme les prix des matières premières varient sur les marchés mondiaux (la bourse de New York ou de Londres pour le cacao, par exemple), les revenus des États et des paysans sont instables. Quand les prix baissent, les exportations rapportent moins alors que les importations coûtent autant : c’est la **détérioration des termes de l’échange**."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas produit brut et produit transformé. Une fève de cacao, un minerai de fer ou un coton non filé sont des produits bruts ; le chocolat, l’acier ou le tissu sont des produits transformés. Pour expliquer un frein, enchaînez toujours trois idées : la cause (par exemple on exporte brut), le mécanisme (la valeur ajoutée part à l’étranger) et la conséquence (peu d’emplois et des revenus instables)."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des contraintes naturelles et techniques",
+          "contenu": [
+            "Plusieurs contraintes naturelles pèsent sur la région. Au **Sahel**, les sécheresses, l’avancée du désert et la dégradation des sols réduisent les récoltes et les pâturages. Les **pays enclavés** comme le Mali, le Burkina Faso et le Niger paient cher le transport de leurs marchandises par les ports voisins. Les **infrastructures** (routes, voies ferrées, ports) restent insuffisantes, et l’**électricité** est coûteuse et irrégulière, ce qui freine les usines.",
+            "Beaucoup d’États sont aussi **endettés** : une partie des recettes sert à rembourser les prêts au lieu de financer écoles et hôpitaux. Enfin, des conflits et des menaces sécuritaires dans le Sahel déplacent des populations et découragent les investisseurs."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les défis sociaux",
+          "contenu": [
+            "La population croît très vite : plus de 2,5 % par an dans plusieurs pays. Les écoles, les hôpitaux et les logements ne suivent pas toujours. Le **chômage des jeunes** est un problème majeur, et beaucoup travaillent dans le **secteur informel** (petit commerce, transport, artisanat), sans protection sociale. L’analphabétisme reste élevé dans certaines zones rurales, surtout chez les filles, et le système de santé manque de personnel et de médicaments. Cela pousse certains jeunes vers l’**exode rural** puis l’**émigration**, parfois au péril de leur vie sur les routes migratoires."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la perte de valeur ajoutée",
+              "enonce": "Un pays exporte 100 000 tonnes de fèves de cacao à 2 000 000 FCFA la tonne. Quel est le montant des exportations ?",
+              "etapes": [
+                "On multiplie la quantité par le prix : $100\\,000 \\times 2\\,000\\,000 = 200\\,000\\,000\\,000$ FCFA.",
+                "Cela fait 200 milliards de FCFA. Si les fèves étaient transformées sur place, une valeur supplémentaire serait créée par l’usine, et des emplois aussi."
+              ],
+              "conclusion": "Les exportations brutes rapportent 200 milliards de FCFA, mais la transformation locale rapporterait davantage de valeur et d’emplois."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Quelles solutions ?",
+      "introduction": [
+        "Il n’existe pas de solution unique, mais des orientations reviennent dans les politiques de développement de la région."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Transformer, former, équiper",
+          "contenu": [
+            "La première piste est de **transformer sur place** une part croissante des matières premières : usines de chocolat, filatures de coton, raffinage de l’arachide, valorisation des phosphates sénégalais en engrais. La deuxième est de **former** les jeunes (école, formation professionnelle, université) pour qu’ils puissent occuper ces emplois. La troisième est d’**équiper** : produire plus d’énergie (solaire, gaz, hydraulique), construire routes, ports et chemins de fer, par exemple le train express régional de Dakar à Diamniadio."
+          ],
+          "methode": {
+            "titre": "Rédiger une réponse sur un problème de développement",
+            "etapes": [
+              "Nommer le problème et le situer (région, pays).",
+              "Donner les causes en distinguant naturelles, économiques, sociales.",
+              "Donner les conséquences sur la population.",
+              "Proposer deux solutions réalistes et dire qui peut agir (États, entreprises, citoyens)."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Commercer et s’unir",
+          "contenu": [
+            "Une autre piste est de vendre davantage entre pays voisins, en agrandissant le marché : un chocolatier ivoirien peut vendre à Dakar, et un tisserand malien à Accra. Les États coopèrent aussi pour la **sécurité alimentaire** (stocks régionaux de céréales, aménagement des vallées) et pour la lutte contre la désertification, comme avec la **Grande Muraille Verte**, qui traverse le Sénégal. Ce sujet est repris au chapitre suivant, consacré à l’intégration."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Matières premières",
+      "enonce": "Citez deux productions agricoles et deux ressources minières de l’Afrique de l’Ouest, avec un pays producteur pour chacune.",
+      "corrige_etapes": [
+        "Agricoles : le cacao (Côte d’Ivoire, Ghana) et le coton (Mali, Burkina Faso). On peut citer aussi l’arachide du Sénégal.",
+        "Minières : l’or (Mali, Ghana) et la bauxite (Guinée). On peut citer aussi les phosphates de Taïba au Sénégal.",
+        "Ces produits sont des matières premières brutes, exportées pour la plupart."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir les termes de l’échange",
+      "enonce": "Que signifie « détérioration des termes de l’échange » ? Illustrez avec le cacao.",
+      "corrige_etapes": [
+        "Cela signifie que les produits bruts exportés rapportent de moins en moins par rapport au prix des produits fabriqués importés.",
+        "Exemple : si le prix du cacao baisse alors que le prix des machines et des médicaments reste élevé, il faut exporter plus de cacao pour acheter la même machine.",
+        "Les pays producteurs perdent donc du pouvoir d’achat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul sur les exportations",
+      "enonce": "Un pays exporte 50 000 tonnes de coton à 800 000 FCFA la tonne. Calculez les recettes. Si le prix baisse de 10 %, de combien baissent les recettes ?",
+      "corrige_etapes": [
+        "Recettes : $50\\,000 \\times 800\\,000 = 40\\,000\\,000\\,000$ FCFA, soit 40 milliards de FCFA.",
+        "Une baisse de 10 % fait perdre $40 \\times 0{,}10 = 4$ milliards de FCFA.",
+        "Nouvelles recettes : 36 milliards de FCFA. Cet exemple montre l’instabilité des revenus d’un pays qui exporte brut."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "L’enclavement du Mali",
+      "enonce": "Pourquoi l’enclavement renchérit-il les produits importés au Mali ? Quel port le Mali peut-il utiliser à partir de Bamako ?",
+      "corrige_etapes": [
+        "Les marchandises arrivent dans un port étranger, par exemple Dakar ou Abidjan, puis voyagent par route ou par rail sur plus de 1 000 km jusqu’à Bamako.",
+        "Chaque étape ajoute des frais de transport, de douane et de transit, ce qui augmente le prix final.",
+        "Le Mali utilise surtout les ports de Dakar, d’Abidjan et, selon les périodes, d’autres ports voisins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un projet de transformation locale",
+      "enonce": "Proposez un projet de transformation locale d’un produit agricole sénégalais et dites ce qu’il apporterait à la population.",
+      "corrige_etapes": [
+        "Projet possible : une huilerie qui presse les arachides à Kaolack, ou une usine de jus de fruits qui transforme les mangues de Casamance.",
+        "Apports : des emplois pour les jeunes, des revenus plus stables pour les paysans, et des produits qui restent sur place plutôt que d’être exportés bruts.",
+        "Condition : disposer d’électricité, de transport et de formation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les problèmes de développement",
+      "enonce": "Sujet : l’Afrique de l’Ouest est riche en ressources, mais reste peu développée. Expliquez ce paradoxe en citant deux atouts, trois freins et deux solutions. Vous rédigerez un paragraphe d’une dizaine de lignes.",
+      "corrige_etapes": [
+        "Atouts : des terres variées qui produisent cacao, coton et arachide, un sous-sol riche (or, bauxite, pétrole, gaz) et une population jeune.",
+        "Freins : l’exportation de matières premières brutes aux prix instables, le manque d’énergie et d’infrastructures, l’enclavement et la sécheresse, l’endettement, le chômage des jeunes.",
+        "Solutions : transformer sur place les matières premières et former les jeunes ; développer routes, énergie et commerce entre voisins.",
+        "Contrôle : deux atouts, trois freins, deux solutions, un exemple chiffré ou localisé, un vocabulaire précis (valeur ajoutée, termes de l’échange)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel produit est cultivé surtout en zone forestière ?",
+      "options": [
+        "Le mil",
+        "Le cacao",
+        "Le sorgho",
+        "Le blé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le cacao pousse dans la zone forestière chaude et humide."
+    },
+    {
+      "question": "Quel pays est un grand producteur de pétrole ?",
+      "options": [
+        "Le Nigeria",
+        "Le Cap-Vert",
+        "La Gambie",
+        "Le Togo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Nigeria est le premier producteur d’Afrique avec l’Angola."
+    },
+    {
+      "question": "Une matière première est :",
+      "options": [
+        "Un produit fini",
+        "Une ressource brute destinée à être transformée",
+        "Un service",
+        "Une monnaie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Minerais, fèves, coton non filé."
+    },
+    {
+      "question": "Que signifie « valeur ajoutée » ?",
+      "options": [
+        "La valeur créée par la transformation",
+        "Le prix du transport",
+        "Un impôt",
+        "La dette"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ajoute de la valeur en transformant un produit brut."
+    },
+    {
+      "question": "Quel pays est enclavé ?",
+      "options": [
+        "Le Ghana",
+        "Le Bénin",
+        "Le Mali",
+        "La Guinée"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Mali n’a pas de littoral."
+    },
+    {
+      "question": "Quelle solution augmente la valeur ajoutée locale ?",
+      "options": [
+        "Exporter tout brut",
+        "Transformer sur place",
+        "Fermer les usines",
+        "Arrêter l’agriculture"
+      ],
+      "correctIndex": 1,
+      "explanation": "La transformation locale crée des emplois et de la valeur."
+    },
+    {
+      "question": "Quel problème touche surtout le Sahel ?",
+      "options": [
+        "La sécheresse et la désertification",
+        "Les glaciers",
+        "Les marées noires",
+        "Les tempêtes de neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Sahel est une zone semi-aride fragile."
+    },
+    {
+      "question": "Pourquoi le chômage des jeunes est-il un défi ?",
+      "options": [
+        "La population est jeune et nombreuse",
+        "Il y a trop d’usines",
+        "Les écoles sont vides",
+        "Il n’y a plus d’habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut créer beaucoup d’emplois pour une population très jeune."
+    },
+    {
+      "question": "Quel champ de gaz est partagé entre le Sénégal et la Mauritanie ?",
+      "options": [
+        "Grand Tortue Ahmeyim",
+        "Sabodala",
+        "Akosombo",
+        "Taïba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le champ Grand Tortue Ahmeyim est offshore, à la frontière maritime des deux pays."
+    },
+    {
+      "question": "Quel est un exemple de secteur informel ?",
+      "options": [
+        "Un petit commerce de rue sans contrat",
+        "Une grande banque",
+        "Un ministère",
+        "Une usine d’État"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le secteur informel regroupe les activités non déclarées."
+    },
+    {
+      "question": "Quel barrage se trouve sur le fleuve Sénégal ?",
+      "options": [
+        "Manantali",
+        "Akosombo",
+        "Kainji",
+        "Assouan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Manantali, au Mali, est géré dans le cadre de l’OMVS."
+    }
+  ],
+  "fiche_memo": [
+    "Atouts : terres, mines, pétrole et gaz, fleuves, population jeune.",
+    "Freins : produits bruts, prix instables, énergie chère, enclavement, dette, chômage.",
+    "Valeur ajoutée = valeur créée par la transformation ; elle reste à l’étranger si on exporte brut.",
+    "Détérioration des termes de l’échange : les produits bruts rapportent moins que les produits importés.",
+    "Solutions : transformer sur place, former, équiper, commercer entre voisins.",
+    "Défis sociaux : jeunesse nombreuse, chômage, secteur informel, santé, éducation."
+  ],
+  "lexique": [
+    {
+      "terme": "Matière première",
+      "definition": "Ressource naturelle brute destinée à être transformée."
+    },
+    {
+      "terme": "Valeur ajoutée",
+      "definition": "Valeur créée en transformant un produit brut en produit fini."
+    },
+    {
+      "terme": "Termes de l’échange",
+      "definition": "Rapport entre le prix des produits exportés et celui des produits importés."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Activités économiques non déclarées, sans contrat ni protection sociale."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Extension de conditions désertiques à des zones auparavant cultivables."
+    },
+    {
+      "terme": "Dette",
+      "definition": "Somme d’argent empruntée qu’un État doit rembourser."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des habitants des campagnes vers les villes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la valeur ajoutée ?",
+      "back": "La valeur créée par la transformation d’un produit brut."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la détérioration des termes de l’échange ?",
+      "back": "Les produits bruts exportés rapportent moins que les produits fabriqués importés."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment expliquer un frein au développement ?",
+      "back": "Cause, mécanisme, conséquence, puis solution."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Citer trois freins au développement ouest-africain.",
+      "back": "Exportations brutes, énergie chère, enclavement ou dette ou chômage."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle est la première piste de développement ?",
+      "back": "Transformer sur place les matières premières."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le secteur informel ?",
+      "back": "Les activités non déclarées, sans contrat ni protection sociale."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique de l’Ouest",
+  "resume_court": "Les atouts naturels et humains de l’Afrique de l’Ouest, les freins à son développement (exportation de matières premières brutes, énergie, enclavement, sécheresse, dette), les défis sociaux (jeunesse, emploi, santé, éducation) et les pistes de solution.",
+  "schemas": [
+    {
+      "id": "4e-geo-02-atouts-freins",
+      "titre": "Atouts, freins et pistes de développement",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes de développement de l’Afrique de l’Ouest : des atouts à gauche, des freins au centre, des pistes de solution à droite, avec l’exemple de la fève de cacao exportée brute et du chocolat fabriqué ailleurs\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Atouts, freins et pistes de solution</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">Atouts</text>\n  <text x=\"125\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Terres cultivables</text><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Mines : or, phosphates, fer</text>\n  <text x=\"125\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Pétrole et gaz</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Population jeune</text><text x=\"125\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Façade atlantique</text><text x=\"125\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Fleuves</text>\n  <line x1=\"232\" y1=\"125\" x2=\"244\" y2=\"125\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,117 258,125 244,133\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"40\" width=\"210\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"365\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">Freins</text>\n  <text x=\"365\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Exportation de produits bruts</text><text x=\"365\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Prix mondiaux instables</text>\n  <text x=\"365\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Énergie chère et insuffisante</text><text x=\"365\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Enclavement, sécheresse</text><text x=\"365\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Endettement</text><text x=\"365\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Chômage des jeunes</text>\n  <line x1=\"472\" y1=\"125\" x2=\"484\" y2=\"125\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"484,117 498,125 484,133\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">Pistes</text>\n  <text x=\"600\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Transformer sur place</text><text x=\"600\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Former les jeunes</text>\n  <text x=\"600\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Produire de l’énergie</text><text x=\"600\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Routes et rails régionaux</text><text x=\"600\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Agriculture moderne</text><text x=\"600\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Commerce entre voisins</text>\n  <rect x=\"20\" y=\"226\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exemple : la filière du cacao</text>\n  <rect x=\"40\" y=\"258\" width=\"170\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"281\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Fèves récoltées</text>\n  <line x1=\"212\" y1=\"276\" x2=\"244\" y2=\"276\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,268 258,276 244,284\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"258\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"281\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Exportées brutes</text>\n  <line x1=\"462\" y1=\"276\" x2=\"494\" y2=\"276\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"494,268 508,276 494,284\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"258\" width=\"170\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"281\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chocolat fabriqué ailleurs</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les atouts : terres, mines, énergie, jeunesse, façade atlantique et fleuves."
+        },
+        {
+          "num": 2,
+          "label": "Les freins : produits bruts, prix instables, énergie chère, enclavement, dette, chômage."
+        },
+        {
+          "num": 3,
+          "label": "La filière du cacao montre la valeur ajoutée qui part à l’étranger quand le produit est exporté brut."
+        }
+      ]
+    }
+  ]
+}

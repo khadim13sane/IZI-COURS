@@ -1,0 +1,480 @@
+{
+  "id": "4eme-geo-11-europe-integration",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 11,
+  "titre_chapitre": "L’intégration européenne",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Retracer les grandes étapes de la construction européenne.",
+    "Citer les principaux aspects de l’intégration : marché commun, euro, Schengen.",
+    "Expliquer les difficultés et limites de l’Union européenne.",
+    "Comparer l’Union européenne à la CEDEAO et à l’UEMOA."
+  ],
+  "prerequis": [
+    "L’intégration en Afrique de l’Ouest (chapitre 3).",
+    "Localisation de l’Europe (chapitre 8).",
+    "Notions de marché, de monnaie et de frontière."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie intégration régionale ?",
+      "options": [
+        "Rapprochement économique et politique d’États voisins",
+        "Une guerre",
+        "Un voyage",
+        "Un climat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des États voisins s’unissent pour coopérer."
+    },
+    {
+      "question": "Quelle est la monnaie commune de nombreux pays d’Europe ?",
+      "options": [
+        "Le franc CFA",
+        "L’euro",
+        "Le dollar",
+        "Le yen"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’euro."
+    },
+    {
+      "question": "Quelle organisation regroupe des États d’Afrique de l’Ouest ?",
+      "options": [
+        "L’Union européenne",
+        "La CEDEAO",
+        "L’OTAN",
+        "L’ASEAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "La CEDEAO."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des États européens qui s’unissent",
+      "introduction": [
+        "Pendant la première moitié du XXe siècle, l’Europe a connu deux guerres mondiales dévastatrices. Pour que la paix dure, plusieurs États ont décidé de lier leurs économies : si l’on commerce ensemble et si l’on partage des intérêts, la guerre devient plus difficile. C’est le point de départ de la construction européenne."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les grandes étapes",
+          "contenu": [
+            "En **1951**, six États (France, Allemagne de l’Ouest, Italie, Belgique, Pays-Bas, Luxembourg) mettent en commun leur charbon et leur acier. En **1957**, le **traité de Rome** crée la **Communauté économique européenne (CEE)** : un marché commun où marchandises, personnes, services et capitaux circulent librement. Le groupe s’élargit ensuite par vagues : le Royaume-Uni, l’Irlande et le Danemark en 1973 ; la Grèce, l’Espagne et le Portugal dans les années 1980 ; puis, après la chute du mur de Berlin, de nombreux pays d’Europe de l’Est.",
+            "Le **traité de Maastricht**, signé en **1992**, transforme la CEE en **Union européenne (UE)** et prépare la monnaie unique. Le **Royaume-Uni** a quitté l’Union en **2020** (le « Brexit »), ce qui ramène le nombre d’États membres à **27**. L’élargissement n’est pas terminé : plusieurs pays frappent encore à la porte, comme les États des Balkans occidentaux ou l’Ukraine."
+          ],
+          "tableau": {
+            "titre": "Étapes de la construction européenne",
+            "headers": [
+              "Date",
+              "Événement",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "1951",
+                "Charbon et acier mis en commun",
+                "Six États coopèrent"
+              ],
+              [
+                "1957",
+                "Traité de Rome (CEE)",
+                "Marché commun"
+              ],
+              [
+                "1992",
+                "Traité de Maastricht",
+                "Union européenne et projet de monnaie unique"
+              ],
+              [
+                "2002",
+                "Mise en circulation de l’euro",
+                "Monnaie commune à de nombreux États"
+              ],
+              [
+                "2020",
+                "Départ du Royaume-Uni",
+                "Union à 27 États"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les institutions",
+          "contenu": [
+            "L’Union européenne possède ses propres institutions. Le **Parlement européen**, élu directement par les citoyens, vote les lois avec le Conseil. Le **Conseil de l’Union européenne** réunit les ministres des États. La **Commission européenne**, à Bruxelles, propose les lois et veille à leur application. La **Cour de justice** vérifie que le droit européen est respecté. Ces institutions décident dans des domaines précis : commerce, agriculture, environnement, concurrence, aides aux régions pauvres."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas l’Europe (un continent, un espace géographique) et l’Union européenne (une organisation de 27 États). Des pays comme la Suisse, la Norvège ou la Russie sont en Europe sans être membres de l’UE. De même, ne confondez pas les pays de l’UE, ceux qui utilisent l’euro et ceux qui font partie de l’espace Schengen : ce sont trois ensembles qui ne se recouvrent pas exactement."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-11-frise"
+      ]
+    },
+    {
+      "titre": "Ce que l’intégration change",
+      "introduction": [
+        "L’intégration européenne ne se limite pas à un traité : elle change la vie quotidienne de centaines de millions de personnes, qui l’observent dans leurs voyages, leurs achats et leurs études."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Marché commun, euro et Schengen",
+          "contenu": [
+            "Dans le **marché commun**, les produits circulent sans droits de douane entre les États membres et l’Union applique un tarif commun aux produits venus du reste du monde. L’**euro**, en circulation depuis 2002, est la monnaie de plus de vingt États, ce qui supprime les frais de change et facilite le commerce et les voyages. L’**espace Schengen**, né en 1995, permet de circuler sans contrôle aux frontières entre la plupart des États membres : on peut aller de Paris à Berlin sans montrer son passeport.",
+            "L’Union mène aussi des politiques communes : la **politique agricole commune (PAC)** soutient les agriculteurs, des **fonds régionaux** financent des routes, des universités ou des hôpitaux dans les régions les moins riches, et le programme **Erasmus** permet à des étudiants de poursuivre une partie de leurs études dans un autre pays. Avec environ 450 millions d’habitants, l’UE forme l’un des plus grands marchés du monde."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Difficultés et limites",
+          "contenu": [
+            "L’Union connaît aussi de sérieuses difficultés. Les **écarts de richesse** restent importants entre l’Ouest et l’Est. Les crises (crise financière de 2008, migrations, pandémie, guerre en Ukraine) obligent les États à trouver des réponses communes alors que leurs intérêts diffèrent. Une partie des citoyens critique des institutions qu’elle juge lointaines, et le Brexit a montré qu’un État pouvait choisir de partir. Enfin, chaque État tient à sa souveraineté, ce qui ralentit les décisions."
+          ],
+          "methode": {
+            "titre": "Présenter une organisation régionale",
+            "etapes": [
+              "Donner son nom, sa date de création et ses membres.",
+              "Indiquer ses objectifs (paix, commerce, développement).",
+              "Citer ses réalisations (marché commun, monnaie, circulation).",
+              "Présenter ses limites et difficultés."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Comparer l’Europe et l’Afrique de l’Ouest",
+      "introduction": [
+        "Le chapitre 3 a présenté la CEDEAO et l’UEMOA. On peut maintenant les comparer à l’Union européenne, qui est l’exemple d’intégration le plus avancé au monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Ressemblances et différences",
+          "contenu": [
+            "Comme l’UE, la **CEDEAO** (1975) veut faire circuler les personnes et les marchandises sans entrave, et ses citoyens peuvent voyager sans visa dans l’espace. Comme l’euro, le **franc CFA** de l’UEMOA est une monnaie commune à huit États, gérée par la BCEAO à Dakar. Mais l’intégration est plus avancée en Europe : les institutions y sont plus puissantes, les échanges entre États membres représentent une part beaucoup plus grande de leur commerce, et les États sont plus riches. En Afrique de l’Ouest, les pays commercent encore surtout avec le reste du monde, les infrastructures (routes, chemins de fer) restent insuffisantes, et les économies sont moins complémentaires.",
+            "L’exemple européen montre qu’une intégration réussie demande du temps, des institutions solides et la volonté des États de partager une partie de leur pouvoir. Il enseigne aussi ses limites : une monnaie unique ne suffit pas si les écarts de richesse restent grands. L’Afrique construit ses propres solutions, comme la **ZLECAf**, la zone de libre-échange continentale lancée en 2019, qui vise à créer un grand marché africain."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux organisations",
+              "enonce": "Complétez : en quoi l’UEMOA ressemble-t-elle à la zone euro et en quoi s’en distingue-t-elle ?",
+              "etapes": [
+                "Ressemblance : les deux partagent une monnaie commune, gérée par une banque centrale (BCEAO pour l’UEMOA).",
+                "Différence : la zone euro compte des économies plus riches et plus échangées entre elles, avec des institutions politiques plus fortes."
+              ],
+              "conclusion": "L’UEMOA et la zone euro reposent sur la même idée, mais l’intégration est plus avancée en Europe."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates de la construction européenne",
+      "enonce": "Associez chaque date à son événement : 1957, 1992, 2002, 2020.",
+      "corrige_etapes": [
+        "1957 : traité de Rome, création de la CEE ; 1992 : traité de Maastricht, naissance de l’Union européenne.",
+        "2002 : mise en circulation de l’euro ; 2020 : départ du Royaume-Uni (Brexit).",
+        "Ces quatre dates structurent la frise de la construction européenne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les institutions",
+      "enonce": "Citez trois institutions de l’Union européenne et le rôle de chacune.",
+      "corrige_etapes": [
+        "Le Parlement européen, élu par les citoyens, vote les lois.",
+        "La Commission européenne, à Bruxelles, propose les lois et veille à leur application.",
+        "Le Conseil de l’Union réunit les ministres des États ; la Cour de justice contrôle le respect du droit européen."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Europe ou Union européenne ?",
+      "enonce": "La Suisse est-elle dans l’Union européenne ? Est-elle en Europe ? Justifiez.",
+      "corrige_etapes": [
+        "La Suisse est située en Europe, au cœur du continent.",
+        "Elle n’est pas membre de l’Union européenne : c’est un choix politique du pays.",
+        "Il faut donc distinguer le continent (espace géographique) de l’Union (organisation de 27 États)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les avantages du marché commun",
+      "enonce": "Citez deux avantages pour les habitants de l’Union d’un marché commun avec l’euro et l’espace Schengen.",
+      "corrige_etapes": [
+        "Avantage 1 : les produits circulent sans douane et la monnaie commune évite les frais de change, ce qui facilite le commerce.",
+        "Avantage 2 : on peut voyager, étudier (programme Erasmus) ou travailler dans un autre pays membre sans contrôle aux frontières intérieures.",
+        "Ces avantages ont renforcé la paix et les échanges entre les États."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Limites de l’intégration",
+      "enonce": "Citez deux difficultés rencontrées par l’Union européenne.",
+      "corrige_etapes": [
+        "Difficulté 1 : de grands écarts de richesse entre l’Ouest et l’Est et entre les États membres.",
+        "Difficulté 2 : des décisions lentes, car chaque État défend ses intérêts et sa souveraineté, et certains citoyens critiquent l’Union (Brexit en 2020).",
+        "Les crises (finance, migrations, guerre en Ukraine) mettent l’unité de l’Union à l’épreuve."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "UE, CEDEAO et UEMOA",
+      "enonce": "Sujet : comparez en une dizaine de lignes l’Union européenne et les organisations d’intégration d’Afrique de l’Ouest.",
+      "corrige_etapes": [
+        "L’Union européenne est née du traité de Rome (1957) et de Maastricht (1992). Elle compte 27 États, un marché commun, l’euro et l’espace Schengen.",
+        "La CEDEAO (1975) et l’UEMOA (1994) poursuivent des objectifs voisins : libre circulation, commerce, monnaie commune (franc CFA pour huit États).",
+        "L’intégration est toutefois plus avancée en Europe, avec des institutions plus fortes et des économies plus riches et complémentaires.",
+        "L’Afrique de l’Ouest progresse, avec par exemple la ZLECAf lancée en 2019, mais doit encore améliorer ses infrastructures et ses échanges internes.",
+        "Contrôle : dates, institutions, une réalisation commune, une comparaison, une limite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année a été signé le traité de Rome ?",
+      "options": [
+        "1857",
+        "1957",
+        "1992",
+        "2020"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il crée la CEE en 1957."
+    },
+    {
+      "question": "Combien d’États comptait la CEE à l’origine ?",
+      "options": [
+        "2",
+        "6",
+        "12",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Six États fondateurs."
+    },
+    {
+      "question": "Quel traité crée l’Union européenne ?",
+      "options": [
+        "Maastricht (1992)",
+        "Versailles",
+        "Berlin",
+        "Yalta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le traité de Maastricht."
+    },
+    {
+      "question": "Combien d’États compte l’Union européenne aujourd’hui ?",
+      "options": [
+        "15",
+        "27",
+        "50",
+        "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "27 États depuis le Brexit."
+    },
+    {
+      "question": "Quel État a quitté l’UE en 2020 ?",
+      "options": [
+        "La France",
+        "Le Royaume-Uni",
+        "L’Italie",
+        "L’Espagne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Brexit."
+    },
+    {
+      "question": "Quelle est la monnaie commune de nombreux États de l’UE ?",
+      "options": [
+        "Le dollar",
+        "L’euro",
+        "Le franc CFA",
+        "La livre"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’euro, depuis 2002."
+    },
+    {
+      "question": "Que permet l’espace Schengen ?",
+      "options": [
+        "Circuler sans contrôle aux frontières intérieures",
+        "Fermer les frontières",
+        "Changer de monnaie",
+        "Supprimer les États"
+      ],
+      "correctIndex": 0,
+      "explanation": "La libre circulation des personnes."
+    },
+    {
+      "question": "Où siège la Commission européenne ?",
+      "options": [
+        "Dakar",
+        "Bruxelles",
+        "Moscou",
+        "Londres"
+      ],
+      "correctIndex": 1,
+      "explanation": "À Bruxelles."
+    },
+    {
+      "question": "Quelle organisation ouest-africaine date de 1975 ?",
+      "options": [
+        "La CEDEAO",
+        "L’UE",
+        "L’OMVS",
+        "L’OTAN"
+      ],
+      "correctIndex": 0,
+      "explanation": "La CEDEAO."
+    },
+    {
+      "question": "Quel organisme gère le franc CFA de l’UEMOA ?",
+      "options": [
+        "La BCEAO",
+        "La BCE",
+        "Le FMI",
+        "L’ONU"
+      ],
+      "correctIndex": 0,
+      "explanation": "La BCEAO, à Dakar."
+    },
+    {
+      "question": "Quelle zone africaine de libre-échange date de 2019 ?",
+      "options": [
+        "La ZLECAf",
+        "Schengen",
+        "La PAC",
+        "Erasmus"
+      ],
+      "correctIndex": 0,
+      "explanation": "La zone de libre-échange continentale africaine."
+    }
+  ],
+  "fiche_memo": [
+    "1951 : charbon et acier ; 1957 : traité de Rome, CEE à six États.",
+    "1992 : traité de Maastricht, Union européenne ; 2002 : euro en circulation.",
+    "2020 : le Royaume-Uni quitte l’UE, qui compte 27 États.",
+    "Institutions : Parlement européen, Conseil, Commission (Bruxelles), Cour de justice.",
+    "Marché commun, euro, Schengen, PAC et Erasmus rapprochent les Européens.",
+    "Comparaison : l’UE est plus intégrée que la CEDEAO et l’UEMOA, mais connaît des difficultés (écarts de richesse, Brexit)."
+  ],
+  "lexique": [
+    {
+      "terme": "Intégration régionale",
+      "definition": "Rapprochement économique et politique d’États voisins."
+    },
+    {
+      "terme": "Marché commun",
+      "definition": "Espace où marchandises, personnes, services et capitaux circulent librement."
+    },
+    {
+      "terme": "Union européenne",
+      "definition": "Organisation de 27 États européens créée par le traité de Maastricht en 1992."
+    },
+    {
+      "terme": "Espace Schengen",
+      "definition": "Zone où l’on circule sans contrôle aux frontières intérieures."
+    },
+    {
+      "terme": "Zone euro",
+      "definition": "Ensemble des États de l’Union qui utilisent l’euro."
+    },
+    {
+      "terme": "Brexit",
+      "definition": "Départ du Royaume-Uni de l’Union européenne, effectif en 2020."
+    },
+    {
+      "terme": "Souveraineté",
+      "definition": "Pouvoir d’un État de décider seul sur son territoire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Que crée le traité de Rome en 1957 ?",
+      "back": "La CEE, un marché commun à six États."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que crée le traité de Maastricht ?",
+      "back": "L’Union européenne, en 1992."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’espace Schengen ?",
+      "back": "Une zone sans contrôle aux frontières intérieures."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien d’États dans l’UE ?",
+      "back": "27 depuis le départ du Royaume-Uni en 2020."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le point commun entre UE et UEMOA ?",
+      "back": "Une monnaie commune."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment présenter une organisation régionale ?",
+      "back": "Nom, date, membres, objectifs, réalisations, limites."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : L’Europe",
+  "resume_court": "Comprendre comment les États européens se sont rapprochés depuis 1957 : étapes de la construction, institutions, euro, espace Schengen, difficultés actuelles et comparaison avec l’intégration en Afrique de l’Ouest.",
+  "schemas": [
+    {
+      "id": "4e-geo-11-frise",
+      "titre": "Frise de la construction européenne",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la construction européenne : CEE en 1957, traité de Maastricht et Union européenne en 1992, euro en 2002, Brexit en 2020\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La construction européenne : quelques dates</text>\n  <line x1=\"60\" y1=\"130\" x2=\"660\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"90\" cy=\"130\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"240\" cy=\"130\" r=\"9\" fill=\"#10B981\"/><circle cx=\"390\" cy=\"130\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"520\" cy=\"130\" r=\"9\" fill=\"#10B981\"/><circle cx=\"630\" cy=\"130\" r=\"9\" fill=\"#3B82F6\"/>\n  <text x=\"90\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1957</text><text x=\"240\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1992</text><text x=\"390\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1995</text><text x=\"520\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2002</text><text x=\"630\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2020</text>\n  <rect x=\"25\" y=\"152\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Traité de Rome</text><text x=\"90\" y=\"193\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">CEE à 6 États</text><text x=\"90\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(marché commun)</text>\n  <rect x=\"175\" y=\"152\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"240\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Maastricht</text><text x=\"240\" y=\"193\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Union européenne</text><text x=\"240\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">création de l’euro</text>\n  <rect x=\"325\" y=\"152\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"390\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Schengen</text><text x=\"390\" y=\"193\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">circulation libre</text><text x=\"390\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">des personnes</text>\n  <rect x=\"455\" y=\"152\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"520\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Euro</text><text x=\"520\" y=\"193\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pièces et billets</text><text x=\"520\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">en circulation</text>\n  <rect x=\"585\" y=\"40\" width=\"120\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"645\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Brexit</text><text x=\"645\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">départ du R.-U.</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aujourd’hui : 27 États membres, un marché commun et des politiques partagées</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Comparaison : CEDEAO (Afrique de l’Ouest) et UEMOA (monnaie commune, franc CFA)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "1957 : le traité de Rome crée la CEE, un marché commun à six États."
+        },
+        {
+          "num": 2,
+          "label": "1992 : Maastricht crée l’Union européenne ; l’euro circule en 2002."
+        },
+        {
+          "num": 3,
+          "label": "2020 : le Royaume-Uni quitte l’Union, qui compte 27 États."
+        }
+      ]
+    }
+  ]
+}

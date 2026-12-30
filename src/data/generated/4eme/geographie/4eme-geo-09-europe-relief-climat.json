@@ -1,0 +1,472 @@
+{
+  "id": "4eme-geo-09-europe-relief-climat",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Le relief et le climat de l’Europe",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Localiser la grande plaine européenne, les vieux massifs et les jeunes chaînes.",
+    "Nommer les grands fleuves et leur utilité.",
+    "Distinguer les quatre grands climats européens et expliquer l’influence de l’Atlantique.",
+    "Comparer un climat européen avec le climat du Sénégal."
+  ],
+  "prerequis": [
+    "Localisation de l’Europe (chapitre 8).",
+    "Notions de climat, de température et de précipitations (6ème).",
+    "Climats de l’Afrique (chapitre 5)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus haut sommet des Alpes ?",
+      "options": [
+        "Le mont Blanc",
+        "Le Kilimandjaro",
+        "L’Elbrouz",
+        "Le Toubkal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mont Blanc culmine à environ 4 800 m."
+    },
+    {
+      "question": "Quel climat règne près de l’Atlantique ?",
+      "options": [
+        "Désertique",
+        "Océanique",
+        "Équatorial",
+        "Polaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doux et humide, sous l’influence de l’océan."
+    },
+    {
+      "question": "Quel fleuve est le plus long d’Europe ?",
+      "options": [
+        "La Seine",
+        "Le Danube",
+        "La Volga",
+        "Le Tibre"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Volga mesure environ 3 530 km."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le relief : plaines, vieux massifs et jeunes montagnes",
+      "introduction": [
+        "Un voyageur qui part de Paris vers Moscou traverse sans presque rien gravir de grandes plaines. S’il part de Madrid vers Rome, il rencontre au contraire les Pyrénées et les Alpes. L’Europe est un continent de contrastes : au Nord et au centre domine un relief bas et usé, tandis que le Sud porte de hautes montagnes récentes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Trois grands ensembles de relief",
+          "contenu": [
+            "La **grande plaine européenne** s’étend de l’Ouest de la France jusqu’à l’Oural en Russie, en passant par les Pays-Bas, l’Allemagne du Nord et la Pologne. Son sol fertile, son climat tempéré et sa facilité de circulation en ont fait la zone la plus peuplée et la plus riche en agriculture, en villes et en industries. Les **vieux massifs**, usés par l’érosion, sont peu élevés : Massif central et Vosges en France, Ardennes, monts de Bohême, monts Scandinaves, Oural. Les **jeunes chaînes plissées**, plus récentes et plus hautes, bordent le Sud : **Pyrénées**, **Alpes**, **Apennins**, **Carpates**, **Balkans** et **Caucase**.",
+            "Le **mont Blanc**, dans les Alpes, culmine à environ 4 800 m. L’**Elbrouz**, dans le Caucase, atteint 5 642 m et est souvent cité comme le plus haut sommet d’Europe. Certaines régions volcaniques comme l’Islande, l’Italie du Sud (Vésuve, Etna) connaissent des éruptions et des séismes, car elles sont situées sur des zones de contact entre plaques."
+          ],
+          "tableau": {
+            "titre": "Les trois ensembles de relief",
+            "headers": [
+              "Ensemble",
+              "Exemples",
+              "Caractères"
+            ],
+            "rows": [
+              [
+                "Grande plaine",
+                "Bassin parisien, plaine du Nord, plaine polonaise, plaine russe",
+                "Terres fertiles, villes, voies de transport"
+              ],
+              [
+                "Vieux massifs",
+                "Massif central, Vosges, monts Scandinaves, Oural",
+                "Reliefs usés, altitude modeste"
+              ],
+              [
+                "Jeunes chaînes",
+                "Pyrénées, Alpes, Apennins, Carpates, Caucase",
+                "Hauts sommets, séismes, neige, tourisme"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des fleuves navigables",
+          "contenu": [
+            "Les fleuves européens sont longs, réguliers et reliés par des canaux. La **Volga** (environ 3 530 km) en Russie est le plus long fleuve d’Europe et se jette dans la mer Caspienne. Le **Danube** (environ 2 850 km) traverse dix pays avant de se jeter dans la mer Noire. Le **Rhin** relie la Suisse, l’Allemagne et les Pays-Bas, et dessert Rotterdam, le plus grand port d’Europe. La **Seine**, la **Loire** et le **Rhône** sont les grands fleuves de France.",
+            "Ces fleuves servent au transport des marchandises, à l’irrigation, à l’énergie hydroélectrique et au refroidissement des centrales. Comme les pluies sont régulières toute l’année, leur débit varie peu, contrairement au fleuve Sénégal, dont les eaux dépendent de la saison des pluies."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-09-relief-climat"
+      ]
+    },
+    {
+      "titre": "Un climat majoritairement tempéré",
+      "introduction": [
+        "L’Europe est située entre les latitudes 36° et 71° Nord, loin de l’équateur : les températures y sont moins élevées qu’au Sénégal. Pourtant, elle bénéficie d’un climat plus doux que d’autres régions situées à la même latitude, comme le Canada."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les quatre grands climats",
+          "contenu": [
+            "Le **climat océanique**, à l’Ouest (France de l’Ouest, Royaume-Uni, Irlande), est doux et humide : hivers peu froids, étés frais, pluies régulières toute l’année. Le **climat continental**, à l’Est (Pologne, Russie), a des hivers longs et très froids (jusqu’à moins 20 °C) et des étés chauds, avec peu de pluie. Le **climat méditerranéen**, au Sud (Espagne, Italie, Grèce), a des étés chauds et secs et des hivers doux et pluvieux. Le **climat froid** domine au Nord (toundra, taïga) et en altitude (climat de montagne).",
+            "L’amplitude thermique, c’est-à-dire la différence entre la température la plus chaude et la plus froide de l’année, est faible à l’Ouest et très forte à l’Est. À Dakar, au contraire, il fait chaud toute l’année (environ 24 à 28 °C en moyenne) et c’est la pluie qui change, entre la saison sèche et l’hivernage."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire un climat, donnez toujours la température (hiver et été), les précipitations (quantité et saison) et un lieu. Ne confondez pas climat océanique (doux et humide, avec pluie toute l’année) et climat méditerranéen (été chaud et sec). N’oubliez pas non plus que, dans l’hémisphère Nord, l’hiver correspond à décembre, janvier et février : c’est l’inverse de l’hémisphère Sud."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les causes de la douceur du climat",
+          "contenu": [
+            "Trois facteurs expliquent la douceur du climat européen. D’abord la **latitude** : l’Europe se situe en zone tempérée. Ensuite l’**influence de l’océan Atlantique** : les **vents d’Ouest** apportent de l’air doux et humide jusqu’au centre du continent, et le **Gulf Stream**, courant marin chaud venu du golfe du Mexique, réchauffe les côtes de l’Ouest et du Nord. Enfin l’**absence de grande barrière montagneuse Nord-Sud** permet à cette influence de pénétrer loin vers l’Est, tandis que les Alpes et les Pyrénées protègent le Sud des vents froids du Nord. Plus on s’éloigne de l’océan vers l’Est, plus le climat devient continental."
+          ],
+          "methode": {
+            "titre": "Comparer deux climats",
+            "etapes": [
+              "Relever la température la plus chaude et la plus froide de chaque lieu.",
+              "Calculer l’amplitude thermique en soustrayant.",
+              "Comparer le total des précipitations et leur répartition dans l’année.",
+              "Nommer le climat de chaque lieu et expliquer par la latitude et l’océan."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une amplitude thermique",
+              "enonce": "Dans une ville de Pologne, le mois le plus chaud affiche 19 °C et le mois le plus froid moins 3 °C. Quelle est l’amplitude thermique ?",
+              "etapes": [
+                "On soustrait la plus basse température à la plus haute : $19 - (-3) = 19 + 3$.",
+                "On obtient $22$ °C."
+              ],
+              "conclusion": "L’amplitude thermique est de 22 °C, ce qui est typique d’un climat continental."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Conséquences pour les activités humaines",
+      "introduction": [
+        "Le relief et le climat influencent la répartition de la population, l’agriculture, les transports et le tourisme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Agriculture, villes et tourisme",
+          "contenu": [
+            "La **grande plaine** et les climats tempérés favorisent une agriculture très productive : blé, orge, betterave à sucre, pomme de terre, élevage laitier. Les villes et l’industrie se sont développées dans la plaine, le long des fleuves et près des mines (charbon, fer). Le climat **méditerranéen** permet la culture de l’olivier, de la vigne et des agrumes, et attire chaque année des millions de touristes sur les plages. Les **Alpes** accueillent le ski et l’énergie hydroélectrique, mais aussi des risques naturels (avalanches, éboulements). Dans le Nord et à l’Est, le froid limite les cultures et rend le chauffage indispensable.",
+            "Ces conditions naturelles permettent à l’Europe de nourrir sa population sans désert et sans grande sécheresse, ce qui la distingue du Sahel sénégalais."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois ensembles de relief",
+      "enonce": "Citez les trois grands ensembles de relief de l’Europe et donnez un exemple de chacun.",
+      "corrige_etapes": [
+        "La grande plaine européenne : bassin parisien, plaine polonaise, plaine russe.",
+        "Les vieux massifs : Massif central, Vosges, monts Scandinaves, Oural.",
+        "Les jeunes chaînes plissées : Pyrénées, Alpes, Apennins, Carpates, Caucase."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les climats d’Europe",
+      "enonce": "Associez chaque climat à un lieu : océanique, continental, méditerranéen. Lieux : Moscou, Londres, Athènes. Donnez une caractéristique de chacun.",
+      "corrige_etapes": [
+        "Océanique : Londres, hivers doux et pluie toute l’année.",
+        "Continental : Moscou, hivers très froids et étés chauds.",
+        "Méditerranéen : Athènes, étés chauds et secs et hivers doux et pluvieux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Amplitude thermique",
+      "enonce": "À Moscou, le mois le plus chaud est à 19 °C et le mois le plus froid à moins 9 °C. À Dakar, ils sont à 28 °C et 23 °C. Calculez les deux amplitudes et comparez.",
+      "corrige_etapes": [
+        "Moscou : $19 - (-9) = 28$ °C.",
+        "Dakar : $28 - 23 = 5$ °C.",
+        "Moscou a une amplitude de 28 °C, très forte (climat continental), alors que celle de Dakar est de 5 °C, très faible (climat tropical chaud toute l’année)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle de l’Atlantique",
+      "enonce": "Expliquez en quatre phrases comment l’océan Atlantique adoucit le climat de l’Europe de l’Ouest.",
+      "corrige_etapes": [
+        "Les vents dominants viennent de l’Ouest : ils traversent l’océan et apportent de l’air humide et doux sur les côtes.",
+        "Le Gulf Stream, courant marin chaud venu du golfe du Mexique, réchauffe les côtes de l’Ouest et du Nord de l’Europe.",
+        "L’eau de l’océan se réchauffe et se refroidit lentement : elle modère les températures de l’hiver et de l’été.",
+        "Plus on avance vers l’Est, plus cette influence diminue : le climat devient continental."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer le Danube et le fleuve Sénégal",
+      "enonce": "Comparez le régime du Danube, fleuve européen, et celui du fleuve Sénégal. Pourquoi le Danube est-il plus régulier ?",
+      "corrige_etapes": [
+        "Le Danube est alimenté par des pluies réparties toute l’année et par la fonte des neiges alpines : son débit varie peu.",
+        "Le fleuve Sénégal dépend de la saison des pluies : très gonflé pendant l’hivernage, il peut être presque à sec en saison sèche.",
+        "Le Danube est donc plus régulier et plus facilement navigable toute l’année."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Relief et climat de l’Europe",
+      "enonce": "Sujet : décrivez en une dizaine de lignes le relief et le climat de l’Europe, puis expliquez en quoi ils favorisent le peuplement et l’agriculture.",
+      "corrige_etapes": [
+        "Relief : une grande plaine de la France à la Russie, des vieux massifs au centre et au Nord, de jeunes chaînes au Sud : Pyrénées, Alpes, Carpates, Caucase.",
+        "Fleuves : Volga, Danube, Rhin, navigables et reliés par des canaux.",
+        "Climats : océanique à l’Ouest, continental à l’Est, méditerranéen au Sud, froid au Nord, tous liés à la latitude et à l’influence des vents d’Ouest et du Gulf Stream.",
+        "Conséquences : sols fertiles et pluies régulières, donc agriculture productive, grandes villes, industries et transports sur la plaine ; tourisme au Sud et dans les Alpes.",
+        "Contrôle : trois ensembles de relief, quatre climats, une explication (Atlantique) et un exemple d’activité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le plus long fleuve d’Europe ?",
+      "options": [
+        "La Seine",
+        "La Volga",
+        "Le Tibre",
+        "Le Rhin"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Volga, environ 3 530 km."
+    },
+    {
+      "question": "Quel est le plus haut sommet des Alpes ?",
+      "options": [
+        "Le mont Blanc",
+        "L’Etna",
+        "Le Vésuve",
+        "L’Oural"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 4 800 m."
+    },
+    {
+      "question": "Quel climat caractérise la façade atlantique ?",
+      "options": [
+        "Océanique",
+        "Continental",
+        "Désertique",
+        "Équatorial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doux et humide."
+    },
+    {
+      "question": "Quel climat connaît des étés chauds et secs ?",
+      "options": [
+        "Océanique",
+        "Méditerranéen",
+        "Polaire",
+        "Continental froid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le climat méditerranéen."
+    },
+    {
+      "question": "Quelle chaîne est située entre l’Espagne et la France ?",
+      "options": [
+        "Les Alpes",
+        "Les Pyrénées",
+        "L’Oural",
+        "Les Carpates"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Pyrénées."
+    },
+    {
+      "question": "Quel courant marin chaud réchauffe l’Ouest de l’Europe ?",
+      "options": [
+        "Le Gulf Stream",
+        "Le courant de Humboldt",
+        "Le courant des Canaries",
+        "Le Kuro Shivo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Gulf Stream vient du golfe du Mexique."
+    },
+    {
+      "question": "Quel fleuve traverse dix pays avant la mer Noire ?",
+      "options": [
+        "Le Danube",
+        "Le Rhin",
+        "La Loire",
+        "La Volga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Danube."
+    },
+    {
+      "question": "Que calcule l’amplitude thermique ?",
+      "options": [
+        "La différence entre température maximale et minimale",
+        "La somme des pluies",
+        "La vitesse du vent",
+        "L’altitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait la plus basse à la plus haute."
+    },
+    {
+      "question": "Quel ensemble de relief est le plus peuplé ?",
+      "options": [
+        "La grande plaine",
+        "Les Alpes",
+        "L’Oural",
+        "La toundra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Terres fertiles, villes et transports."
+    },
+    {
+      "question": "Où trouve-t-on le climat continental ?",
+      "options": [
+        "À l’Est",
+        "Sur la côte atlantique",
+        "En Sicile",
+        "En Islande seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pologne, Russie."
+    },
+    {
+      "question": "Pourquoi le Danube est-il régulier ?",
+      "options": [
+        "Il reçoit des pluies toute l’année et la fonte des neiges",
+        "Il n’a pas d’eau",
+        "Il est souterrain",
+        "Il est artificiel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son débit varie peu."
+    }
+  ],
+  "fiche_memo": [
+    "Relief : grande plaine, vieux massifs, jeunes chaînes (Pyrénées, Alpes, Carpates, Caucase).",
+    "Mont Blanc : environ 4 800 m ; Elbrouz : 5 642 m ; Volga : 3 530 km.",
+    "Climats : océanique (Ouest), continental (Est), méditerranéen (Sud), froid (Nord et montagne).",
+    "Vents d’Ouest et Gulf Stream adoucissent le climat.",
+    "Amplitude thermique = température maximale moins température minimale.",
+    "Conséquences : agriculture productive, villes dans la plaine, tourisme au Sud."
+  ],
+  "lexique": [
+    {
+      "terme": "Plaine",
+      "definition": "Étendue de terrain plat ou peu accidenté."
+    },
+    {
+      "terme": "Massif ancien",
+      "definition": "Relief très ancien, usé par l’érosion, de faible altitude."
+    },
+    {
+      "terme": "Chaîne plissée",
+      "definition": "Montagne récente et élevée formée par le plissement de l’écorce terrestre."
+    },
+    {
+      "terme": "Climat océanique",
+      "definition": "Climat doux et humide sous l’influence de l’océan."
+    },
+    {
+      "terme": "Climat continental",
+      "definition": "Climat aux hivers très froids et aux étés chauds, loin de la mer."
+    },
+    {
+      "terme": "Gulf Stream",
+      "definition": "Courant marin chaud qui part du golfe du Mexique vers l’Europe."
+    },
+    {
+      "terme": "Amplitude thermique",
+      "definition": "Écart entre la température la plus haute et la plus basse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quels sont les trois ensembles de relief européens ?",
+      "back": "La grande plaine, les vieux massifs et les jeunes chaînes plissées."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels sont les quatre climats européens ?",
+      "back": "Océanique, continental, méditerranéen et froid."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’amplitude thermique ?",
+      "back": "La différence entre la température la plus haute et la plus basse."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le plus long fleuve d’Europe ?",
+      "back": "La Volga, environ 3 530 km."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décrire un climat ?",
+      "back": "Températures, précipitations, saisons et un lieu."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Pourquoi l’Europe de l’Ouest est-elle douce ?",
+      "back": "Vents d’Ouest, Gulf Stream, influence de l’Atlantique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : L’Europe",
+  "resume_court": "Les trois grands ensembles de relief de l’Europe (grande plaine, vieux massifs, jeunes chaînes), ses grands fleuves (Volga, Danube, Rhin), ses climats tempérés (océanique, continental, méditerranéen) et froids (Nord et montagne), avec leurs causes et leurs conséquences.",
+  "schemas": [
+    {
+      "id": "4e-geo-09-relief-climat",
+      "titre": "Relief et climats de l’Europe",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du relief et des climats de l’Europe : plaine du Nord au centre, vieux massifs, jeunes chaînes au Sud ; climats océanique à l’Ouest, continental à l’Est, méditerranéen au Sud et froid au Nord, avec les vents d’Ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Relief et climats de l’Europe</text>\n  <rect x=\"20\" y=\"34\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nord : climat froid, taïga et toundra</text><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">monts Scandinaves, vieux massif</text>\n  <rect x=\"20\" y=\"98\" width=\"190\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Climat océanique</text><text x=\"115\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">doux et humide</text><text x=\"115\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Paris, Londres</text><text x=\"115\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vents d’Ouest</text><text x=\"115\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Gulf Stream</text>\n  <rect x=\"222\" y=\"98\" width=\"276\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Grande plaine européenne</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de la France à la Russie</text><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Terres fertiles, villes et fleuves :</text><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Seine, Rhin, Vistule, Volga</text><text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Danube vers la mer Noire</text>\n  <rect x=\"510\" y=\"98\" width=\"190\" height=\"130\" rx=\"8\" fill=\"#FEF3C7\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"605\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Climat continental</text><text x=\"605\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">hivers très froids</text><text x=\"605\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">étés chauds</text><text x=\"605\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Moscou, Varsovie</text>\n  <path d=\"M 24 242 L 80 242\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"66,234 82,242 66,250\" fill=\"#0F172A\"/><text x=\"160\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vents d’Ouest, de l’Atlantique</text>\n  <rect x=\"20\" y=\"256\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud : jeunes chaînes plissées et climat méditerranéen</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pyrénées, Alpes (mont Blanc), Apennins, Carpates : été chaud et sec</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La grande plaine du centre, entre l’Ouest océanique et l’Est continental."
+        },
+        {
+          "num": 2,
+          "label": "Les vents d’Ouest venus de l’Atlantique adoucissent le climat."
+        },
+        {
+          "num": 3,
+          "label": "Les jeunes chaînes du Sud et le climat méditerranéen."
+        }
+      ]
+    }
+  ]
+}
