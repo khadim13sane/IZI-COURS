@@ -293,6 +293,19 @@
         "3) Le $4$ avril $1960$ est un lundi, numéro $0$. Le $4$ avril $2060$ correspond donc au numéro $0 + 6 \\equiv 6 \\pmod 7$ : c'est un dimanche."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Chiffrement affine du nom d'une ville",
+      "enonce": "Pour coder un message, on associe à chaque lettre son rang $x$ dans l'alphabet en partant de $A = 0$ jusqu'à $Z = 25$. La lettre de rang $x$ est remplacée par celle de rang $y$, où $y$ est le reste de la division de $5x + 8$ par $26$.\n1) Coder le mot DAKAR.\n2) Montrer que $21 \\times 5 \\equiv 1\\ [26]$. En déduire que $y \\equiv 5x + 8\\ [26]$ équivaut à $x \\equiv 21\\,(y - 8)\\ [26]$.\n3) Décoder le mot ZRWCU : il s'agit d'une ville du Sénégal.\n4) Pourquoi le choix du coefficient $5$ convient-il, alors que $13$ ne conviendrait pas ?",
+      "corrige_etapes": [
+        "1) D $= 3 \\mapsto 5 \\times 3 + 8 = 23$, soit X. A $= 0 \\mapsto 8$, soit I. K $= 10 \\mapsto 58 \\equiv 6\\ [26]$, soit G. A $\\mapsto$ I. R $= 17 \\mapsto 93 \\equiv 15\\ [26]$, soit P. DAKAR est codé XIGIP.",
+        "2) $21 \\times 5 = 105 = 4 \\times 26 + 1$, donc $21 \\times 5 \\equiv 1\\ [26]$. Si $y \\equiv 5x + 8$, alors $y - 8 \\equiv 5x$, et en multipliant par $21$ : $21(y - 8) \\equiv 105\\,x \\equiv x\\ [26]$. Réciproquement, si $x \\equiv 21(y - 8)$, en multipliant par $5$ : $5x \\equiv 105\\,(y - 8) \\equiv y - 8$, donc $y \\equiv 5x + 8$.",
+        "3) Z $= 25 \\mapsto 21 \\times 17 = 357 = 13 \\times 26 + 19$, soit T. R $= 17 \\mapsto 21 \\times 9 = 189 = 7 \\times 26 + 7$, soit H. W $= 22 \\mapsto 21 \\times 14 = 294 = 11 \\times 26 + 8$, soit I. C $= 2 \\mapsto 21 \\times (-6) = -126 \\equiv 4\\ [26]$, soit E. U $= 20 \\mapsto 21 \\times 12 = 252 = 9 \\times 26 + 18$, soit S. Le mot est THIES.",
+        "4) Le décodage exige que $5$ ait un inverse modulo $26$, ce qui est le cas car $\\text{PGCD}(5, 26) = 1$ (théorème de Bézout). Avec $13$, $\\text{PGCD}(13, 26) = 13 \\neq 1$ : il n'y a pas d'inverse et deux lettres différentes seraient codées pareil (par exemple $A$ et $C$ seraient toutes deux codées par $8$, car $13 \\times 2 + 8 \\equiv 8\\ [26]$), donc le message ne pourrait pas être décodé de façon unique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
