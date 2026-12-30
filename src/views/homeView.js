@@ -3,7 +3,7 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
-import { PASS_PLANS } from './passView.js';
+import { PASS_PLANS, HOME_FREE_BENEFITS, HOME_PASS_BENEFITS, renderChecks } from './passView.js';
 import { renderAnnouncementSlot, bindAnnouncements } from '../components/announcementBanner.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
@@ -14,15 +14,6 @@ import {
   getCachedCloudFeatured
 } from '../lib/cloud.js';
 
-/** Aperçu des tarifs de l'accueil : mêmes cartes que #/tarifs, avantages raccourcis. */
-const HOME_FREE_BENEFITS = ['Cours essentiels de la 6ème à la Terminale', 'Fiches mémo et 1 quiz rapide par chapitre', 'Mode hors ligne limité'];
-const HOME_PASS_BENEFITS = ['Zéro publicité', 'Tous les TD et exercices corrigés', 'Annales BFEM et BAC corrigées (2020–2026)', 'Assistant Daradji illimité'];
-
-function renderPassChecks(items) {
-  return `<ul class="pass-list">${items
-    .map((t) => `<li><span class="pass-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span><span>${escapeHtml(t)}</span></li>`)
-    .join('')}</ul>`;
-}
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -398,7 +389,7 @@ export function renderHomeView(store) {
                 </div>`
               ).join('')}
             </div>
-            ${renderPassChecks(HOME_PASS_BENEFITS)}
+            ${renderChecks(HOME_PASS_BENEFITS)}
             <a href="#/tarifs" class="pass-cta">Choisir mon Pass</a>
             <p class="pass-note">Activation immédiate · Sans abonnement automatique</p>
           </article>
@@ -407,7 +398,7 @@ export function renderHomeView(store) {
             <h3 id="home-free-title" class="pass-card-name">Gratuit</h3>
             <p class="pass-card-desc">Pour apprendre chaque jour.</p>
             <p class="pass-price"><span class="pass-price-amount">0 F</span></p>
-            ${renderPassChecks(HOME_FREE_BENEFITS)}
+            ${renderChecks(HOME_FREE_BENEFITS)}
             <a href="#choisis-ta-classe" class="pass-cta pass-cta--outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
           </article>
         </div>

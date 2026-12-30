@@ -32,6 +32,10 @@ export const FREE_BENEFITS = [
   'Mode hors ligne limité'
 ];
 
+/** Versions courtes, pour les aperçus de l'accueil. */
+export const HOME_FREE_BENEFITS = ['Cours essentiels de la 6ème à la Terminale', 'Fiches mémo et 1 quiz rapide par chapitre', 'Mode hors ligne limité'];
+export const HOME_PASS_BENEFITS = ['Zéro publicité', 'Tous les TD et exercices corrigés', 'Annales BFEM et BAC corrigées (2020–2026)', 'Assistant Daradji illimité'];
+
 export const PASS_PLANS = [
   { id: 'monthly', label: 'Mensuel', price: '2 000', unit: 'mois', tag: '' },
   { id: 'quarterly', label: '3 mois', price: '5 000', unit: 'trimestre', tag: '−17 %' },
@@ -57,7 +61,7 @@ function renderActiveBanner() {
   return '';
 }
 
-function renderChecks(items, cls = '') {
+export function renderChecks(items, cls = '') {
   return `<ul class="pass-list ${cls}">${items
     .map(
       (t) =>
