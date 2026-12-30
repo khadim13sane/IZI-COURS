@@ -1,0 +1,494 @@
+{
+  "id": "5eme-maths-07-symetrie-centrale",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Symétrie centrale",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Construire le symétrique d’un point, d’un segment, d’une droite et d’un cercle par rapport à un point O.",
+    "Connaître et utiliser les propriétés de conservation de la symétrie centrale.",
+    "Identifier le centre de symétrie d’une figure usuelle.",
+    "Rédiger une justification simple à l’aide de la symétrie centrale."
+  ],
+  "prerequis": [
+    "Milieu d’un segment.",
+    "Usage de la règle, du compas et du rapporteur.",
+    "Droites parallèles et angles."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le milieu d'un segment $[AB]$ de longueur $8$ cm ?",
+      "options": [
+        "Le point à $4$ cm de $A$ et de $B$",
+        "Le point $A$",
+        "Le point à $8$ cm de $A$",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le milieu est à égale distance des deux extrémités."
+    },
+    {
+      "question": "Combien mesure un demi-tour en degrés ?",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$360°$",
+        "$45°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un demi-tour est une rotation de 180 degrés."
+    },
+    {
+      "question": "Que signifie « deux droites parallèles » ?",
+      "options": [
+        "Elles se coupent",
+        "Elles ne se coupent jamais",
+        "Elles sont égales",
+        "Elles sont perpendiculaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux droites parallèles ne se rencontrent pas."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Symétrique d’un point",
+      "introduction": [
+        "Sur un pagne tissé à Thiès, le motif se répète en tournant d'un demi-tour autour d'un point central : chaque élément a un « jumeau » de l'autre côté du centre. C'est l'idée de la symétrie centrale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition",
+          "contenu": [
+            "Deux points $A$ et $A'$ sont **symétriques par rapport à un point $O$** lorsque $O$ est le **milieu** du segment $[AA']$. Le point $O$ s'appelle le **centre de symétrie**. On dit aussi que $A'$ est l'image de $A$ par la symétrie de centre $O$. Le symétrique de $O$ est $O$ lui-même.",
+            "La symétrie centrale correspond à un **demi-tour** (une rotation de $180°$) autour de $O$. Si l'on fait pivoter la feuille d'un demi-tour autour de $O$, le point $A$ vient se placer exactement sur $A'$ et inversement. Comme $O$ est le milieu, les points $A$, $O$ et $A'$ sont alignés et $OA = OA'$."
+          ],
+          "formules": [
+            "O \\text{ milieu de } [AA'] \\iff OA = OA' \\text{ et } A, O, A' \\text{ alignés}"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Construire le symétrique d’un point",
+          "contenu": [
+            "Pour construire le symétrique $A'$ du point $A$ par rapport à $O$, on trace la demi-droite $[AO)$. On pointe le compas en $O$ avec l'écartement $OA$, puis on reporte cette longueur de l'autre côté de $O$ sur la demi-droite. On marque $A'$ et on code l'égalité $OA = OA'$.",
+            "Dans un repère centré en $O$, c'est encore plus simple : le symétrique de $A(x\\,;\\,y)$ est $A'(-x\\,;\\,-y)$. Ainsi le symétrique de $A(3\\,;\\,2)$ est $A'(-3\\,;\\,-2)$, celui de $B(-1\\,;\\,4)$ est $B'(1\\,;\\,-4)$ et celui de $C(2\\,;\\,-3)$ est $C'(-2\\,;\\,3)$. Les abscisses et les ordonnées sont changées en leurs opposés.",
+            "Pour vérifier une construction, on contrôle trois choses : les points $A$, $O$ et $A'$ sont alignés, les distances $OA$ et $OA'$ sont égales, et $O$ se trouve bien entre $A$ et $A'$. Une erreur fréquente consiste à reporter la longueur $AA'$ au lieu de $OA$, ou à placer $A'$ du même côté de $O$ que $A$. Sur un quadrillage, on compte les carreaux : pour passer de $A$ à $O$, on fait par exemple trois carreaux vers la droite et deux vers le haut ; pour aller de $O$ à $A'$, on refait exactement le même déplacement."
+          ],
+          "methode": {
+            "titre": "Construire A’ symétrique de A par rapport à O",
+            "etapes": [
+              "Tracer la demi-droite [AO).",
+              "Pointer le compas en O avec l’écartement OA.",
+              "Reporter la longueur de l’autre côté de O et marquer A’.",
+              "Coder OA = OA’ et vérifier que O est le milieu de [AA’]."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-07-symetrie-centrale"
+      ]
+    },
+    {
+      "titre": "Symétrique d’une figure et conservation",
+      "introduction": [
+        "Pour obtenir le symétrique d'une figure, il suffit de construire le symétrique de quelques points bien choisis, puis de relier les images."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Segments, droites, cercles, polygones",
+          "contenu": [
+            "Pour tracer le symétrique d'un **segment** $[AB]$, on construit $A'$ et $B'$ puis on trace $[A'B']$. Pour un **polygone**, on construit le symétrique de chaque sommet et on les relie dans le même ordre. Pour une **droite** $(d)$, il suffit de construire les symétriques de deux de ses points ; la droite $(d')$ obtenue est parallèle à $(d)$. Pour un **cercle** de centre $I$ et de rayon $r$, son symétrique est le cercle de centre $I'$ (symétrique de $I$) et de même rayon $r$.",
+            "Dans le triangle $ABC$ de la figure, les sommets $A$, $B$, $C$ ont pour symétriques $A'$, $B'$, $C'$ ; le triangle $A'B'C'$ est le symétrique du triangle $ABC$. Les segments $[AA']$, $[BB']$ et $[CC']$ ont tous le même milieu $O$."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Propriétés de conservation",
+          "contenu": [
+            "La symétrie centrale **conserve** les longueurs, l'alignement, les mesures d'angles, le parallélisme et les aires. Concrètement : $A'B' = AB$ ; trois points alignés ont des images alignées ; un angle $\\widehat{ABC}$ a la même mesure que $\\widehat{A'B'C'}$ ; deux droites parallèles ont des images parallèles ; un triangle d'aire $12$ cm² a pour image un triangle d'aire $12$ cm².",
+            "Une propriété particulière : le symétrique d'une droite $(d)$ par rapport à $O$ est une droite $(d')$ **parallèle** à $(d)$. Si $O$ est sur $(d)$, alors $(d') = (d)$. Cette propriété distingue la symétrie centrale de la symétrie axiale, où l'image d'une droite coupe souvent l'axe."
+          ],
+          "attention": "Méthode et pièges fréquents : l'image d'une droite par une symétrie centrale est une droite parallèle, jamais une droite sécante. Pour construire un symétrique, on mesure toujours à partir de $O$ et pas à partir de $A$. Ne confonds pas symétrie centrale (un point) et symétrie axiale (une droite) : l'image d'un triangle est « retournée » dans les deux cas, mais le procédé est différent.",
+          "tableau": {
+            "titre": "Ce que conserve la symétrie centrale",
+            "headers": [
+              "Grandeur",
+              "Avant",
+              "Après"
+            ],
+            "rows": [
+              [
+                "Longueur",
+                "$AB = 5$ cm",
+                "$A'B' = 5$ cm"
+              ],
+              [
+                "Angle",
+                "$\\widehat{ABC} = 62°$",
+                "$\\widehat{A'B'C'} = 62°$"
+              ],
+              [
+                "Aire",
+                "$12$ cm²",
+                "$12$ cm²"
+              ],
+              [
+                "Direction d’une droite",
+                "$(d)$",
+                "$(d') \\parallel (d)$"
+              ],
+              [
+                "Rayon d’un cercle",
+                "$3$ cm",
+                "$3$ cm"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Centre de symétrie d’une figure",
+      "introduction": [
+        "Certaines figures sont leur propre image par un demi-tour : on dit qu'elles ont un centre de symétrie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Définition et exemples",
+          "contenu": [
+            "Un point $O$ est un **centre de symétrie** d'une figure $F$ lorsque le symétrique de tout point de $F$ par rapport à $O$ appartient encore à $F$. Test pratique : on fait tourner la figure d'un demi-tour autour de $O$ ; si elle se superpose exactement à elle-même, $O$ est un centre de symétrie.",
+            "Un **segment** a pour centre de symétrie son milieu. Un **cercle** a pour centre de symétrie son centre. Un **parallélogramme**, un **rectangle**, un **losange** et un **carré** ont pour centre de symétrie le point d'intersection de leurs diagonales. En revanche, un **triangle** équilatéral, un trapèze quelconque et un pentagone régulier n'ont pas de centre de symétrie."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Utiliser la symétrie pour justifier",
+          "contenu": [
+            "La symétrie centrale permet de justifier des égalités sans calcul. Dans un parallélogramme $ABCD$ de centre $O$, le symétrique de $A$ est $C$ et celui de $B$ est $D$. Le symétrique du côté $[AB]$ est donc $[CD]$ : on en déduit $AB = CD$ et $(AB) \\parallel (CD)$. Si $AB = 5$ cm et $BC = 3$ cm, alors $CD = 5$ cm, $AD = 3$ cm et le périmètre vaut $2 \\times (5 + 3) = 16$ cm.",
+            "Pour rédiger, on cite la propriété utilisée : « Les points $B$ et $D$ sont symétriques par rapport à $O$, et la symétrie centrale conserve les longueurs, donc ... ». Sur un plan de Dakar, une place circulaire dont le centre est le point de croisement de deux avenues diamétralement opposées illustre ce principe : chaque point de la place a un point « en face », de l'autre côté du centre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Image d’un triangle",
+              "enonce": "Le triangle $ABC$ a pour côtés $AB = 5$ cm, $BC = 6$ cm et $AC = 7$ cm. Soit $A'B'C'$ son symétrique par rapport à $O$. Quelles sont les longueurs de $A'B'C'$ et son périmètre ?",
+              "etapes": [
+                "La symétrie conserve les longueurs : $A'B' = 5$ cm, $B'C' = 6$ cm et $A'C' = 7$ cm.",
+                "Périmètre : $5 + 6 + 7 = 18$ cm, le même que celui de $ABC$."
+              ],
+              "conclusion": "Le triangle $A'B'C'$ est superposable à $ABC$ et son périmètre vaut $18$ cm."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Symétriques dans un repère",
+      "enonce": "Dans un repère d'origine $O$, donner les symétriques par rapport à $O$ de $A(3\\,;\\,2)$, $B(-1\\,;\\,4)$, $C(2\\,;\\,-3)$ et $D(0\\,;\\,5)$.",
+      "corrige_etapes": [
+        "Le symétrique de $(x\\,;\\,y)$ par rapport à $O$ est $(-x\\,;\\,-y)$.",
+        "$A'(-3\\,;\\,-2)$ ; $B'(1\\,;\\,-4)$ ; $C'(-2\\,;\\,3)$.",
+        "$D'(0\\,;\\,-5)$ : l'abscisse $0$ reste $0$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter avec les propriétés",
+      "enonce": "Par la symétrie de centre $O$, $A'B'C'$ est l'image de $ABC$. On donne $AB = 4{,}5$ cm, $\\widehat{ABC} = 62°$ et l'aire de $ABC$ vaut $12$ cm². Donner $A'B'$, $\\widehat{A'B'C'}$ et l'aire de $A'B'C'$. Que peut-on dire de $(AB)$ et $(A'B')$ ?",
+      "corrige_etapes": [
+        "La symétrie conserve les longueurs : $A'B' = 4{,}5$ cm.",
+        "Elle conserve les angles : $\\widehat{A'B'C'} = 62°$ ; elle conserve les aires : $12$ cm².",
+        "L'image d'une droite est une droite parallèle : $(A'B') \\parallel (AB)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Centres de symétrie",
+      "enonce": "Parmi ces figures, lesquelles ont un centre de symétrie : segment, cercle, carré, triangle équilatéral, parallélogramme, trapèze quelconque, losange ?",
+      "corrige_etapes": [
+        "Ont un centre de symétrie : le segment (son milieu), le cercle (son centre), le carré, le parallélogramme et le losange (intersection de leurs diagonales).",
+        "N'ont pas de centre de symétrie : le triangle équilatéral et le trapèze quelconque.",
+        "Pour tester, on imagine un demi-tour autour du point : la figure doit se superposer à elle-même."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le parallélogramme",
+      "enonce": "$ABCD$ est un parallélogramme de centre $O$, avec $AB = 5$ cm et $BC = 3$ cm. Quel est le symétrique de $A$ ? de $B$ ? de $[AB]$ ? Donner $CD$, $AD$ et le périmètre.",
+      "corrige_etapes": [
+        "Le centre $O$ est le milieu des diagonales : le symétrique de $A$ est $C$ et celui de $B$ est $D$.",
+        "Le symétrique de $[AB]$ est $[CD]$, donc $CD = AB = 5$ cm et $(AB) \\parallel (CD)$.",
+        "De même $AD = BC = 3$ cm. Périmètre : $2 \\times (5 + 3) = 16$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le motif du pagne",
+      "enonce": "Sur un motif de pagne de Thiès, un point $A$ est à $4$ cm du centre $O$. Où se trouve son symétrique $A'$ ? Quelle est la longueur $AA'$ ? Un triangle du motif d'aire $12$ cm² a pour image un triangle : quelle aire ?",
+      "corrige_etapes": [
+        "$A'$ est sur la demi-droite opposée à $[OA)$, à $4$ cm de $O$ car $OA' = OA$.",
+        "$AA' = OA + OA' = 4 + 4 = 8$ cm.",
+        "La symétrie conserve les aires : l'image du triangle a aussi une aire de $12$ cm²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le triangle ABC et sa symétrie",
+      "enonce": "$ABC$ est un triangle avec $AB = 5$ cm, $BC = 6$ cm et $AC = 7$ cm. 1) Construire son symétrique $A'B'C'$ par rapport à un point $O$ extérieur au triangle. 2) Donner les longueurs et le périmètre de $A'B'C'$. 3) Que dire de $(AB)$ et $(A'B')$ ? 4) Si $AA' = 9$ cm, calculer $OA$. 5) Dans un repère, $A(3\\,;\\,2)$ et $O$ est l'origine : donner $A'$.",
+      "corrige_etapes": [
+        "1) On construit $A'$, $B'$, $C'$ avec $OA' = OA$, $OB' = OB$, $OC' = OC$ de l'autre côté de $O$, puis on trace $A'B'C'$.",
+        "2) $A'B' = 5$ cm, $B'C' = 6$ cm, $A'C' = 7$ cm ; périmètre $18$ cm.",
+        "3) $(A'B') \\parallel (AB)$ car l'image d'une droite par une symétrie centrale lui est parallèle.",
+        "4) $O$ est le milieu de $[AA']$ donc $OA = \\frac{9}{2} = 4{,}5$ cm.",
+        "5) $A'(-3\\,;\\,-2)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Si $A'$ est le symétrique de $A$ par rapport à $O$, alors $O$ est :",
+      "options": [
+        "Le milieu de $[AA']$",
+        "Un point de $[AA']$ quelconque",
+        "Le point $A$ lui-même",
+        "Le symétrique de $A'$ seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la définition."
+    },
+    {
+      "question": "La symétrie centrale correspond à :",
+      "options": [
+        "Un quart de tour",
+        "Un demi-tour",
+        "Une translation",
+        "Un pliage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une rotation de 180 degrés."
+    },
+    {
+      "question": "Le symétrique de $O$ par rapport à $O$ est :",
+      "options": [
+        "$O$",
+        "Un autre point",
+        "Aucun",
+        "Le milieu de $[OA]$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le centre est son propre symétrique."
+    },
+    {
+      "question": "Dans un repère d'origine $O$, le symétrique de $(3\\,;\\,2)$ est :",
+      "options": [
+        "$(3\\,;\\,-2)$",
+        "$(-3\\,;\\,2)$",
+        "$(-3\\,;\\,-2)$",
+        "$(2\\,;\\,3)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On change les deux signes."
+    },
+    {
+      "question": "L'image d'une droite par une symétrie centrale est :",
+      "options": [
+        "Une droite parallèle",
+        "Une droite sécante",
+        "Un segment",
+        "Un cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est parallèle à la droite de départ."
+    },
+    {
+      "question": "Si $AB = 5$ cm, alors $A'B'$ vaut :",
+      "options": [
+        "$10$ cm",
+        "$5$ cm",
+        "$2{,}5$ cm",
+        "$0$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les longueurs sont conservées."
+    },
+    {
+      "question": "L'image d'un cercle de rayon $3$ cm est un cercle de rayon :",
+      "options": [
+        "$6$ cm",
+        "$1{,}5$ cm",
+        "$3$ cm",
+        "$9$ cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même rayon, centre symétrique."
+    },
+    {
+      "question": "Quelle figure n'a pas de centre de symétrie ?",
+      "options": [
+        "Le carré",
+        "Le cercle",
+        "Le triangle équilatéral",
+        "Le parallélogramme"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un demi-tour ne le superpose pas à lui-même."
+    },
+    {
+      "question": "Le centre de symétrie d'un parallélogramme est :",
+      "options": [
+        "Un sommet",
+        "Le point d’intersection des diagonales",
+        "Le milieu d’un côté seulement",
+        "Aucun point"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les diagonales se coupent en leur milieu."
+    },
+    {
+      "question": "Si $AA' = 9$ cm, alors $OA$ vaut :",
+      "options": [
+        "$9$ cm",
+        "$4{,}5$ cm",
+        "$18$ cm",
+        "$3$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "$O$ est le milieu de $[AA']$."
+    },
+    {
+      "question": "La symétrie centrale conserve :",
+      "options": [
+        "Les longueurs et les angles",
+        "Seulement les longueurs",
+        "Aucune grandeur",
+        "Seulement les couleurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Longueurs, angles, aires et alignement."
+    }
+  ],
+  "fiche_memo": [
+    "$A'$ est le symétrique de $A$ par rapport à $O$ : $O$ est le milieu de $[AA']$.",
+    "La symétrie centrale est un demi-tour autour du centre.",
+    "Dans un repère centré en $O$ : $(x\\,;\\,y) \\mapsto (-x\\,;\\,-y)$.",
+    "Elle conserve longueurs, angles, aires, alignement et parallélisme.",
+    "L'image d'une droite est une droite parallèle ; l'image d'un cercle est un cercle de même rayon.",
+    "Centre de symétrie : segment (milieu), cercle (centre), parallélogramme (intersection des diagonales)."
+  ],
+  "lexique": [
+    {
+      "terme": "Centre de symétrie",
+      "definition": "Point par rapport auquel on construit des symétriques."
+    },
+    {
+      "terme": "Symétrique",
+      "definition": "Image d’un point par une symétrie."
+    },
+    {
+      "terme": "Milieu",
+      "definition": "Point d’un segment situé à égale distance des deux extrémités."
+    },
+    {
+      "terme": "Demi-tour",
+      "definition": "Rotation de 180 degrés."
+    },
+    {
+      "terme": "Conservation",
+      "definition": "Propriété selon laquelle une grandeur ne change pas."
+    },
+    {
+      "terme": "Parallèles",
+      "definition": "Droites qui ne se coupent pas."
+    },
+    {
+      "terme": "Image",
+      "definition": "Figure obtenue après une transformation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie A’ symétrique de A par rapport à O ?",
+      "back": "$O$ est le milieu de $[AA']$."
+    },
+    {
+      "tag": "Construction",
+      "front": "Comment construire A’ ?",
+      "back": "On reporte OA de l’autre côté de O avec le compas."
+    },
+    {
+      "tag": "Repère",
+      "front": "Symétrique de (x ; y) ?",
+      "back": "$(-x\\,;\\,-y)$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que devient une droite ?",
+      "back": "Une droite parallèle à la droite de départ."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que conserve la symétrie centrale ?",
+      "back": "Longueurs, angles, aires, alignement."
+    },
+    {
+      "tag": "Figure",
+      "front": "Quel est le centre de symétrie d’un parallélogramme ?",
+      "back": "L’intersection de ses diagonales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Construire le symétrique d’un point, d’un segment, d’une droite et d’un cercle par rapport à un point, utiliser les propriétés de conservation de la symétrie centrale et reconnaître le centre de symétrie d’une figure.",
+  "schemas": [
+    {
+      "id": "5e-maths-07-symetrie-centrale",
+      "titre": "Le triangle ABC et son symétrique par rapport à O",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie centrale de centre O : le triangle ABC a pour symétrique le triangle A’B’C’ et O est le milieu de chaque segment joignant un point à son symétrique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Symétrie centrale : un demi-tour autour de O</text>\n  <polygon points=\"260,50 180,125 300,115\" fill=\"#3B82F6\" fill-opacity=\"0.15\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><polygon points=\"460,220 540,145 420,155\" fill=\"#E85D3F\" fill-opacity=\"0.15\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <line x1=\"260\" y1=\"50\" x2=\"460\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"125\" x2=\"540\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"115\" x2=\"420\" y2=\"155\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <circle cx=\"260\" cy=\"50\" r=\"4\" fill=\"#3B82F6\"/><text x=\"246\" y=\"42\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">A</text><circle cx=\"180\" cy=\"125\" r=\"4\" fill=\"#3B82F6\"/><text x=\"166\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">B</text><circle cx=\"300\" cy=\"115\" r=\"4\" fill=\"#3B82F6\"/><text x=\"286\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">C</text><circle cx=\"460\" cy=\"220\" r=\"4\" fill=\"#E85D3F\"/><text x=\"476\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">A'</text><circle cx=\"540\" cy=\"145\" r=\"4\" fill=\"#E85D3F\"/><text x=\"556\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">B'</text><circle cx=\"420\" cy=\"155\" r=\"4\" fill=\"#E85D3F\"/><text x=\"436\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">C'</text>\n  <circle cx=\"360\" cy=\"135\" r=\"6\" fill=\"#10B981\"/><text x=\"374\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">O</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">O est le milieu de [AA’], [BB’] et [CC’] : OA = OA’, OB = OB’, OC = OC’</text><text x=\"360\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Conservation : longueurs, angles, aires ; l’image d’une droite est une droite parallèle</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$O$ est le milieu de $[AA']$, $[BB']$ et $[CC']$ : les points sont alignés avec $O$."
+        },
+        {
+          "num": 2,
+          "label": "Le triangle A’B’C’ est le demi-tour du triangle ABC : mêmes longueurs, mêmes angles."
+        },
+        {
+          "num": 3,
+          "label": "Le symétrique d'une droite est une droite parallèle."
+        }
+      ]
+    }
+  ]
+}

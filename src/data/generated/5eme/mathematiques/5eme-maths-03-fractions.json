@@ -1,0 +1,488 @@
+{
+  "id": "5eme-maths-03-fractions",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les fractions",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Simplifier une fraction jusqu’à la rendre irréductible à l’aide du PGCD ou des critères de divisibilité.",
+    "Comparer deux fractions en les réduisant au même dénominateur ou en les comparant à 1.",
+    "Additionner, soustraire et multiplier des fractions.",
+    "Calculer une fraction d’une quantité et résoudre un problème."
+  ],
+  "prerequis": [
+    "Multiples, diviseurs, PGCD et PPCM (chapitre 2).",
+    "Critères de divisibilité.",
+    "Tables de multiplication."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle fraction est égale à $\\frac{2}{4}$ ?",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise par $2$ en haut et en bas."
+    },
+    {
+      "question": "Quel est le plus petit commun multiple de $4$ et $6$ ?",
+      "options": [
+        "$24$",
+        "$12$",
+        "$10$",
+        "$2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$12$ est le plus petit multiple commun de $4$ et $6$."
+    },
+    {
+      "question": "Combien vaut la moitié de $30$ ?",
+      "options": [
+        "$10$",
+        "$15$",
+        "$20$",
+        "$60$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$30 \\div 2 = 15$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Égalité et simplification de fractions",
+      "introduction": [
+        "Un commerçant de Ziguinchor partage une pièce de tissu en $5$ parts égales et en vend $3$. Il a vendu $\\frac{3}{5}$ de la pièce. S'il l'avait partagée en $10$ parts, il aurait vendu $6$ parts : c'est la même quantité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Fractions égales",
+          "contenu": [
+            "Une **fraction** $\\frac{a}{b}$ ($b \\neq 0$) représente $a$ parts d'un tout partagé en $b$ parts égales ; $a$ est le **numérateur** et $b$ le **dénominateur**. On ne change pas la valeur d'une fraction en multipliant ou en divisant son numérateur et son dénominateur par un **même nombre non nul** : $\\frac{a \\times k}{b \\times k} = \\frac{a}{b}$.",
+            "Ainsi $\\frac{3}{5} = \\frac{3 \\times 2}{5 \\times 2} = \\frac{6}{10}$ et $\\frac{36}{60} = \\frac{36 \\div 12}{60 \\div 12} = \\frac{3}{5}$. Deux fractions $\\frac{a}{b}$ et $\\frac{c}{d}$ sont égales quand les produits en croix sont égaux : $a \\times d = b \\times c$. Par exemple $\\frac{3}{5}$ et $\\frac{6}{10}$ sont égales car $3 \\times 10 = 30 = 5 \\times 6$."
+          ],
+          "formules": [
+            "\\frac{a \\times k}{b \\times k} = \\frac{a}{b} \\quad (b \\neq 0 \\text{ et } k \\neq 0)"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Simplifier et rendre irréductible",
+          "contenu": [
+            "**Simplifier** une fraction, c'est la remplacer par une fraction égale dont le numérateur et le dénominateur sont plus petits. On divise les deux termes par un diviseur commun supérieur à $1$. Une fraction est **irréductible** quand $1$ est le seul diviseur commun de ses deux termes.",
+            "Pour obtenir directement la fraction irréductible, on divise le numérateur et le dénominateur par leur **PGCD**. Exemple : $\\text{PGCD}(36\\,;\\,60) = 12$ donc $\\frac{36}{60} = \\frac{3}{5}$. Quand le PGCD n'est pas évident, on simplifie en plusieurs étapes avec les critères de divisibilité : $\\frac{180}{300} = \\frac{90}{150} = \\frac{18}{30} = \\frac{3}{5}$ en divisant successivement par $2$, $5$ puis $6$."
+          ],
+          "methode": {
+            "titre": "Rendre une fraction irréductible",
+            "etapes": [
+              "Chercher un diviseur commun aux deux termes avec les critères de divisibilité.",
+              "Diviser le numérateur et le dénominateur par ce nombre, ou par leur PGCD.",
+              "Recommencer jusqu'à ce que $1$ soit le seul diviseur commun.",
+              "Vérifier avec les produits en croix."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-03-fractions"
+      ]
+    },
+    {
+      "titre": "Comparer des fractions",
+      "introduction": [
+        "Quelle part est la plus grande, $\\frac{5}{6}$ de litre ou $\\frac{7}{9}$ de litre ? Pour répondre, on utilise des fractions de même dénominateur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Comparer à 1",
+          "contenu": [
+            "Une fraction $\\frac{a}{b}$ avec $b > 0$ est inférieure à $1$ si $a < b$, égale à $1$ si $a = b$ et supérieure à $1$ si $a > b$. Ainsi $\\frac{7}{8} < 1$, $\\frac{8}{8} = 1$ et $\\frac{11}{10} > 1$. Cette méthode permet de comparer rapidement deux fractions situées de part et d'autre de $1$.",
+            "Si deux fractions ont le **même dénominateur**, la plus grande est celle qui a le plus grand numérateur : $\\frac{5}{9} < \\frac{7}{9}$. Si elles ont le **même numérateur**, la plus grande est celle qui a le plus petit dénominateur : $\\frac{3}{4} > \\frac{3}{5}$, car les parts de quarts sont plus grandes que celles de cinquièmes."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Réduire au même dénominateur",
+          "contenu": [
+            "Dans les autres cas, on écrit les fractions avec le **même dénominateur**, de préférence le PPCM des dénominateurs. Pour comparer $\\frac{5}{6}$ et $\\frac{7}{9}$, le PPCM de $6$ et $9$ est $18$. On écrit $\\frac{5}{6} = \\frac{15}{18}$ et $\\frac{7}{9} = \\frac{14}{18}$. Comme $15 > 14$, on a $\\frac{5}{6} > \\frac{7}{9}$.",
+            "Pour ranger plusieurs fractions, on les met toutes au même dénominateur puis on range les numérateurs. Par exemple, pour ranger $\\frac{1}{2}$, $\\frac{7}{10}$ et $\\frac{3}{5}$ : avec le dénominateur $10$, on obtient $\\frac{5}{10}$, $\\frac{7}{10}$ et $\\frac{6}{10}$, donc $\\frac{1}{2} < \\frac{3}{5} < \\frac{7}{10}$."
+          ],
+          "attention": "Méthode et pièges fréquents : plus le dénominateur est grand, plus les parts sont petites : $\\frac{1}{8} < \\frac{1}{3}$. Ne compare jamais deux fractions en regardant seulement les numérateurs ou seulement les dénominateurs quand ils diffèrent tous les deux. Pense à réduire au même dénominateur.",
+          "tableau": {
+            "titre": "Trois méthodes pour comparer",
+            "headers": [
+              "Situation",
+              "Méthode",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Une fraction est plus petite que 1, l’autre plus grande",
+                "Comparer à $1$",
+                "$\\frac{7}{8} < 1 < \\frac{11}{10}$"
+              ],
+              [
+                "Même dénominateur",
+                "Comparer les numérateurs",
+                "$\\frac{5}{9} < \\frac{7}{9}$"
+              ],
+              [
+                "Dénominateurs différents",
+                "Réduire au PPCM",
+                "$\\frac{5}{6} = \\frac{15}{18} > \\frac{14}{18} = \\frac{7}{9}$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Opérations sur les fractions",
+      "introduction": [
+        "Pour calculer avec des fractions, on retrouve les mêmes règles qu'avec les nombres décimaux, à condition de bien gérer les dénominateurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Additionner et soustraire",
+          "contenu": [
+            "Pour additionner ou soustraire deux fractions, elles doivent avoir le **même dénominateur**. On garde ce dénominateur et on additionne ou on soustrait les numérateurs : $\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$. Pour $\\frac{1}{2} + \\frac{1}{3}$, le dénominateur commun est $6$ : $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$.",
+            "De même $\\frac{3}{4} - \\frac{1}{6} = \\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$. On cherche d'abord le PPCM des dénominateurs, on transforme chaque fraction, on calcule, puis on simplifie le résultat si c'est possible. Pour un calcul à trois termes, on procède de gauche à droite : $\\frac{5}{6} - \\frac{1}{3} + \\frac{1}{4} = \\frac{10}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{9}{12} = \\frac{3}{4}$."
+          ],
+          "formules": [
+            "\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d} \\qquad \\frac{a}{d} - \\frac{b}{d} = \\frac{a-b}{d}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Multiplier et prendre une fraction d’une quantité",
+          "contenu": [
+            "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$. Il n'est pas nécessaire de réduire au même dénominateur. Pour alléger le calcul, on simplifie avant de multiplier : $\\frac{4}{9} \\times \\frac{3}{8} = \\frac{4 \\times 3}{9 \\times 8} = \\frac{12}{72} = \\frac{1}{6}$.",
+            "**Prendre une fraction d'une quantité**, c'est multiplier la quantité par la fraction. Les $\\frac{3}{5}$ de $45$ kg de riz valent $\\frac{3}{5} \\times 45 = \\frac{3 \\times 45}{5} = 27$ kg. De même, les $\\frac{7}{10}$ de $2\\,500$ FCFA valent $1\\,750$ FCFA. Dans une classe de $36$ élèves à Ziguinchor où $\\frac{5}{9}$ des élèves sont des filles, il y a $\\frac{5}{9} \\times 36 = 20$ filles ; si $\\frac{3}{4}$ d'entre elles viennent en car, cela représente $\\frac{5}{9} \\times \\frac{3}{4} = \\frac{15}{36} = \\frac{5}{12}$ de la classe, soit $15$ filles."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une fraction de fraction",
+              "enonce": "Un jardin de Kolda est planté pour $\\frac{3}{5}$ en arachide et $\\frac{1}{4}$ en mil. Quelle fraction du jardin est plantée ? Quelle fraction reste libre ?",
+              "etapes": [
+                "On réduit au dénominateur $20$ : $\\frac{3}{5} = \\frac{12}{20}$ et $\\frac{1}{4} = \\frac{5}{20}$.",
+                "La partie plantée est $\\frac{12}{20} + \\frac{5}{20} = \\frac{17}{20}$.",
+                "La partie libre est $1 - \\frac{17}{20} = \\frac{20}{20} - \\frac{17}{20} = \\frac{3}{20}$."
+              ],
+              "conclusion": "Les $\\frac{17}{20}$ du jardin sont plantés et il reste $\\frac{3}{20}$ de libre."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Simplifier des fractions",
+      "enonce": "Rendre irréductibles : $\\frac{18}{24}$ ; $\\frac{45}{75}$ ; $\\frac{42}{56}$.",
+      "corrige_etapes": [
+        "$\\text{PGCD}(18\\,;\\,24) = 6$ donc $\\frac{18}{24} = \\frac{3}{4}$.",
+        "$\\text{PGCD}(45\\,;\\,75) = 15$ donc $\\frac{45}{75} = \\frac{3}{5}$.",
+        "$\\text{PGCD}(42\\,;\\,56) = 14$ donc $\\frac{42}{56} = \\frac{3}{4}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Comparer",
+      "enonce": "Comparer : $\\frac{7}{8}$ et $\\frac{5}{6}$ ; $\\frac{11}{10}$ et $\\frac{9}{10}$ ; $\\frac{3}{4}$ et $\\frac{2}{3}$. Puis ranger $\\frac{1}{2}$, $\\frac{7}{10}$, $\\frac{3}{5}$.",
+      "corrige_etapes": [
+        "Dénominateur $24$ : $\\frac{7}{8} = \\frac{21}{24}$ et $\\frac{5}{6} = \\frac{20}{24}$, donc $\\frac{7}{8} > \\frac{5}{6}$.",
+        "Même dénominateur : $11 > 9$ donc $\\frac{11}{10} > \\frac{9}{10}$.",
+        "Dénominateur $12$ : $\\frac{9}{12} > \\frac{8}{12}$ donc $\\frac{3}{4} > \\frac{2}{3}$.",
+        "Dénominateur $10$ : $\\frac{5}{10} < \\frac{6}{10} < \\frac{7}{10}$, donc $\\frac{1}{2} < \\frac{3}{5} < \\frac{7}{10}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer",
+      "enonce": "Calculer et simplifier : $A = \\frac{2}{3} + \\frac{5}{6}$ ; $B = \\frac{7}{4} - \\frac{3}{10}$ ; $C = \\frac{3}{7} \\times \\frac{14}{9}$ ; $D = \\frac{5}{6} - \\frac{1}{3} + \\frac{1}{4}$.",
+      "corrige_etapes": [
+        "$A = \\frac{4}{6} + \\frac{5}{6} = \\frac{9}{6} = \\frac{3}{2}$.",
+        "$B = \\frac{35}{20} - \\frac{6}{20} = \\frac{29}{20}$, fraction irréductible.",
+        "$C = \\frac{3 \\times 14}{7 \\times 9} = \\frac{42}{63} = \\frac{2}{3}$.",
+        "$D = \\frac{10}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{9}{12} = \\frac{3}{4}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Fraction d’une quantité",
+      "enonce": "Calculer les $\\frac{3}{5}$ de $45$ kg de riz, les $\\frac{7}{10}$ de $2\\,500$ FCFA et les $\\frac{5}{9}$ de $36$ élèves.",
+      "corrige_etapes": [
+        "$\\frac{3}{5} \\times 45 = \\frac{135}{5} = 27$ kg.",
+        "$\\frac{7}{10} \\times 2\\,500 = \\frac{17\\,500}{10} = 1\\,750$ FCFA.",
+        "$\\frac{5}{9} \\times 36 = \\frac{180}{9} = 20$ élèves."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un livre de 150 pages",
+      "enonce": "Awa lit les $\\frac{2}{5}$ d'un livre de $150$ pages le lundi, puis $\\frac{1}{3}$ du livre le mardi. Quelle fraction a-t-elle lue ? Combien de pages restent-elles ?",
+      "corrige_etapes": [
+        "Dénominateur $15$ : $\\frac{2}{5} = \\frac{6}{15}$ et $\\frac{1}{3} = \\frac{5}{15}$.",
+        "Fraction lue : $\\frac{6}{15} + \\frac{5}{15} = \\frac{11}{15}$ ; fraction restante : $\\frac{4}{15}$.",
+        "Pages restantes : $\\frac{4}{15} \\times 150 = 40$ pages (et $110$ pages lues)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le champ de Kolda",
+      "enonce": "Un champ de Kolda a une aire de $2\\,000$ m². Les $\\frac{3}{5}$ sont plantés en arachide et $\\frac{1}{4}$ en mil. 1) Quelle fraction du champ est cultivée ? 2) Quelle fraction reste libre ? 3) Calculer en m² l'aire de chaque partie. 4) Rendre irréductible $\\frac{1\\,200}{2\\,000}$.",
+      "corrige_etapes": [
+        "1) $\\frac{3}{5} + \\frac{1}{4} = \\frac{12}{20} + \\frac{5}{20} = \\frac{17}{20}$ du champ.",
+        "2) $1 - \\frac{17}{20} = \\frac{3}{20}$ du champ reste libre.",
+        "3) Arachide : $\\frac{3}{5} \\times 2\\,000 = 1\\,200$ m² ; mil : $\\frac{1}{4} \\times 2\\,000 = 500$ m² ; libre : $\\frac{3}{20} \\times 2\\,000 = 300$ m². On vérifie : $1\\,200 + 500 + 300 = 2\\,000$.",
+        "4) $\\text{PGCD}(1\\,200\\,;\\,2\\,000) = 400$ donc $\\frac{1\\,200}{2\\,000} = \\frac{3}{5}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle fraction est égale à $\\frac{3}{5}$ ?",
+      "options": [
+        "$\\frac{6}{10}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{4}{6}$",
+        "$\\frac{3}{10}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On multiplie le numérateur et le dénominateur par 2."
+    },
+    {
+      "question": "La fraction irréductible égale à $\\frac{36}{60}$ est :",
+      "options": [
+        "$\\frac{6}{10}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{18}{30}$",
+        "$\\frac{9}{15}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On divise par le PGCD $12$."
+    },
+    {
+      "question": "Quel est le dénominateur commun de $\\frac{5}{6}$ et $\\frac{7}{9}$ ?",
+      "options": [
+        "$18$",
+        "$15$",
+        "$54$",
+        "$3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\text{PPCM}(6\\,;\\,9) = 18$."
+    },
+    {
+      "question": "Quelle fraction est la plus grande ?",
+      "options": [
+        "$\\frac{5}{6}$ car $\\frac{15}{18}$",
+        "$\\frac{7}{9}$ car $\\frac{14}{18}$",
+        "Elles sont égales",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{15}{18} > \\frac{14}{18}$."
+    },
+    {
+      "question": "Que vaut $\\frac{1}{2} + \\frac{1}{3}$ ?",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{6}$",
+        "$\\frac{1}{5}$",
+        "$\\frac{2}{6}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$."
+    },
+    {
+      "question": "Que vaut $\\frac{3}{4} - \\frac{1}{6}$ ?",
+      "options": [
+        "$\\frac{2}{2}$",
+        "$\\frac{7}{12}$",
+        "$\\frac{2}{10}$",
+        "$\\frac{5}{12}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$."
+    },
+    {
+      "question": "Que vaut $\\frac{2}{3} \\times \\frac{9}{4}$ ?",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$\\frac{11}{7}$",
+        "$\\frac{6}{13}$",
+        "$\\frac{8}{27}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{18}{12} = \\frac{3}{2}$."
+    },
+    {
+      "question": "Les $\\frac{3}{5}$ de $45$ valent :",
+      "options": [
+        "$27$",
+        "$15$",
+        "$75$",
+        "$9$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$45 \\div 5 = 9$ puis $9 \\times 3 = 27$."
+    },
+    {
+      "question": "Une fraction est irréductible quand :",
+      "options": [
+        "Elle est inférieure à 1",
+        "Le seul diviseur commun est 1",
+        "Elle est décimale",
+        "Son dénominateur est pair"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ne peut plus la simplifier."
+    },
+    {
+      "question": "$\\frac{11}{10}$ est :",
+      "options": [
+        "Inférieure à 1",
+        "Égale à 1",
+        "Supérieure à 1",
+        "Négative"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le numérateur dépasse le dénominateur."
+    },
+    {
+      "question": "Pour additionner deux fractions de dénominateurs différents, on commence par :",
+      "options": [
+        "Additionner les dénominateurs",
+        "Les réduire au même dénominateur",
+        "Multiplier en croix",
+        "Les soustraire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il faut un dénominateur commun."
+    }
+  ],
+  "fiche_memo": [
+    "$\\frac{a \\times k}{b \\times k} = \\frac{a}{b}$ : on peut multiplier ou diviser les deux termes par un même nombre non nul.",
+    "Fraction irréductible : on divise par le PGCD des deux termes.",
+    "Comparer : à $1$, avec le même dénominateur, ou en réduisant au PPCM.",
+    "Addition et soustraction : $\\frac{a}{d} \\pm \\frac{b}{d} = \\frac{a \\pm b}{d}$ ; on ne touche pas au dénominateur.",
+    "Multiplication : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$ ; on simplifie avant de calculer.",
+    "Fraction d’une quantité : on multiplie la quantité par la fraction."
+  ],
+  "lexique": [
+    {
+      "terme": "Numérateur",
+      "definition": "Nombre du haut de la fraction : le nombre de parts prises."
+    },
+    {
+      "terme": "Dénominateur",
+      "definition": "Nombre du bas : le nombre de parts égales du tout."
+    },
+    {
+      "terme": "Fractions égales",
+      "definition": "Fractions qui représentent le même nombre."
+    },
+    {
+      "terme": "Fraction irréductible",
+      "definition": "Fraction qu’on ne peut plus simplifier."
+    },
+    {
+      "terme": "Dénominateur commun",
+      "definition": "Dénominateur identique obtenu pour comparer ou additionner."
+    },
+    {
+      "terme": "Produit en croix",
+      "definition": "Égalité $a \\times d = b \\times c$ pour deux fractions égales."
+    },
+    {
+      "terme": "Inverse",
+      "definition": "L'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comment obtient-on une fraction égale ?",
+      "back": "On multiplie ou divise les deux termes par un même nombre non nul."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rendre irréductible ?",
+      "back": "On divise haut et bas par le PGCD."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux fractions ?",
+      "back": "On les réduit au même dénominateur (PPCM)."
+    },
+    {
+      "tag": "Erreur",
+      "front": "Peut-on additionner les dénominateurs ?",
+      "back": "Non : on les réduit au même dénominateur et on additionne les numérateurs."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment multiplier deux fractions ?",
+      "back": "Numérateurs entre eux, dénominateurs entre eux."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment prendre une fraction d’une quantité ?",
+      "back": "On multiplie la quantité par la fraction."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Simplifier une fraction, la rendre irréductible, comparer des fractions, les additionner, les soustraire et les multiplier, et calculer une fraction d’une quantité dans des problèmes concrets.",
+  "schemas": [
+    {
+      "id": "5e-maths-03-fractions",
+      "titre": "Fractions égales et comparaison",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois bandes égales partagées en parts : la fraction trois cinquièmes est égale à six dixièmes ; comparaison de cinq sixièmes et sept neuvièmes au dénominateur dix-huit\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une fraction est une part d’un tout</text>\n  <rect x=\"60\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"220\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"300\" y=\"50\" width=\"80\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"380\" y=\"50\" width=\"80\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#E85D3F\">3/5</text>\n  <rect x=\"60\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"100\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"140\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"180\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"260\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"300\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"340\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"380\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"420\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#3B82F6\">6/10</text>\n  <text x=\"620\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">3/5 = 6/10</text>\n  <text x=\"620\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">× 2 en haut et en bas</text>\n  <rect x=\"40\" y=\"160\" width=\"640\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Comparer 5/6 et 7/9 : même dénominateur 18 (PPCM de 6 et 9)</text>\n  <text x=\"200\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#E85D3F\">5/6 = 15/18</text>\n  <text x=\"520\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#3B82F6\">7/9 = 14/18</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">15 > 14</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">Donc 5/6 > 7/9</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" fill=\"#E85D3F\" font-weight=\"700\">On n’additionne jamais les dénominateurs : 1/2 + 1/3 = 3/6 + 2/6 = 5/6</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les bandes montrent que $\\frac{3}{5} = \\frac{6}{10}$ : on multiplie par $2$ en haut et en bas."
+        },
+        {
+          "num": 2,
+          "label": "Pour comparer $\\frac{5}{6}$ et $\\frac{7}{9}$, on prend le dénominateur commun $18$."
+        },
+        {
+          "num": 3,
+          "label": "On n'additionne jamais les dénominateurs : $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$."
+        }
+      ]
+    }
+  ]
+}

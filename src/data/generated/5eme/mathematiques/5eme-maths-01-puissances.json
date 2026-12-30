@@ -1,0 +1,516 @@
+{
+  "id": "5eme-maths-01-puissances",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Puissances dans D",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Écrire un produit de facteurs égaux sous la forme d'une puissance $a^n$.",
+    "Calculer la puissance d'un nombre décimal positif, y compris pour $n = 0$ et $n = 1$.",
+    "Appliquer les règles : produit de puissances de même base, puissance d’un produit, puissance d’une puissance.",
+    "Respecter les priorités opératoires dans un calcul comportant des puissances."
+  ],
+  "prerequis": [
+    "Multiplication des nombres décimaux positifs.",
+    "Priorités opératoires : parenthèses, multiplications, additions.",
+    "Aire d’un carré et volume d’un cube."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien vaut $3 \\times 3 \\times 3$ ?",
+      "options": [
+        "$9$",
+        "$27$",
+        "$6$",
+        "$81$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3 \\times 3 = 9$ puis $9 \\times 3 = 27$."
+    },
+    {
+      "question": "Combien vaut $0{,}5 \\times 0{,}5$ ?",
+      "options": [
+        "$1$",
+        "$0{,}25$",
+        "$0{,}1$",
+        "$2{,}5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$5 \\times 5 = 25$ et il y a deux chiffres après la virgule : $0{,}25$."
+    },
+    {
+      "question": "Dans $2 + 3 \\times 4$, quelle opération fait-on en premier ?",
+      "options": [
+        "L’addition",
+        "La multiplication",
+        "On choisit",
+        "La soustraction"
+      ],
+      "correctIndex": 1,
+      "explanation": "La multiplication est prioritaire : $2 + 12 = 14$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Définition et vocabulaire d’une puissance",
+      "introduction": [
+        "Dans une coopérative scolaire de Thiès, le nombre de cahiers en réserve double chaque mois pendant 4 mois, en partant de 1 cahier. On obtient $2 \\times 2 \\times 2 \\times 2 = 16$ cahiers. Pour écrire plus court un produit de facteurs tous égaux, on utilise les puissances."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La notation a puissance n",
+          "contenu": [
+            "Soit $a$ un nombre décimal positif et $n$ un entier naturel supérieur ou égal à $2$. Le produit de $n$ facteurs égaux à $a$ se note $a^n$ (on lit « $a$ exposant $n$ » ou « $a$ puissance $n$ ») : $a^n = a \\times a \\times \\cdots \\times a$. Le nombre $a$ s'appelle la **base** et le nombre $n$ l'**exposant**. L'exposant indique combien de fois on écrit la base dans le produit.",
+            "Par exemple, $2^4 = 2 \\times 2 \\times 2 \\times 2 = 16$ : la base est $2$, l'exposant est $4$ et le résultat, $16$, est la valeur de la puissance. De même, $1{,}5^2 = 1{,}5 \\times 1{,}5 = 2{,}25$ et $0{,}3^3 = 0{,}3 \\times 0{,}3 \\times 0{,}3 = 0{,}027$. Quand la base est un décimal ou une fraction, on peut la mettre entre parenthèses pour éviter toute confusion, par exemple $(0{,}3)^3$.",
+            "Les exposants $2$ et $3$ ont des noms particuliers. $a^2$ se lit « $a$ au carré » : c'est l'aire d'un carré de côté $a$. $a^3$ se lit « $a$ au cube » : c'est le volume d'un cube d'arête $a$. Un réservoir cubique d'arête $1{,}2$ m, dans un jardin maraîcher de Saint-Louis, a un volume $V = 1{,}2^3 = 1{,}2 \\times 1{,}2 \\times 1{,}2 = 1{,}728$ m³."
+          ],
+          "formules": [
+            "a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ facteurs}}"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Cas particuliers et puissances de 10",
+          "contenu": [
+            "Par convention, $a^1 = a$ : un seul facteur, c'est le nombre lui-même. Et si $a \\neq 0$, on pose $a^0 = 1$. Cette convention n'est pas un calcul, c'est un accord qui permet aux règles de calcul de rester valables pour tous les exposants. Ainsi $7^1 = 7$, $2{,}5^0 = 1$ et $10^0 = 1$.",
+            "Les **puissances de 10** sont très utiles. Pour tout entier naturel $n$ non nul, $10^n$ s'écrit avec le chiffre $1$ suivi de $n$ zéros. Ainsi $10^2 = 100$, $10^3 = 1\\,000$ et $10^6 = 1\\,000\\,000$. Le nombre de zéros est égal à l'exposant. Elles permettent d'écrire vite les grands nombres : la distance Dakar - Saint-Louis, environ $260$ km, vaut $260\\,000$ m, soit $2{,}6 \\times 10^5$ m.",
+            "Pour calculer la puissance d'un décimal inférieur à $1$, on compte les décimales : $0{,}1^2 = 0{,}01$ et $0{,}2^3 = 0{,}008$. Chaque fois qu'on multiplie, on ajoute les chiffres après la virgule, puis on place la virgule à la fin."
+          ],
+          "attention": "Méthode et pièges fréquents : $2^3$ ne vaut pas $2 \\times 3 = 6$ mais $2 \\times 2 \\times 2 = 8$. De même $0{,}5^2 = 0{,}25$ et non $1$. Attention enfin à $10^0$ : il vaut $1$ et non $0$. Avant de conclure, vérifie le résultat avec un ordre de grandeur : $2^5$ doit être bien plus grand que $2 \\times 5$.",
+          "tableau": {
+            "titre": "Quelques puissances usuelles",
+            "headers": [
+              "Écriture",
+              "Signification",
+              "Valeur"
+            ],
+            "rows": [
+              [
+                "$10^0$",
+                "Convention",
+                "$1$"
+              ],
+              [
+                "$10^1$",
+                "$10$",
+                "$10$"
+              ],
+              [
+                "$10^2$",
+                "$10 \\times 10$",
+                "$100$"
+              ],
+              [
+                "$10^4$",
+                "$10 \\times 10 \\times 10 \\times 10$",
+                "$10\\,000$"
+              ],
+              [
+                "$0{,}3^2$",
+                "$0{,}3 \\times 0{,}3$",
+                "$0{,}09$"
+              ],
+              [
+                "$2^5$",
+                "$2 \\times 2 \\times 2 \\times 2 \\times 2$",
+                "$32$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-01-puissances"
+      ]
+    },
+    {
+      "titre": "Les règles de calcul sur les puissances",
+      "introduction": [
+        "Calculer $2^3 \\times 2^4$ en développant demande sept multiplications. Les règles de calcul permettent d'aller beaucoup plus vite, à condition de bien reconnaître la situation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Produit de deux puissances de même base",
+          "contenu": [
+            "Pour deux puissances de la **même base** $a$, on garde la base et on **additionne** les exposants : $a^m \\times a^n = a^{m+n}$. La raison est simple : $2^3 \\times 2^4 = (2 \\times 2 \\times 2) \\times (2 \\times 2 \\times 2 \\times 2)$, soit $7$ facteurs égaux à $2$, donc $2^7 = 128$.",
+            "Cette règle ne marche que si les bases sont identiques. On ne peut pas écrire $2^3 \\times 3^4$ avec une seule puissance : les bases $2$ et $3$ sont différentes. Quand l'une des puissances n'a pas d'exposant visible, on utilise $a = a^1$ : $5 \\times 5^2 = 5^1 \\times 5^2 = 5^3 = 125$."
+          ],
+          "formules": [
+            "a^m \\times a^n = a^{m+n}"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Puissance d’un produit et puissance d’une puissance",
+          "contenu": [
+            "Quand on élève un **produit** à une puissance, on élève chaque facteur : $(a \\times b)^n = a^n \\times b^n$. Par exemple $(2 \\times 5)^3 = 10^3 = 1\\,000$ et aussi $2^3 \\times 5^3 = 8 \\times 125 = 1\\,000$. Cette règle sert à calculer de tête : $4^2 \\times 25^2 = (4 \\times 25)^2 = 100^2 = 10\\,000$.",
+            "Quand on élève une **puissance** à une puissance, on garde la base et on **multiplie** les exposants : $(a^m)^n = a^{m \\times n}$. Par exemple $(3^2)^4 = 3^8 = 6\\,561$, car $3^2 = 9$ puis $9^4 = 6\\,561$. Pour ne pas se tromper : une somme d'exposants pour un produit de puissances, un produit d'exposants pour une puissance de puissance."
+          ],
+          "formules": [
+            "(a \\times b)^n = a^n \\times b^n",
+            "(a^m)^n = a^{m \\times n}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire avec une seule puissance",
+              "enonce": "Écrire sous la forme $a^n$ puis calculer : $A = 2^3 \\times 2^4$ ; $B = (3^2)^2$ ; $C = 5^3 \\times 2^3$.",
+              "etapes": [
+                "$A$ : même base $2$, on additionne les exposants : $A = 2^{3+4} = 2^7 = 128$.",
+                "$B$ : puissance de puissance, on multiplie : $B = 3^{2 \\times 2} = 3^4 = 81$.",
+                "$C$ : même exposant, on regroupe les bases : $C = (5 \\times 2)^3 = 10^3 = 1\\,000$."
+              ],
+              "conclusion": "$A = 128$, $B = 81$ et $C = 1\\,000$."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Priorités opératoires",
+          "contenu": [
+            "Dans un calcul sans parenthèses, on effectue dans l'ordre : d'abord les **puissances**, puis les multiplications et divisions de gauche à droite, enfin les additions et soustractions. Les parenthèses passent avant tout. Ainsi $3 + 2 \\times 5^2 = 3 + 2 \\times 25 = 3 + 50 = 53$, alors que $(3 + 2) \\times 5^2 = 5 \\times 25 = 125$.",
+            "L'exposant ne porte que sur le nombre qui est juste devant lui. Dans $2 \\times 3^2$, seul le $3$ est élevé au carré : $2 \\times 9 = 18$ et non $6^2 = 36$. Pour élever un produit, il faut des parenthèses : $(2 \\times 3)^2 = 36$."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Puissances de 10 et problèmes",
+      "introduction": [
+        "Les puissances servent à traiter des situations qui se répètent : doublement, triplement, propagation d'une information, volumes de cubes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un problème de propagation",
+          "contenu": [
+            "Un élève de Thiès apprend la date de la composition. Il la dit à $3$ camarades, qui la disent chacun à $3$ autres, et ainsi de suite. Au premier tour, $3$ personnes l'apprennent ; au deuxième, $3 \\times 3 = 3^2 = 9$ ; au troisième, $3^3 = 27$ ; au quatrième, $3^4 = 81$. Le nombre de nouvelles personnes informées à chaque tour est une puissance de $3$, dont l'exposant est le numéro du tour.",
+            "Le total des personnes informées après quatre tours, l'élève de départ compris, est $1 + 3 + 9 + 27 + 81 = 121$. Les puissances croissent très vite : au dixième tour, $3^{10} = 59\\,049$ personnes seraient concernées, ce qui est plus que la population d'une grande ville comme Kaolack."
+          ],
+          "methode": {
+            "titre": "Résoudre un problème avec des puissances",
+            "etapes": [
+              "Repérer ce qui se répète et combien de fois.",
+              "Écrire le produit de facteurs égaux puis la puissance $a^n$.",
+              "Calculer en respectant les priorités opératoires.",
+              "Vérifier l’ordre de grandeur et rédiger la phrase réponse avec l’unité."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Aire, volume et unités",
+          "contenu": [
+            "Pour un carré de côté $a$, l'aire est $a^2$ ; pour un cube d'arête $a$, le volume est $a^3$. Si l'arête passe de $1$ m à $2$ m, le côté double mais l'aire est multipliée par $2^2 = 4$ et le volume par $2^3 = 8$. Cette idée explique qu'un grand réservoir contienne bien plus d'eau que deux petits.",
+            "Pour les unités, $1\\ \\text{m}^3 = 1\\,000$ litres. Un réservoir cubique d'arête $0{,}8$ m a un volume de $0{,}8^3 = 0{,}512$ m³, soit $512$ litres. Un maraîcher de Saint-Louis qui arrose avec $16$ litres par jour vide ce réservoir en $512 \\div 16 = 32$ jours."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Écrire sous forme de puissance",
+      "enonce": "Écrire sous la forme $a^n$ : $A = 7 \\times 7 \\times 7 \\times 7 \\times 7$ ; $B = 0{,}4 \\times 0{,}4 \\times 0{,}4$ ; $C = 10 \\times 10 \\times 10 \\times 10 \\times 10 \\times 10$.",
+      "corrige_etapes": [
+        "$A$ a $5$ facteurs égaux à $7$ : $A = 7^5$.",
+        "$B$ a $3$ facteurs égaux à $0{,}4$ : $B = 0{,}4^3$.",
+        "$C$ a $6$ facteurs égaux à $10$ : $C = 10^6 = 1\\,000\\,000$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer des puissances",
+      "enonce": "Calculer : $5^3$ ; $0{,}3^2$ ; $1{,}5^2$ ; $2^5$ ; $9^1$ ; $4{,}2^0$.",
+      "corrige_etapes": [
+        "$5^3 = 5 \\times 5 \\times 5 = 125$ ; $0{,}3^2 = 0{,}09$ ; $1{,}5^2 = 2{,}25$.",
+        "$2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$.",
+        "$9^1 = 9$ car un seul facteur, et $4{,}2^0 = 1$ car toute puissance d'exposant $0$ d'un nombre non nul vaut $1$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Appliquer les règles",
+      "enonce": "Écrire avec une seule puissance puis calculer : $A = 2^2 \\times 2^5$ ; $B = (2^3)^2$ ; $C = (4 \\times 3)^2$ écrit comme $4^2 \\times 3^2$.",
+      "corrige_etapes": [
+        "$A = 2^{2+5} = 2^7 = 128$ car on additionne les exposants.",
+        "$B = 2^{3 \\times 2} = 2^6 = 64$ car on multiplie les exposants.",
+        "$C = (4 \\times 3)^2 = 12^2 = 144$ et $4^2 \\times 3^2 = 16 \\times 9 = 144$ : les deux écritures donnent le même résultat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Priorités opératoires",
+      "enonce": "Calculer : $A = 3 + 2 \\times 5^2$ ; $B = (3 + 2) \\times 5^2$ ; $C = 2^3 + 3^2 \\times 2$ ; $D = 100 - 4^3 \\div 2$.",
+      "corrige_etapes": [
+        "$A = 3 + 2 \\times 25 = 3 + 50 = 53$ : la puissance, puis le produit, puis la somme.",
+        "$B = 5 \\times 25 = 125$ : les parenthèses d'abord.",
+        "$C = 8 + 9 \\times 2 = 8 + 18 = 26$.",
+        "$D = 100 - 64 \\div 2 = 100 - 32 = 68$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le bouche-à-oreille à Thiès",
+      "enonce": "Un élève annonce une nouvelle à $3$ camarades ; chacun la répète à $3$ autres qui l'ignorent, et ainsi de suite. 1) Combien de personnes l'apprennent au tour $4$ ? 2) Combien de personnes sont informées en tout après $4$ tours, l'élève de départ compris ?",
+      "corrige_etapes": [
+        "1) Au tour $n$, $3^n$ personnes apprennent la nouvelle. Au tour $4$ : $3^4 = 3 \\times 3 \\times 3 \\times 3 = 81$.",
+        "2) Tour 1 : $3$ ; tour 2 : $3^2 = 9$ ; tour 3 : $3^3 = 27$ ; tour 4 : $81$.",
+        "Total : $1 + 3 + 9 + 27 + 81 = 121$ personnes informées en tout."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le réservoir du maraîcher",
+      "enonce": "Un maraîcher de Saint-Louis possède un réservoir cubique d'arête $0{,}8$ m. 1) Écrire son volume sous forme de puissance puis le calculer en m³. 2) Convertir en litres ($1\\ \\text{m}^3 = 1\\,000$ L). 3) Il utilise $16$ L par jour : combien de jours dure l'eau ? 4) Calculer $2^4 \\times 2^3$ et $(5 \\times 2)^3$.",
+      "corrige_etapes": [
+        "1) $V = 0{,}8^3 = 0{,}8 \\times 0{,}8 \\times 0{,}8 = 0{,}512$ m³.",
+        "2) $0{,}512 \\times 1\\,000 = 512$ litres.",
+        "3) $512 \\div 16 = 32$ : l'eau dure $32$ jours.",
+        "4) $2^4 \\times 2^3 = 2^7 = 128$ et $(5 \\times 2)^3 = 10^3 = 1\\,000$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que vaut $2^3$ ?",
+      "options": [
+        "$6$",
+        "$8$",
+        "$9$",
+        "$5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2 \\times 2 \\times 2 = 8$."
+    },
+    {
+      "question": "Dans $5^4$, comment s'appelle $4$ ?",
+      "options": [
+        "La base",
+        "L’exposant",
+        "Le produit",
+        "Le facteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le nombre en haut à droite est l’exposant."
+    },
+    {
+      "question": "Que vaut $7^0$ ?",
+      "options": [
+        "$0$",
+        "$7$",
+        "$1$",
+        "Impossible"
+      ],
+      "correctIndex": 2,
+      "explanation": "Par convention, $a^0 = 1$ pour $a \\neq 0$."
+    },
+    {
+      "question": "Que vaut $10^5$ ?",
+      "options": [
+        "$50$",
+        "$100\\,000$",
+        "$10\\,000$",
+        "$1\\,000\\,000$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le chiffre 1 suivi de 5 zéros."
+    },
+    {
+      "question": "Que vaut $0{,}2^2$ ?",
+      "options": [
+        "$0{,}4$",
+        "$0{,}04$",
+        "$0{,}2$",
+        "$4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$0{,}2 \\times 0{,}2 = 0{,}04$."
+    },
+    {
+      "question": "$3^2 \\times 3^4$ s'écrit :",
+      "options": [
+        "$3^6$",
+        "$3^8$",
+        "$9^6$",
+        "$6^6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne les exposants : 2 + 4 = 6."
+    },
+    {
+      "question": "$(2^3)^2$ s'écrit :",
+      "options": [
+        "$2^5$",
+        "$2^6$",
+        "$2^9$",
+        "$4^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On multiplie les exposants : 3 × 2 = 6."
+    },
+    {
+      "question": "$(2 \\times 5)^2$ est égal à :",
+      "options": [
+        "$2^2 \\times 5^2$",
+        "$2 \\times 5^2$",
+        "$2^2 + 5^2$",
+        "$10$"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’exposant se distribue sur chaque facteur."
+    },
+    {
+      "question": "Que vaut $3 + 2 \\times 4^2$ ?",
+      "options": [
+        "$80$",
+        "$35$",
+        "$22$",
+        "$40$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$4^2 = 16$, $2 \\times 16 = 32$, $3 + 32 = 35$."
+    },
+    {
+      "question": "Le volume d'un cube d'arête $3$ cm est :",
+      "options": [
+        "$9$ cm³",
+        "$27$ cm³",
+        "$6$ cm³",
+        "$81$ cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3^3 = 27$ cm³."
+    },
+    {
+      "question": "Quelle écriture est correcte pour $2 \\times 2 \\times 2 \\times 2 \\times 2$ ?",
+      "options": [
+        "$2 \\times 5$",
+        "$5^2$",
+        "$2^5$",
+        "$10$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cinq facteurs égaux à 2 : 2 puissance 5."
+    }
+  ],
+  "fiche_memo": [
+    "$a^n$ : produit de $n$ facteurs égaux à $a$ ; $a$ est la base, $n$ l'exposant.",
+    "$a^1 = a$ et $a^0 = 1$ pour $a \\neq 0$ ; $10^n$ = 1 suivi de $n$ zéros.",
+    "Même base : $a^m \\times a^n = a^{m+n}$ (on additionne les exposants).",
+    "Puissance d'un produit : $(a \\times b)^n = a^n \\times b^n$.",
+    "Puissance de puissance : $(a^m)^n = a^{m \\times n}$ (on multiplie les exposants).",
+    "Priorités : parenthèses, puissances, multiplications et divisions, additions et soustractions."
+  ],
+  "lexique": [
+    {
+      "terme": "Puissance",
+      "definition": "Produit de plusieurs facteurs égaux, noté $a^n$."
+    },
+    {
+      "terme": "Base",
+      "definition": "Nombre que l’on multiplie par lui-même."
+    },
+    {
+      "terme": "Exposant",
+      "definition": "Nombre de facteurs égaux dans la puissance."
+    },
+    {
+      "terme": "Carré",
+      "definition": "Puissance d'exposant $2$ : aire d'un carré de côté $a$."
+    },
+    {
+      "terme": "Cube",
+      "definition": "Puissance d'exposant $3$ : volume d'un cube d'arête $a$."
+    },
+    {
+      "terme": "Puissance de 10",
+      "definition": "Nombre $10^n$, égal à $1$ suivi de $n$ zéros."
+    },
+    {
+      "terme": "Priorité opératoire",
+      "definition": "Ordre dans lequel on effectue les opérations d’un calcul."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie $a^n$ ?",
+      "back": "Le produit de $n$ facteurs égaux à $a$."
+    },
+    {
+      "tag": "Cas particulier",
+      "front": "Que valent $a^1$ et $a^0$ ?",
+      "back": "$a^1 = a$ et $a^0 = 1$ (pour $a \\neq 0$)."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment calculer $a^m \\times a^n$ ?",
+      "back": "$a^{m+n}$ : on additionne les exposants."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment calculer $(a^m)^n$ ?",
+      "back": "$a^{m \\times n}$ : on multiplie les exposants."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment calculer $(a \\times b)^n$ ?",
+      "back": "$a^n \\times b^n$ : on distribue l'exposant."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel est l’ordre des priorités ?",
+      "back": "Parenthèses, puissances, multiplications et divisions, additions et soustractions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Écrire un produit de facteurs égaux sous forme de puissance, calculer la puissance d’un nombre décimal positif, utiliser les trois règles de calcul et respecter les priorités opératoires.",
+  "schemas": [
+    {
+      "id": "5e-maths-01-puissances",
+      "titre": "Puissances : vocabulaire et règles de calcul",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’une puissance a puissance n avec base et exposant, et des trois règles de calcul sur les puissances\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une puissance : une écriture abrégée</text>\n  <rect x=\"40\" y=\"45\" width=\"300\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"150\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"44\" font-weight=\"700\" fill=\"#0F172A\">2</text><text x=\"190\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n  <text x=\"150\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">base</text><text x=\"248\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">exposant</text>\n  <text x=\"260\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">= 2 × 2 × 2 × 2</text><text x=\"260\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">= 16</text>\n  <rect x=\"370\" y=\"45\" width=\"310\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cas particuliers</text>\n  <text x=\"525\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">a¹ = a</text><text x=\"525\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">a⁰ = 1 (si a ≠ 0)</text><text x=\"525\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">10ⁿ = 1 suivi de n zéros</text>\n  <rect x=\"20\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Même base</text><text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">aᵐ × aⁿ = aᵐ⁺ⁿ</text><text x=\"130\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2³ × 2⁴ = 2⁷</text><text x=\"130\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">on additionne</text>\n  <rect x=\"250\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Produit élevé</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">(a × b)ⁿ = aⁿ × bⁿ</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(2 × 5)³ = 2³ × 5³</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">on distribue</text>\n  <rect x=\"480\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissance de puissance</text><text x=\"590\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">(aᵐ)ⁿ = aᵐ×ⁿ</text><text x=\"590\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(3²)⁴ = 3⁸</text><text x=\"590\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">on multiplie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans $2^4$, la base est $2$ et l'exposant est $4$ : $2^4 = 16$."
+        },
+        {
+          "num": 2,
+          "label": "Même base : on additionne les exposants ; puissance d’une puissance : on les multiplie."
+        },
+        {
+          "num": 3,
+          "label": "Un produit élevé à une puissance se distribue : $(a \\times b)^n = a^n \\times b^n$."
+        }
+      ]
+    }
+  ]
+}

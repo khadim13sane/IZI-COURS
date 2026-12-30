@@ -1,0 +1,503 @@
+{
+  "id": "5eme-maths-11-autres-quadrilateres",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Rectangle, losange, carré et trapèze",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Citer les propriétés du rectangle, du losange et du carré.",
+    "Reconnaître un rectangle, un losange ou un carré à partir d’un parallélogramme.",
+    "Définir le trapèze, le trapèze rectangle et le trapèze isocèle.",
+    "Calculer l’aire d’un rectangle, d’un carré, d’un losange et d’un trapèze."
+  ],
+  "prerequis": [
+    "Les parallélogrammes et leurs propriétés.",
+    "Aire du rectangle et du triangle.",
+    "Droites parallèles et perpendiculaires."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien d'angles droits a un rectangle ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un rectangle a quatre angles droits."
+    },
+    {
+      "question": "Dans un parallélogramme, les diagonales se coupent :",
+      "options": [
+        "En leur milieu",
+        "À angle droit seulement",
+        "Jamais",
+        "En deux points"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont le même milieu."
+    },
+    {
+      "question": "L'aire d'un carré de côté $5$ cm est :",
+      "options": [
+        "$10\\ \\text{cm}^2$",
+        "$20\\ \\text{cm}^2$",
+        "$25\\ \\text{cm}^2$",
+        "$55\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$5 \\times 5 = 25$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le rectangle, le losange et le carré",
+      "introduction": [
+        "À Thiès, les salles de classe sont carrelées, les cadres de fenêtre sont des rectangles et certains motifs de pagnes sont des losanges. Ces figures sont toutes des parallélogrammes particuliers : elles possèdent donc toutes les propriétés du parallélogramme, plus des propriétés supplémentaires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le rectangle",
+          "contenu": [
+            "Un **rectangle** est un quadrilatère qui a **quatre angles droits**. C'est un parallélogramme particulier : ses côtés opposés sont parallèles et de même longueur. En plus, ses **diagonales ont la même longueur** et se coupent en leur milieu. Son périmètre vaut $P = 2 \\times (L + l)$ et son aire $A = L \\times l$, où $L$ est la longueur et $l$ la largeur.",
+            "Exemple : une salle rectangulaire de $12$ m sur $5$ m a pour périmètre $2 \\times (12 + 5) = 34$ m et pour aire $12 \\times 5 = 60\\ \\text{m}^2$. Un rectangle est un parallélogramme, mais l'inverse est faux : un parallélogramme quelconque n'a pas d'angle droit et ses diagonales ne sont pas égales."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le losange",
+          "contenu": [
+            "Un **losange** est un quadrilatère qui a **quatre côtés de même longueur**. C'est un parallélogramme particulier. Ses **diagonales sont perpendiculaires** et se coupent en leur milieu ; elles sont aussi les axes de symétrie de la figure. Son périmètre vaut $P = 4 \\times c$ où $c$ est la longueur d'un côté.",
+            "L'aire d'un losange se calcule avec ses deux diagonales : $A = \\dfrac{D \\times d}{2}$, où $D$ est la grande diagonale et $d$ la petite. Exemple : un losange dont les diagonales mesurent $10$ cm et $6$ cm a pour aire $\\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$. Si son côté mesure $5$ cm, son périmètre vaut $4 \\times 5 = 20$ cm."
+          ],
+          "formules": [
+            "A = \\dfrac{D \\times d}{2}"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le carré",
+          "contenu": [
+            "Un **carré** est à la fois un rectangle et un losange : il a **quatre angles droits** et **quatre côtés égaux**. Ses diagonales sont égales, perpendiculaires et se coupent en leur milieu. Son périmètre vaut $P = 4 \\times c$ et son aire $A = c \\times c = c^2$. Pour un carré de côté $7$ cm : $P = 28$ cm et $A = 49\\ \\text{cm}^2$.",
+            "Le carré possède donc toutes les propriétés du rectangle, du losange et du parallélogramme. On peut ranger ces figures de la plus générale à la plus particulière : quadrilatère, parallélogramme, puis rectangle ou losange, enfin carré."
+          ],
+          "attention": "Méthode et pièges fréquents : tout carré est un rectangle et un losange, mais un rectangle n'est pas toujours un carré. Dans un losange, les diagonales sont perpendiculaires, mais elles ne sont pas égales (sauf dans le carré). Pour l'aire du losange, divise bien le produit des diagonales par $2$.",
+          "tableau": {
+            "titre": "Comparer les parallélogrammes particuliers",
+            "headers": [
+              "Figure",
+              "Côtés",
+              "Angles",
+              "Diagonales"
+            ],
+            "rows": [
+              [
+                "Parallélogramme",
+                "Opposés égaux",
+                "Opposés égaux",
+                "Même milieu"
+              ],
+              [
+                "Rectangle",
+                "Opposés égaux",
+                "Quatre angles droits",
+                "Égales"
+              ],
+              [
+                "Losange",
+                "Quatre côtés égaux",
+                "Opposés égaux",
+                "Perpendiculaires"
+              ],
+              [
+                "Carré",
+                "Quatre côtés égaux",
+                "Quatre angles droits",
+                "Égales et perpendiculaires"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-11-quadrilateres"
+      ]
+    },
+    {
+      "titre": "Reconnaître un rectangle, un losange ou un carré",
+      "introduction": [
+        "Pour utiliser les propriétés d'une figure, il faut d'abord prouver sa nature. On part d'un parallélogramme et on ajoute une condition supplémentaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les critères",
+          "contenu": [
+            "Un parallélogramme est un **rectangle** dans l'un des deux cas : il a **un angle droit**, ou ses **diagonales sont égales**. Un parallélogramme est un **losange** dans l'un des deux cas : il a **deux côtés consécutifs égaux**, ou ses **diagonales sont perpendiculaires**. Un quadrilatère qui a quatre côtés égaux est aussi un losange.",
+            "Un parallélogramme est un **carré** s'il est à la fois un rectangle et un losange : par exemple, il a un angle droit **et** deux côtés consécutifs égaux, ou des diagonales égales **et** perpendiculaires. Un seul critère ne suffit pas pour un carré."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rédiger une démonstration",
+          "contenu": [
+            "Exemple : $ABCD$ est un parallélogramme dont les diagonales $[AC]$ et $[BD]$ mesurent toutes les deux $13$ cm. Rédaction : « $ABCD$ est un parallélogramme et ses diagonales ont la même longueur. Or, si un parallélogramme a ses diagonales de même longueur, alors c'est un rectangle. Donc $ABCD$ est un rectangle. »",
+            "Autre exemple : $ABCD$ est un parallélogramme avec $AB = BC = 5$ cm. Deux côtés consécutifs sont égaux : c'est un losange. Si, de plus, l'angle en $B$ est droit, c'est aussi un rectangle, donc un carré. Attention : un quadrilatère qui a seulement deux angles droits ou deux côtés égaux n'est pas forcément un rectangle ou un losange ; il faut d'abord prouver que c'est un parallélogramme."
+          ],
+          "methode": {
+            "titre": "Identifier un quadrilatère particulier",
+            "etapes": [
+              "Prouver d’abord que ABCD est un parallélogramme (diagonales de même milieu, par exemple).",
+              "Repérer la condition supplémentaire : angle droit, diagonales égales, côtés consécutifs égaux ou diagonales perpendiculaires.",
+              "Énoncer la propriété qui correspond et conclure : rectangle, losange ou carré."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le trapèze",
+      "introduction": [
+        "Une parcelle de Louga peut avoir deux côtés parallèles sans que les deux autres le soient : c'est un trapèze. Cette figure est plus générale que le parallélogramme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Définition et trapèzes particuliers",
+          "contenu": [
+            "Un **trapèze** est un quadrilatère qui a **deux côtés parallèles**, appelés les **bases**. La grande base est notée $B$, la petite base $b$. La **hauteur** $h$ est la distance entre les deux bases, mesurée perpendiculairement. Un parallélogramme est un trapèze particulier, car il a deux paires de côtés parallèles.",
+            "Un trapèze **rectangle** a deux angles droits : un des côtés non parallèles est perpendiculaire aux bases et sert de hauteur. Un trapèze **isocèle** a ses deux côtés non parallèles de même longueur ; les angles d'une même base sont alors égaux. Attention : les côtés non parallèles ne sont pas des bases."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "L'aire du trapèze",
+          "contenu": [
+            "L'**aire** d'un trapèze se calcule avec ses deux bases et sa hauteur : $A = \\dfrac{(B + b) \\times h}{2}$. On additionne les deux bases, on multiplie par la hauteur, puis on divise par $2$. Cette formule revient à multiplier la hauteur par la moyenne des deux bases.",
+            "Exemple : une parcelle de Louga est un trapèze de bases $30$ m et $20$ m et de hauteur $16$ m. Son aire vaut $\\dfrac{(30 + 20) \\times 16}{2} = \\dfrac{50 \\times 16}{2} = \\dfrac{800}{2} = 400\\ \\text{m}^2$. Pour retrouver une base inconnue, on remonte le calcul : si l'aire est $400\\ \\text{m}^2$, $b = 20$ m et $h = 16$ m, alors $B + 20 = 2 \\times 400 \\div 16 = 50$, donc $B = 30$ m."
+          ],
+          "formules": [
+            "A = \\dfrac{(B + b) \\times h}{2}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Aire d'un losange et d'un trapèze",
+              "enonce": "Un losange a pour diagonales $10$ cm et $6$ cm. Un trapèze a pour bases $30$ m et $20$ m et pour hauteur $16$ m. Calculer leurs aires.",
+              "etapes": [
+                "Losange : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+                "Trapèze : $A = \\dfrac{(30 + 20) \\times 16}{2} = 400\\ \\text{m}^2$."
+              ],
+              "conclusion": "Le losange a une aire de $30\\ \\text{cm}^2$ et le trapèze de $400\\ \\text{m}^2$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Carré et rectangle",
+      "enonce": "Calculer le périmètre et l'aire d'un carré de côté $7$ cm, puis ceux d'un rectangle de $12$ m sur $5$ m.",
+      "corrige_etapes": [
+        "Carré : $P = 4 \\times 7 = 28$ cm et $A = 7 \\times 7 = 49\\ \\text{cm}^2$.",
+        "Rectangle : $P = 2 \\times (12 + 5) = 34$ m et $A = 12 \\times 5 = 60\\ \\text{m}^2$.",
+        "Pour le carré, la longueur et la largeur sont égales au côté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Aire d'un losange",
+      "enonce": "Un losange a pour diagonales $10$ cm et $6$ cm. Calculer son aire. Si son côté mesure $5$ cm, quel est son périmètre ?",
+      "corrige_etapes": [
+        "Aire : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+        "Périmètre : les quatre côtés sont égaux, donc $P = 4 \\times 5 = 20$ cm.",
+        "On divise le produit des diagonales par 2."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Aire d'un trapèze",
+      "enonce": "Une parcelle de Louga est un trapèze de bases $30$ m et $20$ m et de hauteur $16$ m. Calculer son aire.",
+      "corrige_etapes": [
+        "On applique la formule : $A = \\dfrac{(B + b) \\times h}{2}$.",
+        "$A = \\dfrac{(30 + 20) \\times 16}{2} = \\dfrac{800}{2} = 400\\ \\text{m}^2$.",
+        "La parcelle a donc une aire de 400 mètres carrés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Carreler une salle à Thiès",
+      "enonce": "Une salle de Thiès est un rectangle de $6$ m sur $4$ m. On la carrelle avec des carreaux carrés de $50$ cm de côté. Calculer l'aire de la salle, l'aire d'un carreau, le nombre de carreaux et le coût à $1\\,200$ FCFA le carreau.",
+      "corrige_etapes": [
+        "Aire de la salle : $6 \\times 4 = 24\\ \\text{m}^2$.",
+        "Un carreau mesure $0{,}5$ m de côté : $0{,}5 \\times 0{,}5 = 0{,}25\\ \\text{m}^2$.",
+        "Nombre de carreaux : $24 \\div 0{,}25 = 96$. Coût : $96 \\times 1\\,200 = 115\\,200$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Nature d'un quadrilatère",
+      "enonce": "$ABCD$ est un parallélogramme. Donner sa nature dans chaque cas : a) ses diagonales ont la même longueur ; b) ses diagonales sont perpendiculaires ; c) il a un angle droit et deux côtés consécutifs égaux ; d) un quadrilatère $EFGH$ a quatre côtés égaux.",
+      "corrige_etapes": [
+        "a) Parallélogramme aux diagonales égales : c'est un rectangle.",
+        "b) Parallélogramme aux diagonales perpendiculaires : c'est un losange.",
+        "c) Il est à la fois rectangle (angle droit) et losange (côtés consécutifs égaux) : c'est un carré.",
+        "d) Un quadrilatère à quatre côtés égaux est un losange."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Deux terrains à Dakar",
+      "enonce": "À Dakar, un terrain est un trapèze de bases $30$ m et $18$ m et de hauteur $10$ m ; un autre est un losange de diagonales $20$ m et $12$ m. 1) Calculer l'aire du trapèze. 2) Calculer l'aire du losange. 3) Quel terrain est le plus grand ? 4) Le mètre carré coûte $25\\,000$ FCFA : donner le prix du trapèze.",
+      "corrige_etapes": [
+        "1) $A = \\dfrac{(30 + 18) \\times 10}{2} = \\dfrac{480}{2} = 240\\ \\text{m}^2$.",
+        "2) $A = \\dfrac{20 \\times 12}{2} = 120\\ \\text{m}^2$.",
+        "3) $240 > 120$ : le terrain en trapèze est le plus grand.",
+        "4) Prix : $240 \\times 25\\,000 = 6\\,000\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un rectangle a :",
+      "options": [
+        "Quatre angles droits",
+        "Quatre côtés égaux",
+        "Deux angles droits seulement",
+        "Aucun angle droit"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est sa définition."
+    },
+    {
+      "question": "Les diagonales d'un rectangle sont :",
+      "options": [
+        "Égales",
+        "Perpendiculaires",
+        "Parallèles",
+        "Toujours perpendiculaires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont la même longueur."
+    },
+    {
+      "question": "Un losange a :",
+      "options": [
+        "Quatre côtés égaux",
+        "Quatre angles droits",
+        "Deux côtés parallèles seulement",
+        "Des diagonales égales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ses quatre côtés ont la même longueur."
+    },
+    {
+      "question": "Les diagonales d'un losange sont :",
+      "options": [
+        "Perpendiculaires",
+        "Égales",
+        "Parallèles",
+        "Confondues"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles se coupent à angle droit."
+    },
+    {
+      "question": "Un carré est :",
+      "options": [
+        "Un rectangle et un losange",
+        "Seulement un rectangle",
+        "Seulement un losange",
+        "Un trapèze non parallélogramme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il cumule les deux propriétés."
+    },
+    {
+      "question": "Aire d'un losange de diagonales $10$ cm et $6$ cm :",
+      "options": [
+        "$30\\ \\text{cm}^2$",
+        "$60\\ \\text{cm}^2$",
+        "$16\\ \\text{cm}^2$",
+        "$120\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 \\times 6 \\div 2 = 30$."
+    },
+    {
+      "question": "Un parallélogramme aux diagonales égales est :",
+      "options": [
+        "Un rectangle",
+        "Un losange",
+        "Un trapèze",
+        "Un quadrilatère quelconque"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un critère du rectangle."
+    },
+    {
+      "question": "Un parallélogramme aux diagonales perpendiculaires est :",
+      "options": [
+        "Un losange",
+        "Un rectangle",
+        "Un trapèze",
+        "Un triangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un critère du losange."
+    },
+    {
+      "question": "Un trapèze a :",
+      "options": [
+        "Deux côtés parallèles",
+        "Quatre côtés égaux",
+        "Quatre angles droits",
+        "Trois côtés parallèles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont ses deux bases."
+    },
+    {
+      "question": "Aire d'un trapèze de bases $30$ m et $20$ m, de hauteur $16$ m :",
+      "options": [
+        "$400\\ \\text{m}^2$",
+        "$800\\ \\text{m}^2$",
+        "$480\\ \\text{m}^2$",
+        "$50\\ \\text{m}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(30 + 20) \\times 16 \\div 2 = 400$."
+    },
+    {
+      "question": "Dans un trapèze isocèle, les côtés non parallèles sont :",
+      "options": [
+        "De même longueur",
+        "Parallèles",
+        "Perpendiculaires aux bases",
+        "Nuls"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la définition du trapèze isocèle."
+    }
+  ],
+  "fiche_memo": [
+    "Rectangle : quatre angles droits, diagonales égales ; $A = L \\times l$.",
+    "Losange : quatre côtés égaux, diagonales perpendiculaires ; $A = D \\times d \\div 2$.",
+    "Carré : rectangle et losange à la fois ; $A = c^2$ et $P = 4c$.",
+    "Parallélogramme + angle droit ou diagonales égales : rectangle ; + côtés consécutifs égaux ou diagonales perpendiculaires : losange.",
+    "Trapèze : deux côtés parallèles, les bases ; rectangle si deux angles droits, isocèle si côtés non parallèles égaux.",
+    "Aire du trapèze : $A = (B + b) \\times h \\div 2$."
+  ],
+  "lexique": [
+    {
+      "terme": "Rectangle",
+      "definition": "Quadrilatère qui a quatre angles droits."
+    },
+    {
+      "terme": "Losange",
+      "definition": "Quadrilatère qui a quatre côtés de même longueur."
+    },
+    {
+      "terme": "Carré",
+      "definition": "Quadrilatère qui a quatre angles droits et quatre côtés égaux."
+    },
+    {
+      "terme": "Trapèze",
+      "definition": "Quadrilatère qui a deux côtés parallèles."
+    },
+    {
+      "terme": "Bases",
+      "definition": "Les deux côtés parallèles d’un trapèze."
+    },
+    {
+      "terme": "Trapèze isocèle",
+      "definition": "Trapèze dont les côtés non parallèles sont égaux."
+    },
+    {
+      "terme": "Trapèze rectangle",
+      "definition": "Trapèze qui a deux angles droits."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un rectangle ?",
+      "back": "Un quadrilatère à quatre angles droits ; ses diagonales sont égales."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un losange ?",
+      "back": "Un quadrilatère à quatre côtés égaux ; ses diagonales sont perpendiculaires."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un carré ?",
+      "back": "Un rectangle et un losange à la fois."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un trapèze ?",
+      "back": "Un quadrilatère qui a deux côtés parallèles, les bases."
+    },
+    {
+      "tag": "Formule",
+      "front": "Aire du losange ?",
+      "back": "$A = \\dfrac{D \\times d}{2}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Aire du trapèze ?",
+      "back": "$A = \\dfrac{(B + b) \\times h}{2}$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Connaître les propriétés du rectangle, du losange et du carré, les reconnaître à partir d’un parallélogramme, étudier le trapèze et calculer les aires de ces figures.",
+  "schemas": [
+    {
+      "id": "5e-maths-11-quadrilateres",
+      "titre": "Rectangle, losange et trapèze",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rectangle (diagonales égales), losange (diagonales perpendiculaires) et trapèze (deux bases parallèles B et b, hauteur h), avec leurs formules d'aire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Rectangle, losange et trapèze</text>\n  <rect x=\"40\" y=\"70\" width=\"170\" height=\"100\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"40\" y1=\"70\" x2=\"210\" y2=\"170\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"170\" x2=\"210\" y2=\"70\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"125\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rectangle</text><text x=\"125\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre angles droits</text><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">diagonales égales</text>\n  <polygon points=\"270,120 360,70 450,120 360,170\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"270\" y1=\"120\" x2=\"450\" y2=\"120\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"360\" y1=\"70\" x2=\"360\" y2=\"170\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <path d=\"M360 110 L370 110 L370 120\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Losange</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre côtés égaux</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">diagonales perpendiculaires</text>\n  <polygon points=\"510,170 690,170 650,70 550,70\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"650\" y1=\"70\" x2=\"650\" y2=\"170\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M650 158 L638 158 L638 170\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">b</text><text x=\"600\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"636\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text>\n  <text x=\"600\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trapèze</text><text x=\"600\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">deux bases parallèles</text>\n  <rect x=\"20\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rectangle</text><text x=\"125\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = L × l</text>\n  <rect x=\"255\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Losange</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = D × d ÷ 2</text>\n  <rect x=\"490\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trapèze</text><text x=\"595\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = (B + b) × h ÷ 2</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le rectangle a quatre angles droits et des diagonales égales."
+        },
+        {
+          "num": 2,
+          "label": "Le losange a quatre côtés égaux et des diagonales perpendiculaires."
+        },
+        {
+          "num": 3,
+          "label": "Le trapèze a deux bases parallèles $B$ et $b$ ; sa hauteur $h$ est perpendiculaire aux bases."
+        }
+      ]
+    }
+  ]
+}

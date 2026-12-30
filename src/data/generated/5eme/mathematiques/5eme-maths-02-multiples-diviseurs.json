@@ -1,0 +1,513 @@
+{
+  "id": "5eme-maths-02-multiples-diviseurs",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Multiples et diviseurs",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Effectuer une division euclidienne et écrire l'égalité $a = b \\times q + r$ avec $r < b$.",
+    "Reconnaître un nombre premier et décomposer un entier en produit de facteurs premiers.",
+    "Déterminer le PGCD et le PPCM de deux entiers naturels.",
+    "Résoudre des problèmes de partage équitable et de périodicité."
+  ],
+  "prerequis": [
+    "Tables de multiplication et division posée.",
+    "Critères de divisibilité par 2, 5 et 10.",
+    "Les puissances d'un nombre (chapitre 1)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le reste de la division de $17$ par $5$ ?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$1$",
+        "$4$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$17 = 5 \\times 3 + 2$."
+    },
+    {
+      "question": "Lequel de ces nombres est un multiple de $6$ ?",
+      "options": [
+        "$16$",
+        "$24$",
+        "$20$",
+        "$14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$24 = 6 \\times 4$."
+    },
+    {
+      "question": "Combien le nombre $12$ a-t-il de diviseurs ?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$12$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1$, $2$, $3$, $4$, $6$ et $12$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Division euclidienne, multiples et diviseurs",
+      "introduction": [
+        "Un grossiste de Kaolack veut ranger $157$ cahiers en paquets de $12$. Combien de paquets complets obtient-il, et combien de cahiers restent-ils ? C'est le problème que résout la division euclidienne."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La division euclidienne",
+          "contenu": [
+            "Dans l'ensemble $\\mathbb{N}$ des entiers naturels, effectuer la **division euclidienne** de $a$ (le dividende) par $b$ (le diviseur, non nul), c'est trouver le **quotient** $q$ et le **reste** $r$ tels que $a = b \\times q + r$ avec $0 \\le r < b$. Le reste est toujours strictement plus petit que le diviseur.",
+            "Pour $157$ cahiers en paquets de $12$ : $12 \\times 13 = 156$ et $157 - 156 = 1$. On écrit $157 = 12 \\times 13 + 1$ : on obtient $13$ paquets complets et il reste $1$ cahier. Pour trouver le quotient, on cherche le plus grand multiple de $b$ qui ne dépasse pas $a$ ; le reste est la différence. Si tu trouves un reste supérieur ou égal à $b$, le quotient est trop petit."
+          ],
+          "formules": [
+            "a = b \\times q + r \\quad \\text{avec} \\quad 0 \\le r < b"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Multiples et diviseurs",
+          "contenu": [
+            "Quand le reste est nul, $a = b \\times q$ : on dit que $a$ est un **multiple** de $b$ et que $b$ est un **diviseur** de $a$. Ainsi $24 = 6 \\times 4$ : $24$ est un multiple de $6$ et de $4$, et $6$ et $4$ sont des diviseurs de $24$. Tout entier est multiple de $1$ et de lui-même ; $0$ est multiple de tous les entiers.",
+            "Pour trouver tous les diviseurs d'un entier, on cherche les produits qui donnent ce nombre : $36 = 1 \\times 36 = 2 \\times 18 = 3 \\times 12 = 4 \\times 9 = 6 \\times 6$. Les diviseurs de $36$ sont $1$, $2$, $3$, $4$, $6$, $9$, $12$, $18$ et $36$. Les multiples de $6$ sont $0$, $6$, $12$, $18$, $24$, et ainsi de suite sans fin, alors qu'un entier n'a qu'un nombre fini de diviseurs."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Critères de divisibilité",
+          "contenu": [
+            "Pour savoir vite si un entier est divisible par un autre, on utilise des **critères**. Un entier est divisible par $2$ s'il se termine par $0$, $2$, $4$, $6$ ou $8$ ; par $5$ s'il se termine par $0$ ou $5$ ; par $10$ s'il se termine par $0$. Il est divisible par $3$ si la **somme de ses chiffres** est divisible par $3$, et par $9$ si cette somme est divisible par $9$.",
+            "Exemple : $462$ a pour somme des chiffres $4 + 6 + 2 = 12$. Comme $12$ est divisible par $3$ mais pas par $9$, $462$ est divisible par $3$ mais pas par $9$. Il est aussi divisible par $2$. Un nombre divisible par $9$ l'est toujours par $3$, mais la réciproque est fausse."
+          ],
+          "attention": "Méthode et pièges fréquents : dans $a = b \\times q + r$, le reste doit être strictement inférieur à $b$. Ne confonds pas multiple et diviseur : $24$ est un multiple de $6$, mais $6$ est un diviseur de $24$. Enfin, le critère de $3$ porte sur la somme des chiffres et non sur le dernier chiffre.",
+          "tableau": {
+            "titre": "Critères de divisibilité",
+            "headers": [
+              "Diviseur",
+              "Critère",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "$2$",
+                "Dernier chiffre pair",
+                "$346$ : divisible par $2$"
+              ],
+              [
+                "$3$",
+                "Somme des chiffres divisible par 3",
+                "$462$ : $4+6+2=12$"
+              ],
+              [
+                "$5$",
+                "Dernier chiffre 0 ou 5",
+                "$1\\,235$ : divisible par $5$"
+              ],
+              [
+                "$9$",
+                "Somme des chiffres divisible par 9",
+                "$738$ : $7+3+8=18$"
+              ],
+              [
+                "$10$",
+                "Dernier chiffre 0",
+                "$2\\,340$ : divisible par $10$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-02-decomposition"
+      ]
+    },
+    {
+      "titre": "Nombres premiers et décomposition",
+      "introduction": [
+        "Certains entiers ne peuvent pas se « casser » en produits plus petits. Ce sont les briques avec lesquelles on construit tous les autres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les nombres premiers",
+          "contenu": [
+            "Un entier naturel est **premier** s'il admet exactement **deux diviseurs** : $1$ et lui-même. Le nombre $1$ n'est pas premier car il n'a qu'un seul diviseur. Le nombre $2$ est le seul nombre premier pair. Les premiers nombres premiers sont $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$. Un entier qui n'est pas premier et qui est supérieur à $1$ est dit **composé** : $15 = 3 \\times 5$ est composé.",
+            "Pour savoir si un nombre est premier, on teste sa divisibilité par les nombres premiers successifs. Si aucun ne le divise avant que le carré du premier testé dépasse le nombre, il est premier. Pour $97$, on teste $2$, $3$, $5$, $7$ : aucun ne divise $97$, et $11^2 = 121 > 97$, donc $97$ est premier. Un tableau de nombres dont on barre les multiples de $2$, $3$, $5$, $7$ (le crible d'Ératosthène) donne tous les nombres premiers inférieurs à $100$."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Décomposition en facteurs premiers",
+          "contenu": [
+            "Tout entier supérieur ou égal à $2$ s'écrit comme un **produit de nombres premiers**, et cette écriture est unique à l'ordre des facteurs près. Pour la trouver, on divise successivement le nombre par les plus petits nombres premiers possibles, d'abord par $2$ autant que possible, puis par $3$, puis par $5$, puis par $7$, jusqu'à obtenir $1$.",
+            "Pour $60$ : $60 \\div 2 = 30$, $30 \\div 2 = 15$, $15 \\div 3 = 5$, $5 \\div 5 = 1$. Donc $60 = 2 \\times 2 \\times 3 \\times 5 = 2^2 \\times 3 \\times 5$. On range les facteurs dans l'ordre croissant et on utilise les puissances pour les facteurs répétés. Cette décomposition aide à trouver tous les diviseurs d'un nombre et à simplifier des fractions."
+          ],
+          "methode": {
+            "titre": "Décomposer un entier en facteurs premiers",
+            "etapes": [
+              "Diviser par $2$ tant que le quotient reste entier.",
+              "Passer à $3$, puis $5$, puis $7$, et ainsi de suite.",
+              "S'arrêter quand le quotient est égal à $1$.",
+              "Écrire le produit avec des puissances et vérifier en refaisant la multiplication."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Décomposer 84",
+              "enonce": "Décomposer $84$ en produit de facteurs premiers.",
+              "etapes": [
+                "$84 \\div 2 = 42$ puis $42 \\div 2 = 21$.",
+                "$21 \\div 3 = 7$ puis $7 \\div 7 = 1$.",
+                "Donc $84 = 2 \\times 2 \\times 3 \\times 7$."
+              ],
+              "conclusion": "$84 = 2^2 \\times 3 \\times 7$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "PGCD, PPCM et problèmes",
+      "introduction": [
+        "Deux outils reviennent sans cesse : le PGCD, pour partager sans reste, et le PPCM, pour savoir quand deux événements se reproduisent en même temps."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le PGCD de deux entiers",
+          "contenu": [
+            "Le **PGCD** (plus grand commun diviseur) de deux entiers $a$ et $b$ est le plus grand entier qui divise à la fois $a$ et $b$. Pour le trouver, on peut lister les diviseurs : ceux de $36$ sont $1$, $2$, $3$, $4$, $6$, $9$, $12$, $18$, $36$ ; ceux de $60$ sont $1$, $2$, $3$, $4$, $5$, $6$, $10$, $12$, $15$, $20$, $30$, $60$. Le plus grand diviseur commun est $12$, donc $\\text{PGCD}(36\\,;\\,60) = 12$.",
+            "Avec les décompositions $36 = 2^2 \\times 3^2$ et $60 = 2^2 \\times 3 \\times 5$, on prend les **facteurs premiers communs** avec leur **plus petit exposant** : $2^2 \\times 3 = 12$. Le PGCD sert à rendre une fraction irréductible : $\\frac{36}{60} = \\frac{36 \\div 12}{60 \\div 12} = \\frac{3}{5}$. Il sert aussi à partager de façon maximale et sans reste."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le PPCM de deux entiers",
+          "contenu": [
+            "Le **PPCM** (plus petit commun multiple) de deux entiers non nuls est le plus petit multiple commun non nul à ces deux entiers. Les multiples de $12$ sont $12$, $24$, $36$, $48$, $60$, $72$ ; ceux de $18$ sont $18$, $36$, $54$, $72$. Le premier multiple commun est $36$ : $\\text{PPCM}(12\\,;\\,18) = 36$.",
+            "Avec les décompositions, on prend **tous les facteurs premiers** présents dans au moins une décomposition, avec leur **plus grand exposant**. Pour $36$ et $60$ : $2^2 \\times 3^2 \\times 5 = 180$. Le PPCM sert à réduire des fractions au même dénominateur et à résoudre des problèmes de rencontre ou de périodicité : à quel moment deux phénomènes qui se répètent tombent-ils ensemble ?"
+          ],
+          "formules": [
+            "\\text{PGCD}(a\\,;\\,b) \\times \\text{PPCM}(a\\,;\\,b) = a \\times b"
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Partage et périodicité",
+          "contenu": [
+            "Un commerçant de Kaolack possède $84$ sacs de mil et $180$ sacs de riz. Il veut faire des lots identiques, sans reste, avec le plus grand nombre de lots possible. Le nombre de lots divise $84$ et $180$ : c'est $\\text{PGCD}(84\\,;\\,180) = 12$. Chaque lot contient alors $84 \\div 12 = 7$ sacs de mil et $180 \\div 12 = 15$ sacs de riz.",
+            "À la gare routière de Thiès, un car part toutes les $12$ minutes et un autre toutes les $18$ minutes. Partis ensemble à $6$ h, ils repartent ensemble au bout de $\\text{PPCM}(12\\,;\\,18) = 36$ minutes, soit à $6$ h $36$. Pour reconnaître le bon outil : si on **partage** en parts égales, on cherche un diviseur commun (PGCD) ; si on attend un **retour simultané**, on cherche un multiple commun (PPCM)."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Divisions euclidiennes",
+      "enonce": "Effectuer la division euclidienne et écrire l'égalité : $523$ par $17$ ; $1\\,245$ par $25$.",
+      "corrige_etapes": [
+        "$17 \\times 30 = 510$ et $523 - 510 = 13$ avec $13 < 17$ : $523 = 17 \\times 30 + 13$.",
+        "$25 \\times 49 = 1\\,225$ et $1\\,245 - 1\\,225 = 20$ avec $20 < 25$ : $1\\,245 = 25 \\times 49 + 20$.",
+        "Dans les deux cas, le reste est bien strictement inférieur au diviseur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Critères de divisibilité",
+      "enonce": "Les nombres $2\\,340$ et $1\\,347$ sont-ils divisibles par $2$, $3$, $5$, $9$, $10$ ?",
+      "corrige_etapes": [
+        "$2\\,340$ : se termine par $0$ donc divisible par $2$, $5$ et $10$ ; somme des chiffres $2+3+4+0 = 9$, donc divisible par $3$ et par $9$.",
+        "$1\\,347$ : se termine par $7$ donc ni par $2$, ni par $5$, ni par $10$ ; somme des chiffres $1+3+4+7 = 15$, divisible par $3$ mais pas par $9$.",
+        "Conclusion : $2\\,340$ est divisible par $2$, $3$, $5$, $9$ et $10$ ; $1\\,347$ seulement par $3$ parmi ces nombres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Décomposer en facteurs premiers",
+      "enonce": "Décomposer $84$ et $180$ en produit de facteurs premiers.",
+      "corrige_etapes": [
+        "$84 = 2 \\times 42 = 2 \\times 2 \\times 21 = 2 \\times 2 \\times 3 \\times 7$, donc $84 = 2^2 \\times 3 \\times 7$.",
+        "$180 = 2 \\times 90 = 2 \\times 2 \\times 45 = 2 \\times 2 \\times 3 \\times 15 = 2 \\times 2 \\times 3 \\times 3 \\times 5$.",
+        "Donc $180 = 2^2 \\times 3^2 \\times 5$ ; on vérifie : $4 \\times 9 \\times 5 = 180$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "PGCD et PPCM",
+      "enonce": "À l'aide des décompositions de $84$ et $180$, calculer $\\text{PGCD}(84\\,;\\,180)$ et $\\text{PPCM}(84\\,;\\,180)$. Rendre irréductible $\\frac{84}{180}$.",
+      "corrige_etapes": [
+        "$84 = 2^2 \\times 3 \\times 7$ et $180 = 2^2 \\times 3^2 \\times 5$.",
+        "PGCD : facteurs communs au plus petit exposant, $2^2 \\times 3 = 12$.",
+        "PPCM : tous les facteurs au plus grand exposant, $2^2 \\times 3^2 \\times 5 \\times 7 = 1\\,260$.",
+        "On divise par le PGCD : $\\frac{84}{180} = \\frac{84 \\div 12}{180 \\div 12} = \\frac{7}{15}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les lots du grossiste de Kaolack",
+      "enonce": "Un grossiste de Kaolack a $84$ sacs de mil et $180$ sacs de riz. Il veut faire le plus grand nombre de lots identiques sans reste. Combien de lots ? Que contient chaque lot ?",
+      "corrige_etapes": [
+        "Le nombre de lots divise $84$ et $180$ ; on veut le plus grand : c'est $\\text{PGCD}(84\\,;\\,180) = 12$.",
+        "Chaque lot contient $84 \\div 12 = 7$ sacs de mil.",
+        "Chaque lot contient aussi $180 \\div 12 = 15$ sacs de riz. Il fait donc $12$ lots de $7$ sacs de mil et $15$ sacs de riz."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les cars de Thiès",
+      "enonce": "À la gare routière de Thiès, un car part toutes les $12$ minutes et un second toutes les $18$ minutes. Ils partent ensemble à $6$ h. 1) Calculer $\\text{PPCM}(12\\,;\\,18)$. 2) À quelle heure repartent-ils ensemble ? 3) Combien de départs chacun aura-t-il effectués entre-temps, le départ de $6$ h compris ? 4) Écrire $12$ et $18$ en facteurs premiers pour vérifier.",
+      "corrige_etapes": [
+        "4) $12 = 2^2 \\times 3$ et $18 = 2 \\times 3^2$.",
+        "1) PPCM : tous les facteurs au plus grand exposant, $2^2 \\times 3^2 = 36$. Donc $\\text{PPCM}(12\\,;\\,18) = 36$.",
+        "2) Ils repartent ensemble $36$ minutes après $6$ h, c'est-à-dire à $6$ h $36$.",
+        "3) Premier car : $36 \\div 12 = 3$ intervalles, donc $4$ départs de $6$ h à $6$ h $36$ compris. Second car : $36 \\div 18 = 2$ intervalles, donc $3$ départs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans $a = b \\times q + r$, que doit-on avoir ?",
+      "options": [
+        "$r > b$",
+        "$r < b$",
+        "$r = b$",
+        "$r = q$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le reste est strictement plus petit que le diviseur."
+    },
+    {
+      "question": "Quel est le reste de la division de $157$ par $12$ ?",
+      "options": [
+        "$1$",
+        "$13$",
+        "$12$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$157 = 12 \\times 13 + 1$."
+    },
+    {
+      "question": "Si $24 = 6 \\times 4$, alors $24$ est :",
+      "options": [
+        "Un diviseur de $6$",
+        "Un multiple de $6$",
+        "Un nombre premier",
+        "Un reste"
+      ],
+      "correctIndex": 1,
+      "explanation": "24 est un multiple de 6 et de 4."
+    },
+    {
+      "question": "Un nombre est divisible par $3$ si :",
+      "options": [
+        "Il finit par $3$",
+        "La somme de ses chiffres est divisible par $3$",
+        "Il est pair",
+        "Il finit par $0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Critère de divisibilité par 3."
+    },
+    {
+      "question": "Lequel de ces nombres est premier ?",
+      "options": [
+        "$21$",
+        "$27$",
+        "$31$",
+        "$33$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$31$ n'a que $1$ et $31$ pour diviseurs."
+    },
+    {
+      "question": "Le nombre $1$ est-il premier ?",
+      "options": [
+        "Oui",
+        "Non, il n’a qu’un diviseur",
+        "Oui, comme 2",
+        "On ne sait pas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un nombre premier a exactement deux diviseurs."
+    },
+    {
+      "question": "Quelle est la décomposition de $60$ ?",
+      "options": [
+        "$2^2 \\times 3 \\times 5$",
+        "$2 \\times 3 \\times 10$",
+        "$6 \\times 10$",
+        "$2^3 \\times 5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 3 \\times 5 = 60$, avec des facteurs premiers."
+    },
+    {
+      "question": "Que vaut $\\text{PGCD}(36\\,;\\,60)$ ?",
+      "options": [
+        "$6$",
+        "$12$",
+        "$180$",
+        "$24$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2^2 \\times 3 = 12$."
+    },
+    {
+      "question": "Que vaut $\\text{PPCM}(12\\,;\\,18)$ ?",
+      "options": [
+        "$6$",
+        "$216$",
+        "$36$",
+        "$30$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$2^2 \\times 3^2 = 36$."
+    },
+    {
+      "question": "Pour partager sans reste en lots identiques, on cherche :",
+      "options": [
+        "Le PPCM",
+        "Le PGCD",
+        "Le reste",
+        "Le quotient"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un diviseur commun, le plus grand : le PGCD."
+    },
+    {
+      "question": "Deux événements se reproduisent tous les $4$ jours et tous les $6$ jours. Ils coïncident tous les :",
+      "options": [
+        "$2$ jours",
+        "$10$ jours",
+        "$12$ jours",
+        "$24$ jours"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{PPCM}(4\\,;\\,6) = 12$."
+    }
+  ],
+  "fiche_memo": [
+    "Division euclidienne : $a = b \\times q + r$ avec $0 \\le r < b$.",
+    "Si $r = 0$, $a$ est un multiple de $b$ et $b$ un diviseur de $a$.",
+    "Critères : par 2, 5, 10 selon le dernier chiffre ; par 3 et 9 selon la somme des chiffres.",
+    "Un nombre premier a exactement deux diviseurs ; 1 n’est pas premier ; 2 est le seul premier pair.",
+    "Décomposition : diviser par $2$, $3$, $5$, $7$... jusqu'à $1$ ; par exemple $60 = 2^2 \\times 3 \\times 5$.",
+    "PGCD : facteurs communs, plus petit exposant ; PPCM : tous les facteurs, plus grand exposant."
+  ],
+  "lexique": [
+    {
+      "terme": "Quotient",
+      "definition": "Résultat entier d’une division euclidienne."
+    },
+    {
+      "terme": "Reste",
+      "definition": "Ce qui reste après la division euclidienne ; il est inférieur au diviseur."
+    },
+    {
+      "terme": "Multiple",
+      "definition": "Nombre $a$ tel que $a = b \\times q$ pour un entier $q$."
+    },
+    {
+      "terme": "Diviseur",
+      "definition": "Nombre $b$ qui divise $a$ sans reste."
+    },
+    {
+      "terme": "Nombre premier",
+      "definition": "Entier ayant exactement deux diviseurs : 1 et lui-même."
+    },
+    {
+      "terme": "PGCD",
+      "definition": "Plus grand diviseur commun à deux entiers."
+    },
+    {
+      "terme": "PPCM",
+      "definition": "Plus petit multiple commun non nul à deux entiers."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie diviser a par b ?",
+      "back": "Trouver $q$ et $r$ tels que $a = b \\times q + r$ avec $r < b$."
+    },
+    {
+      "tag": "Critère",
+      "front": "Quand un nombre est-il divisible par 3 ?",
+      "back": "Quand la somme de ses chiffres est divisible par 3."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un nombre premier ?",
+      "back": "Un entier qui a exactement deux diviseurs : 1 et lui-même."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décomposer un entier ?",
+      "back": "Diviser par 2, 3, 5, 7... jusqu’à obtenir 1."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment obtenir le PGCD ?",
+      "back": "Prendre les facteurs communs avec le plus petit exposant."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment obtenir le PPCM ?",
+      "back": "Prendre tous les facteurs avec le plus grand exposant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Effectuer une division euclidienne, reconnaître multiples, diviseurs et nombres premiers, décomposer un entier en facteurs premiers, déterminer le PGCD et le PPCM de deux entiers et résoudre des problèmes de partage et de périodicité.",
+  "schemas": [
+    {
+      "id": "5e-maths-02-decomposition",
+      "titre": "Décomposition de 60 et calcul du PGCD et du PPCM",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de décomposition de 60 en facteurs premiers et calcul du PGCD et du PPCM de 36 et 60\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décomposer 60</text>\n  <line x1=\"180\" y1=\"70\" x2=\"120\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"180\" y1=\"70\" x2=\"240\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"240\" y1=\"140\" x2=\"200\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"240\" y1=\"140\" x2=\"280\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"280\" y1=\"210\" x2=\"250\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"280\" y1=\"210\" x2=\"310\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"180\" cy=\"55\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">60</text><circle cx=\"120\" cy=\"135\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">2</text><circle cx=\"240\" cy=\"135\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">30</text><circle cx=\"200\" cy=\"205\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"200\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">2</text><circle cx=\"280\" cy=\"205\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"280\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">15</text><circle cx=\"250\" cy=\"270\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"250\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">3</text><circle cx=\"310\" cy=\"270\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"310\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">5</text>\n  <text x=\"180\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">60 = 2 × 2 × 3 × 5 = 2² × 3 × 5</text>\n  <rect x=\"400\" y=\"45\" width=\"300\" height=\"255\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"550\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">PGCD et PPCM de 36 et 60</text>\n  <text x=\"550\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">36 = 2² × 3²</text><text x=\"550\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">60 = 2² × 3 × 5</text>\n  <rect x=\"415\" y=\"145\" width=\"270\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">PGCD : facteurs communs,</text><text x=\"550\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">plus petit exposant</text><text x=\"550\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\"></text>\n  <text x=\"550\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">2² × 3 = 12</text>\n  <rect x=\"415\" y=\"244\" width=\"270\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">PPCM : tous les facteurs, plus grand exposant</text><text x=\"550\" y=\"281\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">2² × 3² × 5 = 180</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L'arbre donne $60 = 2^2 \\times 3 \\times 5$ : les feuilles sont les facteurs premiers."
+        },
+        {
+          "num": 2,
+          "label": "PGCD : facteurs communs, plus petit exposant, donc $\\text{PGCD}(36\\,;\\,60) = 12$."
+        },
+        {
+          "num": 3,
+          "label": "PPCM : tous les facteurs, plus grand exposant, donc $\\text{PPCM}(36\\,;\\,60) = 180$."
+        }
+      ]
+    }
+  ]
+}

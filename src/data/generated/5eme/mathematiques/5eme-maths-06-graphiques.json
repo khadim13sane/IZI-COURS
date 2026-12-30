@@ -1,0 +1,465 @@
+{
+  "id": "5eme-maths-06-graphiques",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Représentation graphique d’un tableau de correspondance",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Lire et placer les coordonnées (abscisse ; ordonnée) d’un point dans un repère.",
+    "Construire la représentation graphique d’un tableau de correspondance.",
+    "Lire des valeurs sur un graphique.",
+    "Reconnaître graphiquement une situation de proportionnalité."
+  ],
+  "prerequis": [
+    "Droite graduée et nombres relatifs (chapitre 5).",
+    "Tableaux de proportionnalité (chapitre 4).",
+    "Utilisation de la règle et de l’équerre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Sur une droite graduée, le point d'abscisse $-2$ est :",
+      "options": [
+        "À droite de $0$",
+        "À gauche de $0$",
+        "En $0$",
+        "Impossible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les abscisses négatives sont à gauche de l’origine."
+    },
+    {
+      "question": "Dans un tableau de proportionnalité, quel est le coefficient entre $2\\,;\\,4$ et $6\\,;\\,12$ ?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$6 \\div 2 = 3$ et $12 \\div 4 = 3$."
+    },
+    {
+      "question": "Combien y a-t-il de droites graduées dans un repère du plan ?",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux droites perpendiculaires."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Repère du plan et coordonnées",
+      "introduction": [
+        "Sur un plan de Dakar, on repère une adresse avec une rue et un numéro. En mathématiques, on repère un point du plan avec deux nombres : ses coordonnées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le repère orthogonal",
+          "contenu": [
+            "Un **repère orthogonal** du plan est formé de deux droites graduées **perpendiculaires** qui se coupent en leur origine commune $O$ de coordonnées $(0\\,;\\,0)$. La droite horizontale est l'**axe des abscisses** ; la droite verticale est l'**axe des ordonnées**. Sur chaque axe, on choisit une unité de longueur ; elle peut être différente sur les deux axes.",
+            "Les deux axes partagent le plan en quatre régions. Dans la région en haut à droite, abscisse et ordonnée sont positives ; en haut à gauche, l'abscisse est négative et l'ordonnée positive ; en bas à gauche, les deux sont négatives ; en bas à droite, l'abscisse est positive et l'ordonnée négative. Les nombres relatifs du chapitre précédent permettent donc de repérer n'importe quel point du plan."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Lire et placer un point",
+          "contenu": [
+            "Tout point $M$ du plan est repéré par un couple $(x\\,;\\,y)$ : $x$ est son **abscisse**, lue sur l'axe horizontal, et $y$ son **ordonnée**, lue sur l'axe vertical. On écrit $M(x\\,;\\,y)$. Pour placer $A(3\\,;\\,2)$, on part de $O$, on avance de $3$ unités vers la droite puis on monte de $2$ unités.",
+            "Pour lire les coordonnées d'un point, on trace mentalement les perpendiculaires aux axes qui passent par ce point : celle qui coupe l'axe horizontal donne l'abscisse, celle qui coupe l'axe vertical donne l'ordonnée. Avec des relatifs : $B(-2\\,;\\,3)$ est à gauche et en haut ; $C(-4\\,;\\,-1)$ est à gauche et en bas ; $D(1\\,;\\,-3)$ est à droite et en bas. L'origine est $O(0\\,;\\,0)$ et tout point de l'axe des abscisses a une ordonnée nulle."
+          ],
+          "attention": "Méthode et pièges fréquents : on écrit toujours (abscisse ; ordonnée), c'est-à-dire (horizontal ; vertical). Le point $A(3\\,;\\,2)$ n'est pas au même endroit que $B(2\\,;\\,3)$. Vérifie aussi les graduations : une case ne vaut pas toujours une unité."
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-06-graphiques"
+      ]
+    },
+    {
+      "titre": "Représenter un tableau de correspondance",
+      "introduction": [
+        "Un tableau de correspondance associe à chaque valeur d'une grandeur une valeur d'une autre grandeur. Le graphique rend la lecture immédiate."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Construire le graphique",
+          "contenu": [
+            "Chaque colonne d'un tableau à deux lignes fournit un couple $(x\\,;\\,y)$ et donc un point du repère. Si l'on relève la température à Tambacounda selon l'heure, on porte l'heure sur l'axe des abscisses et la température sur l'axe des ordonnées. Le tableau $x : 6\\,;\\,9\\,;\\,12\\,;\\,15$ et $y : 24\\,;\\,29\\,;\\,36\\,;\\,38$ donne les points $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$ et $(15\\,;\\,38)$.",
+            "Pour tracer, on choisit d'abord une **échelle** adaptée : par exemple $1$ cm pour $3$ h en abscisse et $1$ cm pour $5$ °C en ordonnée, de façon que tous les points tiennent sur la feuille. On gradue les axes, on indique les unités, on place chaque point avec précision, puis on relie les points si le phénomène varie de façon continue, comme une température. Si les valeurs sont isolées (le nombre d'élèves de chaque classe), on ne relie pas."
+          ],
+          "methode": {
+            "titre": "Tracer un graphique",
+            "etapes": [
+              "Choisir une échelle sur chaque axe pour que tous les points soient visibles.",
+              "Graduer les axes et noter les grandeurs et les unités.",
+              "Placer les points $(x\\,;\\,y)$ du tableau avec précision.",
+              "Relier les points si la grandeur varie de façon continue."
+            ]
+          },
+          "tableau": {
+            "titre": "Température à Tambacounda",
+            "headers": [
+              "Heure (h)",
+              "$6$",
+              "$9$",
+              "$12$",
+              "$15$"
+            ],
+            "rows": [
+              [
+                "Température (°C)",
+                "$24$",
+                "$29$",
+                "$36$",
+                "$38$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Lire des valeurs sur le graphique",
+          "contenu": [
+            "Une fois le graphique tracé, on peut y lire des valeurs qui ne sont pas dans le tableau. Pour trouver la température à $10$ h, on part de $10$ sur l'axe horizontal, on monte jusqu'à la courbe puis on lit l'ordonnée correspondante. On obtient environ $31$ °C : c'est une valeur approchée, car on suppose que la température varie régulièrement entre deux relevés.",
+            "On peut aussi lire dans l'autre sens : à quelle heure la température atteint-elle $33$ °C ? On part de $33$ sur l'axe vertical, on va jusqu'à la courbe puis on descend sur l'axe horizontal : environ $10$ h $30$. La lecture graphique donne des valeurs approchées ; un calcul donne des valeurs exactes."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Proportionnalité et graphique",
+      "introduction": [
+        "Quand deux grandeurs sont proportionnelles, leur graphique a une forme très particulière : c'est un moyen rapide de la reconnaître."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le critère graphique",
+          "contenu": [
+            "Si les points d'un graphique sont **alignés** sur une droite qui **passe par l'origine** $O(0\\,;\\,0)$, alors la situation est une situation de **proportionnalité**. Réciproquement, un tableau de proportionnalité se représente par des points alignés avec l'origine. Les deux conditions sont nécessaires : des points alignés sur une droite qui ne passe pas par $O$ ne traduisent pas une proportionnalité.",
+            "Exemple : une vendeuse de tissu à Saint-Louis vend à $1\\,500$ FCFA le mètre. Le tableau $1\\,;\\,2\\,;\\,3$ mètres et $1\\,500\\,;\\,3\\,000\\,;\\,4\\,500$ FCFA donne des points alignés avec l'origine : le prix est proportionnel à la longueur. À l'inverse, la taille d'un enfant selon l'âge, $(10\\,;\\,140)$, $(12\\,;\\,150)$ et $(14\\,;\\,160)$, forme une droite qui ne passe pas par $O$ : ce n'est pas proportionnel, car $\\frac{140}{10} = 14$ et $\\frac{150}{12} = 12{,}5$."
+          ],
+          "formules": [
+            "y = k \\times x \\quad \\text{(droite passant par } O\\text{, } k \\text{ coefficient de proportionnalité)}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Utiliser le graphique pour calculer",
+          "contenu": [
+            "Quand le graphique est une droite passant par $O$, on lit le coefficient de proportionnalité sur un point : si la droite passe par $(2\\,;\\,3\\,000)$, le coefficient est $\\frac{3\\,000}{2} = 1\\,500$. On peut alors calculer toute autre valeur : pour $5$ m, le prix est $5 \\times 1\\,500 = 7\\,500$ FCFA, et pour $12\\,000$ FCFA, la longueur est $\\frac{12\\,000}{1\\,500} = 8$ m.",
+            "Pour la vitesse, la distance parcourue est proportionnelle à la durée : un car qui roule à vitesse constante de $60$ km/h donne les points $(1\\,;\\,60)$, $(2\\,;\\,120)$ et $(3\\,;\\,180)$, alignés avec $O$. En $2{,}5$ h, il parcourt $150$ km. Un graphique est donc à la fois un outil de lecture, de contrôle et de calcul."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Lire des coordonnées",
+      "enonce": "Dans un repère, on place $A(3\\,;\\,2)$, $B(-2\\,;\\,3)$, $C(-4\\,;\\,-1)$ et $D(1\\,;\\,-3)$. Dans quelle région du plan est chaque point ? Les points $A(3\\,;\\,2)$ et $E(2\\,;\\,3)$ sont-ils confondus ?",
+      "corrige_etapes": [
+        "$A$ : abscisse et ordonnée positives, région en haut à droite.",
+        "$B$ : abscisse négative et ordonnée positive, en haut à gauche ; $C$ : les deux négatives, en bas à gauche ; $D$ : abscisse positive et ordonnée négative, en bas à droite.",
+        "$A(3\\,;\\,2)$ et $E(2\\,;\\,3)$ sont deux points différents : on écrit toujours abscisse puis ordonnée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Tracer un graphique",
+      "enonce": "Température à Tambacounda : $6$ h, $24$ °C ; $9$ h, $29$ °C ; $12$ h, $36$ °C ; $15$ h, $38$ °C. Placer les points, les relier et lire la température à $10$ h.",
+      "corrige_etapes": [
+        "Axes : heure en abscisse ($1$ cm pour $3$ h), température en ordonnée ($1$ cm pour $5$ °C).",
+        "Points : $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$, $(15\\,;\\,38)$, reliés par des segments.",
+        "À $10$ h, on lit environ $31$ °C : entre $29$ °C à $9$ h et $36$ °C à $12$ h, c'est une valeur approchée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Proportionnel ou non ?",
+      "enonce": "Le tissu coûte $1\\,500$ FCFA le mètre : $1\\,;\\,2\\,;\\,3$ m pour $1\\,500\\,;\\,3\\,000\\,;\\,4\\,500$ FCFA. La taille d'un enfant : $(10\\,;\\,140)$, $(12\\,;\\,150)$, $(14\\,;\\,160)$. Ces situations sont-elles proportionnelles ?",
+      "corrige_etapes": [
+        "Tissu : les points $(1\\,;\\,1\\,500)$, $(2\\,;\\,3\\,000)$ et $(3\\,;\\,4\\,500)$ sont alignés avec l'origine, avec le coefficient $1\\,500$ : c'est proportionnel.",
+        "Taille : $\\frac{140}{10} = 14$ et $\\frac{150}{12} = 12{,}5$ ne sont pas égaux.",
+        "Les points sont alignés mais la droite ne passe pas par l’origine : ce n’est pas proportionnel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distance et durée",
+      "enonce": "Un car roule à vitesse constante : $(1\\,;\\,60)$, $(2\\,;\\,120)$, $(3\\,;\\,180)$ pour (durée en h ; distance en km). Quel est le coefficient ? Quelle distance en $2{,}5$ h ? Quelle durée pour $210$ km ?",
+      "corrige_etapes": [
+        "Coefficient : $\\frac{60}{1} = \\frac{120}{2} = \\frac{180}{3} = 60$ : c'est la vitesse, $60$ km/h.",
+        "Distance en $2{,}5$ h : $2{,}5 \\times 60 = 150$ km.",
+        "Durée pour $210$ km : $\\frac{210}{60} = 3{,}5$ h, soit $3$ h $30$ min."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Lecture de graphique",
+      "enonce": "Sur le graphique de la température, à quelle heure environ atteint-on $33$ °C ? Pourquoi la lecture n'est-elle qu'approchée ?",
+      "corrige_etapes": [
+        "On part de $33$ sur l'axe des ordonnées, on atteint la courbe entre $9$ h ($29$ °C) et $12$ h ($36$ °C), puis on descend sur l'axe des abscisses.",
+        "On lit environ $10$ h $30$.",
+        "La valeur est approchée car on suppose que la température varie régulièrement entre deux relevés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le poisson de Saint-Louis",
+      "enonce": "Un vendeur de Saint-Louis note le prix du poisson : $2$ kg pour $3\\,000$ FCFA, $4$ kg pour $6\\,000$ FCFA, $6$ kg pour $9\\,000$ FCFA. 1) Construire le graphique (masse en abscisse). 2) Les points sont-ils alignés avec l'origine ? Conclure. 3) Donner le coefficient. 4) Calculer le prix de $5$ kg et la masse achetée avec $12\\,000$ FCFA.",
+      "corrige_etapes": [
+        "1) Points $(2\\,;\\,3\\,000)$, $(4\\,;\\,6\\,000)$ et $(6\\,;\\,9\\,000)$, avec une échelle de $1$ cm pour $1$ kg et $1$ cm pour $1\\,500$ FCFA.",
+        "2) Les points sont alignés sur une droite qui passe par l'origine $O$ : le prix est proportionnel à la masse.",
+        "3) Coefficient : $\\frac{3\\,000}{2} = 1\\,500$ FCFA par kg.",
+        "4) Prix de $5$ kg : $5 \\times 1\\,500 = 7\\,500$ FCFA. Masse pour $12\\,000$ FCFA : $\\frac{12\\,000}{1\\,500} = 8$ kg."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment s'appelle l'axe horizontal ?",
+      "options": [
+        "Axe des ordonnées",
+        "Axe des abscisses",
+        "Origine",
+        "Diagonale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Horizontal : abscisses ; vertical : ordonnées."
+    },
+    {
+      "question": "Dans $M(4\\,;\\,-2)$, l'abscisse vaut :",
+      "options": [
+        "$4$",
+        "$-2$",
+        "$2$",
+        "$-4$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On lit toujours l’abscisse en premier."
+    },
+    {
+      "question": "Les coordonnées de l'origine sont :",
+      "options": [
+        "$(1\\,;\\,1)$",
+        "$(0\\,;\\,0)$",
+        "$(0\\,;\\,1)$",
+        "$(1\\,;\\,0)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’origine O est (0 ; 0)."
+    },
+    {
+      "question": "Le point $(-3\\,;\\,2)$ est situé :",
+      "options": [
+        "En haut à droite",
+        "En haut à gauche",
+        "En bas à gauche",
+        "En bas à droite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abscisse négative : à gauche ; ordonnée positive : en haut."
+    },
+    {
+      "question": "Pour tracer le graphique d'un tableau, chaque colonne donne :",
+      "options": [
+        "Un segment",
+        "Un point",
+        "Une droite",
+        "Un angle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque colonne donne un couple, donc un point."
+    },
+    {
+      "question": "Des points alignés sur une droite passant par l'origine traduisent :",
+      "options": [
+        "Une proportionnalité",
+        "Une addition",
+        "Un hasard",
+        "Un pourcentage"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le critère graphique de proportionnalité."
+    },
+    {
+      "question": "Les points $(10\\,;\\,140)$, $(12\\,;\\,150)$, $(14\\,;\\,160)$ sont alignés mais la droite ne passe pas par $O$ : la situation est :",
+      "options": [
+        "Proportionnelle",
+        "Non proportionnelle",
+        "Impossible",
+        "Nulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il manque le passage par l’origine."
+    },
+    {
+      "question": "Si la droite passe par $(2\\,;\\,3\\,000)$, le coefficient vaut :",
+      "options": [
+        "$1,500$",
+        "$6,000$",
+        "$3,002$",
+        "$3,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3\\,000 \\div 2 = 1\\,500$."
+    },
+    {
+      "question": "À $60$ km/h, la distance en $2{,}5$ h est :",
+      "options": [
+        "$62{,}5$ km",
+        "$150$ km",
+        "$120$ km",
+        "$24$ km"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2{,}5 \\times 60 = 150$."
+    },
+    {
+      "question": "Une lecture sur un graphique entre deux relevés donne :",
+      "options": [
+        "Une valeur exacte",
+        "Une valeur approchée",
+        "Toujours zéro",
+        "Une erreur"
+      ],
+      "correctIndex": 1,
+      "explanation": "On suppose une variation régulière."
+    },
+    {
+      "question": "Pourquoi choisit-on une échelle ?",
+      "options": [
+        "Pour que tous les points tiennent dans le repère",
+        "Pour changer les valeurs",
+        "Pour effacer les axes",
+        "Pour supprimer les unités"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle adapte le graphique à la feuille."
+    }
+  ],
+  "fiche_memo": [
+    "Un repère orthogonal : deux axes perpendiculaires, origine $O(0\\,;\\,0)$.",
+    "Coordonnées : (abscisse ; ordonnée), c’est-à-dire (horizontal ; vertical).",
+    "Chaque colonne d’un tableau de correspondance donne un point du graphique.",
+    "On choisit une échelle, on gradue, on place les points, on relie si la grandeur est continue.",
+    "Proportionnalité : points alignés avec l’origine O.",
+    "Sur une droite passant par $O$, le coefficient est $y \\div x$ pour n'importe quel point."
+  ],
+  "lexique": [
+    {
+      "terme": "Repère",
+      "definition": "Système de deux axes gradués qui permet de situer les points du plan."
+    },
+    {
+      "terme": "Abscisse",
+      "definition": "Première coordonnée, lue sur l’axe horizontal."
+    },
+    {
+      "terme": "Ordonnée",
+      "definition": "Seconde coordonnée, lue sur l’axe vertical."
+    },
+    {
+      "terme": "Origine",
+      "definition": "Point d'intersection des axes, de coordonnées $(0\\,;\\,0)$."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Longueur choisie pour représenter une unité sur un axe."
+    },
+    {
+      "terme": "Tableau de correspondance",
+      "definition": "Tableau qui associe des valeurs d’une grandeur à celles d’une autre."
+    },
+    {
+      "terme": "Alignés",
+      "definition": "Situés sur une même droite."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notation",
+      "front": "Comment note-t-on un point ?",
+      "back": "$M(x\\,;\\,y)$ : abscisse puis ordonnée."
+    },
+    {
+      "tag": "Ordre",
+      "front": "Quel axe est horizontal ?",
+      "back": "L’axe des abscisses."
+    },
+    {
+      "tag": "Construction",
+      "front": "Que donne une colonne du tableau ?",
+      "back": "Un point du graphique."
+    },
+    {
+      "tag": "Critère",
+      "front": "Quand le graphique traduit-il une proportionnalité ?",
+      "back": "Si les points sont alignés avec l’origine."
+    },
+    {
+      "tag": "Lecture",
+      "front": "Une lecture entre deux points donne ?",
+      "back": "Une valeur approchée."
+    },
+    {
+      "tag": "Coefficient",
+      "front": "Comment le lire ?",
+      "back": "$y \\div x$ pour un point de la droite."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Lire et placer les coordonnées d’un point dans un repère, représenter graphiquement un tableau de correspondance et reconnaître graphiquement une situation de proportionnalité.",
+  "schemas": [
+    {
+      "id": "5e-maths-06-graphiques",
+      "titre": "Représentation graphique d’un tableau de correspondance",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère avec les points de la température à Tambacounda aux heures 6, 9, 12 et 15, et critère graphique de proportionnalité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"260\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Température à Tambacounda selon l’heure</text>\n  <line x1=\"80\" y1=\"260\" x2=\"560\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"560,260 548,254 548,266\" fill=\"#0F172A\"/><polygon points=\"80,50 74,62 86,62\" fill=\"#0F172A\"/>\n  <line x1=\"80\" y1=\"256\" x2=\"80\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"80\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><line x1=\"170\" y1=\"256\" x2=\"170\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"170\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">3</text><line x1=\"260\" y1=\"256\" x2=\"260\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">6</text><line x1=\"350\" y1=\"256\" x2=\"350\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"350\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">9</text><line x1=\"440\" y1=\"256\" x2=\"440\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"440\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">12</text><line x1=\"530\" y1=\"256\" x2=\"530\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"530\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15</text>\n  <line x1=\"76\" y1=\"260\" x2=\"84\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"260\" x2=\"540\" y2=\"260\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><line x1=\"76\" y1=\"210\" x2=\"84\" y2=\"210\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"210\" x2=\"540\" y2=\"210\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10</text><line x1=\"76\" y1=\"160\" x2=\"84\" y2=\"160\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"160\" x2=\"540\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20</text><line x1=\"76\" y1=\"110\" x2=\"84\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"110\" x2=\"540\" y2=\"110\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">30</text><line x1=\"76\" y1=\"60\" x2=\"84\" y2=\"60\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"60\" x2=\"540\" y2=\"60\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">40</text>\n  <text x=\"310\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Heure (h)</text><text x=\"40\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">°C</text>\n  <polyline points=\"260,140 350,115 440,80 530,70\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <circle cx=\"260\" cy=\"140\" r=\"6\" fill=\"#E85D3F\"/><text x=\"260\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(6 ; 24)</text><circle cx=\"350\" cy=\"115\" r=\"6\" fill=\"#E85D3F\"/><text x=\"350\" y=\"103\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(9 ; 29)</text><circle cx=\"440\" cy=\"80\" r=\"6\" fill=\"#E85D3F\"/><text x=\"440\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(12 ; 36)</text><circle cx=\"530\" cy=\"70\" r=\"6\" fill=\"#E85D3F\"/><text x=\"530\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(15 ; 38)</text>\n  <rect x=\"580\" y=\"60\" width=\"130\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proportionnalité</text><text x=\"645\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Points alignés</text><text x=\"645\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ET</text><text x=\"645\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">droite passant</text><text x=\"645\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par l’origine O</text><text x=\"645\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">(abscisse ; ordonnée)</text><text x=\"645\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">horizontal ; vertical</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Chaque colonne du tableau donne un point $(x\\,;\\,y)$ : $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$, $(15\\,;\\,38)$."
+        },
+        {
+          "num": 2,
+          "label": "On porte l’heure en abscisse et la température en ordonnée, avec une échelle sur chaque axe."
+        },
+        {
+          "num": 3,
+          "label": "Proportionnalité : points alignés sur une droite passant par l'origine $O$."
+        }
+      ]
+    }
+  ]
+}

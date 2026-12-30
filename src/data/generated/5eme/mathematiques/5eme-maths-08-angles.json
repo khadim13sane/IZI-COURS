@@ -1,0 +1,487 @@
+{
+  "id": "5eme-maths-08-angles",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Les angles",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Reconnaître deux angles adjacents, complémentaires, supplémentaires ou opposés par le sommet.",
+    "Identifier des angles alternes-internes et des angles correspondants.",
+    "Calculer des mesures d’angles lorsque deux droites coupées par une sécante sont parallèles.",
+    "Démontrer le parallélisme de deux droites à l’aide des angles."
+  ],
+  "prerequis": [
+    "Mesurer un angle au rapporteur.",
+    "Droites parallèles et perpendiculaires.",
+    "Opérations sur les nombres décimaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien mesure un angle droit ?",
+      "options": [
+        "$45°$",
+        "$90°$",
+        "$180°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un angle droit mesure 90 degrés."
+    },
+    {
+      "question": "Quel angle complète $60°$ pour faire un angle plat ?",
+      "options": [
+        "$30°$",
+        "$90°$",
+        "$120°$",
+        "$300°$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$180 - 60 = 120$."
+    },
+    {
+      "question": "Deux droites parallèles se coupent-elles ?",
+      "options": [
+        "Oui, en un point",
+        "Jamais",
+        "Parfois",
+        "Toujours en deux points"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par définition, elles ne se coupent pas."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Angles complémentaires, supplémentaires et opposés par le sommet",
+      "introduction": [
+        "Sur un plan de Thiès, deux avenues se croisent en un carrefour. Les angles qu'elles forment sont liés entre eux par des relations simples qu'on peut utiliser sans rapporteur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Angles complémentaires et supplémentaires",
+          "contenu": [
+            "Deux angles sont **complémentaires** lorsque la somme de leurs mesures vaut $90°$. Un angle de $35°$ et un angle de $55°$ sont complémentaires car $35 + 55 = 90$. Le complément d'un angle de $38°$ est $90 - 38 = 52°$. Deux angles sont **supplémentaires** lorsque la somme de leurs mesures vaut $180°$. Un angle de $115°$ et un angle de $65°$ le sont, car $115 + 65 = 180$ ; le supplément d'un angle de $112°$ est $68°$.",
+            "Deux angles qui ont le même sommet, un côté commun et qui sont situés de part et d'autre de ce côté sont dits **adjacents**. Deux angles adjacents dont les côtés non communs sont dans le prolongement l'un de l'autre sont supplémentaires : ils forment un angle plat. Complémentaires ou supplémentaires, les angles n'ont pas besoin d'être adjacents : seule la somme compte."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Angles opposés par le sommet",
+          "contenu": [
+            "Deux droites **sécantes** en un point $O$ forment quatre angles, deux à deux opposés par le sommet. Deux angles **opposés par le sommet** ont le même sommet et leurs côtés sont dans le prolongement l'un de l'autre. Ils ont **toujours la même mesure**.",
+            "Exemple : si l'un des angles mesure $47°$, son opposé par le sommet mesure aussi $47°$. Chacun des deux autres angles est supplémentaire de $47°$ : $180 - 47 = 133°$. Les quatre angles mesurent donc $47°$, $133°$, $47°$ et $133°$ ; leur somme vaut $360°$, soit un tour complet."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas complémentaires (somme $90°$) et supplémentaires (somme $180°$). Deux angles opposés par le sommet sont égaux, mais deux angles adjacents ne le sont pas en général. Enfin, des angles égaux ne sont pas forcément opposés par le sommet : il faut vérifier la position des côtés.",
+          "tableau": {
+            "titre": "Vocabulaire des angles",
+            "headers": [
+              "Nom",
+              "Condition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Complémentaires",
+                "Somme $90°$",
+                "$35° + 55°$"
+              ],
+              [
+                "Supplémentaires",
+                "Somme $180°$",
+                "$115° + 65°$"
+              ],
+              [
+                "Opposés par le sommet",
+                "Même mesure",
+                "$47°$ et $47°$"
+              ],
+              [
+                "Adjacents",
+                "Sommet et côté communs",
+                "Deux angles côte à côte"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-08-angles"
+      ]
+    },
+    {
+      "titre": "Deux droites et une sécante",
+      "introduction": [
+        "Deux rues parallèles d'un quartier de Dakar sont coupées par une même avenue. Cette situation fait apparaître huit angles, liés par des égalités remarquables quand les rues sont parallèles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Alternes-internes et correspondants",
+          "contenu": [
+            "Soient deux droites $(d_1)$ et $(d_2)$ coupées par une **sécante** $(\\Delta)$ en $A$ et en $B$. Deux angles sont **alternes-internes** s'ils sont de part et d'autre de la sécante et à l'intérieur de la bande délimitée par $(d_1)$ et $(d_2)$. Deux angles sont **correspondants** s'ils sont du même côté de la sécante, l'un à l'intérieur de la bande et l'autre à l'extérieur, situés à la même position par rapport à chacune des deux droites.",
+            "Sur la figure, les angles marqués $\\alpha$ en rouge sont alternes-internes : l'un est en dessous de $(d_1)$ à droite de la sécante, l'autre au-dessus de $(d_2)$ à gauche. L'angle rouge en $A$ et l'angle vert en $B$ sont correspondants : ils sont en dessous de leur droite et à droite de la sécante."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Cas des droites parallèles",
+          "contenu": [
+            "**Propriété** : si deux droites parallèles sont coupées par une sécante, alors les angles **alternes-internes** sont égaux et les angles **correspondants** sont égaux. Si un des huit angles mesure $70°$, trois autres mesurent $70°$ (opposé par le sommet, alterne-interne, correspondant) et les quatre autres mesurent $110°$, supplément de $70°$.",
+            "Exemple : $(d_1) \\parallel (d_2)$ et un angle formé par la sécante et $(d_1)$ mesure $62°$. L'angle correspondant en $B$ mesure $62°$ ; l'angle alterne-interne mesure aussi $62°$ ; l'angle adjacent à $62°$ le long de la sécante mesure $180 - 62 = 118°$. En résumé, une seule mesure suffit pour trouver les sept autres."
+          ],
+          "formules": [
+            "(d_1) \\parallel (d_2) \\Rightarrow \\text{alternes-internes égaux et correspondants égaux}"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Prouver que deux droites sont parallèles",
+      "introduction": [
+        "Dans les exercices, on ne peut pas se fier au dessin : il faut démontrer. Les angles fournissent un moyen très commode."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La réciproque",
+          "contenu": [
+            "**Propriété réciproque** : si deux droites coupées par une sécante forment des angles alternes-internes de même mesure, ou des angles correspondants de même mesure, alors ces deux droites sont **parallèles**. On n'a pas besoin de vérifier à l'équerre : il suffit de comparer deux angles.",
+            "Exemple : une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$. Les angles correspondants mesurent $62°$ et $62°$ : les rues sont parallèles. Si les angles mesuraient $62°$ et $59°$, on conclurait que les deux rues ne sont pas parallèles. Attention : les angles alternes-internes ne sont égaux que lorsque les droites sont parallèles."
+          ],
+          "methode": {
+            "titre": "Rédiger une démonstration de parallélisme",
+            "etapes": [
+              "Citer les deux angles et préciser leur position (alternes-internes ou correspondants).",
+              "Constater qu’ils ont la même mesure (en donnant les valeurs).",
+              "Énoncer la propriété utilisée.",
+              "Conclure : les droites sont parallèles."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un exemple rédigé",
+          "contenu": [
+            "Sur un plan de Thiès, une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$. On mesure : l'angle formé par $(\\Delta)$ et $(d_1)$ au carrefour $A$ vaut $65°$ ; l'angle correspondant formé par $(\\Delta)$ et $(d_2)$ au carrefour $B$ vaut $65°$. Rédaction : « Les angles marqués en $A$ et en $B$ sont des angles correspondants et ils ont la même mesure, $65°$. Or, si deux droites coupées par une sécante forment des angles correspondants égaux, alors elles sont parallèles. Donc $(d_1) \\parallel (d_2)$. »",
+            "Autre cas : un angle de $65°$ en $A$ et un angle de $115°$ en $B$ à la même position. Ils ne sont pas égaux, donc les rues ne sont pas parallèles. Mais $65 + 115 = 180$ : ces deux angles sont supplémentaires, ce qui ne suffit pas à prouver le parallélisme. Retiens : il faut que les angles soient égaux et bien placés."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calcul de tous les angles",
+              "enonce": "$(d_1) \\parallel (d_2)$ sont coupées par $(\\Delta)$. Un angle mesure $70°$. Quelles sont les mesures des huit angles ?",
+              "etapes": [
+                "Les angles égaux à $70°$ : l'angle de départ, son opposé par le sommet, son alterne-interne et son correspondant ; en tout, quatre angles de $70°$.",
+                "Les quatre autres sont supplémentaires de $70°$ : $180 - 70 = 110°$."
+              ],
+              "conclusion": "On obtient quatre angles de $70°$ et quatre angles de $110°$ ; en un carrefour, $70 + 110 + 70 + 110 = 360$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compléments et suppléments",
+      "enonce": "Donner le complément de $38°$ et le supplément de $112°$. Les angles $35°$ et $55°$ sont-ils complémentaires ? $115°$ et $75°$ sont-ils supplémentaires ?",
+      "corrige_etapes": [
+        "Complément de $38°$ : $90 - 38 = 52°$.",
+        "Supplément de $112°$ : $180 - 112 = 68°$.",
+        "$35 + 55 = 90$ : complémentaires. $115 + 75 = 190 \\neq 180$ : pas supplémentaires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Deux droites sécantes",
+      "enonce": "Deux droites sécantes forment un angle de $47°$. Donner les trois autres angles.",
+      "corrige_etapes": [
+        "L'angle opposé par le sommet mesure aussi $47°$.",
+        "Chacun des deux autres est supplémentaire de $47°$ : $180 - 47 = 133°$.",
+        "Les quatre angles mesurent $47°$, $133°$, $47°$ et $133°$, soit $360°$ au total."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les huit angles",
+      "enonce": "$(d_1) \\parallel (d_2)$ sont coupées par une sécante. Un angle mesure $70°$. Donner la mesure de son alterne-interne, de son correspondant et de son adjacent le long de la sécante.",
+      "corrige_etapes": [
+        "Son angle alterne-interne mesure $70°$ car $(d_1) \\parallel (d_2)$.",
+        "Son angle correspondant mesure aussi $70°$.",
+        "Son adjacent le long de la sécante est supplémentaire : $180 - 70 = 110°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Parallèles ou non ?",
+      "enonce": "Une sécante coupe $(d_1)$ et $(d_2)$. Deux angles alternes-internes mesurent $65°$ et $65°$. Dans un autre cas, deux angles correspondants mesurent $65°$ et $115°$. Que peut-on conclure ?",
+      "corrige_etapes": [
+        "Premier cas : angles alternes-internes de même mesure $65°$, donc $(d_1) \\parallel (d_2)$.",
+        "Deuxième cas : angles correspondants de mesures différentes, $65° \\neq 115°$.",
+        "Les droites ne sont donc pas parallèles : si elles l’étaient, les angles correspondants seraient égaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un carrefour à Thiès",
+      "enonce": "Deux avenues se coupent à Thiès en formant un angle de $32°$. Calculer les trois autres angles. Un triangle ABC a des angles de $48°$ et de $67°$ : quel est le troisième ?",
+      "corrige_etapes": [
+        "L'angle opposé par le sommet vaut $32°$ ; les deux autres valent $180 - 32 = 148°$.",
+        "Dans un triangle, la somme des angles est $180°$.",
+        "Troisième angle : $180 - (48 + 67) = 180 - 115 = 65°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Deux rues et une avenue",
+      "enonce": "Sur un plan de Thiès, une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$ en $A$ et $B$. On donne $(d_1) \\parallel (d_2)$ et l'angle correspondant formé en $A$ mesure $62°$. 1) Donner l'angle correspondant en $B$ et l'angle alterne-interne. 2) Calculer l'angle adjacent le long de la sécante. 3) Une troisième rue $(d_3)$ coupe $(\\Delta)$ en formant un angle correspondant de $59°$ : est-elle parallèle à $(d_1)$ ?",
+      "corrige_etapes": [
+        "1) Les droites étant parallèles, l'angle correspondant en $B$ mesure $62°$ et l'angle alterne-interne mesure aussi $62°$.",
+        "2) L'angle adjacent est supplémentaire : $180 - 62 = 118°$.",
+        "3) Les angles correspondants $62°$ et $59°$ ne sont pas égaux.",
+        "D'après la propriété réciproque, si $(d_3)$ était parallèle à $(d_1)$, ces angles seraient égaux. Donc $(d_3)$ n'est pas parallèle à $(d_1)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Deux angles complémentaires ont pour somme :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$360°$",
+        "$45°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complémentaires : 90 degrés."
+    },
+    {
+      "question": "Deux angles supplémentaires ont pour somme :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Supplémentaires : 180 degrés."
+    },
+    {
+      "question": "Le complément de $38°$ est :",
+      "options": [
+        "$52°$",
+        "$142°$",
+        "$62°$",
+        "$38°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$90 - 38 = 52$."
+    },
+    {
+      "question": "Deux angles opposés par le sommet ont :",
+      "options": [
+        "Des mesures supplémentaires",
+        "La même mesure",
+        "Une somme de $90°$",
+        "Des mesures quelconques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ils sont toujours égaux."
+    },
+    {
+      "question": "Deux droites sécantes forment $47°$. Un autre angle mesure :",
+      "options": [
+        "$47°$ ou $133°$",
+        "$90°$ seulement",
+        "$100°$",
+        "$43°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opposé : 47 ; adjacent : 133."
+    },
+    {
+      "question": "Si $(d_1) \\parallel (d_2)$, les angles alternes-internes sont :",
+      "options": [
+        "Égaux",
+        "Supplémentaires",
+        "Complémentaires",
+        "Nuls"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la propriété des parallèles."
+    },
+    {
+      "question": "Si $(d_1) \\parallel (d_2)$, les angles correspondants sont :",
+      "options": [
+        "Égaux",
+        "Supplémentaires",
+        "Complémentaires",
+        "Opposés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils ont la même mesure."
+    },
+    {
+      "question": "Des angles correspondants de $62°$ et $62°$ prouvent que les droites sont :",
+      "options": [
+        "Parallèles",
+        "Perpendiculaires",
+        "Sécantes obliques",
+        "Confondues obligatoirement"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la réciproque."
+    },
+    {
+      "question": "Des angles correspondants de $62°$ et $59°$ montrent que les droites :",
+      "options": [
+        "Sont parallèles",
+        "Ne sont pas parallèles",
+        "Sont perpendiculaires",
+        "Sont égales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les angles ne sont pas égaux."
+    },
+    {
+      "question": "Dans un triangle, la somme des angles vaut :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Propriété du triangle."
+    },
+    {
+      "question": "Si un des huit angles mesure $70°$, les angles supplémentaires mesurent :",
+      "options": [
+        "$110°$",
+        "$20°$",
+        "$70°$",
+        "$290°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$180 - 70 = 110$."
+    }
+  ],
+  "fiche_memo": [
+    "Complémentaires : somme $90°$ ; supplémentaires : somme $180°$.",
+    "Angles opposés par le sommet : toujours égaux.",
+    "Parallèles + sécante : alternes-internes égaux et correspondants égaux.",
+    "Réciproque : angles alternes-internes égaux (ou correspondants égaux) donc droites parallèles.",
+    "Une seule mesure suffit pour trouver les sept autres angles.",
+    "Démonstration : citer les angles, comparer leur mesure, énoncer la propriété, conclure."
+  ],
+  "lexique": [
+    {
+      "terme": "Angle complémentaire",
+      "definition": "Angle qui complète un autre pour faire 90 degrés."
+    },
+    {
+      "terme": "Angle supplémentaire",
+      "definition": "Angle qui complète un autre pour faire 180 degrés."
+    },
+    {
+      "terme": "Angles opposés par le sommet",
+      "definition": "Angles de même sommet dont les côtés sont dans le prolongement l’un de l’autre."
+    },
+    {
+      "terme": "Sécante",
+      "definition": "Droite qui coupe deux autres droites."
+    },
+    {
+      "terme": "Alternes-internes",
+      "definition": "Angles de part et d’autre de la sécante, entre les deux droites."
+    },
+    {
+      "terme": "Correspondants",
+      "definition": "Angles du même côté de la sécante, à la même position par rapport aux deux droites."
+    },
+    {
+      "terme": "Réciproque",
+      "definition": "Propriété obtenue en échangeant l’hypothèse et la conclusion."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quand deux angles sont-ils complémentaires ?",
+      "back": "Quand leur somme vaut $90°$."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quand sont-ils supplémentaires ?",
+      "back": "Quand leur somme vaut $180°$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Angles opposés par le sommet ?",
+      "back": "Ils sont égaux."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Parallèles et sécante ?",
+      "back": "Alternes-internes égaux ; correspondants égaux."
+    },
+    {
+      "tag": "Réciproque",
+      "front": "Comment prouver un parallélisme ?",
+      "back": "Montrer deux angles alternes-internes ou correspondants égaux."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Combien de mesures faut-il connaître ?",
+      "back": "Une seule suffit pour les huit angles."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Reconnaître des angles complémentaires, supplémentaires et opposés par le sommet, identifier les angles alternes-internes et correspondants, calculer des mesures d’angles et démontrer que deux droites sont parallèles.",
+  "schemas": [
+    {
+      "id": "5e-maths-08-angles",
+      "titre": "Deux parallèles et une sécante",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Deux droites parallèles d1 et d2 coupées par une sécante : angles alternes-internes et correspondants égaux ; angles complémentaires et supplémentaires\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"260\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux parallèles et une sécante</text>\n  <line x1=\"60\" y1=\"100\" x2=\"460\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"220\" x2=\"460\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"180\" y1=\"40\" x2=\"340\" y2=\"280\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <text x=\"40\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d1)</text><text x=\"40\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d2)</text><text x=\"350\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">(Δ)</text>\n  <text x=\"420\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">>></text><text x=\"420\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">>></text>\n  <circle cx=\"220\" cy=\"100\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"300\" cy=\"220\" r=\"4\" fill=\"#0F172A\"/><text x=\"204\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"318\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text>\n  <path d=\"M250 100 A30 30 0 0 1 236.6 125\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/><text x=\"262\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <path d=\"M270 220 A30 30 0 0 1 283.4 195\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/><text x=\"262\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <path d=\"M330 220 A30 30 0 0 1 316.6 245\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"3\"/><text x=\"342\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">α</text>\n  <rect x=\"500\" y=\"45\" width=\"200\" height=\"85\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"600\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Alternes-internes</text><text x=\"600\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">en rouge : égaux</text><text x=\"600\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">si d1 // d2</text>\n  <rect x=\"500\" y=\"140\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Correspondants</text><text x=\"600\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rouge et vert : égaux</text><text x=\"600\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">si d1 // d2</text>\n  <rect x=\"500\" y=\"220\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complémentaires : 90°</text><text x=\"600\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Supplémentaires : 180°</text><text x=\"600\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Opposés par le sommet : égaux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les deux angles rouges $\\alpha$ sont alternes-internes : égaux si $(d_1) \\parallel (d_2)$."
+        },
+        {
+          "num": 2,
+          "label": "L'angle rouge en $A$ et l'angle vert en $B$ sont correspondants : égaux si $(d_1) \\parallel (d_2)$."
+        },
+        {
+          "num": 3,
+          "label": "Complémentaires : somme $90°$ ; supplémentaires : somme $180°$ ; opposés par le sommet : égaux."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "id": "5eme-maths-09-parallelogrammes",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Les parallélogrammes",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Définir un parallélogramme et citer ses propriétés sur les côtés, les angles et les diagonales.",
+    "Utiliser ces propriétés pour calculer des longueurs et des mesures d’angles.",
+    "Démontrer qu’un quadrilatère est un parallélogramme en citant le bon critère.",
+    "Calculer le périmètre et l’aire d’un parallélogramme."
+  ],
+  "prerequis": [
+    "Droites parallèles et symétrie centrale.",
+    "Les angles : supplémentaires et alternes-internes.",
+    "Aire du rectangle et périmètre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de côtés a un quadrilatère ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un quadrilatère a quatre côtés."
+    },
+    {
+      "question": "Quelle est l'aire d'un rectangle de $8$ cm sur $4$ cm ?",
+      "options": [
+        "$12\\ \\text{cm}^2$",
+        "$24\\ \\text{cm}^2$",
+        "$32\\ \\text{cm}^2$",
+        "$64\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$8 \\times 4 = 32$."
+    },
+    {
+      "question": "Deux angles supplémentaires ont pour somme :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Supplémentaires : 180 degrés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Définition et propriétés du parallélogramme",
+      "introduction": [
+        "Sur le plan d'un quartier de Kaolack, de nombreuses parcelles ont quatre côtés dont les côtés opposés sont parallèles deux à deux. Ces parcelles ne sont ni des rectangles ni des carrés, mais elles ont des propriétés très régulières que l'on étudie dans ce chapitre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition",
+          "contenu": [
+            "Un **parallélogramme** est un quadrilatère dont les **côtés opposés sont parallèles deux à deux**. Si $ABCD$ est un parallélogramme, alors $(AB) \\parallel (DC)$ et $(AD) \\parallel (BC)$. Les sommets $A$, $B$, $C$, $D$ se suivent dans l'ordre autour de la figure : $A$ et $C$ sont deux sommets opposés, de même que $B$ et $D$. Le segment qui joint deux sommets opposés est une **diagonale** : $[AC]$ et $[BD]$.",
+            "Le rectangle, le losange et le carré sont des parallélogrammes particuliers, car leurs côtés opposés sont parallèles. Mais un parallélogramme quelconque n'a ni angle droit ni côtés tous égaux : il ressemble à un rectangle « penché ». Cette figure est l'image d'un côté par une symétrie centrale de centre $O$, ce qui explique toutes ses propriétés."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Propriétés des côtés et des angles",
+          "contenu": [
+            "**Côtés** : dans un parallélogramme, les côtés opposés ont la **même longueur**. Si $AB = 8$ cm et $AD = 5$ cm, alors $DC = 8$ cm et $BC = 5$ cm. **Angles** : les angles opposés ont la **même mesure** et deux angles consécutifs sont **supplémentaires**, c'est-à-dire de somme $180°$.",
+            "Exemple : dans un parallélogramme $ABCD$, l'angle $\\widehat{A}$ mesure $65°$. Son angle opposé $\\widehat{C}$ mesure aussi $65°$. L'angle consécutif $\\widehat{B}$ mesure $180 - 65 = 115°$ et son opposé $\\widehat{D}$ aussi. Les quatre angles font $65 + 115 + 65 + 115 = 360°$, ce qui est bien la somme des angles d'un quadrilatère. Une seule mesure d'angle suffit donc à connaître les quatre."
+          ],
+          "tableau": {
+            "titre": "Propriétés du parallélogramme",
+            "headers": [
+              "Éléments",
+              "Propriété",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Côtés opposés",
+                "Parallèles et de même longueur",
+                "$AB = DC = 8$ cm"
+              ],
+              [
+                "Angles opposés",
+                "Même mesure",
+                "$\\widehat{A} = \\widehat{C} = 65°$"
+              ],
+              [
+                "Angles consécutifs",
+                "Supplémentaires",
+                "$65° + 115° = 180°$"
+              ],
+              [
+                "Diagonales",
+                "Même milieu",
+                "$OA = OC$ et $OB = OD$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Propriété des diagonales",
+          "contenu": [
+            "Les deux diagonales d'un parallélogramme **se coupent en leur milieu**. Notons $O$ leur point d'intersection : $O$ est le milieu de $[AC]$ et le milieu de $[BD]$, donc $OA = OC$ et $OB = OD$. Le point $O$ est le **centre de symétrie** du parallélogramme : la symétrie de centre $O$ échange $A$ et $C$, $B$ et $D$.",
+            "Exemple : dans un parallélogramme $ABCD$ de centre $O$, on sait que $AC = 12$ cm et $BD = 7$ cm. Alors $OA = OC = 12 \\div 2 = 6$ cm et $OB = OD = 7 \\div 2 = 3{,}5$ cm. Attention : les diagonales d'un parallélogramme quelconque n'ont pas la même longueur et ne sont pas perpendiculaires ; elles se coupent seulement en leur milieu."
+          ],
+          "attention": "Méthode et pièges fréquents : dans un parallélogramme, les diagonales se coupent en leur milieu, mais elles ne sont pas égales et ne sont pas perpendiculaires (sauf cas particulier). Ne confonds pas côtés opposés (égaux) et côtés consécutifs (en général différents), ni angles opposés (égaux) et angles consécutifs (supplémentaires)."
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-09-parallelogramme"
+      ]
+    },
+    {
+      "titre": "Démontrer qu'un quadrilatère est un parallélogramme",
+      "introduction": [
+        "Dans un exercice, on ne peut pas se fier au dessin : il faut démontrer qu'un quadrilatère est un parallélogramme avant d'utiliser ses propriétés. Pour cela, on dispose de plusieurs critères."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les quatre critères",
+          "contenu": [
+            "Un quadrilatère $ABCD$ est un parallélogramme dans **chacun** des cas suivants : (1) ses côtés opposés sont parallèles deux à deux ; (2) ses diagonales ont le **même milieu** ; (3) ses côtés opposés ont la même longueur deux à deux ; (4) deux de ses côtés opposés sont à la fois **parallèles et de même longueur**.",
+            "Il suffit de vérifier **un seul** de ces critères. Le critère (2) est très pratique quand on connaît les milieux des diagonales ; le critère (4) demande seulement deux côtés. En revanche, avoir seulement deux côtés opposés égaux ne suffit pas : un trapèze isocèle a deux côtés opposés égaux sans être un parallélogramme."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Rédiger une démonstration",
+          "contenu": [
+            "Exemple : sur un plan de Dakar, on a un quadrilatère $ABCD$ dont les diagonales $[AC]$ et $[BD]$ se coupent en $O$ avec $OA = OC = 7$ m et $OB = OD = 5$ m. Rédaction : « $O$ est le milieu de $[AC]$ et le milieu de $[BD]$, donc les diagonales de $ABCD$ ont le même milieu. Or, si un quadrilatère a ses diagonales de même milieu, alors c'est un parallélogramme. Donc $ABCD$ est un parallélogramme. »",
+            "Autre cas : $AB = DC = 5$ cm et $(AB) \\parallel (DC)$. Deux côtés opposés sont parallèles et de même longueur : d'après le critère (4), $ABCD$ est un parallélogramme. Au contraire, si $AB = 5$, $BC = 3$, $CD = 5$ et $DA = 4$ cm, les côtés $BC$ et $DA$ sont différents : les côtés opposés ne sont pas égaux deux à deux, donc $ABCD$ n'est pas un parallélogramme."
+          ],
+          "methode": {
+            "titre": "Démontrer qu'un quadrilatère est un parallélogramme",
+            "etapes": [
+              "Repérer les données de l’énoncé : milieux, longueurs égales, droites parallèles.",
+              "Choisir le critère qui correspond à ces données.",
+              "Citer les données utilisées, puis énoncer la propriété.",
+              "Conclure : ABCD est un parallélogramme."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Périmètre et aire",
+      "introduction": [
+        "Pour clôturer ou vendre une parcelle en forme de parallélogramme, il faut en connaître le périmètre et l'aire. Le calcul est simple à condition d'identifier la bonne hauteur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le périmètre",
+          "contenu": [
+            "Comme les côtés opposés sont égaux, le **périmètre** d'un parallélogramme de côtés $a$ et $b$ vaut $P = 2 \\times (a + b)$. Pour $a = 8$ cm et $b = 5$ cm : $P = 2 \\times (8 + 5) = 2 \\times 13 = 26$ cm. Il suffit de connaître deux côtés consécutifs.",
+            "Exemple : un parallélogramme a pour côtés $40$ m et $25$ m. Son périmètre est $2 \\times (40 + 25) = 130$ m. Si le mètre de clôture coûte $1\\,500$ FCFA, la clôture revient à $130 \\times 1\\,500 = 195\\,000$ FCFA."
+          ],
+          "formules": [
+            "P = 2 \\times (a + b)"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "L'aire",
+          "contenu": [
+            "L'**aire** d'un parallélogramme est égale au produit d'un côté, appelé **base**, par la **hauteur** correspondante : $A = \\text{base} \\times \\text{hauteur}$. La hauteur est la distance entre la base et le côté opposé : elle se mesure perpendiculairement à la base, et non le long du côté penché. Pour une base de $8$ cm et une hauteur de $4{,}5$ cm : $A = 8 \\times 4{,}5 = 36\\ \\text{cm}^2$.",
+            "On peut choisir n'importe quel côté comme base, à condition de prendre la hauteur qui lui correspond. Pour la parcelle de $40$ m sur $25$ m, de hauteur $18$ m relative au côté de $40$ m, l'aire vaut $40 \\times 18 = 720\\ \\text{m}^2$. Relative au côté de $25$ m, la hauteur vaut $720 \\div 25 = 28{,}8$ m. L'aire est la même, quelle que soit la base choisie."
+          ],
+          "formules": [
+            "A = \\text{base} \\times \\text{hauteur}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Périmètre et aire d'une parcelle",
+              "enonce": "Une parcelle de Kaolack est un parallélogramme de côtés $40$ m et $25$ m. La hauteur relative au côté de $40$ m est $18$ m. Calculer son périmètre et son aire.",
+              "etapes": [
+                "Périmètre : $P = 2 \\times (40 + 25) = 130$ m.",
+                "Aire : $A = 40 \\times 18 = 720\\ \\text{m}^2$."
+              ],
+              "conclusion": "La parcelle a un périmètre de $130$ m et une aire de $720\\ \\text{m}^2$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Côtés et angles",
+      "enonce": "$ABCD$ est un parallélogramme avec $AB = 7$ cm, $BC = 4$ cm et $\\widehat{A} = 65°$. Donner $CD$, $AD$, les angles $\\widehat{B}$, $\\widehat{C}$, $\\widehat{D}$ et le périmètre.",
+      "corrige_etapes": [
+        "Côtés opposés égaux : $CD = AB = 7$ cm et $AD = BC = 4$ cm.",
+        "Angles : $\\widehat{C} = 65°$ (opposé de $A$), $\\widehat{B} = 180 - 65 = 115°$ et $\\widehat{D} = 115°$.",
+        "Périmètre : $2 \\times (7 + 4) = 22$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les diagonales",
+      "enonce": "$ABCD$ est un parallélogramme de centre $O$ avec $AC = 12$ cm et $OB = 3{,}5$ cm. Calculer $OA$, $OC$, $OD$ et $BD$.",
+      "corrige_etapes": [
+        "$O$ est le milieu de $[AC]$ : $OA = OC = 12 \\div 2 = 6$ cm.",
+        "$O$ est le milieu de $[BD]$ : $OD = OB = 3{,}5$ cm.",
+        "$BD = 2 \\times 3{,}5 = 7$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculs d'aires",
+      "enonce": "Calculer l'aire d'un parallélogramme de base $8$ cm et de hauteur $4{,}5$ cm, puis celle d'un parallélogramme de base $12$ m et de hauteur $7$ m.",
+      "corrige_etapes": [
+        "Premier : $A = 8 \\times 4{,}5 = 36\\ \\text{cm}^2$.",
+        "Second : $A = 12 \\times 7 = 84\\ \\text{m}^2$.",
+        "Dans les deux cas, on multiplie la base par la hauteur perpendiculaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une parcelle à Kaolack",
+      "enonce": "Une parcelle de Kaolack est un parallélogramme de côtés $40$ m et $25$ m ; la hauteur relative au côté de $40$ m est $18$ m. Calculer le périmètre, l'aire, le coût d'une clôture à $1\\,500$ FCFA le mètre, puis la hauteur relative au côté de $25$ m.",
+      "corrige_etapes": [
+        "Périmètre : $2 \\times (40 + 25) = 130$ m.",
+        "Aire : $40 \\times 18 = 720\\ \\text{m}^2$. Coût de la clôture : $130 \\times 1\\,500 = 195\\,000$ FCFA.",
+        "Hauteur relative au côté de $25$ m : $A = 25 \\times h$, donc $h = 720 \\div 25 = 28{,}8$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Est-ce un parallélogramme ?",
+      "enonce": "Dans chaque cas, dire si $ABCD$ est un parallélogramme en justifiant : a) $AB = DC = 5$ cm et $(AB) \\parallel (DC)$ ; b) $AB = 5$, $BC = 3$, $CD = 5$ et $DA = 4$ cm ; c) $AB = DC = 5$ cm et $AD = BC = 3$ cm.",
+      "corrige_etapes": [
+        "a) Deux côtés opposés parallèles et de même longueur : $ABCD$ est un parallélogramme.",
+        "b) $BC = 3 \\neq DA = 4$ : les côtés opposés ne sont pas égaux deux à deux, donc ce n'est pas un parallélogramme.",
+        "c) Les côtés opposés sont égaux deux à deux : $ABCD$ est un parallélogramme."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une parcelle à Dakar",
+      "enonce": "Sur le plan d'une parcelle de Dakar, les diagonales $[AC]$ et $[BD]$ se coupent en $O$ avec $OA = OC = 7$ m et $OB = OD = 5$ m. On donne aussi $AB = 8$ m et $BC = 6$ m. 1) Montrer que $ABCD$ est un parallélogramme. 2) Donner $CD$ et $AD$. 3) Calculer le périmètre. 4) La hauteur relative à $[AB]$ est $5$ m : calculer l'aire.",
+      "corrige_etapes": [
+        "1) $O$ est le milieu de $[AC]$ et de $[BD]$ : les diagonales ont le même milieu, donc $ABCD$ est un parallélogramme.",
+        "2) Côtés opposés égaux : $CD = AB = 8$ m et $AD = BC = 6$ m.",
+        "3) $P = 2 \\times (8 + 6) = 28$ m.",
+        "4) $A = 8 \\times 5 = 40\\ \\text{m}^2$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un parallélogramme est un quadrilatère dont les côtés opposés sont :",
+      "options": [
+        "Parallèles deux à deux",
+        "Perpendiculaires",
+        "Tous égaux",
+        "Toujours horizontaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la définition."
+    },
+    {
+      "question": "Dans un parallélogramme, les côtés opposés sont :",
+      "options": [
+        "De même longueur",
+        "De longueurs quelconques",
+        "Perpendiculaires",
+        "Toujours égaux à la diagonale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils ont la même longueur."
+    },
+    {
+      "question": "Dans un parallélogramme, les angles opposés sont :",
+      "options": [
+        "Égaux",
+        "Supplémentaires",
+        "Complémentaires",
+        "Droits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les angles opposés ont la même mesure."
+    },
+    {
+      "question": "Dans un parallélogramme, deux angles consécutifs sont :",
+      "options": [
+        "Supplémentaires",
+        "Égaux",
+        "Complémentaires",
+        "Nuls"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leur somme vaut 180 degrés."
+    },
+    {
+      "question": "Si $\\widehat{A} = 65°$ dans un parallélogramme $ABCD$, alors $\\widehat{B}$ vaut :",
+      "options": [
+        "$115°$",
+        "$65°$",
+        "$25°$",
+        "$295°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$180 - 65 = 115$."
+    },
+    {
+      "question": "Les diagonales d'un parallélogramme :",
+      "options": [
+        "Se coupent en leur milieu",
+        "Sont toujours égales",
+        "Sont toujours perpendiculaires",
+        "Sont parallèles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont le même milieu."
+    },
+    {
+      "question": "$AC = 12$ cm et $O$ est le milieu de $[AC]$ : $OA$ vaut :",
+      "options": [
+        "$6$ cm",
+        "$12$ cm",
+        "$24$ cm",
+        "$3$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$12 \\div 2 = 6$."
+    },
+    {
+      "question": "Le périmètre d'un parallélogramme de côtés $8$ cm et $5$ cm est :",
+      "options": [
+        "$26$ cm",
+        "$13$ cm",
+        "$40$ cm",
+        "$18$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times (8 + 5) = 26$."
+    },
+    {
+      "question": "L'aire d'un parallélogramme de base $8$ cm et de hauteur $4{,}5$ cm est :",
+      "options": [
+        "$36\\ \\text{cm}^2$",
+        "$12{,}5\\ \\text{cm}^2$",
+        "$26\\ \\text{cm}^2$",
+        "$18\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8 \\times 4{,}5 = 36$."
+    },
+    {
+      "question": "Pour démontrer que $ABCD$ est un parallélogramme, il suffit de montrer que :",
+      "options": [
+        "Ses diagonales ont le même milieu",
+        "Deux angles sont égaux",
+        "Une diagonale mesure 10 cm",
+        "Un côté mesure 5 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’un des quatre critères."
+    },
+    {
+      "question": "La hauteur d'un parallélogramme se mesure :",
+      "options": [
+        "Perpendiculairement à la base",
+        "Le long du côté penché",
+        "Le long de la diagonale",
+        "Parallèlement à la base"
+      ],
+      "correctIndex": 0,
+      "explanation": "La hauteur est perpendiculaire à la base."
+    }
+  ],
+  "fiche_memo": [
+    "Parallélogramme : côtés opposés parallèles deux à deux.",
+    "Côtés opposés de même longueur ; angles opposés égaux ; angles consécutifs supplémentaires.",
+    "Les diagonales se coupent en leur milieu, qui est le centre de symétrie.",
+    "Quatre critères : côtés opposés parallèles, diagonales de même milieu, côtés opposés égaux, deux côtés opposés parallèles et égaux.",
+    "Périmètre : $P = 2 \\times (a + b)$.",
+    "Aire : $A = \\text{base} \\times \\text{hauteur}$, la hauteur étant perpendiculaire à la base."
+  ],
+  "lexique": [
+    {
+      "terme": "Parallélogramme",
+      "definition": "Quadrilatère dont les côtés opposés sont parallèles deux à deux."
+    },
+    {
+      "terme": "Quadrilatère",
+      "definition": "Polygone qui a quatre côtés."
+    },
+    {
+      "terme": "Côtés opposés",
+      "definition": "Côtés qui n’ont aucun sommet commun."
+    },
+    {
+      "terme": "Angles consécutifs",
+      "definition": "Angles dont les sommets sont les extrémités d’un même côté."
+    },
+    {
+      "terme": "Diagonale",
+      "definition": "Segment qui joint deux sommets opposés."
+    },
+    {
+      "terme": "Base",
+      "definition": "Côté choisi pour calculer l’aire."
+    },
+    {
+      "terme": "Hauteur",
+      "definition": "Distance entre la base et le côté opposé, mesurée perpendiculairement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un parallélogramme ?",
+      "back": "Un quadrilatère dont les côtés opposés sont parallèles deux à deux."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dire des côtés opposés ?",
+      "back": "Ils sont parallèles et de même longueur."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dire des angles ?",
+      "back": "Opposés : égaux ; consécutifs : supplémentaires."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dire des diagonales ?",
+      "back": "Elles se coupent en leur milieu."
+    },
+    {
+      "tag": "Formule",
+      "front": "Périmètre ?",
+      "back": "$P = 2 \\times (a + b)$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Aire ?",
+      "back": "$A = \\text{base} \\times \\text{hauteur}$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Définir le parallélogramme, utiliser ses propriétés (côtés, angles, diagonales), démontrer qu’un quadrilatère en est un et calculer son périmètre et son aire.",
+  "schemas": [
+    {
+      "id": "5e-maths-09-parallelogramme",
+      "titre": "Le parallélogramme et ses propriétés",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallélogramme ABCD : côtés opposés parallèles et égaux, diagonales de même milieu O, hauteur h relative à la base AB\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"230\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le parallélogramme ABCD</text>\n  <polygon points=\"80,230 280,230 380,90 180,90\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"80\" y1=\"230\" x2=\"380\" y2=\"90\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"230\" x2=\"180\" y2=\"90\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"180\" y1=\"90\" x2=\"180\" y2=\"230\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M180 218 L192 218 L192 230\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <circle cx=\"230\" cy=\"160\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"246\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">O</text>\n  <text x=\"64\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"296\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"396\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"162\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">D</text>\n  <text x=\"125\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AB = a</text><text x=\"280\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">DC = a</text>\n  <text x=\"100\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AD = b</text><text x=\"366\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">BC = b</text>\n  <text x=\"166\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text>\n  <rect x=\"470\" y=\"40\" width=\"230\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"585\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les diagonales</text><text x=\"585\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">se coupent en leur milieu O</text><text x=\"585\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">OA = OC et OB = OD</text>\n  <rect x=\"470\" y=\"145\" width=\"230\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"585\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Côtés opposés</text><text x=\"585\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">parallèles et de même longueur</text><text x=\"585\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Angles opposés égaux</text>\n  <rect x=\"470\" y=\"240\" width=\"230\" height=\"72\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"585\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aire A = a × h</text><text x=\"585\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Périmètre P = 2 × (a + b)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les diagonales $[AC]$ (rouge) et $[BD]$ (bleu) se coupent en leur milieu $O$."
+        },
+        {
+          "num": 2,
+          "label": "Les côtés opposés sont parallèles et égaux : $AB = DC = a$ et $AD = BC = b$."
+        },
+        {
+          "num": 3,
+          "label": "La hauteur $h$ (en vert) est perpendiculaire à la base : $A = a \\times h$."
+        }
+      ]
+    }
+  ]
+}

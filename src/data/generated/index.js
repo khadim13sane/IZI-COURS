@@ -96529,6 +96529,5937 @@ export const GENERATED_CHAPTERS_RAW = [
     "resume_court": "Étude des séismes, de leur enregistrement par sismographe et de leur apport dans la compréhension de la structure interne du globe."
   },
   {
+    "id": "5eme-maths-01-puissances",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Puissances dans D",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Écrire un produit de facteurs égaux sous la forme d'une puissance $a^n$.",
+      "Calculer la puissance d'un nombre décimal positif, y compris pour $n = 0$ et $n = 1$.",
+      "Appliquer les règles : produit de puissances de même base, puissance d’un produit, puissance d’une puissance.",
+      "Respecter les priorités opératoires dans un calcul comportant des puissances."
+    ],
+    "prerequis": [
+      "Multiplication des nombres décimaux positifs.",
+      "Priorités opératoires : parenthèses, multiplications, additions.",
+      "Aire d’un carré et volume d’un cube."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien vaut $3 \\times 3 \\times 3$ ?",
+        "options": [
+          "$9$",
+          "$27$",
+          "$6$",
+          "$81$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3 \\times 3 = 9$ puis $9 \\times 3 = 27$."
+      },
+      {
+        "question": "Combien vaut $0{,}5 \\times 0{,}5$ ?",
+        "options": [
+          "$1$",
+          "$0{,}25$",
+          "$0{,}1$",
+          "$2{,}5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$5 \\times 5 = 25$ et il y a deux chiffres après la virgule : $0{,}25$."
+      },
+      {
+        "question": "Dans $2 + 3 \\times 4$, quelle opération fait-on en premier ?",
+        "options": [
+          "L’addition",
+          "La multiplication",
+          "On choisit",
+          "La soustraction"
+        ],
+        "correctIndex": 1,
+        "explanation": "La multiplication est prioritaire : $2 + 12 = 14$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition et vocabulaire d’une puissance",
+        "introduction": [
+          "Dans une coopérative scolaire de Thiès, le nombre de cahiers en réserve double chaque mois pendant 4 mois, en partant de 1 cahier. On obtient $2 \\times 2 \\times 2 \\times 2 = 16$ cahiers. Pour écrire plus court un produit de facteurs tous égaux, on utilise les puissances."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La notation a puissance n",
+            "contenu": [
+              "Soit $a$ un nombre décimal positif et $n$ un entier naturel supérieur ou égal à $2$. Le produit de $n$ facteurs égaux à $a$ se note $a^n$ (on lit « $a$ exposant $n$ » ou « $a$ puissance $n$ ») : $a^n = a \\times a \\times \\cdots \\times a$. Le nombre $a$ s'appelle la **base** et le nombre $n$ l'**exposant**. L'exposant indique combien de fois on écrit la base dans le produit.",
+              "Par exemple, $2^4 = 2 \\times 2 \\times 2 \\times 2 = 16$ : la base est $2$, l'exposant est $4$ et le résultat, $16$, est la valeur de la puissance. De même, $1{,}5^2 = 1{,}5 \\times 1{,}5 = 2{,}25$ et $0{,}3^3 = 0{,}3 \\times 0{,}3 \\times 0{,}3 = 0{,}027$. Quand la base est un décimal ou une fraction, on peut la mettre entre parenthèses pour éviter toute confusion, par exemple $(0{,}3)^3$.",
+              "Les exposants $2$ et $3$ ont des noms particuliers. $a^2$ se lit « $a$ au carré » : c'est l'aire d'un carré de côté $a$. $a^3$ se lit « $a$ au cube » : c'est le volume d'un cube d'arête $a$. Un réservoir cubique d'arête $1{,}2$ m, dans un jardin maraîcher de Saint-Louis, a un volume $V = 1{,}2^3 = 1{,}2 \\times 1{,}2 \\times 1{,}2 = 1{,}728$ m³."
+            ],
+            "formules": [
+              "a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ facteurs}}"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Cas particuliers et puissances de 10",
+            "contenu": [
+              "Par convention, $a^1 = a$ : un seul facteur, c'est le nombre lui-même. Et si $a \\neq 0$, on pose $a^0 = 1$. Cette convention n'est pas un calcul, c'est un accord qui permet aux règles de calcul de rester valables pour tous les exposants. Ainsi $7^1 = 7$, $2{,}5^0 = 1$ et $10^0 = 1$.",
+              "Les **puissances de 10** sont très utiles. Pour tout entier naturel $n$ non nul, $10^n$ s'écrit avec le chiffre $1$ suivi de $n$ zéros. Ainsi $10^2 = 100$, $10^3 = 1\\,000$ et $10^6 = 1\\,000\\,000$. Le nombre de zéros est égal à l'exposant. Elles permettent d'écrire vite les grands nombres : la distance Dakar - Saint-Louis, environ $260$ km, vaut $260\\,000$ m, soit $2{,}6 \\times 10^5$ m.",
+              "Pour calculer la puissance d'un décimal inférieur à $1$, on compte les décimales : $0{,}1^2 = 0{,}01$ et $0{,}2^3 = 0{,}008$. Chaque fois qu'on multiplie, on ajoute les chiffres après la virgule, puis on place la virgule à la fin."
+            ],
+            "attention": "Méthode et pièges fréquents : $2^3$ ne vaut pas $2 \\times 3 = 6$ mais $2 \\times 2 \\times 2 = 8$. De même $0{,}5^2 = 0{,}25$ et non $1$. Attention enfin à $10^0$ : il vaut $1$ et non $0$. Avant de conclure, vérifie le résultat avec un ordre de grandeur : $2^5$ doit être bien plus grand que $2 \\times 5$.",
+            "tableau": {
+              "titre": "Quelques puissances usuelles",
+              "headers": [
+                "Écriture",
+                "Signification",
+                "Valeur"
+              ],
+              "rows": [
+                [
+                  "$10^0$",
+                  "Convention",
+                  "$1$"
+                ],
+                [
+                  "$10^1$",
+                  "$10$",
+                  "$10$"
+                ],
+                [
+                  "$10^2$",
+                  "$10 \\times 10$",
+                  "$100$"
+                ],
+                [
+                  "$10^4$",
+                  "$10 \\times 10 \\times 10 \\times 10$",
+                  "$10\\,000$"
+                ],
+                [
+                  "$0{,}3^2$",
+                  "$0{,}3 \\times 0{,}3$",
+                  "$0{,}09$"
+                ],
+                [
+                  "$2^5$",
+                  "$2 \\times 2 \\times 2 \\times 2 \\times 2$",
+                  "$32$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-01-puissances"
+        ]
+      },
+      {
+        "titre": "Les règles de calcul sur les puissances",
+        "introduction": [
+          "Calculer $2^3 \\times 2^4$ en développant demande sept multiplications. Les règles de calcul permettent d'aller beaucoup plus vite, à condition de bien reconnaître la situation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Produit de deux puissances de même base",
+            "contenu": [
+              "Pour deux puissances de la **même base** $a$, on garde la base et on **additionne** les exposants : $a^m \\times a^n = a^{m+n}$. La raison est simple : $2^3 \\times 2^4 = (2 \\times 2 \\times 2) \\times (2 \\times 2 \\times 2 \\times 2)$, soit $7$ facteurs égaux à $2$, donc $2^7 = 128$.",
+              "Cette règle ne marche que si les bases sont identiques. On ne peut pas écrire $2^3 \\times 3^4$ avec une seule puissance : les bases $2$ et $3$ sont différentes. Quand l'une des puissances n'a pas d'exposant visible, on utilise $a = a^1$ : $5 \\times 5^2 = 5^1 \\times 5^2 = 5^3 = 125$."
+            ],
+            "formules": [
+              "a^m \\times a^n = a^{m+n}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Puissance d’un produit et puissance d’une puissance",
+            "contenu": [
+              "Quand on élève un **produit** à une puissance, on élève chaque facteur : $(a \\times b)^n = a^n \\times b^n$. Par exemple $(2 \\times 5)^3 = 10^3 = 1\\,000$ et aussi $2^3 \\times 5^3 = 8 \\times 125 = 1\\,000$. Cette règle sert à calculer de tête : $4^2 \\times 25^2 = (4 \\times 25)^2 = 100^2 = 10\\,000$.",
+              "Quand on élève une **puissance** à une puissance, on garde la base et on **multiplie** les exposants : $(a^m)^n = a^{m \\times n}$. Par exemple $(3^2)^4 = 3^8 = 6\\,561$, car $3^2 = 9$ puis $9^4 = 6\\,561$. Pour ne pas se tromper : une somme d'exposants pour un produit de puissances, un produit d'exposants pour une puissance de puissance."
+            ],
+            "formules": [
+              "(a \\times b)^n = a^n \\times b^n",
+              "(a^m)^n = a^{m \\times n}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire avec une seule puissance",
+                "enonce": "Écrire sous la forme $a^n$ puis calculer : $A = 2^3 \\times 2^4$ ; $B = (3^2)^2$ ; $C = 5^3 \\times 2^3$.",
+                "etapes": [
+                  "$A$ : même base $2$, on additionne les exposants : $A = 2^{3+4} = 2^7 = 128$.",
+                  "$B$ : puissance de puissance, on multiplie : $B = 3^{2 \\times 2} = 3^4 = 81$.",
+                  "$C$ : même exposant, on regroupe les bases : $C = (5 \\times 2)^3 = 10^3 = 1\\,000$."
+                ],
+                "conclusion": "$A = 128$, $B = 81$ et $C = 1\\,000$."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Priorités opératoires",
+            "contenu": [
+              "Dans un calcul sans parenthèses, on effectue dans l'ordre : d'abord les **puissances**, puis les multiplications et divisions de gauche à droite, enfin les additions et soustractions. Les parenthèses passent avant tout. Ainsi $3 + 2 \\times 5^2 = 3 + 2 \\times 25 = 3 + 50 = 53$, alors que $(3 + 2) \\times 5^2 = 5 \\times 25 = 125$.",
+              "L'exposant ne porte que sur le nombre qui est juste devant lui. Dans $2 \\times 3^2$, seul le $3$ est élevé au carré : $2 \\times 9 = 18$ et non $6^2 = 36$. Pour élever un produit, il faut des parenthèses : $(2 \\times 3)^2 = 36$."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Puissances de 10 et problèmes",
+        "introduction": [
+          "Les puissances servent à traiter des situations qui se répètent : doublement, triplement, propagation d'une information, volumes de cubes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un problème de propagation",
+            "contenu": [
+              "Un élève de Thiès apprend la date de la composition. Il la dit à $3$ camarades, qui la disent chacun à $3$ autres, et ainsi de suite. Au premier tour, $3$ personnes l'apprennent ; au deuxième, $3 \\times 3 = 3^2 = 9$ ; au troisième, $3^3 = 27$ ; au quatrième, $3^4 = 81$. Le nombre de nouvelles personnes informées à chaque tour est une puissance de $3$, dont l'exposant est le numéro du tour.",
+              "Le total des personnes informées après quatre tours, l'élève de départ compris, est $1 + 3 + 9 + 27 + 81 = 121$. Les puissances croissent très vite : au dixième tour, $3^{10} = 59\\,049$ personnes seraient concernées, ce qui est plus que la population d'une grande ville comme Kaolack."
+            ],
+            "methode": {
+              "titre": "Résoudre un problème avec des puissances",
+              "etapes": [
+                "Repérer ce qui se répète et combien de fois.",
+                "Écrire le produit de facteurs égaux puis la puissance $a^n$.",
+                "Calculer en respectant les priorités opératoires.",
+                "Vérifier l’ordre de grandeur et rédiger la phrase réponse avec l’unité."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Aire, volume et unités",
+            "contenu": [
+              "Pour un carré de côté $a$, l'aire est $a^2$ ; pour un cube d'arête $a$, le volume est $a^3$. Si l'arête passe de $1$ m à $2$ m, le côté double mais l'aire est multipliée par $2^2 = 4$ et le volume par $2^3 = 8$. Cette idée explique qu'un grand réservoir contienne bien plus d'eau que deux petits.",
+              "Pour les unités, $1\\ \\text{m}^3 = 1\\,000$ litres. Un réservoir cubique d'arête $0{,}8$ m a un volume de $0{,}8^3 = 0{,}512$ m³, soit $512$ litres. Un maraîcher de Saint-Louis qui arrose avec $16$ litres par jour vide ce réservoir en $512 \\div 16 = 32$ jours."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Écrire sous forme de puissance",
+        "enonce": "Écrire sous la forme $a^n$ : $A = 7 \\times 7 \\times 7 \\times 7 \\times 7$ ; $B = 0{,}4 \\times 0{,}4 \\times 0{,}4$ ; $C = 10 \\times 10 \\times 10 \\times 10 \\times 10 \\times 10$.",
+        "corrige_etapes": [
+          "$A$ a $5$ facteurs égaux à $7$ : $A = 7^5$.",
+          "$B$ a $3$ facteurs égaux à $0{,}4$ : $B = 0{,}4^3$.",
+          "$C$ a $6$ facteurs égaux à $10$ : $C = 10^6 = 1\\,000\\,000$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer des puissances",
+        "enonce": "Calculer : $5^3$ ; $0{,}3^2$ ; $1{,}5^2$ ; $2^5$ ; $9^1$ ; $4{,}2^0$.",
+        "corrige_etapes": [
+          "$5^3 = 5 \\times 5 \\times 5 = 125$ ; $0{,}3^2 = 0{,}09$ ; $1{,}5^2 = 2{,}25$.",
+          "$2^5 = 2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$.",
+          "$9^1 = 9$ car un seul facteur, et $4{,}2^0 = 1$ car toute puissance d'exposant $0$ d'un nombre non nul vaut $1$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Appliquer les règles",
+        "enonce": "Écrire avec une seule puissance puis calculer : $A = 2^2 \\times 2^5$ ; $B = (2^3)^2$ ; $C = (4 \\times 3)^2$ écrit comme $4^2 \\times 3^2$.",
+        "corrige_etapes": [
+          "$A = 2^{2+5} = 2^7 = 128$ car on additionne les exposants.",
+          "$B = 2^{3 \\times 2} = 2^6 = 64$ car on multiplie les exposants.",
+          "$C = (4 \\times 3)^2 = 12^2 = 144$ et $4^2 \\times 3^2 = 16 \\times 9 = 144$ : les deux écritures donnent le même résultat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Priorités opératoires",
+        "enonce": "Calculer : $A = 3 + 2 \\times 5^2$ ; $B = (3 + 2) \\times 5^2$ ; $C = 2^3 + 3^2 \\times 2$ ; $D = 100 - 4^3 \\div 2$.",
+        "corrige_etapes": [
+          "$A = 3 + 2 \\times 25 = 3 + 50 = 53$ : la puissance, puis le produit, puis la somme.",
+          "$B = 5 \\times 25 = 125$ : les parenthèses d'abord.",
+          "$C = 8 + 9 \\times 2 = 8 + 18 = 26$.",
+          "$D = 100 - 64 \\div 2 = 100 - 32 = 68$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le bouche-à-oreille à Thiès",
+        "enonce": "Un élève annonce une nouvelle à $3$ camarades ; chacun la répète à $3$ autres qui l'ignorent, et ainsi de suite. 1) Combien de personnes l'apprennent au tour $4$ ? 2) Combien de personnes sont informées en tout après $4$ tours, l'élève de départ compris ?",
+        "corrige_etapes": [
+          "1) Au tour $n$, $3^n$ personnes apprennent la nouvelle. Au tour $4$ : $3^4 = 3 \\times 3 \\times 3 \\times 3 = 81$.",
+          "2) Tour 1 : $3$ ; tour 2 : $3^2 = 9$ ; tour 3 : $3^3 = 27$ ; tour 4 : $81$.",
+          "Total : $1 + 3 + 9 + 27 + 81 = 121$ personnes informées en tout."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le réservoir du maraîcher",
+        "enonce": "Un maraîcher de Saint-Louis possède un réservoir cubique d'arête $0{,}8$ m. 1) Écrire son volume sous forme de puissance puis le calculer en m³. 2) Convertir en litres ($1\\ \\text{m}^3 = 1\\,000$ L). 3) Il utilise $16$ L par jour : combien de jours dure l'eau ? 4) Calculer $2^4 \\times 2^3$ et $(5 \\times 2)^3$.",
+        "corrige_etapes": [
+          "1) $V = 0{,}8^3 = 0{,}8 \\times 0{,}8 \\times 0{,}8 = 0{,}512$ m³.",
+          "2) $0{,}512 \\times 1\\,000 = 512$ litres.",
+          "3) $512 \\div 16 = 32$ : l'eau dure $32$ jours.",
+          "4) $2^4 \\times 2^3 = 2^7 = 128$ et $(5 \\times 2)^3 = 10^3 = 1\\,000$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que vaut $2^3$ ?",
+        "options": [
+          "$6$",
+          "$8$",
+          "$9$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2 \\times 2 \\times 2 = 8$."
+      },
+      {
+        "question": "Dans $5^4$, comment s'appelle $4$ ?",
+        "options": [
+          "La base",
+          "L’exposant",
+          "Le produit",
+          "Le facteur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le nombre en haut à droite est l’exposant."
+      },
+      {
+        "question": "Que vaut $7^0$ ?",
+        "options": [
+          "$0$",
+          "$7$",
+          "$1$",
+          "Impossible"
+        ],
+        "correctIndex": 2,
+        "explanation": "Par convention, $a^0 = 1$ pour $a \\neq 0$."
+      },
+      {
+        "question": "Que vaut $10^5$ ?",
+        "options": [
+          "$50$",
+          "$100\\,000$",
+          "$10\\,000$",
+          "$1\\,000\\,000$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le chiffre 1 suivi de 5 zéros."
+      },
+      {
+        "question": "Que vaut $0{,}2^2$ ?",
+        "options": [
+          "$0{,}4$",
+          "$0{,}04$",
+          "$0{,}2$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$0{,}2 \\times 0{,}2 = 0{,}04$."
+      },
+      {
+        "question": "$3^2 \\times 3^4$ s'écrit :",
+        "options": [
+          "$3^6$",
+          "$3^8$",
+          "$9^6$",
+          "$6^6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On additionne les exposants : 2 + 4 = 6."
+      },
+      {
+        "question": "$(2^3)^2$ s'écrit :",
+        "options": [
+          "$2^5$",
+          "$2^6$",
+          "$2^9$",
+          "$4^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On multiplie les exposants : 3 × 2 = 6."
+      },
+      {
+        "question": "$(2 \\times 5)^2$ est égal à :",
+        "options": [
+          "$2^2 \\times 5^2$",
+          "$2 \\times 5^2$",
+          "$2^2 + 5^2$",
+          "$10$"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’exposant se distribue sur chaque facteur."
+      },
+      {
+        "question": "Que vaut $3 + 2 \\times 4^2$ ?",
+        "options": [
+          "$80$",
+          "$35$",
+          "$22$",
+          "$40$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4^2 = 16$, $2 \\times 16 = 32$, $3 + 32 = 35$."
+      },
+      {
+        "question": "Le volume d'un cube d'arête $3$ cm est :",
+        "options": [
+          "$9$ cm³",
+          "$27$ cm³",
+          "$6$ cm³",
+          "$81$ cm³"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3^3 = 27$ cm³."
+      },
+      {
+        "question": "Quelle écriture est correcte pour $2 \\times 2 \\times 2 \\times 2 \\times 2$ ?",
+        "options": [
+          "$2 \\times 5$",
+          "$5^2$",
+          "$2^5$",
+          "$10$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cinq facteurs égaux à 2 : 2 puissance 5."
+      }
+    ],
+    "fiche_memo": [
+      "$a^n$ : produit de $n$ facteurs égaux à $a$ ; $a$ est la base, $n$ l'exposant.",
+      "$a^1 = a$ et $a^0 = 1$ pour $a \\neq 0$ ; $10^n$ = 1 suivi de $n$ zéros.",
+      "Même base : $a^m \\times a^n = a^{m+n}$ (on additionne les exposants).",
+      "Puissance d'un produit : $(a \\times b)^n = a^n \\times b^n$.",
+      "Puissance de puissance : $(a^m)^n = a^{m \\times n}$ (on multiplie les exposants).",
+      "Priorités : parenthèses, puissances, multiplications et divisions, additions et soustractions."
+    ],
+    "lexique": [
+      {
+        "terme": "Puissance",
+        "definition": "Produit de plusieurs facteurs égaux, noté $a^n$."
+      },
+      {
+        "terme": "Base",
+        "definition": "Nombre que l’on multiplie par lui-même."
+      },
+      {
+        "terme": "Exposant",
+        "definition": "Nombre de facteurs égaux dans la puissance."
+      },
+      {
+        "terme": "Carré",
+        "definition": "Puissance d'exposant $2$ : aire d'un carré de côté $a$."
+      },
+      {
+        "terme": "Cube",
+        "definition": "Puissance d'exposant $3$ : volume d'un cube d'arête $a$."
+      },
+      {
+        "terme": "Puissance de 10",
+        "definition": "Nombre $10^n$, égal à $1$ suivi de $n$ zéros."
+      },
+      {
+        "terme": "Priorité opératoire",
+        "definition": "Ordre dans lequel on effectue les opérations d’un calcul."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie $a^n$ ?",
+        "back": "Le produit de $n$ facteurs égaux à $a$."
+      },
+      {
+        "tag": "Cas particulier",
+        "front": "Que valent $a^1$ et $a^0$ ?",
+        "back": "$a^1 = a$ et $a^0 = 1$ (pour $a \\neq 0$)."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment calculer $a^m \\times a^n$ ?",
+        "back": "$a^{m+n}$ : on additionne les exposants."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment calculer $(a^m)^n$ ?",
+        "back": "$a^{m \\times n}$ : on multiplie les exposants."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment calculer $(a \\times b)^n$ ?",
+        "back": "$a^n \\times b^n$ : on distribue l'exposant."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel est l’ordre des priorités ?",
+        "back": "Parenthèses, puissances, multiplications et divisions, additions et soustractions."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Écrire un produit de facteurs égaux sous forme de puissance, calculer la puissance d’un nombre décimal positif, utiliser les trois règles de calcul et respecter les priorités opératoires.",
+    "schemas": [
+      {
+        "id": "5e-maths-01-puissances",
+        "titre": "Puissances : vocabulaire et règles de calcul",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’une puissance a puissance n avec base et exposant, et des trois règles de calcul sur les puissances\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une puissance : une écriture abrégée</text>\n  <rect x=\"40\" y=\"45\" width=\"300\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"150\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"44\" font-weight=\"700\" fill=\"#0F172A\">2</text><text x=\"190\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#E85D3F\">4</text>\n  <text x=\"150\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">base</text><text x=\"248\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">exposant</text>\n  <text x=\"260\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">= 2 × 2 × 2 × 2</text><text x=\"260\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">= 16</text>\n  <rect x=\"370\" y=\"45\" width=\"310\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cas particuliers</text>\n  <text x=\"525\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">a¹ = a</text><text x=\"525\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">a⁰ = 1 (si a ≠ 0)</text><text x=\"525\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">10ⁿ = 1 suivi de n zéros</text>\n  <rect x=\"20\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Même base</text><text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">aᵐ × aⁿ = aᵐ⁺ⁿ</text><text x=\"130\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">2³ × 2⁴ = 2⁷</text><text x=\"130\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">on additionne</text>\n  <rect x=\"250\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Produit élevé</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">(a × b)ⁿ = aⁿ × bⁿ</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(2 × 5)³ = 2³ × 5³</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">on distribue</text>\n  <rect x=\"480\" y=\"180\" width=\"220\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissance de puissance</text><text x=\"590\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">(aᵐ)ⁿ = aᵐ×ⁿ</text><text x=\"590\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(3²)⁴ = 3⁸</text><text x=\"590\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">on multiplie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans $2^4$, la base est $2$ et l'exposant est $4$ : $2^4 = 16$."
+          },
+          {
+            "num": 2,
+            "label": "Même base : on additionne les exposants ; puissance d’une puissance : on les multiplie."
+          },
+          {
+            "num": 3,
+            "label": "Un produit élevé à une puissance se distribue : $(a \\times b)^n = a^n \\times b^n$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-02-multiples-diviseurs",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Multiples et diviseurs",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Effectuer une division euclidienne et écrire l'égalité $a = b \\times q + r$ avec $r < b$.",
+      "Reconnaître un nombre premier et décomposer un entier en produit de facteurs premiers.",
+      "Déterminer le PGCD et le PPCM de deux entiers naturels.",
+      "Résoudre des problèmes de partage équitable et de périodicité."
+    ],
+    "prerequis": [
+      "Tables de multiplication et division posée.",
+      "Critères de divisibilité par 2, 5 et 10.",
+      "Les puissances d'un nombre (chapitre 1)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le reste de la division de $17$ par $5$ ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$1$",
+          "$4$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$17 = 5 \\times 3 + 2$."
+      },
+      {
+        "question": "Lequel de ces nombres est un multiple de $6$ ?",
+        "options": [
+          "$16$",
+          "$24$",
+          "$20$",
+          "$14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$24 = 6 \\times 4$."
+      },
+      {
+        "question": "Combien le nombre $12$ a-t-il de diviseurs ?",
+        "options": [
+          "$3$",
+          "$4$",
+          "$6$",
+          "$12$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$1$, $2$, $3$, $4$, $6$ et $12$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Division euclidienne, multiples et diviseurs",
+        "introduction": [
+          "Un grossiste de Kaolack veut ranger $157$ cahiers en paquets de $12$. Combien de paquets complets obtient-il, et combien de cahiers restent-ils ? C'est le problème que résout la division euclidienne."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La division euclidienne",
+            "contenu": [
+              "Dans l'ensemble $\\mathbb{N}$ des entiers naturels, effectuer la **division euclidienne** de $a$ (le dividende) par $b$ (le diviseur, non nul), c'est trouver le **quotient** $q$ et le **reste** $r$ tels que $a = b \\times q + r$ avec $0 \\le r < b$. Le reste est toujours strictement plus petit que le diviseur.",
+              "Pour $157$ cahiers en paquets de $12$ : $12 \\times 13 = 156$ et $157 - 156 = 1$. On écrit $157 = 12 \\times 13 + 1$ : on obtient $13$ paquets complets et il reste $1$ cahier. Pour trouver le quotient, on cherche le plus grand multiple de $b$ qui ne dépasse pas $a$ ; le reste est la différence. Si tu trouves un reste supérieur ou égal à $b$, le quotient est trop petit."
+            ],
+            "formules": [
+              "a = b \\times q + r \\quad \\text{avec} \\quad 0 \\le r < b"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Multiples et diviseurs",
+            "contenu": [
+              "Quand le reste est nul, $a = b \\times q$ : on dit que $a$ est un **multiple** de $b$ et que $b$ est un **diviseur** de $a$. Ainsi $24 = 6 \\times 4$ : $24$ est un multiple de $6$ et de $4$, et $6$ et $4$ sont des diviseurs de $24$. Tout entier est multiple de $1$ et de lui-même ; $0$ est multiple de tous les entiers.",
+              "Pour trouver tous les diviseurs d'un entier, on cherche les produits qui donnent ce nombre : $36 = 1 \\times 36 = 2 \\times 18 = 3 \\times 12 = 4 \\times 9 = 6 \\times 6$. Les diviseurs de $36$ sont $1$, $2$, $3$, $4$, $6$, $9$, $12$, $18$ et $36$. Les multiples de $6$ sont $0$, $6$, $12$, $18$, $24$, et ainsi de suite sans fin, alors qu'un entier n'a qu'un nombre fini de diviseurs."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Critères de divisibilité",
+            "contenu": [
+              "Pour savoir vite si un entier est divisible par un autre, on utilise des **critères**. Un entier est divisible par $2$ s'il se termine par $0$, $2$, $4$, $6$ ou $8$ ; par $5$ s'il se termine par $0$ ou $5$ ; par $10$ s'il se termine par $0$. Il est divisible par $3$ si la **somme de ses chiffres** est divisible par $3$, et par $9$ si cette somme est divisible par $9$.",
+              "Exemple : $462$ a pour somme des chiffres $4 + 6 + 2 = 12$. Comme $12$ est divisible par $3$ mais pas par $9$, $462$ est divisible par $3$ mais pas par $9$. Il est aussi divisible par $2$. Un nombre divisible par $9$ l'est toujours par $3$, mais la réciproque est fausse."
+            ],
+            "attention": "Méthode et pièges fréquents : dans $a = b \\times q + r$, le reste doit être strictement inférieur à $b$. Ne confonds pas multiple et diviseur : $24$ est un multiple de $6$, mais $6$ est un diviseur de $24$. Enfin, le critère de $3$ porte sur la somme des chiffres et non sur le dernier chiffre.",
+            "tableau": {
+              "titre": "Critères de divisibilité",
+              "headers": [
+                "Diviseur",
+                "Critère",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "$2$",
+                  "Dernier chiffre pair",
+                  "$346$ : divisible par $2$"
+                ],
+                [
+                  "$3$",
+                  "Somme des chiffres divisible par 3",
+                  "$462$ : $4+6+2=12$"
+                ],
+                [
+                  "$5$",
+                  "Dernier chiffre 0 ou 5",
+                  "$1\\,235$ : divisible par $5$"
+                ],
+                [
+                  "$9$",
+                  "Somme des chiffres divisible par 9",
+                  "$738$ : $7+3+8=18$"
+                ],
+                [
+                  "$10$",
+                  "Dernier chiffre 0",
+                  "$2\\,340$ : divisible par $10$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-02-decomposition"
+        ]
+      },
+      {
+        "titre": "Nombres premiers et décomposition",
+        "introduction": [
+          "Certains entiers ne peuvent pas se « casser » en produits plus petits. Ce sont les briques avec lesquelles on construit tous les autres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les nombres premiers",
+            "contenu": [
+              "Un entier naturel est **premier** s'il admet exactement **deux diviseurs** : $1$ et lui-même. Le nombre $1$ n'est pas premier car il n'a qu'un seul diviseur. Le nombre $2$ est le seul nombre premier pair. Les premiers nombres premiers sont $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$. Un entier qui n'est pas premier et qui est supérieur à $1$ est dit **composé** : $15 = 3 \\times 5$ est composé.",
+              "Pour savoir si un nombre est premier, on teste sa divisibilité par les nombres premiers successifs. Si aucun ne le divise avant que le carré du premier testé dépasse le nombre, il est premier. Pour $97$, on teste $2$, $3$, $5$, $7$ : aucun ne divise $97$, et $11^2 = 121 > 97$, donc $97$ est premier. Un tableau de nombres dont on barre les multiples de $2$, $3$, $5$, $7$ (le crible d'Ératosthène) donne tous les nombres premiers inférieurs à $100$."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Décomposition en facteurs premiers",
+            "contenu": [
+              "Tout entier supérieur ou égal à $2$ s'écrit comme un **produit de nombres premiers**, et cette écriture est unique à l'ordre des facteurs près. Pour la trouver, on divise successivement le nombre par les plus petits nombres premiers possibles, d'abord par $2$ autant que possible, puis par $3$, puis par $5$, puis par $7$, jusqu'à obtenir $1$.",
+              "Pour $60$ : $60 \\div 2 = 30$, $30 \\div 2 = 15$, $15 \\div 3 = 5$, $5 \\div 5 = 1$. Donc $60 = 2 \\times 2 \\times 3 \\times 5 = 2^2 \\times 3 \\times 5$. On range les facteurs dans l'ordre croissant et on utilise les puissances pour les facteurs répétés. Cette décomposition aide à trouver tous les diviseurs d'un nombre et à simplifier des fractions."
+            ],
+            "methode": {
+              "titre": "Décomposer un entier en facteurs premiers",
+              "etapes": [
+                "Diviser par $2$ tant que le quotient reste entier.",
+                "Passer à $3$, puis $5$, puis $7$, et ainsi de suite.",
+                "S'arrêter quand le quotient est égal à $1$.",
+                "Écrire le produit avec des puissances et vérifier en refaisant la multiplication."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Décomposer 84",
+                "enonce": "Décomposer $84$ en produit de facteurs premiers.",
+                "etapes": [
+                  "$84 \\div 2 = 42$ puis $42 \\div 2 = 21$.",
+                  "$21 \\div 3 = 7$ puis $7 \\div 7 = 1$.",
+                  "Donc $84 = 2 \\times 2 \\times 3 \\times 7$."
+                ],
+                "conclusion": "$84 = 2^2 \\times 3 \\times 7$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "PGCD, PPCM et problèmes",
+        "introduction": [
+          "Deux outils reviennent sans cesse : le PGCD, pour partager sans reste, et le PPCM, pour savoir quand deux événements se reproduisent en même temps."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le PGCD de deux entiers",
+            "contenu": [
+              "Le **PGCD** (plus grand commun diviseur) de deux entiers $a$ et $b$ est le plus grand entier qui divise à la fois $a$ et $b$. Pour le trouver, on peut lister les diviseurs : ceux de $36$ sont $1$, $2$, $3$, $4$, $6$, $9$, $12$, $18$, $36$ ; ceux de $60$ sont $1$, $2$, $3$, $4$, $5$, $6$, $10$, $12$, $15$, $20$, $30$, $60$. Le plus grand diviseur commun est $12$, donc $\\text{PGCD}(36\\,;\\,60) = 12$.",
+              "Avec les décompositions $36 = 2^2 \\times 3^2$ et $60 = 2^2 \\times 3 \\times 5$, on prend les **facteurs premiers communs** avec leur **plus petit exposant** : $2^2 \\times 3 = 12$. Le PGCD sert à rendre une fraction irréductible : $\\frac{36}{60} = \\frac{36 \\div 12}{60 \\div 12} = \\frac{3}{5}$. Il sert aussi à partager de façon maximale et sans reste."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le PPCM de deux entiers",
+            "contenu": [
+              "Le **PPCM** (plus petit commun multiple) de deux entiers non nuls est le plus petit multiple commun non nul à ces deux entiers. Les multiples de $12$ sont $12$, $24$, $36$, $48$, $60$, $72$ ; ceux de $18$ sont $18$, $36$, $54$, $72$. Le premier multiple commun est $36$ : $\\text{PPCM}(12\\,;\\,18) = 36$.",
+              "Avec les décompositions, on prend **tous les facteurs premiers** présents dans au moins une décomposition, avec leur **plus grand exposant**. Pour $36$ et $60$ : $2^2 \\times 3^2 \\times 5 = 180$. Le PPCM sert à réduire des fractions au même dénominateur et à résoudre des problèmes de rencontre ou de périodicité : à quel moment deux phénomènes qui se répètent tombent-ils ensemble ?"
+            ],
+            "formules": [
+              "\\text{PGCD}(a\\,;\\,b) \\times \\text{PPCM}(a\\,;\\,b) = a \\times b"
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Partage et périodicité",
+            "contenu": [
+              "Un commerçant de Kaolack possède $84$ sacs de mil et $180$ sacs de riz. Il veut faire des lots identiques, sans reste, avec le plus grand nombre de lots possible. Le nombre de lots divise $84$ et $180$ : c'est $\\text{PGCD}(84\\,;\\,180) = 12$. Chaque lot contient alors $84 \\div 12 = 7$ sacs de mil et $180 \\div 12 = 15$ sacs de riz.",
+              "À la gare routière de Thiès, un car part toutes les $12$ minutes et un autre toutes les $18$ minutes. Partis ensemble à $6$ h, ils repartent ensemble au bout de $\\text{PPCM}(12\\,;\\,18) = 36$ minutes, soit à $6$ h $36$. Pour reconnaître le bon outil : si on **partage** en parts égales, on cherche un diviseur commun (PGCD) ; si on attend un **retour simultané**, on cherche un multiple commun (PPCM)."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Divisions euclidiennes",
+        "enonce": "Effectuer la division euclidienne et écrire l'égalité : $523$ par $17$ ; $1\\,245$ par $25$.",
+        "corrige_etapes": [
+          "$17 \\times 30 = 510$ et $523 - 510 = 13$ avec $13 < 17$ : $523 = 17 \\times 30 + 13$.",
+          "$25 \\times 49 = 1\\,225$ et $1\\,245 - 1\\,225 = 20$ avec $20 < 25$ : $1\\,245 = 25 \\times 49 + 20$.",
+          "Dans les deux cas, le reste est bien strictement inférieur au diviseur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Critères de divisibilité",
+        "enonce": "Les nombres $2\\,340$ et $1\\,347$ sont-ils divisibles par $2$, $3$, $5$, $9$, $10$ ?",
+        "corrige_etapes": [
+          "$2\\,340$ : se termine par $0$ donc divisible par $2$, $5$ et $10$ ; somme des chiffres $2+3+4+0 = 9$, donc divisible par $3$ et par $9$.",
+          "$1\\,347$ : se termine par $7$ donc ni par $2$, ni par $5$, ni par $10$ ; somme des chiffres $1+3+4+7 = 15$, divisible par $3$ mais pas par $9$.",
+          "Conclusion : $2\\,340$ est divisible par $2$, $3$, $5$, $9$ et $10$ ; $1\\,347$ seulement par $3$ parmi ces nombres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Décomposer en facteurs premiers",
+        "enonce": "Décomposer $84$ et $180$ en produit de facteurs premiers.",
+        "corrige_etapes": [
+          "$84 = 2 \\times 42 = 2 \\times 2 \\times 21 = 2 \\times 2 \\times 3 \\times 7$, donc $84 = 2^2 \\times 3 \\times 7$.",
+          "$180 = 2 \\times 90 = 2 \\times 2 \\times 45 = 2 \\times 2 \\times 3 \\times 15 = 2 \\times 2 \\times 3 \\times 3 \\times 5$.",
+          "Donc $180 = 2^2 \\times 3^2 \\times 5$ ; on vérifie : $4 \\times 9 \\times 5 = 180$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "PGCD et PPCM",
+        "enonce": "À l'aide des décompositions de $84$ et $180$, calculer $\\text{PGCD}(84\\,;\\,180)$ et $\\text{PPCM}(84\\,;\\,180)$. Rendre irréductible $\\frac{84}{180}$.",
+        "corrige_etapes": [
+          "$84 = 2^2 \\times 3 \\times 7$ et $180 = 2^2 \\times 3^2 \\times 5$.",
+          "PGCD : facteurs communs au plus petit exposant, $2^2 \\times 3 = 12$.",
+          "PPCM : tous les facteurs au plus grand exposant, $2^2 \\times 3^2 \\times 5 \\times 7 = 1\\,260$.",
+          "On divise par le PGCD : $\\frac{84}{180} = \\frac{84 \\div 12}{180 \\div 12} = \\frac{7}{15}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les lots du grossiste de Kaolack",
+        "enonce": "Un grossiste de Kaolack a $84$ sacs de mil et $180$ sacs de riz. Il veut faire le plus grand nombre de lots identiques sans reste. Combien de lots ? Que contient chaque lot ?",
+        "corrige_etapes": [
+          "Le nombre de lots divise $84$ et $180$ ; on veut le plus grand : c'est $\\text{PGCD}(84\\,;\\,180) = 12$.",
+          "Chaque lot contient $84 \\div 12 = 7$ sacs de mil.",
+          "Chaque lot contient aussi $180 \\div 12 = 15$ sacs de riz. Il fait donc $12$ lots de $7$ sacs de mil et $15$ sacs de riz."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les cars de Thiès",
+        "enonce": "À la gare routière de Thiès, un car part toutes les $12$ minutes et un second toutes les $18$ minutes. Ils partent ensemble à $6$ h. 1) Calculer $\\text{PPCM}(12\\,;\\,18)$. 2) À quelle heure repartent-ils ensemble ? 3) Combien de départs chacun aura-t-il effectués entre-temps, le départ de $6$ h compris ? 4) Écrire $12$ et $18$ en facteurs premiers pour vérifier.",
+        "corrige_etapes": [
+          "4) $12 = 2^2 \\times 3$ et $18 = 2 \\times 3^2$.",
+          "1) PPCM : tous les facteurs au plus grand exposant, $2^2 \\times 3^2 = 36$. Donc $\\text{PPCM}(12\\,;\\,18) = 36$.",
+          "2) Ils repartent ensemble $36$ minutes après $6$ h, c'est-à-dire à $6$ h $36$.",
+          "3) Premier car : $36 \\div 12 = 3$ intervalles, donc $4$ départs de $6$ h à $6$ h $36$ compris. Second car : $36 \\div 18 = 2$ intervalles, donc $3$ départs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans $a = b \\times q + r$, que doit-on avoir ?",
+        "options": [
+          "$r > b$",
+          "$r < b$",
+          "$r = b$",
+          "$r = q$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le reste est strictement plus petit que le diviseur."
+      },
+      {
+        "question": "Quel est le reste de la division de $157$ par $12$ ?",
+        "options": [
+          "$1$",
+          "$13$",
+          "$12$",
+          "$0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$157 = 12 \\times 13 + 1$."
+      },
+      {
+        "question": "Si $24 = 6 \\times 4$, alors $24$ est :",
+        "options": [
+          "Un diviseur de $6$",
+          "Un multiple de $6$",
+          "Un nombre premier",
+          "Un reste"
+        ],
+        "correctIndex": 1,
+        "explanation": "24 est un multiple de 6 et de 4."
+      },
+      {
+        "question": "Un nombre est divisible par $3$ si :",
+        "options": [
+          "Il finit par $3$",
+          "La somme de ses chiffres est divisible par $3$",
+          "Il est pair",
+          "Il finit par $0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Critère de divisibilité par 3."
+      },
+      {
+        "question": "Lequel de ces nombres est premier ?",
+        "options": [
+          "$21$",
+          "$27$",
+          "$31$",
+          "$33$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$31$ n'a que $1$ et $31$ pour diviseurs."
+      },
+      {
+        "question": "Le nombre $1$ est-il premier ?",
+        "options": [
+          "Oui",
+          "Non, il n’a qu’un diviseur",
+          "Oui, comme 2",
+          "On ne sait pas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un nombre premier a exactement deux diviseurs."
+      },
+      {
+        "question": "Quelle est la décomposition de $60$ ?",
+        "options": [
+          "$2^2 \\times 3 \\times 5$",
+          "$2 \\times 3 \\times 10$",
+          "$6 \\times 10$",
+          "$2^3 \\times 5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 3 \\times 5 = 60$, avec des facteurs premiers."
+      },
+      {
+        "question": "Que vaut $\\text{PGCD}(36\\,;\\,60)$ ?",
+        "options": [
+          "$6$",
+          "$12$",
+          "$180$",
+          "$24$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2^2 \\times 3 = 12$."
+      },
+      {
+        "question": "Que vaut $\\text{PPCM}(12\\,;\\,18)$ ?",
+        "options": [
+          "$6$",
+          "$216$",
+          "$36$",
+          "$30$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$2^2 \\times 3^2 = 36$."
+      },
+      {
+        "question": "Pour partager sans reste en lots identiques, on cherche :",
+        "options": [
+          "Le PPCM",
+          "Le PGCD",
+          "Le reste",
+          "Le quotient"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un diviseur commun, le plus grand : le PGCD."
+      },
+      {
+        "question": "Deux événements se reproduisent tous les $4$ jours et tous les $6$ jours. Ils coïncident tous les :",
+        "options": [
+          "$2$ jours",
+          "$10$ jours",
+          "$12$ jours",
+          "$24$ jours"
+        ],
+        "correctIndex": 2,
+        "explanation": "$\\text{PPCM}(4\\,;\\,6) = 12$."
+      }
+    ],
+    "fiche_memo": [
+      "Division euclidienne : $a = b \\times q + r$ avec $0 \\le r < b$.",
+      "Si $r = 0$, $a$ est un multiple de $b$ et $b$ un diviseur de $a$.",
+      "Critères : par 2, 5, 10 selon le dernier chiffre ; par 3 et 9 selon la somme des chiffres.",
+      "Un nombre premier a exactement deux diviseurs ; 1 n’est pas premier ; 2 est le seul premier pair.",
+      "Décomposition : diviser par $2$, $3$, $5$, $7$... jusqu'à $1$ ; par exemple $60 = 2^2 \\times 3 \\times 5$.",
+      "PGCD : facteurs communs, plus petit exposant ; PPCM : tous les facteurs, plus grand exposant."
+    ],
+    "lexique": [
+      {
+        "terme": "Quotient",
+        "definition": "Résultat entier d’une division euclidienne."
+      },
+      {
+        "terme": "Reste",
+        "definition": "Ce qui reste après la division euclidienne ; il est inférieur au diviseur."
+      },
+      {
+        "terme": "Multiple",
+        "definition": "Nombre $a$ tel que $a = b \\times q$ pour un entier $q$."
+      },
+      {
+        "terme": "Diviseur",
+        "definition": "Nombre $b$ qui divise $a$ sans reste."
+      },
+      {
+        "terme": "Nombre premier",
+        "definition": "Entier ayant exactement deux diviseurs : 1 et lui-même."
+      },
+      {
+        "terme": "PGCD",
+        "definition": "Plus grand diviseur commun à deux entiers."
+      },
+      {
+        "terme": "PPCM",
+        "definition": "Plus petit multiple commun non nul à deux entiers."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie diviser a par b ?",
+        "back": "Trouver $q$ et $r$ tels que $a = b \\times q + r$ avec $r < b$."
+      },
+      {
+        "tag": "Critère",
+        "front": "Quand un nombre est-il divisible par 3 ?",
+        "back": "Quand la somme de ses chiffres est divisible par 3."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un nombre premier ?",
+        "back": "Un entier qui a exactement deux diviseurs : 1 et lui-même."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment décomposer un entier ?",
+        "back": "Diviser par 2, 3, 5, 7... jusqu’à obtenir 1."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment obtenir le PGCD ?",
+        "back": "Prendre les facteurs communs avec le plus petit exposant."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment obtenir le PPCM ?",
+        "back": "Prendre tous les facteurs avec le plus grand exposant."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Effectuer une division euclidienne, reconnaître multiples, diviseurs et nombres premiers, décomposer un entier en facteurs premiers, déterminer le PGCD et le PPCM de deux entiers et résoudre des problèmes de partage et de périodicité.",
+    "schemas": [
+      {
+        "id": "5e-maths-02-decomposition",
+        "titre": "Décomposition de 60 et calcul du PGCD et du PPCM",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de décomposition de 60 en facteurs premiers et calcul du PGCD et du PPCM de 36 et 60\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décomposer 60</text>\n  <line x1=\"180\" y1=\"70\" x2=\"120\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"180\" y1=\"70\" x2=\"240\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"240\" y1=\"140\" x2=\"200\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"240\" y1=\"140\" x2=\"280\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"280\" y1=\"210\" x2=\"250\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"280\" y1=\"210\" x2=\"310\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"180\" cy=\"55\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">60</text><circle cx=\"120\" cy=\"135\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">2</text><circle cx=\"240\" cy=\"135\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">30</text><circle cx=\"200\" cy=\"205\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"200\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">2</text><circle cx=\"280\" cy=\"205\" r=\"19\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"280\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">15</text><circle cx=\"250\" cy=\"270\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"250\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">3</text><circle cx=\"310\" cy=\"270\" r=\"19\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"310\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">5</text>\n  <text x=\"180\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">60 = 2 × 2 × 3 × 5 = 2² × 3 × 5</text>\n  <rect x=\"400\" y=\"45\" width=\"300\" height=\"255\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"550\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">PGCD et PPCM de 36 et 60</text>\n  <text x=\"550\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">36 = 2² × 3²</text><text x=\"550\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">60 = 2² × 3 × 5</text>\n  <rect x=\"415\" y=\"145\" width=\"270\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">PGCD : facteurs communs,</text><text x=\"550\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">plus petit exposant</text><text x=\"550\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\"></text>\n  <text x=\"550\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">2² × 3 = 12</text>\n  <rect x=\"415\" y=\"244\" width=\"270\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">PPCM : tous les facteurs, plus grand exposant</text><text x=\"550\" y=\"281\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">2² × 3² × 5 = 180</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'arbre donne $60 = 2^2 \\times 3 \\times 5$ : les feuilles sont les facteurs premiers."
+          },
+          {
+            "num": 2,
+            "label": "PGCD : facteurs communs, plus petit exposant, donc $\\text{PGCD}(36\\,;\\,60) = 12$."
+          },
+          {
+            "num": 3,
+            "label": "PPCM : tous les facteurs, plus grand exposant, donc $\\text{PPCM}(36\\,;\\,60) = 180$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-03-fractions",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Les fractions",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Simplifier une fraction jusqu’à la rendre irréductible à l’aide du PGCD ou des critères de divisibilité.",
+      "Comparer deux fractions en les réduisant au même dénominateur ou en les comparant à 1.",
+      "Additionner, soustraire et multiplier des fractions.",
+      "Calculer une fraction d’une quantité et résoudre un problème."
+    ],
+    "prerequis": [
+      "Multiples, diviseurs, PGCD et PPCM (chapitre 2).",
+      "Critères de divisibilité.",
+      "Tables de multiplication."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle fraction est égale à $\\frac{2}{4}$ ?",
+        "options": [
+          "$\\frac{1}{2}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{3}{4}$",
+          "$\\frac{4}{2}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise par $2$ en haut et en bas."
+      },
+      {
+        "question": "Quel est le plus petit commun multiple de $4$ et $6$ ?",
+        "options": [
+          "$24$",
+          "$12$",
+          "$10$",
+          "$2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$12$ est le plus petit multiple commun de $4$ et $6$."
+      },
+      {
+        "question": "Combien vaut la moitié de $30$ ?",
+        "options": [
+          "$10$",
+          "$15$",
+          "$20$",
+          "$60$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$30 \\div 2 = 15$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Égalité et simplification de fractions",
+        "introduction": [
+          "Un commerçant de Ziguinchor partage une pièce de tissu en $5$ parts égales et en vend $3$. Il a vendu $\\frac{3}{5}$ de la pièce. S'il l'avait partagée en $10$ parts, il aurait vendu $6$ parts : c'est la même quantité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Fractions égales",
+            "contenu": [
+              "Une **fraction** $\\frac{a}{b}$ ($b \\neq 0$) représente $a$ parts d'un tout partagé en $b$ parts égales ; $a$ est le **numérateur** et $b$ le **dénominateur**. On ne change pas la valeur d'une fraction en multipliant ou en divisant son numérateur et son dénominateur par un **même nombre non nul** : $\\frac{a \\times k}{b \\times k} = \\frac{a}{b}$.",
+              "Ainsi $\\frac{3}{5} = \\frac{3 \\times 2}{5 \\times 2} = \\frac{6}{10}$ et $\\frac{36}{60} = \\frac{36 \\div 12}{60 \\div 12} = \\frac{3}{5}$. Deux fractions $\\frac{a}{b}$ et $\\frac{c}{d}$ sont égales quand les produits en croix sont égaux : $a \\times d = b \\times c$. Par exemple $\\frac{3}{5}$ et $\\frac{6}{10}$ sont égales car $3 \\times 10 = 30 = 5 \\times 6$."
+            ],
+            "formules": [
+              "\\frac{a \\times k}{b \\times k} = \\frac{a}{b} \\quad (b \\neq 0 \\text{ et } k \\neq 0)"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Simplifier et rendre irréductible",
+            "contenu": [
+              "**Simplifier** une fraction, c'est la remplacer par une fraction égale dont le numérateur et le dénominateur sont plus petits. On divise les deux termes par un diviseur commun supérieur à $1$. Une fraction est **irréductible** quand $1$ est le seul diviseur commun de ses deux termes.",
+              "Pour obtenir directement la fraction irréductible, on divise le numérateur et le dénominateur par leur **PGCD**. Exemple : $\\text{PGCD}(36\\,;\\,60) = 12$ donc $\\frac{36}{60} = \\frac{3}{5}$. Quand le PGCD n'est pas évident, on simplifie en plusieurs étapes avec les critères de divisibilité : $\\frac{180}{300} = \\frac{90}{150} = \\frac{18}{30} = \\frac{3}{5}$ en divisant successivement par $2$, $5$ puis $6$."
+            ],
+            "methode": {
+              "titre": "Rendre une fraction irréductible",
+              "etapes": [
+                "Chercher un diviseur commun aux deux termes avec les critères de divisibilité.",
+                "Diviser le numérateur et le dénominateur par ce nombre, ou par leur PGCD.",
+                "Recommencer jusqu'à ce que $1$ soit le seul diviseur commun.",
+                "Vérifier avec les produits en croix."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-03-fractions"
+        ]
+      },
+      {
+        "titre": "Comparer des fractions",
+        "introduction": [
+          "Quelle part est la plus grande, $\\frac{5}{6}$ de litre ou $\\frac{7}{9}$ de litre ? Pour répondre, on utilise des fractions de même dénominateur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Comparer à 1",
+            "contenu": [
+              "Une fraction $\\frac{a}{b}$ avec $b > 0$ est inférieure à $1$ si $a < b$, égale à $1$ si $a = b$ et supérieure à $1$ si $a > b$. Ainsi $\\frac{7}{8} < 1$, $\\frac{8}{8} = 1$ et $\\frac{11}{10} > 1$. Cette méthode permet de comparer rapidement deux fractions situées de part et d'autre de $1$.",
+              "Si deux fractions ont le **même dénominateur**, la plus grande est celle qui a le plus grand numérateur : $\\frac{5}{9} < \\frac{7}{9}$. Si elles ont le **même numérateur**, la plus grande est celle qui a le plus petit dénominateur : $\\frac{3}{4} > \\frac{3}{5}$, car les parts de quarts sont plus grandes que celles de cinquièmes."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Réduire au même dénominateur",
+            "contenu": [
+              "Dans les autres cas, on écrit les fractions avec le **même dénominateur**, de préférence le PPCM des dénominateurs. Pour comparer $\\frac{5}{6}$ et $\\frac{7}{9}$, le PPCM de $6$ et $9$ est $18$. On écrit $\\frac{5}{6} = \\frac{15}{18}$ et $\\frac{7}{9} = \\frac{14}{18}$. Comme $15 > 14$, on a $\\frac{5}{6} > \\frac{7}{9}$.",
+              "Pour ranger plusieurs fractions, on les met toutes au même dénominateur puis on range les numérateurs. Par exemple, pour ranger $\\frac{1}{2}$, $\\frac{7}{10}$ et $\\frac{3}{5}$ : avec le dénominateur $10$, on obtient $\\frac{5}{10}$, $\\frac{7}{10}$ et $\\frac{6}{10}$, donc $\\frac{1}{2} < \\frac{3}{5} < \\frac{7}{10}$."
+            ],
+            "attention": "Méthode et pièges fréquents : plus le dénominateur est grand, plus les parts sont petites : $\\frac{1}{8} < \\frac{1}{3}$. Ne compare jamais deux fractions en regardant seulement les numérateurs ou seulement les dénominateurs quand ils diffèrent tous les deux. Pense à réduire au même dénominateur.",
+            "tableau": {
+              "titre": "Trois méthodes pour comparer",
+              "headers": [
+                "Situation",
+                "Méthode",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Une fraction est plus petite que 1, l’autre plus grande",
+                  "Comparer à $1$",
+                  "$\\frac{7}{8} < 1 < \\frac{11}{10}$"
+                ],
+                [
+                  "Même dénominateur",
+                  "Comparer les numérateurs",
+                  "$\\frac{5}{9} < \\frac{7}{9}$"
+                ],
+                [
+                  "Dénominateurs différents",
+                  "Réduire au PPCM",
+                  "$\\frac{5}{6} = \\frac{15}{18} > \\frac{14}{18} = \\frac{7}{9}$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Opérations sur les fractions",
+        "introduction": [
+          "Pour calculer avec des fractions, on retrouve les mêmes règles qu'avec les nombres décimaux, à condition de bien gérer les dénominateurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Additionner et soustraire",
+            "contenu": [
+              "Pour additionner ou soustraire deux fractions, elles doivent avoir le **même dénominateur**. On garde ce dénominateur et on additionne ou on soustrait les numérateurs : $\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$. Pour $\\frac{1}{2} + \\frac{1}{3}$, le dénominateur commun est $6$ : $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$.",
+              "De même $\\frac{3}{4} - \\frac{1}{6} = \\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$. On cherche d'abord le PPCM des dénominateurs, on transforme chaque fraction, on calcule, puis on simplifie le résultat si c'est possible. Pour un calcul à trois termes, on procède de gauche à droite : $\\frac{5}{6} - \\frac{1}{3} + \\frac{1}{4} = \\frac{10}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{9}{12} = \\frac{3}{4}$."
+            ],
+            "formules": [
+              "\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d} \\qquad \\frac{a}{d} - \\frac{b}{d} = \\frac{a-b}{d}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Multiplier et prendre une fraction d’une quantité",
+            "contenu": [
+              "Pour multiplier deux fractions, on multiplie les numérateurs entre eux et les dénominateurs entre eux : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$. Il n'est pas nécessaire de réduire au même dénominateur. Pour alléger le calcul, on simplifie avant de multiplier : $\\frac{4}{9} \\times \\frac{3}{8} = \\frac{4 \\times 3}{9 \\times 8} = \\frac{12}{72} = \\frac{1}{6}$.",
+              "**Prendre une fraction d'une quantité**, c'est multiplier la quantité par la fraction. Les $\\frac{3}{5}$ de $45$ kg de riz valent $\\frac{3}{5} \\times 45 = \\frac{3 \\times 45}{5} = 27$ kg. De même, les $\\frac{7}{10}$ de $2\\,500$ FCFA valent $1\\,750$ FCFA. Dans une classe de $36$ élèves à Ziguinchor où $\\frac{5}{9}$ des élèves sont des filles, il y a $\\frac{5}{9} \\times 36 = 20$ filles ; si $\\frac{3}{4}$ d'entre elles viennent en car, cela représente $\\frac{5}{9} \\times \\frac{3}{4} = \\frac{15}{36} = \\frac{5}{12}$ de la classe, soit $15$ filles."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une fraction de fraction",
+                "enonce": "Un jardin de Kolda est planté pour $\\frac{3}{5}$ en arachide et $\\frac{1}{4}$ en mil. Quelle fraction du jardin est plantée ? Quelle fraction reste libre ?",
+                "etapes": [
+                  "On réduit au dénominateur $20$ : $\\frac{3}{5} = \\frac{12}{20}$ et $\\frac{1}{4} = \\frac{5}{20}$.",
+                  "La partie plantée est $\\frac{12}{20} + \\frac{5}{20} = \\frac{17}{20}$.",
+                  "La partie libre est $1 - \\frac{17}{20} = \\frac{20}{20} - \\frac{17}{20} = \\frac{3}{20}$."
+                ],
+                "conclusion": "Les $\\frac{17}{20}$ du jardin sont plantés et il reste $\\frac{3}{20}$ de libre."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Simplifier des fractions",
+        "enonce": "Rendre irréductibles : $\\frac{18}{24}$ ; $\\frac{45}{75}$ ; $\\frac{42}{56}$.",
+        "corrige_etapes": [
+          "$\\text{PGCD}(18\\,;\\,24) = 6$ donc $\\frac{18}{24} = \\frac{3}{4}$.",
+          "$\\text{PGCD}(45\\,;\\,75) = 15$ donc $\\frac{45}{75} = \\frac{3}{5}$.",
+          "$\\text{PGCD}(42\\,;\\,56) = 14$ donc $\\frac{42}{56} = \\frac{3}{4}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Comparer",
+        "enonce": "Comparer : $\\frac{7}{8}$ et $\\frac{5}{6}$ ; $\\frac{11}{10}$ et $\\frac{9}{10}$ ; $\\frac{3}{4}$ et $\\frac{2}{3}$. Puis ranger $\\frac{1}{2}$, $\\frac{7}{10}$, $\\frac{3}{5}$.",
+        "corrige_etapes": [
+          "Dénominateur $24$ : $\\frac{7}{8} = \\frac{21}{24}$ et $\\frac{5}{6} = \\frac{20}{24}$, donc $\\frac{7}{8} > \\frac{5}{6}$.",
+          "Même dénominateur : $11 > 9$ donc $\\frac{11}{10} > \\frac{9}{10}$.",
+          "Dénominateur $12$ : $\\frac{9}{12} > \\frac{8}{12}$ donc $\\frac{3}{4} > \\frac{2}{3}$.",
+          "Dénominateur $10$ : $\\frac{5}{10} < \\frac{6}{10} < \\frac{7}{10}$, donc $\\frac{1}{2} < \\frac{3}{5} < \\frac{7}{10}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer",
+        "enonce": "Calculer et simplifier : $A = \\frac{2}{3} + \\frac{5}{6}$ ; $B = \\frac{7}{4} - \\frac{3}{10}$ ; $C = \\frac{3}{7} \\times \\frac{14}{9}$ ; $D = \\frac{5}{6} - \\frac{1}{3} + \\frac{1}{4}$.",
+        "corrige_etapes": [
+          "$A = \\frac{4}{6} + \\frac{5}{6} = \\frac{9}{6} = \\frac{3}{2}$.",
+          "$B = \\frac{35}{20} - \\frac{6}{20} = \\frac{29}{20}$, fraction irréductible.",
+          "$C = \\frac{3 \\times 14}{7 \\times 9} = \\frac{42}{63} = \\frac{2}{3}$.",
+          "$D = \\frac{10}{12} - \\frac{4}{12} + \\frac{3}{12} = \\frac{9}{12} = \\frac{3}{4}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Fraction d’une quantité",
+        "enonce": "Calculer les $\\frac{3}{5}$ de $45$ kg de riz, les $\\frac{7}{10}$ de $2\\,500$ FCFA et les $\\frac{5}{9}$ de $36$ élèves.",
+        "corrige_etapes": [
+          "$\\frac{3}{5} \\times 45 = \\frac{135}{5} = 27$ kg.",
+          "$\\frac{7}{10} \\times 2\\,500 = \\frac{17\\,500}{10} = 1\\,750$ FCFA.",
+          "$\\frac{5}{9} \\times 36 = \\frac{180}{9} = 20$ élèves."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un livre de 150 pages",
+        "enonce": "Awa lit les $\\frac{2}{5}$ d'un livre de $150$ pages le lundi, puis $\\frac{1}{3}$ du livre le mardi. Quelle fraction a-t-elle lue ? Combien de pages restent-elles ?",
+        "corrige_etapes": [
+          "Dénominateur $15$ : $\\frac{2}{5} = \\frac{6}{15}$ et $\\frac{1}{3} = \\frac{5}{15}$.",
+          "Fraction lue : $\\frac{6}{15} + \\frac{5}{15} = \\frac{11}{15}$ ; fraction restante : $\\frac{4}{15}$.",
+          "Pages restantes : $\\frac{4}{15} \\times 150 = 40$ pages (et $110$ pages lues)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le champ de Kolda",
+        "enonce": "Un champ de Kolda a une aire de $2\\,000$ m². Les $\\frac{3}{5}$ sont plantés en arachide et $\\frac{1}{4}$ en mil. 1) Quelle fraction du champ est cultivée ? 2) Quelle fraction reste libre ? 3) Calculer en m² l'aire de chaque partie. 4) Rendre irréductible $\\frac{1\\,200}{2\\,000}$.",
+        "corrige_etapes": [
+          "1) $\\frac{3}{5} + \\frac{1}{4} = \\frac{12}{20} + \\frac{5}{20} = \\frac{17}{20}$ du champ.",
+          "2) $1 - \\frac{17}{20} = \\frac{3}{20}$ du champ reste libre.",
+          "3) Arachide : $\\frac{3}{5} \\times 2\\,000 = 1\\,200$ m² ; mil : $\\frac{1}{4} \\times 2\\,000 = 500$ m² ; libre : $\\frac{3}{20} \\times 2\\,000 = 300$ m². On vérifie : $1\\,200 + 500 + 300 = 2\\,000$.",
+          "4) $\\text{PGCD}(1\\,200\\,;\\,2\\,000) = 400$ donc $\\frac{1\\,200}{2\\,000} = \\frac{3}{5}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle fraction est égale à $\\frac{3}{5}$ ?",
+        "options": [
+          "$\\frac{6}{10}$",
+          "$\\frac{5}{3}$",
+          "$\\frac{4}{6}$",
+          "$\\frac{3}{10}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On multiplie le numérateur et le dénominateur par 2."
+      },
+      {
+        "question": "La fraction irréductible égale à $\\frac{36}{60}$ est :",
+        "options": [
+          "$\\frac{6}{10}$",
+          "$\\frac{3}{5}$",
+          "$\\frac{18}{30}$",
+          "$\\frac{9}{15}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On divise par le PGCD $12$."
+      },
+      {
+        "question": "Quel est le dénominateur commun de $\\frac{5}{6}$ et $\\frac{7}{9}$ ?",
+        "options": [
+          "$18$",
+          "$15$",
+          "$54$",
+          "$3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\text{PPCM}(6\\,;\\,9) = 18$."
+      },
+      {
+        "question": "Quelle fraction est la plus grande ?",
+        "options": [
+          "$\\frac{5}{6}$ car $\\frac{15}{18}$",
+          "$\\frac{7}{9}$ car $\\frac{14}{18}$",
+          "Elles sont égales",
+          "On ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\frac{15}{18} > \\frac{14}{18}$."
+      },
+      {
+        "question": "Que vaut $\\frac{1}{2} + \\frac{1}{3}$ ?",
+        "options": [
+          "$\\frac{2}{5}$",
+          "$\\frac{5}{6}$",
+          "$\\frac{1}{5}$",
+          "$\\frac{2}{6}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$."
+      },
+      {
+        "question": "Que vaut $\\frac{3}{4} - \\frac{1}{6}$ ?",
+        "options": [
+          "$\\frac{2}{2}$",
+          "$\\frac{7}{12}$",
+          "$\\frac{2}{10}$",
+          "$\\frac{5}{12}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{9}{12} - \\frac{2}{12} = \\frac{7}{12}$."
+      },
+      {
+        "question": "Que vaut $\\frac{2}{3} \\times \\frac{9}{4}$ ?",
+        "options": [
+          "$\\frac{3}{2}$",
+          "$\\frac{11}{7}$",
+          "$\\frac{6}{13}$",
+          "$\\frac{8}{27}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$\\frac{18}{12} = \\frac{3}{2}$."
+      },
+      {
+        "question": "Les $\\frac{3}{5}$ de $45$ valent :",
+        "options": [
+          "$27$",
+          "$15$",
+          "$75$",
+          "$9$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$45 \\div 5 = 9$ puis $9 \\times 3 = 27$."
+      },
+      {
+        "question": "Une fraction est irréductible quand :",
+        "options": [
+          "Elle est inférieure à 1",
+          "Le seul diviseur commun est 1",
+          "Elle est décimale",
+          "Son dénominateur est pair"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ne peut plus la simplifier."
+      },
+      {
+        "question": "$\\frac{11}{10}$ est :",
+        "options": [
+          "Inférieure à 1",
+          "Égale à 1",
+          "Supérieure à 1",
+          "Négative"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le numérateur dépasse le dénominateur."
+      },
+      {
+        "question": "Pour additionner deux fractions de dénominateurs différents, on commence par :",
+        "options": [
+          "Additionner les dénominateurs",
+          "Les réduire au même dénominateur",
+          "Multiplier en croix",
+          "Les soustraire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il faut un dénominateur commun."
+      }
+    ],
+    "fiche_memo": [
+      "$\\frac{a \\times k}{b \\times k} = \\frac{a}{b}$ : on peut multiplier ou diviser les deux termes par un même nombre non nul.",
+      "Fraction irréductible : on divise par le PGCD des deux termes.",
+      "Comparer : à $1$, avec le même dénominateur, ou en réduisant au PPCM.",
+      "Addition et soustraction : $\\frac{a}{d} \\pm \\frac{b}{d} = \\frac{a \\pm b}{d}$ ; on ne touche pas au dénominateur.",
+      "Multiplication : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$ ; on simplifie avant de calculer.",
+      "Fraction d’une quantité : on multiplie la quantité par la fraction."
+    ],
+    "lexique": [
+      {
+        "terme": "Numérateur",
+        "definition": "Nombre du haut de la fraction : le nombre de parts prises."
+      },
+      {
+        "terme": "Dénominateur",
+        "definition": "Nombre du bas : le nombre de parts égales du tout."
+      },
+      {
+        "terme": "Fractions égales",
+        "definition": "Fractions qui représentent le même nombre."
+      },
+      {
+        "terme": "Fraction irréductible",
+        "definition": "Fraction qu’on ne peut plus simplifier."
+      },
+      {
+        "terme": "Dénominateur commun",
+        "definition": "Dénominateur identique obtenu pour comparer ou additionner."
+      },
+      {
+        "terme": "Produit en croix",
+        "definition": "Égalité $a \\times d = b \\times c$ pour deux fractions égales."
+      },
+      {
+        "terme": "Inverse",
+        "definition": "L'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Comment obtient-on une fraction égale ?",
+        "back": "On multiplie ou divise les deux termes par un même nombre non nul."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rendre irréductible ?",
+        "back": "On divise haut et bas par le PGCD."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux fractions ?",
+        "back": "On les réduit au même dénominateur (PPCM)."
+      },
+      {
+        "tag": "Erreur",
+        "front": "Peut-on additionner les dénominateurs ?",
+        "back": "Non : on les réduit au même dénominateur et on additionne les numérateurs."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment multiplier deux fractions ?",
+        "back": "Numérateurs entre eux, dénominateurs entre eux."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment prendre une fraction d’une quantité ?",
+        "back": "On multiplie la quantité par la fraction."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Simplifier une fraction, la rendre irréductible, comparer des fractions, les additionner, les soustraire et les multiplier, et calculer une fraction d’une quantité dans des problèmes concrets.",
+    "schemas": [
+      {
+        "id": "5e-maths-03-fractions",
+        "titre": "Fractions égales et comparaison",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois bandes égales partagées en parts : la fraction trois cinquièmes est égale à six dixièmes ; comparaison de cinq sixièmes et sept neuvièmes au dénominateur dix-huit\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une fraction est une part d’un tout</text>\n  <rect x=\"60\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"220\" y=\"50\" width=\"80\" height=\"30\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"300\" y=\"50\" width=\"80\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"380\" y=\"50\" width=\"80\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#E85D3F\">3/5</text>\n  <rect x=\"60\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"100\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"140\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"180\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"220\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"260\" y=\"95\" width=\"40\" height=\"30\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"300\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"340\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"380\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"420\" y=\"95\" width=\"40\" height=\"30\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#3B82F6\">6/10</text>\n  <text x=\"620\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">3/5 = 6/10</text>\n  <text x=\"620\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">× 2 en haut et en bas</text>\n  <rect x=\"40\" y=\"160\" width=\"640\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Comparer 5/6 et 7/9 : même dénominateur 18 (PPCM de 6 et 9)</text>\n  <text x=\"200\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#E85D3F\">5/6 = 15/18</text>\n  <text x=\"520\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#3B82F6\">7/9 = 14/18</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">15 > 14</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">Donc 5/6 > 7/9</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" fill=\"#E85D3F\" font-weight=\"700\">On n’additionne jamais les dénominateurs : 1/2 + 1/3 = 3/6 + 2/6 = 5/6</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les bandes montrent que $\\frac{3}{5} = \\frac{6}{10}$ : on multiplie par $2$ en haut et en bas."
+          },
+          {
+            "num": 2,
+            "label": "Pour comparer $\\frac{5}{6}$ et $\\frac{7}{9}$, on prend le dénominateur commun $18$."
+          },
+          {
+            "num": 3,
+            "label": "On n'additionne jamais les dénominateurs : $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-04-proportionnalite",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 4,
+    "titre_chapitre": "La proportionnalité",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Reconnaître une situation de proportionnalité et calculer le coefficient de proportionnalité.",
+      "Compléter un tableau de proportionnalité par la linéarité ou le produit en croix.",
+      "Appliquer un pourcentage à une quantité et calculer un pourcentage.",
+      "Utiliser une échelle et calculer une vitesse moyenne."
+    ],
+    "prerequis": [
+      "Multiplication et division des nombres décimaux.",
+      "Fractions et fractions d’une quantité (chapitre 3).",
+      "Unités de longueur et de durée."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Si $1$ kg de riz coûte $450$ FCFA, combien coûtent $2$ kg ?",
+        "options": [
+          "$450$ FCFA",
+          "$900$ FCFA",
+          "$452$ FCFA",
+          "$225$ FCFA"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2 \\times 450 = 900$."
+      },
+      {
+        "question": "Combien vaut la moitié de $50\\,\\%$ de $80$ ?",
+        "options": [
+          "$40$",
+          "$20$",
+          "$10$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$50\\,\\%$ de $80$ vaut $40$, et la moitié de $40$ est $20$."
+      },
+      {
+        "question": "Convertir $1{,}5$ h en minutes.",
+        "options": [
+          "$150$ min",
+          "$90$ min",
+          "$105$ min",
+          "$75$ min"
+        ],
+        "correctIndex": 1,
+        "explanation": "$1{,}5 \\times 60 = 90$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Tableau et coefficient de proportionnalité",
+        "introduction": [
+          "Au marché de Saint-Louis, $1$ kg de riz coûte $450$ FCFA. Pour $3$ kg, on paie trois fois plus ; pour $10$ kg, dix fois plus. Le prix est proportionnel à la masse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Reconnaître la proportionnalité",
+            "contenu": [
+              "Deux grandeurs sont **proportionnelles** quand on passe des valeurs de l'une aux valeurs de l'autre en multipliant toujours par un même nombre non nul, appelé **coefficient de proportionnalité**. Dans le tableau du riz, on passe des kilogrammes aux FCFA en multipliant par $450$ : $1 \\times 450 = 450$, $3 \\times 450 = 1\\,350$, $5 \\times 450 = 2\\,250$ et $10 \\times 450 = 4\\,500$.",
+              "Pour tester un tableau, on calcule les quotients « deuxième ligne divisée par première ligne ». S'ils sont tous égaux, le tableau est un tableau de proportionnalité. Dans le tableau $2\\,;\\,5\\,;\\,8$ et $7\\,;\\,17{,}5\\,;\\,28$, les quotients valent $3{,}5$ : c'est proportionnel. Dans $3\\,;\\,6\\,;\\,9$ et $5\\,;\\,9\\,;\\,14$, on trouve $\\frac{5}{3}$, $\\frac{9}{6} = 1{,}5$ et $\\frac{14}{9}$ : ce n'est pas proportionnel. Un âge et une taille ne sont jamais proportionnels, car la taille ne double pas quand l'âge double."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Compléter un tableau",
+            "contenu": [
+              "On complète un tableau avec le coefficient : $4$ kg d'oignons coûtent $1\\,800$ FCFA, donc le coefficient est $\\frac{1\\,800}{4} = 450$ ; $7$ kg coûtent $7 \\times 450 = 3\\,150$ FCFA. On peut aussi utiliser la **linéarité** : si on additionne deux colonnes, les valeurs s'additionnent ; si on multiplie une colonne par un nombre, on multiplie ses valeurs par le même nombre.",
+              "Avec le **produit en croix**, dans un tableau $\\begin{array}{|c|c|}\\hline a & b \\\\ \\hline c & x \\\\ \\hline\\end{array}$, on a $a \\times x = b \\times c$, donc $x = \\frac{b \\times c}{a}$. Si $4$ kg coûtent $1\\,800$ FCFA, la masse achetée pour $5\\,400$ FCFA est $x = \\frac{4 \\times 5\\,400}{1\\,800} = 12$ kg. On retrouve bien $12 \\times 450 = 5\\,400$."
+            ],
+            "methode": {
+              "titre": "Calculer une quatrième proportionnelle",
+              "etapes": [
+                "Vérifier que la situation est proportionnelle.",
+                "Écrire le tableau avec la valeur cherchée $x$.",
+                "Calculer le coefficient ou utiliser le produit en croix $x = \\frac{b \\times c}{a}$.",
+                "Rédiger la réponse avec l’unité."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-04-proportionnalite"
+        ]
+      },
+      {
+        "titre": "Pourcentages",
+        "introduction": [
+          "Dans les magasins de Dakar, les affiches annoncent des remises de $10\\,\\%$, $15\\,\\%$ ou $20\\,\\%$. Un pourcentage est un cas particulier de proportionnalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Appliquer un pourcentage",
+            "contenu": [
+              "Un **pourcentage** est une fraction de dénominateur $100$ : $15\\,\\% = \\frac{15}{100}$. Prendre $p\\,\\%$ d'une quantité $Q$, c'est calculer $Q \\times \\frac{p}{100}$. Un sac affiché $8\\,000$ FCFA avec $15\\,\\%$ de réduction : la réduction est $8\\,000 \\times \\frac{15}{100} = 1\\,200$ FCFA et le prix final est $8\\,000 - 1\\,200 = 6\\,800$ FCFA.",
+              "Une augmentation se calcule de la même façon : un loyer de $40\\,000$ FCFA qui augmente de $10\\,\\%$ augmente de $40\\,000 \\times \\frac{10}{100} = 4\\,000$ FCFA et devient $44\\,000$ FCFA. Quelques pourcentages se calculent de tête : $50\\,\\%$ c'est la moitié, $25\\,\\%$ le quart, $10\\,\\%$ le dixième, $20\\,\\%$ le cinquième."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Calculer un pourcentage",
+            "contenu": [
+              "Pour exprimer une part $A$ d'un total $T$ en pourcentage, on calcule $\\frac{A}{T} \\times 100$. Dans une classe de $24$ élèves, $18$ ont réussi un devoir : $\\frac{18}{24} = 0{,}75$, soit $75\\,\\%$ de réussite. On peut aussi présenter un tableau de proportionnalité entre l'effectif et le pourcentage, dont $24$ correspond à $100\\,\\%$.",
+              "Un pourcentage de $100\\,\\%$ représente le tout. Un pourcentage supérieur à $100\\,\\%$ signifie une quantité plus grande que la référence. Un pourcentage s'applique toujours à une quantité de référence précise : $20\\,\\%$ de $50$ n'est pas $20\\,\\%$ de $200$."
+            ],
+            "attention": "Méthode et pièges fréquents : un tableau n'est proportionnel que si tous les quotients sont égaux ; vérifie-le avant d'appliquer le produit en croix. Une remise de $20\\,\\%$ ne se soustrait pas directement du prix : on calcule d'abord $20\\,\\%$ du prix, puis on le retire. Attention enfin aux unités : on ne mélange jamais mètres et kilomètres, heures et minutes.",
+            "tableau": {
+              "titre": "Pourcentages courants",
+              "headers": [
+                "Pourcentage",
+                "Fraction",
+                "Calcul de tête"
+              ],
+              "rows": [
+                [
+                  "$10\\,\\%$",
+                  "$\\frac{1}{10}$",
+                  "On divise par 10"
+                ],
+                [
+                  "$20\\,\\%$",
+                  "$\\frac{1}{5}$",
+                  "On divise par 5"
+                ],
+                [
+                  "$25\\,\\%$",
+                  "$\\frac{1}{4}$",
+                  "On divise par 4"
+                ],
+                [
+                  "$50\\,\\%$",
+                  "$\\frac{1}{2}$",
+                  "On divise par 2"
+                ],
+                [
+                  "$75\\,\\%$",
+                  "$\\frac{3}{4}$",
+                  "On prend les trois quarts"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Échelles et vitesse moyenne",
+        "introduction": [
+          "Sur une carte du Sénégal, la distance Dakar - Thiès paraît minuscule. Sur la route, un chauffeur compte en kilomètres par heure. Échelle et vitesse sont deux applications de la proportionnalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "L’échelle d’un plan ou d’une carte",
+            "contenu": [
+              "Sur un plan, les longueurs sont proportionnelles aux longueurs réelles. L'**échelle** est le quotient $\\frac{\\text{distance sur le plan}}{\\text{distance réelle}}$, les deux distances étant dans la même unité. Une échelle $\\frac{1}{1\\,000\\,000}$ signifie que $1$ cm sur la carte représente $1\\,000\\,000$ cm, soit $10$ km, dans la réalité.",
+              "La distance Dakar - Thiès est d'environ $70$ km, soit $7\\,000\\,000$ cm. À l'échelle $\\frac{1}{1\\,000\\,000}$, elle est représentée par $\\frac{7\\,000\\,000}{1\\,000\\,000} = 7$ cm. Inversement, sur une carte au $\\frac{1}{500\\,000}$, une distance de $3{,}6$ cm représente $3{,}6 \\times 500\\,000 = 1\\,800\\,000$ cm, soit $18$ km."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La vitesse moyenne",
+            "contenu": [
+              "Pour un déplacement à vitesse constante, la distance $d$ est proportionnelle à la durée $t$ et le coefficient est la **vitesse moyenne** $v$ : $d = v \\times t$, donc $v = \\frac{d}{t}$ et $t = \\frac{d}{v}$. La distance Dakar - Saint-Louis, environ $260$ km, parcourue en $3$ h $15$ min, soit $3{,}25$ h, correspond à une vitesse moyenne de $\\frac{260}{3{,}25} = 80$ km/h.",
+              "Pour convertir une durée, on utilise $1$ h $= 60$ min : $15$ min $= \\frac{15}{60}$ h $= 0{,}25$ h. Au retour, à $65$ km/h, le trajet dure $\\frac{260}{65} = 4$ h, soit $45$ minutes de plus. Si la vitesse est en km/h, la distance doit être en km et la durée en heures."
+            ],
+            "formules": [
+              "v = \\frac{d}{t} \\qquad d = v \\times t \\qquad t = \\frac{d}{v}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Le taxi-brousse de Thiès",
+                "enonce": "Un taxi-brousse roule à $56$ km/h entre Dakar et Thiès ($70$ km). Quelle est la durée du trajet ?",
+                "etapes": [
+                  "On utilise $t = \\frac{d}{v} = \\frac{70}{56} = 1{,}25$ h.",
+                  "$0{,}25$ h $= 0{,}25 \\times 60 = 15$ min."
+                ],
+                "conclusion": "Le trajet dure $1$ h $15$ min."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Tableaux proportionnels ?",
+        "enonce": "Ces tableaux sont-ils des tableaux de proportionnalité ? A : $2\\,;\\,5\\,;\\,8$ et $7\\,;\\,17{,}5\\,;\\,28$. B : $3\\,;\\,6\\,;\\,9$ et $5\\,;\\,9\\,;\\,14$. Donner le coefficient si c'est le cas.",
+        "corrige_etapes": [
+          "A : $\\frac{7}{2} = 3{,}5$, $\\frac{17{,}5}{5} = 3{,}5$ et $\\frac{28}{8} = 3{,}5$ : les quotients sont égaux, c'est proportionnel de coefficient $3{,}5$.",
+          "B : $\\frac{5}{3} \\approx 1{,}67$ et $\\frac{9}{6} = 1{,}5$ : les quotients sont différents.",
+          "Le tableau B n’est donc pas un tableau de proportionnalité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter avec le coefficient",
+        "enonce": "$4$ kg d'oignons coûtent $1\\,800$ FCFA. Quel est le prix de $7$ kg ? Quelle masse peut-on acheter avec $5\\,400$ FCFA ?",
+        "corrige_etapes": [
+          "Coefficient : $\\frac{1\\,800}{4} = 450$ FCFA par kg.",
+          "Prix de $7$ kg : $7 \\times 450 = 3\\,150$ FCFA.",
+          "Masse pour $5\\,400$ FCFA : $\\frac{5\\,400}{450} = 12$ kg."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pourcentages",
+        "enonce": "Calculer $20\\,\\%$ de $15\\,000$ FCFA. Une classe a $24$ élèves dont $18$ ont réussi : quel pourcentage de réussite ?",
+        "corrige_etapes": [
+          "$20\\,\\%$ de $15\\,000$ : $15\\,000 \\times \\frac{20}{100} = 3\\,000$ FCFA.",
+          "Pourcentage : $\\frac{18}{24} \\times 100 = 0{,}75 \\times 100 = 75$.",
+          "Le taux de réussite est de $75\\,\\%$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Remise et augmentation",
+        "enonce": "Un tee-shirt à $6\\,500$ FCFA est soldé à $20\\,\\%$. Un loyer de $40\\,000$ FCFA augmente de $10\\,\\%$. Calculer le nouveau prix et le nouveau loyer.",
+        "corrige_etapes": [
+          "Remise : $6\\,500 \\times \\frac{20}{100} = 1\\,300$ FCFA.",
+          "Prix soldé : $6\\,500 - 1\\,300 = 5\\,200$ FCFA.",
+          "Augmentation : $40\\,000 \\times \\frac{10}{100} = 4\\,000$ FCFA, donc nouveau loyer $44\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Échelle",
+        "enonce": "Sur une carte à l'échelle $\\frac{1}{500\\,000}$, deux villes sont distantes de $3{,}6$ cm. Quelle est la distance réelle ? Une route de $45$ km est représentée par quelle longueur ?",
+        "corrige_etapes": [
+          "$3{,}6 \\times 500\\,000 = 1\\,800\\,000$ cm, soit $18\\,000$ m, donc $18$ km.",
+          "$45$ km $= 4\\,500\\,000$ cm.",
+          "Sur la carte : $\\frac{4\\,500\\,000}{500\\,000} = 9$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dakar - Saint-Louis et Dakar - Thiès",
+        "enonce": "1) Un car relie Dakar à Saint-Louis ($260$ km) en $3$ h $15$ min. Calculer sa vitesse moyenne. 2) Au retour, il roule à $65$ km/h : combien de temps met-il ? De combien de minutes le retour est-il plus long ? 3) Un taxi-brousse parcourt Dakar - Thiès ($70$ km) à $56$ km/h : durée ? 4) Une place coûte $3\\,500$ FCFA, avec $10\\,\\%$ de remise pour un élève : prix payé ?",
+        "corrige_etapes": [
+          "1) $3$ h $15$ min $= 3{,}25$ h donc $v = \\frac{260}{3{,}25} = 80$ km/h.",
+          "2) $t = \\frac{260}{65} = 4$ h. Le retour dure $4 - 3{,}25 = 0{,}75$ h, soit $45$ min de plus.",
+          "3) $t = \\frac{70}{56} = 1{,}25$ h, soit $1$ h $15$ min.",
+          "4) Remise : $3\\,500 \\times \\frac{10}{100} = 350$ FCFA, prix payé $3\\,500 - 350 = 3\\,150$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Deux grandeurs proportionnelles ont :",
+        "options": [
+          "Une différence constante",
+          "Un quotient constant",
+          "Une somme constante",
+          "Un produit constant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le coefficient de proportionnalité est constant."
+      },
+      {
+        "question": "Si $3$ kg coûtent $1\\,350$ FCFA, $1$ kg coûte :",
+        "options": [
+          "$450$ FCFA",
+          "$4\\,050$ FCFA",
+          "$1\\,347$ FCFA",
+          "$405$ FCFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1\\,350 \\div 3 = 450$."
+      },
+      {
+        "question": "Dans un tableau $a, b$ / $c, x$, on a :",
+        "options": [
+          "$x = \\frac{b \\times c}{a}$",
+          "$x = a + b + c$",
+          "$x = \\frac{a \\times c}{b}$",
+          "$x = b - a$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Produit en croix : $a \\times x = b \\times c$."
+      },
+      {
+        "question": "Que vaut $10\\,\\%$ de $8\\,000$ ?",
+        "options": [
+          "$80$",
+          "$800$",
+          "$8$",
+          "$8\\,000$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$8\\,000 \\div 10 = 800$."
+      },
+      {
+        "question": "Un prix de $6\\,500$ FCFA baisse de $20\\,\\%$ : le nouveau prix est :",
+        "options": [
+          "$5\\,200$ FCFA",
+          "$1\\,300$ FCFA",
+          "$6\\,480$ FCFA",
+          "$5\\,500$ FCFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "$6\\,500 - 1\\,300 = 5\\,200$."
+      },
+      {
+        "question": "$18$ sur $24$ représente :",
+        "options": [
+          "$18\\,\\%$",
+          "$75\\,\\%$",
+          "$24\\,\\%$",
+          "$60\\,\\%$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{18}{24} = 0{,}75$."
+      },
+      {
+        "question": "À l'échelle $\\frac{1}{1\\,000\\,000}$, $1$ cm représente :",
+        "options": [
+          "$1$ km",
+          "$10$ km",
+          "$100$ km",
+          "$1$ m"
+        ],
+        "correctIndex": 1,
+        "explanation": "$1\\,000\\,000$ cm $= 10$ km."
+      },
+      {
+        "question": "La vitesse moyenne se calcule par :",
+        "options": [
+          "$v = d \\times t$",
+          "$v = \\frac{d}{t}$",
+          "$v = \\frac{t}{d}$",
+          "$v = d + t$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Distance divisée par durée."
+      },
+      {
+        "question": "Une voiture parcourt $120$ km en $2$ h. Sa vitesse moyenne est :",
+        "options": [
+          "$240$ km/h",
+          "$60$ km/h",
+          "$122$ km/h",
+          "$30$ km/h"
+        ],
+        "correctIndex": 1,
+        "explanation": "$120 \\div 2 = 60$."
+      },
+      {
+        "question": "$1$ h $30$ min vaut :",
+        "options": [
+          "$1{,}3$ h",
+          "$1{,}5$ h",
+          "$1{,}30$ h",
+          "$2{,}5$ h"
+        ],
+        "correctIndex": 1,
+        "explanation": "$30$ min $= 0{,}5$ h."
+      },
+      {
+        "question": "Un âge et une taille sont-ils proportionnels ?",
+        "options": [
+          "Oui toujours",
+          "Non",
+          "Oui pour les enfants",
+          "Seulement en cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "La taille ne double pas quand l’âge double."
+      }
+    ],
+    "fiche_memo": [
+      "Proportionnalité : on passe d'une ligne à l'autre en multipliant par un même coefficient $k$.",
+      "Test : tous les quotients (2e ligne ÷ 1re ligne) sont égaux.",
+      "Produit en croix : $a \\times x = b \\times c$ donc $x = \\frac{b \\times c}{a}$.",
+      "$p\\,\\%$ de $Q$ vaut $Q \\times \\frac{p}{100}$ ; un pourcentage est une fraction de dénominateur $100$.",
+      "Échelle $= \\frac{\\text{distance sur le plan}}{\\text{distance réelle}}$, avec la même unité.",
+      "$v = \\frac{d}{t}$ ; $d = v \\times t$ ; $t = \\frac{d}{v}$ (km, h, km/h)."
+    ],
+    "lexique": [
+      {
+        "terme": "Proportionnalité",
+        "definition": "Relation où l’on passe d’une grandeur à l’autre en multipliant par un même nombre."
+      },
+      {
+        "terme": "Coefficient",
+        "definition": "Nombre par lequel on multiplie pour passer d’une ligne à l’autre."
+      },
+      {
+        "terme": "Produit en croix",
+        "definition": "Égalité $a \\times x = b \\times c$ qui permet de trouver $x$."
+      },
+      {
+        "terme": "Pourcentage",
+        "definition": "Fraction de dénominateur 100."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une longueur sur le plan et la longueur réelle."
+      },
+      {
+        "terme": "Vitesse moyenne",
+        "definition": "Quotient de la distance parcourue par la durée du trajet."
+      },
+      {
+        "terme": "Linéarité",
+        "definition": "Propriété d’additionner ou de multiplier des colonnes d’un tableau proportionnel."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Test",
+        "front": "Comment reconnaître la proportionnalité ?",
+        "back": "Tous les quotients des deux lignes sont égaux."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est le produit en croix ?",
+        "back": "$a \\times x = b \\times c$ donc $x = \\frac{b \\times c}{a}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calculer $p\\,\\%$ de $Q$ ?",
+        "back": "$Q \\times \\frac{p}{100}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Que vaut l’échelle ?",
+        "back": "Distance sur le plan divisée par distance réelle, même unité."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calculer la vitesse ?",
+        "back": "$v = \\frac{d}{t}$, en km/h si $d$ en km et $t$ en h."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que vérifier avant de calculer ?",
+        "back": "Les unités : jamais de km avec des minutes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Reconnaître une situation de proportionnalité, calculer un coefficient, compléter un tableau, appliquer un pourcentage, utiliser une échelle et calculer une vitesse moyenne.",
+    "schemas": [
+      {
+        "id": "5e-maths-04-proportionnalite",
+        "titre": "Proportionnalité, pourcentage, échelle, vitesse",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau de proportionnalité du prix du riz avec coefficient 450, schéma du pourcentage et formules de la vitesse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Proportionnalité : un coefficient, des produits en croix</text>\n  <rect x=\"30\" y=\"45\" width=\"400\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <line x1=\"120\" y1=\"70\" x2=\"410\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"55\" x2=\"120\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"107\" x2=\"410\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n    <text x=\"75\" y=\"88\" font-weight=\"700\">Masse (kg)</text><text x=\"75\" y=\"130\" font-weight=\"700\">Prix (FCFA)</text>\n    <text x=\"170\" y=\"88\">1</text><text x=\"240\" y=\"88\">3</text><text x=\"310\" y=\"88\">5</text><text x=\"375\" y=\"88\">10</text>\n    <text x=\"170\" y=\"130\">450</text><text x=\"240\" y=\"130\">1 350</text><text x=\"310\" y=\"130\">2 250</text><text x=\"375\" y=\"130\">4 500</text>\n  </g>\n  <text x=\"270\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">× 450</text>\n  <rect x=\"455\" y=\"45\" width=\"235\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"572\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Produit en croix</text><text x=\"572\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">a × x = b × c</text><text x=\"572\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">x = (b × c) ÷ a</text><text x=\"572\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatrième proportionnelle</text>\n  <rect x=\"30\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"135\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pourcentage</text><text x=\"135\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">p % de Q = Q × p ÷ 100</text><text x=\"135\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">15 % de 8 000 FCFA</text><text x=\"135\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">= 1 200 FCFA</text>\n  <rect x=\"255\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Échelle</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">plan ÷ réel (même unité)</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 / 1 000 000 : 70 km</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">= 7 cm sur la carte</text>\n  <rect x=\"480\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"585\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vitesse moyenne</text><text x=\"585\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">v = d ÷ t</text><text x=\"585\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">260 km en 3,25 h</text><text x=\"585\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">v = 80 km/h</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le prix est proportionnel à la masse : coefficient $450$ FCFA/kg."
+          },
+          {
+            "num": 2,
+            "label": "Produit en croix : $x = \\frac{b \\times c}{a}$ pour une quatrième proportionnelle."
+          },
+          {
+            "num": 3,
+            "label": "Pourcentage, échelle et vitesse sont des applications de la proportionnalité."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-05-relatifs",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Nombres décimaux relatifs",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Placer et lire l’abscisse d’un point sur une droite graduée.",
+      "Déterminer la distance à zéro et l’opposé d’un nombre relatif, et comparer deux relatifs.",
+      "Additionner et soustraire deux nombres décimaux relatifs.",
+      "Calculer une somme algébrique en simplifiant les écritures."
+    ],
+    "prerequis": [
+      "Opérations sur les nombres décimaux positifs.",
+      "Graduer une droite avec une unité.",
+      "Comparer des nombres décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus grand : $0{,}5$ ou $0{,}05$ ?",
+        "options": [
+          "$0{,}05$",
+          "$0{,}5$",
+          "Ils sont égaux",
+          "On ne sait pas"
+        ],
+        "correctIndex": 1,
+        "explanation": "$0{,}5 = 0{,}50 > 0{,}05$."
+      },
+      {
+        "question": "Combien vaut $8 - 3$ ?",
+        "options": [
+          "$11$",
+          "$5$",
+          "$-5$",
+          "$24$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$8 - 3 = 5$."
+      },
+      {
+        "question": "Un puits de Thiès a $12$ m de profondeur. Quel nombre décrit le niveau du fond par rapport au sol ?",
+        "options": [
+          "$+12$",
+          "$-12$",
+          "$0$",
+          "$12$ seulement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sous le sol, on utilise un nombre négatif : -12."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Droite graduée, opposé et comparaison",
+        "introduction": [
+          "Le fond d'un puits à Thiès est à $12$ m sous le sol ; la température d'un congélateur est de $-18$ °C ; le solde d'un commerçant de Dakar peut être négatif quand il doit de l'argent. Pour décrire ces situations, on a besoin de nombres précédés d'un signe : les nombres relatifs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Nombres positifs et négatifs",
+            "contenu": [
+              "L'ensemble $\\mathbb{D}$ des **nombres décimaux relatifs** comprend les nombres **positifs** (précédés de $+$ ou sans signe), les nombres **négatifs** (précédés de $-$) et le nombre $0$, qui n'est ni positif ni négatif. Un nombre relatif est donc formé d'un **signe** et d'une **distance à zéro**. Pour $-3{,}5$, le signe est $-$ et la distance à zéro est $3{,}5$.",
+              "Sur une **droite graduée**, munie d'une origine $O$ d'abscisse $0$ et d'un sens, un point a pour **abscisse** le nombre relatif qui repère sa position. À droite de $O$ les abscisses sont positives, à gauche elles sont négatives. Le point $A$ d'abscisse $-3{,}5$ se place à $3{,}5$ unités à gauche de $O$ ; on note $A(-3{,}5)$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Distance à zéro et opposé",
+            "contenu": [
+              "La **distance à zéro** d'un nombre relatif est sa valeur sans le signe : la distance à zéro de $-7$ et celle de $+7$ valent toutes deux $7$. Deux nombres qui ont la **même distance à zéro** et des **signes contraires** sont **opposés** : $-3{,}5$ et $+3{,}5$ sont opposés ; les points correspondants sont symétriques par rapport à $O$. L'opposé de $0$ est $0$.",
+              "L'opposé de $-4$ est $+4$ ; l'opposé de $+9$ est $-9$. La somme de deux nombres opposés est toujours nulle : $(-4) + (+4) = 0$. C'est une propriété très utile pour simplifier des calculs, par exemple $-7 + 12 + 7 = 12$ en regroupant $-7$ et $+7$."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Comparer deux relatifs",
+            "contenu": [
+              "Pour comparer deux nombres relatifs, on s'appuie sur la droite graduée : le plus grand est celui qui est le plus à droite. Tout nombre positif est supérieur à tout nombre négatif : $+2 > -5$. Entre deux nombres positifs, le plus grand est celui qui a la plus grande distance à zéro.",
+              "Entre deux nombres **négatifs**, c'est l'inverse : le plus grand est celui qui a la **plus petite** distance à zéro. Ainsi $-2 > -7$ car $-2$ est plus proche de $0$, et $-0{,}05 > -0{,}5$. Pour ranger $-3{,}2$ ; $0$ ; $-3{,}02$ ; $2{,}5$ ; $-3{,}22$ dans l'ordre croissant, on obtient $-3{,}22 < -3{,}2 < -3{,}02 < 0 < 2{,}5$."
+            ],
+            "attention": "Méthode et pièges fréquents : entre deux nombres négatifs, l'ordre est inversé par rapport aux positifs : $-7$ est plus petit que $-2$ même si $7 > 2$. Ne confonds pas opposé (on change le signe) et inverse. Enfin, le signe $-$ d'un nombre négatif n'est pas le signe de la soustraction : on met des parenthèses pour les distinguer.",
+            "tableau": {
+              "titre": "Règles de comparaison",
+              "headers": [
+                "Cas",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Positif et négatif",
+                  "Le positif est le plus grand",
+                  "$+2 > -5$"
+                ],
+                [
+                  "Deux positifs",
+                  "Plus grande distance à zéro",
+                  "$+7 > +3$"
+                ],
+                [
+                  "Deux négatifs",
+                  "Plus petite distance à zéro",
+                  "$-2 > -7$"
+                ],
+                [
+                  "Avec zéro",
+                  "Zéro est supérieur aux négatifs",
+                  "$0 > -0{,}1$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-05-relatifs"
+        ]
+      },
+      {
+        "titre": "Addition de nombres relatifs",
+        "introduction": [
+          "Un commerçant de Dakar a un solde de $-12\\,500$ FCFA, puis il encaisse $30\\,000$ FCFA. Son nouveau solde est une addition de deux nombres de signes différents."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Deux nombres de même signe",
+            "contenu": [
+              "Pour additionner deux nombres relatifs de **même signe**, on garde le signe commun et on **additionne** les distances à zéro. Pour $(-4{,}5) + (-2{,}5)$, les deux nombres sont négatifs ; on additionne $4{,}5 + 2{,}5 = 7$ et on garde le signe $-$ : $(-4{,}5) + (-2{,}5) = -7$.",
+              "De même $(+3) + (+8) = +11$ et $(-6) + (-9) = -15$. Sur la droite graduée, on part du premier nombre et on avance dans le même sens du déplacement correspondant au second nombre : on s'éloigne toujours davantage de $0$."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Deux nombres de signes contraires",
+            "contenu": [
+              "Pour additionner deux nombres de **signes contraires**, on prend le signe de celui qui a la **plus grande** distance à zéro et on **soustrait** la plus petite distance de la plus grande. Pour $(+3) + (-8)$ : les distances sont $3$ et $8$ ; $8 - 3 = 5$ et le signe est celui de $-8$, donc $(+3) + (-8) = -5$.",
+              "Si les distances sont égales, la somme est nulle : $(-4{,}5) + (+4{,}5) = 0$. Autre exemple : $(-3{,}8) + (+1{,}3) = -2{,}5$ car $3{,}8 - 1{,}3 = 2{,}5$ et le nombre le plus éloigné de $0$ est négatif. Reprenons le commerçant : $(-12\\,500) + (+30\\,000) = +17\\,500$ FCFA, car $30\\,000 - 12\\,500 = 17\\,500$ et le plus éloigné de zéro est positif."
+            ],
+            "methode": {
+              "titre": "Additionner deux relatifs",
+              "etapes": [
+                "Comparer les signes des deux nombres.",
+                "Même signe : additionner les distances à zéro et garder le signe.",
+                "Signes contraires : soustraire la plus petite distance de la plus grande.",
+                "Prendre le signe du nombre le plus éloigné de zéro."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Soustraction et somme algébrique",
+        "introduction": [
+          "Soustraire, c'est enlever. Avec les nombres relatifs, on remplace toute soustraction par une addition, ce qui permet de traiter tous les calculs avec une seule règle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Soustraire revient à ajouter l’opposé",
+            "contenu": [
+              "**Soustraire** un nombre relatif revient à **ajouter son opposé** : $a - b = a + (-b)$. Ainsi $(+5) - (+8) = (+5) + (-8) = -3$ ; $(-4) - (-9) = (-4) + (+9) = +5$ ; $(-2{,}5) - (+1{,}5) = (-2{,}5) + (-1{,}5) = -4$ ; $(+3) - (-7) = (+3) + (+7) = +10$.",
+              "Quand on retire une parenthèse précédée de $+$, on conserve les signes ; précédée de $-$, on change tous les signes. Les égalités $-(-x) = +x$ et $-(+x) = -x$ résument la règle. La soustraction est donc toujours possible dans $\\mathbb{D}$ : la différence de deux relatifs est un relatif."
+            ],
+            "formules": [
+              "a - b = a + (-b) \\qquad -(-x) = +x \\qquad -(+x) = -x"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Somme algébrique",
+            "contenu": [
+              "Une **somme algébrique** est une suite d'additions et de soustractions de relatifs. Pour la calculer, on transforme chaque soustraction en addition de l'opposé, on supprime les parenthèses, puis on **regroupe** les termes positifs d'un côté et les termes négatifs de l'autre. Calculons $S = (-5) - (-9) + (-3) - (+4)$. On écrit $S = -5 + 9 - 3 - 4$. Les positifs donnent $+9$, les négatifs $-5 - 3 - 4 = -12$. Donc $S = 9 - 12 = -3$.",
+              "On peut aussi écrire la somme sans parenthèses dès le début. Avec $T = -7 + 12 - 3 - 8 + 6$, les positifs valent $12 + 6 = 18$ et les négatifs $7 + 3 + 8 = 18$ ; donc $T = 18 - 18 = 0$. Une somme algébrique se calcule toujours dans l'ordre qu'on veut, car l'addition est commutative et associative."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Le solde d’un commerçant de Dakar",
+                "enonce": "Un commerçant de Dakar a un solde de $-12\\,500$ FCFA. Il encaisse $30\\,000$ FCFA, paie un achat de $8\\,500$ FCFA, puis un loyer de $15\\,000$ FCFA. Quel est son solde ?",
+                "etapes": [
+                  "$-12\\,500 + 30\\,000 = 17\\,500$.",
+                  "$17\\,500 - 8\\,500 = 9\\,000$.",
+                  "$9\\,000 - 15\\,000 = -6\\,000$."
+                ],
+                "conclusion": "Son solde final est de $-6\\,000$ FCFA : il doit encore $6\\,000$ FCFA."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Opposés et distances à zéro",
+        "enonce": "Donner l'opposé et la distance à zéro de : $-3{,}5$ ; $+8$ ; $-0{,}2$ ; $0$.",
+        "corrige_etapes": [
+          "$-3{,}5$ : opposé $+3{,}5$, distance à zéro $3{,}5$.",
+          "$+8$ : opposé $-8$, distance à zéro $8$ ; $-0{,}2$ : opposé $+0{,}2$, distance à zéro $0{,}2$.",
+          "$0$ : son opposé est $0$ et sa distance à zéro est $0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Comparer et ranger",
+        "enonce": "Comparer $-2$ et $-7$ ; $-0{,}5$ et $-0{,}05$. Ranger dans l'ordre croissant : $-3{,}2$ ; $0$ ; $-3{,}02$ ; $2{,}5$ ; $-3{,}22$.",
+        "corrige_etapes": [
+          "$-2 > -7$ car $-2$ est plus proche de $0$ ; $-0{,}05 > -0{,}5$ pour la même raison.",
+          "Les trois négatifs : distances $3{,}22 > 3{,}2 > 3{,}02$, donc $-3{,}22 < -3{,}2 < -3{,}02$.",
+          "Ordre croissant : $-3{,}22 < -3{,}2 < -3{,}02 < 0 < 2{,}5$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Additions",
+        "enonce": "Calculer : $(-6) + (-9)$ ; $(+7) + (-12)$ ; $(-4{,}5) + (+4{,}5)$ ; $(-3{,}8) + (+1{,}3)$.",
+        "corrige_etapes": [
+          "$(-6) + (-9) = -(6 + 9) = -15$ car les deux signes sont négatifs.",
+          "$(+7) + (-12) = -5$ car $12 - 7 = 5$ et $12$ est plus éloigné de $0$ avec le signe $-$.",
+          "$(-4{,}5) + (+4{,}5) = 0$ car ce sont deux opposés.",
+          "$(-3{,}8) + (+1{,}3) = -2{,}5$ car $3{,}8 - 1{,}3 = 2{,}5$ avec le signe de $-3{,}8$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Soustractions",
+        "enonce": "Calculer en transformant en addition : $(+5) - (+8)$ ; $(-4) - (-9)$ ; $(-2{,}5) - (+1{,}5)$ ; $(+3) - (-7)$.",
+        "corrige_etapes": [
+          "$(+5) - (+8) = (+5) + (-8) = -3$.",
+          "$(-4) - (-9) = (-4) + (+9) = +5$.",
+          "$(-2{,}5) - (+1{,}5) = (-2{,}5) + (-1{,}5) = -4$.",
+          "$(+3) - (-7) = (+3) + (+7) = +10$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Sommes algébriques",
+        "enonce": "Calculer $S = (-5) - (-9) + (-3) - (+4)$ et $T = -7 + 12 - 3 - 8 + 6$.",
+        "corrige_etapes": [
+          "$S = -5 + 9 - 3 - 4$ : les positifs valent $9$, les négatifs $-5 - 3 - 4 = -12$.",
+          "$S = 9 - 12 = -3$.",
+          "$T$ : positifs $12 + 6 = 18$ ; négatifs $7 + 3 + 8 = 18$ avec le signe $-$.",
+          "$T = 18 - 18 = 0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le commerçant de Dakar et le puits de Thiès",
+        "enonce": "1) Un commerçant de Dakar a un solde de $-12\\,500$ FCFA. Il encaisse $30\\,000$ FCFA, paie $8\\,500$ FCFA d'achats puis $15\\,000$ FCFA de loyer. Calculer son solde final. 2) Le fond d'un puits de Thiès est à $-12$ m ; l'eau monte de $4{,}5$ m. Quel est le nouveau niveau ? Est-il plus proche du sol qu'avant ? 3) Calculer $(-3) - (-8) + (+2)$.",
+        "corrige_etapes": [
+          "1) $-12\\,500 + 30\\,000 - 8\\,500 - 15\\,000$ : positifs $30\\,000$, négatifs $-36\\,000$. Solde $= 30\\,000 - 36\\,000 = -6\\,000$ FCFA.",
+          "2) Nouveau niveau $-12 + 4{,}5 = -7{,}5$ m, car $12 - 4{,}5 = 7{,}5$ avec le signe $-$.",
+          "Comme $-7{,}5 > -12$, l'eau est plus proche du sol : sa distance à zéro est $7{,}5 < 12$.",
+          "3) $(-3) - (-8) + (+2) = -3 + 8 + 2 = 7$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'opposé de $-4$ est :",
+        "options": [
+          "$-4$",
+          "$+4$",
+          "$0$",
+          "$\\frac{1}{4}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Même distance à zéro, signe contraire."
+      },
+      {
+        "question": "La distance à zéro de $-7$ est :",
+        "options": [
+          "$-7$",
+          "$7$",
+          "$0$",
+          "$14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On enlève le signe."
+      },
+      {
+        "question": "Quel est le plus grand ?",
+        "options": [
+          "$-2$",
+          "$-7$",
+          "Ils sont égaux",
+          "On ne sait pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "-2 est plus proche de 0."
+      },
+      {
+        "question": "Entre $-0{,}5$ et $-0{,}05$, le plus grand est :",
+        "options": [
+          "$-0{,}5$",
+          "$-0{,}05$",
+          "Les deux",
+          "Aucun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plus petite distance à zéro."
+      },
+      {
+        "question": "Que vaut $(-4{,}5) + (-2{,}5)$ ?",
+        "options": [
+          "$-7$",
+          "$7$",
+          "$-2$",
+          "$2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même signe : on additionne les distances."
+      },
+      {
+        "question": "Que vaut $(+3) + (-8)$ ?",
+        "options": [
+          "$11$",
+          "$5$",
+          "$-5$",
+          "$-11$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Signes contraires : 8 - 3 = 5, signe -."
+      },
+      {
+        "question": "Que vaut $(-4) + (+4)$ ?",
+        "options": [
+          "$-8$",
+          "$0$",
+          "$8$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux opposés ont une somme nulle."
+      },
+      {
+        "question": "Soustraire $(-9)$ revient à :",
+        "options": [
+          "Ajouter $-9$",
+          "Ajouter $+9$",
+          "Multiplier par $9$",
+          "Ne rien faire"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute l’opposé."
+      },
+      {
+        "question": "Que vaut $(-4) - (-9)$ ?",
+        "options": [
+          "$-13$",
+          "$13$",
+          "$5$",
+          "$-5$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$-4 + 9 = 5$."
+      },
+      {
+        "question": "Que vaut $-7 + 12 + 7$ ?",
+        "options": [
+          "$12$",
+          "$-12$",
+          "$26$",
+          "$0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les opposés -7 et +7 s’annulent."
+      },
+      {
+        "question": "La somme de deux nombres opposés vaut toujours :",
+        "options": [
+          "$1$",
+          "$0$",
+          "Leur produit",
+          "Leur double"
+        ],
+        "correctIndex": 1,
+        "explanation": "a + (-a) = 0."
+      }
+    ],
+    "fiche_memo": [
+      "Un relatif = un signe + une distance à zéro ; $0$ n'a pas de signe.",
+      "Opposés : même distance à zéro, signes contraires ; leur somme est nulle.",
+      "Comparer : positif > négatif ; entre deux négatifs, le plus proche de 0 est le plus grand.",
+      "Même signe : on garde le signe et on additionne les distances.",
+      "Signes contraires : signe du plus éloigné de 0 ; on soustrait les distances.",
+      "Soustraire, c'est ajouter l'opposé : $a - b = a + (-b)$."
+    ],
+    "lexique": [
+      {
+        "terme": "Nombre relatif",
+        "definition": "Nombre muni d’un signe + ou -."
+      },
+      {
+        "terme": "Abscisse",
+        "definition": "Nombre qui repère un point sur une droite graduée."
+      },
+      {
+        "terme": "Distance à zéro",
+        "definition": "Valeur d’un nombre sans son signe."
+      },
+      {
+        "terme": "Opposé",
+        "definition": "Nombre de même distance à zéro et de signe contraire."
+      },
+      {
+        "terme": "Somme algébrique",
+        "definition": "Suite d’additions et de soustractions de relatifs."
+      },
+      {
+        "terme": "Origine",
+        "definition": "Point d’abscisse 0 sur une droite graduée."
+      },
+      {
+        "terme": "Nombre négatif",
+        "definition": "Nombre précédé du signe moins, inférieur à 0."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’opposé de a ?",
+        "back": "Le nombre de même distance à zéro et de signe contraire."
+      },
+      {
+        "tag": "Comparer",
+        "front": "Entre deux négatifs, lequel est le plus grand ?",
+        "back": "Celui qui a la plus petite distance à zéro."
+      },
+      {
+        "tag": "Addition",
+        "front": "Deux nombres de même signe ?",
+        "back": "Signe commun, somme des distances."
+      },
+      {
+        "tag": "Addition",
+        "front": "Deux nombres de signes contraires ?",
+        "back": "Signe du plus éloigné de 0, différence des distances."
+      },
+      {
+        "tag": "Soustraction",
+        "front": "Que fait-on pour soustraire un relatif ?",
+        "back": "On ajoute son opposé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer une somme algébrique ?",
+        "back": "Supprimer les parenthèses, regrouper positifs et négatifs."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Repérer un nombre relatif sur une droite graduée, trouver son opposé et sa distance à zéro, comparer, additionner et soustraire des nombres relatifs et calculer une somme algébrique.",
+    "schemas": [
+      {
+        "id": "5e-maths-05-relatifs",
+        "titre": "Droite graduée, opposés et addition",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée avec les nombres relatifs moins trois virgule cinq, deux et leurs opposés, et règles d’addition\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les nombres relatifs sur une droite graduée</text>\n  <line x1=\"40\" y1=\"115\" x2=\"680\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><polygon points=\"680,115 668,109 668,121\" fill=\"#0F172A\"/>\n  <line x1=\"120\" y1=\"108\" x2=\"120\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"120\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">-4</text><line x1=\"180\" y1=\"108\" x2=\"180\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">-3</text><line x1=\"240\" y1=\"108\" x2=\"240\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"240\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">-2</text><line x1=\"300\" y1=\"108\" x2=\"300\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"300\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">-1</text><line x1=\"360\" y1=\"108\" x2=\"360\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">0</text><line x1=\"420\" y1=\"108\" x2=\"420\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"420\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+1</text><line x1=\"480\" y1=\"108\" x2=\"480\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"480\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+2</text><line x1=\"540\" y1=\"108\" x2=\"540\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+3</text><line x1=\"600\" y1=\"108\" x2=\"600\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">+4</text>\n  <circle cx=\"150\" cy=\"115\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"570\" cy=\"115\" r=\"7\" fill=\"#3B82F6\"/>\n  <text x=\"150\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">A(-3,5)</text><text x=\"570\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">A’(+3,5)</text>\n  <path d=\"M 150 70 Q 360 30 570 70\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <text x=\"360\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">opposés : même distance à zéro (3,5)</text>\n  <text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparer : -2 > -7 (plus proche de 0)</text>\n  <rect x=\"30\" y=\"190\" width=\"320\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"190\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Même signe</text><text x=\"190\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">on garde le signe,</text><text x=\"190\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">on additionne les distances</text><text x=\"190\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">(-4,5) + (-2,5) = -7</text>\n  <rect x=\"370\" y=\"190\" width=\"320\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"530\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Signes contraires</text><text x=\"530\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">signe du plus éloigné de 0,</text><text x=\"530\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">on soustrait les distances</text><text x=\"530\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">(+3) + (-8) = -5</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$-3{,}5$ et $+3{,}5$ sont opposés : même distance à zéro, signes contraires."
+          },
+          {
+            "num": 2,
+            "label": "Entre deux négatifs, le plus grand est le plus proche de $0$ : $-2 > -7$."
+          },
+          {
+            "num": 3,
+            "label": "Même signe : on additionne les distances ; signes contraires : on les soustrait."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-06-graphiques",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Représentation graphique d’un tableau de correspondance",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Lire et placer les coordonnées (abscisse ; ordonnée) d’un point dans un repère.",
+      "Construire la représentation graphique d’un tableau de correspondance.",
+      "Lire des valeurs sur un graphique.",
+      "Reconnaître graphiquement une situation de proportionnalité."
+    ],
+    "prerequis": [
+      "Droite graduée et nombres relatifs (chapitre 5).",
+      "Tableaux de proportionnalité (chapitre 4).",
+      "Utilisation de la règle et de l’équerre."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Sur une droite graduée, le point d'abscisse $-2$ est :",
+        "options": [
+          "À droite de $0$",
+          "À gauche de $0$",
+          "En $0$",
+          "Impossible"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les abscisses négatives sont à gauche de l’origine."
+      },
+      {
+        "question": "Dans un tableau de proportionnalité, quel est le coefficient entre $2\\,;\\,4$ et $6\\,;\\,12$ ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$6$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$6 \\div 2 = 3$ et $12 \\div 4 = 3$."
+      },
+      {
+        "question": "Combien y a-t-il de droites graduées dans un repère du plan ?",
+        "options": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux droites perpendiculaires."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Repère du plan et coordonnées",
+        "introduction": [
+          "Sur un plan de Dakar, on repère une adresse avec une rue et un numéro. En mathématiques, on repère un point du plan avec deux nombres : ses coordonnées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le repère orthogonal",
+            "contenu": [
+              "Un **repère orthogonal** du plan est formé de deux droites graduées **perpendiculaires** qui se coupent en leur origine commune $O$ de coordonnées $(0\\,;\\,0)$. La droite horizontale est l'**axe des abscisses** ; la droite verticale est l'**axe des ordonnées**. Sur chaque axe, on choisit une unité de longueur ; elle peut être différente sur les deux axes.",
+              "Les deux axes partagent le plan en quatre régions. Dans la région en haut à droite, abscisse et ordonnée sont positives ; en haut à gauche, l'abscisse est négative et l'ordonnée positive ; en bas à gauche, les deux sont négatives ; en bas à droite, l'abscisse est positive et l'ordonnée négative. Les nombres relatifs du chapitre précédent permettent donc de repérer n'importe quel point du plan."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Lire et placer un point",
+            "contenu": [
+              "Tout point $M$ du plan est repéré par un couple $(x\\,;\\,y)$ : $x$ est son **abscisse**, lue sur l'axe horizontal, et $y$ son **ordonnée**, lue sur l'axe vertical. On écrit $M(x\\,;\\,y)$. Pour placer $A(3\\,;\\,2)$, on part de $O$, on avance de $3$ unités vers la droite puis on monte de $2$ unités.",
+              "Pour lire les coordonnées d'un point, on trace mentalement les perpendiculaires aux axes qui passent par ce point : celle qui coupe l'axe horizontal donne l'abscisse, celle qui coupe l'axe vertical donne l'ordonnée. Avec des relatifs : $B(-2\\,;\\,3)$ est à gauche et en haut ; $C(-4\\,;\\,-1)$ est à gauche et en bas ; $D(1\\,;\\,-3)$ est à droite et en bas. L'origine est $O(0\\,;\\,0)$ et tout point de l'axe des abscisses a une ordonnée nulle."
+            ],
+            "attention": "Méthode et pièges fréquents : on écrit toujours (abscisse ; ordonnée), c'est-à-dire (horizontal ; vertical). Le point $A(3\\,;\\,2)$ n'est pas au même endroit que $B(2\\,;\\,3)$. Vérifie aussi les graduations : une case ne vaut pas toujours une unité."
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-06-graphiques"
+        ]
+      },
+      {
+        "titre": "Représenter un tableau de correspondance",
+        "introduction": [
+          "Un tableau de correspondance associe à chaque valeur d'une grandeur une valeur d'une autre grandeur. Le graphique rend la lecture immédiate."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Construire le graphique",
+            "contenu": [
+              "Chaque colonne d'un tableau à deux lignes fournit un couple $(x\\,;\\,y)$ et donc un point du repère. Si l'on relève la température à Tambacounda selon l'heure, on porte l'heure sur l'axe des abscisses et la température sur l'axe des ordonnées. Le tableau $x : 6\\,;\\,9\\,;\\,12\\,;\\,15$ et $y : 24\\,;\\,29\\,;\\,36\\,;\\,38$ donne les points $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$ et $(15\\,;\\,38)$.",
+              "Pour tracer, on choisit d'abord une **échelle** adaptée : par exemple $1$ cm pour $3$ h en abscisse et $1$ cm pour $5$ °C en ordonnée, de façon que tous les points tiennent sur la feuille. On gradue les axes, on indique les unités, on place chaque point avec précision, puis on relie les points si le phénomène varie de façon continue, comme une température. Si les valeurs sont isolées (le nombre d'élèves de chaque classe), on ne relie pas."
+            ],
+            "methode": {
+              "titre": "Tracer un graphique",
+              "etapes": [
+                "Choisir une échelle sur chaque axe pour que tous les points soient visibles.",
+                "Graduer les axes et noter les grandeurs et les unités.",
+                "Placer les points $(x\\,;\\,y)$ du tableau avec précision.",
+                "Relier les points si la grandeur varie de façon continue."
+              ]
+            },
+            "tableau": {
+              "titre": "Température à Tambacounda",
+              "headers": [
+                "Heure (h)",
+                "$6$",
+                "$9$",
+                "$12$",
+                "$15$"
+              ],
+              "rows": [
+                [
+                  "Température (°C)",
+                  "$24$",
+                  "$29$",
+                  "$36$",
+                  "$38$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Lire des valeurs sur le graphique",
+            "contenu": [
+              "Une fois le graphique tracé, on peut y lire des valeurs qui ne sont pas dans le tableau. Pour trouver la température à $10$ h, on part de $10$ sur l'axe horizontal, on monte jusqu'à la courbe puis on lit l'ordonnée correspondante. On obtient environ $31$ °C : c'est une valeur approchée, car on suppose que la température varie régulièrement entre deux relevés.",
+              "On peut aussi lire dans l'autre sens : à quelle heure la température atteint-elle $33$ °C ? On part de $33$ sur l'axe vertical, on va jusqu'à la courbe puis on descend sur l'axe horizontal : environ $10$ h $30$. La lecture graphique donne des valeurs approchées ; un calcul donne des valeurs exactes."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Proportionnalité et graphique",
+        "introduction": [
+          "Quand deux grandeurs sont proportionnelles, leur graphique a une forme très particulière : c'est un moyen rapide de la reconnaître."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le critère graphique",
+            "contenu": [
+              "Si les points d'un graphique sont **alignés** sur une droite qui **passe par l'origine** $O(0\\,;\\,0)$, alors la situation est une situation de **proportionnalité**. Réciproquement, un tableau de proportionnalité se représente par des points alignés avec l'origine. Les deux conditions sont nécessaires : des points alignés sur une droite qui ne passe pas par $O$ ne traduisent pas une proportionnalité.",
+              "Exemple : une vendeuse de tissu à Saint-Louis vend à $1\\,500$ FCFA le mètre. Le tableau $1\\,;\\,2\\,;\\,3$ mètres et $1\\,500\\,;\\,3\\,000\\,;\\,4\\,500$ FCFA donne des points alignés avec l'origine : le prix est proportionnel à la longueur. À l'inverse, la taille d'un enfant selon l'âge, $(10\\,;\\,140)$, $(12\\,;\\,150)$ et $(14\\,;\\,160)$, forme une droite qui ne passe pas par $O$ : ce n'est pas proportionnel, car $\\frac{140}{10} = 14$ et $\\frac{150}{12} = 12{,}5$."
+            ],
+            "formules": [
+              "y = k \\times x \\quad \\text{(droite passant par } O\\text{, } k \\text{ coefficient de proportionnalité)}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Utiliser le graphique pour calculer",
+            "contenu": [
+              "Quand le graphique est une droite passant par $O$, on lit le coefficient de proportionnalité sur un point : si la droite passe par $(2\\,;\\,3\\,000)$, le coefficient est $\\frac{3\\,000}{2} = 1\\,500$. On peut alors calculer toute autre valeur : pour $5$ m, le prix est $5 \\times 1\\,500 = 7\\,500$ FCFA, et pour $12\\,000$ FCFA, la longueur est $\\frac{12\\,000}{1\\,500} = 8$ m.",
+              "Pour la vitesse, la distance parcourue est proportionnelle à la durée : un car qui roule à vitesse constante de $60$ km/h donne les points $(1\\,;\\,60)$, $(2\\,;\\,120)$ et $(3\\,;\\,180)$, alignés avec $O$. En $2{,}5$ h, il parcourt $150$ km. Un graphique est donc à la fois un outil de lecture, de contrôle et de calcul."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Lire des coordonnées",
+        "enonce": "Dans un repère, on place $A(3\\,;\\,2)$, $B(-2\\,;\\,3)$, $C(-4\\,;\\,-1)$ et $D(1\\,;\\,-3)$. Dans quelle région du plan est chaque point ? Les points $A(3\\,;\\,2)$ et $E(2\\,;\\,3)$ sont-ils confondus ?",
+        "corrige_etapes": [
+          "$A$ : abscisse et ordonnée positives, région en haut à droite.",
+          "$B$ : abscisse négative et ordonnée positive, en haut à gauche ; $C$ : les deux négatives, en bas à gauche ; $D$ : abscisse positive et ordonnée négative, en bas à droite.",
+          "$A(3\\,;\\,2)$ et $E(2\\,;\\,3)$ sont deux points différents : on écrit toujours abscisse puis ordonnée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Tracer un graphique",
+        "enonce": "Température à Tambacounda : $6$ h, $24$ °C ; $9$ h, $29$ °C ; $12$ h, $36$ °C ; $15$ h, $38$ °C. Placer les points, les relier et lire la température à $10$ h.",
+        "corrige_etapes": [
+          "Axes : heure en abscisse ($1$ cm pour $3$ h), température en ordonnée ($1$ cm pour $5$ °C).",
+          "Points : $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$, $(15\\,;\\,38)$, reliés par des segments.",
+          "À $10$ h, on lit environ $31$ °C : entre $29$ °C à $9$ h et $36$ °C à $12$ h, c'est une valeur approchée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Proportionnel ou non ?",
+        "enonce": "Le tissu coûte $1\\,500$ FCFA le mètre : $1\\,;\\,2\\,;\\,3$ m pour $1\\,500\\,;\\,3\\,000\\,;\\,4\\,500$ FCFA. La taille d'un enfant : $(10\\,;\\,140)$, $(12\\,;\\,150)$, $(14\\,;\\,160)$. Ces situations sont-elles proportionnelles ?",
+        "corrige_etapes": [
+          "Tissu : les points $(1\\,;\\,1\\,500)$, $(2\\,;\\,3\\,000)$ et $(3\\,;\\,4\\,500)$ sont alignés avec l'origine, avec le coefficient $1\\,500$ : c'est proportionnel.",
+          "Taille : $\\frac{140}{10} = 14$ et $\\frac{150}{12} = 12{,}5$ ne sont pas égaux.",
+          "Les points sont alignés mais la droite ne passe pas par l’origine : ce n’est pas proportionnel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Distance et durée",
+        "enonce": "Un car roule à vitesse constante : $(1\\,;\\,60)$, $(2\\,;\\,120)$, $(3\\,;\\,180)$ pour (durée en h ; distance en km). Quel est le coefficient ? Quelle distance en $2{,}5$ h ? Quelle durée pour $210$ km ?",
+        "corrige_etapes": [
+          "Coefficient : $\\frac{60}{1} = \\frac{120}{2} = \\frac{180}{3} = 60$ : c'est la vitesse, $60$ km/h.",
+          "Distance en $2{,}5$ h : $2{,}5 \\times 60 = 150$ km.",
+          "Durée pour $210$ km : $\\frac{210}{60} = 3{,}5$ h, soit $3$ h $30$ min."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Lecture de graphique",
+        "enonce": "Sur le graphique de la température, à quelle heure environ atteint-on $33$ °C ? Pourquoi la lecture n'est-elle qu'approchée ?",
+        "corrige_etapes": [
+          "On part de $33$ sur l'axe des ordonnées, on atteint la courbe entre $9$ h ($29$ °C) et $12$ h ($36$ °C), puis on descend sur l'axe des abscisses.",
+          "On lit environ $10$ h $30$.",
+          "La valeur est approchée car on suppose que la température varie régulièrement entre deux relevés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le poisson de Saint-Louis",
+        "enonce": "Un vendeur de Saint-Louis note le prix du poisson : $2$ kg pour $3\\,000$ FCFA, $4$ kg pour $6\\,000$ FCFA, $6$ kg pour $9\\,000$ FCFA. 1) Construire le graphique (masse en abscisse). 2) Les points sont-ils alignés avec l'origine ? Conclure. 3) Donner le coefficient. 4) Calculer le prix de $5$ kg et la masse achetée avec $12\\,000$ FCFA.",
+        "corrige_etapes": [
+          "1) Points $(2\\,;\\,3\\,000)$, $(4\\,;\\,6\\,000)$ et $(6\\,;\\,9\\,000)$, avec une échelle de $1$ cm pour $1$ kg et $1$ cm pour $1\\,500$ FCFA.",
+          "2) Les points sont alignés sur une droite qui passe par l'origine $O$ : le prix est proportionnel à la masse.",
+          "3) Coefficient : $\\frac{3\\,000}{2} = 1\\,500$ FCFA par kg.",
+          "4) Prix de $5$ kg : $5 \\times 1\\,500 = 7\\,500$ FCFA. Masse pour $12\\,000$ FCFA : $\\frac{12\\,000}{1\\,500} = 8$ kg."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Comment s'appelle l'axe horizontal ?",
+        "options": [
+          "Axe des ordonnées",
+          "Axe des abscisses",
+          "Origine",
+          "Diagonale"
+        ],
+        "correctIndex": 1,
+        "explanation": "Horizontal : abscisses ; vertical : ordonnées."
+      },
+      {
+        "question": "Dans $M(4\\,;\\,-2)$, l'abscisse vaut :",
+        "options": [
+          "$4$",
+          "$-2$",
+          "$2$",
+          "$-4$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On lit toujours l’abscisse en premier."
+      },
+      {
+        "question": "Les coordonnées de l'origine sont :",
+        "options": [
+          "$(1\\,;\\,1)$",
+          "$(0\\,;\\,0)$",
+          "$(0\\,;\\,1)$",
+          "$(1\\,;\\,0)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’origine O est (0 ; 0)."
+      },
+      {
+        "question": "Le point $(-3\\,;\\,2)$ est situé :",
+        "options": [
+          "En haut à droite",
+          "En haut à gauche",
+          "En bas à gauche",
+          "En bas à droite"
+        ],
+        "correctIndex": 1,
+        "explanation": "Abscisse négative : à gauche ; ordonnée positive : en haut."
+      },
+      {
+        "question": "Pour tracer le graphique d'un tableau, chaque colonne donne :",
+        "options": [
+          "Un segment",
+          "Un point",
+          "Une droite",
+          "Un angle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque colonne donne un couple, donc un point."
+      },
+      {
+        "question": "Des points alignés sur une droite passant par l'origine traduisent :",
+        "options": [
+          "Une proportionnalité",
+          "Une addition",
+          "Un hasard",
+          "Un pourcentage"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le critère graphique de proportionnalité."
+      },
+      {
+        "question": "Les points $(10\\,;\\,140)$, $(12\\,;\\,150)$, $(14\\,;\\,160)$ sont alignés mais la droite ne passe pas par $O$ : la situation est :",
+        "options": [
+          "Proportionnelle",
+          "Non proportionnelle",
+          "Impossible",
+          "Nulle"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il manque le passage par l’origine."
+      },
+      {
+        "question": "Si la droite passe par $(2\\,;\\,3\\,000)$, le coefficient vaut :",
+        "options": [
+          "$1,500$",
+          "$6,000$",
+          "$3,002$",
+          "$3,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3\\,000 \\div 2 = 1\\,500$."
+      },
+      {
+        "question": "À $60$ km/h, la distance en $2{,}5$ h est :",
+        "options": [
+          "$62{,}5$ km",
+          "$150$ km",
+          "$120$ km",
+          "$24$ km"
+        ],
+        "correctIndex": 1,
+        "explanation": "$2{,}5 \\times 60 = 150$."
+      },
+      {
+        "question": "Une lecture sur un graphique entre deux relevés donne :",
+        "options": [
+          "Une valeur exacte",
+          "Une valeur approchée",
+          "Toujours zéro",
+          "Une erreur"
+        ],
+        "correctIndex": 1,
+        "explanation": "On suppose une variation régulière."
+      },
+      {
+        "question": "Pourquoi choisit-on une échelle ?",
+        "options": [
+          "Pour que tous les points tiennent dans le repère",
+          "Pour changer les valeurs",
+          "Pour effacer les axes",
+          "Pour supprimer les unités"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle adapte le graphique à la feuille."
+      }
+    ],
+    "fiche_memo": [
+      "Un repère orthogonal : deux axes perpendiculaires, origine $O(0\\,;\\,0)$.",
+      "Coordonnées : (abscisse ; ordonnée), c’est-à-dire (horizontal ; vertical).",
+      "Chaque colonne d’un tableau de correspondance donne un point du graphique.",
+      "On choisit une échelle, on gradue, on place les points, on relie si la grandeur est continue.",
+      "Proportionnalité : points alignés avec l’origine O.",
+      "Sur une droite passant par $O$, le coefficient est $y \\div x$ pour n'importe quel point."
+    ],
+    "lexique": [
+      {
+        "terme": "Repère",
+        "definition": "Système de deux axes gradués qui permet de situer les points du plan."
+      },
+      {
+        "terme": "Abscisse",
+        "definition": "Première coordonnée, lue sur l’axe horizontal."
+      },
+      {
+        "terme": "Ordonnée",
+        "definition": "Seconde coordonnée, lue sur l’axe vertical."
+      },
+      {
+        "terme": "Origine",
+        "definition": "Point d'intersection des axes, de coordonnées $(0\\,;\\,0)$."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Longueur choisie pour représenter une unité sur un axe."
+      },
+      {
+        "terme": "Tableau de correspondance",
+        "definition": "Tableau qui associe des valeurs d’une grandeur à celles d’une autre."
+      },
+      {
+        "terme": "Alignés",
+        "definition": "Situés sur une même droite."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notation",
+        "front": "Comment note-t-on un point ?",
+        "back": "$M(x\\,;\\,y)$ : abscisse puis ordonnée."
+      },
+      {
+        "tag": "Ordre",
+        "front": "Quel axe est horizontal ?",
+        "back": "L’axe des abscisses."
+      },
+      {
+        "tag": "Construction",
+        "front": "Que donne une colonne du tableau ?",
+        "back": "Un point du graphique."
+      },
+      {
+        "tag": "Critère",
+        "front": "Quand le graphique traduit-il une proportionnalité ?",
+        "back": "Si les points sont alignés avec l’origine."
+      },
+      {
+        "tag": "Lecture",
+        "front": "Une lecture entre deux points donne ?",
+        "back": "Une valeur approchée."
+      },
+      {
+        "tag": "Coefficient",
+        "front": "Comment le lire ?",
+        "back": "$y \\div x$ pour un point de la droite."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Lire et placer les coordonnées d’un point dans un repère, représenter graphiquement un tableau de correspondance et reconnaître graphiquement une situation de proportionnalité.",
+    "schemas": [
+      {
+        "id": "5e-maths-06-graphiques",
+        "titre": "Représentation graphique d’un tableau de correspondance",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère avec les points de la température à Tambacounda aux heures 6, 9, 12 et 15, et critère graphique de proportionnalité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"260\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Température à Tambacounda selon l’heure</text>\n  <line x1=\"80\" y1=\"260\" x2=\"560\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"50\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"560,260 548,254 548,266\" fill=\"#0F172A\"/><polygon points=\"80,50 74,62 86,62\" fill=\"#0F172A\"/>\n  <line x1=\"80\" y1=\"256\" x2=\"80\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"80\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><line x1=\"170\" y1=\"256\" x2=\"170\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"170\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">3</text><line x1=\"260\" y1=\"256\" x2=\"260\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">6</text><line x1=\"350\" y1=\"256\" x2=\"350\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"350\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">9</text><line x1=\"440\" y1=\"256\" x2=\"440\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"440\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">12</text><line x1=\"530\" y1=\"256\" x2=\"530\" y2=\"264\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"530\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15</text>\n  <line x1=\"76\" y1=\"260\" x2=\"84\" y2=\"260\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"260\" x2=\"540\" y2=\"260\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">0</text><line x1=\"76\" y1=\"210\" x2=\"84\" y2=\"210\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"210\" x2=\"540\" y2=\"210\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">10</text><line x1=\"76\" y1=\"160\" x2=\"84\" y2=\"160\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"160\" x2=\"540\" y2=\"160\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20</text><line x1=\"76\" y1=\"110\" x2=\"84\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"110\" x2=\"540\" y2=\"110\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">30</text><line x1=\"76\" y1=\"60\" x2=\"84\" y2=\"60\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"84\" y1=\"60\" x2=\"540\" y2=\"60\" stroke=\"#CBD5E1\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"64\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">40</text>\n  <text x=\"310\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Heure (h)</text><text x=\"40\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">°C</text>\n  <polyline points=\"260,140 350,115 440,80 530,70\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <circle cx=\"260\" cy=\"140\" r=\"6\" fill=\"#E85D3F\"/><text x=\"260\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(6 ; 24)</text><circle cx=\"350\" cy=\"115\" r=\"6\" fill=\"#E85D3F\"/><text x=\"350\" y=\"103\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(9 ; 29)</text><circle cx=\"440\" cy=\"80\" r=\"6\" fill=\"#E85D3F\"/><text x=\"440\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(12 ; 36)</text><circle cx=\"530\" cy=\"70\" r=\"6\" fill=\"#E85D3F\"/><text x=\"530\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">(15 ; 38)</text>\n  <rect x=\"580\" y=\"60\" width=\"130\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proportionnalité</text><text x=\"645\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Points alignés</text><text x=\"645\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ET</text><text x=\"645\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">droite passant</text><text x=\"645\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par l’origine O</text><text x=\"645\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">(abscisse ; ordonnée)</text><text x=\"645\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">horizontal ; vertical</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque colonne du tableau donne un point $(x\\,;\\,y)$ : $(6\\,;\\,24)$, $(9\\,;\\,29)$, $(12\\,;\\,36)$, $(15\\,;\\,38)$."
+          },
+          {
+            "num": 2,
+            "label": "On porte l’heure en abscisse et la température en ordonnée, avec une échelle sur chaque axe."
+          },
+          {
+            "num": 3,
+            "label": "Proportionnalité : points alignés sur une droite passant par l'origine $O$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-07-symetrie-centrale",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Symétrie centrale",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Construire le symétrique d’un point, d’un segment, d’une droite et d’un cercle par rapport à un point O.",
+      "Connaître et utiliser les propriétés de conservation de la symétrie centrale.",
+      "Identifier le centre de symétrie d’une figure usuelle.",
+      "Rédiger une justification simple à l’aide de la symétrie centrale."
+    ],
+    "prerequis": [
+      "Milieu d’un segment.",
+      "Usage de la règle, du compas et du rapporteur.",
+      "Droites parallèles et angles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le milieu d'un segment $[AB]$ de longueur $8$ cm ?",
+        "options": [
+          "Le point à $4$ cm de $A$ et de $B$",
+          "Le point $A$",
+          "Le point à $8$ cm de $A$",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le milieu est à égale distance des deux extrémités."
+      },
+      {
+        "question": "Combien mesure un demi-tour en degrés ?",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$360°$",
+          "$45°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un demi-tour est une rotation de 180 degrés."
+      },
+      {
+        "question": "Que signifie « deux droites parallèles » ?",
+        "options": [
+          "Elles se coupent",
+          "Elles ne se coupent jamais",
+          "Elles sont égales",
+          "Elles sont perpendiculaires"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux droites parallèles ne se rencontrent pas."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Symétrique d’un point",
+        "introduction": [
+          "Sur un pagne tissé à Thiès, le motif se répète en tournant d'un demi-tour autour d'un point central : chaque élément a un « jumeau » de l'autre côté du centre. C'est l'idée de la symétrie centrale."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition",
+            "contenu": [
+              "Deux points $A$ et $A'$ sont **symétriques par rapport à un point $O$** lorsque $O$ est le **milieu** du segment $[AA']$. Le point $O$ s'appelle le **centre de symétrie**. On dit aussi que $A'$ est l'image de $A$ par la symétrie de centre $O$. Le symétrique de $O$ est $O$ lui-même.",
+              "La symétrie centrale correspond à un **demi-tour** (une rotation de $180°$) autour de $O$. Si l'on fait pivoter la feuille d'un demi-tour autour de $O$, le point $A$ vient se placer exactement sur $A'$ et inversement. Comme $O$ est le milieu, les points $A$, $O$ et $A'$ sont alignés et $OA = OA'$."
+            ],
+            "formules": [
+              "O \\text{ milieu de } [AA'] \\iff OA = OA' \\text{ et } A, O, A' \\text{ alignés}"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Construire le symétrique d’un point",
+            "contenu": [
+              "Pour construire le symétrique $A'$ du point $A$ par rapport à $O$, on trace la demi-droite $[AO)$. On pointe le compas en $O$ avec l'écartement $OA$, puis on reporte cette longueur de l'autre côté de $O$ sur la demi-droite. On marque $A'$ et on code l'égalité $OA = OA'$.",
+              "Dans un repère centré en $O$, c'est encore plus simple : le symétrique de $A(x\\,;\\,y)$ est $A'(-x\\,;\\,-y)$. Ainsi le symétrique de $A(3\\,;\\,2)$ est $A'(-3\\,;\\,-2)$, celui de $B(-1\\,;\\,4)$ est $B'(1\\,;\\,-4)$ et celui de $C(2\\,;\\,-3)$ est $C'(-2\\,;\\,3)$. Les abscisses et les ordonnées sont changées en leurs opposés.",
+              "Pour vérifier une construction, on contrôle trois choses : les points $A$, $O$ et $A'$ sont alignés, les distances $OA$ et $OA'$ sont égales, et $O$ se trouve bien entre $A$ et $A'$. Une erreur fréquente consiste à reporter la longueur $AA'$ au lieu de $OA$, ou à placer $A'$ du même côté de $O$ que $A$. Sur un quadrillage, on compte les carreaux : pour passer de $A$ à $O$, on fait par exemple trois carreaux vers la droite et deux vers le haut ; pour aller de $O$ à $A'$, on refait exactement le même déplacement."
+            ],
+            "methode": {
+              "titre": "Construire A’ symétrique de A par rapport à O",
+              "etapes": [
+                "Tracer la demi-droite [AO).",
+                "Pointer le compas en O avec l’écartement OA.",
+                "Reporter la longueur de l’autre côté de O et marquer A’.",
+                "Coder OA = OA’ et vérifier que O est le milieu de [AA’]."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-07-symetrie-centrale"
+        ]
+      },
+      {
+        "titre": "Symétrique d’une figure et conservation",
+        "introduction": [
+          "Pour obtenir le symétrique d'une figure, il suffit de construire le symétrique de quelques points bien choisis, puis de relier les images."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Segments, droites, cercles, polygones",
+            "contenu": [
+              "Pour tracer le symétrique d'un **segment** $[AB]$, on construit $A'$ et $B'$ puis on trace $[A'B']$. Pour un **polygone**, on construit le symétrique de chaque sommet et on les relie dans le même ordre. Pour une **droite** $(d)$, il suffit de construire les symétriques de deux de ses points ; la droite $(d')$ obtenue est parallèle à $(d)$. Pour un **cercle** de centre $I$ et de rayon $r$, son symétrique est le cercle de centre $I'$ (symétrique de $I$) et de même rayon $r$.",
+              "Dans le triangle $ABC$ de la figure, les sommets $A$, $B$, $C$ ont pour symétriques $A'$, $B'$, $C'$ ; le triangle $A'B'C'$ est le symétrique du triangle $ABC$. Les segments $[AA']$, $[BB']$ et $[CC']$ ont tous le même milieu $O$."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Propriétés de conservation",
+            "contenu": [
+              "La symétrie centrale **conserve** les longueurs, l'alignement, les mesures d'angles, le parallélisme et les aires. Concrètement : $A'B' = AB$ ; trois points alignés ont des images alignées ; un angle $\\widehat{ABC}$ a la même mesure que $\\widehat{A'B'C'}$ ; deux droites parallèles ont des images parallèles ; un triangle d'aire $12$ cm² a pour image un triangle d'aire $12$ cm².",
+              "Une propriété particulière : le symétrique d'une droite $(d)$ par rapport à $O$ est une droite $(d')$ **parallèle** à $(d)$. Si $O$ est sur $(d)$, alors $(d') = (d)$. Cette propriété distingue la symétrie centrale de la symétrie axiale, où l'image d'une droite coupe souvent l'axe."
+            ],
+            "attention": "Méthode et pièges fréquents : l'image d'une droite par une symétrie centrale est une droite parallèle, jamais une droite sécante. Pour construire un symétrique, on mesure toujours à partir de $O$ et pas à partir de $A$. Ne confonds pas symétrie centrale (un point) et symétrie axiale (une droite) : l'image d'un triangle est « retournée » dans les deux cas, mais le procédé est différent.",
+            "tableau": {
+              "titre": "Ce que conserve la symétrie centrale",
+              "headers": [
+                "Grandeur",
+                "Avant",
+                "Après"
+              ],
+              "rows": [
+                [
+                  "Longueur",
+                  "$AB = 5$ cm",
+                  "$A'B' = 5$ cm"
+                ],
+                [
+                  "Angle",
+                  "$\\widehat{ABC} = 62°$",
+                  "$\\widehat{A'B'C'} = 62°$"
+                ],
+                [
+                  "Aire",
+                  "$12$ cm²",
+                  "$12$ cm²"
+                ],
+                [
+                  "Direction d’une droite",
+                  "$(d)$",
+                  "$(d') \\parallel (d)$"
+                ],
+                [
+                  "Rayon d’un cercle",
+                  "$3$ cm",
+                  "$3$ cm"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Centre de symétrie d’une figure",
+        "introduction": [
+          "Certaines figures sont leur propre image par un demi-tour : on dit qu'elles ont un centre de symétrie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Définition et exemples",
+            "contenu": [
+              "Un point $O$ est un **centre de symétrie** d'une figure $F$ lorsque le symétrique de tout point de $F$ par rapport à $O$ appartient encore à $F$. Test pratique : on fait tourner la figure d'un demi-tour autour de $O$ ; si elle se superpose exactement à elle-même, $O$ est un centre de symétrie.",
+              "Un **segment** a pour centre de symétrie son milieu. Un **cercle** a pour centre de symétrie son centre. Un **parallélogramme**, un **rectangle**, un **losange** et un **carré** ont pour centre de symétrie le point d'intersection de leurs diagonales. En revanche, un **triangle** équilatéral, un trapèze quelconque et un pentagone régulier n'ont pas de centre de symétrie."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Utiliser la symétrie pour justifier",
+            "contenu": [
+              "La symétrie centrale permet de justifier des égalités sans calcul. Dans un parallélogramme $ABCD$ de centre $O$, le symétrique de $A$ est $C$ et celui de $B$ est $D$. Le symétrique du côté $[AB]$ est donc $[CD]$ : on en déduit $AB = CD$ et $(AB) \\parallel (CD)$. Si $AB = 5$ cm et $BC = 3$ cm, alors $CD = 5$ cm, $AD = 3$ cm et le périmètre vaut $2 \\times (5 + 3) = 16$ cm.",
+              "Pour rédiger, on cite la propriété utilisée : « Les points $B$ et $D$ sont symétriques par rapport à $O$, et la symétrie centrale conserve les longueurs, donc ... ». Sur un plan de Dakar, une place circulaire dont le centre est le point de croisement de deux avenues diamétralement opposées illustre ce principe : chaque point de la place a un point « en face », de l'autre côté du centre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Image d’un triangle",
+                "enonce": "Le triangle $ABC$ a pour côtés $AB = 5$ cm, $BC = 6$ cm et $AC = 7$ cm. Soit $A'B'C'$ son symétrique par rapport à $O$. Quelles sont les longueurs de $A'B'C'$ et son périmètre ?",
+                "etapes": [
+                  "La symétrie conserve les longueurs : $A'B' = 5$ cm, $B'C' = 6$ cm et $A'C' = 7$ cm.",
+                  "Périmètre : $5 + 6 + 7 = 18$ cm, le même que celui de $ABC$."
+                ],
+                "conclusion": "Le triangle $A'B'C'$ est superposable à $ABC$ et son périmètre vaut $18$ cm."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Symétriques dans un repère",
+        "enonce": "Dans un repère d'origine $O$, donner les symétriques par rapport à $O$ de $A(3\\,;\\,2)$, $B(-1\\,;\\,4)$, $C(2\\,;\\,-3)$ et $D(0\\,;\\,5)$.",
+        "corrige_etapes": [
+          "Le symétrique de $(x\\,;\\,y)$ par rapport à $O$ est $(-x\\,;\\,-y)$.",
+          "$A'(-3\\,;\\,-2)$ ; $B'(1\\,;\\,-4)$ ; $C'(-2\\,;\\,3)$.",
+          "$D'(0\\,;\\,-5)$ : l'abscisse $0$ reste $0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter avec les propriétés",
+        "enonce": "Par la symétrie de centre $O$, $A'B'C'$ est l'image de $ABC$. On donne $AB = 4{,}5$ cm, $\\widehat{ABC} = 62°$ et l'aire de $ABC$ vaut $12$ cm². Donner $A'B'$, $\\widehat{A'B'C'}$ et l'aire de $A'B'C'$. Que peut-on dire de $(AB)$ et $(A'B')$ ?",
+        "corrige_etapes": [
+          "La symétrie conserve les longueurs : $A'B' = 4{,}5$ cm.",
+          "Elle conserve les angles : $\\widehat{A'B'C'} = 62°$ ; elle conserve les aires : $12$ cm².",
+          "L'image d'une droite est une droite parallèle : $(A'B') \\parallel (AB)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Centres de symétrie",
+        "enonce": "Parmi ces figures, lesquelles ont un centre de symétrie : segment, cercle, carré, triangle équilatéral, parallélogramme, trapèze quelconque, losange ?",
+        "corrige_etapes": [
+          "Ont un centre de symétrie : le segment (son milieu), le cercle (son centre), le carré, le parallélogramme et le losange (intersection de leurs diagonales).",
+          "N'ont pas de centre de symétrie : le triangle équilatéral et le trapèze quelconque.",
+          "Pour tester, on imagine un demi-tour autour du point : la figure doit se superposer à elle-même."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le parallélogramme",
+        "enonce": "$ABCD$ est un parallélogramme de centre $O$, avec $AB = 5$ cm et $BC = 3$ cm. Quel est le symétrique de $A$ ? de $B$ ? de $[AB]$ ? Donner $CD$, $AD$ et le périmètre.",
+        "corrige_etapes": [
+          "Le centre $O$ est le milieu des diagonales : le symétrique de $A$ est $C$ et celui de $B$ est $D$.",
+          "Le symétrique de $[AB]$ est $[CD]$, donc $CD = AB = 5$ cm et $(AB) \\parallel (CD)$.",
+          "De même $AD = BC = 3$ cm. Périmètre : $2 \\times (5 + 3) = 16$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le motif du pagne",
+        "enonce": "Sur un motif de pagne de Thiès, un point $A$ est à $4$ cm du centre $O$. Où se trouve son symétrique $A'$ ? Quelle est la longueur $AA'$ ? Un triangle du motif d'aire $12$ cm² a pour image un triangle : quelle aire ?",
+        "corrige_etapes": [
+          "$A'$ est sur la demi-droite opposée à $[OA)$, à $4$ cm de $O$ car $OA' = OA$.",
+          "$AA' = OA + OA' = 4 + 4 = 8$ cm.",
+          "La symétrie conserve les aires : l'image du triangle a aussi une aire de $12$ cm²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le triangle ABC et sa symétrie",
+        "enonce": "$ABC$ est un triangle avec $AB = 5$ cm, $BC = 6$ cm et $AC = 7$ cm. 1) Construire son symétrique $A'B'C'$ par rapport à un point $O$ extérieur au triangle. 2) Donner les longueurs et le périmètre de $A'B'C'$. 3) Que dire de $(AB)$ et $(A'B')$ ? 4) Si $AA' = 9$ cm, calculer $OA$. 5) Dans un repère, $A(3\\,;\\,2)$ et $O$ est l'origine : donner $A'$.",
+        "corrige_etapes": [
+          "1) On construit $A'$, $B'$, $C'$ avec $OA' = OA$, $OB' = OB$, $OC' = OC$ de l'autre côté de $O$, puis on trace $A'B'C'$.",
+          "2) $A'B' = 5$ cm, $B'C' = 6$ cm, $A'C' = 7$ cm ; périmètre $18$ cm.",
+          "3) $(A'B') \\parallel (AB)$ car l'image d'une droite par une symétrie centrale lui est parallèle.",
+          "4) $O$ est le milieu de $[AA']$ donc $OA = \\frac{9}{2} = 4{,}5$ cm.",
+          "5) $A'(-3\\,;\\,-2)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Si $A'$ est le symétrique de $A$ par rapport à $O$, alors $O$ est :",
+        "options": [
+          "Le milieu de $[AA']$",
+          "Un point de $[AA']$ quelconque",
+          "Le point $A$ lui-même",
+          "Le symétrique de $A'$ seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la définition."
+      },
+      {
+        "question": "La symétrie centrale correspond à :",
+        "options": [
+          "Un quart de tour",
+          "Un demi-tour",
+          "Une translation",
+          "Un pliage"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une rotation de 180 degrés."
+      },
+      {
+        "question": "Le symétrique de $O$ par rapport à $O$ est :",
+        "options": [
+          "$O$",
+          "Un autre point",
+          "Aucun",
+          "Le milieu de $[OA]$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le centre est son propre symétrique."
+      },
+      {
+        "question": "Dans un repère d'origine $O$, le symétrique de $(3\\,;\\,2)$ est :",
+        "options": [
+          "$(3\\,;\\,-2)$",
+          "$(-3\\,;\\,2)$",
+          "$(-3\\,;\\,-2)$",
+          "$(2\\,;\\,3)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On change les deux signes."
+      },
+      {
+        "question": "L'image d'une droite par une symétrie centrale est :",
+        "options": [
+          "Une droite parallèle",
+          "Une droite sécante",
+          "Un segment",
+          "Un cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est parallèle à la droite de départ."
+      },
+      {
+        "question": "Si $AB = 5$ cm, alors $A'B'$ vaut :",
+        "options": [
+          "$10$ cm",
+          "$5$ cm",
+          "$2{,}5$ cm",
+          "$0$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les longueurs sont conservées."
+      },
+      {
+        "question": "L'image d'un cercle de rayon $3$ cm est un cercle de rayon :",
+        "options": [
+          "$6$ cm",
+          "$1{,}5$ cm",
+          "$3$ cm",
+          "$9$ cm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Même rayon, centre symétrique."
+      },
+      {
+        "question": "Quelle figure n'a pas de centre de symétrie ?",
+        "options": [
+          "Le carré",
+          "Le cercle",
+          "Le triangle équilatéral",
+          "Le parallélogramme"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un demi-tour ne le superpose pas à lui-même."
+      },
+      {
+        "question": "Le centre de symétrie d'un parallélogramme est :",
+        "options": [
+          "Un sommet",
+          "Le point d’intersection des diagonales",
+          "Le milieu d’un côté seulement",
+          "Aucun point"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les diagonales se coupent en leur milieu."
+      },
+      {
+        "question": "Si $AA' = 9$ cm, alors $OA$ vaut :",
+        "options": [
+          "$9$ cm",
+          "$4{,}5$ cm",
+          "$18$ cm",
+          "$3$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "$O$ est le milieu de $[AA']$."
+      },
+      {
+        "question": "La symétrie centrale conserve :",
+        "options": [
+          "Les longueurs et les angles",
+          "Seulement les longueurs",
+          "Aucune grandeur",
+          "Seulement les couleurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Longueurs, angles, aires et alignement."
+      }
+    ],
+    "fiche_memo": [
+      "$A'$ est le symétrique de $A$ par rapport à $O$ : $O$ est le milieu de $[AA']$.",
+      "La symétrie centrale est un demi-tour autour du centre.",
+      "Dans un repère centré en $O$ : $(x\\,;\\,y) \\mapsto (-x\\,;\\,-y)$.",
+      "Elle conserve longueurs, angles, aires, alignement et parallélisme.",
+      "L'image d'une droite est une droite parallèle ; l'image d'un cercle est un cercle de même rayon.",
+      "Centre de symétrie : segment (milieu), cercle (centre), parallélogramme (intersection des diagonales)."
+    ],
+    "lexique": [
+      {
+        "terme": "Centre de symétrie",
+        "definition": "Point par rapport auquel on construit des symétriques."
+      },
+      {
+        "terme": "Symétrique",
+        "definition": "Image d’un point par une symétrie."
+      },
+      {
+        "terme": "Milieu",
+        "definition": "Point d’un segment situé à égale distance des deux extrémités."
+      },
+      {
+        "terme": "Demi-tour",
+        "definition": "Rotation de 180 degrés."
+      },
+      {
+        "terme": "Conservation",
+        "definition": "Propriété selon laquelle une grandeur ne change pas."
+      },
+      {
+        "terme": "Parallèles",
+        "definition": "Droites qui ne se coupent pas."
+      },
+      {
+        "terme": "Image",
+        "definition": "Figure obtenue après une transformation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie A’ symétrique de A par rapport à O ?",
+        "back": "$O$ est le milieu de $[AA']$."
+      },
+      {
+        "tag": "Construction",
+        "front": "Comment construire A’ ?",
+        "back": "On reporte OA de l’autre côté de O avec le compas."
+      },
+      {
+        "tag": "Repère",
+        "front": "Symétrique de (x ; y) ?",
+        "back": "$(-x\\,;\\,-y)$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que devient une droite ?",
+        "back": "Une droite parallèle à la droite de départ."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que conserve la symétrie centrale ?",
+        "back": "Longueurs, angles, aires, alignement."
+      },
+      {
+        "tag": "Figure",
+        "front": "Quel est le centre de symétrie d’un parallélogramme ?",
+        "back": "L’intersection de ses diagonales."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Construire le symétrique d’un point, d’un segment, d’une droite et d’un cercle par rapport à un point, utiliser les propriétés de conservation de la symétrie centrale et reconnaître le centre de symétrie d’une figure.",
+    "schemas": [
+      {
+        "id": "5e-maths-07-symetrie-centrale",
+        "titre": "Le triangle ABC et son symétrique par rapport à O",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie centrale de centre O : le triangle ABC a pour symétrique le triangle A’B’C’ et O est le milieu de chaque segment joignant un point à son symétrique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Symétrie centrale : un demi-tour autour de O</text>\n  <polygon points=\"260,50 180,125 300,115\" fill=\"#3B82F6\" fill-opacity=\"0.15\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><polygon points=\"460,220 540,145 420,155\" fill=\"#E85D3F\" fill-opacity=\"0.15\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <line x1=\"260\" y1=\"50\" x2=\"460\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"125\" x2=\"540\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"115\" x2=\"420\" y2=\"155\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <circle cx=\"260\" cy=\"50\" r=\"4\" fill=\"#3B82F6\"/><text x=\"246\" y=\"42\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">A</text><circle cx=\"180\" cy=\"125\" r=\"4\" fill=\"#3B82F6\"/><text x=\"166\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">B</text><circle cx=\"300\" cy=\"115\" r=\"4\" fill=\"#3B82F6\"/><text x=\"286\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">C</text><circle cx=\"460\" cy=\"220\" r=\"4\" fill=\"#E85D3F\"/><text x=\"476\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">A'</text><circle cx=\"540\" cy=\"145\" r=\"4\" fill=\"#E85D3F\"/><text x=\"556\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">B'</text><circle cx=\"420\" cy=\"155\" r=\"4\" fill=\"#E85D3F\"/><text x=\"436\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">C'</text>\n  <circle cx=\"360\" cy=\"135\" r=\"6\" fill=\"#10B981\"/><text x=\"374\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"15\" font-weight=\"700\" fill=\"#10B981\">O</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">O est le milieu de [AA’], [BB’] et [CC’] : OA = OA’, OB = OB’, OC = OC’</text><text x=\"360\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Conservation : longueurs, angles, aires ; l’image d’une droite est une droite parallèle</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$O$ est le milieu de $[AA']$, $[BB']$ et $[CC']$ : les points sont alignés avec $O$."
+          },
+          {
+            "num": 2,
+            "label": "Le triangle A’B’C’ est le demi-tour du triangle ABC : mêmes longueurs, mêmes angles."
+          },
+          {
+            "num": 3,
+            "label": "Le symétrique d'une droite est une droite parallèle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-08-angles",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Les angles",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Reconnaître deux angles adjacents, complémentaires, supplémentaires ou opposés par le sommet.",
+      "Identifier des angles alternes-internes et des angles correspondants.",
+      "Calculer des mesures d’angles lorsque deux droites coupées par une sécante sont parallèles.",
+      "Démontrer le parallélisme de deux droites à l’aide des angles."
+    ],
+    "prerequis": [
+      "Mesurer un angle au rapporteur.",
+      "Droites parallèles et perpendiculaires.",
+      "Opérations sur les nombres décimaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien mesure un angle droit ?",
+        "options": [
+          "$45°$",
+          "$90°$",
+          "$180°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un angle droit mesure 90 degrés."
+      },
+      {
+        "question": "Quel angle complète $60°$ pour faire un angle plat ?",
+        "options": [
+          "$30°$",
+          "$90°$",
+          "$120°$",
+          "$300°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$180 - 60 = 120$."
+      },
+      {
+        "question": "Deux droites parallèles se coupent-elles ?",
+        "options": [
+          "Oui, en un point",
+          "Jamais",
+          "Parfois",
+          "Toujours en deux points"
+        ],
+        "correctIndex": 1,
+        "explanation": "Par définition, elles ne se coupent pas."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Angles complémentaires, supplémentaires et opposés par le sommet",
+        "introduction": [
+          "Sur un plan de Thiès, deux avenues se croisent en un carrefour. Les angles qu'elles forment sont liés entre eux par des relations simples qu'on peut utiliser sans rapporteur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Angles complémentaires et supplémentaires",
+            "contenu": [
+              "Deux angles sont **complémentaires** lorsque la somme de leurs mesures vaut $90°$. Un angle de $35°$ et un angle de $55°$ sont complémentaires car $35 + 55 = 90$. Le complément d'un angle de $38°$ est $90 - 38 = 52°$. Deux angles sont **supplémentaires** lorsque la somme de leurs mesures vaut $180°$. Un angle de $115°$ et un angle de $65°$ le sont, car $115 + 65 = 180$ ; le supplément d'un angle de $112°$ est $68°$.",
+              "Deux angles qui ont le même sommet, un côté commun et qui sont situés de part et d'autre de ce côté sont dits **adjacents**. Deux angles adjacents dont les côtés non communs sont dans le prolongement l'un de l'autre sont supplémentaires : ils forment un angle plat. Complémentaires ou supplémentaires, les angles n'ont pas besoin d'être adjacents : seule la somme compte."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Angles opposés par le sommet",
+            "contenu": [
+              "Deux droites **sécantes** en un point $O$ forment quatre angles, deux à deux opposés par le sommet. Deux angles **opposés par le sommet** ont le même sommet et leurs côtés sont dans le prolongement l'un de l'autre. Ils ont **toujours la même mesure**.",
+              "Exemple : si l'un des angles mesure $47°$, son opposé par le sommet mesure aussi $47°$. Chacun des deux autres angles est supplémentaire de $47°$ : $180 - 47 = 133°$. Les quatre angles mesurent donc $47°$, $133°$, $47°$ et $133°$ ; leur somme vaut $360°$, soit un tour complet."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas complémentaires (somme $90°$) et supplémentaires (somme $180°$). Deux angles opposés par le sommet sont égaux, mais deux angles adjacents ne le sont pas en général. Enfin, des angles égaux ne sont pas forcément opposés par le sommet : il faut vérifier la position des côtés.",
+            "tableau": {
+              "titre": "Vocabulaire des angles",
+              "headers": [
+                "Nom",
+                "Condition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Complémentaires",
+                  "Somme $90°$",
+                  "$35° + 55°$"
+                ],
+                [
+                  "Supplémentaires",
+                  "Somme $180°$",
+                  "$115° + 65°$"
+                ],
+                [
+                  "Opposés par le sommet",
+                  "Même mesure",
+                  "$47°$ et $47°$"
+                ],
+                [
+                  "Adjacents",
+                  "Sommet et côté communs",
+                  "Deux angles côte à côte"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-08-angles"
+        ]
+      },
+      {
+        "titre": "Deux droites et une sécante",
+        "introduction": [
+          "Deux rues parallèles d'un quartier de Dakar sont coupées par une même avenue. Cette situation fait apparaître huit angles, liés par des égalités remarquables quand les rues sont parallèles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Alternes-internes et correspondants",
+            "contenu": [
+              "Soient deux droites $(d_1)$ et $(d_2)$ coupées par une **sécante** $(\\Delta)$ en $A$ et en $B$. Deux angles sont **alternes-internes** s'ils sont de part et d'autre de la sécante et à l'intérieur de la bande délimitée par $(d_1)$ et $(d_2)$. Deux angles sont **correspondants** s'ils sont du même côté de la sécante, l'un à l'intérieur de la bande et l'autre à l'extérieur, situés à la même position par rapport à chacune des deux droites.",
+              "Sur la figure, les angles marqués $\\alpha$ en rouge sont alternes-internes : l'un est en dessous de $(d_1)$ à droite de la sécante, l'autre au-dessus de $(d_2)$ à gauche. L'angle rouge en $A$ et l'angle vert en $B$ sont correspondants : ils sont en dessous de leur droite et à droite de la sécante."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Cas des droites parallèles",
+            "contenu": [
+              "**Propriété** : si deux droites parallèles sont coupées par une sécante, alors les angles **alternes-internes** sont égaux et les angles **correspondants** sont égaux. Si un des huit angles mesure $70°$, trois autres mesurent $70°$ (opposé par le sommet, alterne-interne, correspondant) et les quatre autres mesurent $110°$, supplément de $70°$.",
+              "Exemple : $(d_1) \\parallel (d_2)$ et un angle formé par la sécante et $(d_1)$ mesure $62°$. L'angle correspondant en $B$ mesure $62°$ ; l'angle alterne-interne mesure aussi $62°$ ; l'angle adjacent à $62°$ le long de la sécante mesure $180 - 62 = 118°$. En résumé, une seule mesure suffit pour trouver les sept autres."
+            ],
+            "formules": [
+              "(d_1) \\parallel (d_2) \\Rightarrow \\text{alternes-internes égaux et correspondants égaux}"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Prouver que deux droites sont parallèles",
+        "introduction": [
+          "Dans les exercices, on ne peut pas se fier au dessin : il faut démontrer. Les angles fournissent un moyen très commode."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La réciproque",
+            "contenu": [
+              "**Propriété réciproque** : si deux droites coupées par une sécante forment des angles alternes-internes de même mesure, ou des angles correspondants de même mesure, alors ces deux droites sont **parallèles**. On n'a pas besoin de vérifier à l'équerre : il suffit de comparer deux angles.",
+              "Exemple : une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$. Les angles correspondants mesurent $62°$ et $62°$ : les rues sont parallèles. Si les angles mesuraient $62°$ et $59°$, on conclurait que les deux rues ne sont pas parallèles. Attention : les angles alternes-internes ne sont égaux que lorsque les droites sont parallèles."
+            ],
+            "methode": {
+              "titre": "Rédiger une démonstration de parallélisme",
+              "etapes": [
+                "Citer les deux angles et préciser leur position (alternes-internes ou correspondants).",
+                "Constater qu’ils ont la même mesure (en donnant les valeurs).",
+                "Énoncer la propriété utilisée.",
+                "Conclure : les droites sont parallèles."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un exemple rédigé",
+            "contenu": [
+              "Sur un plan de Thiès, une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$. On mesure : l'angle formé par $(\\Delta)$ et $(d_1)$ au carrefour $A$ vaut $65°$ ; l'angle correspondant formé par $(\\Delta)$ et $(d_2)$ au carrefour $B$ vaut $65°$. Rédaction : « Les angles marqués en $A$ et en $B$ sont des angles correspondants et ils ont la même mesure, $65°$. Or, si deux droites coupées par une sécante forment des angles correspondants égaux, alors elles sont parallèles. Donc $(d_1) \\parallel (d_2)$. »",
+              "Autre cas : un angle de $65°$ en $A$ et un angle de $115°$ en $B$ à la même position. Ils ne sont pas égaux, donc les rues ne sont pas parallèles. Mais $65 + 115 = 180$ : ces deux angles sont supplémentaires, ce qui ne suffit pas à prouver le parallélisme. Retiens : il faut que les angles soient égaux et bien placés."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calcul de tous les angles",
+                "enonce": "$(d_1) \\parallel (d_2)$ sont coupées par $(\\Delta)$. Un angle mesure $70°$. Quelles sont les mesures des huit angles ?",
+                "etapes": [
+                  "Les angles égaux à $70°$ : l'angle de départ, son opposé par le sommet, son alterne-interne et son correspondant ; en tout, quatre angles de $70°$.",
+                  "Les quatre autres sont supplémentaires de $70°$ : $180 - 70 = 110°$."
+                ],
+                "conclusion": "On obtient quatre angles de $70°$ et quatre angles de $110°$ ; en un carrefour, $70 + 110 + 70 + 110 = 360$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compléments et suppléments",
+        "enonce": "Donner le complément de $38°$ et le supplément de $112°$. Les angles $35°$ et $55°$ sont-ils complémentaires ? $115°$ et $75°$ sont-ils supplémentaires ?",
+        "corrige_etapes": [
+          "Complément de $38°$ : $90 - 38 = 52°$.",
+          "Supplément de $112°$ : $180 - 112 = 68°$.",
+          "$35 + 55 = 90$ : complémentaires. $115 + 75 = 190 \\neq 180$ : pas supplémentaires."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Deux droites sécantes",
+        "enonce": "Deux droites sécantes forment un angle de $47°$. Donner les trois autres angles.",
+        "corrige_etapes": [
+          "L'angle opposé par le sommet mesure aussi $47°$.",
+          "Chacun des deux autres est supplémentaire de $47°$ : $180 - 47 = 133°$.",
+          "Les quatre angles mesurent $47°$, $133°$, $47°$ et $133°$, soit $360°$ au total."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les huit angles",
+        "enonce": "$(d_1) \\parallel (d_2)$ sont coupées par une sécante. Un angle mesure $70°$. Donner la mesure de son alterne-interne, de son correspondant et de son adjacent le long de la sécante.",
+        "corrige_etapes": [
+          "Son angle alterne-interne mesure $70°$ car $(d_1) \\parallel (d_2)$.",
+          "Son angle correspondant mesure aussi $70°$.",
+          "Son adjacent le long de la sécante est supplémentaire : $180 - 70 = 110°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Parallèles ou non ?",
+        "enonce": "Une sécante coupe $(d_1)$ et $(d_2)$. Deux angles alternes-internes mesurent $65°$ et $65°$. Dans un autre cas, deux angles correspondants mesurent $65°$ et $115°$. Que peut-on conclure ?",
+        "corrige_etapes": [
+          "Premier cas : angles alternes-internes de même mesure $65°$, donc $(d_1) \\parallel (d_2)$.",
+          "Deuxième cas : angles correspondants de mesures différentes, $65° \\neq 115°$.",
+          "Les droites ne sont donc pas parallèles : si elles l’étaient, les angles correspondants seraient égaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un carrefour à Thiès",
+        "enonce": "Deux avenues se coupent à Thiès en formant un angle de $32°$. Calculer les trois autres angles. Un triangle ABC a des angles de $48°$ et de $67°$ : quel est le troisième ?",
+        "corrige_etapes": [
+          "L'angle opposé par le sommet vaut $32°$ ; les deux autres valent $180 - 32 = 148°$.",
+          "Dans un triangle, la somme des angles est $180°$.",
+          "Troisième angle : $180 - (48 + 67) = 180 - 115 = 65°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Deux rues et une avenue",
+        "enonce": "Sur un plan de Thiès, une avenue $(\\Delta)$ coupe deux rues $(d_1)$ et $(d_2)$ en $A$ et $B$. On donne $(d_1) \\parallel (d_2)$ et l'angle correspondant formé en $A$ mesure $62°$. 1) Donner l'angle correspondant en $B$ et l'angle alterne-interne. 2) Calculer l'angle adjacent le long de la sécante. 3) Une troisième rue $(d_3)$ coupe $(\\Delta)$ en formant un angle correspondant de $59°$ : est-elle parallèle à $(d_1)$ ?",
+        "corrige_etapes": [
+          "1) Les droites étant parallèles, l'angle correspondant en $B$ mesure $62°$ et l'angle alterne-interne mesure aussi $62°$.",
+          "2) L'angle adjacent est supplémentaire : $180 - 62 = 118°$.",
+          "3) Les angles correspondants $62°$ et $59°$ ne sont pas égaux.",
+          "D'après la propriété réciproque, si $(d_3)$ était parallèle à $(d_1)$, ces angles seraient égaux. Donc $(d_3)$ n'est pas parallèle à $(d_1)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Deux angles complémentaires ont pour somme :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$360°$",
+          "$45°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Complémentaires : 90 degrés."
+      },
+      {
+        "question": "Deux angles supplémentaires ont pour somme :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Supplémentaires : 180 degrés."
+      },
+      {
+        "question": "Le complément de $38°$ est :",
+        "options": [
+          "$52°$",
+          "$142°$",
+          "$62°$",
+          "$38°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$90 - 38 = 52$."
+      },
+      {
+        "question": "Deux angles opposés par le sommet ont :",
+        "options": [
+          "Des mesures supplémentaires",
+          "La même mesure",
+          "Une somme de $90°$",
+          "Des mesures quelconques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ils sont toujours égaux."
+      },
+      {
+        "question": "Deux droites sécantes forment $47°$. Un autre angle mesure :",
+        "options": [
+          "$47°$ ou $133°$",
+          "$90°$ seulement",
+          "$100°$",
+          "$43°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Opposé : 47 ; adjacent : 133."
+      },
+      {
+        "question": "Si $(d_1) \\parallel (d_2)$, les angles alternes-internes sont :",
+        "options": [
+          "Égaux",
+          "Supplémentaires",
+          "Complémentaires",
+          "Nuls"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la propriété des parallèles."
+      },
+      {
+        "question": "Si $(d_1) \\parallel (d_2)$, les angles correspondants sont :",
+        "options": [
+          "Égaux",
+          "Supplémentaires",
+          "Complémentaires",
+          "Opposés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils ont la même mesure."
+      },
+      {
+        "question": "Des angles correspondants de $62°$ et $62°$ prouvent que les droites sont :",
+        "options": [
+          "Parallèles",
+          "Perpendiculaires",
+          "Sécantes obliques",
+          "Confondues obligatoirement"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la réciproque."
+      },
+      {
+        "question": "Des angles correspondants de $62°$ et $59°$ montrent que les droites :",
+        "options": [
+          "Sont parallèles",
+          "Ne sont pas parallèles",
+          "Sont perpendiculaires",
+          "Sont égales"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les angles ne sont pas égaux."
+      },
+      {
+        "question": "Dans un triangle, la somme des angles vaut :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Propriété du triangle."
+      },
+      {
+        "question": "Si un des huit angles mesure $70°$, les angles supplémentaires mesurent :",
+        "options": [
+          "$110°$",
+          "$20°$",
+          "$70°$",
+          "$290°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$180 - 70 = 110$."
+      }
+    ],
+    "fiche_memo": [
+      "Complémentaires : somme $90°$ ; supplémentaires : somme $180°$.",
+      "Angles opposés par le sommet : toujours égaux.",
+      "Parallèles + sécante : alternes-internes égaux et correspondants égaux.",
+      "Réciproque : angles alternes-internes égaux (ou correspondants égaux) donc droites parallèles.",
+      "Une seule mesure suffit pour trouver les sept autres angles.",
+      "Démonstration : citer les angles, comparer leur mesure, énoncer la propriété, conclure."
+    ],
+    "lexique": [
+      {
+        "terme": "Angle complémentaire",
+        "definition": "Angle qui complète un autre pour faire 90 degrés."
+      },
+      {
+        "terme": "Angle supplémentaire",
+        "definition": "Angle qui complète un autre pour faire 180 degrés."
+      },
+      {
+        "terme": "Angles opposés par le sommet",
+        "definition": "Angles de même sommet dont les côtés sont dans le prolongement l’un de l’autre."
+      },
+      {
+        "terme": "Sécante",
+        "definition": "Droite qui coupe deux autres droites."
+      },
+      {
+        "terme": "Alternes-internes",
+        "definition": "Angles de part et d’autre de la sécante, entre les deux droites."
+      },
+      {
+        "terme": "Correspondants",
+        "definition": "Angles du même côté de la sécante, à la même position par rapport aux deux droites."
+      },
+      {
+        "terme": "Réciproque",
+        "definition": "Propriété obtenue en échangeant l’hypothèse et la conclusion."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quand deux angles sont-ils complémentaires ?",
+        "back": "Quand leur somme vaut $90°$."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quand sont-ils supplémentaires ?",
+        "back": "Quand leur somme vaut $180°$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Angles opposés par le sommet ?",
+        "back": "Ils sont égaux."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Parallèles et sécante ?",
+        "back": "Alternes-internes égaux ; correspondants égaux."
+      },
+      {
+        "tag": "Réciproque",
+        "front": "Comment prouver un parallélisme ?",
+        "back": "Montrer deux angles alternes-internes ou correspondants égaux."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Combien de mesures faut-il connaître ?",
+        "back": "Une seule suffit pour les huit angles."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Reconnaître des angles complémentaires, supplémentaires et opposés par le sommet, identifier les angles alternes-internes et correspondants, calculer des mesures d’angles et démontrer que deux droites sont parallèles.",
+    "schemas": [
+      {
+        "id": "5e-maths-08-angles",
+        "titre": "Deux parallèles et une sécante",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Deux droites parallèles d1 et d2 coupées par une sécante : angles alternes-internes et correspondants égaux ; angles complémentaires et supplémentaires\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"260\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux parallèles et une sécante</text>\n  <line x1=\"60\" y1=\"100\" x2=\"460\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"220\" x2=\"460\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"180\" y1=\"40\" x2=\"340\" y2=\"280\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <text x=\"40\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d1)</text><text x=\"40\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d2)</text><text x=\"350\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">(Δ)</text>\n  <text x=\"420\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">>></text><text x=\"420\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">>></text>\n  <circle cx=\"220\" cy=\"100\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"300\" cy=\"220\" r=\"4\" fill=\"#0F172A\"/><text x=\"204\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"318\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text>\n  <path d=\"M250 100 A30 30 0 0 1 236.6 125\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/><text x=\"262\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <path d=\"M270 220 A30 30 0 0 1 283.4 195\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/><text x=\"262\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text>\n  <path d=\"M330 220 A30 30 0 0 1 316.6 245\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"3\"/><text x=\"342\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">α</text>\n  <rect x=\"500\" y=\"45\" width=\"200\" height=\"85\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"600\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Alternes-internes</text><text x=\"600\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">en rouge : égaux</text><text x=\"600\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">si d1 // d2</text>\n  <rect x=\"500\" y=\"140\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Correspondants</text><text x=\"600\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rouge et vert : égaux</text><text x=\"600\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">si d1 // d2</text>\n  <rect x=\"500\" y=\"220\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complémentaires : 90°</text><text x=\"600\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Supplémentaires : 180°</text><text x=\"600\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Opposés par le sommet : égaux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les deux angles rouges $\\alpha$ sont alternes-internes : égaux si $(d_1) \\parallel (d_2)$."
+          },
+          {
+            "num": 2,
+            "label": "L'angle rouge en $A$ et l'angle vert en $B$ sont correspondants : égaux si $(d_1) \\parallel (d_2)$."
+          },
+          {
+            "num": 3,
+            "label": "Complémentaires : somme $90°$ ; supplémentaires : somme $180°$ ; opposés par le sommet : égaux."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-09-parallelogrammes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Les parallélogrammes",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Définir un parallélogramme et citer ses propriétés sur les côtés, les angles et les diagonales.",
+      "Utiliser ces propriétés pour calculer des longueurs et des mesures d’angles.",
+      "Démontrer qu’un quadrilatère est un parallélogramme en citant le bon critère.",
+      "Calculer le périmètre et l’aire d’un parallélogramme."
+    ],
+    "prerequis": [
+      "Droites parallèles et symétrie centrale.",
+      "Les angles : supplémentaires et alternes-internes.",
+      "Aire du rectangle et périmètre."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de côtés a un quadrilatère ?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un quadrilatère a quatre côtés."
+      },
+      {
+        "question": "Quelle est l'aire d'un rectangle de $8$ cm sur $4$ cm ?",
+        "options": [
+          "$12\\ \\text{cm}^2$",
+          "$24\\ \\text{cm}^2$",
+          "$32\\ \\text{cm}^2$",
+          "$64\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$8 \\times 4 = 32$."
+      },
+      {
+        "question": "Deux angles supplémentaires ont pour somme :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Supplémentaires : 180 degrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition et propriétés du parallélogramme",
+        "introduction": [
+          "Sur le plan d'un quartier de Kaolack, de nombreuses parcelles ont quatre côtés dont les côtés opposés sont parallèles deux à deux. Ces parcelles ne sont ni des rectangles ni des carrés, mais elles ont des propriétés très régulières que l'on étudie dans ce chapitre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition",
+            "contenu": [
+              "Un **parallélogramme** est un quadrilatère dont les **côtés opposés sont parallèles deux à deux**. Si $ABCD$ est un parallélogramme, alors $(AB) \\parallel (DC)$ et $(AD) \\parallel (BC)$. Les sommets $A$, $B$, $C$, $D$ se suivent dans l'ordre autour de la figure : $A$ et $C$ sont deux sommets opposés, de même que $B$ et $D$. Le segment qui joint deux sommets opposés est une **diagonale** : $[AC]$ et $[BD]$.",
+              "Le rectangle, le losange et le carré sont des parallélogrammes particuliers, car leurs côtés opposés sont parallèles. Mais un parallélogramme quelconque n'a ni angle droit ni côtés tous égaux : il ressemble à un rectangle « penché ». Cette figure est l'image d'un côté par une symétrie centrale de centre $O$, ce qui explique toutes ses propriétés."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Propriétés des côtés et des angles",
+            "contenu": [
+              "**Côtés** : dans un parallélogramme, les côtés opposés ont la **même longueur**. Si $AB = 8$ cm et $AD = 5$ cm, alors $DC = 8$ cm et $BC = 5$ cm. **Angles** : les angles opposés ont la **même mesure** et deux angles consécutifs sont **supplémentaires**, c'est-à-dire de somme $180°$.",
+              "Exemple : dans un parallélogramme $ABCD$, l'angle $\\widehat{A}$ mesure $65°$. Son angle opposé $\\widehat{C}$ mesure aussi $65°$. L'angle consécutif $\\widehat{B}$ mesure $180 - 65 = 115°$ et son opposé $\\widehat{D}$ aussi. Les quatre angles font $65 + 115 + 65 + 115 = 360°$, ce qui est bien la somme des angles d'un quadrilatère. Une seule mesure d'angle suffit donc à connaître les quatre."
+            ],
+            "tableau": {
+              "titre": "Propriétés du parallélogramme",
+              "headers": [
+                "Éléments",
+                "Propriété",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Côtés opposés",
+                  "Parallèles et de même longueur",
+                  "$AB = DC = 8$ cm"
+                ],
+                [
+                  "Angles opposés",
+                  "Même mesure",
+                  "$\\widehat{A} = \\widehat{C} = 65°$"
+                ],
+                [
+                  "Angles consécutifs",
+                  "Supplémentaires",
+                  "$65° + 115° = 180°$"
+                ],
+                [
+                  "Diagonales",
+                  "Même milieu",
+                  "$OA = OC$ et $OB = OD$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Propriété des diagonales",
+            "contenu": [
+              "Les deux diagonales d'un parallélogramme **se coupent en leur milieu**. Notons $O$ leur point d'intersection : $O$ est le milieu de $[AC]$ et le milieu de $[BD]$, donc $OA = OC$ et $OB = OD$. Le point $O$ est le **centre de symétrie** du parallélogramme : la symétrie de centre $O$ échange $A$ et $C$, $B$ et $D$.",
+              "Exemple : dans un parallélogramme $ABCD$ de centre $O$, on sait que $AC = 12$ cm et $BD = 7$ cm. Alors $OA = OC = 12 \\div 2 = 6$ cm et $OB = OD = 7 \\div 2 = 3{,}5$ cm. Attention : les diagonales d'un parallélogramme quelconque n'ont pas la même longueur et ne sont pas perpendiculaires ; elles se coupent seulement en leur milieu."
+            ],
+            "attention": "Méthode et pièges fréquents : dans un parallélogramme, les diagonales se coupent en leur milieu, mais elles ne sont pas égales et ne sont pas perpendiculaires (sauf cas particulier). Ne confonds pas côtés opposés (égaux) et côtés consécutifs (en général différents), ni angles opposés (égaux) et angles consécutifs (supplémentaires)."
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-09-parallelogramme"
+        ]
+      },
+      {
+        "titre": "Démontrer qu'un quadrilatère est un parallélogramme",
+        "introduction": [
+          "Dans un exercice, on ne peut pas se fier au dessin : il faut démontrer qu'un quadrilatère est un parallélogramme avant d'utiliser ses propriétés. Pour cela, on dispose de plusieurs critères."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les quatre critères",
+            "contenu": [
+              "Un quadrilatère $ABCD$ est un parallélogramme dans **chacun** des cas suivants : (1) ses côtés opposés sont parallèles deux à deux ; (2) ses diagonales ont le **même milieu** ; (3) ses côtés opposés ont la même longueur deux à deux ; (4) deux de ses côtés opposés sont à la fois **parallèles et de même longueur**.",
+              "Il suffit de vérifier **un seul** de ces critères. Le critère (2) est très pratique quand on connaît les milieux des diagonales ; le critère (4) demande seulement deux côtés. En revanche, avoir seulement deux côtés opposés égaux ne suffit pas : un trapèze isocèle a deux côtés opposés égaux sans être un parallélogramme."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rédiger une démonstration",
+            "contenu": [
+              "Exemple : sur un plan de Dakar, on a un quadrilatère $ABCD$ dont les diagonales $[AC]$ et $[BD]$ se coupent en $O$ avec $OA = OC = 7$ m et $OB = OD = 5$ m. Rédaction : « $O$ est le milieu de $[AC]$ et le milieu de $[BD]$, donc les diagonales de $ABCD$ ont le même milieu. Or, si un quadrilatère a ses diagonales de même milieu, alors c'est un parallélogramme. Donc $ABCD$ est un parallélogramme. »",
+              "Autre cas : $AB = DC = 5$ cm et $(AB) \\parallel (DC)$. Deux côtés opposés sont parallèles et de même longueur : d'après le critère (4), $ABCD$ est un parallélogramme. Au contraire, si $AB = 5$, $BC = 3$, $CD = 5$ et $DA = 4$ cm, les côtés $BC$ et $DA$ sont différents : les côtés opposés ne sont pas égaux deux à deux, donc $ABCD$ n'est pas un parallélogramme."
+            ],
+            "methode": {
+              "titre": "Démontrer qu'un quadrilatère est un parallélogramme",
+              "etapes": [
+                "Repérer les données de l’énoncé : milieux, longueurs égales, droites parallèles.",
+                "Choisir le critère qui correspond à ces données.",
+                "Citer les données utilisées, puis énoncer la propriété.",
+                "Conclure : ABCD est un parallélogramme."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Périmètre et aire",
+        "introduction": [
+          "Pour clôturer ou vendre une parcelle en forme de parallélogramme, il faut en connaître le périmètre et l'aire. Le calcul est simple à condition d'identifier la bonne hauteur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le périmètre",
+            "contenu": [
+              "Comme les côtés opposés sont égaux, le **périmètre** d'un parallélogramme de côtés $a$ et $b$ vaut $P = 2 \\times (a + b)$. Pour $a = 8$ cm et $b = 5$ cm : $P = 2 \\times (8 + 5) = 2 \\times 13 = 26$ cm. Il suffit de connaître deux côtés consécutifs.",
+              "Exemple : un parallélogramme a pour côtés $40$ m et $25$ m. Son périmètre est $2 \\times (40 + 25) = 130$ m. Si le mètre de clôture coûte $1\\,500$ FCFA, la clôture revient à $130 \\times 1\\,500 = 195\\,000$ FCFA."
+            ],
+            "formules": [
+              "P = 2 \\times (a + b)"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "L'aire",
+            "contenu": [
+              "L'**aire** d'un parallélogramme est égale au produit d'un côté, appelé **base**, par la **hauteur** correspondante : $A = \\text{base} \\times \\text{hauteur}$. La hauteur est la distance entre la base et le côté opposé : elle se mesure perpendiculairement à la base, et non le long du côté penché. Pour une base de $8$ cm et une hauteur de $4{,}5$ cm : $A = 8 \\times 4{,}5 = 36\\ \\text{cm}^2$.",
+              "On peut choisir n'importe quel côté comme base, à condition de prendre la hauteur qui lui correspond. Pour la parcelle de $40$ m sur $25$ m, de hauteur $18$ m relative au côté de $40$ m, l'aire vaut $40 \\times 18 = 720\\ \\text{m}^2$. Relative au côté de $25$ m, la hauteur vaut $720 \\div 25 = 28{,}8$ m. L'aire est la même, quelle que soit la base choisie."
+            ],
+            "formules": [
+              "A = \\text{base} \\times \\text{hauteur}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Périmètre et aire d'une parcelle",
+                "enonce": "Une parcelle de Kaolack est un parallélogramme de côtés $40$ m et $25$ m. La hauteur relative au côté de $40$ m est $18$ m. Calculer son périmètre et son aire.",
+                "etapes": [
+                  "Périmètre : $P = 2 \\times (40 + 25) = 130$ m.",
+                  "Aire : $A = 40 \\times 18 = 720\\ \\text{m}^2$."
+                ],
+                "conclusion": "La parcelle a un périmètre de $130$ m et une aire de $720\\ \\text{m}^2$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Côtés et angles",
+        "enonce": "$ABCD$ est un parallélogramme avec $AB = 7$ cm, $BC = 4$ cm et $\\widehat{A} = 65°$. Donner $CD$, $AD$, les angles $\\widehat{B}$, $\\widehat{C}$, $\\widehat{D}$ et le périmètre.",
+        "corrige_etapes": [
+          "Côtés opposés égaux : $CD = AB = 7$ cm et $AD = BC = 4$ cm.",
+          "Angles : $\\widehat{C} = 65°$ (opposé de $A$), $\\widehat{B} = 180 - 65 = 115°$ et $\\widehat{D} = 115°$.",
+          "Périmètre : $2 \\times (7 + 4) = 22$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les diagonales",
+        "enonce": "$ABCD$ est un parallélogramme de centre $O$ avec $AC = 12$ cm et $OB = 3{,}5$ cm. Calculer $OA$, $OC$, $OD$ et $BD$.",
+        "corrige_etapes": [
+          "$O$ est le milieu de $[AC]$ : $OA = OC = 12 \\div 2 = 6$ cm.",
+          "$O$ est le milieu de $[BD]$ : $OD = OB = 3{,}5$ cm.",
+          "$BD = 2 \\times 3{,}5 = 7$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculs d'aires",
+        "enonce": "Calculer l'aire d'un parallélogramme de base $8$ cm et de hauteur $4{,}5$ cm, puis celle d'un parallélogramme de base $12$ m et de hauteur $7$ m.",
+        "corrige_etapes": [
+          "Premier : $A = 8 \\times 4{,}5 = 36\\ \\text{cm}^2$.",
+          "Second : $A = 12 \\times 7 = 84\\ \\text{m}^2$.",
+          "Dans les deux cas, on multiplie la base par la hauteur perpendiculaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une parcelle à Kaolack",
+        "enonce": "Une parcelle de Kaolack est un parallélogramme de côtés $40$ m et $25$ m ; la hauteur relative au côté de $40$ m est $18$ m. Calculer le périmètre, l'aire, le coût d'une clôture à $1\\,500$ FCFA le mètre, puis la hauteur relative au côté de $25$ m.",
+        "corrige_etapes": [
+          "Périmètre : $2 \\times (40 + 25) = 130$ m.",
+          "Aire : $40 \\times 18 = 720\\ \\text{m}^2$. Coût de la clôture : $130 \\times 1\\,500 = 195\\,000$ FCFA.",
+          "Hauteur relative au côté de $25$ m : $A = 25 \\times h$, donc $h = 720 \\div 25 = 28{,}8$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Est-ce un parallélogramme ?",
+        "enonce": "Dans chaque cas, dire si $ABCD$ est un parallélogramme en justifiant : a) $AB = DC = 5$ cm et $(AB) \\parallel (DC)$ ; b) $AB = 5$, $BC = 3$, $CD = 5$ et $DA = 4$ cm ; c) $AB = DC = 5$ cm et $AD = BC = 3$ cm.",
+        "corrige_etapes": [
+          "a) Deux côtés opposés parallèles et de même longueur : $ABCD$ est un parallélogramme.",
+          "b) $BC = 3 \\neq DA = 4$ : les côtés opposés ne sont pas égaux deux à deux, donc ce n'est pas un parallélogramme.",
+          "c) Les côtés opposés sont égaux deux à deux : $ABCD$ est un parallélogramme."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une parcelle à Dakar",
+        "enonce": "Sur le plan d'une parcelle de Dakar, les diagonales $[AC]$ et $[BD]$ se coupent en $O$ avec $OA = OC = 7$ m et $OB = OD = 5$ m. On donne aussi $AB = 8$ m et $BC = 6$ m. 1) Montrer que $ABCD$ est un parallélogramme. 2) Donner $CD$ et $AD$. 3) Calculer le périmètre. 4) La hauteur relative à $[AB]$ est $5$ m : calculer l'aire.",
+        "corrige_etapes": [
+          "1) $O$ est le milieu de $[AC]$ et de $[BD]$ : les diagonales ont le même milieu, donc $ABCD$ est un parallélogramme.",
+          "2) Côtés opposés égaux : $CD = AB = 8$ m et $AD = BC = 6$ m.",
+          "3) $P = 2 \\times (8 + 6) = 28$ m.",
+          "4) $A = 8 \\times 5 = 40\\ \\text{m}^2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un parallélogramme est un quadrilatère dont les côtés opposés sont :",
+        "options": [
+          "Parallèles deux à deux",
+          "Perpendiculaires",
+          "Tous égaux",
+          "Toujours horizontaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la définition."
+      },
+      {
+        "question": "Dans un parallélogramme, les côtés opposés sont :",
+        "options": [
+          "De même longueur",
+          "De longueurs quelconques",
+          "Perpendiculaires",
+          "Toujours égaux à la diagonale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils ont la même longueur."
+      },
+      {
+        "question": "Dans un parallélogramme, les angles opposés sont :",
+        "options": [
+          "Égaux",
+          "Supplémentaires",
+          "Complémentaires",
+          "Droits"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les angles opposés ont la même mesure."
+      },
+      {
+        "question": "Dans un parallélogramme, deux angles consécutifs sont :",
+        "options": [
+          "Supplémentaires",
+          "Égaux",
+          "Complémentaires",
+          "Nuls"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leur somme vaut 180 degrés."
+      },
+      {
+        "question": "Si $\\widehat{A} = 65°$ dans un parallélogramme $ABCD$, alors $\\widehat{B}$ vaut :",
+        "options": [
+          "$115°$",
+          "$65°$",
+          "$25°$",
+          "$295°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$180 - 65 = 115$."
+      },
+      {
+        "question": "Les diagonales d'un parallélogramme :",
+        "options": [
+          "Se coupent en leur milieu",
+          "Sont toujours égales",
+          "Sont toujours perpendiculaires",
+          "Sont parallèles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont le même milieu."
+      },
+      {
+        "question": "$AC = 12$ cm et $O$ est le milieu de $[AC]$ : $OA$ vaut :",
+        "options": [
+          "$6$ cm",
+          "$12$ cm",
+          "$24$ cm",
+          "$3$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12 \\div 2 = 6$."
+      },
+      {
+        "question": "Le périmètre d'un parallélogramme de côtés $8$ cm et $5$ cm est :",
+        "options": [
+          "$26$ cm",
+          "$13$ cm",
+          "$40$ cm",
+          "$18$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times (8 + 5) = 26$."
+      },
+      {
+        "question": "L'aire d'un parallélogramme de base $8$ cm et de hauteur $4{,}5$ cm est :",
+        "options": [
+          "$36\\ \\text{cm}^2$",
+          "$12{,}5\\ \\text{cm}^2$",
+          "$26\\ \\text{cm}^2$",
+          "$18\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$8 \\times 4{,}5 = 36$."
+      },
+      {
+        "question": "Pour démontrer que $ABCD$ est un parallélogramme, il suffit de montrer que :",
+        "options": [
+          "Ses diagonales ont le même milieu",
+          "Deux angles sont égaux",
+          "Une diagonale mesure 10 cm",
+          "Un côté mesure 5 cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’un des quatre critères."
+      },
+      {
+        "question": "La hauteur d'un parallélogramme se mesure :",
+        "options": [
+          "Perpendiculairement à la base",
+          "Le long du côté penché",
+          "Le long de la diagonale",
+          "Parallèlement à la base"
+        ],
+        "correctIndex": 0,
+        "explanation": "La hauteur est perpendiculaire à la base."
+      }
+    ],
+    "fiche_memo": [
+      "Parallélogramme : côtés opposés parallèles deux à deux.",
+      "Côtés opposés de même longueur ; angles opposés égaux ; angles consécutifs supplémentaires.",
+      "Les diagonales se coupent en leur milieu, qui est le centre de symétrie.",
+      "Quatre critères : côtés opposés parallèles, diagonales de même milieu, côtés opposés égaux, deux côtés opposés parallèles et égaux.",
+      "Périmètre : $P = 2 \\times (a + b)$.",
+      "Aire : $A = \\text{base} \\times \\text{hauteur}$, la hauteur étant perpendiculaire à la base."
+    ],
+    "lexique": [
+      {
+        "terme": "Parallélogramme",
+        "definition": "Quadrilatère dont les côtés opposés sont parallèles deux à deux."
+      },
+      {
+        "terme": "Quadrilatère",
+        "definition": "Polygone qui a quatre côtés."
+      },
+      {
+        "terme": "Côtés opposés",
+        "definition": "Côtés qui n’ont aucun sommet commun."
+      },
+      {
+        "terme": "Angles consécutifs",
+        "definition": "Angles dont les sommets sont les extrémités d’un même côté."
+      },
+      {
+        "terme": "Diagonale",
+        "definition": "Segment qui joint deux sommets opposés."
+      },
+      {
+        "terme": "Base",
+        "definition": "Côté choisi pour calculer l’aire."
+      },
+      {
+        "terme": "Hauteur",
+        "definition": "Distance entre la base et le côté opposé, mesurée perpendiculairement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un parallélogramme ?",
+        "back": "Un quadrilatère dont les côtés opposés sont parallèles deux à deux."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dire des côtés opposés ?",
+        "back": "Ils sont parallèles et de même longueur."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dire des angles ?",
+        "back": "Opposés : égaux ; consécutifs : supplémentaires."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dire des diagonales ?",
+        "back": "Elles se coupent en leur milieu."
+      },
+      {
+        "tag": "Formule",
+        "front": "Périmètre ?",
+        "back": "$P = 2 \\times (a + b)$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Aire ?",
+        "back": "$A = \\text{base} \\times \\text{hauteur}$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Définir le parallélogramme, utiliser ses propriétés (côtés, angles, diagonales), démontrer qu’un quadrilatère en est un et calculer son périmètre et son aire.",
+    "schemas": [
+      {
+        "id": "5e-maths-09-parallelogramme",
+        "titre": "Le parallélogramme et ses propriétés",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parallélogramme ABCD : côtés opposés parallèles et égaux, diagonales de même milieu O, hauteur h relative à la base AB\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"230\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le parallélogramme ABCD</text>\n  <polygon points=\"80,230 280,230 380,90 180,90\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"80\" y1=\"230\" x2=\"380\" y2=\"90\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"280\" y1=\"230\" x2=\"180\" y2=\"90\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"180\" y1=\"90\" x2=\"180\" y2=\"230\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M180 218 L192 218 L192 230\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <circle cx=\"230\" cy=\"160\" r=\"4.5\" fill=\"#0F172A\"/><text x=\"246\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">O</text>\n  <text x=\"64\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text><text x=\"296\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"396\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"162\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">D</text>\n  <text x=\"125\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AB = a</text><text x=\"280\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">DC = a</text>\n  <text x=\"100\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AD = b</text><text x=\"366\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">BC = b</text>\n  <text x=\"166\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text>\n  <rect x=\"470\" y=\"40\" width=\"230\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"585\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les diagonales</text><text x=\"585\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">se coupent en leur milieu O</text><text x=\"585\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">OA = OC et OB = OD</text>\n  <rect x=\"470\" y=\"145\" width=\"230\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"585\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Côtés opposés</text><text x=\"585\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">parallèles et de même longueur</text><text x=\"585\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Angles opposés égaux</text>\n  <rect x=\"470\" y=\"240\" width=\"230\" height=\"72\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"585\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aire A = a × h</text><text x=\"585\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Périmètre P = 2 × (a + b)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les diagonales $[AC]$ (rouge) et $[BD]$ (bleu) se coupent en leur milieu $O$."
+          },
+          {
+            "num": 2,
+            "label": "Les côtés opposés sont parallèles et égaux : $AB = DC = a$ et $AD = BC = b$."
+          },
+          {
+            "num": 3,
+            "label": "La hauteur $h$ (en vert) est perpendiculaire à la base : $A = a \\times h$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-10-triangles",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Les triangles",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Calculer un angle d’un triangle à l’aide de la somme des angles et reconnaître les triangles particuliers.",
+      "Vérifier si trois longueurs peuvent être les côtés d’un triangle.",
+      "Définir et tracer les médiatrices, les hauteurs, les médianes et les bissectrices.",
+      "Calculer l’aire d’un triangle, y compris d’un triangle à angle obtus."
+    ],
+    "prerequis": [
+      "Mesurer et construire des angles.",
+      "Médiatrice d’un segment et milieu.",
+      "Aire du rectangle et du parallélogramme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de côtés a un triangle ?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un triangle a trois côtés et trois sommets."
+      },
+      {
+        "question": "Quelle est la mesure d'un angle plat ?",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un angle plat mesure 180 degrés."
+      },
+      {
+        "question": "Quelle est l'aire d'un rectangle de $10$ cm sur $6$ cm ?",
+        "options": [
+          "$16\\ \\text{cm}^2$",
+          "$32\\ \\text{cm}^2$",
+          "$60\\ \\text{cm}^2$",
+          "$120\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$10 \\times 6 = 60$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Angles et côtés d'un triangle",
+        "introduction": [
+          "À Saint-Louis, un menuisier découpe des planches en triangles pour fabriquer des charpentes. Pour que ces triangles « ferment » bien, leurs angles et leurs côtés doivent respecter des règles précises que l'on étudie dans cette première partie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La somme des angles",
+            "contenu": [
+              "**Propriété** : dans un triangle, la somme des mesures des trois angles est égale à $180°$. Pour un triangle $ABC$, on a $\\widehat{A} + \\widehat{B} + \\widehat{C} = 180°$. Cette propriété permet de calculer le troisième angle quand on en connaît deux.",
+              "Exemple : dans un triangle $ABC$, $\\widehat{A} = 52°$ et $\\widehat{B} = 75°$. Alors $\\widehat{C} = 180 - (52 + 75) = 180 - 127 = 53°$. Dans un triangle **rectangle**, un angle vaut $90°$ : les deux autres sont complémentaires, c'est-à-dire de somme $90°$. Si l'un des angles aigus mesure $35°$, l'autre mesure $90 - 35 = 55°$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les triangles particuliers",
+            "contenu": [
+              "Un triangle **isocèle** a deux côtés de même longueur ; le sommet commun à ces deux côtés est le **sommet principal**, et les deux angles à la base sont **égaux**. Un triangle **équilatéral** a ses trois côtés égaux ; ses trois angles mesurent $180 \\div 3 = 60°$. Un triangle **rectangle** a un angle droit.",
+              "Exemple : un triangle $ABC$ est isocèle en $A$ avec $\\widehat{A} = 40°$. Les angles à la base sont égaux et leur somme vaut $180 - 40 = 140°$, donc $\\widehat{B} = \\widehat{C} = 140 \\div 2 = 70°$. Réciproquement, si deux angles d'un triangle sont égaux, le triangle est isocèle : les côtés opposés à ces angles sont égaux."
+            ],
+            "tableau": {
+              "titre": "Les triangles particuliers",
+              "headers": [
+                "Triangle",
+                "Caractéristique",
+                "Angles"
+              ],
+              "rows": [
+                [
+                  "Isocèle en $A$",
+                  "$AB = AC$",
+                  "$\\widehat{B} = \\widehat{C}$"
+                ],
+                [
+                  "Équilatéral",
+                  "Trois côtés égaux",
+                  "$60°$, $60°$, $60°$"
+                ],
+                [
+                  "Rectangle en $A$",
+                  "Un angle droit",
+                  "$\\widehat{B} + \\widehat{C} = 90°$"
+                ],
+                [
+                  "Quelconque",
+                  "Aucune égalité",
+                  "Somme $180°$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "L'inégalité triangulaire",
+            "contenu": [
+              "**Propriété** : dans un triangle, chaque côté est **plus petit que la somme des deux autres**. Trois longueurs $a$, $b$, $c$ sont les côtés d'un triangle seulement si la plus grande est inférieure à la somme des deux autres. On compare donc la plus grande longueur à la somme des deux plus petites.",
+              "Exemple : peut-on construire un triangle de côtés $4$ cm, $5$ cm et $10$ cm ? La plus grande longueur est $10$ cm et $4 + 5 = 9 < 10$ : c'est **impossible**, car les deux petits côtés ne peuvent pas se rejoindre. En revanche, avec $6$ cm, $8$ cm et $10$ cm, on a $6 + 8 = 14 > 10$ : le triangle existe. Si la somme des deux petits côtés est égale au grand côté, le triangle est aplati : les trois points sont alignés."
+            ],
+            "attention": "Méthode et pièges fréquents : pour l'inégalité triangulaire, compare le plus grand côté à la somme des deux autres ; inutile de tester les trois inégalités. Ne confonds pas la somme des angles ($180°$) avec la somme des côtés (le périmètre). Enfin, un triangle isocèle n'est pas forcément équilatéral : il peut n'avoir que deux côtés égaux."
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-10-triangle"
+        ]
+      },
+      {
+        "titre": "Les droites remarquables d'un triangle",
+        "introduction": [
+          "Dans un triangle, quatre sortes de droites jouent un rôle particulier : les médiatrices, les hauteurs, les médianes et les bissectrices. Chacune de ces familles contient trois droites, une par côté ou par sommet."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les médiatrices et le cercle circonscrit",
+            "contenu": [
+              "La **médiatrice** d'un côté est la droite perpendiculaire à ce côté en son milieu. Les trois médiatrices d'un triangle se coupent en un même point $O$, qui est à **égale distance des trois sommets** : $OA = OB = OC$. Le cercle de centre $O$ et de rayon $OA$ passe par les trois sommets : c'est le **cercle circonscrit** au triangle.",
+              "Exemple : pour construire le cercle circonscrit à un triangle $ABC$, on trace deux médiatrices, par exemple celles de $[AB]$ et de $[BC]$ ; leur point d'intersection est le centre $O$. On pointe le compas en $O$ avec l'écartement $OA$. Si $OA = OB = OC = 5$ cm, le cercle circonscrit a un rayon de $5$ cm."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les hauteurs et l'orthocentre",
+            "contenu": [
+              "Une **hauteur** est la droite qui passe par un sommet et qui est **perpendiculaire au côté opposé**. Le pied de la hauteur est le point où elle coupe ce côté. Les trois hauteurs d'un triangle se coupent en un même point appelé **orthocentre**. Dans la figure, la hauteur issue de $A$ est $[AH]$, avec $H$ sur $(BC)$ et $(AH) \\perp (BC)$.",
+              "Dans un triangle qui a un angle **obtus**, c'est-à-dire plus grand que $90°$, deux des trois hauteurs sont **à l'extérieur** du triangle : il faut prolonger le côté opposé pour y placer le pied de la hauteur. L'orthocentre se trouve alors lui aussi à l'extérieur du triangle."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les médianes et les bissectrices",
+            "contenu": [
+              "Une **médiane** est le segment qui joint un sommet au **milieu du côté opposé**. Sur la figure, $[AM]$ est la médiane issue de $A$, avec $M$ milieu de $[BC]$. Les trois médianes se coupent en un point $G$, le **centre de gravité** du triangle. Une médiane coupe le triangle en deux triangles de même aire.",
+              "Une **bissectrice** est la demi-droite qui partage un angle en deux angles égaux. Dans un triangle, les trois bissectrices se coupent en un point qui est le centre du **cercle inscrit**, tangent aux trois côtés. Pour une bissectrice, on partage l'angle en deux : un angle de $70°$ donne deux angles de $35°$. Ne confonds pas médiane (qui touche le milieu d'un côté), hauteur (perpendiculaire au côté) et bissectrice (qui partage un angle)."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "L'aire d'un triangle",
+        "introduction": [
+          "Un champ triangulaire près de Louga doit être mesuré avant d'être vendu. Comme le triangle est la moitié d'un parallélogramme, son aire se déduit de celle du parallélogramme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La formule de l'aire",
+            "contenu": [
+              "L'**aire** d'un triangle est égale au produit d'un côté, la **base**, par la **hauteur** correspondante, divisé par $2$ : $A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$. La hauteur est celle qui est issue du sommet opposé à la base. Pour une base de $10$ cm et une hauteur de $6$ cm : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+              "Exemple : un champ triangulaire de Louga a une base de $60$ m et une hauteur de $35$ m. Son aire vaut $\\dfrac{60 \\times 35}{2} = \\dfrac{2\\,100}{2} = 1\\,050\\ \\text{m}^2$. À $5\\,000$ FCFA le mètre carré, il vaut $1\\,050 \\times 5\\,000 = 5\\,250\\,000$ FCFA. On peut aussi retrouver la hauteur : avec une base de $70$ m, il faut $h = 2 \\times 1\\,050 \\div 70 = 30$ m."
+            ],
+            "formules": [
+              "A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Cas du triangle obtus",
+            "contenu": [
+              "Dans un triangle obtus, la formule reste la même, mais la hauteur peut tomber à l'extérieur du triangle. Si l'on prend pour base le côté qui est opposé à l'angle obtus, la hauteur est à l'intérieur ; si l'on prend pour base l'un des côtés de l'angle obtus, il faut prolonger la base et tracer la hauteur à l'extérieur. On peut choisir n'importe quel côté comme base, pourvu de prendre la hauteur qui lui correspond.",
+              "Exemple : dans un triangle de côtés $13$ m, $14$ m et $15$ m, la hauteur relative au côté de $14$ m mesure $12$ m. L'aire vaut $\\dfrac{14 \\times 12}{2} = 84\\ \\text{m}^2$. Pour la méthode de calcul : on identifie la base, on repère la hauteur correspondante, on multiplie, puis on divise par $2$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Aire d'un champ triangulaire",
+                "enonce": "Un champ de Louga est un triangle de base $60$ m et de hauteur $35$ m. Calculer son aire.",
+                "etapes": [
+                  "On applique la formule : $A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$.",
+                  "$A = \\dfrac{60 \\times 35}{2} = \\dfrac{2\\,100}{2} = 1\\,050$."
+                ],
+                "conclusion": "Le champ a une aire de $1\\,050\\ \\text{m}^2$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculer des angles",
+        "enonce": "1) Dans $ABC$, $\\widehat{A} = 52°$ et $\\widehat{B} = 75°$ : calculer $\\widehat{C}$. 2) $ABC$ est isocèle en $A$ avec $\\widehat{A} = 40°$ : calculer $\\widehat{B}$ et $\\widehat{C}$. 3) $ABC$ est rectangle en $A$ avec $\\widehat{B} = 35°$ : calculer $\\widehat{C}$.",
+        "corrige_etapes": [
+          "1) $\\widehat{C} = 180 - (52 + 75) = 53°$.",
+          "2) $\\widehat{B} = \\widehat{C} = (180 - 40) \\div 2 = 70°$.",
+          "3) Les deux angles aigus sont complémentaires : $\\widehat{C} = 90 - 35 = 55°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Inégalité triangulaire",
+        "enonce": "Peut-on construire un triangle dont les côtés mesurent : a) $4$ cm, $5$ cm et $10$ cm ? b) $6$ cm, $8$ cm et $10$ cm ? c) $5$ cm, $5$ cm et $5$ cm ?",
+        "corrige_etapes": [
+          "a) $4 + 5 = 9 < 10$ : impossible.",
+          "b) $6 + 8 = 14 > 10$ : le triangle existe.",
+          "c) $5 + 5 = 10 > 5$ : le triangle existe, il est équilatéral."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Aires de triangles",
+        "enonce": "Calculer l'aire d'un triangle de base $10$ cm et de hauteur $6$ cm, puis celle d'un triangle de base $7{,}5$ cm et de hauteur $4$ cm.",
+        "corrige_etapes": [
+          "Premier : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+          "Second : $A = \\dfrac{7{,}5 \\times 4}{2} = \\dfrac{30}{2} = 15\\ \\text{cm}^2$.",
+          "Dans les deux cas, on multiplie base et hauteur puis on divise par 2."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un champ à Louga",
+        "enonce": "Un champ triangulaire de Louga a une base de $60$ m et une hauteur de $35$ m. Calculer son aire, son prix à $5\\,000$ FCFA le mètre carré, puis la hauteur relative à un côté de $70$ m.",
+        "corrige_etapes": [
+          "Aire : $\\dfrac{60 \\times 35}{2} = 1\\,050\\ \\text{m}^2$.",
+          "Prix : $1\\,050 \\times 5\\,000 = 5\\,250\\,000$ FCFA.",
+          "Avec une base de $70$ m : $\\dfrac{70 \\times h}{2} = 1\\,050$, donc $h = 2 \\times 1\\,050 \\div 70 = 30$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Triangle isocèle et cercle circonscrit",
+        "enonce": "$ABC$ est isocèle en $A$ avec $\\widehat{B} = 54°$. Calculer $\\widehat{C}$ et $\\widehat{A}$. Par ailleurs, $ABC$ est inscrit dans un cercle de centre $O$ et de rayon $5$ cm : que valent $OA$, $OB$, $OC$ ? Où se trouve $O$ par rapport aux médiatrices du triangle ?",
+        "corrige_etapes": [
+          "Les angles à la base sont égaux : $\\widehat{C} = 54°$, puis $\\widehat{A} = 180 - (54 + 54) = 72°$.",
+          "$O$ est le centre du cercle circonscrit : $OA = OB = OC = 5$ cm.",
+          "Le point O est l’intersection des trois médiatrices du triangle, car il est à égale distance des trois sommets."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un terrain triangulaire à Dakar",
+        "enonce": "Un terrain de Dakar est un triangle $ABC$ avec $AB = 13$ m, $BC = 14$ m et $AC = 15$ m. 1) Vérifier que ce triangle existe. 2) Calculer son périmètre. 3) La hauteur issue de $A$ sur $[BC]$ mesure $12$ m : calculer l'aire. 4) Le mètre carré coûte $40\\,000$ FCFA : calculer le prix du terrain.",
+        "corrige_etapes": [
+          "1) Le plus grand côté est $15$ m et $13 + 14 = 27 > 15$ : le triangle existe.",
+          "2) $P = 13 + 14 + 15 = 42$ m.",
+          "3) $A = \\dfrac{14 \\times 12}{2} = 84\\ \\text{m}^2$.",
+          "4) Prix : $84 \\times 40\\,000 = 3\\,360\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La somme des angles d'un triangle est :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Propriété fondamentale du triangle."
+      },
+      {
+        "question": "Un triangle équilatéral a trois angles de :",
+        "options": [
+          "$30°$",
+          "$45°$",
+          "$60°$",
+          "$90°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$180 \\div 3 = 60$."
+      },
+      {
+        "question": "Dans un triangle isocèle en $A$ avec $\\widehat{A} = 40°$, l'angle $\\widehat{B}$ vaut :",
+        "options": [
+          "$70°$",
+          "$40°$",
+          "$140°$",
+          "$100°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(180 - 40) \\div 2 = 70$."
+      },
+      {
+        "question": "Dans un triangle rectangle, les deux angles aigus sont :",
+        "options": [
+          "Complémentaires",
+          "Supplémentaires",
+          "Égaux obligatoirement",
+          "Nuls"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leur somme vaut 90 degrés."
+      },
+      {
+        "question": "Peut-on construire un triangle de côtés $4$, $5$ et $10$ cm ?",
+        "options": [
+          "Non, car $4 + 5 < 10$",
+          "Oui",
+          "Oui, il est isocèle",
+          "Oui, il est rectangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plus grand côté dépasse la somme des deux autres."
+      },
+      {
+        "question": "Les trois médiatrices d'un triangle se coupent au centre du :",
+        "options": [
+          "Cercle circonscrit",
+          "Cercle inscrit",
+          "Carré",
+          "Périmètre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce point est à égale distance des trois sommets."
+      },
+      {
+        "question": "Une hauteur d'un triangle est :",
+        "options": [
+          "Perpendiculaire au côté opposé",
+          "Parallèle au côté opposé",
+          "Un segment qui va au milieu",
+          "Toujours à l'intérieur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle passe par un sommet et est perpendiculaire au côté opposé."
+      },
+      {
+        "question": "Une médiane joint un sommet :",
+        "options": [
+          "Au milieu du côté opposé",
+          "Au sommet opposé",
+          "Au centre du cercle",
+          "Perpendiculairement au côté"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle va au milieu du côté opposé."
+      },
+      {
+        "question": "Une bissectrice :",
+        "options": [
+          "Partage un angle en deux angles égaux",
+          "Est perpendiculaire au côté",
+          "Joint deux milieux",
+          "Est toujours verticale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle coupe l'angle en deux parties égales."
+      },
+      {
+        "question": "L'aire d'un triangle de base $10$ cm et de hauteur $6$ cm est :",
+        "options": [
+          "$30\\ \\text{cm}^2$",
+          "$60\\ \\text{cm}^2$",
+          "$16\\ \\text{cm}^2$",
+          "$120\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 \\times 6 \\div 2 = 30$."
+      },
+      {
+        "question": "Dans un triangle à angle obtus, deux hauteurs sont :",
+        "options": [
+          "À l'extérieur du triangle",
+          "Égales",
+          "Toujours des médianes",
+          "Nulles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut prolonger le côté opposé."
+      }
+    ],
+    "fiche_memo": [
+      "Somme des angles d'un triangle : $180°$ ; équilatéral : trois angles de $60°$.",
+      "Isocèle : deux côtés égaux et deux angles égaux à la base.",
+      "Inégalité triangulaire : le plus grand côté est plus petit que la somme des deux autres.",
+      "Médiatrices : cercle circonscrit ; hauteurs : orthocentre ; médianes : centre de gravité ; bissectrices : cercle inscrit.",
+      "Aire d'un triangle : $A = \\text{base} \\times \\text{hauteur} \\div 2$.",
+      "Dans un triangle à angle obtus, deux hauteurs sont à l’extérieur du triangle."
+    ],
+    "lexique": [
+      {
+        "terme": "Triangle isocèle",
+        "definition": "Triangle qui a deux côtés de même longueur."
+      },
+      {
+        "terme": "Triangle équilatéral",
+        "definition": "Triangle qui a trois côtés de même longueur."
+      },
+      {
+        "terme": "Médiatrice",
+        "definition": "Droite perpendiculaire à un côté en son milieu."
+      },
+      {
+        "terme": "Hauteur",
+        "definition": "Droite issue d’un sommet, perpendiculaire au côté opposé."
+      },
+      {
+        "terme": "Médiane",
+        "definition": "Segment qui joint un sommet au milieu du côté opposé."
+      },
+      {
+        "terme": "Bissectrice",
+        "definition": "Demi-droite qui partage un angle en deux angles égaux."
+      },
+      {
+        "terme": "Cercle circonscrit",
+        "definition": "Cercle qui passe par les trois sommets du triangle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Somme des angles d'un triangle ?",
+        "back": "$180°$."
+      },
+      {
+        "tag": "Définition",
+        "front": "Triangle isocèle ?",
+        "back": "Deux côtés égaux, donc deux angles égaux à la base."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Inégalité triangulaire ?",
+        "back": "Chaque côté est plus petit que la somme des deux autres."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une hauteur ?",
+        "back": "Une droite perpendiculaire au côté opposé, passant par un sommet."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une médiane ?",
+        "back": "Un segment joignant un sommet au milieu du côté opposé."
+      },
+      {
+        "tag": "Formule",
+        "front": "Aire d'un triangle ?",
+        "back": "$A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Utiliser la somme des angles et l’inégalité triangulaire, reconnaître les triangles particuliers, tracer les médiatrices, hauteurs, médianes et bissectrices, et calculer l’aire d’un triangle.",
+    "schemas": [
+      {
+        "id": "5e-maths-10-triangle",
+        "titre": "Un triangle : angles, hauteur, médiane et aire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec la hauteur AH (perpendiculaire à BC) et la médiane AM (vers le milieu de BC) ; somme des angles 180 degrés ; aire égale base fois hauteur divisé par deux\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"210\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le triangle ABC</text>\n  <polygon points=\"80,240 340,240 260,70\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"240\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M248 228 L260 228 M248 228 L248 240\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"70\" x2=\"210\" y2=\"240\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <circle cx=\"210\" cy=\"240\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"260\" cy=\"240\" r=\"4\" fill=\"#10B981\"/>\n  <text x=\"64\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"356\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text>\n  <text x=\"204\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">M</text><text x=\"270\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">H</text>\n  <text x=\"272\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">médiane</text>\n  <text x=\"260\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text><text x=\"120\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">β</text><text x=\"314\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">γ</text>\n  <text x=\"210\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">α + β + γ = 180°</text>\n  <rect x=\"430\" y=\"40\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Somme des angles</text><text x=\"565\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dans tout triangle : 180°</text><text x=\"565\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Équilatéral : 3 angles de 60°</text>\n  <rect x=\"430\" y=\"135\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"565\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Inégalité triangulaire</text><text x=\"565\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque côté est plus petit</text><text x=\"565\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">que la somme des deux autres</text>\n  <rect x=\"430\" y=\"230\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aire du triangle</text><text x=\"565\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A = base × hauteur ÷ 2</text><text x=\"565\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A = BC × AH ÷ 2</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les trois angles $\\alpha$, $\\beta$, $\\gamma$ ont pour somme $180°$."
+          },
+          {
+            "num": 2,
+            "label": "La hauteur $[AH]$ (en vert) est perpendiculaire à $(BC)$ ; la médiane $[AM]$ (en bleu) va au milieu de $[BC]$."
+          },
+          {
+            "num": 3,
+            "label": "L'aire vaut la base multipliée par la hauteur, divisée par $2$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-11-autres-quadrilateres",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Rectangle, losange, carré et trapèze",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Citer les propriétés du rectangle, du losange et du carré.",
+      "Reconnaître un rectangle, un losange ou un carré à partir d’un parallélogramme.",
+      "Définir le trapèze, le trapèze rectangle et le trapèze isocèle.",
+      "Calculer l’aire d’un rectangle, d’un carré, d’un losange et d’un trapèze."
+    ],
+    "prerequis": [
+      "Les parallélogrammes et leurs propriétés.",
+      "Aire du rectangle et du triangle.",
+      "Droites parallèles et perpendiculaires."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien d'angles droits a un rectangle ?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "0"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un rectangle a quatre angles droits."
+      },
+      {
+        "question": "Dans un parallélogramme, les diagonales se coupent :",
+        "options": [
+          "En leur milieu",
+          "À angle droit seulement",
+          "Jamais",
+          "En deux points"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont le même milieu."
+      },
+      {
+        "question": "L'aire d'un carré de côté $5$ cm est :",
+        "options": [
+          "$10\\ \\text{cm}^2$",
+          "$20\\ \\text{cm}^2$",
+          "$25\\ \\text{cm}^2$",
+          "$55\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$5 \\times 5 = 25$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le rectangle, le losange et le carré",
+        "introduction": [
+          "À Thiès, les salles de classe sont carrelées, les cadres de fenêtre sont des rectangles et certains motifs de pagnes sont des losanges. Ces figures sont toutes des parallélogrammes particuliers : elles possèdent donc toutes les propriétés du parallélogramme, plus des propriétés supplémentaires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le rectangle",
+            "contenu": [
+              "Un **rectangle** est un quadrilatère qui a **quatre angles droits**. C'est un parallélogramme particulier : ses côtés opposés sont parallèles et de même longueur. En plus, ses **diagonales ont la même longueur** et se coupent en leur milieu. Son périmètre vaut $P = 2 \\times (L + l)$ et son aire $A = L \\times l$, où $L$ est la longueur et $l$ la largeur.",
+              "Exemple : une salle rectangulaire de $12$ m sur $5$ m a pour périmètre $2 \\times (12 + 5) = 34$ m et pour aire $12 \\times 5 = 60\\ \\text{m}^2$. Un rectangle est un parallélogramme, mais l'inverse est faux : un parallélogramme quelconque n'a pas d'angle droit et ses diagonales ne sont pas égales."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le losange",
+            "contenu": [
+              "Un **losange** est un quadrilatère qui a **quatre côtés de même longueur**. C'est un parallélogramme particulier. Ses **diagonales sont perpendiculaires** et se coupent en leur milieu ; elles sont aussi les axes de symétrie de la figure. Son périmètre vaut $P = 4 \\times c$ où $c$ est la longueur d'un côté.",
+              "L'aire d'un losange se calcule avec ses deux diagonales : $A = \\dfrac{D \\times d}{2}$, où $D$ est la grande diagonale et $d$ la petite. Exemple : un losange dont les diagonales mesurent $10$ cm et $6$ cm a pour aire $\\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$. Si son côté mesure $5$ cm, son périmètre vaut $4 \\times 5 = 20$ cm."
+            ],
+            "formules": [
+              "A = \\dfrac{D \\times d}{2}"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le carré",
+            "contenu": [
+              "Un **carré** est à la fois un rectangle et un losange : il a **quatre angles droits** et **quatre côtés égaux**. Ses diagonales sont égales, perpendiculaires et se coupent en leur milieu. Son périmètre vaut $P = 4 \\times c$ et son aire $A = c \\times c = c^2$. Pour un carré de côté $7$ cm : $P = 28$ cm et $A = 49\\ \\text{cm}^2$.",
+              "Le carré possède donc toutes les propriétés du rectangle, du losange et du parallélogramme. On peut ranger ces figures de la plus générale à la plus particulière : quadrilatère, parallélogramme, puis rectangle ou losange, enfin carré."
+            ],
+            "attention": "Méthode et pièges fréquents : tout carré est un rectangle et un losange, mais un rectangle n'est pas toujours un carré. Dans un losange, les diagonales sont perpendiculaires, mais elles ne sont pas égales (sauf dans le carré). Pour l'aire du losange, divise bien le produit des diagonales par $2$.",
+            "tableau": {
+              "titre": "Comparer les parallélogrammes particuliers",
+              "headers": [
+                "Figure",
+                "Côtés",
+                "Angles",
+                "Diagonales"
+              ],
+              "rows": [
+                [
+                  "Parallélogramme",
+                  "Opposés égaux",
+                  "Opposés égaux",
+                  "Même milieu"
+                ],
+                [
+                  "Rectangle",
+                  "Opposés égaux",
+                  "Quatre angles droits",
+                  "Égales"
+                ],
+                [
+                  "Losange",
+                  "Quatre côtés égaux",
+                  "Opposés égaux",
+                  "Perpendiculaires"
+                ],
+                [
+                  "Carré",
+                  "Quatre côtés égaux",
+                  "Quatre angles droits",
+                  "Égales et perpendiculaires"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-11-quadrilateres"
+        ]
+      },
+      {
+        "titre": "Reconnaître un rectangle, un losange ou un carré",
+        "introduction": [
+          "Pour utiliser les propriétés d'une figure, il faut d'abord prouver sa nature. On part d'un parallélogramme et on ajoute une condition supplémentaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les critères",
+            "contenu": [
+              "Un parallélogramme est un **rectangle** dans l'un des deux cas : il a **un angle droit**, ou ses **diagonales sont égales**. Un parallélogramme est un **losange** dans l'un des deux cas : il a **deux côtés consécutifs égaux**, ou ses **diagonales sont perpendiculaires**. Un quadrilatère qui a quatre côtés égaux est aussi un losange.",
+              "Un parallélogramme est un **carré** s'il est à la fois un rectangle et un losange : par exemple, il a un angle droit **et** deux côtés consécutifs égaux, ou des diagonales égales **et** perpendiculaires. Un seul critère ne suffit pas pour un carré."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Rédiger une démonstration",
+            "contenu": [
+              "Exemple : $ABCD$ est un parallélogramme dont les diagonales $[AC]$ et $[BD]$ mesurent toutes les deux $13$ cm. Rédaction : « $ABCD$ est un parallélogramme et ses diagonales ont la même longueur. Or, si un parallélogramme a ses diagonales de même longueur, alors c'est un rectangle. Donc $ABCD$ est un rectangle. »",
+              "Autre exemple : $ABCD$ est un parallélogramme avec $AB = BC = 5$ cm. Deux côtés consécutifs sont égaux : c'est un losange. Si, de plus, l'angle en $B$ est droit, c'est aussi un rectangle, donc un carré. Attention : un quadrilatère qui a seulement deux angles droits ou deux côtés égaux n'est pas forcément un rectangle ou un losange ; il faut d'abord prouver que c'est un parallélogramme."
+            ],
+            "methode": {
+              "titre": "Identifier un quadrilatère particulier",
+              "etapes": [
+                "Prouver d’abord que ABCD est un parallélogramme (diagonales de même milieu, par exemple).",
+                "Repérer la condition supplémentaire : angle droit, diagonales égales, côtés consécutifs égaux ou diagonales perpendiculaires.",
+                "Énoncer la propriété qui correspond et conclure : rectangle, losange ou carré."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le trapèze",
+        "introduction": [
+          "Une parcelle de Louga peut avoir deux côtés parallèles sans que les deux autres le soient : c'est un trapèze. Cette figure est plus générale que le parallélogramme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Définition et trapèzes particuliers",
+            "contenu": [
+              "Un **trapèze** est un quadrilatère qui a **deux côtés parallèles**, appelés les **bases**. La grande base est notée $B$, la petite base $b$. La **hauteur** $h$ est la distance entre les deux bases, mesurée perpendiculairement. Un parallélogramme est un trapèze particulier, car il a deux paires de côtés parallèles.",
+              "Un trapèze **rectangle** a deux angles droits : un des côtés non parallèles est perpendiculaire aux bases et sert de hauteur. Un trapèze **isocèle** a ses deux côtés non parallèles de même longueur ; les angles d'une même base sont alors égaux. Attention : les côtés non parallèles ne sont pas des bases."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "L'aire du trapèze",
+            "contenu": [
+              "L'**aire** d'un trapèze se calcule avec ses deux bases et sa hauteur : $A = \\dfrac{(B + b) \\times h}{2}$. On additionne les deux bases, on multiplie par la hauteur, puis on divise par $2$. Cette formule revient à multiplier la hauteur par la moyenne des deux bases.",
+              "Exemple : une parcelle de Louga est un trapèze de bases $30$ m et $20$ m et de hauteur $16$ m. Son aire vaut $\\dfrac{(30 + 20) \\times 16}{2} = \\dfrac{50 \\times 16}{2} = \\dfrac{800}{2} = 400\\ \\text{m}^2$. Pour retrouver une base inconnue, on remonte le calcul : si l'aire est $400\\ \\text{m}^2$, $b = 20$ m et $h = 16$ m, alors $B + 20 = 2 \\times 400 \\div 16 = 50$, donc $B = 30$ m."
+            ],
+            "formules": [
+              "A = \\dfrac{(B + b) \\times h}{2}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Aire d'un losange et d'un trapèze",
+                "enonce": "Un losange a pour diagonales $10$ cm et $6$ cm. Un trapèze a pour bases $30$ m et $20$ m et pour hauteur $16$ m. Calculer leurs aires.",
+                "etapes": [
+                  "Losange : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+                  "Trapèze : $A = \\dfrac{(30 + 20) \\times 16}{2} = 400\\ \\text{m}^2$."
+                ],
+                "conclusion": "Le losange a une aire de $30\\ \\text{cm}^2$ et le trapèze de $400\\ \\text{m}^2$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Carré et rectangle",
+        "enonce": "Calculer le périmètre et l'aire d'un carré de côté $7$ cm, puis ceux d'un rectangle de $12$ m sur $5$ m.",
+        "corrige_etapes": [
+          "Carré : $P = 4 \\times 7 = 28$ cm et $A = 7 \\times 7 = 49\\ \\text{cm}^2$.",
+          "Rectangle : $P = 2 \\times (12 + 5) = 34$ m et $A = 12 \\times 5 = 60\\ \\text{m}^2$.",
+          "Pour le carré, la longueur et la largeur sont égales au côté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Aire d'un losange",
+        "enonce": "Un losange a pour diagonales $10$ cm et $6$ cm. Calculer son aire. Si son côté mesure $5$ cm, quel est son périmètre ?",
+        "corrige_etapes": [
+          "Aire : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+          "Périmètre : les quatre côtés sont égaux, donc $P = 4 \\times 5 = 20$ cm.",
+          "On divise le produit des diagonales par 2."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Aire d'un trapèze",
+        "enonce": "Une parcelle de Louga est un trapèze de bases $30$ m et $20$ m et de hauteur $16$ m. Calculer son aire.",
+        "corrige_etapes": [
+          "On applique la formule : $A = \\dfrac{(B + b) \\times h}{2}$.",
+          "$A = \\dfrac{(30 + 20) \\times 16}{2} = \\dfrac{800}{2} = 400\\ \\text{m}^2$.",
+          "La parcelle a donc une aire de 400 mètres carrés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Carreler une salle à Thiès",
+        "enonce": "Une salle de Thiès est un rectangle de $6$ m sur $4$ m. On la carrelle avec des carreaux carrés de $50$ cm de côté. Calculer l'aire de la salle, l'aire d'un carreau, le nombre de carreaux et le coût à $1\\,200$ FCFA le carreau.",
+        "corrige_etapes": [
+          "Aire de la salle : $6 \\times 4 = 24\\ \\text{m}^2$.",
+          "Un carreau mesure $0{,}5$ m de côté : $0{,}5 \\times 0{,}5 = 0{,}25\\ \\text{m}^2$.",
+          "Nombre de carreaux : $24 \\div 0{,}25 = 96$. Coût : $96 \\times 1\\,200 = 115\\,200$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Nature d'un quadrilatère",
+        "enonce": "$ABCD$ est un parallélogramme. Donner sa nature dans chaque cas : a) ses diagonales ont la même longueur ; b) ses diagonales sont perpendiculaires ; c) il a un angle droit et deux côtés consécutifs égaux ; d) un quadrilatère $EFGH$ a quatre côtés égaux.",
+        "corrige_etapes": [
+          "a) Parallélogramme aux diagonales égales : c'est un rectangle.",
+          "b) Parallélogramme aux diagonales perpendiculaires : c'est un losange.",
+          "c) Il est à la fois rectangle (angle droit) et losange (côtés consécutifs égaux) : c'est un carré.",
+          "d) Un quadrilatère à quatre côtés égaux est un losange."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Deux terrains à Dakar",
+        "enonce": "À Dakar, un terrain est un trapèze de bases $30$ m et $18$ m et de hauteur $10$ m ; un autre est un losange de diagonales $20$ m et $12$ m. 1) Calculer l'aire du trapèze. 2) Calculer l'aire du losange. 3) Quel terrain est le plus grand ? 4) Le mètre carré coûte $25\\,000$ FCFA : donner le prix du trapèze.",
+        "corrige_etapes": [
+          "1) $A = \\dfrac{(30 + 18) \\times 10}{2} = \\dfrac{480}{2} = 240\\ \\text{m}^2$.",
+          "2) $A = \\dfrac{20 \\times 12}{2} = 120\\ \\text{m}^2$.",
+          "3) $240 > 120$ : le terrain en trapèze est le plus grand.",
+          "4) Prix : $240 \\times 25\\,000 = 6\\,000\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un rectangle a :",
+        "options": [
+          "Quatre angles droits",
+          "Quatre côtés égaux",
+          "Deux angles droits seulement",
+          "Aucun angle droit"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est sa définition."
+      },
+      {
+        "question": "Les diagonales d'un rectangle sont :",
+        "options": [
+          "Égales",
+          "Perpendiculaires",
+          "Parallèles",
+          "Toujours perpendiculaires"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont la même longueur."
+      },
+      {
+        "question": "Un losange a :",
+        "options": [
+          "Quatre côtés égaux",
+          "Quatre angles droits",
+          "Deux côtés parallèles seulement",
+          "Des diagonales égales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ses quatre côtés ont la même longueur."
+      },
+      {
+        "question": "Les diagonales d'un losange sont :",
+        "options": [
+          "Perpendiculaires",
+          "Égales",
+          "Parallèles",
+          "Confondues"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles se coupent à angle droit."
+      },
+      {
+        "question": "Un carré est :",
+        "options": [
+          "Un rectangle et un losange",
+          "Seulement un rectangle",
+          "Seulement un losange",
+          "Un trapèze non parallélogramme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il cumule les deux propriétés."
+      },
+      {
+        "question": "Aire d'un losange de diagonales $10$ cm et $6$ cm :",
+        "options": [
+          "$30\\ \\text{cm}^2$",
+          "$60\\ \\text{cm}^2$",
+          "$16\\ \\text{cm}^2$",
+          "$120\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 \\times 6 \\div 2 = 30$."
+      },
+      {
+        "question": "Un parallélogramme aux diagonales égales est :",
+        "options": [
+          "Un rectangle",
+          "Un losange",
+          "Un trapèze",
+          "Un quadrilatère quelconque"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un critère du rectangle."
+      },
+      {
+        "question": "Un parallélogramme aux diagonales perpendiculaires est :",
+        "options": [
+          "Un losange",
+          "Un rectangle",
+          "Un trapèze",
+          "Un triangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un critère du losange."
+      },
+      {
+        "question": "Un trapèze a :",
+        "options": [
+          "Deux côtés parallèles",
+          "Quatre côtés égaux",
+          "Quatre angles droits",
+          "Trois côtés parallèles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont ses deux bases."
+      },
+      {
+        "question": "Aire d'un trapèze de bases $30$ m et $20$ m, de hauteur $16$ m :",
+        "options": [
+          "$400\\ \\text{m}^2$",
+          "$800\\ \\text{m}^2$",
+          "$480\\ \\text{m}^2$",
+          "$50\\ \\text{m}^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(30 + 20) \\times 16 \\div 2 = 400$."
+      },
+      {
+        "question": "Dans un trapèze isocèle, les côtés non parallèles sont :",
+        "options": [
+          "De même longueur",
+          "Parallèles",
+          "Perpendiculaires aux bases",
+          "Nuls"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la définition du trapèze isocèle."
+      }
+    ],
+    "fiche_memo": [
+      "Rectangle : quatre angles droits, diagonales égales ; $A = L \\times l$.",
+      "Losange : quatre côtés égaux, diagonales perpendiculaires ; $A = D \\times d \\div 2$.",
+      "Carré : rectangle et losange à la fois ; $A = c^2$ et $P = 4c$.",
+      "Parallélogramme + angle droit ou diagonales égales : rectangle ; + côtés consécutifs égaux ou diagonales perpendiculaires : losange.",
+      "Trapèze : deux côtés parallèles, les bases ; rectangle si deux angles droits, isocèle si côtés non parallèles égaux.",
+      "Aire du trapèze : $A = (B + b) \\times h \\div 2$."
+    ],
+    "lexique": [
+      {
+        "terme": "Rectangle",
+        "definition": "Quadrilatère qui a quatre angles droits."
+      },
+      {
+        "terme": "Losange",
+        "definition": "Quadrilatère qui a quatre côtés de même longueur."
+      },
+      {
+        "terme": "Carré",
+        "definition": "Quadrilatère qui a quatre angles droits et quatre côtés égaux."
+      },
+      {
+        "terme": "Trapèze",
+        "definition": "Quadrilatère qui a deux côtés parallèles."
+      },
+      {
+        "terme": "Bases",
+        "definition": "Les deux côtés parallèles d’un trapèze."
+      },
+      {
+        "terme": "Trapèze isocèle",
+        "definition": "Trapèze dont les côtés non parallèles sont égaux."
+      },
+      {
+        "terme": "Trapèze rectangle",
+        "definition": "Trapèze qui a deux angles droits."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un rectangle ?",
+        "back": "Un quadrilatère à quatre angles droits ; ses diagonales sont égales."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un losange ?",
+        "back": "Un quadrilatère à quatre côtés égaux ; ses diagonales sont perpendiculaires."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un carré ?",
+        "back": "Un rectangle et un losange à la fois."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un trapèze ?",
+        "back": "Un quadrilatère qui a deux côtés parallèles, les bases."
+      },
+      {
+        "tag": "Formule",
+        "front": "Aire du losange ?",
+        "back": "$A = \\dfrac{D \\times d}{2}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Aire du trapèze ?",
+        "back": "$A = \\dfrac{(B + b) \\times h}{2}$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Connaître les propriétés du rectangle, du losange et du carré, les reconnaître à partir d’un parallélogramme, étudier le trapèze et calculer les aires de ces figures.",
+    "schemas": [
+      {
+        "id": "5e-maths-11-quadrilateres",
+        "titre": "Rectangle, losange et trapèze",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rectangle (diagonales égales), losange (diagonales perpendiculaires) et trapèze (deux bases parallèles B et b, hauteur h), avec leurs formules d'aire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Rectangle, losange et trapèze</text>\n  <rect x=\"40\" y=\"70\" width=\"170\" height=\"100\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"40\" y1=\"70\" x2=\"210\" y2=\"170\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"170\" x2=\"210\" y2=\"70\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"125\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rectangle</text><text x=\"125\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre angles droits</text><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">diagonales égales</text>\n  <polygon points=\"270,120 360,70 450,120 360,170\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"270\" y1=\"120\" x2=\"450\" y2=\"120\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"360\" y1=\"70\" x2=\"360\" y2=\"170\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <path d=\"M360 110 L370 110 L370 120\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Losange</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre côtés égaux</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">diagonales perpendiculaires</text>\n  <polygon points=\"510,170 690,170 650,70 550,70\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"650\" y1=\"70\" x2=\"650\" y2=\"170\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M650 158 L638 158 L638 170\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">b</text><text x=\"600\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"636\" y=\"125\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text>\n  <text x=\"600\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trapèze</text><text x=\"600\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">deux bases parallèles</text>\n  <rect x=\"20\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rectangle</text><text x=\"125\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = L × l</text>\n  <rect x=\"255\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Losange</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = D × d ÷ 2</text>\n  <rect x=\"490\" y=\"250\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trapèze</text><text x=\"595\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">A = (B + b) × h ÷ 2</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le rectangle a quatre angles droits et des diagonales égales."
+          },
+          {
+            "num": 2,
+            "label": "Le losange a quatre côtés égaux et des diagonales perpendiculaires."
+          },
+          {
+            "num": 3,
+            "label": "Le trapèze a deux bases parallèles $B$ et $b$ ; sa hauteur $h$ est perpendiculaire aux bases."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-maths-12-geometrie-espace",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Géométrie dans l'espace",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Reconnaître un prisme droit, un pavé, un cube et un cylindre de révolution.",
+      "Calculer l’aire latérale et l’aire totale d’un prisme droit et d’un cylindre.",
+      "Calculer le volume de ces solides.",
+      "Convertir des volumes en capacités (litres) et passer d’une unité à une autre."
+    ],
+    "prerequis": [
+      "Aires du rectangle, du triangle et du disque.",
+      "Périmètre d’un polygone.",
+      "Conversions de longueurs et d’aires."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de faces a un cube ?",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un cube a six faces carrées."
+      },
+      {
+        "question": "L'aire d'un rectangle de $4$ cm sur $3$ cm est :",
+        "options": [
+          "$7\\ \\text{cm}^2$",
+          "$12\\ \\text{cm}^2$",
+          "$14\\ \\text{cm}^2$",
+          "$24\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4 \\times 3 = 12$."
+      },
+      {
+        "question": "Le périmètre d'un cercle de rayon $R$ vaut :",
+        "options": [
+          "$\\pi R$",
+          "$2\\pi R$",
+          "$\\pi R^2$",
+          "$4\\pi R$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le périmètre d'un cercle est $2 \\times \\pi \\times R$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les solides usuels",
+        "introduction": [
+          "À Dakar, une citerne d'eau a la forme d'un pavé, un bidon d'huile celle d'un cylindre et une boîte de lait celle d'un prisme. Ces objets sont des solides de l'espace ; on peut en calculer l'aire de la surface et le volume."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le prisme droit, le pavé et le cube",
+            "contenu": [
+              "Un **prisme droit** est un solide dont les **deux bases** sont des polygones identiques, parallèles et situés dans des plans parallèles, et dont les faces latérales sont des **rectangles**. Les arêtes latérales sont perpendiculaires aux bases ; leur longueur est la **hauteur** $h$ du prisme. Un prisme dont la base est un triangle est un prisme à base triangulaire.",
+              "Un **pavé droit** est un prisme droit dont les bases sont des rectangles : il a $6$ faces rectangulaires, $12$ arêtes et $8$ sommets. Ses dimensions sont la longueur $L$, la largeur $l$ et la hauteur $h$. Un **cube** est un pavé droit dont les six faces sont des carrés égaux : ses arêtes ont toutes la même longueur $c$. Le cube a lui aussi $6$ faces, $12$ arêtes et $8$ sommets."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le cylindre de révolution",
+            "contenu": [
+              "Un **cylindre de révolution** est un solide qui a **deux bases** qui sont des disques identiques de rayon $R$, situés dans deux plans parallèles, et une surface latérale courbe. La **hauteur** $h$ est la distance entre les deux bases. On l'obtient en faisant tourner un rectangle autour de l'un de ses côtés.",
+              "Le **patron** d'un cylindre est formé de deux disques et d'un **rectangle** : ce rectangle a pour hauteur $h$ et pour longueur le **périmètre** de la base, $2 \\times \\pi \\times R$. En effet, quand on enroule le rectangle, sa longueur se colle autour du bord du disque. Pour $R = 5$ cm et $h = 10$ cm, avec $\\pi \\approx 3{,}14$, le rectangle a pour dimensions $2 \\times 3{,}14 \\times 5 = 31{,}4$ cm sur $10$ cm."
+            ],
+            "tableau": {
+              "titre": "Les solides usuels",
+              "headers": [
+                "Solide",
+                "Bases",
+                "Faces latérales"
+              ],
+              "rows": [
+                [
+                  "Prisme droit",
+                  "Deux polygones identiques",
+                  "Des rectangles"
+                ],
+                [
+                  "Pavé droit",
+                  "Deux rectangles",
+                  "Quatre rectangles"
+                ],
+                [
+                  "Cube",
+                  "Deux carrés",
+                  "Quatre carrés"
+                ],
+                [
+                  "Cylindre",
+                  "Deux disques",
+                  "Un rectangle enroulé"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-maths-12-solides"
+        ]
+      },
+      {
+        "titre": "Les aires",
+        "introduction": [
+          "Pour peindre une citerne ou recouvrir un bidon d'une étiquette, il faut connaître l'aire de la surface du solide. On distingue l'aire latérale, qui ne compte que les faces autour, et l'aire totale, qui ajoute les deux bases."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Aire d'un prisme droit",
+            "contenu": [
+              "L'**aire latérale** d'un prisme droit est égale au **périmètre de la base** multiplié par la hauteur : $\\mathcal{A}_{lat} = P_{base} \\times h$. L'**aire totale** s'obtient en ajoutant les aires des deux bases : $\\mathcal{A}_{tot} = \\mathcal{A}_{lat} + 2 \\times \\mathcal{A}_{base}$. Pour un cube de côté $c$, l'aire totale vaut $6c^2$, puisque les six faces sont des carrés de côté $c$. Un puits cimenté de Kaolack, une caisse de transport au marché de Touba ou une boîte de lait sont des exemples de ces solides.",
+              "Exemple : un prisme droit a pour base un triangle de côtés $3$, $4$ et $5$ cm, dont l'aire est $6\\ \\text{cm}^2$ (base $4$ cm, hauteur $3$ cm), et pour hauteur $10$ cm. Le périmètre de la base vaut $3 + 4 + 5 = 12$ cm, donc $\\mathcal{A}_{lat} = 12 \\times 10 = 120\\ \\text{cm}^2$. L'aire totale vaut $120 + 2 \\times 6 = 132\\ \\text{cm}^2$."
+            ],
+            "formules": [
+              "\\mathcal{A}_{lat} = P_{base} \\times h \\qquad \\mathcal{A}_{tot} = \\mathcal{A}_{lat} + 2 \\times \\mathcal{A}_{base}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Aire d'un cylindre",
+            "contenu": [
+              "L'aire latérale d'un cylindre est l'aire du rectangle de son patron : $\\mathcal{A}_{lat} = 2 \\times \\pi \\times R \\times h$. Chaque base est un disque d'aire $\\pi \\times R^2$. L'aire totale vaut donc $\\mathcal{A}_{tot} = 2 \\times \\pi \\times R \\times h + 2 \\times \\pi \\times R^2$.",
+              "Exemple : un cylindre de rayon $R = 5$ cm et de hauteur $h = 10$ cm, avec $\\pi \\approx 3{,}14$. Aire latérale : $2 \\times 3{,}14 \\times 5 \\times 10 = 314\\ \\text{cm}^2$. Aire d'une base : $3{,}14 \\times 5^2 = 78{,}5\\ \\text{cm}^2$. Aire totale : $314 + 2 \\times 78{,}5 = 471\\ \\text{cm}^2$."
+            ],
+            "attention": "Méthode et pièges fréquents : l'aire latérale ne compte pas les bases ; n'oublie pas d'ajouter les deux bases pour l'aire totale. Pour un cylindre, la longueur du rectangle du patron est le périmètre $2\\pi R$ de la base, pas le rayon. Enfin, calcule d'abord $R^2$ (rayon au carré) avant de multiplier par $\\pi$."
+          }
+        ]
+      },
+      {
+        "titre": "Les volumes et les conversions",
+        "introduction": [
+          "Combien d'eau peut contenir une citerne de Dakar ? Combien d'huile un bidon cylindrique ? Il faut calculer le volume du solide, puis le convertir en litres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Calcul des volumes",
+            "contenu": [
+              "Le **volume** d'un prisme droit, d'un pavé ou d'un cylindre est égal à l'aire de la base multipliée par la hauteur : $V = \\mathcal{A}_{base} \\times h$. Pour un **pavé** : $V = L \\times l \\times h$. Pour un **cube** : $V = c \\times c \\times c = c^3$. Pour un **cylindre** : $V = \\pi \\times R^2 \\times h$.",
+              "Exemples : un pavé de $5$ cm, $3$ cm et $2$ cm a pour volume $5 \\times 3 \\times 2 = 30\\ \\text{cm}^3$ ; un cube de $4$ cm de côté a pour volume $4^3 = 64\\ \\text{cm}^3$ ; le prisme précédent a pour volume $6 \\times 10 = 60\\ \\text{cm}^3$ ; le cylindre de rayon $5$ cm et de hauteur $10$ cm a pour volume $78{,}5 \\times 10 = 785\\ \\text{cm}^3$."
+            ],
+            "formules": [
+              "V = \\mathcal{A}_{base} \\times h \\qquad V_{cylindre} = \\pi R^2 h"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Conversions de volumes et de capacités",
+            "contenu": [
+              "Les unités de volume vont de $1\\,000$ en $1\\,000$ : $1\\ \\text{m}^3 = 1\\,000\\ \\text{dm}^3$ et $1\\ \\text{dm}^3 = 1\\,000\\ \\text{cm}^3$. Pour les capacités, $1\\ \\text{dm}^3 = 1\\ \\text{L}$ : un litre est le volume d'un cube de $10$ cm d'arête. Donc $1\\ \\text{m}^3 = 1\\,000\\ \\text{L}$ et $1\\ \\text{L} = 1\\,000\\ \\text{cm}^3$.",
+              "Exemple : une citerne de Dakar est un pavé de $4$ m, $2{,}5$ m et $2$ m. Son volume vaut $4 \\times 2{,}5 \\times 2 = 20\\ \\text{m}^3$, soit $20\\,000$ L. Un bidon cylindrique de rayon $20$ cm et de hauteur $50$ cm a pour volume $3{,}14 \\times 20^2 \\times 50 = 62\\,800\\ \\text{cm}^3 = 62{,}8\\ \\text{dm}^3 = 62{,}8$ L."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Volume et capacité d'une citerne",
+                "enonce": "Une citerne de Dakar est un pavé de $4$ m de long, $2{,}5$ m de large et $2$ m de haut. Calculer son volume et sa capacité en litres.",
+                "etapes": [
+                  "$V = L \\times l \\times h = 4 \\times 2{,}5 \\times 2 = 20\\ \\text{m}^3$.",
+                  "$1\\ \\text{m}^3 = 1\\,000$ L, donc $20\\ \\text{m}^3 = 20\\,000$ L."
+                ],
+                "conclusion": "La citerne a un volume de $20\\ \\text{m}^3$, soit une capacité de $20\\,000$ litres."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Pavé et cube",
+        "enonce": "Calculer le volume et l'aire totale d'un pavé de $5$ cm, $3$ cm et $2$ cm. Calculer le volume et l'aire totale d'un cube de $4$ cm de côté.",
+        "corrige_etapes": [
+          "Pavé : $V = 5 \\times 3 \\times 2 = 30\\ \\text{cm}^3$ ; $\\mathcal{A}_{tot} = 2 \\times (5 \\times 3 + 5 \\times 2 + 3 \\times 2) = 2 \\times 31 = 62\\ \\text{cm}^2$.",
+          "Cube : $V = 4^3 = 64\\ \\text{cm}^3$ ; $\\mathcal{A}_{tot} = 6 \\times 4^2 = 96\\ \\text{cm}^2$.",
+          "Le cube est un pavé dont les trois dimensions sont égales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Prisme à base triangulaire",
+        "enonce": "Un prisme droit a pour base un triangle de côtés $3$, $4$ et $5$ cm, d'aire $6\\ \\text{cm}^2$, et pour hauteur $10$ cm. Calculer son aire latérale, son aire totale et son volume.",
+        "corrige_etapes": [
+          "Périmètre de la base : $3 + 4 + 5 = 12$ cm, donc $\\mathcal{A}_{lat} = 12 \\times 10 = 120\\ \\text{cm}^2$.",
+          "Aire totale : $120 + 2 \\times 6 = 132\\ \\text{cm}^2$.",
+          "Volume : $V = 6 \\times 10 = 60\\ \\text{cm}^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Cylindre",
+        "enonce": "Un cylindre a pour rayon $5$ cm et pour hauteur $10$ cm ($\\pi \\approx 3{,}14$). Calculer son aire latérale, son aire totale et son volume.",
+        "corrige_etapes": [
+          "Aire latérale : $2 \\times 3{,}14 \\times 5 \\times 10 = 314\\ \\text{cm}^2$.",
+          "Aire d'une base : $3{,}14 \\times 25 = 78{,}5\\ \\text{cm}^2$ ; aire totale : $314 + 2 \\times 78{,}5 = 471\\ \\text{cm}^2$.",
+          "Volume : $78{,}5 \\times 10 = 785\\ \\text{cm}^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un bidon cylindrique",
+        "enonce": "Un bidon d'huile de Dakar est un cylindre de rayon $20$ cm et de hauteur $50$ cm ($\\pi \\approx 3{,}14$). Calculer son volume en $\\text{cm}^3$, puis en litres. Combien de bidons faut-il pour remplir $1\\ \\text{m}^3$ ?",
+        "corrige_etapes": [
+          "$V = 3{,}14 \\times 20^2 \\times 50 = 3{,}14 \\times 400 \\times 50 = 62\\,800\\ \\text{cm}^3$.",
+          "$62\\,800\\ \\text{cm}^3 = 62{,}8\\ \\text{dm}^3 = 62{,}8$ L.",
+          "$1\\ \\text{m}^3 = 1\\,000$ L et $1\\,000 \\div 62{,}8 \\approx 15{,}9$ : il faut $16$ bidons."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Conversions",
+        "enonce": "Convertir : a) $3{,}5\\ \\text{m}^3$ en litres ; b) $2\\,500\\ \\text{cm}^3$ en litres ; c) $0{,}75$ L en $\\text{cm}^3$ ; d) $45$ L en $\\text{m}^3$.",
+        "corrige_etapes": [
+          "a) $3{,}5\\ \\text{m}^3 = 3\\,500$ L.",
+          "b) $2\\,500\\ \\text{cm}^3 = 2{,}5\\ \\text{dm}^3 = 2{,}5$ L.",
+          "c) $0{,}75$ L $= 0{,}75\\ \\text{dm}^3 = 750\\ \\text{cm}^3$.",
+          "d) $45$ L $= 45\\ \\text{dm}^3 = 0{,}045\\ \\text{m}^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une citerne à Dakar",
+        "enonce": "Une citerne de Dakar est un pavé droit de $4$ m de long, $2{,}5$ m de large et $2$ m de haut. 1) Calculer son volume. 2) Donner sa capacité en litres. 3) Elle est remplie aux trois quarts : combien de litres contient-elle ? 4) Calculer l'aire totale de ses parois.",
+        "corrige_etapes": [
+          "1) $V = 4 \\times 2{,}5 \\times 2 = 20\\ \\text{m}^3$.",
+          "2) $20\\ \\text{m}^3 = 20\\,000$ L.",
+          "3) $\\dfrac{3}{4} \\times 20\\,000 = 15\\,000$ L.",
+          "4) $\\mathcal{A}_{tot} = 2 \\times (4 \\times 2{,}5 + 4 \\times 2 + 2{,}5 \\times 2) = 2 \\times (10 + 8 + 5) = 46\\ \\text{m}^2$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un pavé droit a :",
+        "options": [
+          "6 faces, 12 arêtes et 8 sommets",
+          "4 faces",
+          "8 faces",
+          "6 arêtes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme le cube."
+      },
+      {
+        "question": "Un cube de côté $4$ cm a pour volume :",
+        "options": [
+          "$64\\ \\text{cm}^3$",
+          "$16\\ \\text{cm}^3$",
+          "$12\\ \\text{cm}^3$",
+          "$96\\ \\text{cm}^3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4^3 = 64$."
+      },
+      {
+        "question": "L'aire totale d'un cube de côté $4$ cm est :",
+        "options": [
+          "$96\\ \\text{cm}^2$",
+          "$64\\ \\text{cm}^2$",
+          "$24\\ \\text{cm}^2$",
+          "$16\\ \\text{cm}^2$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$6 \\times 16 = 96$."
+      },
+      {
+        "question": "L'aire latérale d'un prisme droit vaut :",
+        "options": [
+          "Périmètre de la base × hauteur",
+          "Aire de la base × hauteur",
+          "Aire de la base × 2",
+          "Hauteur seule"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la formule de l’aire latérale."
+      },
+      {
+        "question": "Le patron d'un cylindre contient :",
+        "options": [
+          "Deux disques et un rectangle",
+          "Deux carrés et un disque",
+          "Un disque et deux rectangles",
+          "Trois triangles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux bases et un rectangle enroulé."
+      },
+      {
+        "question": "La longueur du rectangle du patron d'un cylindre est :",
+        "options": [
+          "$2\\pi R$",
+          "$\\pi R^2$",
+          "$R$",
+          "$h$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le périmètre de la base."
+      },
+      {
+        "question": "Le volume d'un cylindre est :",
+        "options": [
+          "$\\pi R^2 h$",
+          "$2\\pi R h$",
+          "$\\pi R h$",
+          "$R^2 h$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aire de la base fois hauteur."
+      },
+      {
+        "question": "Le volume d'un pavé de $5$, $3$ et $2$ cm est :",
+        "options": [
+          "$30\\ \\text{cm}^3$",
+          "$10\\ \\text{cm}^3$",
+          "$62\\ \\text{cm}^3$",
+          "$15\\ \\text{cm}^3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5 \\times 3 \\times 2 = 30$."
+      },
+      {
+        "question": "$1\\ \\text{m}^3$ équivaut à :",
+        "options": [
+          "1 000 L",
+          "100 L",
+          "10 L",
+          "10 000 L"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un mètre cube contient mille litres."
+      },
+      {
+        "question": "$1\\ \\text{dm}^3$ équivaut à :",
+        "options": [
+          "1 L",
+          "10 L",
+          "100 L",
+          "0,1 L"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un décimètre cube est un litre."
+      },
+      {
+        "question": "$2\\,500\\ \\text{cm}^3$ valent :",
+        "options": [
+          "2,5 L",
+          "25 L",
+          "0,25 L",
+          "250 L"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2\\,500\\ \\text{cm}^3 = 2{,}5\\ \\text{dm}^3 = 2{,}5$ L."
+      }
+    ],
+    "fiche_memo": [
+      "Pavé et cube : $6$ faces, $12$ arêtes, $8$ sommets ; prisme droit : bases identiques et faces latérales rectangulaires.",
+      "Patron du cylindre : deux disques et un rectangle de longueur $2\\pi R$ et de hauteur $h$.",
+      "Aire latérale du prisme : périmètre de la base fois hauteur ; aire totale : aire latérale plus deux bases.",
+      "Aire latérale du cylindre : $2\\pi R h$ ; aire totale : $2\\pi R h + 2\\pi R^2$.",
+      "Volume : aire de la base fois hauteur ; pavé : $L \\times l \\times h$ ; cube : $c^3$ ; cylindre : $\\pi R^2 h$.",
+      "Conversions : $1\\ \\text{m}^3 = 1\\,000\\ \\text{L}$ ; $1\\ \\text{dm}^3 = 1\\ \\text{L} = 1\\,000\\ \\text{cm}^3$."
+    ],
+    "lexique": [
+      {
+        "terme": "Prisme droit",
+        "definition": "Solide à deux bases identiques et parallèles, dont les faces latérales sont des rectangles."
+      },
+      {
+        "terme": "Pavé droit",
+        "definition": "Prisme droit dont les bases sont des rectangles."
+      },
+      {
+        "terme": "Cube",
+        "definition": "Pavé dont les six faces sont des carrés égaux."
+      },
+      {
+        "terme": "Cylindre de révolution",
+        "definition": "Solide à deux bases circulaires identiques et à surface latérale courbe."
+      },
+      {
+        "terme": "Patron",
+        "definition": "Figure à plat qui, une fois pliée, donne le solide."
+      },
+      {
+        "terme": "Aire latérale",
+        "definition": "Aire des faces autour du solide, sans les bases."
+      },
+      {
+        "terme": "Volume",
+        "definition": "Mesure de l’espace occupé par un solide."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un pavé droit ?",
+        "back": "Un prisme droit dont les bases sont des rectangles."
+      },
+      {
+        "tag": "Formule",
+        "front": "Volume d'un prisme ou d'un cylindre ?",
+        "back": "$V = \\mathcal{A}_{base} \\times h$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Aire latérale d'un cylindre ?",
+        "back": "$2 \\times \\pi \\times R \\times h$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Volume d'un cylindre ?",
+        "back": "$V = \\pi \\times R^2 \\times h$."
+      },
+      {
+        "tag": "Conversion",
+        "front": "$1 \text{m}^3$ en litres ?",
+        "back": "$1\\,000$ L."
+      },
+      {
+        "tag": "Conversion",
+        "front": "$1 \text{dm}^3$ en litres ?",
+        "back": "$1$ L, soit $1\\,000\\ \\text{cm}^3$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Reconnaître le prisme droit, le pavé, le cube et le cylindre de révolution, calculer leur aire latérale, leur aire totale et leur volume, et convertir les unités de volume et de capacité.",
+    "schemas": [
+      {
+        "id": "5e-maths-12-solides",
+        "titre": "Le pavé droit, le cylindre et leurs formules",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pavé droit de dimensions L, l et h ; cylindre de rayon R et de hauteur h ; formules d'aire latérale, de volume et de conversion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"240\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le pavé droit et le cylindre</text>\n  <polygon points=\"50,140 90,100 210,100 170,140\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <polygon points=\"170,140 210,100 210,190 170,230\" fill=\"#BFDBFE\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <rect x=\"50\" y=\"140\" width=\"120\" height=\"90\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <text x=\"110\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">L</text><text x=\"34\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text><text x=\"62\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">l</text>\n  <text x=\"130\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pavé droit : V = L × l × h</text>\n  <path d=\"M270 100 L270 220 A60 18 0 0 0 390 220 L390 100\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <ellipse cx=\"330\" cy=\"100\" rx=\"60\" ry=\"18\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"330\" y1=\"100\" x2=\"390\" y2=\"100\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><circle cx=\"330\" cy=\"100\" r=\"3\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">R</text><text x=\"408\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text>\n  <text x=\"330\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cylindre : V = π × R² × h</text>\n  <rect x=\"450\" y=\"40\" width=\"250\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"575\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aire latérale</text><text x=\"575\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">prisme : périmètre base × h</text><text x=\"575\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">cylindre : 2 × π × R × h</text>\n  <rect x=\"450\" y=\"135\" width=\"250\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"575\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Volume</text><text x=\"575\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">aire de la base × hauteur</text><text x=\"575\" y=\"201\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">cube : c × c × c</text>\n  <rect x=\"450\" y=\"230\" width=\"250\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"575\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Conversions</text><text x=\"575\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">1 m³ = 1 000 dm³ = 1 000 L</text><text x=\"575\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">1 dm³ = 1 L = 1 000 cm³</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pavé droit de dimensions $L$ (rouge), $l$ (bleu) et $h$ (vert) : $V = L \\times l \\times h$."
+          },
+          {
+            "num": 2,
+            "label": "Cylindre de rayon $R$ (rouge) et de hauteur $h$ (vert) : $V = \\pi R^2 h$."
+          },
+          {
+            "num": 3,
+            "label": "Conversions : $1\\ \\text{m}^3 = 1\\,000$ L et $1\\ \\text{dm}^3 = 1$ L."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

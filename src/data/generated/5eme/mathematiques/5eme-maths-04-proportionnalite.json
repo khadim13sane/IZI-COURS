@@ -1,0 +1,492 @@
+{
+  "id": "5eme-maths-04-proportionnalite",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La proportionnalité",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Reconnaître une situation de proportionnalité et calculer le coefficient de proportionnalité.",
+    "Compléter un tableau de proportionnalité par la linéarité ou le produit en croix.",
+    "Appliquer un pourcentage à une quantité et calculer un pourcentage.",
+    "Utiliser une échelle et calculer une vitesse moyenne."
+  ],
+  "prerequis": [
+    "Multiplication et division des nombres décimaux.",
+    "Fractions et fractions d’une quantité (chapitre 3).",
+    "Unités de longueur et de durée."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Si $1$ kg de riz coûte $450$ FCFA, combien coûtent $2$ kg ?",
+      "options": [
+        "$450$ FCFA",
+        "$900$ FCFA",
+        "$452$ FCFA",
+        "$225$ FCFA"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2 \\times 450 = 900$."
+    },
+    {
+      "question": "Combien vaut la moitié de $50\\,\\%$ de $80$ ?",
+      "options": [
+        "$40$",
+        "$20$",
+        "$10$",
+        "$4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$50\\,\\%$ de $80$ vaut $40$, et la moitié de $40$ est $20$."
+    },
+    {
+      "question": "Convertir $1{,}5$ h en minutes.",
+      "options": [
+        "$150$ min",
+        "$90$ min",
+        "$105$ min",
+        "$75$ min"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1{,}5 \\times 60 = 90$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Tableau et coefficient de proportionnalité",
+      "introduction": [
+        "Au marché de Saint-Louis, $1$ kg de riz coûte $450$ FCFA. Pour $3$ kg, on paie trois fois plus ; pour $10$ kg, dix fois plus. Le prix est proportionnel à la masse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Reconnaître la proportionnalité",
+          "contenu": [
+            "Deux grandeurs sont **proportionnelles** quand on passe des valeurs de l'une aux valeurs de l'autre en multipliant toujours par un même nombre non nul, appelé **coefficient de proportionnalité**. Dans le tableau du riz, on passe des kilogrammes aux FCFA en multipliant par $450$ : $1 \\times 450 = 450$, $3 \\times 450 = 1\\,350$, $5 \\times 450 = 2\\,250$ et $10 \\times 450 = 4\\,500$.",
+            "Pour tester un tableau, on calcule les quotients « deuxième ligne divisée par première ligne ». S'ils sont tous égaux, le tableau est un tableau de proportionnalité. Dans le tableau $2\\,;\\,5\\,;\\,8$ et $7\\,;\\,17{,}5\\,;\\,28$, les quotients valent $3{,}5$ : c'est proportionnel. Dans $3\\,;\\,6\\,;\\,9$ et $5\\,;\\,9\\,;\\,14$, on trouve $\\frac{5}{3}$, $\\frac{9}{6} = 1{,}5$ et $\\frac{14}{9}$ : ce n'est pas proportionnel. Un âge et une taille ne sont jamais proportionnels, car la taille ne double pas quand l'âge double."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Compléter un tableau",
+          "contenu": [
+            "On complète un tableau avec le coefficient : $4$ kg d'oignons coûtent $1\\,800$ FCFA, donc le coefficient est $\\frac{1\\,800}{4} = 450$ ; $7$ kg coûtent $7 \\times 450 = 3\\,150$ FCFA. On peut aussi utiliser la **linéarité** : si on additionne deux colonnes, les valeurs s'additionnent ; si on multiplie une colonne par un nombre, on multiplie ses valeurs par le même nombre.",
+            "Avec le **produit en croix**, dans un tableau $\\begin{array}{|c|c|}\\hline a & b \\\\ \\hline c & x \\\\ \\hline\\end{array}$, on a $a \\times x = b \\times c$, donc $x = \\frac{b \\times c}{a}$. Si $4$ kg coûtent $1\\,800$ FCFA, la masse achetée pour $5\\,400$ FCFA est $x = \\frac{4 \\times 5\\,400}{1\\,800} = 12$ kg. On retrouve bien $12 \\times 450 = 5\\,400$."
+          ],
+          "methode": {
+            "titre": "Calculer une quatrième proportionnelle",
+            "etapes": [
+              "Vérifier que la situation est proportionnelle.",
+              "Écrire le tableau avec la valeur cherchée $x$.",
+              "Calculer le coefficient ou utiliser le produit en croix $x = \\frac{b \\times c}{a}$.",
+              "Rédiger la réponse avec l’unité."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-04-proportionnalite"
+      ]
+    },
+    {
+      "titre": "Pourcentages",
+      "introduction": [
+        "Dans les magasins de Dakar, les affiches annoncent des remises de $10\\,\\%$, $15\\,\\%$ ou $20\\,\\%$. Un pourcentage est un cas particulier de proportionnalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Appliquer un pourcentage",
+          "contenu": [
+            "Un **pourcentage** est une fraction de dénominateur $100$ : $15\\,\\% = \\frac{15}{100}$. Prendre $p\\,\\%$ d'une quantité $Q$, c'est calculer $Q \\times \\frac{p}{100}$. Un sac affiché $8\\,000$ FCFA avec $15\\,\\%$ de réduction : la réduction est $8\\,000 \\times \\frac{15}{100} = 1\\,200$ FCFA et le prix final est $8\\,000 - 1\\,200 = 6\\,800$ FCFA.",
+            "Une augmentation se calcule de la même façon : un loyer de $40\\,000$ FCFA qui augmente de $10\\,\\%$ augmente de $40\\,000 \\times \\frac{10}{100} = 4\\,000$ FCFA et devient $44\\,000$ FCFA. Quelques pourcentages se calculent de tête : $50\\,\\%$ c'est la moitié, $25\\,\\%$ le quart, $10\\,\\%$ le dixième, $20\\,\\%$ le cinquième."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Calculer un pourcentage",
+          "contenu": [
+            "Pour exprimer une part $A$ d'un total $T$ en pourcentage, on calcule $\\frac{A}{T} \\times 100$. Dans une classe de $24$ élèves, $18$ ont réussi un devoir : $\\frac{18}{24} = 0{,}75$, soit $75\\,\\%$ de réussite. On peut aussi présenter un tableau de proportionnalité entre l'effectif et le pourcentage, dont $24$ correspond à $100\\,\\%$.",
+            "Un pourcentage de $100\\,\\%$ représente le tout. Un pourcentage supérieur à $100\\,\\%$ signifie une quantité plus grande que la référence. Un pourcentage s'applique toujours à une quantité de référence précise : $20\\,\\%$ de $50$ n'est pas $20\\,\\%$ de $200$."
+          ],
+          "attention": "Méthode et pièges fréquents : un tableau n'est proportionnel que si tous les quotients sont égaux ; vérifie-le avant d'appliquer le produit en croix. Une remise de $20\\,\\%$ ne se soustrait pas directement du prix : on calcule d'abord $20\\,\\%$ du prix, puis on le retire. Attention enfin aux unités : on ne mélange jamais mètres et kilomètres, heures et minutes.",
+          "tableau": {
+            "titre": "Pourcentages courants",
+            "headers": [
+              "Pourcentage",
+              "Fraction",
+              "Calcul de tête"
+            ],
+            "rows": [
+              [
+                "$10\\,\\%$",
+                "$\\frac{1}{10}$",
+                "On divise par 10"
+              ],
+              [
+                "$20\\,\\%$",
+                "$\\frac{1}{5}$",
+                "On divise par 5"
+              ],
+              [
+                "$25\\,\\%$",
+                "$\\frac{1}{4}$",
+                "On divise par 4"
+              ],
+              [
+                "$50\\,\\%$",
+                "$\\frac{1}{2}$",
+                "On divise par 2"
+              ],
+              [
+                "$75\\,\\%$",
+                "$\\frac{3}{4}$",
+                "On prend les trois quarts"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Échelles et vitesse moyenne",
+      "introduction": [
+        "Sur une carte du Sénégal, la distance Dakar - Thiès paraît minuscule. Sur la route, un chauffeur compte en kilomètres par heure. Échelle et vitesse sont deux applications de la proportionnalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "L’échelle d’un plan ou d’une carte",
+          "contenu": [
+            "Sur un plan, les longueurs sont proportionnelles aux longueurs réelles. L'**échelle** est le quotient $\\frac{\\text{distance sur le plan}}{\\text{distance réelle}}$, les deux distances étant dans la même unité. Une échelle $\\frac{1}{1\\,000\\,000}$ signifie que $1$ cm sur la carte représente $1\\,000\\,000$ cm, soit $10$ km, dans la réalité.",
+            "La distance Dakar - Thiès est d'environ $70$ km, soit $7\\,000\\,000$ cm. À l'échelle $\\frac{1}{1\\,000\\,000}$, elle est représentée par $\\frac{7\\,000\\,000}{1\\,000\\,000} = 7$ cm. Inversement, sur une carte au $\\frac{1}{500\\,000}$, une distance de $3{,}6$ cm représente $3{,}6 \\times 500\\,000 = 1\\,800\\,000$ cm, soit $18$ km."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La vitesse moyenne",
+          "contenu": [
+            "Pour un déplacement à vitesse constante, la distance $d$ est proportionnelle à la durée $t$ et le coefficient est la **vitesse moyenne** $v$ : $d = v \\times t$, donc $v = \\frac{d}{t}$ et $t = \\frac{d}{v}$. La distance Dakar - Saint-Louis, environ $260$ km, parcourue en $3$ h $15$ min, soit $3{,}25$ h, correspond à une vitesse moyenne de $\\frac{260}{3{,}25} = 80$ km/h.",
+            "Pour convertir une durée, on utilise $1$ h $= 60$ min : $15$ min $= \\frac{15}{60}$ h $= 0{,}25$ h. Au retour, à $65$ km/h, le trajet dure $\\frac{260}{65} = 4$ h, soit $45$ minutes de plus. Si la vitesse est en km/h, la distance doit être en km et la durée en heures."
+          ],
+          "formules": [
+            "v = \\frac{d}{t} \\qquad d = v \\times t \\qquad t = \\frac{d}{v}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Le taxi-brousse de Thiès",
+              "enonce": "Un taxi-brousse roule à $56$ km/h entre Dakar et Thiès ($70$ km). Quelle est la durée du trajet ?",
+              "etapes": [
+                "On utilise $t = \\frac{d}{v} = \\frac{70}{56} = 1{,}25$ h.",
+                "$0{,}25$ h $= 0{,}25 \\times 60 = 15$ min."
+              ],
+              "conclusion": "Le trajet dure $1$ h $15$ min."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Tableaux proportionnels ?",
+      "enonce": "Ces tableaux sont-ils des tableaux de proportionnalité ? A : $2\\,;\\,5\\,;\\,8$ et $7\\,;\\,17{,}5\\,;\\,28$. B : $3\\,;\\,6\\,;\\,9$ et $5\\,;\\,9\\,;\\,14$. Donner le coefficient si c'est le cas.",
+      "corrige_etapes": [
+        "A : $\\frac{7}{2} = 3{,}5$, $\\frac{17{,}5}{5} = 3{,}5$ et $\\frac{28}{8} = 3{,}5$ : les quotients sont égaux, c'est proportionnel de coefficient $3{,}5$.",
+        "B : $\\frac{5}{3} \\approx 1{,}67$ et $\\frac{9}{6} = 1{,}5$ : les quotients sont différents.",
+        "Le tableau B n’est donc pas un tableau de proportionnalité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter avec le coefficient",
+      "enonce": "$4$ kg d'oignons coûtent $1\\,800$ FCFA. Quel est le prix de $7$ kg ? Quelle masse peut-on acheter avec $5\\,400$ FCFA ?",
+      "corrige_etapes": [
+        "Coefficient : $\\frac{1\\,800}{4} = 450$ FCFA par kg.",
+        "Prix de $7$ kg : $7 \\times 450 = 3\\,150$ FCFA.",
+        "Masse pour $5\\,400$ FCFA : $\\frac{5\\,400}{450} = 12$ kg."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pourcentages",
+      "enonce": "Calculer $20\\,\\%$ de $15\\,000$ FCFA. Une classe a $24$ élèves dont $18$ ont réussi : quel pourcentage de réussite ?",
+      "corrige_etapes": [
+        "$20\\,\\%$ de $15\\,000$ : $15\\,000 \\times \\frac{20}{100} = 3\\,000$ FCFA.",
+        "Pourcentage : $\\frac{18}{24} \\times 100 = 0{,}75 \\times 100 = 75$.",
+        "Le taux de réussite est de $75\\,\\%$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Remise et augmentation",
+      "enonce": "Un tee-shirt à $6\\,500$ FCFA est soldé à $20\\,\\%$. Un loyer de $40\\,000$ FCFA augmente de $10\\,\\%$. Calculer le nouveau prix et le nouveau loyer.",
+      "corrige_etapes": [
+        "Remise : $6\\,500 \\times \\frac{20}{100} = 1\\,300$ FCFA.",
+        "Prix soldé : $6\\,500 - 1\\,300 = 5\\,200$ FCFA.",
+        "Augmentation : $40\\,000 \\times \\frac{10}{100} = 4\\,000$ FCFA, donc nouveau loyer $44\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Échelle",
+      "enonce": "Sur une carte à l'échelle $\\frac{1}{500\\,000}$, deux villes sont distantes de $3{,}6$ cm. Quelle est la distance réelle ? Une route de $45$ km est représentée par quelle longueur ?",
+      "corrige_etapes": [
+        "$3{,}6 \\times 500\\,000 = 1\\,800\\,000$ cm, soit $18\\,000$ m, donc $18$ km.",
+        "$45$ km $= 4\\,500\\,000$ cm.",
+        "Sur la carte : $\\frac{4\\,500\\,000}{500\\,000} = 9$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dakar - Saint-Louis et Dakar - Thiès",
+      "enonce": "1) Un car relie Dakar à Saint-Louis ($260$ km) en $3$ h $15$ min. Calculer sa vitesse moyenne. 2) Au retour, il roule à $65$ km/h : combien de temps met-il ? De combien de minutes le retour est-il plus long ? 3) Un taxi-brousse parcourt Dakar - Thiès ($70$ km) à $56$ km/h : durée ? 4) Une place coûte $3\\,500$ FCFA, avec $10\\,\\%$ de remise pour un élève : prix payé ?",
+      "corrige_etapes": [
+        "1) $3$ h $15$ min $= 3{,}25$ h donc $v = \\frac{260}{3{,}25} = 80$ km/h.",
+        "2) $t = \\frac{260}{65} = 4$ h. Le retour dure $4 - 3{,}25 = 0{,}75$ h, soit $45$ min de plus.",
+        "3) $t = \\frac{70}{56} = 1{,}25$ h, soit $1$ h $15$ min.",
+        "4) Remise : $3\\,500 \\times \\frac{10}{100} = 350$ FCFA, prix payé $3\\,500 - 350 = 3\\,150$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Deux grandeurs proportionnelles ont :",
+      "options": [
+        "Une différence constante",
+        "Un quotient constant",
+        "Une somme constante",
+        "Un produit constant"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le coefficient de proportionnalité est constant."
+    },
+    {
+      "question": "Si $3$ kg coûtent $1\\,350$ FCFA, $1$ kg coûte :",
+      "options": [
+        "$450$ FCFA",
+        "$4\\,050$ FCFA",
+        "$1\\,347$ FCFA",
+        "$405$ FCFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1\\,350 \\div 3 = 450$."
+    },
+    {
+      "question": "Dans un tableau $a, b$ / $c, x$, on a :",
+      "options": [
+        "$x = \\frac{b \\times c}{a}$",
+        "$x = a + b + c$",
+        "$x = \\frac{a \\times c}{b}$",
+        "$x = b - a$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Produit en croix : $a \\times x = b \\times c$."
+    },
+    {
+      "question": "Que vaut $10\\,\\%$ de $8\\,000$ ?",
+      "options": [
+        "$80$",
+        "$800$",
+        "$8$",
+        "$8\\,000$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$8\\,000 \\div 10 = 800$."
+    },
+    {
+      "question": "Un prix de $6\\,500$ FCFA baisse de $20\\,\\%$ : le nouveau prix est :",
+      "options": [
+        "$5\\,200$ FCFA",
+        "$1\\,300$ FCFA",
+        "$6\\,480$ FCFA",
+        "$5\\,500$ FCFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "$6\\,500 - 1\\,300 = 5\\,200$."
+    },
+    {
+      "question": "$18$ sur $24$ représente :",
+      "options": [
+        "$18\\,\\%$",
+        "$75\\,\\%$",
+        "$24\\,\\%$",
+        "$60\\,\\%$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{18}{24} = 0{,}75$."
+    },
+    {
+      "question": "À l'échelle $\\frac{1}{1\\,000\\,000}$, $1$ cm représente :",
+      "options": [
+        "$1$ km",
+        "$10$ km",
+        "$100$ km",
+        "$1$ m"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1\\,000\\,000$ cm $= 10$ km."
+    },
+    {
+      "question": "La vitesse moyenne se calcule par :",
+      "options": [
+        "$v = d \\times t$",
+        "$v = \\frac{d}{t}$",
+        "$v = \\frac{t}{d}$",
+        "$v = d + t$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Distance divisée par durée."
+    },
+    {
+      "question": "Une voiture parcourt $120$ km en $2$ h. Sa vitesse moyenne est :",
+      "options": [
+        "$240$ km/h",
+        "$60$ km/h",
+        "$122$ km/h",
+        "$30$ km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "$120 \\div 2 = 60$."
+    },
+    {
+      "question": "$1$ h $30$ min vaut :",
+      "options": [
+        "$1{,}3$ h",
+        "$1{,}5$ h",
+        "$1{,}30$ h",
+        "$2{,}5$ h"
+      ],
+      "correctIndex": 1,
+      "explanation": "$30$ min $= 0{,}5$ h."
+    },
+    {
+      "question": "Un âge et une taille sont-ils proportionnels ?",
+      "options": [
+        "Oui toujours",
+        "Non",
+        "Oui pour les enfants",
+        "Seulement en cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "La taille ne double pas quand l’âge double."
+    }
+  ],
+  "fiche_memo": [
+    "Proportionnalité : on passe d'une ligne à l'autre en multipliant par un même coefficient $k$.",
+    "Test : tous les quotients (2e ligne ÷ 1re ligne) sont égaux.",
+    "Produit en croix : $a \\times x = b \\times c$ donc $x = \\frac{b \\times c}{a}$.",
+    "$p\\,\\%$ de $Q$ vaut $Q \\times \\frac{p}{100}$ ; un pourcentage est une fraction de dénominateur $100$.",
+    "Échelle $= \\frac{\\text{distance sur le plan}}{\\text{distance réelle}}$, avec la même unité.",
+    "$v = \\frac{d}{t}$ ; $d = v \\times t$ ; $t = \\frac{d}{v}$ (km, h, km/h)."
+  ],
+  "lexique": [
+    {
+      "terme": "Proportionnalité",
+      "definition": "Relation où l’on passe d’une grandeur à l’autre en multipliant par un même nombre."
+    },
+    {
+      "terme": "Coefficient",
+      "definition": "Nombre par lequel on multiplie pour passer d’une ligne à l’autre."
+    },
+    {
+      "terme": "Produit en croix",
+      "definition": "Égalité $a \\times x = b \\times c$ qui permet de trouver $x$."
+    },
+    {
+      "terme": "Pourcentage",
+      "definition": "Fraction de dénominateur 100."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une longueur sur le plan et la longueur réelle."
+    },
+    {
+      "terme": "Vitesse moyenne",
+      "definition": "Quotient de la distance parcourue par la durée du trajet."
+    },
+    {
+      "terme": "Linéarité",
+      "definition": "Propriété d’additionner ou de multiplier des colonnes d’un tableau proportionnel."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Test",
+      "front": "Comment reconnaître la proportionnalité ?",
+      "back": "Tous les quotients des deux lignes sont égaux."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est le produit en croix ?",
+      "back": "$a \\times x = b \\times c$ donc $x = \\frac{b \\times c}{a}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calculer $p\\,\\%$ de $Q$ ?",
+      "back": "$Q \\times \\frac{p}{100}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Que vaut l’échelle ?",
+      "back": "Distance sur le plan divisée par distance réelle, même unité."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calculer la vitesse ?",
+      "back": "$v = \\frac{d}{t}$, en km/h si $d$ en km et $t$ en h."
+    },
+    {
+      "tag": "Piège",
+      "front": "Que vérifier avant de calculer ?",
+      "back": "Les unités : jamais de km avec des minutes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Reconnaître une situation de proportionnalité, calculer un coefficient, compléter un tableau, appliquer un pourcentage, utiliser une échelle et calculer une vitesse moyenne.",
+  "schemas": [
+    {
+      "id": "5e-maths-04-proportionnalite",
+      "titre": "Proportionnalité, pourcentage, échelle, vitesse",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau de proportionnalité du prix du riz avec coefficient 450, schéma du pourcentage et formules de la vitesse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Proportionnalité : un coefficient, des produits en croix</text>\n  <rect x=\"30\" y=\"45\" width=\"400\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <line x1=\"120\" y1=\"70\" x2=\"410\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"55\" x2=\"120\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"107\" x2=\"410\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n    <text x=\"75\" y=\"88\" font-weight=\"700\">Masse (kg)</text><text x=\"75\" y=\"130\" font-weight=\"700\">Prix (FCFA)</text>\n    <text x=\"170\" y=\"88\">1</text><text x=\"240\" y=\"88\">3</text><text x=\"310\" y=\"88\">5</text><text x=\"375\" y=\"88\">10</text>\n    <text x=\"170\" y=\"130\">450</text><text x=\"240\" y=\"130\">1 350</text><text x=\"310\" y=\"130\">2 250</text><text x=\"375\" y=\"130\">4 500</text>\n  </g>\n  <text x=\"270\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">× 450</text>\n  <rect x=\"455\" y=\"45\" width=\"235\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"572\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Produit en croix</text><text x=\"572\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">a × x = b × c</text><text x=\"572\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#3B82F6\">x = (b × c) ÷ a</text><text x=\"572\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatrième proportionnelle</text>\n  <rect x=\"30\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"135\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pourcentage</text><text x=\"135\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">p % de Q = Q × p ÷ 100</text><text x=\"135\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">15 % de 8 000 FCFA</text><text x=\"135\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">= 1 200 FCFA</text>\n  <rect x=\"255\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Échelle</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">plan ÷ réel (même unité)</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 / 1 000 000 : 70 km</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">= 7 cm sur la carte</text>\n  <rect x=\"480\" y=\"180\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"585\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vitesse moyenne</text><text x=\"585\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">v = d ÷ t</text><text x=\"585\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">260 km en 3,25 h</text><text x=\"585\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">v = 80 km/h</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le prix est proportionnel à la masse : coefficient $450$ FCFA/kg."
+        },
+        {
+          "num": 2,
+          "label": "Produit en croix : $x = \\frac{b \\times c}{a}$ pour une quatrième proportionnelle."
+        },
+        {
+          "num": 3,
+          "label": "Pourcentage, échelle et vitesse sont des applications de la proportionnalité."
+        }
+      ]
+    }
+  ]
+}

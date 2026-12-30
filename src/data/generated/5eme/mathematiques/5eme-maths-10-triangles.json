@@ -1,0 +1,494 @@
+{
+  "id": "5eme-maths-10-triangles",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les triangles",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Calculer un angle d’un triangle à l’aide de la somme des angles et reconnaître les triangles particuliers.",
+    "Vérifier si trois longueurs peuvent être les côtés d’un triangle.",
+    "Définir et tracer les médiatrices, les hauteurs, les médianes et les bissectrices.",
+    "Calculer l’aire d’un triangle, y compris d’un triangle à angle obtus."
+  ],
+  "prerequis": [
+    "Mesurer et construire des angles.",
+    "Médiatrice d’un segment et milieu.",
+    "Aire du rectangle et du parallélogramme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de côtés a un triangle ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un triangle a trois côtés et trois sommets."
+    },
+    {
+      "question": "Quelle est la mesure d'un angle plat ?",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un angle plat mesure 180 degrés."
+    },
+    {
+      "question": "Quelle est l'aire d'un rectangle de $10$ cm sur $6$ cm ?",
+      "options": [
+        "$16\\ \\text{cm}^2$",
+        "$32\\ \\text{cm}^2$",
+        "$60\\ \\text{cm}^2$",
+        "$120\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$10 \\times 6 = 60$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Angles et côtés d'un triangle",
+      "introduction": [
+        "À Saint-Louis, un menuisier découpe des planches en triangles pour fabriquer des charpentes. Pour que ces triangles « ferment » bien, leurs angles et leurs côtés doivent respecter des règles précises que l'on étudie dans cette première partie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La somme des angles",
+          "contenu": [
+            "**Propriété** : dans un triangle, la somme des mesures des trois angles est égale à $180°$. Pour un triangle $ABC$, on a $\\widehat{A} + \\widehat{B} + \\widehat{C} = 180°$. Cette propriété permet de calculer le troisième angle quand on en connaît deux.",
+            "Exemple : dans un triangle $ABC$, $\\widehat{A} = 52°$ et $\\widehat{B} = 75°$. Alors $\\widehat{C} = 180 - (52 + 75) = 180 - 127 = 53°$. Dans un triangle **rectangle**, un angle vaut $90°$ : les deux autres sont complémentaires, c'est-à-dire de somme $90°$. Si l'un des angles aigus mesure $35°$, l'autre mesure $90 - 35 = 55°$."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les triangles particuliers",
+          "contenu": [
+            "Un triangle **isocèle** a deux côtés de même longueur ; le sommet commun à ces deux côtés est le **sommet principal**, et les deux angles à la base sont **égaux**. Un triangle **équilatéral** a ses trois côtés égaux ; ses trois angles mesurent $180 \\div 3 = 60°$. Un triangle **rectangle** a un angle droit.",
+            "Exemple : un triangle $ABC$ est isocèle en $A$ avec $\\widehat{A} = 40°$. Les angles à la base sont égaux et leur somme vaut $180 - 40 = 140°$, donc $\\widehat{B} = \\widehat{C} = 140 \\div 2 = 70°$. Réciproquement, si deux angles d'un triangle sont égaux, le triangle est isocèle : les côtés opposés à ces angles sont égaux."
+          ],
+          "tableau": {
+            "titre": "Les triangles particuliers",
+            "headers": [
+              "Triangle",
+              "Caractéristique",
+              "Angles"
+            ],
+            "rows": [
+              [
+                "Isocèle en $A$",
+                "$AB = AC$",
+                "$\\widehat{B} = \\widehat{C}$"
+              ],
+              [
+                "Équilatéral",
+                "Trois côtés égaux",
+                "$60°$, $60°$, $60°$"
+              ],
+              [
+                "Rectangle en $A$",
+                "Un angle droit",
+                "$\\widehat{B} + \\widehat{C} = 90°$"
+              ],
+              [
+                "Quelconque",
+                "Aucune égalité",
+                "Somme $180°$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "L'inégalité triangulaire",
+          "contenu": [
+            "**Propriété** : dans un triangle, chaque côté est **plus petit que la somme des deux autres**. Trois longueurs $a$, $b$, $c$ sont les côtés d'un triangle seulement si la plus grande est inférieure à la somme des deux autres. On compare donc la plus grande longueur à la somme des deux plus petites.",
+            "Exemple : peut-on construire un triangle de côtés $4$ cm, $5$ cm et $10$ cm ? La plus grande longueur est $10$ cm et $4 + 5 = 9 < 10$ : c'est **impossible**, car les deux petits côtés ne peuvent pas se rejoindre. En revanche, avec $6$ cm, $8$ cm et $10$ cm, on a $6 + 8 = 14 > 10$ : le triangle existe. Si la somme des deux petits côtés est égale au grand côté, le triangle est aplati : les trois points sont alignés."
+          ],
+          "attention": "Méthode et pièges fréquents : pour l'inégalité triangulaire, compare le plus grand côté à la somme des deux autres ; inutile de tester les trois inégalités. Ne confonds pas la somme des angles ($180°$) avec la somme des côtés (le périmètre). Enfin, un triangle isocèle n'est pas forcément équilatéral : il peut n'avoir que deux côtés égaux."
+        }
+      ],
+      "schema_ids": [
+        "5e-maths-10-triangle"
+      ]
+    },
+    {
+      "titre": "Les droites remarquables d'un triangle",
+      "introduction": [
+        "Dans un triangle, quatre sortes de droites jouent un rôle particulier : les médiatrices, les hauteurs, les médianes et les bissectrices. Chacune de ces familles contient trois droites, une par côté ou par sommet."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les médiatrices et le cercle circonscrit",
+          "contenu": [
+            "La **médiatrice** d'un côté est la droite perpendiculaire à ce côté en son milieu. Les trois médiatrices d'un triangle se coupent en un même point $O$, qui est à **égale distance des trois sommets** : $OA = OB = OC$. Le cercle de centre $O$ et de rayon $OA$ passe par les trois sommets : c'est le **cercle circonscrit** au triangle.",
+            "Exemple : pour construire le cercle circonscrit à un triangle $ABC$, on trace deux médiatrices, par exemple celles de $[AB]$ et de $[BC]$ ; leur point d'intersection est le centre $O$. On pointe le compas en $O$ avec l'écartement $OA$. Si $OA = OB = OC = 5$ cm, le cercle circonscrit a un rayon de $5$ cm."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les hauteurs et l'orthocentre",
+          "contenu": [
+            "Une **hauteur** est la droite qui passe par un sommet et qui est **perpendiculaire au côté opposé**. Le pied de la hauteur est le point où elle coupe ce côté. Les trois hauteurs d'un triangle se coupent en un même point appelé **orthocentre**. Dans la figure, la hauteur issue de $A$ est $[AH]$, avec $H$ sur $(BC)$ et $(AH) \\perp (BC)$.",
+            "Dans un triangle qui a un angle **obtus**, c'est-à-dire plus grand que $90°$, deux des trois hauteurs sont **à l'extérieur** du triangle : il faut prolonger le côté opposé pour y placer le pied de la hauteur. L'orthocentre se trouve alors lui aussi à l'extérieur du triangle."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les médianes et les bissectrices",
+          "contenu": [
+            "Une **médiane** est le segment qui joint un sommet au **milieu du côté opposé**. Sur la figure, $[AM]$ est la médiane issue de $A$, avec $M$ milieu de $[BC]$. Les trois médianes se coupent en un point $G$, le **centre de gravité** du triangle. Une médiane coupe le triangle en deux triangles de même aire.",
+            "Une **bissectrice** est la demi-droite qui partage un angle en deux angles égaux. Dans un triangle, les trois bissectrices se coupent en un point qui est le centre du **cercle inscrit**, tangent aux trois côtés. Pour une bissectrice, on partage l'angle en deux : un angle de $70°$ donne deux angles de $35°$. Ne confonds pas médiane (qui touche le milieu d'un côté), hauteur (perpendiculaire au côté) et bissectrice (qui partage un angle)."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L'aire d'un triangle",
+      "introduction": [
+        "Un champ triangulaire près de Louga doit être mesuré avant d'être vendu. Comme le triangle est la moitié d'un parallélogramme, son aire se déduit de celle du parallélogramme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La formule de l'aire",
+          "contenu": [
+            "L'**aire** d'un triangle est égale au produit d'un côté, la **base**, par la **hauteur** correspondante, divisé par $2$ : $A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$. La hauteur est celle qui est issue du sommet opposé à la base. Pour une base de $10$ cm et une hauteur de $6$ cm : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+            "Exemple : un champ triangulaire de Louga a une base de $60$ m et une hauteur de $35$ m. Son aire vaut $\\dfrac{60 \\times 35}{2} = \\dfrac{2\\,100}{2} = 1\\,050\\ \\text{m}^2$. À $5\\,000$ FCFA le mètre carré, il vaut $1\\,050 \\times 5\\,000 = 5\\,250\\,000$ FCFA. On peut aussi retrouver la hauteur : avec une base de $70$ m, il faut $h = 2 \\times 1\\,050 \\div 70 = 30$ m."
+          ],
+          "formules": [
+            "A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Cas du triangle obtus",
+          "contenu": [
+            "Dans un triangle obtus, la formule reste la même, mais la hauteur peut tomber à l'extérieur du triangle. Si l'on prend pour base le côté qui est opposé à l'angle obtus, la hauteur est à l'intérieur ; si l'on prend pour base l'un des côtés de l'angle obtus, il faut prolonger la base et tracer la hauteur à l'extérieur. On peut choisir n'importe quel côté comme base, pourvu de prendre la hauteur qui lui correspond.",
+            "Exemple : dans un triangle de côtés $13$ m, $14$ m et $15$ m, la hauteur relative au côté de $14$ m mesure $12$ m. L'aire vaut $\\dfrac{14 \\times 12}{2} = 84\\ \\text{m}^2$. Pour la méthode de calcul : on identifie la base, on repère la hauteur correspondante, on multiplie, puis on divise par $2$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Aire d'un champ triangulaire",
+              "enonce": "Un champ de Louga est un triangle de base $60$ m et de hauteur $35$ m. Calculer son aire.",
+              "etapes": [
+                "On applique la formule : $A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$.",
+                "$A = \\dfrac{60 \\times 35}{2} = \\dfrac{2\\,100}{2} = 1\\,050$."
+              ],
+              "conclusion": "Le champ a une aire de $1\\,050\\ \\text{m}^2$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer des angles",
+      "enonce": "1) Dans $ABC$, $\\widehat{A} = 52°$ et $\\widehat{B} = 75°$ : calculer $\\widehat{C}$. 2) $ABC$ est isocèle en $A$ avec $\\widehat{A} = 40°$ : calculer $\\widehat{B}$ et $\\widehat{C}$. 3) $ABC$ est rectangle en $A$ avec $\\widehat{B} = 35°$ : calculer $\\widehat{C}$.",
+      "corrige_etapes": [
+        "1) $\\widehat{C} = 180 - (52 + 75) = 53°$.",
+        "2) $\\widehat{B} = \\widehat{C} = (180 - 40) \\div 2 = 70°$.",
+        "3) Les deux angles aigus sont complémentaires : $\\widehat{C} = 90 - 35 = 55°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Inégalité triangulaire",
+      "enonce": "Peut-on construire un triangle dont les côtés mesurent : a) $4$ cm, $5$ cm et $10$ cm ? b) $6$ cm, $8$ cm et $10$ cm ? c) $5$ cm, $5$ cm et $5$ cm ?",
+      "corrige_etapes": [
+        "a) $4 + 5 = 9 < 10$ : impossible.",
+        "b) $6 + 8 = 14 > 10$ : le triangle existe.",
+        "c) $5 + 5 = 10 > 5$ : le triangle existe, il est équilatéral."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Aires de triangles",
+      "enonce": "Calculer l'aire d'un triangle de base $10$ cm et de hauteur $6$ cm, puis celle d'un triangle de base $7{,}5$ cm et de hauteur $4$ cm.",
+      "corrige_etapes": [
+        "Premier : $A = \\dfrac{10 \\times 6}{2} = 30\\ \\text{cm}^2$.",
+        "Second : $A = \\dfrac{7{,}5 \\times 4}{2} = \\dfrac{30}{2} = 15\\ \\text{cm}^2$.",
+        "Dans les deux cas, on multiplie base et hauteur puis on divise par 2."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un champ à Louga",
+      "enonce": "Un champ triangulaire de Louga a une base de $60$ m et une hauteur de $35$ m. Calculer son aire, son prix à $5\\,000$ FCFA le mètre carré, puis la hauteur relative à un côté de $70$ m.",
+      "corrige_etapes": [
+        "Aire : $\\dfrac{60 \\times 35}{2} = 1\\,050\\ \\text{m}^2$.",
+        "Prix : $1\\,050 \\times 5\\,000 = 5\\,250\\,000$ FCFA.",
+        "Avec une base de $70$ m : $\\dfrac{70 \\times h}{2} = 1\\,050$, donc $h = 2 \\times 1\\,050 \\div 70 = 30$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Triangle isocèle et cercle circonscrit",
+      "enonce": "$ABC$ est isocèle en $A$ avec $\\widehat{B} = 54°$. Calculer $\\widehat{C}$ et $\\widehat{A}$. Par ailleurs, $ABC$ est inscrit dans un cercle de centre $O$ et de rayon $5$ cm : que valent $OA$, $OB$, $OC$ ? Où se trouve $O$ par rapport aux médiatrices du triangle ?",
+      "corrige_etapes": [
+        "Les angles à la base sont égaux : $\\widehat{C} = 54°$, puis $\\widehat{A} = 180 - (54 + 54) = 72°$.",
+        "$O$ est le centre du cercle circonscrit : $OA = OB = OC = 5$ cm.",
+        "Le point O est l’intersection des trois médiatrices du triangle, car il est à égale distance des trois sommets."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un terrain triangulaire à Dakar",
+      "enonce": "Un terrain de Dakar est un triangle $ABC$ avec $AB = 13$ m, $BC = 14$ m et $AC = 15$ m. 1) Vérifier que ce triangle existe. 2) Calculer son périmètre. 3) La hauteur issue de $A$ sur $[BC]$ mesure $12$ m : calculer l'aire. 4) Le mètre carré coûte $40\\,000$ FCFA : calculer le prix du terrain.",
+      "corrige_etapes": [
+        "1) Le plus grand côté est $15$ m et $13 + 14 = 27 > 15$ : le triangle existe.",
+        "2) $P = 13 + 14 + 15 = 42$ m.",
+        "3) $A = \\dfrac{14 \\times 12}{2} = 84\\ \\text{m}^2$.",
+        "4) Prix : $84 \\times 40\\,000 = 3\\,360\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La somme des angles d'un triangle est :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Propriété fondamentale du triangle."
+    },
+    {
+      "question": "Un triangle équilatéral a trois angles de :",
+      "options": [
+        "$30°$",
+        "$45°$",
+        "$60°$",
+        "$90°$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$180 \\div 3 = 60$."
+    },
+    {
+      "question": "Dans un triangle isocèle en $A$ avec $\\widehat{A} = 40°$, l'angle $\\widehat{B}$ vaut :",
+      "options": [
+        "$70°$",
+        "$40°$",
+        "$140°$",
+        "$100°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(180 - 40) \\div 2 = 70$."
+    },
+    {
+      "question": "Dans un triangle rectangle, les deux angles aigus sont :",
+      "options": [
+        "Complémentaires",
+        "Supplémentaires",
+        "Égaux obligatoirement",
+        "Nuls"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leur somme vaut 90 degrés."
+    },
+    {
+      "question": "Peut-on construire un triangle de côtés $4$, $5$ et $10$ cm ?",
+      "options": [
+        "Non, car $4 + 5 < 10$",
+        "Oui",
+        "Oui, il est isocèle",
+        "Oui, il est rectangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plus grand côté dépasse la somme des deux autres."
+    },
+    {
+      "question": "Les trois médiatrices d'un triangle se coupent au centre du :",
+      "options": [
+        "Cercle circonscrit",
+        "Cercle inscrit",
+        "Carré",
+        "Périmètre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce point est à égale distance des trois sommets."
+    },
+    {
+      "question": "Une hauteur d'un triangle est :",
+      "options": [
+        "Perpendiculaire au côté opposé",
+        "Parallèle au côté opposé",
+        "Un segment qui va au milieu",
+        "Toujours à l'intérieur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle passe par un sommet et est perpendiculaire au côté opposé."
+    },
+    {
+      "question": "Une médiane joint un sommet :",
+      "options": [
+        "Au milieu du côté opposé",
+        "Au sommet opposé",
+        "Au centre du cercle",
+        "Perpendiculairement au côté"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle va au milieu du côté opposé."
+    },
+    {
+      "question": "Une bissectrice :",
+      "options": [
+        "Partage un angle en deux angles égaux",
+        "Est perpendiculaire au côté",
+        "Joint deux milieux",
+        "Est toujours verticale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle coupe l'angle en deux parties égales."
+    },
+    {
+      "question": "L'aire d'un triangle de base $10$ cm et de hauteur $6$ cm est :",
+      "options": [
+        "$30\\ \\text{cm}^2$",
+        "$60\\ \\text{cm}^2$",
+        "$16\\ \\text{cm}^2$",
+        "$120\\ \\text{cm}^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 \\times 6 \\div 2 = 30$."
+    },
+    {
+      "question": "Dans un triangle à angle obtus, deux hauteurs sont :",
+      "options": [
+        "À l'extérieur du triangle",
+        "Égales",
+        "Toujours des médianes",
+        "Nulles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut prolonger le côté opposé."
+    }
+  ],
+  "fiche_memo": [
+    "Somme des angles d'un triangle : $180°$ ; équilatéral : trois angles de $60°$.",
+    "Isocèle : deux côtés égaux et deux angles égaux à la base.",
+    "Inégalité triangulaire : le plus grand côté est plus petit que la somme des deux autres.",
+    "Médiatrices : cercle circonscrit ; hauteurs : orthocentre ; médianes : centre de gravité ; bissectrices : cercle inscrit.",
+    "Aire d'un triangle : $A = \\text{base} \\times \\text{hauteur} \\div 2$.",
+    "Dans un triangle à angle obtus, deux hauteurs sont à l’extérieur du triangle."
+  ],
+  "lexique": [
+    {
+      "terme": "Triangle isocèle",
+      "definition": "Triangle qui a deux côtés de même longueur."
+    },
+    {
+      "terme": "Triangle équilatéral",
+      "definition": "Triangle qui a trois côtés de même longueur."
+    },
+    {
+      "terme": "Médiatrice",
+      "definition": "Droite perpendiculaire à un côté en son milieu."
+    },
+    {
+      "terme": "Hauteur",
+      "definition": "Droite issue d’un sommet, perpendiculaire au côté opposé."
+    },
+    {
+      "terme": "Médiane",
+      "definition": "Segment qui joint un sommet au milieu du côté opposé."
+    },
+    {
+      "terme": "Bissectrice",
+      "definition": "Demi-droite qui partage un angle en deux angles égaux."
+    },
+    {
+      "terme": "Cercle circonscrit",
+      "definition": "Cercle qui passe par les trois sommets du triangle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Somme des angles d'un triangle ?",
+      "back": "$180°$."
+    },
+    {
+      "tag": "Définition",
+      "front": "Triangle isocèle ?",
+      "back": "Deux côtés égaux, donc deux angles égaux à la base."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Inégalité triangulaire ?",
+      "back": "Chaque côté est plus petit que la somme des deux autres."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une hauteur ?",
+      "back": "Une droite perpendiculaire au côté opposé, passant par un sommet."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une médiane ?",
+      "back": "Un segment joignant un sommet au milieu du côté opposé."
+    },
+    {
+      "tag": "Formule",
+      "front": "Aire d'un triangle ?",
+      "back": "$A = \\dfrac{\\text{base} \\times \\text{hauteur}}{2}$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Utiliser la somme des angles et l’inégalité triangulaire, reconnaître les triangles particuliers, tracer les médiatrices, hauteurs, médianes et bissectrices, et calculer l’aire d’un triangle.",
+  "schemas": [
+    {
+      "id": "5e-maths-10-triangle",
+      "titre": "Un triangle : angles, hauteur, médiane et aire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Triangle ABC avec la hauteur AH (perpendiculaire à BC) et la médiane AM (vers le milieu de BC) ; somme des angles 180 degrés ; aire égale base fois hauteur divisé par deux\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"210\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le triangle ABC</text>\n  <polygon points=\"80,240 340,240 260,70\" fill=\"#EFF6FF\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"240\" stroke=\"#10B981\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><path d=\"M248 228 L260 228 M248 228 L248 240\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <line x1=\"260\" y1=\"70\" x2=\"210\" y2=\"240\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <circle cx=\"210\" cy=\"240\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"260\" cy=\"240\" r=\"4\" fill=\"#10B981\"/>\n  <text x=\"64\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">B</text><text x=\"356\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">C</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">A</text>\n  <text x=\"204\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">M</text><text x=\"270\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">H</text>\n  <text x=\"272\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">h</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">médiane</text>\n  <text x=\"260\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">α</text><text x=\"120\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">β</text><text x=\"314\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">γ</text>\n  <text x=\"210\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">α + β + γ = 180°</text>\n  <rect x=\"430\" y=\"40\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"565\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Somme des angles</text><text x=\"565\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dans tout triangle : 180°</text><text x=\"565\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Équilatéral : 3 angles de 60°</text>\n  <rect x=\"430\" y=\"135\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"565\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Inégalité triangulaire</text><text x=\"565\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque côté est plus petit</text><text x=\"565\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">que la somme des deux autres</text>\n  <rect x=\"430\" y=\"230\" width=\"270\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Aire du triangle</text><text x=\"565\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A = base × hauteur ÷ 2</text><text x=\"565\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">A = BC × AH ÷ 2</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les trois angles $\\alpha$, $\\beta$, $\\gamma$ ont pour somme $180°$."
+        },
+        {
+          "num": 2,
+          "label": "La hauteur $[AH]$ (en vert) est perpendiculaire à $(BC)$ ; la médiane $[AM]$ (en bleu) va au milieu de $[BC]$."
+        },
+        {
+          "num": 3,
+          "label": "L'aire vaut la base multipliée par la hauteur, divisée par $2$."
+        }
+      ]
+    }
+  ]
+}
