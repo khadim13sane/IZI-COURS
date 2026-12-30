@@ -349,6 +349,18 @@
         "3) $z_{A'} = (1 + i\\sqrt{3}) \\times 1 + 2 = 3 + i\\sqrt{3}$. Alors $\\Omega A' = 2\\,\\Omega A$ avec $\\Omega A = \\left|1 - \\frac{2i}{\\sqrt{3}}\\right| = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$, donc $\\Omega A' = 2\\sqrt{\\frac{7}{3}} \\approx 3{,}05$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Trois villages et un puits équidistant",
+      "enonce": "Le plan complexe, d'unité $1\\text{ km}$, représente une zone de la région de Kaolack. Deux villages $A$ et $B$ ont pour affixes $z_A = 0$ et $z_B = 6$. On veut creuser un puits au point $C$ tel que $ABC$ soit un triangle équilatéral direct, c'est-à-dire que $C$ est l'image de $B$ par la rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$.\n1) Déterminer l'affixe $z_C$ de $C$ sous forme algébrique.\n2) Calculer $AC$ et $BC$ et vérifier que $ABC$ est équilatéral.\n3) Soit $G$ le centre de gravité de $ABC$. Calculer son affixe et montrer que $GA = GB = GC$. Interpréter pour l'emplacement d'un château d'eau devant desservir les trois villages.",
+      "corrige_etapes": [
+        "1) La rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$ s'écrit $z' - z_A = e^{i\\pi/3}(z - z_A)$. Donc $z_C = e^{i\\pi/3} \\times 6 = 6\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right) = 3 + 3\\sqrt{3}\\,i$.",
+        "2) $AC = |z_C| = \\sqrt{9 + 27} = 6$. $z_C - z_B = -3 + 3\\sqrt{3}\\,i$ donc $BC = \\sqrt{9 + 27} = 6$. Comme $AB = 6$, les trois côtés sont égaux : $ABC$ est équilatéral de côté $6\\text{ km}$.",
+        "3) $z_G = \\frac{z_A + z_B + z_C}{3} = \\frac{9 + 3\\sqrt{3}\\,i}{3} = 3 + \\sqrt{3}\\,i$. Alors $GA = |3 + \\sqrt{3}\\,i| = \\sqrt{12} = 2\\sqrt{3}$, $GB = |-3 + \\sqrt{3}\\,i| = \\sqrt{12}$ et $z_C - z_G = 2\\sqrt{3}\\,i$ donc $GC = 2\\sqrt{3}$. Le point $G$ est à $2\\sqrt{3} \\approx 3{,}5\\text{ km}$ de chaque village : c'est le centre du cercle circonscrit, donc le meilleur emplacement pour un château d'eau qui doit desservir les trois villages à égale distance."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

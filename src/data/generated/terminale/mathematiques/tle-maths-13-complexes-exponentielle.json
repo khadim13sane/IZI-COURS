@@ -336,6 +336,20 @@
         "3) $|z_{k+1} - z_k| = |z_k|\\,|\\omega - 1| = r\\left|e^{2i\\pi/5} - 1\\right| = r \\times 2\\sin\\frac{\\pi}{5} \\approx 10 \\times 2 \\times 0{,}588 \\approx 11{,}8\\text{ cm}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "La grande roue de la Foire internationale de Dakar",
+      "enonce": "Le plan complexe est rapporté à un repère orthonormé d'unité $1\\text{ m}$, l'axe réel étant le sol. Une grande roue de rayon $10\\text{ m}$ a son centre $\\Omega$ d'affixe $12i$. Elle fait un tour en $120\\text{ s}$ dans le sens trigonométrique. À $t = 0$, une nacelle est au point le plus bas.\n1) Montrer que l'affixe de la nacelle à l'instant $t$ (en s) est $z(t) = 12i + 10\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$.\n2) En déduire la hauteur $h(t)$ de la nacelle au-dessus du sol.\n3) Quelle est la hauteur maximale et à quel instant est-elle atteinte ?\n4) Pendant combien de secondes, au cours d'un tour, la nacelle est-elle à plus de $17\\text{ m}$ du sol ?\n5) Calculer la vitesse de la nacelle.",
+      "corrige_etapes": [
+        "1) La pulsation est $\\omega = \\frac{2\\pi}{120} = \\frac{\\pi}{60}\\text{ rad.s}^{-1}$. L'affixe de $\\Omega M$ est $10\\,e^{i\\theta(t)}$ avec $\\theta(t) = \\frac{\\pi t}{60} + \\theta_0$. À $t = 0$, la nacelle est sous le centre : $z(0) - 12i = -10i = 10\\,e^{-i\\pi/2}$, donc $\\theta_0 = -\\frac{\\pi}{2}$, ce qui donne $z(t) = 12i + 10\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$.",
+        "2) $h(t) = \\text{Im}\\,z(t) = 12 + 10\\sin\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right) = 12 - 10\\cos\\left(\\frac{\\pi t}{60}\\right)$. À $t = 0$, $h = 2\\text{ m}$.",
+        "3) $h$ est maximale quand $\\cos\\left(\\frac{\\pi t}{60}\\right) = -1$, soit $t = 60\\text{ s}$ : $h = 22\\text{ m}$.",
+        "4) $h(t) > 17 \\iff \\cos\\left(\\frac{\\pi t}{60}\\right) < -\\frac{1}{2} \\iff \\frac{\\pi t}{60} \\in \\left]\\frac{2\\pi}{3}\\,;\\,\\frac{4\\pi}{3}\\right[ \\iff t \\in\\, ]40\\,;\\,80[$. La nacelle est à plus de $17\\text{ m}$ pendant $40$ secondes.",
+        "5) $z'(t) = 10 \\times i\\,\\frac{\\pi}{60}\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$, donc $|z'(t)| = \\frac{10\\pi}{60} = \\frac{\\pi}{6} \\approx 0{,}52\\text{ m.s}^{-1}$, constante."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

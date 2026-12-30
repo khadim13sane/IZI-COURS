@@ -332,6 +332,19 @@
         "3) $d'(t) = 50\\,e^{-t/4}\\left(1 - \\frac{t}{4}\\right)$, qui s'annule en $t = 4$, positive avant et négative après : le débit est maximal à $t = 4\\text{ h}$ et vaut $d(4) = 200\\,e^{-1} \\approx 74\\text{ m}^3.\\text{h}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Température moyenne à Dakar au cours d'une journée",
+      "enonce": "À Dakar, on modélise la température de l'air, en $°\\text{C}$, par $T(t) = 26 - 4\\cos\\left(\\frac{\\pi t}{12}\\right)$ où $t$ est l'heure de la journée ($0 \\leq t \\leq 24$, $t = 0$ à minuit). Ce modèle est fictif.\n1) Donner la température minimale et la température maximale, et les heures correspondantes.\n2) Calculer la valeur moyenne de $T$ sur $[0\\,;\\,24]$.\n3) Calculer la valeur moyenne de $T$ sur la journée de classe $[6\\,;\\,18]$. Donner la valeur exacte puis une valeur approchée au dixième.\n4) Pendant combien d'heures la température dépasse-t-elle $28\\ °\\text{C}$ ?",
+      "corrige_etapes": [
+        "1) Le cosinus varie entre $-1$ et $1$ : $T$ varie entre $22$ et $30$. Le minimum $22\\ °\\text{C}$ est atteint à $t = 0$ (minuit) et le maximum $30\\ °\\text{C}$ à $t = 12$ (midi).",
+        "2) $\\frac{1}{24}\\int_0^{24} T(t)\\,dt = \\frac{1}{24}\\left[26t - \\frac{48}{\\pi}\\sin\\left(\\frac{\\pi t}{12}\\right)\\right]_0^{24} = \\frac{1}{24}\\left(26 \\times 24 - 0\\right) = 26\\ °\\text{C}$.",
+        "3) $\\int_6^{18}\\cos\\left(\\frac{\\pi t}{12}\\right)dt = \\frac{12}{\\pi}\\left[\\sin\\left(\\frac{\\pi t}{12}\\right)\\right]_6^{18} = \\frac{12}{\\pi}\\left(\\sin\\frac{3\\pi}{2} - \\sin\\frac{\\pi}{2}\\right) = -\\frac{24}{\\pi}$. Donc $\\int_6^{18} T(t)\\,dt = 26 \\times 12 + 4 \\times \\frac{24}{\\pi} = 312 + \\frac{96}{\\pi}$ et la valeur moyenne est $\\frac{1}{12}\\left(312 + \\frac{96}{\\pi}\\right) = 26 + \\frac{8}{\\pi} \\approx 28{,}5\\ °\\text{C}$.",
+        "4) $T(t) \\geq 28 \\iff -4\\cos\\left(\\frac{\\pi t}{12}\\right) \\geq 2 \\iff \\cos\\left(\\frac{\\pi t}{12}\\right) \\leq -\\frac{1}{2} \\iff \\frac{\\pi t}{12} \\in \\left[\\frac{2\\pi}{3}\\,;\\,\\frac{4\\pi}{3}\\right] \\iff t \\in [8\\,;\\,16]$. La température dépasse $28\\ °\\text{C}$ de $8$ h à $16$ h, soit pendant $8$ heures."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

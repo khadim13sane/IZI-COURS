@@ -387,6 +387,19 @@
         "4) Sur $[1\\,;\\,5]$, $B$ est continue et strictement croissante, avec $B(1) = -17 < 0$ et $B(5) = 15 > 0$ : d'après le théorème des valeurs intermédiaires (corollaire de la bijection), l'équation $B(x) = 0$ a une unique solution $\\alpha$. Comme $B(4) = -64 + 144 - 60 - 10 = 10 > 0$ et $B(3) = -27 + 81 - 45 - 10 = -1 < 0$, on obtient $3 < \\alpha < 4$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Caisse en tôle d'un artisan de Thiès",
+      "enonce": "Un artisan de Thiès fabrique une caisse sans couvercle à partir d'une plaque de tôle carrée de $60\\text{ cm}$ de côté. Il découpe un carré de côté $x$ (en cm) dans chaque coin, puis replie les bords. Le volume de la caisse, en $\\text{cm}^3$, est $V(x) = x(60 - 2x)^2$ avec $0 < x < 30$.\n1) Montrer que $V'(x) = (60 - 2x)(60 - 6x)$ et étudier son signe.\n2) Dresser le tableau de variations de $V$ sur $[0\\,;\\,30]$.\n3) Pour quelle valeur de $x$ le volume est-il maximal ? Donner ce volume en litres ($1\\text{ L} = 1\\,000\\text{ cm}^3$).\n4) Montrer que l'équation $V(x) = 12\\,000$ admet exactement deux solutions sur $]0\\,;\\,30[$ et donner pour chacune un encadrement d'amplitude $1$.",
+      "corrige_etapes": [
+        "1) $V'(x) = (60 - 2x)^2 + x \\times 2 \\times (-2)(60 - 2x) = (60 - 2x)\\left[(60 - 2x) - 4x\\right] = (60 - 2x)(60 - 6x)$. Sur $]0\\,;\\,30[$, $60 - 2x > 0$ ; le signe de $V'$ est celui de $60 - 6x$ : positif sur $]0\\,;\\,10[$, nul en $10$, négatif sur $]10\\,;\\,30[$.",
+        "2) $V$ croît de $V(0) = 0$ à $V(10) = 10 \\times 40^2 = 16\\,000$, puis décroît jusqu'à $V(30) = 0$.",
+        "3) Le maximum est atteint pour $x = 10\\text{ cm}$ : la caisse mesure alors $40 \\times 40 \\times 10\\text{ cm}$ et son volume est $16\\,000\\text{ cm}^3 = 16\\text{ L}$.",
+        "4) Sur $[0\\,;\\,10]$, $V$ est continue et strictement croissante de $0$ à $16\\,000$ : comme $12\\,000 \\in [0\\,;\\,16\\,000]$, il existe une unique solution $\\alpha$ (théorème de la bijection). Sur $[10\\,;\\,30]$, $V$ est continue et strictement décroissante de $16\\,000$ à $0$ : il existe une unique solution $\\beta$. Il y a donc exactement deux solutions. On calcule $V(4) = 4 \\times 52^2 = 10\\,816 < 12\\,000 < V(5) = 5 \\times 50^2 = 12\\,500$, donc $4 < \\alpha < 5$ ; et $V(17) = 17 \\times 26^2 = 11\\,492 < 12\\,000 < V(16) = 16 \\times 28^2 = 12\\,544$, donc $16 < \\beta < 17$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

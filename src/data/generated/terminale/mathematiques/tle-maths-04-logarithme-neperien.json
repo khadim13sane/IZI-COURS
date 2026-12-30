@@ -359,6 +359,18 @@
         "3) Condition d'existence : $x - 1 > 0$ et $x + 2 > 0$, soit $x > 1$. Alors $\\ln\\left[(x - 1)(x + 2)\\right] \\leq \\ln 4 \\iff (x - 1)(x + 2) \\leq 4$ ($\\ln$ est croissante) $\\iff x^2 + x - 6 \\leq 0 \\iff (x - 2)(x + 3) \\leq 0 \\iff -3 \\leq x \\leq 2$. Avec $x > 1$, l'ensemble des solutions est $]1\\,;\\,2]$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Le bruit des klaxons des taxis de Dakar",
+      "enonce": "Le niveau sonore, en décibels (dB), d'un son d'intensité $I$ (en $\\text{W.m}^{-2}$) est $L = 10\\,\\log\\left(\\frac{I}{I_0}\\right)$ où $I_0 = 10^{-12}\\text{ W.m}^{-2}$ et où $\\log$ est le logarithme décimal : $\\log x = \\frac{\\ln x}{\\ln 10}$.\n1) Le klaxon d'un taxi de Dakar produit un niveau de $85\\text{ dB}$ à un carrefour. Calculer son intensité $I$.\n2) Deux taxis identiques klaxonnent en même temps : les intensités s'additionnent. Montrer que le niveau sonore augmente de $10\\,\\log 2$ dB et donner la valeur arrondie au dixième de dB du niveau obtenu.\n3) Combien de klaxons identiques faut-il pour atteindre $100\\text{ dB}$ ?",
+      "corrige_etapes": [
+        "1) $85 = 10\\,\\log\\left(\\frac{I}{I_0}\\right) \\iff \\log\\left(\\frac{I}{I_0}\\right) = 8{,}5 \\iff \\frac{I}{I_0} = 10^{8{,}5}$, donc $I = 10^{8{,}5} \\times 10^{-12} = 10^{-3{,}5} \\approx 3{,}2 \\times 10^{-4}\\text{ W.m}^{-2}$.",
+        "2) Pour deux klaxons, l'intensité est $2I$ et $L' = 10\\,\\log\\left(\\frac{2I}{I_0}\\right) = 10\\,\\log 2 + 10\\,\\log\\left(\\frac{I}{I_0}\\right) = 85 + 10\\,\\log 2$. Comme $10\\,\\log 2 = \\frac{10\\ln 2}{\\ln 10} \\approx 3{,}0$, le niveau est d'environ $88{,}0\\text{ dB}$. Doubler l'intensité ajoute seulement $3\\text{ dB}$.",
+        "3) Avec $n$ klaxons, $L_n = 85 + 10\\,\\log n$. $L_n = 100 \\iff \\log n = 1{,}5 \\iff n = 10^{1{,}5} \\approx 31{,}6$. Il faut donc $32$ klaxons pour atteindre ou dépasser $100\\text{ dB}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

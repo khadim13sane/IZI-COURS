@@ -304,6 +304,19 @@
         "3) Le récepteur doit être placé au foyer $F$, à $0{,}60\\text{ m}$ du sommet (le fond) de l'antenne, mesuré le long de l'axe. Toute onde arrivant parallèlement à l'axe se réfléchit sur la parabole en passant par le foyer : c'est la propriété focale de la parabole."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un massif elliptique tracé à la corde",
+      "enonce": "Un jardinier d'un parc de Dakar trace un massif de fleurs en forme d'ellipse. Il plante deux piquets $F$ et $F'$ distants de $80\\text{ m}$, attache une corde de longueur $100\\text{ m}$ à chaque piquet, puis tend la corde avec un bâton $M$ qu'il fait glisser autour : $MF + MF' = 100$. Dans un repère orthonormé d'unité $1\\text{ m}$, d'origine le milieu de $[FF']$, on a $F(40\\,;\\,0)$ et $F'(-40\\,;\\,0)$.\n1) Identifier les paramètres $a$, $c$ puis calculer $b = \\sqrt{a^2 - c^2}$. Écrire l'équation réduite de l'ellipse.\n2) Calculer l'excentricité $e = \\frac{c}{a}$.\n3) Vérifier que le point $P(30\\,;\\,24)$ est sur l'ellipse, en calculant $PF + PF'$.\n4) Calculer l'aire du massif sachant que l'aire d'une ellipse est $\\pi a b$.",
+      "corrige_etapes": [
+        "1) La somme constante $MF + MF' = 2a$ donne $a = 50$ ; $FF' = 2c = 80$ donne $c = 40$. Alors $b = \\sqrt{50^2 - 40^2} = \\sqrt{900} = 30$. L'équation réduite est $\\frac{x^2}{2\\,500} + \\frac{y^2}{900} = 1$.",
+        "2) $e = \\frac{c}{a} = \\frac{40}{50} = 0{,}8$. Comme $e$ est proche de $1$, l'ellipse est assez allongée.",
+        "3) $PF = \\sqrt{(30 - 40)^2 + 24^2} = \\sqrt{100 + 576} = 26$ et $PF' = \\sqrt{(30 + 40)^2 + 24^2} = \\sqrt{4\\,900 + 576} = 74$. La somme vaut $100$ : $P$ est sur l'ellipse. Vérification avec l'équation : $\\frac{900}{2\\,500} + \\frac{576}{900} = 0{,}36 + 0{,}64 = 1$.",
+        "4) L'aire est $\\pi \\times 50 \\times 30 = 1\\,500\\,\\pi \\approx 4\\,712\\text{ m}^2$, soit environ $0{,}47\\text{ ha}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

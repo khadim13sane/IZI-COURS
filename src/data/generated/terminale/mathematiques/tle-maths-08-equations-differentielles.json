@@ -384,6 +384,19 @@
         "3) Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} y(t) = 8\\text{ mg.L}^{-1}$ : le bassin se stabilise à cette concentration. Ensuite $y(t) = 6 \\iff e^{-0{,}5t} = \\frac{1}{3} \\iff t = 2\\ln 3 \\approx 2{,}2\\text{ h}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Oscillations de la suspension d'un car rapide",
+      "enonce": "La caisse d'un car rapide oscille verticalement sur ses ressorts. Son écart $y(t)$ par rapport à la position d'équilibre, en mètres, $t$ secondes après un choc sur un nid-de-poule de Dakar, vérifie l'équation différentielle $(E) : y'' + 16\\,y = 0$. On néglige les frottements.\n1) Résoudre $(E)$ sur $\\mathbb{R}$.\n2) À $t = 0$, la caisse est enfoncée de $5\\text{ cm}$ et immobile : $y(0) = 0{,}05$ et $y'(0) = 0$. Déterminer $y(t)$.\n3) Donner la période et la fréquence des oscillations.\n4) Si, à $t = 0$, on a $y(0) = 0{,}05$ et $y'(0) = 0{,}2\\text{ m.s}^{-1}$, montrer que $y(t) = 0{,}05\\sqrt{2}\\,\\cos\\left(4t - \\frac{\\pi}{4}\\right)$. Quelle est alors l'amplitude ?",
+      "corrige_etapes": [
+        "1) L'équation caractéristique $r^2 + 16 = 0$ a pour racines $\\pm 4i$. Les solutions sont $y(t) = A\\cos(4t) + B\\sin(4t)$ avec $(A, B) \\in \\mathbb{R}^2$.",
+        "2) $y(0) = A = 0{,}05$. Comme $y'(t) = -4A\\sin(4t) + 4B\\cos(4t)$, $y'(0) = 4B = 0$ donc $B = 0$. Ainsi $y(t) = 0{,}05\\cos(4t)$.",
+        "3) La période est $T = \\frac{2\\pi}{4} = \\frac{\\pi}{2} \\approx 1{,}57\\text{ s}$ et la fréquence $f = \\frac{1}{T} = \\frac{2}{\\pi} \\approx 0{,}64\\text{ Hz}$.",
+        "4) $y(0) = A = 0{,}05$ et $y'(0) = 4B = 0{,}2$, donc $B = 0{,}05$ et $y(t) = 0{,}05\\left(\\cos 4t + \\sin 4t\\right)$. Or $\\cos 4t + \\sin 4t = \\sqrt{2}\\cos\\left(4t - \\frac{\\pi}{4}\\right)$ (car $\\cos\\frac{\\pi}{4} = \\sin\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$). D'où $y(t) = 0{,}05\\sqrt{2}\\cos\\left(4t - \\frac{\\pi}{4}\\right)$ et l'amplitude est $0{,}05\\sqrt{2} \\approx 0{,}071\\text{ m}$, soit $7{,}1\\text{ cm}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

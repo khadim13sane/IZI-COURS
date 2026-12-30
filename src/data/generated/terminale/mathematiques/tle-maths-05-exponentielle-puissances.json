@@ -384,6 +384,19 @@
         "3) $T(t) = 40 \\iff e^{-kt} = \\frac{10}{60} = \\frac{1}{6} \\iff t = \\frac{\\ln 6}{k} = \\frac{10\\ln 6}{\\ln 2} \\approx 25{,}8$. Le thé atteint $40\\ °\\text{C}$ après environ $26$ minutes."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Adoption du paiement mobile dans un village",
+      "enonce": "Dans un village du Sénégal, on modélise la part des habitants qui utilisent le paiement mobile par $f(t) = \\frac{100}{1 + 9\\,e^{-0{,}5t}}$, en pourcentage, $t$ étant le temps en années depuis l'arrivée du service. Le modèle est fictif.\n1) Calculer $f(0)$ et $\\lim_{t \\to +\\infty} f(t)$. Interpréter.\n2) Montrer que $f'(t) = \\frac{450\\,e^{-0{,}5t}}{\\left(1 + 9\\,e^{-0{,}5t}\\right)^2}$ et en déduire le sens de variation de $f$.\n3) Au bout de combien de temps la moitié des habitants utilise-t-elle le service ?\n4) Au bout de combien d'années $90\\ \\%$ des habitants l'utilisent-ils ?",
+      "corrige_etapes": [
+        "1) $f(0) = \\frac{100}{1 + 9} = 10$ : au départ, $10\\ \\%$ des habitants l'utilisent. Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} f(t) = 100$ : la part tend vers $100\\ \\%$ sans jamais l'atteindre.",
+        "2) On dérive $f = \\frac{100}{u}$ avec $u(t) = 1 + 9\\,e^{-0{,}5t}$ et $u'(t) = -4{,}5\\,e^{-0{,}5t}$ : $f'(t) = -\\frac{100\\,u'(t)}{u(t)^2} = \\frac{450\\,e^{-0{,}5t}}{\\left(1 + 9\\,e^{-0{,}5t}\\right)^2}$. Cette quantité est strictement positive : $f$ est strictement croissante.",
+        "3) $f(t) = 50 \\iff 1 + 9\\,e^{-0{,}5t} = 2 \\iff e^{-0{,}5t} = \\frac{1}{9} \\iff t = 2\\ln 9 \\approx 4{,}4$ ans.",
+        "4) $f(t) = 90 \\iff 1 + 9\\,e^{-0{,}5t} = \\frac{10}{9} \\iff e^{-0{,}5t} = \\frac{1}{81} \\iff t = 2\\ln 81 \\approx 8{,}8$ ans. Comme $f$ est croissante, $90\\ \\%$ sont atteints après environ $8{,}8$ ans."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

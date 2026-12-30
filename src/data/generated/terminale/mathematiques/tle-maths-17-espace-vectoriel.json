@@ -290,6 +290,19 @@
         "3) Le vecteur $\\vec{n}(3\\,;\\,4\\,;\\,-6)$, colinéaire à $(-12\\,;\\,-16\\,;\\,24)$, est normal au plan ; comme $A$ est l'origine, $(ABC) : 3x + 4y - 6z = 0$. On vérifie $B : 12 - 12 = 0$ et $C : 24 - 24 = 0$. Alors $d(D, (ABC)) = \\frac{|15 + 20 - 30|}{\\sqrt{9 + 16 + 36}} = \\frac{5}{\\sqrt{61}} \\approx 0{,}64$, soit environ $64\\text{ m}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un drone au-dessus du toit d'un bâtiment de l'université",
+      "enonce": "L'espace est muni d'un repère orthonormé $(O\\,;\\,\\vec{i}, \\vec{j}, \\vec{k})$ d'unité $1\\text{ m}$. Le toit plan d'un bâtiment de l'université Cheikh Anta Diop de Dakar passe par les points $A(6\\,;\\,0\\,;\\,0)$, $B(0\\,;\\,3\\,;\\,0)$ et $C(0\\,;\\,0\\,;\\,3)$. Un drone de prise de vues est au point $D(3\\,;\\,2\\,;\\,4)$.\n1) Calculer les coordonnées de $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$, puis le produit vectoriel $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$. En déduire un vecteur normal au plan $(ABC)$.\n2) Montrer que le plan $(ABC)$ a pour équation $x + 2y + 2z - 6 = 0$.\n3) Calculer la distance du drone au plan du toit.\n4) Le drone descend verticalement le long de la droite passant par $D$ et dirigée par un vecteur normal au toit. Donner une représentation paramétrique de cette droite et les coordonnées du point $H$ où elle coupe le toit.",
+      "corrige_etapes": [
+        "1) $\\overrightarrow{AB}(-6\\,;\\,3\\,;\\,0)$ et $\\overrightarrow{AC}(-6\\,;\\,0\\,;\\,3)$. $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (3 \\times 3 - 0 \\times 0\\,;\\ 0 \\times (-6) - (-6) \\times 3\\,;\\ (-6) \\times 0 - 3 \\times (-6)) = (9\\,;\\,18\\,;\\,18)$. Le vecteur $\\vec{n}(1\\,;\\,2\\,;\\,2)$, colinéaire à ce produit, est normal au plan $(ABC)$.",
+        "2) Le plan a une équation $x + 2y + 2z + d = 0$. Avec $A(6\\,;\\,0\\,;\\,0)$ : $6 + d = 0$ donc $d = -6$. On vérifie : $B$ donne $0 + 6 + 0 - 6 = 0$ et $C$ donne $0 + 0 + 6 - 6 = 0$. L'équation est $x + 2y + 2z - 6 = 0$.",
+        "3) $d(D, (ABC)) = \\frac{|3 + 2 \\times 2 + 2 \\times 4 - 6|}{\\sqrt{1^2 + 2^2 + 2^2}} = \\frac{9}{3} = 3\\text{ m}$.",
+        "4) La droite est $\\begin{cases} x = 3 + t \\\\ y = 2 + 2t \\\\ z = 4 + 2t \\end{cases}$, $t \\in \\mathbb{R}$. En remplaçant dans l'équation du plan : $(3 + t) + 2(2 + 2t) + 2(4 + 2t) - 6 = 9 + 9t = 0$, soit $t = -1$ et $H(2\\,;\\,0\\,;\\,2)$. On retrouve $DH = |t| \\times \\|\\vec{n}\\| = 3\\text{ m}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

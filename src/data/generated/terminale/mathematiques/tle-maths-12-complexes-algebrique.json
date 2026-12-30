@@ -341,6 +341,19 @@
         "3) Le côté vaut $5$ unités, soit $500\\text{ m}$. L'aire est $500^2 = 250\\,000\\text{ m}^2 = 25\\text{ ha}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Impédance d'un circuit alimenté par le réseau de la Senelec",
+      "enonce": "En électricité, un dipôle est décrit par son impédance complexe $Z = R + iX$ ($R$ : résistance, $X$ : réactance, en ohms). Un atelier de Pikine, alimenté en $220\\text{ V}$ par le réseau de la Senelec, utilise un dipôle d'impédance $Z_1 = 30 + 40i$ monté en parallèle avec un dipôle de résistance pure $Z_2 = 50$.\n1) Calculer le module $|Z_1|$ puis l'intensité du courant dans $Z_1$, donnée par $I = \\frac{U}{|Z_1|}$.\n2) Calculer $\\frac{1}{Z_1}$ sous forme algébrique.\n3) L'impédance équivalente $Z$ de deux dipôles en parallèle vérifie $\\frac{1}{Z} = \\frac{1}{Z_1} + \\frac{1}{Z_2}$. Calculer $Z$ sous forme algébrique.\n4) Donner la valeur de $\\tan\\varphi$ pour $\\varphi = \\arg Z_1$ et une valeur approchée de $\\varphi$ en degrés.",
+      "corrige_etapes": [
+        "1) $|Z_1| = \\sqrt{30^2 + 40^2} = 50\\ \\Omega$. Alors $I = \\frac{220}{50} = 4{,}4\\text{ A}$.",
+        "2) $\\frac{1}{Z_1} = \\frac{\\overline{Z_1}}{|Z_1|^2} = \\frac{30 - 40i}{2\\,500} = 0{,}012 - 0{,}016\\,i$.",
+        "3) $\\frac{1}{Z} = (0{,}012 - 0{,}016\\,i) + 0{,}02 = 0{,}032 - 0{,}016\\,i$. Alors $Z = \\frac{\\overline{(0{,}032 - 0{,}016\\,i)}}{0{,}032^2 + 0{,}016^2} = \\frac{0{,}032 + 0{,}016\\,i}{0{,}00128} = 25 + 12{,}5\\,i$. L'impédance équivalente est $Z = 25 + 12{,}5\\,i\\ \\Omega$.",
+        "4) $\\tan\\varphi = \\frac{40}{30} = \\frac{4}{3}$ (avec $\\text{Re}(Z_1) > 0$), donc $\\varphi = \\arctan\\frac{4}{3} \\approx 53{,}1^\\circ$ : la tension est en avance d'environ $53^\\circ$ sur le courant."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

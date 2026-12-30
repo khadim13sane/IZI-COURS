@@ -295,6 +295,20 @@
         "3) Tangente horizontale : $y'(t) = 0$ et $x'(t) \\neq 0$, soit $t = \\frac{\\pi}{4}$, au point $\\left(\\frac{3\\sqrt{2}}{2}\\,;\\,2\\right) \\approx (2{,}1\\,;\\,2)$. Tangente verticale : $x'(t) = 0$ et $y'(t) \\neq 0$, soit $t = \\frac{\\pi}{2}$, au point $(3\\,;\\,0)$. En $t = 0$, $M(0) = O$ est un point de passage (point double de la courbe) avec la tangente de pente $\\frac{y'(0)}{x'(0)} = \\frac{4}{3}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Un coup franc des Lions de la Teranga",
+      "enonce": "Lors d'un coup franc, la position du ballon est modélisée, dans un repère orthonormé d'unité $1\\text{ m}$ (origine au point de tir, axe des abscisses le long du sol vers le but), par $\\begin{cases} x(t) = 20\\,t \\\\ y(t) = 7\\,t - 5\\,t^2 \\end{cases}$ où $t \\geq 0$ est le temps en secondes. Le but est à $25\\text{ m}$, la barre transversale à $2{,}44\\text{ m}$, et le mur adverse est à $9{,}15\\text{ m}$ avec une hauteur de $1{,}85\\text{ m}$.\n1) Déterminer une équation cartésienne de la trajectoire. De quelle courbe s'agit-il ?\n2) Calculer la hauteur maximale du ballon et l'instant où elle est atteinte.\n3) Le ballon passe-t-il au-dessus du mur ?\n4) Le ballon entre-t-il dans le but ? Justifier.\n5) Calculer la vitesse initiale du ballon.",
+      "corrige_etapes": [
+        "1) De $x = 20t$, on tire $t = \\frac{x}{20}$, donc $y = 7 \\times \\frac{x}{20} - 5\\,\\frac{x^2}{400} = 0{,}35\\,x - 0{,}0125\\,x^2$. La trajectoire est un arc de parabole.",
+        "2) $y'(t) = 7 - 10t$ s'annule en $t = 0{,}7\\text{ s}$ : $y(0{,}7) = 4{,}9 - 2{,}45 = 2{,}45\\text{ m}$. La hauteur maximale est $2{,}45\\text{ m}$, atteinte à $t = 0{,}7\\text{ s}$ (à $14\\text{ m}$ du point de tir).",
+        "3) Le ballon est à $x = 9{,}15$ pour $t = \\frac{9{,}15}{20} = 0{,}4575\\text{ s}$. Alors $y = 0{,}35 \\times 9{,}15 - 0{,}0125 \\times 9{,}15^2 \\approx 3{,}20 - 1{,}05 \\approx 2{,}16\\text{ m}$. Comme $2{,}16 > 1{,}85$, le ballon passe au-dessus du mur.",
+        "4) À $x = 25$ : $y = 0{,}35 \\times 25 - 0{,}0125 \\times 625 = 8{,}75 - 7{,}8125 = 0{,}9375\\text{ m}$. Cette hauteur est inférieure à $2{,}44\\text{ m}$ et positive : le ballon passe sous la barre, avant de toucher le sol, et entre dans le but (s'il n'est pas arrêté par le gardien).",
+        "5) $\\vec{v}(t) = (20\\,;\\,7 - 10t)$ donc $\\vec{v}(0) = (20\\,;\\,7)$ et $\\|\\vec{v}(0)\\| = \\sqrt{400 + 49} = \\sqrt{449} \\approx 21{,}2\\text{ m.s}^{-1}$, soit environ $76\\text{ km.h}^{-1}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

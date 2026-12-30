@@ -112518,6 +112518,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Sur $[1\\,;\\,5]$, $B$ est continue et strictement croissante, avec $B(1) = -17 < 0$ et $B(5) = 15 > 0$ : d'après le théorème des valeurs intermédiaires (corollaire de la bijection), l'équation $B(x) = 0$ a une unique solution $\\alpha$. Comme $B(4) = -64 + 144 - 60 - 10 = 10 > 0$ et $B(3) = -27 + 81 - 45 - 10 = -1 < 0$, on obtient $3 < \\alpha < 4$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Caisse en tôle d'un artisan de Thiès",
+        "enonce": "Un artisan de Thiès fabrique une caisse sans couvercle à partir d'une plaque de tôle carrée de $60\\text{ cm}$ de côté. Il découpe un carré de côté $x$ (en cm) dans chaque coin, puis replie les bords. Le volume de la caisse, en $\\text{cm}^3$, est $V(x) = x(60 - 2x)^2$ avec $0 < x < 30$.\n1) Montrer que $V'(x) = (60 - 2x)(60 - 6x)$ et étudier son signe.\n2) Dresser le tableau de variations de $V$ sur $[0\\,;\\,30]$.\n3) Pour quelle valeur de $x$ le volume est-il maximal ? Donner ce volume en litres ($1\\text{ L} = 1\\,000\\text{ cm}^3$).\n4) Montrer que l'équation $V(x) = 12\\,000$ admet exactement deux solutions sur $]0\\,;\\,30[$ et donner pour chacune un encadrement d'amplitude $1$.",
+        "corrige_etapes": [
+          "1) $V'(x) = (60 - 2x)^2 + x \\times 2 \\times (-2)(60 - 2x) = (60 - 2x)\\left[(60 - 2x) - 4x\\right] = (60 - 2x)(60 - 6x)$. Sur $]0\\,;\\,30[$, $60 - 2x > 0$ ; le signe de $V'$ est celui de $60 - 6x$ : positif sur $]0\\,;\\,10[$, nul en $10$, négatif sur $]10\\,;\\,30[$.",
+          "2) $V$ croît de $V(0) = 0$ à $V(10) = 10 \\times 40^2 = 16\\,000$, puis décroît jusqu'à $V(30) = 0$.",
+          "3) Le maximum est atteint pour $x = 10\\text{ cm}$ : la caisse mesure alors $40 \\times 40 \\times 10\\text{ cm}$ et son volume est $16\\,000\\text{ cm}^3 = 16\\text{ L}$.",
+          "4) Sur $[0\\,;\\,10]$, $V$ est continue et strictement croissante de $0$ à $16\\,000$ : comme $12\\,000 \\in [0\\,;\\,16\\,000]$, il existe une unique solution $\\alpha$ (théorème de la bijection). Sur $[10\\,;\\,30]$, $V$ est continue et strictement décroissante de $16\\,000$ à $0$ : il existe une unique solution $\\beta$. Il y a donc exactement deux solutions. On calcule $V(4) = 4 \\times 52^2 = 10\\,816 < 12\\,000 < V(5) = 5 \\times 50^2 = 12\\,500$, donc $4 < \\alpha < 5$ ; et $V(17) = 17 \\times 26^2 = 11\\,492 < 12\\,000 < V(16) = 16 \\times 28^2 = 12\\,544$, donc $16 < \\beta < 17$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -113730,6 +113743,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Condition d'existence : $x - 1 > 0$ et $x + 2 > 0$, soit $x > 1$. Alors $\\ln\\left[(x - 1)(x + 2)\\right] \\leq \\ln 4 \\iff (x - 1)(x + 2) \\leq 4$ ($\\ln$ est croissante) $\\iff x^2 + x - 6 \\leq 0 \\iff (x - 2)(x + 3) \\leq 0 \\iff -3 \\leq x \\leq 2$. Avec $x > 1$, l'ensemble des solutions est $]1\\,;\\,2]$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Le bruit des klaxons des taxis de Dakar",
+        "enonce": "Le niveau sonore, en décibels (dB), d'un son d'intensité $I$ (en $\\text{W.m}^{-2}$) est $L = 10\\,\\log\\left(\\frac{I}{I_0}\\right)$ où $I_0 = 10^{-12}\\text{ W.m}^{-2}$ et où $\\log$ est le logarithme décimal : $\\log x = \\frac{\\ln x}{\\ln 10}$.\n1) Le klaxon d'un taxi de Dakar produit un niveau de $85\\text{ dB}$ à un carrefour. Calculer son intensité $I$.\n2) Deux taxis identiques klaxonnent en même temps : les intensités s'additionnent. Montrer que le niveau sonore augmente de $10\\,\\log 2$ dB et donner la valeur arrondie au dixième de dB du niveau obtenu.\n3) Combien de klaxons identiques faut-il pour atteindre $100\\text{ dB}$ ?",
+        "corrige_etapes": [
+          "1) $85 = 10\\,\\log\\left(\\frac{I}{I_0}\\right) \\iff \\log\\left(\\frac{I}{I_0}\\right) = 8{,}5 \\iff \\frac{I}{I_0} = 10^{8{,}5}$, donc $I = 10^{8{,}5} \\times 10^{-12} = 10^{-3{,}5} \\approx 3{,}2 \\times 10^{-4}\\text{ W.m}^{-2}$.",
+          "2) Pour deux klaxons, l'intensité est $2I$ et $L' = 10\\,\\log\\left(\\frac{2I}{I_0}\\right) = 10\\,\\log 2 + 10\\,\\log\\left(\\frac{I}{I_0}\\right) = 85 + 10\\,\\log 2$. Comme $10\\,\\log 2 = \\frac{10\\ln 2}{\\ln 10} \\approx 3{,}0$, le niveau est d'environ $88{,}0\\text{ dB}$. Doubler l'intensité ajoute seulement $3\\text{ dB}$.",
+          "3) Avec $n$ klaxons, $L_n = 85 + 10\\,\\log n$. $L_n = 100 \\iff \\log n = 1{,}5 \\iff n = 10^{1{,}5} \\approx 31{,}6$. Il faut donc $32$ klaxons pour atteindre ou dépasser $100\\text{ dB}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -114340,6 +114365,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $T(t) = 40 \\iff e^{-kt} = \\frac{10}{60} = \\frac{1}{6} \\iff t = \\frac{\\ln 6}{k} = \\frac{10\\ln 6}{\\ln 2} \\approx 25{,}8$. Le thé atteint $40\\ °\\text{C}$ après environ $26$ minutes."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Adoption du paiement mobile dans un village",
+        "enonce": "Dans un village du Sénégal, on modélise la part des habitants qui utilisent le paiement mobile par $f(t) = \\frac{100}{1 + 9\\,e^{-0{,}5t}}$, en pourcentage, $t$ étant le temps en années depuis l'arrivée du service. Le modèle est fictif.\n1) Calculer $f(0)$ et $\\lim_{t \\to +\\infty} f(t)$. Interpréter.\n2) Montrer que $f'(t) = \\frac{450\\,e^{-0{,}5t}}{\\left(1 + 9\\,e^{-0{,}5t}\\right)^2}$ et en déduire le sens de variation de $f$.\n3) Au bout de combien de temps la moitié des habitants utilise-t-elle le service ?\n4) Au bout de combien d'années $90\\ \\%$ des habitants l'utilisent-ils ?",
+        "corrige_etapes": [
+          "1) $f(0) = \\frac{100}{1 + 9} = 10$ : au départ, $10\\ \\%$ des habitants l'utilisent. Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} f(t) = 100$ : la part tend vers $100\\ \\%$ sans jamais l'atteindre.",
+          "2) On dérive $f = \\frac{100}{u}$ avec $u(t) = 1 + 9\\,e^{-0{,}5t}$ et $u'(t) = -4{,}5\\,e^{-0{,}5t}$ : $f'(t) = -\\frac{100\\,u'(t)}{u(t)^2} = \\frac{450\\,e^{-0{,}5t}}{\\left(1 + 9\\,e^{-0{,}5t}\\right)^2}$. Cette quantité est strictement positive : $f$ est strictement croissante.",
+          "3) $f(t) = 50 \\iff 1 + 9\\,e^{-0{,}5t} = 2 \\iff e^{-0{,}5t} = \\frac{1}{9} \\iff t = 2\\ln 9 \\approx 4{,}4$ ans.",
+          "4) $f(t) = 90 \\iff 1 + 9\\,e^{-0{,}5t} = \\frac{10}{9} \\iff e^{-0{,}5t} = \\frac{1}{81} \\iff t = 2\\ln 81 \\approx 8{,}8$ ans. Comme $f$ est croissante, $90\\ \\%$ sont atteints après environ $8{,}8$ ans."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -114896,6 +114934,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) On pose $u(t) = t$ et $v'(t) = e^{-t/4}$, donc $u'(t) = 1$ et $v(t) = -4\\,e^{-t/4}$. Alors $I = \\left[-4t\\,e^{-t/4}\\right]_0^8 + 4\\int_0^8 e^{-t/4}\\,dt = -32\\,e^{-2} + 4\\left[-4\\,e^{-t/4}\\right]_0^8 = -32\\,e^{-2} - 16\\,e^{-2} + 16 = 16 - 48\\,e^{-2}$.",
           "2) Le volume est $V = \\int_0^8 d(t)\\,dt = 50\\,I = 800 - 2\\,400\\,e^{-2} \\approx 475\\text{ m}^3$.",
           "3) $d'(t) = 50\\,e^{-t/4}\\left(1 - \\frac{t}{4}\\right)$, qui s'annule en $t = 4$, positive avant et négative après : le débit est maximal à $t = 4\\text{ h}$ et vaut $d(4) = 200\\,e^{-1} \\approx 74\\text{ m}^3.\\text{h}^{-1}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Température moyenne à Dakar au cours d'une journée",
+        "enonce": "À Dakar, on modélise la température de l'air, en $°\\text{C}$, par $T(t) = 26 - 4\\cos\\left(\\frac{\\pi t}{12}\\right)$ où $t$ est l'heure de la journée ($0 \\leq t \\leq 24$, $t = 0$ à minuit). Ce modèle est fictif.\n1) Donner la température minimale et la température maximale, et les heures correspondantes.\n2) Calculer la valeur moyenne de $T$ sur $[0\\,;\\,24]$.\n3) Calculer la valeur moyenne de $T$ sur la journée de classe $[6\\,;\\,18]$. Donner la valeur exacte puis une valeur approchée au dixième.\n4) Pendant combien d'heures la température dépasse-t-elle $28\\ °\\text{C}$ ?",
+        "corrige_etapes": [
+          "1) Le cosinus varie entre $-1$ et $1$ : $T$ varie entre $22$ et $30$. Le minimum $22\\ °\\text{C}$ est atteint à $t = 0$ (minuit) et le maximum $30\\ °\\text{C}$ à $t = 12$ (midi).",
+          "2) $\\frac{1}{24}\\int_0^{24} T(t)\\,dt = \\frac{1}{24}\\left[26t - \\frac{48}{\\pi}\\sin\\left(\\frac{\\pi t}{12}\\right)\\right]_0^{24} = \\frac{1}{24}\\left(26 \\times 24 - 0\\right) = 26\\ °\\text{C}$.",
+          "3) $\\int_6^{18}\\cos\\left(\\frac{\\pi t}{12}\\right)dt = \\frac{12}{\\pi}\\left[\\sin\\left(\\frac{\\pi t}{12}\\right)\\right]_6^{18} = \\frac{12}{\\pi}\\left(\\sin\\frac{3\\pi}{2} - \\sin\\frac{\\pi}{2}\\right) = -\\frac{24}{\\pi}$. Donc $\\int_6^{18} T(t)\\,dt = 26 \\times 12 + 4 \\times \\frac{24}{\\pi} = 312 + \\frac{96}{\\pi}$ et la valeur moyenne est $\\frac{1}{12}\\left(312 + \\frac{96}{\\pi}\\right) = 26 + \\frac{8}{\\pi} \\approx 28{,}5\\ °\\text{C}$.",
+          "4) $T(t) \\geq 28 \\iff -4\\cos\\left(\\frac{\\pi t}{12}\\right) \\geq 2 \\iff \\cos\\left(\\frac{\\pi t}{12}\\right) \\leq -\\frac{1}{2} \\iff \\frac{\\pi t}{12} \\in \\left[\\frac{2\\pi}{3}\\,;\\,\\frac{4\\pi}{3}\\right] \\iff t \\in [8\\,;\\,16]$. La température dépasse $28\\ °\\text{C}$ de $8$ h à $16$ h, soit pendant $8$ heures."
         ],
         "necessite_schema": false
       }
@@ -116091,6 +116142,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) L'équation homogène $y' + 0{,}5\\,y = 0$ a pour solutions $y(t) = K\\,e^{-0{,}5t}$ ($K \\in \\mathbb{R}$). La constante $y = c$ est solution de $(E)$ si $0{,}5\\,c = 4$, soit $c = 8$.",
           "2) Les solutions de $(E)$ sont $y(t) = 8 + K\\,e^{-0{,}5t}$. La condition $y(0) = 2$ donne $8 + K = 2$, donc $K = -6$ et $y(t) = 8 - 6\\,e^{-0{,}5t}$.",
           "3) Comme $\\lim_{t \\to +\\infty} e^{-0{,}5t} = 0$, $\\lim_{t \\to +\\infty} y(t) = 8\\text{ mg.L}^{-1}$ : le bassin se stabilise à cette concentration. Ensuite $y(t) = 6 \\iff e^{-0{,}5t} = \\frac{1}{3} \\iff t = 2\\ln 3 \\approx 2{,}2\\text{ h}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Oscillations de la suspension d'un car rapide",
+        "enonce": "La caisse d'un car rapide oscille verticalement sur ses ressorts. Son écart $y(t)$ par rapport à la position d'équilibre, en mètres, $t$ secondes après un choc sur un nid-de-poule de Dakar, vérifie l'équation différentielle $(E) : y'' + 16\\,y = 0$. On néglige les frottements.\n1) Résoudre $(E)$ sur $\\mathbb{R}$.\n2) À $t = 0$, la caisse est enfoncée de $5\\text{ cm}$ et immobile : $y(0) = 0{,}05$ et $y'(0) = 0$. Déterminer $y(t)$.\n3) Donner la période et la fréquence des oscillations.\n4) Si, à $t = 0$, on a $y(0) = 0{,}05$ et $y'(0) = 0{,}2\\text{ m.s}^{-1}$, montrer que $y(t) = 0{,}05\\sqrt{2}\\,\\cos\\left(4t - \\frac{\\pi}{4}\\right)$. Quelle est alors l'amplitude ?",
+        "corrige_etapes": [
+          "1) L'équation caractéristique $r^2 + 16 = 0$ a pour racines $\\pm 4i$. Les solutions sont $y(t) = A\\cos(4t) + B\\sin(4t)$ avec $(A, B) \\in \\mathbb{R}^2$.",
+          "2) $y(0) = A = 0{,}05$. Comme $y'(t) = -4A\\sin(4t) + 4B\\cos(4t)$, $y'(0) = 4B = 0$ donc $B = 0$. Ainsi $y(t) = 0{,}05\\cos(4t)$.",
+          "3) La période est $T = \\frac{2\\pi}{4} = \\frac{\\pi}{2} \\approx 1{,}57\\text{ s}$ et la fréquence $f = \\frac{1}{T} = \\frac{2}{\\pi} \\approx 0{,}64\\text{ Hz}$.",
+          "4) $y(0) = A = 0{,}05$ et $y'(0) = 4B = 0{,}2$, donc $B = 0{,}05$ et $y(t) = 0{,}05\\left(\\cos 4t + \\sin 4t\\right)$. Or $\\cos 4t + \\sin 4t = \\sqrt{2}\\cos\\left(4t - \\frac{\\pi}{4}\\right)$ (car $\\cos\\frac{\\pi}{4} = \\sin\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$). D'où $y(t) = 0{,}05\\sqrt{2}\\cos\\left(4t - \\frac{\\pi}{4}\\right)$ et l'amplitude est $0{,}05\\sqrt{2} \\approx 0{,}071\\text{ m}$, soit $7{,}1\\text{ cm}$."
         ],
         "necessite_schema": false
       }
@@ -118390,6 +118454,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Le côté vaut $5$ unités, soit $500\\text{ m}$. L'aire est $500^2 = 250\\,000\\text{ m}^2 = 25\\text{ ha}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Impédance d'un circuit alimenté par le réseau de la Senelec",
+        "enonce": "En électricité, un dipôle est décrit par son impédance complexe $Z = R + iX$ ($R$ : résistance, $X$ : réactance, en ohms). Un atelier de Pikine, alimenté en $220\\text{ V}$ par le réseau de la Senelec, utilise un dipôle d'impédance $Z_1 = 30 + 40i$ monté en parallèle avec un dipôle de résistance pure $Z_2 = 50$.\n1) Calculer le module $|Z_1|$ puis l'intensité du courant dans $Z_1$, donnée par $I = \\frac{U}{|Z_1|}$.\n2) Calculer $\\frac{1}{Z_1}$ sous forme algébrique.\n3) L'impédance équivalente $Z$ de deux dipôles en parallèle vérifie $\\frac{1}{Z} = \\frac{1}{Z_1} + \\frac{1}{Z_2}$. Calculer $Z$ sous forme algébrique.\n4) Donner la valeur de $\\tan\\varphi$ pour $\\varphi = \\arg Z_1$ et une valeur approchée de $\\varphi$ en degrés.",
+        "corrige_etapes": [
+          "1) $|Z_1| = \\sqrt{30^2 + 40^2} = 50\\ \\Omega$. Alors $I = \\frac{220}{50} = 4{,}4\\text{ A}$.",
+          "2) $\\frac{1}{Z_1} = \\frac{\\overline{Z_1}}{|Z_1|^2} = \\frac{30 - 40i}{2\\,500} = 0{,}012 - 0{,}016\\,i$.",
+          "3) $\\frac{1}{Z} = (0{,}012 - 0{,}016\\,i) + 0{,}02 = 0{,}032 - 0{,}016\\,i$. Alors $Z = \\frac{\\overline{(0{,}032 - 0{,}016\\,i)}}{0{,}032^2 + 0{,}016^2} = \\frac{0{,}032 + 0{,}016\\,i}{0{,}00128} = 25 + 12{,}5\\,i$. L'impédance équivalente est $Z = 25 + 12{,}5\\,i\\ \\Omega$.",
+          "4) $\\tan\\varphi = \\frac{40}{30} = \\frac{4}{3}$ (avec $\\text{Re}(Z_1) > 0$), donc $\\varphi = \\arctan\\frac{4}{3} \\approx 53{,}1^\\circ$ : la tension est en avance d'environ $53^\\circ$ sur le courant."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -118950,6 +119027,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $z_0 = r\\,e^{i\\pi/2} = ri = 10i$. Pour tout $k$, $z_k = r\\,e^{i\\pi/2}\\,e^{2ik\\pi/5} = z_0\\,\\omega^k$.",
           "2) $z_k^5 = z_0^5\\,\\omega^{5k} = z_0^5 \\times \\left(e^{2i\\pi}\\right)^k = z_0^5 = r^5\\,i^5 = r^5\\,i$. Les nombres $\\omega^k$ sont les racines cinquièmes de l'unité, solutions de $z^5 - 1 = 0$ ; comme $z^5 - 1 = (z - 1)(1 + z + z^2 + z^3 + z^4)$ et $\\omega \\neq 1$, on a $1 + \\omega + \\omega^2 + \\omega^3 + \\omega^4 = 0$. Donc $\\sum_{k=0}^{4} z_k = z_0\\sum_{k=0}^{4}\\omega^k = 0$ : le centre $O$ est l'isobarycentre des sommets.",
           "3) $|z_{k+1} - z_k| = |z_k|\\,|\\omega - 1| = r\\left|e^{2i\\pi/5} - 1\\right| = r \\times 2\\sin\\frac{\\pi}{5} \\approx 10 \\times 2 \\times 0{,}588 \\approx 11{,}8\\text{ cm}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "La grande roue de la Foire internationale de Dakar",
+        "enonce": "Le plan complexe est rapporté à un repère orthonormé d'unité $1\\text{ m}$, l'axe réel étant le sol. Une grande roue de rayon $10\\text{ m}$ a son centre $\\Omega$ d'affixe $12i$. Elle fait un tour en $120\\text{ s}$ dans le sens trigonométrique. À $t = 0$, une nacelle est au point le plus bas.\n1) Montrer que l'affixe de la nacelle à l'instant $t$ (en s) est $z(t) = 12i + 10\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$.\n2) En déduire la hauteur $h(t)$ de la nacelle au-dessus du sol.\n3) Quelle est la hauteur maximale et à quel instant est-elle atteinte ?\n4) Pendant combien de secondes, au cours d'un tour, la nacelle est-elle à plus de $17\\text{ m}$ du sol ?\n5) Calculer la vitesse de la nacelle.",
+        "corrige_etapes": [
+          "1) La pulsation est $\\omega = \\frac{2\\pi}{120} = \\frac{\\pi}{60}\\text{ rad.s}^{-1}$. L'affixe de $\\Omega M$ est $10\\,e^{i\\theta(t)}$ avec $\\theta(t) = \\frac{\\pi t}{60} + \\theta_0$. À $t = 0$, la nacelle est sous le centre : $z(0) - 12i = -10i = 10\\,e^{-i\\pi/2}$, donc $\\theta_0 = -\\frac{\\pi}{2}$, ce qui donne $z(t) = 12i + 10\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$.",
+          "2) $h(t) = \\text{Im}\\,z(t) = 12 + 10\\sin\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right) = 12 - 10\\cos\\left(\\frac{\\pi t}{60}\\right)$. À $t = 0$, $h = 2\\text{ m}$.",
+          "3) $h$ est maximale quand $\\cos\\left(\\frac{\\pi t}{60}\\right) = -1$, soit $t = 60\\text{ s}$ : $h = 22\\text{ m}$.",
+          "4) $h(t) > 17 \\iff \\cos\\left(\\frac{\\pi t}{60}\\right) < -\\frac{1}{2} \\iff \\frac{\\pi t}{60} \\in \\left]\\frac{2\\pi}{3}\\,;\\,\\frac{4\\pi}{3}\\right[ \\iff t \\in\\, ]40\\,;\\,80[$. La nacelle est à plus de $17\\text{ m}$ pendant $40$ secondes.",
+          "5) $z'(t) = 10 \\times i\\,\\frac{\\pi}{60}\\,e^{i\\left(\\frac{\\pi t}{60} - \\frac{\\pi}{2}\\right)}$, donc $|z'(t)| = \\frac{10\\pi}{60} = \\frac{\\pi}{6} \\approx 0{,}52\\text{ m.s}^{-1}$, constante."
         ],
         "necessite_schema": false
       }
@@ -119525,6 +119616,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $s$ est de la forme $z' = az + b$ avec $a = 1 + i\\sqrt{3} \\neq 1$ : c'est une similitude directe de rapport $|a| = 2$ et d'angle $\\arg a = \\frac{\\pi}{3}$ (car $a = 2\\,e^{i\\pi/3}$).",
           "2) Le point invariant vérifie $\\omega = (1 + i\\sqrt{3})\\,\\omega + 2$, soit $-i\\sqrt{3}\\,\\omega = 2$, donc $\\omega = \\frac{2}{-i\\sqrt{3}} = \\frac{2i}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}\\,i$. Par soustraction, $z' - \\omega = (1 + i\\sqrt{3})(z - \\omega)$ : $s$ est la similitude de centre $\\Omega$, de rapport $2$ et d'angle $\\frac{\\pi}{3}$.",
           "3) $z_{A'} = (1 + i\\sqrt{3}) \\times 1 + 2 = 3 + i\\sqrt{3}$. Alors $\\Omega A' = 2\\,\\Omega A$ avec $\\Omega A = \\left|1 - \\frac{2i}{\\sqrt{3}}\\right| = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$, donc $\\Omega A' = 2\\sqrt{\\frac{7}{3}} \\approx 3{,}05$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Trois villages et un puits équidistant",
+        "enonce": "Le plan complexe, d'unité $1\\text{ km}$, représente une zone de la région de Kaolack. Deux villages $A$ et $B$ ont pour affixes $z_A = 0$ et $z_B = 6$. On veut creuser un puits au point $C$ tel que $ABC$ soit un triangle équilatéral direct, c'est-à-dire que $C$ est l'image de $B$ par la rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$.\n1) Déterminer l'affixe $z_C$ de $C$ sous forme algébrique.\n2) Calculer $AC$ et $BC$ et vérifier que $ABC$ est équilatéral.\n3) Soit $G$ le centre de gravité de $ABC$. Calculer son affixe et montrer que $GA = GB = GC$. Interpréter pour l'emplacement d'un château d'eau devant desservir les trois villages.",
+        "corrige_etapes": [
+          "1) La rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$ s'écrit $z' - z_A = e^{i\\pi/3}(z - z_A)$. Donc $z_C = e^{i\\pi/3} \\times 6 = 6\\left(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right) = 3 + 3\\sqrt{3}\\,i$.",
+          "2) $AC = |z_C| = \\sqrt{9 + 27} = 6$. $z_C - z_B = -3 + 3\\sqrt{3}\\,i$ donc $BC = \\sqrt{9 + 27} = 6$. Comme $AB = 6$, les trois côtés sont égaux : $ABC$ est équilatéral de côté $6\\text{ km}$.",
+          "3) $z_G = \\frac{z_A + z_B + z_C}{3} = \\frac{9 + 3\\sqrt{3}\\,i}{3} = 3 + \\sqrt{3}\\,i$. Alors $GA = |3 + \\sqrt{3}\\,i| = \\sqrt{12} = 2\\sqrt{3}$, $GB = |-3 + \\sqrt{3}\\,i| = \\sqrt{12}$ et $z_C - z_G = 2\\sqrt{3}\\,i$ donc $GC = 2\\sqrt{3}$. Le point $G$ est à $2\\sqrt{3} \\approx 3{,}5\\text{ km}$ de chaque village : c'est le centre du cercle circonscrit, donc le meilleur emplacement pour un château d'eau qui doit desservir les trois villages à égale distance."
         ],
         "necessite_schema": false
       }
@@ -121116,6 +121219,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Le vecteur $\\vec{n}(3\\,;\\,4\\,;\\,-6)$, colinéaire à $(-12\\,;\\,-16\\,;\\,24)$, est normal au plan ; comme $A$ est l'origine, $(ABC) : 3x + 4y - 6z = 0$. On vérifie $B : 12 - 12 = 0$ et $C : 24 - 24 = 0$. Alors $d(D, (ABC)) = \\frac{|15 + 20 - 30|}{\\sqrt{9 + 16 + 36}} = \\frac{5}{\\sqrt{61}} \\approx 0{,}64$, soit environ $64\\text{ m}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un drone au-dessus du toit d'un bâtiment de l'université",
+        "enonce": "L'espace est muni d'un repère orthonormé $(O\\,;\\,\\vec{i}, \\vec{j}, \\vec{k})$ d'unité $1\\text{ m}$. Le toit plan d'un bâtiment de l'université Cheikh Anta Diop de Dakar passe par les points $A(6\\,;\\,0\\,;\\,0)$, $B(0\\,;\\,3\\,;\\,0)$ et $C(0\\,;\\,0\\,;\\,3)$. Un drone de prise de vues est au point $D(3\\,;\\,2\\,;\\,4)$.\n1) Calculer les coordonnées de $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$, puis le produit vectoriel $\\overrightarrow{AB} \\wedge \\overrightarrow{AC}$. En déduire un vecteur normal au plan $(ABC)$.\n2) Montrer que le plan $(ABC)$ a pour équation $x + 2y + 2z - 6 = 0$.\n3) Calculer la distance du drone au plan du toit.\n4) Le drone descend verticalement le long de la droite passant par $D$ et dirigée par un vecteur normal au toit. Donner une représentation paramétrique de cette droite et les coordonnées du point $H$ où elle coupe le toit.",
+        "corrige_etapes": [
+          "1) $\\overrightarrow{AB}(-6\\,;\\,3\\,;\\,0)$ et $\\overrightarrow{AC}(-6\\,;\\,0\\,;\\,3)$. $\\overrightarrow{AB} \\wedge \\overrightarrow{AC} = (3 \\times 3 - 0 \\times 0\\,;\\ 0 \\times (-6) - (-6) \\times 3\\,;\\ (-6) \\times 0 - 3 \\times (-6)) = (9\\,;\\,18\\,;\\,18)$. Le vecteur $\\vec{n}(1\\,;\\,2\\,;\\,2)$, colinéaire à ce produit, est normal au plan $(ABC)$.",
+          "2) Le plan a une équation $x + 2y + 2z + d = 0$. Avec $A(6\\,;\\,0\\,;\\,0)$ : $6 + d = 0$ donc $d = -6$. On vérifie : $B$ donne $0 + 6 + 0 - 6 = 0$ et $C$ donne $0 + 0 + 6 - 6 = 0$. L'équation est $x + 2y + 2z - 6 = 0$.",
+          "3) $d(D, (ABC)) = \\frac{|3 + 2 \\times 2 + 2 \\times 4 - 6|}{\\sqrt{1^2 + 2^2 + 2^2}} = \\frac{9}{3} = 3\\text{ m}$.",
+          "4) La droite est $\\begin{cases} x = 3 + t \\\\ y = 2 + 2t \\\\ z = 4 + 2t \\end{cases}$, $t \\in \\mathbb{R}$. En remplaçant dans l'équation du plan : $(3 + t) + 2(2 + 2t) + 2(4 + 2t) - 6 = 9 + 9t = 0$, soit $t = -1$ et $H(2\\,;\\,0\\,;\\,2)$. On retrouve $DH = |t| \\times \\|\\vec{n}\\| = 3\\text{ m}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -122182,6 +122298,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Tangente horizontale : $y'(t) = 0$ et $x'(t) \\neq 0$, soit $t = \\frac{\\pi}{4}$, au point $\\left(\\frac{3\\sqrt{2}}{2}\\,;\\,2\\right) \\approx (2{,}1\\,;\\,2)$. Tangente verticale : $x'(t) = 0$ et $y'(t) \\neq 0$, soit $t = \\frac{\\pi}{2}$, au point $(3\\,;\\,0)$. En $t = 0$, $M(0) = O$ est un point de passage (point double de la courbe) avec la tangente de pente $\\frac{y'(0)}{x'(0)} = \\frac{4}{3}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Un coup franc des Lions de la Teranga",
+        "enonce": "Lors d'un coup franc, la position du ballon est modélisée, dans un repère orthonormé d'unité $1\\text{ m}$ (origine au point de tir, axe des abscisses le long du sol vers le but), par $\\begin{cases} x(t) = 20\\,t \\\\ y(t) = 7\\,t - 5\\,t^2 \\end{cases}$ où $t \\geq 0$ est le temps en secondes. Le but est à $25\\text{ m}$, la barre transversale à $2{,}44\\text{ m}$, et le mur adverse est à $9{,}15\\text{ m}$ avec une hauteur de $1{,}85\\text{ m}$.\n1) Déterminer une équation cartésienne de la trajectoire. De quelle courbe s'agit-il ?\n2) Calculer la hauteur maximale du ballon et l'instant où elle est atteinte.\n3) Le ballon passe-t-il au-dessus du mur ?\n4) Le ballon entre-t-il dans le but ? Justifier.\n5) Calculer la vitesse initiale du ballon.",
+        "corrige_etapes": [
+          "1) De $x = 20t$, on tire $t = \\frac{x}{20}$, donc $y = 7 \\times \\frac{x}{20} - 5\\,\\frac{x^2}{400} = 0{,}35\\,x - 0{,}0125\\,x^2$. La trajectoire est un arc de parabole.",
+          "2) $y'(t) = 7 - 10t$ s'annule en $t = 0{,}7\\text{ s}$ : $y(0{,}7) = 4{,}9 - 2{,}45 = 2{,}45\\text{ m}$. La hauteur maximale est $2{,}45\\text{ m}$, atteinte à $t = 0{,}7\\text{ s}$ (à $14\\text{ m}$ du point de tir).",
+          "3) Le ballon est à $x = 9{,}15$ pour $t = \\frac{9{,}15}{20} = 0{,}4575\\text{ s}$. Alors $y = 0{,}35 \\times 9{,}15 - 0{,}0125 \\times 9{,}15^2 \\approx 3{,}20 - 1{,}05 \\approx 2{,}16\\text{ m}$. Comme $2{,}16 > 1{,}85$, le ballon passe au-dessus du mur.",
+          "4) À $x = 25$ : $y = 0{,}35 \\times 25 - 0{,}0125 \\times 625 = 8{,}75 - 7{,}8125 = 0{,}9375\\text{ m}$. Cette hauteur est inférieure à $2{,}44\\text{ m}$ et positive : le ballon passe sous la barre, avant de toucher le sol, et entre dans le but (s'il n'est pas arrêté par le gardien).",
+          "5) $\\vec{v}(t) = (20\\,;\\,7 - 10t)$ donc $\\vec{v}(0) = (20\\,;\\,7)$ et $\\|\\vec{v}(0)\\| = \\sqrt{400 + 49} = \\sqrt{449} \\approx 21{,}2\\text{ m.s}^{-1}$, soit environ $76\\text{ km.h}^{-1}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -122710,6 +122840,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Le bord de l'antenne est le point $(0{,}6\\,;\\,0{,}15)$ (demi-ouverture $0{,}6\\text{ m}$, profondeur $0{,}15\\text{ m}$). Donc $0{,}6^2 = 4p \\times 0{,}15$, soit $0{,}36 = 0{,}6\\,p$ et $p = 0{,}6$. La parabole a pour équation $x^2 = 2{,}4\\,y$.",
           "2) Pour $x^2 = 4py$, le foyer est $F(0\\,;\\,p) = F(0\\,;\\,0{,}6)$ et la directrice a pour équation $y = -p$, soit $y = -0{,}6$. L'excentricité vaut $e = 1$.",
           "3) Le récepteur doit être placé au foyer $F$, à $0{,}60\\text{ m}$ du sommet (le fond) de l'antenne, mesuré le long de l'axe. Toute onde arrivant parallèlement à l'axe se réfléchit sur la parabole en passant par le foyer : c'est la propriété focale de la parabole."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un massif elliptique tracé à la corde",
+        "enonce": "Un jardinier d'un parc de Dakar trace un massif de fleurs en forme d'ellipse. Il plante deux piquets $F$ et $F'$ distants de $80\\text{ m}$, attache une corde de longueur $100\\text{ m}$ à chaque piquet, puis tend la corde avec un bâton $M$ qu'il fait glisser autour : $MF + MF' = 100$. Dans un repère orthonormé d'unité $1\\text{ m}$, d'origine le milieu de $[FF']$, on a $F(40\\,;\\,0)$ et $F'(-40\\,;\\,0)$.\n1) Identifier les paramètres $a$, $c$ puis calculer $b = \\sqrt{a^2 - c^2}$. Écrire l'équation réduite de l'ellipse.\n2) Calculer l'excentricité $e = \\frac{c}{a}$.\n3) Vérifier que le point $P(30\\,;\\,24)$ est sur l'ellipse, en calculant $PF + PF'$.\n4) Calculer l'aire du massif sachant que l'aire d'une ellipse est $\\pi a b$.",
+        "corrige_etapes": [
+          "1) La somme constante $MF + MF' = 2a$ donne $a = 50$ ; $FF' = 2c = 80$ donne $c = 40$. Alors $b = \\sqrt{50^2 - 40^2} = \\sqrt{900} = 30$. L'équation réduite est $\\frac{x^2}{2\\,500} + \\frac{y^2}{900} = 1$.",
+          "2) $e = \\frac{c}{a} = \\frac{40}{50} = 0{,}8$. Comme $e$ est proche de $1$, l'ellipse est assez allongée.",
+          "3) $PF = \\sqrt{(30 - 40)^2 + 24^2} = \\sqrt{100 + 576} = 26$ et $PF' = \\sqrt{(30 + 40)^2 + 24^2} = \\sqrt{4\\,900 + 576} = 74$. La somme vaut $100$ : $P$ est sur l'ellipse. Vérification avec l'équation : $\\frac{900}{2\\,500} + \\frac{576}{900} = 0{,}36 + 0{,}64 = 1$.",
+          "4) L'aire est $\\pi \\times 50 \\times 30 = 1\\,500\\,\\pi \\approx 4\\,712\\text{ m}^2$, soit environ $0{,}47\\text{ ha}$."
         ],
         "necessite_schema": false
       }
