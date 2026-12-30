@@ -1,0 +1,488 @@
+{
+  "id": "4eme-hist-22-naissance-etats-unis",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 22,
+  "titre_chapitre": "L’Amérique du Nord : naissance des États-Unis",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes de la révolte des treize colonies.",
+    "Retenir les dates clés : 4 juillet 1776, Yorktown 1781, Constitution de 1787.",
+    "Décrire l’organisation fédérale des États-Unis.",
+    "Montrer les limites : esclavage et Amérindiens."
+  ],
+  "prerequis": [
+    "Les Lumières (chapitre 20).",
+    "L’esclavage dans les colonies (chapitres 4 à 6).",
+    "Situer l’Atlantique et la côte est de l’Amérique du Nord."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays contrôle les treize colonies avant 1776 ?",
+      "options": [
+        "La Grande-Bretagne",
+        "L’Espagne",
+        "La France seulement",
+        "Le Portugal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les colonies sont britanniques."
+    },
+    {
+      "question": "Que signifie « Constitution » ?",
+      "options": [
+        "L’ensemble des règles fondamentales d’un État",
+        "Un type de navire",
+        "Une monnaie",
+        "Un impôt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle organise le pouvoir et garantit les droits."
+    },
+    {
+      "question": "Qui est le premier président des États-Unis ?",
+      "options": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Washington, élu en 1789."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La révolte des treize colonies",
+      "introduction": [
+        "Au XVIIIe siècle, la Grande-Bretagne possède treize colonies prospères sur la côte atlantique de l’Amérique du Nord. En quelques années, leurs habitants passent de la loyauté à la rébellion."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Pourquoi la rupture ?",
+          "contenu": [
+            "Les **treize colonies**, de la Nouvelle-Angleterre à la Géorgie, comptent environ **2,5 millions d’habitants** vers 1775. Elles vivent d’agriculture (tabac, riz, blé), de commerce maritime et de pêche. Après la **guerre de Sept Ans** (1756-1763), que la Grande-Bretagne gagne contre la France, le gouvernement de Londres est endetté. Il décide de faire payer une partie de la dette aux colons, par de nouvelles **taxes** : le *Stamp Act* (1765, taxe sur le papier timbré), puis des droits sur le thé, le verre ou le papier.",
+            "Les colons refusent : ils ne sont **pas représentés** au Parlement de Londres, donc, selon eux, on ne peut pas leur imposer d’impôt. Leur slogan est : « **Pas de taxation sans représentation** ». En **décembre 1773**, des Bostoniens jettent à la mer des caisses de thé de la Compagnie des Indes : c’est la **Boston Tea Party**. Londres réplique par des lois répressives, appelées « Actes intolérables » (1774). Les colonies réunissent un **Congrès continental** pour organiser la résistance."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La guerre d’indépendance",
+          "contenu": [
+            "Les premiers combats éclatent en **avril 1775** (Lexington et Concord). Le Congrès nomme **George Washington** commandant de l’armée continentale. Le **4 juillet 1776**, à Philadelphie, il adopte la **Déclaration d’indépendance**, rédigée surtout par **Thomas Jefferson**. Elle affirme : « Tous les hommes sont créés égaux » et qu’ils ont des droits inaliénables, comme la vie, la liberté et la recherche du bonheur. Elle s’inspire de John Locke et des Lumières.",
+            "La guerre dure huit ans. Après la victoire américaine de **Saratoga** (1777), la **France**, l’Espagne et les Pays-Bas s’allient aux insurgés. Des volontaires français, comme **La Fayette**, combattent à leurs côtés, et la flotte française joue un rôle décisif. En **1781**, à **Yorktown**, l’armée britannique de Cornwallis capitule. Le **traité de Paris** (**1783**) reconnaît l’indépendance des États-Unis. Pour la première fois, des colonies européennes d’Amérique deviennent un État indépendant."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la Déclaration d’indépendance (1776, proclamation) et la Constitution (1787, organisation du pouvoir). Ne dites pas que les Américains ont gagné seuls : l’aide de la France a été décisive. Enfin, n’oubliez pas que le slogan « Tous les hommes sont créés égaux » ne s’applique alors ni aux esclaves, ni aux Amérindiens, ni aux femmes.",
+          "tableau": {
+            "titre": "Dates clés de l’indépendance américaine",
+            "headers": [
+              "Date",
+              "Événement",
+              "Importance"
+            ],
+            "rows": [
+              [
+                "1765",
+                "Stamp Act",
+                "Début de la contestation des taxes"
+              ],
+              [
+                "Décembre 1773",
+                "Boston Tea Party",
+                "Protestation contre le monopole du thé"
+              ],
+              [
+                "4 juillet 1776",
+                "Déclaration d’indépendance",
+                "Naissance des États-Unis"
+              ],
+              [
+                "1781",
+                "Victoire de Yorktown",
+                "Défaite décisive des Britanniques"
+              ],
+              [
+                "1783",
+                "Traité de Paris",
+                "Reconnaissance de l’indépendance"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-22-naissance"
+      ]
+    },
+    {
+      "titre": "La Constitution de 1787",
+      "introduction": [
+        "Après l’indépendance, les États doivent s’organiser. En 1787, une convention réunie à Philadelphie rédige la Constitution qui, avec quelques amendements, est toujours en vigueur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un État fédéral",
+          "contenu": [
+            "La **Constitution de 1787** crée un **État fédéral** : chaque État garde une large autonomie (justice, éducation, police), mais un gouvernement central (le gouvernement fédéral) s’occupe de la défense, de la monnaie, du commerce extérieur et de la diplomatie. Elle applique la **séparation des pouvoirs** de Montesquieu : le **pouvoir exécutif** est confié à un **Président**, élu pour quatre ans ; le **pouvoir législatif** à un **Congrès** de deux chambres (le **Sénat** et la **Chambre des représentants**) ; le **pouvoir judiciaire** à une **Cour suprême**.",
+            "Chacun des pouvoirs contrôle les autres : le Président peut refuser une loi, le Congrès peut le destituer, la Cour suprême vérifie que les lois respectent la Constitution. C’est le système des **contre-pouvoirs** (*checks and balances*). En 1789, **George Washington** est élu premier Président, et en 1791 dix amendements, la **Déclaration des droits** (*Bill of Rights*), garantissent la liberté d’expression, de religion et de réunion."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des limites importantes",
+          "contenu": [
+            "Les idéaux de liberté et d’égalité sont limités. Les **esclaves**, qui sont environ 700 000 vers 1790, restent privés de liberté, surtout dans le Sud. La Constitution les compte même, dans le compromis des **trois cinquièmes**, comme les trois cinquièmes d’une personne pour déterminer la représentation des États. Beaucoup de pères fondateurs, dont Washington et Jefferson, possèdent eux-mêmes des esclaves. Les **femmes** et les hommes sans propriété ne votent pas dans la plupart des États. Les **Amérindiens** ne sont pas citoyens.",
+            "La Louisiane, au sud, est un exemple lié à l’histoire du Sénégal : au XVIIIe siècle, un grand nombre d’esclaves envoyés en Louisiane viennent de **Sénégambie**, embarqués à Saint-Louis ou à Gorée. Leur culture, leur cuisine et leur musique ont profondément marqué cette région. L’histoire des États-Unis est donc liée à celle de l’Afrique de l’Ouest."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le temps de la guerre",
+              "enonce": "Les premiers combats ont lieu en 1775 et la guerre se termine par le traité de Paris en 1783. Combien d’années dure-t-elle ?",
+              "etapes": [
+                "$1783 - 1775 = 8$."
+              ],
+              "conclusion": "La guerre d’indépendance dure huit ans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Expansion et contradictions",
+      "introduction": [
+        "Au XIXe siècle, les États-Unis grandissent vite, mais les contradictions de leur fondation éclatent dans une grande guerre civile."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La conquête de l’Ouest",
+          "contenu": [
+            "Le territoire s’étend vers l’ouest. En **1803**, Napoléon vend la **Louisiane** aux États-Unis, ce qui double la superficie du pays. Des colons, les « pionniers », avancent vers l’ouest avec leurs chariots. Ils prennent les terres des Amérindiens (Cherokees, Sioux, Comanches). Les Cherokees sont expulsés de Géorgie en 1838-1839 : c’est la « **Piste des larmes** », où plusieurs milliers de personnes meurent. Les guerres indiennes durent jusqu’à la fin du siècle, et les survivants sont enfermés dans des **réserves**.",
+            "L’expansion est aussi économique : routes, canaux, chemins de fer, ruée vers l’or de Californie en 1848. Des millions d’immigrants arrivent d’Europe pour travailler. Cette croissance fait des États-Unis une grande puissance agricole et industrielle."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "L’esclavage et la guerre de Sécession",
+          "contenu": [
+            "Au Nord, l’industrie se développe et l’esclavage recule. Au Sud, l’économie repose sur les **plantations de coton** et sur quatre millions d’esclaves vers 1860. Les États du Nord et du Sud s’opposent sur l’extension de l’esclavage aux nouveaux territoires. En 1860, **Abraham Lincoln**, opposé à l’extension de l’esclavage, est élu Président. Onze États du Sud quittent l’Union : c’est la **guerre de Sécession** (1861-1865), qui fait plus de 600 000 morts.",
+            "Le Nord l’emporte. Lincoln proclame l’**émancipation** des esclaves en 1863, et le **13e amendement** abolit l’esclavage en **1865**. Mais les Noirs américains subissent ensuite la **ségrégation** et la discrimination pendant près d’un siècle, jusqu’aux lois sur les droits civiques des années 1960, conquises grâce à Martin Luther King et à de nombreux militants."
+          ],
+          "methode": {
+            "titre": "Comparer deux révolutions",
+            "etapes": [
+              "Choisir les critères : causes, acteurs, idées, résultats.",
+              "Remplir un tableau pour les États-Unis (1776) et la France (1789).",
+              "Relever ressemblances (Lumières, droits) et différences (monarchie renversée ou non).",
+              "Conclure sur l’influence réciproque des deux révolutions."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates à retenir",
+      "enonce": "Associez : Déclaration d’indépendance ; victoire de Yorktown ; traité de Paris ; Constitution fédérale.",
+      "corrige_etapes": [
+        "Déclaration d’indépendance : 4 juillet 1776 ; victoire de Yorktown : 1781.",
+        "Traité de Paris reconnaissant l’indépendance : 1783.",
+        "Constitution fédérale : 1787 ; premier Président George Washington : 1789."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : colonie, taxation, fédéral, amendement.",
+      "corrige_etapes": [
+        "Une colonie est un territoire dominé et administré par un autre pays.",
+        "La taxation est l’imposition d’une taxe ; un État fédéral répartit les pouvoirs entre un gouvernement central et des États autonomes.",
+        "Un amendement est une modification ou un ajout à la Constitution, comme le Bill of Rights de 1791."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent la Déclaration d’indépendance (1776) de l’abolition de l’esclavage par le 13e amendement (1865) ?",
+      "corrige_etapes": [
+        "On soustrait : $1865 - 1776 = 89$ ans.",
+        "Presque un siècle sépare la proclamation de l’égalité de l’abolition de l’esclavage.",
+        "Cet écart montre la contradiction entre les principes et la réalité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la révolte",
+      "enonce": "Expliquez pourquoi les treize colonies se révoltent contre la Grande-Bretagne.",
+      "corrige_etapes": [
+        "Après la guerre de Sept Ans, Londres, endettée, impose de nouvelles taxes aux colons.",
+        "Les colons, qui n’ont pas de représentants au Parlement, refusent : « pas de taxation sans représentation ».",
+        "La répression britannique après la Boston Tea Party mène à la guerre et à l’indépendance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La séparation des pouvoirs américaine",
+      "enonce": "Décrivez l’organisation des pouvoirs dans la Constitution de 1787 et son inspiration.",
+      "corrige_etapes": [
+        "Le pouvoir exécutif est au Président, le législatif au Congrès, le judiciaire à la Cour suprême.",
+        "Chaque pouvoir contrôle les autres, selon la logique des contre-pouvoirs.",
+        "Cette organisation s’inspire de Montesquieu et de ses idées sur la séparation des pouvoirs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La naissance des États-Unis",
+      "enonce": "Sujet : montrez comment naissent les États-Unis et quelles contradictions marquent leur fondation.",
+      "corrige_etapes": [
+        "Introduction : les treize colonies britanniques se révoltent à partir de 1765 contre des taxes décidées sans représentation.",
+        "Première partie : Boston Tea Party (1773), Déclaration d’indépendance (4 juillet 1776), guerre avec l’aide de la France, Yorktown (1781), traité de Paris (1783).",
+        "Deuxième partie : Constitution de 1787, État fédéral, séparation des pouvoirs, Washington Président en 1789 ; mais esclavage maintenu, Amérindiens chassés (Piste des larmes), guerre de Sécession (1861-1865) et abolition en 1865.",
+        "Conclusion : modèle de démocratie inspiré des Lumières, qui n’applique pas l’égalité à tous ; la Louisiane et la traite sénégambienne rappellent le lien avec l’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année est proclamée l’indépendance des États-Unis ?",
+      "options": [
+        "1776",
+        "1789",
+        "1787",
+        "1865"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 4 juillet 1776."
+    },
+    {
+      "question": "Qui rédige surtout la Déclaration d’indépendance ?",
+      "options": [
+        "Thomas Jefferson",
+        "George Washington",
+        "Abraham Lincoln",
+        "La Fayette"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thomas Jefferson."
+    },
+    {
+      "question": "Quel slogan oppose les colons à Londres ?",
+      "options": [
+        "Pas de taxation sans représentation",
+        "Liberté, égalité, fraternité",
+        "Dieu et mon droit",
+        "Vive le roi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Contre les taxes votées sans eux."
+    },
+    {
+      "question": "Quelle bataille de 1781 décide de la guerre ?",
+      "options": [
+        "Yorktown",
+        "Waterloo",
+        "Verdun",
+        "Tondibi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yorktown."
+    },
+    {
+      "question": "Quel Français s’illustre aux côtés des insurgés ?",
+      "options": [
+        "La Fayette",
+        "Faidherbe",
+        "Robespierre",
+        "Napoléon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le marquis de La Fayette."
+    },
+    {
+      "question": "Quelle date adopte la Constitution fédérale ?",
+      "options": [
+        "1787",
+        "1776",
+        "1861",
+        "1963"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1787, à Philadelphie."
+    },
+    {
+      "question": "Combien de pouvoirs séparés la Constitution compte-t-elle ?",
+      "options": [
+        "Trois",
+        "Deux",
+        "Cinq",
+        "Un"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exécutif, législatif, judiciaire."
+    },
+    {
+      "question": "Qui est le premier Président ?",
+      "options": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "Benjamin Franklin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Élu en 1789."
+    },
+    {
+      "question": "Qu’achètent les États-Unis à Napoléon en 1803 ?",
+      "options": [
+        "La Louisiane",
+        "La Floride",
+        "Le Mexique",
+        "Haïti"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Louisiane, doublant leur territoire."
+    },
+    {
+      "question": "Que désigne la « Piste des larmes » ?",
+      "options": [
+        "L’expulsion des Cherokees",
+        "Un chemin de fer",
+        "Une bataille de 1781",
+        "Une fête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expulsion de Géorgie en 1838-1839."
+    },
+    {
+      "question": "Quel amendement abolit l’esclavage en 1865 ?",
+      "options": [
+        "Le 13e amendement",
+        "Le 1er amendement",
+        "Le 5e amendement",
+        "Le 21e amendement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 13e amendement."
+    }
+  ],
+  "fiche_memo": [
+    "Causes : dette britannique, taxes sans représentation, Boston Tea Party (1773).",
+    "4 juillet 1776 : Déclaration d’indépendance (Jefferson).",
+    "Aide française, Yorktown (1781), traité de Paris (1783).",
+    "Constitution de 1787 : État fédéral, trois pouvoirs, Président Washington en 1789.",
+    "Limites : esclavage (700 000 vers 1790), Amérindiens, femmes sans droit de vote.",
+    "1803 Louisiane ; 1861-1865 guerre de Sécession ; 1865 abolition de l’esclavage."
+  ],
+  "lexique": [
+    {
+      "terme": "Colonie",
+      "definition": "Territoire dominé et administré par un autre pays."
+    },
+    {
+      "terme": "Déclaration d’indépendance",
+      "definition": "Texte du 4 juillet 1776 proclamant la naissance des États-Unis."
+    },
+    {
+      "terme": "Constitution",
+      "definition": "Ensemble des règles fondamentales qui organisent l’État."
+    },
+    {
+      "terme": "État fédéral",
+      "definition": "État où le pouvoir est partagé entre un gouvernement central et des États."
+    },
+    {
+      "terme": "Amendement",
+      "definition": "Modification ou ajout à la Constitution."
+    },
+    {
+      "terme": "Guerre de Sécession",
+      "definition": "Guerre civile américaine entre le Nord et le Sud (1861-1865)."
+    },
+    {
+      "terme": "Ségrégation",
+      "definition": "Séparation légale des groupes selon l’origine ou la couleur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il le 4 juillet 1776 ?",
+      "back": "Déclaration d’indépendance des États-Unis."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1781 ?",
+      "back": "Victoire de Yorktown."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand est adoptée la Constitution ?",
+      "back": "En 1787."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Premier Président ?",
+      "back": "George Washington (1789)."
+    },
+    {
+      "tag": "Notion",
+      "front": "Que signifie fédéral ?",
+      "back": "Pouvoir partagé entre l’État central et les États."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux révolutions ?",
+      "back": "Critères, tableau, ressemblances et différences, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Expliquer pourquoi les treize colonies britanniques d’Amérique du Nord se révoltent, comprendre la Déclaration d’indépendance de 1776 et la Constitution de 1787, et montrer les contradictions du nouvel État sur l’esclavage et les Amérindiens.",
+  "schemas": [
+    {
+      "id": "4e-hist-22-naissance",
+      "titre": "La naissance des États-Unis",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la naissance des États-Unis : treize colonies britanniques, taxes sans représentation, indépendance du 4 juillet 1776, victoire de Yorktown, Constitution de 1787 et séparation des pouvoirs, limites : esclavage et Amérindiens\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De treize colonies aux États-Unis</text>\n  <line x1=\"30\" y1=\"85\" x2=\"690\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"85\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"190\" cy=\"85\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"310\" cy=\"85\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"430\" cy=\"85\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"550\" cy=\"85\" r=\"7\" fill=\"#10B981\"/><circle cx=\"650\" cy=\"85\" r=\"7\" fill=\"#10B981\"/>\n  <text x=\"70\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1765</text><text x=\"70\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Stamp Act</text><text x=\"70\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(taxes)</text>\n  <text x=\"190\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1773</text><text x=\"190\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Boston</text><text x=\"190\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tea Party</text>\n  <text x=\"310\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4 juillet 1776</text><text x=\"310\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Déclaration</text><text x=\"310\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’indépendance</text>\n  <text x=\"430\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1781</text><text x=\"430\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Victoire de</text><text x=\"430\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yorktown</text>\n  <text x=\"550\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1783</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité</text><text x=\"550\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Paris</text>\n  <text x=\"650\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1787</text><text x=\"650\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constitution</text><text x=\"650\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fédérale</text>\n  <rect x=\"20\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir exécutif</text><text x=\"127\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Président</text><text x=\"127\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">George Washington</text><text x=\"127\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">élu en 1789</text>\n  <rect x=\"252\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir législatif</text><text x=\"360\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Congrès</text><text x=\"360\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénat et Chambre</text><text x=\"360\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">des représentants</text>\n  <rect x=\"485\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir judiciaire</text><text x=\"592\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cour suprême</text><text x=\"592\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Contrôle de la</text><text x=\"592\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constitution</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Limites : esclavage maintenu au Sud, Amérindiens chassés de leurs terres</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Montesquieu inspire la séparation des pouvoirs de la Constitution de 1787</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "1765-1773 : taxes britanniques, Stamp Act, Boston Tea Party."
+        },
+        {
+          "num": 2,
+          "label": "1776 : Déclaration d’indépendance ; 1781 : Yorktown ; 1783 : traité de Paris."
+        },
+        {
+          "num": 3,
+          "label": "1787 : Constitution fédérale, trois pouvoirs ; limites : esclavage et Amérindiens."
+        }
+      ]
+    }
+  ]
+}

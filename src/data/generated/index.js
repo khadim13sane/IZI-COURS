@@ -77755,6 +77755,5847 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-hist-13-expose-institutions-senegambie",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Exposé sur l’unité et la diversité des institutions sociales, politiques et économiques (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer les grands types d’organisation politique de la Sénégambie.",
+      "Identifier les traits sociaux et économiques communs.",
+      "Construire un plan d’exposé en deux parties avec carte et tableau.",
+      "Présenter un exposé oral clair et argumenté."
+    ],
+    "prerequis": [
+      "Les royaumes issus du Jolof (chapitre 10).",
+      "Le Fouta Toro (chapitre 11) et le Gaabu (chapitre 12).",
+      "Savoir lire une carte et construire un tableau comparatif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le titre du roi du Cayor ?",
+        "options": [
+          "Damel",
+          "Almamy",
+          "Brak",
+          "Mansa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Damel."
+      },
+      {
+        "question": "Quel peuple vit sans roi unique en Basse-Casamance ?",
+        "options": [
+          "Les Diolas",
+          "Les Wolofs",
+          "Les Maures",
+          "Les Toucouleurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Diolas, organisés en villages autonomes."
+      },
+      {
+        "question": "Qu’est-ce qu’un exposé ?",
+        "options": [
+          "Une présentation orale préparée",
+          "Un devoir de maths",
+          "Une carte",
+          "Un poème"
+        ],
+        "correctIndex": 0,
+        "explanation": "On présente à la classe un sujet préparé."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des systèmes politiques variés",
+        "introduction": [
+          "Avant la colonisation, la Sénégambie n’est pas un seul pays mais une mosaïque d’États et de sociétés. Les institutions politiques y sont très différentes d’un peuple à l’autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les monarchies aristocratiques",
+            "contenu": [
+              "Dans le **Cayor**, le **Baol**, le **Walo**, le **Sine** et le **Saloum**, le pouvoir appartient à un roi choisi dans des **lignages royaux**. Le souverain porte un titre différent selon le pays : **Damel**, **Teigne**, **Brak**, **Bour Sine** (*Maad a Sinig*), **Bour Saloum** (*Maad Saloum*). Il n’est pas un monarque absolu. Il gouverne avec un **conseil de notables**, composé de grands dignitaires comme le chef des armées, le chef des captifs, le juge ou le chef de la terre. Au Cayor, le Jawrin, qui préside les grands électeurs, peut même contribuer à destituer un souverain qui abuse de son pouvoir.",
+              "L’accès au trône suit souvent la **ligne maternelle** : au Sine, le roi est issu des **Guelwar**, lignée venue du Gaabu, et ce sont les neveux utérins qui héritent. Cette règle explique de nombreuses querelles de succession. Le roi est entouré de guerriers professionnels, les **ceddo**, et perçoit des impôts sur les récoltes, le bétail et le commerce. Chez les Sérères du Sine, des **lamanes**, maîtres de la terre, gardent un rôle religieux et foncier important, et le grand prêtre, le **saltigue**, conseille le roi."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les États de lettrés et les sociétés sans roi",
+            "contenu": [
+              "D’autres États sont dirigés par des lettrés musulmans. Au **Fouta Toro**, après 1776, l’**Almamy** est élu par un conseil d’électeurs. Le **Bundu**, fondé vers 1690 dans le Haut-Sénégal par le marabout **Malick Sy**, fonctionne de façon voisine : le pouvoir religieux et politique s’y confond, la loi musulmane est appliquée et les écoles coraniques se multiplient. Ces États tirent leur légitimité de la religion plutôt que de la naissance.",
+              "D’autres peuples ne connaissent pas de roi unique. Les **Diolas** de Basse-Casamance vivent en villages autonomes, gouvernés par des conseils d’anciens et par des responsables des bois sacrés, qui règlent les conflits et les rites. Les **Lébous** de la presqu’île du Cap-Vert s’organisent en communauté avec un chef, le *Serigne*, et un conseil, ce qui ressemble à une petite république maritime. Les Bassaris et d’autres peuples du Sénégal oriental conservent des chefferies de village. Ces sociétés montrent qu’un pouvoir peut être exercé sans monarchie."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que « tous les Africains avaient des rois ». Les Diolas, par exemple, n’avaient pas de souverain unique. Évitez aussi les généralisations : un titre (Damel, Almamy) renvoie à un royaume précis. Enfin, ne comparez pas sans critère : choisissez toujours des points de comparaison clairs (qui gouverne, comment il est choisi, qui contrôle).",
+            "tableau": {
+              "titre": "Trois types d’organisation politique",
+              "headers": [
+                "Type",
+                "Exemples",
+                "Qui gouverne ?",
+                "Contrôle du pouvoir"
+              ],
+              "rows": [
+                [
+                  "Monarchie aristocratique",
+                  "Cayor, Baol, Walo, Sine, Saloum",
+                  "Roi issu d’un lignage royal",
+                  "Conseil de notables, grands électeurs"
+                ],
+                [
+                  "État de lettrés",
+                  "Fouta Toro après 1776, Bundu",
+                  "Almamy élu",
+                  "Conseil d’électeurs, loi musulmane"
+                ],
+                [
+                  "Société sans roi",
+                  "Diolas, Bassaris, Lébous",
+                  "Conseils d’anciens, chefs de terre",
+                  "Décisions collectives, bois sacrés"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-13-institutions"
+        ]
+      },
+      {
+        "titre": "Une unité sociale et économique",
+        "introduction": [
+          "Derrière cette diversité politique, on retrouve des traits communs qui donnent à la Sénégambie une certaine unité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une société en groupes",
+            "contenu": [
+              "Dans les royaumes wolofs, sérères et toucouleurs, la société se divise en **groupes hiérarchisés** : les nobles et les hommes libres (*garmi*, *jambuur*), les gens de **caste** (*ñeeño*) comme les forgerons, les tisserands, les cordonniers et les **griots**, et les **captifs** (*jaam*). Chaque groupe a son rôle et ses règles de mariage. Les griots conservent la généalogie des familles et l’histoire des royaumes : sans eux, la mémoire orale disparaîtrait. Cette organisation, souvent pesante pour les captifs, structure la vie quotidienne.",
+              "Un autre lien est la **parenté** et l’alliance : les mariages entre familles royales, les liens de lait ou de sang et la **plaisanterie à parenté** (par exemple entre Sérères et Peuls, ou entre Diolas et Wolofs) permettent d’éviter les conflits. L’**islam**, largement répandu, coexiste avec les religions du terroir, comme le culte des ancêtres et des bois sacrés. Les valeurs d’hospitalité, d’entraide et de respect des anciens, qu’on résume aujourd’hui par la *teranga*, sont partagées par la plupart des peuples."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une économie complémentaire",
+            "contenu": [
+              "Les activités se répartissent selon les milieux. Au nord et au centre, on cultive le **mil** et le **sorgho** et on élève des bovins (Peuls). Dans la vallée du fleuve, on pratique les cultures de décrue. Dans le Sine-Saloum, on cultive le mil, on extrait du **sel** et on pêche. En Casamance, on cultive le **riz** de mangrove avec des digues. Sur la côte, les Lébous et les Niominkas pêchent. Les forgerons fabriquent les outils, les tisserands les bandes de coton, les potiers les jarres.",
+              "Ces régions échangent entre elles : sel du Saloum contre mil du Baol, poisson séché contre bétail, cola et tissus contre peaux. Les marchands **dioulas** ou mandingues parcourent les routes de l’intérieur. Les monnaies sont variées : barres de fer, bandes de tissu, cauris, puis monnaies européennes. L’économie est complémentaire : chaque région a besoin des autres, ce qui favorise des liens durables malgré les guerres."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une proportion",
+                "enonce": "Dans un exposé, 3 minutes sont consacrées à l’introduction, 5 minutes à la première partie, 5 à la seconde et 2 à la conclusion. Quelle part du temps total représente la conclusion ?",
+                "etapes": [
+                  "Durée totale : $3 + 5 + 5 + 2 = 15$ minutes.",
+                  "Part de la conclusion : $\\dfrac{2}{15} \\approx 0{,}13$, soit environ 13 %."
+                ],
+                "conclusion": "La conclusion occupe environ 13 % du temps, ce qui est suffisant pour un bilan bref."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Préparer et présenter l’exposé",
+        "introduction": [
+          "Un exposé oral demande une préparation précise : un plan, des documents, une manière claire de parler."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Construire le plan et les supports",
+            "contenu": [
+              "On commence par choisir une **problématique** : « Comment la Sénégambie précoloniale est-elle à la fois diverse et unie ? ». Le plan se fait en deux parties : **I. Une diversité politique** (monarchies, États de lettrés, sociétés sans roi) ; **II. Une unité sociale et économique** (groupes sociaux, parenté, économie complémentaire). On prépare une **carte** de la Sénégambie avec les royaumes, et un **tableau comparatif** qui résume les types d’organisation. Ces supports permettent de rendre l’exposé visuel et de guider l’auditoire.",
+              "On rassemble des sources : manuel, cours, témoignages de griots, textes de voyageurs, sites fiables. On note les dates et les noms précis. On rédige un **plan détaillé** sur une fiche avec les mots-clés, pas un texte complet à lire. Chaque membre d’un groupe doit connaître l’ensemble du sujet, même s’il présente une seule partie."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Présenter à l’oral",
+            "contenu": [
+              "À l’oral, on se tient droit, on regarde le public, on parle **lentement et distinctement**. On commence par une **introduction** (sujet, problématique, plan), on annonce chaque partie, on utilise la carte et le tableau pour illustrer, puis on termine par une **conclusion** qui répond à la question et ouvre sur la suite (la colonisation). On prévoit dix à quinze minutes de présentation, puis un temps de questions.",
+              "Pour s’évaluer, on utilise une grille simple : contenu exact, plan clair, qualité de la langue, usage des supports, respect du temps, participation de chacun. Un bon exposé n’est pas une récitation, mais une explication vivante. Il valorise l’histoire locale, par exemple en citant le Sine, le Fouta ou la Casamance, et il montre que les institutions africaines étaient variées et organisées avant l’arrivée des Européens."
+            ],
+            "methode": {
+              "titre": "Préparer un exposé",
+              "etapes": [
+                "Choisir la problématique et rassembler des sources fiables.",
+                "Construire un plan en deux parties avec des exemples précis.",
+                "Préparer une carte et un tableau, puis une fiche de mots-clés.",
+                "S’entraîner, chronométrer et répartir la parole dans le groupe."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer titres et pays",
+        "enonce": "Associez : Damel, Brak, Bour Sine, Almamy, Teigne.",
+        "corrige_etapes": [
+          "Damel : Cayor ; Brak : Walo ; Teigne : Baol.",
+          "Bour Sine : Sine ; Almamy : Fouta Toro ou Bundu.",
+          "Chaque titre désigne un chef précis dans un État précis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les groupes sociaux",
+        "enonce": "Citez les quatre grands groupes de la société wolof et donnez un exemple de chacun.",
+        "corrige_etapes": [
+          "Les nobles (garmi) comme les familles royales du Cayor.",
+          "Les hommes libres (jambuur) comme les paysans et les éleveurs.",
+          "Les gens de caste (ñeeño) comme les forgerons et les griots, et les captifs (jaam) qui travaillent pour les maîtres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de temps de parole",
+        "enonce": "Un exposé de 20 minutes est partagé entre quatre élèves à parts égales. Combien de minutes parle chacun ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{20}{4} = 5$ minutes.",
+          "Chaque élève dispose donc de cinq minutes.",
+          "Il faut donc répéter son passage et le chronométrer pour ne pas dépasser."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un pouvoir contrôlé",
+        "enonce": "Montrez que le pouvoir d’un Damel n’est pas absolu.",
+        "corrige_etapes": [
+          "Il gouverne avec un conseil de notables et de grands électeurs.",
+          "Ces derniers peuvent le destituer s’il abuse de son pouvoir.",
+          "Les chefs de terre et les marabouts limitent aussi son autorité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un lien entre peuples",
+        "enonce": "Expliquez ce qu’est la plaisanterie à parenté et à quoi elle sert.",
+        "corrige_etapes": [
+          "C’est une relation d’alliance entre familles ou peuples, qui s’appellent cousins et se taquinent sans se fâcher.",
+          "Elle permet de désamorcer les conflits et de maintenir la paix.",
+          "Elle montre l’unité de la Sénégambie malgré les différences de langue et d’organisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Diversité et unité de la Sénégambie",
+        "enonce": "Sujet : en un plan à deux parties, montrez que la Sénégambie précoloniale est à la fois diverse et unie.",
+        "corrige_etapes": [
+          "Introduction : avant la colonisation, la Sénégambie compte des monarchies, des États de lettrés et des sociétés sans roi.",
+          "I. Une diversité politique : Damel, Teigne, Brak, Bour Sine, conseils de notables ; Almamy du Fouta Toro et du Bundu ; Diolas et Lébous sans roi.",
+          "II. Une unité sociale et économique : groupes hiérarchisés, griots, plaisanterie à parenté ; mil, riz, élevage, pêche, échanges de sel et de poisson.",
+          "Conclusion : la Sénégambie est riche de ses institutions, que la colonisation viendra bouleverser."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel peuple vit sans roi unique en Basse-Casamance ?",
+        "options": [
+          "Les Diolas",
+          "Les Wolofs",
+          "Les Peuls",
+          "Les Maures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Diolas."
+      },
+      {
+        "question": "Qui est le roi du Walo ?",
+        "options": [
+          "Le Brak",
+          "Le Damel",
+          "Le Teigne",
+          "Le Bour Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brak."
+      },
+      {
+        "question": "Que signifie « Almamy » ?",
+        "options": [
+          "Guide des croyants",
+          "Roi des guerriers",
+          "Griot",
+          "Marchand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chef religieux et politique."
+      },
+      {
+        "question": "Quelle lignée royale gouverne le Sine ?",
+        "options": [
+          "Les Guelwar",
+          "Les Denianké",
+          "Les Fall",
+          "Les Moussa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Guelwar, venus du Gaabu."
+      },
+      {
+        "question": "Qui fonde le Bundu vers 1690 ?",
+        "options": [
+          "Malick Sy",
+          "Lat Dior",
+          "El Hadji Omar",
+          "Alfa Molo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le marabout Malick Sy."
+      },
+      {
+        "question": "Que sont les ñeeño ?",
+        "options": [
+          "Les gens de caste",
+          "Les nobles",
+          "Les captifs",
+          "Les rois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Forgerons, tisserands, griots…"
+      },
+      {
+        "question": "Que conserve le griot ?",
+        "options": [
+          "La mémoire orale",
+          "Les armes",
+          "Les impôts",
+          "Les navires"
+        ],
+        "correctIndex": 0,
+        "explanation": "La généalogie et l’histoire."
+      },
+      {
+        "question": "Que cultive-t-on en Casamance ?",
+        "options": [
+          "Le riz",
+          "Le blé",
+          "La vigne",
+          "L’olivier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le riz de mangrove."
+      },
+      {
+        "question": "Combien de parties comporte le plan de l’exposé proposé ?",
+        "options": [
+          "Deux",
+          "Dix",
+          "Une",
+          "Cinq"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diversité politique, puis unité sociale et économique."
+      },
+      {
+        "question": "Que faire en parlant à l’oral ?",
+        "options": [
+          "Parler lentement et regarder le public",
+          "Lire sans lever la tête",
+          "Parler très vite",
+          "Tourner le dos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Clarté et contact avec le public."
+      },
+      {
+        "question": "Quel support aide à comparer les États ?",
+        "options": [
+          "Un tableau comparatif",
+          "Une chanson",
+          "Un jeu",
+          "Une affiche de cinéma"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il résume les types d’organisation."
+      }
+    ],
+    "fiche_memo": [
+      "Trois types : monarchies, États de lettrés, sociétés sans roi.",
+      "Titres : Damel, Teigne, Brak, Bour Sine, Bour Saloum, Almamy.",
+      "Société en groupes : libres, gens de caste, captifs ; rôle des griots.",
+      "Économie complémentaire : mil, riz, élevage, pêche, sel, artisanat.",
+      "Liens : parenté, plaisanterie à parenté, islam, teranga.",
+      "Exposé : plan en deux parties, carte, tableau, oral clair."
+    ],
+    "lexique": [
+      {
+        "terme": "Institution",
+        "definition": "Règle ou organisation qui structure la vie politique, sociale ou économique."
+      },
+      {
+        "terme": "Monarchie aristocratique",
+        "definition": "Royaume où le roi gouverne avec des nobles et un conseil."
+      },
+      {
+        "terme": "Lamane",
+        "definition": "Maître de la terre chez les Sérères."
+      },
+      {
+        "terme": "Griot",
+        "definition": "Gardien de la mémoire orale et des généalogies."
+      },
+      {
+        "terme": "Plaisanterie à parenté",
+        "definition": "Alliance entre familles ou peuples qui se taquinent pour éviter les conflits."
+      },
+      {
+        "terme": "Complémentarité",
+        "definition": "Fait que chaque région apporte ce qui manque aux autres."
+      },
+      {
+        "terme": "Exposé",
+        "definition": "Présentation orale préparée devant la classe."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Trois types d’organisation politique ?",
+        "back": "Monarchies, États de lettrés, sociétés sans roi."
+      },
+      {
+        "tag": "Titre",
+        "front": "Roi du Walo ?",
+        "back": "Le Brak."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple n’a pas de roi unique ?",
+        "back": "Les Diolas."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un griot ?",
+        "back": "Gardien de la mémoire orale."
+      },
+      {
+        "tag": "Unité",
+        "front": "Un lien entre peuples ?",
+        "back": "La plaisanterie à parenté."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment préparer un exposé ?",
+        "back": "Problématique, plan, supports, entraînement."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Comparer les institutions politiques, sociales et économiques de la Sénégambie précoloniale pour en dégager la diversité et l’unité, et apprendre à préparer et présenter un exposé oral structuré.",
+    "schemas": [
+      {
+        "id": "4e-hist-13-institutions",
+        "titre": "Diversité et unité des institutions de la Sénégambie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’unité et de la diversité des institutions en Sénégambie : monarchies aristocratiques, États dirigés par un almamy, sociétés sans roi, et traits communs sociaux et économiques\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Sénégambie diverse mais liée</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Monarchies</text><text x=\"125\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cayor, Baol, Walo,</text><text x=\"125\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine, Saloum</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Roi : Damel, Teigne, Brak,</text><text x=\"125\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Sine, Bour Saloum</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conseil de notables et ceddo</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">États de lettrés</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta Toro (1776)</text><text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bundu (vers 1690)</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almamy élu par des électeurs</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Loi musulmane, écoles</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Pouvoir religieux et politique</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sociétés sans roi</text><text x=\"595\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diolas de Basse-Casamance</text><text x=\"595\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassaris, Lébous</text><text x=\"595\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conseils d’anciens</text><text x=\"595\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bois sacrés, chefs de terre</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Pouvoir partagé</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ce qui rapproche les peuples</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Société en groupes : libres, gens de caste, captifs</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Économie : mil, riz, élevage, pêche, artisanat, commerce régional</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Griots, tradition orale, islam et religions du terroir, entraide</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Alliances par mariage et plaisanterie à parenté (cousinage)</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exposé : introduction, deux parties, conclusion, carte et tableau</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Monarchies : Damel, Teigne, Brak, Bour Sine, Bour Saloum, avec conseil de notables."
+          },
+          {
+            "num": 2,
+            "label": "États de lettrés et sociétés sans roi : Almamy du Fouta Toro et du Bundu, conseils d’anciens des Diolas."
+          },
+          {
+            "num": 3,
+            "label": "Traits communs : groupes sociaux, parenté, économie complémentaire, tradition orale."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-14-sokoto-macina",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 14,
+    "titre_chapitre": "L’Afrique occidentale : les empires peuls du Sokoto et du Macina",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les origines religieuses et sociales des jihads peuls.",
+      "Présenter l’œuvre d’Ousmane Dan Fodio et de Sékou Amadou.",
+      "Décrire l’organisation du califat de Sokoto et de la Dina du Macina.",
+      "Replacer ces États dans la série des mouvements peuls d’Afrique de l’Ouest."
+    ],
+    "prerequis": [
+      "Le Fouta Toro et la révolution torodo de 1776 (chapitre 11).",
+      "Les mouvements maraboutiques de Sénégambie (chapitre 10).",
+      "Situer le Niger, le pays haoussa et le Mali actuel sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie « jihad » ?",
+        "options": [
+          "Un effort, souvent un combat pour la foi",
+          "Une danse",
+          "Un impôt",
+          "Un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mot désigne un effort sur la voie de Dieu, parfois armé."
+      },
+      {
+        "question": "Quel fleuve traverse le Macina ?",
+        "options": [
+          "Le Niger",
+          "Le Sénégal",
+          "La Gambie",
+          "Le Congo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Niger forme un grand delta intérieur."
+      },
+      {
+        "question": "Quel peuple est dispersé du Sénégal au Nigeria ?",
+        "options": [
+          "Les Peuls",
+          "Les Lébous",
+          "Les Diolas",
+          "Les Bassaris"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Peuls, éleveurs et lettrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le califat de Sokoto d’Ousmane Dan Fodio",
+        "introduction": [
+          "Au XIXe siècle, une série de mouvements réformateurs conduits par des lettrés musulmans transforme l’Afrique de l’Ouest. Le plus vaste est le califat de Sokoto, au nord du Nigeria actuel."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un savant peul contre des rois injustes",
+            "contenu": [
+              "**Ousmane Dan Fodio** (1754-1817) est un lettré peul de la région du **Gobir**, dans le pays **haoussa**. Il enseigne le Coran, écrit des poèmes et des traités en arabe, en peul et en haoussa, et parcourt la région en prêchant. Il critique les **impôts abusifs**, les pillages, la réduction en esclavage de musulmans libres et les pratiques jugées contraires à l’islam par certains rois haoussas. Ses disciples, nombreux parmi les paysans, les éleveurs peuls et les lettrés, espèrent un pouvoir plus juste.",
+              "Quand le roi du Gobir tente de le faire taire, Dan Fodio s’exile et, en **1804**, proclame le **jihad**. Ses partisans, dirigés par ses lieutenants, renversent les rois des cités haoussas (Kano, Katsina, Zaria) et fondent un vaste État musulman : le **califat de Sokoto**. Dan Fodio laisse bientôt le pouvoir à ses proches pour se consacrer à l’enseignement. Il meurt en 1817."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’organisation du califat",
+            "contenu": [
+              "Le califat est dirigé par un **calife**, appelé aussi sultan de Sokoto, successeur de Dan Fodio. Le premier est son fils **Mohammed Bello** (1817-1837), qui fait de **Sokoto** la capitale. Son oncle **Abdullahi** gouverne l’Ouest. L’État est divisé en une trentaine d’**émirats**, dirigés par des émirs qui prêtent serment au calife et lui envoient un tribut. Il applique la loi musulmane, avec des juges (*cadis*), des écoles et des marchés surveillés. Le pays est riche en grains, en coton, en cuirs et en artisanat.",
+              "La région compte parmi les plus peuplées de l’Afrique de l’Ouest, avec plus d’un million d’habitants et des villes comme Kano, centre textile et commercial. Le califat favorise la **littérature** (poèmes, histoires, traités juridiques) et le **commerce** avec le Sahara et la côte. Il utilise aussi une main-d’œuvre servile nombreuse sur de grands domaines agricoles. Il reste puissant jusqu’en **1903**, date à laquelle les Britanniques le conquièrent."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Sokoto (Nigeria actuel) et Médine ou Ségou (Mali actuel). Ne confondez pas non plus le jihad (guerre de réforme religieuse) avec une simple conquête : les chefs peuls l’ont aussi lancé pour protester contre l’injustice et les impôts. Retenez enfin que Dan Fodio est peul mais que son État domine surtout des Haoussas.",
+            "tableau": {
+              "titre": "Le califat de Sokoto en bref",
+              "headers": [
+                "Élément",
+                "Détail",
+                "Date ou lieu"
+              ],
+              "rows": [
+                [
+                  "Fondateur",
+                  "Ousmane Dan Fodio, lettré peul",
+                  "Gobir, 1804"
+                ],
+                [
+                  "Capitale",
+                  "Sokoto",
+                  "Fondée en 1809 environ"
+                ],
+                [
+                  "Chef",
+                  "Calife ou sultan de Sokoto",
+                  "Mohammed Bello (1817-1837)"
+                ],
+                [
+                  "Organisation",
+                  "Une trentaine d’émirats",
+                  "Pays haoussa"
+                ],
+                [
+                  "Fin",
+                  "Conquête britannique",
+                  "1903"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-14-peuls"
+        ]
+      },
+      {
+        "titre": "L’empire du Macina de Sékou Amadou",
+        "introduction": [
+          "Plus à l’ouest, dans la boucle du Niger, un autre lettré peul bâtit un État théocratique original."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Sékou Amadou et la Dina",
+            "contenu": [
+              "**Sékou Amadou** (vers 1776-1845), de son vrai nom Amadou Hammadi Bâ, est un lettré peul du **Macina**, dans le delta intérieur du **Niger** (Mali actuel). Il étudie à Djenné et se révolte contre les rois du Ségou et le pouvoir peul traditionnel des Ardo, jugés injustes. En **1818**, après une série de victoires, il fonde l’État du Macina, qu’il appelle la **Dina** (la religion). Il établit en 1820 une nouvelle capitale, **Hamdallaye** (« Dieu soit loué »).",
+              "Il gouverne avec un **Grand conseil** de quarante lettrés, qui choisissent et contrôlent les chefs. Il applique la loi musulmane, impose la prière, interdit l’alcool, le tabac et certaines fêtes jugées contraires à l’islam, et organise des écoles coraniques. Son pouvoir est autoritaire, mais il se veut juste."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Organiser les pâturages et sédentariser",
+            "contenu": [
+              "L’originalité de la Dina est son **organisation de l’espace**. Le delta du Niger offre des pâturages de saison sèche, appelés **bourgoutières**, très convoités par les éleveurs. Sékou Amadou fixe pour chaque troupeau des **itinéraires** et des **dates** de départ et d’arrivée (la transhumance), ce qui évite les conflits entre éleveurs et cultivateurs. Il encourage les pasteurs à se **sédentariser** dans des villages, à cultiver le riz et le mil, à construire des mosquées. Les impôts sont fixés par la loi musulmane (*zakât*).",
+              "La Dina développe le commerce du sel, du poisson séché, du coton et des céréales sur le Niger, et entretient des relations avec Tombouctou. Après la mort de Sékou Amadou en 1845, son fils puis son petit-fils lui succèdent, mais l’État s’affaiblit par des rivalités internes. Il est conquis en **1862** par **El Hadji Omar Tall**, qui prend Hamdallaye, comme on le verra au chapitre suivant."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée",
+                "enonce": "La Dina est fondée en 1818 et conquise en 1862. Combien d’années dure-t-elle ?",
+                "etapes": [
+                  "$1862 - 1818 = 44$."
+                ],
+                "conclusion": "La Dina du Macina dure 44 ans, soit un peu moins de deux générations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Points communs et portée",
+        "introduction": [
+          "Sokoto et le Macina ne sont pas des cas isolés. Ils font partie d’un mouvement plus large qui touche toute l’Afrique de l’Ouest."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Une série de révolutions peules",
+            "contenu": [
+              "On observe une **chaîne de mouvements** réformateurs menés par des lettrés peuls : le **Bundu** (vers 1690), le **Fouta-Djalon** (1725), le **Fouta Toro** (1776), **Sokoto** (1804), le **Macina** (1818), puis l’empire d’El Hadji Omar (à partir de 1852). Leurs points communs sont nets : les chefs sont des savants, souvent formés à la même école, qui dénoncent l’injustice, les impôts abusifs, la vente de musulmans libres et les pratiques jugées éloignées de l’islam.",
+              "Ces États sont gouvernés selon la loi musulmane, avec des juges, des écoles et un chef élu ou désigné parmi les lettrés. Les paysans, les artisans et une partie des éleveurs les soutiennent d’abord, car ils attendent justice et sécurité. Mais ils reposent aussi sur l’esclavage domestique et la guerre, ce qui limite leur idéal de justice."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un héritage durable",
+            "contenu": [
+              "Ces mouvements transforment l’Afrique de l’Ouest au XIXe siècle : l’**islam** progresse dans les campagnes, des **écoles** et des bibliothèques se multiplient, la **langue arabe** et le **pulaar** deviennent des langues d’écriture, et de nouveaux États s’organisent autour de lettrés. Ils inspirent des figures comme **El Hadji Omar Tall**, né au Fouta Toro et formé à Sokoto.",
+              "Aujourd’hui, le souvenir de Dan Fodio reste vivant au Nigeria, où Sokoto est le siège d’un sultanat respecté, tandis que celui de Sékou Amadou est honoré au Mali. Ces États montrent que l’Afrique de l’Ouest a connu au XIXe siècle de profondes réformes politiques et religieuses, avant même la colonisation. Ils servent d’exemple pour comprendre comment des idées religieuses peuvent organiser des sociétés entières."
+            ],
+            "methode": {
+              "titre": "Comparer deux États",
+              "etapes": [
+                "Choisir quatre critères : fondateur, date, organisation, fin.",
+                "Remplir un tableau pour chaque État avec des faits précis.",
+                "Relever les ressemblances, puis les différences.",
+                "Conclure par une phrase de synthèse."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Qui, où, quand ?",
+        "enonce": "Pour Ousmane Dan Fodio et Sékou Amadou, donnez le pays actuel, la date de fondation et la capitale de leur État.",
+        "corrige_etapes": [
+          "Ousmane Dan Fodio : Nigeria actuel, jihad en 1804, capitale Sokoto.",
+          "Sékou Amadou : Mali actuel, Dina fondée en 1818, capitale Hamdallaye.",
+          "Les deux sont des lettrés peuls qui fondent un État gouverné selon la loi musulmane."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : jihad, émirat, Dina, bourgoutière.",
+        "corrige_etapes": [
+          "Le jihad est un effort pour la foi, qui peut être un combat armé pour réformer la société.",
+          "Un émirat est une province dirigée par un émir qui obéit au calife.",
+          "La Dina est l’État théocratique de Sékou Amadou ; une bourgoutière est un pâturage du delta du Niger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent la fondation du Fouta Toro des Almamy (1776) du jihad de Sokoto (1804) ?",
+        "corrige_etapes": [
+          "On soustrait : $1804 - 1776 = 28$ ans.",
+          "Les mouvements peuls se succèdent donc à moins d’une génération d’écart.",
+          "Cette rapidité montre que les idées réformatrices circulaient d’un pays à l’autre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi un jihad ?",
+        "enonce": "Expliquez les raisons du jihad d’Ousmane Dan Fodio.",
+        "corrige_etapes": [
+          "Il critique les impôts abusifs, les pillages et la vente de musulmans libres par les rois haoussas.",
+          "Il veut appliquer la loi musulmane pour rendre justice aux paysans et aux éleveurs.",
+          "Il est soutenu par de nombreux disciples, qui forment son armée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une organisation originale",
+        "enonce": "Montrez comment Sékou Amadou organise le Macina.",
+        "corrige_etapes": [
+          "Il gouverne avec un Grand conseil de quarante lettrés qui contrôle les chefs.",
+          "Il fixe les itinéraires et les dates de la transhumance dans les bourgoutières pour éviter les conflits.",
+          "Il pousse les pasteurs à se sédentariser et finance l’État par l’impôt musulman, la zakât."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les États peuls du XIXe siècle",
+        "enonce": "Sujet : présentez les États de Sokoto et du Macina et montrez ce qu’ils ont en commun.",
+        "corrige_etapes": [
+          "Introduction : au XIXe siècle, des lettrés peuls fondent de grands États en Afrique de l’Ouest.",
+          "Sokoto : Ousmane Dan Fodio, jihad de 1804, califat de Mohammed Bello, une trentaine d’émirats, conquête britannique en 1903.",
+          "Macina : Sékou Amadou, Dina de 1818, capitale Hamdallaye, Grand conseil de quarante lettrés, organisation des pâturages, fin en 1862.",
+          "Points communs : chefs lettrés, loi musulmane, critique de l’injustice, écoles ; ils s’inscrivent dans une série (Bundu, Fouta-Djalon, Fouta Toro) qui prépare El Hadji Omar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui fonde le califat de Sokoto ?",
+        "options": [
+          "Ousmane Dan Fodio",
+          "Sékou Amadou",
+          "Samory Touré",
+          "Lat Dior"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ousmane Dan Fodio."
+      },
+      {
+        "question": "En quelle année commence le jihad de Dan Fodio ?",
+        "options": [
+          "1804",
+          "1776",
+          "1818",
+          "1852"
+        ],
+        "correctIndex": 0,
+        "explanation": "1804."
+      },
+      {
+        "question": "Quelle est la capitale du Macina ?",
+        "options": [
+          "Hamdallaye",
+          "Sokoto",
+          "Tombouctou",
+          "Kansala"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hamdallaye."
+      },
+      {
+        "question": "Qui fonde la Dina en 1818 ?",
+        "options": [
+          "Sékou Amadou",
+          "Ousmane Dan Fodio",
+          "El Hadji Omar",
+          "Alfa Molo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sékou Amadou."
+      },
+      {
+        "question": "Combien de lettrés compose le Grand conseil du Macina ?",
+        "options": [
+          "Quarante",
+          "Quatre",
+          "Quatre cents",
+          "Quatre mille"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quarante sages."
+      },
+      {
+        "question": "Quel pays actuel abrite Sokoto ?",
+        "options": [
+          "Le Nigeria",
+          "Le Sénégal",
+          "Le Mali",
+          "La Guinée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Nigeria."
+      },
+      {
+        "question": "Quel État conquiert le Macina en 1862 ?",
+        "options": [
+          "L’empire d’El Hadji Omar",
+          "La France",
+          "Le Cayor",
+          "Le Fouta Toro"
+        ],
+        "correctIndex": 0,
+        "explanation": "El Hadji Omar prend Hamdallaye."
+      },
+      {
+        "question": "Quand les Britanniques conquièrent-ils Sokoto ?",
+        "options": [
+          "1903",
+          "1804",
+          "1960",
+          "1789"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1903."
+      },
+      {
+        "question": "Qu’est-ce qu’une bourgoutière ?",
+        "options": [
+          "Un pâturage du delta du Niger",
+          "Un fort",
+          "Un marché",
+          "Une école"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pâturage de saison sèche."
+      },
+      {
+        "question": "Que gouverne un émir ?",
+        "options": [
+          "Un émirat, province du califat",
+          "Un navire",
+          "Une école",
+          "Un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une province qui obéit au calife."
+      },
+      {
+        "question": "Quel État peul précède Sokoto au Sénégal actuel ?",
+        "options": [
+          "Le Fouta Toro des Almamy",
+          "Le Gaabu",
+          "Le Walo",
+          "Le Baol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Révolution de 1776."
+      }
+    ],
+    "fiche_memo": [
+      "Sokoto : Ousmane Dan Fodio, jihad de 1804, califat de Mohammed Bello, une trentaine d’émirats, fin en 1903.",
+      "Macina : Sékou Amadou, Dina de 1818, capitale Hamdallaye, fin en 1862.",
+      "Grand conseil de quarante lettrés, pâturages organisés, sédentarisation.",
+      "Même mouvement : Bundu, Fouta-Djalon, Fouta Toro, Sokoto, Macina.",
+      "Causes : impôts abusifs, vente de musulmans libres, volonté de justice.",
+      "Héritage : islam, écoles, langues écrites, modèle pour El Hadji Omar."
+    ],
+    "lexique": [
+      {
+        "terme": "Jihad",
+        "definition": "Effort sur la voie de Dieu, parfois combat pour réformer la société."
+      },
+      {
+        "terme": "Califat",
+        "definition": "État dirigé par un calife, successeur du Prophète."
+      },
+      {
+        "terme": "Émirat",
+        "definition": "Province dirigée par un émir."
+      },
+      {
+        "terme": "Dina",
+        "definition": "Nom de l’État théocratique du Macina."
+      },
+      {
+        "terme": "Bourgoutière",
+        "definition": "Pâturage de saison sèche du delta du Niger."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Zakât",
+        "definition": "Aumône légale musulmane, base de l’impôt."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1804 ?",
+        "back": "Jihad de Dan Fodio, naissance du califat de Sokoto."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1818 ?",
+        "back": "Sékou Amadou fonde la Dina du Macina."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Capitale du Macina ?",
+        "back": "Hamdallaye."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi un jihad ?",
+        "back": "Contre l’injustice, les impôts abusifs et la vente de musulmans libres."
+      },
+      {
+        "tag": "Synthèse",
+        "front": "Quels États peuls avant Sokoto ?",
+        "back": "Bundu, Fouta-Djalon, Fouta Toro."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux États ?",
+        "back": "Critères, tableau, ressemblances, différences, synthèse."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Étudier les deux grands États peuls du XIXe siècle, le califat de Sokoto d’Ousmane Dan Fodio et l’empire du Macina de Sékou Amadou : origines, organisation, apports et place dans les mouvements réformateurs d’Afrique de l’Ouest.",
+    "schemas": [
+      {
+        "id": "4e-hist-14-peuls",
+        "titre": "Sokoto et Macina : deux États peuls réformateurs",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant les États peuls de Sokoto et du Macina : fondateurs, dates, capitales, organisation et chute, dans la série des mouvements réformateurs musulmans d’Afrique de l’Ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux États peuls réformateurs au XIXe siècle</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Califat de Sokoto</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ousmane Dan Fodio (1754-1817)</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad en 1804, pays haoussa</text><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Sokoto</text><text x=\"185\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Successeur : Mohammed Bello</text><text x=\"185\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Une trentaine d’émirats</text><text x=\"185\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conquis par les Britanniques en 1903</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire du Macina (Dina)</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sékou Amadou (vers 1776-1845)</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad en 1818, delta du Niger</text><text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Hamdallaye</text><text x=\"535\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand conseil de 40 lettrés</text><text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pasteurs sédentarisés, pâturages réglés</text><text x=\"535\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conquis par El Hadji Omar en 1862</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un même mouvement</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bundu (vers 1690), Fouta-Djalon (1725), Fouta Toro (1776), Sokoto (1804), Macina (1818)</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lettrés peuls qui réforment l’islam et renversent des chefs jugés injustes</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ces États forment le cadre où apparaît El Hadji Omar Tall</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Sokoto : jihad d’Ousmane Dan Fodio en 1804, une trentaine d’émirats, conquête britannique en 1903."
+          },
+          {
+            "num": 2,
+            "label": "Macina : Dina de Sékou Amadou fondée en 1818, capitale Hamdallaye, conquise par El Hadji Omar en 1862."
+          },
+          {
+            "num": 3,
+            "label": "Un même mouvement de lettrés peuls : Bundu, Fouta-Djalon, Fouta Toro, Sokoto, Macina."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-15-el-hadji-omar-tall",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 15,
+    "titre_chapitre": "L’empire toucouleur d’El Hadji Omar Tall",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Retracer le parcours spirituel et intellectuel d’El Hadji Omar Tall.",
+      "Localiser son empire entre Dinguiraye, Ségou et Tombouctou.",
+      "Expliquer son affrontement avec Faidherbe à Médine en 1857.",
+      "Décrire la fin de l’empire et le rôle d’Ahmadou Tall."
+    ],
+    "prerequis": [
+      "Le Fouta Toro et la révolution de 1776 (chapitre 11).",
+      "Sokoto et le Macina (chapitre 14).",
+      "Situer Podor, Médine, Ségou et Tombouctou sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie le titre « El Hadji » ?",
+        "options": [
+          "Celui qui a fait le pèlerinage à La Mecque",
+          "Le chef des guerriers",
+          "Le marchand",
+          "Le roi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il désigne un musulman qui a accompli le hajj."
+      },
+      {
+        "question": "Quel gouverneur français est en poste au Sénégal en 1857 ?",
+        "options": [
+          "Faidherbe",
+          "Lat Dior",
+          "Napoléon",
+          "Gallieni"
+        ],
+        "correctIndex": 0,
+        "explanation": "Louis Faidherbe, gouverneur de 1854 à 1861."
+      },
+      {
+        "question": "Quelle confrérie est présente au Sénégal ?",
+        "options": [
+          "La Tidjaniyya",
+          "La Chiffa",
+          "La Croix-Rouge",
+          "La Francmaçonnerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Tidjaniyya, dont Omar Tall est le grand propagateur."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Formation et rayonnement spirituel",
+        "introduction": [
+          "Avant d’être un chef de guerre, El Hadji Omar est un savant. Sa formation et son voyage en Orient expliquent l’autorité religieuse qu’il exerce sur des milliers de disciples."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un lettré du Fouta Toro",
+            "contenu": [
+              "**Omar Seydou Tall** naît vers **1797** à **Halwar**, près de **Podor**, dans le **Fouta Toro**, au sein d’une famille de lettrés torodbe. Il étudie le Coran, le droit musulman et la théologie auprès de maîtres du Fouta puis de la Mauritanie. Très jeune, il montre un grand goût pour le savoir. Il est élevé dans une société encore marquée par la révolution de 1776 et l’exemple de l’Almamy Abdoul Kader Kane.",
+              "Vers **1820**, il quitte le Fouta pour un long **voyage de formation** à travers le Sahel et le Sahara. Cette traversée lui fait connaître de nombreuses écoles et sociétés musulmanes, et prépare le grand voyage vers La Mecque."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le pèlerinage et la Tidjaniyya",
+            "contenu": [
+              "Entre **1828** et **1838**, Omar Tall effectue le **pèlerinage à La Mecque** (*hajj*), d’où son titre d’**El Hadji**. Il étudie à Médine et au Caire. Il y est initié à la confrérie **Tidjaniyya**, fondée au Maghreb, et reçoit le titre de **khalife** (représentant) pour l’Afrique de l’Ouest. Au retour, il séjourne au Bornou puis dans le califat de **Sokoto**, où le sultan **Mohammed Bello** le reçoit et lui donne une de ses filles en mariage : il découvre ainsi un État musulman réformateur, ce qui lui donne un grand prestige. Il devient le principal propagateur de cette confrérie dans la région, qui prône une religion exigeante, accessible à tous et rigoureuse sur la prière et la morale.",
+              "Il écrit un traité important, le **Kitab al-Rimah** (« Le livre des lances »), qui expose la doctrine de la Tidjaniyya. Il s’installe dans le **Fouta-Djalon** puis à **Dinguiraye** (aujourd’hui en Guinée), vers 1849, où il fonde une communauté fortifiée. Il y rassemble des **disciples** (*talibés*), forge des armes à feu, fabrique de la poudre et prépare un jihad. Le Sénégal garde un fort lien avec la Tidjaniyya, aujourd’hui représentée par de grandes familles religieuses de Tivaouane et de Kaolack."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Halwar (Sénégal, lieu de naissance) et Dinguiraye (Guinée, base de départ). Ne dites pas que le jihad commence dès le retour du pèlerinage : il est lancé en 1852, après une longue préparation. Enfin, ne réduisez pas Omar Tall à un conquérant : c’est d’abord un savant, auteur d’un livre doctrinal important, et un chef de confrérie.",
+            "tableau": {
+              "titre": "Parcours spirituel d’El Hadji Omar",
+              "headers": [
+                "Période",
+                "Lieu",
+                "Événement"
+              ],
+              "rows": [
+                [
+                  "Vers 1797",
+                  "Halwar (Fouta Toro)",
+                  "Naissance dans une famille de lettrés"
+                ],
+                [
+                  "Vers 1820",
+                  "Sahel, Sahara",
+                  "Voyage de formation"
+                ],
+                [
+                  "1828-1838",
+                  "La Mecque, Caire, Sokoto",
+                  "Pèlerinage, khalife de la Tidjaniyya, séjour chez Mohammed Bello"
+                ],
+                [
+                  "Vers 1849",
+                  "Dinguiraye",
+                  "Fondation d’une communauté fortifiée"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-15-omar"
+        ]
+      },
+      {
+        "titre": "Un empire entre Sénégal et Niger, et le choc avec la France",
+        "introduction": [
+          "À partir de 1852, El Hadji Omar quitte Dinguiraye avec ses disciples et conquiert un immense territoire. Son expansion le conduit à affronter l’armée française."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les conquêtes",
+            "contenu": [
+              "En **1852**, il proclame le **jihad**. Ses armées, formées de talibés et de guerriers recrutés au Fouta Toro, au Fouta-Djalon et ailleurs, sont équipées de fusils, de canons fabriqués dans ses ateliers. Il soumet d’abord le **Bambouk**, puis le **Kaarta** (1855), royaume bambara dont la capitale est Nioro. En **1861**, il prend **Ségou**, capitale du royaume bambara. En **1862**, il s’empare du **Macina** et d’**Hamdallaye**, puis de **Tombouctou** en 1863, sans y rester durablement.",
+              "L’empire s’étend alors du Haut-Sénégal et du Haut-Niger jusqu’à Tombouctou, soit sur plus de 1 000 kilomètres. Omar y établit des gouverneurs, impose la loi musulmane et exige des tributs. Mais l’ensemble reste fragile : il est vaste, peuplé de nombreux peuples (Bambaras, Peuls, Malinkés), qui acceptent mal sa domination et se révoltent."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Médine (1857) et la rivalité avec Faidherbe",
+            "contenu": [
+              "À l’ouest, El Hadji Omar rencontre l’expansion française. Le gouverneur **Faidherbe**, installé à Saint-Louis depuis 1854, veut contrôler le fleuve Sénégal et son commerce. Il fait construire des forts, dont **Médine**, dans le Haut-Sénégal. En **1857**, les troupes d’Omar assiègent ce fort pendant près de trois mois. Le défenseur, le métis **Paul Holle**, tient avec quelques soldats. Faidherbe arrive avec une colonne et **délivre Médine** le 18 juillet 1857. Omar doit lever le siège.",
+              "Cet échec détourne Omar vers l’est. En **1860**, un traité avec Faidherbe fixe une frontière : les Français gardent le fleuve à l’ouest, Omar dirige son empire à l’est, du côté du Niger. Cette rivalité montre deux projets d’expansion qui se rencontrent. Elle annonce aussi la conquête coloniale française vers le Haut-Niger."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’une carrière",
+                "enonce": "El Hadji Omar lance son jihad en 1852 et meurt en 1864. Combien d’années dure son empire sous sa direction ?",
+                "etapes": [
+                  "$1864 - 1852 = 12$."
+                ],
+                "conclusion": "Son empire est bâti en douze ans seulement, ce qui montre à la fois sa rapidité et sa fragilité."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Disparition et succession",
+        "introduction": [
+          "Après 1862, l’empire est menacé de l’intérieur. En 1864, son fondateur disparaît dans des conditions encore débattues."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La mort d’El Hadji Omar (1864)",
+            "contenu": [
+              "Dans le Macina, une coalition de Peuls et de Kountas se révolte contre Omar, qui s’est installé à Hamdallaye. Assiégé, il fuit vers les falaises de **Bandiagara**. En **1864**, à **Deguembéré**, il disparaît, probablement mort dans l’explosion d’une réserve de poudre, selon les traditions. Son corps n’est jamais retrouvé, ce qui nourrit des récits sur sa disparition mystérieuse.",
+              "Sa mort laisse un empire divisé entre ses fils, ses neveux et ses lieutenants. Les conflits entre héritiers affaiblissent rapidement l’autorité centrale, et les populations soumises se révoltent ou refusent de payer les tributs."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Ahmadou Tall et la fin de l’empire",
+            "contenu": [
+              "Son fils aîné, **Ahmadou Tall**, installé à **Ségou**, dirige ce qui reste de l’empire, mais il ne contrôle pas toutes les provinces. Il signe des traités avec les Français en 1881 et résiste à leur avance. En **1890**, le colonel **Archinard** prend Ségou, puis Nioro en 1891. Ahmadou s’exile et meurt en 1898. L’empire toucouleur disparaît, et ses territoires sont intégrés dans le **Soudan français**.",
+              "L’héritage d’El Hadji Omar reste considérable. Au Sénégal, sa mémoire est célébrée à Podor, à Halwar et dans tout le Fouta. La **Tidjaniyya** est, avec le mouridisme, l’une des deux grandes confréries du pays. Des écoles, des mosquées et des familles religieuses se réclament de lui. Il est une figure majeure de l’histoire de l’Afrique de l’Ouest, pour son savoir autant que pour son action politique."
+            ],
+            "methode": {
+              "titre": "Rédiger la biographie d’un personnage historique",
+              "etapes": [
+                "Situer le personnage (naissance, origine, époque).",
+                "Retracer les grandes étapes de sa vie avec des dates.",
+                "Expliquer son action et ses choix.",
+                "Évaluer son héritage et sa portée historique."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les dates clés",
+        "enonce": "Associez : jihad d’El Hadji Omar ; siège de Médine ; prise de Ségou ; mort d’El Hadji Omar.",
+        "corrige_etapes": [
+          "Jihad lancé en 1852 depuis Dinguiraye.",
+          "Siège de Médine en 1857 ; prise de Ségou en 1861.",
+          "Mort d’El Hadji Omar à Deguembéré en 1864."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : El Hadji, Tidjaniyya, talibé, khalife.",
+        "corrige_etapes": [
+          "El Hadji désigne un musulman qui a accompli le pèlerinage à La Mecque.",
+          "La Tidjaniyya est une confrérie musulmane fondée au Maghreb.",
+          "Un talibé est un disciple ; un khalife est un représentant du chef de la confrérie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Omar Tall naît vers 1797 et meurt en 1864. Quel âge a-t-il environ à sa mort ?",
+        "corrige_etapes": [
+          "On soustrait : $1864 - 1797 = 67$.",
+          "Il meurt donc vers soixante-sept ans.",
+          "Son jihad ne dure que les douze dernières années de sa vie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Médine, 1857",
+        "enonce": "Racontez le siège de Médine et ses conséquences.",
+        "corrige_etapes": [
+          "Les troupes d’Omar assiègent le fort français de Médine pendant près de trois mois.",
+          "Paul Holle résiste, puis Faidherbe arrive et délivre le fort le 18 juillet 1857.",
+          "Omar se tourne vers l’est et signe un traité en 1860 qui sépare les zones d’influence."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les faiblesses de l’empire",
+        "enonce": "Pourquoi l’empire d’El Hadji Omar est-il fragile ?",
+        "corrige_etapes": [
+          "Il est immense et peuplé de nombreux peuples qui acceptent mal sa domination.",
+          "Il est bâti en douze ans seulement et dépend d’un chef charismatique.",
+          "Après sa mort en 1864, les rivalités entre héritiers l’affaiblissent avant la conquête française."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Savant et chef de guerre",
+        "enonce": "Sujet : montrez qu’El Hadji Omar est à la fois un savant et un fondateur d’empire.",
+        "corrige_etapes": [
+          "Introduction : né vers 1797 à Halwar, Omar Tall devient un grand lettré puis un chef politique.",
+          "Savant : formation, pèlerinage de 1828-1838, khalife de la Tidjaniyya, auteur du Kitab al-Rimah.",
+          "Chef de guerre : jihad de 1852, conquêtes du Kaarta, de Ségou et du Macina, choc avec Faidherbe à Médine en 1857.",
+          "Conclusion : l’empire s’effondre après 1864 puis face à Archinard en 1890, mais la Tidjaniyya et la mémoire d’Omar durent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Où naît El Hadji Omar ?",
+        "options": [
+          "À Halwar, au Fouta Toro",
+          "À Saint-Louis",
+          "À Dakar",
+          "À Ségou"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Halwar, près de Podor."
+      },
+      {
+        "question": "Quelle confrérie propage-t-il ?",
+        "options": [
+          "La Tidjaniyya",
+          "Le Mouridisme",
+          "La Qadiriyya seulement",
+          "La Layène"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Tidjaniyya."
+      },
+      {
+        "question": "En quelle année lance-t-il son jihad ?",
+        "options": [
+          "1852",
+          "1776",
+          "1804",
+          "1889"
+        ],
+        "correctIndex": 0,
+        "explanation": "1852."
+      },
+      {
+        "question": "Quel fort français assiège-t-il en 1857 ?",
+        "options": [
+          "Médine",
+          "Saint-Louis",
+          "Gorée",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Médine, dans le Haut-Sénégal."
+      },
+      {
+        "question": "Quel gouverneur délivre Médine ?",
+        "options": [
+          "Faidherbe",
+          "Archinard",
+          "Gallieni",
+          "Brière de l’Isle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Louis Faidherbe."
+      },
+      {
+        "question": "Quelle capitale bambara prend-il en 1861 ?",
+        "options": [
+          "Ségou",
+          "Saint-Louis",
+          "Kansala",
+          "Hamdallaye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ségou."
+      },
+      {
+        "question": "Où meurt-il en 1864 ?",
+        "options": [
+          "À Deguembéré, près de Bandiagara",
+          "À La Mecque",
+          "À Saint-Louis",
+          "À Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Deguembéré."
+      },
+      {
+        "question": "Qui dirige l’empire après lui à Ségou ?",
+        "options": [
+          "Son fils Ahmadou",
+          "Lat Dior",
+          "Faidherbe",
+          "Samory"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ahmadou Tall."
+      },
+      {
+        "question": "Quel colonel prend Ségou en 1890 ?",
+        "options": [
+          "Archinard",
+          "Faidherbe",
+          "Lyautey",
+          "Gallieni"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le colonel Archinard."
+      },
+      {
+        "question": "Quel ouvrage écrit El Hadji Omar ?",
+        "options": [
+          "Le Kitab al-Rimah",
+          "L’Encyclopédie",
+          "Le Contrat social",
+          "Le Code noir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le livre des lances."
+      },
+      {
+        "question": "Où fonde-t-il sa communauté fortifiée ?",
+        "options": [
+          "À Dinguiraye",
+          "À Gorée",
+          "À Thiès",
+          "À Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Dinguiraye, en Guinée actuelle."
+      }
+    ],
+    "fiche_memo": [
+      "Né vers 1797 à Halwar ; pèlerinage 1828-1838 ; khalife de la Tidjaniyya.",
+      "Dinguiraye : communauté fortifiée, préparation du jihad.",
+      "1852 : jihad ; 1855 : Kaarta ; 1861 : Ségou ; 1862 : Macina.",
+      "1857 : siège de Médine, Faidherbe délivre le fort ; traité de 1860.",
+      "1864 : mort à Deguembéré ; fils Ahmadou à Ségou.",
+      "1890 : Archinard prend Ségou ; la Tidjaniyya reste vivante."
+    ],
+    "lexique": [
+      {
+        "terme": "El Hadji",
+        "definition": "Titre de celui qui a fait le pèlerinage à La Mecque."
+      },
+      {
+        "terme": "Tidjaniyya",
+        "definition": "Confrérie musulmane répandue en Afrique de l’Ouest."
+      },
+      {
+        "terme": "Talibé",
+        "definition": "Disciple d’un maître religieux."
+      },
+      {
+        "terme": "Khalife",
+        "definition": "Représentant ou successeur d’un chef religieux."
+      },
+      {
+        "terme": "Toucouleur",
+        "definition": "Nom donné aux Peuls du Fouta Toro et à leur empire."
+      },
+      {
+        "terme": "Soudan français",
+        "definition": "Colonie française de l’actuel Mali."
+      },
+      {
+        "terme": "Kitab al-Rimah",
+        "definition": "Livre d’El Hadji Omar sur la Tidjaniyya."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Début du jihad d’Omar ?",
+        "back": "1852."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où naît-il ?",
+        "back": "À Halwar, dans le Fouta Toro."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel fort assiège-t-il en 1857 ?",
+        "back": "Médine."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui lui succède à Ségou ?",
+        "back": "Son fils Ahmadou Tall."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1864 ?",
+        "back": "Mort d’Omar à Deguembéré."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment faire une biographie ?",
+        "back": "Situer, étapes datées, action, héritage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Retracer le parcours d’El Hadji Omar Tall, savant du Fouta Toro devenu fondateur d’un grand empire entre Sénégal et Niger, son affrontement avec la France à Médine en 1857 et la succession de son fils Ahmadou.",
+    "schemas": [
+      {
+        "id": "4e-hist-15-omar",
+        "titre": "La vie et l’empire d’El Hadji Omar Tall",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la vie et de l’empire d’El Hadji Omar Tall : naissance à Halwar, pèlerinage, Dinguiraye, jihad de 1852, siège de Médine en 1857, prise de Ségou en 1861, Hamdallaye en 1862, mort en 1864\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">El Hadji Omar Tall (vers 1797-1864)</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"150\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"240\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"330\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"420\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"510\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"600\" cy=\"95\" r=\"7\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vers 1797</text><text x=\"60\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Naissance</text><text x=\"60\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à Halwar</text>\n  <text x=\"150\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1828-1838</text><text x=\"150\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pèlerinage</text><text x=\"150\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">puis Sokoto</text>\n  <text x=\"240\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1852</text><text x=\"240\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad lancé</text><text x=\"240\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">depuis Dinguiraye</text>\n  <text x=\"330\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1857</text><text x=\"330\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Siège de</text><text x=\"330\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Médine</text>\n  <text x=\"420\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1861</text><text x=\"420\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"420\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ségou</text>\n  <text x=\"510\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1862</text><text x=\"510\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"510\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hamdallaye</text>\n  <text x=\"600\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1864</text><text x=\"600\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mort à</text><text x=\"600\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Deguembéré</text>\n  <rect x=\"20\" y=\"165\" width=\"330\" height=\"115\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un chef religieux</text><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Khalife de la Tidjaniyya</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour l’Afrique de l’Ouest</text><text x=\"185\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auteur du Kitab al-Rimah</text><text x=\"185\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Disciples (talibés) nombreux</text>\n  <rect x=\"370\" y=\"165\" width=\"330\" height=\"115\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un chef de guerre</text><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conquiert Bambouk, Kaarta, Ségou</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">puis le Macina</text><text x=\"535\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Se heurte à Faidherbe à Médine</text><text x=\"535\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité de 1860 avec les Français</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Son fils Ahmadou Tall dirige l’empire depuis Ségou jusqu’en 1890</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Vers 1797 : naissance à Halwar ; 1828-1838 : pèlerinage, Tidjaniyya ; Dinguiraye."
+          },
+          {
+            "num": 2,
+            "label": "1852 : jihad ; 1857 : Médine ; 1861 : Ségou ; 1862 : Hamdallaye ; 1864 : mort à Deguembéré."
+          },
+          {
+            "num": 3,
+            "label": "Un savant et un chef de guerre, dont le fils Ahmadou perd l’empire en 1890."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-16-tchaka-zoulou",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 16,
+    "titre_chapitre": "Tchaka et le mouvement zoulou",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer le royaume zoulou en Afrique australe au début du XIXe siècle.",
+      "Expliquer les innovations militaires et politiques de Tchaka.",
+      "Comprendre les conséquences régionales du Mfecane.",
+      "Décrire la fin de Tchaka et le destin du royaume zoulou."
+    ],
+    "prerequis": [
+      "Savoir situer l’Afrique australe sur une carte.",
+      "Les États africains au XIXe siècle (chapitres 10 à 15).",
+      "Notions d’armée, de régiment et de migration."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel pays actuel vivent les Zoulous ?",
+        "options": [
+          "L’Afrique du Sud",
+          "Le Sénégal",
+          "Le Maroc",
+          "Le Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout dans la province du KwaZulu-Natal."
+      },
+      {
+        "question": "Que signifie le mot « Mfecane » ?",
+        "options": [
+          "Écrasement, bouleversement",
+          "Paix",
+          "Mariage",
+          "Récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mot zoulou évoque un écrasement ou une dispersion."
+      },
+      {
+        "question": "Quelle arme courte remplace la lance de jet ?",
+        "options": [
+          "La sagaie à lame large",
+          "Le fusil",
+          "L’arc",
+          "Le canon"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’iklwa, sagaie courte pour le combat rapproché."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Tchaka, bâtisseur d’un État",
+        "introduction": [
+          "À l’autre bout du continent, dans le sud-est de l’Afrique, un chef de guerre transforme au début du XIXe siècle un petit clan en royaume puissant : c’est Tchaka, ou Shaka, roi des Zoulous."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "D’un petit clan à un royaume",
+            "contenu": [
+              "Les **Zoulous** appartiennent au groupe des peuples **nguni**, éleveurs et cultivateurs installés entre l’océan Indien et les montagnes du Drakensberg, dans l’actuel **Natal**. Au début du XIXe siècle, la région est surpeuplée, les pâturages manquent et des clans rivaux se disputent le bétail. Plusieurs chefs essaient de s’imposer, comme **Dingiswayo**, chef des Mthethwa, qui organise une confédération.",
+              "**Tchaka**, né vers 1787, fils d’un chef zoulou et d’une mère rejetée par sa famille, est élevé chez les Mthethwa et devient un redoutable guerrier. En **1816**, après la mort de son père, il prend la tête du clan zoulou, alors très petit. Après la mort de Dingiswayo (vers 1818), il bat ses rivaux, absorbe leurs clans et fonde un royaume unifié, dont la capitale est **kwaBulawayo**. En une dizaine d’années, il étend son autorité sur un vaste territoire, peuplé de plusieurs centaines de milliers d’habitants."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une nouvelle organisation du pouvoir",
+            "contenu": [
+              "Tchaka ne se contente pas de conquérir : il **réorganise** la société. Il brise l’autorité des chefs de clan et met tous les hommes au service du roi. Les jeunes sont enrôlés par **classes d’âge** dans des **régiments** (*amabutho*), qui vivent dans des camps militaires, ne se marient qu’avec l’autorisation du roi et obéissent à une discipline sévère. Les vaincus sont intégrés au royaume, et leurs jeunes rejoignent l’armée zouloue, ce qui renforce l’unité.",
+              "Le roi dispose ainsi d’une armée permanente, fidèle à lui seul, financée par le butin de guerre et par le bétail confisqué. Des chefs de district, nommés par lui, administrent le royaume. Le souverain rend aussi la justice et dirige les grandes cérémonies, comme la fête des premiers fruits. Ces réformes font du royaume zoulou un des États les mieux organisés d’Afrique australe."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que Tchaka a « inventé » la guerre en Afrique : ses innovations sont une adaptation de pratiques existantes, poussées avec une grande rigueur. Ne confondez pas Zoulous et Boers : les Zoulous sont un peuple africain, les Boers des colons d’origine néerlandaise. Enfin, ne datez pas Tchaka du XVIIIe siècle : il règne de 1816 à 1828.",
+            "tableau": {
+              "titre": "Les réformes de Tchaka",
+              "headers": [
+                "Domaine",
+                "Réforme",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Armée",
+                  "Régiments par classes d’âge",
+                  "Discipline et loyauté envers le roi"
+                ],
+                [
+                  "Armement",
+                  "Sagaie courte et grand bouclier",
+                  "Combat rapproché efficace"
+                ],
+                [
+                  "Tactique",
+                  "Tête de buffle",
+                  "Encerclement de l’ennemi"
+                ],
+                [
+                  "Pouvoir",
+                  "Autorité des chefs de clan réduite",
+                  "Royaume unifié"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-16-buffle"
+        ]
+      },
+      {
+        "titre": "Une armée révolutionnaire",
+        "introduction": [
+          "La puissance de Tchaka repose sur une réforme militaire profonde, qui inspire encore l’étude de l’histoire des guerres africaines."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Armes et tactiques",
+            "contenu": [
+              "Tchaka remplace la longue **lance de jet**, qu’on lance de loin avant de fuir, par une **sagaie courte** à large lame, l’**iklwa**, qu’on utilise pour frapper de près. Les guerriers portent un grand **bouclier** en peau de bœuf (*isihlangu*), qui protège le corps et permet de repousser l’ennemi. Ils s’entraînent à marcher pieds nus sur de longues distances, jusqu’à cinquante kilomètres par jour, pour surprendre l’adversaire.",
+              "Il invente aussi la tactique dite de la **tête de buffle** : l’armée est divisée en trois parties. Le **centre** (la « poitrine ») attaque de front pour fixer l’ennemi. Deux **ailes** (les « cornes ») le contournent rapidement pour l’encercler. La **réserve** (les « reins »), placée en arrière, intervient là où c’est nécessaire. Cette manœuvre permet de battre des armées bien plus nombreuses, mais elle demande une discipline très forte."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un pouvoir autoritaire",
+            "contenu": [
+              "Le règne de Tchaka est brutal. Il punit sévèrement la désobéissance, et il fait exécuter des opposants réels ou supposés. Les guerres qu’il mène, sans cesse renouvelées, épuisent la population. Après la mort de sa mère Nandi, en 1827, il impose un deuil extrême, avec des exécutions, qui choque même ses proches. Les historiens discutent de la part de légende dans ces récits, car beaucoup ont été écrits par des Européens hostiles.",
+              "Il est assassiné en **1828** par ses demi-frères **Dingane** et **Mhlangana**, lassés de sa dureté, qui lui reprochent aussi de n’avoir pas laissé d’héritier. Dingane devient roi. Le royaume zoulou survit à Tchaka, mais il est désormais menacé par les colons européens."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance de marche",
+                "enonce": "Un régiment zoulou marche 50 km par jour pendant 4 jours. Quelle distance parcourt-il ?",
+                "etapes": [
+                  "$50 \\times 4 = 200$."
+                ],
+                "conclusion": "Le régiment parcourt 200 km en quatre jours, ce qui lui donne un grand avantage de vitesse."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le Mfecane et le destin du royaume zoulou",
+        "introduction": [
+          "Les conquêtes de Tchaka et la pression sur les peuples voisins provoquent des migrations massives en Afrique australe et centrale."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le Mfecane : un bouleversement régional",
+            "contenu": [
+              "Le **Mfecane** (« écrasement »), de 1815 à 1840 environ, désigne la période de guerres et de déplacements de populations qui suit la montée du royaume zoulou. Les clans vaincus ou menacés fuient et fondent à leur tour de nouveaux États, en utilisant souvent des méthodes zouloues. **Mzilikazi** et ses **Ndébélé** s’installent au Transvaal puis dans l’actuel Zimbabwe. **Moshoeshoe** rassemble des réfugiés dans les montagnes et fonde le royaume des **Basotho** (Lesotho). **Soshangane** crée l’État de **Gaza** au Mozambique. Les **Ngoni** de Zwangendaba migrent jusqu’au Malawi et à la Tanzanie.",
+              "Les conséquences sont lourdes : des régions entières sont dépeuplées, des peuples sont dispersés, des royaumes naissent et disparaissent. Les historiens modernes pensent que les causes du Mfecane ne sont pas seulement le rôle de Tchaka : la sécheresse, la pression démographique et le commerce avec les Portugais et les Européens du Cap jouent aussi un rôle."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les Zoulous face aux Boers et aux Britanniques",
+            "contenu": [
+              "Après 1835, les **Boers**, colons d’origine néerlandaise venus de la colonie du Cap, migrent vers l’intérieur (le **Grand Trek**) et se heurtent aux Zoulous. En **1838**, ils battent l’armée de Dingane à **Blood River**. Plus tard, les Britanniques s’installent au Natal. En **1879**, les Zoulous du roi **Cetshwayo** infligent une grande défaite à une armée britannique à **Isandlwana**, mais ils sont vaincus quelques mois plus tard à **Ulundi**. Le royaume est annexé par les Britanniques en 1887.",
+              "Aujourd’hui, les Zoulous forment le peuple le plus nombreux d’Afrique du Sud, avec près de dix millions de personnes. Tchaka est considéré comme un héros national par beaucoup, et son nom est donné à des rues, à des aéroports et à des établissements. Au Sénégal, la poésie de Léopold Sédar Senghor, avec son poème *Chaka*, a fait de lui un symbole du grand roi africain, ce qui montre que son histoire dépasse les frontières de l’Afrique australe."
+            ],
+            "methode": {
+              "titre": "Mener une étude de cas",
+              "etapes": [
+                "Situer le cas dans l’espace et le temps (Natal, 1816-1828).",
+                "Expliquer comment le chef arrive au pouvoir et ce qu’il innove.",
+                "Décrire les conséquences régionales (Mfecane) avec des exemples.",
+                "Conclure sur la portée et les limites de son action."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer et dater",
+        "enonce": "Où se trouve le royaume zoulou ? Donnez la date de l’arrivée au pouvoir de Tchaka et celle de sa mort.",
+        "corrige_etapes": [
+          "Le royaume zoulou est en Afrique australe, dans l’actuel Natal, en Afrique du Sud.",
+          "Tchaka prend la tête du clan zoulou en 1816.",
+          "Il est assassiné en 1828 par ses demi-frères Dingane et Mhlangana."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : impi ou régiment, iklwa, Mfecane, classe d’âge.",
+        "corrige_etapes": [
+          "Un régiment (amabutho) est un groupe de guerriers de même âge, sous les ordres du roi.",
+          "L’iklwa est la sagaie courte à large lame utilisée pour le combat rapproché.",
+          "Le Mfecane désigne les guerres et migrations des années 1815-1840 ; une classe d’âge regroupe des jeunes nés à la même époque."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années dure le règne de Tchaka (1816-1828) ?",
+        "corrige_etapes": [
+          "On soustrait : $1828 - 1816 = 12$ ans.",
+          "Son règne dure douze ans.",
+          "En si peu de temps, il crée un royaume puissant et provoque le Mfecane."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La tête de buffle",
+        "enonce": "Expliquez comment fonctionne la tactique de la tête de buffle.",
+        "corrige_etapes": [
+          "La poitrine, au centre, attaque de front et fixe l’ennemi.",
+          "Les deux cornes, sur les côtés, le contournent rapidement et l’encerclent.",
+          "La réserve, à l’arrière, intervient si besoin ; la discipline des régiments rend la manœuvre possible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les effets du Mfecane",
+        "enonce": "Citez trois conséquences du Mfecane.",
+        "corrige_etapes": [
+          "Des peuples fuient et se dispersent, ce qui dépeuple certaines régions.",
+          "De nouveaux royaumes naissent : Ndébélé de Mzilikazi, Basotho de Moshoeshoe, Gaza de Soshangane.",
+          "Les Ngoni migrent jusqu’au Malawi et à la Tanzanie, ce qui étend les méthodes zouloues."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Tchaka, roi des Zoulous",
+        "enonce": "Sujet : présentez l’œuvre de Tchaka et ses conséquences en Afrique australe.",
+        "corrige_etapes": [
+          "Introduction : en 1816, Tchaka prend la tête d’un petit clan zoulou du Natal.",
+          "Première partie : unification du royaume, régiments par classes d’âge, sagaie courte, grand bouclier, tactique de la tête de buffle, pouvoir autoritaire.",
+          "Deuxième partie : le Mfecane, migrations des Ndébélé, des Basotho, des Gaza et des Ngoni, mort de Tchaka en 1828, puis guerres contre les Boers (Blood River, 1838) et les Britanniques (Isandlwana et Ulundi, 1879).",
+          "Conclusion : Tchaka reste un symbole du grand roi africain, comme dans le poème de Senghor."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année Tchaka prend-il la tête des Zoulous ?",
+        "options": [
+          "1816",
+          "1776",
+          "1852",
+          "1891"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1816."
+      },
+      {
+        "question": "En quelle année est-il assassiné ?",
+        "options": [
+          "1828",
+          "1816",
+          "1838",
+          "1879"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1828."
+      },
+      {
+        "question": "Quelle tactique invente-t-il ?",
+        "options": [
+          "La tête de buffle",
+          "Le carré",
+          "La phalange",
+          "La charge de cavalerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poitrine, cornes et réserve."
+      },
+      {
+        "question": "Quelle arme courte utilise-t-il ?",
+        "options": [
+          "L’iklwa",
+          "Le fusil",
+          "Le canon",
+          "L’arc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sagaie courte à large lame."
+      },
+      {
+        "question": "Que signifie « Mfecane » ?",
+        "options": [
+          "Écrasement",
+          "Fête",
+          "Commerce",
+          "Mariage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Période de guerres et de migrations."
+      },
+      {
+        "question": "Qui fonde le royaume des Basotho ?",
+        "options": [
+          "Moshoeshoe",
+          "Mzilikazi",
+          "Zwangendaba",
+          "Dingane"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moshoeshoe, au Lesotho."
+      },
+      {
+        "question": "Qui sont les Boers ?",
+        "options": [
+          "Des colons d’origine néerlandaise",
+          "Un peuple zoulou",
+          "Des marchands arabes",
+          "Des soldats français"
+        ],
+        "correctIndex": 0,
+        "explanation": "Colons du Cap."
+      },
+      {
+        "question": "Quelle bataille de 1838 oppose Boers et Zoulous ?",
+        "options": [
+          "Blood River",
+          "Isandlwana",
+          "Danki",
+          "Tondibi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Blood River."
+      },
+      {
+        "question": "Quel poète sénégalais écrit un poème sur Chaka ?",
+        "options": [
+          "Léopold Sédar Senghor",
+          "Birago Diop",
+          "Cheikh Hamidou Kane",
+          "Ousmane Sembène"
+        ],
+        "correctIndex": 0,
+        "explanation": "Senghor, dans le recueil Éthiopiques."
+      },
+      {
+        "question": "Qui assassine Tchaka ?",
+        "options": [
+          "Ses demi-frères Dingane et Mhlangana",
+          "Les Boers",
+          "Les Britanniques",
+          "Mzilikazi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ses demi-frères."
+      },
+      {
+        "question": "Quelle bataille de 1879 est une victoire zouloue ?",
+        "options": [
+          "Isandlwana",
+          "Ulundi",
+          "Blood River",
+          "Waterloo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Zoulous battent les Britanniques à Isandlwana."
+      }
+    ],
+    "fiche_memo": [
+      "Zoulous : peuple nguni du Natal (Afrique du Sud) ; Tchaka roi de 1816 à 1828.",
+      "Réformes : régiments par classes d’âge, iklwa, grand bouclier, discipline.",
+      "Tactique de la tête de buffle : poitrine, deux cornes, réserve.",
+      "Mfecane (vers 1815-1840) : migrations, royaumes ndébélé, basotho, gaza, ngoni.",
+      "1828 : Tchaka assassiné ; 1838 : Blood River ; 1879 : Isandlwana et Ulundi.",
+      "Royaume annexé par les Britanniques en 1887 ; Tchaka, symbole pour Senghor."
+    ],
+    "lexique": [
+      {
+        "terme": "Nguni",
+        "definition": "Groupe de peuples d’Afrique australe dont font partie les Zoulous."
+      },
+      {
+        "terme": "Impi",
+        "definition": "Armée ou régiment zoulou."
+      },
+      {
+        "terme": "Iklwa",
+        "definition": "Sagaie courte à large lame."
+      },
+      {
+        "terme": "Mfecane",
+        "definition": "Période de guerres et de migrations en Afrique australe (1815-1840)."
+      },
+      {
+        "terme": "Boers",
+        "definition": "Colons d’origine néerlandaise installés en Afrique du Sud."
+      },
+      {
+        "terme": "Classe d’âge",
+        "definition": "Groupe de jeunes nés à la même époque."
+      },
+      {
+        "terme": "Grand Trek",
+        "definition": "Migration des Boers vers l’intérieur à partir de 1835."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Début du règne de Tchaka ?",
+        "back": "1816."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la tête de buffle ?",
+        "back": "Une tactique d’encerclement : poitrine, cornes, réserve."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le Mfecane ?",
+        "back": "Guerres et migrations en Afrique australe, 1815-1840."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1828 ?",
+        "back": "Tchaka est assassiné."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où vivent les Zoulous ?",
+        "back": "Dans le Natal, en Afrique du Sud."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment mener une étude de cas ?",
+        "back": "Situer, innovations, conséquences, portée."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Étudier la formation du royaume zoulou en Afrique australe sous Tchaka, ses innovations militaires, le Mfecane qui bouleverse la région et la fin de Tchaka en 1828, puis le sort du royaume zoulou face aux Boers et aux Britanniques.",
+    "schemas": [
+      {
+        "id": "4e-hist-16-buffle",
+        "titre": "La tactique de la tête de buffle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la tactique zouloue en tête de buffle : une poitrine au centre, deux cornes qui encerclent l’ennemi et une réserve à l’arrière, et des conséquences du Mfecane\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Tchaka et la tactique de la tête de buffle</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"170\" rx=\"10\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le champ de bataille</text>\n  <rect x=\"130\" y=\"130\" width=\"110\" height=\"26\" rx=\"5\" fill=\"#E85D3F\"/><text x=\"185\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Poitrine (centre)</text>\n  <rect x=\"40\" y=\"95\" width=\"30\" height=\"75\" rx=\"5\" fill=\"#3B82F6\"/><rect x=\"300\" y=\"95\" width=\"30\" height=\"75\" rx=\"5\" fill=\"#3B82F6\"/>\n  <text x=\"55\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Corne</text><text x=\"315\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Corne</text>\n  <rect x=\"140\" y=\"180\" width=\"90\" height=\"20\" rx=\"5\" fill=\"#10B981\"/><text x=\"185\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Réserve (reins)</text>\n  <rect x=\"140\" y=\"72\" width=\"90\" height=\"26\" rx=\"5\" fill=\"#0F172A\"/><text x=\"185\" y=\"89\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Armée ennemie</text>\n  <path d=\"M70 115 Q120 85 150 100\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/><path d=\"M300 115 Q250 85 220 100\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les innovations de Tchaka</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Régiments par classes d’âge</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sagaie courte (iklwa) pour le corps à corps</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand bouclier en peau de bœuf</text><text x=\"535\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Discipline, entraînement, marches rapides</text><text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée loyale au roi, pas au clan</text><text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Capitale : kwaBulawayo</text>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"55\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mfecane (vers 1815-1840) : migrations et nouveaux royaumes</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ndébélé de Mzilikazi, Sotho de Moshoeshoe, Ngoni de Zwangendaba, Gaza de Soshangane</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Afrique australe : à plus de 7 000 km du Sénégal</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La poitrine attaque de front, les deux cornes encerclent, la réserve intervient à l’arrière."
+          },
+          {
+            "num": 2,
+            "label": "Innovations de Tchaka : régiments par classes d’âge, iklwa, grand bouclier, discipline."
+          },
+          {
+            "num": 3,
+            "label": "Mfecane : migrations et naissance des royaumes ndébélé, basotho, gaza et ngoni."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-17-royaumes-afrique-xixe",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 17,
+    "titre_chapitre": "De la formation des royaumes au milieu du XIXe siècle",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer des États africains actifs vers 1850 et leurs réformes.",
+      "Expliquer le passage de la traite au commerce légitime.",
+      "Décrire le rôle des explorateurs européens.",
+      "Montrer comment les rivalités européennes préparent la colonisation."
+    ],
+    "prerequis": [
+      "La traite et son abolition (chapitres 4 à 8).",
+      "Les États de Sénégambie et de l’Ouest (chapitres 10 à 16).",
+      "Lire une carte politique de l’Afrique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie « abolir » ?",
+        "options": [
+          "Supprimer légalement",
+          "Agrandir",
+          "Acheter",
+          "Cultiver"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abolir, c’est supprimer par la loi."
+      },
+      {
+        "question": "Quelle culture devient la première exportation du Sénégal au XIXe siècle ?",
+        "options": [
+          "L’arachide",
+          "Le cacao",
+          "Le café",
+          "Le coton industriel"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’arachide, vendue pour l’huile."
+      },
+      {
+        "question": "Quel pays est dirigé par Méhémet Ali de 1805 à 1848 ?",
+        "options": [
+          "L’Égypte",
+          "Le Maroc",
+          "Le Sénégal",
+          "Le Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Méhémet Ali modernise l’Égypte."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des États africains actifs vers 1850",
+        "introduction": [
+          "On imagine souvent une Afrique figée avant la colonisation. En réalité, vers 1850, de nombreux États africains se réforment, s’arment et commercent activement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Égypte, Éthiopie et Afrique de l’Est",
+            "contenu": [
+              "En **Égypte**, le pacha **Méhémet Ali** (1805-1848), officier d’origine albanaise au service de l’Empire ottoman, modernise le pays : armée de type européen, écoles techniques, usines, irrigation, culture du coton. Il conquiert le Soudan en 1820-1822 et fonde Khartoum. En **Éthiopie**, l’empereur **Théodoros II** (1855-1868) met fin à une longue période de divisions, réunifie le royaume et tente de moderniser son armée avec l’aide d’artisans européens. Dans les Grands Lacs, le royaume du **Buganda** du roi Mutesa Ier (1856-1884) devient puissant grâce à son administration et à ses armes à feu.",
+              "Sur la côte de l’océan Indien, **Zanzibar** devient un grand centre de commerce sous le sultan Sayyid Saïd (1806-1856), qui y développe les plantations de **clous de girofle** et le commerce de l’ivoire avec l’intérieur. À Madagascar, le royaume **merina** du roi Radama Ier (1810-1828), qui s’appuie sur des conseillers britanniques, unifie l’île et crée des écoles. Ces États montrent que l’Afrique cherche à se renforcer avant la colonisation."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le golfe de Guinée et la Sénégambie",
+            "contenu": [
+              "Dans le golfe de Guinée, le royaume **ashanti** (Asante), centré sur Kumasi, reste puissant. Il contrôle le commerce de l’or et de la cola, mais il lutte contre les Britanniques installés sur la côte. Le **Dahomey**, dirigé par le roi **Ghézo** (1818-1858), organise une armée permanente et tire sa richesse d’abord de la traite puis de l’huile de palme. Dans les villes yoruba, comme Ibadan, des États rivaux s’affrontent. À l’ouest, le **Liberia** (1847) et **Freetown** accueillent d’anciens esclaves libérés.",
+              "En Sénégambie, les royaumes du **Cayor**, du **Baol**, du **Sine**, du **Saloum**, le Fouta Toro et l’empire d’**El Hadji Omar** forment un ensemble de forces actives. Ils commercent avec Saint-Louis, Gorée et Rufisque, négocient avec Faidherbe ou résistent. Les marchands wolofs, les armateurs de Gorée et de Saint-Louis, les **signares** et les **habitants** jouent un rôle important dans les échanges. L’Afrique n’est donc pas passive : elle est active et diverse."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que l’Afrique « n’avait pas d’histoire » avant la colonisation. Les États cités ici s’organisent, se réforment et commercent. Évitez cependant de généraliser : l’Égypte, l’Éthiopie et le Dahomey sont très différents. Enfin, n’oubliez pas que plusieurs de ces États reposent aussi sur l’esclavage domestique et sur la guerre.",
+            "tableau": {
+              "titre": "Quelques États africains vers 1850",
+              "headers": [
+                "État",
+                "Dirigeant",
+                "Particularité",
+                "Région"
+              ],
+              "rows": [
+                [
+                  "Égypte",
+                  "Méhémet Ali (1805-1848)",
+                  "Armée, écoles, coton",
+                  "Nord-Est"
+                ],
+                [
+                  "Éthiopie",
+                  "Théodoros II (1855-1868)",
+                  "Réunification du royaume",
+                  "Corne de l’Afrique"
+                ],
+                [
+                  "Asante",
+                  "Rois ashanti",
+                  "Or, cola, résistance aux Britanniques",
+                  "Golfe de Guinée"
+                ],
+                [
+                  "Dahomey",
+                  "Ghézo (1818-1858)",
+                  "Armée permanente, huile de palme",
+                  "Golfe de Guinée"
+                ],
+                [
+                  "Zanzibar",
+                  "Sayyid Saïd",
+                  "Girofle, ivoire",
+                  "Océan Indien"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-17-afrique1850"
+        ]
+      },
+      {
+        "titre": "Le passage au commerce légitime",
+        "introduction": [
+          "Avec l’interdiction de la traite, les Européens ne cherchent plus des captifs, mais des matières premières pour leur industrie. On parle de « commerce légitime »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Huile de palme, arachide et autres produits",
+            "contenu": [
+              "L’industrie européenne, en pleine révolution industrielle, a besoin de **lubrifiants** pour ses machines, de **savon**, de **bougies** et de **matières grasses**. Elle trouve en Afrique l’**huile de palme** (golfe de Guinée, delta du Niger, Dahomey), l’**arachide** (Sénégambie), le **caoutchouc**, l’**ivoire**, le **coton** et la **gomme arabique**. Les maisons de commerce de Marseille, de Bordeaux, de Liverpool installent des comptoirs sur la côte. Ce commerce remplace progressivement celui des captifs, mais il est parfois poursuivi en parallèle.",
+              "Au Sénégal, l’**arachide** se développe dès les années 1840-1850 : les paysans wolofs du Cayor et du Baol, les Sérères du Sine et les cultivateurs du Saloum la cultivent pour l’exporter par Saint-Louis, Gorée et Rufisque. Elle devient la première exportation du pays et transforme la vie rurale. Les Français y voient une source de profits et un moyen d’étendre leur influence. Cette culture marque un tournant, qui aboutit plus tard au bassin arachidier autour de Kaolack et de Diourbel."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des effets contrastés",
+            "contenu": [
+              "Le commerce légitime apporte des **revenus nouveaux** aux paysans, aux marchands et aux rois, qui s’enrichissent avec les droits de douane. De nouvelles classes de marchands apparaissent. Mais il a aussi des **effets négatifs** : les cultures d’exportation remplacent parfois les cultures vivrières, les prix des matières premières sont fixés en Europe, et les paysans deviennent dépendants des commerçants et des crédits. L’esclavage domestique se maintient et même augmente dans certaines régions pour produire l’huile de palme ou l’arachide.",
+              "Surtout, les Européens veulent contrôler ce commerce. Ils signent des traités, installent des forts et des douanes, et exigent la liberté de circulation sur les fleuves. Les rois africains perdent une partie de leur indépendance économique, ce qui prépare les conflits politiques de la fin du siècle."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une augmentation",
+                "enonce": "Un port exporte 2 000 tonnes d’arachides une année, puis 6 000 tonnes dix ans plus tard. Par combien l’exportation est-elle multipliée ?",
+                "etapes": [
+                  "On divise : $\\dfrac{6\\,000}{2\\,000} = 3$."
+                ],
+                "conclusion": "Les exportations sont multipliées par 3 en dix ans, ce qui montre la rapidité du changement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Exploration et rivalités européennes",
+        "introduction": [
+          "À partir de la fin du XVIIIe siècle, des Européens parcourent l’intérieur du continent. Leurs récits préparent la conquête."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les explorateurs",
+            "contenu": [
+              "L’Écossais **Mungo Park** remonte le Niger en 1796 et en 1805, où il meurt. Le Français **René Caillié** atteint **Tombouctou** en 1828 en se faisant passer pour un musulman, puis traverse le Sahara. L’Allemand **Heinrich Barth** parcourt le Sahara et le Soudan de 1850 à 1855. Le Britannique **David Livingstone** traverse l’Afrique australe de 1841 à 1873 et fait connaître les chutes Victoria. **Henry Morton Stanley** descend le Congo (1874-1877) et travaillera ensuite pour le roi des Belges Léopold II.",
+              "Ces explorateurs ne « découvrent » pas des terres vides : ils s’appuient sur des guides, des interprètes, des porteurs et des chefs locaux. Leurs livres, leurs cartes et leurs récits informent l’Europe sur les richesses, les routes et les peuples du continent, et incitent des gouvernements à y intervenir."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les ambitions européennes",
+            "contenu": [
+              "Dans les années 1850, **Faidherbe**, gouverneur du Sénégal (1854-1861 puis 1863-1865), mène une politique de conquête sur le fleuve : il bat le Walo, soumet une partie du Cayor, bâtit des forts, signe des traités avec El Hadji Omar et organise des troupes africaines, les **tirailleurs sénégalais** (1857). La Grande-Bretagne étend son influence sur la Gambie et le golfe de Guinée. La France s’installe à Libreville (1849) et à Porto-Novo. L’Allemagne, la Belgique et l’Italie s’intéressent à leur tour au continent.",
+              "Vers 1880, ces ambitions se heurtent : c’est la **course à l’Afrique**, qui aboutira à la **conférence de Berlin** (1884-1885) et au partage du continent. Le milieu du siècle apparaît donc comme une période charnière : l’Afrique dispose d’États actifs, mais l’Europe, enrichie par la révolution industrielle, prépare son expansion."
+            ],
+            "methode": {
+              "titre": "Analyser une carte de l’Afrique vers 1850",
+              "etapes": [
+                "Lire le titre, la date et la légende.",
+                "Repérer les États africains et les comptoirs européens.",
+                "Comparer avec une carte de 1914 pour voir l’évolution.",
+                "Conclure sur l’équilibre entre Africains et Européens."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "États et dirigeants",
+        "enonce": "Associez : Méhémet Ali, Théodoros II, Ghézo, Sayyid Saïd.",
+        "corrige_etapes": [
+          "Méhémet Ali : Égypte, modernise l’armée et cultive le coton.",
+          "Théodoros II : Éthiopie, réunifie le royaume ; Ghézo : Dahomey, armée permanente.",
+          "Sayyid Saïd : Zanzibar, plantations de girofle et commerce de l’ivoire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : commerce légitime, matière première, explorateur, comptoir.",
+        "corrige_etapes": [
+          "Le commerce légitime est le commerce de produits agricoles et de matières premières qui remplace la traite.",
+          "Une matière première est un produit brut utilisé par l’industrie (huile, arachide, caoutchouc).",
+          "Un explorateur parcourt des régions peu connues de ses compatriotes ; un comptoir est un poste de commerce fortifié."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul d’une multiplication",
+        "enonce": "Les exportations d’arachides passent de 1 500 à 7 500 tonnes. Par combien sont-elles multipliées ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{7\\,500}{1\\,500} = 5$.",
+          "Les exportations sont multipliées par cinq.",
+          "Cette croissance transforme l’agriculture sénégalaise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "De la traite au commerce légitime",
+        "enonce": "Expliquez pourquoi les Européens passent de la traite au commerce de produits agricoles.",
+        "corrige_etapes": [
+          "La traite est interdite par plusieurs pays, comme l’Angleterre en 1807 et la France en 1848.",
+          "L’industrie européenne a besoin d’huile, de savon et de matières premières.",
+          "Les maisons de commerce achètent donc l’huile de palme, l’arachide, l’ivoire et le caoutchouc."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les effets de l’arachide",
+        "enonce": "Citez deux effets positifs et deux effets négatifs de l’essor de l’arachide au Sénégal.",
+        "corrige_etapes": [
+          "Positifs : revenus nouveaux pour les paysans et les marchands, développement des ports comme Rufisque.",
+          "Négatifs : recul des cultures vivrières, dépendance aux prix fixés en Europe.",
+          "L’esclavage domestique peut aussi augmenter pour fournir la main-d’œuvre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une Afrique active avant la conquête",
+        "enonce": "Sujet : montrez que l’Afrique du milieu du XIXe siècle est active et que l’Europe prépare déjà son expansion.",
+        "corrige_etapes": [
+          "Introduction : vers 1850, l’Afrique n’est pas figée, mais l’Europe industrialisée s’intéresse à ses ressources.",
+          "Première partie : États actifs (Égypte de Méhémet Ali, Éthiopie de Théodoros II, Dahomey, Asante, Buganda, Zanzibar, royaumes sénégambiens).",
+          "Deuxième partie : commerce légitime (huile de palme, arachide), explorateurs (Caillié, Barth, Livingstone, Stanley), politique de Faidherbe à partir de 1854.",
+          "Conclusion : cette période prépare la conférence de Berlin (1884-1885) et le partage du continent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui dirige l’Égypte de 1805 à 1848 ?",
+        "options": [
+          "Méhémet Ali",
+          "Théodoros II",
+          "Ghézo",
+          "Mutesa Ier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Méhémet Ali."
+      },
+      {
+        "question": "Quelle culture domine les exportations du Sénégal ?",
+        "options": [
+          "L’arachide",
+          "Le cacao",
+          "Le thé",
+          "Le blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’arachide."
+      },
+      {
+        "question": "Que produit-on à Zanzibar ?",
+        "options": [
+          "Des clous de girofle",
+          "Du blé",
+          "Du pétrole",
+          "De l’acier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Girofle, ivoire."
+      },
+      {
+        "question": "Quel explorateur français atteint Tombouctou en 1828 ?",
+        "options": [
+          "René Caillié",
+          "Livingstone",
+          "Stanley",
+          "Barth"
+        ],
+        "correctIndex": 0,
+        "explanation": "René Caillié."
+      },
+      {
+        "question": "Qui descend le fleuve Congo en 1874-1877 ?",
+        "options": [
+          "Stanley",
+          "Mungo Park",
+          "Caillié",
+          "Faidherbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Henry Morton Stanley."
+      },
+      {
+        "question": "Quel pays est dirigé par Théodoros II ?",
+        "options": [
+          "L’Éthiopie",
+          "Le Dahomey",
+          "Le Sénégal",
+          "Madagascar"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Éthiopie."
+      },
+      {
+        "question": "Que signifie « commerce légitime » ?",
+        "options": [
+          "Commerce de produits agricoles après la traite",
+          "Commerce de captifs",
+          "Commerce de guerre",
+          "Vol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il remplace la traite."
+      },
+      {
+        "question": "Quand Faidherbe devient-il gouverneur du Sénégal ?",
+        "options": [
+          "1854",
+          "1659",
+          "1960",
+          "1889"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1854."
+      },
+      {
+        "question": "Que sont les tirailleurs sénégalais, créés en 1857 ?",
+        "options": [
+          "Des soldats africains de l’armée française",
+          "Des marchands",
+          "Des marabouts",
+          "Des griots"
+        ],
+        "correctIndex": 0,
+        "explanation": "Troupes recrutées par Faidherbe."
+      },
+      {
+        "question": "Quelle conférence partage l’Afrique en 1884-1885 ?",
+        "options": [
+          "Berlin",
+          "Vienne",
+          "Paris",
+          "Versailles"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conférence de Berlin."
+      },
+      {
+        "question": "Quelle huile vient du golfe de Guinée ?",
+        "options": [
+          "L’huile de palme",
+          "L’huile d’olive",
+          "L’huile de colza",
+          "L’huile de tournesol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dahomey, delta du Niger."
+      }
+    ],
+    "fiche_memo": [
+      "Vers 1850 : États actifs (Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar).",
+      "Commerce légitime : huile de palme, arachide, gomme, ivoire, girofle.",
+      "Arachide : première exportation du Sénégal ; bassin arachidier plus tard.",
+      "Explorateurs : Park, Caillié (Tombouctou 1828), Barth, Livingstone, Stanley.",
+      "Faidherbe (1854) : conquête du fleuve, tirailleurs sénégalais (1857).",
+      "Course à l’Afrique : conférence de Berlin (1884-1885)."
+    ],
+    "lexique": [
+      {
+        "terme": "Commerce légitime",
+        "definition": "Commerce de produits agricoles et de matières premières qui remplace la traite."
+      },
+      {
+        "terme": "Matière première",
+        "definition": "Produit brut utilisé par l’industrie."
+      },
+      {
+        "terme": "Explorateur",
+        "definition": "Voyageur qui parcourt des régions peu connues de son pays."
+      },
+      {
+        "terme": "Pacha",
+        "definition": "Gouverneur ottoman, comme Méhémet Ali en Égypte."
+      },
+      {
+        "terme": "Tirailleur sénégalais",
+        "definition": "Soldat africain recruté par l’armée française dès 1857."
+      },
+      {
+        "terme": "Bassin arachidier",
+        "definition": "Région de forte culture de l’arachide, autour de Kaolack et de Diourbel."
+      },
+      {
+        "terme": "Partage de l’Afrique",
+        "definition": "Répartition du continent entre puissances européennes, à partir de 1884."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Personnage",
+        "front": "Qui modernise l’Égypte ?",
+        "back": "Méhémet Ali."
+      },
+      {
+        "tag": "Notion",
+        "front": "Qu’est-ce que le commerce légitime ?",
+        "back": "Commerce de produits agricoles qui remplace la traite."
+      },
+      {
+        "tag": "Produit",
+        "front": "Première exportation du Sénégal ?",
+        "back": "L’arachide."
+      },
+      {
+        "tag": "Date",
+        "front": "Qui atteint Tombouctou en 1828 ?",
+        "back": "René Caillié."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1884-1885 ?",
+        "back": "Conférence de Berlin."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment lire une carte ancienne ?",
+        "back": "Titre, légende, États et comptoirs, comparaison."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Montrer que l’Afrique du milieu du XIXe siècle compte des États dynamiques, expliquer le passage de la traite au commerce des produits agricoles et comprendre comment l’exploration et les rivalités européennes annoncent la conquête coloniale.",
+    "schemas": [
+      {
+        "id": "4e-hist-17-afrique1850",
+        "titre": "L’Afrique vers 1850",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Afrique vers 1850 : États dynamiques (Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar), passage de la traite au commerce légitime, explorateurs et rivalités européennes annonçant la conquête\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Afrique vers 1850 : des États en mouvement</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">États modernisateurs</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Égypte de Méhémet Ali</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Éthiopie de Théodoros II</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Asante, Dahomey</text><text x=\"127\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Buganda, Zanzibar</text><text x=\"127\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Armées, impôts, écoles</text>\n  <line x1=\"240\" y1=\"105\" x2=\"248\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,97 262,105 248,113\" fill=\"#0F172A\"/>\n  <rect x=\"265\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"372\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Commerce légitime</text><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Huile de palme (golfe de Guinée)</text><text x=\"372\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arachide, gomme (Sénégambie)</text><text x=\"372\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ivoire, caoutchouc, clous de girofle</text><text x=\"372\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Fin progressive de la traite</text>\n  <line x1=\"485\" y1=\"105\" x2=\"493\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,97 507,105 493,113\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"40\" width=\"190\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Appétits européens</text><text x=\"605\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explorateurs : Caillié,</text><text x=\"605\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barth, Livingstone, Stanley</text><text x=\"605\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Forts, traités, rivalités</text><text x=\"605\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Annonce de la conquête</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Au Sénégal vers 1850</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’arachide devient la première exportation : Saint-Louis, Gorée, Rufisque, Kaolack plus tard</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Faidherbe, gouverneur dès 1854, étend le contrôle français sur le fleuve</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les royaumes (Cayor, Fouta, Saloum) résistent ou négocient</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Une Afrique active, qui entre dans la compétition coloniale</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "États actifs : Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar."
+          },
+          {
+            "num": 2,
+            "label": "Commerce légitime : huile de palme, arachide, gomme, ivoire, girofle."
+          },
+          {
+            "num": 3,
+            "label": "Explorateurs et rivalités : Caillié, Livingstone, Stanley, Faidherbe, annonce de la conquête."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-18-commentaire-documents",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 18,
+    "titre_chapitre": "Initiation au commentaire de documents (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Présenter un document historique non textuel.",
+      "Extraire des informations précises par la description.",
+      "Expliquer le document grâce aux connaissances du cours.",
+      "Garder un esprit critique face au point de vue de l’auteur."
+    ],
+    "prerequis": [
+      "Le commerce triangulaire et la traite (chapitre 4).",
+      "Lire une carte et un tableau de chiffres.",
+      "Avoir rédigé un paragraphe argumenté (chapitre 3)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que trouve-t-on dans la légende d’une carte ?",
+        "options": [
+          "L’explication des signes et des couleurs",
+          "La biographie du dessinateur",
+          "La météo",
+          "Le prix de la carte"
+        ],
+        "correctIndex": 0,
+        "explanation": "La légende explique les symboles."
+      },
+      {
+        "question": "Quelle est la différence entre décrire et expliquer ?",
+        "options": [
+          "Décrire dit ce qu’on voit, expliquer dit pourquoi",
+          "Aucune",
+          "Expliquer est plus court",
+          "Décrire demande des dates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Décrire, c’est observer ; expliquer, c’est interpréter."
+      },
+      {
+        "question": "Pourquoi se méfier du point de vue de l’auteur ?",
+        "options": [
+          "Il peut défendre une opinion",
+          "Il est toujours faux",
+          "Il est toujours vrai",
+          "Il n’existe pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un auteur choisit ce qu’il montre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Présenter le document",
+        "introduction": [
+          "Un document historique est une trace du passé : une carte, une gravure, un tableau de chiffres, une photographie. Pour en tirer des informations fiables, il faut commencer par l’identifier avec précision."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les quatre questions de la présentation",
+            "contenu": [
+              "La présentation répond à quatre questions simples. **Quelle est la nature du document ?** (carte, gravure, graphique, tableau statistique, photographie, plan). **Quelle est sa source ?** (auteur, publication, musée, site internet). **Quelle est sa date ?** (de réalisation et période représentée, qui peuvent être différentes). **Quel est son sujet ?** (en une phrase). Ces informations se trouvent souvent dans le titre, la légende ou la note sous le document, que l’on lit toujours en premier.",
+              "Prenons l’exemple d’une gravure du XVIIIe siècle montrant l’intérieur d’un navire négrier. La nature est une gravure ; la source peut être un ouvrage de militants abolitionnistes ; la date est la fin du XVIIIe siècle ; le sujet est la façon dont les captifs sont entassés. On remarque tout de suite que le document n’a pas été fait pour être neutre : il sert à dénoncer. Cette première analyse oriente la lecture suivante."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Situer le document dans le cours",
+            "contenu": [
+              "Après la présentation, on rattache le document au **chapitre étudié**. Une carte des comptoirs de la Sénégambie (Saint-Louis, Gorée, Rufisque) se rapporte au chapitre 7 ; un tableau des captifs embarqués par siècle se rapporte au chapitre 4 ; une gravure de la Maison des esclaves se rattache au chapitre 9. Ce lien permet de savoir quelles connaissances mobiliser. Il évite de commenter un document sans rapport avec le cours ou de faire du hors-sujet.",
+              "Il faut aussi repérer la **question posée** dans la consigne : « Montrez que… », « Décrivez et expliquez… », « Dégagez l’intérêt du document ». Chaque verbe demande une démarche particulière. Un bon commentaire respecte la consigne et ne s’en éloigne pas."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélangez pas la date de réalisation et la période représentée : une gravure faite en 1830 peut montrer une scène de 1750. Ne sautez pas la légende, qui donne souvent l’information clé. Enfin, ne présentez jamais le document comme « vrai » ou « faux » sans analyse : un document est un témoignage, avec un auteur, un but et des limites.",
+            "tableau": {
+              "titre": "Présenter un document : exemples",
+              "headers": [
+                "Document",
+                "Nature",
+                "Source possible",
+                "Sujet"
+              ],
+              "rows": [
+                [
+                  "Plan de Gorée au XVIIIe siècle",
+                  "Plan",
+                  "Archives coloniales",
+                  "Forts et maisons de l’île"
+                ],
+                [
+                  "Chiffres des captifs embarqués par siècle",
+                  "Tableau statistique",
+                  "Base de données d’historiens",
+                  "Évolution de la traite"
+                ],
+                [
+                  "Gravure du navire négrier",
+                  "Gravure",
+                  "Société abolitionniste",
+                  "Entassement des captifs"
+                ],
+                [
+                  "Carte de l’Afrique en 1850",
+                  "Carte historique",
+                  "Atlas d’histoire",
+                  "États et comptoirs"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-18-methode"
+        ]
+      },
+      {
+        "titre": "Décrire puis expliquer",
+        "introduction": [
+          "La partie centrale du commentaire consiste à lire attentivement le document, à le décrire précisément, puis à l’expliquer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Décrire avec précision",
+            "contenu": [
+              "Décrire, c’est dire **ce que l’on voit**, sans interpréter. Pour une **carte**, on lit le titre, la légende, l’échelle, l’orientation, puis on repère les lieux et les symboles. Pour un **tableau de chiffres**, on lit les unités, on repère les valeurs les plus hautes et les plus basses, et on calcule des **évolutions** (augmentation, diminution, part). Pour une **gravure**, on décrit les personnages, les objets, les gestes, la composition. Pour un **graphique**, on lit les axes, la courbe, les sommets.",
+              "Une description précise cite des **éléments exacts** : chiffres, noms, couleurs, positions. Par exemple : « Le tableau montre que le nombre de captifs embarqués passe d’environ 0,3 million au XVIe siècle à environ 6,5 millions au XVIIIe siècle. » On évite les formules vagues comme « on voit beaucoup de monde ». La description n’inclut ni jugement ni explication."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Expliquer avec ses connaissances",
+            "contenu": [
+              "Expliquer, c’est répondre à la question **pourquoi ?** en mobilisant le cours. Si le tableau montre un sommet au XVIIIe siècle, on explique par la croissance du sucre aux Antilles, par la demande de main-d’œuvre, par l’implication des puissances européennes et par la rivalité entre ports comme Nantes et Liverpool. On peut aussi expliquer la baisse au XIXe siècle par les interdictions de 1807 et de 1848 et par les révoltes d’esclaves.",
+              "Une bonne explication relie le document à des **faits précis** (dates, noms, lieux, notions). Elle distingue les **causes**, les **conséquences** et les **limites**. Elle ne paraphrase pas le document : elle apporte quelque chose de plus que ce qu’il montre. C’est cette valeur ajoutée qui fait la différence entre une simple lecture et un vrai commentaire."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire un tableau de chiffres",
+                "enonce": "Un tableau donne, en millions, les captifs embarqués : XVIe siècle 0,3 ; XVIIe 1,9 ; XVIIIe 6,5 ; XIXe 3,3. Quel siècle voit le plus de départs, et quelle part cela représente-t-il du total ?",
+                "etapes": [
+                  "Total : $0{,}3 + 1{,}9 + 6{,}5 + 3{,}3 = 12$ millions.",
+                  "Le sommet est au XVIIIe siècle : $\\dfrac{6{,}5}{12} \\approx 0{,}54$, soit environ 54 %."
+                ],
+                "conclusion": "Plus de la moitié des captifs sont embarqués au XVIIIe siècle, ce qui correspond au sommet de la traite vu en cours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Garder un esprit critique",
+        "introduction": [
+          "Un document n’est jamais neutre. Le commentaire s’achève par une réflexion sur sa valeur et ses limites."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le point de vue et les limites",
+            "contenu": [
+              "Chaque document a un **auteur**, un **public** et un **but**. Une gravure d’une société abolitionniste dénonce la traite et peut accentuer l’horreur. Un rapport d’un gouverneur colonial défend la politique de son pays. Un plan de Gorée dressé par un ingénieur militaire montre surtout les fortifications. Il faut se demander : qui a fait ce document, pour qui, dans quel but, et que **ne montre-t-il pas** ? Par exemple, un plan de Gorée ne dit rien de la vie des captifs, et une carte de Dakar dressée par un officier français ne montre que ce qui l’intéresse.",
+              "On peut aussi croiser plusieurs documents : un tableau de chiffres et un témoignage, une carte et un texte. Le croisement permet de vérifier, de compléter et de nuancer. Dans les sciences historiques, l’esprit critique protège contre les erreurs et les manipulations, aujourd’hui plus qu’hier."
+            ],
+            "methode": {
+              "titre": "Mener un commentaire complet",
+              "etapes": [
+                "Présenter le document : nature, source, date, sujet, consigne.",
+                "Décrire ce qu’on voit avec des éléments précis.",
+                "Expliquer grâce au cours : causes, conséquences, personnages.",
+                "Critiquer : point de vue, limites, intérêt, puis conclure."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rédiger le commentaire",
+            "contenu": [
+              "La rédaction suit un **plan simple**. On commence par une phrase de présentation, puis on développe en deux ou trois paragraphes : un pour la description, un ou deux pour l’explication, un pour la critique. On cite des éléments du document entre parenthèses (« ligne 3 », « en bas à droite », « la courbe du XVIIIe siècle »). On termine par une courte **conclusion** qui répond à la consigne.",
+              "Avant de rendre la copie, on relit : tous les éléments importants du document sont-ils utilisés ? Les dates, les noms et les chiffres sont-ils exacts ? Le commentaire répond-il à la question ? Une copie claire, courte et précise vaut mieux qu’un long récit général. Cette méthode servira pour l’histoire, la géographie et l’éducation civique, jusqu’au BFEM."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Présenter un document",
+        "enonce": "Présentez en trois lignes un plan de Gorée dressé en 1780 par un ingénieur militaire français.",
+        "corrige_etapes": [
+          "Nature : plan. Source : ingénieur militaire français, archives coloniales. Date : 1780.",
+          "Sujet : l’organisation de l’île de Gorée, avec ses forts, ses batteries et ses maisons.",
+          "Intérêt : il montre la fonction militaire de l’île, mais pas la vie des captifs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décrire ou expliquer ?",
+        "enonce": "Classez : « Le graphique monte jusqu’en 1790 » ; « La hausse s’explique par l’essor du sucre » ; « Le titre indique : captifs embarqués par décennie ».",
+        "corrige_etapes": [
+          "« Le graphique monte jusqu’en 1790 » est une description d’un fait observé.",
+          "« Le titre indique : captifs embarqués par décennie » est aussi une description, issue de la lecture du document.",
+          "« La hausse s’explique par l’essor du sucre » est une explication appuyée sur le cours."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul sur un tableau",
+        "enonce": "Un tableau donne les captifs embarqués : XVIIe siècle 1,9 million ; XVIIIe 6,5 millions. Combien de fois le second chiffre est-il supérieur au premier ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{6{,}5}{1{,}9} \\approx 3{,}4$.",
+          "Le nombre de captifs est environ 3,4 fois plus élevé au XVIIIe siècle.",
+          "Cette forte hausse s’explique par l’essor du sucre et de la demande de main-d’œuvre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Critiquer une gravure",
+        "enonce": "Une gravure abolitionniste montre un navire négrier avec des captifs entassés. Quel est son intérêt et quelle est sa limite ?",
+        "corrige_etapes": [
+          "Elle fait connaître l’horreur du Passage du Milieu et a servi à mobiliser l’opinion.",
+          "Elle a été réalisée par des militants, donc elle choisit ce qu’elle montre pour convaincre.",
+          "Il faut la croiser avec des témoignages, des registres de navires et des chiffres pour la vérifier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Lire une carte",
+        "enonce": "Une carte de l’Afrique de 1850 montre des États (Asante, Dahomey, Fouta, Cayor) et des comptoirs côtiers. Que peut-on en tirer ?",
+        "corrige_etapes": [
+          "Elle montre que l’Afrique compte de nombreux États organisés, loin de l’image d’un continent vide.",
+          "Elle révèle que les Européens sont encore surtout présents sur les côtes.",
+          "Il faut la comparer avec une carte de 1914 pour mesurer le partage de l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commenter un document",
+        "enonce": "Sujet : un tableau donne les captifs embarqués par siècle (XVIe : 0,3 million ; XVIIe : 1,9 ; XVIIIe : 6,5 ; XIXe : 3,3). Commentez ce document.",
+        "corrige_etapes": [
+          "Présentation : tableau statistique d’historiens, sur quatre siècles, sur les captifs embarqués de force depuis l’Afrique.",
+          "Description : le nombre croît du XVIe au XVIIIe siècle, où il atteint 6,5 millions, puis baisse au XIXe à 3,3 millions ; le total est d’environ 12 millions.",
+          "Explication : sommet du XVIIIe siècle dû à l’essor du sucre et des plantations ; baisse au XIXe due aux interdictions (1807, 1848), à la surveillance de la marine britannique et aux révoltes.",
+          "Critique : chiffres arrondis et estimations, qui ne comptent pas les victimes des razzias en Afrique ; le document ne dit rien de la vie des captifs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que doit-on lire en premier dans un document ?",
+        "options": [
+          "Le titre et la légende",
+          "La dernière ligne",
+          "Le prix",
+          "Le nom de l’imprimeur seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils donnent les informations essentielles."
+      },
+      {
+        "question": "Que fait-on dans la partie « décrire » ?",
+        "options": [
+          "On dit ce qu’on voit",
+          "On juge l’auteur",
+          "On raconte tout le cours",
+          "On invente"
+        ],
+        "correctIndex": 0,
+        "explanation": "Observation précise."
+      },
+      {
+        "question": "Que fait-on dans la partie « expliquer » ?",
+        "options": [
+          "On utilise ses connaissances du cours",
+          "On copie le texte",
+          "On recopie la légende",
+          "On dessine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Causes et conséquences."
+      },
+      {
+        "question": "Pourquoi critiquer un document ?",
+        "options": [
+          "Parce qu’il a un auteur et un point de vue",
+          "Parce qu’il est trop long",
+          "Parce qu’il est en couleur",
+          "Parce qu’il est ancien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un document n’est jamais neutre."
+      },
+      {
+        "question": "Quelles sont les quatre questions de la présentation ?",
+        "options": [
+          "Nature, source, date, sujet",
+          "Prix, taille, poids, couleur",
+          "Auteur, titre, éditeur, prix",
+          "Lieu, climat, nom, âge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nature, source, date, sujet."
+      },
+      {
+        "question": "Que fait-on d’un tableau de chiffres ?",
+        "options": [
+          "On calcule des évolutions et des parts",
+          "On le recopie",
+          "On l’ignore",
+          "On le colorie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Augmentation, baisse, pourcentage."
+      },
+      {
+        "question": "Quel élément d’une carte explique les symboles ?",
+        "options": [
+          "La légende",
+          "Le titre",
+          "L’échelle",
+          "La date"
+        ],
+        "correctIndex": 0,
+        "explanation": "La légende."
+      },
+      {
+        "question": "Qu’est-ce que paraphraser ?",
+        "options": [
+          "Répéter le document avec d’autres mots",
+          "Expliquer avec le cours",
+          "Critiquer",
+          "Comparer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paraphraser n’apporte rien."
+      },
+      {
+        "question": "Pourquoi croiser plusieurs documents ?",
+        "options": [
+          "Pour vérifier et nuancer",
+          "Pour allonger la copie",
+          "Pour changer de sujet",
+          "Pour gagner du temps"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les documents se complètent."
+      },
+      {
+        "question": "Que représente la part du XVIIIe siècle (6,5 sur 12) ?",
+        "options": [
+          "Environ 54 %",
+          "Environ 5 %",
+          "Environ 95 %",
+          "Environ 5,4 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "6,5 / 12 ≈ 0,54."
+      },
+      {
+        "question": "Que faut-il faire à la fin du commentaire ?",
+        "options": [
+          "Conclure et répondre à la consigne",
+          "Recopier le titre",
+          "Changer de sujet",
+          "Ajouter un dessin"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conclusion répond à la consigne."
+      }
+    ],
+    "fiche_memo": [
+      "Présenter : nature, source, date, sujet.",
+      "Décrire : ce qu’on voit, avec chiffres et éléments précis.",
+      "Expliquer : causes et conséquences grâce au cours.",
+      "Critiquer : auteur, public, but, limites.",
+      "Carte : titre, légende, échelle ; tableau : unités, évolutions, parts.",
+      "Conclure en répondant à la consigne ; relire dates, noms, chiffres."
+    ],
+    "lexique": [
+      {
+        "terme": "Document historique",
+        "definition": "Trace du passé : texte, carte, gravure, chiffres, photo."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Texte qui explique les signes d’une carte ou d’un schéma."
+      },
+      {
+        "terme": "Source",
+        "definition": "Origine d’un document : auteur, publication, archives."
+      },
+      {
+        "terme": "Paraphrase",
+        "definition": "Répétition d’un document avec d’autres mots, sans apport."
+      },
+      {
+        "terme": "Esprit critique",
+        "definition": "Habitude de vérifier et de questionner une information."
+      },
+      {
+        "terme": "Croiser des documents",
+        "definition": "Comparer plusieurs sources pour vérifier et compléter."
+      },
+      {
+        "terme": "Consigne",
+        "definition": "Instruction qui indique ce qu’il faut faire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quatre questions de la présentation ?",
+        "back": "Nature, source, date, sujet."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on en décrivant ?",
+        "back": "On dit ce qu’on voit, sans interpréter."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on en expliquant ?",
+        "back": "On utilise ses connaissances : causes et conséquences."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que paraphraser ?",
+        "back": "Répéter sans rien apporter."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi critiquer ?",
+        "back": "Un document a un auteur et un point de vue."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Part du XVIIIe siècle (6,5 sur 12) ?",
+        "back": "Environ 54 %."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Apprendre à présenter, décrire, expliquer et critiquer un document historique non textuel (carte, gravure, graphique, tableau statistique) en s’appuyant sur ses connaissances.",
+    "schemas": [
+      {
+        "id": "4e-hist-18-methode",
+        "titre": "La méthode du commentaire de document",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la méthode du commentaire de document non textuel : présenter, décrire, expliquer, critiquer, avec les questions à se poser à chaque étape\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Commenter un document en quatre temps</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Présenter</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nature ?</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auteur, source ?</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Date ?</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sujet ?</text>\n  <line x1=\"182\" y1=\"100\" x2=\"183\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"183,92 197,100 183,108\" fill=\"#0F172A\"/>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Décrire</text><text x=\"280\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Titre, légende, échelle</text><text x=\"280\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chiffres, couleurs</text><text x=\"280\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ce que je vois</text><text x=\"280\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sans interpréter</text>\n  <line x1=\"362\" y1=\"100\" x2=\"363\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"363,92 377,100 363,108\" fill=\"#0F172A\"/>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Expliquer</text><text x=\"460\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Causes, conséquences</text><text x=\"460\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mes connaissances</text><text x=\"460\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dates, personnages</text><text x=\"460\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lien avec le cours</text>\n  <line x1=\"542\" y1=\"100\" x2=\"543\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"543,92 557,100 543,108\" fill=\"#0F172A\"/>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Critiquer</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Point de vue</text><text x=\"630\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Limites du document</text><text x=\"630\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Intérêt</text><text x=\"630\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conclusion</text>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Types de documents non textuels</text>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carte : titre, légende, échelle, orientation</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gravure ou tableau : sujet, personnages, symboles, point de vue du peintre</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Graphique ou tableau de chiffres : unité, axes, évolution, comparaison</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Photographie : date, lieu, cadrage, légende</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Décrire d’abord, expliquer ensuite, ne jamais confondre les deux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Présenter : nature, source, date, sujet du document."
+          },
+          {
+            "num": 2,
+            "label": "Décrire sans interpréter, puis expliquer avec les connaissances du cours."
+          },
+          {
+            "num": 3,
+            "label": "Critiquer : point de vue de l’auteur, limites, intérêt, conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-19-revolution-industrielle",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 19,
+    "titre_chapitre": "La première révolution industrielle (transformations techniques, économiques, sociales)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Identifier les innovations clés : vapeur, charbon, fer, chemin de fer.",
+      "Expliquer les transformations économiques : usines, banques, capitalisme.",
+      "Décrire les transformations sociales : bourgeoisie, ouvriers, mouvement ouvrier.",
+      "Montrer les liens entre industrialisation, commerce et colonisation."
+    ],
+    "prerequis": [
+      "Les richesses tirées de la traite et du commerce colonial (chapitre 6).",
+      "Notions d’usine, de machine et de salaire.",
+      "Lire une frise et un graphique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle énergie fait tourner les premières machines ?",
+        "options": [
+          "La vapeur produite avec du charbon",
+          "Le pétrole seulement",
+          "L’énergie solaire",
+          "Le gaz naturel"
+        ],
+        "correctIndex": 0,
+        "explanation": "La vapeur, avec le charbon."
+      },
+      {
+        "question": "Qu’est-ce qu’une usine ?",
+        "options": [
+          "Un grand établissement où l’on produit avec des machines",
+          "Un marché",
+          "Une école",
+          "Un port"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y regroupe machines et ouvriers."
+      },
+      {
+        "question": "Quel produit tropical alimente les usines textiles ?",
+        "options": [
+          "Le coton",
+          "Le cacao",
+          "Le café",
+          "Le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le coton, d’abord cultivé par des esclaves."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les innovations techniques",
+        "introduction": [
+          "À la fin du XVIIIe siècle, l’Angleterre connaît une transformation profonde de sa production : on passe du travail manuel à la machine. Cette transformation, appelée révolution industrielle, change le monde."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Pourquoi l’Angleterre ?",
+            "contenu": [
+              "La révolution industrielle commence en **Angleterre**, vers **1760-1780**, pour plusieurs raisons. Le pays dispose de **charbon** et de **fer** en abondance, souvent proches l’un de l’autre. Il possède des **capitaux**, issus du commerce colonial, de la traite et de l’agriculture moderne. Il a des **ports** actifs (Liverpool, Bristol, Londres), une **flotte** puissante, des **colonies** qui fournissent des matières premières et achètent des produits finis, et une société qui accepte l’esprit d’entreprise. La population des campagnes, chassée par la concentration des terres, vient en ville chercher du travail.",
+              "Le pays est aussi stable politiquement. Les inventeurs sont encouragés par des brevets, et les marchands disposent d’une monnaie solide et de banques. Ces conditions réunies permettent à l’industrie de se développer plus tôt qu’ailleurs en Europe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les grandes inventions",
+            "contenu": [
+              "Dans le **textile**, la machine à filer (**spinning jenny**, 1764), le **métier hydraulique** (Arkwright, 1769) et le **métier à tisser mécanique** (Cartwright, 1785) multiplient la production de fils et de tissus de coton. Pour faire fonctionner ces machines, l’**Écossais James Watt** perfectionne en **1769** la machine à vapeur : alimentée au charbon, elle fournit une énergie régulière, qui ne dépend ni du vent ni de l’eau. Elle permet d’installer les usines n’importe où, notamment près des mines de charbon.",
+              "Dans la **métallurgie**, l’emploi du **coke** (charbon purifié) permet de produire plus de **fonte** et de **fer**, puis d’**acier** (procédé Bessemer, 1856). Dans les **transports**, la **locomotive** de George Stephenson (**1829**) inaugure le chemin de fer ; la ligne **Liverpool-Manchester** ouvre en **1830**. Le **bateau à vapeur** (Fulton, 1807) accélère le commerce maritime. Le télégraphe, plus tard, relie les continents. Ces innovations se renforcent : le charbon alimente les machines, qui fabriquent le fer, qui sert à construire les rails et les locomotives."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que Watt a « inventé » la machine à vapeur : il l’a considérablement perfectionnée à partir de modèles plus anciens. Ne confondez pas la première révolution industrielle (charbon, vapeur, fer, textile, vers 1760-1850) et la seconde (électricité, pétrole, acier, chimie, après 1870). Enfin, ne la limitez pas à l’Angleterre : elle gagne la Belgique, la France, l’Allemagne et les États-Unis au XIXe siècle.",
+            "tableau": {
+              "titre": "Quelques inventions clés",
+              "headers": [
+                "Innovation",
+                "Inventeur",
+                "Date",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Spinning jenny",
+                  "James Hargreaves",
+                  "1764",
+                  "Filage plus rapide du coton"
+                ],
+                [
+                  "Machine à vapeur perfectionnée",
+                  "James Watt",
+                  "1769",
+                  "Énergie régulière pour les usines"
+                ],
+                [
+                  "Métier à tisser mécanique",
+                  "Edmund Cartwright",
+                  "1785",
+                  "Tissage mécanisé"
+                ],
+                [
+                  "Locomotive",
+                  "George Stephenson",
+                  "1829",
+                  "Naissance du chemin de fer"
+                ],
+                [
+                  "Procédé de fabrication de l’acier",
+                  "Henry Bessemer",
+                  "1856",
+                  "Acier abondant et peu coûteux"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-19-revolution"
+        ]
+      },
+      {
+        "titre": "Transformations économiques : l’âge des usines",
+        "introduction": [
+          "La machine change la manière de produire et d’organiser l’économie. L’usine remplace peu à peu l’atelier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "De l’atelier à l’usine",
+            "contenu": [
+              "Avant la révolution industrielle, la production se fait dans de petits **ateliers** artisanaux ou à domicile, par des artisans qui possèdent leurs outils. Avec les machines, qui coûtent cher et demandent une source d’énergie, il devient plus rentable de **regrouper** les travailleurs dans de grandes **usines**. Des centaines d’ouvriers travaillent côte à côte, selon une organisation précise, avec des horaires imposés et une surveillance constante. La production augmente énormément : une machine à filer fait le travail de plusieurs dizaines de fileurs.",
+              "Les villes industrielles (Manchester, Birmingham, Leeds) grandissent très vite, tandis que les campagnes se vident. Manchester passe de quelques dizaines de milliers d’habitants vers 1770 à plus de 300 000 vers 1850. Les usines, souvent alignées autour de cheminées, transforment le paysage et provoquent une forte pollution."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le capitalisme industriel",
+            "contenu": [
+              "Pour financer les usines, les chemins de fer et les navires, il faut beaucoup d’argent. Les **banques** prêtent aux entrepreneurs, et les **sociétés par actions** permettent à de nombreux épargnants de placer leur argent dans une entreprise et de partager les bénéfices. On appelle **capitalisme industriel** ce système, où le propriétaire des machines et de l’usine (le capitaliste) emploie des salariés et cherche le profit.",
+              "Les produits circulent par **chemin de fer** et par bateau à vapeur sur de grandes distances. L’industrie britannique, puis européenne, a besoin de **matières premières** (coton, huile, caoutchouc) et de **marchés** pour vendre ses produits. Elle les trouve dans les colonies. Au Sénégal, les cotonnades européennes concurrencent les tissus locaux, l’arachide est exportée vers les huileries de Marseille et de Bordeaux, et le chemin de fer **Dakar-Saint-Louis**, ouvert en 1885, relie le pays arachidier aux ports."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer une production",
+                "enonce": "Un fileur manuel produit 1 kg de fil par jour. Une machine, servie par un ouvrier, en produit 40 kg. Par combien la productivité est-elle multipliée ?",
+                "etapes": [
+                  "On divise : $\\dfrac{40}{1} = 40$."
+                ],
+                "conclusion": "La productivité est multipliée par 40, ce qui explique la baisse des prix et la disparition de nombreux artisans."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Transformations sociales : bourgeoisie et monde ouvrier",
+        "introduction": [
+          "L’industrialisation divise la société en groupes aux intérêts souvent opposés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La bourgeoisie et le prolétariat",
+            "contenu": [
+              "La **bourgeoisie d’affaires** (industriels, banquiers, négociants) possède les usines, les mines, les banques. Elle s’enrichit, habite de beaux quartiers et dirige la vie politique. En face, le **prolétariat**, ou classe ouvrière, ne possède que sa force de travail. Les ouvriers, hommes, femmes et enfants, travaillent **12 à 15 heures par jour**, six jours sur sept, pour un salaire très bas, dans des usines bruyantes, chaudes et dangereuses. Les enfants, parfois dès six ou sept ans, travaillent dans les mines et les filatures.",
+              "Les ouvriers logent dans des **quartiers insalubres**, aux logements exigus, sans eau potable ni égouts. Les épidémies (choléra, tuberculose) sont fréquentes, et l’espérance de vie en ville est basse. Cette misère est décrite par des écrivains comme Charles Dickens ou Victor Hugo, et par des enquêteurs sociaux. Elle choque une partie de l’opinion et pousse à des réformes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les réponses : lois, syndicats, idées socialistes",
+            "contenu": [
+              "Les ouvriers s’organisent. Ils créent des **syndicats** (autorisés en Grande-Bretagne en 1824-1825, en France en 1884), des sociétés de secours mutuel et des coopératives. Ils font **grève** pour obtenir de meilleurs salaires et moins d’heures de travail. Les gouvernements votent progressivement des **lois sociales** : en Angleterre, les *Factory Acts* de 1833 et de 1847 limitent le travail des enfants et la durée de la journée. Plus tard, l’école devient obligatoire, ce qui sort les enfants des usines.",
+              "Des penseurs proposent de changer la société. Les **socialistes** dénoncent l’exploitation des ouvriers et demandent le partage des richesses. **Karl Marx** et **Friedrich Engels** publient en **1848** le *Manifeste du parti communiste*, qui appelle les prolétaires à s’unir. Ces idées inspirent de grands mouvements politiques au XIXe et au XXe siècle. Elles montrent que l’industrialisation, en créant de la richesse, a aussi créé de nouvelles inégalités et de nouveaux conflits."
+            ],
+            "methode": {
+              "titre": "Étudier une transformation historique",
+              "etapes": [
+                "Identifier le changement (de quoi à quoi : atelier vers usine).",
+                "Expliquer ses causes et ses acteurs.",
+                "Décrire ses conséquences économiques puis sociales.",
+                "Conclure sur ses effets à long terme, y compris hors d’Europe."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates et inventions",
+        "enonce": "Associez : James Watt ; George Stephenson ; Cartwright ; Bessemer.",
+        "corrige_etapes": [
+          "James Watt perfectionne la machine à vapeur en 1769.",
+          "George Stephenson construit la locomotive en 1829 ; ligne Liverpool-Manchester en 1830.",
+          "Cartwright invente le métier à tisser mécanique en 1785 ; Bessemer, le procédé de l’acier, en 1856."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : usine, capitalisme, prolétariat, syndicat.",
+        "corrige_etapes": [
+          "Une usine est un établissement où des ouvriers produisent avec des machines.",
+          "Le capitalisme est un système où les propriétaires des machines cherchent le profit en employant des salariés.",
+          "Le prolétariat est la classe des ouvriers qui n’ont que leur travail ; un syndicat défend les intérêts des travailleurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de productivité",
+        "enonce": "Un fileur manuel produit 2 kg de fil par jour, une machine 50 kg. Par combien la production est-elle multipliée ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{50}{2} = 25$.",
+          "La production est multipliée par vingt-cinq.",
+          "Cette efficacité fait chuter les prix et ruine de nombreux artisans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi l’Angleterre ?",
+        "enonce": "Expliquez pourquoi la révolution industrielle commence en Angleterre.",
+        "corrige_etapes": [
+          "Le pays possède du charbon et du fer en abondance, et des capitaux issus du commerce colonial.",
+          "Il a une flotte, des ports, des colonies et des banques solides.",
+          "Les campagnes fournissent une main-d’œuvre abondante, et la société encourage l’esprit d’entreprise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La condition ouvrière",
+        "enonce": "Décrivez la vie des ouvriers au début du XIXe siècle et les réponses apportées.",
+        "corrige_etapes": [
+          "Ils travaillent 12 à 15 heures par jour, y compris les enfants, pour de faibles salaires et dans des conditions dangereuses.",
+          "Ils habitent des quartiers insalubres et sont touchés par les épidémies.",
+          "Ils créent des syndicats et font grève ; des lois sociales (Factory Acts de 1833 et 1847) limitent le travail des enfants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un monde transformé",
+        "enonce": "Sujet : montrez comment la première révolution industrielle transforme l’économie et la société.",
+        "corrige_etapes": [
+          "Introduction : à partir de 1760-1780, l’Angleterre passe du travail manuel à la machine.",
+          "Première partie : innovations (vapeur de Watt, charbon, fer, métier mécanique, locomotive), usines, banques et capitalisme industriel.",
+          "Deuxième partie : bourgeoisie enrichie, prolétariat exploité, villes surpeuplées ; réponses : syndicats, lois sociales, socialisme de Marx et Engels (1848).",
+          "Conclusion : l’industrie cherche des matières premières et des marchés dans les colonies, ce qui prépare la conquête de l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans quel pays commence la révolution industrielle ?",
+        "options": [
+          "L’Angleterre",
+          "Le Sénégal",
+          "Le Brésil",
+          "Le Japon"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Angleterre, vers 1760-1780."
+      },
+      {
+        "question": "Qui perfectionne la machine à vapeur en 1769 ?",
+        "options": [
+          "James Watt",
+          "George Stephenson",
+          "Bessemer",
+          "Arkwright"
+        ],
+        "correctIndex": 0,
+        "explanation": "James Watt."
+      },
+      {
+        "question": "Quelle énergie alimente les premières machines ?",
+        "options": [
+          "Le charbon",
+          "Le pétrole",
+          "L’uranium",
+          "Le vent seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le charbon, qui produit la vapeur."
+      },
+      {
+        "question": "Quelle ligne de chemin de fer ouvre en 1830 ?",
+        "options": [
+          "Liverpool-Manchester",
+          "Dakar-Saint-Louis",
+          "Paris-Lyon",
+          "Londres-Édimbourg"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liverpool-Manchester."
+      },
+      {
+        "question": "Qu’est-ce que le prolétariat ?",
+        "options": [
+          "La classe ouvrière",
+          "La noblesse",
+          "Le clergé",
+          "Les marchands"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les ouvriers, qui n’ont que leur travail."
+      },
+      {
+        "question": "Quelle durée de travail quotidienne est fréquente ?",
+        "options": [
+          "12 à 15 heures",
+          "2 heures",
+          "5 heures",
+          "8 heures légales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Très longues journées."
+      },
+      {
+        "question": "Quelles lois limitent le travail des enfants en Angleterre ?",
+        "options": [
+          "Les Factory Acts",
+          "Le Code noir",
+          "La Magna Carta",
+          "Le traité de Paris"
+        ],
+        "correctIndex": 0,
+        "explanation": "Factory Acts de 1833 et 1847."
+      },
+      {
+        "question": "Qui publie le Manifeste du parti communiste en 1848 ?",
+        "options": [
+          "Marx et Engels",
+          "Watt et Stephenson",
+          "Voltaire et Rousseau",
+          "Faidherbe et Omar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Karl Marx et Friedrich Engels."
+      },
+      {
+        "question": "Qu’est-ce qu’une société par actions ?",
+        "options": [
+          "Une entreprise financée par de nombreux épargnants",
+          "Un syndicat",
+          "Une école",
+          "Une banque d’État"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les actionnaires partagent bénéfices et risques."
+      },
+      {
+        "question": "Quelle ville est un grand centre textile anglais ?",
+        "options": [
+          "Manchester",
+          "Dakar",
+          "Rome",
+          "Lisbonne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manchester."
+      },
+      {
+        "question": "Quelle ligne de chemin de fer ouvre au Sénégal en 1885 ?",
+        "options": [
+          "Dakar-Saint-Louis",
+          "Dakar-Bamako",
+          "Thiès-Kayes",
+          "Saint-Louis-Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar-Saint-Louis."
+      }
+    ],
+    "fiche_memo": [
+      "Début vers 1760-1780 en Angleterre : charbon, fer, capitaux, colonies.",
+      "Inventions : spinning jenny (1764), vapeur de Watt (1769), métier mécanique (1785), locomotive (1829).",
+      "Usines, banques, sociétés par actions : capitalisme industriel.",
+      "Bourgeoisie riche ; ouvriers 12 à 15 heures par jour, enfants au travail.",
+      "Réponses : syndicats, grèves, Factory Acts (1833, 1847), socialisme (1848).",
+      "L’industrie veut matières premières et marchés : liens avec les colonies."
+    ],
+    "lexique": [
+      {
+        "terme": "Révolution industrielle",
+        "definition": "Passage du travail manuel à la production par machines, à partir de 1760-1780."
+      },
+      {
+        "terme": "Machine à vapeur",
+        "definition": "Machine qui transforme la chaleur du charbon en mouvement."
+      },
+      {
+        "terme": "Usine",
+        "definition": "Établissement où l’on produit avec des machines."
+      },
+      {
+        "terme": "Capitalisme",
+        "definition": "Système où les propriétaires des capitaux cherchent le profit."
+      },
+      {
+        "terme": "Prolétariat",
+        "definition": "Classe sociale des ouvriers."
+      },
+      {
+        "terme": "Syndicat",
+        "definition": "Association qui défend les intérêts des travailleurs."
+      },
+      {
+        "terme": "Socialisme",
+        "definition": "Ensemble d’idées qui demandent plus d’égalité et un partage des richesses."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où commence la révolution industrielle ?",
+        "back": "En Angleterre, vers 1760-1780."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Watt perfectionne-t-il la vapeur ?",
+        "back": "En 1769."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le prolétariat ?",
+        "back": "La classe ouvrière."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1830 ?",
+        "back": "Ouverture de Liverpool-Manchester."
+      },
+      {
+        "tag": "Réponse",
+        "front": "Qui publie le Manifeste en 1848 ?",
+        "back": "Marx et Engels."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment étudier une transformation ?",
+        "back": "Changement, causes, conséquences, effets à long terme."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Comprendre la première révolution industrielle : ses origines en Angleterre, les grandes innovations techniques, la naissance de l’usine et du capitalisme industriel, la société divisée entre bourgeois et ouvriers, et ses liens avec l’Afrique.",
+    "schemas": [
+      {
+        "id": "4e-hist-19-revolution",
+        "titre": "La première révolution industrielle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la première révolution industrielle : innovations techniques (vapeur, charbon, fer, chemin de fer), transformations économiques (usines, banques) et transformations sociales (bourgeoisie, ouvriers)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La première révolution industrielle</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Techniques</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Machine à vapeur (Watt, 1769)</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Charbon, fer, acier</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Métier à tisser mécanique</text><text x=\"127\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Locomotive, bateau à vapeur</text><text x=\"127\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Angleterre, dès 1760-1780</text>\n  <line x1=\"240\" y1=\"110\" x2=\"248\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,102 262,110 248,118\" fill=\"#0F172A\"/>\n  <rect x=\"265\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"372\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Économie</text><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Usines de centaines d’ouvriers</text><text x=\"372\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Banques, sociétés par actions</text><text x=\"372\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chemins de fer, grands ports</text><text x=\"372\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marchés mondiaux et colonies</text><text x=\"372\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Capitalisme industriel</text>\n  <line x1=\"485\" y1=\"110\" x2=\"493\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,102 507,110 493,118\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"40\" width=\"190\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Société</text><text x=\"605\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bourgeoisie d’affaires</text><text x=\"605\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ouvriers (prolétariat)</text><text x=\"605\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes qui grossissent</text><text x=\"605\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Syndicats, idées socialistes</text><text x=\"605\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Deux classes opposées</text>\n  <rect x=\"20\" y=\"200\" width=\"680\" height=\"85\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Et l’Afrique ?</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’industrie achète de l’arachide, de l’huile de palme, du coton, du caoutchouc</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Elle vend des tissus, des armes, des machines</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chemin de fer Dakar-Saint-Louis (1885) : même logique d’exportation</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Du travail manuel à la machine : un tournant du monde moderne</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Techniques : vapeur de Watt (1769), charbon, fer, métier mécanique, locomotive."
+          },
+          {
+            "num": 2,
+            "label": "Économie : usines, banques, sociétés par actions, capitalisme industriel."
+          },
+          {
+            "num": 3,
+            "label": "Société : bourgeoisie et ouvriers, puis syndicats, lois sociales et idées socialistes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-20-lumieres-xviiie",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 20,
+    "titre_chapitre": "Le mouvement des idées au XVIIIe siècle",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir le mouvement des Lumières.",
+      "Associer Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert à leurs idées.",
+      "Expliquer comment les idées circulent malgré la censure.",
+      "Montrer l’influence des Lumières sur les révolutions et sur la critique de l’esclavage."
+    ],
+    "prerequis": [
+      "La monarchie absolue et les trois ordres.",
+      "Le mouvement abolitionniste (chapitre 8).",
+      "Savoir lire un court extrait de texte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que veut dire « Lumières » ?",
+        "options": [
+          "Éclairer le monde par la raison",
+          "Inventer l’électricité",
+          "Créer des bougies",
+          "Voyager de nuit"
+        ],
+        "correctIndex": 0,
+        "explanation": "La lumière de la raison contre l’ignorance."
+      },
+      {
+        "question": "Qui dirige un pays dans une monarchie absolue ?",
+        "options": [
+          "Un roi aux pouvoirs très étendus",
+          "Un président élu",
+          "Un conseil de villageois",
+          "Un juge seul"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le roi concentre tous les pouvoirs."
+      },
+      {
+        "question": "Que fait un philosophe ?",
+        "options": [
+          "Il réfléchit et écrit sur le monde",
+          "Il construit des navires",
+          "Il cultive des champs",
+          "Il commande une armée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il réfléchit sur la société et la vérité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Éclairer le monde par la raison",
+        "introduction": [
+          "Au XVIIIe siècle, en Europe, un mouvement d’idées appelé les Lumières remet en cause l’ordre ancien : il défend la raison, la liberté et le progrès."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un siècle de remise en question",
+            "contenu": [
+              "Le **XVIIIe siècle** est appelé « siècle des **Lumières** ». Des écrivains, des savants et des penseurs, appelés **philosophes**, veulent **éclairer** les esprits par la **raison** et la **science**, contre l’ignorance, les superstitions et l’intolérance. Ils critiquent la **monarchie absolue de droit divin**, où le roi tient son pouvoir de Dieu, les **privilèges** de la noblesse et du clergé, l’inégalité devant la justice, la **censure** et l’emprisonnement arbitraire.",
+              "Ils s’appuient sur les progrès scientifiques du siècle précédent : **Newton** a découvert la gravitation, **Descartes** a défendu le doute méthodique, **Locke** a affirmé les droits naturels. Les philosophes pensent que l’être humain, grâce à la raison, peut améliorer sa vie et construire une société plus juste. Ils défendent la **liberté** de pensée et d’expression, l’**égalité** devant la loi, la **tolérance** religieuse et le **progrès**."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les grands philosophes",
+            "contenu": [
+              "**Montesquieu** (1689-1755), dans *De l’esprit des lois* (1748), explique que, pour éviter la tyrannie, les pouvoirs doivent être séparés : le **pouvoir législatif** fait les lois, le **pouvoir exécutif** les applique, le **pouvoir judiciaire** juge. Il écrit : « Il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » **Voltaire** (1694-1778), auteur du *Traité sur la tolérance* (1763) après l’affaire Calas, défend la liberté d’expression, la tolérance religieuse et se bat contre les injustices. **Jean-Jacques Rousseau** (1712-1778), dans *Du contrat social* (1762), affirme que la **souveraineté** appartient au **peuple** et que la loi doit exprimer la **volonté générale**.",
+              "**Denis Diderot** (1713-1784) et **Jean d’Alembert** (1717-1783) dirigent l’***Encyclopédie*** (1751-1772), un immense ouvrage de 35 volumes qui rassemble les connaissances de leur temps : sciences, arts, métiers, philosophie. Malgré la censure, elle est diffusée dans toute l’Europe. Elle montre que le savoir doit être accessible à tous et non réservé à une élite. Chaque philosophe a donc une idée-clé, qu’il faut savoir distinguer."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Montesquieu (séparation des pouvoirs) et Rousseau (souveraineté du peuple et contrat social). Ne dites pas que tous les philosophes veulent une république : beaucoup acceptent un roi éclairé. Enfin, n’oubliez pas que certains penseurs des Lumières ont aussi tenu des propos racistes ou ont toléré l’esclavage : il faut rester critique.",
+            "tableau": {
+              "titre": "Les grands philosophes des Lumières",
+              "headers": [
+                "Philosophe",
+                "Œuvre",
+                "Idée essentielle"
+              ],
+              "rows": [
+                [
+                  "Montesquieu",
+                  "De l’esprit des lois (1748)",
+                  "Séparation des trois pouvoirs"
+                ],
+                [
+                  "Voltaire",
+                  "Traité sur la tolérance (1763)",
+                  "Liberté d’expression et tolérance"
+                ],
+                [
+                  "Rousseau",
+                  "Du contrat social (1762)",
+                  "Souveraineté du peuple, volonté générale"
+                ],
+                [
+                  "Diderot et d’Alembert",
+                  "Encyclopédie (1751-1772)",
+                  "Diffuser tous les savoirs"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-20-philosophes"
+        ]
+      },
+      {
+        "titre": "La diffusion des idées",
+        "introduction": [
+          "Les idées des Lumières ne restent pas dans les livres : elles circulent dans la société et préparent des changements politiques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Salons, cafés, journaux et académies",
+            "contenu": [
+              "À Paris, à Londres, à Berlin ou à Genève, les idées se discutent dans les **salons**, tenus par des femmes cultivées (madame Geoffrin, madame du Deffand), dans les **cafés**, les **académies**, les **loges** et les **sociétés savantes**. Les **journaux** et les **brochures** les diffusent auprès d’un public plus large. Les **correspondances** entre savants et la **traduction** des livres favorisent la circulation. Le français est la langue de l’élite européenne.",
+              "Le pouvoir cherche à contrôler cette circulation. La **censure royale** interdit des livres, fait saisir des exemplaires ou emprisonne des auteurs (Diderot est enfermé en 1749, Voltaire est contraint à l’exil). Mais les livres sont imprimés à l’étranger (Hollande, Suisse), introduits clandestinement et lus à voix haute. La censure ne parvient pas à arrêter la propagation des idées."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des « despotes éclairés » aux révolutions",
+            "contenu": [
+              "Certains souverains, comme **Frédéric II** de Prusse, **Catherine II** de Russie ou **Joseph II** d’Autriche, s’inspirent des Lumières : ils réforment la justice, encouragent l’éducation et la tolérance. On les appelle **despotes éclairés**, mais ils gardent tous le pouvoir absolu. Ailleurs, les idées conduisent à de véritables révolutions. Les colons américains s’en inspirent pour proclamer leur indépendance en **1776**, avec Jefferson. En France, elles inspirent les revendications de **1789** et la **Déclaration des droits de l’homme et du citoyen**.",
+              "Les Lumières influencent donc profondément le monde moderne : séparation des pouvoirs dans les constitutions, souveraineté du peuple, droits de l’homme, liberté de la presse. De nombreux États, dont le Sénégal, inscrivent dans leur constitution la séparation des pouvoirs législatif, exécutif et judiciaire, une idée héritée de Montesquieu. Les principes d’égalité et de liberté sont aussi présents dans la devise de la République française, que l’on retrouvera dans les débats coloniaux."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée de publication",
+                "enonce": "L’Encyclopédie est publiée de 1751 à 1772. Combien d’années a-t-il fallu pour la publier ?",
+                "etapes": [
+                  "$1772 - 1751 = 21$."
+                ],
+                "conclusion": "Il a fallu 21 ans pour publier les 35 volumes, malgré la censure et les arrestations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Lumières, esclavage et colonies",
+        "introduction": [
+          "Les Lumières ont un rapport complexe avec l’esclavage et la colonisation, qu’il faut examiner avec nuance."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des critiques de la traite",
+            "contenu": [
+              "Plusieurs philosophes dénoncent la traite et l’esclavage. **Montesquieu**, dans *De l’esprit des lois*, ironise sur ceux qui justifient l’esclavage. **Voltaire** critique la traite dans *Candide* (1759), où un esclave mutilé de Surinam rappelle le prix du sucre en Europe. L’**abbé Raynal** publie en 1770 une *Histoire des deux Indes*, très critique envers la colonisation. **Condorcet**, en 1781, dans ses *Réflexions sur l’esclavage des nègres*, demande l’abolition. La **Société des Amis des Noirs** (1788) rassemble des militants abolitionnistes. Ces idées contribuent au mouvement abolitionniste étudié au chapitre 8.",
+              "Elles nourrissent aussi les révoltes d’esclaves, comme celle de Saint-Domingue, qui invoque l’égalité et la liberté proclamées en 1789. Les Lumières ont donc fourni des armes intellectuelles à ceux qui luttaient contre l’esclavage. Ces idées atteignent même le Sénégal : en 1789, les habitants de Saint-Louis rédigent un cahier de doléances, signe que ces débats sont connus jusque sur les rives du fleuve Sénégal."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Des contradictions",
+            "contenu": [
+              "Les Lumières ne sont pourtant pas uniformes. Des penseurs, comme Voltaire dans certains textes, ou le philosophe **Kant**, ont tenu des propos racistes sur les Africains. Des intellectuels ont investi dans des compagnies de commerce. Beaucoup de défenseurs de la liberté ont accepté de maintenir l’esclavage dans les colonies, par intérêt économique ou par conformisme. Il a fallu les luttes des esclaves eux-mêmes pour que l’égalité soit étendue aux Noirs.",
+              "Ces contradictions nous apprennent à lire les textes avec un esprit critique : un texte d’une époque peut contenir à la fois des idées avancées et des préjugés. Dans les sociétés actuelles, on retient des Lumières leur idéal de liberté, de raison et d’égalité, mais on reconnaît aussi qu’il a fallu un long combat pour que ces idéaux s’appliquent à toute l’humanité."
+            ],
+            "methode": {
+              "titre": "Associer un auteur à ses idées",
+              "etapes": [
+                "Retenir le nom, l’œuvre et la date.",
+                "Retenir une idée-clé en une phrase.",
+                "Relier l’idée à une conséquence concrète (institution, loi, révolution).",
+                "Éviter les confusions avec un autre auteur proche."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer auteurs et idées",
+        "enonce": "Associez : Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert à leur œuvre et à leur idée principale.",
+        "corrige_etapes": [
+          "Montesquieu : De l’esprit des lois (1748), séparation des trois pouvoirs.",
+          "Voltaire : Traité sur la tolérance (1763), liberté d’expression ; Rousseau : Du contrat social (1762), souveraineté du peuple.",
+          "Diderot et d’Alembert : Encyclopédie (1751-1772), diffusion de tous les savoirs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : philosophe, censure, tolérance, souveraineté.",
+        "corrige_etapes": [
+          "Un philosophe des Lumières est un penseur qui veut éclairer la société par la raison.",
+          "La censure est le contrôle des écrits par le pouvoir, qui peut les interdire.",
+          "La tolérance est le respect des opinions et des religions des autres ; la souveraineté est le pouvoir suprême dans l’État."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "L’Encyclopédie paraît de 1751 à 1772. Combien d’années dure la publication ?",
+        "corrige_etapes": [
+          "On soustrait : $1772 - 1751 = 21$ ans.",
+          "La publication dure donc vingt et un ans.",
+          "Malgré la censure, l’ouvrage est achevé et diffusé dans toute l’Europe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Montesquieu ou Rousseau ?",
+        "enonce": "Expliquez la différence entre l’idée de Montesquieu et celle de Rousseau.",
+        "corrige_etapes": [
+          "Montesquieu veut séparer le législatif, l’exécutif et le judiciaire pour éviter qu’un seul homme abuse du pouvoir.",
+          "Rousseau affirme que le peuple est souverain et que la loi exprime la volonté générale.",
+          "La première idée organise le pouvoir, la seconde fonde sa légitimité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les Lumières et l’esclavage",
+        "enonce": "Montrez que les Lumières ont à la fois critiqué et toléré l’esclavage.",
+        "corrige_etapes": [
+          "Montesquieu, Voltaire dans Candide, Raynal et Condorcet dénoncent la traite ; la Société des Amis des Noirs naît en 1788.",
+          "Mais certains penseurs ont tenu des propos racistes ou accepté l’esclavage colonial pour des raisons économiques.",
+          "Il a fallu la lutte des esclaves, comme à Saint-Domingue, pour que l’égalité soit étendue aux Noirs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le siècle des Lumières",
+        "enonce": "Sujet : présentez le mouvement des Lumières et montrez son influence.",
+        "corrige_etapes": [
+          "Introduction : au XVIIIe siècle, des philosophes veulent éclairer la société par la raison contre l’absolutisme et les privilèges.",
+          "Première partie : grandes idées et auteurs (Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert), liberté, égalité, tolérance, progrès.",
+          "Deuxième partie : diffusion par les salons, cafés, journaux malgré la censure ; influence sur les révolutions américaine (1776) et française (1789), sur la critique de la traite.",
+          "Conclusion : les Lumières fondent les droits de l’homme et la séparation des pouvoirs, mais leur application à tous a demandé de nouveaux combats."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle œuvre expose la séparation des pouvoirs ?",
+        "options": [
+          "De l’esprit des lois",
+          "Du contrat social",
+          "Candide",
+          "L’Encyclopédie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Montesquieu, en 1748."
+      },
+      {
+        "question": "Qui écrit Du contrat social ?",
+        "options": [
+          "Rousseau",
+          "Montesquieu",
+          "Voltaire",
+          "Diderot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jean-Jacques Rousseau, en 1762."
+      },
+      {
+        "question": "Qui défend la tolérance après l’affaire Calas ?",
+        "options": [
+          "Voltaire",
+          "Rousseau",
+          "Montesquieu",
+          "Louis XIV"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voltaire, en 1763."
+      },
+      {
+        "question": "Qui dirige l’Encyclopédie ?",
+        "options": [
+          "Diderot et d’Alembert",
+          "Montesquieu et Voltaire",
+          "Rousseau et Condorcet",
+          "Newton et Locke"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diderot et d’Alembert."
+      },
+      {
+        "question": "Quels sont les trois pouvoirs de Montesquieu ?",
+        "options": [
+          "Législatif, exécutif, judiciaire",
+          "Royal, noble, clergé",
+          "Militaire, religieux, financier",
+          "Local, régional, national"
+        ],
+        "correctIndex": 0,
+        "explanation": "Législatif, exécutif, judiciaire."
+      },
+      {
+        "question": "Qu’est-ce que la censure ?",
+        "options": [
+          "Le contrôle des écrits par le pouvoir",
+          "Une fête",
+          "Un impôt",
+          "Une danse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle peut interdire un livre."
+      },
+      {
+        "question": "Où se discutent les idées nouvelles ?",
+        "options": [
+          "Dans les salons et les cafés",
+          "Dans les forêts",
+          "Dans les navires seulement",
+          "Dans les prisons uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Salons, cafés, académies, journaux."
+      },
+      {
+        "question": "Qui publie en 1781 des Réflexions sur l’esclavage des nègres ?",
+        "options": [
+          "Condorcet",
+          "Louis XIV",
+          "Colbert",
+          "Napoléon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Condorcet."
+      },
+      {
+        "question": "Quelle société abolitionniste naît en 1788 ?",
+        "options": [
+          "Les Amis des Noirs",
+          "La Compagnie des Indes",
+          "La Ligue",
+          "Les Jacobins"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Société des Amis des Noirs."
+      },
+      {
+        "question": "Quel roi est un « despote éclairé » de Prusse ?",
+        "options": [
+          "Frédéric II",
+          "Louis XVI",
+          "Soliman",
+          "Henri IV"
+        ],
+        "correctIndex": 0,
+        "explanation": "Frédéric II."
+      },
+      {
+        "question": "Quelle idée du Sénégal vient de Montesquieu ?",
+        "options": [
+          "La séparation des pouvoirs",
+          "La devise nationale",
+          "Le drapeau",
+          "L’hymne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est inscrite dans la Constitution."
+      }
+    ],
+    "fiche_memo": [
+      "Lumières : raison, liberté, égalité, tolérance, progrès contre l’absolutisme et les privilèges.",
+      "Montesquieu (1748) : séparation des pouvoirs ; Voltaire (1763) : tolérance ; Rousseau (1762) : souveraineté du peuple.",
+      "Encyclopédie (1751-1772) de Diderot et d’Alembert : tous les savoirs.",
+      "Diffusion : salons, cafés, académies, journaux, malgré la censure.",
+      "Influence : révolutions de 1776 et 1789, critique de la traite (Condorcet, Amis des Noirs).",
+      "Contradictions : racisme de certains penseurs, esclavage maintenu dans les colonies."
+    ],
+    "lexique": [
+      {
+        "terme": "Lumières",
+        "definition": "Mouvement d’idées du XVIIIe siècle fondé sur la raison et la liberté."
+      },
+      {
+        "terme": "Philosophe",
+        "definition": "Penseur qui réfléchit sur la société et la vérité."
+      },
+      {
+        "terme": "Monarchie absolue",
+        "definition": "Régime où le roi concentre tous les pouvoirs."
+      },
+      {
+        "terme": "Séparation des pouvoirs",
+        "definition": "Répartition du pouvoir entre législatif, exécutif et judiciaire."
+      },
+      {
+        "terme": "Souveraineté du peuple",
+        "definition": "Idée que le pouvoir appartient au peuple."
+      },
+      {
+        "terme": "Censure",
+        "definition": "Contrôle et interdiction des écrits par le pouvoir."
+      },
+      {
+        "terme": "Encyclopédie",
+        "definition": "Grand ouvrage qui rassemble les connaissances du XVIIIe siècle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Auteur",
+        "front": "Qui écrit De l’esprit des lois ?",
+        "back": "Montesquieu, en 1748."
+      },
+      {
+        "tag": "Auteur",
+        "front": "Qui écrit Du contrat social ?",
+        "back": "Rousseau, en 1762."
+      },
+      {
+        "tag": "Idée",
+        "front": "Idée-clé de Voltaire ?",
+        "back": "La tolérance et la liberté d’expression."
+      },
+      {
+        "tag": "Œuvre",
+        "front": "Qu’est-ce que l’Encyclopédie ?",
+        "back": "Un ouvrage qui rassemble tous les savoirs, 1751-1772."
+      },
+      {
+        "tag": "Notion",
+        "front": "Les trois pouvoirs ?",
+        "back": "Législatif, exécutif, judiciaire."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment associer un auteur à ses idées ?",
+        "back": "Nom, œuvre, idée-clé, conséquence."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Définir le mouvement des Lumières, associer chaque grand philosophe à son idée principale, comprendre comment les idées circulent malgré la censure et en mesurer les effets politiques, y compris sur le débat sur l’esclavage.",
+    "schemas": [
+      {
+        "id": "4e-hist-20-philosophes",
+        "titre": "Les grands philosophes des Lumières",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des Lumières : quatre grands penseurs, Montesquieu (séparation des pouvoirs), Voltaire (tolérance), Rousseau (souveraineté du peuple), Diderot et d’Alembert (Encyclopédie), et diffusion des idées\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le siècle des Lumières</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Montesquieu</text><text x=\"100\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Esprit des lois (1748)</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Séparation des pouvoirs :</text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">législatif, exécutif,</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">judiciaire</text>\n  <rect x=\"190\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Voltaire</text><text x=\"270\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité sur la tolérance</text><text x=\"270\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(1763)</text><text x=\"270\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liberté d’expression,</text><text x=\"270\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tolérance religieuse</text>\n  <rect x=\"360\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"440\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rousseau</text><text x=\"440\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Contrat social (1762)</text><text x=\"440\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Souveraineté du peuple,</text><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">loi = volonté générale</text>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Diderot, d’Alembert</text><text x=\"615\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Encyclopédie</text><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(1751-1772)</text><text x=\"615\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rassembler tous</text><text x=\"615\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les savoirs</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"105\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comment les idées circulent</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Salons, cafés, académies, loges, journaux, livres, correspondances</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Censure royale contournée : impressions à l’étranger, circulation clandestine</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Effets : révolution américaine (1776), Révolution française (1789)</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Critique de la traite : Montesquieu, Voltaire, Condorcet, abbé Raynal</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ne pas confondre : Montesquieu = pouvoirs ; Rousseau = peuple souverain</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Montesquieu : séparation des trois pouvoirs. Voltaire : tolérance et liberté d’expression."
+          },
+          {
+            "num": 2,
+            "label": "Rousseau : souveraineté du peuple. Diderot et d’Alembert : l’Encyclopédie."
+          },
+          {
+            "num": 3,
+            "label": "Les idées circulent par les salons, les cafés, les journaux, malgré la censure, et préparent les révolutions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-21-revolution-francaise-1789",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 21,
+    "titre_chapitre": "La Révolution française de 1789 et ses conséquences",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes de la Révolution de 1789.",
+      "Retenir les grandes journées : 14 juillet, 4 août, 26 août.",
+      "Mesurer la portée de la Déclaration des droits de l’homme et du citoyen.",
+      "Décrire les conséquences en Europe et dans les colonies."
+    ],
+    "prerequis": [
+      "La monarchie absolue et les trois ordres.",
+      "Les Lumières (chapitre 20).",
+      "La Révolution américaine : chapitre 22 en parallèle."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien d’ordres comptait la société française avant 1789 ?",
+        "options": [
+          "Trois",
+          "Deux",
+          "Cinq",
+          "Dix"
+        ],
+        "correctIndex": 0,
+        "explanation": "Clergé, noblesse et tiers état."
+      },
+      {
+        "question": "Quelle forteresse est prise le 14 juillet 1789 ?",
+        "options": [
+          "La Bastille",
+          "Le Louvre",
+          "Gorée",
+          "Versailles"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Bastille, prison royale à Paris."
+      },
+      {
+        "question": "Quelle est la devise de la France ?",
+        "options": [
+          "Liberté, Égalité, Fraternité",
+          "Dieu et mon droit",
+          "Travail, Famille, Patrie",
+          "Un peuple, un but, une foi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liberté, Égalité, Fraternité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les causes de 1789",
+        "introduction": [
+          "En 1789, le royaume de France est en crise. La Révolution éclate quand un roi faible, un État endetté et un peuple affamé se rencontrent avec des idées nouvelles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une société inégale",
+            "contenu": [
+              "La société française est divisée en trois **ordres**. Le **clergé** (environ 130 000 personnes) et la **noblesse** (environ 350 000) forment les deux premiers ordres : ils ont des **privilèges** (exemption de la plupart des impôts, droits sur les paysans, accès aux emplois). Le **tiers état** regroupe tous les autres, soit **98 % de la population** : paysans, artisans, ouvriers, mais aussi bourgeois riches (négociants, banquiers, avocats). Il paie presque tous les impôts (taille, gabelle, dîme) et ne dispose d’aucun pouvoir politique.",
+              "Ce système est de plus en plus contesté. Les bourgeois, souvent plus riches et plus instruits que beaucoup de nobles, veulent compter. Les paysans supportent les droits seigneuriaux. Le roi **Louis XVI**, qui règne depuis 1774, est un monarque absolu de droit divin, mais il hésite et se laisse influencer par la Cour."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La crise financière et les idées nouvelles",
+            "contenu": [
+              "Les dépenses de l’État (Cour, guerres, aide aux insurgés américains) ont creusé une **dette énorme**. Les ministres (Turgot, Necker, Calonne) proposent de taxer les privilégiés, qui refusent. Les mauvaises récoltes de 1788 font monter le prix du pain, et la **famine** menace les villes et les campagnes. Le roi, à court d’argent, convoque les **États généraux**, qui ne s’étaient pas réunis depuis 1614.",
+              "En même temps, les **Lumières** ont diffusé des idées de liberté, d’égalité et de souveraineté du peuple. La **Révolution américaine** de 1776 montre qu’un peuple peut se donner une constitution. Les cahiers de doléances, rédigés dans chaque paroisse, expriment les plaintes de la population. Des communautés lointaines, comme les habitants de **Saint-Louis du Sénégal** en 1789, rédigent aussi un cahier pour réclamer la liberté du commerce."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que le peuple est seul à faire la Révolution : des bourgeois, des nobles libéraux et des membres du clergé y participent. Ne confondez pas la prise de la Bastille (14 juillet 1789) et la Déclaration des droits (26 août 1789). Enfin, ne réduisez pas la Révolution à une seule cause : crise financière, famine, inégalités et idées nouvelles se combinent.",
+            "tableau": {
+              "titre": "Les trois ordres en 1789",
+              "headers": [
+                "Ordre",
+                "Part de la population",
+                "Privilèges",
+                "Impôts"
+              ],
+              "rows": [
+                [
+                  "Clergé",
+                  "Moins de 1 %",
+                  "Oui, grandes terres, dîme",
+                  "Presque exempté"
+                ],
+                [
+                  "Noblesse",
+                  "Environ 1 %",
+                  "Oui, droits seigneuriaux, charges",
+                  "Presque exemptée"
+                ],
+                [
+                  "Tiers état",
+                  "98 %",
+                  "Aucun",
+                  "Paie presque tous les impôts"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-21-frise"
+        ]
+      },
+      {
+        "titre": "L’année décisive de 1789 et la République",
+        "introduction": [
+          "En quelques mois, la monarchie absolue s’effondre. Les grandes dates de 1789 sont à connaître précisément."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les grandes journées de 1789",
+            "contenu": [
+              "Le **5 mai 1789**, les États généraux s’ouvrent à Versailles. Les députés du tiers état exigent un vote par tête et non par ordre. Le **17 juin**, ils se proclament **Assemblée nationale**. Le **20 juin**, empêchés d’entrer dans leur salle, ils jurent, au **Jeu de paume**, de ne pas se séparer avant d’avoir donné une constitution à la France. Le **14 juillet**, le peuple de Paris, craignant un coup de force du roi, prend la **Bastille**, forteresse royale, symbole de l’arbitraire. Cette date devient la fête nationale.",
+              "Dans les campagnes, la « **Grande Peur** » pousse les paysans à attaquer des châteaux. Dans la nuit du **4 août**, l’Assemblée **abolit les privilèges** et les droits féodaux. Le **26 août**, elle adopte la **Déclaration des droits de l’homme et du citoyen**. Le 5-6 octobre, des Parisiennes marchent sur Versailles et ramènent le roi à Paris."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La Déclaration des droits et la République",
+            "contenu": [
+              "La **Déclaration** proclame des droits « naturels et imprescriptibles » : liberté, propriété, sûreté, résistance à l’oppression. Son article premier affirme : « Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l’utilité commune. » Elle affirme aussi que la **souveraineté** appartient à la nation et que la loi doit être la même pour tous. Elle inspire ensuite de nombreuses constitutions dans le monde, dont la Déclaration universelle des droits de l’homme (1948).",
+              "Le roi tente de fuir en juin 1791 (arrestation à Varennes) et perd la confiance du peuple. Le **10 août 1792**, les Parisiens prennent les Tuileries et la monarchie est renversée. La **Ire République** est proclamée le **22 septembre 1792**. Louis XVI est jugé et guillotiné le **21 janvier 1793**. Suivent la guerre contre l’Europe, la **Terreur** (1793-1794) puis l’arrivée au pouvoir de **Napoléon Bonaparte** en 1799."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un intervalle",
+                "enonce": "Combien de jours séparent le 14 juillet du 4 août 1789 ?",
+                "etapes": [
+                  "Du 14 au 31 juillet : $31 - 14 = 17$ jours.",
+                  "Puis 4 jours en août : $17 + 4 = 21$."
+                ],
+                "conclusion": "Vingt et un jours seulement séparent la prise de la Bastille de l’abolition des privilèges."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Conséquences en Europe et dans les colonies",
+        "introduction": [
+          "La Révolution française ne reste pas dans les frontières de la France : elle bouleverse l’Europe et touche les colonies."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un modèle pour l’Europe",
+            "contenu": [
+              "Les principes de **liberté**, d’**égalité** et de **souveraineté nationale** se diffusent en Europe, par les livres, les journaux et les armées révolutionnaires. À partir de 1792, la France est en guerre contre les monarchies voisines. Les armées françaises, puis celles de **Napoléon**, répandent le **Code civil** (1804), qui garantit l’égalité devant la loi et la propriété. Dans plusieurs pays (Pays-Bas, Italie, Allemagne, Espagne), les peuples s’inspirent de ces idées pour réclamer des constitutions, tout en s’opposant parfois à l’occupation française.",
+              "Les idées révolutionnaires nourrissent les mouvements nationaux et libéraux du XIXe siècle, comme les révolutions de 1830 et de 1848. La Révolution reste aujourd’hui une référence pour les droits de l’homme et la démocratie, même si ses excès, comme la Terreur, sont critiqués."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les colonies et l’esclavage",
+            "contenu": [
+              "Dans les colonies, les principes d’égalité provoquent des attentes et des conflits. À **Saint-Domingue**, les esclaves se soulèvent en 1791 et invoquent la Déclaration. La Convention **abolit l’esclavage** le **4 février 1794**, mais Napoléon le rétablit en 1802. Les habitants des comptoirs du Sénégal, **Saint-Louis** et **Gorée**, rédigent un cahier de doléances en 1789 et obtiennent des assemblées locales. Cependant, la traite et l’esclavage restent en vigueur au Sénégal jusqu’en **1848**.",
+              "La Révolution a donc des effets contradictoires : elle proclame l’égalité des hommes, mais elle ne l’applique pas immédiatement à tous. Elle laisse néanmoins un héritage durable : ce sont les principes de 1789 que les abolitionnistes, puis les peuples colonisés, invoqueront plus tard pour exiger leurs droits et, finalement, leur indépendance."
+            ],
+            "methode": {
+              "titre": "Commenter un article de la Déclaration de 1789",
+              "etapes": [
+                "Citer l’article entre guillemets et le situer (date, auteur).",
+                "Expliquer les mots-clés (liberté, égalité, souveraineté).",
+                "Replacer dans le contexte : privilèges, absolutisme, Lumières.",
+                "Montrer la portée : exemples d’applications et de limites."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates à retenir",
+        "enonce": "Associez : prise de la Bastille ; abolition des privilèges ; Déclaration des droits ; proclamation de la République.",
+        "corrige_etapes": [
+          "Prise de la Bastille : 14 juillet 1789 ; abolition des privilèges : nuit du 4 août 1789.",
+          "Déclaration des droits de l’homme et du citoyen : 26 août 1789.",
+          "Proclamation de la Ire République : 22 septembre 1792, après la chute de la monarchie le 10 août."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : privilège, tiers état, souveraineté, Assemblée nationale.",
+        "corrige_etapes": [
+          "Un privilège est un avantage réservé à certains, comme l’exemption d’impôt de la noblesse.",
+          "Le tiers état regroupe 98 % des Français, qui paient presque tous les impôts.",
+          "La souveraineté est le pouvoir suprême ; l’Assemblée nationale est proclamée par les députés du tiers état le 17 juin 1789."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul d’un intervalle",
+        "enonce": "Combien de jours séparent le 14 juillet du 26 août 1789 ?",
+        "corrige_etapes": [
+          "Du 14 au 31 juillet : $31 - 14 = 17$ jours.",
+          "Puis 26 jours en août : $17 + 26 = 43$.",
+          "Quarante-trois jours séparent la prise de la Bastille de la Déclaration des droits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la Révolution",
+        "enonce": "Expliquez trois causes de la Révolution de 1789.",
+        "corrige_etapes": [
+          "Une crise financière causée par une dette énorme, car les privilégiés refusent de payer des impôts.",
+          "Une famine liée aux mauvaises récoltes de 1788, qui fait monter le prix du pain.",
+          "Des inégalités entre les trois ordres et les idées des Lumières qui contestent l’absolutisme."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La portée de la Déclaration",
+        "enonce": "Pourquoi la Déclaration de 1789 est-elle importante pour le monde ?",
+        "corrige_etapes": [
+          "Elle proclame des droits universels : liberté, égalité devant la loi, souveraineté de la nation.",
+          "Elle inspire ensuite de nombreuses constitutions et la Déclaration universelle des droits de l’homme de 1948.",
+          "Elle est invoquée par les esclaves de Saint-Domingue et les abolitionnistes, mais son application complète a demandé de longs combats."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "1789, année décisive",
+        "enonce": "Sujet : montrez comment l’année 1789 met fin à l’Ancien Régime en France.",
+        "corrige_etapes": [
+          "Introduction : en 1789, une monarchie absolue, une dette énorme et une famine ouvrent une crise.",
+          "Première partie : causes (trois ordres, privilèges, dette, Lumières) et événements (5 mai, Jeu de paume, 14 juillet).",
+          "Deuxième partie : 4 août (fin des privilèges), 26 août (Déclaration des droits), puis monarchie abolie en 1792 et esclavage aboli en 1794.",
+          "Conclusion : la Révolution diffuse la liberté et l’égalité en Europe et dans les colonies, y compris à Saint-Louis du Sénégal, mais l’égalité reste à conquérir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année éclate la Révolution française ?",
+        "options": [
+          "1789",
+          "1776",
+          "1848",
+          "1914"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1789."
+      },
+      {
+        "question": "Quel roi règne en 1789 ?",
+        "options": [
+          "Louis XVI",
+          "Louis XIV",
+          "Napoléon",
+          "Henri IV"
+        ],
+        "correctIndex": 0,
+        "explanation": "Louis XVI."
+      },
+      {
+        "question": "Quel pourcentage de la population représente le tiers état ?",
+        "options": [
+          "98 %",
+          "50 %",
+          "10 %",
+          "2 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 98 %."
+      },
+      {
+        "question": "Quelle prison royale est prise le 14 juillet 1789 ?",
+        "options": [
+          "La Bastille",
+          "Gorée",
+          "Versailles",
+          "La Conciergerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Bastille."
+      },
+      {
+        "question": "Que supprime la nuit du 4 août ?",
+        "options": [
+          "Les privilèges",
+          "La monarchie",
+          "L’impôt",
+          "Le roi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les privilèges féodaux."
+      },
+      {
+        "question": "Quelle date adopte la Déclaration des droits ?",
+        "options": [
+          "26 août 1789",
+          "14 juillet 1789",
+          "4 août 1789",
+          "22 septembre 1792"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 26 août 1789."
+      },
+      {
+        "question": "Quand la Ire République est-elle proclamée ?",
+        "options": [
+          "22 septembre 1792",
+          "14 juillet 1789",
+          "1804",
+          "1848"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 22 septembre 1792."
+      },
+      {
+        "question": "Quand la Convention abolit-elle l’esclavage ?",
+        "options": [
+          "4 février 1794",
+          "27 avril 1848",
+          "1804",
+          "1789"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1794, rétablie par Napoléon en 1802."
+      },
+      {
+        "question": "Que contient l’article premier de la Déclaration ?",
+        "options": [
+          "Les hommes naissent libres et égaux en droits",
+          "Le roi est maître",
+          "La noblesse est héréditaire",
+          "La censure est permise"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liberté et égalité en droits."
+      },
+      {
+        "question": "Quel serment prête-t-on le 20 juin 1789 ?",
+        "options": [
+          "Le serment du Jeu de paume",
+          "Le serment de Strasbourg",
+          "Le serment de Gorée",
+          "Le serment de Versailles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ne pas se séparer avant la Constitution."
+      },
+      {
+        "question": "Quelle ville sénégalaise rédige un cahier de doléances en 1789 ?",
+        "options": [
+          "Saint-Louis",
+          "Thiès",
+          "Kaolack",
+          "Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Louis."
+      }
+    ],
+    "fiche_memo": [
+      "Causes : dette, famine, privilèges, Lumières ; tiers état = 98 %.",
+      "1789 : 5 mai États généraux ; 20 juin Jeu de paume ; 14 juillet Bastille ; 4 août privilèges ; 26 août Déclaration.",
+      "Article 1 : « Les hommes naissent et demeurent libres et égaux en droits ».",
+      "1792 : fin de la monarchie, Ire République ; 1793 : Louis XVI guillotiné.",
+      "1794 : abolition de l’esclavage ; rétabli en 1802 ; définitif en 1848.",
+      "Diffusion en Europe (Code civil, guerres) et dans les colonies (Saint-Domingue, Saint-Louis)."
+    ],
+    "lexique": [
+      {
+        "terme": "Ancien Régime",
+        "definition": "Organisation de la France avant 1789 : monarchie absolue et trois ordres."
+      },
+      {
+        "terme": "Tiers état",
+        "definition": "Troisième ordre, qui regroupe 98 % des Français."
+      },
+      {
+        "terme": "Privilège",
+        "definition": "Avantage réservé à un groupe, comme l’exemption d’impôt."
+      },
+      {
+        "terme": "États généraux",
+        "definition": "Assemblée des représentants des trois ordres, convoquée en 1789."
+      },
+      {
+        "terme": "Déclaration des droits de l’homme",
+        "definition": "Texte du 26 août 1789 proclamant liberté et égalité."
+      },
+      {
+        "terme": "Souveraineté nationale",
+        "definition": "Idée que le pouvoir appartient à la nation."
+      },
+      {
+        "terme": "Terreur",
+        "definition": "Période de répression violente de 1793-1794."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il le 14 juillet 1789 ?",
+        "back": "Prise de la Bastille."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il le 4 août 1789 ?",
+        "back": "Abolition des privilèges."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il le 26 août 1789 ?",
+        "back": "Déclaration des droits de l’homme et du citoyen."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Part du tiers état ?",
+        "back": "98 % de la population."
+      },
+      {
+        "tag": "Date",
+        "front": "Fin de la monarchie ?",
+        "back": "1792, Ire République le 22 septembre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment commenter un article ?",
+        "back": "Citer, expliquer, contexte, portée."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Expliquer les causes de la Révolution française, retenir les grandes journées de 1789, comprendre la portée de la Déclaration des droits de l’homme et du citoyen et mesurer les conséquences en Europe et dans les colonies, dont le Sénégal.",
+    "schemas": [
+      {
+        "id": "4e-hist-21-frise",
+        "titre": "La Révolution française en 1789",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Révolution française en 1789 et après : États généraux, Assemblée nationale, prise de la Bastille, nuit du 4 août, Déclaration des droits, fin de la monarchie en 1792, abolition de l’esclavage en 1794\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De 1789 à la République</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"145\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"235\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"330\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"425\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"520\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"615\" cy=\"95\" r=\"7\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">5 mai 1789</text><text x=\"60\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États généraux</text>\n  <text x=\"145\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">20 juin</text><text x=\"145\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Serment du</text><text x=\"145\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jeu de paume</text>\n  <text x=\"235\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">14 juillet</text><text x=\"235\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de la</text><text x=\"235\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bastille</text>\n  <text x=\"330\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">4 août</text><text x=\"330\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abolition des</text><text x=\"330\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">privilèges</text>\n  <text x=\"425\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">26 août</text><text x=\"425\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Déclaration des</text><text x=\"425\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">droits de l’homme</text>\n  <text x=\"520\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1792</text><text x=\"520\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fin de la monarchie,</text><text x=\"520\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ire République</text>\n  <text x=\"615\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1794</text><text x=\"615\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abolition de</text><text x=\"615\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’esclavage</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes</text><text x=\"185\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Crise financière et famine</text><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inégalités entre les trois ordres</text><text x=\"185\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Idées des Lumières</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Exemple américain (1776)</text><text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tiers État : 98 % de la population</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Conséquences</text><text x=\"535\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liberté, égalité, souveraineté nationale</text><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Guerres révolutionnaires en Europe</text><text x=\"535\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Modèle pour d’autres peuples</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haïti, cahier de Saint-Louis du Sénégal</text><text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Portée universelle de la Déclaration</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Article premier : « Les hommes naissent et demeurent libres et égaux en droits »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Causes : crise financière, famine, inégalités des trois ordres, idées des Lumières."
+          },
+          {
+            "num": 2,
+            "label": "Dates clés : 5 mai (États généraux), 14 juillet (Bastille), 4 août (privilèges), 26 août (Déclaration)."
+          },
+          {
+            "num": 3,
+            "label": "Conséquences : monarchie abolie en 1792, esclavage aboli en 1794, principes diffusés en Europe et dans les colonies."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-22-naissance-etats-unis",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 22,
+    "titre_chapitre": "L’Amérique du Nord : naissance des États-Unis",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes de la révolte des treize colonies.",
+      "Retenir les dates clés : 4 juillet 1776, Yorktown 1781, Constitution de 1787.",
+      "Décrire l’organisation fédérale des États-Unis.",
+      "Montrer les limites : esclavage et Amérindiens."
+    ],
+    "prerequis": [
+      "Les Lumières (chapitre 20).",
+      "L’esclavage dans les colonies (chapitres 4 à 6).",
+      "Situer l’Atlantique et la côte est de l’Amérique du Nord."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pays contrôle les treize colonies avant 1776 ?",
+        "options": [
+          "La Grande-Bretagne",
+          "L’Espagne",
+          "La France seulement",
+          "Le Portugal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les colonies sont britanniques."
+      },
+      {
+        "question": "Que signifie « Constitution » ?",
+        "options": [
+          "L’ensemble des règles fondamentales d’un État",
+          "Un type de navire",
+          "Une monnaie",
+          "Un impôt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle organise le pouvoir et garantit les droits."
+      },
+      {
+        "question": "Qui est le premier président des États-Unis ?",
+        "options": [
+          "George Washington",
+          "Abraham Lincoln",
+          "Thomas Jefferson",
+          "Benjamin Franklin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Washington, élu en 1789."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La révolte des treize colonies",
+        "introduction": [
+          "Au XVIIIe siècle, la Grande-Bretagne possède treize colonies prospères sur la côte atlantique de l’Amérique du Nord. En quelques années, leurs habitants passent de la loyauté à la rébellion."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Pourquoi la rupture ?",
+            "contenu": [
+              "Les **treize colonies**, de la Nouvelle-Angleterre à la Géorgie, comptent environ **2,5 millions d’habitants** vers 1775. Elles vivent d’agriculture (tabac, riz, blé), de commerce maritime et de pêche. Après la **guerre de Sept Ans** (1756-1763), que la Grande-Bretagne gagne contre la France, le gouvernement de Londres est endetté. Il décide de faire payer une partie de la dette aux colons, par de nouvelles **taxes** : le *Stamp Act* (1765, taxe sur le papier timbré), puis des droits sur le thé, le verre ou le papier.",
+              "Les colons refusent : ils ne sont **pas représentés** au Parlement de Londres, donc, selon eux, on ne peut pas leur imposer d’impôt. Leur slogan est : « **Pas de taxation sans représentation** ». En **décembre 1773**, des Bostoniens jettent à la mer des caisses de thé de la Compagnie des Indes : c’est la **Boston Tea Party**. Londres réplique par des lois répressives, appelées « Actes intolérables » (1774). Les colonies réunissent un **Congrès continental** pour organiser la résistance."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La guerre d’indépendance",
+            "contenu": [
+              "Les premiers combats éclatent en **avril 1775** (Lexington et Concord). Le Congrès nomme **George Washington** commandant de l’armée continentale. Le **4 juillet 1776**, à Philadelphie, il adopte la **Déclaration d’indépendance**, rédigée surtout par **Thomas Jefferson**. Elle affirme : « Tous les hommes sont créés égaux » et qu’ils ont des droits inaliénables, comme la vie, la liberté et la recherche du bonheur. Elle s’inspire de John Locke et des Lumières.",
+              "La guerre dure huit ans. Après la victoire américaine de **Saratoga** (1777), la **France**, l’Espagne et les Pays-Bas s’allient aux insurgés. Des volontaires français, comme **La Fayette**, combattent à leurs côtés, et la flotte française joue un rôle décisif. En **1781**, à **Yorktown**, l’armée britannique de Cornwallis capitule. Le **traité de Paris** (**1783**) reconnaît l’indépendance des États-Unis. Pour la première fois, des colonies européennes d’Amérique deviennent un État indépendant."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la Déclaration d’indépendance (1776, proclamation) et la Constitution (1787, organisation du pouvoir). Ne dites pas que les Américains ont gagné seuls : l’aide de la France a été décisive. Enfin, n’oubliez pas que le slogan « Tous les hommes sont créés égaux » ne s’applique alors ni aux esclaves, ni aux Amérindiens, ni aux femmes.",
+            "tableau": {
+              "titre": "Dates clés de l’indépendance américaine",
+              "headers": [
+                "Date",
+                "Événement",
+                "Importance"
+              ],
+              "rows": [
+                [
+                  "1765",
+                  "Stamp Act",
+                  "Début de la contestation des taxes"
+                ],
+                [
+                  "Décembre 1773",
+                  "Boston Tea Party",
+                  "Protestation contre le monopole du thé"
+                ],
+                [
+                  "4 juillet 1776",
+                  "Déclaration d’indépendance",
+                  "Naissance des États-Unis"
+                ],
+                [
+                  "1781",
+                  "Victoire de Yorktown",
+                  "Défaite décisive des Britanniques"
+                ],
+                [
+                  "1783",
+                  "Traité de Paris",
+                  "Reconnaissance de l’indépendance"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-22-naissance"
+        ]
+      },
+      {
+        "titre": "La Constitution de 1787",
+        "introduction": [
+          "Après l’indépendance, les États doivent s’organiser. En 1787, une convention réunie à Philadelphie rédige la Constitution qui, avec quelques amendements, est toujours en vigueur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un État fédéral",
+            "contenu": [
+              "La **Constitution de 1787** crée un **État fédéral** : chaque État garde une large autonomie (justice, éducation, police), mais un gouvernement central (le gouvernement fédéral) s’occupe de la défense, de la monnaie, du commerce extérieur et de la diplomatie. Elle applique la **séparation des pouvoirs** de Montesquieu : le **pouvoir exécutif** est confié à un **Président**, élu pour quatre ans ; le **pouvoir législatif** à un **Congrès** de deux chambres (le **Sénat** et la **Chambre des représentants**) ; le **pouvoir judiciaire** à une **Cour suprême**.",
+              "Chacun des pouvoirs contrôle les autres : le Président peut refuser une loi, le Congrès peut le destituer, la Cour suprême vérifie que les lois respectent la Constitution. C’est le système des **contre-pouvoirs** (*checks and balances*). En 1789, **George Washington** est élu premier Président, et en 1791 dix amendements, la **Déclaration des droits** (*Bill of Rights*), garantissent la liberté d’expression, de religion et de réunion."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des limites importantes",
+            "contenu": [
+              "Les idéaux de liberté et d’égalité sont limités. Les **esclaves**, qui sont environ 700 000 vers 1790, restent privés de liberté, surtout dans le Sud. La Constitution les compte même, dans le compromis des **trois cinquièmes**, comme les trois cinquièmes d’une personne pour déterminer la représentation des États. Beaucoup de pères fondateurs, dont Washington et Jefferson, possèdent eux-mêmes des esclaves. Les **femmes** et les hommes sans propriété ne votent pas dans la plupart des États. Les **Amérindiens** ne sont pas citoyens.",
+              "La Louisiane, au sud, est un exemple lié à l’histoire du Sénégal : au XVIIIe siècle, un grand nombre d’esclaves envoyés en Louisiane viennent de **Sénégambie**, embarqués à Saint-Louis ou à Gorée. Leur culture, leur cuisine et leur musique ont profondément marqué cette région. L’histoire des États-Unis est donc liée à celle de l’Afrique de l’Ouest."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le temps de la guerre",
+                "enonce": "Les premiers combats ont lieu en 1775 et la guerre se termine par le traité de Paris en 1783. Combien d’années dure-t-elle ?",
+                "etapes": [
+                  "$1783 - 1775 = 8$."
+                ],
+                "conclusion": "La guerre d’indépendance dure huit ans."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Expansion et contradictions",
+        "introduction": [
+          "Au XIXe siècle, les États-Unis grandissent vite, mais les contradictions de leur fondation éclatent dans une grande guerre civile."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La conquête de l’Ouest",
+            "contenu": [
+              "Le territoire s’étend vers l’ouest. En **1803**, Napoléon vend la **Louisiane** aux États-Unis, ce qui double la superficie du pays. Des colons, les « pionniers », avancent vers l’ouest avec leurs chariots. Ils prennent les terres des Amérindiens (Cherokees, Sioux, Comanches). Les Cherokees sont expulsés de Géorgie en 1838-1839 : c’est la « **Piste des larmes** », où plusieurs milliers de personnes meurent. Les guerres indiennes durent jusqu’à la fin du siècle, et les survivants sont enfermés dans des **réserves**.",
+              "L’expansion est aussi économique : routes, canaux, chemins de fer, ruée vers l’or de Californie en 1848. Des millions d’immigrants arrivent d’Europe pour travailler. Cette croissance fait des États-Unis une grande puissance agricole et industrielle."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "L’esclavage et la guerre de Sécession",
+            "contenu": [
+              "Au Nord, l’industrie se développe et l’esclavage recule. Au Sud, l’économie repose sur les **plantations de coton** et sur quatre millions d’esclaves vers 1860. Les États du Nord et du Sud s’opposent sur l’extension de l’esclavage aux nouveaux territoires. En 1860, **Abraham Lincoln**, opposé à l’extension de l’esclavage, est élu Président. Onze États du Sud quittent l’Union : c’est la **guerre de Sécession** (1861-1865), qui fait plus de 600 000 morts.",
+              "Le Nord l’emporte. Lincoln proclame l’**émancipation** des esclaves en 1863, et le **13e amendement** abolit l’esclavage en **1865**. Mais les Noirs américains subissent ensuite la **ségrégation** et la discrimination pendant près d’un siècle, jusqu’aux lois sur les droits civiques des années 1960, conquises grâce à Martin Luther King et à de nombreux militants."
+            ],
+            "methode": {
+              "titre": "Comparer deux révolutions",
+              "etapes": [
+                "Choisir les critères : causes, acteurs, idées, résultats.",
+                "Remplir un tableau pour les États-Unis (1776) et la France (1789).",
+                "Relever ressemblances (Lumières, droits) et différences (monarchie renversée ou non).",
+                "Conclure sur l’influence réciproque des deux révolutions."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates à retenir",
+        "enonce": "Associez : Déclaration d’indépendance ; victoire de Yorktown ; traité de Paris ; Constitution fédérale.",
+        "corrige_etapes": [
+          "Déclaration d’indépendance : 4 juillet 1776 ; victoire de Yorktown : 1781.",
+          "Traité de Paris reconnaissant l’indépendance : 1783.",
+          "Constitution fédérale : 1787 ; premier Président George Washington : 1789."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : colonie, taxation, fédéral, amendement.",
+        "corrige_etapes": [
+          "Une colonie est un territoire dominé et administré par un autre pays.",
+          "La taxation est l’imposition d’une taxe ; un État fédéral répartit les pouvoirs entre un gouvernement central et des États autonomes.",
+          "Un amendement est une modification ou un ajout à la Constitution, comme le Bill of Rights de 1791."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent la Déclaration d’indépendance (1776) de l’abolition de l’esclavage par le 13e amendement (1865) ?",
+        "corrige_etapes": [
+          "On soustrait : $1865 - 1776 = 89$ ans.",
+          "Presque un siècle sépare la proclamation de l’égalité de l’abolition de l’esclavage.",
+          "Cet écart montre la contradiction entre les principes et la réalité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la révolte",
+        "enonce": "Expliquez pourquoi les treize colonies se révoltent contre la Grande-Bretagne.",
+        "corrige_etapes": [
+          "Après la guerre de Sept Ans, Londres, endettée, impose de nouvelles taxes aux colons.",
+          "Les colons, qui n’ont pas de représentants au Parlement, refusent : « pas de taxation sans représentation ».",
+          "La répression britannique après la Boston Tea Party mène à la guerre et à l’indépendance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La séparation des pouvoirs américaine",
+        "enonce": "Décrivez l’organisation des pouvoirs dans la Constitution de 1787 et son inspiration.",
+        "corrige_etapes": [
+          "Le pouvoir exécutif est au Président, le législatif au Congrès, le judiciaire à la Cour suprême.",
+          "Chaque pouvoir contrôle les autres, selon la logique des contre-pouvoirs.",
+          "Cette organisation s’inspire de Montesquieu et de ses idées sur la séparation des pouvoirs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La naissance des États-Unis",
+        "enonce": "Sujet : montrez comment naissent les États-Unis et quelles contradictions marquent leur fondation.",
+        "corrige_etapes": [
+          "Introduction : les treize colonies britanniques se révoltent à partir de 1765 contre des taxes décidées sans représentation.",
+          "Première partie : Boston Tea Party (1773), Déclaration d’indépendance (4 juillet 1776), guerre avec l’aide de la France, Yorktown (1781), traité de Paris (1783).",
+          "Deuxième partie : Constitution de 1787, État fédéral, séparation des pouvoirs, Washington Président en 1789 ; mais esclavage maintenu, Amérindiens chassés (Piste des larmes), guerre de Sécession (1861-1865) et abolition en 1865.",
+          "Conclusion : modèle de démocratie inspiré des Lumières, qui n’applique pas l’égalité à tous ; la Louisiane et la traite sénégambienne rappellent le lien avec l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année est proclamée l’indépendance des États-Unis ?",
+        "options": [
+          "1776",
+          "1789",
+          "1787",
+          "1865"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 4 juillet 1776."
+      },
+      {
+        "question": "Qui rédige surtout la Déclaration d’indépendance ?",
+        "options": [
+          "Thomas Jefferson",
+          "George Washington",
+          "Abraham Lincoln",
+          "La Fayette"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thomas Jefferson."
+      },
+      {
+        "question": "Quel slogan oppose les colons à Londres ?",
+        "options": [
+          "Pas de taxation sans représentation",
+          "Liberté, égalité, fraternité",
+          "Dieu et mon droit",
+          "Vive le roi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contre les taxes votées sans eux."
+      },
+      {
+        "question": "Quelle bataille de 1781 décide de la guerre ?",
+        "options": [
+          "Yorktown",
+          "Waterloo",
+          "Verdun",
+          "Tondibi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yorktown."
+      },
+      {
+        "question": "Quel Français s’illustre aux côtés des insurgés ?",
+        "options": [
+          "La Fayette",
+          "Faidherbe",
+          "Robespierre",
+          "Napoléon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le marquis de La Fayette."
+      },
+      {
+        "question": "Quelle date adopte la Constitution fédérale ?",
+        "options": [
+          "1787",
+          "1776",
+          "1861",
+          "1963"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1787, à Philadelphie."
+      },
+      {
+        "question": "Combien de pouvoirs séparés la Constitution compte-t-elle ?",
+        "options": [
+          "Trois",
+          "Deux",
+          "Cinq",
+          "Un"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exécutif, législatif, judiciaire."
+      },
+      {
+        "question": "Qui est le premier Président ?",
+        "options": [
+          "George Washington",
+          "Thomas Jefferson",
+          "Abraham Lincoln",
+          "Benjamin Franklin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Élu en 1789."
+      },
+      {
+        "question": "Qu’achètent les États-Unis à Napoléon en 1803 ?",
+        "options": [
+          "La Louisiane",
+          "La Floride",
+          "Le Mexique",
+          "Haïti"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Louisiane, doublant leur territoire."
+      },
+      {
+        "question": "Que désigne la « Piste des larmes » ?",
+        "options": [
+          "L’expulsion des Cherokees",
+          "Un chemin de fer",
+          "Une bataille de 1781",
+          "Une fête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Expulsion de Géorgie en 1838-1839."
+      },
+      {
+        "question": "Quel amendement abolit l’esclavage en 1865 ?",
+        "options": [
+          "Le 13e amendement",
+          "Le 1er amendement",
+          "Le 5e amendement",
+          "Le 21e amendement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 13e amendement."
+      }
+    ],
+    "fiche_memo": [
+      "Causes : dette britannique, taxes sans représentation, Boston Tea Party (1773).",
+      "4 juillet 1776 : Déclaration d’indépendance (Jefferson).",
+      "Aide française, Yorktown (1781), traité de Paris (1783).",
+      "Constitution de 1787 : État fédéral, trois pouvoirs, Président Washington en 1789.",
+      "Limites : esclavage (700 000 vers 1790), Amérindiens, femmes sans droit de vote.",
+      "1803 Louisiane ; 1861-1865 guerre de Sécession ; 1865 abolition de l’esclavage."
+    ],
+    "lexique": [
+      {
+        "terme": "Colonie",
+        "definition": "Territoire dominé et administré par un autre pays."
+      },
+      {
+        "terme": "Déclaration d’indépendance",
+        "definition": "Texte du 4 juillet 1776 proclamant la naissance des États-Unis."
+      },
+      {
+        "terme": "Constitution",
+        "definition": "Ensemble des règles fondamentales qui organisent l’État."
+      },
+      {
+        "terme": "État fédéral",
+        "definition": "État où le pouvoir est partagé entre un gouvernement central et des États."
+      },
+      {
+        "terme": "Amendement",
+        "definition": "Modification ou ajout à la Constitution."
+      },
+      {
+        "terme": "Guerre de Sécession",
+        "definition": "Guerre civile américaine entre le Nord et le Sud (1861-1865)."
+      },
+      {
+        "terme": "Ségrégation",
+        "definition": "Séparation légale des groupes selon l’origine ou la couleur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il le 4 juillet 1776 ?",
+        "back": "Déclaration d’indépendance des États-Unis."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1781 ?",
+        "back": "Victoire de Yorktown."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand est adoptée la Constitution ?",
+        "back": "En 1787."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Premier Président ?",
+        "back": "George Washington (1789)."
+      },
+      {
+        "tag": "Notion",
+        "front": "Que signifie fédéral ?",
+        "back": "Pouvoir partagé entre l’État central et les États."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux révolutions ?",
+        "back": "Critères, tableau, ressemblances et différences, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Expliquer pourquoi les treize colonies britanniques d’Amérique du Nord se révoltent, comprendre la Déclaration d’indépendance de 1776 et la Constitution de 1787, et montrer les contradictions du nouvel État sur l’esclavage et les Amérindiens.",
+    "schemas": [
+      {
+        "id": "4e-hist-22-naissance",
+        "titre": "La naissance des États-Unis",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la naissance des États-Unis : treize colonies britanniques, taxes sans représentation, indépendance du 4 juillet 1776, victoire de Yorktown, Constitution de 1787 et séparation des pouvoirs, limites : esclavage et Amérindiens\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De treize colonies aux États-Unis</text>\n  <line x1=\"30\" y1=\"85\" x2=\"690\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"85\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"190\" cy=\"85\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"310\" cy=\"85\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"430\" cy=\"85\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"550\" cy=\"85\" r=\"7\" fill=\"#10B981\"/><circle cx=\"650\" cy=\"85\" r=\"7\" fill=\"#10B981\"/>\n  <text x=\"70\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1765</text><text x=\"70\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Stamp Act</text><text x=\"70\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(taxes)</text>\n  <text x=\"190\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1773</text><text x=\"190\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Boston</text><text x=\"190\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tea Party</text>\n  <text x=\"310\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">4 juillet 1776</text><text x=\"310\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Déclaration</text><text x=\"310\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’indépendance</text>\n  <text x=\"430\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1781</text><text x=\"430\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Victoire de</text><text x=\"430\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yorktown</text>\n  <text x=\"550\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1783</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité</text><text x=\"550\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Paris</text>\n  <text x=\"650\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1787</text><text x=\"650\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constitution</text><text x=\"650\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fédérale</text>\n  <rect x=\"20\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir exécutif</text><text x=\"127\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Président</text><text x=\"127\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">George Washington</text><text x=\"127\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">élu en 1789</text>\n  <rect x=\"252\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir législatif</text><text x=\"360\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Congrès</text><text x=\"360\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénat et Chambre</text><text x=\"360\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">des représentants</text>\n  <rect x=\"485\" y=\"145\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir judiciaire</text><text x=\"592\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cour suprême</text><text x=\"592\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Contrôle de la</text><text x=\"592\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constitution</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Limites : esclavage maintenu au Sud, Amérindiens chassés de leurs terres</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Montesquieu inspire la séparation des pouvoirs de la Constitution de 1787</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "1765-1773 : taxes britanniques, Stamp Act, Boston Tea Party."
+          },
+          {
+            "num": 2,
+            "label": "1776 : Déclaration d’indépendance ; 1781 : Yorktown ; 1783 : traité de Paris."
+          },
+          {
+            "num": 3,
+            "label": "1787 : Constitution fédérale, trois pouvoirs ; limites : esclavage et Amérindiens."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-23-empire-ottoman",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 23,
+    "titre_chapitre": "L’Empire ottoman : apogée et déclin",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer l’Empire ottoman dans le temps et dans l’espace.",
+      "Décrire son organisation politique, militaire et sociale.",
+      "Expliquer les causes de son apogée au XVIe siècle.",
+      "Expliquer son déclin et les réformes du XIXe siècle."
+    ],
+    "prerequis": [
+      "Les débuts de l’islam et ses grandes dynasties.",
+      "Les grandes découvertes et les routes commerciales.",
+      "Situer la Méditerranée et Constantinople sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle ville les Ottomans prennent-ils en 1453 ?",
+        "options": [
+          "Constantinople",
+          "Le Caire",
+          "Vienne",
+          "Tombouctou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Constantinople, capitale byzantine, devenue Istanbul."
+      },
+      {
+        "question": "Comment appelle-t-on le chef de l’Empire ottoman ?",
+        "options": [
+          "Le sultan",
+          "Le pharaon",
+          "Le roi",
+          "Le damel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sultan."
+      },
+      {
+        "question": "Quelle mer entoure le cœur de l’Empire ottoman ?",
+        "options": [
+          "La Méditerranée et la mer Noire",
+          "L’océan Indien seul",
+          "La mer Baltique",
+          "L’océan Pacifique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il domine la Méditerranée orientale et la mer Noire."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La naissance et l’expansion",
+        "introduction": [
+          "L’Empire ottoman est l’un des plus grands et des plus durables États de l’histoire. Né en Anatolie vers 1299, il dure plus de six siècles, jusqu’en 1922."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des origines à Constantinople",
+            "contenu": [
+              "Vers **1299**, **Osman Ier**, chef turc, fonde une petite principauté en **Anatolie**, d’où le nom d’**ottoman** (de « Osman »). Ses successeurs conquièrent les Balkans au XIVe siècle, puis battent plusieurs armées chrétiennes. En **1453**, le sultan **Mehmed II** s’empare de **Constantinople**, capitale de l’Empire byzantin, après un siège de près de deux mois, grâce à l’artillerie. La ville devient **Istanbul**, la capitale de l’Empire. Cet événement marque la fin du Moyen Âge pour les historiens français.",
+              "Au début du XVIe siècle, **Selim Ier** (1512-1520) conquiert la Syrie, la Palestine et l’**Égypte** (**1517**). Il contrôle ainsi les villes saintes de **La Mecque** et de **Médine**, et le sultan prend le titre de **calife**, protecteur des musulmans. Le pèlerinage vers l’**Arabie** passe désormais sous protection ottomane, ce qui concerne aussi les pèlerins d’Afrique de l’Ouest."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Soliman le Magnifique",
+            "contenu": [
+              "L’Empire atteint son apogée sous **Soliman le Magnifique** (**1520-1566**). Il conquiert Belgrade (1521) et la Hongrie, et assiège **Vienne** en **1529** sans la prendre. Ses flottes dominent la Méditerranée orientale et menacent les côtes d’Afrique du Nord. L’Empire s’étend alors sur **trois continents** : l’**Europe** (Balkans, Hongrie), l’**Asie** (Anatolie, Moyen-Orient) et l’**Afrique** (Égypte, Libye, Tunisie, Algérie). Il compte environ 25 millions d’habitants.",
+              "Soliman est aussi appelé « le Législateur » (*Kanuni*), car il réorganise les lois et l’administration. Sous son règne, l’architecte **Sinan** construit des mosquées célèbres, comme la mosquée Süleymaniye d’Istanbul. Les arts, la poésie et les sciences prospèrent. L’Empire est alors une très grande puissance, rivale des Habsbourg et de l’Espagne."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Ottomans et Arabes : les Ottomans sont d’origine turque, et gouvernent des populations arabes, grecques, slaves ou arméniennes. Ne placez pas la prise de Constantinople en 1492. Enfin, ne dites pas que l’Empire ottoman a disparu au XIXe siècle : il dure jusqu’en 1922, même s’il est très affaibli.",
+            "tableau": {
+              "titre": "Grandes étapes de l’expansion ottomane",
+              "headers": [
+                "Date",
+                "Sultan",
+                "Événement"
+              ],
+              "rows": [
+                [
+                  "~1299",
+                  "Osman Ier",
+                  "Fondation de la principauté ottomane"
+                ],
+                [
+                  "1453",
+                  "Mehmed II",
+                  "Prise de Constantinople"
+                ],
+                [
+                  "1517",
+                  "Selim Ier",
+                  "Conquête de l’Égypte, contrôle des villes saintes"
+                ],
+                [
+                  "1529",
+                  "Soliman",
+                  "Premier siège de Vienne"
+                ],
+                [
+                  "1683",
+                  "Mehmed IV",
+                  "Second siège de Vienne, échec"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-23-frise"
+        ]
+      },
+      {
+        "titre": "L’organisation de l’Empire",
+        "introduction": [
+          "Pour gouverner un territoire immense et très divers, les Ottomans ont mis en place une administration efficace et une armée puissante."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le pouvoir et l’armée",
+            "contenu": [
+              "Le **sultan** détient le pouvoir suprême, politique, militaire et religieux. Il est aidé par le **grand vizir** et le **divan** (conseil). L’Empire est divisé en provinces dirigées par des gouverneurs (pachas). L’armée comprend la cavalerie des timariotes, qui reçoivent une terre en échange du service, et surtout les **janissaires**, soldats d’élite recrutés enfants parmi les familles chrétiennes des Balkans (système du *devchirmé*), convertis à l’islam et formés pour servir le sultan. Ils utilisent des armes à feu et du canon.",
+              "Cette organisation permet des conquêtes rapides, mais elle crée aussi des problèmes : les janissaires, devenus puissants, s’opposent aux réformes et font parfois et défont des sultans. Au XIXe siècle, ils sont supprimés (1826)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une société de communautés",
+            "contenu": [
+              "L’Empire ottoman est un empire **multiculturel**. Les **musulmans** sont majoritaires, mais il y a beaucoup de chrétiens (orthodoxes, arméniens) et de juifs. Le système des **millets** donne à chaque communauté religieuse une grande autonomie : elle garde ses chefs religieux, ses écoles et ses tribunaux pour les affaires familiales. En échange, les non-musulmans paient un impôt particulier. Après 1492, l’Empire accueille de nombreux juifs chassés d’Espagne.",
+              "L’économie repose sur l’agriculture, l’artisanat et le grand commerce. Istanbul, Alexandrie, Alep et Smyrne sont de grands marchés où arrivent les épices d’Asie, la soie et le café. Les routes du commerce vers l’Afrique saharienne relient l’Empire au Maghreb et, indirectement, à l’Afrique de l’Ouest : or, esclaves et sel traversent le Sahara jusqu’à Tombouctou."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Durée de l’apogée",
+                "enonce": "Soliman règne de 1520 à 1566. Combien d’années dure son règne ?",
+                "etapes": [
+                  "$1566 - 1520 = 46$."
+                ],
+                "conclusion": "Le règne de Soliman dure quarante-six ans, l’un des plus longs de l’Empire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le déclin et les réformes",
+        "introduction": [
+          "À partir de la fin du XVIIe siècle, l’Empire ottoman recule. Au XIXe siècle, on le surnomme « l’homme malade de l’Europe »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les causes du déclin",
+            "contenu": [
+              "Après l’échec du second siège de **Vienne** (**1683**), les Ottomans perdent la Hongrie et reculent dans les Balkans. Plusieurs causes expliquent ce déclin. Les **sultans** deviennent moins capables et les janissaires, très puissants, refusent de moderniser l’armée. L’Europe, elle, connaît la révolution industrielle : ses armées et ses flottes deviennent plus modernes. Les routes maritimes autour de l’Afrique réduisent l’importance des routes terrestres du Proche-Orient. Les **nationalismes** poussent des peuples (Grecs, Serbes, Bulgares) à réclamer l’indépendance : la Grèce l’obtient en 1830.",
+              "La Russie, l’Autriche, la France et la Grande-Bretagne profitent de l’affaiblissement ottoman pour prendre des territoires ou imposer leur influence : c’est la « **question d’Orient** ». La France occupe l’Algérie en 1830, la Grande-Bretagne l’Égypte en 1882."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les réformes du Tanzimat",
+            "contenu": [
+              "Pour sauver l’Empire, les sultans lancent des réformes : le **Tanzimat** (« réorganisation », **1839-1876**). L’armée est modernisée sur le modèle européen, des écoles et des universités sont ouvertes, un code civil et une administration centralisée sont créés. Tous les sujets, musulmans ou non, sont proclamés égaux devant la loi. Une **constitution** est adoptée en 1876, puis suspendue.",
+              "Ces réformes ralentissent mais n’arrêtent pas le déclin. L’Empire s’endette auprès des banques européennes et perd des territoires dans les Balkans et en Afrique du Nord. Il s’allie à l’Allemagne pendant la Première Guerre mondiale et disparaît en **1922** : la **Turquie** moderne naît en 1923 avec **Mustafa Kemal Atatürk**.",
+              "L’Empire ottoman est aussi lié à l’histoire de l’Afrique de l’Ouest : les pèlerins de Sénégambie, comme **El Hadji Omar Tall** qui part à La Mecque en 1828, traversaient les terres ottomanes d’Égypte et du Hedjaz. Ils y rencontraient des savants, des confréries et des idées de réforme qu’ils rapportaient à Dakar, Saint-Louis ou Fouta."
+            ],
+            "methode": {
+              "titre": "Expliquer le déclin d’un empire",
+              "etapes": [
+                "Distinguer causes internes (pouvoir, armée) et externes (rivalités, révolution industrielle).",
+                "Illustrer chaque cause par une date et un exemple.",
+                "Présenter les tentatives de réforme et leurs limites.",
+                "Conclure sur la fin de l’empire et ses héritages."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates à retenir",
+        "enonce": "Associez : fondation de l’État ottoman ; prise de Constantinople ; conquête de l’Égypte ; Tanzimat.",
+        "corrige_etapes": [
+          "Fondation par Osman Ier : vers 1299 ; prise de Constantinople par Mehmed II : 1453.",
+          "Conquête de l’Égypte par Selim Ier : 1517.",
+          "Début des réformes du Tanzimat : 1839 ; disparition de l’Empire : 1922."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : sultan, janissaire, millet, Tanzimat.",
+        "corrige_etapes": [
+          "Le sultan est le chef suprême de l’Empire ottoman, aussi calife après 1517.",
+          "Un janissaire est un soldat d’élite, recruté enfant dans les Balkans et formé pour servir le sultan.",
+          "Un millet est une communauté religieuse autonome ; le Tanzimat est la série de réformes lancée en 1839."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Durée du règne",
+        "enonce": "Soliman le Magnifique règne de 1520 à 1566. Combien d’années dure son règne ? Quelle part représente-t-il des 623 ans de l’Empire (1299-1922) ?",
+        "corrige_etapes": [
+          "Durée : $1566 - 1520 = 46$ ans.",
+          "Durée de l’Empire : $1922 - 1299 = 623$ ans.",
+          "Part : $\\dfrac{46}{623} \\approx 0{,}07$, soit environ 7 % de l’histoire de l’Empire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les trois continents",
+        "enonce": "Pourquoi dit-on que l’Empire ottoman s’étend sur trois continents au XVIe siècle ?",
+        "corrige_etapes": [
+          "En Europe, il contrôle les Balkans et la Hongrie.",
+          "En Asie, il domine l’Anatolie, la Syrie, l’Irak et l’Arabie occidentale.",
+          "En Afrique, il possède l’Égypte, la Libye, la Tunisie et l’Algérie, après la conquête de 1517."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les causes du déclin",
+        "enonce": "Expliquez trois causes du déclin de l’Empire ottoman.",
+        "corrige_etapes": [
+          "Des sultans affaiblis et des janissaires qui refusent de moderniser l’armée.",
+          "Le retard économique et militaire face à l’Europe de la révolution industrielle.",
+          "Les nationalismes dans les Balkans (Grèce en 1830) et les rivalités des puissances européennes dans la question d’Orient."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Apogée et déclin",
+        "enonce": "Sujet : montrez comment l’Empire ottoman devient une grande puissance puis décline.",
+        "corrige_etapes": [
+          "Introduction : fondé vers 1299, l’Empire ottoman dure jusqu’en 1922 et s’étend sur trois continents.",
+          "Première partie : expansion (1453 Constantinople, 1517 Égypte), apogée de Soliman (1520-1566), organisation par le sultan, les janissaires et les millets.",
+          "Deuxième partie : échec devant Vienne en 1683, retard face à l’Europe, nationalismes, question d’Orient, Tanzimat (1839) insuffisant.",
+          "Conclusion : l’Empire disparaît en 1922 ; il a aussi lié l’Afrique de l’Ouest au monde musulman, par exemple par les pèlerinages à La Mecque de pèlerins venus de Sénégambie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui fonde la dynastie ottomane vers 1299 ?",
+        "options": [
+          "Osman Ier",
+          "Soliman",
+          "Mehmed II",
+          "Selim Ier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Osman Ier, d’où le nom ottoman."
+      },
+      {
+        "question": "En quelle année Constantinople est-elle prise ?",
+        "options": [
+          "1453",
+          "1492",
+          "1517",
+          "1683"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1453 par Mehmed II."
+      },
+      {
+        "question": "Quel pays est conquis en 1517 ?",
+        "options": [
+          "L’Égypte",
+          "La Grèce",
+          "La Hongrie",
+          "Le Maroc"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Égypte, avec La Mecque et Médine sous protection."
+      },
+      {
+        "question": "Quel sultan est surnommé le Magnifique ?",
+        "options": [
+          "Soliman",
+          "Osman",
+          "Mehmed II",
+          "Selim III"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soliman, de 1520 à 1566."
+      },
+      {
+        "question": "Qui sont les janissaires ?",
+        "options": [
+          "Des soldats d’élite du sultan",
+          "Des marchands",
+          "Des savants",
+          "Des pèlerins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des soldats d’élite, recrutés enfants."
+      },
+      {
+        "question": "Que désigne un millet ?",
+        "options": [
+          "Une communauté religieuse autonome",
+          "Une monnaie",
+          "Une bataille",
+          "Une province"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un statut d’autonomie pour une communauté."
+      },
+      {
+        "question": "Quelle ville les Ottomans assiègent-ils en 1529 et 1683 ?",
+        "options": [
+          "Vienne",
+          "Paris",
+          "Rome",
+          "Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vienne, sans la prendre."
+      },
+      {
+        "question": "Comment surnomme-t-on l’Empire au XIXe siècle ?",
+        "options": [
+          "L’homme malade de l’Europe",
+          "Le grand empire",
+          "La nouvelle Rome",
+          "Le géant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surnom lié à son déclin."
+      },
+      {
+        "question": "Que désigne le Tanzimat ?",
+        "options": [
+          "Des réformes lancées en 1839",
+          "Une bataille",
+          "Un traité de 1453",
+          "Une religion"
+        ],
+        "correctIndex": 0,
+        "explanation": "La réorganisation de l’Empire."
+      },
+      {
+        "question": "Quand l’Empire ottoman disparaît-il ?",
+        "options": [
+          "1922",
+          "1453",
+          "1789",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1922, la Turquie naît en 1923."
+      },
+      {
+        "question": "Quel pèlerin sénégambien traverse les terres ottomanes en 1828 ?",
+        "options": [
+          "El Hadji Omar Tall",
+          "Lat Dior",
+          "Samory Touré",
+          "Faidherbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il part à La Mecque en 1828."
+      }
+    ],
+    "fiche_memo": [
+      "Fondation vers 1299 (Osman Ier) ; 1453 Constantinople ; 1517 Égypte.",
+      "Apogée : Soliman le Magnifique (1520-1566), trois continents.",
+      "Organisation : sultan, grand vizir, janissaires, millets.",
+      "1529 et 1683 : sièges de Vienne ; 1683 marque le début du recul.",
+      "Causes du déclin : armée figée, retard industriel, nationalismes, question d’Orient.",
+      "Tanzimat 1839 ; fin de l’Empire en 1922 ; lien avec les pèlerins d’Afrique de l’Ouest."
+    ],
+    "lexique": [
+      {
+        "terme": "Sultan",
+        "definition": "Souverain de l’Empire ottoman."
+      },
+      {
+        "terme": "Calife",
+        "definition": "Chef spirituel de la communauté musulmane, titre pris par les sultans après 1517."
+      },
+      {
+        "terme": "Janissaire",
+        "definition": "Soldat d’élite de l’armée ottomane."
+      },
+      {
+        "terme": "Millet",
+        "definition": "Communauté religieuse autonome dans l’Empire."
+      },
+      {
+        "terme": "Grand vizir",
+        "definition": "Premier ministre du sultan."
+      },
+      {
+        "terme": "Tanzimat",
+        "definition": "Période de réformes ottomanes à partir de 1839."
+      },
+      {
+        "terme": "Question d’Orient",
+        "definition": "Rivalités européennes autour du démembrement de l’Empire ottoman."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1453 ?",
+        "back": "Prise de Constantinople par Mehmed II."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1517 ?",
+        "back": "Conquête de l’Égypte par Selim Ier."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Soliman ?",
+        "back": "Sultan de l’apogée, de 1520 à 1566."
+      },
+      {
+        "tag": "Notion",
+        "front": "Que sont les millets ?",
+        "back": "Des communautés religieuses autonomes."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand le déclin commence-t-il ?",
+        "back": "Après l’échec devant Vienne en 1683."
+      },
+      {
+        "tag": "Date",
+        "front": "Fin de l’Empire ?",
+        "back": "1922, naissance de la Turquie en 1923."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Retracer la formation de l’Empire ottoman, comprendre son organisation et son apogée sous Soliman le Magnifique, puis expliquer les causes de son déclin et des réformes du XIXe siècle, en faisant le lien avec l’Afrique de l’Ouest musulmane.",
+    "schemas": [
+      {
+        "id": "4e-hist-23-frise",
+        "titre": "L’Empire ottoman de 1299 à 1839",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’Empire ottoman : fondation vers 1299, prise de Constantinople en 1453, conquête de l’Égypte en 1517, apogée sous Soliman, siège de Vienne en 1529, réformes du Tanzimat en 1839, déclin au XIXe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Empire ottoman : de l’essor au déclin</text>\n  <line x1=\"30\" y1=\"90\" x2=\"690\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"170\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"280\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><circle cx=\"390\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><circle cx=\"500\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"620\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/>\n  <text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">~1299</text><text x=\"60\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Osman Ier</text><text x=\"60\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fonde l’État</text>\n  <text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1453</text><text x=\"170\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constantinople</text>\n  <text x=\"280\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1517</text><text x=\"280\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conquête</text><text x=\"280\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de l’Égypte</text>\n  <text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1520-1566</text><text x=\"390\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soliman</text><text x=\"390\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le Magnifique</text>\n  <text x=\"500\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1683</text><text x=\"500\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Second siège</text><text x=\"500\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Vienne</text>\n  <text x=\"620\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1839</text><text x=\"620\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tanzimat</text><text x=\"620\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(réformes)</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir</text><text x=\"127\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le sultan</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand vizir et divan</text><text x=\"127\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Janissaires (armée)</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Istanbul</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Société</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Musulmans, chrétiens, juifs</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Millets : communautés</text><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autonomes</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Taxes selon le statut</text>\n  <rect x=\"485\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclin</text><text x=\"592\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pertes territoriales</text><text x=\"592\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Retard industriel</text><text x=\"592\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités européennes</text><text x=\"592\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">« homme malade de l’Europe »</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Trois continents : Europe, Asie et Afrique</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Expansion : Osman vers 1299, Constantinople en 1453, Égypte en 1517."
+          },
+          {
+            "num": 2,
+            "label": "Apogée : Soliman le Magnifique (1520-1566), trois continents, janissaires, millets."
+          },
+          {
+            "num": 3,
+            "label": "Déclin : échec de Vienne en 1683, Tanzimat en 1839, fin de l’Empire en 1922."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-24-commentaire-texte-historique",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 24,
+    "titre_chapitre": "Le commentaire de texte historique",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Présenter un texte historique (nature, auteur, date, contexte).",
+      "Dégager les idées principales et construire un plan.",
+      "Citer et expliquer en mobilisant ses connaissances.",
+      "Rédiger une introduction et une conclusion."
+    ],
+    "prerequis": [
+      "Le commentaire de documents (chapitre 18).",
+      "La Révolution française (chapitre 21) et les Lumières (chapitre 20).",
+      "La traite négrière (chapitres 4 à 8)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que faut-il faire d’abord devant un texte ?",
+        "options": [
+          "Le présenter et le situer",
+          "Le recopier",
+          "Le critiquer sans le lire",
+          "Passer à la conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "On commence par présenter nature, auteur, date et contexte."
+      },
+      {
+        "question": "Comment signale-t-on une citation ?",
+        "options": [
+          "Entre guillemets",
+          "En majuscules",
+          "En l’effaçant",
+          "Par un dessin"
+        ],
+        "correctIndex": 0,
+        "explanation": "On cite entre guillemets, avec la ligne ou l’article."
+      },
+      {
+        "question": "Que contient une conclusion ?",
+        "options": [
+          "Un bilan et une ouverture",
+          "Un nouveau texte",
+          "Une liste de dates",
+          "Rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bilan, portée du document et ouverture."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Comprendre le texte",
+        "introduction": [
+          "Un commentaire de texte historique consiste à lire un document écrit avec attention, à en expliquer le sens et à en montrer l’intérêt, en s’appuyant sur ses connaissances. Ce n’est ni un résumé ni une paraphrase."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Présenter et lire le document",
+            "contenu": [
+              "La première étape est de **présenter** le texte : sa **nature** (loi, lettre, discours, article, récit de voyage), son **auteur** et sa position (partisan, adversaire, témoin), sa **date** et son **destinataire**. Ces informations viennent du titre et de la source en bas de page. Ensuite, on **lit deux fois** : la première pour comprendre le sens général, la seconde en soulignant les mots-clés, les idées fortes et les mots difficiles qu’on cherche dans un lexique.",
+              "Il faut aussi replacer le texte dans son **contexte** : que se passe-t-il à cette date en France, au Sénégal ou en Europe ? Un texte de 1789 se comprend en lien avec la crise de l’Ancien Régime, un texte du XVIIe siècle sur l’esclavage avec la traite atlantique. Sans contexte, on risque de faire un contresens."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Dégager les idées et choisir un plan",
+            "contenu": [
+              "Pour construire le commentaire, on repère **deux ou trois idées principales** dans le texte. Chacune devient une **partie** du plan, avec un titre sous forme de phrase. Il faut éviter de suivre le texte ligne par ligne : on **regroupe** les idées par thèmes. Par exemple, pour l’article premier de la Déclaration de 1789, on peut avoir : **I. L’affirmation de la liberté et de l’égalité** ; **II. Une limite : l’utilité commune**.",
+              "Chaque partie contient trois éléments : l’**idée**, une **citation courte** entre guillemets et une **explication** appuyée sur les connaissances. Ce triptyque, souvent noté *idée, citation, explication*, rend le commentaire clair et vérifiable."
+            ],
+            "attention": "Méthode et pièges fréquents : ne récitez pas le cours sans lien avec le texte, et ne réécrivez pas le texte avec d’autres mots. Une citation doit être courte, exacte et entre guillemets. Enfin, rappelez-vous qu’un texte est le point de vue de son auteur : un partisan de l’esclavage ou un abolitionniste ne disent pas la même chose du même fait.",
+            "tableau": {
+              "titre": "Les étapes du commentaire",
+              "headers": [
+                "Étape",
+                "Contenu",
+                "Erreur à éviter"
+              ],
+              "rows": [
+                [
+                  "Introduction",
+                  "Nature, auteur, date, contexte, problème, plan",
+                  "Oublier la date ou le contexte"
+                ],
+                [
+                  "Développement",
+                  "Idée, citation, explication, connaissances",
+                  "Paraphraser le texte ligne par ligne"
+                ],
+                [
+                  "Discussion",
+                  "Portée et limites du document",
+                  "Prendre le texte pour la vérité absolue"
+                ],
+                [
+                  "Conclusion",
+                  "Bilan et ouverture",
+                  "Répéter l’introduction"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-24-plan"
+        ]
+      },
+      {
+        "titre": "Appliquer la méthode à des extraits",
+        "introduction": [
+          "Trois extraits authentiques, étudiés cette année, permettent de s’entraîner : un texte des Lumières, une Déclaration de la Révolution et un article sur l’esclavage."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Montesquieu et la séparation des pouvoirs",
+            "contenu": [
+              "Dans *De l’esprit des lois* (**1748**), **Montesquieu** écrit : « Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » **Présentation** : philosophe français des Lumières, il écrit au temps de la monarchie absolue de Louis XV. **Idée principale** : le pouvoir doit être limité par d’autres pouvoirs. **Explication** : il défend la séparation des pouvoirs législatif, exécutif et judiciaire, qui inspire la Constitution américaine de 1787 et la Révolution française de 1789.",
+              "**Portée** : cette idée est la base des régimes démocratiques modernes, dont celui du Sénégal. **Limite** : le texte ne dit rien de l’égalité de tous ; Montesquieu, comme d’autres philosophes, accepte des inégalités sociales et critique l’esclavage sans demander son abolition immédiate."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La Déclaration de 1789 et le Code noir",
+            "contenu": [
+              "L’article premier de la **Déclaration des droits de l’homme et du citoyen** (**26 août 1789**) affirme : « Les hommes naissent et demeurent libres et égaux en droits. » **Idée principale** : tous les hommes ont les mêmes droits dès la naissance. **Explication** : le texte supprime les privilèges de la noblesse et du clergé de l’Ancien Régime. **Limite** : en 1789, l’esclavage existe encore, y compris dans les comptoirs de **Saint-Louis** et de **Gorée** ; l’égalité proclamée ne s’applique donc pas à tous.",
+              "Le **Code noir**, édit de **Louis XIV** de **1685**, organise au contraire l’esclavage dans les colonies françaises. Son article 44 déclare que les esclaves sont « meubles » : ils sont traités comme des biens. **Idée** : un texte légal qui nie l’humanité des esclaves. **Portée** : il montre que le droit peut servir à justifier l’injustice, d’où l’importance de l’abolition de 1794 puis de 1848. Comparer ces deux textes est un bon sujet de réflexion : l’un proclame l’égalité, l’autre la nie, à un siècle d’intervalle."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écart entre deux textes",
+                "enonce": "Combien d’années séparent le Code noir (1685) de la Déclaration des droits (1789) ?",
+                "etapes": [
+                  "$1789 - 1685 = 104$."
+                ],
+                "conclusion": "Cent quatre ans séparent un texte qui organise l’esclavage d’un texte qui proclame l’égalité des droits."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Rédiger le commentaire",
+        "introduction": [
+          "Une fois le plan établi, il faut rédiger : une introduction, un développement en parties et une conclusion, dans un français clair."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Introduction et conclusion",
+            "contenu": [
+              "L’**introduction** comprend cinq éléments : une **accroche** ou le contexte général, la **présentation** du document (nature, auteur, date), son **sujet**, la **problématique** (une question que pose le texte) et l’**annonce du plan**. Par exemple : « Le 26 août 1789, l’Assemblée nationale adopte la Déclaration des droits de l’homme et du citoyen. Comment ce texte rompt-il avec l’Ancien Régime ? Nous verrons d’abord l’affirmation de l’égalité, puis ses limites. »",
+              "La **conclusion** répond à la problématique par un **bilan** de quelques phrases, puis donne la **portée** du texte et propose une **ouverture** vers un autre fait (par exemple, vers l’abolition de l’esclavage). Elle ne répète pas l’introduction et n’apporte pas d’idée entièrement nouvelle."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le développement et la langue",
+            "contenu": [
+              "Chaque partie est un paragraphe organisé : une phrase d’annonce, une **citation** courte, une **explication** appuyée sur le cours (dates, personnages, notions) et une phrase de transition. On utilise des **connecteurs** logiques (d’abord, ensuite, en effet, cependant, ainsi). On écrit au présent de narration pour parler du texte (« l’auteur affirme ») et au passé pour les faits historiques.",
+              "Avant de rendre la copie, on **relit** : orthographe, ponctuation, dates exactes, citations entre guillemets. Un bon commentaire est **clair**, **précis** et **personnel**. Il montre que l’on a compris le texte, qu’on sait le situer et qu’on peut en discuter la valeur et les limites."
+            ],
+            "methode": {
+              "titre": "Commenter un texte historique en cinq gestes",
+              "etapes": [
+                "Présenter : nature, auteur, date, contexte.",
+                "Lire et souligner les mots-clés et les idées.",
+                "Construire un plan en deux ou trois idées.",
+                "Rédiger : idée, citation, explication, connaissance.",
+                "Conclure : bilan, portée, ouverture."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Présenter un document",
+        "enonce": "Présentez en trois phrases l’article premier de la Déclaration des droits de l’homme et du citoyen.",
+        "corrige_etapes": [
+          "Nature : article d’une déclaration de principes adoptée par l’Assemblée nationale constituante.",
+          "Date : 26 août 1789, en pleine Révolution française, après la fin des privilèges le 4 août.",
+          "Contenu : « Les hommes naissent et demeurent libres et égaux en droits. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : citation, problématique, contexte, portée.",
+        "corrige_etapes": [
+          "Une citation est un passage exact du texte, placé entre guillemets.",
+          "La problématique est la question centrale posée par le texte.",
+          "Le contexte désigne la situation historique de l’époque ; la portée est l’importance du texte pour la suite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Écart entre deux textes",
+        "enonce": "Combien d’années séparent le Code noir (1685) de la Déclaration de 1789 ?",
+        "corrige_etapes": [
+          "On soustrait : $1789 - 1685 = 104$ ans.",
+          "Cent quatre ans séparent les deux textes.",
+          "Le premier organise l’esclavage et le second proclame l’égalité des droits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Construire un plan",
+        "enonce": "Proposez un plan en deux parties pour commenter la phrase de Montesquieu : « le pouvoir arrête le pouvoir ».",
+        "corrige_etapes": [
+          "I. Le principe : le pouvoir doit être limité pour éviter l’abus, avec la citation à l’appui.",
+          "II. La solution : la séparation des pouvoirs législatif, exécutif et judiciaire, reprise en 1787 et en 1789.",
+          "On peut ajouter en discussion les limites : Montesquieu ne défend pas l’égalité de tous."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Critiquer une source",
+        "enonce": "Pourquoi faut-il se méfier du point de vue de l’auteur d’un texte historique ?",
+        "corrige_etapes": [
+          "Un auteur défend souvent ses intérêts ou ses idées, comme un propriétaire d’esclaves ou un abolitionniste.",
+          "Le texte est écrit à une date et pour un destinataire précis, qui orientent le message.",
+          "Il faut donc comparer avec d’autres sources et avec ses connaissances avant de conclure."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Commentaire de l’article premier de la Déclaration",
+        "enonce": "Sujet : commentez l’article premier de la Déclaration de 1789 : « Les hommes naissent et demeurent libres et égaux en droits. »",
+        "corrige_etapes": [
+          "Introduction : présenter le texte (26 août 1789, Assemblée nationale), son contexte (fin de l’Ancien Régime) et poser la question : en quoi rompt-il avec le passé ?",
+          "I. L’affirmation de la liberté et de l’égalité : citation, explication, suppression des privilèges du 4 août.",
+          "II. Une portée limitée : l’esclavage existe encore, y compris à Saint-Louis et à Gorée, jusqu’en 1848 ; les femmes n’ont pas le droit de vote.",
+          "Conclusion : bilan (principe fondateur), portée universelle (Déclaration de 1948), ouverture vers l’abolition de l’esclavage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que faut-il indiquer d’abord dans un commentaire ?",
+        "options": [
+          "La nature, l’auteur et la date",
+          "La conclusion",
+          "Le plan de quelqu’un d’autre",
+          "Une anecdote"
+        ],
+        "correctIndex": 0,
+        "explanation": "On présente le document."
+      },
+      {
+        "question": "Comment cite-t-on un passage ?",
+        "options": [
+          "Entre guillemets",
+          "En le déformant",
+          "Sans source",
+          "En majuscules"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre guillemets, avec exactitude."
+      },
+      {
+        "question": "Qu’est-ce qu’une problématique ?",
+        "options": [
+          "La question centrale du texte",
+          "Une date",
+          "Un résumé",
+          "Une conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "La question à laquelle le commentaire répond."
+      },
+      {
+        "question": "Combien d’idées principales structure-t-on généralement ?",
+        "options": [
+          "Deux ou trois",
+          "Une seule",
+          "Dix",
+          "Aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux ou trois parties."
+      },
+      {
+        "question": "Que fait-on dans la conclusion ?",
+        "options": [
+          "Un bilan et une ouverture",
+          "On recopie l’introduction",
+          "On change de sujet",
+          "On ajoute des dates inutiles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bilan, portée, ouverture."
+      },
+      {
+        "question": "Qui écrit « le pouvoir arrête le pouvoir » ?",
+        "options": [
+          "Montesquieu",
+          "Voltaire",
+          "Rousseau",
+          "Faidherbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Montesquieu, en 1748."
+      },
+      {
+        "question": "En quelle année est publié le Code noir ?",
+        "options": [
+          "1685",
+          "1789",
+          "1848",
+          "1794"
+        ],
+        "correctIndex": 0,
+        "explanation": "Édit de Louis XIV de 1685."
+      },
+      {
+        "question": "Quelle date adopte la Déclaration des droits ?",
+        "options": [
+          "26 août 1789",
+          "14 juillet 1789",
+          "1685",
+          "1848"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 26 août 1789."
+      },
+      {
+        "question": "Quelle erreur faut-il éviter dans un commentaire ?",
+        "options": [
+          "Paraphraser ligne par ligne",
+          "Citer un extrait",
+          "Donner le contexte",
+          "Conclure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut expliquer, non refaire le texte."
+      },
+      {
+        "question": "Pourquoi faut-il replacer un texte dans son contexte ?",
+        "options": [
+          "Pour éviter les contresens",
+          "Pour allonger la copie",
+          "Pour changer de sujet",
+          "Pour oublier l’auteur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le contexte éclaire le sens."
+      },
+      {
+        "question": "Dans quelle ville du Sénégal l’esclavage existe-t-il encore en 1789 ?",
+        "options": [
+          "Saint-Louis",
+          "Touba",
+          "Kaolack",
+          "Thiès"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Saint-Louis et à Gorée, jusqu’en 1848."
+      }
+    ],
+    "fiche_memo": [
+      "Présenter : nature, auteur, date, contexte, problématique.",
+      "Construire deux ou trois parties : idée, citation courte, explication, connaissances.",
+      "Ne pas paraphraser ni réciter le cours hors sujet.",
+      "Montesquieu 1748 : le pouvoir arrête le pouvoir.",
+      "Déclaration 26 août 1789 : liberté et égalité en droits ; Code noir 1685 : esclaves « meubles ».",
+      "Conclure : bilan, portée, ouverture."
+    ],
+    "lexique": [
+      {
+        "terme": "Commentaire",
+        "definition": "Explication argumentée du sens et de la portée d’un texte."
+      },
+      {
+        "terme": "Citation",
+        "definition": "Passage exact d’un texte placé entre guillemets."
+      },
+      {
+        "terme": "Problématique",
+        "definition": "Question centrale à laquelle répond le commentaire."
+      },
+      {
+        "terme": "Paraphrase",
+        "definition": "Reformulation du texte sans analyse ni connaissance."
+      },
+      {
+        "terme": "Contexte",
+        "definition": "Situation historique de l’époque où le texte est écrit."
+      },
+      {
+        "terme": "Portée",
+        "definition": "Importance et influence d’un texte sur la suite de l’histoire."
+      },
+      {
+        "terme": "Code noir",
+        "definition": "Édit de 1685 qui organise l’esclavage dans les colonies françaises."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quelles sont les étapes du commentaire ?",
+        "back": "Introduction, thèmes en développement, conclusion."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que contient une introduction ?",
+        "back": "Nature, auteur, date, contexte, problématique, plan."
+      },
+      {
+        "tag": "Citation",
+        "front": "Qui écrit « le pouvoir arrête le pouvoir » ?",
+        "back": "Montesquieu, en 1748."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand la Déclaration est-elle adoptée ?",
+        "back": "26 août 1789."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand le Code noir est-il publié ?",
+        "back": "1685, sous Louis XIV."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que faut-il éviter ?",
+        "back": "La paraphrase ligne par ligne."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+    "resume_court": "Maîtriser la méthode du commentaire de texte historique : présenter le document, dégager ses idées, les expliquer avec ses connaissances, discuter sa portée, puis conclure, en s’appuyant sur des extraits authentiques étudiés dans l’année.",
+    "schemas": [
+      {
+        "id": "4e-hist-24-plan",
+        "titre": "Le plan du commentaire de texte historique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Plan de commentaire de texte historique en quatre temps : présenter le document, expliquer le contenu, discuter la portée, conclure\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commentaire de texte historique en quatre temps</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Introduction</text><text x=\"100\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nature, auteur,</text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">date, contexte</text><text x=\"100\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Problème posé</text><text x=\"100\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Annonce du plan</text>\n  <rect x=\"200\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"280\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Thème 1</text><text x=\"280\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Idée principale</text><text x=\"280\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Citation courte</text><text x=\"280\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explication</text><text x=\"280\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Connaissances</text>\n  <rect x=\"380\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Thème 2</text><text x=\"460\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Seconde idée</text><text x=\"460\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Citation courte</text><text x=\"460\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explication</text><text x=\"460\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Limites du texte</text>\n  <rect x=\"560\" y=\"45\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Conclusion</text><text x=\"630\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bilan</text><text x=\"630\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Portée</text><text x=\"630\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ouverture</text>\n  <text x=\"360\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exemple : article 1 de la Déclaration des droits de l’homme (1789)</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">« Les hommes naissent et demeurent libres et égaux en droits. »</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Toujours citer entre guillemets, expliquer avec ses mots, relier à un contexte</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Introduction : nature, auteur, date, contexte, problématique, plan."
+          },
+          {
+            "num": 2,
+            "label": "Développement en deux thèmes : idée, citation, explication, connaissances."
+          },
+          {
+            "num": 3,
+            "label": "Conclusion : bilan, portée, ouverture."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

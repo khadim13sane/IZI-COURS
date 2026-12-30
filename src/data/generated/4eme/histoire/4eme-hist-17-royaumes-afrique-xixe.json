@@ -1,0 +1,494 @@
+{
+  "id": "4eme-hist-17-royaumes-afrique-xixe",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 17,
+  "titre_chapitre": "De la formation des royaumes au milieu du XIXe siècle",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer des États africains actifs vers 1850 et leurs réformes.",
+    "Expliquer le passage de la traite au commerce légitime.",
+    "Décrire le rôle des explorateurs européens.",
+    "Montrer comment les rivalités européennes préparent la colonisation."
+  ],
+  "prerequis": [
+    "La traite et son abolition (chapitres 4 à 8).",
+    "Les États de Sénégambie et de l’Ouest (chapitres 10 à 16).",
+    "Lire une carte politique de l’Afrique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie « abolir » ?",
+      "options": [
+        "Supprimer légalement",
+        "Agrandir",
+        "Acheter",
+        "Cultiver"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abolir, c’est supprimer par la loi."
+    },
+    {
+      "question": "Quelle culture devient la première exportation du Sénégal au XIXe siècle ?",
+      "options": [
+        "L’arachide",
+        "Le cacao",
+        "Le café",
+        "Le coton industriel"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’arachide, vendue pour l’huile."
+    },
+    {
+      "question": "Quel pays est dirigé par Méhémet Ali de 1805 à 1848 ?",
+      "options": [
+        "L’Égypte",
+        "Le Maroc",
+        "Le Sénégal",
+        "Le Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Méhémet Ali modernise l’Égypte."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des États africains actifs vers 1850",
+      "introduction": [
+        "On imagine souvent une Afrique figée avant la colonisation. En réalité, vers 1850, de nombreux États africains se réforment, s’arment et commercent activement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Égypte, Éthiopie et Afrique de l’Est",
+          "contenu": [
+            "En **Égypte**, le pacha **Méhémet Ali** (1805-1848), officier d’origine albanaise au service de l’Empire ottoman, modernise le pays : armée de type européen, écoles techniques, usines, irrigation, culture du coton. Il conquiert le Soudan en 1820-1822 et fonde Khartoum. En **Éthiopie**, l’empereur **Théodoros II** (1855-1868) met fin à une longue période de divisions, réunifie le royaume et tente de moderniser son armée avec l’aide d’artisans européens. Dans les Grands Lacs, le royaume du **Buganda** du roi Mutesa Ier (1856-1884) devient puissant grâce à son administration et à ses armes à feu.",
+            "Sur la côte de l’océan Indien, **Zanzibar** devient un grand centre de commerce sous le sultan Sayyid Saïd (1806-1856), qui y développe les plantations de **clous de girofle** et le commerce de l’ivoire avec l’intérieur. À Madagascar, le royaume **merina** du roi Radama Ier (1810-1828), qui s’appuie sur des conseillers britanniques, unifie l’île et crée des écoles. Ces États montrent que l’Afrique cherche à se renforcer avant la colonisation."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le golfe de Guinée et la Sénégambie",
+          "contenu": [
+            "Dans le golfe de Guinée, le royaume **ashanti** (Asante), centré sur Kumasi, reste puissant. Il contrôle le commerce de l’or et de la cola, mais il lutte contre les Britanniques installés sur la côte. Le **Dahomey**, dirigé par le roi **Ghézo** (1818-1858), organise une armée permanente et tire sa richesse d’abord de la traite puis de l’huile de palme. Dans les villes yoruba, comme Ibadan, des États rivaux s’affrontent. À l’ouest, le **Liberia** (1847) et **Freetown** accueillent d’anciens esclaves libérés.",
+            "En Sénégambie, les royaumes du **Cayor**, du **Baol**, du **Sine**, du **Saloum**, le Fouta Toro et l’empire d’**El Hadji Omar** forment un ensemble de forces actives. Ils commercent avec Saint-Louis, Gorée et Rufisque, négocient avec Faidherbe ou résistent. Les marchands wolofs, les armateurs de Gorée et de Saint-Louis, les **signares** et les **habitants** jouent un rôle important dans les échanges. L’Afrique n’est donc pas passive : elle est active et diverse."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que l’Afrique « n’avait pas d’histoire » avant la colonisation. Les États cités ici s’organisent, se réforment et commercent. Évitez cependant de généraliser : l’Égypte, l’Éthiopie et le Dahomey sont très différents. Enfin, n’oubliez pas que plusieurs de ces États reposent aussi sur l’esclavage domestique et sur la guerre.",
+          "tableau": {
+            "titre": "Quelques États africains vers 1850",
+            "headers": [
+              "État",
+              "Dirigeant",
+              "Particularité",
+              "Région"
+            ],
+            "rows": [
+              [
+                "Égypte",
+                "Méhémet Ali (1805-1848)",
+                "Armée, écoles, coton",
+                "Nord-Est"
+              ],
+              [
+                "Éthiopie",
+                "Théodoros II (1855-1868)",
+                "Réunification du royaume",
+                "Corne de l’Afrique"
+              ],
+              [
+                "Asante",
+                "Rois ashanti",
+                "Or, cola, résistance aux Britanniques",
+                "Golfe de Guinée"
+              ],
+              [
+                "Dahomey",
+                "Ghézo (1818-1858)",
+                "Armée permanente, huile de palme",
+                "Golfe de Guinée"
+              ],
+              [
+                "Zanzibar",
+                "Sayyid Saïd",
+                "Girofle, ivoire",
+                "Océan Indien"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-17-afrique1850"
+      ]
+    },
+    {
+      "titre": "Le passage au commerce légitime",
+      "introduction": [
+        "Avec l’interdiction de la traite, les Européens ne cherchent plus des captifs, mais des matières premières pour leur industrie. On parle de « commerce légitime »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Huile de palme, arachide et autres produits",
+          "contenu": [
+            "L’industrie européenne, en pleine révolution industrielle, a besoin de **lubrifiants** pour ses machines, de **savon**, de **bougies** et de **matières grasses**. Elle trouve en Afrique l’**huile de palme** (golfe de Guinée, delta du Niger, Dahomey), l’**arachide** (Sénégambie), le **caoutchouc**, l’**ivoire**, le **coton** et la **gomme arabique**. Les maisons de commerce de Marseille, de Bordeaux, de Liverpool installent des comptoirs sur la côte. Ce commerce remplace progressivement celui des captifs, mais il est parfois poursuivi en parallèle.",
+            "Au Sénégal, l’**arachide** se développe dès les années 1840-1850 : les paysans wolofs du Cayor et du Baol, les Sérères du Sine et les cultivateurs du Saloum la cultivent pour l’exporter par Saint-Louis, Gorée et Rufisque. Elle devient la première exportation du pays et transforme la vie rurale. Les Français y voient une source de profits et un moyen d’étendre leur influence. Cette culture marque un tournant, qui aboutit plus tard au bassin arachidier autour de Kaolack et de Diourbel."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des effets contrastés",
+          "contenu": [
+            "Le commerce légitime apporte des **revenus nouveaux** aux paysans, aux marchands et aux rois, qui s’enrichissent avec les droits de douane. De nouvelles classes de marchands apparaissent. Mais il a aussi des **effets négatifs** : les cultures d’exportation remplacent parfois les cultures vivrières, les prix des matières premières sont fixés en Europe, et les paysans deviennent dépendants des commerçants et des crédits. L’esclavage domestique se maintient et même augmente dans certaines régions pour produire l’huile de palme ou l’arachide.",
+            "Surtout, les Européens veulent contrôler ce commerce. Ils signent des traités, installent des forts et des douanes, et exigent la liberté de circulation sur les fleuves. Les rois africains perdent une partie de leur indépendance économique, ce qui prépare les conflits politiques de la fin du siècle."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une augmentation",
+              "enonce": "Un port exporte 2 000 tonnes d’arachides une année, puis 6 000 tonnes dix ans plus tard. Par combien l’exportation est-elle multipliée ?",
+              "etapes": [
+                "On divise : $\\dfrac{6\\,000}{2\\,000} = 3$."
+              ],
+              "conclusion": "Les exportations sont multipliées par 3 en dix ans, ce qui montre la rapidité du changement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Exploration et rivalités européennes",
+      "introduction": [
+        "À partir de la fin du XVIIIe siècle, des Européens parcourent l’intérieur du continent. Leurs récits préparent la conquête."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les explorateurs",
+          "contenu": [
+            "L’Écossais **Mungo Park** remonte le Niger en 1796 et en 1805, où il meurt. Le Français **René Caillié** atteint **Tombouctou** en 1828 en se faisant passer pour un musulman, puis traverse le Sahara. L’Allemand **Heinrich Barth** parcourt le Sahara et le Soudan de 1850 à 1855. Le Britannique **David Livingstone** traverse l’Afrique australe de 1841 à 1873 et fait connaître les chutes Victoria. **Henry Morton Stanley** descend le Congo (1874-1877) et travaillera ensuite pour le roi des Belges Léopold II.",
+            "Ces explorateurs ne « découvrent » pas des terres vides : ils s’appuient sur des guides, des interprètes, des porteurs et des chefs locaux. Leurs livres, leurs cartes et leurs récits informent l’Europe sur les richesses, les routes et les peuples du continent, et incitent des gouvernements à y intervenir."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les ambitions européennes",
+          "contenu": [
+            "Dans les années 1850, **Faidherbe**, gouverneur du Sénégal (1854-1861 puis 1863-1865), mène une politique de conquête sur le fleuve : il bat le Walo, soumet une partie du Cayor, bâtit des forts, signe des traités avec El Hadji Omar et organise des troupes africaines, les **tirailleurs sénégalais** (1857). La Grande-Bretagne étend son influence sur la Gambie et le golfe de Guinée. La France s’installe à Libreville (1849) et à Porto-Novo. L’Allemagne, la Belgique et l’Italie s’intéressent à leur tour au continent.",
+            "Vers 1880, ces ambitions se heurtent : c’est la **course à l’Afrique**, qui aboutira à la **conférence de Berlin** (1884-1885) et au partage du continent. Le milieu du siècle apparaît donc comme une période charnière : l’Afrique dispose d’États actifs, mais l’Europe, enrichie par la révolution industrielle, prépare son expansion."
+          ],
+          "methode": {
+            "titre": "Analyser une carte de l’Afrique vers 1850",
+            "etapes": [
+              "Lire le titre, la date et la légende.",
+              "Repérer les États africains et les comptoirs européens.",
+              "Comparer avec une carte de 1914 pour voir l’évolution.",
+              "Conclure sur l’équilibre entre Africains et Européens."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "États et dirigeants",
+      "enonce": "Associez : Méhémet Ali, Théodoros II, Ghézo, Sayyid Saïd.",
+      "corrige_etapes": [
+        "Méhémet Ali : Égypte, modernise l’armée et cultive le coton.",
+        "Théodoros II : Éthiopie, réunifie le royaume ; Ghézo : Dahomey, armée permanente.",
+        "Sayyid Saïd : Zanzibar, plantations de girofle et commerce de l’ivoire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : commerce légitime, matière première, explorateur, comptoir.",
+      "corrige_etapes": [
+        "Le commerce légitime est le commerce de produits agricoles et de matières premières qui remplace la traite.",
+        "Une matière première est un produit brut utilisé par l’industrie (huile, arachide, caoutchouc).",
+        "Un explorateur parcourt des régions peu connues de ses compatriotes ; un comptoir est un poste de commerce fortifié."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul d’une multiplication",
+      "enonce": "Les exportations d’arachides passent de 1 500 à 7 500 tonnes. Par combien sont-elles multipliées ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{7\\,500}{1\\,500} = 5$.",
+        "Les exportations sont multipliées par cinq.",
+        "Cette croissance transforme l’agriculture sénégalaise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "De la traite au commerce légitime",
+      "enonce": "Expliquez pourquoi les Européens passent de la traite au commerce de produits agricoles.",
+      "corrige_etapes": [
+        "La traite est interdite par plusieurs pays, comme l’Angleterre en 1807 et la France en 1848.",
+        "L’industrie européenne a besoin d’huile, de savon et de matières premières.",
+        "Les maisons de commerce achètent donc l’huile de palme, l’arachide, l’ivoire et le caoutchouc."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les effets de l’arachide",
+      "enonce": "Citez deux effets positifs et deux effets négatifs de l’essor de l’arachide au Sénégal.",
+      "corrige_etapes": [
+        "Positifs : revenus nouveaux pour les paysans et les marchands, développement des ports comme Rufisque.",
+        "Négatifs : recul des cultures vivrières, dépendance aux prix fixés en Europe.",
+        "L’esclavage domestique peut aussi augmenter pour fournir la main-d’œuvre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une Afrique active avant la conquête",
+      "enonce": "Sujet : montrez que l’Afrique du milieu du XIXe siècle est active et que l’Europe prépare déjà son expansion.",
+      "corrige_etapes": [
+        "Introduction : vers 1850, l’Afrique n’est pas figée, mais l’Europe industrialisée s’intéresse à ses ressources.",
+        "Première partie : États actifs (Égypte de Méhémet Ali, Éthiopie de Théodoros II, Dahomey, Asante, Buganda, Zanzibar, royaumes sénégambiens).",
+        "Deuxième partie : commerce légitime (huile de palme, arachide), explorateurs (Caillié, Barth, Livingstone, Stanley), politique de Faidherbe à partir de 1854.",
+        "Conclusion : cette période prépare la conférence de Berlin (1884-1885) et le partage du continent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui dirige l’Égypte de 1805 à 1848 ?",
+      "options": [
+        "Méhémet Ali",
+        "Théodoros II",
+        "Ghézo",
+        "Mutesa Ier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Méhémet Ali."
+    },
+    {
+      "question": "Quelle culture domine les exportations du Sénégal ?",
+      "options": [
+        "L’arachide",
+        "Le cacao",
+        "Le thé",
+        "Le blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’arachide."
+    },
+    {
+      "question": "Que produit-on à Zanzibar ?",
+      "options": [
+        "Des clous de girofle",
+        "Du blé",
+        "Du pétrole",
+        "De l’acier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Girofle, ivoire."
+    },
+    {
+      "question": "Quel explorateur français atteint Tombouctou en 1828 ?",
+      "options": [
+        "René Caillié",
+        "Livingstone",
+        "Stanley",
+        "Barth"
+      ],
+      "correctIndex": 0,
+      "explanation": "René Caillié."
+    },
+    {
+      "question": "Qui descend le fleuve Congo en 1874-1877 ?",
+      "options": [
+        "Stanley",
+        "Mungo Park",
+        "Caillié",
+        "Faidherbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Henry Morton Stanley."
+    },
+    {
+      "question": "Quel pays est dirigé par Théodoros II ?",
+      "options": [
+        "L’Éthiopie",
+        "Le Dahomey",
+        "Le Sénégal",
+        "Madagascar"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Éthiopie."
+    },
+    {
+      "question": "Que signifie « commerce légitime » ?",
+      "options": [
+        "Commerce de produits agricoles après la traite",
+        "Commerce de captifs",
+        "Commerce de guerre",
+        "Vol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il remplace la traite."
+    },
+    {
+      "question": "Quand Faidherbe devient-il gouverneur du Sénégal ?",
+      "options": [
+        "1854",
+        "1659",
+        "1960",
+        "1889"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1854."
+    },
+    {
+      "question": "Que sont les tirailleurs sénégalais, créés en 1857 ?",
+      "options": [
+        "Des soldats africains de l’armée française",
+        "Des marchands",
+        "Des marabouts",
+        "Des griots"
+      ],
+      "correctIndex": 0,
+      "explanation": "Troupes recrutées par Faidherbe."
+    },
+    {
+      "question": "Quelle conférence partage l’Afrique en 1884-1885 ?",
+      "options": [
+        "Berlin",
+        "Vienne",
+        "Paris",
+        "Versailles"
+      ],
+      "correctIndex": 0,
+      "explanation": "La conférence de Berlin."
+    },
+    {
+      "question": "Quelle huile vient du golfe de Guinée ?",
+      "options": [
+        "L’huile de palme",
+        "L’huile d’olive",
+        "L’huile de colza",
+        "L’huile de tournesol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dahomey, delta du Niger."
+    }
+  ],
+  "fiche_memo": [
+    "Vers 1850 : États actifs (Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar).",
+    "Commerce légitime : huile de palme, arachide, gomme, ivoire, girofle.",
+    "Arachide : première exportation du Sénégal ; bassin arachidier plus tard.",
+    "Explorateurs : Park, Caillié (Tombouctou 1828), Barth, Livingstone, Stanley.",
+    "Faidherbe (1854) : conquête du fleuve, tirailleurs sénégalais (1857).",
+    "Course à l’Afrique : conférence de Berlin (1884-1885)."
+  ],
+  "lexique": [
+    {
+      "terme": "Commerce légitime",
+      "definition": "Commerce de produits agricoles et de matières premières qui remplace la traite."
+    },
+    {
+      "terme": "Matière première",
+      "definition": "Produit brut utilisé par l’industrie."
+    },
+    {
+      "terme": "Explorateur",
+      "definition": "Voyageur qui parcourt des régions peu connues de son pays."
+    },
+    {
+      "terme": "Pacha",
+      "definition": "Gouverneur ottoman, comme Méhémet Ali en Égypte."
+    },
+    {
+      "terme": "Tirailleur sénégalais",
+      "definition": "Soldat africain recruté par l’armée française dès 1857."
+    },
+    {
+      "terme": "Bassin arachidier",
+      "definition": "Région de forte culture de l’arachide, autour de Kaolack et de Diourbel."
+    },
+    {
+      "terme": "Partage de l’Afrique",
+      "definition": "Répartition du continent entre puissances européennes, à partir de 1884."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Personnage",
+      "front": "Qui modernise l’Égypte ?",
+      "back": "Méhémet Ali."
+    },
+    {
+      "tag": "Notion",
+      "front": "Qu’est-ce que le commerce légitime ?",
+      "back": "Commerce de produits agricoles qui remplace la traite."
+    },
+    {
+      "tag": "Produit",
+      "front": "Première exportation du Sénégal ?",
+      "back": "L’arachide."
+    },
+    {
+      "tag": "Date",
+      "front": "Qui atteint Tombouctou en 1828 ?",
+      "back": "René Caillié."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1884-1885 ?",
+      "back": "Conférence de Berlin."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment lire une carte ancienne ?",
+      "back": "Titre, légende, États et comptoirs, comparaison."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Montrer que l’Afrique du milieu du XIXe siècle compte des États dynamiques, expliquer le passage de la traite au commerce des produits agricoles et comprendre comment l’exploration et les rivalités européennes annoncent la conquête coloniale.",
+  "schemas": [
+    {
+      "id": "4e-hist-17-afrique1850",
+      "titre": "L’Afrique vers 1850",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Afrique vers 1850 : États dynamiques (Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar), passage de la traite au commerce légitime, explorateurs et rivalités européennes annonçant la conquête\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Afrique vers 1850 : des États en mouvement</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">États modernisateurs</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Égypte de Méhémet Ali</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Éthiopie de Théodoros II</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Asante, Dahomey</text><text x=\"127\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Buganda, Zanzibar</text><text x=\"127\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Armées, impôts, écoles</text>\n  <line x1=\"240\" y1=\"105\" x2=\"248\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,97 262,105 248,113\" fill=\"#0F172A\"/>\n  <rect x=\"265\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"372\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Commerce légitime</text><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Huile de palme (golfe de Guinée)</text><text x=\"372\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arachide, gomme (Sénégambie)</text><text x=\"372\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ivoire, caoutchouc, clous de girofle</text><text x=\"372\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Fin progressive de la traite</text>\n  <line x1=\"485\" y1=\"105\" x2=\"493\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,97 507,105 493,113\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"40\" width=\"190\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Appétits européens</text><text x=\"605\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explorateurs : Caillié,</text><text x=\"605\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barth, Livingstone, Stanley</text><text x=\"605\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Forts, traités, rivalités</text><text x=\"605\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Annonce de la conquête</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Au Sénégal vers 1850</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’arachide devient la première exportation : Saint-Louis, Gorée, Rufisque, Kaolack plus tard</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Faidherbe, gouverneur dès 1854, étend le contrôle français sur le fleuve</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les royaumes (Cayor, Fouta, Saloum) résistent ou négocient</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Une Afrique active, qui entre dans la compétition coloniale</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "États actifs : Égypte, Éthiopie, Asante, Dahomey, Buganda, Zanzibar."
+        },
+        {
+          "num": 2,
+          "label": "Commerce légitime : huile de palme, arachide, gomme, ivoire, girofle."
+        },
+        {
+          "num": 3,
+          "label": "Explorateurs et rivalités : Caillié, Livingstone, Stanley, Faidherbe, annonce de la conquête."
+        }
+      ]
+    }
+  ]
+}

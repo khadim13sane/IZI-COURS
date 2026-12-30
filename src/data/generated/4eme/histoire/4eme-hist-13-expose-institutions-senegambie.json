@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-13-expose-institutions-senegambie",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Exposé sur l’unité et la diversité des institutions sociales, politiques et économiques (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer les grands types d’organisation politique de la Sénégambie.",
+    "Identifier les traits sociaux et économiques communs.",
+    "Construire un plan d’exposé en deux parties avec carte et tableau.",
+    "Présenter un exposé oral clair et argumenté."
+  ],
+  "prerequis": [
+    "Les royaumes issus du Jolof (chapitre 10).",
+    "Le Fouta Toro (chapitre 11) et le Gaabu (chapitre 12).",
+    "Savoir lire une carte et construire un tableau comparatif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le titre du roi du Cayor ?",
+      "options": [
+        "Damel",
+        "Almamy",
+        "Brak",
+        "Mansa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Damel."
+    },
+    {
+      "question": "Quel peuple vit sans roi unique en Basse-Casamance ?",
+      "options": [
+        "Les Diolas",
+        "Les Wolofs",
+        "Les Maures",
+        "Les Toucouleurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Diolas, organisés en villages autonomes."
+    },
+    {
+      "question": "Qu’est-ce qu’un exposé ?",
+      "options": [
+        "Une présentation orale préparée",
+        "Un devoir de maths",
+        "Une carte",
+        "Un poème"
+      ],
+      "correctIndex": 0,
+      "explanation": "On présente à la classe un sujet préparé."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des systèmes politiques variés",
+      "introduction": [
+        "Avant la colonisation, la Sénégambie n’est pas un seul pays mais une mosaïque d’États et de sociétés. Les institutions politiques y sont très différentes d’un peuple à l’autre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les monarchies aristocratiques",
+          "contenu": [
+            "Dans le **Cayor**, le **Baol**, le **Walo**, le **Sine** et le **Saloum**, le pouvoir appartient à un roi choisi dans des **lignages royaux**. Le souverain porte un titre différent selon le pays : **Damel**, **Teigne**, **Brak**, **Bour Sine** (*Maad a Sinig*), **Bour Saloum** (*Maad Saloum*). Il n’est pas un monarque absolu. Il gouverne avec un **conseil de notables**, composé de grands dignitaires comme le chef des armées, le chef des captifs, le juge ou le chef de la terre. Au Cayor, le Jawrin, qui préside les grands électeurs, peut même contribuer à destituer un souverain qui abuse de son pouvoir.",
+            "L’accès au trône suit souvent la **ligne maternelle** : au Sine, le roi est issu des **Guelwar**, lignée venue du Gaabu, et ce sont les neveux utérins qui héritent. Cette règle explique de nombreuses querelles de succession. Le roi est entouré de guerriers professionnels, les **ceddo**, et perçoit des impôts sur les récoltes, le bétail et le commerce. Chez les Sérères du Sine, des **lamanes**, maîtres de la terre, gardent un rôle religieux et foncier important, et le grand prêtre, le **saltigue**, conseille le roi."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les États de lettrés et les sociétés sans roi",
+          "contenu": [
+            "D’autres États sont dirigés par des lettrés musulmans. Au **Fouta Toro**, après 1776, l’**Almamy** est élu par un conseil d’électeurs. Le **Bundu**, fondé vers 1690 dans le Haut-Sénégal par le marabout **Malick Sy**, fonctionne de façon voisine : le pouvoir religieux et politique s’y confond, la loi musulmane est appliquée et les écoles coraniques se multiplient. Ces États tirent leur légitimité de la religion plutôt que de la naissance.",
+            "D’autres peuples ne connaissent pas de roi unique. Les **Diolas** de Basse-Casamance vivent en villages autonomes, gouvernés par des conseils d’anciens et par des responsables des bois sacrés, qui règlent les conflits et les rites. Les **Lébous** de la presqu’île du Cap-Vert s’organisent en communauté avec un chef, le *Serigne*, et un conseil, ce qui ressemble à une petite république maritime. Les Bassaris et d’autres peuples du Sénégal oriental conservent des chefferies de village. Ces sociétés montrent qu’un pouvoir peut être exercé sans monarchie."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que « tous les Africains avaient des rois ». Les Diolas, par exemple, n’avaient pas de souverain unique. Évitez aussi les généralisations : un titre (Damel, Almamy) renvoie à un royaume précis. Enfin, ne comparez pas sans critère : choisissez toujours des points de comparaison clairs (qui gouverne, comment il est choisi, qui contrôle).",
+          "tableau": {
+            "titre": "Trois types d’organisation politique",
+            "headers": [
+              "Type",
+              "Exemples",
+              "Qui gouverne ?",
+              "Contrôle du pouvoir"
+            ],
+            "rows": [
+              [
+                "Monarchie aristocratique",
+                "Cayor, Baol, Walo, Sine, Saloum",
+                "Roi issu d’un lignage royal",
+                "Conseil de notables, grands électeurs"
+              ],
+              [
+                "État de lettrés",
+                "Fouta Toro après 1776, Bundu",
+                "Almamy élu",
+                "Conseil d’électeurs, loi musulmane"
+              ],
+              [
+                "Société sans roi",
+                "Diolas, Bassaris, Lébous",
+                "Conseils d’anciens, chefs de terre",
+                "Décisions collectives, bois sacrés"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-13-institutions"
+      ]
+    },
+    {
+      "titre": "Une unité sociale et économique",
+      "introduction": [
+        "Derrière cette diversité politique, on retrouve des traits communs qui donnent à la Sénégambie une certaine unité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une société en groupes",
+          "contenu": [
+            "Dans les royaumes wolofs, sérères et toucouleurs, la société se divise en **groupes hiérarchisés** : les nobles et les hommes libres (*garmi*, *jambuur*), les gens de **caste** (*ñeeño*) comme les forgerons, les tisserands, les cordonniers et les **griots**, et les **captifs** (*jaam*). Chaque groupe a son rôle et ses règles de mariage. Les griots conservent la généalogie des familles et l’histoire des royaumes : sans eux, la mémoire orale disparaîtrait. Cette organisation, souvent pesante pour les captifs, structure la vie quotidienne.",
+            "Un autre lien est la **parenté** et l’alliance : les mariages entre familles royales, les liens de lait ou de sang et la **plaisanterie à parenté** (par exemple entre Sérères et Peuls, ou entre Diolas et Wolofs) permettent d’éviter les conflits. L’**islam**, largement répandu, coexiste avec les religions du terroir, comme le culte des ancêtres et des bois sacrés. Les valeurs d’hospitalité, d’entraide et de respect des anciens, qu’on résume aujourd’hui par la *teranga*, sont partagées par la plupart des peuples."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une économie complémentaire",
+          "contenu": [
+            "Les activités se répartissent selon les milieux. Au nord et au centre, on cultive le **mil** et le **sorgho** et on élève des bovins (Peuls). Dans la vallée du fleuve, on pratique les cultures de décrue. Dans le Sine-Saloum, on cultive le mil, on extrait du **sel** et on pêche. En Casamance, on cultive le **riz** de mangrove avec des digues. Sur la côte, les Lébous et les Niominkas pêchent. Les forgerons fabriquent les outils, les tisserands les bandes de coton, les potiers les jarres.",
+            "Ces régions échangent entre elles : sel du Saloum contre mil du Baol, poisson séché contre bétail, cola et tissus contre peaux. Les marchands **dioulas** ou mandingues parcourent les routes de l’intérieur. Les monnaies sont variées : barres de fer, bandes de tissu, cauris, puis monnaies européennes. L’économie est complémentaire : chaque région a besoin des autres, ce qui favorise des liens durables malgré les guerres."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une proportion",
+              "enonce": "Dans un exposé, 3 minutes sont consacrées à l’introduction, 5 minutes à la première partie, 5 à la seconde et 2 à la conclusion. Quelle part du temps total représente la conclusion ?",
+              "etapes": [
+                "Durée totale : $3 + 5 + 5 + 2 = 15$ minutes.",
+                "Part de la conclusion : $\\dfrac{2}{15} \\approx 0{,}13$, soit environ 13 %."
+              ],
+              "conclusion": "La conclusion occupe environ 13 % du temps, ce qui est suffisant pour un bilan bref."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Préparer et présenter l’exposé",
+      "introduction": [
+        "Un exposé oral demande une préparation précise : un plan, des documents, une manière claire de parler."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Construire le plan et les supports",
+          "contenu": [
+            "On commence par choisir une **problématique** : « Comment la Sénégambie précoloniale est-elle à la fois diverse et unie ? ». Le plan se fait en deux parties : **I. Une diversité politique** (monarchies, États de lettrés, sociétés sans roi) ; **II. Une unité sociale et économique** (groupes sociaux, parenté, économie complémentaire). On prépare une **carte** de la Sénégambie avec les royaumes, et un **tableau comparatif** qui résume les types d’organisation. Ces supports permettent de rendre l’exposé visuel et de guider l’auditoire.",
+            "On rassemble des sources : manuel, cours, témoignages de griots, textes de voyageurs, sites fiables. On note les dates et les noms précis. On rédige un **plan détaillé** sur une fiche avec les mots-clés, pas un texte complet à lire. Chaque membre d’un groupe doit connaître l’ensemble du sujet, même s’il présente une seule partie."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Présenter à l’oral",
+          "contenu": [
+            "À l’oral, on se tient droit, on regarde le public, on parle **lentement et distinctement**. On commence par une **introduction** (sujet, problématique, plan), on annonce chaque partie, on utilise la carte et le tableau pour illustrer, puis on termine par une **conclusion** qui répond à la question et ouvre sur la suite (la colonisation). On prévoit dix à quinze minutes de présentation, puis un temps de questions.",
+            "Pour s’évaluer, on utilise une grille simple : contenu exact, plan clair, qualité de la langue, usage des supports, respect du temps, participation de chacun. Un bon exposé n’est pas une récitation, mais une explication vivante. Il valorise l’histoire locale, par exemple en citant le Sine, le Fouta ou la Casamance, et il montre que les institutions africaines étaient variées et organisées avant l’arrivée des Européens."
+          ],
+          "methode": {
+            "titre": "Préparer un exposé",
+            "etapes": [
+              "Choisir la problématique et rassembler des sources fiables.",
+              "Construire un plan en deux parties avec des exemples précis.",
+              "Préparer une carte et un tableau, puis une fiche de mots-clés.",
+              "S’entraîner, chronométrer et répartir la parole dans le groupe."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer titres et pays",
+      "enonce": "Associez : Damel, Brak, Bour Sine, Almamy, Teigne.",
+      "corrige_etapes": [
+        "Damel : Cayor ; Brak : Walo ; Teigne : Baol.",
+        "Bour Sine : Sine ; Almamy : Fouta Toro ou Bundu.",
+        "Chaque titre désigne un chef précis dans un État précis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les groupes sociaux",
+      "enonce": "Citez les quatre grands groupes de la société wolof et donnez un exemple de chacun.",
+      "corrige_etapes": [
+        "Les nobles (garmi) comme les familles royales du Cayor.",
+        "Les hommes libres (jambuur) comme les paysans et les éleveurs.",
+        "Les gens de caste (ñeeño) comme les forgerons et les griots, et les captifs (jaam) qui travaillent pour les maîtres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de temps de parole",
+      "enonce": "Un exposé de 20 minutes est partagé entre quatre élèves à parts égales. Combien de minutes parle chacun ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{20}{4} = 5$ minutes.",
+        "Chaque élève dispose donc de cinq minutes.",
+        "Il faut donc répéter son passage et le chronométrer pour ne pas dépasser."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un pouvoir contrôlé",
+      "enonce": "Montrez que le pouvoir d’un Damel n’est pas absolu.",
+      "corrige_etapes": [
+        "Il gouverne avec un conseil de notables et de grands électeurs.",
+        "Ces derniers peuvent le destituer s’il abuse de son pouvoir.",
+        "Les chefs de terre et les marabouts limitent aussi son autorité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un lien entre peuples",
+      "enonce": "Expliquez ce qu’est la plaisanterie à parenté et à quoi elle sert.",
+      "corrige_etapes": [
+        "C’est une relation d’alliance entre familles ou peuples, qui s’appellent cousins et se taquinent sans se fâcher.",
+        "Elle permet de désamorcer les conflits et de maintenir la paix.",
+        "Elle montre l’unité de la Sénégambie malgré les différences de langue et d’organisation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Diversité et unité de la Sénégambie",
+      "enonce": "Sujet : en un plan à deux parties, montrez que la Sénégambie précoloniale est à la fois diverse et unie.",
+      "corrige_etapes": [
+        "Introduction : avant la colonisation, la Sénégambie compte des monarchies, des États de lettrés et des sociétés sans roi.",
+        "I. Une diversité politique : Damel, Teigne, Brak, Bour Sine, conseils de notables ; Almamy du Fouta Toro et du Bundu ; Diolas et Lébous sans roi.",
+        "II. Une unité sociale et économique : groupes hiérarchisés, griots, plaisanterie à parenté ; mil, riz, élevage, pêche, échanges de sel et de poisson.",
+        "Conclusion : la Sénégambie est riche de ses institutions, que la colonisation viendra bouleverser."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel peuple vit sans roi unique en Basse-Casamance ?",
+      "options": [
+        "Les Diolas",
+        "Les Wolofs",
+        "Les Peuls",
+        "Les Maures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Diolas."
+    },
+    {
+      "question": "Qui est le roi du Walo ?",
+      "options": [
+        "Le Brak",
+        "Le Damel",
+        "Le Teigne",
+        "Le Bour Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brak."
+    },
+    {
+      "question": "Que signifie « Almamy » ?",
+      "options": [
+        "Guide des croyants",
+        "Roi des guerriers",
+        "Griot",
+        "Marchand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chef religieux et politique."
+    },
+    {
+      "question": "Quelle lignée royale gouverne le Sine ?",
+      "options": [
+        "Les Guelwar",
+        "Les Denianké",
+        "Les Fall",
+        "Les Moussa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Guelwar, venus du Gaabu."
+    },
+    {
+      "question": "Qui fonde le Bundu vers 1690 ?",
+      "options": [
+        "Malick Sy",
+        "Lat Dior",
+        "El Hadji Omar",
+        "Alfa Molo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le marabout Malick Sy."
+    },
+    {
+      "question": "Que sont les ñeeño ?",
+      "options": [
+        "Les gens de caste",
+        "Les nobles",
+        "Les captifs",
+        "Les rois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Forgerons, tisserands, griots…"
+    },
+    {
+      "question": "Que conserve le griot ?",
+      "options": [
+        "La mémoire orale",
+        "Les armes",
+        "Les impôts",
+        "Les navires"
+      ],
+      "correctIndex": 0,
+      "explanation": "La généalogie et l’histoire."
+    },
+    {
+      "question": "Que cultive-t-on en Casamance ?",
+      "options": [
+        "Le riz",
+        "Le blé",
+        "La vigne",
+        "L’olivier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le riz de mangrove."
+    },
+    {
+      "question": "Combien de parties comporte le plan de l’exposé proposé ?",
+      "options": [
+        "Deux",
+        "Dix",
+        "Une",
+        "Cinq"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diversité politique, puis unité sociale et économique."
+    },
+    {
+      "question": "Que faire en parlant à l’oral ?",
+      "options": [
+        "Parler lentement et regarder le public",
+        "Lire sans lever la tête",
+        "Parler très vite",
+        "Tourner le dos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clarté et contact avec le public."
+    },
+    {
+      "question": "Quel support aide à comparer les États ?",
+      "options": [
+        "Un tableau comparatif",
+        "Une chanson",
+        "Un jeu",
+        "Une affiche de cinéma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il résume les types d’organisation."
+    }
+  ],
+  "fiche_memo": [
+    "Trois types : monarchies, États de lettrés, sociétés sans roi.",
+    "Titres : Damel, Teigne, Brak, Bour Sine, Bour Saloum, Almamy.",
+    "Société en groupes : libres, gens de caste, captifs ; rôle des griots.",
+    "Économie complémentaire : mil, riz, élevage, pêche, sel, artisanat.",
+    "Liens : parenté, plaisanterie à parenté, islam, teranga.",
+    "Exposé : plan en deux parties, carte, tableau, oral clair."
+  ],
+  "lexique": [
+    {
+      "terme": "Institution",
+      "definition": "Règle ou organisation qui structure la vie politique, sociale ou économique."
+    },
+    {
+      "terme": "Monarchie aristocratique",
+      "definition": "Royaume où le roi gouverne avec des nobles et un conseil."
+    },
+    {
+      "terme": "Lamane",
+      "definition": "Maître de la terre chez les Sérères."
+    },
+    {
+      "terme": "Griot",
+      "definition": "Gardien de la mémoire orale et des généalogies."
+    },
+    {
+      "terme": "Plaisanterie à parenté",
+      "definition": "Alliance entre familles ou peuples qui se taquinent pour éviter les conflits."
+    },
+    {
+      "terme": "Complémentarité",
+      "definition": "Fait que chaque région apporte ce qui manque aux autres."
+    },
+    {
+      "terme": "Exposé",
+      "definition": "Présentation orale préparée devant la classe."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Trois types d’organisation politique ?",
+      "back": "Monarchies, États de lettrés, sociétés sans roi."
+    },
+    {
+      "tag": "Titre",
+      "front": "Roi du Walo ?",
+      "back": "Le Brak."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple n’a pas de roi unique ?",
+      "back": "Les Diolas."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un griot ?",
+      "back": "Gardien de la mémoire orale."
+    },
+    {
+      "tag": "Unité",
+      "front": "Un lien entre peuples ?",
+      "back": "La plaisanterie à parenté."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment préparer un exposé ?",
+      "back": "Problématique, plan, supports, entraînement."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Comparer les institutions politiques, sociales et économiques de la Sénégambie précoloniale pour en dégager la diversité et l’unité, et apprendre à préparer et présenter un exposé oral structuré.",
+  "schemas": [
+    {
+      "id": "4e-hist-13-institutions",
+      "titre": "Diversité et unité des institutions de la Sénégambie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’unité et de la diversité des institutions en Sénégambie : monarchies aristocratiques, États dirigés par un almamy, sociétés sans roi, et traits communs sociaux et économiques\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Sénégambie diverse mais liée</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Monarchies</text><text x=\"125\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cayor, Baol, Walo,</text><text x=\"125\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine, Saloum</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Roi : Damel, Teigne, Brak,</text><text x=\"125\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Sine, Bour Saloum</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conseil de notables et ceddo</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">États de lettrés</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouta Toro (1776)</text><text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bundu (vers 1690)</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almamy élu par des électeurs</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Loi musulmane, écoles</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Pouvoir religieux et politique</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sociétés sans roi</text><text x=\"595\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diolas de Basse-Casamance</text><text x=\"595\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bassaris, Lébous</text><text x=\"595\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conseils d’anciens</text><text x=\"595\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bois sacrés, chefs de terre</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Pouvoir partagé</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ce qui rapproche les peuples</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Société en groupes : libres, gens de caste, captifs</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Économie : mil, riz, élevage, pêche, artisanat, commerce régional</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Griots, tradition orale, islam et religions du terroir, entraide</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Alliances par mariage et plaisanterie à parenté (cousinage)</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exposé : introduction, deux parties, conclusion, carte et tableau</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Monarchies : Damel, Teigne, Brak, Bour Sine, Bour Saloum, avec conseil de notables."
+        },
+        {
+          "num": 2,
+          "label": "États de lettrés et sociétés sans roi : Almamy du Fouta Toro et du Bundu, conseils d’anciens des Diolas."
+        },
+        {
+          "num": 3,
+          "label": "Traits communs : groupes sociaux, parenté, économie complémentaire, tradition orale."
+        }
+      ]
+    }
+  ]
+}

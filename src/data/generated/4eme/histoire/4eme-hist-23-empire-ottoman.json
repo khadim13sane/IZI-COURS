@@ -1,0 +1,489 @@
+{
+  "id": "4eme-hist-23-empire-ottoman",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 23,
+  "titre_chapitre": "L’Empire ottoman : apogée et déclin",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer l’Empire ottoman dans le temps et dans l’espace.",
+    "Décrire son organisation politique, militaire et sociale.",
+    "Expliquer les causes de son apogée au XVIe siècle.",
+    "Expliquer son déclin et les réformes du XIXe siècle."
+  ],
+  "prerequis": [
+    "Les débuts de l’islam et ses grandes dynasties.",
+    "Les grandes découvertes et les routes commerciales.",
+    "Situer la Méditerranée et Constantinople sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle ville les Ottomans prennent-ils en 1453 ?",
+      "options": [
+        "Constantinople",
+        "Le Caire",
+        "Vienne",
+        "Tombouctou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Constantinople, capitale byzantine, devenue Istanbul."
+    },
+    {
+      "question": "Comment appelle-t-on le chef de l’Empire ottoman ?",
+      "options": [
+        "Le sultan",
+        "Le pharaon",
+        "Le roi",
+        "Le damel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sultan."
+    },
+    {
+      "question": "Quelle mer entoure le cœur de l’Empire ottoman ?",
+      "options": [
+        "La Méditerranée et la mer Noire",
+        "L’océan Indien seul",
+        "La mer Baltique",
+        "L’océan Pacifique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il domine la Méditerranée orientale et la mer Noire."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La naissance et l’expansion",
+      "introduction": [
+        "L’Empire ottoman est l’un des plus grands et des plus durables États de l’histoire. Né en Anatolie vers 1299, il dure plus de six siècles, jusqu’en 1922."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des origines à Constantinople",
+          "contenu": [
+            "Vers **1299**, **Osman Ier**, chef turc, fonde une petite principauté en **Anatolie**, d’où le nom d’**ottoman** (de « Osman »). Ses successeurs conquièrent les Balkans au XIVe siècle, puis battent plusieurs armées chrétiennes. En **1453**, le sultan **Mehmed II** s’empare de **Constantinople**, capitale de l’Empire byzantin, après un siège de près de deux mois, grâce à l’artillerie. La ville devient **Istanbul**, la capitale de l’Empire. Cet événement marque la fin du Moyen Âge pour les historiens français.",
+            "Au début du XVIe siècle, **Selim Ier** (1512-1520) conquiert la Syrie, la Palestine et l’**Égypte** (**1517**). Il contrôle ainsi les villes saintes de **La Mecque** et de **Médine**, et le sultan prend le titre de **calife**, protecteur des musulmans. Le pèlerinage vers l’**Arabie** passe désormais sous protection ottomane, ce qui concerne aussi les pèlerins d’Afrique de l’Ouest."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Soliman le Magnifique",
+          "contenu": [
+            "L’Empire atteint son apogée sous **Soliman le Magnifique** (**1520-1566**). Il conquiert Belgrade (1521) et la Hongrie, et assiège **Vienne** en **1529** sans la prendre. Ses flottes dominent la Méditerranée orientale et menacent les côtes d’Afrique du Nord. L’Empire s’étend alors sur **trois continents** : l’**Europe** (Balkans, Hongrie), l’**Asie** (Anatolie, Moyen-Orient) et l’**Afrique** (Égypte, Libye, Tunisie, Algérie). Il compte environ 25 millions d’habitants.",
+            "Soliman est aussi appelé « le Législateur » (*Kanuni*), car il réorganise les lois et l’administration. Sous son règne, l’architecte **Sinan** construit des mosquées célèbres, comme la mosquée Süleymaniye d’Istanbul. Les arts, la poésie et les sciences prospèrent. L’Empire est alors une très grande puissance, rivale des Habsbourg et de l’Espagne."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Ottomans et Arabes : les Ottomans sont d’origine turque, et gouvernent des populations arabes, grecques, slaves ou arméniennes. Ne placez pas la prise de Constantinople en 1492. Enfin, ne dites pas que l’Empire ottoman a disparu au XIXe siècle : il dure jusqu’en 1922, même s’il est très affaibli.",
+          "tableau": {
+            "titre": "Grandes étapes de l’expansion ottomane",
+            "headers": [
+              "Date",
+              "Sultan",
+              "Événement"
+            ],
+            "rows": [
+              [
+                "~1299",
+                "Osman Ier",
+                "Fondation de la principauté ottomane"
+              ],
+              [
+                "1453",
+                "Mehmed II",
+                "Prise de Constantinople"
+              ],
+              [
+                "1517",
+                "Selim Ier",
+                "Conquête de l’Égypte, contrôle des villes saintes"
+              ],
+              [
+                "1529",
+                "Soliman",
+                "Premier siège de Vienne"
+              ],
+              [
+                "1683",
+                "Mehmed IV",
+                "Second siège de Vienne, échec"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-23-frise"
+      ]
+    },
+    {
+      "titre": "L’organisation de l’Empire",
+      "introduction": [
+        "Pour gouverner un territoire immense et très divers, les Ottomans ont mis en place une administration efficace et une armée puissante."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le pouvoir et l’armée",
+          "contenu": [
+            "Le **sultan** détient le pouvoir suprême, politique, militaire et religieux. Il est aidé par le **grand vizir** et le **divan** (conseil). L’Empire est divisé en provinces dirigées par des gouverneurs (pachas). L’armée comprend la cavalerie des timariotes, qui reçoivent une terre en échange du service, et surtout les **janissaires**, soldats d’élite recrutés enfants parmi les familles chrétiennes des Balkans (système du *devchirmé*), convertis à l’islam et formés pour servir le sultan. Ils utilisent des armes à feu et du canon.",
+            "Cette organisation permet des conquêtes rapides, mais elle crée aussi des problèmes : les janissaires, devenus puissants, s’opposent aux réformes et font parfois et défont des sultans. Au XIXe siècle, ils sont supprimés (1826)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une société de communautés",
+          "contenu": [
+            "L’Empire ottoman est un empire **multiculturel**. Les **musulmans** sont majoritaires, mais il y a beaucoup de chrétiens (orthodoxes, arméniens) et de juifs. Le système des **millets** donne à chaque communauté religieuse une grande autonomie : elle garde ses chefs religieux, ses écoles et ses tribunaux pour les affaires familiales. En échange, les non-musulmans paient un impôt particulier. Après 1492, l’Empire accueille de nombreux juifs chassés d’Espagne.",
+            "L’économie repose sur l’agriculture, l’artisanat et le grand commerce. Istanbul, Alexandrie, Alep et Smyrne sont de grands marchés où arrivent les épices d’Asie, la soie et le café. Les routes du commerce vers l’Afrique saharienne relient l’Empire au Maghreb et, indirectement, à l’Afrique de l’Ouest : or, esclaves et sel traversent le Sahara jusqu’à Tombouctou."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Durée de l’apogée",
+              "enonce": "Soliman règne de 1520 à 1566. Combien d’années dure son règne ?",
+              "etapes": [
+                "$1566 - 1520 = 46$."
+              ],
+              "conclusion": "Le règne de Soliman dure quarante-six ans, l’un des plus longs de l’Empire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le déclin et les réformes",
+      "introduction": [
+        "À partir de la fin du XVIIe siècle, l’Empire ottoman recule. Au XIXe siècle, on le surnomme « l’homme malade de l’Europe »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les causes du déclin",
+          "contenu": [
+            "Après l’échec du second siège de **Vienne** (**1683**), les Ottomans perdent la Hongrie et reculent dans les Balkans. Plusieurs causes expliquent ce déclin. Les **sultans** deviennent moins capables et les janissaires, très puissants, refusent de moderniser l’armée. L’Europe, elle, connaît la révolution industrielle : ses armées et ses flottes deviennent plus modernes. Les routes maritimes autour de l’Afrique réduisent l’importance des routes terrestres du Proche-Orient. Les **nationalismes** poussent des peuples (Grecs, Serbes, Bulgares) à réclamer l’indépendance : la Grèce l’obtient en 1830.",
+            "La Russie, l’Autriche, la France et la Grande-Bretagne profitent de l’affaiblissement ottoman pour prendre des territoires ou imposer leur influence : c’est la « **question d’Orient** ». La France occupe l’Algérie en 1830, la Grande-Bretagne l’Égypte en 1882."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les réformes du Tanzimat",
+          "contenu": [
+            "Pour sauver l’Empire, les sultans lancent des réformes : le **Tanzimat** (« réorganisation », **1839-1876**). L’armée est modernisée sur le modèle européen, des écoles et des universités sont ouvertes, un code civil et une administration centralisée sont créés. Tous les sujets, musulmans ou non, sont proclamés égaux devant la loi. Une **constitution** est adoptée en 1876, puis suspendue.",
+            "Ces réformes ralentissent mais n’arrêtent pas le déclin. L’Empire s’endette auprès des banques européennes et perd des territoires dans les Balkans et en Afrique du Nord. Il s’allie à l’Allemagne pendant la Première Guerre mondiale et disparaît en **1922** : la **Turquie** moderne naît en 1923 avec **Mustafa Kemal Atatürk**.",
+            "L’Empire ottoman est aussi lié à l’histoire de l’Afrique de l’Ouest : les pèlerins de Sénégambie, comme **El Hadji Omar Tall** qui part à La Mecque en 1828, traversaient les terres ottomanes d’Égypte et du Hedjaz. Ils y rencontraient des savants, des confréries et des idées de réforme qu’ils rapportaient à Dakar, Saint-Louis ou Fouta."
+          ],
+          "methode": {
+            "titre": "Expliquer le déclin d’un empire",
+            "etapes": [
+              "Distinguer causes internes (pouvoir, armée) et externes (rivalités, révolution industrielle).",
+              "Illustrer chaque cause par une date et un exemple.",
+              "Présenter les tentatives de réforme et leurs limites.",
+              "Conclure sur la fin de l’empire et ses héritages."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates à retenir",
+      "enonce": "Associez : fondation de l’État ottoman ; prise de Constantinople ; conquête de l’Égypte ; Tanzimat.",
+      "corrige_etapes": [
+        "Fondation par Osman Ier : vers 1299 ; prise de Constantinople par Mehmed II : 1453.",
+        "Conquête de l’Égypte par Selim Ier : 1517.",
+        "Début des réformes du Tanzimat : 1839 ; disparition de l’Empire : 1922."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : sultan, janissaire, millet, Tanzimat.",
+      "corrige_etapes": [
+        "Le sultan est le chef suprême de l’Empire ottoman, aussi calife après 1517.",
+        "Un janissaire est un soldat d’élite, recruté enfant dans les Balkans et formé pour servir le sultan.",
+        "Un millet est une communauté religieuse autonome ; le Tanzimat est la série de réformes lancée en 1839."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Durée du règne",
+      "enonce": "Soliman le Magnifique règne de 1520 à 1566. Combien d’années dure son règne ? Quelle part représente-t-il des 623 ans de l’Empire (1299-1922) ?",
+      "corrige_etapes": [
+        "Durée : $1566 - 1520 = 46$ ans.",
+        "Durée de l’Empire : $1922 - 1299 = 623$ ans.",
+        "Part : $\\dfrac{46}{623} \\approx 0{,}07$, soit environ 7 % de l’histoire de l’Empire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les trois continents",
+      "enonce": "Pourquoi dit-on que l’Empire ottoman s’étend sur trois continents au XVIe siècle ?",
+      "corrige_etapes": [
+        "En Europe, il contrôle les Balkans et la Hongrie.",
+        "En Asie, il domine l’Anatolie, la Syrie, l’Irak et l’Arabie occidentale.",
+        "En Afrique, il possède l’Égypte, la Libye, la Tunisie et l’Algérie, après la conquête de 1517."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les causes du déclin",
+      "enonce": "Expliquez trois causes du déclin de l’Empire ottoman.",
+      "corrige_etapes": [
+        "Des sultans affaiblis et des janissaires qui refusent de moderniser l’armée.",
+        "Le retard économique et militaire face à l’Europe de la révolution industrielle.",
+        "Les nationalismes dans les Balkans (Grèce en 1830) et les rivalités des puissances européennes dans la question d’Orient."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Apogée et déclin",
+      "enonce": "Sujet : montrez comment l’Empire ottoman devient une grande puissance puis décline.",
+      "corrige_etapes": [
+        "Introduction : fondé vers 1299, l’Empire ottoman dure jusqu’en 1922 et s’étend sur trois continents.",
+        "Première partie : expansion (1453 Constantinople, 1517 Égypte), apogée de Soliman (1520-1566), organisation par le sultan, les janissaires et les millets.",
+        "Deuxième partie : échec devant Vienne en 1683, retard face à l’Europe, nationalismes, question d’Orient, Tanzimat (1839) insuffisant.",
+        "Conclusion : l’Empire disparaît en 1922 ; il a aussi lié l’Afrique de l’Ouest au monde musulman, par exemple par les pèlerinages à La Mecque de pèlerins venus de Sénégambie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui fonde la dynastie ottomane vers 1299 ?",
+      "options": [
+        "Osman Ier",
+        "Soliman",
+        "Mehmed II",
+        "Selim Ier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Osman Ier, d’où le nom ottoman."
+    },
+    {
+      "question": "En quelle année Constantinople est-elle prise ?",
+      "options": [
+        "1453",
+        "1492",
+        "1517",
+        "1683"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1453 par Mehmed II."
+    },
+    {
+      "question": "Quel pays est conquis en 1517 ?",
+      "options": [
+        "L’Égypte",
+        "La Grèce",
+        "La Hongrie",
+        "Le Maroc"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Égypte, avec La Mecque et Médine sous protection."
+    },
+    {
+      "question": "Quel sultan est surnommé le Magnifique ?",
+      "options": [
+        "Soliman",
+        "Osman",
+        "Mehmed II",
+        "Selim III"
+      ],
+      "correctIndex": 0,
+      "explanation": "Soliman, de 1520 à 1566."
+    },
+    {
+      "question": "Qui sont les janissaires ?",
+      "options": [
+        "Des soldats d’élite du sultan",
+        "Des marchands",
+        "Des savants",
+        "Des pèlerins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des soldats d’élite, recrutés enfants."
+    },
+    {
+      "question": "Que désigne un millet ?",
+      "options": [
+        "Une communauté religieuse autonome",
+        "Une monnaie",
+        "Une bataille",
+        "Une province"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un statut d’autonomie pour une communauté."
+    },
+    {
+      "question": "Quelle ville les Ottomans assiègent-ils en 1529 et 1683 ?",
+      "options": [
+        "Vienne",
+        "Paris",
+        "Rome",
+        "Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vienne, sans la prendre."
+    },
+    {
+      "question": "Comment surnomme-t-on l’Empire au XIXe siècle ?",
+      "options": [
+        "L’homme malade de l’Europe",
+        "Le grand empire",
+        "La nouvelle Rome",
+        "Le géant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surnom lié à son déclin."
+    },
+    {
+      "question": "Que désigne le Tanzimat ?",
+      "options": [
+        "Des réformes lancées en 1839",
+        "Une bataille",
+        "Un traité de 1453",
+        "Une religion"
+      ],
+      "correctIndex": 0,
+      "explanation": "La réorganisation de l’Empire."
+    },
+    {
+      "question": "Quand l’Empire ottoman disparaît-il ?",
+      "options": [
+        "1922",
+        "1453",
+        "1789",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1922, la Turquie naît en 1923."
+    },
+    {
+      "question": "Quel pèlerin sénégambien traverse les terres ottomanes en 1828 ?",
+      "options": [
+        "El Hadji Omar Tall",
+        "Lat Dior",
+        "Samory Touré",
+        "Faidherbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il part à La Mecque en 1828."
+    }
+  ],
+  "fiche_memo": [
+    "Fondation vers 1299 (Osman Ier) ; 1453 Constantinople ; 1517 Égypte.",
+    "Apogée : Soliman le Magnifique (1520-1566), trois continents.",
+    "Organisation : sultan, grand vizir, janissaires, millets.",
+    "1529 et 1683 : sièges de Vienne ; 1683 marque le début du recul.",
+    "Causes du déclin : armée figée, retard industriel, nationalismes, question d’Orient.",
+    "Tanzimat 1839 ; fin de l’Empire en 1922 ; lien avec les pèlerins d’Afrique de l’Ouest."
+  ],
+  "lexique": [
+    {
+      "terme": "Sultan",
+      "definition": "Souverain de l’Empire ottoman."
+    },
+    {
+      "terme": "Calife",
+      "definition": "Chef spirituel de la communauté musulmane, titre pris par les sultans après 1517."
+    },
+    {
+      "terme": "Janissaire",
+      "definition": "Soldat d’élite de l’armée ottomane."
+    },
+    {
+      "terme": "Millet",
+      "definition": "Communauté religieuse autonome dans l’Empire."
+    },
+    {
+      "terme": "Grand vizir",
+      "definition": "Premier ministre du sultan."
+    },
+    {
+      "terme": "Tanzimat",
+      "definition": "Période de réformes ottomanes à partir de 1839."
+    },
+    {
+      "terme": "Question d’Orient",
+      "definition": "Rivalités européennes autour du démembrement de l’Empire ottoman."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1453 ?",
+      "back": "Prise de Constantinople par Mehmed II."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1517 ?",
+      "back": "Conquête de l’Égypte par Selim Ier."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Soliman ?",
+      "back": "Sultan de l’apogée, de 1520 à 1566."
+    },
+    {
+      "tag": "Notion",
+      "front": "Que sont les millets ?",
+      "back": "Des communautés religieuses autonomes."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand le déclin commence-t-il ?",
+      "back": "Après l’échec devant Vienne en 1683."
+    },
+    {
+      "tag": "Date",
+      "front": "Fin de l’Empire ?",
+      "back": "1922, naissance de la Turquie en 1923."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Retracer la formation de l’Empire ottoman, comprendre son organisation et son apogée sous Soliman le Magnifique, puis expliquer les causes de son déclin et des réformes du XIXe siècle, en faisant le lien avec l’Afrique de l’Ouest musulmane.",
+  "schemas": [
+    {
+      "id": "4e-hist-23-frise",
+      "titre": "L’Empire ottoman de 1299 à 1839",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’Empire ottoman : fondation vers 1299, prise de Constantinople en 1453, conquête de l’Égypte en 1517, apogée sous Soliman, siège de Vienne en 1529, réformes du Tanzimat en 1839, déclin au XIXe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Empire ottoman : de l’essor au déclin</text>\n  <line x1=\"30\" y1=\"90\" x2=\"690\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"170\" cy=\"90\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"280\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><circle cx=\"390\" cy=\"90\" r=\"7\" fill=\"#10B981\"/><circle cx=\"500\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"620\" cy=\"90\" r=\"7\" fill=\"#E85D3F\"/>\n  <text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">~1299</text><text x=\"60\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Osman Ier</text><text x=\"60\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fonde l’État</text>\n  <text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1453</text><text x=\"170\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Constantinople</text>\n  <text x=\"280\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1517</text><text x=\"280\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conquête</text><text x=\"280\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de l’Égypte</text>\n  <text x=\"390\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1520-1566</text><text x=\"390\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Soliman</text><text x=\"390\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le Magnifique</text>\n  <text x=\"500\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1683</text><text x=\"500\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Second siège</text><text x=\"500\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">de Vienne</text>\n  <text x=\"620\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1839</text><text x=\"620\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tanzimat</text><text x=\"620\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(réformes)</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir</text><text x=\"127\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le sultan</text><text x=\"127\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand vizir et divan</text><text x=\"127\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Janissaires (armée)</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Istanbul</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Société</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Musulmans, chrétiens, juifs</text><text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Millets : communautés</text><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autonomes</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Taxes selon le statut</text>\n  <rect x=\"485\" y=\"150\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclin</text><text x=\"592\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pertes territoriales</text><text x=\"592\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Retard industriel</text><text x=\"592\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités européennes</text><text x=\"592\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">« homme malade de l’Europe »</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Trois continents : Europe, Asie et Afrique</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Expansion : Osman vers 1299, Constantinople en 1453, Égypte en 1517."
+        },
+        {
+          "num": 2,
+          "label": "Apogée : Soliman le Magnifique (1520-1566), trois continents, janissaires, millets."
+        },
+        {
+          "num": 3,
+          "label": "Déclin : échec de Vienne en 1683, Tanzimat en 1839, fin de l’Empire en 1922."
+        }
+      ]
+    }
+  ]
+}

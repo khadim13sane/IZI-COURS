@@ -1,0 +1,488 @@
+{
+  "id": "4eme-hist-14-sokoto-macina",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 14,
+  "titre_chapitre": "L’Afrique occidentale : les empires peuls du Sokoto et du Macina",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les origines religieuses et sociales des jihads peuls.",
+    "Présenter l’œuvre d’Ousmane Dan Fodio et de Sékou Amadou.",
+    "Décrire l’organisation du califat de Sokoto et de la Dina du Macina.",
+    "Replacer ces États dans la série des mouvements peuls d’Afrique de l’Ouest."
+  ],
+  "prerequis": [
+    "Le Fouta Toro et la révolution torodo de 1776 (chapitre 11).",
+    "Les mouvements maraboutiques de Sénégambie (chapitre 10).",
+    "Situer le Niger, le pays haoussa et le Mali actuel sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie « jihad » ?",
+      "options": [
+        "Un effort, souvent un combat pour la foi",
+        "Une danse",
+        "Un impôt",
+        "Un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mot désigne un effort sur la voie de Dieu, parfois armé."
+    },
+    {
+      "question": "Quel fleuve traverse le Macina ?",
+      "options": [
+        "Le Niger",
+        "Le Sénégal",
+        "La Gambie",
+        "Le Congo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Niger forme un grand delta intérieur."
+    },
+    {
+      "question": "Quel peuple est dispersé du Sénégal au Nigeria ?",
+      "options": [
+        "Les Peuls",
+        "Les Lébous",
+        "Les Diolas",
+        "Les Bassaris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Peuls, éleveurs et lettrés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le califat de Sokoto d’Ousmane Dan Fodio",
+      "introduction": [
+        "Au XIXe siècle, une série de mouvements réformateurs conduits par des lettrés musulmans transforme l’Afrique de l’Ouest. Le plus vaste est le califat de Sokoto, au nord du Nigeria actuel."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un savant peul contre des rois injustes",
+          "contenu": [
+            "**Ousmane Dan Fodio** (1754-1817) est un lettré peul de la région du **Gobir**, dans le pays **haoussa**. Il enseigne le Coran, écrit des poèmes et des traités en arabe, en peul et en haoussa, et parcourt la région en prêchant. Il critique les **impôts abusifs**, les pillages, la réduction en esclavage de musulmans libres et les pratiques jugées contraires à l’islam par certains rois haoussas. Ses disciples, nombreux parmi les paysans, les éleveurs peuls et les lettrés, espèrent un pouvoir plus juste.",
+            "Quand le roi du Gobir tente de le faire taire, Dan Fodio s’exile et, en **1804**, proclame le **jihad**. Ses partisans, dirigés par ses lieutenants, renversent les rois des cités haoussas (Kano, Katsina, Zaria) et fondent un vaste État musulman : le **califat de Sokoto**. Dan Fodio laisse bientôt le pouvoir à ses proches pour se consacrer à l’enseignement. Il meurt en 1817."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’organisation du califat",
+          "contenu": [
+            "Le califat est dirigé par un **calife**, appelé aussi sultan de Sokoto, successeur de Dan Fodio. Le premier est son fils **Mohammed Bello** (1817-1837), qui fait de **Sokoto** la capitale. Son oncle **Abdullahi** gouverne l’Ouest. L’État est divisé en une trentaine d’**émirats**, dirigés par des émirs qui prêtent serment au calife et lui envoient un tribut. Il applique la loi musulmane, avec des juges (*cadis*), des écoles et des marchés surveillés. Le pays est riche en grains, en coton, en cuirs et en artisanat.",
+            "La région compte parmi les plus peuplées de l’Afrique de l’Ouest, avec plus d’un million d’habitants et des villes comme Kano, centre textile et commercial. Le califat favorise la **littérature** (poèmes, histoires, traités juridiques) et le **commerce** avec le Sahara et la côte. Il utilise aussi une main-d’œuvre servile nombreuse sur de grands domaines agricoles. Il reste puissant jusqu’en **1903**, date à laquelle les Britanniques le conquièrent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Sokoto (Nigeria actuel) et Médine ou Ségou (Mali actuel). Ne confondez pas non plus le jihad (guerre de réforme religieuse) avec une simple conquête : les chefs peuls l’ont aussi lancé pour protester contre l’injustice et les impôts. Retenez enfin que Dan Fodio est peul mais que son État domine surtout des Haoussas.",
+          "tableau": {
+            "titre": "Le califat de Sokoto en bref",
+            "headers": [
+              "Élément",
+              "Détail",
+              "Date ou lieu"
+            ],
+            "rows": [
+              [
+                "Fondateur",
+                "Ousmane Dan Fodio, lettré peul",
+                "Gobir, 1804"
+              ],
+              [
+                "Capitale",
+                "Sokoto",
+                "Fondée en 1809 environ"
+              ],
+              [
+                "Chef",
+                "Calife ou sultan de Sokoto",
+                "Mohammed Bello (1817-1837)"
+              ],
+              [
+                "Organisation",
+                "Une trentaine d’émirats",
+                "Pays haoussa"
+              ],
+              [
+                "Fin",
+                "Conquête britannique",
+                "1903"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-14-peuls"
+      ]
+    },
+    {
+      "titre": "L’empire du Macina de Sékou Amadou",
+      "introduction": [
+        "Plus à l’ouest, dans la boucle du Niger, un autre lettré peul bâtit un État théocratique original."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Sékou Amadou et la Dina",
+          "contenu": [
+            "**Sékou Amadou** (vers 1776-1845), de son vrai nom Amadou Hammadi Bâ, est un lettré peul du **Macina**, dans le delta intérieur du **Niger** (Mali actuel). Il étudie à Djenné et se révolte contre les rois du Ségou et le pouvoir peul traditionnel des Ardo, jugés injustes. En **1818**, après une série de victoires, il fonde l’État du Macina, qu’il appelle la **Dina** (la religion). Il établit en 1820 une nouvelle capitale, **Hamdallaye** (« Dieu soit loué »).",
+            "Il gouverne avec un **Grand conseil** de quarante lettrés, qui choisissent et contrôlent les chefs. Il applique la loi musulmane, impose la prière, interdit l’alcool, le tabac et certaines fêtes jugées contraires à l’islam, et organise des écoles coraniques. Son pouvoir est autoritaire, mais il se veut juste."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Organiser les pâturages et sédentariser",
+          "contenu": [
+            "L’originalité de la Dina est son **organisation de l’espace**. Le delta du Niger offre des pâturages de saison sèche, appelés **bourgoutières**, très convoités par les éleveurs. Sékou Amadou fixe pour chaque troupeau des **itinéraires** et des **dates** de départ et d’arrivée (la transhumance), ce qui évite les conflits entre éleveurs et cultivateurs. Il encourage les pasteurs à se **sédentariser** dans des villages, à cultiver le riz et le mil, à construire des mosquées. Les impôts sont fixés par la loi musulmane (*zakât*).",
+            "La Dina développe le commerce du sel, du poisson séché, du coton et des céréales sur le Niger, et entretient des relations avec Tombouctou. Après la mort de Sékou Amadou en 1845, son fils puis son petit-fils lui succèdent, mais l’État s’affaiblit par des rivalités internes. Il est conquis en **1862** par **El Hadji Omar Tall**, qui prend Hamdallaye, comme on le verra au chapitre suivant."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée",
+              "enonce": "La Dina est fondée en 1818 et conquise en 1862. Combien d’années dure-t-elle ?",
+              "etapes": [
+                "$1862 - 1818 = 44$."
+              ],
+              "conclusion": "La Dina du Macina dure 44 ans, soit un peu moins de deux générations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Points communs et portée",
+      "introduction": [
+        "Sokoto et le Macina ne sont pas des cas isolés. Ils font partie d’un mouvement plus large qui touche toute l’Afrique de l’Ouest."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Une série de révolutions peules",
+          "contenu": [
+            "On observe une **chaîne de mouvements** réformateurs menés par des lettrés peuls : le **Bundu** (vers 1690), le **Fouta-Djalon** (1725), le **Fouta Toro** (1776), **Sokoto** (1804), le **Macina** (1818), puis l’empire d’El Hadji Omar (à partir de 1852). Leurs points communs sont nets : les chefs sont des savants, souvent formés à la même école, qui dénoncent l’injustice, les impôts abusifs, la vente de musulmans libres et les pratiques jugées éloignées de l’islam.",
+            "Ces États sont gouvernés selon la loi musulmane, avec des juges, des écoles et un chef élu ou désigné parmi les lettrés. Les paysans, les artisans et une partie des éleveurs les soutiennent d’abord, car ils attendent justice et sécurité. Mais ils reposent aussi sur l’esclavage domestique et la guerre, ce qui limite leur idéal de justice."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un héritage durable",
+          "contenu": [
+            "Ces mouvements transforment l’Afrique de l’Ouest au XIXe siècle : l’**islam** progresse dans les campagnes, des **écoles** et des bibliothèques se multiplient, la **langue arabe** et le **pulaar** deviennent des langues d’écriture, et de nouveaux États s’organisent autour de lettrés. Ils inspirent des figures comme **El Hadji Omar Tall**, né au Fouta Toro et formé à Sokoto.",
+            "Aujourd’hui, le souvenir de Dan Fodio reste vivant au Nigeria, où Sokoto est le siège d’un sultanat respecté, tandis que celui de Sékou Amadou est honoré au Mali. Ces États montrent que l’Afrique de l’Ouest a connu au XIXe siècle de profondes réformes politiques et religieuses, avant même la colonisation. Ils servent d’exemple pour comprendre comment des idées religieuses peuvent organiser des sociétés entières."
+          ],
+          "methode": {
+            "titre": "Comparer deux États",
+            "etapes": [
+              "Choisir quatre critères : fondateur, date, organisation, fin.",
+              "Remplir un tableau pour chaque État avec des faits précis.",
+              "Relever les ressemblances, puis les différences.",
+              "Conclure par une phrase de synthèse."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Qui, où, quand ?",
+      "enonce": "Pour Ousmane Dan Fodio et Sékou Amadou, donnez le pays actuel, la date de fondation et la capitale de leur État.",
+      "corrige_etapes": [
+        "Ousmane Dan Fodio : Nigeria actuel, jihad en 1804, capitale Sokoto.",
+        "Sékou Amadou : Mali actuel, Dina fondée en 1818, capitale Hamdallaye.",
+        "Les deux sont des lettrés peuls qui fondent un État gouverné selon la loi musulmane."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : jihad, émirat, Dina, bourgoutière.",
+      "corrige_etapes": [
+        "Le jihad est un effort pour la foi, qui peut être un combat armé pour réformer la société.",
+        "Un émirat est une province dirigée par un émir qui obéit au calife.",
+        "La Dina est l’État théocratique de Sékou Amadou ; une bourgoutière est un pâturage du delta du Niger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent la fondation du Fouta Toro des Almamy (1776) du jihad de Sokoto (1804) ?",
+      "corrige_etapes": [
+        "On soustrait : $1804 - 1776 = 28$ ans.",
+        "Les mouvements peuls se succèdent donc à moins d’une génération d’écart.",
+        "Cette rapidité montre que les idées réformatrices circulaient d’un pays à l’autre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi un jihad ?",
+      "enonce": "Expliquez les raisons du jihad d’Ousmane Dan Fodio.",
+      "corrige_etapes": [
+        "Il critique les impôts abusifs, les pillages et la vente de musulmans libres par les rois haoussas.",
+        "Il veut appliquer la loi musulmane pour rendre justice aux paysans et aux éleveurs.",
+        "Il est soutenu par de nombreux disciples, qui forment son armée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une organisation originale",
+      "enonce": "Montrez comment Sékou Amadou organise le Macina.",
+      "corrige_etapes": [
+        "Il gouverne avec un Grand conseil de quarante lettrés qui contrôle les chefs.",
+        "Il fixe les itinéraires et les dates de la transhumance dans les bourgoutières pour éviter les conflits.",
+        "Il pousse les pasteurs à se sédentariser et finance l’État par l’impôt musulman, la zakât."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les États peuls du XIXe siècle",
+      "enonce": "Sujet : présentez les États de Sokoto et du Macina et montrez ce qu’ils ont en commun.",
+      "corrige_etapes": [
+        "Introduction : au XIXe siècle, des lettrés peuls fondent de grands États en Afrique de l’Ouest.",
+        "Sokoto : Ousmane Dan Fodio, jihad de 1804, califat de Mohammed Bello, une trentaine d’émirats, conquête britannique en 1903.",
+        "Macina : Sékou Amadou, Dina de 1818, capitale Hamdallaye, Grand conseil de quarante lettrés, organisation des pâturages, fin en 1862.",
+        "Points communs : chefs lettrés, loi musulmane, critique de l’injustice, écoles ; ils s’inscrivent dans une série (Bundu, Fouta-Djalon, Fouta Toro) qui prépare El Hadji Omar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui fonde le califat de Sokoto ?",
+      "options": [
+        "Ousmane Dan Fodio",
+        "Sékou Amadou",
+        "Samory Touré",
+        "Lat Dior"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ousmane Dan Fodio."
+    },
+    {
+      "question": "En quelle année commence le jihad de Dan Fodio ?",
+      "options": [
+        "1804",
+        "1776",
+        "1818",
+        "1852"
+      ],
+      "correctIndex": 0,
+      "explanation": "1804."
+    },
+    {
+      "question": "Quelle est la capitale du Macina ?",
+      "options": [
+        "Hamdallaye",
+        "Sokoto",
+        "Tombouctou",
+        "Kansala"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hamdallaye."
+    },
+    {
+      "question": "Qui fonde la Dina en 1818 ?",
+      "options": [
+        "Sékou Amadou",
+        "Ousmane Dan Fodio",
+        "El Hadji Omar",
+        "Alfa Molo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sékou Amadou."
+    },
+    {
+      "question": "Combien de lettrés compose le Grand conseil du Macina ?",
+      "options": [
+        "Quarante",
+        "Quatre",
+        "Quatre cents",
+        "Quatre mille"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quarante sages."
+    },
+    {
+      "question": "Quel pays actuel abrite Sokoto ?",
+      "options": [
+        "Le Nigeria",
+        "Le Sénégal",
+        "Le Mali",
+        "La Guinée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Nigeria."
+    },
+    {
+      "question": "Quel État conquiert le Macina en 1862 ?",
+      "options": [
+        "L’empire d’El Hadji Omar",
+        "La France",
+        "Le Cayor",
+        "Le Fouta Toro"
+      ],
+      "correctIndex": 0,
+      "explanation": "El Hadji Omar prend Hamdallaye."
+    },
+    {
+      "question": "Quand les Britanniques conquièrent-ils Sokoto ?",
+      "options": [
+        "1903",
+        "1804",
+        "1960",
+        "1789"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1903."
+    },
+    {
+      "question": "Qu’est-ce qu’une bourgoutière ?",
+      "options": [
+        "Un pâturage du delta du Niger",
+        "Un fort",
+        "Un marché",
+        "Une école"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pâturage de saison sèche."
+    },
+    {
+      "question": "Que gouverne un émir ?",
+      "options": [
+        "Un émirat, province du califat",
+        "Un navire",
+        "Une école",
+        "Un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une province qui obéit au calife."
+    },
+    {
+      "question": "Quel État peul précède Sokoto au Sénégal actuel ?",
+      "options": [
+        "Le Fouta Toro des Almamy",
+        "Le Gaabu",
+        "Le Walo",
+        "Le Baol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Révolution de 1776."
+    }
+  ],
+  "fiche_memo": [
+    "Sokoto : Ousmane Dan Fodio, jihad de 1804, califat de Mohammed Bello, une trentaine d’émirats, fin en 1903.",
+    "Macina : Sékou Amadou, Dina de 1818, capitale Hamdallaye, fin en 1862.",
+    "Grand conseil de quarante lettrés, pâturages organisés, sédentarisation.",
+    "Même mouvement : Bundu, Fouta-Djalon, Fouta Toro, Sokoto, Macina.",
+    "Causes : impôts abusifs, vente de musulmans libres, volonté de justice.",
+    "Héritage : islam, écoles, langues écrites, modèle pour El Hadji Omar."
+  ],
+  "lexique": [
+    {
+      "terme": "Jihad",
+      "definition": "Effort sur la voie de Dieu, parfois combat pour réformer la société."
+    },
+    {
+      "terme": "Califat",
+      "definition": "État dirigé par un calife, successeur du Prophète."
+    },
+    {
+      "terme": "Émirat",
+      "definition": "Province dirigée par un émir."
+    },
+    {
+      "terme": "Dina",
+      "definition": "Nom de l’État théocratique du Macina."
+    },
+    {
+      "terme": "Bourgoutière",
+      "definition": "Pâturage de saison sèche du delta du Niger."
+    },
+    {
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux."
+    },
+    {
+      "terme": "Zakât",
+      "definition": "Aumône légale musulmane, base de l’impôt."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1804 ?",
+      "back": "Jihad de Dan Fodio, naissance du califat de Sokoto."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1818 ?",
+      "back": "Sékou Amadou fonde la Dina du Macina."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Capitale du Macina ?",
+      "back": "Hamdallaye."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi un jihad ?",
+      "back": "Contre l’injustice, les impôts abusifs et la vente de musulmans libres."
+    },
+    {
+      "tag": "Synthèse",
+      "front": "Quels États peuls avant Sokoto ?",
+      "back": "Bundu, Fouta-Djalon, Fouta Toro."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux États ?",
+      "back": "Critères, tableau, ressemblances, différences, synthèse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Étudier les deux grands États peuls du XIXe siècle, le califat de Sokoto d’Ousmane Dan Fodio et l’empire du Macina de Sékou Amadou : origines, organisation, apports et place dans les mouvements réformateurs d’Afrique de l’Ouest.",
+  "schemas": [
+    {
+      "id": "4e-hist-14-peuls",
+      "titre": "Sokoto et Macina : deux États peuls réformateurs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant les États peuls de Sokoto et du Macina : fondateurs, dates, capitales, organisation et chute, dans la série des mouvements réformateurs musulmans d’Afrique de l’Ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux États peuls réformateurs au XIXe siècle</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Califat de Sokoto</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ousmane Dan Fodio (1754-1817)</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad en 1804, pays haoussa</text><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Sokoto</text><text x=\"185\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Successeur : Mohammed Bello</text><text x=\"185\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Une trentaine d’émirats</text><text x=\"185\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conquis par les Britanniques en 1903</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire du Macina (Dina)</text><text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sékou Amadou (vers 1776-1845)</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad en 1818, delta du Niger</text><text x=\"535\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitale : Hamdallaye</text><text x=\"535\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand conseil de 40 lettrés</text><text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pasteurs sédentarisés, pâturages réglés</text><text x=\"535\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Conquis par El Hadji Omar en 1862</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un même mouvement</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bundu (vers 1690), Fouta-Djalon (1725), Fouta Toro (1776), Sokoto (1804), Macina (1818)</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lettrés peuls qui réforment l’islam et renversent des chefs jugés injustes</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ces États forment le cadre où apparaît El Hadji Omar Tall</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Sokoto : jihad d’Ousmane Dan Fodio en 1804, une trentaine d’émirats, conquête britannique en 1903."
+        },
+        {
+          "num": 2,
+          "label": "Macina : Dina de Sékou Amadou fondée en 1818, capitale Hamdallaye, conquise par El Hadji Omar en 1862."
+        },
+        {
+          "num": 3,
+          "label": "Un même mouvement de lettrés peuls : Bundu, Fouta-Djalon, Fouta Toro, Sokoto, Macina."
+        }
+      ]
+    }
+  ]
+}

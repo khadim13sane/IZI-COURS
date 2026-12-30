@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-21-revolution-francaise-1789",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 21,
+  "titre_chapitre": "La Révolution française de 1789 et ses conséquences",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes de la Révolution de 1789.",
+    "Retenir les grandes journées : 14 juillet, 4 août, 26 août.",
+    "Mesurer la portée de la Déclaration des droits de l’homme et du citoyen.",
+    "Décrire les conséquences en Europe et dans les colonies."
+  ],
+  "prerequis": [
+    "La monarchie absolue et les trois ordres.",
+    "Les Lumières (chapitre 20).",
+    "La Révolution américaine : chapitre 22 en parallèle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien d’ordres comptait la société française avant 1789 ?",
+      "options": [
+        "Trois",
+        "Deux",
+        "Cinq",
+        "Dix"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clergé, noblesse et tiers état."
+    },
+    {
+      "question": "Quelle forteresse est prise le 14 juillet 1789 ?",
+      "options": [
+        "La Bastille",
+        "Le Louvre",
+        "Gorée",
+        "Versailles"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Bastille, prison royale à Paris."
+    },
+    {
+      "question": "Quelle est la devise de la France ?",
+      "options": [
+        "Liberté, Égalité, Fraternité",
+        "Dieu et mon droit",
+        "Travail, Famille, Patrie",
+        "Un peuple, un but, une foi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liberté, Égalité, Fraternité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les causes de 1789",
+      "introduction": [
+        "En 1789, le royaume de France est en crise. La Révolution éclate quand un roi faible, un État endetté et un peuple affamé se rencontrent avec des idées nouvelles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une société inégale",
+          "contenu": [
+            "La société française est divisée en trois **ordres**. Le **clergé** (environ 130 000 personnes) et la **noblesse** (environ 350 000) forment les deux premiers ordres : ils ont des **privilèges** (exemption de la plupart des impôts, droits sur les paysans, accès aux emplois). Le **tiers état** regroupe tous les autres, soit **98 % de la population** : paysans, artisans, ouvriers, mais aussi bourgeois riches (négociants, banquiers, avocats). Il paie presque tous les impôts (taille, gabelle, dîme) et ne dispose d’aucun pouvoir politique.",
+            "Ce système est de plus en plus contesté. Les bourgeois, souvent plus riches et plus instruits que beaucoup de nobles, veulent compter. Les paysans supportent les droits seigneuriaux. Le roi **Louis XVI**, qui règne depuis 1774, est un monarque absolu de droit divin, mais il hésite et se laisse influencer par la Cour."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La crise financière et les idées nouvelles",
+          "contenu": [
+            "Les dépenses de l’État (Cour, guerres, aide aux insurgés américains) ont creusé une **dette énorme**. Les ministres (Turgot, Necker, Calonne) proposent de taxer les privilégiés, qui refusent. Les mauvaises récoltes de 1788 font monter le prix du pain, et la **famine** menace les villes et les campagnes. Le roi, à court d’argent, convoque les **États généraux**, qui ne s’étaient pas réunis depuis 1614.",
+            "En même temps, les **Lumières** ont diffusé des idées de liberté, d’égalité et de souveraineté du peuple. La **Révolution américaine** de 1776 montre qu’un peuple peut se donner une constitution. Les cahiers de doléances, rédigés dans chaque paroisse, expriment les plaintes de la population. Des communautés lointaines, comme les habitants de **Saint-Louis du Sénégal** en 1789, rédigent aussi un cahier pour réclamer la liberté du commerce."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que le peuple est seul à faire la Révolution : des bourgeois, des nobles libéraux et des membres du clergé y participent. Ne confondez pas la prise de la Bastille (14 juillet 1789) et la Déclaration des droits (26 août 1789). Enfin, ne réduisez pas la Révolution à une seule cause : crise financière, famine, inégalités et idées nouvelles se combinent.",
+          "tableau": {
+            "titre": "Les trois ordres en 1789",
+            "headers": [
+              "Ordre",
+              "Part de la population",
+              "Privilèges",
+              "Impôts"
+            ],
+            "rows": [
+              [
+                "Clergé",
+                "Moins de 1 %",
+                "Oui, grandes terres, dîme",
+                "Presque exempté"
+              ],
+              [
+                "Noblesse",
+                "Environ 1 %",
+                "Oui, droits seigneuriaux, charges",
+                "Presque exemptée"
+              ],
+              [
+                "Tiers état",
+                "98 %",
+                "Aucun",
+                "Paie presque tous les impôts"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-21-frise"
+      ]
+    },
+    {
+      "titre": "L’année décisive de 1789 et la République",
+      "introduction": [
+        "En quelques mois, la monarchie absolue s’effondre. Les grandes dates de 1789 sont à connaître précisément."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les grandes journées de 1789",
+          "contenu": [
+            "Le **5 mai 1789**, les États généraux s’ouvrent à Versailles. Les députés du tiers état exigent un vote par tête et non par ordre. Le **17 juin**, ils se proclament **Assemblée nationale**. Le **20 juin**, empêchés d’entrer dans leur salle, ils jurent, au **Jeu de paume**, de ne pas se séparer avant d’avoir donné une constitution à la France. Le **14 juillet**, le peuple de Paris, craignant un coup de force du roi, prend la **Bastille**, forteresse royale, symbole de l’arbitraire. Cette date devient la fête nationale.",
+            "Dans les campagnes, la « **Grande Peur** » pousse les paysans à attaquer des châteaux. Dans la nuit du **4 août**, l’Assemblée **abolit les privilèges** et les droits féodaux. Le **26 août**, elle adopte la **Déclaration des droits de l’homme et du citoyen**. Le 5-6 octobre, des Parisiennes marchent sur Versailles et ramènent le roi à Paris."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La Déclaration des droits et la République",
+          "contenu": [
+            "La **Déclaration** proclame des droits « naturels et imprescriptibles » : liberté, propriété, sûreté, résistance à l’oppression. Son article premier affirme : « Les hommes naissent et demeurent libres et égaux en droits. Les distinctions sociales ne peuvent être fondées que sur l’utilité commune. » Elle affirme aussi que la **souveraineté** appartient à la nation et que la loi doit être la même pour tous. Elle inspire ensuite de nombreuses constitutions dans le monde, dont la Déclaration universelle des droits de l’homme (1948).",
+            "Le roi tente de fuir en juin 1791 (arrestation à Varennes) et perd la confiance du peuple. Le **10 août 1792**, les Parisiens prennent les Tuileries et la monarchie est renversée. La **Ire République** est proclamée le **22 septembre 1792**. Louis XVI est jugé et guillotiné le **21 janvier 1793**. Suivent la guerre contre l’Europe, la **Terreur** (1793-1794) puis l’arrivée au pouvoir de **Napoléon Bonaparte** en 1799."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un intervalle",
+              "enonce": "Combien de jours séparent le 14 juillet du 4 août 1789 ?",
+              "etapes": [
+                "Du 14 au 31 juillet : $31 - 14 = 17$ jours.",
+                "Puis 4 jours en août : $17 + 4 = 21$."
+              ],
+              "conclusion": "Vingt et un jours seulement séparent la prise de la Bastille de l’abolition des privilèges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Conséquences en Europe et dans les colonies",
+      "introduction": [
+        "La Révolution française ne reste pas dans les frontières de la France : elle bouleverse l’Europe et touche les colonies."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un modèle pour l’Europe",
+          "contenu": [
+            "Les principes de **liberté**, d’**égalité** et de **souveraineté nationale** se diffusent en Europe, par les livres, les journaux et les armées révolutionnaires. À partir de 1792, la France est en guerre contre les monarchies voisines. Les armées françaises, puis celles de **Napoléon**, répandent le **Code civil** (1804), qui garantit l’égalité devant la loi et la propriété. Dans plusieurs pays (Pays-Bas, Italie, Allemagne, Espagne), les peuples s’inspirent de ces idées pour réclamer des constitutions, tout en s’opposant parfois à l’occupation française.",
+            "Les idées révolutionnaires nourrissent les mouvements nationaux et libéraux du XIXe siècle, comme les révolutions de 1830 et de 1848. La Révolution reste aujourd’hui une référence pour les droits de l’homme et la démocratie, même si ses excès, comme la Terreur, sont critiqués."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les colonies et l’esclavage",
+          "contenu": [
+            "Dans les colonies, les principes d’égalité provoquent des attentes et des conflits. À **Saint-Domingue**, les esclaves se soulèvent en 1791 et invoquent la Déclaration. La Convention **abolit l’esclavage** le **4 février 1794**, mais Napoléon le rétablit en 1802. Les habitants des comptoirs du Sénégal, **Saint-Louis** et **Gorée**, rédigent un cahier de doléances en 1789 et obtiennent des assemblées locales. Cependant, la traite et l’esclavage restent en vigueur au Sénégal jusqu’en **1848**.",
+            "La Révolution a donc des effets contradictoires : elle proclame l’égalité des hommes, mais elle ne l’applique pas immédiatement à tous. Elle laisse néanmoins un héritage durable : ce sont les principes de 1789 que les abolitionnistes, puis les peuples colonisés, invoqueront plus tard pour exiger leurs droits et, finalement, leur indépendance."
+          ],
+          "methode": {
+            "titre": "Commenter un article de la Déclaration de 1789",
+            "etapes": [
+              "Citer l’article entre guillemets et le situer (date, auteur).",
+              "Expliquer les mots-clés (liberté, égalité, souveraineté).",
+              "Replacer dans le contexte : privilèges, absolutisme, Lumières.",
+              "Montrer la portée : exemples d’applications et de limites."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates à retenir",
+      "enonce": "Associez : prise de la Bastille ; abolition des privilèges ; Déclaration des droits ; proclamation de la République.",
+      "corrige_etapes": [
+        "Prise de la Bastille : 14 juillet 1789 ; abolition des privilèges : nuit du 4 août 1789.",
+        "Déclaration des droits de l’homme et du citoyen : 26 août 1789.",
+        "Proclamation de la Ire République : 22 septembre 1792, après la chute de la monarchie le 10 août."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : privilège, tiers état, souveraineté, Assemblée nationale.",
+      "corrige_etapes": [
+        "Un privilège est un avantage réservé à certains, comme l’exemption d’impôt de la noblesse.",
+        "Le tiers état regroupe 98 % des Français, qui paient presque tous les impôts.",
+        "La souveraineté est le pouvoir suprême ; l’Assemblée nationale est proclamée par les députés du tiers état le 17 juin 1789."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul d’un intervalle",
+      "enonce": "Combien de jours séparent le 14 juillet du 26 août 1789 ?",
+      "corrige_etapes": [
+        "Du 14 au 31 juillet : $31 - 14 = 17$ jours.",
+        "Puis 26 jours en août : $17 + 26 = 43$.",
+        "Quarante-trois jours séparent la prise de la Bastille de la Déclaration des droits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la Révolution",
+      "enonce": "Expliquez trois causes de la Révolution de 1789.",
+      "corrige_etapes": [
+        "Une crise financière causée par une dette énorme, car les privilégiés refusent de payer des impôts.",
+        "Une famine liée aux mauvaises récoltes de 1788, qui fait monter le prix du pain.",
+        "Des inégalités entre les trois ordres et les idées des Lumières qui contestent l’absolutisme."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La portée de la Déclaration",
+      "enonce": "Pourquoi la Déclaration de 1789 est-elle importante pour le monde ?",
+      "corrige_etapes": [
+        "Elle proclame des droits universels : liberté, égalité devant la loi, souveraineté de la nation.",
+        "Elle inspire ensuite de nombreuses constitutions et la Déclaration universelle des droits de l’homme de 1948.",
+        "Elle est invoquée par les esclaves de Saint-Domingue et les abolitionnistes, mais son application complète a demandé de longs combats."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "1789, année décisive",
+      "enonce": "Sujet : montrez comment l’année 1789 met fin à l’Ancien Régime en France.",
+      "corrige_etapes": [
+        "Introduction : en 1789, une monarchie absolue, une dette énorme et une famine ouvrent une crise.",
+        "Première partie : causes (trois ordres, privilèges, dette, Lumières) et événements (5 mai, Jeu de paume, 14 juillet).",
+        "Deuxième partie : 4 août (fin des privilèges), 26 août (Déclaration des droits), puis monarchie abolie en 1792 et esclavage aboli en 1794.",
+        "Conclusion : la Révolution diffuse la liberté et l’égalité en Europe et dans les colonies, y compris à Saint-Louis du Sénégal, mais l’égalité reste à conquérir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année éclate la Révolution française ?",
+      "options": [
+        "1789",
+        "1776",
+        "1848",
+        "1914"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1789."
+    },
+    {
+      "question": "Quel roi règne en 1789 ?",
+      "options": [
+        "Louis XVI",
+        "Louis XIV",
+        "Napoléon",
+        "Henri IV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Louis XVI."
+    },
+    {
+      "question": "Quel pourcentage de la population représente le tiers état ?",
+      "options": [
+        "98 %",
+        "50 %",
+        "10 %",
+        "2 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 98 %."
+    },
+    {
+      "question": "Quelle prison royale est prise le 14 juillet 1789 ?",
+      "options": [
+        "La Bastille",
+        "Gorée",
+        "Versailles",
+        "La Conciergerie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Bastille."
+    },
+    {
+      "question": "Que supprime la nuit du 4 août ?",
+      "options": [
+        "Les privilèges",
+        "La monarchie",
+        "L’impôt",
+        "Le roi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les privilèges féodaux."
+    },
+    {
+      "question": "Quelle date adopte la Déclaration des droits ?",
+      "options": [
+        "26 août 1789",
+        "14 juillet 1789",
+        "4 août 1789",
+        "22 septembre 1792"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 26 août 1789."
+    },
+    {
+      "question": "Quand la Ire République est-elle proclamée ?",
+      "options": [
+        "22 septembre 1792",
+        "14 juillet 1789",
+        "1804",
+        "1848"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 22 septembre 1792."
+    },
+    {
+      "question": "Quand la Convention abolit-elle l’esclavage ?",
+      "options": [
+        "4 février 1794",
+        "27 avril 1848",
+        "1804",
+        "1789"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1794, rétablie par Napoléon en 1802."
+    },
+    {
+      "question": "Que contient l’article premier de la Déclaration ?",
+      "options": [
+        "Les hommes naissent libres et égaux en droits",
+        "Le roi est maître",
+        "La noblesse est héréditaire",
+        "La censure est permise"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liberté et égalité en droits."
+    },
+    {
+      "question": "Quel serment prête-t-on le 20 juin 1789 ?",
+      "options": [
+        "Le serment du Jeu de paume",
+        "Le serment de Strasbourg",
+        "Le serment de Gorée",
+        "Le serment de Versailles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ne pas se séparer avant la Constitution."
+    },
+    {
+      "question": "Quelle ville sénégalaise rédige un cahier de doléances en 1789 ?",
+      "options": [
+        "Saint-Louis",
+        "Thiès",
+        "Kaolack",
+        "Touba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Louis."
+    }
+  ],
+  "fiche_memo": [
+    "Causes : dette, famine, privilèges, Lumières ; tiers état = 98 %.",
+    "1789 : 5 mai États généraux ; 20 juin Jeu de paume ; 14 juillet Bastille ; 4 août privilèges ; 26 août Déclaration.",
+    "Article 1 : « Les hommes naissent et demeurent libres et égaux en droits ».",
+    "1792 : fin de la monarchie, Ire République ; 1793 : Louis XVI guillotiné.",
+    "1794 : abolition de l’esclavage ; rétabli en 1802 ; définitif en 1848.",
+    "Diffusion en Europe (Code civil, guerres) et dans les colonies (Saint-Domingue, Saint-Louis)."
+  ],
+  "lexique": [
+    {
+      "terme": "Ancien Régime",
+      "definition": "Organisation de la France avant 1789 : monarchie absolue et trois ordres."
+    },
+    {
+      "terme": "Tiers état",
+      "definition": "Troisième ordre, qui regroupe 98 % des Français."
+    },
+    {
+      "terme": "Privilège",
+      "definition": "Avantage réservé à un groupe, comme l’exemption d’impôt."
+    },
+    {
+      "terme": "États généraux",
+      "definition": "Assemblée des représentants des trois ordres, convoquée en 1789."
+    },
+    {
+      "terme": "Déclaration des droits de l’homme",
+      "definition": "Texte du 26 août 1789 proclamant liberté et égalité."
+    },
+    {
+      "terme": "Souveraineté nationale",
+      "definition": "Idée que le pouvoir appartient à la nation."
+    },
+    {
+      "terme": "Terreur",
+      "definition": "Période de répression violente de 1793-1794."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il le 14 juillet 1789 ?",
+      "back": "Prise de la Bastille."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il le 4 août 1789 ?",
+      "back": "Abolition des privilèges."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il le 26 août 1789 ?",
+      "back": "Déclaration des droits de l’homme et du citoyen."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Part du tiers état ?",
+      "back": "98 % de la population."
+    },
+    {
+      "tag": "Date",
+      "front": "Fin de la monarchie ?",
+      "back": "1792, Ire République le 22 septembre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment commenter un article ?",
+      "back": "Citer, expliquer, contexte, portée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Expliquer les causes de la Révolution française, retenir les grandes journées de 1789, comprendre la portée de la Déclaration des droits de l’homme et du citoyen et mesurer les conséquences en Europe et dans les colonies, dont le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-hist-21-frise",
+      "titre": "La Révolution française en 1789",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Révolution française en 1789 et après : États généraux, Assemblée nationale, prise de la Bastille, nuit du 4 août, Déclaration des droits, fin de la monarchie en 1792, abolition de l’esclavage en 1794\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De 1789 à la République</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"145\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"235\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"330\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"425\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"520\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"615\" cy=\"95\" r=\"7\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">5 mai 1789</text><text x=\"60\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États généraux</text>\n  <text x=\"145\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">20 juin</text><text x=\"145\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Serment du</text><text x=\"145\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jeu de paume</text>\n  <text x=\"235\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">14 juillet</text><text x=\"235\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de la</text><text x=\"235\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bastille</text>\n  <text x=\"330\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">4 août</text><text x=\"330\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abolition des</text><text x=\"330\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">privilèges</text>\n  <text x=\"425\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">26 août</text><text x=\"425\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Déclaration des</text><text x=\"425\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">droits de l’homme</text>\n  <text x=\"520\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1792</text><text x=\"520\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fin de la monarchie,</text><text x=\"520\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ire République</text>\n  <text x=\"615\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1794</text><text x=\"615\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abolition de</text><text x=\"615\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’esclavage</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes</text><text x=\"185\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Crise financière et famine</text><text x=\"185\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inégalités entre les trois ordres</text><text x=\"185\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Idées des Lumières</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Exemple américain (1776)</text><text x=\"185\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tiers État : 98 % de la population</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Conséquences</text><text x=\"535\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liberté, égalité, souveraineté nationale</text><text x=\"535\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Guerres révolutionnaires en Europe</text><text x=\"535\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Modèle pour d’autres peuples</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haïti, cahier de Saint-Louis du Sénégal</text><text x=\"535\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Portée universelle de la Déclaration</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Article premier : « Les hommes naissent et demeurent libres et égaux en droits »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Causes : crise financière, famine, inégalités des trois ordres, idées des Lumières."
+        },
+        {
+          "num": 2,
+          "label": "Dates clés : 5 mai (États généraux), 14 juillet (Bastille), 4 août (privilèges), 26 août (Déclaration)."
+        },
+        {
+          "num": 3,
+          "label": "Conséquences : monarchie abolie en 1792, esclavage aboli en 1794, principes diffusés en Europe et dans les colonies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "id": "4eme-hist-24-commentaire-texte-historique",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 24,
+  "titre_chapitre": "Le commentaire de texte historique",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Présenter un texte historique (nature, auteur, date, contexte).",
+    "Dégager les idées principales et construire un plan.",
+    "Citer et expliquer en mobilisant ses connaissances.",
+    "Rédiger une introduction et une conclusion."
+  ],
+  "prerequis": [
+    "Le commentaire de documents (chapitre 18).",
+    "La Révolution française (chapitre 21) et les Lumières (chapitre 20).",
+    "La traite négrière (chapitres 4 à 8)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que faut-il faire d’abord devant un texte ?",
+      "options": [
+        "Le présenter et le situer",
+        "Le recopier",
+        "Le critiquer sans le lire",
+        "Passer à la conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "On commence par présenter nature, auteur, date et contexte."
+    },
+    {
+      "question": "Comment signale-t-on une citation ?",
+      "options": [
+        "Entre guillemets",
+        "En majuscules",
+        "En l’effaçant",
+        "Par un dessin"
+      ],
+      "correctIndex": 0,
+      "explanation": "On cite entre guillemets, avec la ligne ou l’article."
+    },
+    {
+      "question": "Que contient une conclusion ?",
+      "options": [
+        "Un bilan et une ouverture",
+        "Un nouveau texte",
+        "Une liste de dates",
+        "Rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bilan, portée du document et ouverture."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Comprendre le texte",
+      "introduction": [
+        "Un commentaire de texte historique consiste à lire un document écrit avec attention, à en expliquer le sens et à en montrer l’intérêt, en s’appuyant sur ses connaissances. Ce n’est ni un résumé ni une paraphrase."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Présenter et lire le document",
+          "contenu": [
+            "La première étape est de **présenter** le texte : sa **nature** (loi, lettre, discours, article, récit de voyage), son **auteur** et sa position (partisan, adversaire, témoin), sa **date** et son **destinataire**. Ces informations viennent du titre et de la source en bas de page. Ensuite, on **lit deux fois** : la première pour comprendre le sens général, la seconde en soulignant les mots-clés, les idées fortes et les mots difficiles qu’on cherche dans un lexique.",
+            "Il faut aussi replacer le texte dans son **contexte** : que se passe-t-il à cette date en France, au Sénégal ou en Europe ? Un texte de 1789 se comprend en lien avec la crise de l’Ancien Régime, un texte du XVIIe siècle sur l’esclavage avec la traite atlantique. Sans contexte, on risque de faire un contresens."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Dégager les idées et choisir un plan",
+          "contenu": [
+            "Pour construire le commentaire, on repère **deux ou trois idées principales** dans le texte. Chacune devient une **partie** du plan, avec un titre sous forme de phrase. Il faut éviter de suivre le texte ligne par ligne : on **regroupe** les idées par thèmes. Par exemple, pour l’article premier de la Déclaration de 1789, on peut avoir : **I. L’affirmation de la liberté et de l’égalité** ; **II. Une limite : l’utilité commune**.",
+            "Chaque partie contient trois éléments : l’**idée**, une **citation courte** entre guillemets et une **explication** appuyée sur les connaissances. Ce triptyque, souvent noté *idée, citation, explication*, rend le commentaire clair et vérifiable."
+          ],
+          "attention": "Méthode et pièges fréquents : ne récitez pas le cours sans lien avec le texte, et ne réécrivez pas le texte avec d’autres mots. Une citation doit être courte, exacte et entre guillemets. Enfin, rappelez-vous qu’un texte est le point de vue de son auteur : un partisan de l’esclavage ou un abolitionniste ne disent pas la même chose du même fait.",
+          "tableau": {
+            "titre": "Les étapes du commentaire",
+            "headers": [
+              "Étape",
+              "Contenu",
+              "Erreur à éviter"
+            ],
+            "rows": [
+              [
+                "Introduction",
+                "Nature, auteur, date, contexte, problème, plan",
+                "Oublier la date ou le contexte"
+              ],
+              [
+                "Développement",
+                "Idée, citation, explication, connaissances",
+                "Paraphraser le texte ligne par ligne"
+              ],
+              [
+                "Discussion",
+                "Portée et limites du document",
+                "Prendre le texte pour la vérité absolue"
+              ],
+              [
+                "Conclusion",
+                "Bilan et ouverture",
+                "Répéter l’introduction"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-24-plan"
+      ]
+    },
+    {
+      "titre": "Appliquer la méthode à des extraits",
+      "introduction": [
+        "Trois extraits authentiques, étudiés cette année, permettent de s’entraîner : un texte des Lumières, une Déclaration de la Révolution et un article sur l’esclavage."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Montesquieu et la séparation des pouvoirs",
+          "contenu": [
+            "Dans *De l’esprit des lois* (**1748**), **Montesquieu** écrit : « Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » **Présentation** : philosophe français des Lumières, il écrit au temps de la monarchie absolue de Louis XV. **Idée principale** : le pouvoir doit être limité par d’autres pouvoirs. **Explication** : il défend la séparation des pouvoirs législatif, exécutif et judiciaire, qui inspire la Constitution américaine de 1787 et la Révolution française de 1789.",
+            "**Portée** : cette idée est la base des régimes démocratiques modernes, dont celui du Sénégal. **Limite** : le texte ne dit rien de l’égalité de tous ; Montesquieu, comme d’autres philosophes, accepte des inégalités sociales et critique l’esclavage sans demander son abolition immédiate."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La Déclaration de 1789 et le Code noir",
+          "contenu": [
+            "L’article premier de la **Déclaration des droits de l’homme et du citoyen** (**26 août 1789**) affirme : « Les hommes naissent et demeurent libres et égaux en droits. » **Idée principale** : tous les hommes ont les mêmes droits dès la naissance. **Explication** : le texte supprime les privilèges de la noblesse et du clergé de l’Ancien Régime. **Limite** : en 1789, l’esclavage existe encore, y compris dans les comptoirs de **Saint-Louis** et de **Gorée** ; l’égalité proclamée ne s’applique donc pas à tous.",
+            "Le **Code noir**, édit de **Louis XIV** de **1685**, organise au contraire l’esclavage dans les colonies françaises. Son article 44 déclare que les esclaves sont « meubles » : ils sont traités comme des biens. **Idée** : un texte légal qui nie l’humanité des esclaves. **Portée** : il montre que le droit peut servir à justifier l’injustice, d’où l’importance de l’abolition de 1794 puis de 1848. Comparer ces deux textes est un bon sujet de réflexion : l’un proclame l’égalité, l’autre la nie, à un siècle d’intervalle."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écart entre deux textes",
+              "enonce": "Combien d’années séparent le Code noir (1685) de la Déclaration des droits (1789) ?",
+              "etapes": [
+                "$1789 - 1685 = 104$."
+              ],
+              "conclusion": "Cent quatre ans séparent un texte qui organise l’esclavage d’un texte qui proclame l’égalité des droits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Rédiger le commentaire",
+      "introduction": [
+        "Une fois le plan établi, il faut rédiger : une introduction, un développement en parties et une conclusion, dans un français clair."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Introduction et conclusion",
+          "contenu": [
+            "L’**introduction** comprend cinq éléments : une **accroche** ou le contexte général, la **présentation** du document (nature, auteur, date), son **sujet**, la **problématique** (une question que pose le texte) et l’**annonce du plan**. Par exemple : « Le 26 août 1789, l’Assemblée nationale adopte la Déclaration des droits de l’homme et du citoyen. Comment ce texte rompt-il avec l’Ancien Régime ? Nous verrons d’abord l’affirmation de l’égalité, puis ses limites. »",
+            "La **conclusion** répond à la problématique par un **bilan** de quelques phrases, puis donne la **portée** du texte et propose une **ouverture** vers un autre fait (par exemple, vers l’abolition de l’esclavage). Elle ne répète pas l’introduction et n’apporte pas d’idée entièrement nouvelle."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le développement et la langue",
+          "contenu": [
+            "Chaque partie est un paragraphe organisé : une phrase d’annonce, une **citation** courte, une **explication** appuyée sur le cours (dates, personnages, notions) et une phrase de transition. On utilise des **connecteurs** logiques (d’abord, ensuite, en effet, cependant, ainsi). On écrit au présent de narration pour parler du texte (« l’auteur affirme ») et au passé pour les faits historiques.",
+            "Avant de rendre la copie, on **relit** : orthographe, ponctuation, dates exactes, citations entre guillemets. Un bon commentaire est **clair**, **précis** et **personnel**. Il montre que l’on a compris le texte, qu’on sait le situer et qu’on peut en discuter la valeur et les limites."
+          ],
+          "methode": {
+            "titre": "Commenter un texte historique en cinq gestes",
+            "etapes": [
+              "Présenter : nature, auteur, date, contexte.",
+              "Lire et souligner les mots-clés et les idées.",
+              "Construire un plan en deux ou trois idées.",
+              "Rédiger : idée, citation, explication, connaissance.",
+              "Conclure : bilan, portée, ouverture."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Présenter un document",
+      "enonce": "Présentez en trois phrases l’article premier de la Déclaration des droits de l’homme et du citoyen.",
+      "corrige_etapes": [
+        "Nature : article d’une déclaration de principes adoptée par l’Assemblée nationale constituante.",
+        "Date : 26 août 1789, en pleine Révolution française, après la fin des privilèges le 4 août.",
+        "Contenu : « Les hommes naissent et demeurent libres et égaux en droits. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : citation, problématique, contexte, portée.",
+      "corrige_etapes": [
+        "Une citation est un passage exact du texte, placé entre guillemets.",
+        "La problématique est la question centrale posée par le texte.",
+        "Le contexte désigne la situation historique de l’époque ; la portée est l’importance du texte pour la suite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Écart entre deux textes",
+      "enonce": "Combien d’années séparent le Code noir (1685) de la Déclaration de 1789 ?",
+      "corrige_etapes": [
+        "On soustrait : $1789 - 1685 = 104$ ans.",
+        "Cent quatre ans séparent les deux textes.",
+        "Le premier organise l’esclavage et le second proclame l’égalité des droits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Construire un plan",
+      "enonce": "Proposez un plan en deux parties pour commenter la phrase de Montesquieu : « le pouvoir arrête le pouvoir ».",
+      "corrige_etapes": [
+        "I. Le principe : le pouvoir doit être limité pour éviter l’abus, avec la citation à l’appui.",
+        "II. La solution : la séparation des pouvoirs législatif, exécutif et judiciaire, reprise en 1787 et en 1789.",
+        "On peut ajouter en discussion les limites : Montesquieu ne défend pas l’égalité de tous."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Critiquer une source",
+      "enonce": "Pourquoi faut-il se méfier du point de vue de l’auteur d’un texte historique ?",
+      "corrige_etapes": [
+        "Un auteur défend souvent ses intérêts ou ses idées, comme un propriétaire d’esclaves ou un abolitionniste.",
+        "Le texte est écrit à une date et pour un destinataire précis, qui orientent le message.",
+        "Il faut donc comparer avec d’autres sources et avec ses connaissances avant de conclure."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de l’article premier de la Déclaration",
+      "enonce": "Sujet : commentez l’article premier de la Déclaration de 1789 : « Les hommes naissent et demeurent libres et égaux en droits. »",
+      "corrige_etapes": [
+        "Introduction : présenter le texte (26 août 1789, Assemblée nationale), son contexte (fin de l’Ancien Régime) et poser la question : en quoi rompt-il avec le passé ?",
+        "I. L’affirmation de la liberté et de l’égalité : citation, explication, suppression des privilèges du 4 août.",
+        "II. Une portée limitée : l’esclavage existe encore, y compris à Saint-Louis et à Gorée, jusqu’en 1848 ; les femmes n’ont pas le droit de vote.",
+        "Conclusion : bilan (principe fondateur), portée universelle (Déclaration de 1948), ouverture vers l’abolition de l’esclavage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que faut-il indiquer d’abord dans un commentaire ?",
+      "options": [
+        "La nature, l’auteur et la date",
+        "La conclusion",
+        "Le plan de quelqu’un d’autre",
+        "Une anecdote"
+      ],
+      "correctIndex": 0,
+      "explanation": "On présente le document."
+    },
+    {
+      "question": "Comment cite-t-on un passage ?",
+      "options": [
+        "Entre guillemets",
+        "En le déformant",
+        "Sans source",
+        "En majuscules"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre guillemets, avec exactitude."
+    },
+    {
+      "question": "Qu’est-ce qu’une problématique ?",
+      "options": [
+        "La question centrale du texte",
+        "Une date",
+        "Un résumé",
+        "Une conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "La question à laquelle le commentaire répond."
+    },
+    {
+      "question": "Combien d’idées principales structure-t-on généralement ?",
+      "options": [
+        "Deux ou trois",
+        "Une seule",
+        "Dix",
+        "Aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux ou trois parties."
+    },
+    {
+      "question": "Que fait-on dans la conclusion ?",
+      "options": [
+        "Un bilan et une ouverture",
+        "On recopie l’introduction",
+        "On change de sujet",
+        "On ajoute des dates inutiles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bilan, portée, ouverture."
+    },
+    {
+      "question": "Qui écrit « le pouvoir arrête le pouvoir » ?",
+      "options": [
+        "Montesquieu",
+        "Voltaire",
+        "Rousseau",
+        "Faidherbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Montesquieu, en 1748."
+    },
+    {
+      "question": "En quelle année est publié le Code noir ?",
+      "options": [
+        "1685",
+        "1789",
+        "1848",
+        "1794"
+      ],
+      "correctIndex": 0,
+      "explanation": "Édit de Louis XIV de 1685."
+    },
+    {
+      "question": "Quelle date adopte la Déclaration des droits ?",
+      "options": [
+        "26 août 1789",
+        "14 juillet 1789",
+        "1685",
+        "1848"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 26 août 1789."
+    },
+    {
+      "question": "Quelle erreur faut-il éviter dans un commentaire ?",
+      "options": [
+        "Paraphraser ligne par ligne",
+        "Citer un extrait",
+        "Donner le contexte",
+        "Conclure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut expliquer, non refaire le texte."
+    },
+    {
+      "question": "Pourquoi faut-il replacer un texte dans son contexte ?",
+      "options": [
+        "Pour éviter les contresens",
+        "Pour allonger la copie",
+        "Pour changer de sujet",
+        "Pour oublier l’auteur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le contexte éclaire le sens."
+    },
+    {
+      "question": "Dans quelle ville du Sénégal l’esclavage existe-t-il encore en 1789 ?",
+      "options": [
+        "Saint-Louis",
+        "Touba",
+        "Kaolack",
+        "Thiès"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Saint-Louis et à Gorée, jusqu’en 1848."
+    }
+  ],
+  "fiche_memo": [
+    "Présenter : nature, auteur, date, contexte, problématique.",
+    "Construire deux ou trois parties : idée, citation courte, explication, connaissances.",
+    "Ne pas paraphraser ni réciter le cours hors sujet.",
+    "Montesquieu 1748 : le pouvoir arrête le pouvoir.",
+    "Déclaration 26 août 1789 : liberté et égalité en droits ; Code noir 1685 : esclaves « meubles ».",
+    "Conclure : bilan, portée, ouverture."
+  ],
+  "lexique": [
+    {
+      "terme": "Commentaire",
+      "definition": "Explication argumentée du sens et de la portée d’un texte."
+    },
+    {
+      "terme": "Citation",
+      "definition": "Passage exact d’un texte placé entre guillemets."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question centrale à laquelle répond le commentaire."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Reformulation du texte sans analyse ni connaissance."
+    },
+    {
+      "terme": "Contexte",
+      "definition": "Situation historique de l’époque où le texte est écrit."
+    },
+    {
+      "terme": "Portée",
+      "definition": "Importance et influence d’un texte sur la suite de l’histoire."
+    },
+    {
+      "terme": "Code noir",
+      "definition": "Édit de 1685 qui organise l’esclavage dans les colonies françaises."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quelles sont les étapes du commentaire ?",
+      "back": "Introduction, thèmes en développement, conclusion."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que contient une introduction ?",
+      "back": "Nature, auteur, date, contexte, problématique, plan."
+    },
+    {
+      "tag": "Citation",
+      "front": "Qui écrit « le pouvoir arrête le pouvoir » ?",
+      "back": "Montesquieu, en 1748."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand la Déclaration est-elle adoptée ?",
+      "back": "26 août 1789."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand le Code noir est-il publié ?",
+      "back": "1685, sous Louis XIV."
+    },
+    {
+      "tag": "Piège",
+      "front": "Que faut-il éviter ?",
+      "back": "La paraphrase ligne par ligne."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Maîtriser la méthode du commentaire de texte historique : présenter le document, dégager ses idées, les expliquer avec ses connaissances, discuter sa portée, puis conclure, en s’appuyant sur des extraits authentiques étudiés dans l’année.",
+  "schemas": [
+    {
+      "id": "4e-hist-24-plan",
+      "titre": "Le plan du commentaire de texte historique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Plan de commentaire de texte historique en quatre temps : présenter le document, expliquer le contenu, discuter la portée, conclure\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commentaire de texte historique en quatre temps</text>\n  <rect x=\"20\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Introduction</text><text x=\"100\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nature, auteur,</text><text x=\"100\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">date, contexte</text><text x=\"100\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Problème posé</text><text x=\"100\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Annonce du plan</text>\n  <rect x=\"200\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"280\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Thème 1</text><text x=\"280\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Idée principale</text><text x=\"280\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Citation courte</text><text x=\"280\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explication</text><text x=\"280\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Connaissances</text>\n  <rect x=\"380\" y=\"45\" width=\"160\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Thème 2</text><text x=\"460\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Seconde idée</text><text x=\"460\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Citation courte</text><text x=\"460\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Explication</text><text x=\"460\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Limites du texte</text>\n  <rect x=\"560\" y=\"45\" width=\"140\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Conclusion</text><text x=\"630\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bilan</text><text x=\"630\" y=\"111\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Portée</text><text x=\"630\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ouverture</text>\n  <text x=\"360\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exemple : article 1 de la Déclaration des droits de l’homme (1789)</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">« Les hommes naissent et demeurent libres et égaux en droits. »</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Toujours citer entre guillemets, expliquer avec ses mots, relier à un contexte</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Introduction : nature, auteur, date, contexte, problématique, plan."
+        },
+        {
+          "num": 2,
+          "label": "Développement en deux thèmes : idée, citation, explication, connaissances."
+        },
+        {
+          "num": 3,
+          "label": "Conclusion : bilan, portée, ouverture."
+        }
+      ]
+    }
+  ]
+}

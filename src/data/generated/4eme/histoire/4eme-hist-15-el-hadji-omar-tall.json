@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-15-el-hadji-omar-tall",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 15,
+  "titre_chapitre": "L’empire toucouleur d’El Hadji Omar Tall",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Retracer le parcours spirituel et intellectuel d’El Hadji Omar Tall.",
+    "Localiser son empire entre Dinguiraye, Ségou et Tombouctou.",
+    "Expliquer son affrontement avec Faidherbe à Médine en 1857.",
+    "Décrire la fin de l’empire et le rôle d’Ahmadou Tall."
+  ],
+  "prerequis": [
+    "Le Fouta Toro et la révolution de 1776 (chapitre 11).",
+    "Sokoto et le Macina (chapitre 14).",
+    "Situer Podor, Médine, Ségou et Tombouctou sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie le titre « El Hadji » ?",
+      "options": [
+        "Celui qui a fait le pèlerinage à La Mecque",
+        "Le chef des guerriers",
+        "Le marchand",
+        "Le roi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il désigne un musulman qui a accompli le hajj."
+    },
+    {
+      "question": "Quel gouverneur français est en poste au Sénégal en 1857 ?",
+      "options": [
+        "Faidherbe",
+        "Lat Dior",
+        "Napoléon",
+        "Gallieni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Louis Faidherbe, gouverneur de 1854 à 1861."
+    },
+    {
+      "question": "Quelle confrérie est présente au Sénégal ?",
+      "options": [
+        "La Tidjaniyya",
+        "La Chiffa",
+        "La Croix-Rouge",
+        "La Francmaçonnerie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Tidjaniyya, dont Omar Tall est le grand propagateur."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Formation et rayonnement spirituel",
+      "introduction": [
+        "Avant d’être un chef de guerre, El Hadji Omar est un savant. Sa formation et son voyage en Orient expliquent l’autorité religieuse qu’il exerce sur des milliers de disciples."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un lettré du Fouta Toro",
+          "contenu": [
+            "**Omar Seydou Tall** naît vers **1797** à **Halwar**, près de **Podor**, dans le **Fouta Toro**, au sein d’une famille de lettrés torodbe. Il étudie le Coran, le droit musulman et la théologie auprès de maîtres du Fouta puis de la Mauritanie. Très jeune, il montre un grand goût pour le savoir. Il est élevé dans une société encore marquée par la révolution de 1776 et l’exemple de l’Almamy Abdoul Kader Kane.",
+            "Vers **1820**, il quitte le Fouta pour un long **voyage de formation** à travers le Sahel et le Sahara. Cette traversée lui fait connaître de nombreuses écoles et sociétés musulmanes, et prépare le grand voyage vers La Mecque."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le pèlerinage et la Tidjaniyya",
+          "contenu": [
+            "Entre **1828** et **1838**, Omar Tall effectue le **pèlerinage à La Mecque** (*hajj*), d’où son titre d’**El Hadji**. Il étudie à Médine et au Caire. Il y est initié à la confrérie **Tidjaniyya**, fondée au Maghreb, et reçoit le titre de **khalife** (représentant) pour l’Afrique de l’Ouest. Au retour, il séjourne au Bornou puis dans le califat de **Sokoto**, où le sultan **Mohammed Bello** le reçoit et lui donne une de ses filles en mariage : il découvre ainsi un État musulman réformateur, ce qui lui donne un grand prestige. Il devient le principal propagateur de cette confrérie dans la région, qui prône une religion exigeante, accessible à tous et rigoureuse sur la prière et la morale.",
+            "Il écrit un traité important, le **Kitab al-Rimah** (« Le livre des lances »), qui expose la doctrine de la Tidjaniyya. Il s’installe dans le **Fouta-Djalon** puis à **Dinguiraye** (aujourd’hui en Guinée), vers 1849, où il fonde une communauté fortifiée. Il y rassemble des **disciples** (*talibés*), forge des armes à feu, fabrique de la poudre et prépare un jihad. Le Sénégal garde un fort lien avec la Tidjaniyya, aujourd’hui représentée par de grandes familles religieuses de Tivaouane et de Kaolack."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Halwar (Sénégal, lieu de naissance) et Dinguiraye (Guinée, base de départ). Ne dites pas que le jihad commence dès le retour du pèlerinage : il est lancé en 1852, après une longue préparation. Enfin, ne réduisez pas Omar Tall à un conquérant : c’est d’abord un savant, auteur d’un livre doctrinal important, et un chef de confrérie.",
+          "tableau": {
+            "titre": "Parcours spirituel d’El Hadji Omar",
+            "headers": [
+              "Période",
+              "Lieu",
+              "Événement"
+            ],
+            "rows": [
+              [
+                "Vers 1797",
+                "Halwar (Fouta Toro)",
+                "Naissance dans une famille de lettrés"
+              ],
+              [
+                "Vers 1820",
+                "Sahel, Sahara",
+                "Voyage de formation"
+              ],
+              [
+                "1828-1838",
+                "La Mecque, Caire, Sokoto",
+                "Pèlerinage, khalife de la Tidjaniyya, séjour chez Mohammed Bello"
+              ],
+              [
+                "Vers 1849",
+                "Dinguiraye",
+                "Fondation d’une communauté fortifiée"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-15-omar"
+      ]
+    },
+    {
+      "titre": "Un empire entre Sénégal et Niger, et le choc avec la France",
+      "introduction": [
+        "À partir de 1852, El Hadji Omar quitte Dinguiraye avec ses disciples et conquiert un immense territoire. Son expansion le conduit à affronter l’armée française."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les conquêtes",
+          "contenu": [
+            "En **1852**, il proclame le **jihad**. Ses armées, formées de talibés et de guerriers recrutés au Fouta Toro, au Fouta-Djalon et ailleurs, sont équipées de fusils, de canons fabriqués dans ses ateliers. Il soumet d’abord le **Bambouk**, puis le **Kaarta** (1855), royaume bambara dont la capitale est Nioro. En **1861**, il prend **Ségou**, capitale du royaume bambara. En **1862**, il s’empare du **Macina** et d’**Hamdallaye**, puis de **Tombouctou** en 1863, sans y rester durablement.",
+            "L’empire s’étend alors du Haut-Sénégal et du Haut-Niger jusqu’à Tombouctou, soit sur plus de 1 000 kilomètres. Omar y établit des gouverneurs, impose la loi musulmane et exige des tributs. Mais l’ensemble reste fragile : il est vaste, peuplé de nombreux peuples (Bambaras, Peuls, Malinkés), qui acceptent mal sa domination et se révoltent."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Médine (1857) et la rivalité avec Faidherbe",
+          "contenu": [
+            "À l’ouest, El Hadji Omar rencontre l’expansion française. Le gouverneur **Faidherbe**, installé à Saint-Louis depuis 1854, veut contrôler le fleuve Sénégal et son commerce. Il fait construire des forts, dont **Médine**, dans le Haut-Sénégal. En **1857**, les troupes d’Omar assiègent ce fort pendant près de trois mois. Le défenseur, le métis **Paul Holle**, tient avec quelques soldats. Faidherbe arrive avec une colonne et **délivre Médine** le 18 juillet 1857. Omar doit lever le siège.",
+            "Cet échec détourne Omar vers l’est. En **1860**, un traité avec Faidherbe fixe une frontière : les Français gardent le fleuve à l’ouest, Omar dirige son empire à l’est, du côté du Niger. Cette rivalité montre deux projets d’expansion qui se rencontrent. Elle annonce aussi la conquête coloniale française vers le Haut-Niger."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’une carrière",
+              "enonce": "El Hadji Omar lance son jihad en 1852 et meurt en 1864. Combien d’années dure son empire sous sa direction ?",
+              "etapes": [
+                "$1864 - 1852 = 12$."
+              ],
+              "conclusion": "Son empire est bâti en douze ans seulement, ce qui montre à la fois sa rapidité et sa fragilité."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Disparition et succession",
+      "introduction": [
+        "Après 1862, l’empire est menacé de l’intérieur. En 1864, son fondateur disparaît dans des conditions encore débattues."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La mort d’El Hadji Omar (1864)",
+          "contenu": [
+            "Dans le Macina, une coalition de Peuls et de Kountas se révolte contre Omar, qui s’est installé à Hamdallaye. Assiégé, il fuit vers les falaises de **Bandiagara**. En **1864**, à **Deguembéré**, il disparaît, probablement mort dans l’explosion d’une réserve de poudre, selon les traditions. Son corps n’est jamais retrouvé, ce qui nourrit des récits sur sa disparition mystérieuse.",
+            "Sa mort laisse un empire divisé entre ses fils, ses neveux et ses lieutenants. Les conflits entre héritiers affaiblissent rapidement l’autorité centrale, et les populations soumises se révoltent ou refusent de payer les tributs."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Ahmadou Tall et la fin de l’empire",
+          "contenu": [
+            "Son fils aîné, **Ahmadou Tall**, installé à **Ségou**, dirige ce qui reste de l’empire, mais il ne contrôle pas toutes les provinces. Il signe des traités avec les Français en 1881 et résiste à leur avance. En **1890**, le colonel **Archinard** prend Ségou, puis Nioro en 1891. Ahmadou s’exile et meurt en 1898. L’empire toucouleur disparaît, et ses territoires sont intégrés dans le **Soudan français**.",
+            "L’héritage d’El Hadji Omar reste considérable. Au Sénégal, sa mémoire est célébrée à Podor, à Halwar et dans tout le Fouta. La **Tidjaniyya** est, avec le mouridisme, l’une des deux grandes confréries du pays. Des écoles, des mosquées et des familles religieuses se réclament de lui. Il est une figure majeure de l’histoire de l’Afrique de l’Ouest, pour son savoir autant que pour son action politique."
+          ],
+          "methode": {
+            "titre": "Rédiger la biographie d’un personnage historique",
+            "etapes": [
+              "Situer le personnage (naissance, origine, époque).",
+              "Retracer les grandes étapes de sa vie avec des dates.",
+              "Expliquer son action et ses choix.",
+              "Évaluer son héritage et sa portée historique."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les dates clés",
+      "enonce": "Associez : jihad d’El Hadji Omar ; siège de Médine ; prise de Ségou ; mort d’El Hadji Omar.",
+      "corrige_etapes": [
+        "Jihad lancé en 1852 depuis Dinguiraye.",
+        "Siège de Médine en 1857 ; prise de Ségou en 1861.",
+        "Mort d’El Hadji Omar à Deguembéré en 1864."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : El Hadji, Tidjaniyya, talibé, khalife.",
+      "corrige_etapes": [
+        "El Hadji désigne un musulman qui a accompli le pèlerinage à La Mecque.",
+        "La Tidjaniyya est une confrérie musulmane fondée au Maghreb.",
+        "Un talibé est un disciple ; un khalife est un représentant du chef de la confrérie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Omar Tall naît vers 1797 et meurt en 1864. Quel âge a-t-il environ à sa mort ?",
+      "corrige_etapes": [
+        "On soustrait : $1864 - 1797 = 67$.",
+        "Il meurt donc vers soixante-sept ans.",
+        "Son jihad ne dure que les douze dernières années de sa vie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Médine, 1857",
+      "enonce": "Racontez le siège de Médine et ses conséquences.",
+      "corrige_etapes": [
+        "Les troupes d’Omar assiègent le fort français de Médine pendant près de trois mois.",
+        "Paul Holle résiste, puis Faidherbe arrive et délivre le fort le 18 juillet 1857.",
+        "Omar se tourne vers l’est et signe un traité en 1860 qui sépare les zones d’influence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les faiblesses de l’empire",
+      "enonce": "Pourquoi l’empire d’El Hadji Omar est-il fragile ?",
+      "corrige_etapes": [
+        "Il est immense et peuplé de nombreux peuples qui acceptent mal sa domination.",
+        "Il est bâti en douze ans seulement et dépend d’un chef charismatique.",
+        "Après sa mort en 1864, les rivalités entre héritiers l’affaiblissent avant la conquête française."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Savant et chef de guerre",
+      "enonce": "Sujet : montrez qu’El Hadji Omar est à la fois un savant et un fondateur d’empire.",
+      "corrige_etapes": [
+        "Introduction : né vers 1797 à Halwar, Omar Tall devient un grand lettré puis un chef politique.",
+        "Savant : formation, pèlerinage de 1828-1838, khalife de la Tidjaniyya, auteur du Kitab al-Rimah.",
+        "Chef de guerre : jihad de 1852, conquêtes du Kaarta, de Ségou et du Macina, choc avec Faidherbe à Médine en 1857.",
+        "Conclusion : l’empire s’effondre après 1864 puis face à Archinard en 1890, mais la Tidjaniyya et la mémoire d’Omar durent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où naît El Hadji Omar ?",
+      "options": [
+        "À Halwar, au Fouta Toro",
+        "À Saint-Louis",
+        "À Dakar",
+        "À Ségou"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Halwar, près de Podor."
+    },
+    {
+      "question": "Quelle confrérie propage-t-il ?",
+      "options": [
+        "La Tidjaniyya",
+        "Le Mouridisme",
+        "La Qadiriyya seulement",
+        "La Layène"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Tidjaniyya."
+    },
+    {
+      "question": "En quelle année lance-t-il son jihad ?",
+      "options": [
+        "1852",
+        "1776",
+        "1804",
+        "1889"
+      ],
+      "correctIndex": 0,
+      "explanation": "1852."
+    },
+    {
+      "question": "Quel fort français assiège-t-il en 1857 ?",
+      "options": [
+        "Médine",
+        "Saint-Louis",
+        "Gorée",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Médine, dans le Haut-Sénégal."
+    },
+    {
+      "question": "Quel gouverneur délivre Médine ?",
+      "options": [
+        "Faidherbe",
+        "Archinard",
+        "Gallieni",
+        "Brière de l’Isle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Louis Faidherbe."
+    },
+    {
+      "question": "Quelle capitale bambara prend-il en 1861 ?",
+      "options": [
+        "Ségou",
+        "Saint-Louis",
+        "Kansala",
+        "Hamdallaye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ségou."
+    },
+    {
+      "question": "Où meurt-il en 1864 ?",
+      "options": [
+        "À Deguembéré, près de Bandiagara",
+        "À La Mecque",
+        "À Saint-Louis",
+        "À Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Deguembéré."
+    },
+    {
+      "question": "Qui dirige l’empire après lui à Ségou ?",
+      "options": [
+        "Son fils Ahmadou",
+        "Lat Dior",
+        "Faidherbe",
+        "Samory"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ahmadou Tall."
+    },
+    {
+      "question": "Quel colonel prend Ségou en 1890 ?",
+      "options": [
+        "Archinard",
+        "Faidherbe",
+        "Lyautey",
+        "Gallieni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le colonel Archinard."
+    },
+    {
+      "question": "Quel ouvrage écrit El Hadji Omar ?",
+      "options": [
+        "Le Kitab al-Rimah",
+        "L’Encyclopédie",
+        "Le Contrat social",
+        "Le Code noir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le livre des lances."
+    },
+    {
+      "question": "Où fonde-t-il sa communauté fortifiée ?",
+      "options": [
+        "À Dinguiraye",
+        "À Gorée",
+        "À Thiès",
+        "À Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Dinguiraye, en Guinée actuelle."
+    }
+  ],
+  "fiche_memo": [
+    "Né vers 1797 à Halwar ; pèlerinage 1828-1838 ; khalife de la Tidjaniyya.",
+    "Dinguiraye : communauté fortifiée, préparation du jihad.",
+    "1852 : jihad ; 1855 : Kaarta ; 1861 : Ségou ; 1862 : Macina.",
+    "1857 : siège de Médine, Faidherbe délivre le fort ; traité de 1860.",
+    "1864 : mort à Deguembéré ; fils Ahmadou à Ségou.",
+    "1890 : Archinard prend Ségou ; la Tidjaniyya reste vivante."
+  ],
+  "lexique": [
+    {
+      "terme": "El Hadji",
+      "definition": "Titre de celui qui a fait le pèlerinage à La Mecque."
+    },
+    {
+      "terme": "Tidjaniyya",
+      "definition": "Confrérie musulmane répandue en Afrique de l’Ouest."
+    },
+    {
+      "terme": "Talibé",
+      "definition": "Disciple d’un maître religieux."
+    },
+    {
+      "terme": "Khalife",
+      "definition": "Représentant ou successeur d’un chef religieux."
+    },
+    {
+      "terme": "Toucouleur",
+      "definition": "Nom donné aux Peuls du Fouta Toro et à leur empire."
+    },
+    {
+      "terme": "Soudan français",
+      "definition": "Colonie française de l’actuel Mali."
+    },
+    {
+      "terme": "Kitab al-Rimah",
+      "definition": "Livre d’El Hadji Omar sur la Tidjaniyya."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Début du jihad d’Omar ?",
+      "back": "1852."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où naît-il ?",
+      "back": "À Halwar, dans le Fouta Toro."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel fort assiège-t-il en 1857 ?",
+      "back": "Médine."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui lui succède à Ségou ?",
+      "back": "Son fils Ahmadou Tall."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1864 ?",
+      "back": "Mort d’Omar à Deguembéré."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment faire une biographie ?",
+      "back": "Situer, étapes datées, action, héritage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Retracer le parcours d’El Hadji Omar Tall, savant du Fouta Toro devenu fondateur d’un grand empire entre Sénégal et Niger, son affrontement avec la France à Médine en 1857 et la succession de son fils Ahmadou.",
+  "schemas": [
+    {
+      "id": "4e-hist-15-omar",
+      "titre": "La vie et l’empire d’El Hadji Omar Tall",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la vie et de l’empire d’El Hadji Omar Tall : naissance à Halwar, pèlerinage, Dinguiraye, jihad de 1852, siège de Médine en 1857, prise de Ségou en 1861, Hamdallaye en 1862, mort en 1864\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">El Hadji Omar Tall (vers 1797-1864)</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"60\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"150\" cy=\"95\" r=\"7\" fill=\"#3B82F6\"/><circle cx=\"240\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"330\" cy=\"95\" r=\"7\" fill=\"#E85D3F\"/><circle cx=\"420\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"510\" cy=\"95\" r=\"7\" fill=\"#10B981\"/><circle cx=\"600\" cy=\"95\" r=\"7\" fill=\"#0F172A\"/>\n  <text x=\"60\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vers 1797</text><text x=\"60\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Naissance</text><text x=\"60\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à Halwar</text>\n  <text x=\"150\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1828-1838</text><text x=\"150\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pèlerinage</text><text x=\"150\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">puis Sokoto</text>\n  <text x=\"240\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1852</text><text x=\"240\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jihad lancé</text><text x=\"240\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">depuis Dinguiraye</text>\n  <text x=\"330\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1857</text><text x=\"330\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Siège de</text><text x=\"330\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Médine</text>\n  <text x=\"420\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1861</text><text x=\"420\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"420\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ségou</text>\n  <text x=\"510\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1862</text><text x=\"510\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prise de</text><text x=\"510\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hamdallaye</text>\n  <text x=\"600\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1864</text><text x=\"600\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mort à</text><text x=\"600\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Deguembéré</text>\n  <rect x=\"20\" y=\"165\" width=\"330\" height=\"115\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un chef religieux</text><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Khalife de la Tidjaniyya</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour l’Afrique de l’Ouest</text><text x=\"185\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auteur du Kitab al-Rimah</text><text x=\"185\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Disciples (talibés) nombreux</text>\n  <rect x=\"370\" y=\"165\" width=\"330\" height=\"115\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un chef de guerre</text><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conquiert Bambouk, Kaarta, Ségou</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">puis le Macina</text><text x=\"535\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Se heurte à Faidherbe à Médine</text><text x=\"535\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité de 1860 avec les Français</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Son fils Ahmadou Tall dirige l’empire depuis Ségou jusqu’en 1890</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Vers 1797 : naissance à Halwar ; 1828-1838 : pèlerinage, Tidjaniyya ; Dinguiraye."
+        },
+        {
+          "num": 2,
+          "label": "1852 : jihad ; 1857 : Médine ; 1861 : Ségou ; 1862 : Hamdallaye ; 1864 : mort à Deguembéré."
+        },
+        {
+          "num": 3,
+          "label": "Un savant et un chef de guerre, dont le fils Ahmadou perd l’empire en 1890."
+        }
+      ]
+    }
+  ]
+}

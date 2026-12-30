@@ -1,0 +1,489 @@
+{
+  "id": "4eme-hist-18-commentaire-documents",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Initiation au commentaire de documents (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Présenter un document historique non textuel.",
+    "Extraire des informations précises par la description.",
+    "Expliquer le document grâce aux connaissances du cours.",
+    "Garder un esprit critique face au point de vue de l’auteur."
+  ],
+  "prerequis": [
+    "Le commerce triangulaire et la traite (chapitre 4).",
+    "Lire une carte et un tableau de chiffres.",
+    "Avoir rédigé un paragraphe argumenté (chapitre 3)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que trouve-t-on dans la légende d’une carte ?",
+      "options": [
+        "L’explication des signes et des couleurs",
+        "La biographie du dessinateur",
+        "La météo",
+        "Le prix de la carte"
+      ],
+      "correctIndex": 0,
+      "explanation": "La légende explique les symboles."
+    },
+    {
+      "question": "Quelle est la différence entre décrire et expliquer ?",
+      "options": [
+        "Décrire dit ce qu’on voit, expliquer dit pourquoi",
+        "Aucune",
+        "Expliquer est plus court",
+        "Décrire demande des dates"
+      ],
+      "correctIndex": 0,
+      "explanation": "Décrire, c’est observer ; expliquer, c’est interpréter."
+    },
+    {
+      "question": "Pourquoi se méfier du point de vue de l’auteur ?",
+      "options": [
+        "Il peut défendre une opinion",
+        "Il est toujours faux",
+        "Il est toujours vrai",
+        "Il n’existe pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un auteur choisit ce qu’il montre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Présenter le document",
+      "introduction": [
+        "Un document historique est une trace du passé : une carte, une gravure, un tableau de chiffres, une photographie. Pour en tirer des informations fiables, il faut commencer par l’identifier avec précision."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les quatre questions de la présentation",
+          "contenu": [
+            "La présentation répond à quatre questions simples. **Quelle est la nature du document ?** (carte, gravure, graphique, tableau statistique, photographie, plan). **Quelle est sa source ?** (auteur, publication, musée, site internet). **Quelle est sa date ?** (de réalisation et période représentée, qui peuvent être différentes). **Quel est son sujet ?** (en une phrase). Ces informations se trouvent souvent dans le titre, la légende ou la note sous le document, que l’on lit toujours en premier.",
+            "Prenons l’exemple d’une gravure du XVIIIe siècle montrant l’intérieur d’un navire négrier. La nature est une gravure ; la source peut être un ouvrage de militants abolitionnistes ; la date est la fin du XVIIIe siècle ; le sujet est la façon dont les captifs sont entassés. On remarque tout de suite que le document n’a pas été fait pour être neutre : il sert à dénoncer. Cette première analyse oriente la lecture suivante."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Situer le document dans le cours",
+          "contenu": [
+            "Après la présentation, on rattache le document au **chapitre étudié**. Une carte des comptoirs de la Sénégambie (Saint-Louis, Gorée, Rufisque) se rapporte au chapitre 7 ; un tableau des captifs embarqués par siècle se rapporte au chapitre 4 ; une gravure de la Maison des esclaves se rattache au chapitre 9. Ce lien permet de savoir quelles connaissances mobiliser. Il évite de commenter un document sans rapport avec le cours ou de faire du hors-sujet.",
+            "Il faut aussi repérer la **question posée** dans la consigne : « Montrez que… », « Décrivez et expliquez… », « Dégagez l’intérêt du document ». Chaque verbe demande une démarche particulière. Un bon commentaire respecte la consigne et ne s’en éloigne pas."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélangez pas la date de réalisation et la période représentée : une gravure faite en 1830 peut montrer une scène de 1750. Ne sautez pas la légende, qui donne souvent l’information clé. Enfin, ne présentez jamais le document comme « vrai » ou « faux » sans analyse : un document est un témoignage, avec un auteur, un but et des limites.",
+          "tableau": {
+            "titre": "Présenter un document : exemples",
+            "headers": [
+              "Document",
+              "Nature",
+              "Source possible",
+              "Sujet"
+            ],
+            "rows": [
+              [
+                "Plan de Gorée au XVIIIe siècle",
+                "Plan",
+                "Archives coloniales",
+                "Forts et maisons de l’île"
+              ],
+              [
+                "Chiffres des captifs embarqués par siècle",
+                "Tableau statistique",
+                "Base de données d’historiens",
+                "Évolution de la traite"
+              ],
+              [
+                "Gravure du navire négrier",
+                "Gravure",
+                "Société abolitionniste",
+                "Entassement des captifs"
+              ],
+              [
+                "Carte de l’Afrique en 1850",
+                "Carte historique",
+                "Atlas d’histoire",
+                "États et comptoirs"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-18-methode"
+      ]
+    },
+    {
+      "titre": "Décrire puis expliquer",
+      "introduction": [
+        "La partie centrale du commentaire consiste à lire attentivement le document, à le décrire précisément, puis à l’expliquer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Décrire avec précision",
+          "contenu": [
+            "Décrire, c’est dire **ce que l’on voit**, sans interpréter. Pour une **carte**, on lit le titre, la légende, l’échelle, l’orientation, puis on repère les lieux et les symboles. Pour un **tableau de chiffres**, on lit les unités, on repère les valeurs les plus hautes et les plus basses, et on calcule des **évolutions** (augmentation, diminution, part). Pour une **gravure**, on décrit les personnages, les objets, les gestes, la composition. Pour un **graphique**, on lit les axes, la courbe, les sommets.",
+            "Une description précise cite des **éléments exacts** : chiffres, noms, couleurs, positions. Par exemple : « Le tableau montre que le nombre de captifs embarqués passe d’environ 0,3 million au XVIe siècle à environ 6,5 millions au XVIIIe siècle. » On évite les formules vagues comme « on voit beaucoup de monde ». La description n’inclut ni jugement ni explication."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Expliquer avec ses connaissances",
+          "contenu": [
+            "Expliquer, c’est répondre à la question **pourquoi ?** en mobilisant le cours. Si le tableau montre un sommet au XVIIIe siècle, on explique par la croissance du sucre aux Antilles, par la demande de main-d’œuvre, par l’implication des puissances européennes et par la rivalité entre ports comme Nantes et Liverpool. On peut aussi expliquer la baisse au XIXe siècle par les interdictions de 1807 et de 1848 et par les révoltes d’esclaves.",
+            "Une bonne explication relie le document à des **faits précis** (dates, noms, lieux, notions). Elle distingue les **causes**, les **conséquences** et les **limites**. Elle ne paraphrase pas le document : elle apporte quelque chose de plus que ce qu’il montre. C’est cette valeur ajoutée qui fait la différence entre une simple lecture et un vrai commentaire."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire un tableau de chiffres",
+              "enonce": "Un tableau donne, en millions, les captifs embarqués : XVIe siècle 0,3 ; XVIIe 1,9 ; XVIIIe 6,5 ; XIXe 3,3. Quel siècle voit le plus de départs, et quelle part cela représente-t-il du total ?",
+              "etapes": [
+                "Total : $0{,}3 + 1{,}9 + 6{,}5 + 3{,}3 = 12$ millions.",
+                "Le sommet est au XVIIIe siècle : $\\dfrac{6{,}5}{12} \\approx 0{,}54$, soit environ 54 %."
+              ],
+              "conclusion": "Plus de la moitié des captifs sont embarqués au XVIIIe siècle, ce qui correspond au sommet de la traite vu en cours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Garder un esprit critique",
+      "introduction": [
+        "Un document n’est jamais neutre. Le commentaire s’achève par une réflexion sur sa valeur et ses limites."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le point de vue et les limites",
+          "contenu": [
+            "Chaque document a un **auteur**, un **public** et un **but**. Une gravure d’une société abolitionniste dénonce la traite et peut accentuer l’horreur. Un rapport d’un gouverneur colonial défend la politique de son pays. Un plan de Gorée dressé par un ingénieur militaire montre surtout les fortifications. Il faut se demander : qui a fait ce document, pour qui, dans quel but, et que **ne montre-t-il pas** ? Par exemple, un plan de Gorée ne dit rien de la vie des captifs, et une carte de Dakar dressée par un officier français ne montre que ce qui l’intéresse.",
+            "On peut aussi croiser plusieurs documents : un tableau de chiffres et un témoignage, une carte et un texte. Le croisement permet de vérifier, de compléter et de nuancer. Dans les sciences historiques, l’esprit critique protège contre les erreurs et les manipulations, aujourd’hui plus qu’hier."
+          ],
+          "methode": {
+            "titre": "Mener un commentaire complet",
+            "etapes": [
+              "Présenter le document : nature, source, date, sujet, consigne.",
+              "Décrire ce qu’on voit avec des éléments précis.",
+              "Expliquer grâce au cours : causes, conséquences, personnages.",
+              "Critiquer : point de vue, limites, intérêt, puis conclure."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Rédiger le commentaire",
+          "contenu": [
+            "La rédaction suit un **plan simple**. On commence par une phrase de présentation, puis on développe en deux ou trois paragraphes : un pour la description, un ou deux pour l’explication, un pour la critique. On cite des éléments du document entre parenthèses (« ligne 3 », « en bas à droite », « la courbe du XVIIIe siècle »). On termine par une courte **conclusion** qui répond à la consigne.",
+            "Avant de rendre la copie, on relit : tous les éléments importants du document sont-ils utilisés ? Les dates, les noms et les chiffres sont-ils exacts ? Le commentaire répond-il à la question ? Une copie claire, courte et précise vaut mieux qu’un long récit général. Cette méthode servira pour l’histoire, la géographie et l’éducation civique, jusqu’au BFEM."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Présenter un document",
+      "enonce": "Présentez en trois lignes un plan de Gorée dressé en 1780 par un ingénieur militaire français.",
+      "corrige_etapes": [
+        "Nature : plan. Source : ingénieur militaire français, archives coloniales. Date : 1780.",
+        "Sujet : l’organisation de l’île de Gorée, avec ses forts, ses batteries et ses maisons.",
+        "Intérêt : il montre la fonction militaire de l’île, mais pas la vie des captifs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Décrire ou expliquer ?",
+      "enonce": "Classez : « Le graphique monte jusqu’en 1790 » ; « La hausse s’explique par l’essor du sucre » ; « Le titre indique : captifs embarqués par décennie ».",
+      "corrige_etapes": [
+        "« Le graphique monte jusqu’en 1790 » est une description d’un fait observé.",
+        "« Le titre indique : captifs embarqués par décennie » est aussi une description, issue de la lecture du document.",
+        "« La hausse s’explique par l’essor du sucre » est une explication appuyée sur le cours."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul sur un tableau",
+      "enonce": "Un tableau donne les captifs embarqués : XVIIe siècle 1,9 million ; XVIIIe 6,5 millions. Combien de fois le second chiffre est-il supérieur au premier ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{6{,}5}{1{,}9} \\approx 3{,}4$.",
+        "Le nombre de captifs est environ 3,4 fois plus élevé au XVIIIe siècle.",
+        "Cette forte hausse s’explique par l’essor du sucre et de la demande de main-d’œuvre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Critiquer une gravure",
+      "enonce": "Une gravure abolitionniste montre un navire négrier avec des captifs entassés. Quel est son intérêt et quelle est sa limite ?",
+      "corrige_etapes": [
+        "Elle fait connaître l’horreur du Passage du Milieu et a servi à mobiliser l’opinion.",
+        "Elle a été réalisée par des militants, donc elle choisit ce qu’elle montre pour convaincre.",
+        "Il faut la croiser avec des témoignages, des registres de navires et des chiffres pour la vérifier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Lire une carte",
+      "enonce": "Une carte de l’Afrique de 1850 montre des États (Asante, Dahomey, Fouta, Cayor) et des comptoirs côtiers. Que peut-on en tirer ?",
+      "corrige_etapes": [
+        "Elle montre que l’Afrique compte de nombreux États organisés, loin de l’image d’un continent vide.",
+        "Elle révèle que les Européens sont encore surtout présents sur les côtes.",
+        "Il faut la comparer avec une carte de 1914 pour mesurer le partage de l’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commenter un document",
+      "enonce": "Sujet : un tableau donne les captifs embarqués par siècle (XVIe : 0,3 million ; XVIIe : 1,9 ; XVIIIe : 6,5 ; XIXe : 3,3). Commentez ce document.",
+      "corrige_etapes": [
+        "Présentation : tableau statistique d’historiens, sur quatre siècles, sur les captifs embarqués de force depuis l’Afrique.",
+        "Description : le nombre croît du XVIe au XVIIIe siècle, où il atteint 6,5 millions, puis baisse au XIXe à 3,3 millions ; le total est d’environ 12 millions.",
+        "Explication : sommet du XVIIIe siècle dû à l’essor du sucre et des plantations ; baisse au XIXe due aux interdictions (1807, 1848), à la surveillance de la marine britannique et aux révoltes.",
+        "Critique : chiffres arrondis et estimations, qui ne comptent pas les victimes des razzias en Afrique ; le document ne dit rien de la vie des captifs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que doit-on lire en premier dans un document ?",
+      "options": [
+        "Le titre et la légende",
+        "La dernière ligne",
+        "Le prix",
+        "Le nom de l’imprimeur seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils donnent les informations essentielles."
+    },
+    {
+      "question": "Que fait-on dans la partie « décrire » ?",
+      "options": [
+        "On dit ce qu’on voit",
+        "On juge l’auteur",
+        "On raconte tout le cours",
+        "On invente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Observation précise."
+    },
+    {
+      "question": "Que fait-on dans la partie « expliquer » ?",
+      "options": [
+        "On utilise ses connaissances du cours",
+        "On copie le texte",
+        "On recopie la légende",
+        "On dessine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Causes et conséquences."
+    },
+    {
+      "question": "Pourquoi critiquer un document ?",
+      "options": [
+        "Parce qu’il a un auteur et un point de vue",
+        "Parce qu’il est trop long",
+        "Parce qu’il est en couleur",
+        "Parce qu’il est ancien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un document n’est jamais neutre."
+    },
+    {
+      "question": "Quelles sont les quatre questions de la présentation ?",
+      "options": [
+        "Nature, source, date, sujet",
+        "Prix, taille, poids, couleur",
+        "Auteur, titre, éditeur, prix",
+        "Lieu, climat, nom, âge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nature, source, date, sujet."
+    },
+    {
+      "question": "Que fait-on d’un tableau de chiffres ?",
+      "options": [
+        "On calcule des évolutions et des parts",
+        "On le recopie",
+        "On l’ignore",
+        "On le colorie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Augmentation, baisse, pourcentage."
+    },
+    {
+      "question": "Quel élément d’une carte explique les symboles ?",
+      "options": [
+        "La légende",
+        "Le titre",
+        "L’échelle",
+        "La date"
+      ],
+      "correctIndex": 0,
+      "explanation": "La légende."
+    },
+    {
+      "question": "Qu’est-ce que paraphraser ?",
+      "options": [
+        "Répéter le document avec d’autres mots",
+        "Expliquer avec le cours",
+        "Critiquer",
+        "Comparer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paraphraser n’apporte rien."
+    },
+    {
+      "question": "Pourquoi croiser plusieurs documents ?",
+      "options": [
+        "Pour vérifier et nuancer",
+        "Pour allonger la copie",
+        "Pour changer de sujet",
+        "Pour gagner du temps"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les documents se complètent."
+    },
+    {
+      "question": "Que représente la part du XVIIIe siècle (6,5 sur 12) ?",
+      "options": [
+        "Environ 54 %",
+        "Environ 5 %",
+        "Environ 95 %",
+        "Environ 5,4 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "6,5 / 12 ≈ 0,54."
+    },
+    {
+      "question": "Que faut-il faire à la fin du commentaire ?",
+      "options": [
+        "Conclure et répondre à la consigne",
+        "Recopier le titre",
+        "Changer de sujet",
+        "Ajouter un dessin"
+      ],
+      "correctIndex": 0,
+      "explanation": "La conclusion répond à la consigne."
+    }
+  ],
+  "fiche_memo": [
+    "Présenter : nature, source, date, sujet.",
+    "Décrire : ce qu’on voit, avec chiffres et éléments précis.",
+    "Expliquer : causes et conséquences grâce au cours.",
+    "Critiquer : auteur, public, but, limites.",
+    "Carte : titre, légende, échelle ; tableau : unités, évolutions, parts.",
+    "Conclure en répondant à la consigne ; relire dates, noms, chiffres."
+  ],
+  "lexique": [
+    {
+      "terme": "Document historique",
+      "definition": "Trace du passé : texte, carte, gravure, chiffres, photo."
+    },
+    {
+      "terme": "Légende",
+      "definition": "Texte qui explique les signes d’une carte ou d’un schéma."
+    },
+    {
+      "terme": "Source",
+      "definition": "Origine d’un document : auteur, publication, archives."
+    },
+    {
+      "terme": "Paraphrase",
+      "definition": "Répétition d’un document avec d’autres mots, sans apport."
+    },
+    {
+      "terme": "Esprit critique",
+      "definition": "Habitude de vérifier et de questionner une information."
+    },
+    {
+      "terme": "Croiser des documents",
+      "definition": "Comparer plusieurs sources pour vérifier et compléter."
+    },
+    {
+      "terme": "Consigne",
+      "definition": "Instruction qui indique ce qu’il faut faire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quatre questions de la présentation ?",
+      "back": "Nature, source, date, sujet."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait-on en décrivant ?",
+      "back": "On dit ce qu’on voit, sans interpréter."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait-on en expliquant ?",
+      "back": "On utilise ses connaissances : causes et conséquences."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que paraphraser ?",
+      "back": "Répéter sans rien apporter."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi critiquer ?",
+      "back": "Un document a un auteur et un point de vue."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Part du XVIIIe siècle (6,5 sur 12) ?",
+      "back": "Environ 54 %."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Apprendre à présenter, décrire, expliquer et critiquer un document historique non textuel (carte, gravure, graphique, tableau statistique) en s’appuyant sur ses connaissances.",
+  "schemas": [
+    {
+      "id": "4e-hist-18-methode",
+      "titre": "La méthode du commentaire de document",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la méthode du commentaire de document non textuel : présenter, décrire, expliquer, critiquer, avec les questions à se poser à chaque étape\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Commenter un document en quatre temps</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Présenter</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nature ?</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auteur, source ?</text><text x=\"100\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Date ?</text><text x=\"100\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sujet ?</text>\n  <line x1=\"182\" y1=\"100\" x2=\"183\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"183,92 197,100 183,108\" fill=\"#0F172A\"/>\n  <rect x=\"200\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Décrire</text><text x=\"280\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Titre, légende, échelle</text><text x=\"280\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chiffres, couleurs</text><text x=\"280\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ce que je vois</text><text x=\"280\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sans interpréter</text>\n  <line x1=\"362\" y1=\"100\" x2=\"363\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"363,92 377,100 363,108\" fill=\"#0F172A\"/>\n  <rect x=\"380\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Expliquer</text><text x=\"460\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Causes, conséquences</text><text x=\"460\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mes connaissances</text><text x=\"460\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dates, personnages</text><text x=\"460\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lien avec le cours</text>\n  <line x1=\"542\" y1=\"100\" x2=\"543\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"543,92 557,100 543,108\" fill=\"#0F172A\"/>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Critiquer</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Point de vue</text><text x=\"630\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Limites du document</text><text x=\"630\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Intérêt</text><text x=\"630\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conclusion</text>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Types de documents non textuels</text>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carte : titre, légende, échelle, orientation</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gravure ou tableau : sujet, personnages, symboles, point de vue du peintre</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Graphique ou tableau de chiffres : unité, axes, évolution, comparaison</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Photographie : date, lieu, cadrage, légende</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Décrire d’abord, expliquer ensuite, ne jamais confondre les deux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Présenter : nature, source, date, sujet du document."
+        },
+        {
+          "num": 2,
+          "label": "Décrire sans interpréter, puis expliquer avec les connaissances du cours."
+        },
+        {
+          "num": 3,
+          "label": "Critiquer : point de vue de l’auteur, limites, intérêt, conclusion."
+        }
+      ]
+    }
+  ]
+}

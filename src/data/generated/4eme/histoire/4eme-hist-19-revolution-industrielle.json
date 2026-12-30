@@ -1,0 +1,494 @@
+{
+  "id": "4eme-hist-19-revolution-industrielle",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 19,
+  "titre_chapitre": "La première révolution industrielle (transformations techniques, économiques, sociales)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Identifier les innovations clés : vapeur, charbon, fer, chemin de fer.",
+    "Expliquer les transformations économiques : usines, banques, capitalisme.",
+    "Décrire les transformations sociales : bourgeoisie, ouvriers, mouvement ouvrier.",
+    "Montrer les liens entre industrialisation, commerce et colonisation."
+  ],
+  "prerequis": [
+    "Les richesses tirées de la traite et du commerce colonial (chapitre 6).",
+    "Notions d’usine, de machine et de salaire.",
+    "Lire une frise et un graphique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle énergie fait tourner les premières machines ?",
+      "options": [
+        "La vapeur produite avec du charbon",
+        "Le pétrole seulement",
+        "L’énergie solaire",
+        "Le gaz naturel"
+      ],
+      "correctIndex": 0,
+      "explanation": "La vapeur, avec le charbon."
+    },
+    {
+      "question": "Qu’est-ce qu’une usine ?",
+      "options": [
+        "Un grand établissement où l’on produit avec des machines",
+        "Un marché",
+        "Une école",
+        "Un port"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y regroupe machines et ouvriers."
+    },
+    {
+      "question": "Quel produit tropical alimente les usines textiles ?",
+      "options": [
+        "Le coton",
+        "Le cacao",
+        "Le café",
+        "Le thé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le coton, d’abord cultivé par des esclaves."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les innovations techniques",
+      "introduction": [
+        "À la fin du XVIIIe siècle, l’Angleterre connaît une transformation profonde de sa production : on passe du travail manuel à la machine. Cette transformation, appelée révolution industrielle, change le monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Pourquoi l’Angleterre ?",
+          "contenu": [
+            "La révolution industrielle commence en **Angleterre**, vers **1760-1780**, pour plusieurs raisons. Le pays dispose de **charbon** et de **fer** en abondance, souvent proches l’un de l’autre. Il possède des **capitaux**, issus du commerce colonial, de la traite et de l’agriculture moderne. Il a des **ports** actifs (Liverpool, Bristol, Londres), une **flotte** puissante, des **colonies** qui fournissent des matières premières et achètent des produits finis, et une société qui accepte l’esprit d’entreprise. La population des campagnes, chassée par la concentration des terres, vient en ville chercher du travail.",
+            "Le pays est aussi stable politiquement. Les inventeurs sont encouragés par des brevets, et les marchands disposent d’une monnaie solide et de banques. Ces conditions réunies permettent à l’industrie de se développer plus tôt qu’ailleurs en Europe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les grandes inventions",
+          "contenu": [
+            "Dans le **textile**, la machine à filer (**spinning jenny**, 1764), le **métier hydraulique** (Arkwright, 1769) et le **métier à tisser mécanique** (Cartwright, 1785) multiplient la production de fils et de tissus de coton. Pour faire fonctionner ces machines, l’**Écossais James Watt** perfectionne en **1769** la machine à vapeur : alimentée au charbon, elle fournit une énergie régulière, qui ne dépend ni du vent ni de l’eau. Elle permet d’installer les usines n’importe où, notamment près des mines de charbon.",
+            "Dans la **métallurgie**, l’emploi du **coke** (charbon purifié) permet de produire plus de **fonte** et de **fer**, puis d’**acier** (procédé Bessemer, 1856). Dans les **transports**, la **locomotive** de George Stephenson (**1829**) inaugure le chemin de fer ; la ligne **Liverpool-Manchester** ouvre en **1830**. Le **bateau à vapeur** (Fulton, 1807) accélère le commerce maritime. Le télégraphe, plus tard, relie les continents. Ces innovations se renforcent : le charbon alimente les machines, qui fabriquent le fer, qui sert à construire les rails et les locomotives."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que Watt a « inventé » la machine à vapeur : il l’a considérablement perfectionnée à partir de modèles plus anciens. Ne confondez pas la première révolution industrielle (charbon, vapeur, fer, textile, vers 1760-1850) et la seconde (électricité, pétrole, acier, chimie, après 1870). Enfin, ne la limitez pas à l’Angleterre : elle gagne la Belgique, la France, l’Allemagne et les États-Unis au XIXe siècle.",
+          "tableau": {
+            "titre": "Quelques inventions clés",
+            "headers": [
+              "Innovation",
+              "Inventeur",
+              "Date",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Spinning jenny",
+                "James Hargreaves",
+                "1764",
+                "Filage plus rapide du coton"
+              ],
+              [
+                "Machine à vapeur perfectionnée",
+                "James Watt",
+                "1769",
+                "Énergie régulière pour les usines"
+              ],
+              [
+                "Métier à tisser mécanique",
+                "Edmund Cartwright",
+                "1785",
+                "Tissage mécanisé"
+              ],
+              [
+                "Locomotive",
+                "George Stephenson",
+                "1829",
+                "Naissance du chemin de fer"
+              ],
+              [
+                "Procédé de fabrication de l’acier",
+                "Henry Bessemer",
+                "1856",
+                "Acier abondant et peu coûteux"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-19-revolution"
+      ]
+    },
+    {
+      "titre": "Transformations économiques : l’âge des usines",
+      "introduction": [
+        "La machine change la manière de produire et d’organiser l’économie. L’usine remplace peu à peu l’atelier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "De l’atelier à l’usine",
+          "contenu": [
+            "Avant la révolution industrielle, la production se fait dans de petits **ateliers** artisanaux ou à domicile, par des artisans qui possèdent leurs outils. Avec les machines, qui coûtent cher et demandent une source d’énergie, il devient plus rentable de **regrouper** les travailleurs dans de grandes **usines**. Des centaines d’ouvriers travaillent côte à côte, selon une organisation précise, avec des horaires imposés et une surveillance constante. La production augmente énormément : une machine à filer fait le travail de plusieurs dizaines de fileurs.",
+            "Les villes industrielles (Manchester, Birmingham, Leeds) grandissent très vite, tandis que les campagnes se vident. Manchester passe de quelques dizaines de milliers d’habitants vers 1770 à plus de 300 000 vers 1850. Les usines, souvent alignées autour de cheminées, transforment le paysage et provoquent une forte pollution."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le capitalisme industriel",
+          "contenu": [
+            "Pour financer les usines, les chemins de fer et les navires, il faut beaucoup d’argent. Les **banques** prêtent aux entrepreneurs, et les **sociétés par actions** permettent à de nombreux épargnants de placer leur argent dans une entreprise et de partager les bénéfices. On appelle **capitalisme industriel** ce système, où le propriétaire des machines et de l’usine (le capitaliste) emploie des salariés et cherche le profit.",
+            "Les produits circulent par **chemin de fer** et par bateau à vapeur sur de grandes distances. L’industrie britannique, puis européenne, a besoin de **matières premières** (coton, huile, caoutchouc) et de **marchés** pour vendre ses produits. Elle les trouve dans les colonies. Au Sénégal, les cotonnades européennes concurrencent les tissus locaux, l’arachide est exportée vers les huileries de Marseille et de Bordeaux, et le chemin de fer **Dakar-Saint-Louis**, ouvert en 1885, relie le pays arachidier aux ports."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer une production",
+              "enonce": "Un fileur manuel produit 1 kg de fil par jour. Une machine, servie par un ouvrier, en produit 40 kg. Par combien la productivité est-elle multipliée ?",
+              "etapes": [
+                "On divise : $\\dfrac{40}{1} = 40$."
+              ],
+              "conclusion": "La productivité est multipliée par 40, ce qui explique la baisse des prix et la disparition de nombreux artisans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Transformations sociales : bourgeoisie et monde ouvrier",
+      "introduction": [
+        "L’industrialisation divise la société en groupes aux intérêts souvent opposés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La bourgeoisie et le prolétariat",
+          "contenu": [
+            "La **bourgeoisie d’affaires** (industriels, banquiers, négociants) possède les usines, les mines, les banques. Elle s’enrichit, habite de beaux quartiers et dirige la vie politique. En face, le **prolétariat**, ou classe ouvrière, ne possède que sa force de travail. Les ouvriers, hommes, femmes et enfants, travaillent **12 à 15 heures par jour**, six jours sur sept, pour un salaire très bas, dans des usines bruyantes, chaudes et dangereuses. Les enfants, parfois dès six ou sept ans, travaillent dans les mines et les filatures.",
+            "Les ouvriers logent dans des **quartiers insalubres**, aux logements exigus, sans eau potable ni égouts. Les épidémies (choléra, tuberculose) sont fréquentes, et l’espérance de vie en ville est basse. Cette misère est décrite par des écrivains comme Charles Dickens ou Victor Hugo, et par des enquêteurs sociaux. Elle choque une partie de l’opinion et pousse à des réformes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les réponses : lois, syndicats, idées socialistes",
+          "contenu": [
+            "Les ouvriers s’organisent. Ils créent des **syndicats** (autorisés en Grande-Bretagne en 1824-1825, en France en 1884), des sociétés de secours mutuel et des coopératives. Ils font **grève** pour obtenir de meilleurs salaires et moins d’heures de travail. Les gouvernements votent progressivement des **lois sociales** : en Angleterre, les *Factory Acts* de 1833 et de 1847 limitent le travail des enfants et la durée de la journée. Plus tard, l’école devient obligatoire, ce qui sort les enfants des usines.",
+            "Des penseurs proposent de changer la société. Les **socialistes** dénoncent l’exploitation des ouvriers et demandent le partage des richesses. **Karl Marx** et **Friedrich Engels** publient en **1848** le *Manifeste du parti communiste*, qui appelle les prolétaires à s’unir. Ces idées inspirent de grands mouvements politiques au XIXe et au XXe siècle. Elles montrent que l’industrialisation, en créant de la richesse, a aussi créé de nouvelles inégalités et de nouveaux conflits."
+          ],
+          "methode": {
+            "titre": "Étudier une transformation historique",
+            "etapes": [
+              "Identifier le changement (de quoi à quoi : atelier vers usine).",
+              "Expliquer ses causes et ses acteurs.",
+              "Décrire ses conséquences économiques puis sociales.",
+              "Conclure sur ses effets à long terme, y compris hors d’Europe."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates et inventions",
+      "enonce": "Associez : James Watt ; George Stephenson ; Cartwright ; Bessemer.",
+      "corrige_etapes": [
+        "James Watt perfectionne la machine à vapeur en 1769.",
+        "George Stephenson construit la locomotive en 1829 ; ligne Liverpool-Manchester en 1830.",
+        "Cartwright invente le métier à tisser mécanique en 1785 ; Bessemer, le procédé de l’acier, en 1856."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : usine, capitalisme, prolétariat, syndicat.",
+      "corrige_etapes": [
+        "Une usine est un établissement où des ouvriers produisent avec des machines.",
+        "Le capitalisme est un système où les propriétaires des machines cherchent le profit en employant des salariés.",
+        "Le prolétariat est la classe des ouvriers qui n’ont que leur travail ; un syndicat défend les intérêts des travailleurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de productivité",
+      "enonce": "Un fileur manuel produit 2 kg de fil par jour, une machine 50 kg. Par combien la production est-elle multipliée ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{50}{2} = 25$.",
+        "La production est multipliée par vingt-cinq.",
+        "Cette efficacité fait chuter les prix et ruine de nombreux artisans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l’Angleterre ?",
+      "enonce": "Expliquez pourquoi la révolution industrielle commence en Angleterre.",
+      "corrige_etapes": [
+        "Le pays possède du charbon et du fer en abondance, et des capitaux issus du commerce colonial.",
+        "Il a une flotte, des ports, des colonies et des banques solides.",
+        "Les campagnes fournissent une main-d’œuvre abondante, et la société encourage l’esprit d’entreprise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La condition ouvrière",
+      "enonce": "Décrivez la vie des ouvriers au début du XIXe siècle et les réponses apportées.",
+      "corrige_etapes": [
+        "Ils travaillent 12 à 15 heures par jour, y compris les enfants, pour de faibles salaires et dans des conditions dangereuses.",
+        "Ils habitent des quartiers insalubres et sont touchés par les épidémies.",
+        "Ils créent des syndicats et font grève ; des lois sociales (Factory Acts de 1833 et 1847) limitent le travail des enfants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un monde transformé",
+      "enonce": "Sujet : montrez comment la première révolution industrielle transforme l’économie et la société.",
+      "corrige_etapes": [
+        "Introduction : à partir de 1760-1780, l’Angleterre passe du travail manuel à la machine.",
+        "Première partie : innovations (vapeur de Watt, charbon, fer, métier mécanique, locomotive), usines, banques et capitalisme industriel.",
+        "Deuxième partie : bourgeoisie enrichie, prolétariat exploité, villes surpeuplées ; réponses : syndicats, lois sociales, socialisme de Marx et Engels (1848).",
+        "Conclusion : l’industrie cherche des matières premières et des marchés dans les colonies, ce qui prépare la conquête de l’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quel pays commence la révolution industrielle ?",
+      "options": [
+        "L’Angleterre",
+        "Le Sénégal",
+        "Le Brésil",
+        "Le Japon"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Angleterre, vers 1760-1780."
+    },
+    {
+      "question": "Qui perfectionne la machine à vapeur en 1769 ?",
+      "options": [
+        "James Watt",
+        "George Stephenson",
+        "Bessemer",
+        "Arkwright"
+      ],
+      "correctIndex": 0,
+      "explanation": "James Watt."
+    },
+    {
+      "question": "Quelle énergie alimente les premières machines ?",
+      "options": [
+        "Le charbon",
+        "Le pétrole",
+        "L’uranium",
+        "Le vent seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le charbon, qui produit la vapeur."
+    },
+    {
+      "question": "Quelle ligne de chemin de fer ouvre en 1830 ?",
+      "options": [
+        "Liverpool-Manchester",
+        "Dakar-Saint-Louis",
+        "Paris-Lyon",
+        "Londres-Édimbourg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liverpool-Manchester."
+    },
+    {
+      "question": "Qu’est-ce que le prolétariat ?",
+      "options": [
+        "La classe ouvrière",
+        "La noblesse",
+        "Le clergé",
+        "Les marchands"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les ouvriers, qui n’ont que leur travail."
+    },
+    {
+      "question": "Quelle durée de travail quotidienne est fréquente ?",
+      "options": [
+        "12 à 15 heures",
+        "2 heures",
+        "5 heures",
+        "8 heures légales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Très longues journées."
+    },
+    {
+      "question": "Quelles lois limitent le travail des enfants en Angleterre ?",
+      "options": [
+        "Les Factory Acts",
+        "Le Code noir",
+        "La Magna Carta",
+        "Le traité de Paris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factory Acts de 1833 et 1847."
+    },
+    {
+      "question": "Qui publie le Manifeste du parti communiste en 1848 ?",
+      "options": [
+        "Marx et Engels",
+        "Watt et Stephenson",
+        "Voltaire et Rousseau",
+        "Faidherbe et Omar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Karl Marx et Friedrich Engels."
+    },
+    {
+      "question": "Qu’est-ce qu’une société par actions ?",
+      "options": [
+        "Une entreprise financée par de nombreux épargnants",
+        "Un syndicat",
+        "Une école",
+        "Une banque d’État"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les actionnaires partagent bénéfices et risques."
+    },
+    {
+      "question": "Quelle ville est un grand centre textile anglais ?",
+      "options": [
+        "Manchester",
+        "Dakar",
+        "Rome",
+        "Lisbonne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Manchester."
+    },
+    {
+      "question": "Quelle ligne de chemin de fer ouvre au Sénégal en 1885 ?",
+      "options": [
+        "Dakar-Saint-Louis",
+        "Dakar-Bamako",
+        "Thiès-Kayes",
+        "Saint-Louis-Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar-Saint-Louis."
+    }
+  ],
+  "fiche_memo": [
+    "Début vers 1760-1780 en Angleterre : charbon, fer, capitaux, colonies.",
+    "Inventions : spinning jenny (1764), vapeur de Watt (1769), métier mécanique (1785), locomotive (1829).",
+    "Usines, banques, sociétés par actions : capitalisme industriel.",
+    "Bourgeoisie riche ; ouvriers 12 à 15 heures par jour, enfants au travail.",
+    "Réponses : syndicats, grèves, Factory Acts (1833, 1847), socialisme (1848).",
+    "L’industrie veut matières premières et marchés : liens avec les colonies."
+  ],
+  "lexique": [
+    {
+      "terme": "Révolution industrielle",
+      "definition": "Passage du travail manuel à la production par machines, à partir de 1760-1780."
+    },
+    {
+      "terme": "Machine à vapeur",
+      "definition": "Machine qui transforme la chaleur du charbon en mouvement."
+    },
+    {
+      "terme": "Usine",
+      "definition": "Établissement où l’on produit avec des machines."
+    },
+    {
+      "terme": "Capitalisme",
+      "definition": "Système où les propriétaires des capitaux cherchent le profit."
+    },
+    {
+      "terme": "Prolétariat",
+      "definition": "Classe sociale des ouvriers."
+    },
+    {
+      "terme": "Syndicat",
+      "definition": "Association qui défend les intérêts des travailleurs."
+    },
+    {
+      "terme": "Socialisme",
+      "definition": "Ensemble d’idées qui demandent plus d’égalité et un partage des richesses."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où commence la révolution industrielle ?",
+      "back": "En Angleterre, vers 1760-1780."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Watt perfectionne-t-il la vapeur ?",
+      "back": "En 1769."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le prolétariat ?",
+      "back": "La classe ouvrière."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1830 ?",
+      "back": "Ouverture de Liverpool-Manchester."
+    },
+    {
+      "tag": "Réponse",
+      "front": "Qui publie le Manifeste en 1848 ?",
+      "back": "Marx et Engels."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment étudier une transformation ?",
+      "back": "Changement, causes, conséquences, effets à long terme."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Comprendre la première révolution industrielle : ses origines en Angleterre, les grandes innovations techniques, la naissance de l’usine et du capitalisme industriel, la société divisée entre bourgeois et ouvriers, et ses liens avec l’Afrique.",
+  "schemas": [
+    {
+      "id": "4e-hist-19-revolution",
+      "titre": "La première révolution industrielle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la première révolution industrielle : innovations techniques (vapeur, charbon, fer, chemin de fer), transformations économiques (usines, banques) et transformations sociales (bourgeoisie, ouvriers)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La première révolution industrielle</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Techniques</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Machine à vapeur (Watt, 1769)</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Charbon, fer, acier</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Métier à tisser mécanique</text><text x=\"127\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Locomotive, bateau à vapeur</text><text x=\"127\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Angleterre, dès 1760-1780</text>\n  <line x1=\"240\" y1=\"110\" x2=\"248\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,102 262,110 248,118\" fill=\"#0F172A\"/>\n  <rect x=\"265\" y=\"40\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"372\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Économie</text><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Usines de centaines d’ouvriers</text><text x=\"372\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Banques, sociétés par actions</text><text x=\"372\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chemins de fer, grands ports</text><text x=\"372\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marchés mondiaux et colonies</text><text x=\"372\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Capitalisme industriel</text>\n  <line x1=\"485\" y1=\"110\" x2=\"493\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,102 507,110 493,118\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"40\" width=\"190\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Société</text><text x=\"605\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bourgeoisie d’affaires</text><text x=\"605\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ouvriers (prolétariat)</text><text x=\"605\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes qui grossissent</text><text x=\"605\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Syndicats, idées socialistes</text><text x=\"605\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Deux classes opposées</text>\n  <rect x=\"20\" y=\"200\" width=\"680\" height=\"85\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Et l’Afrique ?</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’industrie achète de l’arachide, de l’huile de palme, du coton, du caoutchouc</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Elle vend des tissus, des armes, des machines</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chemin de fer Dakar-Saint-Louis (1885) : même logique d’exportation</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Du travail manuel à la machine : un tournant du monde moderne</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Techniques : vapeur de Watt (1769), charbon, fer, métier mécanique, locomotive."
+        },
+        {
+          "num": 2,
+          "label": "Économie : usines, banques, sociétés par actions, capitalisme industriel."
+        },
+        {
+          "num": 3,
+          "label": "Société : bourgeoisie et ouvriers, puis syndicats, lois sociales et idées socialistes."
+        }
+      ]
+    }
+  ]
+}

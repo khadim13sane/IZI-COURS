@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-20-lumieres-xviiie",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Le mouvement des idées au XVIIIe siècle",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir le mouvement des Lumières.",
+    "Associer Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert à leurs idées.",
+    "Expliquer comment les idées circulent malgré la censure.",
+    "Montrer l’influence des Lumières sur les révolutions et sur la critique de l’esclavage."
+  ],
+  "prerequis": [
+    "La monarchie absolue et les trois ordres.",
+    "Le mouvement abolitionniste (chapitre 8).",
+    "Savoir lire un court extrait de texte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que veut dire « Lumières » ?",
+      "options": [
+        "Éclairer le monde par la raison",
+        "Inventer l’électricité",
+        "Créer des bougies",
+        "Voyager de nuit"
+      ],
+      "correctIndex": 0,
+      "explanation": "La lumière de la raison contre l’ignorance."
+    },
+    {
+      "question": "Qui dirige un pays dans une monarchie absolue ?",
+      "options": [
+        "Un roi aux pouvoirs très étendus",
+        "Un président élu",
+        "Un conseil de villageois",
+        "Un juge seul"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le roi concentre tous les pouvoirs."
+    },
+    {
+      "question": "Que fait un philosophe ?",
+      "options": [
+        "Il réfléchit et écrit sur le monde",
+        "Il construit des navires",
+        "Il cultive des champs",
+        "Il commande une armée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il réfléchit sur la société et la vérité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Éclairer le monde par la raison",
+      "introduction": [
+        "Au XVIIIe siècle, en Europe, un mouvement d’idées appelé les Lumières remet en cause l’ordre ancien : il défend la raison, la liberté et le progrès."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un siècle de remise en question",
+          "contenu": [
+            "Le **XVIIIe siècle** est appelé « siècle des **Lumières** ». Des écrivains, des savants et des penseurs, appelés **philosophes**, veulent **éclairer** les esprits par la **raison** et la **science**, contre l’ignorance, les superstitions et l’intolérance. Ils critiquent la **monarchie absolue de droit divin**, où le roi tient son pouvoir de Dieu, les **privilèges** de la noblesse et du clergé, l’inégalité devant la justice, la **censure** et l’emprisonnement arbitraire.",
+            "Ils s’appuient sur les progrès scientifiques du siècle précédent : **Newton** a découvert la gravitation, **Descartes** a défendu le doute méthodique, **Locke** a affirmé les droits naturels. Les philosophes pensent que l’être humain, grâce à la raison, peut améliorer sa vie et construire une société plus juste. Ils défendent la **liberté** de pensée et d’expression, l’**égalité** devant la loi, la **tolérance** religieuse et le **progrès**."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les grands philosophes",
+          "contenu": [
+            "**Montesquieu** (1689-1755), dans *De l’esprit des lois* (1748), explique que, pour éviter la tyrannie, les pouvoirs doivent être séparés : le **pouvoir législatif** fait les lois, le **pouvoir exécutif** les applique, le **pouvoir judiciaire** juge. Il écrit : « Il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » **Voltaire** (1694-1778), auteur du *Traité sur la tolérance* (1763) après l’affaire Calas, défend la liberté d’expression, la tolérance religieuse et se bat contre les injustices. **Jean-Jacques Rousseau** (1712-1778), dans *Du contrat social* (1762), affirme que la **souveraineté** appartient au **peuple** et que la loi doit exprimer la **volonté générale**.",
+            "**Denis Diderot** (1713-1784) et **Jean d’Alembert** (1717-1783) dirigent l’***Encyclopédie*** (1751-1772), un immense ouvrage de 35 volumes qui rassemble les connaissances de leur temps : sciences, arts, métiers, philosophie. Malgré la censure, elle est diffusée dans toute l’Europe. Elle montre que le savoir doit être accessible à tous et non réservé à une élite. Chaque philosophe a donc une idée-clé, qu’il faut savoir distinguer."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Montesquieu (séparation des pouvoirs) et Rousseau (souveraineté du peuple et contrat social). Ne dites pas que tous les philosophes veulent une république : beaucoup acceptent un roi éclairé. Enfin, n’oubliez pas que certains penseurs des Lumières ont aussi tenu des propos racistes ou ont toléré l’esclavage : il faut rester critique.",
+          "tableau": {
+            "titre": "Les grands philosophes des Lumières",
+            "headers": [
+              "Philosophe",
+              "Œuvre",
+              "Idée essentielle"
+            ],
+            "rows": [
+              [
+                "Montesquieu",
+                "De l’esprit des lois (1748)",
+                "Séparation des trois pouvoirs"
+              ],
+              [
+                "Voltaire",
+                "Traité sur la tolérance (1763)",
+                "Liberté d’expression et tolérance"
+              ],
+              [
+                "Rousseau",
+                "Du contrat social (1762)",
+                "Souveraineté du peuple, volonté générale"
+              ],
+              [
+                "Diderot et d’Alembert",
+                "Encyclopédie (1751-1772)",
+                "Diffuser tous les savoirs"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-20-philosophes"
+      ]
+    },
+    {
+      "titre": "La diffusion des idées",
+      "introduction": [
+        "Les idées des Lumières ne restent pas dans les livres : elles circulent dans la société et préparent des changements politiques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Salons, cafés, journaux et académies",
+          "contenu": [
+            "À Paris, à Londres, à Berlin ou à Genève, les idées se discutent dans les **salons**, tenus par des femmes cultivées (madame Geoffrin, madame du Deffand), dans les **cafés**, les **académies**, les **loges** et les **sociétés savantes**. Les **journaux** et les **brochures** les diffusent auprès d’un public plus large. Les **correspondances** entre savants et la **traduction** des livres favorisent la circulation. Le français est la langue de l’élite européenne.",
+            "Le pouvoir cherche à contrôler cette circulation. La **censure royale** interdit des livres, fait saisir des exemplaires ou emprisonne des auteurs (Diderot est enfermé en 1749, Voltaire est contraint à l’exil). Mais les livres sont imprimés à l’étranger (Hollande, Suisse), introduits clandestinement et lus à voix haute. La censure ne parvient pas à arrêter la propagation des idées."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des « despotes éclairés » aux révolutions",
+          "contenu": [
+            "Certains souverains, comme **Frédéric II** de Prusse, **Catherine II** de Russie ou **Joseph II** d’Autriche, s’inspirent des Lumières : ils réforment la justice, encouragent l’éducation et la tolérance. On les appelle **despotes éclairés**, mais ils gardent tous le pouvoir absolu. Ailleurs, les idées conduisent à de véritables révolutions. Les colons américains s’en inspirent pour proclamer leur indépendance en **1776**, avec Jefferson. En France, elles inspirent les revendications de **1789** et la **Déclaration des droits de l’homme et du citoyen**.",
+            "Les Lumières influencent donc profondément le monde moderne : séparation des pouvoirs dans les constitutions, souveraineté du peuple, droits de l’homme, liberté de la presse. De nombreux États, dont le Sénégal, inscrivent dans leur constitution la séparation des pouvoirs législatif, exécutif et judiciaire, une idée héritée de Montesquieu. Les principes d’égalité et de liberté sont aussi présents dans la devise de la République française, que l’on retrouvera dans les débats coloniaux."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée de publication",
+              "enonce": "L’Encyclopédie est publiée de 1751 à 1772. Combien d’années a-t-il fallu pour la publier ?",
+              "etapes": [
+                "$1772 - 1751 = 21$."
+              ],
+              "conclusion": "Il a fallu 21 ans pour publier les 35 volumes, malgré la censure et les arrestations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Lumières, esclavage et colonies",
+      "introduction": [
+        "Les Lumières ont un rapport complexe avec l’esclavage et la colonisation, qu’il faut examiner avec nuance."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des critiques de la traite",
+          "contenu": [
+            "Plusieurs philosophes dénoncent la traite et l’esclavage. **Montesquieu**, dans *De l’esprit des lois*, ironise sur ceux qui justifient l’esclavage. **Voltaire** critique la traite dans *Candide* (1759), où un esclave mutilé de Surinam rappelle le prix du sucre en Europe. L’**abbé Raynal** publie en 1770 une *Histoire des deux Indes*, très critique envers la colonisation. **Condorcet**, en 1781, dans ses *Réflexions sur l’esclavage des nègres*, demande l’abolition. La **Société des Amis des Noirs** (1788) rassemble des militants abolitionnistes. Ces idées contribuent au mouvement abolitionniste étudié au chapitre 8.",
+            "Elles nourrissent aussi les révoltes d’esclaves, comme celle de Saint-Domingue, qui invoque l’égalité et la liberté proclamées en 1789. Les Lumières ont donc fourni des armes intellectuelles à ceux qui luttaient contre l’esclavage. Ces idées atteignent même le Sénégal : en 1789, les habitants de Saint-Louis rédigent un cahier de doléances, signe que ces débats sont connus jusque sur les rives du fleuve Sénégal."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Des contradictions",
+          "contenu": [
+            "Les Lumières ne sont pourtant pas uniformes. Des penseurs, comme Voltaire dans certains textes, ou le philosophe **Kant**, ont tenu des propos racistes sur les Africains. Des intellectuels ont investi dans des compagnies de commerce. Beaucoup de défenseurs de la liberté ont accepté de maintenir l’esclavage dans les colonies, par intérêt économique ou par conformisme. Il a fallu les luttes des esclaves eux-mêmes pour que l’égalité soit étendue aux Noirs.",
+            "Ces contradictions nous apprennent à lire les textes avec un esprit critique : un texte d’une époque peut contenir à la fois des idées avancées et des préjugés. Dans les sociétés actuelles, on retient des Lumières leur idéal de liberté, de raison et d’égalité, mais on reconnaît aussi qu’il a fallu un long combat pour que ces idéaux s’appliquent à toute l’humanité."
+          ],
+          "methode": {
+            "titre": "Associer un auteur à ses idées",
+            "etapes": [
+              "Retenir le nom, l’œuvre et la date.",
+              "Retenir une idée-clé en une phrase.",
+              "Relier l’idée à une conséquence concrète (institution, loi, révolution).",
+              "Éviter les confusions avec un autre auteur proche."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer auteurs et idées",
+      "enonce": "Associez : Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert à leur œuvre et à leur idée principale.",
+      "corrige_etapes": [
+        "Montesquieu : De l’esprit des lois (1748), séparation des trois pouvoirs.",
+        "Voltaire : Traité sur la tolérance (1763), liberté d’expression ; Rousseau : Du contrat social (1762), souveraineté du peuple.",
+        "Diderot et d’Alembert : Encyclopédie (1751-1772), diffusion de tous les savoirs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : philosophe, censure, tolérance, souveraineté.",
+      "corrige_etapes": [
+        "Un philosophe des Lumières est un penseur qui veut éclairer la société par la raison.",
+        "La censure est le contrôle des écrits par le pouvoir, qui peut les interdire.",
+        "La tolérance est le respect des opinions et des religions des autres ; la souveraineté est le pouvoir suprême dans l’État."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "L’Encyclopédie paraît de 1751 à 1772. Combien d’années dure la publication ?",
+      "corrige_etapes": [
+        "On soustrait : $1772 - 1751 = 21$ ans.",
+        "La publication dure donc vingt et un ans.",
+        "Malgré la censure, l’ouvrage est achevé et diffusé dans toute l’Europe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Montesquieu ou Rousseau ?",
+      "enonce": "Expliquez la différence entre l’idée de Montesquieu et celle de Rousseau.",
+      "corrige_etapes": [
+        "Montesquieu veut séparer le législatif, l’exécutif et le judiciaire pour éviter qu’un seul homme abuse du pouvoir.",
+        "Rousseau affirme que le peuple est souverain et que la loi exprime la volonté générale.",
+        "La première idée organise le pouvoir, la seconde fonde sa légitimité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les Lumières et l’esclavage",
+      "enonce": "Montrez que les Lumières ont à la fois critiqué et toléré l’esclavage.",
+      "corrige_etapes": [
+        "Montesquieu, Voltaire dans Candide, Raynal et Condorcet dénoncent la traite ; la Société des Amis des Noirs naît en 1788.",
+        "Mais certains penseurs ont tenu des propos racistes ou accepté l’esclavage colonial pour des raisons économiques.",
+        "Il a fallu la lutte des esclaves, comme à Saint-Domingue, pour que l’égalité soit étendue aux Noirs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le siècle des Lumières",
+      "enonce": "Sujet : présentez le mouvement des Lumières et montrez son influence.",
+      "corrige_etapes": [
+        "Introduction : au XVIIIe siècle, des philosophes veulent éclairer la société par la raison contre l’absolutisme et les privilèges.",
+        "Première partie : grandes idées et auteurs (Montesquieu, Voltaire, Rousseau, Diderot et d’Alembert), liberté, égalité, tolérance, progrès.",
+        "Deuxième partie : diffusion par les salons, cafés, journaux malgré la censure ; influence sur les révolutions américaine (1776) et française (1789), sur la critique de la traite.",
+        "Conclusion : les Lumières fondent les droits de l’homme et la séparation des pouvoirs, mais leur application à tous a demandé de nouveaux combats."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle œuvre expose la séparation des pouvoirs ?",
+      "options": [
+        "De l’esprit des lois",
+        "Du contrat social",
+        "Candide",
+        "L’Encyclopédie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Montesquieu, en 1748."
+    },
+    {
+      "question": "Qui écrit Du contrat social ?",
+      "options": [
+        "Rousseau",
+        "Montesquieu",
+        "Voltaire",
+        "Diderot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jean-Jacques Rousseau, en 1762."
+    },
+    {
+      "question": "Qui défend la tolérance après l’affaire Calas ?",
+      "options": [
+        "Voltaire",
+        "Rousseau",
+        "Montesquieu",
+        "Louis XIV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voltaire, en 1763."
+    },
+    {
+      "question": "Qui dirige l’Encyclopédie ?",
+      "options": [
+        "Diderot et d’Alembert",
+        "Montesquieu et Voltaire",
+        "Rousseau et Condorcet",
+        "Newton et Locke"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diderot et d’Alembert."
+    },
+    {
+      "question": "Quels sont les trois pouvoirs de Montesquieu ?",
+      "options": [
+        "Législatif, exécutif, judiciaire",
+        "Royal, noble, clergé",
+        "Militaire, religieux, financier",
+        "Local, régional, national"
+      ],
+      "correctIndex": 0,
+      "explanation": "Législatif, exécutif, judiciaire."
+    },
+    {
+      "question": "Qu’est-ce que la censure ?",
+      "options": [
+        "Le contrôle des écrits par le pouvoir",
+        "Une fête",
+        "Un impôt",
+        "Une danse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle peut interdire un livre."
+    },
+    {
+      "question": "Où se discutent les idées nouvelles ?",
+      "options": [
+        "Dans les salons et les cafés",
+        "Dans les forêts",
+        "Dans les navires seulement",
+        "Dans les prisons uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Salons, cafés, académies, journaux."
+    },
+    {
+      "question": "Qui publie en 1781 des Réflexions sur l’esclavage des nègres ?",
+      "options": [
+        "Condorcet",
+        "Louis XIV",
+        "Colbert",
+        "Napoléon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Condorcet."
+    },
+    {
+      "question": "Quelle société abolitionniste naît en 1788 ?",
+      "options": [
+        "Les Amis des Noirs",
+        "La Compagnie des Indes",
+        "La Ligue",
+        "Les Jacobins"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Société des Amis des Noirs."
+    },
+    {
+      "question": "Quel roi est un « despote éclairé » de Prusse ?",
+      "options": [
+        "Frédéric II",
+        "Louis XVI",
+        "Soliman",
+        "Henri IV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frédéric II."
+    },
+    {
+      "question": "Quelle idée du Sénégal vient de Montesquieu ?",
+      "options": [
+        "La séparation des pouvoirs",
+        "La devise nationale",
+        "Le drapeau",
+        "L’hymne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est inscrite dans la Constitution."
+    }
+  ],
+  "fiche_memo": [
+    "Lumières : raison, liberté, égalité, tolérance, progrès contre l’absolutisme et les privilèges.",
+    "Montesquieu (1748) : séparation des pouvoirs ; Voltaire (1763) : tolérance ; Rousseau (1762) : souveraineté du peuple.",
+    "Encyclopédie (1751-1772) de Diderot et d’Alembert : tous les savoirs.",
+    "Diffusion : salons, cafés, académies, journaux, malgré la censure.",
+    "Influence : révolutions de 1776 et 1789, critique de la traite (Condorcet, Amis des Noirs).",
+    "Contradictions : racisme de certains penseurs, esclavage maintenu dans les colonies."
+  ],
+  "lexique": [
+    {
+      "terme": "Lumières",
+      "definition": "Mouvement d’idées du XVIIIe siècle fondé sur la raison et la liberté."
+    },
+    {
+      "terme": "Philosophe",
+      "definition": "Penseur qui réfléchit sur la société et la vérité."
+    },
+    {
+      "terme": "Monarchie absolue",
+      "definition": "Régime où le roi concentre tous les pouvoirs."
+    },
+    {
+      "terme": "Séparation des pouvoirs",
+      "definition": "Répartition du pouvoir entre législatif, exécutif et judiciaire."
+    },
+    {
+      "terme": "Souveraineté du peuple",
+      "definition": "Idée que le pouvoir appartient au peuple."
+    },
+    {
+      "terme": "Censure",
+      "definition": "Contrôle et interdiction des écrits par le pouvoir."
+    },
+    {
+      "terme": "Encyclopédie",
+      "definition": "Grand ouvrage qui rassemble les connaissances du XVIIIe siècle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Auteur",
+      "front": "Qui écrit De l’esprit des lois ?",
+      "back": "Montesquieu, en 1748."
+    },
+    {
+      "tag": "Auteur",
+      "front": "Qui écrit Du contrat social ?",
+      "back": "Rousseau, en 1762."
+    },
+    {
+      "tag": "Idée",
+      "front": "Idée-clé de Voltaire ?",
+      "back": "La tolérance et la liberté d’expression."
+    },
+    {
+      "tag": "Œuvre",
+      "front": "Qu’est-ce que l’Encyclopédie ?",
+      "back": "Un ouvrage qui rassemble tous les savoirs, 1751-1772."
+    },
+    {
+      "tag": "Notion",
+      "front": "Les trois pouvoirs ?",
+      "back": "Législatif, exécutif, judiciaire."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment associer un auteur à ses idées ?",
+      "back": "Nom, œuvre, idée-clé, conséquence."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Méthodes et transformations du monde du XVIIIe au XIXe siècle",
+  "resume_court": "Définir le mouvement des Lumières, associer chaque grand philosophe à son idée principale, comprendre comment les idées circulent malgré la censure et en mesurer les effets politiques, y compris sur le débat sur l’esclavage.",
+  "schemas": [
+    {
+      "id": "4e-hist-20-philosophes",
+      "titre": "Les grands philosophes des Lumières",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des Lumières : quatre grands penseurs, Montesquieu (séparation des pouvoirs), Voltaire (tolérance), Rousseau (souveraineté du peuple), Diderot et d’Alembert (Encyclopédie), et diffusion des idées\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le siècle des Lumières</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Montesquieu</text><text x=\"100\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Esprit des lois (1748)</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Séparation des pouvoirs :</text><text x=\"100\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">législatif, exécutif,</text><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">judiciaire</text>\n  <rect x=\"190\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Voltaire</text><text x=\"270\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traité sur la tolérance</text><text x=\"270\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(1763)</text><text x=\"270\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liberté d’expression,</text><text x=\"270\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tolérance religieuse</text>\n  <rect x=\"360\" y=\"40\" width=\"160\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"440\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Rousseau</text><text x=\"440\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Contrat social (1762)</text><text x=\"440\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Souveraineté du peuple,</text><text x=\"440\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">loi = volonté générale</text>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Diderot, d’Alembert</text><text x=\"615\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Encyclopédie</text><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(1751-1772)</text><text x=\"615\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rassembler tous</text><text x=\"615\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les savoirs</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"105\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comment les idées circulent</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Salons, cafés, académies, loges, journaux, livres, correspondances</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Censure royale contournée : impressions à l’étranger, circulation clandestine</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Effets : révolution américaine (1776), Révolution française (1789)</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Critique de la traite : Montesquieu, Voltaire, Condorcet, abbé Raynal</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ne pas confondre : Montesquieu = pouvoirs ; Rousseau = peuple souverain</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Montesquieu : séparation des trois pouvoirs. Voltaire : tolérance et liberté d’expression."
+        },
+        {
+          "num": 2,
+          "label": "Rousseau : souveraineté du peuple. Diderot et d’Alembert : l’Encyclopédie."
+        },
+        {
+          "num": 3,
+          "label": "Les idées circulent par les salons, les cafés, les journaux, malgré la censure, et préparent les révolutions."
+        }
+      ]
+    }
+  ]
+}

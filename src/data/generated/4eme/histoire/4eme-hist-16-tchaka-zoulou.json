@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-16-tchaka-zoulou",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Tchaka et le mouvement zoulou",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer le royaume zoulou en Afrique australe au début du XIXe siècle.",
+    "Expliquer les innovations militaires et politiques de Tchaka.",
+    "Comprendre les conséquences régionales du Mfecane.",
+    "Décrire la fin de Tchaka et le destin du royaume zoulou."
+  ],
+  "prerequis": [
+    "Savoir situer l’Afrique australe sur une carte.",
+    "Les États africains au XIXe siècle (chapitres 10 à 15).",
+    "Notions d’armée, de régiment et de migration."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel pays actuel vivent les Zoulous ?",
+      "options": [
+        "L’Afrique du Sud",
+        "Le Sénégal",
+        "Le Maroc",
+        "Le Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout dans la province du KwaZulu-Natal."
+    },
+    {
+      "question": "Que signifie le mot « Mfecane » ?",
+      "options": [
+        "Écrasement, bouleversement",
+        "Paix",
+        "Mariage",
+        "Récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mot zoulou évoque un écrasement ou une dispersion."
+    },
+    {
+      "question": "Quelle arme courte remplace la lance de jet ?",
+      "options": [
+        "La sagaie à lame large",
+        "Le fusil",
+        "L’arc",
+        "Le canon"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’iklwa, sagaie courte pour le combat rapproché."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Tchaka, bâtisseur d’un État",
+      "introduction": [
+        "À l’autre bout du continent, dans le sud-est de l’Afrique, un chef de guerre transforme au début du XIXe siècle un petit clan en royaume puissant : c’est Tchaka, ou Shaka, roi des Zoulous."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "D’un petit clan à un royaume",
+          "contenu": [
+            "Les **Zoulous** appartiennent au groupe des peuples **nguni**, éleveurs et cultivateurs installés entre l’océan Indien et les montagnes du Drakensberg, dans l’actuel **Natal**. Au début du XIXe siècle, la région est surpeuplée, les pâturages manquent et des clans rivaux se disputent le bétail. Plusieurs chefs essaient de s’imposer, comme **Dingiswayo**, chef des Mthethwa, qui organise une confédération.",
+            "**Tchaka**, né vers 1787, fils d’un chef zoulou et d’une mère rejetée par sa famille, est élevé chez les Mthethwa et devient un redoutable guerrier. En **1816**, après la mort de son père, il prend la tête du clan zoulou, alors très petit. Après la mort de Dingiswayo (vers 1818), il bat ses rivaux, absorbe leurs clans et fonde un royaume unifié, dont la capitale est **kwaBulawayo**. En une dizaine d’années, il étend son autorité sur un vaste territoire, peuplé de plusieurs centaines de milliers d’habitants."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une nouvelle organisation du pouvoir",
+          "contenu": [
+            "Tchaka ne se contente pas de conquérir : il **réorganise** la société. Il brise l’autorité des chefs de clan et met tous les hommes au service du roi. Les jeunes sont enrôlés par **classes d’âge** dans des **régiments** (*amabutho*), qui vivent dans des camps militaires, ne se marient qu’avec l’autorisation du roi et obéissent à une discipline sévère. Les vaincus sont intégrés au royaume, et leurs jeunes rejoignent l’armée zouloue, ce qui renforce l’unité.",
+            "Le roi dispose ainsi d’une armée permanente, fidèle à lui seul, financée par le butin de guerre et par le bétail confisqué. Des chefs de district, nommés par lui, administrent le royaume. Le souverain rend aussi la justice et dirige les grandes cérémonies, comme la fête des premiers fruits. Ces réformes font du royaume zoulou un des États les mieux organisés d’Afrique australe."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que Tchaka a « inventé » la guerre en Afrique : ses innovations sont une adaptation de pratiques existantes, poussées avec une grande rigueur. Ne confondez pas Zoulous et Boers : les Zoulous sont un peuple africain, les Boers des colons d’origine néerlandaise. Enfin, ne datez pas Tchaka du XVIIIe siècle : il règne de 1816 à 1828.",
+          "tableau": {
+            "titre": "Les réformes de Tchaka",
+            "headers": [
+              "Domaine",
+              "Réforme",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Armée",
+                "Régiments par classes d’âge",
+                "Discipline et loyauté envers le roi"
+              ],
+              [
+                "Armement",
+                "Sagaie courte et grand bouclier",
+                "Combat rapproché efficace"
+              ],
+              [
+                "Tactique",
+                "Tête de buffle",
+                "Encerclement de l’ennemi"
+              ],
+              [
+                "Pouvoir",
+                "Autorité des chefs de clan réduite",
+                "Royaume unifié"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-16-buffle"
+      ]
+    },
+    {
+      "titre": "Une armée révolutionnaire",
+      "introduction": [
+        "La puissance de Tchaka repose sur une réforme militaire profonde, qui inspire encore l’étude de l’histoire des guerres africaines."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Armes et tactiques",
+          "contenu": [
+            "Tchaka remplace la longue **lance de jet**, qu’on lance de loin avant de fuir, par une **sagaie courte** à large lame, l’**iklwa**, qu’on utilise pour frapper de près. Les guerriers portent un grand **bouclier** en peau de bœuf (*isihlangu*), qui protège le corps et permet de repousser l’ennemi. Ils s’entraînent à marcher pieds nus sur de longues distances, jusqu’à cinquante kilomètres par jour, pour surprendre l’adversaire.",
+            "Il invente aussi la tactique dite de la **tête de buffle** : l’armée est divisée en trois parties. Le **centre** (la « poitrine ») attaque de front pour fixer l’ennemi. Deux **ailes** (les « cornes ») le contournent rapidement pour l’encercler. La **réserve** (les « reins »), placée en arrière, intervient là où c’est nécessaire. Cette manœuvre permet de battre des armées bien plus nombreuses, mais elle demande une discipline très forte."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un pouvoir autoritaire",
+          "contenu": [
+            "Le règne de Tchaka est brutal. Il punit sévèrement la désobéissance, et il fait exécuter des opposants réels ou supposés. Les guerres qu’il mène, sans cesse renouvelées, épuisent la population. Après la mort de sa mère Nandi, en 1827, il impose un deuil extrême, avec des exécutions, qui choque même ses proches. Les historiens discutent de la part de légende dans ces récits, car beaucoup ont été écrits par des Européens hostiles.",
+            "Il est assassiné en **1828** par ses demi-frères **Dingane** et **Mhlangana**, lassés de sa dureté, qui lui reprochent aussi de n’avoir pas laissé d’héritier. Dingane devient roi. Le royaume zoulou survit à Tchaka, mais il est désormais menacé par les colons européens."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance de marche",
+              "enonce": "Un régiment zoulou marche 50 km par jour pendant 4 jours. Quelle distance parcourt-il ?",
+              "etapes": [
+                "$50 \\times 4 = 200$."
+              ],
+              "conclusion": "Le régiment parcourt 200 km en quatre jours, ce qui lui donne un grand avantage de vitesse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le Mfecane et le destin du royaume zoulou",
+      "introduction": [
+        "Les conquêtes de Tchaka et la pression sur les peuples voisins provoquent des migrations massives en Afrique australe et centrale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le Mfecane : un bouleversement régional",
+          "contenu": [
+            "Le **Mfecane** (« écrasement »), de 1815 à 1840 environ, désigne la période de guerres et de déplacements de populations qui suit la montée du royaume zoulou. Les clans vaincus ou menacés fuient et fondent à leur tour de nouveaux États, en utilisant souvent des méthodes zouloues. **Mzilikazi** et ses **Ndébélé** s’installent au Transvaal puis dans l’actuel Zimbabwe. **Moshoeshoe** rassemble des réfugiés dans les montagnes et fonde le royaume des **Basotho** (Lesotho). **Soshangane** crée l’État de **Gaza** au Mozambique. Les **Ngoni** de Zwangendaba migrent jusqu’au Malawi et à la Tanzanie.",
+            "Les conséquences sont lourdes : des régions entières sont dépeuplées, des peuples sont dispersés, des royaumes naissent et disparaissent. Les historiens modernes pensent que les causes du Mfecane ne sont pas seulement le rôle de Tchaka : la sécheresse, la pression démographique et le commerce avec les Portugais et les Européens du Cap jouent aussi un rôle."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les Zoulous face aux Boers et aux Britanniques",
+          "contenu": [
+            "Après 1835, les **Boers**, colons d’origine néerlandaise venus de la colonie du Cap, migrent vers l’intérieur (le **Grand Trek**) et se heurtent aux Zoulous. En **1838**, ils battent l’armée de Dingane à **Blood River**. Plus tard, les Britanniques s’installent au Natal. En **1879**, les Zoulous du roi **Cetshwayo** infligent une grande défaite à une armée britannique à **Isandlwana**, mais ils sont vaincus quelques mois plus tard à **Ulundi**. Le royaume est annexé par les Britanniques en 1887.",
+            "Aujourd’hui, les Zoulous forment le peuple le plus nombreux d’Afrique du Sud, avec près de dix millions de personnes. Tchaka est considéré comme un héros national par beaucoup, et son nom est donné à des rues, à des aéroports et à des établissements. Au Sénégal, la poésie de Léopold Sédar Senghor, avec son poème *Chaka*, a fait de lui un symbole du grand roi africain, ce qui montre que son histoire dépasse les frontières de l’Afrique australe."
+          ],
+          "methode": {
+            "titre": "Mener une étude de cas",
+            "etapes": [
+              "Situer le cas dans l’espace et le temps (Natal, 1816-1828).",
+              "Expliquer comment le chef arrive au pouvoir et ce qu’il innove.",
+              "Décrire les conséquences régionales (Mfecane) avec des exemples.",
+              "Conclure sur la portée et les limites de son action."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer et dater",
+      "enonce": "Où se trouve le royaume zoulou ? Donnez la date de l’arrivée au pouvoir de Tchaka et celle de sa mort.",
+      "corrige_etapes": [
+        "Le royaume zoulou est en Afrique australe, dans l’actuel Natal, en Afrique du Sud.",
+        "Tchaka prend la tête du clan zoulou en 1816.",
+        "Il est assassiné en 1828 par ses demi-frères Dingane et Mhlangana."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : impi ou régiment, iklwa, Mfecane, classe d’âge.",
+      "corrige_etapes": [
+        "Un régiment (amabutho) est un groupe de guerriers de même âge, sous les ordres du roi.",
+        "L’iklwa est la sagaie courte à large lame utilisée pour le combat rapproché.",
+        "Le Mfecane désigne les guerres et migrations des années 1815-1840 ; une classe d’âge regroupe des jeunes nés à la même époque."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années dure le règne de Tchaka (1816-1828) ?",
+      "corrige_etapes": [
+        "On soustrait : $1828 - 1816 = 12$ ans.",
+        "Son règne dure douze ans.",
+        "En si peu de temps, il crée un royaume puissant et provoque le Mfecane."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La tête de buffle",
+      "enonce": "Expliquez comment fonctionne la tactique de la tête de buffle.",
+      "corrige_etapes": [
+        "La poitrine, au centre, attaque de front et fixe l’ennemi.",
+        "Les deux cornes, sur les côtés, le contournent rapidement et l’encerclent.",
+        "La réserve, à l’arrière, intervient si besoin ; la discipline des régiments rend la manœuvre possible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les effets du Mfecane",
+      "enonce": "Citez trois conséquences du Mfecane.",
+      "corrige_etapes": [
+        "Des peuples fuient et se dispersent, ce qui dépeuple certaines régions.",
+        "De nouveaux royaumes naissent : Ndébélé de Mzilikazi, Basotho de Moshoeshoe, Gaza de Soshangane.",
+        "Les Ngoni migrent jusqu’au Malawi et à la Tanzanie, ce qui étend les méthodes zouloues."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Tchaka, roi des Zoulous",
+      "enonce": "Sujet : présentez l’œuvre de Tchaka et ses conséquences en Afrique australe.",
+      "corrige_etapes": [
+        "Introduction : en 1816, Tchaka prend la tête d’un petit clan zoulou du Natal.",
+        "Première partie : unification du royaume, régiments par classes d’âge, sagaie courte, grand bouclier, tactique de la tête de buffle, pouvoir autoritaire.",
+        "Deuxième partie : le Mfecane, migrations des Ndébélé, des Basotho, des Gaza et des Ngoni, mort de Tchaka en 1828, puis guerres contre les Boers (Blood River, 1838) et les Britanniques (Isandlwana et Ulundi, 1879).",
+        "Conclusion : Tchaka reste un symbole du grand roi africain, comme dans le poème de Senghor."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année Tchaka prend-il la tête des Zoulous ?",
+      "options": [
+        "1816",
+        "1776",
+        "1852",
+        "1891"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1816."
+    },
+    {
+      "question": "En quelle année est-il assassiné ?",
+      "options": [
+        "1828",
+        "1816",
+        "1838",
+        "1879"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1828."
+    },
+    {
+      "question": "Quelle tactique invente-t-il ?",
+      "options": [
+        "La tête de buffle",
+        "Le carré",
+        "La phalange",
+        "La charge de cavalerie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poitrine, cornes et réserve."
+    },
+    {
+      "question": "Quelle arme courte utilise-t-il ?",
+      "options": [
+        "L’iklwa",
+        "Le fusil",
+        "Le canon",
+        "L’arc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sagaie courte à large lame."
+    },
+    {
+      "question": "Que signifie « Mfecane » ?",
+      "options": [
+        "Écrasement",
+        "Fête",
+        "Commerce",
+        "Mariage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Période de guerres et de migrations."
+    },
+    {
+      "question": "Qui fonde le royaume des Basotho ?",
+      "options": [
+        "Moshoeshoe",
+        "Mzilikazi",
+        "Zwangendaba",
+        "Dingane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moshoeshoe, au Lesotho."
+    },
+    {
+      "question": "Qui sont les Boers ?",
+      "options": [
+        "Des colons d’origine néerlandaise",
+        "Un peuple zoulou",
+        "Des marchands arabes",
+        "Des soldats français"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colons du Cap."
+    },
+    {
+      "question": "Quelle bataille de 1838 oppose Boers et Zoulous ?",
+      "options": [
+        "Blood River",
+        "Isandlwana",
+        "Danki",
+        "Tondibi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blood River."
+    },
+    {
+      "question": "Quel poète sénégalais écrit un poème sur Chaka ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Birago Diop",
+        "Cheikh Hamidou Kane",
+        "Ousmane Sembène"
+      ],
+      "correctIndex": 0,
+      "explanation": "Senghor, dans le recueil Éthiopiques."
+    },
+    {
+      "question": "Qui assassine Tchaka ?",
+      "options": [
+        "Ses demi-frères Dingane et Mhlangana",
+        "Les Boers",
+        "Les Britanniques",
+        "Mzilikazi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ses demi-frères."
+    },
+    {
+      "question": "Quelle bataille de 1879 est une victoire zouloue ?",
+      "options": [
+        "Isandlwana",
+        "Ulundi",
+        "Blood River",
+        "Waterloo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Zoulous battent les Britanniques à Isandlwana."
+    }
+  ],
+  "fiche_memo": [
+    "Zoulous : peuple nguni du Natal (Afrique du Sud) ; Tchaka roi de 1816 à 1828.",
+    "Réformes : régiments par classes d’âge, iklwa, grand bouclier, discipline.",
+    "Tactique de la tête de buffle : poitrine, deux cornes, réserve.",
+    "Mfecane (vers 1815-1840) : migrations, royaumes ndébélé, basotho, gaza, ngoni.",
+    "1828 : Tchaka assassiné ; 1838 : Blood River ; 1879 : Isandlwana et Ulundi.",
+    "Royaume annexé par les Britanniques en 1887 ; Tchaka, symbole pour Senghor."
+  ],
+  "lexique": [
+    {
+      "terme": "Nguni",
+      "definition": "Groupe de peuples d’Afrique australe dont font partie les Zoulous."
+    },
+    {
+      "terme": "Impi",
+      "definition": "Armée ou régiment zoulou."
+    },
+    {
+      "terme": "Iklwa",
+      "definition": "Sagaie courte à large lame."
+    },
+    {
+      "terme": "Mfecane",
+      "definition": "Période de guerres et de migrations en Afrique australe (1815-1840)."
+    },
+    {
+      "terme": "Boers",
+      "definition": "Colons d’origine néerlandaise installés en Afrique du Sud."
+    },
+    {
+      "terme": "Classe d’âge",
+      "definition": "Groupe de jeunes nés à la même époque."
+    },
+    {
+      "terme": "Grand Trek",
+      "definition": "Migration des Boers vers l’intérieur à partir de 1835."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Début du règne de Tchaka ?",
+      "back": "1816."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la tête de buffle ?",
+      "back": "Une tactique d’encerclement : poitrine, cornes, réserve."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Mfecane ?",
+      "back": "Guerres et migrations en Afrique australe, 1815-1840."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1828 ?",
+      "back": "Tchaka est assassiné."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où vivent les Zoulous ?",
+      "back": "Dans le Natal, en Afrique du Sud."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment mener une étude de cas ?",
+      "back": "Situer, innovations, conséquences, portée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Étudier la formation du royaume zoulou en Afrique australe sous Tchaka, ses innovations militaires, le Mfecane qui bouleverse la région et la fin de Tchaka en 1828, puis le sort du royaume zoulou face aux Boers et aux Britanniques.",
+  "schemas": [
+    {
+      "id": "4e-hist-16-buffle",
+      "titre": "La tactique de la tête de buffle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la tactique zouloue en tête de buffle : une poitrine au centre, deux cornes qui encerclent l’ennemi et une réserve à l’arrière, et des conséquences du Mfecane\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Tchaka et la tactique de la tête de buffle</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"170\" rx=\"10\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le champ de bataille</text>\n  <rect x=\"130\" y=\"130\" width=\"110\" height=\"26\" rx=\"5\" fill=\"#E85D3F\"/><text x=\"185\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Poitrine (centre)</text>\n  <rect x=\"40\" y=\"95\" width=\"30\" height=\"75\" rx=\"5\" fill=\"#3B82F6\"/><rect x=\"300\" y=\"95\" width=\"30\" height=\"75\" rx=\"5\" fill=\"#3B82F6\"/>\n  <text x=\"55\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Corne</text><text x=\"315\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Corne</text>\n  <rect x=\"140\" y=\"180\" width=\"90\" height=\"20\" rx=\"5\" fill=\"#10B981\"/><text x=\"185\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Réserve (reins)</text>\n  <rect x=\"140\" y=\"72\" width=\"90\" height=\"26\" rx=\"5\" fill=\"#0F172A\"/><text x=\"185\" y=\"89\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" fill=\"#FFFFFF\">Armée ennemie</text>\n  <path d=\"M70 115 Q120 85 150 100\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/><path d=\"M300 115 Q250 85 220 100\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les innovations de Tchaka</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Régiments par classes d’âge</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sagaie courte (iklwa) pour le corps à corps</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grand bouclier en peau de bœuf</text><text x=\"535\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Discipline, entraînement, marches rapides</text><text x=\"535\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée loyale au roi, pas au clan</text><text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Capitale : kwaBulawayo</text>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"55\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mfecane (vers 1815-1840) : migrations et nouveaux royaumes</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ndébélé de Mzilikazi, Sotho de Moshoeshoe, Ngoni de Zwangendaba, Gaza de Soshangane</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Afrique australe : à plus de 7 000 km du Sénégal</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La poitrine attaque de front, les deux cornes encerclent, la réserve intervient à l’arrière."
+        },
+        {
+          "num": 2,
+          "label": "Innovations de Tchaka : régiments par classes d’âge, iklwa, grand bouclier, discipline."
+        },
+        {
+          "num": 3,
+          "label": "Mfecane : migrations et naissance des royaumes ndébélé, basotho, gaza et ngoni."
+        }
+      ]
+    }
+  ]
+}
