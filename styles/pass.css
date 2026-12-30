@@ -1,7 +1,8 @@
 /* Page « Pass Daradji » (#/tarifs) : une carte Pass bleu nuit et une carte Gratuit.
    Couleurs de la charte DaradjiSN (bleu nuit, lavande, corail). Mobile d'abord. */
 
-.pass-page {
+.pass-page,
+.pass-home {
   --pass-navy-1: #0D1445;
   --pass-navy-2: #1B2A74;
   --pass-ink: #14204F;
@@ -270,3 +271,50 @@
   opacity: 0.8;
 }
 .pass-teaser-link:hover { opacity: 1; }
+
+/* Accueil : les mêmes cartes que la page Pass, les durées en simple affichage */
+.pass-home .pass-card { padding: 1.4rem 1.2rem; }
+.pass-home .pass-price-amount { font-size: clamp(2.2rem, 9vw, 2.8rem); }
+.pass-home .pass-list li { font-size: 0.95rem; }
+.pass-period--static { cursor: default; }
+.pass-period--static:hover { background: rgba(255, 255, 255, 0.08); }
+
+/* Page d'accueil publique : trois cartes (Gratuit, Pass mensuel, Pass annuel) */
+.pass-trio {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+@media (min-width: 900px) {
+  .pass-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; align-items: stretch; }
+  /* Une colonne sur mobile : le Pass recommandé d'abord, puis l'annuel, puis le Gratuit */
+}
+.pass-trio .pass-card--free { order: 3; }
+@media (min-width: 900px) {
+  .pass-trio .pass-card--free { order: 1; }
+}
+.pass-trio .pass-card--featured { order: 1; }
+.pass-trio .pass-card--pro:not(.pass-card--featured) { order: 2; }
+@media (min-width: 900px) {
+  .pass-trio .pass-card--featured { order: 2; box-shadow: 0 0 0 3px #D94A2B, 0 24px 50px -22px rgba(13, 20, 69, 0.7); }
+  .pass-trio .pass-card--pro:not(.pass-card--featured) { order: 3; }
+}
+.pass-trio .pass-card { padding: 1.5rem 1.3rem; }
+.pass-trio .pass-card-name { font-size: 1.2rem; }
+.pass-trio .pass-price-amount { font-size: clamp(2.2rem, 8vw, 2.7rem); }
+.pass-trio .pass-list li { font-size: 0.95rem; }
+.pass-trio .pass-list { flex: 1 1 auto; align-content: start; }
+
+.pass-badge {
+  align-self: flex-start;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: #D94A2B;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+.pass-badge--save { background: #DCFCE7; color: #166534; }

@@ -3,6 +3,7 @@ import { renderIcon } from '../components/icons.js';
 import { renderAnimatedHeadline, bindAnimatedHeadline } from '../components/animatedHeadline.js';
 import { renderPwaInstallCard, bindPwaInstallCard } from '../components/pwaInstall.js';
 import { escapeHtml } from '../utils/dom.js';
+import { PASS_PLANS, HOME_FREE_BENEFITS, HOME_PASS_BENEFITS, renderChecks } from './passView.js';
 import { renderAnnouncementSlot, bindAnnouncements } from '../components/announcementBanner.js';
 import { isAdminMode, isAdminBypassActive } from './adminView.js';
 import { ANNALES_PAPERS } from '../data/annales.js';
@@ -12,6 +13,7 @@ import {
   formatPassDate,
   getCachedCloudFeatured
 } from '../lib/cloud.js';
+
 
 function cleanFeaturedTag(tag) {
   return String(tag || '').replace(/^Lot\s+\d+\s*[·\-–]\s*/i, '').trim();
@@ -353,7 +355,7 @@ export function renderHomeView(store) {
       </div>
     </section>
 
-    <section class="section pr-section" id="bloc-tarifs" tabindex="-1" aria-labelledby="pr-title">
+    <section class="section pr-section pass-home" id="bloc-tarifs" tabindex="-1" aria-labelledby="pr-title">
       <div class="container">
         <header class="pr-hero">
           <div class="pr-trust" role="group" aria-label="Paiement sécurisé avec Wave et Orange Money">
@@ -365,22 +367,40 @@ export function renderHomeView(store) {
           <p class="pr-subtitle">Commence gratuitement, ou active le Pass Daradji sans engagement ni renouvellement automatique.</p>
         </header>
 
-        <div class="pass-teaser">
-          ${
-            isAdminBypassActive()
-              ? '<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Actif (Mode Admin)</span>'
-              : isCloudPassActive()
-                ? `<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
-                : ''
-          }
-          <h3 class="pass-card-name">Pass Daradji</h3>
-          <p class="pass-price"><span class="pass-price-amount">2 000 F</span><span class="pass-price-unit">/ mois</span></p>
-          <ul class="pass-list">
-            <li><span class="pass-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span><span>Zéro publicité, TD et exercices corrigés</span></li>
-            <li><span class="pass-check" aria-hidden="true">${renderIcon('check', { size: 14 })}</span><span>Annales BFEM &amp; BAC, Assistant Daradji illimité</span></li>
-          </ul>
-          <a href="#/tarifs" class="pass-cta" style="text-decoration:none;">Voir les Pass</a>
-          <a href="#choisis-ta-classe" class="pass-teaser-link" data-scroll-target="choisis-ta-classe">Ou commence gratuitement</a>
+        <div class="pass-grid">
+          <article class="pass-card pass-card--pro" aria-labelledby="home-pass-title">
+            ${
+              isAdminBypassActive()
+                ? '<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Actif (Mode Admin)</span>'
+                : isCloudPassActive()
+                  ? `<span class="pr-badge pr-badge--ok" style="align-self:flex-start;">Pass actif jusqu’au ${formatPassDate(getPassRenewalInfo().expiresAt)}</span>`
+                  : ''
+            }
+            <h3 id="home-pass-title" class="pass-card-name">Pass Daradji</h3>
+            <p class="pass-card-desc">Tous les corrigés, tout hors ligne, zéro pub.</p>
+            <p class="pass-price"><span class="pass-price-amount">${PASS_PLANS[0].price} F</span><span class="pass-price-unit">/ ${PASS_PLANS[0].unit}</span></p>
+            <div class="pass-periods" role="list" aria-label="Durées du Pass Daradji">
+              ${PASS_PLANS.map(
+                (pl) => `
+                <div class="pass-period pass-period--static" role="listitem">
+                  <span class="pass-period-label">${pl.label}</span>
+                  <span class="pass-period-price">${pl.price} F</span>
+                  ${pl.tag ? `<span class="pass-period-tag">${pl.tag}</span>` : ''}
+                </div>`
+              ).join('')}
+            </div>
+            ${renderChecks(HOME_PASS_BENEFITS)}
+            <a href="#/tarifs" class="pass-cta">Choisir mon Pass</a>
+            <p class="pass-note">Activation immédiate · Sans abonnement automatique</p>
+          </article>
+
+          <article class="pass-card pass-card--free" aria-labelledby="home-free-title">
+            <h3 id="home-free-title" class="pass-card-name">Gratuit</h3>
+            <p class="pass-card-desc">Pour apprendre chaque jour.</p>
+            <p class="pass-price"><span class="pass-price-amount">0 F</span></p>
+            ${renderChecks(HOME_FREE_BENEFITS)}
+            <a href="#choisis-ta-classe" class="pass-cta pass-cta--outline" data-scroll-target="choisis-ta-classe">Commencer gratuitement</a>
+          </article>
         </div>
       </div>
     </section>
