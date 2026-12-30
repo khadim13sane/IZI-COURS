@@ -131301,6 +131301,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{eB} = \\frac{2\\pi \\times 9{,}11 \\times 10^{-31}}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 3{,}6 \\times 10^{-8}\\text{ s}$. La période ne dépend pas de la vitesse (donc ni de $U$) : c'est le principe du cyclotron."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Séparer les isotopes du carbone d'un amas coquillier du Saloum",
+        "enonce": "Pour dater des coquillages d'un amas coquillier du delta du Saloum, un laboratoire de Dakar sépare les isotopes du carbone $^{12}\\text{C}$ et $^{14}\\text{C}$ dans un spectromètre de masse. Les ions $\\text{C}^+$, de charge $q = +e$, sont d'abord sélectionnés par un filtre de Wien pour avoir tous la même vitesse $v = 2{,}0 \\times 10^5\\text{ m.s}^{-1}$, puis ils pénètrent dans une zone où règne un champ magnétique uniforme $B = 0{,}50\\text{ T}$, perpendiculaire à leur vitesse. Les valeurs de l'énoncé sont choisies pour l'exercice. Données : $e = 1{,}6 \\times 10^{-19}\\text{ C}$ ; $1\\text{ u} = 1{,}66 \\times 10^{-27}\\text{ kg}$ ; on prend les masses des ions égales à $12\\text{ u}$ et $14\\text{ u}$ ; le poids est négligé.\n1) Dans le filtre de Wien règnent un champ électrique $\\vec{E}$ et un champ magnétique de même intensité $B$. Exprimer puis calculer $E$ pour que les ions de vitesse $v$ passent sans déviation.\n2) Montrer que, dans la zone de champ magnétique, le mouvement d'un ion est circulaire uniforme et établir l'expression de son rayon $R = \\frac{m\\,v}{e\\,B}$.\n3) Calculer $R_{12}$ pour $^{12}\\text{C}^+$ et $R_{14}$ pour $^{14}\\text{C}^+$.\n4) Les ions décrivent un demi-cercle avant d'atteindre une plaque. Calculer la distance entre les deux points d'impact. Quel intérêt présente ce résultat pour doser le carbone 14 ?",
+        "corrige_etapes": [
+          "1) Pour que les ions ne soient pas déviés, la force électrique et la force magnétique se compensent : $q\\,E = q\\,v\\,B$, donc $E = v\\,B = 2{,}0 \\times 10^5 \\times 0{,}50 = 1{,}0 \\times 10^5\\text{ V.m}^{-1}$.",
+          "2) La seule force est $\\vec{F} = q\\,\\vec{v} \\wedge \\vec{B}$, perpendiculaire à $\\vec{v}$ : sa puissance est nulle, donc la vitesse garde une valeur constante (mouvement uniforme). La deuxième loi de Newton donne $m\\,\\vec{a} = q\\,\\vec{v} \\wedge \\vec{B}$, d'où $a = \\frac{e\\,v\\,B}{m}$, constante et normale à la trajectoire : le mouvement est circulaire. Avec $a = \\frac{v^2}{R}$, on obtient $R = \\frac{m\\,v}{e\\,B}$.",
+          "3) $R_{12} = \\frac{12 \\times 1{,}66 \\times 10^{-27} \\times 2{,}0 \\times 10^5}{1{,}6 \\times 10^{-19} \\times 0{,}50} \\approx 4{,}98 \\times 10^{-2}\\text{ m} \\approx 5{,}0\\text{ cm}$. $R_{14} = R_{12} \\times \\frac{14}{12} \\approx 5{,}81 \\times 10^{-2}\\text{ m} \\approx 5{,}8\\text{ cm}$.",
+          "4) Les points d'impact sont distants de $2R$ de leur point d'entrée : l'écart est $2(R_{14} - R_{12}) = 2 \\times (5{,}81 - 4{,}98) \\times 10^{-2} \\approx 1{,}7 \\times 10^{-2}\\text{ m} = 1{,}7\\text{ cm}$. Les deux isotopes arrivent en deux endroits distincts de la plaque, que l'on peut équiper de deux détecteurs : on compte séparément les atomes de $^{14}\\text{C}$ et de $^{12}\\text{C}$, et le rapport des deux donne l'âge de l'échantillon."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -136420,6 +136433,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $m_{\\text{réel}} = 0{,}80 \\times 92 = 73{,}6\\text{ kg}$ et $V = \\frac{73{,}6}{0{,}79} \\approx 93\\text{ L}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Du vin de palme de Casamance à l'éthanol",
+        "enonce": "En Casamance, la sève du palmier fermente naturellement et donne le vin de palme. On suppose que $1\\text{ L}$ de sève contient $100\\text{ g}$ de sucre assimilé à du glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ (valeur choisie pour l'exercice) et que la fermentation alcoolique suit l'équation $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$.\nDonnées : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$ ; masse volumique de l'éthanol $\\rho = 0{,}79\\text{ g.mL}^{-1}$ ; le degré alcoolique est le pourcentage en volume d'éthanol dans la boisson.\n1) Nommer l'éthanol et préciser sa classe d'alcool.\n2) Calculer la quantité de matière de glucose dans $1\\text{ L}$ de sève, puis la quantité d'éthanol obtenue si la transformation est totale.\n3) Calculer la masse puis le volume d'éthanol formés, et en déduire le degré alcoolique maximal du vin de palme obtenu (on assimile le volume de boisson à $1\\text{ L}$).\n4) Le rendement réel est de $80\\ \\%$. Quel est alors le degré obtenu ?\n5) Laissé à l'air, le vin de palme s'aigrit : l'éthanol s'oxyde. Écrire le produit d'oxydation ménagée obtenu avec un excès d'oxydant.",
+        "corrige_etapes": [
+          "1) $\\text{C}_2\\text{H}_5\\text{OH}$ est l'éthanol. Son carbone fonctionnel (porteur du groupe $-\\text{OH}$) est lié à un seul autre atome de carbone : c'est un alcool primaire.",
+          "2) $M(\\text{C}_6\\text{H}_{12}\\text{O}_6) = 6 \\times 12 + 12 + 6 \\times 16 = 180\\text{ g.mol}^{-1}$ donc $n_{\\text{glucose}} = \\frac{100}{180} \\approx 0{,}556\\text{ mol}$. D'après l'équation, $n_{\\text{éthanol}} = 2\\,n_{\\text{glucose}} \\approx 1{,}11\\text{ mol}$.",
+          "3) $M(\\text{C}_2\\text{H}_5\\text{OH}) = 2 \\times 12 + 6 + 16 = 46\\text{ g.mol}^{-1}$, donc $m = 1{,}11 \\times 46 \\approx 51{,}1\\text{ g}$ et $V = \\frac{m}{\\rho} = \\frac{51{,}1}{0{,}79} \\approx 64{,}7\\text{ mL}$. Pour $1\\text{ L}$ de boisson, le degré maximal est $\\frac{64{,}7}{1\\,000} \\approx 6{,}5\\ \\%$ vol.",
+          "4) Avec un rendement de $80\\ \\%$ : $V = 0{,}80 \\times 64{,}7 \\approx 51{,}8\\text{ mL}$, soit environ $5{,}2\\ \\%$ vol.",
+          "5) L'oxydation ménagée de l'éthanol (alcool primaire) donne d'abord l'éthanal $\\text{CH}_3\\text{CHO}$, puis, avec un excès d'oxydant, l'acide éthanoïque $\\text{CH}_3\\text{COOH}$ : c'est la formation du vinaigre. L'équation globale s'écrit $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{O}_2 \\longrightarrow \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -136925,6 +136952,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) L'azote est lié à trois groupes carbonés : c'est une amine tertiaire. Son nom est la $N,N$-diméthylméthanamine.",
           "2) $(\\text{CH}_3)_3\\text{N} + \\text{H}_3\\text{O}^+ \\rightleftharpoons (\\text{CH}_3)_3\\text{NH}^+ + \\text{H}_2\\text{O}$ : l'amine se comporte comme une base de Brönsted.",
           "3) $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{base}]}{[\\text{acide}]}$ donc $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{\\text{pH} - \\text{p}K_a} = 10^{2{,}3 - 9{,}8} = 10^{-7{,}5} \\approx 3 \\times 10^{-8}$. L'amine est pratiquement entièrement transformée en ion ammonium $(\\text{CH}_3)_3\\text{NH}^+$, qui n'est pas volatil : l'odeur disparaît."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "L'aniline dans un atelier de teinture",
+        "enonce": "Dans un atelier de teinture de Dakar, des teinturières préparent des bains avec des colorants synthétiques, dont beaucoup dérivent de l'aniline $\\text{C}_6\\text{H}_5\\text{NH}_2$. On prépare une solution en dissolvant $0{,}93\\text{ g}$ d'aniline pour obtenir $100\\text{ mL}$ de solution. Le couple acide-base est $\\text{C}_6\\text{H}_5\\text{NH}_3^+/\\text{C}_6\\text{H}_5\\text{NH}_2$, de $\\text{p}K_\\text{a} = 4{,}6$. Données : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{N}) = 14\\text{ g.mol}^{-1}$ ; produit ionique de l'eau $\\text{p}K_\\text{e} = 14$.\n1) Préciser la classe de cette amine. Calculer sa masse molaire puis la concentration $c$ de la solution.\n2) Écrire l'équation de la réaction de l'aniline avec l'eau. Pour une base faible peu ionisée, $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_\\text{e} + \\text{p}K_\\text{a} + \\log c\\right)$. Calculer le pH.\n3) On verse dans $20\\text{ mL}$ de cette solution de l'acide chlorhydrique de concentration $0{,}10\\text{ mol.L}^{-1}$. Écrire l'équation de la réaction et calculer le volume d'acide versé à l'équivalence.\n4) À l'équivalence, la solution contient l'acide faible $\\text{C}_6\\text{H}_5\\text{NH}_3^+$ à la concentration $c' = 0{,}050\\text{ mol.L}^{-1}$. Sachant que $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_\\text{a} - \\log c'\\right)$ pour un acide faible peu dissocié, calculer le pH et expliquer pourquoi il est inférieur à $7$.",
+        "corrige_etapes": [
+          "1) L'azote est lié à un seul atome de carbone (celui du cycle) et à deux hydrogènes : c'est une amine primaire (aromatique). $M(\\text{C}_6\\text{H}_7\\text{N}) = 6 \\times 12 + 7 + 14 = 93\\text{ g.mol}^{-1}$, donc $n = \\frac{0{,}93}{93} = 0{,}010\\text{ mol}$ et $c = \\frac{0{,}010}{0{,}100} = 0{,}10\\text{ mol.L}^{-1}$.",
+          "2) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{HO}^-$. Alors $\\text{pH} = \\frac{1}{2}\\left(14 + 4{,}6 + \\log 0{,}10\\right) = \\frac{1}{2}(14 + 4{,}6 - 1) = 8{,}8$. La solution est faiblement basique.",
+          "3) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_3\\text{O}^+ \\longrightarrow \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{H}_2\\text{O}$. À l'équivalence, $n_{\\text{acide}} = n_{\\text{base}}$ : $0{,}10 \\times V_E = 0{,}10 \\times 20$, donc $V_E = 20\\text{ mL}$.",
+          "4) $\\text{pH} = \\frac{1}{2}\\left(4{,}6 - \\log 0{,}050\\right) = \\frac{1}{2}(4{,}6 + 1{,}30) \\approx 2{,}95$. À l'équivalence, la solution ne contient plus que l'ion anilinium, qui est un acide faible : il libère des ions $\\text{H}_3\\text{O}^+$ en réagissant avec l'eau, donc le pH est inférieur à $7$."
         ],
         "necessite_schema": false
       }
@@ -141961,6 +142001,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $12\\ °$ chlorométriques signifient que $1\\text{ L}$ de solution libère $12\\text{ L}$ de dichlore, soit $n = \\frac{12}{22{,}4} \\approx 0{,}54\\text{ mol}$ de $\\text{Cl}_2$ par litre : $C \\approx 0{,}54\\text{ mol.L}^{-1}$.",
           "2) $V = 10\\text{ m}^3 = 10\\,000\\text{ L}$ donc $m = 2{,}0 \\times 10^{-3} \\times 10\\,000 = 20\\text{ g}$ de dichlore actif, soit $n = \\frac{20}{70{,}9} \\approx 0{,}28\\text{ mol}$.",
           "3) Le volume de Javel à verser est $V_J = \\frac{0{,}28}{0{,}54} \\approx 0{,}53\\text{ L}$, soit un peu plus d'un demi-litre pour $10\\text{ m}^3$ d'eau."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Fabrication artisanale de savon",
+        "enonce": "Dans un atelier de Dakar, une savonnière fabrique du savon à partir d'huile composée d'oléine pure (modèle simplifié), de formule $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5$, de masse molaire $884\\text{ g.mol}^{-1}$, et de soude (hydroxyde de sodium $\\text{NaOH}$, $M = 40\\text{ g.mol}^{-1}$). Le savon obtenu est l'oléate de sodium $\\text{C}_{17}\\text{H}_{33}\\text{COONa}$, de masse molaire $304\\text{ g.mol}^{-1}$.\n1) Donner le nom de la réaction et écrire son équation.\n2) Calculer la quantité de matière d'huile dans $1{,}0\\text{ kg}$ d'oléine, puis la masse de soude nécessaire pour une réaction totale sans excès.\n3) Calculer la masse de savon théoriquement obtenue. Le rendement étant de $90\\ \\%$, quelle masse réelle de savon obtient-elle ?\n4) La soude coûte $1\\,500\\text{ FCFA}$ le kilogramme (prix fictif). Quel est le coût de la soude utilisée pour $1{,}0\\text{ kg}$ d'huile ?\n5) Pourquoi ce savon mousse-t-il mal dans une eau très dure ? Écrire l'équation de la réaction qui se produit avec les ions $\\text{Ca}^{2+}$.",
+        "corrige_etapes": [
+          "1) C'est une saponification (hydrolyse basique d'un triester) : $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\,\\text{NaOH} \\longrightarrow 3\\,\\text{C}_{17}\\text{H}_{33}\\text{COONa} + \\text{C}_3\\text{H}_5(\\text{OH})_3$ (glycérol).",
+          "2) $n_{\\text{huile}} = \\frac{1\\,000}{884} \\approx 1{,}13\\text{ mol}$. D'après l'équation, $n_{\\text{NaOH}} = 3\\,n_{\\text{huile}} \\approx 3{,}39\\text{ mol}$, soit $m_{\\text{NaOH}} = 3{,}39 \\times 40 \\approx 136\\text{ g}$.",
+          "3) $n_{\\text{savon}} = 3\\,n_{\\text{huile}} \\approx 3{,}39\\text{ mol}$, donc $m_{\\text{savon}} = 3{,}39 \\times 304 \\approx 1\\,032\\text{ g}$. Avec $90\\ \\%$ de rendement : $0{,}90 \\times 1\\,032 \\approx 929\\text{ g}$ de savon.",
+          "4) $136\\text{ g} = 0{,}136\\text{ kg}$ de soude coûtent $0{,}136 \\times 1\\,500 \\approx 204\\text{ FCFA}$.",
+          "5) Dans une eau dure riche en ions calcium, l'ion oléate précipite : $2\\,\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Ca}^{2+} \\longrightarrow \\left(\\text{C}_{17}\\text{H}_{33}\\text{COO}\\right)_2\\text{Ca}\\ (s)$. Le savon est consommé sous forme d'un précipité (le dépôt) et ne mousse plus tant que tous les ions $\\text{Ca}^{2+}$ ne sont pas précipités."
         ],
         "necessite_schema": false
       }

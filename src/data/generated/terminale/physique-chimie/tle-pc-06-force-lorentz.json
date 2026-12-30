@@ -275,6 +275,19 @@
         "3) $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{eB} = \\frac{2\\pi \\times 9{,}11 \\times 10^{-31}}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 3{,}6 \\times 10^{-8}\\text{ s}$. La période ne dépend pas de la vitesse (donc ni de $U$) : c'est le principe du cyclotron."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Séparer les isotopes du carbone d'un amas coquillier du Saloum",
+      "enonce": "Pour dater des coquillages d'un amas coquillier du delta du Saloum, un laboratoire de Dakar sépare les isotopes du carbone $^{12}\\text{C}$ et $^{14}\\text{C}$ dans un spectromètre de masse. Les ions $\\text{C}^+$, de charge $q = +e$, sont d'abord sélectionnés par un filtre de Wien pour avoir tous la même vitesse $v = 2{,}0 \\times 10^5\\text{ m.s}^{-1}$, puis ils pénètrent dans une zone où règne un champ magnétique uniforme $B = 0{,}50\\text{ T}$, perpendiculaire à leur vitesse. Les valeurs de l'énoncé sont choisies pour l'exercice. Données : $e = 1{,}6 \\times 10^{-19}\\text{ C}$ ; $1\\text{ u} = 1{,}66 \\times 10^{-27}\\text{ kg}$ ; on prend les masses des ions égales à $12\\text{ u}$ et $14\\text{ u}$ ; le poids est négligé.\n1) Dans le filtre de Wien règnent un champ électrique $\\vec{E}$ et un champ magnétique de même intensité $B$. Exprimer puis calculer $E$ pour que les ions de vitesse $v$ passent sans déviation.\n2) Montrer que, dans la zone de champ magnétique, le mouvement d'un ion est circulaire uniforme et établir l'expression de son rayon $R = \\frac{m\\,v}{e\\,B}$.\n3) Calculer $R_{12}$ pour $^{12}\\text{C}^+$ et $R_{14}$ pour $^{14}\\text{C}^+$.\n4) Les ions décrivent un demi-cercle avant d'atteindre une plaque. Calculer la distance entre les deux points d'impact. Quel intérêt présente ce résultat pour doser le carbone 14 ?",
+      "corrige_etapes": [
+        "1) Pour que les ions ne soient pas déviés, la force électrique et la force magnétique se compensent : $q\\,E = q\\,v\\,B$, donc $E = v\\,B = 2{,}0 \\times 10^5 \\times 0{,}50 = 1{,}0 \\times 10^5\\text{ V.m}^{-1}$.",
+        "2) La seule force est $\\vec{F} = q\\,\\vec{v} \\wedge \\vec{B}$, perpendiculaire à $\\vec{v}$ : sa puissance est nulle, donc la vitesse garde une valeur constante (mouvement uniforme). La deuxième loi de Newton donne $m\\,\\vec{a} = q\\,\\vec{v} \\wedge \\vec{B}$, d'où $a = \\frac{e\\,v\\,B}{m}$, constante et normale à la trajectoire : le mouvement est circulaire. Avec $a = \\frac{v^2}{R}$, on obtient $R = \\frac{m\\,v}{e\\,B}$.",
+        "3) $R_{12} = \\frac{12 \\times 1{,}66 \\times 10^{-27} \\times 2{,}0 \\times 10^5}{1{,}6 \\times 10^{-19} \\times 0{,}50} \\approx 4{,}98 \\times 10^{-2}\\text{ m} \\approx 5{,}0\\text{ cm}$. $R_{14} = R_{12} \\times \\frac{14}{12} \\approx 5{,}81 \\times 10^{-2}\\text{ m} \\approx 5{,}8\\text{ cm}$.",
+        "4) Les points d'impact sont distants de $2R$ de leur point d'entrée : l'écart est $2(R_{14} - R_{12}) = 2 \\times (5{,}81 - 4{,}98) \\times 10^{-2} \\approx 1{,}7 \\times 10^{-2}\\text{ m} = 1{,}7\\text{ cm}$. Les deux isotopes arrivent en deux endroits distincts de la plaque, que l'on peut équiper de deux détecteurs : on compte séparément les atomes de $^{14}\\text{C}$ et de $^{12}\\text{C}$, et le rapport des deux donne l'âge de l'échantillon."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

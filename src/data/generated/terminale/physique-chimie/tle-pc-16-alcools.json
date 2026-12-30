@@ -320,6 +320,20 @@
         "3) $m_{\\text{réel}} = 0{,}80 \\times 92 = 73{,}6\\text{ kg}$ et $V = \\frac{73{,}6}{0{,}79} \\approx 93\\text{ L}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Du vin de palme de Casamance à l'éthanol",
+      "enonce": "En Casamance, la sève du palmier fermente naturellement et donne le vin de palme. On suppose que $1\\text{ L}$ de sève contient $100\\text{ g}$ de sucre assimilé à du glucose $\\text{C}_6\\text{H}_{12}\\text{O}_6$ (valeur choisie pour l'exercice) et que la fermentation alcoolique suit l'équation $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\longrightarrow 2\\,\\text{C}_2\\text{H}_5\\text{OH} + 2\\,\\text{CO}_2$.\nDonnées : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$ ; masse volumique de l'éthanol $\\rho = 0{,}79\\text{ g.mL}^{-1}$ ; le degré alcoolique est le pourcentage en volume d'éthanol dans la boisson.\n1) Nommer l'éthanol et préciser sa classe d'alcool.\n2) Calculer la quantité de matière de glucose dans $1\\text{ L}$ de sève, puis la quantité d'éthanol obtenue si la transformation est totale.\n3) Calculer la masse puis le volume d'éthanol formés, et en déduire le degré alcoolique maximal du vin de palme obtenu (on assimile le volume de boisson à $1\\text{ L}$).\n4) Le rendement réel est de $80\\ \\%$. Quel est alors le degré obtenu ?\n5) Laissé à l'air, le vin de palme s'aigrit : l'éthanol s'oxyde. Écrire le produit d'oxydation ménagée obtenu avec un excès d'oxydant.",
+      "corrige_etapes": [
+        "1) $\\text{C}_2\\text{H}_5\\text{OH}$ est l'éthanol. Son carbone fonctionnel (porteur du groupe $-\\text{OH}$) est lié à un seul autre atome de carbone : c'est un alcool primaire.",
+        "2) $M(\\text{C}_6\\text{H}_{12}\\text{O}_6) = 6 \\times 12 + 12 + 6 \\times 16 = 180\\text{ g.mol}^{-1}$ donc $n_{\\text{glucose}} = \\frac{100}{180} \\approx 0{,}556\\text{ mol}$. D'après l'équation, $n_{\\text{éthanol}} = 2\\,n_{\\text{glucose}} \\approx 1{,}11\\text{ mol}$.",
+        "3) $M(\\text{C}_2\\text{H}_5\\text{OH}) = 2 \\times 12 + 6 + 16 = 46\\text{ g.mol}^{-1}$, donc $m = 1{,}11 \\times 46 \\approx 51{,}1\\text{ g}$ et $V = \\frac{m}{\\rho} = \\frac{51{,}1}{0{,}79} \\approx 64{,}7\\text{ mL}$. Pour $1\\text{ L}$ de boisson, le degré maximal est $\\frac{64{,}7}{1\\,000} \\approx 6{,}5\\ \\%$ vol.",
+        "4) Avec un rendement de $80\\ \\%$ : $V = 0{,}80 \\times 64{,}7 \\approx 51{,}8\\text{ mL}$, soit environ $5{,}2\\ \\%$ vol.",
+        "5) L'oxydation ménagée de l'éthanol (alcool primaire) donne d'abord l'éthanal $\\text{CH}_3\\text{CHO}$, puis, avec un excès d'oxydant, l'acide éthanoïque $\\text{CH}_3\\text{COOH}$ : c'est la formation du vinaigre. L'équation globale s'écrit $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{O}_2 \\longrightarrow \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

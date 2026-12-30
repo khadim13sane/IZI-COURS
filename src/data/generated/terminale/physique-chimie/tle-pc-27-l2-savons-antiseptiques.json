@@ -266,6 +266,20 @@
         "3) Le volume de Javel à verser est $V_J = \\frac{0{,}28}{0{,}54} \\approx 0{,}53\\text{ L}$, soit un peu plus d'un demi-litre pour $10\\text{ m}^3$ d'eau."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Fabrication artisanale de savon",
+      "enonce": "Dans un atelier de Dakar, une savonnière fabrique du savon à partir d'huile composée d'oléine pure (modèle simplifié), de formule $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5$, de masse molaire $884\\text{ g.mol}^{-1}$, et de soude (hydroxyde de sodium $\\text{NaOH}$, $M = 40\\text{ g.mol}^{-1}$). Le savon obtenu est l'oléate de sodium $\\text{C}_{17}\\text{H}_{33}\\text{COONa}$, de masse molaire $304\\text{ g.mol}^{-1}$.\n1) Donner le nom de la réaction et écrire son équation.\n2) Calculer la quantité de matière d'huile dans $1{,}0\\text{ kg}$ d'oléine, puis la masse de soude nécessaire pour une réaction totale sans excès.\n3) Calculer la masse de savon théoriquement obtenue. Le rendement étant de $90\\ \\%$, quelle masse réelle de savon obtient-elle ?\n4) La soude coûte $1\\,500\\text{ FCFA}$ le kilogramme (prix fictif). Quel est le coût de la soude utilisée pour $1{,}0\\text{ kg}$ d'huile ?\n5) Pourquoi ce savon mousse-t-il mal dans une eau très dure ? Écrire l'équation de la réaction qui se produit avec les ions $\\text{Ca}^{2+}$.",
+      "corrige_etapes": [
+        "1) C'est une saponification (hydrolyse basique d'un triester) : $(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5 + 3\\,\\text{NaOH} \\longrightarrow 3\\,\\text{C}_{17}\\text{H}_{33}\\text{COONa} + \\text{C}_3\\text{H}_5(\\text{OH})_3$ (glycérol).",
+        "2) $n_{\\text{huile}} = \\frac{1\\,000}{884} \\approx 1{,}13\\text{ mol}$. D'après l'équation, $n_{\\text{NaOH}} = 3\\,n_{\\text{huile}} \\approx 3{,}39\\text{ mol}$, soit $m_{\\text{NaOH}} = 3{,}39 \\times 40 \\approx 136\\text{ g}$.",
+        "3) $n_{\\text{savon}} = 3\\,n_{\\text{huile}} \\approx 3{,}39\\text{ mol}$, donc $m_{\\text{savon}} = 3{,}39 \\times 304 \\approx 1\\,032\\text{ g}$. Avec $90\\ \\%$ de rendement : $0{,}90 \\times 1\\,032 \\approx 929\\text{ g}$ de savon.",
+        "4) $136\\text{ g} = 0{,}136\\text{ kg}$ de soude coûtent $0{,}136 \\times 1\\,500 \\approx 204\\text{ FCFA}$.",
+        "5) Dans une eau dure riche en ions calcium, l'ion oléate précipite : $2\\,\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Ca}^{2+} \\longrightarrow \\left(\\text{C}_{17}\\text{H}_{33}\\text{COO}\\right)_2\\text{Ca}\\ (s)$. Le savon est consommé sous forme d'un précipité (le dépôt) et ne mousse plus tant que tous les ions $\\text{Ca}^{2+}$ ne sont pas précipités."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -281,6 +281,19 @@
         "3) $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{base}]}{[\\text{acide}]}$ donc $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{\\text{pH} - \\text{p}K_a} = 10^{2{,}3 - 9{,}8} = 10^{-7{,}5} \\approx 3 \\times 10^{-8}$. L'amine est pratiquement entièrement transformée en ion ammonium $(\\text{CH}_3)_3\\text{NH}^+$, qui n'est pas volatil : l'odeur disparaît."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "L'aniline dans un atelier de teinture",
+      "enonce": "Dans un atelier de teinture de Dakar, des teinturières préparent des bains avec des colorants synthétiques, dont beaucoup dérivent de l'aniline $\\text{C}_6\\text{H}_5\\text{NH}_2$. On prépare une solution en dissolvant $0{,}93\\text{ g}$ d'aniline pour obtenir $100\\text{ mL}$ de solution. Le couple acide-base est $\\text{C}_6\\text{H}_5\\text{NH}_3^+/\\text{C}_6\\text{H}_5\\text{NH}_2$, de $\\text{p}K_\\text{a} = 4{,}6$. Données : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{N}) = 14\\text{ g.mol}^{-1}$ ; produit ionique de l'eau $\\text{p}K_\\text{e} = 14$.\n1) Préciser la classe de cette amine. Calculer sa masse molaire puis la concentration $c$ de la solution.\n2) Écrire l'équation de la réaction de l'aniline avec l'eau. Pour une base faible peu ionisée, $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_\\text{e} + \\text{p}K_\\text{a} + \\log c\\right)$. Calculer le pH.\n3) On verse dans $20\\text{ mL}$ de cette solution de l'acide chlorhydrique de concentration $0{,}10\\text{ mol.L}^{-1}$. Écrire l'équation de la réaction et calculer le volume d'acide versé à l'équivalence.\n4) À l'équivalence, la solution contient l'acide faible $\\text{C}_6\\text{H}_5\\text{NH}_3^+$ à la concentration $c' = 0{,}050\\text{ mol.L}^{-1}$. Sachant que $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_\\text{a} - \\log c'\\right)$ pour un acide faible peu dissocié, calculer le pH et expliquer pourquoi il est inférieur à $7$.",
+      "corrige_etapes": [
+        "1) L'azote est lié à un seul atome de carbone (celui du cycle) et à deux hydrogènes : c'est une amine primaire (aromatique). $M(\\text{C}_6\\text{H}_7\\text{N}) = 6 \\times 12 + 7 + 14 = 93\\text{ g.mol}^{-1}$, donc $n = \\frac{0{,}93}{93} = 0{,}010\\text{ mol}$ et $c = \\frac{0{,}010}{0{,}100} = 0{,}10\\text{ mol.L}^{-1}$.",
+        "2) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{HO}^-$. Alors $\\text{pH} = \\frac{1}{2}\\left(14 + 4{,}6 + \\log 0{,}10\\right) = \\frac{1}{2}(14 + 4{,}6 - 1) = 8{,}8$. La solution est faiblement basique.",
+        "3) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_3\\text{O}^+ \\longrightarrow \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{H}_2\\text{O}$. À l'équivalence, $n_{\\text{acide}} = n_{\\text{base}}$ : $0{,}10 \\times V_E = 0{,}10 \\times 20$, donc $V_E = 20\\text{ mL}$.",
+        "4) $\\text{pH} = \\frac{1}{2}\\left(4{,}6 - \\log 0{,}050\\right) = \\frac{1}{2}(4{,}6 + 1{,}30) \\approx 2{,}95$. À l'équivalence, la solution ne contient plus que l'ion anilinium, qui est un acide faible : il libère des ions $\\text{H}_3\\text{O}^+$ en réagissant avec l'eau, donc le pH est inférieur à $7$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
