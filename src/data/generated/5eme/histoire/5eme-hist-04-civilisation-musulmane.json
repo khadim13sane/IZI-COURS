@@ -1,0 +1,488 @@
+{
+  "id": "5eme-hist-04-civilisation-musulmane",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Vie politico-religieuse, économique et culturelle",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Montrer le dynamisme commercial et agricole du monde musulman médiéval.",
+    "Identifier les grandes contributions scientifiques et culturelles (chiffres, algèbre, médecine, philosophie).",
+    "Décrire les éléments caractéristiques de l’art et de la mosquée.",
+    "Relier ces apports à notre vie d’aujourd’hui."
+  ],
+  "prerequis": [
+    "L’expansion musulmane et les trois périodes de l’empire.",
+    "Notions de commerce et de monnaie.",
+    "Lire un plan simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle monnaie d’or circule dans l’empire musulman ?",
+      "options": [
+        "Le dinar",
+        "Le franc",
+        "L’euro",
+        "Le cauri seul"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dinar d’or et le dirham d’argent."
+    },
+    {
+      "question": "Que sont les « chiffres arabes » ?",
+      "options": [
+        "Les chiffres 0 à 9 que nous utilisons",
+        "Des lettres arabes",
+        "Des notes de musique",
+        "Des signes de la Kaaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont les chiffres 0 à 9, venus de l’Inde et diffusés par les savants arabes."
+    },
+    {
+      "question": "Que fait-on dans une mosquée ?",
+      "options": [
+        "On prie et on étudie",
+        "On vend du poisson",
+        "On garde des armes",
+        "On joue au football"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mosquée est un lieu de prière et d’enseignement."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une économie prospère",
+      "introduction": [
+        "Entre le VIIIe et le XIe siècle, l’empire musulman est l’espace économique le plus riche du monde connu. Son unité politique, sa langue et sa monnaie permettent aux marchands et aux produits de circuler d’un bout à l’autre du territoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des échanges entre trois continents",
+          "contenu": [
+            "L’empire se trouve au croisement de l’Europe, de l’Asie et de l’Afrique. Les marchands arabes, persans et berbères relient la **Chine**, l’**Inde**, l’**Afrique** et la **Méditerranée** par des routes maritimes et terrestres. Les bateaux utilisent la **voile latine** et la **boussole** ; les caravanes de dromadaires franchissent le Sahara pour atteindre le Soudan.",
+            "Cette activité repose sur deux monnaies : le **dinar** d’or et le **dirham** d’argent, acceptés partout. On utilise aussi la **lettre de change**, document qui évite de transporter de l’argent et limite le risque de vol. Des banquiers, des auberges (les **caravansérails**) et des marchés (**souks**) animent les villes. Les produits échangés sont les épices, les tissus, le papier, la soie, l’or, l’ivoire et le sel."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des villes, des métiers, une agriculture irriguée",
+          "contenu": [
+            "Les grandes villes, **Bagdad**, **Le Caire**, **Kairouan**, **Cordoue**, comptent des centaines de milliers d’habitants. On y trouve des quartiers d’artisans : tisserands, potiers, forgerons, papetiers, parfumeurs. Le **papier**, appris des Chinois après la bataille de Talas en 751, remplace le parchemin et facilite la copie des livres.",
+            "Dans les campagnes, les agriculteurs développent l’**irrigation** avec des norias (roues à eau), des canaux et des puits. Ils introduisent ou répandent en Méditerranée la canne à sucre, le riz, le coton, l’oranger, le citronnier et l’aubergine. Cette agriculture nourrit les villes et enrichit les États."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que la civilisation musulmane est « arabe » seulement. Elle est le produit de la rencontre de nombreux peuples : Arabes, Perses, Berbères, Turcs, Africains et Indiens. Pour un exercice sur l’économie, citez toujours un produit, une monnaie et une ville pour justifier votre réponse.",
+          "tableau": {
+            "titre": "Quelques apports économiques du monde musulman",
+            "headers": [
+              "Domaine",
+              "Apport",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Monnaie",
+                "Dinar d’or, dirham d’argent",
+                "Échanges facilités sur tout l’empire"
+              ],
+              [
+                "Finance",
+                "Lettre de change",
+                "Moins de risque de vol"
+              ],
+              [
+                "Artisanat",
+                "Papier, céramique, tissus",
+                "Diffusion des livres et des produits"
+              ],
+              [
+                "Agriculture",
+                "Irrigation, cultures nouvelles",
+                "Villes mieux nourries"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’âge d’or scientifique et intellectuel",
+      "introduction": [
+        "À Bagdad, au Caire, à Cordoue, les califes et les princes protègent les savants et payent des copistes. Cet effort permet de conserver les savoirs anciens et d’en créer de nouveaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Traduire, comprendre, inventer",
+          "contenu": [
+            "À Bagdad, le calife **Al-Mamoun** (813-833) développe la **Maison de la Sagesse**, bibliothèque et centre de traduction. Des savants y traduisent en arabe les œuvres des **Grecs** (Aristote, Euclide, Galien), des **Perses** et des **Indiens**. Ces textes sont ensuite étudiés, corrigés et complétés. Grâce à ce travail, de nombreux ouvrages grecs ne sont pas perdus et passeront plus tard en Europe, par l’Espagne et la Sicile.",
+            "Les sciences ne sont pas séparées de la foi : on étudie les mathématiques pour calculer l’héritage ou la direction de La Mecque, l’astronomie pour fixer les heures de prière et le calendrier, la médecine pour soigner les croyants."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des savants célèbres",
+          "contenu": [
+            "**Al-Khwarizmi** (vers 780-850) écrit un traité sur la résolution des équations et fonde l’**algèbre** (de « al-jabr »). Son nom a aussi donné le mot « **algorithme** ». Il diffuse les **chiffres indo-arabes**, dont le **zéro**, qui facilitent les calculs : ce sont les chiffres que l’on utilise aujourd’hui dans toutes les écoles du Sénégal.",
+            "**Ibn Sina** (Avicenne, 980-1037) rédige le **Canon de la médecine**, manuel étudié en Europe pendant des siècles. **Al-Hazen** (vers 965-1040) étudie la lumière et l’optique. **Al-Idrisi** (1100-1165) dessine pour le roi de Sicile une grande carte du monde et décrit l’Afrique de l’Ouest. **Ibn Rouchd** (Averroès, 1126-1198) commente Aristote à Cordoue. **Ibn Khaldoun** (1332-1406) invente une réflexion sur l’histoire et la société."
+          ],
+          "methode": {
+            "titre": "Présenter un savant en quatre lignes",
+            "etapes": [
+              "Donner son nom, son siècle et sa ville.",
+              "Citer sa discipline (mathématiques, médecine, géographie).",
+              "Nommer son œuvre principale.",
+              "Dire en quoi elle sert encore aujourd’hui."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Art et architecture : la mosquée",
+      "introduction": [
+        "L’art musulman exprime la foi par des formes, des couleurs et des écritures plutôt que par des images de Dieu. La mosquée en est l’édifice le plus important."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les parties d’une mosquée",
+          "contenu": [
+            "La **mosquée** est le lieu où l’on prie, mais aussi où l’on enseigne, où l’on règle des litiges et où l’on accueille les voyageurs. Elle comprend une **cour** (sahn) avec une **fontaine** pour les ablutions, une vaste **salle de prière** aux colonnes nombreuses, un **mihrab**, niche qui indique la direction de **La Mecque** (la qibla), un **minbar**, escalier de bois d’où l’imam prononce le sermon du vendredi, et un **minaret**, tour d’où le muezzin lance l’appel à la prière.",
+            "Les mosquées du monde diffèrent par leurs matériaux et leurs formes : la Grande Mosquée de **Kairouan** (Tunisie), la Mosquée de **Cordoue** (Espagne) avec sa forêt de colonnes, la mosquée d’**Al-Azhar** au Caire, qui abrite une grande université. En Afrique de l’Ouest, la mosquée de **Djenné** est construite en briques de terre crue, et au Sénégal les grandes mosquées de **Touba** et de **Dakar** montrent la vitalité de cet art."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un décor sans images de Dieu",
+          "contenu": [
+            "L’islam interdit de représenter Dieu et, dans les lieux de culte, le décor évite les figures humaines. Les artistes développent donc la **calligraphie**, qui transforme les versets du Coran en œuvres d’art, les **motifs géométriques** (étoiles, polygones) et les **arabesques**, entrelacs de plantes stylisées. Ces décors couvrent les murs, les plafonds et les livres.",
+            "L’art ne se limite pas à la religion : les palais, comme l’Alhambra de Grenade, les jardins, les bains publics, les tapis et les céramiques portent la même élégance. L’art musulman est donc à la fois sacré et quotidien."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une durée dans l’histoire des sciences",
+              "enonce": "Al-Khwarizmi meurt vers 850 et Ibn Sina naît en 980. Combien d’années séparent ces deux dates ?",
+              "etapes": [
+                "On soustrait : $980 - 850 = 130$."
+              ],
+              "conclusion": "Cent trente ans séparent la mort d’Al-Khwarizmi de la naissance d’Ibn Sina : le savoir se transmet de génération en génération."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-04-mosquee"
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Nommer les parties d’une mosquée",
+      "enonce": "Donnez le nom et le rôle du mihrab, du minbar et du minaret.",
+      "corrige_etapes": [
+        "Le mihrab est une niche qui indique la direction de La Mecque.",
+        "Le minbar est l’escalier ou la chaire d’où l’imam prononce le sermon.",
+        "Le minaret est la tour d’où le muezzin lance l’appel à la prière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer savant et discipline",
+      "enonce": "Associez Al-Khwarizmi, Ibn Sina et Al-Idrisi à leur discipline.",
+      "corrige_etapes": [
+        "Al-Khwarizmi est mathématicien : il fonde l’algèbre et diffuse les chiffres indo-arabes.",
+        "Ibn Sina est médecin et auteur du Canon de la médecine.",
+        "Al-Idrisi est géographe : il dessine une grande carte du monde pour le roi de Sicile."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Le calife Al-Mamoun règne de 813 à 833. Combien d’années dure son règne ?",
+      "corrige_etapes": [
+        "On soustrait : $833 - 813 = 20$ ans.",
+        "Pendant ces vingt années, il développe la Maison de la Sagesse à Bagdad.",
+        "Son règne est donc un moment important de l’âge d’or scientifique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi le commerce prospère",
+      "enonce": "Expliquez en quelques lignes pourquoi le commerce est si actif dans l’empire musulman.",
+      "corrige_etapes": [
+        "L’empire est unifié par la langue arabe et par une monnaie commune, le dinar et le dirham.",
+        "Il relie trois continents par des routes maritimes et caravanières.",
+        "Des outils comme la lettre de change et les caravansérails facilitent les échanges."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Nos chiffres",
+      "enonce": "Pourquoi dit-on que les chiffres que nous utilisons à l’école ont une origine arabe et indienne ?",
+      "corrige_etapes": [
+        "Les chiffres de 0 à 9 viennent de l’Inde, où le zéro est inventé.",
+        "Al-Khwarizmi les diffuse dans le monde musulman, d’où le nom de chiffres indo-arabes.",
+        "Ils passent ensuite en Europe puis en Afrique, et facilitent tous les calculs, de l’école au marché de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une civilisation brillante",
+      "enonce": "Sujet : montrez que le monde musulman médiéval est un foyer de commerce, de science et d’art.",
+      "corrige_etapes": [
+        "Introduction : entre le VIIIe et le XIe siècle, l’empire musulman est l’espace le plus dynamique du monde connu.",
+        "Première partie : le commerce relie la Chine, l’Inde, l’Afrique et la Méditerranée grâce au dinar, au dirham et à la lettre de change ; l’agriculture irriguée nourrit les villes.",
+        "Deuxième partie : à Bagdad, la Maison de la Sagesse traduit les savoirs ; Al-Khwarizmi, Ibn Sina et Al-Idrisi marquent les mathématiques, la médecine et la géographie.",
+        "Troisième partie : la mosquée, avec son mihrab, son minbar et son minaret, et l’art de la calligraphie et des arabesques expriment la foi.",
+        "Conclusion : cette civilisation a transmis ses savoirs à l’Europe et à l’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle monnaie d’argent circule dans l’empire ?",
+      "options": [
+        "Le dirham",
+        "Le dinar",
+        "Le franc",
+        "Le cauri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dinar est en or, le dirham en argent."
+    },
+    {
+      "question": "Qui fonde l’algèbre ?",
+      "options": [
+        "Al-Khwarizmi",
+        "Ibn Sina",
+        "Al-Idrisi",
+        "Ibn Khaldoun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son traité donne le mot algèbre."
+    },
+    {
+      "question": "Quel savant écrit le Canon de la médecine ?",
+      "options": [
+        "Ibn Sina",
+        "Al-Hazen",
+        "Al-Khwarizmi",
+        "Averroès"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ibn Sina, ou Avicenne."
+    },
+    {
+      "question": "Quel calife développe la Maison de la Sagesse ?",
+      "options": [
+        "Al-Mamoun",
+        "Omar",
+        "Mouawiya",
+        "Othman"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al-Mamoun, de 813 à 833."
+    },
+    {
+      "question": "Que désigne le mihrab ?",
+      "options": [
+        "La niche qui indique La Mecque",
+        "La tour de l’appel",
+        "La fontaine",
+        "La chaire du sermon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il indique la qibla."
+    },
+    {
+      "question": "Quelle est la fonction du minaret ?",
+      "options": [
+        "Lancer l’appel à la prière",
+        "Stocker l’eau",
+        "Garder les livres",
+        "Abriter les marchands"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le muezzin y lance l’appel."
+    },
+    {
+      "question": "Quelle matière remplace le parchemin dans les livres ?",
+      "options": [
+        "Le papier",
+        "Le verre",
+        "Le bois",
+        "Le fer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Appris des Chinois après Talas en 751."
+    },
+    {
+      "question": "Quel décor est typique de l’art musulman ?",
+      "options": [
+        "Calligraphie et arabesques",
+        "Statues de Dieu",
+        "Peintures de rois",
+        "Masques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le décor évite les figures sacrées."
+    },
+    {
+      "question": "Quel document évite de transporter l’argent ?",
+      "options": [
+        "La lettre de change",
+        "Le minbar",
+        "La caravane",
+        "Le papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle limite les risques de vol."
+    },
+    {
+      "question": "Quel savant dessine la carte pour le roi de Sicile ?",
+      "options": [
+        "Al-Idrisi",
+        "Ibn Sina",
+        "Averroès",
+        "Haroun al-Rachid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al-Idrisi, géographe du XIIe siècle."
+    },
+    {
+      "question": "Quel monument sénégalais illustre l’art de la mosquée ?",
+      "options": [
+        "La Grande Mosquée de Touba",
+        "Le phare des Mamelles",
+        "Le Monument de la Renaissance africaine",
+        "Le stade Léopold Sédar Senghor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Touba abrite l’une des plus grandes mosquées d’Afrique de l’Ouest."
+    }
+  ],
+  "fiche_memo": [
+    "Le dinar d’or et le dirham d’argent facilitent le commerce entre trois continents.",
+    "Les villes (Bagdad, Le Caire, Kairouan, Cordoue) sont de grands foyers d’artisanat ; le papier se diffuse après 751.",
+    "La Maison de la Sagesse de Bagdad traduit les savoirs grecs, perses et indiens.",
+    "Al-Khwarizmi fonde l’algèbre ; Ibn Sina écrit le Canon de la médecine ; Al-Idrisi dessine une carte du monde.",
+    "La mosquée comprend une cour, une fontaine, une salle de prière, un mihrab, un minbar et un minaret.",
+    "Le décor musulman repose sur la calligraphie, les motifs géométriques et les arabesques."
+  ],
+  "lexique": [
+    {
+      "terme": "Dinar",
+      "definition": "Monnaie d’or de l’empire musulman."
+    },
+    {
+      "terme": "Dirham",
+      "definition": "Monnaie d’argent de l’empire musulman."
+    },
+    {
+      "terme": "Mihrab",
+      "definition": "Niche de la mosquée indiquant la direction de La Mecque."
+    },
+    {
+      "terme": "Minbar",
+      "definition": "Chaire d’où l’imam prononce le sermon du vendredi."
+    },
+    {
+      "terme": "Minaret",
+      "definition": "Tour d’où l’on lance l’appel à la prière."
+    },
+    {
+      "terme": "Calligraphie",
+      "definition": "Art de l’écriture, surtout du texte du Coran."
+    },
+    {
+      "terme": "Maison de la Sagesse",
+      "definition": "Bibliothèque et centre de traduction de Bagdad."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le dinar ?",
+      "back": "La monnaie d’or de l’empire musulman."
+    },
+    {
+      "tag": "Savant",
+      "front": "Que doit-on à Al-Khwarizmi ?",
+      "back": "L’algèbre et la diffusion des chiffres indo-arabes."
+    },
+    {
+      "tag": "Savant",
+      "front": "Quelle est l’œuvre d’Ibn Sina ?",
+      "back": "Le Canon de la médecine."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un mihrab ?",
+      "back": "Une niche qui indique la direction de La Mecque."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où se trouve la Maison de la Sagesse ?",
+      "back": "À Bagdad."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la calligraphie ?",
+      "back": "L’art de l’écriture, souvent du Coran."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La civilisation musulmane",
+  "resume_court": "Comprendre comment l’unité de l’empire stimule le commerce et l’agriculture, découvrir l’âge d’or des sciences (algèbre, médecine, géographie) et reconnaître les éléments d’une mosquée et de l’art musulman.",
+  "schemas": [
+    {
+      "id": "5e-hist-04-mosquee",
+      "titre": "Plan d’une mosquée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Plan type d’une mosquée : cour avec fontaine, salle de prière, mihrab tourné vers La Mecque, minbar, minaret\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Plan d’une mosquée</text>\n  <rect x=\"60\" y=\"40\" width=\"400\" height=\"260\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"60\" y=\"40\" width=\"400\" height=\"110\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"200\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Salle de prière</text><text x=\"200\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">colonnes, tapis, sans images</text>\n  <rect x=\"225\" y=\"46\" width=\"70\" height=\"26\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"260\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mihrab</text>\n  <rect x=\"320\" y=\"100\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Minbar</text>\n  <rect x=\"60\" y=\"150\" width=\"400\" height=\"150\" fill=\"#F1F5F9\"/>\n  <text x=\"260\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cour (sahn)</text>\n  <circle cx=\"260\" cy=\"232\" r=\"28\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"260\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Fontaine</text><text x=\"260\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ablutions avant la prière</text>\n  <rect x=\"470\" y=\"40\" width=\"34\" height=\"150\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"487\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\" transform=\"rotate(-90 487 118)\">Minaret</text>\n  <rect x=\"520\" y=\"40\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"610\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mihrab</text><text x=\"610\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">niche indiquant La Mecque</text>\n  <rect x=\"520\" y=\"112\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"610\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Minbar</text><text x=\"610\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaire du sermon</text>\n  <rect x=\"520\" y=\"184\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"610\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Minaret</text><text x=\"610\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">appel à la prière</text>\n  <rect x=\"520\" y=\"256\" width=\"180\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"610\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Décor : calligraphie,</text><text x=\"610\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">motifs géométriques</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La cour avec la fontaine permet les ablutions avant la prière."
+        },
+        {
+          "num": 2,
+          "label": "Dans la salle de prière, le mihrab indique la direction de La Mecque."
+        },
+        {
+          "num": 3,
+          "label": "Le minbar sert au sermon du vendredi ; le minaret à l’appel à la prière."
+        },
+        {
+          "num": 4,
+          "label": "Le décor repose sur la calligraphie et les motifs géométriques."
+        }
+      ]
+    }
+  ]
+}

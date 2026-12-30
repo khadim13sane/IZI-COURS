@@ -1,0 +1,486 @@
+{
+  "id": "5eme-hist-05-enquete-chefs-religieux",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Enquête sur les chefs religieux de la localité (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Préparer une grille d’entretien structurée sur l’histoire d’un foyer ou d’un chef religieux local.",
+    "Recueillir et recouper des témoignages oraux et des documents écrits.",
+    "Rédiger un compte rendu clair mettant en valeur le rôle éducatif, social et pacifique des guides religieux.",
+    "Respecter les personnes interrogées et leurs convictions."
+  ],
+  "prerequis": [
+    "La naissance et l’expansion de l’islam.",
+    "Savoir poser des questions et prendre des notes.",
+    "Rédiger un court texte de trois paragraphes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce qu’un témoin oral ?",
+      "options": [
+        "Une personne qui raconte ce qu’elle a vécu ou appris",
+        "Un livre ancien",
+        "Une photographie",
+        "Une carte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un témoin oral transmet un souvenir ou une tradition par la parole."
+    },
+    {
+      "question": "Pourquoi vérifie-t-on une information ?",
+      "options": [
+        "Pour s’assurer qu’elle est exacte",
+        "Pour la rendre plus longue",
+        "Pour la cacher",
+        "Pour la traduire"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’historien recoupe les sources pour éviter les erreurs."
+    },
+    {
+      "question": "Que doit-on faire avant d’interroger quelqu’un ?",
+      "options": [
+        "Demander son accord",
+        "Le suivre sans prévenir",
+        "Prendre des photos en secret",
+        "Lui donner un examen"
+      ],
+      "correctIndex": 0,
+      "explanation": "On demande toujours l’accord de la personne."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Préparer l’enquête sur le terrain",
+      "introduction": [
+        "Au Sénégal, les guides religieux jouent un rôle majeur : imams, marabouts, khalifes de confréries, prêtres et pasteurs enseignent, conseillent, réconcilient les familles et lancent des actions de solidarité. Faire une enquête sur l’un d’eux permet de comprendre comment l’histoire se construit à partir de témoignages vivants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Choisir un sujet et obtenir l’accord",
+          "contenu": [
+            "On commence par définir un **sujet précis** : une personne (un imam de quartier, un ancien marabout, un prêtre de la paroisse), un lieu (une mosquée ancienne, une église, un daara) ou une famille religieuse. Un sujet trop large, comme « l’islam au Sénégal », ne peut pas être traité en classe. Un sujet précis, comme « l’imam de ma mosquée depuis trente ans », est réalisable.",
+            "Il faut ensuite demander l’**accord** de la personne ressource, de préférence avec l’aide d’un adulte ou de l’enseignant, et choisir un moment qui lui convient. On se présente poliment, on explique le but de l’enquête (un travail scolaire) et on demande si l’on peut noter ou enregistrer. Le respect est la première règle de l’enquêteur."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Écrire le questionnaire",
+          "contenu": [
+            "Le questionnaire comprend **six à huit questions courtes et claires**. On évite les questions auxquelles on répond par oui ou non, et on préfère celles qui commencent par « comment », « pourquoi », « quand ». Les questions suivent un ordre logique : d’abord l’identité, puis le parcours, puis les actions, puis le message.",
+            "On peut aussi préparer un petit **matériel** : un cahier, un stylo, une feuille pour les dates, éventuellement un téléphone pour l’enregistrement si la personne est d’accord. Une copie du questionnaire reste dans le cahier de l’élève pour s’y référer."
+          ],
+          "attention": "Méthode et pièges fréquents : ne posez jamais de question qui juge la religion de la personne ou qui compare les confréries pour dire laquelle est « meilleure ». L’enquête est une démarche d’historien, pas un débat. Notez aussi les mots exacts de la personne entre guillemets, sans les déformer.",
+          "tableau": {
+            "titre": "Exemple de grille d’entretien",
+            "headers": [
+              "Thème",
+              "Question possible",
+              "Information attendue"
+            ],
+            "rows": [
+              [
+                "Identité",
+                "Comment vous appelez-vous et où êtes-vous né ?",
+                "Nom, date, lieu"
+              ],
+              [
+                "Formation",
+                "Où avez-vous étudié et auprès de qui ?",
+                "Écoles, maîtres, durée"
+              ],
+              [
+                "Actions",
+                "Quelles écoles ou aides avez-vous fondées ?",
+                "Daara, dispensaire, solidarité"
+              ],
+              [
+                "Message",
+                "Que conseillez-vous aux jeunes ?",
+                "Valeurs : paix, travail, respect"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-05-demarche"
+      ]
+    },
+    {
+      "titre": "Conduire l’entretien et vérifier les informations",
+      "introduction": [
+        "Le jour de l’entretien, l’élève devient historien. Il écoute, note, puis vérifie ce qu’il a recueilli."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Pendant l’entretien",
+          "contenu": [
+            "On écoute avec attention, sans interrompre. On note les **dates** (naissance, début de l’enseignement), les **lieux** (village d’origine, ville de formation), les **noms** (maîtres, disciples) et les **réalisations** : école coranique (daara), école franco-arabe, mosquée, dispensaire, actions pour la paix ou l’entraide.",
+            "Au Sénégal, de nombreux guides sont rattachés à de grandes familles religieuses : la **Tidjaniya** (Tivaouane, autour d’El Hadj Malick Sy), le **mouridisme** (Touba, fondé par Cheikh Ahmadou Bamba), les **Layènes** (Yoff, Seydina Limamou Laye), la **Qadiriyya** ; chez les chrétiens, des évêques et des prêtres, comme à **Popenguine**, lieu de pèlerinage. On peut demander à quelle famille religieuse ou à quelle communauté la personne se rattache, sans insister si elle ne souhaite pas répondre."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Recouper les sources",
+          "contenu": [
+            "Un historien ne se contente jamais d’une seule source. Pour **vérifier** une date ou un fait, on compare le récit de la personne avec d’autres : un autre témoin (un voisin, un disciple), un **document écrit** (registre de la mosquée, photo datée, article de journal, acte de fondation de l’école) ou un **lieu** (inscription sur un bâtiment).",
+            "Quand deux sources se contredisent, on ne choisit pas au hasard. On note la différence dans le compte rendu : « selon X, la mosquée est construite en 1950 ; selon Y, en 1952 ». Cette honnêteté est la marque d’un travail sérieux."
+          ],
+          "methode": {
+            "titre": "Recouper une information en trois étapes",
+            "etapes": [
+              "Écrire l’information à vérifier (par exemple la date de fondation).",
+              "Chercher une deuxième source : un témoin ou un document.",
+              "Comparer et noter si les sources concordent ou se contredisent."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Présenter les résultats en classe",
+      "introduction": [
+        "Le travail se termine par un compte rendu court et clair, qui peut être présenté à l’oral ou affiché dans la classe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le plan du compte rendu",
+          "contenu": [
+            "Le compte rendu comprend trois parties. Dans l’**introduction**, on présente le lieu, la personne enquêtée et la façon dont on l’a rencontrée. Dans le **développement**, on raconte la biographie (dates, formation, parcours) et le rôle communautaire (enseignement, médiation, solidarité). Dans la **conclusion**, on explique ce que cette figure apporte à la paix, à l’éducation et à la solidarité dans la localité.",
+            "On peut ajouter une **frise** des dates importantes, une **photo** si la personne l’accepte et un petit **lexique** des mots expliqués par la personne (daara, khalife, imam, muezzin, etc.)."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Ce que l’enquête apprend",
+          "contenu": [
+            "Une telle enquête montre que l’histoire ne concerne pas seulement les grands empires, mais aussi les gens proches de nous. Elle révèle le rôle des guides religieux dans l’**éducation** (écoles coraniques, alphabétisation), la **cohésion sociale** (médiation des conflits entre familles, entre agriculteurs et éleveurs) et la **paix**. Elle montre aussi la bonne entente entre musulmans et chrétiens, très ancienne au Sénégal, où l’on partage souvent les fêtes et les repas.",
+            "Enfin, elle apprend à distinguer un **témoignage**, utile mais subjectif, d’un **fait** vérifié. C’est la base de tout travail historique, de la classe de 5ème jusqu’à l’université. Elle donne aussi la parole à des personnes que les livres citent rarement."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer l’âge d’une institution",
+              "enonce": "Un daara a été fondé en 1965. En quelle année a-t-il 60 ans ?",
+              "etapes": [
+                "On ajoute : $1965 + 60 = 2025$."
+              ],
+              "conclusion": "Le daara a soixante ans en 2025 : une enquête permet de savoir combien d’élèves y ont été formés depuis sa fondation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Écrire trois questions",
+      "enonce": "Écrivez trois questions pour interroger l’imam ou le responsable religieux de votre quartier.",
+      "corrige_etapes": [
+        "Exemple : Comment êtes-vous devenu responsable de cette mosquée ou de cette paroisse ?",
+        "Exemple : Quelles actions avez-vous menées pour les jeunes et pour les familles du quartier ?",
+        "Exemple : Quel message souhaitez-vous transmettre aux élèves ? Ces questions ouvertes appellent des réponses détaillées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distinguer source orale et source écrite",
+      "enonce": "Classez : un récit d’un ancien, un registre de la mosquée, une photo datée, le souvenir d’un voisin.",
+      "corrige_etapes": [
+        "Sources orales : le récit d’un ancien et le souvenir d’un voisin.",
+        "Sources écrites ou visuelles : le registre de la mosquée et la photo datée.",
+        "Les deux types se complètent : les documents confirment les dates, les témoins apportent le contexte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un âge",
+      "enonce": "Une mosquée a été construite en 1958. Quel âge a-t-elle en 2026 ?",
+      "corrige_etapes": [
+        "On soustrait : $2026 - 1958 = 68$ ans.",
+        "La mosquée a donc soixante-huit ans.",
+        "Une enquête peut chercher qui l’a financée et comment le quartier a grandi autour."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi recouper",
+      "enonce": "Expliquez pourquoi il faut recouper un témoignage avant de l’écrire dans un compte rendu.",
+      "corrige_etapes": [
+        "Un témoin peut se tromper de date ou mélanger des souvenirs.",
+        "En comparant avec un autre témoin ou un document, on confirme ou on corrige l’information.",
+        "Si les sources divergent, on le signale honnêtement dans le compte rendu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le rôle social d’un guide",
+      "enonce": "Citez trois rôles que peut jouer un guide religieux dans une localité sénégalaise.",
+      "corrige_etapes": [
+        "Il enseigne : daara, école coranique ou catéchisme.",
+        "Il joue un rôle de médiateur et réconcilie familles et voisins.",
+        "Il organise la solidarité : aide aux pauvres, accueil des malades, soutien aux orphelins, et contribue à la paix."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un compte rendu",
+      "enonce": "Sujet : rédigez en dix lignes un compte rendu d’enquête sur un guide religieux de votre localité, à partir d’une grille d’entretien.",
+      "corrige_etapes": [
+        "Introduction : présenter la personne, le lieu et le cadre de la rencontre (date, durée, accord obtenu).",
+        "Développement : raconter sa naissance, sa formation, son parcours, puis ses actions pour l’éducation, la solidarité ou la paix, en citant ses propres mots.",
+        "Vérification : indiquer au moins une information recoupée avec un autre témoin ou un document.",
+        "Conclusion : expliquer ce que cette figure apporte à la localité et ce que l’enquête a appris à l’élève."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la première règle de l’enquêteur ?",
+      "options": [
+        "Respecter la personne interrogée",
+        "Aller vite",
+        "Juger les croyances",
+        "Choisir un sujet très large"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le respect et l’accord préalable."
+    },
+    {
+      "question": "Combien de questions environ prépare-t-on ?",
+      "options": [
+        "Six à huit",
+        "Une seule",
+        "Cent",
+        "Aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Six à huit questions claires."
+    },
+    {
+      "question": "Quel type de questions préfère-t-on ?",
+      "options": [
+        "Des questions ouvertes",
+        "Des questions fermées uniquement",
+        "Des devinettes",
+        "Des insultes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comment, pourquoi, quand."
+    },
+    {
+      "question": "Que signifie « recouper » une information ?",
+      "options": [
+        "La comparer avec d’autres sources",
+        "La couper en morceaux",
+        "L’effacer",
+        "La traduire"
+      ],
+      "correctIndex": 0,
+      "explanation": "On compare avec un autre témoin ou un document."
+    },
+    {
+      "question": "Quel document peut aider à dater une mosquée ?",
+      "options": [
+        "Un registre ou une photo datée",
+        "Un menu de restaurant",
+        "Un bulletin météo",
+        "Une carte de jeu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un document écrit ou visuel daté."
+    },
+    {
+      "question": "Que contient l’introduction d’un compte rendu ?",
+      "options": [
+        "Le lieu et la personne enquêtée",
+        "Seulement la conclusion",
+        "Des opinions sur d’autres religions",
+        "Un poème"
+      ],
+      "correctIndex": 0,
+      "explanation": "On présente le cadre de l’enquête."
+    },
+    {
+      "question": "Où se trouve Tivaouane ?",
+      "options": [
+        "Au Sénégal, siège d’une grande famille tidjane",
+        "Au Maroc",
+        "En Éthiopie",
+        "En Espagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tivaouane est liée à El Hadj Malick Sy."
+    },
+    {
+      "question": "Quel pèlerinage chrétien se tient à Popenguine ?",
+      "options": [
+        "Le pèlerinage marial",
+        "Le Hadj",
+        "Le Magal",
+        "La Korité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Popenguine accueille un pèlerinage catholique."
+    },
+    {
+      "question": "Que faut-il faire quand deux sources se contredisent ?",
+      "options": [
+        "Signaler la différence",
+        "Choisir au hasard",
+        "Supprimer les deux",
+        "Inventer une date"
+      ],
+      "correctIndex": 0,
+      "explanation": "On note la divergence honnêtement."
+    },
+    {
+      "question": "Que désigne un daara ?",
+      "options": [
+        "Une école coranique",
+        "Un navire",
+        "Un marché",
+        "Un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le daara est une école coranique traditionnelle."
+    },
+    {
+      "question": "Quel est l’intérêt de ce type d’enquête ?",
+      "options": [
+        "Comprendre l’histoire à partir de témoignages vivants",
+        "Remplacer le cours",
+        "Éviter d’écrire",
+        "Mesurer la météo"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’histoire locale éclaire l’histoire générale."
+    }
+  ],
+  "fiche_memo": [
+    "Choisir un sujet précis et demander l’accord de la personne.",
+    "Préparer six à huit questions ouvertes, dans un ordre logique.",
+    "Écouter avec respect et noter dates, lieux, noms et réalisations.",
+    "Recouper les informations avec d’autres témoins ou des documents.",
+    "Le compte rendu comprend une introduction, un développement et une conclusion.",
+    "Les guides religieux jouent un rôle éducatif, social et pacifique."
+  ],
+  "lexique": [
+    {
+      "terme": "Enquête",
+      "definition": "Recherche d’informations sur un sujet, menée sur le terrain."
+    },
+    {
+      "terme": "Témoin",
+      "definition": "Personne qui rapporte ce qu’elle a vu ou appris."
+    },
+    {
+      "terme": "Source orale",
+      "definition": "Information transmise par la parole."
+    },
+    {
+      "terme": "Source écrite",
+      "definition": "Information conservée dans un document."
+    },
+    {
+      "terme": "Recouper",
+      "definition": "Comparer plusieurs sources pour vérifier un fait."
+    },
+    {
+      "terme": "Daara",
+      "definition": "École coranique traditionnelle du Sénégal."
+    },
+    {
+      "terme": "Médiation",
+      "definition": "Action qui consiste à réconcilier deux parties en conflit."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Que fait-on avant l’entretien ?",
+      "back": "On choisit un sujet précis et on demande l’accord."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que veut dire recouper ?",
+      "back": "Comparer plusieurs sources pour vérifier une information."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Combien de questions prépare-t-on ?",
+      "back": "Six à huit questions claires."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un daara ?",
+      "back": "Une école coranique traditionnelle."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel est le plan du compte rendu ?",
+      "back": "Introduction, développement, conclusion."
+    },
+    {
+      "tag": "Valeur",
+      "front": "Quelle est la règle de l’enquêteur ?",
+      "back": "Respecter la personne et ses convictions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La civilisation musulmane",
+  "resume_court": "Apprendre à mener une petite enquête d’histoire locale sur un guide religieux de son quartier ou de son village : préparer les questions, conduire un entretien, recouper les témoignages et rédiger un compte rendu.",
+  "schemas": [
+    {
+      "id": "5e-hist-05-demarche",
+      "titre": "La démarche de l’enquête",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Démarche de l’enquête en quatre étapes : préparer, interroger, vérifier, présenter\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’enquête sur un chef religieux en quatre étapes</text>\n  <rect x=\"15\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1. Préparer</text><text x=\"90\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">choisir le sujet</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">demander l’accord</text><text x=\"90\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écrire 6 à 8</text><text x=\"90\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">questions</text>\n  <line x1=\"165\" y1=\"105\" x2=\"178\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"178,97 192,105 178,113\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"270\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2. Interroger</text><text x=\"270\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écouter avec respect</text><text x=\"270\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noter dates, lieux</text><text x=\"270\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et réalisations</text>\n  <line x1=\"345\" y1=\"105\" x2=\"358\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"358,97 372,105 358,113\" fill=\"#0F172A\"/>\n  <rect x=\"375\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3. Vérifier</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">recouper les récits</text><text x=\"450\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oraux et les</text><text x=\"450\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">documents écrits</text>\n  <line x1=\"525\" y1=\"105\" x2=\"538\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,97 552,105 538,113\" fill=\"#0F172A\"/>\n  <rect x=\"555\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">4. Présenter</text><text x=\"630\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">introduction</text><text x=\"630\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">biographie et rôle</text><text x=\"630\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conclusion</text>\n  <rect x=\"15\" y=\"195\" width=\"690\" height=\"85\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les questions utiles</text>\n  <text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Qui est la personne ? Où et quand est-elle née ? Où a-t-elle étudié ?</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quelles actions pour l’école, la solidarité, la paix ? Quelle trace laisse-t-elle ?</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Qui peut confirmer ces informations ?</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Préparer : choisir un sujet précis, demander l’accord, écrire six à huit questions."
+        },
+        {
+          "num": 2,
+          "label": "Interroger : écouter avec respect et noter dates, lieux et réalisations."
+        },
+        {
+          "num": 3,
+          "label": "Vérifier : recouper les récits oraux avec d’autres témoins ou des documents."
+        },
+        {
+          "num": 4,
+          "label": "Présenter : introduction, biographie et rôle, conclusion."
+        }
+      ]
+    }
+  ]
+}

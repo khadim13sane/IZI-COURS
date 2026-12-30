@@ -1,0 +1,471 @@
+{
+  "id": "5eme-hist-12-dossier-commerce-transsaharien",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Dossier documentaire sur le commerce transsaharien",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Lire et exploiter un texte historique de voyageur (Al-Bakri, Ibn Battuta) et une carte commerciale.",
+    "Identifier les acteurs, les moyens de transport, les pistes et les produits échangés.",
+    "Expliquer les conséquences culturelles et religieuses du commerce.",
+    "Rédiger une synthèse structurée à partir de plusieurs documents."
+  ],
+  "prerequis": [
+    "Les empires du Ghana, du Mali et du Songhaï.",
+    "Situer le Sahara et le Sahel sur une carte.",
+    "Distinguer source écrite et tradition orale."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel animal permet de traverser le Sahara ?",
+      "options": [
+        "Le dromadaire",
+        "Le cheval de course",
+        "L’éléphant",
+        "Le bœuf"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dromadaire résiste à la soif et à la chaleur."
+    },
+    {
+      "question": "Que vient chercher le Nord dans le Sud ?",
+      "options": [
+        "De l’or",
+        "Du pétrole",
+        "Du blé",
+        "Des machines"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’or du Soudan alimente le Maghreb."
+    },
+    {
+      "question": "Qui est Ibn Battuta ?",
+      "options": [
+        "Un voyageur arabe du XIVe siècle",
+        "Un roi du Mali",
+        "Un empereur de Byzance",
+        "Un chef mossi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il visite le Mali vers 1352."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Comment analyser un dossier documentaire ?",
+      "introduction": [
+        "Un **dossier documentaire** rassemble plusieurs documents sur un même sujet : une carte, un texte, parfois une image. Pour répondre à une question de composition ou de synthèse, il faut savoir lire chaque document, puis les croiser."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Présenter un document",
+          "contenu": [
+            "Pour chaque document, on identifie d’abord la **nature** (texte, carte, tableau), l’**auteur**, la **date** et le **thème**. Pour un texte, on se demande qui parle, à quelle époque, et pour qui. Un voyageur n’est pas un historien d’aujourd’hui : il raconte ce qu’il voit ou ce qu’on lui rapporte, parfois avec des erreurs ou des préjugés. Il faut donc toujours se demander si l’auteur a vu les faits lui-même ou s’il les tient d’autres personnes, et s’il avait intérêt à embellir ou à noircir son récit.",
+            "Deux auteurs reviennent souvent. **Al-Bakri**, un géographe arabe d’Andalousie, écrit en **1068** une description de l’Afrique du Nord et du Soudan, sans y être allé : il utilise des récits de marchands. **Ibn Battuta**, voyageur marocain, visite lui-même le Sahara et le Mali vers **1352** et décrit ce qu’il observe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Relever des informations et rédiger",
+          "contenu": [
+            "Ensuite, on **relève des informations précises** qui répondent à chaque question : produits cités, villes, dangers du voyage, rôle du roi. On écrit avec ses propres mots, sans recopier le texte, en citant au besoin un court extrait entre guillemets.",
+            "Enfin, on **rédige une synthèse** : une introduction qui présente le sujet, deux ou trois parties qui s’appuient sur les documents, et une conclusion. Chaque idée doit être justifiée par une information tirée d’un document. Pour une carte, on lit la légende, on repère les pistes, les villes et les régions productrices, puis on les rapproche des informations du texte : une même ville citée dans les deux documents confirme son importance."
+          ],
+          "attention": "Méthode et pièges fréquents : ne recopiez pas le texte, reformulez. Ne dites pas « le document dit » sans préciser lequel. Rappelez-vous aussi que Al-Bakri n’est jamais allé au Soudan : son texte repose sur des témoignages indirects. Enfin, une date ou un chiffre venu d’un voyageur doit être présenté avec prudence.",
+          "methode": {
+            "titre": "Méthode pour étudier un document",
+            "etapes": [
+              "Identifier la nature, l’auteur, la date et le thème.",
+              "Lire le texte ou la carte en soulignant les mots clés.",
+              "Relever les informations qui répondent à la question.",
+              "Croiser les documents pour confirmer ou nuancer.",
+              "Rédiger une réponse construite avec ses propres mots."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-12-commerce"
+      ]
+    },
+    {
+      "titre": "Les rouages du commerce transsaharien",
+      "introduction": [
+        "Entre le VIIIe et le XVIe siècle, des caravanes traversent le Sahara pour relier le Maghreb au Sahel. Ce commerce est à l’origine de la richesse du Ghana, du Mali et du Songhaï."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le dromadaire, les pistes et les villes-relais",
+          "contenu": [
+            "Le **dromadaire**, appelé le « vaisseau du désert », peut marcher plusieurs jours sans boire et porter de lourdes charges. Les caravanes comptent parfois des centaines d’animaux, guidés par des Berbères connaissant les puits et les pistes. Le voyage dure plusieurs semaines, avec des risques de soif, de tempêtes de sable et d’attaques. Les marchands voyagent donc en groupe, paient des guides et parfois des escortes, et partent surtout en hiver, quand la chaleur est moins forte.",
+            "Les caravanes passent par des **villes-relais** : **Sijilmassa** au nord, **Teghazza** et **Oualata** au cœur du Sahara, **Tombouctou**, **Gao** et **Koumbi Saleh** au sud. Ces villes fournissent de l’eau, des vivres et des marchés, et les souverains y prélèvent des taxes sur les marchandises qui passent. Ces droits expliquent en grande partie la richesse des rois du Ghana, du Mali et du Songhaï, qui n’ont pas besoin de produire eux-mêmes l’or pour en tirer profit."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Produits du Nord et produits du Sud",
+          "contenu": [
+            "Les échanges reposent sur la **complémentarité** entre deux régions. Le Nord manque d’or ; le Sud manque de sel. À Teghazza, ibn Battuta décrit des mines de sel où l’on découpe de grandes barres, utilisées même pour construire des maisons. Ces barres sont ensuite revendues beaucoup plus cher au Sud.",
+            "Le **sel** sert à conserver les aliments et à compenser les pertes de sel du corps sous la chaleur. L’**or**, venu du Bambouk et du Bouré, devient monnaie et bijou au Maghreb et en Europe. Au Sénégal, le fleuve et la côte restent des relais utilisés pour ces échanges bien après le Moyen Âge."
+          ],
+          "tableau": {
+            "titre": "Les produits échangés",
+            "headers": [
+              "Sens",
+              "Produits"
+            ],
+            "rows": [
+              [
+                "Du Nord vers le Sud",
+                "Sel en barres, cuivre, tissus, chevaux, livres, manuscrits, perles"
+              ],
+              [
+                "Du Sud vers le Nord",
+                "Or en poudre et en pépites, ivoire, noix de cola, peaux, captifs"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Conséquences culturelles et religieuses",
+      "introduction": [
+        "Les caravanes ne transportent pas seulement des marchandises : elles font circuler des hommes et des idées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Islam, écriture et savoirs",
+          "contenu": [
+            "Les marchands musulmans du Maghreb propagent l’**islam** dans les villes du Sahel, où les rois et les commerçants adoptent progressivement la religion. Avec la religion arrivent la **langue arabe**, l’**écriture**, le droit musulman et des livres scientifiques. Des écoles coraniques et des bibliothèques se créent à Tombouctou, à Djenné et à Gao.",
+            "Les techniques circulent aussi : l’architecture en briques, le **tissage**, la **métallurgie**. Les marchands dioulas, eux aussi musulmans, assurent ensuite la distribution des produits dans les régions du sud. Les langues locales empruntent aussi des mots à l’arabe : on en retrouve encore beaucoup en wolof, par exemple pour les jours de la semaine ou certains noms de personnes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un bilan nuancé",
+          "contenu": [
+            "Le commerce transsaharien enrichit les États et favorise les contacts, mais il comporte aussi un trafic de **captifs** transportés vers le Nord. À partir du XVIe siècle, les navires européens ouvrent des routes maritimes le long de la côte atlantique, de Gorée à Saint-Louis : le commerce par le Sahara perd de son importance, ce qui contribue au déclin des grands empires sahéliens."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Relever une information dans un texte",
+              "enonce": "Une caravane met soixante-dix jours pour atteindre Oualata depuis Sijilmassa. Combien de semaines cela représente-t-il ?",
+              "etapes": [
+                "On divise par sept : $70 \\div 7 = 10$."
+              ],
+              "conclusion": "Le voyage dure dix semaines, soit plus de deux mois et demi."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Présenter un auteur",
+      "enonce": "Qui sont Al-Bakri et Ibn Battuta ? Lequel est allé en Afrique de l’Ouest ?",
+      "corrige_etapes": [
+        "Al-Bakri est un géographe d’Andalousie qui écrit en 1068 sans voyager au Soudan.",
+        "Ibn Battuta est un voyageur marocain qui visite le Sahara et le Mali vers 1352.",
+        "Seul Ibn Battuta est allé sur place, alors qu’Al-Bakri s’appuie sur des récits de marchands."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer des produits",
+      "enonce": "Citez deux produits qui vont du Nord vers le Sud et deux produits qui vont du Sud vers le Nord.",
+      "corrige_etapes": [
+        "Du Nord vers le Sud : le sel et les tissus (ou le cuivre, les chevaux).",
+        "Du Sud vers le Nord : l’or et la noix de cola (ou l’ivoire, les peaux).",
+        "Ces échanges reposent sur la complémentarité entre les deux régions."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Convertir une durée",
+      "enonce": "Une caravane voyage 49 jours. Combien de semaines cela fait-il ?",
+      "corrige_etapes": [
+        "On divise par sept : $49 \\div 7 = 7$.",
+        "Le voyage dure donc sept semaines.",
+        "Cette durée montre la longueur et la difficulté de la traversée du Sahara."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle du dromadaire",
+      "enonce": "Pourquoi le dromadaire est-il indispensable au commerce transsaharien ?",
+      "corrige_etapes": [
+        "Il résiste à la soif et à la chaleur et peut marcher plusieurs jours sans boire.",
+        "Il porte de lourdes charges, ce qui permet de transporter le sel, l’or et d’autres marchandises.",
+        "Sans lui, la traversée du Sahara serait impossible, c’est pourquoi on l’appelle le « vaisseau du désert »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les conséquences religieuses",
+      "enonce": "Expliquez comment le commerce a favorisé la diffusion de l’islam en Afrique de l’Ouest.",
+      "corrige_etapes": [
+        "Les marchands musulmans du Maghreb s’installent dans les villes du Sahel et pratiquent leur religion.",
+        "Les rois et les commerçants locaux adoptent peu à peu l’islam, qui facilite les échanges et les alliances.",
+        "La religion apporte aussi l’écriture arabe, les écoles coraniques et les livres, surtout à Tombouctou et à Djenné."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Synthèse sur le commerce",
+      "enonce": "Sujet : à l’aide de vos connaissances, montrez comment le commerce transsaharien a fait la richesse des empires d’Afrique de l’Ouest et transformé leurs sociétés.",
+      "corrige_etapes": [
+        "Introduction : du VIIIe au XVIe siècle, des caravanes de dromadaires relient le Maghreb au Sahel à travers le Sahara.",
+        "Première partie : le Nord vend du sel, du cuivre et des tissus ; le Sud vend de l’or, de l’ivoire, de la cola et des captifs ; les villes-relais comme Sijilmassa, Teghazza, Tombouctou et Gao prélèvent des taxes.",
+        "Deuxième partie : ces richesses permettent au Ghana, au Mali et au Songhaï de financer leurs armées et leurs capitales.",
+        "Troisième partie : le commerce diffuse l’islam, l’écriture arabe et les savoirs, avec des écoles coraniques et des bibliothèques à Tombouctou et à Djenné.",
+        "Conclusion : à partir du XVIe siècle, les routes maritimes le long de la côte atlantique remplacent progressivement le Sahara, ce qui contribue au déclin des empires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel animal est surnommé « vaisseau du désert » ?",
+      "options": [
+        "Le dromadaire",
+        "Le zèbre",
+        "L’éléphant",
+        "Le chien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il résiste à la soif."
+    },
+    {
+      "question": "Quel produit vient du Sud vers le Nord ?",
+      "options": [
+        "L’or",
+        "Le sel en barres",
+        "Le blé",
+        "Le thé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Or du Bambouk et du Bouré."
+    },
+    {
+      "question": "Quel produit vient du Nord vers le Sud ?",
+      "options": [
+        "Le sel",
+        "L’ivoire",
+        "La cola",
+        "L’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sel de Teghazza."
+    },
+    {
+      "question": "Quelle ville est célèbre pour ses mines de sel ?",
+      "options": [
+        "Teghazza",
+        "Djenné",
+        "Gao",
+        "Ifé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Sahara."
+    },
+    {
+      "question": "Qui écrit en 1068 sans aller au Soudan ?",
+      "options": [
+        "Al-Bakri",
+        "Ibn Battuta",
+        "Kankou Moussa",
+        "Askia Mohamed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un géographe d’Andalousie."
+    },
+    {
+      "question": "Qui visite le Mali vers 1352 ?",
+      "options": [
+        "Ibn Battuta",
+        "Al-Bakri",
+        "Soundjata Keïta",
+        "Es-Saheli"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voyageur marocain."
+    },
+    {
+      "question": "Quelle ville est au nord du Sahara ?",
+      "options": [
+        "Sijilmassa",
+        "Gao",
+        "Niani",
+        "Koumbi Saleh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grande étape caravanière."
+    },
+    {
+      "question": "Quelle religion se diffuse grâce aux marchands ?",
+      "options": [
+        "L’islam",
+        "Le bouddhisme",
+        "L’hindouisme",
+        "Le shintoïsme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils s’installent dans les villes du Sahel."
+    },
+    {
+      "question": "Que créent les villes savantes comme Tombouctou ?",
+      "options": [
+        "Des écoles et des bibliothèques",
+        "Des usines",
+        "Des chemins de fer",
+        "Des ports"
+      ],
+      "correctIndex": 0,
+      "explanation": "Écoles coraniques et manuscrits."
+    },
+    {
+      "question": "Comment appelle-t-on les marchands du Sud musulmans ?",
+      "options": [
+        "Les dioulas",
+        "Les griots",
+        "Les oba",
+        "Les fari"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils distribuent les produits."
+    },
+    {
+      "question": "Qu’est-ce qui fait décliner le commerce transsaharien ?",
+      "options": [
+        "Les routes maritimes atlantiques",
+        "La disparition des dromadaires",
+        "L’arrivée du train au Maghreb",
+        "La fin de l’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les navires européens longent la côte."
+    }
+  ],
+  "fiche_memo": [
+    "Un dossier documentaire s’étudie en identifiant nature, auteur, date et thème de chaque document.",
+    "Al-Bakri écrit en 1068 sans aller au Soudan ; Ibn Battuta visite le Mali vers 1352.",
+    "Le dromadaire et les caravanes traversent le Sahara par des villes-relais.",
+    "Nord vers Sud : sel, cuivre, tissus, chevaux ; Sud vers Nord : or, ivoire, cola, captifs.",
+    "Les marchands diffusent l’islam, l’écriture arabe et les savoirs.",
+    "À partir du XVIe siècle, les routes maritimes affaiblissent le commerce transsaharien."
+  ],
+  "lexique": [
+    {
+      "terme": "Caravane",
+      "definition": "Groupe de marchands et d’animaux voyageant ensemble."
+    },
+    {
+      "terme": "Dromadaire",
+      "definition": "Animal du désert à une bosse, capable de porter de lourdes charges."
+    },
+    {
+      "terme": "Transsaharien",
+      "definition": "Qui traverse le Sahara."
+    },
+    {
+      "terme": "Ville-relais",
+      "definition": "Ville où les caravanes s’arrêtent pour se ravitailler."
+    },
+    {
+      "terme": "Document",
+      "definition": "Source écrite ou visuelle qui informe sur le passé."
+    },
+    {
+      "terme": "Complémentarité",
+      "definition": "Fait que deux régions s’apportent mutuellement ce qui leur manque."
+    },
+    {
+      "terme": "Synthèse",
+      "definition": "Texte qui rassemble et organise les informations de plusieurs documents."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le commerce transsaharien ?",
+      "back": "Les échanges entre le Maghreb et le Sahel à travers le Sahara."
+    },
+    {
+      "tag": "Animal",
+      "front": "Quel animal traverse le désert ?",
+      "back": "Le dromadaire."
+    },
+    {
+      "tag": "Produit",
+      "front": "Que vient chercher le Nord au Sud ?",
+      "back": "De l’or."
+    },
+    {
+      "tag": "Produit",
+      "front": "Que vend le Nord au Sud ?",
+      "back": "Du sel, du cuivre, des tissus."
+    },
+    {
+      "tag": "Auteur",
+      "front": "Qui visite le Mali vers 1352 ?",
+      "back": "Ibn Battuta."
+    },
+    {
+      "tag": "Conséquence",
+      "front": "Citez une conséquence culturelle.",
+      "back": "La diffusion de l’islam et de l’écriture arabe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Apprendre à analyser un dossier documentaire (texte de voyageur et carte), identifier les acteurs, les moyens de transport, les produits et les villes-relais du commerce transsaharien, puis rédiger une synthèse structurée.",
+  "schemas": [
+    {
+      "id": "5e-hist-12-commerce",
+      "titre": "Schéma : le commerce transsaharien",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du commerce transsaharien : les produits du Nord (sel, cuivre, tissus, chevaux) vont vers le Sud, les produits du Sud (or, ivoire, cola, captifs) vont vers le Nord, avec des villes-relais comme Sijilmassa, Teghazza, Oualata, Tombouctou et Gao\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce transsaharien</text>\n  <rect x=\"15\" y=\"45\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">NORD</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maghreb, Méditerranée</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sijilmassa</text>\n  <rect x=\"545\" y=\"45\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"625\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">SUD</text><text x=\"625\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sahel, Soudan</text><text x=\"625\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tombouctou, Gao</text>\n  <rect x=\"255\" y=\"45\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">SAHARA</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Teghazza (sel), Oualata</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dromadaires et caravanes</text>\n  <line x1=\"175\" y1=\"80\" x2=\"241\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,72 255,80 241,88\" fill=\"#0F172A\"/><line x1=\"465\" y1=\"80\" x2=\"531\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,72 545,80 531,88\" fill=\"#0F172A\"/>\n  <rect x=\"15\" y=\"150\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Du Nord vers le Sud</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sel en barres, cuivre, tissus,</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chevaux, livres, perles</text>\n  <rect x=\"375\" y=\"150\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Du Sud vers le Nord</text><text x=\"540\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or, ivoire, noix de cola,</text><text x=\"540\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peaux, captifs</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le dromadaire, « vaisseau du désert », porte jusqu’à plusieurs centaines de kilogrammes</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Marchandises, religion, écriture et savoirs circulent ensemble</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Nord (Maghreb) envoie du sel, du cuivre, des tissus et des chevaux."
+        },
+        {
+          "num": 2,
+          "label": "Le Sahara est traversé par des caravanes de dromadaires qui passent par des villes-relais."
+        },
+        {
+          "num": 3,
+          "label": "Le Sud (Sahel) envoie de l’or, de l’ivoire, de la cola et des captifs."
+        }
+      ]
+    }
+  ]
+}

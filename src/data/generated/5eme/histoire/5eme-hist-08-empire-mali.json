@@ -1,0 +1,491 @@
+{
+  "id": "5eme-hist-08-empire-mali",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 8,
+  "titre_chapitre": "L’empire du Mali",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Raconter la fondation de l’empire du Mali par Soundjata Keïta après Kirina (vers 1235).",
+    "Expliquer l’importance de la charte de Kouroukan Fouga et l’organisation du royaume.",
+    "Décrire l’apogée de l’empire sous Kankou Moussa au XIVe siècle.",
+    "Expliquer les causes du déclin aux XVe et XVIe siècles."
+  ],
+  "prerequis": [
+    "L’empire du Ghana et le commerce de l’or.",
+    "Lire une frise chronologique.",
+    "Situer le fleuve Sénégal et le fleuve Niger sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel peuple est à l’origine de l’empire du Mali ?",
+      "options": [
+        "Les Mandingues",
+        "Les Francs",
+        "Les Perses",
+        "Les Aztèques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Soundjata Keïta est un prince mandingue."
+    },
+    {
+      "question": "Quel est le nom du chef vaincu à Kirina ?",
+      "options": [
+        "Soumaoro Kanté",
+        "Askia Mohamed",
+        "Sonni Ali Ber",
+        "Ezana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Soumaoro Kanté est le roi du Sosso."
+    },
+    {
+      "question": "Quel empereur fait un grand pèlerinage à La Mecque en 1324 ?",
+      "options": [
+        "Kankou Moussa",
+        "Soundjata Keïta",
+        "Charlemagne",
+        "Haroun al-Rachid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kankou Moussa, ou Mansa Moussa."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Soundjata Keïta et la naissance de l’empire",
+      "introduction": [
+        "Après le déclin du Ghana, l’Afrique de l’Ouest connaît une période de rivalités entre royaumes. C’est dans ce contexte qu’un prince mandingue, **Soundjata Keïta**, rassemble les clans et fonde l’empire du **Mali**, l’un des plus vastes de son temps."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un royaume sous la menace du Sosso",
+          "contenu": [
+            "Le **Mali**, à l’origine, est un petit royaume des Mandingues, situé dans la haute vallée du Niger, entre le Sénégal et le Niger. Les **Keïta** y sont la famille royale. Au début du XIIIe siècle, le roi du **Sosso**, **Soumaoro Kanté**, soumet les petits royaumes voisins et menace aussi le Mali. Il s’empare de plusieurs anciennes provinces du Ghana et cherche à contrôler les routes de l’or.",
+            "La tradition orale, transmise par les **griots**, raconte que le prince **Soundjata**, d’abord faible et exilé, devient un chef respecté. Il réunit autour de lui les clans mandingues et leurs alliés, et prépare la riposte. Les griots, gardiens de la mémoire, sont les principales sources de cette histoire : à Dakar comme dans toute la région, on les entend encore réciter l’épopée de Soundjata."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La bataille de Kirina vers 1235",
+          "contenu": [
+            "Vers **1235**, l’armée de Soundjata affronte celle de Soumaoro à **Kirina**. Soundjata, qui dispose d’une cavalerie et de nombreux archers, remporte la victoire. Le royaume du Sosso s’effondre, et les peuples soumis rejoignent le vainqueur. Soundjata devient le **mansa**, c’est-à-dire l’empereur, et installe sa capitale à **Niani**, sur le haut Niger.",
+            "Cette victoire marque la naissance de l’**empire du Mali**. Soundjata contrôle alors les régions riches en or, comme le **Bambouk** et le **Bouré**, et reprend les routes du commerce transsaharien."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Mali et Ghana. Le Ghana (Wagadou) est plus ancien et dominé par les Soninkés ; le Mali est un empire mandingue qui lui succède au XIIIe siècle. Ne confondez pas non plus le Mali ancien avec la République du Mali actuelle, qui a repris le nom mais pas les mêmes frontières. Enfin, la date de Kirina est approximative : on écrit « vers 1235 »."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-08-frise"
+      ]
+    },
+    {
+      "titre": "L’organisation de l’empire et la charte de Kouroukan Fouga",
+      "introduction": [
+        "Pour gouverner un territoire immense, Soundjata organise l’empire avec des règles communes. Les traditions orales conservent le souvenir d’une grande assemblée où ces règles sont proclamées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La charte de Kouroukan Fouga",
+          "contenu": [
+            "À **Kouroukan Fouga**, les chefs des clans alliés se réunissent autour de Soundjata. Ils proclament une **charte orale**, transmise par les griots, qui fixe des règles de vie commune. Elle affirme le respect de la vie humaine, l’entraide entre les clans, l’interdiction de maltraiter les captifs et le rôle de chaque groupe dans la société. Elle prévoit aussi des **parentés à plaisanterie** entre certains clans, pour éviter les conflits par le rire et le dialogue.",
+            "Cette charte est aujourd’hui inscrite par l’UNESCO sur la liste du patrimoine culturel immatériel de l’humanité. Elle montre qu’un grand empire africain disposait de règles de droit bien avant l’arrivée des Européens."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un empire bien administré",
+          "contenu": [
+            "Le **mansa** est le chef suprême : il commande l’armée, rend la justice et reçoit des tributs. Il s’appuie sur des **ministres** et sur des **gouverneurs** de province, souvent choisis dans les familles alliées ; les rois vaincus peuvent conserver leur place s’ils reconnaissent son autorité. L’armée est composée de cavaliers et de fantassins armés d’arcs, levés dans les clans.",
+            "L’économie repose sur l’**agriculture** (mil, riz, sorgho), l’**élevage**, l’**artisanat** et surtout le **commerce de l’or et du sel**. Les marchands, appelés **dioulas**, parcourent les routes et fondent des comptoirs dans toute la région. Les impôts sur le passage des marchandises enrichissent l’État."
+          ],
+          "tableau": {
+            "titre": "L’organisation de l’empire du Mali",
+            "headers": [
+              "Domaine",
+              "Éléments",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Pouvoir",
+                "Le mansa, ses ministres, les gouverneurs",
+                "Gouverner, rendre la justice, lever l’impôt"
+              ],
+              [
+                "Droit",
+                "Charte de Kouroukan Fouga",
+                "Maintenir la paix entre les clans"
+              ],
+              [
+                "Armée",
+                "Cavaliers, archers",
+                "Défendre et agrandir l’empire"
+              ],
+              [
+                "Économie",
+                "Mil, riz, or, sel, cuivre",
+                "Enrichir l’État et nourrir la population"
+              ],
+              [
+                "Mémoire",
+                "Les griots",
+                "Transmettre l’histoire et les lois"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’apogée sous Kankou Moussa et le déclin",
+      "introduction": [
+        "Au XIVe siècle, l’empire du Mali atteint sa plus grande extension sous l’empereur Kankou Moussa, puis il s’affaiblit progressivement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Kankou Moussa, empereur de 1312 à 1337",
+          "contenu": [
+            "Sous **Kankou Moussa**, aussi appelé **Mansa Moussa**, l’empire s’étend de l’**océan Atlantique**, aux embouchures du Sénégal et de la Gambie, jusqu’à la **boucle du Niger** avec Gao et Tombouctou. Il couvre plusieurs régions de l’actuel Sénégal, ce qui lie directement le Mali à notre histoire nationale. Les mines d’or du Bambouk et du Bouré font du Mali l’un des États les plus riches du monde.",
+            "En **1324**, Kankou Moussa accomplit le **pèlerinage de La Mecque** avec une immense suite de plusieurs milliers de personnes. Il distribue tant d’or au **Caire** que le prix du métal y baisse pendant plusieurs années. Ce voyage fait connaître le Mali au monde musulman et en Europe, où il figure sur des cartes du XIVe siècle."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un rayonnement culturel",
+          "contenu": [
+            "Au retour de La Mecque, Kankou Moussa ramène des savants, des architectes et des livres. Le poète et architecte **Es-Saheli** construit des mosquées à **Gao** et à **Tombouctou**, comme la mosquée de **Djinguereber**. Tombouctou devient un grand centre de commerce, d’études et de religion, avec des écoles coraniques et des bibliothèques de manuscrits."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Les causes du déclin",
+          "contenu": [
+            "Après Kankou Moussa, plusieurs facteurs affaiblissent l’empire. Les **querelles de succession** opposent les héritiers du trône. Les provinces éloignées, comme le **Tekrour** ou **Gao**, cherchent à se rendre indépendantes. Les **Touaregs** prennent Tombouctou, et les **Mossis** attaquent par le Sud. Enfin, le royaume **songhaï** devient plus puissant et conquiert une grande partie de l’empire au XVe siècle.",
+            "Au XVIe siècle, le Mali n’est plus qu’un petit royaume à l’ouest du Niger. Mais son souvenir reste vivant dans les traditions des peuples mandingues, dont ceux du sud du Sénégal et de la Casamance."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’un règne",
+              "enonce": "Kankou Moussa règne de 1312 à 1337. Combien d’années dure son règne ?",
+              "etapes": [
+                "On soustrait la date de début à la date de fin : $1337 - 1312 = 25$."
+              ],
+              "conclusion": "Le règne de Kankou Moussa dure vingt-cinq ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identifier les acteurs",
+      "enonce": "Qui est Soumaoro Kanté et qui est Soundjata Keïta ?",
+      "corrige_etapes": [
+        "Soumaoro Kanté est le roi du Sosso, qui soumet les royaumes voisins au début du XIIIe siècle.",
+        "Soundjata Keïta est le prince mandingue qui le bat à Kirina vers 1235.",
+        "Après sa victoire, Soundjata devient le premier mansa de l’empire du Mali."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir un mot",
+      "enonce": "Que désigne le mot « griot » et pourquoi est-il important pour connaître l’histoire du Mali ?",
+      "corrige_etapes": [
+        "Le griot est un artiste et un historien oral qui conserve la mémoire des familles et des royaumes.",
+        "Il récite les épopées, comme celle de Soundjata, et transmet les règles de la charte de Kouroukan Fouga.",
+        "Il est donc une source essentielle pour une histoire transmise surtout à l’oral."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un écart",
+      "enonce": "Entre la bataille de Kirina (vers 1235) et le début du règne de Kankou Moussa (1312), combien d’années s’écoulent ?",
+      "corrige_etapes": [
+        "On soustrait : $1312 - 1235 = 77$.",
+        "Il s’écoule donc environ soixante-dix-sept ans.",
+        "Le résultat est approximatif, car la date de Kirina est elle-même approximative."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les richesses du Mali",
+      "enonce": "Citez trois sources de richesse de l’empire du Mali et expliquez comment elles profitent à l’État.",
+      "corrige_etapes": [
+        "L’or du Bambouk et du Bouré, échangé contre du sel et d’autres produits du Nord.",
+        "L’agriculture (mil, riz) et l’élevage, qui nourrissent la population et les armées.",
+        "Les taxes sur le passage des marchandises, perçues par le mansa, qui financent l’armée et l’administration."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le pèlerinage de 1324",
+      "enonce": "Pourquoi le pèlerinage de Kankou Moussa en 1324 est-il important pour l’histoire du Mali ?",
+      "corrige_etapes": [
+        "Il fait connaître la richesse et la puissance du Mali au monde musulman et jusqu’en Europe.",
+        "L’or distribué au Caire fait baisser le prix du métal, ce qui frappe les contemporains.",
+        "Au retour, l’empereur ramène des savants et des architectes, comme Es-Saheli, qui développent les mosquées et les écoles de Tombouctou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Naissance, apogée et déclin du Mali",
+      "enonce": "Sujet : racontez la naissance de l’empire du Mali, décrivez son apogée sous Kankou Moussa, puis expliquez les causes de son déclin.",
+      "corrige_etapes": [
+        "Introduction : au XIIIe siècle, après le déclin du Ghana, un prince mandingue, Soundjata Keïta, fonde l’empire du Mali.",
+        "Première partie : vers 1235, il bat Soumaoro Kanté à Kirina, proclame la charte de Kouroukan Fouga et installe sa capitale à Niani.",
+        "Deuxième partie : sous Kankou Moussa (1312–1337), l’empire s’étend de l’Atlantique à la boucle du Niger ; le pèlerinage de 1324 et les mosquées d’Es-Saheli en font un modèle de richesse et de culture.",
+        "Troisième partie : aux XVe et XVIe siècles, les querelles de succession, les révoltes de provinces, les attaques des Touaregs et des Mossis et la montée du Songhaï affaiblissent le Mali.",
+        "Conclusion : le Mali disparaît comme grande puissance, mais il laisse un héritage durable : le droit oral, le prestige de Tombouctou et la mémoire des griots."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui fonde l’empire du Mali ?",
+      "options": [
+        "Soundjata Keïta",
+        "Askia Mohamed",
+        "Sonni Ali Ber",
+        "Ouédraogo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Soundjata Keïta après Kirina."
+    },
+    {
+      "question": "Où se déroule la bataille décisive contre Soumaoro Kanté ?",
+      "options": [
+        "Kirina",
+        "Tondibi",
+        "Zallaqa",
+        "Poitiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 1235."
+    },
+    {
+      "question": "Quelle est la capitale de Soundjata ?",
+      "options": [
+        "Niani",
+        "Marrakech",
+        "Gao",
+        "Koumbi Saleh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Niani, sur le haut Niger."
+    },
+    {
+      "question": "Comment s’appelle l’empereur du Mali ?",
+      "options": [
+        "Le mansa",
+        "L’alafin",
+        "Le mogho naba",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mansa signifie empereur ou roi."
+    },
+    {
+      "question": "Que proclame l’assemblée de Kouroukan Fouga ?",
+      "options": [
+        "Une charte orale",
+        "Un traité de paix avec Rome",
+        "Une nouvelle monnaie",
+        "Une loi écrite sur papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "La charte est transmise par les griots."
+    },
+    {
+      "question": "Quel empereur fait le pèlerinage de 1324 ?",
+      "options": [
+        "Kankou Moussa",
+        "Soundjata Keïta",
+        "Abdallah ibn Yacin",
+        "Sonni Ali Ber"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi appelé Mansa Moussa."
+    },
+    {
+      "question": "Dans quelle ville d’Égypte distribue-t-il de l’or ?",
+      "options": [
+        "Le Caire",
+        "Fès",
+        "Tunis",
+        "Alger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le prix de l’or y baisse."
+    },
+    {
+      "question": "Qui construit des mosquées à Gao et à Tombouctou ?",
+      "options": [
+        "Es-Saheli",
+        "Ibn Battuta",
+        "Al-Bakri",
+        "Haroun al-Rachid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Architecte et poète rapporté par Kankou Moussa."
+    },
+    {
+      "question": "Comment s’appellent les marchands qui parcourent les routes du commerce ?",
+      "options": [
+        "Les dioulas",
+        "Les griots",
+        "Les mansas",
+        "Les califes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les dioulas sont des commerçants."
+    },
+    {
+      "question": "Quel royaume devient plus puissant que le Mali au XVe siècle ?",
+      "options": [
+        "Le Songhaï",
+        "Le Ghana",
+        "Aksoum",
+        "Byzance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Songhaï conquiert une grande partie de l’empire."
+    },
+    {
+      "question": "Quelle ville est un grand centre de savoir sous le Mali ?",
+      "options": [
+        "Tombouctou",
+        "Dakar",
+        "Rome",
+        "Bagdad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Écoles coraniques et manuscrits."
+    }
+  ],
+  "fiche_memo": [
+    "Vers 1235, Soundjata Keïta bat Soumaoro Kanté à Kirina et fonde l’empire du Mali ; capitale : Niani.",
+    "La charte de Kouroukan Fouga est une charte orale qui organise la vie commune entre les clans.",
+    "Le mansa gouverne avec des ministres et des gouverneurs ; les griots gardent la mémoire.",
+    "Kankou Moussa règne de 1312 à 1337 ; son pèlerinage de 1324 fait connaître le Mali.",
+    "Es-Saheli construit des mosquées à Gao et à Tombouctou.",
+    "Le Mali décline aux XVe et XVIe siècles : querelles internes, attaques, essor du Songhaï."
+  ],
+  "lexique": [
+    {
+      "terme": "Mansa",
+      "definition": "Titre de l’empereur du Mali."
+    },
+    {
+      "terme": "Griot",
+      "definition": "Artiste et historien oral qui conserve la mémoire d’un peuple."
+    },
+    {
+      "terme": "Kouroukan Fouga",
+      "definition": "Assemblée où est proclamée la charte orale de Soundjata."
+    },
+    {
+      "terme": "Dioula",
+      "definition": "Marchand qui parcourt les routes du commerce en Afrique de l’Ouest."
+    },
+    {
+      "terme": "Tribut",
+      "definition": "Impôt versé à un souverain par un peuple soumis."
+    },
+    {
+      "terme": "Pèlerinage",
+      "definition": "Voyage religieux vers un lieu saint, ici La Mecque."
+    },
+    {
+      "terme": "Mandingues",
+      "definition": "Peuples d’Afrique de l’Ouest à l’origine de l’empire du Mali."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand a lieu la bataille de Kirina ?",
+      "back": "Vers 1235."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui fonde l’empire du Mali ?",
+      "back": "Soundjata Keïta."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la capitale de Soundjata ?",
+      "back": "Niani."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un griot ?",
+      "back": "Un historien oral qui transmet la mémoire."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Kankou Moussa fait-il son pèlerinage ?",
+      "back": "En 1324."
+    },
+    {
+      "tag": "Cause",
+      "front": "Citez une cause du déclin du Mali.",
+      "back": "Querelles de succession ou essor du Songhaï."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Raconter la naissance de l’empire du Mali après la victoire de Soundjata Keïta à Kirina, comprendre son organisation grâce à la charte de Kouroukan Fouga, puis décrire son apogée sous Kankou Moussa et son déclin.",
+  "schemas": [
+    {
+      "id": "5e-hist-08-frise",
+      "titre": "Frise : de Kirina au déclin du Mali",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’empire du Mali : Kirina vers 1235, règne de Kankou Moussa de 1312 à 1337, pèlerinage de 1324, déclin aux XVe et XVIe siècles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire du Mali : de Kirina au déclin</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"80\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"250\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"400\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"560\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1235</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1312</text><text x=\"400\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1324</text><text x=\"560\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">XVe–XVIe s.</text>\n  <rect x=\"15\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Victoire de</text><text x=\"80\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soundjata Keïta</text><text x=\"80\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Kirina</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Niani</text>\n  <rect x=\"185\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"250\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Début du règne</text><text x=\"250\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de Kankou Moussa</text><text x=\"250\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">jusqu’en 1337</text><text x=\"250\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Apogée</text>\n  <rect x=\"335\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"400\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pèlerinage à</text><text x=\"400\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La Mecque</text><text x=\"400\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or au Caire</text><text x=\"400\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Es-Saheli bâtisseur</text>\n  <rect x=\"495\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"560\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclin</text><text x=\"560\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Querelles de</text><text x=\"560\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">succession,</text><text x=\"560\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">essor du Songhaï</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un empire qui va de l’Atlantique à la boucle du Niger</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or du Bambouk et du Bouré | sel du Sahara | capitale Niani puis Tombouctou comme centre savant</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Vers 1235 : Soundjata Keïta bat Soumaoro Kanté à Kirina et fonde l’empire ; capitale Niani."
+        },
+        {
+          "num": 2,
+          "label": "1312–1337 : règne de Kankou Moussa, apogée de l’empire."
+        },
+        {
+          "num": 3,
+          "label": "1324 : pèlerinage à La Mecque, avec de l’or distribué au Caire ; Es-Saheli construit des mosquées."
+        },
+        {
+          "num": 4,
+          "label": "XVe–XVIe siècles : déclin face aux querelles internes et à la puissance du Songhaï."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "id": "5eme-hist-07-mouvement-almoravide",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Le mouvement almoravide",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer l’origine religieuse et politique du mouvement almoravide au XIe siècle.",
+    "Identifier l’action d’Abdallah ibn Yacin et de Youssef ibn Tachfin.",
+    "Évaluer les conséquences de ce mouvement en Afrique occidentale et au Maghreb.",
+    "Situer les Almoravides sur une frise et une carte."
+  ],
+  "prerequis": [
+    "L’expansion de l’islam au Maghreb.",
+    "L’empire du Ghana et le commerce de l’or.",
+    "Lire une frise."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne le mot « ribat » ?",
+      "options": [
+        "Un couvent fortifié de moines-soldats musulmans",
+        "Un marché",
+        "Un fleuve",
+        "Un navire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le ribat est un centre fortifié de prière, d’étude et de combat."
+    },
+    {
+      "question": "Quel peuple vit au Sahara occidental ?",
+      "options": [
+        "Les Berbères sanhadja",
+        "Les Francs",
+        "Les Perses",
+        "Les Mossis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Sanhadja sont des Berbères nomades du Sahara."
+    },
+    {
+      "question": "Quelle ville marocaine fondent les Almoravides ?",
+      "options": [
+        "Marrakech",
+        "Tombouctou",
+        "Kairouan",
+        "Bagdad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marrakech, vers 1070."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Naissance d’un mouvement réformateur au Sahara",
+      "introduction": [
+        "Au milieu du XIe siècle, le Sahara occidental voit naître un mouvement religieux et militaire qui va bouleverser le Maghreb, l’Espagne musulmane et le Sahel. On l’appelle le mouvement **almoravide**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les Sanhadja et leur chef religieux",
+          "contenu": [
+            "Les **Sanhadja** sont des Berbères nomades, éleveurs de chameaux, qui contrôlent les pistes entre le Maghreb et le Sahel. Ils se composent de plusieurs tribus, comme les **Lamtouna** et les **Godala**. Musulmans depuis longtemps, ils connaissent mal les règles de leur religion. Leur chef, **Yahya ibn Ibrahim**, revient du pèlerinage de La Mecque vers 1035 et demande à un maître marocain d’envoyer un savant pour leur enseigner l’islam.",
+            "Le maître envoie **Abdallah ibn Yacin**, un docteur de la loi. Celui-ci exige une pratique stricte de la prière, de l’aumône et du respect de la loi. Les chefs, peu habitués à ces règles, le rejettent. Il se retire alors avec quelques fidèles dans un **ribat**, un couvent fortifié, probablement sur une île de la côte atlantique ou du fleuve Sénégal, selon les traditions."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les « hommes du ribat »",
+          "contenu": [
+            "Au ribat, les disciples étudient le Coran, s’entraînent au combat et vivent avec discipline. Leur nom arabe, **al-Mourabitoun** (« ceux du ribat »), devient **Almoravides** en français. Le groupe grandit rapidement, car il offre une cause commune à des tribus souvent divisées. Vers **1040**, Abdallah ibn Yacin déclare la guerre sainte contre ceux qui refusent de suivre la loi, et lance la conquête.",
+            "Les Almoravides ne sont donc pas qu’une armée : ils sont d’abord un **mouvement religieux** de réforme, qui veut corriger les pratiques jugées trop souples et unifier les tribus sous une même autorité."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que les Almoravides ont « apporté l’islam » en Afrique de l’Ouest. L’islam y était présent depuis plusieurs siècles, notamment au Tekrour, dans la vallée du fleuve Sénégal. Les Almoravides ont plutôt renforcé et durci sa pratique. Retenez aussi que le nom vient du mot « ribat » et non d’un lieu géographique."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-07-frise"
+      ]
+    },
+    {
+      "titre": "L’expansion vers le Nord et vers le Sud",
+      "introduction": [
+        "Les Almoravides agissent sur deux fronts : au nord, vers le Maroc et l’Espagne ; au sud, vers le Sahel et le pays du Ghana."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La conquête du Nord : du Maroc à l’Espagne",
+          "contenu": [
+            "Les Almoravides s’emparent d’abord des **routes du commerce** : en **1054**, ils prennent **Sijilmassa**, grande ville au nord du Sahara, et **Aoudaghost**, au sud, deux étapes essentielles des caravanes de l’or. Abdallah ibn Yacin meurt au combat en 1059. Ses successeurs, **Abou Bakr ibn Omar** puis son cousin **Youssef ibn Tachfin**, étendent la conquête.",
+            "Vers **1070**, ils fondent **Marrakech**, qui devient la capitale. En **1086**, appelés à l’aide par les princes musulmans d’Espagne menacés par le roi chrétien de Castille Alphonse VI, ils remportent la bataille de **Zallaqa** (Sagrajas) et prennent le contrôle d’Al-Andalus. Leur empire s’étend de l’Èbre en Espagne au fleuve Sénégal."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le front du Sud : Tekrour et Ghana",
+          "contenu": [
+            "Au sud, **Abou Bakr** conduit les troupes vers le Sahel. Il s’allie avec le **Tekrour**, royaume de la vallée du Sénégal déjà musulman, dont le roi **War Diabi**, mort vers 1040, avait adopté l’islam. Avec leur aide, les Almoravides combattent les Godala, rivaux des Sanhadja, et soumettent les peuples du fleuve.",
+            "Vers **1076**, ils attaquent le Ghana et prennent **Koumbi Saleh**. Les historiens débattent aujourd’hui de la nature de cette conquête : pour les uns, la ville est détruite ; pour d’autres, elle est affaiblie et voit ses marchands déménager. Quoi qu’il en soit, l’empire du Ghana perd son contrôle sur les routes de l’or."
+          ],
+          "tableau": {
+            "titre": "Les grandes dates almoravides",
+            "headers": [
+              "Date",
+              "Événement",
+              "Lieu"
+            ],
+            "rows": [
+              [
+                "vers 1040",
+                "Début de la guerre sainte",
+                "Sahara occidental"
+              ],
+              [
+                "1054",
+                "Prise de Sijilmassa et d’Aoudaghost",
+                "Sahara et Maroc"
+              ],
+              [
+                "vers 1070",
+                "Fondation de Marrakech",
+                "Maroc"
+              ],
+              [
+                "1076",
+                "Campagne contre le Ghana",
+                "Sahel"
+              ],
+              [
+                "1086",
+                "Victoire de Zallaqa",
+                "Espagne"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Bilan historique",
+      "introduction": [
+        "Après un siècle de gloire, le mouvement almoravide décline, mais il a profondément marqué l’Afrique du Nord et l’Afrique de l’Ouest."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un empire qui s’affaiblit",
+          "contenu": [
+            "Au XIIe siècle, les Almoravides s’affaiblissent. Leur empire, trop vaste, est miné par des révoltes de tribus, par les attaques des chrétiens en Espagne et par un mouvement rival, celui des **Almohades**, qui prend Marrakech en **1147**. Les Almoravides disparaissent comme puissance politique, mais leurs descendants continuent de vivre au Maroc et en Mauritanie.",
+            "Leur souvenir reste vivant en Mauritanie et dans la vallée du fleuve Sénégal, où la tradition garde la mémoire de ces moines-soldats venus du désert. Cette histoire rappelle que le Sahara a longtemps relié, et non séparé, les peuples du Nord et du Sud."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Conséquences pour l’Afrique de l’Ouest",
+          "contenu": [
+            "Au Sahel, les Almoravides renforcent l’**islam** : de nombreux chefs et marchands adoptent une pratique plus rigoureuse, des écoles coraniques se développent et l’arabe gagne du terrain. Les liens entre le **Maghreb** et l’**Afrique occidentale** deviennent plus étroits : on échange des savants, des livres et des marchandises. Sur le plan politique, le Ghana s’affaiblit, ce qui permet à d’autres puissances, comme le Sosso puis le Mali, de s’affirmer.",
+            "Sur le fleuve Sénégal, le **Tekrour**, allié des Almoravides, gagne en prestige. C’est un des premiers pays africains au sud du Sahara dont les rois sont musulmans, et c’est de cette région que partiront plus tard de grands savants et de grands marabouts."
+          ],
+          "methode": {
+            "titre": "Faire le bilan d’un mouvement historique",
+            "etapes": [
+              "Rappeler son origine et son chef.",
+              "Citer ses conquêtes avec leurs dates.",
+              "Relever ses effets politiques et religieux.",
+              "Conclure par ce qui reste aujourd’hui."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Durée entre deux dates",
+              "enonce": "Combien d’années séparent la prise de Sijilmassa (1054) de la bataille de Zallaqa (1086) ?",
+              "etapes": [
+                "On soustrait : $1086 - 1054 = 32$."
+              ],
+              "conclusion": "Trente-deux ans séparent ces deux événements : en une génération, les Almoravides passent du Sahara à l’Espagne."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Expliquer le nom",
+      "enonce": "D’où vient le nom « Almoravides » et que signifie-t-il ?",
+      "corrige_etapes": [
+        "Il vient de l’arabe al-Mourabitoun, « ceux du ribat ».",
+        "Le ribat est un couvent fortifié où les disciples étudient et s’entraînent au combat.",
+        "Le nom rappelle donc l’origine religieuse et militaire du mouvement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer les chefs",
+      "enonce": "Citez le chef spirituel et deux chefs militaires des Almoravides.",
+      "corrige_etapes": [
+        "Le chef spirituel est Abdallah ibn Yacin, mort en 1059.",
+        "Deux chefs militaires sont Abou Bakr ibn Omar et Youssef ibn Tachfin.",
+        "Youssef ibn Tachfin développe Marrakech et remporte Zallaqa en 1086."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Marrakech est fondée vers 1070 et prise par les Almohades en 1147. Combien d’années durent les Almoravides à Marrakech ?",
+      "corrige_etapes": [
+        "On soustrait : $1147 - 1070 = 77$ ans.",
+        "La domination almoravide à Marrakech dure donc soixante-dix-sept ans.",
+        "C’est une durée courte à l’échelle de l’histoire, mais suffisante pour marquer le Maroc."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi les routes de l’or ?",
+      "enonce": "Pourquoi les Almoravides cherchent-ils à contrôler Sijilmassa et Aoudaghost ?",
+      "corrige_etapes": [
+        "Ces villes sont des étapes essentielles sur les routes du commerce transsaharien.",
+        "Elles permettent de contrôler l’or qui vient du Sud et le sel qui vient du Nord.",
+        "Contrôler ces routes donne richesse et puissance, donc les moyens de poursuivre la conquête."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le rôle du Tekrour",
+      "enonce": "Pourquoi le Tekrour est-il un allié important des Almoravides ?",
+      "corrige_etapes": [
+        "Le Tekrour est un royaume de la vallée du fleuve Sénégal déjà musulman depuis le début du XIe siècle.",
+        "Il partage leur foi et connaît bien la région du fleuve.",
+        "Son appui permet aux Almoravides de vaincre les Godala et d’avancer vers le Ghana."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un mouvement réformateur",
+      "enonce": "Sujet : racontez la naissance et les conquêtes des Almoravides, puis montrez leurs conséquences en Afrique de l’Ouest.",
+      "corrige_etapes": [
+        "Introduction : au XIe siècle, des Berbères sanhadja du Sahara fondent un mouvement religieux autour d’un ribat, sous la direction d’Abdallah ibn Yacin.",
+        "Première partie : ils prennent Sijilmassa et Aoudaghost (1054), fondent Marrakech (vers 1070) et battent les chrétiens à Zallaqa (1086) ; au sud, avec le Tekrour, ils attaquent le Ghana vers 1076.",
+        "Deuxième partie : ils renforcent l’islam et les liens avec le Maghreb, et affaiblissent le Ghana, ce qui ouvre la voie à d’autres puissances.",
+        "Conclusion : vaincus par les Almohades en 1147, ils laissent une trace durable dans la religion et le commerce du Sahel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie « Almoravides » ?",
+      "options": [
+        "Ceux du ribat",
+        "Les marchands de sel",
+        "Les rois de l’or",
+        "Les gardiens de la Kaaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al-Mourabitoun, « ceux du ribat »."
+    },
+    {
+      "question": "Qui est le chef spirituel du mouvement ?",
+      "options": [
+        "Abdallah ibn Yacin",
+        "Soundjata Keïta",
+        "Askia Mohamed",
+        "Haroun al-Rachid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un docteur de la loi."
+    },
+    {
+      "question": "Quelle ville est fondée vers 1070 ?",
+      "options": [
+        "Marrakech",
+        "Tombouctou",
+        "Koumbi Saleh",
+        "Bagdad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marrakech devient capitale."
+    },
+    {
+      "question": "Quelle bataille de 1086 est une victoire en Espagne ?",
+      "options": [
+        "Zallaqa",
+        "Tondibi",
+        "Kirina",
+        "Poitiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zallaqa, ou Sagrajas."
+    },
+    {
+      "question": "Quel peuple berbère est à l’origine du mouvement ?",
+      "options": [
+        "Les Sanhadja",
+        "Les Soninkés",
+        "Les Wolofs",
+        "Les Lombards"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Lamtouna et les Godala sont des Sanhadja."
+    },
+    {
+      "question": "Quelle ville du Sahara prennent-ils en 1054 ?",
+      "options": [
+        "Sijilmassa",
+        "Niani",
+        "Gao",
+        "Djenné"
+      ],
+      "correctIndex": 0,
+      "explanation": "Étape majeure des caravanes."
+    },
+    {
+      "question": "Quel royaume du Sénégal est leur allié ?",
+      "options": [
+        "Le Tekrour",
+        "Le Mali",
+        "Le Sosso",
+        "Le Bénin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Tekrour, déjà musulman."
+    },
+    {
+      "question": "Quel empire est affaibli vers 1076 ?",
+      "options": [
+        "Le Ghana",
+        "Le Mali",
+        "Le Songhaï",
+        "Aksoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Koumbi Saleh est attaquée."
+    },
+    {
+      "question": "Quel mouvement rival prend Marrakech en 1147 ?",
+      "options": [
+        "Les Almohades",
+        "Les Abbassides",
+        "Les Omeyyades",
+        "Les Mossis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Almohades renversent les Almoravides."
+    },
+    {
+      "question": "Que désigne un ribat ?",
+      "options": [
+        "Un couvent fortifié",
+        "Un fleuve",
+        "Une monnaie",
+        "Un tissu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu de prière, d’étude et de combat."
+    },
+    {
+      "question": "Quelle conséquence au Sahel ?",
+      "options": [
+        "Un islam renforcé et des liens avec le Maghreb",
+        "La disparition de l’islam",
+        "La fin du commerce",
+        "L’arrivée de l’imprimerie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Écoles coraniques et échanges de savants."
+    }
+  ],
+  "fiche_memo": [
+    "Vers 1040, les Sanhadja du Sahara fondent un mouvement religieux autour d’un ribat sous Abdallah ibn Yacin.",
+    "Almoravides signifie « ceux du ribat » (al-Mourabitoun).",
+    "1054 : prise de Sijilmassa et d’Aoudaghost ; vers 1070 : fondation de Marrakech ; 1086 : Zallaqa.",
+    "Au sud, alliés du Tekrour, ils attaquent le Ghana vers 1076.",
+    "1147 : les Almohades prennent Marrakech.",
+    "Conséquences : islam renforcé, liens Maghreb–Afrique de l’Ouest, affaiblissement du Ghana."
+  ],
+  "lexique": [
+    {
+      "terme": "Almoravides",
+      "definition": "Mouvement berbère réformateur né au Sahara au XIe siècle."
+    },
+    {
+      "terme": "Ribat",
+      "definition": "Couvent fortifié où l’on prie, étudie et s’entraîne au combat."
+    },
+    {
+      "terme": "Sanhadja",
+      "definition": "Confédération de tribus berbères du Sahara occidental."
+    },
+    {
+      "terme": "Sijilmassa",
+      "definition": "Grande étape caravanière au nord du Sahara."
+    },
+    {
+      "terme": "Almohades",
+      "definition": "Mouvement rival qui renverse les Almoravides en 1147."
+    },
+    {
+      "terme": "Tekrour",
+      "definition": "Royaume de la vallée du Sénégal, allié des Almoravides."
+    },
+    {
+      "terme": "Réforme",
+      "definition": "Changement qui vise à corriger des pratiques jugées mauvaises."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie Almoravides ?",
+      "back": "Ceux du ribat."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1054 ?",
+      "back": "Prise de Sijilmassa et d’Aoudaghost."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1086 ?",
+      "back": "Victoire de Zallaqa en Espagne."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle ville fondent-ils vers 1070 ?",
+      "back": "Marrakech."
+    },
+    {
+      "tag": "Allié",
+      "front": "Quel allié a le mouvement au Sénégal ?",
+      "back": "Le Tekrour."
+    },
+    {
+      "tag": "Fin",
+      "front": "Qui renverse les Almoravides en 1147 ?",
+      "back": "Les Almohades."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Comprendre la naissance au XIe siècle d’un mouvement réformateur parmi les Berbères du Sahara, suivre ses conquêtes vers le Maroc, l’Espagne et le Sahel, et mesurer ses conséquences pour l’Afrique de l’Ouest.",
+  "schemas": [
+    {
+      "id": "5e-hist-07-frise",
+      "titre": "Les Almoravides en cinq dates",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Expansion des Almoravides : naissance au Sahara occidental vers 1040, prise de Sijilmassa en 1054, fondation de Marrakech vers 1070, victoire de Zallaqa en 1086, campagnes vers le Sud contre le Ghana vers 1076\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les Almoravides : du ribat à Marrakech</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"200\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"330\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"460\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"590\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"70\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1040</text><text x=\"200\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1054</text><text x=\"330\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1070</text><text x=\"460\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1076</text><text x=\"590\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1086</text>\n  <rect x=\"10\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ribat</text><text x=\"70\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d’Abdallah</text><text x=\"70\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ibn Yacin</text>\n  <rect x=\"140\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"200\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prise de</text><text x=\"200\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sijilmassa et</text><text x=\"200\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d’Aoudaghost</text>\n  <rect x=\"270\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"330\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marrakech</text><text x=\"330\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fondée au</text><text x=\"330\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maroc</text>\n  <rect x=\"400\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Campagne au</text><text x=\"460\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sud contre</text><text x=\"460\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le Ghana</text>\n  <rect x=\"530\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"590\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Zallaqa</text><text x=\"590\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">victoire en</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Espagne</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Deux fronts : le Nord (Maroc, Espagne) et le Sud (Sahel)</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chef spirituel : Abdallah ibn Yacin | chefs militaires : Abou Bakr et Youssef ibn Tachfin</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Vers 1040 : naissance du mouvement autour du ribat d’Abdallah ibn Yacin."
+        },
+        {
+          "num": 2,
+          "label": "1054 : prise de Sijilmassa et d’Aoudaghost, deux étapes des caravanes."
+        },
+        {
+          "num": 3,
+          "label": "Vers 1070 : fondation de Marrakech, devenue capitale."
+        },
+        {
+          "num": 4,
+          "label": "1076 : campagne contre le Ghana ; 1086 : victoire de Zallaqa en Espagne."
+        }
+      ]
+    }
+  ]
+}

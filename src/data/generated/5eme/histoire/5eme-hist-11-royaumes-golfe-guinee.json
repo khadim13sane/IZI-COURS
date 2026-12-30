@@ -1,0 +1,474 @@
+{
+  "id": "5eme-hist-11-royaumes-golfe-guinee",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Les royaumes du golfe de Guinée",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer les cités yoroubas (Ifé, Oyo) et le royaume du Bénin dans la zone forestière du golfe de Guinée.",
+    "Décrire leur organisation politique : Oni d’Ifé, Alafin d’Oyo, Oba du Bénin.",
+    "Expliquer la technique de la cire perdue.",
+    "Apprécier l’art des bronzes d’Ifé et du Bénin."
+  ],
+  "prerequis": [
+    "Les empires du Mali et du Songhaï.",
+    "Situer le golfe de Guinée et le Nigeria sur une carte.",
+    "Lire un schéma."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel pays actuel se trouvent Ifé et Oyo ?",
+      "options": [
+        "Le Nigeria",
+        "Le Maroc",
+        "La Mauritanie",
+        "Le Soudan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le sud-ouest du Nigeria."
+    },
+    {
+      "question": "Comment s’appelle le roi du Bénin ?",
+      "options": [
+        "L’oba",
+        "Le mansa",
+        "Le mogho naba",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’oba règne à Benin City."
+    },
+    {
+      "question": "Quel métal est travaillé par les artistes d’Ifé et du Bénin ?",
+      "options": [
+        "Le laiton et le bronze",
+        "L’aluminium",
+        "Le plastique",
+        "L’acier moderne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alliages de cuivre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les cités-États yoroubas : Ifé et Oyo",
+      "introduction": [
+        "Au sud du Sahel, entre la savane et l’océan, s’étend une zone de **forêt** humide, proche du **golfe de Guinée**. On y trouve des royaumes très différents de ceux du Sahel : plus petits, mais très riches par leur art et leur commerce."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les Yoroubas et leurs cités",
+          "contenu": [
+            "Les **Yoroubas** vivent dans le sud-ouest de l’actuel **Nigeria**. Dès les Xe–XIIe siècles, ils fondent des cités entourées de **remparts**, qui sont à la fois des centres politiques, religieux et commerciaux. Chaque cité est dirigée par un roi issu d’une famille réputée descendre d’un ancêtre commun, **Oduduwa**, selon la tradition orale.",
+            "La population y est nombreuse et organisée : on y trouve des agriculteurs qui cultivent l’igname et le palmier à huile, des artisans, des marchands et des prêtres. Les villes yoroubas comptent parmi les plus peuplées d’Afrique de l’Ouest avant l’arrivée des Européens. Comme à Dakar aujourd’hui, on y trouve de grands marchés où se rencontrent paysans, tisserands et commerçants venus de toute la région."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Ifé et Oyo : deux rôles différents",
+          "contenu": [
+            "**Ifé** est le centre **spirituel** : les Yoroubas la considèrent comme le lieu d’origine du monde et de leur peuple. Son roi, l’**Oni**, est un chef religieux très respecté. La ville est célèbre pour ses **têtes en laiton** et en terre cuite, d’un réalisme étonnant, réalisées entre les XIIe et XVe siècles.",
+            "**Oyo** est la puissance **militaire**. Dirigée par l’**Alafin**, elle dispose d’une cavalerie, ce qui est rare en zone forestière, et étend son autorité sur de nombreuses cités voisines. Elle atteint sa plus grande puissance aux XVIIe et XVIIIe siècles. Ainsi, Ifé incarne le prestige religieux et Oyo la force des armes. Les Yoroubas parlent une même langue et partagent les mêmes traditions, mais chaque cité garde son roi et ses chefs."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le royaume du Bénin avec la République du Bénin actuelle. Le royaume du Bénin, appelé aussi royaume Edo, se situait dans le sud de l’actuel Nigeria, alors que l’actuel Bénin, ancien Dahomey, est un pays voisin. Retenez aussi le rôle de chaque ville : Ifé est religieuse, Oyo est militaire."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-11-cire-perdue"
+      ]
+    },
+    {
+      "titre": "Le royaume du Bénin",
+      "introduction": [
+        "À l’est des Yoroubas, dans la forêt du sud du Nigeria, vit le peuple **Edo**. Il fonde un royaume qui atteint sa plus grande puissance aux XVe et XVIe siècles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les Oba et Benin City",
+          "contenu": [
+            "Le roi du Bénin porte le titre d’**Oba**. Il est considéré comme le descendant des dieux et rassemble tous les pouvoirs. Le plus célèbre est l’**Oba Ewuare**, qui règne vers 1440–1473. Il agrandit le royaume, réorganise l’administration, fait construire des murailles et fortifie la capitale, **Benin City**.",
+            "Quand les premiers **Portugais** arrivent à la fin du XVe siècle, ils sont impressionnés par la ville : de larges avenues droites, de grandes maisons, un palais royal imposant et un rempart de terre de plusieurs kilomètres. Ils y échangent du poivre, de l’ivoire et des tissus contre des produits européens, comme des objets en cuivre et des perles. Le roi garde un contrôle strict de ce commerce."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une cour organisée",
+          "contenu": [
+            "L’Oba gouverne avec un **conseil de chefs**, dont certains sont élus et d’autres héritent de leur titre. Des artisans royaux, regroupés en **guildes**, travaillent uniquement pour la cour : forgerons, sculpteurs sur ivoire, fondeurs de laiton. L’armée est composée de guerriers et de porteurs, dirigés par des chefs choisis par le roi.",
+            "Le royaume est aussi un **centre de commerce** : il vend de l’ivoire, du poivre, du tissu et, malheureusement, des captifs aux marchands européens à partir du XVIe siècle. Ce commerce enrichit la cour mais prépare l’affaiblissement du royaume."
+          ],
+          "tableau": {
+            "titre": "Trois centres du golfe de Guinée",
+            "headers": [
+              "Centre",
+              "Souverain",
+              "Rôle principal"
+            ],
+            "rows": [
+              [
+                "Ifé",
+                "L’Oni",
+                "Centre spirituel et artistique"
+              ],
+              [
+                "Oyo",
+                "L’Alafin",
+                "Puissance militaire, cavalerie"
+              ],
+              [
+                "Bénin",
+                "L’Oba",
+                "Royaume puissant, commerce et art de cour"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Un art royal exceptionnel : terre cuite, ivoire et bronze",
+      "introduction": [
+        "Les artistes d’Ifé et du Bénin comptent parmi les plus remarquables d’Afrique. Leurs œuvres sont aujourd’hui exposées dans de grands musées du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La technique de la cire perdue",
+          "contenu": [
+            "Les artistes maîtrisent la technique de la **cire perdue**. L’artisan sculpte d’abord un modèle en **cire**, qu’il recouvre d’**argile** pour former un moule. Il chauffe le moule : la cire fond et s’écoule, elle est donc « perdue ». On verse ensuite du **laiton** ou du **bronze** liquide dans le vide laissé. Après refroidissement, on casse le moule pour retirer la pièce. Chaque œuvre est donc unique.",
+            "Cette technique est connue ailleurs en Afrique, y compris au Sénégal, où des artisans fondeurs la pratiquent pour des bijoux et des objets de cuivre. Mais les œuvres d’Ifé et du Bénin atteignent un niveau de précision exceptionnel."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Des œuvres au service du pouvoir",
+          "contenu": [
+            "À Ifé, les têtes en laiton représentent probablement des rois ou des dignitaires, avec des visages naturels et calmes. Au Bénin, les **plaques en laiton** couvrent les piliers du palais et racontent l’histoire de la cour : cérémonies, guerriers, Portugais. Ces plaques sont de véritables « archives » en métal. Les artistes sculptent aussi des **têtes royales** pour les autels des ancêtres, et des objets en ivoire.",
+            "En 1897, une expédition militaire britannique pille Benin City et emporte des milliers d’œuvres vers l’Europe. Aujourd’hui, plusieurs musées étudient leur restitution au Nigeria."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Dater un règne",
+              "enonce": "L’Oba Ewuare règne vers 1440–1473. Combien d’années dure environ son règne ?",
+              "etapes": [
+                "On soustrait : $1473 - 1440 = 33$."
+              ],
+              "conclusion": "Son règne dure environ trente-trois ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer les royaumes",
+      "enonce": "Où se trouvent Ifé, Oyo et le royaume du Bénin ? Quelle confusion faut-il éviter ?",
+      "corrige_etapes": [
+        "Ifé et Oyo sont des cités yoroubas du sud-ouest du Nigeria ; le royaume du Bénin est situé plus à l’est, dans le sud du Nigeria.",
+        "Ils se trouvent en zone forestière, près du golfe de Guinée.",
+        "Il ne faut pas confondre le royaume du Bénin avec la République du Bénin actuelle, qui est un pays voisin."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer titre et ville",
+      "enonce": "Associez chaque souverain à sa ville : Oni, Alafin, Oba.",
+      "corrige_etapes": [
+        "L’Oni règne à Ifé, centre spirituel des Yoroubas.",
+        "L’Alafin règne à Oyo, puissance militaire.",
+        "L’Oba règne au Bénin, à Benin City."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un écart",
+      "enonce": "Les Portugais arrivent au Bénin à la fin du XVe siècle, vers 1485, et l’expédition britannique pille Benin City en 1897. Combien d’années séparent ces deux événements ?",
+      "corrige_etapes": [
+        "On soustrait : $1897 - 1485 = 412$.",
+        "Il s’écoule donc environ quatre cent douze ans.",
+        "Ce long intervalle montre que le royaume a connu plusieurs siècles de relations avec les Européens avant d’être conquis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Décrire la cire perdue",
+      "enonce": "Décrivez en quatre étapes la technique de la cire perdue.",
+      "corrige_etapes": [
+        "On sculpte d’abord un modèle en cire, puis on le recouvre d’argile pour faire un moule.",
+        "On chauffe le moule : la cire fond et s’écoule, elle est perdue.",
+        "On coule dans le vide du laiton ou du bronze liquide, puis on casse le moule : chaque pièce est unique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l’art est-il important ?",
+      "enonce": "Pourquoi les plaques en laiton du Bénin sont-elles précieuses pour les historiens ?",
+      "corrige_etapes": [
+        "Elles représentent des scènes de la cour : cérémonies, guerriers, étrangers comme les Portugais.",
+        "Elles remplacent en partie les archives écrites que le royaume n’a pas laissées.",
+        "Elles montrent aussi la grande maîtrise technique des artisans du palais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les royaumes de la forêt",
+      "enonce": "Sujet : présentez les royaumes du golfe de Guinée (Ifé, Oyo, Bénin), leur organisation, puis leur art.",
+      "corrige_etapes": [
+        "Introduction : dans la forêt du golfe de Guinée, les Yoroubas et les Edo fondent des cités et des royaumes puissants entre les Xe et XVIe siècles.",
+        "Première partie : Ifé est le centre spirituel dirigé par l’Oni, Oyo la puissance militaire dirigée par l’Alafin, et le Bénin un royaume gouverné par l’Oba depuis Benin City.",
+        "Deuxième partie : l’Oba gouverne avec un conseil de chefs et des guildes d’artisans ; le royaume commerce avec les Portugais à partir de la fin du XVe siècle.",
+        "Troisième partie : par la technique de la cire perdue, les artistes réalisent des têtes et des plaques en laiton ou en bronze d’une grande finesse.",
+        "Conclusion : ces œuvres, dispersées en 1897, sont aujourd’hui un patrimoine mondial et un sujet de restitution."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où se trouvent les cités yoroubas ?",
+      "options": [
+        "Dans le sud-ouest du Nigeria",
+        "Au Maroc",
+        "En Égypte",
+        "En Mauritanie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près du golfe de Guinée."
+    },
+    {
+      "question": "Quel titre porte le roi d’Ifé ?",
+      "options": [
+        "L’Oni",
+        "L’Alafin",
+        "L’Oba",
+        "Le mansa"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Oni est le chef spirituel."
+    },
+    {
+      "question": "Quel titre porte le roi d’Oyo ?",
+      "options": [
+        "L’Alafin",
+        "L’Oni",
+        "L’Oba",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oyo est une puissance militaire."
+    },
+    {
+      "question": "Quel titre porte le roi du Bénin ?",
+      "options": [
+        "L’Oba",
+        "L’Oni",
+        "Le Mogho Naba",
+        "Le calife"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Oba règne à Benin City."
+    },
+    {
+      "question": "Comment s’appelle la capitale du royaume du Bénin ?",
+      "options": [
+        "Benin City",
+        "Niani",
+        "Gao",
+        "Tombouctou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est entourée de remparts."
+    },
+    {
+      "question": "Quel Oba est célèbre au XVe siècle ?",
+      "options": [
+        "Ewuare",
+        "Yennenga",
+        "Askia",
+        "Soundjata"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ewuare règne vers 1440–1473."
+    },
+    {
+      "question": "Quelle technique permet de couler les bronzes ?",
+      "options": [
+        "La cire perdue",
+        "L’imprimerie",
+        "La soudure moderne",
+        "Le tissage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le moule est détruit à la fin."
+    },
+    {
+      "question": "Quel est le rôle d’Ifé ?",
+      "options": [
+        "Centre spirituel",
+        "Capitale de l’empire du Mali",
+        "Port du Sénégal",
+        "Oasis du Sahara"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu d’origine du monde selon les Yoroubas."
+    },
+    {
+      "question": "Quels Européens arrivent au Bénin à la fin du XVe siècle ?",
+      "options": [
+        "Les Portugais",
+        "Les Mongols",
+        "Les Romains",
+        "Les Perses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils viennent par la mer."
+    },
+    {
+      "question": "Que représentent les plaques du palais ?",
+      "options": [
+        "Des scènes de la cour",
+        "Des cartes routières",
+        "Des pièces de monnaie",
+        "Des textes du Coran"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles servent d’archives."
+    },
+    {
+      "question": "En quelle année Benin City est-elle pillée par les Britanniques ?",
+      "options": [
+        "1897",
+        "1591",
+        "1235",
+        "1054"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des milliers d’œuvres partent en Europe."
+    }
+  ],
+  "fiche_memo": [
+    "Les Yoroubas fondent des cités fortifiées dans le sud-ouest du Nigeria : Ifé (spirituelle, Oni) et Oyo (militaire, Alafin).",
+    "Le royaume du Bénin (Edo) est gouverné par l’Oba depuis Benin City ; il ne faut pas le confondre avec la République du Bénin.",
+    "L’Oba Ewuare règne vers 1440–1473.",
+    "Les Portugais arrivent vers la fin du XVe siècle et commercent avec le Bénin.",
+    "La cire perdue permet de couler des têtes et des plaques en laiton ou en bronze.",
+    "En 1897, Benin City est pillée par une expédition britannique."
+  ],
+  "lexique": [
+    {
+      "terme": "Oni",
+      "definition": "Roi d’Ifé, chef spirituel des Yoroubas."
+    },
+    {
+      "terme": "Alafin",
+      "definition": "Roi d’Oyo."
+    },
+    {
+      "terme": "Oba",
+      "definition": "Roi du Bénin."
+    },
+    {
+      "terme": "Cire perdue",
+      "definition": "Technique de fonte où le moule de cire disparaît à la chauffe."
+    },
+    {
+      "terme": "Laiton",
+      "definition": "Alliage de cuivre et de zinc."
+    },
+    {
+      "terme": "Guilde",
+      "definition": "Association d’artisans d’un même métier."
+    },
+    {
+      "terme": "Restitution",
+      "definition": "Retour d’une œuvre à son pays d’origine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où vivent les Yoroubas ?",
+      "back": "Dans le sud-ouest du Nigeria."
+    },
+    {
+      "tag": "Titre",
+      "front": "Quel est le roi d’Ifé ?",
+      "back": "L’Oni."
+    },
+    {
+      "tag": "Titre",
+      "front": "Quel est le roi du Bénin ?",
+      "back": "L’Oba."
+    },
+    {
+      "tag": "Technique",
+      "front": "Quelle technique sert à couler les bronzes ?",
+      "back": "La cire perdue."
+    },
+    {
+      "tag": "Piège",
+      "front": "Le royaume du Bénin est-il la République du Bénin ?",
+      "back": "Non, il se trouvait dans le sud du Nigeria."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Benin City est-elle pillée ?",
+      "back": "En 1897."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Situer les cités yoroubas d’Ifé et d’Oyo et le royaume du Bénin dans la zone forestière du golfe de Guinée, décrire leur organisation politique et apprécier la maîtrise artistique des bronzes d’Ifé et du Bénin.",
+  "schemas": [
+    {
+      "id": "5e-hist-11-cire-perdue",
+      "titre": "Schéma : la technique de la cire perdue",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la technique de la cire perdue en quatre étapes : modèle en cire, moule d’argile, chauffage et écoulement de la cire, coulée du métal puis démoulage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La technique de la cire perdue</text>\n  <rect x=\"15\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">1</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Modèle en cire</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">L’artiste sculpte</text><text x=\"90\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la forme voulue</text>\n  <rect x=\"185\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"260\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">2</text><text x=\"260\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Moule d’argile</text><text x=\"260\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La cire est</text><text x=\"260\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">recouverte d’argile</text>\n  <rect x=\"355\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"430\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">3</text><text x=\"430\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chauffage</text><text x=\"430\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La cire fond et</text><text x=\"430\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">s’écoule : elle est perdue</text>\n  <rect x=\"525\" y=\"60\" width=\"180\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">4</text><text x=\"615\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coulée du métal</text><text x=\"615\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le bronze ou le laiton</text><text x=\"615\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">remplit le vide, puis</text><text x=\"615\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on casse le moule</text>\n  <line x1=\"165\" y1=\"115\" x2=\"171\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"171,107 185,115 171,123\" fill=\"#0F172A\"/><line x1=\"335\" y1=\"115\" x2=\"341\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"341,107 355,115 341,123\" fill=\"#0F172A\"/><line x1=\"505\" y1=\"115\" x2=\"511\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"511,107 525,115 511,123\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Chaque pièce est unique, car le moule est détruit à la fin</text>\n  <text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Têtes en laiton d’Ifé | plaques et têtes royales du Bénin</text>\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Une technique maîtrisée par les artistes de cour</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Modèle en cire sculpté par l’artiste."
+        },
+        {
+          "num": 2,
+          "label": "Moule d’argile recouvrant le modèle."
+        },
+        {
+          "num": 3,
+          "label": "Chauffage : la cire fond et s’écoule."
+        },
+        {
+          "num": 4,
+          "label": "Coulée du laiton ou du bronze, puis destruction du moule."
+        }
+      ]
+    }
+  ]
+}

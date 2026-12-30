@@ -1,0 +1,522 @@
+{
+  "id": "5eme-hist-02-naissance-islam",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Naissance de l’islam : Arabie préislamique, Mohamed, le Coran",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire la société et les croyances de l’Arabie avant l’islam.",
+    "Rappeler les grandes étapes de la vie de Mohamed (PSL), dont l’Hégire en 622.",
+    "Présenter le Coran et les cinq piliers de l’islam.",
+    "Expliquer le point de départ du calendrier musulman."
+  ],
+  "prerequis": [
+    "La situation de l’Arabie vers 600.",
+    "Lire une frise chronologique.",
+    "Notions de tribu, de caravane et de polythéisme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle ville naît le Prophète Mohamed (PSL) ?",
+      "options": [
+        "La Mecque",
+        "Bagdad",
+        "Damas",
+        "Le Caire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il naît à La Mecque vers 570, dans la tribu de Qoraych."
+    },
+    {
+      "question": "Que signifie le mot « polythéisme » ?",
+      "options": [
+        "Croire en plusieurs dieux",
+        "Croire en un seul Dieu",
+        "Ne croire en rien",
+        "Adorer les ancêtres seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le polythéisme est la croyance en plusieurs divinités."
+    },
+    {
+      "question": "Quel est le livre sacré des musulmans ?",
+      "options": [
+        "Le Coran",
+        "La Torah",
+        "L’Évangile",
+        "Le Rig-Véda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Coran est la parole révélée à Mohamed (PSL)."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’Arabie avant l’islam",
+      "introduction": [
+        "Avant l’an 610, la péninsule Arabique ne forme pas un État. C’est un monde de tribus, de marchands et de croyances variées. On appelle parfois cette période la « Jahiliyya », le temps de l’ignorance, parce que les musulmans considèrent qu’elle précède la révélation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une société de tribus",
+          "contenu": [
+            "Les Arabes sont organisés en **tribus** composées de plusieurs clans. Le chef, le **cheikh**, est choisi pour son âge, son courage et sa générosité, et il décide avec le conseil des anciens. La solidarité de la tribu est absolue : si un membre est attaqué, tous doivent le venger, ce qui provoque de longues guerres de vengeance.",
+            "Dans les villes comme **La Mecque** et **Yathrib**, les marchands de la tribu de **Qoraych** s’enrichissent grâce aux caravanes, mais l’écart grandit entre riches et pauvres. Les orphelins, les veuves, les esclaves et les étrangers sont peu protégés."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des croyances variées",
+          "contenu": [
+            "La majorité des Arabes sont **polythéistes** : ils vénèrent de nombreuses divinités représentées par des idoles, dont beaucoup sont rassemblées autour de la **Kaaba** à La Mecque. Chaque année, des pèlerins viennent de loin, ce qui fait aussi la prospérité de la ville. Quelques personnes, appelées **hanifs**, cherchent un Dieu unique sans appartenir à une religion précise.",
+            "On trouve aussi des **communautés juives**, notamment à Yathrib, et des **communautés chrétiennes**, par exemple à Najran, dans le sud de la péninsule. Les Arabes connaissent donc l’idée d’un Dieu unique avant l’islam, mais sans qu’elle domine la société."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que les Arabes « ne croyaient en rien » avant l’islam. Ils avaient des croyances, des rites et même un grand pèlerinage. Ne confondez pas non plus « Arabe » et « musulman » : un Arabe peut être chrétien, et un musulman peut être sénégalais, indonésien ou turc.",
+          "tableau": {
+            "titre": "Les croyances en Arabie vers 600",
+            "headers": [
+              "Groupe",
+              "Croyance",
+              "Lieu connu"
+            ],
+            "rows": [
+              [
+                "Majorité des tribus",
+                "Polythéisme, idoles",
+                "La Mecque, autour de la Kaaba"
+              ],
+              [
+                "Communautés juives",
+                "Un Dieu unique, la Torah",
+                "Yathrib (Médine)"
+              ],
+              [
+                "Communautés chrétiennes",
+                "Un Dieu unique, l’Évangile",
+                "Najran, Yémen"
+              ],
+              [
+                "Hanifs",
+                "Recherche d’un Dieu unique",
+                "Dispersés"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le Prophète Mohamed (PSL) et l’Hégire",
+      "introduction": [
+        "La vie du Prophète est connue grâce au Coran et aux récits transmis par ses compagnons. Sa vie se divise en deux grandes périodes : La Mecque, puis Médine."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La période mecquoise (570 – 622)",
+          "contenu": [
+            "**Mohamed** (PSL) naît à La Mecque vers **570**, dans le clan des Banou Hachim de la tribu de **Qoraych**. Orphelin très jeune, il est élevé par son grand-père puis par son oncle Abou Talib. Devenu caravanier, il est connu pour son honnêteté et surnommé « **Al-Amin** » (le digne de confiance). Il épouse **Khadija**, une riche commerçante, qui sera la première à croire en lui.",
+            "Vers **610**, alors qu’il se retire dans la grotte de **Hira**, près de La Mecque, il reçoit les premières **révélations** par l’ange Jibril. Il commence à prêcher la foi en un **Dieu unique**, Allah, la justice, la charité et l’égalité des croyants. Les notables mecquois, dont les revenus dépendent du pèlerinage aux idoles, s’opposent à lui, persécutent ses disciples et organisent leur boycott."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’Hégire et la période médinoise (622 – 632)",
+          "contenu": [
+            "En **622**, menacé de mort, le Prophète quitte La Mecque avec ses compagnons pour **Yathrib**, qui sera appelée **Médine**, « la ville du Prophète ». Ce départ s’appelle l’**Hégire** (hijra, « émigration »). Il est si important qu’il devient l’**année 1 du calendrier musulman**. Ce calendrier est **lunaire** : l’année compte douze mois de 29 ou 30 jours, soit environ 354 jours, donc un peu moins que l’année solaire.",
+            "À Médine, Mohamed (PSL) devient chef de la communauté (l’**oumma**). Il établit un pacte qui garantit la paix entre musulmans, juifs et tribus alliées. Les musulmans doivent se défendre contre La Mecque : bataille de **Badr** (624), puis d’**Ouhoud** (625). En **630**, il revient à La Mecque à la tête d’une grande armée, mais sans combat. Il pardonne à ses anciens ennemis, fait détruire les idoles de la Kaaba et unifie l’Arabie autour de l’islam. Il meurt à Médine en **632**, après avoir accompli un dernier pèlerinage."
+          ],
+          "methode": {
+            "titre": "Convertir une date de l’Hégire en date grégorienne",
+            "etapes": [
+              "Noter l’année de l’Hégire (par exemple 10 H).",
+              "Ajouter 621 : 10 + 621 = 631, approximativement.",
+              "Corriger légèrement, car l’année lunaire est plus courte : l’écart augmente d’un an tous les 33 ans environ.",
+              "Vérifier avec un tableau de correspondance pour une date précise."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Durée entre l’Hégire et la mort du Prophète",
+              "enonce": "Combien d’années séparent l’Hégire (622) de la mort du Prophète (632) ?",
+              "etapes": [
+                "On soustrait : $632 - 622 = 10$."
+              ],
+              "conclusion": "Dix années se sont écoulées à Médine : c’est la période où se forme la première communauté musulmane."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-02-frise"
+      ]
+    },
+    {
+      "titre": "Le Coran et les cinq piliers de l’islam",
+      "introduction": [
+        "L’islam repose sur un livre, le Coran, et sur des pratiques communes à tous les musulmans. Ces règles forment le lien entre des peuples aussi différents que les Arabes, les Perses, les Berbères et, plus tard, les Wolofs ou les Toucouleurs du Sénégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le Coran et la Sunna",
+          "contenu": [
+            "Le **Coran** est le livre sacré des musulmans. Ils croient qu’il est la parole de Dieu, révélée à Mohamed (PSL) sur environ vingt-trois ans. Il compte **114 sourates** (chapitres), divisées en versets, et il est écrit en **arabe**. Après la mort du Prophète, ses compagnons le mémorisent et le mettent par écrit ; sous le calife **Othman**, vers 650, une version officielle est établie et copiée.",
+            "À côté du Coran, la **Sunna** rassemble les paroles et les actes du Prophète tels que les ont rapportés ses compagnons. Ces récits, appelés **hadiths**, servent d’exemple et expliquent comment appliquer les règles du Coran. L’ensemble forme la base de la loi musulmane, la **charia**."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les cinq piliers",
+          "contenu": [
+            "Tout musulman respecte cinq devoirs : la **Chahada**, profession de foi, qui affirme qu’il n’y a de dieu que Dieu et que Mohamed est son envoyé ; la **Salat**, les cinq prières quotidiennes, dirigées vers La Mecque ; la **Zakat**, aumône légale prélevée sur les richesses pour aider les pauvres ; le **Sawm**, jeûne du mois de **Ramadan** du lever au coucher du soleil ; et le **Hadj**, pèlerinage à La Mecque, au moins une fois dans sa vie pour qui en a les moyens.",
+            "Au Sénégal, ces piliers rythment la vie : l’appel à la prière retentit chaque jour à Dakar, la fin du Ramadan est fêtée à la **Korité**, et la **Tabaski**, fête du sacrifice, qui suit le pèlerinage, réunit les familles autour du mouton. La Grande Mosquée de Dakar et le Magal de Touba montrent comment l’islam s’enracine dans la culture sénégalaise."
+          ],
+          "tableau": {
+            "titre": "Les cinq piliers de l’islam",
+            "headers": [
+              "Pilier",
+              "Nom arabe",
+              "Principe"
+            ],
+            "rows": [
+              [
+                "1",
+                "Chahada",
+                "Profession de foi en un Dieu unique"
+              ],
+              [
+                "2",
+                "Salat",
+                "Cinq prières par jour"
+              ],
+              [
+                "3",
+                "Zakat",
+                "Aumône légale aux pauvres"
+              ],
+              [
+                "4",
+                "Sawm",
+                "Jeûne du mois de Ramadan"
+              ],
+              [
+                "5",
+                "Hadj",
+                "Pèlerinage à La Mecque"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir l’Hégire",
+      "enonce": "Que signifie l’Hégire et pourquoi cette date est-elle si importante ?",
+      "corrige_etapes": [
+        "L’Hégire est l’émigration du Prophète et de ses compagnons de La Mecque vers Yathrib, en 622.",
+        "Elle est importante car elle marque le début de la première communauté musulmane organisée à Médine.",
+        "Elle sert aussi de point de départ au calendrier musulman : l’an 1."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer les cinq piliers",
+      "enonce": "Citez les cinq piliers de l’islam avec leur nom arabe.",
+      "corrige_etapes": [
+        "Chahada : la profession de foi.",
+        "Salat : les cinq prières quotidiennes ; Zakat : l’aumône légale.",
+        "Sawm : le jeûne du Ramadan ; Hadj : le pèlerinage à La Mecque pour qui en a les moyens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Le Prophète reçoit la première révélation vers 610 et émigre en 622. Combien d’années dure la période de La Mecque après la révélation ?",
+      "corrige_etapes": [
+        "On soustrait : $622 - 610 = 12$ ans.",
+        "Pendant ces douze années, il prêche malgré l’opposition des notables.",
+        "Cette période s’achève avec l’Hégire, qui ouvre la période de Médine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi les notables s’opposent-ils ?",
+      "enonce": "Expliquez pourquoi les notables de La Mecque s’opposent à la prédication de Mohamed (PSL).",
+      "corrige_etapes": [
+        "Il prêche un Dieu unique, ce qui condamne les idoles de la Kaaba.",
+        "Or les marchands de Qoraych tirent leurs revenus du pèlerinage autour de ces idoles.",
+        "Il défend aussi l’égalité des croyants et l’aide aux pauvres, ce qui menace les privilèges des riches."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L’islam au Sénégal aujourd’hui",
+      "enonce": "Donnez trois exemples de pratiques musulmanes visibles dans la vie quotidienne au Sénégal.",
+      "corrige_etapes": [
+        "La Korité marque la fin du jeûne du Ramadan et réunit les familles.",
+        "La Tabaski, fête du sacrifice, est liée au pèlerinage à La Mecque.",
+        "Le Magal de Touba et la prière publique dans les mosquées, comme à Dakar, montrent la place de l’islam dans la culture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La naissance de l’islam",
+      "enonce": "Sujet : présentez la naissance de l’islam en montrant le rôle de Mohamed (PSL) et du Coran.",
+      "corrige_etapes": [
+        "Introduction : au début du VIIe siècle, l’Arabie est un monde de tribus polythéistes, avec des communautés juives et chrétiennes.",
+        "Première partie : Mohamed (PSL), né à La Mecque vers 570, reçoit vers 610 les premières révélations et prêche un Dieu unique ; persécuté, il émigre à Médine en 622, c’est l’Hégire.",
+        "Deuxième partie : à Médine il organise l’oumma, revient à La Mecque en 630 sans combat ; le Coran, en 114 sourates, et les cinq piliers unissent les croyants.",
+        "Conclusion : en dix ans, une nouvelle religion unifie l’Arabie et prépare l’expansion hors de la péninsule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année a lieu l’Hégire ?",
+      "options": [
+        "622",
+        "570",
+        "632",
+        "750"
+      ],
+      "correctIndex": 0,
+      "explanation": "622 : départ de La Mecque pour Yathrib."
+    },
+    {
+      "question": "Quel est le premier mot-clé de la prédication de Mohamed (PSL) ?",
+      "options": [
+        "Un Dieu unique",
+        "Plusieurs dieux",
+        "Le feu sacré",
+        "Les ancêtres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il prêche le monothéisme."
+    },
+    {
+      "question": "Comment s’appelle la ville de Yathrib après l’Hégire ?",
+      "options": [
+        "Médine",
+        "Bagdad",
+        "Damas",
+        "Kairouan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Médine, « la ville du Prophète »."
+    },
+    {
+      "question": "Combien de sourates compte le Coran ?",
+      "options": [
+        "114",
+        "5",
+        "30",
+        "1000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Coran compte 114 sourates."
+    },
+    {
+      "question": "Quel pilier désigne l’aumône légale ?",
+      "options": [
+        "La Zakat",
+        "La Salat",
+        "Le Sawm",
+        "Le Hadj"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Zakat est prélevée pour aider les pauvres."
+    },
+    {
+      "question": "Combien de prières par jour fait-on ?",
+      "options": [
+        "Cinq",
+        "Deux",
+        "Sept",
+        "Dix"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cinq prières quotidiennes."
+    },
+    {
+      "question": "Quelle est la première épouse du Prophète ?",
+      "options": [
+        "Khadija",
+        "Aïcha",
+        "Fatima",
+        "Hafsa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khadija, riche commerçante de La Mecque."
+    },
+    {
+      "question": "Quel calendrier commence en 622 ?",
+      "options": [
+        "Le calendrier musulman",
+        "Le calendrier grégorien",
+        "Le calendrier chinois",
+        "Le calendrier romain"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Hégire est l’an 1."
+    },
+    {
+      "question": "Que désigne la Sunna ?",
+      "options": [
+        "Les paroles et actes du Prophète",
+        "Le sanctuaire de la Kaaba",
+        "Le mois de jeûne",
+        "Un chapitre du Coran"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Sunna rassemble les hadiths."
+    },
+    {
+      "question": "En quelle année le Prophète meurt-il ?",
+      "options": [
+        "632",
+        "622",
+        "661",
+        "750"
+      ],
+      "correctIndex": 0,
+      "explanation": "632, à Médine."
+    },
+    {
+      "question": "Quelle fête sénégalaise suit le Ramadan ?",
+      "options": [
+        "La Korité",
+        "La Tabaski",
+        "Le Magal",
+        "Le Gamou"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Korité marque la fin du jeûne."
+    }
+  ],
+  "fiche_memo": [
+    "Avant l’islam, l’Arabie est un monde de tribus, majoritairement polythéiste, avec des juifs et des chrétiens.",
+    "Mohamed (PSL) naît vers 570 à La Mecque, reçoit la révélation vers 610.",
+    "622 : l’Hégire, départ vers Yathrib, devenue Médine ; an 1 du calendrier musulman.",
+    "630 : retour pacifique à La Mecque ; 632 : mort du Prophète.",
+    "Le Coran a 114 sourates ; la Sunna rassemble les paroles et actes du Prophète.",
+    "Cinq piliers : Chahada, Salat, Zakat, Sawm, Hadj."
+  ],
+  "lexique": [
+    {
+      "terme": "Hégire",
+      "definition": "Émigration du Prophète de La Mecque à Médine en 622, début du calendrier musulman."
+    },
+    {
+      "terme": "Coran",
+      "definition": "Livre sacré de l’islam, en 114 sourates."
+    },
+    {
+      "terme": "Sunna",
+      "definition": "Paroles et actes du Prophète rapportés par ses compagnons."
+    },
+    {
+      "terme": "Oumma",
+      "definition": "Communauté des croyants musulmans."
+    },
+    {
+      "terme": "Chahada",
+      "definition": "Profession de foi, premier pilier de l’islam."
+    },
+    {
+      "terme": "Hadj",
+      "definition": "Pèlerinage à La Mecque, cinquième pilier."
+    },
+    {
+      "terme": "Polythéisme",
+      "definition": "Croyance en plusieurs divinités."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 622 ?",
+      "back": "L’Hégire : le Prophète part à Yathrib, devenue Médine."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Coran ?",
+      "back": "Le livre sacré de l’islam, en 114 sourates."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où naît le Prophète ?",
+      "back": "À La Mecque, vers 570."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont les cinq piliers ?",
+      "back": "Les cinq devoirs du musulman : Chahada, Salat, Zakat, Sawm, Hadj."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 630 ?",
+      "back": "Retour pacifique du Prophète à La Mecque."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la Sunna ?",
+      "back": "Les paroles et les actes du Prophète."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La civilisation musulmane",
+  "resume_court": "Décrire la société arabe avant l’islam, suivre la vie du Prophète Mohamed (PSL) de La Mecque à Médine, comprendre l’Hégire et présenter le Coran et les cinq piliers de l’islam.",
+  "schemas": [
+    {
+      "id": "5e-hist-02-frise",
+      "titre": "La vie du Prophète en cinq dates",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la vie du Prophète Mohamed : naissance vers 570, première révélation vers 610, Hégire en 622, retour pacifique à La Mecque en 630, mort en 632\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La vie du Prophète en cinq dates</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"210\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"360\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"510\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"650\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"70\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">570</text><text x=\"210\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">610</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">622</text><text x=\"510\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">630</text><text x=\"650\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">632</text>\n  <rect x=\"15\" y=\"145\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Naissance</text><text x=\"70\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à La Mecque</text><text x=\"70\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tribu Qoraych</text>\n  <rect x=\"150\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Révélation</text><text x=\"210\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grotte de Hira</text><text x=\"210\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">début du Coran</text>\n  <rect x=\"300\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hégire</text><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">départ pour</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yathrib (Médine)</text>\n  <rect x=\"450\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Retour</text><text x=\"510\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pacifique à</text><text x=\"510\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">La Mecque</text>\n  <rect x=\"595\" y=\"145\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"650\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mort</text><text x=\"650\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Médine</text><text x=\"650\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après 10 ans</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">L’Hégire (622) ouvre le calendrier musulman : année 1</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Entre 610 et 622 : douze ans de prédication à La Mecque</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "570 : naissance à La Mecque dans la tribu de Qoraych."
+        },
+        {
+          "num": 2,
+          "label": "610 : première révélation dans la grotte de Hira."
+        },
+        {
+          "num": 3,
+          "label": "622 : Hégire à Yathrib, devenue Médine ; année 1 du calendrier musulman."
+        },
+        {
+          "num": 4,
+          "label": "630 : retour pacifique à La Mecque ; 632 : mort du Prophète à Médine."
+        }
+      ]
+    }
+  ]
+}

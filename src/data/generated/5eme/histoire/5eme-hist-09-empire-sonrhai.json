@@ -1,0 +1,484 @@
+{
+  "id": "5eme-hist-09-empire-sonrhai",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 9,
+  "titre_chapitre": "L’empire sonrhaï",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer l’empire sonrhaï autour de Gao et de la boucle du Niger aux XVe et XVIe siècles.",
+    "Comparer l’action conquérante de Sonni Ali Ber et l’œuvre organisatrice d’Askia Mohamed.",
+    "Décrire le rôle de Tombouctou, de Djenné et de Sankoré.",
+    "Expliquer la chute de l’empire à la bataille de Tondibi en 1591."
+  ],
+  "prerequis": [
+    "L’empire du Mali et Kankou Moussa.",
+    "Situer le fleuve Niger.",
+    "Lire une frise chronologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle ville est la capitale de l’empire sonrhaï ?",
+      "options": [
+        "Gao",
+        "Niani",
+        "Koumbi Saleh",
+        "Marrakech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gao, sur le Niger."
+    },
+    {
+      "question": "Quel fleuve traverse l’empire sonrhaï ?",
+      "options": [
+        "Le Niger",
+        "Le Nil",
+        "Le Rhône",
+        "La Seine"
+      ],
+      "correctIndex": 0,
+      "explanation": "La boucle du Niger est le cœur de l’empire."
+    },
+    {
+      "question": "Quelle arme décide de la bataille de Tondibi ?",
+      "options": [
+        "L’arquebuse",
+        "L’arc",
+        "Le bouclier",
+        "La lance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les armes à feu marocaines."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Sonni Ali Ber, le bâtisseur d’empire",
+      "introduction": [
+        "Au XVe siècle, le Mali s’affaiblit et un autre royaume prend la première place dans la boucle du Niger : le **Songhaï**. Son empire devient le plus vaste de l’Afrique de l’Ouest avant l’arrivée des armes à feu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Du royaume de Gao à l’empire",
+          "contenu": [
+            "Le **Songhaï** est un peuple installé autour de **Gao**, sur le moyen Niger. Soumis un temps au Mali, ce royaume profite de l’affaiblissement de son voisin pour retrouver sa liberté. Le chef de la dynastie des **Sonni**, **Sonni Ali Ber**, devient roi en **1464** et décide d’agrandir ses territoires.",
+            "Sonni Ali Ber règne jusqu’en **1492** et conduit presque chaque année une campagne militaire. Il s’appuie sur une **cavalerie** rapide et sur une **flottille de pirogues** qui lui permet de contrôler le fleuve Niger, véritable autoroute de l’époque."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des conquêtes décisives",
+          "contenu": [
+            "En **1468**, Sonni Ali Ber prend **Tombouctou**, grande ville de commerce et de savoir, alors dominée par les Touaregs. Il s’empare ensuite de **Djenné**, après un long siège, puis repousse les attaques des **Mossis** et des Peuls. L’empire s’étend ainsi sur le Niger, du Sahara au sud de Djenné.",
+            "Sonni Ali Ber est un chef de guerre redouté. Les savants de Tombouctou, victimes de sa sévérité, le jugent dur ; les traditions orales, au contraire, gardent de lui l’image d’un magicien et d’un stratège. Il meurt accidentellement en **1492**, en revenant d’une campagne. Les chercheurs retiennent surtout son sens de l’organisation militaire : il contrôle les rives du Niger, impose son autorité aux ports fluviaux et s’assure ainsi les richesses du commerce."
+          ],
+          "attention": "Méthode et pièges fréquents : les sources écrites sur Sonni Ali Ber viennent surtout de savants de Tombouctou qui lui étaient hostiles, tandis que les griots racontent sa gloire. Pour juger un personnage, il faut donc comparer les points de vue. Ne confondez pas Songhaï, Sonrhaï et Sonni : les deux premiers désignent le peuple et l’empire (avec des orthographes différentes), le troisième est le nom d’une dynastie."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-09-frise"
+      ]
+    },
+    {
+      "titre": "Askia Mohamed et l’apogée de l’empire",
+      "introduction": [
+        "Après la mort de Sonni Ali Ber, un de ses généraux prend le pouvoir et fonde une nouvelle dynastie : celle des Askia."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un souverain organisateur",
+          "contenu": [
+            "**Askia Mohamed**, aussi appelé Mohamed Ture, renverse le fils de Sonni Ali Ber en **1493**. Il règne jusqu’en **1528**. Musulman fervent, il effectue en **1496-1497** un pèlerinage à La Mecque, qui rappelle celui de Kankou Moussa, et reçoit le titre de **calife du Soudan**. Il s’entoure de savants, de juges et de conseillers, et consulte régulièrement les grands marabouts de Tombouctou avant de prendre ses décisions. Ce pèlerinage lui donne un grand prestige dans tout le monde musulman.",
+            "Il divise l’empire en **provinces**, confiées à des gouverneurs appelés **fari**, et nomme des ministres pour les finances, la justice et l’armée. Il crée une **armée permanente** et une flotte, uniformise les **poids et mesures** et surveille les marchés pour faciliter le commerce."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Tombouctou, Djenné et Gao : villes de savoir",
+          "contenu": [
+            "Sous les Askia, les villes du Niger connaissent leur âge d’or. À **Tombouctou**, l’université de **Sankoré** accueille des étudiants venus de toute la région ; on y enseigne le droit, la théologie, l’astronomie et les mathématiques. Les savants copient des **manuscrits** conservés aujourd’hui dans des bibliothèques de famille. **Djenné**, bâtie en terre, est célèbre pour sa grande mosquée et ses marchés. **Gao** reste la capitale politique et l’une des plus grandes cités du Soudan.",
+            "L’empire s’étend alors, à l’ouest, jusqu’aux confins de la vallée du Sénégal et, à l’est, jusqu’au pays haoussa, et du Sahara au nord jusqu’aux forêts du sud. Les marchands vendent de l’**or**, du **sel**, des **esclaves**, de la **cola**, des tissus et des produits du cuir. Les dioulas, héritiers de ceux du Mali, relient les villes du Niger aux pistes du Sahara et aux régions forestières du sud, ce qui fait circuler les marchandises comme les idées."
+          ],
+          "tableau": {
+            "titre": "Comparer Sonni Ali Ber et Askia Mohamed",
+            "headers": [
+              "Critère",
+              "Sonni Ali Ber",
+              "Askia Mohamed"
+            ],
+            "rows": [
+              [
+                "Règne",
+                "1464–1492",
+                "1493–1528"
+              ],
+              [
+                "Rôle principal",
+                "Conquérant",
+                "Organisateur"
+              ],
+              [
+                "Action",
+                "Prise de Tombouctou et de Djenné",
+                "Provinces, fari, armée permanente"
+              ],
+              [
+                "Religion",
+                "Rapports difficiles avec les savants",
+                "Pèlerinage, protection des savants"
+              ],
+              [
+                "Héritage",
+                "Un empire immense",
+                "Un empire stable et savant"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La chute : la bataille de Tondibi (1591)",
+      "introduction": [
+        "Après Askia Mohamed, l’empire est secoué par des querelles de famille. Les successeurs luttent entre eux, ce qui l’affaiblit au moment où une menace venue du Nord se précise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les ambitions du Maroc",
+          "contenu": [
+            "À la fin du XVIe siècle, le sultan du **Maroc**, Ahmed al-Mansour, veut contrôler les routes de l’**or** du Soudan et les **salines de Teghazza**, au cœur du Sahara. Il organise une expédition de plusieurs milliers d’hommes, équipés d’**arquebuses** et de canons, sous les ordres d’un chef d’origine espagnole, **Djouder**.",
+            "L’armée traverse le Sahara en plusieurs mois, au prix de lourdes pertes. Elle arrive près de Gao avec des soldats épuisés, mais bien armés. Le sultan espère que l’or du Soudan financera sa cour et ses armées."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La défaite de Tondibi",
+          "contenu": [
+            "En **1591**, à **Tondibi**, l’armée de l’empereur Askia Ishaq II affronte les Marocains. Les Songhaï ont l’avantage du nombre et leur cavalerie est puissante, mais ils combattent avec des lances, des arcs et des boucliers. Face aux **armes à feu**, ils sont vaincus. Gao et Tombouctou sont prises.",
+            "L’empire éclate en plusieurs **principautés**. Les Marocains installent une garnison à Tombouctou, mais leur domination reste fragile. Le commerce transsaharien décline peu à peu, tandis que les Européens se tournent vers la côte atlantique, de Gorée à Saint-Louis."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée de la dynastie des Askia",
+              "enonce": "Askia Mohamed arrive au pouvoir en 1493 et l’empire tombe en 1591. Combien d’années s’écoulent ?",
+              "etapes": [
+                "On soustrait : $1591 - 1493 = 98$."
+              ],
+              "conclusion": "Il s’écoule environ quatre-vingt-dix-huit ans, soit près d’un siècle."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer l’empire",
+      "enonce": "Citez le fleuve et la capitale de l’empire sonrhaï, puis trois villes importantes.",
+      "corrige_etapes": [
+        "Le fleuve est le Niger, dont la boucle forme le cœur de l’empire.",
+        "La capitale est Gao.",
+        "Trois villes importantes sont Tombouctou, Djenné et Gao, centres de commerce et de savoir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir un mot",
+      "enonce": "Que désigne le mot « fari » dans l’empire sonrhaï ?",
+      "corrige_etapes": [
+        "Le fari est un gouverneur de province nommé par l’empereur.",
+        "Il administre le territoire, lève les impôts et commande des troupes.",
+        "Ce système est mis en place par Askia Mohamed pour mieux contrôler l’empire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un règne",
+      "enonce": "Sonni Ali Ber règne de 1464 à 1492. Combien d’années dure son règne ?",
+      "corrige_etapes": [
+        "On soustrait : $1492 - 1464 = 28$.",
+        "Son règne dure donc vingt-huit ans.",
+        "C’est un règne long, presque entièrement consacré aux campagnes militaires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Deux souverains",
+      "enonce": "Montrez en quoi Sonni Ali Ber et Askia Mohamed ont des rôles différents.",
+      "corrige_etapes": [
+        "Sonni Ali Ber est d’abord un conquérant : il prend Tombouctou en 1468 et Djenné, grâce à la cavalerie et à la flottille.",
+        "Askia Mohamed est un organisateur : il crée des provinces dirigées par des fari, une armée permanente et unifie les poids et mesures.",
+        "Le premier construit l’empire par la guerre, le second le consolide par l’administration et protège les savants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi Tondibi ?",
+      "enonce": "Pourquoi l’armée sonrhaï est-elle vaincue à Tondibi en 1591 malgré son nombre ?",
+      "corrige_etapes": [
+        "Les Marocains disposent d’armes à feu (arquebuses, canons), inconnues des Sonrhaï.",
+        "Les cavaliers et les archers sonrhaï ne peuvent pas affronter ces armes à distance.",
+        "L’empire est aussi affaibli par des querelles de succession, ce qui réduit sa capacité de réaction."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Grandeur et chute du Songhaï",
+      "enonce": "Sujet : montrez comment l’empire sonrhaï s’est formé, comment il a été organisé, puis expliquez sa chute.",
+      "corrige_etapes": [
+        "Introduction : au XVe siècle, le royaume de Gao, ancien vassal du Mali, devient un grand empire sur la boucle du Niger.",
+        "Première partie : Sonni Ali Ber (1464–1492) prend Tombouctou en 1468 et Djenné, grâce à la cavalerie et à la flottille sur le Niger.",
+        "Deuxième partie : Askia Mohamed (1493–1528) organise l’empire en provinces dirigées par des fari, crée une armée permanente et favorise les savants de Sankoré ; l’empire connaît son apogée.",
+        "Troisième partie : en 1591, l’armée marocaine équipée d’armes à feu bat les Sonrhaï à Tondibi, et l’empire éclate.",
+        "Conclusion : l’empire disparaît, mais Tombouctou et ses manuscrits restent un héritage majeur de l’Afrique de l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la capitale de l’empire sonrhaï ?",
+      "options": [
+        "Gao",
+        "Niani",
+        "Koumbi Saleh",
+        "Kairouan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gao, sur le Niger."
+    },
+    {
+      "question": "Quel roi prend Tombouctou en 1468 ?",
+      "options": [
+        "Sonni Ali Ber",
+        "Askia Mohamed",
+        "Soundjata Keïta",
+        "Kankou Moussa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sonni Ali Ber règne de 1464 à 1492."
+    },
+    {
+      "question": "Quel souverain réorganise l’empire en provinces ?",
+      "options": [
+        "Askia Mohamed",
+        "Sonni Ali Ber",
+        "Soumaoro Kanté",
+        "Youssef ibn Tachfin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Askia Mohamed règne de 1493 à 1528."
+    },
+    {
+      "question": "Comment s’appelle un gouverneur de province ?",
+      "options": [
+        "Un fari",
+        "Un griot",
+        "Un alafin",
+        "Un oba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fari administre une province."
+    },
+    {
+      "question": "Quelle université est célèbre à Tombouctou ?",
+      "options": [
+        "Sankoré",
+        "Al-Azhar",
+        "Sorbonne",
+        "Qarawiyyin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sankoré accueille des savants et des étudiants."
+    },
+    {
+      "question": "Quelle ville est célèbre pour sa mosquée en terre ?",
+      "options": [
+        "Djenné",
+        "Rome",
+        "Dakar",
+        "Marrakech"
+      ],
+      "correctIndex": 0,
+      "explanation": "La grande mosquée de Djenné."
+    },
+    {
+      "question": "Quel fleuve forme le cœur de l’empire ?",
+      "options": [
+        "Le Niger",
+        "Le Zambèze",
+        "Le Congo",
+        "Le Nil"
+      ],
+      "correctIndex": 0,
+      "explanation": "La boucle du Niger."
+    },
+    {
+      "question": "Quel pays attaque l’empire en 1591 ?",
+      "options": [
+        "Le Maroc",
+        "La France",
+        "L’Égypte",
+        "Byzance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sultan du Maroc envoie une armée."
+    },
+    {
+      "question": "Quelle bataille marque la chute de l’empire ?",
+      "options": [
+        "Tondibi",
+        "Kirina",
+        "Zallaqa",
+        "Poitiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tondibi, en 1591."
+    },
+    {
+      "question": "Quelle arme donne l’avantage aux Marocains ?",
+      "options": [
+        "L’arquebuse",
+        "L’arc",
+        "La lance",
+        "Le bouclier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les armes à feu."
+    },
+    {
+      "question": "Quel chef marocain dirige l’expédition ?",
+      "options": [
+        "Djouder",
+        "Ibn Battuta",
+        "Al-Bakri",
+        "Es-Saheli"
+      ],
+      "correctIndex": 0,
+      "explanation": "Djouder, chef de l’armée marocaine."
+    }
+  ],
+  "fiche_memo": [
+    "Sonni Ali Ber (1464–1492) conquiert : Tombouctou en 1468, puis Djenné.",
+    "Askia Mohamed (1493–1528) organise : provinces, fari, armée permanente, poids et mesures.",
+    "Tombouctou (Sankoré), Djenné et Gao sont les grandes villes de commerce et de savoir.",
+    "L’empire s’étend sur la boucle du Niger, du Sahara aux régions du sud.",
+    "1591 : défaite de Tondibi face à une armée marocaine équipée d’armes à feu ; l’empire éclate.",
+    "Le déclin du commerce transsaharien s’accompagne de l’essor des routes de la côte atlantique."
+  ],
+  "lexique": [
+    {
+      "terme": "Songhaï",
+      "definition": "Peuple et empire de la boucle du Niger, aussi écrit sonrhaï."
+    },
+    {
+      "terme": "Fari",
+      "definition": "Gouverneur de province dans l’empire sonrhaï."
+    },
+    {
+      "terme": "Askia",
+      "definition": "Titre et dynastie de souverains sonrhaï à partir de 1493."
+    },
+    {
+      "terme": "Sankoré",
+      "definition": "Mosquée-université de Tombouctou."
+    },
+    {
+      "terme": "Arquebuse",
+      "definition": "Arme à feu portative utilisée au XVIe siècle."
+    },
+    {
+      "terme": "Manuscrit",
+      "definition": "Livre copié à la main."
+    },
+    {
+      "terme": "Flottille",
+      "definition": "Ensemble de petits bateaux de guerre ou de transport."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "En quelle année Sonni Ali Ber prend-il Tombouctou ?",
+      "back": "En 1468."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est le grand organisateur de l’empire ?",
+      "back": "Askia Mohamed."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un fari ?",
+      "back": "Un gouverneur de province."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle université est célèbre à Tombouctou ?",
+      "back": "Sankoré."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand a lieu la bataille de Tondibi ?",
+      "back": "En 1591."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi les Sonrhaï sont-ils vaincus à Tondibi ?",
+      "back": "Les Marocains ont des armes à feu."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Situer l’empire songhaï (ou sonrhaï) autour de Gao et de la boucle du Niger aux XVe et XVIe siècles, comparer l’action de Sonni Ali Ber et d’Askia Mohamed, puis expliquer la chute de l’empire à Tondibi en 1591.",
+  "schemas": [
+    {
+      "id": "5e-hist-09-frise",
+      "titre": "Frise : de Sonni Ali Ber à Tondibi",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’empire songhaï : Tombouctou prise en 1468, règne de Sonni Ali Ber de 1464 à 1492, règne d’Askia Mohamed de 1493 à 1528, bataille de Tondibi en 1591\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire songhaï : conquête, organisation, chute</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"80\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"230\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"380\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"600\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1464–1492</text><text x=\"230\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1468</text><text x=\"380\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1493–1528</text><text x=\"600\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1591</text>\n  <rect x=\"15\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sonni Ali Ber</text><text x=\"80\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Conquérant,</text><text x=\"80\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cavalerie et</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">flottille</text>\n  <rect x=\"165\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"230\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prise de</text><text x=\"230\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tombouctou</text><text x=\"230\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">puis Djenné</text>\n  <rect x=\"315\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"380\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Askia Mohamed</text><text x=\"380\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Provinces, fari,</text><text x=\"380\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">armée, savants</text><text x=\"380\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Sankoré</text>\n  <rect x=\"535\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tondibi</text><text x=\"600\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Armée marocaine</text><text x=\"600\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avec armes à feu</text><text x=\"600\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Djouder</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Capitale : Gao | villes savantes : Tombouctou, Djenné</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Une chute due aux armes à feu, malgré la puissance de la cavalerie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "1464–1492 : règne de Sonni Ali Ber, conquérant de l’empire."
+        },
+        {
+          "num": 2,
+          "label": "1468 : prise de Tombouctou, puis de Djenné."
+        },
+        {
+          "num": 3,
+          "label": "1493–1528 : règne d’Askia Mohamed, organisateur et protecteur des savants."
+        },
+        {
+          "num": 4,
+          "label": "1591 : défaite de Tondibi face à l’armée marocaine équipée d’armes à feu."
+        }
+      ]
+    }
+  ]
+}

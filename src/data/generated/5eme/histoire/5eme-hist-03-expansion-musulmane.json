@@ -1,0 +1,485 @@
+{
+  "id": "5eme-hist-03-expansion-musulmane",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 3,
+  "titre_chapitre": "L’expansion musulmane : étapes, organisation, structures sociopolitiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Retracer les grandes étapes de l’expansion musulmane aux VIIe et VIIIe siècles.",
+    "Distinguer les trois périodes politiques : califes bien guidés, Omeyyades (Damas), Abbassides (Bagdad).",
+    "Expliquer l’organisation administrative et sociale de l’empire musulman.",
+    "Montrer pourquoi la conquête a été rapide."
+  ],
+  "prerequis": [
+    "La vie du Prophète et l’Hégire (622).",
+    "Les deux empires rivaux vers 600.",
+    "Lire une carte historique et une frise."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui sont les premiers successeurs du Prophète ?",
+      "options": [
+        "Les califes",
+        "Les empereurs byzantins",
+        "Les rois mossis",
+        "Les pharaons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Calife signifie « successeur » du Prophète."
+    },
+    {
+      "question": "Quelle est la capitale des Abbassides ?",
+      "options": [
+        "Bagdad",
+        "Damas",
+        "Médine",
+        "Cordoue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bagdad est fondée en 762."
+    },
+    {
+      "question": "En quelle année la conquête de l’Espagne commence-t-elle ?",
+      "options": [
+        "711",
+        "622",
+        "1076",
+        "1591"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tariq ibn Ziyad franchit le détroit en 711."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les étapes de la conquête (632 – 750)",
+      "introduction": [
+        "À la mort du Prophète en 632, la communauté musulmane contrôle l’Arabie. En moins d’un siècle, elle fonde un empire qui s’étend de l’Atlantique à l’Indus. Cette rapidité surprend les contemporains et reste l’un des grands faits de l’histoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les califes bien guidés (632 – 661)",
+          "contenu": [
+            "Après 632, la communauté choisit un **calife** (khalifa, « successeur ») pour la diriger. Les quatre premiers sont **Abou Bakr**, **Omar**, **Othman** et **Ali**, appelés les « bien guidés » (rachidoun). Ils gouvernent depuis **Médine**. Sous Abou Bakr, les tribus arabes révoltées sont ramenées dans l’oumma.",
+            "Sous **Omar** (634-644), l’expansion est foudroyante. Les armées musulmanes battent les Byzantins à **Yarmouk** (636) et conquièrent la **Syrie**, la **Palestine** et l’**Égypte** (642). Elles détruisent l’armée perse à **Qadisiyya** (636) et à **Nehavend** (642), et l’Empire sassanide disparaît en **651**. Le dernier des quatre califes, Ali, est assassiné en 661 après des guerres civiles qui divisent les musulmans."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les Omeyyades (661 – 750)",
+          "contenu": [
+            "En 661, **Mouawiya** fonde la dynastie des **Omeyyades** et installe la capitale à **Damas**, en Syrie. Le pouvoir devient **héréditaire** : le fils succède au père. L’armée progresse à l’ouest, à travers toute l’Afrique du Nord, le **Maghreb** : Kairouan, en Tunisie, est fondée en 670 comme base militaire.",
+            "En **711**, le général berbère **Tariq ibn Ziyad** franchit le détroit qui prendra son nom (Gibraltar) et conquiert l’Espagne wisigothique, qui devient **Al-Andalus**. En **732**, l’armée musulmane est arrêtée par les Francs de Charles Martel près de **Poitiers**. À l’est, les armées atteignent le Sind, dans l’actuel Pakistan. À son maximum, l’empire est l’un des plus vastes jamais vus."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Pourquoi la conquête est-elle si rapide ?",
+          "contenu": [
+            "Plusieurs causes se combinent. Les empires byzantin et perse, **épuisés par leurs guerres**, ne résistent pas. Les populations soumises, lourdement taxées, accueillent parfois les nouveaux venus avec soulagement. Les armées arabes sont **mobiles**, rapides, motivées par la foi et par le partage du butin. Enfin, les musulmans respectent en général les habitants qui acceptent de payer l’impôt.",
+            "La conquête n’est donc pas seulement militaire : les villes se rendent souvent par traité, et la conversion à l’islam se fait lentement, sur plusieurs générations."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que tous les habitants ont été forcés de se convertir. Les juifs et les chrétiens ont gardé leur religion et ont payé un impôt. La conversion s’est faite progressivement, parfois pour des raisons sociales ou fiscales. Retenez aussi que « arabe » et « musulman » ne sont pas synonymes : Tariq ibn Ziyad est un Berbère."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-03-periodes"
+      ]
+    },
+    {
+      "titre": "Des Omeyyades aux Abbassides",
+      "introduction": [
+        "En 750, un changement de dynastie déplace le centre de gravité de l’empire de la Méditerranée vers la Mésopotamie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La révolution abbasside",
+          "contenu": [
+            "Les Omeyyades sont critiqués : on leur reproche de favoriser les Arabes au détriment des convertis, notamment les Perses, et de vivre dans le luxe. En **750**, la dynastie des **Abbassides**, descendants de l’oncle du Prophète, **Abbas**, renverse les Omeyyades. Un prince omeyyade, Abd ar-Rahman, s’enfuit en Espagne et fonde à Cordoue un émirat indépendant.",
+            "Le calife **Al-Mansour** fonde en **762** une nouvelle capitale, **Bagdad**, sur le Tigre, au cœur de la Mésopotamie. Située sur de grandes routes commerciales, la ville devient en quelques décennies l’une des plus grandes du monde. Le règne de **Haroun al-Rachid** (786-809) marque l’apogée."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un empire gouverné par le calife",
+          "contenu": [
+            "Le **calife** est à la fois le chef politique, militaire et religieux de la communauté. Il est assisté du **vizir**, sorte de premier ministre, et de **diwans**, ministères chargés des finances, de l’armée et de la poste. Les provinces sont dirigées par des **gouverneurs** (émirs ou walis) nommés par le calife, qui lèvent l’impôt et font régner l’ordre. Des **cadis**, juges, appliquent la loi religieuse.",
+            "Une **poste** rapide, où des courriers à cheval et à dromadaire relaient les messages, relie la capitale aux provinces. Cette administration solide permet de tenir un territoire immense."
+          ],
+          "tableau": {
+            "titre": "Les trois périodes de l’empire",
+            "headers": [
+              "Période",
+              "Dates",
+              "Capitale",
+              "Caractère du pouvoir"
+            ],
+            "rows": [
+              [
+                "Califes bien guidés",
+                "632 - 661",
+                "Médine",
+                "Calife choisi par la communauté"
+              ],
+              [
+                "Omeyyades",
+                "661 - 750",
+                "Damas",
+                "Pouvoir héréditaire, empire arabe"
+              ],
+              [
+                "Abbassides",
+                "dès 750",
+                "Bagdad",
+                "Empire ouvert aux Perses et aux convertis"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La société de l’empire musulman",
+      "introduction": [
+        "L’empire rassemble des peuples très divers. Comment vivent-ils ensemble ? La réponse tient à la langue, à l’impôt et au statut de chacun."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Une langue commune et des statuts",
+          "contenu": [
+            "L’**arabe**, langue du Coran, devient peu à peu la langue de l’administration, de la science et du commerce, de l’Espagne à la Perse. Cela facilite les échanges entre régions éloignées.",
+            "Les habitants se répartissent en plusieurs groupes. Les **musulmans**, Arabes ou convertis, paient l’aumône légale. Les **juifs et chrétiens**, appelés « gens du Livre » (ahl al-kitab), gardent leur religion, leurs juges et leurs églises ou synagogues, et paient un impôt de protection, la **djizya**. Les **esclaves**, souvent des captifs de guerre, travaillent dans les maisons, les champs ou l’armée, mais peuvent être affranchis."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les effets de l’expansion sur l’Afrique de l’Ouest",
+          "contenu": [
+            "Après la conquête du Maghreb, des marchands musulmans, berbères et arabes, traversent le Sahara et entrent en contact avec le Wagadou. L’islam gagne d’abord les marchands, puis certaines cours royales. Dans la vallée du fleuve Sénégal, le royaume du **Tekrour** est l’un des premiers États de la région à se rallier à l’islam, au XIe siècle. Ce mouvement lent explique pourquoi l’islam est aujourd’hui la religion de la grande majorité des Sénégalais.",
+            "Le calendrier, l’écriture arabe et le droit musulman circulent avec les caravanes. L’expansion n’a donc pas touché l’Afrique par la conquête armée, mais par le commerce et la prédication."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Durée de la dynastie omeyyade",
+              "enonce": "Les Omeyyades règnent de 661 à 750. Combien d’années dure la dynastie ?",
+              "etapes": [
+                "On soustrait : $750 - 661 = 89$."
+              ],
+              "conclusion": "La dynastie omeyyade dure près de quatre-vingt-dix ans, soit presque un siècle."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Citer les quatre premiers califes",
+      "enonce": "Citez les quatre califes bien guidés et la ville d’où ils gouvernent.",
+      "corrige_etapes": [
+        "Les quatre califes sont Abou Bakr, Omar, Othman et Ali.",
+        "Ils gouvernent depuis Médine, ville où s’est installé le Prophète en 622.",
+        "On les appelle « bien guidés » (rachidoun) parce qu’ils sont choisis dans la communauté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "La dynastie abbasside commence en 750 et Bagdad est fondée en 762. Combien d’années les séparent ?",
+      "corrige_etapes": [
+        "On soustrait : $762 - 750 = 12$ ans.",
+        "Pendant ces douze années, le pouvoir abbasside s’installe et choisit un site central.",
+        "Le choix de Bagdad, sur le Tigre, reflète l’importance de la Mésopotamie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Définir djizya",
+      "enonce": "Qu’est-ce que la djizya et qui la paie ?",
+      "corrige_etapes": [
+        "C’est l’impôt payé par les juifs et les chrétiens soumis à l’autorité musulmane.",
+        "En échange, ils conservent leur religion et leurs juges, et sont protégés.",
+        "Les musulmans paient d’autres taxes, comme l’aumône légale appelée zakat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la rapidité",
+      "enonce": "Citez trois raisons de la rapidité de la conquête musulmane.",
+      "corrige_etapes": [
+        "Les empires byzantin et perse sont épuisés par leurs guerres.",
+        "Les populations soumises, lourdement taxées, résistent peu.",
+        "Les armées arabes sont mobiles et motivées, et les villes se rendent souvent par traité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Du Maghreb à l’Afrique de l’Ouest",
+      "enonce": "Comment l’islam atteint-il l’Afrique de l’Ouest et le Sénégal ?",
+      "corrige_etapes": [
+        "Après la conquête du Maghreb, des marchands musulmans traversent le Sahara avec les caravanes.",
+        "L’islam se diffuse d’abord parmi les marchands, puis dans certaines cours, comme celle du Tekrour au XIe siècle.",
+        "Cette diffusion est lente et pacifique, par le commerce et la prédication."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un empire en un siècle",
+      "enonce": "Sujet : présentez les étapes de l’expansion musulmane de 632 à 750 et expliquez comment l’empire est organisé.",
+      "corrige_etapes": [
+        "Introduction : en moins d’un siècle, les musulmans fondent un empire de l’Atlantique à l’Indus.",
+        "Première partie : les califes bien guidés conquièrent la Syrie, l’Égypte et la Perse ; les Omeyyades, depuis Damas, soumettent le Maghreb, l’Espagne (711) et sont arrêtés à Poitiers (732).",
+        "Deuxième partie : en 750 les Abbassides fondent Bagdad ; le calife gouverne avec un vizir, des gouverneurs et des cadis ; l’arabe unifie l’empire et les juifs et chrétiens paient la djizya.",
+        "Conclusion : cet empire diversifié ouvre la voie à une brillante civilisation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel calife conduit la conquête de la Syrie et de l’Égypte ?",
+      "options": [
+        "Omar",
+        "Mouawiya",
+        "Al-Mansour",
+        "Haroun al-Rachid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Omar, calife de 634 à 644."
+    },
+    {
+      "question": "Quelle capitale choisissent les Omeyyades ?",
+      "options": [
+        "Damas",
+        "Médine",
+        "Bagdad",
+        "Cordoue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Damas, en Syrie."
+    },
+    {
+      "question": "Qui franchit le détroit de Gibraltar en 711 ?",
+      "options": [
+        "Tariq ibn Ziyad",
+        "Charles Martel",
+        "Soundjata",
+        "Justinien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tariq ibn Ziyad, général berbère."
+    },
+    {
+      "question": "Où l’avancée en Europe est-elle arrêtée en 732 ?",
+      "options": [
+        "Près de Poitiers",
+        "À Constantinople",
+        "À Tondibi",
+        "À Kirina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par les Francs de Charles Martel."
+    },
+    {
+      "question": "En quelle année Bagdad est-elle fondée ?",
+      "options": [
+        "762",
+        "622",
+        "711",
+        "1076"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par le calife Al-Mansour."
+    },
+    {
+      "question": "Que signifie « calife » ?",
+      "options": [
+        "Successeur",
+        "Juge",
+        "Marchand",
+        "Soldat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khalifa signifie successeur du Prophète."
+    },
+    {
+      "question": "Quel impôt paient les juifs et chrétiens ?",
+      "options": [
+        "La djizya",
+        "La zakat",
+        "Le dinar",
+        "Le butin"
+      ],
+      "correctIndex": 0,
+      "explanation": "La djizya est un impôt de protection."
+    },
+    {
+      "question": "Quel rôle joue le vizir ?",
+      "options": [
+        "Premier ministre du calife",
+        "Juge de village",
+        "Chef de caravane",
+        "Gardien de la Kaaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il assiste le calife."
+    },
+    {
+      "question": "Quelle langue devient celle de l’administration ?",
+      "options": [
+        "L’arabe",
+        "Le latin",
+        "Le grec",
+        "Le persan seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’arabe, langue du Coran."
+    },
+    {
+      "question": "Quelle ville tunisienne est fondée en 670 ?",
+      "options": [
+        "Kairouan",
+        "Tombouctou",
+        "Gao",
+        "Rufisque"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kairouan, base militaire du Maghreb."
+    },
+    {
+      "question": "Quel royaume de la vallée du Sénégal adopte l’islam tôt ?",
+      "options": [
+        "Le Tekrour",
+        "Le Mali",
+        "Le Bénin",
+        "Aksoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Tekrour, au XIe siècle."
+    }
+  ],
+  "fiche_memo": [
+    "632 : mort du Prophète ; quatre califes bien guidés gouvernent depuis Médine jusqu’en 661.",
+    "661-750 : les Omeyyades règnent depuis Damas ; 711 : conquête de l’Espagne ; 732 : Poitiers.",
+    "750 : les Abbassides prennent le pouvoir ; 762 : fondation de Bagdad.",
+    "Le calife est chef politique et religieux ; il est aidé d’un vizir et de gouverneurs.",
+    "L’arabe unifie l’empire ; juifs et chrétiens paient la djizya.",
+    "Au Sénégal, le Tekrour adopte l’islam au XIe siècle par le commerce et la prédication."
+  ],
+  "lexique": [
+    {
+      "terme": "Calife",
+      "definition": "Successeur du Prophète, chef de la communauté et de l’empire."
+    },
+    {
+      "terme": "Omeyyades",
+      "definition": "Dynastie de califes installée à Damas de 661 à 750."
+    },
+    {
+      "terme": "Abbassides",
+      "definition": "Dynastie de califes installée à Bagdad à partir de 750."
+    },
+    {
+      "terme": "Vizir",
+      "definition": "Premier ministre du calife."
+    },
+    {
+      "terme": "Djizya",
+      "definition": "Impôt payé par les juifs et chrétiens protégés."
+    },
+    {
+      "terme": "Al-Andalus",
+      "definition": "Nom arabe de l’Espagne musulmane."
+    },
+    {
+      "terme": "Maghreb",
+      "definition": "Afrique du Nord-Ouest : Maroc, Algérie, Tunisie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 711 ?",
+      "back": "Les musulmans commencent la conquête de l’Espagne."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un calife ?",
+      "back": "Le successeur du Prophète, chef de la communauté."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 750 ?",
+      "back": "Les Abbassides renversent les Omeyyades."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la capitale des Omeyyades ?",
+      "back": "Damas."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 762 ?",
+      "back": "Fondation de Bagdad par Al-Mansour."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui est le vizir ?",
+      "back": "Le premier ministre du calife."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La civilisation musulmane",
+  "resume_court": "Retracer en un siècle la conquête de l’Arabie à l’Espagne, distinguer les trois périodes politiques (califes bien guidés, Omeyyades, Abbassides) et comprendre comment l’empire est gouverné et comment vivent ses populations.",
+  "schemas": [
+    {
+      "id": "5e-hist-03-periodes",
+      "titre": "Les trois périodes de l’empire musulman",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois périodes de l’empire musulman : califes bien guidés (632-661) depuis Médine, Omeyyades (661-750) depuis Damas, Abbassides (750 et après) depuis Bagdad\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois pouvoirs, trois capitales</text>\n  <rect x=\"20\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Califes bien guidés</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">632 - 661</text><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Médine</text><text x=\"125\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Abou Bakr, Omar,</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Othman, Ali</text><text x=\"125\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arabie, Syrie, Égypte, Perse</text>\n  <line x1=\"230\" y1=\"107\" x2=\"241\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,99 255,107 241,115\" fill=\"#0F172A\"/>\n  <rect x=\"255\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Omeyyades</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">661 - 750</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Damas</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pouvoir héréditaire</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maghreb, Al-Andalus (711)</text><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Poitiers arrête (732)</text>\n  <line x1=\"465\" y1=\"107\" x2=\"476\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,99 490,107 476,115\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abbassides</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">dès 750</text><text x=\"595\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Bagdad (762)</text><text x=\"595\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Vizir et gouverneurs</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Âge d’or culturel</text><text x=\"595\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Centre : Mésopotamie</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"85\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les grands repères de la conquête</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">636 : Yarmouk (Syrie) | 642 : Égypte | 651 : fin de l’empire perse</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">711 : Tariq franchit le détroit, début de la conquête d’Al-Andalus</text><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">732 : Poitiers, arrêt de l’avancée vers le nord</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les califes bien guidés gouvernent depuis Médine et conquièrent la Syrie, l’Égypte et la Perse."
+        },
+        {
+          "num": 2,
+          "label": "Les Omeyyades règnent depuis Damas et atteignent l’Espagne et le Sind."
+        },
+        {
+          "num": 3,
+          "label": "Les Abbassides fondent Bagdad en 762 et ouvrent l’empire aux Perses."
+        },
+        {
+          "num": 4,
+          "label": "En bas : les dates clés de la conquête, de 636 à 732."
+        }
+      ]
+    }
+  ]
+}

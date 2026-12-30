@@ -1,0 +1,480 @@
+{
+  "id": "5eme-hist-10-royaumes-mossis",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Les royaumes mossis",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer les royaumes mossis dans le bassin des Volta, dans l’actuel Burkina Faso.",
+    "Raconter l’origine des Mossis à partir de la légende de Yennenga et d’Ouédraogo.",
+    "Expliquer l’organisation politique autour du Mogho Naba.",
+    "Montrer comment les Mossis ont préservé leur indépendance face au Mali et au Songhaï."
+  ],
+  "prerequis": [
+    "Les empires du Mali et du Songhaï.",
+    "Situer les fleuves Niger et Volta sur une carte.",
+    "Distinguer tradition orale et source écrite."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel pays actuel se trouvent les royaumes mossis ?",
+      "options": [
+        "Le Burkina Faso",
+        "Le Maroc",
+        "L’Égypte",
+        "Le Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le bassin des Volta, au Burkina Faso."
+    },
+    {
+      "question": "Comment s’appelle le roi de Ouagadougou ?",
+      "options": [
+        "Le Mogho Naba",
+        "Le mansa",
+        "L’askia",
+        "L’oba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mogho Naba signifie « roi du monde »."
+    },
+    {
+      "question": "Quelle arme est la force principale des Mossis ?",
+      "options": [
+        "La cavalerie",
+        "L’arquebuse",
+        "La flotte",
+        "Le canon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une cavalerie mobile."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Origine et implantation des royaumes mossis",
+      "introduction": [
+        "Au sud de la boucle du Niger, dans la savane arrosée par les rivières **Volta**, se forment à partir du XIe siècle plusieurs royaumes appelés **royaumes mossis**. Ils sont proches de grands empires comme le Mali et le Songhaï, mais ils gardent leur indépendance pendant plusieurs siècles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La légende de Yennenga",
+          "contenu": [
+            "La tradition orale, transmise par les griots, raconte l’histoire de la princesse **Yennenga**, fille d’un roi du pays dagomba. Cavalière et guerrière, elle refuse de se marier selon la volonté de son père. Elle s’enfuit à cheval, rencontre un chasseur d’éléphants, **Rialé**, et lui donne un fils nommé **Ouédraogo**, ce qui signifie « l’étalon ».",
+            "Ouédraogo devient le **fondateur** du premier royaume mossi, à **Tenkodogo**. Ses descendants créent ensuite d’autres royaumes. Cette légende est un récit symbolique : elle ne donne pas de date précise, mais elle montre que les Mossis valorisent le cheval, le courage et l’ancêtre fondateur. Aujourd’hui encore, le Burkina Faso honore Yennenga, dont une statue à cheval est devenue un symbole national."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les principaux royaumes",
+          "contenu": [
+            "À partir du XIe ou du XIIe siècle, plusieurs royaumes se forment dans la boucle de la Volta. Les plus puissants sont **Ouagadougou**, **Yatenga** (avec la ville d’Ouahigouya) et **Tenkodogo**. Ils sont gouvernés par des familles qui se disent descendantes d’Ouédraogo. Chaque royaume a un souverain, mais tous reconnaissent une origine commune.",
+            "Les Mossis se distinguent des peuples voisins par leur langue, le **mooré**, et par leurs croyances. Ils vénèrent les ancêtres et la terre, et l’islam ne s’impose qu’assez tard chez eux, surtout au XIXe siècle. Sur les marchés de Dakar, on rencontre aujourd’hui des commerçants burkinabè : les liens entre le Sénégal et le Burkina Faso, nés des anciennes routes du commerce, n’ont jamais disparu."
+          ],
+          "attention": "Méthode et pièges fréquents : la légende de Yennenga est une tradition orale, pas un document daté. Pour la situer, on écrit « selon la tradition » et non « en telle année ». Ne confondez pas non plus Ouagadougou, capitale du royaume et du Burkina Faso actuel, avec Ouahigouya, capitale du Yatenga. Enfin, un Mossi n’est pas un Soninké ni un Mandingue : ce sont des peuples différents."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-10-organisation"
+      ]
+    },
+    {
+      "titre": "Une monarchie fortement structurée",
+      "introduction": [
+        "Les royaumes mossis ont une organisation politique précise, qui explique leur longévité. Le royaume de Ouagadougou en est l’exemple le plus connu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le Mogho Naba et ses ministres",
+          "contenu": [
+            "À la tête du royaume de Ouagadougou règne le **Mogho Naba**, c’est-à-dire le « roi du monde ». Il est à la fois chef politique, chef militaire et chef religieux. Sa personne est entourée d’un grand respect, et son palais est le centre de la vie du royaume. Chaque matin, le roi reçoit à l’occasion d’une cérémonie solennelle ses ministres et les chefs de village.",
+            "Le Mogho Naba est entouré de **ministres spécialisés** : un chef de la **cavalerie**, un chef de l’**infanterie**, un **trésorier**, un responsable des **cérémonies**, ainsi que des juges. Le royaume est découpé en **provinces**, dirigées par des gouverneurs qui rendent compte au roi et lèvent les impôts."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une cavalerie qui protège l’indépendance",
+          "contenu": [
+            "Les Mossis sont réputés pour leur **cavalerie mobile**. Depuis le XIVe siècle, ils lancent des raids au nord, jusqu’à Tombouctou et Oualata, et au sud-est vers le Bénin. Ni le Mali ni le Songhaï ne parviennent à les soumettre durablement : l’empereur sonrhaï Sonni Ali Ber échoue à les vaincre au XVe siècle.",
+            "Cette organisation solide, fondée sur une armée disciplinée, des chefs fidèles et des traditions religieuses communes, permet aux Mossis de **garder leurs croyances et leur indépendance** jusqu’à l’arrivée des colonisateurs français à la fin du XIXe siècle, en 1896 pour Ouagadougou."
+          ],
+          "tableau": {
+            "titre": "Mossis et grands empires",
+            "headers": [
+              "Critère",
+              "Mali et Songhaï",
+              "Royaumes mossis"
+            ],
+            "rows": [
+              [
+                "Étendue",
+                "Très vaste, plusieurs régions",
+                "Royaumes plus petits, solidement tenus"
+              ],
+              [
+                "Religion dominante",
+                "Islam (pour les dirigeants)",
+                "Cultes des ancêtres et de la terre"
+              ],
+              [
+                "Chef",
+                "Mansa ou askia",
+                "Mogho Naba"
+              ],
+              [
+                "Force militaire",
+                "Cavalerie et flotte",
+                "Cavalerie mobile"
+              ],
+              [
+                "Fin",
+                "Chute au XVIe siècle (Tondibi)",
+                "Indépendance jusqu’à la colonisation"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Économie et société",
+      "introduction": [
+        "Les royaumes mossis vivent d’abord de la terre, mais ils participent aussi aux échanges régionaux qui relient la savane à la forêt."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Cultiver, élever, échanger",
+          "contenu": [
+            "L’économie repose sur l’**agriculture**, surtout le **mil** et le **sorgho**, comme dans le Sénégal oriental ou le bassin arachidier. L’**élevage**, notamment de chevaux, de bovins et de moutons, tient une grande place. L’**artisanat** est actif : les forgerons fabriquent les outils et les armes, les tisserands produisent des étoffes de coton, les potiers modèlent des jarres.",
+            "Les Mossis participent aussi au **commerce** entre la savane et la forêt : ils échangent des produits du Nord, comme le **sel** et les tissus, contre les produits du Sud, comme la **noix de cola**. Les marchands dioulas passent par leurs territoires, ce qui favorise les échanges avec les villes du Niger. Le roi prélève une part de ces échanges, ce qui renforce les finances du royaume et permet d’entretenir les chevaux et les guerriers."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Une société hiérarchisée",
+          "contenu": [
+            "La société est organisée en groupes : les **nakomsé**, famille du chef et descendants d’Ouédraogo, les **tengbiise**, premiers habitants gardiens de la terre, les artisans et les paysans. Cette hiérarchie, qui combine le pouvoir des chefs et le respect des maîtres de la terre, contribue à la stabilité du royaume.",
+            "Aujourd’hui, la cour du Mogho Naba existe toujours à Ouagadougou comme autorité coutumière. Chaque semaine, la cérémonie du vendredi attire des visiteurs, ce qui montre la continuité de cette tradition."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire une chronologie",
+              "enonce": "Les Mossis lancent des raids dès le XIVe siècle. Combien de siècles s’écoulent jusqu’à la colonisation de Ouagadougou en 1896 ?",
+              "etapes": [
+                "La colonisation a lieu à la fin du XIXe siècle, et les raids commencent au XIVe siècle : $19 - 14 = 5$ siècles."
+              ],
+              "conclusion": "Environ cinq siècles séparent les premiers raids de la colonisation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer les Mossis",
+      "enonce": "Où se trouvent les royaumes mossis et quels sont les principaux royaumes ?",
+      "corrige_etapes": [
+        "Ils se trouvent dans le bassin des Volta, dans l’actuel Burkina Faso, au sud de la boucle du Niger.",
+        "Les principaux royaumes sont Tenkodogo, Ouagadougou et le Yatenga.",
+        "Leur peuple parle le mooré et se dit descendant d’Ouédraogo."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Raconter la légende",
+      "enonce": "Qui est Yennenga et pourquoi est-elle célèbre ?",
+      "corrige_etapes": [
+        "Yennenga est une princesse cavalière du pays dagomba, selon la tradition orale.",
+        "Elle a un fils, Ouédraogo, qui fonde le premier royaume mossi à Tenkodogo.",
+        "Elle est célèbre comme ancêtre des Mossis et symbole du courage au Burkina Faso."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compléter un titre",
+      "enonce": "Que signifie Mogho Naba et quel est son rôle ?",
+      "corrige_etapes": [
+        "Mogho Naba signifie « roi du monde ».",
+        "C’est le souverain de Ouagadougou, à la fois chef politique, militaire et religieux.",
+        "Il gouverne avec des ministres et des gouverneurs de provinces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l’indépendance ?",
+      "enonce": "Expliquez pourquoi les royaumes mossis résistent au Mali et au Songhaï.",
+      "corrige_etapes": [
+        "Ils disposent d’une cavalerie mobile et de chefs fidèles au Mogho Naba.",
+        "Leur organisation est solide, avec des ministres, des gouverneurs et une armée disciplinée.",
+        "Leurs croyances communes et le respect des maîtres de la terre renforcent l’unité du royaume."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les échanges régionaux",
+      "enonce": "Citez deux produits échangés par les Mossis et expliquez pourquoi ils sont utiles.",
+      "corrige_etapes": [
+        "Le sel et les tissus venus du Nord sont échangés contre la noix de cola venue du Sud.",
+        "Le sel est indispensable à l’alimentation et à la conservation des aliments.",
+        "La cola, très appréciée, se vend dans toute la région et rapporte des richesses aux marchands."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un royaume indépendant",
+      "enonce": "Sujet : présentez l’origine et l’organisation du royaume mossi de Ouagadougou, puis expliquez comment il a préservé son indépendance.",
+      "corrige_etapes": [
+        "Introduction : dans le bassin des Volta, les Mossis fondent plusieurs royaumes à partir du XIe ou du XIIe siècle, selon la tradition orale.",
+        "Première partie : la légende de Yennenga et d’Ouédraogo explique leur origine ; Tenkodogo, Ouagadougou et le Yatenga sont les principaux royaumes.",
+        "Deuxième partie : le Mogho Naba règne avec des ministres spécialisés et des gouverneurs ; la cavalerie, les cultes des ancêtres et la hiérarchie sociale soutiennent le pouvoir.",
+        "Troisième partie : face au Mali et au Songhaï, les Mossis résistent grâce à leur cavalerie et à leur organisation et gardent leurs traditions jusqu’à la colonisation.",
+        "Conclusion : la cour du Mogho Naba existe toujours aujourd’hui comme autorité coutumière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quel pays actuel vivent principalement les Mossis ?",
+      "options": [
+        "Le Burkina Faso",
+        "Le Maroc",
+        "Le Soudan",
+        "La Libye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le bassin des Volta."
+    },
+    {
+      "question": "Qui est la princesse de la légende des Mossis ?",
+      "options": [
+        "Yennenga",
+        "Kankou",
+        "Aïcha",
+        "Khadija"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yennenga, mère d’Ouédraogo."
+    },
+    {
+      "question": "Que signifie le nom d’Ouédraogo ?",
+      "options": [
+        "L’étalon",
+        "Le roi",
+        "Le forgeron",
+        "Le griot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ouédraogo signifie « l’étalon »."
+    },
+    {
+      "question": "Quel est le premier royaume fondé par Ouédraogo ?",
+      "options": [
+        "Tenkodogo",
+        "Gao",
+        "Niani",
+        "Ifé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tenkodogo est le premier royaume mossi."
+    },
+    {
+      "question": "Comment s’appelle le roi de Ouagadougou ?",
+      "options": [
+        "Le Mogho Naba",
+        "Le mansa",
+        "L’alafin",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Roi du monde."
+    },
+    {
+      "question": "Quelle force militaire est essentielle chez les Mossis ?",
+      "options": [
+        "La cavalerie",
+        "La flotte",
+        "L’artillerie",
+        "Les chars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une cavalerie mobile."
+    },
+    {
+      "question": "Quelle langue parlent les Mossis ?",
+      "options": [
+        "Le mooré",
+        "Le wolof",
+        "Le swahili",
+        "Le berbère"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mooré est la langue des Mossis."
+    },
+    {
+      "question": "Quelles céréales sont cultivées ?",
+      "options": [
+        "Le mil et le sorgho",
+        "Le blé et l’orge",
+        "Le maïs américain seulement",
+        "Le riz seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mil et sorgho."
+    },
+    {
+      "question": "Quel produit du Sud est échangé contre le sel ?",
+      "options": [
+        "La noix de cola",
+        "Le cuivre",
+        "Le thé",
+        "Les épices d’Asie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cola circule vers le Nord."
+    },
+    {
+      "question": "Quel empereur sonrhaï tente en vain de vaincre les Mossis ?",
+      "options": [
+        "Sonni Ali Ber",
+        "Soundjata Keïta",
+        "Kankou Moussa",
+        "Youssef ibn Tachfin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au XVe siècle."
+    },
+    {
+      "question": "Jusqu’à quelle époque restent-ils indépendants ?",
+      "options": [
+        "La colonisation française",
+        "La chute de Rome",
+        "L’Hégire",
+        "Le XIe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ouagadougou est prise en 1896."
+    }
+  ],
+  "fiche_memo": [
+    "Les royaumes mossis se forment à partir du XIe ou du XIIe siècle dans le bassin des Volta (Burkina Faso).",
+    "La tradition raconte que Yennenga a pour fils Ouédraogo, fondateur de Tenkodogo.",
+    "Ouagadougou, Yatenga et Tenkodogo sont les principaux royaumes.",
+    "Le Mogho Naba règne avec des ministres et des gouverneurs de provinces.",
+    "Les Mossis résistent au Mali et au Songhaï grâce à leur cavalerie et à leur organisation.",
+    "Ils vivent de mil, de sorgho, d’élevage et du commerce du sel et de la cola."
+  ],
+  "lexique": [
+    {
+      "terme": "Mossis",
+      "definition": "Peuple du Burkina Faso actuel, fondateur de plusieurs royaumes."
+    },
+    {
+      "terme": "Mogho Naba",
+      "definition": "Roi du royaume de Ouagadougou, « roi du monde »."
+    },
+    {
+      "terme": "Yennenga",
+      "definition": "Princesse légendaire, ancêtre des Mossis."
+    },
+    {
+      "terme": "Cavalerie",
+      "definition": "Troupe de soldats combattant à cheval."
+    },
+    {
+      "terme": "Mooré",
+      "definition": "Langue des Mossis."
+    },
+    {
+      "terme": "Cola",
+      "definition": "Noix amère et stimulante, très échangée en Afrique de l’Ouest."
+    },
+    {
+      "terme": "Autorité coutumière",
+      "definition": "Pouvoir reconnu par la tradition d’un peuple."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où se trouvent les royaumes mossis ?",
+      "back": "Dans le bassin des Volta, au Burkina Faso."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est le fils de Yennenga ?",
+      "back": "Ouédraogo."
+    },
+    {
+      "tag": "Titre",
+      "front": "Que signifie Mogho Naba ?",
+      "back": "Roi du monde."
+    },
+    {
+      "tag": "Force",
+      "front": "Quelle est la force militaire mossi ?",
+      "back": "La cavalerie."
+    },
+    {
+      "tag": "Produit",
+      "front": "Quel produit du Sud les Mossis échangent-ils ?",
+      "back": "La noix de cola."
+    },
+    {
+      "tag": "Fin",
+      "front": "Quand perdent-ils leur indépendance ?",
+      "back": "Avec la colonisation française, en 1896 pour Ouagadougou."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Situer les royaumes mossis dans le bassin des Volta, raconter leur origine à partir de la légende de la princesse Yennenga, expliquer l’organisation du pouvoir autour du Mogho Naba et comprendre comment ils ont préservé leur indépendance.",
+  "schemas": [
+    {
+      "id": "5e-hist-10-organisation",
+      "titre": "Schéma : l’organisation du royaume de Ouagadougou",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organisation du royaume de Ouagadougou : le Mogho Naba au sommet, ses ministres, les gouverneurs de provinces et les chefs de village\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le royaume mossi de Ouagadougou</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mogho Naba</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roi du monde</text>\n  <line x1=\"360\" y1=\"90\" x2=\"360\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"110\" y1=\"115\" x2=\"610\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"110\" y1=\"115\" x2=\"110\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"285\" y1=\"115\" x2=\"285\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"435\" y1=\"115\" x2=\"435\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"610\" y1=\"115\" x2=\"610\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"110\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chef de la</text><text x=\"110\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cavalerie</text>\n  <rect x=\"215\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"285\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chef de</text><text x=\"285\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’infanterie</text>\n  <rect x=\"365\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"435\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trésorier</text><text x=\"435\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et intendant</text>\n  <rect x=\"540\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"610\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Maître des</text><text x=\"610\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cérémonies</text>\n  <line x1=\"360\" y1=\"195\" x2=\"360\" y2=\"225\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"180\" y=\"225\" width=\"360\" height=\"45\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Gouverneurs des provinces</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">puis chefs de village</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un pouvoir centralisé qui s’appuie sur la cavalerie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au sommet, le Mogho Naba, roi du monde, chef politique, militaire et religieux."
+        },
+        {
+          "num": 2,
+          "label": "Ses ministres : chef de la cavalerie, chef de l’infanterie, trésorier, maître des cérémonies."
+        },
+        {
+          "num": 3,
+          "label": "Les gouverneurs de provinces, puis les chefs de village, qui relaient son autorité."
+        }
+      ]
+    }
+  ]
+}

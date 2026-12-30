@@ -1,0 +1,478 @@
+{
+  "id": "5eme-hist-06-empire-ghana",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 6,
+  "titre_chapitre": "L’empire du Ghana",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer l’empire du Ghana (Wagadou) dans l’espace sahélien et dans le temps (VIIIe – XIe siècle).",
+    "Expliquer l’organisation du pouvoir autour du roi (Kaya Maghan) et de la capitale double Koumbi Saleh.",
+    "Montrer le rôle de l’or et des taxes commerciales dans sa prospérité, puis les causes de son déclin.",
+    "Ne pas confondre l’ancien Ghana et le pays actuel du même nom."
+  ],
+  "prerequis": [
+    "Le Sahara et le Sahel sur une carte.",
+    "Le commerce transsaharien.",
+    "La notion d’empire et d’impôt."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel peuple fonde le Wagadou ?",
+      "options": [
+        "Les Soninkés",
+        "Les Mossis",
+        "Les Peuls seulement",
+        "Les Romains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Soninkés, installés entre les fleuves Sénégal et Niger."
+    },
+    {
+      "question": "Quel produit vient du Sahara ?",
+      "options": [
+        "Le sel",
+        "L’or",
+        "Le cacao",
+        "Le café"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sel est extrait dans des mines comme Teghazza."
+    },
+    {
+      "question": "Que signifie le mot « tribut » ?",
+      "options": [
+        "Une somme versée à un roi plus puissant",
+        "Un type de maison",
+        "Une danse",
+        "Un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un tribut est un paiement versé par un peuple soumis."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Origine et situation du Wagadou",
+      "introduction": [
+        "Le plus ancien grand État du Soudan occidental est connu sous deux noms. Ses habitants l’appellent le **Wagadou**. Les géographes arabes, qui reprennent le titre de son roi, l’appellent le **Ghana**. Il s’étend sur une région qui touche aujourd’hui le Sénégal, la Mauritanie et le Mali."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Où et quand ?",
+          "contenu": [
+            "L’empire est fondé par les **Soninkés** (ou Sarakolés), peuple d’agriculteurs, d’éleveurs et de commerçants installé entre le fleuve **Sénégal** et le fleuve **Niger**. Selon la tradition, il serait né vers le **VIIIe siècle** et il atteint son apogée entre le **IXe** et le **XIe siècle**. Il couvre le sud-est de la Mauritanie, l’ouest du Mali et une partie de la vallée du Sénégal, donc l’actuelle frontière nord-est du Sénégal.",
+            "Le pays est une zone de **savane**, assez arrosée pour cultiver le mil et le sorgho, et assez proche du Sahara pour commercer avec le nord. Cette position d’**intermédiaire** entre le désert et la forêt fait sa fortune."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les sources qui parlent du Ghana",
+          "contenu": [
+            "Nous connaissons le Ghana par la **tradition orale** des Soninkés, conservée par les griots, et par des **auteurs arabes**. Le plus important, **Al-Bakri**, un géographe d’Andalousie, rédige en **1068** une description du royaume, sans l’avoir visité, d’après le récit de voyageurs. Les fouilles archéologiques sur le site de **Koumbi Saleh**, en Mauritanie, confirment l’existence d’une grande ville avec des maisons de pierre.",
+            "Il faut donc lire ces sources avec prudence : les récits arabes sont écrits de l’extérieur, et la tradition orale peut mêler légende et histoire."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas l’empire du Ghana avec le pays actuel du Ghana. Le Ghana d’aujourd’hui, indépendant en 1957, a pris ce nom en souvenir de l’ancien empire, mais il se trouve beaucoup plus au sud, près du golfe de Guinée. L’empire du Ghana se situe à l’ouest, autour du Sénégal et de la Mauritanie."
+        }
+      ]
+    },
+    {
+      "titre": "Organisation politique et capitale",
+      "introduction": [
+        "Le Wagadou est un État solide, dirigé par un roi qui s’appuie sur une armée, une administration et la fidélité de chefs locaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le roi et son pouvoir",
+          "contenu": [
+            "Le souverain porte le titre de **Kaya Maghan**, « maître de l’or », ou de **Tounka**. Il est à la fois chef politique, chef militaire, juge suprême et chef religieux dans la religion traditionnelle. Il est entouré de ministres, dont plusieurs sont musulmans et savent écrire en arabe, ce qui aide à tenir les comptes.",
+            "Al-Bakri note que le roi s’habille de vêtements brodés, porte des bijoux d’or et tient audience devant des chevaux couverts d’étoffes d’or. À sa mort, son **neveu**, fils de sa sœur, lui succède : le Ghana pratique la **succession matrilinéaire**, ce qui renforce le lien avec la famille de la mère."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Koumbi Saleh, une capitale double",
+          "contenu": [
+            "La capitale, **Koumbi Saleh**, est formée de **deux villes** séparées par une dizaine de kilomètres de maisons et de jardins. La **ville royale** abrite le palais, entouré d’un bois sacré où se déroulent les cérémonies de la religion traditionnelle. La **ville marchande**, habitée par des musulmans, compte une douzaine de mosquées, des marchés et des maisons de pierre.",
+            "Cette organisation montre que les rois ghanéens acceptent les commerçants musulmans, utiles au commerce, tout en gardant leurs propres croyances. L’**armée**, forte de plusieurs dizaines de milliers de guerriers, selon Al-Bakri, protège les routes et garantit la soumission des provinces."
+          ],
+          "tableau": {
+            "titre": "Les deux villes de Koumbi Saleh",
+            "headers": [
+              "Ville",
+              "Habitants",
+              "Éléments principaux"
+            ],
+            "rows": [
+              [
+                "Ville royale",
+                "Roi, ministres, prêtres",
+                "Palais, bois sacré, tombes des rois"
+              ],
+              [
+                "Ville marchande",
+                "Commerçants musulmans",
+                "Une douzaine de mosquées, marchés, maisons de pierre"
+              ],
+              [
+                "Entre les deux",
+                "Habitants et jardins",
+                "Une dizaine de kilomètres de maisons"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-06-commerce"
+      ]
+    },
+    {
+      "titre": "Prospérité économique et déclin",
+      "introduction": [
+        "La richesse du Wagadou repose sur le commerce et sur l’impôt. Mais cette prospérité ne dure pas : plusieurs causes entraînent son déclin au XIe siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le commerce de l’or et du sel",
+          "contenu": [
+            "Le Ghana ne produit pas lui-même l’or, qui vient des gisements du **Bambouk**, entre les fleuves Sénégal et Falémé (aujourd’hui à l’est du Sénégal, dans la région de Kédougou), et du **Bouré**, en Guinée. Mais il contrôle les routes. Les marchands du nord apportent le **sel** de **Teghazza**, indispensable à l’alimentation, le **cuivre**, les tissus et les chevaux. Ils repartent avec l’**or**, l’ivoire, la noix de cola et des captifs.",
+            "Le roi prélève des **taxes** sur chaque charge d’âne ou de dromadaire : selon Al-Bakri, un dinar d’or sur chaque charge de sel à l’entrée et deux à la sortie, et une taxe sur chaque charge de cuivre. Il réserve les **pépites** d’or pur à son trésor, et ne laisse aux marchands que la poudre d’or, pour éviter que l’or perde de sa valeur."
+          ],
+          "methode": {
+            "titre": "Calculer une taxe à partir d’un texte",
+            "etapes": [
+              "Relever le montant de la taxe (par exemple 1 dinar par charge).",
+              "Relever le nombre de charges.",
+              "Multiplier : nombre de charges × montant.",
+              "Écrire la réponse avec l’unité (dinars d’or)."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Le calcul d’une taxe",
+              "enonce": "Une caravane entre à Koumbi Saleh avec 40 charges de sel. Le roi prélève 1 dinar par charge. Combien perçoit-il ?",
+              "etapes": [
+                "On multiplie : $40 \\times 1 = 40$ dinars."
+              ],
+              "conclusion": "Le roi perçoit quarante dinars d’or pour cette seule caravane : on mesure le rôle de l’impôt dans la richesse du Wagadou."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les causes du déclin",
+          "contenu": [
+            "Plusieurs facteurs se combinent. En **1076**, des Almoravides, venus du Sahara, attaquent la capitale ; certains historiens discutent l’ampleur de cette conquête, mais elle désorganise le commerce. La **sécheresse** épuise les pâturages. Des **provinces** tributaires se révoltent, notamment le royaume du **Sosso**, dont le roi **Soumaoro Kanté** s’empare de Koumbi Saleh vers **1203**. Les marchands déplacent leurs routes vers l’est.",
+            "Après la chute du Ghana, ses anciennes provinces forment de petits royaumes. Parmi eux, on trouve le Tekrour, sur le fleuve Sénégal, et le pays mandingue, qui deviendra l’empire du Mali. Le Ghana a donc préparé l’histoire des grands empires suivants."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer le Wagadou",
+      "enonce": "Où se situe l’empire du Ghana ? Quel peuple le fonde ? Quels fleuves le bordent ?",
+      "corrige_etapes": [
+        "Il se situe au sud-est de la Mauritanie et à l’ouest du Mali, vers la frontière nord-est du Sénégal.",
+        "Il est fondé par les Soninkés, appelés aussi Sarakolés.",
+        "Il s’étend entre les fleuves Sénégal et Niger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir Kaya Maghan",
+      "enonce": "Que signifie le titre Kaya Maghan et quels sont les pouvoirs du roi ?",
+      "corrige_etapes": [
+        "Kaya Maghan signifie « maître de l’or ».",
+        "Le roi est chef politique, chef de l’armée, juge suprême et chef de la religion traditionnelle.",
+        "Il est assisté de ministres, dont certains sont musulmans et savent écrire en arabe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une taxe",
+      "enonce": "Une caravane apporte 60 charges de sel à Koumbi Saleh. Le roi prélève 1 dinar par charge. Combien perçoit-il ?",
+      "corrige_etapes": [
+        "On multiplie : $60 \\times 1 = 60$ dinars.",
+        "Si le roi prélevait 2 dinars par charge à la sortie, il percevrait $60 \\times 2 = 120$ dinars.",
+        "Les taxes sur le commerce sont donc la source principale de richesse du roi."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi une capitale double ?",
+      "enonce": "Expliquez pourquoi Koumbi Saleh est formée de deux villes.",
+      "corrige_etapes": [
+        "La ville royale abrite le palais et le bois sacré de la religion traditionnelle.",
+        "La ville marchande accueille les commerçants musulmans avec leurs mosquées et leurs marchés.",
+        "Cette séparation montre que le roi tolère les musulmans, utiles au commerce, tout en gardant ses croyances."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les causes du déclin",
+      "enonce": "Citez trois causes du déclin du Ghana au XIe et au XIIe siècle.",
+      "corrige_etapes": [
+        "L’attaque des Almoravides en 1076 désorganise le commerce.",
+        "La sécheresse et l’épuisement des terres affaiblissent l’agriculture.",
+        "Les provinces se révoltent, notamment le Sosso, qui prend Koumbi Saleh vers 1203, et les marchands déplacent leurs routes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un empire de l’or",
+      "enonce": "Sujet : montrez comment le Ghana devient puissant grâce au commerce, puis pourquoi il décline.",
+      "corrige_etapes": [
+        "Introduction : fondé par les Soninkés, le Wagadou atteint son apogée entre le IXe et le XIe siècle entre le Sénégal et le Niger.",
+        "Première partie : le roi, Kaya Maghan, dirige une armée, des provinces et une capitale double, Koumbi Saleh ; il contrôle les routes de l’or du Bambouk et du sel de Teghazza et taxe chaque charge.",
+        "Deuxième partie : à partir de 1076, les Almoravides, la sécheresse et la révolte des provinces comme le Sosso affaiblissent l’empire.",
+        "Conclusion : le Ghana disparaît, mais ses provinces donnent naissance à d’autres États, comme le Tekrour et le Mali."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le nom soninké du royaume ?",
+      "options": [
+        "Wagadou",
+        "Kirina",
+        "Gao",
+        "Oyo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Arabes l’appellent Ghana, du titre du roi."
+    },
+    {
+      "question": "Quel titre porte le roi ?",
+      "options": [
+        "Kaya Maghan",
+        "Mansa",
+        "Askia",
+        "Mogho Naba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kaya Maghan signifie maître de l’or."
+    },
+    {
+      "question": "Quelle est la capitale ?",
+      "options": [
+        "Koumbi Saleh",
+        "Niani",
+        "Gao",
+        "Tombouctou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Koumbi Saleh est une capitale double."
+    },
+    {
+      "question": "Quel géographe décrit le Ghana en 1068 ?",
+      "options": [
+        "Al-Bakri",
+        "Ibn Battuta",
+        "Al-Khwarizmi",
+        "Al-Idrisi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al-Bakri écrit à Cordoue."
+    },
+    {
+      "question": "D’où vient le sel ?",
+      "options": [
+        "De Teghazza, dans le Sahara",
+        "Du Bambouk",
+        "Du golfe de Guinée",
+        "Du Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Du Sahara."
+    },
+    {
+      "question": "D’où vient l’or ?",
+      "options": [
+        "Du Bambouk et du Bouré",
+        "De Teghazza",
+        "De Bagdad",
+        "De Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les gisements sont au sud."
+    },
+    {
+      "question": "Que fait le roi avec les pépites d’or ?",
+      "options": [
+        "Il les garde pour son trésor",
+        "Il les jette",
+        "Il les donne aux marchands",
+        "Il les fond en sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne laisse aux marchands que la poudre."
+    },
+    {
+      "question": "En quelle année les Almoravides attaquent-ils Koumbi Saleh ?",
+      "options": [
+        "1076",
+        "1235",
+        "1324",
+        "1591"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 1076."
+    },
+    {
+      "question": "Quel royaume prend Koumbi Saleh vers 1203 ?",
+      "options": [
+        "Le Sosso",
+        "Le Mali",
+        "Le Bénin",
+        "Aksoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec Soumaoro Kanté."
+    },
+    {
+      "question": "Comment succède-t-on au roi ?",
+      "options": [
+        "Le neveu, fils de sa sœur",
+        "Le fils aîné",
+        "Un tirage au sort",
+        "Le plus riche marchand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Succession matrilinéaire."
+    },
+    {
+      "question": "Le Ghana actuel est-il l’ancien empire ?",
+      "options": [
+        "Non, il est plus au sud",
+        "Oui, exactement",
+        "Oui, mais en plus petit",
+        "Il n’existe pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il a pris le nom en 1957 par souvenir."
+    }
+  ],
+  "fiche_memo": [
+    "Le Wagadou, fondé par les Soninkés, s’étend entre le Sénégal et le Niger ; apogée du IXe au XIe siècle.",
+    "Le roi, Kaya Maghan (maître de l’or), gouverne depuis Koumbi Saleh, capitale double.",
+    "Le Ghana contrôle l’or du Bambouk et du Bouré et le sel de Teghazza ; il taxe chaque charge.",
+    "Al-Bakri décrit le royaume en 1068.",
+    "1076 : attaque almoravide ; vers 1203 : le Sosso prend Koumbi Saleh.",
+    "Le Ghana actuel (1957) n’est pas l’ancien empire."
+  ],
+  "lexique": [
+    {
+      "terme": "Wagadou",
+      "definition": "Nom soninké de l’empire que les Arabes appellent Ghana."
+    },
+    {
+      "terme": "Kaya Maghan",
+      "definition": "Titre du roi du Ghana, « maître de l’or »."
+    },
+    {
+      "terme": "Soninké",
+      "definition": "Peuple fondateur du Wagadou, appelé aussi Sarakolé."
+    },
+    {
+      "terme": "Tribut",
+      "definition": "Somme versée par un peuple soumis à un roi plus puissant."
+    },
+    {
+      "terme": "Teghazza",
+      "definition": "Mine de sel du Sahara."
+    },
+    {
+      "terme": "Bambouk",
+      "definition": "Région aurifère entre les fleuves Sénégal et Falémé."
+    },
+    {
+      "terme": "Matrilinéaire",
+      "definition": "Descendance et succession par la mère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie Kaya Maghan ?",
+      "back": "Maître de l’or, titre du roi du Ghana."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la capitale du Wagadou ?",
+      "back": "Koumbi Saleh."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1076 ?",
+      "back": "Les Almoravides attaquent Koumbi Saleh."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi le Ghana est-il riche ?",
+      "back": "Il contrôle et taxe le commerce de l’or et du sel."
+    },
+    {
+      "tag": "Piège",
+      "front": "Le Ghana actuel est-il l’ancien empire ?",
+      "back": "Non, il a seulement repris son nom en 1957."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui sont les Soninkés ?",
+      "back": "Le peuple fondateur du Wagadou."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+  "resume_court": "Situer le Wagadou (Ghana) entre le Sénégal et le Niger, comprendre l’organisation de son pouvoir autour du Kaya Maghan et de Koumbi Saleh, expliquer la prospérité tirée de l’or et du sel et les causes de son déclin.",
+  "schemas": [
+    {
+      "id": "5e-hist-06-commerce",
+      "titre": "Le commerce du Wagadou",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le commerce du Wagadou : sel et cuivre venus du nord, or venu du sud, échangés à Koumbi Saleh où le roi prélève des taxes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Koumbi Saleh, carrefour de l’or et du sel</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Nord : Sahara</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sel de Teghazza</text><text x=\"115\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cuivre, tissus,</text><text x=\"115\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chevaux</text><text x=\"115\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">caravanes de dromadaires</text>\n  <rect x=\"265\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Koumbi Saleh</text><text x=\"360\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capitale du Wagadou</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ville royale et</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ville marchande</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taxes sur chaque charge</text>\n  <rect x=\"510\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sud : Bambouk, Bouré</text><text x=\"605\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or en poudre</text><text x=\"605\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et en pépites</text><text x=\"605\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noix de cola, ivoire</text><text x=\"605\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve Sénégal</text>\n  <line x1=\"210\" y1=\"105\" x2=\"248\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,97 262,105 248,113\" fill=\"#0F172A\"/><line x1=\"455\" y1=\"105\" x2=\"493\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,97 507,105 493,113\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi le Wagadou est riche</text>\n  <rect x=\"20\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le roi contrôle</text><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les échanges et</text><text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taxe chaque charge</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’or, de sel, de cuivre</text>\n  <rect x=\"252\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le roi garde</text><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les pépites d’or</text><text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les marchands ne</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gardent que la poudre</text>\n  <rect x=\"485\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une armée forte</text><text x=\"592\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protège les pistes et</text><text x=\"592\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les provinces</text><text x=\"592\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tributaires</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Du nord arrivent le sel, le cuivre, les tissus et les chevaux par caravanes."
+        },
+        {
+          "num": 2,
+          "label": "Du sud arrivent l’or, l’ivoire et la noix de cola."
+        },
+        {
+          "num": 3,
+          "label": "Au centre, Koumbi Saleh : le roi taxe chaque charge et garde les pépites d’or."
+        }
+      ]
+    }
+  ]
+}

@@ -102653,6 +102653,5853 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-hist-01-monde-fin-vie-siecle",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Introduction : le monde à la fin du VIe siècle",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer les grandes puissances autour de la Méditerranée et du Proche-Orient vers la fin du VIe siècle.",
+      "Expliquer l’affaiblissement mutuel des empires byzantin et perse.",
+      "Situer l’Afrique et la péninsule Arabique dans les échanges de l’époque.",
+      "Lire une frise et une carte pour comparer plusieurs mondes à la même date."
+    ],
+    "prerequis": [
+      "Les empires de l’Antiquité : Rome et la Perse.",
+      "Lire une frise chronologique.",
+      "Notions de commerce, de caravane et de route commerciale."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle ville est la capitale de l’Empire byzantin ?",
+        "options": [
+          "Constantinople",
+          "Bagdad",
+          "Dakar",
+          "Tombouctou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Constantinople, l’actuelle Istanbul, est la capitale de l’Empire romain d’Orient."
+      },
+      {
+        "question": "Que signifie « VIe siècle » ?",
+        "options": [
+          "Les années 501 à 600",
+          "Les années 601 à 700",
+          "Les années 401 à 500",
+          "Les années 1 à 100"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le VIe siècle va de l’an 501 à l’an 600."
+      },
+      {
+        "question": "Quel animal permet de traverser les déserts en caravane ?",
+        "options": [
+          "Le dromadaire",
+          "Le cheval de course",
+          "Le bœuf de labour",
+          "Le chat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dromadaire résiste à la soif et transporte de lourdes charges."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Deux empires rivaux en Orient",
+        "introduction": [
+          "Pour comprendre la naissance de l’islam, il faut d’abord regarder le monde tel qu’il est vers l’an 600. À cette date, deux grands empires se partagent le Proche-Orient. Ils se connaissent depuis des siècles, se font la guerre et se disputent les routes du commerce."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’Empire byzantin",
+            "contenu": [
+              "L’**Empire byzantin**, appelé aussi Empire romain d’Orient, est le prolongement de Rome après la chute de l’Occident en **476**. Sa capitale, **Constantinople**, est bâtie sur le détroit du Bosphore, entre l’Europe et l’Asie. L’empereur **Justinien** (527-565) y fait construire la basilique **Sainte-Sophie** et fait rédiger un grand recueil de lois. L’empire est **chrétien** et sa langue officielle est le grec.",
+              "Sa richesse vient de l’agriculture, de l’artisanat et surtout du commerce : Constantinople est un grand port où arrivent la soie, les épices et le blé d’Égypte. Mais l’empire est très étendu. Il doit défendre de longues frontières contre les Perses à l’est et contre des peuples venus du nord, ce qui coûte cher en soldats et en impôts."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’Empire perse sassanide",
+            "contenu": [
+              "À l’est, l’**Empire perse** est gouverné par la dynastie des **Sassanides**. Sa capitale, **Ctésiphon**, se trouve en Mésopotamie, près de l’actuelle Bagdad. Le roi des rois, comme **Khosro Ier** (531-579), contrôle l’Iran, la Mésopotamie et une partie de l’Asie centrale. La religion d’État est le **mazdéisme**, fondé sur le culte du feu, mais on y trouve aussi des chrétiens, des juifs et des bouddhistes.",
+              "Les Perses tiennent les routes qui mènent vers l’Inde et la Chine, donc le commerce de la soie. Cette position fait leur force, mais aussi leur rivalité avec Byzance, qui veut elle aussi contrôler ces routes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « byzantin » et « romain ». L’Empire byzantin est bien l’héritier de Rome, mais il garde le grec comme langue et se tourne vers l’Orient. De même, ne dites pas que la Perse est « arabe » : les Perses parlent persan, les Arabes vivent dans la péninsule Arabique.",
+            "tableau": {
+              "titre": "Byzance et la Perse vers 600",
+              "headers": [
+                "Critère",
+                "Empire byzantin",
+                "Empire perse"
+              ],
+              "rows": [
+                [
+                  "Capitale",
+                  "Constantinople",
+                  "Ctésiphon"
+                ],
+                [
+                  "Religion dominante",
+                  "Christianisme",
+                  "Mazdéisme"
+                ],
+                [
+                  "Langue officielle",
+                  "Grec",
+                  "Persan moyen"
+                ],
+                [
+                  "Dirigeant célèbre",
+                  "Justinien (527-565)",
+                  "Khosro Ier (531-579)"
+                ],
+                [
+                  "Ressource clé",
+                  "Port, blé, artisanat",
+                  "Routes de la soie"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Des guerres qui épuisent les deux camps",
+            "contenu": [
+              "Pendant des décennies, Byzantins et Perses se battent pour la Syrie, la Mésopotamie et l’Arménie. Au début du VIIe siècle, la guerre reprend avec une violence rare : les Perses prennent Jérusalem en **614** et l’Égypte quelques années plus tard, puis l’empereur **Héraclius** contre-attaque et l’emporte vers 628. À la fin, les deux empires sont ruinés.",
+              "Ces guerres ont trois conséquences. Les campagnes sont ravagées et les paysans croulent sous les impôts. Les armées sont fatiguées et les populations soumises, comme les Syriens ou les Égyptiens, se sentent mal défendues. Enfin, les routes qui traversent leurs territoires deviennent dangereuses. Le commerce cherche alors d’autres chemins, et l’un d’eux passe par l’Arabie."
+            ],
+            "methode": {
+              "titre": "Lire une frise pour comparer deux empires",
+              "etapes": [
+                "Repérer l’unité de la frise (années, siècles).",
+                "Placer les règnes de Justinien et de Khosro Ier sur la même échelle.",
+                "Relever les événements communs : guerres de 540, 572 et 602-628.",
+                "Conclure : les deux empires sont contemporains et rivaux."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-01-monde"
+        ]
+      },
+      {
+        "titre": "L’Europe et l’Afrique vers 600",
+        "introduction": [
+          "Loin de ces deux géants, d’autres mondes vivent leurs propres transformations. L’Europe de l’Ouest est morcelée ; l’Afrique, elle, abrite des royaumes puissants, du Nil à l’Atlantique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une Europe occidentale morcelée",
+            "contenu": [
+              "Depuis la chute de Rome en 476, l’Europe occidentale est partagée entre des royaumes fondés par des peuples germaniques. Les **Francs** de Clovis et de ses successeurs dominent la Gaule ; les **Wisigoths** tiennent l’Espagne autour de Tolède ; les **Lombards** s’installent en Italie du Nord à partir de 568. Il n’existe plus de pouvoir central comparable à celui de Rome.",
+              "Dans ces royaumes, les villes se vident, le commerce recule et l’écriture se conserve surtout dans les monastères. L’Europe occidentale est alors **moins riche et moins peuplée** que l’Orient byzantin ou perse, et ne joue pas un rôle de premier plan dans les échanges mondiaux."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Aksoum et le Wagadou, deux puissances africaines",
+            "contenu": [
+              "En Afrique de l’Est, le royaume d’**Aksoum**, dans l’actuelle Éthiopie, est devenu chrétien au IVe siècle. Son port d’**Adoulis**, sur la mer Rouge, exporte l’ivoire, l’or et l’encens vers Byzance et l’Inde. Aksoum frappe sa propre monnaie, ce qui en fait l’un des États les plus prestigieux du monde de l’époque.",
+              "En Afrique de l’Ouest, le **Wagadou**, que les auteurs arabes appelleront plus tard « Ghana », se structure chez les **Soninkés**, entre le fleuve **Sénégal** et le Niger. Il contrôle l’**or** du Bambouk et du Bouré, que l’on échange contre le **sel** venu du Sahara. Le fleuve Sénégal, qui borde aujourd’hui la frontière entre le Sénégal et la Mauritanie, est une des voies d’accès à ces richesses. Dans la même région, les habitants de la Sénégambie élèvent depuis des siècles les cercles de pierres des **mégalithes de Sine-Saloum**, preuve d’une société organisée bien avant l’islam."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "L’Arabie, carrefour entre les empires",
+        "introduction": [
+          "Entre Byzance et la Perse, la péninsule Arabique n’appartient à aucun des deux empires. Peu fertile, elle tire sa richesse de sa position : c’est un passage obligé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Une terre de tribus et de caravanes",
+            "contenu": [
+              "L’Arabie est en grande partie un **désert** et une steppe. Les **Bédouins**, éleveurs nomades de chameaux et de moutons, vivent en **tribus** qui se déplacent selon les pâturages. Le lien le plus fort est celui du clan : on est protégé par sa tribu, et l’honneur de chacun engage tous les autres.",
+              "Quelques oasis et villes abritent des **sédentaires** : dans le sud, le Yémen est riche en encens et en myrrhe ; à l’ouest, le long de la mer Rouge, les villes de **La Mecque** et de **Yathrib** (la future Médine) vivent du commerce. Les caravanes y apportent l’encens du Yémen, les épices de l’Inde et les tissus de Syrie, avant de repartir vers la Méditerranée."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourquoi l’Arabie gagne en importance",
+            "contenu": [
+              "Parce que les guerres rendent dangereuses les routes de l’Iran et de la Mésopotamie, une partie du commerce passe par la mer Rouge et par les pistes de l’ouest de l’Arabie. **La Mecque**, qui abrite la **Kaaba**, sanctuaire visité par les tribus, devient à la fois un centre religieux et un marché. Les marchands de la tribu de **Qoraych** organisent chaque année deux grandes caravanes : l’une vers le Yémen en hiver, l’autre vers la Syrie en été.",
+              "L’Arabie du VIe siècle n’est donc pas un monde fermé. Elle commerce avec Byzance, la Perse, l’Éthiopie et l’Inde, et connaît des juifs, des chrétiens et des polythéistes. C’est dans ce cadre, mêlant commerce, tribus et croyances variées, que naîtra l’islam au début du VIIe siècle."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mesurer la durée d’un règne",
+                "enonce": "Justinien règne de 527 à 565. Combien d’années dure son règne ?",
+                "etapes": [
+                  "On soustrait les dates : $565 - 527 = 38$."
+                ],
+                "conclusion": "Justinien règne trente-huit ans, ce qui explique l’ampleur de ses constructions et de ses lois."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer capitale et empire",
+        "enonce": "Associez chaque capitale à son empire : Constantinople, Ctésiphon.",
+        "corrige_etapes": [
+          "Constantinople est la capitale de l’Empire byzantin, chrétien et de langue grecque.",
+          "Ctésiphon est la capitale de l’Empire perse sassanide, en Mésopotamie.",
+          "Ces deux villes sont à quelques semaines de marche l’une de l’autre, ce qui explique leur rivalité constante."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Khosro Ier règne de 531 à 579. Combien d’années dure son règne ?",
+        "corrige_etapes": [
+          "On soustrait : $579 - 531 = 48$ ans.",
+          "Son règne est plus long que celui de Justinien, qui dure trente-huit ans.",
+          "Les deux souverains sont contemporains pendant presque trente-cinq ans, de 531 à 565."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Définir un mot",
+        "enonce": "Définissez « caravane » et dites pourquoi elle est essentielle en Arabie.",
+        "corrige_etapes": [
+          "Une caravane est un groupe de marchands et d’animaux, surtout des dromadaires, qui voyagent ensemble pour commercer.",
+          "En Arabie, elle permet de traverser les déserts et de relier le Yémen à la Syrie.",
+          "Sans caravanes, La Mecque ne serait pas devenue une ville commerçante riche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi les empires s’affaiblissent",
+        "enonce": "Expliquez en quelques lignes pourquoi les guerres entre Byzance et la Perse les affaiblissent.",
+        "corrige_etapes": [
+          "Les guerres coûtent très cher en soldats, en armes et en impôts.",
+          "Les campagnes sont ravagées, les paysans appauvris et les populations soumises mécontentes.",
+          "Épuisés, les deux empires ne peuvent plus défendre efficacement leurs frontières, ce qui prépare l’arrivée d’une nouvelle puissance venue d’Arabie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le Wagadou et la vallée du Sénégal",
+        "enonce": "Pourquoi le fleuve Sénégal est-il important pour le Wagadou ?",
+        "corrige_etapes": [
+          "Le fleuve Sénégal est une voie de communication qui relie l’intérieur du Sahel à l’Atlantique.",
+          "Près de ses sources se trouvent les gisements d’or du Bambouk, une richesse que le Wagadou contrôle.",
+          "Les habitants échangent cet or contre le sel du Sahara, ce qui fait la prospérité du royaume."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un monde divisé en 600",
+        "enonce": "Sujet : décrivez les principales puissances du monde vers l’an 600 et montrez pourquoi l’Arabie gagne en importance.",
+        "corrige_etapes": [
+          "Introduction : vers 600, plusieurs mondes coexistent en Europe, en Orient, en Afrique et en Arabie.",
+          "Première partie : en Orient, l’Empire byzantin chrétien (Constantinople) et l’Empire perse mazdéen (Ctésiphon) se font la guerre ; l’Europe occidentale est morcelée en royaumes germaniques ; l’Afrique compte Aksoum et le Wagadou.",
+          "Deuxième partie : les guerres rendent dangereuses les routes d’Iran, donc les caravanes passent par l’Arabie, où La Mecque s’enrichit grâce à la Kaaba et au commerce de la tribu de Qoraych.",
+          "Conclusion : l’Arabie, placée entre deux empires épuisés, devient un carrefour où va naître une nouvelle religion."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la capitale de l’Empire byzantin ?",
+        "options": [
+          "Constantinople",
+          "Ctésiphon",
+          "Rome",
+          "Gao"
+        ],
+        "correctIndex": 0,
+        "explanation": "Constantinople, sur le Bosphore."
+      },
+      {
+        "question": "Quelle dynastie gouverne la Perse vers 600 ?",
+        "options": [
+          "Les Sassanides",
+          "Les Omeyyades",
+          "Les Abbassides",
+          "Les Mérovingiens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Sassanides, avec Ctésiphon pour capitale."
+      },
+      {
+        "question": "Quel empereur byzantin fait bâtir Sainte-Sophie ?",
+        "options": [
+          "Justinien",
+          "Héraclius",
+          "Clovis",
+          "Soundjata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Justinien, qui règne de 527 à 565."
+      },
+      {
+        "question": "En quelle année l’Empire romain d’Occident disparaît-il ?",
+        "options": [
+          "476",
+          "622",
+          "1076",
+          "1591"
+        ],
+        "correctIndex": 0,
+        "explanation": "476 marque la fin de l’Empire romain d’Occident."
+      },
+      {
+        "question": "Quel peuple fonde le Wagadou ?",
+        "options": [
+          "Les Soninkés",
+          "Les Francs",
+          "Les Perses",
+          "Les Mossis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Soninkés, entre le Sénégal et le Niger."
+      },
+      {
+        "question": "Quel royaume chrétien rayonne en Éthiopie vers 600 ?",
+        "options": [
+          "Aksoum",
+          "Le Ghana",
+          "Le Mali",
+          "Le Bénin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aksoum, avec son port d’Adoulis."
+      },
+      {
+        "question": "Comment s’appellent les éleveurs nomades d’Arabie ?",
+        "options": [
+          "Les Bédouins",
+          "Les Lombards",
+          "Les Wisigoths",
+          "Les Sassanides"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Bédouins vivent en tribus."
+      },
+      {
+        "question": "Quelle ville arabe abrite la Kaaba ?",
+        "options": [
+          "La Mecque",
+          "Bagdad",
+          "Damas",
+          "Le Caire"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Mecque, ville de la tribu de Qoraych."
+      },
+      {
+        "question": "Quelle tribu dirige le commerce de La Mecque ?",
+        "options": [
+          "Qoraych",
+          "Sanhadja",
+          "Soninké",
+          "Lombarde"
+        ],
+        "correctIndex": 0,
+        "explanation": "La tribu de Qoraych organise les caravanes."
+      },
+      {
+        "question": "Pourquoi les caravanes passent-elles davantage par l’Arabie ?",
+        "options": [
+          "Les routes d’Iran sont dangereuses à cause des guerres",
+          "Le désert a disparu",
+          "L’Arabie est devenue un empire",
+          "Les navires n’existent plus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les guerres byzantino-perses rendent les routes du nord incertaines."
+      },
+      {
+        "question": "Dans quelle région africaine se trouve le Bambouk, riche en or ?",
+        "options": [
+          "Près du haut fleuve Sénégal",
+          "En Éthiopie",
+          "Au Maroc",
+          "En Égypte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Bambouk fournit l’or au Wagadou."
+      }
+    ],
+    "fiche_memo": [
+      "Vers 600, deux empires dominent l’Orient : Byzance (Constantinople, chrétien) et la Perse sassanide (Ctésiphon, mazdéenne).",
+      "Leurs guerres incessantes les épuisent, surtout entre 602 et 628.",
+      "L’Europe occidentale est morcelée en royaumes germaniques : Francs, Wisigoths, Lombards.",
+      "En Afrique, Aksoum (est) et le Wagadou (ouest) sont de grandes puissances.",
+      "L’Arabie, entre les deux empires, vit de tribus et de caravanes ; La Mecque est son centre commercial et religieux.",
+      "476 : fin de l’Empire romain d’Occident ; Justinien règne de 527 à 565."
+    ],
+    "lexique": [
+      {
+        "terme": "Empire byzantin",
+        "definition": "Empire romain d’Orient, chrétien, de langue grecque, de capitale Constantinople."
+      },
+      {
+        "terme": "Sassanides",
+        "definition": "Dynastie qui gouverne la Perse de 224 à 651."
+      },
+      {
+        "terme": "Bédouin",
+        "definition": "Éleveur nomade du désert d’Arabie, organisé en tribus."
+      },
+      {
+        "terme": "Caravane",
+        "definition": "Groupe de marchands et d’animaux qui voyagent ensemble sur une longue distance."
+      },
+      {
+        "terme": "Kaaba",
+        "definition": "Sanctuaire cubique de La Mecque, visité par les tribus avant l’islam."
+      },
+      {
+        "terme": "Wagadou",
+        "definition": "Nom soninké du royaume que les Arabes appellent Ghana."
+      },
+      {
+        "terme": "Mazdéisme",
+        "definition": "Religion de l’Iran ancien, fondée sur le culte du feu."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’Empire byzantin ?",
+        "back": "L’Empire romain d’Orient, chrétien, de capitale Constantinople."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la capitale des Sassanides ?",
+        "back": "Ctésiphon, en Mésopotamie."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 476 ?",
+        "back": "Chute de l’Empire romain d’Occident."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi les empires s’affaiblissent-ils ?",
+        "back": "Leurs guerres incessantes ruinent les armées et les campagnes."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle ville arabe abrite la Kaaba ?",
+        "back": "La Mecque."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui sont les Bédouins ?",
+        "back": "Des éleveurs nomades d’Arabie organisés en tribus."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : La civilisation musulmane",
+    "resume_court": "Situer les grandes puissances vers l’an 600 : deux empires rivaux en Orient, une Europe morcelée, des royaumes africains puissants et une Arabie caravanière, pour comprendre dans quel monde naît l’islam.",
+    "schemas": [
+      {
+        "id": "5e-hist-01-monde",
+        "titre": "Le monde vers l’an 600",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique du monde vers 600 : empire byzantin et empire perse face à face, Arabie entre les deux, Europe morcelée au nord-ouest, Aksoum et Ghana en Afrique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le monde vers l’an 600 : qui domine quoi ?</text>\n  <rect x=\"20\" y=\"40\" width=\"170\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"105\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Europe morcelée</text><text x=\"105\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Francs, Wisigoths,</text><text x=\"105\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Lombards</text><text x=\"105\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pas d’empire unique</text>\n  <rect x=\"215\" y=\"40\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"290\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire byzantin</text><text x=\"290\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Constantinople</text><text x=\"290\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chrétien</text><text x=\"290\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sainte-Sophie</text>\n  <rect x=\"390\" y=\"40\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"465\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire perse</text><text x=\"465\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ctésiphon</text><text x=\"465\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sassanides</text><text x=\"465\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">religion mazdéenne</text>\n  <rect x=\"565\" y=\"40\" width=\"135\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"632\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arabie</text><text x=\"632\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La Mecque</text><text x=\"632\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Yathrib</text><text x=\"632\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tribus, caravanes</text>\n  <text x=\"365\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Guerres byzantino-perses : les deux géants s’épuisent</text>\n  <rect x=\"20\" y=\"190\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Afrique du Nord-Est : Aksoum</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">royaume chrétien, port d’Adoulis</text><text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">commerce de la mer Rouge</text><text x=\"185\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ivoire, encens, or</text>\n  <rect x=\"370\" y=\"190\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Afrique de l’Ouest : Wagadou (Ghana)</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peuple soninké, or du Bambouk</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et du Bouré, sel du Sahara</text><text x=\"535\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve Sénégal</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Aucun de ces mondes ne vit isolé : tous sont reliés par le commerce</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "En haut : quatre mondes voisins, l’Europe morcelée, Byzance, la Perse et l’Arabie."
+          },
+          {
+            "num": 2,
+            "label": "Au milieu : la guerre entre Byzance et la Perse épuise les deux empires."
+          },
+          {
+            "num": 3,
+            "label": "En bas : deux royaumes africains puissants, Aksoum à l’est et le Wagadou à l’ouest."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-02-naissance-islam",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Naissance de l’islam : Arabie préislamique, Mohamed, le Coran",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire la société et les croyances de l’Arabie avant l’islam.",
+      "Rappeler les grandes étapes de la vie de Mohamed (PSL), dont l’Hégire en 622.",
+      "Présenter le Coran et les cinq piliers de l’islam.",
+      "Expliquer le point de départ du calendrier musulman."
+    ],
+    "prerequis": [
+      "La situation de l’Arabie vers 600.",
+      "Lire une frise chronologique.",
+      "Notions de tribu, de caravane et de polythéisme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle ville naît le Prophète Mohamed (PSL) ?",
+        "options": [
+          "La Mecque",
+          "Bagdad",
+          "Damas",
+          "Le Caire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il naît à La Mecque vers 570, dans la tribu de Qoraych."
+      },
+      {
+        "question": "Que signifie le mot « polythéisme » ?",
+        "options": [
+          "Croire en plusieurs dieux",
+          "Croire en un seul Dieu",
+          "Ne croire en rien",
+          "Adorer les ancêtres seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le polythéisme est la croyance en plusieurs divinités."
+      },
+      {
+        "question": "Quel est le livre sacré des musulmans ?",
+        "options": [
+          "Le Coran",
+          "La Torah",
+          "L’Évangile",
+          "Le Rig-Véda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Coran est la parole révélée à Mohamed (PSL)."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’Arabie avant l’islam",
+        "introduction": [
+          "Avant l’an 610, la péninsule Arabique ne forme pas un État. C’est un monde de tribus, de marchands et de croyances variées. On appelle parfois cette période la « Jahiliyya », le temps de l’ignorance, parce que les musulmans considèrent qu’elle précède la révélation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une société de tribus",
+            "contenu": [
+              "Les Arabes sont organisés en **tribus** composées de plusieurs clans. Le chef, le **cheikh**, est choisi pour son âge, son courage et sa générosité, et il décide avec le conseil des anciens. La solidarité de la tribu est absolue : si un membre est attaqué, tous doivent le venger, ce qui provoque de longues guerres de vengeance.",
+              "Dans les villes comme **La Mecque** et **Yathrib**, les marchands de la tribu de **Qoraych** s’enrichissent grâce aux caravanes, mais l’écart grandit entre riches et pauvres. Les orphelins, les veuves, les esclaves et les étrangers sont peu protégés."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des croyances variées",
+            "contenu": [
+              "La majorité des Arabes sont **polythéistes** : ils vénèrent de nombreuses divinités représentées par des idoles, dont beaucoup sont rassemblées autour de la **Kaaba** à La Mecque. Chaque année, des pèlerins viennent de loin, ce qui fait aussi la prospérité de la ville. Quelques personnes, appelées **hanifs**, cherchent un Dieu unique sans appartenir à une religion précise.",
+              "On trouve aussi des **communautés juives**, notamment à Yathrib, et des **communautés chrétiennes**, par exemple à Najran, dans le sud de la péninsule. Les Arabes connaissent donc l’idée d’un Dieu unique avant l’islam, mais sans qu’elle domine la société."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que les Arabes « ne croyaient en rien » avant l’islam. Ils avaient des croyances, des rites et même un grand pèlerinage. Ne confondez pas non plus « Arabe » et « musulman » : un Arabe peut être chrétien, et un musulman peut être sénégalais, indonésien ou turc.",
+            "tableau": {
+              "titre": "Les croyances en Arabie vers 600",
+              "headers": [
+                "Groupe",
+                "Croyance",
+                "Lieu connu"
+              ],
+              "rows": [
+                [
+                  "Majorité des tribus",
+                  "Polythéisme, idoles",
+                  "La Mecque, autour de la Kaaba"
+                ],
+                [
+                  "Communautés juives",
+                  "Un Dieu unique, la Torah",
+                  "Yathrib (Médine)"
+                ],
+                [
+                  "Communautés chrétiennes",
+                  "Un Dieu unique, l’Évangile",
+                  "Najran, Yémen"
+                ],
+                [
+                  "Hanifs",
+                  "Recherche d’un Dieu unique",
+                  "Dispersés"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le Prophète Mohamed (PSL) et l’Hégire",
+        "introduction": [
+          "La vie du Prophète est connue grâce au Coran et aux récits transmis par ses compagnons. Sa vie se divise en deux grandes périodes : La Mecque, puis Médine."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La période mecquoise (570 – 622)",
+            "contenu": [
+              "**Mohamed** (PSL) naît à La Mecque vers **570**, dans le clan des Banou Hachim de la tribu de **Qoraych**. Orphelin très jeune, il est élevé par son grand-père puis par son oncle Abou Talib. Devenu caravanier, il est connu pour son honnêteté et surnommé « **Al-Amin** » (le digne de confiance). Il épouse **Khadija**, une riche commerçante, qui sera la première à croire en lui.",
+              "Vers **610**, alors qu’il se retire dans la grotte de **Hira**, près de La Mecque, il reçoit les premières **révélations** par l’ange Jibril. Il commence à prêcher la foi en un **Dieu unique**, Allah, la justice, la charité et l’égalité des croyants. Les notables mecquois, dont les revenus dépendent du pèlerinage aux idoles, s’opposent à lui, persécutent ses disciples et organisent leur boycott."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’Hégire et la période médinoise (622 – 632)",
+            "contenu": [
+              "En **622**, menacé de mort, le Prophète quitte La Mecque avec ses compagnons pour **Yathrib**, qui sera appelée **Médine**, « la ville du Prophète ». Ce départ s’appelle l’**Hégire** (hijra, « émigration »). Il est si important qu’il devient l’**année 1 du calendrier musulman**. Ce calendrier est **lunaire** : l’année compte douze mois de 29 ou 30 jours, soit environ 354 jours, donc un peu moins que l’année solaire.",
+              "À Médine, Mohamed (PSL) devient chef de la communauté (l’**oumma**). Il établit un pacte qui garantit la paix entre musulmans, juifs et tribus alliées. Les musulmans doivent se défendre contre La Mecque : bataille de **Badr** (624), puis d’**Ouhoud** (625). En **630**, il revient à La Mecque à la tête d’une grande armée, mais sans combat. Il pardonne à ses anciens ennemis, fait détruire les idoles de la Kaaba et unifie l’Arabie autour de l’islam. Il meurt à Médine en **632**, après avoir accompli un dernier pèlerinage."
+            ],
+            "methode": {
+              "titre": "Convertir une date de l’Hégire en date grégorienne",
+              "etapes": [
+                "Noter l’année de l’Hégire (par exemple 10 H).",
+                "Ajouter 621 : 10 + 621 = 631, approximativement.",
+                "Corriger légèrement, car l’année lunaire est plus courte : l’écart augmente d’un an tous les 33 ans environ.",
+                "Vérifier avec un tableau de correspondance pour une date précise."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Durée entre l’Hégire et la mort du Prophète",
+                "enonce": "Combien d’années séparent l’Hégire (622) de la mort du Prophète (632) ?",
+                "etapes": [
+                  "On soustrait : $632 - 622 = 10$."
+                ],
+                "conclusion": "Dix années se sont écoulées à Médine : c’est la période où se forme la première communauté musulmane."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-02-frise"
+        ]
+      },
+      {
+        "titre": "Le Coran et les cinq piliers de l’islam",
+        "introduction": [
+          "L’islam repose sur un livre, le Coran, et sur des pratiques communes à tous les musulmans. Ces règles forment le lien entre des peuples aussi différents que les Arabes, les Perses, les Berbères et, plus tard, les Wolofs ou les Toucouleurs du Sénégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le Coran et la Sunna",
+            "contenu": [
+              "Le **Coran** est le livre sacré des musulmans. Ils croient qu’il est la parole de Dieu, révélée à Mohamed (PSL) sur environ vingt-trois ans. Il compte **114 sourates** (chapitres), divisées en versets, et il est écrit en **arabe**. Après la mort du Prophète, ses compagnons le mémorisent et le mettent par écrit ; sous le calife **Othman**, vers 650, une version officielle est établie et copiée.",
+              "À côté du Coran, la **Sunna** rassemble les paroles et les actes du Prophète tels que les ont rapportés ses compagnons. Ces récits, appelés **hadiths**, servent d’exemple et expliquent comment appliquer les règles du Coran. L’ensemble forme la base de la loi musulmane, la **charia**."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les cinq piliers",
+            "contenu": [
+              "Tout musulman respecte cinq devoirs : la **Chahada**, profession de foi, qui affirme qu’il n’y a de dieu que Dieu et que Mohamed est son envoyé ; la **Salat**, les cinq prières quotidiennes, dirigées vers La Mecque ; la **Zakat**, aumône légale prélevée sur les richesses pour aider les pauvres ; le **Sawm**, jeûne du mois de **Ramadan** du lever au coucher du soleil ; et le **Hadj**, pèlerinage à La Mecque, au moins une fois dans sa vie pour qui en a les moyens.",
+              "Au Sénégal, ces piliers rythment la vie : l’appel à la prière retentit chaque jour à Dakar, la fin du Ramadan est fêtée à la **Korité**, et la **Tabaski**, fête du sacrifice, qui suit le pèlerinage, réunit les familles autour du mouton. La Grande Mosquée de Dakar et le Magal de Touba montrent comment l’islam s’enracine dans la culture sénégalaise."
+            ],
+            "tableau": {
+              "titre": "Les cinq piliers de l’islam",
+              "headers": [
+                "Pilier",
+                "Nom arabe",
+                "Principe"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Chahada",
+                  "Profession de foi en un Dieu unique"
+                ],
+                [
+                  "2",
+                  "Salat",
+                  "Cinq prières par jour"
+                ],
+                [
+                  "3",
+                  "Zakat",
+                  "Aumône légale aux pauvres"
+                ],
+                [
+                  "4",
+                  "Sawm",
+                  "Jeûne du mois de Ramadan"
+                ],
+                [
+                  "5",
+                  "Hadj",
+                  "Pèlerinage à La Mecque"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir l’Hégire",
+        "enonce": "Que signifie l’Hégire et pourquoi cette date est-elle si importante ?",
+        "corrige_etapes": [
+          "L’Hégire est l’émigration du Prophète et de ses compagnons de La Mecque vers Yathrib, en 622.",
+          "Elle est importante car elle marque le début de la première communauté musulmane organisée à Médine.",
+          "Elle sert aussi de point de départ au calendrier musulman : l’an 1."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer les cinq piliers",
+        "enonce": "Citez les cinq piliers de l’islam avec leur nom arabe.",
+        "corrige_etapes": [
+          "Chahada : la profession de foi.",
+          "Salat : les cinq prières quotidiennes ; Zakat : l’aumône légale.",
+          "Sawm : le jeûne du Ramadan ; Hadj : le pèlerinage à La Mecque pour qui en a les moyens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Le Prophète reçoit la première révélation vers 610 et émigre en 622. Combien d’années dure la période de La Mecque après la révélation ?",
+        "corrige_etapes": [
+          "On soustrait : $622 - 610 = 12$ ans.",
+          "Pendant ces douze années, il prêche malgré l’opposition des notables.",
+          "Cette période s’achève avec l’Hégire, qui ouvre la période de Médine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi les notables s’opposent-ils ?",
+        "enonce": "Expliquez pourquoi les notables de La Mecque s’opposent à la prédication de Mohamed (PSL).",
+        "corrige_etapes": [
+          "Il prêche un Dieu unique, ce qui condamne les idoles de la Kaaba.",
+          "Or les marchands de Qoraych tirent leurs revenus du pèlerinage autour de ces idoles.",
+          "Il défend aussi l’égalité des croyants et l’aide aux pauvres, ce qui menace les privilèges des riches."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "L’islam au Sénégal aujourd’hui",
+        "enonce": "Donnez trois exemples de pratiques musulmanes visibles dans la vie quotidienne au Sénégal.",
+        "corrige_etapes": [
+          "La Korité marque la fin du jeûne du Ramadan et réunit les familles.",
+          "La Tabaski, fête du sacrifice, est liée au pèlerinage à La Mecque.",
+          "Le Magal de Touba et la prière publique dans les mosquées, comme à Dakar, montrent la place de l’islam dans la culture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La naissance de l’islam",
+        "enonce": "Sujet : présentez la naissance de l’islam en montrant le rôle de Mohamed (PSL) et du Coran.",
+        "corrige_etapes": [
+          "Introduction : au début du VIIe siècle, l’Arabie est un monde de tribus polythéistes, avec des communautés juives et chrétiennes.",
+          "Première partie : Mohamed (PSL), né à La Mecque vers 570, reçoit vers 610 les premières révélations et prêche un Dieu unique ; persécuté, il émigre à Médine en 622, c’est l’Hégire.",
+          "Deuxième partie : à Médine il organise l’oumma, revient à La Mecque en 630 sans combat ; le Coran, en 114 sourates, et les cinq piliers unissent les croyants.",
+          "Conclusion : en dix ans, une nouvelle religion unifie l’Arabie et prépare l’expansion hors de la péninsule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année a lieu l’Hégire ?",
+        "options": [
+          "622",
+          "570",
+          "632",
+          "750"
+        ],
+        "correctIndex": 0,
+        "explanation": "622 : départ de La Mecque pour Yathrib."
+      },
+      {
+        "question": "Quel est le premier mot-clé de la prédication de Mohamed (PSL) ?",
+        "options": [
+          "Un Dieu unique",
+          "Plusieurs dieux",
+          "Le feu sacré",
+          "Les ancêtres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il prêche le monothéisme."
+      },
+      {
+        "question": "Comment s’appelle la ville de Yathrib après l’Hégire ?",
+        "options": [
+          "Médine",
+          "Bagdad",
+          "Damas",
+          "Kairouan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Médine, « la ville du Prophète »."
+      },
+      {
+        "question": "Combien de sourates compte le Coran ?",
+        "options": [
+          "114",
+          "5",
+          "30",
+          "1000"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Coran compte 114 sourates."
+      },
+      {
+        "question": "Quel pilier désigne l’aumône légale ?",
+        "options": [
+          "La Zakat",
+          "La Salat",
+          "Le Sawm",
+          "Le Hadj"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Zakat est prélevée pour aider les pauvres."
+      },
+      {
+        "question": "Combien de prières par jour fait-on ?",
+        "options": [
+          "Cinq",
+          "Deux",
+          "Sept",
+          "Dix"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cinq prières quotidiennes."
+      },
+      {
+        "question": "Quelle est la première épouse du Prophète ?",
+        "options": [
+          "Khadija",
+          "Aïcha",
+          "Fatima",
+          "Hafsa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Khadija, riche commerçante de La Mecque."
+      },
+      {
+        "question": "Quel calendrier commence en 622 ?",
+        "options": [
+          "Le calendrier musulman",
+          "Le calendrier grégorien",
+          "Le calendrier chinois",
+          "Le calendrier romain"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Hégire est l’an 1."
+      },
+      {
+        "question": "Que désigne la Sunna ?",
+        "options": [
+          "Les paroles et actes du Prophète",
+          "Le sanctuaire de la Kaaba",
+          "Le mois de jeûne",
+          "Un chapitre du Coran"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Sunna rassemble les hadiths."
+      },
+      {
+        "question": "En quelle année le Prophète meurt-il ?",
+        "options": [
+          "632",
+          "622",
+          "661",
+          "750"
+        ],
+        "correctIndex": 0,
+        "explanation": "632, à Médine."
+      },
+      {
+        "question": "Quelle fête sénégalaise suit le Ramadan ?",
+        "options": [
+          "La Korité",
+          "La Tabaski",
+          "Le Magal",
+          "Le Gamou"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Korité marque la fin du jeûne."
+      }
+    ],
+    "fiche_memo": [
+      "Avant l’islam, l’Arabie est un monde de tribus, majoritairement polythéiste, avec des juifs et des chrétiens.",
+      "Mohamed (PSL) naît vers 570 à La Mecque, reçoit la révélation vers 610.",
+      "622 : l’Hégire, départ vers Yathrib, devenue Médine ; an 1 du calendrier musulman.",
+      "630 : retour pacifique à La Mecque ; 632 : mort du Prophète.",
+      "Le Coran a 114 sourates ; la Sunna rassemble les paroles et actes du Prophète.",
+      "Cinq piliers : Chahada, Salat, Zakat, Sawm, Hadj."
+    ],
+    "lexique": [
+      {
+        "terme": "Hégire",
+        "definition": "Émigration du Prophète de La Mecque à Médine en 622, début du calendrier musulman."
+      },
+      {
+        "terme": "Coran",
+        "definition": "Livre sacré de l’islam, en 114 sourates."
+      },
+      {
+        "terme": "Sunna",
+        "definition": "Paroles et actes du Prophète rapportés par ses compagnons."
+      },
+      {
+        "terme": "Oumma",
+        "definition": "Communauté des croyants musulmans."
+      },
+      {
+        "terme": "Chahada",
+        "definition": "Profession de foi, premier pilier de l’islam."
+      },
+      {
+        "terme": "Hadj",
+        "definition": "Pèlerinage à La Mecque, cinquième pilier."
+      },
+      {
+        "terme": "Polythéisme",
+        "definition": "Croyance en plusieurs divinités."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 622 ?",
+        "back": "L’Hégire : le Prophète part à Yathrib, devenue Médine."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le Coran ?",
+        "back": "Le livre sacré de l’islam, en 114 sourates."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où naît le Prophète ?",
+        "back": "À La Mecque, vers 570."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont les cinq piliers ?",
+        "back": "Les cinq devoirs du musulman : Chahada, Salat, Zakat, Sawm, Hadj."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 630 ?",
+        "back": "Retour pacifique du Prophète à La Mecque."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la Sunna ?",
+        "back": "Les paroles et les actes du Prophète."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : La civilisation musulmane",
+    "resume_court": "Décrire la société arabe avant l’islam, suivre la vie du Prophète Mohamed (PSL) de La Mecque à Médine, comprendre l’Hégire et présenter le Coran et les cinq piliers de l’islam.",
+    "schemas": [
+      {
+        "id": "5e-hist-02-frise",
+        "titre": "La vie du Prophète en cinq dates",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la vie du Prophète Mohamed : naissance vers 570, première révélation vers 610, Hégire en 622, retour pacifique à La Mecque en 630, mort en 632\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La vie du Prophète en cinq dates</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"210\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"360\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"510\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"650\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"70\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">570</text><text x=\"210\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">610</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#E85D3F\">622</text><text x=\"510\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">630</text><text x=\"650\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">632</text>\n  <rect x=\"15\" y=\"145\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Naissance</text><text x=\"70\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à La Mecque</text><text x=\"70\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tribu Qoraych</text>\n  <rect x=\"150\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Révélation</text><text x=\"210\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grotte de Hira</text><text x=\"210\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">début du Coran</text>\n  <rect x=\"300\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hégire</text><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">départ pour</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yathrib (Médine)</text>\n  <rect x=\"450\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Retour</text><text x=\"510\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pacifique à</text><text x=\"510\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">La Mecque</text>\n  <rect x=\"595\" y=\"145\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"650\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mort</text><text x=\"650\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Médine</text><text x=\"650\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après 10 ans</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">L’Hégire (622) ouvre le calendrier musulman : année 1</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Entre 610 et 622 : douze ans de prédication à La Mecque</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "570 : naissance à La Mecque dans la tribu de Qoraych."
+          },
+          {
+            "num": 2,
+            "label": "610 : première révélation dans la grotte de Hira."
+          },
+          {
+            "num": 3,
+            "label": "622 : Hégire à Yathrib, devenue Médine ; année 1 du calendrier musulman."
+          },
+          {
+            "num": 4,
+            "label": "630 : retour pacifique à La Mecque ; 632 : mort du Prophète à Médine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-03-expansion-musulmane",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 3,
+    "titre_chapitre": "L’expansion musulmane : étapes, organisation, structures sociopolitiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Retracer les grandes étapes de l’expansion musulmane aux VIIe et VIIIe siècles.",
+      "Distinguer les trois périodes politiques : califes bien guidés, Omeyyades (Damas), Abbassides (Bagdad).",
+      "Expliquer l’organisation administrative et sociale de l’empire musulman.",
+      "Montrer pourquoi la conquête a été rapide."
+    ],
+    "prerequis": [
+      "La vie du Prophète et l’Hégire (622).",
+      "Les deux empires rivaux vers 600.",
+      "Lire une carte historique et une frise."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui sont les premiers successeurs du Prophète ?",
+        "options": [
+          "Les califes",
+          "Les empereurs byzantins",
+          "Les rois mossis",
+          "Les pharaons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Calife signifie « successeur » du Prophète."
+      },
+      {
+        "question": "Quelle est la capitale des Abbassides ?",
+        "options": [
+          "Bagdad",
+          "Damas",
+          "Médine",
+          "Cordoue"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bagdad est fondée en 762."
+      },
+      {
+        "question": "En quelle année la conquête de l’Espagne commence-t-elle ?",
+        "options": [
+          "711",
+          "622",
+          "1076",
+          "1591"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tariq ibn Ziyad franchit le détroit en 711."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les étapes de la conquête (632 – 750)",
+        "introduction": [
+          "À la mort du Prophète en 632, la communauté musulmane contrôle l’Arabie. En moins d’un siècle, elle fonde un empire qui s’étend de l’Atlantique à l’Indus. Cette rapidité surprend les contemporains et reste l’un des grands faits de l’histoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les califes bien guidés (632 – 661)",
+            "contenu": [
+              "Après 632, la communauté choisit un **calife** (khalifa, « successeur ») pour la diriger. Les quatre premiers sont **Abou Bakr**, **Omar**, **Othman** et **Ali**, appelés les « bien guidés » (rachidoun). Ils gouvernent depuis **Médine**. Sous Abou Bakr, les tribus arabes révoltées sont ramenées dans l’oumma.",
+              "Sous **Omar** (634-644), l’expansion est foudroyante. Les armées musulmanes battent les Byzantins à **Yarmouk** (636) et conquièrent la **Syrie**, la **Palestine** et l’**Égypte** (642). Elles détruisent l’armée perse à **Qadisiyya** (636) et à **Nehavend** (642), et l’Empire sassanide disparaît en **651**. Le dernier des quatre califes, Ali, est assassiné en 661 après des guerres civiles qui divisent les musulmans."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les Omeyyades (661 – 750)",
+            "contenu": [
+              "En 661, **Mouawiya** fonde la dynastie des **Omeyyades** et installe la capitale à **Damas**, en Syrie. Le pouvoir devient **héréditaire** : le fils succède au père. L’armée progresse à l’ouest, à travers toute l’Afrique du Nord, le **Maghreb** : Kairouan, en Tunisie, est fondée en 670 comme base militaire.",
+              "En **711**, le général berbère **Tariq ibn Ziyad** franchit le détroit qui prendra son nom (Gibraltar) et conquiert l’Espagne wisigothique, qui devient **Al-Andalus**. En **732**, l’armée musulmane est arrêtée par les Francs de Charles Martel près de **Poitiers**. À l’est, les armées atteignent le Sind, dans l’actuel Pakistan. À son maximum, l’empire est l’un des plus vastes jamais vus."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Pourquoi la conquête est-elle si rapide ?",
+            "contenu": [
+              "Plusieurs causes se combinent. Les empires byzantin et perse, **épuisés par leurs guerres**, ne résistent pas. Les populations soumises, lourdement taxées, accueillent parfois les nouveaux venus avec soulagement. Les armées arabes sont **mobiles**, rapides, motivées par la foi et par le partage du butin. Enfin, les musulmans respectent en général les habitants qui acceptent de payer l’impôt.",
+              "La conquête n’est donc pas seulement militaire : les villes se rendent souvent par traité, et la conversion à l’islam se fait lentement, sur plusieurs générations."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que tous les habitants ont été forcés de se convertir. Les juifs et les chrétiens ont gardé leur religion et ont payé un impôt. La conversion s’est faite progressivement, parfois pour des raisons sociales ou fiscales. Retenez aussi que « arabe » et « musulman » ne sont pas synonymes : Tariq ibn Ziyad est un Berbère."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-03-periodes"
+        ]
+      },
+      {
+        "titre": "Des Omeyyades aux Abbassides",
+        "introduction": [
+          "En 750, un changement de dynastie déplace le centre de gravité de l’empire de la Méditerranée vers la Mésopotamie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La révolution abbasside",
+            "contenu": [
+              "Les Omeyyades sont critiqués : on leur reproche de favoriser les Arabes au détriment des convertis, notamment les Perses, et de vivre dans le luxe. En **750**, la dynastie des **Abbassides**, descendants de l’oncle du Prophète, **Abbas**, renverse les Omeyyades. Un prince omeyyade, Abd ar-Rahman, s’enfuit en Espagne et fonde à Cordoue un émirat indépendant.",
+              "Le calife **Al-Mansour** fonde en **762** une nouvelle capitale, **Bagdad**, sur le Tigre, au cœur de la Mésopotamie. Située sur de grandes routes commerciales, la ville devient en quelques décennies l’une des plus grandes du monde. Le règne de **Haroun al-Rachid** (786-809) marque l’apogée."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un empire gouverné par le calife",
+            "contenu": [
+              "Le **calife** est à la fois le chef politique, militaire et religieux de la communauté. Il est assisté du **vizir**, sorte de premier ministre, et de **diwans**, ministères chargés des finances, de l’armée et de la poste. Les provinces sont dirigées par des **gouverneurs** (émirs ou walis) nommés par le calife, qui lèvent l’impôt et font régner l’ordre. Des **cadis**, juges, appliquent la loi religieuse.",
+              "Une **poste** rapide, où des courriers à cheval et à dromadaire relaient les messages, relie la capitale aux provinces. Cette administration solide permet de tenir un territoire immense."
+            ],
+            "tableau": {
+              "titre": "Les trois périodes de l’empire",
+              "headers": [
+                "Période",
+                "Dates",
+                "Capitale",
+                "Caractère du pouvoir"
+              ],
+              "rows": [
+                [
+                  "Califes bien guidés",
+                  "632 - 661",
+                  "Médine",
+                  "Calife choisi par la communauté"
+                ],
+                [
+                  "Omeyyades",
+                  "661 - 750",
+                  "Damas",
+                  "Pouvoir héréditaire, empire arabe"
+                ],
+                [
+                  "Abbassides",
+                  "dès 750",
+                  "Bagdad",
+                  "Empire ouvert aux Perses et aux convertis"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La société de l’empire musulman",
+        "introduction": [
+          "L’empire rassemble des peuples très divers. Comment vivent-ils ensemble ? La réponse tient à la langue, à l’impôt et au statut de chacun."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Une langue commune et des statuts",
+            "contenu": [
+              "L’**arabe**, langue du Coran, devient peu à peu la langue de l’administration, de la science et du commerce, de l’Espagne à la Perse. Cela facilite les échanges entre régions éloignées.",
+              "Les habitants se répartissent en plusieurs groupes. Les **musulmans**, Arabes ou convertis, paient l’aumône légale. Les **juifs et chrétiens**, appelés « gens du Livre » (ahl al-kitab), gardent leur religion, leurs juges et leurs églises ou synagogues, et paient un impôt de protection, la **djizya**. Les **esclaves**, souvent des captifs de guerre, travaillent dans les maisons, les champs ou l’armée, mais peuvent être affranchis."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les effets de l’expansion sur l’Afrique de l’Ouest",
+            "contenu": [
+              "Après la conquête du Maghreb, des marchands musulmans, berbères et arabes, traversent le Sahara et entrent en contact avec le Wagadou. L’islam gagne d’abord les marchands, puis certaines cours royales. Dans la vallée du fleuve Sénégal, le royaume du **Tekrour** est l’un des premiers États de la région à se rallier à l’islam, au XIe siècle. Ce mouvement lent explique pourquoi l’islam est aujourd’hui la religion de la grande majorité des Sénégalais.",
+              "Le calendrier, l’écriture arabe et le droit musulman circulent avec les caravanes. L’expansion n’a donc pas touché l’Afrique par la conquête armée, mais par le commerce et la prédication."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Durée de la dynastie omeyyade",
+                "enonce": "Les Omeyyades règnent de 661 à 750. Combien d’années dure la dynastie ?",
+                "etapes": [
+                  "On soustrait : $750 - 661 = 89$."
+                ],
+                "conclusion": "La dynastie omeyyade dure près de quatre-vingt-dix ans, soit presque un siècle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Citer les quatre premiers califes",
+        "enonce": "Citez les quatre califes bien guidés et la ville d’où ils gouvernent.",
+        "corrige_etapes": [
+          "Les quatre califes sont Abou Bakr, Omar, Othman et Ali.",
+          "Ils gouvernent depuis Médine, ville où s’est installé le Prophète en 622.",
+          "On les appelle « bien guidés » (rachidoun) parce qu’ils sont choisis dans la communauté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "La dynastie abbasside commence en 750 et Bagdad est fondée en 762. Combien d’années les séparent ?",
+        "corrige_etapes": [
+          "On soustrait : $762 - 750 = 12$ ans.",
+          "Pendant ces douze années, le pouvoir abbasside s’installe et choisit un site central.",
+          "Le choix de Bagdad, sur le Tigre, reflète l’importance de la Mésopotamie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Définir djizya",
+        "enonce": "Qu’est-ce que la djizya et qui la paie ?",
+        "corrige_etapes": [
+          "C’est l’impôt payé par les juifs et les chrétiens soumis à l’autorité musulmane.",
+          "En échange, ils conservent leur religion et leurs juges, et sont protégés.",
+          "Les musulmans paient d’autres taxes, comme l’aumône légale appelée zakat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la rapidité",
+        "enonce": "Citez trois raisons de la rapidité de la conquête musulmane.",
+        "corrige_etapes": [
+          "Les empires byzantin et perse sont épuisés par leurs guerres.",
+          "Les populations soumises, lourdement taxées, résistent peu.",
+          "Les armées arabes sont mobiles et motivées, et les villes se rendent souvent par traité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Du Maghreb à l’Afrique de l’Ouest",
+        "enonce": "Comment l’islam atteint-il l’Afrique de l’Ouest et le Sénégal ?",
+        "corrige_etapes": [
+          "Après la conquête du Maghreb, des marchands musulmans traversent le Sahara avec les caravanes.",
+          "L’islam se diffuse d’abord parmi les marchands, puis dans certaines cours, comme celle du Tekrour au XIe siècle.",
+          "Cette diffusion est lente et pacifique, par le commerce et la prédication."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un empire en un siècle",
+        "enonce": "Sujet : présentez les étapes de l’expansion musulmane de 632 à 750 et expliquez comment l’empire est organisé.",
+        "corrige_etapes": [
+          "Introduction : en moins d’un siècle, les musulmans fondent un empire de l’Atlantique à l’Indus.",
+          "Première partie : les califes bien guidés conquièrent la Syrie, l’Égypte et la Perse ; les Omeyyades, depuis Damas, soumettent le Maghreb, l’Espagne (711) et sont arrêtés à Poitiers (732).",
+          "Deuxième partie : en 750 les Abbassides fondent Bagdad ; le calife gouverne avec un vizir, des gouverneurs et des cadis ; l’arabe unifie l’empire et les juifs et chrétiens paient la djizya.",
+          "Conclusion : cet empire diversifié ouvre la voie à une brillante civilisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel calife conduit la conquête de la Syrie et de l’Égypte ?",
+        "options": [
+          "Omar",
+          "Mouawiya",
+          "Al-Mansour",
+          "Haroun al-Rachid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Omar, calife de 634 à 644."
+      },
+      {
+        "question": "Quelle capitale choisissent les Omeyyades ?",
+        "options": [
+          "Damas",
+          "Médine",
+          "Bagdad",
+          "Cordoue"
+        ],
+        "correctIndex": 0,
+        "explanation": "Damas, en Syrie."
+      },
+      {
+        "question": "Qui franchit le détroit de Gibraltar en 711 ?",
+        "options": [
+          "Tariq ibn Ziyad",
+          "Charles Martel",
+          "Soundjata",
+          "Justinien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tariq ibn Ziyad, général berbère."
+      },
+      {
+        "question": "Où l’avancée en Europe est-elle arrêtée en 732 ?",
+        "options": [
+          "Près de Poitiers",
+          "À Constantinople",
+          "À Tondibi",
+          "À Kirina"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par les Francs de Charles Martel."
+      },
+      {
+        "question": "En quelle année Bagdad est-elle fondée ?",
+        "options": [
+          "762",
+          "622",
+          "711",
+          "1076"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par le calife Al-Mansour."
+      },
+      {
+        "question": "Que signifie « calife » ?",
+        "options": [
+          "Successeur",
+          "Juge",
+          "Marchand",
+          "Soldat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Khalifa signifie successeur du Prophète."
+      },
+      {
+        "question": "Quel impôt paient les juifs et chrétiens ?",
+        "options": [
+          "La djizya",
+          "La zakat",
+          "Le dinar",
+          "Le butin"
+        ],
+        "correctIndex": 0,
+        "explanation": "La djizya est un impôt de protection."
+      },
+      {
+        "question": "Quel rôle joue le vizir ?",
+        "options": [
+          "Premier ministre du calife",
+          "Juge de village",
+          "Chef de caravane",
+          "Gardien de la Kaaba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il assiste le calife."
+      },
+      {
+        "question": "Quelle langue devient celle de l’administration ?",
+        "options": [
+          "L’arabe",
+          "Le latin",
+          "Le grec",
+          "Le persan seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’arabe, langue du Coran."
+      },
+      {
+        "question": "Quelle ville tunisienne est fondée en 670 ?",
+        "options": [
+          "Kairouan",
+          "Tombouctou",
+          "Gao",
+          "Rufisque"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kairouan, base militaire du Maghreb."
+      },
+      {
+        "question": "Quel royaume de la vallée du Sénégal adopte l’islam tôt ?",
+        "options": [
+          "Le Tekrour",
+          "Le Mali",
+          "Le Bénin",
+          "Aksoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Tekrour, au XIe siècle."
+      }
+    ],
+    "fiche_memo": [
+      "632 : mort du Prophète ; quatre califes bien guidés gouvernent depuis Médine jusqu’en 661.",
+      "661-750 : les Omeyyades règnent depuis Damas ; 711 : conquête de l’Espagne ; 732 : Poitiers.",
+      "750 : les Abbassides prennent le pouvoir ; 762 : fondation de Bagdad.",
+      "Le calife est chef politique et religieux ; il est aidé d’un vizir et de gouverneurs.",
+      "L’arabe unifie l’empire ; juifs et chrétiens paient la djizya.",
+      "Au Sénégal, le Tekrour adopte l’islam au XIe siècle par le commerce et la prédication."
+    ],
+    "lexique": [
+      {
+        "terme": "Calife",
+        "definition": "Successeur du Prophète, chef de la communauté et de l’empire."
+      },
+      {
+        "terme": "Omeyyades",
+        "definition": "Dynastie de califes installée à Damas de 661 à 750."
+      },
+      {
+        "terme": "Abbassides",
+        "definition": "Dynastie de califes installée à Bagdad à partir de 750."
+      },
+      {
+        "terme": "Vizir",
+        "definition": "Premier ministre du calife."
+      },
+      {
+        "terme": "Djizya",
+        "definition": "Impôt payé par les juifs et chrétiens protégés."
+      },
+      {
+        "terme": "Al-Andalus",
+        "definition": "Nom arabe de l’Espagne musulmane."
+      },
+      {
+        "terme": "Maghreb",
+        "definition": "Afrique du Nord-Ouest : Maroc, Algérie, Tunisie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 711 ?",
+        "back": "Les musulmans commencent la conquête de l’Espagne."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un calife ?",
+        "back": "Le successeur du Prophète, chef de la communauté."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 750 ?",
+        "back": "Les Abbassides renversent les Omeyyades."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la capitale des Omeyyades ?",
+        "back": "Damas."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 762 ?",
+        "back": "Fondation de Bagdad par Al-Mansour."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui est le vizir ?",
+        "back": "Le premier ministre du calife."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : La civilisation musulmane",
+    "resume_court": "Retracer en un siècle la conquête de l’Arabie à l’Espagne, distinguer les trois périodes politiques (califes bien guidés, Omeyyades, Abbassides) et comprendre comment l’empire est gouverné et comment vivent ses populations.",
+    "schemas": [
+      {
+        "id": "5e-hist-03-periodes",
+        "titre": "Les trois périodes de l’empire musulman",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois périodes de l’empire musulman : califes bien guidés (632-661) depuis Médine, Omeyyades (661-750) depuis Damas, Abbassides (750 et après) depuis Bagdad\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois pouvoirs, trois capitales</text>\n  <rect x=\"20\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Califes bien guidés</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">632 - 661</text><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Médine</text><text x=\"125\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Abou Bakr, Omar,</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Othman, Ali</text><text x=\"125\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arabie, Syrie, Égypte, Perse</text>\n  <line x1=\"230\" y1=\"107\" x2=\"241\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,99 255,107 241,115\" fill=\"#0F172A\"/>\n  <rect x=\"255\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Omeyyades</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">661 - 750</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Damas</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pouvoir héréditaire</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maghreb, Al-Andalus (711)</text><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Poitiers arrête (732)</text>\n  <line x1=\"465\" y1=\"107\" x2=\"476\" y2=\"107\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,99 490,107 476,115\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Abbassides</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">dès 750</text><text x=\"595\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Bagdad (762)</text><text x=\"595\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Vizir et gouverneurs</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Âge d’or culturel</text><text x=\"595\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Centre : Mésopotamie</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"85\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les grands repères de la conquête</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">636 : Yarmouk (Syrie) | 642 : Égypte | 651 : fin de l’empire perse</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">711 : Tariq franchit le détroit, début de la conquête d’Al-Andalus</text><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">732 : Poitiers, arrêt de l’avancée vers le nord</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les califes bien guidés gouvernent depuis Médine et conquièrent la Syrie, l’Égypte et la Perse."
+          },
+          {
+            "num": 2,
+            "label": "Les Omeyyades règnent depuis Damas et atteignent l’Espagne et le Sind."
+          },
+          {
+            "num": 3,
+            "label": "Les Abbassides fondent Bagdad en 762 et ouvrent l’empire aux Perses."
+          },
+          {
+            "num": 4,
+            "label": "En bas : les dates clés de la conquête, de 636 à 732."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-04-civilisation-musulmane",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Vie politico-religieuse, économique et culturelle",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Montrer le dynamisme commercial et agricole du monde musulman médiéval.",
+      "Identifier les grandes contributions scientifiques et culturelles (chiffres, algèbre, médecine, philosophie).",
+      "Décrire les éléments caractéristiques de l’art et de la mosquée.",
+      "Relier ces apports à notre vie d’aujourd’hui."
+    ],
+    "prerequis": [
+      "L’expansion musulmane et les trois périodes de l’empire.",
+      "Notions de commerce et de monnaie.",
+      "Lire un plan simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle monnaie d’or circule dans l’empire musulman ?",
+        "options": [
+          "Le dinar",
+          "Le franc",
+          "L’euro",
+          "Le cauri seul"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dinar d’or et le dirham d’argent."
+      },
+      {
+        "question": "Que sont les « chiffres arabes » ?",
+        "options": [
+          "Les chiffres 0 à 9 que nous utilisons",
+          "Des lettres arabes",
+          "Des notes de musique",
+          "Des signes de la Kaaba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont les chiffres 0 à 9, venus de l’Inde et diffusés par les savants arabes."
+      },
+      {
+        "question": "Que fait-on dans une mosquée ?",
+        "options": [
+          "On prie et on étudie",
+          "On vend du poisson",
+          "On garde des armes",
+          "On joue au football"
+        ],
+        "correctIndex": 0,
+        "explanation": "La mosquée est un lieu de prière et d’enseignement."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une économie prospère",
+        "introduction": [
+          "Entre le VIIIe et le XIe siècle, l’empire musulman est l’espace économique le plus riche du monde connu. Son unité politique, sa langue et sa monnaie permettent aux marchands et aux produits de circuler d’un bout à l’autre du territoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des échanges entre trois continents",
+            "contenu": [
+              "L’empire se trouve au croisement de l’Europe, de l’Asie et de l’Afrique. Les marchands arabes, persans et berbères relient la **Chine**, l’**Inde**, l’**Afrique** et la **Méditerranée** par des routes maritimes et terrestres. Les bateaux utilisent la **voile latine** et la **boussole** ; les caravanes de dromadaires franchissent le Sahara pour atteindre le Soudan.",
+              "Cette activité repose sur deux monnaies : le **dinar** d’or et le **dirham** d’argent, acceptés partout. On utilise aussi la **lettre de change**, document qui évite de transporter de l’argent et limite le risque de vol. Des banquiers, des auberges (les **caravansérails**) et des marchés (**souks**) animent les villes. Les produits échangés sont les épices, les tissus, le papier, la soie, l’or, l’ivoire et le sel."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des villes, des métiers, une agriculture irriguée",
+            "contenu": [
+              "Les grandes villes, **Bagdad**, **Le Caire**, **Kairouan**, **Cordoue**, comptent des centaines de milliers d’habitants. On y trouve des quartiers d’artisans : tisserands, potiers, forgerons, papetiers, parfumeurs. Le **papier**, appris des Chinois après la bataille de Talas en 751, remplace le parchemin et facilite la copie des livres.",
+              "Dans les campagnes, les agriculteurs développent l’**irrigation** avec des norias (roues à eau), des canaux et des puits. Ils introduisent ou répandent en Méditerranée la canne à sucre, le riz, le coton, l’oranger, le citronnier et l’aubergine. Cette agriculture nourrit les villes et enrichit les États."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que la civilisation musulmane est « arabe » seulement. Elle est le produit de la rencontre de nombreux peuples : Arabes, Perses, Berbères, Turcs, Africains et Indiens. Pour un exercice sur l’économie, citez toujours un produit, une monnaie et une ville pour justifier votre réponse.",
+            "tableau": {
+              "titre": "Quelques apports économiques du monde musulman",
+              "headers": [
+                "Domaine",
+                "Apport",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Monnaie",
+                  "Dinar d’or, dirham d’argent",
+                  "Échanges facilités sur tout l’empire"
+                ],
+                [
+                  "Finance",
+                  "Lettre de change",
+                  "Moins de risque de vol"
+                ],
+                [
+                  "Artisanat",
+                  "Papier, céramique, tissus",
+                  "Diffusion des livres et des produits"
+                ],
+                [
+                  "Agriculture",
+                  "Irrigation, cultures nouvelles",
+                  "Villes mieux nourries"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’âge d’or scientifique et intellectuel",
+        "introduction": [
+          "À Bagdad, au Caire, à Cordoue, les califes et les princes protègent les savants et payent des copistes. Cet effort permet de conserver les savoirs anciens et d’en créer de nouveaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Traduire, comprendre, inventer",
+            "contenu": [
+              "À Bagdad, le calife **Al-Mamoun** (813-833) développe la **Maison de la Sagesse**, bibliothèque et centre de traduction. Des savants y traduisent en arabe les œuvres des **Grecs** (Aristote, Euclide, Galien), des **Perses** et des **Indiens**. Ces textes sont ensuite étudiés, corrigés et complétés. Grâce à ce travail, de nombreux ouvrages grecs ne sont pas perdus et passeront plus tard en Europe, par l’Espagne et la Sicile.",
+              "Les sciences ne sont pas séparées de la foi : on étudie les mathématiques pour calculer l’héritage ou la direction de La Mecque, l’astronomie pour fixer les heures de prière et le calendrier, la médecine pour soigner les croyants."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des savants célèbres",
+            "contenu": [
+              "**Al-Khwarizmi** (vers 780-850) écrit un traité sur la résolution des équations et fonde l’**algèbre** (de « al-jabr »). Son nom a aussi donné le mot « **algorithme** ». Il diffuse les **chiffres indo-arabes**, dont le **zéro**, qui facilitent les calculs : ce sont les chiffres que l’on utilise aujourd’hui dans toutes les écoles du Sénégal.",
+              "**Ibn Sina** (Avicenne, 980-1037) rédige le **Canon de la médecine**, manuel étudié en Europe pendant des siècles. **Al-Hazen** (vers 965-1040) étudie la lumière et l’optique. **Al-Idrisi** (1100-1165) dessine pour le roi de Sicile une grande carte du monde et décrit l’Afrique de l’Ouest. **Ibn Rouchd** (Averroès, 1126-1198) commente Aristote à Cordoue. **Ibn Khaldoun** (1332-1406) invente une réflexion sur l’histoire et la société."
+            ],
+            "methode": {
+              "titre": "Présenter un savant en quatre lignes",
+              "etapes": [
+                "Donner son nom, son siècle et sa ville.",
+                "Citer sa discipline (mathématiques, médecine, géographie).",
+                "Nommer son œuvre principale.",
+                "Dire en quoi elle sert encore aujourd’hui."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Art et architecture : la mosquée",
+        "introduction": [
+          "L’art musulman exprime la foi par des formes, des couleurs et des écritures plutôt que par des images de Dieu. La mosquée en est l’édifice le plus important."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les parties d’une mosquée",
+            "contenu": [
+              "La **mosquée** est le lieu où l’on prie, mais aussi où l’on enseigne, où l’on règle des litiges et où l’on accueille les voyageurs. Elle comprend une **cour** (sahn) avec une **fontaine** pour les ablutions, une vaste **salle de prière** aux colonnes nombreuses, un **mihrab**, niche qui indique la direction de **La Mecque** (la qibla), un **minbar**, escalier de bois d’où l’imam prononce le sermon du vendredi, et un **minaret**, tour d’où le muezzin lance l’appel à la prière.",
+              "Les mosquées du monde diffèrent par leurs matériaux et leurs formes : la Grande Mosquée de **Kairouan** (Tunisie), la Mosquée de **Cordoue** (Espagne) avec sa forêt de colonnes, la mosquée d’**Al-Azhar** au Caire, qui abrite une grande université. En Afrique de l’Ouest, la mosquée de **Djenné** est construite en briques de terre crue, et au Sénégal les grandes mosquées de **Touba** et de **Dakar** montrent la vitalité de cet art."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un décor sans images de Dieu",
+            "contenu": [
+              "L’islam interdit de représenter Dieu et, dans les lieux de culte, le décor évite les figures humaines. Les artistes développent donc la **calligraphie**, qui transforme les versets du Coran en œuvres d’art, les **motifs géométriques** (étoiles, polygones) et les **arabesques**, entrelacs de plantes stylisées. Ces décors couvrent les murs, les plafonds et les livres.",
+              "L’art ne se limite pas à la religion : les palais, comme l’Alhambra de Grenade, les jardins, les bains publics, les tapis et les céramiques portent la même élégance. L’art musulman est donc à la fois sacré et quotidien."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une durée dans l’histoire des sciences",
+                "enonce": "Al-Khwarizmi meurt vers 850 et Ibn Sina naît en 980. Combien d’années séparent ces deux dates ?",
+                "etapes": [
+                  "On soustrait : $980 - 850 = 130$."
+                ],
+                "conclusion": "Cent trente ans séparent la mort d’Al-Khwarizmi de la naissance d’Ibn Sina : le savoir se transmet de génération en génération."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-04-mosquee"
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Nommer les parties d’une mosquée",
+        "enonce": "Donnez le nom et le rôle du mihrab, du minbar et du minaret.",
+        "corrige_etapes": [
+          "Le mihrab est une niche qui indique la direction de La Mecque.",
+          "Le minbar est l’escalier ou la chaire d’où l’imam prononce le sermon.",
+          "Le minaret est la tour d’où le muezzin lance l’appel à la prière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer savant et discipline",
+        "enonce": "Associez Al-Khwarizmi, Ibn Sina et Al-Idrisi à leur discipline.",
+        "corrige_etapes": [
+          "Al-Khwarizmi est mathématicien : il fonde l’algèbre et diffuse les chiffres indo-arabes.",
+          "Ibn Sina est médecin et auteur du Canon de la médecine.",
+          "Al-Idrisi est géographe : il dessine une grande carte du monde pour le roi de Sicile."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Le calife Al-Mamoun règne de 813 à 833. Combien d’années dure son règne ?",
+        "corrige_etapes": [
+          "On soustrait : $833 - 813 = 20$ ans.",
+          "Pendant ces vingt années, il développe la Maison de la Sagesse à Bagdad.",
+          "Son règne est donc un moment important de l’âge d’or scientifique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi le commerce prospère",
+        "enonce": "Expliquez en quelques lignes pourquoi le commerce est si actif dans l’empire musulman.",
+        "corrige_etapes": [
+          "L’empire est unifié par la langue arabe et par une monnaie commune, le dinar et le dirham.",
+          "Il relie trois continents par des routes maritimes et caravanières.",
+          "Des outils comme la lettre de change et les caravansérails facilitent les échanges."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Nos chiffres",
+        "enonce": "Pourquoi dit-on que les chiffres que nous utilisons à l’école ont une origine arabe et indienne ?",
+        "corrige_etapes": [
+          "Les chiffres de 0 à 9 viennent de l’Inde, où le zéro est inventé.",
+          "Al-Khwarizmi les diffuse dans le monde musulman, d’où le nom de chiffres indo-arabes.",
+          "Ils passent ensuite en Europe puis en Afrique, et facilitent tous les calculs, de l’école au marché de Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une civilisation brillante",
+        "enonce": "Sujet : montrez que le monde musulman médiéval est un foyer de commerce, de science et d’art.",
+        "corrige_etapes": [
+          "Introduction : entre le VIIIe et le XIe siècle, l’empire musulman est l’espace le plus dynamique du monde connu.",
+          "Première partie : le commerce relie la Chine, l’Inde, l’Afrique et la Méditerranée grâce au dinar, au dirham et à la lettre de change ; l’agriculture irriguée nourrit les villes.",
+          "Deuxième partie : à Bagdad, la Maison de la Sagesse traduit les savoirs ; Al-Khwarizmi, Ibn Sina et Al-Idrisi marquent les mathématiques, la médecine et la géographie.",
+          "Troisième partie : la mosquée, avec son mihrab, son minbar et son minaret, et l’art de la calligraphie et des arabesques expriment la foi.",
+          "Conclusion : cette civilisation a transmis ses savoirs à l’Europe et à l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle monnaie d’argent circule dans l’empire ?",
+        "options": [
+          "Le dirham",
+          "Le dinar",
+          "Le franc",
+          "Le cauri"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dinar est en or, le dirham en argent."
+      },
+      {
+        "question": "Qui fonde l’algèbre ?",
+        "options": [
+          "Al-Khwarizmi",
+          "Ibn Sina",
+          "Al-Idrisi",
+          "Ibn Khaldoun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Son traité donne le mot algèbre."
+      },
+      {
+        "question": "Quel savant écrit le Canon de la médecine ?",
+        "options": [
+          "Ibn Sina",
+          "Al-Hazen",
+          "Al-Khwarizmi",
+          "Averroès"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ibn Sina, ou Avicenne."
+      },
+      {
+        "question": "Quel calife développe la Maison de la Sagesse ?",
+        "options": [
+          "Al-Mamoun",
+          "Omar",
+          "Mouawiya",
+          "Othman"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al-Mamoun, de 813 à 833."
+      },
+      {
+        "question": "Que désigne le mihrab ?",
+        "options": [
+          "La niche qui indique La Mecque",
+          "La tour de l’appel",
+          "La fontaine",
+          "La chaire du sermon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il indique la qibla."
+      },
+      {
+        "question": "Quelle est la fonction du minaret ?",
+        "options": [
+          "Lancer l’appel à la prière",
+          "Stocker l’eau",
+          "Garder les livres",
+          "Abriter les marchands"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le muezzin y lance l’appel."
+      },
+      {
+        "question": "Quelle matière remplace le parchemin dans les livres ?",
+        "options": [
+          "Le papier",
+          "Le verre",
+          "Le bois",
+          "Le fer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Appris des Chinois après Talas en 751."
+      },
+      {
+        "question": "Quel décor est typique de l’art musulman ?",
+        "options": [
+          "Calligraphie et arabesques",
+          "Statues de Dieu",
+          "Peintures de rois",
+          "Masques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le décor évite les figures sacrées."
+      },
+      {
+        "question": "Quel document évite de transporter l’argent ?",
+        "options": [
+          "La lettre de change",
+          "Le minbar",
+          "La caravane",
+          "Le papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle limite les risques de vol."
+      },
+      {
+        "question": "Quel savant dessine la carte pour le roi de Sicile ?",
+        "options": [
+          "Al-Idrisi",
+          "Ibn Sina",
+          "Averroès",
+          "Haroun al-Rachid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al-Idrisi, géographe du XIIe siècle."
+      },
+      {
+        "question": "Quel monument sénégalais illustre l’art de la mosquée ?",
+        "options": [
+          "La Grande Mosquée de Touba",
+          "Le phare des Mamelles",
+          "Le Monument de la Renaissance africaine",
+          "Le stade Léopold Sédar Senghor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Touba abrite l’une des plus grandes mosquées d’Afrique de l’Ouest."
+      }
+    ],
+    "fiche_memo": [
+      "Le dinar d’or et le dirham d’argent facilitent le commerce entre trois continents.",
+      "Les villes (Bagdad, Le Caire, Kairouan, Cordoue) sont de grands foyers d’artisanat ; le papier se diffuse après 751.",
+      "La Maison de la Sagesse de Bagdad traduit les savoirs grecs, perses et indiens.",
+      "Al-Khwarizmi fonde l’algèbre ; Ibn Sina écrit le Canon de la médecine ; Al-Idrisi dessine une carte du monde.",
+      "La mosquée comprend une cour, une fontaine, une salle de prière, un mihrab, un minbar et un minaret.",
+      "Le décor musulman repose sur la calligraphie, les motifs géométriques et les arabesques."
+    ],
+    "lexique": [
+      {
+        "terme": "Dinar",
+        "definition": "Monnaie d’or de l’empire musulman."
+      },
+      {
+        "terme": "Dirham",
+        "definition": "Monnaie d’argent de l’empire musulman."
+      },
+      {
+        "terme": "Mihrab",
+        "definition": "Niche de la mosquée indiquant la direction de La Mecque."
+      },
+      {
+        "terme": "Minbar",
+        "definition": "Chaire d’où l’imam prononce le sermon du vendredi."
+      },
+      {
+        "terme": "Minaret",
+        "definition": "Tour d’où l’on lance l’appel à la prière."
+      },
+      {
+        "terme": "Calligraphie",
+        "definition": "Art de l’écriture, surtout du texte du Coran."
+      },
+      {
+        "terme": "Maison de la Sagesse",
+        "definition": "Bibliothèque et centre de traduction de Bagdad."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le dinar ?",
+        "back": "La monnaie d’or de l’empire musulman."
+      },
+      {
+        "tag": "Savant",
+        "front": "Que doit-on à Al-Khwarizmi ?",
+        "back": "L’algèbre et la diffusion des chiffres indo-arabes."
+      },
+      {
+        "tag": "Savant",
+        "front": "Quelle est l’œuvre d’Ibn Sina ?",
+        "back": "Le Canon de la médecine."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un mihrab ?",
+        "back": "Une niche qui indique la direction de La Mecque."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où se trouve la Maison de la Sagesse ?",
+        "back": "À Bagdad."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la calligraphie ?",
+        "back": "L’art de l’écriture, souvent du Coran."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : La civilisation musulmane",
+    "resume_court": "Comprendre comment l’unité de l’empire stimule le commerce et l’agriculture, découvrir l’âge d’or des sciences (algèbre, médecine, géographie) et reconnaître les éléments d’une mosquée et de l’art musulman.",
+    "schemas": [
+      {
+        "id": "5e-hist-04-mosquee",
+        "titre": "Plan d’une mosquée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Plan type d’une mosquée : cour avec fontaine, salle de prière, mihrab tourné vers La Mecque, minbar, minaret\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Plan d’une mosquée</text>\n  <rect x=\"60\" y=\"40\" width=\"400\" height=\"260\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"60\" y=\"40\" width=\"400\" height=\"110\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"200\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Salle de prière</text><text x=\"200\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">colonnes, tapis, sans images</text>\n  <rect x=\"225\" y=\"46\" width=\"70\" height=\"26\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"260\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mihrab</text>\n  <rect x=\"320\" y=\"100\" width=\"60\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Minbar</text>\n  <rect x=\"60\" y=\"150\" width=\"400\" height=\"150\" fill=\"#F1F5F9\"/>\n  <text x=\"260\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cour (sahn)</text>\n  <circle cx=\"260\" cy=\"232\" r=\"28\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"260\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Fontaine</text><text x=\"260\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ablutions avant la prière</text>\n  <rect x=\"470\" y=\"40\" width=\"34\" height=\"150\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"487\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\" transform=\"rotate(-90 487 118)\">Minaret</text>\n  <rect x=\"520\" y=\"40\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"610\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mihrab</text><text x=\"610\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">niche indiquant La Mecque</text>\n  <rect x=\"520\" y=\"112\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"610\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Minbar</text><text x=\"610\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaire du sermon</text>\n  <rect x=\"520\" y=\"184\" width=\"180\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"610\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Minaret</text><text x=\"610\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">appel à la prière</text>\n  <rect x=\"520\" y=\"256\" width=\"180\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"610\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Décor : calligraphie,</text><text x=\"610\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">motifs géométriques</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La cour avec la fontaine permet les ablutions avant la prière."
+          },
+          {
+            "num": 2,
+            "label": "Dans la salle de prière, le mihrab indique la direction de La Mecque."
+          },
+          {
+            "num": 3,
+            "label": "Le minbar sert au sermon du vendredi ; le minaret à l’appel à la prière."
+          },
+          {
+            "num": 4,
+            "label": "Le décor repose sur la calligraphie et les motifs géométriques."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-05-enquete-chefs-religieux",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Enquête sur les chefs religieux de la localité (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Préparer une grille d’entretien structurée sur l’histoire d’un foyer ou d’un chef religieux local.",
+      "Recueillir et recouper des témoignages oraux et des documents écrits.",
+      "Rédiger un compte rendu clair mettant en valeur le rôle éducatif, social et pacifique des guides religieux.",
+      "Respecter les personnes interrogées et leurs convictions."
+    ],
+    "prerequis": [
+      "La naissance et l’expansion de l’islam.",
+      "Savoir poser des questions et prendre des notes.",
+      "Rédiger un court texte de trois paragraphes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’est-ce qu’un témoin oral ?",
+        "options": [
+          "Une personne qui raconte ce qu’elle a vécu ou appris",
+          "Un livre ancien",
+          "Une photographie",
+          "Une carte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un témoin oral transmet un souvenir ou une tradition par la parole."
+      },
+      {
+        "question": "Pourquoi vérifie-t-on une information ?",
+        "options": [
+          "Pour s’assurer qu’elle est exacte",
+          "Pour la rendre plus longue",
+          "Pour la cacher",
+          "Pour la traduire"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’historien recoupe les sources pour éviter les erreurs."
+      },
+      {
+        "question": "Que doit-on faire avant d’interroger quelqu’un ?",
+        "options": [
+          "Demander son accord",
+          "Le suivre sans prévenir",
+          "Prendre des photos en secret",
+          "Lui donner un examen"
+        ],
+        "correctIndex": 0,
+        "explanation": "On demande toujours l’accord de la personne."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Préparer l’enquête sur le terrain",
+        "introduction": [
+          "Au Sénégal, les guides religieux jouent un rôle majeur : imams, marabouts, khalifes de confréries, prêtres et pasteurs enseignent, conseillent, réconcilient les familles et lancent des actions de solidarité. Faire une enquête sur l’un d’eux permet de comprendre comment l’histoire se construit à partir de témoignages vivants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Choisir un sujet et obtenir l’accord",
+            "contenu": [
+              "On commence par définir un **sujet précis** : une personne (un imam de quartier, un ancien marabout, un prêtre de la paroisse), un lieu (une mosquée ancienne, une église, un daara) ou une famille religieuse. Un sujet trop large, comme « l’islam au Sénégal », ne peut pas être traité en classe. Un sujet précis, comme « l’imam de ma mosquée depuis trente ans », est réalisable.",
+              "Il faut ensuite demander l’**accord** de la personne ressource, de préférence avec l’aide d’un adulte ou de l’enseignant, et choisir un moment qui lui convient. On se présente poliment, on explique le but de l’enquête (un travail scolaire) et on demande si l’on peut noter ou enregistrer. Le respect est la première règle de l’enquêteur."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Écrire le questionnaire",
+            "contenu": [
+              "Le questionnaire comprend **six à huit questions courtes et claires**. On évite les questions auxquelles on répond par oui ou non, et on préfère celles qui commencent par « comment », « pourquoi », « quand ». Les questions suivent un ordre logique : d’abord l’identité, puis le parcours, puis les actions, puis le message.",
+              "On peut aussi préparer un petit **matériel** : un cahier, un stylo, une feuille pour les dates, éventuellement un téléphone pour l’enregistrement si la personne est d’accord. Une copie du questionnaire reste dans le cahier de l’élève pour s’y référer."
+            ],
+            "attention": "Méthode et pièges fréquents : ne posez jamais de question qui juge la religion de la personne ou qui compare les confréries pour dire laquelle est « meilleure ». L’enquête est une démarche d’historien, pas un débat. Notez aussi les mots exacts de la personne entre guillemets, sans les déformer.",
+            "tableau": {
+              "titre": "Exemple de grille d’entretien",
+              "headers": [
+                "Thème",
+                "Question possible",
+                "Information attendue"
+              ],
+              "rows": [
+                [
+                  "Identité",
+                  "Comment vous appelez-vous et où êtes-vous né ?",
+                  "Nom, date, lieu"
+                ],
+                [
+                  "Formation",
+                  "Où avez-vous étudié et auprès de qui ?",
+                  "Écoles, maîtres, durée"
+                ],
+                [
+                  "Actions",
+                  "Quelles écoles ou aides avez-vous fondées ?",
+                  "Daara, dispensaire, solidarité"
+                ],
+                [
+                  "Message",
+                  "Que conseillez-vous aux jeunes ?",
+                  "Valeurs : paix, travail, respect"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-05-demarche"
+        ]
+      },
+      {
+        "titre": "Conduire l’entretien et vérifier les informations",
+        "introduction": [
+          "Le jour de l’entretien, l’élève devient historien. Il écoute, note, puis vérifie ce qu’il a recueilli."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Pendant l’entretien",
+            "contenu": [
+              "On écoute avec attention, sans interrompre. On note les **dates** (naissance, début de l’enseignement), les **lieux** (village d’origine, ville de formation), les **noms** (maîtres, disciples) et les **réalisations** : école coranique (daara), école franco-arabe, mosquée, dispensaire, actions pour la paix ou l’entraide.",
+              "Au Sénégal, de nombreux guides sont rattachés à de grandes familles religieuses : la **Tidjaniya** (Tivaouane, autour d’El Hadj Malick Sy), le **mouridisme** (Touba, fondé par Cheikh Ahmadou Bamba), les **Layènes** (Yoff, Seydina Limamou Laye), la **Qadiriyya** ; chez les chrétiens, des évêques et des prêtres, comme à **Popenguine**, lieu de pèlerinage. On peut demander à quelle famille religieuse ou à quelle communauté la personne se rattache, sans insister si elle ne souhaite pas répondre."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Recouper les sources",
+            "contenu": [
+              "Un historien ne se contente jamais d’une seule source. Pour **vérifier** une date ou un fait, on compare le récit de la personne avec d’autres : un autre témoin (un voisin, un disciple), un **document écrit** (registre de la mosquée, photo datée, article de journal, acte de fondation de l’école) ou un **lieu** (inscription sur un bâtiment).",
+              "Quand deux sources se contredisent, on ne choisit pas au hasard. On note la différence dans le compte rendu : « selon X, la mosquée est construite en 1950 ; selon Y, en 1952 ». Cette honnêteté est la marque d’un travail sérieux."
+            ],
+            "methode": {
+              "titre": "Recouper une information en trois étapes",
+              "etapes": [
+                "Écrire l’information à vérifier (par exemple la date de fondation).",
+                "Chercher une deuxième source : un témoin ou un document.",
+                "Comparer et noter si les sources concordent ou se contredisent."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Présenter les résultats en classe",
+        "introduction": [
+          "Le travail se termine par un compte rendu court et clair, qui peut être présenté à l’oral ou affiché dans la classe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le plan du compte rendu",
+            "contenu": [
+              "Le compte rendu comprend trois parties. Dans l’**introduction**, on présente le lieu, la personne enquêtée et la façon dont on l’a rencontrée. Dans le **développement**, on raconte la biographie (dates, formation, parcours) et le rôle communautaire (enseignement, médiation, solidarité). Dans la **conclusion**, on explique ce que cette figure apporte à la paix, à l’éducation et à la solidarité dans la localité.",
+              "On peut ajouter une **frise** des dates importantes, une **photo** si la personne l’accepte et un petit **lexique** des mots expliqués par la personne (daara, khalife, imam, muezzin, etc.)."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Ce que l’enquête apprend",
+            "contenu": [
+              "Une telle enquête montre que l’histoire ne concerne pas seulement les grands empires, mais aussi les gens proches de nous. Elle révèle le rôle des guides religieux dans l’**éducation** (écoles coraniques, alphabétisation), la **cohésion sociale** (médiation des conflits entre familles, entre agriculteurs et éleveurs) et la **paix**. Elle montre aussi la bonne entente entre musulmans et chrétiens, très ancienne au Sénégal, où l’on partage souvent les fêtes et les repas.",
+              "Enfin, elle apprend à distinguer un **témoignage**, utile mais subjectif, d’un **fait** vérifié. C’est la base de tout travail historique, de la classe de 5ème jusqu’à l’université. Elle donne aussi la parole à des personnes que les livres citent rarement."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer l’âge d’une institution",
+                "enonce": "Un daara a été fondé en 1965. En quelle année a-t-il 60 ans ?",
+                "etapes": [
+                  "On ajoute : $1965 + 60 = 2025$."
+                ],
+                "conclusion": "Le daara a soixante ans en 2025 : une enquête permet de savoir combien d’élèves y ont été formés depuis sa fondation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Écrire trois questions",
+        "enonce": "Écrivez trois questions pour interroger l’imam ou le responsable religieux de votre quartier.",
+        "corrige_etapes": [
+          "Exemple : Comment êtes-vous devenu responsable de cette mosquée ou de cette paroisse ?",
+          "Exemple : Quelles actions avez-vous menées pour les jeunes et pour les familles du quartier ?",
+          "Exemple : Quel message souhaitez-vous transmettre aux élèves ? Ces questions ouvertes appellent des réponses détaillées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distinguer source orale et source écrite",
+        "enonce": "Classez : un récit d’un ancien, un registre de la mosquée, une photo datée, le souvenir d’un voisin.",
+        "corrige_etapes": [
+          "Sources orales : le récit d’un ancien et le souvenir d’un voisin.",
+          "Sources écrites ou visuelles : le registre de la mosquée et la photo datée.",
+          "Les deux types se complètent : les documents confirment les dates, les témoins apportent le contexte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un âge",
+        "enonce": "Une mosquée a été construite en 1958. Quel âge a-t-elle en 2026 ?",
+        "corrige_etapes": [
+          "On soustrait : $2026 - 1958 = 68$ ans.",
+          "La mosquée a donc soixante-huit ans.",
+          "Une enquête peut chercher qui l’a financée et comment le quartier a grandi autour."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi recouper",
+        "enonce": "Expliquez pourquoi il faut recouper un témoignage avant de l’écrire dans un compte rendu.",
+        "corrige_etapes": [
+          "Un témoin peut se tromper de date ou mélanger des souvenirs.",
+          "En comparant avec un autre témoin ou un document, on confirme ou on corrige l’information.",
+          "Si les sources divergent, on le signale honnêtement dans le compte rendu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le rôle social d’un guide",
+        "enonce": "Citez trois rôles que peut jouer un guide religieux dans une localité sénégalaise.",
+        "corrige_etapes": [
+          "Il enseigne : daara, école coranique ou catéchisme.",
+          "Il joue un rôle de médiateur et réconcilie familles et voisins.",
+          "Il organise la solidarité : aide aux pauvres, accueil des malades, soutien aux orphelins, et contribue à la paix."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un compte rendu",
+        "enonce": "Sujet : rédigez en dix lignes un compte rendu d’enquête sur un guide religieux de votre localité, à partir d’une grille d’entretien.",
+        "corrige_etapes": [
+          "Introduction : présenter la personne, le lieu et le cadre de la rencontre (date, durée, accord obtenu).",
+          "Développement : raconter sa naissance, sa formation, son parcours, puis ses actions pour l’éducation, la solidarité ou la paix, en citant ses propres mots.",
+          "Vérification : indiquer au moins une information recoupée avec un autre témoin ou un document.",
+          "Conclusion : expliquer ce que cette figure apporte à la localité et ce que l’enquête a appris à l’élève."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la première règle de l’enquêteur ?",
+        "options": [
+          "Respecter la personne interrogée",
+          "Aller vite",
+          "Juger les croyances",
+          "Choisir un sujet très large"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le respect et l’accord préalable."
+      },
+      {
+        "question": "Combien de questions environ prépare-t-on ?",
+        "options": [
+          "Six à huit",
+          "Une seule",
+          "Cent",
+          "Aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Six à huit questions claires."
+      },
+      {
+        "question": "Quel type de questions préfère-t-on ?",
+        "options": [
+          "Des questions ouvertes",
+          "Des questions fermées uniquement",
+          "Des devinettes",
+          "Des insultes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comment, pourquoi, quand."
+      },
+      {
+        "question": "Que signifie « recouper » une information ?",
+        "options": [
+          "La comparer avec d’autres sources",
+          "La couper en morceaux",
+          "L’effacer",
+          "La traduire"
+        ],
+        "correctIndex": 0,
+        "explanation": "On compare avec un autre témoin ou un document."
+      },
+      {
+        "question": "Quel document peut aider à dater une mosquée ?",
+        "options": [
+          "Un registre ou une photo datée",
+          "Un menu de restaurant",
+          "Un bulletin météo",
+          "Une carte de jeu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un document écrit ou visuel daté."
+      },
+      {
+        "question": "Que contient l’introduction d’un compte rendu ?",
+        "options": [
+          "Le lieu et la personne enquêtée",
+          "Seulement la conclusion",
+          "Des opinions sur d’autres religions",
+          "Un poème"
+        ],
+        "correctIndex": 0,
+        "explanation": "On présente le cadre de l’enquête."
+      },
+      {
+        "question": "Où se trouve Tivaouane ?",
+        "options": [
+          "Au Sénégal, siège d’une grande famille tidjane",
+          "Au Maroc",
+          "En Éthiopie",
+          "En Espagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tivaouane est liée à El Hadj Malick Sy."
+      },
+      {
+        "question": "Quel pèlerinage chrétien se tient à Popenguine ?",
+        "options": [
+          "Le pèlerinage marial",
+          "Le Hadj",
+          "Le Magal",
+          "La Korité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Popenguine accueille un pèlerinage catholique."
+      },
+      {
+        "question": "Que faut-il faire quand deux sources se contredisent ?",
+        "options": [
+          "Signaler la différence",
+          "Choisir au hasard",
+          "Supprimer les deux",
+          "Inventer une date"
+        ],
+        "correctIndex": 0,
+        "explanation": "On note la divergence honnêtement."
+      },
+      {
+        "question": "Que désigne un daara ?",
+        "options": [
+          "Une école coranique",
+          "Un navire",
+          "Un marché",
+          "Un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le daara est une école coranique traditionnelle."
+      },
+      {
+        "question": "Quel est l’intérêt de ce type d’enquête ?",
+        "options": [
+          "Comprendre l’histoire à partir de témoignages vivants",
+          "Remplacer le cours",
+          "Éviter d’écrire",
+          "Mesurer la météo"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’histoire locale éclaire l’histoire générale."
+      }
+    ],
+    "fiche_memo": [
+      "Choisir un sujet précis et demander l’accord de la personne.",
+      "Préparer six à huit questions ouvertes, dans un ordre logique.",
+      "Écouter avec respect et noter dates, lieux, noms et réalisations.",
+      "Recouper les informations avec d’autres témoins ou des documents.",
+      "Le compte rendu comprend une introduction, un développement et une conclusion.",
+      "Les guides religieux jouent un rôle éducatif, social et pacifique."
+    ],
+    "lexique": [
+      {
+        "terme": "Enquête",
+        "definition": "Recherche d’informations sur un sujet, menée sur le terrain."
+      },
+      {
+        "terme": "Témoin",
+        "definition": "Personne qui rapporte ce qu’elle a vu ou appris."
+      },
+      {
+        "terme": "Source orale",
+        "definition": "Information transmise par la parole."
+      },
+      {
+        "terme": "Source écrite",
+        "definition": "Information conservée dans un document."
+      },
+      {
+        "terme": "Recouper",
+        "definition": "Comparer plusieurs sources pour vérifier un fait."
+      },
+      {
+        "terme": "Daara",
+        "definition": "École coranique traditionnelle du Sénégal."
+      },
+      {
+        "terme": "Médiation",
+        "definition": "Action qui consiste à réconcilier deux parties en conflit."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on avant l’entretien ?",
+        "back": "On choisit un sujet précis et on demande l’accord."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que veut dire recouper ?",
+        "back": "Comparer plusieurs sources pour vérifier une information."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Combien de questions prépare-t-on ?",
+        "back": "Six à huit questions claires."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un daara ?",
+        "back": "Une école coranique traditionnelle."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel est le plan du compte rendu ?",
+        "back": "Introduction, développement, conclusion."
+      },
+      {
+        "tag": "Valeur",
+        "front": "Quelle est la règle de l’enquêteur ?",
+        "back": "Respecter la personne et ses convictions."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : La civilisation musulmane",
+    "resume_court": "Apprendre à mener une petite enquête d’histoire locale sur un guide religieux de son quartier ou de son village : préparer les questions, conduire un entretien, recouper les témoignages et rédiger un compte rendu.",
+    "schemas": [
+      {
+        "id": "5e-hist-05-demarche",
+        "titre": "La démarche de l’enquête",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Démarche de l’enquête en quatre étapes : préparer, interroger, vérifier, présenter\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’enquête sur un chef religieux en quatre étapes</text>\n  <rect x=\"15\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1. Préparer</text><text x=\"90\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">choisir le sujet</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">demander l’accord</text><text x=\"90\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écrire 6 à 8</text><text x=\"90\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">questions</text>\n  <line x1=\"165\" y1=\"105\" x2=\"178\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"178,97 192,105 178,113\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"270\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2. Interroger</text><text x=\"270\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écouter avec respect</text><text x=\"270\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noter dates, lieux</text><text x=\"270\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et réalisations</text>\n  <line x1=\"345\" y1=\"105\" x2=\"358\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"358,97 372,105 358,113\" fill=\"#0F172A\"/>\n  <rect x=\"375\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"450\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3. Vérifier</text><text x=\"450\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">recouper les récits</text><text x=\"450\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oraux et les</text><text x=\"450\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">documents écrits</text>\n  <line x1=\"525\" y1=\"105\" x2=\"538\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"538,97 552,105 538,113\" fill=\"#0F172A\"/>\n  <rect x=\"555\" y=\"45\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">4. Présenter</text><text x=\"630\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">introduction</text><text x=\"630\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">biographie et rôle</text><text x=\"630\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conclusion</text>\n  <rect x=\"15\" y=\"195\" width=\"690\" height=\"85\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Les questions utiles</text>\n  <text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Qui est la personne ? Où et quand est-elle née ? Où a-t-elle étudié ?</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quelles actions pour l’école, la solidarité, la paix ? Quelle trace laisse-t-elle ?</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Qui peut confirmer ces informations ?</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Préparer : choisir un sujet précis, demander l’accord, écrire six à huit questions."
+          },
+          {
+            "num": 2,
+            "label": "Interroger : écouter avec respect et noter dates, lieux et réalisations."
+          },
+          {
+            "num": 3,
+            "label": "Vérifier : recouper les récits oraux avec d’autres témoins ou des documents."
+          },
+          {
+            "num": 4,
+            "label": "Présenter : introduction, biographie et rôle, conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-06-empire-ghana",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 6,
+    "titre_chapitre": "L’empire du Ghana",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer l’empire du Ghana (Wagadou) dans l’espace sahélien et dans le temps (VIIIe – XIe siècle).",
+      "Expliquer l’organisation du pouvoir autour du roi (Kaya Maghan) et de la capitale double Koumbi Saleh.",
+      "Montrer le rôle de l’or et des taxes commerciales dans sa prospérité, puis les causes de son déclin.",
+      "Ne pas confondre l’ancien Ghana et le pays actuel du même nom."
+    ],
+    "prerequis": [
+      "Le Sahara et le Sahel sur une carte.",
+      "Le commerce transsaharien.",
+      "La notion d’empire et d’impôt."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel peuple fonde le Wagadou ?",
+        "options": [
+          "Les Soninkés",
+          "Les Mossis",
+          "Les Peuls seulement",
+          "Les Romains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Soninkés, installés entre les fleuves Sénégal et Niger."
+      },
+      {
+        "question": "Quel produit vient du Sahara ?",
+        "options": [
+          "Le sel",
+          "L’or",
+          "Le cacao",
+          "Le café"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sel est extrait dans des mines comme Teghazza."
+      },
+      {
+        "question": "Que signifie le mot « tribut » ?",
+        "options": [
+          "Une somme versée à un roi plus puissant",
+          "Un type de maison",
+          "Une danse",
+          "Un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un tribut est un paiement versé par un peuple soumis."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Origine et situation du Wagadou",
+        "introduction": [
+          "Le plus ancien grand État du Soudan occidental est connu sous deux noms. Ses habitants l’appellent le **Wagadou**. Les géographes arabes, qui reprennent le titre de son roi, l’appellent le **Ghana**. Il s’étend sur une région qui touche aujourd’hui le Sénégal, la Mauritanie et le Mali."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Où et quand ?",
+            "contenu": [
+              "L’empire est fondé par les **Soninkés** (ou Sarakolés), peuple d’agriculteurs, d’éleveurs et de commerçants installé entre le fleuve **Sénégal** et le fleuve **Niger**. Selon la tradition, il serait né vers le **VIIIe siècle** et il atteint son apogée entre le **IXe** et le **XIe siècle**. Il couvre le sud-est de la Mauritanie, l’ouest du Mali et une partie de la vallée du Sénégal, donc l’actuelle frontière nord-est du Sénégal.",
+              "Le pays est une zone de **savane**, assez arrosée pour cultiver le mil et le sorgho, et assez proche du Sahara pour commercer avec le nord. Cette position d’**intermédiaire** entre le désert et la forêt fait sa fortune."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les sources qui parlent du Ghana",
+            "contenu": [
+              "Nous connaissons le Ghana par la **tradition orale** des Soninkés, conservée par les griots, et par des **auteurs arabes**. Le plus important, **Al-Bakri**, un géographe d’Andalousie, rédige en **1068** une description du royaume, sans l’avoir visité, d’après le récit de voyageurs. Les fouilles archéologiques sur le site de **Koumbi Saleh**, en Mauritanie, confirment l’existence d’une grande ville avec des maisons de pierre.",
+              "Il faut donc lire ces sources avec prudence : les récits arabes sont écrits de l’extérieur, et la tradition orale peut mêler légende et histoire."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas l’empire du Ghana avec le pays actuel du Ghana. Le Ghana d’aujourd’hui, indépendant en 1957, a pris ce nom en souvenir de l’ancien empire, mais il se trouve beaucoup plus au sud, près du golfe de Guinée. L’empire du Ghana se situe à l’ouest, autour du Sénégal et de la Mauritanie."
+          }
+        ]
+      },
+      {
+        "titre": "Organisation politique et capitale",
+        "introduction": [
+          "Le Wagadou est un État solide, dirigé par un roi qui s’appuie sur une armée, une administration et la fidélité de chefs locaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le roi et son pouvoir",
+            "contenu": [
+              "Le souverain porte le titre de **Kaya Maghan**, « maître de l’or », ou de **Tounka**. Il est à la fois chef politique, chef militaire, juge suprême et chef religieux dans la religion traditionnelle. Il est entouré de ministres, dont plusieurs sont musulmans et savent écrire en arabe, ce qui aide à tenir les comptes.",
+              "Al-Bakri note que le roi s’habille de vêtements brodés, porte des bijoux d’or et tient audience devant des chevaux couverts d’étoffes d’or. À sa mort, son **neveu**, fils de sa sœur, lui succède : le Ghana pratique la **succession matrilinéaire**, ce qui renforce le lien avec la famille de la mère."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Koumbi Saleh, une capitale double",
+            "contenu": [
+              "La capitale, **Koumbi Saleh**, est formée de **deux villes** séparées par une dizaine de kilomètres de maisons et de jardins. La **ville royale** abrite le palais, entouré d’un bois sacré où se déroulent les cérémonies de la religion traditionnelle. La **ville marchande**, habitée par des musulmans, compte une douzaine de mosquées, des marchés et des maisons de pierre.",
+              "Cette organisation montre que les rois ghanéens acceptent les commerçants musulmans, utiles au commerce, tout en gardant leurs propres croyances. L’**armée**, forte de plusieurs dizaines de milliers de guerriers, selon Al-Bakri, protège les routes et garantit la soumission des provinces."
+            ],
+            "tableau": {
+              "titre": "Les deux villes de Koumbi Saleh",
+              "headers": [
+                "Ville",
+                "Habitants",
+                "Éléments principaux"
+              ],
+              "rows": [
+                [
+                  "Ville royale",
+                  "Roi, ministres, prêtres",
+                  "Palais, bois sacré, tombes des rois"
+                ],
+                [
+                  "Ville marchande",
+                  "Commerçants musulmans",
+                  "Une douzaine de mosquées, marchés, maisons de pierre"
+                ],
+                [
+                  "Entre les deux",
+                  "Habitants et jardins",
+                  "Une dizaine de kilomètres de maisons"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-06-commerce"
+        ]
+      },
+      {
+        "titre": "Prospérité économique et déclin",
+        "introduction": [
+          "La richesse du Wagadou repose sur le commerce et sur l’impôt. Mais cette prospérité ne dure pas : plusieurs causes entraînent son déclin au XIe siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le commerce de l’or et du sel",
+            "contenu": [
+              "Le Ghana ne produit pas lui-même l’or, qui vient des gisements du **Bambouk**, entre les fleuves Sénégal et Falémé (aujourd’hui à l’est du Sénégal, dans la région de Kédougou), et du **Bouré**, en Guinée. Mais il contrôle les routes. Les marchands du nord apportent le **sel** de **Teghazza**, indispensable à l’alimentation, le **cuivre**, les tissus et les chevaux. Ils repartent avec l’**or**, l’ivoire, la noix de cola et des captifs.",
+              "Le roi prélève des **taxes** sur chaque charge d’âne ou de dromadaire : selon Al-Bakri, un dinar d’or sur chaque charge de sel à l’entrée et deux à la sortie, et une taxe sur chaque charge de cuivre. Il réserve les **pépites** d’or pur à son trésor, et ne laisse aux marchands que la poudre d’or, pour éviter que l’or perde de sa valeur."
+            ],
+            "methode": {
+              "titre": "Calculer une taxe à partir d’un texte",
+              "etapes": [
+                "Relever le montant de la taxe (par exemple 1 dinar par charge).",
+                "Relever le nombre de charges.",
+                "Multiplier : nombre de charges × montant.",
+                "Écrire la réponse avec l’unité (dinars d’or)."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Le calcul d’une taxe",
+                "enonce": "Une caravane entre à Koumbi Saleh avec 40 charges de sel. Le roi prélève 1 dinar par charge. Combien perçoit-il ?",
+                "etapes": [
+                  "On multiplie : $40 \\times 1 = 40$ dinars."
+                ],
+                "conclusion": "Le roi perçoit quarante dinars d’or pour cette seule caravane : on mesure le rôle de l’impôt dans la richesse du Wagadou."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les causes du déclin",
+            "contenu": [
+              "Plusieurs facteurs se combinent. En **1076**, des Almoravides, venus du Sahara, attaquent la capitale ; certains historiens discutent l’ampleur de cette conquête, mais elle désorganise le commerce. La **sécheresse** épuise les pâturages. Des **provinces** tributaires se révoltent, notamment le royaume du **Sosso**, dont le roi **Soumaoro Kanté** s’empare de Koumbi Saleh vers **1203**. Les marchands déplacent leurs routes vers l’est.",
+              "Après la chute du Ghana, ses anciennes provinces forment de petits royaumes. Parmi eux, on trouve le Tekrour, sur le fleuve Sénégal, et le pays mandingue, qui deviendra l’empire du Mali. Le Ghana a donc préparé l’histoire des grands empires suivants."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer le Wagadou",
+        "enonce": "Où se situe l’empire du Ghana ? Quel peuple le fonde ? Quels fleuves le bordent ?",
+        "corrige_etapes": [
+          "Il se situe au sud-est de la Mauritanie et à l’ouest du Mali, vers la frontière nord-est du Sénégal.",
+          "Il est fondé par les Soninkés, appelés aussi Sarakolés.",
+          "Il s’étend entre les fleuves Sénégal et Niger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Définir Kaya Maghan",
+        "enonce": "Que signifie le titre Kaya Maghan et quels sont les pouvoirs du roi ?",
+        "corrige_etapes": [
+          "Kaya Maghan signifie « maître de l’or ».",
+          "Le roi est chef politique, chef de l’armée, juge suprême et chef de la religion traditionnelle.",
+          "Il est assisté de ministres, dont certains sont musulmans et savent écrire en arabe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une taxe",
+        "enonce": "Une caravane apporte 60 charges de sel à Koumbi Saleh. Le roi prélève 1 dinar par charge. Combien perçoit-il ?",
+        "corrige_etapes": [
+          "On multiplie : $60 \\times 1 = 60$ dinars.",
+          "Si le roi prélevait 2 dinars par charge à la sortie, il percevrait $60 \\times 2 = 120$ dinars.",
+          "Les taxes sur le commerce sont donc la source principale de richesse du roi."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi une capitale double ?",
+        "enonce": "Expliquez pourquoi Koumbi Saleh est formée de deux villes.",
+        "corrige_etapes": [
+          "La ville royale abrite le palais et le bois sacré de la religion traditionnelle.",
+          "La ville marchande accueille les commerçants musulmans avec leurs mosquées et leurs marchés.",
+          "Cette séparation montre que le roi tolère les musulmans, utiles au commerce, tout en gardant ses croyances."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les causes du déclin",
+        "enonce": "Citez trois causes du déclin du Ghana au XIe et au XIIe siècle.",
+        "corrige_etapes": [
+          "L’attaque des Almoravides en 1076 désorganise le commerce.",
+          "La sécheresse et l’épuisement des terres affaiblissent l’agriculture.",
+          "Les provinces se révoltent, notamment le Sosso, qui prend Koumbi Saleh vers 1203, et les marchands déplacent leurs routes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un empire de l’or",
+        "enonce": "Sujet : montrez comment le Ghana devient puissant grâce au commerce, puis pourquoi il décline.",
+        "corrige_etapes": [
+          "Introduction : fondé par les Soninkés, le Wagadou atteint son apogée entre le IXe et le XIe siècle entre le Sénégal et le Niger.",
+          "Première partie : le roi, Kaya Maghan, dirige une armée, des provinces et une capitale double, Koumbi Saleh ; il contrôle les routes de l’or du Bambouk et du sel de Teghazza et taxe chaque charge.",
+          "Deuxième partie : à partir de 1076, les Almoravides, la sécheresse et la révolte des provinces comme le Sosso affaiblissent l’empire.",
+          "Conclusion : le Ghana disparaît, mais ses provinces donnent naissance à d’autres États, comme le Tekrour et le Mali."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel est le nom soninké du royaume ?",
+        "options": [
+          "Wagadou",
+          "Kirina",
+          "Gao",
+          "Oyo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Arabes l’appellent Ghana, du titre du roi."
+      },
+      {
+        "question": "Quel titre porte le roi ?",
+        "options": [
+          "Kaya Maghan",
+          "Mansa",
+          "Askia",
+          "Mogho Naba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kaya Maghan signifie maître de l’or."
+      },
+      {
+        "question": "Quelle est la capitale ?",
+        "options": [
+          "Koumbi Saleh",
+          "Niani",
+          "Gao",
+          "Tombouctou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Koumbi Saleh est une capitale double."
+      },
+      {
+        "question": "Quel géographe décrit le Ghana en 1068 ?",
+        "options": [
+          "Al-Bakri",
+          "Ibn Battuta",
+          "Al-Khwarizmi",
+          "Al-Idrisi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al-Bakri écrit à Cordoue."
+      },
+      {
+        "question": "D’où vient le sel ?",
+        "options": [
+          "De Teghazza, dans le Sahara",
+          "Du Bambouk",
+          "Du golfe de Guinée",
+          "Du Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Du Sahara."
+      },
+      {
+        "question": "D’où vient l’or ?",
+        "options": [
+          "Du Bambouk et du Bouré",
+          "De Teghazza",
+          "De Bagdad",
+          "De Rome"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les gisements sont au sud."
+      },
+      {
+        "question": "Que fait le roi avec les pépites d’or ?",
+        "options": [
+          "Il les garde pour son trésor",
+          "Il les jette",
+          "Il les donne aux marchands",
+          "Il les fond en sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne laisse aux marchands que la poudre."
+      },
+      {
+        "question": "En quelle année les Almoravides attaquent-ils Koumbi Saleh ?",
+        "options": [
+          "1076",
+          "1235",
+          "1324",
+          "1591"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 1076."
+      },
+      {
+        "question": "Quel royaume prend Koumbi Saleh vers 1203 ?",
+        "options": [
+          "Le Sosso",
+          "Le Mali",
+          "Le Bénin",
+          "Aksoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec Soumaoro Kanté."
+      },
+      {
+        "question": "Comment succède-t-on au roi ?",
+        "options": [
+          "Le neveu, fils de sa sœur",
+          "Le fils aîné",
+          "Un tirage au sort",
+          "Le plus riche marchand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Succession matrilinéaire."
+      },
+      {
+        "question": "Le Ghana actuel est-il l’ancien empire ?",
+        "options": [
+          "Non, il est plus au sud",
+          "Oui, exactement",
+          "Oui, mais en plus petit",
+          "Il n’existe pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il a pris le nom en 1957 par souvenir."
+      }
+    ],
+    "fiche_memo": [
+      "Le Wagadou, fondé par les Soninkés, s’étend entre le Sénégal et le Niger ; apogée du IXe au XIe siècle.",
+      "Le roi, Kaya Maghan (maître de l’or), gouverne depuis Koumbi Saleh, capitale double.",
+      "Le Ghana contrôle l’or du Bambouk et du Bouré et le sel de Teghazza ; il taxe chaque charge.",
+      "Al-Bakri décrit le royaume en 1068.",
+      "1076 : attaque almoravide ; vers 1203 : le Sosso prend Koumbi Saleh.",
+      "Le Ghana actuel (1957) n’est pas l’ancien empire."
+    ],
+    "lexique": [
+      {
+        "terme": "Wagadou",
+        "definition": "Nom soninké de l’empire que les Arabes appellent Ghana."
+      },
+      {
+        "terme": "Kaya Maghan",
+        "definition": "Titre du roi du Ghana, « maître de l’or »."
+      },
+      {
+        "terme": "Soninké",
+        "definition": "Peuple fondateur du Wagadou, appelé aussi Sarakolé."
+      },
+      {
+        "terme": "Tribut",
+        "definition": "Somme versée par un peuple soumis à un roi plus puissant."
+      },
+      {
+        "terme": "Teghazza",
+        "definition": "Mine de sel du Sahara."
+      },
+      {
+        "terme": "Bambouk",
+        "definition": "Région aurifère entre les fleuves Sénégal et Falémé."
+      },
+      {
+        "terme": "Matrilinéaire",
+        "definition": "Descendance et succession par la mère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie Kaya Maghan ?",
+        "back": "Maître de l’or, titre du roi du Ghana."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la capitale du Wagadou ?",
+        "back": "Koumbi Saleh."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1076 ?",
+        "back": "Les Almoravides attaquent Koumbi Saleh."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi le Ghana est-il riche ?",
+        "back": "Il contrôle et taxe le commerce de l’or et du sel."
+      },
+      {
+        "tag": "Piège",
+        "front": "Le Ghana actuel est-il l’ancien empire ?",
+        "back": "Non, il a seulement repris son nom en 1957."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui sont les Soninkés ?",
+        "back": "Le peuple fondateur du Wagadou."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Situer le Wagadou (Ghana) entre le Sénégal et le Niger, comprendre l’organisation de son pouvoir autour du Kaya Maghan et de Koumbi Saleh, expliquer la prospérité tirée de l’or et du sel et les causes de son déclin.",
+    "schemas": [
+      {
+        "id": "5e-hist-06-commerce",
+        "titre": "Le commerce du Wagadou",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le commerce du Wagadou : sel et cuivre venus du nord, or venu du sud, échangés à Koumbi Saleh où le roi prélève des taxes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Koumbi Saleh, carrefour de l’or et du sel</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Nord : Sahara</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sel de Teghazza</text><text x=\"115\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cuivre, tissus,</text><text x=\"115\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chevaux</text><text x=\"115\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">caravanes de dromadaires</text>\n  <rect x=\"265\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Koumbi Saleh</text><text x=\"360\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capitale du Wagadou</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ville royale et</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ville marchande</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taxes sur chaque charge</text>\n  <rect x=\"510\" y=\"50\" width=\"190\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sud : Bambouk, Bouré</text><text x=\"605\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or en poudre</text><text x=\"605\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et en pépites</text><text x=\"605\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">noix de cola, ivoire</text><text x=\"605\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve Sénégal</text>\n  <line x1=\"210\" y1=\"105\" x2=\"248\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,97 262,105 248,113\" fill=\"#0F172A\"/><line x1=\"455\" y1=\"105\" x2=\"493\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"493,97 507,105 493,113\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi le Wagadou est riche</text>\n  <rect x=\"20\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le roi contrôle</text><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les échanges et</text><text x=\"127\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">taxe chaque charge</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’or, de sel, de cuivre</text>\n  <rect x=\"252\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le roi garde</text><text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les pépites d’or</text><text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les marchands ne</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gardent que la poudre</text>\n  <rect x=\"485\" y=\"205\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"592\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une armée forte</text><text x=\"592\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protège les pistes et</text><text x=\"592\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les provinces</text><text x=\"592\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tributaires</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Du nord arrivent le sel, le cuivre, les tissus et les chevaux par caravanes."
+          },
+          {
+            "num": 2,
+            "label": "Du sud arrivent l’or, l’ivoire et la noix de cola."
+          },
+          {
+            "num": 3,
+            "label": "Au centre, Koumbi Saleh : le roi taxe chaque charge et garde les pépites d’or."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-07-mouvement-almoravide",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Le mouvement almoravide",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer l’origine religieuse et politique du mouvement almoravide au XIe siècle.",
+      "Identifier l’action d’Abdallah ibn Yacin et de Youssef ibn Tachfin.",
+      "Évaluer les conséquences de ce mouvement en Afrique occidentale et au Maghreb.",
+      "Situer les Almoravides sur une frise et une carte."
+    ],
+    "prerequis": [
+      "L’expansion de l’islam au Maghreb.",
+      "L’empire du Ghana et le commerce de l’or.",
+      "Lire une frise."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que désigne le mot « ribat » ?",
+        "options": [
+          "Un couvent fortifié de moines-soldats musulmans",
+          "Un marché",
+          "Un fleuve",
+          "Un navire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le ribat est un centre fortifié de prière, d’étude et de combat."
+      },
+      {
+        "question": "Quel peuple vit au Sahara occidental ?",
+        "options": [
+          "Les Berbères sanhadja",
+          "Les Francs",
+          "Les Perses",
+          "Les Mossis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Sanhadja sont des Berbères nomades du Sahara."
+      },
+      {
+        "question": "Quelle ville marocaine fondent les Almoravides ?",
+        "options": [
+          "Marrakech",
+          "Tombouctou",
+          "Kairouan",
+          "Bagdad"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marrakech, vers 1070."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Naissance d’un mouvement réformateur au Sahara",
+        "introduction": [
+          "Au milieu du XIe siècle, le Sahara occidental voit naître un mouvement religieux et militaire qui va bouleverser le Maghreb, l’Espagne musulmane et le Sahel. On l’appelle le mouvement **almoravide**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les Sanhadja et leur chef religieux",
+            "contenu": [
+              "Les **Sanhadja** sont des Berbères nomades, éleveurs de chameaux, qui contrôlent les pistes entre le Maghreb et le Sahel. Ils se composent de plusieurs tribus, comme les **Lamtouna** et les **Godala**. Musulmans depuis longtemps, ils connaissent mal les règles de leur religion. Leur chef, **Yahya ibn Ibrahim**, revient du pèlerinage de La Mecque vers 1035 et demande à un maître marocain d’envoyer un savant pour leur enseigner l’islam.",
+              "Le maître envoie **Abdallah ibn Yacin**, un docteur de la loi. Celui-ci exige une pratique stricte de la prière, de l’aumône et du respect de la loi. Les chefs, peu habitués à ces règles, le rejettent. Il se retire alors avec quelques fidèles dans un **ribat**, un couvent fortifié, probablement sur une île de la côte atlantique ou du fleuve Sénégal, selon les traditions."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les « hommes du ribat »",
+            "contenu": [
+              "Au ribat, les disciples étudient le Coran, s’entraînent au combat et vivent avec discipline. Leur nom arabe, **al-Mourabitoun** (« ceux du ribat »), devient **Almoravides** en français. Le groupe grandit rapidement, car il offre une cause commune à des tribus souvent divisées. Vers **1040**, Abdallah ibn Yacin déclare la guerre sainte contre ceux qui refusent de suivre la loi, et lance la conquête.",
+              "Les Almoravides ne sont donc pas qu’une armée : ils sont d’abord un **mouvement religieux** de réforme, qui veut corriger les pratiques jugées trop souples et unifier les tribus sous une même autorité."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que les Almoravides ont « apporté l’islam » en Afrique de l’Ouest. L’islam y était présent depuis plusieurs siècles, notamment au Tekrour, dans la vallée du fleuve Sénégal. Les Almoravides ont plutôt renforcé et durci sa pratique. Retenez aussi que le nom vient du mot « ribat » et non d’un lieu géographique."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-07-frise"
+        ]
+      },
+      {
+        "titre": "L’expansion vers le Nord et vers le Sud",
+        "introduction": [
+          "Les Almoravides agissent sur deux fronts : au nord, vers le Maroc et l’Espagne ; au sud, vers le Sahel et le pays du Ghana."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La conquête du Nord : du Maroc à l’Espagne",
+            "contenu": [
+              "Les Almoravides s’emparent d’abord des **routes du commerce** : en **1054**, ils prennent **Sijilmassa**, grande ville au nord du Sahara, et **Aoudaghost**, au sud, deux étapes essentielles des caravanes de l’or. Abdallah ibn Yacin meurt au combat en 1059. Ses successeurs, **Abou Bakr ibn Omar** puis son cousin **Youssef ibn Tachfin**, étendent la conquête.",
+              "Vers **1070**, ils fondent **Marrakech**, qui devient la capitale. En **1086**, appelés à l’aide par les princes musulmans d’Espagne menacés par le roi chrétien de Castille Alphonse VI, ils remportent la bataille de **Zallaqa** (Sagrajas) et prennent le contrôle d’Al-Andalus. Leur empire s’étend de l’Èbre en Espagne au fleuve Sénégal."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le front du Sud : Tekrour et Ghana",
+            "contenu": [
+              "Au sud, **Abou Bakr** conduit les troupes vers le Sahel. Il s’allie avec le **Tekrour**, royaume de la vallée du Sénégal déjà musulman, dont le roi **War Diabi**, mort vers 1040, avait adopté l’islam. Avec leur aide, les Almoravides combattent les Godala, rivaux des Sanhadja, et soumettent les peuples du fleuve.",
+              "Vers **1076**, ils attaquent le Ghana et prennent **Koumbi Saleh**. Les historiens débattent aujourd’hui de la nature de cette conquête : pour les uns, la ville est détruite ; pour d’autres, elle est affaiblie et voit ses marchands déménager. Quoi qu’il en soit, l’empire du Ghana perd son contrôle sur les routes de l’or."
+            ],
+            "tableau": {
+              "titre": "Les grandes dates almoravides",
+              "headers": [
+                "Date",
+                "Événement",
+                "Lieu"
+              ],
+              "rows": [
+                [
+                  "vers 1040",
+                  "Début de la guerre sainte",
+                  "Sahara occidental"
+                ],
+                [
+                  "1054",
+                  "Prise de Sijilmassa et d’Aoudaghost",
+                  "Sahara et Maroc"
+                ],
+                [
+                  "vers 1070",
+                  "Fondation de Marrakech",
+                  "Maroc"
+                ],
+                [
+                  "1076",
+                  "Campagne contre le Ghana",
+                  "Sahel"
+                ],
+                [
+                  "1086",
+                  "Victoire de Zallaqa",
+                  "Espagne"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Bilan historique",
+        "introduction": [
+          "Après un siècle de gloire, le mouvement almoravide décline, mais il a profondément marqué l’Afrique du Nord et l’Afrique de l’Ouest."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un empire qui s’affaiblit",
+            "contenu": [
+              "Au XIIe siècle, les Almoravides s’affaiblissent. Leur empire, trop vaste, est miné par des révoltes de tribus, par les attaques des chrétiens en Espagne et par un mouvement rival, celui des **Almohades**, qui prend Marrakech en **1147**. Les Almoravides disparaissent comme puissance politique, mais leurs descendants continuent de vivre au Maroc et en Mauritanie.",
+              "Leur souvenir reste vivant en Mauritanie et dans la vallée du fleuve Sénégal, où la tradition garde la mémoire de ces moines-soldats venus du désert. Cette histoire rappelle que le Sahara a longtemps relié, et non séparé, les peuples du Nord et du Sud."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Conséquences pour l’Afrique de l’Ouest",
+            "contenu": [
+              "Au Sahel, les Almoravides renforcent l’**islam** : de nombreux chefs et marchands adoptent une pratique plus rigoureuse, des écoles coraniques se développent et l’arabe gagne du terrain. Les liens entre le **Maghreb** et l’**Afrique occidentale** deviennent plus étroits : on échange des savants, des livres et des marchandises. Sur le plan politique, le Ghana s’affaiblit, ce qui permet à d’autres puissances, comme le Sosso puis le Mali, de s’affirmer.",
+              "Sur le fleuve Sénégal, le **Tekrour**, allié des Almoravides, gagne en prestige. C’est un des premiers pays africains au sud du Sahara dont les rois sont musulmans, et c’est de cette région que partiront plus tard de grands savants et de grands marabouts."
+            ],
+            "methode": {
+              "titre": "Faire le bilan d’un mouvement historique",
+              "etapes": [
+                "Rappeler son origine et son chef.",
+                "Citer ses conquêtes avec leurs dates.",
+                "Relever ses effets politiques et religieux.",
+                "Conclure par ce qui reste aujourd’hui."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Durée entre deux dates",
+                "enonce": "Combien d’années séparent la prise de Sijilmassa (1054) de la bataille de Zallaqa (1086) ?",
+                "etapes": [
+                  "On soustrait : $1086 - 1054 = 32$."
+                ],
+                "conclusion": "Trente-deux ans séparent ces deux événements : en une génération, les Almoravides passent du Sahara à l’Espagne."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Expliquer le nom",
+        "enonce": "D’où vient le nom « Almoravides » et que signifie-t-il ?",
+        "corrige_etapes": [
+          "Il vient de l’arabe al-Mourabitoun, « ceux du ribat ».",
+          "Le ribat est un couvent fortifié où les disciples étudient et s’entraînent au combat.",
+          "Le nom rappelle donc l’origine religieuse et militaire du mouvement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer les chefs",
+        "enonce": "Citez le chef spirituel et deux chefs militaires des Almoravides.",
+        "corrige_etapes": [
+          "Le chef spirituel est Abdallah ibn Yacin, mort en 1059.",
+          "Deux chefs militaires sont Abou Bakr ibn Omar et Youssef ibn Tachfin.",
+          "Youssef ibn Tachfin développe Marrakech et remporte Zallaqa en 1086."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Marrakech est fondée vers 1070 et prise par les Almohades en 1147. Combien d’années durent les Almoravides à Marrakech ?",
+        "corrige_etapes": [
+          "On soustrait : $1147 - 1070 = 77$ ans.",
+          "La domination almoravide à Marrakech dure donc soixante-dix-sept ans.",
+          "C’est une durée courte à l’échelle de l’histoire, mais suffisante pour marquer le Maroc."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi les routes de l’or ?",
+        "enonce": "Pourquoi les Almoravides cherchent-ils à contrôler Sijilmassa et Aoudaghost ?",
+        "corrige_etapes": [
+          "Ces villes sont des étapes essentielles sur les routes du commerce transsaharien.",
+          "Elles permettent de contrôler l’or qui vient du Sud et le sel qui vient du Nord.",
+          "Contrôler ces routes donne richesse et puissance, donc les moyens de poursuivre la conquête."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le rôle du Tekrour",
+        "enonce": "Pourquoi le Tekrour est-il un allié important des Almoravides ?",
+        "corrige_etapes": [
+          "Le Tekrour est un royaume de la vallée du fleuve Sénégal déjà musulman depuis le début du XIe siècle.",
+          "Il partage leur foi et connaît bien la région du fleuve.",
+          "Son appui permet aux Almoravides de vaincre les Godala et d’avancer vers le Ghana."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un mouvement réformateur",
+        "enonce": "Sujet : racontez la naissance et les conquêtes des Almoravides, puis montrez leurs conséquences en Afrique de l’Ouest.",
+        "corrige_etapes": [
+          "Introduction : au XIe siècle, des Berbères sanhadja du Sahara fondent un mouvement religieux autour d’un ribat, sous la direction d’Abdallah ibn Yacin.",
+          "Première partie : ils prennent Sijilmassa et Aoudaghost (1054), fondent Marrakech (vers 1070) et battent les chrétiens à Zallaqa (1086) ; au sud, avec le Tekrour, ils attaquent le Ghana vers 1076.",
+          "Deuxième partie : ils renforcent l’islam et les liens avec le Maghreb, et affaiblissent le Ghana, ce qui ouvre la voie à d’autres puissances.",
+          "Conclusion : vaincus par les Almohades en 1147, ils laissent une trace durable dans la religion et le commerce du Sahel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie « Almoravides » ?",
+        "options": [
+          "Ceux du ribat",
+          "Les marchands de sel",
+          "Les rois de l’or",
+          "Les gardiens de la Kaaba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Al-Mourabitoun, « ceux du ribat »."
+      },
+      {
+        "question": "Qui est le chef spirituel du mouvement ?",
+        "options": [
+          "Abdallah ibn Yacin",
+          "Soundjata Keïta",
+          "Askia Mohamed",
+          "Haroun al-Rachid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un docteur de la loi."
+      },
+      {
+        "question": "Quelle ville est fondée vers 1070 ?",
+        "options": [
+          "Marrakech",
+          "Tombouctou",
+          "Koumbi Saleh",
+          "Bagdad"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marrakech devient capitale."
+      },
+      {
+        "question": "Quelle bataille de 1086 est une victoire en Espagne ?",
+        "options": [
+          "Zallaqa",
+          "Tondibi",
+          "Kirina",
+          "Poitiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zallaqa, ou Sagrajas."
+      },
+      {
+        "question": "Quel peuple berbère est à l’origine du mouvement ?",
+        "options": [
+          "Les Sanhadja",
+          "Les Soninkés",
+          "Les Wolofs",
+          "Les Lombards"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Lamtouna et les Godala sont des Sanhadja."
+      },
+      {
+        "question": "Quelle ville du Sahara prennent-ils en 1054 ?",
+        "options": [
+          "Sijilmassa",
+          "Niani",
+          "Gao",
+          "Djenné"
+        ],
+        "correctIndex": 0,
+        "explanation": "Étape majeure des caravanes."
+      },
+      {
+        "question": "Quel royaume du Sénégal est leur allié ?",
+        "options": [
+          "Le Tekrour",
+          "Le Mali",
+          "Le Sosso",
+          "Le Bénin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Tekrour, déjà musulman."
+      },
+      {
+        "question": "Quel empire est affaibli vers 1076 ?",
+        "options": [
+          "Le Ghana",
+          "Le Mali",
+          "Le Songhaï",
+          "Aksoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Koumbi Saleh est attaquée."
+      },
+      {
+        "question": "Quel mouvement rival prend Marrakech en 1147 ?",
+        "options": [
+          "Les Almohades",
+          "Les Abbassides",
+          "Les Omeyyades",
+          "Les Mossis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Almohades renversent les Almoravides."
+      },
+      {
+        "question": "Que désigne un ribat ?",
+        "options": [
+          "Un couvent fortifié",
+          "Un fleuve",
+          "Une monnaie",
+          "Un tissu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu de prière, d’étude et de combat."
+      },
+      {
+        "question": "Quelle conséquence au Sahel ?",
+        "options": [
+          "Un islam renforcé et des liens avec le Maghreb",
+          "La disparition de l’islam",
+          "La fin du commerce",
+          "L’arrivée de l’imprimerie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écoles coraniques et échanges de savants."
+      }
+    ],
+    "fiche_memo": [
+      "Vers 1040, les Sanhadja du Sahara fondent un mouvement religieux autour d’un ribat sous Abdallah ibn Yacin.",
+      "Almoravides signifie « ceux du ribat » (al-Mourabitoun).",
+      "1054 : prise de Sijilmassa et d’Aoudaghost ; vers 1070 : fondation de Marrakech ; 1086 : Zallaqa.",
+      "Au sud, alliés du Tekrour, ils attaquent le Ghana vers 1076.",
+      "1147 : les Almohades prennent Marrakech.",
+      "Conséquences : islam renforcé, liens Maghreb–Afrique de l’Ouest, affaiblissement du Ghana."
+    ],
+    "lexique": [
+      {
+        "terme": "Almoravides",
+        "definition": "Mouvement berbère réformateur né au Sahara au XIe siècle."
+      },
+      {
+        "terme": "Ribat",
+        "definition": "Couvent fortifié où l’on prie, étudie et s’entraîne au combat."
+      },
+      {
+        "terme": "Sanhadja",
+        "definition": "Confédération de tribus berbères du Sahara occidental."
+      },
+      {
+        "terme": "Sijilmassa",
+        "definition": "Grande étape caravanière au nord du Sahara."
+      },
+      {
+        "terme": "Almohades",
+        "definition": "Mouvement rival qui renverse les Almoravides en 1147."
+      },
+      {
+        "terme": "Tekrour",
+        "definition": "Royaume de la vallée du Sénégal, allié des Almoravides."
+      },
+      {
+        "terme": "Réforme",
+        "definition": "Changement qui vise à corriger des pratiques jugées mauvaises."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie Almoravides ?",
+        "back": "Ceux du ribat."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1054 ?",
+        "back": "Prise de Sijilmassa et d’Aoudaghost."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1086 ?",
+        "back": "Victoire de Zallaqa en Espagne."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle ville fondent-ils vers 1070 ?",
+        "back": "Marrakech."
+      },
+      {
+        "tag": "Allié",
+        "front": "Quel allié a le mouvement au Sénégal ?",
+        "back": "Le Tekrour."
+      },
+      {
+        "tag": "Fin",
+        "front": "Qui renverse les Almoravides en 1147 ?",
+        "back": "Les Almohades."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Comprendre la naissance au XIe siècle d’un mouvement réformateur parmi les Berbères du Sahara, suivre ses conquêtes vers le Maroc, l’Espagne et le Sahel, et mesurer ses conséquences pour l’Afrique de l’Ouest.",
+    "schemas": [
+      {
+        "id": "5e-hist-07-frise",
+        "titre": "Les Almoravides en cinq dates",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Expansion des Almoravides : naissance au Sahara occidental vers 1040, prise de Sijilmassa en 1054, fondation de Marrakech vers 1070, victoire de Zallaqa en 1086, campagnes vers le Sud contre le Ghana vers 1076\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les Almoravides : du ribat à Marrakech</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"200\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"330\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"460\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"590\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"70\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1040</text><text x=\"200\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1054</text><text x=\"330\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1070</text><text x=\"460\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1076</text><text x=\"590\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1086</text>\n  <rect x=\"10\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ribat</text><text x=\"70\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d’Abdallah</text><text x=\"70\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ibn Yacin</text>\n  <rect x=\"140\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"200\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prise de</text><text x=\"200\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sijilmassa et</text><text x=\"200\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d’Aoudaghost</text>\n  <rect x=\"270\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"330\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marrakech</text><text x=\"330\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fondée au</text><text x=\"330\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maroc</text>\n  <rect x=\"400\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Campagne au</text><text x=\"460\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sud contre</text><text x=\"460\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le Ghana</text>\n  <rect x=\"530\" y=\"145\" width=\"120\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"590\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Zallaqa</text><text x=\"590\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">victoire en</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Espagne</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Deux fronts : le Nord (Maroc, Espagne) et le Sud (Sahel)</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chef spirituel : Abdallah ibn Yacin | chefs militaires : Abou Bakr et Youssef ibn Tachfin</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Vers 1040 : naissance du mouvement autour du ribat d’Abdallah ibn Yacin."
+          },
+          {
+            "num": 2,
+            "label": "1054 : prise de Sijilmassa et d’Aoudaghost, deux étapes des caravanes."
+          },
+          {
+            "num": 3,
+            "label": "Vers 1070 : fondation de Marrakech, devenue capitale."
+          },
+          {
+            "num": 4,
+            "label": "1076 : campagne contre le Ghana ; 1086 : victoire de Zallaqa en Espagne."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-08-empire-mali",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 8,
+    "titre_chapitre": "L’empire du Mali",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Raconter la fondation de l’empire du Mali par Soundjata Keïta après Kirina (vers 1235).",
+      "Expliquer l’importance de la charte de Kouroukan Fouga et l’organisation du royaume.",
+      "Décrire l’apogée de l’empire sous Kankou Moussa au XIVe siècle.",
+      "Expliquer les causes du déclin aux XVe et XVIe siècles."
+    ],
+    "prerequis": [
+      "L’empire du Ghana et le commerce de l’or.",
+      "Lire une frise chronologique.",
+      "Situer le fleuve Sénégal et le fleuve Niger sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel peuple est à l’origine de l’empire du Mali ?",
+        "options": [
+          "Les Mandingues",
+          "Les Francs",
+          "Les Perses",
+          "Les Aztèques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soundjata Keïta est un prince mandingue."
+      },
+      {
+        "question": "Quel est le nom du chef vaincu à Kirina ?",
+        "options": [
+          "Soumaoro Kanté",
+          "Askia Mohamed",
+          "Sonni Ali Ber",
+          "Ezana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soumaoro Kanté est le roi du Sosso."
+      },
+      {
+        "question": "Quel empereur fait un grand pèlerinage à La Mecque en 1324 ?",
+        "options": [
+          "Kankou Moussa",
+          "Soundjata Keïta",
+          "Charlemagne",
+          "Haroun al-Rachid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kankou Moussa, ou Mansa Moussa."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Soundjata Keïta et la naissance de l’empire",
+        "introduction": [
+          "Après le déclin du Ghana, l’Afrique de l’Ouest connaît une période de rivalités entre royaumes. C’est dans ce contexte qu’un prince mandingue, **Soundjata Keïta**, rassemble les clans et fonde l’empire du **Mali**, l’un des plus vastes de son temps."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un royaume sous la menace du Sosso",
+            "contenu": [
+              "Le **Mali**, à l’origine, est un petit royaume des Mandingues, situé dans la haute vallée du Niger, entre le Sénégal et le Niger. Les **Keïta** y sont la famille royale. Au début du XIIIe siècle, le roi du **Sosso**, **Soumaoro Kanté**, soumet les petits royaumes voisins et menace aussi le Mali. Il s’empare de plusieurs anciennes provinces du Ghana et cherche à contrôler les routes de l’or.",
+              "La tradition orale, transmise par les **griots**, raconte que le prince **Soundjata**, d’abord faible et exilé, devient un chef respecté. Il réunit autour de lui les clans mandingues et leurs alliés, et prépare la riposte. Les griots, gardiens de la mémoire, sont les principales sources de cette histoire : à Dakar comme dans toute la région, on les entend encore réciter l’épopée de Soundjata."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La bataille de Kirina vers 1235",
+            "contenu": [
+              "Vers **1235**, l’armée de Soundjata affronte celle de Soumaoro à **Kirina**. Soundjata, qui dispose d’une cavalerie et de nombreux archers, remporte la victoire. Le royaume du Sosso s’effondre, et les peuples soumis rejoignent le vainqueur. Soundjata devient le **mansa**, c’est-à-dire l’empereur, et installe sa capitale à **Niani**, sur le haut Niger.",
+              "Cette victoire marque la naissance de l’**empire du Mali**. Soundjata contrôle alors les régions riches en or, comme le **Bambouk** et le **Bouré**, et reprend les routes du commerce transsaharien."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Mali et Ghana. Le Ghana (Wagadou) est plus ancien et dominé par les Soninkés ; le Mali est un empire mandingue qui lui succède au XIIIe siècle. Ne confondez pas non plus le Mali ancien avec la République du Mali actuelle, qui a repris le nom mais pas les mêmes frontières. Enfin, la date de Kirina est approximative : on écrit « vers 1235 »."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-08-frise"
+        ]
+      },
+      {
+        "titre": "L’organisation de l’empire et la charte de Kouroukan Fouga",
+        "introduction": [
+          "Pour gouverner un territoire immense, Soundjata organise l’empire avec des règles communes. Les traditions orales conservent le souvenir d’une grande assemblée où ces règles sont proclamées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La charte de Kouroukan Fouga",
+            "contenu": [
+              "À **Kouroukan Fouga**, les chefs des clans alliés se réunissent autour de Soundjata. Ils proclament une **charte orale**, transmise par les griots, qui fixe des règles de vie commune. Elle affirme le respect de la vie humaine, l’entraide entre les clans, l’interdiction de maltraiter les captifs et le rôle de chaque groupe dans la société. Elle prévoit aussi des **parentés à plaisanterie** entre certains clans, pour éviter les conflits par le rire et le dialogue.",
+              "Cette charte est aujourd’hui inscrite par l’UNESCO sur la liste du patrimoine culturel immatériel de l’humanité. Elle montre qu’un grand empire africain disposait de règles de droit bien avant l’arrivée des Européens."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un empire bien administré",
+            "contenu": [
+              "Le **mansa** est le chef suprême : il commande l’armée, rend la justice et reçoit des tributs. Il s’appuie sur des **ministres** et sur des **gouverneurs** de province, souvent choisis dans les familles alliées ; les rois vaincus peuvent conserver leur place s’ils reconnaissent son autorité. L’armée est composée de cavaliers et de fantassins armés d’arcs, levés dans les clans.",
+              "L’économie repose sur l’**agriculture** (mil, riz, sorgho), l’**élevage**, l’**artisanat** et surtout le **commerce de l’or et du sel**. Les marchands, appelés **dioulas**, parcourent les routes et fondent des comptoirs dans toute la région. Les impôts sur le passage des marchandises enrichissent l’État."
+            ],
+            "tableau": {
+              "titre": "L’organisation de l’empire du Mali",
+              "headers": [
+                "Domaine",
+                "Éléments",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Pouvoir",
+                  "Le mansa, ses ministres, les gouverneurs",
+                  "Gouverner, rendre la justice, lever l’impôt"
+                ],
+                [
+                  "Droit",
+                  "Charte de Kouroukan Fouga",
+                  "Maintenir la paix entre les clans"
+                ],
+                [
+                  "Armée",
+                  "Cavaliers, archers",
+                  "Défendre et agrandir l’empire"
+                ],
+                [
+                  "Économie",
+                  "Mil, riz, or, sel, cuivre",
+                  "Enrichir l’État et nourrir la population"
+                ],
+                [
+                  "Mémoire",
+                  "Les griots",
+                  "Transmettre l’histoire et les lois"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’apogée sous Kankou Moussa et le déclin",
+        "introduction": [
+          "Au XIVe siècle, l’empire du Mali atteint sa plus grande extension sous l’empereur Kankou Moussa, puis il s’affaiblit progressivement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Kankou Moussa, empereur de 1312 à 1337",
+            "contenu": [
+              "Sous **Kankou Moussa**, aussi appelé **Mansa Moussa**, l’empire s’étend de l’**océan Atlantique**, aux embouchures du Sénégal et de la Gambie, jusqu’à la **boucle du Niger** avec Gao et Tombouctou. Il couvre plusieurs régions de l’actuel Sénégal, ce qui lie directement le Mali à notre histoire nationale. Les mines d’or du Bambouk et du Bouré font du Mali l’un des États les plus riches du monde.",
+              "En **1324**, Kankou Moussa accomplit le **pèlerinage de La Mecque** avec une immense suite de plusieurs milliers de personnes. Il distribue tant d’or au **Caire** que le prix du métal y baisse pendant plusieurs années. Ce voyage fait connaître le Mali au monde musulman et en Europe, où il figure sur des cartes du XIVe siècle."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un rayonnement culturel",
+            "contenu": [
+              "Au retour de La Mecque, Kankou Moussa ramène des savants, des architectes et des livres. Le poète et architecte **Es-Saheli** construit des mosquées à **Gao** et à **Tombouctou**, comme la mosquée de **Djinguereber**. Tombouctou devient un grand centre de commerce, d’études et de religion, avec des écoles coraniques et des bibliothèques de manuscrits."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Les causes du déclin",
+            "contenu": [
+              "Après Kankou Moussa, plusieurs facteurs affaiblissent l’empire. Les **querelles de succession** opposent les héritiers du trône. Les provinces éloignées, comme le **Tekrour** ou **Gao**, cherchent à se rendre indépendantes. Les **Touaregs** prennent Tombouctou, et les **Mossis** attaquent par le Sud. Enfin, le royaume **songhaï** devient plus puissant et conquiert une grande partie de l’empire au XVe siècle.",
+              "Au XVIe siècle, le Mali n’est plus qu’un petit royaume à l’ouest du Niger. Mais son souvenir reste vivant dans les traditions des peuples mandingues, dont ceux du sud du Sénégal et de la Casamance."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’un règne",
+                "enonce": "Kankou Moussa règne de 1312 à 1337. Combien d’années dure son règne ?",
+                "etapes": [
+                  "On soustrait la date de début à la date de fin : $1337 - 1312 = 25$."
+                ],
+                "conclusion": "Le règne de Kankou Moussa dure vingt-cinq ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Identifier les acteurs",
+        "enonce": "Qui est Soumaoro Kanté et qui est Soundjata Keïta ?",
+        "corrige_etapes": [
+          "Soumaoro Kanté est le roi du Sosso, qui soumet les royaumes voisins au début du XIIIe siècle.",
+          "Soundjata Keïta est le prince mandingue qui le bat à Kirina vers 1235.",
+          "Après sa victoire, Soundjata devient le premier mansa de l’empire du Mali."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Définir un mot",
+        "enonce": "Que désigne le mot « griot » et pourquoi est-il important pour connaître l’histoire du Mali ?",
+        "corrige_etapes": [
+          "Le griot est un artiste et un historien oral qui conserve la mémoire des familles et des royaumes.",
+          "Il récite les épopées, comme celle de Soundjata, et transmet les règles de la charte de Kouroukan Fouga.",
+          "Il est donc une source essentielle pour une histoire transmise surtout à l’oral."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un écart",
+        "enonce": "Entre la bataille de Kirina (vers 1235) et le début du règne de Kankou Moussa (1312), combien d’années s’écoulent ?",
+        "corrige_etapes": [
+          "On soustrait : $1312 - 1235 = 77$.",
+          "Il s’écoule donc environ soixante-dix-sept ans.",
+          "Le résultat est approximatif, car la date de Kirina est elle-même approximative."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les richesses du Mali",
+        "enonce": "Citez trois sources de richesse de l’empire du Mali et expliquez comment elles profitent à l’État.",
+        "corrige_etapes": [
+          "L’or du Bambouk et du Bouré, échangé contre du sel et d’autres produits du Nord.",
+          "L’agriculture (mil, riz) et l’élevage, qui nourrissent la population et les armées.",
+          "Les taxes sur le passage des marchandises, perçues par le mansa, qui financent l’armée et l’administration."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le pèlerinage de 1324",
+        "enonce": "Pourquoi le pèlerinage de Kankou Moussa en 1324 est-il important pour l’histoire du Mali ?",
+        "corrige_etapes": [
+          "Il fait connaître la richesse et la puissance du Mali au monde musulman et jusqu’en Europe.",
+          "L’or distribué au Caire fait baisser le prix du métal, ce qui frappe les contemporains.",
+          "Au retour, l’empereur ramène des savants et des architectes, comme Es-Saheli, qui développent les mosquées et les écoles de Tombouctou."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Naissance, apogée et déclin du Mali",
+        "enonce": "Sujet : racontez la naissance de l’empire du Mali, décrivez son apogée sous Kankou Moussa, puis expliquez les causes de son déclin.",
+        "corrige_etapes": [
+          "Introduction : au XIIIe siècle, après le déclin du Ghana, un prince mandingue, Soundjata Keïta, fonde l’empire du Mali.",
+          "Première partie : vers 1235, il bat Soumaoro Kanté à Kirina, proclame la charte de Kouroukan Fouga et installe sa capitale à Niani.",
+          "Deuxième partie : sous Kankou Moussa (1312–1337), l’empire s’étend de l’Atlantique à la boucle du Niger ; le pèlerinage de 1324 et les mosquées d’Es-Saheli en font un modèle de richesse et de culture.",
+          "Troisième partie : aux XVe et XVIe siècles, les querelles de succession, les révoltes de provinces, les attaques des Touaregs et des Mossis et la montée du Songhaï affaiblissent le Mali.",
+          "Conclusion : le Mali disparaît comme grande puissance, mais il laisse un héritage durable : le droit oral, le prestige de Tombouctou et la mémoire des griots."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui fonde l’empire du Mali ?",
+        "options": [
+          "Soundjata Keïta",
+          "Askia Mohamed",
+          "Sonni Ali Ber",
+          "Ouédraogo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soundjata Keïta après Kirina."
+      },
+      {
+        "question": "Où se déroule la bataille décisive contre Soumaoro Kanté ?",
+        "options": [
+          "Kirina",
+          "Tondibi",
+          "Zallaqa",
+          "Poitiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 1235."
+      },
+      {
+        "question": "Quelle est la capitale de Soundjata ?",
+        "options": [
+          "Niani",
+          "Marrakech",
+          "Gao",
+          "Koumbi Saleh"
+        ],
+        "correctIndex": 0,
+        "explanation": "Niani, sur le haut Niger."
+      },
+      {
+        "question": "Comment s’appelle l’empereur du Mali ?",
+        "options": [
+          "Le mansa",
+          "L’alafin",
+          "Le mogho naba",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mansa signifie empereur ou roi."
+      },
+      {
+        "question": "Que proclame l’assemblée de Kouroukan Fouga ?",
+        "options": [
+          "Une charte orale",
+          "Un traité de paix avec Rome",
+          "Une nouvelle monnaie",
+          "Une loi écrite sur papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "La charte est transmise par les griots."
+      },
+      {
+        "question": "Quel empereur fait le pèlerinage de 1324 ?",
+        "options": [
+          "Kankou Moussa",
+          "Soundjata Keïta",
+          "Abdallah ibn Yacin",
+          "Sonni Ali Ber"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi appelé Mansa Moussa."
+      },
+      {
+        "question": "Dans quelle ville d’Égypte distribue-t-il de l’or ?",
+        "options": [
+          "Le Caire",
+          "Fès",
+          "Tunis",
+          "Alger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le prix de l’or y baisse."
+      },
+      {
+        "question": "Qui construit des mosquées à Gao et à Tombouctou ?",
+        "options": [
+          "Es-Saheli",
+          "Ibn Battuta",
+          "Al-Bakri",
+          "Haroun al-Rachid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Architecte et poète rapporté par Kankou Moussa."
+      },
+      {
+        "question": "Comment s’appellent les marchands qui parcourent les routes du commerce ?",
+        "options": [
+          "Les dioulas",
+          "Les griots",
+          "Les mansas",
+          "Les califes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les dioulas sont des commerçants."
+      },
+      {
+        "question": "Quel royaume devient plus puissant que le Mali au XVe siècle ?",
+        "options": [
+          "Le Songhaï",
+          "Le Ghana",
+          "Aksoum",
+          "Byzance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Songhaï conquiert une grande partie de l’empire."
+      },
+      {
+        "question": "Quelle ville est un grand centre de savoir sous le Mali ?",
+        "options": [
+          "Tombouctou",
+          "Dakar",
+          "Rome",
+          "Bagdad"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écoles coraniques et manuscrits."
+      }
+    ],
+    "fiche_memo": [
+      "Vers 1235, Soundjata Keïta bat Soumaoro Kanté à Kirina et fonde l’empire du Mali ; capitale : Niani.",
+      "La charte de Kouroukan Fouga est une charte orale qui organise la vie commune entre les clans.",
+      "Le mansa gouverne avec des ministres et des gouverneurs ; les griots gardent la mémoire.",
+      "Kankou Moussa règne de 1312 à 1337 ; son pèlerinage de 1324 fait connaître le Mali.",
+      "Es-Saheli construit des mosquées à Gao et à Tombouctou.",
+      "Le Mali décline aux XVe et XVIe siècles : querelles internes, attaques, essor du Songhaï."
+    ],
+    "lexique": [
+      {
+        "terme": "Mansa",
+        "definition": "Titre de l’empereur du Mali."
+      },
+      {
+        "terme": "Griot",
+        "definition": "Artiste et historien oral qui conserve la mémoire d’un peuple."
+      },
+      {
+        "terme": "Kouroukan Fouga",
+        "definition": "Assemblée où est proclamée la charte orale de Soundjata."
+      },
+      {
+        "terme": "Dioula",
+        "definition": "Marchand qui parcourt les routes du commerce en Afrique de l’Ouest."
+      },
+      {
+        "terme": "Tribut",
+        "definition": "Impôt versé à un souverain par un peuple soumis."
+      },
+      {
+        "terme": "Pèlerinage",
+        "definition": "Voyage religieux vers un lieu saint, ici La Mecque."
+      },
+      {
+        "terme": "Mandingues",
+        "definition": "Peuples d’Afrique de l’Ouest à l’origine de l’empire du Mali."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand a lieu la bataille de Kirina ?",
+        "back": "Vers 1235."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui fonde l’empire du Mali ?",
+        "back": "Soundjata Keïta."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la capitale de Soundjata ?",
+        "back": "Niani."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un griot ?",
+        "back": "Un historien oral qui transmet la mémoire."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Kankou Moussa fait-il son pèlerinage ?",
+        "back": "En 1324."
+      },
+      {
+        "tag": "Cause",
+        "front": "Citez une cause du déclin du Mali.",
+        "back": "Querelles de succession ou essor du Songhaï."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Raconter la naissance de l’empire du Mali après la victoire de Soundjata Keïta à Kirina, comprendre son organisation grâce à la charte de Kouroukan Fouga, puis décrire son apogée sous Kankou Moussa et son déclin.",
+    "schemas": [
+      {
+        "id": "5e-hist-08-frise",
+        "titre": "Frise : de Kirina au déclin du Mali",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’empire du Mali : Kirina vers 1235, règne de Kankou Moussa de 1312 à 1337, pèlerinage de 1324, déclin aux XVe et XVIe siècles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire du Mali : de Kirina au déclin</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"80\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"250\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"400\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"560\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">vers 1235</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1312</text><text x=\"400\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1324</text><text x=\"560\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">XVe–XVIe s.</text>\n  <rect x=\"15\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Victoire de</text><text x=\"80\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soundjata Keïta</text><text x=\"80\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Kirina</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Niani</text>\n  <rect x=\"185\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"250\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Début du règne</text><text x=\"250\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de Kankou Moussa</text><text x=\"250\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">jusqu’en 1337</text><text x=\"250\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Apogée</text>\n  <rect x=\"335\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"400\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pèlerinage à</text><text x=\"400\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La Mecque</text><text x=\"400\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or au Caire</text><text x=\"400\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Es-Saheli bâtisseur</text>\n  <rect x=\"495\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"560\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déclin</text><text x=\"560\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Querelles de</text><text x=\"560\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">succession,</text><text x=\"560\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">essor du Songhaï</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un empire qui va de l’Atlantique à la boucle du Niger</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or du Bambouk et du Bouré | sel du Sahara | capitale Niani puis Tombouctou comme centre savant</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Vers 1235 : Soundjata Keïta bat Soumaoro Kanté à Kirina et fonde l’empire ; capitale Niani."
+          },
+          {
+            "num": 2,
+            "label": "1312–1337 : règne de Kankou Moussa, apogée de l’empire."
+          },
+          {
+            "num": 3,
+            "label": "1324 : pèlerinage à La Mecque, avec de l’or distribué au Caire ; Es-Saheli construit des mosquées."
+          },
+          {
+            "num": 4,
+            "label": "XVe–XVIe siècles : déclin face aux querelles internes et à la puissance du Songhaï."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-09-empire-sonrhai",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 9,
+    "titre_chapitre": "L’empire sonrhaï",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer l’empire sonrhaï autour de Gao et de la boucle du Niger aux XVe et XVIe siècles.",
+      "Comparer l’action conquérante de Sonni Ali Ber et l’œuvre organisatrice d’Askia Mohamed.",
+      "Décrire le rôle de Tombouctou, de Djenné et de Sankoré.",
+      "Expliquer la chute de l’empire à la bataille de Tondibi en 1591."
+    ],
+    "prerequis": [
+      "L’empire du Mali et Kankou Moussa.",
+      "Situer le fleuve Niger.",
+      "Lire une frise chronologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle ville est la capitale de l’empire sonrhaï ?",
+        "options": [
+          "Gao",
+          "Niani",
+          "Koumbi Saleh",
+          "Marrakech"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gao, sur le Niger."
+      },
+      {
+        "question": "Quel fleuve traverse l’empire sonrhaï ?",
+        "options": [
+          "Le Niger",
+          "Le Nil",
+          "Le Rhône",
+          "La Seine"
+        ],
+        "correctIndex": 0,
+        "explanation": "La boucle du Niger est le cœur de l’empire."
+      },
+      {
+        "question": "Quelle arme décide de la bataille de Tondibi ?",
+        "options": [
+          "L’arquebuse",
+          "L’arc",
+          "Le bouclier",
+          "La lance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les armes à feu marocaines."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Sonni Ali Ber, le bâtisseur d’empire",
+        "introduction": [
+          "Au XVe siècle, le Mali s’affaiblit et un autre royaume prend la première place dans la boucle du Niger : le **Songhaï**. Son empire devient le plus vaste de l’Afrique de l’Ouest avant l’arrivée des armes à feu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Du royaume de Gao à l’empire",
+            "contenu": [
+              "Le **Songhaï** est un peuple installé autour de **Gao**, sur le moyen Niger. Soumis un temps au Mali, ce royaume profite de l’affaiblissement de son voisin pour retrouver sa liberté. Le chef de la dynastie des **Sonni**, **Sonni Ali Ber**, devient roi en **1464** et décide d’agrandir ses territoires.",
+              "Sonni Ali Ber règne jusqu’en **1492** et conduit presque chaque année une campagne militaire. Il s’appuie sur une **cavalerie** rapide et sur une **flottille de pirogues** qui lui permet de contrôler le fleuve Niger, véritable autoroute de l’époque."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des conquêtes décisives",
+            "contenu": [
+              "En **1468**, Sonni Ali Ber prend **Tombouctou**, grande ville de commerce et de savoir, alors dominée par les Touaregs. Il s’empare ensuite de **Djenné**, après un long siège, puis repousse les attaques des **Mossis** et des Peuls. L’empire s’étend ainsi sur le Niger, du Sahara au sud de Djenné.",
+              "Sonni Ali Ber est un chef de guerre redouté. Les savants de Tombouctou, victimes de sa sévérité, le jugent dur ; les traditions orales, au contraire, gardent de lui l’image d’un magicien et d’un stratège. Il meurt accidentellement en **1492**, en revenant d’une campagne. Les chercheurs retiennent surtout son sens de l’organisation militaire : il contrôle les rives du Niger, impose son autorité aux ports fluviaux et s’assure ainsi les richesses du commerce."
+            ],
+            "attention": "Méthode et pièges fréquents : les sources écrites sur Sonni Ali Ber viennent surtout de savants de Tombouctou qui lui étaient hostiles, tandis que les griots racontent sa gloire. Pour juger un personnage, il faut donc comparer les points de vue. Ne confondez pas Songhaï, Sonrhaï et Sonni : les deux premiers désignent le peuple et l’empire (avec des orthographes différentes), le troisième est le nom d’une dynastie."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-09-frise"
+        ]
+      },
+      {
+        "titre": "Askia Mohamed et l’apogée de l’empire",
+        "introduction": [
+          "Après la mort de Sonni Ali Ber, un de ses généraux prend le pouvoir et fonde une nouvelle dynastie : celle des Askia."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un souverain organisateur",
+            "contenu": [
+              "**Askia Mohamed**, aussi appelé Mohamed Ture, renverse le fils de Sonni Ali Ber en **1493**. Il règne jusqu’en **1528**. Musulman fervent, il effectue en **1496-1497** un pèlerinage à La Mecque, qui rappelle celui de Kankou Moussa, et reçoit le titre de **calife du Soudan**. Il s’entoure de savants, de juges et de conseillers, et consulte régulièrement les grands marabouts de Tombouctou avant de prendre ses décisions. Ce pèlerinage lui donne un grand prestige dans tout le monde musulman.",
+              "Il divise l’empire en **provinces**, confiées à des gouverneurs appelés **fari**, et nomme des ministres pour les finances, la justice et l’armée. Il crée une **armée permanente** et une flotte, uniformise les **poids et mesures** et surveille les marchés pour faciliter le commerce."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Tombouctou, Djenné et Gao : villes de savoir",
+            "contenu": [
+              "Sous les Askia, les villes du Niger connaissent leur âge d’or. À **Tombouctou**, l’université de **Sankoré** accueille des étudiants venus de toute la région ; on y enseigne le droit, la théologie, l’astronomie et les mathématiques. Les savants copient des **manuscrits** conservés aujourd’hui dans des bibliothèques de famille. **Djenné**, bâtie en terre, est célèbre pour sa grande mosquée et ses marchés. **Gao** reste la capitale politique et l’une des plus grandes cités du Soudan.",
+              "L’empire s’étend alors, à l’ouest, jusqu’aux confins de la vallée du Sénégal et, à l’est, jusqu’au pays haoussa, et du Sahara au nord jusqu’aux forêts du sud. Les marchands vendent de l’**or**, du **sel**, des **esclaves**, de la **cola**, des tissus et des produits du cuir. Les dioulas, héritiers de ceux du Mali, relient les villes du Niger aux pistes du Sahara et aux régions forestières du sud, ce qui fait circuler les marchandises comme les idées."
+            ],
+            "tableau": {
+              "titre": "Comparer Sonni Ali Ber et Askia Mohamed",
+              "headers": [
+                "Critère",
+                "Sonni Ali Ber",
+                "Askia Mohamed"
+              ],
+              "rows": [
+                [
+                  "Règne",
+                  "1464–1492",
+                  "1493–1528"
+                ],
+                [
+                  "Rôle principal",
+                  "Conquérant",
+                  "Organisateur"
+                ],
+                [
+                  "Action",
+                  "Prise de Tombouctou et de Djenné",
+                  "Provinces, fari, armée permanente"
+                ],
+                [
+                  "Religion",
+                  "Rapports difficiles avec les savants",
+                  "Pèlerinage, protection des savants"
+                ],
+                [
+                  "Héritage",
+                  "Un empire immense",
+                  "Un empire stable et savant"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La chute : la bataille de Tondibi (1591)",
+        "introduction": [
+          "Après Askia Mohamed, l’empire est secoué par des querelles de famille. Les successeurs luttent entre eux, ce qui l’affaiblit au moment où une menace venue du Nord se précise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les ambitions du Maroc",
+            "contenu": [
+              "À la fin du XVIe siècle, le sultan du **Maroc**, Ahmed al-Mansour, veut contrôler les routes de l’**or** du Soudan et les **salines de Teghazza**, au cœur du Sahara. Il organise une expédition de plusieurs milliers d’hommes, équipés d’**arquebuses** et de canons, sous les ordres d’un chef d’origine espagnole, **Djouder**.",
+              "L’armée traverse le Sahara en plusieurs mois, au prix de lourdes pertes. Elle arrive près de Gao avec des soldats épuisés, mais bien armés. Le sultan espère que l’or du Soudan financera sa cour et ses armées."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La défaite de Tondibi",
+            "contenu": [
+              "En **1591**, à **Tondibi**, l’armée de l’empereur Askia Ishaq II affronte les Marocains. Les Songhaï ont l’avantage du nombre et leur cavalerie est puissante, mais ils combattent avec des lances, des arcs et des boucliers. Face aux **armes à feu**, ils sont vaincus. Gao et Tombouctou sont prises.",
+              "L’empire éclate en plusieurs **principautés**. Les Marocains installent une garnison à Tombouctou, mais leur domination reste fragile. Le commerce transsaharien décline peu à peu, tandis que les Européens se tournent vers la côte atlantique, de Gorée à Saint-Louis."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée de la dynastie des Askia",
+                "enonce": "Askia Mohamed arrive au pouvoir en 1493 et l’empire tombe en 1591. Combien d’années s’écoulent ?",
+                "etapes": [
+                  "On soustrait : $1591 - 1493 = 98$."
+                ],
+                "conclusion": "Il s’écoule environ quatre-vingt-dix-huit ans, soit près d’un siècle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer l’empire",
+        "enonce": "Citez le fleuve et la capitale de l’empire sonrhaï, puis trois villes importantes.",
+        "corrige_etapes": [
+          "Le fleuve est le Niger, dont la boucle forme le cœur de l’empire.",
+          "La capitale est Gao.",
+          "Trois villes importantes sont Tombouctou, Djenné et Gao, centres de commerce et de savoir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Définir un mot",
+        "enonce": "Que désigne le mot « fari » dans l’empire sonrhaï ?",
+        "corrige_etapes": [
+          "Le fari est un gouverneur de province nommé par l’empereur.",
+          "Il administre le territoire, lève les impôts et commande des troupes.",
+          "Ce système est mis en place par Askia Mohamed pour mieux contrôler l’empire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un règne",
+        "enonce": "Sonni Ali Ber règne de 1464 à 1492. Combien d’années dure son règne ?",
+        "corrige_etapes": [
+          "On soustrait : $1492 - 1464 = 28$.",
+          "Son règne dure donc vingt-huit ans.",
+          "C’est un règne long, presque entièrement consacré aux campagnes militaires."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Deux souverains",
+        "enonce": "Montrez en quoi Sonni Ali Ber et Askia Mohamed ont des rôles différents.",
+        "corrige_etapes": [
+          "Sonni Ali Ber est d’abord un conquérant : il prend Tombouctou en 1468 et Djenné, grâce à la cavalerie et à la flottille.",
+          "Askia Mohamed est un organisateur : il crée des provinces dirigées par des fari, une armée permanente et unifie les poids et mesures.",
+          "Le premier construit l’empire par la guerre, le second le consolide par l’administration et protège les savants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi Tondibi ?",
+        "enonce": "Pourquoi l’armée sonrhaï est-elle vaincue à Tondibi en 1591 malgré son nombre ?",
+        "corrige_etapes": [
+          "Les Marocains disposent d’armes à feu (arquebuses, canons), inconnues des Sonrhaï.",
+          "Les cavaliers et les archers sonrhaï ne peuvent pas affronter ces armes à distance.",
+          "L’empire est aussi affaibli par des querelles de succession, ce qui réduit sa capacité de réaction."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Grandeur et chute du Songhaï",
+        "enonce": "Sujet : montrez comment l’empire sonrhaï s’est formé, comment il a été organisé, puis expliquez sa chute.",
+        "corrige_etapes": [
+          "Introduction : au XVe siècle, le royaume de Gao, ancien vassal du Mali, devient un grand empire sur la boucle du Niger.",
+          "Première partie : Sonni Ali Ber (1464–1492) prend Tombouctou en 1468 et Djenné, grâce à la cavalerie et à la flottille sur le Niger.",
+          "Deuxième partie : Askia Mohamed (1493–1528) organise l’empire en provinces dirigées par des fari, crée une armée permanente et favorise les savants de Sankoré ; l’empire connaît son apogée.",
+          "Troisième partie : en 1591, l’armée marocaine équipée d’armes à feu bat les Sonrhaï à Tondibi, et l’empire éclate.",
+          "Conclusion : l’empire disparaît, mais Tombouctou et ses manuscrits restent un héritage majeur de l’Afrique de l’Ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la capitale de l’empire sonrhaï ?",
+        "options": [
+          "Gao",
+          "Niani",
+          "Koumbi Saleh",
+          "Kairouan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gao, sur le Niger."
+      },
+      {
+        "question": "Quel roi prend Tombouctou en 1468 ?",
+        "options": [
+          "Sonni Ali Ber",
+          "Askia Mohamed",
+          "Soundjata Keïta",
+          "Kankou Moussa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sonni Ali Ber règne de 1464 à 1492."
+      },
+      {
+        "question": "Quel souverain réorganise l’empire en provinces ?",
+        "options": [
+          "Askia Mohamed",
+          "Sonni Ali Ber",
+          "Soumaoro Kanté",
+          "Youssef ibn Tachfin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Askia Mohamed règne de 1493 à 1528."
+      },
+      {
+        "question": "Comment s’appelle un gouverneur de province ?",
+        "options": [
+          "Un fari",
+          "Un griot",
+          "Un alafin",
+          "Un oba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fari administre une province."
+      },
+      {
+        "question": "Quelle université est célèbre à Tombouctou ?",
+        "options": [
+          "Sankoré",
+          "Al-Azhar",
+          "Sorbonne",
+          "Qarawiyyin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sankoré accueille des savants et des étudiants."
+      },
+      {
+        "question": "Quelle ville est célèbre pour sa mosquée en terre ?",
+        "options": [
+          "Djenné",
+          "Rome",
+          "Dakar",
+          "Marrakech"
+        ],
+        "correctIndex": 0,
+        "explanation": "La grande mosquée de Djenné."
+      },
+      {
+        "question": "Quel fleuve forme le cœur de l’empire ?",
+        "options": [
+          "Le Niger",
+          "Le Zambèze",
+          "Le Congo",
+          "Le Nil"
+        ],
+        "correctIndex": 0,
+        "explanation": "La boucle du Niger."
+      },
+      {
+        "question": "Quel pays attaque l’empire en 1591 ?",
+        "options": [
+          "Le Maroc",
+          "La France",
+          "L’Égypte",
+          "Byzance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sultan du Maroc envoie une armée."
+      },
+      {
+        "question": "Quelle bataille marque la chute de l’empire ?",
+        "options": [
+          "Tondibi",
+          "Kirina",
+          "Zallaqa",
+          "Poitiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tondibi, en 1591."
+      },
+      {
+        "question": "Quelle arme donne l’avantage aux Marocains ?",
+        "options": [
+          "L’arquebuse",
+          "L’arc",
+          "La lance",
+          "Le bouclier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les armes à feu."
+      },
+      {
+        "question": "Quel chef marocain dirige l’expédition ?",
+        "options": [
+          "Djouder",
+          "Ibn Battuta",
+          "Al-Bakri",
+          "Es-Saheli"
+        ],
+        "correctIndex": 0,
+        "explanation": "Djouder, chef de l’armée marocaine."
+      }
+    ],
+    "fiche_memo": [
+      "Sonni Ali Ber (1464–1492) conquiert : Tombouctou en 1468, puis Djenné.",
+      "Askia Mohamed (1493–1528) organise : provinces, fari, armée permanente, poids et mesures.",
+      "Tombouctou (Sankoré), Djenné et Gao sont les grandes villes de commerce et de savoir.",
+      "L’empire s’étend sur la boucle du Niger, du Sahara aux régions du sud.",
+      "1591 : défaite de Tondibi face à une armée marocaine équipée d’armes à feu ; l’empire éclate.",
+      "Le déclin du commerce transsaharien s’accompagne de l’essor des routes de la côte atlantique."
+    ],
+    "lexique": [
+      {
+        "terme": "Songhaï",
+        "definition": "Peuple et empire de la boucle du Niger, aussi écrit sonrhaï."
+      },
+      {
+        "terme": "Fari",
+        "definition": "Gouverneur de province dans l’empire sonrhaï."
+      },
+      {
+        "terme": "Askia",
+        "definition": "Titre et dynastie de souverains sonrhaï à partir de 1493."
+      },
+      {
+        "terme": "Sankoré",
+        "definition": "Mosquée-université de Tombouctou."
+      },
+      {
+        "terme": "Arquebuse",
+        "definition": "Arme à feu portative utilisée au XVIe siècle."
+      },
+      {
+        "terme": "Manuscrit",
+        "definition": "Livre copié à la main."
+      },
+      {
+        "terme": "Flottille",
+        "definition": "Ensemble de petits bateaux de guerre ou de transport."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "En quelle année Sonni Ali Ber prend-il Tombouctou ?",
+        "back": "En 1468."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est le grand organisateur de l’empire ?",
+        "back": "Askia Mohamed."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un fari ?",
+        "back": "Un gouverneur de province."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle université est célèbre à Tombouctou ?",
+        "back": "Sankoré."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand a lieu la bataille de Tondibi ?",
+        "back": "En 1591."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi les Sonrhaï sont-ils vaincus à Tondibi ?",
+        "back": "Les Marocains ont des armes à feu."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Situer l’empire songhaï (ou sonrhaï) autour de Gao et de la boucle du Niger aux XVe et XVIe siècles, comparer l’action de Sonni Ali Ber et d’Askia Mohamed, puis expliquer la chute de l’empire à Tondibi en 1591.",
+    "schemas": [
+      {
+        "id": "5e-hist-09-frise",
+        "titre": "Frise : de Sonni Ali Ber à Tondibi",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de l’empire songhaï : Tombouctou prise en 1468, règne de Sonni Ali Ber de 1464 à 1492, règne d’Askia Mohamed de 1493 à 1528, bataille de Tondibi en 1591\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire songhaï : conquête, organisation, chute</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"4\"/>\n  <circle cx=\"80\" cy=\"120\" r=\"9\" fill=\"#3B82F6\"/><circle cx=\"230\" cy=\"120\" r=\"9\" fill=\"#E85D3F\"/><circle cx=\"380\" cy=\"120\" r=\"9\" fill=\"#10B981\"/><circle cx=\"600\" cy=\"120\" r=\"9\" fill=\"#0F172A\"/>\n  <text x=\"80\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1464–1492</text><text x=\"230\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1468</text><text x=\"380\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1493–1528</text><text x=\"600\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1591</text>\n  <rect x=\"15\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sonni Ali Ber</text><text x=\"80\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Conquérant,</text><text x=\"80\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cavalerie et</text><text x=\"80\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">flottille</text>\n  <rect x=\"165\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"230\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prise de</text><text x=\"230\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tombouctou</text><text x=\"230\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">puis Djenné</text>\n  <rect x=\"315\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"380\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Askia Mohamed</text><text x=\"380\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Provinces, fari,</text><text x=\"380\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">armée, savants</text><text x=\"380\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à Sankoré</text>\n  <rect x=\"535\" y=\"145\" width=\"130\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tondibi</text><text x=\"600\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Armée marocaine</text><text x=\"600\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avec armes à feu</text><text x=\"600\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Djouder</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Capitale : Gao | villes savantes : Tombouctou, Djenné</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Une chute due aux armes à feu, malgré la puissance de la cavalerie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "1464–1492 : règne de Sonni Ali Ber, conquérant de l’empire."
+          },
+          {
+            "num": 2,
+            "label": "1468 : prise de Tombouctou, puis de Djenné."
+          },
+          {
+            "num": 3,
+            "label": "1493–1528 : règne d’Askia Mohamed, organisateur et protecteur des savants."
+          },
+          {
+            "num": 4,
+            "label": "1591 : défaite de Tondibi face à l’armée marocaine équipée d’armes à feu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-10-royaumes-mossis",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Les royaumes mossis",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer les royaumes mossis dans le bassin des Volta, dans l’actuel Burkina Faso.",
+      "Raconter l’origine des Mossis à partir de la légende de Yennenga et d’Ouédraogo.",
+      "Expliquer l’organisation politique autour du Mogho Naba.",
+      "Montrer comment les Mossis ont préservé leur indépendance face au Mali et au Songhaï."
+    ],
+    "prerequis": [
+      "Les empires du Mali et du Songhaï.",
+      "Situer les fleuves Niger et Volta sur une carte.",
+      "Distinguer tradition orale et source écrite."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel pays actuel se trouvent les royaumes mossis ?",
+        "options": [
+          "Le Burkina Faso",
+          "Le Maroc",
+          "L’Égypte",
+          "Le Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le bassin des Volta, au Burkina Faso."
+      },
+      {
+        "question": "Comment s’appelle le roi de Ouagadougou ?",
+        "options": [
+          "Le Mogho Naba",
+          "Le mansa",
+          "L’askia",
+          "L’oba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mogho Naba signifie « roi du monde »."
+      },
+      {
+        "question": "Quelle arme est la force principale des Mossis ?",
+        "options": [
+          "La cavalerie",
+          "L’arquebuse",
+          "La flotte",
+          "Le canon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une cavalerie mobile."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Origine et implantation des royaumes mossis",
+        "introduction": [
+          "Au sud de la boucle du Niger, dans la savane arrosée par les rivières **Volta**, se forment à partir du XIe siècle plusieurs royaumes appelés **royaumes mossis**. Ils sont proches de grands empires comme le Mali et le Songhaï, mais ils gardent leur indépendance pendant plusieurs siècles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La légende de Yennenga",
+            "contenu": [
+              "La tradition orale, transmise par les griots, raconte l’histoire de la princesse **Yennenga**, fille d’un roi du pays dagomba. Cavalière et guerrière, elle refuse de se marier selon la volonté de son père. Elle s’enfuit à cheval, rencontre un chasseur d’éléphants, **Rialé**, et lui donne un fils nommé **Ouédraogo**, ce qui signifie « l’étalon ».",
+              "Ouédraogo devient le **fondateur** du premier royaume mossi, à **Tenkodogo**. Ses descendants créent ensuite d’autres royaumes. Cette légende est un récit symbolique : elle ne donne pas de date précise, mais elle montre que les Mossis valorisent le cheval, le courage et l’ancêtre fondateur. Aujourd’hui encore, le Burkina Faso honore Yennenga, dont une statue à cheval est devenue un symbole national."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les principaux royaumes",
+            "contenu": [
+              "À partir du XIe ou du XIIe siècle, plusieurs royaumes se forment dans la boucle de la Volta. Les plus puissants sont **Ouagadougou**, **Yatenga** (avec la ville d’Ouahigouya) et **Tenkodogo**. Ils sont gouvernés par des familles qui se disent descendantes d’Ouédraogo. Chaque royaume a un souverain, mais tous reconnaissent une origine commune.",
+              "Les Mossis se distinguent des peuples voisins par leur langue, le **mooré**, et par leurs croyances. Ils vénèrent les ancêtres et la terre, et l’islam ne s’impose qu’assez tard chez eux, surtout au XIXe siècle. Sur les marchés de Dakar, on rencontre aujourd’hui des commerçants burkinabè : les liens entre le Sénégal et le Burkina Faso, nés des anciennes routes du commerce, n’ont jamais disparu."
+            ],
+            "attention": "Méthode et pièges fréquents : la légende de Yennenga est une tradition orale, pas un document daté. Pour la situer, on écrit « selon la tradition » et non « en telle année ». Ne confondez pas non plus Ouagadougou, capitale du royaume et du Burkina Faso actuel, avec Ouahigouya, capitale du Yatenga. Enfin, un Mossi n’est pas un Soninké ni un Mandingue : ce sont des peuples différents."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-10-organisation"
+        ]
+      },
+      {
+        "titre": "Une monarchie fortement structurée",
+        "introduction": [
+          "Les royaumes mossis ont une organisation politique précise, qui explique leur longévité. Le royaume de Ouagadougou en est l’exemple le plus connu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le Mogho Naba et ses ministres",
+            "contenu": [
+              "À la tête du royaume de Ouagadougou règne le **Mogho Naba**, c’est-à-dire le « roi du monde ». Il est à la fois chef politique, chef militaire et chef religieux. Sa personne est entourée d’un grand respect, et son palais est le centre de la vie du royaume. Chaque matin, le roi reçoit à l’occasion d’une cérémonie solennelle ses ministres et les chefs de village.",
+              "Le Mogho Naba est entouré de **ministres spécialisés** : un chef de la **cavalerie**, un chef de l’**infanterie**, un **trésorier**, un responsable des **cérémonies**, ainsi que des juges. Le royaume est découpé en **provinces**, dirigées par des gouverneurs qui rendent compte au roi et lèvent les impôts."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une cavalerie qui protège l’indépendance",
+            "contenu": [
+              "Les Mossis sont réputés pour leur **cavalerie mobile**. Depuis le XIVe siècle, ils lancent des raids au nord, jusqu’à Tombouctou et Oualata, et au sud-est vers le Bénin. Ni le Mali ni le Songhaï ne parviennent à les soumettre durablement : l’empereur sonrhaï Sonni Ali Ber échoue à les vaincre au XVe siècle.",
+              "Cette organisation solide, fondée sur une armée disciplinée, des chefs fidèles et des traditions religieuses communes, permet aux Mossis de **garder leurs croyances et leur indépendance** jusqu’à l’arrivée des colonisateurs français à la fin du XIXe siècle, en 1896 pour Ouagadougou."
+            ],
+            "tableau": {
+              "titre": "Mossis et grands empires",
+              "headers": [
+                "Critère",
+                "Mali et Songhaï",
+                "Royaumes mossis"
+              ],
+              "rows": [
+                [
+                  "Étendue",
+                  "Très vaste, plusieurs régions",
+                  "Royaumes plus petits, solidement tenus"
+                ],
+                [
+                  "Religion dominante",
+                  "Islam (pour les dirigeants)",
+                  "Cultes des ancêtres et de la terre"
+                ],
+                [
+                  "Chef",
+                  "Mansa ou askia",
+                  "Mogho Naba"
+                ],
+                [
+                  "Force militaire",
+                  "Cavalerie et flotte",
+                  "Cavalerie mobile"
+                ],
+                [
+                  "Fin",
+                  "Chute au XVIe siècle (Tondibi)",
+                  "Indépendance jusqu’à la colonisation"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Économie et société",
+        "introduction": [
+          "Les royaumes mossis vivent d’abord de la terre, mais ils participent aussi aux échanges régionaux qui relient la savane à la forêt."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Cultiver, élever, échanger",
+            "contenu": [
+              "L’économie repose sur l’**agriculture**, surtout le **mil** et le **sorgho**, comme dans le Sénégal oriental ou le bassin arachidier. L’**élevage**, notamment de chevaux, de bovins et de moutons, tient une grande place. L’**artisanat** est actif : les forgerons fabriquent les outils et les armes, les tisserands produisent des étoffes de coton, les potiers modèlent des jarres.",
+              "Les Mossis participent aussi au **commerce** entre la savane et la forêt : ils échangent des produits du Nord, comme le **sel** et les tissus, contre les produits du Sud, comme la **noix de cola**. Les marchands dioulas passent par leurs territoires, ce qui favorise les échanges avec les villes du Niger. Le roi prélève une part de ces échanges, ce qui renforce les finances du royaume et permet d’entretenir les chevaux et les guerriers."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Une société hiérarchisée",
+            "contenu": [
+              "La société est organisée en groupes : les **nakomsé**, famille du chef et descendants d’Ouédraogo, les **tengbiise**, premiers habitants gardiens de la terre, les artisans et les paysans. Cette hiérarchie, qui combine le pouvoir des chefs et le respect des maîtres de la terre, contribue à la stabilité du royaume.",
+              "Aujourd’hui, la cour du Mogho Naba existe toujours à Ouagadougou comme autorité coutumière. Chaque semaine, la cérémonie du vendredi attire des visiteurs, ce qui montre la continuité de cette tradition."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire une chronologie",
+                "enonce": "Les Mossis lancent des raids dès le XIVe siècle. Combien de siècles s’écoulent jusqu’à la colonisation de Ouagadougou en 1896 ?",
+                "etapes": [
+                  "La colonisation a lieu à la fin du XIXe siècle, et les raids commencent au XIVe siècle : $19 - 14 = 5$ siècles."
+                ],
+                "conclusion": "Environ cinq siècles séparent les premiers raids de la colonisation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer les Mossis",
+        "enonce": "Où se trouvent les royaumes mossis et quels sont les principaux royaumes ?",
+        "corrige_etapes": [
+          "Ils se trouvent dans le bassin des Volta, dans l’actuel Burkina Faso, au sud de la boucle du Niger.",
+          "Les principaux royaumes sont Tenkodogo, Ouagadougou et le Yatenga.",
+          "Leur peuple parle le mooré et se dit descendant d’Ouédraogo."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Raconter la légende",
+        "enonce": "Qui est Yennenga et pourquoi est-elle célèbre ?",
+        "corrige_etapes": [
+          "Yennenga est une princesse cavalière du pays dagomba, selon la tradition orale.",
+          "Elle a un fils, Ouédraogo, qui fonde le premier royaume mossi à Tenkodogo.",
+          "Elle est célèbre comme ancêtre des Mossis et symbole du courage au Burkina Faso."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compléter un titre",
+        "enonce": "Que signifie Mogho Naba et quel est son rôle ?",
+        "corrige_etapes": [
+          "Mogho Naba signifie « roi du monde ».",
+          "C’est le souverain de Ouagadougou, à la fois chef politique, militaire et religieux.",
+          "Il gouverne avec des ministres et des gouverneurs de provinces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi l’indépendance ?",
+        "enonce": "Expliquez pourquoi les royaumes mossis résistent au Mali et au Songhaï.",
+        "corrige_etapes": [
+          "Ils disposent d’une cavalerie mobile et de chefs fidèles au Mogho Naba.",
+          "Leur organisation est solide, avec des ministres, des gouverneurs et une armée disciplinée.",
+          "Leurs croyances communes et le respect des maîtres de la terre renforcent l’unité du royaume."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les échanges régionaux",
+        "enonce": "Citez deux produits échangés par les Mossis et expliquez pourquoi ils sont utiles.",
+        "corrige_etapes": [
+          "Le sel et les tissus venus du Nord sont échangés contre la noix de cola venue du Sud.",
+          "Le sel est indispensable à l’alimentation et à la conservation des aliments.",
+          "La cola, très appréciée, se vend dans toute la région et rapporte des richesses aux marchands."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un royaume indépendant",
+        "enonce": "Sujet : présentez l’origine et l’organisation du royaume mossi de Ouagadougou, puis expliquez comment il a préservé son indépendance.",
+        "corrige_etapes": [
+          "Introduction : dans le bassin des Volta, les Mossis fondent plusieurs royaumes à partir du XIe ou du XIIe siècle, selon la tradition orale.",
+          "Première partie : la légende de Yennenga et d’Ouédraogo explique leur origine ; Tenkodogo, Ouagadougou et le Yatenga sont les principaux royaumes.",
+          "Deuxième partie : le Mogho Naba règne avec des ministres spécialisés et des gouverneurs ; la cavalerie, les cultes des ancêtres et la hiérarchie sociale soutiennent le pouvoir.",
+          "Troisième partie : face au Mali et au Songhaï, les Mossis résistent grâce à leur cavalerie et à leur organisation et gardent leurs traditions jusqu’à la colonisation.",
+          "Conclusion : la cour du Mogho Naba existe toujours aujourd’hui comme autorité coutumière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans quel pays actuel vivent principalement les Mossis ?",
+        "options": [
+          "Le Burkina Faso",
+          "Le Maroc",
+          "Le Soudan",
+          "La Libye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le bassin des Volta."
+      },
+      {
+        "question": "Qui est la princesse de la légende des Mossis ?",
+        "options": [
+          "Yennenga",
+          "Kankou",
+          "Aïcha",
+          "Khadija"
+        ],
+        "correctIndex": 0,
+        "explanation": "Yennenga, mère d’Ouédraogo."
+      },
+      {
+        "question": "Que signifie le nom d’Ouédraogo ?",
+        "options": [
+          "L’étalon",
+          "Le roi",
+          "Le forgeron",
+          "Le griot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ouédraogo signifie « l’étalon »."
+      },
+      {
+        "question": "Quel est le premier royaume fondé par Ouédraogo ?",
+        "options": [
+          "Tenkodogo",
+          "Gao",
+          "Niani",
+          "Ifé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tenkodogo est le premier royaume mossi."
+      },
+      {
+        "question": "Comment s’appelle le roi de Ouagadougou ?",
+        "options": [
+          "Le Mogho Naba",
+          "Le mansa",
+          "L’alafin",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Roi du monde."
+      },
+      {
+        "question": "Quelle force militaire est essentielle chez les Mossis ?",
+        "options": [
+          "La cavalerie",
+          "La flotte",
+          "L’artillerie",
+          "Les chars"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une cavalerie mobile."
+      },
+      {
+        "question": "Quelle langue parlent les Mossis ?",
+        "options": [
+          "Le mooré",
+          "Le wolof",
+          "Le swahili",
+          "Le berbère"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mooré est la langue des Mossis."
+      },
+      {
+        "question": "Quelles céréales sont cultivées ?",
+        "options": [
+          "Le mil et le sorgho",
+          "Le blé et l’orge",
+          "Le maïs américain seulement",
+          "Le riz seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mil et sorgho."
+      },
+      {
+        "question": "Quel produit du Sud est échangé contre le sel ?",
+        "options": [
+          "La noix de cola",
+          "Le cuivre",
+          "Le thé",
+          "Les épices d’Asie"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cola circule vers le Nord."
+      },
+      {
+        "question": "Quel empereur sonrhaï tente en vain de vaincre les Mossis ?",
+        "options": [
+          "Sonni Ali Ber",
+          "Soundjata Keïta",
+          "Kankou Moussa",
+          "Youssef ibn Tachfin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au XVe siècle."
+      },
+      {
+        "question": "Jusqu’à quelle époque restent-ils indépendants ?",
+        "options": [
+          "La colonisation française",
+          "La chute de Rome",
+          "L’Hégire",
+          "Le XIe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ouagadougou est prise en 1896."
+      }
+    ],
+    "fiche_memo": [
+      "Les royaumes mossis se forment à partir du XIe ou du XIIe siècle dans le bassin des Volta (Burkina Faso).",
+      "La tradition raconte que Yennenga a pour fils Ouédraogo, fondateur de Tenkodogo.",
+      "Ouagadougou, Yatenga et Tenkodogo sont les principaux royaumes.",
+      "Le Mogho Naba règne avec des ministres et des gouverneurs de provinces.",
+      "Les Mossis résistent au Mali et au Songhaï grâce à leur cavalerie et à leur organisation.",
+      "Ils vivent de mil, de sorgho, d’élevage et du commerce du sel et de la cola."
+    ],
+    "lexique": [
+      {
+        "terme": "Mossis",
+        "definition": "Peuple du Burkina Faso actuel, fondateur de plusieurs royaumes."
+      },
+      {
+        "terme": "Mogho Naba",
+        "definition": "Roi du royaume de Ouagadougou, « roi du monde »."
+      },
+      {
+        "terme": "Yennenga",
+        "definition": "Princesse légendaire, ancêtre des Mossis."
+      },
+      {
+        "terme": "Cavalerie",
+        "definition": "Troupe de soldats combattant à cheval."
+      },
+      {
+        "terme": "Mooré",
+        "definition": "Langue des Mossis."
+      },
+      {
+        "terme": "Cola",
+        "definition": "Noix amère et stimulante, très échangée en Afrique de l’Ouest."
+      },
+      {
+        "terme": "Autorité coutumière",
+        "definition": "Pouvoir reconnu par la tradition d’un peuple."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où se trouvent les royaumes mossis ?",
+        "back": "Dans le bassin des Volta, au Burkina Faso."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est le fils de Yennenga ?",
+        "back": "Ouédraogo."
+      },
+      {
+        "tag": "Titre",
+        "front": "Que signifie Mogho Naba ?",
+        "back": "Roi du monde."
+      },
+      {
+        "tag": "Force",
+        "front": "Quelle est la force militaire mossi ?",
+        "back": "La cavalerie."
+      },
+      {
+        "tag": "Produit",
+        "front": "Quel produit du Sud les Mossis échangent-ils ?",
+        "back": "La noix de cola."
+      },
+      {
+        "tag": "Fin",
+        "front": "Quand perdent-ils leur indépendance ?",
+        "back": "Avec la colonisation française, en 1896 pour Ouagadougou."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Situer les royaumes mossis dans le bassin des Volta, raconter leur origine à partir de la légende de la princesse Yennenga, expliquer l’organisation du pouvoir autour du Mogho Naba et comprendre comment ils ont préservé leur indépendance.",
+    "schemas": [
+      {
+        "id": "5e-hist-10-organisation",
+        "titre": "Schéma : l’organisation du royaume de Ouagadougou",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organisation du royaume de Ouagadougou : le Mogho Naba au sommet, ses ministres, les gouverneurs de provinces et les chefs de village\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le royaume mossi de Ouagadougou</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mogho Naba</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">roi du monde</text>\n  <line x1=\"360\" y1=\"90\" x2=\"360\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"110\" y1=\"115\" x2=\"610\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"110\" y1=\"115\" x2=\"110\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"285\" y1=\"115\" x2=\"285\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"435\" y1=\"115\" x2=\"435\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"610\" y1=\"115\" x2=\"610\" y2=\"135\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"110\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chef de la</text><text x=\"110\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cavalerie</text>\n  <rect x=\"215\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"285\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chef de</text><text x=\"285\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’infanterie</text>\n  <rect x=\"365\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"435\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trésorier</text><text x=\"435\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et intendant</text>\n  <rect x=\"540\" y=\"135\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"610\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Maître des</text><text x=\"610\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cérémonies</text>\n  <line x1=\"360\" y1=\"195\" x2=\"360\" y2=\"225\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"180\" y=\"225\" width=\"360\" height=\"45\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Gouverneurs des provinces</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">puis chefs de village</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un pouvoir centralisé qui s’appuie sur la cavalerie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au sommet, le Mogho Naba, roi du monde, chef politique, militaire et religieux."
+          },
+          {
+            "num": 2,
+            "label": "Ses ministres : chef de la cavalerie, chef de l’infanterie, trésorier, maître des cérémonies."
+          },
+          {
+            "num": 3,
+            "label": "Les gouverneurs de provinces, puis les chefs de village, qui relaient son autorité."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-11-royaumes-golfe-guinee",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Les royaumes du golfe de Guinée",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer les cités yoroubas (Ifé, Oyo) et le royaume du Bénin dans la zone forestière du golfe de Guinée.",
+      "Décrire leur organisation politique : Oni d’Ifé, Alafin d’Oyo, Oba du Bénin.",
+      "Expliquer la technique de la cire perdue.",
+      "Apprécier l’art des bronzes d’Ifé et du Bénin."
+    ],
+    "prerequis": [
+      "Les empires du Mali et du Songhaï.",
+      "Situer le golfe de Guinée et le Nigeria sur une carte.",
+      "Lire un schéma."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel pays actuel se trouvent Ifé et Oyo ?",
+        "options": [
+          "Le Nigeria",
+          "Le Maroc",
+          "La Mauritanie",
+          "Le Soudan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le sud-ouest du Nigeria."
+      },
+      {
+        "question": "Comment s’appelle le roi du Bénin ?",
+        "options": [
+          "L’oba",
+          "Le mansa",
+          "Le mogho naba",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’oba règne à Benin City."
+      },
+      {
+        "question": "Quel métal est travaillé par les artistes d’Ifé et du Bénin ?",
+        "options": [
+          "Le laiton et le bronze",
+          "L’aluminium",
+          "Le plastique",
+          "L’acier moderne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alliages de cuivre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les cités-États yoroubas : Ifé et Oyo",
+        "introduction": [
+          "Au sud du Sahel, entre la savane et l’océan, s’étend une zone de **forêt** humide, proche du **golfe de Guinée**. On y trouve des royaumes très différents de ceux du Sahel : plus petits, mais très riches par leur art et leur commerce."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les Yoroubas et leurs cités",
+            "contenu": [
+              "Les **Yoroubas** vivent dans le sud-ouest de l’actuel **Nigeria**. Dès les Xe–XIIe siècles, ils fondent des cités entourées de **remparts**, qui sont à la fois des centres politiques, religieux et commerciaux. Chaque cité est dirigée par un roi issu d’une famille réputée descendre d’un ancêtre commun, **Oduduwa**, selon la tradition orale.",
+              "La population y est nombreuse et organisée : on y trouve des agriculteurs qui cultivent l’igname et le palmier à huile, des artisans, des marchands et des prêtres. Les villes yoroubas comptent parmi les plus peuplées d’Afrique de l’Ouest avant l’arrivée des Européens. Comme à Dakar aujourd’hui, on y trouve de grands marchés où se rencontrent paysans, tisserands et commerçants venus de toute la région."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Ifé et Oyo : deux rôles différents",
+            "contenu": [
+              "**Ifé** est le centre **spirituel** : les Yoroubas la considèrent comme le lieu d’origine du monde et de leur peuple. Son roi, l’**Oni**, est un chef religieux très respecté. La ville est célèbre pour ses **têtes en laiton** et en terre cuite, d’un réalisme étonnant, réalisées entre les XIIe et XVe siècles.",
+              "**Oyo** est la puissance **militaire**. Dirigée par l’**Alafin**, elle dispose d’une cavalerie, ce qui est rare en zone forestière, et étend son autorité sur de nombreuses cités voisines. Elle atteint sa plus grande puissance aux XVIIe et XVIIIe siècles. Ainsi, Ifé incarne le prestige religieux et Oyo la force des armes. Les Yoroubas parlent une même langue et partagent les mêmes traditions, mais chaque cité garde son roi et ses chefs."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas le royaume du Bénin avec la République du Bénin actuelle. Le royaume du Bénin, appelé aussi royaume Edo, se situait dans le sud de l’actuel Nigeria, alors que l’actuel Bénin, ancien Dahomey, est un pays voisin. Retenez aussi le rôle de chaque ville : Ifé est religieuse, Oyo est militaire."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-11-cire-perdue"
+        ]
+      },
+      {
+        "titre": "Le royaume du Bénin",
+        "introduction": [
+          "À l’est des Yoroubas, dans la forêt du sud du Nigeria, vit le peuple **Edo**. Il fonde un royaume qui atteint sa plus grande puissance aux XVe et XVIe siècles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les Oba et Benin City",
+            "contenu": [
+              "Le roi du Bénin porte le titre d’**Oba**. Il est considéré comme le descendant des dieux et rassemble tous les pouvoirs. Le plus célèbre est l’**Oba Ewuare**, qui règne vers 1440–1473. Il agrandit le royaume, réorganise l’administration, fait construire des murailles et fortifie la capitale, **Benin City**.",
+              "Quand les premiers **Portugais** arrivent à la fin du XVe siècle, ils sont impressionnés par la ville : de larges avenues droites, de grandes maisons, un palais royal imposant et un rempart de terre de plusieurs kilomètres. Ils y échangent du poivre, de l’ivoire et des tissus contre des produits européens, comme des objets en cuivre et des perles. Le roi garde un contrôle strict de ce commerce."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une cour organisée",
+            "contenu": [
+              "L’Oba gouverne avec un **conseil de chefs**, dont certains sont élus et d’autres héritent de leur titre. Des artisans royaux, regroupés en **guildes**, travaillent uniquement pour la cour : forgerons, sculpteurs sur ivoire, fondeurs de laiton. L’armée est composée de guerriers et de porteurs, dirigés par des chefs choisis par le roi.",
+              "Le royaume est aussi un **centre de commerce** : il vend de l’ivoire, du poivre, du tissu et, malheureusement, des captifs aux marchands européens à partir du XVIe siècle. Ce commerce enrichit la cour mais prépare l’affaiblissement du royaume."
+            ],
+            "tableau": {
+              "titre": "Trois centres du golfe de Guinée",
+              "headers": [
+                "Centre",
+                "Souverain",
+                "Rôle principal"
+              ],
+              "rows": [
+                [
+                  "Ifé",
+                  "L’Oni",
+                  "Centre spirituel et artistique"
+                ],
+                [
+                  "Oyo",
+                  "L’Alafin",
+                  "Puissance militaire, cavalerie"
+                ],
+                [
+                  "Bénin",
+                  "L’Oba",
+                  "Royaume puissant, commerce et art de cour"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Un art royal exceptionnel : terre cuite, ivoire et bronze",
+        "introduction": [
+          "Les artistes d’Ifé et du Bénin comptent parmi les plus remarquables d’Afrique. Leurs œuvres sont aujourd’hui exposées dans de grands musées du monde."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La technique de la cire perdue",
+            "contenu": [
+              "Les artistes maîtrisent la technique de la **cire perdue**. L’artisan sculpte d’abord un modèle en **cire**, qu’il recouvre d’**argile** pour former un moule. Il chauffe le moule : la cire fond et s’écoule, elle est donc « perdue ». On verse ensuite du **laiton** ou du **bronze** liquide dans le vide laissé. Après refroidissement, on casse le moule pour retirer la pièce. Chaque œuvre est donc unique.",
+              "Cette technique est connue ailleurs en Afrique, y compris au Sénégal, où des artisans fondeurs la pratiquent pour des bijoux et des objets de cuivre. Mais les œuvres d’Ifé et du Bénin atteignent un niveau de précision exceptionnel."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Des œuvres au service du pouvoir",
+            "contenu": [
+              "À Ifé, les têtes en laiton représentent probablement des rois ou des dignitaires, avec des visages naturels et calmes. Au Bénin, les **plaques en laiton** couvrent les piliers du palais et racontent l’histoire de la cour : cérémonies, guerriers, Portugais. Ces plaques sont de véritables « archives » en métal. Les artistes sculptent aussi des **têtes royales** pour les autels des ancêtres, et des objets en ivoire.",
+              "En 1897, une expédition militaire britannique pille Benin City et emporte des milliers d’œuvres vers l’Europe. Aujourd’hui, plusieurs musées étudient leur restitution au Nigeria."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Dater un règne",
+                "enonce": "L’Oba Ewuare règne vers 1440–1473. Combien d’années dure environ son règne ?",
+                "etapes": [
+                  "On soustrait : $1473 - 1440 = 33$."
+                ],
+                "conclusion": "Son règne dure environ trente-trois ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer les royaumes",
+        "enonce": "Où se trouvent Ifé, Oyo et le royaume du Bénin ? Quelle confusion faut-il éviter ?",
+        "corrige_etapes": [
+          "Ifé et Oyo sont des cités yoroubas du sud-ouest du Nigeria ; le royaume du Bénin est situé plus à l’est, dans le sud du Nigeria.",
+          "Ils se trouvent en zone forestière, près du golfe de Guinée.",
+          "Il ne faut pas confondre le royaume du Bénin avec la République du Bénin actuelle, qui est un pays voisin."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer titre et ville",
+        "enonce": "Associez chaque souverain à sa ville : Oni, Alafin, Oba.",
+        "corrige_etapes": [
+          "L’Oni règne à Ifé, centre spirituel des Yoroubas.",
+          "L’Alafin règne à Oyo, puissance militaire.",
+          "L’Oba règne au Bénin, à Benin City."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un écart",
+        "enonce": "Les Portugais arrivent au Bénin à la fin du XVe siècle, vers 1485, et l’expédition britannique pille Benin City en 1897. Combien d’années séparent ces deux événements ?",
+        "corrige_etapes": [
+          "On soustrait : $1897 - 1485 = 412$.",
+          "Il s’écoule donc environ quatre cent douze ans.",
+          "Ce long intervalle montre que le royaume a connu plusieurs siècles de relations avec les Européens avant d’être conquis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Décrire la cire perdue",
+        "enonce": "Décrivez en quatre étapes la technique de la cire perdue.",
+        "corrige_etapes": [
+          "On sculpte d’abord un modèle en cire, puis on le recouvre d’argile pour faire un moule.",
+          "On chauffe le moule : la cire fond et s’écoule, elle est perdue.",
+          "On coule dans le vide du laiton ou du bronze liquide, puis on casse le moule : chaque pièce est unique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi l’art est-il important ?",
+        "enonce": "Pourquoi les plaques en laiton du Bénin sont-elles précieuses pour les historiens ?",
+        "corrige_etapes": [
+          "Elles représentent des scènes de la cour : cérémonies, guerriers, étrangers comme les Portugais.",
+          "Elles remplacent en partie les archives écrites que le royaume n’a pas laissées.",
+          "Elles montrent aussi la grande maîtrise technique des artisans du palais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les royaumes de la forêt",
+        "enonce": "Sujet : présentez les royaumes du golfe de Guinée (Ifé, Oyo, Bénin), leur organisation, puis leur art.",
+        "corrige_etapes": [
+          "Introduction : dans la forêt du golfe de Guinée, les Yoroubas et les Edo fondent des cités et des royaumes puissants entre les Xe et XVIe siècles.",
+          "Première partie : Ifé est le centre spirituel dirigé par l’Oni, Oyo la puissance militaire dirigée par l’Alafin, et le Bénin un royaume gouverné par l’Oba depuis Benin City.",
+          "Deuxième partie : l’Oba gouverne avec un conseil de chefs et des guildes d’artisans ; le royaume commerce avec les Portugais à partir de la fin du XVe siècle.",
+          "Troisième partie : par la technique de la cire perdue, les artistes réalisent des têtes et des plaques en laiton ou en bronze d’une grande finesse.",
+          "Conclusion : ces œuvres, dispersées en 1897, sont aujourd’hui un patrimoine mondial et un sujet de restitution."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Où se trouvent les cités yoroubas ?",
+        "options": [
+          "Dans le sud-ouest du Nigeria",
+          "Au Maroc",
+          "En Égypte",
+          "En Mauritanie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près du golfe de Guinée."
+      },
+      {
+        "question": "Quel titre porte le roi d’Ifé ?",
+        "options": [
+          "L’Oni",
+          "L’Alafin",
+          "L’Oba",
+          "Le mansa"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Oni est le chef spirituel."
+      },
+      {
+        "question": "Quel titre porte le roi d’Oyo ?",
+        "options": [
+          "L’Alafin",
+          "L’Oni",
+          "L’Oba",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oyo est une puissance militaire."
+      },
+      {
+        "question": "Quel titre porte le roi du Bénin ?",
+        "options": [
+          "L’Oba",
+          "L’Oni",
+          "Le Mogho Naba",
+          "Le calife"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Oba règne à Benin City."
+      },
+      {
+        "question": "Comment s’appelle la capitale du royaume du Bénin ?",
+        "options": [
+          "Benin City",
+          "Niani",
+          "Gao",
+          "Tombouctou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est entourée de remparts."
+      },
+      {
+        "question": "Quel Oba est célèbre au XVe siècle ?",
+        "options": [
+          "Ewuare",
+          "Yennenga",
+          "Askia",
+          "Soundjata"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ewuare règne vers 1440–1473."
+      },
+      {
+        "question": "Quelle technique permet de couler les bronzes ?",
+        "options": [
+          "La cire perdue",
+          "L’imprimerie",
+          "La soudure moderne",
+          "Le tissage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le moule est détruit à la fin."
+      },
+      {
+        "question": "Quel est le rôle d’Ifé ?",
+        "options": [
+          "Centre spirituel",
+          "Capitale de l’empire du Mali",
+          "Port du Sénégal",
+          "Oasis du Sahara"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu d’origine du monde selon les Yoroubas."
+      },
+      {
+        "question": "Quels Européens arrivent au Bénin à la fin du XVe siècle ?",
+        "options": [
+          "Les Portugais",
+          "Les Mongols",
+          "Les Romains",
+          "Les Perses"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils viennent par la mer."
+      },
+      {
+        "question": "Que représentent les plaques du palais ?",
+        "options": [
+          "Des scènes de la cour",
+          "Des cartes routières",
+          "Des pièces de monnaie",
+          "Des textes du Coran"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles servent d’archives."
+      },
+      {
+        "question": "En quelle année Benin City est-elle pillée par les Britanniques ?",
+        "options": [
+          "1897",
+          "1591",
+          "1235",
+          "1054"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des milliers d’œuvres partent en Europe."
+      }
+    ],
+    "fiche_memo": [
+      "Les Yoroubas fondent des cités fortifiées dans le sud-ouest du Nigeria : Ifé (spirituelle, Oni) et Oyo (militaire, Alafin).",
+      "Le royaume du Bénin (Edo) est gouverné par l’Oba depuis Benin City ; il ne faut pas le confondre avec la République du Bénin.",
+      "L’Oba Ewuare règne vers 1440–1473.",
+      "Les Portugais arrivent vers la fin du XVe siècle et commercent avec le Bénin.",
+      "La cire perdue permet de couler des têtes et des plaques en laiton ou en bronze.",
+      "En 1897, Benin City est pillée par une expédition britannique."
+    ],
+    "lexique": [
+      {
+        "terme": "Oni",
+        "definition": "Roi d’Ifé, chef spirituel des Yoroubas."
+      },
+      {
+        "terme": "Alafin",
+        "definition": "Roi d’Oyo."
+      },
+      {
+        "terme": "Oba",
+        "definition": "Roi du Bénin."
+      },
+      {
+        "terme": "Cire perdue",
+        "definition": "Technique de fonte où le moule de cire disparaît à la chauffe."
+      },
+      {
+        "terme": "Laiton",
+        "definition": "Alliage de cuivre et de zinc."
+      },
+      {
+        "terme": "Guilde",
+        "definition": "Association d’artisans d’un même métier."
+      },
+      {
+        "terme": "Restitution",
+        "definition": "Retour d’une œuvre à son pays d’origine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où vivent les Yoroubas ?",
+        "back": "Dans le sud-ouest du Nigeria."
+      },
+      {
+        "tag": "Titre",
+        "front": "Quel est le roi d’Ifé ?",
+        "back": "L’Oni."
+      },
+      {
+        "tag": "Titre",
+        "front": "Quel est le roi du Bénin ?",
+        "back": "L’Oba."
+      },
+      {
+        "tag": "Technique",
+        "front": "Quelle technique sert à couler les bronzes ?",
+        "back": "La cire perdue."
+      },
+      {
+        "tag": "Piège",
+        "front": "Le royaume du Bénin est-il la République du Bénin ?",
+        "back": "Non, il se trouvait dans le sud du Nigeria."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Benin City est-elle pillée ?",
+        "back": "En 1897."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Situer les cités yoroubas d’Ifé et d’Oyo et le royaume du Bénin dans la zone forestière du golfe de Guinée, décrire leur organisation politique et apprécier la maîtrise artistique des bronzes d’Ifé et du Bénin.",
+    "schemas": [
+      {
+        "id": "5e-hist-11-cire-perdue",
+        "titre": "Schéma : la technique de la cire perdue",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la technique de la cire perdue en quatre étapes : modèle en cire, moule d’argile, chauffage et écoulement de la cire, coulée du métal puis démoulage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La technique de la cire perdue</text>\n  <rect x=\"15\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">1</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Modèle en cire</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">L’artiste sculpte</text><text x=\"90\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la forme voulue</text>\n  <rect x=\"185\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"260\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">2</text><text x=\"260\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Moule d’argile</text><text x=\"260\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La cire est</text><text x=\"260\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">recouverte d’argile</text>\n  <rect x=\"355\" y=\"60\" width=\"150\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"430\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">3</text><text x=\"430\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Chauffage</text><text x=\"430\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La cire fond et</text><text x=\"430\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">s’écoule : elle est perdue</text>\n  <rect x=\"525\" y=\"60\" width=\"180\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">4</text><text x=\"615\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coulée du métal</text><text x=\"615\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le bronze ou le laiton</text><text x=\"615\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">remplit le vide, puis</text><text x=\"615\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on casse le moule</text>\n  <line x1=\"165\" y1=\"115\" x2=\"171\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"171,107 185,115 171,123\" fill=\"#0F172A\"/><line x1=\"335\" y1=\"115\" x2=\"341\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"341,107 355,115 341,123\" fill=\"#0F172A\"/><line x1=\"505\" y1=\"115\" x2=\"511\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"511,107 525,115 511,123\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Chaque pièce est unique, car le moule est détruit à la fin</text>\n  <text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Têtes en laiton d’Ifé | plaques et têtes royales du Bénin</text>\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Une technique maîtrisée par les artistes de cour</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Modèle en cire sculpté par l’artiste."
+          },
+          {
+            "num": 2,
+            "label": "Moule d’argile recouvrant le modèle."
+          },
+          {
+            "num": 3,
+            "label": "Chauffage : la cire fond et s’écoule."
+          },
+          {
+            "num": 4,
+            "label": "Coulée du laiton ou du bronze, puis destruction du moule."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-12-dossier-commerce-transsaharien",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Dossier documentaire sur le commerce transsaharien",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Lire et exploiter un texte historique de voyageur (Al-Bakri, Ibn Battuta) et une carte commerciale.",
+      "Identifier les acteurs, les moyens de transport, les pistes et les produits échangés.",
+      "Expliquer les conséquences culturelles et religieuses du commerce.",
+      "Rédiger une synthèse structurée à partir de plusieurs documents."
+    ],
+    "prerequis": [
+      "Les empires du Ghana, du Mali et du Songhaï.",
+      "Situer le Sahara et le Sahel sur une carte.",
+      "Distinguer source écrite et tradition orale."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel animal permet de traverser le Sahara ?",
+        "options": [
+          "Le dromadaire",
+          "Le cheval de course",
+          "L’éléphant",
+          "Le bœuf"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dromadaire résiste à la soif et à la chaleur."
+      },
+      {
+        "question": "Que vient chercher le Nord dans le Sud ?",
+        "options": [
+          "De l’or",
+          "Du pétrole",
+          "Du blé",
+          "Des machines"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’or du Soudan alimente le Maghreb."
+      },
+      {
+        "question": "Qui est Ibn Battuta ?",
+        "options": [
+          "Un voyageur arabe du XIVe siècle",
+          "Un roi du Mali",
+          "Un empereur de Byzance",
+          "Un chef mossi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il visite le Mali vers 1352."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Comment analyser un dossier documentaire ?",
+        "introduction": [
+          "Un **dossier documentaire** rassemble plusieurs documents sur un même sujet : une carte, un texte, parfois une image. Pour répondre à une question de composition ou de synthèse, il faut savoir lire chaque document, puis les croiser."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Présenter un document",
+            "contenu": [
+              "Pour chaque document, on identifie d’abord la **nature** (texte, carte, tableau), l’**auteur**, la **date** et le **thème**. Pour un texte, on se demande qui parle, à quelle époque, et pour qui. Un voyageur n’est pas un historien d’aujourd’hui : il raconte ce qu’il voit ou ce qu’on lui rapporte, parfois avec des erreurs ou des préjugés. Il faut donc toujours se demander si l’auteur a vu les faits lui-même ou s’il les tient d’autres personnes, et s’il avait intérêt à embellir ou à noircir son récit.",
+              "Deux auteurs reviennent souvent. **Al-Bakri**, un géographe arabe d’Andalousie, écrit en **1068** une description de l’Afrique du Nord et du Soudan, sans y être allé : il utilise des récits de marchands. **Ibn Battuta**, voyageur marocain, visite lui-même le Sahara et le Mali vers **1352** et décrit ce qu’il observe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Relever des informations et rédiger",
+            "contenu": [
+              "Ensuite, on **relève des informations précises** qui répondent à chaque question : produits cités, villes, dangers du voyage, rôle du roi. On écrit avec ses propres mots, sans recopier le texte, en citant au besoin un court extrait entre guillemets.",
+              "Enfin, on **rédige une synthèse** : une introduction qui présente le sujet, deux ou trois parties qui s’appuient sur les documents, et une conclusion. Chaque idée doit être justifiée par une information tirée d’un document. Pour une carte, on lit la légende, on repère les pistes, les villes et les régions productrices, puis on les rapproche des informations du texte : une même ville citée dans les deux documents confirme son importance."
+            ],
+            "attention": "Méthode et pièges fréquents : ne recopiez pas le texte, reformulez. Ne dites pas « le document dit » sans préciser lequel. Rappelez-vous aussi que Al-Bakri n’est jamais allé au Soudan : son texte repose sur des témoignages indirects. Enfin, une date ou un chiffre venu d’un voyageur doit être présenté avec prudence.",
+            "methode": {
+              "titre": "Méthode pour étudier un document",
+              "etapes": [
+                "Identifier la nature, l’auteur, la date et le thème.",
+                "Lire le texte ou la carte en soulignant les mots clés.",
+                "Relever les informations qui répondent à la question.",
+                "Croiser les documents pour confirmer ou nuancer.",
+                "Rédiger une réponse construite avec ses propres mots."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-12-commerce"
+        ]
+      },
+      {
+        "titre": "Les rouages du commerce transsaharien",
+        "introduction": [
+          "Entre le VIIIe et le XVIe siècle, des caravanes traversent le Sahara pour relier le Maghreb au Sahel. Ce commerce est à l’origine de la richesse du Ghana, du Mali et du Songhaï."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le dromadaire, les pistes et les villes-relais",
+            "contenu": [
+              "Le **dromadaire**, appelé le « vaisseau du désert », peut marcher plusieurs jours sans boire et porter de lourdes charges. Les caravanes comptent parfois des centaines d’animaux, guidés par des Berbères connaissant les puits et les pistes. Le voyage dure plusieurs semaines, avec des risques de soif, de tempêtes de sable et d’attaques. Les marchands voyagent donc en groupe, paient des guides et parfois des escortes, et partent surtout en hiver, quand la chaleur est moins forte.",
+              "Les caravanes passent par des **villes-relais** : **Sijilmassa** au nord, **Teghazza** et **Oualata** au cœur du Sahara, **Tombouctou**, **Gao** et **Koumbi Saleh** au sud. Ces villes fournissent de l’eau, des vivres et des marchés, et les souverains y prélèvent des taxes sur les marchandises qui passent. Ces droits expliquent en grande partie la richesse des rois du Ghana, du Mali et du Songhaï, qui n’ont pas besoin de produire eux-mêmes l’or pour en tirer profit."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Produits du Nord et produits du Sud",
+            "contenu": [
+              "Les échanges reposent sur la **complémentarité** entre deux régions. Le Nord manque d’or ; le Sud manque de sel. À Teghazza, ibn Battuta décrit des mines de sel où l’on découpe de grandes barres, utilisées même pour construire des maisons. Ces barres sont ensuite revendues beaucoup plus cher au Sud.",
+              "Le **sel** sert à conserver les aliments et à compenser les pertes de sel du corps sous la chaleur. L’**or**, venu du Bambouk et du Bouré, devient monnaie et bijou au Maghreb et en Europe. Au Sénégal, le fleuve et la côte restent des relais utilisés pour ces échanges bien après le Moyen Âge."
+            ],
+            "tableau": {
+              "titre": "Les produits échangés",
+              "headers": [
+                "Sens",
+                "Produits"
+              ],
+              "rows": [
+                [
+                  "Du Nord vers le Sud",
+                  "Sel en barres, cuivre, tissus, chevaux, livres, manuscrits, perles"
+                ],
+                [
+                  "Du Sud vers le Nord",
+                  "Or en poudre et en pépites, ivoire, noix de cola, peaux, captifs"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Conséquences culturelles et religieuses",
+        "introduction": [
+          "Les caravanes ne transportent pas seulement des marchandises : elles font circuler des hommes et des idées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Islam, écriture et savoirs",
+            "contenu": [
+              "Les marchands musulmans du Maghreb propagent l’**islam** dans les villes du Sahel, où les rois et les commerçants adoptent progressivement la religion. Avec la religion arrivent la **langue arabe**, l’**écriture**, le droit musulman et des livres scientifiques. Des écoles coraniques et des bibliothèques se créent à Tombouctou, à Djenné et à Gao.",
+              "Les techniques circulent aussi : l’architecture en briques, le **tissage**, la **métallurgie**. Les marchands dioulas, eux aussi musulmans, assurent ensuite la distribution des produits dans les régions du sud. Les langues locales empruntent aussi des mots à l’arabe : on en retrouve encore beaucoup en wolof, par exemple pour les jours de la semaine ou certains noms de personnes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un bilan nuancé",
+            "contenu": [
+              "Le commerce transsaharien enrichit les États et favorise les contacts, mais il comporte aussi un trafic de **captifs** transportés vers le Nord. À partir du XVIe siècle, les navires européens ouvrent des routes maritimes le long de la côte atlantique, de Gorée à Saint-Louis : le commerce par le Sahara perd de son importance, ce qui contribue au déclin des grands empires sahéliens."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Relever une information dans un texte",
+                "enonce": "Une caravane met soixante-dix jours pour atteindre Oualata depuis Sijilmassa. Combien de semaines cela représente-t-il ?",
+                "etapes": [
+                  "On divise par sept : $70 \\div 7 = 10$."
+                ],
+                "conclusion": "Le voyage dure dix semaines, soit plus de deux mois et demi."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Présenter un auteur",
+        "enonce": "Qui sont Al-Bakri et Ibn Battuta ? Lequel est allé en Afrique de l’Ouest ?",
+        "corrige_etapes": [
+          "Al-Bakri est un géographe d’Andalousie qui écrit en 1068 sans voyager au Soudan.",
+          "Ibn Battuta est un voyageur marocain qui visite le Sahara et le Mali vers 1352.",
+          "Seul Ibn Battuta est allé sur place, alors qu’Al-Bakri s’appuie sur des récits de marchands."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer des produits",
+        "enonce": "Citez deux produits qui vont du Nord vers le Sud et deux produits qui vont du Sud vers le Nord.",
+        "corrige_etapes": [
+          "Du Nord vers le Sud : le sel et les tissus (ou le cuivre, les chevaux).",
+          "Du Sud vers le Nord : l’or et la noix de cola (ou l’ivoire, les peaux).",
+          "Ces échanges reposent sur la complémentarité entre les deux régions."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Convertir une durée",
+        "enonce": "Une caravane voyage 49 jours. Combien de semaines cela fait-il ?",
+        "corrige_etapes": [
+          "On divise par sept : $49 \\div 7 = 7$.",
+          "Le voyage dure donc sept semaines.",
+          "Cette durée montre la longueur et la difficulté de la traversée du Sahara."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle du dromadaire",
+        "enonce": "Pourquoi le dromadaire est-il indispensable au commerce transsaharien ?",
+        "corrige_etapes": [
+          "Il résiste à la soif et à la chaleur et peut marcher plusieurs jours sans boire.",
+          "Il porte de lourdes charges, ce qui permet de transporter le sel, l’or et d’autres marchandises.",
+          "Sans lui, la traversée du Sahara serait impossible, c’est pourquoi on l’appelle le « vaisseau du désert »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les conséquences religieuses",
+        "enonce": "Expliquez comment le commerce a favorisé la diffusion de l’islam en Afrique de l’Ouest.",
+        "corrige_etapes": [
+          "Les marchands musulmans du Maghreb s’installent dans les villes du Sahel et pratiquent leur religion.",
+          "Les rois et les commerçants locaux adoptent peu à peu l’islam, qui facilite les échanges et les alliances.",
+          "La religion apporte aussi l’écriture arabe, les écoles coraniques et les livres, surtout à Tombouctou et à Djenné."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Synthèse sur le commerce",
+        "enonce": "Sujet : à l’aide de vos connaissances, montrez comment le commerce transsaharien a fait la richesse des empires d’Afrique de l’Ouest et transformé leurs sociétés.",
+        "corrige_etapes": [
+          "Introduction : du VIIIe au XVIe siècle, des caravanes de dromadaires relient le Maghreb au Sahel à travers le Sahara.",
+          "Première partie : le Nord vend du sel, du cuivre et des tissus ; le Sud vend de l’or, de l’ivoire, de la cola et des captifs ; les villes-relais comme Sijilmassa, Teghazza, Tombouctou et Gao prélèvent des taxes.",
+          "Deuxième partie : ces richesses permettent au Ghana, au Mali et au Songhaï de financer leurs armées et leurs capitales.",
+          "Troisième partie : le commerce diffuse l’islam, l’écriture arabe et les savoirs, avec des écoles coraniques et des bibliothèques à Tombouctou et à Djenné.",
+          "Conclusion : à partir du XVIe siècle, les routes maritimes le long de la côte atlantique remplacent progressivement le Sahara, ce qui contribue au déclin des empires."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel animal est surnommé « vaisseau du désert » ?",
+        "options": [
+          "Le dromadaire",
+          "Le zèbre",
+          "L’éléphant",
+          "Le chien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il résiste à la soif."
+      },
+      {
+        "question": "Quel produit vient du Sud vers le Nord ?",
+        "options": [
+          "L’or",
+          "Le sel en barres",
+          "Le blé",
+          "Le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Or du Bambouk et du Bouré."
+      },
+      {
+        "question": "Quel produit vient du Nord vers le Sud ?",
+        "options": [
+          "Le sel",
+          "L’ivoire",
+          "La cola",
+          "L’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sel de Teghazza."
+      },
+      {
+        "question": "Quelle ville est célèbre pour ses mines de sel ?",
+        "options": [
+          "Teghazza",
+          "Djenné",
+          "Gao",
+          "Ifé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Sahara."
+      },
+      {
+        "question": "Qui écrit en 1068 sans aller au Soudan ?",
+        "options": [
+          "Al-Bakri",
+          "Ibn Battuta",
+          "Kankou Moussa",
+          "Askia Mohamed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un géographe d’Andalousie."
+      },
+      {
+        "question": "Qui visite le Mali vers 1352 ?",
+        "options": [
+          "Ibn Battuta",
+          "Al-Bakri",
+          "Soundjata Keïta",
+          "Es-Saheli"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voyageur marocain."
+      },
+      {
+        "question": "Quelle ville est au nord du Sahara ?",
+        "options": [
+          "Sijilmassa",
+          "Gao",
+          "Niani",
+          "Koumbi Saleh"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grande étape caravanière."
+      },
+      {
+        "question": "Quelle religion se diffuse grâce aux marchands ?",
+        "options": [
+          "L’islam",
+          "Le bouddhisme",
+          "L’hindouisme",
+          "Le shintoïsme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils s’installent dans les villes du Sahel."
+      },
+      {
+        "question": "Que créent les villes savantes comme Tombouctou ?",
+        "options": [
+          "Des écoles et des bibliothèques",
+          "Des usines",
+          "Des chemins de fer",
+          "Des ports"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écoles coraniques et manuscrits."
+      },
+      {
+        "question": "Comment appelle-t-on les marchands du Sud musulmans ?",
+        "options": [
+          "Les dioulas",
+          "Les griots",
+          "Les oba",
+          "Les fari"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils distribuent les produits."
+      },
+      {
+        "question": "Qu’est-ce qui fait décliner le commerce transsaharien ?",
+        "options": [
+          "Les routes maritimes atlantiques",
+          "La disparition des dromadaires",
+          "L’arrivée du train au Maghreb",
+          "La fin de l’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les navires européens longent la côte."
+      }
+    ],
+    "fiche_memo": [
+      "Un dossier documentaire s’étudie en identifiant nature, auteur, date et thème de chaque document.",
+      "Al-Bakri écrit en 1068 sans aller au Soudan ; Ibn Battuta visite le Mali vers 1352.",
+      "Le dromadaire et les caravanes traversent le Sahara par des villes-relais.",
+      "Nord vers Sud : sel, cuivre, tissus, chevaux ; Sud vers Nord : or, ivoire, cola, captifs.",
+      "Les marchands diffusent l’islam, l’écriture arabe et les savoirs.",
+      "À partir du XVIe siècle, les routes maritimes affaiblissent le commerce transsaharien."
+    ],
+    "lexique": [
+      {
+        "terme": "Caravane",
+        "definition": "Groupe de marchands et d’animaux voyageant ensemble."
+      },
+      {
+        "terme": "Dromadaire",
+        "definition": "Animal du désert à une bosse, capable de porter de lourdes charges."
+      },
+      {
+        "terme": "Transsaharien",
+        "definition": "Qui traverse le Sahara."
+      },
+      {
+        "terme": "Ville-relais",
+        "definition": "Ville où les caravanes s’arrêtent pour se ravitailler."
+      },
+      {
+        "terme": "Document",
+        "definition": "Source écrite ou visuelle qui informe sur le passé."
+      },
+      {
+        "terme": "Complémentarité",
+        "definition": "Fait que deux régions s’apportent mutuellement ce qui leur manque."
+      },
+      {
+        "terme": "Synthèse",
+        "definition": "Texte qui rassemble et organise les informations de plusieurs documents."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le commerce transsaharien ?",
+        "back": "Les échanges entre le Maghreb et le Sahel à travers le Sahara."
+      },
+      {
+        "tag": "Animal",
+        "front": "Quel animal traverse le désert ?",
+        "back": "Le dromadaire."
+      },
+      {
+        "tag": "Produit",
+        "front": "Que vient chercher le Nord au Sud ?",
+        "back": "De l’or."
+      },
+      {
+        "tag": "Produit",
+        "front": "Que vend le Nord au Sud ?",
+        "back": "Du sel, du cuivre, des tissus."
+      },
+      {
+        "tag": "Auteur",
+        "front": "Qui visite le Mali vers 1352 ?",
+        "back": "Ibn Battuta."
+      },
+      {
+        "tag": "Conséquence",
+        "front": "Citez une conséquence culturelle.",
+        "back": "La diffusion de l’islam et de l’écriture arabe."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les grands empires et royaumes d’Afrique de l’Ouest",
+    "resume_court": "Apprendre à analyser un dossier documentaire (texte de voyageur et carte), identifier les acteurs, les moyens de transport, les produits et les villes-relais du commerce transsaharien, puis rédiger une synthèse structurée.",
+    "schemas": [
+      {
+        "id": "5e-hist-12-commerce",
+        "titre": "Schéma : le commerce transsaharien",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du commerce transsaharien : les produits du Nord (sel, cuivre, tissus, chevaux) vont vers le Sud, les produits du Sud (or, ivoire, cola, captifs) vont vers le Nord, avec des villes-relais comme Sijilmassa, Teghazza, Oualata, Tombouctou et Gao\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce transsaharien</text>\n  <rect x=\"15\" y=\"45\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">NORD</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maghreb, Méditerranée</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sijilmassa</text>\n  <rect x=\"545\" y=\"45\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"625\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">SUD</text><text x=\"625\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sahel, Soudan</text><text x=\"625\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tombouctou, Gao</text>\n  <rect x=\"255\" y=\"45\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">SAHARA</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Teghazza (sel), Oualata</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dromadaires et caravanes</text>\n  <line x1=\"175\" y1=\"80\" x2=\"241\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,72 255,80 241,88\" fill=\"#0F172A\"/><line x1=\"465\" y1=\"80\" x2=\"531\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,72 545,80 531,88\" fill=\"#0F172A\"/>\n  <rect x=\"15\" y=\"150\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Du Nord vers le Sud</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sel en barres, cuivre, tissus,</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chevaux, livres, perles</text>\n  <rect x=\"375\" y=\"150\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Du Sud vers le Nord</text><text x=\"540\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Or, ivoire, noix de cola,</text><text x=\"540\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peaux, captifs</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le dromadaire, « vaisseau du désert », porte jusqu’à plusieurs centaines de kilogrammes</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Marchandises, religion, écriture et savoirs circulent ensemble</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Nord (Maghreb) envoie du sel, du cuivre, des tissus et des chevaux."
+          },
+          {
+            "num": 2,
+            "label": "Le Sahara est traversé par des caravanes de dromadaires qui passent par des villes-relais."
+          },
+          {
+            "num": 3,
+            "label": "Le Sud (Sahel) envoie de l’or, de l’ivoire, de la cola et des captifs."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-maths-01-puissances",
     "niveau": "5eme",
     "serie": "Tronc Commun",

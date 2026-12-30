@@ -1,0 +1,496 @@
+{
+  "id": "5eme-hist-01-monde-fin-vie-siecle",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Introduction : le monde à la fin du VIe siècle",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer les grandes puissances autour de la Méditerranée et du Proche-Orient vers la fin du VIe siècle.",
+    "Expliquer l’affaiblissement mutuel des empires byzantin et perse.",
+    "Situer l’Afrique et la péninsule Arabique dans les échanges de l’époque.",
+    "Lire une frise et une carte pour comparer plusieurs mondes à la même date."
+  ],
+  "prerequis": [
+    "Les empires de l’Antiquité : Rome et la Perse.",
+    "Lire une frise chronologique.",
+    "Notions de commerce, de caravane et de route commerciale."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle ville est la capitale de l’Empire byzantin ?",
+      "options": [
+        "Constantinople",
+        "Bagdad",
+        "Dakar",
+        "Tombouctou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Constantinople, l’actuelle Istanbul, est la capitale de l’Empire romain d’Orient."
+    },
+    {
+      "question": "Que signifie « VIe siècle » ?",
+      "options": [
+        "Les années 501 à 600",
+        "Les années 601 à 700",
+        "Les années 401 à 500",
+        "Les années 1 à 100"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le VIe siècle va de l’an 501 à l’an 600."
+    },
+    {
+      "question": "Quel animal permet de traverser les déserts en caravane ?",
+      "options": [
+        "Le dromadaire",
+        "Le cheval de course",
+        "Le bœuf de labour",
+        "Le chat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dromadaire résiste à la soif et transporte de lourdes charges."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Deux empires rivaux en Orient",
+      "introduction": [
+        "Pour comprendre la naissance de l’islam, il faut d’abord regarder le monde tel qu’il est vers l’an 600. À cette date, deux grands empires se partagent le Proche-Orient. Ils se connaissent depuis des siècles, se font la guerre et se disputent les routes du commerce."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’Empire byzantin",
+          "contenu": [
+            "L’**Empire byzantin**, appelé aussi Empire romain d’Orient, est le prolongement de Rome après la chute de l’Occident en **476**. Sa capitale, **Constantinople**, est bâtie sur le détroit du Bosphore, entre l’Europe et l’Asie. L’empereur **Justinien** (527-565) y fait construire la basilique **Sainte-Sophie** et fait rédiger un grand recueil de lois. L’empire est **chrétien** et sa langue officielle est le grec.",
+            "Sa richesse vient de l’agriculture, de l’artisanat et surtout du commerce : Constantinople est un grand port où arrivent la soie, les épices et le blé d’Égypte. Mais l’empire est très étendu. Il doit défendre de longues frontières contre les Perses à l’est et contre des peuples venus du nord, ce qui coûte cher en soldats et en impôts."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’Empire perse sassanide",
+          "contenu": [
+            "À l’est, l’**Empire perse** est gouverné par la dynastie des **Sassanides**. Sa capitale, **Ctésiphon**, se trouve en Mésopotamie, près de l’actuelle Bagdad. Le roi des rois, comme **Khosro Ier** (531-579), contrôle l’Iran, la Mésopotamie et une partie de l’Asie centrale. La religion d’État est le **mazdéisme**, fondé sur le culte du feu, mais on y trouve aussi des chrétiens, des juifs et des bouddhistes.",
+            "Les Perses tiennent les routes qui mènent vers l’Inde et la Chine, donc le commerce de la soie. Cette position fait leur force, mais aussi leur rivalité avec Byzance, qui veut elle aussi contrôler ces routes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « byzantin » et « romain ». L’Empire byzantin est bien l’héritier de Rome, mais il garde le grec comme langue et se tourne vers l’Orient. De même, ne dites pas que la Perse est « arabe » : les Perses parlent persan, les Arabes vivent dans la péninsule Arabique.",
+          "tableau": {
+            "titre": "Byzance et la Perse vers 600",
+            "headers": [
+              "Critère",
+              "Empire byzantin",
+              "Empire perse"
+            ],
+            "rows": [
+              [
+                "Capitale",
+                "Constantinople",
+                "Ctésiphon"
+              ],
+              [
+                "Religion dominante",
+                "Christianisme",
+                "Mazdéisme"
+              ],
+              [
+                "Langue officielle",
+                "Grec",
+                "Persan moyen"
+              ],
+              [
+                "Dirigeant célèbre",
+                "Justinien (527-565)",
+                "Khosro Ier (531-579)"
+              ],
+              [
+                "Ressource clé",
+                "Port, blé, artisanat",
+                "Routes de la soie"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Des guerres qui épuisent les deux camps",
+          "contenu": [
+            "Pendant des décennies, Byzantins et Perses se battent pour la Syrie, la Mésopotamie et l’Arménie. Au début du VIIe siècle, la guerre reprend avec une violence rare : les Perses prennent Jérusalem en **614** et l’Égypte quelques années plus tard, puis l’empereur **Héraclius** contre-attaque et l’emporte vers 628. À la fin, les deux empires sont ruinés.",
+            "Ces guerres ont trois conséquences. Les campagnes sont ravagées et les paysans croulent sous les impôts. Les armées sont fatiguées et les populations soumises, comme les Syriens ou les Égyptiens, se sentent mal défendues. Enfin, les routes qui traversent leurs territoires deviennent dangereuses. Le commerce cherche alors d’autres chemins, et l’un d’eux passe par l’Arabie."
+          ],
+          "methode": {
+            "titre": "Lire une frise pour comparer deux empires",
+            "etapes": [
+              "Repérer l’unité de la frise (années, siècles).",
+              "Placer les règnes de Justinien et de Khosro Ier sur la même échelle.",
+              "Relever les événements communs : guerres de 540, 572 et 602-628.",
+              "Conclure : les deux empires sont contemporains et rivaux."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-01-monde"
+      ]
+    },
+    {
+      "titre": "L’Europe et l’Afrique vers 600",
+      "introduction": [
+        "Loin de ces deux géants, d’autres mondes vivent leurs propres transformations. L’Europe de l’Ouest est morcelée ; l’Afrique, elle, abrite des royaumes puissants, du Nil à l’Atlantique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une Europe occidentale morcelée",
+          "contenu": [
+            "Depuis la chute de Rome en 476, l’Europe occidentale est partagée entre des royaumes fondés par des peuples germaniques. Les **Francs** de Clovis et de ses successeurs dominent la Gaule ; les **Wisigoths** tiennent l’Espagne autour de Tolède ; les **Lombards** s’installent en Italie du Nord à partir de 568. Il n’existe plus de pouvoir central comparable à celui de Rome.",
+            "Dans ces royaumes, les villes se vident, le commerce recule et l’écriture se conserve surtout dans les monastères. L’Europe occidentale est alors **moins riche et moins peuplée** que l’Orient byzantin ou perse, et ne joue pas un rôle de premier plan dans les échanges mondiaux."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Aksoum et le Wagadou, deux puissances africaines",
+          "contenu": [
+            "En Afrique de l’Est, le royaume d’**Aksoum**, dans l’actuelle Éthiopie, est devenu chrétien au IVe siècle. Son port d’**Adoulis**, sur la mer Rouge, exporte l’ivoire, l’or et l’encens vers Byzance et l’Inde. Aksoum frappe sa propre monnaie, ce qui en fait l’un des États les plus prestigieux du monde de l’époque.",
+            "En Afrique de l’Ouest, le **Wagadou**, que les auteurs arabes appelleront plus tard « Ghana », se structure chez les **Soninkés**, entre le fleuve **Sénégal** et le Niger. Il contrôle l’**or** du Bambouk et du Bouré, que l’on échange contre le **sel** venu du Sahara. Le fleuve Sénégal, qui borde aujourd’hui la frontière entre le Sénégal et la Mauritanie, est une des voies d’accès à ces richesses. Dans la même région, les habitants de la Sénégambie élèvent depuis des siècles les cercles de pierres des **mégalithes de Sine-Saloum**, preuve d’une société organisée bien avant l’islam."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L’Arabie, carrefour entre les empires",
+      "introduction": [
+        "Entre Byzance et la Perse, la péninsule Arabique n’appartient à aucun des deux empires. Peu fertile, elle tire sa richesse de sa position : c’est un passage obligé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Une terre de tribus et de caravanes",
+          "contenu": [
+            "L’Arabie est en grande partie un **désert** et une steppe. Les **Bédouins**, éleveurs nomades de chameaux et de moutons, vivent en **tribus** qui se déplacent selon les pâturages. Le lien le plus fort est celui du clan : on est protégé par sa tribu, et l’honneur de chacun engage tous les autres.",
+            "Quelques oasis et villes abritent des **sédentaires** : dans le sud, le Yémen est riche en encens et en myrrhe ; à l’ouest, le long de la mer Rouge, les villes de **La Mecque** et de **Yathrib** (la future Médine) vivent du commerce. Les caravanes y apportent l’encens du Yémen, les épices de l’Inde et les tissus de Syrie, avant de repartir vers la Méditerranée."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourquoi l’Arabie gagne en importance",
+          "contenu": [
+            "Parce que les guerres rendent dangereuses les routes de l’Iran et de la Mésopotamie, une partie du commerce passe par la mer Rouge et par les pistes de l’ouest de l’Arabie. **La Mecque**, qui abrite la **Kaaba**, sanctuaire visité par les tribus, devient à la fois un centre religieux et un marché. Les marchands de la tribu de **Qoraych** organisent chaque année deux grandes caravanes : l’une vers le Yémen en hiver, l’autre vers la Syrie en été.",
+            "L’Arabie du VIe siècle n’est donc pas un monde fermé. Elle commerce avec Byzance, la Perse, l’Éthiopie et l’Inde, et connaît des juifs, des chrétiens et des polythéistes. C’est dans ce cadre, mêlant commerce, tribus et croyances variées, que naîtra l’islam au début du VIIe siècle."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mesurer la durée d’un règne",
+              "enonce": "Justinien règne de 527 à 565. Combien d’années dure son règne ?",
+              "etapes": [
+                "On soustrait les dates : $565 - 527 = 38$."
+              ],
+              "conclusion": "Justinien règne trente-huit ans, ce qui explique l’ampleur de ses constructions et de ses lois."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer capitale et empire",
+      "enonce": "Associez chaque capitale à son empire : Constantinople, Ctésiphon.",
+      "corrige_etapes": [
+        "Constantinople est la capitale de l’Empire byzantin, chrétien et de langue grecque.",
+        "Ctésiphon est la capitale de l’Empire perse sassanide, en Mésopotamie.",
+        "Ces deux villes sont à quelques semaines de marche l’une de l’autre, ce qui explique leur rivalité constante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Khosro Ier règne de 531 à 579. Combien d’années dure son règne ?",
+      "corrige_etapes": [
+        "On soustrait : $579 - 531 = 48$ ans.",
+        "Son règne est plus long que celui de Justinien, qui dure trente-huit ans.",
+        "Les deux souverains sont contemporains pendant presque trente-cinq ans, de 531 à 565."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Définir un mot",
+      "enonce": "Définissez « caravane » et dites pourquoi elle est essentielle en Arabie.",
+      "corrige_etapes": [
+        "Une caravane est un groupe de marchands et d’animaux, surtout des dromadaires, qui voyagent ensemble pour commercer.",
+        "En Arabie, elle permet de traverser les déserts et de relier le Yémen à la Syrie.",
+        "Sans caravanes, La Mecque ne serait pas devenue une ville commerçante riche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi les empires s’affaiblissent",
+      "enonce": "Expliquez en quelques lignes pourquoi les guerres entre Byzance et la Perse les affaiblissent.",
+      "corrige_etapes": [
+        "Les guerres coûtent très cher en soldats, en armes et en impôts.",
+        "Les campagnes sont ravagées, les paysans appauvris et les populations soumises mécontentes.",
+        "Épuisés, les deux empires ne peuvent plus défendre efficacement leurs frontières, ce qui prépare l’arrivée d’une nouvelle puissance venue d’Arabie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le Wagadou et la vallée du Sénégal",
+      "enonce": "Pourquoi le fleuve Sénégal est-il important pour le Wagadou ?",
+      "corrige_etapes": [
+        "Le fleuve Sénégal est une voie de communication qui relie l’intérieur du Sahel à l’Atlantique.",
+        "Près de ses sources se trouvent les gisements d’or du Bambouk, une richesse que le Wagadou contrôle.",
+        "Les habitants échangent cet or contre le sel du Sahara, ce qui fait la prospérité du royaume."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un monde divisé en 600",
+      "enonce": "Sujet : décrivez les principales puissances du monde vers l’an 600 et montrez pourquoi l’Arabie gagne en importance.",
+      "corrige_etapes": [
+        "Introduction : vers 600, plusieurs mondes coexistent en Europe, en Orient, en Afrique et en Arabie.",
+        "Première partie : en Orient, l’Empire byzantin chrétien (Constantinople) et l’Empire perse mazdéen (Ctésiphon) se font la guerre ; l’Europe occidentale est morcelée en royaumes germaniques ; l’Afrique compte Aksoum et le Wagadou.",
+        "Deuxième partie : les guerres rendent dangereuses les routes d’Iran, donc les caravanes passent par l’Arabie, où La Mecque s’enrichit grâce à la Kaaba et au commerce de la tribu de Qoraych.",
+        "Conclusion : l’Arabie, placée entre deux empires épuisés, devient un carrefour où va naître une nouvelle religion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la capitale de l’Empire byzantin ?",
+      "options": [
+        "Constantinople",
+        "Ctésiphon",
+        "Rome",
+        "Gao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Constantinople, sur le Bosphore."
+    },
+    {
+      "question": "Quelle dynastie gouverne la Perse vers 600 ?",
+      "options": [
+        "Les Sassanides",
+        "Les Omeyyades",
+        "Les Abbassides",
+        "Les Mérovingiens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Sassanides, avec Ctésiphon pour capitale."
+    },
+    {
+      "question": "Quel empereur byzantin fait bâtir Sainte-Sophie ?",
+      "options": [
+        "Justinien",
+        "Héraclius",
+        "Clovis",
+        "Soundjata"
+      ],
+      "correctIndex": 0,
+      "explanation": "Justinien, qui règne de 527 à 565."
+    },
+    {
+      "question": "En quelle année l’Empire romain d’Occident disparaît-il ?",
+      "options": [
+        "476",
+        "622",
+        "1076",
+        "1591"
+      ],
+      "correctIndex": 0,
+      "explanation": "476 marque la fin de l’Empire romain d’Occident."
+    },
+    {
+      "question": "Quel peuple fonde le Wagadou ?",
+      "options": [
+        "Les Soninkés",
+        "Les Francs",
+        "Les Perses",
+        "Les Mossis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Soninkés, entre le Sénégal et le Niger."
+    },
+    {
+      "question": "Quel royaume chrétien rayonne en Éthiopie vers 600 ?",
+      "options": [
+        "Aksoum",
+        "Le Ghana",
+        "Le Mali",
+        "Le Bénin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aksoum, avec son port d’Adoulis."
+    },
+    {
+      "question": "Comment s’appellent les éleveurs nomades d’Arabie ?",
+      "options": [
+        "Les Bédouins",
+        "Les Lombards",
+        "Les Wisigoths",
+        "Les Sassanides"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Bédouins vivent en tribus."
+    },
+    {
+      "question": "Quelle ville arabe abrite la Kaaba ?",
+      "options": [
+        "La Mecque",
+        "Bagdad",
+        "Damas",
+        "Le Caire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Mecque, ville de la tribu de Qoraych."
+    },
+    {
+      "question": "Quelle tribu dirige le commerce de La Mecque ?",
+      "options": [
+        "Qoraych",
+        "Sanhadja",
+        "Soninké",
+        "Lombarde"
+      ],
+      "correctIndex": 0,
+      "explanation": "La tribu de Qoraych organise les caravanes."
+    },
+    {
+      "question": "Pourquoi les caravanes passent-elles davantage par l’Arabie ?",
+      "options": [
+        "Les routes d’Iran sont dangereuses à cause des guerres",
+        "Le désert a disparu",
+        "L’Arabie est devenue un empire",
+        "Les navires n’existent plus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les guerres byzantino-perses rendent les routes du nord incertaines."
+    },
+    {
+      "question": "Dans quelle région africaine se trouve le Bambouk, riche en or ?",
+      "options": [
+        "Près du haut fleuve Sénégal",
+        "En Éthiopie",
+        "Au Maroc",
+        "En Égypte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Bambouk fournit l’or au Wagadou."
+    }
+  ],
+  "fiche_memo": [
+    "Vers 600, deux empires dominent l’Orient : Byzance (Constantinople, chrétien) et la Perse sassanide (Ctésiphon, mazdéenne).",
+    "Leurs guerres incessantes les épuisent, surtout entre 602 et 628.",
+    "L’Europe occidentale est morcelée en royaumes germaniques : Francs, Wisigoths, Lombards.",
+    "En Afrique, Aksoum (est) et le Wagadou (ouest) sont de grandes puissances.",
+    "L’Arabie, entre les deux empires, vit de tribus et de caravanes ; La Mecque est son centre commercial et religieux.",
+    "476 : fin de l’Empire romain d’Occident ; Justinien règne de 527 à 565."
+  ],
+  "lexique": [
+    {
+      "terme": "Empire byzantin",
+      "definition": "Empire romain d’Orient, chrétien, de langue grecque, de capitale Constantinople."
+    },
+    {
+      "terme": "Sassanides",
+      "definition": "Dynastie qui gouverne la Perse de 224 à 651."
+    },
+    {
+      "terme": "Bédouin",
+      "definition": "Éleveur nomade du désert d’Arabie, organisé en tribus."
+    },
+    {
+      "terme": "Caravane",
+      "definition": "Groupe de marchands et d’animaux qui voyagent ensemble sur une longue distance."
+    },
+    {
+      "terme": "Kaaba",
+      "definition": "Sanctuaire cubique de La Mecque, visité par les tribus avant l’islam."
+    },
+    {
+      "terme": "Wagadou",
+      "definition": "Nom soninké du royaume que les Arabes appellent Ghana."
+    },
+    {
+      "terme": "Mazdéisme",
+      "definition": "Religion de l’Iran ancien, fondée sur le culte du feu."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’Empire byzantin ?",
+      "back": "L’Empire romain d’Orient, chrétien, de capitale Constantinople."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la capitale des Sassanides ?",
+      "back": "Ctésiphon, en Mésopotamie."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 476 ?",
+      "back": "Chute de l’Empire romain d’Occident."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi les empires s’affaiblissent-ils ?",
+      "back": "Leurs guerres incessantes ruinent les armées et les campagnes."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle ville arabe abrite la Kaaba ?",
+      "back": "La Mecque."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui sont les Bédouins ?",
+      "back": "Des éleveurs nomades d’Arabie organisés en tribus."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : La civilisation musulmane",
+  "resume_court": "Situer les grandes puissances vers l’an 600 : deux empires rivaux en Orient, une Europe morcelée, des royaumes africains puissants et une Arabie caravanière, pour comprendre dans quel monde naît l’islam.",
+  "schemas": [
+    {
+      "id": "5e-hist-01-monde",
+      "titre": "Le monde vers l’an 600",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carte schématique du monde vers 600 : empire byzantin et empire perse face à face, Arabie entre les deux, Europe morcelée au nord-ouest, Aksoum et Ghana en Afrique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le monde vers l’an 600 : qui domine quoi ?</text>\n  <rect x=\"20\" y=\"40\" width=\"170\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"105\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Europe morcelée</text><text x=\"105\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Francs, Wisigoths,</text><text x=\"105\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Lombards</text><text x=\"105\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pas d’empire unique</text>\n  <rect x=\"215\" y=\"40\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"290\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire byzantin</text><text x=\"290\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Constantinople</text><text x=\"290\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chrétien</text><text x=\"290\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sainte-Sophie</text>\n  <rect x=\"390\" y=\"40\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"465\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire perse</text><text x=\"465\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ctésiphon</text><text x=\"465\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sassanides</text><text x=\"465\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">religion mazdéenne</text>\n  <rect x=\"565\" y=\"40\" width=\"135\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"632\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arabie</text><text x=\"632\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La Mecque</text><text x=\"632\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Yathrib</text><text x=\"632\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tribus, caravanes</text>\n  <text x=\"365\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Guerres byzantino-perses : les deux géants s’épuisent</text>\n  <rect x=\"20\" y=\"190\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Afrique du Nord-Est : Aksoum</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">royaume chrétien, port d’Adoulis</text><text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">commerce de la mer Rouge</text><text x=\"185\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ivoire, encens, or</text>\n  <rect x=\"370\" y=\"190\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Afrique de l’Ouest : Wagadou (Ghana)</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peuple soninké, or du Bambouk</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et du Bouré, sel du Sahara</text><text x=\"535\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallée du fleuve Sénégal</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Aucun de ces mondes ne vit isolé : tous sont reliés par le commerce</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "En haut : quatre mondes voisins, l’Europe morcelée, Byzance, la Perse et l’Arabie."
+        },
+        {
+          "num": 2,
+          "label": "Au milieu : la guerre entre Byzance et la Perse épuise les deux empires."
+        },
+        {
+          "num": 3,
+          "label": "En bas : deux royaumes africains puissants, Aksoum à l’est et le Wagadou à l’ouest."
+        }
+      ]
+    }
+  ]
+}
