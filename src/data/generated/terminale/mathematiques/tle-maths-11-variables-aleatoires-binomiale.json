@@ -310,6 +310,20 @@
         "Comme $\\ln(0,95) < 0$, on inverse le sens : $n > \\frac{\\ln(0,10)}{\\ln(0,95)} \\approx \\frac{-2,303}{-0,0513} \\approx 44,9$. Le plus petit entier est $n = 45$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Les retards d'un élève sur la ligne Dakar Dem Dikk",
+      "enonce": "Un élève de Terminale prend chaque matin un bus Dakar Dem Dikk pour aller au lycée. Chaque jour, il arrive en retard avec la probabilité $0{,}3$, indépendamment des autres jours. On observe une semaine de $5$ jours de classe et on note $X$ le nombre de jours de retard.\n1) Quelle est la loi de $X$ ? Donner ses paramètres.\n2) Calculer la probabilité qu'il ne soit jamais en retard, puis qu'il le soit exactement deux fois. Arrondir à $10^{-3}$.\n3) Calculer la probabilité qu'il soit en retard au moins une fois.\n4) Calculer l'espérance et la variance de $X$. Interpréter l'espérance.\n5) Combien de jours de classe faut-il observer, au minimum, pour que la probabilité d'au moins un retard dépasse $0{,}99$ ?",
+      "corrige_etapes": [
+        "1) Il y a $5$ répétitions identiques et indépendantes d'une épreuve à deux issues (retard avec la probabilité $0{,}3$), donc $X$ suit la loi binomiale $\\mathcal{B}(5\\,;\\,0{,}3)$.",
+        "2) $p(X = 0) = 0{,}7^5 \\approx 0{,}168$. $p(X = 2) = \\binom{5}{2} \\times 0{,}3^2 \\times 0{,}7^3 = 10 \\times 0{,}09 \\times 0{,}343 \\approx 0{,}309$.",
+        "3) $p(X \\geq 1) = 1 - p(X = 0) = 1 - 0{,}7^5 \\approx 0{,}832$.",
+        "4) $E(X) = np = 5 \\times 0{,}3 = 1{,}5$ et $V(X) = np(1 - p) = 5 \\times 0{,}3 \\times 0{,}7 = 1{,}05$. En moyenne, l'élève est en retard $1{,}5$ jour par semaine.",
+        "5) Sur $n$ jours, $p(X \\geq 1) = 1 - 0{,}7^n > 0{,}99 \\iff 0{,}7^n < 0{,}01 \\iff n \\ln 0{,}7 < \\ln 0{,}01 \\iff n > \\frac{\\ln 0{,}01}{\\ln 0{,}7} \\approx 12{,}9$ (car $\\ln 0{,}7 < 0$). Il faut donc observer au moins $13$ jours."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

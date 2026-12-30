@@ -388,6 +388,19 @@
         "3) Pour $q = 4$ : $C(4) = 64 - 96 + 80 + 50 = 98$ milliers de FCFA, soit $98\\,000\\text{ FCFA}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Trajet d'une pirogue entre Soumbédioune et un point de pêche",
+      "enonce": "Une pirogue quitte la plage de Soumbédioune à Dakar. Sa vitesse, en $\\text{km.h}^{-1}$, à l'instant $t$ (en heures, $0 \\leq t \\leq 4$) est $v(t) = -3t^2 + 12t$.\n1) Déterminer la primitive $D$ de $v$ sur $[0\\,;\\,4]$ telle que $D(0) = 0$. Que représente $D(t)$ ?\n2) Quelle distance la pirogue a-t-elle parcourue au bout de $4$ heures ?\n3) Étudier les variations de $v$ et déterminer la vitesse maximale.\n4) Quelle est la vitesse moyenne sur ce trajet ?",
+      "corrige_etapes": [
+        "1) Une primitive de $v$ est $t \\mapsto -t^3 + 6t^2$. La condition $D(0) = 0$ est vérifiée sans constante : $D(t) = -t^3 + 6t^2$. $D(t)$ est la distance parcourue depuis le départ, en kilomètres, au bout de $t$ heures.",
+        "2) $D(4) = -64 + 96 = 32$ : la pirogue a parcouru $32\\text{ km}$. On remarque que $v(4) = -48 + 48 = 0$ : elle s'arrête à l'arrivée.",
+        "3) $v'(t) = -6t + 12$, positive sur $[0\\,;\\,2[$ et négative sur $]2\\,;\\,4]$. $v$ croît de $v(0) = 0$ à $v(2) = -12 + 24 = 12$, puis décroît jusqu'à $v(4) = 0$. La vitesse maximale est $12\\text{ km.h}^{-1}$, atteinte au bout de $2$ heures.",
+        "4) La vitesse moyenne est $\\frac{D(4) - D(0)}{4 - 0} = \\frac{32}{4} = 8\\text{ km.h}^{-1}$, soit $\\frac{1}{4}\\int_0^4 v(t)\\,dt$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

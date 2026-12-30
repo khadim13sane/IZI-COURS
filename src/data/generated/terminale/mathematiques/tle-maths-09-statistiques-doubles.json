@@ -354,6 +354,19 @@
         "2) $r = \\frac{1,2}{\\sqrt{1 \\times 4}} = \\frac{1,2}{2} = 0,6$. $(D_{y/x}) : a = \\frac{1,2}{1} = 1,2$, $b = 12 - 1,2(2) = 9,6$, donc $y = 1,2x + 9,6$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Pluviométrie et rendement de l'arachide",
+      "enonce": "Dans le bassin arachidier, un agronome relève pour cinq campagnes la hauteur de pluie $x$ (en mm) et le rendement $y$ de l'arachide (en $\\text{kg.ha}^{-1}$). Les valeurs ci-dessous sont fictives et choisies pour l'exercice.\n- Pluie $x$ (mm) : 400 | 450 | 500 | 550 | 600\n- Rendement $y$ ($\\text{kg.ha}^{-1}$) : 520 | 600 | 690 | 760 | 850\n1) Calculer les moyennes $\\bar{x}$ et $\\bar{y}$ puis les variances $V(x)$ et $V(y)$.\n2) Calculer la covariance $\\text{cov}(x, y)$ et le coefficient de corrélation linéaire $r$. L'ajustement affine est-il justifié ?\n3) Déterminer l'équation de la droite de régression de $y$ en $x$.\n4) Estimer le rendement pour une pluviométrie de $700\\text{ mm}$. Cette estimation est-elle fiable ?",
+      "corrige_etapes": [
+        "1) $\\bar{x} = \\frac{400 + 450 + 500 + 550 + 600}{5} = 500$ et $\\bar{y} = \\frac{520 + 600 + 690 + 760 + 850}{5} = 684$. $V(x) = \\frac{100^2 + 50^2 + 0 + 50^2 + 100^2}{5} = 5\\,000$. $V(y) = \\frac{164^2 + 84^2 + 6^2 + 76^2 + 166^2}{5} = 13\\,464$.",
+        "2) $\\text{cov}(x, y) = \\frac{(-100)(-164) + (-50)(-84) + 0 \\times 6 + 50 \\times 76 + 100 \\times 166}{5} = \\frac{16\\,400 + 4\\,200 + 0 + 3\\,800 + 16\\,600}{5} = 8\\,200$. Alors $r = \\frac{8\\,200}{\\sqrt{5\\,000 \\times 13\\,464}} \\approx 0{,}999$. Comme $|r|$ est très proche de $1$, un ajustement affine est justifié.",
+        "3) Le coefficient directeur est $a = \\frac{\\text{cov}(x, y)}{V(x)} = \\frac{8\\,200}{5\\,000} = 1{,}64$. La droite passe par le point moyen $(500\\,;\\,684)$ : $b = 684 - 1{,}64 \\times 500 = -136$. La droite de régression est $y = 1{,}64\\,x - 136$.",
+        "4) Pour $x = 700$ : $y \\approx 1{,}64 \\times 700 - 136 = 1\\,012\\text{ kg.ha}^{-1}$. Cette valeur est une extrapolation, car $700\\text{ mm}$ sort de l'intervalle observé $[400\\,;\\,600]$ : le modèle linéaire n'est pas garanti (un excès d'eau peut au contraire nuire à la culture). L'estimation est à prendre avec prudence."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

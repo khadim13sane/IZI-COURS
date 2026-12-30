@@ -307,6 +307,18 @@
         "3) $s(s(z)) = \\overline{\\bar{z} + 2} + 2 = z + 2 + 2 = z + 4$ : $s \\circ s$ est la translation de vecteur $4\\vec{u}$ (le carré d'une symétrie glissée est une translation). Donc $z_{10} = z_0 + 5 \\times 4 = 21 + i$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Faire pivoter un motif du plan d'un quartier de Dakar",
+      "enonce": "Le plan complexe est rapporté à un repère orthonormé $(O\\,;\\,\\vec{u}, \\vec{v})$ d'unité $100\\text{ m}$ et représente le plan d'un quartier de Dakar. Un architecte fait pivoter un monument décoratif par deux rotations successives. $r_1$ est la rotation de centre $\\Omega_1$ d'affixe $1$ et d'angle $\\frac{\\pi}{2}$ ; $r_2$ est la rotation de centre $\\Omega_2$ d'affixe $3i$ et d'angle $-\\frac{\\pi}{2}$.\n1) Donner l'écriture complexe de $r_1$ puis de $r_2$.\n2) Montrer que $r_2 \\circ r_1$ est une translation dont on précisera le vecteur.\n3) Le monument est en $M$ d'affixe $2 + 2i$. Déterminer l'affixe de son image $M'$ par $r_2 \\circ r_1$, puis la distance $MM'$ en mètres.",
+      "corrige_etapes": [
+        "1) $r_1 : z' - 1 = i(z - 1)$, soit $z' = iz + 1 - i$. $r_2 : z' - 3i = -i(z - 3i)$, soit $z' = -iz + 3i^2 + 3i = -iz - 3 + 3i$.",
+        "2) Pour $z' = r_1(z) = iz + 1 - i$, on a $r_2(z') = -i(iz + 1 - i) - 3 + 3i = z - i + i^2 - 3 + 3i = z - 4 + 2i$. L'écriture $z'' = z + b$ avec $b = -4 + 2i$ est celle de la translation de vecteur $\\vec{w}$ d'affixe $-4 + 2i$ (la somme des angles $\\frac{\\pi}{2} - \\frac{\\pi}{2}$ est nulle).",
+        "3) $z_{M'} = (2 + 2i) + (-4 + 2i) = -2 + 4i$. Comme $|-4 + 2i| = \\sqrt{16 + 4} = 2\\sqrt{5}$ unités, $MM' = 2\\sqrt{5} \\times 100 \\approx 447\\text{ m}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

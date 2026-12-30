@@ -106310,6 +106310,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Sur $[2 ; +\\infty[$, $C_M$ est continue et strictement croissante de $C_M(2) = 5$ vers $+\\infty$, donc bijective sur $[5 ; +\\infty[$. Résolvons $x + 1 + \\frac{4}{x} = 6 \\iff x^2 - 5x + 4 = 0 \\iff (x - 1)(x - 4) = 0$. Comme $x \\ge 2$, la solution unique est $x = 4$ (soit $400$ articles)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Coût moyen d'une savonnerie de Thiès",
+        "enonce": "Une savonnerie de Thiès fabrique $x$ centaines de savons par jour ($x > 0$). Son coût moyen de fabrication, en centaines de FCFA par savon, est $f(x) = \\frac{5x + 20}{x + 2}$.\n1) Montrer que $f(x) = 5 + \\frac{10}{x + 2}$ pour tout $x > 0$.\n2) Calculer $\\lim_{x \\to +\\infty} f(x)$ et interpréter le résultat. Donner une équation de l'asymptote horizontale à la courbe de $f$.\n3) Étudier le sens de variation de $f$ sur $]0\\,;\\,+\\infty[$.\n4) À partir de quelle production le coût moyen est-il inférieur ou égal à $600\\text{ FCFA}$ par savon ?",
+        "corrige_etapes": [
+          "1) $5 + \\frac{10}{x + 2} = \\frac{5(x + 2) + 10}{x + 2} = \\frac{5x + 20}{x + 2} = f(x)$.",
+          "2) Comme $\\lim_{x \\to +\\infty} \\frac{10}{x + 2} = 0$, on a $\\lim_{x \\to +\\infty} f(x) = 5$. Le coût moyen se rapproche de $5$ centaines de FCFA, soit $500\\text{ FCFA}$ par savon, sans jamais descendre en dessous : c'est un coût plancher. La droite d'équation $y = 5$ est asymptote horizontale en $+\\infty$.",
+          "3) $f'(x) = -\\frac{10}{(x + 2)^2} < 0$ sur $]0\\,;\\,+\\infty[$ : $f$ est strictement décroissante. Produire davantage fait baisser le coût moyen.",
+          "4) $f(x) \\leq 6 \\iff \\frac{10}{x + 2} \\leq 1 \\iff x + 2 \\geq 10 \\iff x \\geq 8$ (car $x + 2 > 0$). Le coût moyen est inférieur ou égal à $600\\text{ FCFA}$ dès $8$ centaines de savons, soit $800$ savons par jour."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -107535,6 +107548,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $C(q)$ est la primitive de $C_m(q) = 3q^2 - 12q + 20$ vérifiant $C(0) = 50$.",
           "2) $C(q) = q^3 - 6q^2 + 20q + K$ ; comme $C(0) = 50$, on a $K = 50$, soit $C(q) = q^3 - 6q^2 + 20q + 50$.",
           "3) Pour $q = 4$ : $C(4) = 64 - 96 + 80 + 50 = 98$ milliers de FCFA, soit $98\\,000\\text{ FCFA}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Trajet d'une pirogue entre Soumbédioune et un point de pêche",
+        "enonce": "Une pirogue quitte la plage de Soumbédioune à Dakar. Sa vitesse, en $\\text{km.h}^{-1}$, à l'instant $t$ (en heures, $0 \\leq t \\leq 4$) est $v(t) = -3t^2 + 12t$.\n1) Déterminer la primitive $D$ de $v$ sur $[0\\,;\\,4]$ telle que $D(0) = 0$. Que représente $D(t)$ ?\n2) Quelle distance la pirogue a-t-elle parcourue au bout de $4$ heures ?\n3) Étudier les variations de $v$ et déterminer la vitesse maximale.\n4) Quelle est la vitesse moyenne sur ce trajet ?",
+        "corrige_etapes": [
+          "1) Une primitive de $v$ est $t \\mapsto -t^3 + 6t^2$. La condition $D(0) = 0$ est vérifiée sans constante : $D(t) = -t^3 + 6t^2$. $D(t)$ est la distance parcourue depuis le départ, en kilomètres, au bout de $t$ heures.",
+          "2) $D(4) = -64 + 96 = 32$ : la pirogue a parcouru $32\\text{ km}$. On remarque que $v(4) = -48 + 48 = 0$ : elle s'arrête à l'arrivée.",
+          "3) $v'(t) = -6t + 12$, positive sur $[0\\,;\\,2[$ et négative sur $]2\\,;\\,4]$. $v$ croît de $v(0) = 0$ à $v(2) = -12 + 24 = 12$, puis décroît jusqu'à $v(4) = 0$. La vitesse maximale est $12\\text{ km.h}^{-1}$, atteinte au bout de $2$ heures.",
+          "4) La vitesse moyenne est $\\frac{D(4) - D(0)}{4 - 0} = \\frac{32}{4} = 8\\text{ km.h}^{-1}$, soit $\\frac{1}{4}\\int_0^4 v(t)\\,dt$."
         ],
         "necessite_schema": false
       }
@@ -109862,6 +109888,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Par récurrence, $|u_n - \\alpha| \\le \\left(\\frac{1}{2}\\right)^n |u_0 - \\alpha| \\le \\frac{3}{2^n} \\xrightarrow[n \\to +\\infty]{} 0$, donc $(u_n)$ converge vers $\\alpha$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Remboursement d'un prêt d'un commerçant de Sandaga",
+        "enonce": "Un commerçant du marché Sandaga emprunte $1\\,000\\,000\\text{ FCFA}$. Chaque mois, le capital restant dû augmente de $2\\ \\%$ (intérêts), puis le commerçant rembourse $60\\,000\\text{ FCFA}$. On note $u_n$ le capital restant dû après $n$ mensualités : $u_0 = 1\\,000\\,000$ et $u_{n+1} = 1{,}02\\,u_n - 60\\,000$.\n1) Calculer $u_1$ et $u_2$.\n2) On pose $v_n = u_n - 3\\,000\\,000$. Montrer que $(v_n)$ est géométrique ; préciser sa raison et son premier terme.\n3) En déduire l'expression de $u_n$ en fonction de $n$.\n4) Calculer $u_{20}$ à l'unité près. Montrer que le prêt est soldé à la $21^{\\text{e}}$ mensualité, qui est alors plus faible que les précédentes.",
+        "corrige_etapes": [
+          "1) $u_1 = 1{,}02 \\times 1\\,000\\,000 - 60\\,000 = 960\\,000$ et $u_2 = 1{,}02 \\times 960\\,000 - 60\\,000 = 919\\,200$.",
+          "2) $v_{n+1} = u_{n+1} - 3\\,000\\,000 = 1{,}02\\,u_n - 60\\,000 - 3\\,000\\,000 = 1{,}02\\,u_n - 3\\,060\\,000 = 1{,}02\\,(u_n - 3\\,000\\,000) = 1{,}02\\,v_n$. Donc $(v_n)$ est géométrique de raison $q = 1{,}02$ et de premier terme $v_0 = 1\\,000\\,000 - 3\\,000\\,000 = -2\\,000\\,000$.",
+          "3) $v_n = -2\\,000\\,000 \\times 1{,}02^n$, donc $u_n = 3\\,000\\,000 - 2\\,000\\,000 \\times 1{,}02^n$.",
+          "4) $u_{20} = 3\\,000\\,000 - 2\\,000\\,000 \\times 1{,}02^{20} \\approx 28\\,105\\text{ FCFA}$. Il reste donc environ $28\\,105\\text{ FCFA}$ à devoir après $20$ mensualités. Au mois suivant, les intérêts portent la dette à $1{,}02 \\times 28\\,105 \\approx 28\\,667\\text{ FCFA}$, inférieure à $60\\,000$ : la $21^{\\text{e}}$ mensualité, d'environ $28\\,667\\text{ FCFA}$, solde le prêt. On retrouve $u_{21} < 0$ avec la formule : $u_{21} = 3\\,000\\,000 - 2\\,000\\,000 \\times 1{,}02^{21} \\approx -31\\,333 < 0$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -111052,6 +111091,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $r = \\frac{1,2}{\\sqrt{1 \\times 4}} = \\frac{1,2}{2} = 0,6$. $(D_{y/x}) : a = \\frac{1,2}{1} = 1,2$, $b = 12 - 1,2(2) = 9,6$, donc $y = 1,2x + 9,6$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Pluviométrie et rendement de l'arachide",
+        "enonce": "Dans le bassin arachidier, un agronome relève pour cinq campagnes la hauteur de pluie $x$ (en mm) et le rendement $y$ de l'arachide (en $\\text{kg.ha}^{-1}$). Les valeurs ci-dessous sont fictives et choisies pour l'exercice.\n- Pluie $x$ (mm) : 400 | 450 | 500 | 550 | 600\n- Rendement $y$ ($\\text{kg.ha}^{-1}$) : 520 | 600 | 690 | 760 | 850\n1) Calculer les moyennes $\\bar{x}$ et $\\bar{y}$ puis les variances $V(x)$ et $V(y)$.\n2) Calculer la covariance $\\text{cov}(x, y)$ et le coefficient de corrélation linéaire $r$. L'ajustement affine est-il justifié ?\n3) Déterminer l'équation de la droite de régression de $y$ en $x$.\n4) Estimer le rendement pour une pluviométrie de $700\\text{ mm}$. Cette estimation est-elle fiable ?",
+        "corrige_etapes": [
+          "1) $\\bar{x} = \\frac{400 + 450 + 500 + 550 + 600}{5} = 500$ et $\\bar{y} = \\frac{520 + 600 + 690 + 760 + 850}{5} = 684$. $V(x) = \\frac{100^2 + 50^2 + 0 + 50^2 + 100^2}{5} = 5\\,000$. $V(y) = \\frac{164^2 + 84^2 + 6^2 + 76^2 + 166^2}{5} = 13\\,464$.",
+          "2) $\\text{cov}(x, y) = \\frac{(-100)(-164) + (-50)(-84) + 0 \\times 6 + 50 \\times 76 + 100 \\times 166}{5} = \\frac{16\\,400 + 4\\,200 + 0 + 3\\,800 + 16\\,600}{5} = 8\\,200$. Alors $r = \\frac{8\\,200}{\\sqrt{5\\,000 \\times 13\\,464}} \\approx 0{,}999$. Comme $|r|$ est très proche de $1$, un ajustement affine est justifié.",
+          "3) Le coefficient directeur est $a = \\frac{\\text{cov}(x, y)}{V(x)} = \\frac{8\\,200}{5\\,000} = 1{,}64$. La droite passe par le point moyen $(500\\,;\\,684)$ : $b = 684 - 1{,}64 \\times 500 = -136$. La droite de régression est $y = 1{,}64\\,x - 136$.",
+          "4) Pour $x = 700$ : $y \\approx 1{,}64 \\times 700 - 136 = 1\\,012\\text{ kg.ha}^{-1}$. Cette valeur est une extrapolation, car $700\\text{ mm}$ sort de l'intervalle observé $[400\\,;\\,600]$ : le modèle linéaire n'est pas garanti (un excès d'eau peut au contraire nuire à la culture). L'estimation est à prendre avec prudence."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -111626,6 +111678,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Donc $p_n = 0,625 + 0,175 \\times (0,2)^{n-1} \\xrightarrow[n \\to +\\infty]{} 0,625 = \\frac{5}{8}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Test de dépistage rapide du paludisme",
+        "enonce": "Dans un district sanitaire du Sénégal, on suppose que $20\\ \\%$ des patients fébriles consultant un poste de santé ont le paludisme. Un test de diagnostic rapide est positif dans $95\\ \\%$ des cas chez un patient atteint et dans $10\\ \\%$ des cas chez un patient non atteint (valeurs choisies pour l'exercice). On choisit un patient fébrile au hasard. On note $P$ l'événement « le patient a le paludisme » et $T$ « le test est positif ».\n1) Représenter la situation par un arbre pondéré.\n2) Calculer $p(T)$.\n3) Le test est positif : calculer la probabilité que le patient ait réellement le paludisme (valeur prédictive positive). Arrondir à $10^{-2}$.\n4) Le test est négatif : calculer la probabilité que le patient n'ait pas le paludisme. Commenter.",
+        "corrige_etapes": [
+          "1) L'arbre porte : $p(P) = 0{,}2$ et $p(\\overline{P}) = 0{,}8$ ; $p_P(T) = 0{,}95$, $p_P(\\overline{T}) = 0{,}05$ ; $p_{\\overline{P}}(T) = 0{,}10$, $p_{\\overline{P}}(\\overline{T}) = 0{,}90$.",
+          "2) D'après la formule des probabilités totales : $p(T) = p(P)\\,p_P(T) + p(\\overline{P})\\,p_{\\overline{P}}(T) = 0{,}2 \\times 0{,}95 + 0{,}8 \\times 0{,}10 = 0{,}19 + 0{,}08 = 0{,}27$.",
+          "3) $p_T(P) = \\frac{p(P \\cap T)}{p(T)} = \\frac{0{,}19}{0{,}27} \\approx 0{,}70$. Un patient au test positif a environ $70\\ \\%$ de chances d'être réellement atteint.",
+          "4) $p(\\overline{T}) = 1 - 0{,}27 = 0{,}73$ et $p(\\overline{P} \\cap \\overline{T}) = 0{,}8 \\times 0{,}90 = 0{,}72$, donc $p_{\\overline{T}}(\\overline{P}) = \\frac{0{,}72}{0{,}73} \\approx 0{,}99$. Un test négatif est très rassurant ($99\\ \\%$), alors qu'un test positif laisse encore $30\\ \\%$ de doute : un résultat positif doit être confirmé."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -112160,6 +112225,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $X \\sim \\mathcal{B}(20 ; 0,05) \\implies E(X) = 20 \\times 0,05 = 1$. $P(X \\le 1) = (0,95)^{20} + 20(0,05)(0,95)^{19} = (0,95)^{19}(0,95 + 1) = 1,95(0,95)^{19} \\approx 0,736$.",
           "2) $P(X \\ge 1) > 0,90 \\iff 1 - (0,95)^n > 0,90 \\iff (0,95)^n < 0,10 \\iff n\\ln(0,95) < \\ln(0,10)$.",
           "Comme $\\ln(0,95) < 0$, on inverse le sens : $n > \\frac{\\ln(0,10)}{\\ln(0,95)} \\approx \\frac{-2,303}{-0,0513} \\approx 44,9$. Le plus petit entier est $n = 45$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Les retards d'un élève sur la ligne Dakar Dem Dikk",
+        "enonce": "Un élève de Terminale prend chaque matin un bus Dakar Dem Dikk pour aller au lycée. Chaque jour, il arrive en retard avec la probabilité $0{,}3$, indépendamment des autres jours. On observe une semaine de $5$ jours de classe et on note $X$ le nombre de jours de retard.\n1) Quelle est la loi de $X$ ? Donner ses paramètres.\n2) Calculer la probabilité qu'il ne soit jamais en retard, puis qu'il le soit exactement deux fois. Arrondir à $10^{-3}$.\n3) Calculer la probabilité qu'il soit en retard au moins une fois.\n4) Calculer l'espérance et la variance de $X$. Interpréter l'espérance.\n5) Combien de jours de classe faut-il observer, au minimum, pour que la probabilité d'au moins un retard dépasse $0{,}99$ ?",
+        "corrige_etapes": [
+          "1) Il y a $5$ répétitions identiques et indépendantes d'une épreuve à deux issues (retard avec la probabilité $0{,}3$), donc $X$ suit la loi binomiale $\\mathcal{B}(5\\,;\\,0{,}3)$.",
+          "2) $p(X = 0) = 0{,}7^5 \\approx 0{,}168$. $p(X = 2) = \\binom{5}{2} \\times 0{,}3^2 \\times 0{,}7^3 = 10 \\times 0{,}09 \\times 0{,}343 \\approx 0{,}309$.",
+          "3) $p(X \\geq 1) = 1 - p(X = 0) = 1 - 0{,}7^5 \\approx 0{,}832$.",
+          "4) $E(X) = np = 5 \\times 0{,}3 = 1{,}5$ et $V(X) = np(1 - p) = 5 \\times 0{,}3 \\times 0{,}7 = 1{,}05$. En moyenne, l'élève est en retard $1{,}5$ jour par semaine.",
+          "5) Sur $n$ jours, $p(X \\geq 1) = 1 - 0{,}7^n > 0{,}99 \\iff 0{,}7^n < 0{,}01 \\iff n \\ln 0{,}7 < \\ln 0{,}01 \\iff n > \\frac{\\ln 0{,}01}{\\ln 0{,}7} \\approx 12{,}9$ (car $\\ln 0{,}7 < 0$). Il faut donc observer au moins $13$ jours."
         ],
         "necessite_schema": false
       }
@@ -114385,6 +114464,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Le $4$ avril $1960$ est un lundi, numéro $0$. Le $4$ avril $2060$ correspond donc au numéro $0 + 6 \\equiv 6 \\pmod 7$ : c'est un dimanche."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Chiffrement affine du nom d'une ville",
+        "enonce": "Pour coder un message, on associe à chaque lettre son rang $x$ dans l'alphabet en partant de $A = 0$ jusqu'à $Z = 25$. La lettre de rang $x$ est remplacée par celle de rang $y$, où $y$ est le reste de la division de $5x + 8$ par $26$.\n1) Coder le mot DAKAR.\n2) Montrer que $21 \\times 5 \\equiv 1\\ [26]$. En déduire que $y \\equiv 5x + 8\\ [26]$ équivaut à $x \\equiv 21\\,(y - 8)\\ [26]$.\n3) Décoder le mot ZRWCU : il s'agit d'une ville du Sénégal.\n4) Pourquoi le choix du coefficient $5$ convient-il, alors que $13$ ne conviendrait pas ?",
+        "corrige_etapes": [
+          "1) D $= 3 \\mapsto 5 \\times 3 + 8 = 23$, soit X. A $= 0 \\mapsto 8$, soit I. K $= 10 \\mapsto 58 \\equiv 6\\ [26]$, soit G. A $\\mapsto$ I. R $= 17 \\mapsto 93 \\equiv 15\\ [26]$, soit P. DAKAR est codé XIGIP.",
+          "2) $21 \\times 5 = 105 = 4 \\times 26 + 1$, donc $21 \\times 5 \\equiv 1\\ [26]$. Si $y \\equiv 5x + 8$, alors $y - 8 \\equiv 5x$, et en multipliant par $21$ : $21(y - 8) \\equiv 105\\,x \\equiv x\\ [26]$. Réciproquement, si $x \\equiv 21(y - 8)$, en multipliant par $5$ : $5x \\equiv 105\\,(y - 8) \\equiv y - 8$, donc $y \\equiv 5x + 8$.",
+          "3) Z $= 25 \\mapsto 21 \\times 17 = 357 = 13 \\times 26 + 19$, soit T. R $= 17 \\mapsto 21 \\times 9 = 189 = 7 \\times 26 + 7$, soit H. W $= 22 \\mapsto 21 \\times 14 = 294 = 11 \\times 26 + 8$, soit I. C $= 2 \\mapsto 21 \\times (-6) = -126 \\equiv 4\\ [26]$, soit E. U $= 20 \\mapsto 21 \\times 12 = 252 = 9 \\times 26 + 18$, soit S. Le mot est THIES.",
+          "4) Le décodage exige que $5$ ait un inverse modulo $26$, ce qui est le cas car $\\text{PGCD}(5, 26) = 1$ (théorème de Bézout). Avec $13$, $\\text{PGCD}(13, 26) = 13 \\neq 1$ : il n'y a pas d'inverse et deux lettres différentes seraient codées pareil (par exemple $A$ et $C$ seraient toutes deux codées par $8$, car $13 \\times 2 + 8 \\equiv 8\\ [26]$), donc le message ne pourrait pas être décodé de façon unique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -114911,6 +115003,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1) Le nombre de lots est un diviseur commun de $252$ et $198$ ; il est maximal pour le PGCD. Algorithme d'Euclide : $252 = 198 \\times 1 + 54$, $198 = 54 \\times 3 + 36$, $54 = 36 \\times 1 + 18$, $36 = 18 \\times 2 + 0$. Donc $\\text{PGCD}(252, 198) = 18$. On forme $18$ lots, chacun contenant $\\frac{252}{18} = 14$ sacs de riz et $\\frac{198}{18} = 11$ sacs de mil.",
           "2) En simplifiant par $100$ : $2x + 5y = 34$. Une solution particulière est $(x_0, y_0) = (12, 2)$ car $24 + 10 = 34$. Si $(x, y)$ est solution, par soustraction $2(x - 12) = -5(y - 2)$ ; comme $2$ et $5$ sont premiers entre eux, le théorème de Gauss donne $5 \\mid (x - 12)$, soit $x = 12 + 5k$, puis $y = 2 - 2k$ avec $k \\in \\mathbb{Z}$. Les conditions $x \\geq 0$ et $y \\geq 0$ donnent $k \\geq -2$ (car $12 + 5k \\geq 0$) et $k \\leq 1$ (car $2 - 2k \\geq 0$). Les solutions dans $\\mathbb{N}^2$ sont donc $(2, 6)$, $(7, 4)$, $(12, 2)$ et $(17, 0)$ : par exemple $6$ pièces de $500\\text{ F}$ et $2$ pièces de $200\\text{ F}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Répartir des passagers dans des pirogues à Mbour",
+        "enonce": "À Mbour, une agence doit transporter $100$ touristes avec des pirogues de $7$ places et des pirogues de $12$ places, toutes remplies. On note $x$ le nombre de pirogues de $7$ places et $y$ le nombre de pirogues de $12$ places : on cherche les couples d'entiers naturels solutions de $(E) : 7x + 12y = 100$.\n1) Justifier que $7$ et $12$ sont premiers entre eux et écrire une relation de Bézout.\n2) Vérifier que $(4\\,;\\,6)$ est solution de $(E)$.\n3) Résoudre $(E)$ dans $\\mathbb{Z}^2$ à l'aide du théorème de Gauss.\n4) En déduire toutes les répartitions possibles avec $x \\geq 0$ et $y \\geq 0$.",
+        "corrige_etapes": [
+          "1) $12 = 1 \\times 7 + 5$, $7 = 1 \\times 5 + 2$, $5 = 2 \\times 2 + 1$ : le dernier reste non nul est $1$, donc $\\text{PGCD}(7, 12) = 1$. En remontant : $1 = 5 - 2 \\times 2 = 5 - 2(7 - 5) = 3 \\times 5 - 2 \\times 7 = 3(12 - 7) - 2 \\times 7 = 3 \\times 12 - 5 \\times 7$. D'où $7 \\times (-5) + 12 \\times 3 = 1$.",
+          "2) $7 \\times 4 + 12 \\times 6 = 28 + 72 = 100$ : le couple $(4\\,;\\,6)$ est solution.",
+          "3) Soit $(x\\,;\\,y)$ une solution. En soustrayant $7 \\times 4 + 12 \\times 6 = 100$, on obtient $7(x - 4) = 12(6 - y)$. Donc $7$ divise $12(6 - y)$ ; comme $7$ est premier avec $12$, le théorème de Gauss donne que $7$ divise $6 - y$ : $6 - y = 7k$ avec $k \\in \\mathbb{Z}$. Alors $7(x - 4) = 12 \\times 7k$, soit $x = 4 + 12k$. Les solutions sont $(4 + 12k\\,;\\,6 - 7k)$, $k \\in \\mathbb{Z}$ (la réciproque se vérifie directement).",
+          "4) $x \\geq 0$ impose $k \\geq 0$ (car $4 + 12k \\geq 0 \\iff k \\geq -\\frac{1}{3}$) et $y \\geq 0$ impose $k \\leq \\frac{6}{7}$, donc $k = 0$. Il n'y a qu'une seule répartition : $4$ pirogues de $7$ places et $6$ pirogues de $12$ places, soit $10$ pirogues."
         ],
         "necessite_schema": false
       }
@@ -115960,6 +116065,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $z_1 = \\overline{1 + i} + 2 = 1 - i + 2 = 3 - i$ et $z_2 = \\overline{3 - i} + 2 = 3 + i + 2 = 5 + i$.",
           "2) $z \\mapsto \\bar{z}$ est la réflexion d'axe $(Ox)$, et $z \\mapsto z + 2$ est la translation de vecteur $2\\vec{u}$ parallèle à cet axe. $s$ est donc la composée de la réflexion d'axe $(Ox)$ et de la translation de vecteur $2\\vec{u}$ : une symétrie glissée d'axe $(Ox)$ et de vecteur $2\\vec{u}$. Elle n'a aucun point invariant.",
           "3) $s(s(z)) = \\overline{\\bar{z} + 2} + 2 = z + 2 + 2 = z + 4$ : $s \\circ s$ est la translation de vecteur $4\\vec{u}$ (le carré d'une symétrie glissée est une translation). Donc $z_{10} = z_0 + 5 \\times 4 = 21 + i$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Faire pivoter un motif du plan d'un quartier de Dakar",
+        "enonce": "Le plan complexe est rapporté à un repère orthonormé $(O\\,;\\,\\vec{u}, \\vec{v})$ d'unité $100\\text{ m}$ et représente le plan d'un quartier de Dakar. Un architecte fait pivoter un monument décoratif par deux rotations successives. $r_1$ est la rotation de centre $\\Omega_1$ d'affixe $1$ et d'angle $\\frac{\\pi}{2}$ ; $r_2$ est la rotation de centre $\\Omega_2$ d'affixe $3i$ et d'angle $-\\frac{\\pi}{2}$.\n1) Donner l'écriture complexe de $r_1$ puis de $r_2$.\n2) Montrer que $r_2 \\circ r_1$ est une translation dont on précisera le vecteur.\n3) Le monument est en $M$ d'affixe $2 + 2i$. Déterminer l'affixe de son image $M'$ par $r_2 \\circ r_1$, puis la distance $MM'$ en mètres.",
+        "corrige_etapes": [
+          "1) $r_1 : z' - 1 = i(z - 1)$, soit $z' = iz + 1 - i$. $r_2 : z' - 3i = -i(z - 3i)$, soit $z' = -iz + 3i^2 + 3i = -iz - 3 + 3i$.",
+          "2) Pour $z' = r_1(z) = iz + 1 - i$, on a $r_2(z') = -i(iz + 1 - i) - 3 + 3i = z - i + i^2 - 3 + 3i = z - 4 + 2i$. L'écriture $z'' = z + b$ avec $b = -4 + 2i$ est celle de la translation de vecteur $\\vec{w}$ d'affixe $-4 + 2i$ (la somme des angles $\\frac{\\pi}{2} - \\frac{\\pi}{2}$ est nulle).",
+          "3) $z_{M'} = (2 + 2i) + (-4 + 2i) = -2 + 4i$. Comme $|-4 + 2i| = \\sqrt{16 + 4} = 2\\sqrt{5}$ unités, $MM' = 2\\sqrt{5} \\times 100 \\approx 447\\text{ m}$."
         ],
         "necessite_schema": false
       }
