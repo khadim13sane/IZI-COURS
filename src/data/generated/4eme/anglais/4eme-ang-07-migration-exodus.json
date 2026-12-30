@@ -1,0 +1,502 @@
+{
+  "id": "4eme-ang-07-migration-exodus",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "L’exode rural et l’art de donner son opinion (Migration and rural exodus)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes et les conséquences de l’exode rural.",
+    "Donner son opinion et la justifier avec because.",
+    "Exprimer son accord, son accord partiel et son désaccord poliment.",
+    "Argumenter dans un court texte avec les connecteurs and, but, so, however."
+  ],
+  "prerequis": [
+    "Le vocabulaire de la ville et du village (leçons 4 à 6).",
+    "Les expressions too many, too much, not enough.",
+    "Les phrases simples au present simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which expression gives an opinion ?",
+      "options": [
+        "In my opinion...",
+        "Good morning",
+        "Where is...",
+        "How much is..."
+      ],
+      "correctIndex": 0,
+      "explanation": "In my opinion = à mon avis."
+    },
+    {
+      "question": "What does « look for a job » mean ?",
+      "options": [
+        "quitter son travail",
+        "chercher un emploi",
+        "aimer le sport",
+        "construire une maison"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look for = chercher."
+    },
+    {
+      "question": "Which sentence is correct ?",
+      "options": [
+        "I am agree.",
+        "I agree.",
+        "I agreed to be.",
+        "I am agreeing yes."
+      ],
+      "correctIndex": 1,
+      "explanation": "Agree est un verbe : I agree."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi quitte-t-on le village ?",
+      "introduction": [
+        "Chaque année, des milliers de jeunes quittent leur village de Casamance, du Sénégal oriental ou du Fouta pour tenter leur chance à Dakar, à Thiès ou à Touba. Ce phénomène s’appelle l’exode rural (**rural exodus**).",
+        "Dans cette leçon, vous apprenez à en expliquer les causes et les conséquences, puis à débattre en anglais et à donner votre avis avec politesse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les causes de l’exode rural",
+          "contenu": [
+            "Plusieurs raisons poussent les jeunes à partir : le manque d’emplois (**lack of jobs**), le manque d’écoles secondaires et d’universités (**lack of schools**), la pauvreté des services de santé (**poor health services**), la sécheresse et les mauvaises récoltes (**drought and poor harvests**), et le désir de gagner de l’argent (**to earn money**). En saison sèche, les champs sont vides et il y a peu de travail.",
+            "Pour exposer une cause, on emploie **because** (parce que) suivi d’une phrase : « Many young people leave the village because there are not enough jobs. » Après « because of » (à cause de), on met un nom : « because of the drought »."
+          ],
+          "tableau": {
+            "titre": "Exode rural : vocabulaire",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "migrate",
+                "migrer, partir",
+                "Many young people migrate to Dakar."
+              ],
+              [
+                "lack of",
+                "manque de",
+                "There is a lack of jobs in the village."
+              ],
+              [
+                "earn money",
+                "gagner de l’argent",
+                "They go to the city to earn money."
+              ],
+              [
+                "overcrowded",
+                "surpeuplé",
+                "Pikine is an overcrowded suburb."
+              ],
+              [
+                "unemployment",
+                "chômage",
+                "Unemployment is high among young people."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les conséquences",
+          "contenu": [
+            "L’exode rural a des conséquences dans les deux sens. En ville, il provoque la surpopulation (**overcrowding**), le chômage, la hausse des loyers et des quartiers sans services. Au village, il laisse des champs sans bras, des familles séparées et des anciens seuls. Mais il a aussi des effets positifs : l’argent envoyé aux familles et la scolarisation de certains jeunes.",
+            "Pour exprimer la conséquence, on emploie **so** (donc) : « There are not enough jobs, so young people leave. » Pour exprimer l’opposition, on emploie **but** ou **however** : « Cities offer jobs, but life there is expensive. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Comparer la ville et le village",
+          "contenu": [
+            "Pour comparer, on emploie les adjectifs et les mots de comparaison : « The village is quieter than the city, but the city is more exciting. » « Life in the city is more expensive than life in the village. » Les adjectifs courts prennent « -er » (quiet, quieter), les adjectifs longs prennent « more » (expensive, more expensive). Exceptions : good, better ; bad, worse."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire deux phrases de comparaison",
+              "enonce": "Comparez la vie à Dakar et la vie dans un village de la région de Tambacounda avec deux phrases.",
+              "etapes": [
+                "On choisit des adjectifs : « noisy » et « quiet », « expensive » et « cheap ». Les adjectifs courts prennent -er, les longs prennent more.",
+                "On rédige avec than : « Dakar is noisier than a village. » « Life in the village is cheaper than life in Dakar. »"
+              ],
+              "conclusion": "« Dakar is noisier and more expensive than a village, but a village has fewer jobs. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-07-exodus-opinions"
+      ]
+    },
+    {
+      "titre": "Donner son opinion",
+      "introduction": [
+        "Un débat demande de dire ce que l’on pense et de le justifier. L’anglais possède des expressions précises pour cela."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Exprimer son avis",
+          "contenu": [
+            "Pour donner son avis : « **In my opinion**, young people should stay in the village. », « **I think that** cities are too crowded. », « **As far as I am concerned**, life in the village is better. », « **It seems to me that** there are not enough jobs. » On justifie ensuite avec « because » : « I think life in the city is difficult because rents are very high. »",
+            "On peut demander l’avis de quelqu’un : « What do you think ? », « What is your opinion ? », « Do you agree ? ». Pour la négation, on dit « I don’t think that... » (et non *I think that... don’t). On peut aussi atténuer son avis avec « I suppose », « maybe » ou « perhaps » : « Perhaps young people should visit the city first and then come back to their village. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les connecteurs de l’argumentation",
+          "contenu": [
+            "Pour structurer un argument : **first** et **second** (premièrement, deuxièmement), **also** (aussi), **because** (parce que), **so** (donc), **but** et **however** (mais, cependant), **for example** (par exemple), **in conclusion** (pour conclure). Exemple : « First, there are more jobs in the city. However, life there is expensive. In conclusion, young people should think carefully before they leave. »"
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Dire si on est pour ou contre",
+          "contenu": [
+            "Dans un texte d’opinion, on indique d’abord sa position, on avance deux arguments avec un exemple chacun, puis on conclut. Pour être persuasif, on varie les expressions : « I strongly believe that... », « It is true that..., but... », « Some people say that..., however I think that... »."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Être d’accord ou non",
+      "introduction": [
+        "En discussion, on réagit aux idées des autres. Un bon locuteur sait dire qu’il est d’accord, partiellement d’accord, ou pas du tout d’accord, sans froisser l’autre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Accord, accord partiel et désaccord",
+          "contenu": [
+            "Pour approuver : « I totally agree with you. », « That’s true. », « I couldn’t agree more. » Pour nuancer : « I see your point, but... », « That’s partly true, however... » Pour refuser avec politesse : « I’m sorry, I don’t agree. », « I’m afraid I disagree. » La structure « I agree with + personne » ou « I agree that + phrase » est correcte : « I agree with you », « I agree that life is hard. »",
+            "On répond à une opinion : « Life in the city is always easy. — I don’t agree : life in the city is expensive and there are traffic jams. »"
+          ],
+          "attention": "Méthode et pièges fréquents : « agree » est un verbe, pas un adjectif. On dit « I agree » et jamais *I am agree. La négation est « I don’t agree » et non *I am not agree. On dit « agree with someone » mais « agree to a plan ». Enfin, « I am agree » est une erreur typique de francophones qui pensent à « je suis d’accord »."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Mener un petit débat",
+          "contenu": [
+            "Dans un débat en classe, on alterne opinion, réaction et justification. Exemple : « A : In my opinion, young people should go to the city because there are more jobs. B : I see your point, but I think they should stay because the village needs them. A : That’s true, but life in the village is hard. » Pour prendre la parole poliment : « Excuse me, may I say something ? »"
+          ],
+          "methode": {
+            "titre": "Préparer un débat en anglais",
+            "etapes": [
+              "Choisir sa position : for or against.",
+              "Trouver deux arguments et un exemple pour chacun.",
+              "Utiliser In my opinion et because pour justifier.",
+              "Écouter l’autre puis réagir : I see your point, but...",
+              "Conclure avec In conclusion."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Donner son avis",
+      "enonce": "Donnez votre opinion en anglais sur la question : comment retenir les jeunes au village ? Utilisez In my opinion et because.",
+      "corrige_etapes": [
+        "« In my opinion, governments and communities should create farms and training centres in the villages because young people need to work near their families. »",
+        "Autre réponse acceptée : « I think that schools and clinics are important because families want good services. »",
+        "On vérifie la présence de l’expression d’opinion, de because et d’un modal avec infinitif sans to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Accord ou désaccord",
+      "enonce": "Réagissez poliment à : « Life in the city is always easy. » Écrivez un désaccord, puis un accord partiel.",
+      "corrige_etapes": [
+        "Désaccord : « I don’t agree. Life in the city is expensive and there are many traffic jams. »",
+        "Accord partiel : « I see your point, but life in the city can also be hard. »",
+        "Jamais *I am not agree : on emploie le verbe agree avec don’t."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Causes et conséquences",
+      "enonce": "Citez deux causes et deux conséquences de l’exode rural, en phrases complètes avec because et so.",
+      "corrige_etapes": [
+        "« Young people leave the village because there are not enough jobs. They also leave because there are few secondary schools. »",
+        "« There are too many people in the city, so rents are high. There is unemployment, so many young people sell goods in the street. »",
+        "On vérifie because pour la cause et so pour la conséquence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer",
+      "enonce": "Comparez la ville et le village avec les adjectifs noisy, quiet, expensive, cheap. Écrivez quatre phrases avec than.",
+      "corrige_etapes": [
+        "« The city is noisier than the village. The village is quieter than the city. »",
+        "« Life in the city is more expensive than life in the village. Life in the village is cheaper than life in the city. »",
+        "Adjectif court : -er ; adjectif long : more. Attention à noisy, noisier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger",
+      "enonce": "Corrigez. a) I am agree with you. b) She think that life is hard. c) Because there is no jobs, young people leave. d) The city is more noisy than the village.",
+      "corrige_etapes": [
+        "a) I agree with you. b) She thinks that life is hard : troisième personne, un s.",
+        "c) Because there are no jobs, young people leave : « jobs » est pluriel. d) The city is noisier than the village.",
+        "On vérifie le verbe agree, le s de la troisième personne et la comparaison."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Faut-il quitter le village ?",
+      "enonce": "Sujet : un camarade pense que tous les jeunes doivent partir vivre en ville. Rédigez un texte d’une dizaine de lignes : votre opinion, deux arguments avec because, une phrase d’accord partiel, un désaccord poli et une conclusion.",
+      "corrige_etapes": [
+        "Proposition : « In my opinion, young people shouldn’t all leave the village because the village needs them. First, farms need workers, so there are fewer harvests when young people leave. Also, life in the city is more expensive than life in the village. I see your point, but there are not enough jobs for everybody in Dakar. However, I don’t agree that the city is the only solution. In conclusion, we should create jobs and schools in the villages. »",
+        "Contrôle : opinion avec In my opinion, because, accord partiel avec I see your point, désaccord avec I don’t agree, connecteurs first, also, however, in conclusion.",
+        "Tout texte qui respecte ces consignes est accepté, quelle que soit la position défendue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle expression sert à donner son avis ?",
+      "options": [
+        "In my opinion...",
+        "Good morning",
+        "Excuse me, where is...",
+        "How much is..."
+      ],
+      "correctIndex": 0,
+      "explanation": "In my opinion = à mon avis."
+    },
+    {
+      "question": "Comment exprimer poliment son désaccord ?",
+      "options": [
+        "You are wrong !",
+        "I see your point, but I don’t agree.",
+        "Shut up !",
+        "Yes, of course."
+      ],
+      "correctIndex": 1,
+      "explanation": "I see your point, but... reste courtois."
+    },
+    {
+      "question": "Que signifie « look for a job » ?",
+      "options": [
+        "Quitter son travail",
+        "Chercher un emploi",
+        "Aimer le sport",
+        "Construire une maison"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look for = chercher."
+    },
+    {
+      "question": "Que signifie « I couldn’t agree more » ?",
+      "options": [
+        "Je ne suis pas du tout d’accord",
+        "Je suis tout à fait d’accord",
+        "Je ne sais pas",
+        "Peut-être"
+      ],
+      "correctIndex": 1,
+      "explanation": "Accord total."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I am agree.",
+        "I agree.",
+        "I am agreeing yes.",
+        "I agrees."
+      ],
+      "correctIndex": 1,
+      "explanation": "Agree est un verbe."
+    },
+    {
+      "question": "« Because of the drought » : après because of on met :",
+      "options": [
+        "une phrase",
+        "un nom",
+        "un verbe conjugué",
+        "un adverbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because of + nom."
+    },
+    {
+      "question": "Complétez : « There are no jobs, ... young people leave. »",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "or"
+      ],
+      "correctIndex": 0,
+      "explanation": "So exprime la conséquence."
+    },
+    {
+      "question": "Que signifie « overcrowded » ?",
+      "options": [
+        "Surpeuplé",
+        "Vide",
+        "Propre",
+        "Calme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Overcrowded = surpeuplé."
+    },
+    {
+      "question": "Complétez : « The city is ... than the village. » (noisy)",
+      "options": [
+        "more noisy",
+        "noisier",
+        "noisiest",
+        "most noisy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif court : noisier."
+    },
+    {
+      "question": "« However » exprime :",
+      "options": [
+        "La cause",
+        "L’opposition",
+        "La conséquence",
+        "L’addition"
+      ],
+      "correctIndex": 1,
+      "explanation": "However = cependant."
+    },
+    {
+      "question": "Quelle expression sert à conclure ?",
+      "options": [
+        "In conclusion",
+        "First",
+        "Because",
+        "For example"
+      ],
+      "correctIndex": 0,
+      "explanation": "In conclusion = pour conclure."
+    }
+  ],
+  "fiche_memo": [
+    "Causes : lack of jobs, lack of schools, drought ; effets : overcrowding, unemployment.",
+    "Because + phrase ; because of + nom ; so = donc ; but, however = opposition.",
+    "Opinion : In my opinion, I think that, As far as I am concerned.",
+    "Accord : I agree, I couldn’t agree more ; nuance : I see your point, but ; désaccord : I don’t agree.",
+    "Agree est un verbe : jamais I am agree.",
+    "Comparatif : adjectif court + er, long : more + adjectif, than."
+  ],
+  "lexique": [
+    {
+      "terme": "Rural exodus",
+      "definition": "Exode rural."
+    },
+    {
+      "terme": "Lack of",
+      "definition": "Manque de."
+    },
+    {
+      "terme": "Overcrowded",
+      "definition": "Surpeuplé."
+    },
+    {
+      "terme": "Opinion",
+      "definition": "Avis, point de vue."
+    },
+    {
+      "terme": "Agree",
+      "definition": "Être d’accord (verbe)."
+    },
+    {
+      "terme": "However",
+      "definition": "Cependant."
+    },
+    {
+      "terme": "Debate",
+      "definition": "Débat : discussion organisée sur un sujet."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment donner son avis ?",
+      "back": "In my opinion... / I think that..."
+    },
+    {
+      "tag": "Propriété",
+      "front": "I am agree : correct ?",
+      "back": "Non : agree est un verbe, on dit I agree."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment nuancer poliment ?",
+      "back": "I see your point, but..."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie lack of ?",
+      "back": "Manque de."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Because ou because of ?",
+      "back": "Because + phrase ; because of + nom."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comparatif de noisy ?",
+      "back": "Noisier than."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La ville et le village",
+  "resume_court": "Expliquer les causes et les conséquences de l’exode rural au Sénégal, donner son opinion (in my opinion, I think that), exprimer son accord et son désaccord avec politesse (I agree, I see your point but), comparer la vie en ville et au village et utiliser because, so, however pour argumenter.",
+  "schemas": [
+    {
+      "id": "4e-ang-07-exodus-opinions",
+      "titre": "Causes, effets et opinions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échelle de l'accord au désaccord en anglais : I totally agree, I agree, I partly agree, I see your point but, I don't agree, I totally disagree, avec le schéma des causes de l'exode rural : lack of jobs, lack of schools, poor services, et ses conséquences : overcrowded cities, unemployment, empty villages\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">From the village to the city : causes, effects, opinions</text>\n  <rect x=\"20\" y=\"40\" width=\"200\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">CAUSES</text>\n  <text x=\"120\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">lack of jobs</text>\n  <text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">lack of schools</text>\n  <text x=\"120\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">poor health services</text>\n  <text x=\"120\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">dry season, drought</text>\n  <line x1=\"222\" y1=\"105\" x2=\"258\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"258,97 274,105 258,113\" fill=\"#0F172A\"/>\n  <rect x=\"276\" y=\"40\" width=\"170\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"361\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">RURAL EXODUS</text>\n  <text x=\"361\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">young people</text>\n  <text x=\"361\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">move from villages</text>\n  <text x=\"361\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">to Dakar and</text>\n  <text x=\"361\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">other big cities</text>\n  <line x1=\"448\" y1=\"105\" x2=\"484\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"484,97 500,105 484,113\" fill=\"#0F172A\"/>\n  <rect x=\"502\" y=\"40\" width=\"198\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"601\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">EFFECTS</text>\n  <text x=\"601\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">overcrowded cities</text>\n  <text x=\"601\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">unemployment</text>\n  <text x=\"601\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">empty villages</text>\n  <text x=\"601\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">less farm work</text>\n  <text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">How to give your opinion</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"12\" rx=\"6\" fill=\"#E2E8F0\"/>\n  <rect x=\"20\" y=\"210\" width=\"226\" height=\"12\" rx=\"6\" fill=\"#10B981\"/>\n  <rect x=\"246\" y=\"210\" width=\"228\" height=\"12\" fill=\"#3B82F6\"/>\n  <rect x=\"474\" y=\"210\" width=\"226\" height=\"12\" rx=\"6\" fill=\"#E85D3F\"/>\n  <text x=\"133\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">AGREE</text>\n  <text x=\"133\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I totally agree.</text>\n  <text x=\"133\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I couldn’t agree more.</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">PARTLY</text>\n  <text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I see your point, but...</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">That’s true, however...</text>\n  <text x=\"587\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">DISAGREE</text>\n  <text x=\"587\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I don’t agree.</text>\n  <text x=\"587\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I’m afraid I disagree.</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Never say *I am agree : agree is a verb</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les causes (manque d’emplois, d’écoles, de services) provoquent l’exode rural."
+        },
+        {
+          "num": 2,
+          "label": "Les effets touchent la ville (surpeuplement, chômage) et le village (champs vides)."
+        },
+        {
+          "num": 3,
+          "label": "L’échelle va de l’accord total au désaccord, avec une zone intermédiaire pour nuancer."
+        }
+      ]
+    }
+  ]
+}

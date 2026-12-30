@@ -1,0 +1,510 @@
+{
+  "id": "4eme-ang-06-village-life",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La vie au village : agriculture, pêche et environnement (Village life)",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Nommer les activités rurales et les productions d’un village sénégalais.",
+    "Décrire les saisons et le travail des champs.",
+    "Parler de la protection de l’environnement avec must, should et needn’t.",
+    "Employer la voix passive au présent simple."
+  ],
+  "prerequis": [
+    "Le present simple pour les habitudes et les généralités.",
+    "Les noms dénombrables et indénombrables.",
+    "Le vocabulaire de la ville et du village vu en cinquième."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "What does « rainy season » mean in Senegal ?",
+      "options": [
+        "saison sèche",
+        "hivernage",
+        "harmattan",
+        "sécheresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rainy season = hivernage, de juin à octobre."
+    },
+    {
+      "question": "Complete: « Peanuts ... grown by farmers. »",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sujet pluriel : are grown."
+    },
+    {
+      "question": "What does « reforestation » mean ?",
+      "options": [
+        "couper les arbres",
+        "reboisement",
+        "feu de brousse",
+        "récolte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reforestation = reboisement."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les activités du village",
+      "introduction": [
+        "Une grande partie des Sénégalais vit encore à la campagne, à Kolda, à Matam, à Fatick ou dans le Saloum. Leur vie suit le rythme des saisons et du travail de la terre, des troupeaux et de la mer.",
+        "Cette leçon permet de décrire en anglais la vie d’un village, ses productions, ses saisons et la manière de protéger son environnement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Agriculture, élevage et pêche",
+          "contenu": [
+            "Les agriculteurs (**farmers**) cultivent le mil (**millet**), le riz (**rice**), le maïs (**maize**), l’arachide (**peanuts**), le niébé (**beans**) et des légumes (**vegetables**) pendant la saison des pluies. Les bergers (**shepherds**) gardent les vaches (**cattle**), les moutons (**sheep**) et les chèvres (**goats**). Dans les villages côtiers, les pêcheurs (**fishermen**) partent en mer dans de belles pirogues colorées.",
+            "Les villageois vendent leurs produits au marché hebdomadaire (**the weekly market**, le « louma »). Les artisans (**craftsmen**) fabriquent des paniers (**baskets**), des poteries (**pottery**) et des tissus (**cloth**). Pour décrire la vie du village, on emploie le present simple : « In my grandparents’ village, people grow millet and raise sheep. »"
+          ],
+          "tableau": {
+            "titre": "Vocabulaire rural",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "millet",
+                "mil",
+                "Millet is grown in the fields."
+              ],
+              [
+                "harvest",
+                "récolte",
+                "The harvest begins in October."
+              ],
+              [
+                "well",
+                "puits",
+                "Women fetch water from the well."
+              ],
+              [
+                "cattle",
+                "bétail",
+                "The shepherd looks after the cattle."
+              ],
+              [
+                "pirogue",
+                "pirogue",
+                "Fishermen go out in their pirogues."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les saisons et le travail des champs",
+          "contenu": [
+            "Au Sénégal, l’année compte deux saisons : la saison sèche (**dry season**), de novembre à mai, et la saison des pluies (**rainy season**) ou hivernage, de juin à octobre. Pendant l’hivernage, on prépare la terre (**prepare the soil**), on sème (**sow**), on désherbe (**weed**) puis on récolte (**harvest**). Pendant la saison sèche, les champs sont vides, certains villageois cultivent des légumes près des puits et beaucoup de jeunes partent chercher du travail en ville.",
+            "Pour parler des saisons, on emploie « in » : « in the rainy season », « in the dry season ». On dit aussi « during the rainy season ». Les adverbes de fréquence (always, usually, often, sometimes, never) se placent avant le verbe : « Farmers usually sow millet in June. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Décrire son village",
+          "contenu": [
+            "Pour présenter un village, on indique son nom et sa région, puis ses activités et ses habitants : « My grandmother lives in a small village near Kaolack. People grow peanuts and millet, and there is a weekly market on Fridays. It is quiet, but there aren’t many jobs for young people. » On emploie « there is / there are », le present simple et les connecteurs but, and, so."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-06-village-calendar"
+      ]
+    },
+    {
+      "titre": "Protéger l’environnement",
+      "introduction": [
+        "La nature est fragile : sécheresse, érosion, feux de brousse et avancée du désert menacent les récoltes. Les villageois eux-mêmes ont un rôle essentiel à jouer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les menaces et les gestes utiles",
+          "contenu": [
+            "Les menaces sont : **drought** (sécheresse), **desertification** (avancée du désert), **soil erosion** (érosion des sols), **bush fires** (feux de brousse) et **deforestation** (déboisement). Les gestes utiles sont : planter des arbres (**plant trees**), protéger les puits (**keep the wells clean**), économiser l’eau (**save water**), éviter les feux de brousse et cultiver avec soin (**farm carefully**).",
+            "Le Sénégal mène un grand projet de reboisement, la Grande Muraille Verte : une ligne d’arbres plantés au Sahel pour freiner le désert. Cet exemple illustre le mot « reforestation »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Must, should et needn’t",
+          "contenu": [
+            "Pour exprimer une obligation, on emploie **must** : « We must protect our forests. » Pour un conseil, on emploie **should** : « Farmers should plant trees near their fields. » Pour une interdiction, on emploie **mustn’t** : « You mustn’t light a fire in the bush. » Pour dire qu’il n’est pas nécessaire, on emploie **needn’t** ou « don’t have to » : « You needn’t water the plants after the rain. »",
+            "Après ces modaux, le verbe est à l’infinitif sans « to » et sans « s » : « She should plant a tree », jamais *She should plants."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « mustn’t » (c’est interdit) et « needn’t » (ce n’est pas obligatoire) : « You mustn’t waste water » (interdit) et « You needn’t come early » (pas nécessaire). Après un modal, jamais de « to » : *We must to protect est faux. Enfin, « people » est pluriel : « People are planting trees »."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Un petit texte sur l’environnement",
+          "contenu": [
+            "Un texte efficace commence par un constat (« Deforestation is a serious problem in our region »), donne deux causes (« because people cut trees for firewood »), propose deux actions (« We should plant trees and we must stop bush fires ») et finit sur un souhait (« I hope our village will be green again »)."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "La voix passive au présent",
+      "introduction": [
+        "Pour parler des productions, on s’intéresse souvent à ce qui est produit plus qu’à celui qui produit. L’anglais utilise alors la voix passive."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Former le passif du présent simple",
+          "contenu": [
+            "Le passif se forme avec **am / is / are + participe passé**. Voix active : « Farmers grow millet. » Voix passive : « Millet **is grown** by farmers. » Le complément d’objet de la phrase active devient le sujet de la phrase passive, et l’agent est introduit par « by » (souvent omis quand il est évident ou inconnu).",
+            "L’accord se fait avec le nouveau sujet : « Millet is grown » (singulier), « Peanuts are grown » (pluriel). À la forme négative : « Rice isn’t grown in the north. » À la forme interrogative : « Is fish sold at the louma ? — Yes, it is. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Quand employer le passif",
+          "contenu": [
+            "On emploie le passif pour décrire un procédé ou une production : « Millet is sown in June and harvested in October. » On l’emploie aussi quand on ne sait pas qui agit : « Fresh fish is sold at the louma. » Les participes passés irréguliers à connaître sont : grow → grown, sell → sold, make → made, catch → caught, plant → planted, sow → sown."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Passer de l’actif au passif",
+              "enonce": "Transformez au passif : « Fishermen catch fish every morning. »",
+              "etapes": [
+                "Le complément d’objet « fish » devient le sujet de la phrase passive.",
+                "On conjugue « be » au présent selon ce sujet (« fish » est indénombrable : is) puis on ajoute le participe passé « caught »."
+              ],
+              "conclusion": "« Fish is caught every morning (by fishermen). »"
+            }
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Décrire une chaîne de production",
+          "contenu": [
+            "Pour décrire comment on obtient un produit, on enchaîne les verbes au passif avec first, then, next et finally : « First, the soil is prepared. Then the peanuts are sown. Next, the weeds are removed. Finally, the crops are harvested and sold at the market. »"
+          ],
+          "methode": {
+            "titre": "Rédiger une description au passif",
+            "etapes": [
+              "Repérer l’objet de l’action (millet, peanuts, fish).",
+              "Choisir is ou are selon le nombre du sujet.",
+              "Mettre le verbe au participe passé (grown, sown, sold).",
+              "Ajouter by + agent seulement si c’est utile.",
+              "Relier les étapes avec first, then, next, finally."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Vocabulaire rural",
+      "enonce": "Traduisez en anglais : mil, puits, récolte, feu de brousse, pêcheur, saison des pluies.",
+      "corrige_etapes": [
+        "millet, well, harvest, bush fire, fisherman, rainy season.",
+        "On vérifie le pluriel : fishermen, wells. « Harvest » est à la fois nom et verbe.",
+        "On peut former une phrase : « Fishermen go out in their pirogues every morning. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Actif ou passif",
+      "enonce": "Mettez au passif. a) Farmers grow millet. b) Women sell fish. c) Villagers plant trees.",
+      "corrige_etapes": [
+        "a) Millet is grown by farmers. b) Fish is sold by women.",
+        "c) Trees are planted by villagers. On accorde « is » ou « are » avec le nouveau sujet.",
+        "Le complément d’objet de la phrase active devient le sujet du passif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Must, mustn’t, needn’t",
+      "enonce": "Complétez avec must, mustn’t ou needn’t. a) We ... protect our forests. b) You ... light a fire in the bush. c) You ... water the plants after the rain.",
+      "corrige_etapes": [
+        "a) must : obligation de protéger. b) mustn’t : interdiction d’allumer un feu.",
+        "c) needn’t : ce n’est pas nécessaire d’arroser après la pluie.",
+        "Après un modal, le verbe reste à l’infinitif sans to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) Millet are grown in the fields. b) Peanuts is sold at the louma. c) We must to plant trees. d) Fish is catch every day.",
+      "corrige_etapes": [
+        "a) Millet is grown : « millet » est singulier. b) Peanuts are sold : « peanuts » est pluriel.",
+        "c) We must plant trees : pas de to après must. d) Fish is caught every day : on emploie le participe passé.",
+        "On relit en cherchant l’accord de « be » et la forme du participe passé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Décrire le village",
+      "enonce": "Écrivez cinq phrases pour décrire le village de vos grands-parents : lieu, activités, saison, un problème et une solution.",
+      "corrige_etapes": [
+        "Proposition : « My grandparents live in a small village near Kaolack. People grow millet and peanuts in the rainy season. There is a weekly market on Fridays. Bush fires are a problem in the dry season. We should plant more trees and we mustn’t light fires. »",
+        "Contrôle : present simple, there is, rainy season, un modal avec infinitif.",
+        "Toute description cohérente de ce type est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du champ au marché",
+      "enonce": "Sujet : vous présentez à un correspondant la vie d’un village sénégalais. Rédigez un paragraphe d’une dizaine de lignes : deux activités, la saison des pluies, trois phrases au passif pour décrire une production et un conseil pour l’environnement avec should.",
+      "corrige_etapes": [
+        "Proposition : « Many villagers in Senegal are farmers. In the rainy season, millet and peanuts are grown in the fields. First, the soil is prepared. Then the seeds are sown and the weeds are removed. In October, the crops are harvested and sold at the weekly market. Some people are fishermen and they sell their fish at the louma. We should plant more trees because deforestation is a serious problem. »",
+        "Contrôle : au moins trois passifs corrects (is prepared, are sown, are harvested), vocabulaire rural, should + infinitif.",
+        "Tout paragraphe qui respecte ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie « rainy season » au Sénégal ?",
+      "options": [
+        "La saison sèche",
+        "L’hivernage",
+        "L’hiver neigeux",
+        "La sécheresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rainy season = hivernage."
+    },
+    {
+      "question": "Que signifie « cattle » ?",
+      "options": [
+        "Le bétail",
+        "La pêche",
+        "La poterie",
+        "Le commerce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cattle = bétail."
+    },
+    {
+      "question": "Que désigne « reforestation » ?",
+      "options": [
+        "Couper les forêts",
+        "Le reboisement",
+        "Les feux de brousse",
+        "La sécheresse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reforestation = reboisement."
+    },
+    {
+      "question": "Complétez : « Peanuts ... grown by farmers. »",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sujet pluriel : are grown."
+    },
+    {
+      "question": "Complétez : « Millet ... grown in the fields. »",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "were"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sujet singulier : is grown."
+    },
+    {
+      "question": "Quel est le participe passé de « sell » ?",
+      "options": [
+        "selled",
+        "sold",
+        "sell",
+        "selling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sell, sold, sold."
+    },
+    {
+      "question": "« You mustn’t light a fire in the bush » exprime :",
+      "options": [
+        "Une obligation",
+        "Une interdiction",
+        "Une absence d’obligation",
+        "Une habitude"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mustn’t = interdit."
+    },
+    {
+      "question": "« You needn’t come early » signifie :",
+      "options": [
+        "C’est interdit de venir tôt",
+        "Ce n’est pas nécessaire de venir tôt",
+        "Il faut venir tôt",
+        "Viens très tôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Needn’t = pas besoin."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "We must to plant trees.",
+        "We must plant trees.",
+        "We musts plant trees.",
+        "We must planting trees."
+      ],
+      "correctIndex": 1,
+      "explanation": "Must + infinitif sans to."
+    },
+    {
+      "question": "Comment dit-on « puits » ?",
+      "options": [
+        "Well",
+        "Wall",
+        "Wheel",
+        "Water"
+      ],
+      "correctIndex": 0,
+      "explanation": "Well = puits."
+    },
+    {
+      "question": "Mettez au passif : « Fishermen catch fish. »",
+      "options": [
+        "Fish is caught by fishermen.",
+        "Fish catch fishermen.",
+        "Fish is catch by fishermen.",
+        "Fish are caught fishermen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Is + participe passé."
+    }
+  ],
+  "fiche_memo": [
+    "Saison sèche : novembre à mai ; saison des pluies (hivernage) : juin à octobre.",
+    "Vocabulaire : millet, peanuts, cattle, fishermen, well, harvest, bush fire.",
+    "Passif du présent : am / is / are + participe passé (millet is grown).",
+    "Participes passés : grow, grown ; sell, sold ; catch, caught ; sow, sown.",
+    "Must = obligation ; mustn’t = interdiction ; needn’t = pas nécessaire.",
+    "Après un modal : infinitif sans to ni s."
+  ],
+  "lexique": [
+    {
+      "terme": "Harvest",
+      "definition": "Récolte ; récolter."
+    },
+    {
+      "terme": "Well",
+      "definition": "Puits."
+    },
+    {
+      "terme": "Bush fire",
+      "definition": "Feu de brousse."
+    },
+    {
+      "terme": "Drought",
+      "definition": "Sécheresse."
+    },
+    {
+      "terme": "Desertification",
+      "definition": "Avancée du désert."
+    },
+    {
+      "terme": "Reforestation",
+      "definition": "Reboisement."
+    },
+    {
+      "terme": "Passive voice",
+      "definition": "Voix passive : le sujet subit l’action."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie rainy season ?",
+      "back": "La saison des pluies, l’hivernage, de juin à octobre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment former le passif du présent ?",
+      "back": "Am / is / are + participe passé."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Millet is grown ou are grown ?",
+      "back": "Is grown : millet est singulier."
+    },
+    {
+      "tag": "Définition",
+      "front": "Mustn’t ou needn’t ?",
+      "back": "Mustn’t = interdit ; needn’t = pas nécessaire."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Participe passé de sell et catch ?",
+      "back": "Sold et caught."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie reforestation ?",
+      "back": "Le reboisement : planter des arbres."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La ville et le village",
+  "resume_court": "Décrire les activités d’un village sénégalais (agriculture, élevage, pêche, artisanat, marché hebdomadaire), les saisons, la protection de l’environnement et employer la voix passive au présent simple pour parler des productions (millet is grown, fish is sold).",
+  "schemas": [
+    {
+      "id": "4e-ang-06-village-calendar",
+      "titre": "Le calendrier d’un village sénégalais",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le calendrier d'un village sénégalais en anglais : la saison sèche (dry season) de novembre à mai avec le maraîchage, la pêche et l'artisanat, puis la saison des pluies (rainy season) de juin à octobre avec les semis, le désherbage et la récolte du mil et de l'arachide\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">The village calendar : two seasons</text>\n  <rect x=\"20\" y=\"44\" width=\"400\" height=\"34\" rx=\"6\" fill=\"#E85D3F\"/>\n  <text x=\"220\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">DRY SEASON (November to May)</text>\n  <rect x=\"430\" y=\"44\" width=\"270\" height=\"34\" rx=\"6\" fill=\"#3B82F6\"/>\n  <text x=\"565\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">RAINY SEASON (June to October)</text>\n  <rect x=\"20\" y=\"88\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"220\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Harvest is over, the fields are empty</text>\n  <text x=\"220\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">vegetables are grown near the wells</text>\n  <text x=\"220\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">fishermen go out in their pirogues</text>\n  <text x=\"220\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">craftsmen make baskets, pots and cloth</text>\n  <text x=\"220\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">many young people leave for the city</text>\n  <text x=\"220\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" fill=\"#E85D3F\" font-weight=\"700\">bush fires are a danger</text>\n  <rect x=\"430\" y=\"88\" width=\"270\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"565\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Everybody works in the fields</text>\n  <text x=\"565\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">the soil is prepared</text>\n  <text x=\"565\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">millet and peanuts are sown</text>\n  <text x=\"565\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">weeds are removed</text>\n  <text x=\"565\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">the crops are harvested in October</text>\n  <rect x=\"20\" y=\"252\" width=\"680\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Passive : millet IS GROWN in the fields. Peanuts ARE SOLD at the louma.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">subject + am / is / are + past participle (by + the doer)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La saison sèche dure de novembre à mai : les champs sont vides et le risque de feux de brousse est élevé."
+        },
+        {
+          "num": 2,
+          "label": "La saison des pluies dure de juin à octobre : on sème, on désherbe et on récolte."
+        },
+        {
+          "num": 3,
+          "label": "Le passif se forme avec am, is, are et le participe passé."
+        }
+      ]
+    }
+  ]
+}

@@ -49293,6 +49293,2031 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-ang-05-city-places-plans",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Les lieux et services de la ville, les projets (City places and plans)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Nommer les principaux lieux et services d’une ville et dire à quoi ils servent.",
+      "Demander et donner un chemin avec les prépositions de lieu.",
+      "Parler de ses projets avec be going to et le present continuous.",
+      "Inviter, accepter ou refuser une invitation poliment."
+    ],
+    "prerequis": [
+      "Les prépositions de lieu (in, on, next to, opposite) vues en cinquième.",
+      "Le futur proche avec be going to.",
+      "Le present continuous (am / is / are + verbe en -ing)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Where do you go to borrow books for free ?",
+        "options": [
+          "A bookshop",
+          "A library",
+          "A bakery",
+          "A town hall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Library = bibliothèque ; bookshop = librairie, où l’on achète."
+      },
+      {
+        "question": "What does « town hall » mean ?",
+        "options": [
+          "gare",
+          "mairie",
+          "stade",
+          "marché"
+        ],
+        "correctIndex": 1,
+        "explanation": "Town hall = mairie."
+      },
+      {
+        "question": "Complete: « Tomorrow, we ... meeting at 3 p.m. »",
+        "options": [
+          "are",
+          "is",
+          "do",
+          "does"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un rendez-vous fixé : present continuous, « we are meeting »."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les lieux et les services de la ville",
+        "introduction": [
+          "Une ville sénégalaise comme Thiès, Kaolack ou Saint-Louis offre de nombreux services : on y fait ses papiers, on s’y soigne, on y étudie, on y fait du sport. Pour se débrouiller, il faut connaître le nom de ces lieux en anglais et savoir dire à quoi ils servent.",
+          "Dans cette leçon, vous apprenez à nommer les lieux, à demander votre chemin, puis à parler de vos projets et à inviter un ami."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les lieux à connaître",
+            "contenu": [
+              "Les lieux publics les plus courants sont : **town hall** (mairie), **post office** (poste), **police station** (commissariat), **hospital** ou **clinic** (hôpital, clinique), **pharmacy** (pharmacie), **library** (bibliothèque), **bookshop** (librairie), **supermarket**, **stadium** (stade), **train station** (gare) et **bus station** (gare routière). Devant un lieu, on emploie l’article « the » quand on parle d’un lieu précis : « The pharmacy is open. »",
+              "Attention aux faux amis : **library** est une bibliothèque, où l’on emprunte des livres, alors que **bookshop** est une librairie, où l’on en achète. De même, « a college » n’est pas un collège au sens français, et « a lecture » est un cours magistral, pas une lecture."
+            ],
+            "tableau": {
+              "titre": "Lieux et services",
+              "headers": [
+                "English",
+                "Français",
+                "On y va pour..."
+              ],
+              "rows": [
+                [
+                  "town hall",
+                  "mairie",
+                  "to get an ID paper or a birth certificate"
+                ],
+                [
+                  "post office",
+                  "poste",
+                  "to send a parcel or a letter"
+                ],
+                [
+                  "pharmacy",
+                  "pharmacie",
+                  "to buy medicine"
+                ],
+                [
+                  "library",
+                  "bibliothèque",
+                  "to borrow books and study"
+                ],
+                [
+                  "stadium",
+                  "stade",
+                  "to watch a football match"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Dire à quoi sert un lieu",
+            "contenu": [
+              "Pour expliquer le but d’une action, on emploie **to + verbe à l’infinitif** : « You go to a library to borrow books, to a pharmacy to buy medicine and to the town hall to get an ID paper. » La structure répond à la question « Why? » (pourquoi ?) et se traduit par « pour ».",
+              "On peut aussi demander : « What do you do at the post office? — I send parcels. » ou « What is a stadium for? — It is for sport. » Le present simple convient, car on décrit une habitude ou une fonction."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Demander et donner son chemin",
+            "contenu": [
+              "Pour demander son chemin : « Excuse me, where is the post office, please? » ou « How can I get to the train station? » Pour répondre, on emploie l’impératif : « **Go straight on**, then **turn left** at the traffic lights. It is on your right. »",
+              "Les prépositions utiles sont : **next to** (à côté de), **opposite** (en face de), **between** (entre), **behind** (derrière), **in front of** (devant) et **near** (près de). Exemple : « The pharmacy is opposite the bank, next to the bookshop. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-05-town-plan"
+        ]
+      },
+      {
+        "titre": "Parler de ses projets",
+        "introduction": [
+          "Le week-end approche : on prévoit une sortie, un match, une visite. L’anglais distingue l’intention, exprimée avec « be going to », et le rendez-vous déjà organisé, exprimé avec le present continuous."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Be going to : l’intention",
+            "contenu": [
+              "On forme le futur proche avec **am / is / are + going to + verbe** : « I am going to visit the museum on Saturday. » Il exprime une décision déjà prise ou une intention. À la forme négative : « She isn’t going to come. » À la forme interrogative : « Are you going to watch the match ? »",
+              "On l’emploie aussi pour une prévision fondée sur ce que l’on voit : « Look at those clouds ! It is going to rain. » L’hivernage commence et l’orage menace."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le present continuous : un rendez-vous fixé",
+            "contenu": [
+              "Quand le projet est organisé, avec une heure et un lieu, on emploie le **present continuous** : « We are meeting at the stadium at 3 p.m. », « My cousin is arriving at the train station tomorrow morning. » Un repère de temps (tomorrow, on Saturday, next week) rend le sens futur évident.",
+              "Comparez : « I am going to learn the guitar » (intention, rien n’est encore réservé) et « I am having a guitar lesson on Monday at 5 p.m. » (rendez-vous pris). Dans bien des cas, les deux formes sont possibles ; la seconde insiste sur l’organisation."
+            ],
+            "attention": "Méthode et pièges fréquents : après « going to », le verbe reste à l’infinitif sans « to » supplémentaire ni « s » : on dit « He is going to visit » et non *He is going to visits. N’oubliez pas l’auxiliaire « be » : *I going to the museum est incomplet. Enfin, « going to + lieu » signifie « aller à », alors que « going to + verbe » exprime le futur : « I am going to the library » et « I am going to study »."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Inviter, accepter, refuser",
+            "contenu": [
+              "Pour inviter : « Would you like to come to the museum with me on Saturday? » ou « Let’s go to the stadium! » Pour accepter : « Yes, I’d love to! » ou « That sounds great! » Pour refuser poliment : « I’m sorry, I can’t. I’m visiting my grandmother in Kaolack. » On donne toujours une raison après « I’m sorry ».",
+              "Pour fixer un rendez-vous : « Let’s meet at 3 p.m. in front of the town hall. — OK, see you there! » Pour demander l’heure d’un événement : « What time does the match start ? — It starts at 4 p.m. » On emploie le present simple pour un horaire public, comme celui d’un match, d’un train ou d’une séance."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire un court dialogue d’invitation",
+                "enonce": "Votre ami Ibrahim vous invite au stade samedi à 16 heures. Vous acceptez et vous fixez le rendez-vous.",
+                "etapes": [
+                  "Ibrahim invite : « Would you like to come to the stadium on Saturday ? There is a match at 4 p.m. »",
+                  "Vous acceptez : « Yes, I’d love to ! Where shall we meet ? » Ibrahim propose un lieu : « Let’s meet at 3.30 p.m. in front of the stadium. »"
+                ],
+                "conclusion": "« I’d love to » accepte avec enthousiasme ; « Let’s meet at... » fixe l’heure et le lieu."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Lire un plan et rédiger",
+        "introduction": [
+          "Le schéma de la leçon montre le plan d’une petite ville. Il sert à s’entraîner à décrire la position des lieux et à donner un itinéraire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Décrire la position d’un lieu",
+            "contenu": [
+              "Sur le plan, on lit : « The town hall is on the left of Main Street, next to the post office. The stadium is on the right, near the library. » Pour décrire, on emploie « there is / there are » et les prépositions de lieu : « There is a pharmacy next to the bookshop, between the town hall and Station Road. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Donner un itinéraire",
+            "contenu": [
+              "Pour guider quelqu’un depuis la gare : « Leave the station and turn left into Station Road. Go straight on to Main Street and turn right. The library is on your left, opposite the train station. » On enchaîne les étapes avec **first**, **then**, **next** et **finally**, et on termine par « You can’t miss it »."
+            ],
+            "methode": {
+              "titre": "Donner un itinéraire en anglais",
+              "etapes": [
+                "Partir d’un point connu : Leave the station.",
+                "Indiquer la direction : go straight on, turn left, turn right.",
+                "Donner un repère : at the traffic lights, after the bank.",
+                "Préciser la position : on your left, next to, opposite.",
+                "Terminer : You can’t miss it !"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer lieu et service",
+        "enonce": "Associez : post office, pharmacy, stadium, library, town hall avec : buy medicine, watch a football match, send a parcel, borrow books, get an ID paper.",
+        "corrige_etapes": [
+          "post office : send a parcel ; pharmacy : buy medicine ; stadium : watch a football match.",
+          "library : borrow books ; town hall : get an ID paper.",
+          "On peut formuler : « You go to the pharmacy to buy medicine. » Le but s’exprime avec to + verbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Un faux ami",
+        "enonce": "Expliquez la différence entre « library » et « bookshop », puis traduisez : « Je vais à la librairie pour acheter un dictionnaire. »",
+        "corrige_etapes": [
+          "Library = bibliothèque, où l’on emprunte des livres ; bookshop = librairie, où l’on achète des livres.",
+          "« I am going to the bookshop to buy a dictionary. » On emploie « bookshop » car on achète, et « to buy » exprime le but.",
+          "Attention : « I am going to the bookshop » (lieu) ne se confond pas avec « going to + verbe » (futur)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Inviter un ami",
+        "enonce": "Invitez un ami à visiter le musée samedi, puis écrivez sa réponse positive et une réponse négative polie.",
+        "corrige_etapes": [
+          "« Would you like to come to the museum with me this Saturday ? »",
+          "Réponse positive : « Yes, I’d love to ! What time shall we meet ? » Réponse négative : « I’m sorry, I can’t. I’m visiting my aunt in Thiès. »",
+          "Un refus poli commence par « I’m sorry » et donne une raison."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Be going to ou present continuous ?",
+        "enonce": "Complétez avec la forme qui convient. a) Look at those clouds ! It (rain). b) I (meet) my cousin at the station at 5 p.m. tomorrow. c) She (study) medicine one day.",
+        "corrige_etapes": [
+          "a) It is going to rain : prévision fondée sur ce qu’on voit. b) I am meeting my cousin at the station : rendez-vous fixé.",
+          "c) She is going to study medicine : intention.",
+          "On cherche si le projet est organisé (heure, lieu) : present continuous ; sinon be going to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Donner un itinéraire",
+        "enonce": "À partir du plan, expliquez comment aller de la gare à la bibliothèque, puis situez la pharmacie par rapport à la librairie.",
+        "corrige_etapes": [
+          "« Leave the station and turn left into Station Road. Go straight on to Main Street and turn right. The library is on your left, next to the stadium. »",
+          "« The pharmacy is next to the bookshop, on the left of Station Road. »",
+          "On enchaîne les étapes avec first, then, next, et on utilise l’impératif pour guider."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un week-end en ville",
+        "enonce": "Sujet : vous écrivez à un correspondant pour lui parler de vos projets du week-end à Dakar. Rédigez un paragraphe d’une dizaine de lignes : deux intentions avec be going to, un rendez-vous avec le present continuous, une invitation et deux lieux avec leur utilité.",
+        "corrige_etapes": [
+          "Proposition : « This weekend, I am going to visit the National Museum with my classmates. I am also going to buy a dictionary at the bookshop to improve my English. On Saturday at 3 p.m., we are meeting in front of the town hall. Would you like to come with us ? We can go to the library to study together afterwards. I think it is going to be a great weekend ! »",
+          "Contrôle : be going to (deux fois), present continuous avec une heure (we are meeting), invitation (Would you like to...), deux lieux avec to + verbe (to buy, to study).",
+          "Tout paragraphe qui respecte ces consignes et les structures de la leçon est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Où va-t-on pour emprunter des livres gratuitement ?",
+        "options": [
+          "A bookshop",
+          "A library",
+          "A bakery",
+          "A town hall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Library = bibliothèque."
+      },
+      {
+        "question": "Que signifie « town hall » ?",
+        "options": [
+          "Un centre commercial",
+          "La mairie",
+          "Une gare",
+          "Un stade"
+        ],
+        "correctIndex": 1,
+        "explanation": "Town hall = mairie."
+      },
+      {
+        "question": "Comment accepter poliment une invitation ?",
+        "options": [
+          "I’d love to, thanks !",
+          "Never !",
+          "Go away.",
+          "What ?"
+        ],
+        "correctIndex": 0,
+        "explanation": "I’d love to = j’aimerais beaucoup."
+      },
+      {
+        "question": "Complétez : « Tomorrow afternoon, we ... meeting at 3 p.m. »",
+        "options": [
+          "are",
+          "is",
+          "will to",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rendez-vous fixé : we are meeting."
+      },
+      {
+        "question": "Quelle phrase exprime le but ?",
+        "options": [
+          "I go to the pharmacy to buy medicine.",
+          "I go to the pharmacy buying medicine.",
+          "I go to the pharmacy for buy.",
+          "I go the pharmacy buy."
+        ],
+        "correctIndex": 0,
+        "explanation": "But = to + infinitif."
+      },
+      {
+        "question": "Que signifie « opposite » ?",
+        "options": [
+          "À côté de",
+          "En face de",
+          "Derrière",
+          "Entre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Opposite = en face de."
+      },
+      {
+        "question": "Complétez : « Look at the clouds ! It ... rain. »",
+        "options": [
+          "is going to",
+          "goes to",
+          "going to",
+          "will to"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prévision fondée sur ce qu’on voit : be going to."
+      },
+      {
+        "question": "Quel mot désigne une librairie ?",
+        "options": [
+          "Library",
+          "Bookshop",
+          "School",
+          "Market"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bookshop = librairie."
+      },
+      {
+        "question": "« Turn left » signifie :",
+        "options": [
+          "Tournez à gauche",
+          "Tournez à droite",
+          "Continuez tout droit",
+          "Faites demi-tour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Left = gauche."
+      },
+      {
+        "question": "Comment refuser poliment ?",
+        "options": [
+          "I’m sorry, I can’t. I’m visiting my aunt.",
+          "No !",
+          "Go away.",
+          "I don’t care."
+        ],
+        "correctIndex": 0,
+        "explanation": "I’m sorry + raison."
+      },
+      {
+        "question": "Quelle forme est correcte ?",
+        "options": [
+          "She is going to visits Gorée.",
+          "She is going to visit Gorée.",
+          "She going to visit Gorée.",
+          "She is go to visit Gorée."
+        ],
+        "correctIndex": 1,
+        "explanation": "Be going to + infinitif sans s."
+      }
+    ],
+    "fiche_memo": [
+      "Library = bibliothèque (on emprunte) ; bookshop = librairie (on achète).",
+      "But d’une action : to + verbe (go to the pharmacy to buy medicine).",
+      "Be going to : intention ou prévision ; present continuous : rendez-vous fixé.",
+      "Chemin : go straight on, turn left, turn right, next to, opposite, between.",
+      "Inviter : Would you like to... ? Accepter : I’d love to. Refuser : I’m sorry, I can’t.",
+      "Après going to + verbe : infinitif sans s."
+    ],
+    "lexique": [
+      {
+        "terme": "Town hall",
+        "definition": "Mairie."
+      },
+      {
+        "terme": "Bookshop",
+        "definition": "Librairie, où l’on achète des livres."
+      },
+      {
+        "terme": "Library",
+        "definition": "Bibliothèque, où l’on emprunte des livres."
+      },
+      {
+        "terme": "Opposite",
+        "definition": "En face de."
+      },
+      {
+        "terme": "Go straight on",
+        "definition": "Continuer tout droit."
+      },
+      {
+        "terme": "Invitation",
+        "definition": "Proposition de participer à une sortie."
+      },
+      {
+        "terme": "Appointment",
+        "definition": "Rendez-vous fixé à une heure précise."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Library ou bookshop pour acheter un livre ?",
+        "back": "Bookshop : la library sert à emprunter."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment dire le but d’une action ?",
+        "back": "To + infinitif : I go to the pharmacy to buy medicine."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Be going to ou present continuous ?",
+        "back": "Be going to pour une intention ; present continuous pour un rendez-vous fixé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que veut dire opposite ?",
+        "back": "En face de."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment accepter une invitation ?",
+        "back": "Yes, I’d love to !"
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment refuser poliment ?",
+        "back": "I’m sorry, I can’t + une raison."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La ville et le village",
+    "resume_court": "Nommer les lieux et services d’une ville (town hall, post office, library, bookshop, pharmacy, hospital, stadium), dire à quoi ils servent avec to + verbe, demander et donner un chemin, parler de ses projets avec be going to et le present continuous, inviter, accepter et refuser poliment.",
+    "schemas": [
+      {
+        "id": "4e-ang-05-town-plan",
+        "titre": "Plan d’une petite ville",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Plan d'une petite ville : la rue principale Main Street, la mairie, la poste, la pharmacie, la bibliothèque, le stade et la gare, avec les expressions pour indiquer le chemin : go straight on, turn left, turn right, next to, opposite, between\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">A town plan : where is it ?</text>\n  <rect x=\"20\" y=\"140\" width=\"680\" height=\"44\" fill=\"#E2E8F0\"/>\n  <text x=\"360\" y=\"167\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#0F172A\">MAIN STREET</text>\n  <rect x=\"330\" y=\"40\" width=\"44\" height=\"260\" fill=\"#E2E8F0\"/>\n  <text x=\"352\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\" transform=\"rotate(-90 352 205)\">Station Road</text>\n  <rect x=\"40\" y=\"60\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"105\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Town hall</text>\n  <rect x=\"190\" y=\"60\" width=\"120\" height=\"56\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"250\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Post office</text>\n  <rect x=\"400\" y=\"60\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"465\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Library</text>\n  <rect x=\"550\" y=\"60\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"615\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Stadium</text>\n  <rect x=\"40\" y=\"210\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"105\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Pharmacy</text>\n  <rect x=\"190\" y=\"210\" width=\"120\" height=\"56\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"250\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Bookshop</text>\n  <rect x=\"400\" y=\"210\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"465\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Train station</text>\n  <rect x=\"550\" y=\"210\" width=\"130\" height=\"56\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Hospital</text>\n  <circle cx=\"352\" cy=\"162\" r=\"9\" fill=\"#E85D3F\"/>\n  <text x=\"352\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#E85D3F\">YOU ARE HERE</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#0F172A\">The library is next to the stadium, opposite the train station.</text>\n  <text x=\"360\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Go straight on, turn left, turn right, next to, opposite, between</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Main Street est la rue principale : on y marche en « going straight on »."
+          },
+          {
+            "num": 2,
+            "label": "Chaque lieu a un nom et un rôle : on y va pour faire quelque chose (to + verbe)."
+          },
+          {
+            "num": 3,
+            "label": "Les prépositions next to, opposite et between situent un lieu par rapport à un autre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-06-village-life",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 6,
+    "titre_chapitre": "La vie au village : agriculture, pêche et environnement (Village life)",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Nommer les activités rurales et les productions d’un village sénégalais.",
+      "Décrire les saisons et le travail des champs.",
+      "Parler de la protection de l’environnement avec must, should et needn’t.",
+      "Employer la voix passive au présent simple."
+    ],
+    "prerequis": [
+      "Le present simple pour les habitudes et les généralités.",
+      "Les noms dénombrables et indénombrables.",
+      "Le vocabulaire de la ville et du village vu en cinquième."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "What does « rainy season » mean in Senegal ?",
+        "options": [
+          "saison sèche",
+          "hivernage",
+          "harmattan",
+          "sécheresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rainy season = hivernage, de juin à octobre."
+      },
+      {
+        "question": "Complete: « Peanuts ... grown by farmers. »",
+        "options": [
+          "is",
+          "are",
+          "was",
+          "does"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sujet pluriel : are grown."
+      },
+      {
+        "question": "What does « reforestation » mean ?",
+        "options": [
+          "couper les arbres",
+          "reboisement",
+          "feu de brousse",
+          "récolte"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reforestation = reboisement."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les activités du village",
+        "introduction": [
+          "Une grande partie des Sénégalais vit encore à la campagne, à Kolda, à Matam, à Fatick ou dans le Saloum. Leur vie suit le rythme des saisons et du travail de la terre, des troupeaux et de la mer.",
+          "Cette leçon permet de décrire en anglais la vie d’un village, ses productions, ses saisons et la manière de protéger son environnement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Agriculture, élevage et pêche",
+            "contenu": [
+              "Les agriculteurs (**farmers**) cultivent le mil (**millet**), le riz (**rice**), le maïs (**maize**), l’arachide (**peanuts**), le niébé (**beans**) et des légumes (**vegetables**) pendant la saison des pluies. Les bergers (**shepherds**) gardent les vaches (**cattle**), les moutons (**sheep**) et les chèvres (**goats**). Dans les villages côtiers, les pêcheurs (**fishermen**) partent en mer dans de belles pirogues colorées.",
+              "Les villageois vendent leurs produits au marché hebdomadaire (**the weekly market**, le « louma »). Les artisans (**craftsmen**) fabriquent des paniers (**baskets**), des poteries (**pottery**) et des tissus (**cloth**). Pour décrire la vie du village, on emploie le present simple : « In my grandparents’ village, people grow millet and raise sheep. »"
+            ],
+            "tableau": {
+              "titre": "Vocabulaire rural",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "millet",
+                  "mil",
+                  "Millet is grown in the fields."
+                ],
+                [
+                  "harvest",
+                  "récolte",
+                  "The harvest begins in October."
+                ],
+                [
+                  "well",
+                  "puits",
+                  "Women fetch water from the well."
+                ],
+                [
+                  "cattle",
+                  "bétail",
+                  "The shepherd looks after the cattle."
+                ],
+                [
+                  "pirogue",
+                  "pirogue",
+                  "Fishermen go out in their pirogues."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les saisons et le travail des champs",
+            "contenu": [
+              "Au Sénégal, l’année compte deux saisons : la saison sèche (**dry season**), de novembre à mai, et la saison des pluies (**rainy season**) ou hivernage, de juin à octobre. Pendant l’hivernage, on prépare la terre (**prepare the soil**), on sème (**sow**), on désherbe (**weed**) puis on récolte (**harvest**). Pendant la saison sèche, les champs sont vides, certains villageois cultivent des légumes près des puits et beaucoup de jeunes partent chercher du travail en ville.",
+              "Pour parler des saisons, on emploie « in » : « in the rainy season », « in the dry season ». On dit aussi « during the rainy season ». Les adverbes de fréquence (always, usually, often, sometimes, never) se placent avant le verbe : « Farmers usually sow millet in June. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Décrire son village",
+            "contenu": [
+              "Pour présenter un village, on indique son nom et sa région, puis ses activités et ses habitants : « My grandmother lives in a small village near Kaolack. People grow peanuts and millet, and there is a weekly market on Fridays. It is quiet, but there aren’t many jobs for young people. » On emploie « there is / there are », le present simple et les connecteurs but, and, so."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-06-village-calendar"
+        ]
+      },
+      {
+        "titre": "Protéger l’environnement",
+        "introduction": [
+          "La nature est fragile : sécheresse, érosion, feux de brousse et avancée du désert menacent les récoltes. Les villageois eux-mêmes ont un rôle essentiel à jouer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les menaces et les gestes utiles",
+            "contenu": [
+              "Les menaces sont : **drought** (sécheresse), **desertification** (avancée du désert), **soil erosion** (érosion des sols), **bush fires** (feux de brousse) et **deforestation** (déboisement). Les gestes utiles sont : planter des arbres (**plant trees**), protéger les puits (**keep the wells clean**), économiser l’eau (**save water**), éviter les feux de brousse et cultiver avec soin (**farm carefully**).",
+              "Le Sénégal mène un grand projet de reboisement, la Grande Muraille Verte : une ligne d’arbres plantés au Sahel pour freiner le désert. Cet exemple illustre le mot « reforestation »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Must, should et needn’t",
+            "contenu": [
+              "Pour exprimer une obligation, on emploie **must** : « We must protect our forests. » Pour un conseil, on emploie **should** : « Farmers should plant trees near their fields. » Pour une interdiction, on emploie **mustn’t** : « You mustn’t light a fire in the bush. » Pour dire qu’il n’est pas nécessaire, on emploie **needn’t** ou « don’t have to » : « You needn’t water the plants after the rain. »",
+              "Après ces modaux, le verbe est à l’infinitif sans « to » et sans « s » : « She should plant a tree », jamais *She should plants."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « mustn’t » (c’est interdit) et « needn’t » (ce n’est pas obligatoire) : « You mustn’t waste water » (interdit) et « You needn’t come early » (pas nécessaire). Après un modal, jamais de « to » : *We must to protect est faux. Enfin, « people » est pluriel : « People are planting trees »."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Un petit texte sur l’environnement",
+            "contenu": [
+              "Un texte efficace commence par un constat (« Deforestation is a serious problem in our region »), donne deux causes (« because people cut trees for firewood »), propose deux actions (« We should plant trees and we must stop bush fires ») et finit sur un souhait (« I hope our village will be green again »)."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "La voix passive au présent",
+        "introduction": [
+          "Pour parler des productions, on s’intéresse souvent à ce qui est produit plus qu’à celui qui produit. L’anglais utilise alors la voix passive."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Former le passif du présent simple",
+            "contenu": [
+              "Le passif se forme avec **am / is / are + participe passé**. Voix active : « Farmers grow millet. » Voix passive : « Millet **is grown** by farmers. » Le complément d’objet de la phrase active devient le sujet de la phrase passive, et l’agent est introduit par « by » (souvent omis quand il est évident ou inconnu).",
+              "L’accord se fait avec le nouveau sujet : « Millet is grown » (singulier), « Peanuts are grown » (pluriel). À la forme négative : « Rice isn’t grown in the north. » À la forme interrogative : « Is fish sold at the louma ? — Yes, it is. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Quand employer le passif",
+            "contenu": [
+              "On emploie le passif pour décrire un procédé ou une production : « Millet is sown in June and harvested in October. » On l’emploie aussi quand on ne sait pas qui agit : « Fresh fish is sold at the louma. » Les participes passés irréguliers à connaître sont : grow → grown, sell → sold, make → made, catch → caught, plant → planted, sow → sown."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Passer de l’actif au passif",
+                "enonce": "Transformez au passif : « Fishermen catch fish every morning. »",
+                "etapes": [
+                  "Le complément d’objet « fish » devient le sujet de la phrase passive.",
+                  "On conjugue « be » au présent selon ce sujet (« fish » est indénombrable : is) puis on ajoute le participe passé « caught »."
+                ],
+                "conclusion": "« Fish is caught every morning (by fishermen). »"
+              }
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Décrire une chaîne de production",
+            "contenu": [
+              "Pour décrire comment on obtient un produit, on enchaîne les verbes au passif avec first, then, next et finally : « First, the soil is prepared. Then the peanuts are sown. Next, the weeds are removed. Finally, the crops are harvested and sold at the market. »"
+            ],
+            "methode": {
+              "titre": "Rédiger une description au passif",
+              "etapes": [
+                "Repérer l’objet de l’action (millet, peanuts, fish).",
+                "Choisir is ou are selon le nombre du sujet.",
+                "Mettre le verbe au participe passé (grown, sown, sold).",
+                "Ajouter by + agent seulement si c’est utile.",
+                "Relier les étapes avec first, then, next, finally."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Vocabulaire rural",
+        "enonce": "Traduisez en anglais : mil, puits, récolte, feu de brousse, pêcheur, saison des pluies.",
+        "corrige_etapes": [
+          "millet, well, harvest, bush fire, fisherman, rainy season.",
+          "On vérifie le pluriel : fishermen, wells. « Harvest » est à la fois nom et verbe.",
+          "On peut former une phrase : « Fishermen go out in their pirogues every morning. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Actif ou passif",
+        "enonce": "Mettez au passif. a) Farmers grow millet. b) Women sell fish. c) Villagers plant trees.",
+        "corrige_etapes": [
+          "a) Millet is grown by farmers. b) Fish is sold by women.",
+          "c) Trees are planted by villagers. On accorde « is » ou « are » avec le nouveau sujet.",
+          "Le complément d’objet de la phrase active devient le sujet du passif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Must, mustn’t, needn’t",
+        "enonce": "Complétez avec must, mustn’t ou needn’t. a) We ... protect our forests. b) You ... light a fire in the bush. c) You ... water the plants after the rain.",
+        "corrige_etapes": [
+          "a) must : obligation de protéger. b) mustn’t : interdiction d’allumer un feu.",
+          "c) needn’t : ce n’est pas nécessaire d’arroser après la pluie.",
+          "Après un modal, le verbe reste à l’infinitif sans to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) Millet are grown in the fields. b) Peanuts is sold at the louma. c) We must to plant trees. d) Fish is catch every day.",
+        "corrige_etapes": [
+          "a) Millet is grown : « millet » est singulier. b) Peanuts are sold : « peanuts » est pluriel.",
+          "c) We must plant trees : pas de to après must. d) Fish is caught every day : on emploie le participe passé.",
+          "On relit en cherchant l’accord de « be » et la forme du participe passé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Décrire le village",
+        "enonce": "Écrivez cinq phrases pour décrire le village de vos grands-parents : lieu, activités, saison, un problème et une solution.",
+        "corrige_etapes": [
+          "Proposition : « My grandparents live in a small village near Kaolack. People grow millet and peanuts in the rainy season. There is a weekly market on Fridays. Bush fires are a problem in the dry season. We should plant more trees and we mustn’t light fires. »",
+          "Contrôle : present simple, there is, rainy season, un modal avec infinitif.",
+          "Toute description cohérente de ce type est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du champ au marché",
+        "enonce": "Sujet : vous présentez à un correspondant la vie d’un village sénégalais. Rédigez un paragraphe d’une dizaine de lignes : deux activités, la saison des pluies, trois phrases au passif pour décrire une production et un conseil pour l’environnement avec should.",
+        "corrige_etapes": [
+          "Proposition : « Many villagers in Senegal are farmers. In the rainy season, millet and peanuts are grown in the fields. First, the soil is prepared. Then the seeds are sown and the weeds are removed. In October, the crops are harvested and sold at the weekly market. Some people are fishermen and they sell their fish at the louma. We should plant more trees because deforestation is a serious problem. »",
+          "Contrôle : au moins trois passifs corrects (is prepared, are sown, are harvested), vocabulaire rural, should + infinitif.",
+          "Tout paragraphe qui respecte ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie « rainy season » au Sénégal ?",
+        "options": [
+          "La saison sèche",
+          "L’hivernage",
+          "L’hiver neigeux",
+          "La sécheresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rainy season = hivernage."
+      },
+      {
+        "question": "Que signifie « cattle » ?",
+        "options": [
+          "Le bétail",
+          "La pêche",
+          "La poterie",
+          "Le commerce"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cattle = bétail."
+      },
+      {
+        "question": "Que désigne « reforestation » ?",
+        "options": [
+          "Couper les forêts",
+          "Le reboisement",
+          "Les feux de brousse",
+          "La sécheresse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reforestation = reboisement."
+      },
+      {
+        "question": "Complétez : « Peanuts ... grown by farmers. »",
+        "options": [
+          "is",
+          "are",
+          "was",
+          "does"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sujet pluriel : are grown."
+      },
+      {
+        "question": "Complétez : « Millet ... grown in the fields. »",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "were"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sujet singulier : is grown."
+      },
+      {
+        "question": "Quel est le participe passé de « sell » ?",
+        "options": [
+          "selled",
+          "sold",
+          "sell",
+          "selling"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sell, sold, sold."
+      },
+      {
+        "question": "« You mustn’t light a fire in the bush » exprime :",
+        "options": [
+          "Une obligation",
+          "Une interdiction",
+          "Une absence d’obligation",
+          "Une habitude"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mustn’t = interdit."
+      },
+      {
+        "question": "« You needn’t come early » signifie :",
+        "options": [
+          "C’est interdit de venir tôt",
+          "Ce n’est pas nécessaire de venir tôt",
+          "Il faut venir tôt",
+          "Viens très tôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Needn’t = pas besoin."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "We must to plant trees.",
+          "We must plant trees.",
+          "We musts plant trees.",
+          "We must planting trees."
+        ],
+        "correctIndex": 1,
+        "explanation": "Must + infinitif sans to."
+      },
+      {
+        "question": "Comment dit-on « puits » ?",
+        "options": [
+          "Well",
+          "Wall",
+          "Wheel",
+          "Water"
+        ],
+        "correctIndex": 0,
+        "explanation": "Well = puits."
+      },
+      {
+        "question": "Mettez au passif : « Fishermen catch fish. »",
+        "options": [
+          "Fish is caught by fishermen.",
+          "Fish catch fishermen.",
+          "Fish is catch by fishermen.",
+          "Fish are caught fishermen."
+        ],
+        "correctIndex": 0,
+        "explanation": "Is + participe passé."
+      }
+    ],
+    "fiche_memo": [
+      "Saison sèche : novembre à mai ; saison des pluies (hivernage) : juin à octobre.",
+      "Vocabulaire : millet, peanuts, cattle, fishermen, well, harvest, bush fire.",
+      "Passif du présent : am / is / are + participe passé (millet is grown).",
+      "Participes passés : grow, grown ; sell, sold ; catch, caught ; sow, sown.",
+      "Must = obligation ; mustn’t = interdiction ; needn’t = pas nécessaire.",
+      "Après un modal : infinitif sans to ni s."
+    ],
+    "lexique": [
+      {
+        "terme": "Harvest",
+        "definition": "Récolte ; récolter."
+      },
+      {
+        "terme": "Well",
+        "definition": "Puits."
+      },
+      {
+        "terme": "Bush fire",
+        "definition": "Feu de brousse."
+      },
+      {
+        "terme": "Drought",
+        "definition": "Sécheresse."
+      },
+      {
+        "terme": "Desertification",
+        "definition": "Avancée du désert."
+      },
+      {
+        "terme": "Reforestation",
+        "definition": "Reboisement."
+      },
+      {
+        "terme": "Passive voice",
+        "definition": "Voix passive : le sujet subit l’action."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie rainy season ?",
+        "back": "La saison des pluies, l’hivernage, de juin à octobre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment former le passif du présent ?",
+        "back": "Am / is / are + participe passé."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Millet is grown ou are grown ?",
+        "back": "Is grown : millet est singulier."
+      },
+      {
+        "tag": "Définition",
+        "front": "Mustn’t ou needn’t ?",
+        "back": "Mustn’t = interdit ; needn’t = pas nécessaire."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Participe passé de sell et catch ?",
+        "back": "Sold et caught."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie reforestation ?",
+        "back": "Le reboisement : planter des arbres."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La ville et le village",
+    "resume_court": "Décrire les activités d’un village sénégalais (agriculture, élevage, pêche, artisanat, marché hebdomadaire), les saisons, la protection de l’environnement et employer la voix passive au présent simple pour parler des productions (millet is grown, fish is sold).",
+    "schemas": [
+      {
+        "id": "4e-ang-06-village-calendar",
+        "titre": "Le calendrier d’un village sénégalais",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le calendrier d'un village sénégalais en anglais : la saison sèche (dry season) de novembre à mai avec le maraîchage, la pêche et l'artisanat, puis la saison des pluies (rainy season) de juin à octobre avec les semis, le désherbage et la récolte du mil et de l'arachide\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">The village calendar : two seasons</text>\n  <rect x=\"20\" y=\"44\" width=\"400\" height=\"34\" rx=\"6\" fill=\"#E85D3F\"/>\n  <text x=\"220\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">DRY SEASON (November to May)</text>\n  <rect x=\"430\" y=\"44\" width=\"270\" height=\"34\" rx=\"6\" fill=\"#3B82F6\"/>\n  <text x=\"565\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  fill=\"#FFFFFF\" font-weight=\"700\">RAINY SEASON (June to October)</text>\n  <rect x=\"20\" y=\"88\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"220\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Harvest is over, the fields are empty</text>\n  <text x=\"220\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">vegetables are grown near the wells</text>\n  <text x=\"220\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">fishermen go out in their pirogues</text>\n  <text x=\"220\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">craftsmen make baskets, pots and cloth</text>\n  <text x=\"220\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">many young people leave for the city</text>\n  <text x=\"220\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" fill=\"#E85D3F\" font-weight=\"700\">bush fires are a danger</text>\n  <rect x=\"430\" y=\"88\" width=\"270\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"565\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Everybody works in the fields</text>\n  <text x=\"565\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">the soil is prepared</text>\n  <text x=\"565\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">millet and peanuts are sown</text>\n  <text x=\"565\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">weeds are removed</text>\n  <text x=\"565\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">the crops are harvested in October</text>\n  <rect x=\"20\" y=\"252\" width=\"680\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Passive : millet IS GROWN in the fields. Peanuts ARE SOLD at the louma.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">subject + am / is / are + past participle (by + the doer)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La saison sèche dure de novembre à mai : les champs sont vides et le risque de feux de brousse est élevé."
+          },
+          {
+            "num": 2,
+            "label": "La saison des pluies dure de juin à octobre : on sème, on désherbe et on récolte."
+          },
+          {
+            "num": 3,
+            "label": "Le passif se forme avec am, is, are et le participe passé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-07-migration-exodus",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 7,
+    "titre_chapitre": "L’exode rural et l’art de donner son opinion (Migration and rural exodus)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes et les conséquences de l’exode rural.",
+      "Donner son opinion et la justifier avec because.",
+      "Exprimer son accord, son accord partiel et son désaccord poliment.",
+      "Argumenter dans un court texte avec les connecteurs and, but, so, however."
+    ],
+    "prerequis": [
+      "Le vocabulaire de la ville et du village (leçons 4 à 6).",
+      "Les expressions too many, too much, not enough.",
+      "Les phrases simples au present simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which expression gives an opinion ?",
+        "options": [
+          "In my opinion...",
+          "Good morning",
+          "Where is...",
+          "How much is..."
+        ],
+        "correctIndex": 0,
+        "explanation": "In my opinion = à mon avis."
+      },
+      {
+        "question": "What does « look for a job » mean ?",
+        "options": [
+          "quitter son travail",
+          "chercher un emploi",
+          "aimer le sport",
+          "construire une maison"
+        ],
+        "correctIndex": 1,
+        "explanation": "Look for = chercher."
+      },
+      {
+        "question": "Which sentence is correct ?",
+        "options": [
+          "I am agree.",
+          "I agree.",
+          "I agreed to be.",
+          "I am agreeing yes."
+        ],
+        "correctIndex": 1,
+        "explanation": "Agree est un verbe : I agree."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Pourquoi quitte-t-on le village ?",
+        "introduction": [
+          "Chaque année, des milliers de jeunes quittent leur village de Casamance, du Sénégal oriental ou du Fouta pour tenter leur chance à Dakar, à Thiès ou à Touba. Ce phénomène s’appelle l’exode rural (**rural exodus**).",
+          "Dans cette leçon, vous apprenez à en expliquer les causes et les conséquences, puis à débattre en anglais et à donner votre avis avec politesse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les causes de l’exode rural",
+            "contenu": [
+              "Plusieurs raisons poussent les jeunes à partir : le manque d’emplois (**lack of jobs**), le manque d’écoles secondaires et d’universités (**lack of schools**), la pauvreté des services de santé (**poor health services**), la sécheresse et les mauvaises récoltes (**drought and poor harvests**), et le désir de gagner de l’argent (**to earn money**). En saison sèche, les champs sont vides et il y a peu de travail.",
+              "Pour exposer une cause, on emploie **because** (parce que) suivi d’une phrase : « Many young people leave the village because there are not enough jobs. » Après « because of » (à cause de), on met un nom : « because of the drought »."
+            ],
+            "tableau": {
+              "titre": "Exode rural : vocabulaire",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "migrate",
+                  "migrer, partir",
+                  "Many young people migrate to Dakar."
+                ],
+                [
+                  "lack of",
+                  "manque de",
+                  "There is a lack of jobs in the village."
+                ],
+                [
+                  "earn money",
+                  "gagner de l’argent",
+                  "They go to the city to earn money."
+                ],
+                [
+                  "overcrowded",
+                  "surpeuplé",
+                  "Pikine is an overcrowded suburb."
+                ],
+                [
+                  "unemployment",
+                  "chômage",
+                  "Unemployment is high among young people."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les conséquences",
+            "contenu": [
+              "L’exode rural a des conséquences dans les deux sens. En ville, il provoque la surpopulation (**overcrowding**), le chômage, la hausse des loyers et des quartiers sans services. Au village, il laisse des champs sans bras, des familles séparées et des anciens seuls. Mais il a aussi des effets positifs : l’argent envoyé aux familles et la scolarisation de certains jeunes.",
+              "Pour exprimer la conséquence, on emploie **so** (donc) : « There are not enough jobs, so young people leave. » Pour exprimer l’opposition, on emploie **but** ou **however** : « Cities offer jobs, but life there is expensive. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Comparer la ville et le village",
+            "contenu": [
+              "Pour comparer, on emploie les adjectifs et les mots de comparaison : « The village is quieter than the city, but the city is more exciting. » « Life in the city is more expensive than life in the village. » Les adjectifs courts prennent « -er » (quiet, quieter), les adjectifs longs prennent « more » (expensive, more expensive). Exceptions : good, better ; bad, worse."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire deux phrases de comparaison",
+                "enonce": "Comparez la vie à Dakar et la vie dans un village de la région de Tambacounda avec deux phrases.",
+                "etapes": [
+                  "On choisit des adjectifs : « noisy » et « quiet », « expensive » et « cheap ». Les adjectifs courts prennent -er, les longs prennent more.",
+                  "On rédige avec than : « Dakar is noisier than a village. » « Life in the village is cheaper than life in Dakar. »"
+                ],
+                "conclusion": "« Dakar is noisier and more expensive than a village, but a village has fewer jobs. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-07-exodus-opinions"
+        ]
+      },
+      {
+        "titre": "Donner son opinion",
+        "introduction": [
+          "Un débat demande de dire ce que l’on pense et de le justifier. L’anglais possède des expressions précises pour cela."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Exprimer son avis",
+            "contenu": [
+              "Pour donner son avis : « **In my opinion**, young people should stay in the village. », « **I think that** cities are too crowded. », « **As far as I am concerned**, life in the village is better. », « **It seems to me that** there are not enough jobs. » On justifie ensuite avec « because » : « I think life in the city is difficult because rents are very high. »",
+              "On peut demander l’avis de quelqu’un : « What do you think ? », « What is your opinion ? », « Do you agree ? ». Pour la négation, on dit « I don’t think that... » (et non *I think that... don’t). On peut aussi atténuer son avis avec « I suppose », « maybe » ou « perhaps » : « Perhaps young people should visit the city first and then come back to their village. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les connecteurs de l’argumentation",
+            "contenu": [
+              "Pour structurer un argument : **first** et **second** (premièrement, deuxièmement), **also** (aussi), **because** (parce que), **so** (donc), **but** et **however** (mais, cependant), **for example** (par exemple), **in conclusion** (pour conclure). Exemple : « First, there are more jobs in the city. However, life there is expensive. In conclusion, young people should think carefully before they leave. »"
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Dire si on est pour ou contre",
+            "contenu": [
+              "Dans un texte d’opinion, on indique d’abord sa position, on avance deux arguments avec un exemple chacun, puis on conclut. Pour être persuasif, on varie les expressions : « I strongly believe that... », « It is true that..., but... », « Some people say that..., however I think that... »."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Être d’accord ou non",
+        "introduction": [
+          "En discussion, on réagit aux idées des autres. Un bon locuteur sait dire qu’il est d’accord, partiellement d’accord, ou pas du tout d’accord, sans froisser l’autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Accord, accord partiel et désaccord",
+            "contenu": [
+              "Pour approuver : « I totally agree with you. », « That’s true. », « I couldn’t agree more. » Pour nuancer : « I see your point, but... », « That’s partly true, however... » Pour refuser avec politesse : « I’m sorry, I don’t agree. », « I’m afraid I disagree. » La structure « I agree with + personne » ou « I agree that + phrase » est correcte : « I agree with you », « I agree that life is hard. »",
+              "On répond à une opinion : « Life in the city is always easy. — I don’t agree : life in the city is expensive and there are traffic jams. »"
+            ],
+            "attention": "Méthode et pièges fréquents : « agree » est un verbe, pas un adjectif. On dit « I agree » et jamais *I am agree. La négation est « I don’t agree » et non *I am not agree. On dit « agree with someone » mais « agree to a plan ». Enfin, « I am agree » est une erreur typique de francophones qui pensent à « je suis d’accord »."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Mener un petit débat",
+            "contenu": [
+              "Dans un débat en classe, on alterne opinion, réaction et justification. Exemple : « A : In my opinion, young people should go to the city because there are more jobs. B : I see your point, but I think they should stay because the village needs them. A : That’s true, but life in the village is hard. » Pour prendre la parole poliment : « Excuse me, may I say something ? »"
+            ],
+            "methode": {
+              "titre": "Préparer un débat en anglais",
+              "etapes": [
+                "Choisir sa position : for or against.",
+                "Trouver deux arguments et un exemple pour chacun.",
+                "Utiliser In my opinion et because pour justifier.",
+                "Écouter l’autre puis réagir : I see your point, but...",
+                "Conclure avec In conclusion."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Donner son avis",
+        "enonce": "Donnez votre opinion en anglais sur la question : comment retenir les jeunes au village ? Utilisez In my opinion et because.",
+        "corrige_etapes": [
+          "« In my opinion, governments and communities should create farms and training centres in the villages because young people need to work near their families. »",
+          "Autre réponse acceptée : « I think that schools and clinics are important because families want good services. »",
+          "On vérifie la présence de l’expression d’opinion, de because et d’un modal avec infinitif sans to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Accord ou désaccord",
+        "enonce": "Réagissez poliment à : « Life in the city is always easy. » Écrivez un désaccord, puis un accord partiel.",
+        "corrige_etapes": [
+          "Désaccord : « I don’t agree. Life in the city is expensive and there are many traffic jams. »",
+          "Accord partiel : « I see your point, but life in the city can also be hard. »",
+          "Jamais *I am not agree : on emploie le verbe agree avec don’t."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Causes et conséquences",
+        "enonce": "Citez deux causes et deux conséquences de l’exode rural, en phrases complètes avec because et so.",
+        "corrige_etapes": [
+          "« Young people leave the village because there are not enough jobs. They also leave because there are few secondary schools. »",
+          "« There are too many people in the city, so rents are high. There is unemployment, so many young people sell goods in the street. »",
+          "On vérifie because pour la cause et so pour la conséquence."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer",
+        "enonce": "Comparez la ville et le village avec les adjectifs noisy, quiet, expensive, cheap. Écrivez quatre phrases avec than.",
+        "corrige_etapes": [
+          "« The city is noisier than the village. The village is quieter than the city. »",
+          "« Life in the city is more expensive than life in the village. Life in the village is cheaper than life in the city. »",
+          "Adjectif court : -er ; adjectif long : more. Attention à noisy, noisier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger",
+        "enonce": "Corrigez. a) I am agree with you. b) She think that life is hard. c) Because there is no jobs, young people leave. d) The city is more noisy than the village.",
+        "corrige_etapes": [
+          "a) I agree with you. b) She thinks that life is hard : troisième personne, un s.",
+          "c) Because there are no jobs, young people leave : « jobs » est pluriel. d) The city is noisier than the village.",
+          "On vérifie le verbe agree, le s de la troisième personne et la comparaison."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Faut-il quitter le village ?",
+        "enonce": "Sujet : un camarade pense que tous les jeunes doivent partir vivre en ville. Rédigez un texte d’une dizaine de lignes : votre opinion, deux arguments avec because, une phrase d’accord partiel, un désaccord poli et une conclusion.",
+        "corrige_etapes": [
+          "Proposition : « In my opinion, young people shouldn’t all leave the village because the village needs them. First, farms need workers, so there are fewer harvests when young people leave. Also, life in the city is more expensive than life in the village. I see your point, but there are not enough jobs for everybody in Dakar. However, I don’t agree that the city is the only solution. In conclusion, we should create jobs and schools in the villages. »",
+          "Contrôle : opinion avec In my opinion, because, accord partiel avec I see your point, désaccord avec I don’t agree, connecteurs first, also, however, in conclusion.",
+          "Tout texte qui respecte ces consignes est accepté, quelle que soit la position défendue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle expression sert à donner son avis ?",
+        "options": [
+          "In my opinion...",
+          "Good morning",
+          "Excuse me, where is...",
+          "How much is..."
+        ],
+        "correctIndex": 0,
+        "explanation": "In my opinion = à mon avis."
+      },
+      {
+        "question": "Comment exprimer poliment son désaccord ?",
+        "options": [
+          "You are wrong !",
+          "I see your point, but I don’t agree.",
+          "Shut up !",
+          "Yes, of course."
+        ],
+        "correctIndex": 1,
+        "explanation": "I see your point, but... reste courtois."
+      },
+      {
+        "question": "Que signifie « look for a job » ?",
+        "options": [
+          "Quitter son travail",
+          "Chercher un emploi",
+          "Aimer le sport",
+          "Construire une maison"
+        ],
+        "correctIndex": 1,
+        "explanation": "Look for = chercher."
+      },
+      {
+        "question": "Que signifie « I couldn’t agree more » ?",
+        "options": [
+          "Je ne suis pas du tout d’accord",
+          "Je suis tout à fait d’accord",
+          "Je ne sais pas",
+          "Peut-être"
+        ],
+        "correctIndex": 1,
+        "explanation": "Accord total."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "I am agree.",
+          "I agree.",
+          "I am agreeing yes.",
+          "I agrees."
+        ],
+        "correctIndex": 1,
+        "explanation": "Agree est un verbe."
+      },
+      {
+        "question": "« Because of the drought » : après because of on met :",
+        "options": [
+          "une phrase",
+          "un nom",
+          "un verbe conjugué",
+          "un adverbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Because of + nom."
+      },
+      {
+        "question": "Complétez : « There are no jobs, ... young people leave. »",
+        "options": [
+          "so",
+          "because",
+          "but",
+          "or"
+        ],
+        "correctIndex": 0,
+        "explanation": "So exprime la conséquence."
+      },
+      {
+        "question": "Que signifie « overcrowded » ?",
+        "options": [
+          "Surpeuplé",
+          "Vide",
+          "Propre",
+          "Calme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Overcrowded = surpeuplé."
+      },
+      {
+        "question": "Complétez : « The city is ... than the village. » (noisy)",
+        "options": [
+          "more noisy",
+          "noisier",
+          "noisiest",
+          "most noisy"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif court : noisier."
+      },
+      {
+        "question": "« However » exprime :",
+        "options": [
+          "La cause",
+          "L’opposition",
+          "La conséquence",
+          "L’addition"
+        ],
+        "correctIndex": 1,
+        "explanation": "However = cependant."
+      },
+      {
+        "question": "Quelle expression sert à conclure ?",
+        "options": [
+          "In conclusion",
+          "First",
+          "Because",
+          "For example"
+        ],
+        "correctIndex": 0,
+        "explanation": "In conclusion = pour conclure."
+      }
+    ],
+    "fiche_memo": [
+      "Causes : lack of jobs, lack of schools, drought ; effets : overcrowding, unemployment.",
+      "Because + phrase ; because of + nom ; so = donc ; but, however = opposition.",
+      "Opinion : In my opinion, I think that, As far as I am concerned.",
+      "Accord : I agree, I couldn’t agree more ; nuance : I see your point, but ; désaccord : I don’t agree.",
+      "Agree est un verbe : jamais I am agree.",
+      "Comparatif : adjectif court + er, long : more + adjectif, than."
+    ],
+    "lexique": [
+      {
+        "terme": "Rural exodus",
+        "definition": "Exode rural."
+      },
+      {
+        "terme": "Lack of",
+        "definition": "Manque de."
+      },
+      {
+        "terme": "Overcrowded",
+        "definition": "Surpeuplé."
+      },
+      {
+        "terme": "Opinion",
+        "definition": "Avis, point de vue."
+      },
+      {
+        "terme": "Agree",
+        "definition": "Être d’accord (verbe)."
+      },
+      {
+        "terme": "However",
+        "definition": "Cependant."
+      },
+      {
+        "terme": "Debate",
+        "definition": "Débat : discussion organisée sur un sujet."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment donner son avis ?",
+        "back": "In my opinion... / I think that..."
+      },
+      {
+        "tag": "Propriété",
+        "front": "I am agree : correct ?",
+        "back": "Non : agree est un verbe, on dit I agree."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment nuancer poliment ?",
+        "back": "I see your point, but..."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie lack of ?",
+        "back": "Manque de."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Because ou because of ?",
+        "back": "Because + phrase ; because of + nom."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comparatif de noisy ?",
+        "back": "Noisier than."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La ville et le village",
+    "resume_court": "Expliquer les causes et les conséquences de l’exode rural au Sénégal, donner son opinion (in my opinion, I think that), exprimer son accord et son désaccord avec politesse (I agree, I see your point but), comparer la vie en ville et au village et utiliser because, so, however pour argumenter.",
+    "schemas": [
+      {
+        "id": "4e-ang-07-exodus-opinions",
+        "titre": "Causes, effets et opinions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échelle de l'accord au désaccord en anglais : I totally agree, I agree, I partly agree, I see your point but, I don't agree, I totally disagree, avec le schéma des causes de l'exode rural : lack of jobs, lack of schools, poor services, et ses conséquences : overcrowded cities, unemployment, empty villages\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">From the village to the city : causes, effects, opinions</text>\n  <rect x=\"20\" y=\"40\" width=\"200\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">CAUSES</text>\n  <text x=\"120\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">lack of jobs</text>\n  <text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">lack of schools</text>\n  <text x=\"120\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">poor health services</text>\n  <text x=\"120\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">dry season, drought</text>\n  <line x1=\"222\" y1=\"105\" x2=\"258\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"258,97 274,105 258,113\" fill=\"#0F172A\"/>\n  <rect x=\"276\" y=\"40\" width=\"170\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"361\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">RURAL EXODUS</text>\n  <text x=\"361\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">young people</text>\n  <text x=\"361\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">move from villages</text>\n  <text x=\"361\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">to Dakar and</text>\n  <text x=\"361\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">other big cities</text>\n  <line x1=\"448\" y1=\"105\" x2=\"484\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"484,97 500,105 484,113\" fill=\"#0F172A\"/>\n  <rect x=\"502\" y=\"40\" width=\"198\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"601\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">EFFECTS</text>\n  <text x=\"601\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">overcrowded cities</text>\n  <text x=\"601\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">unemployment</text>\n  <text x=\"601\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">empty villages</text>\n  <text x=\"601\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">less farm work</text>\n  <text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">How to give your opinion</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"12\" rx=\"6\" fill=\"#E2E8F0\"/>\n  <rect x=\"20\" y=\"210\" width=\"226\" height=\"12\" rx=\"6\" fill=\"#10B981\"/>\n  <rect x=\"246\" y=\"210\" width=\"228\" height=\"12\" fill=\"#3B82F6\"/>\n  <rect x=\"474\" y=\"210\" width=\"226\" height=\"12\" rx=\"6\" fill=\"#E85D3F\"/>\n  <text x=\"133\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">AGREE</text>\n  <text x=\"133\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I totally agree.</text>\n  <text x=\"133\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I couldn’t agree more.</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">PARTLY</text>\n  <text x=\"360\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I see your point, but...</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">That’s true, however...</text>\n  <text x=\"587\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">DISAGREE</text>\n  <text x=\"587\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I don’t agree.</text>\n  <text x=\"587\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I’m afraid I disagree.</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Never say *I am agree : agree is a verb</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les causes (manque d’emplois, d’écoles, de services) provoquent l’exode rural."
+          },
+          {
+            "num": 2,
+            "label": "Les effets touchent la ville (surpeuplement, chômage) et le village (champs vides)."
+          },
+          {
+            "num": 3,
+            "label": "L’échelle va de l’accord total au désaccord, avec une zone intermédiaire pour nuancer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-ang-08-travel-communications",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Voyager et communiquer : capacité et permission (Travel and communications)",
+    "duree_heures": 9,
+    "objectifs_pedagogiques": [
+      "Nommer les moyens de transport et de communication.",
+      "Exprimer la capacité au présent, au passé et au futur.",
+      "Demander, accorder et refuser une permission avec le bon niveau de politesse.",
+      "Réserver un billet et téléphoner en anglais."
+    ],
+    "prerequis": [
+      "Le modal can / can’t vu en cinquième.",
+      "Le simple past et le futur avec will.",
+      "Les formules de politesse (please, thank you, excuse me)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complete: « Next year, Awa ... drive a car. »",
+        "options": [
+          "will can",
+          "will be able to",
+          "can will",
+          "could"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jamais will can : on emploie will be able to."
+      },
+      {
+        "question": "Which question is the most polite ?",
+        "options": [
+          "I go out !",
+          "May I go out, please ?",
+          "Can I going out ?",
+          "Will I go out ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "May I..., please ? est la formule la plus polie."
+      },
+      {
+        "question": "What does « luggage » mean ?",
+        "options": [
+          "passeport",
+          "bagages",
+          "billet",
+          "horaires"
+        ],
+        "correctIndex": 1,
+        "explanation": "Luggage = bagages, toujours singulier."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Voyager et communiquer",
+        "introduction": [
+          "Se rendre de Dakar à Ziguinchor par le bateau, de Dakar à Saint-Louis par la route, ou prendre l’avion pour visiter un parent à l’étranger : le voyage fait partie de la vie moderne. Il s’accompagne de moyens de communication qui permettent de rester en contact.",
+          "Cette leçon vous donne le vocabulaire et les structures pour voyager, téléphoner et communiquer en anglais avec politesse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les moyens de transport",
+            "contenu": [
+              "On voyage en **bus**, en **coach** (autocar), en **car rapide** à Dakar, en **taxi**, en **train** (le TER relie Dakar à Diamniadio), en **ferry** (le bateau qui assure la liaison Dakar - Ziguinchor), en **plane** (avion) ou en **pirogue**. Avec « by », on ne met pas d’article : « I travel by bus », « She goes by plane », mais « on foot » pour marcher.",
+              "À l’aéroport ou à la gare, on rencontre : **ticket** (billet), **boarding pass** (carte d’embarquement), **passport** (passeport), **luggage** (bagages), **departure** (départ), **arrival** (arrivée), **gate** (porte d’embarquement), **delay** (retard) et **platform** (quai). Attention : « luggage » est indénombrable : « My luggage is heavy », jamais *luggages."
+            ],
+            "tableau": {
+              "titre": "Voyager",
+              "headers": [
+                "English",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "boarding pass",
+                  "carte d’embarquement",
+                  "Show your boarding pass at the gate."
+                ],
+                [
+                  "luggage",
+                  "bagages",
+                  "My luggage is in the car."
+                ],
+                [
+                  "departure",
+                  "départ",
+                  "The departure is at 8 a.m."
+                ],
+                [
+                  "delay",
+                  "retard",
+                  "There is a one-hour delay."
+                ],
+                [
+                  "platform",
+                  "quai",
+                  "The train leaves from platform 2."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les moyens de communication",
+            "contenu": [
+              "Les moyens modernes sont : le téléphone portable (**mobile phone**, **smartphone**), le SMS (**text message**), le courriel (**email**), l’appel vidéo (**video call**), les réseaux sociaux (**social media**), la radio et la télévision. On utilise « send » pour un email ou un message : « I send an email », « She sends a text message », et « make a phone call » pour téléphoner.",
+              "Pour téléphoner en anglais : « Hello, this is Mamadou. Could I speak to Mr Ndiaye, please ? » (Allô, c’est Mamadou. Puis-je parler à M. Ndiaye ?). Réponses : « Speaking » (c’est moi), « Hold on, please » (ne quittez pas), « I’m afraid he is not here. Can I take a message ? » (Puis-je prendre un message ?)."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Réserver un billet",
+            "contenu": [
+              "Pour réserver un billet : « I would like a ticket to Saint-Louis, please. — Single or return ? — Return, please. — What time does the bus leave ? — At 7 a.m. — How much is it ? — It is 5 000 CFA francs. » Un aller simple se dit **single ticket**, un aller-retour **return ticket**. Pour demander un horaire, on emploie le present simple : « What time does the train arrive ? »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-ang-08-ability-permission"
+        ]
+      },
+      {
+        "titre": "Exprimer la capacité",
+        "introduction": [
+          "Savoir ou pouvoir faire quelque chose est une idée qui change avec le temps. L’anglais utilise trois formes pour dire « je peux », « je pouvais » et « je pourrai »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Can, could et be able to",
+            "contenu": [
+              "Au présent, on emploie **can** : « I can send an email. » Au passé, on emploie **could** pour une capacité générale (« When I was six, I could swim ») ou **was / were able to** pour une réussite précise (« Yesterday, I was able to finish my homework »). Au futur, on emploie **will be able to**, car « can » n’a pas de futur : « Next year, we will be able to speak better English. »",
+              "La négation est « can’t » (présent), « couldn’t » (passé), « won’t be able to » (futur). La question inverse le modal et le sujet : « Can you swim ? », « Could he read at five ? », « Will they be able to come ? »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Savoir ou pouvoir ?",
+            "contenu": [
+              "En français, « savoir » et « pouvoir » donnent le même modal. « I can speak English » signifie « je sais parler anglais » ; « I can’t come tonight » signifie « je ne peux pas venir ce soir ». « Can » exprime donc la capacité acquise et la possibilité. Pour la possibilité passée, on utilise aussi could : « We couldn’t travel because the ferry was late. »"
+            ],
+            "attention": "Méthode et pièges fréquents : n’écrivez jamais *will can ni *to can ; remplacez par « will be able to » et « to be able to ». Après can, could et will, le verbe reste à l’infinitif sans « to » et sans « s » : « She can swim », et non *She can swims. Enfin, « could » n’est pas toujours le passé de « can » : dans « Could I open the window ? », il exprime la politesse au présent."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Parler de ses capacités",
+            "contenu": [
+              "Pour présenter ses compétences, on emploie « can » et « can’t » avec les verbes d’action : « I can speak French, Wolof and English. I can use a computer, but I can’t drive yet. In two years, I will be able to drive. » Cette structure convient pour une fiche personnelle, un CV simple ou un message à un correspondant."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir entre can, could et will be able to",
+                "enonce": "Complétez : « 1) Yesterday, I ... open the door. 2) Now I ... use a smartphone. 3) Tomorrow, we ... finish the project. »",
+                "etapes": [
+                  "La phrase 1 parle d’hier : au passé, on emploie « could » ou « was able to » : « I was able to open the door ».",
+                  "La phrase 2 parle du présent : « can ». La phrase 3 parle de demain : « will be able to », car « will can » n’existe pas."
+                ],
+                "conclusion": "1) was able to ; 2) can ; 3) will be able to."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Demander la permission",
+        "introduction": [
+          "Entre amis, on demande la permission sans façons ; devant un professeur ou un adulte, on choisit une formule plus soignée. Le choix du modal révèle le niveau de politesse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Can I, Could I, May I",
+            "contenu": [
+              "Trois formules, du plus familier au plus formel : « **Can I** borrow your phone ? » (amis, famille), « **Could I** open the window ? » (poli), « **May I** leave the room, please ? » (très poli, professeur, adulte, agent). On ajoute « please » pour adoucir la demande. Pour accorder : « Yes, of course », « Certainly », « Go ahead ». Pour refuser : « I’m afraid not », « I’m sorry, you can’t », « I’d rather you didn’t ».",
+              "Pour demander la permission à la troisième personne, on rapporte : « She asked if she could use my phone. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Permission, interdiction et obligation",
+            "contenu": [
+              "Pour dire ce qui est permis : « You can use your phone in the break. » Pour dire ce qui est interdit : « You can’t / mustn’t use your phone during the lesson. » Dans un règlement : « Passengers must show their tickets », « You mustn’t smoke on the bus ». Ne confondez pas « mustn’t » (interdiction) et « don’t have to » (pas obligé)."
+            ],
+            "methode": {
+              "titre": "Demander une permission avec le bon registre",
+              "etapes": [
+                "Identifier la personne : ami, adulte, professeur ou inconnu.",
+                "Choisir Can I (familier), Could I (poli) ou May I (formel).",
+                "Ajouter please et un geste de politesse (excuse me).",
+                "Écouter la réponse : Of course, Certainly, I’m afraid not.",
+                "Remercier : Thank you very much."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Un dialogue au guichet",
+            "contenu": [
+              "Voici un dialogue complet au guichet de la gare routière : « Excuse me, could I have a ticket to Thiès, please ? — Certainly. Single or return ? — Single, please. May I put my luggage in the coach ? — Yes, of course. The coach leaves at 9 a.m. — Thank you very much. — You’re welcome. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "La capacité aux trois temps",
+        "enonce": "Complétez avec can, could ou will be able to. 1) Yesterday I ... open the door. 2) Now I ... use a smartphone. 3) Tomorrow we ... finish the project. 4) Last year she ... not swim.",
+        "corrige_etapes": [
+          "1) could (ou was able to). 2) can. 3) will be able to. 4) could not (couldn’t).",
+          "Au futur, on ne dit jamais *will can : on remplace par will be able to.",
+          "Après can, could et will, le verbe est à l’infinitif sans to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir le bon registre",
+        "enonce": "Demandez la permission dans trois situations : a) emprunter le portable de votre frère ; b) ouvrir la fenêtre en classe ; c) quitter la salle devant le directeur.",
+        "corrige_etapes": [
+          "a) « Can I borrow your phone, please ? » b) « Could I open the window, please ? »",
+          "c) « May I leave the room, please ? » On passe de Can à Could puis May selon le degré de politesse.",
+          "Chaque demande contient please, et on garde un infinitif sans to après le sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Au guichet",
+        "enonce": "Écrivez un court dialogue au guichet d’une gare : vous demandez un aller-retour pour Saint-Louis, l’heure du départ et le prix.",
+        "corrige_etapes": [
+          "« Good morning. I would like a return ticket to Saint-Louis, please. — Certainly. Here you are. — What time does the bus leave ? — At 7 a.m. — How much is it ? — It is 5 000 CFA francs. — Thank you. — You’re welcome. »",
+          "On vérifie : return ticket, le present simple pour l’horaire, how much pour le prix.",
+          "Toute réponse utilisant ces structures correctement est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez. a) Next year I will can speak English. b) She can swims. c) Where are my luggages ? d) I go by the bus.",
+        "corrige_etapes": [
+          "a) Next year I will be able to speak English. b) She can swim : pas de s après can.",
+          "c) Where is my luggage ? : « luggage » est indénombrable et singulier. d) I go by bus : pas d’article après by.",
+          "Ces quatre erreurs sont très courantes : on les relit une par une."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Téléphoner",
+        "enonce": "Écrivez un petit dialogue téléphonique : vous appelez Mme Sow, mais elle est absente et vous laissez un message.",
+        "corrige_etapes": [
+          "« Hello, this is Aminata. Could I speak to Mrs Sow, please ? — I’m afraid she is not here. Can I take a message ? — Yes, please. Could you ask her to call me back ? — Of course. — Thank you very much. Goodbye. »",
+          "Contrôle : could I speak to, I’m afraid, can I take a message, thank you.",
+          "On vérifie la politesse : please, thank you, I’m afraid."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un voyage à Ziguinchor",
+        "enonce": "Sujet : vous préparez un voyage de Dakar à Ziguinchor avec votre famille. Rédigez un texte d’une dizaine de lignes : moyen de transport choisi, une capacité au présent, une capacité au futur avec will be able to, deux demandes de permission avec Could I et May I, et un dialogue d’une réplique à l’agence.",
+        "corrige_etapes": [
+          "Proposition : « Next month, my family and I are going to travel from Dakar to Ziguinchor by ferry. I can read the timetable, but my little brother can’t carry his luggage yet. When he is older, he will be able to travel alone. At the agency, I ask : Could I have four tickets to Ziguinchor, please ? The agent answers : Certainly. On the ferry, I ask the captain : May I take some photos, please ? He answers : Yes, of course. »",
+          "Contrôle : by ferry, can et can’t, will be able to, Could I, May I, please, luggage au singulier.",
+          "Tout texte respectant ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez au futur : « Next year, Awa ... drive a car. »",
+        "options": [
+          "will can",
+          "will be able to",
+          "can will",
+          "could"
+        ],
+        "correctIndex": 1,
+        "explanation": "On n’enchaîne jamais will can."
+      },
+      {
+        "question": "Quelle question est la plus polie pour demander à un professeur de sortir ?",
+        "options": [
+          "I go out !",
+          "May I go out, please ?",
+          "Can I going out ?",
+          "Will I go out ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "May I..., please ? est le plus formel."
+      },
+      {
+        "question": "Complétez au passé : « Last year, I ... speak English well. Now I can ! »",
+        "options": [
+          "can’t",
+          "couldn’t",
+          "won’t",
+          "may not"
+        ],
+        "correctIndex": 1,
+        "explanation": "Passé de can’t : couldn’t."
+      },
+      {
+        "question": "Que signifie « luggage » à l’aéroport ?",
+        "options": [
+          "Passeport",
+          "Bagages",
+          "Billet d’avion",
+          "Horaires"
+        ],
+        "correctIndex": 1,
+        "explanation": "Luggage = bagages, singulier."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She can swims.",
+          "She can swim.",
+          "She cans swim.",
+          "She can to swim."
+        ],
+        "correctIndex": 1,
+        "explanation": "Can + infinitif sans s ni to."
+      },
+      {
+        "question": "Comment dit-on « aller-retour » ?",
+        "options": [
+          "One way",
+          "Return ticket",
+          "Single ticket",
+          "Long ticket"
+        ],
+        "correctIndex": 1,
+        "explanation": "Return ticket = aller-retour."
+      },
+      {
+        "question": "« I travel ... bus. »",
+        "options": [
+          "by",
+          "on the",
+          "with",
+          "in the"
+        ],
+        "correctIndex": 0,
+        "explanation": "By bus, sans article."
+      },
+      {
+        "question": "Quelle réponse refuse poliment ?",
+        "options": [
+          "Go ahead.",
+          "I’m afraid not.",
+          "Certainly.",
+          "Of course."
+        ],
+        "correctIndex": 1,
+        "explanation": "I’m afraid not = je crains que non."
+      },
+      {
+        "question": "Pour la capacité au futur, on emploie :",
+        "options": [
+          "will can",
+          "will be able to",
+          "can to",
+          "could will"
+        ],
+        "correctIndex": 1,
+        "explanation": "Will be able to."
+      },
+      {
+        "question": "« Could I speak to Mr Ndiaye ? » s’emploie :",
+        "options": [
+          "au téléphone",
+          "au marché",
+          "au stade",
+          "à la mosquée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Formule polie au téléphone."
+      },
+      {
+        "question": "Que signifie « boarding pass » ?",
+        "options": [
+          "Carte d’embarquement",
+          "Passeport",
+          "Bagage",
+          "Retard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Boarding pass = carte d’embarquement."
+      }
+    ],
+    "fiche_memo": [
+      "Capacité : can (présent), could ou was able to (passé), will be able to (futur).",
+      "Jamais will can : on emploie will be able to.",
+      "Permission : Can I (familier), Could I (poli), May I (formel).",
+      "Luggage et information sont indénombrables : pas de s.",
+      "By + moyen de transport sans article : by bus, by plane.",
+      "Billet : single (aller simple), return (aller-retour)."
+    ],
+    "lexique": [
+      {
+        "terme": "Boarding pass",
+        "definition": "Carte d’embarquement."
+      },
+      {
+        "terme": "Luggage",
+        "definition": "Bagages, toujours au singulier."
+      },
+      {
+        "terme": "Return ticket",
+        "definition": "Billet aller-retour."
+      },
+      {
+        "terme": "Delay",
+        "definition": "Retard."
+      },
+      {
+        "terme": "Text message",
+        "definition": "SMS, message écrit."
+      },
+      {
+        "terme": "Permission",
+        "definition": "Autorisation."
+      },
+      {
+        "terme": "Ferry",
+        "definition": "Bateau de passagers, par exemple Dakar - Ziguinchor."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Comment dire « je pourrai » ?",
+        "back": "I will be able to, jamais will can."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Can I, Could I ou May I avec un professeur ?",
+        "back": "May I, la formule la plus formelle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie luggage ?",
+        "back": "Bagages : indénombrable et singulier."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Passé de can ?",
+        "back": "Could ou was / were able to."
+      },
+      {
+        "tag": "Définition",
+        "front": "Single ou return ?",
+        "back": "Single = aller simple ; return = aller-retour."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment refuser une permission poliment ?",
+        "back": "I’m afraid not / I’m sorry, you can’t."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Voyager, communiquer et raconter",
+    "resume_court": "Parler des moyens de transport et de communication (train, bus, ferry, plane, phone, email, internet), exprimer la capacité au présent, au passé et au futur (can, could, was able to, will be able to), demander, accorder et refuser une permission (Can I, Could I, May I) et réserver un voyage ou téléphoner poliment.",
+    "schemas": [
+      {
+        "id": "4e-ang-08-ability-permission",
+        "titre": "Capacité et permission",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois temps de la capacité : can au présent, could ou was able to au passé, will be able to au futur ; et l'échelle de la politesse pour demander la permission : Can I, Could I, May I\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ability and permission</text>\n  <line x1=\"60\" y1=\"70\" x2=\"660\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"120\" cy=\"70\" r=\"8\" fill=\"#E85D3F\"/>\n  <circle cx=\"360\" cy=\"70\" r=\"8\" fill=\"#0F172A\"/>\n  <circle cx=\"600\" cy=\"70\" r=\"8\" fill=\"#3B82F6\"/>\n  <text x=\"120\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">PAST</text>\n  <text x=\"360\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">PRESENT</text>\n  <text x=\"600\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">FUTURE</text>\n  <rect x=\"30\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">could / was able to</text>\n  <text x=\"120\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I could swim at six.</text>\n  <text x=\"120\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I couldn’t swim at three.</text>\n  <rect x=\"270\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">can / am able to</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can send an email.</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can’t drive yet.</text>\n  <rect x=\"510\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">will be able to</text>\n  <text x=\"600\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">We will be able to speak.</text>\n  <text x=\"600\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">NEVER *will can</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Asking for permission : the more polite, the longer the road</text>\n  <rect x=\"30\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Can I...?</text>\n  <text x=\"130\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">friends, family</text>\n  <rect x=\"260\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Could I...?</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">polite, to an adult</text>\n  <rect x=\"490\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"590\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">May I...?</text>\n  <text x=\"590\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">formal, teacher, officer</text>\n  <text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Answer : Yes, of course / Certainly / I’m afraid not.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La capacité se dit can (présent), could ou was able to (passé), will be able to (futur)."
+          },
+          {
+            "num": 2,
+            "label": "Never will can : au futur, on emploie toujours will be able to."
+          },
+          {
+            "num": 3,
+            "label": "Pour la permission : Can I pour un ami, Could I pour être poli, May I pour être formel."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-fr-01-nouvelle-fantastique",
     "niveau": "4eme",
     "serie": "Tronc Commun",

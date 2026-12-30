@@ -1,0 +1,509 @@
+{
+  "id": "4eme-ang-08-travel-communications",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Voyager et communiquer : capacité et permission (Travel and communications)",
+  "duree_heures": 9,
+  "objectifs_pedagogiques": [
+    "Nommer les moyens de transport et de communication.",
+    "Exprimer la capacité au présent, au passé et au futur.",
+    "Demander, accorder et refuser une permission avec le bon niveau de politesse.",
+    "Réserver un billet et téléphoner en anglais."
+  ],
+  "prerequis": [
+    "Le modal can / can’t vu en cinquième.",
+    "Le simple past et le futur avec will.",
+    "Les formules de politesse (please, thank you, excuse me)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « Next year, Awa ... drive a car. »",
+      "options": [
+        "will can",
+        "will be able to",
+        "can will",
+        "could"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jamais will can : on emploie will be able to."
+    },
+    {
+      "question": "Which question is the most polite ?",
+      "options": [
+        "I go out !",
+        "May I go out, please ?",
+        "Can I going out ?",
+        "Will I go out ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "May I..., please ? est la formule la plus polie."
+    },
+    {
+      "question": "What does « luggage » mean ?",
+      "options": [
+        "passeport",
+        "bagages",
+        "billet",
+        "horaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luggage = bagages, toujours singulier."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Voyager et communiquer",
+      "introduction": [
+        "Se rendre de Dakar à Ziguinchor par le bateau, de Dakar à Saint-Louis par la route, ou prendre l’avion pour visiter un parent à l’étranger : le voyage fait partie de la vie moderne. Il s’accompagne de moyens de communication qui permettent de rester en contact.",
+        "Cette leçon vous donne le vocabulaire et les structures pour voyager, téléphoner et communiquer en anglais avec politesse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les moyens de transport",
+          "contenu": [
+            "On voyage en **bus**, en **coach** (autocar), en **car rapide** à Dakar, en **taxi**, en **train** (le TER relie Dakar à Diamniadio), en **ferry** (le bateau qui assure la liaison Dakar - Ziguinchor), en **plane** (avion) ou en **pirogue**. Avec « by », on ne met pas d’article : « I travel by bus », « She goes by plane », mais « on foot » pour marcher.",
+            "À l’aéroport ou à la gare, on rencontre : **ticket** (billet), **boarding pass** (carte d’embarquement), **passport** (passeport), **luggage** (bagages), **departure** (départ), **arrival** (arrivée), **gate** (porte d’embarquement), **delay** (retard) et **platform** (quai). Attention : « luggage » est indénombrable : « My luggage is heavy », jamais *luggages."
+          ],
+          "tableau": {
+            "titre": "Voyager",
+            "headers": [
+              "English",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "boarding pass",
+                "carte d’embarquement",
+                "Show your boarding pass at the gate."
+              ],
+              [
+                "luggage",
+                "bagages",
+                "My luggage is in the car."
+              ],
+              [
+                "departure",
+                "départ",
+                "The departure is at 8 a.m."
+              ],
+              [
+                "delay",
+                "retard",
+                "There is a one-hour delay."
+              ],
+              [
+                "platform",
+                "quai",
+                "The train leaves from platform 2."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les moyens de communication",
+          "contenu": [
+            "Les moyens modernes sont : le téléphone portable (**mobile phone**, **smartphone**), le SMS (**text message**), le courriel (**email**), l’appel vidéo (**video call**), les réseaux sociaux (**social media**), la radio et la télévision. On utilise « send » pour un email ou un message : « I send an email », « She sends a text message », et « make a phone call » pour téléphoner.",
+            "Pour téléphoner en anglais : « Hello, this is Mamadou. Could I speak to Mr Ndiaye, please ? » (Allô, c’est Mamadou. Puis-je parler à M. Ndiaye ?). Réponses : « Speaking » (c’est moi), « Hold on, please » (ne quittez pas), « I’m afraid he is not here. Can I take a message ? » (Puis-je prendre un message ?)."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Réserver un billet",
+          "contenu": [
+            "Pour réserver un billet : « I would like a ticket to Saint-Louis, please. — Single or return ? — Return, please. — What time does the bus leave ? — At 7 a.m. — How much is it ? — It is 5 000 CFA francs. » Un aller simple se dit **single ticket**, un aller-retour **return ticket**. Pour demander un horaire, on emploie le present simple : « What time does the train arrive ? »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-ang-08-ability-permission"
+      ]
+    },
+    {
+      "titre": "Exprimer la capacité",
+      "introduction": [
+        "Savoir ou pouvoir faire quelque chose est une idée qui change avec le temps. L’anglais utilise trois formes pour dire « je peux », « je pouvais » et « je pourrai »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Can, could et be able to",
+          "contenu": [
+            "Au présent, on emploie **can** : « I can send an email. » Au passé, on emploie **could** pour une capacité générale (« When I was six, I could swim ») ou **was / were able to** pour une réussite précise (« Yesterday, I was able to finish my homework »). Au futur, on emploie **will be able to**, car « can » n’a pas de futur : « Next year, we will be able to speak better English. »",
+            "La négation est « can’t » (présent), « couldn’t » (passé), « won’t be able to » (futur). La question inverse le modal et le sujet : « Can you swim ? », « Could he read at five ? », « Will they be able to come ? »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Savoir ou pouvoir ?",
+          "contenu": [
+            "En français, « savoir » et « pouvoir » donnent le même modal. « I can speak English » signifie « je sais parler anglais » ; « I can’t come tonight » signifie « je ne peux pas venir ce soir ». « Can » exprime donc la capacité acquise et la possibilité. Pour la possibilité passée, on utilise aussi could : « We couldn’t travel because the ferry was late. »"
+          ],
+          "attention": "Méthode et pièges fréquents : n’écrivez jamais *will can ni *to can ; remplacez par « will be able to » et « to be able to ». Après can, could et will, le verbe reste à l’infinitif sans « to » et sans « s » : « She can swim », et non *She can swims. Enfin, « could » n’est pas toujours le passé de « can » : dans « Could I open the window ? », il exprime la politesse au présent."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Parler de ses capacités",
+          "contenu": [
+            "Pour présenter ses compétences, on emploie « can » et « can’t » avec les verbes d’action : « I can speak French, Wolof and English. I can use a computer, but I can’t drive yet. In two years, I will be able to drive. » Cette structure convient pour une fiche personnelle, un CV simple ou un message à un correspondant."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir entre can, could et will be able to",
+              "enonce": "Complétez : « 1) Yesterday, I ... open the door. 2) Now I ... use a smartphone. 3) Tomorrow, we ... finish the project. »",
+              "etapes": [
+                "La phrase 1 parle d’hier : au passé, on emploie « could » ou « was able to » : « I was able to open the door ».",
+                "La phrase 2 parle du présent : « can ». La phrase 3 parle de demain : « will be able to », car « will can » n’existe pas."
+              ],
+              "conclusion": "1) was able to ; 2) can ; 3) will be able to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Demander la permission",
+      "introduction": [
+        "Entre amis, on demande la permission sans façons ; devant un professeur ou un adulte, on choisit une formule plus soignée. Le choix du modal révèle le niveau de politesse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Can I, Could I, May I",
+          "contenu": [
+            "Trois formules, du plus familier au plus formel : « **Can I** borrow your phone ? » (amis, famille), « **Could I** open the window ? » (poli), « **May I** leave the room, please ? » (très poli, professeur, adulte, agent). On ajoute « please » pour adoucir la demande. Pour accorder : « Yes, of course », « Certainly », « Go ahead ». Pour refuser : « I’m afraid not », « I’m sorry, you can’t », « I’d rather you didn’t ».",
+            "Pour demander la permission à la troisième personne, on rapporte : « She asked if she could use my phone. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Permission, interdiction et obligation",
+          "contenu": [
+            "Pour dire ce qui est permis : « You can use your phone in the break. » Pour dire ce qui est interdit : « You can’t / mustn’t use your phone during the lesson. » Dans un règlement : « Passengers must show their tickets », « You mustn’t smoke on the bus ». Ne confondez pas « mustn’t » (interdiction) et « don’t have to » (pas obligé)."
+          ],
+          "methode": {
+            "titre": "Demander une permission avec le bon registre",
+            "etapes": [
+              "Identifier la personne : ami, adulte, professeur ou inconnu.",
+              "Choisir Can I (familier), Could I (poli) ou May I (formel).",
+              "Ajouter please et un geste de politesse (excuse me).",
+              "Écouter la réponse : Of course, Certainly, I’m afraid not.",
+              "Remercier : Thank you very much."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Un dialogue au guichet",
+          "contenu": [
+            "Voici un dialogue complet au guichet de la gare routière : « Excuse me, could I have a ticket to Thiès, please ? — Certainly. Single or return ? — Single, please. May I put my luggage in the coach ? — Yes, of course. The coach leaves at 9 a.m. — Thank you very much. — You’re welcome. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "La capacité aux trois temps",
+      "enonce": "Complétez avec can, could ou will be able to. 1) Yesterday I ... open the door. 2) Now I ... use a smartphone. 3) Tomorrow we ... finish the project. 4) Last year she ... not swim.",
+      "corrige_etapes": [
+        "1) could (ou was able to). 2) can. 3) will be able to. 4) could not (couldn’t).",
+        "Au futur, on ne dit jamais *will can : on remplace par will be able to.",
+        "Après can, could et will, le verbe est à l’infinitif sans to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir le bon registre",
+      "enonce": "Demandez la permission dans trois situations : a) emprunter le portable de votre frère ; b) ouvrir la fenêtre en classe ; c) quitter la salle devant le directeur.",
+      "corrige_etapes": [
+        "a) « Can I borrow your phone, please ? » b) « Could I open the window, please ? »",
+        "c) « May I leave the room, please ? » On passe de Can à Could puis May selon le degré de politesse.",
+        "Chaque demande contient please, et on garde un infinitif sans to après le sujet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Au guichet",
+      "enonce": "Écrivez un court dialogue au guichet d’une gare : vous demandez un aller-retour pour Saint-Louis, l’heure du départ et le prix.",
+      "corrige_etapes": [
+        "« Good morning. I would like a return ticket to Saint-Louis, please. — Certainly. Here you are. — What time does the bus leave ? — At 7 a.m. — How much is it ? — It is 5 000 CFA francs. — Thank you. — You’re welcome. »",
+        "On vérifie : return ticket, le present simple pour l’horaire, how much pour le prix.",
+        "Toute réponse utilisant ces structures correctement est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez. a) Next year I will can speak English. b) She can swims. c) Where are my luggages ? d) I go by the bus.",
+      "corrige_etapes": [
+        "a) Next year I will be able to speak English. b) She can swim : pas de s après can.",
+        "c) Where is my luggage ? : « luggage » est indénombrable et singulier. d) I go by bus : pas d’article après by.",
+        "Ces quatre erreurs sont très courantes : on les relit une par une."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Téléphoner",
+      "enonce": "Écrivez un petit dialogue téléphonique : vous appelez Mme Sow, mais elle est absente et vous laissez un message.",
+      "corrige_etapes": [
+        "« Hello, this is Aminata. Could I speak to Mrs Sow, please ? — I’m afraid she is not here. Can I take a message ? — Yes, please. Could you ask her to call me back ? — Of course. — Thank you very much. Goodbye. »",
+        "Contrôle : could I speak to, I’m afraid, can I take a message, thank you.",
+        "On vérifie la politesse : please, thank you, I’m afraid."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un voyage à Ziguinchor",
+      "enonce": "Sujet : vous préparez un voyage de Dakar à Ziguinchor avec votre famille. Rédigez un texte d’une dizaine de lignes : moyen de transport choisi, une capacité au présent, une capacité au futur avec will be able to, deux demandes de permission avec Could I et May I, et un dialogue d’une réplique à l’agence.",
+      "corrige_etapes": [
+        "Proposition : « Next month, my family and I are going to travel from Dakar to Ziguinchor by ferry. I can read the timetable, but my little brother can’t carry his luggage yet. When he is older, he will be able to travel alone. At the agency, I ask : Could I have four tickets to Ziguinchor, please ? The agent answers : Certainly. On the ferry, I ask the captain : May I take some photos, please ? He answers : Yes, of course. »",
+        "Contrôle : by ferry, can et can’t, will be able to, Could I, May I, please, luggage au singulier.",
+        "Tout texte respectant ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez au futur : « Next year, Awa ... drive a car. »",
+      "options": [
+        "will can",
+        "will be able to",
+        "can will",
+        "could"
+      ],
+      "correctIndex": 1,
+      "explanation": "On n’enchaîne jamais will can."
+    },
+    {
+      "question": "Quelle question est la plus polie pour demander à un professeur de sortir ?",
+      "options": [
+        "I go out !",
+        "May I go out, please ?",
+        "Can I going out ?",
+        "Will I go out ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "May I..., please ? est le plus formel."
+    },
+    {
+      "question": "Complétez au passé : « Last year, I ... speak English well. Now I can ! »",
+      "options": [
+        "can’t",
+        "couldn’t",
+        "won’t",
+        "may not"
+      ],
+      "correctIndex": 1,
+      "explanation": "Passé de can’t : couldn’t."
+    },
+    {
+      "question": "Que signifie « luggage » à l’aéroport ?",
+      "options": [
+        "Passeport",
+        "Bagages",
+        "Billet d’avion",
+        "Horaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Luggage = bagages, singulier."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She can swims.",
+        "She can swim.",
+        "She cans swim.",
+        "She can to swim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Can + infinitif sans s ni to."
+    },
+    {
+      "question": "Comment dit-on « aller-retour » ?",
+      "options": [
+        "One way",
+        "Return ticket",
+        "Single ticket",
+        "Long ticket"
+      ],
+      "correctIndex": 1,
+      "explanation": "Return ticket = aller-retour."
+    },
+    {
+      "question": "« I travel ... bus. »",
+      "options": [
+        "by",
+        "on the",
+        "with",
+        "in the"
+      ],
+      "correctIndex": 0,
+      "explanation": "By bus, sans article."
+    },
+    {
+      "question": "Quelle réponse refuse poliment ?",
+      "options": [
+        "Go ahead.",
+        "I’m afraid not.",
+        "Certainly.",
+        "Of course."
+      ],
+      "correctIndex": 1,
+      "explanation": "I’m afraid not = je crains que non."
+    },
+    {
+      "question": "Pour la capacité au futur, on emploie :",
+      "options": [
+        "will can",
+        "will be able to",
+        "can to",
+        "could will"
+      ],
+      "correctIndex": 1,
+      "explanation": "Will be able to."
+    },
+    {
+      "question": "« Could I speak to Mr Ndiaye ? » s’emploie :",
+      "options": [
+        "au téléphone",
+        "au marché",
+        "au stade",
+        "à la mosquée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Formule polie au téléphone."
+    },
+    {
+      "question": "Que signifie « boarding pass » ?",
+      "options": [
+        "Carte d’embarquement",
+        "Passeport",
+        "Bagage",
+        "Retard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boarding pass = carte d’embarquement."
+    }
+  ],
+  "fiche_memo": [
+    "Capacité : can (présent), could ou was able to (passé), will be able to (futur).",
+    "Jamais will can : on emploie will be able to.",
+    "Permission : Can I (familier), Could I (poli), May I (formel).",
+    "Luggage et information sont indénombrables : pas de s.",
+    "By + moyen de transport sans article : by bus, by plane.",
+    "Billet : single (aller simple), return (aller-retour)."
+  ],
+  "lexique": [
+    {
+      "terme": "Boarding pass",
+      "definition": "Carte d’embarquement."
+    },
+    {
+      "terme": "Luggage",
+      "definition": "Bagages, toujours au singulier."
+    },
+    {
+      "terme": "Return ticket",
+      "definition": "Billet aller-retour."
+    },
+    {
+      "terme": "Delay",
+      "definition": "Retard."
+    },
+    {
+      "terme": "Text message",
+      "definition": "SMS, message écrit."
+    },
+    {
+      "terme": "Permission",
+      "definition": "Autorisation."
+    },
+    {
+      "terme": "Ferry",
+      "definition": "Bateau de passagers, par exemple Dakar - Ziguinchor."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Comment dire « je pourrai » ?",
+      "back": "I will be able to, jamais will can."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Can I, Could I ou May I avec un professeur ?",
+      "back": "May I, la formule la plus formelle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie luggage ?",
+      "back": "Bagages : indénombrable et singulier."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Passé de can ?",
+      "back": "Could ou was / were able to."
+    },
+    {
+      "tag": "Définition",
+      "front": "Single ou return ?",
+      "back": "Single = aller simple ; return = aller-retour."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment refuser une permission poliment ?",
+      "back": "I’m afraid not / I’m sorry, you can’t."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Voyager, communiquer et raconter",
+  "resume_court": "Parler des moyens de transport et de communication (train, bus, ferry, plane, phone, email, internet), exprimer la capacité au présent, au passé et au futur (can, could, was able to, will be able to), demander, accorder et refuser une permission (Can I, Could I, May I) et réserver un voyage ou téléphoner poliment.",
+  "schemas": [
+    {
+      "id": "4e-ang-08-ability-permission",
+      "titre": "Capacité et permission",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois temps de la capacité : can au présent, could ou was able to au passé, will be able to au futur ; et l'échelle de la politesse pour demander la permission : Can I, Could I, May I\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ability and permission</text>\n  <line x1=\"60\" y1=\"70\" x2=\"660\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"120\" cy=\"70\" r=\"8\" fill=\"#E85D3F\"/>\n  <circle cx=\"360\" cy=\"70\" r=\"8\" fill=\"#0F172A\"/>\n  <circle cx=\"600\" cy=\"70\" r=\"8\" fill=\"#3B82F6\"/>\n  <text x=\"120\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">PAST</text>\n  <text x=\"360\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">PRESENT</text>\n  <text x=\"600\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#3B82F6\">FUTURE</text>\n  <rect x=\"30\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">could / was able to</text>\n  <text x=\"120\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I could swim at six.</text>\n  <text x=\"120\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I couldn’t swim at three.</text>\n  <rect x=\"270\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">can / am able to</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can send an email.</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">I can’t drive yet.</text>\n  <rect x=\"510\" y=\"92\" width=\"180\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">will be able to</text>\n  <text x=\"600\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">We will be able to speak.</text>\n  <text x=\"600\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">NEVER *will can</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Asking for permission : the more polite, the longer the road</text>\n  <rect x=\"30\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Can I...?</text>\n  <text x=\"130\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">friends, family</text>\n  <rect x=\"260\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Could I...?</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">polite, to an adult</text>\n  <rect x=\"490\" y=\"218\" width=\"200\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"590\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">May I...?</text>\n  <text x=\"590\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">formal, teacher, officer</text>\n  <text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Answer : Yes, of course / Certainly / I’m afraid not.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La capacité se dit can (présent), could ou was able to (passé), will be able to (futur)."
+        },
+        {
+          "num": 2,
+          "label": "Never will can : au futur, on emploie toujours will be able to."
+        },
+        {
+          "num": 3,
+          "label": "Pour la permission : Can I pour un ami, Could I pour être poli, May I pour être formel."
+        }
+      ]
+    }
+  ]
+}
