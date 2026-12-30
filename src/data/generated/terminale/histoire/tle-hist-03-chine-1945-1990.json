@@ -226,6 +226,19 @@
         "3. RÉSULTATS, LIMITES ET PORTÉE : Résultats remarquables : taux de croissance avoisinant 10 % par an, essor agricole et industriel spectaculaire, réduction massive de la pauvreté. Limites : creusement des écarts entre littoral (ZES) et campagnes intérieures, inflation et corruption, et surtout contradiction croissante entre liberté économique et dictature politique, qui éclate dramatiquement lors de la répression de la place Tiananmen en juin 1989."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La Chine, le Sénégal et la question de Taïwan",
+      "enonce": "Document : en octobre 1971, la résolution 2758 de l'Assemblée générale des Nations unies attribue le siège de la Chine à la République populaire de Chine (RPC) et en exclut la République de Chine installée à Taïwan. De nombreux pays africains ont voté en faveur de ce changement. Le Sénégal et la RPC ont noué des relations diplomatiques au début des années 1970 ; par la suite, le Sénégal a reconnu Taïwan de 1996 à 2005, puis est revenu à la reconnaissance de la RPC.\nConsignes :\n1. Rappelez comment la RPC est née en 1949 et ce qui oppose la RPC à Taïwan.\n2. Expliquez pourquoi l'admission de la RPC à l'ONU en 1971 est un tournant.\n3. Pourquoi les pays africains sont-ils courtisés par Pékin et par Taipei ? Analysez le cas du Sénégal.",
+      "corrige_etapes": [
+        "Étape 1 (1949) : après la guerre civile entre communistes et nationalistes, Mao Zedong proclame la République populaire de Chine le 1er octobre 1949 ; les nationalistes de Tchang Kaï-chek se replient à Taïwan, où ils maintiennent la République de Chine. Chacun prétend représenter toute la Chine.",
+        "Étape 2 (1971) : l'attribution du siège de la Chine à la RPC lui donne une place de membre permanent du Conseil de sécurité, avec droit de veto, et consacre sa reconnaissance par la communauté internationale. Elle marque aussi un rééquilibrage de la Guerre froide, que prolonge le rapprochement sino-américain de 1972.",
+        "Étape 3 (L'Afrique et le Sénégal) : les voix des pays africains comptent dans les votes à l'ONU ; les deux Chines cherchent donc des soutiens par l'aide, les prêts et la coopération. Le Sénégal change de reconnaissance selon ses intérêts (aide, investissements, relations commerciales) ; ces basculements montrent un petit État qui négocie avec des partenaires plus puissants. Aujourd'hui, la Chine est un partenaire majeur du Sénégal.",
+        "Étape 4 (Conclusion) : la Chine de 1949 à 1990 passe de l'isolement à la reconnaissance mondiale ; l'Afrique, dont le Sénégal, a joué un rôle dans ce processus et en tire des relations nouvelles."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

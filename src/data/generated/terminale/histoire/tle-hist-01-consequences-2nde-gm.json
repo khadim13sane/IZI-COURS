@@ -231,6 +231,19 @@
         "4. PORTÉE HISTORIQUE : Malgré ses limites, ce texte fonde le droit international contemporain, légitime les luttes anticoloniales (droit des peuples à disposer d'eux-mêmes), inspire la Déclaration universelle des droits de l'homme de 1948 et permet le développement d'une action humanitaire et culturelle sans précédent (UNESCO, OMS, UNICEF)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "De la Charte de l'ONU à l'entrée du Sénégal aux Nations unies (1960)",
+      "enonce": "Document : la Charte des Nations unies (1945) consacre son chapitre XI aux « territoires non autonomes », dont les puissances administrantes s'engagent à favoriser le progrès des habitants. Le 7 mai 1946, la loi Lamine Guèye accorde la citoyenneté aux ressortissants des territoires d'outre-mer. Le Sénégal devient indépendant en 1960 et est admis à l'ONU le 28 septembre 1960.\nConsignes :\n1. Rappelez les objectifs de l'ONU créée en 1945 et ses principaux organes.\n2. Expliquez comment la Charte a favorisé le mouvement de décolonisation.\n3. Montrez ce que change l'admission du Sénégal à l'ONU pour ce pays.",
+      "corrige_etapes": [
+        "Étape 1 (L'ONU) : créée à San Francisco en juin 1945 pour maintenir la paix et la sécurité internationales, développer des relations amicales entre les nations fondées sur l'égalité des peuples et leur droit à disposer d'eux-mêmes, et favoriser la coopération économique, sociale et culturelle. Organes principaux : Assemblée générale, Conseil de sécurité (cinq membres permanents avec droit de veto), Conseil économique et social, Cour internationale de justice, Secrétariat, Conseil de tutelle.",
+        "Étape 2 (Décolonisation) : en affirmant le principe du droit des peuples à disposer d'eux-mêmes et en imposant aux puissances un devoir envers les territoires non autonomes, la Charte donne une base juridique et morale aux revendications d'indépendance ; la tribune de l'ONU permet aux pays nouvellement indépendants de se faire entendre. En 1960, la Déclaration sur l'octroi de l'indépendance aux pays et peuples coloniaux amplifie le mouvement.",
+        "Étape 3 (Le Sénégal) : l'admission à l'ONU est la reconnaissance internationale de la souveraineté du pays : il siège à l'Assemblée générale, signe des traités, participe aux débats mondiaux et accède à des programmes d'aide. Les Sénégalais, d'abord citoyens de l'Union française (loi Lamine Guèye de 1946), deviennent les citoyens d'un État indépendant, membre à égalité de la communauté internationale.",
+        "Étape 4 (Conclusion) : la Seconde Guerre mondiale produit un nouvel ordre fondé sur l'ONU ; celle-ci devient un instrument de l'émancipation des peuples colonisés, dont ceux de l'Afrique de l'Ouest."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

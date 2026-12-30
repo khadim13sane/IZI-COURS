@@ -225,6 +225,19 @@
         "3. Limites et postérité : Limite majeure : le texte ne mentionne jamais le peuple palestinien comme nation disposant d’un droit à un État, évoquant ailleurs un simple « problème des réfugiés » ; il reste donc dans une logique purement interétatique. De plus, sans mécanisme coercitif, il n’empêche ni la guerre du Kippour (1973) ni la colonisation des territoires occupés. Postérité : malgré ses limites, la résolution 242 devient la référence juridique de Camp David (1978), de la conférence de Madrid (1991) et des accords d’Oslo (1993)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le Sénégal et la question palestinienne",
+      "enonce": "Document : en 1975, l'Assemblée générale des Nations unies crée le Comité pour l'exercice des droits inaliénables du peuple palestinien, dont la présidence est assurée par le Sénégal depuis cette date. Dakar a aussi accueilli deux sommets de l'Organisation de la coopération islamique (anciennement Organisation de la conférence islamique), en 1991 et en 2008.\n1) Rappelez l'origine de la question palestinienne : plan de partage de 1947, création d'Israël en 1948, guerre de 1967.\n2) Que montre la présidence du Comité par le Sénégal sur sa place dans la diplomatie internationale ?\n3) Expliquez pourquoi un pays d'Afrique de l'Ouest se sent concerné par ce conflit lointain.",
+      "corrige_etapes": [
+        "1) En 1947, l'ONU propose de partager la Palestine en un État juif et un État arabe (résolution 181) ; le plan est accepté par les institutions juives et refusé par les États arabes. Israël proclame son indépendance en mai 1948, ce qui déclenche la première guerre israélo-arabe et l'exode de centaines de milliers de Palestiniens. En 1967, la guerre des Six Jours place la Cisjordanie, Gaza, Jérusalem-Est, le Sinaï et le Golan sous contrôle israélien.",
+        "2) La présidence du Comité par le Sénégal montre qu'un pays moyen peut jouer un rôle d'intermédiaire et de défenseur d'un principe : celui du droit des peuples à disposer d'eux-mêmes. Elle contribue à sa visibilité diplomatique, à sa crédibilité dans le Sud et au sein du monde musulman.",
+        "3) Raisons : solidarité du Sud avec un peuple privé de souveraineté, expérience historique de la colonisation, appartenance à l'Organisation de la coopération islamique (le Sénégal est un pays à large majorité musulmane), attachement au droit international et aux résolutions de l'ONU. Le Sénégal entretient en même temps des relations avec Israël ; sa position cherche à concilier solidarité et dialogue.",
+        "4) Conclusion : la question palestinienne illustre un conflit d'abord régional devenu mondial ; le Sénégal y intervient surtout par la diplomatie multilatérale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

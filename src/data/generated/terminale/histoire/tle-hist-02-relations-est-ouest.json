@@ -224,6 +224,20 @@
         "3. PORTÉE ET CONSÉQUENCES HISTORIQUES : Ce discours acte la rupture officielle de la Grande Alliance et ouvre la Guerre froide. Il est immédiatement prolongé sur le plan économique par le Plan Marshall (5 juin 1947) et sur le plan militaire par l'OTAN (1949). En réaction, l'URSS formule la doctrine Jdanov (septembre 1947) et crée le Kominform, consacrant la division durable du monde en deux blocs antagonistes jusqu'en 1991."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : La Guerre froide a-t-elle concerné l'Afrique ? Le Festival mondial des arts nègres (Dakar, 1966)",
+      "enonce": "Sujet de dissertation : « La Guerre froide a-t-elle concerné l'Afrique noire ? »\nDocument : en avril 1966, Dakar accueille le premier Festival mondial des arts nègres, voulu par le président Léopold Sédar Senghor, avec des délégations venues de nombreux pays d'Afrique, d'Amérique et d'Europe.\nConsignes : présentez les enjeux de la Guerre froide, puis rédigez l'introduction et proposez un plan détaillé en deux ou trois parties, en intégrant l'exemple du Sénégal.",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : De 1947 à 1991, le monde est organisé autour de l'affrontement indirect entre deux superpuissances, les États-Unis et l'URSS. On pense d'abord à l'Europe, à l'Asie et à Cuba. Pourtant, au moment où les colonies africaines accèdent à l'indépendance, elles deviennent un terrain d'influence. Le festival de Dakar de 1966, accueilli par le président Senghor, montre que l'Afrique cherche aussi à exister par sa culture. La question est de savoir dans quelle mesure l'Afrique noire a été touchée par la Guerre froide et comment les nouveaux États ont réagi. Nous verrons d'abord que l'Afrique est devenue un enjeu entre les blocs, puis comment les jeunes États ont cherché à garder leur autonomie, avant d'examiner le cas du Sénégal.",
+        "I. UN ENJEU ENTRE LES BLOCS : les deux superpuissances cherchent des alliés, des matières premières et des positions stratégiques. Elles soutiennent des régimes, des mouvements de libération ou des interventions (Congo à partir de 1960, Angola à partir de 1975). L'aide économique et militaire devient un instrument d'influence.",
+        "II. DES ÉTATS QUI CHERCHENT L'AUTONOMIE : à Bandung en 1955 puis avec le mouvement des non-alignés, des pays d'Afrique et d'Asie refusent l'alignement automatique sur l'un des blocs ; certains choisissent un socialisme africain, d'autres des liens étroits avec l'ancienne puissance coloniale. L'Organisation de l'unité africaine, fondée en 1963, défend l'intangibilité des frontières et la coopération entre États africains.",
+        "III. LE CAS DU SÉNÉGAL : le Sénégal de Senghor garde des liens étroits avec la France et l'Occident, tout en développant un « socialisme africain » et en cherchant une voie propre. Le festival de 1966 est une affirmation culturelle : il met en avant la négritude, l'apport de l'Afrique à la civilisation universelle et la place de Dakar comme capitale culturelle. Il montre aussi que la compétition d'influence passe par la culture (soft power), que les puissances occidentales et d'autres pays cherchent à être présents.",
+        "CONCLUSION : la Guerre froide a bien concerné l'Afrique, comme enjeu et comme théâtre de rivalités ; mais les jeunes États n'ont pas été que des spectateurs : ils ont cherché des marges de manœuvre, par le non-alignement, par l'unité africaine et par l'affirmation culturelle, dont le festival de Dakar est un exemple."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

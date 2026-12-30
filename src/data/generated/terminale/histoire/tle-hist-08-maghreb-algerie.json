@@ -229,6 +229,19 @@
         "3. Projet politique et portée : Le FLN fixe un objectif clair et non négociable : l’indépendance totale, excluant l’assimilation ou la simple autonomie. Le futur État est défini comme souverain, démocratique, social et fidèle aux valeurs islamiques, tout en promettant le respect des libertés sans distinction de race ni de confession (main tendue théorique à la minorité européenne). Ce texte reste la charte de référence du FLN pendant huit ans et trouve son aboutissement juridique dans les accords d’Évian de mars 1962, même si l’exode des pieds-noirs et l’instauration d’un régime de parti unique limiteront ensuite la dimension pluraliste annoncée."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Pourquoi la guerre en Algérie et la négociation au Sénégal ?",
+      "enonce": "Données : en 1954, l'Algérie compte environ neuf millions d'habitants, dont près d'un million d'Européens ; elle est divisée en départements français. En Afrique-Occidentale française, dont le Sénégal fait partie, les Européens sont quelques dizaines de milliers pour plusieurs millions d'habitants. La guerre d'Algérie commence le 1er novembre 1954 et prend fin avec les accords d'Évian (18 mars 1962), l'indépendance étant proclamée le 5 juillet 1962. Le Sénégal accède à l'indépendance en 1960 (fête nationale le 4 avril, date des accords de transfert des compétences de la Fédération du Mali).\nConsignes :\n1. Comparez la part des Européens dans la population algérienne et en AOF.\n2. Expliquez à partir de cette comparaison pourquoi l'indépendance a été obtenue par la guerre en Algérie et par la négociation au Sénégal.\n3. Montrez que la guerre d'Algérie a pesé sur la décolonisation de l'Afrique noire.",
+      "corrige_etapes": [
+        "Étape 1 (Calcul) : en Algérie, environ un million d'Européens sur neuf millions d'habitants, soit environ $11\\text{ \\%}$ de la population. En AOF, quelques dizaines de milliers d'Européens pour plusieurs millions d'habitants : moins de $1\\text{ \\%}$. L'Algérie est une colonie de peuplement, l'AOF une colonie d'exploitation et d'administration.",
+        "Étape 2 (Explication) : en Algérie, une minorité européenne installée depuis plusieurs générations, propriétaire de terres, soutenue par l'idée que l'Algérie est française, refuse l'indépendance ; le FLN choisit la lutte armée. En AOF, les intérêts français sont surtout commerciaux et administratifs ; les dirigeants africains (Senghor, Houphouët-Boigny) obtiennent des réformes par la voie politique (loi-cadre Defferre de 1956, référendum de 1958, accords de 1960) et la France accepte de négocier.",
+        "Étape 3 (Influence) : le coût humain et politique de la guerre d'Algérie (crise de la IVe République, retour de de Gaulle en 1958) pousse la France à éviter un nouveau conflit en Afrique noire. La lutte du FLN inspire aussi les nationalistes africains. Ainsi la guerre d'Algérie a accéléré la négociation en Afrique noire.",
+        "Étape 4 (Conclusion) : il n'y a pas une décolonisation, mais des décolonisations dont la forme dépend de la structure de la colonie, de l'attitude de la métropole et des rapports de force."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -137496,6 +137496,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. PORTÉE HISTORIQUE : Malgré ses limites, ce texte fonde le droit international contemporain, légitime les luttes anticoloniales (droit des peuples à disposer d'eux-mêmes), inspire la Déclaration universelle des droits de l'homme de 1948 et permet le développement d'une action humanitaire et culturelle sans précédent (UNESCO, OMS, UNICEF)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "De la Charte de l'ONU à l'entrée du Sénégal aux Nations unies (1960)",
+        "enonce": "Document : la Charte des Nations unies (1945) consacre son chapitre XI aux « territoires non autonomes », dont les puissances administrantes s'engagent à favoriser le progrès des habitants. Le 7 mai 1946, la loi Lamine Guèye accorde la citoyenneté aux ressortissants des territoires d'outre-mer. Le Sénégal devient indépendant en 1960 et est admis à l'ONU le 28 septembre 1960.\nConsignes :\n1. Rappelez les objectifs de l'ONU créée en 1945 et ses principaux organes.\n2. Expliquez comment la Charte a favorisé le mouvement de décolonisation.\n3. Montrez ce que change l'admission du Sénégal à l'ONU pour ce pays.",
+        "corrige_etapes": [
+          "Étape 1 (L'ONU) : créée à San Francisco en juin 1945 pour maintenir la paix et la sécurité internationales, développer des relations amicales entre les nations fondées sur l'égalité des peuples et leur droit à disposer d'eux-mêmes, et favoriser la coopération économique, sociale et culturelle. Organes principaux : Assemblée générale, Conseil de sécurité (cinq membres permanents avec droit de veto), Conseil économique et social, Cour internationale de justice, Secrétariat, Conseil de tutelle.",
+          "Étape 2 (Décolonisation) : en affirmant le principe du droit des peuples à disposer d'eux-mêmes et en imposant aux puissances un devoir envers les territoires non autonomes, la Charte donne une base juridique et morale aux revendications d'indépendance ; la tribune de l'ONU permet aux pays nouvellement indépendants de se faire entendre. En 1960, la Déclaration sur l'octroi de l'indépendance aux pays et peuples coloniaux amplifie le mouvement.",
+          "Étape 3 (Le Sénégal) : l'admission à l'ONU est la reconnaissance internationale de la souveraineté du pays : il siège à l'Assemblée générale, signe des traités, participe aux débats mondiaux et accède à des programmes d'aide. Les Sénégalais, d'abord citoyens de l'Union française (loi Lamine Guèye de 1946), deviennent les citoyens d'un État indépendant, membre à égalité de la communauté internationale.",
+          "Étape 4 (Conclusion) : la Seconde Guerre mondiale produit un nouvel ordre fondé sur l'ONU ; celle-ci devient un instrument de l'émancipation des peuples colonisés, dont ceux de l'Afrique de l'Ouest."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -137948,6 +137961,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. PRÉSENTATION ET CONTEXTE : Nature : discours officiel de politique étrangère prononcé devant le Congrès des États-Unis. Auteur : Harry S. Truman, 33e président des États-Unis (en fonction depuis avril 1945). Date : 12 mars 1947. Contexte : montée de l'emprise soviétique en Europe de l'Est, retrait britannique de Grèce (en pleine guerre civile contre les partisans communistes) et pressions soviétiques sur la Turquie pour le contrôle des détroits.",
           "2. ANALYSE DU CONTENU — UNE VISION MANICHÉENNE ET LA STRATÉGIE DU CONTAINMENT : a) Opposition binaire entre « deux modes de vie » : le modèle occidental démocratique et libéral (« institutions libres », « élections libres ») face au modèle totalitaire communiste, non nommé explicitement mais clairement visé (« volonté d'une minorité », « terreur et oppression ») ; b) Rupture définitive avec l'isolationnisme américain : les États-Unis s'érigent en gendarmes du « monde libre » et adoptent la doctrine de l'endiguement (containment) pour bloquer toute avancée communiste par une aide financière et militaire (400 millions de dollars votés pour la Grèce et la Turquie).",
           "3. PORTÉE ET CONSÉQUENCES HISTORIQUES : Ce discours acte la rupture officielle de la Grande Alliance et ouvre la Guerre froide. Il est immédiatement prolongé sur le plan économique par le Plan Marshall (5 juin 1947) et sur le plan militaire par l'OTAN (1949). En réaction, l'URSS formule la doctrine Jdanov (septembre 1947) et crée le Kominform, consacrant la division durable du monde en deux blocs antagonistes jusqu'en 1991."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation : La Guerre froide a-t-elle concerné l'Afrique ? Le Festival mondial des arts nègres (Dakar, 1966)",
+        "enonce": "Sujet de dissertation : « La Guerre froide a-t-elle concerné l'Afrique noire ? »\nDocument : en avril 1966, Dakar accueille le premier Festival mondial des arts nègres, voulu par le président Léopold Sédar Senghor, avec des délégations venues de nombreux pays d'Afrique, d'Amérique et d'Europe.\nConsignes : présentez les enjeux de la Guerre froide, puis rédigez l'introduction et proposez un plan détaillé en deux ou trois parties, en intégrant l'exemple du Sénégal.",
+        "corrige_etapes": [
+          "INTRODUCTION RÉDIGÉE : De 1947 à 1991, le monde est organisé autour de l'affrontement indirect entre deux superpuissances, les États-Unis et l'URSS. On pense d'abord à l'Europe, à l'Asie et à Cuba. Pourtant, au moment où les colonies africaines accèdent à l'indépendance, elles deviennent un terrain d'influence. Le festival de Dakar de 1966, accueilli par le président Senghor, montre que l'Afrique cherche aussi à exister par sa culture. La question est de savoir dans quelle mesure l'Afrique noire a été touchée par la Guerre froide et comment les nouveaux États ont réagi. Nous verrons d'abord que l'Afrique est devenue un enjeu entre les blocs, puis comment les jeunes États ont cherché à garder leur autonomie, avant d'examiner le cas du Sénégal.",
+          "I. UN ENJEU ENTRE LES BLOCS : les deux superpuissances cherchent des alliés, des matières premières et des positions stratégiques. Elles soutiennent des régimes, des mouvements de libération ou des interventions (Congo à partir de 1960, Angola à partir de 1975). L'aide économique et militaire devient un instrument d'influence.",
+          "II. DES ÉTATS QUI CHERCHENT L'AUTONOMIE : à Bandung en 1955 puis avec le mouvement des non-alignés, des pays d'Afrique et d'Asie refusent l'alignement automatique sur l'un des blocs ; certains choisissent un socialisme africain, d'autres des liens étroits avec l'ancienne puissance coloniale. L'Organisation de l'unité africaine, fondée en 1963, défend l'intangibilité des frontières et la coopération entre États africains.",
+          "III. LE CAS DU SÉNÉGAL : le Sénégal de Senghor garde des liens étroits avec la France et l'Occident, tout en développant un « socialisme africain » et en cherchant une voie propre. Le festival de 1966 est une affirmation culturelle : il met en avant la négritude, l'apport de l'Afrique à la civilisation universelle et la place de Dakar comme capitale culturelle. Il montre aussi que la compétition d'influence passe par la culture (soft power), que les puissances occidentales et d'autres pays cherchent à être présents.",
+          "CONCLUSION : la Guerre froide a bien concerné l'Afrique, comme enjeu et comme théâtre de rivalités ; mais les jeunes États n'ont pas été que des spectateurs : ils ont cherché des marges de manœuvre, par le non-alignement, par l'unité africaine et par l'affirmation culturelle, dont le festival de Dakar est un exemple."
         ],
         "necessite_schema": false
       }
@@ -138408,6 +138435,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. PRÉSENTATION ET CONTEXTE : Nature : déclarations politiques officielles. Auteur : Deng Xiaoping (1904-1997), dirigeant de fait de la République populaire de Chine depuis décembre 1978. Date : 1984, alors que les premières réformes agricoles et les quatre premières ZES (créées en 1980) donnent des résultats spectaculaires et que Pékin ouvre 14 villes portuaires supplémentaires aux investissements étrangers.",
           "2. ANALYSE DES AXES ET JUSTIFICATIONS : a) Critique implicite de l'autarcie maoïste (« le développement en vase clos ne peut réussir ») après l'échec du Grand Bond en avant et de la Révolution culturelle ; b) Double levier économique : dynamisation interne (décollectivisation, autonomie des entreprises) et ouverture extérieure via les ZES pour capter capitaux, technologies et savoir-faire ; c) Justification idéologique pragmatique : « la pauvreté n'est pas le socialisme », tout en rassurant les conservateurs du PCC (« le Parti dirige l'État »).",
           "3. RÉSULTATS, LIMITES ET PORTÉE : Résultats remarquables : taux de croissance avoisinant 10 % par an, essor agricole et industriel spectaculaire, réduction massive de la pauvreté. Limites : creusement des écarts entre littoral (ZES) et campagnes intérieures, inflation et corruption, et surtout contradiction croissante entre liberté économique et dictature politique, qui éclate dramatiquement lors de la répression de la place Tiananmen en juin 1989."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La Chine, le Sénégal et la question de Taïwan",
+        "enonce": "Document : en octobre 1971, la résolution 2758 de l'Assemblée générale des Nations unies attribue le siège de la Chine à la République populaire de Chine (RPC) et en exclut la République de Chine installée à Taïwan. De nombreux pays africains ont voté en faveur de ce changement. Le Sénégal et la RPC ont noué des relations diplomatiques au début des années 1970 ; par la suite, le Sénégal a reconnu Taïwan de 1996 à 2005, puis est revenu à la reconnaissance de la RPC.\nConsignes :\n1. Rappelez comment la RPC est née en 1949 et ce qui oppose la RPC à Taïwan.\n2. Expliquez pourquoi l'admission de la RPC à l'ONU en 1971 est un tournant.\n3. Pourquoi les pays africains sont-ils courtisés par Pékin et par Taipei ? Analysez le cas du Sénégal.",
+        "corrige_etapes": [
+          "Étape 1 (1949) : après la guerre civile entre communistes et nationalistes, Mao Zedong proclame la République populaire de Chine le 1er octobre 1949 ; les nationalistes de Tchang Kaï-chek se replient à Taïwan, où ils maintiennent la République de Chine. Chacun prétend représenter toute la Chine.",
+          "Étape 2 (1971) : l'attribution du siège de la Chine à la RPC lui donne une place de membre permanent du Conseil de sécurité, avec droit de veto, et consacre sa reconnaissance par la communauté internationale. Elle marque aussi un rééquilibrage de la Guerre froide, que prolonge le rapprochement sino-américain de 1972.",
+          "Étape 3 (L'Afrique et le Sénégal) : les voix des pays africains comptent dans les votes à l'ONU ; les deux Chines cherchent donc des soutiens par l'aide, les prêts et la coopération. Le Sénégal change de reconnaissance selon ses intérêts (aide, investissements, relations commerciales) ; ces basculements montrent un petit État qui négocie avec des partenaires plus puissants. Aujourd'hui, la Chine est un partenaire majeur du Sénégal.",
+          "Étape 4 (Conclusion) : la Chine de 1949 à 1990 passe de l'isolement à la reconnaissance mondiale ; l'Afrique, dont le Sénégal, a joué un rôle dans ce processus et en tire des relations nouvelles."
         ],
         "necessite_schema": false
       }
@@ -139779,6 +139819,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. PORTÉE ET SUITES HISTORIQUES : Malgré cette ouverture diplomatique et la tentative de compromis des accords Hô-Sainteny (6 mars 1946), le refus de la France de renoncer à sa souveraineté sur l'Indochine (proclamation de la République de Cochinchine, échec de Fontainebleau, bombardement de Haïphong en novembre 1946) précipite la guerre d'Indochine (1946-1954), qui s'achève par la défaite française à Diên Biên Phu (7 mai 1954) et les accords de Genève."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les tirailleurs sénégalais en Indochine et l'écho de Diên Biên Phu",
+        "enonce": "Document : lors de la guerre d'Indochine (1946-1954), le corps expéditionnaire français comprend, outre des soldats métropolitains et de la Légion étrangère, des soldats d'Afrique du Nord et d'Afrique noire, parmi lesquels des tirailleurs dits « sénégalais » recrutés dans toute l'Afrique-Occidentale française. Le 7 mai 1954, la défaite française de Diên Biên Phu face au Viêt-minh précipite la fin de la guerre.\nConsignes :\n1. Rappelez les causes de la guerre d'Indochine et l'issue de la guerre (accords de Genève, 1954).\n2. Expliquez le rôle des troupes coloniales dans l'armée française.\n3. En quoi la défaite de Diên Biên Phu a-t-elle pu encourager les mouvements d'indépendance en Afrique ?",
+        "corrige_etapes": [
+          "Étape 1 (Indochine) : après la proclamation de l'indépendance du Viêt Nam par Hô Chi Minh en 1945, la France cherche à rétablir sa souveraineté ; la guerre éclate en 1946 entre le corps expéditionnaire et le Viêt-minh. Les accords de Genève (juillet 1954) mettent fin à la guerre, consacrent le retrait de la France et partagent provisoirement le Viêt Nam au 17e parallèle.",
+          "Étape 2 (Troupes coloniales) : la France recrute dans ses colonies des soldats, souvent engagés ou recrutés de force, qui combattent sur de nombreux fronts (guerres mondiales, Indochine, Algérie). Les « tirailleurs sénégalais » désignent en réalité des soldats venus de toute l'Afrique noire française. Ils posent la question de la reconnaissance due à ceux qui ont combattu et du traitement des anciens combattants.",
+          "Étape 3 (Écho de Diên Biên Phu) : la défaite d'une armée européenne face à un peuple colonisé montre que la domination coloniale n'est pas invincible. Elle nourrit la confiance des nationalistes d'Afrique et d'Asie et accélère le débat en France sur le maintien de l'empire. En Afrique noire, le mouvement vers l'autonomie (loi-cadre de 1956) prend le relais d'une période de contestation croissante.",
+          "Étape 4 (Conclusion) : l'Indochine est liée à l'Afrique par les hommes qui y ont combattu et par l'effet moral de sa libération ; la décolonisation est un mouvement mondial dont les épisodes se répondent."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -140232,6 +140285,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Présentation et contexte : Extrait officiel de la résolution 242 adoptée à l’unanimité par le Conseil de sécurité de l’ONU le 22 novembre 1967, cinq mois après la guerre des Six Jours (5-10 juin 1967). Israël occupe alors le Sinaï, Gaza, la Cisjordanie, Jérusalem-Est et le Golan. L’ONU, paralysée pendant le conflit, tente de fixer un cadre juridique de règlement négocié en pleine Guerre froide.",
           "2. Analyse des deux principes (« terre contre paix ») : Premier principe : le rejet de l’annexion par la force et l’exigence du retrait de Tsahal des territoires conquis en juin 1967. Relever l’ambiguïté célèbre entre le texte français (« des territoires occupés ») et le texte anglais (« from territories occupied », sans article défini), source d’interprétations divergentes sur l’étendue du retrait. Deuxième principe : la reconnaissance réciproque de la souveraineté et du droit de chaque État — donc implicitement d’Israël — à vivre dans des frontières sûres et reconnues, mettant fin à l’état de guerre arabe.",
           "3. Limites et postérité : Limite majeure : le texte ne mentionne jamais le peuple palestinien comme nation disposant d’un droit à un État, évoquant ailleurs un simple « problème des réfugiés » ; il reste donc dans une logique purement interétatique. De plus, sans mécanisme coercitif, il n’empêche ni la guerre du Kippour (1973) ni la colonisation des territoires occupés. Postérité : malgré ses limites, la résolution 242 devient la référence juridique de Camp David (1978), de la conférence de Madrid (1991) et des accords d’Oslo (1993)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le Sénégal et la question palestinienne",
+        "enonce": "Document : en 1975, l'Assemblée générale des Nations unies crée le Comité pour l'exercice des droits inaliénables du peuple palestinien, dont la présidence est assurée par le Sénégal depuis cette date. Dakar a aussi accueilli deux sommets de l'Organisation de la coopération islamique (anciennement Organisation de la conférence islamique), en 1991 et en 2008.\n1) Rappelez l'origine de la question palestinienne : plan de partage de 1947, création d'Israël en 1948, guerre de 1967.\n2) Que montre la présidence du Comité par le Sénégal sur sa place dans la diplomatie internationale ?\n3) Expliquez pourquoi un pays d'Afrique de l'Ouest se sent concerné par ce conflit lointain.",
+        "corrige_etapes": [
+          "1) En 1947, l'ONU propose de partager la Palestine en un État juif et un État arabe (résolution 181) ; le plan est accepté par les institutions juives et refusé par les États arabes. Israël proclame son indépendance en mai 1948, ce qui déclenche la première guerre israélo-arabe et l'exode de centaines de milliers de Palestiniens. En 1967, la guerre des Six Jours place la Cisjordanie, Gaza, Jérusalem-Est, le Sinaï et le Golan sous contrôle israélien.",
+          "2) La présidence du Comité par le Sénégal montre qu'un pays moyen peut jouer un rôle d'intermédiaire et de défenseur d'un principe : celui du droit des peuples à disposer d'eux-mêmes. Elle contribue à sa visibilité diplomatique, à sa crédibilité dans le Sud et au sein du monde musulman.",
+          "3) Raisons : solidarité du Sud avec un peuple privé de souveraineté, expérience historique de la colonisation, appartenance à l'Organisation de la coopération islamique (le Sénégal est un pays à large majorité musulmane), attachement au droit international et aux résolutions de l'ONU. Le Sénégal entretient en même temps des relations avec Israël ; sa position cherche à concilier solidarité et dialogue.",
+          "4) Conclusion : la question palestinienne illustre un conflit d'abord régional devenu mondial ; le Sénégal y intervient surtout par la diplomatie multilatérale."
         ],
         "necessite_schema": false
       }
@@ -140691,6 +140757,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Présentation et contexte : Extrait de la Proclamation du Front de libération nationale (FLN), tract fondateur diffusé le 1er novembre 1954 (jour de la Toussaint rouge), simultanément aux premiers attentats armés. Rédigé par les chefs du CRUA/FLN (Boudiaf, Ben M’hidi, Didouche Mourad...), il s’adresse au peuple algérien dans le contexte de l’après-Diên Biên Phu (mai 1954) et de la radicalisation anticoloniale.",
           "2. L’impasse nationaliste et la solidarité maghrébine : L’« impasse » renvoie à la fois au refus français d’appliquer sincèrement les réformes (statut truqué de 1947, traumatisme de Sétif en 1945) et à la crise interne du MTLD divisé entre partisans de Messali Hadj et « centralistes ». L’évocation des « frères marocains et tunisiens » inscrit le combat dans une dynamique maghrébine commune, alors que la Tunisie et le Maroc sont déjà en lutte avancée pour la fin du protectorat.",
           "3. Projet politique et portée : Le FLN fixe un objectif clair et non négociable : l’indépendance totale, excluant l’assimilation ou la simple autonomie. Le futur État est défini comme souverain, démocratique, social et fidèle aux valeurs islamiques, tout en promettant le respect des libertés sans distinction de race ni de confession (main tendue théorique à la minorité européenne). Ce texte reste la charte de référence du FLN pendant huit ans et trouve son aboutissement juridique dans les accords d’Évian de mars 1962, même si l’exode des pieds-noirs et l’instauration d’un régime de parti unique limiteront ensuite la dimension pluraliste annoncée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Pourquoi la guerre en Algérie et la négociation au Sénégal ?",
+        "enonce": "Données : en 1954, l'Algérie compte environ neuf millions d'habitants, dont près d'un million d'Européens ; elle est divisée en départements français. En Afrique-Occidentale française, dont le Sénégal fait partie, les Européens sont quelques dizaines de milliers pour plusieurs millions d'habitants. La guerre d'Algérie commence le 1er novembre 1954 et prend fin avec les accords d'Évian (18 mars 1962), l'indépendance étant proclamée le 5 juillet 1962. Le Sénégal accède à l'indépendance en 1960 (fête nationale le 4 avril, date des accords de transfert des compétences de la Fédération du Mali).\nConsignes :\n1. Comparez la part des Européens dans la population algérienne et en AOF.\n2. Expliquez à partir de cette comparaison pourquoi l'indépendance a été obtenue par la guerre en Algérie et par la négociation au Sénégal.\n3. Montrez que la guerre d'Algérie a pesé sur la décolonisation de l'Afrique noire.",
+        "corrige_etapes": [
+          "Étape 1 (Calcul) : en Algérie, environ un million d'Européens sur neuf millions d'habitants, soit environ $11\\text{ \\%}$ de la population. En AOF, quelques dizaines de milliers d'Européens pour plusieurs millions d'habitants : moins de $1\\text{ \\%}$. L'Algérie est une colonie de peuplement, l'AOF une colonie d'exploitation et d'administration.",
+          "Étape 2 (Explication) : en Algérie, une minorité européenne installée depuis plusieurs générations, propriétaire de terres, soutenue par l'idée que l'Algérie est française, refuse l'indépendance ; le FLN choisit la lutte armée. En AOF, les intérêts français sont surtout commerciaux et administratifs ; les dirigeants africains (Senghor, Houphouët-Boigny) obtiennent des réformes par la voie politique (loi-cadre Defferre de 1956, référendum de 1958, accords de 1960) et la France accepte de négocier.",
+          "Étape 3 (Influence) : le coût humain et politique de la guerre d'Algérie (crise de la IVe République, retour de de Gaulle en 1958) pousse la France à éviter un nouveau conflit en Afrique noire. La lutte du FLN inspire aussi les nationalistes africains. Ainsi la guerre d'Algérie a accéléré la négociation en Afrique noire.",
+          "Étape 4 (Conclusion) : il n'y a pas une décolonisation, mais des décolonisations dont la forme dépend de la structure de la colonie, de l'attitude de la métropole et des rapports de force."
         ],
         "necessite_schema": false
       }
@@ -143891,6 +143970,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : Le Sermon d’Adieu constitue la charte éthique finale de l’islam naissant. Ouverture sur la transmission de ce message après la mort du Prophète en juin 632."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Hégire, Tabaski et Magal : calendrier et mémoire au Sénégal",
+        "enonce": "Au Sénégal, la Korité marque la fin du Ramadan, la Tabaski (Aïd el-Kébir) commémore le sacrifice d'Abraham, la Tamkharit correspond au jour d'Achoura, le Gamou fête la naissance du Prophète et le Magal de Touba, le 18 du mois de Safar, commémore le départ en exil de Cheikh Ahmadou Bamba en 1895. Le calendrier musulman commence avec l'Hégire.\n1) Expliquez ce qu'est l'Hégire (622) et pourquoi elle ouvre le calendrier musulman.\n2) Pourquoi les fêtes musulmanes se décalent-elles chaque année dans le calendrier solaire ?\n3) Distinguez, parmi les fêtes citées, celles qui relèvent de la tradition commune à tous les musulmans et celles qui relèvent de l'histoire locale du Sénégal.",
+        "corrige_etapes": [
+          "1) L'Hégire est l'émigration du prophète Muhammad de La Mecque vers Yathrib, appelée ensuite Médine, en 622. Elle marque la naissance de la première communauté musulmane organisée, avec une constitution et une organisation politique. Le calife Omar en fait le point de départ de l'ère musulmane.",
+          "2) Le calendrier musulman est lunaire : l'année compte douze mois lunaires, soit environ $354$ jours, contre $365$ jours pour l'année solaire. Chaque année, une fête avance donc d'environ $11$ jours par rapport au calendrier grégorien et parcourt toutes les saisons en un peu plus de trente ans.",
+          "3) Fêtes communes à tous les musulmans : Korité (fin du Ramadan), Tabaski (Aïd el-Kébir, rappel du sacrifice d'Abraham), Achoura (Tamkharit), Mawlid (Gamou). Fête propre à l'histoire du Sénégal : le Magal de Touba, qui commémore l'exil de Cheikh Ahmadou Bamba, fondateur de la confrérie mouride ; il montre comment une société africaine a intégré un événement local à son calendrier religieux.",
+          "4) Conclusion : l'islam s'inscrit dans le temps par le calendrier de l'Hégire ; dans chaque société, il se combine avec des mémoires locales, comme ici celle de Touba."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -144353,6 +144445,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "II. La méthode rigoureuse de la commission d’Othmân : rappeler la continuité avec la première collecte d’Abou Bakr (les feuillets conservés chez Hafsa, fille d’Omar) ; rôle central de Zayd ibn Thabit (ancien scribe du Prophète) associé à des lettrés de Quraïch pour fixer le texte dans le dialecte de la révélation (Mushaf d’Othmân).",
           "III. Portée historique et religieuse : en diffusant des exemplaires officiels dans les provinces, Othmân assure l’unité scripturaire durable de l’islam (le texte coranique reste identique pour les sunnites comme pour les chiites) et favorise la naissance d’une véritable civilisation du livre, de la calligraphie et de l’exégèse.",
           "Conclusion : Ce témoignage illustre la conscience aiguë qu’avaient les premiers califes du lien entre unité du texte sacré et unité de la Oumma. Ouverture sur le développement ultérieur des sciences religieuses et de la critique des Hadiths."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le Coran, l'école coranique et le wolofal",
+        "enonce": "Dans de nombreux villages et quartiers du Sénégal, les enfants apprennent le Coran dans un daara (école coranique) auprès d'un maître. Le wolofal est l'écriture de la langue wolof en caractères arabes, utilisée notamment par les disciples de Cheikh Ahmadou Bamba pour des poèmes religieux (khassaïdes).\n1) Rappelez ce qu'est le Coran, comment il a été révélé et comment il a été rassemblé.\n2) Quels sont les cinq piliers de l'islam ?\n3) Montrez à partir du daara et du wolofal comment le Coran a influencé la transmission du savoir et l'écriture en Afrique de l'Ouest.",
+        "corrige_etapes": [
+          "1) Le Coran est, pour les musulmans, la parole de Dieu révélée au prophète Muhammad entre 610 et 632 par l'intermédiaire de l'ange Jibril (Gabriel). Les versets, mémorisés et notés sur divers supports, sont rassemblés en un texte unique sous le calife Othman (vers 650). Il comprend 114 sourates.",
+          "2) Les cinq piliers : la profession de foi (chahada), la prière rituelle (salat), l'aumône légale (zakat), le jeûne du Ramadan (sawm) et le pèlerinage à La Mecque (hajj) pour qui en a les moyens.",
+          "3) Le daara assure l'apprentissage par cœur et la lecture du Coran, puis d'autres savoirs religieux ; il a longtemps été le principal lieu d'enseignement dans la région. L'écriture arabe, apprise pour lire le Coran, a été adaptée aux langues locales : le wolofal permet de noter le wolof et de composer des textes en langue africaine. Le Coran a ainsi favorisé l'alphabétisation et la production d'une littérature écrite locale.",
+          "4) Conclusion : texte fondateur de l'islam, le Coran est aussi un vecteur de transmission du savoir et de création littéraire dans les sociétés africaines qui l'ont adopté."
         ],
         "necessite_schema": false
       }
@@ -144819,6 +144924,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Conclusion : Le pacte de Jérusalem est le modèle fondateur du statut de dhimmi dans le Dar al-Islam médiéval. Ouverture sur la coexistence fructueuse des savants musulmans, chrétiens et juifs à Bagdad et à Cordoue."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L'islam arrive en Afrique de l'Ouest : le Tekrour et les routes du Sahara",
+        "enonce": "Document : au Xe et XIe siècle, des commerçants et des lettrés musulmans diffusent l'islam le long des routes transsahariennes (sel, or, esclaves, étoffes). Le Tekrour, royaume de la vallée du fleuve Sénégal, est l'un des premiers États de la région dont le souverain, War Jabi, se convertit vers le milieu du XIe siècle. Les Almoravides, mouvement berbère parti du Sahara, étendent alors leur influence vers le sud et le nord.\nConsignes :\n1. Rappelez les grandes étapes de l'expansion du monde musulman jusqu'à l'époque abbasside.\n2. Expliquez comment l'islam s'est propagé en Afrique de l'Ouest.\n3. Quelles conséquences la conversion a-t-elle eues sur l'organisation politique et sociale du Tekrour ?",
+        "corrige_etapes": [
+          "Étape 1 (Expansion) : après la mort du Prophète (632), les quatre premiers califes conquièrent la Syrie, l'Égypte, la Perse ; les Omeyyades (Damas, 661-750) étendent l'empire jusqu'en Espagne et en Asie centrale ; les Abbassides (Bagdad, 750-1258) en font un grand centre commercial et intellectuel. Une grande partie du monde connu est reliée par une langue de culture, l'arabe, et par un réseau d'échanges.",
+          "Étape 2 (Afrique de l'Ouest) : l'islam s'y diffuse d'abord par le commerce, avec les marchands berbères et arabes, et par les lettrés ; il s'installe dans les cours royales et les villes. La conversion des souverains offre un cadre de relations avec les partenaires du Nord, mais l'islam progresse lentement dans les campagnes, où les croyances traditionnelles subsistent longtemps.",
+          "Étape 3 (Conséquences) : au Tekrour, la conversion du roi lui donne des alliés (dont les Almoravides), des lettrés pour l'administration et l'écriture, et un prestige nouveau ; elle favorise le commerce et l'urbanisation. Elle introduit aussi des règles de droit musulman, un enseignement coranique et des échanges de savants. Elle coexiste cependant avec les structures sociales locales (castes, chefferies).",
+          "Étape 4 (Conclusion) : l'islam est arrivé en Afrique de l'Ouest par des voies pacifiques et marchandes, plus que par la conquête, et s'est enraciné au fil des siècles ; le Sénégal en garde les marques dans sa culture et ses institutions."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -145280,6 +145398,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "II. Une méthode critique rigoureuse contre les erreurs historiques : analyser les trois causes d’erreur pointées par le texte (partialité idéologique/« esprit de parti », crédulité envers les sources sans vérification, méconnaissance de la vraisemblance sociologique), qui annoncent la critique historique moderne.",
           "III. Portée et rayonnement de l’œuvre : montrer qu’Ibn Khaldoun s’inscrit dans la grande tradition rationnelle de la civilisation musulmane (aux côtés d’Ibn al-Haytham et d’Averroès) et est reconnu aujourd’hui comme le précurseur mondial de la sociologie et de l’histoire économique et sociale.",
           "Conclusion : Ce texte prouve que même après la chute de Bagdad (1258), la pensée musulmane a continué de produire des œuvres révolutionnaires. Ouverture sur l’actualité de la méthode critique d’Ibn Khaldoun face à la désinformation contemporaine."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Savoirs, calligraphie et mosquées : l'héritage culturel musulman vu depuis le Sénégal",
+        "enonce": "Document : la Grande Mosquée de Touba, achevée dans les années 1960, est l'un des plus grands lieux de culte du pays ; la Grande Mosquée de Dakar a été inaugurée en 1964. Les khassaïdes de Cheikh Ahmadou Bamba sont des poèmes religieux copiés et récités par ses disciples.\nConsignes :\n1. Citez trois savants de la civilisation musulmane classique et leur apport (mathématiques, médecine, philosophie).\n2. Quelles sont les caractéristiques de l'art musulman (calligraphie, architecture) ?\n3. Montrez, à partir des exemples sénégalais, comment cet héritage a été repris et adapté en Afrique de l'Ouest.",
+        "corrige_etapes": [
+          "Étape 1 (Savants) : al-Khawarizmi (IXe siècle), qui expose les bases de l'algèbre ; Ibn Sina, dit Avicenne (XIe siècle), auteur du Canon de la médecine ; Ibn Rushd, dit Averroès (XIIe siècle), commentateur d'Aristote. Leurs œuvres, traduites en latin, ont nourri la science et la philosophie européennes.",
+          "Étape 2 (Art musulman) : art sans représentation des êtres vivants dans le domaine religieux, développé autour de la calligraphie du texte coranique, des motifs géométriques et végétaux (arabesques), des coupoles, des minarets et des cours à arcades. La mosquée est un lieu de prière et un lieu d'enseignement.",
+          "Étape 3 (Le Sénégal) : la Grande Mosquée de Touba et la Grande Mosquée de Dakar reprennent des éléments de l'architecture musulmane (minarets, coupoles) en les adaptant aux matériaux et aux goûts du XXe siècle. Les khassaïdes montrent la place de la poésie et de la calligraphie dans la culture religieuse ; la copie de manuscrits arabes et le wolofal témoignent d'une tradition écrite africaine liée à l'islam.",
+          "Étape 4 (Conclusion) : l'héritage culturel musulman n'est pas un bloc venu d'ailleurs : il a été adopté, transformé et enrichi par les sociétés africaines qui l'ont fait leur."
         ],
         "necessite_schema": false
       }

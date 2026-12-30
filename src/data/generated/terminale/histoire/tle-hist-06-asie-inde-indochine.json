@@ -228,6 +228,19 @@
         "3. PORTÉE ET SUITES HISTORIQUES : Malgré cette ouverture diplomatique et la tentative de compromis des accords Hô-Sainteny (6 mars 1946), le refus de la France de renoncer à sa souveraineté sur l'Indochine (proclamation de la République de Cochinchine, échec de Fontainebleau, bombardement de Haïphong en novembre 1946) précipite la guerre d'Indochine (1946-1954), qui s'achève par la défaite française à Diên Biên Phu (7 mai 1954) et les accords de Genève."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les tirailleurs sénégalais en Indochine et l'écho de Diên Biên Phu",
+      "enonce": "Document : lors de la guerre d'Indochine (1946-1954), le corps expéditionnaire français comprend, outre des soldats métropolitains et de la Légion étrangère, des soldats d'Afrique du Nord et d'Afrique noire, parmi lesquels des tirailleurs dits « sénégalais » recrutés dans toute l'Afrique-Occidentale française. Le 7 mai 1954, la défaite française de Diên Biên Phu face au Viêt-minh précipite la fin de la guerre.\nConsignes :\n1. Rappelez les causes de la guerre d'Indochine et l'issue de la guerre (accords de Genève, 1954).\n2. Expliquez le rôle des troupes coloniales dans l'armée française.\n3. En quoi la défaite de Diên Biên Phu a-t-elle pu encourager les mouvements d'indépendance en Afrique ?",
+      "corrige_etapes": [
+        "Étape 1 (Indochine) : après la proclamation de l'indépendance du Viêt Nam par Hô Chi Minh en 1945, la France cherche à rétablir sa souveraineté ; la guerre éclate en 1946 entre le corps expéditionnaire et le Viêt-minh. Les accords de Genève (juillet 1954) mettent fin à la guerre, consacrent le retrait de la France et partagent provisoirement le Viêt Nam au 17e parallèle.",
+        "Étape 2 (Troupes coloniales) : la France recrute dans ses colonies des soldats, souvent engagés ou recrutés de force, qui combattent sur de nombreux fronts (guerres mondiales, Indochine, Algérie). Les « tirailleurs sénégalais » désignent en réalité des soldats venus de toute l'Afrique noire française. Ils posent la question de la reconnaissance due à ceux qui ont combattu et du traitement des anciens combattants.",
+        "Étape 3 (Écho de Diên Biên Phu) : la défaite d'une armée européenne face à un peuple colonisé montre que la domination coloniale n'est pas invincible. Elle nourrit la confiance des nationalistes d'Afrique et d'Asie et accélère le débat en France sur le maintien de l'empire. En Afrique noire, le mouvement vers l'autonomie (loi-cadre de 1956) prend le relais d'une période de contestation croissante.",
+        "Étape 4 (Conclusion) : l'Indochine est liée à l'Afrique par les hommes qui y ont combattu et par l'effet moral de sa libération ; la décolonisation est un mouvement mondial dont les épisodes se répondent."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

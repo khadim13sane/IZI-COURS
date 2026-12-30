@@ -230,6 +230,19 @@
         "Conclusion : Ce texte prouve que même après la chute de Bagdad (1258), la pensée musulmane a continué de produire des œuvres révolutionnaires. Ouverture sur l’actualité de la méthode critique d’Ibn Khaldoun face à la désinformation contemporaine."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Savoirs, calligraphie et mosquées : l'héritage culturel musulman vu depuis le Sénégal",
+      "enonce": "Document : la Grande Mosquée de Touba, achevée dans les années 1960, est l'un des plus grands lieux de culte du pays ; la Grande Mosquée de Dakar a été inaugurée en 1964. Les khassaïdes de Cheikh Ahmadou Bamba sont des poèmes religieux copiés et récités par ses disciples.\nConsignes :\n1. Citez trois savants de la civilisation musulmane classique et leur apport (mathématiques, médecine, philosophie).\n2. Quelles sont les caractéristiques de l'art musulman (calligraphie, architecture) ?\n3. Montrez, à partir des exemples sénégalais, comment cet héritage a été repris et adapté en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "Étape 1 (Savants) : al-Khawarizmi (IXe siècle), qui expose les bases de l'algèbre ; Ibn Sina, dit Avicenne (XIe siècle), auteur du Canon de la médecine ; Ibn Rushd, dit Averroès (XIIe siècle), commentateur d'Aristote. Leurs œuvres, traduites en latin, ont nourri la science et la philosophie européennes.",
+        "Étape 2 (Art musulman) : art sans représentation des êtres vivants dans le domaine religieux, développé autour de la calligraphie du texte coranique, des motifs géométriques et végétaux (arabesques), des coupoles, des minarets et des cours à arcades. La mosquée est un lieu de prière et un lieu d'enseignement.",
+        "Étape 3 (Le Sénégal) : la Grande Mosquée de Touba et la Grande Mosquée de Dakar reprennent des éléments de l'architecture musulmane (minarets, coupoles) en les adaptant aux matériaux et aux goûts du XXe siècle. Les khassaïdes montrent la place de la poésie et de la calligraphie dans la culture religieuse ; la copie de manuscrits arabes et le wolofal témoignent d'une tradition écrite africaine liée à l'islam.",
+        "Étape 4 (Conclusion) : l'héritage culturel musulman n'est pas un bloc venu d'ailleurs : il a été adopté, transformé et enrichi par les sociétés africaines qui l'ont fait leur."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

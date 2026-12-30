@@ -230,6 +230,19 @@
         "Conclusion : Ce témoignage illustre la conscience aiguë qu’avaient les premiers califes du lien entre unité du texte sacré et unité de la Oumma. Ouverture sur le développement ultérieur des sciences religieuses et de la critique des Hadiths."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le Coran, l'école coranique et le wolofal",
+      "enonce": "Dans de nombreux villages et quartiers du Sénégal, les enfants apprennent le Coran dans un daara (école coranique) auprès d'un maître. Le wolofal est l'écriture de la langue wolof en caractères arabes, utilisée notamment par les disciples de Cheikh Ahmadou Bamba pour des poèmes religieux (khassaïdes).\n1) Rappelez ce qu'est le Coran, comment il a été révélé et comment il a été rassemblé.\n2) Quels sont les cinq piliers de l'islam ?\n3) Montrez à partir du daara et du wolofal comment le Coran a influencé la transmission du savoir et l'écriture en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "1) Le Coran est, pour les musulmans, la parole de Dieu révélée au prophète Muhammad entre 610 et 632 par l'intermédiaire de l'ange Jibril (Gabriel). Les versets, mémorisés et notés sur divers supports, sont rassemblés en un texte unique sous le calife Othman (vers 650). Il comprend 114 sourates.",
+        "2) Les cinq piliers : la profession de foi (chahada), la prière rituelle (salat), l'aumône légale (zakat), le jeûne du Ramadan (sawm) et le pèlerinage à La Mecque (hajj) pour qui en a les moyens.",
+        "3) Le daara assure l'apprentissage par cœur et la lecture du Coran, puis d'autres savoirs religieux ; il a longtemps été le principal lieu d'enseignement dans la région. L'écriture arabe, apprise pour lire le Coran, a été adaptée aux langues locales : le wolofal permet de noter le wolof et de composer des textes en langue africaine. Le Coran a ainsi favorisé l'alphabétisation et la production d'une littérature écrite locale.",
+        "4) Conclusion : texte fondateur de l'islam, le Coran est aussi un vecteur de transmission du savoir et de création littéraire dans les sociétés africaines qui l'ont adopté."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

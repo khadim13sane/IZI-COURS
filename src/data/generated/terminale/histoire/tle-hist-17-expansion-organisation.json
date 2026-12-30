@@ -230,6 +230,19 @@
         "Conclusion : Le pacte de Jérusalem est le modèle fondateur du statut de dhimmi dans le Dar al-Islam médiéval. Ouverture sur la coexistence fructueuse des savants musulmans, chrétiens et juifs à Bagdad et à Cordoue."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L'islam arrive en Afrique de l'Ouest : le Tekrour et les routes du Sahara",
+      "enonce": "Document : au Xe et XIe siècle, des commerçants et des lettrés musulmans diffusent l'islam le long des routes transsahariennes (sel, or, esclaves, étoffes). Le Tekrour, royaume de la vallée du fleuve Sénégal, est l'un des premiers États de la région dont le souverain, War Jabi, se convertit vers le milieu du XIe siècle. Les Almoravides, mouvement berbère parti du Sahara, étendent alors leur influence vers le sud et le nord.\nConsignes :\n1. Rappelez les grandes étapes de l'expansion du monde musulman jusqu'à l'époque abbasside.\n2. Expliquez comment l'islam s'est propagé en Afrique de l'Ouest.\n3. Quelles conséquences la conversion a-t-elle eues sur l'organisation politique et sociale du Tekrour ?",
+      "corrige_etapes": [
+        "Étape 1 (Expansion) : après la mort du Prophète (632), les quatre premiers califes conquièrent la Syrie, l'Égypte, la Perse ; les Omeyyades (Damas, 661-750) étendent l'empire jusqu'en Espagne et en Asie centrale ; les Abbassides (Bagdad, 750-1258) en font un grand centre commercial et intellectuel. Une grande partie du monde connu est reliée par une langue de culture, l'arabe, et par un réseau d'échanges.",
+        "Étape 2 (Afrique de l'Ouest) : l'islam s'y diffuse d'abord par le commerce, avec les marchands berbères et arabes, et par les lettrés ; il s'installe dans les cours royales et les villes. La conversion des souverains offre un cadre de relations avec les partenaires du Nord, mais l'islam progresse lentement dans les campagnes, où les croyances traditionnelles subsistent longtemps.",
+        "Étape 3 (Conséquences) : au Tekrour, la conversion du roi lui donne des alliés (dont les Almoravides), des lettrés pour l'administration et l'écriture, et un prestige nouveau ; elle favorise le commerce et l'urbanisation. Elle introduit aussi des règles de droit musulman, un enseignement coranique et des échanges de savants. Elle coexiste cependant avec les structures sociales locales (castes, chefferies).",
+        "Étape 4 (Conclusion) : l'islam est arrivé en Afrique de l'Ouest par des voies pacifiques et marchandes, plus que par la conquête, et s'est enraciné au fil des siècles ; le Sénégal en garde les marques dans sa culture et ses institutions."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

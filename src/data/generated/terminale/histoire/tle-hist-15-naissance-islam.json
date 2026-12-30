@@ -232,6 +232,19 @@
         "Conclusion : Le Sermon d’Adieu constitue la charte éthique finale de l’islam naissant. Ouverture sur la transmission de ce message après la mort du Prophète en juin 632."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Hégire, Tabaski et Magal : calendrier et mémoire au Sénégal",
+      "enonce": "Au Sénégal, la Korité marque la fin du Ramadan, la Tabaski (Aïd el-Kébir) commémore le sacrifice d'Abraham, la Tamkharit correspond au jour d'Achoura, le Gamou fête la naissance du Prophète et le Magal de Touba, le 18 du mois de Safar, commémore le départ en exil de Cheikh Ahmadou Bamba en 1895. Le calendrier musulman commence avec l'Hégire.\n1) Expliquez ce qu'est l'Hégire (622) et pourquoi elle ouvre le calendrier musulman.\n2) Pourquoi les fêtes musulmanes se décalent-elles chaque année dans le calendrier solaire ?\n3) Distinguez, parmi les fêtes citées, celles qui relèvent de la tradition commune à tous les musulmans et celles qui relèvent de l'histoire locale du Sénégal.",
+      "corrige_etapes": [
+        "1) L'Hégire est l'émigration du prophète Muhammad de La Mecque vers Yathrib, appelée ensuite Médine, en 622. Elle marque la naissance de la première communauté musulmane organisée, avec une constitution et une organisation politique. Le calife Omar en fait le point de départ de l'ère musulmane.",
+        "2) Le calendrier musulman est lunaire : l'année compte douze mois lunaires, soit environ $354$ jours, contre $365$ jours pour l'année solaire. Chaque année, une fête avance donc d'environ $11$ jours par rapport au calendrier grégorien et parcourt toutes les saisons en un peu plus de trente ans.",
+        "3) Fêtes communes à tous les musulmans : Korité (fin du Ramadan), Tabaski (Aïd el-Kébir, rappel du sacrifice d'Abraham), Achoura (Tamkharit), Mawlid (Gamou). Fête propre à l'histoire du Sénégal : le Magal de Touba, qui commémore l'exil de Cheikh Ahmadou Bamba, fondateur de la confrérie mouride ; il montre comment une société africaine a intégré un événement local à son calendrier religieux.",
+        "4) Conclusion : l'islam s'inscrit dans le temps par le calendrier de l'Hégire ; dans chaque société, il se combine avec des mémoires locales, comme ici celle de Touba."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
