@@ -108572,6 +108572,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "$v_L = \\sqrt{\\frac{2 G M_L}{R_L}} = \\sqrt{\\frac{2 \\times 6,67\\times 10^{-11} \\times 7,35\\times 10^{22}}{1,74\\times 10^6}} = \\sqrt{5,635\\times 10^6} \\approx 2\\,374\\text{ m}\\cdot\\text{s}^{-1} \\approx 2,37\\text{ km}\\cdot\\text{s}^{-1}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un nanosatellite sénégalais en orbite basse",
+        "enonce": "Le Sénégal a mis en orbite en 2024 son premier nanosatellite d'observation, GAINDESAT-1A. On modélise son mouvement autour de la Terre, supposée à répartition sphérique de masse, dans un référentiel géocentrique galiléen. Le satellite décrit une orbite circulaire à l'altitude $h = 500\\text{ km}$. Données : rayon terrestre $R = 6400\\text{ km}$ ; intensité de la pesanteur au sol $g_0 = 9{,}8\\text{ m.s}^{-2}$.\n1) Exprimer l'intensité $g(h)$ du champ de gravitation à l'altitude $h$ en fonction de $g_0$, $R$ et $h$, puis la calculer.\n2) Montrer que le mouvement du satellite est circulaire uniforme et établir l'expression de sa vitesse $v$ en fonction de $g_0$, $R$ et $h$. Calculer $v$ en $\\text{m.s}^{-1}$ puis en $\\text{km.h}^{-1}$.\n3) Calculer la période de révolution $T$, puis le nombre de révolutions effectuées en un jour.\n4) Vérifier la troisième loi de Kepler en calculant le rapport $\\frac{T^2}{r^3}$ avec $r = R + h$ et en le comparant à $\\frac{4\\pi^2}{g_0 R^2}$.",
+        "corrige_etapes": [
+          "1) Au sol $g_0 = \\frac{G M_T}{R^2}$ et à l'altitude $h$ : $g(h) = \\frac{G M_T}{(R+h)^2}$. Par division : $g(h) = g_0 \\left(\\frac{R}{R+h}\\right)^2 = 9{,}8 \\times \\left(\\frac{6\\,400}{6\\,900}\\right)^2 \\approx 8{,}43\\text{ m.s}^{-2}$.",
+          "2) Le système est le satellite, soumis à la seule force de gravitation $\\vec{F} = m\\,\\vec{g}(h)$, dirigée vers le centre de la Terre. La deuxième loi de Newton donne $\\vec{a} = \\vec{g}(h)$ : l'accélération est centripète et de valeur constante. La composante tangentielle $a_t = \\frac{dv}{dt}$ est nulle, donc $v$ est constante : le mouvement est circulaire uniforme. Avec $a = \\frac{v^2}{r} = g(h)$ et $r = R + h$ : $v = \\sqrt{g(h)\\,r} = R\\sqrt{\\frac{g_0}{R+h}} \\approx 7\\,627\\text{ m.s}^{-1} \\approx 2{,}75 \\times 10^{4}\\text{ km.h}^{-1}$.",
+          "3) $T = \\frac{2\\pi r}{v} = \\frac{2\\pi \\times 6{,}9 \\times 10^{6}}{7\\,627} \\approx 5\\,684\\text{ s} \\approx 94{,}7\\text{ min}$. En un jour ($86\\,400\\text{ s}$), le satellite effectue $\\frac{86\\,400}{5\\,684} \\approx 15{,}2$ révolutions, soit environ 15 passages par jour autour de la Terre.",
+          "4) $\\frac{T^2}{r^3} = \\frac{(5\\,684)^2}{(6{,}9 \\times 10^{6})^3} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$ et $\\frac{4\\pi^2}{g_0 R^2} = \\frac{39{,}48}{9{,}8 \\times (6{,}4 \\times 10^{6})^2} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$. Les deux valeurs sont égales : la troisième loi de Kepler $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{G M_T}$ est vérifiée."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -113110,6 +113123,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "$E = \\frac{hc}{\\lambda} \\approx 4,00\\text{ eV} \\implies E_{c,\\max} = 2,00\\text{ eV} = 3,2\\times 10^{-19}\\text{ J}$.",
           "$v_{\\max} = \\sqrt{\\frac{2 E_{c,\\max}}{m_e}} \\approx 8,39\\times 10^5\\text{ m}\\cdot\\text{s}^{-1}$.",
           "$R_{\\max} = \\frac{m_e v_{\\max}}{e B} = \\frac{9,1\\times 10^{-31} \\times 8,39\\times 10^5}{1,6\\times 10^{-19} \\times 10^{-3}} \\approx 4,77\\times 10^{-3}\\text{ m} = 4,77\\text{ mm}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Cellule photoélectrique d'un éclairage public automatique",
+        "enonce": "Dans un lampadaire d'une avenue de Dakar, une cellule photoélectrique à cathode de césium commande l'allumage de la lampe à la tombée de la nuit. Données : travail d'extraction du césium $W_0 = 1{,}9\\text{ eV}$ ; $h = 6{,}63 \\times 10^{-34}\\text{ J.s}$ ; $c = 3{,}00 \\times 10^{8}\\text{ m.s}^{-1}$ ; $e = 1{,}6 \\times 10^{-19}\\text{ C}$ ; $m_e = 9{,}1 \\times 10^{-31}\\text{ kg}$.\n1) Calculer la longueur d'onde seuil $\\lambda_0$ du césium. La cellule réagit-elle à une lumière rouge de longueur d'onde $\\lambda = 700\\text{ nm}$ ?\n2) La cellule est éclairée par la lumière jaune d'une lampe à vapeur de sodium de longueur d'onde $\\lambda = 589\\text{ nm}$. Calculer l'énergie d'un photon (en J puis en eV), l'énergie cinétique maximale des électrons extraits, leur vitesse maximale et le potentiel d'arrêt $U_0$.\n3) La puissance lumineuse reçue par la cathode est $P = 5{,}0\\text{ mW}$ et un photon sur $20$ extrait un électron. Calculer le nombre de photons reçus par seconde, puis l'intensité du courant photoélectrique.",
+        "corrige_etapes": [
+          "1) $\\lambda_0 = \\frac{hc}{W_0} = \\frac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{1{,}9 \\times 1{,}6 \\times 10^{-19}} \\approx 6{,}54 \\times 10^{-7}\\text{ m} = 654\\text{ nm}$. Pour la lumière rouge, $\\lambda = 700\\text{ nm} > \\lambda_0$ : l'énergie d'un photon est inférieure à $W_0$ et il n'y a aucune émission d'électrons, quelle que soit l'intensité lumineuse.",
+          "2) L'énergie d'un photon est $\\mathcal{E} = \\frac{hc}{\\lambda} = \\frac{1{,}989 \\times 10^{-25}}{589 \\times 10^{-9}} \\approx 3{,}38 \\times 10^{-19}\\text{ J} \\approx 2{,}11\\text{ eV}$. Comme $\\lambda < \\lambda_0$, il y a émission. La relation d'Einstein $\\mathcal{E} = W_0 + E_{c,\\max}$ donne $E_{c,\\max} = 3{,}38 \\times 10^{-19} - 1{,}9 \\times 1{,}6 \\times 10^{-19} \\approx 3{,}4 \\times 10^{-20}\\text{ J} \\approx 0{,}21\\text{ eV}$. Alors $v_{\\max} = \\sqrt{\\frac{2E_{c,\\max}}{m_e}} \\approx 2{,}7 \\times 10^{5}\\text{ m.s}^{-1}$ et $U_0 = \\frac{E_{c,\\max}}{e} \\approx 0{,}21\\text{ V}$.",
+          "3) Nombre de photons par seconde : $N = \\frac{P}{\\mathcal{E}} = \\frac{5{,}0 \\times 10^{-3}}{3{,}38 \\times 10^{-19}} \\approx 1{,}5 \\times 10^{16}\\text{ s}^{-1}$. Un photon sur $20$ libère un électron : $\\frac{N}{20} \\approx 7{,}4 \\times 10^{14}$ électrons par seconde. L'intensité du courant est $I = \\frac{N}{20}\\,e \\approx 7{,}4 \\times 10^{14} \\times 1{,}6 \\times 10^{-19} \\approx 1{,}2 \\times 10^{-4}\\text{ A} = 0{,}12\\text{ mA}$."
         ],
         "necessite_schema": false
       }
@@ -119728,6 +119753,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "$m(\\text{CO}_2) = 200 \\times 44 = 8\\,800\\text{ g} = 8,8\\text{ kg}$ de $\\text{CO}_2$ (plus de $3\\times$ la masse du plastique !)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Du boubou en coton au tissu en polyester",
+        "enonce": "Chez un tailleur de Colobane, à Dakar, on coud aussi bien des boubous en coton, fibre naturelle cultivée notamment dans le sud du Sénégal, que des tenues en polyester, fibre synthétique obtenue par polycondensation de l'acide téréphtalique $\\text{HOOC-C}_6\\text{H}_4\\text{-COOH}$ et de l'éthane-1,2-diol $\\text{HO-CH}_2\\text{-CH}_2\\text{-OH}$. Données : $M(\\text{H}) = 1$, $M(\\text{C}) = 12$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$.\n1) Le coton est constitué de cellulose. Justifier qu'on le classe parmi les fibres naturelles et le polyester parmi les fibres synthétiques.\n2) Écrire l'équation de la polycondensation, en notant $n$ le nombre de motifs, et préciser le motif du polyester.\n3) Calculer la masse molaire du motif. Le polyester étudié a une masse molaire moyenne de $38\\,400\\text{ g.mol}^{-1}$ : en déduire son degré de polymérisation.\n4) Calculer les masses d'acide téréphtalique et d'éthane-1,2-diol nécessaires pour fabriquer $1\\text{ kg}$ de polyester, puis la masse d'eau libérée.",
+        "corrige_etapes": [
+          "1) Le coton est produit directement par une plante : c'est une fibre naturelle d'origine végétale (la cellulose est un polymère naturel). Le polyester n'existe pas dans la nature : il est fabriqué par l'industrie à partir de réactifs issus du pétrole, c'est donc une fibre synthétique.",
+          "2) La réaction est une polycondensation : chaque liaison ester créée libère une molécule d'eau. $n\\,\\text{HOOC-C}_6\\text{H}_4\\text{-COOH} + n\\,\\text{HO-CH}_2\\text{-CH}_2\\text{-OH} \\longrightarrow \\left[\\text{-CO-C}_6\\text{H}_4\\text{-CO-O-CH}_2\\text{-CH}_2\\text{-O-}\\right]_n + (2n-1)\\,\\text{H}_2\\text{O}$. Le motif est $\\text{-CO-C}_6\\text{H}_4\\text{-CO-O-CH}_2\\text{-CH}_2\\text{-O-}$, de formule $\\text{C}_{10}\\text{H}_8\\text{O}_4$.",
+          "3) $M_{\\text{motif}} = 10 \\times 12 + 8 \\times 1 + 4 \\times 16 = 192\\text{ g.mol}^{-1}$. Le degré de polymérisation est $n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}} = \\frac{38\\,400}{192} = 200$.",
+          "4) Pour $1\\text{ kg}$ de polyester, la quantité de motifs est $\\frac{1\\,000}{192} \\approx 5{,}21\\text{ mol}$. Chaque motif provient d'une molécule d'acide ($M = 166\\text{ g.mol}^{-1}$) et d'une molécule de diol ($M = 62\\text{ g.mol}^{-1}$) : $m_{\\text{acide}} = 5{,}21 \\times 166 \\approx 865\\text{ g}$ et $m_{\\text{diol}} = 5{,}21 \\times 62 \\approx 323\\text{ g}$. L'eau libérée vaut $\\approx 2 \\times 5{,}21 \\times 18 \\approx 188\\text{ g}$ (en négligeant les extrémités de chaîne). Vérification par conservation de la masse : $865 + 323 - 188 = 1\\,000\\text{ g}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -120707,6 +120745,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Une pluie naturelle (en équilibre avec le $\\text{CO}_2$ de l’air) a un $\\text{pH} = 5,6$. Dans une zone industrielle, on recueille une pluie acide de $\\text{pH} = 3,6$. Par combien la concentration en ions $\\text{H}_3\\text{O}^+$ a-t-elle été multipliée ?",
         "corrige_etapes": [
           "$\\frac{[\\text{H}_3\\text{O}^+]_{\\text{acide}}}{[\\text{H}_3\\text{O}^+]_{\\text{normale}}} = \\frac{10^{-3,6}}{10^{-5,6}} = 10^{2} = 100$ : cette pluie est $100$ fois plus acide qu’une pluie normale !"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Moteur allumé dans un garage fermé",
+        "enonce": "Dans un petit garage de Pikine, de volume $V = 30\\text{ m}^3$, porte fermée, un mécanicien laisse tourner le moteur d'une voiture. Pour simplifier, l'essence est assimilée à l'octane $\\text{C}_8\\text{H}_{18}$ (masse volumique $0{,}74\\text{ g.mL}^{-1}$) et la combustion est supposée incomplète, avec production de monoxyde de carbone selon l'équation $2\\,\\text{C}_8\\text{H}_{18} + 17\\,\\text{O}_2 \\longrightarrow 16\\,\\text{CO} + 18\\,\\text{H}_2\\text{O}$. Le moteur consomme $1{,}5\\text{ L}$ d'essence par heure. Données : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$ ; volume molaire des gaz $V_m = 24\\text{ L.mol}^{-1}$.\n1) Calculer la masse molaire de l'octane et de $\\text{CO}$.\n2) Un air contenant $0{,}1\\,\\%$ en volume de $\\text{CO}$ ($1\\,000\\text{ ppm}$) est dangereux : calculer le volume de $\\text{CO}$ correspondant dans le garage, puis la quantité de matière de $\\text{CO}$.\n3) Quelle quantité d'octane, quelle masse puis quel volume d'essence faut-il brûler pour produire cette quantité de $\\text{CO}$ ? En déduire la durée au bout de laquelle le seuil est atteint.\n4) Citer deux gestes de prévention et expliquer pourquoi le $\\text{CO}$ est particulièrement dangereux.",
+        "corrige_etapes": [
+          "1) $M(\\text{C}_8\\text{H}_{18}) = 8 \\times 12 + 18 \\times 1 = 114\\text{ g.mol}^{-1}$ et $M(\\text{CO}) = 12 + 16 = 28\\text{ g.mol}^{-1}$.",
+          "2) $V(\\text{CO}) = 0{,}1\\,\\% \\times 30\\text{ m}^3 = 0{,}030\\text{ m}^3 = 30\\text{ L}$, d'où $n(\\text{CO}) = \\frac{V(\\text{CO})}{V_m} = \\frac{30}{24} = 1{,}25\\text{ mol}$.",
+          "3) D'après l'équation, $16$ moles de $\\text{CO}$ sont formées pour $2$ moles d'octane, soit $n(\\text{C}_8\\text{H}_{18}) = \\frac{n(\\text{CO})}{8} = \\frac{1{,}25}{8} \\approx 0{,}156\\text{ mol}$. La masse est $m = 0{,}156 \\times 114 \\approx 17{,}8\\text{ g}$, soit un volume d'essence $\\frac{17{,}8}{0{,}74} \\approx 24\\text{ mL}$. Le moteur consomme $1{,}5\\text{ L.h}^{-1} = 1\\,500\\text{ mL}$ par heure, soit $\\frac{1\\,500}{3\\,600} \\approx 0{,}42\\text{ mL.s}^{-1}$ : la durée est $\\frac{24}{0{,}42} \\approx 58\\text{ s}$. En moins d'une minute, l'air du garage devient dangereux (la valeur est même un minimum, car la combustion réelle est en partie complète).",
+          "4) Prévention : ne jamais laisser un moteur tourner dans un local fermé, ouvrir largement les portes et assurer une ventilation, entretenir le pot catalytique et le moteur. Le $\\text{CO}$ est incolore, inodore et non irritant, donc indétectable par les sens ; il se fixe sur l'hémoglobine du sang à la place du dioxygène, ce qui prive les organes d'oxygène et peut entraîner la perte de connaissance puis la mort."
         ],
         "necessite_schema": false
       }

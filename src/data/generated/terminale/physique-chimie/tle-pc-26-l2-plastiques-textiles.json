@@ -277,6 +277,19 @@
         "$m(\\text{CO}_2) = 200 \\times 44 = 8\\,800\\text{ g} = 8,8\\text{ kg}$ de $\\text{CO}_2$ (plus de $3\\times$ la masse du plastique !)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Du boubou en coton au tissu en polyester",
+      "enonce": "Chez un tailleur de Colobane, à Dakar, on coud aussi bien des boubous en coton, fibre naturelle cultivée notamment dans le sud du Sénégal, que des tenues en polyester, fibre synthétique obtenue par polycondensation de l'acide téréphtalique $\\text{HOOC-C}_6\\text{H}_4\\text{-COOH}$ et de l'éthane-1,2-diol $\\text{HO-CH}_2\\text{-CH}_2\\text{-OH}$. Données : $M(\\text{H}) = 1$, $M(\\text{C}) = 12$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$.\n1) Le coton est constitué de cellulose. Justifier qu'on le classe parmi les fibres naturelles et le polyester parmi les fibres synthétiques.\n2) Écrire l'équation de la polycondensation, en notant $n$ le nombre de motifs, et préciser le motif du polyester.\n3) Calculer la masse molaire du motif. Le polyester étudié a une masse molaire moyenne de $38\\,400\\text{ g.mol}^{-1}$ : en déduire son degré de polymérisation.\n4) Calculer les masses d'acide téréphtalique et d'éthane-1,2-diol nécessaires pour fabriquer $1\\text{ kg}$ de polyester, puis la masse d'eau libérée.",
+      "corrige_etapes": [
+        "1) Le coton est produit directement par une plante : c'est une fibre naturelle d'origine végétale (la cellulose est un polymère naturel). Le polyester n'existe pas dans la nature : il est fabriqué par l'industrie à partir de réactifs issus du pétrole, c'est donc une fibre synthétique.",
+        "2) La réaction est une polycondensation : chaque liaison ester créée libère une molécule d'eau. $n\\,\\text{HOOC-C}_6\\text{H}_4\\text{-COOH} + n\\,\\text{HO-CH}_2\\text{-CH}_2\\text{-OH} \\longrightarrow \\left[\\text{-CO-C}_6\\text{H}_4\\text{-CO-O-CH}_2\\text{-CH}_2\\text{-O-}\\right]_n + (2n-1)\\,\\text{H}_2\\text{O}$. Le motif est $\\text{-CO-C}_6\\text{H}_4\\text{-CO-O-CH}_2\\text{-CH}_2\\text{-O-}$, de formule $\\text{C}_{10}\\text{H}_8\\text{O}_4$.",
+        "3) $M_{\\text{motif}} = 10 \\times 12 + 8 \\times 1 + 4 \\times 16 = 192\\text{ g.mol}^{-1}$. Le degré de polymérisation est $n = \\frac{M_{\\text{polymère}}}{M_{\\text{motif}}} = \\frac{38\\,400}{192} = 200$.",
+        "4) Pour $1\\text{ kg}$ de polyester, la quantité de motifs est $\\frac{1\\,000}{192} \\approx 5{,}21\\text{ mol}$. Chaque motif provient d'une molécule d'acide ($M = 166\\text{ g.mol}^{-1}$) et d'une molécule de diol ($M = 62\\text{ g.mol}^{-1}$) : $m_{\\text{acide}} = 5{,}21 \\times 166 \\approx 865\\text{ g}$ et $m_{\\text{diol}} = 5{,}21 \\times 62 \\approx 323\\text{ g}$. L'eau libérée vaut $\\approx 2 \\times 5{,}21 \\times 18 \\approx 188\\text{ g}$ (en négligeant les extrémités de chaîne). Vérification par conservation de la masse : $865 + 323 - 188 = 1\\,000\\text{ g}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -263,6 +263,19 @@
         "$\\frac{[\\text{H}_3\\text{O}^+]_{\\text{acide}}}{[\\text{H}_3\\text{O}^+]_{\\text{normale}}} = \\frac{10^{-3,6}}{10^{-5,6}} = 10^{2} = 100$ : cette pluie est $100$ fois plus acide qu’une pluie normale !"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Moteur allumé dans un garage fermé",
+      "enonce": "Dans un petit garage de Pikine, de volume $V = 30\\text{ m}^3$, porte fermée, un mécanicien laisse tourner le moteur d'une voiture. Pour simplifier, l'essence est assimilée à l'octane $\\text{C}_8\\text{H}_{18}$ (masse volumique $0{,}74\\text{ g.mL}^{-1}$) et la combustion est supposée incomplète, avec production de monoxyde de carbone selon l'équation $2\\,\\text{C}_8\\text{H}_{18} + 17\\,\\text{O}_2 \\longrightarrow 16\\,\\text{CO} + 18\\,\\text{H}_2\\text{O}$. Le moteur consomme $1{,}5\\text{ L}$ d'essence par heure. Données : $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$ ; volume molaire des gaz $V_m = 24\\text{ L.mol}^{-1}$.\n1) Calculer la masse molaire de l'octane et de $\\text{CO}$.\n2) Un air contenant $0{,}1\\,\\%$ en volume de $\\text{CO}$ ($1\\,000\\text{ ppm}$) est dangereux : calculer le volume de $\\text{CO}$ correspondant dans le garage, puis la quantité de matière de $\\text{CO}$.\n3) Quelle quantité d'octane, quelle masse puis quel volume d'essence faut-il brûler pour produire cette quantité de $\\text{CO}$ ? En déduire la durée au bout de laquelle le seuil est atteint.\n4) Citer deux gestes de prévention et expliquer pourquoi le $\\text{CO}$ est particulièrement dangereux.",
+      "corrige_etapes": [
+        "1) $M(\\text{C}_8\\text{H}_{18}) = 8 \\times 12 + 18 \\times 1 = 114\\text{ g.mol}^{-1}$ et $M(\\text{CO}) = 12 + 16 = 28\\text{ g.mol}^{-1}$.",
+        "2) $V(\\text{CO}) = 0{,}1\\,\\% \\times 30\\text{ m}^3 = 0{,}030\\text{ m}^3 = 30\\text{ L}$, d'où $n(\\text{CO}) = \\frac{V(\\text{CO})}{V_m} = \\frac{30}{24} = 1{,}25\\text{ mol}$.",
+        "3) D'après l'équation, $16$ moles de $\\text{CO}$ sont formées pour $2$ moles d'octane, soit $n(\\text{C}_8\\text{H}_{18}) = \\frac{n(\\text{CO})}{8} = \\frac{1{,}25}{8} \\approx 0{,}156\\text{ mol}$. La masse est $m = 0{,}156 \\times 114 \\approx 17{,}8\\text{ g}$, soit un volume d'essence $\\frac{17{,}8}{0{,}74} \\approx 24\\text{ mL}$. Le moteur consomme $1{,}5\\text{ L.h}^{-1} = 1\\,500\\text{ mL}$ par heure, soit $\\frac{1\\,500}{3\\,600} \\approx 0{,}42\\text{ mL.s}^{-1}$ : la durée est $\\frac{24}{0{,}42} \\approx 58\\text{ s}$. En moins d'une minute, l'air du garage devient dangereux (la valeur est même un minimum, car la combustion réelle est en partie complète).",
+        "4) Prévention : ne jamais laisser un moteur tourner dans un local fermé, ouvrir largement les portes et assurer une ventilation, entretenir le pot catalytique et le moteur. Le $\\text{CO}$ est incolore, inodore et non irritant, donc indétectable par les sens ; il se fixe sur l'hémoglobine du sang à la place du dioxygène, ce qui prive les organes d'oxygène et peut entraîner la perte de connaissance puis la mort."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

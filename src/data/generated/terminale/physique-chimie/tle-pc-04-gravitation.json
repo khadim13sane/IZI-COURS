@@ -263,6 +263,19 @@
         "$v_L = \\sqrt{\\frac{2 G M_L}{R_L}} = \\sqrt{\\frac{2 \\times 6,67\\times 10^{-11} \\times 7,35\\times 10^{22}}{1,74\\times 10^6}} = \\sqrt{5,635\\times 10^6} \\approx 2\\,374\\text{ m}\\cdot\\text{s}^{-1} \\approx 2,37\\text{ km}\\cdot\\text{s}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Un nanosatellite sénégalais en orbite basse",
+      "enonce": "Le Sénégal a mis en orbite en 2024 son premier nanosatellite d'observation, GAINDESAT-1A. On modélise son mouvement autour de la Terre, supposée à répartition sphérique de masse, dans un référentiel géocentrique galiléen. Le satellite décrit une orbite circulaire à l'altitude $h = 500\\text{ km}$. Données : rayon terrestre $R = 6400\\text{ km}$ ; intensité de la pesanteur au sol $g_0 = 9{,}8\\text{ m.s}^{-2}$.\n1) Exprimer l'intensité $g(h)$ du champ de gravitation à l'altitude $h$ en fonction de $g_0$, $R$ et $h$, puis la calculer.\n2) Montrer que le mouvement du satellite est circulaire uniforme et établir l'expression de sa vitesse $v$ en fonction de $g_0$, $R$ et $h$. Calculer $v$ en $\\text{m.s}^{-1}$ puis en $\\text{km.h}^{-1}$.\n3) Calculer la période de révolution $T$, puis le nombre de révolutions effectuées en un jour.\n4) Vérifier la troisième loi de Kepler en calculant le rapport $\\frac{T^2}{r^3}$ avec $r = R + h$ et en le comparant à $\\frac{4\\pi^2}{g_0 R^2}$.",
+      "corrige_etapes": [
+        "1) Au sol $g_0 = \\frac{G M_T}{R^2}$ et à l'altitude $h$ : $g(h) = \\frac{G M_T}{(R+h)^2}$. Par division : $g(h) = g_0 \\left(\\frac{R}{R+h}\\right)^2 = 9{,}8 \\times \\left(\\frac{6\\,400}{6\\,900}\\right)^2 \\approx 8{,}43\\text{ m.s}^{-2}$.",
+        "2) Le système est le satellite, soumis à la seule force de gravitation $\\vec{F} = m\\,\\vec{g}(h)$, dirigée vers le centre de la Terre. La deuxième loi de Newton donne $\\vec{a} = \\vec{g}(h)$ : l'accélération est centripète et de valeur constante. La composante tangentielle $a_t = \\frac{dv}{dt}$ est nulle, donc $v$ est constante : le mouvement est circulaire uniforme. Avec $a = \\frac{v^2}{r} = g(h)$ et $r = R + h$ : $v = \\sqrt{g(h)\\,r} = R\\sqrt{\\frac{g_0}{R+h}} \\approx 7\\,627\\text{ m.s}^{-1} \\approx 2{,}75 \\times 10^{4}\\text{ km.h}^{-1}$.",
+        "3) $T = \\frac{2\\pi r}{v} = \\frac{2\\pi \\times 6{,}9 \\times 10^{6}}{7\\,627} \\approx 5\\,684\\text{ s} \\approx 94{,}7\\text{ min}$. En un jour ($86\\,400\\text{ s}$), le satellite effectue $\\frac{86\\,400}{5\\,684} \\approx 15{,}2$ révolutions, soit environ 15 passages par jour autour de la Terre.",
+        "4) $\\frac{T^2}{r^3} = \\frac{(5\\,684)^2}{(6{,}9 \\times 10^{6})^3} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$ et $\\frac{4\\pi^2}{g_0 R^2} = \\frac{39{,}48}{9{,}8 \\times (6{,}4 \\times 10^{6})^2} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$. Les deux valeurs sont égales : la troisième loi de Kepler $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{G M_T}$ est vérifiée."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
