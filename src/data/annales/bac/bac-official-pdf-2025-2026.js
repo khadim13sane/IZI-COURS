@@ -385,7 +385,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     ],
     "year": 2025,
     "sessionLabel": "Session normale · 1er groupe",
-    "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+    "statusLabel": "PDF officiel Office du Bac · Sujet",
     "title": "BAC 2025 — Français S · 1er groupe (PDF officiel)",
     "durationMinutes": 240,
     "durationLabel": "Épreuve 1er groupe",
@@ -396,7 +396,6 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     "sourceNotice": "Document PDF officiel — Office du Baccalauréat (UCAD), session normale 2025, 1er groupe.",
     "description": "Épreuve officielle PDF de Français (série S, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/francais-S-1.pdf",
-    "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/07/FrancaisSERIES_S1AS2A_CORRIGES_EPREUVES_PREMIER_GROUPE.docx.pdf",
     "exercises": []
   },
   {
@@ -442,7 +441,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     ],
     "year": 2025,
     "sessionLabel": "Session normale · 1er groupe",
-    "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+    "statusLabel": "PDF officiel Office du Bac · Sujet + Grille de correction",
     "title": "BAC 2025 — Français STEG · 1er groupe (PDF officiel)",
     "durationMinutes": 240,
     "durationLabel": "Épreuve 1er groupe",
@@ -454,6 +453,7 @@ export const BAC_OFFICIAL_PDF_2025_2026 = [
     "description": "Épreuve officielle PDF de Français (série STEG, session normale 2025, 1er groupe) publiée par l’Office du Baccalauréat.",
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/FRANCAIS-TEC-STIDD-TF6-GP1-2025.pdf",
     "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2025/06/Grilles-de-correction-des-copies-pour-les-epreuves-du-premier-groupe-STEG.pdf",
+    "correctionKind": "grille",
     "exercises": []
   },
   {
