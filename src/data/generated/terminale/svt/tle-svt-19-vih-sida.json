@@ -262,6 +262,19 @@
         "Le patient évite le stade sida, retrouve une immunité fonctionnelle et ne transmet plus le virus par voie sexuelle tant que le traitement est pris régulièrement."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Prévenir la transmission du VIH de la mère à l'enfant",
+      "enonce": "Lors d'une consultation prénatale dans un centre de santé de Ziguinchor, le test de dépistage ELISA d'une femme enceinte est positif ; le test de confirmation (Western Blot) l'est aussi. Elle reçoit un traitement antirétroviral pendant la grossesse. À la naissance, on cherche à savoir si le nouveau-né est infecté. Sa sérologie à $1$ mois est positive. On sait que sans traitement le risque de transmission de la mère à l'enfant va d'environ $15$ à $45\\ \\%$, et qu'il tombe sous $2\\ \\%$ lorsque la mère est correctement traitée.\n1) Que signifient les deux tests positifs chez la mère ? Pourquoi les enchaîne-t-on ?\n2) Pourquoi la sérologie positive du nourrisson ne prouve-t-elle pas qu'il est infecté ?\n3) Quel type d'examen permet de trancher avant l'âge de $18$ mois ? Justifier.\n4) Expliquer comment un traitement antirétroviral de la mère réduit le risque de transmission.",
+      "corrige_etapes": [
+        "1) Les deux tests mettent en évidence des anticorps dirigés contre le VIH : la femme est séropositive, donc infectée. Le test ELISA est sensible mais peut donner de faux positifs ; le Western Blot, plus spécifique, le confirme en identifiant des anticorps contre plusieurs protéines du virus. On les enchaîne pour éviter une erreur de diagnostic.",
+        "2) Pendant la grossesse, les anticorps maternels (IgG) traversent le placenta et passent dans le sang du fœtus. Le nouveau-né d'une mère séropositive possède donc des anticorps anti-VIH, même s'il n'a pas été infecté, et ils persistent plusieurs mois (jusqu'à environ $18$ mois). La sérologie ne distingue pas les anticorps de la mère de ceux que fabriquerait l'enfant.",
+        "3) Il faut rechercher le virus lui-même et non les anticorps : on détecte le génome du VIH (ARN viral ou ADN proviral) par PCR dès les premières semaines de vie. Ce test est positif seulement si l'enfant est réellement infecté.",
+        "4) Les antirétroviraux bloquent des étapes du cycle viral (par exemple la transcriptase inverse ou l'intégrase) et empêchent la multiplication du virus dans les lymphocytes T4 de la mère. La charge virale devient très faible, voire indétectable : le sang, les sécrétions et le lait qui peuvent contaminer l'enfant contiennent beaucoup moins de virus, d'où une transmission rare."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
