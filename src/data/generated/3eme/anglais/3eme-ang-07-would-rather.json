@@ -237,6 +237,20 @@
         "B. Exemple de rédaction modèle (environ 90 mots) :\nAfter the BFEM, I would rather enter Seconde S than choose Seconde L because I love mathematics and biology. During the long holidays, I would rather visit my grandparents in Ziguinchor than stay in Dakar all summer. However, I would rather not waste all my holiday time doing nothing, so I will read English books too. My parents would rather I rested for two weeks first. Right now, I'd better focus on my revision so that I can pass the exam with flying colours!"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Would rather : préférences de transport et de sortie à Dakar",
+      "enonce": "Put the verbs in brackets into the correct form after would rather.\n\n1. I would rather (take) ______ the car rapide than (walk) ______ to school.\n2. Would you rather we (visit) ______ Gorée on Saturday?\n3. I'd rather you (not / arrive) ______ late for the Tabaski dinner.\n4. I'd rather I (go) ______ to Saint-Louis last weekend, but I stayed at home.",
+      "corrige_etapes": [
+        "1. take / walk — un seul sujet : would rather + base verbale, et le second terme est aussi à la base verbale après « than ».",
+        "2. visited — deux sujets différents (you / we) : would rather + sujet + prétérit pour le présent ou le futur.",
+        "3. didn't arrive — deux sujets (I / you) : prétérit pour une demande qui concerne le futur.",
+        "4. had gone — regret sur le passé avec un seul sujet répété : would rather + sujet + past perfect."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

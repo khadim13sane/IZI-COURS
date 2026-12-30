@@ -245,6 +245,21 @@
         "Étape 6 : conclure et relire : did + base verbale, was / were + -ing, had + participe passé."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Raconter la finale de la CAN 2022 : choisir le bon temps du passé",
+      "enonce": "Put the verbs in brackets into the correct past tense (Past Simple, Past Continuous or Past Perfect).\n\n1. The final of the Africa Cup of Nations (take) ______ place in Yaoundé on 6 February 2022.\n2. Before that night, Senegal (never / win) ______ the trophy.\n3. While the players (celebrate) ______ on the pitch, thousands of fans in Dakar (pour) ______ into the streets.\n4. Sadio Mané (score) ______ the decisive penalty and Senegal (beat) ______ Egypt.\n5. By the time the plane (land) ______ at Dakar airport, a huge crowd (already / gather) ______ outside.",
+      "corrige_etapes": [
+        "1. took — fait daté et terminé : Past Simple.",
+        "2. had never won — action antérieure à un moment du passé (« that night ») : Past Perfect.",
+        "3. were celebrating / poured — une action en cours (Past Continuous) pendant laquelle une autre action se produit (Past Simple).",
+        "4. scored / beat — deux actions successives et terminées : Past Simple.",
+        "5. landed / had already gathered — l'action de se rassembler est antérieure à l'atterrissage : Past Perfect pour « gather », Past Simple pour « land » après « by the time »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -240,6 +240,37 @@
         "Étape 6 : formule de clôture et relecture (pas de négation après unless, pas de will après provided / in case)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Reformuler avec unless : inscription au BFEM et trajets",
+      "enonce": "Rewrite each sentence with unless, or with if when the sentence contains unless.\n\n1. If you don't register before Friday, you can't sit the BFEM.\n2. If we don't leave now, we will miss the bus to Thiès.\n3. The fish will go bad unless you put it in the cooler.\n4. Unless the rain stops, the match at the stadium of Kaolack will be cancelled.",
+      "corrige_etapes": [
+        "1. Unless you register before Friday, you can't sit the BFEM. — « unless » = « if ... not » : le verbe de la proposition en « unless » reste à la forme affirmative.",
+        "2. Unless we leave now, we will miss the bus to Thiès.",
+        "3. If you don't put the fish in the cooler, it will go bad.",
+        "4. If the rain doesn't stop, the match at the stadium of Kaolack will be cancelled.",
+        "Erreur fréquente à éviter : « Unless you don't hurry » est faux, car « unless » contient déjà la négation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "In case, provided that et inversion : voyager et sortir à Dakar",
+      "enonce": "A. Complete with in case, as long as or provided that.\n\n1. Keep some cash ______ the mobile money agent is closed.\n2. You can borrow my bike ______ you bring it back tonight.\n3. Take a water bottle ______ it is very hot in Touba.\n\nB. Rewrite each sentence without if (use Were, Should or Had).\n\n4. If I were the mayor of Dakar, I would plant more trees.\n5. If you should see Fatou, tell her about the meeting.\n6. If they had left earlier, they would have caught the bus to Saint-Louis.",
+      "corrige_etapes": [
+        "1. in case — précaution : on prévoit un problème possible.",
+        "2. as long as (ou provided that) — condition : le prêt est soumis à une condition.",
+        "3. in case — précaution contre la chaleur.",
+        "4. Were I the mayor of Dakar, I would plant more trees. — inversion avec « were » (type 2).",
+        "5. Should you see Fatou, tell her about the meeting. — inversion avec « should ».",
+        "6. Had they left earlier, they would have caught the bus to Saint-Louis. — inversion avec « had » (type 3)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

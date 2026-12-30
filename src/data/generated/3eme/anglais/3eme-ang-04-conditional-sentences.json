@@ -242,6 +242,36 @@
         "Étape 6 : relire : if + présent / prétérit / past perfect, never would dans la proposition en if."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les types de conditionnel dans le monde rural et côtier du Sénégal",
+      "enonce": "Put the verbs in brackets into the correct form. Then say which type of conditional (0, 1, 2 or 3) each sentence is.\n\n1. If the rains (come) ______ early, the farmers of Kaffrine (plant) ______ their groundnuts on time.\n2. If there (be) ______ a bridge over the river, the villagers (reach) ______ the market faster.\n3. If the fishermen of Soumbédioune (not / go out) ______ that morning, they (not / catch) ______ so many fish.\n4. If you (heat) ______ water to 100 degrees, it (boil) ______ .",
+      "corrige_etapes": [
+        "1. come / will plant — type 1 : condition réalisable (présent simple + will).",
+        "2. were / would reach — type 2 : hypothèse irréelle ou improbable au présent (prétérit + would). On emploie « were » pour tous les sujets.",
+        "3. had not gone out / would not have caught — type 3 : irréel du passé, ce qui ne s'est pas produit (past perfect + would have + participe passé).",
+        "4. heat / boils — type 0 : vérité générale (présent + présent).",
+        "À retenir : la proposition en « if » ne contient jamais « will » ni « would »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Si j'étais touriste au Sénégal : conditionnels de type 1 et 2",
+      "enonce": "Complete each sentence with the correct form of the verb in brackets, then write one more sentence of your own with the same conditional type.\n\n1. If tourists (visit) ______ the Lac Rose, they (see) ______ its pink water.\n2. If I (live) ______ in Saint-Louis, I (walk) ______ across the Faidherbe Bridge every day.\n3. If the ferry to Gorée (be) ______ late, we (miss) ______ the guided tour.\n4. If I (can) ______ choose any place in Senegal, I (spend) ______ my holidays in Casamance.",
+      "corrige_etapes": [
+        "1. visit / will see — type 1 : situation réelle et possible.",
+        "2. lived / would walk — type 2 : hypothèse irréelle (« je n'habite pas à Saint-Louis »).",
+        "3. is / will miss — type 1 : conséquence probable si la condition se réalise.",
+        "4. could / would spend — type 2 : souhait imaginaire ; « can » devient « could » au prétérit.",
+        "Votre phrase personnelle doit respecter le schéma du type choisi, par exemple : « If I visit Gorée, I will take photos. » (type 1)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

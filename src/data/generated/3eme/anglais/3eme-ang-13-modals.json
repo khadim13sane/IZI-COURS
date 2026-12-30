@@ -235,6 +235,21 @@
         "Vérification des consignes : 6 formes modales variées et exactes (must, mustn’t, should, ought to, don’t have to, will be able to), syntaxe irréprochable."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Modaux de déduction : must, might ou can't ?",
+      "enonce": "Complete each sentence with must, might or can't (add have + past participle when the sentence is about the past).\n\n1. The lights are on in Awa's house and I can hear her radio. She ______ be at home.\n2. Moussa left Dakar at 6 a.m. by bus. He ______ be in Saint-Louis already, but I am not sure.\n3. That ______ be Ibou's phone: his is blue and this one is red.\n4. Fatou hasn't answered my calls. She ______ been busy; perhaps she was at work.\n5. I cannot see the ferry at the pier. It ______ left; it is not there.",
+      "corrige_etapes": [
+        "1. must — déduction très probable à partir de preuves (lumière, radio).",
+        "2. might — possibilité incertaine, « je ne suis pas sûr ».",
+        "3. can't — impossibilité logique : le téléphone est d'une autre couleur.",
+        "4. might have — possibilité sur le passé : might + have + participe passé.",
+        "5. must have — certitude sur le passé d'après ce qu'on observe : must + have + participe passé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

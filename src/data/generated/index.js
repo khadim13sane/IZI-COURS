@@ -716,6 +716,21 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 6 : conclure et relire : did + base verbale, was / were + -ing, had + participe passé."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Raconter la finale de la CAN 2022 : choisir le bon temps du passé",
+        "enonce": "Put the verbs in brackets into the correct past tense (Past Simple, Past Continuous or Past Perfect).\n\n1. The final of the Africa Cup of Nations (take) ______ place in Yaoundé on 6 February 2022.\n2. Before that night, Senegal (never / win) ______ the trophy.\n3. While the players (celebrate) ______ on the pitch, thousands of fans in Dakar (pour) ______ into the streets.\n4. Sadio Mané (score) ______ the decisive penalty and Senegal (beat) ______ Egypt.\n5. By the time the plane (land) ______ at Dakar airport, a huge crowd (already / gather) ______ outside.",
+        "corrige_etapes": [
+          "1. took — fait daté et terminé : Past Simple.",
+          "2. had never won — action antérieure à un moment du passé (« that night ») : Past Perfect.",
+          "3. were celebrating / poured — une action en cours (Past Continuous) pendant laquelle une autre action se produit (Past Simple).",
+          "4. scored / beat — deux actions successives et terminées : Past Simple.",
+          "5. landed / had already gathered — l'action de se rassembler est antérieure à l'atterrissage : Past Perfect pour « gather », Past Simple pour « land » après « by the time »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -1645,6 +1660,36 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 6 : relire : if + présent / prétérit / past perfect, never would dans la proposition en if."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les types de conditionnel dans le monde rural et côtier du Sénégal",
+        "enonce": "Put the verbs in brackets into the correct form. Then say which type of conditional (0, 1, 2 or 3) each sentence is.\n\n1. If the rains (come) ______ early, the farmers of Kaffrine (plant) ______ their groundnuts on time.\n2. If there (be) ______ a bridge over the river, the villagers (reach) ______ the market faster.\n3. If the fishermen of Soumbédioune (not / go out) ______ that morning, they (not / catch) ______ so many fish.\n4. If you (heat) ______ water to 100 degrees, it (boil) ______ .",
+        "corrige_etapes": [
+          "1. come / will plant — type 1 : condition réalisable (présent simple + will).",
+          "2. were / would reach — type 2 : hypothèse irréelle ou improbable au présent (prétérit + would). On emploie « were » pour tous les sujets.",
+          "3. had not gone out / would not have caught — type 3 : irréel du passé, ce qui ne s'est pas produit (past perfect + would have + participe passé).",
+          "4. heat / boils — type 0 : vérité générale (présent + présent).",
+          "À retenir : la proposition en « if » ne contient jamais « will » ni « would »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Si j'étais touriste au Sénégal : conditionnels de type 1 et 2",
+        "enonce": "Complete each sentence with the correct form of the verb in brackets, then write one more sentence of your own with the same conditional type.\n\n1. If tourists (visit) ______ the Lac Rose, they (see) ______ its pink water.\n2. If I (live) ______ in Saint-Louis, I (walk) ______ across the Faidherbe Bridge every day.\n3. If the ferry to Gorée (be) ______ late, we (miss) ______ the guided tour.\n4. If I (can) ______ choose any place in Senegal, I (spend) ______ my holidays in Casamance.",
+        "corrige_etapes": [
+          "1. visit / will see — type 1 : situation réelle et possible.",
+          "2. lived / would walk — type 2 : hypothèse irréelle (« je n'habite pas à Saint-Louis »).",
+          "3. is / will miss — type 1 : conséquence probable si la condition se réalise.",
+          "4. could / would spend — type 2 : souhait imaginaire ; « can » devient « could » au prétérit.",
+          "Votre phrase personnelle doit respecter le schéma du type choisi, par exemple : « If I visit Gorée, I will take photos. » (type 1)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -2107,6 +2152,37 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 6 : formule de clôture et relecture (pas de négation après unless, pas de will après provided / in case)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Reformuler avec unless : inscription au BFEM et trajets",
+        "enonce": "Rewrite each sentence with unless, or with if when the sentence contains unless.\n\n1. If you don't register before Friday, you can't sit the BFEM.\n2. If we don't leave now, we will miss the bus to Thiès.\n3. The fish will go bad unless you put it in the cooler.\n4. Unless the rain stops, the match at the stadium of Kaolack will be cancelled.",
+        "corrige_etapes": [
+          "1. Unless you register before Friday, you can't sit the BFEM. — « unless » = « if ... not » : le verbe de la proposition en « unless » reste à la forme affirmative.",
+          "2. Unless we leave now, we will miss the bus to Thiès.",
+          "3. If you don't put the fish in the cooler, it will go bad.",
+          "4. If the rain doesn't stop, the match at the stadium of Kaolack will be cancelled.",
+          "Erreur fréquente à éviter : « Unless you don't hurry » est faux, car « unless » contient déjà la négation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "In case, provided that et inversion : voyager et sortir à Dakar",
+        "enonce": "A. Complete with in case, as long as or provided that.\n\n1. Keep some cash ______ the mobile money agent is closed.\n2. You can borrow my bike ______ you bring it back tonight.\n3. Take a water bottle ______ it is very hot in Touba.\n\nB. Rewrite each sentence without if (use Were, Should or Had).\n\n4. If I were the mayor of Dakar, I would plant more trees.\n5. If you should see Fatou, tell her about the meeting.\n6. If they had left earlier, they would have caught the bus to Saint-Louis.",
+        "corrige_etapes": [
+          "1. in case — précaution : on prévoit un problème possible.",
+          "2. as long as (ou provided that) — condition : le prêt est soumis à une condition.",
+          "3. in case — précaution contre la chaleur.",
+          "4. Were I the mayor of Dakar, I would plant more trees. — inversion avec « were » (type 2).",
+          "5. Should you see Fatou, tell her about the meeting. — inversion avec « should ».",
+          "6. Had they left earlier, they would have caught the bus to Saint-Louis. — inversion avec « had » (type 3)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -3027,6 +3103,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "B. Exemple de rédaction modèle (environ 90 mots) :\nAfter the BFEM, I would rather enter Seconde S than choose Seconde L because I love mathematics and biology. During the long holidays, I would rather visit my grandparents in Ziguinchor than stay in Dakar all summer. However, I would rather not waste all my holiday time doing nothing, so I will read English books too. My parents would rather I rested for two weeks first. Right now, I'd better focus on my revision so that I can pass the exam with flying colours!"
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Would rather : préférences de transport et de sortie à Dakar",
+        "enonce": "Put the verbs in brackets into the correct form after would rather.\n\n1. I would rather (take) ______ the car rapide than (walk) ______ to school.\n2. Would you rather we (visit) ______ Gorée on Saturday?\n3. I'd rather you (not / arrive) ______ late for the Tabaski dinner.\n4. I'd rather I (go) ______ to Saint-Louis last weekend, but I stayed at home.",
+        "corrige_etapes": [
+          "1. take / walk — un seul sujet : would rather + base verbale, et le second terme est aussi à la base verbale après « than ».",
+          "2. visited — deux sujets différents (you / we) : would rather + sujet + prétérit pour le présent ou le futur.",
+          "3. didn't arrive — deux sujets (I / you) : prétérit pour une demande qui concerne le futur.",
+          "4. had gone — regret sur le passé avec un seul sujet répété : would rather + sujet + past perfect."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -5769,6 +5859,21 @@ export const GENERATED_CHAPTERS_RAW = [
           "Vérification des consignes : 6 formes modales variées et exactes (must, mustn’t, should, ought to, don’t have to, will be able to), syntaxe irréprochable."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Modaux de déduction : must, might ou can't ?",
+        "enonce": "Complete each sentence with must, might or can't (add have + past participle when the sentence is about the past).\n\n1. The lights are on in Awa's house and I can hear her radio. She ______ be at home.\n2. Moussa left Dakar at 6 a.m. by bus. He ______ be in Saint-Louis already, but I am not sure.\n3. That ______ be Ibou's phone: his is blue and this one is red.\n4. Fatou hasn't answered my calls. She ______ been busy; perhaps she was at work.\n5. I cannot see the ferry at the pier. It ______ left; it is not there.",
+        "corrige_etapes": [
+          "1. must — déduction très probable à partir de preuves (lumière, radio).",
+          "2. might — possibilité incertaine, « je ne suis pas sûr ».",
+          "3. can't — impossibilité logique : le téléphone est d'une autre couleur.",
+          "4. might have — possibilité sur le passé : might + have + participe passé.",
+          "5. must have — certitude sur le passé d'après ce qu'on observe : must + have + participe passé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
